@@ -40,6 +40,7 @@ FORA_DO_CIRCUITO = (
 # aceitável porque ele não instrui executor algum; isentar o repo inteiro por causa dele não seria.
 ARQUIVOS_ISENTOS = (
     "tests/test_check_destino_de_custodia.py",
+    "tests/test_check_remocao_bloqueada.py",
     "scripts/check_destino_de_custodia.py",
 )
 # Marcadores que fazem a menção ser histórica, não instrução.
