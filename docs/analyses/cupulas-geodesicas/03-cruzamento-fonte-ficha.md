@@ -60,9 +60,26 @@ catálogo = domo monolítico de 1976. **Mesmo código, duas obras diferentes.**
 | o que a ficha pública cobre | a versão **WREC** |
 
 **Consequência:** o catálogo registra o artigo de periódico; a ficha pública descreve o trabalho de
-congresso. Chamá-los de "a mesma ficha" exige a ressalva explícita — e o correto é **fichar as duas
-versões**, com nota de relação entre elas, porque o conteúdo pode divergir e a que sustenta a
-afirmação é a do registro.
+congresso. **Ficham-se as duas versões**, com nota de relação, porque o conteúdo pode divergir e a que
+sustenta a afirmação é a do registro.
+
+**Confirmado por Crossref em 28/11** (as duas resolvem, e são objetos distintos):
+
+| | WREC | *Energy and Buildings* |
+|---|---|---|
+| título | *Thermal Performance Evaluation of Domed Roofs* | *Thermal performance evaluation of domed roofs* |
+| veículo | Linköping Electronic Conference Proceedings | Energy and Buildings |
+| páginas | 1946–1953 (**8 pp.**) | 1254–1263 (**10 pp.**) |
+| tipo | `proceedings-article` | `journal-article` |
+| data | 2011-11-03 | 2011-06 |
+| DOI | `10.3384/ecp110571946` | `10.1016/j.enbuild.2011.01.002` |
+
+**E a própria herança registra a relação**, em `SOURCE_RELATION_MATRIX_A03_A04_A06_SUPPLEMENTS.json`:
+`RELATION_CLASS: PRECURSOR_WORK / PARALLEL_PUBLICATION (conference version)`,
+`SAME_DATASET: LIKELY YES (same study, conference 8p vs journal 10p)`,
+`SUBSTITUTION_STRENGTH: HIGH`. Ou seja: **o documento que a frente devia ter aberto antes de decidir
+já dizia isso.** A confirmação externa não contradiz a herança — confirma que ela estava certa, e que
+eu não a li antes.
 
 ---
 
@@ -96,10 +113,33 @@ acervo por outra via e o eixo de cúpulas precisa adotar com proveniência decla
 1. **Velasco Vega:** a ficha diz 2023; o catálogo diz 2024. O PDF é `A06-S1_Velasco_Vega_2023_...`.
    Pelo título (*Thermal Performance of Thin-Shell Concrete Dome Structures*) é **tese de
    graduação/honors thesis** — a data tem de ser lida na folha de rosto, não inferida do nome.
-2. **Park:** a ficha privada diz *Buildings* 12(5):576, **2022**; o PDF em `03_originais` se chama
-   `A03-S1_**Jiang**_2022_...` — **nome de outro autor no arquivo**. O conteúdo é Park. Renomear o
-   binário é obrigatório antes da custódia, senão a ficha passa a apontar para arquivo que o nome
-   contradiz.
+2. **Park — e aqui o defeito é maior que um nome.** O PDF em `03_originais` se chamava
+   `A03-S1_**Jiang**_2022_Numerical_Wind_Spherical_Structures.pdf`, e o cabeçalho de
+   `05_md/A03-S1.original.md` declarava:
+
+   - `TITLE: Numerical Investigations of Wind Loads on Spherical Structures with Various Types of
+     Configurations`
+   - `AUTHOR: Jiang et al.`
+   - `DOI: 10.3390/buildings12050576`
+
+   **O DOI é de Park et al. 2022** (*Wind Pressure Characteristics Based on the Rise–Span Ratio of
+   Spherical Domes with Openings on the Roof*, *Buildings* 12(5):576 — conferido no Crossref). **A
+   extração foi feita do PDF certo** — a página 1 do canônico traz a citação de Park — **mas o
+   cabeçalho foi preenchido com metadados de uma obra que não está ali.** Título, autor e nome do
+   arquivo descrevem um artigo de Jiang; o conteúdo é Park.
+
+   **E o mesmo erro está na matriz de relação da herança**, que registra
+   `ORIGINAL_TITLE: Behaviour of a hemispherical dome subjected to wind loading` e
+   `AUTHORS_OVERLAP: NO (Montes/Fernandez vs **Jiang et al.**)`. Ou seja: **`A03-S1` nasceu, na
+   cabeça de quem montou o pacote, como um artigo de Jiang sobre estruturas esféricas**, e o PDF que
+   entrou no lugar dele é o de Park. A relação declarada ("evidência independente relacionada a
+   Montes & Fernandez") pode até valer — mas **não para Park**, que estuda cúpula aberta com
+   abertura no topo, f/D 0,05 e H/D 0,1–0,5, e não a cúpula hemisférica fechada de Montes.
+
+   **Corrigido nesta rodada:** o binário foi renomeado para
+   `A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf`, `sha256` idêntico antes e depois
+   (`cb8fcd20...fbd5b`, 9.760.777 bytes, `%PDF-`). **O cabeçalho `05_md/A03-S1.original.md` NÃO foi
+   reescrito** — é registro de extração de época; a correção entra como nota, não como edição.
 3. **Monolithic Dome Institute:** o catálogo registra 1976 como *"The First Monolithic Dome"*, que é
    **evento**, não publicação. Não é fonte fichável no sentido do acervo — é **marco histórico**, e
    vai para o estado da arte, não para ficha de obra.

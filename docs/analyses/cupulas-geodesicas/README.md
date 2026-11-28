@@ -58,6 +58,8 @@ parciais, 1 refutado. Os bloqueantes e o que mudou por causa deles estão em
 | `01-conflito-de-registro.md` | por que a gaveta nasceu com frente nova em vez de reusar `CALCULADORA` |
 | `02-recuperacao-dos-dois-binarios.md` | dois PDFs que eram placeholders de 481 e 95 bytes — um recuperado, um bloqueado com motivo medido |
 | `03-cruzamento-fonte-ficha.md` | **o mapa de identidade**: código de endpoint × catálogo × ficha pública × DOI/versão. Produzido por exigência da auditoria Teco, que reprovou a consolidação sem ele |
+| `04-auditoria-teco-e-reparos.md` | o parecer interno, os bloqueantes e o que cada reparo mudou |
+| `05-correcoes-ao-pacote-herdado.md` | o que foi renomeado no pacote, o que **não** foi editado, e por quê |
 
 ### A herança — pacote `DOM-HAB-R1`, por referência
 
