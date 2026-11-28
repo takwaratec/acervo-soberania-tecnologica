@@ -3,39 +3,33 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: manual-tecnico
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/cobre-web/2020__blog-tecnicas-construcao-sustentavel-como-tratar-bambu.md"
+hash_sha256: "44052758f84aae4bcbf504e48cbb64aef8690c0f1b5f1a8b44bdb06bb685ab2d"
+fonte_bytes: 20529
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # Como Tratar Bambu — blog TCS (2016)
 
 > **Em uma frase.** O documento que fecha a lacuna do capítulo: publica **duas fórmulas com
 > proporção, concentração e instrução de dobrar a dose**, incluindo receita com **dicromato de
-> sódio**, em um texto de 19.305 caracteres que **não contém uma única vez as palavras luvas,
+> sódio**, em um texto de 19.305 caracteres que **não traz instrução de segurança** — não menciona uma única vez as palavras luvas,
 > máscara, EPI, descarte ou resíduo**.
 
 ---
@@ -137,6 +131,18 @@ que sustenta a afirmação mais forte da frente e a única que o próprio texto 
 contradição: **sabe que os conservantes são tóxicos, e não diz o que fazer sobre isso.**
 
 ---
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o post não avisa nada.** Ele afirma uma vez que conservantes químicos "são
+  tóxicos" e que a aplicação "deve ser realizada com muito cuidado" — é aviso genérico, sem instrução
+  prática.
+- **Não autoriza tratar a receita como executável hoje.** O post é de 2016; o controle federal do
+  dicromato é posterior. A data é condição da afirmação, não detalhe.
+- **Não autoriza o blog como fonte primária.** Ele declara "Adaptado de guaduabamboo.com": a receita é
+  terceirizada, e o perfil não tem assinatura nominal.
+- **Não autoriza tomar as concentrações como consenso técnico.** É post de divulgação; a única referência
+  que ele dá é outro site.
 
 ## Autoria, assistência e responsabilidade
 

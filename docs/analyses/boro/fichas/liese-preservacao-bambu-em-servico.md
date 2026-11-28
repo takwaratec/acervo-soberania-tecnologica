@@ -3,7 +3,7 @@ tipo_documental: ficha-academica
 titulo: "Liese: preservação do bambu em serviço e o descarte de 'bambu envenenado'"
 titulo_original: "Preservation of Bamboo in Service"
 autores: "Liese, Walter"
-ano: null
+ano: 1986
 instituicao: "Universidade de Hamburgo — Cátedra de Biologia da Madeira"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -14,6 +14,12 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
 fonte_primaria: PDF integral custodiado, 5 páginas (85.659 b)
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
+hash_sha256: "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c"
+fonte_bytes: 85659
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
+hash_verificado_em: "2026-11-28"
 url: "https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_Bamboo_in_Service.pdf"
 ---
 
@@ -97,3 +103,18 @@ opinião de crítico: é o principal nome da área descrevendo o que viu em camp
 
 **Referência ABNT:** LIESE, Walter. *Preservation of Bamboo in Service*. Hamburgo:
 Universidade de Hamburgo, Cátedra de Biologia da Madeira. [s.d.].
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que existe levantamento de aterros.** "Aterros aprovados dificilmente existem ou
+  são desconhecidos" é impressão de visitas, não censo: o texto não mede quantos aterros existem em
+  país nenhum.
+- **Não autoriza hierarquizar risco por preservante.** Boro, CCA, CCB e creosoto aparecem na mesma
+  seção, sem comparação de toxicidade, lixiviação ou destino entre eles.
+- **Não autoriza atribuir a Liese prazo, concentração ou retenção.** Ele cita "7-10 days" de imersão em
+  preservante de boro (p. 3) e "about two weeks" para o VDS (p. 4) — descrição de prática, não
+  receita, e nenhum alvo de retenção.
+- **Não autoriza tratar "bambu envenenado" como categoria jurídica de resíduo.** Não há classe de
+  resíduo, norma, limite de lixiviação nem enquadramento legal no texto.
+- **Não autoriza usar o texto como referência datada.** Não há ano de publicação no documento; 1986 é
+  a data atribuída por índice externo e pela linha do tempo do acervo, e a ficha deve dizer isso.
+

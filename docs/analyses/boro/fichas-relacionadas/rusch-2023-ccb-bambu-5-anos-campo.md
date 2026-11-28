@@ -27,6 +27,9 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (extracao 29.458 caracteres, sem OCR)
 gaveta: preservantes-metalicos
 frente: BORO
+copia_de: "docs/analyses/boro/fichas/rusch-2023-ccb-bambu-5-anos-campo.md"
+eleicao_de_versao: "canonica = fichas/rusch-2023-ccb-bambu-5-anos-campo.md (7.964 B, com elo ficha-fonte, hash e secao 6 de limites). Esta e copia de referencia para a gaveta de preservantes metalicos; NAO e fonte independente e nao recebe elo proprio."
+
 ---
 
 # CCB em bambu, 5 anos em campo — e o limite que os próprios autores declaram

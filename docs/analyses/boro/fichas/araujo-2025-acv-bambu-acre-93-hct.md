@@ -15,6 +15,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf"
+hash_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
+fonte_bytes: 427717
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 16 páginas (427.717 b), obtido de periodicos.cerradopub.com.br
 ---
 
@@ -61,7 +67,7 @@ exposição e efeito — e expressa o resultado em **ponto de impacto de toxicid
 ocupacional e ambiental**.
 
 **Depois há a normalização:** cada categoria é dividida pelo impacto de referência de
-uma população, e os resultados passam a ser lidos em **milipontos (mPt)** [fonte, p. 20].
+uma população, e os resultados passam a ser lidos em **milipontos (mPt)** [fonte, p. 19 impressa = p. 7 do PDF].
 
 **Portanto:** "93% de HCT" significa *"a categoria de toxicidade carcinogênica foi a que
 mais contribuiu em milipontos normalizados, entre as sete avaliadas"*. **Não significa**
@@ -105,9 +111,15 @@ contra-intuitivo é o valor do trabalho.
 
 **Limites — e são sérios:**
 
-- **Uma única unidade produtiva, num único município.** O Acre não é polo de produção
-  de bambu. **Extrapolar o percentual é erro.** Não há, nesta gaveta, fonte que descreva
-  a cadeia do Sudeste ou do Sul — nem para afirmar escala industrial, nem para negá-la.
+- **Uma única unidade produtiva, num único município.** O percentual vale para **um
+  colmo, um município, uma unidade**. **Extrapolar é erro.** Não há, nesta gaveta, fonte
+  que descreva a cadeia do Sudeste ou do Sul — nem para afirmar escala industrial, nem para
+  negá-la.
+- **Correção de 2026-11-28.** Esta ficha dizia "o Acre não é polo de produção de bambu", e
+  é o contrário do que o próprio artigo afirma: ele registra **62% do território do estado**
+  com ocorrência de bambu (**94.600 km²**), "one of the largest global reserves". A
+  ressalva metodológica correta é sobre a **amostra** (uma unidade), não sobre o potencial
+  do estado.
 - **Sete categorias foram selecionadas**, não as 18 do ReCiPe. O percentual depende
   desse recorte.
 - **ACV atribucional do berço ao portão**: não modela fim de vida do produto acabado.
@@ -132,3 +144,20 @@ aparas, cortes e colmos descartados".
 Sandro Donnini; MEDEIROS, Gerson Araujo de. Life cycle assessment of the artisanal
 bamboo pole (*Guadua angustifolia*) production in the Brazilian Amazon. *Brazilian
 Journal of Science*, v. 4, n. 4, p. 13-28, 2025. DOI 10.14295/bjs.v4i4.719.
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o bambu tratado com boro "causa câncer" nem que há "93% de risco".** O
+  número é participação percentual de uma categoria de impacto **potencial**, normalizada em
+  milipontos, entre sete categorias selecionadas. Não é incidência, dose, exposição medida nem
+  probabilidade individual.
+- **Não autoriza transferir o percentual para o bambu em geral, para a cadeia industrial ou para outra
+  região.** É **uma** unidade produtiva, num município, uma espécie (*Guadua angustifolia*), um método
+  artesanal de imersão. O artigo registra 62% do território do Acre com bambu (94.600 km²) — o
+  potencial do estado não é o objeto do número.
+- **Não autoriza ler 91% como "91% do HCT".** São 91% do impacto total da cadeia, somadas todas as
+  categorias.
+- **Não autoriza afirmar que o banho é o maior contribuinte em massa ou em volume de resíduo.** O que a
+  fonte atribui ao boro é impacto na categoria HCT; massa é outra grandeza, e é das aparas.
+- **Não autoriza extrapolar para escala industrial.** O estudo mede um processo artesanal; não há dado
+  de autoclave, de retenção industrial nem de efluente de fábrica.
+

@@ -17,6 +17,13 @@ gaveta: preservantes-metalicos
 nota_de_origem: material separado da gaveta BORO por tratar de preservantes genuinamente perigosos, sem relacao toxicológica com o boro
 fonte_primaria: PDF integral custodiado, 5 páginas (253.785 b)
 doi: 10.1590/s0100-40422012000900012
+fonte_lida: "_privado/fontes-documentais/gaveta_preservantes_metalicos/pdf/QuimNova_2012_ResiduoMadeiraTratada_CCA_BoroFluor.pdf"
+hash_sha256: "5b9e9042871d1cfe27044650ac60e36bd75274533540abb065fe214ded58058a"
+fonte_bytes: 253785
+pacote_fonte_privado: "fontes-documentais/gaveta_preservantes_metalicos/pdf"
+hash_verificado_em: "2026-11-28"
+nota_custodia: "existem DUAS copias do mesmo artigo no _privado, com bytes diferentes: 253.785 B (esta, a que a ficha declarava) e 233.144 B em governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/pdf/ — mesmo artigo, 5 paginas cada; a sobrevivente nao foi eleita"
+
 ---
 
 # CCA é Classe I. Boro/flúor é Classe II-A.
@@ -91,3 +98,17 @@ não porque seja avaliado como inofensivo, mas porque **boro não está na lista
 **Referência ABNT:** FERRARINI, S. F. et al. Classificação de resíduos de madeira
 tratada com preservativos à base de arseniato de cobre cromatado e de boro/flúor.
 *Química Nova*, v. 35, n. 9, p. 1767-1771, 2012.
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o boro classifica o resíduo.** Na classificação obtida, quem estoura o limite
+  é o **arsênio** (amostras CCA, Classe I) e o **flúor** (retratadas, Classe II-A); o boro não entra na
+  classe.
+- **Não autoriza transportar a classe para bambu.** As amostras são **postes e moirões de madeira** fora
+  de serviço; o ensaio é de lixiviação/solubilização do resíduo, não de bambu tratado.
+- **Não autoriza ler "Classe II-A" como seguro.** Não inerte significa que algum parâmetro da
+  solubilização excede o Anexo II da NBR 10004 — e o excedente declarado é flúor.
+- **Não autoriza generalizar o teor de preservante** entre as 9 amostras: cerne e alburno, dois moirões e
+  postes, com retratamento em parte delas.
+- **Não autoriza concluir sobre destinação final** (aterro, incineração, reaproveitamento): a fonte
+  classifica o resíduo, não define o que fazer com ele.

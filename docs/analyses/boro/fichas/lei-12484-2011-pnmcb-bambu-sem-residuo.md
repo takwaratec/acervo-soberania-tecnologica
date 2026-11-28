@@ -12,6 +12,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12484_2011_Bambu.html"
+hash_sha256: "68dddf6c6a83348ca1d1a26a3a450d7c6e1767ab5168eb784a82dc49471cccba"
+fonte_bytes: 9281
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12484_2011_Bambu.html"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: HTML oficial capturado de planalto.gov.br em 2026-11-24, 9.281 b, sha256 68dddf6c6a83348c
 ---
 
@@ -92,3 +98,19 @@ disciplina**, e isso esta ficha não prova — só a ausência na PNRS e na PNMC
 **Inferência declarada:** dizer que "o bambu está em limbo regulatório" é **síntese da
 curadoria**, não frase de nenhuma das duas leis. O que as leis autorizam escrever é:
 *"a norma de resíduo não nomeia o material e a norma do material não trata do resíduo"*.
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que a PNMCB "desregulamenta" ou "dispensa" controle ambiental.** A lei não
+  revoga, não exclui e não isenta: ela não trata do assunto. Ausência de cláusula não é cláusula de
+  dispensa.
+- **Não autoriza invocar o art. 3º, III ou o art. 5º, III como prova de que o beneficiário não precisa
+  de plano de resíduos.** A obrigação, se existir, vem da Lei 12.305/2010 (art. 20), que esta ficha
+  não consulta neste ponto.
+- **Não autoriza apresentar "agricultura familiar" como público exclusivo.** O art. 2º alcança
+  formações nativas, cultivo de colmos, brotos e serviços ambientais; a família aparece como
+  diretriz e competência.
+- **Não autoriza qualquer conteúdo técnico sobre preservação do colmo.** "Tratamento" não existe no
+  texto: não há dose, método, retenção nem exigência de desempenho.
+- **Não autoriza dizer que a lei "criou" crédito rural, assistência técnica ou certificação.** Ela os
+  declara **instrumentos** (art. 4º), sem criar programa, dotação ou procedimento.
+

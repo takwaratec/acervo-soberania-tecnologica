@@ -1,6 +1,6 @@
 ---
 tipo_documental: norma-ou-regulamento
-titulo: "Hong Kong: 50 mil toneladas por ano de andaime de bambu — e o bambu não é tratado"
+titulo: "Hong Kong: 50 mil toneladas por ano de andaime de bambu — e o código recomenda tratar"
 titulo_original: "Guidelines on the Design and Construction of Bamboo Scaffolds / Code of Practice for Bamboo Scaffolding Safety"
 autores: "Buildings Department (HKSAR); Labour Department (HKSAR)"
 ano: 2025
@@ -13,17 +13,31 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/HK_BD_Guidelines_Design_Construction_Bamboo_Scaffolds.pdf"
+hash_sha256: "55a0b1d10d810705147baa026d28917f9122b9dfd4a390a35c4745744e32fe9b"
+fonte_bytes: 851269
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/HK_BD_Guidelines_Design_Construction_Bamboo_Scaffolds.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: 2 PDFs custodiados — BD 25 p (851.269 b); Labour Dept 60 p (7.408.618 b)
 ---
 
-# O maior fluxo efêmero do mundo é de bambu **não tratado**
+# O maior fluxo efêmero do mundo é de bambu que o código **recomenda tratar**
 
 > **Síntese.** Hong Kong descarta **mais de 50.000 toneladas por ano** de resíduo de
 > andaime de bambu como resíduo de construção. É o maior fluxo efêmero de bambu
-> documentado no mundo. **E esse bambu não passa por tratamento químico:** as
-> diretrizes oficiais exigem apenas **secagem ao ar, na vertical, em ambiente
-> coberto, por ao menos 3 meses**. Nas 25 páginas da norma de projeto, as palavras
-> *boro*, *borato*, *preservativo*, *químico* e *tratamento* aparecem **zero vezes**.
+> documentado no mundo. **E o código oficial recomenda que esse bambu seja tratado:** a
+> p. 23 (impressa 19) diz, literalmente, *"Bamboo should preferably be treated for
+> termite-resistance."* A exigência operacional que a norma detalha é outra — secagem ao
+> ar, na vertical, em ambiente coberto, por ao menos 3 meses. Nas 25 páginas da norma de
+> projeto, as palavras *boro*, *borato*, *preservativo* e *químico* aparecem **zero
+> vezes** (varredura conferida: *treatment* 0, *treated* **1** — a da p. 23).
+>
+> **Correção de 2026-11-28.** O título dizia "não tratado" e a síntese afirmava que o
+> bambu não passa por tratamento químico. A contagem de *treatment* era exata (0) e
+> sustentava a conclusão errada: o documento usa **treated**, uma vez, para recomendar o
+> tratamento. Contar a forma que falta e concluir ausência de conteúdo é o mesmo erro de
+> método que a ficha da Lei 12.305 registra em outro lugar.
 
 ## 1. O volume — dado NÃO custodiado
 
@@ -100,3 +114,17 @@ hipotético, ao modelo do boro.
 **Referência ABNT:** HONG KONG. Buildings Department. *Guidelines on the Design and
 Construction of Bamboo Scaffolds*. Hong Kong: BD, 2025. / HONG KONG. Labour
 Department. *Code of Practice for Bamboo Scaffolding Safety*, 5ª ed. Hong Kong: LD, 2024 (com Addendum 1/2026).
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza "o bambu não é tratado".** A impressa 19 (§C.1.1) diz *"Bamboo should preferably be
+  treated for termite-resistance"* — recomendação, não exigência, mas é tratamento e está escrito.
+- **Não autoriza "as diretrizes exigem apenas secagem".** Elas fixam diâmetro mínimo (Kao Jue ≥40 mm;
+  Mao Jue ≥75 mm e espessura ≥10 mm), tiras de nylon de 0,5 kN com 5 voltas, ancoragem de 12 mm/7 kN,
+  inspeção a cada 14 dias e sobreposição de 1,5–2 m.
+- **Não autoriza tratar "treatment = 0" como prova de ausência.** A forma usada pela fonte é
+  **"treated"** (1 ocorrência); a contagem media a palavra errada.
+- **Não autoriza o volume de 50.000 t/ano nem o preço de US$ 1,29 como dado custodiado** — não estão
+  no dossiê, e o título afirmava o número sem a ressalva que a §1 faz.
+- **Não autoriza nenhuma afirmação sobre o Code of Practice do Labour Department** (contagens,
+  60 páginas, 5ª ed. 2024, Addendum 1/2026): o arquivo não está custodiado.
+

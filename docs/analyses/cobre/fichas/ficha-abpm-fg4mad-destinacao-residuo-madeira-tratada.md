@@ -3,39 +3,27 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: norma-ou-regulamento
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/2016_abpm_fg4mad_destinacao_residuos_madeira_tratada.pdf"
+hash_sha256: "ec643f7b088711aa4a815d7a4efd78df8a2a57ab01f7e9d6470dbcec97b9de2e"
+fonte_bytes: 1922145
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
-
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # ABPM/FG4mad — o que a própria cadeia diz que o resíduo não pode
 
@@ -47,9 +35,10 @@ churrasqueira, forno ou caldeira de baixa temperatura.
 
 ## 1. O que o documento é
 
-Apresentação técnica em 21 páginas, assinada por **Flavio C. Geraldo, presidente da ABPM**
-(Associação Brasileira da Indústria de Madeira Processada Mecanicamente), para o 3º Simpósio
-Madeira e Construção, em agosto de 2015, e hospedada pela FG4mad. O título é "Destinação de
+Apresentação técnica em 21 páginas sobre destinação de resíduos de madeira tratada, hospedada
+pela FG4mad. **A custódia não identifica autor, evento nem data:** a busca no PDF inteiro devolve
+zero ocorrência de nome de autor, da palavra "Simpósio" e de ano (2015 ou 2016). A voz é a do
+setor — não há assinatura no documento. O título é "Destinação de
 Resíduos de Madeira Tratada".
 
 **Natureza:** não é norma nem artigo científico. É **material da associação setorial** — o que
@@ -112,6 +101,19 @@ onde. Ela declara a proibição. A medição da prática é outra pergunta, e co
   tratada em fogão de casa é proibido — e proibido por quem a produz.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza atribuir a proibição ao Estado.** Os "não podem" da apresentação não citam dispositivo
+  legal. Quem escrever "é proibido queimar em fogão" com base aqui está citando a **associação setorial**,
+  não a lei.
+- **Não autoriza dizer que queimar é proibido em absoluto.** A própria fonte lista "Recuperação
+  Energética" entre as formas de destinação (p. 12). A distinção é a instalação — licenciada vs. fogão e
+  caldeira de baixa temperatura — e os limites técnicos de "baixa temperatura" não estão definidos.
+- **Não autoriza quantificar a queima doméstica no Brasil.** A p. 17 traz volume **tratado**, não resíduo
+  mal destinado.
+- **Não autoriza identificação bibliográfica.** Autor, evento e ano não estão no documento (0 ocorrências
+  medidas): citar como "apresentação de Fulano, no Simpósio X, em 2015" é atribuição externa.
 
 ## Declaração de uso de IA
 

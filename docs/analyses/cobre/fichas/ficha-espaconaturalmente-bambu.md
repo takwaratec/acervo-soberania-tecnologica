@@ -3,33 +3,27 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: manual-tecnico
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/cobre-web/espaconaturalmente-bambu.md"
+hash_sha256: "c69661b808259826f23fb3d678797b7db8732b5f3d56786977d704ad9272c11f"
+fonte_bytes: 11062
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # Bambu — espaço Naturalmente
 
@@ -92,7 +86,9 @@ o resíduo.**
 
 ## 4. Limitações
 
-1. **Sem autoria identificada e sem data** no texto extraído.
+1. **Sem autoria identificada.** A data existe no arquivo custodiado: metadado `datePublished`
+   2020-01-09, `dateModified` 2020-08-31, rodapé "Copyright © 2020". Dizer "sem data" seria lacuna
+   de coleta, não da fonte.
 2. **Site comercial:** há interesse econômico em apresentar o tratamento como solução. A ficha
    registra a natureza e não trata o texto como fonte técnica primária.
 3. **Não dá proporção nem concentração** — é descritivo, não prescritivo. Das três fontes
@@ -110,6 +106,17 @@ apresentação, feita a um cliente que vai construir ou comprar, **não inclui a
 "tóxico", nem EPI, nem destino da solução.**
 
 ---
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o site esconde ou silencia o risco.** Ausência de termos numa página comercial
+  é contagem; não é prova de intenção. A página não tem escopo de segurança.
+- **Não autoriza tratá-la como fonte técnica primária.** É página comercial; não tem dado de mercado, e
+  "o mais utilizado" é asserção sem fonte no próprio texto.
+- **Não autoriza receita executável.** O sulfato de cobre aparece uma única vez, sem dose, solvente,
+  proporção nem prazo.
+- **Não autoriza inferir padrão setorial de um site só** — nem datar o conteúdo como inexistente: o
+  arquivo custodiado tem data de publicação.
 
 ## Autoria, assistência e responsabilidade
 

@@ -13,6 +13,11 @@ data_revisao: 2026-11-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/NIOSH_1983_MHETA-80-109_US_Borax_California.pdf"
+hash_sha256: "0c4144968e22db0f0a8a8f9f02361d0aebe94aa8c32922e88afc351843ef2c22"
+fonte_bytes: 1116270
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/NIOSH_1983_MHETA-80-109_US_Borax_California.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 
@@ -77,3 +82,18 @@ de ~4 mg/m³**, com 629 trabalhadores e p<0,001. **Não** para afirmar seguranç
 4 mg/m³: abaixo de 4 os dados ficam cegos. **Não** para câncer ou reprodução — isso está
 no CLP europeu e na EMA, não aqui. E **não** generalizar para Turquia, China ou Brasil:
 nenhum desses países tem medição equivalente nesta gaveta.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que 4 mg/m³ é seguro.** A recomendação de "abaixo de 4" existe porque os dados
+  são **cegos entre 1 e 4**; o próprio relatório pede monitoramento de queixas nos níveis reduzidos
+  (p. 15).
+- **Não autoriza ler 1 e 4 mg/m³ como concentração de boro.** São **TSP** de poeira de borax/ácido
+  bórico. Comparar com 2,4 mg/L (água) ou 20 mg/dia (UL) cruza unidade e via de exposição.
+- **Não autoriza falar de câncer, fertilidade ou efeito crônico.** O desfecho medido é irritação e
+  achado radiográfico — nada mais.
+- **Não autoriza curva dose-resposta.** O índice de exposição é semi-quantitativo e mistura medição com
+  impressão subjetiva; a fonte declara os dados ambientais "limited".
+- **Não autoriza generalizar para Turquia, China ou Brasil** — um sítio, uma empresa, um país, 1981–83 —
+  nem sustentar que não houve estudo depois: "o único que localizei" é afirmação da ficha, não da
+  fonte.
+

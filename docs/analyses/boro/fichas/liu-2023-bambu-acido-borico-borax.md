@@ -20,6 +20,11 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (extracao 31.474 caracteres, sem OCR)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/Liu_2023_Bamboo_Boric-Acid_Borax.pdf"
+hash_sha256: "c26f8912697d117a34f3c7de011162a2f68c5a5c4ae8135076472d1805115eaf"
+fonte_bytes: 450061
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/Liu_2023_Bamboo_Boric-Acid_Borax.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 
@@ -112,3 +117,17 @@ lixiviação).
 **Referência ABNT:** LIU, Tiesheng. Improvements in the physical properties and decay
 resistance of bamboo materials via modification with boric acid and borax.
 *BioResources*, v. 18, n. 1, p. 100-110, 2023. DOI: 10.15376/biores.18.1.100-110.
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza afirmar permanência nem durabilidade de campo.** Ensaio laboratorial, dois fungos, sem
+  ciclo de lixiviação, sem molhagem/secagem, sem retenção medida após exposição. Nada aqui diz quanto
+  boro resta depois da chuva.
+- **Não autoriza transferir os percentuais ao banho artesanal brasileiro nem à autoclave.** Solução
+  diluída (1,5% + 3,0%) em imersão passiva de 72 h, em tiras; o processo artesanal é 5 kg + 5 kg em
+  100 L de colmo roliço, e o industrial é vácuo-pressão.
+- **Não autoriza generalizar para "o bambu".** Uma espécie (*P. pubescens*), uma procedência (Yiyang,
+  Hunan), uma formulação, um laboratório.
+- **Não autoriza dizer que preserva as propriedades mecânicas em geral.** Mede MOE, MOR e compressão;
+  compressão sobe, flexão fica "similar". Não há tração, cisalhamento, dureza nem fluência.
+- **Não autoriza citar norma de retenção** (AWPA, IS 401): o artigo não fixa alvo de retenção.
+

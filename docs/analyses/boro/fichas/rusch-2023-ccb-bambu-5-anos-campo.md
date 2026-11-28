@@ -24,6 +24,11 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (extracao 29.458 caracteres, sem OCR)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical/Rusch_2023_CCB_Bambu.canonical.txt"
+hash_sha256: "6fa0f1177b96b39873274c693c0a894c366da31ae2dc43bc0014ebde84fa6942"
+fonte_bytes: 28925
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical/Rusch_2023_CCB_Bambu.canonical.txt"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 
@@ -79,8 +84,11 @@ assimetria central desta ficha.
   de 80–100% (controle) para 40 (1%) e 0 (3%).
 - **Controle (imersão em água):** "praticamente não apresentou resistência", com
   índice de deterioração entre **80% e 100%**.
-- **Solo:** concentrações de metais foram mais expressivas nos locais com material
-  tratado. Sobre a distribuição ao longo da haste, a Tabela 3 **não mostra tendência**:
+- **Solo:** as concentrações de **cromo** foram mais expressivas nos locais com material
+  tratado. Para o **cobre**, a fonte diz o contrário do que "metais" sugere: as médias
+  ficaram **muito próximas** às dos locais com bambu sem tratamento. A generalização por
+  "metais" apaga a diferença entre os dois elementos — e é o cobre que a ficha usa para
+  falar de lixiviação. Sobre a distribuição ao longo da haste, a Tabela 3 **não mostra tendência**:
   os autores descrevem "comportamento aleatório". Coeficientes de variação: **cobre
   14%**, **cromo 66%**. A Tabela 4 (solo) relata médias **sem diferença significativa**
   (Tukey p>0,05) — ressalva que vale para as comparações de solo, não como selo geral
@@ -129,3 +137,17 @@ Tauana de Souza; ZANCHETTA, Laura da Silva; TREVISAN, Rômulo; WASTOWSKI, Arci D
 Tratamento químico, durabilidade e lixiviação de bambu tratado e submetido a ensaio em
 campo de apodrecimento. *Pesquisa Florestal Brasileira*, Colombo, v. 43, e202102187,
 p. 1-8, 2023.
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que "o CCB lixiviou cobre e cromo para o solo".** É o oposto do que os autores
+  concluem: recusam a inferência porque o solo da região já tem teores semelhantes e porque o cromo
+  foi semelhante entre covas com e sem tratamento.
+- **Não autoriza somar 1% e 3% numa frase única.** Os desfechos divergem: índice 0 na maior dose,
+  índice 40 na menor. "O bambu tratado com CCB não degradou" apaga a dose.
+- **Não autoriza usar este artigo como evidência sobre boro.** Ele não mede boro em ponto algum — mede
+  cobre e cromo; os 10,5% de ácido bórico são composição da fórmula, não resultado.
+- **Não autoriza apresentar o ensaio como avaliação de lixiviação concluída.** Espectrometria ao fim de
+  5 anos, sem branco temporal e sem massa retida: não separa lixiviação de variabilidade do solo.
+- **Não autoriza generalizar para outras espécies nem para madeira.** São 12 colmos, uma espécie, um
+  sítio.
+

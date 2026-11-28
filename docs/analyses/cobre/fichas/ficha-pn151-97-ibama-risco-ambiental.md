@@ -3,39 +3,27 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: norma-ou-regulamento
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/1997_pn151_ibama_registro_risco_ambiental.pdf"
+hash_sha256: "372e9324d178cb9442ced3d5b9f5cc0f04b799d0362810035d9c616d56bea20a"
+fonte_bytes: 229412
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
-
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # Portaria Normativa Ibama 151/97 — o dossiê de risco ambiental do preservativo
 
@@ -117,6 +105,18 @@ sólidos, que trata madeira tratada como resíduo Classe I (ver ficha do Iema-ES
 - **com o certificado do Tanalith:** o certificado é o resultado visível deste procedimento.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que esta Portaria criou o requisito de risco ambiental.** Ela o **pressupõe** e
+  remete ao art. 5º "m" da PI 292/89, que já exigia a Certidão de Classificação quanto ao Risco
+  Ambiental.
+- **Não autoriza dizer que o risco avaliado é o do resíduo.** O dossiê lista propriedades
+  físico-químicas, toxicidade e ensaios de degradação/adsorção do **produto** — nada sobre fim de vida
+  útil.
+- **Não autoriza dizer que a norma regula comércio ou varejo:** o objeto é o protocolo de dossiê.
+- **Não autoriza citar o número da Portaria a partir da fonte:** ele não consta do extrato; a numeração
+  vem de índice oficial externo.
 
 ## Declaração de uso de IA
 

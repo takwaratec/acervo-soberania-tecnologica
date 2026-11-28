@@ -14,6 +14,11 @@ data_revisao: 2026-11-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/Turker_2016_Kirka_wetland_arsenic_mine_effluent.pdf"
+hash_sha256: "51c9c93e6e253402dc1a755732f0f4e2837a473c5a5c2f337a9560bb08489350"
+fonte_bytes: 1101660
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/Turker_2016_Kirka_wetland_arsenic_mine_effluent.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 
@@ -50,11 +55,12 @@ padrão. Comparações por ANOVA de uma via, p<0,05.
 ## 3. O achado desta ficha para a gaveta do boro
 
 **A palavra que não aparece no artigo é boro como contaminante.** O estudo inteiro existe
-porque o efluente da mina de bórax carrega arsênio. O boro aparece **duas vezes, e apenas
-como contexto econômico**: para dizer que 70% da reserva mundial está na Turquia e que a
-extração tem impacto ambiental. Não há medição de boro, nem na entrada nem na saída.
+porque o efluente da mina de bórax carrega arsênio. O boro aparece **14 vezes** no texto (e *borax* 10) — a ficha dizia duas, contagem que não
+se reproduz. Em todas elas o boro entra como **contexto econômico**: para dizer que 70% da
+reserva mundial está na Turquia e que a extração tem impacto ambiental. Não há medição de
+boro, nem na entrada nem na saída do wetland — o que o estudo mede é arsênio.
 
-Isso é o padrão que a seção 19 do artigo descreve: **o passivo da cadeia do boro é medido
+Isso é o padrão que a discussão do artigo descreve: **o passivo da cadeia do boro é medido
 sob outro nome**, e a norma que se aplica é a do arsênio.
 
 ## 4. Avaliação crítica
@@ -77,3 +83,16 @@ Para afirmar que **o efluente da maior reserva de bórax do mundo é tratado por
 49 → 21,8 µg/L em 84 dias**, e que **o boro não é medido**. Para o argumento do subproduto:
 o dano medido na cadeia do boro tem outro nome químico. **Não** para afirmar contaminação por
 boro em Kırka: o artigo não mede isso e nenhuma fonte desta gaveta mede.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza afirmar contaminação por boro em Kırka.** O artigo não mede boro — nem entrada, nem
+  saída, nem solo, nem planta. O único contaminante quantificado é **arsênio**.
+- **Não autoriza apresentar 49 → 21,8 µg/L como a série do experimento.** Esses dois números estão
+  **apenas no abstract**; o corpo trabalha com entrada de 21 a 62 µg/L e remoção de 36% a 85%.
+- **Não autoriza dizer que o wetland "resolve" o efluente.** O desempenho caiu quando a entrada passou
+  de 60 µg/L, e os autores propõem **limitar a carga de entrada** — recomendação operacional.
+- **Não autoriza extrapolar para outros sítios nem para prazos plurianuais.** Um sítio, um ciclo, uma
+  espécie, clima semiárido mediterrâneo.
+- **Não autoriza converter percentual de remoção em massa removida.** O artigo não publica vazão nem
+  carga.
+

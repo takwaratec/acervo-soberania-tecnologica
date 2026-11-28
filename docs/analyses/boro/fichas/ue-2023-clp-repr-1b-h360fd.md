@@ -13,18 +13,24 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/EU_2023_1435_CLP_regulamento.html"
+hash_sha256: "0dfd512002943e5f8c575b91922caebbc96f5d0afc31f19a095ffadc23772943"
+fonte_bytes: 33953
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/EU_2023_1435_CLP_regulamento.html"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: HTML integral custodiado (33.953 b)
 ---
 
 # O que a lei europeia diz sobre o boro — e não é "cancerígeno"
 
 > **Síntese.** O Regulamento Delegado (UE) 2023/1435 classifica, no anexo VI do CLP,
-> **quatro entradas** de boro como **Repr. 1B, H360FD**: ácido bórico (CAS
+> **três índices** de boro como **Repr. 1B, H360FD**: ácido bórico (CAS
 > 10043-35-3), trióxido de diboro (CAS 1303-86-2) e o grupo dos tetraboratos de
 > dissódio — anidro (1330-43-4), deca-hidratado (1303-96-4) e penta-hidratado
 > (12179-04-3). Aplica-se a partir de **1º de fevereiro de 2025**.
 
-## 1. As quatro entradas
+## 1. Os três índices — e a quarta entrada que não é boro
 
 | Índice | Substância | CAS | Classificação |
 |---|---|---|---|
@@ -82,3 +88,17 @@ regulamento.
 **Referência ABNT:** UNIÃO EUROPEIA. *Regulamento Delegado (UE) 2023/1435 da Comissão,
 de 1 de junho de 2023*, que altera o anexo VI do Regulamento (CE) n.º 1272/2008.
 Jornal Oficial da União Europeia, 2023.
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza "quatro entradas de boro".** São **três índices** (005-007, 005-008, 005-011); o
+  regulamento substitui quatro índices no total e o quarto é o **ácido 2-etil-hexanoico**, que não é
+  boro.
+- **Não autoriza a lista de CAS como completa.** A entrada 005-011 tem **cinco** substâncias — a ficha
+  cita três e omite o heptóxido hidratado (12267-73-1) e o sal de sódio do ácido ortobórico
+  (13840-56-7).
+- **Não autoriza as frases H360F/H360D como texto da norma.** O regulamento veicula o código
+  **H360FD**; o desdobramento em duas frases é do anexo III do CLP.
+- **Não autoriza dizer que o boro "não é cancerígeno".** Ausência de entrada Carc. não é declaração de
+  ausência de perigo — o regulamento não trata do tema.
+- **Não autoriza limite de exposição, dose diária ou avaliação de risco.** Classificação não é limite.
+

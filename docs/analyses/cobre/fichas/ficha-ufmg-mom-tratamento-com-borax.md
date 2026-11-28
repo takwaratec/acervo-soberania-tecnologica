@@ -3,33 +3,30 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: ficha-academica
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+identificador: "sem-doi-registrado"   # trabalho de conclusao (monografia) UFMG; nao tem DOI
+tipo_de_identificador: trabalho-de-conclusao
+identificador_conferido_em: 2026-11-28
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/cobre-web/ufmg-mom-tratamento-borax.md"
+hash_sha256: "da530b55b9a21947111379e8bf3a74e4e2f472aa3c4ed670d65834a952c71a8e"
+fonte_bytes: 682
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # Tratamento com Bórax — UFMG/MOM
 
@@ -109,6 +106,16 @@ registra que **a própria fonte admite a falta de comprovação**, o que impede 
 apresentar o método como validado.
 
 ---
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza atribuir a receita à UFMG como instituição.** O material custodiado não tem cabeçalho,
+  logotipo, URL, rodapé nem assinatura: a sigla vem do **nome do arquivo**, não do texto.
+- **Não autoriza tratar a página como verbete de material didático.** A fonte não diz o que é: sem
+  título de seção, numeração ou referência a curso.
+- **Não autoriza conclusão sobre toxicidade, EPI ou descarte.** A ausência desses termos é ausência; a
+  avaliação de risco tem de vir de outra fonte (Scharfenberg 2020).
+- **Não autoriza datar a receita** nem dizer quando circulou.
 
 ## Autoria, assistência e responsabilidade
 
