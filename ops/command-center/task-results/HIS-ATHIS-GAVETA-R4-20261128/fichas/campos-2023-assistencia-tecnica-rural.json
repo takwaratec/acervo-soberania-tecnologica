@@ -99,7 +99,8 @@
    "variavel": "domicílios rurais em insegurança alimentar que convivem com a fome",
    "unidade_de_medida": "%",
    "denominador": "domicílios rurais em insegurança alimentar",
-   "denominador_literal": "Percentualmente, essa condição é mais grave no meio rural, onde dentre os domicílios que se encontram em condições de insegurança alimentar, 18,6% convivem com a fome – valor maior que a média nacional, que é 15,5% (Rede alimentar no meio rural mostra-se mais prevalente em relação ao urbano, e tais "
+   "denominador_literal": "os domicílios que se encontram em condições de insegurança alimentar, 18,6% convivem com a fome – valor maior que a média nacional, que é 15,5% (Rede",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "A média nacional da mesma proporção era 15,5%, ou seja, a fome entre os domicílios rurais já inseguros era mais frequente que no conjunto do país.",
@@ -109,7 +110,8 @@
    "variavel": "domicílios brasileiros em insegurança alimentar que convivem com a fome",
    "unidade_de_medida": "%",
    "denominador": "domicílios brasileiros em insegurança alimentar",
-   "denominador_literal": "Percentualmente, essa condição é mais grave no meio rural, onde dentre os domicílios que se encontram em condições de insegurança alimentar, 18,6% convivem com a fome – valor maior que a média nacional, que é 15,5% (Rede alimentar no meio rural mostra-se mais prevalente em relação ao urbano, e tais "
+   "denominador_literal": ", 18,6% convivem com a fome – valor maior que a média nacional, que é 15,5% (Red",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "Na Pesquisa de Orçamentos Familiares (POF) de 2017-2018, 36,7% dos domicílios brasileiros apresentavam algum grau de insegurança alimentar.",
@@ -139,7 +141,8 @@
    "variavel": "população brasileira em insegurança alimentar grave",
    "unidade_de_medida": "%",
    "denominador": "população brasileira",
-   "denominador_literal": "O documento explica que os agricultores familiares não conseguiram recuperar a produção e a realocação no mercado a níveis anteriores à pandemia, agravando ainda mais a situação (Rede O II Inquérito (Rede Penssan, 2022a) apontou ainda que o percentual de brasileiros que se encontra em insegurança al"
+   "denominador_literal": "e encontra em insegurança alimentar grave passou de 9%, em 2020, para 15,5% em 2022, sendo que essa condição é pior no meio rural, chegando a 18,6% (em 2020,",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "No meio rural, a insegurança alimentar grave chegou a 18,6% em 2022 (era 12% dos domicílios rurais em 2020).",
@@ -149,7 +152,8 @@
    "variavel": "população rural em insegurança alimentar grave",
    "unidade_de_medida": "%",
    "denominador": "população rural",
-   "denominador_literal": "O documento explica que os agricultores familiares não conseguiram recuperar a produção e a realocação no mercado a níveis anteriores à pandemia, agravando ainda mais a situação (Rede O II Inquérito (Rede Penssan, 2022a) apontou ainda que o percentual de brasileiros que se encontra em insegurança al"
+   "denominador_literal": ",5% em 2022, sendo que essa condição é pior no meio rural, chegando a 18,6% (em 2020, a IA grave atingia 12% dos domicílios de área rural).",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "Montenegro/RS tinha 66.157 habitantes segundo a estimativa do IBGE para 2020.",
@@ -199,7 +203,8 @@
    "variavel": "cadastros do CadÚnico em localidades rurais",
    "unidade_de_medida": "%",
    "denominador": "cadastros do CadÚnico do município",
-   "denominador_literal": "A figura 3 identifica que, das 13.329 pessoas cadastradas no CadÚnico em julho de 2021, mais de oito mil estão em situação de pobreza e extrema pobreza – aproximadamente 13% dos habitantes, ao se considerar a Dados fornecidos pela Secretaria Municipal de Habitação, Desenvolvimento Social e Cidadania"
+   "denominador_literal": "adastro Único são residentes das localidades rurais, o que representa 19,7% do total de cadastros do município (Brasil, 2022).",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "Em 2017, 58,24% da população de Montenegro estava abaixo da linha de pobreza após os efeitos do Bolsa Família, segundo o Índice de Desenvolvimento Sustentável das Cidades (IDSC-BR).",
@@ -269,7 +274,8 @@
    "variavel": "famílias ocupadas com agricultura em segurança alimentar",
    "unidade_de_medida": "%",
    "denominador": "famílias do PSA ocupadas com agricultura",
-   "denominador_literal": "Das famílias ocupadas com a agricultura, mais da metade (69,70%) estão em segurança consolidadas e comercializam sua produção através de feiras e mercados locais e institucionais."
+   "denominador_literal": "lico do PSA. Das famílias ocupadas com a agricultura, mais da metade (69,70%) estão em seg",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "As famílias que viviam da venda de mão de obra ou de benefícios sociais eram 32,65% do PSA e, entre elas, 56,25% estavam inscritas no Cadastro Único.",

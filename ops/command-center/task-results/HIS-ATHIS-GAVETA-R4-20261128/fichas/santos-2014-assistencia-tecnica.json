@@ -39,7 +39,8 @@
    "variavel": "novas residências construídas de maneira informal",
    "unidade_de_medida": "%",
    "denominador": "1 a 1,5 milhão de novas residências por ano",
-   "denominador_literal": "competente por disponibilizar os recursos para a implantação da lei junto aos municípios, através do FNHIS- FUNDO NACIONAL DE HABITAÇÃO DE INTERESSE SOCIAL, assim como o envolvimento dos prossionais da área, e das entidades de classe, que foram tão Estima-se, ainda, que o país ganhe entre 1 e 1,5 m"
+   "denominador_literal": "entre 1 e 1,5 milhão de novas residências por ano, das quais cerca de 70% são construídas de maneira informal. Além disso, algo em torno de 14 milhões de operaç",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "São realizadas anualmente cerca de 14 milhões de operações de reforma e ampliação no país.",
@@ -99,7 +100,8 @@
    "variavel": "construções no Brasil (conforme Cunha et al., 2007)",
    "unidade_de_medida": "%",
    "denominador": "construções no Brasil",
-   "denominador_literal": "Cunha et al (2007), estimam que 70% das construções no Brasil De fato, a não oferta de serviços que combatam a autoconstrução atrelada ao aquecimento da construção civil, reforça a ideia de desamparo do autoconstrutor que, sem orientação, constrói sua moradia da forma que lhe for mais viável, alheio"
+   "denominador_literal": "das próprias moradias é mais intenso. Cunha et al (2007), estimam que 70% das construções no Brasil",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "O Projeto Técnico Solidário, em Minas Gerais, operava com verba de 350 mil reais proveniente do Fundo de Desenvolvimento Social do Governo Federal (FDS).",
@@ -149,7 +151,8 @@
    "variavel": "participação das áreas de mananciais no território de Suzano",
    "unidade_de_medida": "%",
    "denominador": "território do município de Suzano",
-   "denominador_literal": "A SMPU, através da Arquiteta Consuelo Gallego, revelou que as programa foram das mais diversas, no entanto, o maior entrave encontrado diz respeito às áreas de mananciais de Suzano, que compõe 73% do território."
+   "denominador_literal": "encontrado diz respeito às áreas de mananciais de Suzano, que compõe 73% do território. Nestas áreas a aprovação de projetos compete ao órgão ambiental do Esta",
+   "denominador_literal_ajustado": "recortado para existir literalmente também no PDF"
   },
   {
    "claim": "O cronograma físico-financeiro do programa de Suzano deve prever investimentos no período de 02 (dois) anos, prazo definido no Art. 9º, §1º, do Decreto n° 8141/11.",
