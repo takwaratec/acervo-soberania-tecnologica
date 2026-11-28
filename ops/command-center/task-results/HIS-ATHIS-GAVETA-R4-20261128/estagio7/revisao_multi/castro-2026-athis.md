@@ -1,0 +1,13 @@
+# Segunda medida — castro-2026-athis
+
+1 unidades medem duas coisas: um número principal (já tipado) e um percentual.
+
+Para cada unidade, extraia **apenas o percentual que tem base escrita no trecho** e devolva em
+`outras_medidas`. Percentual sem base não entra: fica de fora, sem inventar denominador.
+
+## castro-2026-athis:u0019 · p.19
+tipado hoje: CONTAGEM valor=None variavel='déficit habitacional'
+
+```
+vivenciados na prática profissional. Se a universidade contribuiu para uma leitura crítica da complexidade da cidade contemporânea, a atuação profissional reforçou a compreensão de que a promoção da moradia digna não se restringe à produção de novas unidades habitacionais ou à regularização fundiária. Ela também exige a qualificação das moradias já existentes, especialmente nos territórios historicamente marcados pela precariedade e pela limitada presença do Estado, onde predominam habitações produzidas por processos graduais de autoconstrução, resultantes das limitações de acesso das famílias de baixa renda Corroborando essa perspectiva, dados da Fundação João Pinheiro (FJP, Brasil, com déficit total superior a 5,9 milhões de domicílios, concentrado principalmente na Região Sudeste (mais de 2,3 milhões), sendo o Estado de São Paulo o de maior contingente absoluto (acima de 1,2 milhão). O principal componente desse déficit corresponde ao ônus excessivo com aluguel urbano3, o que indica a crescente dificuldade de acesso à moradia adequada, mesmo em contextos urbanos economicamente mais dinâmicos. Além disso, destaca-se o crescimento do número de domicílios urbanos com pelo menos um tipo de inadequação fundiária, edilícia ou de infraestrutura urbana, fator que revela que a expansão habitacional, por si só, não tem sido suficiente para enfrentar o déficit qualitativo das moradias, cujos impactos recaem de forma mais intensa sobre a população de menor renda, reafirmando a estreita relação entre precariedade Nesse contexto, a Assistência Técnica em Habitação de Interesse Social (ATHIS), instituída pela Lei Federal nº 11.888 (Brasil, 2008), apresenta-se como instrumento estratégico para a qualificação das moradias populares, ao articular elaboração de projetos, acompanhamento técnico e participação social ao longo do processo. Sua implementação no Brasil, entretanto, ainda ocorre de maneira limitada, frequentemente marcada por ações pontuais, fragmentadas e pouco institucionalizadas. Tal condição reforça a compreensão de que a previsão 3 Número de domicílios urbanos com renda domiciliar de até 3 salários mínimos que despendem mais de 30% da renda com aluguel (FJP, 2025a).
+```
