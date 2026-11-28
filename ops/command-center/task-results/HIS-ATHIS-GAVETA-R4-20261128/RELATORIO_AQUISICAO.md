@@ -13,7 +13,7 @@ Baixou o **binário de cada obra alcançável** e conferiu que é PDF de verdade
 
 | Estado | Obras | Páginas |
 |---|---|---|
-| **Custodiado** | **50** | **7.392** |
+| **Custodiado** | **50** | **7.533** |
 | Sem PDF custodiado | 47 | — |
 | Total no inventário | 97 | — |
 
@@ -72,7 +72,7 @@ O Teco reprovou o commit `c9bc571` e a reprovação era justa. Cinco defeitos re
 Também: o mapa de renomeação casava por prefixo de título e produziu transições falsas
 (`scotton-2020 → tavares-2023`); agora casa por **chave** do inventário — 7 transições conferidas.
 
-Consequência na contagem: **50 custodiados (7.392 páginas)**, não 53. Os três a menos são os que a
+Consequência na contagem: **50 custodiados (7.533 páginas)**, não 53. Os três a menos são os que a
 auditoria provou não serem custódia.
 
 ## 8. Ano na folha de rosto — 8 correções
@@ -90,3 +90,11 @@ rural e segurança alimentar**, não ATHIS, e a pertinência dela fica declarada
 
 O mapa de renomeação passou a resolver **cadeias** (um nome pode ter sido trocado duas vezes): 15
 transições, nenhuma quebrada, cada uma com sha256.
+
+## 9. Correções da auditoria Teco R2
+
+1. **Sete obras custodiadas com `paginas` vazio** (as adotadas do acervo privado): a soma dava 7.392 e o
+   real é **7.533** — faltavam 141 páginas de 7 obras. Página passou a ser contada de cada PDF.
+2. **`CUSTODIA_CONSOLIDADA.json` contradizia o inventário**: marcava como `CUSTODIADO` os três binários
+   que a auditoria mandou quarentenar (2 de outra obra, 1 danificado). Agora esse arquivo é **derivado do
+   inventário**, que é a fonte única — os dois não podem mais divergir.

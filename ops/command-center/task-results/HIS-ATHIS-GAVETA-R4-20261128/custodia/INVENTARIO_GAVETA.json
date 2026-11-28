@@ -1263,7 +1263,8 @@
    "rota": "acervo_privado_preexistente",
    "origem": "2022-cardoso-athis-assessoria-assistencia-tecnica/original.pdf",
    "sha256": "8191426de7ce506a61c7fb890c3bbb5e087b9ddbd42c3cf916f7c3ad6b44eb74",
-   "bytes": 1718796
+   "bytes": 1718796,
+   "paginas": 24
   }
  },
  {
@@ -1523,7 +1524,8 @@
    "rota": "acervo_privado_preexistente",
    "origem": "2014-souza-apo-moradias-uniao-ferroviaria/original.pdf",
    "sha256": "0426a9e340e1824d4e1544007bbb9339f6ae962a5119a8fa4e34720393ee5f93",
-   "bytes": 3946416
+   "bytes": 3946416,
+   "paginas": 10
   }
  },
  {
@@ -1542,7 +1544,8 @@
    "rota": "acervo_privado_preexistente",
    "origem": "2022-monteiro-metodo-percepcao-valor-his/original.pdf",
    "sha256": "43189ded511861299cbc6a6129ed49088fccec6888d47c035182a076b6d002a4",
-   "bytes": 2027304
+   "bytes": 2027304,
+   "paginas": 19
   },
   "ano_bdtd": "2022",
   "ano_fonte": "folha de rosto (ano repetido nas 3 primeiras páginas)",
@@ -1564,7 +1567,8 @@
    "rota": "acervo_privado_preexistente",
    "origem": "2021-garrefa-resiliencia-his-apo-coproducao/original.pdf",
    "sha256": "9f50c60d46e6c0c7758a3f5d91d9e5af21d667eb7c888b989d04371bfa7c2bab",
-   "bytes": 2687021
+   "bytes": 2687021,
+   "paginas": 25
   }
  },
  {
@@ -1634,7 +1638,8 @@
    "rota": "acervo_privado_preexistente",
    "origem": "2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf",
    "sha256": "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec",
-   "bytes": 1076002
+   "bytes": 1076002,
+   "paginas": 17
   }
  },
  {
@@ -1653,7 +1658,8 @@
    "rota": "acervo_privado_preexistente",
    "origem": "2025-abreu-benchmarking-construtibilidade-his/original.pdf",
    "sha256": "50e2cc58f96bd0f29857f78037c9a04dc8aee810d3de074458226c1963ccde6b",
-   "bytes": 1913849
+   "bytes": 1913849,
+   "paginas": 23
   }
  },
  {
@@ -1689,7 +1695,8 @@
    "rota": "acervo_privado_preexistente",
    "origem": "2020-rangel-metodo-avaliacao-areas-comuns-his/original.pdf",
    "sha256": "e0cba9fe8497e849fd0072998affde8793773047aaca2f226734d298292c2fe0",
-   "bytes": 1446008
+   "bytes": 1446008,
+   "paginas": 23
   }
  },
  {
