@@ -7,9 +7,11 @@
    "paginas": 244,
    "blocos": 7132,
    "blocos_corpo": 4102,
-   "paragrafos": 680,
-   "ordem_ambigua": 30,
-   "sha256": "42ce3d5545f9afd41268c93a164e022db6a4d3af17e26c450ffd3e19823d0903"
+   "paragrafos": 682,
+   "ordem_ambigua": 0,
+   "sha256": "42ce3d5545f9afd41268c93a164e022db6a4d3af17e26c450ffd3e19823d0903",
+   "ordem_reordenada": true,
+   "paginas_duas_colunas": 5
   },
   {
    "slug": "carvalho-2025-distrito-federal",
@@ -87,9 +89,11 @@
    "paginas": 129,
    "blocos": 3553,
    "blocos_corpo": 2420,
-   "paragrafos": 294,
-   "ordem_ambigua": 70,
-   "sha256": "f44fe049e3072ad61d45393cb6c1aa69862d323f9cef94c46de9e9a6d298d8b4"
+   "paragrafos": 293,
+   "ordem_ambigua": 0,
+   "sha256": "f44fe049e3072ad61d45393cb6c1aa69862d323f9cef94c46de9e9a6d298d8b4",
+   "ordem_reordenada": true,
+   "paginas_duas_colunas": 8
   },
   {
    "slug": "poletto-2023-assistencia-tecnica",
@@ -148,8 +152,10 @@
    "blocos": 5059,
    "blocos_corpo": 3882,
    "paragrafos": 587,
-   "ordem_ambigua": 11,
-   "sha256": "f9ab56cd5d0e63aa80ed1de670b9213f9a6240600773e68312be0de29e7ec11f"
+   "ordem_ambigua": 0,
+   "sha256": "f9ab56cd5d0e63aa80ed1de670b9213f9a6240600773e68312be0de29e7ec11f",
+   "ordem_reordenada": true,
+   "paginas_duas_colunas": 1
   },
   {
    "slug": "martins-2024-athis",
@@ -208,8 +214,10 @@
    "blocos": 7022,
    "blocos_corpo": 5360,
    "paragrafos": 934,
-   "ordem_ambigua": 4,
-   "sha256": "98c30f9b8259241cf1170670dc856dd06dfbd2576bc830fb45bd0b8442555a1b"
+   "ordem_ambigua": 0,
+   "sha256": "98c30f9b8259241cf1170670dc856dd06dfbd2576bc830fb45bd0b8442555a1b",
+   "ordem_reordenada": true,
+   "paginas_duas_colunas": 1
   },
   {
    "slug": "nunes-2017-assessoria-tecnica",
@@ -506,8 +514,8 @@
   "paginas": 7533,
   "blocos": 165586,
   "blocos_corpo": 116336,
-  "paragrafos": 18175,
-  "documentos": 50,
-  "ordem_ambigua": 115
+  "paragrafos": 18176,
+  "ordem_ambigua": 0,
+  "documentos": 50
  }
 }

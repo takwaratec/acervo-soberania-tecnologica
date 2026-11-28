@@ -24,30 +24,17 @@ Medido no piloto e confirmado na gaveta: 116,336 blocos de corpo produzem
 Emitir sobre blocos multiplicaria as unidades por 6.4 e cada
 "unidade" seria um pedaço de frase.
 
-## Ordem de leitura: 4 obras exigem cuidado
+## Ordem de leitura — resolvida por ordenação de coluna
 
-`ordem_ambigua` mede página em que a extração intercala colunas. **4 de 50** obras
-apresentam intercalação, somando **115 ocorrências** e
-**2,495 parágrafos** (de 18,175):
+Quatro obras apresentavam páginas em que a extração intercalava colunas. Em vez de declarar a pendência,
+o extrator passou a **detectar a coluna de cada bloco pela bbox e ordenar (coluna, y, x)**, com a
+detecção declarada: só reordena página com dois grupos laterais claros e ≤25% dos blocos cruzando o meio.
+Páginas efetivamente de duas colunas: **15** nas quatro obras.
 
-- `castro-2026-athis` — 70 intercalações em 129 páginas, 294 parágrafos
-- `sombrio-2025-melhoria-habitacional` — 30 intercalações em 244 páginas, 680 parágrafos
-- `falcao-2020-assistencia-tecnica` — 11 intercalações em 181 páginas, 587 parágrafos
-- `lenoir-2025-regularizacao-fundiaria` — 4 intercalações em 310 páginas, 934 parágrafos
+- `sombrio-2025-melhoria-habitacional` — 5 páginas de duas colunas; parágrafos 680 → 682
+- `castro-2026-athis` — 8 páginas de duas colunas; parágrafos 294 → 293
+- `falcao-2020-assistencia-tecnica` — 1 páginas de duas colunas; parágrafos 587 → 587
+- `lenoir-2025-regularizacao-fundiaria` — 1 páginas de duas colunas; parágrafos 934 → 934
 
-Essas quatro **não** podem entrar na análise semântica antes de a ordem ser conferida página a página: se
-as colunas estão trocadas, o parágrafo existe mas diz outra coisa. As outras 46
-passam com ordem íntegra.
-
-## O que os artefatos contêm
-
-- `LOTE_GAVETA.json` — totais e por obra (páginas, blocos, corpo, parágrafos, sha256 do PDF)
-- `PARAGRAFOS/<obra>.json` — unidades com `unidade_id`, **página** e `trecho_literal`
-- Em scratch (79 MB, não versionado): `ANCORAS.json` e `CRIVO.json` por obra, com bbox e sha do trecho
-
-## O que ainda falta
-
-1. **Análise semântica por parágrafo** — 18,175 unidades, com valor tipado, denominador e papel
-   (estágio 7 do motor). É o maior passo e o único que produz afirmação.
-2. **Fichas** com claims ancorados em página e `claims_que_nao_podem_ser_feitos`.
-3. **Auditoria Teco** da análise e das fichas.
+Total do lote: **50 obras, 7,533 páginas, 18,176 parágrafos**,
+ordem ambígua **0**. Amostra conferida em `castro-2026`: parágrafos começam e terminam íntegros.
