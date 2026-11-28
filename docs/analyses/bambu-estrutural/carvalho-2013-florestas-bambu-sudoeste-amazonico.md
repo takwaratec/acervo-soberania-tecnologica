@@ -27,6 +27,12 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 13
+fonte_lida: "fontes-documentais/2013-carvalho-florestas-bambu-amazonia/original.pdf"
+hash_sha256: "7ecbd7342bc91beb29c7158dd02fb658235c665e785baf59fa48b9e3493403bd"
+fonte_bytes: 5055304
+pacote_fonte_privado: "fontes-documentais/2013-carvalho-florestas-bambu-amazonia"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # 1. Dados gerais
@@ -104,4 +110,14 @@ Também fornece uma hipótese espacialmente explícita para ondas de floração:
 # 9. Relações
 
 O artigo se relaciona a pesquisas sobre *Guadua*, distúrbio por bambu, fogo, biomassa, biodiversidade, solos amazônicos, tectônica subandina, Arco de Fitzcarrald, classificação espectral, sensores Landsat/MODIS e sincronização reprodutiva em bambus semelparos (Griscom & Ashton, 2006; Smith & Nelson, 2011; Franklin, 2004; Keeley & Bond, 1999; Janzen, 1976).
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza inventário exaustivo** das florestas dominadas por bambu: o mapeamento cobre a região
+  estudada, com método e limiar de classificação declarados.
+- **Não autoriza extrapolar a área para toda a Amazônia** sem a ressalva do recorte geográfico.
+- **Não autoriza produtividade de colmos nem potencial de manejo** — o objeto é a extensão e dinâmica
+  das florestas.
+- **Não autoriza idade nem data de ciclo** de floração: essa é outra fonte (Van doninck 2020, Fadrique
+  2021).
 

@@ -8,6 +8,12 @@ estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/revisao-89/2017-chung-wang-peeling-steam/original.pdf"
+hash_sha256: "44dc6bd0ad57fb3c8dac59478bfb2b15451c0821fb49bcf6b47aab4d9093edeb"
+fonte_bytes: 1323013
+pacote_fonte_privado: "fontes-academicas/revisao-89/2017-chung-wang-peeling-steam"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Descasque e tratamento a vapor de colmos de bambu
@@ -24,7 +30,7 @@ responsavel_curadoria: Fabio Takwara
 | **Volume e páginas** | v. 63, p. 473–482 |
 | **Ano** | 2017 |
 | **DOI** | [10.1007/s10086-017-1647-y](https://doi.org/10.1007/s10086-017-1647-y) |
-| **Correção publicada** | [10.1007/s10086-017-1666-8](https://doi.org/10.1007/s10086-017-1666-8) |
+| **Correção publicada** | DOI 10.1007/s10086-017-1666-8 — **não consta no PDF custodiado** (0 ocorrências de *erratum*/*correction*); registro externo à fonte |
 | **Tipo** | Artigo experimental quantitativo |
 | **Fonte analisada** | PDF integral fornecido por Fabio Takwara |
 
@@ -97,3 +103,13 @@ Como todas as amostras receberam pré-tratamento alcalino, o experimento não pe
 O artigo é uma referência útil para a interface entre preparação superficial, vapor e integridade do colmo. Para projetos Takwara, pode orientar delineamentos comparativos com e sem epiderme e com controles adequados. Não comprova a eficácia de tratamento Takwara, PU vegetal ou qualquer processo com espécie e equipamento diferentes.
 
 **Referência ABNT:** CHUNG, Min jay; WANG, Sheng Yang. Effects of peeling and steam-heating treatment on basic properties of two types of bamboo culms (*Phyllostachys makinoi* and *Phyllostachys pubescens*). *Journal of Wood Science*, v. 63, p. 473–482, 2017. DOI: [10.1007/s10086-017-1647-y](https://doi.org/10.1007/s10086-017-1647-y).
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza transpor para outra espécie, outra temperatura ou outro tempo de vapor.** O próprio
+  resumo diz que os resultados não permitem extrapolação direta.
+- **Não autoriza tratar o descasque como ganho geral de propriedade**: o efeito varia entre makino e
+  moso, e entre propriedade física e mecânica.
+- **Não autoriza durabilidade nem resistência a fungo** — o estudo mede propriedades básicas.
+- **Não autoriza escala industrial do tratamento a vapor** descrito.
+

@@ -5,6 +5,12 @@ fonte_primaria: PDF integral conferido
 identificador: https://doi.org/10.1080/19397038.2024.2427020
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/revisao-89/2024-hernandez-mena-et-al-bambu-neotropical/original.pdf"
+hash_sha256: "986b98d4bcff6c91079f04f04c0549839dc1de05ef21415e6879ab659972581d"
+fonte_bytes: 3508114
+pacote_fonte_privado: "fontes-academicas/revisao-89/2024-hernandez-mena-et-al-bambu-neotropical"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Bambus lenhosos neotropicais para bioprodutos e bioenergia — Hernández-Mena et al. (2024)
@@ -71,7 +77,16 @@ O mérito principal é reunir diversidade biológica, propriedades da biomassa e
 
 As limitações são a natureza narrativa da revisão, a ausência de critérios reproduzíveis de busca e a heterogeneidade dos dados comparados. Resultados de laboratório ou de espécies específicas não podem ser transferidos automaticamente para escala comercial, outras espécies ou territórios.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar a revisão como levantamento exaustivo** da literatura neotropical: revisões têm
+  critério de busca declarado, e o que fica fora não é inexistente.
+- **Não autoriza tomar valores de terceiros citados na revisão como dados primários** — a fonte deles é
+  o artigo original, não a revisão.
+- **Não autoriza propriedade mecânica nem durabilidade** de nenhuma espécie específica.
+- **Não autoriza conclusão sobre a cadeia brasileira** — o recorte é neotropical, não nacional.
+
+## 9. Inserção no estado da arte
 
 A revisão funciona como referência integradora para fichas sobre bioenergia, pirólise, carvão ativado, biocompósitos e manejo de espécies neotropicais. Ela também explicita lacunas úteis para agendas futuras: caracterização de espécies nativas, métodos de cultivo e colheita, logística, escalonamento e avaliação ambiental.
 

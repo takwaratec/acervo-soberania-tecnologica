@@ -9,6 +9,12 @@ fonte_primaria: PDF integral conferido (opentxt editor ZJU)
 data_revisao: 2026-08-09
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+fonte_lida: "fontes-cientificas/2015-liu-fitorremediacao-pb-moso/original.pdf"
+hash_sha256: "27c9f7fff035966ba597ef250f7b7c13152cf54b5b07388a71bd97939eb0a77d"
+fonte_bytes: 1197591
+pacote_fonte_privado: "fontes-cientificas/2015-liu-fitorremediacao-pb-moso"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Chumbo e tolerância do bambu-mossô (*Phyllostachys pubescens*)
@@ -108,3 +114,13 @@ número existe na página não substitui esse julgamento.
 **O que não foi feito:** nenhum valor foi estimado, interpolado ou arredondado para fechar conta. Quando a fonte
 não permitiu confirmar um valor, a ficha diz isso no próprio texto, em vez de completar por inferência. Quando a
 fonte diverge de si mesma, a divergência fica registrada, sem harmonização por plausibilidade.
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza tratamento de bambu.** A fonte mede acumulação e tolerância a chumbo por *P. pubescens* —
+  não preservação.
+- **Não autoriza transpor absorção de chumbo para cobre, boro ou outro preservante** — o metal, o sal e
+  a via são outros.
+- **Não autoriza conclusão sobre segurança alimentar** nem sobre uso do colmo após contaminação.
+- **Não autoriza extrapolar de vaso/hidroponia para solo contaminado em escala.**
+

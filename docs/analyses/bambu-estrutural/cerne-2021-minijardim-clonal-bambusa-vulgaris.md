@@ -35,6 +35,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "fontes-academicas/2021-cerne-minijardim-clonal-bambusa-vulgaris/original.pdf"
+hash_sha256: "20638f9029eada0e8f650eb972311d5dbdde3160e32219a629f0f888cbc8cbde"
+fonte_bytes: 1804897
+pacote_fonte_privado: "fontes-academicas/2021-cerne-minijardim-clonal-bambusa-vulgaris"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Clonal micro-garden formation of Bambusa vulgaris — Teixeira et al. (2021)
@@ -154,7 +160,16 @@ Objetivo: desenvolver protocolo de micropropagação de *B. vulgaris* e formar m
 - Artigo publicado em inglês, sem versão em português; a ficha registra o título original.
 - Não há avaliação de desempenho silvicultural de campo dos clones — o estudo cobre até o estabelecimento do minijardim clonal.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza taxa de estabelecimento como regra geral da espécie.** 21,9% é a média de 9 coletas,
+  num protocolo específico de ambiente e regulador.
+- **Não autoriza tratar o minijardim clonal como método de produção de muda em escala** — o artigo
+  descreve estabelecimento in vitro, não viveiro comercial.
+- **Não autoriza transferir os percentuais a outras espécies de bambu** nem a outro tipo de explante.
+- **Não autoriza conclusão sobre custo, prazo ou viabilidade econômica.**
+
+## 9. Inserção no estado da arte
 
 O artigo contribui para a frente de propagação clonal de bambu (Furlan et al. 2018; Ribeiro et al. 2016, 2020; Bhadrawale et al. 2018; Silveira et al. 2020; Rajput et al. 2020; Konzen et al. 2021a), sendo um dos primeiros a demonstrar a formação de minijardim clonal de *B. vulgaris* em sistema semi-hidropônico com confirmação molecular (ISSR) e anatômica (histologia) — abordagem consolidada para eucalipto (Brondani et al. 2012, 2018), mas pouco difundida para bambu. No Acervo, alimenta a linha de cadeia produtiva (propagação/mudas): responde diretamente ao gargalo de "técnicas de propagação, estabelecimento e manejo do povoamento" apontado nas considerações finais da dissertação de Santos (2023), que também estuda *B. vulgaris* (ESALQ, polpa celulósica), e dialoga com a Política Nacional do Bambu (Lei 12.484/2011), citada no próprio artigo como motivação para o cultivo no Brasil.
 

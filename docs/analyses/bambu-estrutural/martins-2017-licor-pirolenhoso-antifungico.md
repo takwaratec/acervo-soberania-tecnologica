@@ -6,9 +6,14 @@ ano: 2017
 identificador: UTFPR, Trabalho de Conclusão em Engenharia Florestal
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2017-martins-licor-pirolenhoso-antifungico
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2017-martins-licor-pirolenhoso-antifungico/original.pdf"
+hash_sha256: "e853524f80dbdb9f40c3ebc31b7874d7c74b592212b2427fcb396503ce00936c"
+fonte_bytes: 1890013
+pacote_fonte_privado: "fontes-academicas/2017-martins-licor-pirolenhoso-antifungico"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ação *in vitro* de licor pirolenhoso de *Hovenia dulcis*
@@ -45,7 +50,17 @@ Ensaio *in vitro* em BDA com concentrações do licor, medindo crescimento micel
 
 Resultado em placa não demonstra preservação de madeira, bambu ou desempenho externo. Espécie de origem, composição do licor e concentração condicionam o resultado.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza preservação de bambu nem de madeira.** O ensaio é in vitro, em placa, com dois fungos
+  de referência; não há corpo de prova de bambu.
+- **Não autoriza eficácia em serviço** — fungistase não é morte do fungo, e o próprio autor pede
+  reinoculação.
+- **Não autoriza transpor a concentração para outro licor**: composição de pirolenhoso varia com a
+  biomassa de origem e a pirólise.
+- **Não autoriza conclusão sobre toxicidade ao aplicador** nem sobre destino do licor usado.
+
+## 9. Inserção no estado da arte
 
 Serve como triagem laboratorial para escolher concentrações e desenhar ensaios posteriores em material lignocelulósico.
 

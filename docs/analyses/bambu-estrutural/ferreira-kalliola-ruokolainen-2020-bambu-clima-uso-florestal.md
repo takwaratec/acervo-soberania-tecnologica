@@ -23,6 +23,12 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 11
+fonte_lida: "fontes-documentais/2020-ferreira-kalliola-bambu-clima-uso/original.pdf"
+hash_sha256: "e4855ac42ad459e77f8bccf00a91478a53ea09f78b71863dad4d12cb88bfbd0c"
+fonte_bytes: 1389720
+pacote_fonte_privado: "fontes-documentais/2020-ferreira-kalliola-bambu-clima-uso"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # 1. Dados gerais
@@ -108,4 +114,12 @@ Para sustentabilidade e políticas públicas, o texto recomenda cautela conjunta
 # 9. Relações
 
 Relaciona-se a estudos de distribuição e ciclo de vida de *Guadua*, climatologia regional, incêndios florestais, fogo em bambuzais e uso da terra no sudoeste amazônico (de Carvalho et al., 2013; Dalagnol et al., 2018; Karger et al., 2017; da Silva et al., 2018).
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza previsão de clima futuro** nem cenário de mudança climática: é análise de relação entre
+  clima e ocorrência/uso florestal.
+- **Não autoriza extrapolar de padrão regional para outra bacia** nem para outra espécie dominante.
+- **Não autoriza número de área ou de biomassa** sem o método de estimativa que a fonte declara.
+- **Não autoriza conclusão sobre manejo comercial de bambu** — o objeto é ecológico e geográfico.
 

@@ -13,7 +13,7 @@ doi: 10.11606/T.74.2020.tde-12042021-165453
 identificador: tde-12042021-165453
 endpoint_pdf: https://teses.usp.br/teses/disponiveis/74/74133/tde-12042021-165453/publico/DO6403981COR.pdf
 pagina_registro: https://teses.usp.br/teses/disponiveis/74/74133/tde-12042021-165453/pt-br.html
-hash_sha256: dfc13c3cfcb9
+hash_sha256: "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a"
 data_acesso: 2026-07-31
 licenca: a confirmar
 palavras_chave:
@@ -25,6 +25,12 @@ palavras_chave:
   - durabilidade
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2020-gauss-tratamento-preservativo-modificacao-quimica/original.pdf"
+hash_sha256: "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a"
+fonte_bytes: 15291496
+pacote_fonte_privado: "fontes-academicas/2020-gauss-tratamento-preservativo-modificacao-quimica"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Tese de doutorado (FZEA-USP, financiada pela FAPESP 2016/26022-9 e 2018/18571-8) sobre tratamento preservativo e modificação química do bambu para fins estruturais. O trabalho quantifica a retenção de boro (DOT) em *Dendrocalamus asper*: 14,79 kg/m³ (solução 5%) e 21,79 kg/m³ (8%), acima das recomendações AWPA (2,7 kg/m³) e IS 401:2001 (5 kg/m³) para uso interno; e mostra que o tratamento com tanino/hexamina/boro (T10HB5) manteve baixa perda de massa por fungos mesmo após lixiviação (7,58% para *Pycnoporus sanguineus* e 1,35% para *Gloeophyllum trabeum*, vs. 15,03%/10,52% da referência lixiviada).
@@ -84,7 +90,15 @@ Imunização de amostras de *Dendrocalamus asper* com soluções de boro em dife
 - Escala laboratorial (necessário validar em campo);
 - Espécie única (*D. asper*) em parte dos ensaios.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza durabilidade de campo.** O trabalho caracteriza tratamento e modificação química em
+  laboratório; não há ensaio de apodrecimento em serviço.
+- **Não autoriza receita industrial** — concentração, tempo e produto são do experimento.
+- **Não autoriza transpor para outra espécie de bambu** nem para colmo de outra idade.
+- **Não autoriza conclusão sobre destinação do efluente** do banho: o trabalho não mede resíduo.
+
+## 9. Inserção no estado da arte
 
 A tese é referência central para o eixo de preservação do bambu do Acervo, complementando Costa (2015), Silva (2011), Silveira (2015) e os cadernos de preservação socioecológica. Conexão TTR: **direta** (preservação e durabilidade do bambu estrutural).
 

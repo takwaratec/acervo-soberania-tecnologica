@@ -30,6 +30,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2024-rmat-bioconcreto-particulas-bambu/original.pdf"
+hash_sha256: "4941e9c79b2ec99cdc5763c56fa6bf2a27536595cd16951d31cf0be6ecb7aa3b"
+fonte_bytes: 7443160
+pacote_fonte_privado: "fontes-academicas/2024-rmat-bioconcreto-particulas-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ficha Científica: Bioconcretos de Bambu com Partículas Finas em Substituição Parcial aos Bio-agregados (Gangorra et al., 2024)
@@ -104,7 +110,15 @@ Ensaios: teor de ar incorporado no estado fresco (NBR 16887/2020, método presso
 
 Estudo experimental sistemático (4 traços, 3 idades, 6 corpos de prova por traço/idade na compressão, ANOVA a 95%), com normas explícitas por ensaio e matriz com 55% de materiais cimentícios suplementares (cinza volante + cinza de casca de arroz). Pontos fortes: aproveitamento de uma fração real de resíduo do processamento de colmos (13% de finos normalmente descartados); tratamento prévio dos bio-agregados com Ca(OH)₂ claramente descrito; caracterização morfológica por análise de imagem com quantificação de circularidade e diâmetro de Feret, demonstrando a inadequação do peneiramento convencional para partículas alongadas; comparação com tese de referência (Andreola, 2021). Limitações: resistências à compressão baixas (6,06-10,42 MPa) — compatíveis com aplicações não estruturais ou semiestruturais, e os próprios autores condicionam o uso estrutural à carga de projeto; maior retração por secagem nos traços com finos (risco de microfissuras e descolamento na interface bio-agregado/matriz, discutido na p. 10); ausência de ensaios de durabilidade e intemperismo no escopo (apenas referenciados); substituição em massa (não em volume) pode confundir o efeito de densidade; espalhamento reduzido sem uso de superplastificante. Natureza do estudo: caracterização laboratorial de material — não é homologação de produto nem norma de componente.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza resistência de projeto** do bioconcreto: os valores são de traços e corpos de prova
+  específicos, com teor de substituição declarado.
+- **Não autoriza durabilidade nem vida útil** do composto.
+- **Não autoriza extrapolar para outro agregado, outro cimento ou outra cura.**
+- **Não autoriza escala industrial** nem análise de custo.
+
+## 9. Inserção no estado da arte
 
 O artigo fortalece a linha de materiais renováveis do Acervo ao demonstrar, em escala laboratorial, que o resíduo fino da trituração de colmos de bambu — tipicamente descartado — pode ser incorporado em matrizes cimentícias com ganhos relatados de compactação, resistência à compressão e redução de absorção capilar. Dialoga com as fichas de compósitos cimentícios e mistos do Acervo: desempenho sísmico de bambu-concreto (Puma, 2014), bambu protendido (Moreira e Silva, 2022) e com a cadeia de materiais engenheirados (Tarverdi, 2024 — painéis de bambu achatado-colado; Rusch, 2019 — painéis laminados; Alves, 2025 — CLB), além da agenda de construção de baixo carbono e da norma colombiana NSR-10 Título G (Guadua). A matriz com 55% de MCS (cinza volante e cinza de casca de arroz) conecta o estudo à linha de aproveitamento de resíduos agroindustriais e termelétricos, aproximando o bioconcreto de bambu da economia circular — tema central da operação do Acervo. Trata-se de estudo brasileiro (UFRJ/Furnas) com fomento ANEEL, o que insere a cadeia nacional de P&D em bioconcretos.
 

@@ -29,6 +29,12 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2024-santos-poetica-narrativa-tectonica-bambu/original.pdf"
+hash_sha256: "a4b4575e0645c030d5e9a58fd9257a35fcb8a15f9e8adaedeb339ea9074ca761"
+fonte_bytes: 28014463
+pacote_fonte_privado: "fontes-academicas/2024-santos-poetica-narrativa-tectonica-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Dissertação de mestrado (PPGAU-UFPB, novembro de 2024, 178 f. na ficha catalográfica / 180 páginas no PDF) que analisa a poética da narrativa tectônica em projetos que empregam o bambu como elemento estrutural, tendo como corpus Ananda House (2015) e The ARC (2021), do escritório IBUKU (Bali, Indonésia), e Refúgio das Borboletas (2022 no capítulo de análise; o resumo registra 2023), da arquiteta Helena Ruette (Chapada dos Veadeiros, GO). Aplica os parâmetros analíticos da tectônica de Rocha (2012), fundamentados em Frampton (1995), em três relações: sítio/estrutura formal, sistema portante/estrutura formal e elementos de vedação/estrutura formal. Conclui que a narrativa tectônica do bambu estrutural se expressa sobretudo pela versatilidade da gramínea, pelos detalhes técnicos das junções — a conexão do Grupo 2 (Widyowijatnoko, 2012) aparece nos três projetos — e por um processo de concepção consonante à cultura construtiva do material.
@@ -128,7 +134,16 @@ escolha projetual.
 - O conceito de "montagem" não comparece como critério nomeado; o equivalente no referencial é a categoria product-form ("produzido e montado segundo métodos e sistemas industriais", Rocha, 2012, p. 58), tratada indiretamente;
 - Sem DOI; identidade documental confirmada pelo repositório institucional e pela ficha catalográfica.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza desempenho verificado das obras.** O estudo é de poética e narrativa tectônica: analisa
+  projeto e discurso, não cálculo nem ensaio.
+- **Não autoriza vão, carga ou dimensão como parâmetro de projeto** fora daquelas obras.
+- **Não autoriza durabilidade nem manutenção** das construções analisadas.
+- **Não autoriza trasladar o repertório de IBUKU para a realidade normativa brasileira** — outro clima,
+  outra norma, outra cadeia de suprimento.
+
+## 9. Inserção no estado da arte
 
 A dissertação conecta a tradição teórica da tectônica à materialidade do bambu estrutural, preenchendo uma lacuna de literatura analítica de projeto (não apenas de ensaio de material) no campo. Complementa diretamente as fontes do Acervo sobre sistemas estruturais (Bussinger, 2024), conexões de bambu (revisão de conexões China, 2019), normatização (NBR 16828-1/-2, referenciada na obra; Marçal, 2018) e tratamentos de durabilidade que sustentam a diretriz de proteção do colmo em base. Os critérios tectônicos aqui sistematizados podem balizar a avaliação projetual de futuras obras do Acervo, inclusive as de tecnologia takwara.
 

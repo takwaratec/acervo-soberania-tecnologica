@@ -6,10 +6,15 @@ ano: 2012
 identificador: Unesp/Bauru, Livre-Docência na disciplina Design e Construção com Bambu
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
-fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2012-pereira-projeto-bambu
+fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "_privado/fontes-academicas/2012-pereira-projeto-bambu/original.pdf"
+hash_sha256: "79fca736489fd7f14a863436063f1c0cdd8c23ea004accee258b3385044b921c"
+fonte_bytes: 2391412
+pacote_fonte_privado: "fontes-academicas/2012-pereira-projeto-bambu/original.pdf"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Projeto Bambu — manejo, caracterização e extensão
@@ -65,3 +70,13 @@ A tese descreve extensão no assentamento Horto de Aimorés como componente qual
 - Resumo/palavras-chave: não capturados na extração textual — conferir visualmente no PDF (pendência menor).
 
 **Referência ABNT:** PEREIRA, Marco Antonio dos Reis. *Projeto Bambu: introdução de espécies, manejo, caracterização e aplicações*. 2012. Tese (Livre-Docência) — Universidade Estadual Paulista, Bauru, 2012.
+
+## 9. O que esta obra não autoriza concluir
+
+- **Não autoriza desempenho de espécie como resultado controlado.** O projeto é de introdução e manejo:
+  descreve comportamento observado, não ensaio comparativo.
+- **Não autoriza extrapolar produtividade para outra região** nem para outra espécie.
+- **Não autoriza durabilidade natural** de nenhuma espécie do ensaio.
+- **Não autoriza tratar a lista de espécies como recomendação normativa.**
+
+

@@ -27,6 +27,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "fontes-academicas/2023-santos-polpa-celulosica-bambu/original.pdf"
+hash_sha256: "3a87aaee388cb5b45cc9060bc608bbd1a8139a6b44d5a6009055b664afec77ae"
+fonte_bytes: 2638740
+pacote_fonte_privado: "fontes-academicas/2023-santos-polpa-celulosica-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Caracterização tecnológica de espécies de bambu visando a produção de polpa celulósica — Santos (2023)
@@ -149,7 +155,17 @@ Objetivo geral (p. 16 do PDF): avaliar as características tecnológicas da biom
 - Ano de defesa vs. depósito: capa e folha de rosto datam "Piracicaba 2022"; o DOI (tde-17052023) indica depósito em 17/05/2023; a operação registra 2023.
 - Sem avaliação silvicultural e econômica (a própria autora indica incorporar aspectos silviculturais; matéria-prima representa 50–60% do custo de produção, segundo Demuner 2011 citado na fonte).
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza escolher espécie para polpa** a partir de densidade e composição isoladas: a polpação **foi** executada em laboratório
+  (kraft, oito cargas de álcali ativo, quatro espécies — Tabela 9, p. 42), mas não houve ensaio de papel,
+  escala industrial nem escolha de espécie para plantio.
+- **Não autoriza extrapolar para plantio comercial** nem para outra idade de colmo.
+- **Não autoriza prever qualidade de papel** — o estudo caracteriza matéria-prima.
+- **Não autoriza média única para "bambu"**: as quatro espécies diferem com letras de agrupamento
+  estatístico na própria fonte.
+
+## 9. Inserção no estado da arte
 
 A dissertação se insere na linhagem brasileira de estudos de bambu para celulose (Azzini e Ciramello 1971/1972; Barrichelo e Foelkel 1975; Gomide et al. 1981; Bonfatti Júnior 2010; Fernandéz 2010; Sarto 2012; Borges, Colodette e Gomes 2018), estendendo a abordagem de curva de cozimento com múltiplas cargas alcalinas a quatro espécies de *Bambusa* em um mesmo desenho e fornecendo modelos preditivos (kappa, rendimentos, rejeitos, viscosidade, HexA, AAR, pH, sólidos) com estimativas para dois níveis de deslignificação. Diferencia-se pela atenção aos licores negros — condição de contorno para a recuperação química — e pela leitura econômica da cadeia (custo da matéria-prima, demanda por fibra longa no Brasil). No Acervo, fornece referência metodológica para a linha de celulose/bioeconomia e dialoga com o gargalo de propagação apontado nas considerações finais (técnicas de propagação, estabelecimento e manejo de povoamentos), conectando-se à ficha de micropropagação de *B. vulgaris* (Teixeira et al., 2021).
 

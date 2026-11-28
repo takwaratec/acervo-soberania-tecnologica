@@ -5,9 +5,15 @@ autores: Xinzhou Wang; Dali Cheng; Xianai Huang; Lulu Song; Wenli Gu; Xingyu Lia
 ano: 2020
 doi: 10.1186/s10086-020-01899-8
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido
+fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "_privado/fontes-academicas/2020-wang-moso-vapor-saturado/original.pdf"
+hash_sha256: "e73f4b50cd0faf10b4d268ce867fcef9ddabb17ce7a313196464e8013731a623"
+fonte_bytes: 2360308
+pacote_fonte_privado: "fontes-academicas/2020-wang-moso-vapor-saturado/original.pdf"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Vapor saturado em alta temperatura aplicado ao bambu moso
@@ -83,7 +89,15 @@ O estudo dialoga com modificação térmica de materiais lignocelulósicos, degr
 - Pressões de até 10 atm implicam requisitos industriais e de segurança não discutidos como implantação local.
 - O artigo não valida o processo Takwara; fornece parâmetros comparativos para uma futura matriz experimental.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza receita de vapor saturado** para outra espécie ou outra espessura: temperatura, tempo e
+  pressão condicionam o resultado.
+- **Não autoriza tratar a mudança de composição como ganho de durabilidade** — são desfechos distintos.
+- **Não autoriza escala industrial** — o ensaio é de laboratório, em corpos de prova.
+- **Não autoriza extrapolar para colmo com casca de outra procedência.**
+
+## 9. Inserção no estado da arte
 
 É uma referência central para tratamentos físicos com vapor saturado, pois demonstra que temperatura e tempo devem ser tratados como uma janela operacional, não como a premissa de que “mais calor é melhor”. No Acervo, conecta-se às fichas sobre vaporização, descasque e vapor, tratamento térmico integrado e caracterização mecânica. Pode orientar ensaios laboratoriais comparativos com espécies locais, preservando a separação entre evidência publicada e proposição tecnológica de Fabio.
 

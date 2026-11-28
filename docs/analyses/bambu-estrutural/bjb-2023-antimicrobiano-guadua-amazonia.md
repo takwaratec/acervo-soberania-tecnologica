@@ -33,6 +33,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2023-bjb-antimicrobiano-guadua-lynclarkiae/original.pdf"
+hash_sha256: "527685dbdff8ec3489effc87cb00c92d96b34e1ffef15dd6649aedebf2fe674f"
+fonte_bytes: 628586
+pacote_fonte_privado: "fontes-academicas/2023-bjb-antimicrobiano-guadua-lynclarkiae"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ficha Científica: Potencial Antimicrobiano de Extratos de Folhas e Colmos de um Bambu Nativo da Amazônia (Sola et al., 2023)
@@ -116,3 +122,15 @@ O artigo amplia o quadro de bioprospecção de bambus brasileiros — na esteira
 **Conexão TTR — analogia técnica:** bioprospecção de extratos de folhas e colmos de *Guadua* aff. *lynnclarkiae* com atividade antibacteriana in vitro relatada (CIM 1,55-6,25 mg/ml; CBM folhas 1,55-25 mg/ml), análoga à linha do pirolenhoso do Acervo (extratos de pirólise com atividade biocida relatada: Martins, 2017; Silva, 2011; Laroque, 2022; Embrapa, 2007) — ambas rotas de extração líquida de compostos bioativos da biomassa do bambu. A analogia é estritamente técnica (rota de aproveitamento de biomassa); a curadoria não endossa uso terapêutico.
 
 **Nota de proveniência:** ficha elaborada a partir da leitura integral do PDF (hash SHA-256 527685dbdff8ec3489effc87cb00c92d96b34e1ffef15dd6649aedebf2fe674f; 7 páginas), com extração integral de texto e metadados catalográficos preservados em documentação privada do acervo. DOI, ISSN e licença CC BY conferidos no próprio PDF. Nenhum dado foi acrescentado por inferência: informações ausentes da fonte estão registradas como "não declarado na fonte".
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar extrato de bambu como antimicrobiano de uso terapêutico.** O ensaio é de
+  potencial antimicrobiano in vitro, com extratos de folha e colmo — não é medicamento, nem
+  preservante de bambu.
+- **Não autoriza eficácia em colmo tratado.** Testar extrato contra microrganismo não mede proteção do
+  material em serviço.
+- **Não autoriza transpor a espécie nem a parte da planta**: o sujeito é um bambu nativo da Amazônia,
+  folha e colmo separados.
+- **Não autoriza conclusão sobre rendimento, custo ou escala** de extração.
+

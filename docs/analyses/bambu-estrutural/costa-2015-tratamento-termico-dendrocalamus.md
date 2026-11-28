@@ -6,6 +6,12 @@ identificador: ausente-na-fonte
 proveniencia: capa e folha de identificação conferidas no original integral
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/sem-identificador/2015-costa-tratamento-termico-dendrocalamus/original.pdf"
+hash_sha256: "c8e4519e1838066f06f45a2081bbec27909e7847c7fd37451ab903a2c3c53f2a"
+fonte_bytes: 1302062
+pacote_fonte_privado: "fontes-academicas/sem-identificador/2015-costa-tratamento-termico-dendrocalamus"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Tratamento térmico de *Dendrocalamus asper* para BLC — Costa (2015)
@@ -210,3 +216,15 @@ Tratamento térmico; *Dendrocalamus asper*; taliscas; Bambu Laminado Colado (BLC
 ---
 
 > **Revisão documental:** 14 de julho de 2026. Resultados, tabelas e conclusões confrontados com o original integral. A ausência de identificador persistente não impede a identificação deste trabalho acadêmico.
+
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza durabilidade de campo.** O que foi medido é propriedade após tratamento térmico em
+  laboratório, não desempenho em serviço.
+- **Não autoriza receita de tratamento** — temperatura e tempo condicionam o resultado, e o trabalho é
+  de um TCC com um lote.
+- **Não autoriza transferir para outra espécie de *Dendrocalamus*** nem para colmo com outro teor de
+  umidade inicial.
+- **Não autoriza conclusão sobre custo ou escala industrial do tratamento térmico.**
+
+

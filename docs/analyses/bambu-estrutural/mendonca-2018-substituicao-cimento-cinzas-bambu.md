@@ -13,7 +13,7 @@ doi: nao declarado na fonte
 identificador: 659cd786-f19e-4cd7-88d2-8977d7d2cfba
 endpoint_pdf: https://repositorio.ufpa.br/bitstreams/e70f5b3b-4fb4-4bd5-8c5e-9f830063d7bf/download
 pagina_registro: https://repositorio.ufpa.br/items/659cd786-f19e-4cd7-88d2-8977d7d2cfba
-hash_sha256: 65858cdc04b8
+hash_sha256: "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6"
 data_acesso: 2026-07-31
 licenca: a confirmar
 palavras_chave:
@@ -24,6 +24,12 @@ palavras_chave:
   - argamassa
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2018-mendonca-substituicao-cimento-cinzas-bambu/original.pdf"
+hash_sha256: "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6"
+fonte_bytes: 4365332
+pacote_fonte_privado: "fontes-academicas/2018-mendonca-substituicao-cimento-cinzas-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Dissertação (UFPA-PPGEC, 2018, orientador Alcebíades Negrão Macêdo) que investiga a substituição parcial do cimento Portland por cinzas de bambu. A cinza de colmo de *Bambusa vulgaris* calcinada a 600 °C obteve índice de desempenho com cimento Portland aos 28 dias superior ao exigido pela NBR 12653 (ABNT 2014), com ganho de resistência à compressão das argamassas entre 10 e 15% e consumo de hidróxido de cálcio mais expressivo com 10% de substituição (resumo, p. vi-vii).
@@ -78,9 +84,18 @@ Calcinação do colmo de *Bambusa vulgaris* a 600 °C; caracterização da cinza
 
 **Limitações:**
 - Escala laboratorial;
-- Uma única temperatura de calcinação (600 °C) e espécie (*B. vulgaris*).
+- Uma única espécie (*B. vulgaris*); três temperaturas de calcinação foram produzidas (500, 600 e 700 °C), com a de 600 °C escolhida para as dosagens por atender à NBR 12653.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza resistência de projeto.** O resultado é de traços e corpos de prova específicos, com
+  teor de substituição declarado.
+- **Não autoriza durabilidade nem vida útil** do composto com cinzas de bambu.
+- **Não autoriza extrapolar para outro tipo de cimento, outra cura ou outro bambu** (a cinza muda com a
+  espécie e a queima).
+- **Não autoriza conclusão sobre escala industrial** nem sobre custo.
+
+## 9. Inserção no estado da arte
 
 Complementa o eixo de resíduos e materiais do Acervo (compósito UFPA 2020, bioconcretos RMAT 2024, cinzas e biochar) e o fundamento técnico anterior à janela principal da Operação Bambu. Conexão TTR: **direta** (cinzas de bambu como material cimentício — linha de resíduos e materiais).
 

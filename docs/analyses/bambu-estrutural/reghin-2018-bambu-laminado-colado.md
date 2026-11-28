@@ -7,9 +7,14 @@ identificador: UEM, Mestrado em Engenharia Urbana
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2018-reghin-bambu-laminado-colado
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2018-reghin-bambu-laminado-colado/original.pdf"
+hash_sha256: "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a"
+fonte_bytes: 5553319
+pacote_fonte_privado: "fontes-academicas/2018-reghin-bambu-laminado-colado"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Produção e aceitação do bambu laminado colado no Noroeste do Paraná
@@ -55,7 +60,14 @@ Produz lâminas de *Dendrocalamus giganteus* coladas com PU à base de óleo de 
 
 A comparação com espécies de madeira contextualiza, mas não constitui equivalência normativa. A amostra, o processo manual e a ausência de envelhecimento acelerado limitam a generalização. MOE e MOR não foram medidos no estudo (insuficiência de taliscas usinadas); permanecem como lacuna.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza propriedade de projeto** para outro lote, outra espécie ou outro adesivo.
+- **Não autoriza durabilidade nem exposição externa** — o trabalho mede propriedade física e mecânica.
+- **Não autoriza aceitação de mercado** a partir da aceitação relatada no estudo.
+- **Não autoriza escala industrial** nem custo de produção.
+
+## 9. Inserção no estado da arte
 
 O estudo conecta desempenho do BLC e adoção sociotécnica, sendo útil tanto para materiais quanto para estruturação de cadeia produtiva regional.
 

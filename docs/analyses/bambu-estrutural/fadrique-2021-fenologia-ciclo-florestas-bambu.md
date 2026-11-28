@@ -27,6 +27,12 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 17
+fonte_lida: "fontes-documentais/2021-fadrique-fenologia-ciclo-bambu/original.pdf"
+hash_sha256: "a5c4fd7e91f7adf14492b674e83b9e1a2a46408fe8d38ec3b272c31c4b4c52c9"
+fonte_bytes: 10929702
+pacote_fonte_privado: "fontes-documentais/2021-fadrique-fenologia-ciclo-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # 1. Dados gerais
@@ -110,4 +116,15 @@ O estudo é pertinente para monitoramento ambiental e desenho de pesquisas, mas 
 # 9. Relações
 
 Relaciona-se a estudos de distribuição e ciclo de *Guadua*, distúrbio por bambu, fogo, fenologia amazônica e índices de vegetação por satélite (Griscom & Ashton, 2003, 2006; Smith & Nelson, 2011; Huete et al., 2006).
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza idade de florestas dominadas por bambu a partir de uma série curta.** O estudo cobre
+  anos de observação em uma área de ~200 km², no Parque Nacional Manu (Peru).
+- **Não autoriza transpor o ciclo para o bambu cultivado no Brasil** — outro gênero, outro clima, outra
+  escala.
+- **Não autoriza estimar produtividade madeireira** — mede fenologia e funcionamento, não biomassa
+  comercial.
+- **Não autoriza tratar os fluxos de carbono/gás como balanço fechado** sem a incerteza que o próprio
+  artigo declara.
 

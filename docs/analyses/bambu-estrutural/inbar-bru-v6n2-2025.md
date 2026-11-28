@@ -6,9 +6,14 @@ ano: 2025
 identificador_tecnico: Volume 6, issue 2, June 2025
 estado_documental: em-revisao-documental
 fonte_primaria: edição integral conferida
-pacote_fonte_privado: 2025-inbar-bamboo-rattan-update-v6n2
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2025-inbar-bamboo-rattan-update-v6n2/original.pdf"
+hash_sha256: "1d5294cb838eff68787db7f4adac509441ca2ce6649b27148dd273456a28bd6a"
+fonte_bytes: 16587975
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2025-inbar-bamboo-rattan-update-v6n2"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # *Bamboo and Rattan Update* — junho de 2025
@@ -48,3 +53,12 @@ Não transformar linguagem de comunicação institucional em comprovação de im
 Registro de periódico e instrumento de prospecção bibliográfica, fora da contagem de fichas científicas.
 
 **Referência documental:** INTERNATIONAL BAMBOO AND RATTAN ORGANIZATION. *Bamboo and Rattan Update*, v. 6, issue 2, June 2025.
+
+## 9. O que esta obra não autoriza concluir
+
+- **Não autoriza ler comunicação institucional como comprovação de impacto.** Os números de mercado e de
+  desenvolvimento do setor são da própria organização.
+- **Não autoriza citar os artigos que o boletim menciona** sem fichar o registro original de cada um.
+- **Não autoriza inferir política pública** dos países citados a partir do resumo do boletim.
+- **Não autoriza concluir sobre o Brasil**: o boletim é global e genérico por natureza.
+- **Não autoriza reutilização de imagens ou dados** — a licença da publicação não é presumida.
