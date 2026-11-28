@@ -15,7 +15,98 @@ nota_de_retificacao: >
   Estado declarado agora: em-revisao-documental.
 ---
 
-> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que
-> aparecia aqui foi retirada em 2026-11-28 por ordem do soberano: "nada de homologação interna;
-> o estado é em revisão documental". O texto retirado está preservado em
-> `../CORRECAO_FRONT_MATTER_20261128.json`. A homologação depende de leitura humana registrada.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
+
+# Bambu — espaço Naturalmente
+
+> **Em uma frase.** Um site comercial que vende construção em bambu nomeia o **sulfato de
+> cobre como o fungicida padrão** do tratamento, em 10.552 caracteres — e **não usa a palavra
+> "tóxico" uma única vez.**
+
+---
+
+## 1. O que o site diz sobre o preservante
+
+> "O produto mais utilizado para tratamento de bambu é o **Octoborato ou Pentaborato (Borax +
+> Ácido Bórico) como inseticida, e Sulfato de Cobre como fungicida**."
+
+**A frase é tecnicamente precisa:** o boro cobre o espectro de insetos, o cobre o de fungos. É
+a mesma divisão de funções que a tabela de Gauss 2020 registra e que o blog TCS também
+descreve.
+
+**E é exatamente por ser precisa que ela importa ao capítulo:** o site não está vendendo um
+produto errado — está nomeando, sem alarme, o fungicida que o capítulo examina.
+
+---
+
+## 2. A varredura — o que está ausente em 10.552 caracteres
+
+| Termo | Ocorrências |
+|---|---:|
+| "EPI" | **0** |
+| "luva" | **0** |
+| "máscara" | **0** |
+| "descarte" | **0** |
+| "resíduo" | **0** |
+| **"tóxic"** | **0** |
+
+**Seis termos ausentes em um texto sobre preservação química de bambu.**
+
+---
+
+## 3. O que o site diz de adequado — e diz
+
+> "**Tratamentos Paliativos** — O processo de cura ou 'tratamento paliativo' consiste na
+> secagem e diminuição da seiva (alimento dos insetos que atacam o bambu) contida no bambu.
+> **Não confundir com tratamento de imunização.**"
+
+> "• Cura na mata; • Imersão em água; • Cura pela ação do fogo;"
+
+> "**Métodos de Tratamento utilizando soluções preservativas:** • Capilaridade (ou substituição
+> de seiva); • Imersão em tanque com solução preservativa; • Boucherie modificado; • Difusão
+> vertical (Copão);"
+
+**A distinção entre cura (paliativa) e imunização (preservativa) está correta** e é uma
+confusão comum — o site a desfaz. **Também lista os métodos corretamente**, coincidindo com a
+literatura (Tiburtino et al. 2015; Espelho 2007).
+
+**Portanto: o site acerta a taxonomia e falha na segurança.** É o padrão que a frente
+encontrou nas três fontes informais — **competência técnica sobre o material, silêncio sobre
+o resíduo.**
+
+---
+
+## 4. Limitações
+
+1. **Sem autoria identificada e sem data** no texto extraído.
+2. **Site comercial:** há interesse econômico em apresentar o tratamento como solução. A ficha
+   registra a natureza e não trata o texto como fonte técnica primária.
+3. **Não dá proporção nem concentração** — é descritivo, não prescritivo. Das três fontes
+   informais, é a menos executável e a mais sintomática: **nomeia o cobre como padrão de
+   mercado.**
+4. **Licença não declarada.**
+
+---
+
+## 5. Por que esta ficha existe
+
+Porque estabelece o **padrão de mercado**: o sulfato de cobre não é receita de nicho — é o
+fungicida que um site comercial apresenta como o mais utilizado. E porque documenta que essa
+apresentação, feita a um cliente que vai construir ou comprar, **não inclui a palavra
+"tóxico", nem EPI, nem destino da solução.**
+
+---
+
+## Autoria, assistência e responsabilidade
+
+**Curadoria e responsabilidade:** Fabio Takwara.
+
+**Apoio de IA:** ferramenta de inteligência artificial foi utilizada para localizar e extrair
+o texto da fonte, estruturar a ficha, conferir citações contra o documento original, executar
+cálculos e apoiar a redação. **A seleção das fontes, o julgamento sobre o que a fonte autoriza
+afirmar e a responsabilidade pela versão publicada permanecem com o curador.**
+
+**Estado:** ficha em revisão documental. Não homologada.
