@@ -70,6 +70,10 @@ jobs:
             exit 2
           fi
           exit "$RC"
+      - name: Espelho de frentes íntegro (JSON válido, hash por arquivo)
+        # Já foi commitado manifesto com marcador de conflito dentro: JSON inválido que só aparece quando
+        # alguém lê. O espelho é derivado — conferir parseabilidade é o mínimo antes de confiar nele.
+        run: python3 tests/test_espelho_frentes.py
       - name: Gerador do pacote de auditoria (testes)
         # Instrumento testado so na funcao nao conta. Este passo roda os testes do gerador, inclusive
         # o que o executa contra as frentes reais quando o repo do acervo esta presente.
