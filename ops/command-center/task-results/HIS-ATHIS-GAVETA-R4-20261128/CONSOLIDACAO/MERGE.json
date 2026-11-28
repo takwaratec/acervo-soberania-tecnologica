@@ -1,0 +1,64 @@
+{
+ "pronto_para_merge": false,
+ "exigencias": [
+  {
+   "exigencia": "Toda ficha tem PDF custodiado",
+   "estado": "ATENDE",
+   "prova": "custodia/INVENTARIO_GAVETA.json — 50 custodiados de 97; 47 lacunas com motivo em custodia/LACUNAS_AQUISICAO.md"
+  },
+  {
+   "exigencia": "Todos os PDFs das fontes obtidas foram processados",
+   "estado": "ATENDE",
+   "prova": "estagio4/LOTE_GAVETA.json — 50 documentos, 7533 páginas, 50 obras com enumeração"
+  },
+  {
+   "exigencia": "Nenhuma ficha nasceu de resumo",
+   "estado": "ATENDE",
+   "prova": "fichas/BRIEF_FICHA.md + validar_fichas.py — cada achado preso a unidade e página, valor literal conferido"
+  },
+  {
+   "exigencia": "Gates G1–G9 do motor em zero",
+   "estado": "ATENDE",
+   "prova": "estagio7/lote_motor_v2/GATE.json — {'G1': 0, 'G2': 0, 'G3': 0, 'G4': 0, 'G5': 0, 'G6': 0, 'G7': 0, 'G8': 0, 'G9': 0}"
+  },
+  {
+   "exigencia": "Gate com estado de homologação",
+   "estado": "NÃO ATENDE",
+   "prova": "GATE.json diz estado=REVISAR readiness=NAO_READY — decidido por regra do motor, não por revisão pendente"
+  },
+  {
+   "exigencia": "Nenhuma unidade REVISAR com tipo numérico pendente",
+   "estado": "NÃO ATENDE",
+   "prova": "236 unidades REVISAR com tipo numérico — dívida acima do limiar de 20"
+  },
+  {
+   "exigencia": "Percentual sem registro",
+   "estado": "NÃO ATENDE",
+   "prova": "585 unidades aceitas com percentual não registrado como medida"
+  },
+  {
+   "exigencia": "Âncora de denominador verificada por máquina",
+   "estado": "NÃO ATENDE",
+   "prova": "104 âncoras fracas — o gate mede âncora textual, não vínculo semântico"
+  },
+  {
+   "exigencia": "Auditoria externa sem falha aberta",
+   "estado": "NÃO ATENDE",
+   "prova": "8 rodadas, 8 com falha — última rodada é a PECA_R5, sem parecer lido"
+  },
+  {
+   "exigencia": "Release 2 montado e homologado",
+   "estado": "NÃO ATENDE",
+   "prova": "Release 1 segue intocado; não existe pacote de Release 2 nem registro de homologação"
+  }
+ ],
+ "bloqueios": 6,
+ "conflitos": [],
+ "o_que_falta": [
+  "Revisar as unidades REVISAR com tipo numérico (dívida medida, acima do limiar).",
+  "Registrar ou redecidir os percentuais aceitos sem medida registrada.",
+  "Fechar as âncoras de denominador fracas ou declarar que ficam como limite do gate.",
+  "Ler o parecer da última rodada de auditoria da peça e as pendências que ela apontar.",
+  "Montar o pacote de Release 2 e submeter a homologação — Release 1 permanece histórico."
+ ]
+}

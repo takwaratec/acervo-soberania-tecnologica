@@ -1,0 +1,104 @@
+{
+ "gerado_por": "consolidar_corpus.py",
+ "obras": 50,
+ "paginas": 7533,
+ "unidades": 18176,
+ "decisoes": {
+  "ACEITA": 4222,
+  "REVISAR": 7601,
+  "EXCLUIDA": 6353
+ },
+ "medidas": {
+  "principais": 4222,
+  "adicionais": 301,
+  "total": 4523
+ },
+ "tipos": {
+  "CONTAGEM": 1600,
+  "SEM_NUMERO": 8701,
+  "NAO_MEDIDA": 6222,
+  "PERCENTUAL": 744,
+  "DECIMAL": 32,
+  "GRANDEZA": 772,
+  "DATA": 86,
+  "INTEIRO": 19
+ },
+ "revisar_por_tipo": {
+  "SEM_NUMERO": 7365,
+  "DECIMAL": 25,
+  "GRANDEZA": 31,
+  "CONTAGEM": 61,
+  "DATA": 56,
+  "PERCENTUAL": 43,
+  "INTEIRO": 15,
+  "NAO_MEDIDA": 5
+ },
+ "revisar_numerico": {
+  "total": 236,
+  "limiar": 20,
+  "amostra": [
+   "abreu-2025-habitacao-interesse-social:u0076",
+   "araujo-2019-assessoria-tecnica:u0040",
+   "barretto-2024-assessoria-tecnica:u0358",
+   "barretto-2024-assessoria-tecnica:u0430",
+   "barroso-2025-assessoria-tecnica:u0278",
+   "barroso-2025-assessoria-tecnica:u0321",
+   "barroso-2025-assessoria-tecnica:u0344",
+   "barroso-2025-assessoria-tecnica:u0377",
+   "barroso-2025-assessoria-tecnica:u0399",
+   "bastos-2023-athis:u0099"
+  ]
+ },
+ "fichas": {
+  "obras_com_ficha": 50,
+  "quantitativos": 1497,
+  "qualitativos": 1037,
+  "citacoes": 2534,
+  "problemas": 0,
+  "riscos": 104
+ },
+ "fila_do_valor": {
+  "fila_valor": {
+   "registros": 1313,
+   "fonte": "FILA_VALOR.json",
+   "script": "corrigir_valor_r4.py (unidades ACEITA sem número da medida com 2+ números no trecho)"
+  },
+  "anotacoes": {
+   "rodada1": {
+    "arquivos": 34,
+    "linhas": 820
+   },
+   "rodada2": {
+    "arquivos": 14,
+    "linhas": 493
+   },
+   "total": 1313,
+   "ids_unicos": 1313,
+   "cobrem_a_fila": 1313
+  },
+  "desfecho": {
+   "aceitas": 1188,
+   "revisar": 123,
+   "excluidas": 2,
+   "anotacoes_com_valor": 1190,
+   "anotacoes_descartadas_com_motivo": 123
+  }
+ },
+ "auditorias": {
+  "rodadas": 8,
+  "falhas": 8
+ },
+ "sincronia_topo": {
+  "unidades": 18176,
+  "divergentes": 0,
+  "criterio": "campos de topo (valor, variavel, unidade_de_medida, denominador) iguais ao valor_tipado",
+  "script": "sincronizar_topo.py --check",
+  "amostra": []
+ },
+ "conflitos_entre_artefatos": [],
+ "fontes": {
+  "GATE.json": "7fbf0e2e09573227666689dd5fad2fe301caf617c2815da79a9ee583f3dcba88",
+  "LOTE_GAVETA.json": "a412ebc88e842ba077e63c1c2aa31a1b4f67c1a730a60ef8b4d307409878739f",
+  "CONFERENCIA_FICHAS.json": "6e7ab0ae23052481c98cc36f60af8e545905f2c7f5ca3da7706722e889ca4524"
+ }
+}

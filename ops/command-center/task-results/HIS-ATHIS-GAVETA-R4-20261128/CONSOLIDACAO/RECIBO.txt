@@ -1,0 +1,11 @@
+RECIBO — CONSOLIDAÇÃO DO CORPUS HIS/ATHIS
+arquivo: CONSOLIDACAO_HIS_ATHIS.html
+sha256: 9a2b6a1f4490340a470e83acb72467512124a795792bfa94e25b8e95e99b69ff
+bytes: 26753
+abas: 4 | células com data-l: 89/89 | gate do molde: 8/8 conformes
+medição em navegador: 1280px barra 54px em linha única, folga +32px, overflow 0 | 390px barra 46px, overflow 0
+corpus medido: 50 obras | 7533 páginas | 18176 unidades
+  decisões {'ACEITA': 4222, 'REVISAR': 7601, 'EXCLUIDA': 6353} | medidas 4523 (4222+301)
+  fichas 50 | 1497 quant | 1037 qual | 2534 citações | 0 problemas
+  conflitos entre artefatos: 0
+merge: pronto=False | 10 exigências | 6 em aberto

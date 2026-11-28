@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corpus HIS/ATHIS consolidado — 1.497 achados com página, 6 exigências antes do merge</title>
+<meta name="description" content="Consolidação do corpus HIS/ATHIS: 50 obras lidas, medidas com página, e as exigências que faltam para o merge do Release 2.">
+<style>
+
+:root{
+  --bg:#f7f6f2; --bg2:#efeee8; --card:#fff; --ink:#1d1c1a; --ink2:#57544d;
+  --line:#d9d6cc; --accent:#1f5f4e; --accent-l:#2b7f68; --accent-d:#14453a;
+  --warn:#8a4b12; --warn-bg:#fdf3e6; --danger:#8c2b1e; --danger-bg:#fceeec;
+  --ok:#1f5f4e; --ok-bg:#eaf4ef;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans",Arial,sans-serif;
+  font-feature-settings:"kern" 1}
+header.top{background:var(--accent-d);color:#f2f0ea;padding:26px 22px 20px;border-bottom:4px solid var(--accent-l)}
+header.top .kicker{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;
+  text-transform:uppercase;color:#9fc9bb;margin-bottom:10px}
+header.top h1{margin:0 0 8px;font-size:29px;line-height:1.2;font-weight:650;letter-spacing:-.01em}
+header.top .sub{margin:0;color:#cfd8d3;font-size:16px;max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;align-items:flex-start}
+.chip{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.22);color:#e8efe9;
+  padding:4px 10px;border-radius:999px;font:600 12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;
+  white-space:nowrap}
+.chip--gold{background:#e8d7a8;border-color:#c9b478;color:#3d2f0d}
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg2);border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:10px 12px}
+nav.tabs button{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+  font:600 12.5px/1.25 inherit;padding:8px 6px;border-radius:8px;cursor:pointer;text-align:center;
+  overflow-wrap:anywhere;hyphens:auto}
+nav.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+main{max-width:1080px;margin:0 auto;padding:0 20px 80px}
+/* A folga acima da barra NAO e numero: e a altura medida por molde.js em --barra-h,
+   mais 20px de respiro. Numero fixo funciona ate a peca passar de N abas — a proxima sempre passa. */
+section[role="tabpanel"]{display:none;scroll-margin-top:calc(var(--barra-h,168px) + 20px)}
+section[role="tabpanel"].active{display:block;animation:fade .18s ease}
+@keyframes fade{from{opacity:.4}to{opacity:1}}
+h2{font-size:25px;line-height:1.25;margin:32px 0 6px;letter-spacing:-.01em}
+h2 .num{display:inline-block;background:var(--accent);color:#fff;font:700 13px/1 ui-monospace,Menlo,monospace;
+  padding:5px 8px;border-radius:6px;margin-right:10px;vertical-align:3px}
+h3{font-size:19.5px;margin:30px 0 8px;color:var(--accent-d);letter-spacing:-.005em}
+h4{font-size:16.5px;margin:22px 0 6px;color:var(--ink)}
+p{margin:11px 0}
+ul,ol{margin:11px 0 11px 22px;padding:0}
+li{margin:5px 0}
+hr.sep{border:0;border-top:1px solid var(--line);margin:30px 0}
+em{font-style:italic}
+code{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg2);
+  padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+blockquote{margin:16px 0;padding:13px 17px;background:var(--bg2);border-left:3px solid var(--accent-l);
+  border-radius:0 8px 8px 0;color:var(--ink2);font-size:16px}
+.tabwrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:9px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bg2);font-weight:650;font-size:13px;letter-spacing:.02em;
+  position:sticky;top:0}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:#fbfaf7}
+.note,.okbox,.danger{margin:18px 0;padding:14px 17px;border-radius:9px;font-size:15.5px;line-height:1.55}
+.note{background:var(--warn-bg);border:1px solid #e6c9a4;border-left:4px solid var(--warn)}
+.note>strong:first-child{display:block;color:var(--warn);margin-bottom:4px}
+.okbox{background:var(--ok-bg);border:1px solid #bcdccd;border-left:4px solid var(--ok)}
+.okbox>strong:first-child{display:block;color:var(--accent-d);margin-bottom:4px}
+.danger{background:var(--danger-bg);border:1px solid #e8bdb6;border-left:4px solid var(--danger)}
+.danger>strong:first-child{display:block;color:var(--danger);margin-bottom:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 16px}
+.kpi .n{font:700 27px/1.05 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent-d);
+  letter-spacing:-.02em;overflow-wrap:anywhere}
+.kpi .l{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--ink2);margin-top:7px;
+  line-height:1.35}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+.card h4{margin-top:0}
+.card .tag{font:600 11.5px/1 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--accent-l)}
+.page-nav{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:20px;
+  border-top:1px solid var(--line)}
+.page-nav a,.page-nav span{font:600 14px/1.3 inherit;padding:11px 15px;border-radius:9px;
+  border:1px solid var(--line);background:var(--card);color:var(--accent);text-decoration:none}
+.page-nav span{color:#a9a59b;background:transparent;border-color:transparent}
+footer.rodape{margin:40px 0 0;padding:18px 0 0;border-top:1px solid var(--line);
+  font-size:13px;color:var(--ink2);line-height:1.6}
+.meta{font:600 12.5px/1.4 ui-monospace,Menlo,monospace;color:var(--ink2);letter-spacing:.01em;
+  margin:0 0 14px}
+@media(max-width:1000px){nav.tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){
+  body{font-size:16px;line-height:1.6}
+  header.top{padding:20px 16px 16px}
+  header.top h1{font-size:22px;line-height:1.32}
+  header.top .sub{font-size:14.5px}
+  /* Uma linha que rola de lado. Empilhar em 3 colunas fazia a barra crescer com o numero de
+     abas: 12 abas = 131px, 19 = 223px (26% da tela), e o titulo ficava atras dela.
+     Linha unica mantem a altura constante e devolve a tela ao texto. */
+  nav.tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    padding:6px;gap:6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  nav.tabs button{flex:0 0 auto;white-space:nowrap;font-size:12px;padding:8px 11px;
+    line-height:1.2;letter-spacing:-.01em;overflow-wrap:normal;hyphens:none}
+  main{padding:0 15px 70px}
+  h2{font-size:21px;margin-top:24px}
+  h3{font-size:17.5px}
+  .tabwrap{overflow-x:visible;border:0;background:transparent}
+  table{min-width:0;display:block;font-size:14.5px}
+  thead{display:none}
+  tbody,tr,td{display:block;width:100%}
+  tr{background:var(--card);border:1px solid var(--line);border-radius:9px;margin-bottom:10px;padding:4px 0}
+  tbody tr:nth-child(even){background:var(--card)}
+  td{border:0;padding:7px 13px;display:block}
+  td>*{display:inline}
+  td::before{content:attr(data-l);display:block;font:600 11.5px/1.45 ui-monospace,Menlo,monospace;
+    color:var(--ink2);text-transform:uppercase;letter-spacing:.05em;overflow-wrap:anywhere;margin-bottom:3px}
+  td code{overflow-wrap:anywhere;word-break:break-word}
+  th{position:static}
+  .page-nav{flex-direction:column}
+}
+@media(max-width:420px){
+  header.top h1{font-size:19.5px}
+  .kpi .n{font-size:23px}
+}
+@media print{
+  nav.tabs,.page-nav{display:none}
+  section[role="tabpanel"]{display:block !important;page-break-after:always}
+  section[role="tabpanel"]:last-child{page-break-after:auto}
+  header.top{background:#fff;color:#000;border-bottom:2px solid #000}
+  header.top h1,header.top .sub{color:#000}
+  .chip{background:#eee;color:#000;border-color:#999}
+  a{color:#000}
+  .tabwrap{overflow:visible}
+  table{min-width:0}
+}
+
+:root{--accent:#24476b;--accent-l:#31618f;--accent-d:#16304a}
+nav.tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* coluna de estado curta: "NÃO ATENDE" quebrava em duas linhas e atrapalhava a varredura vertical */
+td[data-l="Estado"]{white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="kicker">ACERVO · GAVETA HIS/ATHIS · CONSOLIDAÇÃO PARA OS ARTIGOS</div>
+  <h1>Corpus consolidado,<br>merge ainda não</h1>
+  <p class="sub">50 obras lidas integralmente, 18.176 unidades decididas,
+  4.523 medidas com página. O merge do Release 2 tem 6 exigências em aberto —
+  e elas estão nomeadas aqui, com o arquivo que prova cada estado.</p>
+  <div class="chips">
+    <span class="chip chip--gold">MERGE · NÃO PRONTO</span>
+    <span class="chip">50 obras</span>
+    <span class="chip">4.523 medidas</span>
+    <span class="chip">2.534 citações conferidas</span>
+    <span class="chip">8 rodadas de auditoria</span>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Páginas"><button type="button" role="tab" data-tab="c-1" aria-controls="c-1" aria-selected="true" tabindex="0">O corpus</button><button type="button" role="tab" data-tab="c-2" aria-controls="c-2" aria-selected="false" tabindex="-1">O que está fora</button><button type="button" role="tab" data-tab="c-3" aria-controls="c-3" aria-selected="false" tabindex="-1">Exigências do merge</button><button type="button" role="tab" data-tab="c-4" aria-controls="c-4" aria-selected="false" tabindex="-1">Próximos passos</button></nav>
+<main>
+<section role="tabpanel" id="c-1" aria-labelledby="h-c-1" class='active'>
+  <h2 id="h-c-1"><span class="num">01</span>O corpus consolidado</h2>
+  <p class="meta">medição, não homologação · cada número vem de arquivo indicado</p>
+
+  <p>O corpus está fechado como <strong>corpo de leitura</strong>: 50 obras custodiadas,
+  7.533 páginas lidas, 18.176 unidades de texto decididas uma a uma. O que ele
+  sustenta hoje são <strong>4.523 medidas</strong> — 4.222
+  principais e 301 segundas medidas na mesma unidade — e
+  <strong>2.534 citações</strong> distribuídas em 50 fichas, com
+  <strong>0 problemas</strong> de conferência.</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">50</div><div class="l">obras lidas</div></div>
+    <div class="kpi"><div class="n">4.222</div><div class="l">unidades aceitas</div></div>
+    <div class="kpi"><div class="n">4.523</div><div class="l">medidas registradas</div></div>
+    <div class="kpi"><div class="n">2.534</div><div class="l">citações nas fichas</div></div>
+    <div class="kpi"><div class="n">0</div><div class="l">citações reprovadas</div></div>
+  </div>
+
+  <h3>As três decisões</h3>
+  <div class="tabwrap"><table><thead><tr><th>Decisão</th><th>Unidades</th><th>O que significa</th></tr></thead><tbody><tr><td data-l="Decisão">ACEITA</td><td data-l="Unidades">4.222</td><td data-l="O que significa">A unidade tem medida com número literal, variável e unidade conferidos no trecho.</td></tr><tr><td data-l="Decisão">EXCLUIDA</td><td data-l="Unidades">6.353</td><td data-l="O que significa">Não é medida: lei, artigo, página, ou percentual sem universo declarado. O motivo fica gravado.</td></tr><tr><td data-l="Decisão">REVISAR</td><td data-l="Unidades">7.601</td><td data-l="O que significa">Prosa sem número ou número cujo papel não foi identificado. Fora do corpus aceito, contado aqui.</td></tr></tbody></table></div>
+
+  <h3>Os números que importam para escrever</h3>
+  <ul>
+    <li><strong>1.497 achados quantitativos</strong> prontos para sustentar artigo, cada um
+    com obra, página e valor literal.</li>
+    <li><strong>1.037 achados qualitativos</strong> — conceito, norma, relato — igualmente
+    presos a página.</li>
+    <li><strong>0 citações reprovadas</strong> na conferência automática: nenhuma afirmação de
+    ficha está sem valor no trecho citado.</li>
+    <li><strong>104 riscos declarados</strong>: âncoras de denominador que a máquina confere como
+    texto, não como vínculo semântico. Estão listados, não escondidos.</li>
+  </ul>
+
+  <h3>O que a consolidação verificou entre os artefatos</h3>
+  <div class="okbox"><strong>Sem conflito</strong>
+  GATE, lote, enumerações e fichas concordam em unidade de contagem: 18.176 unidades, 50 obras, 7.533 páginas, 0 divergências de topo em 18.176 unidades.</div>
+
+  <h3>Distribuição por tipo de unidade</h3>
+  <div class="tabwrap"><table><thead><tr><th>Tipo</th><th>Unidades</th></tr></thead><tbody><tr><td data-l="Tipo">SEM_NUMERO</td><td data-l="Unidades">8.701</td></tr><tr><td data-l="Tipo">NAO_MEDIDA</td><td data-l="Unidades">6.222</td></tr><tr><td data-l="Tipo">CONTAGEM</td><td data-l="Unidades">1.600</td></tr><tr><td data-l="Tipo">GRANDEZA</td><td data-l="Unidades">772</td></tr><tr><td data-l="Tipo">PERCENTUAL</td><td data-l="Unidades">744</td></tr><tr><td data-l="Tipo">DATA</td><td data-l="Unidades">86</td></tr><tr><td data-l="Tipo">DECIMAL</td><td data-l="Unidades">32</td></tr><tr><td data-l="Tipo">INTEIRO</td><td data-l="Unidades">19</td></tr></tbody></table></div>
+</section><section role="tabpanel" id="c-2" aria-labelledby="h-c-2">
+  <h2 id="h-c-2"><span class="num">02</span>O que ficou fora do corpus</h2>
+  <p class="meta">exclusão com motivo · revisão com número</p>
+
+  <p>Publicar o que entrou sem medir o que ficou fora é o que produz corpus que parece maior do que é. Esta é a
+  composição do que não entrou.</p>
+
+  <h3>Unidades em revisão, por tipo</h3>
+  <div class="tabwrap"><table><thead><tr><th>Tipo da unidade em revisão</th><th>Unidades</th><th>Onde olhar</th></tr></thead><tbody><tr><td data-l="Tipo da unidade em revisão">SEM_NUMERO</td><td data-l="Unidades">7.365</td><td data-l="Onde olhar">prosa, capa, agradecimento, referência — não é medida</td></tr><tr><td data-l="Tipo da unidade em revisão">CONTAGEM</td><td data-l="Unidades">61</td><td data-l="Onde olhar">tem número: é aqui que pode haver medida não recolhida</td></tr><tr><td data-l="Tipo da unidade em revisão">DATA</td><td data-l="Unidades">56</td><td data-l="Onde olhar">tem número: é aqui que pode haver medida não recolhida</td></tr><tr><td data-l="Tipo da unidade em revisão">PERCENTUAL</td><td data-l="Unidades">43</td><td data-l="Onde olhar">tem número: é aqui que pode haver medida não recolhida</td></tr><tr><td data-l="Tipo da unidade em revisão">GRANDEZA</td><td data-l="Unidades">31</td><td data-l="Onde olhar">tem número: é aqui que pode haver medida não recolhida</td></tr><tr><td data-l="Tipo da unidade em revisão">DECIMAL</td><td data-l="Unidades">25</td><td data-l="Onde olhar">tem número: é aqui que pode haver medida não recolhida</td></tr><tr><td data-l="Tipo da unidade em revisão">INTEIRO</td><td data-l="Unidades">15</td><td data-l="Onde olhar">tem número: é aqui que pode haver medida não recolhida</td></tr><tr><td data-l="Tipo da unidade em revisão">NAO_MEDIDA</td><td data-l="Unidades">5</td><td data-l="Onde olhar">tem número: é aqui que pode haver medida não recolhida</td></tr></tbody></table></div>
+
+  <p>Das <strong>7.601</strong> unidades em revisão,
+  <strong>7.365</strong> são prosa sem número — capa, agradecimento, referência,
+  argumento. As demais <strong>236</strong> têm número no texto e não tiveram
+  o papel identificado: é onde pode haver medida não recolhida, e é a dívida medida desta consolidação.</p>
+
+  <div class="danger"><strong>Dívida declarada, não resolvida</strong>
+  As 236 unidades com número em revisão não foram lidas de novo nesta
+  consolidação. Elas estão listadas em <code>CORPUS.json</code> com amostra nominal, e o corpus não as conta como
+  medida.</div>
+
+  <h3>O que nunca vai entrar</h3>
+  <ul>
+    <li><strong>47 obras localizadas sem PDF custodiado</strong> — sem binário não há extração; a lista nominal
+    está no registro de lacunas, com o motivo de cada falha.</li>
+    <li><strong>9 arquivos em quarentena</strong> — 6 páginas que se declaravam PDF e eram HTML, 2 PDFs de outra
+    obra, 1 danificado.</li>
+    <li><strong>Percentual sem universo</strong> — o texto dá a fração e não dá o total de que ela é fração;
+    entra como excluída com motivo, não como medida.</li>
+  </ul>
+</section><section role="tabpanel" id="c-3" aria-labelledby="h-c-3">
+  <h2 id="h-c-3"><span class="num">03</span>Exigências do merge</h2>
+  <p class="meta">10 exigências · 4 atendidas · 6 em aberto</p>
+
+  <p>O merge do Release 2 não é decisão desta peça: é verificação. Abaixo, cada exigência declarada antes do
+  trabalho, o estado medido hoje e o arquivo que prova o estado.</p>
+
+  <div class="tabwrap"><table><thead><tr><th>Exigência</th><th>Estado</th><th>Prova</th></tr></thead><tbody><tr><td data-l="Exigência">Toda ficha tem PDF custodiado</td><td data-l="Estado"><strong style='color:#1f5f4e'>ATENDE</strong></td><td data-l="Prova">custodia/INVENTARIO_GAVETA.json — 50 custodiados de 97; 47 lacunas com motivo em custodia/LACUNAS_AQUISICAO.md</td></tr><tr><td data-l="Exigência">Todos os PDFs das fontes obtidas foram processados</td><td data-l="Estado"><strong style='color:#1f5f4e'>ATENDE</strong></td><td data-l="Prova">estagio4/LOTE_GAVETA.json — 50 documentos, 7533 páginas, 50 obras com enumeração</td></tr><tr><td data-l="Exigência">Nenhuma ficha nasceu de resumo</td><td data-l="Estado"><strong style='color:#1f5f4e'>ATENDE</strong></td><td data-l="Prova">fichas/BRIEF_FICHA.md + validar_fichas.py — cada achado preso a unidade e página, valor literal conferido</td></tr><tr><td data-l="Exigência">Gates G1–G9 do motor em zero</td><td data-l="Estado"><strong style='color:#1f5f4e'>ATENDE</strong></td><td data-l="Prova">estagio7/lote_motor_v2/GATE.json — {&#x27;G1&#x27;: 0, &#x27;G2&#x27;: 0, &#x27;G3&#x27;: 0, &#x27;G4&#x27;: 0, &#x27;G5&#x27;: 0, &#x27;G6&#x27;: 0, &#x27;G7&#x27;: 0, &#x27;G8&#x27;: 0, &#x27;G9&#x27;: 0}</td></tr><tr><td data-l="Exigência">Gate com estado de homologação</td><td data-l="Estado"><strong style='color:#a0362b'>NÃO ATENDE</strong></td><td data-l="Prova">GATE.json diz estado=REVISAR readiness=NAO_READY — decidido por regra do motor, não por revisão pendente</td></tr><tr><td data-l="Exigência">Nenhuma unidade REVISAR com tipo numérico pendente</td><td data-l="Estado"><strong style='color:#a0362b'>NÃO ATENDE</strong></td><td data-l="Prova">236 unidades REVISAR com tipo numérico — dívida acima do limiar de 20</td></tr><tr><td data-l="Exigência">Percentual sem registro</td><td data-l="Estado"><strong style='color:#a0362b'>NÃO ATENDE</strong></td><td data-l="Prova">585 unidades aceitas com percentual não registrado como medida</td></tr><tr><td data-l="Exigência">Âncora de denominador verificada por máquina</td><td data-l="Estado"><strong style='color:#a0362b'>NÃO ATENDE</strong></td><td data-l="Prova">104 âncoras fracas — o gate mede âncora textual, não vínculo semântico</td></tr><tr><td data-l="Exigência">Auditoria externa sem falha aberta</td><td data-l="Estado"><strong style='color:#a0362b'>NÃO ATENDE</strong></td><td data-l="Prova">8 rodadas, 8 com falha — última rodada é a PECA_R5, sem parecer lido</td></tr><tr><td data-l="Exigência">Release 2 montado e homologado</td><td data-l="Estado"><strong style='color:#a0362b'>NÃO ATENDE</strong></td><td data-l="Prova">Release 1 segue intocado; não existe pacote de Release 2 nem registro de homologação</td></tr></tbody></table></div>
+
+  <div class="danger"><strong>NÃO PRONTO para merge</strong>
+  6 exigências em aberto e 0 conflitos entre artefatos. O corpus pode sustentar
+  os artigos — 1.497 achados quantitativos com página —, mas o corpus ainda não está
+  homologado como Release 2.</div>
+</section><section role="tabpanel" id="c-4" aria-labelledby="h-c-4">
+  <h2 id="h-c-4"><span class="num">04</span>O caminho até o Release 2</h2>
+  <p class="meta">na ordem em que destrava o seguinte</p>
+
+  <div class="tabwrap"><table><thead><tr><th>Ordem</th><th>O que fazer</th></tr></thead><tbody><tr><td data-l="Ordem">1</td><td data-l="O que fazer">Revisar as unidades REVISAR com tipo numérico (dívida medida, acima do limiar).</td></tr><tr><td data-l="Ordem">2</td><td data-l="O que fazer">Registrar ou redecidir os percentuais aceitos sem medida registrada.</td></tr><tr><td data-l="Ordem">3</td><td data-l="O que fazer">Fechar as âncoras de denominador fracas ou declarar que ficam como limite do gate.</td></tr><tr><td data-l="Ordem">4</td><td data-l="O que fazer">Ler o parecer da última rodada de auditoria da peça e as pendências que ela apontar.</td></tr><tr><td data-l="Ordem">5</td><td data-l="O que fazer">Montar o pacote de Release 2 e submeter a homologação — Release 1 permanece histórico.</td></tr></tbody></table></div>
+
+  <h3>O que já se pode escrever agora</h3>
+  <p>Os artigos podem começar pelo material que já tem régua fechada: os <strong>1.497</strong>
+  achados quantitativos e os <strong>1.037</strong> qualitativos das
+  50 fichas, todos com obra, página e valor conferido. O que não pode entrar em artigo é
+  número que não passou por essa régua — e a seção 02 diz quantos são.</p>
+
+  <div class="note"><strong>Regra que vale para os artigos</strong>
+  Toda afirmação numérica publicada sai de uma ficha; toda ficha aponta para uma unidade; toda unidade aponta
+  para uma página de um PDF custodiado. Se um número não tem esse caminho, ele não entra — nem como estimativa,
+  nem como "aproximadamente".</div>
+
+  <div class="okbox"><strong>O que este documento não faz</strong>
+  Não homologa o corpus, não libera Release 2 e não decide pertinência temática. Ele mede o que existe e o que
+  falta, com o arquivo ao lado de cada número.</div>
+</section>
+<footer class="rodape">
+  <p><strong>Proveniência.</strong> Todos os números desta página foram lidos por programa de
+  <code>CONSOLIDACAO/CORPUS.json</code> e <code>CONSOLIDACAO/MERGE.json</code>, gerados por
+  <code>consolidar_corpus.py</code> a partir do gate, do lote, das enumerações e das fichas.</p>
+  <p><strong>Estado.</strong> Release 1 segue intacto como histórico. Este documento não homologa o corpus nem
+  abre Release 2.</p>
+</footer>
+</main>
+<script>
+
+/* molde.js — mecânica de abas do molde científico.
+
+   A altura da barra NÃO é constante: depende de quantas abas existem, da largura da tela e do
+   tamanho da fonte. Por isso ela é MEDIDA e publicada em --barra-h, e o CSS usa essa medida no
+   scroll-margin-top. Enquanto a folga for número escrito à mão, o molde funciona até a peça
+   passar de N abas — e a próxima sempre passa.
+
+   Medido em 2026-11-20, viewport de 390px, na peça real:
+     12 abas -> barra de 131px, scroll-margin fixo de 210px, folga de +24px
+     19 abas -> barra de 223px, scroll-margin fixo de 210px, folga de -13px (título atrás da barra)
+   É por isso que a folga não pode ser número: ela é a barra + respiro.
+*/
+(function(){
+  var nav = document.querySelector('nav.tabs');
+  if(!nav){ return; }
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section[role="tabpanel"]'));
+  var botoes = Array.prototype.slice.call(nav.querySelectorAll('button[data-tab]'));
+  var TABS = botoes.map(function(b){ return b.getAttribute('data-tab'); });
+
+  function medirBarra(){
+    var h = Math.ceil(nav.getBoundingClientRect().height);
+    if(h > 0){ document.documentElement.style.setProperty('--barra-h', h + 'px'); }
+    return h;
+  }
+
+  function abrir(id, push){
+    var alvo = document.getElementById(id);
+    if(!alvo){ return; }
+    secs.forEach(function(s){ s.classList.toggle('active', s.id===id); });
+    var ativa = null;
+    botoes.forEach(function(b){
+      var on = b.getAttribute('data-tab')===id;
+      b.setAttribute('aria-selected', on ? 'true':'false');
+      b.setAttribute('tabindex', on ? '0':'-1');
+      if(on){ b.setAttribute('aria-current','page'); ativa = b; }
+      else { b.removeAttribute('aria-current'); }
+    });
+    medirBarra();
+    /* No celular a barra é uma linha que rola de lado: a aba ativa tem de ficar à vista,
+       sem arrastar a página junto (block:'nearest'). */
+    if(ativa && nav.scrollWidth > nav.clientWidth + 1){
+      try { ativa.scrollIntoView({block:'nearest', inline:'center'}); } catch(e){}
+    }
+    if(push){
+      /* replaceState em vez de location.hash: o hash deixaria o NAVEGADOR posicionar a seção
+         respeitando o scroll-margin, e em seguida o scrollTo(0,0) desfaria — dois donos da
+         mesma rolagem. Aqui há um dono só. O scroll-margin continua valendo para quem abre a
+         peça já com #seção na URL, que é o caso que o navegador posiciona sozinho. */
+      if(history.replaceState){ history.replaceState(null, '', '#' + id); }
+      else { location.hash = id; }
+    }
+    requestAnimationFrame(function(){ window.scrollTo(0,0); });
+  }
+
+  nav.addEventListener('click', function(ev){
+    var b = ev.target.closest ? ev.target.closest('button[data-tab]') : null;
+    if(b){ abrir(b.getAttribute('data-tab'), true); }
+  });
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+    if(a){
+      var id = a.getAttribute('href').slice(1);
+      if(document.getElementById(id)){ ev.preventDefault(); abrir(id, true); }
+    }
+  });
+  window.addEventListener('hashchange', function(){
+    abrir((location.hash||'').slice(1) || TABS[0], false);
+  });
+  window.addEventListener('pageshow', function(){
+    abrir((location.hash||'').slice(1) || TABS[0], false);
+  });
+
+  /* a altura muda com resize, com rotação de tela, com fonte que carrega depois e com aba
+     que muda de rótulo — medir uma vez no load não basta */
+  window.addEventListener('resize', medirBarra);
+  window.addEventListener('orientationchange', function(){ setTimeout(medirBarra, 60); });
+  if(window.ResizeObserver){ new ResizeObserver(medirBarra).observe(nav); }
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(medirBarra); }
+
+  function iniciar(){
+    abrir((location.hash||'').slice(1) || TABS[0], false);
+    medirBarra();
+  }
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', iniciar);
+  } else { iniciar(); }
+})();
+
+</script>
+</body>
+</html>
