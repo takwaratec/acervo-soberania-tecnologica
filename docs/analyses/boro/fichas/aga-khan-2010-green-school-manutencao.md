@@ -105,3 +105,17 @@ relatório de 2010, e — pelo FAQ do construtor (IBUKU, ficha própria) — man
 
 **Referência ABNT:** SHIM, Brigitte. *2010 On Site Review Report — Green School,
 Bali, Indonesia*. Aga Khan Award for Architecture, 2010. (3663.IDA).
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o tratamento foi verificado.** O parágrafo é descritivo ("extensively treated
+  using an organic Borax compound"), sem retenção medida, concentração de banho nem análise do bambu.
+  Não há um único número de química nesta fonte.
+- **Não autoriza taxa nem intervalo de substituição do bambu.** "Selective replacement is anticipated"
+  não define quanto nem quando.
+- **Não autoriza periodicidade de vistoria.** Diz que haverá exames visuais por engenheiros, **sem
+  prazo**. Qualquer "a cada X anos" nesta obra é invenção.
+- **Não autoriza os 20 anos como desempenho observado.** É "based on conservative estimates", num
+  relatório de 2010 sobre obra de 2007 — **três** anos de uso, não vinte.
+- **Não autoriza afirmar retenção ou lixiviação de boro ao longo da vida útil**, nem a manutenção
+  "cosmética a cada 2 a 4 anos": esse dado é de outra fonte (FAQ/IBU), não do relatório do prêmio.
+

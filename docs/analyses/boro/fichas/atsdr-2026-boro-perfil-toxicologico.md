@@ -110,3 +110,18 @@ Traz o único MRL de **inalação** desta gaveta.
 
 **Referência ABNT:** AGENCY FOR TOXIC SUBSTANCES AND DISEASE REGISTRY. *Toxicological
 Profile for Boron*. Atlanta: ATSDR, 2026. (TP-26).
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza citar 0,01 mg/m³ como MRL.** A própria fonte se contradiz: o valor formal é **0,3
+  mg/m³** (pp. 13 e 15) e a p. 16 chama 0,01 de "acute-duration inhalation MRL". Não se pode citar
+  nenhum dos dois como valor pacificado, e o banco intermediário é declarado **inadequado** na
+  mesma página.
+- **Não autoriza usar MRL como limite ocupacional, de água, de solo ou de limpeza.** O perfil diz,
+  literalmente, que MRLs "are not intended to define clean-up or action levels" (p. 198).
+- **Não autoriza MRL crônico**, oral nem inalatório: "A chronic-duration oral MRL … was not derived"
+  (p. 21), e não há estudo animal crônico por inalação.
+- **Não autoriza MRL dérmico:** "Appropriate methodology does not exist to develop MRLs for dermal
+  exposure" (p. 13).
+- **Não autoriza transpor os achados de trabalhadores de fábrica de boro para oficina de bambu.** O
+  sujeito das exposições humanas é a indústria de boro, não o tratamento de colmo.
+

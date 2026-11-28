@@ -109,3 +109,17 @@ no documento do próprio setor.**
 **Referência ABNT:** VAN DER LUGT, Pablo; KING, Charlotte. *Bamboo in the Circular
 Economy: The potential of bamboo in a zero-waste, low-carbon future*. Pequim:
 INBAR, 2019. (Policy Synthesis Report 6).
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o INBAR considera o boro seguro.** Zero ocorrências de boro é silêncio de
+  escopo: o relatório não avalia nenhum preservante específico.
+- **Não autoriza tratar o relatório como fonte sobre preservação.** Ele não descreve tratamento,
+  dosagem, retenção nem lixiviação de produto algum.
+- **Não autoriza atribuir ao INBAR a prescrição de "queimar bambu tratado com boro".** A frase sobre
+  "nenhuma outra opção senão a queima" é sobre **compósitos engenheirados** com resinas, colas e
+  preservantes artificiais — não sobre colmos banhados em boro.
+- **Não autoriza transformar contagem de palavras em prova de ocultação.** Contar termos mede escopo
+  do documento, não intenção do emissor.
+- **Não autoriza concluir nada sobre destino de resíduo de oficina de tratamento** — o assunto não está
+  no relatório.
+

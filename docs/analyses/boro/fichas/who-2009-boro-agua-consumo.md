@@ -93,12 +93,6 @@ concentração natural — o que importa para quem interpreta medição de campo
 - Estudos de longo prazo em ratos e camundongos: **sem aumento de incidência
   tumoral**.
 
-**Não autoriza:**
-
-- Chamar o boro de carcinógeno. A OMS, nesta fonte, **descarta** genotoxicidade e
-  carcinogenicidade em roedores.
-- Estender o valor de 2,4 mg/L a solo, efluente, alimento ou material de construção.
-  É **água de consumo**.
 
 ## 5. Tratamento da água
 
@@ -122,3 +116,16 @@ resíduo da gaveta (§9.6 da peça principal). Não substitui norma brasileira.
 **Referência ABNT:** WORLD HEALTH ORGANIZATION. *Boron in drinking-water: background
 document for development of WHO Guidelines for Drinking-water Quality*. Geneva: WHO,
 2009.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza chamar 2,4 mg/L de limite legal.** É valor de referência de diretriz internacional —
+  não é norma brasileira nem ato vinculante.
+- **Não autoriza estender 2,4 mg/L a solo, efluente, alimento ou material de construção.** É água de
+  consumo, com alocação de 40% do TDI a essa via.
+- **Não autoriza dizer que o boro é carcinógeno ou genotóxico.** Esta fonte descarta as duas coisas em
+  roedores e em ensaios de mutagenicidade — o descarte é dela.
+- **Não autoriza tratar 2,4 mg/L como proteção individual de gestante.** Vem de desfecho em ratos, com
+  fator 60 e alocação de 40%: proteção populacional derivada.
+- **Não autoriza ler a faixa até 360 mg/L como contaminação antrópica** (a fonte a atribui a depósitos
+  boratíferos) nem extrair valor ocupacional: não há TLV, PEL ou limite de poeira aqui.
+

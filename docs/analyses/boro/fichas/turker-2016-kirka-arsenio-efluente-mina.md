@@ -83,3 +83,16 @@ Para afirmar que **o efluente da maior reserva de bórax do mundo é tratado por
 49 → 21,8 µg/L em 84 dias**, e que **o boro não é medido**. Para o argumento do subproduto:
 o dano medido na cadeia do boro tem outro nome químico. **Não** para afirmar contaminação por
 boro em Kırka: o artigo não mede isso e nenhuma fonte desta gaveta mede.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza afirmar contaminação por boro em Kırka.** O artigo não mede boro — nem entrada, nem
+  saída, nem solo, nem planta. O único contaminante quantificado é **arsênio**.
+- **Não autoriza apresentar 49 → 21,8 µg/L como a série do experimento.** Esses dois números estão
+  **apenas no abstract**; o corpo trabalha com entrada de 21 a 62 µg/L e remoção de 36% a 85%.
+- **Não autoriza dizer que o wetland "resolve" o efluente.** O desempenho caiu quando a entrada passou
+  de 60 µg/L, e os autores propõem **limitar a carga de entrada** — recomendação operacional.
+- **Não autoriza extrapolar para outros sítios nem para prazos plurianuais.** Um sítio, um ciclo, uma
+  espécie, clima semiárido mediterrâneo.
+- **Não autoriza converter percentual de remoção em massa removida.** O artigo não publica vazão nem
+  carga.
+

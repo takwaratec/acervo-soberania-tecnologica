@@ -137,3 +137,17 @@ Tauana de Souza; ZANCHETTA, Laura da Silva; TREVISAN, Rômulo; WASTOWSKI, Arci D
 Tratamento químico, durabilidade e lixiviação de bambu tratado e submetido a ensaio em
 campo de apodrecimento. *Pesquisa Florestal Brasileira*, Colombo, v. 43, e202102187,
 p. 1-8, 2023.
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que "o CCB lixiviou cobre e cromo para o solo".** É o oposto do que os autores
+  concluem: recusam a inferência porque o solo da região já tem teores semelhantes e porque o cromo
+  foi semelhante entre covas com e sem tratamento.
+- **Não autoriza somar 1% e 3% numa frase única.** Os desfechos divergem: índice 0 na maior dose,
+  índice 40 na menor. "O bambu tratado com CCB não degradou" apaga a dose.
+- **Não autoriza usar este artigo como evidência sobre boro.** Ele não mede boro em ponto algum — mede
+  cobre e cromo; os 10,5% de ácido bórico são composição da fórmula, não resultado.
+- **Não autoriza apresentar o ensaio como avaliação de lixiviação concluída.** Espectrometria ao fim de
+  5 anos, sem branco temporal e sem massa retida: não separa lixiviação de variabilidade do solo.
+- **Não autoriza generalizar para outras espécies nem para madeira.** São 12 colmos, uma espécie, um
+  sítio.
+

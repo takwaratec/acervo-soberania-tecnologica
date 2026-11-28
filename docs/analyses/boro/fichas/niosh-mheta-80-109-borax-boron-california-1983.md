@@ -82,3 +82,18 @@ de ~4 mg/m³**, com 629 trabalhadores e p<0,001. **Não** para afirmar seguranç
 4 mg/m³: abaixo de 4 os dados ficam cegos. **Não** para câncer ou reprodução — isso está
 no CLP europeu e na EMA, não aqui. E **não** generalizar para Turquia, China ou Brasil:
 nenhum desses países tem medição equivalente nesta gaveta.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que 4 mg/m³ é seguro.** A recomendação de "abaixo de 4" existe porque os dados
+  são **cegos entre 1 e 4**; o próprio relatório pede monitoramento de queixas nos níveis reduzidos
+  (p. 15).
+- **Não autoriza ler 1 e 4 mg/m³ como concentração de boro.** São **TSP** de poeira de borax/ácido
+  bórico. Comparar com 2,4 mg/L (água) ou 20 mg/dia (UL) cruza unidade e via de exposição.
+- **Não autoriza falar de câncer, fertilidade ou efeito crônico.** O desfecho medido é irritação e
+  achado radiográfico — nada mais.
+- **Não autoriza curva dose-resposta.** O índice de exposição é semi-quantitativo e mistura medição com
+  impressão subjetiva; a fonte declara os dados ambientais "limited".
+- **Não autoriza generalizar para Turquia, China ou Brasil** — um sítio, uma empresa, um país, 1981–83 —
+  nem sustentar que não houve estudo depois: "o único que localizei" é afirmação da ficha, não da
+  fonte.
+

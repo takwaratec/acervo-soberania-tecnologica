@@ -88,3 +88,17 @@ regulamento.
 **Referência ABNT:** UNIÃO EUROPEIA. *Regulamento Delegado (UE) 2023/1435 da Comissão,
 de 1 de junho de 2023*, que altera o anexo VI do Regulamento (CE) n.º 1272/2008.
 Jornal Oficial da União Europeia, 2023.
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza "quatro entradas de boro".** São **três índices** (005-007, 005-008, 005-011); o
+  regulamento substitui quatro índices no total e o quarto é o **ácido 2-etil-hexanoico**, que não é
+  boro.
+- **Não autoriza a lista de CAS como completa.** A entrada 005-011 tem **cinco** substâncias — a ficha
+  cita três e omite o heptóxido hidratado (12267-73-1) e o sal de sódio do ácido ortobórico
+  (13840-56-7).
+- **Não autoriza as frases H360F/H360D como texto da norma.** O regulamento veicula o código
+  **H360FD**; o desdobramento em duas frases é do anexo III do CLP.
+- **Não autoriza dizer que o boro "não é cancerígeno".** Ausência de entrada Carc. não é declaração de
+  ausência de perigo — o regulamento não trata do tema.
+- **Não autoriza limite de exposição, dose diária ou avaliação de risco.** Classificação não é limite.
+

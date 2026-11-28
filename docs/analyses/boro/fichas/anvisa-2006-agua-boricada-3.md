@@ -93,3 +93,16 @@ e restrições explícitas no texto. É a régua que vale no Brasil.
 **Referência ABNT:** BRASIL. Agência Nacional de Vigilância Sanitária. *Resolução da
 Diretoria Colegiada — RDC nº 199, de 26 de outubro de 2006*. Dispõe sobre o regulamento
 técnico de antissépticos. Brasília: ANVISA, 2006.
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza chamá-la de "regulamento técnico de antissépticos".** O custodiado é o **Anexo I** da
+  lista de notificação simplificada; "antisséptico, bacteriostático e fungistático" é campo de
+  indicação de um item, não o objeto da norma.
+- **Não autoriza afirmar vigência.** Não há ementa, data de publicação nem cláusula de vigência no
+  documento; "RDC nº 199" e "26/10/2006" vêm de índice externo — o texto só traz "RDC ANVISA
+  Nº......../2006".
+- **Não autoriza transportar a especificação para banho de preservação, agricultura ou bambu.** O
+  escopo é medicamento de notificação simplificada de uso tópico humano.
+- **Não autoriza nenhuma afirmação toxicológica** — absorção por pele lesada, efeito crítico,
+  toxicidade do desenvolvimento — nem dose sistêmica ou limite ocupacional: é anexo de especificação.
+

@@ -82,3 +82,18 @@ Para afirmar que **a China tem política ambiental de mineração que funciona a
 Estado publicar sua própria falha**, e que **mesmo essa política não trata o boro**. Para
 os números de sobreprodução e ocupação. **Não** para afirmar contaminação por boro na
 China: isso não está no documento e não localizei quem tenha medido.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza afirmar contaminação por boro na China.** O texto **não contém a palavra 硼** — zero
+  ocorrência. Ele fiscaliza excesso de produção, captação e ocupação, não emissão medida.
+- **Não autoriza tratar os números como dano ambiental quantificado.** O que está medido é
+  **ilegalidade administrativa**: produção acima da licença, área ocupada, volume captado. Não há
+  amostragem de solo, água ou biota.
+- **Não autoriza apresentar como tese do documento** a explicação de que "a fiscalização não alcança
+  o boro porque não há licença de boro". O texto não discute boro; a inferência é da ficha.
+- **Não autoriza atribuir os 2,5万亩 a "ocupação ilegal da bacia".** O número é dos depósitos de
+  efluente de **duas empresas**; outras somam 3,3万亩, 9.599亩, mais de 1,7万亩 e 1,5万亩 — a
+  ocupação documentada é muito maior.
+- **Não autoriza ler a capacidade de 5 milhões t como produção efetiva**: é capacidade **construída**
+  de uma empresa, comparada à licença de 397万吨/ano.
+

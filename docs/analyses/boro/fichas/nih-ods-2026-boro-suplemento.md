@@ -101,3 +101,19 @@ nutricional reconhecida** e os limites superiores por idade. Desarma tanto o arg
 
 **Referência ABNT:** NATIONAL INSTITUTES OF HEALTH. Office of Dietary Supplements.
 *Boron — Health Professional Fact Sheet*. Bethesda: NIH, 2026.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza usar 20 mg/dia como limite de água, de alimento ou de exposição ocupacional.** É **UL
+  de ingestão total diária** por via alimentar/suplemento; o documento não converte nada para
+  concentração em líquido.
+- **Não autoriza afirmar que o boro é essencial para humanos**, nem que suplemento previne osteoartrite
+  ou câncer: o texto diz "More research is needed" nas duas frentes, e que o boro "não é
+  classificado como nutriente essencial".
+- **Não autoriza dose terapêutica.** A faixa 0,15–6 mg é o que existe no mercado, não prescrição.
+- **Não autoriza tratar 15.000 a 20.000 mg como DL50.** É dose relatada que "can cause death in
+  adults", com duas referências — não valor derivado em experimento.
+- **Não autoriza extrapolar para trabalhador, efluente ou resíduo** — a fronteira mais fácil de cruzar
+  nesta ficha.
+- **Não autoriza dizer que a fonte é de 2026.** As duas páginas se declaram atualizadas em **2021** e
+  **2022**; o ano do front matter é o da coleta, e deve ser lido assim.
+

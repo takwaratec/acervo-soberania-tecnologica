@@ -114,3 +114,17 @@ hipotético, ao modelo do boro.
 **Referência ABNT:** HONG KONG. Buildings Department. *Guidelines on the Design and
 Construction of Bamboo Scaffolds*. Hong Kong: BD, 2025. / HONG KONG. Labour
 Department. *Code of Practice for Bamboo Scaffolding Safety*, 5ª ed. Hong Kong: LD, 2024 (com Addendum 1/2026).
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza "o bambu não é tratado".** A impressa 19 (§C.1.1) diz *"Bamboo should preferably be
+  treated for termite-resistance"* — recomendação, não exigência, mas é tratamento e está escrito.
+- **Não autoriza "as diretrizes exigem apenas secagem".** Elas fixam diâmetro mínimo (Kao Jue ≥40 mm;
+  Mao Jue ≥75 mm e espessura ≥10 mm), tiras de nylon de 0,5 kN com 5 voltas, ancoragem de 12 mm/7 kN,
+  inspeção a cada 14 dias e sobreposição de 1,5–2 m.
+- **Não autoriza tratar "treatment = 0" como prova de ausência.** A forma usada pela fonte é
+  **"treated"** (1 ocorrência); a contagem media a palavra errada.
+- **Não autoriza o volume de 50.000 t/ano nem o preço de US$ 1,29 como dado custodiado** — não estão
+  no dossiê, e o título afirmava o número sem a ressalva que a §1 faz.
+- **Não autoriza nenhuma afirmação sobre o Code of Practice do Labour Department** (contagens,
+  60 páginas, 5ª ed. 2024, Addendum 1/2026): o arquivo não está custodiado.
+

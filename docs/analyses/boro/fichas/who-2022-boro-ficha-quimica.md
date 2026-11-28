@@ -94,3 +94,16 @@ condensa é a alocação (40% à água, 2 L/dia), que a de 2009 desenvolve. Dizi
 **Referência ABNT:** WORLD HEALTH ORGANIZATION. Boron. In: *Guidelines for
 drinking-water quality*. 4. ed. incorporating the first and second addenda. Geneva:
 WHO, 2022. Chemical fact sheet.
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza lista completa de usos.** Nomeia três; não menciona agricultura, cerâmica, fertilizante,
+  medicamento nem preservante de madeira — e isso não prova que não existam.
+- **Não autoriza estender 2,4 mg/L a efluente, solo ou resíduo.** É água de consumo, com alocação de 40%
+  do TDI fixada na caixa de derivação.
+- **Não autoriza dizer que efluente é a fonte dominante de boro em água.** A fonte diz que a
+  contribuição de descarga diminuiu e segue caindo, e atribui a origem à geologia.
+- **Não autoriza usar os três usos como rateio setorial**: não há percentual, tonelagem nem
+  participação.
+- **Não autoriza datar a avaliação em 2022.** A avaliação é de **2009**; 2022 é a edição que a
+  reproduz.
+

@@ -96,3 +96,16 @@ de boro de outro.
 **Referência ABNT:** NATIONAL INSTITUTE FOR OCCUPATIONAL SAFETY AND HEALTH. *NIOSH
 Pocket Guide to Chemical Hazards*: sodium borate (tetra), anhydrous; borax
 (decahydrate); sodium borate (tetra), pentahydrate. Atlanta: CDC/NIOSH, 2019.
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza os REL de 5 mg/m³ (decahidratado) e 1 mg/m³ (pentahidratado).** Só a ficha do
+  **anidro** está custodiada; as outras duas não estão no dossiê.
+- **Não autoriza nenhum teor de boro (11,3 / 21,5 / 14,9%) nem os tetos de 0,57 / 0,21 / 0,15 mg B/m³
+  como dado de fonte.** São aritmética da ficha sobre o teor de cada sal — correta como cálculo, e
+  não como valor publicado.
+- **Não autoriza OSHA PEL de 15 mg/m³ nem ACGIH TLV 2 / STEL 6.** A ficha custodiada registra
+  **"OSHA PEL none"** e não menciona ACGIH, TLV ou STEL nenhuma vez.
+- **Não autoriza a métrica "10 h TWA".** O documento escreve apenas "NIOSH REL TWA 1 mg/m3".
+- **Não autoriza a data 2026** — a revisão é de **30/10/2019** — nem a comparação com o MRL do ATSDR
+  como se fosse conclusão do NIOSH: são duas fontes.
+

@@ -103,3 +103,18 @@ opinião de crítico: é o principal nome da área descrevendo o que viu em camp
 
 **Referência ABNT:** LIESE, Walter. *Preservation of Bamboo in Service*. Hamburgo:
 Universidade de Hamburgo, Cátedra de Biologia da Madeira. [s.d.].
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que existe levantamento de aterros.** "Aterros aprovados dificilmente existem ou
+  são desconhecidos" é impressão de visitas, não censo: o texto não mede quantos aterros existem em
+  país nenhum.
+- **Não autoriza hierarquizar risco por preservante.** Boro, CCA, CCB e creosoto aparecem na mesma
+  seção, sem comparação de toxicidade, lixiviação ou destino entre eles.
+- **Não autoriza atribuir a Liese prazo, concentração ou retenção.** Ele cita "7-10 days" de imersão em
+  preservante de boro (p. 3) e "about two weeks" para o VDS (p. 4) — descrição de prática, não
+  receita, e nenhum alvo de retenção.
+- **Não autoriza tratar "bambu envenenado" como categoria jurídica de resíduo.** Não há classe de
+  resíduo, norma, limite de lixiviação nem enquadramento legal no texto.
+- **Não autoriza usar o texto como referência datada.** Não há ano de publicação no documento; 1986 é
+  a data atribuída por índice externo e pela linha do tempo do acervo, e a ficha deve dizer isso.
+

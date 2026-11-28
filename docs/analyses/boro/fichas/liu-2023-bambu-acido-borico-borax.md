@@ -117,3 +117,17 @@ lixiviação).
 **Referência ABNT:** LIU, Tiesheng. Improvements in the physical properties and decay
 resistance of bamboo materials via modification with boric acid and borax.
 *BioResources*, v. 18, n. 1, p. 100-110, 2023. DOI: 10.15376/biores.18.1.100-110.
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza afirmar permanência nem durabilidade de campo.** Ensaio laboratorial, dois fungos, sem
+  ciclo de lixiviação, sem molhagem/secagem, sem retenção medida após exposição. Nada aqui diz quanto
+  boro resta depois da chuva.
+- **Não autoriza transferir os percentuais ao banho artesanal brasileiro nem à autoclave.** Solução
+  diluída (1,5% + 3,0%) em imersão passiva de 72 h, em tiras; o processo artesanal é 5 kg + 5 kg em
+  100 L de colmo roliço, e o industrial é vácuo-pressão.
+- **Não autoriza generalizar para "o bambu".** Uma espécie (*P. pubescens*), uma procedência (Yiyang,
+  Hunan), uma formulação, um laboratório.
+- **Não autoriza dizer que preserva as propriedades mecânicas em geral.** Mede MOE, MOR e compressão;
+  compressão sobe, flexão fica "similar". Não há tração, cisalhamento, dureza nem fluência.
+- **Não autoriza citar norma de retenção** (AWPA, IS 401): o artigo não fixa alvo de retenção.
+

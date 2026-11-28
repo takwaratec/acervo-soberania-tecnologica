@@ -93,3 +93,17 @@ por sistema.
 **O que não se pode concluir desta ficha:** que haja "vazio normativo" absoluto. O que há
 é **norma geral aplicável + ausência de disciplina específica**. A distinção importa
 porque "vazio" é conclusão mais forte do que a fonte sustenta.
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que a lei trata do bambu.** O termo não aparece uma vez sequer; a lei não cria
+  categoria, regime nem obrigação por material vegetal.
+- **Não autoriza dizer que a lei isenta o bambu.** Ausência de menção não é isenção nem permissão: é
+  silêncio sobre a espécie.
+- **Não autoriza usar o art. 13, parágrafo único, como equiparação geral.** Ele é restrito à alínea
+  **"d"** (comercial/serviços); resíduo de construção e demolição é alínea **"h"**.
+- **Não autoriza atribuir competência por material.** A lei distribui competência por **sistema**
+  (Sisnama, SNVS, Suasa, Sinmetro — art. 2º) e por ente; não existe órgão "do bambu tratado".
+- **Não autoriza concluir "vazio normativo absoluto".** A definição do art. 3º, XVI mais a
+  responsabilidade do gerador dão norma geral aplicável — o que o vácuo é de **sujeito**, não de
+  regra.
+

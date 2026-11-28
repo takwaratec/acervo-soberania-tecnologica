@@ -115,3 +115,18 @@ por condição de exposição.
 **Referência ABNT:** KAMINSKI, Sebastian; LAWRENCE, Andrew; TRUJILLO, David; KING,
 Charlotte. Structural use of bamboo. Part 2: Durability and preservation. *The Structural
 Engineer*, v. 94, n. 10, p. 38-43, 2016. DOI 10.56330/TRBW8039.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que boro "não serve para uso externo" em bloco.** A Tabela 1 dá **2 a 15 anos**
+  para externo acima do solo com boro; a frase "cannot be used externally" é do parágrafo que opõe
+  boro a preservantes fixos e vale para chuva e contato com solo. O próprio Summary se corrige: "must
+  be used in areas protected from rain".
+- **Não autoriza tratar a Tabela 1 como medição.** Os autores a rotulam "suggested approximate", e a
+  coluna de preservantes fixos é "an inferred estimate" baseada em ensaios de estaca em **madeira**.
+- **Não autoriza usar 30+ anos como valor de projeto.** Não há função de degradação, coeficiente de
+  segurança nem base estatística: é ordem de grandeza.
+- **Não autoriza atribuir os números a clima ameno.** A tabela assume "warm aggressive environment with
+  a risk of termite and beetle attack".
+- **Não autoriza tratar a nota como avaliação de risco à saúde ou ao ambiente** — ela é de durabilidade
+  estrutural.
+
