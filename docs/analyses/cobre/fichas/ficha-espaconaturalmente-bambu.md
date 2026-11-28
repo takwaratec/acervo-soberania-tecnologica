@@ -13,9 +13,9 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/md/espaconaturalmente-bambu.md"
-hash_sha256: "69b3707c334e97cfd0b989de72fab609037f012890f1bb48f3aa5b165ce07270"
-fonte_bytes: 11244
+fonte_lida: "_privado/fontes-documentais/cobre-web/espaconaturalmente-bambu.md"
+hash_sha256: "c69661b808259826f23fb3d678797b7db8732b5f3d56786977d704ad9272c11f"
+fonte_bytes: 11062
 hash_verificado_em: "2026-11-28"
 
 ---

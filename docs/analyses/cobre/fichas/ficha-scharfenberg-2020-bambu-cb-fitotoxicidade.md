@@ -16,7 +16,7 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/pdf/uftm-scharfenberg-cb-cobre-boro.pdf"
+fonte_lida: "_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/uftm-scharfenberg-cb-cobre-boro.pdf"
 hash_sha256: "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8"
 fonte_bytes: 2356041
 hash_verificado_em: "2026-11-28"

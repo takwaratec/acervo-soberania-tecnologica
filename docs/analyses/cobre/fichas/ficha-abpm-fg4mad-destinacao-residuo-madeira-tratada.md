@@ -13,7 +13,7 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/s11c/2016_abpm_fg4mad_destinacao_residuos_madeira_tratada.pdf"
+fonte_lida: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/2016_abpm_fg4mad_destinacao_residuos_madeira_tratada.pdf"
 hash_sha256: "ec643f7b088711aa4a815d7a4efd78df8a2a57ab01f7e9d6470dbcec97b9de2e"
 fonte_bytes: 1922145
 hash_verificado_em: "2026-11-28"

@@ -13,7 +13,7 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/pdf/embrapa-cot110-tratamento-madeira-propriedade-rural.pdf"
+fonte_lida: "_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/embrapa-cot110-tratamento-madeira-propriedade-rural.pdf"
 hash_sha256: "86de88b29be0fef34554121dc7a670f71975cf91ddf3664a422525d6b0fd1485"
 fonte_bytes: 5087230
 hash_verificado_em: "2026-11-28"

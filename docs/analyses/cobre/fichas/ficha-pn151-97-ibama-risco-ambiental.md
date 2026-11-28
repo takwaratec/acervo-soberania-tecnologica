@@ -13,7 +13,7 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/s11c/1997_pn151_ibama_registro_risco_ambiental.pdf"
+fonte_lida: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/1997_pn151_ibama_registro_risco_ambiental.pdf"
 hash_sha256: "372e9324d178cb9442ced3d5b9f5cc0f04b799d0362810035d9c616d56bea20a"
 fonte_bytes: 229412
 hash_verificado_em: "2026-11-28"

@@ -13,9 +13,9 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/md/blog-tecnicas-construcao-sustentavel-como-tratar-bambu.md"
-hash_sha256: "54959a2685f2c1e1195c37388879e8757dfe73fa840ea22e71aed49eb21ad865"
-fonte_bytes: 20350
+fonte_lida: "_privado/fontes-documentais/cobre-web/2020__blog-tecnicas-construcao-sustentavel-como-tratar-bambu.md"
+hash_sha256: "44052758f84aae4bcbf504e48cbb64aef8690c0f1b5f1a8b44bdb06bb685ab2d"
+fonte_bytes: 20529
 hash_verificado_em: "2026-11-28"
 
 ---

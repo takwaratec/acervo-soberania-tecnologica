@@ -13,7 +13,7 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/pdf/nmba-2006-preservation-bamboo-manual.pdf"
+fonte_lida: "_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/nmba-2006-preservation-bamboo-manual.pdf"
 hash_sha256: "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41"
 fonte_bytes: 744646
 hash_verificado_em: "2026-11-28"

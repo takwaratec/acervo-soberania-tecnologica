@@ -16,9 +16,9 @@ nota_de_retificacao: >
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
   Estado declarado agora: em-revisao-documental.
-fonte_lida: "fontes/md/ufmg-mom-tratamento-borax.md"
-hash_sha256: "c0f28d50388e2125cfef1eda08ffa38499c6525273013fcabb8e1b28a7e7732d"
-fonte_bytes: 864
+fonte_lida: "_privado/fontes-documentais/cobre-web/ufmg-mom-tratamento-borax.md"
+hash_sha256: "da530b55b9a21947111379e8bf3a74e4e2f472aa3c4ed670d65834a952c71a8e"
+fonte_bytes: 682
 hash_verificado_em: "2026-11-28"
 
 ---
