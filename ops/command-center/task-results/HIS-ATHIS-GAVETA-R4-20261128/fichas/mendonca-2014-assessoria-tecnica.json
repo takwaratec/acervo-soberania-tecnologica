@@ -1,0 +1,283 @@
+{
+  "obra": "mendonca-2014-assessoria-tecnica",
+  "titulo": "Uma experiência de assessoria técnica para grupos de mulheres",
+  "autoria": "Mendonça, Carina Guedes de",
+  "ano": 2014,
+  "tipo": "dissertação",
+  "veiculo": "NPGAU – Núcleo de Pós-Graduação em Arquitetura e Urbanismo, Universidade Federal de Minas Gerais (UFMG)",
+  "doi_ou_url": null,
+  "tese": "É possível oferecer assessoria técnica de arquitetura a mulheres de baixíssima renda para melhorar casas autoproduzidas sem depender de recursos públicos nem de organização prévia do grupo, desde que o atendimento seja reformulado como troca de informações em grupo, e não como entrega de um projeto pronto.",
+  "objetivo": "Investigar, estruturar e experimentar um processo de assessoria de arquitetura a pessoas de baixíssima renda para a melhoria de moradias autoproduzidas — ou seja, casas construídas pelos próprios moradores, com ou sem ajuda de terceiros —, que abrangesse da explicitação das necessidades até o planejamento, o financiamento e a execução das obras.",
+  "metodo": "Parte de revisão teórica (Bourdieu e Stevens sobre o campo da arquitetura; Jessé Souza sobre a 'ralé estrutural'; Paulo Freire sobre os oprimidos) e da análise de práticas alternativas (o método do arquiteto Rodolfo Livingston, adaptado por Priscilla Nogueira, o grupo de pesquisa MOM da UFMG e o microcrédito do Grameen Bank). Em seguida, conduz um experimento de campo na Ocupação Dandara, em Belo Horizonte, com três mulheres: sete encontros semanais de planejamento (medição e desenho das casas pelas próprias participantes, elaboração de projetos, discussão do financiamento) e acompanhamento quinzenal, incluindo duas oficinas de construção. O financiamento das obras foi feito com R$ 3 mil por participante, adiantados do bolso da autora a partir de uma reserva de R$ 10 mil, e reembolsado em parcelas mensais decididas pelo grupo. Reuniões gravadas em áudio e transcritas, registros escritos após cada encontro, vídeo e entrevista final com as participantes.",
+  "corpus_da_obra": "Uma experiência prática com três moradoras da Ocupação Dandara (Adriana, Ana Paula e Luciana), em Belo Horizonte, e as plantas, croquis, fotos e orçamentos das casas delas; entrevistas transcritas com as participantes; e bibliografia sobre prática arquitetônica, classes sociais e autoprodução habitacional (Sérgio Ferro, Garry Stevens, Pierre Bourdieu, Jessé Souza, Paulo Freire, Muhammad Yunus, Rodolfo Livingston, Priscilla Nogueira, Silke Kapp e outros), além de documentos e normas do Programa Minha Casa Minha Vida (PMCMV) e das Cartas de Crédito da Caixa Econômica Federal.",
+  "achados_quantitativos": [
+    {
+      "claim": "O déficit habitacional brasileiro somava quase sete milhões de moradias, segundo a Fundação João Pinheiro (FJP, 2013).",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0010",
+      "pagina": 11,
+      "valor": "quase sete milhões",
+      "variavel": "moradias que compõem o déficit habitacional no Brasil",
+      "unidade_de_medida": "moradias",
+      "denominador": null
+    },
+    {
+      "claim": "A segunda fase do Programa Minha Casa Minha Vida (PMCMV, 2011-2014) tinha meta de construir dois milhões de unidades habitacionais para famílias com renda mensal de até R$ 5.000,00.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0019",
+      "pagina": 14,
+      "valor": "dois milhões",
+      "variavel": "unidades habitacionais previstas",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "Do total previsto na segunda fase do PMCMV, 60% das unidades eram voltadas à faixa de renda de até R$ 1.600,00 mensais.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0019",
+      "pagina": 14,
+      "valor": "60%",
+      "variavel": "unidades previstas para a faixa de renda de até R$ 1.600,00",
+      "unidade_de_medida": "%",
+      "denominador": "total de unidades habitacionais previstas na segunda fase do PMCMV"
+    },
+    {
+      "claim": "Nos cinco primeiros anos do PMCMV em Belo Horizonte foram entregues 1.950 unidades habitacionais.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0021",
+      "pagina": 15,
+      "valor": "1.950",
+      "variavel": "unidades habitacionais entregues",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "O déficit habitacional de Belo Horizonte era de 62 mil unidades, segundo o Plano Local de Habitação de Interesse Social (PLHIS) de 2010.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0021",
+      "pagina": 15,
+      "valor": "62 mil",
+      "variavel": "déficit habitacional do município de Belo Horizonte",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "A prefeitura de Belo Horizonte registrou mais de 198 mil inscritos no PMCMV entre março e junho de 2009 e 117.700 inscritos na reabertura de inscrições de julho e agosto de 2013.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0021",
+      "pagina": 15,
+      "valor": "198 mil",
+      "variavel": "inscritos no PMCMV em Belo Horizonte em 2009",
+      "unidade_de_medida": "inscritos",
+      "denominador": null
+    },
+    {
+      "claim": "A linha de crédito para compra de materiais de construção permitia financiar mão de obra até o limite de 15% do orçamento de material.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0023",
+      "pagina": 16,
+      "valor": "15%",
+      "variavel": "limite de financiamento de mão de obra",
+      "unidade_de_medida": "%",
+      "denominador": "orçamento de material de construção"
+    },
+    {
+      "claim": "A maior parte do déficit habitacional brasileiro era composta por ônus excessivo com aluguel (30,6%) e coabitação, segundo a Fundação João Pinheiro (2013).",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0055",
+      "pagina": 31,
+      "valor": "30,6%",
+      "variavel": "participação do ônus excessivo com aluguel no déficit habitacional",
+      "unidade_de_medida": "%",
+      "denominador": "déficit habitacional total"
+    },
+    {
+      "claim": "Quatro ocupações iniciadas em Belo Horizonte entre julho de 2013 e fevereiro de 2014 (Rosa Leão, Esperança, Vitória e Nelson Mandela) abrangiam juntas cerca de 6.500 famílias.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0056",
+      "pagina": 32,
+      "valor": "6.500",
+      "variavel": "famílias em ocupações urbanas",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Em oito meses, essas quatro ocupações produziram três vezes mais moradias na cidade do que o PMCMV em cinco anos.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0056",
+      "pagina": 32,
+      "valor": "três vezes",
+      "variavel": "moradias produzidas pelas ocupações em relação ao PMCMV",
+      "unidade_de_medida": "vezes",
+      "denominador": "moradias entregues pelo PMCMV em Belo Horizonte em cinco anos"
+    },
+    {
+      "claim": "Para cada participante foram produzidos quatro desenhos técnicos em formato A4 na escala 1/50 e três opções de projeto.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0119",
+      "pagina": 64,
+      "valor": "quatro",
+      "variavel": "desenhos técnicos produzidos por projeto",
+      "unidade_de_medida": "desenhos",
+      "denominador": "projeto de cada participante"
+    },
+    {
+      "claim": "O Kit Mobiliário entregue às participantes tinha 27 peças com desenhos de móveis comuns, recortadas em isopor, para testar os layouts possíveis.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0120",
+      "pagina": 64,
+      "valor": "27",
+      "variavel": "peças do kit mobiliário",
+      "unidade_de_medida": "peças",
+      "denominador": null
+    },
+    {
+      "claim": "Foram realizadas duas Oficinas de Construção, em 26/11/2013 e 05/12/2013, com uma mulher pedreira ensinando alvenaria, reboco, instalações hidráulicas e demolições.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0139",
+      "pagina": 74,
+      "valor": "duas",
+      "variavel": "oficinas de construção realizadas",
+      "unidade_de_medida": "oficinas",
+      "denominador": null
+    },
+    {
+      "claim": "A parcela mensal do financiamento combinada inicialmente era de R$ 200,00 e foi reduzida para R$ 150,00 por decisão do próprio grupo.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0145",
+      "pagina": 79,
+      "valor": "R$ 200,00",
+      "variavel": "parcela mensal do financiamento",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "Até o momento do fechamento do texto, as participantes haviam poupado R$ 2.284,25, incluindo os rendimentos da poupança.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0150",
+      "pagina": 81,
+      "valor": "R$ 2.284,25",
+      "variavel": "valor poupado pelas participantes",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "A autora recomenda manter a escala dos grupos em três a, no máximo, cinco participantes.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0168",
+      "pagina": 92,
+      "valor": "três a no máximo cinco",
+      "variavel": "participantes por grupo",
+      "unidade_de_medida": "participantes",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "O caso de Rosa, moradora da Dandara, mostra o descompasso entre projeto e realidade: estudantes de arquitetura projetaram sua casa, mas ela não executou nem usou o desenho como inspiração, porque o considerou caro demais — 'ficou muito bom, mas não era pra mim'.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0036",
+      "pagina": 24
+    },
+    {
+      "claim": "A autora identifica, com base em Kapp e outros, três posturas típicas do arquiteto em contextos de autoprodução — tecnocrática (submetida a normas do Estado), missionária (ajuda segundo parâmetros próprios) e artística (obras monumentais que projetam o arquiteto) —, todas guiadas mais pelos valores do campo do que pela demanda dos moradores.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0031",
+      "pagina": 20
+    },
+    {
+      "claim": "O procedimento convencional do arquiteto não responde às demandas da classe mais pobre ('ralé estrutural'); atendê-la exige reformular as práticas de atendimento e infringir regras tácitas do campo da arquitetura.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0040",
+      "pagina": 26
+    },
+    {
+      "claim": "Apoiada em Paulo Freire, a autora sustenta que a libertação dos oprimidos só é possível se conduzida por eles próprios; um trabalho de arquitetos feito 'para' os pobres, sem que eles possam conduzir a melhoria, é uma falsa generosidade.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0051",
+      "pagina": 29
+    },
+    {
+      "claim": "O método de Rodolfo Livingston e sua adaptação por Priscilla Nogueira não se transferem diretamente ao público de baixíssima renda, porque os clientes de Livingston tinham escolaridade e familiaridade com códigos técnicos que faltam às mulheres atendidas na Dandara.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0068",
+      "pagina": 38
+    },
+    {
+      "claim": "A experiência foi desenhada para que as participantes não fossem figurantes de uma rotina preestabelecida: elas tomariam as decisões e teriam domínio do processo, razão pela qual o trabalho ocorreu sem vínculo com instituições externas (Caixa, prefeitura ou movimentos sociais).",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0071",
+      "pagina": 41
+    },
+    {
+      "claim": "A formação do grupo foi, por si só, um desafio: foram necessárias sete reuniões prévias para consolidá-lo, em parte pela desconfiança dos moradores em relação a pessoas de fora que chegam à ocupação com propostas de ajuda.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0079",
+      "pagina": 49
+    },
+    {
+      "claim": "O grupo, pensado para cinco a sete mulheres, consolidou-se com apenas três; a autora interpreta essa dificuldade à luz de Jessé Souza, para quem o hábito de planejar a médio prazo não faz parte das disposições incorporadas pela 'ralé estrutural', constrangida por premências imediatas.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0086",
+      "pagina": 51
+    },
+    {
+      "claim": "Ensinar medindo e desenhando junto, e não por explicações dadas de antemão, aumentou o engajamento das participantes na Oficina de Levantamento.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0106",
+      "pagina": 56
+    },
+    {
+      "claim": "Todas as participantes fizeram o levantamento das próprias casas e apresentaram desenhos coerentes, apesar de nenhuma delas ter feito algo parecido antes.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0110",
+      "pagina": 57
+    },
+    {
+      "claim": "Entre as três formas de visualização do projeto testadas, a sobreposição em papel vegetal sobre o desenho da casa existente foi a mais bem compreendida pelas participantes.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0119",
+      "pagina": 64
+    },
+    {
+      "claim": "As participantes aplicaram por conta própria o que aprenderam nas oficinas: Ana Paula instalou uma pia, Adriana construiu uma parede para dar privacidade aos quartos e Luciana fez a ligação hidráulica do tanque.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0141",
+      "pagina": 74
+    },
+    {
+      "claim": "A assessoria produziu autoconfiança: Adriana relata que 'não preciso mais depender dos outros' e que ela mesma dá conta do que quer fazer — mudança relevante num contexto em que tarefas de obra são normalmente atribuídas a homens.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0151",
+      "pagina": 83
+    },
+    {
+      "claim": "As decisões sobre o processo foram das participantes: as Oficinas de Construção não estavam previstas pela autora e aconteceram por demanda delas, que também organizaram materiais e ferramentas.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0152",
+      "pagina": 84
+    },
+    {
+      "claim": "Num momento de reflexão, as participantes reviram suas prioridades e optaram por resolver acabamentos e instalações antes de ampliar as casas; a autora reinterpreta o que parecia 'preferência' por casas inacabadas como dificuldade de planejamento de médio e longo prazo.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0153",
+      "pagina": 85
+    },
+    {
+      "claim": "O projeto perdeu a 'pompa' habitual e tornou-se um entre outros elementos do processo de decisão arquitetônica, com interação menos cerimoniosa e mais prática das participantes com os desenhos.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0157",
+      "pagina": 87
+    },
+    {
+      "claim": "O principal resultado do processo não foi um conjunto de desenhos, mas o desenvolvimento da capacidade das participantes de compreender espaços existentes e imaginar espaços novos.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0159",
+      "pagina": 88
+    },
+    {
+      "claim": "O trabalho em grupo reduziu o tempo de trabalho profissional — o levantamento das casas, que levaria cerca de três dias, foi feito em uma manhã — e gerou colaboração: as participantes ensinaram umas às outras e discutiram os projetos de todas.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0162",
+      "pagina": 90
+    },
+    {
+      "claim": "Diferentemente da prática usual, a arquiteta foi buscar a demanda na ocupação em vez de esperar que o cliente a procurasse no escritório.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0165",
+      "pagina": 91
+    },
+    {
+      "claim": "Todos os encontros foram realizados na própria ocupação; com o custo e a deficiência do transporte público, seria incoerente esperar que moradores de periferia participassem sistematicamente de atividades em outras partes da cidade.",
+      "unidade_id": "mendonca-2014-assessoria-tecnica:u0167",
+      "pagina": 91
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Uma única experiência com número reduzido de participantes não permite generalizações, nem mesmo para outros grupos em situações socioespaciais semelhantes (u0153, p.85).",
+    "O procedimento se dirige a grupos de baixíssima renda e é centrado especificamente na moradia; a carência de informações e de capital cultural pressuposta não vale igualmente para outras classes, e outras finalidades dificilmente mobilizariam a mesma dedicação (u0153, p.85).",
+    "A viabilidade financeira do procedimento no cotidiano profissional não foi examinada, porque o trabalho da autora não foi remunerado (u0076, p.46).",
+    "A experiência ainda estava em andamento quando o texto foi fechado, com previsão de início das obras em julho de 2014 (u0150, p.81).",
+    "O método não chegou a ser sistematizado, o que a autora atribui à necessidade de replicação e de pesquisa mais ampla com outros grupos (u0168, p.92).",
+    "O grupo se consolidou com três participantes, abaixo das cinco a sete inicialmente previstas, e uma das interessadas desistiu no meio do processo (u0086, p.51; u0113, p.59)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Que o método é replicável em escala nacional ou por qualquer município: a evidência é uma experiência com três mulheres em uma ocupação de Belo Horizonte, ainda em andamento, e a própria autora afirma que uma única experiência não permite generalizações (u0153, u0150).",
+    "Que a assessoria funciona sem dinheiro: o financiamento das obras saiu de uma reserva de R$ 10 mil do trabalho da própria autora, com R$ 3 mil por participante, e o reembolso pelas participantes ainda estava em curso; não há prova de autossustentação financeira (u0075, u0150).",
+    "Que os percentuais e totais do déficit habitacional foram medidos pela pesquisa: os números de 30,6%, quase sete milhões de moradias, 62 mil unidades e 1.950 unidades entregues são citações de Fundação João Pinheiro (2013), PLHIS 2010 e da prefeitura, não levantamento primário da autora (u0010, u0021, u0055).",
+    "Que as ocupações urbanas são a solução habitacional do país: a obra as apresenta como alternativa diante da demanda não atendida e reconhece suas heteronomias, como a condução por movimentos sociais de classe média e a presença do tráfico (u0056, u0054).",
+    "Que as famílias pobres 'preferem' casas sem acabamento: a autora reinterpreta esse padrão como dificuldade de planejamento de médio e longo prazo, não como preferência (u0153).",
+    "Que a assessoria dispensou o projeto técnico: o projeto continuou servindo de guia para os serviços, apenas deixou de ser a única referência e perdeu centralidade simbólica (u0156, u0157).",
+    "Que o processo garante autonomia plena às participantes: a obra fala de 'alguma autonomia' e de um incentivo diante de anos de carência, e não de emancipação completa (u0152).",
+    "Que o grupo foi formado sem conflitos ou resistências: foram necessárias sete reuniões prévias e houve desistências, o que a autora trata como parte do problema, não como acidente (u0079, u0086)."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "É uma dissertação de arquitetura e urbanismo que propõe e testa um processo de assessoria técnica a moradias autoproduzidas de baixíssima renda — o núcleo do que se convencionou chamar de Assistência Técnica para Habitação de Interesse Social (ATHIS). Entra como produção central do campo, com a ressalva de que a experiência foi conduzida sem vínculo institucional e sem remuneração, o que a própria autora aponta como limite a investigar."
+  }
+}

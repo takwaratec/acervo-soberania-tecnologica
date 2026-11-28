@@ -1,0 +1,692 @@
+{
+  "obra": "vieira-2010-assistencia-tecnica",
+  "titulo": "Requalificação Urbana do Bairro Nove de Março — estudo de caso Bairro Nove de Março, Barbacena-MG",
+  "autoria": "Vieira, Luis Otávio Campos Faustino (nome recuperado das notas de rodapé das entrevistas, em que assina como entrevistador; a folha de rosto extraída não traz o nome do autor)",
+  "ano": 2010,
+  "tipo": "dissertação",
+  "veiculo": "Curso de Mestrado da Escola de Arquitetura da Universidade Federal de Minas Gerais (UFMG) — Mestrado em Arquitetura",
+  "doi_ou_url": null,
+  "tese": "Um programa de extensão universitária — o Programa de Arquitetura Pública, do Laboratório de Arquitetura Pública da UFMG — pode funcionar como serviço de assistência técnica de arquitetura e engenharia para municípios sem quadros técnicos e para famílias de baixa renda, produzindo diagnóstico e projeto de requalificação urbana; mas a efetivação depende de decisão política: no Bairro Nove de Março, em Barbacena (MG), o projeto ficou no papel e nada foi construído pelo poder público, ainda que tenha servido para captar recursos federais depois.",
+  "objetivo": "Apresentar o Programa de Arquitetura Pública da Escola de Arquitetura da UFMG como instrumento de requalificação urbana e de assistência técnica habitacional em municípios mineiros, e avaliar seus resultados por meio do estudo de caso do projeto de requalificação do Bairro Nove de Março, em Barbacena (MG), executado entre 2006 e 2008.",
+  "metodo": "Estudo de caso único, com abordagem histórica e morfológica. A autora reconstrói a urbanização brasileira e a trajetória da política habitacional com base em bibliografia (Maricato, Davis, Bonduki, Villaça e outros), descreve a estrutura e as experiências do programa de extensão (Sabará, Cataguases, Barbacena) a partir de relatórios e da própria atuação como coordenador dos estudantes, e analisa o bairro com levantamento de campo, leitura da imagem urbana de Kevin Lynch, morfologia urbana da escola inglesa, tipologia de Caniggia e Maffei, mapas de declividade e de uso do solo. Fecha com oficinas comunitárias e entrevistas com moradores e lideranças locais.",
+  "corpus_da_obra": "O Bairro Nove de Março (Barbacena, MG) como estudo de caso, com suas duas fases de ocupação (a partir de 1990 e a partir de 1997), mapas de declividade, tipologias e usos; as experiências do Programa de Arquitetura Pública em Sabará (Estação Central e Largo do Kaquende), Cataguases (bairro São Cristóvão e demais famílias do município) e Barbacena (projeto do Nove de Março e intervenções no centro); dados secundários de IBGE, IPEA, CREA-MG, IAB-MG, Davis (2006), Maricato e Bonduki; e entrevistas com moradores do bairro (Maria Helena Luna, Angélica de Lourdes, Liliane Aparecida de Souza, Eliana Trindade Jesus, Joaquim Pedro Pinto, Maria Dyone dos Santos) e com lideranças comunitárias, realizadas em 17/01/2009.",
+  "achados_quantitativos": [
+    {
+      "claim": "O Instituto de Arquitetos do Brasil verificou, em 2005, que cerca de 82% dos setores da administração pública brasileira não tinham arquitetos em suas equipes — indício da ausência de assistência técnica de arquitetura no poder público.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0004",
+      "pagina": 4,
+      "valor": "82%",
+      "variavel": "setores da administração pública sem arquiteto na equipe (IAB, 2005)",
+      "unidade_de_medida": "% dos setores públicos",
+      "denominador": null
+    },
+    {
+      "claim": "Apenas cerca de 40% dos profissionais formados em arquitetura e urbanismo no Brasil estavam efetivamente trabalhando no campo, o que a obra usa para justificar a criação de postos de arquitetura pública.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0004",
+      "pagina": 4,
+      "valor": "40%",
+      "variavel": "arquitetos formados que atuam efetivamente no campo",
+      "unidade_de_medida": "% dos formados",
+      "denominador": null
+    },
+    {
+      "claim": "A população urbana brasileira passou de 26,3% do total, em 1940, para 81,2%, em 2000.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0030",
+      "pagina": 22,
+      "valor": "26,3%",
+      "variavel": "população urbana brasileira em 1940",
+      "unidade_de_medida": "% da população total",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2000, 81,2% da população brasileira vivia em cidades.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0030",
+      "pagina": 22,
+      "valor": "81,2%",
+      "variavel": "população urbana brasileira em 2000",
+      "unidade_de_medida": "% da população total",
+      "denominador": null
+    },
+    {
+      "claim": "Em 1950 havia 86 cidades no mundo com mais de um milhão de habitantes.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0033",
+      "pagina": 24,
+      "valor": "86",
+      "variavel": "cidades no mundo com mais de 1 milhão de habitantes (1950)",
+      "unidade_de_medida": "cidades",
+      "denominador": null
+    },
+    {
+      "claim": "A população urbana mundial citada pela obra era de 3,2 bilhões de pessoas — mais do que a população total do mundo em 1960.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0034",
+      "pagina": 25,
+      "valor": "3,2 bilhões",
+      "variavel": "população urbana mundial",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo dados globais, 95% do crescimento populacional final da humanidade ocorreria nas áreas urbanas dos países em desenvolvimento.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0034",
+      "pagina": 25,
+      "valor": "95%",
+      "variavel": "crescimento populacional humano que ocorreria em áreas urbanas de países em desenvolvimento",
+      "unidade_de_medida": "% do crescimento",
+      "denominador": null
+    },
+    {
+      "claim": "As cidades de pequeno e médio porte, em proporção ao seu tamanho e raio de influência, abrigariam três quartos do crescimento populacional urbano.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0038",
+      "pagina": 27,
+      "valor": "três quartos",
+      "variavel": "parte do crescimento populacional urbano absorvida por cidades pequenas e médias",
+      "unidade_de_medida": "fração do crescimento",
+      "denominador": null
+    },
+    {
+      "claim": "Mais de 20% do estoque de residências desocupadas e em oferta não era utilizado, segundo estimativa de pesquisador da OIT citada por Davis (2006).",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0039",
+      "pagina": 27,
+      "valor": "20%",
+      "variavel": "estoque de residências desocupadas e em oferta não utilizadas",
+      "unidade_de_medida": "% do estoque",
+      "denominador": null
+    },
+    {
+      "claim": "Até 60% do crescimento da Cidade do México resultava de pessoas que construíam suas próprias moradias em terrenos periféricos sem uso.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0043",
+      "pagina": 28,
+      "valor": "60%",
+      "variavel": "crescimento urbano decorrente de autoconstrução",
+      "unidade_de_medida": "% do crescimento da cidade",
+      "denominador": null
+    },
+    {
+      "claim": "Em São Paulo, os moradores de favela passaram de 1,2% da população, em 1973, para 19,8%, em 1993.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0044",
+      "pagina": 28,
+      "valor": "19,8%",
+      "variavel": "população moradora de favelas em São Paulo em 1993",
+      "unidade_de_medida": "% da população total",
+      "denominador": null
+    },
+    {
+      "claim": "Na década de 1990, a obra registra explosão mundial de crescimento das favelas na proporção de 16,4% ao ano.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0044",
+      "pagina": 28,
+      "valor": "16,4% ao ano",
+      "variavel": "crescimento anual das favelas no mundo (década de 1990)",
+      "unidade_de_medida": "% ao ano",
+      "denominador": null
+    },
+    {
+      "claim": "Nos principais centros metropolitanos brasileiros, cerca de 20% a 40% da população residia em favelas.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0046",
+      "pagina": 29,
+      "valor": "20% a 40%",
+      "variavel": "população residente em favelas nos principais centros metropolitanos",
+      "unidade_de_medida": "% da população total",
+      "denominador": null
+    },
+    {
+      "claim": "No fim do século XIX, o Brasil tinha 10% de sua população nas cidades.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0051",
+      "pagina": 30,
+      "valor": "10%",
+      "variavel": "população brasileira nas cidades no fim do século XIX",
+      "unidade_de_medida": "% da população",
+      "denominador": null
+    },
+    {
+      "claim": "Em 1940, 18,8 milhões de habitantes residiam nas cidades brasileiras.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0058",
+      "pagina": 33,
+      "valor": "18,8 milhões",
+      "variavel": "população urbana brasileira em 1940",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2010, cerca de 138 milhões de habitantes residiam em cidades no Brasil.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0058",
+      "pagina": 33,
+      "valor": "138 milhões",
+      "variavel": "população urbana brasileira em 2010",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo o IPEA, 33% dos pobres brasileiros se concentravam no Sudeste, predominantemente nas metrópoles.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0064",
+      "pagina": 36,
+      "valor": "33%",
+      "variavel": "pobres brasileiros concentrados no Sudeste",
+      "unidade_de_medida": "% dos pobres do país",
+      "denominador": null
+    },
+    {
+      "claim": "Em 50 anos, a população urbana brasileira cresceu mais de 100 milhões de indivíduos.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0065",
+      "pagina": 37,
+      "valor": "100 milhões",
+      "variavel": "crescimento da população urbana brasileira em 50 anos",
+      "unidade_de_medida": "indivíduos",
+      "denominador": null
+    },
+    {
+      "claim": "Entre 1991 e 2000 o número de favelas no Brasil teria aumentado 22%, atingindo 3.905 núcleos, segundo os resultados iniciais do Censo IBGE de 2000.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0073",
+      "pagina": 40,
+      "valor": "3.905",
+      "variavel": "núcleos de favela no Brasil em 2000 (Censo IBGE)",
+      "unidade_de_medida": "núcleos",
+      "denominador": null
+    },
+    {
+      "claim": "Em 1998, 55% dos domicílios brasileiros não tinham acesso à água potável.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0079",
+      "pagina": 43,
+      "valor": "55%",
+      "variavel": "domicílios sem acesso à água potável em 1998",
+      "unidade_de_medida": "% dos domicílios",
+      "denominador": null
+    },
+    {
+      "claim": "Ainda em 1998, 48,9% dos domicílios não eram atendidos pela rede de esgotos.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0079",
+      "pagina": 43,
+      "valor": "48,9%",
+      "variavel": "domicílios não atendidos pela rede de esgotos em 1998",
+      "unidade_de_medida": "% dos domicílios",
+      "denominador": null
+    },
+    {
+      "claim": "Apenas 24% do esgoto produzido nos domicílios atendidos pelas 27 grandes companhias estaduais recebia tratamento.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0080",
+      "pagina": 43,
+      "valor": "24%",
+      "variavel": "esgoto sanitário tratado pelas grandes companhias estaduais",
+      "unidade_de_medida": "% do esgoto produzido",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2008, os 10% mais ricos da população brasileira se apropriavam de 75% das riquezas do país, segundo o IPEA.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0087",
+      "pagina": 45,
+      "valor": "75%",
+      "variavel": "riqueza nacional apropriada pelos 10% mais ricos (2008)",
+      "unidade_de_medida": "% da riqueza",
+      "denominador": null
+    },
+    {
+      "claim": "Levantamento do CREA-MG de 2001 constatou que cerca de 70% das construções de Minas Gerais eram irregulares.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0091",
+      "pagina": 46,
+      "valor": "70%",
+      "variavel": "construções irregulares em Minas Gerais (CREA-MG, 2001)",
+      "unidade_de_medida": "% das construções",
+      "denominador": null
+    },
+    {
+      "claim": "Os contratos de estágio dos alunos do Programa de Arquitetura Pública tinham vigência de 06 (seis) meses.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0097",
+      "pagina": 49,
+      "valor": "06 (seis) meses",
+      "variavel": "vigência do contrato de estágio dos alunos",
+      "unidade_de_medida": "meses",
+      "denominador": null
+    },
+    {
+      "claim": "O programa atuou em Cataguases durante trinta meses, de agosto de 2004 a janeiro de 2007.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0105",
+      "pagina": 54,
+      "valor": "trinta meses",
+      "variavel": "duração da atuação em Cataguases",
+      "unidade_de_medida": "meses",
+      "denominador": null
+    },
+    {
+      "claim": "Em Cataguases, 34 estudantes-residentes estagiaram ao longo dos trinta meses, em grupos de quatro a seis por semestre letivo.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0105",
+      "pagina": 54,
+      "valor": "34",
+      "variavel": "estudantes-residentes que estagiaram em Cataguases",
+      "unidade_de_medida": "estudantes",
+      "denominador": null
+    },
+    {
+      "claim": "A proposta do programa em Cataguases era um projeto gratuito e personalizado de moradia de até 60m², com projeto estrutural, hidráulico e elétrico, anotação de responsabilidade técnica no CREA-MG e alvará de construção.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0107",
+      "pagina": 55,
+      "valor": "60m²",
+      "variavel": "área máxima da moradia projetada por família",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "No bairro São Cristóvão, em Cataguases, 43 famílias que haviam recebido lotes doados pela Prefeitura optaram por aderir à proposta de projeto gratuito.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0110",
+      "pagina": 57,
+      "valor": "43",
+      "variavel": "famílias que aderiram à proposta no bairro São Cristóvão",
+      "unidade_de_medida": "famílias",
+      "denominador": "famílias que receberam lotes doados no bairro"
+    },
+    {
+      "claim": "Depois de São Cristóvão, o programa se estendeu às famílias de baixa renda de todo o município de Cataguases, atendendo aproximadamente 70 famílias.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0110",
+      "pagina": 57,
+      "valor": "70",
+      "variavel": "famílias atendidas no conjunto do município de Cataguases",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "A quarta etapa do projeto urbano de Barbacena previa transformar em pista de caminhada e ciclovia um trecho de 2,5km da Avenida Governador Bias Fortes.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0114",
+      "pagina": 58,
+      "valor": "2,5km",
+      "variavel": "extensão do trecho proposto para ciclovia",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "A população de Barbacena foi projetada pelo IBGE, em 2009, em 128.572 habitantes.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0123",
+      "pagina": 64,
+      "valor": "128.572",
+      "variavel": "população projetada de Barbacena (IBGE, 2009)",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2010 a situação do município já estava fora de controle após aproximadamente 50 anos de ocupações clandestinas.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0180",
+      "pagina": 91,
+      "valor": "50 anos",
+      "variavel": "duração acumulada das ocupações clandestinas em Barbacena",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    },
+    {
+      "claim": "O Bairro Nove de Março tinha, em 2010, aproximadamente 18 anos de existência.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0185",
+      "pagina": 97,
+      "valor": "18 anos",
+      "variavel": "tempo de existência do Bairro Nove de Março",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    },
+    {
+      "claim": "Na época da construção do bairro foram cadastradas aproximadamente 200 famílias de baixa renda, que receberam o lote por doação e construíram as casas em regime de mutirão comunitário.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0188",
+      "pagina": 99,
+      "valor": "200 famílias",
+      "variavel": "famílias cadastradas na construção do bairro",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2010 havia cerca de 430 famílias residentes no Bairro Nove de Março, com serviços básicos de água, luz e esgoto, mas acesso precário a saúde e educação e nenhuma área de lazer.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0190",
+      "pagina": 101,
+      "valor": "430 famílias",
+      "variavel": "famílias residentes no bairro em 2010",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O projeto de loteamento da primeira fase previa abrigar 200 famílias de baixa renda em lotes de 160 a 200m².",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0209",
+      "pagina": 113,
+      "valor": "200 famílias",
+      "variavel": "famílias previstas no projeto de loteamento da primeira fase",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Cerca de 25% do loteamento possui taxas de declividade acima de 30%, o que, para a obra, comprometeu parte do assentamento desde o projeto.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0212",
+      "pagina": 115,
+      "valor": "25%",
+      "variavel": "loteamento com declividade acima de 30%",
+      "unidade_de_medida": "% do loteamento",
+      "denominador": null
+    },
+    {
+      "claim": "Aproximadamente 10% das vias do bairro estão em faixas de declividade maior que 30%, tornando-se inadequadas.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0214",
+      "pagina": 117,
+      "valor": "10%",
+      "variavel": "vias em declividade acima de 30%",
+      "unidade_de_medida": "% das vias",
+      "denominador": null
+    },
+    {
+      "claim": "O bairro tinha 645 lotes construídos, que representavam 86,21% da área total, com lotes ainda disponíveis para realocar famílias em áreas de risco.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0219",
+      "pagina": 121,
+      "valor": "645",
+      "variavel": "lotes construídos no bairro",
+      "unidade_de_medida": "lotes",
+      "denominador": "86,21% da área total do bairro"
+    },
+    {
+      "claim": "A obra estima que, com apoio técnico e organização do poder público, o projeto seria capaz de beneficiar cerca de 2.500 pessoas diretamente (o texto escreve \"2.500 (duas mil)\", com divergência entre algarismo e palavra).",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0252",
+      "pagina": 153,
+      "valor": "2.500",
+      "variavel": "pessoas que seriam beneficiadas diretamente pelo projeto",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "Maricato, citada pela obra, afirma que a parcela da população urbana que vive na ilegalidade pode chegar a 50% nas cidades brasileiras.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0263",
+      "pagina": 159,
+      "valor": "50%",
+      "variavel": "população urbana vivendo na ilegalidade",
+      "unidade_de_medida": "% da população urbana",
+      "denominador": null
+    },
+    {
+      "claim": "O Ministério das Cidades selecionou o Programa de Arquitetura Pública da UFMG como uma das 12 experiências nacionais bem-sucedidas em assistência técnica à moradia de interesse social.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0265",
+      "pagina": 159,
+      "valor": "12",
+      "variavel": "experiências nacionais selecionadas pelo Ministério das Cidades",
+      "unidade_de_medida": "experiências",
+      "denominador": null
+    },
+    {
+      "claim": "O projeto do Nove de Março serviu de base para Barbacena ser contemplada em 2008 com ações do PAC, num montante da ordem de R$ 6 milhões.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0269",
+      "pagina": 161,
+      "valor": "R$ 6 milhões",
+      "variavel": "investimento do PAC destinado a Barbacena",
+      "unidade_de_medida": "R$",
+      "denominador": "R$ 5 milhões federais e R$ 1 milhão municipal"
+    },
+    {
+      "claim": "O plano de assistência técnica habitacional vinculado ao FNHIS previa atender 100 famílias no primeiro módulo de atuação.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0270",
+      "pagina": 161,
+      "valor": "100 famílias",
+      "variavel": "famílias previstas para o primeiro módulo de assistência técnica",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Barbacena contratou dois arquitetos para o setor de Ação Estratégica, a fim de elaborar projetos de captação de recursos estaduais e federais.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0272",
+      "pagina": 162,
+      "valor": "dois arquitetos",
+      "variavel": "arquitetos contratados pelo município para o setor de Ação Estratégica",
+      "unidade_de_medida": "arquitetos",
+      "denominador": null
+    },
+    {
+      "claim": "Barbacena aderiu em 2010 ao Minha Casa, Minha Vida, com previsão de construção de 200 casas populares.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0273",
+      "pagina": 162,
+      "valor": "200 casas",
+      "variavel": "casas populares previstas pelo Minha Casa, Minha Vida em Barbacena",
+      "unidade_de_medida": "casas",
+      "denominador": null
+    },
+    {
+      "claim": "Para 2011, Barbacena preencheu os editais do PAC 2 prevendo captar R$ 25 milhões para atender mais seis bairros precários.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0273",
+      "pagina": 162,
+      "valor": "R$ 25 milhões",
+      "variavel": "captação prevista no PAC 2 para Barbacena",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "A obra registra o déficit habitacional brasileiro como \"7.223 milhões\" (grafia do original, sem a fonte detalhada na unidade).",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0281",
+      "pagina": 167,
+      "valor": "7.223 milhões",
+      "variavel": "déficit habitacional brasileiro declarado pela obra",
+      "unidade_de_medida": "domicílios",
+      "denominador": null
+    },
+    {
+      "claim": "Mais de 80% das moradias brasileiras foram feitas em regime de autoconstrução, sem planejamento urbano.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0282",
+      "pagina": 167,
+      "valor": "80%",
+      "variavel": "moradias brasileiras autoconstruídas",
+      "unidade_de_medida": "% das moradias",
+      "denominador": null
+    },
+    {
+      "claim": "Estima-se que existam mais de 5,5 milhões de habitações irregulares apenas na cidade de São Paulo.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0287",
+      "pagina": 168,
+      "valor": "5,5 milhões",
+      "variavel": "habitações irregulares na cidade de São Paulo",
+      "unidade_de_medida": "habitações",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A dissertação apresenta um programa de extensão universitária como instrumento de requalificação urbana de municípios de Minas Gerais, tomando como estudo de caso um bairro de periferia de baixa renda.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0009",
+      "pagina": 15
+    },
+    {
+      "claim": "O programa é o Laboratório de Arquitetura Pública (LAP), ligado ao núcleo de pós-graduação da UFMG, e atua em parceria público-privada, como com o CREA-MG (Conselho Regional de Engenharia, Arquitetura e Agronomia de Minas Gerais) e as prefeituras locais.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0010",
+      "pagina": 15
+    },
+    {
+      "claim": "Nas periferias, as edificações e suas implantações não têm acompanhamento técnico nem projeto elaborado por profissional habilitado — a condição que o programa se propõe a enfrentar.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0028",
+      "pagina": 22
+    },
+    {
+      "claim": "A Escola de Arquitetura da UFMG já mantinha tradicionalmente um programa de extensão ligado à assistência técnica urbana e habitacional; o Programa de Arquitetura Pública se distingue por conservar caráter popular e participativo e legitimar as soluções técnicas caso a caso.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0091",
+      "pagina": 46
+    },
+    {
+      "claim": "O programa inicia as atividades em janeiro de 2004 com alunos de graduação selecionados, sob coordenação de professores e pesquisadores das áreas técnicas e de coordenadores locais que articulam prefeituras e Escola de Arquitetura.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0092",
+      "pagina": 47
+    },
+    {
+      "claim": "Cada assistência técnica prestada é única, variando a forma de contrato, os parceiros e as demandas; entre as atuações a obra cita reabilitação de centros históricos, planos diretores participativos e assistência técnica em habitação social em Cataguases e Barbacena.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0096",
+      "pagina": 48
+    },
+    {
+      "claim": "O conceito de assistência técnica adotado pelo programa não se limita à elaboração de projetos: inclui apoio e suporte à parte executiva e ao acompanhamento da obra.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0099",
+      "pagina": 50
+    },
+    {
+      "claim": "Em Cataguases o programa funcionou como um \"internato rural\" adaptado à arquitetura: grupos de quatro a seis estudantes do quinto ao nono período residiam no município a cada semestre, sob orientação de arquiteto-coordenador local e professores.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0105",
+      "pagina": 54
+    },
+    {
+      "claim": "A proposta em Cataguases era dar a cada família um projeto gratuito e personalizado, com projetos estrutural, hidráulico e elétrico, anotação de responsabilidade técnica no CREA-MG e alvará; as famílias pagavam apenas a ART e o alvará, e a construção ficava a seu cargo com acompanhamento técnico.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0107",
+      "pagina": 55
+    },
+    {
+      "claim": "O critério de seleção das famílias era renda familiar de até três salários mínimos, avaliada pela Secretaria Municipal de Ação Social, cabendo à Secretaria de Engenharia avaliar localização e condições físicas e de propriedade do lote.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0108",
+      "pagina": 55
+    },
+    {
+      "claim": "Em Cataguases, 43 famílias que haviam recebido lotes doados no bairro São Cristóvão aderiram à proposta, e o programa depois se estendeu às famílias de baixa renda de todo o município, atendendo aproximadamente 70 famílias.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0110",
+      "pagina": 57
+    },
+    {
+      "claim": "Em Barbacena, o convênio na prática não se cumpriu como previsto: a demanda municipal passou a ser um projeto piloto de melhoria urbana em um bairro de baixa renda da periferia, com a finalidade declarada de gerar uma melhor \"imagem do local\".",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0117",
+      "pagina": 62
+    },
+    {
+      "claim": "O Bairro Nove de Março é apresentado como exemplo de política populista local: cria condições para uma ocupação regular que depois se torna irregular pela omissão, pela não aplicação da legislação e pela benevolência do poder público.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0184",
+      "pagina": 95
+    },
+    {
+      "claim": "Em 1989 a gestão municipal articulou parcerias para criar um bairro de baixa renda; em 1992 a Fundação Hospitalar do Estado de Minas Gerais cedeu parte do terreno à Prefeitura, que se aliou à FEC-CASA (Fundação Educacional Cultural Comunitária de Assistência Social) para construir.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0186",
+      "pagina": 98
+    },
+    {
+      "claim": "A construção do bairro combinou doação de lotes e mutirão comunitário, com a intenção declarada de minimizar o déficit habitacional e, ao mesmo tempo, capacitar os moradores para o trabalho na construção civil.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0188",
+      "pagina": 99
+    },
+    {
+      "claim": "Os lotes foram doados em regime de concessão de 20 anos, mas a Prefeitura não cumpriu os acordos e nenhuma família possui titularidade nem escritura registrada; a Fundação CASA abandonou a obra em 1994, deixando o bairro semi-construído.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0190",
+      "pagina": 101
+    },
+    {
+      "claim": "Dois grupos disputavam a liderança do bairro — um ligado à Igreja Católica e outro à Pastoral e à ONG \"Nós do Nove\" —, sem liderança reconhecida por toda a comunidade, o que impedia mobilização coletiva.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0195",
+      "pagina": 104
+    },
+    {
+      "claim": "A expectativa do poder público era implantar o projeto piloto em três etapas (curto, médio e longo prazo), mas o foco não estava no setor social e sim no físico, sugerindo-se tratamento de fachadas e paisagismo para gerar resultado positivo na imagem do bairro.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0197",
+      "pagina": 105
+    },
+    {
+      "claim": "A Fundação CASA desenvolveu um único modelo para todas as 200 residências da primeira fase: uma unidade básica de quatro cômodos, subdimensionada para abrigar uma família.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0221",
+      "pagina": 124
+    },
+    {
+      "claim": "O projeto do bairro foi concluído em meados de janeiro de 2008, ao fim de dois anos, mas nada foi construído pelo poder público: o calendário coincidiu com o ano eleitoral e as atenções se voltaram à campanha de reeleição.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0249",
+      "pagina": 152
+    },
+    {
+      "claim": "As intervenções se resumiram a ações paliativas de melhoria momentânea das vias; nenhuma casa recebeu projeto real de reforma e nenhuma família foi realocada das áreas de risco, ao contrário do previsto no levantamento.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0250",
+      "pagina": 153
+    },
+    {
+      "claim": "A obra interpreta o resultado como descaso com as questões sociais e habitacionais: o foco se voltou à área central de Barbacena, cujo projeto de embelezamento foi parcialmente concluído em dezembro de 2008 sob críticas de moradores e usuários.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0251",
+      "pagina": 153
+    },
+    {
+      "claim": "Enquanto os bairros de periferia seguiam em degradação, a obra sustenta que o projeto, com atenção e organização do poder público local, poderia gerar avanço na melhoria do Nove de Março — e ressalva que ele serviu sobretudo para captar recursos para Barbacena.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0252",
+      "pagina": 153
+    },
+    {
+      "claim": "A obra avalia que a trajetória histórica das assistências técnicas a bairros e assentamentos precários no Brasil, apesar de iniciativas importantes, ainda está longe de um patamar considerado ideal.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0261",
+      "pagina": 158
+    },
+    {
+      "claim": "A conclusão propõe duas frentes: sanar ou minimizar os problemas existentes na estrutura urbana, habitacional e fundiária por meio de consultorias e assistências técnicas que gerem planos e projetos, e manter esses programas reconhecendo a importância do serviço técnico.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0263",
+      "pagina": 159
+    },
+    {
+      "claim": "O Programa de Arquitetura Pública foi reconhecido pelo governo federal, por meio do Ministério das Cidades, como uma das 12 experiências nacionais bem-sucedidas em assistência técnica à moradia de interesse social, e apresentado em seminário em Campo Grande, em outubro de 2005.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0265",
+      "pagina": 159
+    },
+    {
+      "claim": "A obra conclui que o Programa de Arquitetura Pública se mostra um instrumento eficaz de requalificação urbana, com método participativo que envolve comunidade, iniciativa pública e privada e legitima os projetos pelo intercâmbio entre o universo acadêmico e a realidade empírica.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0267",
+      "pagina": 160
+    },
+    {
+      "claim": "Apesar de o projeto do Nove de Março não ter sido executado em 2008, o estudo serviu para instruir editais federais: Barbacena foi contemplada com ações do PAC e o projeto piloto foi replicado nos bairros Santa Maria, Guarani e Nova Cidade.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0269",
+      "pagina": 161
+    },
+    {
+      "claim": "Barbacena contratou dois arquitetos para o setor de Ação Estratégica e manteve a Escola de Arquitetura da UFMG como consultora técnica dos três planos ligados ao FNHIS (Plano Local de Habitação de Interesse Social, assistência técnica habitacional e mobilização comunitária).",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0272",
+      "pagina": 162
+    },
+    {
+      "claim": "A obra defende que a assistência técnica tem função social porque permite melhorar os padrões de construção e o nível de conforto das famílias de baixa renda em projetos de habitação de interesse social.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0274",
+      "pagina": 165
+    },
+    {
+      "claim": "A obra sustenta que o direito à moradia carece de maior assistência do Estado: não há, no sistema público, rede de engenheiros, arquitetos e urbanistas comparável às redes de saúde, justiça e educação.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0275",
+      "pagina": 165
+    },
+    {
+      "claim": "A desestruturação do Estado na última década esvaziou quadros e terceirizou parte de sua inteligência, e a carência municipal de profissionais qualificados dificulta o acesso a recursos disponíveis, muitos não reembolsáveis.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0278",
+      "pagina": 166
+    },
+    {
+      "claim": "Como movimentos sociais não dispõem de recursos para contratar consultores e muitos programas não preveem esse gasto, a obra defende que programas universitários, por convênios com prefeituras, supram essa carência.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0279",
+      "pagina": 166
+    },
+    {
+      "claim": "A obrigação do Estado de oferecer assistência técnica à moradia foi proposta no Projeto de Lei nº 6.981, de 2006, do deputado Zezéu Ribeiro, aprovado pela Câmara Federal em dezembro de 2008 (a Lei nº 11.888/2008).",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0283",
+      "pagina": 167
+    },
+    {
+      "claim": "A obra situa a abertura política dos anos 1980, a Constituição de 1988, a organização do terceiro setor e o Estatuto da Cidade (2001) como os caminhos que tornaram possível a assistência técnica para o brasileiro construir sua casa.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0286",
+      "pagina": 168
+    },
+    {
+      "claim": "A UCB (União Comunitária de Barbacena) foi criada por projeto de lei municipal que elegia e empossava lideranças de bairro, mas, segundo os moradores, não exercia representação real da comunidade.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0292",
+      "pagina": 170
+    },
+    {
+      "claim": "A obra registra que o resíduo de manganês descartado pela RDM virou a principal fonte de renda de crianças, adolescentes e famílias do bairro, com risco ambiental e violação de direitos, e que a empresa não assume responsabilidade social.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0314",
+      "pagina": 178
+    },
+    {
+      "claim": "O preconceito da cidade contra o bairro, visto como reduto de marginalidade, dificulta emprego, crédito e vagas em escolas e produz baixa autoestima na comunidade.",
+      "unidade_id": "vieira-2010-assistencia-tecnica:u0317",
+      "pagina": 179
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A própria obra afirma que cada assistência técnica prestada é única, variando contrato, parceiros e demandas, o que impede tomar um caso como modelo geral (u0096, p.48).",
+    "A escolha do bairro não atendeu apenas a critérios técnicos: a equipe buscou um bairro carente que ao mesmo tempo atendesse aos interesses políticos da administração local (u0121, p.63).",
+    "Não havia estudo sistematizado sobre a influência dos municípios vizinhos na questão habitacional de Barbacena (u0129, p.68).",
+    "As entrevistas de leitura da imagem urbana foram feitas com uma pequena amostra de moradores (u0133, p.69).",
+    "O IBGE não contabiliza como favela núcleos com menos de cinquenta unidades e há dificuldade de identificar a situação fundiária dos assentamentos, o que subestima os números usados no diagnóstico (u0072, p.40).",
+    "O projeto do Nove de Março não foi implantado: o orçamento foi apresentado, mas nada foi construído pelo poder público, de modo que a obra avalia um projeto, não resultados construídos (u0249, p.152; u0250, p.153).",
+    "A obra reconhece que a trajetória das assistências técnicas no Brasil ainda está longe de um patamar considerado ideal (u0261, p.158)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Dizer que o projeto requalificou o Bairro Nove de Março: a obra declara que nada foi construído pelo poder público e que as intervenções se resumiram a ações paliativas nas vias (u0249, p.152; u0250, p.153).",
+    "Afirmar que famílias foram retiradas de áreas de risco: a obra registra que nenhuma família foi realocada, ao contrário do previsto no levantamento (u0250, p.153).",
+    "Apresentar o Programa de Arquitetura Pública como aplicação da Lei nº 11.888/2008 (Lei de Assistência Técnica): o projeto do bairro é de 2006-2008 e a obra trata a obrigação legal ainda como Projeto de Lei nº 6.981/2006, aprovado na Câmara em dezembro de 2008 (u0283, p.167; u0284, p.168).",
+    "Tratar as cerca de 2.500 pessoas como beneficiárias efetivas: o número é condicional — o que o projeto 'seria capaz' de gerar com apoio do poder público (u0252, p.153).",
+    "Generalizar os resultados de Barbacena para o Brasil ou para 'cidades de médio porte': é estudo de caso único, com bairro escolhido também por conveniência política, e a obra afirma que cada assistência técnica é única (u0096, p.48; u0121, p.63).",
+    "Citar '7.223 milhões' de déficit habitacional como dado preciso e atualizado: é a grafia do original, sem a fonte detalhada na unidade, e a ordem de grandeza é incompatível com as demais séries citadas (u0281, p.167).",
+    "Usar os percentuais de 40% de arquitetos atuando no campo e 82% de setores públicos sem arquiteto como retrato atual: são pesquisas do IAB de 2005, citadas pela obra (u0004, p.4).",
+    "Somar as 200 famílias cadastradas na construção (1994), as cerca de 430 famílias residentes em 2010 e as 'mais de 650' pessoas mencionadas como se medissem o mesmo universo (u0188, p.99; u0190, p.101; u0185, p.97).",
+    "Afirmar que o bairro é pouco adensado como padrão das periferias brasileiras: a obra diz justamente que, comparado às demais áreas periféricas típicas, o Nove de Março é pouco adensado (u0219, p.121).",
+    "Dizer que a UCB (União Comunitária de Barbacena) representava a comunidade: a obra mostra que ela foi criada por lei municipal, sem representatividade real segundo os moradores (u0292, p.170).",
+    "Atribuir o investimento de R$ 6 milhões ao Programa de Arquitetura Pública: o valor é do PAC municipal, e o programa forneceu o projeto que instruiu a candidatura (u0269, p.161)."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "É obra limítrofe e nuclear ao mesmo tempo: o objeto central é um programa de extensão universitária de assistência técnica de arquitetura e engenharia a municípios e a famílias de baixa renda — em Cataguases com projeto individualizado e gratuito por família, critério de três salários mínimos, ART e alvará, que é a prática da ATHIS antes da Lei nº 11.888/2008. Mas a maior parte do livro trata de requalificação urbana e de morfologia do assentamento, não de assistência técnica em sentido estrito, e o estudo de caso termina sem obra executada. Entra no acervo como ATHIS por documentar a formação do campo (o programa é posteriormente reconhecido pelo Ministério das Cidades) e por registrar, com dados primários, por que a assistência técnica não se converte em intervenção."
+  }
+}

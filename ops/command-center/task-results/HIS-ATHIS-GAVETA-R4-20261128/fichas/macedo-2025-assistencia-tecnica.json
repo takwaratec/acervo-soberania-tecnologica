@@ -1,0 +1,502 @@
+{
+ "obra": "macedo-2025-assistencia-tecnica",
+ "titulo": "Assistência técnica em conflitos fundiários: a função social da arquitetura e urbanismo no direito à moradia na região metropolitana de Belém",
+ "autoria": "Macedo, Ana Clara de Azevedo Fonseca",
+ "ano": 2025,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Direito e Desenvolvimento da Amazônia (PPGDDA), Instituto de Ciências Jurídicas (ICJ), Universidade Federal do Pará (UFPA) — Mestrado em Direito",
+ "doi_ou_url": null,
+ "tese": "A atuação do arquiteto e urbanista que articula Assistência Técnica em Habitação de Interesse Social (ATHIS), Regularização Fundiária Urbana (REURB) e mediação atua na prevenção, mediação e tratamento de conflitos fundiários coletivos e na efetivação do direito à moradia, mas essa potência é limitada pela ausência de política permanente, de financiamento e de remuneração profissional.",
+ "objetivo": "Analisar de que modo as atribuições da Arquitetura e Urbanismo, articuladas a instrumentos da política urbana como a ATHIS e a REURB, podem contribuir para a prevenção, mediação e tratamento de conflitos fundiários em territórios populares da Região Metropolitana de Belém, e relatar a prática profissional da autora nesses territórios.",
+ "metodo": "Pesquisa qualitativa de caráter teórico-dedutivo, com revisão de literatura e de marcos normativos (Lei nº 11.888/2008, Lei nº 13.465/2017, Estatuto da Cidade, resoluções do CAU/BR e do CNJ) e análise temática de duas experiências práticas em que a autora atuou como assistente técnica, com observação participante, relatórios técnicos e peças produzidas em campo (plantas, laudos, estudo para REURB). O produto interventivo é a relatoria do evento “CAU na Comunidade”, realizado em 23 de agosto de 2025.",
+ "corpus_da_obra": "Duas experiências na Região Metropolitana de Belém: a Comunidade Deus é Fiel (Ananindeua, ocupação iniciada em 2018, cerca de 300 famílias, 8.383,912 m², acordo de compra, estudo para REURB-S pela Clínica Multivercidades da Amazônia) e o caso Irmãos Pinheiro (disputa possessória intrafamiliar em lote com 33 m² de área herdada, mediado no CEJUSC vinculado à UFPA). Somam-se dados dos Censos do CAU de 2012 e 2020, do Observatório ATHIS, do Projeto Meu Endereço/Ter Paz, da Resolução CNJ nº 510/2023 e a relatoria do evento CAU na Comunidade.",
+ "achados_quantitativos": [
+  {
+   "claim": "A integração entre a Assistência Técnica em Habitação de Interesse Social (ATHIS) e a Regularização Fundiária Urbana (REURB) contribui, direta ou indiretamente, para pelo menos 8 dos 17 Objetivos de Desenvolvimento Sustentável (ODS) da Agenda 2030.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0010",
+   "pagina": 13,
+   "valor": "8",
+   "variavel": "ODS atendidos pela integração ATHIS-REURB",
+   "unidade_de_medida": "objetivos",
+   "denominador": "17 ODS da Agenda 2030"
+  },
+  {
+   "claim": "A Emenda Popular da Reforma Urbana, levada à Assembleia Constituinte de 1988, foi subscrita por mais de 100 mil organizações sociais e cidadãos.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0037",
+   "pagina": 24,
+   "valor": "100 mil",
+   "variavel": "subscritores da Emenda Popular da Reforma Urbana",
+   "unidade_de_medida": "organizações e cidadãos",
+   "denominador": null
+  },
+  {
+   "claim": "A isenção da anuidade do Conselho de Arquitetura e Urbanismo (CAU), para pessoa física, alcança apenas profissionais com 40 anos de contribuição comprovados ou diagnosticados com doença grave.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0045",
+   "pagina": 28,
+   "valor": "40",
+   "variavel": "tempo de contribuição exigido para isenção de anuidade",
+   "unidade_de_medida": "anos",
+   "denominador": null
+  },
+  {
+   "claim": "O 2º Censo do CAU, realizado entre janeiro e junho de 2020, ouviu 41.897 arquitetos e urbanistas, cerca de 23% dos 180 mil profissionais então registrados no país.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0049",
+   "pagina": 31,
+   "valor": "41.897",
+   "variavel": "arquitetos e urbanistas participantes do 2º Censo",
+   "unidade_de_medida": "profissionais",
+   "denominador": "180 mil profissionais registrados (23%)"
+  },
+  {
+   "claim": "Em 2025 o CAU/BR contabilizava 238.794 profissionais registrados, contra cerca de 99 mil em 2012.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0049",
+   "pagina": 31,
+   "valor": "238.794",
+   "variavel": "arquitetos e urbanistas com registro ativo em 2025",
+   "unidade_de_medida": "profissionais",
+   "denominador": null
+  },
+  {
+   "claim": "O Brasil tinha cerca de 240.184 arquitetos e urbanistas ativos em agosto de 2025, segundo o CAU/BR.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0060",
+   "pagina": 36,
+   "valor": "240.184",
+   "variavel": "arquitetos e urbanistas ativos no país",
+   "unidade_de_medida": "profissionais",
+   "denominador": null
+  },
+  {
+   "claim": "Esse contingente equivalia a um arquiteto e urbanista para cada 849 habitantes.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0060",
+   "pagina": 36,
+   "valor": "849",
+   "variavel": "habitantes por arquiteto e urbanista ativo",
+   "unidade_de_medida": "habitantes",
+   "denominador": null
+  },
+  {
+   "claim": "Aproximadamente 85% das moradias do país foram construídas por autoconstrução, segundo o CAU/BR e o DataFolha (2015).",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0060",
+   "pagina": 36,
+   "valor": "85",
+   "variavel": "moradias construídas por autoconstrução",
+   "unidade_de_medida": "%",
+   "denominador": "total de moradias do país"
+  },
+  {
+   "claim": "Pouco mais de 87% da população brasileira residia em cidades em 2022 (IBGE).",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0075",
+   "pagina": 41,
+   "valor": "87",
+   "variavel": "população brasileira residente em cidades",
+   "unidade_de_medida": "%",
+   "denominador": "população total do Brasil"
+  },
+  {
+   "claim": "Mais de 70% da população da Amazônia brasileira vive em cidades.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0083",
+   "pagina": 45,
+   "valor": "70",
+   "variavel": "população da Amazônia residente em cidades",
+   "unidade_de_medida": "%",
+   "denominador": "população da região amazônica"
+  },
+  {
+   "claim": "A Amazônia Legal tem 772 municípios distribuídos em nove unidades federativas; fora Belém e Manaus, são em sua maioria de pequeno e médio porte.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0084",
+   "pagina": 45,
+   "valor": "772",
+   "variavel": "municípios da Amazônia Legal",
+   "unidade_de_medida": "municípios",
+   "denominador": "nove unidades federativas"
+  },
+  {
+   "claim": "A Amazônia Legal concentrava cerca de 14% do déficit habitacional absoluto do país em 2022.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0089",
+   "pagina": 47,
+   "valor": "14",
+   "variavel": "participação da Amazônia Legal no déficit habitacional absoluto",
+   "unidade_de_medida": "%",
+   "denominador": "déficit habitacional absoluto do país"
+  },
+  {
+   "claim": "Em termos relativos, o Pará tinha 84,1% dos domicílios ocupados com alguma inadequação habitacional, atrás apenas do Amapá (85,9%), segundo a Fundação João Pinheiro (2024).",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0089",
+   "pagina": 47,
+   "valor": "84,1",
+   "variavel": "domicílios ocupados com alguma inadequação habitacional no Pará",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios ocupados no estado"
+  },
+  {
+   "claim": "Estudo de 2019 registrou média de 10 a 12 solicitações por dia de orientação e mediação de conflitos fundiários e de vizinhança nos bairros Terra Firme e Guamá, em Belém.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0097",
+   "pagina": 49,
+   "valor": "10 a 12",
+   "variavel": "solicitações de orientação e mediação de conflitos",
+   "unidade_de_medida": "solicitações/dia",
+   "denominador": null
+  },
+  {
+   "claim": "As áreas de baixada de Belém — como os bairros Terra Firme e Guamá — situam-se abaixo da cota altimétrica de 4,0 m (ou 4,50 m, conforme a fonte de 1976) e estão sujeitas a alagamentos e inundações periódicas.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0098",
+   "pagina": 49,
+   "valor": "4,0",
+   "variavel": "cota altimétrica das áreas de baixada",
+   "unidade_de_medida": "m",
+   "denominador": null
+  },
+  {
+   "claim": "De 27 Defensorias Públicas estaduais e do Distrito Federal analisadas, 14 tinham núcleo especializado em direito à moradia (Noronha, 2024).",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0119",
+   "pagina": 59,
+   "valor": "14",
+   "variavel": "Defensorias com núcleo de moradia",
+   "unidade_de_medida": "Defensorias",
+   "denominador": "27 Defensorias analisadas"
+  },
+  {
+   "claim": "Apenas 8 das 14 Defensorias com núcleo de moradia contavam com equipe de assistência técnica integrada às suas ações.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0119",
+   "pagina": 59,
+   "valor": "8",
+   "variavel": "Defensorias com equipe de assistência técnica",
+   "unidade_de_medida": "Defensorias",
+   "denominador": "14 Defensorias com núcleo de moradia"
+  },
+  {
+   "claim": "O CAU/BR e os CAU estaduais devem destinar no mínimo 2% da Receita de Arrecadação Líquida (RAL) a ações de ATHIS.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0122",
+   "pagina": 61,
+   "valor": "2",
+   "variavel": "destinação mínima da arrecadação líquida para ATHIS",
+   "unidade_de_medida": "%",
+   "denominador": "Receita de Arrecadação Líquida"
+  },
+  {
+   "claim": "A política de fomento à ATHIS do sistema CAU viabilizou o patrocínio de aproximadamente 449 projetos.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0123",
+   "pagina": 61,
+   "valor": "449",
+   "variavel": "projetos patrocinados pela política de fomento",
+   "unidade_de_medida": "projetos",
+   "denominador": null
+  },
+  {
+   "claim": "A mesma política apoiou 202 Organizações da Sociedade Civil (OSCs).",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0123",
+   "pagina": 61,
+   "valor": "202",
+   "variavel": "organizações da sociedade civil apoiadas",
+   "unidade_de_medida": "organizações",
+   "denominador": null
+  },
+  {
+   "claim": "O Observatório ATHIS mapeou 49 legislações e normas de ATHIS distribuídas pelos 5.569 municípios brasileiros.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0123",
+   "pagina": 61,
+   "valor": "49",
+   "variavel": "legislações e normas de ATHIS mapeadas",
+   "unidade_de_medida": "legislações e normas",
+   "denominador": "5.569 municípios brasileiros"
+  },
+  {
+   "claim": "O Projeto Meu Endereço, criado em 2019 no Programa Territórios pela Paz (Ter Paz), atuou em 7 territórios da Região Metropolitana de Belém (RMB).",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0129",
+   "pagina": 64,
+   "valor": "7",
+   "variavel": "territórios atendidos pelo Programa Ter Paz",
+   "unidade_de_medida": "territórios",
+   "denominador": null
+  },
+  {
+   "claim": "A Comunidade Deus é Fiel, em Ananindeua (PA), formou-se em agosto de 2018 com 44 famílias.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0140",
+   "pagina": 69,
+   "valor": "44",
+   "variavel": "famílias na formação da comunidade",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "Em poucos meses a ocupação cresceu para cerca de 300 famílias.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0140",
+   "pagina": 69,
+   "valor": "300",
+   "variavel": "famílias após a expansão da ocupação",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "A área originalmente herdada que serviu de base à divisão da posse no caso Irmãos Pinheiro totaliza 33 m².",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0152",
+   "pagina": 74,
+   "valor": "33",
+   "variavel": "área do imóvel originalmente herdado",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "O evento “CAU na Comunidade”, realizado em 23 de agosto de 2025 na Usina da Paz do Jurunas, teve 50 participantes inscritos.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0191",
+   "pagina": 88,
+   "valor": "50",
+   "variavel": "participantes inscritos no evento",
+   "unidade_de_medida": "participantes",
+   "denominador": null
+  },
+  {
+   "claim": "A pesquisa-ação do Programa Integrathis, apresentada no evento, foi desenvolvida ao longo de 10 anos.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0193",
+   "pagina": 89,
+   "valor": "10",
+   "variavel": "duração da pesquisa-ação do Programa Integrathis",
+   "unidade_de_medida": "anos",
+   "denominador": null
+  },
+  {
+   "claim": "O assentamento Deus é Fiel está a aproximadamente 695 metros da faixa de Área de Preservação Permanente (APP) do Rio Maguari.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0203",
+   "pagina": 99,
+   "valor": "695",
+   "variavel": "distância do assentamento à APP",
+   "unidade_de_medida": "metros",
+   "denominador": null
+  },
+  {
+   "claim": "Os lotes da comunidade têm área média de 60 m².",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0208",
+   "pagina": 106,
+   "valor": "60",
+   "variavel": "área média de lote",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "O diagnóstico das moradias de Deus é Fiel baseou-se em amostra de 27,7% das moradias.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0211",
+   "pagina": 109,
+   "valor": "27,7",
+   "variavel": "dado amostral das moradias analisadas",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da comunidade"
+  },
+  {
+   "claim": "Os lotes estudados no projeto de adequação têm largura em torno de 4 a 6 m.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0229",
+   "pagina": 119,
+   "valor": "4 a 6",
+   "variavel": "largura dos lotes estudados",
+   "unidade_de_medida": "m",
+   "denominador": null
+  },
+  {
+   "claim": "O estudo recomenda afastamento de pelo menos 1,5 m entre a edificação e o limite do lote, para permitir ventilação e abertura de janelas.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0230",
+   "pagina": 119,
+   "valor": "1,5",
+   "variavel": "afastamento mínimo entre edificação e limite do lote",
+   "unidade_de_medida": "m",
+   "denominador": null
+  },
+  {
+   "claim": "O Lote Tipo 1 tem fachada de apenas 4 m, o que inviabiliza o afastamento mínimo em todas as faces do lote.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0231",
+   "pagina": 119,
+   "valor": "4",
+   "variavel": "largura da fachada do Lote Tipo 1",
+   "unidade_de_medida": "m",
+   "denominador": null
+  },
+  {
+   "claim": "O Lote Tipo 2 tem fachada de 5 m.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0233",
+   "pagina": 120,
+   "valor": "5",
+   "variavel": "largura da fachada do Lote Tipo 2",
+   "unidade_de_medida": "m",
+   "denominador": null
+  },
+  {
+   "claim": "A recomendação técnica é elevar o piso em relação ao solo em no mínimo 0.3 m, para evitar a umidade por capilaridade.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0244",
+   "pagina": 126,
+   "valor": "0.3",
+   "variavel": "elevação mínima do piso em relação ao solo",
+   "unidade_de_medida": "m",
+   "denominador": null
+  },
+  {
+   "claim": "O levantamento georreferenciado registra para a Comunidade Deus é Fiel a área de 8.383,912 m².",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0250",
+   "pagina": 130,
+   "valor": "8.383,912",
+   "variavel": "área do imóvel da comunidade",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "O perímetro do imóvel da Comunidade Deus é Fiel mede 397,972 m.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0250",
+   "pagina": 130,
+   "valor": "397,972",
+   "variavel": "perímetro do imóvel",
+   "unidade_de_medida": "m",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A produção informal de habitação é resposta direta das populações de baixa renda à urgência de morar e ocorre em áreas ambientalmente sensíveis, com adensamento populacional e disputa fundiária.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0008",
+   "pagina": 12
+  },
+  {
+   "claim": "O arquiteto e urbanista assume o papel de agente mediador e preventivo de conflitos territoriais, o que amplia a função social da profissão para além da dimensão técnica.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0030",
+   "pagina": 21
+  },
+  {
+   "claim": "Projeto arquitetônico, design de interiores e execução de obras seguem majoritários na profissão, mas emergem frentes de assessoria técnica em políticas habitacionais e de urbanismo participativo em territórios populares.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0052",
+   "pagina": 33
+  },
+  {
+   "claim": "Organizações da sociedade civil (OSCs) emergem como arranjos alternativos de prática profissional comprometida com a função social, mas dependem de editais esporádicos, voluntariado e redes informais, o que limita sua sustentabilidade.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0059",
+   "pagina": 36
+  },
+  {
+   "claim": "Instrumentos do Estatuto da Cidade — como Zonas Especiais de Interesse Social (ZEIS), usucapião coletivo e IPTU progressivo — foram concebidos para a realidade das grandes cidades e pouco dialogam com as especificidades territoriais, ambientais e culturais da Amazônia.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0080",
+   "pagina": 44
+  },
+  {
+   "claim": "Em municípios amazônicos, os planos diretores existem muitas vezes apenas formalmente, sem condições técnicas ou financeiras de implementação, o que desloca para soluções extrajudiciais, comunitárias e técnicas a efetivação parcial do direito à moradia.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0081",
+   "pagina": 44
+  },
+  {
+   "claim": "O modelo judicial convencional tende a reproduzir desigualdades nos conflitos fundiários de Belém, por assimetria de recursos entre as partes, complexidade jurídica e ausência de conhecimento técnico sobre os territórios populares.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0096",
+   "pagina": 49
+  },
+  {
+   "claim": "A desjudicialização proposta pela Resolução nº 510/2023 do Conselho Nacional de Justiça (CNJ) é uma oportunidade para formas plurais de justiça territorial, na qual a assistência técnica traduz as dinâmicas do território em linguagem técnico-jurídica sem descartar saberes comunitários.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0103",
+   "pagina": 51
+  },
+  {
+   "claim": "A Lei nº 11.888/2008 mantém enfoque limitado às melhorias habitacionais e às intervenções físicas, enquanto a prática em territórios populares articula a ATHIS à REURB, à mediação de conflitos e à produção de diagnósticos territoriais.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0115",
+   "pagina": 58
+  },
+  {
+   "claim": "A ATHIS não foi plenamente implementada em nível nacional e é frequentemente negligenciada na previsão orçamentária; a assessoria técnica popular preenche parte dessa lacuna sob instabilidade de financiamento.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0116",
+   "pagina": 59
+  },
+  {
+   "claim": "A obra distingue três campos: assistência técnica como termo genérico de prestação de serviços especializados; ATHIS como a política pública da Lei nº 11.888/2008, gratuita e vinculada à política habitacional; e assessoria técnica como prática crítica e engajada.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0120",
+   "pagina": 60
+  },
+  {
+   "claim": "A assessoria técnica caracteriza-se por relação horizontal entre técnicos e comunidades, co-produção de soluções e pedagogias emancipadoras, vinculada sobretudo a coletivos autônomos, organizações não governamentais e universidades públicas.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0121",
+   "pagina": 60
+  },
+  {
+   "claim": "Nenhuma das iniciativas de ATHIS mapeadas pela pesquisa se vinculava diretamente a práticas de mediação de conflitos, o que a obra aponta como lacuna do campo diante dos conflitos fundiários coletivos.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0126",
+   "pagina": 62
+  },
+  {
+   "claim": "Conflitos fundiários coletivos passam por estágios distintos que exigem assistência técnica integrada, e a presença de equipes em campo viabiliza identificar e encaminhar conflitos que não chegam ao sistema de justiça formal.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0127",
+   "pagina": 63
+  },
+  {
+   "claim": "O Projeto Meu Endereço foi criado em 2019 no âmbito do Programa Territórios pela Paz (Ter Paz), orientado pela Lei da ATHIS, e em quatro anos de atividades contribuiu para definir a agenda da política de assistência técnica no Pará.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0129",
+   "pagina": 64
+  },
+  {
+   "claim": "A experiência do projeto produziu quatro tipos de peças técnicas — planta de localização, planta de lote, laudo de condições socioambientais e guia de encaminhamento — e encaminhava casos a COHAB, CODEM, Comissão de Regularização Fundiária da UFPA e Defensoria Pública.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0135",
+   "pagina": 66
+  },
+  {
+   "claim": "No caso Deus é Fiel, o acordo de compra negociada consolidou a permanência da comunidade; em 2022 a Clínica Multivercidades da Amazônia foi solicitada a elaborar estudo técnico para o projeto urbanístico que subsidiaria a REURB de interesse social (REURB-S).",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0143",
+   "pagina": 70
+  },
+  {
+   "claim": "A reunião comunitária de 4 de novembro de 2023, na Usina da Paz do Icuí, validou coletivamente as adequações do parcelamento, inclusive a cessão de parte do lote por moradores próximos à área de risco.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0145",
+   "pagina": 71
+  },
+  {
+   "claim": "A organização comunitária teve protagonismo na compra negociada e na auto-organização do espaço, e o parcelamento autoconstruído evidencia o potencial comunitário de defesa do direito à moradia.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0148",
+   "pagina": 72
+  },
+  {
+   "claim": "Na mediação do caso Irmãos Pinheiro houve acordos parciais: cessão de parte do terreno para viabilizar cozinha e banheiro, execução de obra de acesso e divisão da posse em partes iguais.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0152",
+   "pagina": 74
+  },
+  {
+   "claim": "A obra registra a concepção de Myrian Cardoso, supervisora técnica do caso, de que a ATHIS deve ser instrumento de intervenções emergenciais e cirúrgicas, ajustadas às possibilidades reais de contexto e recursos.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0155",
+   "pagina": 76
+  },
+  {
+   "claim": "O caso Irmãos Pinheiro evidencia o potencial do espaço pré-processual como mecanismo de pacificação social em conflitos fundiários intrafamiliares, com escuta ativa e construção coletiva de soluções.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0158",
+   "pagina": 76
+  },
+  {
+   "claim": "Mediação e prática técnica são frequentemente voluntárias ou sustentadas por bolsas de pesquisa vinculadas a instituições de ensino superior, o que revela ausência de política estruturante e de remuneração justa no campo.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0162",
+   "pagina": 78
+  },
+  {
+   "claim": "A obra conclui que a hipótese se confirmou: a atuação técnica articulada a ATHIS e REURB transcende a dimensão técnica e se afirma como instrumento de mediação e prevenção de conflitos.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0166",
+   "pagina": 80
+  },
+  {
+   "claim": "O Programa Integrathis consolidou, em 10 anos de pesquisa-ação em sete territórios da RMB, um fluxo de atendimento que vai do acolhimento e triagem à vistoria, ao diagnóstico e ao estudo interventivo, e apontou a necessidade de reformular o ensino profissional.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0193",
+   "pagina": 89
+  },
+  {
+   "claim": "O segundo edital do CAU na Comunidade adotou remuneração por hora técnica para ampliar o alcance profissional, corrigindo limitação identificada na primeira edição.",
+   "unidade_id": "macedo-2025-assistencia-tecnica:u0196",
+   "pagina": 90
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A obra declara que, por ser dissertação baseada na sistematização de experiências, os resultados não podem ser generalizados para todos os contextos, e que é difícil mensurar o impacto direto e de longo prazo das intervenções, o que exigiria estudos longitudinais (u0166, p.80).",
+  "As visitas técnicas dos casos relatados não seguiram o modelo proposto no anexo da Resolução nº 510/2023 do CNJ, o que a autora registra como indicativo da necessidade de abordagens metodológicas flexíveis (u0139, p.68).",
+  "O estado da arte sobre a atuação de arquitetos e urbanistas em conflitos fundiários é declarado incipiente, com escassez de referências consolidadas, o que levou o estudo a se apoiar também em experiências práticas sistematizadas pela autora (u0014, p.14).",
+  "A autora assume a primeira pessoa como posicionamento metodológico, reconhecendo seu envolvimento direto na produção das experiências relatadas (u0137, p.68).",
+  "Os casos foram escolhidos por representatividade em relação às problemáticas do estudo, e não por critério amostral (u0138, p.68)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Generalizar os resultados dos dois casos (Deus é Fiel e Irmãos Pinheiro) para a Região Metropolitana de Belém ou para o Brasil: a obra declara expressamente que não são generalizáveis (u0166, p.80).",
+  "Afirmar que a ATHIS da Lei nº 11.888/2008 está implementada em escala nacional ou que conta com financiamento permanente: a obra sustenta o contrário, apontando negligência orçamentária e dependência de editais (u0116, p.59).",
+  "Atribuir a esta obra a destinação de 3% da arrecadação líquida do sistema CAU à ATHIS: o texto registra o piso de 2% (u0122, p.61) e não trata de alteração posterior do percentual.",
+  "Atribuir ao Projeto Meu Endereço cobertura de toda a Região Metropolitana de Belém: a atuação descrita é em 7 territórios delimitados pelo Programa Ter Paz (u0129, p.64).",
+  "Tratar os 33 m² do caso Irmãos Pinheiro como área total do lote: 33 m² é a área originalmente herdada que serviu de base à divisão da posse (u0152, p.74).",
+  "Tomar os 201,44 m² do registro municipal de um lote (u0252, p.139) como área da Comunidade Deus é Fiel: o levantamento georreferenciado registra 8.383,912 m² (u0250, p.130).",
+  "Somar ou tratar como idênticos os dois totais de profissionais registrados usados na obra — 238.794 em 2025 (u0049, p.31) e cerca de 240.184 em agosto de 2025 (u0060, p.36): são datas e bases distintas, não reconciliadas no texto.",
+  "Apresentar a média de 10 a 12 solicitações/dia como demanda de toda a RMB: o dado é de estudo de 2019 restrito aos bairros Terra Firme e Guamá (u0097, p.49).",
+  "Dizer que a pesquisa mediu impacto das intervenções: a obra declara a dificuldade de mensurar impacto direto e de longo prazo (u0166, p.80)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É dissertação de mestrado cujo objeto é a ATHIS como instrumento de prevenção, mediação e tratamento de conflitos fundiários coletivos, examinada em duas experiências concretas de assistência técnica na Região Metropolitana de Belém. Entra no acervo como núcleo ATHIS, com contribuição específica sobre a articulação entre assistência técnica, REURB e mediação de conflitos."
+ }
+}

@@ -1,0 +1,417 @@
+{
+  "obra": "santos-2024-assistencia-tecnica",
+  "titulo": "DIREITO DE PROPRIEDADE NA PROCURA POR CRÉDITO E ASSISTÊNCIA",
+  "autoria": "Santos, Ana Paula",
+  "ano": 2024,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-Graduação em Agronegócios (PROPAGA), Faculdade de Agronomia e Medicina Veterinária, Universidade de Brasília (UnB) — mestrado",
+  "doi_ou_url": null,
+  "tese": "Na Amazônia Legal (região de nove estados criada em 1953 para promover desenvolvimento integrado), a titulação da terra por regularização fundiária amplia o acesso do agricultor familiar ao crédito rural e é condição que favorece — mas não garante — o acesso à ATER (assistência técnica e extensão rural); o título resolve a exigência de garantia, porém a ausência do Estado, o custo da conformidade ambiental e a escassez de técnicos fazem com que os efeitos sobre produtividade e desmatamento continuem inconclusivos.",
+  "objetivo": "Examinar a relação entre as políticas de regularização fundiária na Amazônia Legal e o acesso às políticas públicas de crédito rural e de assistência técnica, com ênfase nos impactos sobre agricultores familiares.",
+  "metodo": "Dissertação em formato multipaper. Uma revisão sistemática de literatura (RSL) pelo protocolo Methodi Ordinatio, com busca na Scopus e na Web of Science (2014 a 2023) e leitura integral dos 34 artigos mais bem colocados no ranking InOrdinatio. Em seguida, estudo de caso quali-quanti: 30 entrevistas abertas com especialistas (março a junho de 2024, por Microsoft Teams, roteiro de sete perguntas) e questionário estruturado online (Google Forms, escala Likert de 1 a 5, mesmas sete perguntas) enviado a contatos do Sistema de Gestão de ATER (SGA) da Anater, com 96 respostas. As entrevistas foram tratadas por análise de conteúdo e pelo software Iramuteq (classificação hierárquica descendente, análise de similitude e análise fatorial de correspondência); o questionário, por estatística descritiva no software R.",
+  "corpus_da_obra": "Portfólio bibliográfico de 64 artigos das bases Scopus e Web of Science, dos quais 34 foram lidos integralmente; 30 especialistas em regularização fundiária, crédito rural e ATER, com distribuição declarada por estado que soma 34 representantes (10 do Pará, 9 de Tocantins, 4 do Maranhão, 3 do Acre, 2 de Rondônia, 2 do Amapá, 2 do Amazonas, 1 de Roraima e 1 de Mato Grosso — a obra informa 30 entrevistas e não explica a diferença); e 96 respostas de profissionais cadastrados no SGA/Anater (extensionistas, membros de organizações públicas e não governamentais, associações e empresas privadas).",
+  "achados_quantitativos": [
+    {
+      "claim": "A Amazônia Legal, região de nove estados brasileiros, compreende uma área de aproximadamente 5.217.423 km².",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0122",
+      "pagina": 65,
+      "valor": "5.217.423",
+      "variavel": "área da Amazônia Legal",
+      "unidade_de_medida": "km²",
+      "denominador": null
+    },
+    {
+      "claim": "A população da Amazônia Legal era de cerca de 29 milhões de pessoas em 2020, segundo a PNAD (Pesquisa Nacional por Amostra de Domicílios).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0123",
+      "pagina": 65,
+      "valor": "29 milhões",
+      "variavel": "população da Amazônia Legal em 2020",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "Foram realizadas 30 entrevistas abertas com especialistas em regularização fundiária e crédito rural da Amazônia Legal.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0126",
+      "pagina": 66,
+      "valor": "30",
+      "variavel": "entrevistas com especialistas realizadas",
+      "unidade_de_medida": "entrevistas",
+      "denominador": null
+    },
+    {
+      "claim": "O questionário estruturado aplicado pela internet obteve 96 respostas de profissionais atuantes na Amazônia Legal.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0129",
+      "pagina": 67,
+      "valor": "96",
+      "variavel": "respostas válidas ao questionário estruturado",
+      "unidade_de_medida": "respostas",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo a FAO (2023), quase 90% do desmatamento global é impulsionado pela expansão agrícola.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0032",
+      "pagina": 28,
+      "valor": "90%",
+      "variavel": "desmatamento global impulsionado pela expansão agrícola",
+      "unidade_de_medida": "%",
+      "denominador": "desmatamento global"
+    },
+    {
+      "claim": "Até o fim do período colonial, cerca de 90% das terras concedidas por sesmarias estavam nas mãos de apenas 10% da população, segundo o IBGE.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0094",
+      "pagina": 55,
+      "valor": "90%",
+      "variavel": "terras de sesmaria concentradas em 10% da população",
+      "unidade_de_medida": "%",
+      "denominador": "terras concedidas por sesmarias"
+    },
+    {
+      "claim": "Até 2023, cerca de 120 mil títulos de propriedade haviam sido emitidos na Amazônia Legal pelo Programa Terra Legal, segundo o Ministério da Agricultura (Mapa).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0095",
+      "pagina": 56,
+      "valor": "120 mil",
+      "variavel": "títulos de propriedade emitidos pelo Programa Terra Legal até 2023",
+      "unidade_de_medida": "títulos",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2022, apenas 22% das propriedades rurais da Amazônia Legal estavam em conformidade com as exigências do Código Florestal, segundo o Inpe.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0099",
+      "pagina": 57,
+      "valor": "22%",
+      "variavel": "propriedades rurais em conformidade com o Código Florestal",
+      "unidade_de_medida": "%",
+      "denominador": "propriedades rurais da Amazônia Legal"
+    },
+    {
+      "claim": "Segundo o Banco Mundial (2020), 60% dos agricultores familiares da Amazônia que possuíam título de propriedade conseguiram acesso ao crédito rural, contra 20% daqueles sem título.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0173",
+      "pagina": 84,
+      "valor": "60%",
+      "variavel": "agricultores familiares titulados com acesso ao crédito rural",
+      "unidade_de_medida": "%",
+      "denominador": "agricultores familiares titulados na Amazônia"
+    },
+    {
+      "claim": "A Fundação Getúlio Vargas (2023) indicou que os programas de regularização fundiária na Amazônia Legal formalizaram a propriedade de cerca de 1 milhão de hectares.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0176",
+      "pagina": 85,
+      "valor": "1 milhão",
+      "variavel": "área com propriedade formalizada por regularização fundiária",
+      "unidade_de_medida": "hectares",
+      "denominador": null
+    },
+    {
+      "claim": "Propriedades regularizadas na Amazônia apresentaram redução de 35% no desmatamento ilegal, comparadas às não regularizadas, segundo relatório do Inpe de 2023.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0178",
+      "pagina": 87,
+      "valor": "35%",
+      "variavel": "redução do desmatamento ilegal em propriedades regularizadas",
+      "unidade_de_medida": "%",
+      "denominador": "desmatamento ilegal em propriedades não regularizadas"
+    },
+    {
+      "claim": "No questionário, 89% dos respondentes concordam totalmente que a regularização fundiária facilita o acesso ao crédito rural (questão Q1).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0185",
+      "pagina": 90,
+      "valor": "89%",
+      "variavel": "respondentes que concordam totalmente com o efeito da regularização sobre o crédito (Q1)",
+      "unidade_de_medida": "%",
+      "denominador": "respondentes do questionário"
+    },
+    {
+      "claim": "Outros 59% dos respondentes concordam totalmente que a regularização fundiária incentiva a busca por assistência técnica (questão Q2), com 23,4% de respostas neutras.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0186",
+      "pagina": 90,
+      "valor": "59%",
+      "variavel": "respondentes que concordam totalmente que a regularização incentiva a busca por ATER (Q2)",
+      "unidade_de_medida": "%",
+      "denominador": "respondentes do questionário"
+    },
+    {
+      "claim": "Na questão sobre influência da titulação nas práticas agrícolas e ambientais (Q3), 51% dos respondentes discordam, sendo 28,7% de discordância parcial (a obra registra também 29% de discordância total).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0188",
+      "pagina": 91,
+      "valor": "51%",
+      "variavel": "discordância sobre influência da titulação nas práticas agrícolas e ambientais (Q3)",
+      "unidade_de_medida": "%",
+      "denominador": "respondentes do questionário"
+    },
+    {
+      "claim": "No questionário, 77% dos respondentes discordam totalmente de que o acesso à assistência técnica seja igual para todos os agricultores, independentemente da titulação (questão Q6).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0193",
+      "pagina": 93,
+      "valor": "77%",
+      "variavel": "respondentes que discordam totalmente da igualdade de acesso à ATER (Q6)",
+      "unidade_de_medida": "%",
+      "denominador": "respondentes do questionário"
+    },
+    {
+      "claim": "Outros 88% dos respondentes discordam totalmente de que o acesso ao crédito rural seja igual para todos os agricultores, independentemente da titulação (questão Q7).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0195",
+      "pagina": 93,
+      "valor": "88%",
+      "variavel": "respondentes que discordam totalmente da igualdade de acesso ao crédito (Q7)",
+      "unidade_de_medida": "%",
+      "denominador": "respondentes do questionário"
+    },
+    {
+      "claim": "A obra relata que a regularização fundiária na Amazônia resultou em aumento de 25% no acesso ao crédito rural entre os agricultores que obtiveram títulos de terra.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0206",
+      "pagina": 96,
+      "valor": "25%",
+      "variavel": "aumento do acesso ao crédito rural após a titulação",
+      "unidade_de_medida": "%",
+      "denominador": "acesso ao crédito rural antes da regularização"
+    },
+    {
+      "claim": "Segundo relatório da Controladoria-Geral da União (CGU), aproximadamente 70% das solicitações de crédito rural na Amazônia Legal foram rejeitadas por falta de documentação adequada e complexidade burocrática.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0207",
+      "pagina": 97,
+      "valor": "70%",
+      "variavel": "solicitações de crédito rural rejeitadas",
+      "unidade_de_medida": "%",
+      "denominador": "solicitações de crédito rural na Amazônia Legal"
+    },
+    {
+      "claim": "O Incra atribui ao Programa Terra Legal um aumento de 40% no acesso ao crédito rural na Amazônia Legal.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0209",
+      "pagina": 98,
+      "valor": "40%",
+      "variavel": "aumento do acesso ao crédito rural atribuído ao Programa Terra Legal (Incra)",
+      "unidade_de_medida": "%",
+      "denominador": "acesso ao crédito rural antes do programa"
+    },
+    {
+      "claim": "Segundo dados do Incra, até 2022 mais de 100 mil títulos de propriedade haviam sido emitidos na Amazônia Legal pelo Programa Terra Legal.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0208",
+      "pagina": 97,
+      "valor": "100 mil",
+      "variavel": "títulos emitidos pelo Programa Terra Legal até 2022 (Incra)",
+      "unidade_de_medida": "títulos",
+      "denominador": null
+    },
+    {
+      "claim": "Dados do Inpe apontam aumento de 29% na área desmatada da Amazônia Legal entre 2019 e 2020.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0215",
+      "pagina": 99,
+      "valor": "29%",
+      "variavel": "aumento da área desmatada entre 2019 e 2020",
+      "unidade_de_medida": "%",
+      "denominador": "área desmatada em 2019"
+    },
+    {
+      "claim": "Os processos de licenciamento ambiental foram apontados como obstáculo à obtenção de crédito após a titulação por 64% dos respondentes da pesquisa.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0218",
+      "pagina": 100,
+      "valor": "64%",
+      "variavel": "respondentes que apontam o licenciamento ambiental como obstáculo ao crédito",
+      "unidade_de_medida": "%",
+      "denominador": "respondentes do questionário"
+    },
+    {
+      "claim": "O Ipam constatou, em 2022, que apenas 23% das propriedades rurais da Amazônia Legal estavam em conformidade com as exigências do Código Florestal.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0218",
+      "pagina": 100,
+      "valor": "23%",
+      "variavel": "propriedades rurais em conformidade com o Código Florestal (Ipam, 2022)",
+      "unidade_de_medida": "%",
+      "denominador": "propriedades rurais da Amazônia Legal"
+    },
+    {
+      "claim": "Segundo a CNA, o custo médio de um levantamento de georreferenciamento varia de R$ 5.000 a R$ 10.000 por propriedade, valor muitas vezes inacessível ao pequeno produtor.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0221",
+      "pagina": 101,
+      "valor": "R$ 5.000 a R$ 10.000",
+      "variavel": "custo do levantamento de georreferenciamento por propriedade",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "Apenas 15% dos agricultores familiares da Amazônia Legal têm acesso a serviços de assistência técnica, segundo o Mapa (2023b).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0233",
+      "pagina": 105,
+      "valor": "15%",
+      "variavel": "agricultores familiares com acesso a serviços de assistência técnica",
+      "unidade_de_medida": "%",
+      "denominador": "agricultores familiares da Amazônia Legal"
+    },
+    {
+      "claim": "Dos respondentes locais, 72% afirmam dificuldades na prestação de assistência técnica pelo governo após a titulação das terras.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0234",
+      "pagina": 105,
+      "valor": "72%",
+      "variavel": "respondentes que relatam dificuldades na ATER governamental pós-titulação",
+      "unidade_de_medida": "%",
+      "denominador": "respondentes locais"
+    },
+    {
+      "claim": "O Censo Agropecuário de 2017 revela que apenas 20,2% dos estabelecimentos agropecuários brasileiros receberam algum tipo de assistência técnica, percentual ainda menor na região Norte.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0240",
+      "pagina": 108,
+      "valor": "20,2%",
+      "variavel": "estabelecimentos agropecuários que receberam assistência técnica",
+      "unidade_de_medida": "%",
+      "denominador": "estabelecimentos agropecuários do Brasil"
+    },
+    {
+      "claim": "Segundo relatório do IBGE de 2023, 45% dos agricultores familiares brasileiros relataram que os custos de regularização estão entre os principais obstáculos para obter títulos e financiamentos.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0254",
+      "pagina": 110,
+      "valor": "45%",
+      "variavel": "agricultores familiares que apontam custos de regularização como obstáculo",
+      "unidade_de_medida": "%",
+      "denominador": "agricultores familiares do Brasil"
+    },
+    {
+      "claim": "Em estudo de Rocha et al. (2023) na Comunidade dos Pereira, em Águas Formosas (MG), 86% dos agricultores familiares não recebiam assistência técnica.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0117",
+      "pagina": 63,
+      "valor": "86%",
+      "variavel": "agricultores familiares sem assistência técnica",
+      "unidade_de_medida": "%",
+      "denominador": "agricultores familiares da Comunidade dos Pereira"
+    },
+    {
+      "claim": "No Vietnã, cerca de 11 milhões de certificados de uso da terra foram entregues a famílias rurais em sete anos, um dos maiores programas de titulação do mundo em desenvolvimento (Menon et al., 2014).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0066",
+      "pagina": 42,
+      "valor": "11 milhões",
+      "variavel": "certificados de uso da terra emitidos no Vietnã",
+      "unidade_de_medida": "certificados",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A revisão sistemática de literatura indica que a regularização fundiária melhora consideravelmente o acesso ao crédito rural, mas os efeitos sobre a produtividade agrícola e o desmatamento ainda são inconclusivos e exigem mais pesquisa.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0005",
+      "pagina": 6
+    },
+    {
+      "claim": "O Programa Terra Legal (Lei 11.952/2009) foi um marco na tentativa de regularizar a posse na Amazônia, mas seus efeitos seguem limitados pela complexidade da execução.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0014",
+      "pagina": 16
+    },
+    {
+      "claim": "Regularização fundiária e assistência técnica são tratadas como interdependentes: o título dá a base legal para investir, e a ATER (assistência técnica e extensão rural) orienta o uso produtivo e sustentável da terra regularizada.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0018",
+      "pagina": 16
+    },
+    {
+      "claim": "A pesquisa se organiza em torno de duas perguntas: se a titulação amplia o acesso do agricultor familiar ao crédito rural e se ela estimula a participação em programas de assistência técnica para produção sustentável.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0021",
+      "pagina": 17
+    },
+    {
+      "claim": "A obra sustenta que o título de propriedade é uma das intervenções mais eficazes, mas que seu efeito depende da qualidade da governança e do investimento em serviços públicos, como infraestrutura, educação e instâncias de resolução de conflitos.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0035",
+      "pagina": 29
+    },
+    {
+      "claim": "A formalização da posse não beneficia automaticamente as mulheres: o contexto social, político e econômico em que ela é implementada é que decide se o grupo-alvo será efetivamente alcançado.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0068",
+      "pagina": 43
+    },
+    {
+      "claim": "Resolver a insegurança da posse exige abordagem integrada, que combine fortalecimento dos direitos à terra com acesso a recursos financeiros, serviços de habitação, extensão e infraestrutura.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0072",
+      "pagina": 44
+    },
+    {
+      "claim": "A revisão de 34 estudos encontrou lacuna de evidências empíricas robustas de que a regularização fundiária promova diretamente a produtividade agrícola; os resultados variam conforme o contexto e a forma de implementação.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0087",
+      "pagina": 49
+    },
+    {
+      "claim": "A falta de clareza ou a ineficiência dos direitos de propriedade está ligada a altos custos de transação, o que reduz as taxas de desenvolvimento econômico.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0107",
+      "pagina": 61
+    },
+    {
+      "claim": "Mesmo com oferta ampla de crédito rural pelas instituições financeiras, a concessão é marcada por morosidade e burocracia, agravadas pela carência de qualificação técnica dos participantes.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0113",
+      "pagina": 62
+    },
+    {
+      "claim": "Todos os especialistas entrevistados têm mais de 15 anos de experiência na área, e as entrevistas foram realizadas entre março e junho de 2024.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0131",
+      "pagina": 68
+    },
+    {
+      "claim": "A Classificação Hierárquica Descendente exige retenção mínima de 70% dos segmentos de texto para que o corpus seja representativo; o corpus desta pesquisa reteve 93%.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0155",
+      "pagina": 77
+    },
+    {
+      "claim": "O CAR (Cadastro Ambiental Rural) é autodeclaratório, o que cria incerteza para quem opera o crédito, porque a veracidade das informações não pode ser verificada no momento da declaração.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0175",
+      "pagina": 84
+    },
+    {
+      "claim": "A natureza autodeclaratória do CAR, embora agilize o cadastramento, torna o instrumento vulnerável a fraudes como a 'grilagem eletrônica' (falsificação digital de títulos e cadastros).",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0210",
+      "pagina": 98
+    },
+    {
+      "claim": "A pesquisa conclui que, apesar da regularização fundiária, a assistência técnica governamental na Amazônia Legal é insuficiente para atender às necessidades dos agricultores.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0219",
+      "pagina": 100
+    },
+    {
+      "claim": "A falta de acesso à ATER somada à ausência de presença governamental robusta cria um ciclo vicioso: a baixa demanda por assistência perpetua a carência de oferta, e vice-versa.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0237",
+      "pagina": 106
+    },
+    {
+      "claim": "As cláusulas resolutivas dos títulos são desejáveis do ponto de vista ambiental, mas, sem apoio estatal, transformam-se em barreira quase intransponível para famílias sem recursos para cumpri-las.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0259",
+      "pagina": 111
+    },
+    {
+      "claim": "A titulação amplia a procura por crédito rural, mas a falta de recursos técnicos e financeiros para a conformidade ambiental e a ausência de ATER contínua limitam o aproveitamento desse acesso.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0269",
+      "pagina": 114
+    },
+    {
+      "claim": "A obra endossa a proposta de um 'SUS da Agricultura', o Sistema Unificado de Assistência Técnica e Extensão Rural (Suater), para oferecer suporte técnico contínuo à agricultura familiar.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0271",
+      "pagina": 114
+    },
+    {
+      "claim": "A formalização dos direitos fundiários impulsiona a produtividade agrícola quando combinada com políticas e instituições adequadas, o que exige abordagem integrada e holística.",
+      "unidade_id": "santos-2024-assistencia-tecnica:u0090",
+      "pagina": 50
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Na revisão sistemática, a autora não teve acesso ao conteúdo integral de alguns artigos classificados, o que pode ter limitado a profundidade da análise (u0314, p.127).",
+    "O filtro de idiomas (português e inglês) pode ter deixado de fora publicações relevantes em outras línguas, e a busca em apenas duas bases (Scopus e Web of Science) pode ter restringido o acesso a publicações indexadas em outras bases (u0314, p.127).",
+    "O uso do fator de impacto do Journal Citation Report (JCR) pode ter sido desfavorável a artigos de periódicos que não possuíam essa métrica (u0314, p.127).",
+    "No estudo de caso, a ausência de dados longitudinais limita a análise dos impactos de longo prazo da regularização fundiária (u0314, p.127).",
+    "A RSL poderia ser ampliada com outras bases de dados e com recorte em regiões específicas, para obter compreensão mais detalhada (u0090, p.50).",
+    "A amostra de especialistas foi escolhida de forma intencional (não aleatória), por critérios de experiência, publicações e atuação em projetos (u0126, u0127).",
+    "Os 96 questionários vieram de um universo de mais de 400 contatos cadastrados no SGA, o que corresponde a cerca de 24% dos contatos (cálculo sobre os números declarados em u0129 e u0135, p.67 e p.70).",
+    "A página de rosto traz o título 'DIREITO DE PROPRIEDADE NA PROCURA POR CRÉDITO E ASSISTÊNCIA', enquanto o Termo de Consentimento Livre e Esclarecido identifica o projeto como 'Direitos de propriedade e regularização fundiária: efeitos na Amazônia legal' (u0000, p.2; u0325, p.130)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que a obra mediu o aumento da produtividade agrícola pela titulação: a própria revisão sistemática conclui que os efeitos sobre produtividade e desmatamento são inconclusivos e carecem de evidências empíricas robustas (u0087, p.49).",
+    "Não se pode apresentar os 22% (Inpe, 2022/2023) ou 23% (Ipam, 2022) de conformidade com o Código Florestal como medição feita pela autora: são dados secundários, de anos e fontes diferentes, e a própria obra registra os dois valores (u0099, u0217, u0218).",
+    "Não se pode generalizar os percentuais do questionário (89%, 88%, 77%, 72%, 64%) para todos os agricultores ou profissionais da Amazônia Legal: são 96 respostas de uma lista de contatos do SGA/Anater, amostra não probabilística e de adesão voluntária (u0129, u0135).",
+    "Não se pode citar 60% e 20% de acesso ao crédito como achado da pesquisa: o dado é do Banco Mundial (2020), citado pela obra para comparar agricultores titulados e não titulados (u0173, p.84).",
+    "Não se pode dizer que 120 mil (Mapa, 2023) ou 100 mil (Incra, 2022) é o número de propriedades regularizadas: os números contam títulos emitidos, não imóveis nem beneficiários, e as duas fontes divergem entre si (u0095, u0208).",
+    "Não se pode tratar R$ 5.000 a R$ 10.000 como custo médio nacional de regularização: é faixa declarada pela CNA e por um entrevistado, sem distribuição por tamanho ou região da propriedade (u0221, u0256).",
+    "Não se pode afirmar que a regularização fundiária causa aumento de 40% no acesso ao crédito ou de 25% na adesão a práticas sustentáveis como resultado deste estudo: são estimativas de terceiros (Incra, FGV) citadas no texto (u0209, u0176).",
+    "Não se pode usar os 40% de redução de conflitos de terra (CNM) ou os 40% de aumento de segurança jurídica (Mapa) como achados: as unidades correspondentes foram marcadas pelo motor de curadoria como não medidas, por não declararem universo (u0179, u0180).",
+    "Não se pode dizer que o estudo avalia serviços de ATER: a ATER é um dos dois eixos de acesso investigados, mas o objeto é a regularização fundiária; não há medição de qualidade ou de cobertura de serviços prestados (u0268, p.114).",
+    "Não se pode extrapolar os resultados para habitação de interesse social ou ATHIS urbana: o universo é rural e agrário, restrito à Amazônia Legal e às políticas de crédito rural e ATER (u0122, p.65; u0268, p.114).",
+    "Não se pode tratar a amostra de 30 especialistas como representativa dos nove estados: a distribuição foi intencional e concentrada no Pará (10) e em Tocantins (9) (u0135, p.70).",
+    "Não se pode dizer que os 30 especialistas entrevistados se distribuem exatamente como a lista por estado: os representantes somam 34 (10 no Pará, 9 em Tocantins, 4 no Maranhão, 3 no Acre, 2 em Rondônia, 2 no Amapá, 2 no Amazonas, 1 em Roraima, 1 em Mato Grosso), e a obra não explica a diferença entre esse total e as 30 entrevistas declaradas (u0135, p.70).",
+    "Não se pode usar 59% de concordância e 41% de discordância na Q2 como se fechassem 100% sem resíduo: a mesma unidade registra 23,4% de respostas neutras, de modo que os percentuais da questão não são aritmeticamente coerentes entre si (u0186, p.90).",
+    "Não se pode apresentar os 35% de redução do desmatamento ilegal como efeito automático da titulação: o próprio trecho condiciona o resultado à existência de fiscalização efetiva (u0178, p.87)."
+  ],
+  "pertinencia": {
+    "escopo": "ATER",
+    "justificativa": "Entra no acervo como referência de ATER rural, não de habitação: a obra investiga como a regularização fundiária na Amazônia Legal afeta o acesso de agricultores familiares ao crédito rural e à assistência técnica e extensão rural, e documenta a escassez de ATER pública (15% de acesso), a dependência de serviços privados e a proposta do Suater (Sistema Unificado de Assistência Técnica e Extensão Rural). É limítrofe para HIS/ATHIS porque trata de terra, crédito e extensão no campo, sem qualquer dimensão de moradia urbana, projeto ou melhoria habitacional; seu valor para o acervo é o de caracterizar a política de ATER e sua relação com a segurança da posse no meio rural amazônico."
+  }
+}

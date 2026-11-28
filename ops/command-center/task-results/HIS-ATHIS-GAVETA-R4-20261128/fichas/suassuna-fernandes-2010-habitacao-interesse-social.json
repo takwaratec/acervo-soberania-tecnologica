@@ -1,0 +1,383 @@
+{
+ "obra": "suassuna-fernandes-2010-habitacao-interesse-social",
+ "titulo": "ZEIS e moradia: uma alternativa formosa para Brasília Teimosa?",
+ "autoria": "Suassuna Fernandes, Ana",
+ "ano": 2010,
+ "tipo": "dissertação",
+ "veiculo": "Mestrado Profissional em Gestão Pública para o Desenvolvimento do Nordeste (MPANE), Recife; dissertação defendida em 28 de outubro de 2010, com bibliotecas do mestrado na Universidade Federal de Pernambuco (UFPE)",
+ "doi_ou_url": null,
+ "tese": "Brasília Teimosa, primeira Zona Especial de Interesse Social (ZEIS) do Recife, foi alvo de cinco intervenções públicas que cobriram apenas 21,74% das suas 5.168 moradias, de modo que a permanência dos moradores diante da verticalização autoconstruída sem controle urbanístico e da pressão imobiliária depende de integrar a política de habitação de interesse social aos instrumentos de gestão do uso do solo já existentes (PREZEIS, Orçamento Participativo e Plano Diretor), hoje desarticulados e desatualizados.",
+ "objetivo": "Investigar, no período de 1985 a 2005, os instrumentos de infraestrutura urbana e de gestão pública que a Prefeitura do Recife poderia usar para evitar ocupações ou usos indevidos nas moradias da ZEIS de Brasília Teimosa e melhorar a habitabilidade do assentamento.",
+ "metodo": "Estudo de caso qualitativo em Brasília Teimosa, apoiado em pesquisa documental e bibliográfica (legislação do PREZEIS e de uso do solo, planos e relatórios de projetos, arquivos da URB e da CEHAB, dados censitários e do Atlas de Desenvolvimento Humano do Recife). Foram realizadas 12 entrevistas episódicas, gravadas e transcritas, entre abril e setembro de 2010, com quatro grupos: dois urbanistas, dois políticos, duas gestoras da Prefeitura e seis moradores. Os dados foram confrontados em matrizes de evidências que cruzavam objetivos da pesquisa e respostas de cada grupo.",
+ "corpus_da_obra": "A ZEIS de Brasília Teimosa (Recife) e seus cinco projetos de urbanização — Vila da Prata, Vila Moacir Gomes, Vila Teimosinho, Conjunto Residencial Brasília Teimosa e Recife Sem Palafitas/Avenida Brasília Formosa; a legislação urbanística municipal e federal (Lei 14.511/83, Lei do PREZEIS, Estatuto da Cidade) e os planos e relatórios técnicos dos projetos; 12 entrevistados divididos em urbanistas, políticos, gestores municipais e moradores, incluindo um morador de 96 anos.",
+ "achados_quantitativos": [
+  {
+   "claim": "O território da ZEIS de Brasília Teimosa reúne 5.168 unidades habitacionais, segundo o levantamento da própria pesquisa.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0028",
+   "pagina": 23,
+   "valor": "5.168",
+   "variavel": "moradias no território",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null
+  },
+  {
+   "claim": "As cinco intervenções urbanísticas feitas em Brasília Teimosa alcançaram 21,74% das 5.168 moradias do território.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0205",
+   "pagina": 107,
+   "valor": "21,74%",
+   "variavel": "moradias objeto de reassentamento",
+   "unidade_de_medida": "%",
+   "denominador": "5.168 moradias do território"
+  },
+  {
+   "claim": "Aplicados ao território de 72 ha de Brasília Teimosa, os parâmetros urbanísticos em vigor comportariam 2.160 unidades habitacionais térreas.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0255",
+   "pagina": 140,
+   "valor": "2.160",
+   "variavel": "unidades habitacionais térreas comportadas pelos parâmetros vigentes",
+   "unidade_de_medida": "unidades",
+   "denominador": "72 ha"
+  },
+  {
+   "claim": "O Conjunto Residencial Brasília Teimosa tem 240 unidades habitacionais.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0027",
+   "pagina": 23,
+   "valor": "240",
+   "variavel": "unidades habitacionais do conjunto",
+   "unidade_de_medida": "unidades",
+   "denominador": null
+  },
+  {
+   "claim": "O Conjunto Residencial Brasília Teimosa foi implantado em terreno de 1,3 ha, vizinho à Vila Teimosinho.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0027",
+   "pagina": 23,
+   "valor": "1,3",
+   "variavel": "área do terreno do conjunto",
+   "unidade_de_medida": "hectares",
+   "denominador": null
+  },
+  {
+   "claim": "O conjunto foi projetado com 15 edifícios de térreo mais três andares, com 16 apartamentos por bloco.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0196",
+   "pagina": 98,
+   "valor": "15",
+   "variavel": "edifícios do conjunto",
+   "unidade_de_medida": "edifícios",
+   "denominador": null
+  },
+  {
+   "claim": "O programa Recife Sem Palafitas retirou 561 palafitas na requalificação da orla de Brasília Teimosa.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0078",
+   "pagina": 43,
+   "valor": "561",
+   "variavel": "palafitas removidas",
+   "unidade_de_medida": "palafitas",
+   "denominador": null
+  },
+  {
+   "claim": "A municipalidade calculava em 26 mil unidades o universo de palafitas do Recife, o que relativiza a marca de 561 retiradas em Brasília Teimosa.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0204",
+   "pagina": 106,
+   "valor": "26 mil",
+   "variavel": "palafitas no Recife",
+   "unidade_de_medida": "unidades",
+   "denominador": null
+  },
+  {
+   "claim": "As ZEIS consolidadas ocupam aproximadamente 85% das áreas de favela do Recife.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0070",
+   "pagina": 37,
+   "valor": "85%",
+   "variavel": "áreas de favela ocupadas por ZEIS consolidadas",
+   "unidade_de_medida": "%",
+   "denominador": "áreas de favela do Recife"
+  },
+  {
+   "claim": "O Recife tem 66 Zonas Especiais de Interesse Social (ZEIS), além de 25 ZEPAs e 33 ZEPHs, distribuídas em 94 bairros.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0067",
+   "pagina": 36,
+   "valor": "66",
+   "variavel": "ZEIS no Recife",
+   "unidade_de_medida": "ZEIS",
+   "denominador": null
+  },
+  {
+   "claim": "Em 1983, a Lei municipal 14.511/83 instituiu pioneiramente 27 ZEIS no Recife.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0024",
+   "pagina": 21,
+   "valor": "27",
+   "variavel": "ZEIS instituídas em 1983",
+   "unidade_de_medida": "áreas",
+   "denominador": null
+  },
+  {
+   "claim": "Segundo a fonte citada pela obra (Cavalcanti, Lyra e Avelino, 2008), cerca de 42% da população do Recife estava concentrada nas ZEIS, o que correspondia a aproximadamente 150.000 domicílios.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0144",
+   "pagina": 69,
+   "valor": "42%",
+   "variavel": "população residente em ZEIS",
+   "unidade_de_medida": "%",
+   "denominador": "população do Recife"
+  },
+  {
+   "claim": "Brasília Teimosa ocupa uma área de 72,7 hectares.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0179",
+   "pagina": 87,
+   "valor": "72,7",
+   "variavel": "área da ZEIS",
+   "unidade_de_medida": "hectares",
+   "denominador": null
+  },
+  {
+   "claim": "Brasília Teimosa tinha população de 20.464 habitantes, segundo o Censo IBGE 2000 citado pela obra.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0179",
+   "pagina": 87,
+   "valor": "20.464",
+   "variavel": "população residente",
+   "unidade_de_medida": "habitantes",
+   "denominador": null
+  },
+  {
+   "claim": "A densidade de Brasília Teimosa era de 292,78 habitantes por hectare, próxima à de Mangueira (290,15 hab/ha).",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0157",
+   "pagina": 76,
+   "valor": "292,78",
+   "variavel": "densidade demográfica",
+   "unidade_de_medida": "hab/ha",
+   "denominador": null
+  },
+  {
+   "claim": "A densidade construtiva dos imóveis residenciais de Brasília Teimosa era de 7,79 m² por habitante, a terceira maior taxa do Recife.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0075",
+   "pagina": 42,
+   "valor": "7,79",
+   "variavel": "densidade construtiva",
+   "unidade_de_medida": "m²/habitante",
+   "denominador": null
+  },
+  {
+   "claim": "A Liga Social Contra o Mocambo demoliu 12.433 mocambos em quatro anos de existência.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0093",
+   "pagina": 50,
+   "valor": "12.433",
+   "variavel": "mocambos demolidos",
+   "unidade_de_medida": "moradias",
+   "denominador": null
+  },
+  {
+   "claim": "No mesmo período, a Liga Social Contra o Mocambo construiu apenas 5.415 novas habitações em substituição aos mocambos demolidos.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0093",
+   "pagina": 50,
+   "valor": "5.415",
+   "variavel": "habitações construídas em substituição",
+   "unidade_de_medida": "habitações",
+   "denominador": null
+  },
+  {
+   "claim": "A população urbana brasileira passou de 26,3% do total em 1940 para 81,2% em 2000.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0056",
+   "pagina": 33,
+   "valor": "81,2%",
+   "variavel": "população urbana no país em 2000",
+   "unidade_de_medida": "%",
+   "denominador": "população total do Brasil"
+  },
+  {
+   "claim": "Os dois terrenos destinados ao reassentamento das Vilas da Prata e da Beira-mar somavam 2 ha e comportariam apenas 176 lotes de 6 m por 10 m.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0191",
+   "pagina": 93,
+   "valor": "176",
+   "variavel": "lotes residenciais previstos",
+   "unidade_de_medida": "lotes",
+   "denominador": "2 ha"
+  },
+  {
+   "claim": "Na Vila da Prata, os lotes têm em média 65,00 m².",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0195",
+   "pagina": 97,
+   "valor": "65,00",
+   "variavel": "área média dos lotes",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "No início da intervenção de 1979, os becos de acesso da Vila da Prata tinham no máximo 2 metros de largura.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0189",
+   "pagina": 92,
+   "valor": "2 metros",
+   "variavel": "largura dos becos de acesso",
+   "unidade_de_medida": "metros",
+   "denominador": null
+  },
+  {
+   "claim": "O documento do programa Recife Sem Palafitas registrava 421 áreas pobres no Recife, das quais 144 em risco de desabamento e 136 de inundação.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0198",
+   "pagina": 100,
+   "valor": "421",
+   "variavel": "áreas pobres no Recife",
+   "unidade_de_medida": "áreas",
+   "denominador": null
+  },
+  {
+   "claim": "O parâmetro de moradia adequada adotado exige lote com área igual ou superior a 44 m².",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0109",
+   "pagina": 54,
+   "valor": "44",
+   "variavel": "área mínima do lote",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "A rede sanitária proposta no Plano de Saneamento do Recife, de Saturnino de Brito, abrangia 1.182 ha da área habitada da cidade.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0062",
+   "pagina": 34,
+   "valor": "1.182",
+   "variavel": "área abrangida pela rede sanitária",
+   "unidade_de_medida": "hectares",
+   "denominador": null
+  },
+  {
+   "claim": "Um morador entrevistado relatou ter vendido a casa por 150 mil reais, mudado para Barra de Jangada e voltado a morar num cubículo em Brasília Teimosa (caso único relatado).",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0224",
+   "pagina": 120,
+   "valor": "150 mil",
+   "variavel": "valor de venda do imóvel",
+   "unidade_de_medida": "reais",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A pouca participação da política habitacional voltada aos pobres, somada à ineficácia da gestão do uso do solo, levou a população a buscar alternativas próprias e a adensar as ZEIS pela autoconstrução e pela verticalização.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0020",
+   "pagina": 20
+  },
+  {
+   "claim": "Favelas, loteamentos clandestinos e moradias autoconstruídas firmaram-se como alternativa de acesso à habitação diante da oferta estatal exígua.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0066",
+   "pagina": 36
+  },
+  {
+   "claim": "A questão habitacional de Brasília Teimosa tornou-se objeto de projetos sucessivos: Vila da Prata, Vila Moacir Gomes, Vila Teimosinho e Conjunto Residencial Brasília Teimosa, este o único dos quatro construído pelo governo estadual, em blocos de apartamentos.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0077",
+   "pagina": 43
+  },
+  {
+   "claim": "Desde 1983 o território de Brasília Teimosa foi objeto de intervenções urbanísticas sucessivas que, após a entrega das moradias, ficaram sem gestão pública na pós-ocupação.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0143",
+   "pagina": 69
+  },
+  {
+   "claim": "A expulsão dos moradores de mocambo das áreas alagadas centrais valorizou os espaços desocupados, apropriados pelo mercado imobiliário, e empurrou a população pobre para os morros de Casa Amarela e Beberibe.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0094",
+   "pagina": 50
+  },
+  {
+   "claim": "A autoconstrução cresce lentamente, com materiais tradicionais, poucas ferramentas e sem especialização técnica, gerando moradias com problemas construtivos e insalubres.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0103",
+   "pagina": 52
+  },
+  {
+   "claim": "A Lei do PREZEIS usa o limite ao tamanho máximo do lote como instrumento para tornar as ZEIS pouco interessantes aos grandes empreendedores imobiliários.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0162",
+   "pagina": 78
+  },
+  {
+   "claim": "O PREZEIS não se tornou instrumento fundamental da política urbana municipal e apenas duas ZEIS tiveram a urbanização concluída: Coronel Fabriciano e João de Barros, a primeira com regularização fundiária finalizada em 1995.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0167",
+   "pagina": 80
+  },
+  {
+   "claim": "A relação entre Orçamento Participativo e PREZEIS tende ao distanciamento e não à convergência, porque o PREZEIS é um sistema de planejamento urbano e o OP é basicamente orçamentário.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0175",
+   "pagina": 83
+  },
+  {
+   "claim": "A desarticulação entre PREZEIS e Orçamento Participativo é apontada como antagonismo que uma ação integrada de governo poderia superar.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0250",
+   "pagina": 138
+  },
+  {
+   "claim": "Todos os grupos entrevistados apontaram a expulsão do local pela pressão imobiliária como ameaça, em razão da alta valorização da ZEIS.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0222",
+   "pagina": 118
+  },
+  {
+   "claim": "A ausência de controle urbano e a ocupação de áreas públicas foram fragilidades apontadas de forma unânime pelos grupos entrevistados.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0225",
+   "pagina": 120
+  },
+  {
+   "claim": "Sem parâmetros urbanísticos para fiscalizar a expansão e a verticalização autoconstruída, a fiscalização municipal atua sobretudo por denúncia.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0210",
+   "pagina": 110
+  },
+  {
+   "claim": "Urbanista e gestora entrevistados relatam prédios de até seis andares erguidos sem projeto aprovado, sem responsável técnico e sem licenciamento, com risco estrutural e de proximidade com a rede elétrica.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0221",
+   "pagina": 118
+  },
+  {
+   "claim": "A lei do PREZEIS limita cada beneficiário a dois imóveis (um comercial e um residencial), mas entrevistados relatam violações, inclusive casas alugadas na ZEIS.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0226",
+   "pagina": 121
+  },
+  {
+   "claim": "Os moradores já não percebem o PREZEIS como proteção do território; apenas as gestoras entrevistadas destacaram o Fundo do PREZEIS.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0204",
+   "pagina": 106
+  },
+  {
+   "claim": "Os entrevistados foram unânimes em apontar a capacidade e a tradição de luta dos moradores pela permanência como o aspecto político mais importante, embora a coesão esteja hoje altamente fragmentada.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0201",
+   "pagina": 103
+  },
+  {
+   "claim": "A ZEIS é extremamente adensada, sem áreas para expansão, e a população busca por conta própria a permanência no lugar pela autoconstrução.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0180",
+   "pagina": 88
+  },
+  {
+   "claim": "Como não havia áreas disponíveis na própria ZEIS, os moradores das palafitas da beira-mar foram reassentados no bairro do Cordeiro.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0198",
+   "pagina": 100
+  },
+  {
+   "claim": "Os referidos instrumentos urbanos da municipalidade foram inovadores e pioneiros no passado recente, mas hoje carecem de atualização urgente.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0249",
+   "pagina": 138
+  },
+  {
+   "claim": "Gestoras da Prefeitura do Recife consideram Brasília Teimosa em patamar diferenciado de urbanização em relação às demais ZEIS.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0206",
+   "pagina": 108
+  },
+  {
+   "claim": "Parte dos moradores entrevistados demonstrou desconfiança, atribuída pela autora à proximidade das eleições.",
+   "unidade_id": "suassuna-fernandes-2010-habitacao-interesse-social:u0138",
+   "pagina": 66
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A ameaça de expulsão pelo alto valor do território, relacionada ao déficit habitacional, exige um aprofundamento que não foi realizado no estudo (u0256, p.140).",
+  "As observações sobre manutenção urbana carecem de aprofundamentos em novos estudos, não observados nesta pesquisa (u0247, p.138).",
+  "O conceito de moradia inadequada adotado identifica apenas domicílios em áreas urbanas; as áreas rurais não são contempladas pelos dados utilizados (u0106, p.53).",
+  "Moradores entrevistados demonstraram desconfiança, atribuída pela autora ao período eleitoral em que as entrevistas foram feitas, o que pode afectar as respostas (u0138, p.66).",
+  "O recorte temporal do estudo é o período de 1985 a 2005, e vários indicadores usados são secundários (Censo 2000, Atlas de Desenvolvimento Humano do Recife 2005), com ressalva da própria obra de que parte dos dados do Atlas precisava ser confirmada com a Prefeitura (u0113, p.57; u0071, p.37)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que as cinco intervenções públicas em Brasília Teimosa atenderam à demanda por habitação de interesse social: a própria obra mostra que cobriram 21,74% das 5.168 moradias. Esse percentual não pode ser generalizado para as 66 ZEIS do Recife nem para o Brasil, porque se trata de estudo de caso único.",
+  "Que as 5.168 unidades habitacionais do território sejam déficit habitacional: é o estoque total de moradias do assentamento (Censo 2000), não a carência de moradias.",
+  "Que a retirada de 561 palafitas resolveu o problema das palafitas no Recife: a obra registra estimativa municipal de 26 mil unidades e discute justamente a pequena escala da intervenção.",
+  "Que a Prefeitura do Recife construiu o Conjunto Residencial Brasília Teimosa: a obra atribui o conjunto ao governo do estado de Pernambuco, via CEHAB, como única intervenção verticalizada estadual.",
+  "Que o PREZEIS foi extinto ou que a ZEIS de Brasília Teimosa deixou de existir: a obra afirma perda de centralidade, baixa capacidade de execução e desarticulação com o Orçamento Participativo, não extinção.",
+  "Que a verticalização autoconstruída de Brasília Teimosa é produção de mercado formal ou de grandes construtoras: a obra a descreve como autoconstrução de moradores, sem licenciamento nem responsável técnico; os empreendimentos privados do entorno aparecem apenas como pressão, sem medição.",
+  "Que os números de população e área (20.464 habitantes; 72,7 ha) retratam a situação de 2010: derivam do Censo 2000 e de fontes secundárias, e a obra sinaliza que parte dos dados do Atlas precisava de confirmação.",
+  "Que a fragmentação dos movimentos sociais decorre do Orçamento Participativo: a obra aponta desarticulação entre os sistemas e registra a percepção dos entrevistados, sem demonstrar causalidade.",
+  "Que o caso de Brasília Teimosa é exemplo de Assistência Técnica em Habitação de Interesse Social (ATHIS): não há assessoria técnica organizada no assentamento; a obra trata da ausência de assistência técnica na autoconstrução."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "O núcleo da obra é a política de Habitação de Interesse Social (HIS) e a gestão do uso e ocupação do solo em Zona Especial de Interesse Social (ZEIS), com foco no primeiro assentamento do gênero no Recife. A autoconstrução não assistida e a verticalização espontânea aparecem como problema central — o que a aproxima do debate da ATHIS —, mas a obra não examina assessoria técnica como prática ou política, e sim a ausência de parâmetros urbanísticos e de fiscalização municipal; por isso o enquadramento é HIS, não ATHIS."
+ }
+}

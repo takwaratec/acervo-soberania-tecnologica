@@ -31,6 +31,12 @@
    "citacoes": 32
   },
   {
+   "obra": "castro-2026-athis",
+   "quantitativos": 24,
+   "qualitativos": 23,
+   "citacoes": 47
+  },
+  {
    "obra": "chaves-2019-reassentamento-belo-monte",
    "quantitativos": 24,
    "qualitativos": 12,
@@ -55,10 +61,28 @@
    "citacoes": 50
   },
   {
+   "obra": "goncalves-2022-assistencia-tecnica",
+   "quantitativos": 45,
+   "qualitativos": 21,
+   "citacoes": 66
+  },
+  {
+   "obra": "leal-2019-assistencia-tecnica",
+   "quantitativos": 34,
+   "qualitativos": 20,
+   "citacoes": 54
+  },
+  {
    "obra": "lima-2018-sol-nascente",
    "quantitativos": 18,
    "qualitativos": 16,
    "citacoes": 34
+  },
+  {
+   "obra": "macedo-2025-assistencia-tecnica",
+   "quantitativos": 37,
+   "qualitativos": 26,
+   "citacoes": 63
   },
   {
    "obra": "martins-2024-athis",
@@ -67,16 +91,34 @@
    "citacoes": 41
   },
   {
+   "obra": "mendonca-2014-assessoria-tecnica",
+   "quantitativos": 16,
+   "qualitativos": 20,
+   "citacoes": 36
+  },
+  {
    "obra": "monteiro-2018-habitacao-interesse-social",
    "quantitativos": 9,
    "qualitativos": 16,
    "citacoes": 25
   },
   {
+   "obra": "moura-2023-assistencia-tecnica",
+   "quantitativos": 47,
+   "qualitativos": 22,
+   "citacoes": 69
+  },
+  {
    "obra": "nascimento-2022-assistencia-tecnica",
    "quantitativos": 17,
    "qualitativos": 16,
    "citacoes": 33
+  },
+  {
+   "obra": "paim-2019-sol-nascente",
+   "quantitativos": 26,
+   "qualitativos": 13,
+   "citacoes": 39
   },
   {
    "obra": "pazos-2025-sol-nascente",
@@ -115,10 +157,28 @@
    "citacoes": 74
   },
   {
+   "obra": "santos-2024-assistencia-tecnica",
+   "quantitativos": 30,
+   "qualitativos": 20,
+   "citacoes": 50
+  },
+  {
    "obra": "schafer-2014-habitacao-interesse-social",
    "quantitativos": 18,
    "qualitativos": 16,
    "citacoes": 34
+  },
+  {
+   "obra": "suassuna-fernandes-2010-habitacao-interesse-social",
+   "quantitativos": 26,
+   "qualitativos": 22,
+   "citacoes": 48
+  },
+  {
+   "obra": "vieira-2010-assistencia-tecnica",
+   "quantitativos": 51,
+   "qualitativos": 38,
+   "citacoes": 89
   }
  ],
  "problemas": [],
@@ -128,30 +188,20 @@
   "bastos-2023-athis",
   "borel-2020-assessoria-tecnica",
   "carvalho-2025-distrito-federal",
-  "castro-2026-athis",
   "falcao-2020-assistencia-tecnica",
   "freitas-2022-assistencia-tecnica",
   "gomes-2019-assistencia-tecnica",
-  "goncalves-2022-assistencia-tecnica",
-  "leal-2019-assistencia-tecnica",
   "lenoir-2025-regularizacao-fundiaria",
-  "macedo-2025-assistencia-tecnica",
   "melo-2019-assistencia-tecnica",
-  "mendonca-2014-assessoria-tecnica",
-  "moura-2023-assistencia-tecnica",
   "neres-2025-assistencia-tecnica",
   "nunes-2017-assessoria-tecnica",
-  "paim-2019-sol-nascente",
   "pinheiro-2024-regularizacao-fundiaria",
   "poletto-2023-assistencia-tecnica",
   "rocha-2022-assistencia-tecnica",
-  "santos-2024-assistencia-tecnica",
   "santos-2024-reassentamento-belo-monte",
   "soares-2022-reassentamento-belo-monte",
   "sombrio-2025-melhoria-habitacional",
   "sousa-2023-sol-nascente",
-  "suassuna-fernandes-2010-habitacao-interesse-social",
-  "tavares-2023-assistencia-tecnica",
-  "vieira-2010-assistencia-tecnica"
+  "tavares-2023-assistencia-tecnica"
  ]
 }

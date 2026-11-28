@@ -1,0 +1,340 @@
+{
+ "obra": "paim-2019-sol-nascente",
+ "titulo": "Percursos infantis no Sol Nascente (DF): narrativas sobre o território",
+ "autoria": "Paim, Nayla Nobre",
+ "ano": 2019,
+ "tipo": "dissertação",
+ "veiculo": "Universidade de Brasília (UnB), Faculdade de Educação, Programa de Pós-Graduação em Educação (PPGE)",
+ "doi_ou_url": null,
+ "tese": "As crianças do Setor Habitacional Sol Nascente (DF) produzem territórios de infância — córregos, chácara, campos de futebol e ruas — por meio do brincar e do percurso cotidiano, sendo ao mesmo tempo construídas por esse território marcado pela pobreza e pela ausência do Estado.",
+ "objetivo": "Investigar a infância no Setor Habitacional Sol Nascente (DF) — suas espacialidades e geografias — pelas vozes e ações das crianças, identificando onde circulam, onde brincam e como se relacionam com a comunidade.",
+ "metodo": "Pesquisa qualitativa realizada entre fevereiro de 2018 e fevereiro de 2019 com crianças de 8 a 11 anos atendidas pela instituição Obras Sociais O Consolador, no Trecho III do Sol Nascente. Combinou observação participante, 'mapas vivenciais' (desenho e narrativa do próprio território), 'percursos narrados' (caminhadas guiadas pelas crianças com câmera GoPro e registro de GPS por aplicativos de celular), narrativas e análise de conteúdo no software Nvivo 12 Plus. O referencial é a Geografia da Infância, a Sociologia da Infância e a teoria histórico-cultural de Vigotski (conceitos de vivência/perejivanie e meio/sredá).",
+ "corpus_da_obra": "Seis crianças de 8 a 11 anos (Maria Antonieta, Cris, Meggie, Carlos Henrique, Natália e César), provenientes de quatro famílias, moradoras do Trecho III do Setor Habitacional Sol Nascente, em Ceilândia (DF); mais análise documental da história da localidade e dos dados das Pesquisas Distritais por Amostra de Domicílios (PDAD/Codeplan) e levantamento de teses e dissertações (Capes, BDTD e repositório da UnB, 2013 a julho de 2018).",
+ "achados_quantitativos": [
+  {
+   "claim": "A pesquisa ouviu e acompanhou seis crianças, com idades entre 8 e 11 anos.",
+   "unidade_id": "paim-2019-sol-nascente:u0004",
+   "pagina": 8,
+   "valor": "seis",
+   "variavel": "crianças participantes",
+   "unidade_de_medida": "crianças",
+   "denominador": null
+  },
+  {
+   "claim": "O levantamento de trabalhos sobre o tema (2013 a julho de 2018) encontrou quatorze dissertações e seis teses.",
+   "unidade_id": "paim-2019-sol-nascente:u0047",
+   "pagina": 25,
+   "valor": "quatorze dissertações e seis teses",
+   "variavel": "trabalhos acadêmicos localizados no estado do conhecimento",
+   "unidade_de_medida": "trabalhos",
+   "denominador": null
+  },
+  {
+   "claim": "Segundo dados do IBGE (2018) citados pela obra, 26,5% da população brasileira — cerca de 55 milhões de pessoas — vivia abaixo da linha de pobreza.",
+   "unidade_id": "paim-2019-sol-nascente:u0142",
+   "pagina": 48,
+   "valor": "26,5%",
+   "variavel": "população abaixo da linha de pobreza",
+   "unidade_de_medida": "%",
+   "denominador": "população brasileira"
+  },
+  {
+   "claim": "A Codeplan (2018) estimava cerca de 80 mil habitantes no Sol Nascente, número que a própria obra contrasta com a estimativa de 120 mil do prefeito comunitário local.",
+   "unidade_id": "paim-2019-sol-nascente:u0144",
+   "pagina": 49,
+   "valor": "80 mil",
+   "variavel": "habitantes do Sol Nascente",
+   "unidade_de_medida": "habitantes",
+   "denominador": null
+  },
+  {
+   "claim": "No Sol Nascente, 94,92% da população declarou usar hospital público ou Unidade de Pronto Atendimento (UPA).",
+   "unidade_id": "paim-2019-sol-nascente:u0145",
+   "pagina": 49,
+   "valor": "94,92%",
+   "variavel": "população que usa hospital público ou UPA",
+   "unidade_de_medida": "%",
+   "denominador": "população do Sol Nascente"
+  },
+  {
+   "claim": "A localidade não tinha rede de água pluvial em 98,50% de sua área, e mais de 94% não tinha rua asfaltada nem meio-fio.",
+   "unidade_id": "paim-2019-sol-nascente:u0145",
+   "pagina": 49,
+   "valor": "98,50%",
+   "variavel": "localidade sem rede de água pluvial",
+   "unidade_de_medida": "%",
+   "denominador": "área da localidade"
+  },
+  {
+   "claim": "A população de 0 a 14 anos do Sol Nascente correspondia a 23.466 crianças.",
+   "unidade_id": "paim-2019-sol-nascente:u0149",
+   "pagina": 50,
+   "valor": "23.466",
+   "variavel": "crianças de 0 a 14 anos",
+   "unidade_de_medida": "crianças",
+   "denominador": null
+  },
+  {
+   "claim": "92% das crianças de 0 a 3 anos do Sol Nascente estavam fora da escola.",
+   "unidade_id": "paim-2019-sol-nascente:u0149",
+   "pagina": 50,
+   "valor": "92%",
+   "variavel": "crianças de 0 a 3 anos fora da escola",
+   "unidade_de_medida": "%",
+   "denominador": "crianças de 0 a 3 anos"
+  },
+  {
+   "claim": "Em 2016, a pobreza atingia 46,7% das crianças e adolescentes de 0 a 14 anos no Brasil, e a pobreza extrema, 17%.",
+   "unidade_id": "paim-2019-sol-nascente:u0152",
+   "pagina": 52,
+   "valor": "46,7%",
+   "variavel": "crianças e adolescentes de 0 a 14 anos em situação de pobreza",
+   "unidade_de_medida": "%",
+   "denominador": "crianças e adolescentes de 0 a 14 anos no Brasil"
+  },
+  {
+   "claim": "O Trecho I do Sol Nascente corresponde a 23,89% de toda a área da ARIS.",
+   "valor": "23,89%",
+   "variavel": "participação do Trecho I na área da ARIS",
+   "unidade_id": "paim-2019-sol-nascente:u0175",
+   "pagina": 58,
+   "unidade_de_medida": "%",
+   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²"
+  },
+  {
+   "claim": "O Trecho II corresponde a 31,88% de toda a área da ARIS, integralmente em patrimônio da TERRACAP.",
+   "valor": "31,88%",
+   "variavel": "participação do Trecho II na área da ARIS",
+   "unidade_id": "paim-2019-sol-nascente:u0175",
+   "pagina": 58,
+   "unidade_de_medida": "%",
+   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²"
+  },
+  {
+   "claim": "O Trecho III é o maior, com 40,34% da área total, e tem a estrutura mais precária dos três — é onde a pesquisa se concentrou.",
+   "valor": "40,34%",
+   "variavel": "participação do Trecho III na área da ARIS",
+   "unidade_id": "paim-2019-sol-nascente:u0175",
+   "pagina": 58,
+   "unidade_de_medida": "%",
+   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²"
+  },
+  {
+   "claim": "Cerca de oitenta crianças frequentavam a instituição Obras Sociais O Consolador, onde a pesquisa foi realizada.",
+   "unidade_id": "paim-2019-sol-nascente:u0187",
+   "pagina": 63,
+   "valor": "oitenta",
+   "variavel": "crianças atendidas na instituição",
+   "unidade_de_medida": "crianças",
+   "denominador": null
+  },
+  {
+   "claim": "Cerca de 20 crianças foram convidadas a participar da pesquisa após as manhãs de observação.",
+   "unidade_id": "paim-2019-sol-nascente:u0193",
+   "pagina": 65,
+   "valor": "20",
+   "variavel": "crianças convidadas",
+   "unidade_de_medida": "crianças",
+   "denominador": null
+  },
+  {
+   "claim": "Seis crianças se dispuseram a produzir os mapas vivenciais (desenhos narrados do próprio território).",
+   "unidade_id": "paim-2019-sol-nascente:u0206",
+   "pagina": 69,
+   "valor": "Seis",
+   "variavel": "crianças que produziram mapas vivenciais",
+   "unidade_de_medida": "crianças",
+   "denominador": null
+  },
+  {
+   "claim": "Na contagem de frequência das narrativas, 'escola' foi a palavra mais citada, 65 vezes, seguida de 'Sol Nascente' (40), 'brincar' (29), 'bola' (22) e 'bicicleta' (18).",
+   "unidade_id": "paim-2019-sol-nascente:u0239",
+   "pagina": 78,
+   "valor": "65 vezes",
+   "variavel": "frequência da palavra 'escola'",
+   "unidade_de_medida": "vezes",
+   "denominador": "total de narrativas transcritas"
+  },
+  {
+   "claim": "Segundo a PDAD 2018, 32,8% dos entrevistados afirmaram haver policiamento regular na região.",
+   "unidade_id": "paim-2019-sol-nascente:u0239",
+   "pagina": 78,
+   "valor": "32,8%",
+   "variavel": "entrevistados que percebem policiamento regular",
+   "unidade_de_medida": "%",
+   "denominador": "entrevistados da PDAD 2018 na região"
+  },
+  {
+   "claim": "Segundo a PDAD 2018, 42,9% dos domicílios jogavam o lixo em local impróprio e 18,6% o queimavam ou enterravam.",
+   "unidade_id": "paim-2019-sol-nascente:u0247",
+   "pagina": 80,
+   "valor": "42,9%",
+   "variavel": "domicílios com descarte impróprio de lixo",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios do Sol Nascente"
+  },
+  {
+   "claim": "Ainda segundo a PDAD 2018, o esgotamento sanitário de 34,6% dos domicílios era a céu aberto e 48% possuíam fossa séptica.",
+   "unidade_id": "paim-2019-sol-nascente:u0247",
+   "pagina": 80,
+   "valor": "34,6%",
+   "variavel": "domicílios com esgoto a céu aberto",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios do Sol Nascente"
+  },
+  {
+   "claim": "A avenida principal, onde passa o ônibus escolar, ficava a cerca de dois quilômetros da casa de Maria Antonieta e Cris.",
+   "unidade_id": "paim-2019-sol-nascente:u0253",
+   "pagina": 82,
+   "valor": "dois quilômetros",
+   "variavel": "distância até a avenida principal",
+   "unidade_de_medida": "km",
+   "denominador": null
+  },
+  {
+   "claim": "Havia apenas uma escola classe (1º ao 5º ano) em todo o Trecho III do Sol Nascente.",
+   "unidade_id": "paim-2019-sol-nascente:u0260",
+   "pagina": 84,
+   "valor": "uma",
+   "variavel": "escolas classe no Trecho III",
+   "unidade_de_medida": "escolas",
+   "denominador": null
+  },
+  {
+   "claim": "O percurso narrado de Cris durou uma hora e dez minutos, com 58 minutos de movimentação intensa, cobrindo quase quatro quilômetros.",
+   "unidade_id": "paim-2019-sol-nascente:u0263",
+   "pagina": 86,
+   "valor": "58 minutos",
+   "variavel": "tempo de movimentação intensa no percurso",
+   "unidade_de_medida": "minutos",
+   "denominador": null
+  },
+  {
+   "claim": "O percurso narrado de César teve cerca de 500 metros e durou 12 minutos e 25 segundos.",
+   "unidade_id": "paim-2019-sol-nascente:u0299",
+   "pagina": 97,
+   "valor": "500 metros",
+   "variavel": "distância do percurso narrado",
+   "unidade_de_medida": "m",
+   "denominador": null
+  },
+  {
+   "claim": "O percurso narrado de Meggie até a parada do ônibus escolar teve 1,5 quilômetro e 23 minutos de duração.",
+   "unidade_id": "paim-2019-sol-nascente:u0340",
+   "pagina": 108,
+   "valor": "1,5 quilômetro",
+   "variavel": "distância do percurso de Meggie",
+   "unidade_de_medida": "km",
+   "denominador": null
+  },
+  {
+   "claim": "O percurso narrado de Natália durou 12 minutos e percorreu 0,6 quilômetro.",
+   "unidade_id": "paim-2019-sol-nascente:u0348",
+   "pagina": 110,
+   "valor": "0,6 quilômetro",
+   "variavel": "distância do percurso de Natália",
+   "unidade_de_medida": "km",
+   "denominador": null
+  },
+  {
+   "claim": "Natália sabia que o macarrão instantâneo custava R$0,89 a R$1,00 no mercado e R$1,50 a R$2,00 na vendinha do bairro.",
+   "unidade_id": "paim-2019-sol-nascente:u0347",
+   "pagina": 110,
+   "valor": "R$0,89",
+   "variavel": "preço do macarrão instantâneo no mercado",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "Depois de dez anos frequentando a comunidade, a pesquisadora afirma que as crianças lhe mostraram 'um outro Sol Nascente', com espaços de beleza e história onde antes ela via apenas violência e injustiça.",
+   "unidade_id": "paim-2019-sol-nascente:u0223",
+   "pagina": 73
+  },
+  {
+   "claim": "Carlos Henrique desenha, no mesmo mapa, os territórios onde brinca (campo de futebol e chácara) e aquilo que o incomoda (lixo, esgoto, lama e pedras), mostrando que o pertencimento ao lugar convive com a crítica às condições de infraestrutura.",
+   "unidade_id": "paim-2019-sol-nascente:u0249",
+   "pagina": 81
+  },
+  {
+   "claim": "A chácara é vivida pelas crianças como território de brincadeira, alegria e fruta, enquanto os adultos da comunidade a descrevem como lugar perigoso, de desova de corpos, uso de drogas e carros roubados.",
+   "unidade_id": "paim-2019-sol-nascente:u0286",
+   "pagina": 92
+  },
+  {
+   "claim": "As crianças reconhecem e nomeiam a vizinhança pelas relações sociais que mantêm com os moradores, e não apenas por traços físicos do espaço.",
+   "unidade_id": "paim-2019-sol-nascente:u0269",
+   "pagina": 87
+  },
+  {
+   "claim": "As tarefas domésticas (lavar louça, cozinhar, cuidar dos irmãos menores) mostram proximidade intensa com o mundo adulto e uma autonomia relativa construída cedo, o que afasta a imagem angelical ou incapaz da infância.",
+   "unidade_id": "paim-2019-sol-nascente:u0297",
+   "pagina": 95
+  },
+  {
+   "claim": "Tanto nos percursos de dias úteis quanto nos de fins de semana e feriados foi incomum ver crianças brincando nas ruas — e isso também não era comum nos dez anos em que a pesquisadora frequentou a comunidade.",
+   "unidade_id": "paim-2019-sol-nascente:u0329",
+   "pagina": 105
+  },
+  {
+   "claim": "Apesar da violência e da falta de infraestrutura, as crianças resistem à lógica de urbanização que lhes retira espaços: criam campinhos, nadam nos córregos, sobem em árvores e brincam na chácara.",
+   "unidade_id": "paim-2019-sol-nascente:u0330",
+   "pagina": 105
+  },
+  {
+   "claim": "As crianças forjam seus espaços de brincar sem que o brincar aconteça necessariamente na rua; violência e ausência de asfalto e saneamento são os fatores que elas próprias apontam.",
+   "unidade_id": "paim-2019-sol-nascente:u0354",
+   "pagina": 113
+  },
+  {
+   "claim": "As crianças têm apreensões fragmentadas do território: nenhuma delas levou a pesquisadora ao outro lado da avenida principal, onde ficam outras quadras residenciais.",
+   "unidade_id": "paim-2019-sol-nascente:u0357",
+   "pagina": 114
+  },
+  {
+   "claim": "As seis crianças vinham de quatro famílias; nenhuma das mães estava trabalhando durante a pesquisa e dois dos pais estavam em restrição de liberdade.",
+   "unidade_id": "paim-2019-sol-nascente:u0358",
+   "pagina": 114
+  },
+  {
+   "claim": "Maria Antonieta desenha um cajueiro — árvore do Cerrado presente em sua comunidade — em vez das imagens pasteurizadas de árvores difundidas pela mídia, o que a obra lê como produção autoral e resistência.",
+   "unidade_id": "paim-2019-sol-nascente:u0337",
+   "pagina": 107
+  },
+  {
+   "claim": "Cris identifica plantas medicinais no caminho, sabe para que servem e localiza pontos de descanso e de lavar os pés, evidenciando conhecimento espacial e botânico construído na vivência cotidiana.",
+   "unidade_id": "paim-2019-sol-nascente:u0342",
+   "pagina": 109
+  },
+  {
+   "claim": "Meggie percorre sozinha as ruas, frequenta comércios, pega o ônibus e conhece as paradas onde já esperou o transporte, demonstrando independência e competência territorial incomuns para a idade.",
+   "unidade_id": "paim-2019-sol-nascente:u0341",
+   "pagina": 108
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "O tempo de pesquisa foi reduzido, e a autora propõe dar continuidade ao estudo das espacialidades da infância no Sol Nascente (p.115).",
+  "Cartografar os movimentos de certas crianças em determinado tempo e espaço deixa de fora outras contribuições (p.80).",
+  "O acesso ao mundo infantil é possível 'ainda que de forma parcial' (p.67).",
+  "As crianças estudadas são 'crianças específicas de uma comunidade específica', com recorte temporal de fevereiro de 2018 a fevereiro de 2019 (p.60).",
+  "As próprias crianças têm apreensões fragmentadas do território e não percebem a cidade em sua totalidade (p.114).",
+  "Os dados populacionais do Sol Nascente são imprecisos: 80 mil habitantes pela Codeplan (2018) contra 120 mil segundo o prefeito comunitário (p.49).",
+  "O percurso narrado até a chácara não é descrito em detalhe neste trabalho, ficando para análise em outro trabalho (p.93)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Generalizar os resultados para todo o Sol Nascente, para Ceilândia, para o Distrito Federal ou para 'as periferias brasileiras': a base empírica é de seis crianças de quatro famílias, de um único trecho (Trecho III) e de uma única instituição.",
+  "Afirmar que 'as crianças do Sol Nascente não brincam na rua': a obra registra que não era frequente vê-las brincando nas ruas e que algumas relatam brincar, inclusive à noite; o próprio texto diz que elas forjam espaços de brincar que não são necessariamente a rua.",
+  "Atribuir ao Sol Nascente os 5.779,997 km² citados na obra: o número aparece como extensão territorial no parágrafo que divide o setor em trechos e corresponde à ordem de grandeza da área do Distrito Federal, não a uma medição do setor.",
+  "Apresentar como medição própria da autora os percentuais de população, escolarização, saneamento e renda: todos são dados secundários da PDAD/Codeplan e do IBGE, reproduzidos pela obra.",
+  "Tratar os números de trabalhos revisados no estado do conhecimento (por exemplo, as 207 gestantes do estudo sobre saúde materna) como achados desta pesquisa.",
+  "Estabelecer relação causal entre pobreza e formas de brincar: o desenho é qualitativo, com seis crianças, e a obra trabalha com interpretação, não com inferência causal.",
+  "Classificar a obra como produção de ATHIS (Assistência Técnica em Habitação de Interesse Social) ou de projeto habitacional: ela não propõe projeto, não dimensiona unidades nem discute assistência técnica; trata de infância, território e pobreza urbana.",
+  "Declarar que a obra mede a área, a população ou a infraestrutura do Sol Nascente com dados primários: as cifras vêm de fontes secundárias e a autora reconhece que elas são imprecisas e divergentes.",
+  "Afirmar com segurança o ano de defesa a partir do arquivo: o PDF traz a folha de rosto incompleta, o texto indica pesquisa concluída no primeiro semestre de 2019 e o registro bibliográfico institucional (BDTD) informa 2020 como ano de depósito."
+ ],
+ "pertinencia": {
+  "escopo": "outro",
+  "justificativa": "A obra é uma dissertação de Educação sobre geografia da infância e sociologia da infância no Setor Habitacional Sol Nascente (DF), uma das maiores ocupações irregulares do país. Não trata de habitação de interesse social como política, projeto ou assistência técnica (ATHIS), nem de extensão rural (ATER); entra no acervo como leitura de contexto sobre a produção social do espaço e as condições de vida em território de HIS de fato, e é limítrofe porque descreve infraestrutura, regularização e pobreza do setor sem propor intervenção habitacional."
+ }
+}

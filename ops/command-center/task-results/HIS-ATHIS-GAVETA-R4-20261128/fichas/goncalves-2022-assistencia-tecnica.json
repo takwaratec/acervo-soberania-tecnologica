@@ -1,0 +1,549 @@
+{
+  "obra": "goncalves-2022-assistencia-tecnica",
+  "titulo": "Análise do Programa Habita Brasília, eixo 'Projeto na Medida' e aplicação do Subprograma de Melhorias Habitacionais nas cidades da QNR/Ceilândia e São Sebastião entre os anos de 2017 e 2022",
+  "autoria": "Gonçalves (nome próprio não declarado no texto extraído; autoria inferida apenas do nome do arquivo da obra)",
+  "ano": 2022,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-Graduação Stricto Sensu em Arquitetura e Urbanismo, Centro Universitário de Brasília (UniCEUB)",
+  "doi_ou_url": null,
+  "tese": "O Subprograma de Melhorias Habitacionais do Programa Habita Brasília, executado pela CODHAB/DF em Ceilândia/QNR e São Sebastião entre 2017 e 2022, melhorou de forma perceptível a segurança e a salubridade das moradias de famílias de baixa renda, mas seu alcance foi limitado pelo teto orçamentário por habitação, que variou de R$ 10 mil a R$ 75 mil e nem sempre cobriu todas as patologias diagnosticadas.",
+  "objetivo": "Analisar a política habitacional do Distrito Federal e, em particular, a aplicação do eixo 'Projeto na Medida' do Programa Habita Brasília por meio do Subprograma de Melhorias Habitacionais (SMH) nas cidades da QNR/Ceilândia e São Sebastião entre 2017 e 2022, verificando a efetividade das intervenções e a mudança na qualidade de vida das famílias beneficiadas.",
+  "metodo": "Pesquisa bibliográfica, documental e descritiva sobre a política habitacional brasileira e distrital, combinada com estudo de caso múltiplo de 10 famílias atendidas pelo SMH (5 na QNR/Ceilândia e 5 em São Sebastião). Para cada família foram examinados o Formulário Social, o Formulário Técnico (levantamento arquitetônico e diagnóstico de insalubridade e insegurança) e o Relatório de Avaliação de Pós-Intervenção, além de memoriais descritivos, projetos e dados de execução das obras. A comparação 'antes e depois' é feita por itens diagnosticados, com apoio em gráficos por caso e por cidade.",
+  "corpus_da_obra": "10 famílias beneficiadas pelo SMH entre 2017 e 2022 (5 na QNR/Ceilândia e 5 em São Sebastião), com seus dossiês sociais e técnicos e relatórios de pós-intervenção; documentos institucionais do Programa Habita Brasília (Decreto Distrital nº 37.438/2016, Resoluções da CODHAB/DF, manuais de AUC e SMH); legislação federal e distrital; e dados secundários de déficit habitacional (Fundação João Pinheiro, IBGE/PNAD, IPEA, CODEPLAN/PDAD, SEDUH).",
+  "achados_quantitativos": [
+    {
+      "claim": "O déficit habitacional brasileiro era de aproximadamente 6 milhões de moradias, e os domicílios considerados inadequados somavam quase 25 milhões.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0023",
+      "pagina": 25,
+      "valor": "6 milhões",
+      "variavel": "déficit habitacional brasileiro",
+      "unidade_de_medida": "moradias",
+      "denominador": "parque de domicílios brasileiro"
+    },
+    {
+      "claim": "A urbanização já alcançava mais de 80% da população brasileira, segundo o manual do IAB (Instituto de Arquitetos do Brasil) citado pela obra.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0053",
+      "pagina": 35,
+      "valor": "80%",
+      "variavel": "população brasileira vivendo em área urbana",
+      "unidade_de_medida": "%",
+      "denominador": "população brasileira"
+    },
+    {
+      "claim": "O ônus excessivo com aluguel urbano respondia por 3,035 milhões de domicílios no déficit habitacional, com renda domiciliar inferior a três salários mínimos e mais de 30% dela comprometida com aluguel.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0068",
+      "pagina": 38,
+      "valor": "3,035 milhões",
+      "variavel": "domicílios em ônus excessivo de aluguel urbano",
+      "unidade_de_medida": "domicílios",
+      "denominador": "déficit habitacional brasileiro"
+    },
+    {
+      "claim": "O Brasil tinha cerca de 72,4 milhões de domicílios particulares na PNAD (Pesquisa Nacional por Amostra de Domicílios) de 2019, última realizada antes da pandemia.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0069",
+      "pagina": 38,
+      "valor": "72,4 milhões",
+      "variavel": "domicílios particulares no Brasil",
+      "unidade_de_medida": "domicílios",
+      "denominador": null
+    },
+    {
+      "claim": "Desses domicílios, 18,3% (13,3 milhões) eram alugados.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0069",
+      "pagina": 38,
+      "valor": "18,3%",
+      "variavel": "domicílios alugados",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios particulares brasileiros"
+    },
+    {
+      "claim": "A Fundação da Casa Popular, primeira política nacional de habitação (1946), produziu menos de 17 mil unidades habitacionais até sua extinção, em 1964.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0082",
+      "pagina": 42,
+      "valor": "17 mil",
+      "variavel": "unidades habitacionais produzidas pela Fundação da Casa Popular",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "O Banco Nacional da Habitação (BNH, 1964-1986) financiou 4,8 milhões de habitações, cerca de 25% das moradias construídas no país no período.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0084",
+      "pagina": 42,
+      "valor": "4,8 milhões",
+      "variavel": "habitações financiadas pelo BNH",
+      "unidade_de_medida": "habitações",
+      "denominador": "moradias construídas no país entre 1964 e 1986"
+    },
+    {
+      "claim": "Entre 1964 e 1986, cerca de 4,4 milhões de unidades foram financiadas pelo Sistema Financeiro Nacional, e o BNH respondeu por 27% do incremento de 16,6 milhões de moradias urbanas entre 1969 e 1985.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0085",
+      "pagina": 42,
+      "valor": "4,4 milhões",
+      "variavel": "unidades financiadas pelo Sistema Financeiro Nacional",
+      "unidade_de_medida": "unidades",
+      "denominador": null
+    },
+    {
+      "claim": "Outra passagem da obra, citando Botega, afirma que o BNH construiu cerca de 250 mil novas unidades habitacionais em mais de 20 anos de funcionamento.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0100",
+      "pagina": 48,
+      "valor": "250 mil",
+      "variavel": "unidades habitacionais construídas pelo BNH",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "O programa ATME (Assistência Técnica à Moradia Econômica), criado em 1976 no Rio Grande do Sul, envolveu 70 arquitetos e durou quatro meses.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0102",
+      "pagina": 48,
+      "valor": "70",
+      "variavel": "arquitetos envolvidos no ATME",
+      "unidade_de_medida": "arquitetos",
+      "denominador": null
+    },
+    {
+      "claim": "O Programa Minha Casa Minha Vida (PMCMV, 2009) começou com meta de 1 milhão de habitações para famílias com renda de até 10 salários mínimos.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0111",
+      "pagina": 51,
+      "valor": "1 milhão",
+      "variavel": "meta inicial de habitações do PMCMV",
+      "unidade_de_medida": "habitações",
+      "denominador": "famílias com renda de até 10 salários mínimos"
+    },
+    {
+      "claim": "O Programa Casa Verde e Amarela, que substituiu o PMCMV em 2021, divulgava a construção de 1,2 milhão de unidades habitacionais.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0113",
+      "pagina": 52,
+      "valor": "1,2 milhão",
+      "variavel": "unidades habitacionais divulgadas pelo Programa Casa Verde e Amarela",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "Mais de 72% dos domicílios em déficit habitacional tinham renda domiciliar de até um salário mínimo.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0120",
+      "pagina": 55,
+      "valor": "72%",
+      "variavel": "domicílios em déficit com renda de até um salário mínimo",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios em déficit habitacional"
+    },
+    {
+      "claim": "No componente de ônus excessivo com aluguel, 45% dos domicílios em déficit tinham renda entre um e dois salários mínimos.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0121",
+      "pagina": 55,
+      "valor": "45%",
+      "variavel": "domicílios com ônus excessivo de aluguel e renda de 1 a 2 salários mínimos",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios em ônus excessivo de aluguel"
+    },
+    {
+      "claim": "Quase 90% do déficit habitacional brasileiro era formado por domicílios com renda de até três salários mínimos.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0122",
+      "pagina": 55,
+      "valor": "90%",
+      "variavel": "participação da faixa de até 3 salários mínimos no déficit",
+      "unidade_de_medida": "%",
+      "denominador": "déficit habitacional brasileiro"
+    },
+    {
+      "claim": "Em 2017 o Distrito Federal tinha 24 Áreas Especiais de Interesse Social (AEIS), equivalentes a zonas especiais de interesse social voltadas a programas de habitação social.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0129",
+      "pagina": 59,
+      "valor": "24",
+      "variavel": "áreas especiais de interesse social no DF",
+      "unidade_de_medida": "áreas",
+      "denominador": "território do Distrito Federal"
+    },
+    {
+      "claim": "O Cadastro da Habitação do DF registrava 375.960 candidatos inscritos, sendo 323.015 por inscrição individual e 52.945 por entidade.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0144",
+      "pagina": 67,
+      "valor": "375.960",
+      "variavel": "candidatos inscritos no Cadastro da Habitação",
+      "unidade_de_medida": "candidatos",
+      "denominador": null
+    },
+    {
+      "claim": "O Programa Morar Bem, criado em 2011, tinha meta de 100 mil unidades habitacionais até 2014, mas entregou efetivamente 12.409.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0146",
+      "pagina": 68,
+      "valor": "12.409",
+      "variavel": "unidades habitacionais entregues pelo Programa Morar Bem",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "meta de 100 mil unidades até 2014"
+    },
+    {
+      "claim": "A Lei Distrital nº 3.877/2006 reservou às entidades organizadas (associações e cooperativas) 40% de todo o atendimento de novas moradias.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0163",
+      "pagina": 72,
+      "valor": "40%",
+      "variavel": "atendimento de novas moradias reservado a entidades",
+      "unidade_de_medida": "%",
+      "denominador": "atendimento de novas moradias do DF"
+    },
+    {
+      "claim": "No início do Subprograma de Melhorias Habitacionais (SMH), o limite de investimento na modalidade reforma era de R$10.000,00 por habitação.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0205",
+      "pagina": 105,
+      "valor": "R$10.000,00",
+      "variavel": "limite de investimento por habitação no início do SMH",
+      "unidade_de_medida": "R$/habitação",
+      "denominador": null
+    },
+    {
+      "claim": "Ao final do período estudado, o limite por habitação no SMH chegou a R$35.000,00, já incluída a taxa de bonificações e despesas indiretas (BDI).",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0205",
+      "pagina": 105,
+      "valor": "R$35.000,00",
+      "variavel": "limite de investimento por habitação no SMH",
+      "unidade_de_medida": "R$/habitação",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo reportagem da Agência Brasília de 19/10/2022, o Governo do Distrito Federal realizou 151 reformas em diversas regiões administrativas entre 2019 e 2022.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0207",
+      "pagina": 106,
+      "valor": "151",
+      "variavel": "reformas realizadas pelo GDF entre 2019 e 2022",
+      "unidade_de_medida": "reformas",
+      "denominador": null
+    },
+    {
+      "claim": "Ainda segundo a reportagem, o SMH somava investimentos de aproximadamente R$ 4,5 milhões, provenientes basicamente de emendas parlamentares.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0208",
+      "pagina": 107,
+      "valor": "R$ 4,5 milhões",
+      "variavel": "investimentos acumulados no SMH",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2019 a CODHAB/DF financiou a reforma de 79 casas; em 2020 houve queda expressiva das obras por causa da pandemia de COVID-19.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0208",
+      "pagina": 107,
+      "valor": "79",
+      "variavel": "casas reformadas pela CODHAB/DF em 2019",
+      "unidade_de_medida": "casas",
+      "denominador": null
+    },
+    {
+      "claim": "Em 1969, quando o Distrito Federal tinha meio milhão de habitantes, quase 80 mil deles residiam em favelas.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0216",
+      "pagina": 111,
+      "valor": "80 mil",
+      "variavel": "moradores de favelas no DF em 1969",
+      "unidade_de_medida": "habitantes",
+      "denominador": "meio milhão de habitantes do DF em 1969"
+    },
+    {
+      "claim": "Ceilândia foi inaugurada na década de 1970 a cerca de 40 km do Plano Piloto.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0217",
+      "pagina": 111,
+      "valor": "40km",
+      "variavel": "distância de Ceilândia ao Plano Piloto",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "Para a região de Ceilândia foram transferidas invasões com mais de 15 mil barracos e mais de 80 mil moradores.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0221",
+      "pagina": 114,
+      "valor": "15 mil",
+      "variavel": "barracos das invasões transferidas para Ceilândia",
+      "unidade_de_medida": "barracos",
+      "denominador": null
+    },
+    {
+      "claim": "Em março de 1971 foram demarcados cerca de 17.000 lotes para a transferência da população.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0221",
+      "pagina": 114,
+      "valor": "17.000",
+      "variavel": "lotes demarcados para Ceilândia",
+      "unidade_de_medida": "lotes",
+      "denominador": null
+    },
+    {
+      "claim": "A área urbana de Ceilândia era de 29,10 km², segundo o PDAD (Pesquisa Distrital por Amostra de Domicílios) de 2015.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0223",
+      "pagina": 116,
+      "valor": "29,10km2",
+      "variavel": "área urbana de Ceilândia",
+      "unidade_de_medida": "km²",
+      "denominador": null
+    },
+    {
+      "claim": "A população estimada das quadras 2 a 5 da QNR era de aproximadamente 100 mil habitantes.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0224",
+      "pagina": 119,
+      "valor": "100 mil",
+      "variavel": "população estimada da QNR (quadras 2 a 5)",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Em novembro de 2004 o GDF removeu cerca de 190 famílias da invasão Pelezão para ocupar as quadras 2 e 3 da QNR.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0227",
+      "pagina": 121,
+      "valor": "190",
+      "variavel": "famílias removidas da invasão Pelezão",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Um incêndio na Vila São Rafael, em setembro de 2006, deixou cerca de 286 famílias sem moradia, transferidas para a QNR 5.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0228",
+      "pagina": 121,
+      "valor": "286",
+      "variavel": "famílias desabrigadas por incêndio",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "A população estimada de São Sebastião era de aproximadamente 70 mil habitantes.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0231",
+      "pagina": 123,
+      "valor": "70 mil",
+      "variavel": "população estimada de São Sebastião",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Na QNR/Ceilândia, o SMH beneficiou aproximadamente 240 pessoas, com mais de 2.000 m² de intervenções sugeridas em arquitetura, estrutura, cobertura, elétrica, telefonia e rede hidrossanitária.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0242",
+      "pagina": 130,
+      "valor": "240",
+      "variavel": "pessoas beneficiadas pelo SMH na QNR",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "Foram concluídas obras em 48 residências na QNR, universo em que muitas casas apresentaram mais de um problema de insegurança ou insalubridade.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0243",
+      "pagina": 131,
+      "valor": "48",
+      "variavel": "residências contempladas com obra na QNR",
+      "unidade_de_medida": "residências",
+      "denominador": null
+    },
+    {
+      "claim": "São Sebastião tem 13 bairros residenciais aptos ao atendimento do Subprograma de Melhorias Habitacionais.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0245",
+      "pagina": 132,
+      "valor": "13",
+      "variavel": "bairros residenciais aptos ao SMH em São Sebastião",
+      "unidade_de_medida": "bairros",
+      "denominador": null
+    },
+    {
+      "claim": "Em São Sebastião foram confeccionados 83 relatórios de habilitação social e 78 projetos executivos em contrato de um ano, prorrogado por mais um.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0247",
+      "pagina": 133,
+      "valor": "83",
+      "variavel": "relatórios de habilitação social em São Sebastião",
+      "unidade_de_medida": "relatórios",
+      "denominador": null
+    },
+    {
+      "claim": "A intervenção proposta em São Sebastião somou aproximadamente 2.000 m² em arquitetura.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0248",
+      "pagina": 134,
+      "valor": "2.000m²",
+      "variavel": "área de intervenção sugerida em São Sebastião",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "A QNR/Ceilândia está a aproximadamente 34 km a oeste e São Sebastião a 23 km a sudeste do Plano Piloto.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0252",
+      "pagina": 136,
+      "valor": "34km",
+      "variavel": "distância da QNR ao Plano Piloto",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "Foram analisadas 10 famílias atendidas entre 2017 e 2022, todas passando por habilitação social, projeto executivo, execução de obra e avaliação pós-intervenção.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0254",
+      "pagina": 137,
+      "valor": "10",
+      "variavel": "famílias analisadas nos estudos de caso",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Os estudos de caso da QNR somam 5 moradias, distribuídas em QNR 2 (1 caso), QNR 3 (2 casos) e QNR 5 (2 casos).",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0258",
+      "pagina": 140,
+      "valor": "5",
+      "variavel": "moradias estudadas na QNR",
+      "unidade_de_medida": "moradias",
+      "denominador": null
+    },
+    {
+      "claim": "Dos 5 casos analisados na QNR, 4 tinham membro com deficiência (PCD) ou idoso.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0261",
+      "pagina": 142,
+      "valor": "4",
+      "variavel": "casos com membro PCD ou idoso na QNR",
+      "unidade_de_medida": "casos",
+      "denominador": "5 casos analisados na QNR"
+    },
+    {
+      "claim": "Dos 5 casos analisados em São Sebastião, 4 tinham membro com deficiência (PCD) ou idoso.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0288",
+      "pagina": 162,
+      "valor": "4",
+      "variavel": "casos com membro PCD ou idoso em São Sebastião",
+      "unidade_de_medida": "casos",
+      "denominador": "5 casos analisados em São Sebastião"
+    },
+    {
+      "claim": "A análise final retoma os 10 estudos de caso para avaliar a efetividade do SMH no combate à insegurança e à insalubridade.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0312",
+      "pagina": 185,
+      "valor": "10",
+      "variavel": "estudos de caso analisados",
+      "unidade_de_medida": "estudos de caso",
+      "denominador": null
+    },
+    {
+      "claim": "A última intervenção avaliada, de extrema vulnerabilidade (EC10.SFO), teve limite orçamentário de R$75.000,00, permitindo construir uma nova residência.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0315",
+      "pagina": 187,
+      "valor": "R$75.000,00",
+      "variavel": "limite orçamentário da última intervenção avaliada",
+      "unidade_de_medida": "R$/intervenção",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A obra se propõe a verificar a efetividade do SMH e a mudança na qualidade de vida das famílias, avaliando se insalubridade e insegurança detectadas foram sanadas.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0029",
+      "pagina": 27
+    },
+    {
+      "claim": "A avaliação das intervenções usou os Formulários Social e Técnico e o Relatório de Avaliação de Pós-Intervenção preenchidos por assistentes sociais, de empresas contratadas ou da própria CODHAB/DF.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0030",
+      "pagina": 27
+    },
+    {
+      "claim": "A obra declara que não é seu objeto central reconstituir todo o histórico de ocupação do território do Distrito Federal, remetendo a outros autores.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0026",
+      "pagina": 26
+    },
+    {
+      "claim": "O Eixo 'Projeto na Medida' tem como objetivo oferecer assistência técnica pública e gratuita à população de baixa renda, para garantir qualidade às residências de interesse social.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0186",
+      "pagina": 84
+    },
+    {
+      "claim": "O SMH foi criado pela Resolução nº 258/16 da CODHAB/DF para dar efetividade ao eixo: atende domicílios de famílias com renda de até 3 salários mínimos com recursos federais e distritais e, entre 3 e 5 salários mínimos, apenas com recursos distritais (FUNDHIS e FUNDURB).",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0193",
+      "pagina": 92
+    },
+    {
+      "claim": "O foco do SMH é extinguir problemas e manifestações patológicas que causam inadequação habitacional, dimensão diretamente relacionada ao déficit habitacional.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0194",
+      "pagina": 93
+    },
+    {
+      "claim": "Em 2020 foi criada a modalidade reconstrução, destinada a casos de extrema vulnerabilidade social e edilícia, com alta precariedade habitacional.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0206",
+      "pagina": 106
+    },
+    {
+      "claim": "A história de Brasília, sobretudo nas décadas de 1950, 1960 e 1970, foi marcada por políticas de erradicação das invasões.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0215",
+      "pagina": 111
+    },
+    {
+      "claim": "A QNR só começou a receber benefícios de infraestrutura em 2007, com repasses do Programa de Aceleração do Crescimento (PAC).",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0229",
+      "pagina": 122
+    },
+    {
+      "claim": "Na QNR, o baixo valor disponível por habitação foi insuficiente para sanar todas as necessidades: muitas casas tinham mais de um problema de insegurança ou insalubridade, e parte das patologias não foi combatida.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0243",
+      "pagina": 131
+    },
+    {
+      "claim": "Em São Sebastião, boa parte dos problemas diagnosticados foi solucionada, e o valor disponibilizado por intervenção foi fator crucial para o resultado.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0249",
+      "pagina": 134
+    },
+    {
+      "claim": "Na QNR, a limitação orçamentária de R$ 10.000,00 no atendimento ao primeiro caso não permitiu construir os dois quartos que o adensamento familiar exigia, e o banheiro foi eleito a prioridade.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0318",
+      "pagina": 189
+    },
+    {
+      "claim": "No caso EC3.AGX, o benefício recebido não foi suficiente para atender todas as necessidades apontadas pelas equipes social e técnica.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0321",
+      "pagina": 195
+    },
+    {
+      "claim": "No caso EC5.MSSL, a intervenção não conseguiu finalizar todos os ambientes nem o banheiro social, nem alterar o layout do banheiro.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0326",
+      "pagina": 202
+    },
+    {
+      "claim": "No caso EC6.EGT, quartos permaneceram sem ventilação natural, o telhamento não foi totalmente substituído, o aumento de pé direito não foi contemplado e infiltração e mofo não foram combatidos.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0329",
+      "pagina": 206
+    },
+    {
+      "claim": "No caso EC9.JLS, não se conseguiu orçar forro de PVC nem caixa d'água, embora as necessidades urgentes tenham sido atendidas.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0337",
+      "pagina": 217
+    },
+    {
+      "claim": "A obra conclui que a solução do problema habitacional brasileiro não está na remoção da população pobre para locais distantes, mas na qualificação das moradias e no vínculo dos moradores com o território.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0345",
+      "pagina": 223
+    },
+    {
+      "claim": "A comparação entre as duas cidades mostra melhor resultado do SMH em São Sebastião do que na QNR/Ceilândia, atribuído ao limite orçamentário vigente em cada momento.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0347",
+      "pagina": 224
+    },
+    {
+      "claim": "O limite orçamentário por intervenção foi determinante para o êxito do SMH e precisa ser ampliado e mais bem distribuído no território do DF, dada a demanda crescente.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0348",
+      "pagina": 225
+    },
+    {
+      "claim": "A Lei Federal nº 11.888/2008 (Lei de Assistência Técnica) completou mais de dez anos ainda pouco conhecida e com pouco incentivo do poder público para sua efetivação.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0107",
+      "pagina": 50
+    },
+    {
+      "claim": "Todas as famílias estudadas apresentavam algum grau de vulnerabilidade social e/ou familiar somada a problemas edilícios, e a presença de pessoa com deficiência gerou urgência de adaptação.",
+      "unidade_id": "goncalves-2022-assistencia-tecnica:u0255",
+      "pagina": 137
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Não é objeto central do trabalho reconstituir todo o histórico de ocupação do território do Distrito Federal (p.26).",
+    "Os dados sobre déficit e inadequação habitacional não foram atualizados: a última PNAD é de 2019, porque a pandemia de COVID-19 impediu a coleta de campo (p.38).",
+    "O recenseamento de 2020 não foi realizado, o que limitou a atualização dos dados populacionais do DF (p.57).",
+    "Os 10 estudos de caso foram escolhidos entre os casos 'mais graves e prioritários', de modo que as necessidades combatidas nem sempre correspondem ao conjunto dos atendidos (p.224).",
+    "A avaliação de efetividade se apoia em formulários e relatórios de pós-intervenção preenchidos por assistentes sociais, com perguntas de satisfação, e não em medição independente de qualidade de vida (p.27)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que o SMH resolve a inadequação habitacional no Distrito Federal: a obra examina 10 famílias em duas regiões administrativas, escolhidas entre os casos mais graves, e registra patologias não sanadas em vários casos.",
+    "Não se pode generalizar o desempenho do programa a partir da comparação entre QNR/Ceilândia e São Sebastião: são 5 casos em cada cidade, com tetos orçamentários diferentes e vigências distintas.",
+    "Não se pode dizer que o SMH atende toda a população de baixa renda do DF: o recorte são famílias habilitadas, com renda de até 3 salários mínimos (até 5, com restrição de recursos), inscritas nos critérios do Programa Habita Brasília.",
+    "Não se pode tratar as 151 reformas de 2019-2022 como total histórico do SMH: o número é o que uma reportagem da Agência Brasília informa para aquele período, e a obra registra ainda 79 casas reformadas somente em 2019.",
+    "Não se pode usar como dado o valor 'R$00.000,00 (000 mil reais)' atribuído à modalidade reconstrução no caso EC8.MRCS (p.175): é falha de extração do texto, não valor divulgado pela obra.",
+    "Não se pode conciliar ou somar os 4,8 milhões de habitações financiadas pelo BNH (p.42) com as cerca de 250 mil unidades construídas (p.48): são fontes e métricas diferentes, e a obra não as compatibiliza.",
+    "Não se pode citar '80% de problemas na cobertura' ou '100% com banheiro inadequado' (p.186-187) como achados: são percentuais sem universo declarado na unidade e o próprio motor os marcou como não medidos.",
+    "Não se pode afirmar que São Sebastião tem 12 bairros e 31.776 unidades habitacionais com base nesta ficha: o trecho que traz esses números (p.125) não foi reconhecido como medida tipada, e o dado não foi validado.",
+    "Não se pode dizer que a obra comprova redução do déficit habitacional: ela avalia intervenções em moradias já existentes (reforma e reconstrução), não produção de novas unidades em escala."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "É uma dissertação sobre a aplicação do eixo de assistência técnica pública e gratuita do Programa Habita Brasília (Subprograma de Melhorias Habitacionais), executado pela CODHAB/DF com base na Lei Federal nº 11.888/2008 e na Lei Distrital nº 5.485/2015. O objeto é exatamente ATHIS: projeto, reforma e reconstrução de habitações de interesse social ocupadas por famílias de baixa renda, com diagnóstico de insalubridade e insegurança edilícia, em duas regiões administrativas do DF. Entra no acervo como fonte primária de avaliação de programa público de ATHIS, com a ressalva de que a amostra é de 10 casos e não representa o universo de beneficiários."
+  }
+}

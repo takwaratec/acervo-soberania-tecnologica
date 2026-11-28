@@ -1,0 +1,578 @@
+{
+ "obra": "moura-2023-assistencia-tecnica",
+ "titulo": "A IMPORTÂNCIA DA ASSISTÊNCIA TÉCNICA NA RENDA DAS FAMÍLIAS [título truncado na extração; o PDF recuperado começa na página de rosto, sem a folha de identificação]",
+ "autoria": "Moura (o sobrenome consta apenas no identificador da obra; o prenome não aparece no texto extraído, que começa depois da folha de rosto)",
+ "ano": 2023,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Agronegócios (PROPAGA), Faculdade de Agronomia e Medicina Veterinária, Universidade de Brasília (UnB) — mestrado, área de concentração Agronegócios e Agricultura Familiar, linha de pesquisa Agricultura Familiar",
+ "doi_ou_url": null,
+ "tese": "A assistência técnica e extensão rural (ATER) do Projeto Dom Hélder Câmara (PDHC II) elevou a renda e a produção agropecuária das famílias quilombolas atendidas no Semiárido — a obra reporta aumento de 48% nas receitas agropecuárias e de 36% no valor da produção total, medidos por pareamento com grupo controle —, mas o efeito foi desigual entre os estados e não bastou para superar a insegurança alimentar, que permaneceu alta nessas famílias.",
+ "objetivo": "Identificar os efeitos da assistência técnica e extensão rural prestada no âmbito do PDHC II sobre a segurança alimentar e sobre a renda das famílias quilombolas atendidas, e compreender o papel do acesso a políticas públicas na composição da renda dessas famílias.",
+ "metodo": "Pesquisa quali-quantitativa com quatro frentes: (1) dados administrativos do SGA-ANATER, sistema que gere os contratos de ATER do PDHC, com o diagnóstico inicial (T0, 2018) e o final (T2, 2022); (2) a pesquisa 'Monitora Online' (UnB, nov/2020 a jan/2021), questionário de 34 perguntas aplicado à distância, por WhatsApp e SurveyMonkey, a famílias atendidas; (3) a linha de base de 2022 do Projeto Monitora, com 691 famílias quilombolas (191 beneficiárias e 500 de controle), tratada por pareamento por escore de propensão (PSM, em inglês Propensity Score Matching) no software RStudio para quatro variáveis — vendas agropecuárias, consumo agropecuário, agro total e renda per capita; e (4) estudo de caso em Portalegre (RN), em agosto de 2022, com duas famílias quilombolas e o técnico da empresa Sertão Verde. A segurança alimentar foi medida pela Escala Brasileira de Insegurança Alimentar (EBIA) em versão curta, com as oito primeiras perguntas para adultos.",
+ "corpus_da_obra": "O PDHC II (Projeto Dom Hélder Câmara, financiado pelo Fundo Internacional de Desenvolvimento Agrícola — FIDA — e executado com a Agência Nacional de Assistência Técnica e Extensão Rural — ANATER), que atuava em 11 estados e 913 municípios do Semiárido com 27 empresas de ATER, 46 contratos e previsão de atender cerca de 50 mil famílias; os registros administrativos do SGA-ANATER sobre 3.324 famílias quilombolas atendidas (3.284 delas com informação de renda); a base do Projeto Monitora (Monitora Online, 5.107 respostas válidas, e linha de base de 2022 com 691 famílias quilombolas); e o estudo de caso da comunidade Quilombo Sítio Arrojado, com 58 famílias, em Portalegre (RN).",
+ "achados_quantitativos": [
+  {
+   "claim": "Segundo o IBGE (2017), 48,6% dos estabelecimentos agropecuários da região Sul do Brasil eram atendidos por assistência técnica rural, a maior cobertura do país.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0012",
+   "pagina": 15,
+   "valor": "48,6%",
+   "variavel": "estabelecimentos agropecuários atendidos por assistência técnica rural",
+   "unidade_de_medida": "%",
+   "denominador": "estabelecimentos agropecuários da região Sul"
+  },
+  {
+   "claim": "Ainda segundo o IBGE (2017), só 7,4% dos estabelecimentos rurais do Nordeste eram atendidos por assistência técnica rural.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0012",
+   "pagina": 15,
+   "valor": "7,4%",
+   "variavel": "estabelecimentos rurais atendidos por assistência técnica rural",
+   "unidade_de_medida": "%",
+   "denominador": "estabelecimentos rurais do Nordeste"
+  },
+  {
+   "claim": "A taxa de analfabetismo entre pessoas com mais de 15 anos nas áreas rurais era de 23,5%, contra 7,5% nas áreas urbanas, na comparação citada por Monego et al. (2010).",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0019",
+   "pagina": 18,
+   "valor": "23,5%",
+   "variavel": "taxa de analfabetismo de pessoas com 15 anos ou mais na área rural",
+   "unidade_de_medida": "%",
+   "denominador": "pessoas com mais de 15 anos residentes em área rural"
+  },
+  {
+   "claim": "Segundo a mesma fonte citada pela obra, 43% dos responsáveis por domicílios rurais não tinham educação básica completa.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0019",
+   "pagina": 18,
+   "valor": "43%",
+   "variavel": "responsáveis por domicílios rurais sem educação básica completa",
+   "unidade_de_medida": "%",
+   "denominador": "responsáveis por domicílios rurais"
+  },
+  {
+   "claim": "Pela Lei de ATER (Lei nº 12.188/2010), os contratos de extensão rural tinham duração de dois anos, prorrogáveis por mais dois, o que a obra aponta como causa de descontinuidade do serviço.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0038",
+   "pagina": 25,
+   "valor": "dois anos",
+   "variavel": "duração do contrato de prestação de serviços de ATER",
+   "unidade_de_medida": "anos",
+   "denominador": null
+  },
+  {
+   "claim": "A obra aplicou a versão curta da Escala Brasileira de Insegurança Alimentar (EBIA), com apenas as 8 primeiras perguntas para adultos, e não a escala completa.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0067",
+   "pagina": 33,
+   "valor": "8",
+   "variavel": "perguntas utilizadas da EBIA",
+   "unidade_de_medida": "perguntas",
+   "denominador": null
+  },
+  {
+   "claim": "O Programa de Fomento às Atividades Produtivas Rurais passou a pagar R$ 3.000,00 por agricultor familiar com acesso a água para produção no Semiárido a partir de 2013.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0094",
+   "pagina": 40,
+   "valor": "R$ 3.000,00",
+   "variavel": "valor do fomento produtivo por família",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "O Programa Nacional de Alimentação Escolar (PNAE) passou a exigir que pelo menos 30% dos recursos repassados às prefeituras fossem gastos na compra de produtos da agricultura local.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0096",
+   "pagina": 40,
+   "valor": "30%",
+   "variavel": "recursos do PNAE obrigatoriamente aplicados em compra local",
+   "unidade_de_medida": "%",
+   "denominador": "recursos do PNAE destinados às prefeituras"
+  },
+  {
+   "claim": "Segundo Medeiros et al. (2012), 92,97% do território do Rio Grande do Norte está na região Semiárida.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0097",
+   "pagina": 40,
+   "valor": "92,97%",
+   "variavel": "proporção do território estadual situada no Semiárido",
+   "unidade_de_medida": "%",
+   "denominador": "área territorial do Rio Grande do Norte"
+  },
+  {
+   "claim": "Na mesma série, o Semiárido ocupa 87,60% de Pernambuco, 86,74% do Ceará e 69,31% da Bahia.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0097",
+   "pagina": 40,
+   "valor": "87,60%",
+   "variavel": "proporção do território estadual situada no Semiárido",
+   "unidade_de_medida": "%",
+   "denominador": "área territorial de Pernambuco"
+  },
+  {
+   "claim": "Considerando as grandes regiões, 56,46% do território do Nordeste está no Semiárido, contra 11,09% do Sudeste.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0098",
+   "pagina": 41,
+   "valor": "56,46%",
+   "variavel": "proporção do território regional situada no Semiárido",
+   "unidade_de_medida": "%",
+   "denominador": "área territorial do Nordeste"
+  },
+  {
+   "claim": "No conjunto do país, 11,53% do território está na região Semiárida.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0098",
+   "pagina": 41,
+   "valor": "11,53%",
+   "variavel": "proporção do território nacional situada no Semiárido",
+   "unidade_de_medida": "%",
+   "denominador": "área territorial do Brasil"
+  },
+  {
+   "claim": "A população do Semiárido ultrapassava 22 milhões de pessoas no Censo de 2011, mais de 12% da população brasileira.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0099",
+   "pagina": 41,
+   "valor": "22 milhões",
+   "variavel": "população residente no Semiárido",
+   "unidade_de_medida": "pessoas",
+   "denominador": null
+  },
+  {
+   "claim": "O Semiárido, conforme a Portaria nº 89 do Ministério da Integração Nacional, reunia 1.135 municípios em nove estados do Nordeste.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0099",
+   "pagina": 41,
+   "valor": "1.135",
+   "variavel": "municípios incluídos no Semiárido",
+   "unidade_de_medida": "municípios",
+   "denominador": null
+  },
+  {
+   "claim": "A primeira fase do Projeto Dom Hélder Câmara (PDHC I) atendeu aproximadamente 22 mil famílias em territórios de seis estados do Nordeste, entre eles o Sertão do Araripe e a Serra da Capivara.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0103",
+   "pagina": 43,
+   "valor": "22 mil",
+   "variavel": "famílias atendidas na primeira fase do PDHC",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "O PDHC II previa prestar assistência técnica e extensão rural (ATER), por cerca de três anos, a aproximadamente 74 mil famílias em 913 municípios de 11 estados.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0106",
+   "pagina": 44,
+   "valor": "74 mil",
+   "variavel": "famílias previstas para atendimento no PDHC II",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "A repactuação de metas feita em 2019 entre MAPA, ANATER e empresas de ATER reduziu o orçamento inicial dos contratos em 49,76% em média e cortou o plano de trabalho de 22 para 15 metas.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0107",
+   "pagina": 45,
+   "valor": "49,76%",
+   "variavel": "redução média do orçamento inicial dos contratos de ATER",
+   "unidade_de_medida": "%",
+   "denominador": "orçamento inicial dos contratos do PDHC II"
+  },
+  {
+   "claim": "Com a suspensão do contrato da empresa pública Bahiater, cerca de 3.700 famílias baianas deixaram de ser acompanhadas e o PDHC II passou a atuar em 856 municípios.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0108",
+   "pagina": 45,
+   "valor": "3.700",
+   "variavel": "famílias que deixaram de ser acompanhadas com a suspensão do contrato da Bahiater",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "O território Kalunga, no estado de Goiás, ocupa 272 mil hectares na Chapada dos Veadeiros, distribuídos por três municípios goianos.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0115",
+   "pagina": 48,
+   "valor": "272 mil",
+   "variavel": "área do território quilombola Kalunga",
+   "unidade_de_medida": "hectares",
+   "denominador": null
+  },
+  {
+   "claim": "O comitê de gestão do Programa Brasil Quilombola (PBQ) reunia 11 ministérios sob a direção da SEPPIR (Secretaria de Políticas de Promoção da Igualdade Racial).",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0118",
+   "pagina": 49,
+   "valor": "11",
+   "variavel": "ministérios no comitê de gestão do PBQ",
+   "unidade_de_medida": "ministérios",
+   "denominador": null
+  },
+  {
+   "claim": "Segundo Pinto et al. (2014), a água encanada chegava a 44,2% das casas quilombolas do Semiárido.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0121",
+   "pagina": 50,
+   "valor": "44,2%",
+   "variavel": "domicílios quilombolas com água encanada",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios quilombolas do Semiárido"
+  },
+  {
+   "claim": "Os mesmos autores registram energia elétrica em 81,8% das residências quilombolas e coleta pública de lixo em apenas 0,8% dos casos pesquisados.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0121",
+   "pagina": 50,
+   "valor": "81,8%",
+   "variavel": "domicílios quilombolas com iluminação elétrica",
+   "unidade_de_medida": "%",
+   "denominador": "residências quilombolas pesquisadas"
+  },
+  {
+   "claim": "A obra cita estimativa de 1,7 milhão de quilombolas no Brasil, 63% deles no Nordeste.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0126",
+   "pagina": 51,
+   "valor": "1,7 milhão",
+   "variavel": "população quilombola estimada no Brasil",
+   "unidade_de_medida": "pessoas",
+   "denominador": null
+  },
+  {
+   "claim": "Um estudo populacional transversal realizado entre 1995 e 2009 abrangeu 169 comunidades quilombolas.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0127",
+   "pagina": 51,
+   "valor": "169",
+   "variavel": "comunidades quilombolas incluídas no estudo transversal",
+   "unidade_de_medida": "comunidades",
+   "denominador": null
+  },
+  {
+   "claim": "O estudo de caso da dissertação foi feito com duas famílias quilombolas atendidas e o técnico responsável.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0134",
+   "pagina": 53,
+   "valor": "duas",
+   "variavel": "famílias quilombolas no estudo de caso",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "A pesquisa 'Monitora Online', feita pela Universidade de Brasília entre 23 de novembro de 2020 e 5 de janeiro de 2021, obteve respostas válidas de 5.107 famílias.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0142",
+   "pagina": 57,
+   "valor": "5.107",
+   "variavel": "famílias com respostas válidas no Monitora Online",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "O questionário do Monitora Online tinha 34 perguntas, aplicadas pela plataforma SurveyMonkey.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0142",
+   "pagina": 57,
+   "valor": "34",
+   "variavel": "perguntas do questionário do Monitora Online",
+   "unidade_de_medida": "perguntas",
+   "denominador": null
+  },
+  {
+   "claim": "A avaliação de impacto pelo pareamento por escore de propensão (PSM) mediu 4 variáveis: vendas agropecuárias, consumo agropecuário, agro total e renda per capita.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0149",
+   "pagina": 59,
+   "valor": "4",
+   "variavel": "variáveis de impacto avaliadas",
+   "unidade_de_medida": "variáveis",
+   "denominador": null
+  },
+  {
+   "claim": "A linha de base de 2022 previu repetir a coleta de 2018, que tinha 1948 produtores rurais, e acrescentar 3000 produtores rurais não atendidos.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0153",
+   "pagina": 60,
+   "valor": "1948",
+   "variavel": "produtores rurais na coleta de 2018",
+   "unidade_de_medida": "produtores",
+   "denominador": null
+  },
+  {
+   "claim": "O questionário da linha de base do Projeto Monitora tinha 182 questões.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0154",
+   "pagina": 61,
+   "valor": "182",
+   "variavel": "questões do questionário da linha de base",
+   "unidade_de_medida": "questões",
+   "denominador": null
+  },
+  {
+   "claim": "A ANATER contratou 27 empresas de ATER (11 públicas e 16 privadas), em 46 contratos, para atender cerca de 50 mil famílias do PDHC.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0160",
+   "pagina": 65,
+   "valor": "27",
+   "variavel": "empresas de ATER contratadas pela ANATER",
+   "unidade_de_medida": "empresas",
+   "denominador": null
+  },
+  {
+   "claim": "O total de famílias quilombolas atendidas pelo PDHC era de 3.324, segundo os registros administrativos analisados.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0168",
+   "pagina": 71,
+   "valor": "3.324",
+   "variavel": "famílias quilombolas atendidas pelo PDHC",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "Dessas famílias, 3.284 responderam à questão sobre renda no diagnóstico inicial (T0), ficando de fora apenas o Espírito Santo.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0169",
+   "pagina": 71,
+   "valor": "3.284",
+   "variavel": "famílias quilombolas que responderam sobre renda",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "A obra registra renda de R$ 114,69 para as famílias classificadas como grupos tradicionais, cerca de 55% da renda média familiar.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0177",
+   "pagina": 74,
+   "valor": "R$ 114,69",
+   "variavel": "renda das famílias de grupos tradicionais",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "Na pandemia de covid-19, 87,8% dos agricultores familiares quilombolas respondentes receberam o auxílio emergencial.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0186",
+   "pagina": 77,
+   "valor": "87,8%",
+   "variavel": "agricultores quilombolas que receberam auxílio emergencial",
+   "unidade_de_medida": "%",
+   "denominador": "agricultores familiares quilombolas respondentes"
+  },
+  {
+   "claim": "Apesar da quarentena, 42% do público quilombola respondente manteve as mesmas quantidades produzidas, e a produção aumentou em 18,2% na Paraíba.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0189",
+   "pagina": 78,
+   "valor": "42%",
+   "variavel": "respondentes que mantiveram a quantidade produzida",
+   "unidade_de_medida": "%",
+   "denominador": "público quilombola respondente"
+  },
+  {
+   "claim": "A amostra do Projeto Monitora em 2022 foi de 691 famílias quilombolas: 191 no grupo de beneficiários do PDHC e 500 no grupo controle.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0193",
+   "pagina": 80,
+   "valor": "691",
+   "variavel": "famílias entrevistadas na linha de base de 2022",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "O levantamento da Fundação Cultural Palmares mapeou 3.524 comunidades quilombolas no Brasil, das quais apenas 1.523 tinham certificação.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0194",
+   "pagina": 80,
+   "valor": "3.524",
+   "variavel": "comunidades quilombolas mapeadas pela Fundação Cultural Palmares",
+   "unidade_de_medida": "comunidades",
+   "denominador": null
+  },
+  {
+   "claim": "A insegurança alimentar leve era mais frequente no grupo controle que no grupo de beneficiários: 60% no Maranhão e 42% em Alagoas.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0200",
+   "pagina": 82,
+   "valor": "60%",
+   "variavel": "famílias do grupo controle com insegurança alimentar leve",
+   "unidade_de_medida": "%",
+   "denominador": "famílias do grupo controle no Maranhão"
+  },
+  {
+   "claim": "A insegurança alimentar moderada apareceu com força no grupo de beneficiários de Alagoas (33%) e do Piauí (31%).",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0201",
+   "pagina": 83,
+   "valor": "33%",
+   "variavel": "famílias do grupo beneficiário com insegurança alimentar moderada",
+   "unidade_de_medida": "%",
+   "denominador": "famílias do grupo beneficiário em Alagoas"
+  },
+  {
+   "claim": "A insegurança alimentar grave foi registrada em 13% do grupo controle.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0202",
+   "pagina": 83,
+   "valor": "13%",
+   "variavel": "famílias do grupo controle com insegurança alimentar grave",
+   "unidade_de_medida": "%",
+   "denominador": "famílias do grupo controle"
+  },
+  {
+   "claim": "Nas 24 horas anteriores à entrevista, mais de 95% das famílias de ambos os grupos consumiram grãos e leguminosas, e mais de 60% consumiram carnes e ovos.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0207",
+   "pagina": 85,
+   "valor": "95%",
+   "variavel": "famílias que consumiram grãos e leguminosas nas últimas 24 horas",
+   "unidade_de_medida": "%",
+   "denominador": "famílias entrevistadas nos dois grupos"
+  },
+  {
+   "claim": "Apenas 61 famílias beneficiárias tinham acesso ao fomento produtivo, amostra pequena demais para avaliar o impacto desse componente.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0217",
+   "pagina": 89,
+   "valor": "61",
+   "variavel": "famílias beneficiárias com acesso ao fomento",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "O fomento produtivo correspondia a R$ 2,4 mil por família, pagos ao longo de dois anos.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0219",
+   "pagina": 90,
+   "valor": "R$ 2,4 mil",
+   "variavel": "valor do fomento por família",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "Depois de receber ATER, 50% das famílias beneficiárias mantiveram a renda no mesmo patamar e quase 30% relataram melhora.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0223",
+   "pagina": 92,
+   "valor": "50%",
+   "variavel": "famílias com renda inalterada após receber ATER",
+   "unidade_de_medida": "%",
+   "denominador": "famílias do grupo beneficiário"
+  },
+  {
+   "claim": "As entrevistas do estudo de caso em Portalegre-RN usaram um roteiro de 20 perguntas.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0227",
+   "pagina": 95,
+   "valor": "20",
+   "variavel": "perguntas do roteiro do estudo de caso",
+   "unidade_de_medida": "perguntas",
+   "denominador": null
+  },
+  {
+   "claim": "A comunidade Quilombo Sítio Arrojado, em Portalegre-RN, tem 58 famílias, quase todas descendentes da matriarca Alaíde Maria da Conceição.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0239",
+   "pagina": 98,
+   "valor": "58",
+   "variavel": "famílias da comunidade Quilombo Sítio Arrojado",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A dissertação se propõe a analisar os efeitos da assistência técnica prestada pelo Projeto Dom Hélder Câmara (PDHC) sobre a segurança alimentar e a renda das famílias quilombolas atendidas, identificando efeitos socioeconômicos.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0018",
+   "pagina": 17
+  },
+  {
+   "claim": "O objetivo geral era identificar os efeitos da ATER na segurança alimentar e na renda das famílias quilombolas atendidas, com três objetivos específicos: avaliar efeitos sobre a segurança alimentar e nutricional, entender o papel do acesso a políticas públicas na composição da renda e identificar efeitos positivos e negativos da implementação da ATER.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0023",
+   "pagina": 20
+  },
+  {
+   "claim": "A obra constata que a prática de ATER no Brasil não se conformava de imediato aos princípios dialógicos e participativos da Política Nacional de ATER, com algumas exceções notáveis (ANATER, 2022).",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0036",
+   "pagina": 25
+  },
+  {
+   "claim": "A crítica mais frequente ao serviço de ATER é a descontinuidade: contratos de dois anos, prorrogáveis por mais dois, interrompem um processo que a lei define como educativo e continuado.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0038",
+   "pagina": 25
+  },
+  {
+   "claim": "No Plano Brasil Sem Miséria, a contratação de ATER por chamadas especiais previa atendimento individualizado e contínuo às famílias em extrema pobreza, começando por diagnóstico e projeto produtivo de baixo investimento.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0091",
+   "pagina": 39
+  },
+  {
+   "claim": "O PDHC II tinha como objetivo contribuir para a redução da pobreza rural e das desigualdades de gênero, raça, geração e etnia no Semiárido, melhorando a coordenação de políticas de desenvolvimento rural com enfoque territorial.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0105",
+   "pagina": 44
+  },
+  {
+   "claim": "A repactuação de 2019 não só cortou o orçamento como reduziu o número de metas e o quantitativo de atividades, sobretudo visitas técnicas individuais.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0107",
+   "pagina": 45
+  },
+  {
+   "claim": "A suspensão do contrato com a Bahiater, por atraso na execução, reduziu a área de atuação do PDHC II de 913 para 856 municípios.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0108",
+   "pagina": 45
+  },
+  {
+   "claim": "O desenho da avaliação compara famílias beneficiárias e um grupo de controle (não atendido), com pareamento por escore de propensão (PSM) rodado no RStudio.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0147",
+   "pagina": 59
+  },
+  {
+   "claim": "A comparação de renda entre T0 (2018) e T2 (2022) é feita em valores nominais, sem correção pela inflação, e o diagnóstico intermediário (T1) foi suprimido por restrição orçamentária.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0169",
+   "pagina": 71
+  },
+  {
+   "claim": "A obra conclui que o PDHC ampliou e diversificou a produção de alimentos das famílias quilombolas e alterou a forma como elas produzem o próprio alimento.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0181",
+   "pagina": 75
+  },
+  {
+   "claim": "A leitura geral da obra é que houve impacto positivo sobre produção e renda no período analisado, com êxito nas formas de mobilização e nas ações coletivas do projeto.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0191",
+   "pagina": 79
+  },
+  {
+   "claim": "Na comparação entre grupos, a obra registra que o grupo controle apresentou porcentagem maior em relação à segurança alimentar (AS), resultado que ela própria considera de leitura difícil porque a EBIA é uma escala psicométrica com componentes subjetivos.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0200",
+   "pagina": 82
+  },
+  {
+   "claim": "Como o estudo é transversal, com variáveis explicativas e desfecho medidos ao mesmo tempo, a obra admite que não é possível descartar causalidade reversa: famílias mais vulneráveis podem ter sido justamente as contempladas pelo PDHC.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0203",
+   "pagina": 84
+  },
+  {
+   "claim": "A obra reconhece que, mesmo com o apoio do programa, a insegurança alimentar continua sendo presença marcante entre as famílias quilombolas atendidas.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0205",
+   "pagina": 84
+  },
+  {
+   "claim": "O efeito do PDHC sobre a renda não foi homogêneo: em Alagoas, Ceará, Minas Gerais e Sergipe a renda dos beneficiários ficou até um pouco abaixo da do grupo controle, variando conforme o estado e a empresa prestadora do serviço.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0217",
+   "pagina": 89
+  },
+  {
+   "claim": "A obra distingue ATER e fomento: a ATER tem dimensão educacional e de capacitação, enquanto sua relação com o fomento passa por geração de renda, estímulo à agroecologia e organização social.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0222",
+   "pagina": 92
+  },
+  {
+   "claim": "No estudo de caso, a 'Agricultora A' relata que a ATER aumentou a produção de hortaliças e a renda, melhorou sua alimentação e sua segurança alimentar, e que ninguém da casa passou fome na pandemia.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0236",
+   "pagina": 97
+  },
+  {
+   "claim": "A orientação técnica levou à criação de uma feira dominical no quilombo, que não existia e passou a servir também a outros moradores da comunidade.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0246",
+   "pagina": 101
+  },
+  {
+   "claim": "A avaliação qualitativa registra que o ponto mais forte foi a atuação dos técnicos junto às famílias, que conquistou confiança, e que a descontinuidade da ATER não se converteu em ponto negativo porque os laços criados se mantiveram.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0258",
+   "pagina": 105
+  },
+  {
+   "claim": "A obra sustenta que o PDHC, ao priorizar a participação dos beneficiários na definição das demandas, está em consonância com a Política Nacional de ATER e com os princípios pedagógicos de Paulo Freire.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0259",
+   "pagina": 105
+  },
+  {
+   "claim": "A conclusão da obra é que a ATER foi essencial para as famílias, mas insuficiente: parte significativa das famílias quilombolas ainda apresentava restrições alimentares e insegurança alimentar grave, o que exige ação conjunta de saúde pública e assistência social.",
+   "unidade_id": "moura-2023-assistencia-tecnica:u0255",
+   "pagina": 104
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A obra lista quatro limitações: não foi possível apontar os fatores que explicam as diferenças de desempenho entre os estados identificadas pelo diagnóstico da ANATER; os registros de segurança alimentar da ANATER não cobriram alguns estados; o diagnóstico da ANATER não foi aplicado em alguns estados, de modo que parte das respostas não pôde ser computada; e a linha de base do Projeto Monitora exige novas avaliações com os agricultores quilombolas (u0261, p.106).",
+  "O recorte é temporal e restrito à Fase II do PDHC, avaliada nos anos de 2021 e 2022 (u0261, p.106).",
+  "A comparação de renda entre 2018 (T0) e 2022 (T2) usa valores nominais, sem correção pela inflação, e o diagnóstico intermediário (T1) foi suprimido por restrição orçamentária (u0169, p.71).",
+  "Apenas 61 famílias beneficiárias tinham acesso ao fomento produtivo; por ser amostra reduzida, não foi feita avaliação de impacto desse componente (u0217, p.89).",
+  "Como o estudo é transversal, com variáveis explicativas e desfecho medidos no mesmo momento, a obra admite ser impossível descartar causalidade reversa (u0203, p.84).",
+  "A segurança alimentar foi medida com a versão curta da EBIA, de oito perguntas para adultos, e não com a escala completa, o que a obra registra explicitamente (u0067, p.33).",
+  "A obra reconhece que menos respostas reduzem a representatividade do levantamento feito por questionário (u0137, p.54).",
+  "O estudo de caso se apoia em duas famílias e um técnico, e a própria obra discute os limites de generalização a partir de estudos de caso (u0156, p.62).",
+  "Sobre a ficha: o título está truncado no texto extraído e não há folha de rosto com nome da autora e data de defesa; o ano de 2023 vem do identificador da obra."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode dizer que a ATER do PDHC melhorou a renda da agricultura familiar do Semiárido em geral: a avaliação trata apenas de famílias quilombolas atendidas pelo programa, comparadas a um grupo controle também quilombola (u0193, p.80).",
+  "Não se pode atribuir o aumento de renda exclusivamente à ATER: a renda dessas famílias inclui fomento produtivo, Bolsa Família, aposentadorias e, no período, o auxílio emergencial, recebido por 87,8% dos respondentes (u0186, p.77; u0214, p.88).",
+  "Não se pode apresentar os 48% de aumento das receitas agropecuárias e os 36% de aumento do valor da produção como efeito uniforme e nacional: os trechos que trazem esses percentuais foram classificados pelo motor como não medidos (percentual sem universo declarado), e a própria obra mostra que em Alagoas, Ceará, Minas Gerais e Sergipe a renda dos beneficiários ficou abaixo da do grupo controle (u0217, p.89).",
+  "Não se pode usar os 48,6% (Sul) e 7,4% (Nordeste) como medida do PDHC: são dados do IBGE (2017) sobre cobertura de assistência técnica em todos os estabelecimentos agropecuários, não sobre o programa (u0012, p.15).",
+  "Não se pode afirmar que o PDHC eliminou a insegurança alimentar: a obra registra insegurança alimentar moderada e grave entre beneficiários e diz que ela segue marcante entre os quilombolas (u0201, p.83; u0205, p.84).",
+  "Não se pode tratar as 3.324 famílias quilombolas atendidas como o total de beneficiários do PDHC: os contratos previam cerca de 50 mil famílias e a meta de ampliação falava em 74 mil (u0160, p.65; u0168, p.71).",
+  "Não se pode tomar as 5.107 respostas do Monitora Online como amostra representativa: o questionário foi autopreenchido à distância e distribuído por técnicos das empresas de ATER, principalmente em grupos de WhatsApp (u0142, p.57; u0143, p.58).",
+  "Não se pode generalizar o estudo de caso de duas famílias de Portalegre (RN) para o conjunto do programa (u0158, p.63).",
+  "Não se pode ler o crescimento de renda entre 2018 e 2022 como ganho real: os valores são nominais e não foram corrigidos pela inflação (u0169, p.71).",
+  "Não se pode citar esta obra como referência de ATHIS ou de habitação: aqui 'assistência técnica' designa extensão rural para produção agropecuária, e não assessoria de arquitetura e engenharia para moradia (u0000, p.2).",
+  "Não se pode afirmar, com base nesta obra, que o diagnóstico da ANATER cobre todos os estados: o próprio texto diz que ele não foi aplicado em alguns estados (u0261, p.106)."
+ ],
+ "pertinencia": {
+  "escopo": "ATER",
+  "justificativa": "É uma dissertação de mestrado em Agronegócios inteiramente dedicada à assistência técnica e extensão rural (ATER) pública no Semiárido, avaliando o PDHC II sobre famílias agricultoras quilombolas: descreve o desenho institucional (ANATER, contratos, metas, fomento), mede efeitos em renda e produção por pareamento e discute segurança alimentar. Entra no acervo como referência sobre ATER rural e sobre a interface entre extensão, políticas de transferência de renda e povos tradicionais. É limítrofe em relação a ATHIS e HIS: não trata de assessoria técnica para moradia, projeto ou melhoria habitacional, embora mobilize a mesma expressão 'assistência técnica', o que exige cuidado para não confundir os dois campos."
+ }
+}
