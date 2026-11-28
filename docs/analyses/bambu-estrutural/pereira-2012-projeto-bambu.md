@@ -7,9 +7,14 @@ identificador: Unesp/Bauru, Livre-Docência na disciplina Design e Construção 
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2012-pereira-projeto-bambu
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "governanca-operacional/catalogacao-p0/FICHA_CANDIDATA_pereira-projeto-bambu.md"
+hash_sha256: "69e180ae575b4097c1d6b09e91845dac6a7691e5d3c829cec84a04ad6ddc08fa"
+fonte_bytes: 28225
+pacote_fonte_privado: "governanca-operacional/catalogacao-p0/FICHA_CANDIDATA_pereira-projeto-bambu.md"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Projeto Bambu — manejo, caracterização e extensão

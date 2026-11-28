@@ -8,6 +8,12 @@ estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "pareceres/fichas-leitura-20261121/ficha-high-temperature-saturated-steam-moso-bamboo.html"
+hash_sha256: "f01fa8b206ea39868d506e7293eb8f04def344654579d1a451e77fe9883cdafb"
+fonte_bytes: 13421
+pacote_fonte_privado: "pareceres/fichas-leitura-20261121"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Vapor saturado em alta temperatura aplicado ao bambu moso

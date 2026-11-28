@@ -19,6 +19,12 @@ licenca: não declarada na fonte
 data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: PT-BR
+fonte_lida: "fontes-documentais/2020-miranda-silva-floracao-taboca-gigante/original.pdf"
+hash_sha256: "1157fdd70cd513071eb377530412ee2b3d1a34e9e43e81653c0d135b9131d6df"
+fonte_bytes: 798799
+pacote_fonte_privado: "fontes-documentais/2020-miranda-silva-floracao-taboca-gigante"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # 1. Dados gerais

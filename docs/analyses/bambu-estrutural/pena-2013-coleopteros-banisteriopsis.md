@@ -6,9 +6,14 @@ ano: 2013
 identificador: UFSCar, Mestrado em Agroecologia e Desenvolvimento Rural
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2013-pena-coleopteros-banisteriopsis
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2013-pena-coleopteros-banisteriopsis/original.pdf"
+hash_sha256: "77456c5fb06fd95bc64fda80f59b4936bc28e22fb6feea5803d0f41041bfdc37"
+fonte_bytes: 4366223
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2013-pena-coleopteros-banisteriopsis"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Coleópteros associados a *Banisteriopsis caapi*

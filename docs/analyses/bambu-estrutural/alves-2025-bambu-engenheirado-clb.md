@@ -26,6 +26,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2025-alves-bambu-engenheirado-clb/original.pdf"
+hash_sha256: "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6"
+fonte_bytes: 15716462
+pacote_fonte_privado: "fontes-academicas/2025-alves-bambu-engenheirado-clb"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Dissertação de mestrado (UFSCar-PPGECiv, defesa 19/02/2025, 411 f.) que caracteriza a indústria global do bambu engenheirado estrutural — investigando mais de 635 websites e selecionando 20 empresas, com forte concentração na China (13) — e apresenta uma revisão sistemática sobre o cross-laminated bamboo (CLB). O CLB (base bamboo scrimber, lamelas de 6,25–20 mm, 3–8 camadas, adesivos PUR/RF/PRF/MUF, prensa fria 0,2–5 MPa) mostra desempenho superior ao CLT em flexão, compressão e cisalhamento transversal, mas enfrenta lacunas de padronização, normas específicas e dados de durabilidade.

@@ -7,9 +7,14 @@ identificador: Unicamp/FEAGRI, Mestrado em Engenharia Agrícola
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2011-silva-tratamento-pirolenhoso-bambu
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2011-silva-tratamento-pirolenhoso-bambu/original.pdf"
+hash_sha256: "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c"
+fonte_bytes: 6103773
+pacote_fonte_privado: "fontes-academicas/2011-silva-tratamento-pirolenhoso-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ácido pirolenhoso e deterioração de bambu por brocas

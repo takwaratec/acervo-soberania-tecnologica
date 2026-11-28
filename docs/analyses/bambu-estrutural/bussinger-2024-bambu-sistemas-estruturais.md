@@ -26,6 +26,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "fontes-academicas/2024-bussinger-bambu-sistemas-estruturais/original.pdf"
+hash_sha256: "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32"
+fonte_bytes: 70142566
+pacote_fonte_privado: "fontes-academicas/2024-bussinger-bambu-sistemas-estruturais"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Bambu: sistemas estruturais contemporâneos na prática arquitetônica — Bussinger (2024)

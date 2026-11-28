@@ -25,6 +25,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado/original.pdf"
+hash_sha256: "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9"
+fonte_bytes: 3705951
+pacote_fonte_privado: "fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Dissertação de mestrado (USP-FZEA, aprovada em 27/08/2024) que investiga o efeito da orientação das lâminas e de diferentes arranjos laterais na colagem de painéis de bambu achatado-densificado (glued flattened-densified bamboo panels) de *Dendrocalamus asper*. Foram testados seis grupos (paralelos e perpendiculares, com faces internas/externas em diferentes combinações), com adesivo de poliuretano à base de óleo de rícino e prensagem a 170 °C. O grupo paralelo com faces internas coladas (P IN-IN) apresentou os melhores resultados de flexão (MOR 239,24 MPa; MOE 25.032 MPa) e menor absorção de água (4,47% em 24 h), evidenciando que a orientação das lâminas é determinante para o desempenho físico-mecânico do painel.

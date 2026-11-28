@@ -9,6 +9,12 @@ fonte_primaria: PDF integral conferido (opentxt editor ZJU)
 data_revisao: 2026-08-09
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+fonte_lida: "fontes-cientificas/2015-liu-fitorremediacao-pb-moso/original.pdf"
+hash_sha256: "27c9f7fff035966ba597ef250f7b7c13152cf54b5b07388a71bd97939eb0a77d"
+fonte_bytes: 1197591
+pacote_fonte_privado: "fontes-cientificas/2015-liu-fitorremediacao-pb-moso"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Chumbo e tolerância do bambu-mossô (*Phyllostachys pubescens*)

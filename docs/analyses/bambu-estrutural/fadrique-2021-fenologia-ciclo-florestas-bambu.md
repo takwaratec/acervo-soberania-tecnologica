@@ -27,6 +27,12 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 17
+fonte_lida: "fontes-documentais/2021-fadrique-fenologia-ciclo-bambu/original.pdf"
+hash_sha256: "a5c4fd7e91f7adf14492b674e83b9e1a2a46408fe8d38ec3b272c31c4b4c52c9"
+fonte_bytes: 10929702
+pacote_fonte_privado: "fontes-documentais/2021-fadrique-fenologia-ciclo-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # 1. Dados gerais

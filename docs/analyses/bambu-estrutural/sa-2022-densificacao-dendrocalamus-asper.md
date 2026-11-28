@@ -26,6 +26,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "fontes-academicas/2022-sa-densificacao-dendrocalamus-asper/original.pdf"
+hash_sha256: "a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7"
+fonte_bytes: 2349479
+pacote_fonte_privado: "fontes-academicas/2022-sa-densificacao-dendrocalamus-asper"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Caracterização das propriedades tecnológicas dos elementos de bambu densificado — Sá (2022)

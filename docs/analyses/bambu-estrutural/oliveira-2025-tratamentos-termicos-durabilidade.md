@@ -31,6 +31,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "pareceres/fichas-leitura-20261121/oliveira-2025-tratamentos-termicos-durabilidade.html"
+hash_sha256: "218207f2211651249fa895372a4d425a913f5a656fd93c9cc01aae8c6c949489"
+fonte_bytes: 25110
+pacote_fonte_privado: "pareceres/fichas-leitura-20261121/oliveira-2025-tratamentos-termicos-durabilidade.html"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Influência de tratamentos térmicos na durabilidade e propriedades mecânicas do bambu — Oliveira et al. (2025)

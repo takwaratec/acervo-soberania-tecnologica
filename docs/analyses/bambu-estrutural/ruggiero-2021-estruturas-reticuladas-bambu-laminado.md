@@ -24,6 +24,12 @@ palavras_chave:
   - simulação estrutural
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2021-ruggiero-estruturas-reticuladas-bambu-laminado/original.pdf"
+hash_sha256: "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7"
+fonte_bytes: 20320896
+pacote_fonte_privado: "fontes-academicas/2021-ruggiero-estruturas-reticuladas-bambu-laminado"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Tese de doutorado (FAU-USP, aprovada em 19/11/2021) que investiga o emprego do bambu laminado em estruturas reticuladas, com ênfase na fabricação digital como meio de viabilizar a complexidade geométrica. A autora valida a viabilidade do bambu laminado em estruturas reticuladas por simulações (Karamba 3D) de uma estrutura com três secções de laminado (10x3,8 / 10x7,6 / 15,2x7,6 cm → massas 445 / 892 / 1355 kg; deslocamentos máximos 13,94 / 3,76 / 1,71 cm) sem colapso em nenhuma opção, relacionando a fabricação digital ao controle de qualidade e à reprodutibilidade.

@@ -33,6 +33,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2023-bjb-antimicrobiano-guadua-lynclarkiae/original.pdf"
+hash_sha256: "527685dbdff8ec3489effc87cb00c92d96b34e1ffef15dd6649aedebf2fe674f"
+fonte_bytes: 628586
+pacote_fonte_privado: "fontes-academicas/2023-bjb-antimicrobiano-guadua-lynclarkiae"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ficha Científica: Potencial Antimicrobiano de Extratos de Folhas e Colmos de um Bambu Nativo da Amazônia (Sola et al., 2023)

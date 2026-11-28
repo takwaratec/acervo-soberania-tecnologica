@@ -23,6 +23,12 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 11
+fonte_lida: "fontes-documentais/2020-ferreira-kalliola-bambu-clima-uso/original.pdf"
+hash_sha256: "e4855ac42ad459e77f8bccf00a91478a53ea09f78b71863dad4d12cb88bfbd0c"
+fonte_bytes: 1389720
+pacote_fonte_privado: "fontes-documentais/2020-ferreira-kalliola-bambu-clima-uso"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # 1. Dados gerais

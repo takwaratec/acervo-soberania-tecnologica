@@ -25,6 +25,12 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 11
+fonte_lida: "fontes-documentais/2020-van-doninck-ciclos-floracao-landsat/original.pdf"
+hash_sha256: "f3b4a012da7d6a78ebda7da870b988f397289ddadca02b05f2e24bdc14df3b1c"
+fonte_bytes: 9964969
+pacote_fonte_privado: "fontes-documentais/2020-van-doninck-ciclos-floracao-landsat"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # 1. Dados gerais

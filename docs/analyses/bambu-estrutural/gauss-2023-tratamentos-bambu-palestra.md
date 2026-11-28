@@ -6,9 +6,14 @@ ano: 2023
 identificador_tecnico: BambuBR e PET Madeira, material de palestra
 estado_documental: em-revisao-documental
 fonte_primaria: captura integral conferida
-pacote_fonte_privado: 2023-gauss-tratamentos-bambu-palestra
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2023-gauss-tratamentos-bambu-palestra/original.pdf"
+hash_sha256: "e00f8cb9c5fb6aae8349b2521047b0fdae9dd2cc1e81efb8f0b66e25a107f84e"
+fonte_bytes: 136685
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2023-gauss-tratamentos-bambu-palestra"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Tratamentos para bambu — material de palestra

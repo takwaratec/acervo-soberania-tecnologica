@@ -10,6 +10,12 @@ fonte_primaria: PDF integral conferido
 data_revisao: 2026-07-14
 nota_versao: "DOI anterior (10.22517/23447214.9117) retornava 404 no CrossRef e no doi.org em 2026-08-09; marcado como sem-doi-registrado até confirmação na plataforma da revista (Scientia et Technica, UTP). Não substituído por aproximação (frente separada de correção de DOIs)."
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/revisao-89/2014-gutierrez-takeuchi-umidade-guadua/original.pdf"
+hash_sha256: "d9bdbef0bb2a08a9b6bdcba632748e21a87d4dffc9a599c95b0301521266561b"
+fonte_bytes: 215670
+pacote_fonte_privado: "fontes-academicas/revisao-89/2014-gutierrez-takeuchi-umidade-guadua"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Umidade e resistência à tração paralela da *Guadua angustifolia*

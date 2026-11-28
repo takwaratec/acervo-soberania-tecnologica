@@ -6,6 +6,12 @@ identificador: ausente-na-fonte
 proveniencia: capa e folha de identificação conferidas no original integral
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/sem-identificador/2015-costa-tratamento-termico-dendrocalamus/original.pdf"
+hash_sha256: "c8e4519e1838066f06f45a2081bbec27909e7847c7fd37451ab903a2c3c53f2a"
+fonte_bytes: 1302062
+pacote_fonte_privado: "fontes-academicas/sem-identificador/2015-costa-tratamento-termico-dendrocalamus"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Tratamento térmico de *Dendrocalamus asper* para BLC — Costa (2015)

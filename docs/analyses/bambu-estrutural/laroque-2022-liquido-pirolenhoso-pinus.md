@@ -6,9 +6,14 @@ ano: 2022
 identificador: UFPel, Mestrado em Ciências Ambientais
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2022-laroque-pirolenhoso-pinus
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2022-laroque-pirolenhoso-pinus/original.pdf"
+hash_sha256: "bdcb7a683fb486e193553748d7ac36366fe894ea639e6da45a326e2f9e254a90"
+fonte_bytes: 938791
+pacote_fonte_privado: "fontes-academicas/2022-laroque-pirolenhoso-pinus"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Líquido pirolenhoso aplicado à madeira de *Pinus elliottii*

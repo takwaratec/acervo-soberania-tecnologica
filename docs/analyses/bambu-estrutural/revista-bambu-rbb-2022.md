@@ -6,9 +6,14 @@ ano: 2022
 identificador_tecnico: Ano 3, n. 3, novembro de 2022
 estado_documental: em-revisao-documental
 fonte_primaria: edição integral conferida
-pacote_fonte_privado: 2022-revista-bambu-rbb-03
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2022-revista-bambu-rbb-03/original.pdf"
+hash_sha256: "5c752c5be85d2f7ff1d7966ba5337c8ca6e71d8eab275dd5c40b758848856ddb"
+fonte_bytes: 3408646
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2022-revista-bambu-rbb-03"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Revista Bambu — edição brasileira de novembro de 2022

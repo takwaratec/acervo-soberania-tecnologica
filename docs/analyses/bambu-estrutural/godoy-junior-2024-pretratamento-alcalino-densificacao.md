@@ -26,6 +26,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "fontes-academicas/2024-godoy-junior-pretratamento-alcalino-densificacao/original.pdf"
+hash_sha256: "4be269ac7976acafdf9cfe286f570de5db2e5a2c009c0597fb9f1d6c5dfa234f"
+fonte_bytes: 2255086
+pacote_fonte_privado: "fontes-academicas/2024-godoy-junior-pretratamento-alcalino-densificacao"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Effects of alkali pretreatment and drying methods on densification process of bamboo — Godoy Júnior (2024)

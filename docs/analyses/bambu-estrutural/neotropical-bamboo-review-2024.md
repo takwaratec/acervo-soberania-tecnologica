@@ -5,6 +5,12 @@ fonte_primaria: PDF integral conferido
 identificador: https://doi.org/10.1080/19397038.2024.2427020
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/revisao-89/2024-hernandez-mena-et-al-bambu-neotropical/original.pdf"
+hash_sha256: "986b98d4bcff6c91079f04f04c0549839dc1de05ef21415e6879ab659972581d"
+fonte_bytes: 3508114
+pacote_fonte_privado: "fontes-academicas/revisao-89/2024-hernandez-mena-et-al-bambu-neotropical"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Bambus lenhosos neotropicais para bioprodutos e bioenergia — Hernández-Mena et al. (2024)

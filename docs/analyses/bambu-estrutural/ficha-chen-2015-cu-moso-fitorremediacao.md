@@ -9,6 +9,12 @@ fonte_primaria: PDF integral conferido (PMC4559668 + Nature)
 data_revisao: 2026-08-09
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+fonte_lida: "fontes-cientificas/2015-chen-fitorremediacao-cu-moso/original.pdf"
+hash_sha256: "7fb48631cee95391acc31f2b0f2c6673cbf2a33b4ea3901c3b2a1ff4f44e0d1a"
+fonte_bytes: 1349915
+pacote_fonte_privado: "fontes-cientificas/2015-chen-fitorremediacao-cu-moso"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Cobre e potencial de fitorremediação do bambu-mossô (*Phyllostachys pubescens*)

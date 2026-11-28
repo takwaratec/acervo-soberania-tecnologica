@@ -7,9 +7,14 @@ identificador: Unicamp, Doutorado em Ambiente e Sociedade
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2019-lima-bambus-nativos-brasil
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2019-lima-bambus-nativos-brasil/original.pdf"
+hash_sha256: "a58ab235a126547e29a3ca498df5f8ac4b1a9717b891ddeb5682ee7098d0a809"
+fonte_bytes: 9276845
+pacote_fonte_privado: "fontes-academicas/2019-lima-bambus-nativos-brasil"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Cadeia produtiva de bambus nativos integrada à conservação

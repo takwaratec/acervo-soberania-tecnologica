@@ -7,9 +7,14 @@ identificador_tecnico: Reglamento Colombiano de Construcción Sismo Resistente N
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2010-nsr10-titulo-g
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2010-nsr10-titulo-g/original.pdf"
+hash_sha256: "c7e7aaf731e9d71569449ae854708fa6daa1b0f39da84c8838b5b3caa4bcf774"
+fonte_bytes: 1671399
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2010-nsr10-titulo-g"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # NSR-10 — requisitos colombianos para madeira e guadua

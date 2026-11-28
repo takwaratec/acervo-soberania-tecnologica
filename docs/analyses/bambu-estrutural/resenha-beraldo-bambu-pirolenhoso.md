@@ -6,9 +6,14 @@ ano: 2014
 doi: 10.5380/rf.v44i1.30220
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral oficial conferido
-pacote_fonte_privado: 2014-beraldo-matsuoka-pirolenhoso
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso/original.pdf"
+hash_sha256: "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9"
+fonte_bytes: 305177
+pacote_fonte_privado: "fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ácido pirolenhoso no tratamento de taliscas de bambu

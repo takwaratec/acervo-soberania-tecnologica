@@ -6,12 +6,17 @@ ano: 2018
 identificador: UnB/FAU, Mestrado em Arquitetura e Urbanismo
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2018-marcal-normas-bambu
 data_revisao: 2026-08-24
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 gate_direitos: "Síntese analítica + referência OK; reprodução de tabelas/material extenso/tradução integral exigem autorização por escrito do autor (cessão de direitos, pág. 3 da dissertação). Esta ficha contém apenas análise curatorial e citações curtas como fundamento de síntese; não reproduz tabelas, desenhos ou texto extenso da dissertação."
 interpretacao: "Ficha acadêmica HISTÓRICA e ANALÍTICA — não é manual de construção nem validação normativa. Separa: (1) o que Marçal sistematizou em 2018; (2) o que cada norma prescreve na edição localizada; (3) o que permanece hipótese/lacuna/agenda para o Acervo brasileiro."
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2018-marcal-normas-bambu/original.pdf"
+hash_sha256: "73f688958de3220b77e9e6b739ffbb6bc06cc920fb13aea04c6875e3437dd020"
+fonte_bytes: 8787444
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2018-marcal-normas-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Comparação internacional de normas para estruturas de bambu-colmo

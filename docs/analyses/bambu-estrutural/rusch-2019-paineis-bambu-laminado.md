@@ -6,9 +6,14 @@ ano: 2019
 doi: 10.1590/1983-40632019v4953714
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2019-rusch-paineis-bambu-laminado
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2019-rusch-paineis-bambu-laminado/original.pdf"
+hash_sha256: "7c7ce6885af8d7b6604c992eedaec7dc33b548387693cd774afef9ff2607abbd"
+fonte_bytes: 469387
+pacote_fonte_privado: "fontes-academicas/2019-rusch-paineis-bambu-laminado"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Propriedades físico-mecânicas de painéis laminados de bambu

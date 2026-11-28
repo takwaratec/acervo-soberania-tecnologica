@@ -21,6 +21,11 @@ data_fichamento: 2026-07-23
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 estado_documental: em-revisao-documental
+fonte_lida: "fontes-documentais/cefetmg-2026-07-16/adier-2023-bamboo-sustainable-materials/original.pdf"
+hash_sha256: "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127"
+fonte_bytes: 9738973
+pacote_fonte_privado: "fontes-documentais/cefetmg-2026-07-16/adier-2023-bamboo-sustainable-materials"
+hash_verificado_em: "2026-11-28"
 
 ---
 

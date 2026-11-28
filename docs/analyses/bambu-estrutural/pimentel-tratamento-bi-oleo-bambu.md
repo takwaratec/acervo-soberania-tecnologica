@@ -6,9 +6,14 @@ ano: s.d.
 identificador: PUC-Rio, Departamento de Engenharia Civil; autoria e orientação declaradas
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: sd-pimentel-tratamento-bi-oleo-bambu
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/sd-pimentel-tratamento-bi-oleo-bambu/original.pdf"
+hash_sha256: "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35"
+fonte_bytes: 327793
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/sd-pimentel-tratamento-bi-oleo-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Tratamento térmico bi-óleo aplicado ao bambu

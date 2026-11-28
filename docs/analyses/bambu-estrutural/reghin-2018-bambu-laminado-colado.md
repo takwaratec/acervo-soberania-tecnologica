@@ -7,9 +7,14 @@ identificador: UEM, Mestrado em Engenharia Urbana
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2018-reghin-bambu-laminado-colado
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2018-reghin-bambu-laminado-colado/original.pdf"
+hash_sha256: "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a"
+fonte_bytes: 5553319
+pacote_fonte_privado: "fontes-academicas/2018-reghin-bambu-laminado-colado"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Produção e aceitação do bambu laminado colado no Noroeste do Paraná

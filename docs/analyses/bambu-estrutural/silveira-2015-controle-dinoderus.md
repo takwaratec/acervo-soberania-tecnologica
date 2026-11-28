@@ -7,9 +7,14 @@ identificador: UCDB, Doutorado em Ciências Ambientais e Sustentabilidade Agrope
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2015-silveira-controle-dinoderus
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2015-silveira-controle-dinoderus/original.pdf"
+hash_sha256: "6faa2da25ae58de94183a3bc7749961454f9f20cd8f5ce6fe347d21a57bb975d"
+fonte_bytes: 1849716
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2015-silveira-controle-dinoderus"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Estratégias experimentais de controle de *Dinoderus minutus*

@@ -9,6 +9,12 @@ fonte_primaria: artigo integral conferido
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+fonte_lida: "pareceres/fichas-leitura-20261121/ficha-acv-bambu-unesp-araujo2025.html"
+hash_sha256: "7336cd9ead82adf39653a0f4edd99b3453231f06250795d72a008d90f6008c5a"
+fonte_bytes: 13804
+pacote_fonte_privado: "pareceres/fichas-leitura-20261121"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # ACV da produção artesanal de colmos de bambu na Amazônia

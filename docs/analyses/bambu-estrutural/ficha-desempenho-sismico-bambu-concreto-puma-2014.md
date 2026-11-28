@@ -6,9 +6,14 @@ ano: 2014
 identificador: ISSN 2310-4767
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2014-puma-desempenho-dinamico-bambu-concreto
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/reintegracao-2026-07-22/2014-puma-desempenho-dinamico-bambu-concreto/original.pdf"
+hash_sha256: "9880327684178b9d215cfdcfef2ebe64b14b30713034e8456ead0436e0ed1c39"
+fonte_bytes: 709880
+pacote_fonte_privado: "fontes-documentais/reintegracao-2026-07-22/2014-puma-desempenho-dinamico-bambu-concreto"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Estrutura mista de bambu e concreto sob excitação sísmica - Puma Alvarez (2014)
