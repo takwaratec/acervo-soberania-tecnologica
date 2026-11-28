@@ -265,6 +265,42 @@ seja medida por identificador (DOI). Publicar 254 PDFs de um periódico e dizer 
 é afirmação falsa quando 0 das fichas do tema têm DOI no lote. Cobertura se mede e se declara em fração
 (`N de M`), nunca em prosa.
 
+## A12 — Remoção bloqueada: prova de origem, alvo literal, conferência depois
+
+**A12.1 — Bloqueado não se reemite, e bloqueado não se contorna.** Quando o guard recusa uma ação
+destrutiva, o agente **não** reemite o comando, não o parafraseia (`find -delete` no lugar de `rm`), não
+troca de linguagem para escapar do padrão (Python `shutil.rmtree`, `--no-verify`, `xargs rm`). Contorno
+mantém o ato e apaga a testemunha: o guard existe para que a remoção passe por um humano que vê o alvo,
+e trocar de executor decide a pergunta sem ninguém olhar.
+
+**A12.2 — Antes de pedir a remoção, prove que a origem está custodiada.** A ordem é: localizar o objeto
+no destino canônico (A11.1), declarar `bytes` e `sha256` dele, e identificar o material a remover como
+**derivado** (extração, cópia de trabalho, pacote temporário) daquele objeto. Remoção de material cuja
+origem não está custodiada não é limpeza: é perda com recibo.
+
+Prova mínima, e ela vai na mensagem, não no raciocínio:
+
+```
+origem   <remoto>:<caminho>   bytes <N>   sha256 <hex>
+alvo     <caminho local>      N arquivos  <M> MiB
+relação  derivado: re-extração | cópia de trabalho | pacote temporário
+```
+
+**A12.3 — O alvo é literal, um por linha, e o soberano executa.** O agente não propõe lote com curinga,
+glob, `for` ou `rm -rf <prefixo>*`. Cada caminho vai escrito por inteiro, em bloco separado, copiável.
+
+**A12.4 — Depois da remoção, o executor confere o que ficou.** A conferência é do que devia permanecer
+(o objeto custodiado, com o mesmo tamanho e hash), não só a ausência do alvo. `ls -d <alvo> | wc -l` = 0
+é metade da prova; a outra metade é o `.age` intacto.
+
+**A12.5 — Material sensível em claro é incidente, não pendência.** Extração de S2/S3 em `/tmp` ou em
+diretório de trabalho é exposição, e o registro diz a procedência (*"extração em claro derivada do `.age`
+de sha256 X"*), não apenas *"continua lá"*. A frase que só declara pendência esconde o que está exposto.
+
+**A12.6 — O guard vale mesmo quando a remoção é desejada.** Bloqueio não é defeito do agente nem do
+guard: é a etapa em que a decisão volta para quem responde por ela. Registrar o bloqueio como acerto —
+com o comando recusado e o motivo — não como falha superada.
+
 ## Estados documentais
 
 Usar a taxonomia definida em `GOVERNANCA_DOCUMENTAL.md`. Estados canônicos: `recebido`, `identificacao-pendente`, `protegido-privado`, `duplicata-fonte-auxiliar`, `extracao-preliminar`, `em-revisao-documental`, `homologado-documentalmente`, `visao-autoral`, `historico`, `quarentena`, `retirado-da-publicacao`. Nenhum script pode homologar conteúdo automaticamente.
