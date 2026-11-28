@@ -29,6 +29,12 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2024-santos-poetica-narrativa-tectonica-bambu/original.pdf"
+hash_sha256: "a4b4575e0645c030d5e9a58fd9257a35fcb8a15f9e8adaedeb339ea9074ca761"
+fonte_bytes: 28014463
+pacote_fonte_privado: "fontes-academicas/2024-santos-poetica-narrativa-tectonica-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Dissertação de mestrado (PPGAU-UFPB, novembro de 2024, 178 f. na ficha catalográfica / 180 páginas no PDF) que analisa a poética da narrativa tectônica em projetos que empregam o bambu como elemento estrutural, tendo como corpus Ananda House (2015) e The ARC (2021), do escritório IBUKU (Bali, Indonésia), e Refúgio das Borboletas (2022 no capítulo de análise; o resumo registra 2023), da arquiteta Helena Ruette (Chapada dos Veadeiros, GO). Aplica os parâmetros analíticos da tectônica de Rocha (2012), fundamentados em Frampton (1995), em três relações: sítio/estrutura formal, sistema portante/estrutura formal e elementos de vedação/estrutura formal. Conclui que a narrativa tectônica do bambu estrutural se expressa sobretudo pela versatilidade da gramínea, pelos detalhes técnicos das junções — a conexão do Grupo 2 (Widyowijatnoko, 2012) aparece nos três projetos — e por um processo de concepção consonante à cultura construtiva do material.

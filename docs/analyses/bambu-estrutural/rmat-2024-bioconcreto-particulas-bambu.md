@@ -30,6 +30,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2024-rmat-bioconcreto-particulas-bambu/original.pdf"
+hash_sha256: "4941e9c79b2ec99cdc5763c56fa6bf2a27536595cd16951d31cf0be6ecb7aa3b"
+fonte_bytes: 7443160
+pacote_fonte_privado: "fontes-academicas/2024-rmat-bioconcreto-particulas-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ficha Científica: Bioconcretos de Bambu com Partículas Finas em Substituição Parcial aos Bio-agregados (Gangorra et al., 2024)

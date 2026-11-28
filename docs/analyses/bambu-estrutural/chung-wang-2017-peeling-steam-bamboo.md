@@ -30,7 +30,7 @@ hash_verificado_em: "2026-11-28"
 | **Volume e páginas** | v. 63, p. 473–482 |
 | **Ano** | 2017 |
 | **DOI** | [10.1007/s10086-017-1647-y](https://doi.org/10.1007/s10086-017-1647-y) |
-| **Correção publicada** | [10.1007/s10086-017-1666-8](https://doi.org/10.1007/s10086-017-1666-8) |
+| **Correção publicada** | DOI 10.1007/s10086-017-1666-8 — **não consta no PDF custodiado** (0 ocorrências de *erratum*/*correction*); registro externo à fonte |
 | **Tipo** | Artigo experimental quantitativo |
 | **Fonte analisada** | PDF integral fornecido por Fabio Takwara |
 

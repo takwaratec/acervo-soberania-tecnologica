@@ -75,7 +75,7 @@ O referencial articula tratamento térmico de bambu, degradação de hemicelulos
 | **Material** | Colmos de cinco anos de *Phyllostachys heterocycla*, Zhejiang, China |
 | **Corpos de prova iniciais** | Tiras de 250 × 20 × 5 mm, secas ao ar até 12 ± 0,5% de umidade |
 | **Grupos** | Controle e quatro temperaturas, com 12 amostras por grupo |
-| **Meio térmico** | PDMS tipo 201, viscosidade de 1000 MPa·s a 25 °C |
+| **Meio térmico** | PDMS tipo 201, viscosidade de 1000 MPa·s a **250 °C** (p. 2) |
 | **Tratamento** | 120, 150, 180 e 210 °C por 3 h em banho de imersão |
 | **Análises** | EMC, inchamento, ângulo de contato, MOR, MOE, FTIR, XRD, TG-DTG e cor |
 | **Condicionamento** | Diferentes condições de umidade relativa para propriedades físicas; replicações conforme ensaio |

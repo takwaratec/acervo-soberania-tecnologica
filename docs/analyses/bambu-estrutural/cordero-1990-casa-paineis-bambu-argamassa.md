@@ -24,9 +24,15 @@ palavras_chave:
   - desempenho térmico
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa/original.pdf"
+hash_sha256: "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741"
+fonte_bytes: 6623238
+pacote_fonte_privado: "fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa"
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Síntese:** Dissertação histórica (EESC-USP, 1990; digitalizada em 2026) que desenvolve e ensaia um sistema construtivo de painéis de bambu-argamassa para habitação de baixa renda. Foram ensaiadas 16 vigas de bambu-argamassa (3 x 20 x 120 cm) com régua de *Bambusa gigantea*, tratamentos CCA, Pentox e frio asfalto; a impermeabilização com frio asfalto deu a menor absorção de água (2,3% vs. 3,8% da testemunha, p. 70) e o melhor desempenho em flexão; a conclusão (p. 112) aponta o sistema como alternativa viável. Scan com OCR imperfeito — trechos ilegíveis marcados.
+> **Síntese:** Dissertação histórica (EESC-USP, 1990; digitalizada em 2026) que desenvolve e ensaia um sistema construtivo de painéis de bambu-argamassa para habitação de baixa renda. Foram ensaiadas 16 vigas de bambu-argamassa (3 x 20 x 120 cm) com régua de *Bambusa gigantea*, tratamentos CCA, Pentox e frio asfalto; a impermeabilização com frio asfalto deu a menor absorção de água (2,3% de absorção contra 3,8% que a fonte declara ser **evaporação** da testemunha, não absorção — p. 51 e p. 70) e o melhor desempenho em flexão; a conclusão (p. 112) aponta o sistema como alternativa viável. Scan com OCR imperfeito — trechos ilegíveis marcados.
 
 # Ficha: Cordero (1990) — Casa de painéis de bambu-argamassa (histórico)
 
@@ -67,7 +73,7 @@ Fabricação e ensaio de 16 vigas de bambu-argamassa (3 x 20 x 120 cm) com régu
 > Os itens abaixo são afirmações da fonte, não validações da curadoria.
 
 - Impermeabilização com frio asfalto: menor absorção de água (2,3% vs. 3,8% da testemunha, p. 70) e melhor desempenho em flexão;
-- Sistema construtivo bambu-argamassa indicado como alternativa viável para habitação de baixa renda (p. 112).
+- Sistema construtivo bambu-argamassa indicado como alternativa viável para habitação de baixa renda (p. 111 do PDF).
 
 ## 7. Avaliação crítica
 

@@ -45,7 +45,7 @@ Inclui armadilhas em alturas e condições ambientais distintas e experimentos e
 
 - Maior pluviosidade coincidiu com maior captura.
 - Armadilhas a 2,5 m favoreceram numericamente a captura.
-- A diferença entre alturas não foi estatisticamente significativa no capítulo correspondente.
+- A diferença entre alturas **foi** estatisticamente significativa a 5% pela ANOVA (2,5 m: 1.964 capturas; 1,5 m: 1.337 — p. 74): a altura maior capturou mais.
 - A tese fornece protocolos de criação/captura úteis a novos estudos.
 
 ## 7. Avaliação crítica

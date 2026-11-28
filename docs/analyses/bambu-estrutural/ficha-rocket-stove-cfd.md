@@ -5,13 +5,12 @@ autores: Yotam Stefanditya; Felicia Maya Puspita Anastasya Kusbagyo; Agus Kurnia
 ano: 2023
 doi: 10.2991/978-94-6463-284-2_3
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido
+fonte_primaria: "nao-custodiada"
+vestigio_custodiado: "pareceres/fichas-leitura-20261121/ficha-rocket-stove-cfd.html"
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
-fonte_lida: "pareceres/fichas-leitura-20261121/ficha-rocket-stove-cfd.html"
-hash_sha256: "98c20657fef4a685c7fa969c7008450837305efc2cbabda82399c9ad524cf364"
-fonte_bytes: 12672
-pacote_fonte_privado: "pareceres/fichas-leitura-20261121"
+fonte_lida: null
+fonte_status: "primaria-nao-custodiada"
 hash_verificado_em: "2026-11-28"
 
 ---

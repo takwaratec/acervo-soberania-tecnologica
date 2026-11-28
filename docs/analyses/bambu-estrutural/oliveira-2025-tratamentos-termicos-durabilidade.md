@@ -1,7 +1,8 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: "PDF integral conferido (13 páginas)"
+fonte_primaria: "nao-custodiada"
+vestigio_custodiado: "pareceres/fichas-leitura-20261121/oliveira-2025-tratamentos-termicos-durabilidade.html"
 titulo: "Influência de tratamentos térmicos na durabilidade e propriedades mecânicas do bambu"
 autores:
   - "Oliveira, B. H. de"
@@ -18,7 +19,6 @@ issn: "1678-8621"
 identificador: "e135949 (Ambiente Construído, v. 25, jan./dez. 2025)"
 endpoint_pdf: "https://www.scielo.br/j/ac/a/Zf79Vx8QYd4DvNHf9XQ58mJ/?format=pdf&lang=pt&ilang=pt_BR"
 pagina_registro: "https://www.scielo.br/j/ac/a/Zf79Vx8QYd4DvNHf9XQ58mJ/?format=html"
-hash_sha256: "fcf4d56db8d74da25d5010ab9adcaa0831caf0e853ef47f4d394d5b97814e8c5"
 data_acesso: 2026-07-31
 licenca: "CC BY (Creative Commons Attribution License)"
 palavras_chave:
@@ -31,10 +31,8 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
-fonte_lida: "pareceres/fichas-leitura-20261121/oliveira-2025-tratamentos-termicos-durabilidade.html"
-hash_sha256: "218207f2211651249fa895372a4d425a913f5a656fd93c9cc01aae8c6c949489"
-fonte_bytes: 25110
-pacote_fonte_privado: "pareceres/fichas-leitura-20261121/oliveira-2025-tratamentos-termicos-durabilidade.html"
+fonte_lida: null
+fonte_status: "primaria-nao-custodiada"
 hash_verificado_em: "2026-11-28"
 
 ---

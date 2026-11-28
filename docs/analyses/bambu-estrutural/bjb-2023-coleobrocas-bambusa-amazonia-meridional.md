@@ -27,6 +27,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2023-bjb-coleobrocas-bambusa-amazonia-meridional/original.pdf"
+hash_sha256: "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6"
+fonte_bytes: 395210
+pacote_fonte_privado: "fontes-academicas/2023-bjb-coleobrocas-bambusa-amazonia-meridional"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ficha Científica: Coleobrocas em Bambusa sp. na Amazônia Meridional (Oliveira, Silva e Garlet, 2023)
@@ -41,7 +47,7 @@ operacao: OPERACAO_BAMBU_BRASIL_2021_2026
 |---|---|
 | Título | Coleobrocas em *Bambusa* sp. na Amazônia Meridional (Coleoborers in *Bambusa* sp. in the Southern Amazon) |
 | Autores | A. G. Oliveira; M. H. M. Silva; J. Garlet |
-| Ano | 2023 (recebido em 09/05/2020; aceito em 12/02/2021) |
+| Ano | 2023 (o PDF custodiado não traz datas de recebimento nem de aceite: apenas v. 83, e237813 e DOI) |
 | Periódico | Brazilian Journal of Biology, v. 83, e237813 |
 | Instituições | UNEMAT — Universidade do Estado de Mato Grosso (Faculdade de Ciências Biológicas e Agrárias, Curso de Engenharia Florestal, Campus II; PPG em Biodiversidade e Agroecossistemas Amazônicos, Campus I) e IFMT — Instituto Federal de Mato Grosso, Alta Floresta-MT |
 | Tipo | Artigo original de periódico |

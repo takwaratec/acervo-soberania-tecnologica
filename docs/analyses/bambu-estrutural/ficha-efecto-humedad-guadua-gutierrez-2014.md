@@ -20,7 +20,7 @@ hash_verificado_em: "2026-11-28"
 
 # Umidade e resistência à tração paralela da *Guadua angustifolia*
 
-> **Síntese:** O artigo ensaia amostras de dez colmos colombianos para verificar como a umidade se relaciona com a resistência à tração paralela às fibras. No intervalo de umidade em que a guadua é normalmente usada como elemento estrutural, aproximadamente 12% a 19%, a resistência à tração paralela não apresentou variação relevante atribuível à umidade. Variações mais importantes ocorreram abaixo do equilíbrio higroscópico e acima do ponto de saturação das fibras.
+> **Síntese:** O artigo ensaia amostras de dez colmos colombianos para verificar como a umidade se relaciona com a resistência à tração paralela às fibras. No intervalo de umidade em que a guadua é normalmente usada como elemento estrutural, aproximadamente 11% a 20%, a resistência à tração paralela não apresentou variação relevante atribuível à umidade. Variações mais importantes ocorreram abaixo do equilíbrio higroscópico e acima do ponto de saturação das fibras.
 
 ## 1. Dados gerais
 
@@ -73,7 +73,7 @@ Os autores relacionam propriedades anatômicas da guadua, distribuição de fibr
 - A dispersão dos resultados se relacionou à posição ao longo do colmo, coerente com a variação da densidade de fibras.
 - A cepa apresentou comportamento diferente de basa e sobrebasa em parte das faixas analisadas.
 - A resistência variou de modo importante abaixo do teor de equilíbrio e acima do ponto de saturação das fibras.
-- Entre aproximadamente 12% e 19% de umidade — intervalo apontado como usual para emprego estrutural — a resistência à tração paralela não mostrou variação relevante atribuível à umidade.
+- Entre 11% e 20% de umidade — o intervalo que o artigo mediu — a resistência à tração paralela não mostrou variação relevante atribuível à umidade. A faixa 12%–19% é a da NSR-10, que o artigo contradiz (p. 249): o regulamento prevê queda de até 20% nessa faixa, e o ensaio não a reproduz.
 - Os autores concluem que, nesse intervalo de serviço, a umidade não afeta de forma significativa a resistência à tração paralela.
 
 A formulação anterior “quanto maior a umidade, menor a resistência” foi removida porque contradizia o resultado central do artigo.

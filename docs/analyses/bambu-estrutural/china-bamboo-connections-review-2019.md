@@ -1,14 +1,13 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido
+fonte_primaria: "nao-custodiada"
+vestigio_custodiado: "pareceres/fichas-leitura-20261121/china-bamboo-connections-review-2019.html"
 identificador: https://doi.org/10.32604/jrm.2019.07647
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
-fonte_lida: "pareceres/fichas-leitura-20261121/china-bamboo-connections-review-2019.html"
-hash_sha256: "0168652e54b39cc50420a77de63bab0572358001fca16358edc594525e4ccb63"
-fonte_bytes: 11952
-pacote_fonte_privado: "pareceres/fichas-leitura-20261121"
+fonte_lida: null
+fonte_status: "primaria-nao-custodiada"
 hash_verificado_em: "2026-11-28"
 
 ---

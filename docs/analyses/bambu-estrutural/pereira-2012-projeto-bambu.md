@@ -6,13 +6,12 @@ ano: 2012
 identificador: Unesp/Bauru, Livre-Docência na disciplina Design e Construção com Bambu
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
-fonte_primaria: PDF integral conferido
+fonte_primaria: "nao-custodiada"
+vestigio_custodiado: "governanca-operacional/catalogacao-p0/FICHA_CANDIDATA_pereira-projeto-bambu.md"
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
-fonte_lida: "governanca-operacional/catalogacao-p0/FICHA_CANDIDATA_pereira-projeto-bambu.md"
-hash_sha256: "69e180ae575b4097c1d6b09e91845dac6a7691e5d3c829cec84a04ad6ddc08fa"
-fonte_bytes: 28225
-pacote_fonte_privado: "governanca-operacional/catalogacao-p0/FICHA_CANDIDATA_pereira-projeto-bambu.md"
+fonte_lida: null
+fonte_status: "primaria-nao-custodiada"
 hash_verificado_em: "2026-11-28"
 
 ---

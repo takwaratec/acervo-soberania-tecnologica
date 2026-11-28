@@ -57,7 +57,7 @@ Realizar uma revisão sistemática da literatura para mapear e compilar as propr
 ---
 
 ## 4. Metodologia e Rigores Experimentais
-Revisão sistemática conduzida segundo as diretrizes PRISMA, analisando artigos indexados nas bases Scopus e Web of Science entre 2010 e 2023.
+Revisão sistemática conduzida segundo as diretrizes PRISMA, com **57 artigos da base Scopus, de 2003 a 2023** (o resumo é explícito quanto ao número e ao intervalo). *Web of Science*: zero ocorrências no texto. *NBR 16828* e *NSR-10*: zero ocorrências — a menção a essas normas no corpo desta ficha é acréscimo da curadoria, não do artigo.
 
 ---
 

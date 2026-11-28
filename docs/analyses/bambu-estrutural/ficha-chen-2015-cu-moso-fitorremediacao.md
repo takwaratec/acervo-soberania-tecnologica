@@ -49,7 +49,7 @@ hash_verificado_em: "2026-11-28"
 | **Método analítico** | Digestão de ~0,3 g de amostra vegetal em solução HNO₃/HClO₄; filtragem em papel 0,45 µm; acidificação com HNO₃ 15%; análise por ICP-MS (p. 7, seção "Cu accumulation in plant tissues") |
 | **Registro do equipamento** | ICP-MS da Agilent, modelo 7500a (p. 7) |
 
-> **Nota de terminologia (BAF × BCF):** o artigo usa o acrônimo **BAF** ("bioaccumulation factor"), definido literalmente como BAF = [Cu contents in tissues]/[Cu contents in soil] (p. 8). A sigla **BCF** não é usada neste artigo para o fator de bioacumulação. Esta ficha preserva a terminologia original (BAF) e não a normaliza para BCF por inferência.
+> **Nota de terminologia (BAF × BCF):** o artigo usa o acrônimo **BAF** ("bioaccumulation factor"), definido literalmente como BAF = [Cu contents in tissues]/[Cu contents in soil] (p. 8). A sigla **BCF** aparece no artigo como sinônimo de BAF na discussão (p. 5: "The translocation factor (TF) and bioaccumulation factor (BCF) are important in screening hyperaccumulators"), ainda que as tabelas usem BAF. As duas siglas designam o mesmo fator nesta fonte. Esta ficha preserva a terminologia original (BAF) e não a normaliza para BCF por inferência.
 
 ## 3. Valores documentados (fonte primária — tabela/página)
 

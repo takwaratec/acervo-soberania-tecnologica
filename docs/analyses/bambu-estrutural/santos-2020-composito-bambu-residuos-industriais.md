@@ -26,6 +26,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2020-santos-composito-bambu-residuos-industriais/original.pdf"
+hash_sha256: "b5481780d7bb77652a9a98aa1fba47282105864c086d3953972e63d492dd9665"
+fonte_bytes: 3881142
+pacote_fonte_privado: "fontes-academicas/2020-santos-composito-bambu-residuos-industriais"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Ficha Acadêmica: Caracterização de Material Compósito com Fibras de Bambu e Resíduos Sólidos Industriais (Santos, 2020)

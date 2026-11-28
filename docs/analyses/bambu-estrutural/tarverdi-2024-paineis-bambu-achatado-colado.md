@@ -85,7 +85,7 @@ Como a orientação das lâminas (paralela ou perpendicular) e o arranjo lateral
 - **Absorção de água (24 h):** 4,47% (P IN-IN) vs. 14,21% (P OUT-OUT); (600 h): 35% vs. 45,78% (p. 84–86);
 - **Inchamento (24 h):** 7% (P IN-IN) vs. 12–20% nos demais; (600 h): máximos de 34–35% (p. 85);
 - **Flexão (MOR/MOE, MPa):** P OUT-OUT 225,62/17.705; P IN-IN **239,24/25.032**; P OUT-IN 144,83/20.037; PER OUT-OUT 107,31/2.237; PER IN-IN 117,76/2.294; PER OUT-IN 131,97/3.373 (Tabela 10, p. 88);
-- **Cisalhamento:** P IN-IN 7,15 MPa; P OUT-OUT 6,61; P OUT-IN 6,53 (p. 94–95); grupos perpendiculares romperam fora da linha de cola → ensaio de tração: 5,30/4,79/3,9 MPa;
+- **Cisalhamento:** P IN-IN 7,15 MPa na Tabela 11; P OUT-OUT 6,61; P OUT-IN 6,53 (p. 94–95). O texto da p. 93 traz **7.015 MPa** para o P IN-IN — divergência interna da fonte, registrada sem eleição de valor; grupos perpendiculares romperam fora da linha de cola → ensaio de tração: 5,30/4,79/3,9 MPa;
 - **DIC:** a cola perpendicular se adapta à deformação; a linha paralela descola sob maior pressão e menor deformação (p. 91–92);
 - **SEM:** penetração do PU nas células (perpendicular); linha paralela mais fraca (p. 97–100).
 

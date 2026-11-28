@@ -5,14 +5,13 @@ autores: Letícia Medeiros de Araujo; Bruno Fernando Gianelli; Sandro Donnini Ma
 ano: 2025
 doi: 10.14295/bjs.v4i4.719
 estado_documental: em-revisao-documental
-fonte_primaria: artigo integral conferido
+fonte_primaria: "nao-custodiada"
+vestigio_custodiado: "pareceres/fichas-leitura-20261121/ficha-acv-bambu-unesp-araujo2025.html"
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
-fonte_lida: "pareceres/fichas-leitura-20261121/ficha-acv-bambu-unesp-araujo2025.html"
-hash_sha256: "7336cd9ead82adf39653a0f4edd99b3453231f06250795d72a008d90f6008c5a"
-fonte_bytes: 13804
-pacote_fonte_privado: "pareceres/fichas-leitura-20261121"
+fonte_lida: null
+fonte_status: "primaria-nao-custodiada"
 hash_verificado_em: "2026-11-28"
 
 ---

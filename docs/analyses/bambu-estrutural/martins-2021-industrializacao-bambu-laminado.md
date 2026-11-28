@@ -25,6 +25,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2021-martins-industrializacao-bambu-laminado/original.pdf"
+hash_sha256: "7f90970f427f48b308fbd5afbd070ace85b34f84a10b653545622e8cf6e53d96"
+fonte_bytes: 3239000
+pacote_fonte_privado: "fontes-academicas/2021-martins-industrializacao-bambu-laminado"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Dissertação de mestrado (UnB-FAU, agosto/2021) que analisa a potencialidade técnica do bambu laminado colado (BaLC) na produção de componentes da construção civil no Brasil, sob o prisma da sustentabilidade. O estudo descreve as sete etapas do beneficiamento (espécie → colmos → ripamento → imunização → secagem/estocagem → colagem → ensaios/protótipos), discute adesivos (PVA, MUF, RF), normas aplicáveis (NBR 7190/97, NBR 9531/86, NBR 16828) e identifica limitações estruturais: cerca de 30% de rendimento do colmo em ripas, ausência de plantações comerciais, custo do adesivo importado, falta de norma específica para o BaLC e PNMCB não regulamentada.
@@ -70,7 +76,7 @@ Método analítico-exploratório qualitativo: revisão de literatura, análise d
 > Os itens abaixo são afirmações da fonte, não validações da curadoria.
 
 - **Rendimento:** no beneficiamento do colmo, apenas ~30% vira ripas para o BaLC; o restante é resíduo biodegradável ou matéria-prima para outros produtos (p. 101);
-- **Sustentabilidade:** 70% de perda no processo; 117 kg CO₂ evitados por prancha (p. 63);
+- **Sustentabilidade:** 70% de perda no processo e 117 kg de CO₂ evitados por prancha (p. 63) — números de **Restrepo et al. (2016), ACV de placas de bambu na Colômbia**, citados na revisão, não medidos no caso brasileiro;
 - **Adesivo:** resina de mamona (PU de óleo de rícino) sem alterar propriedades mecânicas (p. 64); ACV de plybamboo com neutralidade de carbono (p. 63);
 - **Limitações:** falta de plantações comerciais, custo do adesivo importado, PNMCB não regulamentada, ausência de normas específicas e preconceito social (p. 101).
 

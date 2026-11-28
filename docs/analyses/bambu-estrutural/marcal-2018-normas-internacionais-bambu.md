@@ -73,13 +73,13 @@ referências formadoras; a **NSR-10 (Colômbia, 2010)** como marco regional; e a
 - Uma **cadeia capaz de entregar colmos maduros, selecionados, preservados e secos** é condição
   relevante para a normalização.
 - Para **conexões/ligações alternativas**, na leitura de Marçal a norma equatoriana exige
-  **verificação por estudo científico com pelo menos 30 ensaios** (p. 147) — leitura prudencial do autor, não
+  **verificação por estudo científico com pelo menos 30 ensaios** (p. 131) — leitura prudencial do autor, não
   exigência normativa universal.
-- **Protótipo (caso histórico documentado):** estrutura de **63 m²** (p. 150), com área entre pilares
-  de **8 × 6 m** (p. 152), de *Dendrocalamus asper* (p. 154) colhido em **maio de 2010** na região de
-  Luziânia-GO (p. 155), executada com
+- **Protótipo (caso histórico documentado):** estrutura de **63 m²** (p. 134), com área entre pilares
+  de **8 × 6 m** (p. 136), de *Dendrocalamus asper* (p. 138) colhido em **maio de 2010** na região de
+  Luziânia-GO (p. 139), executada com
   técnicas deliberadamente **fora de norma** (colunas enterradas; óleo queimado) e **vida útil de
-  serviço projetada de aproximadamente 10 anos** (p. 150) — dados de caso, não demonstração de
+  serviço projetada de aproximadamente 10 anos** (p. 134) — dados de caso, não demonstração de
   segurança, durabilidade, conformidade ou desempenho estrutural geral.
 
 ## 6.1 Tabela comparativa — esforços admissíveis das três normas (MPa, CH = 12%)
@@ -90,19 +90,27 @@ impressa da tese em que a tabela da norma é reproduzida.
 
 | Norma | Fb flexão | Ft tração | Fc compressão ∥ | Fp compressão ⊥ | Fv corte | Pág. |
 |---|---|---|---|---|---|---|
-| NSR-10 (Colômbia, 2010) | 15 | 18 | 14 | 1,4 | 1,2 | 132 |
-| Norma peruana NTE (2012) | 5 | 16 | 13 | 1,3 | 1 | 138 |
-| NEC GaK (Equador, 2017) | 15 | 19 | 14 | 1,4 | 1,2 | 139 |
+| NSR-10 (Colômbia, 2010) | 15 | 18 | 14 | 1,4 | 1,2 | 116 |
+| Norma peruana NTE (2012) | 5 | 16 | 13 | 1,3 | 1 | 122 |
+| NEC GaK (Equador, 2017) | 15 | 19 | 14 | 1,4 | 1,2 | 123 |
 
 | Norma | Módulo médio | Módulo percentual | Módulo mínimo | Pág. |
 |---|---|---|---|---|
-| NSR-10 (Colômbia, 2010) | 9.500 | 7.500 | 4.000 | 132 |
-| Norma peruana NTE (2012) | 9.500 | – | 7.300 | 138 |
+| NSR-10 (Colômbia, 2010) | 9.500 | 7.500 | 4.000 | 116 |
+| Norma peruana NTE (2012) | 9.500 | – | 7.300 | 122 |
+
+> **Convenção de página:** as páginas são as **impressas** da tese (a do PDF = impressa + 16).
+> Conferido no cabeçalho de cada folha: PDF 132 = impressa 116; PDF 147 = 131; PDF 155 = 139.
+
+> **Condição do Fp:** a compressão perpendicular de **1,4 MPa** (Colômbia e Equador) vale para
+> **entrenós preenchidos com argamassa de cimento** — é nota das Tabelas 4 e 12 da tese (pp. 116 e 122).
+> Para entrenó vazio o valor não se aplica, e a ficha não pode transportá-lo como constante da espécie.
+
 
 **O que a comparação mostra:** Colômbia e Equador praticamente coincidem em compressão, corte e compressão
-perpendicular (p. 132 e p. 139), e divergem na tração (p. 132 e p. 139). O Peru é o caso fora da curva em
-flexão — a norma peruana fixa 5 MPa contra 15 MPa das outras duas (p. 138 contra p. 132 e p. 139), um terço
-— e traz módulo mínimo menor que o colombiano (p. 138 contra p. 132), que é o mais conservador dos dois. Para o mesmo material e a mesma umidade de referência, a
+perpendicular (p. 116 e p. 123), e divergem na tração (p. 116 e p. 123). O Peru é o caso fora da curva em
+flexão — a norma peruana fixa 5 MPa contra 15 MPa das outras duas (p. 122 contra p. 116 e p. 123), um terço
+— e traz módulo mínimo menor que o colombiano (p. 122 contra p. 116), que é o mais conservador dos dois. Para o mesmo material e a mesma umidade de referência, a
 norma escolhida muda o dimensionamento por um fator de três na flexão.
 
 **O que esta tabela não faz:** não julga qual norma está certa, não converte os valores para o formato da

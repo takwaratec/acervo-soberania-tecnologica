@@ -51,7 +51,7 @@ Usa dados secundários, cadeia de referência (amostragem em rede) e entrevistas
 ## 6. Principais achados
 
 - Registra 35 gêneros e 258 espécies nativas de bambus, contagem atribuída pela tese a Filgueiras & Viana (2017); a consulta à Flora do Brasil em 2016 aparece separadamente para distribuição por biomas (não se trata de contagem atual automática).
-- Das 407 iniciativas identificadas, 222 foram confirmadas; 189 estavam no Brasil, concentradas no Sudeste e Sul, com destaque ao Acre. A tese registra cerca de 45% dos registros sem espécie declarada, o que limita a rastreabilidade.
+- Das 407 iniciativas identificadas, 222 foram confirmadas; 189 estavam no Brasil, concentradas no Sudeste e Sul, com destaque ao Acre. Dos 407 registros, 185 (≈45%) eram apenas **indícios**, não iniciativas confirmadas: é esse o sujeito do percentual, e não "registros sem espécie declarada".
 - As 222 iniciativas se distribuem entre atividades produtivas e de pesquisa, desenvolvimento e inovação; predominam usos artesanais e informais, com poucos polos industriais identificados.
 - Predominaram usos artesanais e informais de espécies lenhosas.
 - A autora organiza como fatores favoráveis arranjos institucionais, apoio público, experiência prévia, motivação e a PNMCB; como limitantes, financiamento insuficiente, descontinuidade, conhecimento, valorização e entraves regulatórios. Trata-se de análise da tese, não de avaliação causal de políticas.

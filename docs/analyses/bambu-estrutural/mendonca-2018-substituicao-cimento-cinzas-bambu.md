@@ -24,6 +24,12 @@ palavras_chave:
   - argamassa
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2018-mendonca-substituicao-cimento-cinzas-bambu/original.pdf"
+hash_sha256: "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6"
+fonte_bytes: 4365332
+pacote_fonte_privado: "fontes-academicas/2018-mendonca-substituicao-cimento-cinzas-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Síntese:** Dissertação (UFPA-PPGEC, 2018, orientador Alcebíades Negrão Macêdo) que investiga a substituição parcial do cimento Portland por cinzas de bambu. A cinza de colmo de *Bambusa vulgaris* calcinada a 600 °C obteve índice de desempenho com cimento Portland aos 28 dias superior ao exigido pela NBR 12653 (ABNT 2014), com ganho de resistência à compressão das argamassas entre 10 e 15% e consumo de hidróxido de cálcio mais expressivo com 10% de substituição (resumo, p. vi-vii).
@@ -78,7 +84,7 @@ Calcinação do colmo de *Bambusa vulgaris* a 600 °C; caracterização da cinza
 
 **Limitações:**
 - Escala laboratorial;
-- Uma única temperatura de calcinação (600 °C) e espécie (*B. vulgaris*).
+- Uma única espécie (*B. vulgaris*); três temperaturas de calcinação foram produzidas (500, 600 e 700 °C), com a de 600 °C escolhida para as dosagens por atender à NBR 12653.
 
 ## 8. O que esta obra não autoriza concluir
 

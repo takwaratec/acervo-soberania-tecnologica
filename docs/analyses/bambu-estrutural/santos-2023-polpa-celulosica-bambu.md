@@ -27,6 +27,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "fontes-academicas/2023-santos-polpa-celulosica-bambu/original.pdf"
+hash_sha256: "3a87aaee388cb5b45cc9060bc608bbd1a8139a6b44d5a6009055b664afec77ae"
+fonte_bytes: 2638740
+pacote_fonte_privado: "fontes-academicas/2023-santos-polpa-celulosica-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Caracterização tecnológica de espécies de bambu visando a produção de polpa celulósica — Santos (2023)
@@ -151,8 +157,9 @@ Objetivo geral (p. 16 do PDF): avaliar as características tecnológicas da biom
 
 ## 8. O que esta obra não autoriza concluir
 
-- **Não autoriza escolher espécie para polpa** a partir de densidade e composição isoladas: o processo
-  de polpação não foi executado.
+- **Não autoriza escolher espécie para polpa** a partir de densidade e composição isoladas: a polpação **foi** executada em laboratório
+  (kraft, oito cargas de álcali ativo, quatro espécies — Tabela 9, p. 42), mas não houve ensaio de papel,
+  escala industrial nem escolha de espécie para plantio.
 - **Não autoriza extrapolar para plantio comercial** nem para outra idade de colmo.
 - **Não autoriza prever qualidade de papel** — o estudo caracteriza matéria-prima.
 - **Não autoriza média única para "bambu"**: as quatro espécies diferem com letras de agrupamento

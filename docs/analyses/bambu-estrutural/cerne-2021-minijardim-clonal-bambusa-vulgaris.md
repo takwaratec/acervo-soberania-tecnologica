@@ -35,6 +35,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "fontes-academicas/2021-cerne-minijardim-clonal-bambusa-vulgaris/original.pdf"
+hash_sha256: "20638f9029eada0e8f650eb972311d5dbdde3160e32219a629f0f888cbc8cbde"
+fonte_bytes: 1804897
+pacote_fonte_privado: "fontes-academicas/2021-cerne-minijardim-clonal-bambusa-vulgaris"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Clonal micro-garden formation of Bambusa vulgaris — Teixeira et al. (2021)
