@@ -1,0 +1,11 @@
+RECIBO DA PEÇA — GAVETA_HIS_ATHIS.html
+arquivo: GAVETA_HIS_ATHIS.html
+sha256: 1cdeeadf7db6dade9961babffd9b79d0951e3ada12ec1f84c4de810e3f0bf7d8
+bytes: 61144
+abas: 7 | células com data-l: 465/465
+gate do molde: 8/8 conformes (validar_molde.py)
+medição em navegador:
+  1280px — barra 54px em linha única, folga +20px, overflow 0
+  390px  — barra 46px em linha única rolável, folga +24px, overflow 0, rótulo de célula visível
+números da peça lidos por programa de: fichas/*.json (50), lote_gaveta/LOTE_GAVETA.json,
+lote_motor_v2/GATE.json, fichas/CONFERENCIA_FICHAS.json.

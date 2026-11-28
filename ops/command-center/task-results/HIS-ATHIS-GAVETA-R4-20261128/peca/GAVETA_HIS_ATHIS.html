@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaveta HIS/ATHIS — 50 obras lidas integralmente, duas mil e quinhentas citações conferidas</title>
+<meta name="description" content="Corpus de 50 obras sobre habitação de interesse social e assistência técnica: leitura integral, página por página, com citações conferidas e limites declarados.">
+<style>
+
+:root{
+  --bg:#f7f6f2; --bg2:#efeee8; --card:#fff; --ink:#1d1c1a; --ink2:#57544d;
+  --line:#d9d6cc; --accent:#1f5f4e; --accent-l:#2b7f68; --accent-d:#14453a;
+  --warn:#8a4b12; --warn-bg:#fdf3e6; --danger:#8c2b1e; --danger-bg:#fceeec;
+  --ok:#1f5f4e; --ok-bg:#eaf4ef;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans",Arial,sans-serif;
+  font-feature-settings:"kern" 1}
+header.top{background:var(--accent-d);color:#f2f0ea;padding:26px 22px 20px;border-bottom:4px solid var(--accent-l)}
+header.top .kicker{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;
+  text-transform:uppercase;color:#9fc9bb;margin-bottom:10px}
+header.top h1{margin:0 0 8px;font-size:29px;line-height:1.2;font-weight:650;letter-spacing:-.01em}
+header.top .sub{margin:0;color:#cfd8d3;font-size:16px;max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;align-items:flex-start}
+.chip{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.22);color:#e8efe9;
+  padding:4px 10px;border-radius:999px;font:600 12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;
+  white-space:nowrap}
+.chip--gold{background:#e8d7a8;border-color:#c9b478;color:#3d2f0d}
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg2);border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:10px 12px}
+nav.tabs button{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+  font:600 12.5px/1.25 inherit;padding:8px 6px;border-radius:8px;cursor:pointer;text-align:center;
+  overflow-wrap:anywhere;hyphens:auto}
+nav.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+main{max-width:1080px;margin:0 auto;padding:0 20px 80px}
+/* A folga acima da barra NAO e numero: e a altura medida por molde.js em --barra-h,
+   mais 20px de respiro. Numero fixo funciona ate a peca passar de N abas — a proxima sempre passa. */
+section[role="tabpanel"]{display:none;scroll-margin-top:calc(var(--barra-h,168px) + 20px)}
+section[role="tabpanel"].active{display:block;animation:fade .18s ease}
+@keyframes fade{from{opacity:.4}to{opacity:1}}
+h2{font-size:25px;line-height:1.25;margin:32px 0 6px;letter-spacing:-.01em}
+h2 .num{display:inline-block;background:var(--accent);color:#fff;font:700 13px/1 ui-monospace,Menlo,monospace;
+  padding:5px 8px;border-radius:6px;margin-right:10px;vertical-align:3px}
+h3{font-size:19.5px;margin:30px 0 8px;color:var(--accent-d);letter-spacing:-.005em}
+h4{font-size:16.5px;margin:22px 0 6px;color:var(--ink)}
+p{margin:11px 0}
+ul,ol{margin:11px 0 11px 22px;padding:0}
+li{margin:5px 0}
+hr.sep{border:0;border-top:1px solid var(--line);margin:30px 0}
+em{font-style:italic}
+code{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg2);
+  padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+blockquote{margin:16px 0;padding:13px 17px;background:var(--bg2);border-left:3px solid var(--accent-l);
+  border-radius:0 8px 8px 0;color:var(--ink2);font-size:16px}
+.tabwrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:9px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bg2);font-weight:650;font-size:13px;letter-spacing:.02em;
+  position:sticky;top:0}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:#fbfaf7}
+.note,.okbox,.danger{margin:18px 0;padding:14px 17px;border-radius:9px;font-size:15.5px;line-height:1.55}
+.note{background:var(--warn-bg);border:1px solid #e6c9a4;border-left:4px solid var(--warn)}
+.note>strong:first-child{display:block;color:var(--warn);margin-bottom:4px}
+.okbox{background:var(--ok-bg);border:1px solid #bcdccd;border-left:4px solid var(--ok)}
+.okbox>strong:first-child{display:block;color:var(--accent-d);margin-bottom:4px}
+.danger{background:var(--danger-bg);border:1px solid #e8bdb6;border-left:4px solid var(--danger)}
+.danger>strong:first-child{display:block;color:var(--danger);margin-bottom:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 16px}
+.kpi .n{font:700 27px/1.05 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent-d);
+  letter-spacing:-.02em;overflow-wrap:anywhere}
+.kpi .l{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--ink2);margin-top:7px;
+  line-height:1.35}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+.card h4{margin-top:0}
+.card .tag{font:600 11.5px/1 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--accent-l)}
+.page-nav{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:20px;
+  border-top:1px solid var(--line)}
+.page-nav a,.page-nav span{font:600 14px/1.3 inherit;padding:11px 15px;border-radius:9px;
+  border:1px solid var(--line);background:var(--card);color:var(--accent);text-decoration:none}
+.page-nav span{color:#a9a59b;background:transparent;border-color:transparent}
+footer.rodape{margin:40px 0 0;padding:18px 0 0;border-top:1px solid var(--line);
+  font-size:13px;color:var(--ink2);line-height:1.6}
+.meta{font:600 12.5px/1.4 ui-monospace,Menlo,monospace;color:var(--ink2);letter-spacing:.01em;
+  margin:0 0 14px}
+@media(max-width:1000px){nav.tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){
+  body{font-size:16px;line-height:1.6}
+  header.top{padding:20px 16px 16px}
+  header.top h1{font-size:22px;line-height:1.32}
+  header.top .sub{font-size:14.5px}
+  /* Uma linha que rola de lado. Empilhar em 3 colunas fazia a barra crescer com o numero de
+     abas: 12 abas = 131px, 19 = 223px (26% da tela), e o titulo ficava atras dela.
+     Linha unica mantem a altura constante e devolve a tela ao texto. */
+  nav.tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    padding:6px;gap:6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  nav.tabs button{flex:0 0 auto;white-space:nowrap;font-size:12px;padding:8px 11px;
+    line-height:1.2;letter-spacing:-.01em;overflow-wrap:normal;hyphens:none}
+  main{padding:0 15px 70px}
+  h2{font-size:21px;margin-top:24px}
+  h3{font-size:17.5px}
+  .tabwrap{overflow-x:visible;border:0;background:transparent}
+  table{min-width:0;display:block;font-size:14.5px}
+  thead{display:none}
+  tbody,tr,td{display:block;width:100%}
+  tr{background:var(--card);border:1px solid var(--line);border-radius:9px;margin-bottom:10px;padding:4px 0}
+  tbody tr:nth-child(even){background:var(--card)}
+  td{border:0;padding:7px 13px;display:block}
+  td>*{display:inline}
+  td::before{content:attr(data-l);display:block;font:600 11.5px/1.45 ui-monospace,Menlo,monospace;
+    color:var(--ink2);text-transform:uppercase;letter-spacing:.05em;overflow-wrap:anywhere;margin-bottom:3px}
+  td code{overflow-wrap:anywhere;word-break:break-word}
+  th{position:static}
+  .page-nav{flex-direction:column}
+}
+@media(max-width:420px){
+  header.top h1{font-size:19.5px}
+  .kpi .n{font-size:23px}
+}
+@media print{
+  nav.tabs,.page-nav{display:none}
+  section[role="tabpanel"]{display:block !important;page-break-after:always}
+  section[role="tabpanel"]:last-child{page-break-after:auto}
+  header.top{background:#fff;color:#000;border-bottom:2px solid #000}
+  header.top h1,header.top .sub{color:#000}
+  .chip{background:#eee;color:#000;border-color:#999}
+  a{color:#000}
+  .tabwrap{overflow:visible}
+  table{min-width:0}
+}
+
+/* paleta de destaque desta peça: verde institucional do acervo, sem alterar estrutura nem mecânica do molde */
+:root{--accent:#1f5f4e;--accent-l:#2b7f68;--accent-d:#14453a}
+/* A barra do molde é grade de 6 colunas; esta peça tem 7 abas, e a sétima caía sozinha numa segunda
+   linha (barra de duas linhas comendo 90px de tela). Uma coluna por aba mantém a barra numa linha só.
+   Estrutura, folga e mecânica do molde: intactas. */
+nav.tabs{grid-template-columns:repeat(7,minmax(0,1fr))}
+@media(max-width:1000px){nav.tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="kicker">ACERVO · GAVETA HIS/ATHIS · CORPUS DOCUMENTAL</div>
+  <h1>50 obras lidas integralmente,<br>com 2.534 citações conferidas</h1>
+  <p class="sub">Cada afirmação desta peça sai de uma página identificada de uma obra custodiada. O que não tem página não entrou — e o que entrou continua aberto a conferência.</p>
+  <div class="chips">
+    <span class="chip chip--gold">ESTADO · EM REVISÃO DECLARADA</span>
+    <span class="chip">50 obras</span>
+    <span class="chip">7.533 páginas</span>
+    <span class="chip">4.222 medidas aceitas</span>
+    <span class="chip">4 auditorias externas</span>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Páginas">
+  <button type="button" role="tab" data-tab="p-1" aria-controls="p-1" aria-selected="true" tabindex="0">O que é</button><button type="button" role="tab" data-tab="p-2" aria-controls="p-2" aria-selected="false" tabindex="-1">Como foi feita</button><button type="button" role="tab" data-tab="p-3" aria-controls="p-3" aria-selected="false" tabindex="-1">As 50 obras</button><button type="button" role="tab" data-tab="p-4" aria-controls="p-4" aria-selected="false" tabindex="-1">Achados</button><button type="button" role="tab" data-tab="p-5" aria-controls="p-5" aria-selected="false" tabindex="-1">O que a auditoria mudou</button><button type="button" role="tab" data-tab="p-6" aria-controls="p-6" aria-selected="false" tabindex="-1">Limites</button><button type="button" role="tab" data-tab="p-7" aria-controls="p-7" aria-selected="false" tabindex="-1">Como conferir</button>
+</nav>
+
+<main>
+<section role="tabpanel" id="p-1" aria-labelledby="h-p-1" class="active">
+  <h2 id="h-p-1"><span class="num">01</span>O que esta gaveta é — e o que ela não é</h2>
+  <p class="meta">Frente HIS/ATHIS · corpus documental · leitura integral com página</p>
+
+  <p>Esta gaveta reúne <strong>50 obras</strong> sobre habitação de interesse social e assistência
+  técnica, baixadas de repositórios públicos, custodiadas com verificação de integridade e lidas
+  <strong>página por página</strong>. Não é uma síntese: é um corpo de afirmações com origem — cada uma presa a
+  uma unidade de texto de uma obra, na página em que ela está.</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">50</div><div class="l">obras custodiadas</div></div>
+    <div class="kpi"><div class="n">7.533</div><div class="l">páginas lidas</div></div>
+    <div class="kpi"><div class="n">4.222</div><div class="l">medidas aceitas no corpus</div></div>
+    <div class="kpi"><div class="n">2.534</div><div class="l">citações conferidas nas fichas</div></div>
+    <div class="kpi"><div class="n">0</div><div class="l">citações reprovadas na conferência</div></div>
+  </div>
+
+  <h3>O que ela é</h3>
+  <ul>
+    <li><strong>Um corpus de leitura integral.</strong> As 7.533 páginas foram processadas; o texto foi
+    cortado em 18.176 unidades analisáveis, cada uma com a página de origem.</li>
+    <li><strong>Um registro de decisão.</strong> Cada unidade diz o que é: medida aceita, número que não mede
+    (lei, artigo, página), prosa sem número, ou pendência declarada.</li>
+    <li><strong>Uma prova de custódia.</strong> As 50 obras existem em dois lugares, com hash conferido —
+    local e em armazenamento remoto — e a conferência compara os dois lados.</li>
+  </ul>
+
+  <h3>O que ela não é</h3>
+  <div class="danger"><strong>Não é homologação de dado de terceiro</strong>
+  O corpus prova que a obra afirma aquilo, naquela página. Não prova que o IBGE, o Incra ou a Fundação João
+  Pinheiro estejam certos — e essa distância é a razão de a página estar sempre ao lado do número.</div>
+
+  <div class="note"><strong>Não é resumo</strong>
+  Nenhuma ficha nasceu de leitura parcial ou de resumo automático. Onde a leitura não fechou, a unidade ficou
+  como pendência — e pendência está contada nesta peça, não escondida.</div>
+</section><section role="tabpanel" id="p-2" aria-labelledby="h-p-2" >
+  <h2 id="h-p-2"><span class="num">02</span>Como o corpus foi construído</h2>
+  <p class="meta">custódia → extração → leitura → gate → revisão</p>
+
+  <p>A construção seguiu cinco etapas, e cada uma deixa um artefato que a seguinte tem de respeitar.</p>
+
+  <div class="tabwrap"><table><thead><tr><th>Etapa</th><th>O que fez</th><th>Número medido</th></tr></thead><tbody><tr><td data-l="Etapa">1. Aquisição</td><td data-l="O que fez">Busca em repositórios públicos, com registro de cada tentativa e do motivo de cada falha.</td><td data-l="Número medido">97 obras inventariadas · 50 obtidas · 47 lacunas com motivo</td></tr><tr><td data-l="Etapa">2. Custódia</td><td data-l="O que fez">Cópia local e remota, com sha256 por arquivo e conferência entre os dois lados.</td><td data-l="Número medido">50 PDFs · 7.533 páginas · 10 arquivos em quarentena</td></tr><tr><td data-l="Etapa">3. Extração</td><td data-l="O que fez">Bloco de PDF não é parágrafo: junção de continuação, corte por crivo, ordenação de coluna dupla por coordenada.</td><td data-l="Número medido">165.586 blocos → 18.176 parágrafos</td></tr><tr><td data-l="Etapa">4. Leitura</td><td data-l="O que fez">Unidade por unidade, com a página à vista: o que é medida, o que é lei, o que é prosa.</td><td data-l="Número medido">18.176 unidades decididas</td></tr><tr><td data-l="Etapa">5. Gate</td><td data-l="O que fez">Nove verificações automáticas: número declarado, variável, unidade, base, rótulo estatístico, estado final.</td><td data-l="Número medido">G1 a G9 em zero</td></tr></tbody></table></div>
+
+  <h3>Por que bloco não é parágrafo</h3>
+  <p>Um PDF entrega pedaços de linha, não frases. No piloto, 1.477 blocos viraram 410 parágrafos analisáveis —
+  inflação de 3,6 vezes. Emitir afirmação sobre bloco produziria citação que não existe no original. Nesta
+  gaveta a razão foi de <strong>165.586 blocos para 18.176 parágrafos</strong>.</p>
+
+  <div class="okbox"><strong>O resultado que a etapa 5 mede</strong>
+  Das 18.176 unidades, <strong>4.222</strong> são medidas aceitas com número, variável e unidade;
+  <strong>6,353</strong> foram excluídas com motivo escrito; <strong>7.601</strong> seguem em revisão —
+  em geral prosa sem número, que não vira afirmação quantitativa.</div>
+</section><section role="tabpanel" id="p-3" aria-labelledby="h-p-3" >
+  <h2 id="h-p-3"><span class="num">03</span>As 50 obras</h2>
+  <p class="meta">uma linha por obra · achados quantitativos e qualitativos por ficha</p>
+
+  <p>A ordem é cronológica. A coluna de escopo declara a pertinência de cada obra: ATHIS é assistência técnica;
+  HIS é habitação de interesse social; ATER é extensão rural, que entra por vizinhança temática e está
+  declarada como tal, não disfarçada de ATHIS.</p>
+
+  <div class="tabwrap"><table><thead><tr><th>Obra</th><th>Autoria</th><th>Ano</th><th>Tipo</th><th>Páginas</th><th>Escopo</th><th>Achados (quant. / qual.)</th></tr></thead><tbody><tr><td data-l="Obra"><strong>ZEIS e moradia: uma alternativa formosa para Brasília Teimosa?</strong><br><span class='meta' style='margin:0'>suassuna-fernandes-2010-habitacao-interesse-social</span></td><td data-l="Autoria">Suassuna Fernandes, Ana</td><td data-l="Ano">2010</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">157</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">26 / 22</td></tr><tr><td data-l="Obra"><strong>Requalificação Urbana do Bairro Nove de Março — estudo de caso Bairro Nove de Março, Barbacena-MG</strong><br><span class='meta' style='margin:0'>vieira-2010-assistencia-tecnica</span></td><td data-l="Autoria">Vieira, Luis Otávio Campos Faustino (nome recuperado das notas de rodapé das entrevistas, em que assina como entrevistador; a folha de rosto extraída não traz o nome do autor)</td><td data-l="Ano">2010</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">184</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">51 / 38</td></tr><tr><td data-l="Obra"><strong>Déficit Habitacional: Um indicador como função controle para políticas públicas</strong><br><span class='meta' style='margin:0'>petean-2012-deficit-habitacional</span></td><td data-l="Autoria">Petean, Gustavo Henrique</td><td data-l="Ano">2012</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">99</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">32 / 21</td></tr><tr><td data-l="Obra"><strong>Uma experiência de assessoria técnica para grupos de mulheres</strong><br><span class='meta' style='margin:0'>mendonca-2014-assessoria-tecnica</span></td><td data-l="Autoria">Mendonça, Carina Guedes de</td><td data-l="Ano">2014</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">120</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">16 / 20</td></tr><tr><td data-l="Obra"><strong>Lei da Assistência Técnica Pública e Gratuíta — Um Estudo de Aplicação para Municípios Paraibanos</strong><br><span class='meta' style='margin:0'>santos-2014-assistencia-tecnica</span></td><td data-l="Autoria">Santos, Jakeline Silva dos</td><td data-l="Ano">2014</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">118</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">46 / 28</td></tr><tr><td data-l="Obra"><strong>Avaliação Pós-Ocupação do conjunto habitacional Moradias União Ferroviária Bolsão Audi/União, Curitiba (PR)</strong><br><span class='meta' style='margin:0'>schafer-2014-habitacao-interesse-social</span></td><td data-l="Autoria">Schäfer, Eduardo Francisco; Gomide, Fernanda Paes de Barros</td><td data-l="Ano">2014</td><td data-l="Tipo">artigo</td><td data-l="Páginas">10</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">18 / 16</td></tr><tr><td data-l="Obra"><strong>A utilização da Lei nº 11.888/2008 - Lei de Assistência Técnica Pública e Gratuita - no Programa Minha Casa Minha Vida: limites e possibilidades na pós-ocupação das [título truncado na extração]</strong><br><span class='meta' style='margin:0'>camacho-2016-assistencia-tecnica</span></td><td data-l="Autoria">Camacho, Nádia de Oliveira</td><td data-l="Ano">2016</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">112</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">37 / 27</td></tr><tr><td data-l="Obra"><strong>Assessoria Técnica em Arquitetura e Urbanismo no Programa Minha Casa Minha Vida - Entidades: O caso da Fábrica Urbana (São Paulo)</strong><br><span class='meta' style='margin:0'>nunes-2017-assessoria-tecnica</span></td><td data-l="Autoria">Nunes, Antonio Couto</td><td data-l="Ano">2017</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">308</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">60 / 33</td></tr><tr><td data-l="Obra"><strong>Ocupação Urbana em Áreas de Fragilidade Ambiental: Estudo de Áreas de Risco Socioambiental no Setor Sol Nascente – DF</strong><br><span class='meta' style='margin:0'>lima-2018-sol-nascente</span></td><td data-l="Autoria">Lima, Alice Cunha</td><td data-l="Ano">2018</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">126</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">18 / 16</td></tr><tr><td data-l="Obra"><strong>Proposal of a method to evaluate technicians&#x27; and users&#x27; value perception in social housing</strong><br><span class='meta' style='margin:0'>monteiro-2018-habitacao-interesse-social</span></td><td data-l="Autoria">Monteiro, Deyvid Aléx de Bitencourt; Miron, Luciana Inês Gomes</td><td data-l="Ano">2018</td><td data-l="Tipo">artigo</td><td data-l="Páginas">19</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">9 / 16</td></tr><tr><td data-l="Obra"><strong>Assessoria técnica em arquitetura e urbanismo: experiências e desafios com populações de baixa renda em Açailândia - MA e Alcântara - MA</strong><br><span class='meta' style='margin:0'>araujo-2019-assessoria-tecnica</span></td><td data-l="Autoria">Araújo, Luís Fernando de Sousa</td><td data-l="Ano">2019</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">89</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">28 / 23</td></tr><tr><td data-l="Obra"><strong>UHE Belo Monte: reassentamentos rurais, participação social e direito à moradia adequada</strong><br><span class='meta' style='margin:0'>chaves-2019-reassentamento-belo-monte</span></td><td data-l="Autoria">Chaves, Kena Azevedo; Monzoni, Mario; Artuso, Letícia Ferraro</td><td data-l="Ano">2019</td><td data-l="Tipo">artigo</td><td data-l="Páginas">27</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">24 / 12</td></tr><tr><td data-l="Obra"><strong>IDENTIDADE SOCIOAMBIENTAL E CULTURAL DOS QUILOMBOLAS: uma análise da Política Nacional de Assistência Técnica e Extensão Rural na comunidade Quilombola do Rio Arapapuzinho, Abaetetuba-PA</strong><br><span class='meta' style='margin:0'>gomes-2019-assistencia-tecnica</span></td><td data-l="Autoria">Gomes, Rosenilda Botelho</td><td data-l="Ano">2019</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">144</td><td data-l="Escopo">ATER</td><td data-l="Achados (quant. / qual.)">19 / 30</td></tr><tr><td data-l="Obra"><strong>Assistência Técnica em Habitação Social, Extensão Universitária e Residência Acadêmica: experiências e caminhos</strong><br><span class='meta' style='margin:0'>leal-2019-assistencia-tecnica</span></td><td data-l="Autoria">Leal, Nathálya Louise Macêdo</td><td data-l="Ano">2019</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">175</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">34 / 20</td></tr><tr><td data-l="Obra"><strong>A efetividade do programa de assistência técnica em habitações sociais no Sol Nascente – Distrito Federal</strong><br><span class='meta' style='margin:0'>melo-2019-assistencia-tecnica</span></td><td data-l="Autoria">Melo, Ana Luiza Novais de</td><td data-l="Ano">2019</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">249</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">25 / 18</td></tr><tr><td data-l="Obra"><strong>Percursos infantis no Sol Nascente (DF): narrativas sobre o território</strong><br><span class='meta' style='margin:0'>paim-2019-sol-nascente</span></td><td data-l="Autoria">Paim, Nayla Nobre</td><td data-l="Ano">2019</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">133</td><td data-l="Escopo">outro</td><td data-l="Achados (quant. / qual.)">26 / 13</td></tr><tr><td data-l="Obra"><strong>Políticas públicas de assessoria técnica em arquitetura e urbanismo: práticas na direção da autonomia</strong><br><span class='meta' style='margin:0'>borel-2020-assessoria-tecnica</span></td><td data-l="Autoria">Borel, Mariana Barbosa Miranda</td><td data-l="Ano">2020</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">199</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">30 / 22</td></tr><tr><td data-l="Obra"><strong>A promoção da assistência técnica para habitação de interesse social (lei 11.888/2008) e o campo da arquitetura Norte Fluminense</strong><br><span class='meta' style='margin:0'>falcao-2020-assistencia-tecnica</span></td><td data-l="Autoria">Falcão, Jéssica Queiroz da Silva</td><td data-l="Ano">2020</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">181</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">22 / 16</td></tr><tr><td data-l="Obra"><strong>O espaço coletivo em projetos de habitação social: Concursos de arquitetura no Distrito Federal</strong><br><span class='meta' style='margin:0'>piana-2020-distrito-federal</span></td><td data-l="Autoria">Piana, Carolina Mariani</td><td data-l="Ano">2020</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">178</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">20 / 12</td></tr><tr><td data-l="Obra"><strong>Method for the post-occupation technical evaluation of the quality of social housing communal areas</strong><br><span class='meta' style='margin:0'>rangel-2020-habitacao-interesse-social</span></td><td data-l="Autoria">Rangel, Pablo Andrés; Formoso, Carlos Torres; Miron, Luciana Inês Gomes; Echeveste, Márcia Elisa Soares</td><td data-l="Ano">2020</td><td data-l="Tipo">artigo</td><td data-l="Páginas">23</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">10 / 17</td></tr><tr><td data-l="Obra"><strong>Resiliência em conjuntos de habitação social: avaliação pós-ocupação e co-produção (Resilience in social housing developments through post-occupancy evaluation and co-production)</strong><br><span class='meta' style='margin:0'>garrefa-2021-habitacao-interesse-social</span></td><td data-l="Autoria">Garrefa, Fernando; Villa, Simone Barbosa; Bortoli, Karen Carrer Ruman de; Stevenson, Fionn; Vasconcellos, Paula Barcelos</td><td data-l="Ano">2021</td><td data-l="Tipo">artigo</td><td data-l="Páginas">25</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">30 / 20</td></tr><tr><td data-l="Obra"><strong>O espaço sob uma perspectiva infantil: um estudo no Reassentamento Urbano Coletivo São Joaquim em Altamira-Pará</strong><br><span class='meta' style='margin:0'>pereira-2021-reassentamento-belo-monte</span></td><td data-l="Autoria">Pereira, Dayse Leite</td><td data-l="Ano">2021</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">87</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">20 / 18</td></tr><tr><td data-l="Obra"><strong>Assessoria e assistência técnica para habitação de interesse social: do discurso à construção da prática profissional</strong><br><span class='meta' style='margin:0'>cardoso-2022-assessoria-tecnica</span></td><td data-l="Autoria">Cardoso, Fernanda Simon; Lopes, João Marcos de Almeida</td><td data-l="Ano">2022</td><td data-l="Tipo">artigo</td><td data-l="Páginas">24</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">10 / 22</td></tr><tr><td data-l="Obra"><strong>Assistência Técnica em Arquitetura e Urbanismo na Habitação Rural: o caso do PNHR em Rancho Queimado/SC</strong><br><span class='meta' style='margin:0'>freitas-2022-assistencia-tecnica</span></td><td data-l="Autoria">Freitas, Sueme</td><td data-l="Ano">2022</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">290</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">31 / 23</td></tr><tr><td data-l="Obra"><strong>A Construção e a Implementação de uma Ferramenta de Gestão da Informação para Projetos de Assistência Técnica e Extensão Rural – O Sistema Integrado de Gestão Rural (SIGRA)</strong><br><span class='meta' style='margin:0'>friedrich-2022-assistencia-tecnica</span></td><td data-l="Autoria">Friedrich, Gustavo do Nascimento</td><td data-l="Ano">2022</td><td data-l="Tipo">tese</td><td data-l="Páginas">134</td><td data-l="Escopo">ATER</td><td data-l="Achados (quant. / qual.)">13 / 16</td></tr><tr><td data-l="Obra"><strong>Análise do Programa Habita Brasília, eixo &#x27;Projeto na Medida&#x27; e aplicação do Subprograma de Melhorias Habitacionais nas cidades da QNR/Ceilândia e São Sebastião entre os anos de 2017 e 2022</strong><br><span class='meta' style='margin:0'>goncalves-2022-assistencia-tecnica</span></td><td data-l="Autoria">Gonçalves, Fabiana Lemos</td><td data-l="Ano">2022</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">249</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">45 / 21</td></tr><tr><td data-l="Obra"><strong>PROPOSIÇÃO DE GUIA PRÁTICO DE ASSISTÊNCIA TÉCNICA PRIVADA EM HABITAÇÃO SOCIAL PARA AS CLASSES C E D</strong><br><span class='meta' style='margin:0'>nascimento-2022-assistencia-tecnica</span></td><td data-l="Autoria">Nascimento, Jenyffer Thayná Santana do</td><td data-l="Ano">2022</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">84</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">17 / 16</td></tr><tr><td data-l="Obra"><strong>A cidade desigual e a segregação planejada: o caso dos reassentamentos urbanos coletivos em Altamira</strong><br><span class='meta' style='margin:0'>soares-2022-reassentamento-belo-monte</span></td><td data-l="Autoria">Soares, Darismar Silva</td><td data-l="Ano">2022</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">174</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">47 / 20</td></tr><tr><td data-l="Obra"><strong>As contribuições de assistentes sociais para a assistência técnica à habitação de interesse social: experiências e subsídios analíticos para ações multidisciplinares</strong><br><span class='meta' style='margin:0'>rocha-2022-assistencia-tecnica</span></td><td data-l="Autoria">Souza, Aline Rocha de</td><td data-l="Ano">2022</td><td data-l="Tipo">tese</td><td data-l="Páginas">219</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">28 / 24</td></tr><tr><td data-l="Obra"><strong>Moradia adequada e promoção de saúde através da ATHIS: reflexões a partir de uma experiência na Vila Brandina, Campinas-SP</strong><br><span class='meta' style='margin:0'>bastos-2023-athis</span></td><td data-l="Autoria">Bastos, Isabela de Oliveira</td><td data-l="Ano">2023</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">311</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">35 / 19</td></tr><tr><td data-l="Obra"><strong>Insegurança alimentar e nutricional em famílias assistidas pela assistência técnica e extensão rural de Montenegro/RS</strong><br><span class='meta' style='margin:0'>campos-2023-assistencia-tecnica-rural</span></td><td data-l="Autoria">Campos, Luísa Leupolt</td><td data-l="Ano">2023</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">103</td><td data-l="Escopo">ATER</td><td data-l="Achados (quant. / qual.)">33 / 18</td></tr><tr><td data-l="Obra"><strong>A IMPORTÂNCIA DA ASSISTÊNCIA TÉCNICA NA RENDA DAS FAMÍLIAS [título truncado na extração; o PDF recuperado começa na página de rosto, sem a folha de identificação]</strong><br><span class='meta' style='margin:0'>moura-2023-assistencia-tecnica</span></td><td data-l="Autoria">Moura (o sobrenome consta apenas no identificador da obra; o prenome não aparece no texto extraído, que começa depois da folha de rosto)</td><td data-l="Ano">2023</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">151</td><td data-l="Escopo">ATER</td><td data-l="Achados (quant. / qual.)">47 / 22</td></tr><tr><td data-l="Obra"><strong>Estratégias de Inserção da Assistência Técnica para Habitação de Interesse Social – ATHIS – na Política Nacional de Promoção de Saúde – PNPS: Por um SUS Urbano</strong><br><span class='meta' style='margin:0'>poletto-2023-assistencia-tecnica</span></td><td data-l="Autoria">Poletto, Claudia Elisa</td><td data-l="Ano">2023</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">221</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">41 / 17</td></tr><tr><td data-l="Obra"><strong>A produção da cidade do Sol Nascente e do Pôr do Sol/DF: entre o tempo da autoconstrução e o tempo do planejamento urbano</strong><br><span class='meta' style='margin:0'>sousa-2023-sol-nascente</span></td><td data-l="Autoria">Sousa, Natália Adriele Pereira de</td><td data-l="Ano">2023</td><td data-l="Tipo">tese</td><td data-l="Páginas">197</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">30 / 19</td></tr><tr><td data-l="Obra"><strong>ASSISTÊNCIA TÉCNICA PARA HABITAÇÃO DE INTERESSE SOCIAL (ATHIS) – O planejado e o possível</strong><br><span class='meta' style='margin:0'>tavares-2023-assistencia-tecnica</span></td><td data-l="Autoria">Tavares, Talires Quesada</td><td data-l="Ano">2023</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">215</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">43 / 21</td></tr><tr><td data-l="Obra"><strong>Cidade Canteiro: Autoconstrução, Mutirão e Assessoria Técnica em Fortaleza</strong><br><span class='meta' style='margin:0'>barretto-2024-assessoria-tecnica</span></td><td data-l="Autoria">Barretto, Vinícius Saraiva</td><td data-l="Ano">2024</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">274</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">27 / 22</td></tr><tr><td data-l="Obra"><strong>A experiência do projeto de extensão ATHOS/UnB em [título truncado na extração] — Reflections on the context of technical assistance for social housing in Brazil&#x27;s Federal District: The experience of the partnership between the ATHOS/UnB university [extension project and the Federal District housing company]</strong><br><span class='meta' style='margin:0'>martins-2024-athis</span></td><td data-l="Autoria">Martins, Rachel Benedet de Sousa</td><td data-l="Ano">2024</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">103</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">27 / 14</td></tr><tr><td data-l="Obra"><strong>Consequências da regularização edilícia: estudo de caso em regiões administrativas do Distrito Federal</strong><br><span class='meta' style='margin:0'>pinheiro-2024-regularizacao-fundiaria</span></td><td data-l="Autoria">Pinheiro, Fernando Jorge Coelho</td><td data-l="Ano">2024</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">161</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">48 / 18</td></tr><tr><td data-l="Obra"><strong>DIREITO DE PROPRIEDADE NA PROCURA POR CRÉDITO E ASSISTÊNCIA</strong><br><span class='meta' style='margin:0'>santos-2024-assistencia-tecnica</span></td><td data-l="Autoria">Santos, Ana Paula</td><td data-l="Ano">2024</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">134</td><td data-l="Escopo">ATER</td><td data-l="Achados (quant. / qual.)">29 / 21</td></tr><tr><td data-l="Obra"><strong>TERRITÓRIO E MULTITERRITORIALIDADE: uma análise dos atingidos por Belo Monte no RUC São Joaquim</strong><br><span class='meta' style='margin:0'>santos-2024-reassentamento-belo-monte</span></td><td data-l="Autoria">Santos, Bruno Alves dos</td><td data-l="Ano">2024</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">120</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">38 / 30</td></tr><tr><td data-l="Obra"><strong>Avaliando a construtibilidade de projetos de habitação de interesse social no Brasil: um sistema de benchmarking quantitativo</strong><br><span class='meta' style='margin:0'>abreu-2025-habitacao-interesse-social</span></td><td data-l="Autoria">Abreu, João Paulo Maciel de; Marchiori, Fernanda Fernandes; Signor, Regis</td><td data-l="Ano">2025</td><td data-l="Tipo">artigo</td><td data-l="Páginas">23</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">22 / 20</td></tr><tr><td data-l="Obra"><strong>Objetividade e subjetividade no trabalho social: os profissionais de arquitetura nas Assessorias e Assistência Técnica para Habitação de Interesse Social (ATHIS), em São Luís (MA)</strong><br><span class='meta' style='margin:0'>barroso-2025-assessoria-tecnica</span></td><td data-l="Autoria">Barroso, Fernanda Joyce Ferreira</td><td data-l="Ano">2025</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">163</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">39 / 30</td></tr><tr><td data-l="Obra"><strong>Trabalho, território e a produção de desigualdades no Distrito Federal</strong><br><span class='meta' style='margin:0'>carvalho-2025-distrito-federal</span></td><td data-l="Autoria">Carvalho, L. T. S.</td><td data-l="Ano">2025</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">129</td><td data-l="Escopo">HIS</td><td data-l="Achados (quant. / qual.)">34 / 17</td></tr><tr><td data-l="Obra"><strong>Mapeamento Online Participativo para subsidiar o Plano Comunitário de Regularização Fundiária: o caso de Santa Luzia no Distrito Federal</strong><br><span class='meta' style='margin:0'>lenoir-2025-regularizacao-fundiaria</span></td><td data-l="Autoria">Lenoir, Juliette Anna Fanny</td><td data-l="Ano">2025</td><td data-l="Tipo">tese</td><td data-l="Páginas">310</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">20 / 17</td></tr><tr><td data-l="Obra"><strong>Assistência técnica em conflitos fundiários: a função social da arquitetura e urbanismo no direito à moradia na região metropolitana de Belém</strong><br><span class='meta' style='margin:0'>macedo-2025-assistencia-tecnica</span></td><td data-l="Autoria">Macedo, Ana Clara de Azevedo Fonseca</td><td data-l="Ano">2025</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">148</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">37 / 26</td></tr><tr><td data-l="Obra"><strong>Entre o projetar e o habitar: o acolhimento aos beneficiários na assistência técnica de habitação de interesse social</strong><br><span class='meta' style='margin:0'>neres-2025-assistencia-tecnica</span></td><td data-l="Autoria">Neres, Tamara Alves Barbosa</td><td data-l="Ano">2025</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">328</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">43 / 29</td></tr><tr><td data-l="Obra"><strong>O AEROLEVANTAMENTO COMO FERRAMENTA PARA A IMPLEMENTAÇAO DE SOLUÇÕES BASEADAS NA NATUREZA: O CASO DA ESCOLA NO SOL NASCENTE</strong><br><span class='meta' style='margin:0'>pazos-2025-sol-nascente</span></td><td data-l="Autoria">Pazos, Valmor Cerqueira; Silva, Lenildo Santos da; Menezes, Érika Stella Silva; Correia, Ludmila de Araujo; Gonçalves, Beatriz Vicentin; Pantoja, Mafalda Fabiene Ferreira; Loureiro, Vânia Raquel Teles; Andrade, Liza Maria Souza de</td><td data-l="Ano">2025</td><td data-l="Tipo">artigo</td><td data-l="Páginas">17</td><td data-l="Escopo">outro</td><td data-l="Achados (quant. / qual.)">8 / 14</td></tr><tr><td data-l="Obra"><strong>Melhoria habitacional: estratégias para a ampliação do atendimento às inadequações habitacionais</strong><br><span class='meta' style='margin:0'>sombrio-2025-melhoria-habitacional</span></td><td data-l="Autoria">Sombrio, Catarina Moraes de Oliveira</td><td data-l="Ano">2025</td><td data-l="Tipo">tese</td><td data-l="Páginas">244</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">44 / 19</td></tr><tr><td data-l="Obra"><strong>ATHIS em quatro dimensões: construção e aplicação de um referencial analítico à política habitacional de Campinas/SP</strong><br><span class='meta' style='margin:0'>castro-2026-athis</span></td><td data-l="Autoria">Castro, Valdinei de Souza</td><td data-l="Ano">2026</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">129</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">24 / 23</td></tr><tr><td data-l="Obra"><strong>A contribuição da extensão universitária em Assistência Técnica para Habitação de Interesse Social (ATHIS) para a formação do engenheiro civil</strong><br><span class='meta' style='margin:0'>costa-2026-assistencia-tecnica</span></td><td data-l="Autoria">Costa, Lohany Fernandes de Oliveira</td><td data-l="Ano">2026</td><td data-l="Tipo">dissertação</td><td data-l="Páginas">115</td><td data-l="Escopo">ATHIS</td><td data-l="Achados (quant. / qual.)">36 / 21</td></tr></tbody></table></div>
+
+  <div class="note"><strong>Escopo declarado, não decidido por conveniência</strong>
+  Cinco obras são de extensão rural e duas têm pertinência indireta. Elas aparecem com esse rótulo na tabela
+  porque a decisão de mantê-las ou retirá-las é de curadoria, e a peça não decide isso sozinha.</div>
+</section><section role="tabpanel" id="p-4" aria-labelledby="h-p-4" >
+  <h2 id="h-p-4"><span class="num">04</span>Doze achados, com página</h2>
+  <p class="meta">amostra editorial · o texto vem da ficha, não foi reescrito para a peça</p>
+
+  <p>Estes doze achados são a primeira medida quantitativa de cada uma das doze obras escolhidas — a seleção é
+  editorial, mas o conteúdo não: a afirmação, o valor e a página saem do arquivo de ficha, que por sua vez
+  saiu do texto da obra. A coluna de base mostra o universo do percentual quando ele existe.</p>
+
+  <div class="tabwrap"><table><thead><tr><th>Obra</th><th>Afirmação registrada</th><th>Valor</th><th>Unidade</th><th>Base declarada</th><th>Página</th></tr></thead><tbody><tr><td data-l="Obra"><strong>Garrefa, Fernando; Villa, Simone Barbosa; Bortoli, Karen Carrer Ruman de; Stevenson, Fionn; Vasconcellos, Paula Barcelos (2021)</strong></td><td data-l="Afirmação registrada">Entre 1940 e 2010 a taxa de urbanização brasileira passou de 40% para mais de 85% da população.</td><td data-l="Valor">85</td><td data-l="Unidade">%</td><td data-l="Base declarada">população brasileira</td><td data-l="Página">p. 3</td></tr><tr><td data-l="Obra"><strong>Suassuna Fernandes, Ana (2010)</strong></td><td data-l="Afirmação registrada">O território da ZEIS de Brasília Teimosa reúne 5.168 unidades habitacionais, segundo o levantamento da própria pesquisa.</td><td data-l="Valor">5.168</td><td data-l="Unidade">unidades habitacionais</td><td data-l="Base declarada">—</td><td data-l="Página">p. 23</td></tr><tr><td data-l="Obra"><strong>Freitas, Sueme (2022)</strong></td><td data-l="Afirmação registrada">Em 2019 o déficit habitacional brasileiro superava 5,8 milhões de moradias (Fundação João Pinheiro).</td><td data-l="Valor">5,8</td><td data-l="Unidade">milhões de moradias</td><td data-l="Base declarada">—</td><td data-l="Página">p. 21</td></tr><tr><td data-l="Obra"><strong>Paim, Nayla Nobre (2019)</strong></td><td data-l="Afirmação registrada">A pesquisa ouviu e acompanhou seis crianças, com idades entre 8 e 11 anos.</td><td data-l="Valor">seis</td><td data-l="Unidade">crianças</td><td data-l="Base declarada">—</td><td data-l="Página">p. 8</td></tr><tr><td data-l="Obra"><strong>Bastos, Isabela de Oliveira (2023)</strong></td><td data-l="Afirmação registrada">O Brasil tinha, segundo dados citados pela obra, déficit habitacional de 5,8 milhões de domicílios e 24,8 milhões de moradias inadequadas, afetando cerca de 92 milhões de brasileiros.</td><td data-l="Valor">5,8mi</td><td data-l="Unidade">milhões de domicílios</td><td data-l="Base declarada">—</td><td data-l="Página">p. 9</td></tr><tr><td data-l="Obra"><strong>Lenoir, Juliette Anna Fanny (2025)</strong></td><td data-l="Afirmação registrada">O assentamento Santa Luzia, na Cidade Estrutural (DF), reunia cerca de 18 mil pessoas, vivendo sem infraestrutura pública e sob ameaça de remoção.</td><td data-l="Valor">18.000</td><td data-l="Unidade">pessoas</td><td data-l="Base declarada">—</td><td data-l="Página">p. 40</td></tr><tr><td data-l="Obra"><strong>Barroso, Fernanda Joyce Ferreira (2025)</strong></td><td data-l="Afirmação registrada">O Maranhão tinha mais de 3 mil arquitetos e urbanistas atuando com projetos de obras e reformas, segundo o Conselho de Arquitetura e Urbanismo do estado (CAU/MA, 2024).</td><td data-l="Valor">mais de 3 mil</td><td data-l="Unidade">profissionais</td><td data-l="Base declarada">—</td><td data-l="Página">p. 18</td></tr><tr><td data-l="Obra"><strong>Sousa, Natália Adriele Pereira de (2023)</strong></td><td data-l="Afirmação registrada">A tese construiu um banco de dados com 289 reportagens sobre o Sol Nascente e o Pôr do Sol, publicadas entre 2010 e 2022 em jornais, telejornais e revistas.</td><td data-l="Valor">289</td><td data-l="Unidade">reportagens</td><td data-l="Base declarada">—</td><td data-l="Página">p. 94</td></tr><tr><td data-l="Obra"><strong>Pinheiro, Fernando Jorge Coelho (2024)</strong></td><td data-l="Afirmação registrada">A Lei nº 3.677/2005 obrigava a instalação de reservatórios de captação de água da chuva em edificações coletivas residenciais com área computável construída igual ou superior a 300 m².</td><td data-l="Valor">300</td><td data-l="Unidade">m²</td><td data-l="Base declarada">—</td><td data-l="Página">p. 45</td></tr><tr><td data-l="Obra"><strong>Melo, Ana Luiza Novais de (2019)</strong></td><td data-l="Afirmação registrada">Segundo a Codhab, aproximadamente 25% dos habitantes do Distrito Federal vivem em empreendimento irregular.</td><td data-l="Valor">25%</td><td data-l="Unidade">%</td><td data-l="Base declarada">habitantes do Distrito Federal</td><td data-l="Página">p. 21</td></tr><tr><td data-l="Obra"><strong>Santos, Bruno Alves dos (2024)</strong></td><td data-l="Afirmação registrada">A pesquisa de campo fez vinte e três visitas às famílias do RUC São Joaquim entre junho e outubro de 2023, com escolha aleatória das casas visitadas.</td><td data-l="Valor">vinte e três</td><td data-l="Unidade">visitas</td><td data-l="Base declarada">—</td><td data-l="Página">p. 14</td></tr><tr><td data-l="Obra"><strong>Moura (o sobrenome consta apenas no identificador da obra; o prenome não aparece no texto extraído, que começa depois da folha de rosto) (2023)</strong></td><td data-l="Afirmação registrada">Segundo o IBGE (2017), 48,6% dos estabelecimentos agropecuários da região Sul do Brasil eram atendidos por assistência técnica rural, a maior cobertura do país.</td><td data-l="Valor">48,6%</td><td data-l="Unidade">%</td><td data-l="Base declarada">estabelecimentos agropecuários da região Sul</td><td data-l="Página">p. 15</td></tr></tbody></table></div>
+
+  <div class="okbox"><strong>O que se pode concluir desta amostra</strong>
+  Cada uma dessas afirmações aparece no texto da obra indicada, na página indicada, com o valor literal.
+  A conferência é repetível: a unidade de origem está guardada e o valor foi procurado no texto por programa.</div>
+
+  <div class="danger"><strong>O que ela não autoriza</strong>
+  Somar valores de obras diferentes, comparar anos distintos como se fossem a mesma série, ou tratar
+  atribuição de terceiro ("segundo o Incra") como medição independente.</div>
+</section><section role="tabpanel" id="p-5" aria-labelledby="h-p-5" >
+  <h2 id="h-p-5"><span class="num">05</span>O que a auditoria externa mudou</h2>
+  <p class="meta">quatro rodadas · auditor ≠ executor · cada rodada derrubou algo real</p>
+
+  <p>O corpus foi auditado quatro vezes por um agente independente, que não escreve: só aponta. Todas as quatro
+  voltaram com falha. Todas as falhas foram defeito de verdade — três delas no trabalho de quem construiu, uma
+  delas no próprio conserto.</p>
+
+  <div class="tabwrap"><table><thead><tr><th>Rodada</th><th>Veredito</th><th>O que a auditoria derrubou</th><th>O que foi corrigido</th></tr></thead><tbody><tr><td data-l="Rodada">R1</td><td data-l="Veredito">FAIL · 5 achados</td><td data-l="O que a auditoria derrubou">Medida física declarada como não-medida; percentual tipado como contagem; uma ficha com base inventada; duas autorias sem nome próprio; relatório em caminho inexistente.</td><td data-l="O que foi corrigido">Varredura de 468 unidades com sinal de %; categoria própria para o que não é medida; base inventada removida; quatro autorias recuperadas da folha de rosto.</td></tr><tr><td data-l="Rodada">R2</td><td data-l="Veredito">FAIL · 5 achados</td><td data-l="O que a auditoria derrubou">A correção de % não chegou ao lote; percentual com base escrita excluído; hectares e reais rotulados como contagem; um ano citado que a página não tem; totais de relatório errados por uma unidade.</td><td data-l="O que foi corrigido">Tipo novo para grandeza (área, dinheiro, tempo); 146 unidades redecididas com três desfechos; ano passou a ser exigido no trecho; números dos relatórios passaram a sair de script.</td></tr><tr><td data-l="Rodada">R3</td><td data-l="Veredito">FAIL · 3 achados</td><td data-l="O que a auditoria derrubou">Expressão de classificação sem fronteira de palavra: <em>moradias</em> continha <em>dia</em> e 55 contagens viraram grandeza; campos de topo congelados contradizendo a tipagem em 18.176 unidades; segunda medida da mesma unidade sumia.</td><td data-l="O que foi corrigido">Recálculo com fronteira; sincronia dos campos nas 18.176 unidades; campo de segundas medidas, com base literal obrigatória.</td></tr><tr><td data-l="Rodada">R4</td><td data-l="Veredito">FAIL · 3 achados</td><td data-l="O que a auditoria derrubou">3.070 unidades aceitas diziam a variável e a unidade da medida sem dizer <strong>qual número</strong> era a medida; cobertura incompleta de unidades com várias medidas; três literais de base que não eram eco do PDF.</td><td data-l="O que foi corrigido">Gate passou a reprovar valor sem número literal; 743 preenchidos por número único, 1.014 recuperados da ficha, 1.189 por leitura dirigida; 9 literais recortados contra o PDF.</td></tr></tbody></table></div>
+
+  <h3>Os erros de código que a auditoria pegou</h3>
+  <ul>
+    <li><strong>Expressão sem fronteira de palavra.</strong> A regra que separava contagem de grandeza procurava
+    <em>dia</em>; a palavra <em>moradias</em> contém <em>dia</em> — e 55 contagens de moradias passaram a não ser
+    contagem. Uma linha de código errada virou erro em 55 unidades de uma vez.</li>
+    <li><strong>Campo congelado.</strong> Cada unidade tem o campo no topo e o campo dentro do objeto tipado. Um
+    ficou parado na primeira passagem e passou a contradizer o outro em 18.176 unidades.</li>
+    <li><strong>Rótulo sem número.</strong> 3.070 unidades declaravam a variável e a unidade da medida sem dizer
+    qual número era a medida. O gate aprovava, porque conferia forma e não conteúdo.</li>
+    <li><strong>Arquivo que não foi gravado.</strong> Numa rodada de leitura, as tarefas devolveram "164 linhas"
+    no resumo e 493 unidades ficaram sem arquivo. Quem mediu linha por linha viu; quem lesse o resumo não.</li>
+  </ul>
+
+  <div class="okbox"><strong>A regra que ficou</strong>
+  Gate que não reprova nada é decoração. Cada verificação desta gaveta foi vista recusando um defeito real
+  antes de ser aceita — e o número de cada rodada desta tabela saiu da medição, não do relato de quem executou.</div>
+</section><section role="tabpanel" id="p-6" aria-labelledby="h-p-6" >
+  <h2 id="h-p-6"><span class="num">06</span>Limites e dívida declarada</h2>
+  <p class="meta">o que falta, com número · o que nunca vai ser provado por este corpus</p>
+
+  <p>Esta seção existe porque a peça que só apresenta o que tem esconde justamente o que o leitor precisa saber.</p>
+
+  <div class="tabwrap"><table><thead><tr><th>Pendência</th><th>Número</th><th>O que significa para o leitor</th></tr></thead><tbody><tr><td data-l="Pendência">Percentual conhecido e não registrado</td><td data-l="Número">584 unidades</td><td data-l="O que significa para o leitor">O trecho tem porcentagem com base escrita que não foi registrada como medida nem como segunda medida. Não é erro de leitura: é subcobertura medida.</td></tr><tr><td data-l="Pendência">Base literal que não ecoa a base declarada</td><td data-l="Número">104 denominadores</td><td data-l="O que significa para o leitor">A frase que ancora o denominador existe no texto, mas não repete as palavras da base. O vínculo é de leitura, não de máquina.</td></tr><tr><td data-l="Pendência">Unidades em revisão</td><td data-l="Número">7.601</td><td data-l="O que significa para o leitor">Prosa sem número ou número não identificado. Estão fora do corpus aceito e contadas aqui.</td></tr><tr><td data-l="Pendência">Obras não obtidas</td><td data-l="Número">47</td><td data-l="O que significa para o leitor">Com motivo registrado por fonte: 23 sem endereço localizável, 12 PDF servido apenas por script, 3 conexão recusada, 3 não encontradas, 2 acesso proibido, 2 arquivo de outra obra ou danificado, 1 bloqueio de provedor, 1 PDF sem camada de texto.</td></tr></tbody></table></div>
+
+  <div class="danger"><strong>O que este corpus nunca vai provar</strong>
+  Que os dados de terceiros citados pelas 50 obras sejam verdadeiros; que as relações causais que elas
+  afirmam existam; que as 47 obras não obtidas não mudariam o quadro. Nenhuma dessas três coisas se resolve com
+  mais leitura das mesmas 50 obras.</div>
+
+  <h3>Para quem não é da área</h3>
+  <ul>
+    <li><strong>HIS</strong> — habitação de interesse social: moradia produzida com apoio público para famílias de baixa renda.</li>
+    <li><strong>ATHIS</strong> — assistência técnica para habitação de interesse social: arquiteto ou engenheiro
+    acompanhando a reforma ou a casa de quem não pode pagar projeto.</li>
+    <li><strong>ATER</strong> — assistência técnica e extensão rural: o equivalente no campo, com outra política pública.</li>
+    <li><strong>RUC</strong> — reassentamento urbano coletivo: bairro construído para realocar famílias atingidas por obra.</li>
+    <li><strong>Déficit habitacional</strong> — estimativa de quantas moradias faltam ou estão inadequadas, calculada pela
+    Fundação João Pinheiro a partir de pesquisas do IBGE.</li>
+    <li><strong>Unidade analisável</strong> — um parágrafo do texto original, com a página de onde saiu.</li>
+  </ul>
+</section><section role="tabpanel" id="p-7" aria-labelledby="h-p-7" >
+  <h2 id="h-p-7"><span class="num">07</span>Como conferir sem acreditar</h2>
+  <p class="meta">o caminho é curto e não depende desta peça</p>
+
+  <p>Toda afirmação das fichas aponta para uma unidade de texto que existe no corpus, e toda unidade aponta para
+  uma página de um PDF custodiado. A conferência não precisa de acesso a quem gerou o corpus.</p>
+
+  <ol>
+    <li><strong>Escolha uma afirmação</strong> da seção de achados e anote a obra, a página e o valor.</li>
+    <li><strong>Abra o PDF</strong> da obra na página indicada. A obra está custodiada com hash verificável, e o
+    inventário registra sha256, número de páginas e tamanho em bytes de cada arquivo.</li>
+    <li><strong>Procure o valor</strong> no texto da página. Se o valor não estiver lá, a afirmação está errada —
+    e é isso que o validador automático procura em todas as 2.534 citações, não só na amostra.</li>
+    <li><strong>Procure a base</strong> do percentual, quando houver. Se o texto não disser de que universo a
+    fração é fração, a afirmação proporcional não deveria existir — e foi excluída.</li>
+  </ol>
+
+  <div class="okbox"><strong>O que já foi corrigido desta forma</strong>
+  Uma base que o texto não declarava foi escrita por engano numa ficha e removida; quatro autorias incompletas
+  foram recuperadas da folha de rosto do PDF; nove frases de base foram recortadas porque não eram eco exato do
+  original. Nenhuma dessas correções veio de opinião: vieram de abrir o arquivo.</div>
+
+  <div class="note"><strong>Se você achar um erro</strong>
+  Ele é mais útil que a peça estar certa. O registro de cada decisão fica guardado por unidade, com o motivo, de
+  modo que corrigir um caso não exige refazer a leitura inteira.</div>
+</section>
+
+<footer class="rodape">
+  <p><strong>Proveniência.</strong> Peça gerada a partir das fichas, do lote do motor e do relatório de
+  conferência desta gaveta. Todos os números desta página foram lidos desses arquivos por programa; nenhum foi
+  digitado à mão. O corpus não está publicado nesta peça: o que se publica aqui é a leitura dele.</p>
+  <p><strong>O que esta peça não é.</strong> Não homologa dado de terceiro, não substitui parecer técnico e não
+  declara o corpus fechado — as pendências estão contadas na seção 06.</p>
+</footer>
+
+</main>
+
+<script>
+
+/* molde.js — mecânica de abas do molde científico.
+
+   A altura da barra NÃO é constante: depende de quantas abas existem, da largura da tela e do
+   tamanho da fonte. Por isso ela é MEDIDA e publicada em --barra-h, e o CSS usa essa medida no
+   scroll-margin-top. Enquanto a folga for número escrito à mão, o molde funciona até a peça
+   passar de N abas — e a próxima sempre passa.
+
+   Medido em 2026-11-20, viewport de 390px, na peça real:
+     12 abas -> barra de 131px, scroll-margin fixo de 210px, folga de +24px
+     19 abas -> barra de 223px, scroll-margin fixo de 210px, folga de -13px (título atrás da barra)
+   É por isso que a folga não pode ser número: ela é a barra + respiro.
+*/
+(function(){
+  var nav = document.querySelector('nav.tabs');
+  if(!nav){ return; }
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section[role="tabpanel"]'));
+  var botoes = Array.prototype.slice.call(nav.querySelectorAll('button[data-tab]'));
+  var TABS = botoes.map(function(b){ return b.getAttribute('data-tab'); });
+
+  function medirBarra(){
+    var h = Math.ceil(nav.getBoundingClientRect().height);
+    if(h > 0){ document.documentElement.style.setProperty('--barra-h', h + 'px'); }
+    return h;
+  }
+
+  function abrir(id, push){
+    var alvo = document.getElementById(id);
+    if(!alvo){ return; }
+    secs.forEach(function(s){ s.classList.toggle('active', s.id===id); });
+    var ativa = null;
+    botoes.forEach(function(b){
+      var on = b.getAttribute('data-tab')===id;
+      b.setAttribute('aria-selected', on ? 'true':'false');
+      b.setAttribute('tabindex', on ? '0':'-1');
+      if(on){ b.setAttribute('aria-current','page'); ativa = b; }
+      else { b.removeAttribute('aria-current'); }
+    });
+    medirBarra();
+    /* No celular a barra é uma linha que rola de lado: a aba ativa tem de ficar à vista,
+       sem arrastar a página junto (block:'nearest'). */
+    if(ativa && nav.scrollWidth > nav.clientWidth + 1){
+      try { ativa.scrollIntoView({block:'nearest', inline:'center'}); } catch(e){}
+    }
+    if(push){
+      /* replaceState em vez de location.hash: o hash deixaria o NAVEGADOR posicionar a seção
+         respeitando o scroll-margin, e em seguida o scrollTo(0,0) desfaria — dois donos da
+         mesma rolagem. Aqui há um dono só. O scroll-margin continua valendo para quem abre a
+         peça já com #seção na URL, que é o caso que o navegador posiciona sozinho. */
+      if(history.replaceState){ history.replaceState(null, '', '#' + id); }
+      else { location.hash = id; }
+    }
+    requestAnimationFrame(function(){ window.scrollTo(0,0); });
+  }
+
+  nav.addEventListener('click', function(ev){
+    var b = ev.target.closest ? ev.target.closest('button[data-tab]') : null;
+    if(b){ abrir(b.getAttribute('data-tab'), true); }
+  });
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+    if(a){
+      var id = a.getAttribute('href').slice(1);
+      if(document.getElementById(id)){ ev.preventDefault(); abrir(id, true); }
+    }
+  });
+  window.addEventListener('hashchange', function(){
+    abrir((location.hash||'').slice(1) || TABS[0], false);
+  });
+  window.addEventListener('pageshow', function(){
+    abrir((location.hash||'').slice(1) || TABS[0], false);
+  });
+
+  /* a altura muda com resize, com rotação de tela, com fonte que carrega depois e com aba
+     que muda de rótulo — medir uma vez no load não basta */
+  window.addEventListener('resize', medirBarra);
+  window.addEventListener('orientationchange', function(){ setTimeout(medirBarra, 60); });
+  if(window.ResizeObserver){ new ResizeObserver(medirBarra).observe(nav); }
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(medirBarra); }
+
+  function iniciar(){
+    abrir((location.hash||'').slice(1) || TABS[0], false);
+    medirBarra();
+  }
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', iniciar);
+  } else { iniciar(); }
+})();
+
+</script>
+</body>
+</html>
