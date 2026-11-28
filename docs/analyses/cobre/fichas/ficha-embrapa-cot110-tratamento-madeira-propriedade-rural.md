@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/pdf/embrapa-cot110-tratamento-madeira-propriedade-rural.pdf"
+hash_sha256: "86de88b29be0fef34554121dc7a670f71975cf91ddf3664a422525d6b0fd1485"
+fonte_bytes: 5087230
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -118,7 +122,16 @@ O documento manda guardar e reutilizar (L207–214) e proíbe descartar no ambie
 diz** o que fazer quando não há próximo tratamento, quando o banho satura ou quando a
 concentração cai.
 
-**Nenhuma ocorrência localizada, em 13 páginas, de:**
+**O que a publicação diz sobre destino — e que esta ficha omitia.** A p. 4 é explícita:
+
+> "A madeira tratada não deve ser utilizada em contato com alimentos, sejam destinados a humanos
+> ou animais e não deve ser queimada."
+
+A solução excedente também tem instrução: guardar em local fechado e reutilizar no próximo
+tratamento (conforme a ficha da Fonte 06). **Não é ausência de orientação: é orientação parcial**
+— falta o fim do ciclo.
+
+**O que de fato não ocorre, em 13 páginas, sobre destinação final do resíduo:**
 - persistência do cobre no ambiente (não se degrada, não é biodegradável);
 - destino final da solução que não serve mais;
 - dose por espécie de madeira;
@@ -157,6 +170,17 @@ Porque a S11 perguntava se a instrução doméstica/rural brasileira **avisa**. 
 receita circula sem aviso. **O que falta não é o aviso; é a solução.**
 
 ---
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza transpor ao uso urbano ou doméstico.** O recorte declarado é propriedade rural e moirões
+  de cerca: não há linha sobre bambu, quintal urbano ou tratar peças em casa.
+- **Não autoriza dizer que calcula dose por espécie.** A retenção de 6,5 kg/m³ vem da NBR 16143 e é única
+  (p. 7); não há dose por espécie nem distinção eucalipto/pinus/nativa.
+- **Não autoriza transformar "reusar no próximo tratamento" em ciclo resolvido.** Reuso pressupõe
+  continuidade do processo — não é destino final.
+- **Não autoriza conclusão sobre controle do sulfato de cobre pela Polícia Federal** a partir desta
+  publicação: ela não trata de controle de produto químico.
 
 ## Autoria, assistência e responsabilidade
 

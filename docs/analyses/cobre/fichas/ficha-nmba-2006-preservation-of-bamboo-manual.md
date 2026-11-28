@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/pdf/nmba-2006-preservation-bamboo-manual.pdf"
+hash_sha256: "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41"
+fonte_bytes: 744646
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -171,6 +175,19 @@ duas instruções mandam reusar; nenhuma resolve o descarte final do volume que 
 mais** — a brasileira silencia, a indiana manda enterrar.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza a frase de abertura desta ficha** de que seria "a única fonte da gaveta" com instrução
+  de destino: a própria ficha registra que o COT110 manda guardar e reutilizar a solução excedente. Duas
+  fontes, não uma.
+- **Não autoriza transpor "buried in the ground" para o Brasil como destinação aceita.** O manual é
+  indiano, de 2006, e descreve o circuito de uma unidade de tratamento; não menciona Brasil, PNRS, nem
+  classe de resíduo.
+- **Não autoriza dizer que o manual proíbe enterrar.** Ele **prescreve** enterrar com serragem — e
+  enterrar também é dispor no ambiente.
+- **Não autoriza padrão de segurança do trabalhador comparável** ao brasileiro: o manual descreve
+  práticas de outra jurisdição e de outra década.
 
 ## Autoria, assistência e responsabilidade
 

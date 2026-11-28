@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11d/1992_in05_ibama_destinacao_final_residuos.pdf"
+hash_sha256: "69f340be735b31b557d554896b8995a8d8adae6f7daafd3e389081c5f5df5265"
+fonte_bytes: 130080
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -75,7 +79,7 @@ registrado.
 ### 2.3 As outras três alíneas do mesmo item
 
 > "é proibida a reutilização de embalagens de preservativos de madeira para outras
-> finalidades" (p. 6)
+> finalidades" (p. 5)
 
 > "o IBAMA poderá autorizar o reaproveitamento de embalagens de preservativos de madeira
 > pela empresa produtora" (p. 6)
@@ -140,6 +144,18 @@ o rótulo, e do rótulo para quem não tem rótulo.
   (busca literal no extrato). O número está no relatório da rodada.
 
 ---
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que a IN fixa a destinação final.** Ela delega o conteúdo à **bula**: o descarte
+  deve atender às recomendações técnicas da bula.
+- **Não autoriza dizer que quem é dispensado de registro não tem bula.** A IN não afirma isso; a
+  inferência depende do art. 4º da PI 292/89, que a IN não menciona.
+- **Não autoriza afirmar que a pessoa física está fora de todas as categorias.** A definição de "usuário"
+  diz "toda e qualquer empresa"; a IN não define pessoa física nem a exclui expressamente — é argumento
+  de silêncio, não de texto.
+- **Não autoriza dizer que o líquido exaurido do banho está coberto.** Nenhuma alínea fala de solução,
+  efluente ou banho: as alíneas tratam de embalagem, e "resíduos de preservativos" é genérico.
 
 ## Declaração de uso de IA
 

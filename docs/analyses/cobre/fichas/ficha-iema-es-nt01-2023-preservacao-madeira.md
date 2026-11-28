@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11c/2023_iema_es_nt01_preservacao_madeira.pdf"
+hash_sha256: "57576709749df7d43d5293080aa8ea160ef5a66df922abbf46dd0770151f4c22"
+fonte_bytes: 1258007
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -25,7 +29,8 @@ nota_de_retificacao: >
 > **Em uma frase.** Nota técnica do órgão ambiental capixaba sobre o licenciamento da preservação de
 madeira. É a fonte mais reveladora da gaveta: o próprio regulador escreve que **não existem
 muitas informações sobre o CCB e sobre a disposição de resíduos**, ao mesmo tempo em que
-registra que **não há proibição de uso no Brasil**.
+registra que **não há proibição de uso no Brasil** — e a frase está no parágrafo que trata do **CCA**,
+não de todos os preservantes.
 
 ---
 
@@ -131,6 +136,19 @@ alcança quem trata no quintal.
   fonte mais forte da peça para dizer que o problema é reconhecido por dentro do Estado.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza generalizar a frase "não há proibição no Brasil".** Ela está no parágrafo sobre o
+  **CCA**; aplicá-la ao CCB, ao boro ou ao banho caseiro transborda o parágrafo.
+- **Não autoriza dizer que o CCB é seguro ou desconhecido em absoluto.** O texto diz que "não existem
+  muitas informações" sobre o CCB quanto a aspectos ambientais e disposição de resíduos.
+- **Não autoriza dizer que o resíduo do CCB não tem destino legal.** A NT classifica resíduo contaminado
+  como Classe I (NBR 10004) e manda aterro industrial classe I.
+- **Não autoriza exigir 100% de reuso de efluente do uso doméstico ou rural.** A condicionante é do
+  efluente "gerado na empresa, durante o processo produtivo".
+- **Não vincula o Espírito Santo com força normativa:** é Nota Técnica **Orientativa**, que declara não
+  esgotar a análise e pode ser superada por avaliação caso a caso.
 
 ## Declaração de uso de IA
 

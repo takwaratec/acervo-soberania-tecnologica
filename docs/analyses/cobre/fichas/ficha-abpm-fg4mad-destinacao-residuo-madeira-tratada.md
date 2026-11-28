@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11c/2016_abpm_fg4mad_destinacao_residuos_madeira_tratada.pdf"
+hash_sha256: "ec643f7b088711aa4a815d7a4efd78df8a2a57ab01f7e9d6470dbcec97b9de2e"
+fonte_bytes: 1922145
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -30,9 +34,10 @@ churrasqueira, forno ou caldeira de baixa temperatura.
 
 ## 1. O que o documento é
 
-Apresentação técnica em 21 páginas, assinada por **Flavio C. Geraldo, presidente da ABPM**
-(Associação Brasileira da Indústria de Madeira Processada Mecanicamente), para o 3º Simpósio
-Madeira e Construção, em agosto de 2015, e hospedada pela FG4mad. O título é "Destinação de
+Apresentação técnica em 21 páginas sobre destinação de resíduos de madeira tratada, hospedada
+pela FG4mad. **A custódia não identifica autor, evento nem data:** a busca no PDF inteiro devolve
+zero ocorrência de nome de autor, da palavra "Simpósio" e de ano (2015 ou 2016). A voz é a do
+setor — não há assinatura no documento. O título é "Destinação de
 Resíduos de Madeira Tratada".
 
 **Natureza:** não é norma nem artigo científico. É **material da associação setorial** — o que
@@ -95,6 +100,19 @@ onde. Ela declara a proibição. A medição da prática é outra pergunta, e co
   tratada em fogão de casa é proibido — e proibido por quem a produz.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza atribuir a proibição ao Estado.** Os "não podem" da apresentação não citam dispositivo
+  legal. Quem escrever "é proibido queimar em fogão" com base aqui está citando a **associação setorial**,
+  não a lei.
+- **Não autoriza dizer que queimar é proibido em absoluto.** A própria fonte lista "Recuperação
+  Energética" entre as formas de destinação (p. 12). A distinção é a instalação — licenciada vs. fogão e
+  caldeira de baixa temperatura — e os limites técnicos de "baixa temperatura" não estão definidos.
+- **Não autoriza quantificar a queima doméstica no Brasil.** A p. 17 traz volume **tratado**, não resíduo
+  mal destinado.
+- **Não autoriza identificação bibliográfica.** Autor, evento e ano não estão no documento (0 ocorrências
+  medidas): citar como "apresentação de Fulano, no Simpósio X, em 2015" é atribuição externa.
 
 ## Declaração de uso de IA
 

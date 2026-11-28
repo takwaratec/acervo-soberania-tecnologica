@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/md/blog-tecnicas-construcao-sustentavel-como-tratar-bambu.md"
+hash_sha256: "54959a2685f2c1e1195c37388879e8757dfe73fa840ea22e71aed49eb21ad865"
+fonte_bytes: 20350
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -24,7 +28,7 @@ nota_de_retificacao: >
 
 > **Em uma frase.** O documento que fecha a lacuna do capítulo: publica **duas fórmulas com
 > proporção, concentração e instrução de dobrar a dose**, incluindo receita com **dicromato de
-> sódio**, em um texto de 19.305 caracteres que **não contém uma única vez as palavras luvas,
+> sódio**, em um texto de 19.305 caracteres que **não traz instrução de segurança** — não menciona uma única vez as palavras luvas,
 > máscara, EPI, descarte ou resíduo**.
 
 ---
@@ -126,6 +130,18 @@ que sustenta a afirmação mais forte da frente e a única que o próprio texto 
 contradição: **sabe que os conservantes são tóxicos, e não diz o que fazer sobre isso.**
 
 ---
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o post não avisa nada.** Ele afirma uma vez que conservantes químicos "são
+  tóxicos" e que a aplicação "deve ser realizada com muito cuidado" — é aviso genérico, sem instrução
+  prática.
+- **Não autoriza tratar a receita como executável hoje.** O post é de 2016; o controle federal do
+  dicromato é posterior. A data é condição da afirmação, não detalhe.
+- **Não autoriza o blog como fonte primária.** Ele declara "Adaptado de guaduabamboo.com": a receita é
+  terceirizada, e o perfil não tem assinatura nominal.
+- **Não autoriza tomar as concentrações como consenso técnico.** É post de divulgação; a única referência
+  que ele dá é outro site.
 
 ## Autoria, assistência e responsabilidade
 

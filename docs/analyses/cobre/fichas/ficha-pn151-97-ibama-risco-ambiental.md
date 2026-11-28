@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11c/1997_pn151_ibama_registro_risco_ambiental.pdf"
+hash_sha256: "372e9324d178cb9442ced3d5b9f5cc0f04b799d0362810035d9c616d56bea20a"
+fonte_bytes: 229412
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -100,6 +104,18 @@ sólidos, que trata madeira tratada como resíduo Classe I (ver ficha do Iema-ES
 - **com o certificado do Tanalith:** o certificado é o resultado visível deste procedimento.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que esta Portaria criou o requisito de risco ambiental.** Ela o **pressupõe** e
+  remete ao art. 5º "m" da PI 292/89, que já exigia a Certidão de Classificação quanto ao Risco
+  Ambiental.
+- **Não autoriza dizer que o risco avaliado é o do resíduo.** O dossiê lista propriedades
+  físico-químicas, toxicidade e ensaios de degradação/adsorção do **produto** — nada sobre fim de vida
+  útil.
+- **Não autoriza dizer que a norma regula comércio ou varejo:** o objeto é o protocolo de dossiê.
+- **Não autoriza citar o número da Portaria a partir da fonte:** ele não consta do extrato; a numeração
+  vem de índice oficial externo.
 
 ## Declaração de uso de IA
 

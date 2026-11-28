@@ -15,7 +15,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/pdf/uftm-scharfenberg-cb-cobre-boro.pdf"
+hash_sha256: "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8"
+fonte_bytes: 2356041
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -28,7 +32,7 @@ nota_de_retificacao: >
 > **Em uma frase.** A fonte que faltava ao capítulo: uma dissertação de mestrado que tratou
 > bambu com **ácido bórico + sulfato de cobre (CB)** e testou o que o **descarte** faz — as
 > soluções se mostraram **muito fitotóxicas** até a diluição de **1/10**, com **índice de
-> germinação menor que o do Roundup**, e **pH 1,28** na concentração de uso.
+> germinação menor que a do Roundup** — comparação de terceiro, ver §2 — e **pH 1,28** na concentração de uso.
 
 ---
 
@@ -76,7 +80,7 @@ procurava e não tinha.
 *(O autor cita Santos et al. 2019 para os dados do glifosato: 90% de germinação absoluta na
 maior concentração, sem diluição.)*
 
-**Mesma semente, mesma métrica, mesmo laboratório: o descarte do tratamento é mais fitotóxico
+**Mesma semente e mesma métrica — mas não o mesmo experimento: o descarte do tratamento aparece como mais fitotóxico
 que um herbicida comercial.**
 
 ---
@@ -151,6 +155,19 @@ de argumento em medição: *a água que sobra do tratamento de bambu com cobre e
 germinação e o crescimento de raiz numa diluição em que um herbicida comercial não inibe.*
 
 ---
+
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o descarte é "mais fitotóxico que um herbicida" em igualdade de condições.**
+  A comparação com o Roundup é de **Santos et al. (2019)** — outro experimento, outra bancada. O autor
+  não testou glifosato no mesmo ensaio.
+- **Não autoriza extrapolar de sementes de alface para solo, água ou risco regulatório.** O próprio autor
+  diz que os resultados não permitiram relacionar pH e índice de germinação (p. 68), e o efluente foi
+  aplicado sobre papel, não em solo.
+- **Não autoriza tratar o CCB 3% como tratamento aplicado ao bambu neste estudo.** O CCB aparece só nas
+  tabelas de fitotoxicidade; os grupos de degradação biológica são N, CB1, CB2 e O.
+- **Não autoriza afirmar eficácia comprovada do CB:** o autor conclui "potencial eficácia" e "exigindo
+  mais testes".
 
 ## Autoria, assistência e responsabilidade
 

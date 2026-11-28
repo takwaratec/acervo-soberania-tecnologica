@@ -15,7 +15,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11c/2025_ufsm_ciencia_florestal_cca_moiroes_solo.pdf"
+hash_sha256: "e8a6467d6f1b286da71ffc0d91b75211b1efa9df0879793047a291764cae9f7a"
+fonte_bytes: 1116265
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -65,7 +69,9 @@ descreve: o preservativo não fica na peça, ele migra.
 
 - **−55,0% na madeira:** em pouco menos de dois anos e meio de campo, o moirão perdeu mais da
   metade do arsênio que tinha.
-- **+129,2% no solo:** o que saiu da madeira foi para o solo em volta. Mais que dobrou.
+- **+129,2% no solo:** a concentração de arsênio no solo sob o moirão mais que dobrou. A fonte fala
+  de relação direta entre os compartimentos (p. 11), **não de balanço de massa**: não mede transporte
+  nem fecha a conta do arsênio que saiu da madeira.
 - **32,3% acima do limite:** o solo ficou acima do **valor máximo de investigação** que a
   Resolução CONAMA 420/2009 fixa para área agrícola — ou seja, acima do ponto em que a norma
   manda investigar se há risco.
@@ -100,6 +106,20 @@ migrar antes de a peça virar resíduo.
   precisar de adjetivo. O número fala.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o arsênio "foi para o solo" como balanço de massa.** A fonte mede
+  concentração a 5 cm e sob o moirão e afirma relação direta (p. 11); não mede transporte.
+- **Não autoriza extrapolar para água subterrânea.** O próprio artigo declara a água subterrânea como
+  pendência de investigação (p. 13).
+- **Não autoriza generalizar por solo, clima ou bioma.** Cinco moirões em um sítio, em Latossolo
+  Vermelho distrófico argiloso — e a retenção dos metais depende da argila.
+- **Não autoriza transportar a conclusão para CCB ou CB.** O artigo é sobre **CCA-C**; a menção a CCB é
+  resultado de terceiro (Jankowsky e Takeshita, 2011).
+- **Não autoriza dizer que o solo ficou acima do limite legal.** O valor de investigação da CONAMA 420 é
+  parâmetro de referência, e o texto da fonte é autoconflitante quanto ao teor de cobre (142,7 mg/kg
+  na p. 8; 147,0 na Tabela 1) — a divergência é da fonte e fica registrada.
 
 ## Declaração de uso de IA
 

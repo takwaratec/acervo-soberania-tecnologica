@@ -12,7 +12,11 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11c/1989_pi292_preservativos_registro.pdf"
+hash_sha256: "a7d085cd9bd0bdd85d17a72ccc4c2bf17bdf18c7858b4b1ffb8bfc1c2cbd23cb"
+fonte_bytes: 103925
+hash_verificado_em: "2026-11-28"
+
 ---
 
 > **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
@@ -132,6 +136,18 @@ as obrigações gerais não a distinguem, e a norma específica registra a empre
   responde" — para a **usina**. Para o resíduo doméstico, não há resposta nesta norma.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que a Portaria regula o uso doméstico.** O art. 4º apenas **dispensa do registro**
+  os preservativos para "experimentação e uso domissanitário" — dispensa não é regulação, e
+  "domissanitário" não é definido.
+- **Não autoriza dizer que proíbe o banho caseiro.** A palavra proibição não aparece; a norma cria
+  obrigação de registro.
+- **Não autoriza conclusão sobre destinação de resíduo:** "resíduo" não ocorre nenhuma vez no texto
+  integral (p. 1–4).
+- **Não autoriza padrão de qualidade de tratamento.** O art. 12 remete às Normas Brasileiras do Conmetro
+  e o art. 5º exige comprovação de eficiência, mas nenhum índice de penetração ou retenção é fixado.
 
 ## Declaração de uso de IA
 

@@ -45,7 +45,8 @@
   "scripts/s11d_fichas.py",
   "scripts/s11e_gate_leitura.py",
   "scripts/s11e_leitura_integral.py",
-  "scripts/s11e_sintese.py"
+  "scripts/s11e_sintese.py",
+  "scripts/gate_boro/**"
  ],
  "nome_humano": "Bambu Science",
  "aberta_por": "FABIO_SOBERANO",
@@ -267,9 +268,10 @@
     "scripts/s11d_fichas.py",
     "scripts/s11e_gate_leitura.py",
     "scripts/s11e_leitura_integral.py",
-    "scripts/s11e_sintese.py"
+    "scripts/s11e_sintese.py",
+    "scripts/gate_boro/**"
    ],
-   "nota": "erro meu de edicao: ao tirar o curinga eu removei tambem os caminhos de gaveta e deixei so governanca/ e scripts/. A lista voltou com os 12 caminhos de gaveta + 6 de governanca + 17 scripts literais. O A9 nao expande glob de nome de arquivo; curinga so vale como <dir>/**."
+   "nota": "erro meu de edicao: ao tirar o curinga eu removei tambem os caminhos de gaveta e deixei so governanca/ e scripts/. A lista voltou com os 12 caminhos de gaveta + 6 de governanca + 17 scripts literais. O A9 nao expande glob de nome de arquivo; curinga so vale como <dir>/**. | 2026-11-28: acrescentado scripts/gate_boro/** — o gate comexstat veio junto com o artigo do boro (#131 assumido)."
   }
  ],
  "gavetas_irmas": {
