@@ -1,452 +1,487 @@
 {
-  "obra": "bastos-2023-athis",
-  "titulo": "Moradia adequada e promoção de saúde através da ATHIS: reflexões a partir de uma experiência na Vila Brandina, Campinas-SP",
-  "autoria": "Bastos, Isabela de Oliveira",
-  "ano": 2023,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação Stricto Sensu em Arquitetura e Urbanismo (POSURB-ARQ), Centro de Ciências Exatas, Ambientais e de Tecnologia, Pontifícia Universidade Católica de Campinas (PUC-Campinas) — mestrado",
-  "doi_ou_url": null,
-  "tese": "A ATHIS (Assistência Técnica para Habitação de Interesse Social, prevista na Lei 11.888/2008) pode melhorar moradias e reduzir riscos à saúde, mas, quando reduzida à elaboração de projetos sem recursos para obras, acompanhamento de execução, regularização fundiária e intervenção urbanística, produz resultados pontuais e limitados, que não revertem a inadequação habitacional nem promovem saúde em escala.",
-  "objetivo": "Discutir os limites e as potencialidades da ATHIS para enfrentar, de forma articulada, o problema habitacional brasileiro e suas consequências sobre a saúde, tomando como estudo de caso o projeto “Mãos e Coração para mudar meu Caminho”, financiado pelo CAU/SP na Vila Brandina, em Campinas-SP.",
-  "metodo": "Revisão de literatura sobre a formação do problema habitacional brasileiro, os conceitos de moradia adequada e de saúde e a trajetória da assistência e assessoria técnica no país, combinada com um estudo de caso qualitativo conduzido por observação participante: a autora integrou a equipe de 30 arquitetos do projeto, entre abril de 2021 e novembro de 2022 (cerca de 19 meses). Complementou com análise documental (editais, relatórios, projetos, fotografias, vídeos), dois questionários estruturados aplicados por Microsoft Forms (equipe de arquitetos e famílias), entrevistas semiestruturadas com a coordenadora, funcionários da creche e liderança comunitária, e mapeamentos em ArcGIS. Os dados das moradias foram sistematizados em fichas de caracterização por família, com contagem de problemas de inadequação.",
-  "corpus_da_obra": "O projeto de ATHIS “Mãos e Coração para mudar meu Caminho” (Edital 006/2020 do CAU/SP), executado na Vila Brandina (Núcleos I e II), Campinas-SP, junto à creche Espaço Infantil Corrente do Bem; 58 famílias atendidas por 30 arquitetos; 57 Questionários de Prospecção aplicados pela equipe de arquitetos (totais ou parciais); 17 respostas ao questionário da pesquisa entre as famílias e 12 entre os 31 profissionais envolvidos; 47 casas com fotografias internas e 44 projetos executivos analisados; entrevistas com a coordenadora do projeto, funcionários da creche, a técnica da Prefeitura e o líder comunitário Tião Mineiro; dados secundários da Fundação João Pinheiro, IBGE, CAU/BR, CAU/SP, SNIS, Ministério do Desenvolvimento Regional e Plano Municipal de Habitação de Campinas.",
-  "achados_quantitativos": [
-    {
-      "claim": "O Brasil tinha, segundo dados citados pela obra, déficit habitacional de 5,8 milhões de domicílios e 24,8 milhões de moradias inadequadas, afetando cerca de 92 milhões de brasileiros.",
-      "unidade_id": "bastos-2023-athis:u0016",
-      "pagina": 9,
-      "valor": "5,8mi",
-      "variavel": "déficit habitacional brasileiro",
-      "unidade_de_medida": "milhões de domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "A Fundação João Pinheiro (FJP, 2021) contabilizou 30.770.660 habitações precárias e/ou inadequadas no país.",
-      "unidade_id": "bastos-2023-athis:u0024",
-      "pagina": 25,
-      "valor": "30.770.660",
-      "variavel": "habitações precárias e/ou inadequadas",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Adotando a média de 3,0 moradores por domicílio, a inadequação habitacional atingiria ao menos 92,3 milhões de pessoas, mais de 43% da população brasileira.",
-      "unidade_id": "bastos-2023-athis:u0025",
-      "pagina": 25,
-      "valor": "92,3 milhões",
-      "variavel": "população afetada pela inadequação habitacional",
-      "unidade_de_medida": "pessoas",
-      "denominador": "população brasileira (mais de 43%)"
-    },
-    {
-      "claim": "O projeto de ATHIS estudado contratou 30 arquitetos urbanistas, que atenderam 58 famílias na Vila Brandina.",
-      "unidade_id": "bastos-2023-athis:u0031",
-      "pagina": 26,
-      "valor": "30",
-      "variavel": "arquitetos contratados para o projeto de ATHIS",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa Minha Casa Minha Vida (PMCMV), vigente de 2009 a 2019, construiu quase 5 milhões de unidades habitacionais em dez anos, sem prever qualificação das moradias existentes.",
-      "unidade_id": "bastos-2023-athis:u0072",
-      "pagina": 41,
-      "valor": "5 milhões",
-      "variavel": "unidades habitacionais construídas pelo PMCMV",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "No orçamento federal de 2022, o Ministério do Desenvolvimento Regional previa apenas R$ 100.000 para “Apoio a Melhorias Habitacionais”, montante que representa 0,0036% das despesas previstas.",
-      "unidade_id": "bastos-2023-athis:u0076",
-      "pagina": 42,
-      "valor": "R$100.000",
-      "variavel": "despesa federal prevista para apoio a melhorias habitacionais em 2022",
-      "unidade_de_medida": "R$",
-      "denominador": "despesas previstas do MDR (0,0036%)"
-    },
-    {
-      "claim": "O ônus excessivo com aluguel urbano respondia por 3.035.739 domicílios, isto é, 51,65% do déficit habitacional brasileiro.",
-      "unidade_id": "bastos-2023-athis:u0102",
-      "pagina": 48,
-      "valor": "3.035.739",
-      "variavel": "domicílios em ônus excessivo com aluguel urbano",
-      "unidade_de_medida": "domicílios",
-      "denominador": "déficit habitacional total (51,65%)"
-    },
-    {
-      "claim": "Havia 1.482.585 domicílios classificados como precários no Brasil, o equivalente a 25,2% do déficit habitacional.",
-      "unidade_id": "bastos-2023-athis:u0110",
-      "pagina": 50,
-      "valor": "1.482.585",
-      "variavel": "domicílios precários",
-      "unidade_de_medida": "domicílios",
-      "denominador": "déficit habitacional total (25,2%)"
-    },
-    {
-      "claim": "Mais de 60% das famílias que vivem em domicílios inadequados têm renda de até 3 salários mínimos.",
-      "unidade_id": "bastos-2023-athis:u0133",
-      "pagina": 56,
-      "valor": "mais de 60%",
-      "variavel": "famílias com renda até 3 salários mínimos entre as que vivem em domicílios inadequados",
-      "unidade_de_medida": "% das famílias",
-      "denominador": "famílias em domicílios inadequados"
-    },
-    {
-      "claim": "O abastecimento de água inadequado atingia 10.725.833 domicílios, 17,2% do estoque habitacional urbano brasileiro.",
-      "unidade_id": "bastos-2023-athis:u0137",
-      "pagina": 57,
-      "valor": "10.725.833",
-      "variavel": "domicílios com abastecimento de água inadequado",
-      "unidade_de_medida": "domicílios",
-      "denominador": "estoque habitacional urbano (17,2%)"
-    },
-    {
-      "claim": "As carências edilícias (problemas internos da unidade, como armazenamento de água, cômodos usados como dormitório e material da cobertura) afetavam 11.246.366 domicílios, 18% das moradias urbanas.",
-      "unidade_id": "bastos-2023-athis:u0173",
-      "pagina": 69,
-      "valor": "11.246.366",
-      "variavel": "domicílios com carências edilícias",
-      "unidade_de_medida": "domicílios",
-      "denominador": "moradias urbanas (18%)"
-    },
-    {
-      "claim": "Pesquisa Datafolha de 2022 mostrou que 18% das pessoas que construíram contrataram arquiteto ou engenheiro, pequeno aumento em relação a 2015.",
-      "unidade_id": "bastos-2023-athis:u0268",
-      "pagina": 101,
-      "valor": "18%",
-      "variavel": "pessoas que construíram e contrataram arquiteto ou engenheiro",
-      "unidade_de_medida": "%",
-      "denominador": "pessoas que construíram"
-    },
-    {
-      "claim": "O CAU/SP reunia 90 mil arquitetos urbanistas e 12 mil pessoas jurídicas, respectivamente 41,4% e 44,9% do total nacional.",
-      "unidade_id": "bastos-2023-athis:u0291",
-      "pagina": 107,
-      "valor": "90 mil",
-      "variavel": "arquitetos urbanistas inscritos no CAU/SP",
-      "unidade_de_medida": "profissionais",
-      "denominador": "total nacional do CAU (41,4%)"
-    },
-    {
-      "claim": "O Edital 006/2020 do CAU/SP, que financiou o projeto estudado, foi o que mais aportou recursos: R$ 6,09 milhões para 16 propostas selecionadas.",
-      "unidade_id": "bastos-2023-athis:u0292",
-      "pagina": 107,
-      "valor": "R$6.09mi",
-      "variavel": "recursos aportados pelo Edital 006/2020 do CAU/SP",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "Campinas tinha população estimada de 1.223.237 habitantes e área de 801 km², sendo a cidade polo de uma região metropolitana de 20 municípios.",
-      "unidade_id": "bastos-2023-athis:u0310",
-      "pagina": 114,
-      "valor": "1.223.237",
-      "variavel": "população estimada de Campinas (IBGE, 2021)",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "O orçamento municipal de Campinas para 2022 destinou R$ 44.699.519,00 à Secretaria de Habitação (SEHAB), o que corresponde a apenas 0,81% da previsão orçamentária.",
-      "unidade_id": "bastos-2023-athis:u0328",
-      "pagina": 120,
-      "valor": "R$44.699.519,00",
-      "variavel": "orçamento municipal destinado à SEHAB em 2022",
-      "unidade_de_medida": "R$",
-      "denominador": "previsão orçamentária municipal (0,81%)"
-    },
-    {
-      "claim": "Apesar de ter IDH de 0,805 e alto PIB per capita, 13,2% da população de Campinas vivia em áreas de vulnerabilidade alta ou muito alta (SEADE, 2010).",
-      "unidade_id": "bastos-2023-athis:u0330",
-      "pagina": 120,
-      "valor": "13,2%",
-      "variavel": "população campineira em áreas de vulnerabilidade alta ou muito alta",
-      "unidade_de_medida": "%",
-      "denominador": "população de Campinas"
-    },
-    {
-      "claim": "O Plano Municipal de Habitação de 2011 indicava remoção e reassentamento de pelo menos 18 domicílios no Núcleo I da Vila Brandina, intervenção que nunca foi realizada.",
-      "unidade_id": "bastos-2023-athis:u0351",
-      "pagina": 128,
-      "valor": "18",
-      "variavel": "domicílios previstos para remoção e reassentamento no Núcleo I",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "A estimativa da autora para 2022 aponta salto de 438 para 816 domicílios (87,5%) e de 2.040 para 3.507 moradores (71,9%) na Vila Brandina, sem expansão horizontal da área ocupada.",
-      "unidade_id": "bastos-2023-athis:u0357",
-      "pagina": 130,
-      "valor": "816",
-      "variavel": "domicílios nos dois núcleos da Vila Brandina (contra 438 em 2012)",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Os lotes do Núcleo I da Vila Brandina têm área média de 103,81 m² e testada média de 9,46 m, distribuídos em 23 quadras e 381 lotes.",
-      "unidade_id": "bastos-2023-athis:u0358",
-      "pagina": 130,
-      "valor": "103,81m²",
-      "variavel": "área média dos lotes do Núcleo I",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "Dos 421 lotes da Vila Brandina, cerca de 301 (71,5%) abrigavam mais de um domicílio, indicando forte adensamento por fracionamento de lotes.",
-      "unidade_id": "bastos-2023-athis:u0400",
-      "pagina": 147,
-      "valor": "301",
-      "variavel": "lotes com mais de um domicílio",
-      "unidade_de_medida": "lotes",
-      "denominador": "421 lotes (71,5%)"
-    },
-    {
-      "claim": "A creche Espaço Infantil Corrente do Bem atendia 79 crianças em 2021, e as famílias de todas foram convidadas a participar do projeto.",
-      "unidade_id": "bastos-2023-athis:u0414",
-      "pagina": 151,
-      "valor": "79",
-      "variavel": "crianças atendidas pela creche em 2021",
-      "unidade_de_medida": "crianças",
-      "denominador": null
-    },
-    {
-      "claim": "A observação participante da pesquisa durou cerca de 19 meses, de abril de 2021 a novembro de 2022.",
-      "unidade_id": "bastos-2023-athis:u0429",
-      "pagina": 157,
-      "valor": "19 meses",
-      "variavel": "duração do processo de observação participante",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    },
-    {
-      "claim": "Dos 31 profissionais envolvidos no projeto, apenas 12 responderam ao questionário da pesquisa; entre as 58 famílias, apenas 17 responderam.",
-      "unidade_id": "bastos-2023-athis:u0435",
-      "pagina": 159,
-      "valor": "17",
-      "variavel": "famílias que responderam ao questionário da pesquisa",
-      "unidade_de_medida": "famílias",
-      "denominador": "58 famílias atendidas"
-    },
-    {
-      "claim": "As 58 famílias atendidas somavam 241 pessoas, média de 4,15 moradores por domicílio.",
-      "unidade_id": "bastos-2023-athis:u0439",
-      "pagina": 160,
-      "valor": "4,15",
-      "variavel": "média de moradores por domicílio entre as famílias atendidas",
-      "unidade_de_medida": "moradores por domicílio",
-      "denominador": null
-    },
-    {
-      "claim": "Entre as famílias com informação disponível, 59% relataram ao menos um problema de saúde, predominando doenças respiratórias e alguns casos de trauma por acidentes domésticos.",
-      "unidade_id": "bastos-2023-athis:u0447",
-      "pagina": 162,
-      "valor": "59%",
-      "variavel": "famílias que relataram ao menos um problema de saúde",
-      "unidade_de_medida": "% das famílias",
-      "denominador": "famílias com informação sobre saúde"
-    },
-    {
-      "claim": "A pesquisa teve acesso a fotografias internas de 47 casas e a 44 projetos executivos das 58 famílias atendidas.",
-      "unidade_id": "bastos-2023-athis:u0487",
-      "pagina": 172,
-      "valor": "44",
-      "variavel": "projetos executivos acessados pela pesquisa",
-      "unidade_de_medida": "projetos",
-      "denominador": "58 famílias atendidas"
-    },
-    {
-      "claim": "As 58 famílias atendidas representavam somente 5,84% do total de famílias estimado para a Vila Brandina.",
-      "unidade_id": "bastos-2023-athis:u0488",
-      "pagina": 173,
-      "valor": "5,84%",
-      "variavel": "famílias da comunidade atendidas pelo projeto",
-      "unidade_de_medida": "%",
-      "denominador": "total de famílias estimado para a comunidade"
-    },
-    {
-      "claim": "Entre as famílias atendidas, 45% viviam de aluguel e 5% em imóveis cedidos.",
-      "unidade_id": "bastos-2023-athis:u0506",
-      "pagina": 182,
-      "valor": "45%",
-      "variavel": "famílias que vivem em imóvel alugado",
-      "unidade_de_medida": "% das famílias",
-      "denominador": "famílias atendidas"
-    },
-    {
-      "claim": "Na análise das casas, 48% das moradias eram moderadamente adequadas (1 a 5 problemas) e 47% estavam em situação mais grave, com 6 a 18 problemas de inadequação.",
-      "unidade_id": "bastos-2023-athis:u0508",
-      "pagina": 183,
-      "valor": "47%",
-      "variavel": "moradias com 6 a 18 problemas de inadequação",
-      "unidade_de_medida": "% das moradias",
-      "denominador": "moradias analisadas"
-    },
-    {
-      "claim": "A área média dos domicílios atendidos era de 60,2 m²; a maior casa tinha 189 m² e a menor, 21,6 m².",
-      "unidade_id": "bastos-2023-athis:u0521",
-      "pagina": 190,
-      "valor": "60,2m²",
-      "variavel": "área média dos domicílios das famílias atendidas",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "Umidade ou infiltração foi verificada em 28 casas e mofo em 20 domicílios.",
-      "unidade_id": "bastos-2023-athis:u0527",
-      "pagina": 193,
-      "valor": "28",
-      "variavel": "moradias com umidade ou infiltração",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "Trincas, fissuras, rachaduras e outras questões estruturais estavam presentes em 16 moradias.",
-      "unidade_id": "bastos-2023-athis:u0532",
-      "pagina": 195,
-      "valor": "16",
-      "variavel": "moradias com trincas, fissuras ou rachaduras",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "Das 17 famílias que responderam ao questionário, 16 afirmaram não ter recursos próprios para executar as obras propostas.",
-      "unidade_id": "bastos-2023-athis:u0569",
-      "pagina": 208,
-      "valor": "16",
-      "variavel": "famílias sem recursos próprios para as obras",
-      "unidade_de_medida": "famílias",
-      "denominador": "17 famílias respondentes"
-    },
-    {
-      "claim": "O prazo de execução do projeto era de 5 meses, com cerca de 3 semanas destinadas à etapa de diagnóstico das moradias.",
-      "unidade_id": "bastos-2023-athis:u0570",
-      "pagina": 208,
-      "valor": "5 meses",
-      "variavel": "prazo do projeto de ATHIS",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A obra trata a ATHIS como uma promessa do CAU — arquitetos como “médicos da habitação” — e confronta esse discurso com o que a prática do projeto estudado efetivamente entregou.",
-      "unidade_id": "bastos-2023-athis:u0576",
-      "pagina": 211
-    },
-    {
-      "claim": "Pequenas melhorias “da porta para dentro” melhoram o cotidiano e a autoestima, mas não produzem moradia, comunidade e cidade saudáveis; a autora compara essas intervenções a tratar um câncer com analgésico.",
-      "unidade_id": "bastos-2023-athis:u0584",
-      "pagina": 213
-    },
-    {
-      "claim": "Como o projeto alcançou pouco mais de 5% da comunidade, suas propostas ficaram limitadas e as moradias permaneceram em parte das condições de precariedade que não puderam ser resolvidas.",
-      "unidade_id": "bastos-2023-athis:u0552",
-      "pagina": 204
-    },
-    {
-      "claim": "A regularização fundiária, embora integre o escopo legal da ATHIS e seja elemento de inadequação habitacional, não foi considerada no projeto da Vila Brandina, e a prática financiada pelo CAU dificilmente a resolve sem parceria com o poder público.",
-      "unidade_id": "bastos-2023-athis:u0564",
-      "pagina": 207
-    },
-    {
-      "claim": "A iniciativa não partiu das famílias nem de associação de moradores, mas de uma arquiteta em diálogo com uma organização social, contrariando a participação da população preconizada pela Lei 11.888/2008.",
-      "unidade_id": "bastos-2023-athis:u0452",
-      "pagina": 163
-    },
-    {
-      "claim": "As famílias que aceitaram participar foram mais passivas do que ativas no processo, apesar das reuniões realizadas entre as etapas.",
-      "unidade_id": "bastos-2023-athis:u0550",
-      "pagina": 203
-    },
-    {
-      "claim": "O edital financiou apenas o trabalho técnico de projeto, sem recursos para obras nem para acompanhamento da execução, o que gerou expectativas nas famílias e tende a manter os projetos no papel.",
-      "unidade_id": "bastos-2023-athis:u0566",
-      "pagina": 207
-    },
-    {
-      "claim": "Questões estruturais e de posse da terra foram definidas como fora da alçada do projeto, que previa apenas intervenções pontuais sem mexer na estrutura preexistente — ainda que a estrutura tenha sido preocupação recorrente dos profissionais.",
-      "unidade_id": "bastos-2023-athis:u0474",
-      "pagina": 169
-    },
-    {
-      "claim": "A maioria dos arquitetos da equipe era recém-formada e nenhum tinha experiência prévia em ATHIS; 9 dos 13 respondentes declararam não conhecer patologias de moradias autoconstruídas nem suas correções.",
-      "unidade_id": "bastos-2023-athis:u0458",
-      "pagina": 165
-    },
-    {
-      "claim": "A formação em arquitetura prepara melhor o profissional para a cidade formal e para o mercado de alto padrão do que para a ATHIS, o que contribui para a ineficácia das iniciativas.",
-      "unidade_id": "bastos-2023-athis:u0586",
-      "pagina": 213
-    },
-    {
-      "claim": "A ATHIS não resolve todos os problemas de inadequação: há situações em que remover moradias e famílias é necessário para garantir segurança e saúde, como no adensamento excessivo e em problemas estruturais graves.",
-      "unidade_id": "bastos-2023-athis:u0589",
-      "pagina": 214
-    },
-    {
-      "claim": "O modelo “uma casa, uma família, um arquiteto” é considerado menos adequado que uma política pública contínua e articulada, por ser lento e pontual.",
-      "unidade_id": "bastos-2023-athis:u0590",
-      "pagina": 214
-    },
-    {
-      "claim": "A comunidade quase dobrou de tamanho em uma década sem expandir sua área, o que evidencia adensamento por fracionamento de lotes e construção sem assistência técnica.",
-      "unidade_id": "bastos-2023-athis:u0357",
-      "pagina": 130
-    },
-    {
-      "claim": "Após quase 60 anos de existência, os moradores da Vila Brandina seguem sem titulação de seus imóveis, o que produz insegurança, sensação de não serem cidadãos plenos e medo de despejo.",
-      "unidade_id": "bastos-2023-athis:u0397",
-      "pagina": 146
-    },
-    {
-      "claim": "Há casas grandes na Vila Brandina — a maior com 189 m² e três pavimentos — que, ainda assim, são inadequadas, sobretudo por problemas de iluminação e ventilação naturais.",
-      "unidade_id": "bastos-2023-athis:u0521",
-      "pagina": 190
-    },
-    {
-      "claim": "Três famílias relataram acidentes domésticos, incluindo quedas de escada por ausência de guarda-corpo e degraus irregulares e uma fratura de tíbia de uma criança.",
-      "unidade_id": "bastos-2023-athis:u0533",
-      "pagina": 195
-    },
-    {
-      "claim": "Mesmo após quase 60 anos de existência e de estar consolidada, a comunidade ainda apresenta problemas habitacionais complexos, o que sinaliza a urgência de intervenção do poder público.",
-      "unidade_id": "bastos-2023-athis:u0570",
-      "pagina": 208
-    },
-    {
-      "claim": "O CAU se posicionou, poucas semanas após a declaração de pandemia pela OMS, em defesa do papel da arquitetura e do urbanismo na saúde pública e reivindicou uma política de Estado em ATHIS nos moldes do SUS.",
-      "unidade_id": "bastos-2023-athis:u0277",
-      "pagina": 103
-    },
-    {
-      "claim": "Entregar apenas projetos, sem obra nem acompanhamento técnico, tende a gerar frustração e pode consolidar a precariedade, produzindo efeito contrário ao pretendido.",
-      "unidade_id": "bastos-2023-athis:u0582",
-      "pagina": 212
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "Adesão baixa aos instrumentos de pesquisa: 12 respostas entre 31 profissionais e 17 entre 58 famílias, o que limitou a percepção de novos detalhes.",
-    "A autora acompanhou diretamente apenas duas famílias; o restante do material veio de colegas, relatórios, fotografias e projetos, com lacunas de informação.",
-    "Nem todos os arquitetos aplicaram integralmente o Questionário de Prospecção às famílias.",
-    "Os dados de saúde são autorreferidos pelas famílias e, em vários casos, não foi possível estabelecer relação direta entre a condição da moradia e a doença relatada.",
-    "Os dados oficiais sobre domicílios e moradores da Vila Brandina eram desatualizados e divergentes, o que levou a uma estimativa própria por imagens de satélite e verificação in loco.",
-    "O projeto não dispunha de recursos para executar obras nem para acompanhar a execução, e questões estruturais e fundiárias ficaram fora de seu escopo.",
-    "Não houve retorno dos membros do CAU/SP às entrevistas solicitadas.",
-    "Para alguns casos não houve acesso a fotografias ou ao projeto elaborado, o que impediu avaliar todas as situações.",
-    "Trata-se de um estudo de caso único, cujas conclusões não são estatisticamente generalizáveis."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Que a ATHIS, ou este projeto em particular, promoveu ou melhorou a saúde dos moradores: a obra discute potencial e riscos, mas não mede desfechos de saúde nem compara antes e depois.",
-    "Que a condição da moradia causou esta ou aquela doença nas famílias atendidas: a obra declara que, em vários casos, não foi possível estabelecer relação direta.",
-    "Que os projetos elaborados foram executados: o edital não previa recursos para obras, e 16 das 17 famílias respondentes afirmaram não ter recursos próprios.",
-    "Que os 5,84% de famílias atendidas, ou os 58 casos, representam a Vila Brandina, as favelas de Campinas ou as favelas brasileiras.",
-    "Que a Vila Brandina é típica ou representativa do país, ainda que a autora a considere emblemática para Campinas.",
-    "Que o déficit habitacional de 5,8 milhões de domicílios e os demais números nacionais são medições da obra: são dados secundários da Fundação João Pinheiro e de outras fontes, referentes a anos específicos.",
-    "Que o CAU/SP é o único ou o principal executor de ATHIS no Brasil: a obra trata de um edital específico e de um projeto entre vários.",
-    "Que a Lei 11.888/2008 garante acesso efetivo à assistência técnica: a obra mostra que a lei é pouco aplicada e não se converteu em política nacional."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "A dissertação tem a ATHIS como objeto central: reconstrói sua trajetória, analisa o financiamento pelo sistema CAU e examina um projeto de assistência técnica em favela consolidada, articulando moradia adequada, saúde e limites da prática profissional."
+ "obra": "bastos-2023-athis",
+ "titulo": "Moradia adequada e promoção de saúde através da ATHIS: reflexões a partir de uma experiência na Vila Brandina, Campinas-SP",
+ "autoria": "Bastos, Isabela de Oliveira",
+ "ano": 2023,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação Stricto Sensu em Arquitetura e Urbanismo (POSURB-ARQ), Centro de Ciências Exatas, Ambientais e de Tecnologia, Pontifícia Universidade Católica de Campinas (PUC-Campinas) — mestrado",
+ "doi_ou_url": null,
+ "tese": "A ATHIS (Assistência Técnica para Habitação de Interesse Social, prevista na Lei 11.888/2008) pode melhorar moradias e reduzir riscos à saúde, mas, quando reduzida à elaboração de projetos sem recursos para obras, acompanhamento de execução, regularização fundiária e intervenção urbanística, produz resultados pontuais e limitados, que não revertem a inadequação habitacional nem promovem saúde em escala.",
+ "objetivo": "Discutir os limites e as potencialidades da ATHIS para enfrentar, de forma articulada, o problema habitacional brasileiro e suas consequências sobre a saúde, tomando como estudo de caso o projeto “Mãos e Coração para mudar meu Caminho”, financiado pelo CAU/SP na Vila Brandina, em Campinas-SP.",
+ "metodo": "Revisão de literatura sobre a formação do problema habitacional brasileiro, os conceitos de moradia adequada e de saúde e a trajetória da assistência e assessoria técnica no país, combinada com um estudo de caso qualitativo conduzido por observação participante: a autora integrou a equipe de 30 arquitetos do projeto, entre abril de 2021 e novembro de 2022 (cerca de 19 meses). Complementou com análise documental (editais, relatórios, projetos, fotografias, vídeos), dois questionários estruturados aplicados por Microsoft Forms (equipe de arquitetos e famílias), entrevistas semiestruturadas com a coordenadora, funcionários da creche e liderança comunitária, e mapeamentos em ArcGIS. Os dados das moradias foram sistematizados em fichas de caracterização por família, com contagem de problemas de inadequação.",
+ "corpus_da_obra": "O projeto de ATHIS “Mãos e Coração para mudar meu Caminho” (Edital 006/2020 do CAU/SP), executado na Vila Brandina (Núcleos I e II), Campinas-SP, junto à creche Espaço Infantil Corrente do Bem; 58 famílias atendidas por 30 arquitetos; 57 Questionários de Prospecção aplicados pela equipe de arquitetos (totais ou parciais); 17 respostas ao questionário da pesquisa entre as famílias e 12 entre os 31 profissionais envolvidos; 47 casas com fotografias internas e 44 projetos executivos analisados; entrevistas com a coordenadora do projeto, funcionários da creche, a técnica da Prefeitura e o líder comunitário Tião Mineiro; dados secundários da Fundação João Pinheiro, IBGE, CAU/BR, CAU/SP, SNIS, Ministério do Desenvolvimento Regional e Plano Municipal de Habitação de Campinas.",
+ "achados_quantitativos": [
+  {
+   "claim": "O Brasil tinha, segundo dados citados pela obra, déficit habitacional de 5,8 milhões de domicílios e 24,8 milhões de moradias inadequadas, afetando cerca de 92 milhões de brasileiros.",
+   "unidade_id": "bastos-2023-athis:u0016",
+   "pagina": 9,
+   "valor": "5,8mi",
+   "variavel": "déficit habitacional brasileiro",
+   "unidade_de_medida": "milhões de domicílios",
+   "denominador": null,
+   "denominador_literal": "O Brasil, a despeito das iniciativas públicas e privadas em habitação ao longo da história recente, apresenta um déficit habitacional de 5,8mi, além de 24,8mi de moradias inadequadas."
+  },
+  {
+   "claim": "A Fundação João Pinheiro (FJP, 2021) contabilizou 30.770.660 habitações precárias e/ou inadequadas no país.",
+   "unidade_id": "bastos-2023-athis:u0024",
+   "pagina": 25,
+   "valor": "30.770.660",
+   "variavel": "habitações precárias e/ou inadequadas",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "A Fundação João Pinheiro (FJP, 2021a,b) atesta que existem 30.770.660 de habitações precárias e/ou inadequadas no país, as quais podem acarretar variados riscos à saúde de seus moradores."
+  },
+  {
+   "claim": "Adotando a média de 3,0 moradores por domicílio, a inadequação habitacional atingiria ao menos 92,3 milhões de pessoas, mais de 43% da população brasileira.",
+   "unidade_id": "bastos-2023-athis:u0025",
+   "pagina": 25,
+   "valor": "92,3 milhões",
+   "variavel": "população afetada pela inadequação habitacional",
+   "unidade_de_medida": "pessoas",
+   "denominador": "população brasileira (mais de 43%)",
+   "denominador_literal": "Adotando-se a média de 3,0 moradores por domicílio, seriam ao menos 92,3 milhões de pessoas afetadas, o que representa mais de 43% da população."
+  },
+  {
+   "claim": "O projeto de ATHIS estudado contratou 30 arquitetos urbanistas, que atenderam 58 famílias na Vila Brandina.",
+   "unidade_id": "bastos-2023-athis:u0031",
+   "pagina": 26,
+   "valor": "30",
+   "variavel": "arquitetos contratados para o projeto de ATHIS",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "Para tanto, conforme regra do edital, foram contratados 30 arquitetos urbanistas, os quais atenderam a 58 famílias."
+  },
+  {
+   "claim": "O Programa Minha Casa Minha Vida (PMCMV), vigente de 2009 a 2019, construiu quase 5 milhões de unidades habitacionais em dez anos, sem prever qualificação das moradias existentes.",
+   "unidade_id": "bastos-2023-athis:u0072",
+   "pagina": 41,
+   "valor": "5 milhões",
+   "variavel": "unidades habitacionais construídas pelo PMCMV",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "Apesar das quase 5 milhões de unidades construídas em 10 anos de existência (Antunes, 2020), o déficit habitacional permanece, ao passo que se avolumam as críticas ao programa, inclusive no que tange à geração de novos riscos à qualidade de vida da população beneficiada."
+  },
+  {
+   "claim": "No orçamento federal de 2022, o Ministério do Desenvolvimento Regional previa apenas R$ 100.000 para “Apoio a Melhorias Habitacionais”, montante que representa 0,0036% das despesas previstas.",
+   "unidade_id": "bastos-2023-athis:u0076",
+   "pagina": 42,
+   "valor": "R$100.000",
+   "variavel": "despesa federal prevista para apoio a melhorias habitacionais em 2022",
+   "unidade_de_medida": "R$",
+   "denominador": "despesas previstas do MDR (0,0036%)",
+   "denominador_literal": "Analisando o Orçamento Fiscal e da Seguridade Social para o ano de 2022, sabe-se que foi destinado apenas R$100.000 para Apoio a Melhorias Habitacionais, cerca de R$28mi à regularização fundiária, R$56mi à urbanização de assentamentos precários e R$90mi para conjuntos habitacionais, no escopo do MDR"
+  },
+  {
+   "claim": "O ônus excessivo com aluguel urbano respondia por 3.035.739 domicílios, isto é, 51,65% do déficit habitacional brasileiro.",
+   "unidade_id": "bastos-2023-athis:u0102",
+   "pagina": 48,
+   "valor": "3.035.739",
+   "variavel": "domicílios em ônus excessivo com aluguel urbano",
+   "unidade_de_medida": "domicílios",
+   "denominador": "déficit habitacional total (51,65%)",
+   "denominador_literal": "O principal subcomponente responsável pelo déficit habitacional é o ônus excessivo com aluguel urbano, o qual contabiliza 3.035.739 domicílios no Brasil, correspondendo a 51,65% do déficit total (FJP, 2021a)."
+  },
+  {
+   "claim": "Havia 1.482.585 domicílios classificados como precários no Brasil, o equivalente a 25,2% do déficit habitacional.",
+   "unidade_id": "bastos-2023-athis:u0110",
+   "pagina": 50,
+   "valor": "1.482.585",
+   "variavel": "domicílios precários",
+   "unidade_de_medida": "domicílios",
+   "denominador": "déficit habitacional total (25,2%)",
+   "denominador_literal": "No Brasil, 1.482.585 domicílios são classificados como precários, o que representa 25,2% do déficit habitacional."
+  },
+  {
+   "claim": "Mais de 60% das famílias que vivem em domicílios inadequados têm renda de até 3 salários mínimos.",
+   "unidade_id": "bastos-2023-athis:u0133",
+   "pagina": 56,
+   "valor": "mais de 60%",
+   "variavel": "famílias com renda até 3 salários mínimos entre as que vivem em domicílios inadequados",
+   "unidade_de_medida": "% das famílias",
+   "denominador": "famílias em domicílios inadequados",
+   "denominador_literal": "A inadequação afeta principalmente a população com renda até 3 SM, a qual representa mais de 60% do total das famílias vivendo em domicílios inadequados (FJP, 2021b)."
+  },
+  {
+   "claim": "O abastecimento de água inadequado atingia 10.725.833 domicílios, 17,2% do estoque habitacional urbano brasileiro.",
+   "unidade_id": "bastos-2023-athis:u0137",
+   "pagina": 57,
+   "valor": "10.725.833",
+   "variavel": "domicílios com abastecimento de água inadequado",
+   "unidade_de_medida": "domicílios",
+   "denominador": "estoque habitacional urbano (17,2%)",
+   "denominador_literal": "Dentre estes 4 subcomponentes, a questão do abastecimento de água é a mais preponderante, totalizando em 10.725.833 domicílios no país, 17,2% do estoque habitacional urbano brasileiro (FJP, 2021b)."
+  },
+  {
+   "claim": "As carências edilícias (problemas internos da unidade, como armazenamento de água, cômodos usados como dormitório e material da cobertura) afetavam 11.246.366 domicílios, 18% das moradias urbanas.",
+   "unidade_id": "bastos-2023-athis:u0173",
+   "pagina": 69,
+   "valor": "11.246.366",
+   "variavel": "domicílios com carências edilícias",
+   "unidade_de_medida": "domicílios",
+   "denominador": "moradias urbanas (18%)",
+   "denominador_literal": "No Brasil, existem 11.246.366 de domicílios classificados como inadequados quanto a este critério, o que corresponde a 18% das moradias urbanas (FJP, 2021b)."
+  },
+  {
+   "claim": "Pesquisa Datafolha de 2022 mostrou que 18% das pessoas que construíram contrataram arquiteto ou engenheiro, pequeno aumento em relação a 2015.",
+   "unidade_id": "bastos-2023-athis:u0268",
+   "pagina": 101,
+   "valor": "18%",
+   "variavel": "pessoas que construíram e contrataram arquiteto ou engenheiro",
+   "unidade_de_medida": "%",
+   "denominador": "pessoas que construíram",
+   "denominador_literal": "Os dados atestam que 18% das pessoas que construíram, contrataram os serviços de arquitetos ou engenheiros, o que representa um aumento em relação a 2015, ainda que pequeno9."
+  },
+  {
+   "claim": "O CAU/SP reunia 90 mil arquitetos urbanistas e 12 mil pessoas jurídicas, respectivamente 41,4% e 44,9% do total nacional.",
+   "unidade_id": "bastos-2023-athis:u0291",
+   "pagina": 107,
+   "valor": "90 mil",
+   "variavel": "arquitetos urbanistas inscritos no CAU/SP",
+   "unidade_de_medida": "profissionais",
+   "denominador": "total nacional do CAU (41,4%)",
+   "denominador_literal": "90 mil arquitetos urbanistas e de 12 mil pessoas jurídicas inscritas no CAU/SP, o que representa, respectivamente, 41,4% e 44,9% do total nacional21."
+  },
+  {
+   "claim": "O Edital 006/2020 do CAU/SP, que financiou o projeto estudado, foi o que mais aportou recursos: R$ 6,09 milhões para 16 propostas selecionadas.",
+   "unidade_id": "bastos-2023-athis:u0292",
+   "pagina": 107,
+   "valor": "R$6.09mi",
+   "variavel": "recursos aportados pelo Edital 006/2020 do CAU/SP",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Dentre estes editais, merece destaque o Edital 006/2020 por ser o que mais aportou recursos, R$6.09mi, e por ter selecionado mais propostas, 16 no total."
+  },
+  {
+   "claim": "Campinas tinha população estimada de 1.223.237 habitantes e área de 801 km², sendo a cidade polo de uma região metropolitana de 20 municípios.",
+   "unidade_id": "bastos-2023-athis:u0310",
+   "pagina": 114,
+   "valor": "1.223.237",
+   "variavel": "população estimada de Campinas (IBGE, 2021)",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Com área de 801km², sua população estimada é de 1.223.237 (IBGE, 2021) e é a cidade polo de sua Região Metropolitana (RMC), a qual é composta por 20 municípios e onde habitam cerca de 3,3mi de pessoas."
+  },
+  {
+   "claim": "O orçamento municipal de Campinas para 2022 destinou R$ 44.699.519,00 à Secretaria de Habitação (SEHAB), o que corresponde a apenas 0,81% da previsão orçamentária.",
+   "unidade_id": "bastos-2023-athis:u0328",
+   "pagina": 120,
+   "valor": "R$44.699.519,00",
+   "variavel": "orçamento municipal destinado à SEHAB em 2022",
+   "unidade_de_medida": "R$",
+   "denominador": "previsão orçamentária municipal (0,81%)",
+   "denominador_literal": "No orçamento municipal para o ano de 2022, por exemplo, foram destinados R$44.699.519,00 para a SEHAB, dividindo-se entre: Regularização Fundiária (R$10.600.000,00);"
+  },
+  {
+   "claim": "Apesar de ter IDH de 0,805 e alto PIB per capita, 13,2% da população de Campinas vivia em áreas de vulnerabilidade alta ou muito alta (SEADE, 2010).",
+   "unidade_id": "bastos-2023-athis:u0330",
+   "pagina": 120,
+   "valor": "13,2%",
+   "variavel": "população campineira em áreas de vulnerabilidade alta ou muito alta",
+   "unidade_de_medida": "%",
+   "denominador": "população de Campinas",
+   "denominador_literal": "A despeito de ser uma cidade com índice de Desenvolvimento Humano (IDH) de 0,805 e apresentar um alto PIB per capita, 13,2% da população campineira vive em áreas de vulnerabilidade alta ou muito alta (SEADE, 2010)."
+  },
+  {
+   "claim": "O Plano Municipal de Habitação de 2011 indicava remoção e reassentamento de pelo menos 18 domicílios no Núcleo I da Vila Brandina, intervenção que nunca foi realizada.",
+   "unidade_id": "bastos-2023-athis:u0351",
+   "pagina": 128,
+   "valor": "18",
+   "variavel": "domicílios previstos para remoção e reassentamento no Núcleo I",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Já para o Núcleo I, apesar de ter infraestrutura e casas de alvenaria, a indicação foi de urbanização complexa devido ao adensamento excessivo, com remoção e reassentamento de pelo menos 18 domicílios."
+  },
+  {
+   "claim": "A estimativa da autora para 2022 aponta salto de 438 para 816 domicílios (87,5%) e de 2.040 para 3.507 moradores (71,9%) na Vila Brandina, sem expansão horizontal da área ocupada.",
+   "unidade_id": "bastos-2023-athis:u0357",
+   "pagina": 130,
+   "valor": "816",
+   "variavel": "domicílios nos dois núcleos da Vila Brandina (contra 438 em 2012)",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Quando comparamos os dados obtidos pela nossa análise com os aqueles apresentados por Diógenes (2012), que consideramos os mais acurados por terem sido mensurados por levantamento direto, houve um salto de 438 domicílios para 816 (87,5%), e de 2.040 moradores para 3.507 (71,9%)."
+  },
+  {
+   "claim": "Os lotes do Núcleo I da Vila Brandina têm área média de 103,81 m² e testada média de 9,46 m, distribuídos em 23 quadras e 381 lotes.",
+   "unidade_id": "bastos-2023-athis:u0358",
+   "pagina": 130,
+   "valor": "103,81m²",
+   "variavel": "área média dos lotes do Núcleo I",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "O tamanho das quadras e dos lotes é bem variado, sendo que a área média é 103,81m² e a testada média é 9,46m."
+  },
+  {
+   "claim": "Dos 421 lotes da Vila Brandina, cerca de 301 (71,5%) abrigavam mais de um domicílio, indicando forte adensamento por fracionamento de lotes.",
+   "unidade_id": "bastos-2023-athis:u0400",
+   "pagina": 147,
+   "valor": "301",
+   "variavel": "lotes com mais de um domicílio",
+   "unidade_de_medida": "lotes",
+   "denominador": "421 lotes (71,5%)",
+   "denominador_literal": "Dos 421 lotes, cerca 301 possuem mais de um domicílio, o que representa 71,5% do"
+  },
+  {
+   "claim": "A creche Espaço Infantil Corrente do Bem atendia 79 crianças em 2021, e as famílias de todas foram convidadas a participar do projeto.",
+   "unidade_id": "bastos-2023-athis:u0414",
+   "pagina": 151,
+   "valor": "79",
+   "variavel": "crianças atendidas pela creche em 2021",
+   "unidade_de_medida": "crianças",
+   "denominador": null,
+   "denominador_literal": "Na época, a creche atendia 79 crianças e as famílias de todas elas foram convidadas a participar."
+  },
+  {
+   "claim": "A observação participante da pesquisa durou cerca de 19 meses, de abril de 2021 a novembro de 2022.",
+   "unidade_id": "bastos-2023-athis:u0429",
+   "pagina": 157,
+   "valor": "19 meses",
+   "variavel": "duração do processo de observação participante",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "De fato, todo nosso processo durou cerca de 19 meses, considerando o período entre abril de 2021, quando o projeto foi iniciado, e novembro de 2022, quando fiz as últimas visitas na Vila Brandina e contatos com os"
+  },
+  {
+   "claim": "Dos 31 profissionais envolvidos no projeto, apenas 12 responderam ao questionário da pesquisa; entre as 58 famílias, apenas 17 responderam.",
+   "unidade_id": "bastos-2023-athis:u0435",
+   "pagina": 159,
+   "valor": "17",
+   "variavel": "famílias que responderam ao questionário da pesquisa",
+   "unidade_de_medida": "famílias",
+   "denominador": "58 famílias atendidas",
+   "denominador_literal": "O retorno também foi baixo: das 58 famílias, apenas 17 responderam ao formulário."
+  },
+  {
+   "claim": "As 58 famílias atendidas somavam 241 pessoas, média de 4,15 moradores por domicílio.",
+   "unidade_id": "bastos-2023-athis:u0439",
+   "pagina": 160,
+   "valor": "4,15",
+   "variavel": "média de moradores por domicílio entre as famílias atendidas",
+   "unidade_de_medida": "moradores por domicílio",
+   "denominador": null,
+   "denominador_literal": "As 58 famílias totalizaram 241 pessoas, o que resulta em uma média de 4,15 moradores por domicílio (valor que corrobora com a taxa que adotamos no Capítulo 3 para calcular a população da Vila Brandina)."
+  },
+  {
+   "claim": "Entre as famílias com informação disponível, 59% relataram ao menos um problema de saúde, predominando doenças respiratórias e alguns casos de trauma por acidentes domésticos.",
+   "unidade_id": "bastos-2023-athis:u0447",
+   "pagina": 162,
+   "valor": "59%",
+   "variavel": "famílias que relataram ao menos um problema de saúde",
+   "unidade_de_medida": "% das famílias",
+   "denominador": "famílias com informação sobre saúde",
+   "denominador_literal": "informações, 59% delas relataram pelo menos um problema de saúde dentre seus entes, sendo que os 5 principais deles foram aqueles relacionados ao trato respiratório, além de alguns casos de trauma por acidentes domésticos."
+  },
+  {
+   "claim": "A pesquisa teve acesso a fotografias internas de 47 casas e a 44 projetos executivos das 58 famílias atendidas.",
+   "unidade_id": "bastos-2023-athis:u0487",
+   "pagina": 172,
+   "valor": "44",
+   "variavel": "projetos executivos acessados pela pesquisa",
+   "unidade_de_medida": "projetos",
+   "denominador": "58 famílias atendidas",
+   "denominador_literal": "40 Das 58 famílias atendidas, tivemos acesso a fotografias internas de 47 casas e a 44 projetos executivos."
+  },
+  {
+   "claim": "As 58 famílias atendidas representavam somente 5,84% do total de famílias estimado para a Vila Brandina.",
+   "unidade_id": "bastos-2023-athis:u0488",
+   "pagina": 173,
+   "valor": "5,84%",
+   "variavel": "famílias da comunidade atendidas pelo projeto",
+   "unidade_de_medida": "%",
+   "denominador": "total de famílias estimado para a comunidade",
+   "denominador_literal": "O primeiro aspecto a se destacar, é que apenas 58 famílias foram atendidas por este projeto de ATHIS, as quais representam somente 5,84% do total de famílias estimado para a comunidade42."
+  },
+  {
+   "claim": "Entre as famílias atendidas, 45% viviam de aluguel e 5% em imóveis cedidos.",
+   "unidade_id": "bastos-2023-athis:u0506",
+   "pagina": 182,
+   "valor": "45%",
+   "variavel": "famílias que vivem em imóvel alugado",
+   "unidade_de_medida": "% das famílias",
+   "denominador": "famílias atendidas",
+   "denominador_literal": "No caso, 45% das famílias vivem de aluguel e 5% em imóveis cedidos"
+  },
+  {
+   "claim": "Na análise das casas, 48% das moradias eram moderadamente adequadas (1 a 5 problemas) e 47% estavam em situação mais grave, com 6 a 18 problemas de inadequação.",
+   "unidade_id": "bastos-2023-athis:u0508",
+   "pagina": 183,
+   "valor": "47%",
+   "variavel": "moradias com 6 a 18 problemas de inadequação",
+   "unidade_de_medida": "% das moradias",
+   "denominador": "moradias analisadas",
+   "denominador_literal": "Ao analisarmos as condições de cada casa, verificamos que 48% das moradias são moderadamente adequadas, pois apresentam de 1 a 5 problemas apenas (incluindo neste cálculo os problemas que tangem ao déficit habitacional, analisados no tópico anterior), enquanto 47% delas estão em situação mais grave,"
+  },
+  {
+   "claim": "A área média dos domicílios atendidos era de 60,2 m²; a maior casa tinha 189 m² e a menor, 21,6 m².",
+   "unidade_id": "bastos-2023-athis:u0521",
+   "pagina": 190,
+   "valor": "60,2m²",
+   "variavel": "área média dos domicílios das famílias atendidas",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "No geral, a área média dos domicílios das famílias com quem trabalhamos é 60,2m², com cerca de 5 a 6 cômodos."
+  },
+  {
+   "claim": "Umidade ou infiltração foi verificada em 28 casas e mofo em 20 domicílios.",
+   "unidade_id": "bastos-2023-athis:u0527",
+   "pagina": 193,
+   "valor": "28",
+   "variavel": "moradias com umidade ou infiltração",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "também questões como o mofo (verificado em 20 domicílios) e umidade/infiltração (presente em 28 casas)."
+  },
+  {
+   "claim": "Trincas, fissuras, rachaduras e outras questões estruturais estavam presentes em 16 moradias.",
+   "unidade_id": "bastos-2023-athis:u0532",
+   "pagina": 195,
+   "valor": "16",
+   "variavel": "moradias com trincas, fissuras ou rachaduras",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "trincas, fissuras, rachaduras e demais questões estruturais, presentes em 16 moradias;"
+  },
+  {
+   "claim": "Das 17 famílias que responderam ao questionário, 16 afirmaram não ter recursos próprios para executar as obras propostas.",
+   "unidade_id": "bastos-2023-athis:u0569",
+   "pagina": 208,
+   "valor": "16",
+   "variavel": "famílias sem recursos próprios para as obras",
+   "unidade_de_medida": "famílias",
+   "denominador": "17 famílias respondentes",
+   "denominador_literal": "Das 17 famílias que responderam ao questionário da nossa pesquisa, 16 afirmaram não ter recursos próprios para realizarem as obras, embora quisessem fazê-lo por acreditarem que estas reformas trariam melhorias para suas casas e para a saúde dos familiares."
+  },
+  {
+   "claim": "O prazo de execução do projeto era de 5 meses, com cerca de 3 semanas destinadas à etapa de diagnóstico das moradias.",
+   "unidade_id": "bastos-2023-athis:u0570",
+   "pagina": 208,
+   "valor": "5 meses",
+   "variavel": "prazo do projeto de ATHIS",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "O prazo de 5 meses, bem como os recursos destinados a custear os profissionais, mesmo que somente para projeto arquitetônico, foram incompatíveis com a complexidade dos problemas identificados nas moradias."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A obra trata a ATHIS como uma promessa do CAU — arquitetos como “médicos da habitação” — e confronta esse discurso com o que a prática do projeto estudado efetivamente entregou.",
+   "unidade_id": "bastos-2023-athis:u0576",
+   "pagina": 211
+  },
+  {
+   "claim": "Pequenas melhorias “da porta para dentro” melhoram o cotidiano e a autoestima, mas não produzem moradia, comunidade e cidade saudáveis; a autora compara essas intervenções a tratar um câncer com analgésico.",
+   "unidade_id": "bastos-2023-athis:u0584",
+   "pagina": 213
+  },
+  {
+   "claim": "Como o projeto alcançou pouco mais de 5% da comunidade, suas propostas ficaram limitadas e as moradias permaneceram em parte das condições de precariedade que não puderam ser resolvidas.",
+   "unidade_id": "bastos-2023-athis:u0552",
+   "pagina": 204
+  },
+  {
+   "claim": "A regularização fundiária, embora integre o escopo legal da ATHIS e seja elemento de inadequação habitacional, não foi considerada no projeto da Vila Brandina, e a prática financiada pelo CAU dificilmente a resolve sem parceria com o poder público.",
+   "unidade_id": "bastos-2023-athis:u0564",
+   "pagina": 207
+  },
+  {
+   "claim": "A iniciativa não partiu das famílias nem de associação de moradores, mas de uma arquiteta em diálogo com uma organização social, contrariando a participação da população preconizada pela Lei 11.888/2008.",
+   "unidade_id": "bastos-2023-athis:u0452",
+   "pagina": 163
+  },
+  {
+   "claim": "As famílias que aceitaram participar foram mais passivas do que ativas no processo, apesar das reuniões realizadas entre as etapas.",
+   "unidade_id": "bastos-2023-athis:u0550",
+   "pagina": 203
+  },
+  {
+   "claim": "O edital financiou apenas o trabalho técnico de projeto, sem recursos para obras nem para acompanhamento da execução, o que gerou expectativas nas famílias e tende a manter os projetos no papel.",
+   "unidade_id": "bastos-2023-athis:u0566",
+   "pagina": 207
+  },
+  {
+   "claim": "Questões estruturais e de posse da terra foram definidas como fora da alçada do projeto, que previa apenas intervenções pontuais sem mexer na estrutura preexistente — ainda que a estrutura tenha sido preocupação recorrente dos profissionais.",
+   "unidade_id": "bastos-2023-athis:u0474",
+   "pagina": 169
+  },
+  {
+   "claim": "A maioria dos arquitetos da equipe era recém-formada e nenhum tinha experiência prévia em ATHIS; 9 dos 13 respondentes declararam não conhecer patologias de moradias autoconstruídas nem suas correções.",
+   "unidade_id": "bastos-2023-athis:u0458",
+   "pagina": 165
+  },
+  {
+   "claim": "A formação em arquitetura prepara melhor o profissional para a cidade formal e para o mercado de alto padrão do que para a ATHIS, o que contribui para a ineficácia das iniciativas.",
+   "unidade_id": "bastos-2023-athis:u0586",
+   "pagina": 213
+  },
+  {
+   "claim": "A ATHIS não resolve todos os problemas de inadequação: há situações em que remover moradias e famílias é necessário para garantir segurança e saúde, como no adensamento excessivo e em problemas estruturais graves.",
+   "unidade_id": "bastos-2023-athis:u0589",
+   "pagina": 214
+  },
+  {
+   "claim": "O modelo “uma casa, uma família, um arquiteto” é considerado menos adequado que uma política pública contínua e articulada, por ser lento e pontual.",
+   "unidade_id": "bastos-2023-athis:u0590",
+   "pagina": 214
+  },
+  {
+   "claim": "A comunidade quase dobrou de tamanho em uma década sem expandir sua área, o que evidencia adensamento por fracionamento de lotes e construção sem assistência técnica.",
+   "unidade_id": "bastos-2023-athis:u0357",
+   "pagina": 130
+  },
+  {
+   "claim": "Após quase 60 anos de existência, os moradores da Vila Brandina seguem sem titulação de seus imóveis, o que produz insegurança, sensação de não serem cidadãos plenos e medo de despejo.",
+   "unidade_id": "bastos-2023-athis:u0397",
+   "pagina": 146
+  },
+  {
+   "claim": "Há casas grandes na Vila Brandina — a maior com 189 m² e três pavimentos — que, ainda assim, são inadequadas, sobretudo por problemas de iluminação e ventilação naturais.",
+   "unidade_id": "bastos-2023-athis:u0521",
+   "pagina": 190
+  },
+  {
+   "claim": "Três famílias relataram acidentes domésticos, incluindo quedas de escada por ausência de guarda-corpo e degraus irregulares e uma fratura de tíbia de uma criança.",
+   "unidade_id": "bastos-2023-athis:u0533",
+   "pagina": 195
+  },
+  {
+   "claim": "Mesmo após quase 60 anos de existência e de estar consolidada, a comunidade ainda apresenta problemas habitacionais complexos, o que sinaliza a urgência de intervenção do poder público.",
+   "unidade_id": "bastos-2023-athis:u0570",
+   "pagina": 208
+  },
+  {
+   "claim": "O CAU se posicionou, poucas semanas após a declaração de pandemia pela OMS, em defesa do papel da arquitetura e do urbanismo na saúde pública e reivindicou uma política de Estado em ATHIS nos moldes do SUS.",
+   "unidade_id": "bastos-2023-athis:u0277",
+   "pagina": 103
+  },
+  {
+   "claim": "Entregar apenas projetos, sem obra nem acompanhamento técnico, tende a gerar frustração e pode consolidar a precariedade, produzindo efeito contrário ao pretendido.",
+   "unidade_id": "bastos-2023-athis:u0582",
+   "pagina": 212
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "Adesão baixa aos instrumentos de pesquisa: 12 respostas entre 31 profissionais e 17 entre 58 famílias, o que limitou a percepção de novos detalhes.",
+  "A autora acompanhou diretamente apenas duas famílias; o restante do material veio de colegas, relatórios, fotografias e projetos, com lacunas de informação.",
+  "Nem todos os arquitetos aplicaram integralmente o Questionário de Prospecção às famílias.",
+  "Os dados de saúde são autorreferidos pelas famílias e, em vários casos, não foi possível estabelecer relação direta entre a condição da moradia e a doença relatada.",
+  "Os dados oficiais sobre domicílios e moradores da Vila Brandina eram desatualizados e divergentes, o que levou a uma estimativa própria por imagens de satélite e verificação in loco.",
+  "O projeto não dispunha de recursos para executar obras nem para acompanhar a execução, e questões estruturais e fundiárias ficaram fora de seu escopo.",
+  "Não houve retorno dos membros do CAU/SP às entrevistas solicitadas.",
+  "Para alguns casos não houve acesso a fotografias ou ao projeto elaborado, o que impediu avaliar todas as situações.",
+  "Trata-se de um estudo de caso único, cujas conclusões não são estatisticamente generalizáveis."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que a ATHIS, ou este projeto em particular, promoveu ou melhorou a saúde dos moradores: a obra discute potencial e riscos, mas não mede desfechos de saúde nem compara antes e depois.",
+  "Que a condição da moradia causou esta ou aquela doença nas famílias atendidas: a obra declara que, em vários casos, não foi possível estabelecer relação direta.",
+  "Que os projetos elaborados foram executados: o edital não previa recursos para obras, e 16 das 17 famílias respondentes afirmaram não ter recursos próprios.",
+  "Que os 5,84% de famílias atendidas, ou os 58 casos, representam a Vila Brandina, as favelas de Campinas ou as favelas brasileiras.",
+  "Que a Vila Brandina é típica ou representativa do país, ainda que a autora a considere emblemática para Campinas.",
+  "Que o déficit habitacional de 5,8 milhões de domicílios e os demais números nacionais são medições da obra: são dados secundários da Fundação João Pinheiro e de outras fontes, referentes a anos específicos.",
+  "Que o CAU/SP é o único ou o principal executor de ATHIS no Brasil: a obra trata de um edital específico e de um projeto entre vários.",
+  "Que a Lei 11.888/2008 garante acesso efetivo à assistência técnica: a obra mostra que a lei é pouco aplicada e não se converteu em política nacional."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "A dissertação tem a ATHIS como objeto central: reconstrói sua trajetória, analisa o financiamento pelo sistema CAU e examina um projeto de assistência técnica em favela consolidada, articulando moradia adequada, saúde e limites da prática profissional."
+ }
 }

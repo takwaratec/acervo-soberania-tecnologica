@@ -1,468 +1,504 @@
 {
-  "obra": "costa-2026-assistencia-tecnica",
-  "titulo": "A contribuição da extensão universitária em Assistência Técnica para Habitação de Interesse Social (ATHIS) para a formação do engenheiro civil",
-  "autoria": "Costa, Lohany Fernandes de Oliveira",
-  "ano": 2026,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo, Faculdade de Arquitetura e Urbanismo, Universidade de Brasília (FAU/UnB)",
-  "doi_ou_url": null,
-  "tese": "A participação de estudantes de engenharia civil em ações de extensão universitária voltadas à Assistência Técnica para Habitação de Interesse Social (ATHIS) desenvolve competências técnicas e sociais e aproxima a formação profissional das demandas habitacionais de famílias de baixa renda.",
-  "objetivo": "Analisar de que forma a prática extensionista em ATHIS pode contribuir para a formação profissional do engenheiro civil, promovendo competências técnicas e fortalecendo sua inserção social, tendo como estudo de caso o Projeto de Extensão ATHOS (Assessoria Técnica para o Habitar de Origem Social) da Universidade de Brasília.",
-  "metodo": "Pesquisa qualitativa de caráter exploratório. Analisa as Diretrizes Curriculares Nacionais (DCNs) da Engenharia Civil e o marco legal da extensão universitária; levanta, no portal e-MEC e nos sites institucionais, as Instituições de Ensino Superior (IES) do Distrito Federal que ofertam Engenharia Civil e como inserem a extensão no currículo; revisa a literatura sobre políticas de habitação de interesse social (HIS) e sobre adequação habitacional. O estudo de caso usa observação participante no Projeto ATHOS em 2024 (ARIS Dorothy Stang, Sobradinho/DF), com análise de dois atendimentos de assessoria técnica a partir de quatro referenciais: segurança da unidade habitacional, habitabilidade, satisfação do usuário e sustentabilidade construtiva.",
-  "corpus_da_obra": "Documentos normativos (DCNs de 2002 e 2019, PNE 2014-2024, Resolução CNE/CES nº 7/2018, Lei nº 11.888/2008, NBR 15575:2013); levantamento no portal e-MEC que resultou em 30 IES com Engenharia Civil no DF, das quais 18 foram analisadas em seus sites institucionais; revisão bibliográfica sobre políticas habitacionais brasileiras; e dois atendimentos de ATHIS do Projeto ATHOS em 2024 (uma nova habitação, ATNH-1, e uma melhoria habitacional, ATMH-3), entre nove famílias atendidas na ARIS Dorothy Stang.",
-  "achados_quantitativos": [
-    {
-      "claim": "O déficit habitacional brasileiro é estimado em aproximadamente 6 milhões de domicílios, segundo a Fundação João Pinheiro com dados de 2023.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0011",
-      "pagina": 13,
-      "valor": "6 milhões",
-      "variavel": "déficit habitacional estimado no Brasil",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Entre 2000 e 2019, o número de habilitações (ênfases) de graduação em engenharia no Brasil passou de 40 para 60.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0038",
-      "pagina": 22,
-      "valor": "40 para 60",
-      "variavel": "número de habilitações em engenharia (2000 e 2019)",
-      "unidade_de_medida": "habilitações",
-      "denominador": null
-    },
-    {
-      "claim": "O Plano Nacional de Educação (PNE) 2014-2024 foi instituído com 20 metas para todos os níveis educacionais.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0064",
-      "pagina": 32,
-      "valor": "20",
-      "variavel": "metas do PNE 2014-2024",
-      "unidade_de_medida": "metas",
-      "denominador": null
-    },
-    {
-      "claim": "A Estratégia 7 da Meta 12 do PNE determina que pelo menos 10% dos créditos curriculares da graduação sejam dedicados a programas e projetos de extensão.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0065",
-      "pagina": 32,
-      "valor": "10%",
-      "variavel": "créditos curriculares em extensão exigidos",
-      "unidade_de_medida": "%",
-      "denominador": "créditos curriculares necessários para a graduação"
-    },
-    {
-      "claim": "A Resolução CNE/CES nº 7/2018 deu às instituições de ensino superior prazo de até três anos para implementar as diretrizes de curricularização da extensão.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0067",
-      "pagina": 33,
-      "valor": "três",
-      "variavel": "prazo para implementação das diretrizes de extensão",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O último levantamento da Rede Nacional de Extensão (RENEX), de 2022, identificou 741 ações de extensão universitária distribuídas por todas as regiões do país.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0074",
-      "pagina": 35,
-      "valor": "741",
-      "variavel": "ações de extensão universitária cadastradas",
-      "unidade_de_medida": "ações",
-      "denominador": null
-    },
-    {
-      "claim": "Como o levantamento da RENEX foi feito em 2022 e o PNE valia até junho de 2024, as instituições ainda dispunham de dois anos para cumprir a inclusão obrigatória da extensão nos currículos.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0077",
-      "pagina": 37,
-      "valor": "dois",
-      "variavel": "prazo restante para a curricularização da extensão",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O filtro do portal e-MEC para cursos de Engenharia Civil em atividade no Distrito Federal retornou 146 unidades cadastradas, muitas delas polos de uma mesma instituição.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0083",
-      "pagina": 38,
-      "valor": "146",
-      "variavel": "unidades de IES em atividade com Engenharia Civil no DF",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Ao contar apenas instituições únicas, independentemente do número de polos, o total caiu para 30 IES com curso de Engenharia Civil no Distrito Federal.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0084",
-      "pagina": 39,
-      "valor": "30",
-      "variavel": "IES com Engenharia Civil no Distrito Federal",
-      "unidade_de_medida": "IES",
-      "denominador": "instituições únicas, sem contar polos"
-    },
-    {
-      "claim": "Das 30 IES com Engenharia Civil no DF, 42% (13 instituições) oferecem exclusivamente a modalidade presencial.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0085",
-      "pagina": 39,
-      "valor": "42%",
-      "variavel": "IES com oferta exclusivamente presencial",
-      "unidade_de_medida": "%",
-      "denominador": "30 IES com Engenharia Civil no DF"
-    },
-    {
-      "claim": "Ainda entre as 30 IES do DF, 47% (14 instituições) ofertam o curso de Engenharia Civil apenas a distância (EaD).",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0085",
-      "pagina": 39,
-      "valor": "47%",
-      "variavel": "IES com oferta exclusivamente a distância",
-      "unidade_de_medida": "%",
-      "denominador": "30 IES com Engenharia Civil no DF"
-    },
-    {
-      "claim": "Entre as IES que adotam exclusivamente o ensino a distância, 9 são privadas com fins lucrativos, 5 são privadas sem fins lucrativos e nenhuma é pública.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0086",
-      "pagina": 40,
-      "valor": "9",
-      "variavel": "IES EaD exclusivas privadas com fins lucrativos",
-      "unidade_de_medida": "IES",
-      "denominador": "14 IES com oferta exclusivamente EaD"
-    },
-    {
-      "claim": "Em uma das instituições analisadas, cada modalidade de extensão (programas, projetos, cursos e oficinas, eventos e prestação de serviços) tem carga horária de 40 horas.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0090",
-      "pagina": 41,
-      "valor": "40h",
-      "variavel": "carga horária de cada modalidade de extensão",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "Em outra instituição, a extensão aparece como disciplina nos 5º, 7º e 9º semestres, com 80 horas em cada um.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0091",
-      "pagina": 41,
-      "valor": "80h",
-      "variavel": "carga horária de extensão por semestre",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "Há instituição que insere a extensão na matriz curricular como 'Ciência, pesquisa e extensão', com 120 horas no 1º ano.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0092",
-      "pagina": 41,
-      "valor": "120hs",
-      "variavel": "carga horária de extensão no 1º ano",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "Na mesma instituição, disciplinas de extensão ligadas a sistemas construtivos e patologias somam 120 horas no 3º ano.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0093",
-      "pagina": 41,
-      "valor": "120hs",
-      "variavel": "carga horária de extensão no 3º ano",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "Em uma das IES, o estágio curricular obrigatório tem 9 créditos, computados como Créditos de Extensão (CEx).",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0094",
-      "pagina": 41,
-      "valor": "9",
-      "variavel": "créditos do estágio curricular computados como extensão",
-      "unidade_de_medida": "créditos",
-      "denominador": null
-    },
-    {
-      "claim": "Uma das instituições organiza a graduação em cinco ciclos e prevê 70 horas de extensão em cada ciclo.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0097",
-      "pagina": 41,
-      "valor": "70h",
-      "variavel": "carga horária de extensão por ciclo",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "A análise dos sites institucionais cobriu 18 instituições, tratando como unidade administrativa única as que têm polos em cidades diferentes sob a mesma sigla.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0098",
-      "pagina": 42,
-      "valor": "18",
-      "variavel": "instituições analisadas nos sites institucionais",
-      "unidade_de_medida": "instituições",
-      "denominador": null
-    },
-    {
-      "claim": "O Sistema Nacional de Habitação de Interesse Social (SNHIS), criado pela Lei nº 11.124/2005, é composto por quatro elementos: FNHIS, Conselho Gestor, PlanHab e sistemas estaduais e municipais.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0113",
-      "pagina": 48,
-      "valor": "quatro",
-      "variavel": "elementos da estrutura do SNHIS",
-      "unidade_de_medida": "elementos",
-      "denominador": null
-    },
-    {
-      "claim": "O Plano Nacional de Habitação (PlanHab 2009-2023) estruturou suas propostas em quatro eixos.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0118",
-      "pagina": 50,
-      "valor": "quatro",
-      "variavel": "eixos do PlanHab",
-      "unidade_de_medida": "eixos",
-      "denominador": null
-    },
-    {
-      "claim": "A Agenda 2030 da ONU é composta por 17 Objetivos de Desenvolvimento Sustentável (ODS) e 169 metas.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0119",
-      "pagina": 51,
-      "valor": "169",
-      "variavel": "metas da Agenda 2030",
-      "unidade_de_medida": "metas",
-      "denominador": "17 ODS"
-    },
-    {
-      "claim": "Desde 2018, o Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR) destina 2% do orçamento anual de cada CAU estadual ao financiamento de projetos de assistência técnica.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0121",
-      "pagina": 52,
-      "valor": "2%",
-      "variavel": "orçamento anual de cada CAU estadual destinado à assistência técnica",
-      "unidade_de_medida": "%",
-      "denominador": "orçamento anual de cada CAU estadual"
-    },
-    {
-      "claim": "A NBR 15575:2013, norma de desempenho de edificações habitacionais, define três grandes requisitos voltados ao usuário: segurança, habitabilidade e sustentabilidade.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0138",
-      "pagina": 59,
-      "valor": "três",
-      "variavel": "requisitos de desempenho da NBR 15575 voltados ao usuário",
-      "unidade_de_medida": "requisitos",
-      "denominador": null
-    },
-    {
-      "claim": "A ARIS Dorothy Stang fica a 22 quilômetros de Brasília, no Setor Habitacional Nova Colina, em Sobradinho (5ª Região Administrativa do DF).",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0153",
-      "pagina": 65,
-      "valor": "22",
-      "variavel": "distância entre a ARIS Dorothy Stang e a capital federal",
-      "unidade_de_medida": "quilômetros",
-      "denominador": null
-    },
-    {
-      "claim": "A ocupação que deu origem à ARIS Dorothy Stang, iniciada em 2015 por meio do movimento Frente Nacional de Luta, levou aproximadamente 554 famílias à região.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0154",
-      "pagina": 66,
-      "valor": "554",
-      "variavel": "famílias que chegaram à ocupação",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A rede de abastecimento de água construída pela CAESB e inaugurada em 2024 atendeu mais de 3 mil moradores da ARIS Dorothy Stang.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0156",
-      "pagina": 67,
-      "valor": "3 mil",
-      "variavel": "moradores atendidos pela rede de água",
-      "unidade_de_medida": "moradores",
-      "denominador": null
-    },
-    {
-      "claim": "O lote da beneficiária do atendimento ATNH-1 tinha três edificações preexistentes, além da moradia transitória em que ela residia.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0181",
-      "pagina": 78,
-      "valor": "três",
-      "variavel": "edificações preexistentes no lote",
-      "unidade_de_medida": "edificações",
-      "denominador": null
-    },
-    {
-      "claim": "O programa de necessidades da nova habitação (ATNH-1) previu 2 quartos, um para casal e outro para duas pessoas solteiras.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0185",
-      "pagina": 81,
-      "valor": "2",
-      "variavel": "quartos no programa de necessidades",
-      "unidade_de_medida": "quartos",
-      "denominador": null
-    },
-    {
-      "claim": "Na ATNH-1, a Etapa 2 da obra concentra 47,42% do valor total, por incluir a locação da caixa d'água e o início do sistema hidrossanitário.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0188",
-      "pagina": 84,
-      "valor": "47,42%",
-      "variavel": "parcela do valor total da obra concentrada na Etapa 2",
-      "unidade_de_medida": "%",
-      "denominador": "valor total da obra da ATNH-1"
-    },
-    {
-      "claim": "A família atendida no caso ATMH-3 é composta por duas pessoas: o beneficiário e sua mãe.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0189",
-      "pagina": 84,
-      "valor": "duas",
-      "variavel": "pessoas na família atendida",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "A moradia preexistente do caso ATMH-3 tinha sala e cozinha integradas, dois quartos e um banheiro.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0190",
-      "pagina": 84,
-      "valor": "dois",
-      "variavel": "quartos da moradia preexistente",
-      "unidade_de_medida": "quartos",
-      "denominador": null
-    },
-    {
-      "claim": "O programa de necessidades da melhoria habitacional (ATMH-3) manteve 2 quartos, um para o beneficiário e um para a mãe.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0193",
-      "pagina": 87,
-      "valor": "2",
-      "variavel": "quartos no programa de necessidades",
-      "unidade_de_medida": "quartos",
-      "denominador": null
-    },
-    {
-      "claim": "Com as ampliações e melhorias propostas no caso ATMH-3, a edificação passou a ter área total de construção de 88,17 m².",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0194",
-      "pagina": 87,
-      "valor": "88,17 m²",
-      "variavel": "área total de construção após a ampliação",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "No caso ATMH-3, a Etapa 1 concentra 48,60% do valor orçado, seguida pela Etapa 2 (39,05%) e pela Etapa 3 (12,35%).",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0199",
-      "pagina": 92,
-      "valor": "48,60%",
-      "variavel": "parcela do valor orçado concentrada na Etapa 1",
-      "unidade_de_medida": "%",
-      "denominador": "valor total orçado da ATMH-3"
-    },
-    {
-      "claim": "Sem ensaios de sondagem do solo, adotaram-se vigas baldrame sob todas as paredes apoiadas em blocos sobre estacas tipo broca, que transferem cargas a camadas geralmente situadas a mais de 5 metros de profundidade.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0210",
-      "pagina": 96,
-      "valor": "5 metros",
-      "variavel": "profundidade das camadas de solo potencialmente mais resistentes",
-      "unidade_de_medida": "metros",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A pesquisa sustenta que a participação de estudantes de engenharia em extensão universitária voltada à ATHIS tem potencial formativo significativo, por unir conhecimento técnico e leitura de demandas sociais.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0007",
-      "pagina": 6
-    },
-    {
-      "claim": "O objetivo geral é observar como a prática extensionista em ATHIS contribui para a formação do engenheiro civil, em consonância com as diretrizes curriculares nacionais.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0016",
-      "pagina": 15
-    },
-    {
-      "claim": "A pesquisa adota abordagem qualitativa e exploratória, justificada pelo fato de a inserção do engenheiro civil na ATHIS ser tema pouco estudado profissionalmente.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0018",
-      "pagina": 15
-    },
-    {
-      "claim": "O estudo de caso é o Projeto de Extensão ATHOS, analisado por observação participante, método que permite imersão em situação real de ATHIS e articulação entre teoria e prática.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0020",
-      "pagina": 16
-    },
-    {
-      "claim": "O projeto final da ATNH-1 resultou em uma casa nova em concreto armado, com paredes de tijolo cerâmico furado, telhas de fibrocimento e execução prevista em etapas, começando pelo quarto que substituiu o cômodo provisório insalubre.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0186",
-      "pagina": 81
-    },
-    {
-      "claim": "As Diretrizes Curriculares Nacionais (DCNs) proclamam a formação de engenheiros críticos e socialmente responsáveis, mas pouco avançam em indicar metodologias pedagógicas capazes de efetivar essa proposta.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0041",
-      "pagina": 25
-    },
-    {
-      "claim": "A literatura indica que metodologias ativas e experiências extensionistas em comunidades vulneráveis são espaços privilegiados para a formação ética e social do engenheiro.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0053",
-      "pagina": 28
-    },
-    {
-      "claim": "A autora argumenta que a extensão presencial permite integração direta entre estudantes e beneficiários, enquanto a predominância do ensino a distância cria novos desafios para programas de extensão comunitária.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0085",
-      "pagina": 39
-    },
-    {
-      "claim": "A incorporação da extensão às matrizes curriculares das IES do DF varia muito: algumas têm disciplinas específicas, outras a incluem de forma parcial, e a UnB a vincula aos créditos do estágio curricular, sem disciplina exclusiva.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0100",
-      "pagina": 42
-    },
-    {
-      "claim": "Ainda que a extensão esteja formalmente nas diretrizes curriculares, sua materialização nos cursos de Engenharia Civil do DF é desigual e, na maioria dos casos, pouco estruturada.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0102",
-      "pagina": 43
-    },
-    {
-      "claim": "A Lei nº 11.888/2008, marco legal da assistência técnica gratuita, enfrentou obstáculos de implementação: desconhecimento dos municípios, falta de integração entre entes federativos e escassez de recursos.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0117",
-      "pagina": 50
-    },
-    {
-      "claim": "O Projeto ATHOS tem equipe multidisciplinar de docentes arquitetos e engenheiros, mas seus discentes são majoritariamente de Arquitetura e Urbanismo; ainda assim, as atividades exigem competências típicas da engenharia civil.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0152",
-      "pagina": 64
-    },
-    {
-      "claim": "A equipe do ATHOS adota metodologia participativa, envolvendo os beneficiários nas decisões projetuais e desenvolvendo nos estudantes escuta ativa, negociação e adaptação de soluções.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0168",
-      "pagina": 72
-    },
-    {
-      "claim": "O projeto estrutural de casas térreas de HIS deve conciliar simplicidade, economia e segurança, respeitando critérios normativos mesmo em edificações de baixa complexidade.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0203",
-      "pagina": 94
-    },
-    {
-      "claim": "Para permitir execução em etapas, a equipe optou por fragmentar fundação e estrutura, evitando deixar esperas de armadura expostas, cuja oxidação comprometeria as ligações e a segurança estrutural.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0207",
-      "pagina": 95
-    },
-    {
-      "claim": "A ausência de laje de forro reduz custos, mas torna a estabilidade mais sensível e exige orientar a moradora de que demolições ou ampliações sem acompanhamento técnico podem comprometer a segurança.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0212",
-      "pagina": 96
-    },
-    {
-      "claim": "No caso ATMH-3, o sistema estrutural existente tinha descontinuidade e desalinhamento entre vigas e pilares, ausência de amarração das alvenarias e cintas irregulares.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0216",
-      "pagina": 97
-    },
-    {
-      "claim": "Como a análise estrutural foi apenas visual e qualitativa, optou-se pela preservação máxima das paredes existentes, evitando demolições que pudessem desequilibrar a edificação.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0220",
-      "pagina": 98
-    },
-    {
-      "claim": "A formação acadêmica tradicional concentra-se em projetos e dimensionamentos em condições ideais, enquanto a HIS impõe restrições de recursos, ausência de documentação técnica e dinâmicas de autoconstrução.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0236",
-      "pagina": 104
-    },
-    {
-      "claim": "A pesquisa conclui que a extensão universitária é componente relevante na construção de um perfil profissional tecnicamente qualificado, ético e socialmente comprometido.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0239",
-      "pagina": 105
-    },
-    {
-      "claim": "A autora defende que o engenheiro civil é agente necessário na ATHIS, mobilizando projeto, construção e gestão de obras para traduzir necessidades das famílias em intervenções viáveis e seguras.",
-      "unidade_id": "costa-2026-assistencia-tecnica:u0240",
-      "pagina": 106
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A avaliação da segurança da unidade habitacional foi qualitativa, feita por leitura visual das condições estruturais e construtivas, sem métodos laboratoriais ou avaliações normativas (u0199, p.92).",
-    "O estudo de caso restringe-se a dois atendimentos (ATNH-1 e ATMH-3) entre as nove famílias atendidas pelo Projeto ATHOS em 2024 na ARIS Dorothy Stang (u0146, p.63; u0177, p.77).",
-    "Os orçamentos foram elaborados com composições do SINAPI e incidência de BDI, e podem não corresponder ao custo efetivamente despendido pelas famílias, que recorrem a autoconstrução e materiais de menor custo (u0201, p.93; u0202, p.94).",
-    "Não houve ensaios de sondagem para caracterizar o solo, situação recorrente por limitação financeira dos beneficiários (u0210, p.96).",
-    "A pesquisa não avaliou a efetividade das ações extensionistas nos cursos a distância, o que motivou o recorte nas IES com oferta presencial (u0087, p.40).",
-    "A análise das IES do DF baseia-se no que os sites institucionais divulgam, e a própria obra registra falta de transparência e informações desatualizadas em várias instituições (u0101, p.42)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode generalizar os resultados de Sobradinho/DF (nove famílias atendidas, dois casos analisados) para o Brasil: o desenho é um estudo de caso qualitativo, não uma amostra representativa.",
-    "Não se pode afirmar que as intervenções do ATHOS melhoraram comprovadamente o desempenho ou a segurança das moradias: não houve ensaio, medição normativa nem avaliação pós-ocupação; a leitura foi visual e qualitativa.",
-    "Não se pode dizer que a curricularização da extensão está concluída ou ausente no país a partir do levantamento do DF (30 IES, 18 analisadas em sites), que é um recorte territorial e documental.",
-    "Não se pode atribuir à pesquisa o déficit de 6 milhões de domicílios nem os 20,77% de habitação precária: são dados secundários da Fundação João Pinheiro (FJP, 2025).",
-    "Não se pode apresentar o Projeto ATHOS como projeto de formação em engenharia civil: a equipe discente é predominantemente de Arquitetura e Urbanismo, e a pesquisa observa o potencial formativo para engenheiros, não uma prática consolidada nessa área.",
-    "Não se pode converter os percentuais orçamentários (47,42%; 48,60%) em custo real das obras, porque derivam de planilhas SINAPI com BDI e não do gasto efetivo das famílias.",
-    "Não se pode afirmar que a NBR 15575 é inviável para toda HIS: a obra relata críticas da literatura a requisitos específicos (térmico, acústico, estrutural) em contextos de restrição orçamentária, não um veredito normativo.",
-    "Não se pode tratar a Lei nº 11.888/2008 como política plenamente implementada: a própria obra descreve obstáculos de aplicação e falta de recursos."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "A obra é diretamente sobre ATHIS: investiga a assistência técnica gratuita para habitação de interesse social como campo de atuação do engenheiro civil e como prática extensionista formativa, com estudo de caso em melhorias habitacionais e nova habitação na ARIS Dorothy Stang. Dialoga com HIS pelo percurso histórico das políticas habitacionais e pelos referenciais de adequação, mas seu eixo é a formação profissional e a extensão universitária em ATHIS, não a produção habitacional em escala."
+ "obra": "costa-2026-assistencia-tecnica",
+ "titulo": "A contribuição da extensão universitária em Assistência Técnica para Habitação de Interesse Social (ATHIS) para a formação do engenheiro civil",
+ "autoria": "Costa, Lohany Fernandes de Oliveira",
+ "ano": 2026,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo, Faculdade de Arquitetura e Urbanismo, Universidade de Brasília (FAU/UnB)",
+ "doi_ou_url": null,
+ "tese": "A participação de estudantes de engenharia civil em ações de extensão universitária voltadas à Assistência Técnica para Habitação de Interesse Social (ATHIS) desenvolve competências técnicas e sociais e aproxima a formação profissional das demandas habitacionais de famílias de baixa renda.",
+ "objetivo": "Analisar de que forma a prática extensionista em ATHIS pode contribuir para a formação profissional do engenheiro civil, promovendo competências técnicas e fortalecendo sua inserção social, tendo como estudo de caso o Projeto de Extensão ATHOS (Assessoria Técnica para o Habitar de Origem Social) da Universidade de Brasília.",
+ "metodo": "Pesquisa qualitativa de caráter exploratório. Analisa as Diretrizes Curriculares Nacionais (DCNs) da Engenharia Civil e o marco legal da extensão universitária; levanta, no portal e-MEC e nos sites institucionais, as Instituições de Ensino Superior (IES) do Distrito Federal que ofertam Engenharia Civil e como inserem a extensão no currículo; revisa a literatura sobre políticas de habitação de interesse social (HIS) e sobre adequação habitacional. O estudo de caso usa observação participante no Projeto ATHOS em 2024 (ARIS Dorothy Stang, Sobradinho/DF), com análise de dois atendimentos de assessoria técnica a partir de quatro referenciais: segurança da unidade habitacional, habitabilidade, satisfação do usuário e sustentabilidade construtiva.",
+ "corpus_da_obra": "Documentos normativos (DCNs de 2002 e 2019, PNE 2014-2024, Resolução CNE/CES nº 7/2018, Lei nº 11.888/2008, NBR 15575:2013); levantamento no portal e-MEC que resultou em 30 IES com Engenharia Civil no DF, das quais 18 foram analisadas em seus sites institucionais; revisão bibliográfica sobre políticas habitacionais brasileiras; e dois atendimentos de ATHIS do Projeto ATHOS em 2024 (uma nova habitação, ATNH-1, e uma melhoria habitacional, ATMH-3), entre nove famílias atendidas na ARIS Dorothy Stang.",
+ "achados_quantitativos": [
+  {
+   "claim": "O déficit habitacional brasileiro é estimado em aproximadamente 6 milhões de domicílios, segundo a Fundação João Pinheiro com dados de 2023.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0011",
+   "pagina": 13,
+   "valor": "6 milhões",
+   "variavel": "déficit habitacional estimado no Brasil",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "A despeito das diversas políticas públicas criadas ao longo dos anos e da produção da habitação social significativa ocorrida no século XX, o déficit habitacional brasileiro é estimado em aproximadamente 6 milhões de domicílios (FJP, 2025)."
+  },
+  {
+   "claim": "Entre 2000 e 2019, o número de habilitações (ênfases) de graduação em engenharia no Brasil passou de 40 para 60.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0038",
+   "pagina": 22,
+   "valor": "40 para 60",
+   "variavel": "número de habilitações em engenharia (2000 e 2019)",
+   "unidade_de_medida": "habilitações",
+   "denominador": null,
+   "denominador_literal": "Este documento também ressalta que, de 2000 a 2019, o número de habilitações saltou de 40 para 60, conforme ilustrado na Tabela 1."
+  },
+  {
+   "claim": "O Plano Nacional de Educação (PNE) 2014-2024 foi instituído com 20 metas para todos os níveis educacionais.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0064",
+   "pagina": 32,
+   "valor": "20",
+   "variavel": "metas do PNE 2014-2024",
+   "unidade_de_medida": "metas",
+   "denominador": null,
+   "denominador_literal": "O primeiro PNE, instituído pela Lei n° 10.171/2001, foi alvo de críticas e encerrou seu período sem grandes avanços."
+  },
+  {
+   "claim": "A Estratégia 7 da Meta 12 do PNE determina que pelo menos 10% dos créditos curriculares da graduação sejam dedicados a programas e projetos de extensão.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0065",
+   "pagina": 32,
+   "valor": "10%",
+   "variavel": "créditos curriculares em extensão exigidos",
+   "unidade_de_medida": "%",
+   "denominador": "créditos curriculares necessários para a graduação",
+   "denominador_literal": "A Estratégia 7 da Meta 12 determina que, pelo menos, 10% dos créditos curriculares necessários para a graduação sejam dedicados a programas e projetos de extensão, com prioridade para áreas de relevância social (Brasil, 2014)."
+  },
+  {
+   "claim": "A Resolução CNE/CES nº 7/2018 deu às instituições de ensino superior prazo de até três anos para implementar as diretrizes de curricularização da extensão.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0067",
+   "pagina": 33,
+   "valor": "três",
+   "variavel": "prazo para implementação das diretrizes de extensão",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "A resolução amplia o conceito de extensão universitária ao incluir programas, projetos, cursos, oficinas, eventos e prestação de serviços (Quadro 2), evidenciando seu potencial para fortalecer o papel social das instituições de ensino superior A Resolução CNE/CES n° 7/2018 determinou o prazo de até "
+  },
+  {
+   "claim": "O último levantamento da Rede Nacional de Extensão (RENEX), de 2022, identificou 741 ações de extensão universitária distribuídas por todas as regiões do país.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0074",
+   "pagina": 35,
+   "valor": "741",
+   "variavel": "ações de extensão universitária cadastradas",
+   "unidade_de_medida": "ações",
+   "denominador": null,
+   "denominador_literal": "Esse sistema possibilita mapear, monitorar e divulgar atividades extensionistas, promovendo maior visibilidade e articulação entre as Segundo o último levantamento realizado pela RENEX em 2022, foram identificadas 741 ações de extensão universitária distribuídas por todas as regiões do país (Figura "
+  },
+  {
+   "claim": "Como o levantamento da RENEX foi feito em 2022 e o PNE valia até junho de 2024, as instituições ainda dispunham de dois anos para cumprir a inclusão obrigatória da extensão nos currículos.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0077",
+   "pagina": 37,
+   "valor": "dois",
+   "variavel": "prazo restante para a curricularização da extensão",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Tendo o levantamento sido realizado em 2022, as IES ainda dispunham de dois anos para cumprir a incorporação obrigatória das atividades de extensão em seus currículos, conforme exigido pela legislação."
+  },
+  {
+   "claim": "O filtro do portal e-MEC para cursos de Engenharia Civil em atividade no Distrito Federal retornou 146 unidades cadastradas, muitas delas polos de uma mesma instituição.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0083",
+   "pagina": 38,
+   "valor": "146",
+   "variavel": "unidades de IES em atividade com Engenharia Civil no DF",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Concentrando-se nas IES com status “Em Atividade,” identificaram-se 146 unidades, muitas das quais se referem a polos de uma mesma instituição mantenedora, porém com centros presenciais em diversos territórios de Brasília."
+  },
+  {
+   "claim": "Ao contar apenas instituições únicas, independentemente do número de polos, o total caiu para 30 IES com curso de Engenharia Civil no Distrito Federal.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0084",
+   "pagina": 39,
+   "valor": "30",
+   "variavel": "IES com Engenharia Civil no Distrito Federal",
+   "unidade_de_medida": "IES",
+   "denominador": "instituições únicas, sem contar polos",
+   "denominador_literal": "Ao se restringir a busca as instituições únicas, independentemente do número de polos, o resultado reduziu-se a 30 IES no Distrito Federal."
+  },
+  {
+   "claim": "Das 30 IES com Engenharia Civil no DF, 42% (13 instituições) oferecem exclusivamente a modalidade presencial.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0085",
+   "pagina": 39,
+   "valor": "42%",
+   "variavel": "IES com oferta exclusivamente presencial",
+   "unidade_de_medida": "%",
+   "denominador": "30 IES com Engenharia Civil no DF",
+   "denominador_literal": "Das 30 Instituições de Ensino Superior (IES) que oferecem cursos de Engenharia Civil no Distrito Federal, 42% (ou seja, 13 delas) possuem exclusivamente a modalidade presencial."
+  },
+  {
+   "claim": "Ainda entre as 30 IES do DF, 47% (14 instituições) ofertam o curso de Engenharia Civil apenas a distância (EaD).",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0085",
+   "pagina": 39,
+   "valor": "47%",
+   "variavel": "IES com oferta exclusivamente a distância",
+   "unidade_de_medida": "%",
+   "denominador": "30 IES com Engenharia Civil no DF",
+   "denominador_literal": "Em contrapartida, 47% (ou seja, 14 delas) ofertam cursos à distância (EaD) e 10% (ou seja, 3 delas) adotam ambas as modalidades (Gráfico 1)."
+  },
+  {
+   "claim": "Entre as IES que adotam exclusivamente o ensino a distância, 9 são privadas com fins lucrativos, 5 são privadas sem fins lucrativos e nenhuma é pública.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0086",
+   "pagina": 40,
+   "valor": "9",
+   "variavel": "IES EaD exclusivas privadas com fins lucrativos",
+   "unidade_de_medida": "IES",
+   "denominador": "14 IES com oferta exclusivamente EaD",
+   "denominador_literal": "Entre as instituições que adotam exclusivamente a modalidade EaD, observa-se que 9 são instituições privadas com fins lucrativos, 5 são instituições privadas sem fins lucrativos, e nenhuma pública integra esse número."
+  },
+  {
+   "claim": "Em uma das instituições analisadas, cada modalidade de extensão (programas, projetos, cursos e oficinas, eventos e prestação de serviços) tem carga horária de 40 horas.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0090",
+   "pagina": 41,
+   "valor": "40h",
+   "variavel": "carga horária de cada modalidade de extensão",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "A instituição reforça as modalidades de extensão (Programas, Projetos, Cursos e Oficinas, Eventos e Prestação de Serviços), cada um com carga horária de 40h."
+  },
+  {
+   "claim": "Em outra instituição, a extensão aparece como disciplina nos 5º, 7º e 9º semestres, com 80 horas em cada um.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0091",
+   "pagina": 41,
+   "valor": "80h",
+   "variavel": "carga horária de extensão por semestre",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "Não conta com página direcionada a A extensão está inserida na Matriz Curricular como \"Extensão\" que acontece que acontece no semestre 5, 7 e 9, cada um com carga horária de 80h."
+  },
+  {
+   "claim": "Há instituição que insere a extensão na matriz curricular como 'Ciência, pesquisa e extensão', com 120 horas no 1º ano.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0092",
+   "pagina": 41,
+   "valor": "120hs",
+   "variavel": "carga horária de extensão no 1º ano",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "A extensão está inserida na Matriz Curricular como \"Ciência, pesquisa e extensão\" com carga horária de 120hs no 1º ano, \"Extensão - cooperação"
+  },
+  {
+   "claim": "Na mesma instituição, disciplinas de extensão ligadas a sistemas construtivos e patologias somam 120 horas no 3º ano.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0093",
+   "pagina": 41,
+   "valor": "120hs",
+   "variavel": "carga horária de extensão no 3º ano",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "extensão: sistemas construtivos e patologias\" cada um com 120hs no 3° ano."
+  },
+  {
+   "claim": "Em uma das IES, o estágio curricular obrigatório tem 9 créditos, computados como Créditos de Extensão (CEx).",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0094",
+   "pagina": 41,
+   "valor": "9",
+   "variavel": "créditos do estágio curricular computados como extensão",
+   "unidade_de_medida": "créditos",
+   "denominador": null,
+   "denominador_literal": "No entanto, a disciplina \"Estágio curricular em engenharia civil\" possui 9 créditos que são consideradas como Créditos de Extensão (CEx) e está inserido no 9º período."
+  },
+  {
+   "claim": "Uma das instituições organiza a graduação em cinco ciclos e prevê 70 horas de extensão em cada ciclo.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0097",
+   "pagina": 41,
+   "valor": "70h",
+   "variavel": "carga horária de extensão por ciclo",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "A extensão está inserida na Matriz Curricular como \"Projeto de Extensão na Educação Superior\" que acontece que acontece nos 5 ciclos do qual a IES divide a graduação, cada um com carga horária de 70h."
+  },
+  {
+   "claim": "A análise dos sites institucionais cobriu 18 instituições, tratando como unidade administrativa única as que têm polos em cidades diferentes sob a mesma sigla.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0098",
+   "pagina": 42,
+   "valor": "18",
+   "variavel": "instituições analisadas nos sites institucionais",
+   "unidade_de_medida": "instituições",
+   "denominador": null,
+   "denominador_literal": "Das 18 instituições analisadas, duas possuem polos em diferentes cidades e, embora sejam tratadas como unidades distintas segundo os critérios do MEC, foram consideradas nesta pesquisa como uma única unidade administrativa, pois compartilham a mesma sigla, diferenciando-se apenas pelo nome vinculado"
+  },
+  {
+   "claim": "O Sistema Nacional de Habitação de Interesse Social (SNHIS), criado pela Lei nº 11.124/2005, é composto por quatro elementos: FNHIS, Conselho Gestor, PlanHab e sistemas estaduais e municipais.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0113",
+   "pagina": 48,
+   "valor": "quatro",
+   "variavel": "elementos da estrutura do SNHIS",
+   "unidade_de_medida": "elementos",
+   "denominador": null,
+   "denominador_literal": "A estrutura do SNHIS é composta por quatro elementos • Fundo Nacional de Habitação de Interesse Social (FNHIS), responsável por • Conselho Gestor do FNHIS, com participação paritária entre governo e • Plano Nacional de Habitação (PlanHab), instrumento de planejamento de longo • Sistemas estaduais e "
+  },
+  {
+   "claim": "O Plano Nacional de Habitação (PlanHab 2009-2023) estruturou suas propostas em quatro eixos.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0118",
+   "pagina": 50,
+   "valor": "quatro",
+   "variavel": "eixos do PlanHab",
+   "unidade_de_medida": "eixos",
+   "denominador": null,
+   "denominador_literal": "As propostas se estruturaram a partir de quatro eixos: modelo de produtiva da construção civil (Brasil, 2009)."
+  },
+  {
+   "claim": "A Agenda 2030 da ONU é composta por 17 Objetivos de Desenvolvimento Sustentável (ODS) e 169 metas.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0119",
+   "pagina": 51,
+   "valor": "169",
+   "variavel": "metas da Agenda 2030",
+   "unidade_de_medida": "metas",
+   "denominador": "17 ODS",
+   "denominador_literal": "Composta por 17 Objetivos de Desenvolvimento Sustentável (ODS) e 169 metas, a Agenda propõe um pacto universal para a erradicação da pobreza, a redução das desigualdades e a proteção do planeta, tendo como princípio a integração e a indivisibilidade das dimensões do Entre os ODS, destaca-se o Objeti"
+  },
+  {
+   "claim": "Desde 2018, o Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR) destina 2% do orçamento anual de cada CAU estadual ao financiamento de projetos de assistência técnica.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0121",
+   "pagina": 52,
+   "valor": "2%",
+   "variavel": "orçamento anual de cada CAU estadual destinado à assistência técnica",
+   "unidade_de_medida": "%",
+   "denominador": "orçamento anual de cada CAU estadual",
+   "denominador_literal": "Com o mesmo propósito de incentivo à implementação da ATHIS, o Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR) estabeleceu, a partir de 2018, a destinação de 2% do orçamento anual de cada CAU estadual para o financiamento de projetos voltados à assistência técnica (CAU/BR, 2019)."
+  },
+  {
+   "claim": "A NBR 15575:2013, norma de desempenho de edificações habitacionais, define três grandes requisitos voltados ao usuário: segurança, habitabilidade e sustentabilidade.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0138",
+   "pagina": 59,
+   "valor": "três",
+   "variavel": "requisitos de desempenho da NBR 15575 voltados ao usuário",
+   "unidade_de_medida": "requisitos",
+   "denominador": null,
+   "denominador_literal": "A partir dessa estrutura, são definidos três grandes requisitos de desempenho voltados ao usuário: segurança, habitabilidade e sustentabilidade."
+  },
+  {
+   "claim": "A ARIS Dorothy Stang fica a 22 quilômetros de Brasília, no Setor Habitacional Nova Colina, em Sobradinho (5ª Região Administrativa do DF).",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0153",
+   "pagina": 65,
+   "valor": "22",
+   "variavel": "distância entre a ARIS Dorothy Stang e a capital federal",
+   "unidade_de_medida": "quilômetros",
+   "denominador": null,
+   "denominador_literal": "Sua proximidade com a capital federal, a apenas 22 quilômetros de distância, foi um fator determinante para o seu desenvolvimento."
+  },
+  {
+   "claim": "A ocupação que deu origem à ARIS Dorothy Stang, iniciada em 2015 por meio do movimento Frente Nacional de Luta, levou aproximadamente 554 famílias à região.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0154",
+   "pagina": 66,
+   "valor": "554",
+   "variavel": "famílias que chegaram à ocupação",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "A ocupação do território pela comunidade ocorreu por intermédio do movimento social \"Frente Nacional de Luta\" (FNL), que viabilizou a chegada de aproximadamente 554 famílias à região."
+  },
+  {
+   "claim": "A rede de abastecimento de água construída pela CAESB e inaugurada em 2024 atendeu mais de 3 mil moradores da ARIS Dorothy Stang.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0156",
+   "pagina": 67,
+   "valor": "3 mil",
+   "variavel": "moradores atendidos pela rede de água",
+   "unidade_de_medida": "moradores",
+   "denominador": null,
+   "denominador_literal": "Como parte do processo de regularização e urbanização do assentamento, em agosto de 2023, a Companhia de Saneamento Ambiental (CAESB) iniciou a construção da rede de abastecimento de água que, inaugurada em 2024, atendeu mais de 3 mil moradores desse território."
+  },
+  {
+   "claim": "O lote da beneficiária do atendimento ATNH-1 tinha três edificações preexistentes, além da moradia transitória em que ela residia.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0181",
+   "pagina": 78,
+   "valor": "três",
+   "variavel": "edificações preexistentes no lote",
+   "unidade_de_medida": "edificações",
+   "denominador": null,
+   "denominador_literal": "Apresentam-se, a seguir, os objetos de estudo, abordando-se suas respectivas caracterizações, os processos de atendimento realizados, assim como as reflexões 4.3.2.1 ATNH-1: Assistência técnica de nova habitação à beneficiária RPS A ATNH-1 refere-se a um lote habitado por uma mãe, três filhos e uma "
+  },
+  {
+   "claim": "O programa de necessidades da nova habitação (ATNH-1) previu 2 quartos, um para casal e outro para duas pessoas solteiras.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0185",
+   "pagina": 81,
+   "valor": "2",
+   "variavel": "quartos no programa de necessidades",
+   "unidade_de_medida": "quartos",
+   "denominador": null,
+   "denominador_literal": "Verificou-se também a necessidade de um novo banheiro, diante da precariedade das instalações sanitárias do local, o que evidencia a urgência de intervenções A partir destas observações e da entrevista com a moradora, estabeleceu-se, como síntese do Programa de Necessidades, os seguintes ambientes a"
+  },
+  {
+   "claim": "Na ATNH-1, a Etapa 2 da obra concentra 47,42% do valor total, por incluir a locação da caixa d'água e o início do sistema hidrossanitário.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0188",
+   "pagina": 84,
+   "valor": "47,42%",
+   "variavel": "parcela do valor total da obra concentrada na Etapa 2",
+   "unidade_de_medida": "%",
+   "denominador": "valor total da obra da ATNH-1",
+   "denominador_literal": "Observa-se que a Etapa 2 concentra a maior parcela do valor total da obra (47,42%), evidencia a estratégia de execução progressiva da moradia, na qual as etapas foram definidas de acordo com as prioridades de uso da beneficiária."
+  },
+  {
+   "claim": "A família atendida no caso ATMH-3 é composta por duas pessoas: o beneficiário e sua mãe.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0189",
+   "pagina": 84,
+   "valor": "duas",
+   "variavel": "pessoas na família atendida",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "4.3.2.2 ATMH-3: Assistência técnica de melhoria habitacional ao beneficiário APS A edificação referente à ATMH-3 está situada em um lote de meio de quadra e abriga uma família composta por duas pessoas: o beneficiário APS e sua mãe."
+  },
+  {
+   "claim": "A moradia preexistente do caso ATMH-3 tinha sala e cozinha integradas, dois quartos e um banheiro.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0190",
+   "pagina": 84,
+   "valor": "dois",
+   "variavel": "quartos da moradia preexistente",
+   "unidade_de_medida": "quartos",
+   "denominador": null,
+   "denominador_literal": "A casa possui uma configuração simples, composta por sala e cozinha integradas, dois quartos e um banheiro (Figura 18)."
+  },
+  {
+   "claim": "O programa de necessidades da melhoria habitacional (ATMH-3) manteve 2 quartos, um para o beneficiário e um para a mãe.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0193",
+   "pagina": 87,
+   "valor": "2",
+   "variavel": "quartos no programa de necessidades",
+   "unidade_de_medida": "quartos",
+   "denominador": null,
+   "denominador_literal": "Além disso, é essencial a finalização dos acabamentos internos, com atenção ao banheiro, que necessita de impermeabilização e revestimento cerâmico para evitar problemas de infiltração, ventilação natural e melhoria das condições de higiene e durabilidade da edificação, vinculados à sustentabilidade"
+  },
+  {
+   "claim": "Com as ampliações e melhorias propostas no caso ATMH-3, a edificação passou a ter área total de construção de 88,17 m².",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0194",
+   "pagina": 87,
+   "valor": "88,17 m²",
+   "variavel": "área total de construção após a ampliação",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "A concepção arquitetônica proposta previu ampliações e melhorias habitacionais que resultaram em uma edificação com área total de construção de 88,17 m² (Figura 21)."
+  },
+  {
+   "claim": "No caso ATMH-3, a Etapa 1 concentra 48,60% do valor orçado, seguida pela Etapa 2 (39,05%) e pela Etapa 3 (12,35%).",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0199",
+   "pagina": 92,
+   "valor": "48,60%",
+   "variavel": "parcela do valor orçado concentrada na Etapa 1",
+   "unidade_de_medida": "%",
+   "denominador": "valor total orçado da ATMH-3",
+   "denominador_literal": "Observa-se que a Etapa 1 concentra a maior parcela do valor total (48,60%), seguida pelas Etapa 2 (39,05%) e Etapa 3 (12,35%)."
+  },
+  {
+   "claim": "Sem ensaios de sondagem do solo, adotaram-se vigas baldrame sob todas as paredes apoiadas em blocos sobre estacas tipo broca, que transferem cargas a camadas geralmente situadas a mais de 5 metros de profundidade.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0210",
+   "pagina": 96,
+   "valor": "5 metros",
+   "variavel": "profundidade das camadas de solo potencialmente mais resistentes",
+   "unidade_de_medida": "metros",
+   "denominador": null,
+   "denominador_literal": "Trata-se de uma solução construtiva relativamente simples, que não exige mão de obra altamente especializada e possibilita a transferência das cargas para camadas de solo potencialmente mais resistentes, geralmente localizadas a profundidades superiores a 5 metros."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A pesquisa sustenta que a participação de estudantes de engenharia em extensão universitária voltada à ATHIS tem potencial formativo significativo, por unir conhecimento técnico e leitura de demandas sociais.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0007",
+   "pagina": 6
+  },
+  {
+   "claim": "O objetivo geral é observar como a prática extensionista em ATHIS contribui para a formação do engenheiro civil, em consonância com as diretrizes curriculares nacionais.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0016",
+   "pagina": 15
+  },
+  {
+   "claim": "A pesquisa adota abordagem qualitativa e exploratória, justificada pelo fato de a inserção do engenheiro civil na ATHIS ser tema pouco estudado profissionalmente.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0018",
+   "pagina": 15
+  },
+  {
+   "claim": "O estudo de caso é o Projeto de Extensão ATHOS, analisado por observação participante, método que permite imersão em situação real de ATHIS e articulação entre teoria e prática.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0020",
+   "pagina": 16
+  },
+  {
+   "claim": "O projeto final da ATNH-1 resultou em uma casa nova em concreto armado, com paredes de tijolo cerâmico furado, telhas de fibrocimento e execução prevista em etapas, começando pelo quarto que substituiu o cômodo provisório insalubre.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0186",
+   "pagina": 81
+  },
+  {
+   "claim": "As Diretrizes Curriculares Nacionais (DCNs) proclamam a formação de engenheiros críticos e socialmente responsáveis, mas pouco avançam em indicar metodologias pedagógicas capazes de efetivar essa proposta.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0041",
+   "pagina": 25
+  },
+  {
+   "claim": "A literatura indica que metodologias ativas e experiências extensionistas em comunidades vulneráveis são espaços privilegiados para a formação ética e social do engenheiro.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0053",
+   "pagina": 28
+  },
+  {
+   "claim": "A autora argumenta que a extensão presencial permite integração direta entre estudantes e beneficiários, enquanto a predominância do ensino a distância cria novos desafios para programas de extensão comunitária.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0085",
+   "pagina": 39
+  },
+  {
+   "claim": "A incorporação da extensão às matrizes curriculares das IES do DF varia muito: algumas têm disciplinas específicas, outras a incluem de forma parcial, e a UnB a vincula aos créditos do estágio curricular, sem disciplina exclusiva.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0100",
+   "pagina": 42
+  },
+  {
+   "claim": "Ainda que a extensão esteja formalmente nas diretrizes curriculares, sua materialização nos cursos de Engenharia Civil do DF é desigual e, na maioria dos casos, pouco estruturada.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0102",
+   "pagina": 43
+  },
+  {
+   "claim": "A Lei nº 11.888/2008, marco legal da assistência técnica gratuita, enfrentou obstáculos de implementação: desconhecimento dos municípios, falta de integração entre entes federativos e escassez de recursos.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0117",
+   "pagina": 50
+  },
+  {
+   "claim": "O Projeto ATHOS tem equipe multidisciplinar de docentes arquitetos e engenheiros, mas seus discentes são majoritariamente de Arquitetura e Urbanismo; ainda assim, as atividades exigem competências típicas da engenharia civil.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0152",
+   "pagina": 64
+  },
+  {
+   "claim": "A equipe do ATHOS adota metodologia participativa, envolvendo os beneficiários nas decisões projetuais e desenvolvendo nos estudantes escuta ativa, negociação e adaptação de soluções.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0168",
+   "pagina": 72
+  },
+  {
+   "claim": "O projeto estrutural de casas térreas de HIS deve conciliar simplicidade, economia e segurança, respeitando critérios normativos mesmo em edificações de baixa complexidade.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0203",
+   "pagina": 94
+  },
+  {
+   "claim": "Para permitir execução em etapas, a equipe optou por fragmentar fundação e estrutura, evitando deixar esperas de armadura expostas, cuja oxidação comprometeria as ligações e a segurança estrutural.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0207",
+   "pagina": 95
+  },
+  {
+   "claim": "A ausência de laje de forro reduz custos, mas torna a estabilidade mais sensível e exige orientar a moradora de que demolições ou ampliações sem acompanhamento técnico podem comprometer a segurança.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0212",
+   "pagina": 96
+  },
+  {
+   "claim": "No caso ATMH-3, o sistema estrutural existente tinha descontinuidade e desalinhamento entre vigas e pilares, ausência de amarração das alvenarias e cintas irregulares.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0216",
+   "pagina": 97
+  },
+  {
+   "claim": "Como a análise estrutural foi apenas visual e qualitativa, optou-se pela preservação máxima das paredes existentes, evitando demolições que pudessem desequilibrar a edificação.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0220",
+   "pagina": 98
+  },
+  {
+   "claim": "A formação acadêmica tradicional concentra-se em projetos e dimensionamentos em condições ideais, enquanto a HIS impõe restrições de recursos, ausência de documentação técnica e dinâmicas de autoconstrução.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0236",
+   "pagina": 104
+  },
+  {
+   "claim": "A pesquisa conclui que a extensão universitária é componente relevante na construção de um perfil profissional tecnicamente qualificado, ético e socialmente comprometido.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0239",
+   "pagina": 105
+  },
+  {
+   "claim": "A autora defende que o engenheiro civil é agente necessário na ATHIS, mobilizando projeto, construção e gestão de obras para traduzir necessidades das famílias em intervenções viáveis e seguras.",
+   "unidade_id": "costa-2026-assistencia-tecnica:u0240",
+   "pagina": 106
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A avaliação da segurança da unidade habitacional foi qualitativa, feita por leitura visual das condições estruturais e construtivas, sem métodos laboratoriais ou avaliações normativas (u0199, p.92).",
+  "O estudo de caso restringe-se a dois atendimentos (ATNH-1 e ATMH-3) entre as nove famílias atendidas pelo Projeto ATHOS em 2024 na ARIS Dorothy Stang (u0146, p.63; u0177, p.77).",
+  "Os orçamentos foram elaborados com composições do SINAPI e incidência de BDI, e podem não corresponder ao custo efetivamente despendido pelas famílias, que recorrem a autoconstrução e materiais de menor custo (u0201, p.93; u0202, p.94).",
+  "Não houve ensaios de sondagem para caracterizar o solo, situação recorrente por limitação financeira dos beneficiários (u0210, p.96).",
+  "A pesquisa não avaliou a efetividade das ações extensionistas nos cursos a distância, o que motivou o recorte nas IES com oferta presencial (u0087, p.40).",
+  "A análise das IES do DF baseia-se no que os sites institucionais divulgam, e a própria obra registra falta de transparência e informações desatualizadas em várias instituições (u0101, p.42)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode generalizar os resultados de Sobradinho/DF (nove famílias atendidas, dois casos analisados) para o Brasil: o desenho é um estudo de caso qualitativo, não uma amostra representativa.",
+  "Não se pode afirmar que as intervenções do ATHOS melhoraram comprovadamente o desempenho ou a segurança das moradias: não houve ensaio, medição normativa nem avaliação pós-ocupação; a leitura foi visual e qualitativa.",
+  "Não se pode dizer que a curricularização da extensão está concluída ou ausente no país a partir do levantamento do DF (30 IES, 18 analisadas em sites), que é um recorte territorial e documental.",
+  "Não se pode atribuir à pesquisa o déficit de 6 milhões de domicílios nem os 20,77% de habitação precária: são dados secundários da Fundação João Pinheiro (FJP, 2025).",
+  "Não se pode apresentar o Projeto ATHOS como projeto de formação em engenharia civil: a equipe discente é predominantemente de Arquitetura e Urbanismo, e a pesquisa observa o potencial formativo para engenheiros, não uma prática consolidada nessa área.",
+  "Não se pode converter os percentuais orçamentários (47,42%; 48,60%) em custo real das obras, porque derivam de planilhas SINAPI com BDI e não do gasto efetivo das famílias.",
+  "Não se pode afirmar que a NBR 15575 é inviável para toda HIS: a obra relata críticas da literatura a requisitos específicos (térmico, acústico, estrutural) em contextos de restrição orçamentária, não um veredito normativo.",
+  "Não se pode tratar a Lei nº 11.888/2008 como política plenamente implementada: a própria obra descreve obstáculos de aplicação e falta de recursos."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "A obra é diretamente sobre ATHIS: investiga a assistência técnica gratuita para habitação de interesse social como campo de atuação do engenheiro civil e como prática extensionista formativa, com estudo de caso em melhorias habitacionais e nova habitação na ARIS Dorothy Stang. Dialoga com HIS pelo percurso histórico das políticas habitacionais e pelos referenciais de adequação, mas seu eixo é a formação profissional e a extensão universitária em ATHIS, não a produção habitacional em escala."
+ }
 }

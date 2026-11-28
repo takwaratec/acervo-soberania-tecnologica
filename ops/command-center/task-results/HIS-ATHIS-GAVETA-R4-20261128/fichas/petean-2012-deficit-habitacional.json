@@ -1,431 +1,463 @@
 {
-  "obra": "petean-2012-deficit-habitacional",
-  "titulo": "Déficit Habitacional: Um indicador como função controle para políticas públicas",
-  "autoria": "Petean, Gustavo Henrique",
-  "ano": 2012,
-  "tipo": "dissertação",
-  "veiculo": "Universidade Federal de Mato Grosso do Sul (UFMS) — Programa de Pós-Graduação strictu sensu em Administração, Campo Grande",
-  "doi_ou_url": null,
-  "tese": "O déficit habitacional calculado pela Fundação João Pinheiro (FJP) mede a carência de moradias, mas pode ser reconstruído como um índice sintético de 0 a 1, calculável por qualquer município com dados do Censo, e usado como função-controle (instrumento de acompanhamento) das políticas públicas habitacionais.",
-  "objetivo": "Avaliar a adequabilidade do indicador de déficit habitacional usado oficialmente no Brasil e calcular esse déficit, na forma de um indicador próprio, para o município de Campo Grande (MS) com base no Censo 2010.",
-  "metodo": "Pesquisa quantitativa, de corte transversal, com dados secundários (Censo 2010/IBGE, PNAD 2008 e relatórios da FJP), tratados no software estatístico MINITAB. Como a FJP divulga o déficit do PNAD apenas por estado, o déficit municipal foi estimado por proporção: aplicou-se ao município a fatia estadual de 32,89% dos domicílios. O modelo foi validado refazendo o mesmo cálculo para o Censo 2000 e comparando com o resultado da FJP (2005). O indicador final soma deficiência de estoque e inadequação, normalizado numa escala de 0 a 1, e foi julgado contra as nove propriedades desejáveis de um indicador social propostas por Januzzi.",
-  "corpus_da_obra": "Dados do Censo Demográfico 2010 e da PNAD 2008/2009 (IBGE), relatórios metodológicos da Fundação João Pinheiro (2005, 2011), o Censo 2000 para validação, e o conjunto das leis municipais de Campo Grande que tratam de habitação (de 1948 a 2011, incluindo leis complementares do plano diretor e da política municipal de habitação de interesse social).",
-  "achados_quantitativos": [
-    {
-      "claim": "Campo Grande tinha 249.800 domicílios particulares permanentes no Censo 2010, base de todo o cálculo do déficit municipal.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0005",
-      "pagina": 7,
-      "valor": "249800",
-      "variavel": "domicílios particulares permanentes",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Faltavam 31.766 domicílios em Campo Grande para alojar todas as famílias residentes no município.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0005",
-      "pagina": 7,
-      "valor": "31766",
-      "variavel": "déficit habitacional (domicílios necessários)",
-      "unidade_de_medida": "domicílios",
-      "denominador": "famílias residentes no município"
-    },
-    {
-      "claim": "Havia 110.024 domicílios particulares permanentes em situação de inadequação habitacional em Campo Grande.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0005",
-      "pagina": 7,
-      "valor": "110024",
-      "variavel": "domicílios com inadequação habitacional",
-      "unidade_de_medida": "domicílios",
-      "denominador": "domicílios particulares permanentes"
-    },
-    {
-      "claim": "Em 2011 Campo Grande tinha apenas três aglomerados subnormais (antigas favelas) reconhecidos.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0010",
-      "pagina": 14,
-      "valor": "três",
-      "variavel": "aglomerados subnormais existentes no município",
-      "unidade_de_medida": "aglomerados",
-      "denominador": null
-    },
-    {
-      "claim": "A população de Campo Grande cresceu 1,73% entre 2000 e 2010, acima da média nacional de 1,12%.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0015",
-      "pagina": 17,
-      "valor": "1,73%",
-      "variavel": "taxa de crescimento populacional 2000-2010",
-      "unidade_de_medida": "%",
-      "denominador": "população de 2000 (média nacional comparativa: 1,12%)"
-    },
-    {
-      "claim": "O município concentrava 32,89% dos domicílios totais de Mato Grosso do Sul e 32,13% da população estadual em 2010 — percentual usado como coeficiente para estimar o déficit municipal a partir do estadual.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0015",
-      "pagina": 17,
-      "valor": "32,89%",
-      "variavel": "participação do município nos domicílios do estado",
-      "unidade_de_medida": "%",
-      "denominador": "domicílios totais de Mato Grosso do Sul"
-    },
-    {
-      "claim": "O Programa Minha Casa, Minha Vida foi lançado em 2009 com a proposta de construir um milhão de unidades residenciais.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0077",
-      "pagina": 44,
-      "valor": "um milhão",
-      "variavel": "unidades residenciais previstas no PMCMV",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "No início do século XX, apenas 10% da população brasileira vivia em cidades — ponto de partida da urbanização que gera o problema habitacional.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0081",
-      "pagina": 45,
-      "valor": "10%",
-      "variavel": "população urbana no início do século XX",
-      "unidade_de_medida": "%",
-      "denominador": "população total do Brasil"
-    },
-    {
-      "claim": "Em 1940, 18,8 milhões de pessoas (26,3% dos habitantes) viviam em cidades brasileiras; em 2010, 84,35% dos mais de 190 milhões de brasileiros residiam em cidades.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0082",
-      "pagina": 46,
-      "valor": "84,35%",
-      "variavel": "população residente em cidades",
-      "unidade_de_medida": "%",
-      "denominador": "população total brasileira (1940: 26,3%)"
-    },
-    {
-      "claim": "O Banco Nacional de Habitação (BNH) era financiado por uma contribuição compulsória de um por cento sobre a folha de salários regida pela CLT.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0088",
-      "pagina": 47,
-      "valor": "um por cento",
-      "variavel": "alíquota compulsória sobre a folha de salários",
-      "unidade_de_medida": "%",
-      "denominador": "folha de salários sujeita à CLT"
-    },
-    {
-      "claim": "Segundo o relatório anual do BNH de 1971, apenas 24% das demandas habitacionais foram atendidas desde o início do programa.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0092",
-      "pagina": 49,
-      "valor": "24%",
-      "variavel": "demandas atendidas pelo BNH",
-      "unidade_de_medida": "%",
-      "denominador": "demandas acumuladas desde o início do programa"
-    },
-    {
-      "claim": "O Programa Nacional de Habitação Urbana (PNHU), criado pela Lei 11.977/2009, recebeu dois bilhões e quinhentos mil reais.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0096",
-      "pagina": 50,
-      "valor": "dois bilhões e quinhentos mil reais",
-      "variavel": "orçamento do PNHU",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "Um bilhão de reais do PMCMV foi destinado a municípios de até cinquenta mil habitantes, para famílias com renda inferior a três salários mínimos.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0098",
-      "pagina": 51,
-      "valor": "Um bilhão de reais",
-      "variavel": "recursos destinados a municípios de até 50 mil habitantes",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "No início da década de 1950, a região urbana de Campo Grande tinha pouco mais de 33 mil habitantes — escala que explica a fraca preocupação legislativa com habitação à época.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0100",
-      "pagina": 52,
-      "valor": "33 mil",
-      "variavel": "população urbana do município",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A lei municipal 1.429/1973 fixou lote mínimo de 250 m², com no mínimo 10 metros de frente, nas novas áreas urbanizadas de Campo Grande.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0103",
-      "pagina": 53,
-      "valor": "250 m²",
-      "variavel": "área mínima de lote",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "A lei 1.913/1980, que criou o PROMORAR, admitia casa popular com apenas 11,50 metros quadrados somando cozinha (4 m²), banheiro (1,5 m²) e sala (6 m²).",
-      "unidade_id": "petean-2012-deficit-habitacional:u0108",
-      "pagina": 56,
-      "valor": "11,50 metros quadrados",
-      "variavel": "área mínima da residência admitida em lei",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "Mais de 14 mil metros quadrados foram destinados à urbanização da Vila Nhanhá, primeiro projeto registrado de urbanização de aglomerado subnormal em Campo Grande (lei 2.024/1982).",
-      "unidade_id": "petean-2012-deficit-habitacional:u0109",
-      "pagina": 57,
-      "valor": "14 mil metros quadrados",
-      "variavel": "área destinada à urbanização de aglomerado",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa de Parcelamento Social (P.P.S.), criado em 1988, destinou às famílias carentes lotes com no máximo 200 metros quadrados.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0110",
-      "pagina": 58,
-      "valor": "200 metros quadrados",
-      "variavel": "área máxima do lote",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "A prefeitura abriu crédito especial de R$ 349.500,00 para a Secretaria Municipal de Habitação comprar e revender cestas básicas de material de construção (lei 3.213/1995).",
-      "unidade_id": "petean-2012-deficit-habitacional:u0112",
-      "pagina": 59,
-      "valor": "R$ 349.500,00",
-      "variavel": "crédito especial aberto para a SEHAF",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A lei 3.563/1998 determinou que no mínimo 30% das unidades de todos os programas de loteamento e habitação popular fossem destinadas a mulheres chefes de família.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0116",
-      "pagina": 60,
-      "valor": "30%",
-      "variavel": "unidades destinadas a mulheres chefes de família",
-      "unidade_de_medida": "%",
-      "denominador": "unidades construídas em programas de loteamento e habitação popular"
-    },
-    {
-      "claim": "Com a lei 4.020/2003, que reservou 10% das casas a famílias com deficientes, Campo Grande passou a reservar 40% das habitações públicas a grupos específicos.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0118",
-      "pagina": 61,
-      "valor": "40%",
-      "variavel": "casas reservadas a grupos específicos por lei",
-      "unidade_de_medida": "%",
-      "denominador": "casas construídas pelo poder público municipal"
-    },
-    {
-      "claim": "A sede municipal de Campo Grande ocupa 35.302,82 hectares, divididos em sete regiões usadas para desagregar o indicador.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0120",
-      "pagina": 61,
-      "valor": "35.302,82 hectares",
-      "variavel": "área do município (sede)",
-      "unidade_de_medida": "hectares",
-      "denominador": null
-    },
-    {
-      "claim": "A lei complementar 107/2007 elevou o total de parcelamentos de Campo Grande de 763 para 786, distribuídos em 74 bairros.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0125",
-      "pagina": 64,
-      "valor": "786 parcelamentos",
-      "variavel": "parcelamentos do município",
-      "unidade_de_medida": "parcelamentos",
-      "denominador": "74 bairros"
-    },
-    {
-      "claim": "Em 2010 a prefeitura desafetou área de mais de 670 mil metros quadrados na fazenda Bálsamo e a destinou à Empresa Municipal de Habitação.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0127",
-      "pagina": 65,
-      "valor": "670 mil metros quadrados",
-      "variavel": "área desafetada no município",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "A metodologia da FJP considera 50 anos como tempo máximo de vida útil de um imóvel sem reforma, acima do qual ele é depreciado.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0133",
-      "pagina": 68,
-      "valor": "50 anos",
-      "variavel": "vida útil máxima do imóvel",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O adensamento excessivo é definido como média igual ou superior a três indivíduos por cômodo, excluídos cozinha e banheiro.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0135",
-      "pagina": 69,
-      "valor": "três",
-      "variavel": "limite de moradores por cômodo para caracterizar adensamento excessivo",
-      "unidade_de_medida": "indivíduos por cômodo",
-      "denominador": null
-    },
-    {
-      "claim": "Os domicílios de Campo Grande sem tratamento de esgoto caíram de 125.914 (68,69%) em 2000 para 98.871 (39,58%) em 2010.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0141",
-      "pagina": 73,
-      "valor": "98.871",
-      "variavel": "domicílios sem tratamento de esgoto",
-      "unidade_de_medida": "domicílios",
-      "denominador": "domicílios totais do município (39,58%)"
-    },
-    {
-      "claim": "O autor adotou a proporção de 40% dos gastos para adequar moradias existentes e 60% para construir domicílios novos, referência usada nos planos de Santa Catarina e de São Gabriel (RS).",
-      "unidade_id": "petean-2012-deficit-habitacional:u0144",
-      "pagina": 74,
-      "valor": "40%",
-      "variavel": "proporção dos gastos em adequação",
-      "unidade_de_medida": "%",
-      "denominador": "gasto habitacional total (60% em domicílios novos)"
-    },
-    {
-      "claim": "No bairro Aero Rancho, dos 5.503 domicílios sem tratamento de esgoto, 4.841 tinham apenas esse problema de infraestrutura.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0148",
-      "pagina": 76,
-      "valor": "4.841",
-      "variavel": "domicílios com problema exclusivo de esgotamento sanitário",
-      "unidade_de_medida": "residências",
-      "denominador": "5.503 domicílios sem tratamento de esgoto no bairro"
-    },
-    {
-      "claim": "O índice de déficit habitacional calculado para os bairros de Campo Grande variou entre 0,116 e 0,464, com média municipal de 0,25.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0152",
-      "pagina": 84,
-      "valor": "0,116 e 0,464",
-      "variavel": "índice de déficit habitacional por bairro",
-      "unidade_de_medida": "índice (0 a 1)",
-      "denominador": "média municipal de 0,25"
-    },
-    {
-      "claim": "O autor fixa em 30% da renda bruta o teto de comprometimento com aluguel a partir do qual a família entra no déficit.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0174",
-      "pagina": 93,
-      "valor": "30%",
-      "variavel": "teto de comprometimento da renda com aluguel",
-      "unidade_de_medida": "%",
-      "denominador": "renda bruta familiar"
-    },
-    {
-      "claim": "Conclusão do cálculo: 31.766 famílias precisam de residência em Campo Grande, das quais 9.802 por pagarem aluguel acima de 30% da renda; outras 110.024 residências são inadequadas e o adensamento excessivo atinge mais de 5.800 famílias.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0175",
-      "pagina": 94,
-      "valor": "31.766",
-      "variavel": "famílias que necessitam de residência",
-      "unidade_de_medida": "famílias",
-      "denominador": "município de Campo Grande (9.802 por ônus de aluguel)"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "O déficit habitacional oficial brasileiro é calculado pela Fundação João Pinheiro (FJP, instituição do governo de Minas Gerais) com base nas pesquisas do IBGE, e o problema vem se arrastando desde os anos 1930, agravando-se com o êxodo rural a partir de 1950.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0005",
-      "pagina": 7
-    },
-    {
-      "claim": "A FJP divide o problema em dois: falta de domicílios (déficit por reposição ou incremento de estoque) e domicílios que existem mas precisam de melhoria (inadequação) — distinção que muda o tipo de política necessária.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0012",
-      "pagina": 15
-    },
-    {
-      "claim": "Há variáveis relevantes que os questionários do Censo e da PNAD não captam, e por dificuldade metodológica elas ficam fora do cálculo oficial do déficit — é dessa lacuna que nasce a pesquisa.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0012",
-      "pagina": 15
-    },
-    {
-      "claim": "A urbanização brasileira concentrou serviços no centro e empurrou os mais pobres para a periferia, o que intensifica a marginalização e a valorização imobiliária — e, com ela, o déficit habitacional.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0084",
-      "pagina": 46
-    },
-    {
-      "claim": "A política habitacional do período militar foi usada para fins periféricos ao problema da moradia: gerar emprego e renda na construção civil e sustentar politicamente o governo, com apoio na ideia de que a casa própria torna o trabalhador conservador.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0091",
-      "pagina": 48
-    },
-    {
-      "claim": "O BNH atendeu parcela pequena da demanda e teve o acesso aos recursos dificultado por intermediários, além do risco de aplicar verbas em áreas estranhas à habitação (Bolaffi, 1982).",
-      "unidade_id": "petean-2012-deficit-habitacional:u0092",
-      "pagina": 49
-    },
-    {
-      "claim": "As condições mínimas exigidas pela lei 1.913/1980 eram ínfimas: cumpria-se a demanda quantitativa por residências sem garantir habitabilidade.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0108",
-      "pagina": 56
-    },
-    {
-      "claim": "A urbanização da Vila Nhanhá (lei 2.024/1982) é o primeiro registro, nos documentos analisados, de projeto de urbanização de aglomerado subnormal em Campo Grande.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0109",
-      "pagina": 57
-    },
-    {
-      "claim": "A criação da Secretaria Municipal de Habitação (1990) e da empresa municipal de habitação (EMHA) marca a institucionalização da política habitacional local, uma das poucas empresas municipais de habitação do país.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0111",
-      "pagina": 58
-    },
-    {
-      "claim": "Os dados divulgados pela FJP em 2011, baseados na PNAD 2008, não descem ao município: cobrem apenas o estado, de modo que o déficit de Campo Grande não é publicado por nenhuma fonte oficial.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0138",
-      "pagina": 71
-    },
-    {
-      "claim": "Diante da ausência de dados municipais desagregados, o déficit municipal foi obtido por previsão proporcional do déficit estadual, usando a participação do município (32,89% dos domicílios) — ou seja, é estimativa, não medição direta.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0139",
-      "pagina": 72
-    },
-    {
-      "claim": "A validação refez o cálculo para o Censo 2000 e encontrou alta proximidade com o resultado da FJP (2005), o que sustenta a estratégia de estimativa.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0140",
-      "pagina": 72
-    },
-    {
-      "claim": "O indicador final só pôde somar dois blocos (déficit e inadequação), porque os itens de habitação precária e coabitação familiar vêm agregados num único item no resultado da FJP, impedindo abrir suas subdivisões.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0142",
-      "pagina": 73
-    },
-    {
-      "claim": "O indicador varia de 0 a 1 (zero = menor déficit, um = maior déficit possível) e pode ser recalculado por outros municípios com dados secundários, com periodicidade maior que a da FJP.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0146",
-      "pagina": 75
-    },
-    {
-      "claim": "O mapeamento por bairros mostra que o perímetro central concentra apenas bairros com índice abaixo da média municipal, enquanto a periferia apresenta os maiores índices — padrão consistente com a valorização fundiária descrita por Maricato (2001).",
-      "unidade_id": "petean-2012-deficit-habitacional:u0152",
-      "pagina": 84
-    },
-    {
-      "claim": "O problema de esgotamento sanitário segue o mesmo padrão centro-periferia do déficit, e ambos variam em sentido inverso ao percentual de domicílios alugados, mais alto no centro.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0153",
-      "pagina": 85
-    },
-    {
-      "claim": "O autor reconhece como limitação principal não ter medido a idade média dos domicílios: o Censo não pergunta isso e o cadastro municipal (BIC) está defasado por reformas irregulares ou não registradas.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0158",
-      "pagina": 87
-    },
-    {
-      "claim": "Sete das nove propriedades desejáveis de um indicador social (Januzzi) foram atendidas; o indicador ainda incorpora o custo excessivo com aluguel, item que a FJP não calculava com o Censo 2000.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0163",
-      "pagina": 89
-    },
-    {
-      "claim": "O indicador é declarado adequado e replicável, mas aproximativo: encontrou valores próximos, não idênticos, aos divulgados pela FJP, e pode ser atualizado a cada dois anos com o PNAD.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0172",
-      "pagina": 92
-    },
-    {
-      "claim": "A política habitacional de Campo Grande é majoritariamente incrementalista, com episódios de ciclo de política (policy cycle) acionados por pressão social em áreas de risco, como as sujeitas a inundação.",
-      "unidade_id": "petean-2012-deficit-habitacional:u0175",
-      "pagina": 94
-    },
-    {
-      "claim": "A obra sugere que a percepção dos moradores sobre o déficit seja pesquisada em separado, pois ela revela itens que a literatura desconsidera (como pavimentação) e encobre outros de extrema importância (como esgotamento sanitário).",
-      "unidade_id": "petean-2012-deficit-habitacional:u0174",
-      "pagina": 93
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A idade média dos domicílios não foi levantada: o questionário do Censo não a coleta, o cadastro municipal (BIC) está desatualizado e o levantamento amostral exigiria engenheiro, o que não se concretizou — por isso a depreciação dos imóveis não entra no cálculo.",
-    "O déficit municipal é uma previsão proporcional do déficit estadual da FJP, não uma medição direta, porque os dados divulgados não descem ao nível do município.",
-    "Os itens de habitação precária e coabitação familiar não puderam ser abertos nas suas subdivisões, pois o resultado da FJP os apresenta agregados.",
-    "Sete das nove propriedades desejáveis de Januzzi são atendidas; especificidade e sensibilidade do indicador são reconhecidas como os pontos mais frágeis.",
-    "O teto de 30% da renda para o ônus do aluguel é uma convenção aceita como verdadeira, ainda que discutível e sujeita a incluir ou excluir famílias indevidamente.",
-    "O valor do aluguel não pôde ser usado como variável: não foi divulgado no Censo 2010 nem consta do Censo 2000, e o PNAD não cobre o município."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode dizer que 'a FJP calcula o déficit de Campo Grande em 31.766 domicílios': esse número é a estimativa do autor, obtida por proporção do déficit estadual; a FJP divulga apenas o dado estadual (u0138, u0139).",
-    "Não se pode tratar os 110.024 domicílios inadequados como medição censitária direta: o número resulta de estimativa proporcional com ajustes no item esgoto (u0139, u0141, u0142, u0148).",
-    "Não se pode afirmar que o indicador está validado para todos os municípios brasileiros: só foi aplicado e conferido em Campo Grande (com exemplo de bairro), e a replicabilidade é uma possibilidade argumentada pelo autor, não um teste feito (u0158, u0170, u0172).",
-    "Não se pode dizer que o déficit de Campo Grande cresceu ou caiu entre 2000 e 2010: a comparação com 2000 serviu para validar o método de estimativa, não para medir evolução (u0140).",
-    "Não se pode ler os 40% de habitações reservadas como 40% do estoque habitacional do município: é regra legal de reserva em programas públicos (30% para mulheres chefes de família + 10% para famílias com deficientes) (u0116, u0118).",
-    "Não se pode generalizar o padrão centro-periferia encontrado em Campo Grande como lei nacional: o estudo é de um município, com dados estimados, e o próprio autor trata a sensibilidade do indicador na série histórica como não verificável (u0152, u0169).",
-    "Não se pode citar a obra como fonte de um número de déficit habitacional nacional: ela não calcula o déficit do Brasil, apenas discute a metodologia da FJP."
-  ],
-  "pertinencia": {
-    "escopo": "HIS",
-    "justificativa": "A obra é núcleo temático de Habitação de Interesse Social: discute o conceito e a medição do déficit habitacional, a trajetória do BNH ao Minha Casa Minha Vida e a política municipal de habitação de interesse social de Campo Grande (PHIS, POLHIS, PHABIS), com padrões mínimos de moradia e reserva legal de unidades para grupos específicos. É limítrofe em relação a ATHIS: não trata de assistência técnica, autogestão ou melhoria de unidades por assessoria técnica, embora a inadequação de domicílios e o déficit de infraestrutura que mede sejam exatamente o público-alvo da ATHIS."
+ "obra": "petean-2012-deficit-habitacional",
+ "titulo": "Déficit Habitacional: Um indicador como função controle para políticas públicas",
+ "autoria": "Petean, Gustavo Henrique",
+ "ano": 2012,
+ "tipo": "dissertação",
+ "veiculo": "Universidade Federal de Mato Grosso do Sul (UFMS) — Programa de Pós-Graduação strictu sensu em Administração, Campo Grande",
+ "doi_ou_url": null,
+ "tese": "O déficit habitacional calculado pela Fundação João Pinheiro (FJP) mede a carência de moradias, mas pode ser reconstruído como um índice sintético de 0 a 1, calculável por qualquer município com dados do Censo, e usado como função-controle (instrumento de acompanhamento) das políticas públicas habitacionais.",
+ "objetivo": "Avaliar a adequabilidade do indicador de déficit habitacional usado oficialmente no Brasil e calcular esse déficit, na forma de um indicador próprio, para o município de Campo Grande (MS) com base no Censo 2010.",
+ "metodo": "Pesquisa quantitativa, de corte transversal, com dados secundários (Censo 2010/IBGE, PNAD 2008 e relatórios da FJP), tratados no software estatístico MINITAB. Como a FJP divulga o déficit do PNAD apenas por estado, o déficit municipal foi estimado por proporção: aplicou-se ao município a fatia estadual de 32,89% dos domicílios. O modelo foi validado refazendo o mesmo cálculo para o Censo 2000 e comparando com o resultado da FJP (2005). O indicador final soma deficiência de estoque e inadequação, normalizado numa escala de 0 a 1, e foi julgado contra as nove propriedades desejáveis de um indicador social propostas por Januzzi.",
+ "corpus_da_obra": "Dados do Censo Demográfico 2010 e da PNAD 2008/2009 (IBGE), relatórios metodológicos da Fundação João Pinheiro (2005, 2011), o Censo 2000 para validação, e o conjunto das leis municipais de Campo Grande que tratam de habitação (de 1948 a 2011, incluindo leis complementares do plano diretor e da política municipal de habitação de interesse social).",
+ "achados_quantitativos": [
+  {
+   "claim": "Campo Grande tinha 249.800 domicílios particulares permanentes no Censo 2010, base de todo o cálculo do déficit municipal.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0005",
+   "pagina": 7,
+   "valor": "249800",
+   "variavel": "domicílios particulares permanentes",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "O município possui 249800 domicílios particulares permanentes, e necessita ainda de 31766 domicílios para suprir a carência de todas as famílias residentes."
+  },
+  {
+   "claim": "Faltavam 31.766 domicílios em Campo Grande para alojar todas as famílias residentes no município.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0005",
+   "pagina": 7,
+   "valor": "31766",
+   "variavel": "déficit habitacional (domicílios necessários)",
+   "unidade_de_medida": "domicílios",
+   "denominador": "famílias residentes no município",
+   "denominador_literal": "O município possui 249800 domicílios particulares permanentes, e necessita ainda de 31766 domicílios para suprir a carência de todas as famílias residentes."
+  },
+  {
+   "claim": "Havia 110.024 domicílios particulares permanentes em situação de inadequação habitacional em Campo Grande.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0005",
+   "pagina": 7,
+   "valor": "110024",
+   "variavel": "domicílios com inadequação habitacional",
+   "unidade_de_medida": "domicílios",
+   "denominador": "domicílios particulares permanentes",
+   "denominador_literal": "E dentre os domicílios particulares permanentes, 110024 domicílios possuem problemas de inadequação habitacional."
+  },
+  {
+   "claim": "Em 2011 Campo Grande tinha apenas três aglomerados subnormais (antigas favelas) reconhecidos.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0010",
+   "pagina": 14,
+   "valor": "três",
+   "variavel": "aglomerados subnormais existentes no município",
+   "unidade_de_medida": "aglomerados",
+   "denominador": null,
+   "denominador_literal": "Na cidade de Campo Grande - MS, a urbanização destas áreas proporcionou a que chegasse em 2011 com apenas três aglomerados sub- urbanos (antigamente a nomenclatura utilizada era favelas), com pouco mais documentos, experiências) foram transferida para a Caixa Econômica Federal."
+  },
+  {
+   "claim": "A população de Campo Grande cresceu 1,73% entre 2000 e 2010, acima da média nacional de 1,12%.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0015",
+   "pagina": 17,
+   "valor": "1,73%",
+   "variavel": "taxa de crescimento populacional 2000-2010",
+   "unidade_de_medida": "%",
+   "denominador": "população de 2000 (média nacional comparativa: 1,12%)",
+   "denominador_literal": "Como foco da pesquisa, optou-se pela cidade de Campo Grande pelo aumento significativo de sua população 1,73% em 2010 comparando com 2000, este número é maior que a média nacional de 1,12% (IBGE, 2010)."
+  },
+  {
+   "claim": "O município concentrava 32,89% dos domicílios totais de Mato Grosso do Sul e 32,13% da população estadual em 2010 — percentual usado como coeficiente para estimar o déficit municipal a partir do estadual.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0015",
+   "pagina": 17,
+   "valor": "32,89%",
+   "variavel": "participação do município nos domicílios do estado",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios totais de Mato Grosso do Sul",
+   "denominador_literal": "Em 2010 o município conta representando 32,13% da população e 32,89% dos domicílios totais do estado."
+  },
+  {
+   "claim": "O Programa Minha Casa, Minha Vida foi lançado em 2009 com a proposta de construir um milhão de unidades residenciais.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0077",
+   "pagina": 44,
+   "valor": "um milhão",
+   "variavel": "unidades residenciais previstas no PMCMV",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Um desejo antigo de inúmeros brasileiros, a conquista da casa própria, aumentou-se o furor após o ano de 2009 marcado pelo lançamento do Programa Minha Casa, Minha Vida (PMCMV), com proposta de construção de um milhão de unidades residenciais e subsídios para a população adquirir sua tema, entre ele"
+  },
+  {
+   "claim": "No início do século XX, apenas 10% da população brasileira vivia em cidades — ponto de partida da urbanização que gera o problema habitacional.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0081",
+   "pagina": 45,
+   "valor": "10%",
+   "variavel": "população urbana no início do século XX",
+   "unidade_de_medida": "%",
+   "denominador": "população total do Brasil",
+   "denominador_literal": "“O Brasil começou o século com 10% da população nas cidades e terminou com busca por urbanização das cidades deu-se na década de 50 o aumento da"
+  },
+  {
+   "claim": "Em 1940, 18,8 milhões de pessoas (26,3% dos habitantes) viviam em cidades brasileiras; em 2010, 84,35% dos mais de 190 milhões de brasileiros residiam em cidades.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0082",
+   "pagina": 46,
+   "valor": "84,35%",
+   "variavel": "população residente em cidades",
+   "unidade_de_medida": "%",
+   "denominador": "população total brasileira (1940: 26,3%)",
+   "denominador_literal": "Em 2010, há mais de 190 milhões de brasileiros e destes, 84,35% residem em cidades, isto representa mais de 160 milhões de pessoas (IBGE, 2011)."
+  },
+  {
+   "claim": "O Banco Nacional de Habitação (BNH) era financiado por uma contribuição compulsória de um por cento sobre a folha de salários regida pela CLT.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0088",
+   "pagina": 47,
+   "valor": "um por cento",
+   "variavel": "alíquota compulsória sobre a folha de salários",
+   "unidade_de_medida": "%",
+   "denominador": "folha de salários sujeita à CLT",
+   "denominador_literal": "Foram criadas nos estados e municípios a instituição executora do programa, as companhias de habitação – crescimento pela gerencia compulsória de um por cento da folha dos salários sujeitos à CLT."
+  },
+  {
+   "claim": "Segundo o relatório anual do BNH de 1971, apenas 24% das demandas habitacionais foram atendidas desde o início do programa.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0092",
+   "pagina": 49,
+   "valor": "24%",
+   "variavel": "demandas atendidas pelo BNH",
+   "unidade_de_medida": "%",
+   "denominador": "demandas acumuladas desde o início do programa",
+   "denominador_literal": "No relatório anual do BNH de 1971, apenas 24% das demandas foram atendidas, desde o início do programa."
+  },
+  {
+   "claim": "O Programa Nacional de Habitação Urbana (PNHU), criado pela Lei 11.977/2009, recebeu dois bilhões e quinhentos mil reais.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0096",
+   "pagina": 50,
+   "valor": "dois bilhões e quinhentos mil reais",
+   "variavel": "orçamento do PNHU",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "O PNHU possui dois bilhões e quinhentos mil reais destinados a construção e requalificação de imóveis já existentes em áreas qualificadas para o segmento populacional com renda familiar mensal de até 6 salários mínimos."
+  },
+  {
+   "claim": "Um bilhão de reais do PMCMV foi destinado a municípios de até cinquenta mil habitantes, para famílias com renda inferior a três salários mínimos.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0098",
+   "pagina": 51,
+   "valor": "Um bilhão de reais",
+   "variavel": "recursos destinados a municípios de até 50 mil habitantes",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Um bilhão de reais destina-se aos municípios de até cinqüenta mil habitantes para atendimento aos beneficiários com renda inferior a três salários mínimos mensais."
+  },
+  {
+   "claim": "No início da década de 1950, a região urbana de Campo Grande tinha pouco mais de 33 mil habitantes — escala que explica a fraca preocupação legislativa com habitação à época.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0100",
+   "pagina": 52,
+   "valor": "33 mil",
+   "variavel": "população urbana do município",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Anteriormente, outras leis pautavam o tema habitação, todavia, tal termo não era utilizado ainda e por ser um município relativamente pequeno, com pouco mais de 33 mil habitantes na região urbana no início da década de 50 segundo o IBGE (2012), era acanhada a preocupação acerca do tema."
+  },
+  {
+   "claim": "A lei municipal 1.429/1973 fixou lote mínimo de 250 m², com no mínimo 10 metros de frente, nas novas áreas urbanizadas de Campo Grande.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0103",
+   "pagina": 53,
+   "valor": "250 m²",
+   "variavel": "área mínima de lote",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Cabe destacar a definição da área mínima dos lotes, não inferiores a 250 m² com no mínimo 10 metros de frente, a necessidade de água potável, tratamento de esgoto e iluminação pública nas novas propostas de loteamento."
+  },
+  {
+   "claim": "A lei 1.913/1980, que criou o PROMORAR, admitia casa popular com apenas 11,50 metros quadrados somando cozinha (4 m²), banheiro (1,5 m²) e sala (6 m²).",
+   "unidade_id": "petean-2012-deficit-habitacional:u0108",
+   "pagina": 56,
+   "valor": "11,50 metros quadrados",
+   "variavel": "área mínima da residência admitida em lei",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "8º da lei 1.913/80 uma área com apenas 11,50 metros quadrados, satisfaria as exigências mínimas previstas na lei."
+  },
+  {
+   "claim": "Mais de 14 mil metros quadrados foram destinados à urbanização da Vila Nhanhá, primeiro projeto registrado de urbanização de aglomerado subnormal em Campo Grande (lei 2.024/1982).",
+   "unidade_id": "petean-2012-deficit-habitacional:u0109",
+   "pagina": 57,
+   "valor": "14 mil metros quadrados",
+   "variavel": "área destinada à urbanização de aglomerado",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Mais de 14 mil metros quadrados foram destinados a este bairro e tal medida foi a primeira que se tem registros nestes documentos analisados, de projeto de urbanização de aglomerados subnormais na cidade de Campo Grande, MS."
+  },
+  {
+   "claim": "O Programa de Parcelamento Social (P.P.S.), criado em 1988, destinou às famílias carentes lotes com no máximo 200 metros quadrados.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0110",
+   "pagina": 58,
+   "valor": "200 metros quadrados",
+   "variavel": "área máxima do lote",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Lotes com no máximo 200 metros quadrados e no mínimo sete metros de testada (frente) foi destinado às famílias que cumpriam os requisitos impostos na lei."
+  },
+  {
+   "claim": "A prefeitura abriu crédito especial de R$ 349.500,00 para a Secretaria Municipal de Habitação comprar e revender cestas básicas de material de construção (lei 3.213/1995).",
+   "unidade_id": "petean-2012-deficit-habitacional:u0112",
+   "pagina": 59,
+   "valor": "R$ 349.500,00",
+   "variavel": "crédito especial aberto para a SEHAF",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "concessão do Direito Real de Uso anterior a esta lei, e que tenham ou vierem a completar o pagamento de 24 mensalidades gozariam do direito de ter Em uma tentativa de beneficiar a construção de baixo custo, lei 3.213 de 22 de novembro de 1995, o governo municipal abriu um crédito especial no valor d"
+  },
+  {
+   "claim": "A lei 3.563/1998 determinou que no mínimo 30% das unidades de todos os programas de loteamento e habitação popular fossem destinadas a mulheres chefes de família.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0116",
+   "pagina": 60,
+   "valor": "30%",
+   "variavel": "unidades destinadas a mulheres chefes de família",
+   "unidade_de_medida": "%",
+   "denominador": "unidades construídas em programas de loteamento e habitação popular",
+   "denominador_literal": "Institui-se também o cadastro único do PHIS a ser administrado pela EMHA e com um requisito novo: não estar ocupando áreas No ano seguinte o presidente da câmara Antonio Braga, pela lei 3.563 de 13 de outubro de 1998, determinou que, no mínimo, 30% das unidades construídas em todos os programas de l"
+  },
+  {
+   "claim": "Com a lei 4.020/2003, que reservou 10% das casas a famílias com deficientes, Campo Grande passou a reservar 40% das habitações públicas a grupos específicos.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0118",
+   "pagina": 61,
+   "valor": "40%",
+   "variavel": "casas reservadas a grupos específicos por lei",
+   "unidade_de_medida": "%",
+   "denominador": "casas construídas pelo poder público municipal",
+   "denominador_literal": "Com esta lei, já são 40% das habitações reservados a grupos específicos, 30% das mulheres chefes de família e os 10% reservados aos deficientes mentais ou físicos."
+  },
+  {
+   "claim": "A sede municipal de Campo Grande ocupa 35.302,82 hectares, divididos em sete regiões usadas para desagregar o indicador.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0120",
+   "pagina": 61,
+   "valor": "35.302,82 hectares",
+   "variavel": "área do município (sede)",
+   "unidade_de_medida": "hectares",
+   "denominador": null,
+   "denominador_literal": "Em uma porção de 35.302,82 hectares abriga a sede municipal e dois distritos, Anhanduy e Rochedinho."
+  },
+  {
+   "claim": "A lei complementar 107/2007 elevou o total de parcelamentos de Campo Grande de 763 para 786, distribuídos em 74 bairros.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0125",
+   "pagina": 64,
+   "valor": "786 parcelamentos",
+   "variavel": "parcelamentos do município",
+   "unidade_de_medida": "parcelamentos",
+   "denominador": "74 bairros",
+   "denominador_literal": "Antes 763 parcelamentos, esta LC constituiu outros 23 parcelamentos, somando ao todo 786 parcelamentos em 74 bairros da capital, contabilizados na tabela 01."
+  },
+  {
+   "claim": "Em 2010 a prefeitura desafetou área de mais de 670 mil metros quadrados na fazenda Bálsamo e a destinou à Empresa Municipal de Habitação.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0127",
+   "pagina": 65,
+   "valor": "670 mil metros quadrados",
+   "variavel": "área desafetada no município",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "O candidato que ocupar imóvel irregular fica impedido por quatro anos de receber A prefeitura, no ano de 2010, desafetou outra área na fazenda bálsamo pela lei 4.815 de 17 de março de 2010, com mais de 670 mil metros quadrados."
+  },
+  {
+   "claim": "A metodologia da FJP considera 50 anos como tempo máximo de vida útil de um imóvel sem reforma, acima do qual ele é depreciado.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0133",
+   "pagina": 68,
+   "valor": "50 anos",
+   "variavel": "vida útil máxima do imóvel",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "A depreciação dos imóveis considera o tempo máximo de vida útil 50 anos, para imóveis sem obra alguma após a construção."
+  },
+  {
+   "claim": "O adensamento excessivo é definido como média igual ou superior a três indivíduos por cômodo, excluídos cozinha e banheiro.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0135",
+   "pagina": 69,
+   "valor": "três",
+   "variavel": "limite de moradores por cômodo para caracterizar adensamento excessivo",
+   "unidade_de_medida": "indivíduos por cômodo",
+   "denominador": null,
+   "denominador_literal": "O adensamento excessivo ocorre na quantificação de na média igual ou superior a três indivíduos por cômodo, considerando cozinha e banheiro."
+  },
+  {
+   "claim": "Os domicílios de Campo Grande sem tratamento de esgoto caíram de 125.914 (68,69%) em 2000 para 98.871 (39,58%) em 2010.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0141",
+   "pagina": 73,
+   "valor": "98.871",
+   "variavel": "domicílios sem tratamento de esgoto",
+   "unidade_de_medida": "domicílios",
+   "denominador": "domicílios totais do município (39,58%)",
+   "denominador_literal": "Em números absolutos o número de residências sem tratamento de esgoto baixou de 125.914, em 2000, para 98.871 domicílios, em 2010."
+  },
+  {
+   "claim": "O autor adotou a proporção de 40% dos gastos para adequar moradias existentes e 60% para construir domicílios novos, referência usada nos planos de Santa Catarina e de São Gabriel (RS).",
+   "unidade_id": "petean-2012-deficit-habitacional:u0144",
+   "pagina": 74,
+   "valor": "40%",
+   "variavel": "proporção dos gastos em adequação",
+   "unidade_de_medida": "%",
+   "denominador": "gasto habitacional total (60% em domicílios novos)",
+   "denominador_literal": "Nestes trabalhos evidencia-se a relação de 40% dos gastos para adequação e 60% dos investimentos em domicílios novos."
+  },
+  {
+   "claim": "No bairro Aero Rancho, dos 5.503 domicílios sem tratamento de esgoto, 4.841 tinham apenas esse problema de infraestrutura.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0148",
+   "pagina": 76,
+   "valor": "4.841",
+   "variavel": "domicílios com problema exclusivo de esgotamento sanitário",
+   "unidade_de_medida": "residências",
+   "denominador": "5.503 domicílios sem tratamento de esgoto no bairro",
+   "denominador_literal": "Deste total subtrai o referente aos domicílios com dois e três problemas de carência de infra-estrutura e o valor encontrado é o equivalente aos domicílios com somente problemas de esgotamento sanitário para o bairro, neste caso, 4.841 residências."
+  },
+  {
+   "claim": "O índice de déficit habitacional calculado para os bairros de Campo Grande variou entre 0,116 e 0,464, com média municipal de 0,25.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0152",
+   "pagina": 84,
+   "valor": "0,116 e 0,464",
+   "variavel": "índice de déficit habitacional por bairro",
+   "unidade_de_medida": "índice (0 a 1)",
+   "denominador": "média municipal de 0,25",
+   "denominador_literal": "O mapeamento do índice dá-se pelos bairros da capital e apresentam valores entre 0,116 e 0,464."
+  },
+  {
+   "claim": "O autor fixa em 30% da renda bruta o teto de comprometimento com aluguel a partir do qual a família entra no déficit.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0174",
+   "pagina": 93,
+   "valor": "30%",
+   "variavel": "teto de comprometimento da renda com aluguel",
+   "unidade_de_medida": "%",
+   "denominador": "renda bruta familiar",
+   "denominador_literal": "Outro ponto a ser considerado é o valor estabelecido como teto máximo do aluguel de 30% da renda bruta."
+  },
+  {
+   "claim": "Conclusão do cálculo: 31.766 famílias precisam de residência em Campo Grande, das quais 9.802 por pagarem aluguel acima de 30% da renda; outras 110.024 residências são inadequadas e o adensamento excessivo atinge mais de 5.800 famílias.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0175",
+   "pagina": 94,
+   "valor": "31.766",
+   "variavel": "famílias que necessitam de residência",
+   "unidade_de_medida": "famílias",
+   "denominador": "município de Campo Grande (9.802 por ônus de aluguel)",
+   "denominador_literal": "As de policy cicles acontecem após pressão social para determinada região ou área, como as de risco de inundação, nestes casos, percebe-se devem-se levar em conta o valor de 31.766 famílias que necessitam de residências no município de Campo Grande e das 110.024 residências inadequadas para a habita"
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "O déficit habitacional oficial brasileiro é calculado pela Fundação João Pinheiro (FJP, instituição do governo de Minas Gerais) com base nas pesquisas do IBGE, e o problema vem se arrastando desde os anos 1930, agravando-se com o êxodo rural a partir de 1950.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0005",
+   "pagina": 7
+  },
+  {
+   "claim": "A FJP divide o problema em dois: falta de domicílios (déficit por reposição ou incremento de estoque) e domicílios que existem mas precisam de melhoria (inadequação) — distinção que muda o tipo de política necessária.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0012",
+   "pagina": 15
+  },
+  {
+   "claim": "Há variáveis relevantes que os questionários do Censo e da PNAD não captam, e por dificuldade metodológica elas ficam fora do cálculo oficial do déficit — é dessa lacuna que nasce a pesquisa.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0012",
+   "pagina": 15
+  },
+  {
+   "claim": "A urbanização brasileira concentrou serviços no centro e empurrou os mais pobres para a periferia, o que intensifica a marginalização e a valorização imobiliária — e, com ela, o déficit habitacional.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0084",
+   "pagina": 46
+  },
+  {
+   "claim": "A política habitacional do período militar foi usada para fins periféricos ao problema da moradia: gerar emprego e renda na construção civil e sustentar politicamente o governo, com apoio na ideia de que a casa própria torna o trabalhador conservador.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0091",
+   "pagina": 48
+  },
+  {
+   "claim": "O BNH atendeu parcela pequena da demanda e teve o acesso aos recursos dificultado por intermediários, além do risco de aplicar verbas em áreas estranhas à habitação (Bolaffi, 1982).",
+   "unidade_id": "petean-2012-deficit-habitacional:u0092",
+   "pagina": 49
+  },
+  {
+   "claim": "As condições mínimas exigidas pela lei 1.913/1980 eram ínfimas: cumpria-se a demanda quantitativa por residências sem garantir habitabilidade.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0108",
+   "pagina": 56
+  },
+  {
+   "claim": "A urbanização da Vila Nhanhá (lei 2.024/1982) é o primeiro registro, nos documentos analisados, de projeto de urbanização de aglomerado subnormal em Campo Grande.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0109",
+   "pagina": 57
+  },
+  {
+   "claim": "A criação da Secretaria Municipal de Habitação (1990) e da empresa municipal de habitação (EMHA) marca a institucionalização da política habitacional local, uma das poucas empresas municipais de habitação do país.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0111",
+   "pagina": 58
+  },
+  {
+   "claim": "Os dados divulgados pela FJP em 2011, baseados na PNAD 2008, não descem ao município: cobrem apenas o estado, de modo que o déficit de Campo Grande não é publicado por nenhuma fonte oficial.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0138",
+   "pagina": 71
+  },
+  {
+   "claim": "Diante da ausência de dados municipais desagregados, o déficit municipal foi obtido por previsão proporcional do déficit estadual, usando a participação do município (32,89% dos domicílios) — ou seja, é estimativa, não medição direta.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0139",
+   "pagina": 72
+  },
+  {
+   "claim": "A validação refez o cálculo para o Censo 2000 e encontrou alta proximidade com o resultado da FJP (2005), o que sustenta a estratégia de estimativa.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0140",
+   "pagina": 72
+  },
+  {
+   "claim": "O indicador final só pôde somar dois blocos (déficit e inadequação), porque os itens de habitação precária e coabitação familiar vêm agregados num único item no resultado da FJP, impedindo abrir suas subdivisões.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0142",
+   "pagina": 73
+  },
+  {
+   "claim": "O indicador varia de 0 a 1 (zero = menor déficit, um = maior déficit possível) e pode ser recalculado por outros municípios com dados secundários, com periodicidade maior que a da FJP.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0146",
+   "pagina": 75
+  },
+  {
+   "claim": "O mapeamento por bairros mostra que o perímetro central concentra apenas bairros com índice abaixo da média municipal, enquanto a periferia apresenta os maiores índices — padrão consistente com a valorização fundiária descrita por Maricato (2001).",
+   "unidade_id": "petean-2012-deficit-habitacional:u0152",
+   "pagina": 84
+  },
+  {
+   "claim": "O problema de esgotamento sanitário segue o mesmo padrão centro-periferia do déficit, e ambos variam em sentido inverso ao percentual de domicílios alugados, mais alto no centro.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0153",
+   "pagina": 85
+  },
+  {
+   "claim": "O autor reconhece como limitação principal não ter medido a idade média dos domicílios: o Censo não pergunta isso e o cadastro municipal (BIC) está defasado por reformas irregulares ou não registradas.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0158",
+   "pagina": 87
+  },
+  {
+   "claim": "Sete das nove propriedades desejáveis de um indicador social (Januzzi) foram atendidas; o indicador ainda incorpora o custo excessivo com aluguel, item que a FJP não calculava com o Censo 2000.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0163",
+   "pagina": 89
+  },
+  {
+   "claim": "O indicador é declarado adequado e replicável, mas aproximativo: encontrou valores próximos, não idênticos, aos divulgados pela FJP, e pode ser atualizado a cada dois anos com o PNAD.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0172",
+   "pagina": 92
+  },
+  {
+   "claim": "A política habitacional de Campo Grande é majoritariamente incrementalista, com episódios de ciclo de política (policy cycle) acionados por pressão social em áreas de risco, como as sujeitas a inundação.",
+   "unidade_id": "petean-2012-deficit-habitacional:u0175",
+   "pagina": 94
+  },
+  {
+   "claim": "A obra sugere que a percepção dos moradores sobre o déficit seja pesquisada em separado, pois ela revela itens que a literatura desconsidera (como pavimentação) e encobre outros de extrema importância (como esgotamento sanitário).",
+   "unidade_id": "petean-2012-deficit-habitacional:u0174",
+   "pagina": 93
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A idade média dos domicílios não foi levantada: o questionário do Censo não a coleta, o cadastro municipal (BIC) está desatualizado e o levantamento amostral exigiria engenheiro, o que não se concretizou — por isso a depreciação dos imóveis não entra no cálculo.",
+  "O déficit municipal é uma previsão proporcional do déficit estadual da FJP, não uma medição direta, porque os dados divulgados não descem ao nível do município.",
+  "Os itens de habitação precária e coabitação familiar não puderam ser abertos nas suas subdivisões, pois o resultado da FJP os apresenta agregados.",
+  "Sete das nove propriedades desejáveis de Januzzi são atendidas; especificidade e sensibilidade do indicador são reconhecidas como os pontos mais frágeis.",
+  "O teto de 30% da renda para o ônus do aluguel é uma convenção aceita como verdadeira, ainda que discutível e sujeita a incluir ou excluir famílias indevidamente.",
+  "O valor do aluguel não pôde ser usado como variável: não foi divulgado no Censo 2010 nem consta do Censo 2000, e o PNAD não cobre o município."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode dizer que 'a FJP calcula o déficit de Campo Grande em 31.766 domicílios': esse número é a estimativa do autor, obtida por proporção do déficit estadual; a FJP divulga apenas o dado estadual (u0138, u0139).",
+  "Não se pode tratar os 110.024 domicílios inadequados como medição censitária direta: o número resulta de estimativa proporcional com ajustes no item esgoto (u0139, u0141, u0142, u0148).",
+  "Não se pode afirmar que o indicador está validado para todos os municípios brasileiros: só foi aplicado e conferido em Campo Grande (com exemplo de bairro), e a replicabilidade é uma possibilidade argumentada pelo autor, não um teste feito (u0158, u0170, u0172).",
+  "Não se pode dizer que o déficit de Campo Grande cresceu ou caiu entre 2000 e 2010: a comparação com 2000 serviu para validar o método de estimativa, não para medir evolução (u0140).",
+  "Não se pode ler os 40% de habitações reservadas como 40% do estoque habitacional do município: é regra legal de reserva em programas públicos (30% para mulheres chefes de família + 10% para famílias com deficientes) (u0116, u0118).",
+  "Não se pode generalizar o padrão centro-periferia encontrado em Campo Grande como lei nacional: o estudo é de um município, com dados estimados, e o próprio autor trata a sensibilidade do indicador na série histórica como não verificável (u0152, u0169).",
+  "Não se pode citar a obra como fonte de um número de déficit habitacional nacional: ela não calcula o déficit do Brasil, apenas discute a metodologia da FJP."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "A obra é núcleo temático de Habitação de Interesse Social: discute o conceito e a medição do déficit habitacional, a trajetória do BNH ao Minha Casa Minha Vida e a política municipal de habitação de interesse social de Campo Grande (PHIS, POLHIS, PHABIS), com padrões mínimos de moradia e reserva legal de unidades para grupos específicos. É limítrofe em relação a ATHIS: não trata de assistência técnica, autogestão ou melhoria de unidades por assessoria técnica, embora a inadequação de domicílios e o déficit de infraestrutura que mede sejam exatamente o público-alvo da ATHIS."
+ }
 }

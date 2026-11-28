@@ -1,594 +1,640 @@
 {
-  "obra": "santos-2014-assistencia-tecnica",
-  "titulo": "Lei da Assistência Técnica Pública e Gratuíta — Um Estudo de Aplicação para Municípios Paraibanos",
-  "autoria": "Santos, Jakeline Silva dos",
-  "ano": 2014,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo (PPGAU), Centro de Tecnologia, Universidade Federal da Paraíba (UFPB), João Pessoa",
-  "doi_ou_url": null,
-  "tese": "A Lei 11.888/2008, que garante assistência técnica pública e gratuita a famílias de até três salários mínimos, existe e tem força jurídica, mas não se efetivou: a falta de informação é apenas um dos entraves, e sem regulamentação do FNHIS, corpo técnico qualificado, legislação municipal em vigor e articulação dos conselhos profissionais a assistência técnica segue como experiência isolada.",
-  "objetivo": "Analisar a Lei 11.888/2008 e os entraves à sua aplicação nos âmbitos municipal, estadual e federal, examinar experiências brasileiras de assistência técnica e verificar, em cinco municípios paraibanos e junto ao CAU, o nível de informação e de implantação da lei.",
-  "metodo": "Estudo de caso com abordagem qualitativa, em três etapas: revisão histórico-bibliográfica da questão habitacional e da autoconstrução; análise sistemática de experiências nacionais de assistência técnica (Suzano, Salvador, Belo Horizonte, Natal, Recife, entre outras); e pesquisa de campo em Bayeux, Cabedelo, Conde, João Pessoa e Santa Rita, com pesquisa documental, observação direta e entrevistas em prefeituras, na CEHAP e no CAU/BR e CAU/PB.",
-  "corpus_da_obra": "Legislação federal e municipal (Lei 11.888/2008, Lei 11.124/2005, Estatuto da Cidade, Lei municipal 1.007/2006 de Bayeux, Lei 10.894/2007 de João Pessoa, decretos de Suzano), o manual do IAB para implantação da assistência técnica, anais do 8º Seminário Nacional de Assistência Técnica (2012), a literatura sobre autoconstrução e déficit habitacional e entrevistas com gestores e técnicos dos cinco municípios paraibanos, da CEHAP e dos conselhos de arquitetura.",
-  "achados_quantitativos": [
-    {
-      "claim": "A pesquisa selecionou cinco municípios paraibanos para análise in loco.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0007",
-      "pagina": 9,
-      "valor": "cinco",
-      "variavel": "municípios analisados in loco na Paraíba",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "A Lei da Assistência Técnica é apresentada como resultado de 30 anos de mobilização das entidades de classe e dos profissionais de arquitetura e engenharia.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0012",
-      "pagina": 17,
-      "valor": "30",
-      "variavel": "duração da mobilização até a formulação da lei",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "Cerca de 70% das novas residências construídas por ano no país são informais, num universo estimado de 1 a 1,5 milhão de novas residências por ano.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0016",
-      "pagina": 18,
-      "valor": "70%",
-      "variavel": "novas residências construídas de maneira informal",
-      "unidade_de_medida": "%",
-      "denominador": "1 a 1,5 milhão de novas residências por ano"
-    },
-    {
-      "claim": "São realizadas anualmente cerca de 14 milhões de operações de reforma e ampliação no país.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0016",
-      "pagina": 18,
-      "valor": "14 milhões",
-      "variavel": "operações de reforma e ampliação por ano",
-      "unidade_de_medida": "operações",
-      "denominador": null
-    },
-    {
-      "claim": "Cerca de 77% das operações de reforma e ampliação são geridas pelos próprios moradores.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0016",
-      "pagina": 18,
-      "valor": "77%",
-      "variavel": "reformas e ampliações geridas pelos próprios moradores",
-      "unidade_de_medida": "%",
-      "denominador": "14 milhões de operações de reforma e ampliação por ano"
-    },
-    {
-      "claim": "Mais de 75% das habitações brasileiras necessitam de reforma, segundo a estimativa citada pela obra.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0016",
-      "pagina": 18,
-      "valor": "75%",
-      "variavel": "habitações que necessitam de reforma",
-      "unidade_de_medida": "%",
-      "denominador": "habitações brasileiras"
-    },
-    {
-      "claim": "O Programa Minha Casa Minha Vida, lançado em 2009, havia construído cerca de 1milhão de moradias até a data da pesquisa.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0047",
-      "pagina": 31,
-      "valor": "1milhão",
-      "variavel": "moradias construídas pelo MCMV",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "O Projeto de Lei 6.981/06, que deu origem à Lei 11.888/2008, ficou dois anos em tramitação.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0055",
-      "pagina": 36,
-      "valor": "dois",
-      "variavel": "tempo de tramitação do projeto de lei",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "Cunha et al. (2007), citados pela obra, estimam que 70% das construções no Brasil (a unidade interrompe a frase nesse ponto).",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0059",
-      "pagina": 38,
-      "valor": "70%",
-      "variavel": "construções no Brasil (conforme Cunha et al., 2007)",
-      "unidade_de_medida": "%",
-      "denominador": "construções no Brasil"
-    },
-    {
-      "claim": "O Projeto Técnico Solidário, em Minas Gerais, operava com verba de 350 mil reais proveniente do Fundo de Desenvolvimento Social do Governo Federal (FDS).",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0078",
-      "pagina": 50,
-      "valor": "350 mil",
-      "variavel": "verba do Projeto Técnico Solidário",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto piloto de Serviço de Arquitetura e Engenharia Públicas de Belo Horizonte objetivava regularizar 43 mil imóveis do município.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0079",
-      "pagina": 51,
-      "valor": "43 mil",
-      "variavel": "imóveis a regularizar em Belo Horizonte",
-      "unidade_de_medida": "imóveis",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa Nossa Casa (CREA-RN) previa isenção de taxas tributárias municipais para obras de até 50m².",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0080",
-      "pagina": 52,
-      "valor": "50m²",
-      "variavel": "área máxima das obras com isenção de taxas",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "Suzano integra o conjunto de 39 municípios que compõem a Região Metropolitana de São Paulo.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0089",
-      "pagina": 55,
-      "valor": "39",
-      "variavel": "municípios da Região Metropolitana de São Paulo",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "As áreas de mananciais compõem 73% do território de Suzano, o que tornava a aprovação de projetos lenta e burocrática.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0098",
-      "pagina": 59,
-      "valor": "73%",
-      "variavel": "participação das áreas de mananciais no território de Suzano",
-      "unidade_de_medida": "%",
-      "denominador": "território do município de Suzano"
-    },
-    {
-      "claim": "O cronograma físico-financeiro do programa de Suzano deve prever investimentos no período de 02 (dois) anos, prazo definido no Art. 9º, §1º, do Decreto n° 8141/11.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0102",
-      "pagina": 61,
-      "valor": "02 (dois)",
-      "variavel": "prazo do cronograma físico-financeiro",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O pedido de aprovação do projeto simplificado deve ser instruído com 3 vias assinadas e termo de responsabilidade.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0103",
-      "pagina": 61,
-      "valor": "3 vias",
-      "variavel": "vias do projeto exigidas no pedido de aprovação",
-      "unidade_de_medida": "vias",
-      "denominador": null
-    },
-    {
-      "claim": "A Prefeitura de Suzano reservou R$150.000,00 de dotação orçamentária própria para o programa de assistência técnica no ano de 2012.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0105",
-      "pagina": 63,
-      "valor": "150.000,00",
-      "variavel": "orçamento do programa de AT de Suzano em 2012",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "Havia previsão de R$300.000,00 para o programa de assistência técnica de Suzano no ano de 2013.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0105",
-      "pagina": 63,
-      "valor": "300.000,00",
-      "variavel": "orçamento previsto para o programa de AT de Suzano em 2013",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "O programa de Suzano contabilizava 18 projetos aprovados.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0108",
-      "pagina": 64,
-      "valor": "18",
-      "variavel": "projetos aprovados (Suzano)",
-      "unidade_de_medida": "projetos",
-      "denominador": null
-    },
-    {
-      "claim": "Havia 70 processos em análise ou em elaboração de projeto no programa de Suzano.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0108",
-      "pagina": 64,
-      "valor": "70",
-      "variavel": "processos em análise ou elaboração de projeto (Suzano)",
-      "unidade_de_medida": "processos",
-      "denominador": null
-    },
-    {
-      "claim": "Sete processos haviam sido indeferidos por não atenderem aos requisitos do programa de Suzano.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0108",
-      "pagina": 64,
-      "valor": "7",
-      "variavel": "processos indeferidos (Suzano)",
-      "unidade_de_medida": "processos",
-      "denominador": null
-    },
-    {
-      "claim": "O licenciamento de projetos de habitação de interesse social em Salvador passou a custar ao requerente o valor simbólico de R$13,45.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0113",
-      "pagina": 66,
-      "valor": "13,45",
-      "variavel": "taxa de licenciamento de projeto de HIS em Salvador",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "O Escritório Público de Salvador dispunha de apenas um técnico para realizar os cadastros e de um automóvel disponível duas vezes por semana.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0115",
-      "pagina": 68,
-      "valor": "um técnico",
-      "variavel": "técnicos disponíveis para cadastro no Escritório Público de Salvador",
-      "unidade_de_medida": "técnicos",
-      "denominador": null
-    },
-    {
-      "claim": "O tempo de espera na fila do Escritório Público de Salvador podia ultrapassar dois anos.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0115",
-      "pagina": 68,
-      "valor": "dois anos",
-      "variavel": "tempo de espera na fila do Escritório Público",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "Mesmo após 12 anos de atuação, o Escritório Público da Prefeitura de Salvador ainda não era reconhecido na cidade como serviço de assistência técnica gratuita.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0120",
-      "pagina": 70,
-      "valor": "12 anos",
-      "variavel": "tempo de atuação do Escritório Público de Salvador",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O primeiro período da Residência AU+E, dedicado a disciplinas, seminários e orientação do projeto, tinha duração de 4 (quatro) meses.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0129",
-      "pagina": 74,
-      "valor": "4 (quatro)",
-      "variavel": "duração do 1º período da Residência AU+E",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    },
-    {
-      "claim": "O segundo período da Residência AU+E, de trabalho de campo, tinha duração mínima de 8 (oito) meses e máxima de 10 (dez) meses.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0130",
-      "pagina": 74,
-      "valor": "8 (oito)",
-      "variavel": "duração mínima do 2º período da Residência AU+E",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    },
-    {
-      "claim": "O terceiro período da Residência AU+E, de elaboração e apresentação do projeto final, durava 2 (dois) meses.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0130",
-      "pagina": 74,
-      "valor": "2 (dois)",
-      "variavel": "duração do 3º período da Residência AU+E",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    },
-    {
-      "claim": "O convênio firmado em 2009 entre a Prefeitura de João Pessoa, UFPB, UNIPÊ e CREA/PB tinha por objetivo oferecer assistência técnica a 100 famílias da comunidade Muçumagro.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0137",
-      "pagina": 77,
-      "valor": "100",
-      "variavel": "famílias previstas no convênio de Muçumagro",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Cabia à UFPB elaborar os cem (100) projetos de arquitetura e de engenharia previstos no convênio de Muçumagro.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0138",
-      "pagina": 78,
-      "valor": "cem (100)",
-      "variavel": "projetos de arquitetura e engenharia previstos no convênio",
-      "unidade_de_medida": "projetos",
-      "denominador": null
-    },
-    {
-      "claim": "O CREA/PB reduziria a taxa de Anotação de Responsabilidade Técnica (ART) para R$ 8,00 por projeto do convênio de Muçumagro.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0138",
-      "pagina": 78,
-      "valor": "8,00",
-      "variavel": "taxa de ART por projeto no convênio de Muçumagro",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "No convênio de Muçumagro, os projetos de reforma admitiam acréscimo de até 30 m² de área construída.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0140",
-      "pagina": 79,
-      "valor": "30 m²",
-      "variavel": "área máxima de acréscimo em reforma (Muçumagro)",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "A área total da edificação não podia ultrapassar 90 m² nos projetos de reforma do convênio de Muçumagro.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0140",
-      "pagina": 79,
-      "valor": "90 m²",
-      "variavel": "área total máxima da edificação (Muçumagro)",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "A proposta municipal de Muçumagro flexibilizou o público-alvo para renda de até cinco salários mínimos, contra os três salários mínimos da lei federal.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0143",
-      "pagina": 81,
-      "valor": "cinco",
-      "variavel": "limite de renda do público-alvo no convênio de Muçumagro",
-      "unidade_de_medida": "salários mínimos",
-      "denominador": null
-    },
-    {
-      "claim": "Bayeux tinha 99.716 habitantes, território de 32km² e densidade demográfica de 3118,73 hab/km² (Censo 2010, IBGE).",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0154",
-      "pagina": 86,
-      "valor": "99.716",
-      "variavel": "população de Bayeux",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A densidade demográfica de Bayeux era de 3118,73 hab/km² (Censo 2010, IBGE).",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0154",
-      "pagina": 86,
-      "valor": "3118,73",
-      "variavel": "densidade demográfica de Bayeux",
-      "unidade_de_medida": "hab/km²",
-      "denominador": "território de 32 km²"
-    },
-    {
-      "claim": "O PLHIS de Bayeux identificou 14.923 domicílios no município.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0156",
-      "pagina": 87,
-      "valor": "14.923",
-      "variavel": "domicílios identificados em Bayeux",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Cabedelo apresentava densidade demográfica de 1.815,57 hab/km², sendo o terceiro município mais denso da microrregião de João Pessoa.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0159",
-      "pagina": 89,
-      "valor": "1.815,57",
-      "variavel": "densidade demográfica de Cabedelo",
-      "unidade_de_medida": "hab/km²",
-      "denominador": null
-    },
-    {
-      "claim": "A população total estimada de Cabedelo era de 63.035 habitantes (Censo 2010, IBGE).",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0160",
-      "pagina": 89,
-      "valor": "63.035",
-      "variavel": "população total de Cabedelo",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A Prefeitura de Cabedelo pagava salário de R$740,00 a arquitetos e engenheiros, apontado como uma das principais causas da carência de profissionais.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0163",
-      "pagina": 91,
-      "valor": "740,00",
-      "variavel": "salário de arquitetos e engenheiros em Cabedelo",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "O município do Conde possuía população de 21.420,00 habitantes.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0165",
-      "pagina": 92,
-      "valor": "21.420,00",
-      "variavel": "população do Conde",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "No Conde, 6.923 habitantes residiam na zona rural.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0166",
-      "pagina": 92,
-      "valor": "6.923",
-      "variavel": "residentes na zona rural do Conde",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "No Conde, 14.495 habitantes residiam na zona urbana.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0166",
-      "pagina": 92,
-      "valor": "14.495",
-      "variavel": "residentes na zona urbana do Conde",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "Os conjuntos habitacionais visitados no Conde tinham lotes de terreno de 12x25 metros, com problemas de implantação das reformas.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0170",
-      "pagina": 94,
-      "valor": "12x25",
-      "variavel": "dimensões do lote de terreno (Conde)",
-      "unidade_de_medida": "metros",
-      "denominador": null
-    },
-    {
-      "claim": "João Pessoa tinha carência de aproximadamente 25.000 habitações.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0172",
-      "pagina": 95,
-      "valor": "25.000",
-      "variavel": "déficit habitacional de João Pessoa",
-      "unidade_de_medida": "habitações",
-      "denominador": null
-    },
-    {
-      "claim": "O crescimento populacional de João Pessoa era superior a 2% ao ano.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0172",
-      "pagina": 95,
-      "valor": "2%",
-      "variavel": "crescimento populacional anual de João Pessoa",
-      "unidade_de_medida": "%",
-      "denominador": "população do município por ano"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "O presidente da Federação Nacional dos Arquitetos, Jefferson Salazar, caracterizou a Lei 11.888/2008 como uma “lei que não pegou” e atribuiu a isso o atraso da implantação no país.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0014",
-      "pagina": 17
-    },
-    {
-      "claim": "A pesquisa local elegeu Bayeux, Cabedelo, Conde, João Pessoa e Santa Rita e combinou pesquisa documental, observação direta de campo e entrevistas como instrumentos de coleta.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0031",
-      "pagina": 23
-    },
-    {
-      "claim": "A obra aproxima a situação habitacional brasileira da descrita por Friedrich Engels nas cidades industriais inglesas, ressalvando as particularidades históricas de cada país.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0035",
-      "pagina": 25
-    },
-    {
-      "claim": "O Programa de Assistência Técnica à Moradia Econômica (ATME), instituído em Porto Alegre em 1976, é apresentado como marco histórico da construção da política de assistência técnica no Brasil.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0051",
-      "pagina": 34
-    },
-    {
-      "claim": "A obra registra que a Lei Complementar 428 de Porto Alegre, datada no texto em 1990, foi a primeira lei brasileira a oferecer assistência técnica e tratá-la como dever do Estado.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0051",
-      "pagina": 34
-    },
-    {
-      "claim": "A Emenda Constitucional nº 26, de 2000, inseriu o direito à moradia no art. 6º da Constituição Federal, e o Estatuto da Cidade, de 2001, fez a assistência técnica aparecer pela primeira vez em uma lei federal.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0052",
-      "pagina": 34
-    },
-    {
-      "claim": "A autoconstrução é prática rotineira nas periferias: as casas estão sempre em construção ou reforma, e a cooperação entre vizinhos e familiares organiza mutirões de fim de semana.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0057",
-      "pagina": 37
-    },
-    {
-      "claim": "A lei de assistência técnica está reduzida a experiências isoladas, tímidas diante da dimensão das necessidades da população a que se destina.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0061",
-      "pagina": 39
-    },
-    {
-      "claim": "Na Paraíba não havia registro de iniciativa semelhante ao programa de assistência técnica gratuita, embora os conjuntos habitacionais estaduais e municipais fossem ampliados e alterados de forma autônoma pelos moradores, sem assistência.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0071",
-      "pagina": 45
-    },
-    {
-      "claim": "O Escritório Público de Arquitetura e Engenharia (EPAE) da UNIFACS, em Salvador, dependia de verba institucional, e o não repasse e os entraves burocráticos tornaram seu trabalho deficiente.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0081",
-      "pagina": 53
-    },
-    {
-      "claim": "Em Suzano, a política habitacional municipal foi modificada para incorporar a Lei 11.888/2008, e o caso se destacou pela ampla divulgação nacional e pelo apoio da Federação Nacional dos Arquitetos.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0085",
-      "pagina": 54
-    },
-    {
-      "claim": "Profissionais despreparados para atuar em habitação popular recorrem a conceitos prévios de “planta popular padrão”, e parte dos técnicos e gestores trata a assistência técnica como “casa para pobre”.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0100",
-      "pagina": 60
-    },
-    {
-      "claim": "Apesar das dificuldades, a iniciativa de Suzano é considerada bem-sucedida, inclusive pela Federação Nacional dos Arquitetos, e é apresentada como referência para outros municípios.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0108",
-      "pagina": 64
-    },
-    {
-      "claim": "Após 12 anos de atuação, o Escritório Público da Prefeitura de Salvador não era reconhecido pela população, que o procurava sobretudo para resolver autuações dos órgãos de fiscalização, e não antes de iniciar a obra.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0120",
-      "pagina": 70
-    },
-    {
-      "claim": "A Residência em Arquitetura, Urbanismo e Engenharia (RAU+E) da UFBA propôs o primeiro curso do Brasil em assistência técnica, habitação e direito à cidade, inspirado no modelo da residência médica do SUS.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0127",
-      "pagina": 73
-    },
-    {
-      "claim": "A Residência AU+E levou dois anos para ser formatada e aprovada, e a obra a classifica como processo pioneiro ainda em construção, cuja avaliação completa só seria possível após o fim da primeira turma, previsto para janeiro de 2015.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0136",
-      "pagina": 76
-    },
-    {
-      "claim": "O convênio de Muçumagro não chegou a se desenvolver: atrasos no repasse da verba, a devolução do termo de referência pela Caixa Econômica Federal e a exigência de imóvel regularizável inviabilizaram a execução da proposta.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0143",
-      "pagina": 81
-    },
-    {
-      "claim": "A diretora-presidente da Companhia Estadual de Habitação Popular (CEHAP) afirmou, em entrevista, que o órgão não desenvolvia ações de assistência técnica em nenhum município da Paraíba.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0147",
-      "pagina": 84
-    },
-    {
-      "claim": "Bayeux dispõe da Lei municipal 1.007/2006, que cria serviço de assessoria técnica em habitação de interesse social, mas o instrumento nunca foi utilizado e os técnicos municipais desconhecem a Lei 11.888/2008.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0159",
-      "pagina": 89
-    },
-    {
-      "claim": "O Conde não dispõe de plano municipal de habitação, e o único instrumento que poderia contribuir, o plano diretor, estava em elaboração havia mais de cinco anos.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0167",
-      "pagina": 93
-    },
-    {
-      "claim": "Em João Pessoa, as ações da prefeitura se pautavam apenas na construção de moradias pelo Programa Minha Casa Minha Vida, sem ações institucionais de apoio técnico à autoconstrução.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0172",
-      "pagina": 95
-    },
-    {
-      "claim": "A lei municipal de João Pessoa foi aprovada em 2007, mas não foi publicada no Diário Oficial, o que a torna ineficaz do ponto de vista legal e desconhecida pelos técnicos de arquitetura e engenharia.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0174",
-      "pagina": 96
-    },
-    {
-      "claim": "A lei municipal de João Pessoa restringe a assistência técnica aos servidores do quadro da prefeitura, contrariando a lei federal, que admite profissionais liberais e convênios com estados e municípios.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0176",
-      "pagina": 97
-    },
-    {
-      "claim": "Exigir terreno regularizado como condição de acesso ao programa é, segundo a obra, privilégio de poucos e exclui justamente a população-alvo, que vive em ocupações irregulares.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0179",
-      "pagina": 98
-    },
-    {
-      "claim": "O CAU/BR respondeu que não existe resolução sobre assistência técnica e que o tema “não está em pauta”, embora o Conselho possa mudar de posição diante de pressão externa.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0191",
-      "pagina": 106
-    },
-    {
-      "claim": "O CAU não trata a assistência técnica como prioridade, por considerá-la uma especialidade dentro da formação generalista dos arquitetos.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0192",
-      "pagina": 107
-    },
-    {
-      "claim": "A pesquisa confirma a hipótese de que a falta de informação é um entrave à implantação do programa, mas afirma que seria incorreto tomá-la como o maior problema enfrentado.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0198",
-      "pagina": 110
-    },
-    {
-      "claim": "Como o FNHIS não é fundo constitucional e não há percentual obrigatório de recursos para habitação, a implementação de políticas habitacionais depende do interesse do gestor.",
-      "unidade_id": "santos-2014-assistencia-tecnica:u0205",
-      "pagina": 112
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "O recorte empírico é de cinco municípios da Grande João Pessoa; a obra não mede a aplicação da lei no território nacional e compara o caso paraibano com experiências descritas na literatura e em eventos.",
-    "A obra declara que não vai discutir a eficácia da legislação em termos jurídicos, assumindo que toda norma possui eficácia jurídica.",
-    "A avaliação da Residência AU+E é parcial: o primeiro período terminou em fevereiro de 2014 e a análise completa do processo só seria possível após o fim da primeira turma, previsto para janeiro de 2015.",
-    "O convênio de Muçumagro não foi executado, de modo que a obra analisa o desenho institucional da proposta, e não seus resultados.",
-    "Os dados municipais vêm de entrevistas com técnicos e de fontes secundárias (Censo 2010, PLHIS 2013, dados das secretarias), sem levantamento estatístico próprio."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Que a Lei 11.888/2008 seja uma “lei que não pegou” por conclusão da autora: a expressão é do presidente da Federação Nacional dos Arquitetos, citado na obra.",
-    "Que os percentuais de construção informal (70%), de reformas geridas pelos moradores (77%) e de habitações que necessitam de reforma (75%) tenham sido medidos pela autora: são estimativas de ANAMCO & Latin Panel (2008) e de Cunha et al. (2007), citadas de segunda mão.",
-    "Que a Lei Complementar 428 de Porto Alegre seja de 1999: esta obra a datou de 1990, e a divergência com outras fontes não é resolvida no texto.",
-    "Que a experiência de Suzano demonstre a viabilidade nacional da lei: são 18 projetos aprovados em um município, e a própria obra classifica as experiências como isoladas.",
-    "Que o convênio de Muçumagro tenha atendido 100 famílias ou produzido 100 projetos: esses números eram metas previstas, e o convênio não foi executado por falta de repasse.",
-    "Que a Residência AU+E já tenha formado profissionais ou sido avaliada: a primeira turma só terminaria em janeiro de 2015.",
-    "Que os valores de R$740,00 (salário em Cabedelo) e R$8,00 (taxa de ART no convênio) valham para o funcionalismo ou o sistema profissional em geral: são valores locais e datados.",
-    "Que a lei municipal de João Pessoa esteja em vigor: foi aprovada em 2007 e nunca publicada no Diário Oficial.",
-    "Que a falta de informação seja o único ou o principal entrave à aplicação da lei: a obra afirma expressamente o contrário.",
-    "Que a carência de 25.000 habitações se refira à Paraíba: o número é do município de João Pessoa."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "A dissertação é diretamente sobre a Lei 11.888/2008, que institui a assistência técnica pública e gratuita para habitação de interesse social, e examina sua aplicação em municípios, o papel dos conselhos profissionais e a formação de profissionais para o campo. Entra no acervo como estudo de caso sobre os limites de implantação da ATHIS na Paraíba, sem relação com ATER."
+ "obra": "santos-2014-assistencia-tecnica",
+ "titulo": "Lei da Assistência Técnica Pública e Gratuíta — Um Estudo de Aplicação para Municípios Paraibanos",
+ "autoria": "Santos, Jakeline Silva dos",
+ "ano": 2014,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo (PPGAU), Centro de Tecnologia, Universidade Federal da Paraíba (UFPB), João Pessoa",
+ "doi_ou_url": null,
+ "tese": "A Lei 11.888/2008, que garante assistência técnica pública e gratuita a famílias de até três salários mínimos, existe e tem força jurídica, mas não se efetivou: a falta de informação é apenas um dos entraves, e sem regulamentação do FNHIS, corpo técnico qualificado, legislação municipal em vigor e articulação dos conselhos profissionais a assistência técnica segue como experiência isolada.",
+ "objetivo": "Analisar a Lei 11.888/2008 e os entraves à sua aplicação nos âmbitos municipal, estadual e federal, examinar experiências brasileiras de assistência técnica e verificar, em cinco municípios paraibanos e junto ao CAU, o nível de informação e de implantação da lei.",
+ "metodo": "Estudo de caso com abordagem qualitativa, em três etapas: revisão histórico-bibliográfica da questão habitacional e da autoconstrução; análise sistemática de experiências nacionais de assistência técnica (Suzano, Salvador, Belo Horizonte, Natal, Recife, entre outras); e pesquisa de campo em Bayeux, Cabedelo, Conde, João Pessoa e Santa Rita, com pesquisa documental, observação direta e entrevistas em prefeituras, na CEHAP e no CAU/BR e CAU/PB.",
+ "corpus_da_obra": "Legislação federal e municipal (Lei 11.888/2008, Lei 11.124/2005, Estatuto da Cidade, Lei municipal 1.007/2006 de Bayeux, Lei 10.894/2007 de João Pessoa, decretos de Suzano), o manual do IAB para implantação da assistência técnica, anais do 8º Seminário Nacional de Assistência Técnica (2012), a literatura sobre autoconstrução e déficit habitacional e entrevistas com gestores e técnicos dos cinco municípios paraibanos, da CEHAP e dos conselhos de arquitetura.",
+ "achados_quantitativos": [
+  {
+   "claim": "A pesquisa selecionou cinco municípios paraibanos para análise in loco.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0007",
+   "pagina": 9,
+   "valor": "cinco",
+   "variavel": "municípios analisados in loco na Paraíba",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "A pesquisa faz um recorte do objeto de estudo no Estado da Paraíba, onde são selecionados cinco municípios para análise in loco, com o objetivo de demonstrar o nível de informação a respeito da Lei 11.888/2008."
+  },
+  {
+   "claim": "A Lei da Assistência Técnica é apresentada como resultado de 30 anos de mobilização das entidades de classe e dos profissionais de arquitetura e engenharia.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0012",
+   "pagina": 17,
+   "valor": "30",
+   "variavel": "duração da mobilização até a formulação da lei",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "surge após 30 anos de mobilização das entidades de classe e prossionais das áreas de arquitetura e engenharia, como instrumento público de auxílio às famílias com renda de 0 a 3 salários mínimos, na Técnica para melhoria habitacional, que surgiu como uma forte proposta para ajudar a reduzir ou mini"
+  },
+  {
+   "claim": "Cerca de 70% das novas residências construídas por ano no país são informais, num universo estimado de 1 a 1,5 milhão de novas residências por ano.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0016",
+   "pagina": 18,
+   "valor": "70%",
+   "variavel": "novas residências construídas de maneira informal",
+   "unidade_de_medida": "%",
+   "denominador": "1 a 1,5 milhão de novas residências por ano",
+   "denominador_literal": "competente por disponibilizar os recursos para a implantação da lei junto aos municípios, através do FNHIS- FUNDO NACIONAL DE HABITAÇÃO DE INTERESSE SOCIAL, assim como o envolvimento dos prossionais da área, e das entidades de classe, que foram tão Estima-se, ainda, que o país ganhe entre 1 e 1,5 m"
+  },
+  {
+   "claim": "São realizadas anualmente cerca de 14 milhões de operações de reforma e ampliação no país.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0016",
+   "pagina": 18,
+   "valor": "14 milhões",
+   "variavel": "operações de reforma e ampliação por ano",
+   "unidade_de_medida": "operações",
+   "denominador": null,
+   "denominador_literal": "Além disso, algo em torno de 14 milhões de operações de reforma e ampliação são realizadas anualmente, das quais cerca de 77% são geridas pelos próprios moradores."
+  },
+  {
+   "claim": "Cerca de 77% das operações de reforma e ampliação são geridas pelos próprios moradores.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0016",
+   "pagina": 18,
+   "valor": "77%",
+   "variavel": "reformas e ampliações geridas pelos próprios moradores",
+   "unidade_de_medida": "%",
+   "denominador": "14 milhões de operações de reforma e ampliação por ano",
+   "denominador_literal": "Além disso, algo em torno de 14 milhões de operações de reforma e ampliação são realizadas anualmente, das quais cerca de 77% são geridas pelos próprios moradores."
+  },
+  {
+   "claim": "Mais de 75% das habitações brasileiras necessitam de reforma, segundo a estimativa citada pela obra.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0016",
+   "pagina": 18,
+   "valor": "75%",
+   "variavel": "habitações que necessitam de reforma",
+   "unidade_de_medida": "%",
+   "denominador": "habitações brasileiras",
+   "denominador_literal": "Outro dado importante trata das habitações que necessitam de reformas, o que representa mais de 75% das habitações brasileiras (ANAMACO & LATIN PANEl, 2008)."
+  },
+  {
+   "claim": "O Programa Minha Casa Minha Vida, lançado em 2009, havia construído cerca de 1milhão de moradias até a data da pesquisa.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0047",
+   "pagina": 31,
+   "valor": "1milhão",
+   "variavel": "moradias construídas pelo MCMV",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Minha Vida- MCMV que, desde o seu lançamento em 2009, já construiu cerca de 1milhão de moradias."
+  },
+  {
+   "claim": "O Projeto de Lei 6.981/06, que deu origem à Lei 11.888/2008, ficou dois anos em tramitação.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0055",
+   "pagina": 36,
+   "valor": "dois",
+   "variavel": "tempo de tramitação do projeto de lei",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "É justamente nesta esfera da construção da própria residência que a lei 11.888/2008 - Lei de Assistência Técnica Pública e Gratuita garante assistência de prossionais arquitetos e auxílio prossional de arquitetos e engenheiros ao longo do processo de projeto e de construção da moradia possibilita "
+  },
+  {
+   "claim": "Cunha et al. (2007), citados pela obra, estimam que 70% das construções no Brasil (a unidade interrompe a frase nesse ponto).",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0059",
+   "pagina": 38,
+   "valor": "70%",
+   "variavel": "construções no Brasil (conforme Cunha et al., 2007)",
+   "unidade_de_medida": "%",
+   "denominador": "construções no Brasil",
+   "denominador_literal": "Cunha et al (2007), estimam que 70% das construções no Brasil De fato, a não oferta de serviços que combatam a autoconstrução atrelada ao aquecimento da construção civil, reforça a ideia de desamparo do autoconstrutor que, sem orientação, constrói sua moradia da forma que lhe for mais viável, alheio"
+  },
+  {
+   "claim": "O Projeto Técnico Solidário, em Minas Gerais, operava com verba de 350 mil reais proveniente do Fundo de Desenvolvimento Social do Governo Federal (FDS).",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0078",
+   "pagina": 50,
+   "valor": "350 mil",
+   "variavel": "verba do Projeto Técnico Solidário",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "Trata-se de um projeto da prefeitura que conta com o apoio direto da comunidade, realizando reforma de fachadas, transformação de casas mistas em Em Minas Gerais o Projeto Técnico Solidário, uma parceria da construção de edicações, projetos de reformas, ampliação e compra de materiais de construção"
+  },
+  {
+   "claim": "O projeto piloto de Serviço de Arquitetura e Engenharia Públicas de Belo Horizonte objetivava regularizar 43 mil imóveis do município.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0079",
+   "pagina": 51,
+   "valor": "43 mil",
+   "variavel": "imóveis a regularizar em Belo Horizonte",
+   "unidade_de_medida": "imóveis",
+   "denominador": null,
+   "denominador_literal": "Ainda em Minas, mas especicamente em Belo Horizonte o projeto piloto de Serviço de Arquitetura e Engenharia Públicas objetiva regularizar 43 mil imóveis do município com o auxilio de estudantes de arquitetura, coordenados por um prossional, utilizando recursos próprios da prefeitura."
+  },
+  {
+   "claim": "O Programa Nossa Casa (CREA-RN) previa isenção de taxas tributárias municipais para obras de até 50m².",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0080",
+   "pagina": 52,
+   "valor": "50m²",
+   "variavel": "área máxima das obras com isenção de taxas",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "tributárias da prefeitura, para obras de até 50m²."
+  },
+  {
+   "claim": "Suzano integra o conjunto de 39 municípios que compõem a Região Metropolitana de São Paulo.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0089",
+   "pagina": 55,
+   "valor": "39",
+   "variavel": "municípios da Região Metropolitana de São Paulo",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Situado a 45 quilômetros da capital, Suzano faz parte do conjunto de 39 municípios que compõem a Região Metropolitana de São Paulo."
+  },
+  {
+   "claim": "As áreas de mananciais compõem 73% do território de Suzano, o que tornava a aprovação de projetos lenta e burocrática.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0098",
+   "pagina": 59,
+   "valor": "73%",
+   "variavel": "participação das áreas de mananciais no território de Suzano",
+   "unidade_de_medida": "%",
+   "denominador": "território do município de Suzano",
+   "denominador_literal": "A SMPU, através da Arquiteta Consuelo Gallego, revelou que as programa foram das mais diversas, no entanto, o maior entrave encontrado diz respeito às áreas de mananciais de Suzano, que compõe 73% do território."
+  },
+  {
+   "claim": "O cronograma físico-financeiro do programa de Suzano deve prever investimentos no período de 02 (dois) anos, prazo definido no Art. 9º, §1º, do Decreto n° 8141/11.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0102",
+   "pagina": 61,
+   "valor": "02 (dois)",
+   "variavel": "prazo do cronograma físico-financeiro",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Sugere-se um cronograma físiconanceiro que permita visualizar os investimentos necessários no período de 02 (dois) anos que é o prazo denido no Art.9°, §1° do Decreto n° 8141/11."
+  },
+  {
+   "claim": "O pedido de aprovação do projeto simplificado deve ser instruído com 3 vias assinadas e termo de responsabilidade.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0103",
+   "pagina": 61,
+   "valor": "3 vias",
+   "variavel": "vias do projeto exigidas no pedido de aprovação",
+   "unidade_de_medida": "vias",
+   "denominador": null,
+   "denominador_literal": "aprovado, o prossional dá entrada no pedido de aprovação, com a II - 3 vias do projeto simplicado devidamente assinadas e termo de responsabilidade;"
+  },
+  {
+   "claim": "A Prefeitura de Suzano reservou R$150.000,00 de dotação orçamentária própria para o programa de assistência técnica no ano de 2012.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0105",
+   "pagina": 63,
+   "valor": "150.000,00",
+   "variavel": "orçamento do programa de AT de Suzano em 2012",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "Imagem 05: Diagrama pagamento prossional - Programa de Arquitetura Pública- Suzano/Sp As despesas referentes ao programa são custeadas pela Prefeitura de Suzano, com dotação orçamentária da própria secretaria que reservou R$150.000,00 (cento e cinquenta mil reais) para o ano de 2012 e previsão de R"
+  },
+  {
+   "claim": "Havia previsão de R$300.000,00 para o programa de assistência técnica de Suzano no ano de 2013.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0105",
+   "pagina": 63,
+   "valor": "300.000,00",
+   "variavel": "orçamento previsto para o programa de AT de Suzano em 2013",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "Imagem 05: Diagrama pagamento prossional - Programa de Arquitetura Pública- Suzano/Sp As despesas referentes ao programa são custeadas pela Prefeitura de Suzano, com dotação orçamentária da própria secretaria que reservou R$150.000,00 (cento e cinquenta mil reais) para o ano de 2012 e previsão de R"
+  },
+  {
+   "claim": "O programa de Suzano contabilizava 18 projetos aprovados.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0108",
+   "pagina": 64,
+   "valor": "18",
+   "variavel": "projetos aprovados (Suzano)",
+   "unidade_de_medida": "projetos",
+   "denominador": null,
+   "denominador_literal": "Projetos Aprovados 18 Em análise ou elaboração de projeto 70 Indeferidos 7 Apesar das inúmeras diculdades, a iniciativa do município de Suzano é considerada bem sucedida, inclusive pela FNA."
+  },
+  {
+   "claim": "Havia 70 processos em análise ou em elaboração de projeto no programa de Suzano.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0108",
+   "pagina": 64,
+   "valor": "70",
+   "variavel": "processos em análise ou elaboração de projeto (Suzano)",
+   "unidade_de_medida": "processos",
+   "denominador": null,
+   "denominador_literal": "Projetos Aprovados 18 Em análise ou elaboração de projeto 70 Indeferidos 7 Apesar das inúmeras diculdades, a iniciativa do município de Suzano é considerada bem sucedida, inclusive pela FNA."
+  },
+  {
+   "claim": "Sete processos haviam sido indeferidos por não atenderem aos requisitos do programa de Suzano.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0108",
+   "pagina": 64,
+   "valor": "7",
+   "variavel": "processos indeferidos (Suzano)",
+   "unidade_de_medida": "processos",
+   "denominador": null,
+   "denominador_literal": "Projetos Aprovados 18 Em análise ou elaboração de projeto 70 Indeferidos 7 Apesar das inúmeras diculdades, a iniciativa do município de Suzano é considerada bem sucedida, inclusive pela FNA."
+  },
+  {
+   "claim": "O licenciamento de projetos de habitação de interesse social em Salvador passou a custar ao requerente o valor simbólico de R$13,45.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0113",
+   "pagina": 66,
+   "valor": "13,45",
+   "variavel": "taxa de licenciamento de projeto de HIS em Salvador",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "Através dessa parceria também foi estabelecido um menor custo para o licenciamento desse tipo de projeto, tendo o requerente que pagar apenas um valor simbólico de R$13,45 (treze reais Imagem 06: Diagrama de funcionamento do Escritório Público da Prefeitura de Salvador."
+  },
+  {
+   "claim": "O Escritório Público de Salvador dispunha de apenas um técnico para realizar os cadastros e de um automóvel disponível duas vezes por semana.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0115",
+   "pagina": 68,
+   "valor": "um técnico",
+   "variavel": "técnicos disponíveis para cadastro no Escritório Público de Salvador",
+   "unidade_de_medida": "técnicos",
+   "denominador": null,
+   "denominador_literal": "Além disso, dispõe-se de apenas um técnico para realização dos cadastros e para o transporte apenas um automóvel duas vezes por semana."
+  },
+  {
+   "claim": "O tempo de espera na fila do Escritório Público de Salvador podia ultrapassar dois anos.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0115",
+   "pagina": 68,
+   "valor": "dois anos",
+   "variavel": "tempo de espera na fila do Escritório Público",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Assim, a la de demandas tem crescido velozmente, e o tempo de espera pode ultrapassar dois anos."
+  },
+  {
+   "claim": "Mesmo após 12 anos de atuação, o Escritório Público da Prefeitura de Salvador ainda não era reconhecido na cidade como serviço de assistência técnica gratuita.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0120",
+   "pagina": 70,
+   "valor": "12 anos",
+   "variavel": "tempo de atuação do Escritório Público de Salvador",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Percebe-se que o Escritório Público, mesmo após 12 anos de atuação, ainda não é reconhecido na cidade enquanto escritório da PMS que fornece Assistência Técnica Gratuita para Habitação de Interesse Social."
+  },
+  {
+   "claim": "O primeiro período da Residência AU+E, dedicado a disciplinas, seminários e orientação do projeto, tinha duração de 4 (quatro) meses.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0129",
+   "pagina": 74,
+   "valor": "4 (quatro)",
+   "variavel": "duração do 1º período da Residência AU+E",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "Tratar esta temática em um curso de especialização parece ser uma estratégia cautelosamente elaborada, por ser tratar de um Curso público, com edital aberto e chamada pública, onde se inscreve quem O primeiro curso da Residência AU+E teve início em 14/10/2013, e em sua atual formatação é dividido em"
+  },
+  {
+   "claim": "O segundo período da Residência AU+E, de trabalho de campo, tinha duração mínima de 8 (oito) meses e máxima de 10 (dez) meses.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0130",
+   "pagina": 74,
+   "valor": "8 (oito)",
+   "variavel": "duração mínima do 2º período da Residência AU+E",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "Período – Residência para interação social e de campo: mínimo de 8 (oito) e máximo de 10 (dez) meses;"
+  },
+  {
+   "claim": "O terceiro período da Residência AU+E, de elaboração e apresentação do projeto final, durava 2 (dois) meses.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0130",
+   "pagina": 74,
+   "valor": "2 (dois)",
+   "variavel": "duração do 3º período da Residência AU+E",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "Período – Elaboração e apresentação do Projeto Final Orientado: 2 (dois) meses."
+  },
+  {
+   "claim": "O convênio firmado em 2009 entre a Prefeitura de João Pessoa, UFPB, UNIPÊ e CREA/PB tinha por objetivo oferecer assistência técnica a 100 famílias da comunidade Muçumagro.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0137",
+   "pagina": 77,
+   "valor": "100",
+   "variavel": "famílias previstas no convênio de Muçumagro",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Em 2009, a PMJP realizou um convênio em regime de mútua cooperação com a UFPB, a Unipê-Centro Universitário de João Pessoa e o CREA/PB- Conselho Reginal de Engenharia, Arquitetura e Agronomia da Paraíba, no qual o objetivo era a prestação de Serviços de Assistência Técnica na comunidade Muçumagro, l"
+  },
+  {
+   "claim": "Cabia à UFPB elaborar os cem (100) projetos de arquitetura e de engenharia previstos no convênio de Muçumagro.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0138",
+   "pagina": 78,
+   "valor": "cem (100)",
+   "variavel": "projetos de arquitetura e engenharia previstos no convênio",
+   "unidade_de_medida": "projetos",
+   "denominador": null,
+   "denominador_literal": "trabalho que determinava o papel de cada participante, etapas de No caso da UFPB, Caberia a elaboração dos cem (100) projetos de arquitetura (apresentação das plantas baixas, cortes e fachadas) e de engenharia (estrutural, hidráulico, elétrico e sanitário), seja relativo à ampliação, reforma ou cons"
+  },
+  {
+   "claim": "O CREA/PB reduziria a taxa de Anotação de Responsabilidade Técnica (ART) para R$ 8,00 por projeto do convênio de Muçumagro.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0138",
+   "pagina": 78,
+   "valor": "8,00",
+   "variavel": "taxa de ART por projeto no convênio de Muçumagro",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "trabalho que determinava o papel de cada participante, etapas de No caso da UFPB, Caberia a elaboração dos cem (100) projetos de arquitetura (apresentação das plantas baixas, cortes e fachadas) e de engenharia (estrutural, hidráulico, elétrico e sanitário), seja relativo à ampliação, reforma ou cons"
+  },
+  {
+   "claim": "No convênio de Muçumagro, os projetos de reforma admitiam acréscimo de até 30 m² de área construída.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0140",
+   "pagina": 79,
+   "valor": "30 m²",
+   "variavel": "área máxima de acréscimo em reforma (Muçumagro)",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Vale ressaltar que o repasse da verba para o desenvolvimento dos trabalhos também era de responsabilidade da comunidade não podia car de fora da iniciativa, sendo responsável por promover a inscrição dos interessados no programa e encaminhá- Na elaboração do plano de trabalho foram elencados alguns"
+  },
+  {
+   "claim": "A área total da edificação não podia ultrapassar 90 m² nos projetos de reforma do convênio de Muçumagro.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0140",
+   "pagina": 79,
+   "valor": "90 m²",
+   "variavel": "área total máxima da edificação (Muçumagro)",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Vale ressaltar que o repasse da verba para o desenvolvimento dos trabalhos também era de responsabilidade da comunidade não podia car de fora da iniciativa, sendo responsável por promover a inscrição dos interessados no programa e encaminhá- Na elaboração do plano de trabalho foram elencados alguns"
+  },
+  {
+   "claim": "A proposta municipal de Muçumagro flexibilizou o público-alvo para renda de até cinco salários mínimos, contra os três salários mínimos da lei federal.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0143",
+   "pagina": 81,
+   "valor": "cinco",
+   "variavel": "limite de renda do público-alvo no convênio de Muçumagro",
+   "unidade_de_medida": "salários mínimos",
+   "denominador": null,
+   "denominador_literal": "A proposta municipal exibiliza o público alvo da AT, considerando uma margem de renda de até cinco salários mínimos, diferente da lei federal, que determina a renda de até três salários."
+  },
+  {
+   "claim": "Bayeux tinha 99.716 habitantes, território de 32km² e densidade demográfica de 3118,73 hab/km² (Censo 2010, IBGE).",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0154",
+   "pagina": 86,
+   "valor": "99.716",
+   "variavel": "população de Bayeux",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "alvo em cada município (famílias com renda de até três salários mínimos), o número de comunidades carentes presentes no município e também informações sobre projetos de habitação, obras do PAC (se houvesse), construções de conjuntos habitacionais em parceria com o governo, ou até mesmo em bairros on"
+  },
+  {
+   "claim": "A densidade demográfica de Bayeux era de 3118,73 hab/km² (Censo 2010, IBGE).",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0154",
+   "pagina": 86,
+   "valor": "3118,73",
+   "variavel": "densidade demográfica de Bayeux",
+   "unidade_de_medida": "hab/km²",
+   "denominador": "território de 32 km²",
+   "denominador_literal": "possuindo assim altíssima densidade demográca de 3118,73 hab/km² (censo 2010 IBGE)."
+  },
+  {
+   "claim": "O PLHIS de Bayeux identificou 14.923 domicílios no município.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0156",
+   "pagina": 87,
+   "valor": "14.923",
+   "variavel": "domicílios identificados em Bayeux",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Segundo o PLHIS, dos 14.923 domicílios identicados no As informações obtidas no município de Bayeux justicam em números, a necessidade de uma política habitacional articulada para a"
+  },
+  {
+   "claim": "Cabedelo apresentava densidade demográfica de 1.815,57 hab/km², sendo o terceiro município mais denso da microrregião de João Pessoa.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0159",
+   "pagina": 89,
+   "valor": "1.815,57",
+   "variavel": "densidade demográfica de Cabedelo",
+   "unidade_de_medida": "hab/km²",
+   "denominador": null,
+   "denominador_literal": "Está a uma altitude de 3m acima do nível do mar, e apresenta uma densidade demográca de 1.815,57hab/km², sendo o terceiro município mais denso da microrregião de João Pessoa."
+  },
+  {
+   "claim": "A população total estimada de Cabedelo era de 63.035 habitantes (Censo 2010, IBGE).",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0160",
+   "pagina": 89,
+   "valor": "63.035",
+   "variavel": "população total de Cabedelo",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "A população total estimada do município é de 63.035 (censo 2010 IBGE)."
+  },
+  {
+   "claim": "A Prefeitura de Cabedelo pagava salário de R$740,00 a arquitetos e engenheiros, apontado como uma das principais causas da carência de profissionais.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0163",
+   "pagina": 91,
+   "valor": "740,00",
+   "variavel": "salário de arquitetos e engenheiros em Cabedelo",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "técnicos municipais atentaram para as melhorias que a referida Lei atualmente um salário de R$740,00 Reais aos arquitetos e engenheiros que trabalham no município, uma das principais causas da carência de prossionais especializados no corpo técnico da prefeitura."
+  },
+  {
+   "claim": "O município do Conde possuía população de 21.420,00 habitantes.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0165",
+   "pagina": 92,
+   "valor": "21.420,00",
+   "variavel": "população do Conde",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Os acessos principais são, BR-101 e PB-008, o município possui uma população de 21.420,00 Imagem 13: Região metropolitana de João Pessoa."
+  },
+  {
+   "claim": "No Conde, 6.923 habitantes residiam na zona rural.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0166",
+   "pagina": 92,
+   "valor": "6.923",
+   "variavel": "residentes na zona rural do Conde",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "residentes no município, 6.923 residem na zona rural, enquanto os 14.495 restantes têm residência na zona urbana."
+  },
+  {
+   "claim": "No Conde, 14.495 habitantes residiam na zona urbana.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0166",
+   "pagina": 92,
+   "valor": "14.495",
+   "variavel": "residentes na zona urbana do Conde",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "residentes no município, 6.923 residem na zona rural, enquanto os 14.495 restantes têm residência na zona urbana."
+  },
+  {
+   "claim": "Os conjuntos habitacionais visitados no Conde tinham lotes de terreno de 12x25 metros, com problemas de implantação das reformas.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0170",
+   "pagina": 94,
+   "valor": "12x25",
+   "variavel": "dimensões do lote de terreno (Conde)",
+   "unidade_de_medida": "metros",
+   "denominador": null,
+   "denominador_literal": "subutilização do lote de terreno de 12x25, localização equivocada da fossa séptica, gerando odores dentro da residência;"
+  },
+  {
+   "claim": "João Pessoa tinha carência de aproximadamente 25.000 habitações.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0172",
+   "pagina": 95,
+   "valor": "25.000",
+   "variavel": "déficit habitacional de João Pessoa",
+   "unidade_de_medida": "habitações",
+   "denominador": null,
+   "denominador_literal": "Com isso, o décit habitacional também sofreu aumento bastante signicativo, com uma carência de aproximadamente 25.000 habitações, número bastante expressivo para uma cidade que, apesar do ritmo de crescimento elevado, ainda mantém ares de cidade de interior, onde as práticas sociais e as relações "
+  },
+  {
+   "claim": "O crescimento populacional de João Pessoa era superior a 2% ao ano.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0172",
+   "pagina": 95,
+   "valor": "2%",
+   "variavel": "crescimento populacional anual de João Pessoa",
+   "unidade_de_medida": "%",
+   "denominador": "população do município por ano",
+   "denominador_literal": "acelerado, superior a 2% ao ano."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "O presidente da Federação Nacional dos Arquitetos, Jefferson Salazar, caracterizou a Lei 11.888/2008 como uma “lei que não pegou” e atribuiu a isso o atraso da implantação no país.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0014",
+   "pagina": 17
+  },
+  {
+   "claim": "A pesquisa local elegeu Bayeux, Cabedelo, Conde, João Pessoa e Santa Rita e combinou pesquisa documental, observação direta de campo e entrevistas como instrumentos de coleta.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0031",
+   "pagina": 23
+  },
+  {
+   "claim": "A obra aproxima a situação habitacional brasileira da descrita por Friedrich Engels nas cidades industriais inglesas, ressalvando as particularidades históricas de cada país.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0035",
+   "pagina": 25
+  },
+  {
+   "claim": "O Programa de Assistência Técnica à Moradia Econômica (ATME), instituído em Porto Alegre em 1976, é apresentado como marco histórico da construção da política de assistência técnica no Brasil.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0051",
+   "pagina": 34
+  },
+  {
+   "claim": "A obra registra que a Lei Complementar 428 de Porto Alegre, datada no texto em 1990, foi a primeira lei brasileira a oferecer assistência técnica e tratá-la como dever do Estado.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0051",
+   "pagina": 34
+  },
+  {
+   "claim": "A Emenda Constitucional nº 26, de 2000, inseriu o direito à moradia no art. 6º da Constituição Federal, e o Estatuto da Cidade, de 2001, fez a assistência técnica aparecer pela primeira vez em uma lei federal.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0052",
+   "pagina": 34
+  },
+  {
+   "claim": "A autoconstrução é prática rotineira nas periferias: as casas estão sempre em construção ou reforma, e a cooperação entre vizinhos e familiares organiza mutirões de fim de semana.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0057",
+   "pagina": 37
+  },
+  {
+   "claim": "A lei de assistência técnica está reduzida a experiências isoladas, tímidas diante da dimensão das necessidades da população a que se destina.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0061",
+   "pagina": 39
+  },
+  {
+   "claim": "Na Paraíba não havia registro de iniciativa semelhante ao programa de assistência técnica gratuita, embora os conjuntos habitacionais estaduais e municipais fossem ampliados e alterados de forma autônoma pelos moradores, sem assistência.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0071",
+   "pagina": 45
+  },
+  {
+   "claim": "O Escritório Público de Arquitetura e Engenharia (EPAE) da UNIFACS, em Salvador, dependia de verba institucional, e o não repasse e os entraves burocráticos tornaram seu trabalho deficiente.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0081",
+   "pagina": 53
+  },
+  {
+   "claim": "Em Suzano, a política habitacional municipal foi modificada para incorporar a Lei 11.888/2008, e o caso se destacou pela ampla divulgação nacional e pelo apoio da Federação Nacional dos Arquitetos.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0085",
+   "pagina": 54
+  },
+  {
+   "claim": "Profissionais despreparados para atuar em habitação popular recorrem a conceitos prévios de “planta popular padrão”, e parte dos técnicos e gestores trata a assistência técnica como “casa para pobre”.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0100",
+   "pagina": 60
+  },
+  {
+   "claim": "Apesar das dificuldades, a iniciativa de Suzano é considerada bem-sucedida, inclusive pela Federação Nacional dos Arquitetos, e é apresentada como referência para outros municípios.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0108",
+   "pagina": 64
+  },
+  {
+   "claim": "Após 12 anos de atuação, o Escritório Público da Prefeitura de Salvador não era reconhecido pela população, que o procurava sobretudo para resolver autuações dos órgãos de fiscalização, e não antes de iniciar a obra.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0120",
+   "pagina": 70
+  },
+  {
+   "claim": "A Residência em Arquitetura, Urbanismo e Engenharia (RAU+E) da UFBA propôs o primeiro curso do Brasil em assistência técnica, habitação e direito à cidade, inspirado no modelo da residência médica do SUS.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0127",
+   "pagina": 73
+  },
+  {
+   "claim": "A Residência AU+E levou dois anos para ser formatada e aprovada, e a obra a classifica como processo pioneiro ainda em construção, cuja avaliação completa só seria possível após o fim da primeira turma, previsto para janeiro de 2015.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0136",
+   "pagina": 76
+  },
+  {
+   "claim": "O convênio de Muçumagro não chegou a se desenvolver: atrasos no repasse da verba, a devolução do termo de referência pela Caixa Econômica Federal e a exigência de imóvel regularizável inviabilizaram a execução da proposta.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0143",
+   "pagina": 81
+  },
+  {
+   "claim": "A diretora-presidente da Companhia Estadual de Habitação Popular (CEHAP) afirmou, em entrevista, que o órgão não desenvolvia ações de assistência técnica em nenhum município da Paraíba.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0147",
+   "pagina": 84
+  },
+  {
+   "claim": "Bayeux dispõe da Lei municipal 1.007/2006, que cria serviço de assessoria técnica em habitação de interesse social, mas o instrumento nunca foi utilizado e os técnicos municipais desconhecem a Lei 11.888/2008.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0159",
+   "pagina": 89
+  },
+  {
+   "claim": "O Conde não dispõe de plano municipal de habitação, e o único instrumento que poderia contribuir, o plano diretor, estava em elaboração havia mais de cinco anos.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0167",
+   "pagina": 93
+  },
+  {
+   "claim": "Em João Pessoa, as ações da prefeitura se pautavam apenas na construção de moradias pelo Programa Minha Casa Minha Vida, sem ações institucionais de apoio técnico à autoconstrução.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0172",
+   "pagina": 95
+  },
+  {
+   "claim": "A lei municipal de João Pessoa foi aprovada em 2007, mas não foi publicada no Diário Oficial, o que a torna ineficaz do ponto de vista legal e desconhecida pelos técnicos de arquitetura e engenharia.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0174",
+   "pagina": 96
+  },
+  {
+   "claim": "A lei municipal de João Pessoa restringe a assistência técnica aos servidores do quadro da prefeitura, contrariando a lei federal, que admite profissionais liberais e convênios com estados e municípios.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0176",
+   "pagina": 97
+  },
+  {
+   "claim": "Exigir terreno regularizado como condição de acesso ao programa é, segundo a obra, privilégio de poucos e exclui justamente a população-alvo, que vive em ocupações irregulares.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0179",
+   "pagina": 98
+  },
+  {
+   "claim": "O CAU/BR respondeu que não existe resolução sobre assistência técnica e que o tema “não está em pauta”, embora o Conselho possa mudar de posição diante de pressão externa.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0191",
+   "pagina": 106
+  },
+  {
+   "claim": "O CAU não trata a assistência técnica como prioridade, por considerá-la uma especialidade dentro da formação generalista dos arquitetos.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0192",
+   "pagina": 107
+  },
+  {
+   "claim": "A pesquisa confirma a hipótese de que a falta de informação é um entrave à implantação do programa, mas afirma que seria incorreto tomá-la como o maior problema enfrentado.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0198",
+   "pagina": 110
+  },
+  {
+   "claim": "Como o FNHIS não é fundo constitucional e não há percentual obrigatório de recursos para habitação, a implementação de políticas habitacionais depende do interesse do gestor.",
+   "unidade_id": "santos-2014-assistencia-tecnica:u0205",
+   "pagina": 112
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "O recorte empírico é de cinco municípios da Grande João Pessoa; a obra não mede a aplicação da lei no território nacional e compara o caso paraibano com experiências descritas na literatura e em eventos.",
+  "A obra declara que não vai discutir a eficácia da legislação em termos jurídicos, assumindo que toda norma possui eficácia jurídica.",
+  "A avaliação da Residência AU+E é parcial: o primeiro período terminou em fevereiro de 2014 e a análise completa do processo só seria possível após o fim da primeira turma, previsto para janeiro de 2015.",
+  "O convênio de Muçumagro não foi executado, de modo que a obra analisa o desenho institucional da proposta, e não seus resultados.",
+  "Os dados municipais vêm de entrevistas com técnicos e de fontes secundárias (Censo 2010, PLHIS 2013, dados das secretarias), sem levantamento estatístico próprio."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que a Lei 11.888/2008 seja uma “lei que não pegou” por conclusão da autora: a expressão é do presidente da Federação Nacional dos Arquitetos, citado na obra.",
+  "Que os percentuais de construção informal (70%), de reformas geridas pelos moradores (77%) e de habitações que necessitam de reforma (75%) tenham sido medidos pela autora: são estimativas de ANAMCO & Latin Panel (2008) e de Cunha et al. (2007), citadas de segunda mão.",
+  "Que a Lei Complementar 428 de Porto Alegre seja de 1999: esta obra a datou de 1990, e a divergência com outras fontes não é resolvida no texto.",
+  "Que a experiência de Suzano demonstre a viabilidade nacional da lei: são 18 projetos aprovados em um município, e a própria obra classifica as experiências como isoladas.",
+  "Que o convênio de Muçumagro tenha atendido 100 famílias ou produzido 100 projetos: esses números eram metas previstas, e o convênio não foi executado por falta de repasse.",
+  "Que a Residência AU+E já tenha formado profissionais ou sido avaliada: a primeira turma só terminaria em janeiro de 2015.",
+  "Que os valores de R$740,00 (salário em Cabedelo) e R$8,00 (taxa de ART no convênio) valham para o funcionalismo ou o sistema profissional em geral: são valores locais e datados.",
+  "Que a lei municipal de João Pessoa esteja em vigor: foi aprovada em 2007 e nunca publicada no Diário Oficial.",
+  "Que a falta de informação seja o único ou o principal entrave à aplicação da lei: a obra afirma expressamente o contrário.",
+  "Que a carência de 25.000 habitações se refira à Paraíba: o número é do município de João Pessoa."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "A dissertação é diretamente sobre a Lei 11.888/2008, que institui a assistência técnica pública e gratuita para habitação de interesse social, e examina sua aplicação em municípios, o papel dos conselhos profissionais e a formação de profissionais para o campo. Entra no acervo como estudo de caso sobre os limites de implantação da ATHIS na Paraíba, sem relação com ATER."
+ }
 }

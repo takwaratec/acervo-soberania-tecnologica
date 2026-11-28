@@ -18,7 +18,8 @@
    "valor": "48,6%",
    "variavel": "estabelecimentos agropecuários atendidos por assistência técnica rural",
    "unidade_de_medida": "%",
-   "denominador": "estabelecimentos agropecuários da região Sul"
+   "denominador": "estabelecimentos agropecuários da região Sul",
+   "denominador_literal": "Conforme o Instituto Brasileiro de Geografia e Estatística (IBGE, 2017), a região Sul do Brasil, possui a maior cobertura de assistência técnica rural, com 48,6% dos estabelecimentos agropecuários atendidos."
   },
   {
    "claim": "Ainda segundo o IBGE (2017), só 7,4% dos estabelecimentos rurais do Nordeste eram atendidos por assistência técnica rural.",
@@ -27,7 +28,8 @@
    "valor": "7,4%",
    "variavel": "estabelecimentos rurais atendidos por assistência técnica rural",
    "unidade_de_medida": "%",
-   "denominador": "estabelecimentos rurais do Nordeste"
+   "denominador": "estabelecimentos rurais do Nordeste",
+   "denominador_literal": "Embora na região do Nordeste, apenas 7,4% dos estabelecimentos rurais É crescente o reconhecimento na literatura de que o semiárido necessita de políticas públicas adequadas às suas características peculiares, ou de ações que apoiem e promovam o desenvolvimento sustentável e sejam voltadas especific"
   },
   {
    "claim": "A taxa de analfabetismo entre pessoas com mais de 15 anos nas áreas rurais era de 23,5%, contra 7,5% nas áreas urbanas, na comparação citada por Monego et al. (2010).",
@@ -36,7 +38,8 @@
    "valor": "23,5%",
    "variavel": "taxa de analfabetismo de pessoas com 15 anos ou mais na área rural",
    "unidade_de_medida": "%",
-   "denominador": "pessoas com mais de 15 anos residentes em área rural"
+   "denominador": "pessoas com mais de 15 anos residentes em área rural",
+   "denominador_literal": "2010, aponta a taxa de analfabetismo entre pessoas com mais de 15 anos nas áreas rurais é três vezes maior em comparação das áreas urbanas, com 23,5% versus 7,5%."
   },
   {
    "claim": "Segundo a mesma fonte citada pela obra, 43% dos responsáveis por domicílios rurais não tinham educação básica completa.",
@@ -45,7 +48,8 @@
    "valor": "43%",
    "variavel": "responsáveis por domicílios rurais sem educação básica completa",
    "unidade_de_medida": "%",
-   "denominador": "responsáveis por domicílios rurais"
+   "denominador": "responsáveis por domicílios rurais",
+   "denominador_literal": "Além disso, 43% dos responsáveis por moradias rurais não possuem educação básica completa."
   },
   {
    "claim": "Pela Lei de ATER (Lei nº 12.188/2010), os contratos de extensão rural tinham duração de dois anos, prorrogáveis por mais dois, o que a obra aponta como causa de descontinuidade do serviço.",
@@ -54,7 +58,8 @@
    "valor": "dois anos",
    "variavel": "duração do contrato de prestação de serviços de ATER",
    "unidade_de_medida": "anos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "A maior parte das críticas recai sobre a descontinuidade do processo, uma vez que, pela lei de ATER (2010), a extensão rural seria realizada por meio de concursos públicos com duração de dois anos, com opção de prorrogação por mais dois anos (CAPORAL, 2011)."
   },
   {
    "claim": "A obra aplicou a versão curta da Escala Brasileira de Insegurança Alimentar (EBIA), com apenas as 8 primeiras perguntas para adultos, e não a escala completa.",
@@ -63,7 +68,8 @@
    "valor": "8",
    "variavel": "perguntas utilizadas da EBIA",
    "unidade_de_medida": "perguntas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "ainda é necessário para o estudo dessa condição em populações específicas, como são as etnias indígenas do país e grupos O critério utilizado em nível doméstico para classificar a insegurança alimentar das famílias Esta pesquisa utilizou a escala curta, composta apenas das 8 primeiras perguntas para"
   },
   {
    "claim": "O Programa de Fomento às Atividades Produtivas Rurais passou a pagar R$ 3.000,00 por agricultor familiar com acesso a água para produção no Semiárido a partir de 2013.",
@@ -72,7 +78,8 @@
    "valor": "R$ 3.000,00",
    "variavel": "valor do fomento produtivo por família",
    "unidade_de_medida": "R$",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em 2013, o valor foi elevado para R$ 3.000,00 para os agricultores com acesso para água para produção no Semiárido."
   },
   {
    "claim": "O Programa Nacional de Alimentação Escolar (PNAE) passou a exigir que pelo menos 30% dos recursos repassados às prefeituras fossem gastos na compra de produtos da agricultura local.",
@@ -81,7 +88,8 @@
    "valor": "30%",
    "variavel": "recursos do PNAE obrigatoriamente aplicados em compra local",
    "unidade_de_medida": "%",
-   "denominador": "recursos do PNAE destinados às prefeituras"
+   "denominador": "recursos do PNAE destinados às prefeituras",
+   "denominador_literal": "Outras modificações foram feitas no Programa Nacional de Merenda Escolar (PNAE) para garantir que pelo menos 30% dos recursos destinados às prefeituras para a merenda escolar sejam destinados à compra de produtos de fazendas locais, priorizando iniciativas de reforma agrária e Tradicionalmente a reg"
   },
   {
    "claim": "Segundo Medeiros et al. (2012), 92,97% do território do Rio Grande do Norte está na região Semiárida.",
@@ -90,7 +98,8 @@
    "valor": "92,97%",
    "variavel": "proporção do território estadual situada no Semiárido",
    "unidade_de_medida": "%",
-   "denominador": "área territorial do Rio Grande do Norte"
+   "denominador": "área territorial do Rio Grande do Norte",
+   "denominador_literal": "MEDEIROS et al., (2012) afirmam que 92,97% do território do Rio Grande do Norte está na região Semiárida, Pernambuco 87,60%, Ceará 86,74%, Paraíba 86,20%, Bahia 69,31%, Piauí 59,41%, Sergipe 50,67%, Alagoas 45,28% e Minas Gerais 17,49%."
   },
   {
    "claim": "Na mesma série, o Semiárido ocupa 87,60% de Pernambuco, 86,74% do Ceará e 69,31% da Bahia.",
@@ -99,7 +108,8 @@
    "valor": "87,60%",
    "variavel": "proporção do território estadual situada no Semiárido",
    "unidade_de_medida": "%",
-   "denominador": "área territorial de Pernambuco"
+   "denominador": "área territorial de Pernambuco",
+   "denominador_literal": "MEDEIROS et al., (2012) afirmam que 92,97% do território do Rio Grande do Norte está na região Semiárida, Pernambuco 87,60%, Ceará 86,74%, Paraíba 86,20%, Bahia 69,31%, Piauí 59,41%, Sergipe 50,67%, Alagoas 45,28% e Minas Gerais 17,49%."
   },
   {
    "claim": "Considerando as grandes regiões, 56,46% do território do Nordeste está no Semiárido, contra 11,09% do Sudeste.",
@@ -108,7 +118,8 @@
    "valor": "56,46%",
    "variavel": "proporção do território regional situada no Semiárido",
    "unidade_de_medida": "%",
-   "denominador": "área territorial do Nordeste"
+   "denominador": "área territorial do Nordeste",
+   "denominador_literal": "considera a proporção da área territorial das grandes regiões, o Nordeste tem 56,46% de seu território na região Semiárida, o Sudeste tem 11,09 % e o país tem 11,53%."
   },
   {
    "claim": "No conjunto do país, 11,53% do território está na região Semiárida.",
@@ -117,7 +128,8 @@
    "valor": "11,53%",
    "variavel": "proporção do território nacional situada no Semiárido",
    "unidade_de_medida": "%",
-   "denominador": "área territorial do Brasil"
+   "denominador": "área territorial do Brasil",
+   "denominador_literal": "considera a proporção da área territorial das grandes regiões, o Nordeste tem 56,46% de seu território na região Semiárida, o Sudeste tem 11,09 % e o país tem 11,53%."
   },
   {
    "claim": "A população do Semiárido ultrapassava 22 milhões de pessoas no Censo de 2011, mais de 12% da população brasileira.",
@@ -126,7 +138,8 @@
    "valor": "22 milhões",
    "variavel": "população residente no Semiárido",
    "unidade_de_medida": "pessoas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "A organização territorial do Semiárido Brasileiro (IBGE, 2017) está representada no mapa De acordo com o último censo (IBGE, 2011), a população do Semiárido ultrapassa 22 milhões de pessoas, representando mais de 12% da população brasileira."
   },
   {
    "claim": "O Semiárido, conforme a Portaria nº 89 do Ministério da Integração Nacional, reunia 1.135 municípios em nove estados do Nordeste.",
@@ -135,7 +148,8 @@
    "valor": "1.135",
    "variavel": "municípios incluídos no Semiárido",
    "unidade_de_medida": "municípios",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com a Portaria n° 89 do Ministério da Integração Nacional, o Semiárido contém 1.135 municípios distribuídos em nove estados do nordeste da região (BRASIL, 2005)."
   },
   {
    "claim": "A primeira fase do Projeto Dom Hélder Câmara (PDHC I) atendeu aproximadamente 22 mil famílias em territórios de seis estados do Nordeste, entre eles o Sertão do Araripe e a Serra da Capivara.",
@@ -144,7 +158,8 @@
    "valor": "22 mil",
    "variavel": "famílias atendidas na primeira fase do PDHC",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "e Alto Sertão Sergipano, no estado de Sergipe, correspondendo a aproximadamente 22 mil famílias atendidas (MIP, 2019)."
   },
   {
    "claim": "O PDHC II previa prestar assistência técnica e extensão rural (ATER), por cerca de três anos, a aproximadamente 74 mil famílias em 913 municípios de 11 estados.",
@@ -153,7 +168,8 @@
    "valor": "74 mil",
    "variavel": "famílias previstas para atendimento no PDHC II",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Alagoas, Bahia, Ceará, Espírito Santo, Maranhão, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe, abrangendo 913 municípios, com a expectativa de prestar Assistência Técnica e Extensão Rural (ATER), por cerca de três anos, a aproximadamente 74 mil famílias."
   },
   {
    "claim": "A repactuação de metas feita em 2019 entre MAPA, ANATER e empresas de ATER reduziu o orçamento inicial dos contratos em 49,76% em média e cortou o plano de trabalho de 22 para 15 metas.",
@@ -162,7 +178,8 @@
    "valor": "49,76%",
    "variavel": "redução média do orçamento inicial dos contratos de ATER",
    "unidade_de_medida": "%",
-   "denominador": "orçamento inicial dos contratos do PDHC II"
+   "denominador": "orçamento inicial dos contratos do PDHC II",
+   "denominador_literal": "Esta repactuação consistiu em uma diminuição média de 49,76% no orçamento inicial e uma redução de entorno de 22 metas, no plano de trabalho inicial, para 15 metas, além disso, houve redução no quantitativo de atividades em algumas metas, especialmente às relacionadas a visitas técnicas individuais."
   },
   {
    "claim": "Com a suspensão do contrato da empresa pública Bahiater, cerca de 3.700 famílias baianas deixaram de ser acompanhadas e o PDHC II passou a atuar em 856 municípios.",
@@ -171,7 +188,8 @@
    "valor": "3.700",
    "variavel": "famílias que deixaram de ser acompanhadas com a suspensão do contrato da Bahiater",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Neste mesmo período a ANATER, por razões de atrasos na execução do plano de trabalho, suspendeu o contrato com a empresa pública Bahiater, do estado da Bahia, que era responsável pelo acompanhamento de cerca de 3.700 famílias, com isso, o PDHC II passou a atuar em 856 municípios."
   },
   {
    "claim": "O território Kalunga, no estado de Goiás, ocupa 272 mil hectares na Chapada dos Veadeiros, distribuídos por três municípios goianos.",
@@ -180,7 +198,8 @@
    "valor": "272 mil",
    "variavel": "área do território quilombola Kalunga",
    "unidade_de_medida": "hectares",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Ainda de acordo com o mesmo autor, cabe ao MDS, que possui um parceiro estratégico da SEPPIR, garantir às comunidades quilombolas o direito à segurança alimentar, e a implementação juntamente com as comunidades, medidas de As obrigações anexas ao PBQ foram reforçadas pelo Decreto nº 6.040, de 7 de j"
   },
   {
    "claim": "O comitê de gestão do Programa Brasil Quilombola (PBQ) reunia 11 ministérios sob a direção da SEPPIR (Secretaria de Políticas de Promoção da Igualdade Racial).",
@@ -189,7 +208,8 @@
    "valor": "11",
    "variavel": "ministérios no comitê de gestão do PBQ",
    "unidade_de_medida": "ministérios",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Trata-se de ações de gestão de comitês envolvendo 11 ministérios sob a direção da SEPPIR (DA SILVA, 2018)."
   },
   {
    "claim": "Segundo Pinto et al. (2014), a água encanada chegava a 44,2% das casas quilombolas do Semiárido.",
@@ -198,7 +218,8 @@
    "valor": "44,2%",
    "variavel": "domicílios quilombolas com água encanada",
    "unidade_de_medida": "%",
-   "denominador": "domicílios quilombolas do Semiárido"
+   "denominador": "domicílios quilombolas do Semiárido",
+   "denominador_literal": "(2014), destacam o fato de que a água encanada chega a 44,2% das casas quilombolas do Semiárido."
   },
   {
    "claim": "Os mesmos autores registram energia elétrica em 81,8% das residências quilombolas e coleta pública de lixo em apenas 0,8% dos casos pesquisados.",
@@ -207,7 +228,8 @@
    "valor": "81,8%",
    "variavel": "domicílios quilombolas com iluminação elétrica",
    "unidade_de_medida": "%",
-   "denominador": "residências quilombolas pesquisadas"
+   "denominador": "residências quilombolas pesquisadas",
+   "denominador_literal": "A iluminação elétrica está disponível em 81,8% das residências quilombolas, com o estado do Maranhense na liderança com 95,3 % das residências."
   },
   {
    "claim": "A obra cita estimativa de 1,7 milhão de quilombolas no Brasil, 63% deles no Nordeste.",
@@ -216,7 +238,8 @@
    "valor": "1,7 milhão",
    "variavel": "população quilombola estimada no Brasil",
    "unidade_de_medida": "pessoas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O Instituto Nacional de Colonização e Reforma Agrária- INCRA deve se deslocar até essas comunidades quilombolas para facilitar a liberação do Declaração de Aptidão ao PRONAF Atualmente, estima-se que existam 1,7 milhão de quilombolas no Brasil, sendo 63% deles localizados na região Nordeste do país "
   },
   {
    "claim": "Um estudo populacional transversal realizado entre 1995 e 2009 abrangeu 169 comunidades quilombolas.",
@@ -225,7 +248,8 @@
    "valor": "169",
    "variavel": "comunidades quilombolas incluídas no estudo transversal",
    "unidade_de_medida": "comunidades",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Um estudo populacional transversal foi realizado entre 1995 e 2009, com foco em 169 comunidades quilombolas reconhecidos com moradores nas seguintes áreas: Norte, 53,8%"
   },
   {
    "claim": "O estudo de caso da dissertação foi feito com duas famílias quilombolas atendidas e o técnico responsável.",
@@ -234,7 +258,8 @@
    "valor": "duas",
    "variavel": "famílias quilombolas no estudo de caso",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Para a investigação (Figura 5), foi realizada análises descritivas das informações obtidas, utilizando os dados do SGA- Sistema de Gestão de Ater que são dados administrativos, a pesquisa de Linha de Base no levantamento de 2022 e estudo de caso com um questionário semiestruturado com duas famílias "
   },
   {
    "claim": "A pesquisa 'Monitora Online', feita pela Universidade de Brasília entre 23 de novembro de 2020 e 5 de janeiro de 2021, obteve respostas válidas de 5.107 famílias.",
@@ -243,7 +268,8 @@
    "valor": "5.107",
    "variavel": "famílias com respostas válidas no Monitora Online",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Foram obtidas informações de 5.107 famílias com respostas válidas Com à pandemia do COVID-19, a realização de entrevistas pessoais foi considerada arriscada porque poderia aumentar significativamente a probabilidade de que as famílias dos agricultores e os agentes de pesquisa de campo fossem infecta"
   },
   {
    "claim": "O questionário do Monitora Online tinha 34 perguntas, aplicadas pela plataforma SurveyMonkey.",
@@ -252,7 +278,8 @@
    "valor": "34",
    "variavel": "perguntas do questionário do Monitora Online",
    "unidade_de_medida": "perguntas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Contendo 34 perguntas (Anexo 2), as perguntas estavam inseridas dentro da plataforma SurveyMonkey"
   },
   {
    "claim": "A avaliação de impacto pelo pareamento por escore de propensão (PSM) mediu 4 variáveis: vendas agropecuárias, consumo agropecuário, agro total e renda per capita.",
@@ -261,7 +288,8 @@
    "valor": "4",
    "variavel": "variáveis de impacto avaliadas",
    "unidade_de_medida": "variáveis",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Após o pareamento das famílias conforme estabelecido acima, o impacto do PDHC foi avaliado para cada uma das 4 variáveis/índices a seguir: (1) Agro Vendas, (2) Agro Consumo, (3) agro total, (4) renda percapita."
   },
   {
    "claim": "A linha de base de 2022 previu repetir a coleta de 2018, que tinha 1948 produtores rurais, e acrescentar 3000 produtores rurais não atendidos.",
@@ -270,7 +298,8 @@
    "valor": "1948",
    "variavel": "produtores rurais na coleta de 2018",
    "unidade_de_medida": "produtores",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Lote 1- Repetir a coleta realizada em 2018 que contemplou 1948 produtores rurais Lote 2- Será coletada informações de 3000 produtores rurais no total, que não foram"
   },
   {
    "claim": "O questionário da linha de base do Projeto Monitora tinha 182 questões.",
@@ -279,7 +308,8 @@
    "valor": "182",
    "variavel": "questões do questionário da linha de base",
    "unidade_de_medida": "questões",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Cabe destacar que desse grupo serão extraídos dados específicos da família quilombola Por meio de visitas na propriedade dos agricultores, a aplicação do questionário da Linha de base é composta por 182 questões (ANEXO 1)."
   },
   {
    "claim": "A ANATER contratou 27 empresas de ATER (11 públicas e 16 privadas), em 46 contratos, para atender cerca de 50 mil famílias do PDHC.",
@@ -288,7 +318,8 @@
    "valor": "27",
    "variavel": "empresas de ATER contratadas pela ANATER",
    "unidade_de_medida": "empresas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "representação da vida que surge da terra e desempenha um papel significativo na vida diária das pessoas desde o nascimento, a agricultura carrega uma grande responsabilidade social e Portanto, para atender os objetivos do projeto, a principal linha de atuação do PDHC é a disponibilização de serviços"
   },
   {
    "claim": "O total de famílias quilombolas atendidas pelo PDHC era de 3.324, segundo os registros administrativos analisados.",
@@ -297,7 +328,8 @@
    "valor": "3.324",
    "variavel": "famílias quilombolas atendidas pelo PDHC",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "10.4 Análise dos registros administrativos dos quilombolas atendidos pelo PDHC Conforme indicado anteriormente, o total de famílias quilombolas atendidos pelo PDHC são 3.324 famílias, as quais fizeram parte de um diagnóstico inicial (T0), coordenado pela Anater, que teve como propósito levantar info"
   },
   {
    "claim": "Dessas famílias, 3.284 responderam à questão sobre renda no diagnóstico inicial (T0), ficando de fora apenas o Espírito Santo.",
@@ -306,7 +338,8 @@
    "valor": "3.284",
    "variavel": "famílias quilombolas que responderam sobre renda",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Neste aspecto 3.284 famílias responderam à questão sobre renda6 (Tabela 6), ou seja, do total de famílias quilombolas atendidos pelo PDHC, apenas o estado do Espírito Santo não respondeu tal questão."
   },
   {
    "claim": "A obra registra renda de R$ 114,69 para as famílias classificadas como grupos tradicionais, cerca de 55% da renda média familiar.",
@@ -315,7 +348,8 @@
    "valor": "R$ 114,69",
    "variavel": "renda das famílias de grupos tradicionais",
    "unidade_de_medida": "R$",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "atualmente é de R$ 114,69, ou cerca de 55% da renda média familiar.."
   },
   {
    "claim": "Na pandemia de covid-19, 87,8% dos agricultores familiares quilombolas respondentes receberam o auxílio emergencial.",
@@ -324,7 +358,8 @@
    "valor": "87,8%",
    "variavel": "agricultores quilombolas que receberam auxílio emergencial",
    "unidade_de_medida": "%",
-   "denominador": "agricultores familiares quilombolas respondentes"
+   "denominador": "agricultores familiares quilombolas respondentes",
+   "denominador_literal": "Com relação ao questionário apresentado, Anexo 2, apenas três perguntas foram essenciais De acordo com a tabela 12, destaca-se que 87,8% dos agricultores familiares quilombolas receberam o auxílio emergencial na pandemia de COVID -19, nota-se que quase todos os agricultores beneficiários do programa"
   },
   {
    "claim": "Apesar da quarentena, 42% do público quilombola respondente manteve as mesmas quantidades produzidas, e a produção aumentou em 18,2% na Paraíba.",
@@ -333,7 +368,8 @@
    "valor": "42%",
    "variavel": "respondentes que mantiveram a quantidade produzida",
    "unidade_de_medida": "%",
-   "denominador": "público quilombola respondente"
+   "denominador": "público quilombola respondente",
+   "denominador_literal": "Conforme mencionado acima, o auxílio emergencial fez com que os agricultores mantivessem a mesma produção, como destaca na tabela 13, no entanto, cabe enfatizar que 42% do público quilombola respondente mantiveram as mesmas quantidades."
   },
   {
    "claim": "A amostra do Projeto Monitora em 2022 foi de 691 famílias quilombolas: 191 no grupo de beneficiários do PDHC e 500 no grupo controle.",
@@ -342,7 +378,8 @@
    "valor": "691",
    "variavel": "famílias entrevistadas na linha de base de 2022",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em geral, estudos realizados em comunidades quilombolas mostram alta prevalência de problemas básicos de saúde relacionados a condições perigosas de moradia e vida, falta de cuidados básicos de saúde e acesso limitado à educação e serviços em Nesta perspectiva, esta seção descreve as características"
   },
   {
    "claim": "O levantamento da Fundação Cultural Palmares mapeou 3.524 comunidades quilombolas no Brasil, das quais apenas 1.523 tinham certificação.",
@@ -351,7 +388,8 @@
    "valor": "3.524",
    "variavel": "comunidades quilombolas mapeadas pela Fundação Cultural Palmares",
    "unidade_de_medida": "comunidades",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Uma pesquisa realizada pela Fundação Cultural Palmares para o Ministério da Cultura mapeou 3.524 comunidades quilombolas em todo o Brasil."
   },
   {
    "claim": "A insegurança alimentar leve era mais frequente no grupo controle que no grupo de beneficiários: 60% no Maranhão e 42% em Alagoas.",
@@ -360,7 +398,8 @@
    "valor": "60%",
    "variavel": "famílias do grupo controle com insegurança alimentar leve",
    "unidade_de_medida": "%",
-   "denominador": "famílias do grupo controle no Maranhão"
+   "denominador": "famílias do grupo controle no Maranhão",
+   "denominador_literal": "Portanto estudo futuros são necessários para responder o porquê o Quanto à classificação das famílias segundo a presença de Insegurança Alimentar Leve (IAL), destaque o “grupo controle”, que apresenta uma porcentagem significativamente mais elevada em relação ao “grupo beneficiário”, como estado do "
   },
   {
    "claim": "A insegurança alimentar moderada apareceu com força no grupo de beneficiários de Alagoas (33%) e do Piauí (31%).",
@@ -369,7 +408,8 @@
    "valor": "33%",
    "variavel": "famílias do grupo beneficiário com insegurança alimentar moderada",
    "unidade_de_medida": "%",
-   "denominador": "famílias do grupo beneficiário em Alagoas"
+   "denominador": "famílias do grupo beneficiário em Alagoas",
+   "denominador_literal": "Esse fato reforça o histórico de vulnerabilidade dessas famílias, evidenciado pelo baixo nível econômico e educacional, pela participação significativa em programas sociais de transferência de renda e pela vulnerabilidade à Na IA Moderada, destaque com valores significativos altos o “grupo beneficiá"
   },
   {
    "claim": "A insegurança alimentar grave foi registrada em 13% do grupo controle.",
@@ -378,7 +418,8 @@
    "valor": "13%",
    "variavel": "famílias do grupo controle com insegurança alimentar grave",
    "unidade_de_medida": "%",
-   "denominador": "famílias do grupo controle"
+   "denominador": "famílias do grupo controle",
+   "denominador_literal": "3º Lei 11.346, de 15 de setembro de 2006 Os dados apontados sobre IA Grave, destaca que o “grupo controle” teve menos constatação da ocorrência, no seu total, apenas 13%, através do estudo de SEGALL-CORRÊA, (2007) é caracterizado por uma escassez quantitativa de alimentos à mesa, o que contribui par"
   },
   {
    "claim": "Nas 24 horas anteriores à entrevista, mais de 95% das famílias de ambos os grupos consumiram grãos e leguminosas, e mais de 60% consumiram carnes e ovos.",
@@ -387,7 +428,8 @@
    "valor": "95%",
    "variavel": "famílias que consumiram grãos e leguminosas nas últimas 24 horas",
    "unidade_de_medida": "%",
-   "denominador": "famílias entrevistadas nos dois grupos"
+   "denominador": "famílias entrevistadas nos dois grupos",
+   "denominador_literal": "Em relação aos “GRÃOS” e “LEGUMINOSAS” destaca-se ambos os grupos, com a porcentagem acima de 95% das famílias que consumiram essa variedade nas últimas 24 horas."
   },
   {
    "claim": "Apenas 61 famílias beneficiárias tinham acesso ao fomento produtivo, amostra pequena demais para avaliar o impacto desse componente.",
@@ -396,7 +438,8 @@
    "valor": "61",
    "variavel": "famílias beneficiárias com acesso ao fomento",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "A renda dos beneficiários é até um pouco menor que o do controle em AL, CE, MG e SE, isto mostra que a ação do PDHC no impacto da renda não foi homogênea, varia de acordo com o Estado e das empresas que prestaram o serviço, que pode ser Os dados coletados através da questão relacionada ao fomento, c"
   },
   {
    "claim": "O fomento produtivo correspondia a R$ 2,4 mil por família, pagos ao longo de dois anos.",
@@ -405,7 +448,8 @@
    "valor": "R$ 2,4 mil",
    "variavel": "valor do fomento por família",
    "unidade_de_medida": "R$",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Para saber se esta é uma boa e eficiente estratégia para atingir o objetivo, é fundamental reconhecer a importância de uma política que coloque a ATER como motor do desenvolvimento de uma determinada região As ações de apoio às famílias são baseadas em serviços de ATER e recursos não reembolsáveis p"
   },
   {
    "claim": "Depois de receber ATER, 50% das famílias beneficiárias mantiveram a renda no mesmo patamar e quase 30% relataram melhora.",
@@ -414,7 +458,8 @@
    "valor": "50%",
    "variavel": "famílias com renda inalterada após receber ATER",
    "unidade_de_medida": "%",
-   "denominador": "famílias do grupo beneficiário"
+   "denominador": "famílias do grupo beneficiário",
+   "denominador_literal": "Os dados mostram que com o PDHC, o acesso a políticas públicas, crédito rural e Considerando que teve a pandemia no ano de 2021, em relação a questão 181, enfatizando só o grupo beneficiário (Anexo 1), destaca-se o gráfico 6, onde 50% das famílias após receber ATER, a renda ficou na mesma, mas cabe "
   },
   {
    "claim": "As entrevistas do estudo de caso em Portalegre-RN usaram um roteiro de 20 perguntas.",
@@ -423,7 +468,8 @@
    "valor": "20",
    "variavel": "perguntas do roteiro do estudo de caso",
    "unidade_de_medida": "perguntas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "As entrevistas ocorreram através de 20 perguntas, rotulado como questionário A comunidade se elegeu como objeto deste estudo de caso por estar situada na comunidade quilombolas na região."
   },
   {
    "claim": "A comunidade Quilombo Sítio Arrojado, em Portalegre-RN, tem 58 famílias, quase todas descendentes da matriarca Alaíde Maria da Conceição.",
@@ -432,7 +478,8 @@
    "valor": "58",
    "variavel": "famílias da comunidade Quilombo Sítio Arrojado",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Comunidade Quilombo Sítio Arrojado/engenho Novo, está localizada no município de Portalegre-RN, de difícil acesso, a comunidade tem 58 famílias quase todas descendentes da matriarca Alaíde Maria da Conceição, de 90 anos, ainda viva."
   }
  ],
  "achados_qualitativos": [

@@ -1,366 +1,391 @@
 {
-  "obra": "melo-2019-assistencia-tecnica",
-  "titulo": "A efetividade do programa de assistência técnica em habitações sociais no Sol Nascente – Distrito Federal",
-  "autoria": "Melo, Ana Luiza Novais de",
-  "ano": 2019,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Mestrado em Arquitetura e Urbanismo do Centro Universitário de Brasília (UniCEUB), linha de pesquisa em Teoria, História e Projeto de Habitação; orientador Prof. Dr. José Galbinski; defesa em 28 de fevereiro de 2019",
-  "doi_ou_url": null,
-  "tese": "O Programa de Melhorias Habitacionais da Codhab (Companhia de Desenvolvimento Habitacional do Distrito Federal), executado sob a Lei Federal de Assistência Técnica 11.888/2008, melhorou de forma mensurável a iluminação natural, a área dos ambientes e a satisfação dos moradores em nove casas do Sol Nascente, mas não melhorou a temperatura, os ruídos nem a proporção de vãos de janela exigida por norma — e, por ser um programa emergencial limitado ao lote e a um orçamento fixo por casa, não resolve o conjunto dos problemas habitacionais do território.",
-  "objetivo": "Avaliar o grau de melhoria de desempenho de habitações de interesse social do Sol Nascente (Ceilândia, Distrito Federal) antes e depois das intervenções de assistência técnica da Codhab e indicar as condicionantes que tiveram resultado negativo, para subsidiar a revisão do programa.",
-  "metodo": "Estudo de caso de nove residências, com duas campanhas de medição in loco (antes e depois da obra) das mesmas variáveis de conforto ambiental: velocidade do ar, iluminância, temperatura de bulbo seco, umidade relativa, ruído, área dos ambientes e área de janelas, com anemômetro, luxímetro, termo-higrômetro, decibelímetro e trenas. Os resultados foram comparados com os padrões da NBR 15575, NBR 15220, NBR 5413, NBR 10152 e do Código de Obras do Distrito Federal (Decreto 39.272/2018) e com os dados diários da estação do INMET (Instituto Nacional de Meteorologia) de Brasília, a cerca de 35 km das casas. Entrevistas e questionários com os moradores, antes e depois, registraram percepção, satisfação e críticas, no enquadramento da avaliação pós-ocupação (APO).",
-  "corpus_da_obra": "Nove residências dos conjuntos A e B da Quadra 209 do Trecho 2 do Setor Habitacional Sol Nascente, Ceilândia (DF), sorteadas de uma lista de dez indicada pela Codhab — uma foi descartada por estar no Trecho 1 e ter tipologia diferente. Cada casa foi medida duas vezes (visitas entre novembro de 2017 e outubro de 2018) e entrevistada com seus moradores. A obra também examina documentos do programa e do território: Lei Federal 11.888/2008, Lei Distrital 5.485/2015, Decreto 39.272/2018 (Código de Obras do DF), memorial descritivo do parcelamento urbano, PDOT/2009, Lei Complementar Distrital 785/2008 e dados de Codeplan, Segeth e IBGE.",
-  "achados_quantitativos": [
-    {
-      "claim": "Segundo a Codhab, aproximadamente 25% dos habitantes do Distrito Federal vivem em empreendimento irregular.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0014",
-      "pagina": 21,
-      "valor": "25%",
-      "variavel": "habitantes do DF que vivem em empreendimento irregular",
-      "unidade_de_medida": "%",
-      "denominador": "habitantes do Distrito Federal"
-    },
-    {
-      "claim": "A equipe de assistência técnica da Codhab estima ter elaborado 400 projetos entre 2017 e 2018.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0020",
-      "pagina": 23,
-      "valor": "400",
-      "variavel": "projetos elaborados pela equipe de ATHIS da Codhab (2017–2018)",
-      "unidade_de_medida": "projetos",
-      "denominador": null
-    },
-    {
-      "claim": "A mesma equipe estima ter concluído 280 obras no mesmo período.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0020",
-      "pagina": 23,
-      "valor": "280",
-      "variavel": "obras concluídas pela equipe de ATHIS da Codhab (2017–2018)",
-      "unidade_de_medida": "obras",
-      "denominador": null
-    },
-    {
-      "claim": "O déficit habitacional brasileiro era de 7,757 milhões de moradias em 2015, segundo estudo da Fundação Getulio Vargas (FGV) com base na PNAD (Pesquisa Nacional por Amostra de Domicílios) do IBGE.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0071",
-      "pagina": 46,
-      "valor": "7,757 milhões",
-      "variavel": "déficit habitacional brasileiro em 2015",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa de Melhorias Habitacionais da Codhab tinha valor máximo de R$13.500,00 por residência, já incluídos material, mão de obra e 25% de benefícios e despesas indiretas (BDI, a parcela do orçamento que cobre custos indiretos da obra).",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0131",
-      "pagina": 71,
-      "valor": "R$13.500,00",
-      "variavel": "valor máximo por residência no Programa de Melhorias Habitacionais",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "Descontado o BDI de 25%, o máximo efetivamente aplicado na obra de cada casa era de R$10.000,00.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0131",
-      "pagina": 71,
-      "valor": "R$10.000,00",
-      "variavel": "valor máximo real investido na residência, após o BDI",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A Área de Regularização de Interesse Social (ARIS) Sol Nascente tem 942,387 hectares.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0148",
-      "pagina": 81,
-      "valor": "942,387",
-      "variavel": "área da poligonal da ARIS Sol Nascente",
-      "unidade_de_medida": "hectares",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto urbanístico de 2011 previa 16.082 lotes de uso residencial e misto no Setor Habitacional Sol Nascente.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0148",
-      "pagina": 81,
-      "valor": "16.082",
-      "variavel": "lotes previstos no projeto urbanístico de 2011",
-      "unidade_de_medida": "lotes",
-      "denominador": null
-    },
-    {
-      "claim": "O Censo de 2010 do IBGE registrava 56.483 pessoas no Sol Nascente.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0148",
-      "pagina": 81,
-      "valor": "56.483",
-      "variavel": "população do Sol Nascente no Censo de 2010",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Na criação da Ceilândia foram demarcados 17.619 lotes numa área de 20 quilômetros quadrados.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0136",
-      "pagina": 74,
-      "valor": "17.619",
-      "variavel": "lotes demarcados na criação da Ceilândia",
-      "unidade_de_medida": "lotes",
-      "denominador": null
-    },
-    {
-      "claim": "A pesquisa comparou nove residências, cada uma medida antes e depois da intervenção.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0008",
-      "pagina": 7,
-      "valor": "nove",
-      "variavel": "residências analisadas",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "No Minha Casa, Minha Vida, a família que recusa a unidade sorteada volta ao fim da fila e pode esperar até 15 anos por nova unidade.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0027",
-      "pagina": 25,
-      "valor": "15",
-      "variavel": "tempo máximo de espera por nova unidade após recusa da moradia sorteada",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "Em 17 ambientes (58,62% dos ambientes comparáveis) a temperatura caiu depois da intervenção; a obra registra redução da temperatura média em cinco das nove casas.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0345",
-      "pagina": 209,
-      "valor": "58,62%",
-      "variavel": "ambientes com redução de temperatura após a intervenção",
-      "unidade_de_medida": "%",
-      "denominador": "ambientes medidos antes e depois, excluídas as 12 novas medições em ambientes criados"
-    },
-    {
-      "claim": "A umidade relativa do ar aumentou em 17 ambientes (58,62%) e diminuiu em 12 (41,37%) após a intervenção.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0355",
-      "pagina": 214,
-      "valor": "41,37%",
-      "variavel": "ambientes com redução da umidade relativa após a intervenção",
-      "unidade_de_medida": "%",
-      "denominador": "ambientes medidos antes e depois, excluídas as 12 novas medições em ambientes criados"
-    },
-    {
-      "claim": "Em 55% dos casos (cinco das nove casas) a umidade média depois da obra foi superior à de antes.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0356",
-      "pagina": 214,
-      "valor": "55%",
-      "variavel": "casos com aumento da umidade média",
-      "unidade_de_medida": "%",
-      "denominador": "nove estudos de caso"
-    },
-    {
-      "claim": "Antes do programa, 18 dos 30 ambientes analisados (60%) tinham iluminação natural abaixo do mínimo da NBR 15.575.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0376",
-      "pagina": 222,
-      "valor": "60%",
-      "variavel": "ambientes com iluminação abaixo da norma antes da intervenção",
-      "unidade_de_medida": "%",
-      "denominador": "30 ambientes analisados antes da obra"
-    },
-    {
-      "claim": "Depois das obras, com 42 ambientes (incluindo os criados pela assistência técnica), 13 continuavam com iluminação abaixo do mínimo normativo.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0377",
-      "pagina": 222,
-      "valor": "13",
-      "variavel": "ambientes com iluminação abaixo da NBR 15.575 após a intervenção",
-      "unidade_de_medida": "ambientes",
-      "denominador": "42 ambientes após as obras"
-    },
-    {
-      "claim": "Seis dos oito banheiros analisados (75%) ficaram abaixo do vão mínimo de ventilação e iluminação exigido pelo Código de Obras do Distrito Federal, e um deles não tem janela.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0411",
-      "pagina": 237,
-      "valor": "75%",
-      "variavel": "banheiros abaixo do vão mínimo normativo",
-      "unidade_de_medida": "%",
-      "denominador": "oito banheiros analisados"
-    },
-    {
-      "claim": "Apenas 10,25% dos ambientes ficaram abaixo da área mínima exigida pelo Código de Obras do Distrito Federal.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0432",
-      "pagina": 245,
-      "valor": "10,25%",
-      "variavel": "ambientes abaixo da área mínima normativa",
-      "unidade_de_medida": "%",
-      "denominador": "ambientes analisados após a intervenção"
-    },
-    {
-      "claim": "54,76% dos ambientes ficaram fora do padrão de área de abertura (vão de janela) do Código de Obras do Distrito Federal.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0433",
-      "pagina": 245,
-      "valor": "54,76%",
-      "variavel": "ambientes fora do padrão de abertura de janela",
-      "unidade_de_medida": "%",
-      "denominador": "ambientes analisados após a intervenção"
-    },
-    {
-      "claim": "Apenas duas das nove residências (22%) receberam o valor máximo previsto para a intervenção.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0414",
-      "pagina": 238,
-      "valor": "2",
-      "variavel": "residências que receberam o valor máximo do programa",
-      "unidade_de_medida": "residências",
-      "denominador": "nove residências analisadas"
-    },
-    {
-      "claim": "Somados, os percentuais das sete condicionantes comparadas resultam em 237%, com média de 34%.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0416",
-      "pagina": 240,
-      "valor": "237%",
-      "variavel": "soma dos percentuais das sete condicionantes avaliadas",
-      "unidade_de_medida": "%",
-      "denominador": null
-    },
-    {
-      "claim": "A temperatura apresentou variação média de -11% entre antes e depois, indicando aquecimento das casas.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0416",
-      "pagina": 240,
-      "valor": "-11%",
-      "variavel": "variação percentual média da temperatura",
-      "unidade_de_medida": "%",
-      "denominador": "média dos nove estudos de caso"
-    },
-    {
-      "claim": "Os acabamentos podem representar até 40% do custo de uma moradia popular, e por isso essa etapa frequentemente não é concluída.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0169",
-      "pagina": 95,
-      "valor": "40%",
-      "variavel": "participação dos acabamentos no custo da obra",
-      "unidade_de_medida": "%",
-      "denominador": "custo da obra de moradia popular"
-    },
-    {
-      "claim": "No caso da casa do Alcino, a renda mensal declarada era de R$ 600,00 e a renda per capita de R$211,00 para uma família de quatro pessoas.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0244",
-      "pagina": 134,
-      "valor": "R$ 600,00",
-      "variavel": "renda mensal declarada da família",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "O estudo acompanha nove casas dos conjuntos A e B da Quadra 209 do Trecho 2 do Sol Nascente, medindo as mesmas variáveis antes e depois da obra, e as ações da Codhab se limitaram à unidade habitacional dentro do lote, sem intervenção urbanística.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0008",
-      "pagina": 7
-    },
-    {
-      "claim": "A autora sustenta que, embora a assistência técnica seja um programa emergencial, as intervenções produziram os resultados de melhoria esperados.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0009",
-      "pagina": 7
-    },
-    {
-      "claim": "A assistência técnica se distingue dos empreendimentos de habitação de interesse social porque melhora a casa onde a família já vive, sem realocá-la, preservando o pertencimento ao lugar e as relações sociais já estruturadas.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0024",
-      "pagina": 24
-    },
-    {
-      "claim": "O programa não trata do urbanismo: concentra-se na habitação dentro do lote e não aborda infraestrutura, equipamentos públicos ou transporte, ainda que evite criar novas demandas por esses serviços.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0025",
-      "pagina": 24
-    },
-    {
-      "claim": "No Minha Casa, Minha Vida as famílias não têm poder de escolha sobre a moradia, enquanto a assistência técnica é personalizada e aprovada pelo morador, o que a autora usa para diferenciar os dois modelos de política.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0027",
-      "pagina": 25
-    },
-    {
-      "claim": "A hipótese da pesquisa é que a melhoria habitacional por assistência técnica avança o desempenho da casa em ventilação, iluminação, umidade, ruídos, áreas de ambientes e janelas, com a medição objetiva comprovando o resultado e as entrevistas captando a dimensão subjetiva.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0033",
-      "pagina": 30
-    },
-    {
-      "claim": "Políticas públicas habitacionais não são duradouras: mudam ou param a cada governo, o que gera incerteza sobre a continuidade da assistência técnica ao longo dos mandatos.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0121",
-      "pagina": 67
-    },
-    {
-      "claim": "A mudança de governo no Distrito Federal deixou dúvida sobre a continuidade do programa: profissionais da Codhab diziam não saber se as melhorias habitacionais seguiriam após o governo Rollemberg.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0134",
-      "pagina": 73
-    },
-    {
-      "claim": "Nem com a assistência técnica as casas receberam as proteções solares (brises) indicadas para reduzir a incidência direta de sol nos ambientes.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0166",
-      "pagina": 94
-    },
-    {
-      "claim": "Muitas obras param na fase do reboco e não chegam à pintura, por isso o projeto não incorpora recomendações de cores claras nas superfícies internas.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0188",
-      "pagina": 103
-    },
-    {
-      "claim": "O programa tenta prever ampliações futuras — os 'puxadinhos' comuns no Sol Nascente — e executar por etapas quando o orçamento não cobre o projeto inteiro, para evitar desperdício e reformas repetidas.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0190",
-      "pagina": 103
-    },
-    {
-      "claim": "A avaliação se limita à habitação no lote: o entorno é apenas descrito com mapas e dados secundários da Codeplan e da Segeth, não medido.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0180",
-      "pagina": 100
-    },
-    {
-      "claim": "Durante a pesquisa o Trecho 2 recebeu asfalto, e os moradores associaram a mudança a menos poeira e lama dentro de casa e a mais segurança no período de chuvas.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0154",
-      "pagina": 85
-    },
-    {
-      "claim": "Como o orçamento é baixo diante do grau de intervenção necessário, a planilha orçamentária se torna mais decisiva no projeto do que o desenho técnico, obrigando a definir prioridades e impedindo realizar tudo o que o morador espera.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0421",
-      "pagina": 242
-    },
-    {
-      "claim": "As famílias relatam ganho de qualidade de vida e elogiam o trabalho da Codhab e dos arquitetos, mas criticam os impostos embutidos nos materiais e o serviço das construtoras; a autora conclui que uma solução mais efetiva exigiria mais investimento e projeto de entorno, com infraestrutura e paisagismo.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0422",
-      "pagina": 242
-    },
-    {
-      "claim": "As condições de medição exigidas pelas normas brasileiras estão distantes da realidade do Sol Nascente, e a autora propõe formas simplificadas e adequadas a essa população.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0425",
-      "pagina": 243
-    },
-    {
-      "claim": "O aquecimento medido contraria a percepção de melhora dos moradores, influenciada pelo pé-direito maior, pelos revestimentos internos e pelas novas aberturas, que aumentam a troca de ar e aliviam a sensação de calor.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0427",
-      "pagina": 243
-    },
-    {
-      "claim": "O Sol Nascente é apresentado como a maior favela do Distrito Federal e a segunda maior do país, com os piores indicadores de infraestrutura da capital, segundo o Censo de 2010.",
-      "unidade_id": "melo-2019-assistencia-tecnica:u0135",
-      "pagina": 74
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "As nove casas não foram escolhidas de forma aleatória e representam uma quantidade pequena; por isso os resultados valem unicamente para esse grupo e não podem ser extrapolados para todo o Sol Nascente nem para o Distrito Federal (u0034, p.30; u0008, p.7; u0198, p.106; u0335, p.206; u0427, p.243).",
-    "O programa da Codhab se restringe à habitação em relação ao lote e não aborda aspectos urbanísticos mais amplos; o entorno entrou apenas por descrição documental (u0180, p.100; u0025, p.24).",
-    "As medições antes e depois não puderam ser feitas no mesmo dia nem no mesmo horário para todas as casas, por dificuldade de conciliar a agenda da Codhab e dos nove moradores (u0423, p.242).",
-    "A comparação usa a estação meteorológica do INMET no Setor Sudoeste de Brasília, a cerca de 35 km das casas, o que explica parte das diferenças de temperatura e umidade entre o medido e o de referência (u0176, p.98; u0336, p.206).",
-    "O método completo da NBR 5382 para iluminância não se aplicou aos cômodos analisados, e as medições foram simplificadas com base na NBR 15.575 (u0202, p.108).",
-    "O ruído foi medido em uma única posição por ambiente, porque o mobiliário impedia as três posições exigidas pela norma (u0209, p.111).",
-    "Não foi feita simulação horária anual do desempenho térmico, por restrição de orçamento (u0191, p.104).",
-    "A pesquisa foi conduzida por uma única pesquisadora, o que levou a simplificar os procedimentos da avaliação pós-ocupação (u0041, p.33).",
-    "Os orçamentos por projeto são baixos diante do grau de intervenção das casas, o que obriga a definir prioridades e deixa parte do projeto sem execução (u0421, p.242; u0414, p.238).",
-    "A folha de aprovação repete o trabalho com outro título — 'Análise de assistência técnica em habitação social no Sol Nascente, Trecho 2 – Distrito Federal' —, diferente do título da capa (PDF, p.1–2 e p.4), o que exige conferir a referência bibliográfica na capa."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode generalizar os resultados para todo o Sol Nascente, para Ceilândia ou para o Distrito Federal: são nove casas não escolhidas aleatoriamente, de uma única quadra e de um único posto de atendimento (u0034, p.30; u0198, p.106).",
-    "Não se pode afirmar que a assistência técnica melhorou o conforto térmico: a variação média de temperatura foi de -11% e, nas quatro primeiras casas, a temperatura depois foi superior à de antes (u0416, p.240; u0346, p.210).",
-    "Não se pode afirmar que a ventilação melhorou: a média das diferenças antes-depois nos nove casos foi de -11%, com 12 ambientes sem alteração e 9 com redução da velocidade do ar (u0429, p.244).",
-    "Não se pode dizer que o programa reduziu ruído: o índice é de -8% e os níveis continuam acima dos 50 dB da NBR 10.152 e dos 37 dB da NBR 15.575-1, porque o programa não prevê soluções acústicas (u0417, p.240; u0430, p.244).",
-    "Não se pode afirmar que as casas passaram a cumprir o Código de Obras quanto a janelas: 54,76% dos ambientes ficaram fora do padrão de abertura e 75% dos banheiros ficaram abaixo do vão mínimo (u0433, p.245; u0411, p.237).",
-    "Não se pode tratar R$13.500,00 como o valor aplicado na obra: o máximo real é R$10.000,00 depois do BDI de 25%, e apenas duas das nove casas receberam o teto (u0131, p.71; u0414, p.238).",
-    "Não se pode apresentar o déficit de 7,757 milhões de moradias como medição da autora: é dado secundário da FGV (2015), e a obra usa números de anos e fontes diferentes ao longo do texto (5,24 milhões em 2012 e 6,1 milhões em 2014) (u0071, p.46; u0082, p.50; u0087, p.53).",
-    "Não se pode afirmar que o Sol Nascente é a maior favela do país nem que é a segunda maior: a obra diz as duas coisas em pontos distintos, ambas atribuídas ao Censo de 2010 (u0135, p.74; u0148, p.81).",
-    "Não se pode usar 'área total de 4,27 m²' para a casa 6 (Valderi): o valor é incompatível com os demais ambientes descritos e com a conclusão de que a casa supera os mínimos normativos (u0395, p.229; u0396, p.230).",
-    "Não se pode tomar os percentuais de umidade por casa como consistentes: na casa 6 a umidade passa de 43% para 64% (aumento) e o texto chama o resultado de redução efetiva; na casa 7 ocorre o mesmo com 21% de aumento (u0353, p.213; u0354, p.213).",
-    "Não se pode tratar os 17 ambientes com redução de temperatura e os 17 ambientes com aumento de umidade como dois achados independentes: os dois trechos repetem exatamente os mesmos números (17 e 12; 58,62% e 41,37%) para fenômenos opostos, o que sugere repetição de texto na origem (u0345, p.209; u0355, p.214).",
-    "Não se pode dizer que a pesquisa mediu sete variáveis em todas as casas: o resumo fala em sete variáveis, enquanto o método afirma o levantamento de oito variáveis por casa (u0008, p.7; u0199, p.106).",
-    "Não se pode dizer que o estudo avaliou iluminação artificial: foi levantada apenas a iluminação natural (u0365, p.218).",
-    "Não se pode apresentar o trabalho como avaliação da política nacional de assistência técnica: ele avalia um programa distrital, num posto e numa quadra, e a própria autora o descreve como programa emergencial de ações pontuais (u0180, p.100; u0421, p.242).",
-    "Não se pode reproduzir a lista de casos como se as casas 2 e 8 estivessem ambas no lote 10 do conjunto B: a narrativa situa a casa 8 (Marly) no Conjunto A, lote 09, e a casa 4 (Amélia) no lote 12, contrariando a lista inicial (u0156, p.87; u0157, p.87; u0258, p.145; u0306, p.187).",
-    "Não se pode citar como redução de ruído o trecho da casa 9, que diz '-6,43 dB' e, na mesma frase, registra passagem de 65,77 dB para 69,34 dB — um aumento (u0388, p.225)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "É ATHIS no sentido estrito: avalia o programa público e gratuito de assistência técnica da Codhab, criado sob a Lei Federal 11.888/2008, que atende famílias de até três salários mínimos com projeto e obra de melhoria da casa própria em área urbana consolidada. O objeto é a melhoria habitacional de unidades já ocupadas no Sol Nascente, não a produção de unidades novas, e o método é a avaliação pós-ocupação antes/depois — exatamente o tipo de evidência que o acervo usa para discutir efetividade da ATHIS. Entra com a ressalva de que se trata de um programa distrital, num único posto e em nove casas não aleatórias: serve como estudo de caso sobre o que a ATHIS entrega com orçamento fixo por família (ganho de iluminação, área e satisfação; sem ganho de temperatura, ruído e vãos), e não como medida do desempenho nacional da política."
+ "obra": "melo-2019-assistencia-tecnica",
+ "titulo": "A efetividade do programa de assistência técnica em habitações sociais no Sol Nascente – Distrito Federal",
+ "autoria": "Melo, Ana Luiza Novais de",
+ "ano": 2019,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Mestrado em Arquitetura e Urbanismo do Centro Universitário de Brasília (UniCEUB), linha de pesquisa em Teoria, História e Projeto de Habitação; orientador Prof. Dr. José Galbinski; defesa em 28 de fevereiro de 2019",
+ "doi_ou_url": null,
+ "tese": "O Programa de Melhorias Habitacionais da Codhab (Companhia de Desenvolvimento Habitacional do Distrito Federal), executado sob a Lei Federal de Assistência Técnica 11.888/2008, melhorou de forma mensurável a iluminação natural, a área dos ambientes e a satisfação dos moradores em nove casas do Sol Nascente, mas não melhorou a temperatura, os ruídos nem a proporção de vãos de janela exigida por norma — e, por ser um programa emergencial limitado ao lote e a um orçamento fixo por casa, não resolve o conjunto dos problemas habitacionais do território.",
+ "objetivo": "Avaliar o grau de melhoria de desempenho de habitações de interesse social do Sol Nascente (Ceilândia, Distrito Federal) antes e depois das intervenções de assistência técnica da Codhab e indicar as condicionantes que tiveram resultado negativo, para subsidiar a revisão do programa.",
+ "metodo": "Estudo de caso de nove residências, com duas campanhas de medição in loco (antes e depois da obra) das mesmas variáveis de conforto ambiental: velocidade do ar, iluminância, temperatura de bulbo seco, umidade relativa, ruído, área dos ambientes e área de janelas, com anemômetro, luxímetro, termo-higrômetro, decibelímetro e trenas. Os resultados foram comparados com os padrões da NBR 15575, NBR 15220, NBR 5413, NBR 10152 e do Código de Obras do Distrito Federal (Decreto 39.272/2018) e com os dados diários da estação do INMET (Instituto Nacional de Meteorologia) de Brasília, a cerca de 35 km das casas. Entrevistas e questionários com os moradores, antes e depois, registraram percepção, satisfação e críticas, no enquadramento da avaliação pós-ocupação (APO).",
+ "corpus_da_obra": "Nove residências dos conjuntos A e B da Quadra 209 do Trecho 2 do Setor Habitacional Sol Nascente, Ceilândia (DF), sorteadas de uma lista de dez indicada pela Codhab — uma foi descartada por estar no Trecho 1 e ter tipologia diferente. Cada casa foi medida duas vezes (visitas entre novembro de 2017 e outubro de 2018) e entrevistada com seus moradores. A obra também examina documentos do programa e do território: Lei Federal 11.888/2008, Lei Distrital 5.485/2015, Decreto 39.272/2018 (Código de Obras do DF), memorial descritivo do parcelamento urbano, PDOT/2009, Lei Complementar Distrital 785/2008 e dados de Codeplan, Segeth e IBGE.",
+ "achados_quantitativos": [
+  {
+   "claim": "Segundo a Codhab, aproximadamente 25% dos habitantes do Distrito Federal vivem em empreendimento irregular.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0014",
+   "pagina": 21,
+   "valor": "25%",
+   "variavel": "habitantes do DF que vivem em empreendimento irregular",
+   "unidade_de_medida": "%",
+   "denominador": "habitantes do Distrito Federal",
+   "denominador_literal": "Estima-se que aproximadamente 25% dos habitantes do DF vivam em um empreendimento irregular, segundo a Companhia de Desenvolvimento Habitacional do DF (Codhab)."
+  },
+  {
+   "claim": "A equipe de assistência técnica da Codhab estima ter elaborado 400 projetos entre 2017 e 2018.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0020",
+   "pagina": 23,
+   "valor": "400",
+   "variavel": "projetos elaborados pela equipe de ATHIS da Codhab (2017–2018)",
+   "unidade_de_medida": "projetos",
+   "denominador": null,
+   "denominador_literal": "Estima-se que a equipe de assistência técnica da Companhia de Desenvolvimento Habitacional do DF de 2017 a 2018 elaborou 400 projetos e teve 280 obras concluídas;"
+  },
+  {
+   "claim": "A mesma equipe estima ter concluído 280 obras no mesmo período.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0020",
+   "pagina": 23,
+   "valor": "280",
+   "variavel": "obras concluídas pela equipe de ATHIS da Codhab (2017–2018)",
+   "unidade_de_medida": "obras",
+   "denominador": null,
+   "denominador_literal": "Estima-se que a equipe de assistência técnica da Companhia de Desenvolvimento Habitacional do DF de 2017 a 2018 elaborou 400 projetos e teve 280 obras concluídas;"
+  },
+  {
+   "claim": "O déficit habitacional brasileiro era de 7,757 milhões de moradias em 2015, segundo estudo da Fundação Getulio Vargas (FGV) com base na PNAD (Pesquisa Nacional por Amostra de Domicílios) do IBGE.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0071",
+   "pagina": 46,
+   "valor": "7,757 milhões",
+   "variavel": "déficit habitacional brasileiro em 2015",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Segundo dados oficiais da pesquisa da Fundação Getúlio Vargas, O Brasil tem um déficit habitacional de 7,757 milhões de moradias, segundo estudo da Fundação Getulio Vargas (FGV)."
+  },
+  {
+   "claim": "O Programa de Melhorias Habitacionais da Codhab tinha valor máximo de R$13.500,00 por residência, já incluídos material, mão de obra e 25% de benefícios e despesas indiretas (BDI, a parcela do orçamento que cobre custos indiretos da obra).",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0131",
+   "pagina": 71,
+   "valor": "R$13.500,00",
+   "variavel": "valor máximo por residência no Programa de Melhorias Habitacionais",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Vinculado ao eixo Projeto Na Medida, do Habita Brasília, programa habitacional do DF, o programa consiste em oferecer à população de baixa renda projetos e obras de reformas residenciais no valor máximo de R$13.500,00 já considerando o material de construção, a mão de obra utilizada e 25% de benefíc"
+  },
+  {
+   "claim": "Descontado o BDI de 25%, o máximo efetivamente aplicado na obra de cada casa era de R$10.000,00.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0131",
+   "pagina": 71,
+   "valor": "R$10.000,00",
+   "variavel": "valor máximo real investido na residência, após o BDI",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Vinculado ao eixo Projeto Na Medida, do Habita Brasília, programa habitacional do DF, o programa consiste em oferecer à população de baixa renda projetos e obras de reformas residenciais no valor máximo de R$13.500,00 já considerando o material de construção, a mão de obra utilizada e 25% de benefíc"
+  },
+  {
+   "claim": "A Área de Regularização de Interesse Social (ARIS) Sol Nascente tem 942,387 hectares.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0148",
+   "pagina": 81,
+   "valor": "942,387",
+   "variavel": "área da poligonal da ARIS Sol Nascente",
+   "unidade_de_medida": "hectares",
+   "denominador": null,
+   "denominador_literal": "e Pôr do Sol, segundo o PDOT/2009, todo Setor Habitacional se localiza em Zona Urbana de A poligonal da ARIS Sol Nascente tem o equivalente a 942,387 hectares, de acordo com Projeto Urbanístico do Setor Habitacional."
+  },
+  {
+   "claim": "O projeto urbanístico de 2011 previa 16.082 lotes de uso residencial e misto no Setor Habitacional Sol Nascente.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0148",
+   "pagina": 81,
+   "valor": "16.082",
+   "variavel": "lotes previstos no projeto urbanístico de 2011",
+   "unidade_de_medida": "lotes",
+   "denominador": null,
+   "denominador_literal": "A poligonal do Projeto de Parcelamento do Setor Habitacional Sol Nascente - Trecho 02 possui 299,794 hectares, correspondendo a 31,81% do O Projeto Urbanístico do Setor Habitacional Sol Nascente de 2011 apresentava 16.082 lotes com destinação de uso residencial e uso misto destinado à habitação unif"
+  },
+  {
+   "claim": "O Censo de 2010 do IBGE registrava 56.483 pessoas no Sol Nascente.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0148",
+   "pagina": 81,
+   "valor": "56.483",
+   "variavel": "população do Sol Nascente no Censo de 2010",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "No Censo de 2010, do Instituto Brasileiro de Geografia e Estatística (IBGE), a população era de 56.483 pessoas, com esse índice, o Distrito Federal passava a abrigar a maior favela do país, à frente da internacionalmente famosa Rocinha, no Rio de Janeiro."
+  },
+  {
+   "claim": "Na criação da Ceilândia foram demarcados 17.619 lotes numa área de 20 quilômetros quadrados.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0136",
+   "pagina": 74,
+   "valor": "17.619",
+   "variavel": "lotes demarcados na criação da Ceilândia",
+   "unidade_de_medida": "lotes",
+   "denominador": null,
+   "denominador_literal": "Foram então demarcados 17.619 lotes, numa área de 20 quilômetros quadrados, que depois foi ampliada em 1971."
+  },
+  {
+   "claim": "A pesquisa comparou nove residências, cada uma medida antes e depois da intervenção.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0008",
+   "pagina": 7,
+   "valor": "nove",
+   "variavel": "residências analisadas",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "O estudo teve como análise nove residências fornecidas pela Codhab situadas nos conjuntos A e B da Quadra 209 do Trecho 2 do Sol Nascente, Ceilândia."
+  },
+  {
+   "claim": "No Minha Casa, Minha Vida, a família que recusa a unidade sorteada volta ao fim da fila e pode esperar até 15 anos por nova unidade.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0027",
+   "pagina": 25,
+   "valor": "15",
+   "variavel": "tempo máximo de espera por nova unidade após recusa da moradia sorteada",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Esses programas habitacionais com a questão da “pressa” em sanar o problema do déficit está ocasionando diversos problemas posteriores: o serviço não ser bem executado (ou inacabado), a utilização de materiais de baixa qualidade, a má distribuição das unidades habitacionais e a ausência de espaços p"
+  },
+  {
+   "claim": "Em 17 ambientes (58,62% dos ambientes comparáveis) a temperatura caiu depois da intervenção; a obra registra redução da temperatura média em cinco das nove casas.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0345",
+   "pagina": 209,
+   "valor": "58,62%",
+   "variavel": "ambientes com redução de temperatura após a intervenção",
+   "unidade_de_medida": "%",
+   "denominador": "ambientes medidos antes e depois, excluídas as 12 novas medições em ambientes criados",
+   "denominador_literal": "O valor demonstra um resfriamento na residência, que apesar disso resulta em percentual negativo, o que já previsto uma vez que o programa de Assistência Técnica não visa essa condicionante como De forma geral, em cinco das residências analisadas, houve a redução da temperatura (58,62%) em 17 ambien"
+  },
+  {
+   "claim": "A umidade relativa do ar aumentou em 17 ambientes (58,62%) e diminuiu em 12 (41,37%) após a intervenção.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0355",
+   "pagina": 214,
+   "valor": "41,37%",
+   "variavel": "ambientes com redução da umidade relativa após a intervenção",
+   "unidade_de_medida": "%",
+   "denominador": "ambientes medidos antes e depois, excluídas as 12 novas medições em ambientes criados",
+   "denominador_literal": "O resultado do programa no quesito de umidade é efetivo nesta residência, pois mostra a diferença entre os percentuais igual a 16%, uma vez que o resultado é uma redução de umidade na residência maior que a redução do INMET, pois o programa proporcionou criação de novos ambientes com vedações em alv"
+  },
+  {
+   "claim": "Em 55% dos casos (cinco das nove casas) a umidade média depois da obra foi superior à de antes.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0356",
+   "pagina": 214,
+   "valor": "55%",
+   "variavel": "casos com aumento da umidade média",
+   "unidade_de_medida": "%",
+   "denominador": "nove estudos de caso",
+   "denominador_literal": "Evidenciando que em 55% dos casos houve um A Tabela 48 é um quadro comparativo da média de ventilação estabelecida pela Estação Automática do Instituto Nacional de Meteorologia – INMET de Brasília, no Setor Sudoeste, referente aos dias das medições de conforto ambiental em cada residência antes e de"
+  },
+  {
+   "claim": "Antes do programa, 18 dos 30 ambientes analisados (60%) tinham iluminação natural abaixo do mínimo da NBR 15.575.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0376",
+   "pagina": 222,
+   "valor": "60%",
+   "variavel": "ambientes com iluminação abaixo da norma antes da intervenção",
+   "unidade_de_medida": "%",
+   "denominador": "30 ambientes analisados antes da obra",
+   "denominador_literal": "Antes do programa de Assistências Técnica, dos 30 ambientes analisados 18 apresentavam menor nível de iluminação do que o exigido pela norma , o equivalente a 60%."
+  },
+  {
+   "claim": "Depois das obras, com 42 ambientes (incluindo os criados pela assistência técnica), 13 continuavam com iluminação abaixo do mínimo normativo.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0377",
+   "pagina": 222,
+   "valor": "13",
+   "variavel": "ambientes com iluminação abaixo da NBR 15.575 após a intervenção",
+   "unidade_de_medida": "ambientes",
+   "denominador": "42 ambientes após as obras",
+   "denominador_literal": "Enquanto após as melhorias, novos ambientes foram criados, totalizando 42, desse novo total 13 ainda permanecem com iluminação inferior ao imposto pela NBR 15.575, o equivalente a A Tabela 51 é referente a quantidade de ruídos medidos em decibéis em cada residência analisada antes e depois da Assist"
+  },
+  {
+   "claim": "Seis dos oito banheiros analisados (75%) ficaram abaixo do vão mínimo de ventilação e iluminação exigido pelo Código de Obras do Distrito Federal, e um deles não tem janela.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0411",
+   "pagina": 237,
+   "valor": "75%",
+   "variavel": "banheiros abaixo do vão mínimo normativo",
+   "unidade_de_medida": "%",
+   "denominador": "oito banheiros analisados",
+   "denominador_literal": "O que demonstra um percentual de que 75% dos projetos executados para os banheiros não atendem a esta normativa (Gráfico 19)."
+  },
+  {
+   "claim": "Apenas 10,25% dos ambientes ficaram abaixo da área mínima exigida pelo Código de Obras do Distrito Federal.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0432",
+   "pagina": 245,
+   "valor": "10,25%",
+   "variavel": "ambientes abaixo da área mínima normativa",
+   "unidade_de_medida": "%",
+   "denominador": "ambientes analisados após a intervenção",
+   "denominador_literal": "Dos ambientes analisados apenas 10,25% apresentaram valores abaixo do solicitado pela norma, dos quais podemos destacar os ambientes dos quartos como os menos regulamentados."
+  },
+  {
+   "claim": "54,76% dos ambientes ficaram fora do padrão de área de abertura (vão de janela) do Código de Obras do Distrito Federal.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0433",
+   "pagina": 245,
+   "valor": "54,76%",
+   "variavel": "ambientes fora do padrão de abertura de janela",
+   "unidade_de_medida": "%",
+   "denominador": "ambientes analisados após a intervenção",
+   "denominador_literal": "o equivalente a 54,76% dos ambientes."
+  },
+  {
+   "claim": "Apenas duas das nove residências (22%) receberam o valor máximo previsto para a intervenção.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0414",
+   "pagina": 238,
+   "valor": "2",
+   "variavel": "residências que receberam o valor máximo do programa",
+   "unidade_de_medida": "residências",
+   "denominador": "nove residências analisadas",
+   "denominador_literal": "Das noves residências analisadas apenas 2 receberam o valor máximo para as intervenções residencias, a casa 1 da Rosely e a 2 do Soliron."
+  },
+  {
+   "claim": "Somados, os percentuais das sete condicionantes comparadas resultam em 237%, com média de 34%.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0416",
+   "pagina": 240,
+   "valor": "237%",
+   "variavel": "soma dos percentuais das sete condicionantes avaliadas",
+   "unidade_de_medida": "%",
+   "denominador": null,
+   "denominador_literal": "A soma do resultado da comparação de cada condicionante representada pela coluna Δ % (Tabela 56) é de 237%, sendo a média o resultado da some dividido pelas sete condicionates analisadas igual a 34%."
+  },
+  {
+   "claim": "A temperatura apresentou variação média de -11% entre antes e depois, indicando aquecimento das casas.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0416",
+   "pagina": 240,
+   "valor": "-11%",
+   "variavel": "variação percentual média da temperatura",
+   "unidade_de_medida": "%",
+   "denominador": "média dos nove estudos de caso",
+   "denominador_literal": "A temperatura com -11% demonstra um esquentamento na maioria das residências, pois não é objetivo do programa."
+  },
+  {
+   "claim": "Os acabamentos podem representar até 40% do custo de uma moradia popular, e por isso essa etapa frequentemente não é concluída.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0169",
+   "pagina": 95,
+   "valor": "40%",
+   "variavel": "participação dos acabamentos no custo da obra",
+   "unidade_de_medida": "%",
+   "denominador": "custo da obra de moradia popular",
+   "denominador_literal": "Sem isso não Os acabamentos em moradias populares representam o custo de até 40% da obra, e por isso na maioria das habitações observadas, essa etapa não é concluída."
+  },
+  {
+   "claim": "No caso da casa do Alcino, a renda mensal declarada era de R$ 600,00 e a renda per capita de R$211,00 para uma família de quatro pessoas.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0244",
+   "pagina": 134,
+   "valor": "R$ 600,00",
+   "variavel": "renda mensal declarada da família",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Na residência mora apenas uma família com quatro pessoas, um O relatório de assistentes sociais constataram que o Alcindo Ferreira, possui 50 anos, é casado com Aparecida de 35 anos, o morador informou ter ensino fundamental incompleto e renda mensal de R$ 600,00."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "O estudo acompanha nove casas dos conjuntos A e B da Quadra 209 do Trecho 2 do Sol Nascente, medindo as mesmas variáveis antes e depois da obra, e as ações da Codhab se limitaram à unidade habitacional dentro do lote, sem intervenção urbanística.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0008",
+   "pagina": 7
+  },
+  {
+   "claim": "A autora sustenta que, embora a assistência técnica seja um programa emergencial, as intervenções produziram os resultados de melhoria esperados.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0009",
+   "pagina": 7
+  },
+  {
+   "claim": "A assistência técnica se distingue dos empreendimentos de habitação de interesse social porque melhora a casa onde a família já vive, sem realocá-la, preservando o pertencimento ao lugar e as relações sociais já estruturadas.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0024",
+   "pagina": 24
+  },
+  {
+   "claim": "O programa não trata do urbanismo: concentra-se na habitação dentro do lote e não aborda infraestrutura, equipamentos públicos ou transporte, ainda que evite criar novas demandas por esses serviços.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0025",
+   "pagina": 24
+  },
+  {
+   "claim": "No Minha Casa, Minha Vida as famílias não têm poder de escolha sobre a moradia, enquanto a assistência técnica é personalizada e aprovada pelo morador, o que a autora usa para diferenciar os dois modelos de política.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0027",
+   "pagina": 25
+  },
+  {
+   "claim": "A hipótese da pesquisa é que a melhoria habitacional por assistência técnica avança o desempenho da casa em ventilação, iluminação, umidade, ruídos, áreas de ambientes e janelas, com a medição objetiva comprovando o resultado e as entrevistas captando a dimensão subjetiva.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0033",
+   "pagina": 30
+  },
+  {
+   "claim": "Políticas públicas habitacionais não são duradouras: mudam ou param a cada governo, o que gera incerteza sobre a continuidade da assistência técnica ao longo dos mandatos.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0121",
+   "pagina": 67
+  },
+  {
+   "claim": "A mudança de governo no Distrito Federal deixou dúvida sobre a continuidade do programa: profissionais da Codhab diziam não saber se as melhorias habitacionais seguiriam após o governo Rollemberg.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0134",
+   "pagina": 73
+  },
+  {
+   "claim": "Nem com a assistência técnica as casas receberam as proteções solares (brises) indicadas para reduzir a incidência direta de sol nos ambientes.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0166",
+   "pagina": 94
+  },
+  {
+   "claim": "Muitas obras param na fase do reboco e não chegam à pintura, por isso o projeto não incorpora recomendações de cores claras nas superfícies internas.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0188",
+   "pagina": 103
+  },
+  {
+   "claim": "O programa tenta prever ampliações futuras — os 'puxadinhos' comuns no Sol Nascente — e executar por etapas quando o orçamento não cobre o projeto inteiro, para evitar desperdício e reformas repetidas.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0190",
+   "pagina": 103
+  },
+  {
+   "claim": "A avaliação se limita à habitação no lote: o entorno é apenas descrito com mapas e dados secundários da Codeplan e da Segeth, não medido.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0180",
+   "pagina": 100
+  },
+  {
+   "claim": "Durante a pesquisa o Trecho 2 recebeu asfalto, e os moradores associaram a mudança a menos poeira e lama dentro de casa e a mais segurança no período de chuvas.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0154",
+   "pagina": 85
+  },
+  {
+   "claim": "Como o orçamento é baixo diante do grau de intervenção necessário, a planilha orçamentária se torna mais decisiva no projeto do que o desenho técnico, obrigando a definir prioridades e impedindo realizar tudo o que o morador espera.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0421",
+   "pagina": 242
+  },
+  {
+   "claim": "As famílias relatam ganho de qualidade de vida e elogiam o trabalho da Codhab e dos arquitetos, mas criticam os impostos embutidos nos materiais e o serviço das construtoras; a autora conclui que uma solução mais efetiva exigiria mais investimento e projeto de entorno, com infraestrutura e paisagismo.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0422",
+   "pagina": 242
+  },
+  {
+   "claim": "As condições de medição exigidas pelas normas brasileiras estão distantes da realidade do Sol Nascente, e a autora propõe formas simplificadas e adequadas a essa população.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0425",
+   "pagina": 243
+  },
+  {
+   "claim": "O aquecimento medido contraria a percepção de melhora dos moradores, influenciada pelo pé-direito maior, pelos revestimentos internos e pelas novas aberturas, que aumentam a troca de ar e aliviam a sensação de calor.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0427",
+   "pagina": 243
+  },
+  {
+   "claim": "O Sol Nascente é apresentado como a maior favela do Distrito Federal e a segunda maior do país, com os piores indicadores de infraestrutura da capital, segundo o Censo de 2010.",
+   "unidade_id": "melo-2019-assistencia-tecnica:u0135",
+   "pagina": 74
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "As nove casas não foram escolhidas de forma aleatória e representam uma quantidade pequena; por isso os resultados valem unicamente para esse grupo e não podem ser extrapolados para todo o Sol Nascente nem para o Distrito Federal (u0034, p.30; u0008, p.7; u0198, p.106; u0335, p.206; u0427, p.243).",
+  "O programa da Codhab se restringe à habitação em relação ao lote e não aborda aspectos urbanísticos mais amplos; o entorno entrou apenas por descrição documental (u0180, p.100; u0025, p.24).",
+  "As medições antes e depois não puderam ser feitas no mesmo dia nem no mesmo horário para todas as casas, por dificuldade de conciliar a agenda da Codhab e dos nove moradores (u0423, p.242).",
+  "A comparação usa a estação meteorológica do INMET no Setor Sudoeste de Brasília, a cerca de 35 km das casas, o que explica parte das diferenças de temperatura e umidade entre o medido e o de referência (u0176, p.98; u0336, p.206).",
+  "O método completo da NBR 5382 para iluminância não se aplicou aos cômodos analisados, e as medições foram simplificadas com base na NBR 15.575 (u0202, p.108).",
+  "O ruído foi medido em uma única posição por ambiente, porque o mobiliário impedia as três posições exigidas pela norma (u0209, p.111).",
+  "Não foi feita simulação horária anual do desempenho térmico, por restrição de orçamento (u0191, p.104).",
+  "A pesquisa foi conduzida por uma única pesquisadora, o que levou a simplificar os procedimentos da avaliação pós-ocupação (u0041, p.33).",
+  "Os orçamentos por projeto são baixos diante do grau de intervenção das casas, o que obriga a definir prioridades e deixa parte do projeto sem execução (u0421, p.242; u0414, p.238).",
+  "A folha de aprovação repete o trabalho com outro título — 'Análise de assistência técnica em habitação social no Sol Nascente, Trecho 2 – Distrito Federal' —, diferente do título da capa (PDF, p.1–2 e p.4), o que exige conferir a referência bibliográfica na capa."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode generalizar os resultados para todo o Sol Nascente, para Ceilândia ou para o Distrito Federal: são nove casas não escolhidas aleatoriamente, de uma única quadra e de um único posto de atendimento (u0034, p.30; u0198, p.106).",
+  "Não se pode afirmar que a assistência técnica melhorou o conforto térmico: a variação média de temperatura foi de -11% e, nas quatro primeiras casas, a temperatura depois foi superior à de antes (u0416, p.240; u0346, p.210).",
+  "Não se pode afirmar que a ventilação melhorou: a média das diferenças antes-depois nos nove casos foi de -11%, com 12 ambientes sem alteração e 9 com redução da velocidade do ar (u0429, p.244).",
+  "Não se pode dizer que o programa reduziu ruído: o índice é de -8% e os níveis continuam acima dos 50 dB da NBR 10.152 e dos 37 dB da NBR 15.575-1, porque o programa não prevê soluções acústicas (u0417, p.240; u0430, p.244).",
+  "Não se pode afirmar que as casas passaram a cumprir o Código de Obras quanto a janelas: 54,76% dos ambientes ficaram fora do padrão de abertura e 75% dos banheiros ficaram abaixo do vão mínimo (u0433, p.245; u0411, p.237).",
+  "Não se pode tratar R$13.500,00 como o valor aplicado na obra: o máximo real é R$10.000,00 depois do BDI de 25%, e apenas duas das nove casas receberam o teto (u0131, p.71; u0414, p.238).",
+  "Não se pode apresentar o déficit de 7,757 milhões de moradias como medição da autora: é dado secundário da FGV (2015), e a obra usa números de anos e fontes diferentes ao longo do texto (5,24 milhões em 2012 e 6,1 milhões em 2014) (u0071, p.46; u0082, p.50; u0087, p.53).",
+  "Não se pode afirmar que o Sol Nascente é a maior favela do país nem que é a segunda maior: a obra diz as duas coisas em pontos distintos, ambas atribuídas ao Censo de 2010 (u0135, p.74; u0148, p.81).",
+  "Não se pode usar 'área total de 4,27 m²' para a casa 6 (Valderi): o valor é incompatível com os demais ambientes descritos e com a conclusão de que a casa supera os mínimos normativos (u0395, p.229; u0396, p.230).",
+  "Não se pode tomar os percentuais de umidade por casa como consistentes: na casa 6 a umidade passa de 43% para 64% (aumento) e o texto chama o resultado de redução efetiva; na casa 7 ocorre o mesmo com 21% de aumento (u0353, p.213; u0354, p.213).",
+  "Não se pode tratar os 17 ambientes com redução de temperatura e os 17 ambientes com aumento de umidade como dois achados independentes: os dois trechos repetem exatamente os mesmos números (17 e 12; 58,62% e 41,37%) para fenômenos opostos, o que sugere repetição de texto na origem (u0345, p.209; u0355, p.214).",
+  "Não se pode dizer que a pesquisa mediu sete variáveis em todas as casas: o resumo fala em sete variáveis, enquanto o método afirma o levantamento de oito variáveis por casa (u0008, p.7; u0199, p.106).",
+  "Não se pode dizer que o estudo avaliou iluminação artificial: foi levantada apenas a iluminação natural (u0365, p.218).",
+  "Não se pode apresentar o trabalho como avaliação da política nacional de assistência técnica: ele avalia um programa distrital, num posto e numa quadra, e a própria autora o descreve como programa emergencial de ações pontuais (u0180, p.100; u0421, p.242).",
+  "Não se pode reproduzir a lista de casos como se as casas 2 e 8 estivessem ambas no lote 10 do conjunto B: a narrativa situa a casa 8 (Marly) no Conjunto A, lote 09, e a casa 4 (Amélia) no lote 12, contrariando a lista inicial (u0156, p.87; u0157, p.87; u0258, p.145; u0306, p.187).",
+  "Não se pode citar como redução de ruído o trecho da casa 9, que diz '-6,43 dB' e, na mesma frase, registra passagem de 65,77 dB para 69,34 dB — um aumento (u0388, p.225)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É ATHIS no sentido estrito: avalia o programa público e gratuito de assistência técnica da Codhab, criado sob a Lei Federal 11.888/2008, que atende famílias de até três salários mínimos com projeto e obra de melhoria da casa própria em área urbana consolidada. O objeto é a melhoria habitacional de unidades já ocupadas no Sol Nascente, não a produção de unidades novas, e o método é a avaliação pós-ocupação antes/depois — exatamente o tipo de evidência que o acervo usa para discutir efetividade da ATHIS. Entra com a ressalva de que se trata de um programa distrital, num único posto e em nove casas não aleatórias: serve como estudo de caso sobre o que a ATHIS entrega com orçamento fixo por família (ganho de iluminação, área e satisfação; sem ganho de temperatura, ruído e vãos), e não como medida do desempenho nacional da política."
+ }
 }

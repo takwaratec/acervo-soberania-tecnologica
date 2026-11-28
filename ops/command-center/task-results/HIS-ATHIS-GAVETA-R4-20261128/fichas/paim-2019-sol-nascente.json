@@ -18,7 +18,8 @@
    "valor": "seis",
    "variavel": "crianças participantes",
    "unidade_de_medida": "crianças",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Por meio das vozes, olhares, saberes e percursos de seis crianças, com idades entre 8 e 11 anos, procuramos apreender como elas vivenciam o território da sua comunidade, por onde andam/circulam, como é a relação delas com a comunidade."
   },
   {
    "claim": "O levantamento de trabalhos sobre o tema (2013 a julho de 2018) encontrou quatorze dissertações e seis teses.",
@@ -27,7 +28,8 @@
    "valor": "quatorze dissertações e seis teses",
    "variavel": "trabalhos acadêmicos localizados no estado do conhecimento",
    "unidade_de_medida": "trabalhos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Foram encontradas quatorze dissertações e seis teses sobre nossa temática, nos últimos cinco anos."
   },
   {
    "claim": "Segundo dados do IBGE (2018) citados pela obra, 26,5% da população brasileira — cerca de 55 milhões de pessoas — vivia abaixo da linha de pobreza.",
@@ -36,7 +38,8 @@
    "valor": "26,5%",
    "variavel": "população abaixo da linha de pobreza",
    "unidade_de_medida": "%",
-   "denominador": "população brasileira"
+   "denominador": "população brasileira",
+   "denominador_literal": "Essa produção maciça da pobreza vem acometendo o Brasil, em que 26,5% da população ou cerca de 55 milhões de brasileiros vivem abaixo da linha de pobreza,"
   },
   {
    "claim": "A Codeplan (2018) estimava cerca de 80 mil habitantes no Sol Nascente, número que a própria obra contrasta com a estimativa de 120 mil do prefeito comunitário local.",
@@ -45,7 +48,8 @@
    "valor": "80 mil",
    "variavel": "habitantes do Sol Nascente",
    "unidade_de_medida": "habitantes",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Considerando nosso local de pesquisa, no Sol Nascente vivem cerca de 80 mil habitantes, segundo dados da Codeplan4 (2018)."
   },
   {
    "claim": "No Sol Nascente, 94,92% da população declarou usar hospital público ou Unidade de Pronto Atendimento (UPA).",
@@ -54,7 +58,8 @@
    "valor": "94,92%",
    "variavel": "população que usa hospital público ou UPA",
    "unidade_de_medida": "%",
-   "denominador": "população do Sol Nascente"
+   "denominador": "população do Sol Nascente",
+   "denominador_literal": "Na região, 94,92% da população declarou que faz uso desse serviço."
   },
   {
    "claim": "A localidade não tinha rede de água pluvial em 98,50% de sua área, e mais de 94% não tinha rua asfaltada nem meio-fio.",
@@ -63,7 +68,8 @@
    "valor": "98,50%",
    "variavel": "localidade sem rede de água pluvial",
    "unidade_de_medida": "%",
-   "denominador": "área da localidade"
+   "denominador": "área da localidade",
+   "denominador_literal": "Por outro lado, 98,50% da localidade não têm rede de água pluvial e mais de 94% não têm rua asfaltada e meio-fio."
   },
   {
    "claim": "A população de 0 a 14 anos do Sol Nascente correspondia a 23.466 crianças.",
@@ -72,7 +78,8 @@
    "valor": "23.466",
    "variavel": "crianças de 0 a 14 anos",
    "unidade_de_medida": "crianças",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em nosso campo de pesquisa, o Setor Habitacional Sol Nascente, a população de (0 a 14 anos) corresponde a 23.466 crianças."
   },
   {
    "claim": "92% das crianças de 0 a 3 anos do Sol Nascente estavam fora da escola.",
@@ -81,7 +88,8 @@
    "valor": "92%",
    "variavel": "crianças de 0 a 3 anos fora da escola",
    "unidade_de_medida": "%",
-   "denominador": "crianças de 0 a 3 anos"
+   "denominador": "crianças de 0 a 3 anos",
+   "denominador_literal": "Em relação à escolarização, 92% do total de crianças de 0 a 3 anos estão fora da escola."
   },
   {
    "claim": "Em 2016, a pobreza atingia 46,7% das crianças e adolescentes de 0 a 14 anos no Brasil, e a pobreza extrema, 17%.",
@@ -90,7 +98,8 @@
    "valor": "46,7%",
    "variavel": "crianças e adolescentes de 0 a 14 anos em situação de pobreza",
    "unidade_de_medida": "%",
-   "denominador": "crianças e adolescentes de 0 a 14 anos no Brasil"
+   "denominador": "crianças e adolescentes de 0 a 14 anos no Brasil",
+   "denominador_literal": "Em 2016, a pobreza afetava 46,7% das crianças e adolescentes entre 0 e 14 anos e a extrema pobreza, 17%."
   },
   {
    "claim": "O Trecho I do Sol Nascente corresponde a 23,89% de toda a área da ARIS.",
@@ -99,7 +108,8 @@
    "unidade_id": "paim-2019-sol-nascente:u0175",
    "pagina": 58,
    "unidade_de_medida": "%",
-   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²"
+   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²",
+   "denominador_literal": "Sua área corresponde a 23,89% de todo o espaço da ARIS."
   },
   {
    "claim": "O Trecho II corresponde a 31,88% de toda a área da ARIS, integralmente em patrimônio da TERRACAP.",
@@ -108,7 +118,8 @@
    "unidade_id": "paim-2019-sol-nascente:u0175",
    "pagina": 58,
    "unidade_de_medida": "%",
-   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²"
+   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²",
+   "denominador_literal": "Já o trecho II representa 31,88% de toda a área da ARIS e seu espaço está completamente inserido no patrimônio da Agência de Desenvolvimento do Distrito Federal (TERRACAP)."
   },
   {
    "claim": "O Trecho III é o maior, com 40,34% da área total, e tem a estrutura mais precária dos três — é onde a pesquisa se concentrou.",
@@ -117,7 +128,8 @@
    "unidade_id": "paim-2019-sol-nascente:u0175",
    "pagina": 58,
    "unidade_de_medida": "%",
-   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²"
+   "denominador": "área total da Área de Regularização de Interesse Social (ARIS) do Sol Nascente, 5.779,997 km²",
+   "denominador_literal": "O trecho III compreende o maior espaço, com 40,34% da totalidade e tem a estrutura mais precária dos três."
   },
   {
    "claim": "Cerca de oitenta crianças frequentavam a instituição Obras Sociais O Consolador, onde a pesquisa foi realizada.",
@@ -126,7 +138,8 @@
    "valor": "oitenta",
    "variavel": "crianças atendidas na instituição",
    "unidade_de_medida": "crianças",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Frequentam a instituição cerca de oitenta crianças, que residem nas proximidades d’O Consolador."
   },
   {
    "claim": "Cerca de 20 crianças foram convidadas a participar da pesquisa após as manhãs de observação.",
@@ -135,7 +148,8 @@
    "valor": "20",
    "variavel": "crianças convidadas",
    "unidade_de_medida": "crianças",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Nessa etapa, procuramos seguir as orientações de Corsaro (2005), observar procurando adquirir o maior número de informações possíveis sobre cada criança, como nomes, forma de se relacionar Após diversas manhãs de observação das atividades, convidamos o grupo de cerca de 20 crianças, para participar "
   },
   {
    "claim": "Seis crianças se dispuseram a produzir os mapas vivenciais (desenhos narrados do próprio território).",
@@ -144,7 +158,8 @@
    "valor": "Seis",
    "variavel": "crianças que produziram mapas vivenciais",
    "unidade_de_medida": "crianças",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Seis crianças se propuseram a participar da elaboração dos mapas vivenciais."
   },
   {
    "claim": "Na contagem de frequência das narrativas, 'escola' foi a palavra mais citada, 65 vezes, seguida de 'Sol Nascente' (40), 'brincar' (29), 'bola' (22) e 'bicicleta' (18).",
@@ -153,7 +168,8 @@
    "valor": "65 vezes",
    "variavel": "frequência da palavra 'escola'",
    "unidade_de_medida": "vezes",
-   "denominador": "total de narrativas transcritas"
+   "denominador": "total de narrativas transcritas",
+   "denominador_literal": "O software também cria nuvens de palavras (figura 01) com objetivo de ilustrar a As cinco palavras que mais apareceram nas narrativas foram: escola (65 vezes), Sol Nascente (40 vezes), brincar (29 vezes), bola (22 vezes), bicicleta (18)."
   },
   {
    "claim": "Segundo a PDAD 2018, 32,8% dos entrevistados afirmaram haver policiamento regular na região.",
@@ -162,7 +178,8 @@
    "valor": "32,8%",
    "variavel": "entrevistados que percebem policiamento regular",
    "unidade_de_medida": "%",
-   "denominador": "entrevistados da PDAD 2018 na região"
+   "denominador": "entrevistados da PDAD 2018 na região",
+   "denominador_literal": "Descrição relacional do lugar 9 Na PDAD 2018: 32,8% dos entrevistados afirmou haver policiamento regular na região."
   },
   {
    "claim": "Segundo a PDAD 2018, 42,9% dos domicílios jogavam o lixo em local impróprio e 18,6% o queimavam ou enterravam.",
@@ -171,7 +188,8 @@
    "valor": "42,9%",
    "variavel": "domicílios com descarte impróprio de lixo",
    "unidade_de_medida": "%",
-   "denominador": "domicílios do Sol Nascente"
+   "denominador": "domicílios do Sol Nascente",
+   "denominador_literal": "O menino demonstra descontentamento com a quantidade de lixo jogada no chão, inclusive, ao 10 Segundo a PDAD 2018, 42,9% do domicílios jogam o lixo em lugar impróprio e 18,6% o queimam ou o enterram."
   },
   {
    "claim": "Ainda segundo a PDAD 2018, o esgotamento sanitário de 34,6% dos domicílios era a céu aberto e 48% possuíam fossa séptica.",
@@ -180,7 +198,8 @@
    "valor": "34,6%",
    "variavel": "domicílios com esgoto a céu aberto",
    "unidade_de_medida": "%",
-   "denominador": "domicílios do Sol Nascente"
+   "denominador": "domicílios do Sol Nascente",
+   "denominador_literal": "Quanto ao esgotamento sanitário dos domicílios: 34,6% é a céu aberto e 48% possui fossa séptica."
   },
   {
    "claim": "A avenida principal, onde passa o ônibus escolar, ficava a cerca de dois quilômetros da casa de Maria Antonieta e Cris.",
@@ -189,7 +208,8 @@
    "valor": "dois quilômetros",
    "variavel": "distância até a avenida principal",
    "unidade_de_medida": "km",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Elas estudam em uma escola pública de tempo integral para onde vão e de onde voltam no ônibus escolar que passa na avenida principal, distante cerca de dois quilômetros de"
   },
   {
    "claim": "Havia apenas uma escola classe (1º ao 5º ano) em todo o Trecho III do Sol Nascente.",
@@ -198,7 +218,8 @@
    "valor": "uma",
    "variavel": "escolas classe no Trecho III",
    "unidade_de_medida": "escolas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Igualmente, há o reconhecimento da violência presente na comunidade, bem como da escassez de escolas, de equipamentos públicos, da infraestrutura problemática (lembrando que só há uma escola classe - 1º ao 5º ano - no Trecho III)."
   },
   {
    "claim": "O percurso narrado de Cris durou uma hora e dez minutos, com 58 minutos de movimentação intensa, cobrindo quase quatro quilômetros.",
@@ -207,7 +228,8 @@
    "valor": "58 minutos",
    "variavel": "tempo de movimentação intensa no percurso",
    "unidade_de_medida": "minutos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "quilômetros em uma hora e dez minutos, com 58 minutos de intensa movimentação, quando solicitada para nos mostrar o Sol Nascente."
   },
   {
    "claim": "O percurso narrado de César teve cerca de 500 metros e durou 12 minutos e 25 segundos.",
@@ -216,7 +238,8 @@
    "valor": "500 metros",
    "variavel": "distância do percurso narrado",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O percurso tem cerca de 500 metros e dura 12 minutos e 25 segundos."
   },
   {
    "claim": "O percurso narrado de Meggie até a parada do ônibus escolar teve 1,5 quilômetro e 23 minutos de duração.",
@@ -225,7 +248,8 @@
    "valor": "1,5 quilômetro",
    "variavel": "distância do percurso de Meggie",
    "unidade_de_medida": "km",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Meggie percorre 1,5 quilômetro, com duração de 23 minutos."
   },
   {
    "claim": "O percurso narrado de Natália durou 12 minutos e percorreu 0,6 quilômetro.",
@@ -234,7 +258,8 @@
    "valor": "0,6 quilômetro",
    "variavel": "distância do percurso de Natália",
    "unidade_de_medida": "km",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "dura 12 minutos e percorre 0,6 quilômetro."
   },
   {
    "claim": "Natália sabia que o macarrão instantâneo custava R$0,89 a R$1,00 no mercado e R$1,50 a R$2,00 na vendinha do bairro.",
@@ -243,7 +268,8 @@
    "valor": "R$0,89",
    "variavel": "preço do macarrão instantâneo no mercado",
    "unidade_de_medida": "R$",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Quando é pra ir na padaria, ai eu vou lá, quando é pra ir no mercado eu também vou lá, porque lá no mercado é mais barato que na vendinha, o miojo, aqui tem de R$1,50 e de R$2,00 e lá tem de R$ 1,00 e de R$0,89."
   }
  ],
  "achados_qualitativos": [

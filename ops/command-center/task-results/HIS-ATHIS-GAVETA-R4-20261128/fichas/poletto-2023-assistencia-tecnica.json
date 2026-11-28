@@ -1,502 +1,543 @@
 {
-  "obra": "poletto-2023-assistencia-tecnica",
-  "titulo": "Estratégias de Inserção da Assistência Técnica para Habitação de Interesse Social – ATHIS – na Política Nacional de Promoção de Saúde – PNPS: Por um SUS Urbano",
-  "autoria": "Poletto, Claudia Elisa",
-  "ano": 2023,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo, Área de Concentração Urbanismo, História e Arquitetura da Cidade, Universidade Federal de Santa Catarina (UFSC), Florianópolis — mestrado (memorial de qualificação, orientação de Paolo Colosso)",
-  "doi_ou_url": null,
-  "tese": "A ATHIS (Assistência Técnica para Habitação de Interesse Social — serviço público e gratuito de arquitetura e engenharia para famílias de baixa renda, previsto na Lei federal 11.888/2008) deve ser incorporada à Política Nacional de Promoção da Saúde (PNPS) do SUS como política de saúde urbana: como a moradia precária é um determinante da saúde, melhorias habitacionais executadas com assistência técnica funcionam como prevenção primária e apontam para um “SUS Urbano”, que trate o ambiente construído como parte do cuidado.",
-  "objetivo": "Fornecer subsídios para incluir referências habitacionais e socioambientais na Política Nacional de Promoção da Saúde e para a construção de uma política municipal de melhorias habitacionais, mapeando dados e experiências que articulem ATHIS, saneamento e saúde.",
-  "metodo": "Pesquisa qualitativa de caráter exploratório e descritivo, dividida em parte teórica (revisão bibliográfica e documental sobre urbanização brasileira, direito à moradia, legislação habitacional, SUS e promoção da saúde) e parte empírica baseada em fontes secundárias públicas e restritas: relatórios de pesquisa e sistematizações de experiências em que a autora atuou (CATHIS/CAU-SC, IAB Núcleo Maringá, CAU/RS, CAU/DF, Fiocruz), sem survey próprio nem entrevistas conduzidas pela autora.",
-  "corpus_da_obra": "Documentos e relatórios de cinco frentes: (1) o relatório de pesquisa de percepção de mudança do Programa WASH da Habitat para a Humanidade Brasil (2021), que em 2021 contratou 35 parceiros para 612 melhorias habitacionais em 41 comunidades de 10 estados e entrevistou 185 famílias (778 pessoas); (2) o relatório “Modelagem lógica para estruturação programática da ATHIS”, do Protocolo de Intenções IPEA/CAU-BR nº 04/2022, com 23 entrevistas com conselhos estaduais de arquitetura (CAU/UF); (3) o instrumento de diagnóstico habitacional construído pelo IAB/Núcleo Maringá com Agentes Comunitários de Saúde (ACS) e a Fundação João Pinheiro; (4) o projeto Manguinhos/Curicica I da Fiocruz (habitação saudável e PAC Favelas); (5) os projetos “Nenhuma Casa sem Banheiro” (CAU/RS e CAU/DF) e “Construindo Dignidade” (Laguna, SC). Somam-se dados secundários do IBGE, da Fundação João Pinheiro, da OMS, da ONU-Habitat e do CAU/BR.",
-  "achados_quantitativos": [
-    {
-      "claim": "O sistema CAU (Conselho de Arquitetura e Urbanismo) investiu R$ 23 milhões em fomento à ATHIS entre 2015 e 2022, em todos os estados, dos quais cerca de R$ 4 milhões pelo Conselho Federal.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0055",
-      "pagina": 31,
-      "valor": "23 milhões",
-      "variavel": "investimento acumulado do sistema CAU em ATHIS (2015-2022)",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O CAU/RS aportou R$ 480 mil e o governo do Rio Grande do Sul R$ 1,7 milhão no projeto Nenhuma Casa sem Banheiro, para atendimento a 300 famílias.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0432",
-      "pagina": 181,
-      "valor": "300",
-      "variavel": "famílias atendidas pelo Termo de Cooperação Nenhuma Casa sem Banheiro (RS)",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "No Distrito Federal, o projeto Nenhuma Casa sem Banheiro investiu R$ 360 mil em 35 famílias selecionadas, com os primeiros banheiros construídos em 2020.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0435",
-      "pagina": 183,
-      "valor": "35",
-      "variavel": "famílias selecionadas no Nenhuma Casa sem Banheiro (DF)",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O assentamento São Judas Tadeu, em Laguna (SC), tem área pouco superior a 5 hectares e mais de 100 famílias residentes; o termo de fomento previa 8 cotas de R$ 5.000,00, totalizando R$ 40.000,00 de patrocínio do CAU/SC.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0436",
-      "pagina": 184,
-      "valor": "100",
-      "variavel": "famílias residentes no assentamento São Judas Tadeu",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto de Laguna creditou mais de 1.300 horas/homem de contrapartida física do patrocinado e de parceiros.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0439",
-      "pagina": 186,
-      "valor": "1300",
-      "variavel": "contrapartida física em horas/homem",
-      "unidade_de_medida": "horas/homem",
-      "denominador": null
-    },
-    {
-      "claim": "As intervenções sanitárias do projeto de Laguna foram feitas em 8 residências unifamiliares e impactaram diretamente 30 pessoas.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0441",
-      "pagina": 187,
-      "valor": "8",
-      "variavel": "residências unifamiliares com intervenção sanitária",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "O pré-teste de capacitação do projeto de Maringá teve 10 ACS (Agentes Comunitários de Saúde) de 7 unidades básicas de saúde.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0422",
-      "pagina": 175,
-      "valor": "10",
-      "variavel": "ACS participantes do pré-teste",
-      "unidade_de_medida": "ACS",
-      "denominador": null
-    },
-    {
-      "claim": "A oficina de capacitação seguinte formou mais 31 ACS e 9 arquitetos, com assessoria da Fundação João Pinheiro.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0423",
-      "pagina": 178,
-      "valor": "31",
-      "variavel": "ACS capacitados na oficina",
-      "unidade_de_medida": "ACS",
-      "denominador": null
-    },
-    {
-      "claim": "A unidade básica de saúde escolhida para o diagnóstico habitacional de Maringá atende 3.600 domicílios.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0427",
-      "pagina": 179,
-      "valor": "3600",
-      "variavel": "domicílios na área da UBS selecionada",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Até 2023 o projeto de Maringá havia levantado 1.200 unidades habitacionais das 3.600 previstas na área da UBS.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0428",
-      "pagina": 180,
-      "valor": "1200",
-      "variavel": "unidades habitacionais levantadas em 2023",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto de construção do instrumento de diagnóstico habitacional de Maringá teve aporte total de R$ 187.620,00, sendo R$ 150.000,00 aplicados pelo CAU/BR.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0412",
-      "pagina": 168,
-      "valor": "187.620",
-      "variavel": "aporte total de recursos do projeto",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "Foram realizados 23 encontros/entrevistas com os CAU/UF entre 29/11/2022 e 14/12/2022; quatro conselhos (AM, TO, MT e ES) não foram entrevistados.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0345",
-      "pagina": 143,
-      "valor": "23",
-      "variavel": "encontros com os CAU/UF realizados",
-      "unidade_de_medida": "entrevistas",
-      "denominador": "27 CAU/UF existentes"
-    },
-    {
-      "claim": "O modelo lógico da ATHIS construído com o IPEA identificou 145 fatores de contexto favoráveis e 153 desfavoráveis nas entrevistas com os CAU/UF.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0363",
-      "pagina": 153,
-      "valor": "145",
-      "variavel": "fatores de contexto favoráveis identificados",
-      "unidade_de_medida": "fatores",
-      "denominador": null
-    },
-    {
-      "claim": "Foram levantadas 154 ações de ATHIS já desenvolvidas pelos CAU/UF.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0371",
-      "pagina": 154,
-      "valor": "154",
-      "variavel": "ações de ATHIS desenvolvidas pelos CAU/UF",
-      "unidade_de_medida": "ações",
-      "denominador": null
-    },
-    {
-      "claim": "A modelagem programática propôs 46 ações para o CAU/BR: 33 derivadas das 154 levantadas e 13 novas.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0378",
-      "pagina": 156,
-      "valor": "46",
-      "variavel": "ações propostas na Modelagem Programática",
-      "unidade_de_medida": "ações",
-      "denominador": null
-    },
-    {
-      "claim": "A pesquisa de percepção de mudança analisou o perfil socioeconômico de 185 famílias atendidas pelo Programa WASH.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0298",
-      "pagina": 126,
-      "valor": "185",
-      "variavel": "famílias no perfil socioeconômico",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Entre as famílias atendidas, 50% tinham um ou mais membros com problemas respiratórios (rinite, sinusite, asma, bronquite) e 89% delas relataram melhora dos sintomas após as melhorias.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0299",
-      "pagina": 126,
-      "valor": "89%",
-      "variavel": "famílias com melhora dos sintomas respiratórios após as intervenções",
-      "unidade_de_medida": "%",
-      "denominador": "famílias com membros com problemas respiratórios"
-    },
-    {
-      "claim": "Das 185 famílias, 80% eram chefiadas por mulheres e, dessas, 43% eram famílias de mãe solo (mãe e filhos).",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0301",
-      "pagina": 126,
-      "valor": "80%",
-      "variavel": "famílias chefiadas por mulheres",
-      "unidade_de_medida": "%",
-      "denominador": "185 famílias pesquisadas"
-    },
-    {
-      "claim": "As 185 famílias pesquisadas somavam 778 pessoas beneficiadas, das quais 55% eram crianças, adolescentes e idosos.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0304",
-      "pagina": 128,
-      "valor": "778",
-      "variavel": "pessoas beneficiadas nas famílias pesquisadas",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Nas famílias entrevistadas, 94% declararam renda entre 0 e 2 salários mínimos, sendo 59% com renda de até 1 salário mínimo.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0305",
-      "pagina": 128,
-      "valor": "94%",
-      "variavel": "famílias com renda de 0 a 2 salários mínimos",
-      "unidade_de_medida": "%",
-      "denominador": "famílias entrevistadas"
-    },
-    {
-      "claim": "Em 75% dos casos o responsável familiar estava no mercado informal, desempregado ou sem renda própria.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0306",
-      "pagina": 129,
-      "valor": "75%",
-      "variavel": "responsáveis familiares em informalidade, desemprego ou sem renda própria",
-      "unidade_de_medida": "%",
-      "denominador": "responsáveis familiares pesquisados"
-    },
-    {
-      "claim": "Dos responsáveis familiares, 58% estavam na faixa de baixa escolaridade (8% não alfabetizados e 50% com ensino fundamental incompleto) e apenas 1% concluiu o ensino superior.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0308",
-      "pagina": 130,
-      "valor": "58%",
-      "variavel": "responsáveis familiares com baixa escolaridade",
-      "unidade_de_medida": "%",
-      "denominador": "responsáveis familiares pesquisados"
-    },
-    {
-      "claim": "Das 185 famílias, 160 receberam melhoria de banheiro, 136 receberam abertura ou troca de porta/janela e 81 foram contempladas com as duas intervenções.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0313",
-      "pagina": 132,
-      "valor": "160",
-      "variavel": "famílias que receberam melhoria de banheiro",
-      "unidade_de_medida": "famílias",
-      "denominador": "185 famílias"
-    },
-    {
-      "claim": "A pesquisa registra que 88% das famílias declararam que as intervenções contribuíram para prevenir a Covid-19.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0319",
-      "pagina": 135,
-      "valor": "88%",
-      "variavel": "famílias que atribuíram prevenção da Covid-19 às intervenções",
-      "unidade_de_medida": "%",
-      "denominador": "famílias entrevistadas"
-    },
-    {
-      "claim": "Nas 160 famílias com melhoria de banheiro, a nota predominante antes da intervenção foi 0 (58%) e, depois, 5 (88%).",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0322",
-      "pagina": 135,
-      "valor": "58%",
-      "variavel": "famílias que deram nota 0 ao banheiro antes das intervenções",
-      "unidade_de_medida": "%",
-      "denominador": "160 famílias com melhoria de banheiro"
-    },
-    {
-      "claim": "Das 51 famílias que receberam reservatório de água, 96% declararam que o abastecimento melhorou.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0323",
-      "pagina": 136,
-      "valor": "96%",
-      "variavel": "famílias com abastecimento melhorado após instalação de reservatório",
-      "unidade_de_medida": "%",
-      "denominador": "51 famílias que receberam reservatório"
-    },
-    {
-      "claim": "Em 2021 foram feitas melhorias em casas de 20 famílias com crianças com microcefalia por Zika, o que corresponde a 21% das famílias priorizadas no Programa WASH; entre 2015 e 2018 o Ministério da Saúde notificou 17.041 casos possivelmente ligados ao Zika.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0324",
-      "pagina": 136,
-      "valor": "20",
-      "variavel": "famílias com crianças com microcefalia atendidas em 2021",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Das 38 famílias com membros com deficiência ou mobilidade reduzida, 95% declararam melhora na acessibilidade da casa e 94% dos pesquisados disseram que a casa ficou mais segura.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0325",
-      "pagina": 137,
-      "valor": "38",
-      "variavel": "famílias com membros com deficiência ou mobilidade reduzida",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O Brasil tem cerca de 25 milhões de brasileiros vivendo ou sobrevivendo em moradias inadequadas, sem política pública atuante sobre esse déficit qualitativo, segundo a obra.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0330",
-      "pagina": 138,
-      "valor": "25 milhões",
-      "variavel": "brasileiros em moradias inadequadas",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "No estudo da Fiocruz em Curicica I (Rio de Janeiro), a renda média das famílias era de R$ 564,00 e 62,31% das moradias tinham abastecimento de água inadequado (intermitente ou com falta de horas ao longo do dia).",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0402",
-      "pagina": 165,
-      "valor": "62,31%",
-      "variavel": "moradias com abastecimento de água inadequado",
-      "unidade_de_medida": "%",
-      "denominador": "moradias avaliadas em Curicica I"
-    },
-    {
-      "claim": "Apenas 9,63% das famílias avaliadas nos territórios afirmaram ter realizado alguma obra em casa nos últimos 2 anos.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0403",
-      "pagina": 165,
-      "valor": "9,63%",
-      "variavel": "famílias que realizaram obra nos últimos 2 anos",
-      "unidade_de_medida": "%",
-      "denominador": "famílias entrevistadas"
-    },
-    {
-      "claim": "Dos 995 respondentes, apenas 4 (0,4%) fizeram projeto com arquiteto e 769 (77,29%) não fizeram qualquer tipo de projeto para a obra.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0404",
-      "pagina": 166,
-      "valor": "995",
-      "variavel": "respondentes da pesquisa de reformas",
-      "unidade_de_medida": "respondentes",
-      "denominador": null
-    },
-    {
-      "claim": "O déficit habitacional brasileiro passou de 5,65 milhões de domicílios em 2016 para 5,87 milhões em 2019 (8% do total), e 79% dessas famílias são de baixa renda (Fundação João Pinheiro).",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0078",
-      "pagina": 38,
-      "valor": "5,87 milhões",
-      "variavel": "déficit habitacional em 2019",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "A inadequação de domicílios urbanos atinge 39,8% dos domicílios particulares permanentes duráveis urbanos do país e supera o déficit habitacional (Fundação João Pinheiro, 2020).",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0451",
-      "pagina": 190,
-      "valor": "39,8%",
-      "variavel": "inadequação de domicílios urbanos",
-      "unidade_de_medida": "%",
-      "denominador": "domicílios particulares permanentes duráveis urbanos"
-    },
-    {
-      "claim": "O ônus excessivo com aluguel urbano passou de 2,814 milhões de domicílios em 2016 para 3,035 milhões em 2019, e 62% desses domicílios tinham mulher como pessoa de referência.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0097",
-      "pagina": 46,
-      "valor": "3,035 milhões",
-      "variavel": "domicílios com ônus excessivo de aluguel em 2019",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo o CAU/BR e o Datafolha (2022), 82% das edificações do país são erguidas por autoconstrução, sem acompanhamento de profissional habilitado.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0027",
-      "pagina": 23,
-      "valor": "82%",
-      "variavel": "edificações erguidas por autoconstrução",
-      "unidade_de_medida": "%",
-      "denominador": "edificações do país"
-    },
-    {
-      "claim": "Cerca de 72,5% dos domicílios urbanos brasileiros contavam com os três serviços básicos de saneamento (rede de esgoto, coleta de lixo e água encanada), segundo a PNADC 2015.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0028",
-      "pagina": 23,
-      "valor": "72,5%",
-      "variavel": "domicílios urbanos com os três serviços de saneamento",
-      "unidade_de_medida": "%",
-      "denominador": "domicílios urbanos"
-    },
-    {
-      "claim": "O estudo da ONU-Habitat de 2023 verificou que melhorias habitacionais impactam todos os 17 ODS (Objetivos de Desenvolvimento Sustentável), 9 deles de maneira direta.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0227",
-      "pagina": 90,
-      "valor": "17",
-      "variavel": "ODS impactados por melhorias habitacionais",
-      "unidade_de_medida": "ODS",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo o relatório da Habitat para a Humanidade e do IIED (2023), o investimento em moradia adequada poderia fazer o Brasil subir 14 posições no IDH (Índice de Desenvolvimento Humano).",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0262",
-      "pagina": 109,
-      "valor": "14",
-      "variavel": "posições ganhas no ranking do IDH (Brasil)",
-      "unidade_de_medida": "posições",
-      "denominador": null
-    },
-    {
-      "claim": "O IDS (Índice de Desenvolvimento Social) do bairro de Manguinhos era de 0,518, o que o colocava na 155ª posição entre os 160 bairros do Rio de Janeiro (DataRio, 2018).",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0396",
-      "pagina": 162,
-      "valor": "0,518",
-      "variavel": "IDS do bairro de Manguinhos",
-      "unidade_de_medida": "índice (0 a 1)",
-      "denominador": null
-    },
-    {
-      "claim": "O país tinha 265 mil agentes comunitários de saúde e 61 mil agentes de combate às endemias reconhecidos como profissionais de saúde pela Lei 14.536/2023.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0419",
-      "pagina": 173,
-      "valor": "265 mil",
-      "variavel": "agentes comunitários de saúde no país",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A hipótese central é que articular arquitetura e saúde por meio de melhorias habitacionais e de infraestrutura, instrumentalizadas pela ATHIS como política de saúde pública urbana, pode fornecer subsídios para uma política municipal de melhorias habitacionais.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0036",
-      "pagina": 25
-    },
-    {
-      "claim": "A obra registra que essa política de assistência habitacional tem sido chamada de “SUS da habitação”, e que sua vinculação à saúde poderia efetivá-la de forma pública, gratuita, sistêmica e continuada.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0037",
-      "pagina": 26
-    },
-    {
-      "claim": "Investimento em reestruturação urbana, qualificação das condições locais e regularização fundiária pública e gratuita configuraria esse “SUS da habitação”, nos moldes do SUS, do ensino público gratuito e da assistência jurídica gratuita.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0121",
-      "pagina": 55
-    },
-    {
-      "claim": "O Brasil não tem arquitetura, urbanismo e engenharia públicas nem “arquitetos da família”, equivalentes aos médicos da família da Estratégia Saúde da Família; a ATHIS é o instrumento que faria essa mediação direta entre população e técnicos.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0123",
-      "pagina": 55
-    },
-    {
-      "claim": "Programas habitacionais públicos de larga escala produziram deformações e lacunas: a produção arquitetônica é equiparada em custos a terraplanagem e acabamento, e a qualidade do projeto fica subordinada à legislação de licitações.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0142",
-      "pagina": 62
-    },
-    {
-      "claim": "A falta de alternativa de habitação econômica fez da autoconstrução a solução de parcela significativa da população, feita sem orientação técnica, aos fins de semana e sem garantia da posse.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0143",
-      "pagina": 62
-    },
-    {
-      "claim": "Ações de melhoria de infraestrutura e edilícia, combinadas com atuação intersetorial, repercutem na saúde e na qualidade de vida dos indivíduos — é o elo que a obra usa para justificar a inserção da ATHIS na PNPS.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0165",
-      "pagina": 69
-    },
-    {
-      "claim": "A Rede Brasileira de Habitação Saudável (RBHS), criada em 2002, é apresentada como ferramenta de operacionalização da Política Nacional de Promoção da Saúde no âmbito da habitação, com enfoque intersetorial, multidisciplinar e participativo.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0213",
-      "pagina": 85
-    },
-    {
-      "claim": "O superadensamento (mais de três pessoas por dormitório) prejudica a privacidade e a saúde mental da família, com riscos adicionais de violência sexual contra crianças e adolescentes quando todos dormem no mesmo ambiente.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0309",
-      "pagina": 130
-    },
-    {
-      "claim": "Moradias adequadas têm alcance coletivo: impactam a comunidade e podem produzir efeitos em outros setores, como a saúde pública.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0327",
-      "pagina": 137
-    },
-    {
-      "claim": "A autoconstrução sem assistência técnica produz risco de colapso estrutural e agrava condições de vida, afetando acesso à urbanidade em saúde, lazer, educação, cultura e empregabilidade.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0355",
-      "pagina": 151
-    },
-    {
-      "claim": "Em Manguinhos, foi o PAC (Programa de Aceleração do Crescimento) que ampliou o atendimento de saúde pela Estratégia Saúde da Família a todo o território, mas as obras não resolveram o déficit habitacional nem a carência de saneamento.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0394",
-      "pagina": 161
-    },
-    {
-      "claim": "A obra recusa a imagem das favelas como “tumores a serem extirpados do corpo da cidade”: elas são parte integrante da cidade, ainda que seus moradores permaneçam em vulnerabilidade constante.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0407",
-      "pagina": 166
-    },
-    {
-      "claim": "Os campos de “condições de moradia” do sistema e-SUS e do sistema próprio de Maringá não são suficientes para orientar investimentos em ATHIS: não identificam coabitação, armazenamento inadequado de água, cobertura inadequada, ausência de unidade sanitária exclusiva nem ônus de aluguel.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0418",
-      "pagina": 173
-    },
-    {
-      "claim": "O plano diretor não tem instrumentos que se aproximem da saúde e não considera o espaço como algo que interfere na saúde das pessoas; a Lei de ATHIS articulada ao plano diretor e à política de saúde seria o vínculo capaz de produzir essa mudança.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0457",
-      "pagina": 193
-    },
-    {
-      "claim": "A obra reconhece o limite do papel do sistema CAU na formulação de políticas públicas e defende multiplicar parcerias com agentes públicos; conclui que o SUS pode integrar profissionais diversos num olhar de saúde urbana e se traduzir num “SUS Urbano”.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0463",
-      "pagina": 195
-    },
-    {
-      "claim": "A própria pesquisa ressalta que são necessárias mais explorações para quantificar o alcance dessas descobertas em cidades e países específicos, o que exigiria construir indicadores de saúde ambiental que cruzem registros de saúde e dados ambientais.",
-      "unidade_id": "poletto-2023-assistencia-tecnica:u0471",
-      "pagina": 199
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A diversidade das iniciativas estudadas dificultou uma análise comparativa mais sistemática; por isso a obra adotou a postura de descrever cada experiência e identificar como ela contribui ao problema, sem compará-las entre si (u0385, u0472, p.158 e p.199).",
-    "As iniciativas foram selecionadas entre projetos fomentados pelo conselho profissional do qual a própria pesquisadora participa, o que a obra registra ao justificar o recorte (u0472, p.199).",
-    "A coleta de dados se deu por fontes secundárias, públicas e restritas — relatórios e sistematizações de terceiros —, e não por survey ou entrevistas conduzidas pela autora (u0057, u0061, p.33).",
-    "A pesquisa sobre o impacto dos 2% do orçamento dos CAU em ATHIS teve baixo índice de retorno e dados de apenas 8 unidades da federação, o que limita o dimensionamento financeiro (u0043, p.28).",
-    "Quatro CAU/UF (Amazonas, Tocantins, Mato Grosso e Espírito Santo) não foram entrevistados por falta de agenda ou de retorno, de modo que o modelo lógico se baseia em 23 dos 27 conselhos (u0345, p.143).",
-    "A obra reconhece a limitação do papel do sistema CAU na formulação de políticas públicas, que depende de parcerias com agentes estatais e de uma matriz de ações com outros setores (u0381, u0463, p.157 e p.195).",
-    "A própria autora afirma que mais estudos são necessários para quantificar o alcance dos achados em cidades e países específicos (u0471, p.199).",
-    "A natureza do documento é ambígua: a folha de rosto se apresenta como “memorial de qualificação de mestrado”, enquanto a folha de aprovação declara ser a “versão original e final” aprovada por banca (u0001, p.2; u0003, p.4)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que a obra mediu o efeito das melhorias habitacionais na saúde: os percentuais de melhora de sintomas, autoestima e segurança vêm de uma pesquisa de percepção de mudança autoaplicada pela Habitat Brasil, não de medição clínica ou epidemiológica (u0298, u0299, p.126).",
-    "Não se pode generalizar os percentuais da pesquisa de percepção (89%, 96%, 98%, 88%) para todas as famílias atendidas pelo Programa WASH: referem-se a 185 famílias entrevistadas, de um universo de 612 melhorias e 778 pessoas, sem amostra probabilística declarada (u0297, u0298, p.125-126).",
-    "Não se pode apresentar o déficit de 5,87 milhões de domicílios, a inadequação de 39,8% ou o ônus de aluguel de 3,035 milhões como achados primários da autora: são dados da Fundação João Pinheiro e do IBGE citados pela obra (u0078, u0097, u0451).",
-    "Não se pode repetir “24.893.961 milhões” como se fosse o número de domicílios inadequados: a obra grafa o valor com erro de unidade, e o número corresponde a cerca de 24,9 milhões de domicílios, não a 24,9 milhões de milhões (u0027, p.23; u0451, p.190).",
-    "Não se pode dizer que o CAU/BR executa ou formula política pública de ATHIS: a obra afirma o contrário, que o conselho atua nos vácuos da política e depende de parcerias com o Estado (u0381, u0463).",
-    "Não se pode tratar Maringá como diagnóstico habitacional concluído: em 2023 o projeto havia levantado 1.200 das 3.600 unidades previstas na área da unidade básica de saúde (u0427, u0428).",
-    "Não se pode generalizar o modelo lógico para os 27 estados: foram 23 entrevistas e quatro conselhos estaduais ficaram de fora (u0345, u0349).",
-    "Não se pode afirmar que a Lei 11.888/2008 esteja efetivada como política nacional: a obra argumenta que ela sofreu reveses e foi fragilizada pelo Minha Casa, Minha Vida, e que o déficit qualitativo segue sem política atuante (u0141, u0142, u0330).",
-    "Não se pode apresentar o “SUS Urbano” como política existente: é uma proposta conceitual defendida pela autora, não um programa em operação (u0011, u0463).",
-    "Não se pode dizer que esta pesquisa comprova redução de custos do SUS com melhorias habitacionais: não há medição de custos, apenas argumento e literatura internacional (u0471, u0233).",
-    "Não se pode usar os 25 milhões de brasileiros em moradias inadequadas como contagem produzida pela pesquisa: é uma estimativa agregada que a obra atribui à ausência de política sobre o déficit qualitativo, sem fonte numérica fechada na unidade (u0330, p.138).",
-    "Não se pode atribuir ao CAU o conjunto das 154 ações como programa vigente: elas foram levantadas nas entrevistas para servirem de base à modelagem, e as 46 ações propostas são uma reformulação (u0371, u0378).",
-    "Não se pode citar o IDS de 0,518 como indicador construído pela autora: é dado do DataRio (2018) sobre Manguinhos (u0396, p.162).",
-    "Não se pode tratar a obra como estudo de ATHIS rural ou de ATER: o escopo é urbano — assentamentos informais, favelas, melhorias sanitárias domiciliares e perímetros urbanos (u0027, u0451).",
-    "Não se pode dizer que as experiências descritas foram avaliadas pela autora em campo: elas são relidas a partir de relatórios e da vivência institucional dela, sem protocolo de avaliação próprio (u0057, u0472)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "É uma das obras mais diretamente pertinentes ao eixo ATHIS do acervo: trata a Assistência Técnica para Habitação de Interesse Social como política pública e propõe sua inserção na Política Nacional de Promoção da Saúde, reunindo o marco legal (Lei 11.888/2008, SNHIS, FNHIS, Estatuto da Cidade), o histórico do movimento ATHIS no sistema CAU e cinco experiências concretas de melhoria habitacional com assistência técnica. Serve ao acervo como fonte sobre a institucionalização da ATHIS, sobre o arranjo CAU–poder público e sobre a tese de que melhoria habitacional é prevenção em saúde. É limítrofe apenas no método: não é estudo de caso de projeto arquitetônico nem avaliação de impacto, e sim síntese documental e ensaio propositivo; seus números sobre saúde vêm de relatórios de terceiros e devem ser usados com essa ressalva."
+ "obra": "poletto-2023-assistencia-tecnica",
+ "titulo": "Estratégias de Inserção da Assistência Técnica para Habitação de Interesse Social – ATHIS – na Política Nacional de Promoção de Saúde – PNPS: Por um SUS Urbano",
+ "autoria": "Poletto, Claudia Elisa",
+ "ano": 2023,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo, Área de Concentração Urbanismo, História e Arquitetura da Cidade, Universidade Federal de Santa Catarina (UFSC), Florianópolis — mestrado (memorial de qualificação, orientação de Paolo Colosso)",
+ "doi_ou_url": null,
+ "tese": "A ATHIS (Assistência Técnica para Habitação de Interesse Social — serviço público e gratuito de arquitetura e engenharia para famílias de baixa renda, previsto na Lei federal 11.888/2008) deve ser incorporada à Política Nacional de Promoção da Saúde (PNPS) do SUS como política de saúde urbana: como a moradia precária é um determinante da saúde, melhorias habitacionais executadas com assistência técnica funcionam como prevenção primária e apontam para um “SUS Urbano”, que trate o ambiente construído como parte do cuidado.",
+ "objetivo": "Fornecer subsídios para incluir referências habitacionais e socioambientais na Política Nacional de Promoção da Saúde e para a construção de uma política municipal de melhorias habitacionais, mapeando dados e experiências que articulem ATHIS, saneamento e saúde.",
+ "metodo": "Pesquisa qualitativa de caráter exploratório e descritivo, dividida em parte teórica (revisão bibliográfica e documental sobre urbanização brasileira, direito à moradia, legislação habitacional, SUS e promoção da saúde) e parte empírica baseada em fontes secundárias públicas e restritas: relatórios de pesquisa e sistematizações de experiências em que a autora atuou (CATHIS/CAU-SC, IAB Núcleo Maringá, CAU/RS, CAU/DF, Fiocruz), sem survey próprio nem entrevistas conduzidas pela autora.",
+ "corpus_da_obra": "Documentos e relatórios de cinco frentes: (1) o relatório de pesquisa de percepção de mudança do Programa WASH da Habitat para a Humanidade Brasil (2021), que em 2021 contratou 35 parceiros para 612 melhorias habitacionais em 41 comunidades de 10 estados e entrevistou 185 famílias (778 pessoas); (2) o relatório “Modelagem lógica para estruturação programática da ATHIS”, do Protocolo de Intenções IPEA/CAU-BR nº 04/2022, com 23 entrevistas com conselhos estaduais de arquitetura (CAU/UF); (3) o instrumento de diagnóstico habitacional construído pelo IAB/Núcleo Maringá com Agentes Comunitários de Saúde (ACS) e a Fundação João Pinheiro; (4) o projeto Manguinhos/Curicica I da Fiocruz (habitação saudável e PAC Favelas); (5) os projetos “Nenhuma Casa sem Banheiro” (CAU/RS e CAU/DF) e “Construindo Dignidade” (Laguna, SC). Somam-se dados secundários do IBGE, da Fundação João Pinheiro, da OMS, da ONU-Habitat e do CAU/BR.",
+ "achados_quantitativos": [
+  {
+   "claim": "O sistema CAU (Conselho de Arquitetura e Urbanismo) investiu R$ 23 milhões em fomento à ATHIS entre 2015 e 2022, em todos os estados, dos quais cerca de R$ 4 milhões pelo Conselho Federal.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0055",
+   "pagina": 31,
+   "valor": "23 milhões",
+   "variavel": "investimento acumulado do sistema CAU em ATHIS (2015-2022)",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Transcorridos oito anos desde o início desse movimento, o CAU atingiu o patamar de R$ 23 milhões em investimentos (2015-2022) no fomento da ATHIS, distribuídos em todos os estados da Federação."
+  },
+  {
+   "claim": "O CAU/RS aportou R$ 480 mil e o governo do Rio Grande do Sul R$ 1,7 milhão no projeto Nenhuma Casa sem Banheiro, para atendimento a 300 famílias.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0432",
+   "pagina": 181,
+   "valor": "300",
+   "variavel": "famílias atendidas pelo Termo de Cooperação Nenhuma Casa sem Banheiro (RS)",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Para tanto, iniciou, em 19 de abril de 2021, junto com a Secretaria de Obras e Habitação do Rio Grande do Sul (SOP), um Termo de Cooperação para a implementação do projeto Nenhuma Casa sem Banheiro, em 30 Essa parceria entre uma autarquia federal e o poder público possibilitou o aporte de R$ 480 mil"
+  },
+  {
+   "claim": "No Distrito Federal, o projeto Nenhuma Casa sem Banheiro investiu R$ 360 mil em 35 famílias selecionadas, com os primeiros banheiros construídos em 2020.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0435",
+   "pagina": 183,
+   "valor": "35",
+   "variavel": "famílias selecionadas no Nenhuma Casa sem Banheiro (DF)",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Em parceria com a CODHAB, Companhia de Desenvolvimento Habitacional do Distrito Federal, investiu-se R$ 360 mil em 35 famílias selecionadas."
+  },
+  {
+   "claim": "O assentamento São Judas Tadeu, em Laguna (SC), tem área pouco superior a 5 hectares e mais de 100 famílias residentes; o termo de fomento previa 8 cotas de R$ 5.000,00, totalizando R$ 40.000,00 de patrocínio do CAU/SC.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0436",
+   "pagina": 184,
+   "valor": "100",
+   "variavel": "famílias residentes no assentamento São Judas Tadeu",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "O projeto base da unidade sanitária utilizado foi orçado pelo Sistema Nacional de Preços e Índices para a Construção Civil – SINAPI, desenvolvido pelo Instituto Brasileiro de Geografia e Estatística – IBGE e Caixa Econômica Federal, acrescido do sistema de tratamento individual (fossa, filtro e sumi"
+  },
+  {
+   "claim": "O projeto de Laguna creditou mais de 1.300 horas/homem de contrapartida física do patrocinado e de parceiros.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0439",
+   "pagina": 186,
+   "valor": "1300",
+   "variavel": "contrapartida física em horas/homem",
+   "unidade_de_medida": "horas/homem",
+   "denominador": null,
+   "denominador_literal": "Ao total, foram creditadas mais de 1300 horas/homem de contrapartida física do patrocinado e de outros parceiros, além da utilização da estrutura do Sindicato (como sala, internet, telefone, consumo de água e luz, remuneração de serviços contábeis e de assessoria jurídica, material de escritório, et"
+  },
+  {
+   "claim": "As intervenções sanitárias do projeto de Laguna foram feitas em 8 residências unifamiliares e impactaram diretamente 30 pessoas.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0441",
+   "pagina": 187,
+   "valor": "8",
+   "variavel": "residências unifamiliares com intervenção sanitária",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "além de desenvolver um processo de mobilização e envolvimento das As intervenções sanitárias realizadas em 08 (oito) residências unifamiliares impactaram diretamente 30 pessoas e indiretamente toda a comunidade."
+  },
+  {
+   "claim": "O pré-teste de capacitação do projeto de Maringá teve 10 ACS (Agentes Comunitários de Saúde) de 7 unidades básicas de saúde.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0422",
+   "pagina": 175,
+   "valor": "10",
+   "variavel": "ACS participantes do pré-teste",
+   "unidade_de_medida": "ACS",
+   "denominador": null,
+   "denominador_literal": "O pré-teste da capacitação ocorreu na Universidade Estadual de Maringá, a UEM, onde 10 ACS, pertencentes a 7 (sete) Unidade Básica de saúde do município, participaram."
+  },
+  {
+   "claim": "A oficina de capacitação seguinte formou mais 31 ACS e 9 arquitetos, com assessoria da Fundação João Pinheiro.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0423",
+   "pagina": 178,
+   "valor": "31",
+   "variavel": "ACS capacitados na oficina",
+   "unidade_de_medida": "ACS",
+   "denominador": null,
+   "denominador_literal": "Após o pré teste aplicado em 10 (dez) ACS, ocorreu, nos dias 11 e 14 de outubro, com a assessoria da Fundação João Pinheiro, de forma virtual, a oficina de capacitação de mais 31 (trinta e um) ACS e 9 (nove) arquitetos, cumprindo as metas “Capacitar profissionais multiplicadores para aplicação do in"
+  },
+  {
+   "claim": "A unidade básica de saúde escolhida para o diagnóstico habitacional de Maringá atende 3.600 domicílios.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0427",
+   "pagina": 179,
+   "valor": "3600",
+   "variavel": "domicílios na área da UBS selecionada",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "A unidade escolhida contém 3600 (três Metrópoles Núcleo UEM/Maringá , tendo como apoio direto à nota o CAU/BR, o CAU/PR, o Movimento Social Popular em Defesa da Regularização do Conjunto Santa Rosa de Iguatemi, Movimento Pelos Direitos do Distrito de Iguatemi e Jardim São Domingos e Movimento Pelos "
+  },
+  {
+   "claim": "Até 2023 o projeto de Maringá havia levantado 1.200 unidades habitacionais das 3.600 previstas na área da UBS.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0428",
+   "pagina": 180,
+   "valor": "1200",
+   "variavel": "unidades habitacionais levantadas em 2023",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "mil e seiscentos) domicílios, sendo possível levantar, no decorrer de 2023, 1200 (uma mil e duzentas) unidades habitacionais."
+  },
+  {
+   "claim": "O projeto de construção do instrumento de diagnóstico habitacional de Maringá teve aporte total de R$ 187.620,00, sendo R$ 150.000,00 aplicados pelo CAU/BR.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0412",
+   "pagina": 168,
+   "valor": "187.620",
+   "variavel": "aporte total de recursos do projeto",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "conhecer a realidade local para aplicar recursos públicos em ATHIS” contou com um aporte de recursos no total de R$ 187.620.00 (cento e oitenta e sete mil, seiscentos e vinte reais), sendo aplicado pelo CAU/BR o valor de R$ 150.000,00 (cento e cinquenta mil reais)."
+  },
+  {
+   "claim": "Foram realizados 23 encontros/entrevistas com os CAU/UF entre 29/11/2022 e 14/12/2022; quatro conselhos (AM, TO, MT e ES) não foram entrevistados.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0345",
+   "pagina": 143,
+   "valor": "23",
+   "variavel": "encontros com os CAU/UF realizados",
+   "unidade_de_medida": "entrevistas",
+   "denominador": "27 CAU/UF existentes",
+   "denominador_literal": "Desse modo, na frente das entrevistas foram realizados 23 encontros com os CAU/UF no período de 29/11/2022 a 14/12/2022, não sendo possível realizar a entrevista com quatro CAU/UF: CAU/AM, CAU/TO, CAU/MT e CAU/ES."
+  },
+  {
+   "claim": "O modelo lógico da ATHIS construído com o IPEA identificou 145 fatores de contexto favoráveis e 153 desfavoráveis nas entrevistas com os CAU/UF.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0363",
+   "pagina": 153,
+   "valor": "145",
+   "variavel": "fatores de contexto favoráveis identificados",
+   "unidade_de_medida": "fatores",
+   "denominador": null,
+   "denominador_literal": "O panorama de fatores de contexto identificados a partir das entrevistas com os CAU/UF foi de 145 fatores de contexto favoráveis e 153 fatores de contexto desfavoráveis."
+  },
+  {
+   "claim": "Foram levantadas 154 ações de ATHIS já desenvolvidas pelos CAU/UF.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0371",
+   "pagina": 154,
+   "valor": "154",
+   "variavel": "ações de ATHIS desenvolvidas pelos CAU/UF",
+   "unidade_de_medida": "ações",
+   "denominador": null,
+   "denominador_literal": "Estrutura curricular do ensino superior e extensão universitária transformados e adaptados à realidade das precariedades habitacionais e do ambiente construído, garantindo a formação de profissionais de arquitetura e urbanismo comprometidos e suficientes para a A partir das três fontes de informação"
+  },
+  {
+   "claim": "A modelagem programática propôs 46 ações para o CAU/BR: 33 derivadas das 154 levantadas e 13 novas.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0378",
+   "pagina": 156,
+   "valor": "46",
+   "variavel": "ações propostas na Modelagem Programática",
+   "unidade_de_medida": "ações",
+   "denominador": null,
+   "denominador_literal": "A partir da avaliação estratégica das 154 ações levantadas junto aos CAU/UF e organizadas na modelagem lógica já apresentada, foram propostas e serão apresentadas a seguir 46 ações para a Modelagem Programática do CAU/BR, sendo 33 delas advindas do grupo de 154 ações e outras 13 ações novas proposta"
+  },
+  {
+   "claim": "A pesquisa de percepção de mudança analisou o perfil socioeconômico de 185 famílias atendidas pelo Programa WASH.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0298",
+   "pagina": 126,
+   "valor": "185",
+   "variavel": "famílias no perfil socioeconômico",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Nessa pesquisa de percepção de mudança, buscou-se explicitar a correlação entre habitação e saúde, coletar e sistematizar dados a partir da percepção de mudança das famílias atendidas com as melhorias habitacionais, considerando aspectos relacionados à: salubridade do ambiente, saúde dos membros da "
+  },
+  {
+   "claim": "Entre as famílias atendidas, 50% tinham um ou mais membros com problemas respiratórios (rinite, sinusite, asma, bronquite) e 89% delas relataram melhora dos sintomas após as melhorias.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0299",
+   "pagina": 126,
+   "valor": "89%",
+   "variavel": "famílias com melhora dos sintomas respiratórios após as intervenções",
+   "unidade_de_medida": "%",
+   "denominador": "famílias com membros com problemas respiratórios",
+   "denominador_literal": "Entre os indicadores apontados, 50% das famílias atendidas afirmaram ter um ou mais membros com problemas respiratórios como rinite, sinusite, asma, bronquite, entre outros, e que, após a realização das melhorias, 89% delas disseram haver melhoras nos sintomas das doenças."
+  },
+  {
+   "claim": "Das 185 famílias, 80% eram chefiadas por mulheres e, dessas, 43% eram famílias de mãe solo (mãe e filhos).",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0301",
+   "pagina": 126,
+   "valor": "80%",
+   "variavel": "famílias chefiadas por mulheres",
+   "unidade_de_medida": "%",
+   "denominador": "185 famílias pesquisadas",
+   "denominador_literal": "Das 185 famílias, 80% são chefiadas por mulheres, sendo que 43% dessas famílias são compostas exclusivamente pela figura materna e seus filhos, ou seja, famílias com mãe solo."
+  },
+  {
+   "claim": "As 185 famílias pesquisadas somavam 778 pessoas beneficiadas, das quais 55% eram crianças, adolescentes e idosos.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0304",
+   "pagina": 128,
+   "valor": "778",
+   "variavel": "pessoas beneficiadas nas famílias pesquisadas",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "Das 185 famílias pesquisadas, totalizando 778 pessoas beneficiadas, 55% são crianças, adolescentes e idosos, ou seja, mais da metade das pessoas atendidas estão no considerado grupo de vulnerabilidade social."
+  },
+  {
+   "claim": "Nas famílias entrevistadas, 94% declararam renda entre 0 e 2 salários mínimos, sendo 59% com renda de até 1 salário mínimo.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0305",
+   "pagina": 128,
+   "valor": "94%",
+   "variavel": "famílias com renda de 0 a 2 salários mínimos",
+   "unidade_de_medida": "%",
+   "denominador": "famílias entrevistadas",
+   "denominador_literal": "Considerando o perfil das famílias entrevistadas, 94% delas declararam ter renda entre 0 e 2 salários mínimos, sendo o mais predominante a renda de até 1 salário (59%)."
+  },
+  {
+   "claim": "Em 75% dos casos o responsável familiar estava no mercado informal, desempregado ou sem renda própria.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0306",
+   "pagina": 129,
+   "valor": "75%",
+   "variavel": "responsáveis familiares em informalidade, desemprego ou sem renda própria",
+   "unidade_de_medida": "%",
+   "denominador": "responsáveis familiares pesquisados",
+   "denominador_literal": "Sobre a situação do vínculo empregatício, 75% dos responsáveis familiares estão inseridos no mercado informal, estão desempregados ou não possuem renda própria, apenas renda proveniente de outro membro da família ou de programas governamentais."
+  },
+  {
+   "claim": "Dos responsáveis familiares, 58% estavam na faixa de baixa escolaridade (8% não alfabetizados e 50% com ensino fundamental incompleto) e apenas 1% concluiu o ensino superior.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0308",
+   "pagina": 130,
+   "valor": "58%",
+   "variavel": "responsáveis familiares com baixa escolaridade",
+   "unidade_de_medida": "%",
+   "denominador": "responsáveis familiares pesquisados",
+   "denominador_literal": "alfabetizados e 50% declararam ter o Ensino Fundamental Incompleto, ou seja 58% dos responsáveis familiares estão inseridos na faixa classificada como baixa escolaridade."
+  },
+  {
+   "claim": "Das 185 famílias, 160 receberam melhoria de banheiro, 136 receberam abertura ou troca de porta/janela e 81 foram contempladas com as duas intervenções.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0313",
+   "pagina": 132,
+   "valor": "160",
+   "variavel": "famílias que receberam melhoria de banheiro",
+   "unidade_de_medida": "famílias",
+   "denominador": "185 famílias",
+   "denominador_literal": "Do total das 185 famílias, 160 receberam melhoria de banheiro e 136 de abertura e/ou troca de porta ou janela, sendo que 81 famílias foram contempladas com ambas as melhorias, Os responsáveis pelas famílias pesquisadas avaliaram como era o ambiente da sua casa antes e depois das intervenções realiza"
+  },
+  {
+   "claim": "A pesquisa registra que 88% das famílias declararam que as intervenções contribuíram para prevenir a Covid-19.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0319",
+   "pagina": 135,
+   "valor": "88%",
+   "variavel": "famílias que atribuíram prevenção da Covid-19 às intervenções",
+   "unidade_de_medida": "%",
+   "denominador": "famílias entrevistadas",
+   "denominador_literal": "Em relação à contaminação da Covid-19, a pesquisa demonstrou que 88% das famílias atendidas declararam que as intervenções realizadas em suas moradias contribuíram para a prevenção da doença."
+  },
+  {
+   "claim": "Nas 160 famílias com melhoria de banheiro, a nota predominante antes da intervenção foi 0 (58%) e, depois, 5 (88%).",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0322",
+   "pagina": 135,
+   "valor": "58%",
+   "variavel": "famílias que deram nota 0 ao banheiro antes das intervenções",
+   "unidade_de_medida": "%",
+   "denominador": "160 famílias com melhoria de banheiro",
+   "denominador_literal": "A nota predominante antes das intervenções foi 0 (58%) e depois das intervenções foi 5 (88%)."
+  },
+  {
+   "claim": "Das 51 famílias que receberam reservatório de água, 96% declararam que o abastecimento melhorou.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0323",
+   "pagina": 136,
+   "valor": "96%",
+   "variavel": "famílias com abastecimento melhorado após instalação de reservatório",
+   "unidade_de_medida": "%",
+   "denominador": "51 famílias que receberam reservatório",
+   "denominador_literal": "exemplo barras de apoio ou piso antiderrapante para oferecer maior segurança de uso a todos Das 51 famílias pesquisadas que receberam reservatório de água em suas casas, 96% declararam que o abastecimento ficou melhor."
+  },
+  {
+   "claim": "Em 2021 foram feitas melhorias em casas de 20 famílias com crianças com microcefalia por Zika, o que corresponde a 21% das famílias priorizadas no Programa WASH; entre 2015 e 2018 o Ministério da Saúde notificou 17.041 casos possivelmente ligados ao Zika.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0324",
+   "pagina": 136,
+   "valor": "20",
+   "variavel": "famílias com crianças com microcefalia atendidas em 2021",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Em 2021 foram realizadas melhorias nas casas de 20 famílias com crianças portadoras de microcefalia devido à contaminação com o Zika vírus, o que significa 21% das famílias priorizadas no Programa WASH."
+  },
+  {
+   "claim": "Das 38 famílias com membros com deficiência ou mobilidade reduzida, 95% declararam melhora na acessibilidade da casa e 94% dos pesquisados disseram que a casa ficou mais segura.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0325",
+   "pagina": 137,
+   "valor": "38",
+   "variavel": "famílias com membros com deficiência ou mobilidade reduzida",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Das 38 famílias que têm membros com deficiência ou mobilidade reduzida, 95% declararam que as intervenções realizadas melhoraram a acessibilidade da casa e 87% De acordo com o estudo, 94% dos pesquisados declararam que sua casa ficou mais segura depois das intervenções realizadas e 86% atribuíram no"
+  },
+  {
+   "claim": "O Brasil tem cerca de 25 milhões de brasileiros vivendo ou sobrevivendo em moradias inadequadas, sem política pública atuante sobre esse déficit qualitativo, segundo a obra.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0330",
+   "pagina": 138,
+   "valor": "25 milhões",
+   "variavel": "brasileiros em moradias inadequadas",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "O Brasil não tem políticas públicas atuantes no déficit qualitativo, que atinge aproximadamente 25 milhões de brasileiros, que vivem ou sobrevivem em moradias inadequadas."
+  },
+  {
+   "claim": "No estudo da Fiocruz em Curicica I (Rio de Janeiro), a renda média das famílias era de R$ 564,00 e 62,31% das moradias tinham abastecimento de água inadequado (intermitente ou com falta de horas ao longo do dia).",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0402",
+   "pagina": 165,
+   "valor": "62,31%",
+   "variavel": "moradias com abastecimento de água inadequado",
+   "unidade_de_medida": "%",
+   "denominador": "moradias avaliadas em Curicica I",
+   "denominador_literal": "62,31% das moradias têm abastecimento de água inadequado (abastecimento intermitente ou falta pelo menos algumas horas ao longo do dia) e 46,46% contam com abastecimento de água e esgotamento irregular."
+  },
+  {
+   "claim": "Apenas 9,63% das famílias avaliadas nos territórios afirmaram ter realizado alguma obra em casa nos últimos 2 anos.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0403",
+   "pagina": 165,
+   "valor": "9,63%",
+   "variavel": "famílias que realizaram obra nos últimos 2 anos",
+   "unidade_de_medida": "%",
+   "denominador": "famílias entrevistadas",
+   "denominador_literal": "Por sua vez, em relação a reformas e melhorias habitacionais: dentre os territórios avaliados, apenas 9,63% das famílias afirmou ter realizado alguma obra em casa nos últimos 2 anos."
+  },
+  {
+   "claim": "Dos 995 respondentes, apenas 4 (0,4%) fizeram projeto com arquiteto e 769 (77,29%) não fizeram qualquer tipo de projeto para a obra.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0404",
+   "pagina": 166,
+   "valor": "995",
+   "variavel": "respondentes da pesquisa de reformas",
+   "unidade_de_medida": "respondentes",
+   "denominador": null,
+   "denominador_literal": "de realizar?”, as respostas predominantes foram “conserto” (41,52%), seguido por A respeito do planejamento das obras, dos 995 respondentes, 77 fizeram projetos sozinhos no papel (7,74%) e apenas 4 (0,4%) fizeram projeto com arquiteto, sendo que 769 famílias (77,29%) não fizeram qualquer tipo de pro"
+  },
+  {
+   "claim": "O déficit habitacional brasileiro passou de 5,65 milhões de domicílios em 2016 para 5,87 milhões em 2019 (8% do total), e 79% dessas famílias são de baixa renda (Fundação João Pinheiro).",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0078",
+   "pagina": 38,
+   "valor": "5,87 milhões",
+   "variavel": "déficit habitacional em 2019",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "No entanto, essa transição foi marcada pela falta de planejamento urbano e pela ausência de políticas habitacionais adequadas, o que gerou a formação de favelas e a precarização da De acordo com a Fundação João Pinheiro (2020), o déficit habitacional é crescente no Brasil: de 5,65 milhões em 2016 au"
+  },
+  {
+   "claim": "A inadequação de domicílios urbanos atinge 39,8% dos domicílios particulares permanentes duráveis urbanos do país e supera o déficit habitacional (Fundação João Pinheiro, 2020).",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0451",
+   "pagina": 190,
+   "valor": "39,8%",
+   "variavel": "inadequação de domicílios urbanos",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios particulares permanentes duráveis urbanos",
+   "denominador_literal": "No Brasil, de acordo com a Fundação João Pinheiro (2020), a inadequação de domicílios urbanos, compostos por moradias sem acesso à infraestrutura urbana adequada, inadequação edilícia e inadequação fundiária, está estimada em 24.893.961 milhões, o equivalente a 39,8% dos domicílios particulares perm"
+  },
+  {
+   "claim": "O ônus excessivo com aluguel urbano passou de 2,814 milhões de domicílios em 2016 para 3,035 milhões em 2019, e 62% desses domicílios tinham mulher como pessoa de referência.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0097",
+   "pagina": 46,
+   "valor": "3,035 milhões",
+   "variavel": "domicílios com ônus excessivo de aluguel em 2019",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Salta de 2,814 milhões de domicílios, em 2016, para 3,035 milhões de domicílios, em 2019, quando é crescente a participação das mulheres como responsáveis por domicílios: de 1,588 milhão (56%) em 2016, para 1,887 milhão (62%)"
+  },
+  {
+   "claim": "Segundo o CAU/BR e o Datafolha (2022), 82% das edificações do país são erguidas por autoconstrução, sem acompanhamento de profissional habilitado.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0027",
+   "pagina": 23,
+   "valor": "82%",
+   "variavel": "edificações erguidas por autoconstrução",
+   "unidade_de_medida": "%",
+   "denominador": "edificações do país",
+   "denominador_literal": "Estima-se que cerca de 1,8 bilhão de pessoas, ou seja, mais de 20% da população mundial, carece de moradia adequada (UN-Habitat, 2020) e que, no Brasil, de acordo com a Fundação João Pinheiro (Fundação João Pinheiro, 2019), a inadequação de domicílios urbanos está estimada em 24.893.961 milhões, o e"
+  },
+  {
+   "claim": "Cerca de 72,5% dos domicílios urbanos brasileiros contavam com os três serviços básicos de saneamento (rede de esgoto, coleta de lixo e água encanada), segundo a PNADC 2015.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0028",
+   "pagina": 23,
+   "valor": "72,5%",
+   "variavel": "domicílios urbanos com os três serviços de saneamento",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios urbanos",
+   "denominador_literal": "Segundo a PNADC 2015 (IBGE, 2015), cerca de 72,5% dos domicílios urbanos do país contavam com os três serviços básicos de saneamento: conexão à rede de esgoto, coleta de lixo e água encanada e que, aproximadamente, 18,7 milhões de domicílios urbanos não contavam A saúde pública, no espaço das favela"
+  },
+  {
+   "claim": "O estudo da ONU-Habitat de 2023 verificou que melhorias habitacionais impactam todos os 17 ODS (Objetivos de Desenvolvimento Sustentável), 9 deles de maneira direta.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0227",
+   "pagina": 90,
+   "valor": "17",
+   "variavel": "ODS impactados por melhorias habitacionais",
+   "unidade_de_medida": "ODS",
+   "denominador": null,
+   "denominador_literal": "Verificou-se que ações de melhorias habitacionais, elencadas a partir da estruturação programática impactam todos os 17 ODS, 9 deles de maneira direta e outros 8 de maneira indireta, havendo 26 indicadores brasileiros funcionais à avaliação de melhorias habitacionais, Além da análise quanto aos poss"
+  },
+  {
+   "claim": "Segundo o relatório da Habitat para a Humanidade e do IIED (2023), o investimento em moradia adequada poderia fazer o Brasil subir 14 posições no IDH (Índice de Desenvolvimento Humano).",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0262",
+   "pagina": 109,
+   "valor": "14",
+   "variavel": "posições ganhas no ranking do IDH (Brasil)",
+   "unidade_de_medida": "posições",
+   "denominador": null,
+   "denominador_literal": "No Brasil, por exemplo, seria possível subir 14 posições no IDH (Índice de Desenvolvimento Humano)32."
+  },
+  {
+   "claim": "O IDS (Índice de Desenvolvimento Social) do bairro de Manguinhos era de 0,518, o que o colocava na 155ª posição entre os 160 bairros do Rio de Janeiro (DataRio, 2018).",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0396",
+   "pagina": 162,
+   "valor": "0,518",
+   "variavel": "IDS do bairro de Manguinhos",
+   "unidade_de_medida": "índice (0 a 1)",
+   "denominador": null,
+   "denominador_literal": "O Índice de Desenvolvimento Social (IDS) da Área de Planejamento (AP) em 2010, onde o bairro de Manguinhos se situa, era de 0,571 e sintetiza a situação local, assim como o IDS do bairro de Manguinhos de 0,518 (DATA RIO, 2018)."
+  },
+  {
+   "claim": "O país tinha 265 mil agentes comunitários de saúde e 61 mil agentes de combate às endemias reconhecidos como profissionais de saúde pela Lei 14.536/2023.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0419",
+   "pagina": 173,
+   "valor": "265 mil",
+   "variavel": "agentes comunitários de saúde no país",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "No país, são 265 mil agentes comunitários, que atuam no campo da Saúde da Família, na prevenção de doenças e na promoção da saúde em ações domiciliares, comunitárias, individuais e coletivas."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A hipótese central é que articular arquitetura e saúde por meio de melhorias habitacionais e de infraestrutura, instrumentalizadas pela ATHIS como política de saúde pública urbana, pode fornecer subsídios para uma política municipal de melhorias habitacionais.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0036",
+   "pagina": 25
+  },
+  {
+   "claim": "A obra registra que essa política de assistência habitacional tem sido chamada de “SUS da habitação”, e que sua vinculação à saúde poderia efetivá-la de forma pública, gratuita, sistêmica e continuada.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0037",
+   "pagina": 26
+  },
+  {
+   "claim": "Investimento em reestruturação urbana, qualificação das condições locais e regularização fundiária pública e gratuita configuraria esse “SUS da habitação”, nos moldes do SUS, do ensino público gratuito e da assistência jurídica gratuita.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0121",
+   "pagina": 55
+  },
+  {
+   "claim": "O Brasil não tem arquitetura, urbanismo e engenharia públicas nem “arquitetos da família”, equivalentes aos médicos da família da Estratégia Saúde da Família; a ATHIS é o instrumento que faria essa mediação direta entre população e técnicos.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0123",
+   "pagina": 55
+  },
+  {
+   "claim": "Programas habitacionais públicos de larga escala produziram deformações e lacunas: a produção arquitetônica é equiparada em custos a terraplanagem e acabamento, e a qualidade do projeto fica subordinada à legislação de licitações.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0142",
+   "pagina": 62
+  },
+  {
+   "claim": "A falta de alternativa de habitação econômica fez da autoconstrução a solução de parcela significativa da população, feita sem orientação técnica, aos fins de semana e sem garantia da posse.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0143",
+   "pagina": 62
+  },
+  {
+   "claim": "Ações de melhoria de infraestrutura e edilícia, combinadas com atuação intersetorial, repercutem na saúde e na qualidade de vida dos indivíduos — é o elo que a obra usa para justificar a inserção da ATHIS na PNPS.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0165",
+   "pagina": 69
+  },
+  {
+   "claim": "A Rede Brasileira de Habitação Saudável (RBHS), criada em 2002, é apresentada como ferramenta de operacionalização da Política Nacional de Promoção da Saúde no âmbito da habitação, com enfoque intersetorial, multidisciplinar e participativo.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0213",
+   "pagina": 85
+  },
+  {
+   "claim": "O superadensamento (mais de três pessoas por dormitório) prejudica a privacidade e a saúde mental da família, com riscos adicionais de violência sexual contra crianças e adolescentes quando todos dormem no mesmo ambiente.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0309",
+   "pagina": 130
+  },
+  {
+   "claim": "Moradias adequadas têm alcance coletivo: impactam a comunidade e podem produzir efeitos em outros setores, como a saúde pública.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0327",
+   "pagina": 137
+  },
+  {
+   "claim": "A autoconstrução sem assistência técnica produz risco de colapso estrutural e agrava condições de vida, afetando acesso à urbanidade em saúde, lazer, educação, cultura e empregabilidade.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0355",
+   "pagina": 151
+  },
+  {
+   "claim": "Em Manguinhos, foi o PAC (Programa de Aceleração do Crescimento) que ampliou o atendimento de saúde pela Estratégia Saúde da Família a todo o território, mas as obras não resolveram o déficit habitacional nem a carência de saneamento.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0394",
+   "pagina": 161
+  },
+  {
+   "claim": "A obra recusa a imagem das favelas como “tumores a serem extirpados do corpo da cidade”: elas são parte integrante da cidade, ainda que seus moradores permaneçam em vulnerabilidade constante.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0407",
+   "pagina": 166
+  },
+  {
+   "claim": "Os campos de “condições de moradia” do sistema e-SUS e do sistema próprio de Maringá não são suficientes para orientar investimentos em ATHIS: não identificam coabitação, armazenamento inadequado de água, cobertura inadequada, ausência de unidade sanitária exclusiva nem ônus de aluguel.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0418",
+   "pagina": 173
+  },
+  {
+   "claim": "O plano diretor não tem instrumentos que se aproximem da saúde e não considera o espaço como algo que interfere na saúde das pessoas; a Lei de ATHIS articulada ao plano diretor e à política de saúde seria o vínculo capaz de produzir essa mudança.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0457",
+   "pagina": 193
+  },
+  {
+   "claim": "A obra reconhece o limite do papel do sistema CAU na formulação de políticas públicas e defende multiplicar parcerias com agentes públicos; conclui que o SUS pode integrar profissionais diversos num olhar de saúde urbana e se traduzir num “SUS Urbano”.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0463",
+   "pagina": 195
+  },
+  {
+   "claim": "A própria pesquisa ressalta que são necessárias mais explorações para quantificar o alcance dessas descobertas em cidades e países específicos, o que exigiria construir indicadores de saúde ambiental que cruzem registros de saúde e dados ambientais.",
+   "unidade_id": "poletto-2023-assistencia-tecnica:u0471",
+   "pagina": 199
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A diversidade das iniciativas estudadas dificultou uma análise comparativa mais sistemática; por isso a obra adotou a postura de descrever cada experiência e identificar como ela contribui ao problema, sem compará-las entre si (u0385, u0472, p.158 e p.199).",
+  "As iniciativas foram selecionadas entre projetos fomentados pelo conselho profissional do qual a própria pesquisadora participa, o que a obra registra ao justificar o recorte (u0472, p.199).",
+  "A coleta de dados se deu por fontes secundárias, públicas e restritas — relatórios e sistematizações de terceiros —, e não por survey ou entrevistas conduzidas pela autora (u0057, u0061, p.33).",
+  "A pesquisa sobre o impacto dos 2% do orçamento dos CAU em ATHIS teve baixo índice de retorno e dados de apenas 8 unidades da federação, o que limita o dimensionamento financeiro (u0043, p.28).",
+  "Quatro CAU/UF (Amazonas, Tocantins, Mato Grosso e Espírito Santo) não foram entrevistados por falta de agenda ou de retorno, de modo que o modelo lógico se baseia em 23 dos 27 conselhos (u0345, p.143).",
+  "A obra reconhece a limitação do papel do sistema CAU na formulação de políticas públicas, que depende de parcerias com agentes estatais e de uma matriz de ações com outros setores (u0381, u0463, p.157 e p.195).",
+  "A própria autora afirma que mais estudos são necessários para quantificar o alcance dos achados em cidades e países específicos (u0471, p.199).",
+  "A natureza do documento é ambígua: a folha de rosto se apresenta como “memorial de qualificação de mestrado”, enquanto a folha de aprovação declara ser a “versão original e final” aprovada por banca (u0001, p.2; u0003, p.4)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que a obra mediu o efeito das melhorias habitacionais na saúde: os percentuais de melhora de sintomas, autoestima e segurança vêm de uma pesquisa de percepção de mudança autoaplicada pela Habitat Brasil, não de medição clínica ou epidemiológica (u0298, u0299, p.126).",
+  "Não se pode generalizar os percentuais da pesquisa de percepção (89%, 96%, 98%, 88%) para todas as famílias atendidas pelo Programa WASH: referem-se a 185 famílias entrevistadas, de um universo de 612 melhorias e 778 pessoas, sem amostra probabilística declarada (u0297, u0298, p.125-126).",
+  "Não se pode apresentar o déficit de 5,87 milhões de domicílios, a inadequação de 39,8% ou o ônus de aluguel de 3,035 milhões como achados primários da autora: são dados da Fundação João Pinheiro e do IBGE citados pela obra (u0078, u0097, u0451).",
+  "Não se pode repetir “24.893.961 milhões” como se fosse o número de domicílios inadequados: a obra grafa o valor com erro de unidade, e o número corresponde a cerca de 24,9 milhões de domicílios, não a 24,9 milhões de milhões (u0027, p.23; u0451, p.190).",
+  "Não se pode dizer que o CAU/BR executa ou formula política pública de ATHIS: a obra afirma o contrário, que o conselho atua nos vácuos da política e depende de parcerias com o Estado (u0381, u0463).",
+  "Não se pode tratar Maringá como diagnóstico habitacional concluído: em 2023 o projeto havia levantado 1.200 das 3.600 unidades previstas na área da unidade básica de saúde (u0427, u0428).",
+  "Não se pode generalizar o modelo lógico para os 27 estados: foram 23 entrevistas e quatro conselhos estaduais ficaram de fora (u0345, u0349).",
+  "Não se pode afirmar que a Lei 11.888/2008 esteja efetivada como política nacional: a obra argumenta que ela sofreu reveses e foi fragilizada pelo Minha Casa, Minha Vida, e que o déficit qualitativo segue sem política atuante (u0141, u0142, u0330).",
+  "Não se pode apresentar o “SUS Urbano” como política existente: é uma proposta conceitual defendida pela autora, não um programa em operação (u0011, u0463).",
+  "Não se pode dizer que esta pesquisa comprova redução de custos do SUS com melhorias habitacionais: não há medição de custos, apenas argumento e literatura internacional (u0471, u0233).",
+  "Não se pode usar os 25 milhões de brasileiros em moradias inadequadas como contagem produzida pela pesquisa: é uma estimativa agregada que a obra atribui à ausência de política sobre o déficit qualitativo, sem fonte numérica fechada na unidade (u0330, p.138).",
+  "Não se pode atribuir ao CAU o conjunto das 154 ações como programa vigente: elas foram levantadas nas entrevistas para servirem de base à modelagem, e as 46 ações propostas são uma reformulação (u0371, u0378).",
+  "Não se pode citar o IDS de 0,518 como indicador construído pela autora: é dado do DataRio (2018) sobre Manguinhos (u0396, p.162).",
+  "Não se pode tratar a obra como estudo de ATHIS rural ou de ATER: o escopo é urbano — assentamentos informais, favelas, melhorias sanitárias domiciliares e perímetros urbanos (u0027, u0451).",
+  "Não se pode dizer que as experiências descritas foram avaliadas pela autora em campo: elas são relidas a partir de relatórios e da vivência institucional dela, sem protocolo de avaliação próprio (u0057, u0472)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É uma das obras mais diretamente pertinentes ao eixo ATHIS do acervo: trata a Assistência Técnica para Habitação de Interesse Social como política pública e propõe sua inserção na Política Nacional de Promoção da Saúde, reunindo o marco legal (Lei 11.888/2008, SNHIS, FNHIS, Estatuto da Cidade), o histórico do movimento ATHIS no sistema CAU e cinco experiências concretas de melhoria habitacional com assistência técnica. Serve ao acervo como fonte sobre a institucionalização da ATHIS, sobre o arranjo CAU–poder público e sobre a tese de que melhoria habitacional é prevenção em saúde. É limítrofe apenas no método: não é estudo de caso de projeto arquitetônico nem avaliação de impacto, e sim síntese documental e ensaio propositivo; seus números sobre saúde vêm de relatórios de terceiros e devem ser usados com essa ressalva."
+ }
 }

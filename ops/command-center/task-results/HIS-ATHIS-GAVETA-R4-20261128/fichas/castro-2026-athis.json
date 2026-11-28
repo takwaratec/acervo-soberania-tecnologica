@@ -1,369 +1,393 @@
 {
-  "obra": "castro-2026-athis",
-  "titulo": "ATHIS em quatro dimensões: construção e aplicação de um referencial analítico à política habitacional de Campinas/SP",
-  "autoria": "Castro, Valdinei de Souza",
-  "ano": 2026,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo (PósARQ) da Universidade Federal de Santa Catarina (UFSC), Florianópolis/SC",
-  "doi_ou_url": null,
-  "tese": "A ATHIS — Assistência Técnica em Habitação de Interesse Social, o serviço público e gratuito de arquitetos e engenheiros para famílias de baixa renda instituído pela Lei Federal 11.888/2008 — só se efetiva como política pública quando quatro dimensões (técnica, social, formativa e institucional) atuam de forma articulada; em Campinas/SP existem capacidades institucionais e experiência consolidada em regularização fundiária, mas a assistência técnica voltada à qualificação das moradias permanece fragmentada, sem regulamentação e sem programa permanente.",
-  "objetivo": "Examinar a implementação da ATHIS a partir de quatro dimensões (técnica, social, formativa e institucional) e compreender como elas se manifestam na política habitacional do município de Campinas/SP, identificando limites, potencialidades e oportunidades de fortalecimento.",
-  "metodo": "Pesquisa aplicada, de abordagem qualitativa, com caráter exploratório e analítico, organizada em dois eixos. (i) Revisão Integrativa da Literatura (RIL) pelo método de seis etapas de Botelho, Cunha e Macedo (2011), em Portal de Periódicos da CAPES, Google Scholar, BDTD/IBICT e repositórios de programas de residência técnica, com a string (\"ATHIS\" AND \"habitação\"): de 711 resultados chegou-se a 39 artigos de 2021-2025, lidos integralmente, dos quais emergiram indutivamente quatro formas de atuação e quatro dimensões analíticas. (ii) Estudo de caso documental de Campinas/SP, analisado desde 1993 (criação da Secretaria Municipal de Habitação), com interpretação das evidências por quatro categorias: formas de manifestação, limites, potencialidades e oportunidades.",
-  "corpus_da_obra": "39 artigos científicos publicados entre 2021 e 2025 (Portfólio Bibliográfico Selecionado da RIL). Para Campinas: Plano Diretor Estratégico (Lei Complementar 189/2018), Lei Municipal 13.886/2010 (marco local da ATHIS), PROMORE (Lei 11.316/2002, alterada pela Lei 12.858/2007), FUNDAP (Lei 4.985/1980, alterada pela Lei 14.609/2013), Plano Municipal de Habitação (2011), legislação do Conselho Municipal de Habitação (Leis 11.464/2003 e 16.473/2023), dados do Departamento de Regularização Fundiária (DRF/SEHAB) e do Portal da REURB, além de informações sobre PAC, PMCMV, PMCMV-FAR e Auxílio Moradia Emergencial. Não inclui entrevistas nem observação de campo registrada como dado.",
-  "achados_quantitativos": [
-    {
-      "claim": "O déficit habitacional brasileiro é superior a 5,9 milhões de domicílios, segundo a Fundação João Pinheiro, com concentração na Região Sudeste e o maior contingente absoluto no Estado de São Paulo.",
-      "unidade_id": "castro-2026-athis:u0019",
-      "pagina": 19,
-      "valor": "5,9 milhões",
-      "variavel": "déficit habitacional total no Brasil",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "A Região Sudeste concentra mais de 2,3 milhões de domicílios do déficit habitacional brasileiro.",
-      "unidade_id": "castro-2026-athis:u0019",
-      "pagina": 19,
-      "valor": "2,3 milhões",
-      "variavel": "déficit habitacional da Região Sudeste",
-      "unidade_de_medida": "domicílios",
-      "denominador": "déficit habitacional total do Brasil"
-    },
-    {
-      "claim": "Apenas 26 entes federativos possuem legislação local sobre ATHIS, segundo o Mapa de ATHIS mantido pelo Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR).",
-      "unidade_id": "castro-2026-athis:u0031",
-      "pagina": 26,
-      "valor": "26",
-      "variavel": "entes federativos com legislação local de ATHIS",
-      "unidade_de_medida": "entes federativos",
-      "denominador": null
-    },
-    {
-      "claim": "Dos 26 entes federativos com legislação de ATHIS, 14 (53,8%) estão na Região Sudeste, sobretudo em São Paulo e Minas Gerais.",
-      "unidade_id": "castro-2026-athis:u0031",
-      "pagina": 26,
-      "valor": "14",
-      "variavel": "entes federativos com legislação de ATHIS na Região Sudeste",
-      "unidade_de_medida": "entes federativos",
-      "denominador": "26 entes federativos com legislação de ATHIS mapeados no Mapa de ATHIS (CAU/BR) — 53,8%"
-    },
-    {
-      "claim": "A busca bibliográfica inicial da revisão integrativa filtrou 711 resultados.",
-      "unidade_id": "castro-2026-athis:u0039",
-      "pagina": 29,
-      "valor": "711",
-      "variavel": "resultados inicialmente filtrados na busca bibliográfica",
-      "unidade_de_medida": "resultados",
-      "denominador": null
-    },
-    {
-      "claim": "O Portfólio Bibliográfico Selecionado (PBS) da revisão integrativa resultou em 39 artigos científicos publicados em periódicos entre 2021 e 2025.",
-      "unidade_id": "castro-2026-athis:u0039",
-      "pagina": 29,
-      "valor": "39",
-      "variavel": "artigos selecionados no portfólio bibliográfico",
-      "unidade_de_medida": "artigos",
-      "denominador": "711 resultados inicialmente filtrados"
-    },
-    {
-      "claim": "Os 39 artigos do portfólio foram lidos integralmente para identificar padrões e categorias emergentes.",
-      "unidade_id": "castro-2026-athis:u0040",
-      "pagina": 30,
-      "valor": "39",
-      "variavel": "artigos lidos integralmente",
-      "unidade_de_medida": "artigos",
-      "denominador": null
-    },
-    {
-      "claim": "Campinas tinha população de 1.139.047 habitantes no Censo de 2022 (IBGE).",
-      "unidade_id": "castro-2026-athis:u0105",
-      "pagina": 56,
-      "valor": "1.139.047",
-      "variavel": "população do município de Campinas",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "Cerca de 943 casas foram produzidas em 8 conjuntos habitacionais populares de Campinas por diferentes instituições, antes da atuação do Banco Nacional da Habitação (BNH).",
-      "unidade_id": "castro-2026-athis:u0116",
-      "pagina": 64,
-      "valor": "943",
-      "variavel": "casas produzidas em conjuntos habitacionais populares",
-      "unidade_de_medida": "casas",
-      "denominador": "8 conjuntos habitacionais populares"
-    },
-    {
-      "claim": "Sob a vigência do BNH, entre as décadas de 1960 e 1970, a COHAB/Campinas entregou 7.903 novas unidades habitacionais.",
-      "unidade_id": "castro-2026-athis:u0116",
-      "pagina": 64,
-      "valor": "7.903",
-      "variavel": "unidades habitacionais entregues pela COHAB/Campinas",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Na década de 1980 a produção da COHAB/Campinas foi ampliada para mais de 15 mil unidades habitacionais.",
-      "unidade_id": "castro-2026-athis:u0116",
-      "pagina": 64,
-      "valor": "15 mil",
-      "variavel": "unidades habitacionais entregues pela COHAB/Campinas na década de 1980",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Na década de 1990, em contexto de crise e extinção do BNH, a COHAB/Campinas entregou 6.072 lotes urbanizados.",
-      "unidade_id": "castro-2026-athis:u0116",
-      "pagina": 64,
-      "valor": "6.072",
-      "variavel": "lotes urbanizados entregues pela COHAB/Campinas",
-      "unidade_de_medida": "lotes",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2004 o município retomou a produção habitacional com 752 novas unidades construídas naquele ano, com recursos federais do Programa de Subsídio Habitacional (PSH) e municipais do FUNDAP.",
-      "unidade_id": "castro-2026-athis:u0119",
-      "pagina": 64,
-      "valor": "752",
-      "variavel": "unidades habitacionais construídas pelo município em 2004",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Entre 2003 e 2004, o Programa de Arrendamento Residencial (PAR) viabilizou a entrega de 928 unidades em Campinas, destinadas a famílias com renda mensal de três a seis salários mínimos.",
-      "unidade_id": "castro-2026-athis:u0120",
-      "pagina": 65,
-      "valor": "928",
-      "variavel": "unidades habitacionais entregues pelo PAR",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa Minha Casa Minha Vida (PMCMV) resultou na entrega de 8.950 unidades habitacionais em Campinas.",
-      "unidade_id": "castro-2026-athis:u0120",
-      "pagina": 65,
-      "valor": "8.950",
-      "variavel": "unidades habitacionais entregues pelo PMCMV",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2024 foram previstas 320 unidades habitacionais no âmbito do PMCMV-FAR, distribuídas entre o Condomínio Vilas do Taubaté IV (240 unidades) e o Condomínio Vilas do Taubaté V (80 unidades).",
-      "unidade_id": "castro-2026-athis:u0121",
-      "pagina": 65,
-      "valor": "320",
-      "variavel": "unidades habitacionais previstas em 2024 no PMCMV-FAR",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Uma das intervenções do PAC em Campinas previa a construção de 313 unidades habitacionais, além de sistema de abastecimento de água e recuperação ambiental de praças.",
-      "unidade_id": "castro-2026-athis:u0128",
-      "pagina": 67,
-      "valor": "313",
-      "variavel": "unidades habitacionais a construir em intervenção do PAC",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Uma intervenção do PAC em Campinas previa a remoção de 705 famílias de áreas de risco de inundação.",
-      "unidade_id": "castro-2026-athis:u0130",
-      "pagina": 68,
-      "valor": "705",
-      "variavel": "famílias a remover de áreas de risco de inundação",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O PAC Santa Lúcia abrange sete núcleos urbanos, para os quais se propôs regularização fundiária e implantação de equipamentos de lazer.",
-      "unidade_id": "castro-2026-athis:u0133",
-      "pagina": 69,
-      "valor": "sete",
-      "variavel": "núcleos que compõem o PAC Santa Lúcia",
-      "unidade_de_medida": "núcleos",
-      "denominador": null
-    },
-    {
-      "claim": "O Plano Municipal de Habitação de 2011 identificou 234 assentamentos precários em Campinas; o aumento posterior do número de núcleos mapeados não decorre necessariamente da formação de novas ocupações, mas também do desmembramento de perímetros.",
-      "unidade_id": "castro-2026-athis:u0134",
-      "pagina": 69,
-      "valor": "234",
-      "variavel": "assentamentos precários identificados no Plano Municipal de Habitação",
-      "unidade_de_medida": "assentamentos",
-      "denominador": null
-    },
-    {
-      "claim": "O PROMORE previa isenção de taxas e emolumentos municipais para construção de moradias de até 70 m² e para reformas com acréscimo de até 30 m².",
-      "unidade_id": "castro-2026-athis:u0147",
-      "pagina": 76,
-      "valor": "70",
-      "variavel": "área construída máxima da moradia beneficiada por isenção no PROMORE",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa Auxílio Moradia Emergencial de Campinas atendeu 1.453 famílias em fevereiro de 2026, segundo dados divulgados no sítio eletrônico da SEHAB.",
-      "unidade_id": "castro-2026-athis:u0151",
-      "pagina": 78,
-      "valor": "1.453",
-      "variavel": "famílias atendidas pelo Programa Auxílio Moradia Emergencial",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O desembolso do Programa Auxílio Moradia Emergencial de Campinas foi de R$ 888.745,00 em fevereiro de 2026.",
-      "unidade_id": "castro-2026-athis:u0151",
-      "pagina": 78,
-      "valor": "R$ 888.745,00",
-      "variavel": "desembolso do Programa Auxílio Moradia Emergencial",
-      "unidade_de_medida": "R$",
-      "denominador": "1.453 famílias atendidas em fevereiro de 2026"
-    },
-    {
-      "claim": "O curso de capacitação \"ATHIS em foco: transformações em territórios e vivências\", do projeto ATHIS em Rede, foi realizado no segundo semestre de 2026 em 10 cidades do Estado de São Paulo.",
-      "unidade_id": "castro-2026-athis:u0211",
-      "pagina": 95,
-      "valor": "10",
-      "variavel": "cidades onde o curso de capacitação foi realizado",
-      "unidade_de_medida": "cidades",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A pesquisa articula dois eixos: uma Revisão Integrativa da Literatura, que constrói o referencial em quatro dimensões, e um estudo de caso documental da política habitacional de Campinas/SP, aplicado por quatro categorias interpretativas (formas de manifestação, limites, potencialidades e oportunidades).",
-      "unidade_id": "castro-2026-athis:u0006",
-      "pagina": 8
-    },
-    {
-      "claim": "As quatro dimensões analíticas (técnica, social, formativa e institucional) foram construídas de forma indutiva a partir da revisão integrativa, e não derivadas de classificações prévias do autor, a partir das quatro formas de atuação previstas na legislação: universidades, organizações não governamentais, poder público e profissionais autônomos.",
-      "unidade_id": "castro-2026-athis:u0023",
-      "pagina": 22
-    },
-    {
-      "claim": "O Mapa de ATHIS do CAU/BR não é inventário exaustivo: há municípios com legislação específica de ATHIS que ainda não constam do levantamento, de modo que seus dados devem ser lidos como panorama representativo, não como total nacional.",
-      "unidade_id": "castro-2026-athis:u0032",
-      "pagina": 27
-    },
-    {
-      "claim": "As quatro formas de atuação raramente ocorrem de forma isolada: na maior parte das experiências a ATHIS resulta da atuação conjunta de universidades, organizações da sociedade civil, poder público e profissionais, o que a caracteriza como prática interinstitucional.",
-      "unidade_id": "castro-2026-athis:u0046",
-      "pagina": 32
-    },
-    {
-      "claim": "A atuação universitária em ATHIS extrapola a prestação direta de assistência: envolve formação de profissionais, produção de conhecimento aplicado, desenvolvimento de metodologias e articulação de redes institucionais, mas sua continuidade depende de editais, projetos de pesquisa e extensão, o que dificulta sua consolidação como política permanente.",
-      "unidade_id": "castro-2026-athis:u0056",
-      "pagina": 35
-    },
-    {
-      "claim": "As organizações não governamentais estudadas atuam sobretudo junto a movimentos sociais e ocupações urbanas, mediando demandas das comunidades e instrumentos da política habitacional, como nos casos da Fundação Bento Rubião e da Pastoral de Favelas, da ocupação \"Hotel Cambridge\" e da ocupação \"Em Busca de Uma Moradia\" em São Carlos (SP).",
-      "unidade_id": "castro-2026-athis:u0059",
-      "pagina": 36
-    },
-    {
-      "claim": "A existência da Lei Federal 11.888/2008 não foi suficiente para assegurar a implementação da ATHIS em escala: a literatura associa o êxito das experiências a estruturas administrativas capazes de integrar assistência técnica, regularização fundiária, planejamento urbano, provisão habitacional e qualificação das moradias.",
-      "unidade_id": "castro-2026-athis:u0064",
-      "pagina": 38
-    },
-    {
-      "claim": "A dimensão institucional é transversal e fornece as condições para que as demais se concretizem: sem programas, instrumentos de gestão e arranjos de coordenação, as ações técnicas, sociais e formativas não se sustentam.",
-      "unidade_id": "castro-2026-athis:u0097",
-      "pagina": 52
-    },
-    {
-      "claim": "Em Campinas, a ATHIS não está plenamente institucionalizada: há previsão normativa, mas faltam regulamentação municipal, programa específico de assistência técnica, fluxos administrativos e atendimento às moradias autoconstruídas.",
-      "unidade_id": "castro-2026-athis:u0107",
-      "pagina": 58
-    },
-    {
-      "claim": "Os Termos de Convênio entre SEHAB e COHAB/Campinas, celebrados desde 2017, são o principal arranjo institucional de suporte técnico à execução e gestão dos programas habitacionais da Secretaria, justificados pelo reduzido corpo técnico desta.",
-      "unidade_id": "castro-2026-athis:u0110",
-      "pagina": 60
-    },
-    {
-      "claim": "No plano normativo, o FUNDAP (Fundo de Apoio à População de Sub-habitação Urbana) permite destinar recursos a estudos, projetos, serviços de assistência técnica e jurídica e reforma habitacional, mas seu uso efetivo para estruturar ATHIS não se consolidou.",
-      "unidade_id": "castro-2026-athis:u0114",
-      "pagina": 62
-    },
-    {
-      "claim": "A política habitacional de Campinas avança mais na formalização territorial (regularização fundiária) do que na qualificação física das moradias situadas nos lotes regularizados, o que fundamenta a proposta de articulação entre REURB e ATHIS.",
-      "unidade_id": "castro-2026-athis:u0139",
-      "pagina": 72
-    },
-    {
-      "claim": "Regularização fundiária (REURB) e ATHIS têm finalidades e escopos distintos e complementares: a REURB atua sobre as condições jurídicas, ambientais, sociais e urbanísticas dos núcleos, enquanto a ATHIS alcança a edificação (projeto, construção, reforma e regularização predial).",
-      "unidade_id": "castro-2026-athis:u0143",
-      "pagina": 74
-    },
-    {
-      "claim": "A prestação gratuita de serviços técnicos na REURB demonstra capacidade técnica municipal, mas não substitui uma política permanente de ATHIS: a garantia do direito à moradia adequada não se esgota na formalização da propriedade ou da posse.",
-      "unidade_id": "castro-2026-athis:u0144",
-      "pagina": 75
-    },
-    {
-      "claim": "O PROMORE (Programa Moradia Econômica, Lei Municipal 11.316/2002, ampliado pela Lei 12.858/2007) antecipou princípios da Lei Federal 11.888/2008, mas operou como facilitação administrativa individualizada, dependente de recursos das próprias famílias, e não se consolidou como política estruturante de assistência técnica gratuita.",
-      "unidade_id": "castro-2026-athis:u0147",
-      "pagina": 76
-    },
-    {
-      "claim": "A Lei Municipal 13.886/2010 é o principal marco jurídico da ATHIS em Campinas — prevê atendimento prioritário a famílias de até três salários mínimos e possível uso de recursos do Fundo Municipal de Habitação —, mas sua efetivação não se consolidou de forma contínua ao longo dos anos seguintes.",
-      "unidade_id": "castro-2026-athis:u0149",
-      "pagina": 77
-    },
-    {
-      "claim": "Em 2025 a ATHIS foi, pela primeira vez, formalmente incorporada ao Plano Plurianual (PPA) municipal para o período 2026-2029.",
-      "unidade_id": "castro-2026-athis:u0151",
-      "pagina": 78
-    },
-    {
-      "claim": "O principal limite da dimensão técnica em Campinas é a inexistência de estrutura pública permanente para elaborar projetos de construção, reforma e melhoria habitacional para famílias de baixa renda; a mesma ausência se verifica no acompanhamento da execução das obras.",
-      "unidade_id": "castro-2026-athis:u0177",
-      "pagina": 87
-    },
-    {
-      "claim": "A capacitação de servidores municipais no projeto \"ATHIS em Rede\" (CAU/SP e ONU-Habitat) tem caráter pontual e não é acompanhada de programa municipal permanente de formação continuada.",
-      "unidade_id": "castro-2026-athis:u0212",
-      "pagina": 95
-    },
-    {
-      "claim": "A assistência técnica voltada à qualificação da moradia ocupa posição secundária na política habitacional de Campinas e não se configura como eixo transversal: permanece dissociada das ações de produção, melhoria e manutenção da habitação de interesse social.",
-      "unidade_id": "castro-2026-athis:u0229",
-      "pagina": 100
-    },
-    {
-      "claim": "O principal desafio institucional de Campinas não é a inexistência de fontes de financiamento — há FUNDAP, Fundo Municipal de Habitação e Fundo Municipal de Desenvolvimento Urbano —, mas a definição de prioridades administrativas e a organização de programas capazes de direcionar esses recursos à ATHIS.",
-      "unidade_id": "castro-2026-athis:u0231",
-      "pagina": 100
-    },
-    {
-      "claim": "O caso de Campinas mostra que a presença de legislação, estruturas administrativas e mecanismos de financiamento não é suficiente para efetivar a ATHIS: faltam regulamentação da lei municipal, programa permanente, integração entre instrumentos e articulação entre as quatro dimensões.",
-      "unidade_id": "castro-2026-athis:u0258",
-      "pagina": 108
-    },
-    {
-      "claim": "A análise empírica do caso foi exclusivamente documental, o que impede apreender práticas cotidianas, percepções dos atores, relações entre instituições e as experiências da população atendida.",
-      "unidade_id": "castro-2026-athis:u0261",
-      "pagina": 110
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A análise empírica de Campinas foi realizada exclusivamente por pesquisa documental, o que não permite apreender práticas cotidianas, percepções dos atores envolvidos, relações entre instituições nem as experiências da população atendida (p.110).",
-    "O referencial foi aplicado a um único município e apenas com dados documentais; o resultado indica consistência analítica diante do material examinado, mas não representa validação definitiva de sua abrangência (p.107-108).",
-    "O referencial não deve ser interpretado como lista prescritiva: a ausência ou inatividade de um elemento no diagnóstico não significa, necessariamente, ATHIS implementada de forma incompleta ou deficiente (p.109).",
-    "A dimensão política — prioridades estabelecidas pelas gestões municipais — não constituiu dimensão do referencial nem foi objeto de investigação autônoma na pesquisa (p.111).",
-    "Os dados do Mapa de ATHIS do CAU/BR não são inventário exaustivo das iniciativas municipais, pois dependem de atualização e há legislações não catalogadas (p.27)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que Campinas não possui ATHIS: existe a Lei Municipal 13.886/2010, previsão no PPA 2026-2029 e instrumentos financeiros; o que a obra demonstra é ausência de regulamentação operacional e de programa permanente (p.77; p.100).",
-    "Não se pode generalizar o diagnóstico de Campinas para o conjunto dos municípios brasileiros: trata-se de estudo de caso único, de base exclusivamente documental (p.108).",
-    "Não se pode usar os 26 entes federativos do Mapa de ATHIS como total de municípios brasileiros com legislação de ATHIS; a própria obra ressalva que o mapa é incompleto (p.26-27).",
-    "Não se pode afirmar que a regularização fundiária garante moradia adequada: a titulação e a regularização urbanística não asseguram, por si só, habitabilidade, salubridade ou segurança construtiva (p.72; p.74).",
-    "Não se pode apresentar as quatro dimensões como modelo validado ou exaustivo de implementação de ATHIS; sua aplicação se restringiu a um caso e a obra a descreve como ponto de partida para novas investigações (p.107-108).",
-    "Não se pode atribuir à ATHIS, com base nesta obra, redução medida de déficit habitacional em Campinas: não há avaliação de resultados de programa, apenas análise documental de instrumentos, normas e ações (p.110).",
-    "Não se pode dizer que a atuação técnica municipal em Campinas já alcança a melhoria das moradias em escala: as equipes da SEHAB concentram suas atividades na regularização fundiária e não há estrutura permanente voltada à edificação (p.86-87).",
-    "Não se pode tratar a inclusão da ATHIS no PPA 2026-2029 como garantia de execução orçamentária: a obra a apresenta como ampliação de possibilidade e avanço formal, em contexto de ações fragmentadas (p.78)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "A obra tem a ATHIS como objeto central: constrói um referencial analítico quadridimensional para a política e o aplica à política habitacional de Campinas/SP, discutindo Lei Federal 11.888/2008, legislação municipal, REURB, financiamento e capacidade institucional. É pertinente ao acervo por tratar diretamente da implementação municipal da assistência técnica; seu recorte é a política habitacional urbana de um município, sem tratar de ATER nem de outros temas rurais."
+ "obra": "castro-2026-athis",
+ "titulo": "ATHIS em quatro dimensões: construção e aplicação de um referencial analítico à política habitacional de Campinas/SP",
+ "autoria": "Castro, Valdinei de Souza",
+ "ano": 2026,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo (PósARQ) da Universidade Federal de Santa Catarina (UFSC), Florianópolis/SC",
+ "doi_ou_url": null,
+ "tese": "A ATHIS — Assistência Técnica em Habitação de Interesse Social, o serviço público e gratuito de arquitetos e engenheiros para famílias de baixa renda instituído pela Lei Federal 11.888/2008 — só se efetiva como política pública quando quatro dimensões (técnica, social, formativa e institucional) atuam de forma articulada; em Campinas/SP existem capacidades institucionais e experiência consolidada em regularização fundiária, mas a assistência técnica voltada à qualificação das moradias permanece fragmentada, sem regulamentação e sem programa permanente.",
+ "objetivo": "Examinar a implementação da ATHIS a partir de quatro dimensões (técnica, social, formativa e institucional) e compreender como elas se manifestam na política habitacional do município de Campinas/SP, identificando limites, potencialidades e oportunidades de fortalecimento.",
+ "metodo": "Pesquisa aplicada, de abordagem qualitativa, com caráter exploratório e analítico, organizada em dois eixos. (i) Revisão Integrativa da Literatura (RIL) pelo método de seis etapas de Botelho, Cunha e Macedo (2011), em Portal de Periódicos da CAPES, Google Scholar, BDTD/IBICT e repositórios de programas de residência técnica, com a string (\"ATHIS\" AND \"habitação\"): de 711 resultados chegou-se a 39 artigos de 2021-2025, lidos integralmente, dos quais emergiram indutivamente quatro formas de atuação e quatro dimensões analíticas. (ii) Estudo de caso documental de Campinas/SP, analisado desde 1993 (criação da Secretaria Municipal de Habitação), com interpretação das evidências por quatro categorias: formas de manifestação, limites, potencialidades e oportunidades.",
+ "corpus_da_obra": "39 artigos científicos publicados entre 2021 e 2025 (Portfólio Bibliográfico Selecionado da RIL). Para Campinas: Plano Diretor Estratégico (Lei Complementar 189/2018), Lei Municipal 13.886/2010 (marco local da ATHIS), PROMORE (Lei 11.316/2002, alterada pela Lei 12.858/2007), FUNDAP (Lei 4.985/1980, alterada pela Lei 14.609/2013), Plano Municipal de Habitação (2011), legislação do Conselho Municipal de Habitação (Leis 11.464/2003 e 16.473/2023), dados do Departamento de Regularização Fundiária (DRF/SEHAB) e do Portal da REURB, além de informações sobre PAC, PMCMV, PMCMV-FAR e Auxílio Moradia Emergencial. Não inclui entrevistas nem observação de campo registrada como dado.",
+ "achados_quantitativos": [
+  {
+   "claim": "O déficit habitacional brasileiro é superior a 5,9 milhões de domicílios, segundo a Fundação João Pinheiro, com concentração na Região Sudeste e o maior contingente absoluto no Estado de São Paulo.",
+   "unidade_id": "castro-2026-athis:u0019",
+   "pagina": 19,
+   "valor": "5,9 milhões",
+   "variavel": "déficit habitacional total no Brasil",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Ela também exige a qualificação das moradias já existentes, especialmente nos territórios historicamente marcados pela precariedade e pela limitada presença do Estado, onde predominam habitações produzidas por processos graduais de autoconstrução, resultantes das limitações de acesso das famílias de"
+  },
+  {
+   "claim": "A Região Sudeste concentra mais de 2,3 milhões de domicílios do déficit habitacional brasileiro.",
+   "unidade_id": "castro-2026-athis:u0019",
+   "pagina": 19,
+   "valor": "2,3 milhões",
+   "variavel": "déficit habitacional da Região Sudeste",
+   "unidade_de_medida": "domicílios",
+   "denominador": "déficit habitacional total do Brasil",
+   "denominador_literal": "Ela também exige a qualificação das moradias já existentes, especialmente nos territórios historicamente marcados pela precariedade e pela limitada presença do Estado, onde predominam habitações produzidas por processos graduais de autoconstrução, resultantes das limitações de acesso das famílias de"
+  },
+  {
+   "claim": "Apenas 26 entes federativos possuem legislação local sobre ATHIS, segundo o Mapa de ATHIS mantido pelo Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR).",
+   "unidade_id": "castro-2026-athis:u0031",
+   "pagina": 26,
+   "valor": "26",
+   "variavel": "entes federativos com legislação local de ATHIS",
+   "unidade_de_medida": "entes federativos",
+   "denominador": null,
+   "denominador_literal": "De acordo com as informações disponibilizadas no Mapa de ATHIS (plataforma digital gerenciada pelo CAU/BR), verifica-se que apenas 26 entes federativos possuem legislação local sobre ATHIS."
+  },
+  {
+   "claim": "Dos 26 entes federativos com legislação de ATHIS, 14 (53,8%) estão na Região Sudeste, sobretudo em São Paulo e Minas Gerais.",
+   "unidade_id": "castro-2026-athis:u0031",
+   "pagina": 26,
+   "valor": "14",
+   "variavel": "entes federativos com legislação de ATHIS na Região Sudeste",
+   "unidade_de_medida": "entes federativos",
+   "denominador": "26 entes federativos com legislação de ATHIS mapeados no Mapa de ATHIS (CAU/BR) — 53,8%",
+   "denominador_literal": "A distribuição territorial dessas iniciativas evidencia significativa concentração regional: 14 (53,8%) localizam-se na região sudeste, especialmente nos estados de São Paulo e Minas Gerais, enquanto a região sul reúne 5 casos (19,3%), distribuídos entre Rio Grande do Sul e Santa Catarina."
+  },
+  {
+   "claim": "A busca bibliográfica inicial da revisão integrativa filtrou 711 resultados.",
+   "unidade_id": "castro-2026-athis:u0039",
+   "pagina": 29,
+   "valor": "711",
+   "variavel": "resultados inicialmente filtrados na busca bibliográfica",
+   "unidade_de_medida": "resultados",
+   "denominador": null,
+   "denominador_literal": "Inicialmente, foram filtrados 711 resultados."
+  },
+  {
+   "claim": "O Portfólio Bibliográfico Selecionado (PBS) da revisão integrativa resultou em 39 artigos científicos publicados em periódicos entre 2021 e 2025.",
+   "unidade_id": "castro-2026-athis:u0039",
+   "pagina": 29,
+   "valor": "39",
+   "variavel": "artigos selecionados no portfólio bibliográfico",
+   "unidade_de_medida": "artigos",
+   "denominador": "711 resultados inicialmente filtrados",
+   "denominador_literal": "Ao final do processo de seleção, o Portfólio Bibliográfico Selecionado (PBS) resultou em 39 artigos científicos publicados em periódicos entre os anos de 2021 e 2025."
+  },
+  {
+   "claim": "Os 39 artigos do portfólio foram lidos integralmente para identificar padrões e categorias emergentes.",
+   "unidade_id": "castro-2026-athis:u0040",
+   "pagina": 30,
+   "valor": "39",
+   "variavel": "artigos lidos integralmente",
+   "unidade_de_medida": "artigos",
+   "denominador": null,
+   "denominador_literal": "Após a seleção dos estudos, procedeu-se à leitura integral dos 39 artigos que compõem o PBS (Figura 2)."
+  },
+  {
+   "claim": "Campinas tinha população de 1.139.047 habitantes no Censo de 2022 (IBGE).",
+   "unidade_id": "castro-2026-athis:u0105",
+   "pagina": 56,
+   "valor": "1.139.047",
+   "variavel": "população do município de Campinas",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Para além da existência de legislação municipal relacionada à ATHIS e de iniciativas institucionais em curso no âmbito local, a escolha do caso justifica-se também pela inserção do autor como servidor público da Prefeitura Municipal de Campinas, lotado na Secretaria Municipal de Habitação (SEHAB), o"
+  },
+  {
+   "claim": "Cerca de 943 casas foram produzidas em 8 conjuntos habitacionais populares de Campinas por diferentes instituições, antes da atuação do Banco Nacional da Habitação (BNH).",
+   "unidade_id": "castro-2026-athis:u0116",
+   "pagina": 64,
+   "valor": "943",
+   "variavel": "casas produzidas em conjuntos habitacionais populares",
+   "unidade_de_medida": "casas",
+   "denominador": "8 conjuntos habitacionais populares",
+   "denominador_literal": "estrutural, além de contribuir para a reprodução de padrões de segregação produzidas cerca de 943 casas em 8 (oito) conjuntos habitacionais populares de Campinas por diferentes instituições."
+  },
+  {
+   "claim": "Sob a vigência do BNH, entre as décadas de 1960 e 1970, a COHAB/Campinas entregou 7.903 novas unidades habitacionais.",
+   "unidade_id": "castro-2026-athis:u0116",
+   "pagina": 64,
+   "valor": "7.903",
+   "variavel": "unidades habitacionais entregues pela COHAB/Campinas",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Posteriormente, sob a vigência do Banco Nacional da Habitação (BNH), entre as décadas de 1960 e 1970, foram entregues 7.903 novas unidades pela COHAB/Campinas, número ampliado para mais de 15 mil unidades durante a década de 1980."
+  },
+  {
+   "claim": "Na década de 1980 a produção da COHAB/Campinas foi ampliada para mais de 15 mil unidades habitacionais.",
+   "unidade_id": "castro-2026-athis:u0116",
+   "pagina": 64,
+   "valor": "15 mil",
+   "variavel": "unidades habitacionais entregues pela COHAB/Campinas na década de 1980",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Posteriormente, sob a vigência do Banco Nacional da Habitação (BNH), entre as décadas de 1960 e 1970, foram entregues 7.903 novas unidades pela COHAB/Campinas, número ampliado para mais de 15 mil unidades durante a década de 1980."
+  },
+  {
+   "claim": "Na década de 1990, em contexto de crise e extinção do BNH, a COHAB/Campinas entregou 6.072 lotes urbanizados.",
+   "unidade_id": "castro-2026-athis:u0116",
+   "pagina": 64,
+   "valor": "6.072",
+   "variavel": "lotes urbanizados entregues pela COHAB/Campinas",
+   "unidade_de_medida": "lotes",
+   "denominador": null,
+   "denominador_literal": "Em um contexto de crise econômica, especialmente com a extinção do BNH, a companhia entregou no período 6.072 lotes urbanizados."
+  },
+  {
+   "claim": "Em 2004 o município retomou a produção habitacional com 752 novas unidades construídas naquele ano, com recursos federais do Programa de Subsídio Habitacional (PSH) e municipais do FUNDAP.",
+   "unidade_id": "castro-2026-athis:u0119",
+   "pagina": 64,
+   "valor": "752",
+   "variavel": "unidades habitacionais construídas pelo município em 2004",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "O Município, representado pela atuação da SEHAB e da COHAB/Campinas, após estagnação desde 1996, retoma em 2004 a produção habitacional com 752 novas unidades construídas naquele ano por meio de recursos federais do Programa de Subsídio Habitacional (PSH) e municipais do"
+  },
+  {
+   "claim": "Entre 2003 e 2004, o Programa de Arrendamento Residencial (PAR) viabilizou a entrega de 928 unidades em Campinas, destinadas a famílias com renda mensal de três a seis salários mínimos.",
+   "unidade_id": "castro-2026-athis:u0120",
+   "pagina": 65,
+   "valor": "928",
+   "variavel": "unidades habitacionais entregues pelo PAR",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Já no âmbito federal, entre 2003 e 2004, o Programa de Arrendamento Residencial (PAR) viabilizou a entrega de 928 unidades destinadas a famílias com renda mensal de três a seis salários mínimos, ainda que não representem maioria De acordo com o Banco de Dados do Município, verifica-se que, a partir "
+  },
+  {
+   "claim": "O Programa Minha Casa Minha Vida (PMCMV) resultou na entrega de 8.950 unidades habitacionais em Campinas.",
+   "unidade_id": "castro-2026-athis:u0120",
+   "pagina": 65,
+   "valor": "8.950",
+   "variavel": "unidades habitacionais entregues pelo PMCMV",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Esse programa resultou na entrega de 8.950 unidades papel central na provisão de moradia para famílias de baixa renda, especialmente aquelas que se estabeleciam em áreas de risco ou sujeitas a processos de remoção decorrentes de intervenções urbanas."
+  },
+  {
+   "claim": "Em 2024 foram previstas 320 unidades habitacionais no âmbito do PMCMV-FAR, distribuídas entre o Condomínio Vilas do Taubaté IV (240 unidades) e o Condomínio Vilas do Taubaté V (80 unidades).",
+   "unidade_id": "castro-2026-athis:u0121",
+   "pagina": 65,
+   "valor": "320",
+   "variavel": "unidades habitacionais previstas em 2024 no PMCMV-FAR",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Nesse contexto, em 2024 foram previstas 320 unidades habitacionais distribuídas em dois empreendimentos: Condomínio Vilas do Taubaté IV (240 unidades) e Condomínio Vilas do Taubaté V (80 unidades)."
+  },
+  {
+   "claim": "Uma das intervenções do PAC em Campinas previa a construção de 313 unidades habitacionais, além de sistema de abastecimento de água e recuperação ambiental de praças.",
+   "unidade_id": "castro-2026-athis:u0128",
+   "pagina": 67,
+   "valor": "313",
+   "variavel": "unidades habitacionais a construir em intervenção do PAC",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Construção de 313 unidades habitacionais;"
+  },
+  {
+   "claim": "Uma intervenção do PAC em Campinas previa a remoção de 705 famílias de áreas de risco de inundação.",
+   "unidade_id": "castro-2026-athis:u0130",
+   "pagina": 68,
+   "valor": "705",
+   "variavel": "famílias a remover de áreas de risco de inundação",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Remoção de 705 famílias em áreas de risco de inundação;"
+  },
+  {
+   "claim": "O PAC Santa Lúcia abrange sete núcleos urbanos, para os quais se propôs regularização fundiária e implantação de equipamentos de lazer.",
+   "unidade_id": "castro-2026-athis:u0133",
+   "pagina": 69,
+   "valor": "sete",
+   "variavel": "núcleos que compõem o PAC Santa Lúcia",
+   "unidade_de_medida": "núcleos",
+   "denominador": null,
+   "denominador_literal": "proposta de regularização fundiária e implantação de equipamentos de lazer para os sete núcleos que o compõem, conforme elucidado na Figura 5."
+  },
+  {
+   "claim": "O Plano Municipal de Habitação de 2011 identificou 234 assentamentos precários em Campinas; o aumento posterior do número de núcleos mapeados não decorre necessariamente da formação de novas ocupações, mas também do desmembramento de perímetros.",
+   "unidade_id": "castro-2026-athis:u0134",
+   "pagina": 69,
+   "valor": "234",
+   "variavel": "assentamentos precários identificados no Plano Municipal de Habitação",
+   "unidade_de_medida": "assentamentos",
+   "denominador": null,
+   "denominador_literal": "De acordo com dados do DRF/SEHAB, atualizados em fevereiro 5 Cabe destacar que o aumento do número de núcleos urbanos informais mapeados pela SEHAB, quando comparado aos 234 “assentamentos precários” identificados no Plano Municipal de Habitação (PMC, 2011), não decorre necessariamente da formação d"
+  },
+  {
+   "claim": "O PROMORE previa isenção de taxas e emolumentos municipais para construção de moradias de até 70 m² e para reformas com acréscimo de até 30 m².",
+   "unidade_id": "castro-2026-athis:u0147",
+   "pagina": 76,
+   "valor": "70",
+   "variavel": "área construída máxima da moradia beneficiada por isenção no PROMORE",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Entre seus principais instrumentos, destacam-se a isenção de taxas e emolumentos municipais para construção de moradias de até 70 m², reformas com acréscimo de até 30 m²."
+  },
+  {
+   "claim": "O Programa Auxílio Moradia Emergencial de Campinas atendeu 1.453 famílias em fevereiro de 2026, segundo dados divulgados no sítio eletrônico da SEHAB.",
+   "unidade_id": "castro-2026-athis:u0151",
+   "pagina": 78,
+   "valor": "1.453",
+   "variavel": "famílias atendidas pelo Programa Auxílio Moradia Emergencial",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "De acordo com dados divulgados no sítio eletrônico da SEHAB, o programa atendeu 1.453 famílias em fevereiro de 2026, com desembolso de R$ 888.745,00, indicando sua relevância operacional."
+  },
+  {
+   "claim": "O desembolso do Programa Auxílio Moradia Emergencial de Campinas foi de R$ 888.745,00 em fevereiro de 2026.",
+   "unidade_id": "castro-2026-athis:u0151",
+   "pagina": 78,
+   "valor": "R$ 888.745,00",
+   "variavel": "desembolso do Programa Auxílio Moradia Emergencial",
+   "unidade_de_medida": "R$",
+   "denominador": "1.453 famílias atendidas em fevereiro de 2026",
+   "denominador_literal": "De acordo com dados divulgados no sítio eletrônico da SEHAB, o programa atendeu 1.453 famílias em fevereiro de 2026, com desembolso de R$ 888.745,00, indicando sua relevância operacional."
+  },
+  {
+   "claim": "O curso de capacitação \"ATHIS em foco: transformações em territórios e vivências\", do projeto ATHIS em Rede, foi realizado no segundo semestre de 2026 em 10 cidades do Estado de São Paulo.",
+   "unidade_id": "castro-2026-athis:u0211",
+   "pagina": 95,
+   "valor": "10",
+   "variavel": "cidades onde o curso de capacitação foi realizado",
+   "unidade_de_medida": "cidades",
+   "denominador": null,
+   "denominador_literal": "A formalização da participação do município, com o envolvimento do prefeito, gestores e técnicos da Secretaria Municipal de Habitação (SEHAB), representa oportunidade relevante para o fortalecimento das capacidades técnico-profissional, intercâmbio de experiências e aperfeiçoamento dos processos A p"
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A pesquisa articula dois eixos: uma Revisão Integrativa da Literatura, que constrói o referencial em quatro dimensões, e um estudo de caso documental da política habitacional de Campinas/SP, aplicado por quatro categorias interpretativas (formas de manifestação, limites, potencialidades e oportunidades).",
+   "unidade_id": "castro-2026-athis:u0006",
+   "pagina": 8
+  },
+  {
+   "claim": "As quatro dimensões analíticas (técnica, social, formativa e institucional) foram construídas de forma indutiva a partir da revisão integrativa, e não derivadas de classificações prévias do autor, a partir das quatro formas de atuação previstas na legislação: universidades, organizações não governamentais, poder público e profissionais autônomos.",
+   "unidade_id": "castro-2026-athis:u0023",
+   "pagina": 22
+  },
+  {
+   "claim": "O Mapa de ATHIS do CAU/BR não é inventário exaustivo: há municípios com legislação específica de ATHIS que ainda não constam do levantamento, de modo que seus dados devem ser lidos como panorama representativo, não como total nacional.",
+   "unidade_id": "castro-2026-athis:u0032",
+   "pagina": 27
+  },
+  {
+   "claim": "As quatro formas de atuação raramente ocorrem de forma isolada: na maior parte das experiências a ATHIS resulta da atuação conjunta de universidades, organizações da sociedade civil, poder público e profissionais, o que a caracteriza como prática interinstitucional.",
+   "unidade_id": "castro-2026-athis:u0046",
+   "pagina": 32
+  },
+  {
+   "claim": "A atuação universitária em ATHIS extrapola a prestação direta de assistência: envolve formação de profissionais, produção de conhecimento aplicado, desenvolvimento de metodologias e articulação de redes institucionais, mas sua continuidade depende de editais, projetos de pesquisa e extensão, o que dificulta sua consolidação como política permanente.",
+   "unidade_id": "castro-2026-athis:u0056",
+   "pagina": 35
+  },
+  {
+   "claim": "As organizações não governamentais estudadas atuam sobretudo junto a movimentos sociais e ocupações urbanas, mediando demandas das comunidades e instrumentos da política habitacional, como nos casos da Fundação Bento Rubião e da Pastoral de Favelas, da ocupação \"Hotel Cambridge\" e da ocupação \"Em Busca de Uma Moradia\" em São Carlos (SP).",
+   "unidade_id": "castro-2026-athis:u0059",
+   "pagina": 36
+  },
+  {
+   "claim": "A existência da Lei Federal 11.888/2008 não foi suficiente para assegurar a implementação da ATHIS em escala: a literatura associa o êxito das experiências a estruturas administrativas capazes de integrar assistência técnica, regularização fundiária, planejamento urbano, provisão habitacional e qualificação das moradias.",
+   "unidade_id": "castro-2026-athis:u0064",
+   "pagina": 38
+  },
+  {
+   "claim": "A dimensão institucional é transversal e fornece as condições para que as demais se concretizem: sem programas, instrumentos de gestão e arranjos de coordenação, as ações técnicas, sociais e formativas não se sustentam.",
+   "unidade_id": "castro-2026-athis:u0097",
+   "pagina": 52
+  },
+  {
+   "claim": "Em Campinas, a ATHIS não está plenamente institucionalizada: há previsão normativa, mas faltam regulamentação municipal, programa específico de assistência técnica, fluxos administrativos e atendimento às moradias autoconstruídas.",
+   "unidade_id": "castro-2026-athis:u0107",
+   "pagina": 58
+  },
+  {
+   "claim": "Os Termos de Convênio entre SEHAB e COHAB/Campinas, celebrados desde 2017, são o principal arranjo institucional de suporte técnico à execução e gestão dos programas habitacionais da Secretaria, justificados pelo reduzido corpo técnico desta.",
+   "unidade_id": "castro-2026-athis:u0110",
+   "pagina": 60
+  },
+  {
+   "claim": "No plano normativo, o FUNDAP (Fundo de Apoio à População de Sub-habitação Urbana) permite destinar recursos a estudos, projetos, serviços de assistência técnica e jurídica e reforma habitacional, mas seu uso efetivo para estruturar ATHIS não se consolidou.",
+   "unidade_id": "castro-2026-athis:u0114",
+   "pagina": 62
+  },
+  {
+   "claim": "A política habitacional de Campinas avança mais na formalização territorial (regularização fundiária) do que na qualificação física das moradias situadas nos lotes regularizados, o que fundamenta a proposta de articulação entre REURB e ATHIS.",
+   "unidade_id": "castro-2026-athis:u0139",
+   "pagina": 72
+  },
+  {
+   "claim": "Regularização fundiária (REURB) e ATHIS têm finalidades e escopos distintos e complementares: a REURB atua sobre as condições jurídicas, ambientais, sociais e urbanísticas dos núcleos, enquanto a ATHIS alcança a edificação (projeto, construção, reforma e regularização predial).",
+   "unidade_id": "castro-2026-athis:u0143",
+   "pagina": 74
+  },
+  {
+   "claim": "A prestação gratuita de serviços técnicos na REURB demonstra capacidade técnica municipal, mas não substitui uma política permanente de ATHIS: a garantia do direito à moradia adequada não se esgota na formalização da propriedade ou da posse.",
+   "unidade_id": "castro-2026-athis:u0144",
+   "pagina": 75
+  },
+  {
+   "claim": "O PROMORE (Programa Moradia Econômica, Lei Municipal 11.316/2002, ampliado pela Lei 12.858/2007) antecipou princípios da Lei Federal 11.888/2008, mas operou como facilitação administrativa individualizada, dependente de recursos das próprias famílias, e não se consolidou como política estruturante de assistência técnica gratuita.",
+   "unidade_id": "castro-2026-athis:u0147",
+   "pagina": 76
+  },
+  {
+   "claim": "A Lei Municipal 13.886/2010 é o principal marco jurídico da ATHIS em Campinas — prevê atendimento prioritário a famílias de até três salários mínimos e possível uso de recursos do Fundo Municipal de Habitação —, mas sua efetivação não se consolidou de forma contínua ao longo dos anos seguintes.",
+   "unidade_id": "castro-2026-athis:u0149",
+   "pagina": 77
+  },
+  {
+   "claim": "Em 2025 a ATHIS foi, pela primeira vez, formalmente incorporada ao Plano Plurianual (PPA) municipal para o período 2026-2029.",
+   "unidade_id": "castro-2026-athis:u0151",
+   "pagina": 78
+  },
+  {
+   "claim": "O principal limite da dimensão técnica em Campinas é a inexistência de estrutura pública permanente para elaborar projetos de construção, reforma e melhoria habitacional para famílias de baixa renda; a mesma ausência se verifica no acompanhamento da execução das obras.",
+   "unidade_id": "castro-2026-athis:u0177",
+   "pagina": 87
+  },
+  {
+   "claim": "A capacitação de servidores municipais no projeto \"ATHIS em Rede\" (CAU/SP e ONU-Habitat) tem caráter pontual e não é acompanhada de programa municipal permanente de formação continuada.",
+   "unidade_id": "castro-2026-athis:u0212",
+   "pagina": 95
+  },
+  {
+   "claim": "A assistência técnica voltada à qualificação da moradia ocupa posição secundária na política habitacional de Campinas e não se configura como eixo transversal: permanece dissociada das ações de produção, melhoria e manutenção da habitação de interesse social.",
+   "unidade_id": "castro-2026-athis:u0229",
+   "pagina": 100
+  },
+  {
+   "claim": "O principal desafio institucional de Campinas não é a inexistência de fontes de financiamento — há FUNDAP, Fundo Municipal de Habitação e Fundo Municipal de Desenvolvimento Urbano —, mas a definição de prioridades administrativas e a organização de programas capazes de direcionar esses recursos à ATHIS.",
+   "unidade_id": "castro-2026-athis:u0231",
+   "pagina": 100
+  },
+  {
+   "claim": "O caso de Campinas mostra que a presença de legislação, estruturas administrativas e mecanismos de financiamento não é suficiente para efetivar a ATHIS: faltam regulamentação da lei municipal, programa permanente, integração entre instrumentos e articulação entre as quatro dimensões.",
+   "unidade_id": "castro-2026-athis:u0258",
+   "pagina": 108
+  },
+  {
+   "claim": "A análise empírica do caso foi exclusivamente documental, o que impede apreender práticas cotidianas, percepções dos atores, relações entre instituições e as experiências da população atendida.",
+   "unidade_id": "castro-2026-athis:u0261",
+   "pagina": 110
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A análise empírica de Campinas foi realizada exclusivamente por pesquisa documental, o que não permite apreender práticas cotidianas, percepções dos atores envolvidos, relações entre instituições nem as experiências da população atendida (p.110).",
+  "O referencial foi aplicado a um único município e apenas com dados documentais; o resultado indica consistência analítica diante do material examinado, mas não representa validação definitiva de sua abrangência (p.107-108).",
+  "O referencial não deve ser interpretado como lista prescritiva: a ausência ou inatividade de um elemento no diagnóstico não significa, necessariamente, ATHIS implementada de forma incompleta ou deficiente (p.109).",
+  "A dimensão política — prioridades estabelecidas pelas gestões municipais — não constituiu dimensão do referencial nem foi objeto de investigação autônoma na pesquisa (p.111).",
+  "Os dados do Mapa de ATHIS do CAU/BR não são inventário exaustivo das iniciativas municipais, pois dependem de atualização e há legislações não catalogadas (p.27)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que Campinas não possui ATHIS: existe a Lei Municipal 13.886/2010, previsão no PPA 2026-2029 e instrumentos financeiros; o que a obra demonstra é ausência de regulamentação operacional e de programa permanente (p.77; p.100).",
+  "Não se pode generalizar o diagnóstico de Campinas para o conjunto dos municípios brasileiros: trata-se de estudo de caso único, de base exclusivamente documental (p.108).",
+  "Não se pode usar os 26 entes federativos do Mapa de ATHIS como total de municípios brasileiros com legislação de ATHIS; a própria obra ressalva que o mapa é incompleto (p.26-27).",
+  "Não se pode afirmar que a regularização fundiária garante moradia adequada: a titulação e a regularização urbanística não asseguram, por si só, habitabilidade, salubridade ou segurança construtiva (p.72; p.74).",
+  "Não se pode apresentar as quatro dimensões como modelo validado ou exaustivo de implementação de ATHIS; sua aplicação se restringiu a um caso e a obra a descreve como ponto de partida para novas investigações (p.107-108).",
+  "Não se pode atribuir à ATHIS, com base nesta obra, redução medida de déficit habitacional em Campinas: não há avaliação de resultados de programa, apenas análise documental de instrumentos, normas e ações (p.110).",
+  "Não se pode dizer que a atuação técnica municipal em Campinas já alcança a melhoria das moradias em escala: as equipes da SEHAB concentram suas atividades na regularização fundiária e não há estrutura permanente voltada à edificação (p.86-87).",
+  "Não se pode tratar a inclusão da ATHIS no PPA 2026-2029 como garantia de execução orçamentária: a obra a apresenta como ampliação de possibilidade e avanço formal, em contexto de ações fragmentadas (p.78)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "A obra tem a ATHIS como objeto central: constrói um referencial analítico quadridimensional para a política e o aplica à política habitacional de Campinas/SP, discutindo Lei Federal 11.888/2008, legislação municipal, REURB, financiamento e capacidade institucional. É pertinente ao acervo por tratar diretamente da implementação municipal da assistência técnica; seu recorte é a política habitacional urbana de um município, sem tratar de ATER nem de outros temas rurais."
+ }
 }

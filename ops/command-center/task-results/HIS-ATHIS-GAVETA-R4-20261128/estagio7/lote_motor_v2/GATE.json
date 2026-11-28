@@ -1,0 +1,19 @@
+{
+  "estado": "REVISAR",
+  "lote": "/Users/fabiotakwara/.hermes/cache/scratch/his-athis-r4-r1/obras/lote_motor_v2",
+  "unidades": 18176,
+  "por_gate": {
+    "G1": 0,
+    "G2": 0,
+    "G3": 0,
+    "G4": 0,
+    "G5": 0,
+    "G6": 0,
+    "G7": 0,
+    "G8": 0,
+    "G9": 0
+  },
+  "bloqueantes_acionados": [],
+  "readiness": "NAO_READY",
+  "achados": []
+}

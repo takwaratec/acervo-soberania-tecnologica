@@ -1,237 +1,247 @@
 {
-  "obra": "cardoso-2022-assessoria-tecnica",
-  "titulo": "Assessoria e assistência técnica para habitação de interesse social: do discurso à construção da prática profissional",
-  "autoria": "Cardoso, Fernanda Simon; Lopes, João Marcos de Almeida",
-  "ano": 2022,
-  "tipo": "artigo",
-  "veiculo": "Revista Brasileira de Estudos Urbanos e Regionais (RBEUR), v. 24, e202210pt",
-  "doi_ou_url": "https://doi.org/10.22296/2317-1529.rbeur.202210pt",
-  "tese": "As noções de 'assessoria' e 'assistência' técnica não são sinônimos nem uma questão apenas vocabular: elas nasceram de trajetórias históricas distintas — a assessoria, na prática junto a movimentos sociais de moradia; a assistência, na lei —, e a disputa não resolvida entre esses sentidos impede que a ATHIS (Assistência Técnica para Habitação de Interesse Social) se consolide como prática profissional e política pública.",
-  "objetivo": "Estabelecer um diálogo entre as noções de assessoria e assistência técnica a partir do ofício de arquiteto e urbanista, reconstituir o histórico das ações na área após a Lei nº 11.888/2008 e contribuir para delimitar o campo de atuação e uma agenda de políticas públicas em ATHIS.",
-  "metodo": "Ensaio teórico-histórico baseado em revisão de literatura, análise de legislação e de documentos de entidades profissionais, exame de dados secundários (pesquisa CAU/BR-Datafolha de 2015 e dados do Ministério do Desenvolvimento Regional obtidos via e-SIC) e uso de entrevistas já publicadas com Clovis Ilgenfritz e Zezéu Ribeiro. Não há pesquisa de campo própria; a argumentação é conceitual e comparativa entre as trajetórias de 'assessoria' e 'assistência'.",
-  "corpus_da_obra": "Legislação brasileira (Lei Complementar nº 428/1999 de Porto Alegre, Estatuto da Cidade de 2001, Lei nº 11.124/2005, Lei nº 11.888/2008), documentos de entidades (manual do IAB de 2010, carta de assessorias ao CAU/SP em 2017), dados do programa FNHIS 2007-2011 fornecidos pelo Ministério do Desenvolvimento Regional, a pesquisa CAU/BR-Datafolha de 2015 e entrevistas publicadas com Clovis Ilgenfritz e Zezéu Ribeiro, além da literatura acadêmica sobre ATHIS.",
-  "achados_quantitativos": [
-    {
-      "claim": "O projeto que deu origem à Lei nº 11.888/2008 tramitou por dois anos no Congresso antes de ser sancionado.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0022",
-      "pagina": 8,
-      "valor": "dois",
-      "variavel": "tempo de tramitação do projeto de lei",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "No programa 'Habitação de Interesse Social' do FNHIS (Fundo Nacional de Habitação de Interesse Social), vigente de 2007 a 2011, foram contratadas 978 propostas de prestação de serviços de assistência técnica.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0025",
-      "pagina": 9,
-      "valor": "978",
-      "variavel": "propostas contratadas",
-      "unidade_de_medida": "propostas",
-      "denominador": null
-    },
-    {
-      "claim": "As 978 propostas contratadas no programa somaram um investimento de R$ 89,33 milhões.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0025",
-      "pagina": 9,
-      "valor": "89,33",
-      "variavel": "investimento total contratado",
-      "unidade_de_medida": "milhões de reais",
-      "denominador": "978 propostas contratadas"
-    },
-    {
-      "claim": "Apenas 18% das propostas contratadas no programa de assistência técnica do FNHIS foram concluídas.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0025",
-      "pagina": 9,
-      "valor": "18%",
-      "variavel": "propostas concluídas",
-      "unidade_de_medida": "%",
-      "denominador": "978 propostas contratadas"
-    },
-    {
-      "claim": "O Conselho de Arquitetura e Urbanismo (CAU) destina 2% de sua receita de arrecadação ao fomento da assistência técnica.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0026",
-      "pagina": 9,
-      "valor": "2%",
-      "variavel": "receita do CAU destinada ao fomento da assistência técnica",
-      "unidade_de_medida": "%",
-      "denominador": "receita de arrecadação do CAU"
-    },
-    {
-      "claim": "Entre a proposta de lei de iniciativa popular por um fundo nacional de moradia (1991) e a criação efetiva do FNHIS passaram-se catorze anos.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0033",
-      "pagina": 11,
-      "valor": "catorze",
-      "variavel": "intervalo até a criação do FNHIS",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto de lei de iniciativa popular de 1991 arrecadou um milhão de assinaturas para ser levado a Brasília.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0036",
-      "pagina": 11,
-      "valor": "um milhão",
-      "variavel": "assinaturas coletadas",
-      "unidade_de_medida": "assinaturas",
-      "denominador": null
-    },
-    {
-      "claim": "A assessoria técnica Peabiru, que organizou as Oficinas de Assistência Técnica para HIS em 2016, acumulava então mais de vinte anos de atuação.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0045",
-      "pagina": 14,
-      "valor": "vinte",
-      "variavel": "tempo de atuação da assessoria Peabiru",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo a pesquisa CAU/BR-Datafolha de 2015, apenas 15% dos brasileiros que já construíram ou reformaram contrataram os serviços de arquitetos e/ou engenheiros.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0059",
-      "pagina": 18,
-      "valor": "15%",
-      "variavel": "contratação de arquiteto ou engenheiro por quem construiu ou reformou",
-      "unidade_de_medida": "%",
-      "denominador": "brasileiros que já construíram ou reformaram"
-    },
-    {
-      "claim": "A mesma pesquisa indicou que 85% da população nunca utilizou serviços de arquiteto ou engenheiro, sobretudo por questões financeiras.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0059",
-      "pagina": 18,
-      "valor": "85%",
-      "variavel": "população que nunca utilizou serviços de arquiteto ou engenheiro",
-      "unidade_de_medida": "%",
-      "denominador": "população brasileira"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "Mais de uma década após a promulgação da Lei nº 11.888/2008, poucas são as experiências de ATHIS consolidadas no país.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0003",
-      "pagina": 3
-    },
-    {
-      "claim": "A institucionalização da assistência técnica no Legislativo começou na atuação do Sindicato dos Arquitetos no Estado do Rio Grande do Sul (SAERGS), que formulou o Programa de Assistência Técnica para Moradia Econômica (ATME), apresentado em 1977 e depois publicado em livro pelo sindicato.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0007",
-      "pagina": 5
-    },
-    {
-      "claim": "A Lei Complementar nº 428, de 1999, em Porto Alegre, foi a primeira lei municipal do país a regulamentar a assistência técnica, mas, segundo a obra, a normativa ficou apenas no papel.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0012",
-      "pagina": 7
-    },
-    {
-      "claim": "A assistência técnica apareceu pela primeira vez em uma normativa federal no Estatuto da Cidade, em 2001, que a apresentou como instrumento jurídico e político de implementação gratuita para grupos menos favorecidos.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0013",
-      "pagina": 7
-    },
-    {
-      "claim": "Nos anos 1970 a assistência técnica era uma luta apenas da categoria dos arquitetos e urbanistas; com o tempo tornou-se também bandeira da sociedade, dos movimentos sociais e de outras profissões.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0019",
-      "pagina": 8
-    },
-    {
-      "claim": "A Lei nº 11.888/2008 alterou a Lei nº 11.124/2005 para que os programas do FNHIS passassem a englobar a assistência técnica, vinculando-a ao Ministério das Cidades.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0023",
-      "pagina": 8
-    },
-    {
-      "claim": "Ainda que os editais do CAU abram espaço para mais arquitetos atuarem em ATHIS, as ações patrocinadas pelo Conselho são pontuais e não se configuram como política que garanta acesso amplo à moradia digna.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0026",
-      "pagina": 9
-    },
-    {
-      "claim": "As práticas de assessoria surgiram em São Paulo entre o final dos anos 1970 e o início dos anos 1980, articuladas a movimentos de luta por moradia e fundadas em autogestão e ajuda mútua, com participação dos futuros moradores no projeto, na obra e nas decisões.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0030",
-      "pagina": 10
-    },
-    {
-      "claim": "O Funacom (Funaps Comunitário), vigente na gestão de Luiza Erundina em São Paulo (1989-1992), colocou profissionais e movimentos sociais lado a lado como protagonistas da política pública, mas foi encerrado com o fim da gestão, fechando as portas de diversas assessorias.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0030",
-      "pagina": 10
-    },
-    {
-      "claim": "Com o lançamento do PMCMV (Programa Minha Casa Minha Vida) em 2009, as políticas habitacionais foram centralizadas nesse programa e o FNHIS foi relegado a segundo plano; na fala de um líder do movimento citada no artigo, o governo 'acabou com o FNHIS'.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0034",
-      "pagina": 11
-    },
-    {
-      "claim": "As assessorias vivem uma contradição: é praticamente impossível desassociar-se do Estado na produção de moradia popular, e, ao atuar em programas públicos, esses grupos se tornam prestadores de serviços que 'se transformam aos poucos em assistência'.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0038",
-      "pagina": 12
-    },
-    {
-      "claim": "Para os defensores da assessoria, esta é um trabalho coletivo com participação da população e incentivo à formação de movimentos populares, enquanto a assistência teria caráter meramente técnico de projeto e construção, e até assistencialista.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0041",
-      "pagina": 12
-    },
-    {
-      "claim": "Silke Kapp sustenta que 'assistência' conota adesão acrítica ao pressuposto da inferioridade social dos assistidos, enquanto 'assessoria' condiz com uma perspectiva crítica das relações de dominação, e que a razão dessa escolha é histórica, não teórica ou etimológica.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0042",
-      "pagina": 13
-    },
-    {
-      "claim": "O manual do IAB (Instituto de Arquitetos do Brasil) para implantação da ATHIS propõe um programa baseado na relação 'uma família – um profissional – um projeto – uma obra', semelhante ao que o Programa ATME preconizava nos anos 1970.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0043",
-      "pagina": 13
-    },
-    {
-      "claim": "Na assistência, o arquiteto é o agente que auxilia uma população desassistida, incapaz de resolver seus problemas habitacionais com autonomia; os assistidos nunca se conformam como agentes do processo.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0044",
-      "pagina": 13
-    },
-    {
-      "claim": "Nos eventos promovidos pelo CAU, a discussão sobre assistência técnica concentrou-se no Registro de Responsabilidade Técnica (RRT), questionando quem assinaria a responsabilidade de uma reforma em residência autoconstruída antes mesmo de se definir a prática; em junho de 2019 o CAU/BR aprovou uma resolução criando o RRT Social.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0046",
-      "pagina": 15
-    },
-    {
-      "claim": "O artigo registra a apresentação de iniciativas privadas como 'assistência técnica', entre elas o Programa Vivenda, uma startup de reformas rápidas e de baixo custo voltada ao público de baixa renda.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0046",
-      "pagina": 15
-    },
-    {
-      "claim": "A formação de arquitetos e urbanistas é, em geral, elitista: o conteúdo social é pouco abordado na graduação e prevalecem grandes equipamentos como objeto das disciplinas de projeto, alimentando a visão mítica do 'arquiteto autoral'.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0056",
-      "pagina": 17
-    },
-    {
-      "claim": "A ATHIS também é frequentemente defendida como 'oportunidade' ou 'nicho de mercado' para jovens arquitetos, o que a obra problematiza ao perguntar se isso se deve a maior disposição para enfrentar situações complexas ou à aceitação de remuneração menor.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0054",
-      "pagina": 17
-    },
-    {
-      "claim": "O programa 'Habita Brasília', da Companhia Habitacional do Distrito Federal (CODHAB), é apresentado como o programa de política pública mais bem estruturado na área, com dez postos de assistência técnica para famílias em situação precária.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0060",
-      "pagina": 18
-    },
-    {
-      "claim": "A obra conclui que a assistência técnica se estabeleceu no âmbito legislativo federal, mas com pouca consolidação de proposições práticas, enquanto a assessoria técnica permaneceu em escala local, apesar de ter se consolidado em ações efetivas desde a década de 1970.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0062",
-      "pagina": 19
-    },
-    {
-      "claim": "A Lei nº 11.888/2008 é considerada um passo à frente por ser federal, mas seu texto sucinto não é autoaplicável e sua regulamentação é necessária; por isso, ainda é falha para articular um sistema nacional de assistência técnica.",
-      "unidade_id": "cardoso-2022-assessoria-tecnica:u0064",
-      "pagina": 19
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A própria obra reconhece que não há, de forma consolidada, um corpo teórico capaz de compor um amálgama analítico que abarque o conjunto das relações envolvidas na ATHIS.",
-    "A obra declara que não há consenso sedimentado sobre qual deve ser o formato técnico e político das ações de ATHIS, o que limita qualquer conclusão normativa sobre o modelo ideal.",
-    "Os dados sobre o programa de assistência técnica do FNHIS (2007-2011) foram fornecidos pelo Ministério do Desenvolvimento Regional em 2019, via e-SIC, sem que a obra construa ou audite série própria.",
-    "O estudo é teórico-histórico e apoia-se em fontes secundárias e entrevistas já publicadas, sem pesquisa de campo própria sobre as experiências em curso."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Que a Lei nº 11.888/2008 tenha se convertido em política nacional consolidada de ATHIS: a obra afirma o contrário — mais de uma década depois da lei, poucas experiências se consolidaram.",
-    "Que 'assessoria' seja sempre virtuosa e 'assistência' sempre assistencialista: a obra rejeita essa dicotomia e afirma que ela elide o problema central, que é a ausência de consenso sobre o formato técnico e político das ações.",
-    "Que os 978 contratos e os 18% de conclusão representem toda a ATHIS brasileira: esses números se referem apenas ao programa 'Habitação de Interesse Social' do FNHIS entre 2007 e 2011.",
-    "Que as assessorias paulistas sejam o modelo nacional de ATHIS: a obra registra que essa forma de atuação tornou-se particular do estado de São Paulo, ainda que tenha obtido reconhecimento nacional posterior.",
-    "Que a Lei nº 11.888/2008 seja autoaplicável e dispense regulamentação: a obra afirma expressamente que a lei não é autoaplicável e que sua regulamentação é necessária.",
-    "Que o Programa ATME tenha se convertido diretamente em lei federal: ele originou a Lei Complementar nº 428/1999 em Porto Alegre, e o projeto federal só foi sancionado em 2008, após passar por outro deputado e por processo participativo.",
-    "Que o CAU possa formular política pública de habitação: a obra lembra que o Conselho é autarquia federal que orienta, disciplina e fiscaliza a profissão, sem função de criar políticas públicas, o que limita o alcance de seus editais.",
-    "Que a pesquisa CAU/BR-Datafolha de 2015 meça o acesso atual da população à assistência técnica: ela mede a contratação declarada de arquitetos ou engenheiros por quem construiu ou reformou, e é anterior à consolidação dos programas posteriores."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "O artigo é diretamente sobre ATHIS: reconstrói a trajetória da assistência e da assessoria técnica para habitação de interesse social, discute a Lei nº 11.888/2008, os programas do FNHIS e do CAU e a prática profissional de arquitetos e urbanistas junto à população de baixa renda. Não trata de ATER nem de outro tema; entra no acervo como referência conceitual e histórica central para o campo."
+ "obra": "cardoso-2022-assessoria-tecnica",
+ "titulo": "Assessoria e assistência técnica para habitação de interesse social: do discurso à construção da prática profissional",
+ "autoria": "Cardoso, Fernanda Simon; Lopes, João Marcos de Almeida",
+ "ano": 2022,
+ "tipo": "artigo",
+ "veiculo": "Revista Brasileira de Estudos Urbanos e Regionais (RBEUR), v. 24, e202210pt",
+ "doi_ou_url": "https://doi.org/10.22296/2317-1529.rbeur.202210pt",
+ "tese": "As noções de 'assessoria' e 'assistência' técnica não são sinônimos nem uma questão apenas vocabular: elas nasceram de trajetórias históricas distintas — a assessoria, na prática junto a movimentos sociais de moradia; a assistência, na lei —, e a disputa não resolvida entre esses sentidos impede que a ATHIS (Assistência Técnica para Habitação de Interesse Social) se consolide como prática profissional e política pública.",
+ "objetivo": "Estabelecer um diálogo entre as noções de assessoria e assistência técnica a partir do ofício de arquiteto e urbanista, reconstituir o histórico das ações na área após a Lei nº 11.888/2008 e contribuir para delimitar o campo de atuação e uma agenda de políticas públicas em ATHIS.",
+ "metodo": "Ensaio teórico-histórico baseado em revisão de literatura, análise de legislação e de documentos de entidades profissionais, exame de dados secundários (pesquisa CAU/BR-Datafolha de 2015 e dados do Ministério do Desenvolvimento Regional obtidos via e-SIC) e uso de entrevistas já publicadas com Clovis Ilgenfritz e Zezéu Ribeiro. Não há pesquisa de campo própria; a argumentação é conceitual e comparativa entre as trajetórias de 'assessoria' e 'assistência'.",
+ "corpus_da_obra": "Legislação brasileira (Lei Complementar nº 428/1999 de Porto Alegre, Estatuto da Cidade de 2001, Lei nº 11.124/2005, Lei nº 11.888/2008), documentos de entidades (manual do IAB de 2010, carta de assessorias ao CAU/SP em 2017), dados do programa FNHIS 2007-2011 fornecidos pelo Ministério do Desenvolvimento Regional, a pesquisa CAU/BR-Datafolha de 2015 e entrevistas publicadas com Clovis Ilgenfritz e Zezéu Ribeiro, além da literatura acadêmica sobre ATHIS.",
+ "achados_quantitativos": [
+  {
+   "claim": "O projeto que deu origem à Lei nº 11.888/2008 tramitou por dois anos no Congresso antes de ser sancionado.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0022",
+   "pagina": 8,
+   "valor": "dois",
+   "variavel": "tempo de tramitação do projeto de lei",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Após dois anos do projeto em tramitação, a Lei nº 11.888 (BRASIL, 2008) foi sancionada, e esse fato foi altamente comemorado pelos arquitetos e urbanistas."
+  },
+  {
+   "claim": "No programa 'Habitação de Interesse Social' do FNHIS (Fundo Nacional de Habitação de Interesse Social), vigente de 2007 a 2011, foram contratadas 978 propostas de prestação de serviços de assistência técnica.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0025",
+   "pagina": 9,
+   "valor": "978",
+   "variavel": "propostas contratadas",
+   "unidade_de_medida": "propostas",
+   "denominador": null,
+   "denominador_literal": "No entanto, a ini­ ciativa teve pouca representatividade – segundo dados fornecidos pelo Ministério do Desenvolvimento Regional em 20195, foram contratadas nesse período 978 pro­ postas, somando um investimento de R$ 89,33 milhões."
+  },
+  {
+   "claim": "As 978 propostas contratadas no programa somaram um investimento de R$ 89,33 milhões.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0025",
+   "pagina": 9,
+   "valor": "89,33",
+   "variavel": "investimento total contratado",
+   "unidade_de_medida": "milhões de reais",
+   "denominador": "978 propostas contratadas",
+   "denominador_literal": "No entanto, a ini­ ciativa teve pouca representatividade – segundo dados fornecidos pelo Ministério do Desenvolvimento Regional em 20195, foram contratadas nesse período 978 pro­ postas, somando um investimento de R$ 89,33 milhões."
+  },
+  {
+   "claim": "Apenas 18% das propostas contratadas no programa de assistência técnica do FNHIS foram concluídas.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0025",
+   "pagina": 9,
+   "valor": "18%",
+   "variavel": "propostas concluídas",
+   "unidade_de_medida": "%",
+   "denominador": "978 propostas contratadas",
+   "denominador_literal": "Destas, apenas 18% foram concluídas."
+  },
+  {
+   "claim": "O Conselho de Arquitetura e Urbanismo (CAU) destina 2% de sua receita de arrecadação ao fomento da assistência técnica.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0026",
+   "pagina": 9,
+   "valor": "2%",
+   "variavel": "receita do CAU destinada ao fomento da assistência técnica",
+   "unidade_de_medida": "%",
+   "denominador": "receita de arrecadação do CAU",
+   "denominador_literal": "Outras iniciativas vêm sendo promovidas atualmente pelo CAU, que destina 2% de sua receita de arrecadação para o fomento da assistência técnica."
+  },
+  {
+   "claim": "Entre a proposta de lei de iniciativa popular por um fundo nacional de moradia (1991) e a criação efetiva do FNHIS passaram-se catorze anos.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0033",
+   "pagina": 11,
+   "valor": "catorze",
+   "variavel": "intervalo até a criação do FNHIS",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "As experiências de autogestão incentivaram esses movimentos a se organizarem em uma intensa ar­ ticulação nacional, em prol da aprovação da primeira lei de iniciativa popular, que pleiteava a instituição do Fundo Nacional de Moradia Popular.10 O projeto foi concretizado somente catorze anos depois, "
+  },
+  {
+   "claim": "O projeto de lei de iniciativa popular de 1991 arrecadou um milhão de assinaturas para ser levado a Brasília.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0036",
+   "pagina": 11,
+   "valor": "um milhão",
+   "variavel": "assinaturas coletadas",
+   "unidade_de_medida": "assinaturas",
+   "denominador": null,
+   "denominador_literal": "Arrecadou-se um milhão de assinaturas para levar o projeto de lei a Brasília, em 1991."
+  },
+  {
+   "claim": "A assessoria técnica Peabiru, que organizou as Oficinas de Assistência Técnica para HIS em 2016, acumulava então mais de vinte anos de atuação.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0045",
+   "pagina": 14,
+   "valor": "vinte",
+   "variavel": "tempo de atuação da assessoria Peabiru",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "A iniciativa, ancorada na experiência adquirida pelo grupo ao longo de mais de vinte anos de atuação, buscou incentivar a troca de experiências, a construção de leituras e proposições, assim como o protagonismo dos participantes, com o objetivo de debater a prática e aproximar arquitetos e urbanista"
+  },
+  {
+   "claim": "Segundo a pesquisa CAU/BR-Datafolha de 2015, apenas 15% dos brasileiros que já construíram ou reformaram contrataram os serviços de arquitetos e/ou engenheiros.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0059",
+   "pagina": 18,
+   "valor": "15%",
+   "variavel": "contratação de arquiteto ou engenheiro por quem construiu ou reformou",
+   "unidade_de_medida": "%",
+   "denominador": "brasileiros que já construíram ou reformaram",
+   "denominador_literal": "Para a categoria, é frequente o debate não só sobre a função social da profis­ são, como também sobre a valorização do profissional pela sociedade, tendo como pressuposto um trabalho com caráter social, atualmente mais do que necessário em um país onde apenas 15% dos brasileiros que já construíram o"
+  },
+  {
+   "claim": "A mesma pesquisa indicou que 85% da população nunca utilizou serviços de arquiteto ou engenheiro, sobretudo por questões financeiras.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0059",
+   "pagina": 18,
+   "valor": "85%",
+   "variavel": "população que nunca utilizou serviços de arquiteto ou engenheiro",
+   "unidade_de_medida": "%",
+   "denominador": "população brasileira",
+   "denominador_literal": "também ficou demonstrado que 85% da população nunca utilizou esses serviços, sobretudo por conta de questões financeiras;"
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "Mais de uma década após a promulgação da Lei nº 11.888/2008, poucas são as experiências de ATHIS consolidadas no país.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0003",
+   "pagina": 3
+  },
+  {
+   "claim": "A institucionalização da assistência técnica no Legislativo começou na atuação do Sindicato dos Arquitetos no Estado do Rio Grande do Sul (SAERGS), que formulou o Programa de Assistência Técnica para Moradia Econômica (ATME), apresentado em 1977 e depois publicado em livro pelo sindicato.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0007",
+   "pagina": 5
+  },
+  {
+   "claim": "A Lei Complementar nº 428, de 1999, em Porto Alegre, foi a primeira lei municipal do país a regulamentar a assistência técnica, mas, segundo a obra, a normativa ficou apenas no papel.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0012",
+   "pagina": 7
+  },
+  {
+   "claim": "A assistência técnica apareceu pela primeira vez em uma normativa federal no Estatuto da Cidade, em 2001, que a apresentou como instrumento jurídico e político de implementação gratuita para grupos menos favorecidos.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0013",
+   "pagina": 7
+  },
+  {
+   "claim": "Nos anos 1970 a assistência técnica era uma luta apenas da categoria dos arquitetos e urbanistas; com o tempo tornou-se também bandeira da sociedade, dos movimentos sociais e de outras profissões.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0019",
+   "pagina": 8
+  },
+  {
+   "claim": "A Lei nº 11.888/2008 alterou a Lei nº 11.124/2005 para que os programas do FNHIS passassem a englobar a assistência técnica, vinculando-a ao Ministério das Cidades.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0023",
+   "pagina": 8
+  },
+  {
+   "claim": "Ainda que os editais do CAU abram espaço para mais arquitetos atuarem em ATHIS, as ações patrocinadas pelo Conselho são pontuais e não se configuram como política que garanta acesso amplo à moradia digna.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0026",
+   "pagina": 9
+  },
+  {
+   "claim": "As práticas de assessoria surgiram em São Paulo entre o final dos anos 1970 e o início dos anos 1980, articuladas a movimentos de luta por moradia e fundadas em autogestão e ajuda mútua, com participação dos futuros moradores no projeto, na obra e nas decisões.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0030",
+   "pagina": 10
+  },
+  {
+   "claim": "O Funacom (Funaps Comunitário), vigente na gestão de Luiza Erundina em São Paulo (1989-1992), colocou profissionais e movimentos sociais lado a lado como protagonistas da política pública, mas foi encerrado com o fim da gestão, fechando as portas de diversas assessorias.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0030",
+   "pagina": 10
+  },
+  {
+   "claim": "Com o lançamento do PMCMV (Programa Minha Casa Minha Vida) em 2009, as políticas habitacionais foram centralizadas nesse programa e o FNHIS foi relegado a segundo plano; na fala de um líder do movimento citada no artigo, o governo 'acabou com o FNHIS'.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0034",
+   "pagina": 11
+  },
+  {
+   "claim": "As assessorias vivem uma contradição: é praticamente impossível desassociar-se do Estado na produção de moradia popular, e, ao atuar em programas públicos, esses grupos se tornam prestadores de serviços que 'se transformam aos poucos em assistência'.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0038",
+   "pagina": 12
+  },
+  {
+   "claim": "Para os defensores da assessoria, esta é um trabalho coletivo com participação da população e incentivo à formação de movimentos populares, enquanto a assistência teria caráter meramente técnico de projeto e construção, e até assistencialista.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0041",
+   "pagina": 12
+  },
+  {
+   "claim": "Silke Kapp sustenta que 'assistência' conota adesão acrítica ao pressuposto da inferioridade social dos assistidos, enquanto 'assessoria' condiz com uma perspectiva crítica das relações de dominação, e que a razão dessa escolha é histórica, não teórica ou etimológica.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0042",
+   "pagina": 13
+  },
+  {
+   "claim": "O manual do IAB (Instituto de Arquitetos do Brasil) para implantação da ATHIS propõe um programa baseado na relação 'uma família – um profissional – um projeto – uma obra', semelhante ao que o Programa ATME preconizava nos anos 1970.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0043",
+   "pagina": 13
+  },
+  {
+   "claim": "Na assistência, o arquiteto é o agente que auxilia uma população desassistida, incapaz de resolver seus problemas habitacionais com autonomia; os assistidos nunca se conformam como agentes do processo.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0044",
+   "pagina": 13
+  },
+  {
+   "claim": "Nos eventos promovidos pelo CAU, a discussão sobre assistência técnica concentrou-se no Registro de Responsabilidade Técnica (RRT), questionando quem assinaria a responsabilidade de uma reforma em residência autoconstruída antes mesmo de se definir a prática; em junho de 2019 o CAU/BR aprovou uma resolução criando o RRT Social.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0046",
+   "pagina": 15
+  },
+  {
+   "claim": "O artigo registra a apresentação de iniciativas privadas como 'assistência técnica', entre elas o Programa Vivenda, uma startup de reformas rápidas e de baixo custo voltada ao público de baixa renda.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0046",
+   "pagina": 15
+  },
+  {
+   "claim": "A formação de arquitetos e urbanistas é, em geral, elitista: o conteúdo social é pouco abordado na graduação e prevalecem grandes equipamentos como objeto das disciplinas de projeto, alimentando a visão mítica do 'arquiteto autoral'.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0056",
+   "pagina": 17
+  },
+  {
+   "claim": "A ATHIS também é frequentemente defendida como 'oportunidade' ou 'nicho de mercado' para jovens arquitetos, o que a obra problematiza ao perguntar se isso se deve a maior disposição para enfrentar situações complexas ou à aceitação de remuneração menor.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0054",
+   "pagina": 17
+  },
+  {
+   "claim": "O programa 'Habita Brasília', da Companhia Habitacional do Distrito Federal (CODHAB), é apresentado como o programa de política pública mais bem estruturado na área, com dez postos de assistência técnica para famílias em situação precária.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0060",
+   "pagina": 18
+  },
+  {
+   "claim": "A obra conclui que a assistência técnica se estabeleceu no âmbito legislativo federal, mas com pouca consolidação de proposições práticas, enquanto a assessoria técnica permaneceu em escala local, apesar de ter se consolidado em ações efetivas desde a década de 1970.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0062",
+   "pagina": 19
+  },
+  {
+   "claim": "A Lei nº 11.888/2008 é considerada um passo à frente por ser federal, mas seu texto sucinto não é autoaplicável e sua regulamentação é necessária; por isso, ainda é falha para articular um sistema nacional de assistência técnica.",
+   "unidade_id": "cardoso-2022-assessoria-tecnica:u0064",
+   "pagina": 19
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A própria obra reconhece que não há, de forma consolidada, um corpo teórico capaz de compor um amálgama analítico que abarque o conjunto das relações envolvidas na ATHIS.",
+  "A obra declara que não há consenso sedimentado sobre qual deve ser o formato técnico e político das ações de ATHIS, o que limita qualquer conclusão normativa sobre o modelo ideal.",
+  "Os dados sobre o programa de assistência técnica do FNHIS (2007-2011) foram fornecidos pelo Ministério do Desenvolvimento Regional em 2019, via e-SIC, sem que a obra construa ou audite série própria.",
+  "O estudo é teórico-histórico e apoia-se em fontes secundárias e entrevistas já publicadas, sem pesquisa de campo própria sobre as experiências em curso."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que a Lei nº 11.888/2008 tenha se convertido em política nacional consolidada de ATHIS: a obra afirma o contrário — mais de uma década depois da lei, poucas experiências se consolidaram.",
+  "Que 'assessoria' seja sempre virtuosa e 'assistência' sempre assistencialista: a obra rejeita essa dicotomia e afirma que ela elide o problema central, que é a ausência de consenso sobre o formato técnico e político das ações.",
+  "Que os 978 contratos e os 18% de conclusão representem toda a ATHIS brasileira: esses números se referem apenas ao programa 'Habitação de Interesse Social' do FNHIS entre 2007 e 2011.",
+  "Que as assessorias paulistas sejam o modelo nacional de ATHIS: a obra registra que essa forma de atuação tornou-se particular do estado de São Paulo, ainda que tenha obtido reconhecimento nacional posterior.",
+  "Que a Lei nº 11.888/2008 seja autoaplicável e dispense regulamentação: a obra afirma expressamente que a lei não é autoaplicável e que sua regulamentação é necessária.",
+  "Que o Programa ATME tenha se convertido diretamente em lei federal: ele originou a Lei Complementar nº 428/1999 em Porto Alegre, e o projeto federal só foi sancionado em 2008, após passar por outro deputado e por processo participativo.",
+  "Que o CAU possa formular política pública de habitação: a obra lembra que o Conselho é autarquia federal que orienta, disciplina e fiscaliza a profissão, sem função de criar políticas públicas, o que limita o alcance de seus editais.",
+  "Que a pesquisa CAU/BR-Datafolha de 2015 meça o acesso atual da população à assistência técnica: ela mede a contratação declarada de arquitetos ou engenheiros por quem construiu ou reformou, e é anterior à consolidação dos programas posteriores."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "O artigo é diretamente sobre ATHIS: reconstrói a trajetória da assistência e da assessoria técnica para habitação de interesse social, discute a Lei nº 11.888/2008, os programas do FNHIS e do CAU e a prática profissional de arquitetos e urbanistas junto à população de baixa renda. Não trata de ATER nem de outro tema; entra no acervo como referência conceitual e histórica central para o campo."
+ }
 }

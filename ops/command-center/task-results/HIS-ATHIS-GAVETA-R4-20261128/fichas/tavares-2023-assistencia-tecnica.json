@@ -1,540 +1,583 @@
 {
-  "obra": "tavares-2023-assistencia-tecnica",
-  "titulo": "ASSISTÊNCIA TÉCNICA PARA HABITAÇÃO DE INTERESSE SOCIAL (ATHIS) – O planejado e o possível",
-  "autoria": "Tavares, Talires Quesada",
-  "ano": 2023,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura, Urbanismo e Paisagismo, Universidade Federal de Santa Maria (UFSM), Santa Maria (RS) — mestrado; orientadora Giane de Campos Grigoletti, coorientador Edson Luiz Bortoluzzi da Silva",
-  "doi_ou_url": null,
-  "tese": "A Assistência Técnica para Habitação de Interesse Social (ATHIS — serviço público e gratuito de arquitetura e engenharia para famílias de até três salários mínimos, instituído pela Lei federal 11.888/2008) é eficaz como política pública de melhoria habitacional e pode ser exercida em todos os campos da profissão — escritório, universidade, órgão público e conselho profissional —, mas o que se realiza é “o possível” diante do que a lei planejou: ações pontuais, dependentes de captação de recursos e de vontade política, e não uma política de Estado.",
-  "objetivo": "Avaliar aplicações concluídas da ATHIS nos diferentes meios de atuação do arquiteto e urbanista (acadêmico, comercial/escritório e órgãos públicos) sob a ótica dos profissionais que as implementam, e propor aprimoramentos para ações em andamento ou futuras em cada campo.",
-  "metodo": "Revisão narrativa (não sistemática) em CAPES e Google Acadêmico, restrita aos últimos dez anos (u0070, u0074, u0075), seguida da seleção de quatro ações de ATHIS já concluídas, uma por esfera de atuação, e de entrevistas semiestruturadas com uma profissional de cada ação, realizadas remotamente por Google Meet entre agosto de 2021 e novembro de 2022, com roteiro de nove blocos (conceito, referências, atores, aplicação, experiências, legislação, recursos, pandemia e questões específicas) e análise de conteúdo em três etapas — organização, codificação e categorização (Bardin). A pesquisa foi submetida ao Comitê de Ética da UFSM (CAAE 54180221.5.0000.5346).",
-  "corpus_da_obra": "Quatro ações, cada uma representada por uma entrevistada: (1) o projeto de extensão Adote uma Casa, da Universidade Vila Velha (ES), com reformas pontuais em São José (Vitória) e Vila Dom João Batista (Vila Velha), entrevista com a arquiteta Andreia Fernandes Muniz (12/04/2022); (2) o escritório Ambiente Arquitetura / Ambiente Trabalho, de São Paulo, atuante em mutirão e autogestão desde 1991, entrevista com a arquiteta Maria Isabel N. S. Cabral (06 e 08/11/2022); (3) o CAU/RS, por seu Gabinete de ATHIS e o projeto Nenhuma Casa sem Banheiro, entrevista com a arquiteta Sandra Helena Lehnen Becker (06/08/2021 e 26/09/2022); (4) a Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB/DF), entrevista com a arquiteta Sandra Maria França Marinho (04/07/2022). Somam-se fontes documentais: a Lei 11.888/2008, notícias e páginas institucionais das quatro ações, publicações do CAU, do IAB e da FNA, e dados secundários do IBGE, da Fundação João Pinheiro e da ABRAINC. As transcrições integrais estão nos apêndices.",
-  "achados_quantitativos": [
-    {
-      "claim": "Em 2019 o Brasil tinha um déficit habitacional de 7,97 milhões de moradias e pelo menos 874 mil moradias precárias, segundo a ABRAINC.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0010",
-      "pagina": 11,
-      "valor": "7,97 milhões",
-      "variavel": "déficit habitacional medido pela ABRAINC em 2019",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "O Censo de 2000 apontava déficit de 6,6 milhões de novas moradias, 81,8% delas em áreas urbanas e cerca de 83% entre famílias com até três salários mínimos.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0014",
-      "pagina": 22,
-      "valor": "6,6 milhões",
-      "variavel": "déficit habitacional apontado pelo Censo de 2000",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2016 o CAU/BR deliberou destinar 2% do seu orçamento anual ao apoio de ações de assistência técnica pública e gratuita.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0016",
-      "pagina": 23,
-      "valor": "2%",
-      "variavel": "orçamento anual do CAU/BR destinado à ATHIS a partir de 2016",
-      "unidade_de_medida": "%",
-      "denominador": null
-    },
-    {
-      "claim": "O Ato Normativo nº 1, de 1970, dispensava de responsabilidade técnica de arquiteto ou engenheiro as edificações de um pavimento com metragem de até 80 m², o que abrangia a habitação de interesse social.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0038",
-      "pagina": 35,
-      "valor": "80 m²",
-      "variavel": "metragem máxima isenta de responsabilidade técnica pelo Ato Normativo nº 1 de 1970",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "O Estatuto da Cidade (Lei 10.257/2001) foi aprovado após tramitação de 11 anos e reconheceu a assistência técnica gratuita como instrumento da política urbana.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0047",
-      "pagina": 38,
-      "valor": "11 anos",
-      "variavel": "duração da tramitação do Estatuto da Cidade",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "A chamada pública de 2005 do Ministério das Cidades recebeu experiências de 17 estados e do Distrito Federal, e 12 delas foram convidadas para exposição oral.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0051",
-      "pagina": 40,
-      "valor": "17",
-      "variavel": "estados que participaram da chamada pública de experiências de assistência técnica (2005)",
-      "unidade_de_medida": "estados",
-      "denominador": "27 unidades da federação"
-    },
-    {
-      "claim": "Cerca de 35% do PIB da construção civil vinha do mercado de autogestão (obras novas, melhorias, ampliações e reformas), e 51% dos entrevistados pretendiam reformar a casa.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0054",
-      "pagina": 42,
-      "valor": "35%",
-      "variavel": "participação do mercado de autogestão no PIB da construção civil (2009)",
-      "unidade_de_medida": "%",
-      "denominador": "PIB da construção civil"
-    },
-    {
-      "claim": "O Programa Casa Verde e Amarela (Lei 14.118/2021) atende famílias urbanas com renda mensal de até R$ 7.000,00 e famílias rurais com renda anual de até R$ 84.000,00.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0060",
-      "pagina": 43,
-      "valor": "R$ 7.000,00",
-      "variavel": "renda mensal máxima das famílias urbanas no Programa Casa Verde e Amarela",
-      "unidade_de_medida": "R$/mês",
-      "denominador": null
-    },
-    {
-      "claim": "A Lei Federal 11.888/2008 criou a assistência técnica pública e gratuita para famílias com renda mensal de até 3 salários mínimos, para construir ou reformar moradia no meio urbano ou rural.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0064",
-      "pagina": 46,
-      "valor": "3 salários mínimos",
-      "variavel": "renda mensal máxima das famílias atendidas pela Lei 11.888/2008",
-      "unidade_de_medida": "salários mínimos",
-      "denominador": null
-    },
-    {
-      "claim": "Até 2020 o projeto de extensão Adote uma Casa (UVV/ES) havia entregue cinco reformas, viabilizadas por doações de empresas locais.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0087",
-      "pagina": 58,
-      "valor": "cinco",
-      "variavel": "reformas entregues pelo projeto Adote uma Casa até 2020",
-      "unidade_de_medida": "reformas",
-      "denominador": null
-    },
-    {
-      "claim": "Os conjuntos Florestan Fernandes e José Maria Amaral, entregues em 2018 na periferia de São Paulo, têm 396 apartamentos por lote, com unidades de 58 m², acima do limite de 42 m² da faixa 1 do Minha Casa Minha Vida Entidades.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0090",
-      "pagina": 60,
-      "valor": "396",
-      "variavel": "apartamentos por lote nos conjuntos Florestan Fernandes e José Maria Amaral",
-      "unidade_de_medida": "apartamentos",
-      "denominador": null
-    },
-    {
-      "claim": "O condomínio Colinas do Oeste, no Jaraguá (São Paulo), finalizado em 2006 pelo Crédito Solidário, tem 200 unidades habitacionais em 10 blocos, com 56 m² por unidade.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0091",
-      "pagina": 61,
-      "valor": "200",
-      "variavel": "unidades habitacionais do condomínio Colinas do Oeste",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Pesquisa Datafolha para o CAU (2015) indicou que 70% da população economicamente ativa não contrataria um arquiteto para construir ou reformar.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0094",
-      "pagina": 63,
-      "valor": "70%",
-      "variavel": "população economicamente ativa que não contrataria arquiteto (Datafolha/CAU 2015)",
-      "unidade_de_medida": "%",
-      "denominador": "população economicamente ativa"
-    },
-    {
-      "claim": "No Nenhuma Casa sem Banheiro o CAU/RS repassa R$ 1.600,00 por domicílio para coordenação da entidade e atendimento dos arquitetos, com limite de 300 unidades sanitárias, e o governo do RS entrou com R$ 56.000,00 para materiais ou mão de obra.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0099",
-      "pagina": 66,
-      "valor": "R$ 1.600,00",
-      "variavel": "repasse do CAU/RS por domicílio no projeto Nenhuma Casa sem Banheiro",
-      "unidade_de_medida": "R$/domicílio",
-      "denominador": null
-    },
-    {
-      "claim": "Até 2022 a CODHAB/DF operava 12 postos de assistência técnica descentralizados, quatro deles ligados ao Projeto na Medida.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0102",
-      "pagina": 67,
-      "valor": "12",
-      "variavel": "postos de assistência técnica da CODHAB/DF até 2022",
-      "unidade_de_medida": "postos",
-      "denominador": null
-    },
-    {
-      "claim": "O Projeto na Medida libera 35 mil reais para obras de reforma e 75 mil reais para reconstrução, com visitas de engenheiro, arquiteto e assistente social e projeto arquitetônico.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0103",
-      "pagina": 68,
-      "valor": "35 mil",
-      "variavel": "recurso por obra de reforma no Projeto na Medida (CODHAB/DF)",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A CODHAB já realizou cerca de 50 mutirões de renovação urbana e contribuiu para aproximadamente 12 concursos públicos de arquitetura.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0104",
-      "pagina": 69,
-      "valor": "50",
-      "variavel": "mutirões de renovação urbana realizados pela CODHAB",
-      "unidade_de_medida": "mutirões",
-      "denominador": null
-    },
-    {
-      "claim": "Para a entrevistada do CAU/RS, o mercado tradicional se reserva aos 15% da população que acha que vai acessar o arquiteto, quando a função social do profissional está voltada aos outros 85%.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0111",
-      "pagina": 74,
-      "valor": "15%",
-      "variavel": "população que o mercado tradicional acredita atender",
-      "unidade_de_medida": "%",
-      "denominador": null
-    },
-    {
-      "claim": "As quatro entrevistadas citaram 7 instituições ou departamentos como referência de atuação, e nenhuma mencionou livros, dissertações ou teses sobre ATHIS.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0119",
-      "pagina": 76,
-      "valor": "7",
-      "variavel": "instituições ou departamentos citados como referência pelas entrevistadas",
-      "unidade_de_medida": "instituições",
-      "denominador": null
-    },
-    {
-      "claim": "As entrevistas revelaram 10 critérios distintos de seleção de famílias, do vínculo com movimentos por moradia à residência de mais de 5 anos no local e à ausência de inscrição em outro programa habitacional.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0122",
-      "pagina": 78,
-      "valor": "10",
-      "variavel": "critérios de seleção de famílias identificados nas entrevistas",
-      "unidade_de_medida": "critérios",
-      "denominador": null
-    },
-    {
-      "claim": "O primeiro contato de Isabel Cabral com ATHIS foi em 1990, na gestão Erundina, dando assistência técnica para construir 36 sobrados em parte de uma favela de São Paulo.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0123",
-      "pagina": 78,
-      "valor": "36",
-      "variavel": "sobrados construídos no primeiro trabalho de assessoria de Isabel Cabral (1990)",
-      "unidade_de_medida": "sobrados",
-      "denominador": null
-    },
-    {
-      "claim": "O RRT social criado pelo CAU permite registrar o atendimento de até 100 famílias numa mesma cidade, com possibilidade de alteração em 6 meses.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0129",
-      "pagina": 80,
-      "valor": "100",
-      "variavel": "famílias atendidas por um único RRT social",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A dissertação apresentou e analisou quatro ações no âmbito da Lei 11.888/2008: um escritório, um projeto de extensão universitária, uma empresa pública do DF e um conselho profissional.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0207",
-      "pagina": 115,
-      "valor": "quatro",
-      "variavel": "ações analisadas pela dissertação",
-      "unidade_de_medida": "ações",
-      "denominador": null
-    },
-    {
-      "claim": "No Adote uma Casa a etapa de planejamento, que identifica território e família, leva em torno de 4 meses, antes do levantamento, do projeto, da captação de recursos e da obra.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0341",
-      "pagina": 157,
-      "valor": "4 meses",
-      "variavel": "duração da etapa de identificação do território e da família no Adote uma Casa",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    },
-    {
-      "claim": "O Adote uma Casa executa uma casa por ano, no mínimo, dividindo o ano entre identificação e projeto no primeiro semestre e execução no segundo.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0343",
-      "pagina": 157,
-      "valor": "uma casa por ano",
-      "variavel": "capacidade de execução anual do Adote uma Casa",
-      "unidade_de_medida": "casas/ano",
-      "denominador": null
-    },
-    {
-      "claim": "A campanha do IAB defendia 5.535 municípios com assistência técnica; no Espírito Santo, nenhum dos 70 e poucos municípios tem ATHIS pelo poder público.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0370",
-      "pagina": 162,
-      "valor": "5.535",
-      "variavel": "municípios que a campanha do IAB queria com ATHIS",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "No Adote uma Casa o morador não paga nada: 100% do custo é doado por parceiros, empresários e comércio.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0373",
-      "pagina": 163,
-      "valor": "100%",
-      "variavel": "parcela do Adote uma Casa custeada por doação",
-      "unidade_de_medida": "%",
-      "denominador": null
-    },
-    {
-      "claim": "Na pesquisa Datafolha/CAU de 2015, 54% dos entrevistados já haviam feito reforma ou construção, mas apenas 15% contrataram arquiteto ou engenheiro — ou seja, 85% desse grupo tocou a obra por conta própria.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0383",
-      "pagina": 165,
-      "valor": "54%",
-      "variavel": "entrevistados que já fizeram reforma ou construção (Datafolha/CAU 2015)",
-      "unidade_de_medida": "%",
-      "denominador": "universo de entrevistados"
-    },
-    {
-      "claim": "O edital de fomento do CAU/RS de 2018, voltado a divulgação da assistência técnica, recebeu 14 projetos inscritos de universidades, entidades e organizações da sociedade civil.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0389",
-      "pagina": 166,
-      "valor": "14",
-      "variavel": "projetos inscritos no edital de fomento do CAU/RS em 2018",
-      "unidade_de_medida": "projetos",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo o déficit calculado pela Fundação João Pinheiro, o Rio Grande do Sul tinha 11 mil famílias sem unidade sanitária, base do Nenhuma Casa sem Banheiro.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0407",
-      "pagina": 168,
-      "valor": "11 mil",
-      "variavel": "famílias do Rio Grande do Sul sem unidade sanitária",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "No projeto da prefeitura do Conde (PB) a unidade sanitária custou entre 3.500 e 15 mil reais, contra cerca de 11 mil reais na FUNASA, com custo médio de 7 mil reais para 60 famílias atendidas.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0410",
-      "pagina": 169,
-      "valor": "7 mil",
-      "variavel": "custo médio da unidade sanitária no projeto do Conde (PB)",
-      "unidade_de_medida": "R$/unidade",
-      "denominador": "60 famílias atendidas"
-    },
-    {
-      "claim": "A prefeitura do Conde (PB), entre 2017 e 2020, teve na secretaria de planejamento uma equipe de cerca de 8 arquitetos, que criou o escritório público de assistência técnica.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0419",
-      "pagina": 170,
-      "valor": "8 arquitetos",
-      "variavel": "equipe de arquitetos da secretaria de planejamento do Conde (PB)",
-      "unidade_de_medida": "arquitetos",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2021 o Nenhuma Casa sem Banheiro foi viabilizado em 3 municípios do Rio Grande do Sul, por entidades e associações de arquitetos, com ou sem participação do poder público.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0432",
-      "pagina": 173,
-      "valor": "3 municípios",
-      "variavel": "municípios gaúchos com o Nenhuma Casa sem Banheiro viabilizado",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto foi ampliado aos 30 municípios da região metropolitana, mas apenas 8 encaminharam a documentação no prazo definido pela secretaria de obras.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0433",
-      "pagina": 173,
-      "valor": "30 municípios",
-      "variavel": "municípios da região metropolitana de Porto Alegre no escopo do projeto",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "A chamada pública previa cerca de 60 profissionais credenciados, 2 arquitetos por município e atendimento de 5 famílias cada, em lotes de 10 unidades sanitárias até atingir 300 banheiros.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0439",
-      "pagina": 174,
-      "valor": "300",
-      "variavel": "banheiros previstos como limite do Nenhuma Casa sem Banheiro",
-      "unidade_de_medida": "banheiros",
-      "denominador": null
-    },
-    {
-      "claim": "A contrapartida municipal varia de município para município, com casos observados entre 17% e 25% do valor total do recurso recebido.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0442",
-      "pagina": 174,
-      "valor": "17 a 25%",
-      "variavel": "contrapartida exigida dos municípios no Nenhuma Casa sem Banheiro",
-      "unidade_de_medida": "%",
-      "denominador": null
-    },
-    {
-      "claim": "O CAU realizou em 2020 um concurso nacional de protótipos de unidades sanitárias com 5 projetos vencedores, dos quais um estava sendo construído em Eldorado.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0477",
-      "pagina": 183,
-      "valor": "5",
-      "variavel": "projetos vencedores do concurso nacional de protótipos de unidades sanitárias",
-      "unidade_de_medida": "projetos",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2021 o governo do Rio Grande do Sul assinou 1.700.000 reais para as primeiras melhorias sanitárias, após três anos sem nenhum convênio do programa estadual.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0484",
-      "pagina": 185,
-      "valor": "1.700.000",
-      "variavel": "recursos estaduais destinados às primeiras melhorias sanitárias em 2021",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A CODHAB opera de 2 modos: equipe própria até 2018 e escritórios terceirizados licitados, instalados nas comunidades como réplicas da companhia, para tentar ganhar escala.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0511",
-      "pagina": 193,
-      "valor": "2",
-      "variavel": "modos de execução da ATHIS na CODHAB/DF",
-      "unidade_de_medida": "modos",
-      "denominador": null
-    },
-    {
-      "claim": "O prazo ideal de atendimento por família na CODHAB é de 3 a 4 meses, mas na pandemia havia famílias esperando 2 anos, e pacotes de empresas chegam a 5 ou 6 meses.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0516",
-      "pagina": 194,
-      "valor": "3 a 4 meses",
-      "variavel": "prazo ideal de atendimento por família na CODHAB/DF",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    },
-    {
-      "claim": "A CODHAB contabiliza cerca de 1200 atendimentos diretos, podendo chegar a 1500, com multiplicação de 3,3 beneficiados por núcleo familiar segundo o IBGE.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0526",
-      "pagina": 197,
-      "valor": "1200",
-      "variavel": "atendimentos diretos realizados pela CODHAB/DF",
-      "unidade_de_medida": "atendimentos",
-      "denominador": null
-    },
-    {
-      "claim": "Somando 35 mil reais de reforma e cerca de 6 mil reais mensais da estrutura do escritório, a CODHAB chega a 41 mil reais por assistência técnica prestada.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0531",
-      "pagina": 198,
-      "valor": "41 mil",
-      "variavel": "custo total por assistência técnica prestada na CODHAB/DF",
-      "unidade_de_medida": "R$/atendimento",
-      "denominador": null
-    },
-    {
-      "claim": "A CODHAB parou por 6 a 7 meses no início da pandemia e acumulou um passivo que levou mais de um ano para ser colocado em dia.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0562",
-      "pagina": 207,
-      "valor": "6 a 7 meses",
-      "variavel": "período inicial de paralisação das atividades da CODHAB na pandemia",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A política de habitação padronizada do BNH separou projeto e execução: quem podia pagar projetava a própria casa, e quem não podia recebia uma moradia padronizada sem contato com profissional — o que fez habitação de interesse social e assistência técnica virarem sinônimos de financiamento.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0035",
-      "pagina": 34
-    },
-    {
-      "claim": "O SAERGS e o IAB se opuseram ao Ato Normativo nº 1/1970 argumentando que a assistência técnica à moradia deveria estar no mesmo nível da assistência médica, jurídica e social já incorporadas aos programas de ação social do poder público.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0039",
-      "pagina": 35
-    },
-    {
-      "claim": "Com o Minha Casa Minha Vida, o atendimento ao déficit quantitativo passou a ser o foco e a ATHIS ficou secundária, porque os recursos públicos foram direcionados à produção de moradia por construtoras e empreiteiras.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0054",
-      "pagina": 42
-    },
-    {
-      "claim": "Levantamento do CAU/RS com o Comitê de Dados do estado apontou, em 2020, que a quantidade de domicílios sem unidade sanitária no Rio Grande do Sul havia dobrado em relação ao Censo de 2010 do IBGE.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0097",
-      "pagina": 64
-    },
-    {
-      "claim": "Para Andreia Muniz (UVV), a lei é clara sobre o que é ATHIS e sobre quem pode fazê-la, mas não especifica como o trabalho deve ser feito, o que deixa a forma de atuação para quem executa.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0108",
-      "pagina": 72
-    },
-    {
-      "claim": "Para o CAU/RS, o conselho eventualmente contata a população, mas esse não é seu papel: cabe a ele promover e divulgar a lei e mostrar a outros agentes a viabilidade da política.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0128",
-      "pagina": 79
-    },
-    {
-      "claim": "A participação dos moradores na ATHIS fica restrita aos ajustes de projeto e não alcança a execução da obra, por questões de segurança física dos envolvidos em mutirão e de responsabilidade técnica da pessoa jurídica.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0138",
-      "pagina": 83
-    },
-    {
-      "claim": "Para Isabel Cabral, a maior lacuna da legislação de ATHIS não está no texto da lei, mas na ausência de um recurso específico que sustente a prática dos profissionais, além da falta de uma residência em arquitetura.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0155",
-      "pagina": 91
-    },
-    {
-      "claim": "Sandra Becker sustenta que “os recursos existem, o que falta é projetos”: as cidades gastam na urbanização pelo caminho mais fácil, com licitações prontas, e é preciso criar modos de operação para aplicar o recurso existente em melhorias habitacionais.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0163",
-      "pagina": 95
-    },
-    {
-      "claim": "A população que a lei pretende atender desconhece a existência da ATHIS e o que ela pode fazer; por isso a divulgação precisa chegar à base, e não ficar restrita a palestras e cursos para profissionais.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0202",
-      "pagina": 112
-    },
-    {
-      "claim": "O projeto Pigmeus, em ocupação do centro de São Paulo de 1997, é apontado como marco: entregue em 2001/2002, foi o primeiro empreendimento social da área central com elevador, resultado de luta dos movimentos e de trabalho social de informação para uso e manutenção.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0304",
-      "pagina": 145
-    },
-    {
-      "claim": "Isabel Cabral avalia que a Lei 11.888 ajudou principalmente nas urbanizações e regularizações, mas não impactou a produção habitacional, que já seguia legislação municipal e estadual.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0312",
-      "pagina": 147
-    },
-    {
-      "claim": "Andreia Muniz conclui, após cinco anos de atuação, que o pilar da ATHIS é a equipe multidisciplinar: “fazer assistência técnica só com arquiteto não existe”, além de território consolidado, parceiro local e metodologia com prazos definidos.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0358",
-      "pagina": 160
-    },
-    {
-      "claim": "O CAU/RS insiste que a assistência técnica, embora muito reforçada no debate nacional, não é a única forma de fazer política habitacional — é uma entre outras.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0394",
-      "pagina": 167
-    },
-    {
-      "claim": "O CAU/RS argumenta que a assistência técnica promove saúde e gera economia ao serviço público: tem custo do profissional, mas compensa pela customização do projeto às necessidades de cada família, em vez de soluções padronizadas.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0411",
-      "pagina": 169
-    },
-    {
-      "claim": "Para Sandra Marinho, a ATHIS se volta à inadequação de moradias já construídas e autoconstruídas, e não à construção de casas novas; programas municipais que só distribuem materiais e instrução não resolvem o problema.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0456",
-      "pagina": 177
-    },
-    {
-      "claim": "A obra registra o impasse da escala: a ATHIS dificilmente chegará ao volume do Minha Casa Minha Vida sem perder a qualidade, porque traz na origem o atendimento casa a casa e a adequação às peculiaridades de cada família.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0495",
-      "pagina": 188
-    },
-    {
-      "claim": "Sandra Marinho afirma que assistência técnica é política pública e responsabilidade do Estado: outros atores podem apoiar, mas a responsabilidade principal não pode ser delegada a eles.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0499",
-      "pagina": 189
-    },
-    {
-      "claim": "A obra alerta que, sem um ator político fixo dentro da estrutura e sem previsão orçamentária, a política de assistência técnica é facilmente desmontada na troca de dirigentes.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0537",
-      "pagina": 200
-    },
-    {
-      "claim": "A ATHIS é descrita como produtora de esperança e empoderamento: moradores em depressão mudam de comportamento depois da reforma, e o espaço com luz, ventilação e cor ajuda a “enxergar um pouco mais longe”.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0546",
-      "pagina": 203
-    },
-    {
-      "claim": "Para a CODHAB, falta tornar a ATHIS intersetorial, cruzando o planejamento estratégico do governo — só assim ela se torna madura o suficiente para não ser desmanchada.",
-      "unidade_id": "tavares-2023-assistencia-tecnica:u0556",
-      "pagina": 206
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A revisão de literatura é narrativa, forma não sistematizada em que os critérios de seleção são variáveis e arbitrários, sem protocolo reproduzível de busca e avaliação (u0070, p.49).",
-    "O estudo cobre apenas quatro ações e uma única profissional por instituição, escolhidas por critérios de conveniência — ação concluída, foco em reforma habitacional, disponibilidade para entrevista remota e autorização de divulgação (u0075, u0076, u0078, p.52-53).",
-    "As entrevistas foram feitas remotamente, por Google Meet, por causa do isolamento social da pandemia de Covid-19 entre 2020 e 2022, o que alterou a coleta em relação ao contato presencial (u0071, p.49).",
-    "A obra circunscreve o objeto à aplicação da ATHIS em reforma habitacional, não cobrindo produção nova, regularização fundiária ou urbanização como foco de análise (u0075, p.52).",
-    "As próprias entrevistadas relatam fazer pouco retorno pós-obra: a avaliação da percepção do morador depois de algum tempo foi feita de forma empírica e esporádica, não como levantamento sistemático (u0298, p.142-143; u0353, p.159).",
-    "A dissertação não avalia as ações sob a ótica dos beneficiados; propõe isso explicitamente como continuidade da pesquisa, junto com a ampliação a arquitetos de ONGs e a outras profissões (u0210, p.116).",
-    "A proposição final sobre “modos de aplicação” por esfera profissional é síntese interpretativa da autora a partir de quatro entrevistas, não resultado de teste ou de comparação controlada entre as ações (u0176, u0207, p.102 e p.115).",
-    "O trabalho reconhece que a temática “ainda precisa ser aprofundada” e que é difícil enxergar, no longo prazo, os limites e resultados de uma prática “que ainda está em seu berço construtivo” (u0206, p.113)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que a obra mediu o efeito da ATHIS na saúde dos moradores: não há medição clínica, epidemiológica ou comparativo antes/depois; o que existe são relatos de entrevistadas e a intenção declarada de firmar parcerias com universidades para medir (u0411, u0443, u0472).",
-    "Não se pode generalizar os resultados das quatro ações para o conjunto do país: são quatro casos escolhidos por conveniência, com uma entrevistada cada, em três estados e no DF (u0075, u0078, u0207).",
-    "Não se pode dizer que a Lei 11.888/2008 esteja implementada como política nacional: a obra afirma o contrário, que a lei é desconhecida e pouco aplicada, e que no Espírito Santo nenhum dos mais de 70 municípios tem ATHIS pelo poder público (u0197, u0370).",
-    "Não se pode apresentar o “SUS da arquitetura” como programa existente: é analogia e horizonte defendido pelas entrevistadas, com a ressalva de que o SUS levou décadas para ser criado (u0398, u0402, u0493).",
-    "Não se pode tratar os déficits de 7,97 milhões (2019) e 6,6 milhões (Censo 2000) de moradias como achados primários da pesquisa: são dados da ABRAINC e do Censo citados pela obra (u0010, u0014).",
-    "Não se pode dizer que os 2% do orçamento do CAU existem desde a Lei 11.888, de 2008: a destinação foi deliberada em 2016 e aplicada a todos os CAU/UF a partir de 2017 (u0016, u0385, u0467).",
-    "Não se pode somar ou reconciliar os valores estaduais do Nenhuma Casa sem Banheiro: a obra registra R$ 56.000,00 para materiais ou mão de obra (u0099) e, na mesma entrevista, R$ 5.600,00 por lote de dez unidades (u0441) e “esses 56 mil reais” para as dez unidades mensais (u0442) — há divergência interna que impede afirmar um valor unitário por banheiro.",
-    "Não se pode apresentar os 1.200 “projetos” da CODHAB como reformas habitacionais: o número agregado inclui intervenções urbanas de requalificação de espaços, e a própria entrevistada diz que o dado não está organizado em indicadores (u0525, u0570).",
-    "Não se pode dizer que a CODHAB atende famílias de até três salários mínimos na prática: três é o teto legal, mas a companhia relata atender famílias abaixo de um salário mínimo, com renda frequentemente inferior a R$ 350,00 (u0501, u0507, u0508).",
-    "Não se pode usar “assessoria técnica” e “ATHIS” como sinônimos: a obra registra a distinção feita pelas entrevistadas — ATHIS é política pública gratuita, assessoria técnica é serviço remunerado prestado a movimentos e coletivos (u0108, u0453).",
-    "Não se pode afirmar que o Adote uma Casa trabalha com mutirão e autoconstrução: a coordenadora relata que tentou mobilizar as famílias e não conseguiu, porque os moradores trabalham no horário da obra (u0348).",
-    "Não se pode dizer que o CAU/RS executa as obras do Nenhuma Casa sem Banheiro: o conselho coordena, credencia entidades e arquitetos, o estado entra com material e o município com mão de obra (u0435, u0439).",
-    "Não se pode citar os R$ 7 mil de custo médio da unidade sanitária do Conde como padrão nacional: é o resultado de 60 famílias em um município paraibano de 20 mil habitantes, apresentado como referência de adaptação ao existente (u0408, u0410).",
-    "Não se pode tratar as percentagens da pesquisa Datafolha/CAU de 2015 (54%, 15%, 70%, 85%) como medição da ATHIS: elas medem contratação de arquiteto pela população em geral, e são citadas de segunda mão pela obra (u0094, u0383).",
-    "Não se pode afirmar que a obra cobre ATHIS rural ou ATER: ainda que a lei preveja meio urbano ou rural, os quatro casos e as recomendações são urbanos, voltados a favelas, ocupações, cortiços e áreas regularizáveis (u0064, u0075)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "É obra central do eixo ATHIS: reconstrói a trajetória da assistência técnica no Brasil (do Ato Normativo nº 1/1970 e do ATME de Porto Alegre ao Estatuto da Cidade e à Lei 11.888/2008) e examina, com entrevistas, como a lei é aplicada em quatro frentes — extensão universitária, escritório privado de assessoria, conselho profissional e empresa pública habitacional. Para o acervo, serve como fonte sobre (a) a distinção entre ATHIS e assessoria técnica, (b) os arranjos de financiamento e as dificuldades de captação de recursos, (c) o problema da escala e da responsabilidade técnica (RRT social), e (d) o desenho institucional do CAU/RS (Gabinete de ATHIS, Nenhuma Casa sem Banheiro) e da CODHAB/DF. É limítrofe no método — quatro entrevistas, revisão narrativa e nenhuma avaliação de impacto ou de satisfação dos beneficiários —, de modo que seus números devem ser usados como dados institucionais e relatos qualificados, não como medições independentes."
+ "obra": "tavares-2023-assistencia-tecnica",
+ "titulo": "ASSISTÊNCIA TÉCNICA PARA HABITAÇÃO DE INTERESSE SOCIAL (ATHIS) – O planejado e o possível",
+ "autoria": "Tavares, Talires Quesada",
+ "ano": 2023,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura, Urbanismo e Paisagismo, Universidade Federal de Santa Maria (UFSM), Santa Maria (RS) — mestrado; orientadora Giane de Campos Grigoletti, coorientador Edson Luiz Bortoluzzi da Silva",
+ "doi_ou_url": null,
+ "tese": "A Assistência Técnica para Habitação de Interesse Social (ATHIS — serviço público e gratuito de arquitetura e engenharia para famílias de até três salários mínimos, instituído pela Lei federal 11.888/2008) é eficaz como política pública de melhoria habitacional e pode ser exercida em todos os campos da profissão — escritório, universidade, órgão público e conselho profissional —, mas o que se realiza é “o possível” diante do que a lei planejou: ações pontuais, dependentes de captação de recursos e de vontade política, e não uma política de Estado.",
+ "objetivo": "Avaliar aplicações concluídas da ATHIS nos diferentes meios de atuação do arquiteto e urbanista (acadêmico, comercial/escritório e órgãos públicos) sob a ótica dos profissionais que as implementam, e propor aprimoramentos para ações em andamento ou futuras em cada campo.",
+ "metodo": "Revisão narrativa (não sistemática) em CAPES e Google Acadêmico, restrita aos últimos dez anos (u0070, u0074, u0075), seguida da seleção de quatro ações de ATHIS já concluídas, uma por esfera de atuação, e de entrevistas semiestruturadas com uma profissional de cada ação, realizadas remotamente por Google Meet entre agosto de 2021 e novembro de 2022, com roteiro de nove blocos (conceito, referências, atores, aplicação, experiências, legislação, recursos, pandemia e questões específicas) e análise de conteúdo em três etapas — organização, codificação e categorização (Bardin). A pesquisa foi submetida ao Comitê de Ética da UFSM (CAAE 54180221.5.0000.5346).",
+ "corpus_da_obra": "Quatro ações, cada uma representada por uma entrevistada: (1) o projeto de extensão Adote uma Casa, da Universidade Vila Velha (ES), com reformas pontuais em São José (Vitória) e Vila Dom João Batista (Vila Velha), entrevista com a arquiteta Andreia Fernandes Muniz (12/04/2022); (2) o escritório Ambiente Arquitetura / Ambiente Trabalho, de São Paulo, atuante em mutirão e autogestão desde 1991, entrevista com a arquiteta Maria Isabel N. S. Cabral (06 e 08/11/2022); (3) o CAU/RS, por seu Gabinete de ATHIS e o projeto Nenhuma Casa sem Banheiro, entrevista com a arquiteta Sandra Helena Lehnen Becker (06/08/2021 e 26/09/2022); (4) a Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB/DF), entrevista com a arquiteta Sandra Maria França Marinho (04/07/2022). Somam-se fontes documentais: a Lei 11.888/2008, notícias e páginas institucionais das quatro ações, publicações do CAU, do IAB e da FNA, e dados secundários do IBGE, da Fundação João Pinheiro e da ABRAINC. As transcrições integrais estão nos apêndices.",
+ "achados_quantitativos": [
+  {
+   "claim": "Em 2019 o Brasil tinha um déficit habitacional de 7,97 milhões de moradias e pelo menos 874 mil moradias precárias, segundo a ABRAINC.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0010",
+   "pagina": 11,
+   "valor": "7,97 milhões",
+   "variavel": "déficit habitacional medido pela ABRAINC em 2019",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Em 2019, a Associação Brasileira de Incorporadoras Imobiliárias (ABRAINC) constatou que o Brasil possuía um déficit habitacional de 7,97 milhões de moradias e, pelo menos, 874 mil moradias precárias."
+  },
+  {
+   "claim": "O Censo de 2000 apontava déficit de 6,6 milhões de novas moradias, 81,8% delas em áreas urbanas e cerca de 83% entre famílias com até três salários mínimos.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0014",
+   "pagina": 22,
+   "valor": "6,6 milhões",
+   "variavel": "déficit habitacional apontado pelo Censo de 2000",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Como aponta o Censo de 2000, existe um déficit de 6,6 milhões de novas moradias concentradas principalmente nas regiões Sudeste (41%) e Nordeste (32%), sendo 81,8% do valor absoluto nas áreas urbanas."
+  },
+  {
+   "claim": "Em 2016 o CAU/BR deliberou destinar 2% do seu orçamento anual ao apoio de ações de assistência técnica pública e gratuita.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0016",
+   "pagina": 23,
+   "valor": "2%",
+   "variavel": "orçamento anual do CAU/BR destinado à ATHIS a partir de 2016",
+   "unidade_de_medida": "%",
+   "denominador": null,
+   "denominador_literal": "falta de recursos, de informação, de orientação de profissionais qualificados, levando, muitas vezes, ao mau emprego dos materiais de construção (incompatíveis ao clima e às necessidades dos usuários), ao desperdício e, consequentemente, ao aumento Em 2016, o CAU/BR deliberou pela destinação de 2% d"
+  },
+  {
+   "claim": "O Ato Normativo nº 1, de 1970, dispensava de responsabilidade técnica de arquiteto ou engenheiro as edificações de um pavimento com metragem de até 80 m², o que abrangia a habitação de interesse social.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0038",
+   "pagina": 35,
+   "valor": "80 m²",
+   "variavel": "metragem máxima isenta de responsabilidade técnica pelo Ato Normativo nº 1 de 1970",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Na região sul do Brasil, os primeiros debates sobre assistência técnica aparecem na pauta do Sindicato de Arquitetos do Rio Grande do Sul1 a partir das discussões em torno da alteração do Ato Normativo n° 1, de 1970, que dizia respeito à isenção da obrigatoriedade de responsabilidade técnica de arqu"
+  },
+  {
+   "claim": "O Estatuto da Cidade (Lei 10.257/2001) foi aprovado após tramitação de 11 anos e reconheceu a assistência técnica gratuita como instrumento da política urbana.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0047",
+   "pagina": 38,
+   "valor": "11 anos",
+   "variavel": "duração da tramitação do Estatuto da Cidade",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "O contexto descrito levou a uma nova forma de enfrentamento do problema, Em 2001, após uma tramitação que durou 11 anos, foi aprovado o Estatuto da Cidade, Lei Federal n° 10.257, de 10 de julho de 2001, estabelecendo, dentre outros, o instrumento da assistência técnica e jurídica gratuita para comun"
+  },
+  {
+   "claim": "A chamada pública de 2005 do Ministério das Cidades recebeu experiências de 17 estados e do Distrito Federal, e 12 delas foram convidadas para exposição oral.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0051",
+   "pagina": 40,
+   "valor": "17",
+   "variavel": "estados que participaram da chamada pública de experiências de assistência técnica (2005)",
+   "unidade_de_medida": "estados",
+   "denominador": "27 unidades da federação",
+   "denominador_literal": "As experiências foram cadastradas através de uma chamada pública que, segundo os organizadores, revelavam “grande diversidade e criatividade” (ARRUDA, participação de 17 estados e o Distrito Federal, sendo que 12 destas experiências foram convidadas para exposição oral em Campo Grande (CAU/SC, 2019)"
+  },
+  {
+   "claim": "Cerca de 35% do PIB da construção civil vinha do mercado de autogestão (obras novas, melhorias, ampliações e reformas), e 51% dos entrevistados pretendiam reformar a casa.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0054",
+   "pagina": 42,
+   "valor": "35%",
+   "variavel": "participação do mercado de autogestão no PIB da construção civil (2009)",
+   "unidade_de_medida": "%",
+   "denominador": "PIB da construção civil",
+   "denominador_literal": "Já o PMCMV utiliza recursos do Orçamento Geral da União, e o retorno é dimensionado a partir da capacidade de endividamento do Dados coletados pela ABCP, em 2009, feita pelo Instituto Data Popular, demonstram que aproximadamente 35% do PIB da construção civil provém do mercado de autogestão, que eng"
+  },
+  {
+   "claim": "O Programa Casa Verde e Amarela (Lei 14.118/2021) atende famílias urbanas com renda mensal de até R$ 7.000,00 e famílias rurais com renda anual de até R$ 84.000,00.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0060",
+   "pagina": 43,
+   "valor": "R$ 7.000,00",
+   "variavel": "renda mensal máxima das famílias urbanas no Programa Casa Verde e Amarela",
+   "unidade_de_medida": "R$/mês",
+   "denominador": null,
+   "denominador_literal": "Através da Lei Nº 14.118, de 12 de janeiro de 2021, o Governo Federal instituiu um novo programa habitacional denominado Programa Casa Verde e Amarela, com o intuito de promover o direito à moradia para famílias de áreas urbanas com renda mensal de até R$ 7.000,00 (sete mil reais) e a famílias resid"
+  },
+  {
+   "claim": "A Lei Federal 11.888/2008 criou a assistência técnica pública e gratuita para famílias com renda mensal de até 3 salários mínimos, para construir ou reformar moradia no meio urbano ou rural.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0064",
+   "pagina": 46,
+   "valor": "3 salários mínimos",
+   "variavel": "renda mensal máxima das famílias atendidas pela Lei 11.888/2008",
+   "unidade_de_medida": "salários mínimos",
+   "denominador": null,
+   "denominador_literal": "instrumentos legislativos criaram condições políticas e sociais que previam a assistência técnica e jurídica gratuita para a população de baixa renda, podendo ser considerado o caminho que levou ao desenvolvimento da Lei Federal 11.888 de 2008 O texto da Lei Federal n° 11.888 foi desenvolvido inicia"
+  },
+  {
+   "claim": "Até 2020 o projeto de extensão Adote uma Casa (UVV/ES) havia entregue cinco reformas, viabilizadas por doações de empresas locais.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0087",
+   "pagina": 58,
+   "valor": "cinco",
+   "variavel": "reformas entregues pelo projeto Adote uma Casa até 2020",
+   "unidade_de_medida": "reformas",
+   "denominador": null,
+   "denominador_literal": "e por fim, a etapa 4, caracteriza-se quanto à intervenção propriamente dita, com a Até 2020, o projeto Adote uma Casa já havia entregado cinco reformas, com intervenções ajustadas para atender às necessidades de seus moradores, viabilizadas devido ao apoio e doações das empresas locais, geradoras de"
+  },
+  {
+   "claim": "Os conjuntos Florestan Fernandes e José Maria Amaral, entregues em 2018 na periferia de São Paulo, têm 396 apartamentos por lote, com unidades de 58 m², acima do limite de 42 m² da faixa 1 do Minha Casa Minha Vida Entidades.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0090",
+   "pagina": 60,
+   "valor": "396",
+   "variavel": "apartamentos por lote nos conjuntos Florestan Fernandes e José Maria Amaral",
+   "unidade_de_medida": "apartamentos",
+   "denominador": null,
+   "denominador_literal": "SP), o Crédito Solidário (Governo Federal) e as 3 edições do Minha Casa Minha Vida- Entre os projetos, destaca-se os conjuntos Florestan Fernandes e José Maria Amaral, localizados na periferia de São Paulo, desenvolvidos pela Ambiente em parceria com o Movimento dos Trabalhadores Sem Terra (MST) Les"
+  },
+  {
+   "claim": "O condomínio Colinas do Oeste, no Jaraguá (São Paulo), finalizado em 2006 pelo Crédito Solidário, tem 200 unidades habitacionais em 10 blocos, com 56 m² por unidade.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0091",
+   "pagina": 61,
+   "valor": "200",
+   "variavel": "unidades habitacionais do condomínio Colinas do Oeste",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "organizavam para realizar as construções das áreas de convivência, no formato de Outro projeto desenvolvido através do trabalho de mutirão com a comunidade, foi o condomínio Colinas do Oeste, localizado no bairro Jaraguá, São Paulo, finalizado em 2006, juntamente com a Associação dos Trabalhadores S"
+  },
+  {
+   "claim": "Pesquisa Datafolha para o CAU (2015) indicou que 70% da população economicamente ativa não contrataria um arquiteto para construir ou reformar.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0094",
+   "pagina": 63,
+   "valor": "70%",
+   "variavel": "população economicamente ativa que não contrataria arquiteto (Datafolha/CAU 2015)",
+   "unidade_de_medida": "%",
+   "denominador": "população economicamente ativa",
+   "denominador_literal": "território nacional, bem como pugnar pelo aperfeiçoamento do exercício da arquitetura Em 2015, o CAU, juntamente com o Datafolha, realizou uma pesquisa para verificar a contratação dos serviços de arquitetura e urbanismo, identificando que a grande maioria (70%) da população economicamente ativa do "
+  },
+  {
+   "claim": "No Nenhuma Casa sem Banheiro o CAU/RS repassa R$ 1.600,00 por domicílio para coordenação da entidade e atendimento dos arquitetos, com limite de 300 unidades sanitárias, e o governo do RS entrou com R$ 56.000,00 para materiais ou mão de obra.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0099",
+   "pagina": 66,
+   "valor": "R$ 1.600,00",
+   "variavel": "repasse do CAU/RS por domicílio no projeto Nenhuma Casa sem Banheiro",
+   "unidade_de_medida": "R$/domicílio",
+   "denominador": null,
+   "denominador_literal": "Segundo Becker (2021), em termos de recursos financeiros do projeto, o CAU/RS disponibiliza R$ 1.600,00 por domicílio para a coordenação da entidade e atendimento dos arquitetos, mais impostos e outros custos, chegando a um limite de entrega de 300 unidades sanitárias."
+  },
+  {
+   "claim": "Até 2022 a CODHAB/DF operava 12 postos de assistência técnica descentralizados, quatro deles ligados ao Projeto na Medida.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0102",
+   "pagina": 67,
+   "valor": "12",
+   "variavel": "postos de assistência técnica da CODHAB/DF até 2022",
+   "unidade_de_medida": "postos",
+   "denominador": null,
+   "denominador_literal": "Até o ano de 2022 são um total de 12 postos quatro pelo “Projeto na Medida”, que serve às famílias de forma individualizada, levando em conta a realidade e a necessidade de cada uma;"
+  },
+  {
+   "claim": "O Projeto na Medida libera 35 mil reais para obras de reforma e 75 mil reais para reconstrução, com visitas de engenheiro, arquiteto e assistente social e projeto arquitetônico.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0103",
+   "pagina": 68,
+   "valor": "35 mil",
+   "variavel": "recurso por obra de reforma no Projeto na Medida (CODHAB/DF)",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "O Projeto na Medida tem por objetivo diminuir o déficit habitacional qualitativo do DF, através de visitas técnicas da equipe (engenheiro, arquiteto e assistente social), elaboração do projeto arquitetônico e liberação do recurso (35 mil reais para obras de reforma e 75 mil reais para obras de recon"
+  },
+  {
+   "claim": "A CODHAB já realizou cerca de 50 mutirões de renovação urbana e contribuiu para aproximadamente 12 concursos públicos de arquitetura.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0104",
+   "pagina": 69,
+   "valor": "50",
+   "variavel": "mutirões de renovação urbana realizados pela CODHAB",
+   "unidade_de_medida": "mutirões",
+   "denominador": null,
+   "denominador_literal": "Já os programas Aluguel Legal e Portas Abertas fornecem residências provisórias, através do pagamento de um aluguel a essa população que espera pelo recebimento da nova moradia ou que eram moradores de rua (BRASIL, Ao longo dos anos, os escritórios da companhia já realizaram cerca de 50 mutirões de "
+  },
+  {
+   "claim": "Para a entrevistada do CAU/RS, o mercado tradicional se reserva aos 15% da população que acha que vai acessar o arquiteto, quando a função social do profissional está voltada aos outros 85%.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0111",
+   "pagina": 74,
+   "valor": "15%",
+   "variavel": "população que o mercado tradicional acredita atender",
+   "unidade_de_medida": "%",
+   "denominador": null,
+   "denominador_literal": "O profissional entende como mercado tradicional, um mercado que está reservado para aqueles 15% da população que acha que vai acessar, conforme a pesquisa do CAU."
+  },
+  {
+   "claim": "As quatro entrevistadas citaram 7 instituições ou departamentos como referência de atuação, e nenhuma mencionou livros, dissertações ou teses sobre ATHIS.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0119",
+   "pagina": 76,
+   "valor": "7",
+   "variavel": "instituições ou departamentos citados como referência pelas entrevistadas",
+   "unidade_de_medida": "instituições",
+   "denominador": null,
+   "denominador_literal": "Entre as respostas fornecidas, foi referenciado um total de 7 instituições ou departamentos que trabalhavam com o foco na população de baixa renda ou com ATHIS especificamente."
+  },
+  {
+   "claim": "As entrevistas revelaram 10 critérios distintos de seleção de famílias, do vínculo com movimentos por moradia à residência de mais de 5 anos no local e à ausência de inscrição em outro programa habitacional.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0122",
+   "pagina": 78,
+   "valor": "10",
+   "variavel": "critérios de seleção de famílias identificados nas entrevistas",
+   "unidade_de_medida": "critérios",
+   "denominador": null,
+   "denominador_literal": "Marinho é o fato do morador não possuir outro imóvel em seu nome para que possa Conforme a Tabela 4, foram identificados 10 critérios distintos, a saber: vínculo com movimentos sociais por moradia, ser localizada em favelas, não possuir envolvimento com o tráfico, não possuir conflitos familiares, l"
+  },
+  {
+   "claim": "O primeiro contato de Isabel Cabral com ATHIS foi em 1990, na gestão Erundina, dando assistência técnica para construir 36 sobrados em parte de uma favela de São Paulo.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0123",
+   "pagina": 78,
+   "valor": "36",
+   "variavel": "sobrados construídos no primeiro trabalho de assessoria de Isabel Cabral (1990)",
+   "unidade_de_medida": "sobrados",
+   "denominador": null,
+   "denominador_literal": "Para Isabel Cabral, o primeiro contato com a comunidade, dentro da sua atuação em ATHIS, se deu através do convite em continuar o trabalho do arquiteto Vitor Lotufo3 na produção de um mutirão, durante a gestão da Luiza Erundina de Souza em São Paulo, fornecendo assistência técnica para construir 36 "
+  },
+  {
+   "claim": "O RRT social criado pelo CAU permite registrar o atendimento de até 100 famílias numa mesma cidade, com possibilidade de alteração em 6 meses.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0129",
+   "pagina": 80,
+   "valor": "100",
+   "variavel": "famílias atendidas por um único RRT social",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Essa RRT social permite o registro da assessoria técnica no atendimento de até 100 famílias, em uma mesma cidade, podendo alterar sua quantidade no prazo de 6 meses, diminuindo os custos e gerando uma maior segurança quanto à responsabilidade do profissional."
+  },
+  {
+   "claim": "A dissertação apresentou e analisou quatro ações no âmbito da Lei 11.888/2008: um escritório, um projeto de extensão universitária, uma empresa pública do DF e um conselho profissional.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0207",
+   "pagina": 115,
+   "valor": "quatro",
+   "variavel": "ações analisadas pela dissertação",
+   "unidade_de_medida": "ações",
+   "denominador": null,
+   "denominador_literal": "Esta dissertação apresentou e analisou quatro ações no âmbito da Lei Federal n° 11.888, de 2008, conhecida como Lei de Assistência Técnica em Habitações de Interesse Social (ATHIS)."
+  },
+  {
+   "claim": "No Adote uma Casa a etapa de planejamento, que identifica território e família, leva em torno de 4 meses, antes do levantamento, do projeto, da captação de recursos e da obra.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0341",
+   "pagina": 157,
+   "valor": "4 meses",
+   "variavel": "duração da etapa de identificação do território e da família no Adote uma Casa",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "Os métodos e etapas, depois no artigo que eu vou te mandar, esta bem detalhado no artigo, publicou em 2019 no projetar, então a gente começa primeiro com a etapa de planejamento, que é a identificação do território e do morador, então essa etapa demora muito tempo, em torno de 4 meses pra poder iden"
+  },
+  {
+   "claim": "O Adote uma Casa executa uma casa por ano, no mínimo, dividindo o ano entre identificação e projeto no primeiro semestre e execução no segundo.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0343",
+   "pagina": 157,
+   "valor": "uma casa por ano",
+   "variavel": "capacidade de execução anual do Adote uma Casa",
+   "unidade_de_medida": "casas/ano",
+   "denominador": null,
+   "denominador_literal": "Realizando assim uma casa por ano, no mínimo."
+  },
+  {
+   "claim": "A campanha do IAB defendia 5.535 municípios com assistência técnica; no Espírito Santo, nenhum dos 70 e poucos municípios tem ATHIS pelo poder público.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0370",
+   "pagina": 162,
+   "valor": "5.535",
+   "variavel": "municípios que a campanha do IAB queria com ATHIS",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Teve uma campanha, linda, do IAB, 5.535 municípios com ATHIS, durante as eleições, era o que o IAB queria."
+  },
+  {
+   "claim": "No Adote uma Casa o morador não paga nada: 100% do custo é doado por parceiros, empresários e comércio.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0373",
+   "pagina": 163,
+   "valor": "100%",
+   "variavel": "parcela do Adote uma Casa custeada por doação",
+   "unidade_de_medida": "%",
+   "denominador": null,
+   "denominador_literal": "100% doado."
+  },
+  {
+   "claim": "Na pesquisa Datafolha/CAU de 2015, 54% dos entrevistados já haviam feito reforma ou construção, mas apenas 15% contrataram arquiteto ou engenheiro — ou seja, 85% desse grupo tocou a obra por conta própria.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0383",
+   "pagina": 165,
+   "valor": "54%",
+   "variavel": "entrevistados que já fizeram reforma ou construção (Datafolha/CAU 2015)",
+   "unidade_de_medida": "%",
+   "denominador": "universo de entrevistados",
+   "denominador_literal": "Nessa pesquisa, se constatou que dentro do grupo de entrevistados, realizado em todas as 5 regiões, cento e poucos municípios que participaram, realizado em duas etapas, um estudo quantitativo e outro qualitativo, e ali se identificou o seguinte: que dentro desse universo de entrevistados, 54% deles"
+  },
+  {
+   "claim": "O edital de fomento do CAU/RS de 2018, voltado a divulgação da assistência técnica, recebeu 14 projetos inscritos de universidades, entidades e organizações da sociedade civil.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0389",
+   "pagina": 166,
+   "valor": "14",
+   "variavel": "projetos inscritos no edital de fomento do CAU/RS em 2018",
+   "unidade_de_medida": "projetos",
+   "denominador": null,
+   "denominador_literal": "Então, tiveram 14 projetos inscritos, nesse segundo edital, e ali foram aplicadas em universidades, entidades do estado em diferentes ações, assim, foram bastantes distintas."
+  },
+  {
+   "claim": "Segundo o déficit calculado pela Fundação João Pinheiro, o Rio Grande do Sul tinha 11 mil famílias sem unidade sanitária, base do Nenhuma Casa sem Banheiro.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0407",
+   "pagina": 168,
+   "valor": "11 mil",
+   "variavel": "famílias do Rio Grande do Sul sem unidade sanitária",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Porque dentro desse déficit da Fundação João Pinheiro, no estado existem 11 mil famílias sem unidades sanitárias."
+  },
+  {
+   "claim": "No projeto da prefeitura do Conde (PB) a unidade sanitária custou entre 3.500 e 15 mil reais, contra cerca de 11 mil reais na FUNASA, com custo médio de 7 mil reais para 60 famílias atendidas.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0410",
+   "pagina": 169,
+   "valor": "7 mil",
+   "variavel": "custo médio da unidade sanitária no projeto do Conde (PB)",
+   "unidade_de_medida": "R$/unidade",
+   "denominador": "60 famílias atendidas",
+   "denominador_literal": "Eu até fiz a média dessa unidade sanitária para 60 famílias atendidas, o custo médio dessa unidade sanitária saiu por 7 mil reais."
+  },
+  {
+   "claim": "A prefeitura do Conde (PB), entre 2017 e 2020, teve na secretaria de planejamento uma equipe de cerca de 8 arquitetos, que criou o escritório público de assistência técnica.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0419",
+   "pagina": 170,
+   "valor": "8 arquitetos",
+   "variavel": "equipe de arquitetos da secretaria de planejamento do Conde (PB)",
+   "unidade_de_medida": "arquitetos",
+   "denominador": null,
+   "denominador_literal": "Tem essa outra experiência que a prefeitura do Conde, 2017 a 2020, que teve ali um papel de uma mulher à frente da prefeitura, Maria Lucena, acho que é o nome dela, ela teve dentro da secretaria de planejamento da cidade, uma equipe que contava, se não me engano com 8 arquitetos."
+  },
+  {
+   "claim": "Em 2021 o Nenhuma Casa sem Banheiro foi viabilizado em 3 municípios do Rio Grande do Sul, por entidades e associações de arquitetos, com ou sem participação do poder público.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0432",
+   "pagina": 173,
+   "valor": "3 municípios",
+   "variavel": "municípios gaúchos com o Nenhuma Casa sem Banheiro viabilizado",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Ano passado, conseguimos viabilizar esses projetos em 3 municípios no RS, devido a essas entidades e associações de profissionais, de arquitetos, que tomaram a frente e encabeçaram esses projetos, uns com participação do poder público e outros não."
+  },
+  {
+   "claim": "O projeto foi ampliado aos 30 municípios da região metropolitana, mas apenas 8 encaminharam a documentação no prazo definido pela secretaria de obras.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0433",
+   "pagina": 173,
+   "valor": "30 municípios",
+   "variavel": "municípios da região metropolitana de Porto Alegre no escopo do projeto",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Nos 30 municípios da região metropolitana, em que as prefeituras entram com poucos recursos, inicialmente, apenas 8 desses encaminharam a documentação no tempo hábil estabelecido pela secretaria de obras, ontem tivemos uma reunião e estiveram presentes mais uns 5 ou 6 representantes de outros municí"
+  },
+  {
+   "claim": "A chamada pública previa cerca de 60 profissionais credenciados, 2 arquitetos por município e atendimento de 5 famílias cada, em lotes de 10 unidades sanitárias até atingir 300 banheiros.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0439",
+   "pagina": 174,
+   "valor": "300",
+   "variavel": "banheiros previstos como limite do Nenhuma Casa sem Banheiro",
+   "unidade_de_medida": "banheiros",
+   "denominador": null,
+   "denominador_literal": "Cada arquiteto realiza o atendimento de 5 famílias e o governo do estado dá os recursos para a construção dessas 10 unidades sanitárias por vez, após a conclusão é liberado o serviço para um novo lote de 10 banheiros até atingir os 300 banheiros."
+  },
+  {
+   "claim": "A contrapartida municipal varia de município para município, com casos observados entre 17% e 25% do valor total do recurso recebido.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0442",
+   "pagina": 174,
+   "valor": "17 a 25%",
+   "variavel": "contrapartida exigida dos municípios no Nenhuma Casa sem Banheiro",
+   "unidade_de_medida": "%",
+   "denominador": null,
+   "denominador_literal": "É exigido uma contrapartida que varia de município para município, não sei os critérios, mas o observado é que alguns dão 17 a 25%, cada um tem um porcentual do valor total do recurso que recebe, tem que dar uma contrapartida do recurso recebido."
+  },
+  {
+   "claim": "O CAU realizou em 2020 um concurso nacional de protótipos de unidades sanitárias com 5 projetos vencedores, dos quais um estava sendo construído em Eldorado.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0477",
+   "pagina": 183,
+   "valor": "5",
+   "variavel": "projetos vencedores do concurso nacional de protótipos de unidades sanitárias",
+   "unidade_de_medida": "projetos",
+   "denominador": null,
+   "denominador_literal": "Foram escolhidos 5 projetos vencedores e dentro das diretrizes que foram colocadas no edital, haviam questões relativas à sustentabilidade e inovação."
+  },
+  {
+   "claim": "Em 2021 o governo do Rio Grande do Sul assinou 1.700.000 reais para as primeiras melhorias sanitárias, após três anos sem nenhum convênio do programa estadual.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0484",
+   "pagina": 185,
+   "valor": "1.700.000",
+   "variavel": "recursos estaduais destinados às primeiras melhorias sanitárias em 2021",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Finalmente, no ano seguinte, em 2021, a gente assinou o concurso e o governo, na época, assinou 1.700.000 reais para fazer as primeiras melhorias sanitárias."
+  },
+  {
+   "claim": "A CODHAB opera de 2 modos: equipe própria até 2018 e escritórios terceirizados licitados, instalados nas comunidades como réplicas da companhia, para tentar ganhar escala.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0511",
+   "pagina": 193,
+   "valor": "2",
+   "variavel": "modos de execução da ATHIS na CODHAB/DF",
+   "unidade_de_medida": "modos",
+   "denominador": null,
+   "denominador_literal": "Nós temos 2 modos de fazer, um é diretamente pela equipe, em que nós temos entre 2015 e 2018, com maior volume e maior quantidade, com uma equipe maior de arquitetos, no qual eles eram responsáveis pelas decisões de projeto e acompanhamento de obra, ou seja, eles eram os executores do contrato."
+  },
+  {
+   "claim": "O prazo ideal de atendimento por família na CODHAB é de 3 a 4 meses, mas na pandemia havia famílias esperando 2 anos, e pacotes de empresas chegam a 5 ou 6 meses.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0516",
+   "pagina": 194,
+   "valor": "3 a 4 meses",
+   "variavel": "prazo ideal de atendimento por família na CODHAB/DF",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "O que era para ser feito no máximo em 4 ou 5 meses, está sendo feito em 2 anos, então o prazo ideal é que de 3 a 4 meses essa família consiga ser identificada, atendida e ter seu processo fechado dentro da companhia, esse é o processo ideal."
+  },
+  {
+   "claim": "A CODHAB contabiliza cerca de 1200 atendimentos diretos, podendo chegar a 1500, com multiplicação de 3,3 beneficiados por núcleo familiar segundo o IBGE.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0526",
+   "pagina": 197,
+   "valor": "1200",
+   "variavel": "atendimentos diretos realizados pela CODHAB/DF",
+   "unidade_de_medida": "atendimentos",
+   "denominador": null,
+   "denominador_literal": "Mais ou menos 1200, a gente considera esse atendimento médio, é de 1200 a 1500, a gente pode fazer uma multiplicação por 3,3 beneficiados por núcleo familiar, que é o que o IBGE considera, então vai dar mais, mas atendimentos diretos é por aí, os 1200."
+  },
+  {
+   "claim": "Somando 35 mil reais de reforma e cerca de 6 mil reais mensais da estrutura do escritório, a CODHAB chega a 41 mil reais por assistência técnica prestada.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0531",
+   "pagina": 198,
+   "valor": "41 mil",
+   "variavel": "custo total por assistência técnica prestada na CODHAB/DF",
+   "unidade_de_medida": "R$/atendimento",
+   "denominador": null,
+   "denominador_literal": "Então, somando esses 35 com os 6, você vai ter 41 mil reais por assistência técnica prestada, é um valor muito alto."
+  },
+  {
+   "claim": "A CODHAB parou por 6 a 7 meses no início da pandemia e acumulou um passivo que levou mais de um ano para ser colocado em dia.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0562",
+   "pagina": 207,
+   "valor": "6 a 7 meses",
+   "variavel": "período inicial de paralisação das atividades da CODHAB na pandemia",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "Porque como você trabalha muito dentro da casa do morador, a gente ficou meio em choque, principalmente no primeiro 6 a 7 meses, que não tínhamos noção do que estava acontecendo, não conseguíamos ter essa dimensão, então parar de repente foi muito chocante."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A política de habitação padronizada do BNH separou projeto e execução: quem podia pagar projetava a própria casa, e quem não podia recebia uma moradia padronizada sem contato com profissional — o que fez habitação de interesse social e assistência técnica virarem sinônimos de financiamento.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0035",
+   "pagina": 34
+  },
+  {
+   "claim": "O SAERGS e o IAB se opuseram ao Ato Normativo nº 1/1970 argumentando que a assistência técnica à moradia deveria estar no mesmo nível da assistência médica, jurídica e social já incorporadas aos programas de ação social do poder público.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0039",
+   "pagina": 35
+  },
+  {
+   "claim": "Com o Minha Casa Minha Vida, o atendimento ao déficit quantitativo passou a ser o foco e a ATHIS ficou secundária, porque os recursos públicos foram direcionados à produção de moradia por construtoras e empreiteiras.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0054",
+   "pagina": 42
+  },
+  {
+   "claim": "Levantamento do CAU/RS com o Comitê de Dados do estado apontou, em 2020, que a quantidade de domicílios sem unidade sanitária no Rio Grande do Sul havia dobrado em relação ao Censo de 2010 do IBGE.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0097",
+   "pagina": 64
+  },
+  {
+   "claim": "Para Andreia Muniz (UVV), a lei é clara sobre o que é ATHIS e sobre quem pode fazê-la, mas não especifica como o trabalho deve ser feito, o que deixa a forma de atuação para quem executa.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0108",
+   "pagina": 72
+  },
+  {
+   "claim": "Para o CAU/RS, o conselho eventualmente contata a população, mas esse não é seu papel: cabe a ele promover e divulgar a lei e mostrar a outros agentes a viabilidade da política.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0128",
+   "pagina": 79
+  },
+  {
+   "claim": "A participação dos moradores na ATHIS fica restrita aos ajustes de projeto e não alcança a execução da obra, por questões de segurança física dos envolvidos em mutirão e de responsabilidade técnica da pessoa jurídica.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0138",
+   "pagina": 83
+  },
+  {
+   "claim": "Para Isabel Cabral, a maior lacuna da legislação de ATHIS não está no texto da lei, mas na ausência de um recurso específico que sustente a prática dos profissionais, além da falta de uma residência em arquitetura.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0155",
+   "pagina": 91
+  },
+  {
+   "claim": "Sandra Becker sustenta que “os recursos existem, o que falta é projetos”: as cidades gastam na urbanização pelo caminho mais fácil, com licitações prontas, e é preciso criar modos de operação para aplicar o recurso existente em melhorias habitacionais.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0163",
+   "pagina": 95
+  },
+  {
+   "claim": "A população que a lei pretende atender desconhece a existência da ATHIS e o que ela pode fazer; por isso a divulgação precisa chegar à base, e não ficar restrita a palestras e cursos para profissionais.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0202",
+   "pagina": 112
+  },
+  {
+   "claim": "O projeto Pigmeus, em ocupação do centro de São Paulo de 1997, é apontado como marco: entregue em 2001/2002, foi o primeiro empreendimento social da área central com elevador, resultado de luta dos movimentos e de trabalho social de informação para uso e manutenção.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0304",
+   "pagina": 145
+  },
+  {
+   "claim": "Isabel Cabral avalia que a Lei 11.888 ajudou principalmente nas urbanizações e regularizações, mas não impactou a produção habitacional, que já seguia legislação municipal e estadual.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0312",
+   "pagina": 147
+  },
+  {
+   "claim": "Andreia Muniz conclui, após cinco anos de atuação, que o pilar da ATHIS é a equipe multidisciplinar: “fazer assistência técnica só com arquiteto não existe”, além de território consolidado, parceiro local e metodologia com prazos definidos.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0358",
+   "pagina": 160
+  },
+  {
+   "claim": "O CAU/RS insiste que a assistência técnica, embora muito reforçada no debate nacional, não é a única forma de fazer política habitacional — é uma entre outras.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0394",
+   "pagina": 167
+  },
+  {
+   "claim": "O CAU/RS argumenta que a assistência técnica promove saúde e gera economia ao serviço público: tem custo do profissional, mas compensa pela customização do projeto às necessidades de cada família, em vez de soluções padronizadas.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0411",
+   "pagina": 169
+  },
+  {
+   "claim": "Para Sandra Marinho, a ATHIS se volta à inadequação de moradias já construídas e autoconstruídas, e não à construção de casas novas; programas municipais que só distribuem materiais e instrução não resolvem o problema.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0456",
+   "pagina": 177
+  },
+  {
+   "claim": "A obra registra o impasse da escala: a ATHIS dificilmente chegará ao volume do Minha Casa Minha Vida sem perder a qualidade, porque traz na origem o atendimento casa a casa e a adequação às peculiaridades de cada família.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0495",
+   "pagina": 188
+  },
+  {
+   "claim": "Sandra Marinho afirma que assistência técnica é política pública e responsabilidade do Estado: outros atores podem apoiar, mas a responsabilidade principal não pode ser delegada a eles.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0499",
+   "pagina": 189
+  },
+  {
+   "claim": "A obra alerta que, sem um ator político fixo dentro da estrutura e sem previsão orçamentária, a política de assistência técnica é facilmente desmontada na troca de dirigentes.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0537",
+   "pagina": 200
+  },
+  {
+   "claim": "A ATHIS é descrita como produtora de esperança e empoderamento: moradores em depressão mudam de comportamento depois da reforma, e o espaço com luz, ventilação e cor ajuda a “enxergar um pouco mais longe”.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0546",
+   "pagina": 203
+  },
+  {
+   "claim": "Para a CODHAB, falta tornar a ATHIS intersetorial, cruzando o planejamento estratégico do governo — só assim ela se torna madura o suficiente para não ser desmanchada.",
+   "unidade_id": "tavares-2023-assistencia-tecnica:u0556",
+   "pagina": 206
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A revisão de literatura é narrativa, forma não sistematizada em que os critérios de seleção são variáveis e arbitrários, sem protocolo reproduzível de busca e avaliação (u0070, p.49).",
+  "O estudo cobre apenas quatro ações e uma única profissional por instituição, escolhidas por critérios de conveniência — ação concluída, foco em reforma habitacional, disponibilidade para entrevista remota e autorização de divulgação (u0075, u0076, u0078, p.52-53).",
+  "As entrevistas foram feitas remotamente, por Google Meet, por causa do isolamento social da pandemia de Covid-19 entre 2020 e 2022, o que alterou a coleta em relação ao contato presencial (u0071, p.49).",
+  "A obra circunscreve o objeto à aplicação da ATHIS em reforma habitacional, não cobrindo produção nova, regularização fundiária ou urbanização como foco de análise (u0075, p.52).",
+  "As próprias entrevistadas relatam fazer pouco retorno pós-obra: a avaliação da percepção do morador depois de algum tempo foi feita de forma empírica e esporádica, não como levantamento sistemático (u0298, p.142-143; u0353, p.159).",
+  "A dissertação não avalia as ações sob a ótica dos beneficiados; propõe isso explicitamente como continuidade da pesquisa, junto com a ampliação a arquitetos de ONGs e a outras profissões (u0210, p.116).",
+  "A proposição final sobre “modos de aplicação” por esfera profissional é síntese interpretativa da autora a partir de quatro entrevistas, não resultado de teste ou de comparação controlada entre as ações (u0176, u0207, p.102 e p.115).",
+  "O trabalho reconhece que a temática “ainda precisa ser aprofundada” e que é difícil enxergar, no longo prazo, os limites e resultados de uma prática “que ainda está em seu berço construtivo” (u0206, p.113)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que a obra mediu o efeito da ATHIS na saúde dos moradores: não há medição clínica, epidemiológica ou comparativo antes/depois; o que existe são relatos de entrevistadas e a intenção declarada de firmar parcerias com universidades para medir (u0411, u0443, u0472).",
+  "Não se pode generalizar os resultados das quatro ações para o conjunto do país: são quatro casos escolhidos por conveniência, com uma entrevistada cada, em três estados e no DF (u0075, u0078, u0207).",
+  "Não se pode dizer que a Lei 11.888/2008 esteja implementada como política nacional: a obra afirma o contrário, que a lei é desconhecida e pouco aplicada, e que no Espírito Santo nenhum dos mais de 70 municípios tem ATHIS pelo poder público (u0197, u0370).",
+  "Não se pode apresentar o “SUS da arquitetura” como programa existente: é analogia e horizonte defendido pelas entrevistadas, com a ressalva de que o SUS levou décadas para ser criado (u0398, u0402, u0493).",
+  "Não se pode tratar os déficits de 7,97 milhões (2019) e 6,6 milhões (Censo 2000) de moradias como achados primários da pesquisa: são dados da ABRAINC e do Censo citados pela obra (u0010, u0014).",
+  "Não se pode dizer que os 2% do orçamento do CAU existem desde a Lei 11.888, de 2008: a destinação foi deliberada em 2016 e aplicada a todos os CAU/UF a partir de 2017 (u0016, u0385, u0467).",
+  "Não se pode somar ou reconciliar os valores estaduais do Nenhuma Casa sem Banheiro: a obra registra R$ 56.000,00 para materiais ou mão de obra (u0099) e, na mesma entrevista, R$ 5.600,00 por lote de dez unidades (u0441) e “esses 56 mil reais” para as dez unidades mensais (u0442) — há divergência interna que impede afirmar um valor unitário por banheiro.",
+  "Não se pode apresentar os 1.200 “projetos” da CODHAB como reformas habitacionais: o número agregado inclui intervenções urbanas de requalificação de espaços, e a própria entrevistada diz que o dado não está organizado em indicadores (u0525, u0570).",
+  "Não se pode dizer que a CODHAB atende famílias de até três salários mínimos na prática: três é o teto legal, mas a companhia relata atender famílias abaixo de um salário mínimo, com renda frequentemente inferior a R$ 350,00 (u0501, u0507, u0508).",
+  "Não se pode usar “assessoria técnica” e “ATHIS” como sinônimos: a obra registra a distinção feita pelas entrevistadas — ATHIS é política pública gratuita, assessoria técnica é serviço remunerado prestado a movimentos e coletivos (u0108, u0453).",
+  "Não se pode afirmar que o Adote uma Casa trabalha com mutirão e autoconstrução: a coordenadora relata que tentou mobilizar as famílias e não conseguiu, porque os moradores trabalham no horário da obra (u0348).",
+  "Não se pode dizer que o CAU/RS executa as obras do Nenhuma Casa sem Banheiro: o conselho coordena, credencia entidades e arquitetos, o estado entra com material e o município com mão de obra (u0435, u0439).",
+  "Não se pode citar os R$ 7 mil de custo médio da unidade sanitária do Conde como padrão nacional: é o resultado de 60 famílias em um município paraibano de 20 mil habitantes, apresentado como referência de adaptação ao existente (u0408, u0410).",
+  "Não se pode tratar as percentagens da pesquisa Datafolha/CAU de 2015 (54%, 15%, 70%, 85%) como medição da ATHIS: elas medem contratação de arquiteto pela população em geral, e são citadas de segunda mão pela obra (u0094, u0383).",
+  "Não se pode afirmar que a obra cobre ATHIS rural ou ATER: ainda que a lei preveja meio urbano ou rural, os quatro casos e as recomendações são urbanos, voltados a favelas, ocupações, cortiços e áreas regularizáveis (u0064, u0075)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É obra central do eixo ATHIS: reconstrói a trajetória da assistência técnica no Brasil (do Ato Normativo nº 1/1970 e do ATME de Porto Alegre ao Estatuto da Cidade e à Lei 11.888/2008) e examina, com entrevistas, como a lei é aplicada em quatro frentes — extensão universitária, escritório privado de assessoria, conselho profissional e empresa pública habitacional. Para o acervo, serve como fonte sobre (a) a distinção entre ATHIS e assessoria técnica, (b) os arranjos de financiamento e as dificuldades de captação de recursos, (c) o problema da escala e da responsabilidade técnica (RRT social), e (d) o desenho institucional do CAU/RS (Gabinete de ATHIS, Nenhuma Casa sem Banheiro) e da CODHAB/DF. É limítrofe no método — quatro entrevistas, revisão narrativa e nenhuma avaliação de impacto ou de satisfação dos beneficiários —, de modo que seus números devem ser usados como dados institucionais e relatos qualificados, não como medições independentes."
+ }
 }

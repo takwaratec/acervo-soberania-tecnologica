@@ -1,421 +1,449 @@
 {
-  "obra": "rocha-2022-assistencia-tecnica",
-  "titulo": "As contribuições de assistentes sociais para a assistência técnica à habitação de interesse social: experiências e subsídios analíticos para ações multidisciplinares",
-  "autoria": "Souza, Aline Rocha de",
-  "ano": 2022,
-  "tipo": "tese",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo da Universidade Federal Fluminense (EAU/UFF), Niterói — tese de doutorado; orientação do Prof. Geronimo e coorientação da Profa. Francine (sobrenomes não grafados no corpus); bolsa do CNPq",
-  "doi_ou_url": "http://app.uff.br/riuff/bitstream/handle/1/28659/Aline%20Rocha%20de%20Souza.pdf?sequence=1&isAllowed=y",
-  "tese": "A Lei federal 11.888/2008 — a Lei de Assistência Técnica, que garante às famílias de baixa renda assessoria pública e gratuita de arquitetura e engenharia para projetar e construir ou reformar moradia — tem baixa efetividade no Brasil não por falta de texto legal, mas por falta de recursos, de regulamentação municipal e de disputa política: fazer a lei “sair do papel” depende de força política e de equipes multidisciplinares, e nelas a assistente social — profissional que faz a escuta, a mediação e a articulação entre família, obra e rede de serviços — amplia os resultados da assistência técnica para além da melhoria física da casa, na direção da participação e da emancipação dos moradores.",
-  "objetivo": "Compreender os entraves e as potencialidades da Assistência Técnica à Habitação de Interesse Social (ATHIS) no Brasil e verificar de que maneira o trabalho de assistentes sociais, em equipes multidisciplinares com arquitetas(os), contribui para resultados favoráveis às famílias atendidas.",
-  "metodo": "Pesquisa qualitativa de orientação marxista, dividida em três movimentos: (1) análise teórica da formação do Estado brasileiro e das políticas habitacionais, com base em bibliografia clássica e na história do Serviço Social; (2) análise documental da Lei 11.888/2008, do Sistema e do Fundo Nacional de Habitação de Interesse Social (SNHIS/FNHIS) e das fontes de financiamento da ATHIS, combinada com entrevistas semiestruturadas (remotas, no contexto da pandemia) com profissionais de ATHIS de ONGs, escritórios e movimentos de moradia — o texto não informa o número total de entrevistados; (3) dois estudos de caso retrospectivos de experiências cariocas em que a autora atuou como assistente social, com análise de documentos, relatórios e depoimentos, sem survey próprio nem medição de impacto.",
-  "corpus_da_obra": "Duas experiências de ATHIS no Rio de Janeiro — o Programa de Aperfeiçoamento Profissional (PAP), do IAB/RJ com a Escola de Serviço Social da UFRJ, no âmbito do programa APD-Rio/Favela-Bairro (2001-2003), e o projeto Arquiteto de Família (PAF), da ONG Soluções Urbanas com o Instituto Vital Brazil, no Morro Vital Brazil, em Niterói (2009-2016) — mais entrevistas com profissionais de ATHIS, peças documentais (editais, manuais, atas do Conselho Gestor do FNHIS, cartilhas do CAU, da FNA e da Defensoria da Bahia) e literatura sobre habitação, Serviço Social e reforma urbana.",
-  "achados_quantitativos": [
-    {
-      "claim": "As moradias construídas ou financiadas pelos Institutos de Aposentadoria e Pensões (IAPs) entre 1937 e 1964 representavam cerca de 4% do total de moradias urbanas ocupadas no país no fim dos anos 1950 (dado de Farah, 1985).",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0105",
-      "pagina": 44,
-      "valor": "4%",
-      "variavel": "participação das habitações dos IAPs no total de moradias urbanas ocupadas",
-      "unidade_de_medida": "%",
-      "denominador": "total de moradias urbanas ocupadas no país no final dos anos 1950"
-    },
-    {
-      "claim": "Na remoção da favela do Jockey Club, no Rio de Janeiro, 1.648 pessoas moravam em 521 casebres e foram levadas para o Parque Amorim, que tinha apenas 130 casas, de modo que um terço da população removida ficou em alojamentos coletivos.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0120",
-      "pagina": 49,
-      "valor": "1.648",
-      "variavel": "pessoas moradoras da favela do Jockey Club",
-      "unidade_de_medida": "pessoas",
-      "denominador": "521 casebres"
-    },
-    {
-      "claim": "O relatório da CHISAM de 1973 registra a remoção de 2.207 residências da favela da Catacumba: 1.420 famílias foram para os conjuntos Guaporé e Quitungo, 350 para a Cidade de Deus, 87 para Vila Kennedy e 350, em extrema pobreza, para unidades de triagem em Paciência.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0179",
-      "pagina": 71,
-      "valor": "2.207",
-      "variavel": "residências removidas na favela da Catacumba",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "A Fundação da Casa Popular (FCP), primeiro órgão federal dedicado à habitação popular, produziu em média cerca de 940 casas por ano ao longo de seus dezoito anos de existência.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0139",
-      "pagina": 56,
-      "valor": "940",
-      "variavel": "média anual de casas produzidas pela FCP",
-      "unidade_de_medida": "casas",
-      "denominador": "dezoito anos de existência da FCP"
-    },
-    {
-      "claim": "A Emenda Popular de Reforma Urbana enviada à Assembleia Nacional Constituinte pelo Movimento Nacional pela Reforma Urbana foi subscrita por aproximadamente 200 mil assinaturas e originou o capítulo “Da Política Urbana” da Constituição de 1988.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0217",
-      "pagina": 83,
-      "valor": "200 mil",
-      "variavel": "assinaturas da Emenda Popular de Reforma Urbana",
-      "unidade_de_medida": "assinaturas",
-      "denominador": null
-    },
-    {
-      "claim": "Em 18 de junho de 2021 o Mapa da Arquitetura Social, do CAU/BR com o coletivo Arquitetos pela Moradia, havia identificado 24 municípios com legislação alinhada à Lei federal 11.888/2008.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0233",
-      "pagina": 91,
-      "valor": "24",
-      "variavel": "municípios com legislação de ATHIS identificados",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "Até o fim de 1977 o PROFILURB (Programa de Financiamento de Lotes Urbanizados) havia financiado 20 mil lotes, com poucos projetos completamente executados.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0268",
-      "pagina": 102,
-      "valor": "20 mil",
-      "variavel": "lotes financiados pelo PROFILURB",
-      "unidade_de_medida": "lotes",
-      "denominador": null
-    },
-    {
-      "claim": "O Conjunto Amarante, em Natal (RN), foi produzido por autoconstrução com 648 unidades, cujas famílias participaram desde a definição do projeto da própria unidade até a escolha das fases da obra.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0277",
-      "pagina": 105,
-      "valor": "648",
-      "variavel": "unidades autoconstruídas do Conjunto Amarante",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "O Conjunto Santa Catarina, também em Natal (RN), tinha 478 unidades habitacionais, e a experiência dos dois conjuntos potiguares mostrou custos cerca de 30% inferiores aos dos programas convencionais para famílias de até três salários mínimos.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0278",
-      "pagina": 105,
-      "valor": "478",
-      "variavel": "unidades habitacionais do Conjunto Santa Catarina",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Entre o lançamento, em 1984, e a extinção do BNH, em 1986, o programa João de Barro financiou a autoconstrução assistida de aproximadamente 7 mil unidades habitacionais.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0287",
-      "pagina": 107,
-      "valor": "7 mil",
-      "variavel": "unidades habitacionais financiadas pelo programa João de Barro",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "O ônus excessivo com aluguel urbano — mais de 30% da renda domiciliar de até três salários mínimos — subiu de 2,814 milhões de domicílios em 2016 para 3,035 milhões em 2019 (Fundação João Pinheiro, 2020).",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0344",
-      "pagina": 130,
-      "valor": "3,035 milhões",
-      "variavel": "domicílios com ônus excessivo de aluguel em 2019",
-      "unidade_de_medida": "domicílios",
-      "denominador": "2,814 milhões de domicílios em 2016"
-    },
-    {
-      "claim": "O programa Habitar Brasil BID contratou 119 projetos em 25 unidades da federação, beneficiando diretamente 89.437 famílias, o que corresponde a 358 mil pessoas (Ministério das Cidades).",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0343",
-      "pagina": 129,
-      "valor": "119",
-      "variavel": "projetos contratados no Habitar Brasil BID",
-      "unidade_de_medida": "projetos",
-      "denominador": "25 unidades da federação"
-    },
-    {
-      "claim": "O último edital do CAU/ES para ATHIS disponibilizava R$ 49.000,00 para serem divididos em até 3 projetos, valor considerado insuficiente por um dos entrevistados.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0356",
-      "pagina": 133,
-      "valor": "R$49.000,00",
-      "variavel": "recursos do edital do CAU/ES para ATHIS",
-      "unidade_de_medida": "R$",
-      "denominador": "até 3 projetos"
-    },
-    {
-      "claim": "A pesquisa analisou a grade curricular de quatro cursos públicos de graduação em Arquitetura e Urbanismo no estado do Rio de Janeiro para verificar a oferta de conteúdo de ATHIS.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0372",
-      "pagina": 136,
-      "valor": "quatro",
-      "variavel": "cursos de Arquitetura e Urbanismo analisados",
-      "unidade_de_medida": "cursos",
-      "denominador": null
-    },
-    {
-      "claim": "De 5.570 prefeituras existentes no país, aproximadamente 20 possuíam lei municipal de ATHIS em 2021 (levantamento da Comissão de Política Profissional do CAU/BR com o coletivo Arquitetos pela Moradia).",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0373",
-      "pagina": 137,
-      "valor": "5.570",
-      "variavel": "prefeituras existentes no país",
-      "unidade_de_medida": "prefeituras",
-      "denominador": "aproximadamente 20 prefeituras com lei municipal de ATHIS"
-    },
-    {
-      "claim": "O projeto de lei do FNHIS tramitou por 13 anos no Congresso Nacional antes de ser aprovado, resultado de mobilização nacional dos movimentos populares de moradia.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0383",
-      "pagina": 141,
-      "valor": "13 anos",
-      "variavel": "tempo de tramitação do projeto de lei do FNHIS",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O Minha Casa Minha Vida fez os recursos destinados à habitação de mercado passarem de R$ 5 bilhões, em 2003, para R$ 42 bilhões, enquanto os recursos para habitação de interesse social esbarravam na equipe econômica (Rolnik, 2015).",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0400",
-      "pagina": 146,
-      "valor": "R$42 bilhões",
-      "variavel": "recursos destinados à Habitação de Mercado",
-      "unidade_de_medida": "R$",
-      "denominador": "R$ 5 bilhões em 2003"
-    },
-    {
-      "claim": "Segundo estudo da Federação Nacional dos Arquitetos e Urbanistas, 81% dos contratos do FNHIS assinados em 2011 não haviam sequer sido iniciados em dezembro de 2012.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0411",
-      "pagina": 149,
-      "valor": "81%",
-      "variavel": "contratos do FNHIS assinados em 2011 não iniciados em dezembro de 2012",
-      "unidade_de_medida": "%",
-      "denominador": "contratos assinados em 2011"
-    },
-    {
-      "claim": "Nos editais dos Conselhos de Arquitetura e Urbanismo para ATHIS, o valor médio por instituição é de aproximadamente R$ 39 mil, montante pequeno mas relevante na ausência de recursos públicos.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0419",
-      "pagina": 152,
-      "valor": "R$39mil",
-      "variavel": "valor médio por instituição nos editais de ATHIS dos CAUs",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A equipe de Arquitetura do PAP era composta por 20 profissionais selecionados por concurso público, que passaram por uma “capacitação social” de três meses com módulos de edificações e de metodologia do trabalho social.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0465",
-      "pagina": 169,
-      "valor": "20",
-      "variavel": "profissionais da equipe de Arquitetura do PAP",
-      "unidade_de_medida": "profissionais",
-      "denominador": "concurso público"
-    },
-    {
-      "claim": "A Caixa Econômica operava crédito de material de construção de até R$ 7.000,00 e a União Europeia financiava R$ 750,00 de mão de obra especializada, valores que cobriam muito pouco das obras no PAP.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0472",
-      "pagina": 171,
-      "valor": "R$750,00",
-      "variavel": "subsídio da União Europeia para mão de obra especializada",
-      "unidade_de_medida": "R$",
-      "denominador": "crédito da Caixa de até R$ 7.000,00"
-    },
-    {
-      "claim": "Nos seis meses seguintes ao encerramento do campo de estágio, o PAP somou outros 43 projetos entregues e 39 obras concluídas, e a Caixa Econômica financiou oito unidades, ou seja, 2% do total das vistorias feitas.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0476",
-      "pagina": 173,
-      "valor": "2%",
-      "variavel": "unidades financiadas pela Caixa no PAP",
-      "unidade_de_medida": "%",
-      "denominador": "total das vistorias feitas"
-    },
-    {
-      "claim": "O PAF-Vital Brazil obteve recursos do FNHIS, via contrato com o ITERJ, para elaborar 100 projetos arquitetônicos de melhoria habitacional.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0478",
-      "pagina": 173,
-      "valor": "100",
-      "variavel": "projetos arquitetônicos de melhoria habitacional contratados",
-      "unidade_de_medida": "projetos",
-      "denominador": null
-    },
-    {
-      "claim": "O censo do PAF no Morro Vital Brazil identificou 460 unidades habitacionais, das quais 351 responderam à pesquisa e quiseram participar, abrangendo 1.069 moradores demandantes.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0490",
-      "pagina": 178,
-      "valor": "460",
-      "variavel": "unidades habitacionais identificadas no Morro Vital Brazil",
-      "unidade_de_medida": "unidades",
-      "denominador": "351 unidades respondentes"
-    },
-    {
-      "claim": "A equipe de campo do PAF, na fase inicial, era formada por 12 jovens estudantes do ensino médio moradores do morro, 20 arquitetos e 2 assistentes sociais.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0499",
-      "pagina": 182,
-      "valor": "12",
-      "variavel": "jovens estudantes na equipe de campo do PAF",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "O Fundo de microcrédito rotativo do PAF emprestou sem juros a 45 famílias entre 2013 e 2015, viabilizando 59 intervenções de melhoria habitacional com o total de R$ 26.395,26; 80% dos tomadores pagaram regularmente, 12% renegociaram e 8% não conseguiram pagar.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0505",
-      "pagina": 184,
-      "valor": "45",
-      "variavel": "famílias com empréstimo do Fundo do PAF",
-      "unidade_de_medida": "famílias",
-      "denominador": "59 intervenções executadas"
-    },
-    {
-      "claim": "O EcoBanco do PAF retirou 176.212 embalagens do meio ambiente, trocadas por moeda social (Trocado Vital) usada na compra de material de construção.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0509",
-      "pagina": 186,
-      "valor": "176.212",
-      "variavel": "embalagens retiradas do meio ambiente",
-      "unidade_de_medida": "embalagens",
-      "denominador": null
-    },
-    {
-      "claim": "A Oficina sobre Assistência Técnica e Direito à Cidade, promovida pela Federação Nacional dos Arquitetos e Urbanistas (FNA), durou doze dias em março de 2014 e foi transcrita em publicação.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0527",
-      "pagina": 192,
-      "valor": "doze dias",
-      "variavel": "duração da Oficina sobre Assistência Técnica e Direito à Cidade",
-      "unidade_de_medida": "dias",
-      "denominador": "março de 2014"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A Lei 11.888/2008 foi promulgada após mais de três décadas de reivindicações por reforma urbana, mas o que se constata na maioria das cidades brasileiras é que o acesso à ATHIS não tem sido viabilizado pelo poder público — é esse descompasso entre lei e prática que a tese investiga.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0005",
-      "pagina": 7
-    },
-    {
-      "claim": "A hipótese central é que a presença de assistentes sociais em equipes multidisciplinares de ATHIS potencializa resultados, estimulando participação popular e emancipação humana para além das melhorias de moradia projetadas por arquitetas(os) e engenheiras(os).",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0024",
-      "pagina": 15
-    },
-    {
-      "claim": "O Estado brasileiro atua de modo predominante pela remoção de assentamentos informais e realojamento das famílias, pela produção de unidades novas via mercado e/ou pela urbanização limitada aos espaços públicos, sem conferir melhorias às unidades habitacionais.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0028",
-      "pagina": 17
-    },
-    {
-      "claim": "A obra distingue “assessoria técnica” — termo usado para as ações dos programas alternativos dos anos 1960 a 1980 — de “assistência técnica”, empregado sobretudo para a política instituída pela Lei 11.888/2008; a escolha é explicada porque o debate não é apenas semântico, mas sobre o formato técnico e político das ações.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0231",
-      "pagina": 90
-    },
-    {
-      "claim": "Em 1965, diante do anúncio de remoção da favela Brás de Pina, os moradores organizaram-se em associação e desenvolveram um plano de urbanização autofinanciado com assessoria técnica do Grupo QUADRA, experiência considerada marco da ATHIS por ser participativa e por não resultar em remoção autoritária.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0232",
-      "pagina": 91
-    },
-    {
-      "claim": "A obra trata PROFILURB, FICAM, PROMORAR e João de Barro como “programas alternativos” e protoformas da ATHIS, porque admitiam urbanização de favelas, acesso à terra e segurança da posse, permanência das famílias e participação popular em tempos de repressão.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0251",
-      "pagina": 97
-    },
-    {
-      "claim": "A contribuição de John Turner foi deslocar a autoconstrução de “problema” para “solução”, defendendo transferir todo o poder aos usuários e distinguindo projeto (que predetermina) de planejamento (que organiza limites para a ação espontânea).",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0256",
-      "pagina": 98
-    },
-    {
-      "claim": "A abordagem autonomista de Turner foi apropriada pela nova direita e por agências internacionais: Banco Mundial e BID reduziram investimentos em favelas alegando estimular a autonomia dos envolvidos.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0258",
-      "pagina": 99
-    },
-    {
-      "claim": "A obra registra que o mutirão é o “calcanhar-de-aquiles” do movimento habitacional: a mesma prática pode favorecer a emancipação de segmentos pauperizados ou contribuir para sua superexploração, e o debate divide opiniões.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0265",
-      "pagina": 101
-    },
-    {
-      "claim": "A tese sustenta que as mudanças efetivas nas condições de urbanização e moradia da classe trabalhadora no Brasil não ocorreram por força das leis, mas por força política — a letra da lei não move as condições materiais.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0324",
-      "pagina": 121
-    },
-    {
-      "claim": "Segundo um dos entrevistados, a lei garante apenas a remuneração do técnico, sem prever compra de materiais nem pagamento do construtor: é “como se o SUS pagasse apenas pelo laudo médico e pela prescrição”, deixando a família responsável pela execução.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0368",
-      "pagina": 135
-    },
-    {
-      "claim": "A pesquisa propõe que a Lei 11.888/2008 seja compreendida menos como conquista definitiva e mais como esfera de tensões políticas e disputa por recursos dos fundos públicos.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0382",
-      "pagina": 141
-    },
-    {
-      "claim": "Os recursos de fundos públicos de habitação de interesse social, como o FNHIS, foram acessados majoritariamente por grandes construtoras, em detrimento de empreendimentos populares e instituições de assessoria, num contexto de “política habitacional do espetáculo”, em que a imagem da obra vale mais que seu impacto.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0409",
-      "pagina": 148
-    },
-    {
-      "claim": "A obra identifica mudança no perfil do profissional de ATHIS: do assessor militante da reforma urbana, predominante nos anos 1980, para o “empreendedor social” que comercializa serviços e disputa editais, com narrativa aclassista e prática mais tecnocrática.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0438",
-      "pagina": 158
-    },
-    {
-      "claim": "A tese defende uma assessoria politizada, laica e com consciência de classe, que busque brechas no trabalho encomendado pelo financiador para ampliar participação — sem messianismo e sem substituir a organização autônoma dos moradores.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0443",
-      "pagina": 160
-    },
-    {
-      "claim": "Sem vocabulário comum não há ATHIS dialógica: é preciso abandonar a linguagem técnica impenetrável (“tecniquês”) e exercitar a escuta paciente, tarefa em que a formação em Serviço Social contribui diretamente.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0454",
-      "pagina": 165
-    },
-    {
-      "claim": "As contribuições das assistentes sociais nas duas experiências foram agrupadas em quatro eixos: comunicação e articulação intersetorial; instrumental (estudos, pesquisas, triagem e relatórios); visita domiciliar (multidisciplinar ou sigilosa); e mobilização e estratégias para as obras.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0518",
-      "pagina": 190
-    },
-    {
-      "claim": "As contribuições variam conforme três aspectos: a natureza institucional de quem contrata (governo, ONG, movimento, empresa), o perfil da demanda (individual ou coletiva) e o perfil profissional; na ATHIS individual e unitária, o trabalho tende a se aproximar das vertentes conservadoras.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0546",
-      "pagina": 197
-    },
-    {
-      "claim": "Muitas famílias viam a equipe de ATHIS como “preço a pagar” para acessar gratuitamente o que realmente desejavam — material de construção e obra —, o que evidencia a força da cultura da autoconstrução e do desconhecimento do valor do projeto.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0560",
-      "pagina": 201
-    },
-    {
-      "claim": "Um caso de morador acumulador mostra a potência e o limite da interdisciplinaridade: arquitetura e Serviço Social decidiram manter o atendimento com abordagem intersetorial (Habitação, Assistência Social e Saúde), mas a precarização das políticas de saúde e assistência inviabilizou parte dos encaminhamentos.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0565",
-      "pagina": 203
-    },
-    {
-      "claim": "Nos mutirões, a divisão sexual do trabalho se reproduzia: as mulheres eram apontadas para a cozinha antes de manifestarem preferência, enquanto alvenaria, impermeabilização e amarração ficavam com os homens — situação que a assistente social problematizou.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0568",
-      "pagina": 204
-    },
-    {
-      "claim": "Como a Lei 11.888/2008 não menciona assistentes sociais — o art. 4º fala apenas de arquitetos, urbanistas e engenheiros —, a legitimidade da presença dessas profissionais na ATHIS vem da trajetória histórica de encontro entre Serviço Social e Arquitetura na luta pela reforma urbana.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0574",
-      "pagina": 207
-    },
-    {
-      "claim": "A tese conclui que o trabalho não tem caráter conclusivo: aponta possibilidades de atuação e recomenda aprofundar a falta de normatização da atuação de assistentes sociais em ATHIS e a formação profissional.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0579",
-      "pagina": 209
-    },
-    {
-      "claim": "Quando o tratamento da profissão no campo da ATHIS reproduz sua origem caritativa, assistentes sociais são designadas para tarefas apenas burocráticas ou técnico-operativas, desvalorizando as dimensões teórico-metodológica e ético-política.",
-      "unidade_id": "rocha-2022-assistencia-tecnica:u0580",
-      "pagina": 210
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A própria autora afirma que o trabalho “não possui caráter conclusivo” sobre a atuação de assistentes sociais no Trabalho Social em ATHIS: ele aponta possibilidades e subsídios para debate (u0579, p.209).",
-    "O objetivo é apenas subsidiar debates sobre ações multidisciplinares, porque o Trabalho Social deve considerar a realidade específica de cada área, população e promotor (u0554, p.200).",
-    "A autora integrou as equipes das duas experiências estudadas — foi estagiária de Serviço Social no PAP (2001-2003) e atuou no PAF —, o que caracteriza pesquisa de dentro, com base em vivência institucional e documentos, não em observação externa (u0005, p.7; u0463, p.168; u0022, p.15).",
-    "Os limites de abordagem são declarados: o fenômeno da “ONGuização” e suas fraudes não são aprofundados, e a autora ressalva que não coloca todas as ONGs no mesmo patamar (u0424, p.154).",
-    "As duas experiências têm durações muito desiguais — o PAP durou dois anos e o PAF se estendeu por sete —, o que a obra registra como discrepância relevante para a comparação (u0445, p.161; u0446, p.162).",
-    "O PAF foi encerrado em 2016 pela crise financeira do Instituto Vital Brazil, principal financiador, decorrente de desvio de recursos públicos no governo estadual, o que interrompeu as ações de ATHIS no Morro Vital Brazil (u0488, p.177; u0489, p.178).",
-    "O número de profissionais de ATHIS entrevistados não é informado no texto; a obra fala em “alguns profissionais” e em entrevistas remotas realizadas durante a pandemia (u0005, p.7; u0001, p.5).",
-    "A folha de rosto não integra o corpus extraído (as unidades começam na p.5): título, ano, autoria e instituição foram tomados dos metadados de custódia do repositório da UFF, não de uma página de rosto lida no texto.",
-    "A pesquisa não mede impacto: não há avaliação de resultados de saúde, renda ou valorização imobiliária, nem grupo de comparação; os efeitos relatados são percebidos por moradores e profissionais (u0487, p.177; u0554, p.200)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que a ATHIS melhora a saúde ou a renda das famílias com base nesta obra: não há medição de impacto nem grupo de comparação, apenas relatos e observação das equipes (u0487, p.177; u0554, p.200).",
-    "Não se pode generalizar os resultados do PAP e do PAF para o Brasil: são duas experiências urbanas do Rio de Janeiro, com equipes e financiamentos específicos, estudadas pela autora que delas participou (u0005, p.7; u0445, p.161).",
-    "Não se pode dizer que a Lei 11.888/2008 não está regulamentada em nenhum município: a obra fala da “maior parte” dos municípios e registra 24 municípios com legislação alinhada em 2021 (u0233, p.91; u0574, p.207).",
-    "Não se pode apresentar o dado de 5.570 prefeituras e cerca de 20 com lei municipal como levantamento da autora: é o Mapa da Arquitetura Social do CAU/BR com o coletivo Arquitetos pela Moradia, de 2021 (u0373, p.137).",
-    "Não se pode dizer que assistentes sociais estão previstas na Lei 11.888/2008: o art. 4º menciona arquitetos, urbanistas e engenheiros, e a tese argumenta pela inclusão a partir da história da profissão (u0446, p.162; u0574, p.207).",
-    "Não se pode tratar “assistência técnica” e “assessoria técnica” como sinônimos nesta obra: a autora as distingue historicamente e o debate é sobre formato técnico e político, não apenas semântico (u0231, p.90).",
-    "Não se pode usar os 176.212 do EcoBanco como número de famílias ou de casas: são embalagens retiradas do meio ambiente e trocadas por moeda social (u0509, p.186).",
-    "Não se pode afirmar que as famílias atendidas valorizavam a assistência técnica: a obra registra o oposto para parte delas, que viam a equipe como “preço a pagar” pelo material de construção (u0560, p.201).",
-    "Não se pode citar o percentual de 81% de contratos do FNHIS não iniciados como dado primário da tese: é estudo da Federação Nacional dos Arquitetos e Urbanistas divulgado por Salazar, Stroher e Grazia (u0411, p.149).",
-    "Não se pode dizer que a lei fracassa apenas por falta de recursos: a obra aponta também falta de regulamentação municipal, dificuldade de acesso a fundos por entidades populares, formação insuficiente em arquitetura e ausência de sanção a prefeituras que não a implementam (u0375, p.138; u0574, p.207).",
-    "Não se pode apresentar os quatro eixos de contribuição do Serviço Social como modelo validado: a autora os propõe como subsídio para futuros debates, a partir de duas experiências (u0518, p.190; u0579, p.209).",
-    "Não se pode afirmar que o mutirão é emancipador por si: a própria obra registra o debate entre emancipação e superexploração da força de trabalho (u0265, p.101).",
-    "Não se pode enquadrar a obra como estudo de ATER ou de ATHIS rural: o recorte é urbano — favelas, conjuntos habitacionais e melhoria de unidades no Rio de Janeiro e em Niterói (u0005, p.7; u0490, p.178).",
-    "Não se pode dizer que a autora avaliou em campo as experiências como observadora neutra: o PAP e o PAF são experiências em que ela trabalhou, o que dá acesso privilegiado e também enviesamento de insider (u0022, p.15; u0463, p.168).",
-    "Não se pode atribuir à lei a responsabilidade exclusiva pelo fim do PAF: o encerramento decorreu da crise do Instituto Vital Brazil após desvio de recursos públicos (u0488, p.177; u0489, p.178)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "É uma tese diretamente sobre ATHIS, e das poucas que tratam da divisão de trabalho profissional dentro dela: reconstrói a história da assistência e assessoria técnica no Brasil (de Brás de Pina e do Grupo QUADRA aos programas alternativos do BNH e à Lei 11.888/2008), analisa por que a lei tem baixa efetividade sob o neoliberalismo e examina duas experiências cariocas de melhoria habitacional com assistência técnica. Para o acervo, serve como fonte sobre (a) a trajetória da ATHIS e do movimento de reforma urbana, (b) o financiamento e os fundos (FNHIS, editais de CAU), (c) o papel do Serviço Social e do Trabalho Social em Habitação em equipes multidisciplinares e (d) a crítica ao perfil “empreendedor social” que hoje disputa os editais. É limítrofe no método e no objeto: não é avaliação de impacto nem estudo de projeto arquitetônico, e seus números sobre déficit e ônus de aluguel são dados secundários da Fundação João Pinheiro e de outros autores, que devem ser citados com essa atribuição."
+ "obra": "rocha-2022-assistencia-tecnica",
+ "titulo": "As contribuições de assistentes sociais para a assistência técnica à habitação de interesse social: experiências e subsídios analíticos para ações multidisciplinares",
+ "autoria": "Souza, Aline Rocha de",
+ "ano": 2022,
+ "tipo": "tese",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo da Universidade Federal Fluminense (EAU/UFF), Niterói — tese de doutorado; orientação do Prof. Geronimo e coorientação da Profa. Francine (sobrenomes não grafados no corpus); bolsa do CNPq",
+ "doi_ou_url": "http://app.uff.br/riuff/bitstream/handle/1/28659/Aline%20Rocha%20de%20Souza.pdf?sequence=1&isAllowed=y",
+ "tese": "A Lei federal 11.888/2008 — a Lei de Assistência Técnica, que garante às famílias de baixa renda assessoria pública e gratuita de arquitetura e engenharia para projetar e construir ou reformar moradia — tem baixa efetividade no Brasil não por falta de texto legal, mas por falta de recursos, de regulamentação municipal e de disputa política: fazer a lei “sair do papel” depende de força política e de equipes multidisciplinares, e nelas a assistente social — profissional que faz a escuta, a mediação e a articulação entre família, obra e rede de serviços — amplia os resultados da assistência técnica para além da melhoria física da casa, na direção da participação e da emancipação dos moradores.",
+ "objetivo": "Compreender os entraves e as potencialidades da Assistência Técnica à Habitação de Interesse Social (ATHIS) no Brasil e verificar de que maneira o trabalho de assistentes sociais, em equipes multidisciplinares com arquitetas(os), contribui para resultados favoráveis às famílias atendidas.",
+ "metodo": "Pesquisa qualitativa de orientação marxista, dividida em três movimentos: (1) análise teórica da formação do Estado brasileiro e das políticas habitacionais, com base em bibliografia clássica e na história do Serviço Social; (2) análise documental da Lei 11.888/2008, do Sistema e do Fundo Nacional de Habitação de Interesse Social (SNHIS/FNHIS) e das fontes de financiamento da ATHIS, combinada com entrevistas semiestruturadas (remotas, no contexto da pandemia) com profissionais de ATHIS de ONGs, escritórios e movimentos de moradia — o texto não informa o número total de entrevistados; (3) dois estudos de caso retrospectivos de experiências cariocas em que a autora atuou como assistente social, com análise de documentos, relatórios e depoimentos, sem survey próprio nem medição de impacto.",
+ "corpus_da_obra": "Duas experiências de ATHIS no Rio de Janeiro — o Programa de Aperfeiçoamento Profissional (PAP), do IAB/RJ com a Escola de Serviço Social da UFRJ, no âmbito do programa APD-Rio/Favela-Bairro (2001-2003), e o projeto Arquiteto de Família (PAF), da ONG Soluções Urbanas com o Instituto Vital Brazil, no Morro Vital Brazil, em Niterói (2009-2016) — mais entrevistas com profissionais de ATHIS, peças documentais (editais, manuais, atas do Conselho Gestor do FNHIS, cartilhas do CAU, da FNA e da Defensoria da Bahia) e literatura sobre habitação, Serviço Social e reforma urbana.",
+ "achados_quantitativos": [
+  {
+   "claim": "As moradias construídas ou financiadas pelos Institutos de Aposentadoria e Pensões (IAPs) entre 1937 e 1964 representavam cerca de 4% do total de moradias urbanas ocupadas no país no fim dos anos 1950 (dado de Farah, 1985).",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0105",
+   "pagina": 44,
+   "valor": "4%",
+   "variavel": "participação das habitações dos IAPs no total de moradias urbanas ocupadas",
+   "unidade_de_medida": "%",
+   "denominador": "total de moradias urbanas ocupadas no país no final dos anos 1950",
+   "denominador_literal": "De acordo com FARAH (1985) estas habitações construídas entre os anos de 1937 e 1964 representavam cerca de 4% do total de moradias urbanas ocupadas no país no final dos anos 1950."
+  },
+  {
+   "claim": "Na remoção da favela do Jockey Club, no Rio de Janeiro, 1.648 pessoas moravam em 521 casebres e foram levadas para o Parque Amorim, que tinha apenas 130 casas, de modo que um terço da população removida ficou em alojamentos coletivos.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0120",
+   "pagina": 49,
+   "valor": "1.648",
+   "variavel": "pessoas moradoras da favela do Jockey Club",
+   "unidade_de_medida": "pessoas",
+   "denominador": "521 casebres",
+   "denominador_literal": "Para ilustrar as condições em que estas remoções eram realizadas, destaca-se o processo de remoção da favela do Jockey Club, que se localizava entre a Lagoa Rodrigo de Freitas e o muro da pista de corridas do clube, onde 1.648 pessoas moravam em 521 casebres."
+  },
+  {
+   "claim": "O relatório da CHISAM de 1973 registra a remoção de 2.207 residências da favela da Catacumba: 1.420 famílias foram para os conjuntos Guaporé e Quitungo, 350 para a Cidade de Deus, 87 para Vila Kennedy e 350, em extrema pobreza, para unidades de triagem em Paciência.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0179",
+   "pagina": 71,
+   "valor": "2.207",
+   "variavel": "residências removidas na favela da Catacumba",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "Dados contidos no relatório da CHISAM de 1973, intitulado Favelas Removidas e Respectivos Conjuntos, afirmam sobre a remoção de 2.207 residências da favela da Catacumba, das quais 1.420 famílias teriam sido transferidas para os conjuntos adjacentes Guaporé e Quitungo;"
+  },
+  {
+   "claim": "A Fundação da Casa Popular (FCP), primeiro órgão federal dedicado à habitação popular, produziu em média cerca de 940 casas por ano ao longo de seus dezoito anos de existência.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0139",
+   "pagina": 56,
+   "valor": "940",
+   "variavel": "média anual de casas produzidas pela FCP",
+   "unidade_de_medida": "casas",
+   "denominador": "dezoito anos de existência da FCP",
+   "denominador_literal": "Calcula-se que, durante os dezoito anos de sua existência, perfazendo a média aproximada de 940 casas por ano (AZEVEDO;"
+  },
+  {
+   "claim": "A Emenda Popular de Reforma Urbana enviada à Assembleia Nacional Constituinte pelo Movimento Nacional pela Reforma Urbana foi subscrita por aproximadamente 200 mil assinaturas e originou o capítulo “Da Política Urbana” da Constituição de 1988.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0217",
+   "pagina": 83,
+   "valor": "200 mil",
+   "variavel": "assinaturas da Emenda Popular de Reforma Urbana",
+   "unidade_de_medida": "assinaturas",
+   "denominador": null,
+   "denominador_literal": "Fortalecido, o MNRU valeu-se de um dispositivo legal contido no regimento interno da ANC - que permitia a utilização do mecanismo da iniciativa popular para a elaboração de emendas para o projeto da CF – enviou sua proposta de Emenda Popular de Reforma Urbana, sendo esta subscrita por aproximadament"
+  },
+  {
+   "claim": "Em 18 de junho de 2021 o Mapa da Arquitetura Social, do CAU/BR com o coletivo Arquitetos pela Moradia, havia identificado 24 municípios com legislação alinhada à Lei federal 11.888/2008.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0233",
+   "pagina": 91,
+   "valor": "24",
+   "variavel": "municípios com legislação de ATHIS identificados",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Em 18 de junho de 2021 o levantamento já havia identificado 24 municípios com legislações alinhadas à lei federal."
+  },
+  {
+   "claim": "Até o fim de 1977 o PROFILURB (Programa de Financiamento de Lotes Urbanizados) havia financiado 20 mil lotes, com poucos projetos completamente executados.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0268",
+   "pagina": 102,
+   "valor": "20 mil",
+   "variavel": "lotes financiados pelo PROFILURB",
+   "unidade_de_medida": "lotes",
+   "denominador": null,
+   "denominador_literal": "No final de 1977, o PROFILURB havia financiado 20 mil lotes, contudo, poucos projetos encontravam-se completamente executados."
+  },
+  {
+   "claim": "O Conjunto Amarante, em Natal (RN), foi produzido por autoconstrução com 648 unidades, cujas famílias participaram desde a definição do projeto da própria unidade até a escolha das fases da obra.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0277",
+   "pagina": 105,
+   "valor": "648",
+   "variavel": "unidades autoconstruídas do Conjunto Amarante",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Foi desta maneira que surgiu o Conjunto Amarante (Natal/RN), contendo 648 unidades autoconstruídas, cujas famílias mutuárias participaram desde a definição do projeto de sua unidade habitacional - cada qual adequando de acordo com suas necessidades particulares e recursos financeiros ou materiais - "
+  },
+  {
+   "claim": "O Conjunto Santa Catarina, também em Natal (RN), tinha 478 unidades habitacionais, e a experiência dos dois conjuntos potiguares mostrou custos cerca de 30% inferiores aos dos programas convencionais para famílias de até três salários mínimos.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0278",
+   "pagina": 105,
+   "valor": "478",
+   "variavel": "unidades habitacionais do Conjunto Santa Catarina",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Este continha 478 unidades habitacionais, porém foi realizado de maneira um pouco mais conturbada e A experiência do Conjunto Amarante e Conjunto Santa Catarina, apesar de bastante singulares, demonstrou ser possível à época, no âmbito dos programas do SFH, oferecer habitações para população com até"
+  },
+  {
+   "claim": "Entre o lançamento, em 1984, e a extinção do BNH, em 1986, o programa João de Barro financiou a autoconstrução assistida de aproximadamente 7 mil unidades habitacionais.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0287",
+   "pagina": 107,
+   "valor": "7 mil",
+   "variavel": "unidades habitacionais financiadas pelo programa João de Barro",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Entre o lançamento do programa, em 1984, e o encerramento das atividades do BNH, em 1986, o programa JOÃO DE BARRO financiou a autoconstrução assistida de aproximadamente 7 mil unidades habitacionais e se tornou uma referência das ações (especialmente os mutirões assistidos) que se multiplicaram na "
+  },
+  {
+   "claim": "O ônus excessivo com aluguel urbano — mais de 30% da renda domiciliar de até três salários mínimos — subiu de 2,814 milhões de domicílios em 2016 para 3,035 milhões em 2019 (Fundação João Pinheiro, 2020).",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0344",
+   "pagina": 130,
+   "valor": "3,035 milhões",
+   "variavel": "domicílios com ônus excessivo de aluguel em 2019",
+   "unidade_de_medida": "domicílios",
+   "denominador": "2,814 milhões de domicílios em 2016",
+   "denominador_literal": "De acordo com pesquisa realizada pela Fundação João Pinheiro (2020), enquanto no ano de 2016 existiam 2,814 milhões de domicílios nessa situação, no ano de 2019 este número subiu para 3,035 milhões."
+  },
+  {
+   "claim": "O programa Habitar Brasil BID contratou 119 projetos em 25 unidades da federação, beneficiando diretamente 89.437 famílias, o que corresponde a 358 mil pessoas (Ministério das Cidades).",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0343",
+   "pagina": 129,
+   "valor": "119",
+   "variavel": "projetos contratados no Habitar Brasil BID",
+   "unidade_de_medida": "projetos",
+   "denominador": "25 unidades da federação",
+   "denominador_literal": "Este déficit é calculado pela soma de distintos componentes e subcomponentes, dentre os quais destacam-se o ônus excessivo do aluguel urbano O ônus excessivo com aluguel urbano, que é a destinação de mais de 30% da renda domiciliar de até três salários mínimos com despesa de aluguel, apresentou- 56 "
+  },
+  {
+   "claim": "O último edital do CAU/ES para ATHIS disponibilizava R$ 49.000,00 para serem divididos em até 3 projetos, valor considerado insuficiente por um dos entrevistados.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0356",
+   "pagina": 133,
+   "valor": "R$49.000,00",
+   "variavel": "recursos do edital do CAU/ES para ATHIS",
+   "unidade_de_medida": "R$",
+   "denominador": "até 3 projetos",
+   "denominador_literal": "O último edital do CAU/ES para ATHIS disponibilizava R$49.000,00 para serem divididos em até 3 projetos."
+  },
+  {
+   "claim": "A pesquisa analisou a grade curricular de quatro cursos públicos de graduação em Arquitetura e Urbanismo no estado do Rio de Janeiro para verificar a oferta de conteúdo de ATHIS.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0372",
+   "pagina": 136,
+   "valor": "quatro",
+   "variavel": "cursos de Arquitetura e Urbanismo analisados",
+   "unidade_de_medida": "cursos",
+   "denominador": null,
+   "denominador_literal": "Entretanto, se comparados às diretrizes curriculares dos Com objetivo de exemplificar a afirmação, a presente pesquisa analisou a grade curricular de quatro cursos públicos para graduação em Arquitetura e Urbanismo no estado do Rio de Janeiro."
+  },
+  {
+   "claim": "De 5.570 prefeituras existentes no país, aproximadamente 20 possuíam lei municipal de ATHIS em 2021 (levantamento da Comissão de Política Profissional do CAU/BR com o coletivo Arquitetos pela Moradia).",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0373",
+   "pagina": 137,
+   "valor": "5.570",
+   "variavel": "prefeituras existentes no país",
+   "unidade_de_medida": "prefeituras",
+   "denominador": "aproximadamente 20 prefeituras com lei municipal de ATHIS",
+   "denominador_literal": "Em 2021, um trabalho construído com informações da Comissão de Política Profissional do CAU Brasil e colaboração do coletivo Arquitetos pela Moradia, publicado pelo CAU/BR em seu sítio institucional, identificou que das 5.570 prefeituras existentes no país, aproximadamente 20"
+  },
+  {
+   "claim": "O projeto de lei do FNHIS tramitou por 13 anos no Congresso Nacional antes de ser aprovado, resultado de mobilização nacional dos movimentos populares de moradia.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0383",
+   "pagina": 141,
+   "valor": "13 anos",
+   "variavel": "tempo de tramitação do projeto de lei do FNHIS",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "6) e prevê, em seu Art.º 7, integração com a Política Nacional de Habitação do Ministério das Cidades, de modo específico, por meio da Lei nº 11.124, “garantindo” recursos anuais do FNHIS Interessa aqui destacar o FNHIS, dentre as demais fontes para custeio das ações de ATHIS, pois a sua aprovação -"
+  },
+  {
+   "claim": "O Minha Casa Minha Vida fez os recursos destinados à habitação de mercado passarem de R$ 5 bilhões, em 2003, para R$ 42 bilhões, enquanto os recursos para habitação de interesse social esbarravam na equipe econômica (Rolnik, 2015).",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0400",
+   "pagina": 146,
+   "valor": "R$42 bilhões",
+   "variavel": "recursos destinados à Habitação de Mercado",
+   "unidade_de_medida": "R$",
+   "denominador": "R$ 5 bilhões em 2003",
+   "denominador_literal": "O MCMV fez com que os recursos financeiros destinados à Habitação de Mercado passassem de R$5 bilhões, em 2003, para R$42 bilhões."
+  },
+  {
+   "claim": "Segundo estudo da Federação Nacional dos Arquitetos e Urbanistas, 81% dos contratos do FNHIS assinados em 2011 não haviam sequer sido iniciados em dezembro de 2012.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0411",
+   "pagina": 149,
+   "valor": "81%",
+   "variavel": "contratos do FNHIS assinados em 2011 não iniciados em dezembro de 2012",
+   "unidade_de_medida": "%",
+   "denominador": "contratos assinados em 2011",
+   "denominador_literal": "Segundo estudo realizado pela Federação Nacional dos Arquitetos e Urbanistas, 81% dos contratos assinados em 2011 não haviam sequer iniciado em dezembro de 2012."
+  },
+  {
+   "claim": "Nos editais dos Conselhos de Arquitetura e Urbanismo para ATHIS, o valor médio por instituição é de aproximadamente R$ 39 mil, montante pequeno mas relevante na ausência de recursos públicos.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0419",
+   "pagina": 152,
+   "valor": "R$39mil",
+   "variavel": "valor médio por instituição nos editais de ATHIS dos CAUs",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Nota-se que, apesar de valores pouco expressivos (em média aproximada de R$39mil por instituição), os editais para financiamento de ações em ATHIS lançados pelos CAUs têm apresentado grande relevância, sobretudo a partir de 2019."
+  },
+  {
+   "claim": "A equipe de Arquitetura do PAP era composta por 20 profissionais selecionados por concurso público, que passaram por uma “capacitação social” de três meses com módulos de edificações e de metodologia do trabalho social.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0465",
+   "pagina": 169,
+   "valor": "20",
+   "variavel": "profissionais da equipe de Arquitetura do PAP",
+   "unidade_de_medida": "profissionais",
+   "denominador": "concurso público",
+   "denominador_literal": "A equipe de Arquitetura era composta por 20 profissionais selecionados através de concurso público que passaram por uma “capacitação social” (MORAES, apud CONFEA, 2003) com duração de três meses, contendo por um módulo teórico sobre edificações e outro sobre metodologia do trabalho social."
+  },
+  {
+   "claim": "A Caixa Econômica operava crédito de material de construção de até R$ 7.000,00 e a União Europeia financiava R$ 750,00 de mão de obra especializada, valores que cobriam muito pouco das obras no PAP.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0472",
+   "pagina": 171,
+   "valor": "R$750,00",
+   "variavel": "subsídio da União Europeia para mão de obra especializada",
+   "unidade_de_medida": "R$",
+   "denominador": "crédito da Caixa de até R$ 7.000,00",
+   "denominador_literal": "Às famílias em condições de maior vulnerabilidade social e arquitetônica (grupo 3) eram oferecidos subsídios do estado para execução das obras, conforme explica o A Caixa Econômica com aquele programa de crédito de material de construção de até sete mil reais financiou muito pouco das obras, por sor"
+  },
+  {
+   "claim": "Nos seis meses seguintes ao encerramento do campo de estágio, o PAP somou outros 43 projetos entregues e 39 obras concluídas, e a Caixa Econômica financiou oito unidades, ou seja, 2% do total das vistorias feitas.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0476",
+   "pagina": 173,
+   "valor": "2%",
+   "variavel": "unidades financiadas pela Caixa no PAP",
+   "unidade_de_medida": "%",
+   "denominador": "total das vistorias feitas",
+   "denominador_literal": "A Caixa Econômica financiou oito unidades, ou seja, 2% do total das vistorias feitas.”"
+  },
+  {
+   "claim": "O PAF-Vital Brazil obteve recursos do FNHIS, via contrato com o ITERJ, para elaborar 100 projetos arquitetônicos de melhoria habitacional.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0478",
+   "pagina": 173,
+   "valor": "100",
+   "variavel": "projetos arquitetônicos de melhoria habitacional contratados",
+   "unidade_de_medida": "projetos",
+   "denominador": null,
+   "denominador_literal": "Em sua fase inicial, o PAF-Vital Brazil além de contar com recursos disponibilizados pelo IVB (sala, infraestrutura e profissionais de apoio), órgão da Secretaria de Estado de Saúde, também obteve recursos do FNHIS para promoção de assistência técnica para mobilização e organização comunitárias e pa"
+  },
+  {
+   "claim": "O censo do PAF no Morro Vital Brazil identificou 460 unidades habitacionais, das quais 351 responderam à pesquisa e quiseram participar, abrangendo 1.069 moradores demandantes.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0490",
+   "pagina": 178,
+   "valor": "460",
+   "variavel": "unidades habitacionais identificadas no Morro Vital Brazil",
+   "unidade_de_medida": "unidades",
+   "denominador": "351 unidades respondentes",
+   "denominador_literal": "Entre 2009 e 2016, o PAF foi promovido exclusivamente no Morro Vital Brazil, cujo histórico de ocupação humana e consolidação populacional podem ser considerados um movimento familiar e geracional que até hoje guarda traços, sendo A pesquisa realizada pelo PAF no morro Vital Brazil identificou 460 u"
+  },
+  {
+   "claim": "A equipe de campo do PAF, na fase inicial, era formada por 12 jovens estudantes do ensino médio moradores do morro, 20 arquitetos e 2 assistentes sociais.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0499",
+   "pagina": 182,
+   "valor": "12",
+   "variavel": "jovens estudantes na equipe de campo do PAF",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "E a segunda fase, marcada por arranjos locais para execução das reformas / melhorias habitacionais propostas nos projetos de Na primeira fase descrita, a equipe de campo do projeto foi basicamente composta por 12 (doze) jovens estudantes de Ensino Médio que eram moradores do morro Vital Brazil ou ou"
+  },
+  {
+   "claim": "O Fundo de microcrédito rotativo do PAF emprestou sem juros a 45 famílias entre 2013 e 2015, viabilizando 59 intervenções de melhoria habitacional com o total de R$ 26.395,26; 80% dos tomadores pagaram regularmente, 12% renegociaram e 8% não conseguiram pagar.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0505",
+   "pagina": 184,
+   "valor": "45",
+   "variavel": "famílias com empréstimo do Fundo do PAF",
+   "unidade_de_medida": "famílias",
+   "denominador": "59 intervenções executadas",
+   "denominador_literal": "- Microcrédito Rotativo com aval solidário - Diante das limitações da Feira, especialmente com relação a pouca variedade de materiais, e das dificuldades apresentadas pelos moradores atendidos pelo PAF para pagamento de força de trabalho para execução das reformas propostas, foi criado pela ONG Solu"
+  },
+  {
+   "claim": "O EcoBanco do PAF retirou 176.212 embalagens do meio ambiente, trocadas por moeda social (Trocado Vital) usada na compra de material de construção.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0509",
+   "pagina": 186,
+   "valor": "176.212",
+   "variavel": "embalagens retiradas do meio ambiente",
+   "unidade_de_medida": "embalagens",
+   "denominador": null,
+   "denominador_literal": "Acessos gratuitos à Assistência Técnica de Profissionais (arquitetos, engenheiros e assistentes sociais) para projeto e/ou obra Criação de aplicativo para Diagnóstico Georreferenciado da Moradia 1 Casas pesquisadas sobre conforto térmico em parceria com LabCECA-UFF por meio de equipamento HOBO Centr"
+  },
+  {
+   "claim": "A Oficina sobre Assistência Técnica e Direito à Cidade, promovida pela Federação Nacional dos Arquitetos e Urbanistas (FNA), durou doze dias em março de 2014 e foi transcrita em publicação.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0527",
+   "pagina": 192,
+   "valor": "doze dias",
+   "variavel": "duração da Oficina sobre Assistência Técnica e Direito à Cidade",
+   "unidade_de_medida": "dias",
+   "denominador": "março de 2014",
+   "denominador_literal": "Neste sentido, cabe ressaltar algumas participações ocorridas na Oficina sobre Assistência Técnica e Direito à Cidade, importante realização da FNA que durou doze dias em março de 2014 e que, posteriormente, foi transcrita e sistematizada em publicação igualmente intitulada."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A Lei 11.888/2008 foi promulgada após mais de três décadas de reivindicações por reforma urbana, mas o que se constata na maioria das cidades brasileiras é que o acesso à ATHIS não tem sido viabilizado pelo poder público — é esse descompasso entre lei e prática que a tese investiga.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0005",
+   "pagina": 7
+  },
+  {
+   "claim": "A hipótese central é que a presença de assistentes sociais em equipes multidisciplinares de ATHIS potencializa resultados, estimulando participação popular e emancipação humana para além das melhorias de moradia projetadas por arquitetas(os) e engenheiras(os).",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0024",
+   "pagina": 15
+  },
+  {
+   "claim": "O Estado brasileiro atua de modo predominante pela remoção de assentamentos informais e realojamento das famílias, pela produção de unidades novas via mercado e/ou pela urbanização limitada aos espaços públicos, sem conferir melhorias às unidades habitacionais.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0028",
+   "pagina": 17
+  },
+  {
+   "claim": "A obra distingue “assessoria técnica” — termo usado para as ações dos programas alternativos dos anos 1960 a 1980 — de “assistência técnica”, empregado sobretudo para a política instituída pela Lei 11.888/2008; a escolha é explicada porque o debate não é apenas semântico, mas sobre o formato técnico e político das ações.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0231",
+   "pagina": 90
+  },
+  {
+   "claim": "Em 1965, diante do anúncio de remoção da favela Brás de Pina, os moradores organizaram-se em associação e desenvolveram um plano de urbanização autofinanciado com assessoria técnica do Grupo QUADRA, experiência considerada marco da ATHIS por ser participativa e por não resultar em remoção autoritária.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0232",
+   "pagina": 91
+  },
+  {
+   "claim": "A obra trata PROFILURB, FICAM, PROMORAR e João de Barro como “programas alternativos” e protoformas da ATHIS, porque admitiam urbanização de favelas, acesso à terra e segurança da posse, permanência das famílias e participação popular em tempos de repressão.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0251",
+   "pagina": 97
+  },
+  {
+   "claim": "A contribuição de John Turner foi deslocar a autoconstrução de “problema” para “solução”, defendendo transferir todo o poder aos usuários e distinguindo projeto (que predetermina) de planejamento (que organiza limites para a ação espontânea).",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0256",
+   "pagina": 98
+  },
+  {
+   "claim": "A abordagem autonomista de Turner foi apropriada pela nova direita e por agências internacionais: Banco Mundial e BID reduziram investimentos em favelas alegando estimular a autonomia dos envolvidos.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0258",
+   "pagina": 99
+  },
+  {
+   "claim": "A obra registra que o mutirão é o “calcanhar-de-aquiles” do movimento habitacional: a mesma prática pode favorecer a emancipação de segmentos pauperizados ou contribuir para sua superexploração, e o debate divide opiniões.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0265",
+   "pagina": 101
+  },
+  {
+   "claim": "A tese sustenta que as mudanças efetivas nas condições de urbanização e moradia da classe trabalhadora no Brasil não ocorreram por força das leis, mas por força política — a letra da lei não move as condições materiais.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0324",
+   "pagina": 121
+  },
+  {
+   "claim": "Segundo um dos entrevistados, a lei garante apenas a remuneração do técnico, sem prever compra de materiais nem pagamento do construtor: é “como se o SUS pagasse apenas pelo laudo médico e pela prescrição”, deixando a família responsável pela execução.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0368",
+   "pagina": 135
+  },
+  {
+   "claim": "A pesquisa propõe que a Lei 11.888/2008 seja compreendida menos como conquista definitiva e mais como esfera de tensões políticas e disputa por recursos dos fundos públicos.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0382",
+   "pagina": 141
+  },
+  {
+   "claim": "Os recursos de fundos públicos de habitação de interesse social, como o FNHIS, foram acessados majoritariamente por grandes construtoras, em detrimento de empreendimentos populares e instituições de assessoria, num contexto de “política habitacional do espetáculo”, em que a imagem da obra vale mais que seu impacto.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0409",
+   "pagina": 148
+  },
+  {
+   "claim": "A obra identifica mudança no perfil do profissional de ATHIS: do assessor militante da reforma urbana, predominante nos anos 1980, para o “empreendedor social” que comercializa serviços e disputa editais, com narrativa aclassista e prática mais tecnocrática.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0438",
+   "pagina": 158
+  },
+  {
+   "claim": "A tese defende uma assessoria politizada, laica e com consciência de classe, que busque brechas no trabalho encomendado pelo financiador para ampliar participação — sem messianismo e sem substituir a organização autônoma dos moradores.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0443",
+   "pagina": 160
+  },
+  {
+   "claim": "Sem vocabulário comum não há ATHIS dialógica: é preciso abandonar a linguagem técnica impenetrável (“tecniquês”) e exercitar a escuta paciente, tarefa em que a formação em Serviço Social contribui diretamente.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0454",
+   "pagina": 165
+  },
+  {
+   "claim": "As contribuições das assistentes sociais nas duas experiências foram agrupadas em quatro eixos: comunicação e articulação intersetorial; instrumental (estudos, pesquisas, triagem e relatórios); visita domiciliar (multidisciplinar ou sigilosa); e mobilização e estratégias para as obras.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0518",
+   "pagina": 190
+  },
+  {
+   "claim": "As contribuições variam conforme três aspectos: a natureza institucional de quem contrata (governo, ONG, movimento, empresa), o perfil da demanda (individual ou coletiva) e o perfil profissional; na ATHIS individual e unitária, o trabalho tende a se aproximar das vertentes conservadoras.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0546",
+   "pagina": 197
+  },
+  {
+   "claim": "Muitas famílias viam a equipe de ATHIS como “preço a pagar” para acessar gratuitamente o que realmente desejavam — material de construção e obra —, o que evidencia a força da cultura da autoconstrução e do desconhecimento do valor do projeto.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0560",
+   "pagina": 201
+  },
+  {
+   "claim": "Um caso de morador acumulador mostra a potência e o limite da interdisciplinaridade: arquitetura e Serviço Social decidiram manter o atendimento com abordagem intersetorial (Habitação, Assistência Social e Saúde), mas a precarização das políticas de saúde e assistência inviabilizou parte dos encaminhamentos.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0565",
+   "pagina": 203
+  },
+  {
+   "claim": "Nos mutirões, a divisão sexual do trabalho se reproduzia: as mulheres eram apontadas para a cozinha antes de manifestarem preferência, enquanto alvenaria, impermeabilização e amarração ficavam com os homens — situação que a assistente social problematizou.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0568",
+   "pagina": 204
+  },
+  {
+   "claim": "Como a Lei 11.888/2008 não menciona assistentes sociais — o art. 4º fala apenas de arquitetos, urbanistas e engenheiros —, a legitimidade da presença dessas profissionais na ATHIS vem da trajetória histórica de encontro entre Serviço Social e Arquitetura na luta pela reforma urbana.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0574",
+   "pagina": 207
+  },
+  {
+   "claim": "A tese conclui que o trabalho não tem caráter conclusivo: aponta possibilidades de atuação e recomenda aprofundar a falta de normatização da atuação de assistentes sociais em ATHIS e a formação profissional.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0579",
+   "pagina": 209
+  },
+  {
+   "claim": "Quando o tratamento da profissão no campo da ATHIS reproduz sua origem caritativa, assistentes sociais são designadas para tarefas apenas burocráticas ou técnico-operativas, desvalorizando as dimensões teórico-metodológica e ético-política.",
+   "unidade_id": "rocha-2022-assistencia-tecnica:u0580",
+   "pagina": 210
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A própria autora afirma que o trabalho “não possui caráter conclusivo” sobre a atuação de assistentes sociais no Trabalho Social em ATHIS: ele aponta possibilidades e subsídios para debate (u0579, p.209).",
+  "O objetivo é apenas subsidiar debates sobre ações multidisciplinares, porque o Trabalho Social deve considerar a realidade específica de cada área, população e promotor (u0554, p.200).",
+  "A autora integrou as equipes das duas experiências estudadas — foi estagiária de Serviço Social no PAP (2001-2003) e atuou no PAF —, o que caracteriza pesquisa de dentro, com base em vivência institucional e documentos, não em observação externa (u0005, p.7; u0463, p.168; u0022, p.15).",
+  "Os limites de abordagem são declarados: o fenômeno da “ONGuização” e suas fraudes não são aprofundados, e a autora ressalva que não coloca todas as ONGs no mesmo patamar (u0424, p.154).",
+  "As duas experiências têm durações muito desiguais — o PAP durou dois anos e o PAF se estendeu por sete —, o que a obra registra como discrepância relevante para a comparação (u0445, p.161; u0446, p.162).",
+  "O PAF foi encerrado em 2016 pela crise financeira do Instituto Vital Brazil, principal financiador, decorrente de desvio de recursos públicos no governo estadual, o que interrompeu as ações de ATHIS no Morro Vital Brazil (u0488, p.177; u0489, p.178).",
+  "O número de profissionais de ATHIS entrevistados não é informado no texto; a obra fala em “alguns profissionais” e em entrevistas remotas realizadas durante a pandemia (u0005, p.7; u0001, p.5).",
+  "A folha de rosto não integra o corpus extraído (as unidades começam na p.5): título, ano, autoria e instituição foram tomados dos metadados de custódia do repositório da UFF, não de uma página de rosto lida no texto.",
+  "A pesquisa não mede impacto: não há avaliação de resultados de saúde, renda ou valorização imobiliária, nem grupo de comparação; os efeitos relatados são percebidos por moradores e profissionais (u0487, p.177; u0554, p.200)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que a ATHIS melhora a saúde ou a renda das famílias com base nesta obra: não há medição de impacto nem grupo de comparação, apenas relatos e observação das equipes (u0487, p.177; u0554, p.200).",
+  "Não se pode generalizar os resultados do PAP e do PAF para o Brasil: são duas experiências urbanas do Rio de Janeiro, com equipes e financiamentos específicos, estudadas pela autora que delas participou (u0005, p.7; u0445, p.161).",
+  "Não se pode dizer que a Lei 11.888/2008 não está regulamentada em nenhum município: a obra fala da “maior parte” dos municípios e registra 24 municípios com legislação alinhada em 2021 (u0233, p.91; u0574, p.207).",
+  "Não se pode apresentar o dado de 5.570 prefeituras e cerca de 20 com lei municipal como levantamento da autora: é o Mapa da Arquitetura Social do CAU/BR com o coletivo Arquitetos pela Moradia, de 2021 (u0373, p.137).",
+  "Não se pode dizer que assistentes sociais estão previstas na Lei 11.888/2008: o art. 4º menciona arquitetos, urbanistas e engenheiros, e a tese argumenta pela inclusão a partir da história da profissão (u0446, p.162; u0574, p.207).",
+  "Não se pode tratar “assistência técnica” e “assessoria técnica” como sinônimos nesta obra: a autora as distingue historicamente e o debate é sobre formato técnico e político, não apenas semântico (u0231, p.90).",
+  "Não se pode usar os 176.212 do EcoBanco como número de famílias ou de casas: são embalagens retiradas do meio ambiente e trocadas por moeda social (u0509, p.186).",
+  "Não se pode afirmar que as famílias atendidas valorizavam a assistência técnica: a obra registra o oposto para parte delas, que viam a equipe como “preço a pagar” pelo material de construção (u0560, p.201).",
+  "Não se pode citar o percentual de 81% de contratos do FNHIS não iniciados como dado primário da tese: é estudo da Federação Nacional dos Arquitetos e Urbanistas divulgado por Salazar, Stroher e Grazia (u0411, p.149).",
+  "Não se pode dizer que a lei fracassa apenas por falta de recursos: a obra aponta também falta de regulamentação municipal, dificuldade de acesso a fundos por entidades populares, formação insuficiente em arquitetura e ausência de sanção a prefeituras que não a implementam (u0375, p.138; u0574, p.207).",
+  "Não se pode apresentar os quatro eixos de contribuição do Serviço Social como modelo validado: a autora os propõe como subsídio para futuros debates, a partir de duas experiências (u0518, p.190; u0579, p.209).",
+  "Não se pode afirmar que o mutirão é emancipador por si: a própria obra registra o debate entre emancipação e superexploração da força de trabalho (u0265, p.101).",
+  "Não se pode enquadrar a obra como estudo de ATER ou de ATHIS rural: o recorte é urbano — favelas, conjuntos habitacionais e melhoria de unidades no Rio de Janeiro e em Niterói (u0005, p.7; u0490, p.178).",
+  "Não se pode dizer que a autora avaliou em campo as experiências como observadora neutra: o PAP e o PAF são experiências em que ela trabalhou, o que dá acesso privilegiado e também enviesamento de insider (u0022, p.15; u0463, p.168).",
+  "Não se pode atribuir à lei a responsabilidade exclusiva pelo fim do PAF: o encerramento decorreu da crise do Instituto Vital Brazil após desvio de recursos públicos (u0488, p.177; u0489, p.178)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É uma tese diretamente sobre ATHIS, e das poucas que tratam da divisão de trabalho profissional dentro dela: reconstrói a história da assistência e assessoria técnica no Brasil (de Brás de Pina e do Grupo QUADRA aos programas alternativos do BNH e à Lei 11.888/2008), analisa por que a lei tem baixa efetividade sob o neoliberalismo e examina duas experiências cariocas de melhoria habitacional com assistência técnica. Para o acervo, serve como fonte sobre (a) a trajetória da ATHIS e do movimento de reforma urbana, (b) o financiamento e os fundos (FNHIS, editais de CAU), (c) o papel do Serviço Social e do Trabalho Social em Habitação em equipes multidisciplinares e (d) a crítica ao perfil “empreendedor social” que hoje disputa os editais. É limítrofe no método e no objeto: não é avaliação de impacto nem estudo de projeto arquitetônico, e seus números sobre déficit e ônus de aluguel são dados secundários da Fundação João Pinheiro e de outros autores, que devem ser citados com essa atribuição."
+ }
 }

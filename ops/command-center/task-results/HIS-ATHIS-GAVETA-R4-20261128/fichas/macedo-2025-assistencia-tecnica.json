@@ -18,7 +18,8 @@
    "valor": "8",
    "variavel": "ODS atendidos pela integração ATHIS-REURB",
    "unidade_de_medida": "objetivos",
-   "denominador": "17 ODS da Agenda 2030"
+   "denominador": "17 ODS da Agenda 2030",
+   "denominador_literal": "Essa integração contribui direta ou indiretamente para pelo menos 8 dos 17 Objetivos do Desenvolvimento Sustentável (ODS) da Agenda 20301, além de ampliar o campo de atuação da arquitetura e urbanismo, exigindo o envolvimento técnico em processos de mediação, regularização e qualificação territorial"
   },
   {
    "claim": "A Emenda Popular da Reforma Urbana, levada à Assembleia Constituinte de 1988, foi subscrita por mais de 100 mil organizações sociais e cidadãos.",
@@ -27,7 +28,8 @@
    "valor": "100 mil",
    "variavel": "subscritores da Emenda Popular da Reforma Urbana",
    "unidade_de_medida": "organizações e cidadãos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "A articulação entre prática política e produção teórica fortaleceu uma perspectiva de urbanismo comprometido com os direitos coletivos e com a transformação das estruturas excludentes da 2 A Emenda Popular da Reforma Urbana foi elaborada, debatida e subscrita por mais de 100 mil organizações sociais"
   },
   {
    "claim": "A isenção da anuidade do Conselho de Arquitetura e Urbanismo (CAU), para pessoa física, alcança apenas profissionais com 40 anos de contribuição comprovados ou diagnosticados com doença grave.",
@@ -36,7 +38,8 @@
    "valor": "40",
    "variavel": "tempo de contribuição exigido para isenção de anuidade",
    "unidade_de_medida": "anos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Vale destacar que o desempenho das atribuições é condicionado ao registro profissional ativo no Conselho, mediante ao pagamento regular de anuidade tanto de pessoa jurídica quanto pessoa física – nesse último caso, a isenção se aplica exclusivamente aos profissionais com 40 anos de contribuição comp"
   },
   {
    "claim": "O 2º Censo do CAU, realizado entre janeiro e junho de 2020, ouviu 41.897 arquitetos e urbanistas, cerca de 23% dos 180 mil profissionais então registrados no país.",
@@ -45,7 +48,8 @@
    "valor": "41.897",
    "variavel": "arquitetos e urbanistas participantes do 2º Censo",
    "unidade_de_medida": "profissionais",
-   "denominador": "180 mil profissionais registrados (23%)"
+   "denominador": "180 mil profissionais registrados (23%)",
+   "denominador_literal": "médio, escolaridade possibilitando análises aprofundadas acerca da realidade dos profissionais que subsidiam as ações estratégicas voltadas para a valorização da profissão, alinhado ao O estudo foi realizado entre janeiro e junho de 2020, com a participação de 41.897 arquitetos e urbanistas, o que r"
   },
   {
    "claim": "Em 2025 o CAU/BR contabilizava 238.794 profissionais registrados, contra cerca de 99 mil em 2012.",
@@ -54,7 +58,8 @@
    "valor": "238.794",
    "variavel": "arquitetos e urbanistas com registro ativo em 2025",
    "unidade_de_medida": "profissionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em 2020, esse número havia aumentado para 180 mil, e, em 2025, alcançou 238.794 profissionais7, o que representa um crescimento superior a 140% em relação a 2012 e cerca de 32% em relação a Apesar da diferença considerável nas taxas de respostas, os diagnósticos definidos a partir dos dados dos cens"
   },
   {
    "claim": "O Brasil tinha cerca de 240.184 arquitetos e urbanistas ativos em agosto de 2025, segundo o CAU/BR.",
@@ -63,7 +68,8 @@
    "valor": "240.184",
    "variavel": "arquitetos e urbanistas ativos no país",
    "unidade_de_medida": "profissionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com o CAU/BR, o Brasil possui cerca de 240.184 arquitetos e urbanistas ativos8, o que corresponde a um profissional para cada 849 habitantes."
   },
   {
    "claim": "Esse contingente equivalia a um arquiteto e urbanista para cada 849 habitantes.",
@@ -72,7 +78,8 @@
    "valor": "849",
    "variavel": "habitantes por arquiteto e urbanista ativo",
    "unidade_de_medida": "habitantes",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com o CAU/BR, o Brasil possui cerca de 240.184 arquitetos e urbanistas ativos8, o que corresponde a um profissional para cada 849 habitantes."
   },
   {
    "claim": "Aproximadamente 85% das moradias do país foram construídas por autoconstrução, segundo o CAU/BR e o DataFolha (2015).",
@@ -81,7 +88,8 @@
    "valor": "85",
    "variavel": "moradias construídas por autoconstrução",
    "unidade_de_medida": "%",
-   "denominador": "total de moradias do país"
+   "denominador": "total de moradias do país",
+   "denominador_literal": "Apesar do número expressivo, há municípios inteiros sem nenhum arquiteto vinculado ao setor público, enquanto aproximadamente 85% das moradias do país foram construídas por autoconstrução9."
   },
   {
    "claim": "Pouco mais de 87% da população brasileira residia em cidades em 2022 (IBGE).",
@@ -90,7 +98,8 @@
    "valor": "87",
    "variavel": "população brasileira residente em cidades",
    "unidade_de_medida": "%",
-   "denominador": "população total do Brasil"
+   "denominador": "população total do Brasil",
+   "denominador_literal": "Segundo dados do IBGE de 2022, pouco mais de 87% da população brasileira reside em cidades, evidenciando o espaço urbano como meio de reprodução do capital, das relações sociais e, consequentemente, das desigualdades estruturais."
   },
   {
    "claim": "Mais de 70% da população da Amazônia brasileira vive em cidades.",
@@ -99,7 +108,8 @@
    "valor": "70",
    "variavel": "população da Amazônia residente em cidades",
    "unidade_de_medida": "%",
-   "denominador": "população da região amazônica"
+   "denominador": "população da região amazônica",
+   "denominador_literal": "Urbanização na Amazônia Urbana: dinâmicas de ocupação, informalidade e resistência A Amazônia brasileira é urbana: mais de 70% da população da região vive em cidades."
   },
   {
    "claim": "A Amazônia Legal tem 772 municípios distribuídos em nove unidades federativas; fora Belém e Manaus, são em sua maioria de pequeno e médio porte.",
@@ -108,7 +118,8 @@
    "valor": "772",
    "variavel": "municípios da Amazônia Legal",
    "unidade_de_medida": "municípios",
-   "denominador": "nove unidades federativas"
+   "denominador": "nove unidades federativas",
+   "denominador_literal": "Com exceção de Belém e Manaus, as cidades que compõem o mosaico dos 772 municípios distribuídos nas nove unidades federativas da Amazônia Legal são, em sua maioria, de pequeno e médio porte."
   },
   {
    "claim": "A Amazônia Legal concentrava cerca de 14% do déficit habitacional absoluto do país em 2022.",
@@ -117,7 +128,8 @@
    "valor": "14",
    "variavel": "participação da Amazônia Legal no déficit habitacional absoluto",
    "unidade_de_medida": "%",
-   "denominador": "déficit habitacional absoluto do país"
+   "denominador": "déficit habitacional absoluto do país",
+   "denominador_literal": "Portanto, reconhecer as limitações dos modelos hegemônicos de desenvolvimento e dos indicadores convencionais é um passo crucial para a construção de políticas públicas mais justas, inclusivas e sintonizadas com os desafios e Para ilustrar a dimensão real desses desafios, a crise habitacional na Ama"
   },
   {
    "claim": "Em termos relativos, o Pará tinha 84,1% dos domicílios ocupados com alguma inadequação habitacional, atrás apenas do Amapá (85,9%), segundo a Fundação João Pinheiro (2024).",
@@ -126,7 +138,8 @@
    "valor": "84,1",
    "variavel": "domicílios ocupados com alguma inadequação habitacional no Pará",
    "unidade_de_medida": "%",
-   "denominador": "domicílios ocupados no estado"
+   "denominador": "domicílios ocupados no estado",
+   "denominador_literal": "enquanto a inadequação habitacional abrange deficiências de ordem qualitativa como falta de saneamento, Em termos relativos, ou seja, considerando a quantidade de domicílios com alguma inadequação em relação ao total de domicílios ocupados em cada estado, Amapá (85,9%) e Pará (84,1%) apresentam os m"
   },
   {
    "claim": "Estudo de 2019 registrou média de 10 a 12 solicitações por dia de orientação e mediação de conflitos fundiários e de vizinhança nos bairros Terra Firme e Guamá, em Belém.",
@@ -135,7 +148,8 @@
    "valor": "10 a 12",
    "variavel": "solicitações de orientação e mediação de conflitos",
    "unidade_de_medida": "solicitações/dia",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em assentamentos informais e autoconstruídos, por exemplo, os limites entre propriedades são frequentemente fluidos, e os arranjos comunitários de convivência desempenham papel central na organização do espaço e na resolução cotidiana de A esse respeito, Santos (2019) observou a média de 10 a 12 sol"
   },
   {
    "claim": "As áreas de baixada de Belém — como os bairros Terra Firme e Guamá — situam-se abaixo da cota altimétrica de 4,0 m (ou 4,50 m, conforme a fonte de 1976) e estão sujeitas a alagamentos e inundações periódicas.",
@@ -144,7 +158,8 @@
    "valor": "4,0",
    "variavel": "cota altimétrica das áreas de baixada",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Estas terras situam-se abaixo da cota altimétrica de 4,0 (ou 4,50 m, alternativamente) (SUDAM;"
   },
   {
    "claim": "De 27 Defensorias Públicas estaduais e do Distrito Federal analisadas, 14 tinham núcleo especializado em direito à moradia (Noronha, 2024).",
@@ -153,7 +168,8 @@
    "valor": "14",
    "variavel": "Defensorias com núcleo de moradia",
    "unidade_de_medida": "Defensorias",
-   "denominador": "27 Defensorias analisadas"
+   "denominador": "27 Defensorias analisadas",
+   "denominador_literal": "Conforme aponta Noronha (2024), em um universo de 27 Defensorias Públicas estaduais e do Distrito Federal analisadas, 14 apresentam núcleos especializados atuando na temática do direito à moradia, sendo que apenas 8 dessas contam com equipes de assistência técnica integradas às suas ações."
   },
   {
    "claim": "Apenas 8 das 14 Defensorias com núcleo de moradia contavam com equipe de assistência técnica integrada às suas ações.",
@@ -162,7 +178,8 @@
    "valor": "8",
    "variavel": "Defensorias com equipe de assistência técnica",
    "unidade_de_medida": "Defensorias",
-   "denominador": "14 Defensorias com núcleo de moradia"
+   "denominador": "14 Defensorias com núcleo de moradia",
+   "denominador_literal": "Conforme aponta Noronha (2024), em um universo de 27 Defensorias Públicas estaduais e do Distrito Federal analisadas, 14 apresentam núcleos especializados atuando na temática do direito à moradia, sendo que apenas 8 dessas contam com equipes de assistência técnica integradas às suas ações."
   },
   {
    "claim": "O CAU/BR e os CAU estaduais devem destinar no mínimo 2% da Receita de Arrecadação Líquida (RAL) a ações de ATHIS.",
@@ -171,7 +188,8 @@
    "valor": "2",
    "variavel": "destinação mínima da arrecadação líquida para ATHIS",
    "unidade_de_medida": "%",
-   "denominador": "Receita de Arrecadação Líquida"
+   "denominador": "Receita de Arrecadação Líquida",
+   "denominador_literal": "Nesse sentido, destaca-se a determinação normativa que estabelece a destinação mínima de 2% da Receita de Arrecadação Líquida (RAL) dos CAU/UF e do CAU/BR para ações de ATHIS."
   },
   {
    "claim": "A política de fomento à ATHIS do sistema CAU viabilizou o patrocínio de aproximadamente 449 projetos.",
@@ -180,7 +198,8 @@
    "valor": "449",
    "variavel": "projetos patrocinados pela política de fomento",
    "unidade_de_medida": "projetos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com dados do Observatório ATHIS, essa política de fomento viabilizou o patrocínio de aproximadamente 449 projetos e o apoio a 202 Organizações da Sociedade Civil (OSCs)."
   },
   {
    "claim": "A mesma política apoiou 202 Organizações da Sociedade Civil (OSCs).",
@@ -189,7 +208,8 @@
    "valor": "202",
    "variavel": "organizações da sociedade civil apoiadas",
    "unidade_de_medida": "organizações",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com dados do Observatório ATHIS, essa política de fomento viabilizou o patrocínio de aproximadamente 449 projetos e o apoio a 202 Organizações da Sociedade Civil (OSCs)."
   },
   {
    "claim": "O Observatório ATHIS mapeou 49 legislações e normas de ATHIS distribuídas pelos 5.569 municípios brasileiros.",
@@ -198,7 +218,8 @@
    "valor": "49",
    "variavel": "legislações e normas de ATHIS mapeadas",
    "unidade_de_medida": "legislações e normas",
-   "denominador": "5.569 municípios brasileiros"
+   "denominador": "5.569 municípios brasileiros",
+   "denominador_literal": "De acordo com dados do Observatório ATHIS, essa política de fomento viabilizou o patrocínio de aproximadamente 449 projetos e o apoio a 202 Organizações da Sociedade Civil (OSCs)."
   },
   {
    "claim": "O Projeto Meu Endereço, criado em 2019 no Programa Territórios pela Paz (Ter Paz), atuou em 7 territórios da Região Metropolitana de Belém (RMB).",
@@ -207,7 +228,8 @@
    "valor": "7",
    "variavel": "territórios atendidos pelo Programa Ter Paz",
    "unidade_de_medida": "territórios",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em 2019, o Projeto Meu Endereço: Lugar de Paz e Segurança Social” foi criado no contexto da política de segurança pública do Estado do Pará pelo Programa Territórios da Paz (Ter Paz)13, com o objetivo geral de contribuir para redução do índice de violência e conflitos urbanos nos 7 territórios da RM"
   },
   {
    "claim": "A Comunidade Deus é Fiel, em Ananindeua (PA), formou-se em agosto de 2018 com 44 famílias.",
@@ -216,7 +238,8 @@
    "valor": "44",
    "variavel": "famílias na formação da comunidade",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "A constituição da comunidade ocorreu inicialmente com 44 famílias, moradoras do entorno e, em virtude da expressiva demanda por moradia e da ausência de políticas públicas efetivas de habitação, a ocupação expandiu-se rapidamente, alcançando cerca de 300 famílias em poucos meses em uma área de aprox"
   },
   {
    "claim": "Em poucos meses a ocupação cresceu para cerca de 300 famílias.",
@@ -225,7 +248,8 @@
    "valor": "300",
    "variavel": "famílias após a expansão da ocupação",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "A constituição da comunidade ocorreu inicialmente com 44 famílias, moradoras do entorno e, em virtude da expressiva demanda por moradia e da ausência de políticas públicas efetivas de habitação, a ocupação expandiu-se rapidamente, alcançando cerca de 300 famílias em poucos meses em uma área de aprox"
   },
   {
    "claim": "A área originalmente herdada que serviu de base à divisão da posse no caso Irmãos Pinheiro totaliza 33 m².",
@@ -234,7 +258,8 @@
    "valor": "33",
    "variavel": "área do imóvel originalmente herdado",
    "unidade_de_medida": "m²",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Além disso, houve consenso quanto à divisão da posse do imóvel em partes iguais, com base na área originalmente herdada, que totaliza 33 m²."
   },
   {
    "claim": "O evento “CAU na Comunidade”, realizado em 23 de agosto de 2025 na Usina da Paz do Jurunas, teve 50 participantes inscritos.",
@@ -243,7 +268,8 @@
    "valor": "50",
    "variavel": "participantes inscritos no evento",
    "unidade_de_medida": "participantes",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "As inscrições foram gratuitas e realizadas via redes sociais do CAU/PA, com 50 participantes inscritos, entre profissionais, lideranças comunitárias, servidores públicos e A abertura do evento foi conduzida com pronunciamento institucional do CAU/PA, no qual se destacou a relevância da iniciativa en"
   },
   {
    "claim": "A pesquisa-ação do Programa Integrathis, apresentada no evento, foi desenvolvida ao longo de 10 anos.",
@@ -252,7 +278,8 @@
    "valor": "10",
    "variavel": "duração da pesquisa-ação do Programa Integrathis",
    "unidade_de_medida": "anos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Myrian Cardoso, coordenadora do Programa Integrathis, apresentou os resultados de uma pesquisa-ação desenvolvida ao longo de 10 anos, voltada à construção e implementação de um fluxo de atendimento à comunidade."
   },
   {
    "claim": "O assentamento Deus é Fiel está a aproximadamente 695 metros da faixa de Área de Preservação Permanente (APP) do Rio Maguari.",
@@ -261,7 +288,8 @@
    "valor": "695",
    "variavel": "distância do assentamento à APP",
    "unidade_de_medida": "metros",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O assentamento urbano está próximo a, aproximadamente, 695 metros da faixa de Área de Preservação Permanente que circunda o Rio Maguari, fato que justifica a incidência da Macrozona"
   },
   {
    "claim": "Os lotes da comunidade têm área média de 60 m².",
@@ -270,7 +298,8 @@
    "valor": "60",
    "variavel": "área média de lote",
    "unidade_de_medida": "m²",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "limites em desconformidade com o acordo e área média de lote de 60 m²."
   },
   {
    "claim": "O diagnóstico das moradias de Deus é Fiel baseou-se em amostra de 27,7% das moradias.",
@@ -279,7 +308,8 @@
    "valor": "27,7",
    "variavel": "dado amostral das moradias analisadas",
    "unidade_de_medida": "%",
-   "denominador": "moradias da comunidade"
+   "denominador": "moradias da comunidade",
+   "denominador_literal": "Segundo a análise do dado amostral das moradias (27,7%), as edificações na comunidade são, em maioria, de alvenaria e sem acabamento e revestimento."
   },
   {
    "claim": "Os lotes estudados no projeto de adequação têm largura em torno de 4 a 6 m.",
@@ -288,7 +318,8 @@
    "valor": "4 a 6",
    "variavel": "largura dos lotes estudados",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Os lotes estudados são consideravelmente estreitos, apresentam largura em torno de 4 a 6 m."
   },
   {
    "claim": "O estudo recomenda afastamento de pelo menos 1,5 m entre a edificação e o limite do lote, para permitir ventilação e abertura de janelas.",
@@ -297,7 +328,8 @@
    "valor": "1,5",
    "variavel": "afastamento mínimo entre edificação e limite do lote",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Para uma boa circulação de vento no terreno e abertura de janelas nas fachadas é necessário que haja um afastamento de pelo menos 1,5 m entre o limite da edificação e o limite do lote."
   },
   {
    "claim": "O Lote Tipo 1 tem fachada de apenas 4 m, o que inviabiliza o afastamento mínimo em todas as faces do lote.",
@@ -306,7 +338,8 @@
    "valor": "4",
    "variavel": "largura da fachada do Lote Tipo 1",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O primeiro lote-tipo do assentamento possui uma fachada de apenas 4m, o que inviabiliza manter um afastamento mínimo de 1,5m em todas as fachadas do lote (que seria a opção ideal para o clima local)."
   },
   {
    "claim": "O Lote Tipo 2 tem fachada de 5 m.",
@@ -315,7 +348,8 @@
    "valor": "5",
    "variavel": "largura da fachada do Lote Tipo 2",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Devido a insolação a poente ser mais intensa, essa fachada precisa de um tratamento diferente, com barreiras solares, que Para o segundo tipo de lote, com 5m, por ainda se tratar de uma fachada estreita, as mesmas recomendações do Lote Tipo 1 também cabem aqui."
   },
   {
    "claim": "A recomendação técnica é elevar o piso em relação ao solo em no mínimo 0.3 m, para evitar a umidade por capilaridade.",
@@ -324,7 +358,8 @@
    "valor": "0.3",
    "variavel": "elevação mínima do piso em relação ao solo",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Essa elevação tem que ser no mínimo de 0.3 m para evitar que esse piso absorva a água do terreno por capilaridade (procurar termos mais simples para tratar disso ou colocar um desenho explicando)."
   },
   {
    "claim": "O levantamento georreferenciado registra para a Comunidade Deus é Fiel a área de 8.383,912 m².",
@@ -333,7 +368,8 @@
    "valor": "8.383,912",
    "variavel": "área do imóvel da comunidade",
    "unidade_de_medida": "m²",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Imóvel: Comunidade Deus é Fiel Endereço: Rua Paulo Assunção Município: Ananindeua - Pá Área: 8.383,912 m² Perímetro: 397,972 m Inicia-se a descrição deste perímetro no vértice 1, de coordenadas N 9.853.195,1400m e E 788.524,2300m;"
   },
   {
    "claim": "O perímetro do imóvel da Comunidade Deus é Fiel mede 397,972 m.",
@@ -342,7 +378,8 @@
    "valor": "397,972",
    "variavel": "perímetro do imóvel",
    "unidade_de_medida": "m",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Imóvel: Comunidade Deus é Fiel Endereço: Rua Paulo Assunção Município: Ananindeua - Pá Área: 8.383,912 m² Perímetro: 397,972 m Inicia-se a descrição deste perímetro no vértice 1, de coordenadas N 9.853.195,1400m e E 788.524,2300m;"
   }
  ],
  "achados_qualitativos": [

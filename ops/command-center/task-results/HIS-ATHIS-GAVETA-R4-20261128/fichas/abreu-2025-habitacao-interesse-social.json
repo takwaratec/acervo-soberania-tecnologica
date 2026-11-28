@@ -18,7 +18,8 @@
    "valor": "668",
    "variavel": "empresas construtoras identificadas na lista de empreendimentos",
    "unidade_de_medida": "empresas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Among these, 668 companies were identified, which delivered 3,199 projects."
   },
   {
    "claim": "As 668 construtoras identificadas somavam 3.199 projetos entregues, dos quais 394 entraram na amostra analisada.",
@@ -27,7 +28,8 @@
    "valor": "3,199",
    "variavel": "projetos entregues pelas empresas identificadas",
    "unidade_de_medida": "projetos",
-   "denominador": "668 empresas"
+   "denominador": "668 empresas",
+   "denominador_literal": "Among these, 668 companies were identified, which delivered 3,199 projects."
   },
   {
    "claim": "A base de dados de construtibilidade analisada reuniu 394 projetos.",
@@ -36,7 +38,8 @@
    "valor": "394",
    "variavel": "projetos analisados (base de construtibilidade)",
    "unidade_de_medida": "projetos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "The analyzed constructability dataset comprised 394 projects."
   },
   {
    "claim": "Os 394 projetos foram entregues por 83 empresas construtoras.",
@@ -45,7 +48,8 @@
    "valor": "83",
    "variavel": "empresas que entregaram os projetos analisados",
    "unidade_de_medida": "empresas",
-   "denominador": "394 projetos"
+   "denominador": "394 projetos",
+   "denominador_literal": "These projects were delivered by 83 companies, corresponding to 31 % of the HIS market share in Brazil (Caixa Econômica Federal, 2018)."
   },
   {
    "claim": "Esses 394 projetos correspondem a 31% da participação de mercado de HIS no Brasil, segundo dados da Caixa Econômica Federal de 2018.",
@@ -54,7 +58,8 @@
    "valor": "31",
    "variavel": "participação no mercado de HIS",
    "unidade_de_medida": "%",
-   "denominador": "mercado de HIS brasileiro (Caixa Econômica Federal, 2018)"
+   "denominador": "mercado de HIS brasileiro (Caixa Econômica Federal, 2018)",
+   "denominador_literal": "These projects were delivered by 83 companies, corresponding to 31 % of the HIS market share in Brazil (Caixa Econômica Federal, 2018)."
   },
   {
    "claim": "As empresas da amostra tinham de 1 a 70 projetos HIS em 2018, com média de 11,96 e mediana de 8 projetos por empresa.",
@@ -63,7 +68,8 @@
    "valor": "11.96",
    "variavel": "média de projetos HIS por empresa",
    "unidade_de_medida": "projetos por empresa",
-   "denominador": "empresas da amostra"
+   "denominador": "empresas da amostra",
+   "denominador_literal": "The companies varied in size, ranging from 1 to 70 HIS projects in 2018, with an average of 11.96 and a median of 8 projects per company."
   },
   {
    "claim": "O questionário foi respondido por 73 profissionais, acima do mínimo de 29 respostas calculado pela fórmula de Cochran.",
@@ -72,7 +78,8 @@
    "valor": "73",
    "variavel": "respostas ao questionário",
    "unidade_de_medida": "respostas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "In total, 73 responses were collected, ensuring the necessary representativeness for the sampling."
   },
   {
    "claim": "O tamanho mínimo de amostra exigido para o questionário, calculado pela fórmula de Cochran, era de 29 respostas.",
@@ -81,7 +88,8 @@
    "valor": "29",
    "variavel": "amostra mínima exigida para o questionário",
    "unidade_de_medida": "respostas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Using Cochran's formula and considering the parameters applied by Aboseif and Hanna (2023), the minimum required sample size was calculated as 29 responses."
   },
   {
    "claim": "A instanciação do sistema de benchmarking foi feita em 12 projetos HIS.",
@@ -90,7 +98,8 @@
    "valor": "12",
    "variavel": "projetos HIS usados na instanciação",
    "unidade_de_medida": "projetos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "The planned instantiation involved applying the HCAS to 12 HIS projects (Figure 5 and Figure 6), some of which were completed, while others were still in the design phase, followed by an analysis of the indicators obtained by comparing them with the quantitative benchmarking system."
   },
   {
    "claim": "O alfa de Cronbach dos dados do questionário foi 0,69, valor que a obra considera dentro da faixa adequada de confiabilidade (0,60 a 0,90).",
@@ -99,7 +108,8 @@
    "valor": "0.69",
    "variavel": "consistência interna do questionário (alfa de Cronbach)",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "The calculated Cronbach’s alpha for the questionnaire data was 0.69, which falls within the optimal range for reliability."
   },
   {
    "claim": "O teste-reteste da leitura de dados em ferramentas CAD resultou em R² de 0,94 entre leituras.",
@@ -108,7 +118,8 @@
    "valor": "0.94",
    "variavel": "coeficiente de determinação (R²) entre leituras repetidas",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "For indicators based on CAD tools, the test-retest technique was applied (Vituri, 2013) to verify reliability, resulting in an R² of 0.94 between readings."
   },
   {
    "claim": "O indicador geral de construtibilidade (IC) do setor, numa escala de 0 a 1, ficou em cerca de 0,7, o que indica espaço para melhoria nos projetos HIS.",
@@ -117,7 +128,8 @@
    "valor": "0.7",
    "variavel": "índice de construtibilidade geral (IC)",
    "unidade_de_medida": "escala de 0 a 1",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "The overall Indicator of Constructability (IC), on a scale from 0 to 1, is approximately 0.7, (indicating that there are opportunities for improvement in HIS projects within this range)."
   },
   {
    "claim": "O benchmark do indicador I.03 (relação perímetro/área construída) foi 0,648, com a faixa mais frequente entre 0,626 e 0,688.",
@@ -126,7 +138,8 @@
    "valor": "0.648",
    "variavel": "benchmark do indicador I.03 (perímetro/área)",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "The most frequent category falls within the range of 0.626 to 0.688, with a benchmark of 0.648."
   },
   {
    "claim": "O benchmark do indicador I.04, que mede a proporção de pavimentos-tipo em relação ao total de pavimentos, foi 0,863.",
@@ -135,7 +148,8 @@
    "valor": "0.863",
    "variavel": "benchmark do indicador I.04 (padronização de pavimentos)",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "For indicator I.04 (reflecting the prevalence of typical floors relative to the total number of floors), a benchmark of 0.863 was observed."
   },
   {
    "claim": "O benchmark do indicador I.11, referente ao sistema estrutural, foi 0,633, refletindo sistemas construtivos intensivos em mão de obra.",
@@ -144,7 +158,8 @@
    "valor": "0.633",
    "variavel": "benchmark do indicador I.11 (sistema estrutural)",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Regarding indicator I.11, the benchmark was 0.633, reflecting the predominant structural systems in Brazil, which is more labor-intensive and result in lower productivity compared to other structural systems, thereby reducing constructability."
   },
   {
    "claim": "Paredes de concreto armado moldado no local eram o sistema estrutural de 46% dos projetos da amostra.",
@@ -153,7 +168,8 @@
    "valor": "46",
    "variavel": "projetos com paredes de concreto moldado in situ",
    "unidade_de_medida": "% dos projetos",
-   "denominador": "394 projetos da amostra"
+   "denominador": "394 projetos da amostra",
+   "denominador_literal": "In the sample of 394 projects, 43 % employed structural masonry, 46 % used castin-situ reinforced concrete walls, 6 % adopted cast-in-situ reinforced concrete structures and 4 % used more than one structural system or other types."
   },
   {
    "claim": "Alvenaria estrutural era o sistema estrutural de 43% dos projetos da amostra.",
@@ -162,7 +178,8 @@
    "valor": "43",
    "variavel": "projetos com alvenaria estrutural",
    "unidade_de_medida": "% dos projetos",
-   "denominador": "394 projetos da amostra"
+   "denominador": "394 projetos da amostra",
+   "denominador_literal": "In the sample of 394 projects, 43 % employed structural masonry, 46 % used castin-situ reinforced concrete walls, 6 % adopted cast-in-situ reinforced concrete structures and 4 % used more than one structural system or other types."
   },
   {
    "claim": "O benchmark do indicador I.01, sobre modelagem do projeto, foi 0,832 — praticamente igual ao 0,830 de projetos desenvolvidos apenas em CAD, o que mostra adoção ainda parcial de BIM (modelagem da informação da construção).",
@@ -171,7 +188,8 @@
    "valor": "0.832",
    "variavel": "benchmark do indicador I.01 (modelagem do projeto)",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "It presents a benchmark of 0.832, very close to the 0.830 constructability indicator for CAD designs."
   },
   {
    "claim": "O benchmark do indicador I.10, sobre uso de equipamentos de transporte no canteiro, foi 0,486.",
@@ -180,7 +198,8 @@
    "valor": "0.486",
    "variavel": "benchmark do indicador I.10 (equipamentos de transporte)",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "It has a benchmark of 0.486."
   },
   {
    "claim": "O benchmark do indicador I.19, sobre espaço do canteiro para entrega de materiais, foi 0,977, próximo do máximo de 1,000.",
@@ -189,7 +208,8 @@
    "valor": "0.977",
    "variavel": "benchmark do indicador I.19 (espaço para entrega no canteiro)",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Indicator I.19 shows a benchmark of 0.977, approaching the maximum value of 1.000, which corresponds to construction sites with space available for at least one delivery vehicle within the site’s boundaries."
   },
   {
    "claim": "O benchmark brasileiro para disponibilidade e alocação de área de armazenamento no canteiro foi 0,773.",
@@ -198,7 +218,8 @@
    "valor": "0.773",
    "variavel": "benchmark de área de armazenamento no canteiro",
    "unidade_de_medida": "adimensional",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "The Brazilian benchmark for this factor is 0.773, indicating room for improvement through the adjustment of stock levels to workflow demands and the allocation of storage space exclusively for the construction site rather than shared with neighboring sites."
   },
   {
    "claim": "O sistema de avaliação que serve de base ao benchmarking é composto por 23 indicadores, agregados em indicadores parciais por etapa e em um indicador geral (IC).",
@@ -207,7 +228,8 @@
    "valor": "23",
    "variavel": "indicadores do sistema de avaliação de construtibilidade (HCAS)",
    "unidade_de_medida": "indicadores",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "This CAS consists of 23 indicators, aggregated into partial indicators by construction stage and an overall indicator (IC), which represents the entire project."
   }
  ],
  "achados_qualitativos": [

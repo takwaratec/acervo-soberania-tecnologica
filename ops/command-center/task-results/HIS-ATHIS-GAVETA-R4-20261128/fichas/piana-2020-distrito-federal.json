@@ -1,275 +1,295 @@
 {
-  "obra": "piana-2020-distrito-federal",
-  "titulo": "O espaço coletivo em projetos de habitação social: Concursos de arquitetura no Distrito Federal",
-  "autoria": "Piana, Carolina Mariani",
-  "ano": 2020,
-  "tipo": "dissertação",
-  "veiculo": "Mestrado em Arquitetura e Urbanismo — Instituto CEUB de Pesquisa e Desenvolvimento, Centro Universitário de Brasília (UniCEUB), Campus Asa Norte, Brasília",
-  "doi_ou_url": null,
-  "tese": "Nos projetos de habitação de interesse social contratados por concurso de arquitetura, a qualidade do espaço coletivo depende da combinação entre diversidade de usos, baixa densidade ocupacional e permeabilidade — e, por isso, as propostas do concurso do Sol Nascente (DF) tendem a oferecer espaços coletivos melhores do que o padrão recorrente da produção habitacional do Estado brasileiro (IAPs, BNH e MCMV).",
-  "objetivo": "Analisar a qualidade do espaço coletivo nas propostas premiadas, destacadas e participantes do Concurso Público Nacional de Projeto de Arquitetura para habitação de interesse social de uso misto no Setor Habitacional Sol Nascente, promovido pela Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB-DF), e compará-las entre si e com o histórico da habitação social brasileira.",
-  "metodo": "Pesquisa qualitativa em duas etapas. Primeiro, revisão teórica (esferas pública e privada em Arendt, Habermas e Hertzberger; conceito de espaço coletivo em Solà-Morales e Gausa) e histórica dos programas habitacionais brasileiros (IAPs, BNH, Cohabs, MCMV). Depois, redesenho dos projetos selecionados e análise diagramática comparativa, inspirada nos diagramas de Montaner e nas 'vias de aproximação' de Vieira, aplicando três parâmetros: usos, densidade ocupacional (cheios e vazios) e permeabilidade e fluxos; os resultados são sintetizados em uma matriz comparativa.",
-  "corpus_da_obra": "Sete projetos do Concurso Público Nacional de Projeto de Arquitetura e Complementares para Edifícios de Uso Misto (unidades habitacionais e comércio), Setor Habitacional Sol Nascente, trecho II, quadra 105, Ceilândia (RA IX), DF, lançado pela CODHAB-DF em 2016: três premiados, duas menções honrosas e dois participantes. A obra examina também, como contraponto histórico, o Conjunto Pedregulho (RJ), o Conjunto Habitacional da Lagoinha/IAPI (BH), a produção do BNH (com o Parque CECAP, Guarulhos), a Vila Mara (SP, 1991) e o Paranoá Parque (DF, 2015), além de documentos do concurso e do diagnóstico habitacional do DF.",
-  "achados_quantitativos": [
-    {
-      "claim": "O Conjunto Habitacional da Lagoinha, do IAPI em Belo Horizonte, foi previsto para abrigar cerca de 6.000 habitantes.",
-      "unidade_id": "piana-2020-distrito-federal:u0051",
-      "pagina": 35,
-      "valor": "6.000",
-      "variavel": "habitantes previstos no conjunto",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "O Conjunto Habitacional da Lagoinha (IAPI, Belo Horizonte) foi projetado com 928 unidades habitacionais.",
-      "unidade_id": "piana-2020-distrito-federal:u0051",
-      "pagina": 35,
-      "valor": "928",
-      "variavel": "unidades habitacionais do conjunto",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "No período do BNH (Banco Nacional de Habitação), as unidades habitacionais chegaram a medir 30 m², com dois quartos, sala, cozinha, banheiro e área de serviço.",
-      "unidade_id": "piana-2020-distrito-federal:u0062",
-      "pagina": 39,
-      "valor": "30",
-      "variavel": "área da unidade habitacional do BNH",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "O Plano de Ação Imediata para a Habitação (PAIH), criado no governo Collor, previa construir em torno de 245 mil casas em seis meses por meio de empreiteiras privadas.",
-      "unidade_id": "piana-2020-distrito-federal:u0070",
-      "pagina": 47,
-      "valor": "245 mil",
-      "variavel": "casas previstas no PAIH",
-      "unidade_de_medida": "casas",
-      "denominador": "prazo inicial de seis meses"
-    },
-    {
-      "claim": "Com o prazo do PAIH estendido por mais um ano e meio, a meta caiu para cerca de 210 mil casas, com custo médio maior, e o plano acabou abandonado.",
-      "unidade_id": "piana-2020-distrito-federal:u0070",
-      "pagina": 47,
-      "valor": "210 mil",
-      "variavel": "casas previstas no PAIH após prorrogação",
-      "unidade_de_medida": "casas",
-      "denominador": null
-    },
-    {
-      "claim": "No Programa Minha Casa Minha Vida (MCMV), as famílias de até três salários mínimos recebiam subsídios entre 60% e 90% do valor do imóvel.",
-      "unidade_id": "piana-2020-distrito-federal:u0083",
-      "pagina": 54,
-      "valor": "60% e 90%",
-      "variavel": "subsídio sobre o valor do imóvel",
-      "unidade_de_medida": "%",
-      "denominador": "valor do imóvel financiado"
-    },
-    {
-      "claim": "As tipologias exigidas pelo MCMV em 2009 eram casa térrea de 35 m² ou apartamento de 42 m²; o apartamento, maior das duas, tinha 42 m².",
-      "unidade_id": "piana-2020-distrito-federal:u0083",
-      "pagina": 54,
-      "valor": "42m²",
-      "variavel": "área do apartamento previsto no MCMV",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "O Plano Nacional de Habitação (PlanHab) trabalha com um cenário de 20 anos, segundo a citação de Maricato que a obra incorpora.",
-      "unidade_id": "piana-2020-distrito-federal:u0086",
-      "pagina": 55,
-      "valor": "20",
-      "variavel": "horizonte do Plano Nacional de Habitação",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "No Sol Nascente, em Ceilândia, unidades habitacionais produzidas em série pelos programas do DF foram projetadas com espaço mínimo de 67 m² e construídas sem desenvolvimento prévio de espaços coletivos.",
-      "unidade_id": "piana-2020-distrito-federal:u0092",
-      "pagina": 57,
-      "valor": "67m²",
-      "variavel": "área da unidade habitacional no Sol Nascente",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "Na Primavera de 1794, foram realizados 25 concursos de projeto na França, entre eles o do Arco do Triunfo.",
-      "unidade_id": "piana-2020-distrito-federal:u0094",
-      "pagina": 61,
-      "valor": "25",
-      "variavel": "concursos realizados na Primavera de 1794",
-      "unidade_de_medida": "concursos",
-      "denominador": null
-    },
-    {
-      "claim": "A França promove hoje cerca de 1.200 concursos de arquitetura por ano, sendo referência internacional no assunto.",
-      "unidade_id": "piana-2020-distrito-federal:u0095",
-      "pagina": 62,
-      "valor": "1200",
-      "variavel": "concursos anuais na França",
-      "unidade_de_medida": "concursos",
-      "denominador": "ano"
-    },
-    {
-      "claim": "A demanda habitacional estimada para o Distrito Federal é de 380 mil famílias.",
-      "unidade_id": "piana-2020-distrito-federal:u0110",
-      "pagina": 69,
-      "valor": "380 mil",
-      "variavel": "demanda habitacional",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A área de intervenção do concurso do Sol Nascente foi previamente parcelada em 12 conjuntos, dispostos em 6 módulos em 'L'.",
-      "unidade_id": "piana-2020-distrito-federal:u0131",
-      "pagina": 77,
-      "valor": "12",
-      "variavel": "conjuntos do parcelamento",
-      "unidade_de_medida": "conjuntos",
-      "denominador": "6 módulos em L"
-    },
-    {
-      "claim": "No projeto do segundo colocado do concurso, as áreas livres correspondem a 75% do terreno.",
-      "unidade_id": "piana-2020-distrito-federal:u0145",
-      "pagina": 96,
-      "valor": "75%",
-      "variavel": "áreas livres do terreno",
-      "unidade_de_medida": "%",
-      "denominador": "área total do terreno"
-    },
-    {
-      "claim": "No projeto do terceiro colocado, os espaços livres alcançam 86% da totalidade do terreno.",
-      "unidade_id": "piana-2020-distrito-federal:u0146",
-      "pagina": 98,
-      "valor": "86%",
-      "variavel": "espaços livres do terreno",
-      "unidade_de_medida": "%",
-      "denominador": "área total do terreno"
-    },
-    {
-      "claim": "No projeto da primeira menção honrosa, as áreas livres entre os quatro núcleos correspondem a 79% da área total do terreno.",
-      "unidade_id": "piana-2020-distrito-federal:u0147",
-      "pagina": 100,
-      "valor": "79%",
-      "variavel": "áreas livres do terreno",
-      "unidade_de_medida": "%",
-      "denominador": "área total do terreno"
-    },
-    {
-      "claim": "No projeto do primeiro participante, os vazios entre as volumetrias construídas correspondem a 87% do terreno.",
-      "unidade_id": "piana-2020-distrito-federal:u0149",
-      "pagina": 104,
-      "valor": "87%",
-      "variavel": "vazios livres do terreno",
-      "unidade_de_medida": "%",
-      "denominador": "área total do terreno"
-    },
-    {
-      "claim": "No projeto do segundo participante, as áreas livres correspondem a 75% da totalidade do terreno.",
-      "unidade_id": "piana-2020-distrito-federal:u0151",
-      "pagina": 106,
-      "valor": "75%",
-      "variavel": "áreas livres do terreno",
-      "unidade_de_medida": "%",
-      "denominador": "área total do terreno"
-    },
-    {
-      "claim": "Cada edifício do módulo do primeiro participante dispõe de 29 vagas de estacionamento.",
-      "unidade_id": "piana-2020-distrito-federal:u0194",
-      "pagina": 165,
-      "valor": "29 vagas",
-      "variavel": "vagas de estacionamento por edifício",
-      "unidade_de_medida": "vagas",
-      "denominador": "edifício"
-    },
-    {
-      "claim": "A unidade habitacional adaptada de três quartos do projeto tem 68 m².",
-      "unidade_id": "piana-2020-distrito-federal:u0195",
-      "pagina": 166,
-      "valor": "68m²",
-      "variavel": "área da unidade adaptada de três quartos",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A dissertação se propõe a analisar a qualidade do espaço coletivo nas propostas premiadas, destacadas e inscritas do concurso de arquitetura para habitação de uso misto no Sol Nascente, promovido pela CODHAB-DF em 2016.",
-      "unidade_id": "piana-2020-distrito-federal:u0005",
-      "pagina": 7
-    },
-    {
-      "claim": "A obra observa que os empreendimentos do MCMV raramente dialogam com a realidade dos beneficiários e que, nesses conjuntos, o espaço coletivo costuma reduzir-se a uma quadra poliesportiva mal localizada, a parquinhos pouco atraentes e a um centro comunitário subutilizado.",
-      "unidade_id": "piana-2020-distrito-federal:u0015",
-      "pagina": 18
-    },
-    {
-      "claim": "A obra retoma a tese modernista de que a unidade habitacional pode ser equacionada com o mínimo possível de espaço desde que se ofereçam espaços coletivos de qualidade e serviços urbanos, sob pena de confinar os moradores ao espaço da moradia.",
-      "unidade_id": "piana-2020-distrito-federal:u0046",
-      "pagina": 31
-    },
-    {
-      "claim": "Segundo a obra, os espaços coletivos dos conjuntos do BNH resumiam-se a taludes e sobras de lote, sem previsão de escolas, creches, postos de saúde ou centros esportivos, e acabaram ocupados por garagens e pequenos estacionamentos improvisados.",
-      "unidade_id": "piana-2020-distrito-federal:u0062",
-      "pagina": 39
-    },
-    {
-      "claim": "Para o MCMV, a obra sustenta que os espaços coletivos são tratados como residuais em relação às casas e edifícios, são tomados por construções irregulares ('puxadinhos') e que o reassentamento rompe os vínculos socioespaciais dos moradores com o bairro de origem.",
-      "unidade_id": "piana-2020-distrito-federal:u0087",
-      "pagina": 55
-    },
-    {
-      "claim": "No Conjunto Habitacional Paranoá Parque (DF), equipamentos coletivos e praças previstos não foram executados e as edificações geraram muitas áreas residuais, produzindo a guetificação do local.",
-      "unidade_id": "piana-2020-distrito-federal:u0093",
-      "pagina": 58
-    },
-    {
-      "claim": "A pesquisa define operacionalmente o espaço coletivo como aquele situado ao nível da rua — vias, praças, parques, calçadas, marquises e pilotis —, que pode ser público, semipúblico ou privado.",
-      "unidade_id": "piana-2020-distrito-federal:u0123",
-      "pagina": 74
-    },
-    {
-      "claim": "No projeto do primeiro colocado, a parte comercial foi voltada para fora do terreno para criar situações de praça nos limites e eixos urbanos de entretenimento, com espaços coletivos flexíveis a usos culturais, esportivos e de lazer.",
-      "unidade_id": "piana-2020-distrito-federal:u0136",
-      "pagina": 80
-    },
-    {
-      "claim": "A obra critica no segundo colocado a separação rígida entre público e privado: ela segrega os novos moradores dos habitantes já existentes e pode intensificar o isolamento da porção periférica inferior do terreno, onde não há uso estimulante.",
-      "unidade_id": "piana-2020-distrito-federal:u0155",
-      "pagina": 110
-    },
-    {
-      "claim": "A comparação dos sete projetos mostra multiplicidade de soluções para um mesmo objeto e, na maioria deles, espaços coletivos tratados como áreas idealizadas para apropriação, e não como resíduos da implantação.",
-      "unidade_id": "piana-2020-distrito-federal:u0165",
-      "pagina": 122
-    },
-    {
-      "claim": "Na leitura comparativa, o Parque CECAP (BNH, Guarulhos) tem programa diversificado, mas a execução descontínua e as grandes distâncias entre espaços coletivos e blocos prejudicaram o uso; nos anos 1980 e 1990, com baixo orçamento, muitas vezes só havia estacionamento e uma pequena área verde, como na Vila Mara (1991), feita por mutirão.",
-      "unidade_id": "piana-2020-distrito-federal:u0173",
-      "pagina": 125
-    },
-    {
-      "claim": "A obra conclui que, mesmo condicionados pelas diretrizes do programa, os espaços coletivos resultantes do concurso do Sol Nascente exibem qualidade superior ao padrão recorrente dos conjuntos habitacionais brasileiros, e que a baixa qualidade da produção habitacional está mais associada à forma de contratação do projeto (subordinada ao lucro do empreendimento) do que ao programa em si.",
-      "unidade_id": "piana-2020-distrito-federal:u0177",
-      "pagina": 127
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "As análises se atêm ao caráter projetual das propostas, não ao desempenho pós-ocupacional — com a exceção do Parque CECAP, advindo do BNH, em que a obra observa mudança nesse sentido (u0169).",
-    "A avaliação dos projetos se apoia em análise diagramática de caráter subjetivo, que materializa a qualidade que se supõe existir nas propostas (u0024, u0125).",
-    "O estudo de caso é um único concurso, em um único sítio (trecho II, quadra 105 do Sol Nascente), com um recorte de sete projetos, o que a obra assume como comparação de soluções para o mesmo problema (u0165, u0176)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Que os resultados valem para a habitação social brasileira como um todo: a obra analisa um concurso, em um sítio (Sol Nascente, Ceilândia) e sete projetos; qualquer generalização nacional é indevida.",
-    "Que os espaços coletivos avaliados foram construídos e funcionam: os objetos são projetos (arquitetura potencial) apresentados ao concurso, não obras executadas e ocupadas.",
-    "Que a obra mede o déficit habitacional do DF: os 380 mil famílias de demanda e as 110 mil em déficit são estimativas de terceiros (diagnóstico da política habitacional do GDF) citadas pela obra, não medição própria.",
-    "Que o primeiro colocado tem 73% de áreas livres e a segunda menção honrosa 65% como achados verificados: esses números estão em unidades que o motor não reconheceu como medida tipada (REVISAR e EXCLUIDA, respectivamente; u0144 e u0148) e por isso não foram promovidos a achados quantitativos desta ficha.",
-    "Que o MCMV não produz nenhum espaço coletivo: a obra afirma que esses espaços são residuais, mal projetados ou ocupados irregularmente, e registra exceções e projetos de melhor qualidade.",
-    "Que o concurso garante, por si, boa arquitetura executada: a obra sustenta que a contratação por concurso amplia a possibilidade de propostas de qualidade, e não que ela se realize na obra.",
-    "Que a pesquisa analisou cinco participantes além dos premiados e das menções (total de dez projetos): a unidade u0134 menciona 'mais cinco participantes', mas a análise comparativa e a matriz tratam de sete projetos (u0165); a discrepância é interna à obra e não deve ser resolvida por inferência externa."
-  ],
-  "pertinencia": {
-    "escopo": "HIS",
-    "justificativa": "A obra é uma dissertação de arquitetura e urbanismo sobre a qualidade do espaço coletivo em habitação de interesse social (HIS), tendo como estudo de caso um concurso público nacional de projeto para edifícios de uso misto com unidades habitacionais no Sol Nascente (DF). Entra no acervo por tratar diretamente de HIS e do desenho do espaço comum; é limítrofe em relação a ATHIS (assistência técnica para autoconstrução), pois não trata de assistência técnica, autogestão construtiva nem de regularização fundiária, e sim de contratação de projeto por concurso e de análise diagramática comparativa. Sua leitura histórica dos IAPs, do BNH e do MCMV fornece repertório crítico sobre o padrão de espaços coletivos da produção estatal."
+ "obra": "piana-2020-distrito-federal",
+ "titulo": "O espaço coletivo em projetos de habitação social: Concursos de arquitetura no Distrito Federal",
+ "autoria": "Piana, Carolina Mariani",
+ "ano": 2020,
+ "tipo": "dissertação",
+ "veiculo": "Mestrado em Arquitetura e Urbanismo — Instituto CEUB de Pesquisa e Desenvolvimento, Centro Universitário de Brasília (UniCEUB), Campus Asa Norte, Brasília",
+ "doi_ou_url": null,
+ "tese": "Nos projetos de habitação de interesse social contratados por concurso de arquitetura, a qualidade do espaço coletivo depende da combinação entre diversidade de usos, baixa densidade ocupacional e permeabilidade — e, por isso, as propostas do concurso do Sol Nascente (DF) tendem a oferecer espaços coletivos melhores do que o padrão recorrente da produção habitacional do Estado brasileiro (IAPs, BNH e MCMV).",
+ "objetivo": "Analisar a qualidade do espaço coletivo nas propostas premiadas, destacadas e participantes do Concurso Público Nacional de Projeto de Arquitetura para habitação de interesse social de uso misto no Setor Habitacional Sol Nascente, promovido pela Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB-DF), e compará-las entre si e com o histórico da habitação social brasileira.",
+ "metodo": "Pesquisa qualitativa em duas etapas. Primeiro, revisão teórica (esferas pública e privada em Arendt, Habermas e Hertzberger; conceito de espaço coletivo em Solà-Morales e Gausa) e histórica dos programas habitacionais brasileiros (IAPs, BNH, Cohabs, MCMV). Depois, redesenho dos projetos selecionados e análise diagramática comparativa, inspirada nos diagramas de Montaner e nas 'vias de aproximação' de Vieira, aplicando três parâmetros: usos, densidade ocupacional (cheios e vazios) e permeabilidade e fluxos; os resultados são sintetizados em uma matriz comparativa.",
+ "corpus_da_obra": "Sete projetos do Concurso Público Nacional de Projeto de Arquitetura e Complementares para Edifícios de Uso Misto (unidades habitacionais e comércio), Setor Habitacional Sol Nascente, trecho II, quadra 105, Ceilândia (RA IX), DF, lançado pela CODHAB-DF em 2016: três premiados, duas menções honrosas e dois participantes. A obra examina também, como contraponto histórico, o Conjunto Pedregulho (RJ), o Conjunto Habitacional da Lagoinha/IAPI (BH), a produção do BNH (com o Parque CECAP, Guarulhos), a Vila Mara (SP, 1991) e o Paranoá Parque (DF, 2015), além de documentos do concurso e do diagnóstico habitacional do DF.",
+ "achados_quantitativos": [
+  {
+   "claim": "O Conjunto Habitacional da Lagoinha, do IAPI em Belo Horizonte, foi previsto para abrigar cerca de 6.000 habitantes.",
+   "unidade_id": "piana-2020-distrito-federal:u0051",
+   "pagina": 35,
+   "valor": "6.000",
+   "variavel": "habitantes previstos no conjunto",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "implantação de nove blocos residenciais, com área de lazer comum, além de área verde circundante, o conjunto abrigaria cerca de 6.000 habitantes em suas 928 unidades, que seriam alocadas aos funcionários da Prefeitura e associados do IAPI (Idem)."
+  },
+  {
+   "claim": "O Conjunto Habitacional da Lagoinha (IAPI, Belo Horizonte) foi projetado com 928 unidades habitacionais.",
+   "unidade_id": "piana-2020-distrito-federal:u0051",
+   "pagina": 35,
+   "valor": "928",
+   "variavel": "unidades habitacionais do conjunto",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "implantação de nove blocos residenciais, com área de lazer comum, além de área verde circundante, o conjunto abrigaria cerca de 6.000 habitantes em suas 928 unidades, que seriam alocadas aos funcionários da Prefeitura e associados do IAPI (Idem)."
+  },
+  {
+   "claim": "No período do BNH (Banco Nacional de Habitação), as unidades habitacionais chegaram a medir 30 m², com dois quartos, sala, cozinha, banheiro e área de serviço.",
+   "unidade_id": "piana-2020-distrito-federal:u0062",
+   "pagina": 39,
+   "valor": "30",
+   "variavel": "área da unidade habitacional do BNH",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Como essas áreas não eram concebidas, não foi considerada a provisão dos equipamentos como escolas, creches, postos de saúde e centros esportivos, tão relevantes nos projetos dos IAPs, que A implantação desses conjuntos restringiu-se ao adensamento de unidades em detrimento da construção do espaço u"
+  },
+  {
+   "claim": "O Plano de Ação Imediata para a Habitação (PAIH), criado no governo Collor, previa construir em torno de 245 mil casas em seis meses por meio de empreiteiras privadas.",
+   "unidade_id": "piana-2020-distrito-federal:u0070",
+   "pagina": 47,
+   "valor": "245 mil",
+   "variavel": "casas previstas no PAIH",
+   "unidade_de_medida": "casas",
+   "denominador": "prazo inicial de seis meses",
+   "denominador_literal": "No seu breve governo (1990-1992), a abertura para o capital privado foi o carro-chefe da administração, desestatizando diversas estruturas públicas, iniciando o processo neoliberal brasileiro, que teve muitas fases de transformação durante as décadas que se seguiram e que Nesse contexto, Collor crio"
+  },
+  {
+   "claim": "Com o prazo do PAIH estendido por mais um ano e meio, a meta caiu para cerca de 210 mil casas, com custo médio maior, e o plano acabou abandonado.",
+   "unidade_id": "piana-2020-distrito-federal:u0070",
+   "pagina": 47,
+   "valor": "210 mil",
+   "variavel": "casas previstas no PAIH após prorrogação",
+   "unidade_de_medida": "casas",
+   "denominador": null,
+   "denominador_literal": "Posteriormente, o prazo se estendeu por mais um ano e meio, com o custo médio ainda maior e um número de casas menor, em torno de 210 mil casas, fato que no fim acarretou numa desistência do plano e, mais uma vez, nada saiu do papel (BOTEGA,"
+  },
+  {
+   "claim": "No Programa Minha Casa Minha Vida (MCMV), as famílias de até três salários mínimos recebiam subsídios entre 60% e 90% do valor do imóvel.",
+   "unidade_id": "piana-2020-distrito-federal:u0083",
+   "pagina": 54,
+   "valor": "60% e 90%",
+   "variavel": "subsídio sobre o valor do imóvel",
+   "unidade_de_medida": "%",
+   "denominador": "valor do imóvel financiado",
+   "denominador_literal": "As habitações voltadas para famílias de até três salários mínimos contemplam a aquisição de empreendimentos na planta, pelo fundo especialmente criado pelo pacote, com subsídios entre 60% e 90% do valor do imóvel."
+  },
+  {
+   "claim": "As tipologias exigidas pelo MCMV em 2009 eram casa térrea de 35 m² ou apartamento de 42 m²; o apartamento, maior das duas, tinha 42 m².",
+   "unidade_id": "piana-2020-distrito-federal:u0083",
+   "pagina": 54,
+   "valor": "42m²",
+   "variavel": "área do apartamento previsto no MCMV",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Os empreendimentos precisavam seguir duas tipologias pré-definidas pela CEF, quais sejam: casa térrea (35m²) ou apartamento (42m²) (HIRATA, 2009)."
+  },
+  {
+   "claim": "O Plano Nacional de Habitação (PlanHab) trabalha com um cenário de 20 anos, segundo a citação de Maricato que a obra incorpora.",
+   "unidade_id": "piana-2020-distrito-federal:u0086",
+   "pagina": 55,
+   "valor": "20",
+   "variavel": "horizonte do Plano Nacional de Habitação",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "questões como a proximidade da malha urbana, acessibilidade, qualidade, infraestrutura, Hoje, afinal, o Brasil tem um Plano Nacional de Habitação, que trabalha com um cenário para 20 anos."
+  },
+  {
+   "claim": "No Sol Nascente, em Ceilândia, unidades habitacionais produzidas em série pelos programas do DF foram projetadas com espaço mínimo de 67 m² e construídas sem desenvolvimento prévio de espaços coletivos.",
+   "unidade_id": "piana-2020-distrito-federal:u0092",
+   "pagina": 57,
+   "valor": "67m²",
+   "variavel": "área da unidade habitacional no Sol Nascente",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Diversas unidades habitacionais feitas em série no Sol Nascente, em Ceilândia, foram projetadas com espaço mínimo (67m²) e foram construídas sem o desenvolvimento prévio de espaços coletivos."
+  },
+  {
+   "claim": "Na Primavera de 1794, foram realizados 25 concursos de projeto na França, entre eles o do Arco do Triunfo.",
+   "unidade_id": "piana-2020-distrito-federal:u0094",
+   "pagina": 61,
+   "valor": "25",
+   "variavel": "concursos realizados na Primavera de 1794",
+   "unidade_de_medida": "concursos",
+   "denominador": null,
+   "denominador_literal": "Só na Primavera de 1794, foram realizados 25 concursos, entre eles, aquele para o Arco do Triunfo, que contou com 207 candidatos concorrentes A prática comparativa é própria à modalidade de concursos, sendo, inclusive, recorrente no país, já este passou a usar desse expediente, não apenas por questõ"
+  },
+  {
+   "claim": "A França promove hoje cerca de 1.200 concursos de arquitetura por ano, sendo referência internacional no assunto.",
+   "unidade_id": "piana-2020-distrito-federal:u0095",
+   "pagina": 62,
+   "valor": "1200",
+   "variavel": "concursos anuais na França",
+   "unidade_de_medida": "concursos",
+   "denominador": "ano",
+   "denominador_literal": "Estima-se que hoje a França promova cerca de 1200 concursos anuais, sendo referência neste assunto (SOBREIRA, 2014)."
+  },
+  {
+   "claim": "A demanda habitacional estimada para o Distrito Federal é de 380 mil famílias.",
+   "unidade_id": "piana-2020-distrito-federal:u0110",
+   "pagina": 69,
+   "valor": "380 mil",
+   "variavel": "demanda habitacional",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Estima-se que, nos dias de hoje, a demanda habitacional seja para 380 mil famílias, sendo que, 110 mil delas estão em situação de déficit habitacional devido à precariedade de suas “residências”, ou por coabitarem um ambiente, pelo adensamento excessivo de imóveis locados e pelo ônus excessivo em al"
+  },
+  {
+   "claim": "A área de intervenção do concurso do Sol Nascente foi previamente parcelada em 12 conjuntos, dispostos em 6 módulos em 'L'.",
+   "unidade_id": "piana-2020-distrito-federal:u0131",
+   "pagina": 77,
+   "valor": "12",
+   "variavel": "conjuntos do parcelamento",
+   "unidade_de_medida": "conjuntos",
+   "denominador": "6 módulos em L",
+   "denominador_literal": "No que se refere ao parcelamento urbano da área de intervenção – previamente definido, nas bases do concurso –, tratam-se de 12 conjuntos, dispostos em 6 módulos em “L” (CODHAB-DF,"
+  },
+  {
+   "claim": "No projeto do segundo colocado do concurso, as áreas livres correspondem a 75% do terreno.",
+   "unidade_id": "piana-2020-distrito-federal:u0145",
+   "pagina": 96,
+   "valor": "75%",
+   "variavel": "áreas livres do terreno",
+   "unidade_de_medida": "%",
+   "denominador": "área total do terreno",
+   "denominador_literal": "Os vazios entre os edifícios geram pátios internos entre os blocos e formam áreas livres que correspondem a 75% do terreno,"
+  },
+  {
+   "claim": "No projeto do terceiro colocado, os espaços livres alcançam 86% da totalidade do terreno.",
+   "unidade_id": "piana-2020-distrito-federal:u0146",
+   "pagina": 98,
+   "valor": "86%",
+   "variavel": "espaços livres do terreno",
+   "unidade_de_medida": "%",
+   "denominador": "área total do terreno",
+   "denominador_literal": "Os blocos estão dispostos de uma maneira que facilita a associação de todas as quadras por meio de espaços livres, observados em 86% da totalidade do terreno."
+  },
+  {
+   "claim": "No projeto da primeira menção honrosa, as áreas livres entre os quatro núcleos correspondem a 79% da área total do terreno.",
+   "unidade_id": "piana-2020-distrito-federal:u0147",
+   "pagina": 100,
+   "valor": "79%",
+   "variavel": "áreas livres do terreno",
+   "unidade_de_medida": "%",
+   "denominador": "área total do terreno",
+   "denominador_literal": "Tais espaços correspondem a 79% da área total do terreno."
+  },
+  {
+   "claim": "No projeto do primeiro participante, os vazios entre as volumetrias construídas correspondem a 87% do terreno.",
+   "unidade_id": "piana-2020-distrito-federal:u0149",
+   "pagina": 104,
+   "valor": "87%",
+   "variavel": "vazios livres do terreno",
+   "unidade_de_medida": "%",
+   "denominador": "área total do terreno",
+   "denominador_literal": "O resultado possibilita uma comunicação entre as volumetrias construídas por intermédio de vazios, o qual corresponde a 87% do terreno."
+  },
+  {
+   "claim": "No projeto do segundo participante, as áreas livres correspondem a 75% da totalidade do terreno.",
+   "unidade_id": "piana-2020-distrito-federal:u0151",
+   "pagina": 106,
+   "valor": "75%",
+   "variavel": "áreas livres do terreno",
+   "unidade_de_medida": "%",
+   "denominador": "área total do terreno",
+   "denominador_literal": "Na inserção entre os conjuntos, foi projetada uma praça com caminhos de “proporções generosas que agem como um eixo de circulação e distribuição de pessoas”.11 Nesse projeto, as áreas livres correspondem a 75% da totalidade do terreno."
+  },
+  {
+   "claim": "Cada edifício do módulo do primeiro participante dispõe de 29 vagas de estacionamento.",
+   "unidade_id": "piana-2020-distrito-federal:u0194",
+   "pagina": 165,
+   "valor": "29 vagas",
+   "variavel": "vagas de estacionamento por edifício",
+   "unidade_de_medida": "vagas",
+   "denominador": "edifício",
+   "denominador_literal": "Estacionamento 29 vagas- edi\" cio Cada edi\" cio dispõe de sete ambientes comerciais instalados no pavimento térreo."
+  },
+  {
+   "claim": "A unidade habitacional adaptada de três quartos do projeto tem 68 m².",
+   "unidade_id": "piana-2020-distrito-federal:u0195",
+   "pagina": 166,
+   "valor": "68m²",
+   "variavel": "área da unidade adaptada de três quartos",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "UNIDADE ADAPTADA 3 QUARTOS 68m² | * A unidade adaptada de 3 quartos só poderá ser u!lizada após a implantação do elevador Concurso Nacional de Arquitetura Edifícios de Uso Misto Sol Nascente Trecho 02, Quadra 105 - Brasília | DF"
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A dissertação se propõe a analisar a qualidade do espaço coletivo nas propostas premiadas, destacadas e inscritas do concurso de arquitetura para habitação de uso misto no Sol Nascente, promovido pela CODHAB-DF em 2016.",
+   "unidade_id": "piana-2020-distrito-federal:u0005",
+   "pagina": 7
+  },
+  {
+   "claim": "A obra observa que os empreendimentos do MCMV raramente dialogam com a realidade dos beneficiários e que, nesses conjuntos, o espaço coletivo costuma reduzir-se a uma quadra poliesportiva mal localizada, a parquinhos pouco atraentes e a um centro comunitário subutilizado.",
+   "unidade_id": "piana-2020-distrito-federal:u0015",
+   "pagina": 18
+  },
+  {
+   "claim": "A obra retoma a tese modernista de que a unidade habitacional pode ser equacionada com o mínimo possível de espaço desde que se ofereçam espaços coletivos de qualidade e serviços urbanos, sob pena de confinar os moradores ao espaço da moradia.",
+   "unidade_id": "piana-2020-distrito-federal:u0046",
+   "pagina": 31
+  },
+  {
+   "claim": "Segundo a obra, os espaços coletivos dos conjuntos do BNH resumiam-se a taludes e sobras de lote, sem previsão de escolas, creches, postos de saúde ou centros esportivos, e acabaram ocupados por garagens e pequenos estacionamentos improvisados.",
+   "unidade_id": "piana-2020-distrito-federal:u0062",
+   "pagina": 39
+  },
+  {
+   "claim": "Para o MCMV, a obra sustenta que os espaços coletivos são tratados como residuais em relação às casas e edifícios, são tomados por construções irregulares ('puxadinhos') e que o reassentamento rompe os vínculos socioespaciais dos moradores com o bairro de origem.",
+   "unidade_id": "piana-2020-distrito-federal:u0087",
+   "pagina": 55
+  },
+  {
+   "claim": "No Conjunto Habitacional Paranoá Parque (DF), equipamentos coletivos e praças previstos não foram executados e as edificações geraram muitas áreas residuais, produzindo a guetificação do local.",
+   "unidade_id": "piana-2020-distrito-federal:u0093",
+   "pagina": 58
+  },
+  {
+   "claim": "A pesquisa define operacionalmente o espaço coletivo como aquele situado ao nível da rua — vias, praças, parques, calçadas, marquises e pilotis —, que pode ser público, semipúblico ou privado.",
+   "unidade_id": "piana-2020-distrito-federal:u0123",
+   "pagina": 74
+  },
+  {
+   "claim": "No projeto do primeiro colocado, a parte comercial foi voltada para fora do terreno para criar situações de praça nos limites e eixos urbanos de entretenimento, com espaços coletivos flexíveis a usos culturais, esportivos e de lazer.",
+   "unidade_id": "piana-2020-distrito-federal:u0136",
+   "pagina": 80
+  },
+  {
+   "claim": "A obra critica no segundo colocado a separação rígida entre público e privado: ela segrega os novos moradores dos habitantes já existentes e pode intensificar o isolamento da porção periférica inferior do terreno, onde não há uso estimulante.",
+   "unidade_id": "piana-2020-distrito-federal:u0155",
+   "pagina": 110
+  },
+  {
+   "claim": "A comparação dos sete projetos mostra multiplicidade de soluções para um mesmo objeto e, na maioria deles, espaços coletivos tratados como áreas idealizadas para apropriação, e não como resíduos da implantação.",
+   "unidade_id": "piana-2020-distrito-federal:u0165",
+   "pagina": 122
+  },
+  {
+   "claim": "Na leitura comparativa, o Parque CECAP (BNH, Guarulhos) tem programa diversificado, mas a execução descontínua e as grandes distâncias entre espaços coletivos e blocos prejudicaram o uso; nos anos 1980 e 1990, com baixo orçamento, muitas vezes só havia estacionamento e uma pequena área verde, como na Vila Mara (1991), feita por mutirão.",
+   "unidade_id": "piana-2020-distrito-federal:u0173",
+   "pagina": 125
+  },
+  {
+   "claim": "A obra conclui que, mesmo condicionados pelas diretrizes do programa, os espaços coletivos resultantes do concurso do Sol Nascente exibem qualidade superior ao padrão recorrente dos conjuntos habitacionais brasileiros, e que a baixa qualidade da produção habitacional está mais associada à forma de contratação do projeto (subordinada ao lucro do empreendimento) do que ao programa em si.",
+   "unidade_id": "piana-2020-distrito-federal:u0177",
+   "pagina": 127
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "As análises se atêm ao caráter projetual das propostas, não ao desempenho pós-ocupacional — com a exceção do Parque CECAP, advindo do BNH, em que a obra observa mudança nesse sentido (u0169).",
+  "A avaliação dos projetos se apoia em análise diagramática de caráter subjetivo, que materializa a qualidade que se supõe existir nas propostas (u0024, u0125).",
+  "O estudo de caso é um único concurso, em um único sítio (trecho II, quadra 105 do Sol Nascente), com um recorte de sete projetos, o que a obra assume como comparação de soluções para o mesmo problema (u0165, u0176)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que os resultados valem para a habitação social brasileira como um todo: a obra analisa um concurso, em um sítio (Sol Nascente, Ceilândia) e sete projetos; qualquer generalização nacional é indevida.",
+  "Que os espaços coletivos avaliados foram construídos e funcionam: os objetos são projetos (arquitetura potencial) apresentados ao concurso, não obras executadas e ocupadas.",
+  "Que a obra mede o déficit habitacional do DF: os 380 mil famílias de demanda e as 110 mil em déficit são estimativas de terceiros (diagnóstico da política habitacional do GDF) citadas pela obra, não medição própria.",
+  "Que o primeiro colocado tem 73% de áreas livres e a segunda menção honrosa 65% como achados verificados: esses números estão em unidades que o motor não reconheceu como medida tipada (REVISAR e EXCLUIDA, respectivamente; u0144 e u0148) e por isso não foram promovidos a achados quantitativos desta ficha.",
+  "Que o MCMV não produz nenhum espaço coletivo: a obra afirma que esses espaços são residuais, mal projetados ou ocupados irregularmente, e registra exceções e projetos de melhor qualidade.",
+  "Que o concurso garante, por si, boa arquitetura executada: a obra sustenta que a contratação por concurso amplia a possibilidade de propostas de qualidade, e não que ela se realize na obra.",
+  "Que a pesquisa analisou cinco participantes além dos premiados e das menções (total de dez projetos): a unidade u0134 menciona 'mais cinco participantes', mas a análise comparativa e a matriz tratam de sete projetos (u0165); a discrepância é interna à obra e não deve ser resolvida por inferência externa."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "A obra é uma dissertação de arquitetura e urbanismo sobre a qualidade do espaço coletivo em habitação de interesse social (HIS), tendo como estudo de caso um concurso público nacional de projeto para edifícios de uso misto com unidades habitacionais no Sol Nascente (DF). Entra no acervo por tratar diretamente de HIS e do desenho do espaço comum; é limítrofe em relação a ATHIS (assistência técnica para autoconstrução), pois não trata de assistência técnica, autogestão construtiva nem de regularização fundiária, e sim de contratação de projeto por concurso e de análise diagramática comparativa. Sua leitura histórica dos IAPs, do BNH e do MCMV fornece repertório crítico sobre o padrão de espaços coletivos da produção estatal."
+ }
 }

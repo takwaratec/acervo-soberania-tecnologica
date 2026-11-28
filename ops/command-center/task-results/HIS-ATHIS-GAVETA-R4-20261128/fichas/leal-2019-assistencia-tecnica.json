@@ -1,446 +1,480 @@
 {
-  "obra": "leal-2019-assistencia-tecnica",
-  "titulo": "Assistência Técnica em Habitação Social, Extensão Universitária e Residência Acadêmica: experiências e caminhos",
-  "autoria": "Leal, Nathálya Louise Macêdo",
-  "ano": 2019,
-  "tipo": "dissertação",
-  "veiculo": "Universidade de Brasília (UnB) — Faculdade de Arquitetura e Urbanismo, Programa de Pós-Graduação em Arquitetura e Urbanismo",
-  "doi_ou_url": null,
-  "tese": "A assistência técnica pública e gratuita prevista na Lei 11.888/2008 só se efetiva como instrumento de gestão democrática das cidades quando a extensão universitária e a residência acadêmica adotam o processo participativo como método, e não apenas como retórica.",
-  "objetivo": "Demonstrar a expansão da assistência técnica para habitação de interesse social no Brasil, comparar as formas de atuação nacional e internacional e investigar os processos participativos das assistências técnicas universitárias, com foco nas residências da UFBA e da USP.",
-  "metodo": "Pesquisa qualitativa com método dialético (tese, antítese e síntese), apoiada em revisão bibliográfica e documental e em levantamento inédito das nucleações de assistência técnica nas universidades federais, organizado em tabelas por região e estado. Sobre esse levantamento construiu um índice de núcleos de assistência técnica por milhão de habitantes, com projeções populacionais do IBGE. Os casos da RAU+E/UFBA e da Residência da FAU-USP foram estudados por entrevistas, questionários e documentos dos programas.",
-  "corpus_da_obra": "Documentos e publicações sobre a política habitacional brasileira e a Lei 11.888/2008; levantamento de escritórios modelo, grupos de pesquisa e projetos de extensão em universidades federais das cinco regiões (mais os casos estaduais da USP e da UEMA e Institutos Federais); experiências internacionais nos Estados Unidos (Ann Arbor, Nova Iorque, Seattle) e no Canadá (Clearwater); entrevistas e questionários com docentes dos programas de residência da UFBA e da USP.",
-  "achados_quantitativos": [
-    {
-      "claim": "Em 2019, apenas duas universidades federais brasileiras — a UFBA e a USP — mantinham programa de pós-graduação em formato de residência com foco na assistência social.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0010",
-      "pagina": 11,
-      "valor": "duas",
-      "variavel": "universidades federais com programa de residência",
-      "unidade_de_medida": "universidades",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo dados da União Internacional dos Arquitetos (UIA) e do Conselho de Arquitetura e Urbanismo (CAU), os arquitetos atendiam 16% da população brasileira.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0020",
-      "pagina": 20,
-      "valor": "16",
-      "variavel": "população atendida por arquitetos",
-      "unidade_de_medida": "%",
-      "denominador": "população brasileira"
-    },
-    {
-      "claim": "O cortiço Cabeça de Porco, no Rio de Janeiro, abrigava cerca de duas mil pessoas quando foi demolido em 1893.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0074",
-      "pagina": 47,
-      "valor": "duas mil",
-      "variavel": "moradores do cortiço Cabeça de Porco",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Das mais de 1300 casas projetadas para as vilas operárias de Marechal Hermes (1910-1914), apenas 165 unidades habitacionais foram efetivamente construídas.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0085",
-      "pagina": 53,
-      "valor": "165",
-      "variavel": "unidades habitacionais construídas em Marechal Hermes",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": "1300 unidades previstas"
-    },
-    {
-      "claim": "O Instituto de Aposentadorias e Pensões dos Industriários (IAPI) projetou e edificou cerca de 24 mil unidades habitacionais entre 1936 e 1966.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0086",
-      "pagina": 54,
-      "valor": "24 mil",
-      "variavel": "unidades habitacionais produzidas pelo IAPI",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "Os mutirões Tânia Maria e Cinco de Dezembro, em Suzano (SP), foram dimensionados para atender 144 famílias de baixa renda.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0105",
-      "pagina": 62,
-      "valor": "144",
-      "variavel": "famílias atendidas nos mutirões de Suzano",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB-DF) implantou 10 postos de atendimento de assistência técnica nas periferias do DF.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0111",
-      "pagina": 65,
-      "valor": "10",
-      "variavel": "postos de atendimento da CODHAB",
-      "unidade_de_medida": "postos",
-      "denominador": null
-    },
-    {
-      "claim": "Dos 52 escritórios modelo de arquitetura e urbanismo (EMAU) localizados no mapa da Federação Nacional de Estudantes de Arquitetura e Urbanismo (FENEA), apenas 32 estavam ativos.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0130",
-      "pagina": 73,
-      "valor": "52",
-      "variavel": "escritórios modelos (EMAU) mapeados pela FENEA",
-      "unidade_de_medida": "escritórios",
-      "denominador": null
-    },
-    {
-      "claim": "Do total de escritórios modelo mapeados pela FENEA, 32 estavam em atividade na data da pesquisa.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0130",
-      "pagina": 73,
-      "valor": "32",
-      "variavel": "escritórios modelos ativos no país",
-      "unidade_de_medida": "escritórios",
-      "denominador": "52 mapeados"
-    },
-    {
-      "claim": "A Região Sudeste concentrava 6 escritórios modelo em atividade.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0131",
-      "pagina": 73,
-      "valor": "6",
-      "variavel": "escritórios modelos ativos no Sudeste",
-      "unidade_de_medida": "escritórios",
-      "denominador": null
-    },
-    {
-      "claim": "A Região Sul contava com a atuação de 5 escritórios modelo.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0133",
-      "pagina": 74,
-      "valor": "5",
-      "variavel": "escritórios modelos na Região Sul",
-      "unidade_de_medida": "escritórios",
-      "denominador": null
-    },
-    {
-      "claim": "A Região Norte possuía, segundo a FENEA, 26 instituições de ensino de arquitetura e urbanismo.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0134",
-      "pagina": 75,
-      "valor": "26",
-      "variavel": "instituições de ensino de arquitetura na Região Norte",
-      "unidade_de_medida": "instituições",
-      "denominador": null
-    },
-    {
-      "claim": "Do universo de instituições da Região Norte, a pesquisa analisou 8 universidades federais.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0135",
-      "pagina": 76,
-      "valor": "8",
-      "variavel": "universidades federais analisadas na Região Norte",
-      "unidade_de_medida": "instituições",
-      "denominador": null
-    },
-    {
-      "claim": "No Amapá havia 1 núcleo de assistência técnica universitária para cada 837.454 habitantes — a única unidade da Federação do Norte que não zerou o índice.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0138",
-      "pagina": 77,
-      "valor": "837.454",
-      "variavel": "habitantes por núcleo de AT no Amapá",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "O índice de assistência técnica do Amapá foi de 1,194 núcleos por milhão de habitantes, o maior da Região Norte.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0138",
-      "pagina": 77,
-      "valor": "1,194",
-      "variavel": "índice de AT do Amapá",
-      "unidade_de_medida": "núcleos por milhão de habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A Região Nordeste tinha 15 universidades federais na data da pesquisa.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0139",
-      "pagina": 80,
-      "valor": "15",
-      "variavel": "universidades federais no Nordeste",
-      "unidade_de_medida": "universidades",
-      "denominador": null
-    },
-    {
-      "claim": "A FENEA mapeou 49 escolas de arquitetura e urbanismo nos nove estados do Nordeste.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0141",
-      "pagina": 81,
-      "valor": "49",
-      "variavel": "escolas de arquitetura e urbanismo no Nordeste",
-      "unidade_de_medida": "escolas",
-      "denominador": null
-    },
-    {
-      "claim": "O Grupo de Estudos em Reforma Agrária e Habitat (GERAH), da UFRN, já havia realizado mais de 20 experiências de assessoria rural.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0151",
-      "pagina": 87,
-      "valor": "20",
-      "variavel": "experiências de assessoria rural do GERAH",
-      "unidade_de_medida": "experiências",
-      "denominador": null
-    },
-    {
-      "claim": "A Bahia, com mais de 14 milhões de habitantes, contava com apenas uma nucleação de assistência técnica universitária, a UFBA.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0155",
-      "pagina": 90,
-      "valor": "14 milhões",
-      "variavel": "população da Bahia por nucleação de AT",
-      "unidade_de_medida": "habitantes",
-      "denominador": "1 nucleação"
-    },
-    {
-      "claim": "A Região Centro-Oeste era a menor do país em número de universidades federais: 5 ao todo.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0156",
-      "pagina": 93,
-      "valor": "5",
-      "variavel": "universidades federais no Centro-Oeste",
-      "unidade_de_medida": "universidades",
-      "denominador": null
-    },
-    {
-      "claim": "No Mato Grosso do Sul havia 1 núcleo de assistência técnica para cada 2.763.404 habitantes, a melhor razão da Região Centro-Oeste.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0167",
-      "pagina": 97,
-      "valor": "2.763.404",
-      "variavel": "habitantes por núcleo de AT no Mato Grosso do Sul",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "Em Goiás havia apenas 1 núcleo de assistência técnica para cada 6.972.020 habitantes, a pior razão da Região Centro-Oeste.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0167",
-      "pagina": 97,
-      "valor": "6.972.020",
-      "variavel": "habitantes por núcleo de AT em Goiás",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "O índice geral da Região Centro-Oeste foi de 0,247 nucleações de assistência técnica por milhão de habitantes, o maior índice regional do país.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0168",
-      "pagina": 97,
-      "valor": "0,247",
-      "variavel": "índice regional de AT do Centro-Oeste",
-      "unidade_de_medida": "nucleações por milhão de habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "O índice da Região Sudeste foi de 0,090, um dos mais baixos do país, em razão do índice zero de São Paulo no recorte federal.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0182",
-      "pagina": 107,
-      "valor": "0,090",
-      "variavel": "índice de AT da Região Sudeste",
-      "unidade_de_medida": "núcleos por milhão de habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A Região Sul contava com 11 universidades federais.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0184",
-      "pagina": 110,
-      "valor": "11",
-      "variavel": "universidades federais na Região Sul",
-      "unidade_de_medida": "universidades",
-      "denominador": null
-    },
-    {
-      "claim": "A Região Sul tinha 4 núcleos de assistência técnica no âmbito da extensão universitária federal.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0184",
-      "pagina": 110,
-      "valor": "4",
-      "variavel": "núcleos de AT na Região Sul",
-      "unidade_de_medida": "núcleos",
-      "denominador": null
-    },
-    {
-      "claim": "O índice calculado para a Região Sul foi de 0,133 núcleos de assistência técnica por milhão de habitantes.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0191",
-      "pagina": 114,
-      "valor": "0,133",
-      "variavel": "índice de AT da Região Sul",
-      "unidade_de_medida": "núcleos por milhão de habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A Região Norte apresentou o menor índice do país, 0,005 núcleos de assistência técnica por milhão de habitantes.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0194",
-      "pagina": 116,
-      "valor": "0,005",
-      "variavel": "índice de AT da Região Norte",
-      "unidade_de_medida": "núcleos por milhão de habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A comunidade rural de Clearwater, em Manitoba (Canadá), tinha 68 moradores no período do projeto de extensão universitária.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0219",
-      "pagina": 130,
-      "valor": "68",
-      "variavel": "moradores da comunidade de Clearwater",
-      "unidade_de_medida": "moradores",
-      "denominador": null
-    },
-    {
-      "claim": "Em seis anos de parceria em Clearwater, 8 edifícios foram desconstruídos e os materiais reaproveitados em 9 edifícios novos.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0222",
-      "pagina": 131,
-      "valor": "8",
-      "variavel": "edifícios desconstruídos em Clearwater",
-      "unidade_de_medida": "edifícios",
-      "denominador": "6 anos de parceria; 9 edifícios novos"
-    },
-    {
-      "claim": "O projeto de extensão de Clearwater envolveu 84 estudantes que projetaram, construíram e prestaram assistência técnica à comunidade.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0223",
-      "pagina": 132,
-      "valor": "84",
-      "variavel": "estudantes participantes",
-      "unidade_de_medida": "estudantes",
-      "denominador": null
-    },
-    {
-      "claim": "A Residência em Arquitetura, Urbanismo e Engenharia (RAU+E) da UFBA já havia formado 73 arquitetos e urbanistas e atuado em 24 comunidades da Região Metropolitana de Salvador.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0238",
-      "pagina": 141,
-      "valor": "73",
-      "variavel": "arquitetos e urbanistas formados pela RAU+E/UFBA",
-      "unidade_de_medida": "profissionais",
-      "denominador": "24 comunidades"
-    },
-    {
-      "claim": "Na primeira edição da RAU+E/UFBA foram formados 20 profissionais de graduações variadas, com 46 docentes envolvidos.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0242",
-      "pagina": 143,
-      "valor": "20",
-      "variavel": "profissionais formados na primeira edição da RAU+E",
-      "unidade_de_medida": "profissionais",
-      "denominador": "46 docentes"
-    },
-    {
-      "claim": "A primeira versão do programa de especialização da USP, entre novembro de 2015 e novembro de 2016, teve 32 residentes.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0248",
-      "pagina": 146,
-      "valor": "32",
-      "variavel": "residentes na primeira versão do programa da USP",
-      "unidade_de_medida": "residentes",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A obra registra divergência terminológica: em São Paulo adota-se 'assessoria técnica' porque 'assistência' carregaria tom assistencialista e caritativo, enquanto a legislação federal consagrou 'assistência técnica'.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0021",
-      "pagina": 21
-    },
-    {
-      "claim": "A CODHAB, como órgão da administração pública, está restrita a procedimentos burocráticos e não pode fazer a experimentação e a pesquisa próprias da universidade — o que não significa que um órgão seja mais relevante que o outro.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0023",
-      "pagina": 22
-    },
-    {
-      "claim": "A hipótese central é que o processo participativo é fundamental para a extensão universitária e para a residência acadêmica no âmbito da assistência técnica e contribui para a gestão democrática das cidades.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0028",
-      "pagina": 23
-    },
-    {
-      "claim": "A Residência da UFBA teve três edições — aprovadas/iniciadas em 2013, 2015 e 2017 —, sendo a primeira modalidade de especialização em assistência técnica no formato de residência.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0036",
-      "pagina": 27
-    },
-    {
-      "claim": "A dissertação propõe um Índice da Assistência Técnica por milhão de habitantes para cada estado brasileiro como forma de visualizar o cenário nacional.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0043",
-      "pagina": 30
-    },
-    {
-      "claim": "O estudo de caso escolhido é o modelo pioneiro da Residência em Arquitetura e Urbanismo + Engenharia (RAU+E) da UFBA, voltado à assistência técnica em habitação social e ao direito à cidade.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0046",
-      "pagina": 31
-    },
-    {
-      "claim": "O levantamento das nucleações de assistência técnica nas universidades federais foi feito de forma inédita usando as próprias universidades como fonte primária, complementadas por notícias locais, porque muitos grupos não divulgam sistematicamente suas atividades.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0058",
-      "pagina": 35
-    },
-    {
-      "claim": "O Programa de Assistência Técnica à Moradia Econômica (ATME), criado em 1976 no Rio Grande do Sul, é apresentado como embrião da Lei 11.888/2008.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0091",
-      "pagina": 57
-    },
-    {
-      "claim": "Segundo Maricato, na década de 1980 quase não houve investimento público em habitação social e a população das favelas praticamente triplicou em relação à população urbana.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0091",
-      "pagina": 57
-    },
-    {
-      "claim": "A obra adverte que os níveis de participação podem ser usados pelo poder público para gerar consenso passivo e deslegitimar o conflito social.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0100",
-      "pagina": 61
-    },
-    {
-      "claim": "A literatura sobre mutirões é dividida: Oliveira critica a transferência da produção habitacional ao próprio morador, e Ferro defende o mutirão por seu efeito na horizontalização das hierarquias e no respeito às condições de cada comunidade.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0103",
-      "pagina": 61
-    },
-    {
-      "claim": "A obra avalia que a fundamentação legal brasileira da assistência técnica é uma das mais evoluídas do mundo, mas que ainda há muito a avançar na prática junto às comunidades.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0113",
-      "pagina": 65
-    },
-    {
-      "claim": "A Lei da Assistência Técnica é considerada uma das mais avançadas do mundo, embora países como Portugal, com grande demanda social, não tenham legislação equivalente.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0118",
-      "pagina": 68
-    },
-    {
-      "claim": "A UFBA é apresentada como referência nacional na área de assistência técnica, enquanto a UNILAB ainda não tinha curso de arquitetura e urbanismo.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0143",
-      "pagina": 82
-    },
-    {
-      "claim": "O GERAH/UFRN trabalha com assessoria ao MST em planejamento, projeto e gestão de assentamentos, apoiado na pedagogia de Paulo Freire e na pesquisa-ação.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0151",
-      "pagina": 87
-    },
-    {
-      "claim": "A Região Sul é avaliada como uma das melhores do país em assistência técnica universitária, e o método em dez etapas da UFPel é destacado como caso icônico — mas a obra ressalva que ter metodologia definida não garante qualidade da intervenção nem bom nível de participação.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0190",
-      "pagina": 114
-    },
-    {
-      "claim": "O escritório SOLAR (UEMA) concluiu que o processo participativo não é linear e pode exigir repetição de etapas, após dificuldades com intervenções drásticas e mudanças recorrentes no programa de necessidades.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0201",
-      "pagina": 119
-    },
-    {
-      "claim": "Na CCDR de Nova Iorque, mais de 30 anos de atuação comunitária não permitiam implementar os trabalhos; isso só mudou nos anos 2000, com a integração do service-learning à proposta pedagógica.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0217",
-      "pagina": 128
-    },
-    {
-      "claim": "A obra aponta 'fadiga participativa' como risco de parcerias de longa duração e alerta que nem sempre a comunidade contribuirá com os trabalhos.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0228",
-      "pagina": 135
-    },
-    {
-      "claim": "As residências da UFBA e da USP têm objetivos distintos — a UFBA foca o fortalecimento de programas municipais e a criação de rede nacional e internacional; a USP, a formação de profissionais para formulação e revisão de políticas urbanas —, mas ambas prestam assistência técnica a famílias de baixa renda.",
-      "unidade_id": "leal-2019-assistencia-tecnica:u0259",
-      "pagina": 153
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A obra declara ter desconsiderado os três anos anteriores a 2019 (2016-2019) por falta de distanciamento temporal para analisar a política habitacional.",
-    "A obra afirma não pretender esgotar as discussões sobre assistência técnica, extensão e residência, mas colaborar com o campo e incentivar a divulgação.",
-    "A seção internacional não pretende esgotar as experiências de assistência técnica no exterior, apenas mostrar que existem ações voluntárias em contexto universitário.",
-    "O índice proposto contabiliza apenas núcleos vinculados a universidades federais; USP e UEMA foram tratadas como exceções em seção à parte.",
-    "A obra reconhece que em muitos casos não foi possível identificar a metodologia, os métodos ou as técnicas de participação utilizados pelos grupos.",
-    "A obra ressalva que a existência de metodologia definida não garante a qualidade da intervenção nem um bom nível de participação comunitária.",
-    "O texto ficou com lacunas editoriais, como o número de Regiões Administrativas do DF atendidas pelos postos da CODHAB grafado como 'XX'."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que 'apenas duas universidades federais têm residência' como retrato atual: o dado é de 2019 e a própria obra menciona a futura Residência Multiprofissional da UnB.",
-    "Não se pode tratar os índices regionais como medida de cobertura ou de qualidade do atendimento: eles medem somente núcleos ligados a universidades federais e excluem USP, UEMA e redes estaduais.",
-    "Não se pode citar os índices regionais como um conjunto internamente consistente: a obra registra Sudeste com 0,090 (u0182) e 0,009 (u0194), e Sul com 0,133 (u0191) e 0,167 (u0194), sem reconciliar os valores.",
-    "Não se pode atribuir à autora a medição do déficit habitacional brasileiro (9,0% em 2014 e 9,3% em 2015): o número é da Fundação João Pinheiro, apenas citado, e a unidade correspondente foi excluída pelo motor por não medir o que o parágrafo afirma.",
-    "Não se pode apresentar a Lei 11.888/2008 como efetivada no território nacional: a obra afirma que ela ainda não é realidade em boa parte do Brasil e que o estágio atual está longe do ideal.",
-    "Não se pode generalizar os resultados de Clearwater, Ann Arbor, Nova Iorque ou Seattle para o Brasil: são experiências de extensão universitária sem política nacional de assistência técnica, em contexto institucional distinto.",
-    "Não se pode usar os 16% de população atendida por arquitetos como medição produzida pela pesquisa: é dado de terceiro (UIA e CAU/BR) reproduzido pela autora.",
-    "Não se pode concluir que a assistência técnica brasileira alcança escala compatível com o déficit: a própria obra diz que as ações são pontuais e precisam de volume de produção maior."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "A obra trata diretamente da assistência técnica pública e gratuita para habitação de interesse social (Lei 11.888/2008) e de duas de suas formas legais — extensão universitária e residência acadêmica —, avaliando o processo participativo como método de projeto em comunidades de baixa renda. Não é ATER: a assessoria rural aparece apenas no caso do GERAH/MST (u0151), como contraponto dentro de um estudo de base urbana."
+ "obra": "leal-2019-assistencia-tecnica",
+ "titulo": "Assistência Técnica em Habitação Social, Extensão Universitária e Residência Acadêmica: experiências e caminhos",
+ "autoria": "Leal, Nathálya Louise Macêdo",
+ "ano": 2019,
+ "tipo": "dissertação",
+ "veiculo": "Universidade de Brasília (UnB) — Faculdade de Arquitetura e Urbanismo, Programa de Pós-Graduação em Arquitetura e Urbanismo",
+ "doi_ou_url": null,
+ "tese": "A assistência técnica pública e gratuita prevista na Lei 11.888/2008 só se efetiva como instrumento de gestão democrática das cidades quando a extensão universitária e a residência acadêmica adotam o processo participativo como método, e não apenas como retórica.",
+ "objetivo": "Demonstrar a expansão da assistência técnica para habitação de interesse social no Brasil, comparar as formas de atuação nacional e internacional e investigar os processos participativos das assistências técnicas universitárias, com foco nas residências da UFBA e da USP.",
+ "metodo": "Pesquisa qualitativa com método dialético (tese, antítese e síntese), apoiada em revisão bibliográfica e documental e em levantamento inédito das nucleações de assistência técnica nas universidades federais, organizado em tabelas por região e estado. Sobre esse levantamento construiu um índice de núcleos de assistência técnica por milhão de habitantes, com projeções populacionais do IBGE. Os casos da RAU+E/UFBA e da Residência da FAU-USP foram estudados por entrevistas, questionários e documentos dos programas.",
+ "corpus_da_obra": "Documentos e publicações sobre a política habitacional brasileira e a Lei 11.888/2008; levantamento de escritórios modelo, grupos de pesquisa e projetos de extensão em universidades federais das cinco regiões (mais os casos estaduais da USP e da UEMA e Institutos Federais); experiências internacionais nos Estados Unidos (Ann Arbor, Nova Iorque, Seattle) e no Canadá (Clearwater); entrevistas e questionários com docentes dos programas de residência da UFBA e da USP.",
+ "achados_quantitativos": [
+  {
+   "claim": "Em 2019, apenas duas universidades federais brasileiras — a UFBA e a USP — mantinham programa de pós-graduação em formato de residência com foco na assistência social.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0010",
+   "pagina": 11,
+   "valor": "duas",
+   "variavel": "universidades federais com programa de residência",
+   "unidade_de_medida": "universidades",
+   "denominador": null,
+   "denominador_literal": "No Brasil, atualmente, apenas duas universidades federais implantaram programas de pós-graduação de residência com foco na assistência social, a Universidade Federal da Bahia – UFBA – e a Universidade de São Paulo – USP."
+  },
+  {
+   "claim": "Segundo dados da União Internacional dos Arquitetos (UIA) e do Conselho de Arquitetura e Urbanismo (CAU), os arquitetos atendiam 16% da população brasileira.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0020",
+   "pagina": 20,
+   "valor": "16",
+   "variavel": "população atendida por arquitetos",
+   "unidade_de_medida": "%",
+   "denominador": "população brasileira",
+   "denominador_literal": "Segundo dados da União Internacional dos Arquitetos – UIA e do CAU os arquitetos trabalham para 16% da população no Brasil (CAU/BR: Conselho de Atualmente, a atuação das assistências técnicas no Brasil é regulamentada pela Lei Nº 11.888 de 2008, e teve como fundamento a previsão jurídica no Estatuto"
+  },
+  {
+   "claim": "O cortiço Cabeça de Porco, no Rio de Janeiro, abrigava cerca de duas mil pessoas quando foi demolido em 1893.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0074",
+   "pagina": 47,
+   "valor": "duas mil",
+   "variavel": "moradores do cortiço Cabeça de Porco",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "Esses três momentos se caracterizam por representar a parcialidade das medidas dos governos da época, construindo o discurso ideológico de acordo com as intenções das elites O primeiro grande momento se deu com a demolição do cortiço ‘Cabeça de Porco’, o maior cortiço do Rio de Janeiro, em 1893, que"
+  },
+  {
+   "claim": "Das mais de 1300 casas projetadas para as vilas operárias de Marechal Hermes (1910-1914), apenas 165 unidades habitacionais foram efetivamente construídas.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0085",
+   "pagina": 53,
+   "valor": "165",
+   "variavel": "unidades habitacionais construídas em Marechal Hermes",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": "1300 unidades previstas",
+   "denominador_literal": "Independente da origem precisa da ação política e planejada voltada para a habitação, percebe-se o esforço público no sentido de intervir na produção de habitação, Bonduki e Koury, em sua obra “Os pioneiros da habitação social” (BONDUKI e KOURY, 2014) destaca a importante decisão do governo do Marec"
+  },
+  {
+   "claim": "O Instituto de Aposentadorias e Pensões dos Industriários (IAPI) projetou e edificou cerca de 24 mil unidades habitacionais entre 1936 e 1966.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0086",
+   "pagina": 54,
+   "valor": "24 mil",
+   "variavel": "unidades habitacionais produzidas pelo IAPI",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "Apesar de não ter sido criado exclusivamente para a produção habitacional, o IAPI projetou e edificou a maior parte das habitações populares do período de 1936 até 1966, com cerca de 24 mil unidades, de acordo com Bonduki e Koury (2014)."
+  },
+  {
+   "claim": "Os mutirões Tânia Maria e Cinco de Dezembro, em Suzano (SP), foram dimensionados para atender 144 famílias de baixa renda.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0105",
+   "pagina": 62,
+   "valor": "144",
+   "variavel": "famílias atendidas nos mutirões de Suzano",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Como no caso dos mutirões Tânia Maria e Cinco de Dezembro em Suzano, interior de São Paulo, financiado pela Caixa Econômica Federal por meio do objetivando atender a 144 famílias de baixa renda."
+  },
+  {
+   "claim": "A Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB-DF) implantou 10 postos de atendimento de assistência técnica nas periferias do DF.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0111",
+   "pagina": 65,
+   "valor": "10",
+   "variavel": "postos de atendimento da CODHAB",
+   "unidade_de_medida": "postos",
+   "denominador": null,
+   "denominador_literal": "Em Brasília, a Companhia de Desenvolvimento Habitacional de Distrito Federal – CODHAB-DF – implantou 10 postos de atendimento de assistência técnica nas periferias (FRAGA, 2018)."
+  },
+  {
+   "claim": "Dos 52 escritórios modelo de arquitetura e urbanismo (EMAU) localizados no mapa da Federação Nacional de Estudantes de Arquitetura e Urbanismo (FENEA), apenas 32 estavam ativos.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0130",
+   "pagina": 73,
+   "valor": "52",
+   "variavel": "escritórios modelos (EMAU) mapeados pela FENEA",
+   "unidade_de_medida": "escritórios",
+   "denominador": null,
+   "denominador_literal": "Dos 52 EMAU`s localizados no mapa, apenas 32 estão ativos, e ainda 21 são vinculados No Norte, observa-se a falta de escritórios modelos em atividade."
+  },
+  {
+   "claim": "Do total de escritórios modelo mapeados pela FENEA, 32 estavam em atividade na data da pesquisa.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0130",
+   "pagina": 73,
+   "valor": "32",
+   "variavel": "escritórios modelos ativos no país",
+   "unidade_de_medida": "escritórios",
+   "denominador": "52 mapeados",
+   "denominador_literal": "Dos 52 EMAU`s localizados no mapa, apenas 32 estão ativos, e ainda 21 são vinculados No Norte, observa-se a falta de escritórios modelos em atividade."
+  },
+  {
+   "claim": "A Região Sudeste concentrava 6 escritórios modelo em atividade.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0131",
+   "pagina": 73,
+   "valor": "6",
+   "variavel": "escritórios modelos ativos no Sudeste",
+   "unidade_de_medida": "escritórios",
+   "denominador": null,
+   "denominador_literal": "No Sudeste há uma intensa trabalho, com 6 escritórios em atividade."
+  },
+  {
+   "claim": "A Região Sul contava com a atuação de 5 escritórios modelo.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0133",
+   "pagina": 74,
+   "valor": "5",
+   "variavel": "escritórios modelos na Região Sul",
+   "unidade_de_medida": "escritórios",
+   "denominador": null,
+   "denominador_literal": "A Região Sul conta com a atuação de 5 escritórios modelos: o EMAU CAIS na UTFPR, o EMAU AMA na UFSC, o EMAU PERSPECTIVA na UFSM, o EMAU JOÃO DE BARRO na UFPel, e o Coletivo Varanda – Ateliê Colaborativo de Ressalta-se a importância dos escritórios modelos na atuação como extensão universitária."
+  },
+  {
+   "claim": "A Região Norte possuía, segundo a FENEA, 26 instituições de ensino de arquitetura e urbanismo.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0134",
+   "pagina": 75,
+   "valor": "26",
+   "variavel": "instituições de ensino de arquitetura na Região Norte",
+   "unidade_de_medida": "instituições",
+   "denominador": null,
+   "denominador_literal": "De acordo com dados da Federação Nacional de Estudantes de Arquitetura e Urbanismo do Brasil – FENEA – a região Norte possui ao todo 26 instituições de"
+  },
+  {
+   "claim": "Do universo de instituições da Região Norte, a pesquisa analisou 8 universidades federais.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0135",
+   "pagina": 76,
+   "valor": "8",
+   "variavel": "universidades federais analisadas na Região Norte",
+   "unidade_de_medida": "instituições",
+   "denominador": null,
+   "denominador_literal": "Devido ao escopo desta dissertação, serão consideradas apenas as Universidades Federais, assim, serão analisadas 8 instituições de ensino da Relacionando o Mapa dos Escritórios Modelos no Brasil à Tabela 1 podemos perceber no Mapa a existência de dois escritórios que não foram considerados na tabula"
+  },
+  {
+   "claim": "No Amapá havia 1 núcleo de assistência técnica universitária para cada 837.454 habitantes — a única unidade da Federação do Norte que não zerou o índice.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0138",
+   "pagina": 77,
+   "valor": "837.454",
+   "variavel": "habitantes por núcleo de AT no Amapá",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "O único estado que não zerou o índice no levantamento realizado, com a assistência técnica no âmbito universitário, foi o Amapá, com a razão de 1 AT por 837.454 habitantes, com o índice em 1,194, o que representa o maior Por isso, a situação da região norte merece atenção por parte do governo federa"
+  },
+  {
+   "claim": "O índice de assistência técnica do Amapá foi de 1,194 núcleos por milhão de habitantes, o maior da Região Norte.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0138",
+   "pagina": 77,
+   "valor": "1,194",
+   "variavel": "índice de AT do Amapá",
+   "unidade_de_medida": "núcleos por milhão de habitantes",
+   "denominador": null,
+   "denominador_literal": "O único estado que não zerou o índice no levantamento realizado, com a assistência técnica no âmbito universitário, foi o Amapá, com a razão de 1 AT por 837.454 habitantes, com o índice em 1,194, o que representa o maior Por isso, a situação da região norte merece atenção por parte do governo federa"
+  },
+  {
+   "claim": "A Região Nordeste tinha 15 universidades federais na data da pesquisa.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0139",
+   "pagina": 80,
+   "valor": "15",
+   "variavel": "universidades federais no Nordeste",
+   "unidade_de_medida": "universidades",
+   "denominador": null,
+   "denominador_literal": "De acordo com a pesquisa realizada, existem atualmente 15 Universidades Federais na Região Nordeste, das quais cinco não possuem curso de graduação em Arquitetura e Urbanismo: a Universidade Federal do Cariri (UFCA, 2019), no Ceará, a Universidade da Integração Internacional da Lusofonia Afro-Brasil"
+  },
+  {
+   "claim": "A FENEA mapeou 49 escolas de arquitetura e urbanismo nos nove estados do Nordeste.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0141",
+   "pagina": 81,
+   "valor": "49",
+   "variavel": "escolas de arquitetura e urbanismo no Nordeste",
+   "unidade_de_medida": "escolas",
+   "denominador": null,
+   "denominador_literal": "Seguindo a análise na região Nordeste, o FENEA mapeou 49 escolas de Arquitetura e Urbanismo nos nove estados da região, de acordo com a Figura abaixo."
+  },
+  {
+   "claim": "O Grupo de Estudos em Reforma Agrária e Habitat (GERAH), da UFRN, já havia realizado mais de 20 experiências de assessoria rural.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0151",
+   "pagina": 87,
+   "valor": "20",
+   "variavel": "experiências de assessoria rural do GERAH",
+   "unidade_de_medida": "experiências",
+   "denominador": null,
+   "denominador_literal": "(PPGAU, 2018)."
+  },
+  {
+   "claim": "A Bahia, com mais de 14 milhões de habitantes, contava com apenas uma nucleação de assistência técnica universitária, a UFBA.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0155",
+   "pagina": 90,
+   "valor": "14 milhões",
+   "variavel": "população da Bahia por nucleação de AT",
+   "unidade_de_medida": "habitantes",
+   "denominador": "1 nucleação",
+   "denominador_literal": "Analisando a relação núcleo de AT por habitante, a situação mais extrema é a Bahia, com mais de 14 milhões de habitantes no estado e apenas uma nucleação de AT, a UFBA."
+  },
+  {
+   "claim": "A Região Centro-Oeste era a menor do país em número de universidades federais: 5 ao todo.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0156",
+   "pagina": 93,
+   "valor": "5",
+   "variavel": "universidades federais no Centro-Oeste",
+   "unidade_de_medida": "universidades",
+   "denominador": null,
+   "denominador_literal": "A região Centro-Oeste é a menor região brasileira em número de universidades federais, ao todos são 5."
+  },
+  {
+   "claim": "No Mato Grosso do Sul havia 1 núcleo de assistência técnica para cada 2.763.404 habitantes, a melhor razão da Região Centro-Oeste.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0167",
+   "pagina": 97,
+   "valor": "2.763.404",
+   "variavel": "habitantes por núcleo de AT no Mato Grosso do Sul",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Com relação ao fator AT por habitantes, temos no Mato Grosso do Sul a maior razão com 1 AT para 2.763.404 habitantes."
+  },
+  {
+   "claim": "Em Goiás havia apenas 1 núcleo de assistência técnica para cada 6.972.020 habitantes, a pior razão da Região Centro-Oeste.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0167",
+   "pagina": 97,
+   "valor": "6.972.020",
+   "variavel": "habitantes por núcleo de AT em Goiás",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Por último temos o Estado de Goiás com apenas 1 núcleo AT para 6.972.020 habitantes, o que indica um número maior de pessoas fora do alcance da assistência técnica em arquitetura e urbanismo."
+  },
+  {
+   "claim": "O índice geral da Região Centro-Oeste foi de 0,247 nucleações de assistência técnica por milhão de habitantes, o maior índice regional do país.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0168",
+   "pagina": 97,
+   "valor": "0,247",
+   "variavel": "índice regional de AT do Centro-Oeste",
+   "unidade_de_medida": "nucleações por milhão de habitantes",
+   "denominador": null,
+   "denominador_literal": "Com 0,247 nucleações de assistência técnica para cada um milhão de habitantes."
+  },
+  {
+   "claim": "O índice da Região Sudeste foi de 0,090, um dos mais baixos do país, em razão do índice zero de São Paulo no recorte federal.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0182",
+   "pagina": 107,
+   "valor": "0,090",
+   "variavel": "índice de AT da Região Sudeste",
+   "unidade_de_medida": "núcleos por milhão de habitantes",
+   "denominador": null,
+   "denominador_literal": "A região Sudeste apresentou um índice baixo, 0,090."
+  },
+  {
+   "claim": "A Região Sul contava com 11 universidades federais.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0184",
+   "pagina": 110,
+   "valor": "11",
+   "variavel": "universidades federais na Região Sul",
+   "unidade_de_medida": "universidades",
+   "denominador": null,
+   "denominador_literal": "A região Sul conta com 11 universidade federais."
+  },
+  {
+   "claim": "A Região Sul tinha 4 núcleos de assistência técnica no âmbito da extensão universitária federal.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0184",
+   "pagina": 110,
+   "valor": "4",
+   "variavel": "núcleos de AT na Região Sul",
+   "unidade_de_medida": "núcleos",
+   "denominador": null,
+   "denominador_literal": "E um total de 4 núcleos de assistência técnica no contexto da extensão universitária."
+  },
+  {
+   "claim": "O índice calculado para a Região Sul foi de 0,133 núcleos de assistência técnica por milhão de habitantes.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0191",
+   "pagina": 114,
+   "valor": "0,133",
+   "variavel": "índice de AT da Região Sul",
+   "unidade_de_medida": "núcleos por milhão de habitantes",
+   "denominador": null,
+   "denominador_literal": "A tabela abaixo apresenta o índice calculado para a região Sul foi de 0,133, ficando atrás da região Centro-Oeste e da região Nordeste."
+  },
+  {
+   "claim": "A Região Norte apresentou o menor índice do país, 0,005 núcleos de assistência técnica por milhão de habitantes.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0194",
+   "pagina": 116,
+   "valor": "0,005",
+   "variavel": "índice de AT da Região Norte",
+   "unidade_de_medida": "núcleos por milhão de habitantes",
+   "denominador": null,
+   "denominador_literal": "Por último a Região Norte, com 0,005, necessitando de maiores"
+  },
+  {
+   "claim": "A comunidade rural de Clearwater, em Manitoba (Canadá), tinha 68 moradores no período do projeto de extensão universitária.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0219",
+   "pagina": 130,
+   "valor": "68",
+   "variavel": "moradores da comunidade de Clearwater",
+   "unidade_de_medida": "moradores",
+   "denominador": null,
+   "denominador_literal": "Enfrentou sérios problemas de declínio populacional ao longo dos anos, e atualmente conta com um total de 68 moradores."
+  },
+  {
+   "claim": "Em seis anos de parceria em Clearwater, 8 edifícios foram desconstruídos e os materiais reaproveitados em 9 edifícios novos.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0222",
+   "pagina": 131,
+   "valor": "8",
+   "variavel": "edifícios desconstruídos em Clearwater",
+   "unidade_de_medida": "edifícios",
+   "denominador": "6 anos de parceria; 9 edifícios novos",
+   "denominador_literal": "Ao longo de 6 anos de parceria, 8 edifícios foram desconstruídos e os materiais foram reaproveitados em 9 edifícios novos para se adequarem às necessidades da comunidade."
+  },
+  {
+   "claim": "O projeto de extensão de Clearwater envolveu 84 estudantes que projetaram, construíram e prestaram assistência técnica à comunidade.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0223",
+   "pagina": 132,
+   "valor": "84",
+   "variavel": "estudantes participantes",
+   "unidade_de_medida": "estudantes",
+   "denominador": null,
+   "denominador_literal": "Entretanto, não foi possível identificar uma política concreta de incentivo a esse tipo de cooperação A experimentação contou com a participação de 84 estudantes que imaginaram, projetaram, construíram e prestaram assistência técnica à comunidade rural."
+  },
+  {
+   "claim": "A Residência em Arquitetura, Urbanismo e Engenharia (RAU+E) da UFBA já havia formado 73 arquitetos e urbanistas e atuado em 24 comunidades da Região Metropolitana de Salvador.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0238",
+   "pagina": 141,
+   "valor": "73",
+   "variavel": "arquitetos e urbanistas formados pela RAU+E/UFBA",
+   "unidade_de_medida": "profissionais",
+   "denominador": "24 comunidades",
+   "denominador_literal": "Ao todo, o curso já formou 73 arquitetos e urbanistas e atuou em 24 comunidade da Região Metropolitana de Salvador (CAU/BR, 2018)."
+  },
+  {
+   "claim": "Na primeira edição da RAU+E/UFBA foram formados 20 profissionais de graduações variadas, com 46 docentes envolvidos.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0242",
+   "pagina": 143,
+   "valor": "20",
+   "variavel": "profissionais formados na primeira edição da RAU+E",
+   "unidade_de_medida": "profissionais",
+   "denominador": "46 docentes",
+   "denominador_literal": "Essas metodologias são abordagens já difundidas Inicialmente, na primeira edição do curso, iniciada em outubro de 2013, e finalizada em fevereiro de 2015, a duração foi de 16 meses."
+  },
+  {
+   "claim": "A primeira versão do programa de especialização da USP, entre novembro de 2015 e novembro de 2016, teve 32 residentes.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0248",
+   "pagina": 146,
+   "valor": "32",
+   "variavel": "residentes na primeira versão do programa da USP",
+   "unidade_de_medida": "residentes",
+   "denominador": null,
+   "denominador_literal": "Assim, foi criada a Residência pioneira da USP, de modo a estabelecer bases para um programa permanente (LEME e A primeira versão do programa de especialização da USP foi realizada entre novembro de 2015 e novembro de 2016, e possuía 32 residentes, formados há"
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A obra registra divergência terminológica: em São Paulo adota-se 'assessoria técnica' porque 'assistência' carregaria tom assistencialista e caritativo, enquanto a legislação federal consagrou 'assistência técnica'.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0021",
+   "pagina": 21
+  },
+  {
+   "claim": "A CODHAB, como órgão da administração pública, está restrita a procedimentos burocráticos e não pode fazer a experimentação e a pesquisa próprias da universidade — o que não significa que um órgão seja mais relevante que o outro.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0023",
+   "pagina": 22
+  },
+  {
+   "claim": "A hipótese central é que o processo participativo é fundamental para a extensão universitária e para a residência acadêmica no âmbito da assistência técnica e contribui para a gestão democrática das cidades.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0028",
+   "pagina": 23
+  },
+  {
+   "claim": "A Residência da UFBA teve três edições — aprovadas/iniciadas em 2013, 2015 e 2017 —, sendo a primeira modalidade de especialização em assistência técnica no formato de residência.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0036",
+   "pagina": 27
+  },
+  {
+   "claim": "A dissertação propõe um Índice da Assistência Técnica por milhão de habitantes para cada estado brasileiro como forma de visualizar o cenário nacional.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0043",
+   "pagina": 30
+  },
+  {
+   "claim": "O estudo de caso escolhido é o modelo pioneiro da Residência em Arquitetura e Urbanismo + Engenharia (RAU+E) da UFBA, voltado à assistência técnica em habitação social e ao direito à cidade.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0046",
+   "pagina": 31
+  },
+  {
+   "claim": "O levantamento das nucleações de assistência técnica nas universidades federais foi feito de forma inédita usando as próprias universidades como fonte primária, complementadas por notícias locais, porque muitos grupos não divulgam sistematicamente suas atividades.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0058",
+   "pagina": 35
+  },
+  {
+   "claim": "O Programa de Assistência Técnica à Moradia Econômica (ATME), criado em 1976 no Rio Grande do Sul, é apresentado como embrião da Lei 11.888/2008.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0091",
+   "pagina": 57
+  },
+  {
+   "claim": "Segundo Maricato, na década de 1980 quase não houve investimento público em habitação social e a população das favelas praticamente triplicou em relação à população urbana.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0091",
+   "pagina": 57
+  },
+  {
+   "claim": "A obra adverte que os níveis de participação podem ser usados pelo poder público para gerar consenso passivo e deslegitimar o conflito social.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0100",
+   "pagina": 61
+  },
+  {
+   "claim": "A literatura sobre mutirões é dividida: Oliveira critica a transferência da produção habitacional ao próprio morador, e Ferro defende o mutirão por seu efeito na horizontalização das hierarquias e no respeito às condições de cada comunidade.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0103",
+   "pagina": 61
+  },
+  {
+   "claim": "A obra avalia que a fundamentação legal brasileira da assistência técnica é uma das mais evoluídas do mundo, mas que ainda há muito a avançar na prática junto às comunidades.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0113",
+   "pagina": 65
+  },
+  {
+   "claim": "A Lei da Assistência Técnica é considerada uma das mais avançadas do mundo, embora países como Portugal, com grande demanda social, não tenham legislação equivalente.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0118",
+   "pagina": 68
+  },
+  {
+   "claim": "A UFBA é apresentada como referência nacional na área de assistência técnica, enquanto a UNILAB ainda não tinha curso de arquitetura e urbanismo.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0143",
+   "pagina": 82
+  },
+  {
+   "claim": "O GERAH/UFRN trabalha com assessoria ao MST em planejamento, projeto e gestão de assentamentos, apoiado na pedagogia de Paulo Freire e na pesquisa-ação.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0151",
+   "pagina": 87
+  },
+  {
+   "claim": "A Região Sul é avaliada como uma das melhores do país em assistência técnica universitária, e o método em dez etapas da UFPel é destacado como caso icônico — mas a obra ressalva que ter metodologia definida não garante qualidade da intervenção nem bom nível de participação.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0190",
+   "pagina": 114
+  },
+  {
+   "claim": "O escritório SOLAR (UEMA) concluiu que o processo participativo não é linear e pode exigir repetição de etapas, após dificuldades com intervenções drásticas e mudanças recorrentes no programa de necessidades.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0201",
+   "pagina": 119
+  },
+  {
+   "claim": "Na CCDR de Nova Iorque, mais de 30 anos de atuação comunitária não permitiam implementar os trabalhos; isso só mudou nos anos 2000, com a integração do service-learning à proposta pedagógica.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0217",
+   "pagina": 128
+  },
+  {
+   "claim": "A obra aponta 'fadiga participativa' como risco de parcerias de longa duração e alerta que nem sempre a comunidade contribuirá com os trabalhos.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0228",
+   "pagina": 135
+  },
+  {
+   "claim": "As residências da UFBA e da USP têm objetivos distintos — a UFBA foca o fortalecimento de programas municipais e a criação de rede nacional e internacional; a USP, a formação de profissionais para formulação e revisão de políticas urbanas —, mas ambas prestam assistência técnica a famílias de baixa renda.",
+   "unidade_id": "leal-2019-assistencia-tecnica:u0259",
+   "pagina": 153
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A obra declara ter desconsiderado os três anos anteriores a 2019 (2016-2019) por falta de distanciamento temporal para analisar a política habitacional.",
+  "A obra afirma não pretender esgotar as discussões sobre assistência técnica, extensão e residência, mas colaborar com o campo e incentivar a divulgação.",
+  "A seção internacional não pretende esgotar as experiências de assistência técnica no exterior, apenas mostrar que existem ações voluntárias em contexto universitário.",
+  "O índice proposto contabiliza apenas núcleos vinculados a universidades federais; USP e UEMA foram tratadas como exceções em seção à parte.",
+  "A obra reconhece que em muitos casos não foi possível identificar a metodologia, os métodos ou as técnicas de participação utilizados pelos grupos.",
+  "A obra ressalva que a existência de metodologia definida não garante a qualidade da intervenção nem um bom nível de participação comunitária.",
+  "O texto ficou com lacunas editoriais, como o número de Regiões Administrativas do DF atendidas pelos postos da CODHAB grafado como 'XX'."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que 'apenas duas universidades federais têm residência' como retrato atual: o dado é de 2019 e a própria obra menciona a futura Residência Multiprofissional da UnB.",
+  "Não se pode tratar os índices regionais como medida de cobertura ou de qualidade do atendimento: eles medem somente núcleos ligados a universidades federais e excluem USP, UEMA e redes estaduais.",
+  "Não se pode citar os índices regionais como um conjunto internamente consistente: a obra registra Sudeste com 0,090 (u0182) e 0,009 (u0194), e Sul com 0,133 (u0191) e 0,167 (u0194), sem reconciliar os valores.",
+  "Não se pode atribuir à autora a medição do déficit habitacional brasileiro (9,0% em 2014 e 9,3% em 2015): o número é da Fundação João Pinheiro, apenas citado, e a unidade correspondente foi excluída pelo motor por não medir o que o parágrafo afirma.",
+  "Não se pode apresentar a Lei 11.888/2008 como efetivada no território nacional: a obra afirma que ela ainda não é realidade em boa parte do Brasil e que o estágio atual está longe do ideal.",
+  "Não se pode generalizar os resultados de Clearwater, Ann Arbor, Nova Iorque ou Seattle para o Brasil: são experiências de extensão universitária sem política nacional de assistência técnica, em contexto institucional distinto.",
+  "Não se pode usar os 16% de população atendida por arquitetos como medição produzida pela pesquisa: é dado de terceiro (UIA e CAU/BR) reproduzido pela autora.",
+  "Não se pode concluir que a assistência técnica brasileira alcança escala compatível com o déficit: a própria obra diz que as ações são pontuais e precisam de volume de produção maior."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "A obra trata diretamente da assistência técnica pública e gratuita para habitação de interesse social (Lei 11.888/2008) e de duas de suas formas legais — extensão universitária e residência acadêmica —, avaliando o processo participativo como método de projeto em comunidades de baixa renda. Não é ATER: a assessoria rural aparece apenas no caso do GERAH/MST (u0151), como contraponto dentro de um estudo de base urbana."
+ }
 }

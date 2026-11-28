@@ -1,542 +1,581 @@
 {
-  "obra": "barroso-2025-assessoria-tecnica",
-  "titulo": "Objetividade e subjetividade no trabalho social: os profissionais de arquitetura nas Assessorias e Assistência Técnica para Habitação de Interesse Social (ATHIS), em São Luís (MA)",
-  "autoria": "Barroso, Fernanda Joyce Ferreira",
-  "ano": 2025,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Políticas Públicas, Universidade Federal do Maranhão (UFMA) — linha de pesquisa 'Estado, Questão Urbana e Políticas Públicas'",
-  "doi_ou_url": null,
-  "tese": "O trabalho social dos arquitetos e arquitetas em ATHIS, em São Luís, realiza-se sob condições objetivas adversas — precarização do trabalho, ausência de política municipal e de apoio institucional — e se sustenta sobretudo pela dimensão subjetiva: o engajamento ético-político dos próprios profissionais.",
-  "objetivo": "Analisar o trabalho social dos arquitetos e arquitetas nas Assessorias e Assistência Técnica para Habitação de Interesse Social (ATHIS, o direito de famílias de baixa renda à assistência técnica gratuita criado pela Lei Federal 11.888/2008), com base em experiências concretas em São Luís do Maranhão, articulando as dimensões objetivas e subjetivas da prática profissional à centralidade da categoria trabalho.",
-  "metodo": "Pesquisa qualitativa ancorada no materialismo histórico-dialético, com revisão bibliográfica e documental, análise das grades curriculares dos quatro cursos de Arquitetura e Urbanismo de São Luís e levantamento de dados secundários (Fundação João Pinheiro, IBGE, CAU/BR, CAGED, SECID/MA). A parte empírica são entrevistas semiestruturadas com sete arquitetos e arquitetas autônomos que atuam com ATHIS na capital, selecionados por conveniência e identificados como P1 a P7; as entrevistas duraram em média uma hora e meia. A análise busca superar a aparência singular dos relatos em direção às determinações da totalidade social.",
-  "corpus_da_obra": "Sete entrevistas semiestruturadas com profissionais de arquitetura que atuam em assessorias e assistência técnica em São Luís; as grades curriculares de UEMA, UNDB, UNICEUMA e Faculdade Anhanguera; documentos e registros do CAU/MA sobre ações em ATHIS entre 2018 e 2024; o Portal Observatório ATHIS do CAU/BR; dados do Censo CAU/BR 2020, do CAGED (2021-2024), da Fundação João Pinheiro e do IBGE (Censo 2022) sobre déficit e inadequação habitacional no Maranhão; e os marcos legais (Lei Federal 11.888/2008, Lei estadual 10.506/2016 do Cheque Minha Casa, Projeto de Lei municipal 209/2023).",
-  "achados_quantitativos": [
-    {
-      "claim": "O Maranhão tinha mais de 3 mil arquitetos e urbanistas atuando com projetos de obras e reformas, segundo o Conselho de Arquitetura e Urbanismo do estado (CAU/MA, 2024).",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0031",
-      "pagina": 18,
-      "valor": "mais de 3 mil",
-      "variavel": "arquitetos e urbanistas atuantes no Maranhão",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "O Brasil tinha mais de 800 mil organizações sem fins lucrativos (o chamado 'terceiro setor') em 2021, segundo o Mapa das Organizações da Sociedade Civil do Ipea.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0063",
-      "pagina": 29,
-      "valor": "mais de 800 mil",
-      "variavel": "organizações da sociedade civil sem fins lucrativos no Brasil",
-      "unidade_de_medida": "organizações",
-      "denominador": null
-    },
-    {
-      "claim": "São Luís tinha quatro cursos de Arquitetura e Urbanismo em funcionamento: UEMA, Faculdade Anhanguera, UNDB e UNICEUMA.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0177",
-      "pagina": 62,
-      "valor": "4 (quatro)",
-      "variavel": "cursos de Arquitetura e Urbanismo em São Luís",
-      "unidade_de_medida": "cursos",
-      "denominador": null
-    },
-    {
-      "claim": "O Parecer CNE/CES nº 454/2024, que reviu as diretrizes curriculares do curso, elevou a proporção máxima de 1 docente para cada 15 alunos para 1 docente para cada 25 alunos nas disciplinas práticas de projeto.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0181",
-      "pagina": 63,
-      "valor": "1 (um) docente a cada 25 (vinte e cinco) discentes",
-      "variavel": "proporção discentes por docente em disciplinas práticas",
-      "unidade_de_medida": "discentes por docente",
-      "denominador": null
-    },
-    {
-      "claim": "Na grade do UNICEUMA, das 49 disciplinas ofertadas apenas 5 tinham caráter político-intelectual voltado à sociedade; as demais tratavam de teoria e prática de projetos.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0183",
-      "pagina": 64,
-      "valor": "5 (cinco)",
-      "variavel": "disciplinas com caráter político-intelectual na grade do UNICEUMA",
-      "unidade_de_medida": "disciplinas",
-      "denominador": "49 disciplinas ofertadas na UNICEUMA"
-    },
-    {
-      "claim": "O Brasil ofertava 74 cursos de Arquitetura e Urbanismo em 66 instituições públicas, com vagas anuais entre 30 e 240 por curso.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0195",
-      "pagina": 69,
-      "valor": "74 cursos",
-      "variavel": "cursos de Arquitetura e Urbanismo em instituições públicas",
-      "unidade_de_medida": "cursos",
-      "denominador": null
-    },
-    {
-      "claim": "O país tinha 234.968 arquitetos e urbanistas ativos em 2025, segundo o CAU/BR.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0196",
-      "pagina": 69,
-      "valor": "234.968",
-      "variavel": "arquitetos e urbanistas ativos no país",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2023 havia 218 mil profissionais formados em Arquitetura no Brasil, segundo o CAU/BR.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0197",
-      "pagina": 70,
-      "valor": "218 mil",
-      "variavel": "profissionais formados em Arquitetura",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "Mais de 53% dos arquitetos e urbanistas do Maranhão recebiam até três salários mínimos, segundo o II Censo das Arquitetas e Arquitetos e Urbanistas do Brasil (CAU/BR, 2020).",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0199",
-      "pagina": 70,
-      "valor": "mais de 53%",
-      "variavel": "profissionais do Maranhão com renda de até três salários mínimos",
-      "unidade_de_medida": "%",
-      "denominador": "profissionais de arquitetura e urbanismo do Maranhão"
-    },
-    {
-      "claim": "Ainda segundo o Censo do CAU/BR (2020), 35% dos profissionais trabalhavam mais de 40 horas semanais e 23% entre 30 e 40 horas, jornada acima do piso legal da categoria.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0199",
-      "pagina": 70,
-      "valor": "35%",
-      "variavel": "profissionais com jornada acima de 40 horas semanais",
-      "unidade_de_medida": "%",
-      "denominador": "profissionais entrevistados no Censo CAU/BR 2020"
-    },
-    {
-      "claim": "Em 2021 o mercado formal da arquitetura teve saldo positivo de 664 contratações no Brasil, recuperação que não se sustentou nos anos seguintes.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0205",
-      "pagina": 73,
-      "valor": "664",
-      "variavel": "saldo de contratações de arquitetos e urbanistas em 2021",
-      "unidade_de_medida": "contratações",
-      "denominador": null
-    },
-    {
-      "claim": "Entre 41.897 entrevistados do Censo CAU/BR (2020), 51% declararam que a principal fonte de renda vinha do trabalho autônomo.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0211",
-      "pagina": 75,
-      "valor": "51%",
-      "variavel": "profissionais com renda principal do trabalho autônomo",
-      "unidade_de_medida": "%",
-      "denominador": "41.897 entrevistados do Censo CAU/BR 2020"
-    },
-    {
-      "claim": "O cargo de 'Urbanista' tinha menos de 35 vagas abertas por ano em todo o país no mercado formal (CAGED, 2024).",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0216",
-      "pagina": 77,
-      "valor": "menos de 35 vagas",
-      "variavel": "vagas anuais para o cargo de urbanista",
-      "unidade_de_medida": "vagas",
-      "denominador": null
-    },
-    {
-      "claim": "Entre 2012 e 2023 o CAU/BR realizou 77 ações por editais de patrocínio em ATHIS, com investimento de mais de 33 milhões de reais.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0241",
-      "pagina": 85,
-      "valor": "77 ações",
-      "variavel": "ações de patrocínio em ATHIS",
-      "unidade_de_medida": "ações",
-      "denominador": null
-    },
-    {
-      "claim": "Apesar desse volume de recursos, apenas 11 responsáveis técnicos foram registrados como envolvidos na execução das ações de ATHIS.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0241",
-      "pagina": 85,
-      "valor": "11",
-      "variavel": "responsáveis técnicos registrados nas ações de ATHIS",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "Um levantamento nacional de 2019 identificou apenas 183 agentes profissionais atuando com ATHIS em todo o Brasil; 54% representavam organizações e 46% eram profissionais independentes.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0242",
-      "pagina": 86,
-      "valor": "183",
-      "variavel": "agentes profissionais atuando com ATHIS no Brasil",
-      "unidade_de_medida": "agentes",
-      "denominador": null
-    },
-    {
-      "claim": "O plano de ação do CAU/BR para 2025 previa destinar no mínimo 3% da receita anual de arrecadação (RAL) a projetos estratégicos de ATHIS.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0261",
-      "pagina": 93,
-      "valor": "3%",
-      "variavel": "recursos do CAU/BR destinados a projetos de ATHIS",
-      "unidade_de_medida": "%",
-      "denominador": "receita anual de arrecadação (RAL) do CAU/BR"
-    },
-    {
-      "claim": "A faixa de renda de zero a três salários mínimos, onde se concentrava o déficit, recebia 32% dos investimentos públicos em habitação em 2002 e passou a 77% em 2007, recuando a 64% em 2008 e 2009.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0282",
-      "pagina": 101,
-      "valor": "77%",
-      "variavel": "investimento público em habitação destinado à faixa de zero a três salários mínimos em 2007",
-      "unidade_de_medida": "%",
-      "denominador": "investimentos públicos em habitação"
-    },
-    {
-      "claim": "Apenas 12% dos municípios brasileiros possuíam estruturas adequadas para implementar a ATHIS, segundo o CAU/BR (2021).",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0290",
-      "pagina": 104,
-      "valor": "12%",
-      "variavel": "municípios com estrutura adequada para implementar a ATHIS",
-      "unidade_de_medida": "%",
-      "denominador": "municípios brasileiros"
-    },
-    {
-      "claim": "No Maranhão foram registradas apenas 56 RRTs (Registros de Responsabilidade Técnica) do tipo social entre 2019 e 2023.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0290",
-      "pagina": 104,
-      "valor": "56",
-      "variavel": "RRTs sociais registradas no Maranhão",
-      "unidade_de_medida": "RRTs",
-      "denominador": null
-    },
-    {
-      "claim": "O benefício do programa estadual Cheque Minha Casa era de R$ 5 mil por família, pago em duas parcelas de R$ 2,5 mil.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0292",
-      "pagina": 104,
-      "valor": "R$ 5 mil",
-      "variavel": "valor do benefício por família no Cheque Minha Casa",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "No Cheque Minha Casa do Centro Histórico de São Luís foram entregues trezentos cheques às famílias, com assistência técnica da SECID em parceria com a UEMA, a partir de setembro de 2019.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0293",
-      "pagina": 105,
-      "valor": "trezentos",
-      "variavel": "cheques entregues no Cheque Minha Casa do Centro Histórico de São Luís",
-      "unidade_de_medida": "cheques",
-      "denominador": null
-    },
-    {
-      "claim": "A precariedade da infraestrutura urbana respondia por 65,2% do déficit habitacional do Maranhão, o equivalente a 990 mil domicílios (dados de 2022).",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0302",
-      "pagina": 108,
-      "valor": "990 mil",
-      "variavel": "domicílios com precariedade de infraestrutura urbana no Maranhão",
-      "unidade_de_medida": "domicílios",
-      "denominador": "déficit habitacional do Maranhão"
-    },
-    {
-      "claim": "As condições edilícias comprometiam a habitabilidade de aproximadamente 480 mil moradias no Maranhão, 31,6% do déficit estadual.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0303",
-      "pagina": 108,
-      "valor": "480 mil",
-      "variavel": "moradias com inadequação edilícia no Maranhão",
-      "unidade_de_medida": "moradias",
-      "denominador": "déficit habitacional do Maranhão"
-    },
-    {
-      "claim": "O Maranhão concentrava mais de um quinto (21,1%) de toda a inadequação edilícia registrada no país.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0304",
-      "pagina": 109,
-      "valor": "21,1%",
-      "variavel": "participação do Maranhão na inadequação edilícia nacional",
-      "unidade_de_medida": "%",
-      "denominador": "inadequação edilícia nacional"
-    },
-    {
-      "claim": "A soma das deficiências de esgotamento sanitário (31,4%) e coleta de lixo (6,9%) indica que 38,3% das moradias com inadequação de infraestrutura enfrentavam riscos sanitários diretos.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0308",
-      "pagina": 110,
-      "valor": "38,3%",
-      "variavel": "moradias com inadequações de infraestrutura em risco sanitário",
-      "unidade_de_medida": "%",
-      "denominador": "moradias com inadequações de infraestrutura"
-    },
-    {
-      "claim": "A falta de espaço adequado de armazenamento doméstico representava 83% das inadequações edilícias, atingindo quase 400 mil domicílios.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0309",
-      "pagina": 111,
-      "valor": "quase 400 mil",
-      "variavel": "domicílios sem espaço adequado de armazenamento doméstico",
-      "unidade_de_medida": "domicílios",
-      "denominador": "inadequações edilícias no Maranhão"
-    },
-    {
-      "claim": "Mais da metade (55%) das famílias em domicílios inadequados no Maranhão tinha renda mensal de até três salários mínimos.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0311",
-      "pagina": 113,
-      "valor": "55%",
-      "variavel": "famílias afetadas com renda de até três salários mínimos",
-      "unidade_de_medida": "%",
-      "denominador": "famílias em domicílios inadequados no Maranhão"
-    },
-    {
-      "claim": "O estrato de renda de até três salários mínimos somava mais de 830 mil domicílios no Maranhão.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0312",
-      "pagina": 113,
-      "valor": "mais de 830 mil",
-      "variavel": "domicílios no estrato de renda de até três salários mínimos",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Entre as famílias em domicílios inadequados, 61% se autodeclararam brancas e 37% pretas ou pardas — dado que a autora trata como aparente paradoxo, atribuível a autodeclaração inconsistente ou distorção no acesso a políticas.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0313",
-      "pagina": 113,
-      "valor": "61%",
-      "variavel": "famílias em domicílios inadequados autodeclaradas brancas",
-      "unidade_de_medida": "%",
-      "denominador": "famílias em domicílios inadequados no Maranhão"
-    },
-    {
-      "claim": "Quarenta por cento dos domicílios inadequados no Maranhão eram chefiados por mulheres.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0313",
-      "pagina": 113,
-      "valor": "40%",
-      "variavel": "domicílios inadequados chefiados por mulheres",
-      "unidade_de_medida": "%",
-      "denominador": "domicílios inadequados no Maranhão"
-    },
-    {
-      "claim": "São Luís estava entre os 11 municípios do Maranhão que ainda não tinham política local de ATHIS, segundo relatório do IPPUR/Observatório das Metrópoles/CAU-RJ de 2019.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0317",
-      "pagina": 114,
-      "valor": "11",
-      "variavel": "municípios do Maranhão sem política local de ATHIS",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "Enquanto o Projeto de Lei nº 209/2023 não fosse implementado, São Luís seguiria sem cumprir a Lei Federal 11.888/2008, o que atingia aproximadamente 28.000 famílias de baixa renda (FJP, 2023).",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0318",
-      "pagina": 115,
-      "valor": "aproximadamente 28.000 famílias",
-      "variavel": "famílias de baixa renda sem assistência técnica em São Luís",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Desde 2017 o Cheque Minha Casa beneficiou cerca de 11,3 mil famílias em apenas seis municípios maranhenses.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0319",
-      "pagina": 116,
-      "valor": "11,3 mil",
-      "variavel": "famílias beneficiadas pelo Cheque Minha Casa",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Esse alcance correspondia a apenas 2,76% dos 217 municípios do Maranhão.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0319",
-      "pagina": 116,
-      "valor": "2,76%",
-      "variavel": "alcance do Cheque Minha Casa em relação aos municípios maranhenses",
-      "unidade_de_medida": "%",
-      "denominador": "217 municípios do Maranhão"
-    },
-    {
-      "claim": "Os Conselhos Estaduais de Arquitetura e Urbanismo devem destinar, desde deliberação de 2016, no mínimo 2% das receitas de arrecadação a ações estratégicas de ATHIS.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0335",
-      "pagina": 123,
-      "valor": "2%",
-      "variavel": "receita de arrecadação dos CAUs estaduais destinada à ATHIS",
-      "unidade_de_medida": "%",
-      "denominador": "receitas de arrecadação dos Conselhos Estaduais"
-    },
-    {
-      "claim": "Apenas dois municípios maranhenses (Caxias e São Luís) participaram das iniciativas de ATHIS promovidas pelo CAU/MA.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0341",
-      "pagina": 125,
-      "valor": "dois",
-      "variavel": "municípios maranhenses participantes das iniciativas de ATHIS",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "Dos sete profissionais entrevistados, apenas um cumpria carga horária de até 40 horas semanais.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0361",
-      "pagina": 134,
-      "valor": "apenas um",
-      "variavel": "participantes com jornada de até 40 horas semanais",
-      "unidade_de_medida": "participantes",
-      "denominador": "sete participantes entrevistados"
-    },
-    {
-      "claim": "Quarenta por cento dos arquitetos e urbanistas do Censo CAU/BR (2020) também declararam trabalhar mais de 40 horas por semana.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0362",
-      "pagina": 134,
-      "valor": "40%",
-      "variavel": "profissionais com jornada acima de 40 horas semanais",
-      "unidade_de_medida": "%",
-      "denominador": "profissionais entrevistados no Censo CAU/BR 2020"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "O trabalho social na arquitetura, em São Luís, é realizado de forma desvinculada da política municipal de habitação, por profissionais autônomos, grupos de assessoria e escritórios populares — e não por um programa público estruturado.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0008",
-      "pagina": 7
-    },
-    {
-      "claim": "A pesquisa toma o trabalho social em ATHIS como expressão simultaneamente objetiva (condições materiais e institucionais) e subjetiva (formação, motivações e experiências) do trabalho no capitalismo contemporâneo.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0015",
-      "pagina": 14
-    },
-    {
-      "claim": "O caso estudado é delimitado a São Luís do Maranhão, cujas condições singulares estruturam a prática profissional e os sentidos que os próprios arquitetos atribuem a ela.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0030",
-      "pagina": 18
-    },
-    {
-      "claim": "Os participantes foram selecionados por amostra de conveniência entre profissionais autônomos, identificados como P1 a P7 para preservar o sigilo.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0042",
-      "pagina": 21
-    },
-    {
-      "claim": "A autora afirma que o resultado da interpretação não foi generalizar, mas mostrar a relevância das singularidades dos relatos.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0045",
-      "pagina": 22
-    },
-    {
-      "claim": "A obra sustenta que a arquitetura atua mais para 'administrar a falta' do que para transformar as condições que geram a desigualdade, e que o trabalho social não pode se limitar a 'minimizar danos'.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0084",
-      "pagina": 35
-    },
-    {
-      "claim": "A Habitação de Interesse Social permanece à margem dos currículos nacionais de Arquitetura não só por omissão institucional, mas também pelo modo como a categoria e suas entidades trataram o tema, como conteúdo secundário e optativo.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0175",
-      "pagina": 62
-    },
-    {
-      "claim": "Nas grades curriculares analisadas, a maioria das disciplinas é voltada ao domínio técnico e às tipologias de projeto; as disciplinas de conteúdo social ficam quase sempre no campo do urbanismo, e as específicas sobre habitação popular são poucas.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0187",
-      "pagina": 66
-    },
-    {
-      "claim": "A vinculação do curso da UEMA ao Centro de Ciências Tecnológicas, e não ao de Ciências Sociais Aplicadas, tende a reforçar uma visão tecnicista e a reduzir o peso dos conteúdos sociais, históricos e políticos.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0191",
-      "pagina": 67
-    },
-    {
-      "claim": "A autora reconhece que os dados do CAGED não permitem identificar a atuação direta com trabalho social, o que impediu responder quantos profissionais trabalham formalmente com demandas sociais.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0209",
-      "pagina": 74
-    },
-    {
-      "claim": "O discurso sobre arquitetura social é 'bifronte': ora ressignifica a profissão como compromisso ético-político, ora apresenta o campo social como um mercado a ser ocupado por empreendedorismo social, esvaziando seu sentido político.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0222",
-      "pagina": 78
-    },
-    {
-      "claim": "Fora dos programas e instituições públicas, as condições de trabalho em ATHIS se aproximam do trabalho informal, sem contrato, garantia ou continuidade, reforçando a sensação de que esse trabalho 'não é trabalho'.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0225",
-      "pagina": 79
-    },
-    {
-      "claim": "No caso da assessoria Ambiente Arquitetura, havia separação entre os técnicos sociais e a 'assessoria técnica' de arquitetura, como se os primeiros não fizessem parte da assessoria — divisão que a equipe buscava desconstruir.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0237",
-      "pagina": 84
-    },
-    {
-      "claim": "A demanda por ATHIS em São Luís é evidenciada pelos domicílios precários, mas a política municipal se concentra na produção de unidades novas, deixando em segundo plano reforma, ampliação e requalificação das moradias existentes.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0298",
-      "pagina": 107
-    },
-    {
-      "claim": "Até junho de 2024 São Luís não tinha legislação própria que regulamentasse a ATHIS, e o município não constava do Sistema Nacional de Habitação de Interesse Social (SNHIS).",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0315",
-      "pagina": 113
-    },
-    {
-      "claim": "O Projeto de Lei nº 209/2023, de autoria do Coletivo Nós (PT) e com participação do IAB/MA, foi aprovado, mas até julho de 2025 não havia sido publicado no Diário Oficial, o que impedia a formalização de editais e convênios.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0322",
-      "pagina": 118
-    },
-    {
-      "claim": "No setor privado, as oportunidades em ATHIS vêm de grupos de assessoria e escritórios populares (como Nós Assessoria Técnica e Porta e Janela) e de ONGs como a União por Moradia Popular do Maranhão e o Instituto da Casa Maranhense.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0327",
-      "pagina": 120
-    },
-    {
-      "claim": "A atuação do CAU/MA em ATHIS entre 2018 e 2024 foi pontual e descontínua: nenhuma atividade envolveu editais de patrocínio e duas das seis ações tratavam a ATHIS como espaço de mercado e captação de clientes.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0338",
-      "pagina": 124
-    },
-    {
-      "claim": "O interesse dos entrevistados pela ATHIS não surge de repente: enraíza-se em experiências familiares, de formação, de extensão universitária e de convivência com movimentos de moradia, como o EMAU e o escritório Porta e Janela.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0348",
-      "pagina": 129
-    },
-    {
-      "claim": "Há um paradoxo central na prática: o trabalho é vivido como realização pessoal e contribuição social, mas atravessado por ausência de políticas estruturadas, desvalorização profissional e instabilidade financeira — 'meu sonho é trabalhar pra comunidade, mas tendo uma remuneração adequada'.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0359",
-      "pagina": 133
-    },
-    {
-      "claim": "A relação com os órgãos públicos é, por unanimidade entre os entrevistados, mínima e incipiente, e costuma partir da iniciativa dos próprios profissionais, que 'batem na porta' das prefeituras e secretarias.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0363",
-      "pagina": 134
-    },
-    {
-      "claim": "A atuação assume caráter pedagógico: os profissionais ensinam o poder público o que é ATHIS, num contexto em que o Estado é omisso na estruturação de políticas contínuas.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0366",
-      "pagina": 135
-    },
-    {
-      "claim": "Como não há suporte público, a prática se sustenta em recursos pessoais — 'a estrutura mesmo é eu, meu computador, meu celular, meu tablet' — e na coragem e persistência dos profissionais.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0373",
-      "pagina": 137
-    },
-    {
-      "claim": "Uma das entrevistadas financia o próprio espaço físico e o 'espaço geopolítico' de atuação, ou seja, paga para estar no território onde trabalha.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0374",
-      "pagina": 138
-    },
-    {
-      "claim": "A exigência de abrir CNPJ para participar de editais e parcerias impõe custos fixos incompatíveis com iniciativas autônomas, transferindo ao profissional a responsabilidade pela viabilidade econômica do trabalho social.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0377",
-      "pagina": 139
-    },
-    {
-      "claim": "Embora o CAU devesse destinar 2% da arrecadação à ATHIS, os recursos foram majoritariamente para palestras, workshops e eventos pontuais, com pouco efeito prático nos territórios.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0379",
-      "pagina": 140
-    },
-    {
-      "claim": "O debate sobre moradia digna e sobre a própria Lei de ATHIS permanece confinado aos espaços universitários, o que impede que a informação chegue às populações que precisam conhecer seus direitos.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0382",
-      "pagina": 142
-    },
-    {
-      "claim": "O engajamento político dos entrevistados não passa necessariamente pela militância tradicional: vários constroem práticas políticas no cotidiano profissional sem se reconhecerem como militantes, como a entrevistada que se define 'consciente do meu lugar no mundo, enquanto mulher preta'.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0386",
-      "pagina": 144
-    },
-    {
-      "claim": "O trabalho social em HIS é uma área de condições objetivas frágeis — falta de políticas estruturadas, financiamento precário, pouca institucionalização e escasso apoio —, executada de forma predominantemente informal, instável, fragmentada e pontual.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0394",
-      "pagina": 149
-    },
-    {
-      "claim": "O conselho de categoria apresenta indicações tecnicistas e conservadoras, distanciando-se institucionalmente das assessorias técnicas e das pautas sociais no Maranhão.",
-      "unidade_id": "barroso-2025-assessoria-tecnica:u0396",
-      "pagina": 150
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A amostra é de conveniência, com sete profissionais autônomos de uma única cidade; a autora afirma que o objetivo não foi generalizar, mas expor a relevância das singularidades dos relatos (u0042, p.21; u0045, p.22).",
-    "Havia pouca literatura recente que articulasse trabalho, relação sujeito-objeto e objetividade/subjetividade, o que levou ao recurso a autores clássicos (Marx, Lukács, Antunes) (u0045, p.22).",
-    "As entrevistas exigiam cerca de uma hora e meia de cada participante, e conciliar agendas foi um dos principais entraves do campo (u0046, p.22).",
-    "Os dados do CAGED não permitem identificar a atuação direta com trabalho social, de modo que não foi possível medir quantos profissionais atuam formalmente com demandas sociais (u0209, p.74).",
-    "Os números de déficit e inadequação habitacional são secundários (Fundação João Pinheiro, IBGE), não levantamento primário da pesquisa (u0302, p.108; u0303, p.108).",
-    "O número de 56 RRTs sociais não equivale a 56 edificações, pois uma única RRT social pode abranger até 100 endereços; a tabela com os dados foi obtida por pedido de Lei de Acesso à Informação (u0295, p.105).",
-    "O estudo se limita a São Luís e ao seu contexto singular, sem pretensão de representar o Maranhão ou o país (u0030, p.18; u0278, p.99)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Que a situação descrita vale para o Brasil: a evidência empírica são sete entrevistas em São Luís, por amostra de conveniência, e a autora declara não generalizar (u0042, u0045).",
-    "Que a Lei 11.888/2008 é inaplicada em todo o país: a obra trata da não implementação em São Luís e no Maranhão, e cita municípios como Fortaleza, Salvador e Recife com leis e estruturas próprias (u0317, u0322).",
-    "Que os números do déficit habitacional maranhense foram produzidos pela pesquisa: são dados de Fundação João Pinheiro, IBGE e RAIS reunidos pela autora (u0302, u0303).",
-    "Que o CAU/MA desviou os 2% legalmente devidos: a obra mostra, com base em linha do tempo e relatos, que o recurso foi aplicado em eventos e capacitações, mas não faz auditoria orçamentária; a estimativa de R$ 35 mil é a lembrança de uma entrevistada (u0377, u0379).",
-    "Que a aprovação do PL 209/2023 resolveu a ATHIS em São Luís: ele foi aprovado, mas não publicado no Diário Oficial até julho de 2025, o que impedia editais e convênios (u0322).",
-    "Que o Cheque Minha Casa é uma política de ATHIS: a obra afirma que o programa é temporário, focado em reformas e não atende aos requisitos da Lei 11.888/2008 (u0318, u0319).",
-    "Que a formação tecnicista causa a ausência de atuação social: a obra descreve condicionamentos curriculares e institucionais, sem demonstrar causalidade individual (u0175, u0187).",
-    "Que os 183 agentes mapeados em 2019 são o total nacional de ATHIS: o próprio levantamento admite possível subcobertura das regiões Norte e Nordeste (u0242).",
-    "Que os profissionais de ATHIS vivem de ATHIS: todos os entrevistados conciliavam múltiplas frentes de trabalho para garantir estabilidade financeira (u0360, u0361)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "É uma dissertação de políticas públicas sobre o trabalho social de arquitetos e arquitetas em Assessorias e Assistência Técnica para Habitação de Interesse Social em São Luís: trata exatamente do campo da ATHIS, mas pelo ângulo do trabalho profissional (condições objetivas, formação, ética e subjetividade), e não do produto arquitetônico ou do déficit em si. Entra como produção central do campo, com a ressalva de que a evidência empírica é local e qualitativa."
+ "obra": "barroso-2025-assessoria-tecnica",
+ "titulo": "Objetividade e subjetividade no trabalho social: os profissionais de arquitetura nas Assessorias e Assistência Técnica para Habitação de Interesse Social (ATHIS), em São Luís (MA)",
+ "autoria": "Barroso, Fernanda Joyce Ferreira",
+ "ano": 2025,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Políticas Públicas, Universidade Federal do Maranhão (UFMA) — linha de pesquisa 'Estado, Questão Urbana e Políticas Públicas'",
+ "doi_ou_url": null,
+ "tese": "O trabalho social dos arquitetos e arquitetas em ATHIS, em São Luís, realiza-se sob condições objetivas adversas — precarização do trabalho, ausência de política municipal e de apoio institucional — e se sustenta sobretudo pela dimensão subjetiva: o engajamento ético-político dos próprios profissionais.",
+ "objetivo": "Analisar o trabalho social dos arquitetos e arquitetas nas Assessorias e Assistência Técnica para Habitação de Interesse Social (ATHIS, o direito de famílias de baixa renda à assistência técnica gratuita criado pela Lei Federal 11.888/2008), com base em experiências concretas em São Luís do Maranhão, articulando as dimensões objetivas e subjetivas da prática profissional à centralidade da categoria trabalho.",
+ "metodo": "Pesquisa qualitativa ancorada no materialismo histórico-dialético, com revisão bibliográfica e documental, análise das grades curriculares dos quatro cursos de Arquitetura e Urbanismo de São Luís e levantamento de dados secundários (Fundação João Pinheiro, IBGE, CAU/BR, CAGED, SECID/MA). A parte empírica são entrevistas semiestruturadas com sete arquitetos e arquitetas autônomos que atuam com ATHIS na capital, selecionados por conveniência e identificados como P1 a P7; as entrevistas duraram em média uma hora e meia. A análise busca superar a aparência singular dos relatos em direção às determinações da totalidade social.",
+ "corpus_da_obra": "Sete entrevistas semiestruturadas com profissionais de arquitetura que atuam em assessorias e assistência técnica em São Luís; as grades curriculares de UEMA, UNDB, UNICEUMA e Faculdade Anhanguera; documentos e registros do CAU/MA sobre ações em ATHIS entre 2018 e 2024; o Portal Observatório ATHIS do CAU/BR; dados do Censo CAU/BR 2020, do CAGED (2021-2024), da Fundação João Pinheiro e do IBGE (Censo 2022) sobre déficit e inadequação habitacional no Maranhão; e os marcos legais (Lei Federal 11.888/2008, Lei estadual 10.506/2016 do Cheque Minha Casa, Projeto de Lei municipal 209/2023).",
+ "achados_quantitativos": [
+  {
+   "claim": "O Maranhão tinha mais de 3 mil arquitetos e urbanistas atuando com projetos de obras e reformas, segundo o Conselho de Arquitetura e Urbanismo do estado (CAU/MA, 2024).",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0031",
+   "pagina": 18,
+   "valor": "mais de 3 mil",
+   "variavel": "arquitetos e urbanistas atuantes no Maranhão",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "Nesse sentido, cabe ressaltar que só no Maranhão existem mais de 3 mil arquitetos e urbanistas atuantes com projetos de obras e reformas (CAU/MA, 2024), isto é, com oferta de profissionais técnicos disponíveis para as demandas não apenas da capital, mas de todo o estado."
+  },
+  {
+   "claim": "O Brasil tinha mais de 800 mil organizações sem fins lucrativos (o chamado 'terceiro setor') em 2021, segundo o Mapa das Organizações da Sociedade Civil do Ipea.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0063",
+   "pagina": 29,
+   "valor": "mais de 800 mil",
+   "variavel": "organizações da sociedade civil sem fins lucrativos no Brasil",
+   "unidade_de_medida": "organizações",
+   "denominador": null,
+   "denominador_literal": "Para termos uma noção, pelo Mapa das Organizações da Sociedade Civil (OSCs), só em 2021, o Brasil possuía mais de 800 mil organizações sem fins lucrativos, entidades e organizações da sociedade civil, dentre outras (IPEA, 2024)."
+  },
+  {
+   "claim": "São Luís tinha quatro cursos de Arquitetura e Urbanismo em funcionamento: UEMA, Faculdade Anhanguera, UNDB e UNICEUMA.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0177",
+   "pagina": 62,
+   "valor": "4 (quatro)",
+   "variavel": "cursos de Arquitetura e Urbanismo em São Luís",
+   "unidade_de_medida": "cursos",
+   "denominador": null,
+   "denominador_literal": "Na cidade de São Luís do Maranhão, por exemplo, são 4 (quatro)"
+  },
+  {
+   "claim": "O Parecer CNE/CES nº 454/2024, que reviu as diretrizes curriculares do curso, elevou a proporção máxima de 1 docente para cada 15 alunos para 1 docente para cada 25 alunos nas disciplinas práticas de projeto.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0181",
+   "pagina": 63,
+   "valor": "1 (um) docente a cada 25 (vinte e cinco) discentes",
+   "variavel": "proporção discentes por docente em disciplinas práticas",
+   "unidade_de_medida": "discentes por docente",
+   "denominador": null,
+   "denominador_literal": "O reexame altera a proporção do quadro docente em relação ao número de discentes, isto é, altera de 1 (um) docente a cada 15 (quinze) discentes em disciplinas práticas de projetos, para 1 (um) docente a cada 25 (vinte e cinco) discentes."
+  },
+  {
+   "claim": "Na grade do UNICEUMA, das 49 disciplinas ofertadas apenas 5 tinham caráter político-intelectual voltado à sociedade; as demais tratavam de teoria e prática de projetos.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0183",
+   "pagina": 64,
+   "valor": "5 (cinco)",
+   "variavel": "disciplinas com caráter político-intelectual na grade do UNICEUMA",
+   "unidade_de_medida": "disciplinas",
+   "denominador": "49 disciplinas ofertadas na UNICEUMA",
+   "denominador_literal": "Vejamos no Quadro 1: 49 (quarenta e nove) das disciplinas ofertadas na UNICEUMA (estrutura vigente é de 2018), apenas 5 (cinco) apresentam caráter político-intelectual com a sociedade, enquanto as demais são para ensino de teoria e prática de projetos de arquitetura e do urbanismo."
+  },
+  {
+   "claim": "O Brasil ofertava 74 cursos de Arquitetura e Urbanismo em 66 instituições públicas, com vagas anuais entre 30 e 240 por curso.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0195",
+   "pagina": 69,
+   "valor": "74 cursos",
+   "variavel": "cursos de Arquitetura e Urbanismo em instituições públicas",
+   "unidade_de_medida": "cursos",
+   "denominador": null,
+   "denominador_literal": "Além dos laboratórios, são diversos os grupos de pesquisa, projetos e sub-projetos de extensão que os alunos têm a oportunidade de participar De acordo com o Cadastro e-MEC (Brasil, 2025), atualmente são ofertados 74 cursos de Arquitetura e Urbanismo em 66 instituições públicas no Brasil, com vagas "
+  },
+  {
+   "claim": "O país tinha 234.968 arquitetos e urbanistas ativos em 2025, segundo o CAU/BR.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0196",
+   "pagina": 69,
+   "valor": "234.968",
+   "variavel": "arquitetos e urbanistas ativos no país",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "registra um total de 234.968 arquitetos e urbanistas ativos em todo o país, em 2025 (CAU/BR, 2025)."
+  },
+  {
+   "claim": "Em 2023 havia 218 mil profissionais formados em Arquitetura no Brasil, segundo o CAU/BR.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0197",
+   "pagina": 70,
+   "valor": "218 mil",
+   "variavel": "profissionais formados em Arquitetura",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "Em 2023, eram 218 mil profissionais formados em Arquitetura (CAU/BR, 2023) disputando um mercado da construção civil, marcado por desafios."
+  },
+  {
+   "claim": "Mais de 53% dos arquitetos e urbanistas do Maranhão recebiam até três salários mínimos, segundo o II Censo das Arquitetas e Arquitetos e Urbanistas do Brasil (CAU/BR, 2020).",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0199",
+   "pagina": 70,
+   "valor": "mais de 53%",
+   "variavel": "profissionais do Maranhão com renda de até três salários mínimos",
+   "unidade_de_medida": "%",
+   "denominador": "profissionais de arquitetura e urbanismo do Maranhão",
+   "denominador_literal": "Em termos econômicos, por exemplo, como mostra o II Censo das Arquitetas e Arquitetos e Urbanistas do Brasil (2020), realizado pelo Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR), mais de 53% (cinquenta e três por cento) dos profissionais de arquitetura e urbanismo, do Maranhão, recebem apen"
+  },
+  {
+   "claim": "Ainda segundo o Censo do CAU/BR (2020), 35% dos profissionais trabalhavam mais de 40 horas semanais e 23% entre 30 e 40 horas, jornada acima do piso legal da categoria.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0199",
+   "pagina": 70,
+   "valor": "35%",
+   "variavel": "profissionais com jornada acima de 40 horas semanais",
+   "unidade_de_medida": "%",
+   "denominador": "profissionais entrevistados no Censo CAU/BR 2020",
+   "denominador_literal": "Outro dado complementar a esse, é que 35% (trinta e cinco por cento) dos entrevistados trabalham mais de 40 horas (semanal), 23% (vinte e três por cento) de 30 a 40 horas (semanal), demonstrando que a jornada de trabalho é longa e está em desconformidade com a Lei 4.950-A/66, que define o piso salar"
+  },
+  {
+   "claim": "Em 2021 o mercado formal da arquitetura teve saldo positivo de 664 contratações no Brasil, recuperação que não se sustentou nos anos seguintes.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0205",
+   "pagina": 73,
+   "valor": "664",
+   "variavel": "saldo de contratações de arquitetos e urbanistas em 2021",
+   "unidade_de_medida": "contratações",
+   "denominador": null,
+   "denominador_literal": "Em 2021, com a retomada gradual da economia, houve um saldo positivo de 664 contratações em todo o Brasil."
+  },
+  {
+   "claim": "Entre 41.897 entrevistados do Censo CAU/BR (2020), 51% declararam que a principal fonte de renda vinha do trabalho autônomo.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0211",
+   "pagina": 75,
+   "valor": "51%",
+   "variavel": "profissionais com renda principal do trabalho autônomo",
+   "unidade_de_medida": "%",
+   "denominador": "41.897 entrevistados do Censo CAU/BR 2020",
+   "denominador_literal": "De acordo com pesquisa realizada com 41.897 entrevistados, 51% dos profissionais afirmaram que sua principal fonte de renda advém do trabalho autônomo, como empreendedores em áreas ligadas à Arquitetura e Urbanismo."
+  },
+  {
+   "claim": "O cargo de 'Urbanista' tinha menos de 35 vagas abertas por ano em todo o país no mercado formal (CAGED, 2024).",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0216",
+   "pagina": 77,
+   "valor": "menos de 35 vagas",
+   "variavel": "vagas anuais para o cargo de urbanista",
+   "unidade_de_medida": "vagas",
+   "denominador": null,
+   "denominador_literal": "Citamos, por exemplo, o cargo de \"Urbanista\", que apresenta um número extremamente reduzido de oportunidades no mercado formal de trabalho, com menos de 35 vagas abertas anualmente em todo o país (CAGED, 2024)."
+  },
+  {
+   "claim": "Entre 2012 e 2023 o CAU/BR realizou 77 ações por editais de patrocínio em ATHIS, com investimento de mais de 33 milhões de reais.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0241",
+   "pagina": 85,
+   "valor": "77 ações",
+   "variavel": "ações de patrocínio em ATHIS",
+   "unidade_de_medida": "ações",
+   "denominador": null,
+   "denominador_literal": "Contudo, não se restringe mais apenas a essas políticas públicas estruturadas, passando a integrar também as práticas autônomas e coletivas das assessorias técnicas, que atuam por meio de editais, contratos temporários e parcerias diversas, De acordo com o CAU/BR (2024), por meio dos dados divulgado"
+  },
+  {
+   "claim": "Apesar desse volume de recursos, apenas 11 responsáveis técnicos foram registrados como envolvidos na execução das ações de ATHIS.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0241",
+   "pagina": 85,
+   "valor": "11",
+   "variavel": "responsáveis técnicos registrados nas ações de ATHIS",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "No entanto, contraditoriamente, apesar do volume expressivo de recursos e projetos, apenas 11 responsáveis técnicos foram oficialmente registrados como envolvidos na execução das ações, o que revela uma limitação significativa em termos de inserção e abrangência da atuação profissional no campo soci"
+  },
+  {
+   "claim": "Um levantamento nacional de 2019 identificou apenas 183 agentes profissionais atuando com ATHIS em todo o Brasil; 54% representavam organizações e 46% eram profissionais independentes.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0242",
+   "pagina": 86,
+   "valor": "183",
+   "variavel": "agentes profissionais atuando com ATHIS no Brasil",
+   "unidade_de_medida": "agentes",
+   "denominador": null,
+   "denominador_literal": "Falamos isso porque, segundo um estudo realizado em 2019 pelo grupo Habitação e Cidade, do Observatório das Metrópoles do Rio de Janeiro, que buscou mapear, em escala nacional, os agentes que atuam com ATHIS e com a promoção do direito à moradia digna, foram identificados apenas 183 respondentes e a"
+  },
+  {
+   "claim": "O plano de ação do CAU/BR para 2025 previa destinar no mínimo 3% da receita anual de arrecadação (RAL) a projetos estratégicos de ATHIS.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0261",
+   "pagina": 93,
+   "valor": "3%",
+   "variavel": "recursos do CAU/BR destinados a projetos de ATHIS",
+   "unidade_de_medida": "%",
+   "denominador": "receita anual de arrecadação (RAL) do CAU/BR",
+   "denominador_literal": "Segundo o Conselho, esse compromisso tem a finalidade de desenvolver melhorias na qualidade de vida para a sociedade, destinando recursos de, no mínimo, 3% (três por cento) da RAL para projeto(s) estratégico(s) de Assistência Técnica em Habitações de Interesse Social - ATHIS (CAU/BR, 2024)."
+  },
+  {
+   "claim": "A faixa de renda de zero a três salários mínimos, onde se concentrava o déficit, recebia 32% dos investimentos públicos em habitação em 2002 e passou a 77% em 2007, recuando a 64% em 2008 e 2009.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0282",
+   "pagina": 101,
+   "valor": "77%",
+   "variavel": "investimento público em habitação destinado à faixa de zero a três salários mínimos em 2007",
+   "unidade_de_medida": "%",
+   "denominador": "investimentos públicos em habitação",
+   "denominador_literal": "Esse número aumentou para 77% em 2007, permanecendo estável em 64% em 2008 e 2009, conforme o Instituto de Pesquisa Econômica De acordo com o IPEA (2011), o Sistema Nacional de Habitação tinha como foco duas principais razões."
+  },
+  {
+   "claim": "Apenas 12% dos municípios brasileiros possuíam estruturas adequadas para implementar a ATHIS, segundo o CAU/BR (2021).",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0290",
+   "pagina": 104,
+   "valor": "12%",
+   "variavel": "municípios com estrutura adequada para implementar a ATHIS",
+   "unidade_de_medida": "%",
+   "denominador": "municípios brasileiros",
+   "denominador_literal": "3) Formas de implementação: O artigo 4º estabelece que a execução pode se dar 4) Fomento à autogestão: O parágrafo único do artigo 3º prioriza projetos coletivos, como mutirões habitacionais e cooperativas, fortalecendo a organização comunitária 5) Articulação intersetorial: A política deve integrar"
+  },
+  {
+   "claim": "No Maranhão foram registradas apenas 56 RRTs (Registros de Responsabilidade Técnica) do tipo social entre 2019 e 2023.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0290",
+   "pagina": 104,
+   "valor": "56",
+   "variavel": "RRTs sociais registradas no Maranhão",
+   "unidade_de_medida": "RRTs",
+   "denominador": null,
+   "denominador_literal": "No Maranhão, a situação é ainda mais crítica, com apenas 56 Registros de Responsabilidade Técnica (RRTs) do tipo social registrados entre 2019 e 2023."
+  },
+  {
+   "claim": "O benefício do programa estadual Cheque Minha Casa era de R$ 5 mil por família, pago em duas parcelas de R$ 2,5 mil.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0292",
+   "pagina": 104,
+   "valor": "R$ 5 mil",
+   "variavel": "valor do benefício por família no Cheque Minha Casa",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Ele funciona através do pagamento de um benefício para as famílias participantes, no valor de R$ 5 mil (cinco mil reais) para reformar sua residência e é pago em duas etapas."
+  },
+  {
+   "claim": "No Cheque Minha Casa do Centro Histórico de São Luís foram entregues trezentos cheques às famílias, com assistência técnica da SECID em parceria com a UEMA, a partir de setembro de 2019.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0293",
+   "pagina": 105,
+   "valor": "trezentos",
+   "variavel": "cheques entregues no Cheque Minha Casa do Centro Histórico de São Luís",
+   "unidade_de_medida": "cheques",
+   "denominador": null,
+   "denominador_literal": "Luís, em que um total de trezentos cheques foi entregue às famílias residentes na área central da cidade e se teve também a contribuição de assistência técnica ofertada pela SECID e em parceria com a Universidade Estadual do Maranhão (UEMA)."
+  },
+  {
+   "claim": "A precariedade da infraestrutura urbana respondia por 65,2% do déficit habitacional do Maranhão, o equivalente a 990 mil domicílios (dados de 2022).",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0302",
+   "pagina": 108,
+   "valor": "990 mil",
+   "variavel": "domicílios com precariedade de infraestrutura urbana no Maranhão",
+   "unidade_de_medida": "domicílios",
+   "denominador": "déficit habitacional do Maranhão",
+   "denominador_literal": "A análise dos dados mais recentes, referentes ao ano de 2022, revela um panorama A seguir, demonstramos uma síntese dos componentes que compõem o quadro de Componente Domicílios Inadequados % do Total Estadual Participação Nacional A tabela evidencia que a maior parte do déficit habitacional no Mara"
+  },
+  {
+   "claim": "As condições edilícias comprometiam a habitabilidade de aproximadamente 480 mil moradias no Maranhão, 31,6% do déficit estadual.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0303",
+   "pagina": 108,
+   "valor": "480 mil",
+   "variavel": "moradias com inadequação edilícia no Maranhão",
+   "unidade_de_medida": "moradias",
+   "denominador": "déficit habitacional do Maranhão",
+   "denominador_literal": "Em segundo lugar, as condições edilícias comprometem a habitabilidade de aproximadamente 480 mil moradias, o que corresponde a 31,6% do déficit estadual."
+  },
+  {
+   "claim": "O Maranhão concentrava mais de um quinto (21,1%) de toda a inadequação edilícia registrada no país.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0304",
+   "pagina": 109,
+   "valor": "21,1%",
+   "variavel": "participação do Maranhão na inadequação edilícia nacional",
+   "unidade_de_medida": "%",
+   "denominador": "inadequação edilícia nacional",
+   "denominador_literal": "desse problema é ainda mais expressiva quando se observa que o estado concentra mais de um quinto (21,1%) da inadequação edilícia registrada em todo o território nacional."
+  },
+  {
+   "claim": "A soma das deficiências de esgotamento sanitário (31,4%) e coleta de lixo (6,9%) indica que 38,3% das moradias com inadequação de infraestrutura enfrentavam riscos sanitários diretos.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0308",
+   "pagina": 110,
+   "valor": "38,3%",
+   "variavel": "moradias com inadequações de infraestrutura em risco sanitário",
+   "unidade_de_medida": "%",
+   "denominador": "moradias com inadequações de infraestrutura",
+   "denominador_literal": "A soma das deficiências em esgotamento sanitário (31,4%) e coleta de lixo (6,9%) revela que 38,3% das moradias com inadequações de infraestrutura enfrentam riscos sanitários diretos, favorecendo a proliferação de doenças, a contaminação de corpos hídricos e a degradação ambiental urbana."
+  },
+  {
+   "claim": "A falta de espaço adequado de armazenamento doméstico representava 83% das inadequações edilícias, atingindo quase 400 mil domicílios.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0309",
+   "pagina": 111,
+   "valor": "quase 400 mil",
+   "variavel": "domicílios sem espaço adequado de armazenamento doméstico",
+   "unidade_de_medida": "domicílios",
+   "denominador": "inadequações edilícias no Maranhão",
+   "denominador_literal": "Esse subcomponente representa 83% das inadequações edilícias, atingindo quase 400 mil domicílios."
+  },
+  {
+   "claim": "Mais da metade (55%) das famílias em domicílios inadequados no Maranhão tinha renda mensal de até três salários mínimos.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0311",
+   "pagina": 113,
+   "valor": "55%",
+   "variavel": "famílias afetadas com renda de até três salários mínimos",
+   "unidade_de_medida": "%",
+   "denominador": "famílias em domicílios inadequados no Maranhão",
+   "denominador_literal": "Mais da metade das famílias afetadas (55%) possuem rendimento mensal de até três salários mínimos, sendo que uma parcela expressiva (14%) sobrevive com rendimentos entre um e dois salários mínimos (IBGE, 2023;"
+  },
+  {
+   "claim": "O estrato de renda de até três salários mínimos somava mais de 830 mil domicílios no Maranhão.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0312",
+   "pagina": 113,
+   "valor": "mais de 830 mil",
+   "variavel": "domicílios no estrato de renda de até três salários mínimos",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Esse estrato populacional, totalizando mais de 830 mil domicílios, encontra-se em situação de alta instabilidade econômica, com baixa capacidade de acesso ao mercado formal de moradia e quase nenhuma margem para investimentos em melhorias habitacionais Do ponto de vista racial, observa-se um dado qu"
+  },
+  {
+   "claim": "Entre as famílias em domicílios inadequados, 61% se autodeclararam brancas e 37% pretas ou pardas — dado que a autora trata como aparente paradoxo, atribuível a autodeclaração inconsistente ou distorção no acesso a políticas.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0313",
+   "pagina": 113,
+   "valor": "61%",
+   "variavel": "famílias em domicílios inadequados autodeclaradas brancas",
+   "unidade_de_medida": "%",
+   "denominador": "famílias em domicílios inadequados no Maranhão",
+   "denominador_literal": "61% das famílias em domicílios inadequados se autodeclaram brancas, enquanto pretos e pardos somam 37%."
+  },
+  {
+   "claim": "Quarenta por cento dos domicílios inadequados no Maranhão eram chefiados por mulheres.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0313",
+   "pagina": 113,
+   "valor": "40%",
+   "variavel": "domicílios inadequados chefiados por mulheres",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios inadequados no Maranhão",
+   "denominador_literal": "As populações negras, embora muitas vezes sub-representadas estatisticamente, enfrentam barreiras históricas de No recorte de gênero, o dado de que 40% dos domicílios inadequados são chefiados por mulheres merece destaque."
+  },
+  {
+   "claim": "São Luís estava entre os 11 municípios do Maranhão que ainda não tinham política local de ATHIS, segundo relatório do IPPUR/Observatório das Metrópoles/CAU-RJ de 2019.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0317",
+   "pagina": 114,
+   "valor": "11",
+   "variavel": "municípios do Maranhão sem política local de ATHIS",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Além disso, um relatório do Instituto de Pesquisa e Planejamento Urbano Regional (IPPUR), junto ao Observatório das Metrópoles e o Conselho de Arquitetura e Urbanismo do Rio de Janeiro (CAU/RJ), de 2019, aponta que a capital maranhense está entre os 11 municípios do estado que ainda não possuem polí"
+  },
+  {
+   "claim": "Enquanto o Projeto de Lei nº 209/2023 não fosse implementado, São Luís seguiria sem cumprir a Lei Federal 11.888/2008, o que atingia aproximadamente 28.000 famílias de baixa renda (FJP, 2023).",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0318",
+   "pagina": 115,
+   "valor": "aproximadamente 28.000 famílias",
+   "variavel": "famílias de baixa renda sem assistência técnica em São Luís",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Nesse sentido, enquanto o Projeto de Lei nº 209/2023 não for implementado, São Luís continuará a descumprir a Lei Federal 11.888/2008, negando aproximadamente 28.000 famílias de baixa renda (FJP, 2023) o direito à assistência técnica gratuita para a construção de moradias dignas."
+  },
+  {
+   "claim": "Desde 2017 o Cheque Minha Casa beneficiou cerca de 11,3 mil famílias em apenas seis municípios maranhenses.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0319",
+   "pagina": 116,
+   "valor": "11,3 mil",
+   "variavel": "famílias beneficiadas pelo Cheque Minha Casa",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Desde sua criação, em 2017, o Cheque Minha Casa beneficiou cerca de 11,3 mil famílias distribuídas em apenas seis municípios maranhenses."
+  },
+  {
+   "claim": "Esse alcance correspondia a apenas 2,76% dos 217 municípios do Maranhão.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0319",
+   "pagina": 116,
+   "valor": "2,76%",
+   "variavel": "alcance do Cheque Minha Casa em relação aos municípios maranhenses",
+   "unidade_de_medida": "%",
+   "denominador": "217 municípios do Maranhão",
+   "denominador_literal": "Contudo, ao confrontarmos esse número com o total de 217 municípios existentes no Maranhão, observamos que o alcance do programa corresponde a apenas 2,76% das cidades – uma abrangência extremamente limitada frente à magnitude do déficit habitacional e das condições precárias de moradia no estado."
+  },
+  {
+   "claim": "Os Conselhos Estaduais de Arquitetura e Urbanismo devem destinar, desde deliberação de 2016, no mínimo 2% das receitas de arrecadação a ações estratégicas de ATHIS.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0335",
+   "pagina": 123,
+   "valor": "2%",
+   "variavel": "receita de arrecadação dos CAUs estaduais destinada à ATHIS",
+   "unidade_de_medida": "%",
+   "denominador": "receitas de arrecadação dos Conselhos Estaduais",
+   "denominador_literal": "Apontamos isso porque os Conselhos Estaduais de Arquitetura e Urbanismo, desde a deliberação, em 2016, devem destinar, no mínimo, 2% das receitas de arrecadação para ações estratégicas de ATHIS (CAU/BR, 2021)."
+  },
+  {
+   "claim": "Apenas dois municípios maranhenses (Caxias e São Luís) participaram das iniciativas de ATHIS promovidas pelo CAU/MA.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0341",
+   "pagina": 125,
+   "valor": "dois",
+   "variavel": "municípios maranhenses participantes das iniciativas de ATHIS",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Baixa adesão de prefeituras: Apenas dois municípios do Maranhão (Caxias e São Luís) participaram das iniciativas de ATHIS, o que representa uma barreira significativa para a implementação de políticas públicas mais abrangentes e eficientes."
+  },
+  {
+   "claim": "Dos sete profissionais entrevistados, apenas um cumpria carga horária de até 40 horas semanais.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0361",
+   "pagina": 134,
+   "valor": "apenas um",
+   "variavel": "participantes com jornada de até 40 horas semanais",
+   "unidade_de_medida": "participantes",
+   "denominador": "sete participantes entrevistados",
+   "denominador_literal": "Como mostra a tabela com os dados dos entrevistados, dos sete participantes, apenas um possui carga horária de até 40 horas semanais."
+  },
+  {
+   "claim": "Quarenta por cento dos arquitetos e urbanistas do Censo CAU/BR (2020) também declararam trabalhar mais de 40 horas por semana.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0362",
+   "pagina": 134,
+   "valor": "40%",
+   "variavel": "profissionais com jornada acima de 40 horas semanais",
+   "unidade_de_medida": "%",
+   "denominador": "profissionais entrevistados no Censo CAU/BR 2020",
+   "denominador_literal": "Esse dado evidencia um perfil de intensa dedicação com âmbito do trabalho, alinhado com o que aponta o Censo 2020 do CAU/BR (2022), no qual 40% dos profissionais entrevistados também afirmam trabalhar mais de 40 horas por semana."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "O trabalho social na arquitetura, em São Luís, é realizado de forma desvinculada da política municipal de habitação, por profissionais autônomos, grupos de assessoria e escritórios populares — e não por um programa público estruturado.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0008",
+   "pagina": 7
+  },
+  {
+   "claim": "A pesquisa toma o trabalho social em ATHIS como expressão simultaneamente objetiva (condições materiais e institucionais) e subjetiva (formação, motivações e experiências) do trabalho no capitalismo contemporâneo.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0015",
+   "pagina": 14
+  },
+  {
+   "claim": "O caso estudado é delimitado a São Luís do Maranhão, cujas condições singulares estruturam a prática profissional e os sentidos que os próprios arquitetos atribuem a ela.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0030",
+   "pagina": 18
+  },
+  {
+   "claim": "Os participantes foram selecionados por amostra de conveniência entre profissionais autônomos, identificados como P1 a P7 para preservar o sigilo.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0042",
+   "pagina": 21
+  },
+  {
+   "claim": "A autora afirma que o resultado da interpretação não foi generalizar, mas mostrar a relevância das singularidades dos relatos.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0045",
+   "pagina": 22
+  },
+  {
+   "claim": "A obra sustenta que a arquitetura atua mais para 'administrar a falta' do que para transformar as condições que geram a desigualdade, e que o trabalho social não pode se limitar a 'minimizar danos'.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0084",
+   "pagina": 35
+  },
+  {
+   "claim": "A Habitação de Interesse Social permanece à margem dos currículos nacionais de Arquitetura não só por omissão institucional, mas também pelo modo como a categoria e suas entidades trataram o tema, como conteúdo secundário e optativo.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0175",
+   "pagina": 62
+  },
+  {
+   "claim": "Nas grades curriculares analisadas, a maioria das disciplinas é voltada ao domínio técnico e às tipologias de projeto; as disciplinas de conteúdo social ficam quase sempre no campo do urbanismo, e as específicas sobre habitação popular são poucas.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0187",
+   "pagina": 66
+  },
+  {
+   "claim": "A vinculação do curso da UEMA ao Centro de Ciências Tecnológicas, e não ao de Ciências Sociais Aplicadas, tende a reforçar uma visão tecnicista e a reduzir o peso dos conteúdos sociais, históricos e políticos.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0191",
+   "pagina": 67
+  },
+  {
+   "claim": "A autora reconhece que os dados do CAGED não permitem identificar a atuação direta com trabalho social, o que impediu responder quantos profissionais trabalham formalmente com demandas sociais.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0209",
+   "pagina": 74
+  },
+  {
+   "claim": "O discurso sobre arquitetura social é 'bifronte': ora ressignifica a profissão como compromisso ético-político, ora apresenta o campo social como um mercado a ser ocupado por empreendedorismo social, esvaziando seu sentido político.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0222",
+   "pagina": 78
+  },
+  {
+   "claim": "Fora dos programas e instituições públicas, as condições de trabalho em ATHIS se aproximam do trabalho informal, sem contrato, garantia ou continuidade, reforçando a sensação de que esse trabalho 'não é trabalho'.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0225",
+   "pagina": 79
+  },
+  {
+   "claim": "No caso da assessoria Ambiente Arquitetura, havia separação entre os técnicos sociais e a 'assessoria técnica' de arquitetura, como se os primeiros não fizessem parte da assessoria — divisão que a equipe buscava desconstruir.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0237",
+   "pagina": 84
+  },
+  {
+   "claim": "A demanda por ATHIS em São Luís é evidenciada pelos domicílios precários, mas a política municipal se concentra na produção de unidades novas, deixando em segundo plano reforma, ampliação e requalificação das moradias existentes.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0298",
+   "pagina": 107
+  },
+  {
+   "claim": "Até junho de 2024 São Luís não tinha legislação própria que regulamentasse a ATHIS, e o município não constava do Sistema Nacional de Habitação de Interesse Social (SNHIS).",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0315",
+   "pagina": 113
+  },
+  {
+   "claim": "O Projeto de Lei nº 209/2023, de autoria do Coletivo Nós (PT) e com participação do IAB/MA, foi aprovado, mas até julho de 2025 não havia sido publicado no Diário Oficial, o que impedia a formalização de editais e convênios.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0322",
+   "pagina": 118
+  },
+  {
+   "claim": "No setor privado, as oportunidades em ATHIS vêm de grupos de assessoria e escritórios populares (como Nós Assessoria Técnica e Porta e Janela) e de ONGs como a União por Moradia Popular do Maranhão e o Instituto da Casa Maranhense.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0327",
+   "pagina": 120
+  },
+  {
+   "claim": "A atuação do CAU/MA em ATHIS entre 2018 e 2024 foi pontual e descontínua: nenhuma atividade envolveu editais de patrocínio e duas das seis ações tratavam a ATHIS como espaço de mercado e captação de clientes.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0338",
+   "pagina": 124
+  },
+  {
+   "claim": "O interesse dos entrevistados pela ATHIS não surge de repente: enraíza-se em experiências familiares, de formação, de extensão universitária e de convivência com movimentos de moradia, como o EMAU e o escritório Porta e Janela.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0348",
+   "pagina": 129
+  },
+  {
+   "claim": "Há um paradoxo central na prática: o trabalho é vivido como realização pessoal e contribuição social, mas atravessado por ausência de políticas estruturadas, desvalorização profissional e instabilidade financeira — 'meu sonho é trabalhar pra comunidade, mas tendo uma remuneração adequada'.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0359",
+   "pagina": 133
+  },
+  {
+   "claim": "A relação com os órgãos públicos é, por unanimidade entre os entrevistados, mínima e incipiente, e costuma partir da iniciativa dos próprios profissionais, que 'batem na porta' das prefeituras e secretarias.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0363",
+   "pagina": 134
+  },
+  {
+   "claim": "A atuação assume caráter pedagógico: os profissionais ensinam o poder público o que é ATHIS, num contexto em que o Estado é omisso na estruturação de políticas contínuas.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0366",
+   "pagina": 135
+  },
+  {
+   "claim": "Como não há suporte público, a prática se sustenta em recursos pessoais — 'a estrutura mesmo é eu, meu computador, meu celular, meu tablet' — e na coragem e persistência dos profissionais.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0373",
+   "pagina": 137
+  },
+  {
+   "claim": "Uma das entrevistadas financia o próprio espaço físico e o 'espaço geopolítico' de atuação, ou seja, paga para estar no território onde trabalha.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0374",
+   "pagina": 138
+  },
+  {
+   "claim": "A exigência de abrir CNPJ para participar de editais e parcerias impõe custos fixos incompatíveis com iniciativas autônomas, transferindo ao profissional a responsabilidade pela viabilidade econômica do trabalho social.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0377",
+   "pagina": 139
+  },
+  {
+   "claim": "Embora o CAU devesse destinar 2% da arrecadação à ATHIS, os recursos foram majoritariamente para palestras, workshops e eventos pontuais, com pouco efeito prático nos territórios.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0379",
+   "pagina": 140
+  },
+  {
+   "claim": "O debate sobre moradia digna e sobre a própria Lei de ATHIS permanece confinado aos espaços universitários, o que impede que a informação chegue às populações que precisam conhecer seus direitos.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0382",
+   "pagina": 142
+  },
+  {
+   "claim": "O engajamento político dos entrevistados não passa necessariamente pela militância tradicional: vários constroem práticas políticas no cotidiano profissional sem se reconhecerem como militantes, como a entrevistada que se define 'consciente do meu lugar no mundo, enquanto mulher preta'.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0386",
+   "pagina": 144
+  },
+  {
+   "claim": "O trabalho social em HIS é uma área de condições objetivas frágeis — falta de políticas estruturadas, financiamento precário, pouca institucionalização e escasso apoio —, executada de forma predominantemente informal, instável, fragmentada e pontual.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0394",
+   "pagina": 149
+  },
+  {
+   "claim": "O conselho de categoria apresenta indicações tecnicistas e conservadoras, distanciando-se institucionalmente das assessorias técnicas e das pautas sociais no Maranhão.",
+   "unidade_id": "barroso-2025-assessoria-tecnica:u0396",
+   "pagina": 150
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A amostra é de conveniência, com sete profissionais autônomos de uma única cidade; a autora afirma que o objetivo não foi generalizar, mas expor a relevância das singularidades dos relatos (u0042, p.21; u0045, p.22).",
+  "Havia pouca literatura recente que articulasse trabalho, relação sujeito-objeto e objetividade/subjetividade, o que levou ao recurso a autores clássicos (Marx, Lukács, Antunes) (u0045, p.22).",
+  "As entrevistas exigiam cerca de uma hora e meia de cada participante, e conciliar agendas foi um dos principais entraves do campo (u0046, p.22).",
+  "Os dados do CAGED não permitem identificar a atuação direta com trabalho social, de modo que não foi possível medir quantos profissionais atuam formalmente com demandas sociais (u0209, p.74).",
+  "Os números de déficit e inadequação habitacional são secundários (Fundação João Pinheiro, IBGE), não levantamento primário da pesquisa (u0302, p.108; u0303, p.108).",
+  "O número de 56 RRTs sociais não equivale a 56 edificações, pois uma única RRT social pode abranger até 100 endereços; a tabela com os dados foi obtida por pedido de Lei de Acesso à Informação (u0295, p.105).",
+  "O estudo se limita a São Luís e ao seu contexto singular, sem pretensão de representar o Maranhão ou o país (u0030, p.18; u0278, p.99)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que a situação descrita vale para o Brasil: a evidência empírica são sete entrevistas em São Luís, por amostra de conveniência, e a autora declara não generalizar (u0042, u0045).",
+  "Que a Lei 11.888/2008 é inaplicada em todo o país: a obra trata da não implementação em São Luís e no Maranhão, e cita municípios como Fortaleza, Salvador e Recife com leis e estruturas próprias (u0317, u0322).",
+  "Que os números do déficit habitacional maranhense foram produzidos pela pesquisa: são dados de Fundação João Pinheiro, IBGE e RAIS reunidos pela autora (u0302, u0303).",
+  "Que o CAU/MA desviou os 2% legalmente devidos: a obra mostra, com base em linha do tempo e relatos, que o recurso foi aplicado em eventos e capacitações, mas não faz auditoria orçamentária; a estimativa de R$ 35 mil é a lembrança de uma entrevistada (u0377, u0379).",
+  "Que a aprovação do PL 209/2023 resolveu a ATHIS em São Luís: ele foi aprovado, mas não publicado no Diário Oficial até julho de 2025, o que impedia editais e convênios (u0322).",
+  "Que o Cheque Minha Casa é uma política de ATHIS: a obra afirma que o programa é temporário, focado em reformas e não atende aos requisitos da Lei 11.888/2008 (u0318, u0319).",
+  "Que a formação tecnicista causa a ausência de atuação social: a obra descreve condicionamentos curriculares e institucionais, sem demonstrar causalidade individual (u0175, u0187).",
+  "Que os 183 agentes mapeados em 2019 são o total nacional de ATHIS: o próprio levantamento admite possível subcobertura das regiões Norte e Nordeste (u0242).",
+  "Que os profissionais de ATHIS vivem de ATHIS: todos os entrevistados conciliavam múltiplas frentes de trabalho para garantir estabilidade financeira (u0360, u0361)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É uma dissertação de políticas públicas sobre o trabalho social de arquitetos e arquitetas em Assessorias e Assistência Técnica para Habitação de Interesse Social em São Luís: trata exatamente do campo da ATHIS, mas pelo ângulo do trabalho profissional (condições objetivas, formação, ética e subjetividade), e não do produto arquitetônico ou do déficit em si. Entra como produção central do campo, com a ressalva de que a evidência empírica é local e qualitativa."
+ }
 }

@@ -1,407 +1,435 @@
 {
-  "obra": "araujo-2019-assessoria-tecnica",
-  "titulo": "Assessoria técnica em arquitetura e urbanismo: experiências e desafios com populações de baixa renda em Açailândia - MA e Alcântara - MA",
-  "autoria": "Araújo, Luís Fernando de Sousa",
-  "ano": 2019,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Desenvolvimento Socioespacial e Regional, Universidade Estadual do Maranhão (UEMA), São Luís",
-  "doi_ou_url": null,
-  "tese": "A política habitacional brasileira, ao priorizar a entrega de casas prontas em larga escala, não reduziu o déficit nem melhorou a qualidade de vida dos mais pobres; a assessoria técnica — em que o morador decide junto com arquitetos e engenheiros — é alternativa mais promissora, mas esbarra em burocracia pública, falta de recursos, assistencialismo e interesses privados.",
-  "objetivo": "Discutir a relação entre a política habitacional brasileira praticada desde 1964 e a assistência ou assessoria técnica em arquitetura e urbanismo para construção e reforma de moradias de famílias com renda de até 3 salários mínimos, a partir de dois estudos de caso no Maranhão.",
-  "metodo": "Pesquisa bibliográfica e documental (estado da arte sobre política habitacional desde 1964 e sobre assistência técnica) combinada com pesquisa de campo semiparticipativa em dois estudos de caso: o reassentamento de Piquiá de Baixo (Açailândia) e a tentativa de assessoria no Baixão do Lobato (Alcântara). Foram levantados objetivos da assessoria (regularização fundiária ou construção/reforma) e ouvidos moradores, lideranças comunitárias, servidores públicos e técnicos. A visita a Piquiá foi vetada pela própria comunidade, o que fechou parte do campo.",
-  "corpus_da_obra": "Dois casos no Maranhão: a comunidade de Piquiá de Baixo, em Açailândia, reassentada por acordo judicial com projeto do escritório USINA, e o bairro Baixão do Lobato, em Alcântara, cuja regularização fundiária esbarra em conflito entre zoneamento municipal e tombamento federal. Somam-se três experiências de referência (Arquiteto de Família, USINA, CODHAB), o texto da Lei 11.888/2008 e dados secundários da Fundação João Pinheiro, do IBGE e de autores como Bonduki, Ferreira, Maricato e Vasconcelos.",
-  "achados_quantitativos": [
-    {
-      "claim": "O Brasil tinha, em 2015, déficit habitacional da ordem de 6.355.744 unidades, segundo estimativa da Fundação João Pinheiro (FJP, fundação estadual mineira que calcula oficialmente o déficit).",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0033",
-      "pagina": 23,
-      "valor": "6.355.744",
-      "variavel": "déficit habitacional do Brasil",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "O Sistema Financeiro da Habitação (SFH), por meio do Banco Nacional da Habitação (BNH), construiu 4,3 milhões de moradias, das quais 2,4 milhões para o setor popular e 1,9 milhão para a classe média.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0049",
-      "pagina": 28,
-      "valor": "4,3 milhões",
-      "variavel": "moradias construídas pelo SFH/BNH",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "Nos conjuntos do BNH a quantidade de quartos raramente ultrapassava dois cômodos, e as famílias atendidas tinham de se adaptar a plantas predefinidas.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0051",
-      "pagina": 29,
-      "valor": "dois",
-      "variavel": "quartos por unidade habitacional",
-      "unidade_de_medida": "cômodos",
-      "denominador": null
-    },
-    {
-      "claim": "Até o ano 2000 o déficit habitacional brasileiro ainda era da ordem de 6,6 milhões de unidades, sendo 5,4 milhões na área urbana e 1,2 milhão na rural.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0056",
-      "pagina": 32,
-      "valor": "6,6 milhões",
-      "variavel": "déficit habitacional do Brasil",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "Até 2003, cerca de 80% dos recursos dos programas habitacionais foram destinados a famílias com renda superior a 5 salários mínimos.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0057",
-      "pagina": 33,
-      "valor": "80",
-      "variavel": "recursos destinados a famílias com renda acima de 5 salários mínimos",
-      "unidade_de_medida": "%",
-      "denominador": "total de recursos dos programas habitacionais até 2003"
-    },
-    {
-      "claim": "Em São Luís, a COHAB (companhia estadual de habitação) construiu 8.974 unidades em 12 conjuntos, e as cooperativas, 4.194 unidades em 13 conjuntos, entre 1967 e 1980.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0067",
-      "pagina": 37,
-      "valor": "8.974",
-      "variavel": "unidades habitacionais construídas pela COHAB em São Luís",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "Na região metropolitana de São Luís foram erguidos o conjunto Maiobão, com 4.770 unidades, em Paço do Lumiar, e o Cidade Operária, com 7.500; os conjuntos do interior somaram 3.891 unidades em 17 municípios.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0069",
-      "pagina": 37,
-      "valor": "4.770",
-      "variavel": "unidades habitacionais do conjunto Maiobão",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa Minha Casa Minha Vida (PMCMV) produziu 132.493 unidades na Faixa I (0 a 3 salários mínimos) no Maranhão, sendo essa a faixa mais atendida no estado.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0072",
-      "pagina": 38,
-      "valor": "132.493",
-      "variavel": "unidades habitacionais do PMCMV na Faixa I no Maranhão",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "O déficit habitacional do Maranhão era de 392.308 unidades em 2015, com 172.333 nas áreas urbanas e 219.975 nas rurais — o maior quantitativo rural entre os estados —, equivalendo a 20% do estoque de domicílios, o maior índice do país.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0073",
-      "pagina": 39,
-      "valor": "392.308",
-      "variavel": "déficit habitacional no Maranhão",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "No Maranhão, 484.799 unidades urbanas duráveis apresentavam pelo menos um tipo de carência de infraestrutura, compondo a inadequação (problema distinto do déficit) dos domicílios.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0074",
-      "pagina": 39,
-      "valor": "484.799",
-      "variavel": "domicílios com carência de infraestrutura no Maranhão",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": "domicílios urbanos duráveis do Maranhão"
-    },
-    {
-      "claim": "Cerca de 85% das construções no Brasil não têm acompanhamento técnico — é a autoconstrução, segundo o Conselho de Arquitetura e Urbanismo (CAU/BR, 2015).",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0081",
-      "pagina": 42,
-      "valor": "85",
-      "variavel": "construções sem acompanhamento técnico no Brasil",
-      "unidade_de_medida": "%",
-      "denominador": "total de construções no Brasil"
-    },
-    {
-      "claim": "A Lei 11.888/2008, que assegura assistência técnica gratuita a famílias de baixa renda, tem apenas 8 artigos e trata o tema de forma superficial, sem definir metodologia nem obrigar investimento federal.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0102",
-      "pagina": 48,
-      "valor": "8",
-      "variavel": "artigos que compõem a Lei 11.888/2008",
-      "unidade_de_medida": "artigos",
-      "denominador": null
-    },
-    {
-      "claim": "O escritório USINA, de São Paulo, já participou da concepção e execução de mais de 5.000 moradias, além de atuar em urbanização de áreas de interesse social.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0111",
-      "pagina": 52,
-      "valor": "5.000",
-      "variavel": "moradias concebidas e executadas pelo USINA",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "A Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB) entregou 84.916 moradias em Brasília e cidades satélites, das quais 13.512 pelo PMCMV.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0115",
-      "pagina": 54,
-      "valor": "84.916",
-      "variavel": "moradias entregues pela CODHAB em Brasília",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "A regularização fundiária centralizada na CODHAB resultou na entrega de mais de 63 mil documentos de titularidade de imóveis.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0119",
-      "pagina": 55,
-      "valor": "63 mil",
-      "variavel": "documentos de titularidade de imóveis entregues",
-      "unidade_de_medida": "documentos",
-      "denominador": null
-    },
-    {
-      "claim": "A população estimada de Açailândia era de 111.757 habitantes em 2018, com renda média de 1,9 salário mínimo em 2016 e IDHM de 0,672 (dado de 2010).",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0122",
-      "pagina": 57,
-      "valor": "111.757",
-      "variavel": "população estimada de Açailândia",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "O Residencial Aulídia Gonçalves, inaugurado em 2018 em Açailândia, entregou 1.126 unidades habitacionais produzidas pela Caixa Econômica Federal via construtoras privadas, com estimativa de mais de 3.000 famílias beneficiadas ao fim das obras.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0127",
-      "pagina": 59,
-      "valor": "1.126",
-      "variavel": "unidades habitacionais entregues no Residencial Aulídia Gonçalves",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "Piquiá de Baixo está a 12 km da sede de Açailândia, no encontro entre ferrovia, rodovia e distrito industrial.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0129",
-      "pagina": 61,
-      "valor": "12",
-      "variavel": "distância de Piquiá de Baixo à sede de Açailândia",
-      "unidade_de_medida": "km",
-      "denominador": null
-    },
-    {
-      "claim": "Em levantamento da Associação de Moradores realizado em 2008, 96% dos moradores de Piquiá de Baixo optaram por sair da área poluída em vez de permanecer e lutar por melhorias no local.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0130",
-      "pagina": 61,
-      "valor": "96",
-      "variavel": "moradores que optaram por sair do local",
-      "unidade_de_medida": "%",
-      "denominador": "moradores consultados pela Associação de Moradores em 2008"
-    },
-    {
-      "claim": "O Termo de Ajuste de Conduta firmado em maio de 2011 previu a desapropriação de uma área de 38 hectares para o reassentamento de Piquiá de Baixo, com custos assumidos pelo sindicato patronal das guseiras (Sifema).",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0133",
-      "pagina": 62,
-      "valor": "38",
-      "variavel": "área desapropriada para o reassentamento",
-      "unidade_de_medida": "hectares",
-      "denominador": null
-    },
-    {
-      "claim": "A primeira assembleia do projeto participativo do novo bairro de Piquiá de Baixo reuniu 160 famílias, depois divididas em quatro grupos de 40 famílias.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0137",
-      "pagina": 64,
-      "valor": "160",
-      "variavel": "famílias presentes na primeira assembleia",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "No projeto do novo bairro de Piquiá de Baixo, cada grupo de 26 casas conta com uma praça dotada de estação de tratamento de esgoto por sistemas biológicos.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0142",
-      "pagina": 66,
-      "valor": "26",
-      "variavel": "casas por praça no projeto do novo bairro",
-      "unidade_de_medida": "casas",
-      "denominador": null
-    },
-    {
-      "claim": "Alcântara tinha população estimada de 22.083 habitantes em 2018, renda média de 3,3 salários mínimos em 2016 e PIB per capita de 5.422 reais.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0145",
-      "pagina": 68,
-      "valor": "22.083",
-      "variavel": "população estimada de Alcântara",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "Foram investidos 57 milhões de reais em habitação popular em Alcântara, em programa que substituía casas de taipa por alvenaria sem permitir qualquer alteração na planta pelas famílias.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0151",
-      "pagina": 70,
-      "valor": "57 milhões",
-      "variavel": "recursos investidos em habitação em Alcântara",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O programa habitacional de Alcântara gastou em média 90 mil reais por casa, valor alto porque administração e canteiro costumam consumir de 25% a 50% do orçamento em contratos públicos.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0152",
-      "pagina": 71,
-      "valor": "90 mil reais",
-      "variavel": "custo médio por unidade habitacional entregue",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A Prefeitura de Alcântara não tem recursos técnicos para regularizar fundiariamente pelo menos 113 famílias do bairro Baixão do Lobato, como exige o Ministério Público.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0156",
-      "pagina": 72,
-      "valor": "113",
-      "variavel": "famílias moradoras do Baixão do Lobato a regularizar",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A maioria das famílias do Baixão do Lobato vive no local há pelo menos 15 anos, o que lhes abriria caminho para usucapião (aquisição da propriedade pelo uso prolongado).",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0160",
-      "pagina": 74,
-      "valor": "15",
-      "variavel": "tempo de moradia das famílias no local",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "A Lei 11.888/2008 fixa em 3 salários mínimos a renda mensal familiar máxima para ter direito à assistência técnica pública e gratuita, em áreas urbanas ou rurais.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0183",
-      "pagina": 85,
-      "valor": "3",
-      "variavel": "renda mensal familiar máxima prevista na lei",
-      "unidade_de_medida": "salários mínimos",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "Na assessoria técnica o beneficiário participa do projeto e da construção da própria casa; nos programas governamentais ele recebe um pacote de soluções preestabelecido pelo mercado e precisa se adaptar a ele.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0011",
-      "pagina": 16
-    },
-    {
-      "claim": "A assistência técnica gratuita não nasceu com a Lei 11.888/2008: a prática existe no Brasil desde os anos 1970 em iniciativas particulares, e a lei veio regulamentar algo que já existia com pouca expressividade.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0012",
-      "pagina": 16
-    },
-    {
-      "claim": "A obra distingue assistência de assessoria: 'assistência' pressupõe adesão acrítica à inferioridade social dos atendidos, enquanto 'assessoria' supõe perspectiva crítica das relações de dominação, com soluções pensadas junto aos moradores (Kapp, 2018).",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0030",
-      "pagina": 21
-    },
-    {
-      "claim": "A família contemplada por programa habitacional não opina sobre localização, serviços, deslocamento nem divisão dos cômodos: tudo é decidido hierarquicamente entre técnicos, empreiteiras e poder público.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0042",
-      "pagina": 26
-    },
-    {
-      "claim": "Apesar de décadas de investimento, o déficit habitacional brasileiro se mantém praticamente estável: a política, no seu modo de operar, não se provou eficiente nem para reduzi-lo nem para melhorar a qualidade de vida da população de baixa renda.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0065",
-      "pagina": 36
-    },
-    {
-      "claim": "A assessoria é apresentada como evolução da assistência: mantém o limite de renda de três salários mínimos, mas não parte de soluções prontas e sim de uma relação horizontal entre técnicos e assessorados.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0094",
-      "pagina": 45
-    },
-    {
-      "claim": "Na assessoria o foco é o processo, não a solução imediata: a metodologia é construída com os assessorados, que podem redefinir a própria demanda — por exemplo, trocar a reivindicação de asfalto por calçadas e ciclovias.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0095",
-      "pagina": 46
-    },
-    {
-      "claim": "A lei é vista como uma sugestão aos técnicos, e sua efetivação é dificultada pela pouca vontade política e pela resistência do capital imobiliário.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0103",
-      "pagina": 48
-    },
-    {
-      "claim": "No projeto Arquiteto de Família (Niterói) a ação é muito voltada à prestação de assistência, e não fica clara a forma de remuneração dos técnicos nem se há processo de construção de autonomia.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0110",
-      "pagina": 51
-    },
-    {
-      "claim": "O USINA é apresentado como exemplo de processo participativo capaz de gerar soluções urbanas e habitacionais de qualidade superior às da política habitacional tradicional.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0113",
-      "pagina": 53
-    },
-    {
-      "claim": "A CODHAB institucionaliza a assessoria no Distrito Federal com rede estatal de atendimento, postos avançados e técnicos pagos pelo governo, tornando-se referência nacional — embora parte de suas práticas se aproxime da política habitacional tradicional por causa das parcerias com o MCMV.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0120",
-      "pagina": 56
-    },
-    {
-      "claim": "O Maranhão tem poucas experiências de assessoria técnica: em Piquiá de Baixo ela é prestada por profissionais de São Paulo, e em Alcântara a tentativa esbarrou na dificuldade de servidores municipais atuarem em favor dos próprios munícipes e na desagregação da comunidade.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0121",
-      "pagina": 57
-    },
-    {
-      "claim": "A organização de Piquiá de Baixo começou com a Associação Comunitária dos Moradores, em 1989; diante do silêncio de empresas e poder público, moradores ingressaram com ações judiciais e acabaram decidindo desocupar a área.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0131",
-      "pagina": 62
-    },
-    {
-      "claim": "A conquista do reassentamento veio de repertório de luta combinando debates e assembleias com bloqueios de rodovias e fechamento das entradas das indústrias de ferro-gusa.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0135",
-      "pagina": 63
-    },
-    {
-      "claim": "O projeto de Piquiá de Baixo foi aprovado pela prefeitura em 2013 e pela Caixa em 2014, mas as obras só começaram em janeiro de 2019 e ainda estavam em processo — oito anos após o primeiro acordo judicial.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0143",
-      "pagina": 67
-    },
-    {
-      "claim": "A pesquisa não conseguiu ouvir os moradores de Piquiá sobre a assessoria do USINA: a visita foi vetada pelo assessor jurídico da comunidade, por risco ao processo judicial.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0144",
-      "pagina": 67
-    },
-    {
-      "claim": "O Baixão do Lobato é anterior à lei municipal que transformou a área em zona de preservação ambiental, o que produziu um conflito fundiário em curso e insegurança jurídica para os moradores sem título.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0149",
-      "pagina": 69
-    },
-    {
-      "claim": "Alcântara nunca teve planejamento urbano nem fiscalização adequada, e o setor privado não ofereceu loteamentos no mercado legal: a maioria da população tem apenas a posse, não a titularidade da terra.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0162",
-      "pagina": 75
-    },
-    {
-      "claim": "O IPHAN (órgão federal de patrimônio) não aprovou a lei de zoneamento que legalizaria o Baixão do Lobato porque exigia processo participativo com Ministério Público, Defensoria e sociedade, e os vereadores engavetaram a proposta.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0165",
-      "pagina": 76
-    },
-    {
-      "claim": "A equipe técnica da prefeitura concluiu que, sem mudar a lei, seria inviável entregar títulos, pois titular praticamente toda a cidade exigiria o mesmo procedimento em escala municipal.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0167",
-      "pagina": 77
-    },
-    {
-      "claim": "Moradores do Baixão do Lobato, sem título de propriedade, pagam impostos à prefeitura pela ocupação dos lotes — a administração cobra o que lhe rende arrecadação, mas não garante o direito à moradia.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0169",
-      "pagina": 77
-    },
-    {
-      "claim": "Os governos dos municípios estudados não demonstram interesse em colocar os sujeitos no mesmo patamar de decisão; no Distrito Federal, ao contrário, a assistência técnica é organizada e financiada pelo governo.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0174",
-      "pagina": 79
-    },
-    {
-      "claim": "A conclusão propõe fundir assistência e assessoria de forma participativa e integrada, prática que poderia substituir a política habitacional tradicional — mas fica em aberto se os detentores do poder têm interesse nessa mudança.",
-      "unidade_id": "araujo-2019-assessoria-tecnica:u0176",
-      "pagina": 79
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A visita de campo a Piquiá de Baixo foi vetada pela própria comunidade, por orientação de seu assessor jurídico, de modo que a obra não pôde registrar a opinião dos moradores sobre a assessoria do USINA (u0144, p. 67; u0013, p. 17).",
-    "Os dados de produção do PMCMV no Maranhão referem-se a demandas contempladas até o fim de 2016 (u0072, p. 38).",
-    "Os números de inadequação habitacional do Maranhão cobrem apenas as áreas urbanas; com as rurais, seriam maiores (u0074, p. 39).",
-    "O conhecimento sobre como funciona a assessoria técnica vem, em parte, de conversas informais e participação em eventos acadêmicos, e não de observação sistemática (nota 4 da obra, u0089, p. 44).",
-    "O estudo se limita a dois casos no Maranhão e a autora reconhece que as experiências de assistência técnica no Brasil são pontuais, heterogêneas e sem consenso metodológico (u0106, p. 50; u0092, p. 45).",
-    "A obra se apoia em dados secundários (Fundação João Pinheiro, IBGE, Bonduki, Ferreira, Vasconcelos), sem produzir levantamento próprio de déficit."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que a assessoria técnica já é política pública consolidada no Brasil: a obra descreve experiências pontuais e desarticuladas, com a lei ainda pouco reconhecida pela população (u0092, p. 45; u0171, p. 78).",
-    "Não se pode dizer que o reassentamento de Piquiá de Baixo foi concluído: em janeiro de 2019 as obras apenas começavam e seguiam em processo (u0143, p. 67).",
-    "Não se pode generalizar os resultados de Piquiá de Baixo e do Baixão do Lobato para o conjunto do país: são dois casos maranhenses, com trajetórias singulares de conflito industrial e tombamento patrimonial.",
-    "Não se pode atribuir à Lei 11.888/2008 a criação da assistência técnica: a prática é anterior, dos anos 1970, e a lei apenas a regulamentou (u0012, p. 16).",
-    "Não se pode tratar 'assistência técnica' e 'assessoria técnica' como sinônimos: a obra sustenta que a primeira tende ao assistencialismo e a segunda à autonomia das comunidades (u0030, p. 21; u0094, p. 45).",
-    "Não se pode apresentar os números de déficit como medição feita pela pesquisa: são estimativas da Fundação João Pinheiro citadas pela obra (u0033, p. 23; u0073, p. 39).",
-    "Não se pode afirmar que houve participação popular efetiva nos programas habitacionais estudados: a obra descreve o oposto, sem medir grau de participação (u0042, p. 26; u0059, p. 34).",
-    "Não se pode dizer que a política habitacional teve por objetivo explícito manter o déficit: essa é a interpretação crítica do autor, não um achado documentado (u0176, p. 79).",
-    "Não se pode usar o caso do Baixão do Lobato como exemplo de assessoria técnica executada: a assessoria ali não chegou a se efetivar, e a obra relata apenas a tentativa e o impasse burocrático (u0121, p. 57; u0167, p. 77)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "Entra de pleno direito no Acervo de ATHIS: a obra tem como objeto central a assistência e a assessoria técnica em arquitetura e urbanismo para famílias de até 3 salários mínimos, discute a Lei 11.888/2008 artigo por artigo, compara modelos (USINA, Arquiteto de Família, CODHAB) e examina dois casos de produção social do habitat no Maranhão — reassentamento por conflito industrial em Açailândia e regularização fundiária em área tombada em Alcântara."
+ "obra": "araujo-2019-assessoria-tecnica",
+ "titulo": "Assessoria técnica em arquitetura e urbanismo: experiências e desafios com populações de baixa renda em Açailândia - MA e Alcântara - MA",
+ "autoria": "Araújo, Luís Fernando de Sousa",
+ "ano": 2019,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Desenvolvimento Socioespacial e Regional, Universidade Estadual do Maranhão (UEMA), São Luís",
+ "doi_ou_url": null,
+ "tese": "A política habitacional brasileira, ao priorizar a entrega de casas prontas em larga escala, não reduziu o déficit nem melhorou a qualidade de vida dos mais pobres; a assessoria técnica — em que o morador decide junto com arquitetos e engenheiros — é alternativa mais promissora, mas esbarra em burocracia pública, falta de recursos, assistencialismo e interesses privados.",
+ "objetivo": "Discutir a relação entre a política habitacional brasileira praticada desde 1964 e a assistência ou assessoria técnica em arquitetura e urbanismo para construção e reforma de moradias de famílias com renda de até 3 salários mínimos, a partir de dois estudos de caso no Maranhão.",
+ "metodo": "Pesquisa bibliográfica e documental (estado da arte sobre política habitacional desde 1964 e sobre assistência técnica) combinada com pesquisa de campo semiparticipativa em dois estudos de caso: o reassentamento de Piquiá de Baixo (Açailândia) e a tentativa de assessoria no Baixão do Lobato (Alcântara). Foram levantados objetivos da assessoria (regularização fundiária ou construção/reforma) e ouvidos moradores, lideranças comunitárias, servidores públicos e técnicos. A visita a Piquiá foi vetada pela própria comunidade, o que fechou parte do campo.",
+ "corpus_da_obra": "Dois casos no Maranhão: a comunidade de Piquiá de Baixo, em Açailândia, reassentada por acordo judicial com projeto do escritório USINA, e o bairro Baixão do Lobato, em Alcântara, cuja regularização fundiária esbarra em conflito entre zoneamento municipal e tombamento federal. Somam-se três experiências de referência (Arquiteto de Família, USINA, CODHAB), o texto da Lei 11.888/2008 e dados secundários da Fundação João Pinheiro, do IBGE e de autores como Bonduki, Ferreira, Maricato e Vasconcelos.",
+ "achados_quantitativos": [
+  {
+   "claim": "O Brasil tinha, em 2015, déficit habitacional da ordem de 6.355.744 unidades, segundo estimativa da Fundação João Pinheiro (FJP, fundação estadual mineira que calcula oficialmente o déficit).",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0033",
+   "pagina": 23,
+   "valor": "6.355.744",
+   "variavel": "déficit habitacional do Brasil",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "Mesmo com as ações do governo federal em combater os problemas de moradia desde 1964, com o BNH, e passando pelo período democrático com o PMCMV, o Brasil ainda possuía, em 2015, um déficit habitacional1 da ordem de 6.355.744 unidades, segundo estimativa da Fundação João Pinheiro (2018)."
+  },
+  {
+   "claim": "O Sistema Financeiro da Habitação (SFH), por meio do Banco Nacional da Habitação (BNH), construiu 4,3 milhões de moradias, das quais 2,4 milhões para o setor popular e 1,9 milhão para a classe média.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0049",
+   "pagina": 28,
+   "valor": "4,3 milhões",
+   "variavel": "moradias construídas pelo SFH/BNH",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "grandes recursos vindos do recém-criado Fundo de Garantia por Tempo de Serviço (FGTS), em 1967, e o Sistema Brasileiro de Poupança e Empréstimo (SBPE), além de uma rede de agentes promotores e financiadores com capacidade de Os resultados foram expressivos, visto que o Sistema Financeiro da Habitaçã"
+  },
+  {
+   "claim": "Nos conjuntos do BNH a quantidade de quartos raramente ultrapassava dois cômodos, e as famílias atendidas tinham de se adaptar a plantas predefinidas.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0051",
+   "pagina": 29,
+   "valor": "dois",
+   "variavel": "quartos por unidade habitacional",
+   "unidade_de_medida": "cômodos",
+   "denominador": null,
+   "denominador_literal": "Percebe-se, ainda, que a quantidade de quartos raramente ultrapassava dois cômodos, ou seja, todas as famílias atendidas precisavam se adaptar às plantas predefinidas pelo BNH, que em"
+  },
+  {
+   "claim": "Até o ano 2000 o déficit habitacional brasileiro ainda era da ordem de 6,6 milhões de unidades, sendo 5,4 milhões na área urbana e 1,2 milhão na rural.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0056",
+   "pagina": 32,
+   "valor": "6,6 milhões",
+   "variavel": "déficit habitacional do Brasil",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "No entanto, os programas trouxeram alguns problemas, como, por exemplo, a Carta de Crédito Individual, que sem assessoria técnica e com baixo valor de financiamento, estimulou a produção informal de moradia e sem condições de habitabilidade, causando grande Apesar do histórico dos investimentos em m"
+  },
+  {
+   "claim": "Até 2003, cerca de 80% dos recursos dos programas habitacionais foram destinados a famílias com renda superior a 5 salários mínimos.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0057",
+   "pagina": 33,
+   "valor": "80",
+   "variavel": "recursos destinados a famílias com renda acima de 5 salários mínimos",
+   "unidade_de_medida": "%",
+   "denominador": "total de recursos dos programas habitacionais até 2003",
+   "denominador_literal": "Até 2003, cerca de 80% dos recursos desses programas foram destinados a famílias com renda superior a 5 salários mínimos, o que é explicado formalmente pelo ajuste fiscal com relação a investimentos em urbanização e produção de moradias voltados para as camadas de mais baixa renda."
+  },
+  {
+   "claim": "Em São Luís, a COHAB (companhia estadual de habitação) construiu 8.974 unidades em 12 conjuntos, e as cooperativas, 4.194 unidades em 13 conjuntos, entre 1967 e 1980.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0067",
+   "pagina": 37,
+   "valor": "8.974",
+   "variavel": "unidades habitacionais construídas pela COHAB em São Luís",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "A produção da COHAB foi distribuída em 12 conjuntos, totalizando 8.974 unidades."
+  },
+  {
+   "claim": "Na região metropolitana de São Luís foram erguidos o conjunto Maiobão, com 4.770 unidades, em Paço do Lumiar, e o Cidade Operária, com 7.500; os conjuntos do interior somaram 3.891 unidades em 17 municípios.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0069",
+   "pagina": 37,
+   "valor": "4.770",
+   "variavel": "unidades habitacionais do conjunto Maiobão",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "Nesse sentido, foram construídos dois grandes conjuntos habitacionais na região metropolitana de São Luís: o conjunto Maiobão (4.770 unidades), na cidade de Paço do Lumiar, e o conjunto Cidade Operária (7.500 unidades), a sudoeste da capital."
+  },
+  {
+   "claim": "O Programa Minha Casa Minha Vida (PMCMV) produziu 132.493 unidades na Faixa I (0 a 3 salários mínimos) no Maranhão, sendo essa a faixa mais atendida no estado.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0072",
+   "pagina": 38,
+   "valor": "132.493",
+   "variavel": "unidades habitacionais do PMCMV na Faixa I no Maranhão",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "Pelo modus operandi da produção habitacional no Brasil, por meio do de 132.493 unidades habitacionais na Faixa I (0-3 salários mínimos)."
+  },
+  {
+   "claim": "O déficit habitacional do Maranhão era de 392.308 unidades em 2015, com 172.333 nas áreas urbanas e 219.975 nas rurais — o maior quantitativo rural entre os estados —, equivalendo a 20% do estoque de domicílios, o maior índice do país.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0073",
+   "pagina": 39,
+   "valor": "392.308",
+   "variavel": "déficit habitacional no Maranhão",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "No entanto, em 2015 o déficit habitacional apurado pela FJP no Estado estava na ordem de 392.308 unidades, sendo 172.333 nas áreas urbanas e 219.975 nas áreas rurais."
+  },
+  {
+   "claim": "No Maranhão, 484.799 unidades urbanas duráveis apresentavam pelo menos um tipo de carência de infraestrutura, compondo a inadequação (problema distinto do déficit) dos domicílios.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0074",
+   "pagina": 39,
+   "valor": "484.799",
+   "variavel": "domicílios com carência de infraestrutura no Maranhão",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": "domicílios urbanos duráveis do Maranhão",
+   "denominador_literal": "Foram cinco critérios analisados, com os seguintes números para o Maranhão: inadequação domicílios duráveis com pelo menos um tipo de carência de infraestrutura (484.799 unidades)."
+  },
+  {
+   "claim": "Cerca de 85% das construções no Brasil não têm acompanhamento técnico — é a autoconstrução, segundo o Conselho de Arquitetura e Urbanismo (CAU/BR, 2015).",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0081",
+   "pagina": 42,
+   "valor": "85",
+   "variavel": "construções sem acompanhamento técnico no Brasil",
+   "unidade_de_medida": "%",
+   "denominador": "total de construções no Brasil",
+   "denominador_literal": "Dessa forma, as obras residenciais acabam sendo projetadas no momento da execução, gerando gastos desnecessários e problemas construtivos que se estendem após a conclusão da obra O maior engajamento de arquitetos e engenheiros nessa questão pode ser benéfico para o país, pois é um mercado com muitas"
+  },
+  {
+   "claim": "A Lei 11.888/2008, que assegura assistência técnica gratuita a famílias de baixa renda, tem apenas 8 artigos e trata o tema de forma superficial, sem definir metodologia nem obrigar investimento federal.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0102",
+   "pagina": 48,
+   "valor": "8",
+   "variavel": "artigos que compõem a Lei 11.888/2008",
+   "unidade_de_medida": "artigos",
+   "denominador": null,
+   "denominador_literal": "No entanto, não há explicação sobre a metodologia de Desta feita, há de se considerar que esta é uma lei com apenas 8 artigos que tratam de maneira superficial a questão."
+  },
+  {
+   "claim": "O escritório USINA, de São Paulo, já participou da concepção e execução de mais de 5.000 moradias, além de atuar em urbanização de áreas de interesse social.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0111",
+   "pagina": 52,
+   "valor": "5.000",
+   "variavel": "moradias concebidas e executadas pelo USINA",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Esse escritório, vale destacar, já participou da concepção e execução de mais de 5.000 moradias e também atuou na área de planejamento e urbanização de Área de Interesse Social."
+  },
+  {
+   "claim": "A Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB) entregou 84.916 moradias em Brasília e cidades satélites, das quais 13.512 pelo PMCMV.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0115",
+   "pagina": 54,
+   "valor": "84.916",
+   "variavel": "moradias entregues pela CODHAB em Brasília",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Ao longo desses anos, o órgão entregou 84.916 moradias em Brasília e cidades satélites e o BNH foi fundamental nesse processo no tocante ao aspecto financeiro;"
+  },
+  {
+   "claim": "A regularização fundiária centralizada na CODHAB resultou na entrega de mais de 63 mil documentos de titularidade de imóveis.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0119",
+   "pagina": 55,
+   "valor": "63 mil",
+   "variavel": "documentos de titularidade de imóveis entregues",
+   "unidade_de_medida": "documentos",
+   "denominador": null,
+   "denominador_literal": "A centralização no órgão, para a regularização de áreas de interesse social, agilizou os processos, fato que culminou com a entrega de mais de 63 mil documentos de titularidade de imóveis, garantindo a segurança jurídica para as"
+  },
+  {
+   "claim": "A população estimada de Açailândia era de 111.757 habitantes em 2018, com renda média de 1,9 salário mínimo em 2016 e IDHM de 0,672 (dado de 2010).",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0122",
+   "pagina": 57,
+   "valor": "111.757",
+   "variavel": "população estimada de Açailândia",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "De acordo com o Instituto Brasileiro de Geografia e Estatística, a população estimada do município, em 2018, era de 111.757 habitantes."
+  },
+  {
+   "claim": "O Residencial Aulídia Gonçalves, inaugurado em 2018 em Açailândia, entregou 1.126 unidades habitacionais produzidas pela Caixa Econômica Federal via construtoras privadas, com estimativa de mais de 3.000 famílias beneficiadas ao fim das obras.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0127",
+   "pagina": 59,
+   "valor": "1.126",
+   "variavel": "unidades habitacionais entregues no Residencial Aulídia Gonçalves",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "No entanto, segundo a Prefeitura de Açailândia, em 2018 houve a inauguração do Residencial Aulídia Gonçalves (figura abaixo), com a entrega de 1.126 unidades habitacionais produzidas pela CEF, por meio da contratação de construtoras privadas."
+  },
+  {
+   "claim": "Piquiá de Baixo está a 12 km da sede de Açailândia, no encontro entre ferrovia, rodovia e distrito industrial.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0129",
+   "pagina": 61,
+   "valor": "12",
+   "variavel": "distância de Piquiá de Baixo à sede de Açailândia",
+   "unidade_de_medida": "km",
+   "denominador": null,
+   "denominador_literal": "Os primeiros desrespeitos aos direitos sociais começaram com a frustração da população por não ser parte do progresso, pois as vagas de emprego oferecidas eram poucas para a grande quantidade de trabalhadores (ALMEIDA, 2012)."
+  },
+  {
+   "claim": "Em levantamento da Associação de Moradores realizado em 2008, 96% dos moradores de Piquiá de Baixo optaram por sair da área poluída em vez de permanecer e lutar por melhorias no local.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0130",
+   "pagina": 61,
+   "valor": "96",
+   "variavel": "moradores que optaram por sair do local",
+   "unidade_de_medida": "%",
+   "denominador": "moradores consultados pela Associação de Moradores em 2008",
+   "denominador_literal": "A opção escolhida por 96% das pessoas – segundo levantamento da Associação de Moradores, realizado em"
+  },
+  {
+   "claim": "O Termo de Ajuste de Conduta firmado em maio de 2011 previu a desapropriação de uma área de 38 hectares para o reassentamento de Piquiá de Baixo, com custos assumidos pelo sindicato patronal das guseiras (Sifema).",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0133",
+   "pagina": 62,
+   "valor": "38",
+   "variavel": "área desapropriada para o reassentamento",
+   "unidade_de_medida": "hectares",
+   "denominador": null,
+   "denominador_literal": "em maio de 2011, ocasião em que o Município de Açailândia assumiu a responsabilidade pela desapropriação de uma área de 38 hectares e o Sifema foi obrigado a arcar com os custos da desapropriação."
+  },
+  {
+   "claim": "A primeira assembleia do projeto participativo do novo bairro de Piquiá de Baixo reuniu 160 famílias, depois divididas em quatro grupos de 40 famílias.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0137",
+   "pagina": 64,
+   "valor": "160",
+   "variavel": "famílias presentes na primeira assembleia",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "A primeira assembleia de reunião ocorreu com a presença de 160 famílias."
+  },
+  {
+   "claim": "No projeto do novo bairro de Piquiá de Baixo, cada grupo de 26 casas conta com uma praça dotada de estação de tratamento de esgoto por sistemas biológicos.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0142",
+   "pagina": 66,
+   "valor": "26",
+   "variavel": "casas por praça no projeto do novo bairro",
+   "unidade_de_medida": "casas",
+   "denominador": null,
+   "denominador_literal": "A cada 26 casas, existirá uma praça que contará com estação de tratamento de esgoto por intermédio de sistemas biológicos, já que a cidade não conta com rede de saneamento Todo o processo de projeto do novo bairro foi apropriado pela comunidade como parte importante do processo de luta coletiva, for"
+  },
+  {
+   "claim": "Alcântara tinha população estimada de 22.083 habitantes em 2018, renda média de 3,3 salários mínimos em 2016 e PIB per capita de 5.422 reais.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0145",
+   "pagina": 68,
+   "valor": "22.083",
+   "variavel": "população estimada de Alcântara",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "De acordo com o Instituto Brasileiro de Geografia e Estatística, a população estimada em 2018 do município era de 22.083 habitantes."
+  },
+  {
+   "claim": "Foram investidos 57 milhões de reais em habitação popular em Alcântara, em programa que substituía casas de taipa por alvenaria sem permitir qualquer alteração na planta pelas famílias.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0151",
+   "pagina": 70,
+   "valor": "57 milhões",
+   "variavel": "recursos investidos em habitação em Alcântara",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "No total, foram investidos 57 milhões de reais pela política habitacional na cidade (FEITOSA et al., 2018)."
+  },
+  {
+   "claim": "O programa habitacional de Alcântara gastou em média 90 mil reais por casa, valor alto porque administração e canteiro costumam consumir de 25% a 50% do orçamento em contratos públicos.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0152",
+   "pagina": 71,
+   "valor": "90 mil reais",
+   "variavel": "custo médio por unidade habitacional entregue",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Fazendo a média entre quantidade de casas e valor investido, verifica- se um total de 90 mil reais gastos em cada casa do programa."
+  },
+  {
+   "claim": "A Prefeitura de Alcântara não tem recursos técnicos para regularizar fundiariamente pelo menos 113 famílias do bairro Baixão do Lobato, como exige o Ministério Público.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0156",
+   "pagina": 72,
+   "valor": "113",
+   "variavel": "famílias moradoras do Baixão do Lobato a regularizar",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "5.4 O Impasse Territorial no Bairro Baixão do Lobato em Alcântara - MA Em virtude dos problemas fundiários existente em Alcântara, que colocam em risco de desapropriação não apenas comunidades quilombolas na zona rural, mas também bairros inteiros que se instalaram à época da implantação do CLA, pen"
+  },
+  {
+   "claim": "A maioria das famílias do Baixão do Lobato vive no local há pelo menos 15 anos, o que lhes abriria caminho para usucapião (aquisição da propriedade pelo uso prolongado).",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0160",
+   "pagina": 74,
+   "valor": "15",
+   "variavel": "tempo de moradia das famílias no local",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "A maioria das famílias da área já vivem no local há, pelo menos, 15 anos, o que indica o direito a usucapião9."
+  },
+  {
+   "claim": "A Lei 11.888/2008 fixa em 3 salários mínimos a renda mensal familiar máxima para ter direito à assistência técnica pública e gratuita, em áreas urbanas ou rurais.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0183",
+   "pagina": 85,
+   "valor": "3",
+   "variavel": "renda mensal familiar máxima prevista na lei",
+   "unidade_de_medida": "salários mínimos",
+   "denominador": null,
+   "denominador_literal": "2o As famílias com renda mensal de até 3 (três) salários mínimos, residentes em áreas urbanas ou rurais, têm o direito à assistência técnica pública e gratuita para o projeto e a construção de habitação de interesse social para sua própria moradia."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "Na assessoria técnica o beneficiário participa do projeto e da construção da própria casa; nos programas governamentais ele recebe um pacote de soluções preestabelecido pelo mercado e precisa se adaptar a ele.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0011",
+   "pagina": 16
+  },
+  {
+   "claim": "A assistência técnica gratuita não nasceu com a Lei 11.888/2008: a prática existe no Brasil desde os anos 1970 em iniciativas particulares, e a lei veio regulamentar algo que já existia com pouca expressividade.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0012",
+   "pagina": 16
+  },
+  {
+   "claim": "A obra distingue assistência de assessoria: 'assistência' pressupõe adesão acrítica à inferioridade social dos atendidos, enquanto 'assessoria' supõe perspectiva crítica das relações de dominação, com soluções pensadas junto aos moradores (Kapp, 2018).",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0030",
+   "pagina": 21
+  },
+  {
+   "claim": "A família contemplada por programa habitacional não opina sobre localização, serviços, deslocamento nem divisão dos cômodos: tudo é decidido hierarquicamente entre técnicos, empreiteiras e poder público.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0042",
+   "pagina": 26
+  },
+  {
+   "claim": "Apesar de décadas de investimento, o déficit habitacional brasileiro se mantém praticamente estável: a política, no seu modo de operar, não se provou eficiente nem para reduzi-lo nem para melhorar a qualidade de vida da população de baixa renda.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0065",
+   "pagina": 36
+  },
+  {
+   "claim": "A assessoria é apresentada como evolução da assistência: mantém o limite de renda de três salários mínimos, mas não parte de soluções prontas e sim de uma relação horizontal entre técnicos e assessorados.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0094",
+   "pagina": 45
+  },
+  {
+   "claim": "Na assessoria o foco é o processo, não a solução imediata: a metodologia é construída com os assessorados, que podem redefinir a própria demanda — por exemplo, trocar a reivindicação de asfalto por calçadas e ciclovias.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0095",
+   "pagina": 46
+  },
+  {
+   "claim": "A lei é vista como uma sugestão aos técnicos, e sua efetivação é dificultada pela pouca vontade política e pela resistência do capital imobiliário.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0103",
+   "pagina": 48
+  },
+  {
+   "claim": "No projeto Arquiteto de Família (Niterói) a ação é muito voltada à prestação de assistência, e não fica clara a forma de remuneração dos técnicos nem se há processo de construção de autonomia.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0110",
+   "pagina": 51
+  },
+  {
+   "claim": "O USINA é apresentado como exemplo de processo participativo capaz de gerar soluções urbanas e habitacionais de qualidade superior às da política habitacional tradicional.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0113",
+   "pagina": 53
+  },
+  {
+   "claim": "A CODHAB institucionaliza a assessoria no Distrito Federal com rede estatal de atendimento, postos avançados e técnicos pagos pelo governo, tornando-se referência nacional — embora parte de suas práticas se aproxime da política habitacional tradicional por causa das parcerias com o MCMV.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0120",
+   "pagina": 56
+  },
+  {
+   "claim": "O Maranhão tem poucas experiências de assessoria técnica: em Piquiá de Baixo ela é prestada por profissionais de São Paulo, e em Alcântara a tentativa esbarrou na dificuldade de servidores municipais atuarem em favor dos próprios munícipes e na desagregação da comunidade.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0121",
+   "pagina": 57
+  },
+  {
+   "claim": "A organização de Piquiá de Baixo começou com a Associação Comunitária dos Moradores, em 1989; diante do silêncio de empresas e poder público, moradores ingressaram com ações judiciais e acabaram decidindo desocupar a área.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0131",
+   "pagina": 62
+  },
+  {
+   "claim": "A conquista do reassentamento veio de repertório de luta combinando debates e assembleias com bloqueios de rodovias e fechamento das entradas das indústrias de ferro-gusa.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0135",
+   "pagina": 63
+  },
+  {
+   "claim": "O projeto de Piquiá de Baixo foi aprovado pela prefeitura em 2013 e pela Caixa em 2014, mas as obras só começaram em janeiro de 2019 e ainda estavam em processo — oito anos após o primeiro acordo judicial.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0143",
+   "pagina": 67
+  },
+  {
+   "claim": "A pesquisa não conseguiu ouvir os moradores de Piquiá sobre a assessoria do USINA: a visita foi vetada pelo assessor jurídico da comunidade, por risco ao processo judicial.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0144",
+   "pagina": 67
+  },
+  {
+   "claim": "O Baixão do Lobato é anterior à lei municipal que transformou a área em zona de preservação ambiental, o que produziu um conflito fundiário em curso e insegurança jurídica para os moradores sem título.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0149",
+   "pagina": 69
+  },
+  {
+   "claim": "Alcântara nunca teve planejamento urbano nem fiscalização adequada, e o setor privado não ofereceu loteamentos no mercado legal: a maioria da população tem apenas a posse, não a titularidade da terra.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0162",
+   "pagina": 75
+  },
+  {
+   "claim": "O IPHAN (órgão federal de patrimônio) não aprovou a lei de zoneamento que legalizaria o Baixão do Lobato porque exigia processo participativo com Ministério Público, Defensoria e sociedade, e os vereadores engavetaram a proposta.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0165",
+   "pagina": 76
+  },
+  {
+   "claim": "A equipe técnica da prefeitura concluiu que, sem mudar a lei, seria inviável entregar títulos, pois titular praticamente toda a cidade exigiria o mesmo procedimento em escala municipal.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0167",
+   "pagina": 77
+  },
+  {
+   "claim": "Moradores do Baixão do Lobato, sem título de propriedade, pagam impostos à prefeitura pela ocupação dos lotes — a administração cobra o que lhe rende arrecadação, mas não garante o direito à moradia.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0169",
+   "pagina": 77
+  },
+  {
+   "claim": "Os governos dos municípios estudados não demonstram interesse em colocar os sujeitos no mesmo patamar de decisão; no Distrito Federal, ao contrário, a assistência técnica é organizada e financiada pelo governo.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0174",
+   "pagina": 79
+  },
+  {
+   "claim": "A conclusão propõe fundir assistência e assessoria de forma participativa e integrada, prática que poderia substituir a política habitacional tradicional — mas fica em aberto se os detentores do poder têm interesse nessa mudança.",
+   "unidade_id": "araujo-2019-assessoria-tecnica:u0176",
+   "pagina": 79
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A visita de campo a Piquiá de Baixo foi vetada pela própria comunidade, por orientação de seu assessor jurídico, de modo que a obra não pôde registrar a opinião dos moradores sobre a assessoria do USINA (u0144, p. 67; u0013, p. 17).",
+  "Os dados de produção do PMCMV no Maranhão referem-se a demandas contempladas até o fim de 2016 (u0072, p. 38).",
+  "Os números de inadequação habitacional do Maranhão cobrem apenas as áreas urbanas; com as rurais, seriam maiores (u0074, p. 39).",
+  "O conhecimento sobre como funciona a assessoria técnica vem, em parte, de conversas informais e participação em eventos acadêmicos, e não de observação sistemática (nota 4 da obra, u0089, p. 44).",
+  "O estudo se limita a dois casos no Maranhão e a autora reconhece que as experiências de assistência técnica no Brasil são pontuais, heterogêneas e sem consenso metodológico (u0106, p. 50; u0092, p. 45).",
+  "A obra se apoia em dados secundários (Fundação João Pinheiro, IBGE, Bonduki, Ferreira, Vasconcelos), sem produzir levantamento próprio de déficit."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que a assessoria técnica já é política pública consolidada no Brasil: a obra descreve experiências pontuais e desarticuladas, com a lei ainda pouco reconhecida pela população (u0092, p. 45; u0171, p. 78).",
+  "Não se pode dizer que o reassentamento de Piquiá de Baixo foi concluído: em janeiro de 2019 as obras apenas começavam e seguiam em processo (u0143, p. 67).",
+  "Não se pode generalizar os resultados de Piquiá de Baixo e do Baixão do Lobato para o conjunto do país: são dois casos maranhenses, com trajetórias singulares de conflito industrial e tombamento patrimonial.",
+  "Não se pode atribuir à Lei 11.888/2008 a criação da assistência técnica: a prática é anterior, dos anos 1970, e a lei apenas a regulamentou (u0012, p. 16).",
+  "Não se pode tratar 'assistência técnica' e 'assessoria técnica' como sinônimos: a obra sustenta que a primeira tende ao assistencialismo e a segunda à autonomia das comunidades (u0030, p. 21; u0094, p. 45).",
+  "Não se pode apresentar os números de déficit como medição feita pela pesquisa: são estimativas da Fundação João Pinheiro citadas pela obra (u0033, p. 23; u0073, p. 39).",
+  "Não se pode afirmar que houve participação popular efetiva nos programas habitacionais estudados: a obra descreve o oposto, sem medir grau de participação (u0042, p. 26; u0059, p. 34).",
+  "Não se pode dizer que a política habitacional teve por objetivo explícito manter o déficit: essa é a interpretação crítica do autor, não um achado documentado (u0176, p. 79).",
+  "Não se pode usar o caso do Baixão do Lobato como exemplo de assessoria técnica executada: a assessoria ali não chegou a se efetivar, e a obra relata apenas a tentativa e o impasse burocrático (u0121, p. 57; u0167, p. 77)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "Entra de pleno direito no Acervo de ATHIS: a obra tem como objeto central a assistência e a assessoria técnica em arquitetura e urbanismo para famílias de até 3 salários mínimos, discute a Lei 11.888/2008 artigo por artigo, compara modelos (USINA, Arquiteto de Família, CODHAB) e examina dois casos de produção social do habitat no Maranhão — reassentamento por conflito industrial em Açailândia e regularização fundiária em área tombada em Alcântara."
+ }
 }

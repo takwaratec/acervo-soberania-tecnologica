@@ -1,581 +1,624 @@
 {
-  "obra": "neres-2025-assistencia-tecnica",
-  "titulo": "Entre o projetar e o habitar: o acolhimento aos beneficiários na assistência técnica de habitação de interesse social",
-  "autoria": "Neres, Tamara Alves Barbosa",
-  "ano": 2025,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo da Faculdade de Arquitetura e Urbanismo da Universidade de Brasília (FAU/UnB) — dissertação de mestrado, orientação de Cristiane Guinancio, banca com Vânia Loureiro e Orlando Nunes",
-  "doi_ou_url": null,
-  "tese": "A ATHIS (Assistência Técnica para Habitação de Interesse Social — serviço previsto na Lei federal 11.888/2008 para famílias de baixa renda) aplicada a melhorias habitacionais no Distrito Federal produz ganhos reais de habitabilidade e salubridade, mas o acolhimento aos beneficiários — entendido como escuta, protagonismo e responsabilização compartilhada — não se converte em protagonismo pleno: teto orçamentário, sobrecarga das equipes, ausência de registro formal dos acordos e falta de execução das obras limitam a participação ao que cabe no projeto.",
-  "objetivo": "Analisar como o acolhimento aos beneficiários é incorporado aos processos de ATHIS em melhorias habitacionais no Distrito Federal e de que forma as ações institucionais contribuem para efetivar o direito à moradia adequada, comparando uma iniciativa governamental (o Subprograma de Melhorias Habitacionais da CODHAB, Companhia de Desenvolvimento Habitacional do DF) com uma universitária (o projeto de extensão ATHOS, Assessoria Técnica para o Habitar de Origem Social, da FAU/UnB).",
-  "metodo": "Pesquisa qualitativa, de abordagem indutiva e caráter exploratório-descritivo, estruturada como estudo de caso comparativo (método monográfico) de dois arranjos institucionais. Combina revisão bibliográfica e documental, análise de documentos técnicos (cadastros, projetos, orçamentos, relatórios de obra, registros fotográficos), observação participante — a autora foi estagiária da CODHAB em 2021-2022 e extensionista do ATHOS em 2023-2024 —, entrevistas semiestruturadas com as famílias (seis casos, três por grupo), análise espacial no Geoportal da SEDUH (Secretaria de Estado de Desenvolvimento Urbano e Habitação do DF) segundo os raios da Portaria MCid nº 725/2023, entrevista com arquiteto da equipe da CODHAB e formulário online respondido por quatro extensionistas. Os conceitos foram operacionalizados em princípios, critérios, indicadores e verificadores, com triangulação de fontes.",
-  "corpus_da_obra": "Seis famílias beneficiárias: três atendidas pelo Subprograma de Melhorias Habitacionais da CODHAB no Setor Habitacional Sol Nascente (Região Administrativa Sol Nascente/Pôr do Sol, DF), com obras em 2021-2022, e três atendidas pelo projeto ATHOS na Comunidade Dorothy Stang (Sobradinho, DF), com projetos entregues em 2023-2024. Somam-se: entrevista com arquiteto da equipe técnica da CODHAB; questionário online com quatro estudantes extensionistas; documentos institucionais (editais, relatórios, projetos, orçamentos, cartilhas, maquetes); dados secundários da PDAD/CODEPLAN (Pesquisa Distrital por Amostra de Domicílios), Fundação João Pinheiro, IPEDF, IPEA, CAU/DF, IBGE/SINAPI; e bibliografia sobre habitação, autoconstrução, direito à cidade e ATHIS.",
-  "achados_quantitativos": [
-    {
-      "claim": "Segundo a Fundação João Pinheiro (FJP, 2022), o Brasil tinha déficit habitacional de mais de 6 milhões de domicílios, o equivalente a 8,3% do total de moradias do país.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0059",
-      "pagina": 35,
-      "valor": "6 milhões",
-      "variavel": "déficit habitacional (FJP, 2022)",
-      "unidade_de_medida": "domicílios",
-      "denominador": "total de moradias do país (8,3%)"
-    },
-    {
-      "claim": "Entre as famílias em situação de déficit habitacional, 74,5% tinham renda mensal de até dois salários mínimos (FJP, 2022).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0060",
-      "pagina": 35,
-      "valor": "74,5%",
-      "variavel": "famílias em déficit com renda de até dois salários mínimos",
-      "unidade_de_medida": "%",
-      "denominador": "famílias em situação de déficit habitacional"
-    },
-    {
-      "claim": "No Distrito Federal, mais de 20 mil domicílios estavam em situação de habitação precária — moradias rústicas ou improvisadas com limitações de segurança, salubridade e habitabilidade (dados do IPEDF, 2023).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0062",
-      "pagina": 35,
-      "valor": "20 mil",
-      "variavel": "domicílios em habitação precária no DF",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Na pesquisa Datafolha encomendada pelo CAU/BR (Conselho de Arquitetura e Urbanismo do Brasil, 2022), 82% das moradias brasileiras eram construídas sem participação de arquiteto ou engenheiro, e 49% das famílias declaravam não ter recursos para contratar um arquiteto.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0037",
-      "pagina": 28,
-      "valor": "82%",
-      "variavel": "moradias construídas sem profissional de arquitetura ou engenharia",
-      "unidade_de_medida": "%",
-      "denominador": "moradias brasileiras"
-    },
-    {
-      "claim": "A Fundação da Casa Popular, criada em 1946, financiou apenas 16.964 moradias ao longo de dezoito anos.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0086",
-      "pagina": 46,
-      "valor": "16.964",
-      "variavel": "moradias financiadas pela Fundação da Casa Popular em 18 anos",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    },
-    {
-      "claim": "Cerca de 400 entidades atuaram na luta por habitação no Distrito Federal, sobretudo durante as Conferências Distritais de Habitação (Gonçalves, 2024).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0106",
-      "pagina": 50,
-      "valor": "400",
-      "variavel": "entidades de luta por habitação no DF",
-      "unidade_de_medida": "entidades",
-      "denominador": null
-    },
-    {
-      "claim": "A lei distrital que regulamentou a política habitacional do DF (Lei nº 3.877/2006) fixou em até 12 salários mínimos o limite de renda para acesso aos programas habitacionais custeados com recursos do Distrito Federal.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0112",
-      "pagina": 54,
-      "valor": "12 salários mínimos",
-      "variavel": "limite de renda para programas habitacionais do DF",
-      "unidade_de_medida": "salários mínimos",
-      "denominador": null
-    },
-    {
-      "claim": "Com o salário mínimo de R$ 1.518,00 fixado na Lei Orçamentária Anual de 2025, o teto de 12 salários mínimos corresponde a famílias com renda de até R$ 18.216,00 — faixa que a PDAD (Pesquisa Distrital por Amostra de Domicílios, 2021) classifica como de alta renda.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0113",
-      "pagina": 55,
-      "valor": "18.216,00",
-      "variavel": "renda familiar máxima contemplada pelos programas habitacionais do DF",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O Observatório da Arquitetura e Urbanismo do CAU/DF registrou 20 ações de ATHIS (Assistência Técnica para Habitação de Interesse Social) no Distrito Federal entre 2018 e 2022.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0117",
-      "pagina": 58,
-      "valor": "20",
-      "variavel": "ações de ATHIS registradas no DF (2018-2022)",
-      "unidade_de_medida": "ações",
-      "denominador": null
-    },
-    {
-      "claim": "No mesmo período (2018-2022), o painel do CAU/DF aponta 179 Organizações da Sociedade Civil fomentadas, divididas igualmente entre os eixos de Atuação Profissional e de Pesquisa e Extensão.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0117",
-      "pagina": 58,
-      "valor": "179",
-      "variavel": "OSCs fomentadas no DF (2018-2022)",
-      "unidade_de_medida": "organizações",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo dados do site da CODHAB (Companhia de Desenvolvimento Habitacional do Distrito Federal), o Subprograma de Melhorias Habitacionais atendeu 324 famílias entre 2017 e 2024, com prioridade para pessoas idosas, pessoas com deficiência e mulheres chefes de família.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0128",
-      "pagina": 63,
-      "valor": "324",
-      "variavel": "famílias atendidas pelo Subprograma de Melhorias Habitacionais da CODHAB (2017-2024)",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O impacto estimado desse atendimento alcançava 1.200 pessoas, considerando quatro moradores por domicílio (PDAD 2021).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0129",
-      "pagina": 63,
-      "valor": "1.200",
-      "variavel": "pessoas alcançadas pelo Subprograma de Melhorias Habitacionais",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Só na Região Administrativa de São Sebastião o déficit habitacional de 2023 era de 5.106 famílias — cerca de quinze vezes o volume total de famílias atendidas pelo Subprograma de Melhorias Habitacionais da CODHAB no DF.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0129",
-      "pagina": 63,
-      "valor": "5.106",
-      "variavel": "déficit habitacional de São Sebastião em 2023",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O desenho da pesquisa previa cinco famílias por grupo institucional, mas o escopo final ficou em três estudos de família em cada grupo (CODHAB e projeto ATHOS).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0169",
-      "pagina": 77,
-      "valor": "três",
-      "variavel": "estudos de família por grupo institucional",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "No recorte de 2021 do Subprograma de Melhorias Habitacionais havia recursos para cinco famílias credenciadas, com teto de R$ 35.000,00 por reforma e R$ 50.000,00 por reconstrução; três dessas famílias compõem o estudo de caso.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0204",
-      "pagina": 92,
-      "valor": "35.000,00",
-      "variavel": "teto orçamentário por reforma no recorte de 2021",
-      "unidade_de_medida": "R$",
-      "denominador": "R$ 50.000,00 por reconstrução"
-    },
-    {
-      "claim": "A Campanha de Erradicação de Invasões (CEI), que deu origem a Ceilândia em 1971, mobilizou aproximadamente 80 mil pessoas (Negret, 2018).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0206",
-      "pagina": 93,
-      "valor": "80 mil",
-      "variavel": "pessoas mobilizadas pela CEI",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo a PDAD (2024), 72,1% dos moradores do Sol Nascente/Pôr do Sol migraram do Nordeste para a Região Administrativa.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0211",
-      "pagina": 95,
-      "valor": "72,1%",
-      "variavel": "moradores que migraram do Nordeste para a RA Sol Nascente/Pôr do Sol",
-      "unidade_de_medida": "%",
-      "denominador": "população da RA"
-    },
-    {
-      "claim": "Ainda segundo a PDAD (2024), 78% dos domicílios do Sol Nascente/Pôr do Sol localizavam-se em lotes não regularizados.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0211",
-      "pagina": 95,
-      "valor": "78%",
-      "variavel": "domicílios em lotes não regularizados",
-      "unidade_de_medida": "%",
-      "denominador": "domicílios da RA"
-    },
-    {
-      "claim": "A PDAD (2024) registra que 95,5% das famílias do Sol Nascente/Pôr do Sol já tinham abastecimento de água ligado à rede geral, contra 53% em 2018.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0211",
-      "pagina": 95,
-      "valor": "95,5%",
-      "variavel": "famílias com abastecimento de água ligado à rede",
-      "unidade_de_medida": "%",
-      "denominador": "famílias da RA"
-    },
-    {
-      "claim": "Entre os problemas ambientais do território, 64,7% dos moradores relatavam alagamentos durante as chuvas e 34,6% mencionavam esgoto a céu aberto (PDAD 2024).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0211",
-      "pagina": 95,
-      "valor": "64,7%",
-      "variavel": "moradores que relatam alagamentos em chuvas",
-      "unidade_de_medida": "%",
-      "denominador": "moradores da RA"
-    },
-    {
-      "claim": "A irregularidade fundiária do Sol Nascente/Pôr do Sol é medida pela PDAD (2024): 75,6% da população da Região Administrativa declara não possuir imóvel com escritura formal registrada em cartório.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0214",
-      "pagina": 98,
-      "valor": "75,6%",
-      "variavel": "população sem imóvel com escritura formal",
-      "unidade_de_medida": "%",
-      "denominador": "população da RA"
-    },
-    {
-      "claim": "A renda média domiciliar no Sol Nascente/Pôr do Sol era de cerca de R$ 2.190,00, com rendimento médio individual de aproximadamente R$ 1.580,00 (PDAD 2021).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0214",
-      "pagina": 98,
-      "valor": "2.190,00",
-      "variavel": "rendimento médio domiciliar na RA",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "Cerca de 68% da população do Sol Nascente/Pôr do Sol se autodeclarava negra, sendo 56,3% pardos e 12% pretos (PDAD 2021).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0214",
-      "pagina": 98,
-      "valor": "68%",
-      "variavel": "população autodeclarada negra",
-      "unidade_de_medida": "%",
-      "denominador": "população da RA"
-    },
-    {
-      "claim": "O núcleo familiar de Maria Clara, no Trecho 03 do Sol Nascente, era composto inicialmente por nove pessoas, morando em um cômodo com sala e cozinha, um banheiro e um único quarto.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0255",
-      "pagina": 124,
-      "valor": "nove",
-      "variavel": "moradores do núcleo familiar",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "A demolição e a reconstrução da casa de Maria Clara resultaram em três quartos, cozinha e sala integrados, além de banheiro com porta e área de serviço com tanque.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0261",
-      "pagina": 138,
-      "valor": "três",
-      "variavel": "quartos criados na reconstrução",
-      "unidade_de_medida": "quartos",
-      "denominador": null
-    },
-    {
-      "claim": "No caso da família de Evandro e Gisele (Sol Nascente, Trecho 02), o raio de 1,5 km em torno da casa alcançava cinco instituições escolares públicas (três no Sol Nascente e duas em Ceilândia) e o raio de 2,5 km, cinco equipamentos de saúde.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0247",
-      "pagina": 117,
-      "valor": "cinco",
-      "variavel": "escolas públicas no raio de 1,5 km",
-      "unidade_de_medida": "instituições escolares",
-      "denominador": null
-    },
-    {
-      "claim": "No caso da família de Maria Clara (Trecho 03), o raio de 1,5 km alcançava apenas uma instituição escolar pública e não havia nenhum equipamento público de saúde no raio de 2,5 km.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0276",
-      "pagina": 143,
-      "valor": "uma",
-      "variavel": "escolas públicas no raio de 1,5 km",
-      "unidade_de_medida": "instituições escolares",
-      "denominador": "raio de 2,5 km sem equipamento de saúde"
-    },
-    {
-      "claim": "No caso da família de Vanessa (Trecho 03), o raio de 1,5 km também alcançava apenas uma instituição escolar pública e nenhum equipamento público de saúde no raio de 2,5 km.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0318",
-      "pagina": 170,
-      "valor": "uma",
-      "variavel": "escolas públicas no raio de 1,5 km",
-      "unidade_de_medida": "instituições escolares",
-      "denominador": "raio de 2,5 km sem equipamento de saúde"
-    },
-    {
-      "claim": "Duas das três residências atendidas pela CODHAB não dispunham de abastecimento formal de água e receberam caixa d'água e sistema de alimentação de água fria.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0337",
-      "pagina": 177,
-      "valor": "duas",
-      "variavel": "residências sem abastecimento formal de água",
-      "unidade_de_medida": "residências",
-      "denominador": "três residências estudadas"
-    },
-    {
-      "claim": "A ocupação Dorothy Stang, iniciada em 2015 em Sobradinho (DF) pelo movimento Frente Nacional de Luta, reunia aproximadamente 544 famílias (Costa, 2019).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0359",
-      "pagina": 183,
-      "valor": "544",
-      "variavel": "famílias na ocupação Dorothy Stang em 2015",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "No levantamento socioeconômico do assentamento Dorothy Stang (Relatório Técnico-científico, 2025), 29% das famílias entrevistadas viviam com renda domiciliar inferior a R$ 1.000,00.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0361",
-      "pagina": 185,
-      "valor": "29%",
-      "variavel": "famílias com renda domiciliar inferior a R$ 1.000,00",
-      "unidade_de_medida": "%",
-      "denominador": "famílias entrevistadas no assentamento"
-    },
-    {
-      "claim": "Ainda no mesmo levantamento, apenas 26% da população do assentamento tinha emprego formal estável.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0361",
-      "pagina": 185,
-      "valor": "26%",
-      "variavel": "população com emprego formal estável",
-      "unidade_de_medida": "%",
-      "denominador": "população do assentamento"
-    },
-    {
-      "claim": "A média de moradores por domicílio na Dorothy Stang era de 3,5 pessoas e 43% dos lares eram chefiados por mulheres.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0362",
-      "pagina": 185,
-      "valor": "3,5",
-      "variavel": "média de moradores por domicílio",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Do universo de cinco famílias atendidas pelo projeto ATHOS, três foram selecionadas para o estudo de caso.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0371",
-      "pagina": 189,
-      "valor": "três",
-      "variavel": "famílias selecionadas para o estudo de caso",
-      "unidade_de_medida": "famílias",
-      "denominador": "cinco famílias atendidas pelo projeto"
-    },
-    {
-      "claim": "O projeto ATHOS adotou 60 m² como limite máximo de área construída, parâmetro usado para manter a proposta executável pela família.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0381",
-      "pagina": 193,
-      "valor": "60",
-      "variavel": "área construída máxima adotada no projeto",
-      "unidade_de_medida": "m² (metros quadrados)",
-      "denominador": null
-    },
-    {
-      "claim": "Para a casa de Ana Maria, a equipe do ATHOS estimou obra de aproximadamente R$ 130 mil (com demolição integral e novas fundações), mas a família relata ter gastado menos de R$ 50 mil, executando apenas parte do previsto.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0398",
-      "pagina": 210,
-      "valor": "130 mil",
-      "variavel": "valor estimado da obra pela equipe técnica",
-      "unidade_de_medida": "R$",
-      "denominador": "menos de R$ 50 mil efetivamente gastos, segundo a moradora"
-    },
-    {
-      "claim": "Na casa de Ana Maria, o raio de 1,5 km alcançava uma instituição escolar pública e o raio de 2,5 km, um equipamento público de saúde.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0406",
-      "pagina": 213,
-      "valor": "1,5 km",
-      "variavel": "raio de análise de equipamentos públicos",
-      "unidade_de_medida": "km",
-      "denominador": "uma escola e um equipamento de saúde"
-    },
-    {
-      "claim": "A residência de Anastácia abrigava dois núcleos familiares no mesmo lote: ela com os filhos mais novos e a filha mais velha com marido e filho.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0421",
-      "pagina": 220,
-      "valor": "dois",
-      "variavel": "núcleos familiares na residência",
-      "unidade_de_medida": "núcleos familiares",
-      "denominador": null
-    },
-    {
-      "claim": "A moradora Pâmela defendia que o atendimento deveria seguir 'pelo menos 80% do que a gente queria', como parâmetro de aderência do projeto ao desejo da família.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0457",
-      "pagina": 248,
-      "valor": "80%",
-      "variavel": "aderência ao desejo da moradora, na avaliação dela",
-      "unidade_de_medida": "%",
-      "denominador": null
-    },
-    {
-      "claim": "Passados mais de dezoito meses, o projeto elaborado para Anastácia ainda não havia sido executado.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0487",
-      "pagina": 266,
-      "valor": "dezoito meses",
-      "variavel": "intervalo entre entrega do projeto e execução",
-      "unidade_de_medida": "meses",
-      "denominador": null
-    },
-    {
-      "claim": "O formulário online aplicado aos extensionistas do ATHOS obteve respostas de quatro estudantes.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0488",
-      "pagina": 266,
-      "valor": "quatro",
-      "variavel": "extensionistas respondentes",
-      "unidade_de_medida": "estudantes",
-      "denominador": null
-    },
-    {
-      "claim": "O arquiteto da equipe técnica da CODHAB entrevistado estimou que a equipe conseguia equilibrar as demandas dos moradores com as possibilidades técnicas e orçamentárias em cerca de 60% a 70% dos casos.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0624",
-      "pagina": 305,
-      "valor": "60% a 70%",
-      "variavel": "casos com demandas conciliadas, na estimativa do arquiteto",
-      "unidade_de_medida": "%",
-      "denominador": null
-    },
-    {
-      "claim": "A equipe técnica da CODHAB contava com 11 técnicos ao todo (engenheiro, arquitetos e técnicos de edificações), dos quais seis arquitetos atuavam diretamente no atendimento.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0636",
-      "pagina": 307,
-      "valor": "11",
-      "variavel": "técnicos na equipe da CODHAB",
-      "unidade_de_medida": "técnicos",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A obra conclui que há limitações nos atendimentos de ATHIS em melhorias habitacionais no DF: na CODHAB, baixa participação nas escolhas e frustração com acabamentos sob teto orçamentário e prazos; no projeto ATHOS, baixa viabilidade de execução para famílias de renda muito baixa, o que impede que o acolhimento se converta plenamente em protagonismo.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0008",
-      "pagina": 8
-    },
-    {
-      "claim": "O objetivo geral declarado é analisar como o acolhimento aos beneficiários é incorporado aos processos de ATHIS em melhorias habitacionais no Distrito Federal e de que forma essas práticas contribuem para efetivar o direito à moradia adequada.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0021",
-      "pagina": 21
-    },
-    {
-      "claim": "A pesquisa se declara explicitamente distinta de uma Avaliação Pós-Ocupação (APO): o objeto não é o ambiente físico construído, mas a percepção dos moradores sobre o atendimento recebido e seus efeitos subjetivos.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0023",
-      "pagina": 21
-    },
-    {
-      "claim": "Os recursos do Subprograma de Melhorias Habitacionais da CODHAB não vêm do Fundo Distrital de Habitação de Interesse Social (FUNDHIS), o que evidencia desconexão entre o financiamento habitacional e a qualificação de moradias e limita a institucionalização e a perenidade do programa.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0122",
-      "pagina": 61
-    },
-    {
-      "claim": "A obra avalia que, embora o Subprograma de Melhorias Habitacionais adote diretrizes metodológicas consistentes e promova participação, a combinação de atendimento individualizado com entraves orçamentários restringe seu impacto estrutural a soluções pontuais.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0131",
-      "pagina": 64
-    },
-    {
-      "claim": "O projeto ATHOS adota o termo 'assessoria' e não 'assistência' técnica: segundo Lopes e Cardoso (2022), a assessoria se distingue por forte articulação com movimentos sociais e por buscar autonomia em relação ao Estado e ao mercado, e o projeto entende o habitar como relação com vizinhança, bairro e cidade.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0136",
-      "pagina": 65
-    },
-    {
-      "claim": "O ATHOS nasceu de um Acordo de Cooperação Técnica entre a UnB e a CODHAB (projetos pela universidade, obras pela companhia), com intervenções em São Sebastião (2019) e Brazlândia (2022); com o fim do acordo, em 2023, passou a atuar de forma autônoma na Comunidade Dorothy Stang.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0139",
-      "pagina": 66
-    },
-    {
-      "claim": "A obra reconhece que a universidade não se propõe a suprir, de forma contínua e em larga escala, demandas que são estruturalmente de responsabilidade do Estado, e pergunta até que ponto a assistência técnica transforma quando limitada ao projeto, sem execução de obra.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0142",
-      "pagina": 67
-    },
-    {
-      "claim": "O acolhimento é importado da saúde: o Ministério da Saúde o define como 'postura ética que implica na escuta do usuário em suas queixas, no reconhecimento do seu protagonismo e na responsabilização compartilhada pela resolução dos problemas'.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0161",
-      "pagina": 74
-    },
-    {
-      "claim": "A pesquisa é um estudo de caso indutivo, sem pretensão de generalização: os resultados não representam a totalidade da atuação das instituições analisadas, mas um retrato significativo de padrões, limites e potencialidades.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0167",
-      "pagina": 76
-    },
-    {
-      "claim": "A seleção dos casos está ligada à trajetória da pesquisadora: estágio na CODHAB entre 2021 e 2022 (atendimentos no Sol Nascente) e participação no projeto ATHOS entre 2023 e 2024 (Comunidade Dorothy Stang).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0173",
-      "pagina": 78
-    },
-    {
-      "claim": "O projeto ATHOS não tem financiamento próprio para obra: os recursos disponíveis custeiam apenas bolsas de estudantes extensionistas, de modo que a execução fica a cargo das próprias famílias.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0195",
-      "pagina": 89
-    },
-    {
-      "claim": "A diferença de arranjo institucional aparece na participação: no ATHOS os moradores atuam como coautores do projeto, enquanto na CODHAB a participação dos beneficiários se restringe, em grande medida, a alinhar suas necessidades ao padrão de intervenção possível.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0198",
-      "pagina": 90
-    },
-    {
-      "claim": "Para evitar enviesamento, a pesquisadora excluiu da amostra o projeto em que participou diretamente da elaboração técnica, tratando as observações do período de estágio como registro pontual e sinalizado.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0216",
-      "pagina": 99
-    },
-    {
-      "claim": "O projeto entregue à família de Evandro e Gisele manteve a sala como ambiente de entrada, abriu a cozinha para a sala, criou poço de ventilação com ventilação cruzada, redimensionou os quartos e reposicionou a área de serviço — soluções que a moradora associa a conforto e salubridade.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0229",
-      "pagina": 104
-    },
-    {
-      "claim": "A moradora relata que, antes da obra, a casa era motivo de vergonha e afastamento social ('nunca recebia antes porque eu tinha vergonha'); depois da intervenção, passou a receber visitas com tranquilidade, o que a obra lê como transformação do significado da casa.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0234",
-      "pagina": 112
-    },
-    {
-      "claim": "No caso da família de Maria Clara, apenas o princípio da escuta foi plenamente atendido; protagonismo, comunicação e responsabilização não puderam ser avaliados porque a entrevistada (filha, atual moradora) não participou do atendimento, conduzido pela mãe.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0284",
-      "pagina": 148
-    },
-    {
-      "claim": "A obra aponta que a ausência de diálogo claro sobre os procedimentos construtivos — e não só sobre o resultado — fez a moradora relativizar a intervenção: ela atribuiu ao próprio esforço o que foi execução técnica, o que evidencia falha de comunicação sobre a complexidade das etapas.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0307",
-      "pagina": 166
-    },
-    {
-      "claim": "Na perspectiva do arquiteto da equipe da CODHAB, os dois desafios centrais são o orçamento restrito para resolver inadequações e acabamentos e a administração das expectativas dos moradores, que tendem a valorizar o acabamento visível e a se sentir desassistidos quando ele não vem.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0346",
-      "pagina": 180
-    },
-    {
-      "claim": "O arquiteto entrevistado afirma que a demanda crescente tornou 'humanamente impossível' criar vínculo maior com os moradores, o que faz o atendimento parecer frio e apenas técnico — a sobrecarga da equipe é apresentada como causa estrutural da falta de acolhimento.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0351",
-      "pagina": 181
-    },
-    {
-      "claim": "No caso de Ana Maria, como parte das orientações técnicas não foi seguida (sobretudo a execução estrutural prevista), a obra afirma não ser possível assegurar a plena segurança construtiva da residência, ainda que reconheça ganhos de salubridade e convivência.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0419",
-      "pagina": 219
-    },
-    {
-      "claim": "No grupo do ATHOS, o caso de Anastácia é o único em que escuta, protagonismo e responsabilização foram todos considerados atendidos — mas o projeto não havia sido executado mais de dezoito meses após a entrega, o que separa acolhimento de efetivação.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0446",
-      "pagina": 236
-    },
-    {
-      "claim": "No caso de Pâmela, o acolhimento é avaliado como fragilizado apesar de ela ter sido a beneficiária que mais recebeu visitas: a moradora aprovou o projeto 'só para andar' e afirma que fará 'do meu jeito', o que a obra lê como não apropriação do processo.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0469",
-      "pagina": 256
-    },
-    {
-      "claim": "A obra conclui que o formato participativo do ATHOS favoreceu a atribuição de usos e sentidos ao espaço doméstico, mas a formalização incompleta das propostas e a descontinuidade da etapa executiva geraram frustração quanto a demandas centrais, com destaque para os pedidos de laje.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0478",
-      "pagina": 262
-    },
-    {
-      "claim": "A comparação final sustenta que os dois modelos se complementam: a CODHAB viabiliza a dimensão prática e a mudança concreta na qualidade de vida, enquanto o ATHOS enfatiza a dimensão educativa e participativa; ambos, porém, enfrentam os mesmos limites estruturais (território, posse da terra, corresponsabilização e orçamento).",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0500",
-      "pagina": 272
-    },
-    {
-      "claim": "A obra registra que um dos casos da CODHAB terminou o atendimento ainda em situação de coabitação, porque a execução das vedações internas não estava prevista no orçamento inicial — o que ilustra o limite entre 'correção do essencial' e 'integração do desejável'.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0508",
-      "pagina": 276
-    },
-    {
-      "claim": "A análise comparativa mostra que a execução da obra influencia decisivamente a percepção: mesmo com menor grau de acolhimento, as famílias atendidas pela CODHAB avaliaram melhor as intervenções por causa da entrega material do produto final.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0515",
-      "pagina": 278
-    },
-    {
-      "claim": "A conclusão é que nenhuma das duas iniciativas assegura efetivação plena do direito à moradia adequada: a CODHAB reforça o direito em situações críticas, mas sob recursos limitados; o ATHOS amplia a compreensão da moradia adequada incorporando aspectos simbólicos, mas sem executar as soluções.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0517",
-      "pagina": 279
-    },
-    {
-      "claim": "A obra declara que os resultados não são generalizações sobre o histórico da CODHAB ou do projeto ATHOS, mas recorte específico de estudos de caso que pode revelar dinâmicas mais amplas.",
-      "unidade_id": "neres-2025-assistencia-tecnica:u0521",
-      "pagina": 279
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A amostra ficou em três famílias por grupo, embora o desenho previsse cinco; a redução permitiu aprofundar as entrevistas, mas a obra reconhece limitação de representação quantitativa e do tempo de campo, que impediu observar desdobramentos ou fazer mais visitas (u0169, p.77).",
-    "Em um dos casos da CODHAB a entrevistada foi a filha da beneficiária, que não participou do atendimento nem do acompanhamento da obra; não havia família substituta disponível, o que limita a avaliação de protagonismo e responsabilização naquele caso (u0219, u0221, p.100; u0287, p.149).",
-    "A dificuldade de contato com as famílias (telefones desatualizados, visitas de porta em porta em fins de semana) interferiu na celeridade da pesquisa (u0215, p.99; u0370, u0373, p.189).",
-    "Os resultados não são generalizações sobre o histórico da CODHAB ou do projeto ATHOS: são recorte de estudos de caso, ainda que possam revelar dinâmicas mais amplas (u0167, p.76; u0521, p.279).",
-    "A autora afirma que uma amostra mais ampla daria maior representatividade e precisão, e que os achados não permitem avaliar de forma absoluta a qualidade ou o desempenho dos programas (u0523, p.280).",
-    "A dimensão ecológica do habitar não foi objetivamente mensurada; o recorte analítico restringiu-se a adequação cultural, localização e segurança de posse, escolha justificada pela escassez de estudos sobre essas dimensões na perspectiva dos beneficiários (u0183, p.83; u0158, p.73).",
-    "A universidade não se propõe a suprir, de forma contínua e em larga escala, demandas de responsabilidade do Estado, e o projeto ATHOS não executa obras — o que a obra trata como limite institucional da experiência universitária (u0142, p.67; u0513, p.277).",
-    "Por razões éticas não foram solicitados documentos de posse às famílias, de modo que a análise fundiária combinou o Geoportal com a declaração dos moradores e, em alguns casos, presume-se certidão positiva (u0190, p.86; u0243, p.115)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode dizer que a CODHAB atende em escala compatível com a demanda: foram 324 famílias entre 2017 e 2024, enquanto só São Sebastião tinha déficit de 5.106 famílias em 2023 — cerca de quinze vezes o total atendido (u0128, u0129, p.63).",
-    "Não se pode apresentar o Subprograma de Melhorias Habitacionais como programa de larga escala ou com financiamento estável: ele não usa recursos do FUNDHIS e depende de emendas parlamentares, sem fundo permanente (u0122, p.61; u0197, p.90).",
-    "Não se pode afirmar que o projeto ATHOS executou obras: o projeto entrega documentação técnica e não tem financiamento de execução; das cinco famílias atendidas, apenas uma realizou intervenções, por conta própria e de forma parcial (u0195, p.89; u0503, p.274).",
-    "Não se pode tratar as falas das famílias como avaliação técnica das obras: a pesquisa não é Avaliação Pós-Ocupação e não mediu desempenho construtivo, patologias ou satisfação com critérios objetivos (u0023, p.21; u0160, p.74).",
-    "Não se pode dizer que os lotes estudados são regularizados: nenhum dos seis casos tinha escritura formal registrada, ainda que todos estejam em Área de Regularização de Interesse Social (ARIS) (u0243, p.115; u0311, p.168; u0338, p.177).",
-    "Não se pode generalizar o acolhimento: em um caso da CODHAB (Maria Clara) apenas a escuta foi plenamente atendida e, em um caso do ATHOS (Pâmela), o acolhimento foi considerado fragilizado apesar do grande número de visitas (u0284, p.148; u0469, p.256).",
-    "Não se pode dizer que o acolhimento garante resultado: a obra mostra que as famílias da CODHAB avaliaram melhor as intervenções mesmo com menor acolhimento, porque houve entrega material da obra (u0515, p.278).",
-    "Não se pode afirmar que o cumprimento da Portaria MCid nº 725/2023 ocorre em todos os casos: no Sol Nascente havia apenas uma escola em um dos casos e nenhum equipamento de saúde no raio de 2,5 km em dois deles (u0276, u0318, p.143 e p.170).",
-    "Não se pode usar os dados da FJP, do IPEDF, da PDAD ou do CAU/DF como achados primários da autora: são dados secundários citados pela obra (u0059, p.35; u0211, p.95; u0117, p.58).",
-    "Não se pode apresentar os '80%' de aderência ao desejo da moradora como critério técnico da pesquisa: é a fala de uma beneficiária sobre o que consideraria um bom atendimento (u0457, p.248).",
-    "Não se pode estender a reclamação sobre a 'primeira leva' de atendimentos do ATHOS a todos os moradores do projeto: a afirmação é de uma entrevistada sobre sua percepção, sem verificação junto aos demais (u0457, p.248; u0684, p.317).",
-    "Não se pode usar R$ 35.000,00 e R$ 50.000,00 como os valores atuais do programa: são os tetos do recorte de 2021, já defasados frente à alta de custos de materiais (u0204, p.92).",
-    "Não se pode dizer que a pesquisa mediu efeitos na saúde dos moradores: as melhorias de salubridade são descritas tecnicamente e percebidas pelas famílias, sem medição sanitária ou epidemiológica (u0419, p.219; u0508, p.276).",
-    "Não se pode tratar a obra como estudo de ATHIS rural ou de ATER (extensão rural): o escopo é urbano — Sol Nascente e Comunidade Dorothy Stang, no Distrito Federal (u0193, u0359, p.88 e p.183).",
-    "Não se pode dizer que a Lei 11.888/2008 está efetivada: a obra a trata como marco legal cuja prática enfrenta obstáculos de orçamento, escala e acesso à terra (u0067, p.37; u0518, p.279).",
-    "Não se pode apresentar o projeto ATHOS como política pública: é extensão universitária sem execução de obra, e a própria obra cobra o comprometimento do Estado para viabilizar as propostas (u0142, p.67; u0513, p.277)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "É uma das obras mais diretamente pertinentes ao eixo ATHIS do acervo e a única, entre as fichadas até aqui, que desloca o foco da produção do projeto para o atendimento: examina como duas instituições — uma estatal (CODHAB) e uma universitária (ATHOS/UnB) — acolhem famílias de baixa renda em melhorias habitacionais no Distrito Federal, com seis casos acompanhados e critérios operacionalizados de escuta, protagonismo e responsabilização. Serve ao acervo como fonte sobre a prática da Lei 11.888/2008 em melhorias habitacionais, sobre a diferença entre assistência e assessoria técnica, sobre os limites orçamentários do programa distrital e sobre o uso de moradia adequada como parâmetro de avaliação. É limítrofe porque não é avaliação de desempenho construtivo nem estudo de projeto arquitetônico: é estudo de caso qualitativo, de amostra pequena e sem pretensão de generalização, cujos números sobre território e déficit são dados secundários."
+ "obra": "neres-2025-assistencia-tecnica",
+ "titulo": "Entre o projetar e o habitar: o acolhimento aos beneficiários na assistência técnica de habitação de interesse social",
+ "autoria": "Neres, Tamara Alves Barbosa",
+ "ano": 2025,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo da Faculdade de Arquitetura e Urbanismo da Universidade de Brasília (FAU/UnB) — dissertação de mestrado, orientação de Cristiane Guinancio, banca com Vânia Loureiro e Orlando Nunes",
+ "doi_ou_url": null,
+ "tese": "A ATHIS (Assistência Técnica para Habitação de Interesse Social — serviço previsto na Lei federal 11.888/2008 para famílias de baixa renda) aplicada a melhorias habitacionais no Distrito Federal produz ganhos reais de habitabilidade e salubridade, mas o acolhimento aos beneficiários — entendido como escuta, protagonismo e responsabilização compartilhada — não se converte em protagonismo pleno: teto orçamentário, sobrecarga das equipes, ausência de registro formal dos acordos e falta de execução das obras limitam a participação ao que cabe no projeto.",
+ "objetivo": "Analisar como o acolhimento aos beneficiários é incorporado aos processos de ATHIS em melhorias habitacionais no Distrito Federal e de que forma as ações institucionais contribuem para efetivar o direito à moradia adequada, comparando uma iniciativa governamental (o Subprograma de Melhorias Habitacionais da CODHAB, Companhia de Desenvolvimento Habitacional do DF) com uma universitária (o projeto de extensão ATHOS, Assessoria Técnica para o Habitar de Origem Social, da FAU/UnB).",
+ "metodo": "Pesquisa qualitativa, de abordagem indutiva e caráter exploratório-descritivo, estruturada como estudo de caso comparativo (método monográfico) de dois arranjos institucionais. Combina revisão bibliográfica e documental, análise de documentos técnicos (cadastros, projetos, orçamentos, relatórios de obra, registros fotográficos), observação participante — a autora foi estagiária da CODHAB em 2021-2022 e extensionista do ATHOS em 2023-2024 —, entrevistas semiestruturadas com as famílias (seis casos, três por grupo), análise espacial no Geoportal da SEDUH (Secretaria de Estado de Desenvolvimento Urbano e Habitação do DF) segundo os raios da Portaria MCid nº 725/2023, entrevista com arquiteto da equipe da CODHAB e formulário online respondido por quatro extensionistas. Os conceitos foram operacionalizados em princípios, critérios, indicadores e verificadores, com triangulação de fontes.",
+ "corpus_da_obra": "Seis famílias beneficiárias: três atendidas pelo Subprograma de Melhorias Habitacionais da CODHAB no Setor Habitacional Sol Nascente (Região Administrativa Sol Nascente/Pôr do Sol, DF), com obras em 2021-2022, e três atendidas pelo projeto ATHOS na Comunidade Dorothy Stang (Sobradinho, DF), com projetos entregues em 2023-2024. Somam-se: entrevista com arquiteto da equipe técnica da CODHAB; questionário online com quatro estudantes extensionistas; documentos institucionais (editais, relatórios, projetos, orçamentos, cartilhas, maquetes); dados secundários da PDAD/CODEPLAN (Pesquisa Distrital por Amostra de Domicílios), Fundação João Pinheiro, IPEDF, IPEA, CAU/DF, IBGE/SINAPI; e bibliografia sobre habitação, autoconstrução, direito à cidade e ATHIS.",
+ "achados_quantitativos": [
+  {
+   "claim": "Segundo a Fundação João Pinheiro (FJP, 2022), o Brasil tinha déficit habitacional de mais de 6 milhões de domicílios, o equivalente a 8,3% do total de moradias do país.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0059",
+   "pagina": 35,
+   "valor": "6 milhões",
+   "variavel": "déficit habitacional (FJP, 2022)",
+   "unidade_de_medida": "domicílios",
+   "denominador": "total de moradias do país (8,3%)",
+   "denominador_literal": "Segundo os dados mais recentes da Fundação João Pinheiro (FJP, 2022), o Brasil apresenta um déficit habitacional de mais de 6 milhões de domicílios, o que corresponde a 8,3% do total de moradias."
+  },
+  {
+   "claim": "Entre as famílias em situação de déficit habitacional, 74,5% tinham renda mensal de até dois salários mínimos (FJP, 2022).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0060",
+   "pagina": 35,
+   "valor": "74,5%",
+   "variavel": "famílias em déficit com renda de até dois salários mínimos",
+   "unidade_de_medida": "%",
+   "denominador": "famílias em situação de déficit habitacional",
+   "denominador_literal": "Os dados indicam uma correlação significativa entre o déficit habitacional e a renda familiar: no Brasil, 74,5% das famílias em situação de déficit possuem renda mensal de até dois salários mínimos (FJP, 2022)."
+  },
+  {
+   "claim": "No Distrito Federal, mais de 20 mil domicílios estavam em situação de habitação precária — moradias rústicas ou improvisadas com limitações de segurança, salubridade e habitabilidade (dados do IPEDF, 2023).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0062",
+   "pagina": 35,
+   "valor": "20 mil",
+   "variavel": "domicílios em habitação precária no DF",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Apesar dos números de ônus excessivo com aluguel serem predominantemente expressivos, o gráfico revela que mais de 20 mil domicílios vivem em situação de habitação precária no Distrito Federal, ou seja, moradias rústicas e/ou improvisadas, com limitações em termos de segurança, salubridade e habitab"
+  },
+  {
+   "claim": "Na pesquisa Datafolha encomendada pelo CAU/BR (Conselho de Arquitetura e Urbanismo do Brasil, 2022), 82% das moradias brasileiras eram construídas sem participação de arquiteto ou engenheiro, e 49% das famílias declaravam não ter recursos para contratar um arquiteto.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0037",
+   "pagina": 28,
+   "valor": "82%",
+   "variavel": "moradias construídas sem profissional de arquitetura ou engenharia",
+   "unidade_de_medida": "%",
+   "denominador": "moradias brasileiras",
+   "denominador_literal": "Segundo pesquisa Datafolha realizada em parceria com o Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR, 2022), 82% das moradias brasileiras são construídas sem a participação de profissionais de arquitetura ou engenharia."
+  },
+  {
+   "claim": "A Fundação da Casa Popular, criada em 1946, financiou apenas 16.964 moradias ao longo de dezoito anos.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0086",
+   "pagina": 46,
+   "valor": "16.964",
+   "variavel": "moradias financiadas pela Fundação da Casa Popular em 18 anos",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Em 1946 houve uma tentativa de responder a essa crise com a lei de congelamento dos aluguéis e a criação da Fundação da Casa Popular, que, ao longo de dezoito anos, financiou apenas 16.964 moradias."
+  },
+  {
+   "claim": "Cerca de 400 entidades atuaram na luta por habitação no Distrito Federal, sobretudo durante as Conferências Distritais de Habitação (Gonçalves, 2024).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0106",
+   "pagina": 50,
+   "valor": "400",
+   "variavel": "entidades de luta por habitação no DF",
+   "unidade_de_medida": "entidades",
+   "denominador": null,
+   "denominador_literal": "Estima-se que cerca de 400 entidades atuaram ativamente na luta por habitação no DF, especialmente durante as Conferências Distritais de Habitação (Gonçalves, 2024)."
+  },
+  {
+   "claim": "A lei distrital que regulamentou a política habitacional do DF (Lei nº 3.877/2006) fixou em até 12 salários mínimos o limite de renda para acesso aos programas habitacionais custeados com recursos do Distrito Federal.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0112",
+   "pagina": 54,
+   "valor": "12 salários mínimos",
+   "variavel": "limite de renda para programas habitacionais do DF",
+   "unidade_de_medida": "salários mínimos",
+   "denominador": null,
+   "denominador_literal": "4º, §2º, que o limite de renda para acesso aos programas habitacionais custeados com recursos do DF é de até 12 salários mínimos."
+  },
+  {
+   "claim": "Com o salário mínimo de R$ 1.518,00 fixado na Lei Orçamentária Anual de 2025, o teto de 12 salários mínimos corresponde a famílias com renda de até R$ 18.216,00 — faixa que a PDAD (Pesquisa Distrital por Amostra de Domicílios, 2021) classifica como de alta renda.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0113",
+   "pagina": 55,
+   "valor": "18.216,00",
+   "variavel": "renda familiar máxima contemplada pelos programas habitacionais do DF",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Considerando o salário mínimo vigente, fixado em R$ 1.518,00 pela Lei Orçamentária Anual de 2025, esse enquadramento permite que famílias com renda de até R$ 18.216,00 sejam contempladas pelos programas habitacionais."
+  },
+  {
+   "claim": "O Observatório da Arquitetura e Urbanismo do CAU/DF registrou 20 ações de ATHIS (Assistência Técnica para Habitação de Interesse Social) no Distrito Federal entre 2018 e 2022.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0117",
+   "pagina": 58,
+   "valor": "20",
+   "variavel": "ações de ATHIS registradas no DF (2018-2022)",
+   "unidade_de_medida": "ações",
+   "denominador": null,
+   "denominador_literal": "No período entre 2018 e 2022, foram registradas 20 ações de ATHIS no Distrito Federal, organizadas em diferentes subcategorias, tais como: capacitação/cursos, credenciamento, eventos e seminários, acordos de cooperação técnica, cartilhas e publicações técnicas, patrocínio de projetos e palestras púb"
+  },
+  {
+   "claim": "No mesmo período (2018-2022), o painel do CAU/DF aponta 179 Organizações da Sociedade Civil fomentadas, divididas igualmente entre os eixos de Atuação Profissional e de Pesquisa e Extensão.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0117",
+   "pagina": 58,
+   "valor": "179",
+   "variavel": "OSCs fomentadas no DF (2018-2022)",
+   "unidade_de_medida": "organizações",
+   "denominador": null,
+   "denominador_literal": "Além disso, o painel do CAU/DF aponta que, entre os anos analisados, foram fomentadas 179 Organizações da Sociedade Civil (OSCs), Esse dado sinaliza um importante investimento no fortalecimento da sociedade civil como agente produtor de moradia social."
+  },
+  {
+   "claim": "Segundo dados do site da CODHAB (Companhia de Desenvolvimento Habitacional do Distrito Federal), o Subprograma de Melhorias Habitacionais atendeu 324 famílias entre 2017 e 2024, com prioridade para pessoas idosas, pessoas com deficiência e mulheres chefes de família.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0128",
+   "pagina": 63,
+   "valor": "324",
+   "variavel": "famílias atendidas pelo Subprograma de Melhorias Habitacionais da CODHAB (2017-2024)",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Segundo dados disponíveis no site da CODHAB, entre 2017 e 2024 foram atendidas 324 famílias, com prioridade para pessoas idosas, pessoas com deficiência e mulheres chefes de família."
+  },
+  {
+   "claim": "O impacto estimado desse atendimento alcançava 1.200 pessoas, considerando quatro moradores por domicílio (PDAD 2021).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0129",
+   "pagina": 63,
+   "valor": "1.200",
+   "variavel": "pessoas alcançadas pelo Subprograma de Melhorias Habitacionais",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "Embora o impacto estimado alcance 1.200 pessoas (considerando quatro moradores por domicílio, PDAD 2021), o número é residual."
+  },
+  {
+   "claim": "Só na Região Administrativa de São Sebastião o déficit habitacional de 2023 era de 5.106 famílias — cerca de quinze vezes o volume total de famílias atendidas pelo Subprograma de Melhorias Habitacionais da CODHAB no DF.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0129",
+   "pagina": 63,
+   "valor": "5.106",
+   "variavel": "déficit habitacional de São Sebastião em 2023",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Apenas na Região Administrativa de São Sebastião, o déficit habitacional de 2023 era de 5.106 famílias, superando em quinze vezes todo o volume Esse cenário ilustra um paradoxo recorrente nas políticas sociais urbanas: programas bem desenhados, com metodologias sensíveis e soluções eficazes em peque"
+  },
+  {
+   "claim": "O desenho da pesquisa previa cinco famílias por grupo institucional, mas o escopo final ficou em três estudos de família em cada grupo (CODHAB e projeto ATHOS).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0169",
+   "pagina": 77,
+   "valor": "três",
+   "variavel": "estudos de família por grupo institucional",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "O escopo delimitado constitui três estudos de famílias em cada grupo institucional."
+  },
+  {
+   "claim": "No recorte de 2021 do Subprograma de Melhorias Habitacionais havia recursos para cinco famílias credenciadas, com teto de R$ 35.000,00 por reforma e R$ 50.000,00 por reconstrução; três dessas famílias compõem o estudo de caso.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0204",
+   "pagina": 92,
+   "valor": "35.000,00",
+   "variavel": "teto orçamentário por reforma no recorte de 2021",
+   "unidade_de_medida": "R$",
+   "denominador": "R$ 50.000,00 por reconstrução",
+   "denominador_literal": "R$ 35.000,00 para reforma e R$ 50.000,00 para reconstrução."
+  },
+  {
+   "claim": "A Campanha de Erradicação de Invasões (CEI), que deu origem a Ceilândia em 1971, mobilizou aproximadamente 80 mil pessoas (Negret, 2018).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0206",
+   "pagina": 93,
+   "valor": "80 mil",
+   "variavel": "pessoas mobilizadas pela CEI",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "Segundo Negret (2018), “a cidade da Ceilândia surgiu em decorrência da Campanha de Erradicação de Favelas – CEI, que foi o primeiro projeto de erradicação de favelas realizado no Distrito Federal pelo governo local”, mobilizando aproximadamente 80 mil pessoas."
+  },
+  {
+   "claim": "Segundo a PDAD (2024), 72,1% dos moradores do Sol Nascente/Pôr do Sol migraram do Nordeste para a Região Administrativa.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0211",
+   "pagina": 95,
+   "valor": "72,1%",
+   "variavel": "moradores que migraram do Nordeste para a RA Sol Nascente/Pôr do Sol",
+   "unidade_de_medida": "%",
+   "denominador": "população da RA",
+   "denominador_literal": "Negret (2018) lembra que, desde a construção de Brasília, “houve forte migração de diversos estados do Brasil, principalmente do Nordeste” isso é evidenciado por dados da PDAD (2024), que aponta que 72,1% migraram do Nordeste para a RA."
+  },
+  {
+   "claim": "Ainda segundo a PDAD (2024), 78% dos domicílios do Sol Nascente/Pôr do Sol localizavam-se em lotes não regularizados.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0211",
+   "pagina": 95,
+   "valor": "78%",
+   "variavel": "domicílios em lotes não regularizados",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios da RA",
+   "denominador_literal": "Em relação à mobilidade e infraestrutura viária, 72,4% dos domicílios estão atualmente em ruas asfaltadas, embora ainda persista a precariedade: 31% das vias permanecem não pavimentadas e 63% apresentam processos erosivos, enquanto 78% dos domicílios localizam-se em lotes não regularizados."
+  },
+  {
+   "claim": "A PDAD (2024) registra que 95,5% das famílias do Sol Nascente/Pôr do Sol já tinham abastecimento de água ligado à rede geral, contra 53% em 2018.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0211",
+   "pagina": 95,
+   "valor": "95,5%",
+   "variavel": "famílias com abastecimento de água ligado à rede",
+   "unidade_de_medida": "%",
+   "denominador": "famílias da RA",
+   "denominador_literal": "Entretanto, os dados mais recentes da PDAD (2024) indicam avanços significativos: 95,5% das famílias já possuem abastecimento de água ligado à rede."
+  },
+  {
+   "claim": "Entre os problemas ambientais do território, 64,7% dos moradores relatavam alagamentos durante as chuvas e 34,6% mencionavam esgoto a céu aberto (PDAD 2024).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0211",
+   "pagina": 95,
+   "valor": "64,7%",
+   "variavel": "moradores que relatam alagamentos em chuvas",
+   "unidade_de_medida": "%",
+   "denominador": "moradores da RA",
+   "denominador_literal": "Os problemas ambientais nas proximidades também se destacam: 60,2% dos moradores relatam descarte inadequado de entulho, 34,6% mencionam esgoto a céu aberto e 64,7% afirmam ocorrência de alagamentos durante chuvas."
+  },
+  {
+   "claim": "A irregularidade fundiária do Sol Nascente/Pôr do Sol é medida pela PDAD (2024): 75,6% da população da Região Administrativa declara não possuir imóvel com escritura formal registrada em cartório.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0214",
+   "pagina": 98,
+   "valor": "75,6%",
+   "variavel": "população sem imóvel com escritura formal",
+   "unidade_de_medida": "%",
+   "denominador": "população da RA",
+   "denominador_literal": "Mapa 3: Áreas de Regularização de Interesse Social (ARIS) no Setor Habitacional Sol Nascente Os dados da PDAD (2024) evidenciam a irregularidade fundiária do território: 75,6% da população da RA declara não possuir imóvel com escritura formal registrada em cartório."
+  },
+  {
+   "claim": "A renda média domiciliar no Sol Nascente/Pôr do Sol era de cerca de R$ 2.190,00, com rendimento médio individual de aproximadamente R$ 1.580,00 (PDAD 2021).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0214",
+   "pagina": 98,
+   "valor": "2.190,00",
+   "variavel": "rendimento médio domiciliar na RA",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "No que se refere à renda, a PDAD (2021) aponta rendimento médio individual de aproximadamente R$ 1.580,00 e rendimento médio domiciliar de cerca de R$ 2.190,006."
+  },
+  {
+   "claim": "Cerca de 68% da população do Sol Nascente/Pôr do Sol se autodeclarava negra, sendo 56,3% pardos e 12% pretos (PDAD 2021).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0214",
+   "pagina": 98,
+   "valor": "68%",
+   "variavel": "população autodeclarada negra",
+   "unidade_de_medida": "%",
+   "denominador": "população da RA",
+   "denominador_literal": "Em termos sociodemográficos, 50,8% da população é composta por mulheres e cerca de 68% se autodeclara negra (sendo 56,3% pardos e 12% pretos)."
+  },
+  {
+   "claim": "O núcleo familiar de Maria Clara, no Trecho 03 do Sol Nascente, era composto inicialmente por nove pessoas, morando em um cômodo com sala e cozinha, um banheiro e um único quarto.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0255",
+   "pagina": 124,
+   "valor": "nove",
+   "variavel": "moradores do núcleo familiar",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "O núcleo familiar desta residência era composto, em sua configuração inicial, por Maria Clara, seu marido, seus filhos e outros familiares, totalizando nove pessoas."
+  },
+  {
+   "claim": "A demolição e a reconstrução da casa de Maria Clara resultaram em três quartos, cozinha e sala integrados, além de banheiro com porta e área de serviço com tanque.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0261",
+   "pagina": 138,
+   "valor": "três",
+   "variavel": "quartos criados na reconstrução",
+   "unidade_de_medida": "quartos",
+   "denominador": null,
+   "denominador_literal": "A Figura 32 ilustra a evolução da obra, com a elevação das paredes em bloco de concreto, a execução de pilares em concreto armado e a finalização das vedações verticais, restando apenas a instalação de As Figura 33 e Figura 34 evidenciam os novos ambientes internos após a intervenção, destacando o g"
+  },
+  {
+   "claim": "No caso da família de Evandro e Gisele (Sol Nascente, Trecho 02), o raio de 1,5 km em torno da casa alcançava cinco instituições escolares públicas (três no Sol Nascente e duas em Ceilândia) e o raio de 2,5 km, cinco equipamentos de saúde.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0247",
+   "pagina": 117,
+   "valor": "cinco",
+   "variavel": "escolas públicas no raio de 1,5 km",
+   "unidade_de_medida": "instituições escolares",
+   "denominador": null,
+   "denominador_literal": "O mapeamento do raio de 1,5 km em relação à habitação (mapa 6) identifica cinco instituições escolares públicas, sendo três localizadas no Sol Nascente e duas em Ceilândia."
+  },
+  {
+   "claim": "No caso da família de Maria Clara (Trecho 03), o raio de 1,5 km alcançava apenas uma instituição escolar pública e não havia nenhum equipamento público de saúde no raio de 2,5 km.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0276",
+   "pagina": 143,
+   "valor": "uma",
+   "variavel": "escolas públicas no raio de 1,5 km",
+   "unidade_de_medida": "instituições escolares",
+   "denominador": "raio de 2,5 km sem equipamento de saúde",
+   "denominador_literal": "Mapa 11: Raio de acesso adequado a equipamentos de saúde no entorno da habitação de Maria Clara A análise com um raio de 1,5 km a partir da habitação (mapa 10) identifica apenas uma instituição escolar pública, localizada na RA do Sol Nascente."
+  },
+  {
+   "claim": "No caso da família de Vanessa (Trecho 03), o raio de 1,5 km também alcançava apenas uma instituição escolar pública e nenhum equipamento público de saúde no raio de 2,5 km.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0318",
+   "pagina": 170,
+   "valor": "uma",
+   "variavel": "escolas públicas no raio de 1,5 km",
+   "unidade_de_medida": "instituições escolares",
+   "denominador": "raio de 2,5 km sem equipamento de saúde",
+   "denominador_literal": "A análise com raio de 1,5 km a partir da habitação (Mapa 14) identifica apenas uma instituição escolar pública, localizada na RA do Sol Nascente."
+  },
+  {
+   "claim": "Duas das três residências atendidas pela CODHAB não dispunham de abastecimento formal de água e receberam caixa d'água e sistema de alimentação de água fria.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0337",
+   "pagina": 177,
+   "valor": "duas",
+   "variavel": "residências sem abastecimento formal de água",
+   "unidade_de_medida": "residências",
+   "denominador": "três residências estudadas",
+   "denominador_literal": "No que se refere à infraestrutura, duas das três residências não dispunham de abastecimento formal de água e foram contempladas com a instalação de caixa d’água e sistema de alimentação de água fria."
+  },
+  {
+   "claim": "A ocupação Dorothy Stang, iniciada em 2015 em Sobradinho (DF) pelo movimento Frente Nacional de Luta, reunia aproximadamente 544 famílias (Costa, 2019).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0359",
+   "pagina": 183,
+   "valor": "544",
+   "variavel": "famílias na ocupação Dorothy Stang em 2015",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "contexto em que essas ações se desenvolveram, apresenta-se a seguir a caracterização do A ocupação urbana Dorothy Stang teve início em 2015, estruturando-se, inicialmente, por meio do movimento social “Frente Nacional de Luta” (FNL), que reunia aproximadamente 544 famílias (COSTA, 2019)."
+  },
+  {
+   "claim": "No levantamento socioeconômico do assentamento Dorothy Stang (Relatório Técnico-científico, 2025), 29% das famílias entrevistadas viviam com renda domiciliar inferior a R$ 1.000,00.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0361",
+   "pagina": 185,
+   "valor": "29%",
+   "variavel": "famílias com renda domiciliar inferior a R$ 1.000,00",
+   "unidade_de_medida": "%",
+   "denominador": "famílias entrevistadas no assentamento",
+   "denominador_literal": "Entre as famílias entrevistadas, 29% vivem com renda domiciliar inferior a R$ 1.000,00 negócios como principal fonte de renda, o que evidencia a relevância econômica dessas atividades de subsistência."
+  },
+  {
+   "claim": "Ainda no mesmo levantamento, apenas 26% da população do assentamento tinha emprego formal estável.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0361",
+   "pagina": 185,
+   "valor": "26%",
+   "variavel": "população com emprego formal estável",
+   "unidade_de_medida": "%",
+   "denominador": "população do assentamento",
+   "denominador_literal": "Apenas 26% da população possui emprego formal estável, condição que garante maior segurança financeira, acesso a crédito e possibilidade de investimentos de longo prazo."
+  },
+  {
+   "claim": "A média de moradores por domicílio na Dorothy Stang era de 3,5 pessoas e 43% dos lares eram chefiados por mulheres.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0362",
+   "pagina": 185,
+   "valor": "3,5",
+   "variavel": "média de moradores por domicílio",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "Além disso, a média de moradores por domicílio é de 3,5 pessoas e 43% dos lares são chefiados por mulheres, revelando uma dimensão importante da organização comunitária."
+  },
+  {
+   "claim": "Do universo de cinco famílias atendidas pelo projeto ATHOS, três foram selecionadas para o estudo de caso.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0371",
+   "pagina": 189,
+   "valor": "três",
+   "variavel": "famílias selecionadas para o estudo de caso",
+   "unidade_de_medida": "famílias",
+   "denominador": "cinco famílias atendidas pelo projeto",
+   "denominador_literal": "A partir do diálogo com vizinhos, foi possível obter números atualizados de telefone, o que permitiu a realização das conversas por meio de chamadas telefônicas25, juntamente com o intermédio de comunicação com a Assim, a seleção de três famílias, no universo de cinco atendidas pelo projeto, foi def"
+  },
+  {
+   "claim": "O projeto ATHOS adotou 60 m² como limite máximo de área construída, parâmetro usado para manter a proposta executável pela família.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0381",
+   "pagina": 193,
+   "valor": "60",
+   "variavel": "área construída máxima adotada no projeto",
+   "unidade_de_medida": "m² (metros quadrados)",
+   "denominador": null,
+   "denominador_literal": "Dessa forma, a proposta por uma solução térrea visava garantir estabilidade estrutural e qualidade construtiva, mesmo que implicasse em adequar o desejo inicial da (ii) Limitação de área construída: O projeto estabeleceu como parâmetro máximo 60 m² de área construída, medida definida para viabilizar"
+  },
+  {
+   "claim": "Para a casa de Ana Maria, a equipe do ATHOS estimou obra de aproximadamente R$ 130 mil (com demolição integral e novas fundações), mas a família relata ter gastado menos de R$ 50 mil, executando apenas parte do previsto.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0398",
+   "pagina": 210,
+   "valor": "130 mil",
+   "variavel": "valor estimado da obra pela equipe técnica",
+   "unidade_de_medida": "R$",
+   "denominador": "menos de R$ 50 mil efetivamente gastos, segundo a moradora",
+   "denominador_literal": "O valor estimado pela equipe técnica para a residência de Ana Maria foi de aproximadamente R$ 130 mil, contemplando a demolição integral da edificação, execução de novas fundações, retirada do aterro, além da implantação de sistemas elétricos, hidráulicos e acabamentos."
+  },
+  {
+   "claim": "Na casa de Ana Maria, o raio de 1,5 km alcançava uma instituição escolar pública e o raio de 2,5 km, um equipamento público de saúde.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0406",
+   "pagina": 213,
+   "valor": "1,5 km",
+   "variavel": "raio de análise de equipamentos públicos",
+   "unidade_de_medida": "km",
+   "denominador": "uma escola e um equipamento de saúde",
+   "denominador_literal": "A análise com um raio de 1,5 km a partir da habitação (mapa 20) identifica uma instituição escolar pública, que, pela fala da moradora, atende às necessidades de seu neto."
+  },
+  {
+   "claim": "A residência de Anastácia abrigava dois núcleos familiares no mesmo lote: ela com os filhos mais novos e a filha mais velha com marido e filho.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0421",
+   "pagina": 220,
+   "valor": "dois",
+   "variavel": "núcleos familiares na residência",
+   "unidade_de_medida": "núcleos familiares",
+   "denominador": null,
+   "denominador_literal": "Mapa 22: Localização da habitação da família Anastácia no Comunidade Dorothy Stang A residência é ocupada por dois núcleos familiares, sendo que um é constituído por Anastácia29 e seus filhos mais novos – duas crianças, e o outro, a filha mais velha de Anastácia, seu marido e o filho do casal, que à"
+  },
+  {
+   "claim": "A moradora Pâmela defendia que o atendimento deveria seguir 'pelo menos 80% do que a gente queria', como parâmetro de aderência do projeto ao desejo da família.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0457",
+   "pagina": 248,
+   "valor": "80%",
+   "variavel": "aderência ao desejo da moradora, na avaliação dela",
+   "unidade_de_medida": "%",
+   "denominador": null,
+   "denominador_literal": "Eu sei que esses sabem mais que a gente mas tinha que seguir pelo menos 80% do que a gente queria."
+  },
+  {
+   "claim": "Passados mais de dezoito meses, o projeto elaborado para Anastácia ainda não havia sido executado.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0487",
+   "pagina": 266,
+   "valor": "dezoito meses",
+   "variavel": "intervalo entre entrega do projeto e execução",
+   "unidade_de_medida": "meses",
+   "denominador": null,
+   "denominador_literal": "Entretanto, a principal questão observada é que, passados mais de dezoito meses, o projeto ainda não havia sido executado."
+  },
+  {
+   "claim": "O formulário online aplicado aos extensionistas do ATHOS obteve respostas de quatro estudantes.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0488",
+   "pagina": 266,
+   "valor": "quatro",
+   "variavel": "extensionistas respondentes",
+   "unidade_de_medida": "estudantes",
+   "denominador": null,
+   "denominador_literal": "Como parte dos procedimentos metodológicos, foi aplicado um formulário36 online, cujas respostas de quatro estudantes trazem elementos convergentes sobre os desafios enfrentados e os ganhos Os relatos apontam que a dificuldade de comunicação é um aspecto recorrente na ATHIS, sobretudo quando as famí"
+  },
+  {
+   "claim": "O arquiteto da equipe técnica da CODHAB entrevistado estimou que a equipe conseguia equilibrar as demandas dos moradores com as possibilidades técnicas e orçamentárias em cerca de 60% a 70% dos casos.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0624",
+   "pagina": 305,
+   "valor": "60% a 70%",
+   "variavel": "casos com demandas conciliadas, na estimativa do arquiteto",
+   "unidade_de_medida": "%",
+   "denominador": null,
+   "denominador_literal": "E conseguimos equilibrar os pratos em cerca de 60% a 70% dos casos."
+  },
+  {
+   "claim": "A equipe técnica da CODHAB contava com 11 técnicos ao todo (engenheiro, arquitetos e técnicos de edificações), dos quais seis arquitetos atuavam diretamente no atendimento.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0636",
+   "pagina": 307,
+   "valor": "11",
+   "variavel": "técnicos na equipe da CODHAB",
+   "unidade_de_medida": "técnicos",
+   "denominador": null,
+   "denominador_literal": "São 11 técnicos ao todo, com engenheiro, arquitetos e técnicos de edificações."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A obra conclui que há limitações nos atendimentos de ATHIS em melhorias habitacionais no DF: na CODHAB, baixa participação nas escolhas e frustração com acabamentos sob teto orçamentário e prazos; no projeto ATHOS, baixa viabilidade de execução para famílias de renda muito baixa, o que impede que o acolhimento se converta plenamente em protagonismo.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0008",
+   "pagina": 8
+  },
+  {
+   "claim": "O objetivo geral declarado é analisar como o acolhimento aos beneficiários é incorporado aos processos de ATHIS em melhorias habitacionais no Distrito Federal e de que forma essas práticas contribuem para efetivar o direito à moradia adequada.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0021",
+   "pagina": 21
+  },
+  {
+   "claim": "A pesquisa se declara explicitamente distinta de uma Avaliação Pós-Ocupação (APO): o objeto não é o ambiente físico construído, mas a percepção dos moradores sobre o atendimento recebido e seus efeitos subjetivos.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0023",
+   "pagina": 21
+  },
+  {
+   "claim": "Os recursos do Subprograma de Melhorias Habitacionais da CODHAB não vêm do Fundo Distrital de Habitação de Interesse Social (FUNDHIS), o que evidencia desconexão entre o financiamento habitacional e a qualificação de moradias e limita a institucionalização e a perenidade do programa.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0122",
+   "pagina": 61
+  },
+  {
+   "claim": "A obra avalia que, embora o Subprograma de Melhorias Habitacionais adote diretrizes metodológicas consistentes e promova participação, a combinação de atendimento individualizado com entraves orçamentários restringe seu impacto estrutural a soluções pontuais.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0131",
+   "pagina": 64
+  },
+  {
+   "claim": "O projeto ATHOS adota o termo 'assessoria' e não 'assistência' técnica: segundo Lopes e Cardoso (2022), a assessoria se distingue por forte articulação com movimentos sociais e por buscar autonomia em relação ao Estado e ao mercado, e o projeto entende o habitar como relação com vizinhança, bairro e cidade.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0136",
+   "pagina": 65
+  },
+  {
+   "claim": "O ATHOS nasceu de um Acordo de Cooperação Técnica entre a UnB e a CODHAB (projetos pela universidade, obras pela companhia), com intervenções em São Sebastião (2019) e Brazlândia (2022); com o fim do acordo, em 2023, passou a atuar de forma autônoma na Comunidade Dorothy Stang.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0139",
+   "pagina": 66
+  },
+  {
+   "claim": "A obra reconhece que a universidade não se propõe a suprir, de forma contínua e em larga escala, demandas que são estruturalmente de responsabilidade do Estado, e pergunta até que ponto a assistência técnica transforma quando limitada ao projeto, sem execução de obra.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0142",
+   "pagina": 67
+  },
+  {
+   "claim": "O acolhimento é importado da saúde: o Ministério da Saúde o define como 'postura ética que implica na escuta do usuário em suas queixas, no reconhecimento do seu protagonismo e na responsabilização compartilhada pela resolução dos problemas'.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0161",
+   "pagina": 74
+  },
+  {
+   "claim": "A pesquisa é um estudo de caso indutivo, sem pretensão de generalização: os resultados não representam a totalidade da atuação das instituições analisadas, mas um retrato significativo de padrões, limites e potencialidades.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0167",
+   "pagina": 76
+  },
+  {
+   "claim": "A seleção dos casos está ligada à trajetória da pesquisadora: estágio na CODHAB entre 2021 e 2022 (atendimentos no Sol Nascente) e participação no projeto ATHOS entre 2023 e 2024 (Comunidade Dorothy Stang).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0173",
+   "pagina": 78
+  },
+  {
+   "claim": "O projeto ATHOS não tem financiamento próprio para obra: os recursos disponíveis custeiam apenas bolsas de estudantes extensionistas, de modo que a execução fica a cargo das próprias famílias.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0195",
+   "pagina": 89
+  },
+  {
+   "claim": "A diferença de arranjo institucional aparece na participação: no ATHOS os moradores atuam como coautores do projeto, enquanto na CODHAB a participação dos beneficiários se restringe, em grande medida, a alinhar suas necessidades ao padrão de intervenção possível.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0198",
+   "pagina": 90
+  },
+  {
+   "claim": "Para evitar enviesamento, a pesquisadora excluiu da amostra o projeto em que participou diretamente da elaboração técnica, tratando as observações do período de estágio como registro pontual e sinalizado.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0216",
+   "pagina": 99
+  },
+  {
+   "claim": "O projeto entregue à família de Evandro e Gisele manteve a sala como ambiente de entrada, abriu a cozinha para a sala, criou poço de ventilação com ventilação cruzada, redimensionou os quartos e reposicionou a área de serviço — soluções que a moradora associa a conforto e salubridade.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0229",
+   "pagina": 104
+  },
+  {
+   "claim": "A moradora relata que, antes da obra, a casa era motivo de vergonha e afastamento social ('nunca recebia antes porque eu tinha vergonha'); depois da intervenção, passou a receber visitas com tranquilidade, o que a obra lê como transformação do significado da casa.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0234",
+   "pagina": 112
+  },
+  {
+   "claim": "No caso da família de Maria Clara, apenas o princípio da escuta foi plenamente atendido; protagonismo, comunicação e responsabilização não puderam ser avaliados porque a entrevistada (filha, atual moradora) não participou do atendimento, conduzido pela mãe.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0284",
+   "pagina": 148
+  },
+  {
+   "claim": "A obra aponta que a ausência de diálogo claro sobre os procedimentos construtivos — e não só sobre o resultado — fez a moradora relativizar a intervenção: ela atribuiu ao próprio esforço o que foi execução técnica, o que evidencia falha de comunicação sobre a complexidade das etapas.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0307",
+   "pagina": 166
+  },
+  {
+   "claim": "Na perspectiva do arquiteto da equipe da CODHAB, os dois desafios centrais são o orçamento restrito para resolver inadequações e acabamentos e a administração das expectativas dos moradores, que tendem a valorizar o acabamento visível e a se sentir desassistidos quando ele não vem.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0346",
+   "pagina": 180
+  },
+  {
+   "claim": "O arquiteto entrevistado afirma que a demanda crescente tornou 'humanamente impossível' criar vínculo maior com os moradores, o que faz o atendimento parecer frio e apenas técnico — a sobrecarga da equipe é apresentada como causa estrutural da falta de acolhimento.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0351",
+   "pagina": 181
+  },
+  {
+   "claim": "No caso de Ana Maria, como parte das orientações técnicas não foi seguida (sobretudo a execução estrutural prevista), a obra afirma não ser possível assegurar a plena segurança construtiva da residência, ainda que reconheça ganhos de salubridade e convivência.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0419",
+   "pagina": 219
+  },
+  {
+   "claim": "No grupo do ATHOS, o caso de Anastácia é o único em que escuta, protagonismo e responsabilização foram todos considerados atendidos — mas o projeto não havia sido executado mais de dezoito meses após a entrega, o que separa acolhimento de efetivação.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0446",
+   "pagina": 236
+  },
+  {
+   "claim": "No caso de Pâmela, o acolhimento é avaliado como fragilizado apesar de ela ter sido a beneficiária que mais recebeu visitas: a moradora aprovou o projeto 'só para andar' e afirma que fará 'do meu jeito', o que a obra lê como não apropriação do processo.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0469",
+   "pagina": 256
+  },
+  {
+   "claim": "A obra conclui que o formato participativo do ATHOS favoreceu a atribuição de usos e sentidos ao espaço doméstico, mas a formalização incompleta das propostas e a descontinuidade da etapa executiva geraram frustração quanto a demandas centrais, com destaque para os pedidos de laje.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0478",
+   "pagina": 262
+  },
+  {
+   "claim": "A comparação final sustenta que os dois modelos se complementam: a CODHAB viabiliza a dimensão prática e a mudança concreta na qualidade de vida, enquanto o ATHOS enfatiza a dimensão educativa e participativa; ambos, porém, enfrentam os mesmos limites estruturais (território, posse da terra, corresponsabilização e orçamento).",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0500",
+   "pagina": 272
+  },
+  {
+   "claim": "A obra registra que um dos casos da CODHAB terminou o atendimento ainda em situação de coabitação, porque a execução das vedações internas não estava prevista no orçamento inicial — o que ilustra o limite entre 'correção do essencial' e 'integração do desejável'.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0508",
+   "pagina": 276
+  },
+  {
+   "claim": "A análise comparativa mostra que a execução da obra influencia decisivamente a percepção: mesmo com menor grau de acolhimento, as famílias atendidas pela CODHAB avaliaram melhor as intervenções por causa da entrega material do produto final.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0515",
+   "pagina": 278
+  },
+  {
+   "claim": "A conclusão é que nenhuma das duas iniciativas assegura efetivação plena do direito à moradia adequada: a CODHAB reforça o direito em situações críticas, mas sob recursos limitados; o ATHOS amplia a compreensão da moradia adequada incorporando aspectos simbólicos, mas sem executar as soluções.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0517",
+   "pagina": 279
+  },
+  {
+   "claim": "A obra declara que os resultados não são generalizações sobre o histórico da CODHAB ou do projeto ATHOS, mas recorte específico de estudos de caso que pode revelar dinâmicas mais amplas.",
+   "unidade_id": "neres-2025-assistencia-tecnica:u0521",
+   "pagina": 279
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A amostra ficou em três famílias por grupo, embora o desenho previsse cinco; a redução permitiu aprofundar as entrevistas, mas a obra reconhece limitação de representação quantitativa e do tempo de campo, que impediu observar desdobramentos ou fazer mais visitas (u0169, p.77).",
+  "Em um dos casos da CODHAB a entrevistada foi a filha da beneficiária, que não participou do atendimento nem do acompanhamento da obra; não havia família substituta disponível, o que limita a avaliação de protagonismo e responsabilização naquele caso (u0219, u0221, p.100; u0287, p.149).",
+  "A dificuldade de contato com as famílias (telefones desatualizados, visitas de porta em porta em fins de semana) interferiu na celeridade da pesquisa (u0215, p.99; u0370, u0373, p.189).",
+  "Os resultados não são generalizações sobre o histórico da CODHAB ou do projeto ATHOS: são recorte de estudos de caso, ainda que possam revelar dinâmicas mais amplas (u0167, p.76; u0521, p.279).",
+  "A autora afirma que uma amostra mais ampla daria maior representatividade e precisão, e que os achados não permitem avaliar de forma absoluta a qualidade ou o desempenho dos programas (u0523, p.280).",
+  "A dimensão ecológica do habitar não foi objetivamente mensurada; o recorte analítico restringiu-se a adequação cultural, localização e segurança de posse, escolha justificada pela escassez de estudos sobre essas dimensões na perspectiva dos beneficiários (u0183, p.83; u0158, p.73).",
+  "A universidade não se propõe a suprir, de forma contínua e em larga escala, demandas de responsabilidade do Estado, e o projeto ATHOS não executa obras — o que a obra trata como limite institucional da experiência universitária (u0142, p.67; u0513, p.277).",
+  "Por razões éticas não foram solicitados documentos de posse às famílias, de modo que a análise fundiária combinou o Geoportal com a declaração dos moradores e, em alguns casos, presume-se certidão positiva (u0190, p.86; u0243, p.115)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode dizer que a CODHAB atende em escala compatível com a demanda: foram 324 famílias entre 2017 e 2024, enquanto só São Sebastião tinha déficit de 5.106 famílias em 2023 — cerca de quinze vezes o total atendido (u0128, u0129, p.63).",
+  "Não se pode apresentar o Subprograma de Melhorias Habitacionais como programa de larga escala ou com financiamento estável: ele não usa recursos do FUNDHIS e depende de emendas parlamentares, sem fundo permanente (u0122, p.61; u0197, p.90).",
+  "Não se pode afirmar que o projeto ATHOS executou obras: o projeto entrega documentação técnica e não tem financiamento de execução; das cinco famílias atendidas, apenas uma realizou intervenções, por conta própria e de forma parcial (u0195, p.89; u0503, p.274).",
+  "Não se pode tratar as falas das famílias como avaliação técnica das obras: a pesquisa não é Avaliação Pós-Ocupação e não mediu desempenho construtivo, patologias ou satisfação com critérios objetivos (u0023, p.21; u0160, p.74).",
+  "Não se pode dizer que os lotes estudados são regularizados: nenhum dos seis casos tinha escritura formal registrada, ainda que todos estejam em Área de Regularização de Interesse Social (ARIS) (u0243, p.115; u0311, p.168; u0338, p.177).",
+  "Não se pode generalizar o acolhimento: em um caso da CODHAB (Maria Clara) apenas a escuta foi plenamente atendida e, em um caso do ATHOS (Pâmela), o acolhimento foi considerado fragilizado apesar do grande número de visitas (u0284, p.148; u0469, p.256).",
+  "Não se pode dizer que o acolhimento garante resultado: a obra mostra que as famílias da CODHAB avaliaram melhor as intervenções mesmo com menor acolhimento, porque houve entrega material da obra (u0515, p.278).",
+  "Não se pode afirmar que o cumprimento da Portaria MCid nº 725/2023 ocorre em todos os casos: no Sol Nascente havia apenas uma escola em um dos casos e nenhum equipamento de saúde no raio de 2,5 km em dois deles (u0276, u0318, p.143 e p.170).",
+  "Não se pode usar os dados da FJP, do IPEDF, da PDAD ou do CAU/DF como achados primários da autora: são dados secundários citados pela obra (u0059, p.35; u0211, p.95; u0117, p.58).",
+  "Não se pode apresentar os '80%' de aderência ao desejo da moradora como critério técnico da pesquisa: é a fala de uma beneficiária sobre o que consideraria um bom atendimento (u0457, p.248).",
+  "Não se pode estender a reclamação sobre a 'primeira leva' de atendimentos do ATHOS a todos os moradores do projeto: a afirmação é de uma entrevistada sobre sua percepção, sem verificação junto aos demais (u0457, p.248; u0684, p.317).",
+  "Não se pode usar R$ 35.000,00 e R$ 50.000,00 como os valores atuais do programa: são os tetos do recorte de 2021, já defasados frente à alta de custos de materiais (u0204, p.92).",
+  "Não se pode dizer que a pesquisa mediu efeitos na saúde dos moradores: as melhorias de salubridade são descritas tecnicamente e percebidas pelas famílias, sem medição sanitária ou epidemiológica (u0419, p.219; u0508, p.276).",
+  "Não se pode tratar a obra como estudo de ATHIS rural ou de ATER (extensão rural): o escopo é urbano — Sol Nascente e Comunidade Dorothy Stang, no Distrito Federal (u0193, u0359, p.88 e p.183).",
+  "Não se pode dizer que a Lei 11.888/2008 está efetivada: a obra a trata como marco legal cuja prática enfrenta obstáculos de orçamento, escala e acesso à terra (u0067, p.37; u0518, p.279).",
+  "Não se pode apresentar o projeto ATHOS como política pública: é extensão universitária sem execução de obra, e a própria obra cobra o comprometimento do Estado para viabilizar as propostas (u0142, p.67; u0513, p.277)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É uma das obras mais diretamente pertinentes ao eixo ATHIS do acervo e a única, entre as fichadas até aqui, que desloca o foco da produção do projeto para o atendimento: examina como duas instituições — uma estatal (CODHAB) e uma universitária (ATHOS/UnB) — acolhem famílias de baixa renda em melhorias habitacionais no Distrito Federal, com seis casos acompanhados e critérios operacionalizados de escuta, protagonismo e responsabilização. Serve ao acervo como fonte sobre a prática da Lei 11.888/2008 em melhorias habitacionais, sobre a diferença entre assistência e assessoria técnica, sobre os limites orçamentários do programa distrital e sobre o uso de moradia adequada como parâmetro de avaliação. É limítrofe porque não é avaliação de desempenho construtivo nem estudo de projeto arquitetônico: é estudo de caso qualitativo, de amostra pequena e sem pretensão de generalização, cujos números sobre território e déficit são dados secundários."
+ }
 }

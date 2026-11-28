@@ -1,0 +1,407 @@
+{
+ "lote_id": "LOTE-GAVETA-HIS-ATHIS-R4-20261128",
+ "documentos": [
+  {
+   "arquivo": "abreu-2025-habitacao-interesse-social.json",
+   "documento": "abreu-2025-habitacao-interesse-social.pdf",
+   "locale": "EN",
+   "unidades_saneadas": 0,
+   "total_unidades": 100,
+   "paginas": 23
+  },
+  {
+   "arquivo": "araujo-2019-assessoria-tecnica.json",
+   "documento": "araujo-2019-assessoria-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 1,
+   "total_unidades": 194,
+   "paginas": 89
+  },
+  {
+   "arquivo": "barretto-2024-assessoria-tecnica.json",
+   "documento": "barretto-2024-assessoria-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 2,
+   "total_unidades": 647,
+   "paginas": 274
+  },
+  {
+   "arquivo": "barroso-2025-assessoria-tecnica.json",
+   "documento": "barroso-2025-assessoria-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 3,
+   "total_unidades": 424,
+   "paginas": 163
+  },
+  {
+   "arquivo": "bastos-2023-athis.json",
+   "documento": "bastos-2023-athis.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 3,
+   "total_unidades": 645,
+   "paginas": 311
+  },
+  {
+   "arquivo": "borel-2020-assessoria-tecnica.json",
+   "documento": "borel-2020-assessoria-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 6,
+   "total_unidades": 583,
+   "paginas": 199
+  },
+  {
+   "arquivo": "camacho-2016-assistencia-tecnica.json",
+   "documento": "camacho-2016-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 13,
+   "total_unidades": 244,
+   "paginas": 112
+  },
+  {
+   "arquivo": "campos-2023-assistencia-tecnica-rural.json",
+   "documento": "campos-2023-assistencia-tecnica-rural.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 2,
+   "total_unidades": 261,
+   "paginas": 103
+  },
+  {
+   "arquivo": "cardoso-2022-assessoria-tecnica.json",
+   "documento": "cardoso-2022-assessoria-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 3,
+   "total_unidades": 78,
+   "paginas": 24
+  },
+  {
+   "arquivo": "carvalho-2025-distrito-federal.json",
+   "documento": "carvalho-2025-distrito-federal.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 7,
+   "total_unidades": 362,
+   "paginas": 129
+  },
+  {
+   "arquivo": "castro-2026-athis.json",
+   "documento": "castro-2026-athis.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 293,
+   "paginas": 129
+  },
+  {
+   "arquivo": "chaves-2019-reassentamento-belo-monte.json",
+   "documento": "chaves-2019-reassentamento-belo-monte.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 85,
+   "paginas": 27
+  },
+  {
+   "arquivo": "costa-2026-assistencia-tecnica.json",
+   "documento": "costa-2026-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 260,
+   "paginas": 115
+  },
+  {
+   "arquivo": "falcao-2020-assistencia-tecnica.json",
+   "documento": "falcao-2020-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 1,
+   "total_unidades": 587,
+   "paginas": 181
+  },
+  {
+   "arquivo": "freitas-2022-assistencia-tecnica.json",
+   "documento": "freitas-2022-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 14,
+   "total_unidades": 748,
+   "paginas": 290
+  },
+  {
+   "arquivo": "friedrich-2022-assistencia-tecnica.json",
+   "documento": "friedrich-2022-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 1,
+   "total_unidades": 218,
+   "paginas": 134
+  },
+  {
+   "arquivo": "garrefa-2021-habitacao-interesse-social.json",
+   "documento": "garrefa-2021-habitacao-interesse-social.pdf",
+   "locale": "EN",
+   "unidades_saneadas": 0,
+   "total_unidades": 105,
+   "paginas": 25
+  },
+  {
+   "arquivo": "gomes-2019-assistencia-tecnica.json",
+   "documento": "gomes-2019-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 23,
+   "total_unidades": 432,
+   "paginas": 144
+  },
+  {
+   "arquivo": "goncalves-2022-assistencia-tecnica.json",
+   "documento": "goncalves-2022-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 6,
+   "total_unidades": 372,
+   "paginas": 249
+  },
+  {
+   "arquivo": "leal-2019-assistencia-tecnica.json",
+   "documento": "leal-2019-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 310,
+   "paginas": 175
+  },
+  {
+   "arquivo": "lenoir-2025-regularizacao-fundiaria.json",
+   "documento": "lenoir-2025-regularizacao-fundiaria.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 5,
+   "total_unidades": 934,
+   "paginas": 310
+  },
+  {
+   "arquivo": "lima-2018-sol-nascente.json",
+   "documento": "lima-2018-sol-nascente.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 1,
+   "total_unidades": 356,
+   "paginas": 126
+  },
+  {
+   "arquivo": "macedo-2025-assistencia-tecnica.json",
+   "documento": "macedo-2025-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 5,
+   "total_unidades": 253,
+   "paginas": 148
+  },
+  {
+   "arquivo": "martins-2024-athis.json",
+   "documento": "martins-2024-athis.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 2,
+   "total_unidades": 219,
+   "paginas": 103
+  },
+  {
+   "arquivo": "melo-2019-assistencia-tecnica.json",
+   "documento": "melo-2019-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 438,
+   "paginas": 249
+  },
+  {
+   "arquivo": "mendonca-2014-assessoria-tecnica.json",
+   "documento": "mendonca-2014-assessoria-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 1,
+   "total_unidades": 269,
+   "paginas": 120
+  },
+  {
+   "arquivo": "monteiro-2018-habitacao-interesse-social.json",
+   "documento": "monteiro-2018-habitacao-interesse-social.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 79,
+   "paginas": 19
+  },
+  {
+   "arquivo": "moura-2023-assistencia-tecnica.json",
+   "documento": "moura-2023-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 3,
+   "total_unidades": 351,
+   "paginas": 151
+  },
+  {
+   "arquivo": "nascimento-2022-assistencia-tecnica.json",
+   "documento": "nascimento-2022-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 2,
+   "total_unidades": 127,
+   "paginas": 84
+  },
+  {
+   "arquivo": "neres-2025-assistencia-tecnica.json",
+   "documento": "neres-2025-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 3,
+   "total_unidades": 709,
+   "paginas": 328
+  },
+  {
+   "arquivo": "nunes-2017-assessoria-tecnica.json",
+   "documento": "nunes-2017-assessoria-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 14,
+   "total_unidades": 869,
+   "paginas": 308
+  },
+  {
+   "arquivo": "paim-2019-sol-nascente.json",
+   "documento": "paim-2019-sol-nascente.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 6,
+   "total_unidades": 384,
+   "paginas": 133
+  },
+  {
+   "arquivo": "pazos-2025-sol-nascente.json",
+   "documento": "pazos-2025-sol-nascente.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 39,
+   "paginas": 17
+  },
+  {
+   "arquivo": "pereira-2021-reassentamento-belo-monte.json",
+   "documento": "pereira-2021-reassentamento-belo-monte.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 4,
+   "total_unidades": 224,
+   "paginas": 87
+  },
+  {
+   "arquivo": "petean-2012-deficit-habitacional.json",
+   "documento": "petean-2012-deficit-habitacional.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 1,
+   "total_unidades": 186,
+   "paginas": 99
+  },
+  {
+   "arquivo": "piana-2020-distrito-federal.json",
+   "documento": "piana-2020-distrito-federal.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 7,
+   "total_unidades": 197,
+   "paginas": 178
+  },
+  {
+   "arquivo": "pinheiro-2024-regularizacao-fundiaria.json",
+   "documento": "pinheiro-2024-regularizacao-fundiaria.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 6,
+   "total_unidades": 316,
+   "paginas": 161
+  },
+  {
+   "arquivo": "poletto-2023-assistencia-tecnica.json",
+   "documento": "poletto-2023-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 7,
+   "total_unidades": 490,
+   "paginas": 221
+  },
+  {
+   "arquivo": "rangel-2020-habitacao-interesse-social.json",
+   "documento": "rangel-2020-habitacao-interesse-social.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 73,
+   "paginas": 23
+  },
+  {
+   "arquivo": "rocha-2022-assistencia-tecnica.json",
+   "documento": "rocha-2022-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 664,
+   "paginas": 219
+  },
+  {
+   "arquivo": "santos-2014-assistencia-tecnica.json",
+   "documento": "santos-2014-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 4,
+   "total_unidades": 221,
+   "paginas": 118
+  },
+  {
+   "arquivo": "santos-2024-assistencia-tecnica.json",
+   "documento": "santos-2024-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 2,
+   "total_unidades": 342,
+   "paginas": 134
+  },
+  {
+   "arquivo": "santos-2024-reassentamento-belo-monte.json",
+   "documento": "santos-2024-reassentamento-belo-monte.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 9,
+   "total_unidades": 372,
+   "paginas": 120
+  },
+  {
+   "arquivo": "schafer-2014-habitacao-interesse-social.json",
+   "documento": "schafer-2014-habitacao-interesse-social.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 42,
+   "paginas": 10
+  },
+  {
+   "arquivo": "soares-2022-reassentamento-belo-monte.json",
+   "documento": "soares-2022-reassentamento-belo-monte.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 1,
+   "total_unidades": 596,
+   "paginas": 174
+  },
+  {
+   "arquivo": "sombrio-2025-melhoria-habitacional.json",
+   "documento": "sombrio-2025-melhoria-habitacional.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 4,
+   "total_unidades": 682,
+   "paginas": 244
+  },
+  {
+   "arquivo": "sousa-2023-sol-nascente.json",
+   "documento": "sousa-2023-sol-nascente.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 16,
+   "total_unidades": 588,
+   "paginas": 197
+  },
+  {
+   "arquivo": "suassuna-fernandes-2010-habitacao-interesse-social.json",
+   "documento": "suassuna-fernandes-2010-habitacao-interesse-social.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 6,
+   "total_unidades": 313,
+   "paginas": 157
+  },
+  {
+   "arquivo": "tavares-2023-assistencia-tecnica.json",
+   "documento": "tavares-2023-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 571,
+   "paginas": 215
+  },
+  {
+   "arquivo": "vieira-2010-assistencia-tecnica.json",
+   "documento": "vieira-2010-assistencia-tecnica.pdf",
+   "locale": "PT",
+   "unidades_saneadas": 0,
+   "total_unidades": 324,
+   "paginas": 184
+  }
+ ],
+ "total_unidades": 18176,
+ "regra": "unidade_id prefixado pelo slug; locale declarado por documento"
+}

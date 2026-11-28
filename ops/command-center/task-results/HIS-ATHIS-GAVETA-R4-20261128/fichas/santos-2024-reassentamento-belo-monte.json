@@ -1,529 +1,567 @@
 {
-  "obra": "santos-2024-reassentamento-belo-monte",
-  "titulo": "TERRITÓRIO E MULTITERRITORIALIDADE: uma análise dos atingidos por Belo Monte no RUC São Joaquim",
-  "autoria": "Santos, Bruno Alves dos",
-  "ano": 2024,
-  "tipo": "dissertação",
-  "veiculo": "Universidade Federal do Pará (UFPA), Instituto de Filosofia e Ciências Humanas, Programa de Pós-Graduação em Geografia (PPGEO), Belém, 2024 — orientação de José Queiroz de Miranda Neto",
-  "doi_ou_url": null,
-  "tese": "A remoção das famílias que viviam nos baixões de Altamira para o Reassentamento Urbano Coletivo (RUC) São Joaquim, como condicionante da Usina Hidrelétrica (UHE) de Belo Monte, produziu uma desterritorialização abrupta e uma reterritorialização incompleta: os moradores reconstroem vínculos e memórias do território perdido, mas seguem vivendo um território de solidão, que só se sustenta pela circulação por outros territórios (multiterritorialidade).",
-  "objetivo": "Analisar o processo de construção dos vínculos territoriais de identidade e pertencimento entre os atingidos por Belo Monte que residem no RUC São Joaquim, em Altamira (PA), investigando as relações de sociabilidade anteriores à barragem, o processo de mudança e suas consequências, e as territorialidades atuais dos moradores.",
-  "metodo": "Pesquisa qualitativa de caráter explicativo, conduzida pelo método dialético, com levantamento e análise bibliográfica e documental (Estudo de Impacto Ambiental, Projeto Básico Ambiental, ação civil pública do Ministério Público Federal) e trabalho de campo. O campo combinou observação, entrevistas abertas e semiestruturadas e registro fotográfico em 23 visitas às famílias entre junho e outubro de 2023, com escolha aleatória das casas; a análise final totalizou 12 entrevistados de 25 a 67 anos.",
-  "corpus_da_obra": "O RUC São Joaquim (Altamira-PA) e os demais reassentamentos urbanos coletivos de Belo Monte, com foco nos moradores removidos da Área Diretamente Afetada (ADA) urbana — os baixões às margens do rio Xingu e dos igarapés Ambé, Altamira e Panelas. Fontes: 12 entrevistas com moradores realocados, observação de campo no bairro e em seus equipamentos (escola, UBS, CRAS, CREAX, barracão, quadra, igrejas), documentos do licenciamento ambiental (EIA/RIMA da Leme Engenharia, 2009; PBA da Norte Energia, 2011), a ação civil pública do MPF (2012) e bibliografia sobre território, des-re-territorialização e reassentamentos de Belo Monte.",
-  "achados_quantitativos": [
-    {
-      "claim": "A pesquisa de campo fez vinte e três visitas às famílias do RUC São Joaquim entre junho e outubro de 2023, com escolha aleatória das casas visitadas.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0023",
-      "pagina": 14,
-      "valor": "vinte e três",
-      "variavel": "visitas às famílias do RUC São Joaquim",
-      "unidade_de_medida": "visitas",
-      "denominador": null
-    },
-    {
-      "claim": "Dessas visitas resultaram 12 entrevistados, entre homens e mulheres de 25 a 67 anos, todos famílias que escolheram a casa no RUC como forma de indenização.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0023",
-      "pagina": 14,
-      "valor": "12",
-      "variavel": "entrevistados",
-      "unidade_de_medida": "pessoas",
-      "denominador": "famílias remanejadas que optaram pela casa no RUC"
-    },
-    {
-      "claim": "O RUC São Joaquim foi inicialmente estimado em 1.041 lotes.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0026",
-      "pagina": 15,
-      "valor": "1.041",
-      "variavel": "lotes estimados para o RUC São Joaquim",
-      "unidade_de_medida": "lotes",
-      "denominador": null
-    },
-    {
-      "claim": "Desse total, 104 lotes foram destinados à vila de funcionários do empreendimento, hoje ocupada por usinas fotovoltaicas.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0026",
-      "pagina": 15,
-      "valor": "104",
-      "variavel": "lotes destinados à vila de funcionários",
-      "unidade_de_medida": "lotes",
-      "denominador": "1.041 lotes estimados"
-    },
-    {
-      "claim": "O RUC São Joaquim possui 827 unidades habitacionais de 60 m², com dois quartos, uma suíte, sala, cozinha e banheiro.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0026",
-      "pagina": 15,
-      "valor": "827",
-      "variavel": "unidades habitacionais do RUC São Joaquim",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "A Área Diretamente Afetada (ADA) incluía um trecho de cerca de 15 km rio abaixo do ponto onde as águas passam pelas turbinas da casa de força.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0140",
-      "pagina": 44,
-      "valor": "15",
-      "variavel": "extensão do trecho de vazão reduzida incorporado à ADA",
-      "unidade_de_medida": "km",
-      "denominador": null
-    },
-    {
-      "claim": "O Projeto Básico Ambiental previa uma vila residencial com 500 residências na cidade de Altamira.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0141",
-      "pagina": 44,
-      "valor": "500",
-      "variavel": "residências da vila residencial de Altamira",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "O Projeto Básico Ambiental previa outra vila residencial, com 2.500 residências, na cidade de Vitória do Xingu.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0141",
-      "pagina": 44,
-      "valor": "2.500",
-      "variavel": "residências da vila residencial de Vitória do Xingu",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "O Estudo de Impacto Ambiental (EIA) estimava que aproximadamente 96 mil pessoas chegariam à região durante o período de obras.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0145",
-      "pagina": 45,
-      "valor": "96 mil",
-      "variavel": "pessoas que chegariam à região no período de obras",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "A população de Altamira era de 99.075 habitantes em 2010, antes do pico das obras.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0146",
-      "pagina": 46,
-      "valor": "99.075",
-      "variavel": "população de Altamira em 2010",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A população de Altamira saltou para 148.224 habitantes em 2012, segundo a Secretaria de Planejamento municipal.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0146",
-      "pagina": 46,
-      "valor": "148.224",
-      "variavel": "população de Altamira em 2012",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "Mais de 45 mil trabalhadores foram recrutados para as obras entre 2011 e 2013.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0147",
-      "pagina": 46,
-      "valor": "45 mil",
-      "variavel": "trabalhadores recrutados pelas obras",
-      "unidade_de_medida": "trabalhadores",
-      "denominador": "2011 a 2013"
-    },
-    {
-      "claim": "O perímetro urbano de Altamira, que era de 95,235 km², ampliou-se entre 2010 e 2019.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0165",
-      "pagina": 51,
-      "valor": "95,235",
-      "variavel": "perímetro urbano de Altamira",
-      "unidade_de_medida": "km²",
-      "denominador": null
-    },
-    {
-      "claim": "Entre 2011 e 2015 foram ofertados mais de 20 mil lotes urbanos em loteamentos planejados de Altamira.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0167",
-      "pagina": 52,
-      "valor": "20 mil",
-      "variavel": "lotes urbanos ofertados em loteamentos",
-      "unidade_de_medida": "lotes",
-      "denominador": "2011 a 2015"
-    },
-    {
-      "claim": "A maior cheia histórica do rio Xingu havia atingido 99,27 metros em 1980, marca usada como referência de segurança para a cota de 100 metros da ADA.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0173",
-      "pagina": 53,
-      "valor": "99,27",
-      "variavel": "cota da cheia histórica do rio Xingu em 1980",
-      "unidade_de_medida": "metros",
-      "denominador": null
-    },
-    {
-      "claim": "Foram construídos seis Reassentamentos Urbanos Coletivos (RUCs) para realocar a população da ADA urbana.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0176",
-      "pagina": 54,
-      "valor": "seis",
-      "variavel": "RUCs construídos",
-      "unidade_de_medida": "RUCs",
-      "denominador": null
-    },
-    {
-      "claim": "A formação do reservatório do Xingu desalojaria aproximadamente 16.420 habitantes, segundo a Norte Energia.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0178",
-      "pagina": 55,
-      "valor": "16.420",
-      "variavel": "pessoas desalojadas pelo reservatório",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "Esse contingente de 16.420 desalojados correspondia a cerca de 24% da população urbana de Altamira.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0178",
-      "pagina": 55,
-      "valor": "24",
-      "variavel": "participação dos desalojados na população urbana",
-      "unidade_de_medida": "%",
-      "denominador": "população urbana de Altamira"
-    },
-    {
-      "claim": "A ADA urbana de Altamira somava 4.760 imóveis atingidos, entre os quais 666 estabelecimentos comerciais.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0179",
-      "pagina": 55,
-      "valor": "4.760",
-      "variavel": "imóveis atingidos na ADA urbana",
-      "unidade_de_medida": "imóveis",
-      "denominador": null
-    },
-    {
-      "claim": "Dos imóveis atingidos, 4.362 eram residências.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0179",
-      "pagina": 55,
-      "valor": "4.362",
-      "variavel": "residências atingidas na ADA urbana",
-      "unidade_de_medida": "residências",
-      "denominador": "4.760 imóveis atingidos"
-    },
-    {
-      "claim": "O Ministério Público Federal (MPF) apontou aproximadamente 9 mil atingidos a mais do que o previsto pela Norte Energia.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0181",
-      "pagina": 55,
-      "valor": "9 mil",
-      "variavel": "atingidos além do previsto pelo empreendedor",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Inicialmente foram previstos cinco RUCs: Água Azul, Casa Nova, Jatobá, Laranjeiras e São Joaquim; o primeiro a ficar pronto foi o Jatobá.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0190",
-      "pagina": 59,
-      "valor": "cinco",
-      "variavel": "RUCs previstos inicialmente",
-      "unidade_de_medida": "RUCs",
-      "denominador": null
-    },
-    {
-      "claim": "Foram pré-selecionadas 17 áreas para implantação dos RUCs, todas em áreas periurbanas ou rurais distantes da ADA.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0193",
-      "pagina": 60,
-      "valor": "17",
-      "variavel": "áreas pré-selecionadas para os RUCs",
-      "unidade_de_medida": "áreas",
-      "denominador": null
-    },
-    {
-      "claim": "O RUC mais distante do centro de Altamira é o Tavaquara, a 6,6 km.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0196",
-      "pagina": 61,
-      "valor": "6,6",
-      "variavel": "distância do RUC Tavaquara ao centro de Altamira",
-      "unidade_de_medida": "km",
-      "denominador": null
-    },
-    {
-      "claim": "O RUC São Joaquim é o mais próximo do centro, a 2,4 km — ainda assim acima do limite de 2 km previsto como critério no PBA.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0196",
-      "pagina": 61,
-      "valor": "2,4",
-      "variavel": "distância do RUC São Joaquim ao centro de Altamira",
-      "unidade_de_medida": "km",
-      "denominador": null
-    },
-    {
-      "claim": "As localizações e tipologias dos RUCs foram decididas unilateralmente pela concessionária, sem diálogo efetivo com as 4.100 famílias realocadas.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0197",
-      "pagina": 62,
-      "valor": "4.100",
-      "variavel": "famílias realocadas nos RUCs",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O ônibus que atende os RUCs passa a cada quatro horas e custa 3 reais por pessoa ao dia, sem direito a meia passagem.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0200",
-      "pagina": 63,
-      "valor": "3",
-      "variavel": "tarifa diária do transporte público por pessoa",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "As unidades habitacionais construídas pela Norte Energia nos RUCs têm área padrão de 63 m².",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0204",
-      "pagina": 64,
-      "valor": "63",
-      "variavel": "área da unidade habitacional padrão",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "O RUC São Joaquim recebeu mais de 900 famílias remanejadas da Área Diretamente Afetada.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0237",
-      "pagina": 75,
-      "valor": "900",
-      "variavel": "famílias remanejadas para o RUC São Joaquim",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "No lugar da vila de funcionários do RUC São Joaquim estavam sendo implantadas cinco usinas fotovoltaicas.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0240",
-      "pagina": 75,
-      "valor": "cinco",
-      "variavel": "usinas fotovoltaicas implantadas no RUC São Joaquim",
-      "unidade_de_medida": "usinas",
-      "denominador": null
-    },
-    {
-      "claim": "A pesquisa constatou dez igrejas instaladas no RUC São Joaquim.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0260",
-      "pagina": 82,
-      "valor": "dez",
-      "variavel": "igrejas instaladas no RUC São Joaquim",
-      "unidade_de_medida": "igrejas",
-      "denominador": null
-    },
-    {
-      "claim": "Dessas dez igrejas, 9 são evangélicas de diversas denominações e apenas uma é católica (Comunidade São Joaquim).",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0260",
-      "pagina": 82,
-      "valor": "9",
-      "variavel": "igrejas evangélicas",
-      "unidade_de_medida": "igrejas",
-      "denominador": "dez igrejas instaladas no RUC"
-    },
-    {
-      "claim": "Uma entrevistada relata ter morado 20 anos no baixão antes da mudança para o RUC.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0277",
-      "pagina": 87,
-      "valor": "20",
-      "variavel": "tempo de moradia de uma entrevistada no baixão",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "Uma entrevistada relata que o valor indenizatório oferecido por sua casa era de 42.000, insuficiente para comprar outra casa, o que a levou a optar pela residência no RUC.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0285",
-      "pagina": 89,
-      "valor": "42.000",
-      "variavel": "valor indenizatório oferecido pela casa",
-      "unidade_de_medida": "reais",
-      "denominador": null
-    },
-    {
-      "claim": "Em um caso, de nove filhos apenas sete receberam indenização ou casa, e dois foram contemplados com duas casas cada.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0287",
-      "pagina": 90,
-      "valor": "sete",
-      "variavel": "filhos sem indenização",
-      "unidade_de_medida": "pessoas",
-      "denominador": "nove filhos"
-    },
-    {
-      "claim": "Do cadastramento socioeconômico até a negociação passaram-se, em média, de 3 a 4 anos.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0290",
-      "pagina": 90,
-      "valor": "3 a 4",
-      "variavel": "duração entre cadastramento e negociação",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "Na ADA urbana, 61,1% das edificações eram construídas em madeira, 38,6% em alvenaria e 0,3% com material reaproveitado.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0291",
-      "pagina": 91,
-      "valor": "61,1",
-      "variavel": "edificações da ADA construídas em madeira",
-      "unidade_de_medida": "%",
-      "denominador": "edificações da ADA (Pesquisa Censitária Urbana 2007/2008)"
-    },
-    {
-      "claim": "Quase 10 anos após a realocação, moradores do RUC São Joaquim ainda relatam não ter relação de vizinhança.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0296",
-      "pagina": 92,
-      "valor": "10",
-      "variavel": "tempo decorrido desde a realocação",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A obra conclui que os moradores do RUC São Joaquim vivem uma realidade cruzada, marcada pelo saudosismo da territorialidade dos antigos baixões e pela nova territorialidade imposta pelo reassentamento.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0011",
-      "pagina": 7
-    },
-    {
-      "claim": "A implantação da Usina Hidrelétrica (UHE) de Belo Monte exigiu reconhecer, de forma simultânea, processos de territorialização, desterritorialização e reterritorialização: a perda da territorialidade construída nos baixões e a inserção dos atingidos em um novo território.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0014",
-      "pagina": 11
-    },
-    {
-      "claim": "O RUC São Joaquim foi o segundo reassentamento entregue pelo empreendedor e o segundo maior bairro construído como condicionante de Belo Monte.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0025",
-      "pagina": 15
-    },
-    {
-      "claim": "Em 2011 formou-se em Altamira uma aglomeração de famílias no entorno da rodoviária, o “hotel calango”, formada por migrantes que não conseguiram emprego nem se manter no custo de vida da cidade.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0151",
-      "pagina": 46
-    },
-    {
-      "claim": "Não houve preparação antecipada com investimentos em infraestrutura urbana em Altamira para receber os milhares de migrantes atraídos pelas obras.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0153",
-      "pagina": 47
-    },
-    {
-      "claim": "A ADA urbana de Altamira correspondia às áreas de várzea às margens do rio Xingu e dos igarapés Ambé, Altamira e Panelas, ocupadas pelos chamados baixões — Baixão do Tufi, Açaizal, Invasão dos Padres e Chifre de Ouro, entre outros.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0174",
-      "pagina": 53
-    },
-    {
-      "claim": "Além dos cinco RUCs iniciais, o RUC Tavaquara (antigo Pedral) foi construído depois, como condicionante da licença de operação, para realocar pescadores, ribeirinhos e indígenas.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0177",
-      "pagina": 54
-    },
-    {
-      "claim": "Os parques construídos no lugar dos baixões são hoje paisagens dominadas pelo vazio, apropriadas apenas ocasionalmente para esporte no fim da tarde, e funcionam como espaço de passagem.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0186",
-      "pagina": 58
-    },
-    {
-      "claim": "Moradores e estudiosos descrevem a remoção como uma “limpeza social”, que retirou a população pobre do centro da cidade para consolidar a urbanização da área.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0188",
-      "pagina": 58
-    },
-    {
-      "claim": "As localizações e tipologias dos RUCs foram decididas unicamente pela empresa responsável por Belo Monte, sem diálogo efetivo com as famílias realocadas.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0201",
-      "pagina": 63
-    },
-    {
-      "claim": "As casas dos RUCs foram feitas de concreto moldado em fôrmas de alumínio, padrão que difere da alvenaria de tijolos local; moradores relatam fissuras nas paredes e dificuldade de adaptar o imóvel às suas necessidades.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0203",
-      "pagina": 64
-    },
-    {
-      "claim": "Moradores reconstruíram palafitas e puxadinhos nos fundos dos lotes com madeira e telhas reaproveitadas das casas demolidas na ADA, reproduzindo o padrão construtivo do baixão sem razão técnica para isso.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0228",
-      "pagina": 71
-    },
-    {
-      "claim": "O RUC São Joaquim é o único dos seis reassentamentos construídos pela Norte Energia que fica na parte mais central da cidade.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0237",
-      "pagina": 75
-    },
-    {
-      "claim": "A escola do RUC, construída pelo empreendedor e entregue à prefeitura, funciona desde 2018 e atende da educação infantil ao 9º ano; o bairro não tem ensino médio.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0248",
-      "pagina": 78
-    },
-    {
-      "claim": "O barracão de usos múltiplos foi projetado para uma feira com horta comunitária ao lado, mas a pesquisa constatou que a feira e a horta nunca foram postas em prática pela Norte Energia.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0252",
-      "pagina": 80
-    },
-    {
-      "claim": "O abastecimento de água do RUC funciona por gravidade e, por falta de pressão, a parte alta do bairro fica desabastecida; os poços artesianos não dão conta e o suprimento é completado por carros-pipa.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0253",
-      "pagina": 80
-    },
-    {
-      "claim": "O comércio do RUC surgiu por iniciativa dos próprios moradores, em puxadinhos na frente ou ao lado das casas, porque não havia mercearias quando os primeiros reassentados chegaram.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0256",
-      "pagina": 81
-    },
-    {
-      "claim": "O Projeto 451 do PBA previa recompor as atividades comerciais da ADA, mas os lotes de esquina foram destinados inicialmente apenas a quem já tinha comércio na área atingida e fazia requerimento à Norte Energia.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0257",
-      "pagina": 81
-    },
-    {
-      "claim": "A Igreja Católica teve papel central na organização de assentamentos urbanos em Altamira, com loteamentos como Boa Esperança, Jardim Primavera e Aparecida, articulados pelo Padre Frederico Tschol.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0262",
-      "pagina": 82
-    },
-    {
-      "claim": "O RUC foi repassado à Prefeitura de Altamira, mas os serviços básicos seguem precários — abastecimento de água e pavimentação deteriorada — e a Norte Energia ainda faz reparos e manutenção das casas.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0267",
-      "pagina": 84
-    },
-    {
-      "claim": "O boom especulativo do mercado imobiliário de Altamira elevou o preço de imóveis e terrenos e inviabilizou a escolha pela indenização em dinheiro, forçando os moradores a optar pelas casas nos RUCs.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0289",
-      "pagina": 90
-    },
-    {
-      "claim": "O cálculo indenizatório da Norte Energia considerou apenas o aspecto material — tamanho da área construída e tipo de material —, deixando de lado o valor imaterial do território perdido.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0291",
-      "pagina": 91
-    },
-    {
-      "claim": "A realocação esfacelou as relações sociais e dividiu a população, produzindo redes territoriais frágeis e dificuldade de reencontrar pessoas nos espaços públicos dos RUCs.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0295",
-      "pagina": 92
-    },
-    {
-      "claim": "Moradores relatam relação de vizinhança “quase nenhuma” ou inexistente; a maioria das casas é murada, o que impede o convívio de porta aberta típico dos baixões.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0297",
-      "pagina": 93
-    },
-    {
-      "claim": "A vida no RUC é descrita como um “território de solidão”, com moradores trancados em casa, queixas sobre abastecimento de água e alta tarifa de energia elétrica.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0319",
-      "pagina": 98
-    },
-    {
-      "claim": "A reterritorialização no RUC é caracterizada por múltiplas formas de desterritorialização, pois a população ainda não se adaptou às formas, funções e processos do novo espaço, o que gera conflitos e aversão à apropriação do território.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0322",
-      "pagina": 99
-    },
-    {
-      "claim": "A quadra poliesportiva é o espaço do RUC mais apropriado pelos moradores, sobretudo pelos jovens no fim da tarde, junto com eventos sociais promovidos pela associação e por políticos.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0323",
-      "pagina": 99
-    },
-    {
-      "claim": "A Associação dos Moradores do Bairro São Joaquim (AMBSJ) existe, mas parte dos entrevistados a considera parcial, atendendo apenas quem mora na parte de cima do RUC e integra a diretoria.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0337",
-      "pagina": 102
-    },
-    {
-      "claim": "Na eleição de 2020 para a associação havia duas chapas; o presidente eleito nunca foi encontrado na sede durante os diversos trabalhos de campo.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0339",
-      "pagina": 102
-    },
-    {
-      "claim": "Após oito anos de reassentamento, a pesquisa observa a formação de novos territórios, com apropriação de espaços e construção de varandas e puxadinhos — mas os moradores seguem fragilizados e desconfiados.",
-      "unidade_id": "santos-2024-reassentamento-belo-monte:u0353",
-      "pagina": 107
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A obra reconhece que o trabalho de campo foi dificultado pela recusa de moradores em participar, muitos por acreditarem que o pesquisador fosse funcionário do empreendimento, e pelo grande número de casas muradas ou fechadas que ninguém atendia (unidade u0024, p. 14).",
-    "O próprio autor informa que havia sido funcionário de uma das empresas do empreendimento, o que pode ter aumentado o cuidado dos entrevistados com as palavras e a sensação de desconfiança registrada no campo (unidade u0361, p. 109).",
-    "A amostra é pequena e não probabilística: 12 entrevistados, escolhidos por critério aleatório entre as casas acessíveis, em um bairro onde parte dos moradores atuais já não é de reassentados, pois compraram as casas (unidades u0023 e u0024, p. 14).",
-    "O autor afirma que os estudos teóricos e as entrevistas realizadas não esgotam a temática e sugere aprofundamento do debate sobre as territorialidades dos atingidos (unidade u0362, p. 109).",
-    "A periodização dos relatos depende da memória dos entrevistados sobre o baixão, o que a obra trata como saudosismo e valor simbólico, não como medida objetiva do passado (unidades u0317 e u0356, p. 98 e 107)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que a vida de todos os atingidos piorou com a mudança: a obra registra relatos de que a estrutura da casa melhorou, sobretudo para quem morava em palafitas, ao lado de relatos de piora para quem tinha casa maior de alvenaria (unidade u0200, p. 63).",
-    "Não se pode generalizar o caso do RUC São Joaquim para os demais reassentamentos de Belo Monte nem para reassentamentos de hidrelétricas em geral: a obra destaca que o São Joaquim é o único dos seis RUCs situado na parte mais central da cidade (unidade u0237, p. 75).",
-    "Não se pode apresentar um número único de atingidos da ADA como fato consolidado: a obra contrapõe os 16.420 habitantes estimados pela Norte Energia aos cerca de 25,4 mil apontados pelo MPF, discrepância de 55% (unidade u0179, p. 55).",
-    "Não se pode tratar os baixões como ocupações homogêneas e ilegais: a obra descreve trajetórias distintas, incluindo terrenos comprados e doados pela prefeitura após invasão, e moradores com décadas de moradia (unidade u0274, p. 86).",
-    "Não se pode afirmar, com base nesta obra, que a área removida não apresentava risco de alagamento: a fala de moradores de que “lá nunca alagou” é registrada como percepção, enquanto o EIA adotava a cota de 100 m e a cheia histórica de 99,27 m em 1980 como referência (unidades u0188 e u0173, p. 58 e 53).",
-    "Não se pode dizer que a reterritorialização se completou: a obra fala em processo contínuo e inacabado, com moradores ainda sem relação de vizinhança quase dez anos após a realocação (unidade u0296, p. 92).",
-    "Não se pode usar os 12 entrevistados como base estatística para estimar proporções no bairro: o desenho é qualitativo, com amostra pequena e recusas registradas (unidade u0023, p. 14)."
-  ],
-  "pertinencia": {
-    "escopo": "HIS",
-    "justificativa": "Entra como Habitação de Interesse Social (HIS) por tratar da produção de moradia para população de baixa renda removida de áreas de várzea urbanas: 827 unidades de 60 m² no RUC São Joaquim, com padrão construtivo, localização, infraestrutura e processo de negociação avaliados criticamente. É limítrofe em relação à ATHIS (Assistência Técnica para Habitação de Interesse Social), porque não discute assistência técnica, projeto participativo ou autogestão: o foco é a territorialidade dos moradores e a des-re-territorialização, não o processo projetual ou a regularização da moradia."
+ "obra": "santos-2024-reassentamento-belo-monte",
+ "titulo": "TERRITÓRIO E MULTITERRITORIALIDADE: uma análise dos atingidos por Belo Monte no RUC São Joaquim",
+ "autoria": "Santos, Bruno Alves dos",
+ "ano": 2024,
+ "tipo": "dissertação",
+ "veiculo": "Universidade Federal do Pará (UFPA), Instituto de Filosofia e Ciências Humanas, Programa de Pós-Graduação em Geografia (PPGEO), Belém, 2024 — orientação de José Queiroz de Miranda Neto",
+ "doi_ou_url": null,
+ "tese": "A remoção das famílias que viviam nos baixões de Altamira para o Reassentamento Urbano Coletivo (RUC) São Joaquim, como condicionante da Usina Hidrelétrica (UHE) de Belo Monte, produziu uma desterritorialização abrupta e uma reterritorialização incompleta: os moradores reconstroem vínculos e memórias do território perdido, mas seguem vivendo um território de solidão, que só se sustenta pela circulação por outros territórios (multiterritorialidade).",
+ "objetivo": "Analisar o processo de construção dos vínculos territoriais de identidade e pertencimento entre os atingidos por Belo Monte que residem no RUC São Joaquim, em Altamira (PA), investigando as relações de sociabilidade anteriores à barragem, o processo de mudança e suas consequências, e as territorialidades atuais dos moradores.",
+ "metodo": "Pesquisa qualitativa de caráter explicativo, conduzida pelo método dialético, com levantamento e análise bibliográfica e documental (Estudo de Impacto Ambiental, Projeto Básico Ambiental, ação civil pública do Ministério Público Federal) e trabalho de campo. O campo combinou observação, entrevistas abertas e semiestruturadas e registro fotográfico em 23 visitas às famílias entre junho e outubro de 2023, com escolha aleatória das casas; a análise final totalizou 12 entrevistados de 25 a 67 anos.",
+ "corpus_da_obra": "O RUC São Joaquim (Altamira-PA) e os demais reassentamentos urbanos coletivos de Belo Monte, com foco nos moradores removidos da Área Diretamente Afetada (ADA) urbana — os baixões às margens do rio Xingu e dos igarapés Ambé, Altamira e Panelas. Fontes: 12 entrevistas com moradores realocados, observação de campo no bairro e em seus equipamentos (escola, UBS, CRAS, CREAX, barracão, quadra, igrejas), documentos do licenciamento ambiental (EIA/RIMA da Leme Engenharia, 2009; PBA da Norte Energia, 2011), a ação civil pública do MPF (2012) e bibliografia sobre território, des-re-territorialização e reassentamentos de Belo Monte.",
+ "achados_quantitativos": [
+  {
+   "claim": "A pesquisa de campo fez vinte e três visitas às famílias do RUC São Joaquim entre junho e outubro de 2023, com escolha aleatória das casas visitadas.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0023",
+   "pagina": 14,
+   "valor": "vinte e três",
+   "variavel": "visitas às famílias do RUC São Joaquim",
+   "unidade_de_medida": "visitas",
+   "denominador": null,
+   "denominador_literal": "Em um segundo momento foram realizadas entrevistas (aberta e semiestruturadas) a partir de um questionário aplicado aos moradores do RUC de diversas faixas etárias para ter uma visão mais sistêmica da realidade Desta feita, foram realizadas vinte e três visitas às famílias no período que compreende "
+  },
+  {
+   "claim": "Dessas visitas resultaram 12 entrevistados, entre homens e mulheres de 25 a 67 anos, todos famílias que escolheram a casa no RUC como forma de indenização.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0023",
+   "pagina": 14,
+   "valor": "12",
+   "variavel": "entrevistados",
+   "unidade_de_medida": "pessoas",
+   "denominador": "famílias remanejadas que optaram pela casa no RUC",
+   "denominador_literal": "Para elegibilidades das análises apresentadas neste trabalho, levou-se em consideração as famílias remanejadas que, no momento da negociação da indenização, escolheram a casa no RUC São Joaquim como opção indenizatória, totalizando 12 entrevistados (entre homens e mulheres) de 25 a 67 anos de idade."
+  },
+  {
+   "claim": "O RUC São Joaquim foi inicialmente estimado em 1.041 lotes.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0026",
+   "pagina": 15,
+   "valor": "1.041",
+   "variavel": "lotes estimados para o RUC São Joaquim",
+   "unidade_de_medida": "lotes",
+   "denominador": null,
+   "denominador_literal": "Inicialmente este RUC foi estimado em 1.041 lotes."
+  },
+  {
+   "claim": "Desse total, 104 lotes foram destinados à vila de funcionários do empreendimento, hoje ocupada por usinas fotovoltaicas.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0026",
+   "pagina": 15,
+   "valor": "104",
+   "variavel": "lotes destinados à vila de funcionários",
+   "unidade_de_medida": "lotes",
+   "denominador": "1.041 lotes estimados",
+   "denominador_literal": "Deste total de lotes estimados, 104 lotes foram destinados a vila de funcionários que atualmente está dando lugar a cinco usinas fotovoltaicas de geração e distribuição de energia a partir de painéis solares."
+  },
+  {
+   "claim": "O RUC São Joaquim possui 827 unidades habitacionais de 60 m², com dois quartos, uma suíte, sala, cozinha e banheiro.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0026",
+   "pagina": 15,
+   "valor": "827",
+   "variavel": "unidades habitacionais do RUC São Joaquim",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "De acordo com Miranda Neto (2015) e Alves e Coelho (2020), atualmente este RUC possui 827 unidades habitacionais de 60m² com uma infraestrutura composta por dois quartos, uma suíte, O empreendedor de Belo Monte, organizou este RUC em ruas (os nomes das ruas se davam por números, a exemplo rua 1, rua"
+  },
+  {
+   "claim": "A Área Diretamente Afetada (ADA) incluía um trecho de cerca de 15 km rio abaixo do ponto onde as águas passam pelas turbinas da casa de força.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0140",
+   "pagina": 44,
+   "valor": "15",
+   "variavel": "extensão do trecho de vazão reduzida incorporado à ADA",
+   "unidade_de_medida": "km",
+   "denominador": null,
+   "denominador_literal": "As áreas do reservatório (com suas duas partes – o Reservatório do Xingu e o Reservatório dos Canais), as Áreas de Preservação Permanente e o Trecho de Vazão Reduzida também fazem parte da ADA, assim como um trecho de cerca de 15 km rio abaixo a partir do ponto onde as águas passarão pelas turbinas "
+  },
+  {
+   "claim": "O Projeto Básico Ambiental previa uma vila residencial com 500 residências na cidade de Altamira.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0141",
+   "pagina": 44,
+   "valor": "500",
+   "variavel": "residências da vila residencial de Altamira",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "a interação das duas vilas residenciais (uma com 500 residências na cidade de Altamira e outra com 2.500 residências na cidade de Vitória do Xingu) com a estrutura urbana regional;"
+  },
+  {
+   "claim": "O Projeto Básico Ambiental previa outra vila residencial, com 2.500 residências, na cidade de Vitória do Xingu.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0141",
+   "pagina": 44,
+   "valor": "2.500",
+   "variavel": "residências da vila residencial de Vitória do Xingu",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "a interação das duas vilas residenciais (uma com 500 residências na cidade de Altamira e outra com 2.500 residências na cidade de Vitória do Xingu) com a estrutura urbana regional;"
+  },
+  {
+   "claim": "O Estudo de Impacto Ambiental (EIA) estimava que aproximadamente 96 mil pessoas chegariam à região durante o período de obras.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0145",
+   "pagina": 45,
+   "valor": "96 mil",
+   "variavel": "pessoas que chegariam à região no período de obras",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "É relevante mencionar que uma das consequências das intervenções em Altamira foi o impacto social instaurado com a chegada de milhares de pessoas em busca de uma vaga de Porém, é sabido em estudos sobre construção de usinas hidrelétricas apontam que tais empreendimentos mobilizam milhares de pessoas"
+  },
+  {
+   "claim": "A população de Altamira era de 99.075 habitantes em 2010, antes do pico das obras.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0146",
+   "pagina": 46,
+   "valor": "99.075",
+   "variavel": "população de Altamira em 2010",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Assim, a população de Altamira, que era de 99.075 habitantes em 2010 (IBGE, 2010) saltou para 148.224 habitantes em de 2012 (SEPLAM, 2012)."
+  },
+  {
+   "claim": "A população de Altamira saltou para 148.224 habitantes em 2012, segundo a Secretaria de Planejamento municipal.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0146",
+   "pagina": 46,
+   "valor": "148.224",
+   "variavel": "população de Altamira em 2012",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Assim, a população de Altamira, que era de 99.075 habitantes em 2010 (IBGE, 2010) saltou para 148.224 habitantes em de 2012 (SEPLAM, 2012)."
+  },
+  {
+   "claim": "Mais de 45 mil trabalhadores foram recrutados para as obras entre 2011 e 2013.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0147",
+   "pagina": 46,
+   "valor": "45 mil",
+   "variavel": "trabalhadores recrutados pelas obras",
+   "unidade_de_medida": "trabalhadores",
+   "denominador": "2011 a 2013",
+   "denominador_literal": "Sobre este contexto Miranda Neto (2021), diz que o processo migratório foi elevado, somando mais de 45 mil trabalhadores recrutados apenas entre 2011 e 2013."
+  },
+  {
+   "claim": "O perímetro urbano de Altamira, que era de 95,235 km², ampliou-se entre 2010 e 2019.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0165",
+   "pagina": 51,
+   "valor": "95,235",
+   "variavel": "perímetro urbano de Altamira",
+   "unidade_de_medida": "km²",
+   "denominador": null,
+   "denominador_literal": "se no período citado, bem como, o crescimento do seu perímetro urbano que era de 95,235 km², Cita-se aqui que os agentes imobiliários que se valeram “do grande empreendimento para lucrar, como é o caso das incorporadoras imobiliárias” (Miranda Neto, 2021), uma vez que este, construíram vários loteam"
+  },
+  {
+   "claim": "Entre 2011 e 2015 foram ofertados mais de 20 mil lotes urbanos em loteamentos planejados de Altamira.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0167",
+   "pagina": 52,
+   "valor": "20 mil",
+   "variavel": "lotes urbanos ofertados em loteamentos",
+   "unidade_de_medida": "lotes",
+   "denominador": "2011 a 2015",
+   "denominador_literal": "Em Altamira, vários loteamentos planejados foram criados entre 2011 e 2015, com oferta de mais de 20 mil lotes urbanos."
+  },
+  {
+   "claim": "A maior cheia histórica do rio Xingu havia atingido 99,27 metros em 1980, marca usada como referência de segurança para a cota de 100 metros da ADA.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0173",
+   "pagina": 53,
+   "valor": "99,27",
+   "variavel": "cota da cheia histórica do rio Xingu em 1980",
+   "unidade_de_medida": "metros",
+   "denominador": null,
+   "denominador_literal": "Miranda Neto, 2014) e de acordo com os estudos de impacto ambiental da UHE Belo Monte ficavam abaixo da cota altimétrica de 100 metros, tratando-se de uma margem de segurança em relação às cheias do Rio Xingu, cuja marca histórica havia atingido 99,27 metros no ano de 1980 (Brasil, 2009)."
+  },
+  {
+   "claim": "Foram construídos seis Reassentamentos Urbanos Coletivos (RUCs) para realocar a população da ADA urbana.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0176",
+   "pagina": 54,
+   "valor": "seis",
+   "variavel": "RUCs construídos",
+   "unidade_de_medida": "RUCs",
+   "denominador": null,
+   "denominador_literal": "É possível ver também na figura 7 o mapa de localização dos seis RUCs a serem construídos, local onde foram realocados os atingidos da ADA, aliás, foram obrigados a sair e escolher uma das formas de compensação, sendo indenização (em dinheiro ou carta de crédito) ou uma casa em um dos cinco primeiro"
+  },
+  {
+   "claim": "A formação do reservatório do Xingu desalojaria aproximadamente 16.420 habitantes, segundo a Norte Energia.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0178",
+   "pagina": 55,
+   "valor": "16.420",
+   "variavel": "pessoas desalojadas pelo reservatório",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "A formação do reservatório do Xingu implicará no desalojamento de aproximadamente 16.420 habitantes, cerca de 24% da população urbana de Altamira."
+  },
+  {
+   "claim": "Esse contingente de 16.420 desalojados correspondia a cerca de 24% da população urbana de Altamira.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0178",
+   "pagina": 55,
+   "valor": "24",
+   "variavel": "participação dos desalojados na população urbana",
+   "unidade_de_medida": "%",
+   "denominador": "população urbana de Altamira",
+   "denominador_literal": "A formação do reservatório do Xingu implicará no desalojamento de aproximadamente 16.420 habitantes, cerca de 24% da população urbana de Altamira."
+  },
+  {
+   "claim": "A ADA urbana de Altamira somava 4.760 imóveis atingidos, entre os quais 666 estabelecimentos comerciais.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0179",
+   "pagina": 55,
+   "valor": "4.760",
+   "variavel": "imóveis atingidos na ADA urbana",
+   "unidade_de_medida": "imóveis",
+   "denominador": null,
+   "denominador_literal": "Desta forma, todos que residiam na ADA e/ou estavam abaixo do limite da cota 100 deveriam ser indenizadas e/ou reassentadas, um total de 4.760 imóveis, compreendendo 666 estabelecimentos comerciais e 4.362 residências, considerando o grupo doméstico com um total É importante mencionar que os dados a"
+  },
+  {
+   "claim": "Dos imóveis atingidos, 4.362 eram residências.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0179",
+   "pagina": 55,
+   "valor": "4.362",
+   "variavel": "residências atingidas na ADA urbana",
+   "unidade_de_medida": "residências",
+   "denominador": "4.760 imóveis atingidos",
+   "denominador_literal": "Desta forma, todos que residiam na ADA e/ou estavam abaixo do limite da cota 100 deveriam ser indenizadas e/ou reassentadas, um total de 4.760 imóveis, compreendendo 666 estabelecimentos comerciais e 4.362 residências, considerando o grupo doméstico com um total É importante mencionar que os dados a"
+  },
+  {
+   "claim": "O Ministério Público Federal (MPF) apontou aproximadamente 9 mil atingidos a mais do que o previsto pela Norte Energia.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0181",
+   "pagina": 55,
+   "valor": "9 mil",
+   "variavel": "atingidos além do previsto pelo empreendedor",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "Tal documento do MPF apresenta um dado muito maior de pessoas que residiam na ADA, aproximadamente 9 mil a mais do que previam os estudos de Belo Monte."
+  },
+  {
+   "claim": "Inicialmente foram previstos cinco RUCs: Água Azul, Casa Nova, Jatobá, Laranjeiras e São Joaquim; o primeiro a ficar pronto foi o Jatobá.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0190",
+   "pagina": 59,
+   "valor": "cinco",
+   "variavel": "RUCs previstos inicialmente",
+   "unidade_de_medida": "RUCs",
+   "denominador": null,
+   "denominador_literal": "Entre essas ações cita-se a realocação da população residente na ADA, uma vez que esta era uma área de inundação uma área de inundação compreendendo a localização geografia dos três igarapés - Altamira, Panela e Ambé - abaixo da cota de 100, correspondente a 25% da Para a realocação dessa população,"
+  },
+  {
+   "claim": "Foram pré-selecionadas 17 áreas para implantação dos RUCs, todas em áreas periurbanas ou rurais distantes da ADA.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0193",
+   "pagina": 60,
+   "valor": "17",
+   "variavel": "áreas pré-selecionadas para os RUCs",
+   "unidade_de_medida": "áreas",
+   "denominador": null,
+   "denominador_literal": "Seguindo os critérios estabelecidos, inicialmente foram pré-selecionadas 17 áreas para implantação dos RUCs."
+  },
+  {
+   "claim": "O RUC mais distante do centro de Altamira é o Tavaquara, a 6,6 km.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0196",
+   "pagina": 61,
+   "valor": "6,6",
+   "variavel": "distância do RUC Tavaquara ao centro de Altamira",
+   "unidade_de_medida": "km",
+   "denominador": null,
+   "denominador_literal": "Observa-se que o RUC mais distante do centro da cidade é o RUC Tavaquara, localizado a 6,6 km de distância, seguido do RUC Laranjeira."
+  },
+  {
+   "claim": "O RUC São Joaquim é o mais próximo do centro, a 2,4 km — ainda assim acima do limite de 2 km previsto como critério no PBA.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0196",
+   "pagina": 61,
+   "valor": "2,4",
+   "variavel": "distância do RUC São Joaquim ao centro de Altamira",
+   "unidade_de_medida": "km",
+   "denominador": null,
+   "denominador_literal": "O RUC mais perto é o São Joaquim que fica a uma distância de 2,4 km do centro de Altamira Se considerado os critérios estabelecidos no PBA de Belo Monte, pode ser dito que estes não foram respeitados, já que os cincos primeiros RUCs foram construídos a mais de 2 km de distância da ADA, ou seja, a di"
+  },
+  {
+   "claim": "As localizações e tipologias dos RUCs foram decididas unilateralmente pela concessionária, sem diálogo efetivo com as 4.100 famílias realocadas.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0197",
+   "pagina": 62,
+   "valor": "4.100",
+   "variavel": "famílias realocadas nos RUCs",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Alves e Coelho (2020) corrobora com Carvalho localizações e tipologias dos RUCs foram decididas unilateralmente pela concessionária, sem diálogo efetivo com as 4.100 famílias realocadas."
+  },
+  {
+   "claim": "O ônibus que atende os RUCs passa a cada quatro horas e custa 3 reais por pessoa ao dia, sem direito a meia passagem.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0200",
+   "pagina": 63,
+   "valor": "3",
+   "variavel": "tarifa diária do transporte público por pessoa",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "Ônibus que passa a cada quatro horas, custam 3 reais por pessoas ao dia, sem direito a meia passagem, seja para estudantes seja para idosos etc., não pode ser assim classificado."
+  },
+  {
+   "claim": "As unidades habitacionais construídas pela Norte Energia nos RUCs têm área padrão de 63 m².",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0204",
+   "pagina": 64,
+   "valor": "63",
+   "variavel": "área da unidade habitacional padrão",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Essas unidades habitacionais construídas pela Norte Energia nos RUCs, estas possuem as seguintes medidas padrão, 63 m², 2 quartos, 1 suíte, sala, cozinha, banheiro social, varanda e área de serviço com três modelos de casas conforme figura 12, podendo as fachadas serem escolhida nas cores “Tangerina"
+  },
+  {
+   "claim": "O RUC São Joaquim recebeu mais de 900 famílias remanejadas da Área Diretamente Afetada.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0237",
+   "pagina": 75,
+   "valor": "900",
+   "variavel": "famílias remanejadas para o RUC São Joaquim",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "O aludido RUC recebeu mais de 900 famílias remanejadas das áreas diretamente afetadas."
+  },
+  {
+   "claim": "No lugar da vila de funcionários do RUC São Joaquim estavam sendo implantadas cinco usinas fotovoltaicas.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0240",
+   "pagina": 75,
+   "valor": "cinco",
+   "variavel": "usinas fotovoltaicas implantadas no RUC São Joaquim",
+   "unidade_de_medida": "usinas",
+   "denominador": null,
+   "denominador_literal": "Na figura 17 é possível ver que no local onde ficava a Vila dos funcionários de alto escalão do empreendedor de Belo Monte está sendo implantada cinco Usinas Fotovoltaicas de geração e distribuição de energia a partir de painel solares."
+  },
+  {
+   "claim": "A pesquisa constatou dez igrejas instaladas no RUC São Joaquim.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0260",
+   "pagina": 82,
+   "valor": "dez",
+   "variavel": "igrejas instaladas no RUC São Joaquim",
+   "unidade_de_medida": "igrejas",
+   "denominador": null,
+   "denominador_literal": "No que diz respeito ao aspecto simbólico-religioso, a pesquisa constatou a existência igrejas de diferentes manifestações do cristianismo (pentecostais e católicas), totalizando um universo de dez igrejas instaladas no RUC, em sua maioria (9) igrejas evangélicas de diversas denominações, sendo, igre"
+  },
+  {
+   "claim": "Dessas dez igrejas, 9 são evangélicas de diversas denominações e apenas uma é católica (Comunidade São Joaquim).",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0260",
+   "pagina": 82,
+   "valor": "9",
+   "variavel": "igrejas evangélicas",
+   "unidade_de_medida": "igrejas",
+   "denominador": "dez igrejas instaladas no RUC",
+   "denominador_literal": "No que diz respeito ao aspecto simbólico-religioso, a pesquisa constatou a existência igrejas de diferentes manifestações do cristianismo (pentecostais e católicas), totalizando um universo de dez igrejas instaladas no RUC, em sua maioria (9) igrejas evangélicas de diversas denominações, sendo, igre"
+  },
+  {
+   "claim": "Uma entrevistada relata ter morado 20 anos no baixão antes da mudança para o RUC.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0277",
+   "pagina": 87,
+   "valor": "20",
+   "variavel": "tempo de moradia de uma entrevistada no baixão",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Eu morei 20 anos, era bom perto de hospital, perto dos comércios, mas tinha tribulação de todo ano."
+  },
+  {
+   "claim": "Uma entrevistada relata que o valor indenizatório oferecido por sua casa era de 42.000, insuficiente para comprar outra casa, o que a levou a optar pela residência no RUC.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0285",
+   "pagina": 89,
+   "valor": "42.000",
+   "variavel": "valor indenizatório oferecido pela casa",
+   "unidade_de_medida": "reais",
+   "denominador": null,
+   "denominador_literal": "Como a minha casa, o valor era 42.000."
+  },
+  {
+   "claim": "Em um caso, de nove filhos apenas sete receberam indenização ou casa, e dois foram contemplados com duas casas cada.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0287",
+   "pagina": 90,
+   "valor": "sete",
+   "variavel": "filhos sem indenização",
+   "unidade_de_medida": "pessoas",
+   "denominador": "nove filhos",
+   "denominador_literal": "Cada um ganhou uma casa de nove filhos, ficou sete sem indenização (Entrevistada 10, Fonte: Pesquisa de Campo, 2023)."
+  },
+  {
+   "claim": "Do cadastramento socioeconômico até a negociação passaram-se, em média, de 3 a 4 anos.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0290",
+   "pagina": 90,
+   "valor": "3 a 4",
+   "variavel": "duração entre cadastramento e negociação",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Sabe-se que, do processo de cadastramento (momento i e ii) até a negociação foram em média de 3 a 4 anos, onde o empreendedor pleno mediante a declaração de utilidade pública teve o poder de negociação com a população residente da ADA, impondo a elas os seus"
+  },
+  {
+   "claim": "Na ADA urbana, 61,1% das edificações eram construídas em madeira, 38,6% em alvenaria e 0,3% com material reaproveitado.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0291",
+   "pagina": 91,
+   "valor": "61,1",
+   "variavel": "edificações da ADA construídas em madeira",
+   "unidade_de_medida": "%",
+   "denominador": "edificações da ADA (Pesquisa Censitária Urbana 2007/2008)",
+   "denominador_literal": "Ressalta-se que, a indenização da Norte Energia somente levou em consideração o aspecto material, ou seja, os cálculos indenizatórios basearam-se no tamanho da área construída e o tipo de material da casa (material, alvenaria, etc) e que constava no caderno de preços do empreendedor, deixando de lad"
+  },
+  {
+   "claim": "Quase 10 anos após a realocação, moradores do RUC São Joaquim ainda relatam não ter relação de vizinhança.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0296",
+   "pagina": 92,
+   "valor": "10",
+   "variavel": "tempo decorrido desde a realocação",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Ora, ainda hoje, após quase 10 anos realocados, muitos moradores do RUC São Joaquim falam que quase e/ou não tem relação de vizinhança."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A obra conclui que os moradores do RUC São Joaquim vivem uma realidade cruzada, marcada pelo saudosismo da territorialidade dos antigos baixões e pela nova territorialidade imposta pelo reassentamento.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0011",
+   "pagina": 7
+  },
+  {
+   "claim": "A implantação da Usina Hidrelétrica (UHE) de Belo Monte exigiu reconhecer, de forma simultânea, processos de territorialização, desterritorialização e reterritorialização: a perda da territorialidade construída nos baixões e a inserção dos atingidos em um novo território.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0014",
+   "pagina": 11
+  },
+  {
+   "claim": "O RUC São Joaquim foi o segundo reassentamento entregue pelo empreendedor e o segundo maior bairro construído como condicionante de Belo Monte.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0025",
+   "pagina": 15
+  },
+  {
+   "claim": "Em 2011 formou-se em Altamira uma aglomeração de famílias no entorno da rodoviária, o “hotel calango”, formada por migrantes que não conseguiram emprego nem se manter no custo de vida da cidade.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0151",
+   "pagina": 46
+  },
+  {
+   "claim": "Não houve preparação antecipada com investimentos em infraestrutura urbana em Altamira para receber os milhares de migrantes atraídos pelas obras.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0153",
+   "pagina": 47
+  },
+  {
+   "claim": "A ADA urbana de Altamira correspondia às áreas de várzea às margens do rio Xingu e dos igarapés Ambé, Altamira e Panelas, ocupadas pelos chamados baixões — Baixão do Tufi, Açaizal, Invasão dos Padres e Chifre de Ouro, entre outros.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0174",
+   "pagina": 53
+  },
+  {
+   "claim": "Além dos cinco RUCs iniciais, o RUC Tavaquara (antigo Pedral) foi construído depois, como condicionante da licença de operação, para realocar pescadores, ribeirinhos e indígenas.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0177",
+   "pagina": 54
+  },
+  {
+   "claim": "Os parques construídos no lugar dos baixões são hoje paisagens dominadas pelo vazio, apropriadas apenas ocasionalmente para esporte no fim da tarde, e funcionam como espaço de passagem.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0186",
+   "pagina": 58
+  },
+  {
+   "claim": "Moradores e estudiosos descrevem a remoção como uma “limpeza social”, que retirou a população pobre do centro da cidade para consolidar a urbanização da área.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0188",
+   "pagina": 58
+  },
+  {
+   "claim": "As localizações e tipologias dos RUCs foram decididas unicamente pela empresa responsável por Belo Monte, sem diálogo efetivo com as famílias realocadas.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0201",
+   "pagina": 63
+  },
+  {
+   "claim": "As casas dos RUCs foram feitas de concreto moldado em fôrmas de alumínio, padrão que difere da alvenaria de tijolos local; moradores relatam fissuras nas paredes e dificuldade de adaptar o imóvel às suas necessidades.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0203",
+   "pagina": 64
+  },
+  {
+   "claim": "Moradores reconstruíram palafitas e puxadinhos nos fundos dos lotes com madeira e telhas reaproveitadas das casas demolidas na ADA, reproduzindo o padrão construtivo do baixão sem razão técnica para isso.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0228",
+   "pagina": 71
+  },
+  {
+   "claim": "O RUC São Joaquim é o único dos seis reassentamentos construídos pela Norte Energia que fica na parte mais central da cidade.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0237",
+   "pagina": 75
+  },
+  {
+   "claim": "A escola do RUC, construída pelo empreendedor e entregue à prefeitura, funciona desde 2018 e atende da educação infantil ao 9º ano; o bairro não tem ensino médio.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0248",
+   "pagina": 78
+  },
+  {
+   "claim": "O barracão de usos múltiplos foi projetado para uma feira com horta comunitária ao lado, mas a pesquisa constatou que a feira e a horta nunca foram postas em prática pela Norte Energia.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0252",
+   "pagina": 80
+  },
+  {
+   "claim": "O abastecimento de água do RUC funciona por gravidade e, por falta de pressão, a parte alta do bairro fica desabastecida; os poços artesianos não dão conta e o suprimento é completado por carros-pipa.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0253",
+   "pagina": 80
+  },
+  {
+   "claim": "O comércio do RUC surgiu por iniciativa dos próprios moradores, em puxadinhos na frente ou ao lado das casas, porque não havia mercearias quando os primeiros reassentados chegaram.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0256",
+   "pagina": 81
+  },
+  {
+   "claim": "O Projeto 451 do PBA previa recompor as atividades comerciais da ADA, mas os lotes de esquina foram destinados inicialmente apenas a quem já tinha comércio na área atingida e fazia requerimento à Norte Energia.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0257",
+   "pagina": 81
+  },
+  {
+   "claim": "A Igreja Católica teve papel central na organização de assentamentos urbanos em Altamira, com loteamentos como Boa Esperança, Jardim Primavera e Aparecida, articulados pelo Padre Frederico Tschol.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0262",
+   "pagina": 82
+  },
+  {
+   "claim": "O RUC foi repassado à Prefeitura de Altamira, mas os serviços básicos seguem precários — abastecimento de água e pavimentação deteriorada — e a Norte Energia ainda faz reparos e manutenção das casas.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0267",
+   "pagina": 84
+  },
+  {
+   "claim": "O boom especulativo do mercado imobiliário de Altamira elevou o preço de imóveis e terrenos e inviabilizou a escolha pela indenização em dinheiro, forçando os moradores a optar pelas casas nos RUCs.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0289",
+   "pagina": 90
+  },
+  {
+   "claim": "O cálculo indenizatório da Norte Energia considerou apenas o aspecto material — tamanho da área construída e tipo de material —, deixando de lado o valor imaterial do território perdido.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0291",
+   "pagina": 91
+  },
+  {
+   "claim": "A realocação esfacelou as relações sociais e dividiu a população, produzindo redes territoriais frágeis e dificuldade de reencontrar pessoas nos espaços públicos dos RUCs.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0295",
+   "pagina": 92
+  },
+  {
+   "claim": "Moradores relatam relação de vizinhança “quase nenhuma” ou inexistente; a maioria das casas é murada, o que impede o convívio de porta aberta típico dos baixões.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0297",
+   "pagina": 93
+  },
+  {
+   "claim": "A vida no RUC é descrita como um “território de solidão”, com moradores trancados em casa, queixas sobre abastecimento de água e alta tarifa de energia elétrica.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0319",
+   "pagina": 98
+  },
+  {
+   "claim": "A reterritorialização no RUC é caracterizada por múltiplas formas de desterritorialização, pois a população ainda não se adaptou às formas, funções e processos do novo espaço, o que gera conflitos e aversão à apropriação do território.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0322",
+   "pagina": 99
+  },
+  {
+   "claim": "A quadra poliesportiva é o espaço do RUC mais apropriado pelos moradores, sobretudo pelos jovens no fim da tarde, junto com eventos sociais promovidos pela associação e por políticos.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0323",
+   "pagina": 99
+  },
+  {
+   "claim": "A Associação dos Moradores do Bairro São Joaquim (AMBSJ) existe, mas parte dos entrevistados a considera parcial, atendendo apenas quem mora na parte de cima do RUC e integra a diretoria.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0337",
+   "pagina": 102
+  },
+  {
+   "claim": "Na eleição de 2020 para a associação havia duas chapas; o presidente eleito nunca foi encontrado na sede durante os diversos trabalhos de campo.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0339",
+   "pagina": 102
+  },
+  {
+   "claim": "Após oito anos de reassentamento, a pesquisa observa a formação de novos territórios, com apropriação de espaços e construção de varandas e puxadinhos — mas os moradores seguem fragilizados e desconfiados.",
+   "unidade_id": "santos-2024-reassentamento-belo-monte:u0353",
+   "pagina": 107
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A obra reconhece que o trabalho de campo foi dificultado pela recusa de moradores em participar, muitos por acreditarem que o pesquisador fosse funcionário do empreendimento, e pelo grande número de casas muradas ou fechadas que ninguém atendia (unidade u0024, p. 14).",
+  "O próprio autor informa que havia sido funcionário de uma das empresas do empreendimento, o que pode ter aumentado o cuidado dos entrevistados com as palavras e a sensação de desconfiança registrada no campo (unidade u0361, p. 109).",
+  "A amostra é pequena e não probabilística: 12 entrevistados, escolhidos por critério aleatório entre as casas acessíveis, em um bairro onde parte dos moradores atuais já não é de reassentados, pois compraram as casas (unidades u0023 e u0024, p. 14).",
+  "O autor afirma que os estudos teóricos e as entrevistas realizadas não esgotam a temática e sugere aprofundamento do debate sobre as territorialidades dos atingidos (unidade u0362, p. 109).",
+  "A periodização dos relatos depende da memória dos entrevistados sobre o baixão, o que a obra trata como saudosismo e valor simbólico, não como medida objetiva do passado (unidades u0317 e u0356, p. 98 e 107)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que a vida de todos os atingidos piorou com a mudança: a obra registra relatos de que a estrutura da casa melhorou, sobretudo para quem morava em palafitas, ao lado de relatos de piora para quem tinha casa maior de alvenaria (unidade u0200, p. 63).",
+  "Não se pode generalizar o caso do RUC São Joaquim para os demais reassentamentos de Belo Monte nem para reassentamentos de hidrelétricas em geral: a obra destaca que o São Joaquim é o único dos seis RUCs situado na parte mais central da cidade (unidade u0237, p. 75).",
+  "Não se pode apresentar um número único de atingidos da ADA como fato consolidado: a obra contrapõe os 16.420 habitantes estimados pela Norte Energia aos cerca de 25,4 mil apontados pelo MPF, discrepância de 55% (unidade u0179, p. 55).",
+  "Não se pode tratar os baixões como ocupações homogêneas e ilegais: a obra descreve trajetórias distintas, incluindo terrenos comprados e doados pela prefeitura após invasão, e moradores com décadas de moradia (unidade u0274, p. 86).",
+  "Não se pode afirmar, com base nesta obra, que a área removida não apresentava risco de alagamento: a fala de moradores de que “lá nunca alagou” é registrada como percepção, enquanto o EIA adotava a cota de 100 m e a cheia histórica de 99,27 m em 1980 como referência (unidades u0188 e u0173, p. 58 e 53).",
+  "Não se pode dizer que a reterritorialização se completou: a obra fala em processo contínuo e inacabado, com moradores ainda sem relação de vizinhança quase dez anos após a realocação (unidade u0296, p. 92).",
+  "Não se pode usar os 12 entrevistados como base estatística para estimar proporções no bairro: o desenho é qualitativo, com amostra pequena e recusas registradas (unidade u0023, p. 14)."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "Entra como Habitação de Interesse Social (HIS) por tratar da produção de moradia para população de baixa renda removida de áreas de várzea urbanas: 827 unidades de 60 m² no RUC São Joaquim, com padrão construtivo, localização, infraestrutura e processo de negociação avaliados criticamente. É limítrofe em relação à ATHIS (Assistência Técnica para Habitação de Interesse Social), porque não discute assistência técnica, projeto participativo ou autogestão: o foco é a territorialidade dos moradores e a des-re-territorialização, não o processo projetual ou a regularização da moradia."
+ }
 }

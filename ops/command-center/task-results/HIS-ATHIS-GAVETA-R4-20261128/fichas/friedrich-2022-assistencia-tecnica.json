@@ -1,235 +1,248 @@
 {
-  "obra": "friedrich-2022-assistencia-tecnica",
-  "titulo": "A Construção e a Implementação de uma Ferramenta de Gestão da Informação para Projetos de Assistência Técnica e Extensão Rural – O Sistema Integrado de Gestão Rural (SIGRA)",
-  "autoria": "Friedrich, Gustavo do Nascimento",
-  "ano": 2022,
-  "tipo": "tese",
-  "veiculo": "Universidade Federal de Santa Maria (UFSM), Centro de Ciências Rurais, Programa de Pós-Graduação em Extensão Rural (orientador: Pedro Selvino Neumann)",
-  "doi_ou_url": null,
-  "tese": "É possível construir e operar uma ferramenta computacional de gestão da informação — o SIGRA — que produza retratos fiéis da realidade dos assentamentos de reforma agrária e qualifique o planejamento da Assessoria Técnica, Social e Ambiental (ATES).",
-  "objetivo": "Analisar e descrever o processo de implementação e desenvolvimento do SIGRA (Sistema Integrado de Gestão Rural de ATER/ATES) utilizado no âmbito do Programa de Assessoria Técnica, Social e Ambiental (ATES), no Rio Grande do Sul.",
-  "metodo": "Estudo descritivo-analítico do ciclo completo do sistema: contextualização do Programa de ATES e do Termo de Cooperação INCRA/UFSM, reconstituição das etapas de levantamento, análise, projeto e execução do software (metodologia RAD, com desenvolvimento em fases), descrição técnica da infraestrutura (PHP, MySQL, servidor virtual privado) e demonstração do uso do módulo de relatórios sobre a base de dados de 2015.",
-  "corpus_da_obra": "O próprio SIGRA (módulos Cadastro, Perfil, Relatórios, Mapas e Configurações) e seus sistemas derivados (SIGRA TCU/CGU, Formulário Projeto de Lavoura de Arroz, SIGRA Municipal/Cooperativas, Sistema de Informações Quilombolas e Sistema Nacional de Supervisão Ocupacional); os manuais operacionais e técnicos de ATES do INCRA; os instrumentos de coleta anteriores (Perfil de Entrada e Pasta da Família); a base de dados de 2015 dos assentamentos do Rio Grande do Sul; e uma coleta de validação no Território Kalunga (Cavalcante/GO).",
-  "achados_quantitativos": [
-    {
-      "claim": "O Termo de Cooperação entre INCRA e UFSM organizou os assentamentos do Rio Grande do Sul em 20 Núcleos Operacionais, unidade de base do Programa de ATES.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0017",
-      "pagina": 18,
-      "valor": "20",
-      "variavel": "núcleos operacionais do programa",
-      "unidade_de_medida": "núcleos",
-      "denominador": null
-    },
-    {
-      "claim": "O Programa de ATES no Rio Grande do Sul atendia, em torno de 9.454 famílias assentadas, distribuídas por aproximadamente 88 municípios.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0018",
-      "pagina": 18,
-      "valor": "9.454",
-      "variavel": "famílias assistidas",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2015 o SIGRA foi selecionado pelo Ministério do Desenvolvimento Agrário entre as 50 melhores práticas de ATER em nível nacional.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0023",
-      "pagina": 20,
-      "valor": "50",
-      "variavel": "melhores práticas de ATER",
-      "unidade_de_medida": "práticas",
-      "denominador": null
-    },
-    {
-      "claim": "O manual de ATES exige um técnico da área agrária para cada 125 famílias atendidas por Núcleo Operacional.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0093",
-      "pagina": 48,
-      "valor": "125",
-      "variavel": "famílias por técnico agrário",
-      "unidade_de_medida": "famílias",
-      "denominador": "1 técnico"
-    },
-    {
-      "claim": "No mínimo 1/3 dos profissionais dos Núcleos Operacionais deve ter experiência comprovada de mais de dois anos em trabalhos técnicos com agricultura familiar.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0094",
-      "pagina": 48,
-      "valor": "1/3",
-      "variavel": "profissionais com experiência em agricultura familiar",
-      "unidade_de_medida": "fração do corpo técnico",
-      "denominador": "corpo técnico do Núcleo Operacional"
-    },
-    {
-      "claim": "Quando o corpo técnico é subdividido em equipes, deve ser mantida a relação de um técnico para cada 85 famílias.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0095",
-      "pagina": 48,
-      "valor": "85",
-      "variavel": "famílias por técnico",
-      "unidade_de_medida": "famílias",
-      "denominador": "1 técnico"
-    },
-    {
-      "claim": "O projeto de articuladores de ATES (Termo de Cooperação INCRA/UFSM) contemplava 11.395 famílias em assentamentos do Rio Grande do Sul.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0113",
-      "pagina": 57,
-      "valor": "11.395",
-      "variavel": "famílias atendidas pelo projeto",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A equipe do projeto de articuladores era formada por 11 profissionais de diversas áreas.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0114",
-      "pagina": 57,
-      "valor": "11",
-      "variavel": "profissionais da equipe do projeto",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "O questionário \"Perfil de Entrada\", aplicado nos convênios de ATES a partir de 2004, tinha 89 questões e nunca foi sistematizado pelo INCRA ou pelas equipes.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0122",
-      "pagina": 61,
-      "valor": "89",
-      "variavel": "questões do Perfil de Entrada",
-      "unidade_de_medida": "questões",
-      "denominador": null
-    },
-    {
-      "claim": "O instrumento \"Pasta da Família: Perfil Socioeconômico e Agroambiental\", adotado na fase de contratos a partir de 2009, era composto por 113 questões.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0122",
-      "pagina": 61,
-      "valor": "113",
-      "variavel": "questões da Pasta da Família",
-      "unidade_de_medida": "questões",
-      "denominador": null
-    },
-    {
-      "claim": "Durante a vigência do Programa de ATES, a base cadastral do SIGRA no Rio Grande do Sul reunia em torno de 11.500 famílias.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0127",
-      "pagina": 63,
-      "valor": "11.500",
-      "variavel": "famílias na base cadastral do Rio Grande do Sul",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A base cadastral do SIGRA em Santa Catarina reunia aproximadamente 5.400 famílias.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0127",
-      "pagina": 63,
-      "valor": "5.400",
-      "variavel": "famílias na base cadastral de Santa Catarina",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "A validação da ferramenta de coleta do Sistema de Informações Quilombolas foi feita em aproximadamente 30 moradias do Território Kalunga, em Cavalcante (GO), com entrevista a um líder comunitário.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0195",
-      "pagina": 116,
-      "valor": "30",
-      "variavel": "moradias na coleta de validação",
-      "unidade_de_medida": "moradias",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "O SIGRA nasceu no Rio Grande do Sul para organizar e gerenciar informações dos assentamentos de reforma agrária e permitir interação efetiva entre o contexto estadual e a realidade local.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0012",
-      "pagina": 9
-    },
-    {
-      "claim": "O Programa de ATES foi criado pelo governo federal em 2003 para atender o público da reforma agrária e, como o INCRA não executava os serviços diretamente, fomentou um mercado de prestadoras e descentralizou a gestão para permitir controle social pelos beneficiários.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0082",
-      "pagina": 43
-    },
-    {
-      "claim": "A metodologia da ATES é ascendente e participativa, parte de um diagnóstico da realidade de cada assentamento e incorpora igualdade de gênero, participação da juventude e inclusão étnica, entendendo a inovação tecnológica como processo coletivo de aprendizagem e não como transferência linear da pesquisa ao agricultor.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0099",
-      "pagina": 50
-    },
-    {
-      "claim": "No período de convênios (2004-2008) não havia obrigação de atender todas as famílias, e as equipes técnicas tendiam a atender as famílias mais demandantes ou mais próximas das organizações, o que produziu atendimento seletivo.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0107",
-      "pagina": 54
-    },
-    {
-      "claim": "O INCRA acompanhava o Programa pelo Sistema de Acompanhamento de Ações (SAMA), no qual cada técnico lançava mensalmente as atividades executadas, permitindo consultar o cumprimento das metas contratuais.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0110",
-      "pagina": 55
-    },
-    {
-      "claim": "Três organizações executaram a ATES no Rio Grande do Sul: a Emater/RS-Ascar, principal ofertante pública de ATER no estado, com nove núcleos operacionais; a Coptec, cooperativa de técnicos vinculada ao MST, com nove núcleos; e o Cetap, ONG agroecológica criada em 1986, com um núcleo.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0120",
-      "pagina": 59
-    },
-    {
-      "claim": "O instrumento anterior \"Pasta da Família\" era muito extenso e tinha perguntas majoritariamente abertas, baseadas em juízo de valor dos respondentes, o que comprometia a segurança das análises.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0123",
-      "pagina": 61
-    },
-    {
-      "claim": "Nem o Perfil de Entrada nem a Pasta da Família foram sistematizados porque seus dados não estavam em sistema informatizado que permitisse análise, consulta e atualização.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0124",
-      "pagina": 61
-    },
-    {
-      "claim": "A primeira versão do SIGRA foi construída em 2012, a partir de proposta elaborada pelo projeto Articuladores de ATES (Termo de Cooperação UFSM/INCRA-SR11) e discutida com INCRA, prestadoras e equipes técnicas.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0125",
-      "pagina": 62
-    },
-    {
-      "claim": "O SIGRA enfrentou descrédito das famílias, porque levantamentos anteriores geraram expectativas sem devolução nem uso das informações, o que exigiu esforço de conscientização e o compromisso das equipes de apresentar os resultados nos Conselhos Regionais de ATES.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0126",
-      "pagina": 62
-    },
-    {
-      "claim": "A versão do SIGRA para dispositivos Android, disponível a partir de 2017, não foi utilizada no Programa de ATES e acabou adaptada para outros usos.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0129",
-      "pagina": 63
-    },
-    {
-      "claim": "Os formulários do módulo Cadastro usam componentes fechados — caixas de checagem e listas de escolha alimentadas por tabelas auxiliares — em vez de digitação livre, para evitar informações erradas ou não padronizadas.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0142",
-      "pagina": 71
-    },
-    {
-      "claim": "O acesso aos dados foi normatizado pelo Conselho Estadual de ATES: técnicos acessam, editam e exportam apenas na sua área de atuação; assessorias visualizam e exportam todo o estado sem editar; a coordenação das prestadoras apenas visualiza; e pedidos externos dependem de autorização do Conselho.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0158",
-      "pagina": 86
-    },
-    {
-      "claim": "O aplicativo SIGRA para Android permite apenas a coleta de dados, não a atualização de cadastros existentes, o que o autor aponta como desvantagem.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0166",
-      "pagina": 91
-    },
-    {
-      "claim": "O autor avalia que o SIGRA tem alto potencial de replicabilidade, porque opera vários bancos de dados independentes e exige apenas adaptação dos formulários de coleta às demandas de cada caso.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0184",
-      "pagina": 110
-    },
-    {
-      "claim": "A tese conclui que o SIGRA tornou possível obter retratos fiéis da realidade dos assentamentos do Rio Grande do Sul e qualificar a intervenção da ATES, inclusive permitindo planejar por grupos de famílias com condições semelhantes.",
-      "unidade_id": "friedrich-2022-assistencia-tecnica:u0208",
-      "pagina": 124
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "O próprio autor registra que a versão para dispositivos móveis Android não foi utilizada no Programa de ATES (u0129, p.63).",
-    "O módulo Mapas, na versão descrita, limita-se a marcar a localização da moradia e ainda está em construção como forma de visualização (u0151, p.81).",
-    "A confiabilidade dos dados depende do preenchimento pelas equipes técnicas; o autor relata que instrumentos anteriores falharam por subjetividade das perguntas e por falta de sistematização (u0123, p.61; u0124, p.61).",
-    "A demonstração do módulo de relatórios usa a base de dados de 2015, apresentada como a última versão em que determinado procedimento foi possível (u0167, p.92).",
-    "O estudo se concentra no Rio Grande do Sul e a extensão a Santa Catarina é tratada como implantação derivada (u0127, p.63).",
-    "O autor projeta como ação futura um estudo pós-doutoral sobre Data Science, indicando que a exploração analítica dos dados do sistema não foi esgotada (u0209, p.125)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Afirmar que o SIGRA melhorou renda, produção ou qualidade de vida das famílias: a obra descreve implementação e uso de um sistema de informação, não avalia impacto.",
-    "Generalizar para o Brasil os 9.454 famílias atendidas, os 20 Núcleos Operacionais ou a base de 11.500 famílias: são números do Programa de ATES no Rio Grande do Sul, em período determinado.",
-    "Somar as bases do Rio Grande do Sul (11.500) e de Santa Catarina (5.400) como se fossem famílias únicas e simultâneas: o autor diz que os números variavam anualmente.",
-    "Apresentar o SIGRA como instrumento de política habitacional ou de ATHIS: o objeto é gestão da informação para ATER, e os dados de moradia são uma dimensão do cadastro, não uma intervenção habitacional.",
-    "Atribuir ao SIGRA o desbloqueio das famílias junto ao TCU: a obra diz que as equipes de ATES apresentaram documentos, e o encaminhamento do desbloqueio era procedimento do INCRA.",
-    "Tratar a versão Android como parte da operação regular da ATES: o autor afirma que ela não foi usada no Programa.",
-    "Usar o número de famílias bloqueadas pelo Acórdão 775/2016 do TCU como medida do universo de beneficiários: ele aparece apenas como menção contextual, sem base de cálculo declarada."
-  ],
-  "pertinencia": {
-    "escopo": "ATER",
-    "justificativa": "A tese é do campo da Extensão Rural e trata da gestão da informação no Programa de ATES (Assessoria Técnica, Social e Ambiental) do INCRA para assentamentos da reforma agrária. Entra no acervo como obra limítrofe: não é HIS nem ATHIS, mas registra como um sistema de ATER coleta e organiza dados de moradia, saneamento e condições de vida das famílias assentadas, o que serve de referência metodológica para bases de dados socioambientais em áreas rurais."
+ "obra": "friedrich-2022-assistencia-tecnica",
+ "titulo": "A Construção e a Implementação de uma Ferramenta de Gestão da Informação para Projetos de Assistência Técnica e Extensão Rural – O Sistema Integrado de Gestão Rural (SIGRA)",
+ "autoria": "Friedrich, Gustavo do Nascimento",
+ "ano": 2022,
+ "tipo": "tese",
+ "veiculo": "Universidade Federal de Santa Maria (UFSM), Centro de Ciências Rurais, Programa de Pós-Graduação em Extensão Rural (orientador: Pedro Selvino Neumann)",
+ "doi_ou_url": null,
+ "tese": "É possível construir e operar uma ferramenta computacional de gestão da informação — o SIGRA — que produza retratos fiéis da realidade dos assentamentos de reforma agrária e qualifique o planejamento da Assessoria Técnica, Social e Ambiental (ATES).",
+ "objetivo": "Analisar e descrever o processo de implementação e desenvolvimento do SIGRA (Sistema Integrado de Gestão Rural de ATER/ATES) utilizado no âmbito do Programa de Assessoria Técnica, Social e Ambiental (ATES), no Rio Grande do Sul.",
+ "metodo": "Estudo descritivo-analítico do ciclo completo do sistema: contextualização do Programa de ATES e do Termo de Cooperação INCRA/UFSM, reconstituição das etapas de levantamento, análise, projeto e execução do software (metodologia RAD, com desenvolvimento em fases), descrição técnica da infraestrutura (PHP, MySQL, servidor virtual privado) e demonstração do uso do módulo de relatórios sobre a base de dados de 2015.",
+ "corpus_da_obra": "O próprio SIGRA (módulos Cadastro, Perfil, Relatórios, Mapas e Configurações) e seus sistemas derivados (SIGRA TCU/CGU, Formulário Projeto de Lavoura de Arroz, SIGRA Municipal/Cooperativas, Sistema de Informações Quilombolas e Sistema Nacional de Supervisão Ocupacional); os manuais operacionais e técnicos de ATES do INCRA; os instrumentos de coleta anteriores (Perfil de Entrada e Pasta da Família); a base de dados de 2015 dos assentamentos do Rio Grande do Sul; e uma coleta de validação no Território Kalunga (Cavalcante/GO).",
+ "achados_quantitativos": [
+  {
+   "claim": "O Termo de Cooperação entre INCRA e UFSM organizou os assentamentos do Rio Grande do Sul em 20 Núcleos Operacionais, unidade de base do Programa de ATES.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0017",
+   "pagina": 18,
+   "valor": "20",
+   "variavel": "núcleos operacionais do programa",
+   "unidade_de_medida": "núcleos",
+   "denominador": null,
+   "denominador_literal": "É em torno do NO que se organiza o trabalho O Termo de Cooperação entre o INCRA e a UFSM teve como finalidade o fornecimento de suporte técnico e gerencial para acompanhamento, planejamento e articulação das equipes prestadoras de serviços de assessoria técnica, social e ambiental para os assentamen"
+  },
+  {
+   "claim": "O Programa de ATES no Rio Grande do Sul atendia, em torno de 9.454 famílias assentadas, distribuídas por aproximadamente 88 municípios.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0018",
+   "pagina": 18,
+   "valor": "9.454",
+   "variavel": "famílias assistidas",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "A abrangência do Programa contemplava uma área de aproximadamente 88 municípios em todo o Estado, tendo em torno de 9.454 famílias assistidas e contavam com a atuação de mais de 170 técnicos de diversas"
+  },
+  {
+   "claim": "Em 2015 o SIGRA foi selecionado pelo Ministério do Desenvolvimento Agrário entre as 50 melhores práticas de ATER em nível nacional.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0023",
+   "pagina": 20,
+   "valor": "50",
+   "variavel": "melhores práticas de ATER",
+   "unidade_de_medida": "práticas",
+   "denominador": null,
+   "denominador_literal": "No capítulo 4, serão explicitadas todas essas No ano de 2015, o SIGRA foi selecionado dentre vários outros projetos, como um das 50 melhores práticas de ATER em nível nacional pelo Ministério do Além de todo o esforço do Programa de ATES em implementar uma ferramenta como o SIGRA, cuja finalidade e "
+  },
+  {
+   "claim": "O manual de ATES exige um técnico da área agrária para cada 125 famílias atendidas por Núcleo Operacional.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0093",
+   "pagina": 48,
+   "valor": "125",
+   "variavel": "famílias por técnico agrário",
+   "unidade_de_medida": "famílias",
+   "denominador": "1 técnico",
+   "denominador_literal": "Os Núcleos Operacionais serão constituídos de técnicos (as) de nível médio e superior, com formação multidisciplinar nas áreas de ciências agrárias, sociais, c) um (a) técnico (a) da área agrária para cada 125 famílias;"
+  },
+  {
+   "claim": "No mínimo 1/3 dos profissionais dos Núcleos Operacionais deve ter experiência comprovada de mais de dois anos em trabalhos técnicos com agricultura familiar.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0094",
+   "pagina": 48,
+   "valor": "1/3",
+   "variavel": "profissionais com experiência em agricultura familiar",
+   "unidade_de_medida": "fração do corpo técnico",
+   "denominador": "corpo técnico do Núcleo Operacional",
+   "denominador_literal": "d) um (a) técnico (a) das áreas sociais, ambientais ou econômicas para cada e) no mínimo 1/3 de seus profissionais com experiência comprovada de mais de dois (02) anos em trabalhos técnicos com agricultura familiar, preferencialmente em Projetos de Assentamento de Reforma Agrária."
+  },
+  {
+   "claim": "Quando o corpo técnico é subdividido em equipes, deve ser mantida a relação de um técnico para cada 85 famílias.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0095",
+   "pagina": 48,
+   "valor": "85",
+   "variavel": "famílias por técnico",
+   "unidade_de_medida": "famílias",
+   "denominador": "1 técnico",
+   "denominador_literal": "Em função das especificidades de cada região, o corpo técnico poderá ser subdividido em equipes, cujo número de profissionais, quando somados aos demais integrantes do corpo técnico do Núcleo Operacional, mantenha a relação determinada de um (a) técnico (a) para cada 85 (oitenta e cinco) famílias."
+  },
+  {
+   "claim": "O projeto de articuladores de ATES (Termo de Cooperação INCRA/UFSM) contemplava 11.395 famílias em assentamentos do Rio Grande do Sul.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0113",
+   "pagina": 57,
+   "valor": "11.395",
+   "variavel": "famílias atendidas pelo projeto",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "O projeto contempla 11.395 famílias em diversos assentamentos do RS."
+  },
+  {
+   "claim": "A equipe do projeto de articuladores era formada por 11 profissionais de diversas áreas.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0114",
+   "pagina": 57,
+   "valor": "11",
+   "variavel": "profissionais da equipe do projeto",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "A equipe do projeto foi constituída por 11 profissionais de diversas áreas que atuaram assessoramento das atividades desenvolvidas nos projetos de assentamentos e"
+  },
+  {
+   "claim": "O questionário \"Perfil de Entrada\", aplicado nos convênios de ATES a partir de 2004, tinha 89 questões e nunca foi sistematizado pelo INCRA ou pelas equipes.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0122",
+   "pagina": 61,
+   "valor": "89",
+   "variavel": "questões do Perfil de Entrada",
+   "unidade_de_medida": "questões",
+   "denominador": null,
+   "denominador_literal": "Esse instrumento era composto por 89 questões que nunca foram sistematizados pelo INCRA ou pelas equipes Em 2009, quando iniciou a fase de contratos, foi colocada como meta de ATES a aplicação de um novo instrumento de coleta de dados, denominado “Pasta da Família: Perfil Socioeconômico e Agroambien"
+  },
+  {
+   "claim": "O instrumento \"Pasta da Família: Perfil Socioeconômico e Agroambiental\", adotado na fase de contratos a partir de 2009, era composto por 113 questões.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0122",
+   "pagina": 61,
+   "valor": "113",
+   "variavel": "questões da Pasta da Família",
+   "unidade_de_medida": "questões",
+   "denominador": null,
+   "denominador_literal": "Esse instrumento era composto por 89 questões que nunca foram sistematizados pelo INCRA ou pelas equipes Em 2009, quando iniciou a fase de contratos, foi colocada como meta de ATES a aplicação de um novo instrumento de coleta de dados, denominado “Pasta da Família: Perfil Socioeconômico e Agroambien"
+  },
+  {
+   "claim": "Durante a vigência do Programa de ATES, a base cadastral do SIGRA no Rio Grande do Sul reunia em torno de 11.500 famílias.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0127",
+   "pagina": 63,
+   "valor": "11.500",
+   "variavel": "famílias na base cadastral do Rio Grande do Sul",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Com isso, os técnicos já foram a campo com muitas informações já preenchidas, sendo necessário realizar apenas uma atualização dos campos que Durante a vigência do Programa de ATES, o SIGRA possuía uma base cadastral no Rio Grande do Sul em torno de 11.500 famílias e em Santa Catarina aproximadament"
+  },
+  {
+   "claim": "A base cadastral do SIGRA em Santa Catarina reunia aproximadamente 5.400 famílias.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0127",
+   "pagina": 63,
+   "valor": "5.400",
+   "variavel": "famílias na base cadastral de Santa Catarina",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Com isso, os técnicos já foram a campo com muitas informações já preenchidas, sendo necessário realizar apenas uma atualização dos campos que Durante a vigência do Programa de ATES, o SIGRA possuía uma base cadastral no Rio Grande do Sul em torno de 11.500 famílias e em Santa Catarina aproximadament"
+  },
+  {
+   "claim": "A validação da ferramenta de coleta do Sistema de Informações Quilombolas foi feita em aproximadamente 30 moradias do Território Kalunga, em Cavalcante (GO), com entrevista a um líder comunitário.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0195",
+   "pagina": 116,
+   "valor": "30",
+   "variavel": "moradias na coleta de validação",
+   "unidade_de_medida": "moradias",
+   "denominador": null,
+   "denominador_literal": "Para validação da ferramenta foi realizada uma coleta de dados em aproximadamente 30 moradias e uma entrevista com um líder comunitário no Território Kalunga no município de Cavalcante/GO."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "O SIGRA nasceu no Rio Grande do Sul para organizar e gerenciar informações dos assentamentos de reforma agrária e permitir interação efetiva entre o contexto estadual e a realidade local.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0012",
+   "pagina": 9
+  },
+  {
+   "claim": "O Programa de ATES foi criado pelo governo federal em 2003 para atender o público da reforma agrária e, como o INCRA não executava os serviços diretamente, fomentou um mercado de prestadoras e descentralizou a gestão para permitir controle social pelos beneficiários.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0082",
+   "pagina": 43
+  },
+  {
+   "claim": "A metodologia da ATES é ascendente e participativa, parte de um diagnóstico da realidade de cada assentamento e incorpora igualdade de gênero, participação da juventude e inclusão étnica, entendendo a inovação tecnológica como processo coletivo de aprendizagem e não como transferência linear da pesquisa ao agricultor.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0099",
+   "pagina": 50
+  },
+  {
+   "claim": "No período de convênios (2004-2008) não havia obrigação de atender todas as famílias, e as equipes técnicas tendiam a atender as famílias mais demandantes ou mais próximas das organizações, o que produziu atendimento seletivo.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0107",
+   "pagina": 54
+  },
+  {
+   "claim": "O INCRA acompanhava o Programa pelo Sistema de Acompanhamento de Ações (SAMA), no qual cada técnico lançava mensalmente as atividades executadas, permitindo consultar o cumprimento das metas contratuais.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0110",
+   "pagina": 55
+  },
+  {
+   "claim": "Três organizações executaram a ATES no Rio Grande do Sul: a Emater/RS-Ascar, principal ofertante pública de ATER no estado, com nove núcleos operacionais; a Coptec, cooperativa de técnicos vinculada ao MST, com nove núcleos; e o Cetap, ONG agroecológica criada em 1986, com um núcleo.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0120",
+   "pagina": 59
+  },
+  {
+   "claim": "O instrumento anterior \"Pasta da Família\" era muito extenso e tinha perguntas majoritariamente abertas, baseadas em juízo de valor dos respondentes, o que comprometia a segurança das análises.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0123",
+   "pagina": 61
+  },
+  {
+   "claim": "Nem o Perfil de Entrada nem a Pasta da Família foram sistematizados porque seus dados não estavam em sistema informatizado que permitisse análise, consulta e atualização.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0124",
+   "pagina": 61
+  },
+  {
+   "claim": "A primeira versão do SIGRA foi construída em 2012, a partir de proposta elaborada pelo projeto Articuladores de ATES (Termo de Cooperação UFSM/INCRA-SR11) e discutida com INCRA, prestadoras e equipes técnicas.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0125",
+   "pagina": 62
+  },
+  {
+   "claim": "O SIGRA enfrentou descrédito das famílias, porque levantamentos anteriores geraram expectativas sem devolução nem uso das informações, o que exigiu esforço de conscientização e o compromisso das equipes de apresentar os resultados nos Conselhos Regionais de ATES.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0126",
+   "pagina": 62
+  },
+  {
+   "claim": "A versão do SIGRA para dispositivos Android, disponível a partir de 2017, não foi utilizada no Programa de ATES e acabou adaptada para outros usos.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0129",
+   "pagina": 63
+  },
+  {
+   "claim": "Os formulários do módulo Cadastro usam componentes fechados — caixas de checagem e listas de escolha alimentadas por tabelas auxiliares — em vez de digitação livre, para evitar informações erradas ou não padronizadas.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0142",
+   "pagina": 71
+  },
+  {
+   "claim": "O acesso aos dados foi normatizado pelo Conselho Estadual de ATES: técnicos acessam, editam e exportam apenas na sua área de atuação; assessorias visualizam e exportam todo o estado sem editar; a coordenação das prestadoras apenas visualiza; e pedidos externos dependem de autorização do Conselho.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0158",
+   "pagina": 86
+  },
+  {
+   "claim": "O aplicativo SIGRA para Android permite apenas a coleta de dados, não a atualização de cadastros existentes, o que o autor aponta como desvantagem.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0166",
+   "pagina": 91
+  },
+  {
+   "claim": "O autor avalia que o SIGRA tem alto potencial de replicabilidade, porque opera vários bancos de dados independentes e exige apenas adaptação dos formulários de coleta às demandas de cada caso.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0184",
+   "pagina": 110
+  },
+  {
+   "claim": "A tese conclui que o SIGRA tornou possível obter retratos fiéis da realidade dos assentamentos do Rio Grande do Sul e qualificar a intervenção da ATES, inclusive permitindo planejar por grupos de famílias com condições semelhantes.",
+   "unidade_id": "friedrich-2022-assistencia-tecnica:u0208",
+   "pagina": 124
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "O próprio autor registra que a versão para dispositivos móveis Android não foi utilizada no Programa de ATES (u0129, p.63).",
+  "O módulo Mapas, na versão descrita, limita-se a marcar a localização da moradia e ainda está em construção como forma de visualização (u0151, p.81).",
+  "A confiabilidade dos dados depende do preenchimento pelas equipes técnicas; o autor relata que instrumentos anteriores falharam por subjetividade das perguntas e por falta de sistematização (u0123, p.61; u0124, p.61).",
+  "A demonstração do módulo de relatórios usa a base de dados de 2015, apresentada como a última versão em que determinado procedimento foi possível (u0167, p.92).",
+  "O estudo se concentra no Rio Grande do Sul e a extensão a Santa Catarina é tratada como implantação derivada (u0127, p.63).",
+  "O autor projeta como ação futura um estudo pós-doutoral sobre Data Science, indicando que a exploração analítica dos dados do sistema não foi esgotada (u0209, p.125)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Afirmar que o SIGRA melhorou renda, produção ou qualidade de vida das famílias: a obra descreve implementação e uso de um sistema de informação, não avalia impacto.",
+  "Generalizar para o Brasil os 9.454 famílias atendidas, os 20 Núcleos Operacionais ou a base de 11.500 famílias: são números do Programa de ATES no Rio Grande do Sul, em período determinado.",
+  "Somar as bases do Rio Grande do Sul (11.500) e de Santa Catarina (5.400) como se fossem famílias únicas e simultâneas: o autor diz que os números variavam anualmente.",
+  "Apresentar o SIGRA como instrumento de política habitacional ou de ATHIS: o objeto é gestão da informação para ATER, e os dados de moradia são uma dimensão do cadastro, não uma intervenção habitacional.",
+  "Atribuir ao SIGRA o desbloqueio das famílias junto ao TCU: a obra diz que as equipes de ATES apresentaram documentos, e o encaminhamento do desbloqueio era procedimento do INCRA.",
+  "Tratar a versão Android como parte da operação regular da ATES: o autor afirma que ela não foi usada no Programa.",
+  "Usar o número de famílias bloqueadas pelo Acórdão 775/2016 do TCU como medida do universo de beneficiários: ele aparece apenas como menção contextual, sem base de cálculo declarada."
+ ],
+ "pertinencia": {
+  "escopo": "ATER",
+  "justificativa": "A tese é do campo da Extensão Rural e trata da gestão da informação no Programa de ATES (Assessoria Técnica, Social e Ambiental) do INCRA para assentamentos da reforma agrária. Entra no acervo como obra limítrofe: não é HIS nem ATHIS, mas registra como um sistema de ATER coleta e organiza dados de moradia, saneamento e condições de vida das famílias assentadas, o que serve de referência metodológica para bases de dados socioambientais em áreas rurais."
+ }
 }

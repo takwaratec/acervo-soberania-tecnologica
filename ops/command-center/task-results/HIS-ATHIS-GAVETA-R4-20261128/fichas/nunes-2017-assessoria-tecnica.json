@@ -1,753 +1,813 @@
 {
-  "obra": "nunes-2017-assessoria-tecnica",
-  "titulo": "Assessoria Técnica em Arquitetura e Urbanismo no Programa Minha Casa Minha Vida - Entidades: O caso da Fábrica Urbana (São Paulo)",
-  "autoria": "Nunes, Antonio Couto",
-  "ano": 2017,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo, Universidade Federal de Santa Catarina (UFSC), Florianópolis — mestrado, orientação de Maria Inês Sugai",
-  "doi_ou_url": null,
-  "tese": "A assessoria técnica em arquitetura e urbanismo — coletivo profissional sem fins lucrativos que projeta e acompanha a obra junto a um movimento de moradia organizado — é o que garante qualidade espacial, participação das famílias e controle social na produção de habitação de interesse social (HIS) no Programa Minha Casa Minha Vida – Entidades (MCMV-E, a modalidade do programa federal em que a entidade social, e não a construtora, gere o empreendimento); mas esse trabalho é sustentado por remuneração insuficiente, verbas que chegam tarde, burocracia de aprovação e terrenos periféricos que o mercado imobiliário descarta, de modo que a efetivação do direito à cidade e da assessoria técnica pública e gratuita prevista na Lei federal 11.888/2008 permanece bloqueada.",
-  "objetivo": "Investigar o papel das assessorias técnicas em arquitetura e urbanismo que atuam para movimentos de luta por moradia no MCMV-Entidades, tomando como estudo de caso o trabalho da assessoria Fábrica Urbana (São Paulo) em dois empreendimentos feitos para o Fórum de Cortiços e Sem-Teto de São Paulo, entre 2009 e 2016, para identificar potencial, limites e exigências desse exercício profissional e subsidiar o aperfeiçoamento de políticas habitacionais que envolvam assessorias técnicas e movimentos populares.",
-  "metodo": "Pesquisa qualitativa exploratória com estudo de caso em dois empreendimentos (Residencial São Francisco do Lajeado, 252 unidades, e Residencial Jabuticabeiras, 200 unidades), no recorte 2009–julho/2016. Combinou revisão bibliográfica (Engels, Lefebvre, Harvey, Maricato, Bonduki, Villaça, Rolnik e a literatura sobre assessoria técnica), pesquisa documental (contratos e tabelas da Caixa Econômica Federal, documentos da Fábrica Urbana e do Fórum de Cortiços, legislação do programa, jornais) e pesquisa de campo em São Paulo entre março de 2016 e abril de 2017: entrevistas abertas, semiestruturadas e por e-mail com a Fábrica Urbana, a Usina, a Peabiru, o Fórum de Cortiços, uma construtora e um técnico da CEF, além de visitas às obras, observação de reuniões e de uma visita de famílias ao canteiro, com mapas, gráficos de Gantt e quadros comparativos de custos e prazos.",
-  "corpus_da_obra": "Dois projetos da Fábrica Urbana Centro de Estudos e Projetos da Cidade para o Fórum de Cortiços e Sem-Teto de São Paulo, ambos na Zona Leste de São Paulo: Residencial São Francisco do Lajeado e Residencial Jabuticabeiras. Somam-se: entrevistas com Juan González (coordenador da Fábrica), Talita Barbosa, Verônica Kroll (líder do Fórum), assistente social do Fórum, equipes da Usina e da Peabiru, o dono da construtora JC Vita e um técnico da CEF; banco de dados de contratos do MCMV-Entidades da CEF até julho/2016; cadastros e pesquisa de perfil socioeconômico das famílias do Jabuticabeiras feitos pelo Fórum; e o histórico das assessorias paulistas reconstituído por literatura (Ronconi, Baravelli, Pereira, Arantes, Vilaça).",
-  "achados_quantitativos": [
-    {
-      "claim": "Em 2014 a Pesquisa Nacional por Amostra de Domicílios (PNAD) apontava demanda de mais de seis milhões de moradias no país, das quais 83,9% se concentravam na faixa de renda de zero a três salários mínimos.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0030",
-      "pagina": 26,
-      "valor": "83,9%",
-      "variavel": "demanda habitacional na faixa de renda de 0 a 3 salários mínimos",
-      "unidade_de_medida": "%",
-      "denominador": "demanda de mais de seis milhões de moradias (PNAD 2014)"
-    },
-    {
-      "claim": "A demanda habitacional brasileira era de 6,068 milhões de unidades em 2014, o equivalente a 9,05% do total de domicílios do país.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0284",
-      "pagina": 98,
-      "valor": "6,068 milhões",
-      "variavel": "demanda habitacional total em 2014",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "O estado de São Paulo era o único em que a demanda por novas unidades passava de um milhão de moradias: 1,327 milhão de unidades em 2014, das quais 47,1% na Região Metropolitana de São Paulo.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0291",
-      "pagina": 100,
-      "valor": "1,327 milhão",
-      "variavel": "demanda habitacional no estado de São Paulo em 2014",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "A PNAD de 2014 indicava 7,241 milhões de unidades habitacionais vagas no país, das quais 6,354 milhões em condições de serem ocupadas — mais do que a demanda calculada de 6,068 milhões.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0294",
-      "pagina": 101,
-      "valor": "6,354 milhões",
-      "variavel": "unidades vagas em condições de serem ocupadas",
-      "unidade_de_medida": "unidades",
-      "denominador": "7,241 milhões de unidades vagas"
-    },
-    {
-      "claim": "O número de famílias sem moradia no país passou de 5.546.000 em 2008 para 6.940.000 no fim de 2010, após o programa ter atingido a meta de um milhão de casas construídas ou contratadas.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0289",
-      "pagina": 99,
-      "valor": "6.940.000",
-      "variavel": "famílias sem moradia no fim de 2010",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo pesquisa do CAU/BR com o Datafolha, 51% das famílias brasileiras já haviam construído, e apenas 15% dessas obras foram realizadas com arquitetos e/ou engenheiros.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0034",
-      "pagina": 27,
-      "valor": "15%",
-      "variavel": "obras realizadas com arquiteto e/ou engenheiro",
-      "unidade_de_medida": "%",
-      "denominador": "obras de famílias que já construíram (51% do total)"
-    },
-    {
-      "claim": "A modalidade Entidades consumia apenas 1% dos recursos totais destinados ao Programa Minha Casa Minha Vida, embora fosse voltada exclusivamente à faixa de renda mais pobre.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0057",
-      "pagina": 33,
-      "valor": "1%",
-      "variavel": "participação da modalidade Entidades nos recursos do PMCMV",
-      "unidade_de_medida": "%",
-      "denominador": "recursos totais do programa"
-    },
-    {
-      "claim": "A modalidade Entidades representava nacionalmente menos de 0,5% dos recursos contratados no programa e cerca de 3% dos projetos da Faixa 1.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0305",
-      "pagina": 105,
-      "valor": "0,5%",
-      "variavel": "recursos contratados na modalidade Entidades",
-      "unidade_de_medida": "%",
-      "denominador": "recursos contratados no PMCMV"
-    },
-    {
-      "claim": "O MCMV-Entidades admitia apenas famílias com renda mensal de até R$ 1.600,00 e correspondia, nas normativas, a 3% das metas do programa.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0342",
-      "pagina": 116,
-      "valor": "3%",
-      "variavel": "participação da modalidade Entidades nas metas do MCMV",
-      "unidade_de_medida": "%",
-      "denominador": "metas totais do programa"
-    },
-    {
-      "claim": "Mesmo dispondo de 3% da verba nacional do programa, a modalidade Entidades tinha contratado, até o fim de 2013, menos de 1% de todas as unidades habitacionais do MCMV.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0361",
-      "pagina": 121,
-      "valor": "1%",
-      "variavel": "unidades habitacionais contratadas pela modalidade Entidades até 2013",
-      "unidade_de_medida": "%",
-      "denominador": "todas as unidades contratadas pelo programa"
-    },
-    {
-      "claim": "Entre 2009 e julho de 2016 foram assinados 541 contratos do MCMV-Entidades no país, 84,84% deles na vigência da Fase 2; só no estado de São Paulo foram 91 contratos, 16,82% do total nacional.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0377",
-      "pagina": 124,
-      "valor": "541",
-      "variavel": "contratos do MCMV-Entidades assinados no país",
-      "unidade_de_medida": "contratos",
-      "denominador": null
-    },
-    {
-      "claim": "Das 70.329 unidades contratadas no país até julho de 2016, apenas 7.823 foram entregues (11,12%); em São Paulo a entrega foi de 1.206 unidades de 19.546 contratadas (6,17%).",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0380",
-      "pagina": 125,
-      "valor": "11,12%",
-      "variavel": "unidades contratadas efetivamente entregues até julho de 2016",
-      "unidade_de_medida": "%",
-      "denominador": "70.329 unidades contratadas no país"
-    },
-    {
-      "claim": "A base da CEF permitia identificar 462 empreendimentos do MCMV-Entidades no país, dos quais 73 contaram com compra antecipada do terreno.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0383",
-      "pagina": 128,
-      "valor": "462",
-      "variavel": "empreendimentos do MCMV-Entidades no país",
-      "unidade_de_medida": "empreendimentos",
-      "denominador": null
-    },
-    {
-      "claim": "A média nacional era de 157,90 unidades por empreendimento no MCMV-Entidades; em São Paulo a média subia a 279,23 unidades por empreendimento.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0382",
-      "pagina": 126,
-      "valor": "279,23",
-      "variavel": "média de unidades habitacionais por empreendimento em São Paulo",
-      "unidade_de_medida": "unidades/empreendimento",
-      "denominador": null
-    },
-    {
-      "claim": "A contratação de novas unidades cresceu a partir de 2012 e teve pico de 18.807 unidades contratadas em 2014, sem correspondência no ritmo de entrega das obras.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0385",
-      "pagina": 130,
-      "valor": "18.807",
-      "variavel": "unidades contratadas em 2014",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "A Caixa paga à assessoria técnica 1,5% do investimento total em contratos acima de 100 unidades, 2% entre 51 e 100 unidades e 3% em projetos de até 50 unidades.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0386",
-      "pagina": 130,
-      "valor": "1,5%",
-      "variavel": "remuneração da assessoria técnica em contratos acima de 100 unidades",
-      "unidade_de_medida": "% do valor do contrato",
-      "denominador": "investimento total do contrato"
-    },
-    {
-      "claim": "Só o projeto estrutural cotado no mercado equivalia a 1,5% do valor total do contrato — ou seja, consumiria sozinho todo o valor que o programa destina ao conjunto dos projetos.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0387",
-      "pagina": 130,
-      "valor": "1,5%",
-      "variavel": "custo do projeto estrutural sobre o valor do contrato",
-      "unidade_de_medida": "% do valor do contrato",
-      "denominador": "valor total do contrato"
-    },
-    {
-      "claim": "A Fábrica Urbana cobrava das famílias mais 0,5% do valor total do contrato, o que girava em torno de R$ 40,00 por família por mês em 2016 (R$ 65,00 após o reajuste de abril de 2017).",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0389",
-      "pagina": 131,
-      "valor": "0,5%",
-      "variavel": "taxa cobrada das famílias sobre o valor do contrato",
-      "unidade_de_medida": "% do valor do contrato",
-      "denominador": "valor total do contrato"
-    },
-    {
-      "claim": "Os subsídios do programa podiam chegar a 96% dos valores financiados, percentual reduzido ao máximo de 90% na Fase 3.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0336",
-      "pagina": 114,
-      "valor": "96%",
-      "variavel": "subsídio máximo sobre o valor financiado",
-      "unidade_de_medida": "%",
-      "denominador": "valores financiados"
-    },
-    {
-      "claim": "Em São Paulo, somados os aportes federal, estadual e municipal, o valor disponível por unidade chegava a R$ 116.000,00, e as famílias pagavam até 80 reais por mês (5% da renda) durante 120 meses, cerca de 9.600 reais no total.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0369",
-      "pagina": 123,
-      "valor": "R$ 116.000,00",
-      "variavel": "valor disponível por unidade habitacional",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O registro de imóveis girava em torno de 3% do valor venal, o que, numa unidade de R$ 116.000,00, daria cerca de R$ 3.480,00 — quantia que o usuário dificilmente teria condições de pagar.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0371",
-      "pagina": 123,
-      "valor": "3%",
-      "variavel": "custo de registro de imóveis sobre o valor venal",
-      "unidade_de_medida": "%",
-      "denominador": "valor venal do imóvel"
-    },
-    {
-      "claim": "O programa limitava a 1.000 unidades por entidade a execução simultânea e/ou contígua em municípios com mais de 100 mil habitantes.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0375",
-      "pagina": 124,
-      "valor": "1000",
-      "variavel": "limite de unidades por entidade em municípios com mais de 100 mil habitantes",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Embora o programa fixasse limite de 500 unidades por condomínio, os agentes imobiliários o contornavam construindo empreendimentos contíguos até somar 4 a 5 mil unidades na mesma área.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0331",
-      "pagina": 112,
-      "valor": "500",
-      "variavel": "limite normativo de unidades por condomínio",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "Até o lançamento da Fase 2, apenas 6 contratos de compra antecipada de terreno tinham sido viabilizados, todos na Região Metropolitana de São Paulo.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0356",
-      "pagina": 119,
-      "valor": "6",
-      "variavel": "contratos de compra antecipada viabilizados",
-      "unidade_de_medida": "contratos",
-      "denominador": null
-    },
-    {
-      "claim": "Os dois estudos de caso somam 252 unidades habitacionais no Residencial São Francisco do Lajeado e 200 unidades no Residencial Jabuticabeiras, ambos em obras durante a pesquisa.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0070",
-      "pagina": 38,
-      "valor": "252",
-      "variavel": "unidades habitacionais do Residencial São Francisco do Lajeado",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "A Fábrica Urbana tinha seis projetos no MCMV-Entidades, todos de grande porte, somando 2.625 unidades habitacionais e quase 100 mil metros quadrados de área construída — média de 291,66 unidades por empreendimento.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0523",
-      "pagina": 171,
-      "valor": "2.625",
-      "variavel": "unidades habitacionais somadas nos seis projetos da Fábrica Urbana no MCMV-Entidades",
-      "unidade_de_medida": "unidades",
-      "denominador": "seis projetos"
-    },
-    {
-      "claim": "Cerca de 80% dos projetos da Fábrica Urbana eram destinados ao Fórum de Cortiços.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0429",
-      "pagina": 143,
-      "valor": "80%",
-      "variavel": "projetos da Fábrica Urbana destinados ao Fórum de Cortiços",
-      "unidade_de_medida": "%",
-      "denominador": "total de projetos da assessoria"
-    },
-    {
-      "claim": "O campo das assessorias técnicas de São Paulo começou com três grupos no FUNAPS Comunitário e terminou com 23 assessorias técnicas.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0410",
-      "pagina": 137,
-      "valor": "23",
-      "variavel": "assessorias técnicas ao fim do FUNAPS Comunitário",
-      "unidade_de_medida": "assessorias",
-      "denominador": null
-    },
-    {
-      "claim": "Foram entrevistados profissionais de três assessorias técnicas: a Fábrica Urbana, objeto da pesquisa, a Usina e a Peabiru.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0397",
-      "pagina": 132,
-      "valor": "três",
-      "variavel": "assessorias técnicas entrevistadas",
-      "unidade_de_medida": "assessorias",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2016 a Fábrica Urbana contava com três arquitetos, dois estagiários de arquitetura e três engenheiros.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0422",
-      "pagina": 140,
-      "valor": "três",
-      "variavel": "número de arquitetos na equipe da Fábrica Urbana em 2016",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "Arquitetos e engenheiros da Fábrica recebiam entre R$ 25,00 e R$ 50,00 por hora trabalhada, e os estagiários cerca de R$ 11,00 por hora.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0424",
-      "pagina": 141,
-      "valor": "R$ 25,00 e R$ 50,00",
-      "variavel": "remuneração por hora dos profissionais da assessoria",
-      "unidade_de_medida": "R$/hora",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo Pereira (2006), 80,9% dos membros das assessorias tinham até 35 anos, 61,5% vinham de famílias com renda de 10 a 30 salários mínimos e 85% exerciam atividades profissionais simultâneas.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0402",
-      "pagina": 134,
-      "valor": "85%",
-      "variavel": "profissionais das assessorias que exerciam atividades simultâneas",
-      "unidade_de_medida": "%",
-      "denominador": "membros das assessorias pesquisados por Pereira (2006)"
-    },
-    {
-      "claim": "Quando o governo seguinte assumiu a prefeitura, em 2005, mais de 80 mil reais contratados com a Fábrica Urbana não foram pagos, o que na época praticamente faliu a assessoria.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0420",
-      "pagina": 140,
-      "valor": "80 mil reais",
-      "variavel": "valores contratados e não pagos pela prefeitura à Fábrica Urbana",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "Em 2016 o Fórum de Cortiços atendia 1.600 famílias.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0480",
-      "pagina": 157,
-      "valor": "1600",
-      "variavel": "famílias atendidas pelo Fórum de Cortiços",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "Cerca de 30% das famílias é substituída ao longo de cada projeto, e o grupo tem de estar fechado quando a obra atinge 60% de execução, sob pena de a Caixa interromper a liberação de verbas.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0499",
-      "pagina": 163,
-      "valor": "30%",
-      "variavel": "famílias substituídas ao longo do projeto",
-      "unidade_de_medida": "%",
-      "denominador": "famílias do grupo de cada projeto"
-    },
-    {
-      "claim": "A 'carteirinha' paga pelas famílias era de R$ 65,00 em abril de 2017, e uma sondagem de solo de 20 mil reais num projeto de 200 unidades implicava cerca de 100 reais por família.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0487",
-      "pagina": 158,
-      "valor": "65 reais",
-      "variavel": "mensalidade da associação (carteirinha) por família",
-      "unidade_de_medida": "R$/mês",
-      "denominador": null
-    },
-    {
-      "claim": "Duas viagens diárias entre a periferia e o centro custavam R$ 15,30, o que, em 20 dias, dava R$ 306,00 por mês — quase 20% da renda familiar e mais do que a prestação do imóvel.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0549",
-      "pagina": 183,
-      "valor": "R$ 306,00",
-      "variavel": "custo mensal de transporte de um morador",
-      "unidade_de_medida": "R$/mês",
-      "denominador": "renda familiar de até R$ 1.600,00"
-    },
-    {
-      "claim": "O trajeto do centro até o Residencial São Francisco foi estimado em cerca de uma hora e meia, por metrô, trem e ônibus, mais oito minutos de caminhada.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0541",
-      "pagina": 179,
-      "valor": "uma hora e meia",
-      "variavel": "tempo de deslocamento entre o centro e o conjunto",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "O terreno do São Francisco do Lajeado ficava a aproximadamente 24 km do Vale do Anhangabaú, no centro de São Paulo.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0538",
-      "pagina": 178,
-      "valor": "24 km",
-      "variavel": "distância do terreno ao centro da cidade",
-      "unidade_de_medida": "km",
-      "denominador": null
-    },
-    {
-      "claim": "Uma ocupação irregular na divisa do terreno do São Francisco fez um corte de nove metros no solo, não previsto no levantamento topográfico, exigindo muro de arrimo com tirantes ao custo de quase 500 mil reais fora do orçamento aprovado pela Caixa.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0562",
-      "pagina": 190,
-      "valor": "nove metros",
-      "variavel": "altura do corte no solo feito por ocupação irregular",
-      "unidade_de_medida": "metros",
-      "denominador": null
-    },
-    {
-      "claim": "O muro de arrimo necessário no São Francisco custou quase 500 mil reais, valor que não estava no orçamento aprovado pela CEF e paralisou a obra.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0563",
-      "pagina": 191,
-      "valor": "500 mil reais",
-      "variavel": "custo do muro de arrimo com tirantes",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A reintegração de posse do canteiro do São Francisco custou 150 mil reais.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0573",
-      "pagina": 194,
-      "valor": "150 mil reais",
-      "variavel": "custo da reintegração de posse do canteiro",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "No São Francisco, as famílias contribuíram por 40 meses antes da assinatura da Fase 2, o que equivalia a R$ 93,41 por mês somados à taxa média de R$ 50,00 do Fórum — cerca de R$ 140,00 mensais, quase 10% da renda máxima admitida de R$ 1.600,00.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0579",
-      "pagina": 198,
-      "valor": "R$ 93,41",
-      "variavel": "contrapartida mensal das famílias para viabilizar o projeto",
-      "unidade_de_medida": "R$/mês",
-      "denominador": "renda familiar máxima de R$ 1.600,00"
-    },
-    {
-      "claim": "O custo final do São Francisco foi de R$ 80.858,68 por unidade e R$ 1.288,18 por metro quadrado, 35,69% acima do valor disponibilizado pelo MCMV-Entidades, ainda assim um pouco abaixo do CUB de julho de 2017 (R$ 1.319,53/m²).",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0582",
-      "pagina": 199,
-      "valor": "R$ 80.858,68",
-      "variavel": "custo final por unidade habitacional",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A execução das obras do São Francisco, do início até a previsão de conclusão, somava 1.668 dias, e o processo completo passava de nove anos.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0587",
-      "pagina": 201,
-      "valor": "1.668 dias",
-      "variavel": "duração prevista da obra até a conclusão",
-      "unidade_de_medida": "dias",
-      "denominador": null
-    },
-    {
-      "claim": "No Jabuticabeiras, as famílias contribuíram por 64 meses, o que equivalia a R$ 133,96 por mês mais cerca de R$ 50,00 de taxa do Fórum — aproximadamente R$ 180,00 mensais, mais de 10% da renda familiar.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0631",
-      "pagina": 220,
-      "valor": "R$ 133,96",
-      "variavel": "contrapartida mensal das famílias no Jabuticabeiras",
-      "unidade_de_medida": "R$/mês",
-      "denominador": "renda familiar máxima de R$ 1.600,00"
-    },
-    {
-      "claim": "O custo final do Jabuticabeiras foi de R$ 113.573,69 por unidade e R$ 1.855,58 por metro quadrado, 74,73% acima do valor do MCMV-Entidades e bem acima do CUB de julho de 2017.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0638",
-      "pagina": 225,
-      "valor": "R$ 113.573,69",
-      "variavel": "custo final por unidade habitacional",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "Na pesquisa de perfil do Jabuticabeiras, 76,42% dos titulares dos contratos eram mulheres, contra 22,85% de homens.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0644",
-      "pagina": 227,
-      "valor": "76,42%",
-      "variavel": "titulares de contrato do sexo feminino",
-      "unidade_de_medida": "%",
-      "denominador": "titulares com gênero informado"
-    },
-    {
-      "claim": "No Jabuticabeiras, a maioria das unidades (37%) abrigaria três moradores, mas havia desde titulares que morariam sozinhos (5%) até famílias de seis pessoas (29%).",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0645",
-      "pagina": 228,
-      "valor": "37%",
-      "variavel": "unidades com três moradores",
-      "unidade_de_medida": "%",
-      "denominador": "unidades pesquisadas"
-    },
-    {
-      "claim": "Dos 200 cadastros de famílias do Jabuticabeiras, 183 (91,5%) puderam ser utilizados na pesquisa por estarem atualizados.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0651",
-      "pagina": 229,
-      "valor": "183",
-      "variavel": "cadastros utilizados na pesquisa de perfil",
-      "unidade_de_medida": "cadastros",
-      "denominador": "200 famílias do grupo de associados"
-    },
-    {
-      "claim": "As unidades do Jabuticabeiras tinham 43,75 m² de área construída, 40,80 m² de área útil e 58,24 m² de área equivalente, com seis tipologias e 67 vagas de estacionamento coletivo.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0609",
-      "pagina": 212,
-      "valor": "43,75 m²",
-      "variavel": "área construída da unidade habitacional",
-      "unidade_de_medida": "m²",
-      "denominador": null
-    },
-    {
-      "claim": "O contrato de assessoria do São Francisco foi fechado em 1,5% de R$ 56.000,00 por unidade, ou R$ 840,00 por unidade, totalizando R$ 210.000,00; se tivesse sido atualizado para os R$ 76.000,00 da Fase 2, chegaria a R$ 285.000,00.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0759",
-      "pagina": 261,
-      "valor": "R$ 210.000,00",
-      "variavel": "valor do contrato de assessoria técnica do São Francisco",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto executivo do São Francisco tinha 270 pranchas e o do Jabuticabeiras, 380 — mais detalhamento no projeto com menos unidades e menor metragem.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0706",
-      "pagina": 245,
-      "valor": "380",
-      "variavel": "pranchas do projeto executivo do Jabuticabeiras",
-      "unidade_de_medida": "pranchas",
-      "denominador": null
-    },
-    {
-      "claim": "Apenas 11,61% das unidades residenciais da modalidade Entidades tinham sido entregues às famílias até o fechamento dos dados.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0767",
-      "pagina": 262,
-      "valor": "11,61%",
-      "variavel": "unidades residenciais da modalidade entregues às famílias",
-      "unidade_de_medida": "%",
-      "denominador": "unidades contratadas na modalidade"
-    },
-    {
-      "claim": "Um projeto de 200 unidades movimentava cerca de 24 milhões de reais em financiamento.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0800",
-      "pagina": 270,
-      "valor": "24 milhões de reais",
-      "variavel": "valor do financiamento de um empreendimento de 200 unidades",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "A construção civil representou 6,2% do Produto Interno Bruto brasileiro em 2014, sem considerar o restante da cadeia produtiva.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0265",
-      "pagina": 92,
-      "valor": "6,2%",
-      "variavel": "participação da construção civil no PIB",
-      "unidade_de_medida": "%",
-      "denominador": "PIB brasileiro de 2014"
-    },
-    {
-      "claim": "O Estatuto da Cidade só se tornou lei após 11 anos de tramitação no Congresso Nacional.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0246",
-      "pagina": 87,
-      "valor": "11 anos",
-      "variavel": "tempo de tramitação do Estatuto da Cidade no Congresso",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "No lançamento do MCMV a meta era construir um milhão de unidades com investimento de cerca de 34 bilhões de reais.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0273",
-      "pagina": 95,
-      "valor": "um milhão",
-      "variavel": "meta de unidades a construir no lançamento do MCMV",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "No lançamento da segunda etapa do programa, em 2011, cerca de 444 mil unidades tinham sido entregues.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0274",
-      "pagina": 96,
-      "valor": "444 mil",
-      "variavel": "unidades entregues até o lançamento da etapa dois",
-      "unidade_de_medida": "unidades",
-      "denominador": null
-    },
-    {
-      "claim": "A construtora do Jabuticabeiras fez 29 revisões na tabela de custos até o fechamento oficial do orçamento.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0675",
-      "pagina": 237,
-      "valor": "29",
-      "variavel": "revisões da tabela de custos até o fechamento",
-      "unidade_de_medida": "revisões",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A obra sustenta que a ausência de assessoria profissional para as populações de baixa renda não é acidente, mas imposição de classe histórica: foi assim que as cidades brasileiras se construíram, da negação do problema habitacional como 'caso de polícia' à sua inclusão na Constituição de 1988.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0036",
-      "pagina": 28
-    },
-    {
-      "claim": "O MCMV-Entidades é apresentado como sucessor do FUNAPS Comunitário (programa municipal de mutirões autogeridos de São Paulo, 1989-1992), criado por demanda dos movimentos e tido como a modalidade que manteve ativas as assessorias técnicas paulistas até meados de 2017.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0054",
-      "pagina": 32
-    },
-    {
-      "claim": "O traço decisivo da modalidade Entidades é a desvinculação da habitação do conceito de mercadoria, com práticas autogestionárias de participação da população.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0057",
-      "pagina": 33
-    },
-    {
-      "claim": "Segundo entrevistas com o grupo de assessorias técnicas de São Paulo, a Lei federal 11.888/2008 (assistência técnica pública e gratuita para HIS) não está sendo aplicada na cidade: os projetos para baixa renda se viabilizam com recursos do PMCMV e dos governos estadual e municipal.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0163",
-      "pagina": 64
-    },
-    {
-      "claim": "A obra distingue a assistência técnica prevista na lei — atendimento individualizado, que mantém a casa como mercadoria — da assessoria técnica construída historicamente junto a movimentos organizados, que é trabalho técnico e político e só faz sentido em processo de formação política.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0256",
-      "pagina": 90
-    },
-    {
-      "claim": "Nenhuma experiência pública de habitação no Brasil foi unanimemente bem-sucedida; o FUNAPS Comunitário é apontado como a melhor produção habitacional da história do país, mas ainda com lacunas em relação às cooperativas uruguaias da FUCVAM.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0264",
-      "pagina": 92
-    },
-    {
-      "claim": "O limite de 500 unidades por condomínio é contornado pelos agentes imobiliários com empreendimentos contíguos e praticamente iguais, produzindo conjuntos fechados com um único acesso — 'ausência total de cidade, de acesso a serviços e urbanidade'.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0331",
-      "pagina": 112
-    },
-    {
-      "claim": "Os técnicos da Fábrica sustentam que, com os mesmos recursos, é possível propor projetos de qualidade; isso cria tensão com as construtoras, que privilegiam o retorno financeiro, a ponto de o Ministério das Cidades ter de fixar critérios mínimos para as unidades.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0344",
-      "pagina": 117
-    },
-    {
-      "claim": "A redução de custos não deve ser o primeiro objetivo da autogestão: o que importa é o envolvimento da população e sua consciência das dimensões sociais e políticas da habitação.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0349",
-      "pagina": 118
-    },
-    {
-      "claim": "A autogestão envolve procedimentos que não podem ser acelerados, pois exigem aprendizado e assimilação pelos envolvidos.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0353",
-      "pagina": 119
-    },
-    {
-      "claim": "A assessoria técnica tem poder de veto sobre a liberação de parcelas à construtora: se a execução não corresponde ao projeto, ela pode se negar a autorizar o repasse, e a Caixa abre negociação entre as partes.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0368",
-      "pagina": 122
-    },
-    {
-      "claim": "A remuneração de 1,5% a 3% do contrato é muito abaixo do mercado, considerando a complexidade dos projetos e o que se cobra no setor convencional.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0386",
-      "pagina": 130
-    },
-    {
-      "claim": "A necessidade de 85% dos profissionais terem atividades simultâneas revela a dificuldade do setor de se manter financeiramente de forma autônoma; quando as regras da política mudam e as verbas são canceladas, as equipes precisam buscar outras rendas ou se encerram.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0404",
-      "pagina": 135
-    },
-    {
-      "claim": "Os projetos são participativos, mas a discussão com os moradores se limita à funcionalidade e ao dimensionamento dos ambientes: não se espera debate aprofundado sobre a arquitetura em si.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0453",
-      "pagina": 149
-    },
-    {
-      "claim": "A mesma verba permite à assessoria produzir habitação de mais qualidade, ou mais moradias com a mesma quantia — a vantagem está na qualidade da moradia e do habitar.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0466",
-      "pagina": 153
-    },
-    {
-      "claim": "Com o PMCMV o perfil do Fórum de Cortiços muda: os associados passam a ser majoritariamente moradores da periferia, porque o governo municipal dificultava a compra de prédios centrais para habitação social — não queria 'pobres' no centro.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0477",
-      "pagina": 156
-    },
-    {
-      "claim": "Os percursos de deslocamento foram simulados pela autora como recurso analítico, para evidenciar a segregação socioespacial dos empreendimentos, e não medidos com os moradores.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0537",
-      "pagina": 178
-    },
-    {
-      "claim": "As prefeituras têm papel secundário no MCMV-Entidades, basicamente a aprovação dos projetos, e ainda assim conseguem dificultar muito: na gestão Kassab havia pressão dentro dos órgãos públicos para não aprovar projetos de movimentos sociais.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0723",
-      "pagina": 251
-    },
-    {
-      "claim": "Além das regras escritas, existem regras não escritas que a Caixa flexibiliza: o projeto do São Francisco foi inicialmente recusado com base numa noção pré-estabelecida de habitação social, sem que houvesse norma oficial que o impedisse.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0740",
-      "pagina": 256
-    },
-    {
-      "claim": "O que a Caixa e as construtoras chamam de 'racional' é tornar a construção fácil, simples e lucrativa, repetindo o mesmo projeto; o que esse projeto racional não considera é a vida dos usuários.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0751",
-      "pagina": 259
-    },
-    {
-      "claim": "O maior custo não é o lucro da construtora, e sim o preço da terra: quando a Caixa eleva o valor do financiamento, o preço do solo sobe imediatamente e sobra menos para a construção, num mercado em que os proprietários de terra detêm o monopólio do preço.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0781",
-      "pagina": 266
-    },
-    {
-      "claim": "Os projetos do MCMV-Entidades se realizam nos piores terrenos disponíveis, com falta de infraestrutura — nos dois casos foi necessário construir estação de tratamento de esgoto porque não havia rede pública —, restrições ambientais e declives acentuados.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0782",
-      "pagina": 266
-    },
-    {
-      "claim": "O MCMV não é uma política habitacional, e sim uma política de financiamento: uma política verdadeira quantificaria a demanda, entenderia seu perfil e planejaria ações de longo prazo, como o PlanHab propôs e o programa não considerou.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0784",
-      "pagina": 266
-    },
-    {
-      "claim": "A escolha do terreno não é feita pela assessoria nem pelo movimento: é feita indiretamente pelo mercado imobiliário, que direciona aos movimentos os terrenos com menos infraestrutura, mais distantes, com mais restrições ambientais e maiores variações altimétricas.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0812",
-      "pagina": 274
-    },
-    {
-      "claim": "A regra não escrita do MCMV e da modalidade Entidades mantém a lógica de localizar a habitação popular na periferia, o que pouco mudou desde o BNH.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0816",
-      "pagina": 275
-    },
-    {
-      "claim": "Os entraves de maior peso são a escassez de recursos públicos — que obriga as famílias a complementar as receitas dos projetos — e a burocracia dos órgãos públicos e agentes financiadores, responsável pelos maiores atrasos.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0817",
-      "pagina": 276
-    },
-    {
-      "claim": "A rigidez dos técnicos dos órgãos públicos, sobretudo da Caixa, é um entrave próprio: para manter soluções que fogem do convencional, as assessorias argumentam, militam e pedem 'excepcionalização', alongando os processos em meses ou anos.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0821",
-      "pagina": 277
-    },
-    {
-      "claim": "Ao exigir das entidades mais garantias do que das incorporadoras, o programa as pressiona a se transformar em incorporadoras, com risco de minimizar conquistas como a participação da população e de massificar os conjuntos como no MCMV de mercado.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0824",
-      "pagina": 278
-    },
-    {
-      "claim": "No MCMV-Entidades não existe o lucro do investidor: o recurso que no programa convencional iria para a incorporadora é direcionado à qualidade dos projetos, com espaços de lazer, áreas verdes e qualidade espacial, funcional e estética.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0827",
-      "pagina": 279
-    },
-    {
-      "claim": "O processo do MCMV-Entidades é participativo e democrático, mas depende do Estado no cumprimento das normas para obter verbas — não é a autogestão à revelia do Estado descrita no ideário do direito à cidade.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0829",
-      "pagina": 280
-    },
-    {
-      "claim": "Apesar de os dois casos terem a mesma assessoria, a mesma entidade e áreas próximas, um estava em vias de conclusão e o outro regrediu no estágio da obra, sem previsão de término: cada processo tem peculiaridades que os diferenciam.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0833",
-      "pagina": 281
-    },
-    {
-      "claim": "Como o principal componente da demanda habitacional é o ônus excessivo com aluguel, não necessariamente é preciso construir novas moradias em todos os lugares: há um descompasso entre a renda da população e os imóveis existentes, e o incentivo às assessorias técnicas serve tanto a novas edificações quanto a reformas e melhorias.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0842",
-      "pagina": 284
-    },
-    {
-      "claim": "A autora defende que as áreas informais, favelas e aglomerados subnormais podem ser trabalhados pela lei de assistência técnica pública e gratuita, num atendimento que permita a melhoria habitacional, embora o trabalho não se aprofunde na aplicação dessa lei.",
-      "unidade_id": "nunes-2017-assessoria-tecnica:u0843",
-      "pagina": 284
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "Não há trabalhos acadêmicos sobre a atuação recente da Fábrica Urbana no MCMV-Entidades, de modo que as entrevistas são 'a única forma de acesso à informação' sobre esse trabalho (u0083, p.41).",
-    "Os dados de contratos fornecidos pela CEF apresentam incoerências — contratos com compra antecipada aparecem duplicados —, o que fragiliza sua consistência; a obra optou por trabalhar com eles de forma a minimizar os equívocos (u0376, p.124).",
-    "O perfil socioeconômico das famílias só pôde ser levantado para o Jabuticabeiras; para o São Francisco os dados são 'bastante imprecisos', com apenas 54 mulheres e 34 homens registrados para 252 unidades (u0590, p.203).",
-    "Os valores de custo são ambíguos, com informações diferentes em cada tabela consultada, e a obra teve de adotar uma referência de cálculo (u0638, p.225).",
-    "Os tempos de deslocamento foram simulados pela autora, não medidos com moradores, e servem como referência para discutir segregação espacial (u0537, p.178).",
-    "A obra não avalia a ocupação nem o desempenho dos conjuntos entregues: o São Francisco ainda não estava concluído em agosto de 2017, com obras paralisadas (u0554, p.187).",
-    "A comparação entre os dois casos é limitada por serem apenas dois projetos, da mesma assessoria e da mesma entidade; a própria autora afirma que seria necessário estudar mais projetos do programa para sustentar conclusões sobre escala (u0836, p.282).",
-    "A pesquisa não aprofunda a aplicação da Lei 11.888/2008 nem avalia a eficácia da licitação de terrenos da COHAB/SP de 2015, que aparece como indício e não como resultado (u0844, p.285; u0783, p.266).",
-    "A obra reconhece que o perfil profissional descrito por Pereira (2006) não foi atualizado pela pesquisa, que se baseia em entrevistas e visitas para dizer que ele 'se mantém atual em alguns aspectos' (u0403, p.135)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode apresentar o MCMV-Entidades como parte relevante da produção do MCMV: a obra mostra que ele tinha cerca de 1% dos recursos, 3% das metas e menos de 1% das unidades contratadas até 2013, com 11% de entrega até julho de 2016 (u0057, u0342, u0361, u0380).",
-    "Não se pode generalizar os resultados dos dois estudos de caso para o programa ou para o país: são dois projetos de uma única assessoria (Fábrica Urbana) para uma única entidade (Fórum de Cortiços), na Zona Leste de São Paulo (u0070, u0833).",
-    "Não se pode afirmar que o Residencial São Francisco do Lajeado foi concluído ou entregue: em agosto de 2017 a obra estava paralisada, após abandono da construtora e reintegração de posse (u0554, u0573).",
-    "Não se pode tratar os acréscimos de custo de 35,69% (São Francisco) e 74,73% (Jabuticabeiras) como média do programa: são valores de dois contratos com composições diferentes de aporte estadual, municipal e das famílias (u0582, u0638).",
-    "Não se pode dizer que a Lei 11.888/2008 esteja implementada: a obra afirma, com base nas entrevistas, que em São Paulo a lei 'não está sendo aplicada' (u0163, p.64).",
-    "Não se pode usar os números da CEF como exatos: a própria obra registra contratos duplicados e incoerências na base, e declara que trabalhou os dados para minimizar os equívocos (u0376).",
-    "Não se pode usar 11,12% e 11,61% como o mesmo indicador de entrega: são percentuais de unidades entregues registrados em pontos diferentes do texto, com bases possivelmente distintas (u0380, p.125; u0767, p.262).",
-    "Não se pode afirmar que as famílias decidiram o partido arquitetônico: as decisões definitivas sobre forma das edificações e técnicas construtivas competem aos assessores técnicos, e a participação se limita à funcionalidade e ao dimensionamento (u0453, u0841).",
-    "Não se pode chamar o MCMV-Entidades de autogestão pura ou de processo à revelia do Estado: a obra mostra dependência estatal no cumprimento de normas para liberação de verbas (u0829).",
-    "Não se pode apresentar a cobrança de 0,5% das famílias como regra do programa: é prática da Fábrica Urbana para se manter, num contexto de contrato sem reajuste (u0389, u0387).",
-    "Não se pode tomar os prazos de cinco a nove anos como típicos do programa a partir deste estudo: são dois casos, e a própria autora diz que seria necessário ampliar a amostra (u0585, u0589, u0836).",
-    "Não se pode apresentar dados de déficit, demanda, PIB da construção civil ou subsídios como produção primária da autora: são dados da PNAD/IBGE, da Fundação João Pinheiro, do CBIC e de Amore, Shimbo e Rufino, citados pela obra (u0030, u0284, u0265, u0336).",
-    "Não se pode classificar esta obra como estudo de ATHIS municipal ou de ATER: o objeto é a assessoria técnica contratada por entidade no âmbito de um programa federal de financiamento habitacional urbano (u0054, u0342).",
-    "Não se pode dizer que a obra mediu qualidade arquitetônica ou satisfação dos moradores: não há avaliação pós-ocupação, apenas relatos de visitas e percepções dos entrevistados (u0501, u0554)."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "É obra central para o eixo ATHIS do acervo, ainda que por um ângulo específico: não trata da assistência técnica pública e gratuita municipal da Lei 11.888/2008 como serviço ao cidadão, e sim da assessoria técnica contratada por movimento de moradia dentro de um programa federal de financiamento (MCMV-Entidades). Ao acompanhar passo a passo dois empreendimentos, documenta o que essa prática exige — projeto participativo, viabilização de terreno, aprovações, mediação com construtora e Caixa, trabalho social —, quanto custa, como é remunerada (1,5% a 3% do contrato, sem reajuste), quem a financia na prática (as próprias famílias, com até 10% da renda antes da obra) e por que ela não se dissemina. Serve ao acervo como fonte primária sobre o campo profissional das assessorias técnicas em São Paulo, sobre o funcionamento real do MCMV-Entidades e sobre os entraves que a literatura de ATHIS costuma afirmar em abstrato. É limítrofe em dois pontos: o recorte é um caso (uma assessoria, uma entidade, dois projetos na Zona Leste de São Paulo) e o método é qualitativo, sem medição de resultados habitacionais; os números de escala do programa vêm de fontes secundárias e da base da CEF, com incoerências reconhecidas pela autora."
+ "obra": "nunes-2017-assessoria-tecnica",
+ "titulo": "Assessoria Técnica em Arquitetura e Urbanismo no Programa Minha Casa Minha Vida - Entidades: O caso da Fábrica Urbana (São Paulo)",
+ "autoria": "Nunes, Antonio Couto",
+ "ano": 2017,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo, Universidade Federal de Santa Catarina (UFSC), Florianópolis — mestrado, orientação de Maria Inês Sugai",
+ "doi_ou_url": null,
+ "tese": "A assessoria técnica em arquitetura e urbanismo — coletivo profissional sem fins lucrativos que projeta e acompanha a obra junto a um movimento de moradia organizado — é o que garante qualidade espacial, participação das famílias e controle social na produção de habitação de interesse social (HIS) no Programa Minha Casa Minha Vida – Entidades (MCMV-E, a modalidade do programa federal em que a entidade social, e não a construtora, gere o empreendimento); mas esse trabalho é sustentado por remuneração insuficiente, verbas que chegam tarde, burocracia de aprovação e terrenos periféricos que o mercado imobiliário descarta, de modo que a efetivação do direito à cidade e da assessoria técnica pública e gratuita prevista na Lei federal 11.888/2008 permanece bloqueada.",
+ "objetivo": "Investigar o papel das assessorias técnicas em arquitetura e urbanismo que atuam para movimentos de luta por moradia no MCMV-Entidades, tomando como estudo de caso o trabalho da assessoria Fábrica Urbana (São Paulo) em dois empreendimentos feitos para o Fórum de Cortiços e Sem-Teto de São Paulo, entre 2009 e 2016, para identificar potencial, limites e exigências desse exercício profissional e subsidiar o aperfeiçoamento de políticas habitacionais que envolvam assessorias técnicas e movimentos populares.",
+ "metodo": "Pesquisa qualitativa exploratória com estudo de caso em dois empreendimentos (Residencial São Francisco do Lajeado, 252 unidades, e Residencial Jabuticabeiras, 200 unidades), no recorte 2009–julho/2016. Combinou revisão bibliográfica (Engels, Lefebvre, Harvey, Maricato, Bonduki, Villaça, Rolnik e a literatura sobre assessoria técnica), pesquisa documental (contratos e tabelas da Caixa Econômica Federal, documentos da Fábrica Urbana e do Fórum de Cortiços, legislação do programa, jornais) e pesquisa de campo em São Paulo entre março de 2016 e abril de 2017: entrevistas abertas, semiestruturadas e por e-mail com a Fábrica Urbana, a Usina, a Peabiru, o Fórum de Cortiços, uma construtora e um técnico da CEF, além de visitas às obras, observação de reuniões e de uma visita de famílias ao canteiro, com mapas, gráficos de Gantt e quadros comparativos de custos e prazos.",
+ "corpus_da_obra": "Dois projetos da Fábrica Urbana Centro de Estudos e Projetos da Cidade para o Fórum de Cortiços e Sem-Teto de São Paulo, ambos na Zona Leste de São Paulo: Residencial São Francisco do Lajeado e Residencial Jabuticabeiras. Somam-se: entrevistas com Juan González (coordenador da Fábrica), Talita Barbosa, Verônica Kroll (líder do Fórum), assistente social do Fórum, equipes da Usina e da Peabiru, o dono da construtora JC Vita e um técnico da CEF; banco de dados de contratos do MCMV-Entidades da CEF até julho/2016; cadastros e pesquisa de perfil socioeconômico das famílias do Jabuticabeiras feitos pelo Fórum; e o histórico das assessorias paulistas reconstituído por literatura (Ronconi, Baravelli, Pereira, Arantes, Vilaça).",
+ "achados_quantitativos": [
+  {
+   "claim": "Em 2014 a Pesquisa Nacional por Amostra de Domicílios (PNAD) apontava demanda de mais de seis milhões de moradias no país, das quais 83,9% se concentravam na faixa de renda de zero a três salários mínimos.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0030",
+   "pagina": 26,
+   "valor": "83,9%",
+   "variavel": "demanda habitacional na faixa de renda de 0 a 3 salários mínimos",
+   "unidade_de_medida": "%",
+   "denominador": "demanda de mais de seis milhões de moradias (PNAD 2014)",
+   "denominador_literal": "Para o ano de 2014 a Pesquisa Nacional por Amostra de Domicílios (PNAD) aponta uma demanda de mais de seis milhões de moradias, a grande maioria (83,9%) para a faixa de renda mais vulnerável, de zero a três salários mínimos."
+  },
+  {
+   "claim": "A demanda habitacional brasileira era de 6,068 milhões de unidades em 2014, o equivalente a 9,05% do total de domicílios do país.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0284",
+   "pagina": 98,
+   "valor": "6,068 milhões",
+   "variavel": "demanda habitacional total em 2014",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "Em 2014 os dados indicam um aumento da demanda habitacional, perfazendo um total de 6,068 milhões de unidades."
+  },
+  {
+   "claim": "O estado de São Paulo era o único em que a demanda por novas unidades passava de um milhão de moradias: 1,327 milhão de unidades em 2014, das quais 47,1% na Região Metropolitana de São Paulo.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0291",
+   "pagina": 100,
+   "valor": "1,327 milhão",
+   "variavel": "demanda habitacional no estado de São Paulo em 2014",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Em 2014, a demanda apresentada foi de 1,327 milhão de unidades, sendo que quase metade dessa quantidade se concentra Região Metropolitana de São Paulo (RMSP);"
+  },
+  {
+   "claim": "A PNAD de 2014 indicava 7,241 milhões de unidades habitacionais vagas no país, das quais 6,354 milhões em condições de serem ocupadas — mais do que a demanda calculada de 6,068 milhões.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0294",
+   "pagina": 101,
+   "valor": "6,354 milhões",
+   "variavel": "unidades vagas em condições de serem ocupadas",
+   "unidade_de_medida": "unidades",
+   "denominador": "7,241 milhões de unidades vagas",
+   "denominador_literal": "Mas em uma análise superficial, a PNAD em 2014 indica a existência de 7,241 milhões de unidades habitacionais vagas70, sendo que 6,354 milhões se encontram em condições de serem ocupadas e 886 mil em construção ou reforma."
+  },
+  {
+   "claim": "O número de famílias sem moradia no país passou de 5.546.000 em 2008 para 6.940.000 no fim de 2010, após o programa ter atingido a meta de um milhão de casas construídas ou contratadas.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0289",
+   "pagina": 99,
+   "valor": "6.940.000",
+   "variavel": "famílias sem moradia no fim de 2010",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Resultado: o número de famílias sem moradia no final de 2010 era de 6.940.000."
+  },
+  {
+   "claim": "Segundo pesquisa do CAU/BR com o Datafolha, 51% das famílias brasileiras já haviam construído, e apenas 15% dessas obras foram realizadas com arquitetos e/ou engenheiros.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0034",
+   "pagina": 27,
+   "valor": "15%",
+   "variavel": "obras realizadas com arquiteto e/ou engenheiro",
+   "unidade_de_medida": "%",
+   "denominador": "obras de famílias que já construíram (51% do total)",
+   "denominador_literal": "A média nacional aponta que apenas 15% destas obras foram realizadas com arquitetos e/ou engenheiros."
+  },
+  {
+   "claim": "A modalidade Entidades consumia apenas 1% dos recursos totais destinados ao Programa Minha Casa Minha Vida, embora fosse voltada exclusivamente à faixa de renda mais pobre.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0057",
+   "pagina": 33,
+   "valor": "1%",
+   "variavel": "participação da modalidade Entidades nos recursos do PMCMV",
+   "unidade_de_medida": "%",
+   "denominador": "recursos totais do programa",
+   "denominador_literal": "A modalidade “é voltada exclusivamente para a faixa de renda 115 – ou seja, a parcela mais pobre da população – e que consome apenas 1% dos recursos totais destinados ao programa” (ROLNIK, 2016)."
+  },
+  {
+   "claim": "A modalidade Entidades representava nacionalmente menos de 0,5% dos recursos contratados no programa e cerca de 3% dos projetos da Faixa 1.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0305",
+   "pagina": 105,
+   "valor": "0,5%",
+   "variavel": "recursos contratados na modalidade Entidades",
+   "unidade_de_medida": "%",
+   "denominador": "recursos contratados no PMCMV",
+   "denominador_literal": "representa nacionalmente menos de 0,5% dos recursos contratados no programa” (AMORE, 2014, s.p.), ou ainda cerca de 3% dos projetos da faixa 1."
+  },
+  {
+   "claim": "O MCMV-Entidades admitia apenas famílias com renda mensal de até R$ 1.600,00 e correspondia, nas normativas, a 3% das metas do programa.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0342",
+   "pagina": 116,
+   "valor": "3%",
+   "variavel": "participação da modalidade Entidades nas metas do MCMV",
+   "unidade_de_medida": "%",
+   "denominador": "metas totais do programa",
+   "denominador_literal": "O programa Minha Casa Minha Vida-Entidades é uma modalidade na qual só podem ser contempladas famílias com renda mensal de até R$1.600,00, o equivalente à Faixa 1 do programa, representa, nas normativas, 3% das metas do MCMV e consiste na destinação de recursos públicos para moradia popular que são "
+  },
+  {
+   "claim": "Mesmo dispondo de 3% da verba nacional do programa, a modalidade Entidades tinha contratado, até o fim de 2013, menos de 1% de todas as unidades habitacionais do MCMV.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0361",
+   "pagina": 121,
+   "valor": "1%",
+   "variavel": "unidades habitacionais contratadas pela modalidade Entidades até 2013",
+   "unidade_de_medida": "%",
+   "denominador": "todas as unidades contratadas pelo programa",
+   "denominador_literal": "Apesar de contar com apenas 3% da verba destinada ao programa MCMV em âmbito nacional, a modalidade Entidades “até o final de 2013, tinha contratado menos de 1% de todas as unidades habitacionais do Programa” RIZEK et al (2014, p.533)."
+  },
+  {
+   "claim": "Entre 2009 e julho de 2016 foram assinados 541 contratos do MCMV-Entidades no país, 84,84% deles na vigência da Fase 2; só no estado de São Paulo foram 91 contratos, 16,82% do total nacional.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0377",
+   "pagina": 124,
+   "valor": "541",
+   "variavel": "contratos do MCMV-Entidades assinados no país",
+   "unidade_de_medida": "contratos",
+   "denominador": null,
+   "denominador_literal": "De acordo com dados obtidos com a CEF, desde o lançamento do programa em 2009 até julho de 2016, ao todo foram assinados 541 contratos no país, destes, a grande maioria (84,84%) durante a vigência da Fase 2 do programa, somente no estado de São Paulo, foram 91 (16,82% dos contratos fechados"
+  },
+  {
+   "claim": "Das 70.329 unidades contratadas no país até julho de 2016, apenas 7.823 foram entregues (11,12%); em São Paulo a entrega foi de 1.206 unidades de 19.546 contratadas (6,17%).",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0380",
+   "pagina": 125,
+   "valor": "11,12%",
+   "variavel": "unidades contratadas efetivamente entregues até julho de 2016",
+   "unidade_de_medida": "%",
+   "denominador": "70.329 unidades contratadas no país",
+   "denominador_literal": "De um total de 70.329 unidades contratadas em todo país, somente 7.823 foram entregues, 11,12% do total."
+  },
+  {
+   "claim": "A base da CEF permitia identificar 462 empreendimentos do MCMV-Entidades no país, dos quais 73 contaram com compra antecipada do terreno.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0383",
+   "pagina": 128,
+   "valor": "462",
+   "variavel": "empreendimentos do MCMV-Entidades no país",
+   "unidade_de_medida": "empreendimentos",
+   "denominador": null,
+   "denominador_literal": "Analisando-se a tabela original, obteve-se o número total de 462 empreendimentos do MCMV-Entidades em todo país, sendo que 73 deles contaram com compra antecipada."
+  },
+  {
+   "claim": "A média nacional era de 157,90 unidades por empreendimento no MCMV-Entidades; em São Paulo a média subia a 279,23 unidades por empreendimento.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0382",
+   "pagina": 126,
+   "valor": "279,23",
+   "variavel": "média de unidades habitacionais por empreendimento em São Paulo",
+   "unidade_de_medida": "unidades/empreendimento",
+   "denominador": null,
+   "denominador_literal": "O Gráfico 2 ilustra esta composição diversa, de estado para estado, destacando-se a elevada média de São Paulo, 279,23 Uh por empreendimento, bem acima da média nacional, de 157,90 Uh/ empreendimento."
+  },
+  {
+   "claim": "A contratação de novas unidades cresceu a partir de 2012 e teve pico de 18.807 unidades contratadas em 2014, sem correspondência no ritmo de entrega das obras.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0385",
+   "pagina": 130,
+   "valor": "18.807",
+   "variavel": "unidades contratadas em 2014",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Analisando-se os dados presentes no Gráfico 3, percebe-se um grande crescimento na contratação de novas unidades a partir de 2012, culminando no pico de 18.807 unidades contratadas em 2014."
+  },
+  {
+   "claim": "A Caixa paga à assessoria técnica 1,5% do investimento total em contratos acima de 100 unidades, 2% entre 51 e 100 unidades e 3% em projetos de até 50 unidades.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0386",
+   "pagina": 130,
+   "valor": "1,5%",
+   "variavel": "remuneração da assessoria técnica em contratos acima de 100 unidades",
+   "unidade_de_medida": "% do valor do contrato",
+   "denominador": "investimento total do contrato",
+   "denominador_literal": "No MCMV-Entidades, a CEF paga para a Assessoria Técnica, 1,5% do investimento total para o projeto, em contratos acima de 100 unidades."
+  },
+  {
+   "claim": "Só o projeto estrutural cotado no mercado equivalia a 1,5% do valor total do contrato — ou seja, consumiria sozinho todo o valor que o programa destina ao conjunto dos projetos.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0387",
+   "pagina": 130,
+   "valor": "1,5%",
+   "variavel": "custo do projeto estrutural sobre o valor do contrato",
+   "unidade_de_medida": "% do valor do contrato",
+   "denominador": "valor total do contrato",
+   "denominador_literal": "Em geral a Fábrica Urbana faz a maior parte dos projetos complementares internamente pois, pelas cotações realizadas no mercado, só com a contratação do projeto estrutural, o custo já seria o equivalente a 1,5% do valor total do contrato, ou seja, o valor destinado pelo programa para desenvolvimento"
+  },
+  {
+   "claim": "A Fábrica Urbana cobrava das famílias mais 0,5% do valor total do contrato, o que girava em torno de R$ 40,00 por família por mês em 2016 (R$ 65,00 após o reajuste de abril de 2017).",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0389",
+   "pagina": 131,
+   "valor": "0,5%",
+   "variavel": "taxa cobrada das famílias sobre o valor do contrato",
+   "unidade_de_medida": "% do valor do contrato",
+   "denominador": "valor total do contrato",
+   "denominador_literal": "Além dos valores do FDS, a Fábrica Urbana costuma cobrar das famílias, mais 0,5% do valor total do contrato, que o grupo paga durante a fase inicial do projeto, antes da aprovação da compra antecipada pela CEF, ou da obra, quando não há compra antecipada."
+  },
+  {
+   "claim": "Os subsídios do programa podiam chegar a 96% dos valores financiados, percentual reduzido ao máximo de 90% na Fase 3.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0336",
+   "pagina": 114,
+   "valor": "96%",
+   "variavel": "subsídio máximo sobre o valor financiado",
+   "unidade_de_medida": "%",
+   "denominador": "valores financiados",
+   "denominador_literal": "Mais importante ainda é o fato de o programa atender a uma demanda negligenciada por todas as ações anteriores, com níveis de subsídios que podem chegar a 96%74 dos valores financiados."
+  },
+  {
+   "claim": "Em São Paulo, somados os aportes federal, estadual e municipal, o valor disponível por unidade chegava a R$ 116.000,00, e as famílias pagavam até 80 reais por mês (5% da renda) durante 120 meses, cerca de 9.600 reais no total.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0369",
+   "pagina": 123,
+   "valor": "R$ 116.000,00",
+   "variavel": "valor disponível por unidade habitacional",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "20 mil reais80 e a prefeitura se compromete também com o valor de 20 mil reais81, assim o valor final disponível por unidade habitacional fica em R$ 116.000,00, sendo que este valor deve incluir todos os custos, terreno, obra e projetos."
+  },
+  {
+   "claim": "O registro de imóveis girava em torno de 3% do valor venal, o que, numa unidade de R$ 116.000,00, daria cerca de R$ 3.480,00 — quantia que o usuário dificilmente teria condições de pagar.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0371",
+   "pagina": 123,
+   "valor": "3%",
+   "variavel": "custo de registro de imóveis sobre o valor venal",
+   "unidade_de_medida": "%",
+   "denominador": "valor venal do imóvel",
+   "denominador_literal": "O custo do registro de imóveis é responsabilidade do FAR, este valor geralmente é bastante elevado, variando de município para município, mas que gira em torno de 3% do valor venal do imóvel."
+  },
+  {
+   "claim": "O programa limitava a 1.000 unidades por entidade a execução simultânea e/ou contígua em municípios com mais de 100 mil habitantes.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0375",
+   "pagina": 124,
+   "valor": "1000",
+   "variavel": "limite de unidades por entidade em municípios com mais de 100 mil habitantes",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Para cada entidade atuando em municípios com mais de 100 mil habitantes, o limite máximo é de 1000 unidades executadas simultaneamente e/ou contíguas."
+  },
+  {
+   "claim": "Embora o programa fixasse limite de 500 unidades por condomínio, os agentes imobiliários o contornavam construindo empreendimentos contíguos até somar 4 a 5 mil unidades na mesma área.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0331",
+   "pagina": 112,
+   "valor": "500",
+   "variavel": "limite normativo de unidades por condomínio",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Para evitar a criação de conjuntos com muitas unidades, o programa prevê um limite de no máximo 500 unidades por condomínio."
+  },
+  {
+   "claim": "Até o lançamento da Fase 2, apenas 6 contratos de compra antecipada de terreno tinham sido viabilizados, todos na Região Metropolitana de São Paulo.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0356",
+   "pagina": 119,
+   "valor": "6",
+   "variavel": "contratos de compra antecipada viabilizados",
+   "unidade_de_medida": "contratos",
+   "denominador": null,
+   "denominador_literal": "O programa MCMV-Entidades sofreu ataques da mídia, de que as comunidades organizadas estariam se transformando em imobiliárias, utilizando critérios políticos para escolha dos 76A compra antecipada do terreno foi permitida a partir da Resolução nº 143 de 26/11/2009 do Conselho Curador do Fundo de De"
+  },
+  {
+   "claim": "Os dois estudos de caso somam 252 unidades habitacionais no Residencial São Francisco do Lajeado e 200 unidades no Residencial Jabuticabeiras, ambos em obras durante a pesquisa.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0070",
+   "pagina": 38,
+   "valor": "252",
+   "variavel": "unidades habitacionais do Residencial São Francisco do Lajeado",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "Um deles é o Residencial São Francisco do Lajeado, com 252 unidade habitacionais (Uhs), o primeiro projeto realizado pela equipe no referido programa."
+  },
+  {
+   "claim": "A Fábrica Urbana tinha seis projetos no MCMV-Entidades, todos de grande porte, somando 2.625 unidades habitacionais e quase 100 mil metros quadrados de área construída — média de 291,66 unidades por empreendimento.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0523",
+   "pagina": 171,
+   "valor": "2.625",
+   "variavel": "unidades habitacionais somadas nos seis projetos da Fábrica Urbana no MCMV-Entidades",
+   "unidade_de_medida": "unidades",
+   "denominador": "seis projetos",
+   "denominador_literal": "Apesar de contar com apenas seis projetos no MCMV- Entidades, são todos de grande porte, somando ao todo 2.625 unidades habitacionais e quase 100 mil metros quadrados de área construída."
+  },
+  {
+   "claim": "Cerca de 80% dos projetos da Fábrica Urbana eram destinados ao Fórum de Cortiços.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0429",
+   "pagina": 143,
+   "valor": "80%",
+   "variavel": "projetos da Fábrica Urbana destinados ao Fórum de Cortiços",
+   "unidade_de_medida": "%",
+   "denominador": "total de projetos da assessoria",
+   "denominador_literal": "Em torno de 80% dos projetos da Fábrica Urbana são para o Fórum de Cortiços, mas existem outros movimentos crescendo em São Paulo e procurando o trabalho da Fábrica, alguns movimentos pequenos, como o Movimento de Moradia da Região Sudeste, Movimento Estrela Guia."
+  },
+  {
+   "claim": "O campo das assessorias técnicas de São Paulo começou com três grupos no FUNAPS Comunitário e terminou com 23 assessorias técnicas.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0410",
+   "pagina": 137,
+   "valor": "23",
+   "variavel": "assessorias técnicas ao fim do FUNAPS Comunitário",
+   "unidade_de_medida": "assessorias",
+   "denominador": null,
+   "denominador_literal": "Apesar disso, houve um grande salto: a experiência se iniciou com três grupos e terminou com 23 assessorias técnicas”."
+  },
+  {
+   "claim": "Foram entrevistados profissionais de três assessorias técnicas: a Fábrica Urbana, objeto da pesquisa, a Usina e a Peabiru.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0397",
+   "pagina": 132,
+   "valor": "três",
+   "variavel": "assessorias técnicas entrevistadas",
+   "unidade_de_medida": "assessorias",
+   "denominador": null,
+   "denominador_literal": "Para isso, foram entrevistados profissionais de três assessorias técnicas, a Fábrica Urbana, objeto da pesquisa, a Usina, uma das mais antigas e consolidadas em atividade e a 84 Ambos (Joel e Caio) atuaram em assessorias técnicas anteriormente às suas respectivas pesquisas."
+  },
+  {
+   "claim": "Em 2016 a Fábrica Urbana contava com três arquitetos, dois estagiários de arquitetura e três engenheiros.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0422",
+   "pagina": 140,
+   "valor": "três",
+   "variavel": "número de arquitetos na equipe da Fábrica Urbana em 2016",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "Em 2016 a Fábrica contava com três arquitetos, dois estagiários de arquitetura, e três engenheiros."
+  },
+  {
+   "claim": "Arquitetos e engenheiros da Fábrica recebiam entre R$ 25,00 e R$ 50,00 por hora trabalhada, e os estagiários cerca de R$ 11,00 por hora.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0424",
+   "pagina": 141,
+   "valor": "R$ 25,00 e R$ 50,00",
+   "variavel": "remuneração por hora dos profissionais da assessoria",
+   "unidade_de_medida": "R$/hora",
+   "denominador": null,
+   "denominador_literal": "Fábrica recebem entre R$ 25,00 e R$ 50,00 por hora trabalhada, e os estagiários recebem em torno de R$ 11,00 por hora."
+  },
+  {
+   "claim": "Segundo Pereira (2006), 80,9% dos membros das assessorias tinham até 35 anos, 61,5% vinham de famílias com renda de 10 a 30 salários mínimos e 85% exerciam atividades profissionais simultâneas.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0402",
+   "pagina": 134,
+   "valor": "85%",
+   "variavel": "profissionais das assessorias que exerciam atividades simultâneas",
+   "unidade_de_medida": "%",
+   "denominador": "membros das assessorias pesquisados por Pereira (2006)",
+   "denominador_literal": "O perfil dos membros das assessorias tem se configurado da seguinte forma: a maioria teve nesse tipo de trabalho sua primeira atividade de militância estudantil na época da graduação, é jovem (80,9% até 35 anos), pertence a famílias de classes média e média alta (famílias com 61,5%, 10-30 salários m"
+  },
+  {
+   "claim": "Quando o governo seguinte assumiu a prefeitura, em 2005, mais de 80 mil reais contratados com a Fábrica Urbana não foram pagos, o que na época praticamente faliu a assessoria.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0420",
+   "pagina": 140,
+   "valor": "80 mil reais",
+   "variavel": "valores contratados e não pagos pela prefeitura à Fábrica Urbana",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Quando o governo seguinte assumiu (José Serra - 2005), não foram pagos os valores contratados, mais de 80 mil reais, o que na época praticamente faliu a Fábrica Urbana."
+  },
+  {
+   "claim": "Em 2016 o Fórum de Cortiços atendia 1.600 famílias.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0480",
+   "pagina": 157,
+   "valor": "1600",
+   "variavel": "famílias atendidas pelo Fórum de Cortiços",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "Em 2016 eram 1600 famílias sendo atendidas pelo Fórum de Cortiços, exige uma atuação constante (GONZÁLEZ, 2016)."
+  },
+  {
+   "claim": "Cerca de 30% das famílias é substituída ao longo de cada projeto, e o grupo tem de estar fechado quando a obra atinge 60% de execução, sob pena de a Caixa interromper a liberação de verbas.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0499",
+   "pagina": 163,
+   "valor": "30%",
+   "variavel": "famílias substituídas ao longo do projeto",
+   "unidade_de_medida": "%",
+   "denominador": "famílias do grupo de cada projeto",
+   "denominador_literal": "De acordo com a assistente social do Fórum consultada, em torno de 30% das famílias é substituída ao longo do período de cada projeto."
+  },
+  {
+   "claim": "A 'carteirinha' paga pelas famílias era de R$ 65,00 em abril de 2017, e uma sondagem de solo de 20 mil reais num projeto de 200 unidades implicava cerca de 100 reais por família.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0487",
+   "pagina": 158,
+   "valor": "65 reais",
+   "variavel": "mensalidade da associação (carteirinha) por família",
+   "unidade_de_medida": "R$/mês",
+   "denominador": null,
+   "denominador_literal": "A carteirinha, como é chamado o valor pago pelos associados, possui valor em abril/2017 de 65 reais, além de gastos específicos de cada projeto."
+  },
+  {
+   "claim": "Duas viagens diárias entre a periferia e o centro custavam R$ 15,30, o que, em 20 dias, dava R$ 306,00 por mês — quase 20% da renda familiar e mais do que a prestação do imóvel.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0549",
+   "pagina": 183,
+   "valor": "R$ 306,00",
+   "variavel": "custo mensal de transporte de um morador",
+   "unidade_de_medida": "R$/mês",
+   "denominador": "renda familiar de até R$ 1.600,00",
+   "denominador_literal": "Se duas viagens diárias equivalem a R$15,30, o custo mensal para 20 dias será de R$ 306,00, o que equivale a quase 20% da renda familiar."
+  },
+  {
+   "claim": "O trajeto do centro até o Residencial São Francisco foi estimado em cerca de uma hora e meia, por metrô, trem e ônibus, mais oito minutos de caminhada.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0541",
+   "pagina": 179,
+   "valor": "uma hora e meia",
+   "variavel": "tempo de deslocamento entre o centro e o conjunto",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "Pela estimativa de tempo apresentada na Figura 23, um morador do conjunto São Francisco deverá levar em torno de uma hora e meia do centro da cidade até sua casa, por meio de metrô, trem e ônibus, além de uma caminhada de cerca de oito minutos entre o ponto de ônibus e o conjunto."
+  },
+  {
+   "claim": "O terreno do São Francisco do Lajeado ficava a aproximadamente 24 km do Vale do Anhangabaú, no centro de São Paulo.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0538",
+   "pagina": 178,
+   "valor": "24 km",
+   "variavel": "distância do terreno ao centro da cidade",
+   "unidade_de_medida": "km",
+   "denominador": null,
+   "denominador_literal": "aproximadamente 24 km do Vale do Anhangabaú, no coração da capital paulista."
+  },
+  {
+   "claim": "Uma ocupação irregular na divisa do terreno do São Francisco fez um corte de nove metros no solo, não previsto no levantamento topográfico, exigindo muro de arrimo com tirantes ao custo de quase 500 mil reais fora do orçamento aprovado pela Caixa.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0562",
+   "pagina": 190,
+   "valor": "nove metros",
+   "variavel": "altura do corte no solo feito por ocupação irregular",
+   "unidade_de_medida": "metros",
+   "denominador": null,
+   "denominador_literal": "Realizaram um corte de nove metros no solo, na divisa com o local onde seria implantado o projeto São Francisco, e isso não existia no levantamento topográfico utilizado para desenvolvimento do projeto, só foi constatado após o início da construção (Figura 28)."
+  },
+  {
+   "claim": "O muro de arrimo necessário no São Francisco custou quase 500 mil reais, valor que não estava no orçamento aprovado pela CEF e paralisou a obra.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0563",
+   "pagina": 191,
+   "valor": "500 mil reais",
+   "variavel": "custo do muro de arrimo com tirantes",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "quase 500 mil reais que não estava no orçamento aprovado pela CEF."
+  },
+  {
+   "claim": "A reintegração de posse do canteiro do São Francisco custou 150 mil reais.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0573",
+   "pagina": 194,
+   "valor": "150 mil reais",
+   "variavel": "custo da reintegração de posse do canteiro",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Para se ter uma ideia de valores, a reintegração de posse do São Francisco, custou 150 mil reais, é um processo caro (GONZÁLEZ, 2017)."
+  },
+  {
+   "claim": "No São Francisco, as famílias contribuíram por 40 meses antes da assinatura da Fase 2, o que equivalia a R$ 93,41 por mês somados à taxa média de R$ 50,00 do Fórum — cerca de R$ 140,00 mensais, quase 10% da renda máxima admitida de R$ 1.600,00.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0579",
+   "pagina": 198,
+   "valor": "R$ 93,41",
+   "variavel": "contrapartida mensal das famílias para viabilizar o projeto",
+   "unidade_de_medida": "R$/mês",
+   "denominador": "renda familiar máxima de R$ 1.600,00",
+   "denominador_literal": "Com isso, dividindo a contrapartida de cada família, o equivalente será a R$ 93,41 reais por mês, além da taxa da associação ao Fórum, que adiciona um valor médio de 50 reais, totalizando uma contribuição de aproximadamente R$ 140,00 por mês."
+  },
+  {
+   "claim": "O custo final do São Francisco foi de R$ 80.858,68 por unidade e R$ 1.288,18 por metro quadrado, 35,69% acima do valor disponibilizado pelo MCMV-Entidades, ainda assim um pouco abaixo do CUB de julho de 2017 (R$ 1.319,53/m²).",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0582",
+   "pagina": 199,
+   "valor": "R$ 80.858,68",
+   "variavel": "custo final por unidade habitacional",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Por último, vale ressaltar os valores referentes ao custo final de cada unidade e o valor do metro quadrado construído, o primeiro em R$ 80.858,68 e o segundo no valor de R$ 1.288,18 por m²."
+  },
+  {
+   "claim": "A execução das obras do São Francisco, do início até a previsão de conclusão, somava 1.668 dias, e o processo completo passava de nove anos.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0587",
+   "pagina": 201,
+   "valor": "1.668 dias",
+   "variavel": "duração prevista da obra até a conclusão",
+   "unidade_de_medida": "dias",
+   "denominador": null,
+   "denominador_literal": "O gráfico evidencia o enorme atraso no decorrer das obras, desde seu início até a previsão de conclusão (1.668 dias), lembrando ainda que a data de retorno e conclusão das obras deste projeto foi arbitrada."
+  },
+  {
+   "claim": "No Jabuticabeiras, as famílias contribuíram por 64 meses, o que equivalia a R$ 133,96 por mês mais cerca de R$ 50,00 de taxa do Fórum — aproximadamente R$ 180,00 mensais, mais de 10% da renda familiar.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0631",
+   "pagina": 220,
+   "valor": "R$ 133,96",
+   "variavel": "contrapartida mensal das famílias no Jabuticabeiras",
+   "unidade_de_medida": "R$/mês",
+   "denominador": "renda familiar máxima de R$ 1.600,00",
+   "denominador_literal": "Com isso, dividindo a contrapartida de cada família, o equivalente será a R$ 133,96 reais por mês, além da taxa da associação ao Fórum, que adiciona um valor médio de 50 reais, totalizando uma contribuição de aproximadamente R$ 180,00 por mês."
+  },
+  {
+   "claim": "O custo final do Jabuticabeiras foi de R$ 113.573,69 por unidade e R$ 1.855,58 por metro quadrado, 74,73% acima do valor do MCMV-Entidades e bem acima do CUB de julho de 2017.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0638",
+   "pagina": 225,
+   "valor": "R$ 113.573,69",
+   "variavel": "custo final por unidade habitacional",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Por último, vale ressaltar os valores referentes ao custo final de cada unidade e o valor do metro quadrado construído, o primeiro em R$ 113.573,69 e o segundo no valor de R$ 1.855,58 por m²."
+  },
+  {
+   "claim": "Na pesquisa de perfil do Jabuticabeiras, 76,42% dos titulares dos contratos eram mulheres, contra 22,85% de homens.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0644",
+   "pagina": 227,
+   "valor": "76,42%",
+   "variavel": "titulares de contrato do sexo feminino",
+   "unidade_de_medida": "%",
+   "denominador": "titulares com gênero informado",
+   "denominador_literal": "Quanto ao gênero dos titulares (Gráfico 7), os dados disponibilizados apontam que a quantidade de mulheres responsáveis pelos contratos (76,42%) é equivalente a mais de três vezes a quantidade de homens (22,85%) na mesma condição."
+  },
+  {
+   "claim": "No Jabuticabeiras, a maioria das unidades (37%) abrigaria três moradores, mas havia desde titulares que morariam sozinhos (5%) até famílias de seis pessoas (29%).",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0645",
+   "pagina": 228,
+   "valor": "37%",
+   "variavel": "unidades com três moradores",
+   "unidade_de_medida": "%",
+   "denominador": "unidades pesquisadas",
+   "denominador_literal": "Quanto ao número de moradores residindo em cada unidade, constata-se que a maioria é de três pessoas (37%), o titular e mais duas."
+  },
+  {
+   "claim": "Dos 200 cadastros de famílias do Jabuticabeiras, 183 (91,5%) puderam ser utilizados na pesquisa por estarem atualizados.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0651",
+   "pagina": 229,
+   "valor": "183",
+   "variavel": "cadastros utilizados na pesquisa de perfil",
+   "unidade_de_medida": "cadastros",
+   "denominador": "200 famílias do grupo de associados",
+   "denominador_literal": "Quanto aos dados utilizados, de um total de 200 famílias que fazem parte grupo de associados, 183 cadastros puderam ser utilizados, os demais não estavam atualizados."
+  },
+  {
+   "claim": "As unidades do Jabuticabeiras tinham 43,75 m² de área construída, 40,80 m² de área útil e 58,24 m² de área equivalente, com seis tipologias e 67 vagas de estacionamento coletivo.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0609",
+   "pagina": 212,
+   "valor": "43,75 m²",
+   "variavel": "área construída da unidade habitacional",
+   "unidade_de_medida": "m²",
+   "denominador": null,
+   "denominador_literal": "Foram desenvolvidas seis tipologias diferentes de unidade habitacional, sendo que cada uma possui dois dormitórios, sala, cozinha, área de serviço, banheiro e varanda, totalizando 43,75 m² de área construída, 40,80 m² de área útil e 58,24 m² de área equivalente – todas seguindo os conceitos de desen"
+  },
+  {
+   "claim": "O contrato de assessoria do São Francisco foi fechado em 1,5% de R$ 56.000,00 por unidade, ou R$ 840,00 por unidade, totalizando R$ 210.000,00; se tivesse sido atualizado para os R$ 76.000,00 da Fase 2, chegaria a R$ 285.000,00.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0759",
+   "pagina": 261,
+   "valor": "R$ 210.000,00",
+   "variavel": "valor do contrato de assessoria técnica do São Francisco",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Para se ter uma ideia de valores, o projeto São Francisco possui 252 unidades habitacionais, o contrato foi fechado em 1,5% do valor da unidade habitacional, R$56.000,00, o equivalente a R$ 840,00 por unidade, multiplicando-se o valor por unidade pela quantidade de unidades obtém-se o valor de contr"
+  },
+  {
+   "claim": "O projeto executivo do São Francisco tinha 270 pranchas e o do Jabuticabeiras, 380 — mais detalhamento no projeto com menos unidades e menor metragem.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0706",
+   "pagina": 245,
+   "valor": "380",
+   "variavel": "pranchas do projeto executivo do Jabuticabeiras",
+   "unidade_de_medida": "pranchas",
+   "denominador": null,
+   "denominador_literal": "No São Francisco foram 270 pranchas do projeto executivo, no Jabuticabeiras, 380."
+  },
+  {
+   "claim": "Apenas 11,61% das unidades residenciais da modalidade Entidades tinham sido entregues às famílias até o fechamento dos dados.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0767",
+   "pagina": 262,
+   "valor": "11,61%",
+   "variavel": "unidades residenciais da modalidade entregues às famílias",
+   "unidade_de_medida": "%",
+   "denominador": "unidades contratadas na modalidade",
+   "denominador_literal": "Apenas 11,61% das unidades residenciais da modalidade foram entregues as famílias (até"
+  },
+  {
+   "claim": "Um projeto de 200 unidades movimentava cerca de 24 milhões de reais em financiamento.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0800",
+   "pagina": 270,
+   "valor": "24 milhões de reais",
+   "variavel": "valor do financiamento de um empreendimento de 200 unidades",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Um projeto de 200 unidades possui um valor que gira em torno de 24 milhões de reais em financiamento, é um montante significativo, qualquer construtora vai se interessar em estar vinculada a este processo."
+  },
+  {
+   "claim": "A construção civil representou 6,2% do Produto Interno Bruto brasileiro em 2014, sem considerar o restante da cadeia produtiva.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0265",
+   "pagina": 92,
+   "valor": "6,2%",
+   "variavel": "participação da construção civil no PIB",
+   "unidade_de_medida": "%",
+   "denominador": "PIB brasileiro de 2014",
+   "denominador_literal": "Por duas 62 Em 2014, a construção civil representou 6,2% do Produto Interno Bruto Brasileiro, sem considerar o restante da cadeia produtiva (CBIC, 2017)."
+  },
+  {
+   "claim": "O Estatuto da Cidade só se tornou lei após 11 anos de tramitação no Congresso Nacional.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0246",
+   "pagina": 87,
+   "valor": "11 anos",
+   "variavel": "tempo de tramitação do Estatuto da Cidade no Congresso",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "O projeto veio a tornar-se lei somente após 11 anos em tramitação no Congresso Nacional e é considerado como “um marco regulatório da política urbana no Brasil inserido no âmbito das reformas políticas e jurídicas anunciadas pela constituinte de 1988” (ROLNIK et al, 2012, p.87)."
+  },
+  {
+   "claim": "No lançamento do MCMV a meta era construir um milhão de unidades com investimento de cerca de 34 bilhões de reais.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0273",
+   "pagina": 95,
+   "valor": "um milhão",
+   "variavel": "meta de unidades a construir no lançamento do MCMV",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "65 No seu lançamento, a meta era construir um milhão de unidades, com investimentos em torno de 34 bilhões de reais, sendo R$ 25,5 bilhões provenientes dos cofres da União, R$ 7,5 bilhões do FGTS, e R$ 1 bilhão do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) (AMORE, SHIMBO, RUFINO, 2"
+  },
+  {
+   "claim": "No lançamento da segunda etapa do programa, em 2011, cerca de 444 mil unidades tinham sido entregues.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0274",
+   "pagina": 96,
+   "valor": "444 mil",
+   "variavel": "unidades entregues até o lançamento da etapa dois",
+   "unidade_de_medida": "unidades",
+   "denominador": null,
+   "denominador_literal": "No momento do lançamento da etapa dois do programa (2011), cerca de 444 mil unidades tinham sido entregues."
+  },
+  {
+   "claim": "A construtora do Jabuticabeiras fez 29 revisões na tabela de custos até o fechamento oficial do orçamento.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0675",
+   "pagina": 237,
+   "valor": "29",
+   "variavel": "revisões da tabela de custos até o fechamento",
+   "unidade_de_medida": "revisões",
+   "denominador": null,
+   "denominador_literal": "construtora realizou, junto com um arquiteto da Fábrica, 29 revisões na tabela de custos até o fechamento oficial."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A obra sustenta que a ausência de assessoria profissional para as populações de baixa renda não é acidente, mas imposição de classe histórica: foi assim que as cidades brasileiras se construíram, da negação do problema habitacional como 'caso de polícia' à sua inclusão na Constituição de 1988.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0036",
+   "pagina": 28
+  },
+  {
+   "claim": "O MCMV-Entidades é apresentado como sucessor do FUNAPS Comunitário (programa municipal de mutirões autogeridos de São Paulo, 1989-1992), criado por demanda dos movimentos e tido como a modalidade que manteve ativas as assessorias técnicas paulistas até meados de 2017.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0054",
+   "pagina": 32
+  },
+  {
+   "claim": "O traço decisivo da modalidade Entidades é a desvinculação da habitação do conceito de mercadoria, com práticas autogestionárias de participação da população.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0057",
+   "pagina": 33
+  },
+  {
+   "claim": "Segundo entrevistas com o grupo de assessorias técnicas de São Paulo, a Lei federal 11.888/2008 (assistência técnica pública e gratuita para HIS) não está sendo aplicada na cidade: os projetos para baixa renda se viabilizam com recursos do PMCMV e dos governos estadual e municipal.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0163",
+   "pagina": 64
+  },
+  {
+   "claim": "A obra distingue a assistência técnica prevista na lei — atendimento individualizado, que mantém a casa como mercadoria — da assessoria técnica construída historicamente junto a movimentos organizados, que é trabalho técnico e político e só faz sentido em processo de formação política.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0256",
+   "pagina": 90
+  },
+  {
+   "claim": "Nenhuma experiência pública de habitação no Brasil foi unanimemente bem-sucedida; o FUNAPS Comunitário é apontado como a melhor produção habitacional da história do país, mas ainda com lacunas em relação às cooperativas uruguaias da FUCVAM.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0264",
+   "pagina": 92
+  },
+  {
+   "claim": "O limite de 500 unidades por condomínio é contornado pelos agentes imobiliários com empreendimentos contíguos e praticamente iguais, produzindo conjuntos fechados com um único acesso — 'ausência total de cidade, de acesso a serviços e urbanidade'.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0331",
+   "pagina": 112
+  },
+  {
+   "claim": "Os técnicos da Fábrica sustentam que, com os mesmos recursos, é possível propor projetos de qualidade; isso cria tensão com as construtoras, que privilegiam o retorno financeiro, a ponto de o Ministério das Cidades ter de fixar critérios mínimos para as unidades.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0344",
+   "pagina": 117
+  },
+  {
+   "claim": "A redução de custos não deve ser o primeiro objetivo da autogestão: o que importa é o envolvimento da população e sua consciência das dimensões sociais e políticas da habitação.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0349",
+   "pagina": 118
+  },
+  {
+   "claim": "A autogestão envolve procedimentos que não podem ser acelerados, pois exigem aprendizado e assimilação pelos envolvidos.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0353",
+   "pagina": 119
+  },
+  {
+   "claim": "A assessoria técnica tem poder de veto sobre a liberação de parcelas à construtora: se a execução não corresponde ao projeto, ela pode se negar a autorizar o repasse, e a Caixa abre negociação entre as partes.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0368",
+   "pagina": 122
+  },
+  {
+   "claim": "A remuneração de 1,5% a 3% do contrato é muito abaixo do mercado, considerando a complexidade dos projetos e o que se cobra no setor convencional.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0386",
+   "pagina": 130
+  },
+  {
+   "claim": "A necessidade de 85% dos profissionais terem atividades simultâneas revela a dificuldade do setor de se manter financeiramente de forma autônoma; quando as regras da política mudam e as verbas são canceladas, as equipes precisam buscar outras rendas ou se encerram.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0404",
+   "pagina": 135
+  },
+  {
+   "claim": "Os projetos são participativos, mas a discussão com os moradores se limita à funcionalidade e ao dimensionamento dos ambientes: não se espera debate aprofundado sobre a arquitetura em si.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0453",
+   "pagina": 149
+  },
+  {
+   "claim": "A mesma verba permite à assessoria produzir habitação de mais qualidade, ou mais moradias com a mesma quantia — a vantagem está na qualidade da moradia e do habitar.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0466",
+   "pagina": 153
+  },
+  {
+   "claim": "Com o PMCMV o perfil do Fórum de Cortiços muda: os associados passam a ser majoritariamente moradores da periferia, porque o governo municipal dificultava a compra de prédios centrais para habitação social — não queria 'pobres' no centro.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0477",
+   "pagina": 156
+  },
+  {
+   "claim": "Os percursos de deslocamento foram simulados pela autora como recurso analítico, para evidenciar a segregação socioespacial dos empreendimentos, e não medidos com os moradores.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0537",
+   "pagina": 178
+  },
+  {
+   "claim": "As prefeituras têm papel secundário no MCMV-Entidades, basicamente a aprovação dos projetos, e ainda assim conseguem dificultar muito: na gestão Kassab havia pressão dentro dos órgãos públicos para não aprovar projetos de movimentos sociais.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0723",
+   "pagina": 251
+  },
+  {
+   "claim": "Além das regras escritas, existem regras não escritas que a Caixa flexibiliza: o projeto do São Francisco foi inicialmente recusado com base numa noção pré-estabelecida de habitação social, sem que houvesse norma oficial que o impedisse.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0740",
+   "pagina": 256
+  },
+  {
+   "claim": "O que a Caixa e as construtoras chamam de 'racional' é tornar a construção fácil, simples e lucrativa, repetindo o mesmo projeto; o que esse projeto racional não considera é a vida dos usuários.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0751",
+   "pagina": 259
+  },
+  {
+   "claim": "O maior custo não é o lucro da construtora, e sim o preço da terra: quando a Caixa eleva o valor do financiamento, o preço do solo sobe imediatamente e sobra menos para a construção, num mercado em que os proprietários de terra detêm o monopólio do preço.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0781",
+   "pagina": 266
+  },
+  {
+   "claim": "Os projetos do MCMV-Entidades se realizam nos piores terrenos disponíveis, com falta de infraestrutura — nos dois casos foi necessário construir estação de tratamento de esgoto porque não havia rede pública —, restrições ambientais e declives acentuados.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0782",
+   "pagina": 266
+  },
+  {
+   "claim": "O MCMV não é uma política habitacional, e sim uma política de financiamento: uma política verdadeira quantificaria a demanda, entenderia seu perfil e planejaria ações de longo prazo, como o PlanHab propôs e o programa não considerou.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0784",
+   "pagina": 266
+  },
+  {
+   "claim": "A escolha do terreno não é feita pela assessoria nem pelo movimento: é feita indiretamente pelo mercado imobiliário, que direciona aos movimentos os terrenos com menos infraestrutura, mais distantes, com mais restrições ambientais e maiores variações altimétricas.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0812",
+   "pagina": 274
+  },
+  {
+   "claim": "A regra não escrita do MCMV e da modalidade Entidades mantém a lógica de localizar a habitação popular na periferia, o que pouco mudou desde o BNH.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0816",
+   "pagina": 275
+  },
+  {
+   "claim": "Os entraves de maior peso são a escassez de recursos públicos — que obriga as famílias a complementar as receitas dos projetos — e a burocracia dos órgãos públicos e agentes financiadores, responsável pelos maiores atrasos.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0817",
+   "pagina": 276
+  },
+  {
+   "claim": "A rigidez dos técnicos dos órgãos públicos, sobretudo da Caixa, é um entrave próprio: para manter soluções que fogem do convencional, as assessorias argumentam, militam e pedem 'excepcionalização', alongando os processos em meses ou anos.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0821",
+   "pagina": 277
+  },
+  {
+   "claim": "Ao exigir das entidades mais garantias do que das incorporadoras, o programa as pressiona a se transformar em incorporadoras, com risco de minimizar conquistas como a participação da população e de massificar os conjuntos como no MCMV de mercado.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0824",
+   "pagina": 278
+  },
+  {
+   "claim": "No MCMV-Entidades não existe o lucro do investidor: o recurso que no programa convencional iria para a incorporadora é direcionado à qualidade dos projetos, com espaços de lazer, áreas verdes e qualidade espacial, funcional e estética.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0827",
+   "pagina": 279
+  },
+  {
+   "claim": "O processo do MCMV-Entidades é participativo e democrático, mas depende do Estado no cumprimento das normas para obter verbas — não é a autogestão à revelia do Estado descrita no ideário do direito à cidade.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0829",
+   "pagina": 280
+  },
+  {
+   "claim": "Apesar de os dois casos terem a mesma assessoria, a mesma entidade e áreas próximas, um estava em vias de conclusão e o outro regrediu no estágio da obra, sem previsão de término: cada processo tem peculiaridades que os diferenciam.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0833",
+   "pagina": 281
+  },
+  {
+   "claim": "Como o principal componente da demanda habitacional é o ônus excessivo com aluguel, não necessariamente é preciso construir novas moradias em todos os lugares: há um descompasso entre a renda da população e os imóveis existentes, e o incentivo às assessorias técnicas serve tanto a novas edificações quanto a reformas e melhorias.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0842",
+   "pagina": 284
+  },
+  {
+   "claim": "A autora defende que as áreas informais, favelas e aglomerados subnormais podem ser trabalhados pela lei de assistência técnica pública e gratuita, num atendimento que permita a melhoria habitacional, embora o trabalho não se aprofunde na aplicação dessa lei.",
+   "unidade_id": "nunes-2017-assessoria-tecnica:u0843",
+   "pagina": 284
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "Não há trabalhos acadêmicos sobre a atuação recente da Fábrica Urbana no MCMV-Entidades, de modo que as entrevistas são 'a única forma de acesso à informação' sobre esse trabalho (u0083, p.41).",
+  "Os dados de contratos fornecidos pela CEF apresentam incoerências — contratos com compra antecipada aparecem duplicados —, o que fragiliza sua consistência; a obra optou por trabalhar com eles de forma a minimizar os equívocos (u0376, p.124).",
+  "O perfil socioeconômico das famílias só pôde ser levantado para o Jabuticabeiras; para o São Francisco os dados são 'bastante imprecisos', com apenas 54 mulheres e 34 homens registrados para 252 unidades (u0590, p.203).",
+  "Os valores de custo são ambíguos, com informações diferentes em cada tabela consultada, e a obra teve de adotar uma referência de cálculo (u0638, p.225).",
+  "Os tempos de deslocamento foram simulados pela autora, não medidos com moradores, e servem como referência para discutir segregação espacial (u0537, p.178).",
+  "A obra não avalia a ocupação nem o desempenho dos conjuntos entregues: o São Francisco ainda não estava concluído em agosto de 2017, com obras paralisadas (u0554, p.187).",
+  "A comparação entre os dois casos é limitada por serem apenas dois projetos, da mesma assessoria e da mesma entidade; a própria autora afirma que seria necessário estudar mais projetos do programa para sustentar conclusões sobre escala (u0836, p.282).",
+  "A pesquisa não aprofunda a aplicação da Lei 11.888/2008 nem avalia a eficácia da licitação de terrenos da COHAB/SP de 2015, que aparece como indício e não como resultado (u0844, p.285; u0783, p.266).",
+  "A obra reconhece que o perfil profissional descrito por Pereira (2006) não foi atualizado pela pesquisa, que se baseia em entrevistas e visitas para dizer que ele 'se mantém atual em alguns aspectos' (u0403, p.135)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode apresentar o MCMV-Entidades como parte relevante da produção do MCMV: a obra mostra que ele tinha cerca de 1% dos recursos, 3% das metas e menos de 1% das unidades contratadas até 2013, com 11% de entrega até julho de 2016 (u0057, u0342, u0361, u0380).",
+  "Não se pode generalizar os resultados dos dois estudos de caso para o programa ou para o país: são dois projetos de uma única assessoria (Fábrica Urbana) para uma única entidade (Fórum de Cortiços), na Zona Leste de São Paulo (u0070, u0833).",
+  "Não se pode afirmar que o Residencial São Francisco do Lajeado foi concluído ou entregue: em agosto de 2017 a obra estava paralisada, após abandono da construtora e reintegração de posse (u0554, u0573).",
+  "Não se pode tratar os acréscimos de custo de 35,69% (São Francisco) e 74,73% (Jabuticabeiras) como média do programa: são valores de dois contratos com composições diferentes de aporte estadual, municipal e das famílias (u0582, u0638).",
+  "Não se pode dizer que a Lei 11.888/2008 esteja implementada: a obra afirma, com base nas entrevistas, que em São Paulo a lei 'não está sendo aplicada' (u0163, p.64).",
+  "Não se pode usar os números da CEF como exatos: a própria obra registra contratos duplicados e incoerências na base, e declara que trabalhou os dados para minimizar os equívocos (u0376).",
+  "Não se pode usar 11,12% e 11,61% como o mesmo indicador de entrega: são percentuais de unidades entregues registrados em pontos diferentes do texto, com bases possivelmente distintas (u0380, p.125; u0767, p.262).",
+  "Não se pode afirmar que as famílias decidiram o partido arquitetônico: as decisões definitivas sobre forma das edificações e técnicas construtivas competem aos assessores técnicos, e a participação se limita à funcionalidade e ao dimensionamento (u0453, u0841).",
+  "Não se pode chamar o MCMV-Entidades de autogestão pura ou de processo à revelia do Estado: a obra mostra dependência estatal no cumprimento de normas para liberação de verbas (u0829).",
+  "Não se pode apresentar a cobrança de 0,5% das famílias como regra do programa: é prática da Fábrica Urbana para se manter, num contexto de contrato sem reajuste (u0389, u0387).",
+  "Não se pode tomar os prazos de cinco a nove anos como típicos do programa a partir deste estudo: são dois casos, e a própria autora diz que seria necessário ampliar a amostra (u0585, u0589, u0836).",
+  "Não se pode apresentar dados de déficit, demanda, PIB da construção civil ou subsídios como produção primária da autora: são dados da PNAD/IBGE, da Fundação João Pinheiro, do CBIC e de Amore, Shimbo e Rufino, citados pela obra (u0030, u0284, u0265, u0336).",
+  "Não se pode classificar esta obra como estudo de ATHIS municipal ou de ATER: o objeto é a assessoria técnica contratada por entidade no âmbito de um programa federal de financiamento habitacional urbano (u0054, u0342).",
+  "Não se pode dizer que a obra mediu qualidade arquitetônica ou satisfação dos moradores: não há avaliação pós-ocupação, apenas relatos de visitas e percepções dos entrevistados (u0501, u0554)."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É obra central para o eixo ATHIS do acervo, ainda que por um ângulo específico: não trata da assistência técnica pública e gratuita municipal da Lei 11.888/2008 como serviço ao cidadão, e sim da assessoria técnica contratada por movimento de moradia dentro de um programa federal de financiamento (MCMV-Entidades). Ao acompanhar passo a passo dois empreendimentos, documenta o que essa prática exige — projeto participativo, viabilização de terreno, aprovações, mediação com construtora e Caixa, trabalho social —, quanto custa, como é remunerada (1,5% a 3% do contrato, sem reajuste), quem a financia na prática (as próprias famílias, com até 10% da renda antes da obra) e por que ela não se dissemina. Serve ao acervo como fonte primária sobre o campo profissional das assessorias técnicas em São Paulo, sobre o funcionamento real do MCMV-Entidades e sobre os entraves que a literatura de ATHIS costuma afirmar em abstrato. É limítrofe em dois pontos: o recorte é um caso (uma assessoria, uma entidade, dois projetos na Zona Leste de São Paulo) e o método é qualitativo, sem medição de resultados habitacionais; os números de escala do programa vêm de fontes secundárias e da base da CEF, com incoerências reconhecidas pela autora."
+ }
 }

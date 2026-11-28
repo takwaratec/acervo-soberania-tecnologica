@@ -18,7 +18,8 @@
    "valor": "289",
    "variavel": "reportagens no banco de dados",
    "unidade_de_medida": "reportagens",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Construí um banco de dados com 289 reportagens publicadas pelos Jornais G1, Correio Braziliense, Metrópoles, Carta Capital, Época, R7 e BBC."
   },
   {
    "claim": "Ceilândia, região administrativa onde o Sol Nascente e o Pôr do Sol se formaram, fica a 25 km do centro de Brasília e foi inaugurada em 27 de março de 1971.",
@@ -27,7 +28,8 @@
    "valor": "25km",
    "variavel": "distância de Ceilândia ao centro de Brasília",
    "unidade_de_medida": "km",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "CAPÍTULO 1 - EXPANSÃO URBANA DE CEILÂNDIA: a constituição do sol nascente e do pôr do sol Todas se parecem muito só que a Cei é diferente Ceilândia é uma região administrativa do Distrito Federal, localizada a 25km do centro de Brasília, inaugurada em 27 de março de 1971."
   },
   {
    "claim": "Entre 1971 e 1975, cerca de 80.000 moradores das vilas removidas do entorno do Plano Piloto foram transferidos para Ceilândia.",
@@ -36,7 +38,8 @@
    "valor": "80.000",
    "variavel": "moradores removidos para Ceilândia",
    "unidade_de_medida": "moradores",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "mais conhecido pelo nome de vila do IAPI, mas também composto pelo Morro do Querosene, Vila Esperança, Vila Bernardo Sayão, Vila Tenório, Placa das Mercede e Vila dos Carroceiros, entre No período entre 1971 e 1975, foram removidos cerca de 80.000 moradores das vilas supracitadas, para a Ceilândia ("
   },
   {
    "claim": "O Setor Q, criado em 1989 ao lado da expansão do Setor O, em Ceilândia, tinha quase três mil lotes.",
@@ -45,7 +48,8 @@
    "valor": "três mil",
    "variavel": "lotes criados no Setor Q",
    "unidade_de_medida": "lotes",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "(...) em 1988 criaram-se novas quadras no Setor N (QNN 35 a 40) e no Setor P Sul (QNP 22 e 24), além do acréscimo do Setor Q ao lado da Expansão do setor O, em 1989, com quase três mil lotes, A expansão urbana de Ceilândia não planejada pelo Estado teve seu auge na década de 2000 com a constituição "
   },
   {
    "claim": "Em 1998, cerca de 180 famílias de carroceiros ocuparam um curral comunitário próximo às quadras QNQ, em Ceilândia, e ali começaram a construir barracos para morar.",
@@ -54,7 +58,8 @@
    "valor": "180",
    "variavel": "famílias de carroceiros ocupantes",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em 1998, cerca de 180 famílias de carroceiros ocuparam um espaço próximo às Quadras QNQ da Ceilândia, onde havia um curral comunitário para que os carroceiros deixassem suas carroças e cavalos."
   },
   {
    "claim": "Até 1998, os chacareiros da área rural de Ceilândia firmavam contratos de arrendamento com prazo de 15 anos, renováveis por igual período.",
@@ -63,7 +68,8 @@
    "valor": "15 anos",
    "variavel": "prazo do contrato de arrendamento",
    "unidade_de_medida": "anos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Decreto 4802 de 06/09/1979 e Até o ano de 1998, os chacareiros firmavam contrato de arrendamento (pessoal, intransferível, precário e oneroso) com a FZDF, com prazo de 15 anos, renováveis por igual período."
   },
   {
    "claim": "Um líder local relata ter registrado cada chácara como um condomínio em cartório, somando 93 condomínios registrados no setor.",
@@ -72,7 +78,8 @@
    "valor": "93",
    "variavel": "condomínios registrados em cartório",
    "unidade_de_medida": "condomínios",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Cada chácara eu registrei um condomínio[...] Hoje, a gente tem aqui dentro registrados 93 condomínios."
   },
   {
    "claim": "Em 2006, o Diagnóstico Preliminar dos Parcelamentos Urbanos Informais do DF contabilizava 523 parcelamentos de terras no Distrito Federal, sendo 379 urbanos e 134 rurais.",
@@ -81,7 +88,8 @@
    "valor": "523",
    "variavel": "parcelamentos de terras no DF em 2006",
    "unidade_de_medida": "parcelamentos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com o Diagnóstico, em 2006, existiam 523 parcelamentos de terras no Distrito Federal, sendo 379 urbanos e 134 rurais."
   },
   {
    "claim": "Entre os parcelamentos urbanos informais classificados por faixa de renda, 191 (60%) eram de baixa renda, 119 (38%) de média renda e 7 (2%) de alta renda.",
@@ -90,7 +98,8 @@
    "valor": "191 (60%)",
    "variavel": "parcelamentos urbanos informais de baixa renda",
    "unidade_de_medida": "parcelamentos",
-   "denominador": "parcelamentos urbanos informais classificados por faixa de renda"
+   "denominador": "parcelamentos urbanos informais classificados por faixa de renda",
+   "denominador_literal": "Em relação a situação dos parcelamentos urbanos informais implantados por faixa de renda70, os parcelamentos de baixa renda eram 191 (60%), parcelamento de média renda 119 (38%) e parcelamentos de alta renda eram 7 ( 2%)."
   },
   {
    "claim": "O Distrito Federal contava, à época do Diagnóstico, com 20 setores habitacionais já criados por lei.",
@@ -99,7 +108,8 @@
    "valor": "20",
    "variavel": "setores habitacionais criados por lei",
    "unidade_de_medida": "setores habitacionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com o Diagnóstico, à época, o Distrito Federal contava com 20 setores habitacionais71 já criados por lei."
   },
   {
    "claim": "O Termo de Ajustamento de Conduta (TAC) 002/2007, assinado em 30 de maio de 2007 entre o GDF e o Ministério Público do DF, tem 56 páginas.",
@@ -108,7 +118,8 @@
    "valor": "56 páginas",
    "variavel": "páginas do TAC 002/2007",
    "unidade_de_medida": "páginas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O TAC 002/2007 contém 56 páginas."
   },
   {
    "claim": "Segundo o Censo Demográfico de 2010, o Sol Nascente tinha 56.483 habitantes — a maior área classificada como aglomerado subnormal do Distrito Federal em população e a segunda do país, atrás da Rocinha (69.161 habitantes).",
@@ -117,7 +128,8 @@
    "valor": "56.483",
    "variavel": "população do Sol Nascente em 2010",
    "unidade_de_medida": "habitantes",
-   "denominador": "população recenseada em 2010"
+   "denominador": "população recenseada em 2010",
+   "denominador_literal": "A população total do Sol Nascente, de acordo com o censo demográfico de 2010, era de 56.483 habitantes."
   },
   {
    "claim": "O Pôr do Sol tinha 7.653 habitantes no Censo de 2010.",
@@ -126,7 +138,8 @@
    "valor": "7.653",
    "variavel": "população do Pôr do Sol em 2010",
    "unidade_de_medida": "habitantes",
-   "denominador": "população recenseada em 2010"
+   "denominador": "população recenseada em 2010",
+   "denominador_literal": "O Pôr do Sol, por sua vez, tinha uma população de 7.653 habitantes."
   },
   {
    "claim": "Reportagem reproduzida pela tese informa que o Sol Nascente tinha 56.483 moradores distribuídos em 15.737 domicílios.",
@@ -135,7 +148,8 @@
    "valor": "15.737",
    "variavel": "domicílios no Sol Nascente (Censo 2010)",
    "unidade_de_medida": "domicílios",
-   "denominador": "moradores do Sol Nascente"
+   "denominador": "moradores do Sol Nascente",
+   "denominador_literal": "Palácio do Planalto - tem 56.483 moradores, em 15.737 domicílios."
   },
   {
    "claim": "A Pesquisa Distrital por Amostra de Domicílios (PDAD) de 2013 estimou 78.912 habitantes e 20.686 domicílios no conjunto Sol Nascente/Pôr do Sol.",
@@ -144,7 +158,8 @@
    "valor": "78.912",
    "variavel": "população urbana estimada do Sol Nascente e Pôr do Sol",
    "unidade_de_medida": "habitantes",
-   "denominador": "domicílios e população pesquisados pela PDAD 2013"
+   "denominador": "domicílios e população pesquisados pela PDAD 2013",
+   "denominador_literal": "Apesar das semelhanças com o Sol Nascente e o Pôr do Sol, o Condomínio Privê não De acordo com a PDAD/2013, a população urbana estimada do Sol Nascente e Pôr do Sol era de 78.912 habitantes, alocadas em 20.686 domicílios (CODEPLAN, 2013)."
   },
   {
    "claim": "Segundo reportagem citada, lotes de até 200 metros quadrados eram vendidos por grileiros no Sol Nascente por um preço médio de R$ 30 mil.",
@@ -153,7 +168,8 @@
    "valor": "R$ 30 mil",
    "variavel": "preço médio do lote",
    "unidade_de_medida": "R$",
-   "denominador": "lote de até 200 m²"
+   "denominador": "lote de até 200 m²",
+   "denominador_literal": "Cada unidade pequena, de até 200 metros quadrados, é vendida por um preço médio de R$ 30 mil (Pinheiro, 2017, s/p)."
   },
   {
    "claim": "As obras de pavimentação do Sol Nascente asfaltaram 243 ruas, somando 304,9 mil m² de vias, e incluíram 25,2 km de redes de drenagem e três bacias de retenção de água.",
@@ -162,7 +178,8 @@
    "valor": "243",
    "variavel": "ruas asfaltadas",
    "unidade_de_medida": "ruas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Imagem 10 - Fotos de rua no Trecho I do Sol Nascente 116 As obras de pavimentação asfaltaram 243 ruas, totalizando 304,9 mil m² de vias asfaltadas."
   },
   {
    "claim": "Em 2021, segundo a PDAD/2021, 56,4% das ruas de acesso principal aos domicílios do Sol Nascente e do Pôr do Sol eram asfaltadas ou pavimentadas, 48,2% tinham calçadas e 38,1% tinham drenagem de água da chuva.",
@@ -171,7 +188,8 @@
    "valor": "56,4%",
    "variavel": "ruas de acesso principal asfaltadas ou pavimentadas",
    "unidade_de_medida": "%",
-   "denominador": "ruas de acesso principal aos domicílios"
+   "denominador": "ruas de acesso principal aos domicílios",
+   "denominador_literal": "De acordo com os dados da PDAD/2021, 56,4% das ruas de acesso principal aos domicílios são asfaltadas/ pavimentadas, 48,2% das ruas possuem calçadas e 38,1% drenagem de água da chuva (CODEPLAN, 2022)."
   },
   {
    "claim": "Ainda em 2021, apenas 8,5% dos domicílios do Sol Nascente e do Pôr do Sol tinham lote regularizado com escritura registrada em cartório.",
@@ -180,7 +198,8 @@
    "valor": "8,5%",
    "variavel": "domicílios com lote regularizado",
    "unidade_de_medida": "%",
-   "denominador": "domicílios do Sol Nascente e do Pôr do Sol (PDAD 2021)"
+   "denominador": "domicílios do Sol Nascente e do Pôr do Sol (PDAD 2021)",
+   "denominador_literal": "Em termos de titulação dos moradores, apenas 8,5% do total dos domicílios do Sol Nascente e do Pôr do Sol possuem lote regularizado, isto é, com escritura registrada em cartório (CODEPLAN, 2022)."
   },
   {
    "claim": "A Lei Complementar nº 330/2000, que criou o Núcleo Habitacional Parque Sol Nascente, foi aprovada em primeiro e segundo turno por unanimidade, com 15 votos favoráveis.",
@@ -189,7 +208,8 @@
    "valor": "15",
    "variavel": "votos favoráveis na aprovação da LC 330/2000",
    "unidade_de_medida": "votos",
-   "denominador": "votação em primeiro e segundo turno"
+   "denominador": "votação em primeiro e segundo turno",
+   "denominador_literal": "Apesar das mudanças propostas no substitutivo, a votação do projeto de lei ocorreu sem discussão, aprovada na votação em primeiro e segundo turno por unanimidade dos presentes, com 15 votos favoráveis122, sancionada pelo então Governador O Governo do Distrito Federal, ainda sob responsabilidade de J"
   },
   {
    "claim": "Os dois dias da primeira fase de remoções no Condomínio Nova Jerusalém, em fevereiro de 2015, terminaram com 82 casas derrubadas e quatro moradores detidos.",
@@ -198,7 +218,8 @@
    "valor": "82",
    "variavel": "casas derrubadas",
    "unidade_de_medida": "casas",
-   "denominador": "dois dias de operação"
+   "denominador": "dois dias de operação",
+   "denominador_literal": "Os dois dias de operações terminaram com um saldo de 82 casas derrubadas."
   },
   {
    "claim": "Um levantamento da Agefis uma semana antes das remoções contabilizou 363 casas no Condomínio Nova Jerusalém, das quais 121 estavam desocupadas.",
@@ -207,7 +228,8 @@
    "valor": "363",
    "variavel": "casas contabilizadas em levantamento",
    "unidade_de_medida": "casas",
-   "denominador": "Condomínio Nova Jerusalém"
+   "denominador": "Condomínio Nova Jerusalém",
+   "denominador_literal": "Um dos indícios apresentados pelo GDF era um levantamento realizado pela Agefis uma semana antes das remoções, no qual contabilizou 363 casas."
   },
   {
    "claim": "Para retomar as remoções em março de 2015, o GDF mobilizou 544 policiais militares, 25 agentes da Secretaria de Ordem Pública e Social e 45 policiais civis.",
@@ -216,7 +238,8 @@
    "valor": "544",
    "variavel": "policiais militares mobilizados",
    "unidade_de_medida": "policiais militares",
-   "denominador": "efetivo da operação de remoções"
+   "denominador": "efetivo da operação de remoções",
+   "denominador_literal": "O GDF mobilizou um forte aparato repressivo (544 policiais militares, 25 agentes da Secretaria de Ordem Pública e Social e 45 policiais civis da Delegacia do Meio Ambiente) para garantir que as remoções acontecessem."
   },
   {
    "claim": "As remoções previstas para a construção da avenida de contorno do Trecho I atingiriam aproximadamente 300 pessoas, segundo assessor da CODHAB.",
@@ -225,7 +248,8 @@
    "valor": "300",
    "variavel": "pessoas atingidas pelas remoções da avenida de contorno",
    "unidade_de_medida": "pessoas",
-   "denominador": "ocupantes das chácaras 51, 51A, 127, 127A e 157"
+   "denominador": "ocupantes das chácaras 51, 51A, 127, 127A e 157",
+   "denominador_literal": "Com o lapso temporal entre o início dos estudos (2008) e a publicação do projeto (2012), as chácaras já tinham sido alvo de parcelamentos de modo que as remoções atingiriam aproximadamente 300 pessoas, como informado pelo assessor da CODHAB, à época."
   },
   {
    "claim": "No Trecho III do Sol Nascente, em 2019, estavam concluídos 71,49% das obras de drenagem e apenas 6,8% das obras de pavimentação previstas no projeto urbanístico.",
@@ -234,7 +258,8 @@
    "valor": "71,49%",
    "variavel": "obras de drenagem concluídas",
    "unidade_de_medida": "%",
-   "denominador": "obras de drenagem previstas no projeto do Trecho III"
+   "denominador": "obras de drenagem previstas no projeto do Trecho III",
+   "denominador_literal": "Em setembro de 2019, as obras do Trecho II do Sol Nascente foram interrompidas, pois uma das empresas responsáveis pela execução das obras entrou em À época, tinham sido concluídas 71,49% das obras de serviço de drenagem e apenas 6,8% das obras de pavimentação, previstas no projeto urbanístico do Tr"
   },
   {
    "claim": "A legislação distrital exige população mínima de 20.000 habitantes para a criação de uma região administrativa.",
@@ -243,7 +268,8 @@
    "valor": "20.000",
    "variavel": "população mínima exigida para criar uma região administrativa",
    "unidade_de_medida": "habitantes",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em primeiro lugar, a região administrativa a ser criada precisa ter uma população mínima de 20.000 habitantes."
   },
   {
    "claim": "A renda per capita do Sol Nascente/Pôr do Sol caiu de R$ 695,07 em 2015 para R$ 642,13 em 2018, enquanto em Ceilândia passou de R$ 1.108,49 para R$ 1.090,90 no mesmo período.",
@@ -252,7 +278,8 @@
    "valor": "R$642,13",
    "variavel": "renda per capita em 2018 no Sol Nascente/Pôr do Sol",
    "unidade_de_medida": "R$",
-   "denominador": "renda real per capita (PDAD, dados preliminares)"
+   "denominador": "renda real per capita (PDAD, dados preliminares)",
+   "denominador_literal": "Ceilândia registrou renda per capita de R$1.108,49 em 2015 e de R$1.090,90 em 2018 e Sol Nascente/Pôr do Sol apresentou renda per capita de R$695,07 em 2015 e R$642,13 em 2018."
   },
   {
    "claim": "Segundo a nota técnica da Codeplan, 97,04% dos domicílios de Ceilândia tinham esgoto, contra 52,02% no Sol Nascente/Pôr do Sol.",
@@ -261,7 +288,8 @@
    "valor": "52,02%",
    "variavel": "domicílios com acesso a esgoto no Sol Nascente/Pôr do Sol",
    "unidade_de_medida": "%",
-   "denominador": "domicílios do Sol Nascente/Pôr do Sol"
+   "denominador": "domicílios do Sol Nascente/Pôr do Sol",
+   "denominador_literal": "Ceilândia com 97,04% dos domicílios cobertos com esgoto, enquanto Sol Nascente/Pôr do Sol 52,02%."
   },
   {
    "claim": "Na audiência pública de 09 de março de 2019 sobre a criação da região administrativa, 38 pessoas fizeram uso da palavra.",
@@ -270,7 +298,8 @@
    "valor": "Trinta e oito",
    "variavel": "pessoas que falaram na audiência pública",
    "unidade_de_medida": "pessoas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Trinta e oito pessoas178 falaram."
   },
   {
    "claim": "Segundo a PDAD/2021, 91,5% dos lotes do Sol Nascente e do Pôr do Sol não estavam regularizados no período analisado.",
@@ -279,7 +308,8 @@
    "valor": "91,5%",
    "variavel": "lotes não regularizados",
    "unidade_de_medida": "%",
-   "denominador": "lotes da região (PDAD 2021)"
+   "denominador": "lotes da região (PDAD 2021)",
+   "denominador_literal": "A regularização especificamente dos lotes avançara pouco, de modo que 91,5% dos lotes na referida região, de acordo com a PDAD/2021, não estavam regularizados no período analisado (CODEPLAN, 2022)."
   }
  ],
  "achados_qualitativos": [

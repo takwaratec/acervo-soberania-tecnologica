@@ -1,0 +1,3 @@
+{"unidade_id": "costa-2026-assistencia-tecnica:u0011", "pagina": 13, "tipo": "CONTAGEM", "variavel": "déficit habitacional brasileiro", "unidade_de_medida": "domicílios", "denominador": null, "decisao": "ACEITA", "motivo": ""}
+{"unidade_id": "costa-2026-assistencia-tecnica:u0098", "pagina": 42, "tipo": "CONTAGEM", "variavel": "instituições analisadas", "unidade_de_medida": "instituições", "denominador": null, "decisao": "ACEITA", "motivo": ""}
+{"unidade_id": "costa-2026-assistencia-tecnica:u0120", "pagina": 51, "tipo": "NAO_MEDIDA", "variavel": null, "unidade_de_medida": null, "denominador": null, "decisao": "EXCLUIDA", "motivo": "percentual em URL codificada — não mede grandeza no texto"}

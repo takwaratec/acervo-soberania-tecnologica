@@ -1,314 +1,336 @@
 {
-  "obra": "falcao-2020-assistencia-tecnica",
-  "titulo": "A promoção da assistência técnica para habitação de interesse social (lei 11.888/2008) e o campo da arquitetura Norte Fluminense",
-  "autoria": "Falcão, Jéssica Queiroz da Silva",
-  "ano": 2020,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Desenvolvimento Regional, Ambiente e Políticas Públicas (PPGDAP), Universidade Federal Fluminense (UFF) — campus Instituto de Ciências da Sociedade e Desenvolvimento Regional, Campos dos Goytacazes",
-  "doi_ou_url": null,
-  "tese": "A ATHIS (assistência técnica pública e gratuita para habitação de interesse social, criada pela Lei 11.888/2008) é menos uma política habitacional em execução do que uma disputa interna do campo dos arquitetos e urbanistas, que a acionam para ampliar mercado de trabalho e prestígio profissional sem conseguir implantá-la nos municípios estudados.",
-  "objetivo": "Compreender como ocorrem a promoção e as experiências da ATHIS em Campos dos Goytacazes e Rio das Ostras, no Norte Fluminense, e por que a lei, aprovada em âmbito nacional, não se generaliza na escala municipal.",
-  "metodo": "Combina pesquisa documental (a Lei 11.888/2008 e o seu processo de aprovação, planos diretores, documentos institucionais, currículos e indicadores do MEC) e revisão bibliográfica de 17 trabalhos sobre ATHIS com entrevistas semiestruturadas, realizadas por videoconferência durante a pandemia de COVID-19, com coordenadores e docentes das três graduações de arquitetura de Campos, com dirigentes da associação de arquitetos e engenheiros de Rio das Ostras e com gestores municipais de habitação dos dois municípios. A análise usa as noções de campo e capital simbólico de Bourdieu e de classe de Weber.",
-  "corpus_da_obra": "Dois municípios do Norte Fluminense (Campos dos Goytacazes e Rio das Ostras); as três graduações de arquitetura e urbanismo de Campos (UNIFLU, ISECENSA e IFF); 17 trabalhos acadêmicos sobre ATHIS (6 artigos e 11 dissertações); legislação urbanística e habitacional (Lei 11.888/2008, Lei 11.124/2005, Estatuto da Cidade); entrevistas com agentes de entidades profissionais, da academia e do poder público local.",
-  "achados_quantitativos": [
-    {
-      "claim": "Até 2020, apenas 122 cidades, em 16 estados e no Distrito Federal, tinham sido beneficiadas com repasses do governo federal para ATHIS.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0018",
-      "pagina": 17,
-      "valor": "122",
-      "variavel": "cidades beneficiadas com repasses federais de ATHIS",
-      "unidade_de_medida": "cidades",
-      "denominador": null
-    },
-    {
-      "claim": "O investimento federal total em ATHIS foi de R$ 27,9 milhões, e o último contrato de repasse foi assinado em 2010.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0018",
-      "pagina": 17,
-      "valor": "27,9",
-      "variavel": "recursos federais investidos em ATHIS",
-      "unidade_de_medida": "milhões de reais",
-      "denominador": null
-    },
-    {
-      "claim": "Menos de 50 das 5.570 prefeituras brasileiras tinham alguma iniciativa no tema da ATHIS.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0177",
-      "pagina": 65,
-      "valor": "50",
-      "variavel": "prefeituras com alguma iniciativa em ATHIS",
-      "unidade_de_medida": "prefeituras",
-      "denominador": "5.570 prefeituras brasileiras"
-    },
-    {
-      "claim": "A busca bibliográfica localizou 17 trabalhos sobre ATHIS: seis artigos científicos e onze dissertações de mestrado, nenhuma tese de doutorado.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0132",
-      "pagina": 56,
-      "valor": "17",
-      "variavel": "trabalhos acadêmicos sobre ATHIS",
-      "unidade_de_medida": "trabalhos",
-      "denominador": null
-    },
-    {
-      "claim": "Dos 17 trabalhos analisados, 15 foram produzidos depois da promulgação da Lei de 2008.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0154",
-      "pagina": 58,
-      "valor": "15",
-      "variavel": "trabalhos posteriores à promulgação da Lei da ATHIS",
-      "unidade_de_medida": "trabalhos",
-      "denominador": "17 trabalhos analisados"
-    },
-    {
-      "claim": "Os trabalhos se referiam a apenas nove das 27 unidades federativas, com 11 na região Sudeste e nenhum na região Norte.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0154",
-      "pagina": 58,
-      "valor": "nove",
-      "variavel": "unidades federativas com trabalhos sobre ATHIS",
-      "unidade_de_medida": "unidades federativas",
-      "denominador": "27 unidades federativas do país"
-    },
-    {
-      "claim": "Quatorze dos 17 trabalhos vinham de instituições públicas (13 universidades federais e uma estadual) e três de instituições privadas.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0156",
-      "pagina": 59,
-      "valor": "14",
-      "variavel": "trabalhos originados em instituições públicas",
-      "unidade_de_medida": "trabalhos",
-      "denominador": "17 trabalhos analisados"
-    },
-    {
-      "claim": "No curso da UNIFLU, a disciplina que trata de habitação de interesse social é Projeto VII, com 160 horas, ofertada no 9º período.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0205",
-      "pagina": 76,
-      "valor": "160h",
-      "variavel": "carga horária da disciplina Projeto VII",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "O curso de arquitetura e urbanismo do IFF, único público de Campos, tem carga horária mínima de 5.812 horas e 40 vagas anuais autorizadas.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0214",
-      "pagina": 79,
-      "valor": "5.812",
-      "variavel": "carga horária mínima do curso de arquitetura do IFF",
-      "unidade_de_medida": "horas",
-      "denominador": null
-    },
-    {
-      "claim": "O gestor da Diretoria de Estudos Habitacionais e Urbanísticos de Campos estimava o déficit habitacional quantitativo do município em cerca de 12, 13 mil pessoas, considerando o déficit qualitativo mais preocupante.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0265",
-      "pagina": 95,
-      "valor": "12, 13 mil",
-      "variavel": "pessoas em déficit habitacional quantitativo em Campos",
-      "unidade_de_medida": "pessoas",
-      "denominador": null
-    },
-    {
-      "claim": "Havia 113 arquitetos registrados como atuantes em Rio das Ostras e 679 em Campos dos Goytacazes, em setembro de 2020.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0300",
-      "pagina": 105,
-      "valor": "113",
-      "variavel": "arquitetos registrados como atuantes em Rio das Ostras",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "Campos dos Goytacazes tinha 679 arquitetos registrados como atuantes no município, em setembro de 2020.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0300",
-      "pagina": 105,
-      "valor": "679",
-      "variavel": "arquitetos registrados como atuantes em Campos dos Goytacazes",
-      "unidade_de_medida": "profissionais",
-      "denominador": null
-    },
-    {
-      "claim": "Dos alunos do curso de arquitetura e urbanismo do IFF, 99% vêm da região Norte Fluminense.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0421",
-      "pagina": 137,
-      "valor": "99%",
-      "variavel": "alunos do curso oriundos da região Norte Fluminense",
-      "unidade_de_medida": "%",
-      "denominador": "alunos do curso do IFF"
-    },
-    {
-      "claim": "O núcleo de habitação do ISECENSA mapeava 52 comunidades favelizadas de Campos, número que depois caiu para 49 por incorporação de uma comunidade em outra.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0439",
-      "pagina": 143,
-      "valor": "52",
-      "variavel": "comunidades favelizadas mapeadas em Campos",
-      "unidade_de_medida": "comunidades",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto de conjunto habitacional da prefeitura para a Tapera previa 400 casas com área de recreação e verde, enquanto outro setor da prefeitura previa 724 casas no mesmo terreno.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0464",
-      "pagina": 150,
-      "valor": "400",
-      "variavel": "casas previstas no projeto municipal com equipamentos urbanos",
-      "unidade_de_medida": "casas",
-      "denominador": "724 casas previstas pelo projeto alternativo da prefeitura"
-    },
-    {
-      "claim": "A calçada mínima exigida em Campos é de 2 metros, mas os conjuntos habitacionais analisados tinham 1,5 metro.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0470",
-      "pagina": 151,
-      "valor": "2 metros",
-      "variavel": "largura mínima de calçada na legislação municipal de Campos",
-      "unidade_de_medida": "metros",
-      "denominador": null
-    },
-    {
-      "claim": "A proposta habitacional em elaboração pela prefeitura de Campos previa casa de 50 m² pronta em 5 dias, para ser financiada já com a obra concluída.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0504",
-      "pagina": 160,
-      "valor": "5 dias",
-      "variavel": "prazo de execução de uma casa de 50 m²",
-      "unidade_de_medida": "dias",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo o entrevistado da prefeitura de Campos, a Lei 11.124/2005 prevê 2% do orçamento da União e 1% dos estados e municípios para habitação de interesse social, destinação que não vem sendo praticada.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0513",
-      "pagina": 163,
-      "valor": "2%",
-      "variavel": "orçamento da União previsto para habitação de interesse social",
-      "unidade_de_medida": "%",
-      "denominador": "orçamento federal"
-    },
-    {
-      "claim": "Um empreendimento do Programa Minha Casa Minha Vida em Rio das Ostras tinha 480 unidades habitacionais, com 16 apartamentos por bloco.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0525",
-      "pagina": 168,
-      "valor": "480",
-      "variavel": "unidades habitacionais do empreendimento do Minha Casa Minha Vida",
-      "unidade_de_medida": "unidades habitacionais",
-      "denominador": null
-    },
-    {
-      "claim": "O déficit habitacional de Rio das Ostras era de 4.537 domicílios, somando 2.034 habitações precárias, 372 de coabitação, 105 de ônus excessivo de aluguel e 127 de adensamento; a gestora considerava o número defasado.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0529",
-      "pagina": 169,
-      "valor": "4.537",
-      "variavel": "déficit habitacional total de Rio das Ostras",
-      "unidade_de_medida": "domicílios",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo pesquisa do CAU de 2015 citada por um entrevistado, 80% dos brasileiros nunca utilizaram a arquitetura, o que corresponde ao mercado não atendido pela profissão.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0433",
-      "pagina": 141,
-      "valor": "80%",
-      "variavel": "brasileiros que nunca usaram serviços de arquitetura",
-      "unidade_de_medida": "%",
-      "denominador": "população brasileira"
-    },
-    {
-      "claim": "A prática profissional de arquitetura se concentra em apenas 15% da população, segundo pesquisa do Datafolha encomendada pelo CAU/BR em 2015.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0019",
-      "pagina": 18,
-      "valor": "15%",
-      "variavel": "população atendida por arquitetos",
-      "unidade_de_medida": "%",
-      "denominador": "população brasileira"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A obra declara que seu recorte não é o direito à habitação de qualidade nem a ATHIS como meio de conquistá-lo, mas sim entender por que a ATHIS se torna ou não opção de atuação prática para arquitetos e urbanistas.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0017",
-      "pagina": 17
-    },
-    {
-      "claim": "A autora conclui que a disputa em torno da ATHIS é sobretudo profissional: a lei foi conquistada, mas ainda não produziu o efeito desejado de tornar a habitação de interesse social uma área de atuação legal e rentável.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0124",
-      "pagina": 53
-    },
-    {
-      "claim": "No UNIFLU, a ementa de Projeto VII, única disciplina que trata de habitação de interesse social, não cita a ATHIS e não define qual política ou programa habitacional orienta o projeto nem se há métodos participativos.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0205",
-      "pagina": 76
-    },
-    {
-      "claim": "Os docentes entrevistados usam a ATHIS como prática de projeto voltada à intervenção em edificações e entornos já ocupados, abandonando a lógica de remoção e de grandes conjuntos habitacionais em áreas distantes.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0240",
-      "pagina": 87
-    },
-    {
-      "claim": "A preparação oferecida pelos cursos locais para o mercado habitacional popular segue a matriz generalista da formação em arquitetura e urbanismo, sem enfoque específico em ATHIS.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0252",
-      "pagina": 91
-    },
-    {
-      "claim": "A implantação da ATHIS em Rio das Ostras foi interrompida por razões burocráticas: a lei nasceu na Câmara de Vereadores, quando deveria vir do Executivo por envolver recursos, e o processo foi anulado; o ano eleitoral desaconselhava reiniciá-lo.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0280",
-      "pagina": 101
-    },
-    {
-      "claim": "O Fundo Municipal de Habitação de Rio das Ostras não tem recursos próprios nem lei municipal que obrigue a destinação de verbas, e depende de repasses federais e de equipe que não possui.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0288",
-      "pagina": 102
-    },
-    {
-      "claim": "O Fundo de Habitação de Rio das Ostras não tinha arquiteto nem engenheiro em seu quadro, e a equipe de arquitetura da prefeitura não visitava a comunidade antes de elaborar o projeto.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0293",
-      "pagina": 103
-    },
-    {
-      "claim": "A autora atribui a interrupção da ATHIS em Rio das Ostras à falta de conhecimento dos caminhos burocráticos de criação da lei municipal, por desconhecimento dos agentes ou por comunicação deficiente entre entidade e setor público.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0296",
-      "pagina": 104
-    },
-    {
-      "claim": "Os dois municípios tratam a ATHIS de formas distintas: em Campos ela não é política de Estado, mas fruto da aproximação entre o poder público e uma instituição de ensino; em Rio das Ostras parte da associação de arquitetos, que apesar de menor e mais nova se mostra mais atuante.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0298",
-      "pagina": 104
-    },
-    {
-      "claim": "Apesar de ser polo de formação em arquitetura e o maior município do interior do estado, Campos dos Goytacazes não exerce influência suficiente na pauta da ATHIS que pudesse ser detectada pela pesquisa.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0303",
-      "pagina": 106
-    },
-    {
-      "claim": "A ATHIS não foi pauta planejada e aplicada pelos agentes municipais; em Campos ela serviu de base para uma proposta de política habitacional do agente da academia contratado, sem proposta de implantar a Lei 11.888/2008, e sem garantia de continuidade após a eleição.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0305",
-      "pagina": 107
-    },
-    {
-      "claim": "A coordenadora do curso do UNIFLU reconhece que, embora se trate de demandas sociais, apenas uma disciplina do curso trata de habitação popular, o que considera uma falha da maioria dos cursos.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0381",
-      "pagina": 125
-    },
-    {
-      "claim": "No IFF, a disciplina de habitação de interesse social foi fundida com Urbanismo III e virou projeto integrado de 8 tempos; a mudança foi motivada pela interdisciplinaridade, não pela ATHIS ou pela Lei.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0429",
-      "pagina": 140
-    },
-    {
-      "claim": "A habitação de interesse social não é vista como mercado rentável: os beneficiários não podem pagar honorários e os governos raramente têm programas que os paguem, de modo que a área não oferece capital financeiro nem simbólico suficientes para ser disputada.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0159",
-      "pagina": 62
-    },
-    {
-      "claim": "A autora adverte que a classe dos arquitetos, urbanistas e engenheiros não é um grupo sólido de interesses comuns e que a ATHIS não é pauta unânime dentro dela.",
-      "unidade_id": "falcao-2020-assistencia-tecnica:u0185",
-      "pagina": 67
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "O recorte não é o direito à moradia nem os efeitos da ATHIS sobre a qualidade das habitações, mas as disputas do campo profissional (u0017).",
-    "O estudo cobre dois municípios do Norte Fluminense e não permite generalizar os resultados para o conjunto dos municípios brasileiros (u0301, u0303).",
-    "As entrevistas ocorreram durante a pandemia de COVID-19, por videoconferência, e um dos docentes da disciplina não pôde ser entrevistado por conflito de agenda (u0025, u0239).",
-    "Não existem dados sistematizados sobre os egressos dos cursos de arquitetura de Campos, o que limita a análise sobre absorção profissional (u0306).",
-    "O déficit habitacional de Campos ainda estava sendo fechado pelo setor responsável no momento da entrevista (u0265); o de Rio das Ostras era o único dado do IBGE, considerado defasado pela gestora (u0528)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Que 'a ATHIS não funciona no Brasil': a obra mede adesão federal e municipal baixa, não avalia resultados ou qualidade das habitações produzidas sob a lei.",
-    "Que a baixa implantação da ATHIS se deve à falta de demanda popular: a obra atribui o problema a interesses, burocracia e desorganização dos agentes, e registra que 80% dos brasileiros nunca usaram serviços de arquitetura.",
-    "Que partidos específicos (PV em Rio das Ostras, Cidadania em Campos) explicam o avanço ou a interrupção da pauta: a autora declara não ter encontrado indício dessa influência.",
-    "Que a interrupção em Rio das Ostras prova que associações profissionais são ineficazes: a obra mostra o oposto, que a associação foi o agente mais atuante, e atribui a falha ao trâmite burocrático.",
-    "Que o modelo de 'bairros sociais' proposto em Campos é uma política pública implantada: a própria obra o descreve como esboço em elaboração, sem lei que garanta continuidade.",
-    "Generalizar os números de Campos e Rio das Ostras (déficit, arquitetos registrados, cursos) para o país ou para o Norte Fluminense como um todo."
-  ],
-  "pertinencia": {
-    "escopo": "ATHIS",
-    "justificativa": "A obra tem a ATHIS como objeto central: reconstrói a luta pela Lei 11.888/2008, analisa sua arquitetura institucional e examina duas tentativas municipais de implantação, além de documentar como três cursos de arquitetura tratam habitação de interesse social. Entra no acervo como referência sobre a não implantação da ATHIS e sobre a relação entre formação profissional e política habitacional, e não como estudo de produção habitacional ou de reassentamento."
+ "obra": "falcao-2020-assistencia-tecnica",
+ "titulo": "A promoção da assistência técnica para habitação de interesse social (lei 11.888/2008) e o campo da arquitetura Norte Fluminense",
+ "autoria": "Falcão, Jéssica Queiroz da Silva",
+ "ano": 2020,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Desenvolvimento Regional, Ambiente e Políticas Públicas (PPGDAP), Universidade Federal Fluminense (UFF) — campus Instituto de Ciências da Sociedade e Desenvolvimento Regional, Campos dos Goytacazes",
+ "doi_ou_url": null,
+ "tese": "A ATHIS (assistência técnica pública e gratuita para habitação de interesse social, criada pela Lei 11.888/2008) é menos uma política habitacional em execução do que uma disputa interna do campo dos arquitetos e urbanistas, que a acionam para ampliar mercado de trabalho e prestígio profissional sem conseguir implantá-la nos municípios estudados.",
+ "objetivo": "Compreender como ocorrem a promoção e as experiências da ATHIS em Campos dos Goytacazes e Rio das Ostras, no Norte Fluminense, e por que a lei, aprovada em âmbito nacional, não se generaliza na escala municipal.",
+ "metodo": "Combina pesquisa documental (a Lei 11.888/2008 e o seu processo de aprovação, planos diretores, documentos institucionais, currículos e indicadores do MEC) e revisão bibliográfica de 17 trabalhos sobre ATHIS com entrevistas semiestruturadas, realizadas por videoconferência durante a pandemia de COVID-19, com coordenadores e docentes das três graduações de arquitetura de Campos, com dirigentes da associação de arquitetos e engenheiros de Rio das Ostras e com gestores municipais de habitação dos dois municípios. A análise usa as noções de campo e capital simbólico de Bourdieu e de classe de Weber.",
+ "corpus_da_obra": "Dois municípios do Norte Fluminense (Campos dos Goytacazes e Rio das Ostras); as três graduações de arquitetura e urbanismo de Campos (UNIFLU, ISECENSA e IFF); 17 trabalhos acadêmicos sobre ATHIS (6 artigos e 11 dissertações); legislação urbanística e habitacional (Lei 11.888/2008, Lei 11.124/2005, Estatuto da Cidade); entrevistas com agentes de entidades profissionais, da academia e do poder público local.",
+ "achados_quantitativos": [
+  {
+   "claim": "Até 2020, apenas 122 cidades, em 16 estados e no Distrito Federal, tinham sido beneficiadas com repasses do governo federal para ATHIS.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0018",
+   "pagina": 17,
+   "valor": "122",
+   "variavel": "cidades beneficiadas com repasses federais de ATHIS",
+   "unidade_de_medida": "cidades",
+   "denominador": null,
+   "denominador_literal": "Desde então, apenas 122 cidades em 16 estados e no Distrito Federal foram beneficiadas com repasses do governo federal."
+  },
+  {
+   "claim": "O investimento federal total em ATHIS foi de R$ 27,9 milhões, e o último contrato de repasse foi assinado em 2010.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0018",
+   "pagina": 17,
+   "valor": "27,9",
+   "variavel": "recursos federais investidos em ATHIS",
+   "unidade_de_medida": "milhões de reais",
+   "denominador": null,
+   "denominador_literal": "Ao todo, foram investidos R$ 27,9 milhões e o último contrato assinado para transferência de recursos foi em 2010."
+  },
+  {
+   "claim": "Menos de 50 das 5.570 prefeituras brasileiras tinham alguma iniciativa no tema da ATHIS.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0177",
+   "pagina": 65,
+   "valor": "50",
+   "variavel": "prefeituras com alguma iniciativa em ATHIS",
+   "unidade_de_medida": "prefeituras",
+   "denominador": "5.570 prefeituras brasileiras",
+   "denominador_literal": "Por sua vez, os governos municipais alegam falta de recursos para implementarem a Lei, sendo catalogadas menos de 50 das 5.570 prefeituras com alguma iniciativa no tema."
+  },
+  {
+   "claim": "A busca bibliográfica localizou 17 trabalhos sobre ATHIS: seis artigos científicos e onze dissertações de mestrado, nenhuma tese de doutorado.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0132",
+   "pagina": 56,
+   "valor": "17",
+   "variavel": "trabalhos acadêmicos sobre ATHIS",
+   "unidade_de_medida": "trabalhos",
+   "denominador": null,
+   "denominador_literal": "Como resultado, foram encontrados 17 trabalhos, sendo eles seis artigos científicos e onze dissertações de mestrado, não sendo encontrada nenhuma tese de doutorado sobre o tema, apenas um artigo científico de uma Analisar o estado da arte da pesquisa científica sobre ATHIS, analisando as pesquisas p"
+  },
+  {
+   "claim": "Dos 17 trabalhos analisados, 15 foram produzidos depois da promulgação da Lei de 2008.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0154",
+   "pagina": 58,
+   "valor": "15",
+   "variavel": "trabalhos posteriores à promulgação da Lei da ATHIS",
+   "unidade_de_medida": "trabalhos",
+   "denominador": "17 trabalhos analisados",
+   "denominador_literal": "De acordo com o quadro 3, dos 17 trabalhos analisados, 15 foram desenvolvidos após a promulgação da Lei da ATHIS (2008), sendo 2019 o ano com maior número de trabalhos Quanto à regionalidade dos trabalhos encontrados, o gráfico 1 mostra que das 27 unidades federativas do país, encontramos trabalhos "
+  },
+  {
+   "claim": "Os trabalhos se referiam a apenas nove das 27 unidades federativas, com 11 na região Sudeste e nenhum na região Norte.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0154",
+   "pagina": 58,
+   "valor": "nove",
+   "variavel": "unidades federativas com trabalhos sobre ATHIS",
+   "unidade_de_medida": "unidades federativas",
+   "denominador": "27 unidades federativas do país",
+   "denominador_literal": "De acordo com o quadro 3, dos 17 trabalhos analisados, 15 foram desenvolvidos após a promulgação da Lei da ATHIS (2008), sendo 2019 o ano com maior número de trabalhos Quanto à regionalidade dos trabalhos encontrados, o gráfico 1 mostra que das 27 unidades federativas do país, encontramos trabalhos "
+  },
+  {
+   "claim": "Quatorze dos 17 trabalhos vinham de instituições públicas (13 universidades federais e uma estadual) e três de instituições privadas.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0156",
+   "pagina": 59,
+   "valor": "14",
+   "variavel": "trabalhos originados em instituições públicas",
+   "unidade_de_medida": "trabalhos",
+   "denominador": "17 trabalhos analisados",
+   "denominador_literal": "Quanto aos cursos de pós-graduação que formaram os pesquisadores dos trabalhos analisados, três são privadas e 14 são públicas, sendo das públicas, 13 universidades federais e uma estadual."
+  },
+  {
+   "claim": "No curso da UNIFLU, a disciplina que trata de habitação de interesse social é Projeto VII, com 160 horas, ofertada no 9º período.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0205",
+   "pagina": 76,
+   "valor": "160h",
+   "variavel": "carga horária da disciplina Projeto VII",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "Como em um dos professores não encontrarmos vínculos profissionais com instituições ou empresas, Dentro do curso, a disciplina que contempla a temática da habitação de interesse social, é a Projeto VII, com carga horária de 160h ofertada no 9º período."
+  },
+  {
+   "claim": "O curso de arquitetura e urbanismo do IFF, único público de Campos, tem carga horária mínima de 5.812 horas e 40 vagas anuais autorizadas.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0214",
+   "pagina": 79,
+   "valor": "5.812",
+   "variavel": "carga horária mínima do curso de arquitetura do IFF",
+   "unidade_de_medida": "horas",
+   "denominador": null,
+   "denominador_literal": "É um curso gratuito, com carga horária mínima de 5.812 horas, tendo 40 vagas anuais autorizadas."
+  },
+  {
+   "claim": "O gestor da Diretoria de Estudos Habitacionais e Urbanísticos de Campos estimava o déficit habitacional quantitativo do município em cerca de 12, 13 mil pessoas, considerando o déficit qualitativo mais preocupante.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0265",
+   "pagina": 95,
+   "valor": "12, 13 mil",
+   "variavel": "pessoas em déficit habitacional quantitativo em Campos",
+   "unidade_de_medida": "pessoas",
+   "denominador": null,
+   "denominador_literal": "Já para responder a sua avaliação do déficit habitacional quantitativo e qualitativo no Município, ele diz que esse quadro ainda estava sendo fechado, porém já era possível dizer que o déficit quantitativo local não é tão expressivo e é cerca de 12, 13 mil pessoas, porém o qualitativo é mais preocup"
+  },
+  {
+   "claim": "Havia 113 arquitetos registrados como atuantes em Rio das Ostras e 679 em Campos dos Goytacazes, em setembro de 2020.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0300",
+   "pagina": 105,
+   "valor": "113",
+   "variavel": "arquitetos registrados como atuantes em Rio das Ostras",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "Porém, no resultado do Elaborado pela autora, não obtivemos nenhum indício de influência específica da ação política desses partidos na pauta da ATHIS para afirmar que as ações tomadas ou não em prol da Lei converge aos seus ideais 60 Após pesquisa no portal do CAU, na seção “ache um arquiteto e urb"
+  },
+  {
+   "claim": "Campos dos Goytacazes tinha 679 arquitetos registrados como atuantes no município, em setembro de 2020.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0300",
+   "pagina": 105,
+   "valor": "679",
+   "variavel": "arquitetos registrados como atuantes em Campos dos Goytacazes",
+   "unidade_de_medida": "profissionais",
+   "denominador": null,
+   "denominador_literal": "Porém, no resultado do Elaborado pela autora, não obtivemos nenhum indício de influência específica da ação política desses partidos na pauta da ATHIS para afirmar que as ações tomadas ou não em prol da Lei converge aos seus ideais 60 Após pesquisa no portal do CAU, na seção “ache um arquiteto e urb"
+  },
+  {
+   "claim": "Dos alunos do curso de arquitetura e urbanismo do IFF, 99% vêm da região Norte Fluminense.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0421",
+   "pagina": 137,
+   "valor": "99%",
+   "variavel": "alunos do curso oriundos da região Norte Fluminense",
+   "unidade_de_medida": "%",
+   "denominador": "alunos do curso do IFF",
+   "denominador_literal": "CCAU-3: 99% é da região Norte Fluminense, um ou outro vem de fora do Estado."
+  },
+  {
+   "claim": "O núcleo de habitação do ISECENSA mapeava 52 comunidades favelizadas de Campos, número que depois caiu para 49 por incorporação de uma comunidade em outra.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0439",
+   "pagina": 143,
+   "valor": "52",
+   "variavel": "comunidades favelizadas mapeadas em Campos",
+   "unidade_de_medida": "comunidades",
+   "denominador": null,
+   "denominador_literal": "No início, elas estavam quantificadas em 52 comunidades e agora elas já estão em 49, porque uma incluiu a outra, teve um movimento lá na comunidade e elas foram incorporadas."
+  },
+  {
+   "claim": "O projeto de conjunto habitacional da prefeitura para a Tapera previa 400 casas com área de recreação e verde, enquanto outro setor da prefeitura previa 724 casas no mesmo terreno.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0464",
+   "pagina": 150,
+   "valor": "400",
+   "variavel": "casas previstas no projeto municipal com equipamentos urbanos",
+   "unidade_de_medida": "casas",
+   "denominador": "724 casas previstas pelo projeto alternativo da prefeitura",
+   "denominador_literal": "Ao mesmo tempo, numa área na Tapera, tínhamos o projeto de construir 400 casas, mas eles tinham o projeto – eles, a prefeitura, outro setor - para construir 724 casas, onde daria 400."
+  },
+  {
+   "claim": "A calçada mínima exigida em Campos é de 2 metros, mas os conjuntos habitacionais analisados tinham 1,5 metro.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0470",
+   "pagina": 151,
+   "valor": "2 metros",
+   "variavel": "largura mínima de calçada na legislação municipal de Campos",
+   "unidade_de_medida": "metros",
+   "denominador": null,
+   "denominador_literal": "A calçada mínima aqui em Campos é de 2 metros;"
+  },
+  {
+   "claim": "A proposta habitacional em elaboração pela prefeitura de Campos previa casa de 50 m² pronta em 5 dias, para ser financiada já com a obra concluída.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0504",
+   "pagina": 160,
+   "valor": "5 dias",
+   "variavel": "prazo de execução de uma casa de 50 m²",
+   "unidade_de_medida": "dias",
+   "denominador": null,
+   "denominador_literal": "de 50m² fique pronta em 5 dias."
+  },
+  {
+   "claim": "Segundo o entrevistado da prefeitura de Campos, a Lei 11.124/2005 prevê 2% do orçamento da União e 1% dos estados e municípios para habitação de interesse social, destinação que não vem sendo praticada.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0513",
+   "pagina": 163,
+   "valor": "2%",
+   "variavel": "orçamento da União previsto para habitação de interesse social",
+   "unidade_de_medida": "%",
+   "denominador": "orçamento federal",
+   "denominador_literal": "Também penso que só o município estabelecer essa contrapartida econômica para essa situação ser desenvolvida nele, isso fere o contexto da lei 11.124, que fala de um sistema nacional de HIS, ou seja, 2% do orçamento da UNIÃO e 1% dos Estados e municípios deveria estar sendo direcionado para a HIS."
+  },
+  {
+   "claim": "Um empreendimento do Programa Minha Casa Minha Vida em Rio das Ostras tinha 480 unidades habitacionais, com 16 apartamentos por bloco.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0525",
+   "pagina": 168,
+   "valor": "480",
+   "variavel": "unidades habitacionais do empreendimento do Minha Casa Minha Vida",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null,
+   "denominador_literal": "percebemos em um empreendimento com 480 unidades habitacionais do “Minha Casa, Minha Vida”, sabemos que o objetivo é o aproveitamento do terreno, eu entendo tudo isso, mas discordo."
+  },
+  {
+   "claim": "O déficit habitacional de Rio das Ostras era de 4.537 domicílios, somando 2.034 habitações precárias, 372 de coabitação, 105 de ônus excessivo de aluguel e 127 de adensamento; a gestora considerava o número defasado.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0529",
+   "pagina": 169,
+   "valor": "4.537",
+   "variavel": "déficit habitacional total de Rio das Ostras",
+   "unidade_de_medida": "domicílios",
+   "denominador": null,
+   "denominador_literal": "então, juntando todos esses fatores, temos o déficit de 4.537, que eu entendo que não seja isso, porque moro no Município, no bairro que é o “Residencial Praia Âncora”, que é um dos mais populosos, e tem muito mais quantidade de problema habitacional do que 4.000."
+  },
+  {
+   "claim": "Segundo pesquisa do CAU de 2015 citada por um entrevistado, 80% dos brasileiros nunca utilizaram a arquitetura, o que corresponde ao mercado não atendido pela profissão.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0433",
+   "pagina": 141,
+   "valor": "80%",
+   "variavel": "brasileiros que nunca usaram serviços de arquitetura",
+   "unidade_de_medida": "%",
+   "denominador": "população brasileira",
+   "denominador_literal": "Eu penso que tem que ser um trabalho de divulgação muito importante, primeiro da profissão, porque 80% dos brasileiros, de acordo com a pesquisa do CAU em 2015, não sabem, nunca utilizaram a arquitetura."
+  },
+  {
+   "claim": "A prática profissional de arquitetura se concentra em apenas 15% da população, segundo pesquisa do Datafolha encomendada pelo CAU/BR em 2015.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0019",
+   "pagina": 18,
+   "valor": "15%",
+   "variavel": "população atendida por arquitetos",
+   "unidade_de_medida": "%",
+   "denominador": "população brasileira",
+   "denominador_literal": "Além de um setor de mercado promissor, visto que a prática profissional se concentra em apenas 15% da população, segundo pesquisa do Datafolha encomendada pelo Conselho de Arquitetura e Urbanismo (CAU/BR, 2015)."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A obra declara que seu recorte não é o direito à habitação de qualidade nem a ATHIS como meio de conquistá-lo, mas sim entender por que a ATHIS se torna ou não opção de atuação prática para arquitetos e urbanistas.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0017",
+   "pagina": 17
+  },
+  {
+   "claim": "A autora conclui que a disputa em torno da ATHIS é sobretudo profissional: a lei foi conquistada, mas ainda não produziu o efeito desejado de tornar a habitação de interesse social uma área de atuação legal e rentável.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0124",
+   "pagina": 53
+  },
+  {
+   "claim": "No UNIFLU, a ementa de Projeto VII, única disciplina que trata de habitação de interesse social, não cita a ATHIS e não define qual política ou programa habitacional orienta o projeto nem se há métodos participativos.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0205",
+   "pagina": 76
+  },
+  {
+   "claim": "Os docentes entrevistados usam a ATHIS como prática de projeto voltada à intervenção em edificações e entornos já ocupados, abandonando a lógica de remoção e de grandes conjuntos habitacionais em áreas distantes.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0240",
+   "pagina": 87
+  },
+  {
+   "claim": "A preparação oferecida pelos cursos locais para o mercado habitacional popular segue a matriz generalista da formação em arquitetura e urbanismo, sem enfoque específico em ATHIS.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0252",
+   "pagina": 91
+  },
+  {
+   "claim": "A implantação da ATHIS em Rio das Ostras foi interrompida por razões burocráticas: a lei nasceu na Câmara de Vereadores, quando deveria vir do Executivo por envolver recursos, e o processo foi anulado; o ano eleitoral desaconselhava reiniciá-lo.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0280",
+   "pagina": 101
+  },
+  {
+   "claim": "O Fundo Municipal de Habitação de Rio das Ostras não tem recursos próprios nem lei municipal que obrigue a destinação de verbas, e depende de repasses federais e de equipe que não possui.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0288",
+   "pagina": 102
+  },
+  {
+   "claim": "O Fundo de Habitação de Rio das Ostras não tinha arquiteto nem engenheiro em seu quadro, e a equipe de arquitetura da prefeitura não visitava a comunidade antes de elaborar o projeto.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0293",
+   "pagina": 103
+  },
+  {
+   "claim": "A autora atribui a interrupção da ATHIS em Rio das Ostras à falta de conhecimento dos caminhos burocráticos de criação da lei municipal, por desconhecimento dos agentes ou por comunicação deficiente entre entidade e setor público.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0296",
+   "pagina": 104
+  },
+  {
+   "claim": "Os dois municípios tratam a ATHIS de formas distintas: em Campos ela não é política de Estado, mas fruto da aproximação entre o poder público e uma instituição de ensino; em Rio das Ostras parte da associação de arquitetos, que apesar de menor e mais nova se mostra mais atuante.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0298",
+   "pagina": 104
+  },
+  {
+   "claim": "Apesar de ser polo de formação em arquitetura e o maior município do interior do estado, Campos dos Goytacazes não exerce influência suficiente na pauta da ATHIS que pudesse ser detectada pela pesquisa.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0303",
+   "pagina": 106
+  },
+  {
+   "claim": "A ATHIS não foi pauta planejada e aplicada pelos agentes municipais; em Campos ela serviu de base para uma proposta de política habitacional do agente da academia contratado, sem proposta de implantar a Lei 11.888/2008, e sem garantia de continuidade após a eleição.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0305",
+   "pagina": 107
+  },
+  {
+   "claim": "A coordenadora do curso do UNIFLU reconhece que, embora se trate de demandas sociais, apenas uma disciplina do curso trata de habitação popular, o que considera uma falha da maioria dos cursos.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0381",
+   "pagina": 125
+  },
+  {
+   "claim": "No IFF, a disciplina de habitação de interesse social foi fundida com Urbanismo III e virou projeto integrado de 8 tempos; a mudança foi motivada pela interdisciplinaridade, não pela ATHIS ou pela Lei.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0429",
+   "pagina": 140
+  },
+  {
+   "claim": "A habitação de interesse social não é vista como mercado rentável: os beneficiários não podem pagar honorários e os governos raramente têm programas que os paguem, de modo que a área não oferece capital financeiro nem simbólico suficientes para ser disputada.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0159",
+   "pagina": 62
+  },
+  {
+   "claim": "A autora adverte que a classe dos arquitetos, urbanistas e engenheiros não é um grupo sólido de interesses comuns e que a ATHIS não é pauta unânime dentro dela.",
+   "unidade_id": "falcao-2020-assistencia-tecnica:u0185",
+   "pagina": 67
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "O recorte não é o direito à moradia nem os efeitos da ATHIS sobre a qualidade das habitações, mas as disputas do campo profissional (u0017).",
+  "O estudo cobre dois municípios do Norte Fluminense e não permite generalizar os resultados para o conjunto dos municípios brasileiros (u0301, u0303).",
+  "As entrevistas ocorreram durante a pandemia de COVID-19, por videoconferência, e um dos docentes da disciplina não pôde ser entrevistado por conflito de agenda (u0025, u0239).",
+  "Não existem dados sistematizados sobre os egressos dos cursos de arquitetura de Campos, o que limita a análise sobre absorção profissional (u0306).",
+  "O déficit habitacional de Campos ainda estava sendo fechado pelo setor responsável no momento da entrevista (u0265); o de Rio das Ostras era o único dado do IBGE, considerado defasado pela gestora (u0528)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que 'a ATHIS não funciona no Brasil': a obra mede adesão federal e municipal baixa, não avalia resultados ou qualidade das habitações produzidas sob a lei.",
+  "Que a baixa implantação da ATHIS se deve à falta de demanda popular: a obra atribui o problema a interesses, burocracia e desorganização dos agentes, e registra que 80% dos brasileiros nunca usaram serviços de arquitetura.",
+  "Que partidos específicos (PV em Rio das Ostras, Cidadania em Campos) explicam o avanço ou a interrupção da pauta: a autora declara não ter encontrado indício dessa influência.",
+  "Que a interrupção em Rio das Ostras prova que associações profissionais são ineficazes: a obra mostra o oposto, que a associação foi o agente mais atuante, e atribui a falha ao trâmite burocrático.",
+  "Que o modelo de 'bairros sociais' proposto em Campos é uma política pública implantada: a própria obra o descreve como esboço em elaboração, sem lei que garanta continuidade.",
+  "Generalizar os números de Campos e Rio das Ostras (déficit, arquitetos registrados, cursos) para o país ou para o Norte Fluminense como um todo."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "A obra tem a ATHIS como objeto central: reconstrói a luta pela Lei 11.888/2008, analisa sua arquitetura institucional e examina duas tentativas municipais de implantação, além de documentar como três cursos de arquitetura tratam habitação de interesse social. Entra no acervo como referência sobre a não implantação da ATHIS e sobre a relação entre formação profissional e política habitacional, e não como estudo de produção habitacional ou de reassentamento."
+ }
 }

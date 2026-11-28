@@ -1,431 +1,465 @@
 {
-  "obra": "carvalho-2025-distrito-federal",
-  "titulo": "Trabalho, território e a produção de desigualdades no Distrito Federal",
-  "autoria": "Carvalho, L. T. S.",
-  "ano": 2025,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Política Social do Departamento de Serviço Social da Universidade de Brasília (UnB) — orientação de Reginaldo Ghiraldelli",
-  "doi_ou_url": null,
-  "tese": "No Distrito Federal, a divisão territorial do trabalho — a repartição desigual do trabalho vivo (a força de trabalho que se reproduz nos lugares) e do trabalho morto (a infraestrutura e o espaço construído acumulados) — é o elo que explica por que a precariedade do emprego e a precariedade das condições urbanas coincidem nos mesmos territórios, produzindo e reproduzindo as desigualdades socioespaciais da metrópole brasiliense.",
-  "objetivo": "Investigar as desigualdades socioterritoriais do Distrito Federal e seus fundamentos, tomando a categoria da divisão territorial do trabalho para articular (1) a formação urbana do território, (2) a política urbana e seus instrumentos e (3) o mercado de trabalho local, com seus recortes territorial, racial e sexual.",
-  "metodo": "Pesquisa qualitativa de orientação marxista, baseada em revisão bibliográfica e documental e em análise de dados secundários. Examina a legislação e os planos territoriais do DF (PEOT de 1978, PDOTs de 1992, 1997, 2009 e a atualização de 2012, revisão em curso desde 2019) e a avaliação comunitária do diagnóstico do PDOT (GDF, 2024). Para medir a qualidade territorial e o mercado de trabalho, cruza o Índice de Bem-Estar Urbano do DF (IBEU-DF/IBEDF) e as pesquisas PDAD, PED-DF, PNADC e Censo com o agrupamento das 33 Regiões Administrativas (RAs) em quatro grupos de renda usado pelo IPEDF.",
-  "corpus_da_obra": "O território do Distrito Federal como estudo de caso único: sua formação urbana desde a construção de Brasília (1957-1960), a legislação urbanística distrital, as 33 Regiões Administrativas agrupadas por renda, os dados do Censo 2022, da PDAD 2022, da PED-DF 2023, da PNADC, do IBEU-DF 2023 e os documentos de participação social da revisão do PDOT (2024). Não há entrevistas, survey próprio nem trabalho de campo: os dados são todos secundários e institucionais.",
-  "achados_quantitativos": [
-    {
-      "claim": "Em 1959, pouco mais de 60 mil trabalhadores atuavam na construção de Brasília antes da inauguração da capital.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0112",
-      "pagina": 42,
-      "valor": "60.000",
-      "variavel": "trabalhadores ocupados antes da inauguração",
-      "unidade_de_medida": "trabalhadores",
-      "denominador": null
-    },
-    {
-      "claim": "Em 1959, pouco mais de 60 mil trabalhadores atuavam na construção da nova capital antes da inauguração de Brasília.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0112",
-      "pagina": 42,
-      "valor": "64,5%",
-      "variavel": "trabalhadores ocupados no setor secundário",
-      "unidade_de_medida": "%",
-      "denominador": "trabalhadores ocupados em 1959"
-    },
-    {
-      "claim": "O Censo de 1970 mostrava que, ao final da década de 1960, o Distrito Federal já contava com quase 540 mil habitantes.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0117",
-      "pagina": 43,
-      "valor": "540.000",
-      "variavel": "população do Distrito Federal",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "Nos anos 1970, o setor terciário passou a empregar 71,2% da força de trabalho do Distrito Federal, aumento de 35,8 pontos percentuais sobre o período anterior.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0118",
-      "pagina": 44,
-      "valor": "71,2%",
-      "variavel": "participação do setor terciário no emprego",
-      "unidade_de_medida": "%",
-      "denominador": "força de trabalho ocupada"
-    },
-    {
-      "claim": "A construção civil deixou de ser o setor que mais absorvia força de trabalho no DF: respondia por 24,9%, contra 59,7% em 1960.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0118",
-      "pagina": 44,
-      "valor": "24,9%",
-      "variavel": "trabalhadores da construção civil",
-      "unidade_de_medida": "%",
-      "denominador": "força de trabalho ocupada"
-    },
-    {
-      "claim": "No setor da construção civil do Distrito Federal, 98,8% dos trabalhadores eram homens.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0118",
-      "pagina": 44,
-      "valor": "98,8%",
-      "variavel": "trabalhadores homens na construção civil",
-      "unidade_de_medida": "%",
-      "denominador": "trabalhadores da construção civil"
-    },
-    {
-      "claim": "Em 2000, os homens ocupavam mais de 82% das vagas dos setores primário e secundário do Distrito Federal.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0121",
-      "pagina": 45,
-      "valor": "82%",
-      "variavel": "vagas ocupadas por homens nos setores primário e secundário",
-      "unidade_de_medida": "%",
-      "denominador": "vagas dos setores primário e secundário"
-    },
-    {
-      "claim": "O IBGE estimou a população do Distrito Federal em 3.091.667 habitantes em 2021, distribuídos em 33 Regiões Administrativas.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0122",
-      "pagina": 45,
-      "valor": "3.091.667",
-      "variavel": "população estimada do Distrito Federal",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "A população do Distrito Federal é majoritariamente feminina: 52,2% dos residentes, segundo a PDAD 2022.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0123",
-      "pagina": 45,
-      "valor": "52,2%",
-      "variavel": "população feminina do Distrito Federal",
-      "unidade_de_medida": "%",
-      "denominador": "população total do DF"
-    },
-    {
-      "claim": "Segundo a PDAD 2022, 57,4% da população do Distrito Federal se declara negra.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0123",
-      "pagina": 45,
-      "valor": "57,4%",
-      "variavel": "população negra do Distrito Federal",
-      "unidade_de_medida": "%",
-      "denominador": "população total do DF"
-    },
-    {
-      "claim": "No Distrito Federal, 7,1% das pessoas residentes moram em favelas e comunidades urbanas — abaixo da média brasileira (8,1%) e muito acima da média do Centro-Oeste (2,4%).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0135",
-      "pagina": 48,
-      "valor": "7,1%",
-      "variavel": "pessoas residentes em favelas e comunidades urbanas",
-      "unidade_de_medida": "%",
-      "denominador": "população residente do DF"
-    },
-    {
-      "claim": "A ARIS (Área de Regularização de Interesse Social) Sol Nascente reúne 70.908 residentes, sendo a segunda maior favela do Brasil em população, atrás apenas da Rocinha.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0136",
-      "pagina": 48,
-      "valor": "70.908",
-      "variavel": "residentes na ARIS Sol Nascente",
-      "unidade_de_medida": "habitantes",
-      "denominador": null
-    },
-    {
-      "claim": "No IBEU-DF, a dimensão de mobilidade urbana (D1) alcança 1,00 no Sudoeste/Octogonal, 0,99 no SIA e 0,98 no Plano Piloto, os melhores resultados do índice (escala de 0 a 1).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0164",
-      "pagina": 55,
-      "valor": "1,00",
-      "variavel": "índice de mobilidade urbana (D1) do Sudoeste/Octogonal",
-      "unidade_de_medida": "índice (0 a 1)",
-      "denominador": null
-    },
-    {
-      "claim": "Na dimensão ambiental (D2) do IBEU-DF, o SCIA registra 0,01, um dos piores resultados do Distrito Federal, ao lado de Sol Nascente/Pôr do Sol (0,43) e Itapoã (0,47).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0167",
-      "pagina": 56,
-      "valor": "0,01",
-      "variavel": "índice de condições ambientais urbanas (D2) do SCIA",
-      "unidade_de_medida": "índice (0 a 1)",
-      "denominador": null
-    },
-    {
-      "claim": "Nas condições habitacionais urbanas (D3) do IBEU-DF, Sol Nascente/Pôr do Sol tem 0,46 e o SCIA 0,34 — as duas piores avaliações, enquanto Lago Norte, Lago Sul, Águas Claras e Sudoeste/Octogonal ficam em 0,94-0,95.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0169",
-      "pagina": 57,
-      "valor": "0,34",
-      "variavel": "índice de condições habitacionais urbanas (D3) do SCIA",
-      "unidade_de_medida": "índice (0 a 1)",
-      "denominador": null
-    },
-    {
-      "claim": "O Distrito Federal é uma das unidades da federação em que 99% dos domicílios têm água tratada, o que explica o grande número de RAs bem avaliadas na dimensão de serviços coletivos urbanos (D4).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0170",
-      "pagina": 58,
-      "valor": "99%",
-      "variavel": "domicílios com água tratada",
-      "unidade_de_medida": "%",
-      "denominador": "domicílios do DF"
-    },
-    {
-      "claim": "A proporção de municípios brasileiros com plano de habitação, finalizado ou em elaboração, passou de 28,0% em 2011 para 39,7% em 2017.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0222",
-      "pagina": 75,
-      "valor": "39,7%",
-      "variavel": "municípios com plano de habitação em 2017",
-      "unidade_de_medida": "%",
-      "denominador": "municípios brasileiros"
-    },
-    {
-      "claim": "Em 2018, 2.866 municípios brasileiros (51,5% do total) possuíam Plano Diretor.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0222",
-      "pagina": 75,
-      "valor": "2.866",
-      "variavel": "municípios com Plano Diretor",
-      "unidade_de_medida": "municípios",
-      "denominador": null
-    },
-    {
-      "claim": "Os primeiros 144 apartamentos da 'Quadra Econômica' do Guará estavam concluídos havia meses sem ocupação, conforme reportagem do Correio Braziliense de 27 de maio de 1987 citada pela obra.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0237",
-      "pagina": 78,
-      "valor": "144",
-      "variavel": "apartamentos concluídos e desocupados",
-      "unidade_de_medida": "apartamentos",
-      "denominador": null
-    },
-    {
-      "claim": "Em 1986, quando passou a eleger representantes para o Congresso Nacional, o DF elegeu oito deputados federais e três senadores.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0242",
-      "pagina": 79,
-      "valor": "oito",
-      "variavel": "deputados federais eleitos pelo DF em 1986",
-      "unidade_de_medida": "deputados",
-      "denominador": null
-    },
-    {
-      "claim": "A Direcional Engenharia, empresa do ramo da construção, tinha capital social declarado de R$ 752.682.399,00 (Receita Federal, 2018), conforme a obra registra ao tratar do financiamento de campanha no DF.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0250",
-      "pagina": 82,
-      "valor": "752.682.399,00",
-      "variavel": "capital social declarado da Direcional Engenharia",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O governador Arruda e o vice Paulo Octávio receberam R$ 946.000,00 em doações de construtoras, empresas de engenharia e empresários da construção para a campanha.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0251",
-      "pagina": 82,
-      "valor": "946.000,00",
-      "variavel": "doações de campanha do setor da construção",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O PDOT de 2012 classificou os parcelamentos irregulares do DF em 29 Setores Habitacionais de Regularização: 44 Áreas de Regularização de Interesse Específico (ARINE), 39 Áreas de Regularização de Interesse Social (ARIS) e 29 Parcelamentos Urbanos Isolados (PUI).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0256",
-      "pagina": 84,
-      "valor": "44",
-      "variavel": "Áreas de Regularização de Interesse Específico (ARINE)",
-      "unidade_de_medida": "áreas",
-      "denominador": null
-    },
-    {
-      "claim": "A taxa de informalidade global foi de cerca de 57,8% das atividades em 2024, segundo indicadores da Organização Internacional do Trabalho (OIT).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0286",
-      "pagina": 96,
-      "valor": "57,8%",
-      "variavel": "taxa de informalidade global",
-      "unidade_de_medida": "%",
-      "denominador": "atividades de trabalho"
-    },
-    {
-      "claim": "A taxa de informalidade no Brasil foi de 39,2% em 2023, enquanto no Distrito Federal ficou em 29,7%.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0288",
-      "pagina": 97,
-      "valor": "29,7%",
-      "variavel": "taxa de informalidade no Distrito Federal em 2023",
-      "unidade_de_medida": "%",
-      "denominador": "pessoas ocupadas"
-    },
-    {
-      "claim": "O setor de serviços concentra 73,3% dos ocupados no Distrito Federal, sendo também o segmento que melhor remunera.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0303",
-      "pagina": 102,
-      "valor": "73,3%",
-      "variavel": "ocupados no setor de serviços",
-      "unidade_de_medida": "%",
-      "denominador": "pessoas ocupadas no DF"
-    },
-    {
-      "claim": "Assalariados do setor público residentes no Grupo 1 de RAs (alta renda) têm rendimento médio real de R$ 13.867, contra R$ 7.084 no setor privado do mesmo grupo.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0305",
-      "pagina": 103,
-      "valor": "13.867",
-      "variavel": "rendimento médio real no setor público do Grupo 1",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O rendimento médio do trabalho dos ocupados no Distrito Federal foi de R$ 4.382 no biênio 2022-2023.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0307",
-      "pagina": 104,
-      "valor": "4.382",
-      "variavel": "rendimento médio do trabalho",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O rendimento médio por grupo de RAs varia de R$ 10.980 (Grupo 1, alta renda) a R$ 2.256 (Grupo 3, média-baixa renda) e R$ 2.406 (Grupo 4, baixa renda).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0308",
-      "pagina": 105,
-      "valor": "10.980",
-      "variavel": "rendimento médio do Grupo 1",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O rendimento médio do trabalho é de R$ 10.980 no Grupo 1 (alta renda), R$ 5.206 no Grupo 2, R$ 2.256 no Grupo 3 (média-baixa) e R$ 2.406 no Grupo 4 (baixa renda).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0308",
-      "pagina": 105,
-      "valor": "6.657,55",
-      "variavel": "salário mínimo necessário (DIEESE)",
-      "unidade_de_medida": "R$",
-      "denominador": null
-    },
-    {
-      "claim": "O Plano Piloto concentra 40,7% do total de ocupações do Distrito Federal.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0311",
-      "pagina": 107,
-      "valor": "40,7%",
-      "variavel": "ocupações concentradas no Plano Piloto",
-      "unidade_de_medida": "%",
-      "denominador": "total de ocupações do DF"
-    },
-    {
-      "claim": "O uso de ônibus no deslocamento ao trabalho alcança 52,9% nas RAs de renda baixa, contra 11,7% nas de renda alta.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0311",
-      "pagina": 107,
-      "valor": "52,9%",
-      "variavel": "trabalhadores que usam ônibus para ir ao trabalho",
-      "unidade_de_medida": "%",
-      "denominador": "força de trabalho da região"
-    },
-    {
-      "claim": "Na PDAD 2022, 46,2% da população do Distrito Federal se identifica como parda.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0316",
-      "pagina": 110,
-      "valor": "46,2%",
-      "variavel": "população parda do Distrito Federal",
-      "unidade_de_medida": "%",
-      "denominador": "população total do DF"
-    },
-    {
-      "claim": "A população negra representa 68,1% dos moradores do Grupo 4 de RAs (baixa renda), contra 38,8% no grupo de renda alta.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0317",
-      "pagina": 111,
-      "valor": "68,1%",
-      "variavel": "população negra no grupo de RAs de baixa renda",
-      "unidade_de_medida": "%",
-      "denominador": "população do grupo de RAs"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A pesquisa conclui que trabalho e território mantêm relação simbiótica: a mercantilização do espaço e a precarização da força de trabalho se reforçam mutuamente, e a divisão territorial do trabalho é a categoria que permite ler o uso concreto do território do Distrito Federal.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0005",
-      "pagina": 9
-    },
-    {
-      "claim": "O estudo se propõe a investigar as desigualdades socioterritoriais do Distrito Federal a partir das expressões da divisão territorial do trabalho, partindo do problema de que as condições de trabalho são muito desiguais dentro de um mesmo território, com convergência entre emprego e lugar precários.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0008",
-      "pagina": 12
-    },
-    {
-      "claim": "Brasília é analisada como 'frente pioneira' criada num quase vazio demográfico, que canalizou fluxos migratórios nacionais para o mercado de trabalho da construção e funcionou como oportunidade intermediária entre as regiões de origem dos migrantes e as cidades do Sudeste.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0110",
-      "pagina": 42
-    },
-    {
-      "claim": "A venda de terrenos públicos e a liberação de terras para conjuntos residenciais desviaram o projeto original de Brasília — no qual a terra urbana deveria ter função social — e abriram espaço ao mercado privado, elevando o preço da terra e empurrando a população de baixa renda para periferias cada vez mais distantes.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0115",
-      "pagina": 43
-    },
-    {
-      "claim": "Os acampamentos de obras da construção de Brasília deram origem a núcleos depois consolidados e regularizados — Cidade Livre, Vila Paranoá, Candangolândia e Vila Planalto —, enquanto a 'erradicação de invasões' da CEI (Companhia de Erradicação de Invasões) produziu Ceilândia em 1971 e as remoções anteriores criaram Taguatinga (1958), Gama e Sobradinho (1960).",
-      "unidade_id": "carvalho-2025-distrito-federal:u0116",
-      "pagina": 43
-    },
-    {
-      "claim": "A obra registra, com base em Maricato (2012), que as experiências municipais da 'nova escola de urbanismo' brasileira incluíram construções individuais ou coletivas com assistência técnica de arquitetos e engenheiros, ao lado de urbanização de favelas, regularização fundiária e segurança da posse.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0205",
-      "pagina": 70
-    },
-    {
-      "claim": "A obra observa que o Programa Casa Verde e Amarela (2021) reduziu a participação do setor público e ampliou a atuação de empresas privadas e de profissionais por meio de ações de Assistência Técnica para Habitação Social (ATHIS), ao mesmo tempo que deslocou a prioridade da faixa de renda 1 para a classe média e desvinculou a regularização fundiária de um projeto de habitação social mais amplo.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0225",
-      "pagina": 76
-    },
-    {
-      "claim": "A Sociedade de Habitação de Interesse Social (SHIS) do DF nasceu em 1962 como Sociedade de Habitação Econômica de Brasília e foi renomeada em 1964, marcando a estruturação da política de habitação social local.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0232",
-      "pagina": 77
-    },
-    {
-      "claim": "A política habitacional do Distrito Federal é marcada pela descontinuidade: cada administração abandona o procedimento da anterior, com recadastramentos e delongas que ampliam a lista de espera, enquanto unidades concluídas permanecem fechadas — caso dos 144 apartamentos da Quadra Econômica do Guará.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0237",
-      "pagina": 78
-    },
-    {
-      "claim": "O PDOT aprovado em 2009 (Lei Complementar 803) foi gestado num ambiente de estreita relação entre o governo do DF e o grande capital imobiliário e rentista, no contexto do governo Arruda, e sua avaliação ficou marcada por esse vínculo.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0249",
-      "pagina": 81
-    },
-    {
-      "claim": "O Ministério Público do DF e Territórios questionou o PDOT de 2009 em ação direta de inconstitucionalidade, sustentando que o plano assegurava prioritariamente a atividade econômica de empreendedores imobiliários, sem regras de demanda, participação popular ou previsão de regularização dos parcelamentos de baixa renda.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0253",
-      "pagina": 83
-    },
-    {
-      "claim": "Os índices de qualidade territorial diminuem à medida que se analisam as RAs de menor renda, tornando evidente que as qualidades territoriais guardam íntima relação com o nível de renda de seus habitantes e destinam territórios desequipados, subequipados ou precários às frações de classe mais baixa.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0163",
-      "pagina": 55
-    },
-    {
-      "claim": "Na avaliação comunitária do diagnóstico do PDOT (2024), as demandas por 'Gestão Social da Terra' e 'Habitação e Regularização Fundiária' foram pautadas pela necessidade de regularização fundiária em condomínios, assentamentos e áreas rurais, de forma incidente em todas as Regiões Administrativas.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0277",
-      "pagina": 93
-    },
-    {
-      "claim": "O mercado de trabalho do DF aloca os moradores das RAs de menor renda nos ramos de serviços mais precarizados — serviços domésticos, alojamento e alimentação, transporte e serviços administrativos —, que concentram os piores salários, enquanto as RAs de alta renda concentram os empregos públicos e formais melhor remunerados.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0303",
-      "pagina": 102
-    },
-    {
-      "claim": "A população negra tem maior incidência nas RAs de menor renda: 68,1% dos moradores do Grupo 4 (baixa renda), contra 38,8% no grupo de renda alta; a mesma tendência aparece na ocupação, em que a força de trabalho negra é 71,7% no grupo de média-baixa renda.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0317",
-      "pagina": 111
-    },
-    {
-      "claim": "No biênio 2022/2023 cresceu a inserção da mão de obra feminina na informalidade no DF, sobretudo como empregada do setor privado sem carteira assinada, e a obra registra a falta de dados continuados do SIDRA sobre informalidade por sexo no DF como obstáculo ao planejamento de políticas de trabalho e renda.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0335",
-      "pagina": 116
-    },
-    {
-      "claim": "A obra conclui que o planejamento territorial do DF foi capitaneado por interesses privados, com crescente seletividade dos equipamentos urbanos e insuficiência do mercado de trabalho para garantir o consumo e a territorialização das classes mais precarizadas.",
-      "unidade_id": "carvalho-2025-distrito-federal:u0346",
-      "pagina": 120
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "A pesquisa se apoia em revisão documental e em dados secundários de instituições (IBGE, IPEDF, DIEESE, Codeplan), sem trabalho de campo, entrevistas ou levantamento primário (u0344).",
-    "O recorte é um único território — o Distrito Federal — e a análise busca suas determinações particulares, sem pretensão comparativa com outras metrópoles (u0342, u0344).",
-    "A autora alerta para a falta de dados continuados do SIDRA sobre informalidade segundo sexo no DF, o que limita a análise da divisão sexual do trabalho (u0335).",
-    "A avaliação da política urbana se detém no diagnóstico e na avaliação comunitária da revisão do PDOT em curso; prognóstico e propostas ainda estavam por vir quando a pesquisa foi escrita (u0284).",
-    "A obra recusa adotar uma posição teórica individual entre as correntes da renda fundiária e da localização, articulando-as apenas como recurso explicativo (u0084).",
-    "A própria obra pondera que a segregação socioespacial não é monocausal e que a relação renda-território se conforma de maneira heterogênea (u0092, u0174)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Que os resultados valem para o Brasil: o estudo é um estudo de caso do Distrito Federal, com suas determinações históricas próprias (construção de Brasília, terras públicas, SHIS, PDOT); generalizar para outras cidades ou para o país é indevido.",
-    "Que a obra mede o déficit habitacional do DF: ela não calcula déficit; usa o IBEU-DF, a PDAD e a PED-DF e cita o déficit apenas como noção de terceiros (u0225, u0270).",
-    "Que os percentuais de favelização por raça (9,5% para pessoas pretas, 8,7% para pardas, 4,4% para brancas e 2,3% para amarelas) são achados verificados desta ficha: o número aparece em unidade que o motor classificou como não medida (u0315), e por isso não foi promovido a achado quantitativo.",
-    "Que a taxa de desocupação feminina de 15,7% contra 8,7% masculina no 1º trimestre de 2023 é achado quantitativo desta ficha: a unidade correspondente também foi classificada como não medida (u0332); a afirmação qualitativa de que o desemprego feminino é maior se sustenta, o número isolado não foi tipado.",
-    "Que a obra analisa a ATHIS (Assistência Técnica para Habitação de Interesse Social) como objeto: ela apenas menciona ATHIS de passagem, ao tratar do Casa Verde e Amarela (u0225) e das experiências municipais de assistência técnica (u0205), sem examinar serviços, profissionais ou arranjos de ATHIS.",
-    "Que a queda do IBEU-DF com a renda demonstra causalidade: a obra apresenta uma associação descritiva entre grupos de renda e índices de bem-estar urbano, não um teste causal.",
-    "Que o PDOT de 2009 foi integralmente declarado inconstitucional: a ADI do MPDFT foi julgada parcialmente procedente e os dispositivos considerados inconstitucionais foram substituídos pela Lei Complementar 854/2012 (u0254, u0256).",
-    "Que os números de informalidade e rendimento (2023-2024) descrevem a situação atual: são dados de período específico, anteriores à escrita da ficha, e não podem ser atualizados por extrapolação.",
-    "Que os dados de capital social e doações de campanha (u0250, u0251) foram produzidos pela pesquisa: são registros da Receita Federal (2018) e de reportagens, citados pela obra para caracterizar a imbricação entre capital imobiliário e política urbana."
-  ],
-  "pertinencia": {
-    "escopo": "HIS",
-    "justificativa": "A obra é uma dissertação de Política Social (Serviço Social/UnB) cujo objeto é a divisão territorial do trabalho no Distrito Federal, não a produção de habitação de interesse social. Entra no acervo de forma limítrofe, porque a questão habitacional é um de seus eixos centrais de análise: examina a política habitacional do DF e a SHIS, a regularização fundiária (ARIS, ARINE, PDOT), as condições habitacionais medidas pelo IBEU-DF e a correlação entre renda, raça e precariedade da moradia. Em relação a ATHIS, a obra é apenas tangencial: cita a Assistência Técnica para Habitação Social no contexto do Casa Verde e Amarela e a assistência técnica de arquitetos e engenheiros nas experiências municipais, sem analisá-la. Serve ao acervo como leitura sobre o quadro estrutural (terra, trabalho e segregação) em que a HIS e a ATHIS no DF se inscrevem."
+ "obra": "carvalho-2025-distrito-federal",
+ "titulo": "Trabalho, território e a produção de desigualdades no Distrito Federal",
+ "autoria": "Carvalho, L. T. S.",
+ "ano": 2025,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Política Social do Departamento de Serviço Social da Universidade de Brasília (UnB) — orientação de Reginaldo Ghiraldelli",
+ "doi_ou_url": null,
+ "tese": "No Distrito Federal, a divisão territorial do trabalho — a repartição desigual do trabalho vivo (a força de trabalho que se reproduz nos lugares) e do trabalho morto (a infraestrutura e o espaço construído acumulados) — é o elo que explica por que a precariedade do emprego e a precariedade das condições urbanas coincidem nos mesmos territórios, produzindo e reproduzindo as desigualdades socioespaciais da metrópole brasiliense.",
+ "objetivo": "Investigar as desigualdades socioterritoriais do Distrito Federal e seus fundamentos, tomando a categoria da divisão territorial do trabalho para articular (1) a formação urbana do território, (2) a política urbana e seus instrumentos e (3) o mercado de trabalho local, com seus recortes territorial, racial e sexual.",
+ "metodo": "Pesquisa qualitativa de orientação marxista, baseada em revisão bibliográfica e documental e em análise de dados secundários. Examina a legislação e os planos territoriais do DF (PEOT de 1978, PDOTs de 1992, 1997, 2009 e a atualização de 2012, revisão em curso desde 2019) e a avaliação comunitária do diagnóstico do PDOT (GDF, 2024). Para medir a qualidade territorial e o mercado de trabalho, cruza o Índice de Bem-Estar Urbano do DF (IBEU-DF/IBEDF) e as pesquisas PDAD, PED-DF, PNADC e Censo com o agrupamento das 33 Regiões Administrativas (RAs) em quatro grupos de renda usado pelo IPEDF.",
+ "corpus_da_obra": "O território do Distrito Federal como estudo de caso único: sua formação urbana desde a construção de Brasília (1957-1960), a legislação urbanística distrital, as 33 Regiões Administrativas agrupadas por renda, os dados do Censo 2022, da PDAD 2022, da PED-DF 2023, da PNADC, do IBEU-DF 2023 e os documentos de participação social da revisão do PDOT (2024). Não há entrevistas, survey próprio nem trabalho de campo: os dados são todos secundários e institucionais.",
+ "achados_quantitativos": [
+  {
+   "claim": "Em 1959, pouco mais de 60 mil trabalhadores atuavam na construção de Brasília antes da inauguração da capital.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0112",
+   "pagina": 42,
+   "valor": "60.000",
+   "variavel": "trabalhadores ocupados antes da inauguração",
+   "unidade_de_medida": "trabalhadores",
+   "denominador": null,
+   "denominador_literal": "Em 1959, dos pouco mais de 60.000 (sessenta mil) trabalhadores(as) que precederam a inauguração, 12,4% estavam ocupados no setor primário, 64,5% no setor secundário (sobretudo na indústria de construção civil, em grande número empregados na Companhia de Urbanização da Nova Capital – Novacap), e 23,1"
+  },
+  {
+   "claim": "Em 1959, pouco mais de 60 mil trabalhadores atuavam na construção da nova capital antes da inauguração de Brasília.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0112",
+   "pagina": 42,
+   "valor": "64,5%",
+   "variavel": "trabalhadores ocupados no setor secundário",
+   "unidade_de_medida": "%",
+   "denominador": "trabalhadores ocupados em 1959",
+   "denominador_literal": "Em 1959, dos pouco mais de 60.000 (sessenta mil) trabalhadores(as) que precederam a inauguração, 12,4% estavam ocupados no setor primário, 64,5% no setor secundário (sobretudo na indústria de construção civil, em grande número empregados na Companhia de Urbanização da Nova Capital – Novacap), e 23,1"
+  },
+  {
+   "claim": "O Censo de 1970 mostrava que, ao final da década de 1960, o Distrito Federal já contava com quase 540 mil habitantes.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0117",
+   "pagina": 43,
+   "valor": "540.000",
+   "variavel": "população do Distrito Federal",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "c) a formação de Samambaia entre 1985 e 1989, que combinou terrenos licitados, construção de casas populares pela Sociedade de Habitação de Interesse Social (SHIS) e assentamentos de Acerca da evolução demográfica, o Censo Demográfico de 1970, realizado pelo IBGE, mostra que ao final da década de 19"
+  },
+  {
+   "claim": "Nos anos 1970, o setor terciário passou a empregar 71,2% da força de trabalho do Distrito Federal, aumento de 35,8 pontos percentuais sobre o período anterior.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0118",
+   "pagina": 44,
+   "valor": "71,2%",
+   "variavel": "participação do setor terciário no emprego",
+   "unidade_de_medida": "%",
+   "denominador": "força de trabalho ocupada",
+   "denominador_literal": "Embora ainda fosse um atrativo para os migrantes, a construção civil passou por uma leve desaceleração e deixou de ser o setor que mais absorvia força de trabalho, abrangendo apenas 24,9% em comparação aos 59,7% em 1960 (Codeplan, No período analisado, o setor terciário passou a empregar 71,2% da fo"
+  },
+  {
+   "claim": "A construção civil deixou de ser o setor que mais absorvia força de trabalho no DF: respondia por 24,9%, contra 59,7% em 1960.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0118",
+   "pagina": 44,
+   "valor": "24,9%",
+   "variavel": "trabalhadores da construção civil",
+   "unidade_de_medida": "%",
+   "denominador": "força de trabalho ocupada",
+   "denominador_literal": "Embora ainda fosse um atrativo para os migrantes, a construção civil passou por uma leve desaceleração e deixou de ser o setor que mais absorvia força de trabalho, abrangendo apenas 24,9% em comparação aos 59,7% em 1960 (Codeplan, No período analisado, o setor terciário passou a empregar 71,2% da fo"
+  },
+  {
+   "claim": "No setor da construção civil do Distrito Federal, 98,8% dos trabalhadores eram homens.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0118",
+   "pagina": 44,
+   "valor": "98,8%",
+   "variavel": "trabalhadores homens na construção civil",
+   "unidade_de_medida": "%",
+   "denominador": "trabalhadores da construção civil",
+   "denominador_literal": "No setor da construção civil, 98,8% dos trabalhadores eram homens, enquanto no setor terciário, eles Essa tendência de decréscimo do setor secundário e expansão do setor terciário foi mantida nas décadas seguintes, bem como o incremento no nível populacional."
+  },
+  {
+   "claim": "Em 2000, os homens ocupavam mais de 82% das vagas dos setores primário e secundário do Distrito Federal.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0121",
+   "pagina": 45,
+   "valor": "82%",
+   "variavel": "vagas ocupadas por homens nos setores primário e secundário",
+   "unidade_de_medida": "%",
+   "denominador": "vagas dos setores primário e secundário",
+   "denominador_literal": "Observa-se também que em 2000, homens eram parte majoritária nas atividades econômicas dos setores primário e secundário, ocupando mais de 82% das vagas disponíveis no mercado de trabalho."
+  },
+  {
+   "claim": "O IBGE estimou a população do Distrito Federal em 3.091.667 habitantes em 2021, distribuídos em 33 Regiões Administrativas.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0122",
+   "pagina": 45,
+   "valor": "3.091.667",
+   "variavel": "população estimada do Distrito Federal",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "Já em 2010, a população era de 2.570.160 e, em 2021, o IBGE estimou a população do DF em 3.091.667 habitantes, habitando as atuais 33 Regiões Administrativas (IPEDF, 2022, p.22)."
+  },
+  {
+   "claim": "A população do Distrito Federal é majoritariamente feminina: 52,2% dos residentes, segundo a PDAD 2022.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0123",
+   "pagina": 45,
+   "valor": "52,2%",
+   "variavel": "população feminina do Distrito Federal",
+   "unidade_de_medida": "%",
+   "denominador": "população total do DF",
+   "denominador_literal": "A atualização mais recente da Pesquisa Distrital por Amostra de Domicílios (IPEDF, 2022) afere que a população é em maior parte feminina (52,2%) e negra (57,4%)."
+  },
+  {
+   "claim": "Segundo a PDAD 2022, 57,4% da população do Distrito Federal se declara negra.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0123",
+   "pagina": 45,
+   "valor": "57,4%",
+   "variavel": "população negra do Distrito Federal",
+   "unidade_de_medida": "%",
+   "denominador": "população total do DF",
+   "denominador_literal": "A atualização mais recente da Pesquisa Distrital por Amostra de Domicílios (IPEDF, 2022) afere que a população é em maior parte feminina (52,2%) e negra (57,4%)."
+  },
+  {
+   "claim": "No Distrito Federal, 7,1% das pessoas residentes moram em favelas e comunidades urbanas — abaixo da média brasileira (8,1%) e muito acima da média do Centro-Oeste (2,4%).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0135",
+   "pagina": 48,
+   "valor": "7,1%",
+   "variavel": "pessoas residentes em favelas e comunidades urbanas",
+   "unidade_de_medida": "%",
+   "denominador": "população residente do DF",
+   "denominador_literal": "Segundo as estimativas do IBGE, 7,1% das pessoas residentes do Distrito Federal habitam as favelas e comunidades urbanas."
+  },
+  {
+   "claim": "A ARIS (Área de Regularização de Interesse Social) Sol Nascente reúne 70.908 residentes, sendo a segunda maior favela do Brasil em população, atrás apenas da Rocinha.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0136",
+   "pagina": 48,
+   "valor": "70.908",
+   "variavel": "residentes na ARIS Sol Nascente",
+   "unidade_de_medida": "habitantes",
+   "denominador": null,
+   "denominador_literal": "A ARIS (Área de Regularização de Interesse Social) Sol Nascente, que contém um total de 70.908 residentes, perde apenas para a Rocinha, localizada no Rio de Janeiro, que nas estimativas do Censo atingiu Jatobá, em outra oportunidade, produziu um relatório sobre o mercado de terras e a informalidade "
+  },
+  {
+   "claim": "No IBEU-DF, a dimensão de mobilidade urbana (D1) alcança 1,00 no Sudoeste/Octogonal, 0,99 no SIA e 0,98 no Plano Piloto, os melhores resultados do índice (escala de 0 a 1).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0164",
+   "pagina": 55,
+   "valor": "1,00",
+   "variavel": "índice de mobilidade urbana (D1) do Sudoeste/Octogonal",
+   "unidade_de_medida": "índice (0 a 1)",
+   "denominador": null,
+   "denominador_literal": "O relatório dispõe de mapas atinentes a cada uma das cinco dimensões da qualidade urbana avaliadas, permitindo aferir de forma empírica Sobre a D1, relativa à mobilidade e ao tempo de deslocamento casa-trabalho, observam- se bons resultados para as RAs “Sudoeste/Octogonal” (1,00), “SIA” (0,99) e par"
+  },
+  {
+   "claim": "Na dimensão ambiental (D2) do IBEU-DF, o SCIA registra 0,01, um dos piores resultados do Distrito Federal, ao lado de Sol Nascente/Pôr do Sol (0,43) e Itapoã (0,47).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0167",
+   "pagina": 56,
+   "valor": "0,01",
+   "variavel": "índice de condições ambientais urbanas (D2) do SCIA",
+   "unidade_de_medida": "índice (0 a 1)",
+   "denominador": null,
+   "denominador_literal": "(0,47), “Sol Nascente/Pôr do Sol” (0,43) e “SCIA” (0,01) representam as áreas mais defasadas em relação à questão ambiental, prescindindo de infraestrutura suficiente para o saneamento e demandando medidas do poder público para a reversão do quadro."
+  },
+  {
+   "claim": "Nas condições habitacionais urbanas (D3) do IBEU-DF, Sol Nascente/Pôr do Sol tem 0,46 e o SCIA 0,34 — as duas piores avaliações, enquanto Lago Norte, Lago Sul, Águas Claras e Sudoeste/Octogonal ficam em 0,94-0,95.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0169",
+   "pagina": 57,
+   "valor": "0,34",
+   "variavel": "índice de condições habitacionais urbanas (D3) do SCIA",
+   "unidade_de_medida": "índice (0 a 1)",
+   "denominador": null,
+   "denominador_literal": "Do lado contrário, avaliadas no índice como “muito ruim”, estão as RAs “Sol Nascente/Pôr do Sol” (0,46) e SCIA (0,34), onde as condições habitacionais são as mais precárias do DF."
+  },
+  {
+   "claim": "O Distrito Federal é uma das unidades da federação em que 99% dos domicílios têm água tratada, o que explica o grande número de RAs bem avaliadas na dimensão de serviços coletivos urbanos (D4).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0170",
+   "pagina": 58,
+   "valor": "99%",
+   "variavel": "domicílios com água tratada",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios do DF",
+   "denominador_literal": "O IBEU (2023, p.19) avalia que o alto percentual de avaliações positivas está ligado ao fato de que o Distrito Federal é uma das unidades federativas onde 99% dos domicílios possuem água tratada e cerca de 90% contam 22 As RAs são: SIA, Candangolândia, Águas Claras, Ceilândia, Samambaia, Taguatinga,"
+  },
+  {
+   "claim": "A proporção de municípios brasileiros com plano de habitação, finalizado ou em elaboração, passou de 28,0% em 2011 para 39,7% em 2017.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0222",
+   "pagina": 75,
+   "valor": "39,7%",
+   "variavel": "municípios com plano de habitação em 2017",
+   "unidade_de_medida": "%",
+   "denominador": "municípios brasileiros",
+   "denominador_literal": "Segundo dados das Pesquisas de Informações Básicas Municipais (MUNIC), do IBGE, a proporção de municípios que contava com planos de habitação ou que estavam em processo de sua elaboração passou de 28,0%, em 2011, para 39,7%, em 2017."
+  },
+  {
+   "claim": "Em 2018, 2.866 municípios brasileiros (51,5% do total) possuíam Plano Diretor.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0222",
+   "pagina": 75,
+   "valor": "2.866",
+   "variavel": "municípios com Plano Diretor",
+   "unidade_de_medida": "municípios",
+   "denominador": null,
+   "denominador_literal": "Segundo a última pesquisa da MUNIC (2018), 2.866 municípios brasileiros possuem PDs (51,5% do universo), sendo que mais de 90,0% dos municípios com mais de 20 mil habitantes o possuem."
+  },
+  {
+   "claim": "Os primeiros 144 apartamentos da 'Quadra Econômica' do Guará estavam concluídos havia meses sem ocupação, conforme reportagem do Correio Braziliense de 27 de maio de 1987 citada pela obra.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0237",
+   "pagina": 78,
+   "valor": "144",
+   "variavel": "apartamentos concluídos e desocupados",
+   "unidade_de_medida": "apartamentos",
+   "denominador": null,
+   "denominador_literal": "Por paradoxal que pareça, os primeiros 144 apartamentos da “Quadra Econômica” do Guará estão concluídos há meses, sem que tenham sido ocupados."
+  },
+  {
+   "claim": "Em 1986, quando passou a eleger representantes para o Congresso Nacional, o DF elegeu oito deputados federais e três senadores.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0242",
+   "pagina": 79,
+   "valor": "oito",
+   "variavel": "deputados federais eleitos pelo DF em 1986",
+   "unidade_de_medida": "deputados",
+   "denominador": null,
+   "denominador_literal": "Na época foram eleitos oito deputados federais e três senadores pelo DF."
+  },
+  {
+   "claim": "A Direcional Engenharia, empresa do ramo da construção, tinha capital social declarado de R$ 752.682.399,00 (Receita Federal, 2018), conforme a obra registra ao tratar do financiamento de campanha no DF.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0250",
+   "pagina": 82,
+   "valor": "752.682.399,00",
+   "variavel": "capital social declarado da Direcional Engenharia",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Aos 34 anos cria a sociedade da Direcional Engenharia, sua empresa mais relevante, cujo capital social é declarado em R$ 752.682.399,00 (RECEITA FEDERAL, 2018)."
+  },
+  {
+   "claim": "O governador Arruda e o vice Paulo Octávio receberam R$ 946.000,00 em doações de construtoras, empresas de engenharia e empresários da construção para a campanha.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0251",
+   "pagina": 82,
+   "valor": "946.000,00",
+   "variavel": "doações de campanha do setor da construção",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Sobre as práticas delituosas, associadas sobretudo a corrupção, com finalidade de obter regalias políticas e a destinação da execução de serviços e áreas públicas para o capital O governador Arruda e o vice Paulo-Octávio obtiveram doações que totalizam R$ 946.000,00 vindo de construtoras, empresas d"
+  },
+  {
+   "claim": "O PDOT de 2012 classificou os parcelamentos irregulares do DF em 29 Setores Habitacionais de Regularização: 44 Áreas de Regularização de Interesse Específico (ARINE), 39 Áreas de Regularização de Interesse Social (ARIS) e 29 Parcelamentos Urbanos Isolados (PUI).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0256",
+   "pagina": 84,
+   "valor": "44",
+   "variavel": "Áreas de Regularização de Interesse Específico (ARINE)",
+   "unidade_de_medida": "áreas",
+   "denominador": null,
+   "denominador_literal": "Foram definidas 44 ARINE, 39 ARIS e 29 Parcelamentos Urbanos Isolados - PUI, parcelamentos com características urbanas, localizados em zona rural, sendo 22 de interesse social, cinco de interesse específico e o Núcleo Urbano INCRA 9 (PDOT, 2012)."
+  },
+  {
+   "claim": "A taxa de informalidade global foi de cerca de 57,8% das atividades em 2024, segundo indicadores da Organização Internacional do Trabalho (OIT).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0286",
+   "pagina": 96,
+   "valor": "57,8%",
+   "variavel": "taxa de informalidade global",
+   "unidade_de_medida": "%",
+   "denominador": "atividades de trabalho",
+   "denominador_literal": "Por meio de seu banco de dados, os indicadores da OIT evidenciam que a taxa de informalidade global para 2024 gira em torno de 57,8% das atividades realizadas30."
+  },
+  {
+   "claim": "A taxa de informalidade no Brasil foi de 39,2% em 2023, enquanto no Distrito Federal ficou em 29,7%.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0288",
+   "pagina": 97,
+   "valor": "29,7%",
+   "variavel": "taxa de informalidade no Distrito Federal em 2023",
+   "unidade_de_medida": "%",
+   "denominador": "pessoas ocupadas",
+   "denominador_literal": "No caso do Distrito Federal, a taxa, tendo como referência o último decênio, figura na faixa de 29-31%, atingindo 29,7% no ano de 2023."
+  },
+  {
+   "claim": "O setor de serviços concentra 73,3% dos ocupados no Distrito Federal, sendo também o segmento que melhor remunera.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0303",
+   "pagina": 102,
+   "valor": "73,3%",
+   "variavel": "ocupados no setor de serviços",
+   "unidade_de_medida": "%",
+   "denominador": "pessoas ocupadas no DF",
+   "denominador_literal": "Distribuição dos ocupados, segundo setor de atividade econômica, por grupos A PED indica que o setor de serviços é o que mais emprega, concentrando 73,3% dos ocupados no Distrito Federal."
+  },
+  {
+   "claim": "Assalariados do setor público residentes no Grupo 1 de RAs (alta renda) têm rendimento médio real de R$ 13.867, contra R$ 7.084 no setor privado do mesmo grupo.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0305",
+   "pagina": 103,
+   "valor": "13.867",
+   "variavel": "rendimento médio real no setor público do Grupo 1",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Posição na ocupação Estimativas do número de ocupados, segundo posição na ocupação (em 38 Os assalariados do setor público que residem no Grupo 1 das regiões administrativas têm o rendimento médio real de R$ 13.867."
+  },
+  {
+   "claim": "O rendimento médio do trabalho dos ocupados no Distrito Federal foi de R$ 4.382 no biênio 2022-2023.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0307",
+   "pagina": 104,
+   "valor": "4.382",
+   "variavel": "rendimento médio do trabalho",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "O rendimento médio do trabalho para os ocupados no Distrito Federal no biênio 2022- 2023 foi de R$ 4.382."
+  },
+  {
+   "claim": "O rendimento médio por grupo de RAs varia de R$ 10.980 (Grupo 1, alta renda) a R$ 2.256 (Grupo 3, média-baixa renda) e R$ 2.406 (Grupo 4, baixa renda).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0308",
+   "pagina": 105,
+   "valor": "10.980",
+   "variavel": "rendimento médio do Grupo 1",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "constata-se que para o Grupo 1 o rendimento médio foi de R$ 10.980, o Grupo 2 obteve a média de R$ 5.206, o Grupo 3 teve média de R$ 2.256, e por fim o Grupo 4 que contou com uma média de rendimentos de R$ 2.406."
+  },
+  {
+   "claim": "O rendimento médio do trabalho é de R$ 10.980 no Grupo 1 (alta renda), R$ 5.206 no Grupo 2, R$ 2.256 no Grupo 3 (média-baixa) e R$ 2.406 no Grupo 4 (baixa renda).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0308",
+   "pagina": 105,
+   "valor": "6.657,55",
+   "variavel": "salário mínimo necessário (DIEESE)",
+   "unidade_de_medida": "R$",
+   "denominador": null,
+   "denominador_literal": "Observa-se, portanto, uma grande desigualdade na relação entre território-rendimentos, que somada aos fatores reprodutivos podem ocasionar uma série A respeito desta média salarial, aponta-se a prospectiva do DIEESE entre o salário mínimo nominal e o salário mínimo necessário39, onde para o ano de 2"
+  },
+  {
+   "claim": "O Plano Piloto concentra 40,7% do total de ocupações do Distrito Federal.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0311",
+   "pagina": 107,
+   "valor": "40,7%",
+   "variavel": "ocupações concentradas no Plano Piloto",
+   "unidade_de_medida": "%",
+   "denominador": "total de ocupações do DF",
+   "denominador_literal": "A publicação mais recente da PDAD mostra uma grande concentração dos empregos no Plano Piloto, onde 40,7% do total de ocupações do Distrito Federal está concentrada nesta região."
+  },
+  {
+   "claim": "O uso de ônibus no deslocamento ao trabalho alcança 52,9% nas RAs de renda baixa, contra 11,7% nas de renda alta.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0311",
+   "pagina": 107,
+   "valor": "52,9%",
+   "variavel": "trabalhadores que usam ônibus para ir ao trabalho",
+   "unidade_de_medida": "%",
+   "denominador": "força de trabalho da região",
+   "denominador_literal": "Entre as regiões do grupo 3 e 4, apenas 37,2% e 36,2%, de sua população, respectivamente, trabalham na RA em que vivem (IPEDF, 2022, p.12), sendo o restante da força de trabalho destes grupos absorvido em outras O uso de ônibus para o deslocamento até o trabalho é imperativamente mais recorrente nas"
+  },
+  {
+   "claim": "Na PDAD 2022, 46,2% da população do Distrito Federal se identifica como parda.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0316",
+   "pagina": 110,
+   "valor": "46,2%",
+   "variavel": "população parda do Distrito Federal",
+   "unidade_de_medida": "%",
+   "denominador": "população total do DF",
+   "denominador_literal": "Do total da população, 46,2% se identifica como parda, 11,1%"
+  },
+  {
+   "claim": "A população negra representa 68,1% dos moradores do Grupo 4 de RAs (baixa renda), contra 38,8% no grupo de renda alta.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0317",
+   "pagina": 111,
+   "valor": "68,1%",
+   "variavel": "população negra no grupo de RAs de baixa renda",
+   "unidade_de_medida": "%",
+   "denominador": "população do grupo de RAs",
+   "denominador_literal": "no grupo de renda média- baixa representava 60,6% e para o grupo de renda baixa totalizava 68,1% do número de Os indicadores sobre a ocupação no mercado de trabalho, a se considerar os grupos de RAs, divididos por renda, complementam a caracterização da condição da população negra territorializada n"
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A pesquisa conclui que trabalho e território mantêm relação simbiótica: a mercantilização do espaço e a precarização da força de trabalho se reforçam mutuamente, e a divisão territorial do trabalho é a categoria que permite ler o uso concreto do território do Distrito Federal.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0005",
+   "pagina": 9
+  },
+  {
+   "claim": "O estudo se propõe a investigar as desigualdades socioterritoriais do Distrito Federal a partir das expressões da divisão territorial do trabalho, partindo do problema de que as condições de trabalho são muito desiguais dentro de um mesmo território, com convergência entre emprego e lugar precários.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0008",
+   "pagina": 12
+  },
+  {
+   "claim": "Brasília é analisada como 'frente pioneira' criada num quase vazio demográfico, que canalizou fluxos migratórios nacionais para o mercado de trabalho da construção e funcionou como oportunidade intermediária entre as regiões de origem dos migrantes e as cidades do Sudeste.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0110",
+   "pagina": 42
+  },
+  {
+   "claim": "A venda de terrenos públicos e a liberação de terras para conjuntos residenciais desviaram o projeto original de Brasília — no qual a terra urbana deveria ter função social — e abriram espaço ao mercado privado, elevando o preço da terra e empurrando a população de baixa renda para periferias cada vez mais distantes.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0115",
+   "pagina": 43
+  },
+  {
+   "claim": "Os acampamentos de obras da construção de Brasília deram origem a núcleos depois consolidados e regularizados — Cidade Livre, Vila Paranoá, Candangolândia e Vila Planalto —, enquanto a 'erradicação de invasões' da CEI (Companhia de Erradicação de Invasões) produziu Ceilândia em 1971 e as remoções anteriores criaram Taguatinga (1958), Gama e Sobradinho (1960).",
+   "unidade_id": "carvalho-2025-distrito-federal:u0116",
+   "pagina": 43
+  },
+  {
+   "claim": "A obra registra, com base em Maricato (2012), que as experiências municipais da 'nova escola de urbanismo' brasileira incluíram construções individuais ou coletivas com assistência técnica de arquitetos e engenheiros, ao lado de urbanização de favelas, regularização fundiária e segurança da posse.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0205",
+   "pagina": 70
+  },
+  {
+   "claim": "A obra observa que o Programa Casa Verde e Amarela (2021) reduziu a participação do setor público e ampliou a atuação de empresas privadas e de profissionais por meio de ações de Assistência Técnica para Habitação Social (ATHIS), ao mesmo tempo que deslocou a prioridade da faixa de renda 1 para a classe média e desvinculou a regularização fundiária de um projeto de habitação social mais amplo.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0225",
+   "pagina": 76
+  },
+  {
+   "claim": "A Sociedade de Habitação de Interesse Social (SHIS) do DF nasceu em 1962 como Sociedade de Habitação Econômica de Brasília e foi renomeada em 1964, marcando a estruturação da política de habitação social local.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0232",
+   "pagina": 77
+  },
+  {
+   "claim": "A política habitacional do Distrito Federal é marcada pela descontinuidade: cada administração abandona o procedimento da anterior, com recadastramentos e delongas que ampliam a lista de espera, enquanto unidades concluídas permanecem fechadas — caso dos 144 apartamentos da Quadra Econômica do Guará.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0237",
+   "pagina": 78
+  },
+  {
+   "claim": "O PDOT aprovado em 2009 (Lei Complementar 803) foi gestado num ambiente de estreita relação entre o governo do DF e o grande capital imobiliário e rentista, no contexto do governo Arruda, e sua avaliação ficou marcada por esse vínculo.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0249",
+   "pagina": 81
+  },
+  {
+   "claim": "O Ministério Público do DF e Territórios questionou o PDOT de 2009 em ação direta de inconstitucionalidade, sustentando que o plano assegurava prioritariamente a atividade econômica de empreendedores imobiliários, sem regras de demanda, participação popular ou previsão de regularização dos parcelamentos de baixa renda.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0253",
+   "pagina": 83
+  },
+  {
+   "claim": "Os índices de qualidade territorial diminuem à medida que se analisam as RAs de menor renda, tornando evidente que as qualidades territoriais guardam íntima relação com o nível de renda de seus habitantes e destinam territórios desequipados, subequipados ou precários às frações de classe mais baixa.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0163",
+   "pagina": 55
+  },
+  {
+   "claim": "Na avaliação comunitária do diagnóstico do PDOT (2024), as demandas por 'Gestão Social da Terra' e 'Habitação e Regularização Fundiária' foram pautadas pela necessidade de regularização fundiária em condomínios, assentamentos e áreas rurais, de forma incidente em todas as Regiões Administrativas.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0277",
+   "pagina": 93
+  },
+  {
+   "claim": "O mercado de trabalho do DF aloca os moradores das RAs de menor renda nos ramos de serviços mais precarizados — serviços domésticos, alojamento e alimentação, transporte e serviços administrativos —, que concentram os piores salários, enquanto as RAs de alta renda concentram os empregos públicos e formais melhor remunerados.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0303",
+   "pagina": 102
+  },
+  {
+   "claim": "A população negra tem maior incidência nas RAs de menor renda: 68,1% dos moradores do Grupo 4 (baixa renda), contra 38,8% no grupo de renda alta; a mesma tendência aparece na ocupação, em que a força de trabalho negra é 71,7% no grupo de média-baixa renda.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0317",
+   "pagina": 111
+  },
+  {
+   "claim": "No biênio 2022/2023 cresceu a inserção da mão de obra feminina na informalidade no DF, sobretudo como empregada do setor privado sem carteira assinada, e a obra registra a falta de dados continuados do SIDRA sobre informalidade por sexo no DF como obstáculo ao planejamento de políticas de trabalho e renda.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0335",
+   "pagina": 116
+  },
+  {
+   "claim": "A obra conclui que o planejamento territorial do DF foi capitaneado por interesses privados, com crescente seletividade dos equipamentos urbanos e insuficiência do mercado de trabalho para garantir o consumo e a territorialização das classes mais precarizadas.",
+   "unidade_id": "carvalho-2025-distrito-federal:u0346",
+   "pagina": 120
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A pesquisa se apoia em revisão documental e em dados secundários de instituições (IBGE, IPEDF, DIEESE, Codeplan), sem trabalho de campo, entrevistas ou levantamento primário (u0344).",
+  "O recorte é um único território — o Distrito Federal — e a análise busca suas determinações particulares, sem pretensão comparativa com outras metrópoles (u0342, u0344).",
+  "A autora alerta para a falta de dados continuados do SIDRA sobre informalidade segundo sexo no DF, o que limita a análise da divisão sexual do trabalho (u0335).",
+  "A avaliação da política urbana se detém no diagnóstico e na avaliação comunitária da revisão do PDOT em curso; prognóstico e propostas ainda estavam por vir quando a pesquisa foi escrita (u0284).",
+  "A obra recusa adotar uma posição teórica individual entre as correntes da renda fundiária e da localização, articulando-as apenas como recurso explicativo (u0084).",
+  "A própria obra pondera que a segregação socioespacial não é monocausal e que a relação renda-território se conforma de maneira heterogênea (u0092, u0174)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Que os resultados valem para o Brasil: o estudo é um estudo de caso do Distrito Federal, com suas determinações históricas próprias (construção de Brasília, terras públicas, SHIS, PDOT); generalizar para outras cidades ou para o país é indevido.",
+  "Que a obra mede o déficit habitacional do DF: ela não calcula déficit; usa o IBEU-DF, a PDAD e a PED-DF e cita o déficit apenas como noção de terceiros (u0225, u0270).",
+  "Que os percentuais de favelização por raça (9,5% para pessoas pretas, 8,7% para pardas, 4,4% para brancas e 2,3% para amarelas) são achados verificados desta ficha: o número aparece em unidade que o motor classificou como não medida (u0315), e por isso não foi promovido a achado quantitativo.",
+  "Que a taxa de desocupação feminina de 15,7% contra 8,7% masculina no 1º trimestre de 2023 é achado quantitativo desta ficha: a unidade correspondente também foi classificada como não medida (u0332); a afirmação qualitativa de que o desemprego feminino é maior se sustenta, o número isolado não foi tipado.",
+  "Que a obra analisa a ATHIS (Assistência Técnica para Habitação de Interesse Social) como objeto: ela apenas menciona ATHIS de passagem, ao tratar do Casa Verde e Amarela (u0225) e das experiências municipais de assistência técnica (u0205), sem examinar serviços, profissionais ou arranjos de ATHIS.",
+  "Que a queda do IBEU-DF com a renda demonstra causalidade: a obra apresenta uma associação descritiva entre grupos de renda e índices de bem-estar urbano, não um teste causal.",
+  "Que o PDOT de 2009 foi integralmente declarado inconstitucional: a ADI do MPDFT foi julgada parcialmente procedente e os dispositivos considerados inconstitucionais foram substituídos pela Lei Complementar 854/2012 (u0254, u0256).",
+  "Que os números de informalidade e rendimento (2023-2024) descrevem a situação atual: são dados de período específico, anteriores à escrita da ficha, e não podem ser atualizados por extrapolação.",
+  "Que os dados de capital social e doações de campanha (u0250, u0251) foram produzidos pela pesquisa: são registros da Receita Federal (2018) e de reportagens, citados pela obra para caracterizar a imbricação entre capital imobiliário e política urbana."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "A obra é uma dissertação de Política Social (Serviço Social/UnB) cujo objeto é a divisão territorial do trabalho no Distrito Federal, não a produção de habitação de interesse social. Entra no acervo de forma limítrofe, porque a questão habitacional é um de seus eixos centrais de análise: examina a política habitacional do DF e a SHIS, a regularização fundiária (ARIS, ARINE, PDOT), as condições habitacionais medidas pelo IBEU-DF e a correlação entre renda, raça e precariedade da moradia. Em relação a ATHIS, a obra é apenas tangencial: cita a Assistência Técnica para Habitação Social no contexto do Casa Verde e Amarela e a assistência técnica de arquitetos e engenheiros nas experiências municipais, sem analisá-la. Serve ao acervo como leitura sobre o quadro estrutural (terra, trabalho e segregação) em que a HIS e a ATHIS no DF se inscrevem."
+ }
 }

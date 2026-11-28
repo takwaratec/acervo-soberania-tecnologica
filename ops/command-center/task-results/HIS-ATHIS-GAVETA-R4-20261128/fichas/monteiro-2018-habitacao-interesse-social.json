@@ -1,199 +1,208 @@
 {
-  "obra": "monteiro-2018-habitacao-interesse-social",
-  "titulo": "Proposal of a method to evaluate technicians' and users' value perception in social housing",
-  "autoria": "Monteiro, Deyvid Aléx de Bitencourt; Miron, Luciana Inês Gomes",
-  "ano": 2018,
-  "tipo": "artigo",
-  "veiculo": "Programa de Pós-Graduação em Planejamento Urbano e Regional (PROPUR), Universidade Federal do Rio Grande do Sul (UFRGS) — vínculo institucional declarado pelos autores; a revista não é identificada no texto extraído",
-  "doi_ou_url": null,
-  "tese": "Comparar, por meio de um mesmo mapa hierárquico de valor, o valor que os técnicos de instituições públicas esperam de um empreendimento habitacional de interesse social e o valor que os moradores efetivamente percebem permite mostrar quais benefícios previstos pelo programa chegam de fato ao usuário e quais não chegam.",
-  "objetivo": "Apresentar um método para avaliar a percepção de valor esperado pelos técnicos de instituições públicas e a percepção de valor recebido pelos usuários (moradores) de empreendimentos habitacionais de interesse social (EHIS) brasileiros.",
-  "metodo": "Pesquisa construtiva (constructive/design research) em três fases: preparação, implementação com análise e discussão/disseminação. O instrumento de coleta foi montado a partir de constructos de pesquisas anteriores e de reuniões com técnicos da Prefeitura Municipal de Porto Alegre (PMPA), com dois testes piloto e validação por Alpha de Cronbach. O método foi aplicado em três estudos empíricos sequenciais em EHIS distintos do Programa Integrado Entrada da Cidade (PIEC), com questionário aplicado presencialmente em amostra aleatória simples de unidades ocupadas e entrevistas em profundidade pela técnica laddering; os dados foram tratados no SPSS, Excel e LadderUX (frequência, análise de correspondência, resíduos ajustados e Kruskal-Wallis).",
-  "corpus_da_obra": "Três empreendimentos habitacionais de interesse social do Programa Integrado Entrada da Cidade (PIEC), em Porto Alegre (RS), escolhidos junto aos técnicos; moradores das unidades ocupadas sorteados por amostra aleatória simples; técnicos da Prefeitura Municipal de Porto Alegre (PMPA) e pesquisadores do PROPUR e do Norie (UFRGS) como informantes da fase de preparação e de discussão dos resultados.",
-  "achados_quantitativos": [
-    {
-      "claim": "O método foi aplicado em três estudos empíricos sequenciais, cada um em um empreendimento habitacional de interesse social (EHIS) diferente do Programa Integrado Entrada da Cidade (PIEC).",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0017",
-      "pagina": 3,
-      "valor": "três",
-      "variavel": "estudos empíricos realizados",
-      "unidade_de_medida": "estudos",
-      "denominador": null
-    },
-    {
-      "claim": "O método fixa em cerca de dois terços — 66% — das relações da matriz de implicação o ponto de corte para identificar as percepções dominantes.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0020",
-      "pagina": 4,
-      "valor": "66%",
-      "variavel": "ponto de corte da matriz de implicação",
-      "unidade_de_medida": "%",
-      "denominador": "relações da matriz de implicação"
-    },
-    {
-      "claim": "A tabulação separa os dados em dois bancos, um quantitativo (questionário) e um qualitativo (entrevistas pela técnica laddering).",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0039",
-      "pagina": 8,
-      "valor": "dois",
-      "variavel": "bancos de dados resultantes da avaliação",
-      "unidade_de_medida": "bancos de dados",
-      "denominador": null
-    },
-    {
-      "claim": "No estudo 2, 6% dos responsáveis pela família estavam matriculados em universidades da capital gaúcha no momento da avaliação.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0047",
-      "pagina": 10,
-      "valor": "6%",
-      "variavel": "responsáveis familiares matriculados em universidade",
-      "unidade_de_medida": "%",
-      "denominador": "responsáveis familiares do estudo 2"
-    },
-    {
-      "claim": "As coletas de campo dos estudos 1 e 2 envolveram seis pesquisadores, e a do estudo 3 envolveu dois.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0063",
-      "pagina": 15,
-      "valor": "seis",
-      "variavel": "pesquisadores na coleta de dados",
-      "unidade_de_medida": "pesquisadores",
-      "denominador": null
-    },
-    {
-      "claim": "A facilidade de uso do método foi julgada a partir de três aspectos: preparação, implementação e análise das informações resultantes.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0064",
-      "pagina": 15,
-      "valor": "3",
-      "variavel": "aspectos de facilidade de uso do método",
-      "unidade_de_medida": "aspectos",
-      "denominador": null
-    },
-    {
-      "claim": "A implementação do estudo 3 durou cerca de um dia a mais que a dos estudos 1 e 2, porque o empreendimento tinha mais questionários a aplicar.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0065",
-      "pagina": 15,
-      "valor": "1",
-      "variavel": "duração da implementação da avaliação",
-      "unidade_de_medida": "dia",
-      "denominador": null
-    },
-    {
-      "claim": "O treinamento das equipes de coleta caiu de 30 minutos no estudo 1 para 20 minutos no estudo 2 e 15 minutos no estudo 3.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0066",
-      "pagina": 16,
-      "valor": "30",
-      "variavel": "tempo de treinamento para coleta de dados",
-      "unidade_de_medida": "min",
-      "denominador": null
-    },
-    {
-      "claim": "O mapeamento do valor esperado pelos técnicos foi estruturado em seis níveis de abstração, do atributo concreto ao objetivo do programa.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0067",
-      "pagina": 16,
-      "valor": "seis",
-      "variavel": "níveis de abstração do modelo",
-      "unidade_de_medida": "níveis",
-      "denominador": null
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "Na hierarquia de valor esperado do estudo 1, os técnicos da PMPA destacaram a adequação dos espaços ao uso, a qualidade construtiva e o conforto ambiental da unidade habitacional, além da qualidade da infraestrutura e dos serviços urbanos, do projeto social e da gestão de uso; no topo do modelo colocaram a melhoria da qualidade de vida dos usuários.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0028",
-      "pagina": 5
-    },
-    {
-      "claim": "Os atributos concretos do empreendimento variam pouco — unidade habitacional, empreendimento e entorno urbano —, mas os atributos abstratos mudam de um empreendimento para outro, o que obriga a revisar o banco de constructos a cada avaliação.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0030",
-      "pagina": 6
-    },
-    {
-      "claim": "O objetivo declarado dos programas habitacionais estudados, a melhoria da qualidade de vida dos usuários, é amplo e vago e varia conforme o empreendimento, exigindo revisão a cada avaliação.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0032",
-      "pagina": 6
-    },
-    {
-      "claim": "Nos três estudos houve índices altos de satisfação, com destaque para os serviços de infraestrutura urbana como água e energia elétrica; a insatisfação se concentrou no conforto ambiental da unidade habitacional e no espaço físico para estacionamento e áreas de lazer.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0043",
-      "pagina": 8
-    },
-    {
-      "claim": "Grande parte dos moradores já havia modificado a unidade, sobretudo com acessórios de proteção e vedação vertical (grades e muros) e revestimentos verticais (pintura e cerâmica); a pintura foi a alteração mais citada e aparece ligada à necessidade de manutenção pelo tempo de ocupação.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0046",
-      "pagina": 10
-    },
-    {
-      "claim": "Predominaram mulheres como responsáveis pela família, tendência possivelmente ligada à prioridade do programa na concessão de títulos a mulheres, e predominaram responsáveis com primeiro grau completo, o que a obra lê como avanço em relação ao estudo de Miron (2008).",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0047",
-      "pagina": 10
-    },
-    {
-      "claim": "Os principais motivos para a família permanecer no empreendimento foram a sensação de segurança e a familiaridade com o lugar; o motivo predominante para não permanecer foi a inadequação dos espaços aos usos da família atual.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0048",
-      "pagina": 10
-    },
-    {
-      "claim": "No estudo 1 o atributo concreto 'empreendimento' concentrou os benefícios mais percebidos e os motivos de permanência; nos estudos 2 e 3 esse papel coube ao 'entorno urbano'; o atributo 'unidade habitacional' reuniu os benefícios menos percebidos, a maior insatisfação e os principais motivos de saída nos três estudos, sendo a principal oportunidade de melhoria.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0049",
-      "pagina": 10
-    },
-    {
-      "claim": "Os mapas revelaram benefícios percebidos pelos usuários que os técnicos da PMPA não haviam previsto e benefícios esperados pelos técnicos que os usuários não perceberam, principalmente os ligados à unidade habitacional.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0057",
-      "pagina": 13
-    },
-    {
-      "claim": "A comparação entre valor esperado e valor recebido reforça que as percepções sobre um mesmo empreendimento são complexas e conflitantes, e explicitar esses conflitos ajuda a entender como valores pessoais moldam a percepção de cada grupo.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0058",
-      "pagina": 15
-    },
-    {
-      "claim": "A fase de preparação da avaliação foi a mais crítica quanto à facilidade de uso do método, porque muitos técnicos da PMPA nunca haviam participado da avaliação de um empreendimento habitacional de interesse social.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0062",
-      "pagina": 15
-    },
-    {
-      "claim": "A pesquisa tentou incluir os técnicos da PMPA na coleta de campo, mas não obteve retorno satisfatório por causa do período de fim de ano, de modo que a coleta ficou com as equipes de pesquisa.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0063",
-      "pagina": 15
-    },
-    {
-      "claim": "No contexto dos programas habitacionais brasileiros os atributos concretos e os objetivos esperados tendem a convergir entre empreendimentos, enquanto atributos abstratos e consequências de uso funcionais e psicossociais variam, o que sustenta o caráter adaptável do método.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0067",
-      "pagina": 16
-    },
-    {
-      "claim": "O mapeamento do lado dos usuários mostrou que o objetivo genérico 'melhoria da qualidade de vida' escondia valores mais concretos, como igualdade de direitos, liberdade, felicidade e prosperidade.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0073",
-      "pagina": 17
-    },
-    {
-      "claim": "Os próprios técnicos avaliaram o método como de fácil uso e compreensão e demonstraram interesse em aplicá-lo na avaliação de empreendimentos futuros.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0076",
-      "pagina": 17
-    },
-    {
-      "claim": "Entre os resultados centrais estão a identificação de benefícios percebidos pelos usuários e não esperados pelos técnicos e a explicitação dos níveis mais abstratos da percepção dos usuários, que traduzem o objetivo usado nos programas habitacionais brasileiros.",
-      "unidade_id": "monteiro-2018-habitacao-interesse-social:u0000",
-      "pagina": 1
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "O artigo apresenta as contribuições do método, não o conjunto completo dos resultados de cada estudo empírico (u0022).",
-    "O banco de atributos abstratos, consequências de uso e objetivos é genérico e precisa ser revisto, com acréscimo ou retirada de constructos, a cada empreendimento avaliado (u0030, u0031, u0032).",
-    "A fase de preparação da avaliação foi a mais crítica em facilidade de uso, porque muitos técnicos da PMPA nunca haviam participado de avaliação de EHIS (u0062).",
-    "Os técnicos da PMPA não participaram efetivamente da coleta de campo, por falta de retorno no período de fim de ano (u0063).",
-    "Entre os três aspectos de facilidade de uso, a análise das informações resultantes foi a etapa que demandou mais tempo (u0064).",
-    "As pesquisas futuras precisam refinar o instrumento de coleta, a análise, a representação e a apresentação dos resultados, e inserir a avaliação no processo de desenvolvimento de outros EHIS (u0074)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode afirmar que os índices de satisfação e insatisfação valham para o conjunto dos empreendimentos habitacionais de interesse social brasileiros: a base são três empreendimentos de um único programa (PIEC), em Porto Alegre, com amostra própria por empreendimento (u0017, u0018).",
-    "Não se pode dizer que a unidade habitacional seja o componente de pior qualidade da habitação de interesse social no país: nos três casos ela concentrou os benefícios menos percebidos e a maior insatisfação, resultado localizado nesses empreendimentos (u0049, u0056).",
-    "Não se pode tratar 'melhoria da qualidade de vida' como variável medida: a obra afirma que o termo é amplo e vago e que os usuários expressam valores mais concretos (u0032, u0073).",
-    "Não se pode atribuir os percentuais de intenção de permanência (59%, 67% e 72%) a um denominador declarado: o texto não explicita o universo de famílias entrevistadas por empreendimento, e as unidades que trazem esses números não foram tipificadas como medida pelo motor de curadoria (u0044, u0048).",
-    "Não se pode afirmar que o método melhora os resultados dos empreendimentos: a obra diz que a convergência entre as percepções 'pode estar relacionada' a resultados mais satisfatórios, uma associação sugerida e não testada (u0074).",
-    "Não se pode generalizar que técnicos e usuários sempre divergem: a obra relata convergências e divergências, e elas variam de um empreendimento para outro (u0057, u0058).",
-    "Não se pode usar a queda do tempo de treinamento (30, 20 e 15 minutos) como prova de eficiência do método em geral: são três aplicações feitas pela mesma equipe, que aprendeu com as anteriores (u0065, u0066)."
-  ],
-  "pertinencia": {
-    "escopo": "HIS",
-    "justificativa": "A obra trata diretamente de empreendimentos habitacionais de interesse social (EHIS) e propõe um método de avaliação pós-ocupação que cruza o valor esperado pelos técnicos públicos com o valor percebido pelos moradores; entra no acervo como referência metodológica de avaliação de HIS. Não é ATHIS: não discute assistência técnica, projeto ou autoconstrução, e seu objeto são empreendimentos prontos do PIEC em Porto Alegre."
+ "obra": "monteiro-2018-habitacao-interesse-social",
+ "titulo": "Proposal of a method to evaluate technicians' and users' value perception in social housing",
+ "autoria": "Monteiro, Deyvid Aléx de Bitencourt; Miron, Luciana Inês Gomes",
+ "ano": 2018,
+ "tipo": "artigo",
+ "veiculo": "Programa de Pós-Graduação em Planejamento Urbano e Regional (PROPUR), Universidade Federal do Rio Grande do Sul (UFRGS) — vínculo institucional declarado pelos autores; a revista não é identificada no texto extraído",
+ "doi_ou_url": null,
+ "tese": "Comparar, por meio de um mesmo mapa hierárquico de valor, o valor que os técnicos de instituições públicas esperam de um empreendimento habitacional de interesse social e o valor que os moradores efetivamente percebem permite mostrar quais benefícios previstos pelo programa chegam de fato ao usuário e quais não chegam.",
+ "objetivo": "Apresentar um método para avaliar a percepção de valor esperado pelos técnicos de instituições públicas e a percepção de valor recebido pelos usuários (moradores) de empreendimentos habitacionais de interesse social (EHIS) brasileiros.",
+ "metodo": "Pesquisa construtiva (constructive/design research) em três fases: preparação, implementação com análise e discussão/disseminação. O instrumento de coleta foi montado a partir de constructos de pesquisas anteriores e de reuniões com técnicos da Prefeitura Municipal de Porto Alegre (PMPA), com dois testes piloto e validação por Alpha de Cronbach. O método foi aplicado em três estudos empíricos sequenciais em EHIS distintos do Programa Integrado Entrada da Cidade (PIEC), com questionário aplicado presencialmente em amostra aleatória simples de unidades ocupadas e entrevistas em profundidade pela técnica laddering; os dados foram tratados no SPSS, Excel e LadderUX (frequência, análise de correspondência, resíduos ajustados e Kruskal-Wallis).",
+ "corpus_da_obra": "Três empreendimentos habitacionais de interesse social do Programa Integrado Entrada da Cidade (PIEC), em Porto Alegre (RS), escolhidos junto aos técnicos; moradores das unidades ocupadas sorteados por amostra aleatória simples; técnicos da Prefeitura Municipal de Porto Alegre (PMPA) e pesquisadores do PROPUR e do Norie (UFRGS) como informantes da fase de preparação e de discussão dos resultados.",
+ "achados_quantitativos": [
+  {
+   "claim": "O método foi aplicado em três estudos empíricos sequenciais, cada um em um empreendimento habitacional de interesse social (EHIS) diferente do Programa Integrado Entrada da Cidade (PIEC).",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0017",
+   "pagina": 3,
+   "valor": "três",
+   "variavel": "estudos empíricos realizados",
+   "unidade_de_medida": "estudos",
+   "denominador": null,
+   "denominador_literal": "Durante o processo de construção do Método de Avaliação foram realizadas três apresentações, as quais originaram discussões e contribuições para essa fase da pesquisa."
+  },
+  {
+   "claim": "O método fixa em cerca de dois terços — 66% — das relações da matriz de implicação o ponto de corte para identificar as percepções dominantes.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0020",
+   "pagina": 4,
+   "valor": "66%",
+   "variavel": "ponto de corte da matriz de implicação",
+   "unidade_de_medida": "%",
+   "denominador": "relações da matriz de implicação",
+   "denominador_literal": "(d) determinação das orientações de percepções dominantes por meio de um ponto de corte que deve representar cerca de dois terços (2/3 ou 66%) de todas as relações da matriz de implicação."
+  },
+  {
+   "claim": "A tabulação separa os dados em dois bancos, um quantitativo (questionário) e um qualitativo (entrevistas pela técnica laddering).",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0039",
+   "pagina": 8,
+   "valor": "dois",
+   "variavel": "bancos de dados resultantes da avaliação",
+   "unidade_de_medida": "bancos de dados",
+   "denominador": null,
+   "denominador_literal": "Os dados resultantes foram divididos em dois bancos de dados: quantitativos e qualitativos."
+  },
+  {
+   "claim": "No estudo 2, 6% dos responsáveis pela família estavam matriculados em universidades da capital gaúcha no momento da avaliação.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0047",
+   "pagina": 10,
+   "valor": "6%",
+   "variavel": "responsáveis familiares matriculados em universidade",
+   "unidade_de_medida": "%",
+   "denominador": "responsáveis familiares do estudo 2",
+   "denominador_literal": "Outro dado interessante nas avaliações é o acesso dos responsáveis ao curso superior, especialmente no estudo 2, o qual evidenciou que 6% desses responsáveis estavam, até o momento da avaliação, matriculadas em universidades da capital gaúcha."
+  },
+  {
+   "claim": "As coletas de campo dos estudos 1 e 2 envolveram seis pesquisadores, e a do estudo 3 envolveu dois.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0063",
+   "pagina": 15,
+   "valor": "seis",
+   "variavel": "pesquisadores na coleta de dados",
+   "unidade_de_medida": "pesquisadores",
+   "denominador": null,
+   "denominador_literal": "Para a implementação da avaliação nos estudos 1 e 2 houve a participação de seis pesquisadores, enquanto no estudo 3 houve a participação de dois pesquisadores."
+  },
+  {
+   "claim": "A facilidade de uso do método foi julgada a partir de três aspectos: preparação, implementação e análise das informações resultantes.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0064",
+   "pagina": 15,
+   "valor": "3",
+   "variavel": "aspectos de facilidade de uso do método",
+   "unidade_de_medida": "aspectos",
+   "denominador": null,
+   "denominador_literal": "Já as informações dos estudos 2 e 3 foram analisadas pelo pesquisador."
+  },
+  {
+   "claim": "A implementação do estudo 3 durou cerca de um dia a mais que a dos estudos 1 e 2, porque o empreendimento tinha mais questionários a aplicar.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0065",
+   "pagina": 15,
+   "valor": "1",
+   "variavel": "duração da implementação da avaliação",
+   "unidade_de_medida": "dia",
+   "denominador": null,
+   "denominador_literal": "A Tabela 2 permite observar uma redução no tempo de treinamento das equipes para a coleta de dados, possivelmente em virtude da aprendizagem dessa fase nos estudos 1 e 2."
+  },
+  {
+   "claim": "O treinamento das equipes de coleta caiu de 30 minutos no estudo 1 para 20 minutos no estudo 2 e 15 minutos no estudo 3.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0066",
+   "pagina": 16,
+   "valor": "30",
+   "variavel": "tempo de treinamento para coleta de dados",
+   "unidade_de_medida": "min",
+   "denominador": null,
+   "denominador_literal": "Treinamento para a coleta de dados 30 min 20 min 15 min A presente pesquisa foi norteada pelo objetivo principal de apresentar um método proposto para avaliação da percepção de valor esperado pelos técnicos de instituições públicas e recebido pelos usuários de empreendimentos habitacionais de intere"
+  },
+  {
+   "claim": "O mapeamento do valor esperado pelos técnicos foi estruturado em seis níveis de abstração, do atributo concreto ao objetivo do programa.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0067",
+   "pagina": 16,
+   "valor": "seis",
+   "variavel": "níveis de abstração do modelo",
+   "unidade_de_medida": "níveis",
+   "denominador": null,
+   "denominador_literal": "O mapeamento hierárquico de valor estruturado a partir da percepção dos técnicos (valor esperado) foi abordado a partir de seis níveis de abstração, os quais possibilitaram maior detalhamento entre os níveis que compõem a hierarquia de valor, como recomendado por Gutman (1982)."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "Na hierarquia de valor esperado do estudo 1, os técnicos da PMPA destacaram a adequação dos espaços ao uso, a qualidade construtiva e o conforto ambiental da unidade habitacional, além da qualidade da infraestrutura e dos serviços urbanos, do projeto social e da gestão de uso; no topo do modelo colocaram a melhoria da qualidade de vida dos usuários.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0028",
+   "pagina": 5
+  },
+  {
+   "claim": "Os atributos concretos do empreendimento variam pouco — unidade habitacional, empreendimento e entorno urbano —, mas os atributos abstratos mudam de um empreendimento para outro, o que obriga a revisar o banco de constructos a cada avaliação.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0030",
+   "pagina": 6
+  },
+  {
+   "claim": "O objetivo declarado dos programas habitacionais estudados, a melhoria da qualidade de vida dos usuários, é amplo e vago e varia conforme o empreendimento, exigindo revisão a cada avaliação.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0032",
+   "pagina": 6
+  },
+  {
+   "claim": "Nos três estudos houve índices altos de satisfação, com destaque para os serviços de infraestrutura urbana como água e energia elétrica; a insatisfação se concentrou no conforto ambiental da unidade habitacional e no espaço físico para estacionamento e áreas de lazer.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0043",
+   "pagina": 8
+  },
+  {
+   "claim": "Grande parte dos moradores já havia modificado a unidade, sobretudo com acessórios de proteção e vedação vertical (grades e muros) e revestimentos verticais (pintura e cerâmica); a pintura foi a alteração mais citada e aparece ligada à necessidade de manutenção pelo tempo de ocupação.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0046",
+   "pagina": 10
+  },
+  {
+   "claim": "Predominaram mulheres como responsáveis pela família, tendência possivelmente ligada à prioridade do programa na concessão de títulos a mulheres, e predominaram responsáveis com primeiro grau completo, o que a obra lê como avanço em relação ao estudo de Miron (2008).",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0047",
+   "pagina": 10
+  },
+  {
+   "claim": "Os principais motivos para a família permanecer no empreendimento foram a sensação de segurança e a familiaridade com o lugar; o motivo predominante para não permanecer foi a inadequação dos espaços aos usos da família atual.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0048",
+   "pagina": 10
+  },
+  {
+   "claim": "No estudo 1 o atributo concreto 'empreendimento' concentrou os benefícios mais percebidos e os motivos de permanência; nos estudos 2 e 3 esse papel coube ao 'entorno urbano'; o atributo 'unidade habitacional' reuniu os benefícios menos percebidos, a maior insatisfação e os principais motivos de saída nos três estudos, sendo a principal oportunidade de melhoria.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0049",
+   "pagina": 10
+  },
+  {
+   "claim": "Os mapas revelaram benefícios percebidos pelos usuários que os técnicos da PMPA não haviam previsto e benefícios esperados pelos técnicos que os usuários não perceberam, principalmente os ligados à unidade habitacional.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0057",
+   "pagina": 13
+  },
+  {
+   "claim": "A comparação entre valor esperado e valor recebido reforça que as percepções sobre um mesmo empreendimento são complexas e conflitantes, e explicitar esses conflitos ajuda a entender como valores pessoais moldam a percepção de cada grupo.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0058",
+   "pagina": 15
+  },
+  {
+   "claim": "A fase de preparação da avaliação foi a mais crítica quanto à facilidade de uso do método, porque muitos técnicos da PMPA nunca haviam participado da avaliação de um empreendimento habitacional de interesse social.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0062",
+   "pagina": 15
+  },
+  {
+   "claim": "A pesquisa tentou incluir os técnicos da PMPA na coleta de campo, mas não obteve retorno satisfatório por causa do período de fim de ano, de modo que a coleta ficou com as equipes de pesquisa.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0063",
+   "pagina": 15
+  },
+  {
+   "claim": "No contexto dos programas habitacionais brasileiros os atributos concretos e os objetivos esperados tendem a convergir entre empreendimentos, enquanto atributos abstratos e consequências de uso funcionais e psicossociais variam, o que sustenta o caráter adaptável do método.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0067",
+   "pagina": 16
+  },
+  {
+   "claim": "O mapeamento do lado dos usuários mostrou que o objetivo genérico 'melhoria da qualidade de vida' escondia valores mais concretos, como igualdade de direitos, liberdade, felicidade e prosperidade.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0073",
+   "pagina": 17
+  },
+  {
+   "claim": "Os próprios técnicos avaliaram o método como de fácil uso e compreensão e demonstraram interesse em aplicá-lo na avaliação de empreendimentos futuros.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0076",
+   "pagina": 17
+  },
+  {
+   "claim": "Entre os resultados centrais estão a identificação de benefícios percebidos pelos usuários e não esperados pelos técnicos e a explicitação dos níveis mais abstratos da percepção dos usuários, que traduzem o objetivo usado nos programas habitacionais brasileiros.",
+   "unidade_id": "monteiro-2018-habitacao-interesse-social:u0000",
+   "pagina": 1
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "O artigo apresenta as contribuições do método, não o conjunto completo dos resultados de cada estudo empírico (u0022).",
+  "O banco de atributos abstratos, consequências de uso e objetivos é genérico e precisa ser revisto, com acréscimo ou retirada de constructos, a cada empreendimento avaliado (u0030, u0031, u0032).",
+  "A fase de preparação da avaliação foi a mais crítica em facilidade de uso, porque muitos técnicos da PMPA nunca haviam participado de avaliação de EHIS (u0062).",
+  "Os técnicos da PMPA não participaram efetivamente da coleta de campo, por falta de retorno no período de fim de ano (u0063).",
+  "Entre os três aspectos de facilidade de uso, a análise das informações resultantes foi a etapa que demandou mais tempo (u0064).",
+  "As pesquisas futuras precisam refinar o instrumento de coleta, a análise, a representação e a apresentação dos resultados, e inserir a avaliação no processo de desenvolvimento de outros EHIS (u0074)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode afirmar que os índices de satisfação e insatisfação valham para o conjunto dos empreendimentos habitacionais de interesse social brasileiros: a base são três empreendimentos de um único programa (PIEC), em Porto Alegre, com amostra própria por empreendimento (u0017, u0018).",
+  "Não se pode dizer que a unidade habitacional seja o componente de pior qualidade da habitação de interesse social no país: nos três casos ela concentrou os benefícios menos percebidos e a maior insatisfação, resultado localizado nesses empreendimentos (u0049, u0056).",
+  "Não se pode tratar 'melhoria da qualidade de vida' como variável medida: a obra afirma que o termo é amplo e vago e que os usuários expressam valores mais concretos (u0032, u0073).",
+  "Não se pode atribuir os percentuais de intenção de permanência (59%, 67% e 72%) a um denominador declarado: o texto não explicita o universo de famílias entrevistadas por empreendimento, e as unidades que trazem esses números não foram tipificadas como medida pelo motor de curadoria (u0044, u0048).",
+  "Não se pode afirmar que o método melhora os resultados dos empreendimentos: a obra diz que a convergência entre as percepções 'pode estar relacionada' a resultados mais satisfatórios, uma associação sugerida e não testada (u0074).",
+  "Não se pode generalizar que técnicos e usuários sempre divergem: a obra relata convergências e divergências, e elas variam de um empreendimento para outro (u0057, u0058).",
+  "Não se pode usar a queda do tempo de treinamento (30, 20 e 15 minutos) como prova de eficiência do método em geral: são três aplicações feitas pela mesma equipe, que aprendeu com as anteriores (u0065, u0066)."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "A obra trata diretamente de empreendimentos habitacionais de interesse social (EHIS) e propõe um método de avaliação pós-ocupação que cruza o valor esperado pelos técnicos públicos com o valor percebido pelos moradores; entra no acervo como referência metodológica de avaliação de HIS. Não é ATHIS: não discute assistência técnica, projeto ou autoconstrução, e seu objeto são empreendimentos prontos do PIEC em Porto Alegre."
+ }
 }

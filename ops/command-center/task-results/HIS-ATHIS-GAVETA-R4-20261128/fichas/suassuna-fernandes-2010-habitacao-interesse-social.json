@@ -18,7 +18,8 @@
    "valor": "5.168",
    "variavel": "moradias no território",
    "unidade_de_medida": "unidades habitacionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Entretanto, se observados apenas pela ótica quantitativa de intervenção local, representam pouco mais de 20% do total das moradias do território, que são de 5.168 unidades habitacionais, como demonstra este estudo."
   },
   {
    "claim": "As cinco intervenções urbanísticas feitas em Brasília Teimosa alcançaram 21,74% das 5.168 moradias do território.",
@@ -27,7 +28,8 @@
    "valor": "21,74%",
    "variavel": "moradias objeto de reassentamento",
    "unidade_de_medida": "%",
-   "denominador": "5.168 moradias do território"
+   "denominador": "5.168 moradias do território",
+   "denominador_literal": "aspecto negativo, de que o sistema do PREZEIS não dialoga com o sistema do OP, também guarda correlação com os anteriores, posto que as representações do OP politicamente independem de uma articulação com o PREZEIS, o que pode auxiliar ainda mais na fragmentação citada anteriormente, embora estes se"
   },
   {
    "claim": "Aplicados ao território de 72 ha de Brasília Teimosa, os parâmetros urbanísticos em vigor comportariam 2.160 unidades habitacionais térreas.",
@@ -36,7 +38,8 @@
    "valor": "2.160",
    "variavel": "unidades habitacionais térreas comportadas pelos parâmetros vigentes",
    "unidade_de_medida": "unidades",
-   "denominador": "72 ha"
+   "denominador": "72 ha",
+   "denominador_literal": "Pelos parâmetros urbanísticos em vigor atualmente – recuos, espaços para circulação viária e de lazer, equipamentos comunitários, entre outros - desde que aplicados ao território de 72 ha de Brasília Teimosa, comportariam 2.160 unidades habitacionais térreas."
   },
   {
    "claim": "O Conjunto Residencial Brasília Teimosa tem 240 unidades habitacionais.",
@@ -45,7 +48,8 @@
    "valor": "240",
    "variavel": "unidades habitacionais do conjunto",
    "unidade_de_medida": "unidades",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "verticalizado formalmente na concepção arquitetônica original, foi o Conjunto Residencial Brasília Teimosa, que possui 240 unidades habitacionais, e implantado em terreno vizinho à Vila Teimosinho, possui a mesma área: 1,3 ha."
   },
   {
    "claim": "O Conjunto Residencial Brasília Teimosa foi implantado em terreno de 1,3 ha, vizinho à Vila Teimosinho.",
@@ -54,7 +58,8 @@
    "valor": "1,3",
    "variavel": "área do terreno do conjunto",
    "unidade_de_medida": "hectares",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "verticalizado formalmente na concepção arquitetônica original, foi o Conjunto Residencial Brasília Teimosa, que possui 240 unidades habitacionais, e implantado em terreno vizinho à Vila Teimosinho, possui a mesma área: 1,3 ha."
   },
   {
    "claim": "O conjunto foi projetado com 15 edifícios de térreo mais três andares, com 16 apartamentos por bloco.",
@@ -63,7 +68,8 @@
    "valor": "15",
    "variavel": "edifícios do conjunto",
    "unidade_de_medida": "edifícios",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "No projeto original, a sua descrição diz este constituir-se de um conjunto de 15 edifícios tipo caixão, térreo mais tres andares, distribuídos em 16 apartamentos por bloco, o que totaliza 240 unidades habitacionais."
   },
   {
    "claim": "O programa Recife Sem Palafitas retirou 561 palafitas na requalificação da orla de Brasília Teimosa.",
@@ -72,7 +78,8 @@
    "valor": "561",
    "variavel": "palafitas removidas",
    "unidade_de_medida": "palafitas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Mais recentemente o Recife Sem Palafitas, programa de urbanização da Prefeitura do Recife, realizou por meio do projeto de requalificação da orla à beira-mar de Brasília Teimosa, a retirada de 561 palafitas, que motivaram a transferência dessas O quadro das políticas sociais começou a se alterar na "
   },
   {
    "claim": "A municipalidade calculava em 26 mil unidades o universo de palafitas do Recife, o que relativiza a marca de 561 retiradas em Brasília Teimosa.",
@@ -81,7 +88,8 @@
    "valor": "26 mil",
    "variavel": "palafitas no Recife",
    "unidade_de_medida": "unidades",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Para os moradores, atualmente, o PREZEIS não é percebido como uma proteção ao território.Também a institucionalidade do Fundo do Prezeis apenas foi ressaltada pelas gestoras entrevistadas, o que talvez, explique a ausência nos discursos dos demais entrevistados moradores, quanto à percepção A retira"
   },
   {
    "claim": "As ZEIS consolidadas ocupam aproximadamente 85% das áreas de favela do Recife.",
@@ -90,7 +98,8 @@
    "valor": "85%",
    "variavel": "áreas de favela ocupadas por ZEIS consolidadas",
    "unidade_de_medida": "%",
-   "denominador": "áreas de favela do Recife"
+   "denominador": "áreas de favela do Recife",
+   "denominador_literal": "Das sessenta e seis ( Tabela 1, a seguir) Zonas Especiais de Interesse Social – ZEIS7, se encontram consolidadas ocupando aproximadamente 85% das áreas de favela no Recife (MIRANDA,L."
   },
   {
    "claim": "O Recife tem 66 Zonas Especiais de Interesse Social (ZEIS), além de 25 ZEPAs e 33 ZEPHs, distribuídas em 94 bairros.",
@@ -99,7 +108,8 @@
    "valor": "66",
    "variavel": "ZEIS no Recife",
    "unidade_de_medida": "ZEIS",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Às questões da territorialidade, como conceituado por Lima (2005), somam-se às da vulnerabilidade da moradia, que apesar de se encontrarem num ambiente de proteção da lei específica das ZEIS, apontam por outros instrumentos de urbanização dessas áreas, suas fragilidades e especificidades em mais 66 "
   },
   {
    "claim": "Em 1983, a Lei municipal 14.511/83 instituiu pioneiramente 27 ZEIS no Recife.",
@@ -108,7 +118,8 @@
    "valor": "27",
    "variavel": "ZEIS instituídas em 1983",
    "unidade_de_medida": "áreas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Estas, foram pioneiramente instituídas no Recife por meio da Lei 14.511/83, de 17.01.1983, específica de Uso e Ocupação do Solo Urbano, e totalizaram àquela época, 27 dessas áreas."
   },
   {
    "claim": "Segundo a fonte citada pela obra (Cavalcanti, Lyra e Avelino, 2008), cerca de 42% da população do Recife estava concentrada nas ZEIS, o que correspondia a aproximadamente 150.000 domicílios.",
@@ -117,7 +128,8 @@
    "valor": "42%",
    "variavel": "população residente em ZEIS",
    "unidade_de_medida": "%",
-   "denominador": "população do Recife"
+   "denominador": "população do Recife",
+   "denominador_literal": "Se há uma hierarquia a que podemos classificar no planejamento urbano, o primeiro lugar certamente é do Plano Diretor, como se encontra definido nas suas diretrizes e planos setoriais e como Dados que são 66 ZEIS no Recife, cabe à gestão realizar da tarefa de planejá-las, num amplo leque de priorida"
   },
   {
    "claim": "Brasília Teimosa ocupa uma área de 72,7 hectares.",
@@ -126,7 +138,8 @@
    "valor": "72,7",
    "variavel": "área da ZEIS",
    "unidade_de_medida": "hectares",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Território repleto de ciclos da ocupação por moradia popular, Brasília Teimosa se apresenta numa área de 72,7 hectares e possui uma população de 20.464 36 Fonte:Câmara de Urbanização do PREZEIS-BD ZEIS OBSERVATÓRIO PE."
   },
   {
    "claim": "Brasília Teimosa tinha população de 20.464 habitantes, segundo o Censo IBGE 2000 citado pela obra.",
@@ -135,7 +148,8 @@
    "valor": "20.464",
    "variavel": "população residente",
    "unidade_de_medida": "habitantes",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Território repleto de ciclos da ocupação por moradia popular, Brasília Teimosa se apresenta numa área de 72,7 hectares e possui uma população de 20.464 36 Fonte:Câmara de Urbanização do PREZEIS-BD ZEIS OBSERVATÓRIO PE."
   },
   {
    "claim": "A densidade de Brasília Teimosa era de 292,78 habitantes por hectare, próxima à de Mangueira (290,15 hab/ha).",
@@ -144,7 +158,8 @@
    "valor": "292,78",
    "variavel": "densidade demográfica",
    "unidade_de_medida": "hab/ha",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "É o caso de Brasília Teimosa (292,78 hab/ha) e Mangueira (290,15 hab/ha)."
   },
   {
    "claim": "A densidade construtiva dos imóveis residenciais de Brasília Teimosa era de 7,79 m² por habitante, a terceira maior taxa do Recife.",
@@ -153,7 +168,8 @@
    "valor": "7,79",
    "variavel": "densidade construtiva",
    "unidade_de_medida": "m²/habitante",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Chama atenção nesta ZEIS a questão da moradia e sua alta densidade construtiva dos imóveis residenciais de m² por habitante de, 7,79 (m²/hab)9, o que lhe confere o carater da terceira maior taxa do Recife, conforme Cavalcanti, Lyra e Entre outros indicadores, entretanto, vale ressaltar os dessas hab"
   },
   {
    "claim": "A Liga Social Contra o Mocambo demoliu 12.433 mocambos em quatro anos de existência.",
@@ -162,7 +178,8 @@
    "valor": "12.433",
    "variavel": "mocambos demolidos",
    "unidade_de_medida": "moradias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Os quatros anos de existência da Liga Social Contra o Mocambo registram a demolição de 12.433 mil moradias do tipo mocambo,construindo em substituição apenas 5.415 mil novas habitações."
   },
   {
    "claim": "No mesmo período, a Liga Social Contra o Mocambo construiu apenas 5.415 novas habitações em substituição aos mocambos demolidos.",
@@ -171,7 +188,8 @@
    "valor": "5.415",
    "variavel": "habitações construídas em substituição",
    "unidade_de_medida": "habitações",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Os quatros anos de existência da Liga Social Contra o Mocambo registram a demolição de 12.433 mil moradias do tipo mocambo,construindo em substituição apenas 5.415 mil novas habitações."
   },
   {
    "claim": "A população urbana brasileira passou de 26,3% do total em 1940 para 81,2% em 2000.",
@@ -180,7 +198,8 @@
    "valor": "81,2%",
    "variavel": "população urbana no país em 2000",
    "unidade_de_medida": "%",
-   "denominador": "população total do Brasil"
+   "denominador": "população total do Brasil",
+   "denominador_literal": "Em 2000 ela é de 81,2%."
   },
   {
    "claim": "Os dois terrenos destinados ao reassentamento das Vilas da Prata e da Beira-mar somavam 2 ha e comportariam apenas 176 lotes de 6 m por 10 m.",
@@ -189,7 +208,8 @@
    "valor": "176",
    "variavel": "lotes residenciais previstos",
    "unidade_de_medida": "lotes",
-   "denominador": "2 ha"
+   "denominador": "2 ha",
+   "denominador_literal": "Nas recomendações ainda são propostas a elaboração de estudos econômicos e linhas de crédito especiais destinados a Um dado quanto às áreas destinadas ao reassentamento das famílias das Vilas da Prata e da Beira-mar: os dois terrenos juntos somavam apenas dois hectares o que comportariam apenas 176 "
   },
   {
    "claim": "Na Vila da Prata, os lotes têm em média 65,00 m².",
@@ -198,7 +218,8 @@
    "valor": "65,00",
    "variavel": "área média dos lotes",
    "unidade_de_medida": "m²",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Localizado numa área de 1,3 ha, esse assentamento tem como características físicas os lotes com 65,00 m2 em média, dispostos em 8 quadras interligadas por ruas de 5,00 m de largura e por uma rua de acesso ao conjunto, a qual contorna uma pequena praça que serve à comunidade e onde foi construída Ess"
   },
   {
    "claim": "No início da intervenção de 1979, os becos de acesso da Vila da Prata tinham no máximo 2 metros de largura.",
@@ -207,7 +228,8 @@
    "valor": "2 metros",
    "variavel": "largura dos becos de acesso",
    "unidade_de_medida": "metros",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "No Projeto Teimosinho foram identificados três eixos principais: a legalização e parcelamento do solo urbano, a urbanização por meio da implantação de Na ocasião do início da intervenção, em 1979, segundo informado no Projeto Teimosinho, todos os prédios da Vila da Prata eram precários, com estrutur"
   },
   {
    "claim": "O documento do programa Recife Sem Palafitas registrava 421 áreas pobres no Recife, das quais 144 em risco de desabamento e 136 de inundação.",
@@ -216,7 +238,8 @@
    "valor": "421",
    "variavel": "áreas pobres no Recife",
    "unidade_de_medida": "áreas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Como apresentado no documento Recife Sem Palafitas41, existem 421 áreas pobres no Recife, das quais 144 em zonas de riscos de desabamento e 136 de inundação."
   },
   {
    "claim": "O parâmetro de moradia adequada adotado exige lote com área igual ou superior a 44 m².",
@@ -225,7 +248,8 @@
    "valor": "44",
    "variavel": "área mínima do lote",
    "unidade_de_medida": "m²",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "• Lote com área igual ou superior a 44m², possibilitando uma área construída, mesmo que gradativamente, que comporte um dormitório para no máximo três pessoas;"
   },
   {
    "claim": "A rede sanitária proposta no Plano de Saneamento do Recife, de Saturnino de Brito, abrangia 1.182 ha da área habitada da cidade.",
@@ -234,7 +258,8 @@
    "valor": "1.182",
    "variavel": "área abrangida pela rede sanitária",
    "unidade_de_medida": "hectares",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Essas medidas trouxeram à tona contradições no bojo do higienismo em que provocaram uma crise habitacional por expulsarem daquela área a população, fazendo surgir bairros de moradias pobres e tão insalubres, nas áreas mais afastadas, quanto aquelas que o No Plano de Saturnino de Brito, o emissário d"
   },
   {
    "claim": "Um morador entrevistado relatou ter vendido a casa por 150 mil reais, mudado para Barra de Jangada e voltado a morar num cubículo em Brasília Teimosa (caso único relatado).",
@@ -243,7 +268,8 @@
    "valor": "150 mil",
    "variavel": "valor de venda do imóvel",
    "unidade_de_medida": "reais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "(Urbanista A2) Há um caso específico que uma pessoa me registrou de um cidadão que vendeu a casa e recebeu 150 mil reais, foi morar em Barra de Jangada e não se adaptou lá em Jaboatão dos Guararapes e retornou pra Brasília Teimosa e está morando num cubículo (grifo nosso), porque foi tentado pelo va"
   }
  ],
  "achados_qualitativos": [

@@ -1,0 +1,23 @@
+# Unidades mistas — nunes-2017-assessoria-tecnica
+
+3 unidades que hoje estão EXCLUIDA mas contêm outros números além do percentual.
+Elas podem conter contagem válida que foi excluída junto com o percentual.
+
+Regra: se há contagem real (unidades, pessoas, famílias, títulos, hectares...), a unidade volta
+para ACEITA com tipo CONTAGEM e o valor contado; o percentual entra em `valores_excluidos` com
+o motivo. Se não há contagem real, a unidade fica EXCLUIDA.
+
+## nunes-2017-assessoria-tecnica:u0653 · p.229 · números no texto: 1, 10, 2, 20, 58.47
+```
+originárias da zona leste da cidade, somadas a ZL1 e a ZL2 equivalem a 58,47% do total. Ao observarmos Erro! Fonte de referência não encontrada. , percebe-se que este grupo de moradores atualmente localiza-se até 10 km da futura moradia, o que, em se tratando de uma metrópole do tamanho de São Paulo, não é longe. Em comparação com os dados apresentados do São Francisco, a percepção é de que lá, as distâncias são um pouco maiores. Inclusive em relação à RMSP, que neste caso apresenta somente um morador que não vive no município de São Paulo, e ainda assim está a cerca de 20 km do local do conjunto.
+```
+
+## nunes-2017-assessoria-tecnica:u0851 · p.292 · números no texto: -145355, -2, 03, 03072009, 1, 13, 130430, 14, 144, 164, 19, 2, 23, 28, 3, 3146, 7, 8
+```
+CAU/BR. Pesquisa do Conselho de Arquitetura e Urbanismo do Brasil/ Datafolha. 2015. Disponível em: <http://www.caubr.gov.br/pesquisa2015/>. Acesso em: 19 jul. 2016. CBIC. Lançamento Minha Casa Minha Vida 2. Disponível em: <http://www.cbic.org.br/discurso/ lancamento-do-minha-casaminha-vida-2>. Acesso em: 14 set. 2016. PIB Brasil e Construção Civil, 2017. Disponível em: <http://www.cbicdados.com.br/menu/pib-e-investimento/pibbrasil-e-construcao-civil>. Acesso em: 2 ago. 2017. CHAUÍ, Marilena. O que é ideologia. 2ª Edição. São Paulo: Editora Brasiliense, 2001. 144 p. Chefe construiu sua casa em mutirão. Folha de São Paulo, São Paulo, 13 abr. 1997. Cotidiano. Disponível em: <http://www1.folha.uol.com.br/fsp/cotidian/ff130430.htm>. Acesso em: 28 jul. 2017. CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL DE 1988. Disponível em: <http://www.planalto.gov.br/ccivil_03/constituicao/constituicaoco mpilado.htm>. Acesso em: 8 ago. 2016. COSTA, Débora Cristina Beraldes. Gestão pós-ocupação em edifícios reabilitados para habitação de interesse social no centro de São Paulo. São Paulo, 2009. 164p. Dissertação (Mestrado) – Escola Politécnica da Universidade de São Paulo. Departamento de Engenharia de Construção Civil. Disponível em: <http://www.teses.usp.br/teses/disponiveis/3/3146/tde03072009-145355/pt-br.php>. Acesso em: 2 ago. 2017. CPTM. Dados do Relatório da Administração da Companhia Paulista de Trens Metropolitanos, 2016. Disponível em: <http://www.cptm.sp.gov.br/acompanhia/Pages/Relat%C3%B3rio-da-Administra%C3% A7%C3%A3o.aspx>. Acesso em: 23 jul. 2017.
+```
+
+## nunes-2017-assessoria-tecnica:u0863 · p.304 · números no texto: -26, -29, 0, 02, 06, 08, 10, 11, 14, 166, 174, 19033, 2, 20, 25, 26, 27, 2858482, 3, 5952225, 6, 80, 81, 83, 87, 89, 8906
+```
+<http://www.sp.unmp.org.br/index.php?option=com _docman&task=doc_download&gid=80>. Acesso em: 02 ago. 2017. SANCHES, Débora. ALVIM, Angélica A. Tanus Benatti. Assessorias Técnicas e Movimentos de Moradia na Produção de Habitação Social na Área Central de São Paulo. 6º Projetar, Salvador, 26-29 nov. 2013. Disponível em: < http://www.academia.edu/5952225/ASSESSORIAS_T%C3%89C NICAS _E_MOVIMENTOS_DE_MORADIA_NA_PRODU%C3%87%C3% 83O_DE_HABITA%C3%87%C3%83O_SOCIAL_NA_%C3%81R EA_CENTRAL_DE_S%C3%83O_PAULO>. Acesso em: 11 abr. 2017. SANCHES, Débora. MORETTI, Ricardo S. Análise e Prevenção de Riscos em Gestão de Condomínios de Habitação Social. Revista Téchne. Ed. 166. Jan. 2011. Disponível em: <http://techne.pini.com.br/engenharia-civil/166/artigo2858482.aspx>. Acesso em: 25 jul. 2017. SANTOS, Cleonice Dias. Trabalho social e movimentos de moradia: um estudo da trajetória da assessoria técnica Ambiente Arquitetura e da União dos Movimentos de Moradia de São Paulo. 2015. 174 f. Dissertação (Mestrado em Serviço Social) – Programa de Estudos Pós-Graduados em Serviço Social, Pontifícia Universidade Católica de São Paulo, São Paulo, 2015. Disponível em: <https://sapientia.pucsp.br/bitstream/handle/19033/2/Cleonice%2 0Dias%20dos%20Santos.pdf>. Acesso em: 06 jul. 2017. SÃO PAULO. Lei n. 8.906, de 27 de abril de 1979. Dispõe sobre a criação do Fundo de Atendimento à População Moradora em Habitação Subnormal – FUNAPS, e dá outras providências. Disponível em: <http://cmspbdoc.inf.br/iah/fulltext/leis/L8906.pdf>. Acesso em: 08 set. 2016. SERAPIÃO, Fernando. A península: perfil. Revista Monolito, São Paulo, nº 10, p. 14-26, ago./set. 2012.
+```

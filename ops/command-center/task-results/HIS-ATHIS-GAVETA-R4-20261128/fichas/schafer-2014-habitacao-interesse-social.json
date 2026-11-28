@@ -18,7 +18,8 @@
    "valor": "3,1 mil",
    "variavel": "casas em vilas irregulares no Bolsão Audi/União",
    "unidade_de_medida": "casas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O bolsão é um aglomerado de vilas irregulares que con- centram 3,1 mil casas."
   },
   {
    "claim": "O conjunto habitacional Moradias União Ferroviária abriga 214 famílias.",
@@ -27,7 +28,8 @@
    "valor": "214",
    "variavel": "famílias residentes no conjunto",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Segundo a metodologia, para que os dados obtidos tenham rele- vância e para que demonstrem a realidade, utilizando-se de um nível de confiança de 90%, a quantidade de questionários é calculada con- forme o tamanho da população e a margem de erro que se quer obter, No conjunto habitacional MUF, onde "
   },
   {
    "claim": "A população do conjunto é estimada em cerca de 1.000 moradores, segundo a assistente social da COHAB-CT.",
@@ -36,7 +38,8 @@
    "valor": "1.000",
    "variavel": "moradores estimados no conjunto",
    "unidade_de_medida": "moradores",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Segundo a metodologia, para que os dados obtidos tenham rele- vância e para que demonstrem a realidade, utilizando-se de um nível de confiança de 90%, a quantidade de questionários é calculada con- forme o tamanho da população e a margem de erro que se quer obter, No conjunto habitacional MUF, onde "
   },
   {
    "claim": "Foram aplicados 91 questionários aleatórios na avaliação comportamental.",
@@ -45,7 +48,8 @@
    "valor": "91",
    "variavel": "questionários aplicados",
    "unidade_de_medida": "questionários",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Dentro do conjunto habitacional, foram 91 questionários apli- cados aleatoriamente, com perguntas sobre o conhecimento dos usuá- rios a respeito do sistema de saneamento e como eles qualificam esses equipamentos urbanos, aos quais muitos moradores não tinham acesso do chamado Bolsão Audi/União, que "
   },
   {
    "claim": "O projeto Rebelo, da COHAB-CT, totaliza 250 moradias.",
@@ -54,7 +58,8 @@
    "valor": "250",
    "variavel": "moradias no projeto Rebelo",
    "unidade_de_medida": "moradias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O bolsão é um aglomerado de vilas irregulares que concentra 3,1 mil Conforme dados da COHAB-CT, o total de moradias no projeto Rebelo, da Coordenadoria de Projeto Especiais, e a assistente social Danniele Gatto, ambos da COHAB-CT, dessas 250 moradias, 214 estão ção do MUF teve início em agosto de 20"
   },
   {
    "claim": "Das 250 moradias do projeto Rebelo, 214 estão ocupadas pelas famílias reassentadas.",
@@ -63,7 +68,8 @@
    "valor": "214",
    "variavel": "moradias ocupadas no projeto Rebelo",
    "unidade_de_medida": "moradias",
-   "denominador": "250 moradias do projeto Rebelo"
+   "denominador": "250 moradias do projeto Rebelo",
+   "denominador_literal": "O bolsão é um aglomerado de vilas irregulares que concentra 3,1 mil Conforme dados da COHAB-CT, o total de moradias no projeto Rebelo, da Coordenadoria de Projeto Especiais, e a assistente social Danniele Gatto, ambos da COHAB-CT, dessas 250 moradias, 214 estão ção do MUF teve início em agosto de 20"
   },
   {
    "claim": "80% dos entrevistados afirmaram que a água chega à residência sem nenhum gosto aparente.",
@@ -72,7 +78,8 @@
    "valor": "80",
    "variavel": "entrevistados que não percebem gosto na água",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Como resposta, 48% dos moradores disseram estar morando Conforme visita técnica no local e informações dos engenheiros da SANEPAR Nilton Cezar e Carlos Kosak, todas as residências do con- junto habitacional têm água encanada, aparentemente de boa quali- dade, oriundas da Estação de Tratamento de Águ"
   },
   {
    "claim": "90% dos entrevistados afirmaram que a água chega de forma transparente.",
@@ -81,7 +88,8 @@
    "valor": "90",
    "variavel": "entrevistados que percebem água transparente",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Como resposta, 48% dos moradores disseram estar morando Conforme visita técnica no local e informações dos engenheiros da SANEPAR Nilton Cezar e Carlos Kosak, todas as residências do con- junto habitacional têm água encanada, aparentemente de boa quali- dade, oriundas da Estação de Tratamento de Águ"
   },
   {
    "claim": "83 dos 91 entrevistados disseram não ter havido nenhum caso de doença por contaminação da água desde que residem no conjunto.",
@@ -90,7 +98,8 @@
    "valor": "83",
    "variavel": "entrevistados sem doença por contaminação da água",
    "unidade_de_medida": "entrevistados",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Ainda, 83 dos 91 entrevistados disseram não ter ocorrido nenhum caso de doença por contaminação na água desde que residem no MUF."
   },
   {
    "claim": "51% dos moradores entrevistados afirmaram que faltou água alguma vez na residência.",
@@ -99,7 +108,8 @@
    "valor": "51",
    "variavel": "moradores que relataram falta de água",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Porém, 51% dos moradores entrevistados afirmaram ter faltado água alguma vez na residência, fato que não acarretou descontentamento por estes terem caixas de água para armazenamento e a falta de água não ter se prologado por mais de um turno no dia."
   },
   {
    "claim": "97,8% dos entrevistados responderam ter instalação de esgoto na residência.",
@@ -108,7 +118,8 @@
    "valor": "97,8",
    "variavel": "entrevistados com instalação de esgoto",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Esse fato foi confirmado nas entrevistas com os moradores, já que 97,8% responderam ter instala- ção de esgoto na residência, e os demais responderam negativamente por desconhecimento."
   },
   {
    "claim": "30% dos moradores entrevistados responderam ter tido algum tipo de vazamento ou entupimento na rede de esgoto.",
@@ -117,7 +128,8 @@
    "valor": "30",
    "variavel": "moradores com vazamento na rede de esgoto",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "A res- ponsável pelo projeto da estação, a engenheira Carla Valente Jacomel, da SANEPAR, esclarece que o esgoto está sendo recalcado pela estação elevatória até um coletor existente ligado a ETE Atuba Sul, localizada Apesar de todas as casas terem tido a rede de esgoto instalada com supervisão dos e"
   },
   {
    "claim": "44% dos moradores entrevistados afirmaram que há acúmulo significativo de água nas ruas do conjunto quando chove.",
@@ -126,7 +138,8 @@
    "valor": "44",
    "variavel": "moradores com acúmulo de água nas ruas",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Essa situação foi confirmada, pois 44% dos moradores entrevistados na avaliação com- portamental afirmaram que há acúmulo significativo de água nas ruas do MUF quando chove."
   },
   {
    "claim": "52% dos moradores entrevistados responderam ter problemas com a drenagem dentro do próprio terreno, principalmente nos fundos da casa.",
@@ -135,7 +148,8 @@
    "valor": "52",
    "variavel": "moradores com problemas de drenagem no terreno",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Além do acúmulo de água nas ruas, 52% dos moradores entre- vistados responderam ter problemas com a drenagem dentro do seu terreno, principalmente nos fundos da casa."
   },
   {
    "claim": "Há coleta de lixo orgânico três vezes por semana no conjunto, conforme o Departamento de Limpeza Pública e confirmado pelos moradores.",
@@ -144,7 +158,8 @@
    "valor": "3",
    "variavel": "frequência de coleta de lixo orgânico",
    "unidade_de_medida": "vezes por semana",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com o técnico de Gestão Pública Gilberto Hanig, do Departamento de Limpeza Pública da Prefeitura de Curitiba, há coleta de lixo orgânico 3 vezes na semana, o que foi confirmado pela ram ter o serviço de coleta de lixo na rua da sua residência."
   },
   {
    "claim": "91% dos moradores informaram que o caminhão de coleta seletiva passa uma vez por semana na sua residência.",
@@ -153,7 +168,8 @@
    "valor": "91",
    "variavel": "moradores atendidos por coleta seletiva semanal",
    "unidade_de_medida": "%",
-   "denominador": "91 entrevistados"
+   "denominador": "91 entrevistados",
+   "denominador_literal": "Além disso, 91% dos moradores informaram que, uma vez na semana, o caminhão de coleta seletiva passa na sua residência, infor- A área onde se encontra o conjunto habitacional e suas proximidades era uma região com alto risco de inundação."
   },
   {
    "claim": "O sistema de contenção de cheias inclui 2 diques com 2,5 km de extensão total de uma ponta a outra da área do bolsão.",
@@ -162,7 +178,8 @@
    "valor": "2",
    "variavel": "diques do sistema de contenção de cheias",
    "unidade_de_medida": "diques",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Porém, o arquiteto Valter Rebelo e a assistente social Danniele Gatto, ambos da COHAB-CT, informaram que não houve nenhum registro de inundação desde que o MUF foi criado — consequência da instalação do sistema de conten- ção de cheias, que inclui 2 diques de 12,0 m de largura, 1,5 m de altura e 2,5"
   },
   {
    "claim": "Os diques do sistema de contenção têm 12,0 m de largura e 1,5 m de altura.",
@@ -171,7 +188,8 @@
    "valor": "12,0",
    "variavel": "largura dos diques",
    "unidade_de_medida": "metros",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Porém, o arquiteto Valter Rebelo e a assistente social Danniele Gatto, ambos da COHAB-CT, informaram que não houve nenhum registro de inundação desde que o MUF foi criado — consequência da instalação do sistema de conten- ção de cheias, que inclui 2 diques de 12,0 m de largura, 1,5 m de altura e 2,5"
   }
  ],
  "achados_qualitativos": [

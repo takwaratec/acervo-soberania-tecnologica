@@ -18,7 +18,8 @@
    "valor": "5,8",
    "variavel": "déficit habitacional nacional",
    "unidade_de_medida": "milhões de moradias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Muito se fala do déficit, que por si só já supera 5,8 milhões de moradias (FJP, 2019), mas os desafios da habitação não podem ser analisados somente sob o ponto de vista quantitativo4, que mensura novas habitações a serem construídas."
   },
   {
    "claim": "O índice de inadequação habitacional apontava mais de 24,8 milhões de habitações, superando o déficit em todas as regiões — mas só é medido em áreas urbanas, o que subestima a situação.",
@@ -27,7 +28,8 @@
    "valor": "24,8",
    "variavel": "habitações inadequadas no Brasil",
    "unidade_de_medida": "milhões de habitações",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Inclusive, o índice de inadequação habitacional que aponta mais de 24,8 milhões de habitações, supera o déficit habitacional em todas as regiões brasileiras."
   },
   {
    "claim": "Segundo a Fundação João Pinheiro (2019), 87,6% do déficit habitacional estava em famílias com renda de até 3 salários mínimos e 42,4% das habitações precárias estavam em áreas rurais.",
@@ -36,7 +38,8 @@
    "valor": "87,6%",
    "variavel": "déficit concentrado em famílias de até 3 salários mínimos",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em seu último estudo, a metodologia foi revista, modificando alguns componentes e subcomponentes (ver anexo D), bem como inserindo dados do Cadastro Único para Programas De acordo com os resultados de pesquisa mais recente disponível, apresentados pela Fundação João Pinheiro (2019)44, o déficit habi"
   },
   {
    "claim": "O déficit habitacional rural brasileiro era de 823.377 habitações em 2019, das quais 76,39% correspondiam a habitações precárias (Fundação João Pinheiro).",
@@ -45,7 +48,8 @@
    "valor": "823.377",
    "variavel": "déficit habitacional rural",
    "unidade_de_medida": "habitações",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Nos dados de 2019, as áreas rurais do Brasil apresentam um déficit de 823.377 habitações (Fundação João Deste número, 76,39% referem-se ao componente de habitações precárias, cujos subcomponentes são os domicílios rústicos, isto é, casas em que os materiais predominantes nas paredes externas não são"
   },
   {
    "claim": "Em Santa Catarina o déficit habitacional rural era de 11.247 unidades habitacionais em 2019, com 70,49% de habitações precárias.",
@@ -54,7 +58,8 @@
    "valor": "11.247",
    "variavel": "déficit habitacional rural em Santa Catarina",
    "unidade_de_medida": "unidades habitacionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Enquanto no déficit nacional urbano, o maior componente é o ônus excessivo com aluguel, perfazendo 51,7% do total e 3.035.739 em números absolutos, no rural o componente Em Santa Catarina, o déficit nas áreas rurais corresponde a 11.247 unidades habitacionais, em que 70,49% predominam as habitações "
   },
   {
    "claim": "Entre 2009 e 2018 o PNHR contratou 215,7mil unidades habitacionais e concluiu 162,9 mil, distribuídas em 2.700 municípios.",
@@ -63,7 +68,8 @@
    "valor": "215,7mil",
    "variavel": "unidades contratadas pelo PNHR",
    "unidade_de_medida": "unidades habitacionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "De acordo com Favareto et al (2019), entre os anos de 2009 e 2018, foram contratadas 215,7mil unidades habitacionais, dentre as quais 162,9 foram concluídas pelo PNHR."
   },
   {
    "claim": "Apenas 15% dos brasileiros que construíram ou reformaram contrataram arquiteto e/ou engenheiro (pesquisa CAU/BR com o Datafolha).",
@@ -72,7 +78,8 @@
    "valor": "15%",
    "variavel": "brasileiros que contrataram serviço técnico",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Apenas 15% dos brasileiros que construíram ou reformaram contrataram os serviços de arquitetos e/ou engenheiros, como revelado na pesquisa promovida pelo CAU/BR em parceria com o Instituto Datafolha."
   },
   {
    "claim": "Até 2021 somente 23 cidades brasileiras (9 delas capitais) tinham lei municipal de ATHIS, o que corresponde a 0,4% do território nacional.",
@@ -81,7 +88,8 @@
    "valor": "23",
    "variavel": "cidades com lei municipal de ATHIS",
    "unidade_de_medida": "cidades",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "No entanto, os municípios podem valer-se disso e Em todo o território nacional, apenas 23 cidades (9 são capitais) municipalizaram a lei de ATHIS81."
   },
   {
    "claim": "Apenas 29,05% da população de Rancho Queimado tinha acesso a esgotamento sanitário (SNIS 2019), contra 40,01% em Santa Catarina e 65,87% no país.",
@@ -90,7 +98,8 @@
    "valor": "29,05%",
    "variavel": "população com acesso a esgotamento sanitário",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Segundo o Sistema Nacional de Informações sobre Saneamento (SNIS, 2019), 29,05% da população total de Rancho Queimado tem acesso aos serviços de esgotamento sanitário."
   },
   {
    "claim": "Em Rancho Queimado foram registradas 95 unidades habitacionais construídas pelo PNHR até 2016.",
@@ -99,7 +108,8 @@
    "valor": "95",
    "variavel": "unidades do PNHR no município",
    "unidade_de_medida": "unidades habitacionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Em Rancho Queimado, segundo a CEF (2016), registrou-se até 2016 pelo PNHR a construção de 95 unidades habitacionais pulverizadas na área rural (tabela abaixo)."
   },
   {
    "claim": "Essas 77 unidades equivaliam a 30,43% do total contratado na região; no auge (2012-2013) a entidade contratou 253 unidades do Grupo 1 em 11 contratos.",
@@ -108,7 +118,8 @@
    "valor": "30,43%",
    "variavel": "participação da Habitarq nas unidades contratadas na região",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "A sua atuação na região foi bastante significativa (ver gráfico Na cidade do estudo de caso, foram construídas 77 unidades habitacionais, o que corresponde a 30,43% do total das unidades contratadas na região."
   },
   {
    "claim": "Das 353 propriedades agropecuárias do município, 95 foram atendidas pelo PNHR; a pesquisa entrevistou 19 famílias.",
@@ -117,7 +128,8 @@
    "valor": "95",
    "variavel": "estabelecimentos agropecuários atendidos pelo PNHR",
    "unidade_de_medida": "estabelecimentos",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "São classificados no grupo de renda G1, que corresponde que a renda bruta familiar anual é até dezessete mil reais (R$ 17.000,00/ USD Dentre os 353 estabelecimentos agropecuários existentes em Rancho Queimado, levantados pelo Censo Agropecuário do IBGE (2017)119, 95 foram atendidas pelo PNHR, confor"
   },
   {
    "claim": "A entidade Habitarq construiu 77 unidades habitacionais no município, em quatro contratos sucessivos.",
@@ -126,7 +138,8 @@
    "valor": "77",
    "variavel": "unidades habitacionais construídas pela Habitarq no município",
    "unidade_de_medida": "unidades habitacionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Logo após, assinou uma sequência de mais três contratos em 2013, totalizando 77 unidades habitacionais construídas no município."
   },
   {
    "claim": "Cada unidade tinha financiamento de R$ 28.500, sendo 96% subsidiado e 4% (R$ 1.140) de contrapartida da família.",
@@ -135,7 +148,8 @@
    "valor": "28.500",
    "variavel": "valor do financiamento por unidade",
    "unidade_de_medida": "R$",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Para a construção, inicialmente o valor de financiamento disponibilizado pelo programa era de R$28.500 (vinte e oito mil e quinhentos reais), sendo 96% subsidiado e os 4% as famílias pagavam de contrapartida o valor de R$1.140,00 (um mil e cento e quarenta reais)"
   },
   {
    "claim": "O recurso previsto para a assistência técnica era de R$ 800 por família, dividido em três partes iguais entre a entidade e o arquiteto.",
@@ -144,7 +158,8 @@
    "valor": "800",
    "variavel": "recursos de assistência técnica por família",
    "unidade_de_medida": "R$",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "E então foi elaborado outro projeto arquitetônico para as O recurso disponibilizado para a assistência técnica, R$800 por família, era dividido entre os membros da entidade e o arquiteto, com o recebimento de 1/3 (um terço) dos recursos cada uma das partes (informação verbal, AU1)."
   },
   {
    "claim": "O programa exigia 36 m² de área mínima, mas o projeto aprovado no caso tinha 49,76 m², cerca de 15 m² acima do mínimo normativo.",
@@ -153,7 +168,8 @@
    "valor": "49,76",
    "variavel": "área construída da casa aprovada",
    "unidade_de_medida": "m²",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "No PNHR previam a construção de 34m², mas ao negociar com os agricultores a contrapartida para adquirirem alguns materiais, conseguiram aprovar o projeto da casa com 49,76 m² (quadro de áreas abaixo)."
   },
   {
    "claim": "Os dois modelos de projeto tinham 49,43 m² e 49,76 m² de área construída.",
@@ -162,7 +178,8 @@
    "valor": "49,43",
    "variavel": "área construída do projeto inicial",
    "unidade_de_medida": "m²",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Tanto no projeto inicial como no último projeto, a área construída era próxima dos 50 m², sendo no projeto inicial com 49,43 m² e no último com 49,76 A principal diferença entre os dois projetos era um elemento da fachada."
   },
   {
    "claim": "Os materiais de construção consumiam 70% do valor do financiamento, cerca de R$ 20.000 por casa.",
@@ -171,7 +188,8 @@
    "valor": "70%",
    "variavel": "participação dos materiais no financiamento",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Os materiais constituem 70% do valor total do financiamento, R$20.00 (vinte mil reais), a maior parte do recurso destinado a construção."
   },
   {
    "claim": "A mão de obra era limitada pelo programa a 35% do valor financiado e, no arranjo da Habitarq, correspondia a R$ 7.500 por unidade.",
@@ -180,7 +198,8 @@
    "valor": "35%",
    "variavel": "limite do financiamento para mão de obra",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "O valor para o pagamento da mão de obra era limitado pelo programa por até 35% do valor financiado, o restante era para os materiais de construção."
   },
   {
    "claim": "Os quatro contratos da entidade tinham, respectivamente, 11, 11, 25 e 30 unidades habitacionais.",
@@ -189,7 +208,8 @@
    "valor": "30",
    "variavel": "unidades do quarto contrato",
    "unidade_de_medida": "unidades habitacionais",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Assim, os pagamentos dos construtores eram realizados após a conclusão destas etapas das casas, cada uma correspondendo a porcentagens específicas no total, que no caso foram grupos de 11, 11, 25 e 30 unidades respectivamente em cada contrato."
   },
   {
    "claim": "O prazo previsto de obra era de 4 meses, mas a média praticada foi de 7 meses, chegando a 1 ano quando faltava mão de obra.",
@@ -198,7 +218,8 @@
    "valor": "7",
    "variavel": "prazo médio real de execução da obra",
    "unidade_de_medida": "meses",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Entre alguns problemas na execução de obras, o arquiteto AU1 relata também dos serviços de má qualidade e que, como responsável técnico das obras, se posicionava e questionava o trabalho executado mesmo quando em alguns casos, as equipes tinham sido O prazo de obras previsto no cronograma do program"
   },
   {
    "claim": "As localidades de um mesmo grupo de obras ficavam, em média, a 25 km umas das outras, por estradas não pavimentadas.",
@@ -207,7 +228,8 @@
    "valor": "25",
    "variavel": "distância média entre localidades do mesmo grupo",
    "unidade_de_medida": "km",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Para as vistorias, o outro dirigente da entidade, EO1, o O acompanhamento da construção envolvia percorrer do mesmo grupo de construção, uma distância de 25 km em média entre as localidades em estradas irregulares, não pavimentadas e curvilíneas."
   },
   {
    "claim": "Para vistoriar as 11 obras do grupo 2 o arquiteto percorria 97,1 km em um único trajeto.",
@@ -216,7 +238,8 @@
    "valor": "97,1",
    "variavel": "distância percorrida para as vistorias do grupo 2",
    "unidade_de_medida": "km",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "No total, percorriam 97,1 km levando, somente Mapa 10: Trajeto percorrido pelo AU para vistoria das u.h."
   },
   {
    "claim": "O acompanhamento de obra previa, em média, 8 visitas técnicas por unidade habitacional.",
@@ -225,7 +248,8 @@
    "valor": "8",
    "variavel": "visitas técnicas por unidade habitacional",
    "unidade_de_medida": "visitas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Organização e logística armazenamento materiais de construção – canteiros dispersos Relação com o fornecedor – negociações no processo de compra de materiais X Articulação/ Gerencial Logística na entrega nos materiais e distribuição nas unidades habitacionais X Operacional Gerenciar e controlar esto"
   },
   {
    "claim": "O teto de custeio da Instrução Normativa 46/2009 do FNHIS só tornava a assistência técnica sustentável com o mínimo de 40 famílias atendidas por ação, inviabilizando o atendimento individual ou de grupos pequenos.",
@@ -234,7 +258,8 @@
    "valor": "40",
    "variavel": "famílias atendidas por ação para viabilizar o teto do FNHIS",
    "unidade_de_medida": "famílias",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Os valores definidos tornavam sustentável a atividade do profissional com o número mínimo de 40 famílias a serem atendidas por ação de assistência no FNHIS, não sendo viável para o atendimento individual ou de grupos menores e com as particularidades das famílias Para a definição dos valores a serem"
   },
   {
    "claim": "A assistência técnica correspondia a cerca de 3% do valor total do contrato.",
@@ -243,7 +268,8 @@
    "valor": "3%",
    "variavel": "recursos destinados à assistência técnica",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Embora a prestação de serviço de assistência técnica ser realizada na maior parte do tempo do contrato, com período de vigência chegando até 1 ano em alguns casos, conforme relatos (AU1 e EO2, informação verbal), assim como os serviços de TTs, os recursos alocados correspondiam a cerca de 3% somente"
   },
   {
    "claim": "A remuneração do arquiteto correspondia a 2,10% do valor da unidade nos grupos 1 e 2 e a 1,99% nos grupos 3 e 4.",
@@ -252,7 +278,8 @@
    "valor": "2,10%",
    "variavel": "remuneração do arquiteto sobre o valor da unidade",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Assim, considerando o previsto inicialmente pelo programa para o serviço de ATHIS, a remuneração total para o arquiteto referente a cada unidade habitacional dos grupos 1 e 2 correspondia a 2,10% do valor total de cada unidade habitacional."
   },
   {
    "claim": "Na prática, os recursos de trabalho social e de assistência técnica foram somados e divididos entre quatro profissionais, e os honorários do arquiteto caíram de R$ 600 para R$ 250 por casa, redução de 58,34%.",
@@ -261,7 +288,8 @@
    "valor": "58,34%",
    "variavel": "redução da remuneração do arquiteto",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Portanto a remuneração do arquiteto teve uma diminuição de 58,34%, de R$600 (USD 281,44) para R$250 pesquisa documental (analise edital, legislação e documentos da HABITARQ)."
   },
   {
    "claim": "Com 8 visitas por obra e 7 meses de prazo médio, cada visita rendia R$ 31,25 ao arquiteto; no melhor cenário do grupo 1 a remuneração mensal seria de R$ 392,86.",
@@ -270,7 +298,8 @@
    "valor": "31,25",
    "variavel": "valor recebido por visita técnica",
    "unidade_de_medida": "R$",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Contudo, o tempo médio era de 7 (sete) meses e nesse período eram realizadas no mínimo 8 (oito) visitas em cada obra em construção, o que correspondia ao recebimento de R$ trinta e um reais e vinte e cinco centavos (R$ 31,25/ USD 14,66 em 2013) por visita em cada Para termos uma referência de anális"
   },
   {
    "claim": "O acompanhamento do grupo 2 (11 unidades) exigia cerca de 90 horas de vistoria e deslocamento e rendeu R$ 2.750 no total do contrato.",
@@ -279,7 +308,8 @@
    "valor": "90",
    "variavel": "horas de serviço no grupo 2",
    "unidade_de_medida": "horas",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Assim, para a realização do acompanhamento das unidades habitacionais do grupo 2, somente em vistoria e deslocamento, sem contar o tempo de preenchimento das planilhas e formulários de controles, reuniões e articulações com as famílias e agentes parceiros como a prefeitura e loja de materiais de con"
   },
   {
    "claim": "Cerca de 90% das famílias permaneciam morando nas casas, 80% fizeram ampliações e 75% relataram aumento da produção agrícola.",
@@ -288,7 +318,8 @@
    "valor": "90%",
    "variavel": "famílias que permanecem nas casas",
    "unidade_de_medida": "%",
-   "denominador": null
+   "denominador": null,
+   "denominador_literal": "Dos dados analisados, cerca de 90% das famílias permanecem morando nas casas, sendo que 80% fizeram ampliações e 75% famílias relataram que ampliaram sua produção agrícola."
   }
  ],
  "achados_qualitativos": [

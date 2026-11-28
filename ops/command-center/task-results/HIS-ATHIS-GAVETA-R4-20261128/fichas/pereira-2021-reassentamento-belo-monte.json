@@ -1,308 +1,333 @@
 {
-  "obra": "pereira-2021-reassentamento-belo-monte",
-  "titulo": "O espaço sob uma perspectiva infantil: um estudo no Reassentamento Urbano Coletivo São Joaquim em Altamira-Pará",
-  "autoria": "Pereira (nome próprio não declarado no corpus extraído)",
-  "ano": 2021,
-  "tipo": "dissertação",
-  "veiculo": "Programa de Pós-Graduação em Geografia (PPGEO), Instituto de Filosofia e Ciências Humanas, Universidade Federal do Pará (UFPA), Campus Altamira",
-  "doi_ou_url": null,
-  "tese": "O deslocamento compulsório provocado pela Usina Hidrelétrica de Belo Monte rompeu o espaço sociocultural de infância das crianças reassentadas no Reassentamento Urbano Coletivo (RUC) São Joaquim — no brincar, na relação com o rio e na convivência de rua —, e essas crianças vêm reinventando, no novo bairro, outras formas de cultura de pares e de geografia própria.",
-  "objetivo": "Analisar as transformações no espaço geográfico a partir do olhar das crianças reassentadas no RUC São Joaquim, em Altamira (PA), diante do deslocamento compulsório causado pela instalação da UHE Belo Monte, identificando as reconfigurações espaciais que afetaram seu cotidiano e como elas vivenciam e representam o novo espaço em relação ao lugar de origem.",
-  "metodo": "Pesquisa qualitativa de cunho etnográfico, com observação participante, entrevistas semiestruturadas, fotografias e produção de desenhos pelas crianças. O campo começou na escola municipal EMEIF João e Maria e se estendeu às casas e ruas do RUC. Foram entrevistadas 36 crianças de 8 a 12 anos incompletos, com autorização dos responsáveis e nomes fictícios; os desenhos do espaço de origem e do RUC foram comentados pelas próprias crianças.",
-  "corpus_da_obra": "36 crianças de 8 a 12 anos incompletos moradoras do RUC São Joaquim, em Altamira (PA), recrutadas na EMEIF João e Maria; seus desenhos do bairro antigo e do reassentamento; entrevistas e conversas com o presidente da Associação de Moradores do RUC São Joaquim (AMBSJ); observação de campo nas ruas e na escola; literatura sobre Belo Monte, reassentamento urbano, Geografia Urbana, Geografia da Infância, Sociologia da Infância e Psicologia da Infância.",
-  "achados_quantitativos": [
-    {
-      "claim": "A instalação de Belo Monte teve como condicionante a construção de cinco Reassentamentos Urbanos Coletivos — Jatobá, São Joaquim, Laranjeiras, Casa Nova e Água Azul —, para onde foram remanejadas as famílias da Área Diretamente Afetada urbana.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0020",
-      "pagina": 15,
-      "valor": "cinco",
-      "variavel": "reassentamentos urbanos coletivos construídos",
-      "unidade_de_medida": "reassentamentos",
-      "denominador": null
-    },
-    {
-      "claim": "Foram entrevistadas 36 crianças, com idades de 8 a 12 anos incompletos, recorte etário justificado pela maior chance de lembrarem o período do deslocamento compulsório.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0039",
-      "pagina": 19,
-      "valor": "36",
-      "variavel": "crianças entrevistadas",
-      "unidade_de_medida": "crianças",
-      "denominador": null
-    },
-    {
-      "claim": "O Fórum Regional de Desenvolvimento Econômico e Socioambiental da Transamazônica e Xingu (Fort Xingu), articulação favorável a Belo Monte, era formado por 178 entidades, entre elas igrejas evangélicas e sindicatos.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0097",
-      "pagina": 37,
-      "valor": "178",
-      "variavel": "entidades que compõem o Fórum Xingu",
-      "unidade_de_medida": "entidades",
-      "denominador": null
-    },
-    {
-      "claim": "A Área Diretamente Afetada (ADA) pela inundação, onde ficam os igarapés Altamira, Panela e Ambé na cota de 100 metros, correspondia a 25% da malha urbana de Altamira.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0106",
-      "pagina": 40,
-      "valor": "25",
-      "variavel": "área da ADA na cota de 100 m",
-      "unidade_de_medida": "%",
-      "denominador": "malha urbana de Altamira"
-    },
-    {
-      "claim": "Cinco loteamentos privados se instalaram em Altamira na esteira do empreendimento — Cidade Nova, Viena, Terras de Bonanza, Cidade Jardim e São Francisco —, na divisa entre área urbana e rural.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0113",
-      "pagina": 43,
-      "valor": "cinco",
-      "variavel": "loteamentos privados instalados em Altamira",
-      "unidade_de_medida": "loteamentos",
-      "denominador": null
-    },
-    {
-      "claim": "Os 708,19 hectares dos novos loteamentos representaram crescimento de 29% em relação à malha urbana de Altamira de 2010.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0114",
-      "pagina": 44,
-      "valor": "29",
-      "variavel": "crescimento da malha urbana",
-      "unidade_de_medida": "%",
-      "denominador": "malha urbana de 2010 (708,19 ha de novos loteamentos)"
-    },
-    {
-      "claim": "A Prefeitura de Altamira, em parceria com a Caixa Econômica Federal, construiu mais de 1.444 casas para famílias da Faixa I (renda de até R$ 1.600 mensais), obra que não se consolidou e está paralisada.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0115",
-      "pagina": 45,
-      "valor": "1.444",
-      "variavel": "casas construídas para famílias da Faixa I",
-      "unidade_de_medida": "casas",
-      "denominador": null
-    },
-    {
-      "claim": "Segundo o IBGE (censo de 2010), 20% da população brasileira era formada por crianças, o que a autora usa para dimensionar o universo infantil alcançado pelas políticas urbanas.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0120",
-      "pagina": 46,
-      "valor": "20",
-      "variavel": "população formada por crianças",
-      "unidade_de_medida": "%",
-      "denominador": "população brasileira (IBGE 2010)"
-    },
-    {
-      "claim": "O RUC São Joaquim, segundo maior reassentamento de Altamira em número de famílias, tinha aproximadamente 4.000 famílias residentes.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0121",
-      "pagina": 46,
-      "valor": "4.000",
-      "variavel": "famílias residentes no RUC São Joaquim",
-      "unidade_de_medida": "famílias",
-      "denominador": null
-    },
-    {
-      "claim": "O RUC São Joaquim fica no bairro Jardim Altamira, na periferia, a 2,4 km da área central da cidade.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0122",
-      "pagina": 46,
-      "valor": "2,4",
-      "variavel": "distância do RUC à área central",
-      "unidade_de_medida": "km",
-      "denominador": null
-    },
-    {
-      "claim": "Foram construídas 829 residências pela Norte Energia no RUC São Joaquim — número oficial que, segundo o próprio texto, já não corresponde à ocupação real do bairro.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0123",
-      "pagina": 47,
-      "valor": "829",
-      "variavel": "residências construídas pela Norte Energia",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "A discrepância entre 829 casas construídas e cerca de 4.000 famílias residentes decorre da construção de casas nos quintais, para parentes não contemplados ou para aluguel, sem levantamento oficial da Prefeitura ou da Norte Energia.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0124",
-      "pagina": 47,
-      "valor": "4.000",
-      "variavel": "famílias residentes no RUC São Joaquim",
-      "unidade_de_medida": "famílias",
-      "denominador": "829 casas construídas"
-    },
-    {
-      "claim": "A Norte Energia impedia a venda das casas reassentadas até o fim do prazo de garantia de cinco anos, embora as vendas irregulares ocorressem em páginas de redes sociais.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0128",
-      "pagina": 48,
-      "valor": "cinco",
-      "variavel": "prazo de garantia para venda do imóvel",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "O RUC São Joaquim completava seis anos com problemas de abastecimento de água e saneamento básico, suprido por carros-pipa, sem cumprimento do previsto no Plano Básico Ambiental.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0131",
-      "pagina": 49,
-      "valor": "seis",
-      "variavel": "duração da falta de abastecimento de água",
-      "unidade_de_medida": "anos",
-      "denominador": null
-    },
-    {
-      "claim": "No entorno imediato do RUC há mais 106 residências na Vila Residencial dos Trabalhadores (Vila São Joaquim), separada do reassentamento por cercas e guaritas.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0139",
-      "pagina": 51,
-      "valor": "106",
-      "variavel": "residências na Vila Residencial dos Trabalhadores",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "O projeto original previa 500 residências na vila residencial de Altamira, que deveria se integrar ao tecido urbano, integração que não ocorreu.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0140",
-      "pagina": 52,
-      "valor": "500",
-      "variavel": "residências previstas na vila",
-      "unidade_de_medida": "residências",
-      "denominador": null
-    },
-    {
-      "claim": "As famílias reassentadas tinham duas creches próximas às antigas residências nos igarapés Altamira e Ambé e passaram a não ter nenhuma no RUC, o que também dificulta o trabalho das mães.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0146",
-      "pagina": 53,
-      "valor": "duas",
-      "variavel": "creches próximas às antigas residências",
-      "unidade_de_medida": "creches",
-      "denominador": null
-    },
-    {
-      "claim": "O Centro de Referência da Assistência Social (CRAS) do reassentamento atende, além do RUC São Joaquim e do RUC Casa Nova, mais 10 bairros da cidade.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0147",
-      "pagina": 55,
-      "valor": "10",
-      "variavel": "bairros atendidos pelo CRAS além dos RUCs",
-      "unidade_de_medida": "bairros",
-      "denominador": null
-    },
-    {
-      "claim": "O presidente da Associação de Moradores estimou cerca de 5.000 crianças residentes no RUC São Joaquim, número que a autora registra como estimativa sem outra fonte, por falta de levantamento da Norte Energia ou da Prefeitura.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0151",
-      "pagina": 57,
-      "valor": "5.000",
-      "variavel": "crianças residentes no RUC São Joaquim",
-      "unidade_de_medida": "crianças",
-      "denominador": null
-    },
-    {
-      "claim": "Das 36 crianças entrevistadas, apenas duas disseram já ter ido ao cinema — indicador do confinamento ao bairro imposto por custos de transporte e lazer.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0189",
-      "pagina": 68,
-      "valor": "duas",
-      "variavel": "crianças que foram ao cinema",
-      "unidade_de_medida": "crianças",
-      "denominador": "36 crianças entrevistadas"
-    }
-  ],
-  "achados_qualitativos": [
-    {
-      "claim": "A pesquisa conclui por dois movimentos simultâneos: ruptura do espaço sociocultural infantil pelo deslocamento compulsório (no brincar e na relação com o rio) e reinvenção de formas de cultura de pares e de novas espacialidades no reassentamento.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0014",
-      "pagina": 9
-    },
-    {
-      "claim": "A UHE Belo Monte reconfigurou a malha urbana de Altamira e provocou o deslocamento compulsório das famílias da Área Diretamente Afetada Urbana (ADA Urbana), que viviam perto do centro e do acesso a serviços.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0019",
-      "pagina": 15
-    },
-    {
-      "claim": "O maior desafio metodológico declarado foi priorizar o protagonismo das crianças diante da verticalização da relação adulto-criança, exigindo que a pesquisadora se despisse da visão adultocêntrica.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0036",
-      "pagina": 18
-    },
-    {
-      "claim": "Segundo a autora, com base em Nóbrega (2015), a Norte Energia usou a precariedade das áreas de palafitas para deixar de reconhecer os moradores como atingidos e apresentá-los como beneficiados — o que reforça a violência do processo sobre as crianças.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0108",
-      "pagina": 42
-    },
-    {
-      "claim": "Os reassentados foram para locais de difícil acessibilidade, com aumento de gastos em transporte e ruptura da relação com o rio, hoje distante; as crianças sofrem esses impactos na base material e nas rupturas sociais e culturais.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0116",
-      "pagina": 45
-    },
-    {
-      "claim": "As promessas de bairro planejado e de qualidade de vida não se cumpriram: as condicionantes não foram atendidas e o RUC passou seis anos com problemas de água e saneamento.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0129",
-      "pagina": 48
-    },
-    {
-      "claim": "A Vila Residencial dos Trabalhadores, no entorno do RUC, foi cercada com cerca elétrica e seguranças armados em guaritas, produzindo segregação interna e restrição ao direito de ir e vir dos moradores do reassentamento.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0141",
-      "pagina": 52
-    },
-    {
-      "claim": "O tratamento entre vila e reassentamento é desigual: a entrada da vila é asfaltada e iluminada e não sofre falta de água, ao contrário das demais casas do RUC.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0142",
-      "pagina": 52
-    },
-    {
-      "claim": "O RUC não tem creche e tem lazer precário — apenas uma quadra com arquibancada improvisada e aparelhos de academia em abandono —, enquanto as famílias antes tinham duas creches e acesso a praças, ao rio Xingu e à orla.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0146",
-      "pagina": 53
-    },
-    {
-      "claim": "A escola EMEIF João e Maria é o espaço de alento e socialização das crianças no RUC, o que a autora contrapõe à pergunta de Schneider (2004) sobre qual é o lugar da infância na cidade quando não há mais pátio, rua nem parque.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0149",
-      "pagina": 56
-    },
-    {
-      "claim": "Alice, de 10 anos, ex-moradora do Baixão do Tufi, diz preferir o bairro antigo porque 'nós viemos para cá porque mandaram, destruíram nossa casa e cortaram as árvores' — a remoção é narrada como imposição, não escolha.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0154",
-      "pagina": 60
-    },
-    {
-      "claim": "As crianças que tinham relação de proximidade com o rio perderam o acesso à orla após o reassentamento, pela distância; sem políticas de lazer, as brincadeiras de rua são em parte substituídas por tecnologias usadas em casa.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0161",
-      "pagina": 61
-    },
-    {
-      "claim": "No desenho de Joana (11 anos), a casa antiga aparece com árvores, igarapé, peixes e uma passagem sobre o rio, enquanto a casa do RUC é desenhada sem detalhes: para a autora, a nova casa 'é somente uma casa', por não ser carregada de memória e brincadeira.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0166",
-      "pagina": 62
-    },
-    {
-      "claim": "O presidente da Associação de Moradores relata que só existem brincadeiras no recreio da escola, que a praça de lazer prometida pela Norte Energia nunca foi feita e que a quadra e os equipamentos de academia estão sem manutenção.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0170",
-      "pagina": 64
-    },
-    {
-      "claim": "A ausência de espaços adequados e o medo da violência reduzem a vida das crianças ao bairro: José, de 10 anos, diz que brinca no celular em casa porque 'não dá para brincar na quadra porque é perigoso'.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0176",
-      "pagina": 65
-    },
-    {
-      "claim": "A autora caracteriza o RUC como espécie de gueto, com segregação urbana pelo pouco convívio com o entorno, seja pela distância do centro, seja pela cultura do medo e da violência local.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0190",
-      "pagina": 69
-    },
-    {
-      "claim": "As crianças não participaram do processo de Belo Monte e foram emudecidas e invisibilizadas, embora peçam por parques arborizados com escorregadores e balanços e tenham ressignificado as brincadeiras no novo espaço.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0212",
-      "pagina": 76
-    },
-    {
-      "claim": "A autora reconhece que os estudos teóricos e as entrevistas não esgotam a temática da infância em Altamira e no RUC São Joaquim e que são poucas as pesquisas sobre espacialidade infantil, propondo ampliar o debate.",
-      "unidade_id": "pereira-2021-reassentamento-belo-monte:u0215",
-      "pagina": 77
-    }
-  ],
-  "limites_declarados_pela_obra": [
-    "Os estudos e as entrevistas 'não esgotam a temática' da infância em Altamira e no RUC São Joaquim, e a autora registra a escassez de pesquisas sobre espacialidade infantil (u0215, p.77).",
-    "O número de cerca de 5.000 crianças residentes é estimativa do presidente da Associação de Moradores, não localizada em outras fontes, porque nem a Norte Energia nem a Prefeitura acompanham o crescimento populacional do bairro (u0151, p.57).",
-    "Também o número de famílias (cerca de 4.000) não tem levantamento oficial: o dado de 829 casas não reflete a ocupação real, e o entrevistado afirma que nem a Prefeitura nem a empresa têm o cadastro das casas construídas (u0123 e u0124, p.47).",
-    "O recorte empírico é de 36 crianças de 8 a 12 anos incompletos, faixa escolhida por favorecer a lembrança do deslocamento, e de um único reassentamento, o São Joaquim, escolhido pelo vínculo prévio do grupo de pesquisa GEPIAFD com o local (u0023 e u0039).",
-    "A responsabilidade pela falta de água é objeto de disputa declarada entre a gestão municipal e a Norte Energia, sem que a obra arbitre o conflito (u0131, p.49)."
-  ],
-  "claims_que_nao_podem_ser_feitos": [
-    "Não se pode generalizar os achados para os cinco RUCs de Altamira ou para reassentamentos de outras hidrelétricas: o estudo examina um único reassentamento (São Joaquim) e as crianças de uma única escola.",
-    "Não se pode dizer que 'as crianças de Altamira' vivem o que aqui se descreve: a amostra é de 36 crianças de 8 a 12 anos incompletos, moradoras do RUC São Joaquim, recrutadas via EMEIF João e Maria.",
-    "Não se pode apresentar 4.000 famílias ou 5.000 crianças como dados censitários: são estimativas do presidente da Associação de Moradores, sem registro oficial, como a própria obra adverte.",
-    "Não se pode afirmar que todas as crianças perderam o vínculo com o rio ou que todas trocaram a rua pelo celular: a obra descreve casos e tendências ('muitas', 'em muitos momentos'), não uma contagem exaustiva.",
-    "Não se pode tratar a violência em Altamira como efeito comprovado de Belo Monte: a obra apenas reproduz a interpretação de Miranda Neto (2019) de que o fluxo populacional e a queda na oferta de empregos 'configuraram ambiente propício', sem demonstração causal.",
-    "Não se pode converter em achado medido pela autora o número de sete mil habitantes e 12 terras indígenas potencialmente deslocados (u0091, p.36): o dado está em unidade não tipada como medida e se refere à previsão do projeto, não a um levantamento da pesquisa.",
-    "Não se pode afirmar que o Estado ou a empresa 'não entregaram nada': a obra registra obras feitas (saneamento, escola, CRAS, requalificações) e falhas específicas (água, creche, praça), e a disputa sobre responsabilidades segue aberta.",
-    "Não se pode estender a conclusão sobre reinvenção do brincar a um diagnóstico de superação: a própria autora a apresenta junto à perda material e imaterial e à falta de participação das crianças nas decisões."
-  ],
-  "pertinencia": {
-    "escopo": "HIS",
-    "justificativa": "A obra trata de provisão habitacional de interesse social por reassentamento urbano coletivo — cinco conjuntos construídos como condicionante de licença da UHE Belo Monte para famílias removidas da Área Diretamente Afetada urbana —, com foco no modo como a moradia produzida pelo empreendedor reordena renda, mobilidade e acesso a equipamentos públicos. É HIS, e não ATHIS, porque a produção é empresarial e vinculada a condicionante de licenciamento, sem autogestão, mutirão ou assessoria técnica aos moradores; seu recorte específico é a infância e a geografia da criança no reassentamento."
+ "obra": "pereira-2021-reassentamento-belo-monte",
+ "titulo": "O espaço sob uma perspectiva infantil: um estudo no Reassentamento Urbano Coletivo São Joaquim em Altamira-Pará",
+ "autoria": "Pereira, Dayse Leite",
+ "ano": 2021,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Geografia (PPGEO), Instituto de Filosofia e Ciências Humanas, Universidade Federal do Pará (UFPA), Campus Altamira",
+ "doi_ou_url": null,
+ "tese": "O deslocamento compulsório provocado pela Usina Hidrelétrica de Belo Monte rompeu o espaço sociocultural de infância das crianças reassentadas no Reassentamento Urbano Coletivo (RUC) São Joaquim — no brincar, na relação com o rio e na convivência de rua —, e essas crianças vêm reinventando, no novo bairro, outras formas de cultura de pares e de geografia própria.",
+ "objetivo": "Analisar as transformações no espaço geográfico a partir do olhar das crianças reassentadas no RUC São Joaquim, em Altamira (PA), diante do deslocamento compulsório causado pela instalação da UHE Belo Monte, identificando as reconfigurações espaciais que afetaram seu cotidiano e como elas vivenciam e representam o novo espaço em relação ao lugar de origem.",
+ "metodo": "Pesquisa qualitativa de cunho etnográfico, com observação participante, entrevistas semiestruturadas, fotografias e produção de desenhos pelas crianças. O campo começou na escola municipal EMEIF João e Maria e se estendeu às casas e ruas do RUC. Foram entrevistadas 36 crianças de 8 a 12 anos incompletos, com autorização dos responsáveis e nomes fictícios; os desenhos do espaço de origem e do RUC foram comentados pelas próprias crianças.",
+ "corpus_da_obra": "36 crianças de 8 a 12 anos incompletos moradoras do RUC São Joaquim, em Altamira (PA), recrutadas na EMEIF João e Maria; seus desenhos do bairro antigo e do reassentamento; entrevistas e conversas com o presidente da Associação de Moradores do RUC São Joaquim (AMBSJ); observação de campo nas ruas e na escola; literatura sobre Belo Monte, reassentamento urbano, Geografia Urbana, Geografia da Infância, Sociologia da Infância e Psicologia da Infância.",
+ "achados_quantitativos": [
+  {
+   "claim": "A instalação de Belo Monte teve como condicionante a construção de cinco Reassentamentos Urbanos Coletivos — Jatobá, São Joaquim, Laranjeiras, Casa Nova e Água Azul —, para onde foram remanejadas as famílias da Área Diretamente Afetada urbana.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0020",
+   "pagina": 15,
+   "valor": "cinco",
+   "variavel": "reassentamentos urbanos coletivos construídos",
+   "unidade_de_medida": "reassentamentos",
+   "denominador": null,
+   "denominador_literal": "Dentre as condicionantes1 para a instalação da obra, estava a construção de cinco Reassentamentos Urbanos Coletivos, sendo eles: Jatobá, São Joaquim, Laranjeiras, Casa Nova, Água Azul, para os quais as famílias que faziam parte da ADA foram remanejadas."
+  },
+  {
+   "claim": "Foram entrevistadas 36 crianças, com idades de 8 a 12 anos incompletos, recorte etário justificado pela maior chance de lembrarem o período do deslocamento compulsório.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0039",
+   "pagina": 19,
+   "valor": "36",
+   "variavel": "crianças entrevistadas",
+   "unidade_de_medida": "crianças",
+   "denominador": null,
+   "denominador_literal": "Em relação aos participantes da pesquisa, foram entrevistadas um total de 36 crianças na faixa etária de 8 a 12 anos incompletos, considerando a possibilidade de as crianças desse intervalo etário terem mais lembranças do período de deslocamento compulsório."
+  },
+  {
+   "claim": "O Fórum Regional de Desenvolvimento Econômico e Socioambiental da Transamazônica e Xingu (Fort Xingu), articulação favorável a Belo Monte, era formado por 178 entidades, entre elas igrejas evangélicas e sindicatos.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0097",
+   "pagina": 37,
+   "valor": "178",
+   "variavel": "entidades que compõem o Fórum Xingu",
+   "unidade_de_medida": "entidades",
+   "denominador": null,
+   "denominador_literal": "Nesse sentido, foi criado o Fórum Regional de Desenvolvimento Econômico e Socioambiental da Transamazônica e Xingu (Fort Xingu) formado por 178 entidades, dentre elas, além do empresariado da região, faziam parte igrejas evangélicas, sindicatos etc."
+  },
+  {
+   "claim": "A Área Diretamente Afetada (ADA) pela inundação, onde ficam os igarapés Altamira, Panela e Ambé na cota de 100 metros, correspondia a 25% da malha urbana de Altamira.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0106",
+   "pagina": 40,
+   "valor": "25",
+   "variavel": "área da ADA na cota de 100 m",
+   "unidade_de_medida": "%",
+   "denominador": "malha urbana de Altamira",
+   "denominador_literal": "Outra ação de reestruturação urbana que alterou a dinâmica da cidade de Altamira foi, conforme Miranda Neto (2016), a realocação das famílias que faziam parte da ADA, uma área de inundação onde estão localizados três igarapés (Altamira, Panela e Ambé), na cota de 100 metros acima do mar, o que corre"
+  },
+  {
+   "claim": "Cinco loteamentos privados se instalaram em Altamira na esteira do empreendimento — Cidade Nova, Viena, Terras de Bonanza, Cidade Jardim e São Francisco —, na divisa entre área urbana e rural.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0113",
+   "pagina": 43,
+   "valor": "cinco",
+   "variavel": "loteamentos privados instalados em Altamira",
+   "unidade_de_medida": "loteamentos",
+   "denominador": null,
+   "denominador_literal": "Como desdobramento dos efeitos do empreendimento, um total de cinco loteamentos privados se instalaram em Altamira e estão localizados na divisa da área urbana com a área rural da cidade, Cidade Nova, Viena, Terras de Bonanza, Cidade Jardim e São Francisco."
+  },
+  {
+   "claim": "Os 708,19 hectares dos novos loteamentos representaram crescimento de 29% em relação à malha urbana de Altamira de 2010.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0114",
+   "pagina": 44,
+   "valor": "29",
+   "variavel": "crescimento da malha urbana",
+   "unidade_de_medida": "%",
+   "denominador": "malha urbana de 2010 (708,19 ha de novos loteamentos)",
+   "denominador_literal": "De acordo com Miranda Neto e Herrera (2017), o total de 708,19 hectares dos novos loteamentos, formam um total de crescimento de 29% em relação à malha urbana de 2010."
+  },
+  {
+   "claim": "A Prefeitura de Altamira, em parceria com a Caixa Econômica Federal, construiu mais de 1.444 casas para famílias da Faixa I (renda de até R$ 1.600 mensais), obra que não se consolidou e está paralisada.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0115",
+   "pagina": 45,
+   "valor": "1.444",
+   "variavel": "casas construídas para famílias da Faixa I",
+   "unidade_de_medida": "casas",
+   "denominador": null,
+   "denominador_literal": "Em 2013, a Prefeitura de Altamira, em parceria com a Caixa Econômica Federal (CEF), construiu mais de 1.444 casas para famílias da Faixa I, que corresponde a uma renda de R$ 1.600 mensais, porém o projeto não se consolidou e as obras se encontram atualmente paralisadas."
+  },
+  {
+   "claim": "Segundo o IBGE (censo de 2010), 20% da população brasileira era formada por crianças, o que a autora usa para dimensionar o universo infantil alcançado pelas políticas urbanas.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0120",
+   "pagina": 46,
+   "valor": "20",
+   "variavel": "população formada por crianças",
+   "unidade_de_medida": "%",
+   "denominador": "população brasileira (IBGE 2010)",
+   "denominador_literal": "De acordo com os dados do Instituto Brasileiro de Geografia e Estatística IBGE (2010), 20% da população brasileira é formada por crianças, ou seja, trata-se de um universo bastante amplo e que denota diferentes possibilidades analíticas."
+  },
+  {
+   "claim": "O RUC São Joaquim, segundo maior reassentamento de Altamira em número de famílias, tinha aproximadamente 4.000 famílias residentes.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0121",
+   "pagina": 46,
+   "valor": "4.000",
+   "variavel": "famílias residentes no RUC São Joaquim",
+   "unidade_de_medida": "famílias",
+   "denominador": null,
+   "denominador_literal": "No RUC São Joaquim, por exemplo, segundo maior RUC de Altamira em número de famílias (aproximadamente 4.000 famílias), as crianças não são apenas estatísticas numéricas, mas sujeitos sociais que diariamente, se relacionam com a dinâmica urbana da cidade, mesmo que em situação de vulnerabilidade e pr"
+  },
+  {
+   "claim": "O RUC São Joaquim fica no bairro Jardim Altamira, na periferia, a 2,4 km da área central da cidade.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0122",
+   "pagina": 46,
+   "valor": "2,4",
+   "variavel": "distância do RUC à área central",
+   "unidade_de_medida": "km",
+   "denominador": null,
+   "denominador_literal": "O RUC fica localizado no bairro Jardim Altamira, periferia do município, distante da área central da cidade de 2,4 Km, podendo ser considerado, dentre os seis RUC, o que mais se"
+  },
+  {
+   "claim": "Foram construídas 829 residências pela Norte Energia no RUC São Joaquim — número oficial que, segundo o próprio texto, já não corresponde à ocupação real do bairro.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0123",
+   "pagina": 47,
+   "valor": "829",
+   "variavel": "residências construídas pela Norte Energia",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "No que tange às casas, há um total de 829 residências construídas pela Norte Energia, entretanto ao entrevistar o presidente da Associação de Moradores do RUC São Joaquim (AMBSJ) foi constatado que este número não necessariamente reflete a quantidade de São 829 casas construídas, mas nesses seis ano"
+  },
+  {
+   "claim": "A discrepância entre 829 casas construídas e cerca de 4.000 famílias residentes decorre da construção de casas nos quintais, para parentes não contemplados ou para aluguel, sem levantamento oficial da Prefeitura ou da Norte Energia.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0124",
+   "pagina": 47,
+   "valor": "4.000",
+   "variavel": "famílias residentes no RUC São Joaquim",
+   "unidade_de_medida": "famílias",
+   "denominador": "829 casas construídas",
+   "denominador_literal": "Essa discrepância (829 casas e 4.000 famílias), segundo o entrevistado foi devido à construção de casas nos quintais para agregados que não foram contemplados ou para aluguel, o que gera esse número expressivo de famílias e revela a importância da atenção para as peculiaridades destas famílias reass"
+  },
+  {
+   "claim": "A Norte Energia impedia a venda das casas reassentadas até o fim do prazo de garantia de cinco anos, embora as vendas irregulares ocorressem em páginas de redes sociais.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0128",
+   "pagina": 48,
+   "valor": "cinco",
+   "variavel": "prazo de garantia para venda do imóvel",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Assim, a Norte Energia não permitia aos reassentados que vendessem a propriedade, até que passasse o prazo da garantia de cinco anos, porém era comum as vendas desses imóveis em páginas de vendas nas redes sociais."
+  },
+  {
+   "claim": "O RUC São Joaquim completava seis anos com problemas de abastecimento de água e saneamento básico, suprido por carros-pipa, sem cumprimento do previsto no Plano Básico Ambiental.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0131",
+   "pagina": 49,
+   "valor": "seis",
+   "variavel": "duração da falta de abastecimento de água",
+   "unidade_de_medida": "anos",
+   "denominador": null,
+   "denominador_literal": "Durante esses seis anos, a população cobra a resolução do problema, a gestão municipal afirma que a responsabilidade é da Norte Energia, que por sua vez afirma que já foi entregue o sistema de saneamento ao município de Altamira e, em apoio aos moradores, disponibiliza carros pipas para o abastecime"
+  },
+  {
+   "claim": "No entorno imediato do RUC há mais 106 residências na Vila Residencial dos Trabalhadores (Vila São Joaquim), separada do reassentamento por cercas e guaritas.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0139",
+   "pagina": 51,
+   "valor": "106",
+   "variavel": "residências na Vila Residencial dos Trabalhadores",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "A indignação é presente na fala do entrevistado e representa o pensamento dos moradores do RUC que igualmente passam pelas mesmas dificuldades diárias, e cotidianamente anseiam pela efetivação das condicionantes como foram prometidas, assim como melhorias necessárias em decorrência de seis anos sem "
+  },
+  {
+   "claim": "O projeto original previa 500 residências na vila residencial de Altamira, que deveria se integrar ao tecido urbano, integração que não ocorreu.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0140",
+   "pagina": 52,
+   "valor": "500",
+   "variavel": "residências previstas na vila",
+   "unidade_de_medida": "residências",
+   "denominador": null,
+   "denominador_literal": "A proposta inicial era que a vila fosse estabelecida de forma integrada, pois “a vila residencial proposta para Altamira (500 residências) deve se incorporar ao tecido urbano, de forma a facilitar a integração entre a população vinculada às obras e a população local.”"
+  },
+  {
+   "claim": "As famílias reassentadas tinham duas creches próximas às antigas residências nos igarapés Altamira e Ambé e passaram a não ter nenhuma no RUC, o que também dificulta o trabalho das mães.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0146",
+   "pagina": 53,
+   "valor": "duas",
+   "variavel": "creches próximas às antigas residências",
+   "unidade_de_medida": "creches",
+   "denominador": null,
+   "denominador_literal": "É importante ressaltar que essas famílias, que em sua maioria eram residentes dos igarapés Altamira e Ambé, tinham duas creches próximas às suas residências e hoje se veem diante da inexistência desse serviço público."
+  },
+  {
+   "claim": "O Centro de Referência da Assistência Social (CRAS) do reassentamento atende, além do RUC São Joaquim e do RUC Casa Nova, mais 10 bairros da cidade.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0147",
+   "pagina": 55,
+   "valor": "10",
+   "variavel": "bairros atendidos pelo CRAS além dos RUCs",
+   "unidade_de_medida": "bairros",
+   "denominador": null,
+   "denominador_literal": "Por estar localizado de forma central em relação à cidade, no Reassentamento há um Centro Regional de Atendimento, Centro de Referência da Assistência Social (CRAS), que atende, além do RUC São Joaquim, o RUC Casa Nova e mais 10 bairros."
+  },
+  {
+   "claim": "O presidente da Associação de Moradores estimou cerca de 5.000 crianças residentes no RUC São Joaquim, número que a autora registra como estimativa sem outra fonte, por falta de levantamento da Norte Energia ou da Prefeitura.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0151",
+   "pagina": 57,
+   "valor": "5.000",
+   "variavel": "crianças residentes no RUC São Joaquim",
+   "unidade_de_medida": "crianças",
+   "denominador": null,
+   "denominador_literal": "É o caso percebido neste RUC, em que mesmo levando em consideração o número aproximado de 5.000 crianças residentes5, conforme relatado pelo presidente da AMBSJ, elas foram e são cotidianamente 5 Esses dados não foram localizados em outras fontes, uma vez que, conforme já relatado pelo presidente da"
+  },
+  {
+   "claim": "Das 36 crianças entrevistadas, apenas duas disseram já ter ido ao cinema — indicador do confinamento ao bairro imposto por custos de transporte e lazer.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0189",
+   "pagina": 68,
+   "valor": "duas",
+   "variavel": "crianças que foram ao cinema",
+   "unidade_de_medida": "crianças",
+   "denominador": "36 crianças entrevistadas",
+   "denominador_literal": "De um universo de 36 crianças entrevistadas, apenas duas disseram ter ido ao cinema."
   }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A pesquisa conclui por dois movimentos simultâneos: ruptura do espaço sociocultural infantil pelo deslocamento compulsório (no brincar e na relação com o rio) e reinvenção de formas de cultura de pares e de novas espacialidades no reassentamento.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0014",
+   "pagina": 9
+  },
+  {
+   "claim": "A UHE Belo Monte reconfigurou a malha urbana de Altamira e provocou o deslocamento compulsório das famílias da Área Diretamente Afetada Urbana (ADA Urbana), que viviam perto do centro e do acesso a serviços.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0019",
+   "pagina": 15
+  },
+  {
+   "claim": "O maior desafio metodológico declarado foi priorizar o protagonismo das crianças diante da verticalização da relação adulto-criança, exigindo que a pesquisadora se despisse da visão adultocêntrica.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0036",
+   "pagina": 18
+  },
+  {
+   "claim": "Segundo a autora, com base em Nóbrega (2015), a Norte Energia usou a precariedade das áreas de palafitas para deixar de reconhecer os moradores como atingidos e apresentá-los como beneficiados — o que reforça a violência do processo sobre as crianças.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0108",
+   "pagina": 42
+  },
+  {
+   "claim": "Os reassentados foram para locais de difícil acessibilidade, com aumento de gastos em transporte e ruptura da relação com o rio, hoje distante; as crianças sofrem esses impactos na base material e nas rupturas sociais e culturais.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0116",
+   "pagina": 45
+  },
+  {
+   "claim": "As promessas de bairro planejado e de qualidade de vida não se cumpriram: as condicionantes não foram atendidas e o RUC passou seis anos com problemas de água e saneamento.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0129",
+   "pagina": 48
+  },
+  {
+   "claim": "A Vila Residencial dos Trabalhadores, no entorno do RUC, foi cercada com cerca elétrica e seguranças armados em guaritas, produzindo segregação interna e restrição ao direito de ir e vir dos moradores do reassentamento.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0141",
+   "pagina": 52
+  },
+  {
+   "claim": "O tratamento entre vila e reassentamento é desigual: a entrada da vila é asfaltada e iluminada e não sofre falta de água, ao contrário das demais casas do RUC.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0142",
+   "pagina": 52
+  },
+  {
+   "claim": "O RUC não tem creche e tem lazer precário — apenas uma quadra com arquibancada improvisada e aparelhos de academia em abandono —, enquanto as famílias antes tinham duas creches e acesso a praças, ao rio Xingu e à orla.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0146",
+   "pagina": 53
+  },
+  {
+   "claim": "A escola EMEIF João e Maria é o espaço de alento e socialização das crianças no RUC, o que a autora contrapõe à pergunta de Schneider (2004) sobre qual é o lugar da infância na cidade quando não há mais pátio, rua nem parque.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0149",
+   "pagina": 56
+  },
+  {
+   "claim": "Alice, de 10 anos, ex-moradora do Baixão do Tufi, diz preferir o bairro antigo porque 'nós viemos para cá porque mandaram, destruíram nossa casa e cortaram as árvores' — a remoção é narrada como imposição, não escolha.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0154",
+   "pagina": 60
+  },
+  {
+   "claim": "As crianças que tinham relação de proximidade com o rio perderam o acesso à orla após o reassentamento, pela distância; sem políticas de lazer, as brincadeiras de rua são em parte substituídas por tecnologias usadas em casa.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0161",
+   "pagina": 61
+  },
+  {
+   "claim": "No desenho de Joana (11 anos), a casa antiga aparece com árvores, igarapé, peixes e uma passagem sobre o rio, enquanto a casa do RUC é desenhada sem detalhes: para a autora, a nova casa 'é somente uma casa', por não ser carregada de memória e brincadeira.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0166",
+   "pagina": 62
+  },
+  {
+   "claim": "O presidente da Associação de Moradores relata que só existem brincadeiras no recreio da escola, que a praça de lazer prometida pela Norte Energia nunca foi feita e que a quadra e os equipamentos de academia estão sem manutenção.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0170",
+   "pagina": 64
+  },
+  {
+   "claim": "A ausência de espaços adequados e o medo da violência reduzem a vida das crianças ao bairro: José, de 10 anos, diz que brinca no celular em casa porque 'não dá para brincar na quadra porque é perigoso'.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0176",
+   "pagina": 65
+  },
+  {
+   "claim": "A autora caracteriza o RUC como espécie de gueto, com segregação urbana pelo pouco convívio com o entorno, seja pela distância do centro, seja pela cultura do medo e da violência local.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0190",
+   "pagina": 69
+  },
+  {
+   "claim": "As crianças não participaram do processo de Belo Monte e foram emudecidas e invisibilizadas, embora peçam por parques arborizados com escorregadores e balanços e tenham ressignificado as brincadeiras no novo espaço.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0212",
+   "pagina": 76
+  },
+  {
+   "claim": "A autora reconhece que os estudos teóricos e as entrevistas não esgotam a temática da infância em Altamira e no RUC São Joaquim e que são poucas as pesquisas sobre espacialidade infantil, propondo ampliar o debate.",
+   "unidade_id": "pereira-2021-reassentamento-belo-monte:u0215",
+   "pagina": 77
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "Os estudos e as entrevistas 'não esgotam a temática' da infância em Altamira e no RUC São Joaquim, e a autora registra a escassez de pesquisas sobre espacialidade infantil (u0215, p.77).",
+  "O número de cerca de 5.000 crianças residentes é estimativa do presidente da Associação de Moradores, não localizada em outras fontes, porque nem a Norte Energia nem a Prefeitura acompanham o crescimento populacional do bairro (u0151, p.57).",
+  "Também o número de famílias (cerca de 4.000) não tem levantamento oficial: o dado de 829 casas não reflete a ocupação real, e o entrevistado afirma que nem a Prefeitura nem a empresa têm o cadastro das casas construídas (u0123 e u0124, p.47).",
+  "O recorte empírico é de 36 crianças de 8 a 12 anos incompletos, faixa escolhida por favorecer a lembrança do deslocamento, e de um único reassentamento, o São Joaquim, escolhido pelo vínculo prévio do grupo de pesquisa GEPIAFD com o local (u0023 e u0039).",
+  "A responsabilidade pela falta de água é objeto de disputa declarada entre a gestão municipal e a Norte Energia, sem que a obra arbitre o conflito (u0131, p.49)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode generalizar os achados para os cinco RUCs de Altamira ou para reassentamentos de outras hidrelétricas: o estudo examina um único reassentamento (São Joaquim) e as crianças de uma única escola.",
+  "Não se pode dizer que 'as crianças de Altamira' vivem o que aqui se descreve: a amostra é de 36 crianças de 8 a 12 anos incompletos, moradoras do RUC São Joaquim, recrutadas via EMEIF João e Maria.",
+  "Não se pode apresentar 4.000 famílias ou 5.000 crianças como dados censitários: são estimativas do presidente da Associação de Moradores, sem registro oficial, como a própria obra adverte.",
+  "Não se pode afirmar que todas as crianças perderam o vínculo com o rio ou que todas trocaram a rua pelo celular: a obra descreve casos e tendências ('muitas', 'em muitos momentos'), não uma contagem exaustiva.",
+  "Não se pode tratar a violência em Altamira como efeito comprovado de Belo Monte: a obra apenas reproduz a interpretação de Miranda Neto (2019) de que o fluxo populacional e a queda na oferta de empregos 'configuraram ambiente propício', sem demonstração causal.",
+  "Não se pode converter em achado medido pela autora o número de sete mil habitantes e 12 terras indígenas potencialmente deslocados (u0091, p.36): o dado está em unidade não tipada como medida e se refere à previsão do projeto, não a um levantamento da pesquisa.",
+  "Não se pode afirmar que o Estado ou a empresa 'não entregaram nada': a obra registra obras feitas (saneamento, escola, CRAS, requalificações) e falhas específicas (água, creche, praça), e a disputa sobre responsabilidades segue aberta.",
+  "Não se pode estender a conclusão sobre reinvenção do brincar a um diagnóstico de superação: a própria autora a apresenta junto à perda material e imaterial e à falta de participação das crianças nas decisões."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "A obra trata de provisão habitacional de interesse social por reassentamento urbano coletivo — cinco conjuntos construídos como condicionante de licença da UHE Belo Monte para famílias removidas da Área Diretamente Afetada urbana —, com foco no modo como a moradia produzida pelo empreendedor reordena renda, mobilidade e acesso a equipamentos públicos. É HIS, e não ATHIS, porque a produção é empresarial e vinculada a condicionante de licenciamento, sem autogestão, mutirão ou assessoria técnica aos moradores; seu recorte específico é a infância e a geografia da criança no reassentamento."
+ },
+ "autoria_verificada": {
+  "fonte": "folha de rosto do PDF custodiado",
+  "pagina": 1,
+  "literal": "Dayse Leite Pereira"
+ }
 }

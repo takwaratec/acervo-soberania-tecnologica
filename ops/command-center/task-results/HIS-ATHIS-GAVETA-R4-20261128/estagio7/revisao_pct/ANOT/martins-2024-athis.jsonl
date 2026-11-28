@@ -1,0 +1,5 @@
+{"unidade_id":"martins-2024-athis:u0011","pagina":14,"tipo":"CONTAGEM","variavel":"déficit habitacional","unidade_de_medida":"domicílios","denominador":null,"decisao":"ACEITA","motivo":""}
+{"unidade_id":"martins-2024-athis:u0092","pagina":47,"tipo":"CONTAGEM","variavel":"pessoas expulsas do Plano Piloto","unidade_de_medida":"pessoas","denominador":null,"decisao":"ACEITA","motivo":""}
+{"unidade_id":"martins-2024-athis:u0097","pagina":49,"tipo":"CONTAGEM","variavel":"déficit habitacional do DF","unidade_de_medida":"domicílios","denominador":null,"decisao":"ACEITA","motivo":""}
+{"unidade_id":"martins-2024-athis:u0196","pagina":95,"tipo":"NAO_MEDIDA","variavel":null,"unidade_de_medida":null,"denominador":null,"decisao":"EXCLUIDA","motivo":"sinal % apenas em URL-encoding da referência bibliográfica (%C3%A7, YouTube) — não mede nada"}
+{"unidade_id":"martins-2024-athis:u0205","pagina":98,"tipo":"NAO_MEDIDA","variavel":null,"unidade_de_medida":null,"denominador":null,"decisao":"EXCLUIDA","motivo":"sinal % apenas em URL-encoding da referência bibliográfica (%C3%A7, %C3%A3) — não mede nada"}
