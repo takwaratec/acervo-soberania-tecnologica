@@ -103,3 +103,13 @@ Como todas as amostras receberam pré-tratamento alcalino, o experimento não pe
 O artigo é uma referência útil para a interface entre preparação superficial, vapor e integridade do colmo. Para projetos Takwara, pode orientar delineamentos comparativos com e sem epiderme e com controles adequados. Não comprova a eficácia de tratamento Takwara, PU vegetal ou qualquer processo com espécie e equipamento diferentes.
 
 **Referência ABNT:** CHUNG, Min jay; WANG, Sheng Yang. Effects of peeling and steam-heating treatment on basic properties of two types of bamboo culms (*Phyllostachys makinoi* and *Phyllostachys pubescens*). *Journal of Wood Science*, v. 63, p. 473–482, 2017. DOI: [10.1007/s10086-017-1647-y](https://doi.org/10.1007/s10086-017-1647-y).
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza transpor para outra espécie, outra temperatura ou outro tempo de vapor.** O próprio
+  resumo diz que os resultados não permitem extrapolação direta.
+- **Não autoriza tratar o descasque como ganho geral de propriedade**: o efeito varia entre makino e
+  moso, e entre propriedade física e mecânica.
+- **Não autoriza durabilidade nem resistência a fungo** — o estudo mede propriedades básicas.
+- **Não autoriza escala industrial do tratamento a vapor** descrito.
+

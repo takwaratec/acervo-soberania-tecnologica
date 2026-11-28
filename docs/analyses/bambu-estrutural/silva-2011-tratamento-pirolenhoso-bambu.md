@@ -53,7 +53,15 @@ Corpos de prova foram tratados com diluente e soluções a 10%, 20% e 30%, expos
 
 O autor reconhece que tempo, umidade e características do material impediram concluir sobre durabilidade. Portanto, a dissertação não comprova proteção eficaz do ácido pirolenhoso.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza eficácia do ácido pirolenhoso.** O próprio autor declara que o resultado não permite
+  conclusão — 46,67% intactos não é prova de proteção.
+- **Não autoriza transpor a diluição** para outro licor, outra espécie ou outra duração.
+- **Não autoriza durabilidade de campo**: 20 semanas em laboratório não são anos em serviço.
+- **Não autoriza conclusão sobre ataque em nó como regra** — é observação de dez corpos em onze.
+
+## 9. Inserção no estado da arte
 
 É valiosa por documentar um resultado inconclusivo e requisitos para experimentos posteriores: controle ambiental, matéria-prima rastreada e duração compatível com o ciclo do inseto.
 

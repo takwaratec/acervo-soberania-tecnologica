@@ -60,7 +60,14 @@ Produz lâminas de *Dendrocalamus giganteus* coladas com PU à base de óleo de 
 
 A comparação com espécies de madeira contextualiza, mas não constitui equivalência normativa. A amostra, o processo manual e a ausência de envelhecimento acelerado limitam a generalização. MOE e MOR não foram medidos no estudo (insuficiência de taliscas usinadas); permanecem como lacuna.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza propriedade de projeto** para outro lote, outra espécie ou outro adesivo.
+- **Não autoriza durabilidade nem exposição externa** — o trabalho mede propriedade física e mecânica.
+- **Não autoriza aceitação de mercado** a partir da aceitação relatada no estudo.
+- **Não autoriza escala industrial** nem custo de produção.
+
+## 9. Inserção no estado da arte
 
 O estudo conecta desempenho do BLC e adoção sociotécnica, sendo útil tanto para materiais quanto para estruturação de cadeia produtiva regional.
 

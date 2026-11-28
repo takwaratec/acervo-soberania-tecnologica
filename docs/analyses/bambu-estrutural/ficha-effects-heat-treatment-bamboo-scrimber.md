@@ -97,7 +97,16 @@ O desenho permite observar tendências térmicas no compósito, mas não isola e
 - Não foram avaliadas durabilidade biológica, emissões do adesivo, envelhecimento externo ou desempenho de longo prazo.
 - O artigo não valida tratamentos Takwara nem substitui ensaios específicos com espécies, adesivos e equipamentos locais.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar "scrimber" como um produto único.** O resultado é de uma formulação, uma
+  prensagem e um tratamento térmico declarados.
+- **Não autoriza transferir propriedade para CLB, laminado colado ou colmo roliço** — são processos
+  diferentes, com adesivo e densidade diferentes.
+- **Não autoriza durabilidade de campo** — o que se mede é propriedade após tratamento.
+- **Não autoriza escala industrial nem custo** do tratamento térmico.
+
+## 9. Inserção no estado da arte
 
 O estudo ocupa a interface entre modificação térmica e compósitos densificados de bambu. Ele complementa fichas sobre vapor, descasque, tratamento térmico e painéis, ao mostrar que a matriz adesiva controla parte relevante do comportamento. Para a Tecnologia Takwara, serve como referência comparativa para desenhar ensaios, não como prova de equivalência com PU vegetal ou com o processo termoquímico proposto por Fabio.
 

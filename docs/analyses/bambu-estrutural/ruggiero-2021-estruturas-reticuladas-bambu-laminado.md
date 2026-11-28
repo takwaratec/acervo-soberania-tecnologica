@@ -87,7 +87,15 @@ Revisão bibliográfica + estudo de caso: simulação estrutural de uma estrutur
 - Estudo de caso simulado (sem ensaio físico do protótipo);
 - Uma única tipologia estrutural analisada em profundidade.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza verificação estrutural** de nenhuma estrutura reticulada descrita: é reflexão sobre
+  sistemas, não cálculo nem ensaio.
+- **Não autoriza vão máximo nem capacidade de carga** a partir dos casos apresentados.
+- **Não autoriza transpor para outra geometria, ligação ou espécie.**
+- **Não autoriza conclusão sobre durabilidade nem manutenção** das estruturas citadas.
+
+## 9. Inserção no estado da arte
 
 A tese amplia o eixo de bambu laminado do Acervo (Rusch 2019, Reghin 2018, Martins 2021) na direção da fabricação digital e das estruturas reticuladas, dialogando com a revisão de conexões (Hong et al. 2019) e com o CLB (Alves 2025). Conexão TTR: **direta** (bambu laminado, estruturas e fabricação digital).
 

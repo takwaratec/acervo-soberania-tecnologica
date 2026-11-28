@@ -70,3 +70,13 @@ A tese descreve extensão no assentamento Horto de Aimorés como componente qual
 - Resumo/palavras-chave: não capturados na extração textual — conferir visualmente no PDF (pendência menor).
 
 **Referência ABNT:** PEREIRA, Marco Antonio dos Reis. *Projeto Bambu: introdução de espécies, manejo, caracterização e aplicações*. 2012. Tese (Livre-Docência) — Universidade Estadual Paulista, Bauru, 2012.
+
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza desempenho de espécie como resultado controlado.** O projeto é de introdução e manejo:
+  descreve comportamento observado, não ensaio comparativo.
+- **Não autoriza extrapolar produtividade para outra região** nem para outra espécie.
+- **Não autoriza durabilidade natural** de nenhuma espécie do ensaio.
+- **Não autoriza tratar a lista de espécies como recomendação normativa.**
+
+

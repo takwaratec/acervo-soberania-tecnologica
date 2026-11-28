@@ -93,7 +93,16 @@ A formulação anterior “quanto maior a umidade, menor a resistência” foi r
 - A conclusão se refere à espécie, ao ensaio e às faixas estudadas; não deve ser transferida automaticamente a outras espécies ou produtos engenheirados.
 - A ficha não usa o artigo como validação de protocolos Takwara ou de propostas FINEP.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza valor de projeto.** Mede efeito do teor de umidade na tração de *Guadua angustifolia*,
+  numa amostra e num método; não fornece coeficiente de segurança.
+- **Não autoriza transpor para outra espécie nem para colmo tratado quimicamente** — a umidade de
+  equilíbrio muda com o tratamento.
+- **Não autoriza tendência geral para "o bambu"**: há variação entre colmos e entre posições na parede.
+- **Não autoriza conclusão sobre durabilidade ou ataque biológico.**
+
+## 9. Inserção no estado da arte
 
 O artigo fornece uma referência experimental para caracterização estrutural de *Guadua angustifolia* e para controle de condicionamento antes de ensaios. Sua principal utilidade é evitar uma correção genérica e linear por umidade dentro da faixa usual de serviço, sem negar os efeitos observados em condições mais secas ou mais saturadas.
 

@@ -164,7 +164,16 @@ Objetivo geral (p.18): estudar a modificação química e a deslignificação co
 - Não há ensaios de resistência ao fogo nem de durabilidade com envelhecimento (recomendados na seção 6, p.90).
 - Amostragem limitada para análise de imagem (1 amostra por grupo) e variações altas de desvio padrão em algumas propriedades físicas (ex.: TS 24 h da RefD, DP 10,85).
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza transpor a redução de carga de prensagem para outra espécie, outro teor de umidade ou
+  outra escala de prensa.** O ganho é do arranjo experimental declarado (p. 74–75).
+- **Não autoriza tratar o pré-tratamento alcalino como resolvido**: efluente, consumo de reagente e
+  custo não são medidos pelo trabalho.
+- **Não autoriza durabilidade** — densificação e resistência não são resistência biológica.
+- **Não autoriza produção contínua nem escala industrial** — o ensaio é de laboratório.
+
+## 9. Inserção no estado da arte
 
 A dissertação se insere na frente de pesquisa de densificação de bambu com pré-tratamentos (Kadivar et al., 2019a/2019b/2020/2021; Dixon et al., 2016; Archila-Santos et al., 2014; Li et al., 2020; Song et al., 2018), estendendo à espécie *D. asper* o processo de deslignificação em duas etapas já validado para madeiras e para *Phyllostachys bambusoides*. Diferentemente dos resultados positivos reportados por Li et al. (2020), o estudo documenta a degradação mecânica quando o grau de densificação é insuficiente (50%) em sistema aberto — contribuição importante para delimitar as condições de janela de processo (concentração, temperatura, secagem, DD) em que a deslignificação prévia é benéfica. Complementa o estado da arte sobre secagem como variável de processo (até então pouco estudada para bambu, como declarado na p.7) e aponta explicitamente a densificação em sistema fechado como próximo passo (p.90).
 

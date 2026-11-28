@@ -89,7 +89,15 @@ O estudo dialoga com modificação térmica de materiais lignocelulósicos, degr
 - Pressões de até 10 atm implicam requisitos industriais e de segurança não discutidos como implantação local.
 - O artigo não valida o processo Takwara; fornece parâmetros comparativos para uma futura matriz experimental.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza receita de vapor saturado** para outra espécie ou outra espessura: temperatura, tempo e
+  pressão condicionam o resultado.
+- **Não autoriza tratar a mudança de composição como ganho de durabilidade** — são desfechos distintos.
+- **Não autoriza escala industrial** — o ensaio é de laboratório, em corpos de prova.
+- **Não autoriza extrapolar para colmo com casca de outra procedência.**
+
+## 9. Inserção no estado da arte
 
 É uma referência central para tratamentos físicos com vapor saturado, pois demonstra que temperatura e tempo devem ser tratados como uma janela operacional, não como a premissa de que “mais calor é melhor”. No Acervo, conecta-se às fichas sobre vaporização, descasque e vapor, tratamento térmico integrado e caracterização mecânica. Pode orientar ensaios laboratoriais comparativos com espécies locais, preservando a separação entre evidência publicada e proposição tecnológica de Fabio.
 

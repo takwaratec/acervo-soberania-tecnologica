@@ -51,7 +51,16 @@ Armadilhas e inspeções em setores de cultivo, identificação taxonômica e an
 
 O hospedeiro, a ecologia e o tipo de dano estudados são distintos daqueles associados ao besouro-do-bambu. A contribuição para esse campo é taxonômica e metodológica, não evidência direta de controle ou deterioração de colmos.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza nada sobre tratamento de bambu.** O hospedeiro é *Banisteriopsis caapi*, não bambu, e
+  não há colmo no estudo.
+- **Não autoriza tratar as espécies capturadas como pragas do bambu** — a associação é com outro
+  hospedeiro.
+- **Não autoriza método de controle** de nenhuma praga: o trabalho é levantamento taxonômico.
+- **Não autoriza extrapolar de um município paulista para outra região.**
+
+## 9. Inserção no estado da arte
 
 Deve permanecer como referência correlata de entomologia e não integrar o núcleo de evidência sobre tratamento do bambu.
 

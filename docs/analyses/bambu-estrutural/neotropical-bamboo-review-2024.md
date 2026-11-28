@@ -77,7 +77,16 @@ O mérito principal é reunir diversidade biológica, propriedades da biomassa e
 
 As limitações são a natureza narrativa da revisão, a ausência de critérios reproduzíveis de busca e a heterogeneidade dos dados comparados. Resultados de laboratório ou de espécies específicas não podem ser transferidos automaticamente para escala comercial, outras espécies ou territórios.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar a revisão como levantamento exaustivo** da literatura neotropical: revisões têm
+  critério de busca declarado, e o que fica fora não é inexistente.
+- **Não autoriza tomar valores de terceiros citados na revisão como dados primários** — a fonte deles é
+  o artigo original, não a revisão.
+- **Não autoriza propriedade mecânica nem durabilidade** de nenhuma espécie específica.
+- **Não autoriza conclusão sobre a cadeia brasileira** — o recorte é neotropical, não nacional.
+
+## 9. Inserção no estado da arte
 
 A revisão funciona como referência integradora para fichas sobre bioenergia, pirólise, carvão ativado, biocompósitos e manejo de espécies neotropicais. Ela também explicita lacunas úteis para agendas futuras: caracterização de espécies nativas, métodos de cultivo e colheita, logística, escalonamento e avaliação ambiental.
 

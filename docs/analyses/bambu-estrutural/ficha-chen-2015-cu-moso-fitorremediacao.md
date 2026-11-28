@@ -130,3 +130,13 @@ número existe na página não substitui esse julgamento.
 **O que não foi feito:** nenhum valor foi estimado, interpolado ou arredondado para fechar conta. Quando a fonte
 não permitiu confirmar um valor, a ficha diz isso no próprio texto, em vez de completar por inferência. Quando a
 fonte diverge de si mesma, a divergência fica registrada, sem harmonização por plausibilidade.
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza tratamento de bambu.** A fonte estuda fitotoxidez e absorção de cobre por *P. pubescens*
+  em solução — não preservação, não banho, não retenção.
+- **Não autoriza extrapolar de solução hidropônica para solo contaminado** nem para campo.
+- **Não autoriza tratar o cobre absorvido como destino final do preservante** — são fenômenos
+  diferentes, com espécies e concentrações diferentes.
+- **Não autoriza dose nem limite de segurança** de cobre para planta, solo ou água.
+

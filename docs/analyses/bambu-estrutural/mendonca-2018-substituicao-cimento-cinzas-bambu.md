@@ -80,7 +80,16 @@ Calcinação do colmo de *Bambusa vulgaris* a 600 °C; caracterização da cinza
 - Escala laboratorial;
 - Uma única temperatura de calcinação (600 °C) e espécie (*B. vulgaris*).
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza resistência de projeto.** O resultado é de traços e corpos de prova específicos, com
+  teor de substituição declarado.
+- **Não autoriza durabilidade nem vida útil** do composto com cinzas de bambu.
+- **Não autoriza extrapolar para outro tipo de cimento, outra cura ou outro bambu** (a cinza muda com a
+  espécie e a queima).
+- **Não autoriza conclusão sobre escala industrial** nem sobre custo.
+
+## 9. Inserção no estado da arte
 
 Complementa o eixo de resíduos e materiais do Acervo (compósito UFPA 2020, bioconcretos RMAT 2024, cinzas e biochar) e o fundamento técnico anterior à janela principal da Operação Bambu. Conexão TTR: **direta** (cinzas de bambu como material cimentício — linha de resíduos e materiais).
 

@@ -63,7 +63,16 @@ Usa dados secundários, cadeia de referência (amostragem em rede) e entrevistas
 
 O mapeamento é amplo, mas reflete o período 2014–2016 e depende das redes alcançadas pelo método de referência, das fontes digitais e de confirmação de campo parcial. Não deve ser lido como cadastro atual ou exaustivo do setor. Não se deve colapsar iniciativa identificada, iniciativa confirmada, atividade produtiva, PD&I e polo industrial em uma única medida de desenvolvimento da cadeia. A decomposição interna da afirmação sobre endemismo permanece pendente e não é resolvida por inferência.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza número de espécies ou de área como censo fechado** — o panorama reúne iniciativas
+  conhecidas, não inventário nacional.
+- **Não autoriza tratar o Brasil como autossuficiente em bambu nativo para fins industriais**: o texto
+  descreve iniciativas de conservação e uso, não oferta comercial.
+- **Não autoriza extrapolar de uma iniciativa para a cadeia nacional** nem estimar volume.
+- **Não autoriza conclusão sobre manejo ou produtividade** de povoamentos nativos.
+
+## 9. Inserção no estado da arte
 
 É fonte central para compreender bambus nativos como sistema socioecológico, cadeia e governança, evitando reduzir a matéria-prima a desempenho material ou escala industrial. A tese não sustenta afirmações sobre resistência, tratamentos, conexões, painéis, segurança estrutural ou superioridade tecnológica.
 

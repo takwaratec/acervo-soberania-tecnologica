@@ -132,7 +132,16 @@ O problema declarado (p.7) é que, apesar do crescente interesse científico e d
 - Não há ensaios mecânicos dos estudos de caso; a autora recomenda ensaios das espécies e análises estruturais detalhadas como pesquisa futura (p.124–125).
 - Em um caso (Casa de Hóspedes Picinguaba), não há registros dos procedimentos de beneficiamento aplicados antes da construção, o que impede determinar a causa exata do ataque biológico (p.82).
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza validar desempenho estrutural das obras que apresenta.** O estudo é de análise de
+  prática arquitetônica, não de ensaio nem de cálculo verificado.
+- **Não autoriza tratar as obras descritas como homologadas por norma.** Documenta sistemas
+  contemporâneos; não substitui verificação de projeto.
+- **Não autoriza extrapolar dimensões e vãos de um caso para outro** — cada obra tem projeto próprio.
+- **Não autoriza conclusão sobre durabilidade ou manutenção** das obras apresentadas.
+
+## 9. Inserção no estado da arte
 
 A dissertação se insere na produção recente sobre arquitetura contemporânea com bambu no Brasil (diálogo direto com Ruggiero 2015/2021, Ballesté 2017, Radaik 2018 e Mouton 2021) e converge com o ambiente normativo recém-consolidado (ABNT NBR 16828, ABNT NBR 17043:2023 e ISO 22156:2021). Ocupa a lacuna de documentação técnica de obras construídas e fornece uma base descritiva sobre sistemas estruturais, conectores e desempenho em uso que pode subsidiar tanto futuras normas quanto a pesquisa experimental (ensaios de espécies, eficácia de tratamentos, causas de fissuras e avaliações de ciclo de vida, recomendados pela própria autora, p.124–125).
 

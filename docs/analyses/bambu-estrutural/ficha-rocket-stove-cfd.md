@@ -91,7 +91,16 @@ Os autores atribuem a maior retenção e condução de calor ao isolamento cerâ
 - O estudo compara apenas duas geometrias, sem análise de sensibilidade ou incerteza.
 - Fibra cerâmica não é material automaticamente adequado a qualquer contexto comunitário; instalação e exposição ocupacional exigem avaliação própria.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza desempenho medido.** A fonte é simulação (CFD): modelo computacional não é ensaio, e
+  não há validação experimental no documento.
+- **Não autoriza eficiência de combustão nem emissão real** — só o que o modelo calculou, com as
+  hipóteses de malha e turbulência declaradas.
+- **Não autoriza transpor para outro combustível, outra geometria ou outra escala.**
+- **Não autoriza avaliar risco à saúde do usuário** — emissão modelada não é exposição medida.
+
+## 9. Inserção no estado da arte
 
 O estudo é pertinente ao eixo de bioenergia e fornos ecológicos como referência de projeto e simulação. Ele complementa fichas de fornos e pirólise ao oferecer um procedimento de CFD, mas permanece em nível computacional. Para projetos Takwara, pode orientar hipóteses de geometria e isolamento que precisarão ser validadas em bancada com protocolos de eficiência e emissões.
 

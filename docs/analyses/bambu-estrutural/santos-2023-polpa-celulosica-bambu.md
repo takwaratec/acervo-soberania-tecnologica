@@ -149,7 +149,16 @@ Objetivo geral (p. 16 do PDF): avaliar as características tecnológicas da biom
 - Ano de defesa vs. depósito: capa e folha de rosto datam "Piracicaba 2022"; o DOI (tde-17052023) indica depósito em 17/05/2023; a operação registra 2023.
 - Sem avaliação silvicultural e econômica (a própria autora indica incorporar aspectos silviculturais; matéria-prima representa 50–60% do custo de produção, segundo Demuner 2011 citado na fonte).
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza escolher espécie para polpa** a partir de densidade e composição isoladas: o processo
+  de polpação não foi executado.
+- **Não autoriza extrapolar para plantio comercial** nem para outra idade de colmo.
+- **Não autoriza prever qualidade de papel** — o estudo caracteriza matéria-prima.
+- **Não autoriza média única para "bambu"**: as quatro espécies diferem com letras de agrupamento
+  estatístico na própria fonte.
+
+## 9. Inserção no estado da arte
 
 A dissertação se insere na linhagem brasileira de estudos de bambu para celulose (Azzini e Ciramello 1971/1972; Barrichelo e Foelkel 1975; Gomide et al. 1981; Bonfatti Júnior 2010; Fernandéz 2010; Sarto 2012; Borges, Colodette e Gomes 2018), estendendo a abordagem de curva de cozimento com múltiplas cargas alcalinas a quatro espécies de *Bambusa* em um mesmo desenho e fornecendo modelos preditivos (kappa, rendimentos, rejeitos, viscosidade, HexA, AAR, pH, sólidos) com estimativas para dois níveis de deslignificação. Diferencia-se pela atenção aos licores negros — condição de contorno para a recuperação química — e pela leitura econômica da cadeia (custo da matéria-prima, demanda por fibra longa no Brasil). No Acervo, fornece referência metodológica para a linha de celulose/bioeconomia e dialoga com o gargalo de propagação apontado nas considerações finais (técnicas de propagação, estabelecimento e manejo de povoamentos), conectando-se à ficha de micropropagação de *B. vulgaris* (Teixeira et al., 2021).
 

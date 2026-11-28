@@ -56,7 +56,15 @@ Compara *P. aurea* e *D. asper* em painéis colados e termomecânicos. Corpos de
 
 O desenho compara duas espécies e dois processos, mas não cobre envelhecimento, durabilidade biológica, escala industrial ou outras combinações de adesivo e pressão. Os valores pertencem aos painéis ensaiados.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza valor de projeto** para painel de outra espécie, outro adesivo ou outra pressão.
+- **Não autoriza durabilidade nem exposição externa** — o estudo mede propriedade física e mecânica.
+- **Não autoriza escala industrial** a partir de painéis de laboratório.
+- **Não autoriza transpor o MOR/MOE de *D. asper* para *P. aurea*** nem o contrário: o artigo separa
+  espécie e processo, e somá-los apaga o fator.
+
+## 9. Inserção no estado da arte
 
 É referência brasileira direta para painéis laminados e ajuda a separar o efeito da espécie do efeito de processamento. Não estuda PU vegetal.
 

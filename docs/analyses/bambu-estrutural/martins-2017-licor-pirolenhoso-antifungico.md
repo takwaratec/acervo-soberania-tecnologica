@@ -50,7 +50,17 @@ Ensaio *in vitro* em BDA com concentrações do licor, medindo crescimento micel
 
 Resultado em placa não demonstra preservação de madeira, bambu ou desempenho externo. Espécie de origem, composição do licor e concentração condicionam o resultado.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza preservação de bambu nem de madeira.** O ensaio é in vitro, em placa, com dois fungos
+  de referência; não há corpo de prova de bambu.
+- **Não autoriza eficácia em serviço** — fungistase não é morte do fungo, e o próprio autor pede
+  reinoculação.
+- **Não autoriza transpor a concentração para outro licor**: composição de pirolenhoso varia com a
+  biomassa de origem e a pirólise.
+- **Não autoriza conclusão sobre toxicidade ao aplicador** nem sobre destino do licor usado.
+
+## 9. Inserção no estado da arte
 
 Serve como triagem laboratorial para escolher concentrações e desenhar ensaios posteriores em material lignocelulósico.
 

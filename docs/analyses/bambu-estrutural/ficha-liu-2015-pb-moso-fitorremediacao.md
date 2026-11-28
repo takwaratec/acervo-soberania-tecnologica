@@ -114,3 +114,13 @@ número existe na página não substitui esse julgamento.
 **O que não foi feito:** nenhum valor foi estimado, interpolado ou arredondado para fechar conta. Quando a fonte
 não permitiu confirmar um valor, a ficha diz isso no próprio texto, em vez de completar por inferência. Quando a
 fonte diverge de si mesma, a divergência fica registrada, sem harmonização por plausibilidade.
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza tratamento de bambu.** A fonte mede acumulação e tolerância a chumbo por *P. pubescens* —
+  não preservação.
+- **Não autoriza transpor absorção de chumbo para cobre, boro ou outro preservante** — o metal, o sal e
+  a via são outros.
+- **Não autoriza conclusão sobre segurança alimentar** nem sobre uso do colmo após contaminação.
+- **Não autoriza extrapolar de vaso/hidroponia para solo contaminado em escala.**
+

@@ -98,7 +98,15 @@ Os autores não concluem que o ácido pirolenhoso eliminou fungos nem estabelece
 - A distribuição desigual de seis e quatro corpos de prova por tipo de solo e o período de 16 semanas limitam inferências.
 - Não foram avaliados toxicidade, lixiviação, durabilidade externa ou desempenho de longo prazo.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza eficácia do pirolenhoso como preservante de bambu.** A resenha avalia um experimento
+  com taliscas; não é ensaio próprio nem revisão sistemática.
+- **Não autoriza transpor a concentração** para outro licor, outra espécie ou outro tempo de imersão.
+- **Não autoriza durabilidade de campo** a partir de ensaio laboratorial.
+- **Não autoriza conclusão sobre toxicidade ou destino do licor usado.**
+
+## 9. Inserção no estado da arte
 
 O artigo é uma referência experimental preliminar sobre ácido pirolenhoso e taliscas de bambu. Seu principal valor para o Acervo é delimitar o que ainda precisa ser testado: caracterização do produto, controle por água aquecida, fungos ou organismos definidos, preservante comparador, exposição prolongada e ensaios de lixiviação e segurança. Não valida automaticamente processos Takwara nem justifica afirmar que o tratamento é atóxico ou eficaz em escala aplicada.
 

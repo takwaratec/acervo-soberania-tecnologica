@@ -95,7 +95,16 @@ RSL estruturada (protocolo StArt) + survey empresarial com coleta em múltiplos 
 - Dados industriais dependentes de autodeclaração das empresas (websites);
 - Sem ensaios experimentais próprios (revisão/survey).
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar a amostra de indústria entrevistada como o setor brasileiro.** O recorte é
+  declarado: empresas acessadas, produto específico — CLB.
+- **Não autoriza número de mercado, preço ou volume.** O estudo é de caracterização da indústria, não de
+  estatística de mercado.
+- **Não autoriza transferir propriedade mecânica de CLB para colmo roliço nem para outra espécie.**
+- **Não autoriza conclusão sobre durabilidade ou exposição externa** — não há ensaio biológico aqui.
+
+## 9. Inserção no estado da arte
 
 A dissertação conecta diretamente o bambu engenheirado brasileiro à fronteira internacional do CLB/CLBT, posicionando o Acervo frente a uma **tecnologia emergente** (hipótese de P&D) com potencial de aplicação estrutural e industrial no Brasil. Complementa Martins (2021), Tarverdi (2024) e Rusch (2019).
 

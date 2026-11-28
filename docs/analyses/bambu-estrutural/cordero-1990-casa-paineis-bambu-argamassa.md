@@ -79,7 +79,16 @@ Fabricação e ensaio de 16 vigas de bambu-argamassa (3 x 20 x 120 cm) com régu
 - Scan com OCR imperfeito — parte dos dados numéricos não legível;
 - Métodos e normas da época (1990) — não equivalentes aos atuais.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza desempenho atual.** São 1990, materiais e normas da época: cimento, argamassa e bambu
+  de outra cadeia. O resultado mede aquele protótipo, não o sistema de hoje.
+- **Não autoriza valor de projeto nem coeficiente de segurança** — é relato de protótipo.
+- **Não autoriza extrapolar do painel ensaiado à casa em uso** — a fonte não relata monitoramento de
+  longo prazo.
+- **Não autoriza comparação direta com alvenaria ou concreto** sem os números do próprio ensaio.
+
+## 9. Inserção no estado da arte
 
 Registro histórico fundamental para o eixo de bambu estrutural: documenta a trajetória dos painéis bambu-cimento no Brasil, antecedendo a literatura recente (RMAT 2024, bioconcretos). Conexão TTR: **analogia-tecnica** (painéis bambu-argamassa vs. painéis atuais do Acervo).
 

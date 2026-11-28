@@ -98,7 +98,16 @@ Identificação: famílias, subfamílias e tribos identificadas no CEPTAM (Centr
 
 Estudo observacional de levantamento com desenho amostral claro (16 armadilhas de dois modelos, dois transectos centrais, coletas quinzenais por 12 meses). Pontos fortes: identificação em nível de espécie por especialistas (UFPR/UFRJ), uso de dois modelos de armadilha para ampliar a captura e registro inédito no Brasil para plantios de *Bambusa*. Limitações: área única (800 m²) e método baseado em armadilhas etanólicas, que amostram preferencialmente Scolytinae/Platypodinae (atraídos por etanol), com possível sub-representação de outras famílias; não houve avaliação de dano efetivo em colmos — apenas captura de adultos; a relação com durabilidade é estabelecida por inferência a partir da literatura (riqueza de amido, suscetibilidade conhecida de *Dinoderus minutus*), não por ensaio de ataque em peças. Natureza do estudo: levantamento entomológico; não é ensaio de durabilidade nem teste de tratamento.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza inferir que o bambu não tratado é mais atacado** — o desenho não compara tratamentos.
+- **Não autoriza converter captura em dano econômico nem em perda de colmo estrutural.** Mede
+  ocorrência de insetos, não resistência do material.
+- **Não autoriza generalizar para todas as espécies de bambu da Amazônia**: o hospedeiro é *Bambusa* sp.,
+  num sítio do sudoeste amazônico.
+- **Não autoriza uso como evidência de eficácia de nenhum tratamento** — a fonte não testa nenhum.
+
+## 9. Inserção no estado da arte
 
 O artigo preenche lacuna explícita — levantamentos de coleobrocas em plantios de *Bambusa* no Brasil — e conecta-se diretamente à linha de preservação e durabilidade do Acervo: a ficha de controle de *Dinoderus minutus* (Silveira, 2015), a conservação de bambu com ácido pirolenhoso (Silva, 2011) e a resistência de bambu tratado com CCB a cupins e coleópteros (Tiburtino et al., 2015). Complementa o estudo de caso de patologias do Quiosque do Coco (Afonso, CONTECC 2025), que cita brocas como risco ao bambu não protegido, e amplia o quadro de insetos xilófagos para além do caruncho clássico, incluindo Scolytinae/Platypodinae associados a bambu cultivado na Amazônia Meridional — território próximo ao de atuação do Acervo.
 

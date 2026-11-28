@@ -121,7 +121,16 @@ versões vigentes antes de projeto. Não substitui cálculo, responsabilidade t�
 brasileira atual. **Não foi localizada, no corpus desta revisão, uma norma ABNT específica
 equivalente** para a construção estrutural com bambu; nenhuma norma estrangeira equivale a ABNT.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o Brasil tem norma de projeto de bambu.** A análise é de normas
+  internacionais; ela não cria nem homologa norma nacional.
+- **Não autoriza citar uma norma estrangeira como vigente no Brasil** — adoção exige ato, e a fonte não
+  o descreve.
+- **Não autoriza projeto estrutural executável**: norma de referência não é projeto nem verificação.
+- **Não autoriza cobertura completa de normas** — o levantamento é comparativo, não exaustivo.
+
+## 9. Inserção no estado da arte
 
 É referência histórica e analítica para compreender a formação da normalização do bambu e para
 comparar requisitos, alimentando a seção normativa do estado da arte do eixo bambu-estrutural

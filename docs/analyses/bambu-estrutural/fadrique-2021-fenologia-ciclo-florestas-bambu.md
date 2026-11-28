@@ -117,3 +117,14 @@ O estudo é pertinente para monitoramento ambiental e desenho de pesquisas, mas 
 
 Relaciona-se a estudos de distribuição e ciclo de *Guadua*, distúrbio por bambu, fogo, fenologia amazônica e índices de vegetação por satélite (Griscom & Ashton, 2003, 2006; Smith & Nelson, 2011; Huete et al., 2006).
 
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza idade de florestas dominadas por bambu a partir de uma série curta.** O estudo cobre
+  anos de observação em uma área de ~200 km², no Parque Nacional Manu (Peru).
+- **Não autoriza transpor o ciclo para o bambu cultivado no Brasil** — outro gênero, outro clima, outra
+  escala.
+- **Não autoriza estimar produtividade madeireira** — mede fenologia e funcionamento, não biomassa
+  comercial.
+- **Não autoriza tratar os fluxos de carbono/gás como balanço fechado** sem a incerteza que o próprio
+  artigo declara.
+

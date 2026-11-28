@@ -115,3 +115,11 @@ Para sustentabilidade e políticas públicas, o texto recomenda cautela conjunta
 
 Relaciona-se a estudos de distribuição e ciclo de vida de *Guadua*, climatologia regional, incêndios florestais, fogo em bambuzais e uso da terra no sudoeste amazônico (de Carvalho et al., 2013; Dalagnol et al., 2018; Karger et al., 2017; da Silva et al., 2018).
 
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza previsão de clima futuro** nem cenário de mudança climática: é análise de relação entre
+  clima e ocorrência/uso florestal.
+- **Não autoriza extrapolar de padrão regional para outra bacia** nem para outra espécie dominante.
+- **Não autoriza número de área ou de biomassa** sem o método de estimativa que a fonte declara.
+- **Não autoriza conclusão sobre manejo comercial de bambu** — o objeto é ecológico e geográfico.
+

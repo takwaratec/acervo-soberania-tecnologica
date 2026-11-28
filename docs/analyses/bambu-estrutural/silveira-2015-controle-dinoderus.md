@@ -52,7 +52,15 @@ Inclui armadilhas em alturas e condições ambientais distintas e experimentos e
 
 Não se deve resumir a tese como comprovação universal de LCC, ondas eletromagnéticas ou armadilhas. A interpretação requer os resultados e limitações de cada experimento. Percentuais de eficácia citados na revisão (ex.: 94–98%) pertencem a autores referenciados e não são resultados próprios da tese.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza controle eficaz do caruncho em escala.** O trabalho avalia tratamentos num arranjo
+  experimental, não em colmo em serviço nem em tora armazenada.
+- **Não autoriza receita aplicável** — dose, produto e tempo são do experimento.
+- **Não autoriza transpor para outra espécie de Dinoderus** nem para outra região.
+- **Não autoriza conclusão sobre resíduo ou toxicidade do produto aplicado.**
+
+## 9. Inserção no estado da arte
 
 É uma fonte extensa para manejo integrado de *D. minutus* e para planejamento de ensaios pós-colheita, sem equivaler a produto ou protocolo homologado.
 

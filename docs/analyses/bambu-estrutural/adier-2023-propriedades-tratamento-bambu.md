@@ -184,3 +184,17 @@ número existe na página não substitui esse julgamento.
 **O que não foi feito:** nenhum valor foi estimado, interpolado ou arredondado para fechar conta. Quando a fonte
 não permitiu confirmar um valor, a ficha diz isso no próprio texto, em vez de completar por inferência. Quando a
 fonte diverge de si mesma, a divergência fica registrada, sem harmonização por plausibilidade.
+
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar os valores de resistência como constantes da espécie.** São de corpos de prova de
+  um lote, com teor de umidade e método de ensaio declarados: outra umidade, outro nó, outro diâmetro,
+  outro valor.
+- **Não autoriza comparar tratamento como se fosse receita única.** Os métodos que a fonte reúne vêm de
+  estudos distintos, com concentração, tempo e produto diferentes — agrupá-los apaga a dose.
+- **Não autoriza deduzir durabilidade de resistência.** Resistência mecânica não mede resistência
+  biológica: nenhum ensaio de campo ou de apodrecimento está nesta fonte.
+- **Não autoriza extrapolar para bambu tratado industrialmente no Brasil.** A base é de experimentos
+  publicados, não de planta industrial brasileira.
+
+

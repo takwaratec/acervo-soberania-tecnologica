@@ -130,3 +130,12 @@ Para políticas públicas e sustentabilidade, o estudo pode contribuir como refe
 
 Relaciona-se a estudos de distribuição e ciclo de vida de *Guadua*, sensoriamento remoto de florestas amazônicas, detecção de mudanças em séries Landsat e normalização de reflectância (de Carvalho et al., 2013; Dalagnol et al., 2018; Van doninck & Tuomisto, 2017a, 2017b).
 
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza idade exata nem data de floração de um povoamento** a partir da segmentação: o método
+  estima o **ano de início** de eventos de mortalidade, com erro que a própria fonte discute.
+- **Não autoriza extrapolar para fora da área de treinamento** — é classificação supervisionada, e o
+  desempenho fora da amostra não é medido.
+- **Não autoriza tratar a série Landsat como verdade de campo**: são imagens, não inventário.
+- **Não autoriza previsão do próximo ciclo** de floração.
+

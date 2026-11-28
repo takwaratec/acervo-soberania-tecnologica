@@ -145,7 +145,16 @@ O problema de fundo (p.13–15) é a limitação da aplicação estrutural do ba
 - O inchamento radial elevado do DS é apontado como o maior obstáculo do bambu densificado; o estudo confirma a sensibilidade (5× o inchamento do ND na condição úmida do 4º ciclo).
 - Não há avaliação de durabilidade biológica nem de desempenho a longo prazo do material densificado.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza painel estrutural pronto.** A dissertação caracteriza elementos densificados visando
+  aplicação **futura** em painéis — não ensaia o painel.
+- **Não autoriza generalizar para outra espécie** nem para outro ciclo de prensa (140 °C, 5 MPa, 15 min).
+- **Não autoriza durabilidade nem resistência biológica** — o custo declarado é absorção de água e
+  inchamento, não apodrecimento.
+- **Não autoriza custo industrial** a partir do aproveitamento de matéria-prima medido em bancada.
+
+## 9. Inserção no estado da arte
 
 O trabalho integra a linhagem experimental do grupo de Pirassununga (Gauss, Kadivar e Savastano Júnior) sobre modificação química e densificação de *D. asper* e dialoga com a literatura internacional de densificação termo-hidro-mecânica (Dixon et al., Archila-Santos et al., Kadivar et al., 2019a/2019b/2020/2021). Sua contribuição específica — influência da casca no desempenho mecânico e térmico e estabilidade dimensional em contato com água — ocupa a lacuna declarada na p.15 e complementa os estudos de densificação da mesma espécie com dados de estabilidade cíclica (úmido-seco) e condutividade térmica, relevantes para produtos engenheirados de bambu na construção civil.
 

@@ -85,7 +85,16 @@ Método analítico-exploratório qualitativo: revisão de literatura, análise d
 - Estudo analítico-descritivo, sem ensaios experimentais próprios;
 - Dados de rendimento e ACV dependentes de fontes secundárias.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza número de mercado** nem estimativa de produção nacional — é análise de sustentabilidade
+  e de processo, não estatística.
+- **Não autoriza tratar o bambu laminado como cadeia consolidada no Brasil**: descreve potencial e
+  barreiras.
+- **Não autoriza desempenho mecânico** de nenhum produto específico.
+- **Não autoriza generalizar a análise ambiental a outros produtos de bambu.**
+
+## 9. Inserção no estado da arte
 
 A dissertação conecta o laminado colado brasileiro (BaLC) à discussão de industrialização e sustentabilidade, complementando as fichas de Rusch (2019) e Reghin (2018) já presentes no Acervo, e dialoga com o CLB (Alves, 2025) como estágio seguinte da industrialização do bambu engenheirado. Classificação da conexão com TTR: **referência metodológica** (industrialização do laminado).
 

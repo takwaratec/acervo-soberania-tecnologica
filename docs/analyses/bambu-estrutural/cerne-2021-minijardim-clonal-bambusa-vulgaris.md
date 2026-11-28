@@ -154,7 +154,16 @@ Objetivo: desenvolver protocolo de micropropagação de *B. vulgaris* e formar m
 - Artigo publicado em inglês, sem versão em português; a ficha registra o título original.
 - Não há avaliação de desempenho silvicultural de campo dos clones — o estudo cobre até o estabelecimento do minijardim clonal.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza taxa de estabelecimento como regra geral da espécie.** 21,9% é a média de 9 coletas,
+  num protocolo específico de ambiente e regulador.
+- **Não autoriza tratar o minijardim clonal como método de produção de muda em escala** — o artigo
+  descreve estabelecimento in vitro, não viveiro comercial.
+- **Não autoriza transferir os percentuais a outras espécies de bambu** nem a outro tipo de explante.
+- **Não autoriza conclusão sobre custo, prazo ou viabilidade econômica.**
+
+## 9. Inserção no estado da arte
 
 O artigo contribui para a frente de propagação clonal de bambu (Furlan et al. 2018; Ribeiro et al. 2016, 2020; Bhadrawale et al. 2018; Silveira et al. 2020; Rajput et al. 2020; Konzen et al. 2021a), sendo um dos primeiros a demonstrar a formação de minijardim clonal de *B. vulgaris* em sistema semi-hidropônico com confirmação molecular (ISSR) e anatômica (histologia) — abordagem consolidada para eucalipto (Brondani et al. 2012, 2018), mas pouco difundida para bambu. No Acervo, alimenta a linha de cadeia produtiva (propagação/mudas): responde diretamente ao gargalo de "técnicas de propagação, estabelecimento e manejo do povoamento" apontado nas considerações finais da dissertação de Santos (2023), que também estuda *B. vulgaris* (ESALQ, polpa celulósica), e dialoga com a Política Nacional do Bambu (Lei 12.484/2011), citada no próprio artigo como motivação para o cultivo no Brasil.
 

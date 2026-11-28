@@ -128,7 +128,16 @@ escolha projetual.
 - O conceito de "montagem" não comparece como critério nomeado; o equivalente no referencial é a categoria product-form ("produzido e montado segundo métodos e sistemas industriais", Rocha, 2012, p. 58), tratada indiretamente;
 - Sem DOI; identidade documental confirmada pelo repositório institucional e pela ficha catalográfica.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza desempenho verificado das obras.** O estudo é de poética e narrativa tectônica: analisa
+  projeto e discurso, não cálculo nem ensaio.
+- **Não autoriza vão, carga ou dimensão como parâmetro de projeto** fora daquelas obras.
+- **Não autoriza durabilidade nem manutenção** das construções analisadas.
+- **Não autoriza trasladar o repertório de IBUKU para a realidade normativa brasileira** — outro clima,
+  outra norma, outra cadeia de suprimento.
+
+## 9. Inserção no estado da arte
 
 A dissertação conecta a tradição teórica da tectônica à materialidade do bambu estrutural, preenchendo uma lacuna de literatura analítica de projeto (não apenas de ensaio de material) no campo. Complementa diretamente as fontes do Acervo sobre sistemas estruturais (Bussinger, 2024), conexões de bambu (revisão de conexões China, 2019), normatização (NBR 16828-1/-2, referenciada na obra; Marçal, 2018) e tratamentos de durabilidade que sustentam a diretriz de proteção do colmo em base. Os critérios tectônicos aqui sistematizados podem balizar a avaliação projetual de futuras obras do Acervo, inclusive as de tecnologia takwara.
 

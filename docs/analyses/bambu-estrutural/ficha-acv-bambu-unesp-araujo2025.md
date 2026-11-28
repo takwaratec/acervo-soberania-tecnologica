@@ -139,7 +139,17 @@ Os percentuais são resultados de impacto potencial normalizado no modelo de ACV
 - A modelagem estima impactos potenciais; não mede exposição ocupacional, dose nem desfecho clínico em trabalhadores.
 - O artigo não ensaia tratamento térmico, PU vegetal, Mamonex ou processo Takwara e não permite atribuir a essas alternativas um percentual de redução.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza "93% de risco" nem "causa câncer".** O número é participação de uma categoria de
+  impacto potencial normalizada em milipontos, entre sete categorias selecionadas.
+- **Não autoriza transferir o percentual para o bambu em geral nem para outra região** — uma unidade
+  produtiva, um município, uma espécie (*Guadua angustifolia*), método artesanal.
+- **Não autoriza escala industrial nem autoclave** — o processo medido é imersão artesanal.
+- **Não autoriza ler o impacto da categoria como massa de resíduo**: massa e impacto são grandezas
+  distintas, e o resíduo de aparas é que carrega massa.
+
+## 9. Inserção no estado da arte
 
 O artigo constitui referência direta para bioeconomia amazônica, ACV de bambu e gestão de tratamento preservativo. No ecossistema Takwara, deve ser usado para formular hipóteses, cenários comparativos e requisitos de ensaio. A validação de uma alternativa exige ACV própria, inventário equivalente e avaliação de desempenho e segurança.
 

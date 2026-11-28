@@ -111,3 +111,13 @@ Também fornece uma hipótese espacialmente explícita para ondas de floração:
 
 O artigo se relaciona a pesquisas sobre *Guadua*, distúrbio por bambu, fogo, biomassa, biodiversidade, solos amazônicos, tectônica subandina, Arco de Fitzcarrald, classificação espectral, sensores Landsat/MODIS e sincronização reprodutiva em bambus semelparos (Griscom & Ashton, 2006; Smith & Nelson, 2011; Franklin, 2004; Keeley & Bond, 1999; Janzen, 1976).
 
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza inventário exaustivo** das florestas dominadas por bambu: o mapeamento cobre a região
+  estudada, com método e limiar de classificação declarados.
+- **Não autoriza extrapolar a área para toda a Amazônia** sem a ressalva do recorte geográfico.
+- **Não autoriza produtividade de colmos nem potencial de manejo** — o objeto é a extensão e dinâmica
+  das florestas.
+- **Não autoriza idade nem data de ciclo** de floração: essa é outra fonte (Van doninck 2020, Fadrique
+  2021).
+

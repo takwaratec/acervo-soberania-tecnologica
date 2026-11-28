@@ -99,7 +99,15 @@ Caracterizações: química das fibras (extrativos — NBR 14660, sequência tol
 
 Tese experimental de grande amplitude (3 resíduos × 2 comprimentos de fibra × 2 condições de tratamento × 4 frações, mais híbridos; 40 tabelas e 78 figuras), com origem dos resíduos documentada (Alunorte/Barcarena, VALE/Mina do Sossego, Imerys/Rio Capim) e norma explícita por ensaio (ASTM D3039, D790-10, D6110-04, D635-10; NBR 14660). Pontos fortes: caracterização multi-técnica (DRX, química, física, mecânica, MEV, chama) e uso de resíduos industriais reais da Amazônia Oriental. Limitações: a matriz é poliéster isoftálica de origem petroquímica — a sustentabilidade alegada refere-se ao aproveitamento de resíduos e fibras, não ao conjunto do material; não há análise estatística formal declarada (desvios padrão são reportados, sem ANOVA ou testes de comparação); a divergência interna resumo/conclusões quanto ao compósito híbrido de impacto (38,56 kJ/m² — cobre ou caulim?) exige cautela; o título promete "componente estrutural para a construção civil", mas os ensaios são de caracterização de material, sem demonstração de componente ou norma de aplicação estrutural final — a aplicação estrutural permanece prospectiva (TRL laboratorial); o ensaio de chama indica queima total, com a classificação HB justificada por velocidade inferior ao parâmetro automotivo citado. Para o Acervo, o valor está na evidência direta de viabilidade técnica da rota bambu + resíduos industriais regionais, não em qualquer homologação de produto.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza resistência de projeto** do compósito: valores de traços e corpos de prova específicos.
+- **Não autoriza tratar a composição química das fibras como constante** — varia com espécie, idade e
+  parte do colmo.
+- **Não autoriza durabilidade nem vida útil** do material.
+- **Não autoriza conclusão sobre disponibilidade de resíduo industrial** em escala.
+
+## 9. Inserção no estado da arte
 
 A tese integra a linha de materiais compósitos do Acervo — painéis de bambu laminado (Rusch, 2019), industrialização do bambu laminado (Martins, 2021), bambu laminado colado (Reghin, 2018), densificação de *Dendrocalamus asper* (Sá, 2022), bambu engenheirado CLB (Alves, 2025) — ao adicionar a vertente "bambu + resíduos industriais amazônicos": lama vermelha do processo Bayer, resíduo de flotação de cobre e caulim do Rio Capim, todos do estado do Pará, em matriz polimérica. Complementa a cadeia PRODERNA de compósitos com fibras vegetais da região Norte (Costa, 2016; Cunha, 2014; El Banna, 2017) e dialoga com a linha de aproveitamento de resíduos do Acervo e com a agenda de materiais renováveis (Toledo Filho, 1997). Geograficamente, cobre a Amazônia Oriental (PA), complementar às fichas do Acre (Amazônia Ocidental). Documento sem DOI — a identidade documental é verificada pelo repositório institucional da UFPA (registro 3f1e09be-8775-4e93-8a36-a2b52502be4e), conforme a regra do Acervo de registrar a ausência de identificador persistente sem preenchê-la por aproximação.
 

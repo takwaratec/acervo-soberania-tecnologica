@@ -101,7 +101,15 @@ Como a orientação das lâminas (paralela ou perpendicular) e o arranjo lateral
 - Sem ensaios de durabilidade (fogo, intempérie) — indicados como trabalhos futuros (p. 101–102);
 - Padronização de grandes dimensões ainda não abordada.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza valor de projeto** para painel de outra orientação, outra espessura ou outro adesivo:
+  a fonte mede justamente o efeito desses fatores.
+- **Não autoriza durabilidade nem exposição externa.**
+- **Não autoriza escala industrial** nem custo de produção.
+- **Não autoriza transpor entre espécies** — o resultado é do material ensaiado.
+
+## 9. Inserção no estado da arte
 
 A dissertação soma-se ao núcleo de bambu engenheirado do Acervo (densificação, laminado colado, painéis) como **evidência direta** da relação entre orientação de lâminas, arranjo de colagem e desempenho físico-mecânico. Complementa as fichas de Sá (2022), Godoy Júnior (2024) e a literatura de bamboo scrimber/CLB.
 

@@ -90,7 +90,15 @@ Imunização de amostras de *Dendrocalamus asper* com soluções de boro em dife
 - Escala laboratorial (necessário validar em campo);
 - Espécie única (*D. asper*) em parte dos ensaios.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza durabilidade de campo.** O trabalho caracteriza tratamento e modificação química em
+  laboratório; não há ensaio de apodrecimento em serviço.
+- **Não autoriza receita industrial** — concentração, tempo e produto são do experimento.
+- **Não autoriza transpor para outra espécie de bambu** nem para colmo de outra idade.
+- **Não autoriza conclusão sobre destinação do efluente** do banho: o trabalho não mede resíduo.
+
+## 9. Inserção no estado da arte
 
 A tese é referência central para o eixo de preservação do bambu do Acervo, complementando Costa (2015), Silva (2011), Silveira (2015) e os cadernos de preservação socioecológica. Conexão TTR: **direta** (preservação e durabilidade do bambu estrutural).
 

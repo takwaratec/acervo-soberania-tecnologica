@@ -51,7 +51,16 @@ Compara controle, autoclave e imersão, mede perda de massa após ataque biológ
 
 O estudo é sobre pinus e líquido bruto específico. Não prova eficácia em bambu, outros lotes, formulações purificadas ou exposição de campo.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza concluir nada sobre bambu.** O sujeito é *Pinus*: outra espécie, outra anatomia, outra
+  permeabilidade.
+- **Não autoriza tratar o líquido pirolenhoso como preservante eficaz** a partir de um ensaio de
+  laboratório com uma formulação.
+- **Não autoriza composição fixa de licor** — o pirolenhoso varia com a biomassa e a pirólise.
+- **Não autoriza uso em campo, nem conclusão sobre toxicidade ao aplicador.**
+
+## 9. Inserção no estado da arte
 
 Fornece um contraponto importante a alegações genéricas: redução de ataque não é o mesmo que conformidade como preservante.
 

@@ -209,7 +209,15 @@ Demais achados qualitativos (sem número em prosa nem em tabela — não há val
 - Ausência de envelhecimento externo, ensaios biológicos e escala estrutural.
 - O PDMS não é PU vegetal; a ficha não deve ser usada como evidência de desempenho ou segurança de produtos Imperveg.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza ler o efeito do tratamento térmico isolado do PDMS.** O desenho combina calor e
+  modificação com PDMS: separar os dois fatores exige outro experimento.
+- **Não autoriza transferir para outra espécie** nem para outro ciclo de calor.
+- **Não autoriza durabilidade em serviço** — mede propriedades e comportamento em laboratório.
+- **Não autoriza registro de produto nem uso comercial** de bambu tratado com PDMS no Brasil.
+
+## 9. Inserção no estado da arte
 
 O artigo amplia o estado da arte sobre meios líquidos de tratamento térmico e mostra que a escolha do meio modifica não apenas a transferência de calor, mas a superfície e a química do bambu. É útil como contraponto aos estudos com vapor saturado e óleo. Para futuras pesquisas Takwara, sugere a necessidade de controles separados por meio, temperatura e aditivo, além de ensaios ambientais e mecânicos específicos.
 

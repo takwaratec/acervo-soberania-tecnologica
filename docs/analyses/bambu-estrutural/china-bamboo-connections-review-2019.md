@@ -82,7 +82,17 @@ O principal mérito é oferecer uma taxonomia clara das conexões e reunir solu�
 
 As limitações são a ausência de protocolo sistemático, a heterogeneidade entre os ensaios citados e a forte presença da literatura chinesa. A revisão também não fornece base suficiente para dimensionar uma conexão específica sem consultar os estudos experimentais e normas aplicáveis.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza ler revisão de conexões como norma de projeto.** É levantamento de tipologias e
+  pesquisas, não documento normativo.
+- **Não autoriza capacidade de carga de uma conexão a partir das que a revisão descreve** — os valores
+  são dos ensaios originais, de outra fonte.
+- **Não autoriza transpor para bambu brasileiro**, nem para outra espécie, diâmetro ou geometria de
+  parede.
+- **Não autoriza conclusão sobre durabilidade da conexão** — a revisão trata de comportamento mecânico.
+
+## 9. Inserção no estado da arte
 
 A publicação é uma referência de entrada para pesquisas sobre ligações em bambu roliço. No Acervo, deve ser relacionada a fichas sobre caracterização mecânica, normas estruturais e durabilidade, mantendo separadas as propostas tecnológicas de Fabio Takwara. O artigo não valida automaticamente sistemas de reforço interno, conexões geodésicas ou níveis de maturidade tecnológica.
 
