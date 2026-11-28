@@ -30,11 +30,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
-fonte_lida: "_privado/fontes-academicas/2025-oliveira-tratamentos-termicos-durabilidade/original.pdf"
+fonte_lida: "_privado/fontes-academicas/2025-ac-tratamentos-termicos-durabilidade/original.pdf"
 hash_sha256: "fcf4d56db8d74da25d5010ab9adcaa0831caf0e853ef47f4d394d5b97814e8c5"
 fonte_bytes: 959437
-pacote_fonte_privado: "fontes-academicas/2025-oliveira-tratamentos-termicos-durabilidade/original.pdf"
+pacote_fonte_privado: "fontes-academicas/2025-ac-tratamentos-termicos-durabilidade"
 hash_verificado_em: "2026-11-28"
+nota_custodia: "duas copias do mesmo PDF: esta (canonica) e fontes-academicas/2025-oliveira-tratamentos-termicos-durabilidade/original.pdf (criada em 28/11 sem saber que a obra ja estava custodiada)"
 
 ---
 

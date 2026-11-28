@@ -9,11 +9,12 @@ fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
-fonte_lida: "_privado/fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf"
+fonte_lida: "_privado/fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf"
 hash_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
 fonte_bytes: 427717
-pacote_fonte_privado: "fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf"
+pacote_fonte_privado: "fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia"
 hash_verificado_em: "2026-11-28"
+nota_custodia: "tres copias do mesmo PDF no _privado: esta (canonica), governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf e fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf (criada em 28/11 sem saber que a obra ja estava custodiada)"
 
 ---
 
