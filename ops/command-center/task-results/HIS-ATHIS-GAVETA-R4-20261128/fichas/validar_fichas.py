@@ -35,13 +35,16 @@ def main():
     indice = {p.stem: unidades_de(p.stem) for p in ENQ.glob("*.json") if p.name != "INDICE.json"}
     rel, problemas = [], []
     for f in sorted(FICHAS.glob("*.json")):
-        if f.name.startswith(("CONFERENCIA", "MANIFESTO")):
+        if f.name.startswith(("CONFERENCIA", "MANIFESTO", "_")):
             continue
         slug = f.stem
         try:
             d = json.loads(f.read_text(encoding="utf-8"))
         except Exception as e:
             problemas.append(f"{f.name}: JSON inválido ({e})")
+            continue
+        if not isinstance(d, dict):
+            problemas.append(f"{f.name}: raiz do JSON não é objeto")
             continue
         falta = [c for c in OBRIG if c not in d]
         if falta:

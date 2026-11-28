@@ -1,0 +1,366 @@
+{
+  "obra": "gomes-2019-assistencia-tecnica",
+  "titulo": "IDENTIDADE SOCIOAMBIENTAL E CULTURAL DOS QUILOMBOLAS: uma análise da Política Nacional de Assistência Técnica e Extensão Rural na comunidade Quilombola do Rio Arapapuzinho, Abaetetuba-PA",
+  "autoria": "Gomes, Rosenilda Botelho",
+  "ano": 2019,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-Graduação em Cidades, Territórios e Identidades (PPGCITI), Universidade Federal do Pará (UFPA), Campus Universitário de Abaetetuba (CAAB) — mestrado; linha de pesquisa Políticas Públicas e Movimentos Sociais",
+  "doi_ou_url": null,
+  "tese": "A ATER (Assistência Técnica e Extensão Rural) quilombola da Chamada Pública 006/2014, executada pela cooperativa COODERSUS em Arapapuzinho (Abaetetuba-PA) desde 2016, ampliou fomento, informação e acompanhamento técnico e foi avaliada positivamente pelos agricultores, mas não realizou o diálogo de saberes que anunciava: o saber técnico-científico permaneceu hierarquicamente superior, as orientações de transição agroecológica (roça sem fogo, espaçamento e consórcio) foram recusadas ou adaptadas porque desconsideram o tamanho das áreas e o saber herdado, e os encontros de saberes ficaram na teoria — a hipótese da supremacia do saber técnico se confirma em parte.",
+  "objetivo": "Analisar se a ATER está contribuindo para o fortalecimento da agricultura familiar no território quilombola, no que diz respeito à organização produtiva, ao manejo sustentável e ao diálogo com os saberes socioambientais dos povos tradicionais, na comunidade de Arapapuzinho, em Abaetetuba-PA.",
+  "metodo": "Pesquisa qualitativa com estudo de caso único na comunidade quilombola do Rio Arapapuzinho, sob materialismo histórico-dialético. A coleta combinou pesquisa bibliográfica e documental (Chamada Pública DPMRQ/MDA 006/2014, Lei 12.188/2010, PNATER) com entrevistas semiestruturadas a 12 agricultores, 2 representantes da ARQUIA (Associação dos Remanescentes de Quilombos das Ilhas de Abaetetuba), 1 coordenador da cooperativa, 1 coordenador da chamada e 2 técnicos, além de observação participante com caderno de campo e fotografias. As falas foram transcritas, codificadas (AQ para agricultores, TC para técnicos, CO para coordenação, MQ para movimento social) e analisadas por triangulação com a teoria.",
+  "corpus_da_obra": "A comunidade quilombola de Arapapuzinho (Rio Arapapu, ilhas de Abaetetuba-PA), suas famílias agricultoras de mandioca e açaí, a sede e os representantes da ARQUIA, a equipe da COODERSUS (Cooperativa de Trabalho em Apoio ao Desenvolvimento Rural Sustentável) que executa a Chamada 006/2014, gestores e documentos da política (Chamada Pública, PNATER, PRONATER, Lei 12.188/2010, Decreto 4.887/2003, títulos de terra das ilhas). A autora é quilombola do vizinho Rio Ipanema e integrou por curto período a equipe de extensionistas da chamada, o que dá à obra acesso privilegiado e também a marca da implicação.",
+  "achados_quantitativos": [
+    {
+      "claim": "A comunidade de Arapapuzinho fica a 60 km da cidade de Abaetetuba, no Pará, com acesso por rio ou por ramal viário.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0058",
+      "pagina": 32,
+      "valor": "60",
+      "variavel": "distância da comunidade à sede do município",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "Foram entrevistados 12 agricultores familiares contemplados pela ATER, escolhidos entre os que aderiram ao cultivo de mandioca e ao manejo de açaí.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0075",
+      "pagina": 39,
+      "valor": "12",
+      "variavel": "agricultores entrevistados",
+      "unidade_de_medida": "agricultores",
+      "denominador": null
+    },
+    {
+      "claim": "Foram entrevistadas 2 representações do movimento social quilombola (ARQUIA) e, no grupo da execução, 1 coordenador da cooperativa, 1 coordenador da chamada e 2 técnicos.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0081",
+      "pagina": 42,
+      "valor": "02",
+      "variavel": "representações do movimento social entrevistadas",
+      "unidade_de_medida": "representações",
+      "denominador": null
+    },
+    {
+      "claim": "O título definitivo das comunidades quilombolas das ilhas de Abaetetuba (processo 2001/274.554) abrange uma área total de 11.458,5320 hectares, com perímetro de 55.956,20 metros em polígono irregular de 31 lados.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0106",
+      "pagina": 49,
+      "valor": "11.458,5320",
+      "variavel": "área total titulada das ilhas de Abaetetuba",
+      "unidade_de_medida": "ha",
+      "denominador": null
+    },
+    {
+      "claim": "O fomento do Programa de Fomento às Atividades Produtivas Rurais repassado a cada família beneficiária era de R$ 2.400,00, creditado no cartão do Bolsa Família.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0160",
+      "pagina": 64,
+      "valor": "R$ 2.400,00",
+      "variavel": "valor do fomento repassado por família",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2004, quilombolas de Abaetetuba acessaram R$ 5.000,00 do PRONAF (Programa Nacional de Fortalecimento da Agricultura Familiar) para manejo de açaí, com juros de 2% ao ano e orientação técnica do Banco da Amazônia (BASA) e da Emater.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0118",
+      "pagina": 53,
+      "valor": "R$ 5.000,00",
+      "variavel": "valor do crédito PRONAF para manejo de açaí",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo o texto, a agricultura familiar produz 70% do feijão nacional, 34% do arroz, 87% da mandioca, 46% do milho, 38% do café e 21% do trigo.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0119",
+      "pagina": 54,
+      "valor": "70%",
+      "variavel": "participação da agricultura familiar na produção nacional de feijão",
+      "unidade_de_medida": "%",
+      "denominador": "produção nacional de feijão"
+    },
+    {
+      "claim": "A Chamada 006/2014 prevê 6 visitas técnicas por família, dentro do acompanhamento e orientação técnica.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0130",
+      "pagina": 56,
+      "valor": "6",
+      "variavel": "visitas técnicas por família",
+      "unidade_de_medida": "visitas",
+      "denominador": null
+    },
+    {
+      "claim": "O período de execução dos serviços contratados na Chamada 006/2014 era de 36 meses.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0131",
+      "pagina": 56,
+      "valor": "36",
+      "variavel": "duração da execução dos serviços",
+      "unidade_de_medida": "meses",
+      "denominador": null
+    },
+    {
+      "claim": "O critério inicial de seleção das famílias era renda per capita de R$ 85,00 por membro familiar, além de possuir a DAP (Declaração de Aptidão ao Pronaf).",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0132",
+      "pagina": 56,
+      "valor": "R$ 85,00",
+      "variavel": "renda per capita para seleção das famílias",
+      "unidade_de_medida": "R$",
+      "denominador": "membro familiar"
+    },
+    {
+      "claim": "O Processo Seletivo Especial Quilombola (PSE) já inseriu aproximadamente 200 jovens das comunidades quilombolas em universidades federais.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0183",
+      "pagina": 68,
+      "valor": "200",
+      "variavel": "jovens quilombolas ingressados em universidades federais pelo PSE",
+      "unidade_de_medida": "jovens",
+      "denominador": null
+    },
+    {
+      "claim": "A inadimplência de ITR (Imposto sobre a Propriedade Territorial Rural) das comunidades quilombolas de Abaetetuba chegou a R$ 18.000.000,00 num período de cerca de quatro anos, até a Lei 13.043/14 conceder isenção.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0186",
+      "pagina": 69,
+      "valor": "R$ 18.000.000,00",
+      "variavel": "dívida de ITR das comunidades quilombolas",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "A Chamada 006/2014 previa meta de 2.000 famílias quilombolas, reduzida depois para 1.500 famílias, com corte de 25% no orçamento.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0264",
+      "pagina": 95,
+      "valor": "2.000",
+      "variavel": "meta inicial de famílias quilombolas atendidas",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Cada equipe da Chamada 006/2014 tinha um coordenador de nível superior para um grupo de até 15 técnicos de campo, dos quais no mínimo 80% deveriam ter formação em Ciências Agrárias e afins.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0284",
+      "pagina": 100,
+      "valor": "15",
+      "variavel": "técnicos de campo por equipe",
+      "unidade_de_medida": "técnicos",
+      "denominador": null
+    },
+    {
+      "claim": "O período de colheita da mandioca na comunidade vai de 8 a 12 meses após o plantio.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0222",
+      "pagina": 77,
+      "valor": "08 (oito) a 12 (doze)",
+      "variavel": "período de colheita da mandioca",
+      "unidade_de_medida": "meses",
+      "denominador": null
+    },
+    {
+      "claim": "Na área de terra firme, os técnicos orientam o replantio de açaí com espaçamento de 5x5 metros entre as mudas e a inserção de cupuaçu, cacau e banana no açaizal.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0306",
+      "pagina": 105,
+      "valor": "5x5",
+      "variavel": "espaçamento entre mudas de açaí no replantio",
+      "unidade_de_medida": "m",
+      "denominador": null
+    },
+    {
+      "claim": "A recuperação da capoeira após o abandono da roça de corte e queima leva de 15 a 20 anos, quando a taxa de crescimento diminui os estoques de nutrientes do solo.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0363",
+      "pagina": 119,
+      "valor": "15 a 20",
+      "variavel": "tempo de recuperação da capoeira",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    },
+    {
+      "claim": "A cooperativa COODERSUS atuava havia 20 anos no mercado quando executou a chamada, segundo a própria obra.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0266",
+      "pagina": 95,
+      "valor": "20",
+      "variavel": "tempo de atuação da cooperativa no mercado",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    },
+    {
+      "claim": "A obra registra que o PNAE (Programa Nacional de Alimentação Escolar) se insere nos 30% dos recursos do FNDE destinados à agricultura familiar, como alternativa de comercialização para a comunidade.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0387",
+      "pagina": 125,
+      "valor": "30%",
+      "variavel": "recursos do PNAE/FNDE destinados à agricultura familiar",
+      "unidade_de_medida": "%",
+      "denominador": "recursos do FNDE para a alimentação escolar"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A pesquisa parte da constatação de que os povos quilombolas conquistaram direitos, mas ainda não os acessam plenamente, e pergunta se a ATER, ao aproximar conhecimento técnico-científico e saber tradicional, fortalece a agricultura familiar no território.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0008",
+      "pagina": 8
+    },
+    {
+      "claim": "As famílias de Arapapuzinho foram contempladas pela PNATER (Política Nacional de Assistência Técnica e Extensão Rural) em 2016, pela Chamada Pública 06/2014 da SAF/MDA no âmbito do Plano Brasil Sem Miséria, e receberam a cooperativa com desconfiança na primeira reunião, em novembro de 2016, por acharem que seria 'mais um programa que não iria acontecer'.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0013",
+      "pagina": 17
+    },
+    {
+      "claim": "A hipótese inicial era que, num trabalho de ATER baseado em conhecimento técnico, haveria supremacia do saber técnico-científico, tornando híbrido o conhecimento quilombola e chegando a desmerecer o saber local.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0019",
+      "pagina": 19
+    },
+    {
+      "claim": "A comunidade pesquisada desenvolve agricultura familiar sem insumos químicos, podendo ser considerada de matiz agroecológico — o que relativiza a ideia de que a orientação técnica traria a agroecologia para um público convencional.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0022",
+      "pagina": 20
+    },
+    {
+      "claim": "O estudo de caso de uma única comunidade se justifica pela singularidade do seu modo de vida e porque a política estava sendo executada em doze comunidades do município, o que inviabilizaria cobrir todas no prazo da pesquisa.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0054",
+      "pagina": 31
+    },
+    {
+      "claim": "A Chamada 006/2014 exigia no mínimo 50% de participação feminina, e as mulheres são maioria entre os entrevistados e representantes das atividades produtivas.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0077",
+      "pagina": 40
+    },
+    {
+      "claim": "A coleta usou entrevistas semiestruturadas gravadas e transcritas, observação participante com caderno de campo e câmera fotográfica, e identificação dos participantes por códigos (AQ, TC, CO, MQ) para preservar o anonimato.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0084",
+      "pagina": 43
+    },
+    {
+      "claim": "A demarcação e titulação das terras das ilhas de Abaetetuba é avaliada como conquista que impediu que o território se tornasse refém da monocultura do dendê, projeto do agronegócio para a região.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0108",
+      "pagina": 50
+    },
+    {
+      "claim": "A obra sustenta que 'não basta ter somente a terra': é preciso oferecer condições para que os quilombolas cultivem e permaneçam produzindo com a família, e é nesse ponto que a Chamada 06/2014 se torna referência, por aliar acompanhamento técnico e fomento.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0109",
+      "pagina": 50
+    },
+    {
+      "claim": "Desde 2016 os serviços de ATER chegam aos quilombolas de Abaetetuba pela Chamada 006/2014, orientada pela nova PNATER, que trata a assistência técnica como direito e se volta à produção familiar.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0121",
+      "pagina": 54
+    },
+    {
+      "claim": "A política só funciona em rede: a Semas (Secretaria Municipal de Assistência Social) atualiza o CadÚnico e identifica socialmente as famílias, a cooperativa acompanha as selecionadas e reporta à Sead pelo Siater, e a Arquis atua como elo entre comunidade e Estado — configurando uma 'arena' de confrontações.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0145",
+      "pagina": 60
+    },
+    {
+      "claim": "A extinção do Ministério do Desenvolvimento Agrário (MDA) em 2016 é lida como retrocesso para a agricultura familiar, crítica feita pelo próprio Conselho Nacional de Desenvolvimento Rural Sustentável (Condraf).",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0165",
+      "pagina": 65
+    },
+    {
+      "claim": "A ATER quilombola de Abaetetuba nasceu de demanda social: a ARQUIA articulou com o Incra, chegou a Brasília e obteve um projeto específico para as comunidades quilombolas do município, e não de uma oferta espontânea do Estado.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0172",
+      "pagina": 66
+    },
+    {
+      "claim": "Na comunidade, a entressafra do açaí vai de janeiro a julho e a safra de agosto a dezembro, com pico de produtividade entre setembro e dezembro, quando os frutos estão pretos e tuíras.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0241",
+      "pagina": 86
+    },
+    {
+      "claim": "Até 2005 o açaí de Arapapuzinho tinha importância apenas para o consumo e chegava a secar no açaizeiro por falta de valor comercial; a partir daí passou a ser cultivado e manejado para venda.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0248",
+      "pagina": 89
+    },
+    {
+      "claim": "Havia famílias de Arapapuzinho que se enquadravam nos critérios do programa e ficaram sem ATER porque o cronograma da chamada já vinha fechado por atividade, e não por falta de perfil.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0265",
+      "pagina": 95
+    },
+    {
+      "claim": "A orientação técnica recomenda registrar por escrito quantas rasas de açaí são vendidas e quantas são consumidas pela família, para que o produtor tenha controle da produção e do lucro.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0306",
+      "pagina": 105
+    },
+    {
+      "claim": "A resistência à roça sem fogo aparece na fala de uma agricultora: 'falam de uma tal roça que não queima, mas eu nunca fiz assim, sempre queimamos', e a distância entre plantas é considerada inviável porque 'nosso pedaço de terra é pequeno'; o que ela adotou foi o alerta sobre higiene.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0311",
+      "pagina": 107
+    },
+    {
+      "claim": "A roça sem fogo não foi imposta pelos técnicos, mas era opção que não podia ser desenvolvida na comunidade: o uso do fogo é tradicional na Amazônia, barato e de difícil substituição, e a proposta estava longe da realidade dos quilombolas.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0315",
+      "pagina": 107
+    },
+    {
+      "claim": "A subdivisão das terras por herança entre filhos e netos tornou as áreas pequenas, e é isso — não a ignorância — que faz os agricultores recusarem o espaçamento e a mecanização recomendados.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0320",
+      "pagina": 109
+    },
+    {
+      "claim": "As agricultoras não relataram malefícios da ATER, mas benefícios; a política é vista como oportunidade de transformação social pela via financeira, e não cultural, num contexto de descrédito histórico do Estado.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0330",
+      "pagina": 111
+    },
+    {
+      "claim": "O representante da ARQUIA observa que os agricultores já falam de agricultura consorciada, diversificação da produção e meio ambiente, mesmo sem praticar tudo, e que famílias largaram a olaria para trabalhar na roça.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0358",
+      "pagina": 118
+    },
+    {
+      "claim": "O levantamento de demandas teve falhas: as primeiras DAP foram refeitas, houve famílias que desistiram por entender que o cadastro era só para quem não tinha, e famílias no perfil ficaram fora do projeto por erro administrativo da cooperativa.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0368",
+      "pagina": 121
+    },
+    {
+      "claim": "Há conflito aberto entre a ARQUIA e o coordenador da cooperativa sobre o que é erro técnico e o que é erro administrativo, com o coordenador tendendo a considerar que tudo o que o técnico faz está certo.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0369",
+      "pagina": 122
+    },
+    {
+      "claim": "O projeto de roça sem fogo foi conduzido de forma metodologicamente equivocada: não houve apresentação prévia dos resultados e dificuldades da agroecologia, o que gerou impacto negativo e recusa entre os agricultores.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0373",
+      "pagina": 123
+    },
+    {
+      "claim": "A ATER proporcionou empoderamento sobretudo às mulheres, que passaram a tomar iniciativa sobre como e por quem o trabalho seria feito e, em sua maioria, gerenciaram o processo de produção.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0379",
+      "pagina": 124
+    },
+    {
+      "claim": "O atraso no repasse financeiro da chamada fez a comunidade perder o calendário agrícola e dificultou a implementação das ações.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0389",
+      "pagina": 127
+    },
+    {
+      "claim": "Os 'encontros de saberes' ficaram bastante na teoria: os quilombolas em grande parte resistem à orientação técnica, preferem o cultivo convencional herdado e não dispõem de equipamentos de revolvimento do solo, o que mostra a necessidade de tecnologias socialmente adaptadas.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0390",
+      "pagina": 127
+    },
+    {
+      "claim": "A hipótese se confirma apenas em parte: os técnicos não desmereciam o saber quilombola e incentivavam higienização e comercialização, mas valorizavam o saber técnico-científico como caminho para o desenvolvimento local.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0392",
+      "pagina": 128
+    },
+    {
+      "claim": "A obra conclui que, sozinha, a ATER não é fator determinante, único e soberano para o desenvolvimento de uma comunidade rural.",
+      "unidade_id": "gomes-2019-assistencia-tecnica:u0324",
+      "pagina": 110
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A autora declara dificuldade financeira para realizar a pesquisa, pela falta de bolsa que mantivesse transporte e deslocamento em todas as etapas (u0395, p.128).",
+    "Parte das famílias ficou retraída no início do campo porque a autora havia integrado a equipe de ATER da chamada; o esclarecimento só veio ao longo da pesquisa (u0395, p.128; u0396, p.129).",
+    "O desenho é um estudo de caso único, com amostra intencional de 12 agricultores, numa comunidade entre as doze atendidas pela política no município — a obra afirma que o caso 'servirá de amostra para outros que possivelmente virão' (u0054, p.31; u0075, p.39).",
+    "A própria obra reconhece que os encontros de saberes 'ficaram bastante na teoria' e que a hipótese inicial se confirmou apenas em parte (u0390, p.127; u0392, p.128).",
+    "A autora admite que a política e o trabalho dos extensionistas têm limites, e que 'deles se esperava mais' (u0323, p.110).",
+    "Metas, valores de fomento e prazos são lidos de documentos da chamada e de falas de coordenadores, não de sistemas oficiais de acompanhamento — a obra relata que o Siater existe, mas não apresenta seus dados (u0264, p.95; u0267, p.96).",
+    "Não há medição de produção, renda ou produtividade antes e depois da ATER: a avaliação dos efeitos se apoia em percepções declaradas nas entrevistas (u0394, p.128).",
+    "O título usado nesta ficha é o que a obra registra como 'Título Prévio da Dissertação' no apêndice; a folha de rosto não trouxe o título no texto extraído (u0423, p.139)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que a ATER elevou a produção, a produtividade ou a renda dos quilombolas: a obra não mede esses indicadores antes e depois, e conclui apenas que houve 'incentivo às práticas agrícolas' e que umas famílias investiram o fomento 'de forma plausível' e outras 'nem tanto' (u0394, p.128; u0335, p.112).",
+    "Não se pode generalizar os resultados para os quilombolas de Abaetetuba, do Pará ou do Brasil: trata-se de estudo de caso em uma comunidade, com 12 agricultores entrevistados, entre doze comunidades atendidas pela política no município (u0054, p.31; u0075, p.39).",
+    "Não se pode dizer que as 2.000 ou 1.500 famílias da meta foram atendidas: são metas contratuais da chamada para o território do Baixo Tocantins, depois reduzidas, e não o número de famílias efetivamente acompanhadas (u0264, p.95).",
+    "Não se pode apresentar os 200 jovens no PSE ou os 300 alunos da Escola Quilombola Santo André como resultado da ATER: são conquistas atribuídas à atuação da ARQUIA em educação, anteriores ou paralelas à chamada (u0183, p.68).",
+    "Não se pode citar a dívida de R$ 18 milhões de ITR como situação vigente: foi uma crise de cerca de quatro anos, resolvida pela isenção da Lei 13.043/14, e o valor é o estoque acumulado do território, não uma dívida por família (u0186, p.69).",
+    "Não se pode tratar a área de 11.458,5320 ha como a área de Arapapuzinho: é o título definitivo do conjunto das comunidades quilombolas das ilhas de Abaetetuba (u0106, p.49).",
+    "Não se pode afirmar que a pesquisa é externa e neutra: a autora é quilombola do Rio Ipanema, acompanhou a chegada da política e fez parte da equipe de extensionistas da Chamada 06/2014 por um curto período (u0023, p.20; u0395, p.128).",
+    "Não se pode dizer que os técnicos desprezaram o saber local: a obra registra que eles não chegavam a desmerecer o saber quilombola, emitiam o relatório e insistiam em higiene e comercialização; a crítica recai sobre a hierarquia entre os saberes, não sobre desprezo declarado (u0392, p.128).",
+    "Não se pode apresentar os 50% de participação feminina e os 80% de formação em Ciências Agrárias como verificações de cumprimento: são exigências normativas da chamada, e a obra não audita seu cumprimento (u0077, p.40; u0284, p.100).",
+    "Não se pode dizer que a roça sem fogo foi imposta: a obra afirma que não chegou a ser imposição dos técnicos, mas uma opção que não poderia ser desenvolvida naquelas condições de área e de equipamento (u0313, p.107; u0315, p.107).",
+    "Não se pode usar os 30% do PNAE como indicador de venda local: é a regra nacional de aplicação dos recursos do FNDE na alimentação escolar, citada como alternativa que a comunidade ainda não acessa (u0387, p.125; u0388, p.126).",
+    "Não se pode extrapolar a obra para habitação de interesse social ou ATHIS urbana: o universo é rural, quilombola e ribeirinho, e o objeto é a política de ATER, o manejo de açaí e a roça de mandioca (u0022, p.20; u0320, p.109)."
+  ],
+  "pertinencia": {
+    "escopo": "ATER",
+    "justificativa": "É obra de ATER, não de habitação: investiga a execução da Política Nacional de Assistência Técnica e Extensão Rural em uma comunidade quilombola de Abaetetuba (PA), pela Chamada Pública 006/2014, e o encontro entre saber técnico-científico e saberes tradicionais na agricultura familiar de mandioca e açaí. Entra no acervo como referência sobre ATER quilombola e sobre os limites do diálogo de saberes na extensão rural pública: documenta a arquitetura da política (fomento de R$ 2.400,00, 6 visitas por família, 36 meses, renda per capita de R$ 85,00, rede Semas/CadÚnico/Sead/Siater/Arquis), a mediação da cooperativa, a resistência à transição agroecológica e o lugar do movimento social. É limítrofe para HIS/ATHIS porque trata de terra, produção e extensão no campo, sem dimensão de moradia urbana, projeto ou melhoria habitacional; seu valor indireto está em mostrar como assistência técnica e organização comunitária operam em territórios tradicionais, questão que dialoga com a ATHIS quando esta se volta a comunidades rurais e quilombolas."
+  }
+}

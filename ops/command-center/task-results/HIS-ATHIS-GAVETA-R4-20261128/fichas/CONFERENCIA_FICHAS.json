@@ -13,6 +13,18 @@
    "citacoes": 51
   },
   {
+   "obra": "barroso-2025-assessoria-tecnica",
+   "quantitativos": 39,
+   "qualitativos": 30,
+   "citacoes": 69
+  },
+  {
+   "obra": "bastos-2023-athis",
+   "quantitativos": 35,
+   "qualitativos": 19,
+   "citacoes": 54
+  },
+  {
    "obra": "camacho-2016-assistencia-tecnica",
    "quantitativos": 37,
    "qualitativos": 27,
@@ -29,6 +41,12 @@
    "quantitativos": 10,
    "qualitativos": 22,
    "citacoes": 32
+  },
+  {
+   "obra": "carvalho-2025-distrito-federal",
+   "quantitativos": 34,
+   "qualitativos": 17,
+   "citacoes": 51
   },
   {
    "obra": "castro-2026-athis",
@@ -61,6 +79,12 @@
    "citacoes": 50
   },
   {
+   "obra": "gomes-2019-assistencia-tecnica",
+   "quantitativos": 19,
+   "qualitativos": 30,
+   "citacoes": 49
+  },
+  {
    "obra": "goncalves-2022-assistencia-tecnica",
    "quantitativos": 45,
    "qualitativos": 21,
@@ -89,6 +113,12 @@
    "quantitativos": 27,
    "qualitativos": 14,
    "citacoes": 41
+  },
+  {
+   "obra": "melo-2019-assistencia-tecnica",
+   "quantitativos": 25,
+   "qualitativos": 18,
+   "citacoes": 43
   },
   {
    "obra": "mendonca-2014-assessoria-tecnica",
@@ -145,6 +175,18 @@
    "citacoes": 32
   },
   {
+   "obra": "pinheiro-2024-regularizacao-fundiaria",
+   "quantitativos": 48,
+   "qualitativos": 18,
+   "citacoes": 66
+  },
+  {
+   "obra": "poletto-2023-assistencia-tecnica",
+   "quantitativos": 41,
+   "qualitativos": 17,
+   "citacoes": 58
+  },
+  {
    "obra": "rangel-2020-habitacao-interesse-social",
    "quantitativos": 10,
    "qualitativos": 17,
@@ -163,10 +205,28 @@
    "citacoes": 50
   },
   {
+   "obra": "santos-2024-reassentamento-belo-monte",
+   "quantitativos": 38,
+   "qualitativos": 30,
+   "citacoes": 68
+  },
+  {
    "obra": "schafer-2014-habitacao-interesse-social",
    "quantitativos": 18,
    "qualitativos": 16,
    "citacoes": 34
+  },
+  {
+   "obra": "soares-2022-reassentamento-belo-monte",
+   "quantitativos": 47,
+   "qualitativos": 20,
+   "citacoes": 67
+  },
+  {
+   "obra": "sombrio-2025-melhoria-habitacional",
+   "quantitativos": 44,
+   "qualitativos": 19,
+   "citacoes": 63
   },
   {
    "obra": "suassuna-fernandes-2010-habitacao-interesse-social",
@@ -184,23 +244,13 @@
  "problemas": [],
  "sem_ficha": [
   "barretto-2024-assessoria-tecnica",
-  "barroso-2025-assessoria-tecnica",
-  "bastos-2023-athis",
   "borel-2020-assessoria-tecnica",
-  "carvalho-2025-distrito-federal",
   "falcao-2020-assistencia-tecnica",
   "freitas-2022-assistencia-tecnica",
-  "gomes-2019-assistencia-tecnica",
   "lenoir-2025-regularizacao-fundiaria",
-  "melo-2019-assistencia-tecnica",
   "neres-2025-assistencia-tecnica",
   "nunes-2017-assessoria-tecnica",
-  "pinheiro-2024-regularizacao-fundiaria",
-  "poletto-2023-assistencia-tecnica",
   "rocha-2022-assistencia-tecnica",
-  "santos-2024-reassentamento-belo-monte",
-  "soares-2022-reassentamento-belo-monte",
-  "sombrio-2025-melhoria-habitacional",
   "sousa-2023-sol-nascente",
   "tavares-2023-assistencia-tecnica"
  ]

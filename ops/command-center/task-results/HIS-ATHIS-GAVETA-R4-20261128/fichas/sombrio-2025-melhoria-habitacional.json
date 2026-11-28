@@ -1,0 +1,533 @@
+{
+ "obra": "sombrio-2025-melhoria-habitacional",
+ "titulo": "Melhoria habitacional: estratégias para a ampliação do atendimento às inadequações habitacionais",
+ "autoria": "Sombrio, Catarina Moraes de Oliveira",
+ "ano": 2025,
+ "tipo": "tese",
+ "veiculo": "Universidade de Brasília (UnB), Faculdade de Arquitetura e Urbanismo (FAU), Programa de Pós-Graduação em Arquitetura e Urbanismo",
+ "doi_ou_url": null,
+ "tese": "Os programas brasileiros de melhoria habitacional atendem poucas famílias porque tratam cada obra como caso isolado; ampliar a escala exige padronizar soluções e processos em catálogos regionais, atuar em redes de parcerias multiescalares e manter escritórios de assistência técnica permanentes, num modelo de decisão com dois eixos — kits padronizados e atendimento individualizado.",
+ "objetivo": "Propor estratégias de ganho de escala no atendimento às inadequações habitacionais pelos programas públicos de melhoria de moradias, identificando onde o processo de execução pode ser aprimorado.",
+ "metodo": "Pesquisa qualitativa e exploratória com quatro frentes: revisão sistemática da literatura (2018–2023, quatro bases, 420 títulos, 26 publicações analisadas) sobre melhorias habitacionais; análise documental de normas e programas (ONU-Habitat, Fundação João Pinheiro, NBR 15575-1:2021, legislação federal e do DF); estudo de 27 casos brasileiros classificados por agente promotor; e estudo de campo no Assentamento Dorothy Stang (Sobradinho-DF), com vistorias em 93 moradias em 12 setores, formulário, croquis, sondagens de solo e grupo focal em novembro de 2024. O resultado é um modelo de tomada de decisão em diagrama de fluxo, inspirado em sistema aberto e na customização em massa.",
+ "corpus_da_obra": "26 publicações científicas da revisão sistemática (7 brasileiras, além de estudos da Espanha, Estados Unidos, Índia, Reino Unido, Gana, México, Portugal, Japão, Austrália, Fiji, Colômbia, Malawi, Nova Zelândia, Taiwan e Nigéria); 27 casos brasileiros de melhorias habitacionais; documentos institucionais (ONU-Habitat, FJP, IBGE, Codeplan/PDAD-DF, CAU/BR, Ipea); legislação habitacional; e o levantamento de campo em 93 moradias do Assentamento Dorothy Stang, com grupo focal junto ao comitê gestor comunitário.",
+ "achados_quantitativos": [
+  {
+   "claim": "Segundo a Fundação João Pinheiro (FJP), 18% dos domicílios brasileiros apresentavam inadequação edilícia em 2019 — problemas na própria construção, como ausência de banheiro exclusivo, piso de terra ou cobertura inadequada.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0003",
+   "pagina": 7,
+   "valor": "18%",
+   "variavel": "domicílios com inadequação edilícia",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios brasileiros (FJP, 2019)"
+  },
+  {
+   "claim": "Ainda segundo a FJP, 22,82% dos domicílios brasileiros tinham inadequação de infraestrutura urbana em 2019.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0003",
+   "pagina": 7,
+   "valor": "22,82%",
+   "variavel": "domicílios com inadequação de infraestrutura",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios brasileiros (FJP, 2019)"
+  },
+  {
+   "claim": "No Distrito Federal, a inadequação edilícia atingia 24,48% dos domicílios em 2019, acima da média nacional.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0003",
+   "pagina": 7,
+   "valor": "24,48%",
+   "variavel": "domicílios com inadequação edilícia",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios do Distrito Federal (FJP, 2019)"
+  },
+  {
+   "claim": "Dados de 2022 da Pesquisa Nacional por Amostra de Domicílios Contínua (PNADC) indicam 26.510.663 unidades habitacionais inadequadas no Brasil.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0013",
+   "pagina": 20,
+   "valor": "26.510.663",
+   "variavel": "domicílios inadequados",
+   "unidade_de_medida": "unidades",
+   "denominador": "domicílios brasileiros (PNADC, 2022)"
+  },
+  {
+   "claim": "No mesmo levantamento, o déficit habitacional brasileiro — moradias que faltam — era de 6.215.313 unidades, cerca de um quarto da inadequação.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0013",
+   "pagina": 20,
+   "valor": "6.215.313",
+   "variavel": "déficit habitacional",
+   "unidade_de_medida": "unidades",
+   "denominador": "domicílios brasileiros (PNADC, 2022)"
+  },
+  {
+   "claim": "Segundo o Censo de 2022, 5.557.391 famílias — 6,17% do total — viviam em favelas no Brasil.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0016",
+   "pagina": 21,
+   "valor": "5.557.391",
+   "variavel": "famílias vivendo em favelas",
+   "unidade_de_medida": "famílias",
+   "denominador": "famílias brasileiras (Censo 2022)"
+  },
+  {
+   "claim": "Apenas 25 dos 5.568 municípios brasileiros tinham lei específica de Assistência Técnica em Habitação de Interesse Social (ATHIS) no levantamento do CAU/BR.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0019",
+   "pagina": 22,
+   "valor": "25",
+   "variavel": "municípios com lei sobre ATHIS",
+   "unidade_de_medida": "municípios",
+   "denominador": "5.568 municípios brasileiros"
+  },
+  {
+   "claim": "Na revisão sistemática de Muianga e Kowaltowski, das 122 publicações selecionadas sobre habitação social no Brasil, apenas 3 tratavam de programas de melhorias habitacionais.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0021",
+   "pagina": 23,
+   "valor": "122",
+   "variavel": "publicações selecionadas na revisão",
+   "unidade_de_medida": "publicações",
+   "denominador": null
+  },
+  {
+   "claim": "Até 2023, o Programa Minha Casa Minha Vida (PMCMV) havia produzido mais de 6 milhões de moradias, tornando-se o maior programa habitacional brasileiro.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0166",
+   "pagina": 78,
+   "valor": "6 milhões",
+   "variavel": "moradias produzidas pelo PMCMV",
+   "unidade_de_medida": "moradias",
+   "denominador": null
+  },
+  {
+   "claim": "O Programa de Regularização Fundiária e Melhoria Habitacional (RegMel) estabeleceu como meta a execução de 400 mil moradias até 2024.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0167",
+   "pagina": 78,
+   "valor": "400 mil",
+   "variavel": "meta de moradias do RegMel",
+   "unidade_de_medida": "moradias",
+   "denominador": null
+  },
+  {
+   "claim": "O levantamento de casos da tese reuniu 27 experiências, sendo 11 conduzidas por governos municipais.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0194",
+   "pagina": 90,
+   "valor": "11",
+   "variavel": "casos com governo municipal como promotor",
+   "unidade_de_medida": "casos",
+   "denominador": "27 casos analisados"
+  },
+  {
+   "claim": "Nos oito anos de funcionamento do programa de escritórios públicos da Codhab-DF, foram atendidas 403 unidades com entrega de projetos.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0211",
+   "pagina": 96,
+   "valor": "403",
+   "variavel": "unidades atendidas com entrega de projetos",
+   "unidade_de_medida": "unidades",
+   "denominador": null
+  },
+  {
+   "claim": "O módulo-embrião adotado pela Codhab-DF tem 44 m².",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0184",
+   "pagina": 87,
+   "valor": "44m²",
+   "variavel": "área do módulo-embrião",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "Em 2019, o Distrito Federal investiu R$ 62.148,80 por unidade habitacional na construção de 94 módulos-embrião.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0387",
+   "pagina": 177,
+   "valor": "62.148,80",
+   "variavel": "investimento por unidade habitacional",
+   "unidade_de_medida": "R$",
+   "denominador": "94 unidades construídas em 2019"
+  },
+  {
+   "claim": "O kit de fossa séptica com sumidouro do catálogo do RegMel está orçado em R$ 7.367,39 para o Distrito Federal.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0389",
+   "pagina": 178,
+   "valor": "7.367,39",
+   "variavel": "valor orçado do kit fossa séptica e sumidouro",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "A fossa séptica biodigestora instalada em capacitação do Senar-DF custou R$ 500,00, muito abaixo do kit do RegMel.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0390",
+   "pagina": 178,
+   "valor": "500,00",
+   "variavel": "custo do sistema de fossa biodigestora executado",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "As lideranças locais relatam que cerca de 650 famílias foram contempladas na fase de ocupação do Assentamento Dorothy Stang.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0279",
+   "pagina": 119,
+   "valor": "650",
+   "variavel": "famílias contempladas na ocupação",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "Levantamento com imagens de drone em agosto de 2024 reconheceu 682 lotes ocupados e 52 vazios, totalizando 734 lotes no assentamento.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0281",
+   "pagina": 120,
+   "valor": "734",
+   "variavel": "lotes do Assentamento Dorothy Stang",
+   "unidade_de_medida": "lotes",
+   "denominador": null
+  },
+  {
+   "claim": "A Associação dos Moradores (AMREDS) denominou 13 setores no assentamento; a pesquisa excluiu um deles, em área ambientalmente sensível.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0282",
+   "pagina": 120,
+   "valor": "13",
+   "variavel": "setores denominados pela AMREDS",
+   "unidade_de_medida": "setores",
+   "denominador": null
+  },
+  {
+   "claim": "A amostra do levantamento de campo foi de 93 moradias, o que corresponde a 12,67% dos 734 lotes do assentamento.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0262",
+   "pagina": 110,
+   "valor": "12,67%",
+   "variavel": "moradias levantadas em relação ao total de lotes",
+   "unidade_de_medida": "%",
+   "denominador": "734 lotes do assentamento"
+  },
+  {
+   "claim": "Cerca de 52% dos lotes da amostra mantêm a dimensão original de 10x15 m, enquanto 14% foram divididos ao meio (5x15 m).",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0292",
+   "pagina": 126,
+   "valor": "52%",
+   "variavel": "lotes com dimensão original de 10x15 m",
+   "unidade_de_medida": "%",
+   "denominador": "lotes da amostra"
+  },
+  {
+   "claim": "Em 90,32% dos lotes da amostra há apenas uma unidade habitacional; 7,53% têm duas e 2,15% têm três.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0294",
+   "pagina": 127,
+   "valor": "90,32%",
+   "variavel": "lotes com uma unidade habitacional",
+   "unidade_de_medida": "%",
+   "denominador": "lotes da amostra"
+  },
+  {
+   "claim": "O madeirite — chapa de madeira compensada usada como material provisório — está presente em 55,91% das casas.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0298",
+   "pagina": 130,
+   "valor": "55,91%",
+   "variavel": "casas com madeirite",
+   "unidade_de_medida": "%",
+   "denominador": "casas da amostra"
+  },
+  {
+   "claim": "Todas as casas da amostra (100%) têm cobertura com telhas de fibrocimento.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0301",
+   "pagina": 131,
+   "valor": "100%",
+   "variavel": "casas com cobertura de telhas de fibrocimento",
+   "unidade_de_medida": "%",
+   "denominador": "casas da amostra"
+  },
+  {
+   "claim": "Em 65,95% das moradias o piso é de cimento, em argamassa ou concreto.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0305",
+   "pagina": 135,
+   "valor": "65,95%",
+   "variavel": "moradias com piso de cimento",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "Ainda assim, 9,68% das moradias têm piso de chão batido, o que configura inadequação.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0305",
+   "pagina": 135,
+   "valor": "9,68%",
+   "variavel": "moradias com piso de chão batido",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "Quanto à topografia, 48,39% dos lotes estão em declive em relação à rua e 41,94% em aclive; apenas 9,68% são planos.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0313",
+   "pagina": 138,
+   "valor": "48,39%",
+   "variavel": "lotes em declive em relação à rua",
+   "unidade_de_medida": "%",
+   "denominador": "lotes da amostra"
+  },
+  {
+   "claim": "Para assentar a construção, 86,02% das casas exigiram alguma movimentação de terra para aterro.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0313",
+   "pagina": 138,
+   "valor": "86,02%",
+   "variavel": "construções com movimentação de terra para aterro",
+   "unidade_de_medida": "%",
+   "denominador": "construções da amostra"
+  },
+  {
+   "claim": "O muro de arrimo, solução mais comum de contenção de terra, está presente em 24,73% dos lotes da amostra.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0314",
+   "pagina": 139,
+   "valor": "24,73%",
+   "variavel": "lotes com muro de arrimo",
+   "unidade_de_medida": "%",
+   "denominador": "lotes da amostra"
+  },
+  {
+   "claim": "A média é de 2,02 moradores por cômodo-dormitório, abaixo do limite de três que caracteriza adensamento excessivo.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0324",
+   "pagina": 145,
+   "valor": "2,02",
+   "variavel": "moradores por cômodo-dormitório",
+   "unidade_de_medida": "moradores/cômodo-dormitório",
+   "denominador": null
+  },
+  {
+   "claim": "Apenas 38,71% das residências têm aberturas para ventilação e iluminação em todos os cômodos; 45,16% têm em alguns e 16,13% não têm nenhuma, além dos acessos.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0327",
+   "pagina": 146,
+   "valor": "38,71%",
+   "variavel": "residências com aberturas em todos os cômodos",
+   "unidade_de_medida": "%",
+   "denominador": "residências da amostra"
+  },
+  {
+   "claim": "Em 23,66% dos casos a água da enxurrada da rua invade a casa.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0331",
+   "pagina": 148,
+   "valor": "23,66%",
+   "variavel": "casos com água de enxurrada da rua invadindo a casa",
+   "unidade_de_medida": "%",
+   "denominador": "casos da amostra"
+  },
+  {
+   "claim": "Quanto à umidade, 45,16% das moradias apresentaram o problema no ambiente interior e 51,61% não apresentaram umidade ou mofo.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0332",
+   "pagina": 149,
+   "valor": "45,16%",
+   "variavel": "moradias com umidade ou mofo no interior",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "Apenas 19,35% das respostas indicaram sinais de insegurança estrutural (rachaduras), o que a obra relativiza diante da fragilidade dos sistemas provisórios.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0337",
+   "pagina": 151,
+   "valor": "19,35%",
+   "variavel": "respostas com sinais de insegurança estrutural",
+   "unidade_de_medida": "%",
+   "denominador": "respostas da amostra"
+  },
+  {
+   "claim": "Em 47,31% das habitações não há caixa d'água, e somente 19,35% têm a caixa instalada de maneira adequada.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0339",
+   "pagina": 151,
+   "valor": "47,31%",
+   "variavel": "habitações sem caixa d'água",
+   "unidade_de_medida": "%",
+   "denominador": "habitações da amostra"
+  },
+  {
+   "claim": "Em 60,22% das habitações o esgoto da pia de cozinha é lançado a céu aberto; 33,33% fazem destinação adequada.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0343",
+   "pagina": 154,
+   "valor": "60,22%",
+   "variavel": "habitações com esgoto de pia a céu aberto",
+   "unidade_de_medida": "%",
+   "denominador": "habitações da amostra"
+  },
+  {
+   "claim": "A maioria absoluta — 91,40% dos casos — usa fossa negra, poço que recebe o esgoto sem tratamento e contamina o lençol freático.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0346",
+   "pagina": 155,
+   "valor": "91,40%",
+   "variavel": "casos que utilizam fossa negra",
+   "unidade_de_medida": "%",
+   "denominador": "casos da amostra"
+  },
+  {
+   "claim": "Cerca de 81,72% das residências têm um banheiro e 4,30% não têm banheiro algum; a inadequação está na qualidade desses banheiros, não apenas em sua ausência.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0349",
+   "pagina": 157,
+   "valor": "81,72%",
+   "variavel": "residências com um banheiro",
+   "unidade_de_medida": "%",
+   "denominador": "residências da amostra"
+  },
+  {
+   "claim": "Somando paredes e cobertura, 40% das moradias apresentaram mofo nos banheiros (24% nas paredes e 16,13% na cobertura).",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0350",
+   "pagina": 158,
+   "valor": "40%",
+   "variavel": "moradias com mofo nos banheiros",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "No momento do levantamento, apenas 6,45% das moradias tinham ligação regular à rede elétrica com medidor; 93,55% estavam ligadas de forma irregular.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0354",
+   "pagina": 160,
+   "valor": "6,45%",
+   "variavel": "moradias com ligação regular à rede com medidor",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "Moradias com fios embutidos ou protegidos em conduítes representam somente 17,20% da amostra.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0358",
+   "pagina": 162,
+   "valor": "17,20%",
+   "variavel": "moradias com fios embutidos ou em conduítes",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "Cerca de 97,85% das moradias têm afastamentos no lote, o que viabiliza a instalação de kits de banheiro ou cômodo sem demolição.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0382",
+   "pagina": 174,
+   "valor": "97,85%",
+   "variavel": "moradias com afastamentos no lote",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "Cerca de 70% das moradias da amostra usam sistemas construtivos inadequados — madeirite e outros materiais provisórios.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0471",
+   "pagina": 190,
+   "valor": "70%",
+   "variavel": "moradias com sistemas construtivos inadequados",
+   "unidade_de_medida": "%",
+   "denominador": "moradias da amostra"
+  },
+  {
+   "claim": "A maioria dos municípios brasileiros tem menos de 20 mil habitantes, o que sustenta a proposta de consórcios intermunicipais para manter escritórios de assistência técnica.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0522",
+   "pagina": 204,
+   "valor": "20 mil",
+   "variavel": "população dos municípios brasileiros",
+   "unidade_de_medida": "habitantes",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A assistência técnica em habitação de interesse social não é um ramo reconhecido pelos profissionais, é comumente vista como caridade e o poder público tem dificuldade de entendê-la como política pública.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0018",
+   "pagina": 22
+  },
+  {
+   "claim": "Mesmo tendo sido o programa de melhorias habitacionais mais expressivo do Brasil, o programa da Codhab-DF produziu poucas obras em seu período de duração.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0028",
+   "pagina": 25
+  },
+  {
+   "claim": "A maioria dos casos estudados tem apenas uma rede inicial, nascida da necessidade de financiamento ou de mão de obra; só o negócio social Nova Vivenda planejou a formação da rede como estratégia estruturada.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0242",
+   "pagina": 102
+  },
+  {
+   "claim": "Nenhum dos casos aproveita efetivamente a rede maior de troca de experiências, como a Virada da Habitação, que conecta os agentes do setor.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0243",
+   "pagina": 103
+  },
+  {
+   "claim": "As decisões de posicionamento logístico foram escassas nos casos administrados por governos municipais e estaduais; na Nova Vivenda, a própria rede funcionou como decisão logística para ampliar o território de atuação.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0247",
+   "pagina": 104
+  },
+  {
+   "claim": "A falta de planejamento logístico produziu problemas concretos: no Maranhão as distâncias dificultaram a fiscalização das obras e, no DF, o Programa Nenhuma Casa Sem Banheiro teve dificuldade para licitar pequenas obras dispersas.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0248",
+   "pagina": 104
+  },
+  {
+   "claim": "Os negócios sociais reduzem custos concentrando-se em intervenções de baixa complexidade, o que nem sempre atende às inadequações dos domicílios; por isso não devem ser tomados como solução completa.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0250",
+   "pagina": 105
+  },
+  {
+   "claim": "Muros de arrimo, aterros e drenagem interna dos lotes não são soluções simples de padronizar: cada lote tem necessidades ligadas ao tipo de solo e à dimensão do desnível, o que aponta para padrões regionais de projeto.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0367",
+   "pagina": 169
+  },
+  {
+   "claim": "A definição de melhoria habitacional do RegMel — intervenção em moradias com paredes de alvenaria e estrutura estável — deixa fora do escopo o risco de desabamento, os muros de arrimo e as moradias em sistemas provisórios.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0369",
+   "pagina": 169
+  },
+  {
+   "claim": "As famílias do Dorothy Stang serão proprietárias legais de seus lotes e não serão deslocadas para conjuntos habitacionais, mas também não são elegíveis ao programa RegMel.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0370",
+   "pagina": 169
+  },
+  {
+   "claim": "Como os recursos públicos são limitados, a obra considera válido priorizar aterros e muros de arrimo como ações estruturantes, que preparam o lote para a autoconstrução futura.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0372",
+   "pagina": 170
+  },
+  {
+   "claim": "O desejo das famílias é a reconstrução total com materiais permanentes, mas a obra argumenta que é melhor oferecer banheiro ou cômodo adequado a mais moradores do que reconstruir para poucos.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0380",
+   "pagina": 173
+  },
+  {
+   "claim": "O módulo-embrião é hoje interpretado como reconstrução e, por isso, não integra as políticas de melhorias habitacionais — interpretação que, para a autora, não condiz com a realidade precária de quem já tem a propriedade do lote.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0536",
+   "pagina": 209
+  },
+  {
+   "claim": "As instalações elétricas inadequadas oferecem risco de incêndio, já ocorrido várias vezes na comunidade, e foram a segunda inadequação mais votada na definição de prioridades do grupo focal.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0363",
+   "pagina": 166
+  },
+  {
+   "claim": "A posição de hidrômetros, postes e fossas foi decidida individualmente por cada morador, sem padrão perceptível, o que dificulta a adoção de soluções padronizadas.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0361",
+   "pagina": 164
+  },
+  {
+   "claim": "Como a pesquisa foi realizada na estação seca, a umidade e o mofo podem estar subestimados, sobretudo nas casas de madeirite, material que absorve água.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0335",
+   "pagina": 150
+  },
+  {
+   "claim": "Sem previsão de rede pública de esgotamento sanitário, adequar as fossas é problema urgente; a fossa ecológica é conhecida e bem aceita pelos moradores, que recebem orientação da AMREDS.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0348",
+   "pagina": 156
+  },
+  {
+   "claim": "O assentamento está consolidado há apenas cinco anos, o que representa uma janela de oportunidade para definir regras urbanas antes do adensamento e da chegada da infraestrutura.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0323",
+   "pagina": 144
+  },
+  {
+   "claim": "Pés de bananeira nos quintais foram recomendados pelas lideranças locais para absorver as águas servidas do sistema ecológico de esgotamento sanitário.",
+   "unidade_id": "sombrio-2025-melhoria-habitacional:u0291",
+   "pagina": 126
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "O levantamento de campo ocorreu na estação seca; por isso, umidade e mofo podem estar subestimados, sobretudo nas casas de madeirite (p.148-150).",
+  "O setor Terra Prometida 2 não foi pesquisado por estar em área ambientalmente sensível, com minas d'água e risco de remoção das famílias (p.110).",
+  "Não era intenção da pesquisa fazer medições detalhadas das unidades; os croquis são representações suficientes para registrar a arquitetura espontânea (p.114).",
+  "Os setores Bismark e Ônix têm menos casas visitadas porque muros altos e pouca circulação dificultaram a autorização de acesso (p.116).",
+  "A complexidade do modelo de decisão ficou limitada ao tempo da pesquisa e pode ser desdobrada em redes mais complexas (p.27).",
+  "A fase política e financeira anterior à execução não entrou em detalhe no fluxo de decisão, que se concentra na fase executiva da ação (p.25).",
+  "A generalização das características do Dorothy Stang é feita para regiões carentes do DF com ocupação irregular e topografia semelhante, não para todo o país (p.194)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Generalizar os percentuais do Assentamento Dorothy Stang para o Distrito Federal ou para o Brasil: a base é de 93 moradias de um único assentamento, em 12 dos 13 setores, com seleção aleatória dentro de uma amostra de 12,67% dos lotes.",
+  "Apresentar os índices da Fundação João Pinheiro (18%, 22,82%, 24,48%), do IBGE e da PNADC (26.510.663 unidades inadequadas; 5.557.391 famílias em favelas) como medição da autora: são dados secundários reproduzidos pela tese.",
+  "Afirmar que faltam banheiros no assentamento: 81,72% das moradias têm um banheiro e cerca de 86% têm banheiro exclusivo; a inadequação apontada é de qualidade, instalação e salubridade, não de ausência generalizada.",
+  "Dizer que 70% das casas são de madeirite: o madeirite está em 55,91%; os 70% somam madeirite e outros materiais provisórios.",
+  "Declarar o assentamento como regularizado: a Reurb-S está prevista no PDOT e a regularização fundiária ainda não foi implementada (p.183), embora as famílias devam ser tituladas.",
+  "Atribuir à obra a área total, a população total ou o número de domicílios do assentamento como medição própria: o número de 734 lotes vem de levantamento com drone da AMREDS e as 650 famílias são relato das lideranças.",
+  "Tomar como achados desta pesquisa os números de estudos estrangeiros revisados (por exemplo, as 788.161 moradias do censo indiano, as 394 moradias de Pune ou os 200 domicílios do estudo Brasil-Índia): são dados de terceiros citados na revisão.",
+  "Afirmar que os moradores rejeitaram a fossa ecológica: três participantes a defenderam e quatro se interessaram por áreas de vegetação; não houve consenso contrário.",
+  "Precisar o número de papa-lixos da comunidade: a obra registra cinco (p.121) e três (p.186) em passagens distintas.",
+  "Sustentar que as estratégias de ganho de escala propostas já foram testadas em escala ou que produzem, por si, ampliação do atendimento: a tese propõe um modelo e recomenda experimentá-lo (p.211), sem avaliação de resultados em larga escala."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "A obra trata a melhoria habitacional como uma das ações de Assistência Técnica em Habitação de Interesse Social (ATHIS) previstas na Lei 11.888/2008 e se dedica à fase executiva desses programas: diagnóstico local de inadequações, catálogos de soluções padronizadas, seleção de beneficiários e articulação de agentes. O estudo de campo ocorre em Área de Regularização de Interesse Social (ARIS) no DF, no âmbito do projeto Residência CTS/Periferia Viva, ancorado na legislação de ATHIS. É limítrofe em relação à ATHIS clássica porque não examina a prática profissional do arquiteto junto à família, mas o desenho de política e a escala de atendimento; não é ATER nem trata de extensão rural."
+ }
+}

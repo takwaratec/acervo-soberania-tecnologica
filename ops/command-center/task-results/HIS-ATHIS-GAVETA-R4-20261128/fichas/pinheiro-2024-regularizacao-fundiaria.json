@@ -1,0 +1,564 @@
+{
+  "obra": "pinheiro-2024-regularizacao-fundiaria",
+  "titulo": "Consequências da regularização edilícia: estudo de caso em regiões administrativas do Distrito Federal",
+  "autoria": "Pinheiro, Fernando Jorge Coelho",
+  "ano": 2024,
+  "tipo": "dissertação",
+  "veiculo": "Dissertação (Mestrado em Meio Ambiente e Desenvolvimento Regional) — Universidade do Oeste Paulista (Unoeste), Presidente Prudente (SP), defendida em 26 de setembro de 2024",
+  "doi_ou_url": null,
+  "tese": "No Distrito Federal, a regularização fundiária e urbana, embora traga segurança jurídica e benefícios socioeconômicos, também contribuiu para aumentar a impermeabilização do solo — sobretudo em áreas de maior poder aquisitivo, como o Jardim Botânico, onde a taxa nas áreas regularizadas passou de 45,58% em 2016 para 61,22% em 2023 —, e a flexibilização da Lei Complementar nº 929/2017 pelo Decreto nº 44.037/2022 reduziu a capacidade de retenção de águas pluviais, de modo que a regularização edilícia só realiza seu potencial mitigador se vier acompanhada de exigências técnicas, fiscalização e políticas de drenagem sustentável.",
+  "objetivo": "Analisar o impacto da regularização edilícia na impermeabilização do solo no Distrito Federal, avaliando sua eficácia na mitigação dos impactos ambientais e socioeconômicos da ocupação irregular em três regiões administrativas com perfis distintos — Jardim Botânico, Vicente Pires e Sol Nascente —, e propor recomendações de aprimoramento da legislação e das políticas públicas.",
+  "metodo": "Abordagem mista, com método hipotético-dedutivo e finalidade aplicada (exploratória, descritiva e explicativa). O percentual de impermeabilização foi calculado em camadas do GeoPortal/DF de 2016 e 2023, processadas no QGIS®, classificando uso e cobertura do solo em vegetação, edificação, pavimentação e solo exposto e comparando áreas regularizadas e irregulares. Esses dados foram cruzados com indicadores socioeconômicos da Pesquisa Distrital por Amostra de Domicílios (PDAD) 2021, da CODEPLAN, e com os registros de Habite-se de Regularização (HR) da Secretaria de Desenvolvimento Urbano e Habitação (SEDUH), de 2020 a 2024. Houve ainda análise documental da legislação (COE-DF, LC 929/2017, Decreto nº 44.037/2022, LUOS, PDOT, normas de gabarito e memoriais descritivos) e estimativa da Capacidade Total de Armazenamento (CTP) de águas pluviais pela fórmula da Resolução nº 26 da ADASA, com coeficiente empírico de 4,705.",
+  "corpus_da_obra": "Três Regiões Administrativas (RAs) do Distrito Federal com perfis socioeconômicos contrastantes — Jardim Botânico (alto padrão), Vicente Pires (intermediária, em regularização) e Sol Nascente (baixa renda, maior processo de regularização do DF) —, examinadas por camadas geoespaciais de 2016 e 2023, dados da PDAD 2021, os Habite-se de Regularização emitidos entre 2020 e 2024 (865 no Jardim Botânico, 189 em Vicente Pires e 72 no Sol Nascente) e o arcabouço normativo distrital sobre regularização edilícia e captação de águas pluviais.",
+  "achados_quantitativos": [
+    {
+      "claim": "A Lei nº 3.677/2005 obrigava a instalação de reservatórios de captação de água da chuva em edificações coletivas residenciais com área computável construída igual ou superior a 300 m².",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0083",
+      "pagina": 45,
+      "valor": "300",
+      "variavel": "área computável construída a partir da qual a captação era exigida",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "A Licença de Instalação nº 021/2016, específica do Setor Habitacional Vicente Pires, recomendava taxa de permeabilidade mínima de 20% e exigia caixas de infiltração quando a permeabilidade fosse menor.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0085",
+      "pagina": 46,
+      "valor": "20",
+      "variavel": "taxa de permeabilidade mínima recomendada",
+      "unidade_de_medida": "%",
+      "denominador": "área do lote"
+    },
+    {
+      "claim": "A Lei Complementar nº 929/2017 condicionava a emissão de licença de obra para lotes com área igual ou superior a 600 m² à instalação de dispositivos de recarga artificial e retenção de águas pluviais.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0086",
+      "pagina": 46,
+      "valor": "600",
+      "variavel": "área mínima do lote sujeita à exigência de captação",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "O Decreto nº 44.037/2022 permitiu que as taxas de permeabilidade fossem atendidas apenas parcialmente, até o limite de 40% das taxas originais, e dispensou os sistemas de recarga e retenção dos lotes que cumprissem a taxa de permeabilidade, qualquer que fosse a metragem.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0087",
+      "pagina": 46,
+      "valor": "40%",
+      "variavel": "redução admitida das taxas de permeabilidade",
+      "unidade_de_medida": "%",
+      "denominador": "taxa de permeabilidade original"
+    },
+    {
+      "claim": "A população urbana do Jardim Botânico é de 53.045 pessoas, com idade média de 34,6 anos.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0137",
+      "pagina": 73,
+      "valor": "53.045",
+      "variavel": "população urbana da Região Administrativa do Jardim Botânico",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "No Jardim Botânico, 12,2% dos moradores relatam alagamentos em épocas de chuva e 10,1% observam erosão nas proximidades de suas residências.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0138",
+      "pagina": 74,
+      "valor": "12,2%",
+      "variavel": "moradores que relatam alagamentos",
+      "unidade_de_medida": "%",
+      "denominador": "moradores do Jardim Botânico"
+    },
+    {
+      "claim": "O Jardim Botânico tem 21.237 domicílios e renda domiciliar média de R$ 14.908,40, a mais alta das três regiões estudadas.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0139",
+      "pagina": 74,
+      "valor": "21.237",
+      "variavel": "domicílios no Jardim Botânico",
+      "unidade_de_medida": "domicílios",
+      "denominador": null
+    },
+    {
+      "claim": "Foram emitidos 865 Habite-se de Regularização (HR) no Jardim Botânico entre 2020 e 2024 — 91 pelo Artigo 151 do COE-DF, 728 pelo Artigo 153 e 45 por combinação dos dois —, mas a taxa de adesão ficou em 2,98% do total de imóveis aptos.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0140",
+      "pagina": 75,
+      "valor": "865",
+      "variavel": "habite-se de regularização emitidos",
+      "unidade_de_medida": "habite-se",
+      "denominador": "imóveis aptos à regularização no Jardim Botânico"
+    },
+    {
+      "claim": "As 728 emissões sob o Artigo 153 do COE-DF representaram 84,2% dos Habite-se de Regularização do Jardim Botânico, o que sugere que a maioria das edificações já existia antes da regularização urbanística dos loteamentos.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0141",
+      "pagina": 76,
+      "valor": "84,2%",
+      "variavel": "participação do Artigo 153 nas emissões de HR",
+      "unidade_de_medida": "%",
+      "denominador": "total de HR emitidos no Jardim Botânico"
+    },
+    {
+      "claim": "O número de terrenos ocupados no Jardim Botânico passou de 7.987 em 2016 para 9.717 em 2023, segundo a leitura das camadas do GeoPortal/DF.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0153",
+      "pagina": 81,
+      "valor": "7.987",
+      "variavel": "terrenos ocupados no Jardim Botânico em 2016",
+      "unidade_de_medida": "terrenos",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2016, a impermeabilização do solo correspondia a 43,28% da área total aferida no Jardim Botânico, com área média de lote de 774,32 m².",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0154",
+      "pagina": 81,
+      "valor": "43,28%",
+      "variavel": "taxa de impermeabilização da área aferida em 2016",
+      "unidade_de_medida": "%",
+      "denominador": "área total aferida"
+    },
+    {
+      "claim": "A área impermeável total do Jardim Botânico somou 2.676.521,53 m² em 2016, somando edificações, calçadas e piscinas.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0155",
+      "pagina": 82,
+      "valor": "2.676.521,53",
+      "variavel": "área impermeável total",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "Nas áreas regularizadas do Jardim Botânico, a taxa de impermeabilização passou de 45,58% em 2016 para 61,22% em 2023, aumento atribuído à regularização dos condomínios e ao investimento em construções maiores.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0156",
+      "pagina": 83,
+      "valor": "45,58%",
+      "variavel": "taxa de impermeabilização em áreas regulares em 2016",
+      "unidade_de_medida": "%",
+      "denominador": "área aferida das áreas regulares"
+    },
+    {
+      "claim": "Em unidades residenciais exclusivas (UOS RO 1) do Jardim Botânico com área entre 300 m² e 1.600 m², a taxa de permeabilidade mínima exigida pela LUOS é de apenas 10%.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0162",
+      "pagina": 87,
+      "valor": "10%",
+      "variavel": "taxa de permeabilidade mínima (UOS RO 1)",
+      "unidade_de_medida": "%",
+      "denominador": "área do lote"
+    },
+    {
+      "claim": "No Jardim Botânico, 9.717 lotes — 64,24% do total de terrenos da região — têm área igual ou superior a 600 m², faixa que, antes da flexibilização de 2022, obrigava a instalar captação de águas pluviais.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0168",
+      "pagina": 91,
+      "valor": "9.717",
+      "variavel": "lotes com área igual ou superior a 600 m²",
+      "unidade_de_medida": "lotes",
+      "denominador": "total de terrenos do Jardim Botânico"
+    },
+    {
+      "claim": "O volume de reservatório de retenção estimado por domicílio no Jardim Botânico é de 10,94 m³, pela fórmula da Resolução nº 26 da ADASA.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0171",
+      "pagina": 93,
+      "valor": "10,94",
+      "variavel": "volume do reservatório de retenção por domicílio",
+      "unidade_de_medida": "m³",
+      "denominador": null
+    },
+    {
+      "claim": "Vicente Pires tem população de 78.561 habitantes e renda domiciliar média de R$ 8.011,18, patamar intermediário entre o Jardim Botânico e o Sol Nascente.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0179",
+      "pagina": 97,
+      "valor": "78.561",
+      "variavel": "população de Vicente Pires",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Em Vicente Pires, 32,8% dos moradores relatam alagamentos durante as chuvas e 28,3% observam erosão nas proximidades de suas casas.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0181",
+      "pagina": 99,
+      "valor": "32,8%",
+      "variavel": "moradores que relatam alagamentos",
+      "unidade_de_medida": "%",
+      "denominador": "moradores de Vicente Pires"
+    },
+    {
+      "claim": "Vicente Pires emitiu 189 Habite-se de Regularização entre 2020 e 2024, dos quais 86,2% sob o Artigo 153 do COE-DF.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0183",
+      "pagina": 100,
+      "valor": "189",
+      "variavel": "habite-se de regularização emitidos em Vicente Pires",
+      "unidade_de_medida": "habite-se",
+      "denominador": null
+    },
+    {
+      "claim": "A taxa de adesão à regularização edilícia em Vicente Pires foi de apenas 0,24% do total de domicílios da região.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0187",
+      "pagina": 101,
+      "valor": "0,24%",
+      "variavel": "taxa de adesão à regularização",
+      "unidade_de_medida": "%",
+      "denominador": "total de domicílios de Vicente Pires"
+    },
+    {
+      "claim": "Em Vicente Pires, a área total impermeável cresceu 20,7% entre 2016 e 2023, de 7.651.111 m² para 9.235.939 m², com aumento maior nos terrenos irregulares (21,7%) do que nos regulares (19,2%).",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0190",
+      "pagina": 103,
+      "valor": "7.651.111",
+      "variavel": "área total impermeável em 2016",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "A impermeabilização total de Vicente Pires era de 61,78% em 2016 — 58,09% nos terrenos regulares e 61,07% nos irregulares.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0191",
+      "pagina": 104,
+      "valor": "61,78%",
+      "variavel": "impermeabilização do solo total em 2016",
+      "unidade_de_medida": "%",
+      "denominador": "área aferida"
+    },
+    {
+      "claim": "Os terrenos já regularizados de Vicente Pires apresentaram impermeabilização de 70,12% em 2023, acima dos 58,09% de 2016.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0191",
+      "pagina": 104,
+      "valor": "70,12%",
+      "variavel": "impermeabilização dos terrenos regulares em 2023",
+      "unidade_de_medida": "%",
+      "denominador": "área aferida dos terrenos regulares"
+    },
+    {
+      "claim": "Os terrenos irregulares de Vicente Pires apresentavam impermeabilização de 72,80%, acima da dos terrenos regulares, o que indica que a ausência de norma formal não é o fator determinante.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0192",
+      "pagina": 105,
+      "valor": "72,80%",
+      "variavel": "impermeabilização dos terrenos irregulares",
+      "unidade_de_medida": "%",
+      "denominador": "área aferida dos terrenos irregulares"
+    },
+    {
+      "claim": "O total de terrenos de Vicente Pires passou de 19.130 em 2016 para 21.484 em 2023, crescimento de 12,3%.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0194",
+      "pagina": 105,
+      "valor": "19.130",
+      "variavel": "total de terrenos em 2016",
+      "unidade_de_medida": "terrenos",
+      "denominador": null
+    },
+    {
+      "claim": "A área média dos terrenos de Vicente Pires caiu de 647,42 m² em 2016 para 605,35 m² em 2023, indicando adensamento e subdivisão de lotes.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0195",
+      "pagina": 106,
+      "valor": "647,42",
+      "variavel": "área média dos terrenos em 2016",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "A taxa de permeabilidade mínima exigida em Vicente Pires é de apenas 20% para a maioria das tipologias de uso, inclusive em terrenos de grandes dimensões, e é zero em algumas células.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0199",
+      "pagina": 108,
+      "valor": "20%",
+      "variavel": "taxa de permeabilidade mínima exigida",
+      "unidade_de_medida": "%",
+      "denominador": "área do lote"
+    },
+    {
+      "claim": "Vicente Pires tem 21.484 terrenos, dos quais 9.376 (30,15%) têm área igual ou superior a 600 m².",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0205",
+      "pagina": 111,
+      "valor": "9.376",
+      "variavel": "terrenos com área igual ou superior a 600 m²",
+      "unidade_de_medida": "terrenos",
+      "denominador": "total de terrenos de Vicente Pires"
+    },
+    {
+      "claim": "O volume de reservatório de retenção estimado por domicílio em Vicente Pires é de 12,16 m³.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0208",
+      "pagina": 112,
+      "valor": "12,16",
+      "variavel": "volume do reservatório de retenção por domicílio",
+      "unidade_de_medida": "m³",
+      "denominador": null
+    },
+    {
+      "claim": "A Capacidade Total de Armazenamento Potencial (CTP) de águas pluviais de Vicente Pires, se a LC 929/2017 fosse plenamente aplicada aos 9.376 lotes, seria de aproximadamente 114.012,16 m³.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0209",
+      "pagina": 112,
+      "valor": "114.012,16",
+      "variavel": "capacidade total de armazenamento potencial",
+      "unidade_de_medida": "m³",
+      "denominador": "9.376 lotes"
+    },
+    {
+      "claim": "O Sol Nascente tem população de 156.540 habitantes, e 89,2% dos domicílios não possuem titulação definitiva; 65% têm água encanada e 72% não têm coleta de esgoto.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0218",
+      "pagina": 116,
+      "valor": "89,2%",
+      "variavel": "domicílios sem titulação definitiva",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios do Sol Nascente"
+    },
+    {
+      "claim": "A renda média domiciliar do Sol Nascente é de R$ 2.317,00, com taxa de analfabetismo de 10,8% entre pessoas de 15 anos ou mais.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0219",
+      "pagina": 117,
+      "valor": "2.317,00",
+      "variavel": "renda média domiciliar",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "O Sol Nascente emitiu 72 Habite-se de Regularização entre 2020 e 2024, todos concentrados em 2023 e todos sob o Artigo 152 do COE-DF, que trata de habitações unifamiliares de interesse social.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0221",
+      "pagina": 117,
+      "valor": "72",
+      "variavel": "habite-se de regularização emitidos",
+      "unidade_de_medida": "unidades",
+      "denominador": null
+    },
+    {
+      "claim": "As 72 edificações regularizadas no Sol Nascente em 2023 — 100% delas — estão em Área de Regularização de Interesse Social (ARIS).",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0224",
+      "pagina": 120,
+      "valor": "100%",
+      "variavel": "edificações em área de regularização de interesse social",
+      "unidade_de_medida": "%",
+      "denominador": "edificações regularizadas"
+    },
+    {
+      "claim": "Em 2016, a área total aferida no Sol Nascente era de 5.545.280,00 m², com 25.081 terrenos e taxa de impermeabilização de 58,81%.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0234",
+      "pagina": 123,
+      "valor": "58,81%",
+      "variavel": "taxa de impermeabilização em 2016",
+      "unidade_de_medida": "%",
+      "denominador": "área total aferida"
+    },
+    {
+      "claim": "A área média dos terrenos regulares do Sol Nascente caiu de 231,82 m² para 105,50 m² entre 2016 e 2023, enquanto a dos irregulares ficou quase estável (218,11 m² para 221,24 m²).",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0235",
+      "pagina": 124,
+      "valor": "231,82",
+      "variavel": "área média dos terrenos regulares em 2016",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "No Sol Nascente, a taxa de permeabilidade exigida para terrenos menores que 300 m² é zero, permitindo a ocupação integral da maioria dos lotes.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0242",
+      "pagina": 128,
+      "valor": "zero",
+      "variavel": "taxa de permeabilidade exigida",
+      "unidade_de_medida": "%",
+      "denominador": "área do lote"
+    },
+    {
+      "claim": "A comparação das três regiões mostra renda domiciliar média de R$ 14.908,40 no Jardim Botânico, R$ 8.011,18 em Vicente Pires e R$ 2.503,23 no Sol Nascente.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0253",
+      "pagina": 134,
+      "valor": "R$ 2.503,23",
+      "variavel": "renda domiciliar média no Sol Nascente",
+      "unidade_de_medida": "R$",
+      "denominador": null
+    },
+    {
+      "claim": "No Jardim Botânico, 34,5% da população com 25 anos ou mais tem ensino superior completo, contra 13,4% em Vicente Pires.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0254",
+      "pagina": 135,
+      "valor": "34,5%",
+      "variavel": "população com ensino superior completo no Jardim Botânico",
+      "unidade_de_medida": "%",
+      "denominador": "população de 25 anos ou mais"
+    },
+    {
+      "claim": "No Sol Nascente, apenas 5,3% da população com 25 anos ou mais possui ensino superior completo.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0255",
+      "pagina": 135,
+      "valor": "5,3%",
+      "variavel": "população com ensino superior completo no Sol Nascente",
+      "unidade_de_medida": "%",
+      "denominador": "população de 25 anos ou mais"
+    },
+    {
+      "claim": "O acesso à internet alcança praticamente 100% dos domicílios do Jardim Botânico, 91% em Vicente Pires e 74% no Sol Nascente.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0257",
+      "pagina": 137,
+      "valor": "74%",
+      "variavel": "domicílios com acesso à internet no Sol Nascente",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios do Sol Nascente"
+    },
+    {
+      "claim": "No Jardim Botânico, a emissão de Habite-se de Regularização teve pico em 2022, com cerca de 500 emissões, seguido de queda em 2023 e 2024.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0262",
+      "pagina": 140,
+      "valor": "500",
+      "variavel": "emissões de habite-se de regularização no pico de 2022",
+      "unidade_de_medida": "unidades",
+      "denominador": null
+    },
+    {
+      "claim": "Na comparação entre regiões, o Jardim Botânico teve o maior aumento da taxa de impermeabilização dos lotes: de 43,28% para 58,60%, ou 15,32 pontos percentuais.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0268",
+      "pagina": 142,
+      "valor": "15,32",
+      "variavel": "aumento da taxa de impermeabilização dos lotes",
+      "unidade_de_medida": "pontos percentuais",
+      "denominador": "taxa de 2016"
+    },
+    {
+      "claim": "Vicente Pires teve aumento mínimo da impermeabilização dos terrenos, de 70,30% em 2016 para 71,02% em 2023 (0,72 ponto percentual).",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0269",
+      "pagina": 142,
+      "valor": "70,30%",
+      "variavel": "taxa de impermeabilização dos terrenos em 2016",
+      "unidade_de_medida": "%",
+      "denominador": "área aferida"
+    },
+    {
+      "claim": "O Sol Nascente passou de 58,81% de impermeabilização em 2016 para 66,34% em 2023.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0270",
+      "pagina": 143,
+      "valor": "58,81%",
+      "variavel": "taxa de impermeabilização em 2016",
+      "unidade_de_medida": "%",
+      "denominador": "área aferida"
+    },
+    {
+      "claim": "O déficit de capacidade de armazenamento de águas pluviais causado pela flexibilização da LC 929/2017 é estimado em 114.012,16 m³ em Vicente Pires.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0273",
+      "pagina": 144,
+      "valor": "114.012,16",
+      "variavel": "déficit de capacidade de armazenamento de águas pluviais",
+      "unidade_de_medida": "m³",
+      "denominador": "9.376 lotes com área igual ou superior a 600 m²"
+    },
+    {
+      "claim": "O mesmo déficit é estimado em 106.237,98 m³ no Jardim Botânico, que tem 9.717 lotes residenciais unifamiliares com área igual ou superior a 600 m².",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0273",
+      "pagina": 144,
+      "valor": "106.237,98",
+      "variavel": "déficit de capacidade de armazenamento de águas pluviais",
+      "unidade_de_medida": "m³",
+      "denominador": "9.717 lotes com área igual ou superior a 600 m²"
+    },
+    {
+      "claim": "O Sol Nascente tem 39.487 terrenos e 156.540 habitantes, combinação que levou a obra a propor sistemas coletivos de captação em vez de reservatórios por lote.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0274",
+      "pagina": 145,
+      "valor": "39.487",
+      "variavel": "total de terrenos",
+      "unidade_de_medida": "terrenos",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A obra distingue três processos que costumam ser confundidos: a regularização fundiária (garante o direito à propriedade de terrenos ocupados irregularmente), a regularização urbana (ordena uso e ocupação do solo) e a regularização edilícia (legaliza edificações construídas sem licença); o estudo se concentra na terceira, sem ignorar a interdependência com as outras duas.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0022",
+      "pagina": 22
+    },
+    {
+      "claim": "A hipótese testada é que a regularização edilícia, quando aliada a políticas de sustentabilidade e gestão de águas pluviais, tem potencial para mitigar os impactos negativos da impermeabilização do solo nas áreas regularizadas do Distrito Federal.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0026",
+      "pagina": 24
+    },
+    {
+      "claim": "A regularização edilícia é definida como a adequação de edificações construídas sem licenciamento prévio aos parâmetros legais, por meio de projeto e obra que corrijam irregularidades e garantam segurança, habitabilidade e acessibilidade, integrando a edificação informal ao tecido urbano formal.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0046",
+      "pagina": 31
+    },
+    {
+      "claim": "Entre os entraves à regularização edilícia no Distrito Federal, a obra aponta a burocracia e a documentação exigida, os custos de taxas, projetos e obras de adequação, a resistência de setores que se beneficiam da informalidade e a dificuldade específica de regularizar áreas de risco, como encostas e margens de rios.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0060",
+      "pagina": 36
+    },
+    {
+      "claim": "Para a obra, a 'situação fática' da ocupação não deve ser o único critério para definir taxas de permeabilidade: sem integrar conhecimento técnico e ambiental, a legislação que apenas reconhece o que já existe compromete a efetividade da regularização na mitigação dos impactos da ocupação irregular.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0068",
+      "pagina": 39
+    },
+    {
+      "claim": "O Jardim Botânico é caracterizado como ocupação residencial de alto padrão, com muitos condomínios fechados surgidos na década de 1980 em áreas com restrições ambientais, parte deles dentro da Área de Proteção Ambiental (APA) do Planalto Central, e com número significativo de edificações irregulares.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0136",
+      "pagina": 72
+    },
+    {
+      "claim": "A concentração de regularizações pelo Artigo 153 do COE-DF no Jardim Botânico indica que as políticas e incentivos ligados a esse artigo foram determinantes para o crescimento dos licenciamentos, sobretudo em 2021 e 2022.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0141",
+      "pagina": 76
+    },
+    {
+      "claim": "A obra observa que o Governo do Distrito Federal historicamente não realiza demolições em áreas regularizadas; a segurança jurídica trazida pela regularização fundiária é o que permite aos moradores investir em construções mais robustas e em pavimentação, reduzindo a permeabilidade do solo.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0157",
+      "pagina": 84
+    },
+    {
+      "claim": "No Jardim Botânico, as áreas irregulares mantêm taxa de permeabilidade ligeiramente maior que as regularizadas, o que a obra atribui à presença de mais espaços não construídos, apesar das melhorias estruturais feitas após a regularização.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0158",
+      "pagina": 84
+    },
+    {
+      "claim": "Em Vicente Pires, a revisão do PDOT de 2009 reconheceu oficialmente as ocupações e estabeleceu estratégias de regularização; os investimentos posteriores em esgoto e drenagem reduziram os registros de alagamento, mas a região ainda sofre com chuvas intensas.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0177",
+      "pagina": 96
+    },
+    {
+      "claim": "A obra conclui que, em Vicente Pires, nem os terrenos regulares atingiram o percentual mínimo de permeabilidade previsto em norma, o que mostra que a falta de regulamentação formal não é o fator determinante da impermeabilização.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0192",
+      "pagina": 105
+    },
+    {
+      "claim": "No Sol Nascente, a emissão de 72 Habite-se de Regularização concentrada em 2023, parte deles com apoio da CODHAB, sugere que mesmo com apoio governamental a população de baixa renda enfrenta dificuldades para arcar com custos e requisitos da regularização.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0221",
+      "pagina": 117
+    },
+    {
+      "claim": "Para o Sol Nascente, a obra defende simplificação de procedimentos, oferta de assistência técnica e jurídica gratuita e criação de linhas de crédito específicas como condições para que a população acesse os benefícios da regularização.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0227",
+      "pagina": 121
+    },
+    {
+      "claim": "Em áreas de regularização de interesse social com lotes pequenos e alta densidade, a obra considera promissora a implantação de sistemas coletivos de captação, retenção e amortecimento de águas pluviais, em vez de reservatórios individuais por lote.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0247",
+      "pagina": 130
+    },
+    {
+      "claim": "A comparação das três regiões revela um gradiente socioeconômico que se reflete nos padrões de ocupação do solo, na adesão à regularização edilícia e nos desafios de sustentabilidade urbana de cada área.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0252",
+      "pagina": 133
+    },
+    {
+      "claim": "A obra alerta para o risco de gentrificação decorrente da regularização: a valorização dos imóveis pode elevar aluguel e IPTU e tornar a área inacessível aos moradores de baixa renda que historicamente a ocuparam, produzindo deslocamento forçado.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0282",
+      "pagina": 149
+    },
+    {
+      "claim": "Entre as medidas de contenção da gentrificação, a obra propõe criar Habitações de Interesse Social também em áreas regularizadas de alto padrão e programas de subsídio para melhorias habitacionais, para que as famílias de baixa renda não sejam expulsas indiretamente pelos custos da adequação.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0283",
+      "pagina": 149
+    },
+    {
+      "claim": "A obra admite que a formalização das edificações, embora essencial para garantir moradias dignas e seguras, pode inadvertidamente selar o solo, impermeabilizando-o — o que resume o paradoxo que o estudo investiga.",
+      "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0296",
+      "pagina": 155
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A estimativa da Capacidade Total de Armazenamento Potencial (CTP) é simplificada: usa valores médios e a fórmula da Resolução nº 26 da ADASA, e a capacidade real varia muito de lote para lote conforme topografia, tipo de solo e projeto (u0171).",
+    "O coeficiente de dimensionamento 4,705 é um valor médio que incorpora precipitação, duração da chuva e escoamento superficial, e a própria obra ressalva que pode não ser adequado a todas as situações (u0114).",
+    "O baixo quantitativo de Habite-se de Regularização emitidos até o momento impede uma avaliação conclusiva da eficácia das medidas de mitigação (u0166).",
+    "A avaliação da efetividade do chamamento público da Terracap ainda não é viável, porque o instrumento foi implementado recentemente e a obrigatoriedade da regularização edilícia não está claramente prevista em suas condições (u0150).",
+    "As exigências da Licença de Instalação nº 021/2016 valem apenas para o Setor Habitacional Vicente Pires e não se aplicam às demais áreas analisadas (u0064).",
+    "A obra reconhece que os dados de 2016 e 2023 são fotografias temporais, sem série anual contínua, e que a análise se limita à permeabilidade intra-lote, isto é, dentro dos limites de cada lote (u0125)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Que a regularização edilícia causa aumento da impermeabilização do solo no Brasil: o estudo é observacional e geoespacial, cobre três regiões administrativas do Distrito Federal e a própria obra fala em processo que 'pode ter contribuído', sem grupo de controle ou contraprova causal.",
+    "Que a regularização edilícia reduz a impermeabilização do solo: a obra mede aumento em todas as três regiões no período 2016-2023; o potencial mitigador é uma possibilidade condicionada a exigências técnicas, fiscalização e políticas de drenagem — não um resultado medido.",
+    "Que exista um único valor consolidado para a taxa de impermeabilização do Jardim Botânico em 2023: a obra registra 61,22% nas áreas regulares (p.83), 58,60% na comparação entre regiões (p.142) e 41% na análise da área total aferida (p.82); a divergência é interna e não deve ser resolvida por escolha de um dos números.",
+    "Que o Jardim Botânico tinha 16.273 terrenos em 2023: a página 82 registra esse total, enquanto a página 81 registra 9.717 terrenos em 2023 — o mesmo número usado nos cálculos de lotes acima de 600 m²; a discrepância interna impede tratar qualquer um dos dois como definitivo.",
+    "Que a renda média domiciliar do Sol Nascente é R$ 2.317,00 (ou R$ 2.503,23): as duas cifras aparecem na obra (p.117 e p.134), sem que ela explique a diferença.",
+    "Que os 114.012,16 m³ (Vicente Pires) e 106.237,98 m³ (Jardim Botânico) são água efetivamente perdida: são o déficit estimado de capacidade de retenção, calculado como cenário contrafactual de aplicação integral da LC 929/2017 antes da flexibilização, e não medição de retenção observada.",
+    "Que 9.717 é o número de domicílios de Vicente Pires: a página 112 repete 9.717 ao descrever o cálculo de Vicente Pires, quando o número correto daquela região é 9.376 lotes (p.111, p.144); trata-se de erro interno do texto.",
+    "Que a flexibilização da LC 929/2017 explica sozinha a impermeabilização do Sol Nascente: a própria obra relativiza esse efeito na região, atribuindo peso maior à revisão da LUOS de 2009 e às características dos lotes pequenos.",
+    "Que a redução de alagamentos em Vicente Pires decorre da regularização edilícia: a obra a associa aos investimentos em redes de esgoto e drenagem, sem medir a contribuição de cada fator.",
+    "Que o estudo trata de assistência técnica para habitação de interesse social (ATHIS): a obra não examina assistência técnica, projeto de moradia ou autoconstrução assistida, e sim regularização edilícia, impermeabilização do solo e drenagem urbana.",
+    "Que a obra mediu diretamente enchentes, qualidade da água ou saúde pública: esses efeitos são discutidos a partir de literatura e de percepção declarada na PDAD 2021 (alagamentos e erosão relatados por moradores), não de medição própria."
+  ],
+  "pertinencia": {
+    "escopo": "HIS",
+    "justificativa": "A obra entra no acervo como estudo sobre regularização fundiária, urbana e edilícia de assentamentos informais no Distrito Federal — o eixo jurídico-urbanístico da intervenção em áreas de habitação de interesse social —, com dados primários sobre três regiões administrativas, entre elas o Sol Nascente, maior processo de regularização do DF. É limítrofe em relação a ATHIS: não trata de assistência técnica, projeto de moradia ou autoconstrução assistida, mas discute regularização edilícia (Artigos 151, 152 e 153 do COE-DF), taxas de permeabilidade e drenagem de águas pluviais, além de recomendar assistência técnica e jurídica gratuita para viabilizar a adesão no Sol Nascente. Seu valor para o acervo está na crítica ao parâmetro da 'situação fática' e na demonstração de que a legalização, sem exigência técnica, pode intensificar a impermeabilização do solo."
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "obra": "soares-2022-reassentamento-belo-monte",
+  "titulo": "A cidade desigual e a segregação planejada: o caso dos reassentamentos urbanos coletivos em Altamira",
+  "autoria": "Soares, Darismar Silva",
+  "ano": 2022,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-Graduação em Geografia (PPGEO) do Instituto de Filosofia e Ciências Humanas da Universidade Federal do Pará (UFPA), Belém — dissertação de mestrado, 165 f., orientador Prof. Dr. José Queiroz de Miranda Neto",
+  "doi_ou_url": null,
+  "tese": "A remoção planejada dos moradores dos baixões — áreas de várzea abaixo da cota de alagamento, no centro de Altamira — para os Reassentamentos Urbanos Coletivos (RUC) construídos na periferia, por ocasião da Usina Hidrelétrica (UHE) de Belo Monte, constitui segregação socioespacial planejada: a casa de alvenaria melhorou, mas o acesso à cidade — trabalho, transporte, escola, saúde, lazer, vizinhança e rio — piorou.",
+  "objetivo": "Demonstrar que o processo de remoções planejadas dos moradores dos baixões para os Reassentamentos Urbanos Coletivos (RUC) de Altamira se constitui como segregação socioespacial, examinando como essa segregação se reproduz no novo espaço de moradia.",
+  "metodo": "Pesquisa qualitativa de base dialética, com revisão bibliográfica sobre segregação socioespacial, urbanização capitalista e cidades amazônicas e trabalho de campo nos RUC Jatobá, Água Azul e Laranjeiras. A parte empírica combina entrevistas semiestruturadas com moradores (depoimentos identificados por número, até 'Entrevistado 18'), conversas informais, visitas aos conjuntos e participação em eventos e reuniões, confrontadas com a pesquisa de percepção da Fundação Viver, Produzir e Preservar (FVPP, 2017) e com documentos do licenciamento e de movimentos sociais.",
+  "corpus_da_obra": "Os três RUC escolhidos por concentrarem mais moradores e por receberem famílias de baixões ligados aos três igarapés da cidade (Jatobá, Água Azul e Laranjeiras), em Altamira (PA). Fontes: entrevistas com moradores; pesquisa de percepção da FVPP (2017); relatórios e denúncias do Movimento dos Atingidos por Barragens (MAB) e do Movimento Xingu Vivo Para Sempre (MXVPS); dossiê do Instituto Socioambiental (ISA, 2015); dados do IBGE (censo 2010); Caderno de Preços e informações da Norte Energia; trabalhos de Miranda Neto sobre Altamira.",
+  "achados_quantitativos": [
+    {
+      "claim": "A Norte Energia reestruturou uma área urbana densamente habitada de 387 hectares em Altamira, o que exigiu remanejar os moradores.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0016",
+      "pagina": 15,
+      "valor": "387",
+      "variavel": "área urbana reestruturada pela Norte Energia em Altamira",
+      "unidade_de_medida": "hectares",
+      "denominador": null
+    },
+    {
+      "claim": "Altamira tem área territorial de 161.446 km², o que a torna o maior município do mundo em extensão.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0184",
+      "pagina": 59,
+      "valor": "161.446",
+      "variavel": "área territorial do município de Altamira",
+      "unidade_de_medida": "km²",
+      "denominador": null
+    },
+    {
+      "claim": "A população de Altamira era estimada em 99.075 habitantes (estimativa do censo IBGE 2010 citada pela obra).",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0184",
+      "pagina": 59,
+      "valor": "99.075",
+      "variavel": "população estimada do município de Altamira",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Os baixões são as áreas situadas abaixo da cota altimétrica de 4,0 metros, consideradas sujeitas a alagação.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0237",
+      "pagina": 74,
+      "valor": "4,0",
+      "variavel": "cota altimétrica que define os baixões sujeitos a alagação",
+      "unidade_de_medida": "metros",
+      "denominador": null
+    },
+    {
+      "claim": "A população total de Altamira triplicou entre 1970 e 1980, passando de 15.345 para 46.509 habitantes.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0250",
+      "pagina": 78,
+      "valor": "15.345",
+      "variavel": "população total do município de Altamira em 1970",
+      "unidade_de_medida": "habitantes",
+      "denominador": "46.509 habitantes em 1980"
+    },
+    {
+      "claim": "A população urbana de Altamira passou de 5.374 em 1970 para 26.911 em 1980, multiplicando-se por cinco em uma década.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0250",
+      "pagina": 78,
+      "valor": "26.911",
+      "variavel": "população urbana de Altamira em 1980",
+      "unidade_de_medida": "habitantes",
+      "denominador": "5.374 habitantes urbanos em 1970"
+    },
+    {
+      "claim": "Após o protesto indígena, o governo federal reduziu em quase 50% a área alagável do projeto original de Belo Monte.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0286",
+      "pagina": 85,
+      "valor": "50",
+      "variavel": "redução da área alagável do projeto original de Belo Monte",
+      "unidade_de_medida": "%",
+      "denominador": "área alagável do projeto original"
+    },
+    {
+      "claim": "Belo Monte tem potência instalada de 11.233 MW, sendo a terceira maior hidrelétrica do mundo.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0289",
+      "pagina": 86,
+      "valor": "11.233",
+      "variavel": "potência instalada da usina",
+      "unidade_de_medida": "MW",
+      "denominador": null
+    },
+    {
+      "claim": "O lago de Belo Monte abrange uma área de 516 km² e inunda áreas de Altamira, Vitória do Xingu e Brasil Novo.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0289",
+      "pagina": 86,
+      "valor": "516",
+      "variavel": "área do lago da usina",
+      "unidade_de_medida": "km²",
+      "denominador": null
+    },
+    {
+      "claim": "Entre 2011 e 2013, cerca de 45 mil trabalhadores já estavam na ativa na construção de Belo Monte, e muitos passaram a morar na cidade por falta de alojamento.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0291",
+      "pagina": 86,
+      "valor": "45 mil",
+      "variavel": "trabalhadores na ativa na obra",
+      "unidade_de_medida": "trabalhadores",
+      "denominador": null
+    },
+    {
+      "claim": "A Norte Energia construiu cinco loteamentos, denominados Reassentamentos Urbanos Coletivos (RUC), para abrigar as famílias da área afetada.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0305",
+      "pagina": 90,
+      "valor": "cinco",
+      "variavel": "loteamentos (RUC) construídos pela Norte Energia",
+      "unidade_de_medida": "loteamentos",
+      "denominador": null
+    },
+    {
+      "claim": "Os cinco RUC foram construídos para abrigar as seis mil famílias da área afetada.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0305",
+      "pagina": 90,
+      "valor": "seis mil",
+      "variavel": "famílias da área afetada previstas para os RUC",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O reassentamento ocorreu entre 2014 e 2015, quando aproximadamente 6 mil famílias deixaram seus locais de origem para os RUC.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0306",
+      "pagina": 90,
+      "valor": "6 mil",
+      "variavel": "famílias reassentadas nos RUC entre 2014 e 2015",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O RUC Tavaquara, construído após pressão do MAB e do MXVPS para assentar pescadores e indígenas, fica a 8 quilômetros da cidade, próximo ao Rio Xingu.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0311",
+      "pagina": 91,
+      "valor": "8",
+      "variavel": "distância do RUC Tavaquara à cidade",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "A Norte Energia removeu mais de 7 mil construções urbanas (residências e entidades) da Área Diretamente Afetada urbana entre 2014 e 2015.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0330",
+      "pagina": 97,
+      "valor": "7 mil",
+      "variavel": "construções urbanas removidas da ADA urbana",
+      "unidade_de_medida": "construções",
+      "denominador": null
+    },
+    {
+      "claim": "O Caderno de Preços da Norte Energia usou 132 pontos de referência para calcular indenizações de terrenos urbanos.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0335",
+      "pagina": 98,
+      "valor": "132",
+      "variavel": "pontos de referência do caderno de preços",
+      "unidade_de_medida": "pontos de referência",
+      "denominador": null
+    },
+    {
+      "claim": "A marca histórica de cheia do Rio Xingu havia atingido 99,27 metros em 1980, e as áreas abaixo da cota de 100 metros foram classificadas como Área Diretamente Afetada (ADA).",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0338",
+      "pagina": 99,
+      "valor": "99,27",
+      "variavel": "marca histórica de cheia do Rio Xingu em 1980",
+      "unidade_de_medida": "metros",
+      "denominador": null
+    },
+    {
+      "claim": "As remoções para os RUC afetaram diretamente a vida de mais de 22 mil pessoas.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0352",
+      "pagina": 103,
+      "valor": "22 mil",
+      "variavel": "pessoas afetadas diretamente pelas remoções",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "Os três RUC estudados (Jatobá, Água Azul e Laranjeiras) estão localizados, em média, a 4 quilômetros do centro urbano de Altamira.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0356",
+      "pagina": 105,
+      "valor": "4",
+      "variavel": "distância média dos três RUC estudados ao centro urbano",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "Altamira dispõe de apenas 10 micro-ônibus de transporte coletivo para atender toda a cidade.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0358",
+      "pagina": 105,
+      "valor": "10",
+      "variavel": "frota de transporte coletivo municipal",
+      "unidade_de_medida": "micro-ônibus",
+      "denominador": null
+    },
+    {
+      "claim": "Dos 10 micro-ônibus do transporte coletivo de Altamira, apenas 7 estavam em efetivo, ficando 3 de reserva.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0358",
+      "pagina": 105,
+      "valor": "7",
+      "variavel": "micro-ônibus em operação efetiva",
+      "unidade_de_medida": "micro-ônibus",
+      "denominador": "frota de 10 micro-ônibus"
+    },
+    {
+      "claim": "Levantamento prévio à remoção constatou que cerca de 53% das famílias trabalhava no setor terciário, com empregos concentrados na área central.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0368",
+      "pagina": 108,
+      "valor": "53",
+      "variavel": "famílias remanejadas que trabalhavam no setor terciário",
+      "unidade_de_medida": "%",
+      "denominador": "famílias remanejadas"
+    },
+    {
+      "claim": "No censo de 2010, apenas 41% da população de Altamira tinha renda de até meio salário mínimo per capita.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0373",
+      "pagina": 109,
+      "valor": "41",
+      "variavel": "população de Altamira com renda de até meio salário mínimo per capita",
+      "unidade_de_medida": "%",
+      "denominador": "população de Altamira"
+    },
+    {
+      "claim": "No RUC Jatobá, 68% das famílias viviam com apenas meio salário mínimo.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0373",
+      "pagina": 109,
+      "valor": "68",
+      "variavel": "famílias do RUC Jatobá com renda de meio salário mínimo",
+      "unidade_de_medida": "%",
+      "denominador": "famílias do RUC Jatobá"
+    },
+    {
+      "claim": "Segundo o censo de 2010, 31,20% da população de Altamira apresentava algum tipo de deficiência.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0376",
+      "pagina": 110,
+      "valor": "31,20",
+      "variavel": "população de Altamira com algum tipo de deficiência",
+      "unidade_de_medida": "%",
+      "denominador": "população de Altamira"
+    },
+    {
+      "claim": "A concentração de pessoas com deficiências motoras nos RUC foi superior aos 19,9% identificados no censo de 2010 para toda a população de Altamira.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0376",
+      "pagina": 110,
+      "valor": "19,9",
+      "variavel": "população de Altamira com deficiências motoras",
+      "unidade_de_medida": "%",
+      "denominador": "população de Altamira"
+    },
+    {
+      "claim": "Somados os moradores dos três RUC estudados, o percentual de pessoas com dificuldades motoras chegou a 83%.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0378",
+      "pagina": 111,
+      "valor": "83",
+      "variavel": "moradores dos três RUC com dificuldades motoras",
+      "unidade_de_medida": "%",
+      "denominador": "moradores dos três RUC estudados"
+    },
+    {
+      "claim": "A residência padrão dos RUC possui 63 m², com dois quartos, uma suíte, banheiro social, duas salas, cozinha americana, área de serviço e garagem.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0381",
+      "pagina": 111,
+      "valor": "63",
+      "variavel": "área da residência padrão dos RUC",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "10% dos moradores do RUC Água Azul afirmaram que tinham mais segurança na antiga moradia.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0411",
+      "pagina": 123,
+      "valor": "10",
+      "variavel": "moradores do RUC Água Azul que tinham mais segurança na antiga moradia",
+      "unidade_de_medida": "%",
+      "denominador": "moradores do RUC Água Azul"
+    },
+    {
+      "claim": "31% dos moradores do RUC Jatobá declararam que a violência é maior no reassentamento do que nas baixadas em que viviam.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0411",
+      "pagina": 123,
+      "valor": "31",
+      "variavel": "moradores do RUC Jatobá que consideram a violência maior no reassentamento",
+      "unidade_de_medida": "%",
+      "denominador": "moradores do RUC Jatobá"
+    },
+    {
+      "claim": "Altamira é um dos 250 municípios brasileiros com as piores taxas de escolarização de crianças entre 6 e 14 anos.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0425",
+      "pagina": 129,
+      "valor": "250",
+      "variavel": "municípios brasileiros com as piores taxas de escolarização",
+      "unidade_de_medida": "municípios",
+      "denominador": null
+    },
+    {
+      "claim": "77% dos moradores do RUC Água Azul consideram a educação pior do que na moradia anterior às remoções.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0426",
+      "pagina": 129,
+      "valor": "77",
+      "variavel": "moradores do RUC Água Azul que consideram a educação pior",
+      "unidade_de_medida": "%",
+      "denominador": "moradores do RUC Água Azul"
+    },
+    {
+      "claim": "71% dos moradores do RUC Jatobá consideram a educação pior do que na moradia anterior às remoções.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0426",
+      "pagina": 129,
+      "valor": "71",
+      "variavel": "moradores do RUC Jatobá que consideram a educação pior",
+      "unidade_de_medida": "%",
+      "denominador": "moradores do RUC Jatobá"
+    },
+    {
+      "claim": "No censo de 2010, apenas 13% da população de Altamira contava com abastecimento de água.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0440",
+      "pagina": 135,
+      "valor": "13",
+      "variavel": "população de Altamira com abastecimento de água",
+      "unidade_de_medida": "%",
+      "denominador": "população de Altamira"
+    },
+    {
+      "claim": "Menos de 1% da população de Altamira tinha acesso à rede de esgoto em 2010.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0440",
+      "pagina": 135,
+      "valor": "1",
+      "variavel": "população de Altamira com acesso à rede de esgoto",
+      "unidade_de_medida": "%",
+      "denominador": "população de Altamira"
+    },
+    {
+      "claim": "Apenas 3,3% das residências da ADA urbana possuíam escritura registrada; as demais tinham contrato de compra e venda ou nenhuma documentação.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0441",
+      "pagina": 135,
+      "valor": "3,3",
+      "variavel": "residências com escritura registrada",
+      "unidade_de_medida": "%",
+      "denominador": "residências da ADA urbana"
+    },
+    {
+      "claim": "Mais de 76% das famílias da ADA urbana tinham renda mensal entre um e três salários mínimos.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0441",
+      "pagina": 135,
+      "valor": "76",
+      "variavel": "famílias com renda mensal entre um e três salários mínimos",
+      "unidade_de_medida": "%",
+      "denominador": "famílias da ADA urbana"
+    },
+    {
+      "claim": "60% das casas da ADA urbana eram de madeira, padrão habitacional tradicional da região.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0441",
+      "pagina": 135,
+      "valor": "60",
+      "variavel": "casas de madeira na ADA urbana",
+      "unidade_de_medida": "%",
+      "denominador": "casas da ADA urbana"
+    },
+    {
+      "claim": "O município de Altamira apresenta 17,80% das residências sem esgotamento sanitário adequado.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0444",
+      "pagina": 136,
+      "valor": "17,80",
+      "variavel": "residências sem esgotamento sanitário adequado",
+      "unidade_de_medida": "%",
+      "denominador": "residências do município"
+    },
+    {
+      "claim": "O projeto inicial de reassentamento previa casas de 60, 69 e 78 metros quadrados, conforme o tamanho da família, em terrenos de 300 m².",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0461",
+      "pagina": 143,
+      "valor": "78",
+      "variavel": "área da maior casa prevista no projeto inicial",
+      "unidade_de_medida": "m²",
+      "denominador": "modelos de 60, 69 e 78 m²"
+    },
+    {
+      "claim": "Os terrenos do projeto inicial de reassentamento tinham 300 metros quadrados.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0461",
+      "pagina": 143,
+      "valor": "300",
+      "variavel": "área dos terrenos do projeto inicial",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "60% dos moradores do RUC Laranjeiras não estão satisfeitos com as opções de lazer oferecidas no reassentamento.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0490",
+      "pagina": 150,
+      "valor": "60",
+      "variavel": "moradores do RUC Laranjeiras insatisfeitos com o lazer",
+      "unidade_de_medida": "%",
+      "denominador": "moradores do RUC Laranjeiras"
+    },
+    {
+      "claim": "O acordo previa loteamentos a até 2 km das antigas moradias; o distanciamento efetivo descumpriu essa cláusula.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0524",
+      "pagina": 158,
+      "valor": "2",
+      "variavel": "distância máxima prevista entre loteamentos e antigas moradias",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "A Compensação Financeira pela Utilização de Recursos Hídricos (CFURH) repassada aos municípios corresponde a 7% do valor da energia produzida.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0540",
+      "pagina": 162,
+      "valor": "7",
+      "variavel": "compensação financeira sobre a energia produzida",
+      "unidade_de_medida": "%",
+      "denominador": "valor da energia produzida"
+    },
+    {
+      "claim": "As baixadas centrais de Altamira serviram por mais de trinta anos como local de moradia de trabalhadores pobres.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0549",
+      "pagina": 165,
+      "valor": "trinta",
+      "variavel": "tempo de ocupação das baixadas centrais",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    },
+    {
+      "claim": "Os RUC estão localizados cerca de 5 quilômetros de distância do centro da cidade de Altamira.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0550",
+      "pagina": 166,
+      "valor": "5",
+      "variavel": "distância dos RUC ao centro da cidade",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "Quando a pesquisa foi escrita, haviam passado quase 7 anos das remoções, e os moradores ainda se emocionavam ao relatar o processo.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0560",
+      "pagina": 168,
+      "valor": "7",
+      "variavel": "tempo transcorrido desde as remoções",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "Embora houvesse segregação antes de Belo Monte, morar nas áreas centrais, mesmo em condições precárias, garantia vantagens de mobilidade, lazer, emprego e acesso a equipamentos públicos que a periferia não oferece.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0267",
+      "pagina": 81
+    },
+    {
+      "claim": "Os critérios de indenização foram elaborados pela empresa sem participação da comunidade: segundo a presidente do MXVPS, o caderno de preços da zona urbana foi montado nos escritórios da Norte Energia, em 2012, não foi apresentado às famílias nem aprovado por elas.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0298",
+      "pagina": 88
+    },
+    {
+      "claim": "O reassentamento não foi uma opção, mas uma condição imposta aos atingidos pelo conjunto de fatores que pressionavam o mercado da habitação em Altamira.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0305",
+      "pagina": 90
+    },
+    {
+      "claim": "A decisão de remover as famílias foi apresentada à sociedade como opção, mas se tornou imposição pela forma como o processo se deu; o discurso de melhoria de vida serviu para obter apoio popular e evitar conflito com os movimentos.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0315",
+      "pagina": 93
+    },
+    {
+      "claim": "O transporte coletivo de Altamira opera com uma única linha municipal e de forma precária, insuficiente para a acessibilidade das comunidades dos reassentamentos.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0356",
+      "pagina": 105
+    },
+    {
+      "claim": "O reassentamento interferiu no emprego e na renda das famílias por meio do que a obra chama de 'efeito bairro': os benefícios e prejuízos socioeconômicos variam conforme o local onde a pessoa mora na cidade.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0385",
+      "pagina": 113
+    },
+    {
+      "claim": "As famílias viviam de serviços prestados no centro da cidade, inviabilizados pelo remanejamento para áreas distantes, o que ajudou a explicar o desemprego nos RUC.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0387",
+      "pagina": 113
+    },
+    {
+      "claim": "O atendimento de saúde melhorou no RUC Laranjeiras, mas os moradores do Jatobá e do Água Azul se sentem prejudicados em relação à antiga moradia.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0423",
+      "pagina": 128
+    },
+    {
+      "claim": "Mesmo dez anos após o início da instalação de Belo Monte, água e saneamento seguem como problema: a Norte Energia diz ter cumprido a condicionante e quer transferir a responsabilidade ao município, que se recusa a recebê-la, e as comunidades ficam sem água.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0445",
+      "pagina": 136
+    },
+    {
+      "claim": "Uma moradora do RUC Laranjeiras resume a situação em 2021: 'Praticamente todo dia falta água, fomos tirados da beira do rio para conviver com torneiras secas'.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0448",
+      "pagina": 137
+    },
+    {
+      "claim": "Apesar das casas de concreto e ruas pavimentadas, os entrevistados avaliam que a qualidade de vida piorou; a obra reconhece a melhora da estrutura física, mas a considera insuficiente para a vida das famílias no novo lugar.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0462",
+      "pagina": 143
+    },
+    {
+      "claim": "Muitas famílias venderam ou abandonaram as casas, o que a autora trata como contradição diante da ideia de melhoria de vida embutida na mudança para os RUC.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0464",
+      "pagina": 143
+    },
+    {
+      "claim": "A obra chama de 'território simbólico' o conjunto de memórias e pertencimento construído pelos moradores; a remoção destruiu não só o espaço físico das moradias, mas esse território simbólico.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0473",
+      "pagina": 145
+    },
+    {
+      "claim": "Segundo os entrevistados, as quadras poliesportivas dos RUC se tornaram ponto de venda e consumo de drogas, e a quadra do Água Azul ficou sob controle de um grupo de adolescentes em vulnerabilidade.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0483",
+      "pagina": 147
+    },
+    {
+      "claim": "O argumento de que a remoção reduziria a violência no centro reproduziu o estereótipo que associa pobreza a criminalidade; os moradores afirmam que se sentiam mais seguros nas antigas moradias e que, nos RUC, passaram a ser alvo de bandidos e de tratamento preconceituoso de agentes de segurança.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0515",
+      "pagina": 155
+    },
+    {
+      "claim": "A remoção aleatória misturou comunidades e, segundo os moradores, colocou no mesmo espaço integrantes de gangues rivais, o que ocasionou uma onda de violência nos primeiros anos.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0520",
+      "pagina": 157
+    },
+    {
+      "claim": "Os RUC foram ocupados sem os equipamentos necessários, como creches e postos de saúde; a falta de creche obrigou mulheres a largar o emprego por não ter com quem deixar os filhos.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0522",
+      "pagina": 157
+    },
+    {
+      "claim": "A reurbanização de Altamira atendeu a interesses do setor energético e de empresas de commodities e não trouxe benefícios aos moradores: reforçou a segregação existente e acentuou a pobreza pelas remoções planejadas.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0547",
+      "pagina": 165
+    },
+    {
+      "claim": "A infraestrutura das casas foi o único item relativamente positivo nas entrevistas; ainda assim, a maioria das casas ganhou um cômodo de madeira, o que a autora lê como apego às raízes ou protesto contra a forma do remanejamento.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0557",
+      "pagina": 168
+    },
+    {
+      "claim": "Todos os moradores perguntados se gostariam de sair dos RUC responderam que sim, o que a autora toma como confirmação da insatisfação.",
+      "unidade_id": "soares-2022-reassentamento-belo-monte:u0560",
+      "pagina": 168
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A obra não afirma que não havia segregação em Altamira antes de Belo Monte; o que sustenta é que a posição central, ainda que precária, dava acesso a serviços, lazer e trabalho (u0340).",
+    "As entrevistas são qualitativas e não representativas; a comparação sistemática com a situação anterior usa a pesquisa de percepção da FVPP de 2017, anterior ao trabalho de campo (u0023, u0024).",
+    "O recorte empírico são três dos seis reassentamentos (Jatobá, Água Azul e Laranjeiras), escolhidos por terem mais moradores e por cobrirem baixões dos três igarapés; Tavaquara, São Joaquim e Casa Nova não foram pesquisados (u0356).",
+    "A própria obra reconhece que a infraestrutura das casas foi o único item com avaliação positiva entre os moradores, o que relativiza a ideia de piora geral (u0462, u0557).",
+    "A autora declara que sua leitura do processo mudou ao longo da pesquisa e assume explicitamente a posição de pesquisadora implicada com o caso (u0560)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Que os percentuais de percepção (violência, educação, lazer, saúde) valem para todos os seis RUC ou para o conjunto de Altamira: os dados vêm da pesquisa da FVPP (2017) com recorte por reassentamento, e a obra não descreve amostra, margem ou sorteio.",
+    "Que 83% dos moradores dos RUC têm dificuldades motoras no sentido de prevalência populacional: o número é a soma dos respondentes dos três RUC estudados e a própria página o compara, de modo inconsistente, aos 19,9% do censo de 2010 para o município (u0376, u0378).",
+    "Que a obra contou por conta própria as famílias ou construções removidas: os totais de 6 mil famílias, 7 mil construções e 22 mil pessoas vêm de Miranda Neto, da Norte Energia e de relatórios de movimentos sociais, sem conferência independente (u0305, u0330, u0352).",
+    "Que houve Assistência Técnica em Habitação de Interesse Social (ATHIS) no reassentamento: a assistência citada é acompanhamento social e projetos de geração de renda de ONGs e movimentos (MAB, Guardiãs da Amazônia), não assessoria técnica a projeto e autoconstrução (u0396, u0397).",
+    "Que a violação do direito à moradia em Altamira foi reconhecida por decisão judicial: a obra sustenta a violação em análise própria e não cita sentença sobre o caso.",
+    "Que o reassentamento melhorou a renda das famílias: a obra afirma o contrário com base em relatos e na pesquisa da FVPP, sem medir renda antes e depois com amostra própria.",
+    "Que o caso de Altamira representa o padrão nacional de reassentamento de hidrelétricas: é estudo de caso único; Tucuruí e Vila dos Cabanos aparecem apenas como analogia de literatura (u0508).",
+    "Que a distância média de 4 km ao centro é medição da empresa: é levantamento cartográfico feito pela autora, apresentado sem memória de cálculo (u0338, u0356)."
+  ],
+  "pertinencia": {
+    "escopo": "HIS",
+    "justificativa": "A obra entra na Habitação de Interesse Social porque examina um reassentamento urbano — política habitacional executada como condicionante de licenciamento ambiental — e avalia o que ele entrega a famílias pobres: casa de alvenaria com escritura e infraestrutura, mas sem acesso a trabalho, transporte, escola, saúde, lazer e redes de vizinhança. O eixo é o direito à moradia adequada e à cidade, não a produção da moradia. É limítrofe em relação à ATHIS: não trata de projeto, autoconstrução assistida ou assessoria técnica, embora discuta o projeto padrão das casas e a autoconstrução das palafitas como solução imposta pela ausência de política habitacional."
+  }
+}
