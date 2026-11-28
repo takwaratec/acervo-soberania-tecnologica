@@ -15,6 +15,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf"
+hash_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
+fonte_bytes: 427717
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 16 páginas (427.717 b), obtido de periodicos.cerradopub.com.br
 ---
 

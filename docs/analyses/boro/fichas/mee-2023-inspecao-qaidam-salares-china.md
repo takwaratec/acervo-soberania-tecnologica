@@ -13,6 +13,11 @@ data_revisao: 2026-11-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/MEE_2023_12_01_Qaidam_salares_inspecao.html"
+hash_sha256: "29f9038e2d7f837ed12276f1b9dd3784a65a9871149f4161a3c30188d4976945"
+fonte_bytes: 52396
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/MEE_2023_12_01_Qaidam_salares_inspecao.html"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 

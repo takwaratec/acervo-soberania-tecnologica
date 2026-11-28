@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/USGS_MCS2026_Boron.pdf"
+hash_sha256: "a7606ad4a3c2b0b24d3fd7f3092fdd71f6256b196875137d9b9dfb1c591d2ec9"
+fonte_bytes: 115584
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/USGS_MCS2026_Boron.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 2 páginas (USGS_MCS2026_Boron.pdf, 115.584 b)
 ---
 

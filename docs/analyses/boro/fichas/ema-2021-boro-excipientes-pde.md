@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/EMA_BoricAcid_Borates_Excipients.pdf"
+hash_sha256: "0bdd9aaa3fb35df2effaadc98f9dfeac76f5a51b70d14c856f746faa67e26982"
+fonte_bytes: 1376513
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/EMA_BoricAcid_Borates_Excipients.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 19 páginas (1.376.513 b)
 ---
 

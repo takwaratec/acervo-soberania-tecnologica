@@ -12,6 +12,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12305_2010_PNRS.html"
+hash_sha256: "e2b7bff3b974f746caddd9544f8eac2c8287c0804eb0752484c434ffca51b378"
+fonte_bytes: 148676
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12305_2010_PNRS.html"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: HTML oficial capturado de planalto.gov.br em 2026-11-24, 148.676 b, sha256 e2b7bff3b974f746
 ---
 

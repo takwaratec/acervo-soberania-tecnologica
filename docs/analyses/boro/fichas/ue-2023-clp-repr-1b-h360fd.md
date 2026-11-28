@@ -13,6 +13,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/EU_2023_1435_CLP_regulamento.html"
+hash_sha256: "0dfd512002943e5f8c575b91922caebbc96f5d0afc31f19a095ffadc23772943"
+fonte_bytes: 33953
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/EU_2023_1435_CLP_regulamento.html"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: HTML integral custodiado (33.953 b)
 ---
 

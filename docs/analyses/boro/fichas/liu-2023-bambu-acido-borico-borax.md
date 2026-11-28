@@ -20,6 +20,11 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (extracao 31.474 caracteres, sem OCR)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/Liu_2023_Bamboo_Boric-Acid_Borax.pdf"
+hash_sha256: "c26f8912697d117a34f3c7de011162a2f68c5a5c4ae8135076472d1805115eaf"
+fonte_bytes: 450061
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/Liu_2023_Bamboo_Boric-Acid_Borax.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 

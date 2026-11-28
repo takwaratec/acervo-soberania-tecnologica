@@ -13,6 +13,11 @@ data_revisao: 2026-11-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/NIOSH_1983_MHETA-80-109_US_Borax_California.pdf"
+hash_sha256: "0c4144968e22db0f0a8a8f9f02361d0aebe94aa8c32922e88afc351843ef2c22"
+fonte_bytes: 1116270
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/NIOSH_1983_MHETA-80-109_US_Borax_California.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 

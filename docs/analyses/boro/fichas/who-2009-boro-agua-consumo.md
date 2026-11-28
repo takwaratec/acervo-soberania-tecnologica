@@ -14,6 +14,11 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (ver SHA no frontmatter da extracao)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2009_Boron-in-Drinking-Water_Background.pdf"
+hash_sha256: "67228568b04741638cf5c5c31ecb2515d4237a35c013969392cc038c42b72b51"
+fonte_bytes: 220976
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2009_Boron-in-Drinking-Water_Background.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 

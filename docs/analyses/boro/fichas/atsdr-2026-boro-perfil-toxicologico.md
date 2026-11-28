@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/atsdr_tp26/ATSDR_tp26_BORON.extracao.md"
+hash_sha256: "610471bd837eeb2c99f5ed2ea1cec94b56ef9696efaf19fbaa1023e6f646800a"
+fonte_bytes: 548453
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/atsdr_tp26/ATSDR_tp26_BORON.extracao.md"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado (10.520.081 b) + 12 capítulos + extração (548.453 b)
 ---
 

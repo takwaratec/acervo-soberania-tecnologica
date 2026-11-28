@@ -14,6 +14,11 @@ data_revisao: 2026-11-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/Turker_2016_Kirka_wetland_arsenic_mine_effluent.pdf"
+hash_sha256: "51c9c93e6e253402dc1a755732f0f4e2837a473c5a5c2f337a9560bb08489350"
+fonte_bytes: 1101660
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/Turker_2016_Kirka_wetland_arsenic_mine_effluent.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 

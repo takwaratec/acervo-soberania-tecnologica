@@ -15,6 +15,12 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
 fonte_primaria: PDF integral custodiado, pós-print aceito (1.350.245 b, 13 páginas)
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf"
+hash_sha256: "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d"
+fonte_bytes: 1350245
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf"
+hash_verificado_em: "2026-11-28"
 doi: 10.56330/TRBW8039
 ---
 

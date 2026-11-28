@@ -14,6 +14,12 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
 fonte_primaria: PDF integral custodiado, 5 páginas (85.659 b)
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
+hash_sha256: "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c"
+fonte_bytes: 85659
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
+hash_verificado_em: "2026-11-28"
 url: "https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_Bamboo_in_Service.pdf"
 ---
 

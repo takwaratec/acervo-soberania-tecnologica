@@ -12,6 +12,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12484_2011_Bambu.html"
+hash_sha256: "68dddf6c6a83348ca1d1a26a3a450d7c6e1767ab5168eb784a82dc49471cccba"
+fonte_bytes: 9281
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/br_limbo/Lei_12484_2011_Bambu.html"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: HTML oficial capturado de planalto.gov.br em 2026-11-24, 9.281 b, sha256 68dddf6c6a83348c
 ---
 

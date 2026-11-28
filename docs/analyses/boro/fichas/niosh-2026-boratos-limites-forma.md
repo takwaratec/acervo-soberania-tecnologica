@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/NIOSH_npgd0057_tetraborato_anidro.html"
+hash_sha256: "e861992b228b2fd66e0ccd675232d8fdb8fb7c3ab006dd9272f9901c2059d970"
+fonte_bytes: 287775
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r4_indicadas/NIOSH_npgd0057_tetraborato_anidro.html"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: 3 fichas HTML custodiadas (287.627 a 287.775 b cada)
 ---
 

@@ -13,6 +13,11 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (2 paginas)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Boron_Chemical-Fact-Sheet.pdf"
+hash_sha256: "b068328cc2aa7b2dc0b94bf8f62a47784f28eec7c9f0105c7ccc2412dd933ad3"
+fonte_bytes: 59665
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Boron_Chemical-Fact-Sheet.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 

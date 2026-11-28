@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/INBAR_2019_Bamboo_Circular_Economy.pdf"
+hash_sha256: "45d21f85d75ac352d1ad5e2c2c3f263beb1196b34247e88b64e494c1f6d9a3bc"
+fonte_bytes: 2808075
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/INBAR_2019_Bamboo_Circular_Economy.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado (2.808.075 b), obtido via Wayback — o sítio do INBAR bloqueia por ACL de user-agent
 ---
 

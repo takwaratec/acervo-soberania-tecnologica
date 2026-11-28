@@ -24,6 +24,11 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (extracao 29.458 caracteres, sem OCR)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical/Rusch_2023_CCB_Bambu.canonical.txt"
+hash_sha256: "6fa0f1177b96b39873274c693c0a894c366da31ae2dc43bc0014ebde84fa6942"
+fonte_bytes: 28925
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical/Rusch_2023_CCB_Bambu.canonical.txt"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 

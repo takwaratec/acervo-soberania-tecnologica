@@ -13,6 +13,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/HK_BD_Guidelines_Design_Construction_Bamboo_Scaffolds.pdf"
+hash_sha256: "55a0b1d10d810705147baa026d28917f9122b9dfd4a390a35c4745744e32fe9b"
+fonte_bytes: 851269
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/HK_BD_Guidelines_Design_Construction_Bamboo_Scaffolds.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: 2 PDFs custodiados — BD 25 p (851.269 b); Labour Dept 60 p (7.408.618 b)
 ---
 

@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/AgaKhan_2010_GreenSchool_alt.pdf"
+hash_sha256: "840fb6d0e3362bd489a9e56bf7e9a7b508b8ffdf25052edb44c21277042e1511"
+fonte_bytes: 9147035
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/AgaKhan_2010_GreenSchool_alt.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado (5.855.869 b), 32 páginas; cópia alternativa de 9,1 MB
 ---
 

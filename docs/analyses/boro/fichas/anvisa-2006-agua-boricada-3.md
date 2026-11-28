@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/BVS_ANVISA_RDC199_2006.extracao.md"
+hash_sha256: "da15f9033ae2de418237467bd0a33b69e732f80dcf94b6f7014a406ba899adfb"
+fonte_bytes: 75987
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/BVS_ANVISA_RDC199_2006.extracao.md"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF custodiado (157.537 b) + extração integral (75.987 b)
 ---
 
