@@ -88,6 +88,12 @@ def main():
             # ACEITA só vale com variável e unidade de medida: sem as duas, a unidade não é
             # afirmação tipada e volta a REVISAR, em vez de entrar no corpus como se estivesse lida.
             completo = bool(a.get("variavel")) and bool(a.get("unidade_de_medida"))
+            # Percentual sem universo declarado não vira afirmação: 73% de quê? sem base não
+            # sustenta fato. Volta a REVISAR com o motivo, em vez de entrar no corpus.
+            pct_sem_base = (str(a.get("unidade_de_medida") or "").strip() == "%"
+                            and not a.get("denominador"))
+            if pct_sem_base:
+                completo = False  # tratado abaixo como EXCLUIDA, não como pendência
             if dec == "ACEITA" and a.get("eh_medida") and completo:
                 u["valor_tipado"] = {"tipo": tipo_de(True, a.get("unidade_de_medida"), a.get("denominador")),
                                      "variavel": a.get("variavel"),
@@ -95,6 +101,19 @@ def main():
                                      "denominador": a.get("denominador")}
                 u["decisao"] = "ACEITA"
                 tot["aceita"] += 1
+            elif pct_sem_base:
+                vals, _ = valores_do_texto(u.get("texto_fonte") or "", u.get("locale"))
+                vals = [v for v in vals if not re.fullmatch(r"(19|20)\d{2}", v)]
+                u["valor_tipado"] = {"tipo": "NAO_MEDIDA", "variavel": a.get("variavel"),
+                                     "valores_nao_medidos": sorted(vals),
+                                     "motivo": "percentual sem universo declarado no texto — não sustenta afirmação proporcional"}
+                u["motivo_de_exclusao"] = ("percentual sem universo declarado: o texto dá a fração e não "
+                                           "dá o total de que ela é fração")
+                u["decisao"] = "EXCLUIDA"
+                tot["excluida"] += 1
+                nao_medida.append({"unidade_id": uid, "pagina": u.get("pagina"),
+                                   "motivo": u["motivo_de_exclusao"],
+                                   "texto": (u.get("texto_fonte") or "")[:220]})
             elif dec == "EXCLUIDA" or a.get("eh_medida") is False:
                 # classificação exaustiva: todo número do texto entra na lista de não-medidos
                 vals, _ = valores_do_texto(u.get("texto_fonte") or "", u.get("locale"))
@@ -110,8 +129,9 @@ def main():
                                    "texto": (u.get("texto_fonte") or "")[:220]})
             else:
                 u["decisao"] = "REVISAR"
-                u["motivo_revisao"] = ("leitura marcou ACEITA sem variável ou unidade"
-                                       if dec == "ACEITA" else "texto não permitiu decidir")
+                u["motivo_revisao"] = ("percentual sem universo declarado no texto" if pct_sem_base
+                                       else ("leitura marcou ACEITA sem variável ou unidade"
+                                             if dec == "ACEITA" else "texto não permitiu decidir"))
                 tot["revisar"] += 1
             if a.get("papel_semantico"):
                 u["papel_semantico"] = a["papel_semantico"]
