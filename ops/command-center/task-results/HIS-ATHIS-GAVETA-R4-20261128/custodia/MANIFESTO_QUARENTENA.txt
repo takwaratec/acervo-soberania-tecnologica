@@ -1,0 +1,9 @@
+2b5a6b7b376e45361245b260dee08cdb2cc18d48c3180aa98909849e8bb7cdea  bortolotti-2014-assistencia-tecnica.html  307b  motivo: resposta HTML de erro (HTTP 404), não PDF
+80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880  godinho-2017-assistencia-tecnica.html  196b  motivo: resposta HTML (Anubis/WAF do locus.ufv.br)
+80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880  leite-2017-assistencia-tecnica.html  196b  motivo: resposta HTML (Anubis/WAF do locus.ufv.br)
+29ac89f016daa5a04a64e2715c73f26940e50441bafdc09efe1c1ecd415c9e4e  magalhaes-neto-2025-athis.pdf  17433912b  motivo: PDF danificado: 0 páginas legíveis
+269e542fbd512f1d2137e559bc58be66daa32899ac4b76fdee6fa8ca9294b8a9  queiroz-2017-residencia-multiprofissional.html  1208b  motivo: resposta HTML (HTTP 403)
+b74869ec8f70362bc962b654d79955522bd7f6758f788b227486831e90bf17f3  santos-2016-assessoria-tecnica.html  14839b  motivo: resposta HTML (HTTP 468, anti-bot PUC-SP)
+81af93cf39d55b5c57c358ac949f34195e10aa27335dadca1b7de85fdcedaa42  santos-2019-assistencia-tecnica.html  15604b  motivo: resposta HTML (HTTP 403, guaiaca.ufpel)
+cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd  schallenberger-2023-assistencia-tecnica.pdf  4343970b  motivo: mesmo arquivo de scotton-2020 — obra diferente da ficha
+cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd  scotton-2020-assistencia-tecnica.pdf  4343970b  motivo: PDF de OUTRA obra (Belo Monte/RUC São Joaquim, Bruno Alves dos Santos) — rota UFRGS por handle adivinhado

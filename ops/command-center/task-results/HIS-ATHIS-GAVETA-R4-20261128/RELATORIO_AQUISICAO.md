@@ -98,3 +98,13 @@ transições, nenhuma quebrada, cada uma com sha256.
 2. **`CUSTODIA_CONSOLIDADA.json` contradizia o inventário**: marcava como `CUSTODIADO` os três binários
    que a auditoria mandou quarentenar (2 de outra obra, 1 danificado). Agora esse arquivo é **derivado do
    inventário**, que é a fonte única — os dois não podem mais divergir.
+
+## 10. Quarentena — caminho único e manifesto (achado da auditoria R4)
+
+A R4 conferiu o essencial e passou em tudo: **50 de 50 hashes**, **50 páginas somando 7.533**, paridade
+manifesto↔disco sem diferença, conjuntos `CUSTODIADO` idênticos nos dois JSON. O único achado foi de
+documentação: eu indiquei `quarentena/` para os 6 HTML, que estavam em `nao_pdf_quarentena/`.
+
+Corrigido: **uma só pasta `custodia/quarentena/`**, com os 9 arquivos recusados — 6 HTML de página de
+erro e 3 PDFs (2 de outra obra, 1 danificado) — e `MANIFESTO_QUARENTENA.txt` com sha256, bytes e motivo
+por arquivo. Nenhum deles conta como custódia, e todos seguem listados como lacuna.
