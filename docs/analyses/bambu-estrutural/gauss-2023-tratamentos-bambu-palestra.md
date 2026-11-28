@@ -53,3 +53,14 @@ Valores de vida útil e desempenho citados na captura exigem ligação a ensaio 
 Material didático complementar. Evidência pública deve vir dos artigos, normas e laudos correspondentes.
 
 **Referência documental:** GAUSS, Christian. *Tratamentos para bambu*. Material de palestra promovido por BambuBR e PET Madeira, 2023.
+
+## 9. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar a captura como fala literal do palestrante.** Sem gravação conferida, o texto é
+  registro de audiência, não transcrição.
+- **Não autoriza citar valores de vida útil ou desempenho** que aparecem na palestra: eles precisam de
+  ensaio ou publicação que os sustente.
+- **Não autoriza atribuir ao autor posição que ele não declarou** — a síntese é da captura.
+- **Não autoriza uso como evidência técnica** em laudo, memorial ou parecer; material didático
+  complementar não substitui norma nem artigo.
+- **Não autoriza generalizar para todas as espécies de bambu** as práticas discutidas.

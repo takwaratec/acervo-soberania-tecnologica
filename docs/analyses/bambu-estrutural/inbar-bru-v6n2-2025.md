@@ -53,3 +53,12 @@ Não transformar linguagem de comunicação institucional em comprovação de im
 Registro de periódico e instrumento de prospecção bibliográfica, fora da contagem de fichas científicas.
 
 **Referência documental:** INTERNATIONAL BAMBOO AND RATTAN ORGANIZATION. *Bamboo and Rattan Update*, v. 6, issue 2, June 2025.
+
+## 9. O que esta obra não autoriza concluir
+
+- **Não autoriza ler comunicação institucional como comprovação de impacto.** Os números de mercado e de
+  desenvolvimento do setor são da própria organização.
+- **Não autoriza citar os artigos que o boletim menciona** sem fichar o registro original de cada um.
+- **Não autoriza inferir política pública** dos países citados a partir do resumo do boletim.
+- **Não autoriza concluir sobre o Brasil**: o boletim é global e genérico por natureza.
+- **Não autoriza reutilização de imagens ou dados** — a licença da publicação não é presumida.

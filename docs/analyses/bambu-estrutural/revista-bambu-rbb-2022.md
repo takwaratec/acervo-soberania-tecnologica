@@ -53,3 +53,12 @@ Números de mercado, desempenho e impacto não devem ser reutilizados como evid�
 Manter como registro de periódico. Matérias relevantes podem gerar fichas separadas somente quando autoria, fonte e evidência forem conferidas.
 
 **Referência documental:** REDE BRASILEIRA DO BAMBU. *Revista Bambu*, ano 3, n. 3, nov. 2022.
+
+## 9. O que esta obra não autoriza concluir
+
+- **Não autoriza reutilizar número de mercado, desempenho ou impacto** publicado na revista sem a fonte
+  primária que o originou.
+- **Não autoriza tratar matéria jornalística como evidência científica.** O gênero é reportagem.
+- **Não autoriza presumir licença** de texto ou imagem da edição.
+- **Não autoriza atribuir à Rede Brasileira do Bambu** posição técnica que a revista apenas reporta.
+- **Não autoriza generalização nacional** a partir de experiências locais relatadas nas matérias.

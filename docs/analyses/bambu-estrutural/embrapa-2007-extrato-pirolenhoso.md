@@ -56,3 +56,16 @@ A circular não demonstra segurança ou eficácia agronômica de qualquer extrat
 É referência de processo e segurança para interpretar trabalhos com ácido pirolenhoso, sem servir como certificado ambiental ou sanitário.
 
 **Referência ABNT:** CAMPOS, Ângela Diniz. *Técnicas para produção de extrato pirolenhoso para uso agrícola*. Pelotas: Embrapa Clima Temperado, 2007. 8 p. (Circular Técnica, 65). ISSN 1981-5999.
+
+## 9. O que esta obra não autoriza concluir
+
+- **Não autoriza afirmar eficácia agronômica do extrato pirolenhoso.** É circular de **processo**: descreve
+  como se produz, não demonstra ganho de produtividade nem controle de praga.
+- **Não autoriza leitura como certificado sanitário ou ambiental.** Não há registro em órgão competente
+  citado no documento.
+- **Não autoriza equiparar "pirolenhoso caseiro" a produto comercial.** A escala descrita é a de unidade
+  de produção rural, com controle de qualidade próprio.
+- **Não autoriza transportar as recomendações de 2007 para hoje** sem confronto com regulação e evidência
+  posteriores.
+- **Não autoriza concluir nada sobre bambu**: o documento trata de uso agrícola, não de tratamento de
+  material construtivo.
