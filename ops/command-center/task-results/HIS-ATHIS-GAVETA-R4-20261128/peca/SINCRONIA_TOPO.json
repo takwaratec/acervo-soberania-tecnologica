@@ -1,0 +1,7 @@
+{
+ "unidades": 18176,
+ "divergentes": 0,
+ "criterio": "campos de topo (valor, variavel, unidade_de_medida, denominador) iguais ao valor_tipado",
+ "script": "sincronizar_topo.py --check",
+ "amostra": []
+}

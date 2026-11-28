@@ -12,7 +12,8 @@
 |---|---|
 | Número preenchido por ser único no trecho | 743 |
 | Número recuperado da própria ficha (literal já conferido) | 1.014 |
-| Número identificado em leitura dirigida (2 rodadas) | 1.189 |
+| Anotações gravadas nas duas rodadas de leitura | 1.313 |
+| Desfecho dessas anotações | 1188 aceitas · 123 descartadas com motivo · 2 excluídas |
 | Descartadas com motivo — a variável não corresponde a número no trecho | 125 |
 | Recusadas por valor não literal (número por extenso, faixa) e corrigidas uma a uma | 6 |
 

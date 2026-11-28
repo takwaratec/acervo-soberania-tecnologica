@@ -18,7 +18,32 @@ MAPA = {"valor": "valor", "variavel": "variavel", "unidade_de_medida": "unidade_
         "denominador": "denominador"}
 
 
+def medir():
+    """Modo conferência: quantas unidades têm topo diferente da tipagem interna. Zero é afirmação reprodutível."""
+    divergentes = 0
+    total = 0
+    detalhe = []
+    for f in sorted(ENQ.glob("*.json")):
+        if f.name == "INDICE.json":
+            continue
+        for u in json.loads(f.read_text(encoding="utf-8"))["unidades"]:
+            total += 1
+            vt = u.get("valor_tipado") or {}
+            campos = [c for c, o in MAPA.items() if u.get(c) != vt.get(o)]
+            if campos:
+                divergentes += 1
+                detalhe.append({"unidade_id": u["unidade_id"], "campos": campos})
+    saida = {"unidades": total, "divergentes": divergentes,
+             "criterio": "campos de topo (valor, variavel, unidade_de_medida, denominador) iguais ao valor_tipado",
+             "script": "sincronizar_topo.py --check", "amostra": detalhe[:10]}
+    (BASE / "SINCRONIA_TOPO.json").write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"unidades: {total} | divergentes: {divergentes}")
+    return 0 if divergentes == 0 else 1
+
+
 def main():
+    if "--check" in sys.argv:
+        return medir()
     corrigidas = 0
     for f in sorted(ENQ.glob("*.json")):
         if f.name == "INDICE.json":

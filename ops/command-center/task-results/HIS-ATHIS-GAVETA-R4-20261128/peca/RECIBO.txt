@@ -1,15 +1,13 @@
 RECIBO DA PEÇA — GAVETA_HIS_ATHIS.html
 arquivo: GAVETA_HIS_ATHIS.html
-sha256: bfea6eb104d06097d86d08cafcf9178a22498d481f957aa6c72a4ced243b5582
-bytes: 73566
-abas: 7 | células com data-l: 606/606
+sha256: 8c596afe89a06d476b179f369e64074865762c44f00f8443f1b5b73a82f47d94
+bytes: 74790
+abas: 7 | células com data-l: 622/622
 gate do molde: 8/8 conformes (validar_molde.py)
-medição em navegador:
-  1280px — barra 54px em linha única, folga +20px, overflow 0
-  390px  — barra 46px em linha única rolável, folga +24px, overflow 0, rótulo de célula visível
-medições (peca/MEDICAO_PECA.json e peca/MEDICAO_VALOR.json), lidas por programa:
-  obras 50 | páginas 7533 | unidades 18176 | aceitas 4222
-  medidas 4535 (4222 principais + 313 adicionais)
-  excluídas 6353 | em revisão 7601 | citações 2534 | problemas 0
+medição em navegador: 1280px barra 54px em linha única, folga +20px, overflow 0 | 390px barra 46px rolável, folga +24px, overflow 0
+medido por programa (peca/MEDICAO_PECA.json, peca/MEDICAO_VALOR.json, peca/REGISTRO_AUDITORIAS.json,
+peca/SINCRONIA_TOPO.json, estagio4/LOTE_GAVETA.json, custodia/MANIFESTO_QUARENTENA.txt):
+  obras 50 | páginas 7533 | unidades 18176 | aceitas 4222 | medidas 4535
+  excluídas 6353 | revisão 7601 | citações 2534 | problemas 0
   riscos de âncora 104 | percentual sem registro 585
-  fila do valor 1313 | anotações 1313 | aceitas 1188 | descartes 123
+  auditoria: 8 rodadas, 8 com falha | sincronia de topo: ver SINCRONIA_TOPO.json

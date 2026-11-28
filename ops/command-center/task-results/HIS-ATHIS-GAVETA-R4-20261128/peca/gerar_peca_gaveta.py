@@ -94,6 +94,10 @@ def main():
             if any(_m.group(1) not in reg for _m in _re.finditer(r"(\d+(?:[.,]\d+)?)\s?%", _t)):
                 subcobertura += 1
     medidas_total = aceitas + medidas_extras
+    razao = totais["blocos"] / totais["paragrafos"]
+    _aud = json.loads((BASE / "REGISTRO_AUDITORIAS.json").read_text(encoding="utf-8"))
+    quarentena = [x for x in (BASE / "custodia" / "quarentena").iterdir()
+                  if x.is_file() and x.name != "MANIFESTO_QUARENTENA.txt"]
     _reg = json.loads((BASE / "MEDICAO_VALOR.json").read_text(encoding="utf-8"))
     fila_valor = _reg["fila_valor"]["registros"]
     anot_total = _reg["anotacoes"]["total"]
@@ -167,21 +171,9 @@ def main():
     t_achados = tabela(["Obra", "Afirmação registrada", "Valor", "Unidade", "Base declarada", "Página"], linhas_achados)
 
     # ---- auditoria ----
-    rodadas = [
-        ["R1", "FAIL · 5 achados",
-         "Medida física declarada como não-medida; percentual tipado como contagem; uma ficha com base inventada; duas autorias sem nome próprio; relatório em caminho inexistente.",
-         "Varredura de 468 unidades com sinal de %; categoria própria para o que não é medida; base inventada removida; quatro autorias recuperadas da folha de rosto."],
-        ["R2", "FAIL · 5 achados",
-         "A correção de % não chegou ao lote; percentual com base escrita excluído; hectares e reais rotulados como contagem; um ano citado que a página não tem; totais de relatório errados por uma unidade.",
-         "Tipo novo para grandeza (área, dinheiro, tempo); 146 unidades redecididas com três desfechos; ano passou a ser exigido no trecho; números dos relatórios passaram a sair de script."],
-        ["R3", "FAIL · 3 achados",
-         "Expressão de classificação sem fronteira de palavra: <em>moradias</em> continha <em>dia</em> e 55 contagens viraram grandeza; campos de topo congelados contradizendo a tipagem em 18.176 unidades; segunda medida da mesma unidade sumia.",
-         "Recálculo com fronteira; sincronia dos campos nas 18.176 unidades; campo de segundas medidas, com base literal obrigatória."],
-        ["R4", "FAIL · 3 achados",
-         "Unidades aceitas diziam a variável e a unidade da medida sem dizer <strong>qual número</strong> era a medida; cobertura incompleta de unidades com várias medidas; literais de base que não eram eco do PDF.",
-         "Gate passou a reprovar valor sem número literal; o que não exigia escolha foi preenchido, o resto virou leitura registrada (1.313 unidades); 9 literais recortados contra o PDF."],
-    ]
-    t_rodadas = tabela(["Rodada", "Veredito", "O que a auditoria derrubou", "O que foi corrigido"], rodadas)
+    t_rodadas = tabela(["Rodada", "Objeto", "Veredito", "O que a auditoria derrubou"],
+                       [[f"R{r['rodada']}", esc(r["objeto"]), f"<strong>{esc(r['veredito'])}</strong>", esc(r["derrubou"])]
+                        for r in _aud["rodadas"]])
 
     # lacunas de aquisição: lidas do registro, não digitadas
     lac_path = Path("/Users/fabiotakwara/Takwara/worktrees/acervo-soberania-tecnologica/his-athis-gaveta-r4/"
@@ -254,16 +246,17 @@ def main():
 
   {tabela(["Etapa", "O que fez", "Número medido"], [
       ["1. Aquisição", "Busca em repositórios públicos, com registro de cada tentativa e do motivo de cada falha.", "97 obras inventariadas · 50 obtidas · 47 lacunas com motivo"],
-      ["2. Custódia", "Cópia local e remota, com sha256 por arquivo e conferência entre os dois lados.", f"50 PDFs · {milhar(totais['paginas'])} páginas · 10 arquivos em quarentena"],
+      ["2. Custódia", "Cópia local e remota, com sha256 por arquivo e conferência entre os dois lados.", f"50 PDFs · {milhar(totais['paginas'])} páginas · {len(quarentena)} arquivos em quarentena (manifesto próprio)"],
       ["3. Extração", "Bloco de PDF não é parágrafo: junção de continuação, corte por crivo, ordenação de coluna dupla por coordenada.", f"{milhar(totais['blocos'])} blocos → {milhar(totais['paragrafos'])} parágrafos"],
       ["4. Leitura", "Unidade por unidade, com a página à vista: o que é medida, o que é lei, o que é prosa.", f"{milhar(unidades)} unidades decididas"],
       ["5. Gate", "Nove verificações automáticas: número declarado, variável, unidade, base, rótulo estatístico, estado final.", "G1 a G9 em zero"],
   ])}
 
   <h3>Por que bloco não é parágrafo</h3>
-  <p>Um PDF entrega pedaços de linha, não frases. No piloto, 1.477 blocos viraram 410 parágrafos analisáveis —
-  inflação de 3,6 vezes. Emitir afirmação sobre bloco produziria citação que não existe no original. Nesta
-  gaveta a razão foi de <strong>{milhar(totais['blocos'])} blocos para {milhar(totais['paragrafos'])} parágrafos</strong>.</p>
+  <p>Um PDF entrega pedaços de linha, não frases. Emitir afirmação sobre bloco produziria citação que não existe
+  no original. Nesta gaveta, <strong>{milhar(totais['blocos'])} blocos</strong> viraram
+  <strong>{milhar(totais['paragrafos'])} parágrafos analisáveis</strong> — razão de {razao:.1f} blocos por parágrafo,
+  medida em <code>LOTE_GAVETA.json</code>, arquivo que acompanha esta peça.</p>
 
   <div class="okbox"><strong>O resultado que a etapa 5 mede</strong>
   Das {milhar(unidades)} unidades, <strong>{milhar(aceitas)}</strong> são medidas aceitas com número, variável e unidade;
@@ -307,12 +300,12 @@ def main():
 
     secoes["p-5"] = f"""
   <h2 id="h-p-5"><span class="num">05</span>O que a auditoria externa mudou</h2>
-  <p class="meta">quatro rodadas · auditor ≠ executor · cada rodada derrubou algo real</p>
+  <p class="meta">{_aud['total']} rodadas · auditor ≠ executor · todas voltaram com falha</p>
 
-  <p>O corpus foi auditado quatro vezes por um agente independente, que não escreve: só aponta. As quatro
-  rodadas voltaram com falha, e cada uma apontou defeito que existia — inclusive defeito introduzido pela
-  correção da rodada anterior. Duas das rodadas (a segunda e a quarta) trataram justamente disso: a correção
-  anterior não tinha chegado ao lote ou não cobria o que dizia cobrir.</p>
+  <p>Um agente independente auditou o trabalho {_aud['total']} vezes — quatro sobre o corpus, quatro sobre esta
+  peça — e não escreve: só aponta. <strong>Todas as {_aud['total']} rodadas voltaram com falha</strong>, e cada
+  uma apontou defeito que existia, inclusive defeito introduzido pela correção da rodada anterior. A tabela é a
+  lista completa, lida dos transcripts por programa; a coluna do veredito não é redigida por quem executou.</p>
 
   {t_rodadas}
 
@@ -334,6 +327,10 @@ def main():
     <li><strong>Arquivo que não foi gravado.</strong> Numa rodada de leitura, as tarefas devolveram "164 linhas"
     no resumo e 493 unidades ficaram sem arquivo. Quem mediu linha por linha viu; quem lesse o resumo não.</li>
   </ul>
+
+  <div class="note"><strong>Registro.</strong> A lista completa das {_aud['total']} rodadas, com veredito e defeito
+  apontado em cada uma, está em <code>peca/REGISTRO_AUDITORIAS.json</code>, gerada por programa a partir dos
+  transcripts — inclusive as rodadas em que a auditoria derrubou correção da rodada anterior.</div>
 
   <div class="okbox"><strong>A regra que ficou</strong>
   Gate que não reprova nada é decoração. Cada verificação desta gaveta foi vista recusando um defeito real
@@ -442,7 +439,7 @@ nav.tabs{{grid-template-columns:repeat(7,minmax(0,1fr))}}
     <span class="chip">{len(fichas)} obras</span>
     <span class="chip">{milhar(totais['paginas'])} páginas</span>
     <span class="chip">{milhar(aceitas)} unidades aceitas</span>
-    <span class="chip">4 auditorias externas</span>
+    <span class="chip">{_aud['total']} rodadas de auditoria externa</span>
   </div>
 </header>
 

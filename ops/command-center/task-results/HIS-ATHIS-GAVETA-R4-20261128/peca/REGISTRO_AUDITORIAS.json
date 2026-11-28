@@ -1,0 +1,71 @@
+{
+ "rodadas": [
+  {
+   "rodada": 1,
+   "objeto": "corpus",
+   "veredito": "FAIL",
+   "achados_numerados": 5,
+   "transcript": "TRANSCRIPT_TECO_FICHAS_R1.log",
+   "derrubou": "cinco achados: medida física declarada como não-medida; percentual tipado como contagem; base inventada numa ficha; duas autorias sem nome próprio; relatório em caminho inexistente"
+  },
+  {
+   "rodada": 2,
+   "objeto": "corpus",
+   "veredito": "FAIL",
+   "achados_numerados": 5,
+   "transcript": "TRANSCRIPT_TECO_FICHAS_R2.log",
+   "derrubou": "cinco achados: a correção de percentual não chegou ao lote; percentual com base escrita excluído; hectares e reais rotulados como contagem; ano citado que a página não tem; totais de relatório errados por uma unidade"
+  },
+  {
+   "rodada": 3,
+   "objeto": "corpus",
+   "veredito": "FAIL",
+   "achados_numerados": null,
+   "transcript": "TRANSCRIPT_TECO_FICHAS_R3.log",
+   "derrubou": "três achados: expressão de classificação sem fronteira de palavra (moradias continha dia) inflou 55 contagens; campos de topo congelados contradiziam a tipagem; segunda medida da unidade desaparecia"
+  },
+  {
+   "rodada": 4,
+   "objeto": "corpus",
+   "veredito": "FAIL",
+   "achados_numerados": 3,
+   "transcript": "TRANSCRIPT_TECO_FICHAS_R4.log",
+   "derrubou": "três achados: unidades aceitas sem dizer qual número era a medida; cobertura incompleta de unidades com várias medidas; literais de base que não eram eco do PDF"
+  },
+  {
+   "rodada": 5,
+   "objeto": "peça publicada",
+   "veredito": "FAIL",
+   "achados_numerados": 6,
+   "transcript": "TRANSCRIPT_TECO_PECA_R1.log",
+   "derrubou": "seis achados na peça: 4.222 contava unidades e não medidas; amostra com percentual que o lote excluía; aba de auditoria suavizada; estado do gate apresentado como 'em revisão declarada'; 47 obras não identificadas; promessa de proveniência ampla demais e número fixado no gerador"
+  },
+  {
+   "rodada": 6,
+   "objeto": "peça publicada",
+   "veredito": "FAIL",
+   "achados_numerados": 3,
+   "transcript": "TRANSCRIPT_TECO_PECA_R2.log",
+   "derrubou": "três achados na peça: medida secundária perdida ao retipar a unidade; cópia do lote no pacote divergindo do lote ativo; número publicado sem registro que o recontasse"
+  },
+  {
+   "rodada": 7,
+   "objeto": "peça publicada",
+   "veredito": "FAIL",
+   "achados_numerados": 2,
+   "transcript": "TRANSCRIPT_TECO_PECA_R3.log",
+   "derrubou": "dois achados de verificação: o auditor não alcançou a peça, a medição e a cópia do lote; e a contagem de campos sincronizados não tinha registro por campo"
+  },
+  {
+   "rodada": 8,
+   "objeto": "peça publicada",
+   "veredito": "FAIL",
+   "achados_numerados": 3,
+   "transcript": "TRANSCRIPT_TECO_PECA_R4.log",
+   "derrubou": "três achados: histórico de auditoria desatualizado (peça falava em quatro rodadas com oito ocorridas); diferença de um entre anotações com valor e unidades aceitas; métricas de extração e quarentena sem registro no pacote"
+  }
+ ],
+ "total": 8,
+ "falhas": 8,
+ "fonte": "transcripts de auditoria; veredito e contagem lidos por programa"
+}
