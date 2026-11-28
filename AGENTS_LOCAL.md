@@ -225,6 +225,46 @@ devolve `e3b0c442…`, e os dois parecem sucesso.
 no commit de governança; medir contra a governança acusou 43 contratos "sem arquivo" que existiam.
 Entrada sem `contract_commit` é `NAO_MEDIDO` — e registro sem esse campo é dívida, não dispensa.
 
+## A11 — Custódia de binário: destino único e literal
+
+**A11.1 — O destino canônico é um, e é literal.**
+
+```
+gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/
+```
+
+Remoto `gdrive-pessoal-rw`, conta pessoal do titular, escopo `drive`. Publicar custódia em qualquer outro
+remoto ou caminho é `FAIL` — inclusive em `gdrive-custodia:CustodiaAcervo/`, que é **origem histórica**
+de lotes migrados, não destino.
+
+Motivo, medido: `gdrive-custodia` são 15 GiB dos quais 2,2 GiB em uso e 10,1 GiB na lixeira; o remoto
+canônico tem 5 TiB. Conta pequena para acervo que cresce não é custódia, é fila para a próxima limpeza.
+
+**A11.2 — `Takwaratec` (conta da PJ) está fora do circuito da custódia documental.** Decisão do soberano,
+2026-11-28. A conta da PJ pode guardar outros artefatos, mas não a triagem inicial nem a geração de fichas
+do MTCC com custódia de binário. Remoto apontando para ela em fluxo de custódia é `FAIL`.
+
+**A11.3 — Ponteiro mora no repositório, não na nuvem.** `sha256`, `bytes`, classe, `storage_key` e
+`drive_id` vivem no repositório versionado. Não se cria remoto para guardar ponteiro: ponteiro em Drive é
+ponteiro fora do alcance do CI e sem histórico.
+
+**A11.4 — O executor custodia; o regente não custodia pelo executor.** Mover byte, publicar lote e emitir
+recibo são atos da frente dona do material. O regente corrige instrumento, regra e escopo — quando ele
+migra o material de uma frente, a frente deixa de saber onde está o seu próprio lote.
+
+**A11.5 — O executor confere e declara.** Publicação só é custódia com conferência de hash **do provedor**
+nos dois sentidos (origem→destino e destino→origem) e contagem nos dois sentidos. `rclone copy
+--checksum`, nunca `sync`: `sync` apaga no destino o que a origem não tem no instante da corrida.
+
+**A11.6 — Material que muda de destino não muda de documento em silêncio.** Relatório de lote que cita
+remoto antigo é registro histórico: não se reescreve, complementa-se com recibo novo que diz o que mudou,
+quando e com que hash. Recibo de custódia vai em `_privado/custodia-backup-001/`.
+
+**A11.7 — Custódia existe ≠ amostra coberta.** Lote custodiado não cobre as fichas até que a cobertura
+seja medida por identificador (DOI). Publicar 254 PDFs de um periódico e dizer "o tema está custodiado"
+é afirmação falsa quando 0 das fichas do tema têm DOI no lote. Cobertura se mede e se declara em fração
+(`N de M`), nunca em prosa.
+
 ## Estados documentais
 
 Usar a taxonomia definida em `GOVERNANCA_DOCUMENTAL.md`. Estados canônicos: `recebido`, `identificacao-pendente`, `protegido-privado`, `duplicata-fonte-auxiliar`, `extracao-preliminar`, `em-revisao-documental`, `homologado-documentalmente`, `visao-autoral`, `historico`, `quarentena`, `retirado-da-publicacao`. Nenhum script pode homologar conteúdo automaticamente.

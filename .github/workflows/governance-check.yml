@@ -57,6 +57,19 @@ jobs:
           echo "FRENTE=$FRENTE"
           python3 scripts/check_escopo_do_diff.py --base "origin/${{ github.base_ref }}" \
             --frente "$FRENTE" --registro governanca/frentes
+      - name: Destino de custódia — só o canônico (A11)
+        # Recusa documento NOVO que mande executores publicarem binário fora do destino único.
+        # Mede só o que o diff adiciona: linha antiga é registro histórico e não se reescreve (A11.6).
+        run: |
+          set +e
+          python3 scripts/check_destino_de_custodia.py --base "origin/${{ github.base_ref }}"
+          RC=$?
+          set -e
+          if [ "$RC" = "2" ]; then
+            echo "::error::O gate de custodia nao conseguiu medir (NAO_MEDIDO). Falhar ao medir nao e aprovacao."
+            exit 2
+          fi
+          exit "$RC"
       - name: Gerador do pacote de auditoria (testes)
         # Instrumento testado so na funcao nao conta. Este passo roda os testes do gerador, inclusive
         # o que o executa contra as frentes reais quando o repo do acervo esta presente.
