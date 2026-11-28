@@ -13,7 +13,7 @@ doi: nao declarado na fonte
 identificador: 659cd786-f19e-4cd7-88d2-8977d7d2cfba
 endpoint_pdf: https://repositorio.ufpa.br/bitstreams/e70f5b3b-4fb4-4bd5-8c5e-9f830063d7bf/download
 pagina_registro: https://repositorio.ufpa.br/items/659cd786-f19e-4cd7-88d2-8977d7d2cfba
-hash_sha256: 65858cdc04b8
+hash_sha256: "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6"
 data_acesso: 2026-07-31
 licenca: a confirmar
 palavras_chave:

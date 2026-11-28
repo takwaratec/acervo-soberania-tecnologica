@@ -9,7 +9,7 @@ fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
-fonte_lida: "_privado/fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf"
+fonte_lida: "fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf"
 hash_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
 fonte_bytes: 427717
 pacote_fonte_privado: "fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia"

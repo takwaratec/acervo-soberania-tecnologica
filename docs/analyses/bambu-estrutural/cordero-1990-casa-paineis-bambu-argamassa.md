@@ -13,7 +13,7 @@ doi: 10.11606/D.18.1990.tde-25032026-113412
 identificador: tde-25032026-113412
 endpoint_pdf: https://teses.usp.br/teses/disponiveis/18/18131/tde-25032026-113412/publico/Cordero_Valentim_ME.pdf
 pagina_registro: https://teses.usp.br/teses/disponiveis/18/18131/tde-25032026-113412/pt-br.html
-hash_sha256: 41baaf2bb383
+hash_sha256: "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741"
 data_acesso: 2026-07-31
 licenca: a confirmar
 palavras_chave:
