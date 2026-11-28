@@ -2,9 +2,9 @@
 
 ## Unidades
 
-- **18.176** no lote · **4222 ACEITA** · **6353 EXCLUIDA** · **7601 REVISAR**
+- **18.176** no lote · **4.222 ACEITA** · **6.353 EXCLUIDA** · **7.601 REVISAR**
 - Gates **G1..G9 = 0**
-- Segundas medidas (`outras_medidas`): **316**
+- Segundas medidas (`outras_medidas`): **312** — medidas registradas no total: **4.534**
 
 ## O que a leitura dirigida do valor entregou
 
@@ -24,7 +24,7 @@ linha, redisparou só as faltantes e exigiu o arquivo como único entregável. S
 
 ## Dívida aberta, com número medido
 
-1. **584 unidades aceitas** contêm percentual que não está registrado nem como medida principal nem como
+1. **585 unidades aceitas** contêm percentual que não está registrado nem como medida principal nem como
    segunda medida — subcobertura conhecida.
 2. **104 denominadores** com âncora literal que não ecoa as palavras da base.
 3. **O corpus não prova** que os dados de terceiros citados pelas obras sejam verdadeiros, nem causalidade.
@@ -32,3 +32,5 @@ linha, redisparou só as faltantes e exigiu o arquivo como único entregável. S
 ## Fichas
 
 50 válidas · 1.497 quantitativos · 1.037 qualitativos · 2.534 citações · 0 problemas.
+
+Os números desta página e os da peça saem da mesma medição (`peca/MEDICAO_PECA.json`).
