@@ -3,42 +3,105 @@
   "nome_antigo": "sem-autor-2022-assessoria-tecnica.md",
   "nome_novo": "cardoso-2022-assessoria-tecnica.md",
   "motivo": "nome derivado de autores[0] do front matter; 'sem-autor' era defeito de leitura",
-  "sha256_binario": "8191426de7ce506a61c7fb890c3bbb5e087b9ddbd42c3cf916f7c3ad6b44eb74"
+  "sha256_binario": "8191426de7ce506a61c7fb890c3bbb5e087b9ddbd42c3cf916f7c3ad6b44eb74",
+  "nome_final": "cardoso-2022-assessoria-tecnica.md"
  },
  {
   "nome_antigo": "sem-autor-2014-habitacao-interesse-social.md",
   "nome_novo": "schafer-2014-habitacao-interesse-social.md",
   "motivo": "nome derivado de autores[0] do front matter; 'sem-autor' era defeito de leitura",
-  "sha256_binario": "0426a9e340e1824d4e1544007bbb9339f6ae962a5119a8fa4e34720393ee5f93"
+  "sha256_binario": "0426a9e340e1824d4e1544007bbb9339f6ae962a5119a8fa4e34720393ee5f93",
+  "nome_final": "schafer-2014-habitacao-interesse-social.md"
  },
  {
   "nome_antigo": "sem-autor-2022-habitacao-interesse-social.md",
   "nome_novo": "monteiro-2022-habitacao-interesse-social.md",
   "motivo": "nome derivado de autores[0] do front matter; 'sem-autor' era defeito de leitura",
-  "sha256_binario": "43189ded511861299cbc6a6129ed49088fccec6888d47c035182a076b6d002a4"
+  "sha256_binario": "43189ded511861299cbc6a6129ed49088fccec6888d47c035182a076b6d002a4",
+  "nome_final": "monteiro-2018-habitacao-interesse-social.md"
  },
  {
   "nome_antigo": "sem-autor-2021-habitacao-interesse-social.md",
   "nome_novo": "garrefa-2021-habitacao-interesse-social.md",
   "motivo": "nome derivado de autores[0] do front matter; 'sem-autor' era defeito de leitura",
-  "sha256_binario": "9f50c60d46e6c0c7758a3f5d91d9e5af21d667eb7c888b989d04371bfa7c2bab"
+  "sha256_binario": "9f50c60d46e6c0c7758a3f5d91d9e5af21d667eb7c888b989d04371bfa7c2bab",
+  "nome_final": "garrefa-2021-habitacao-interesse-social.md"
  },
  {
   "nome_antigo": "sem-autor-2025-sol-nascente.md",
   "nome_novo": "pazos-2025-sol-nascente.md",
   "motivo": "nome derivado de autores[0] do front matter; 'sem-autor' era defeito de leitura",
-  "sha256_binario": "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec"
+  "sha256_binario": "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec",
+  "nome_final": "pazos-2025-sol-nascente.md"
  },
  {
   "nome_antigo": "sem-autor-2025-habitacao-interesse-social.md",
   "nome_novo": "abreu-2025-habitacao-interesse-social.md",
   "motivo": "nome derivado de autores[0] do front matter; 'sem-autor' era defeito de leitura",
-  "sha256_binario": "50e2cc58f96bd0f29857f78037c9a04dc8aee810d3de074458226c1963ccde6b"
+  "sha256_binario": "50e2cc58f96bd0f29857f78037c9a04dc8aee810d3de074458226c1963ccde6b",
+  "nome_final": "abreu-2025-habitacao-interesse-social.md"
  },
  {
   "nome_antigo": "sem-autor-2020-habitacao-interesse-social.md",
   "nome_novo": "rangel-2020-habitacao-interesse-social.md",
   "motivo": "nome derivado de autores[0] do front matter; 'sem-autor' era defeito de leitura",
-  "sha256_binario": "e0cba9fe8497e849fd0072998affde8793773047aaca2f226734d298292c2fe0"
+  "sha256_binario": "e0cba9fe8497e849fd0072998affde8793773047aaca2f226734d298292c2fe0",
+  "nome_final": "rangel-2020-habitacao-interesse-social.md"
+ },
+ {
+  "nome_antigo": "neres-2026-assistencia-tecnica.md",
+  "nome_novo": "neres-2025-assistencia-tecnica.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte",
+  "sha256_binario": "5589c48164e30309a62d393f2d208edbe96c6bd3b11355d6fa5934ec0aed0365",
+  "nome_final": "neres-2025-assistencia-tecnica.md"
+ },
+ {
+  "nome_antigo": "santos-2016-assistencia-tecnica.md",
+  "nome_novo": "santos-2014-assistencia-tecnica.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte",
+  "sha256_binario": "e094a02ea869defe0ad2fa545dfc4bcbb7c956c1ac4570a9c49015afc23f8ddd",
+  "nome_final": "santos-2014-assistencia-tecnica.md"
+ },
+ {
+  "nome_antigo": "rocha-2023-assistencia-tecnica.md",
+  "nome_novo": "rocha-2022-assistencia-tecnica.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte",
+  "sha256_binario": "797eea9c4ba10b53d03a4267c5bbabda224e467b462db257ccbbce21fa60d34d",
+  "nome_final": "rocha-2022-assistencia-tecnica.md"
+ },
+ {
+  "nome_antigo": "campos-2022-assistencia-tecnica.md",
+  "nome_novo": "campos-2023-assistencia-tecnica-rural.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte ; tema ATER, não ATHIS",
+  "sha256_binario": "66e567f55a97577c9bd61e1db7241cbef4a5808305c5d5e84de220255b594731",
+  "nome_final": "campos-2023-assistencia-tecnica-rural.md"
+ },
+ {
+  "nome_antigo": "moura-2022-assistencia-tecnica.md",
+  "nome_novo": "moura-2023-assistencia-tecnica.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte",
+  "sha256_binario": "949f60dc935c6433184747ad5ceb58f73ebb15bd1b3e21c0dadca649753d6d39",
+  "nome_final": "moura-2023-assistencia-tecnica.md"
+ },
+ {
+  "nome_antigo": "paim-2020-sol-nascente.md",
+  "nome_novo": "paim-2019-sol-nascente.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte",
+  "sha256_binario": "4522b01a1a8b916c6b2a405eb51397e8a2daee88bb1750907ca3eb3860eab45e",
+  "nome_final": "paim-2019-sol-nascente.md"
+ },
+ {
+  "nome_antigo": "sousa-2024-sol-nascente.md",
+  "nome_novo": "sousa-2023-sol-nascente.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte",
+  "sha256_binario": "842173f21a36f2d3d7ee76337e6af705ea5ebd553e9a254160e948d47da7fbfe",
+  "nome_final": "sousa-2023-sol-nascente.md"
+ },
+ {
+  "nome_antigo": "monteiro-2022-habitacao-interesse-social.md",
+  "nome_novo": "monteiro-2018-habitacao-interesse-social.md",
+  "motivo": "ano da folha de rosto difere do registro; a folha é a fonte",
+  "sha256_binario": "43189ded511861299cbc6a6129ed49088fccec6888d47c035182a076b6d002a4",
+  "nome_final": "monteiro-2018-habitacao-interesse-social.md"
  }
 ]

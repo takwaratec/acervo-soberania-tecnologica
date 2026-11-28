@@ -74,3 +74,19 @@ Também: o mapa de renomeação casava por prefixo de título e produziu transi�
 
 Consequência na contagem: **50 custodiados (7.392 páginas)**, não 53. Os três a menos são os que a
 auditoria provou não serem custódia.
+
+## 8. Ano na folha de rosto — 8 correções
+
+Comparado o ano do registro com o ano impresso nas três primeiras páginas de cada PDF, **8 obras** tinham
+ano diferente. Adotei o da folha de rosto, que é o que o autor assinou, e guardei o ano do registro em
+`ano_bdtd` para rastreabilidade:
+
+`neres 2026→2025` · `santos 2016→2014` · `rocha 2023→2022` · `campos 2022→2023` · `moura 2022→2023` ·
+`paim 2020→2019` · `sousa 2024→2023` · `monteiro 2022→2018`
+
+`monteiro` era o caso mais grave: o PDF é artigo de periódico de **jan./mar. 2018** (Ambiente Construído,
+v. 18, n. 1, p. 153-171) e estava datado 2022. `campos` também mudou de tema no nome: é **ATER — extensão
+rural e segurança alimentar**, não ATHIS, e a pertinência dela fica declarada para a curadoria decidir.
+
+O mapa de renomeação passou a resolver **cadeias** (um nome pode ter sido trocado duas vezes): 15
+transições, nenhuma quebrada, cada uma com sha256.
