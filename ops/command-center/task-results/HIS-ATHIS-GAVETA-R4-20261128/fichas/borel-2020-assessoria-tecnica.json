@@ -1,0 +1,420 @@
+{
+  "obra": "borel-2020-assessoria-tecnica",
+  "titulo": "Políticas públicas de assessoria técnica em arquitetura e urbanismo: práticas na direção da autonomia",
+  "autoria": "Borel, Mariana Barbosa Miranda",
+  "ano": 2020,
+  "tipo": "dissertação",
+  "veiculo": "Universidade Federal de Minas Gerais — Escola de Arquitetura, Programa de Pós-Graduação em Arquitetura e Urbanismo (NPGAU); orientação de Ana Paula Baltazar dos Santos",
+  "doi_ou_url": null,
+  "tese": "As políticas e práticas de assistência e assessoria técnica em arquitetura e urbanismo só produzem ganhos de autonomia para a população de baixa renda quando combinam estruturas institucionais menos burocráticas com métodos de trabalho que desloquem o técnico do centro das decisões.",
+  "objetivo": "Identificar os aspectos e características das políticas públicas e dos métodos de trabalho de assistência técnica (ATHIS) e assessoria técnica (AT) que condicionam ganhos de autonomia, e propor um instrumento de avaliação e um exercício de programa municipal para Belo Horizonte.",
+  "metodo": "Revisão bibliográfica sobre produção do espaço, autogestão e assessoria técnica; análise documental de leis federais e de nove leis municipais de ATHIS; entrevistas com profissionais e gestores; observação participante no projeto Arquitetura na Periferia e nas discussões de regulamentação da política habitacional de Belo Horizonte; aplicação de um Esquema de Avaliação de nove aspectos a cada experiência, com gradação entre heteronomia e autonomia.",
+  "corpus_da_obra": "Políticas federais (BNH e programas alternativos, PlanHab, Crédito Solidário, Minha Casa Minha Vida Entidades), os casos emblemáticos de autogestão dos anos 1990 (São Paulo/FUNAPS Comunitário, Ipatinga, Belo Horizonte), a Lei Federal 11.888/2008 e as leis e programas municipais de ATHIS de Ribeirão Preto, Florianópolis, Suzano, Salvador, Belém, Maringá, Joinville, Rio de Janeiro e Distrito Federal; como contraponto, o programa municipal PEAR e a prática independente do projeto Arquitetura na Periferia; e a Resolução nº LII do Conselho Municipal de Habitação de Belo Horizonte.",
+  "achados_quantitativos": [
+    {
+      "claim": "Nas políticas de assistência e assessoria técnica para habitação de interesse social, o corte de “baixa renda” predominante é o de famílias com renda mensal agregada de até três salários mínimos — o equivalente a R$ 3.117,00 em 2020.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0022",
+      "pagina": 16,
+      "valor": "3",
+      "variavel": "renda mensal familiar agregada limite para enquadramento como baixa renda",
+      "unidade_de_medida": "salários mínimos",
+      "denominador": "famílias"
+    },
+    {
+      "claim": "Pesquisa do CAU (Conselho de Arquitetura e Urbanismo) com o Datafolha em 2015 indicou que 85% das habitações brasileiras foram construídas sem acompanhamento de arquiteto ou engenheiro.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0080",
+      "pagina": 35,
+      "valor": "85",
+      "variavel": "habitações construídas sem suporte profissional de arquitetura ou engenharia",
+      "unidade_de_medida": "%",
+      "denominador": "habitações brasileiras"
+    },
+    {
+      "claim": "O processo de assessoria técnica do projeto Arquitetura na Periferia, em Belo Horizonte, dura em torno de 8 meses a um ano, variando conforme a disponibilidade das participantes.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0088",
+      "pagina": 39,
+      "valor": "8",
+      "variavel": "duração do processo de assessoria técnica do projeto Arquitetura na Periferia",
+      "unidade_de_medida": "meses",
+      "denominador": "processo de assessoria"
+    },
+    {
+      "claim": "Uma oficina de assentamento cerâmico organizada sem a equipe técnica, por iniciativa das próprias moradoras, reuniu seis mulheres.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0093",
+      "pagina": 41,
+      "valor": "seis",
+      "variavel": "mulheres participantes de oficina de assentamento cerâmico autogerida",
+      "unidade_de_medida": "mulheres",
+      "denominador": "oficina"
+    },
+    {
+      "claim": "Desde 2016, os CAUs regionais destinam 2% de suas arrecadações a projetos de ATHIS, por meio de edital público.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0133",
+      "pagina": 53,
+      "valor": "2",
+      "variavel": "percentual das arrecadações dos CAUs regionais destinado a projetos de ATHIS via edital público",
+      "unidade_de_medida": "%",
+      "denominador": "arrecadação dos CAUs regionais"
+    },
+    {
+      "claim": "O Programa Estrutural em Área de Risco (PEAR), da Prefeitura de Belo Horizonte, atua há 25 anos ininterruptos e é o único programa municipal que prevê alguma ação de assistência técnica.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0187",
+      "pagina": 75,
+      "valor": "25",
+      "variavel": "tempo de atuação ininterrupta do Programa Estrutural em Área de Risco (PEAR)",
+      "unidade_de_medida": "anos",
+      "denominador": "programa"
+    },
+    {
+      "claim": "A proporção da população brasileira vivendo em grandes cidades passou de 26,3% na década de 1940 para 81,2% em 2000.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0189",
+      "pagina": 77,
+      "valor": "26,3",
+      "variavel": "proporção da população total do país residente em grandes cidades em 1940",
+      "unidade_de_medida": "%",
+      "denominador": "população total do país"
+    },
+    {
+      "claim": "Entre 1940 e 2000, cerca de 125 milhões de novos habitantes passaram a ocupar as regiões urbanas brasileiras.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0190",
+      "pagina": 77,
+      "valor": "125",
+      "variavel": "novos habitantes ocupando as regiões urbanas brasileiras",
+      "unidade_de_medida": "milhões de habitantes",
+      "denominador": "período 1940-2000"
+    },
+    {
+      "claim": "Os programas habitacionais alternativos do Banco Nacional da Habitação (BNH) responderam por menos de 6% das unidades financiadas pelo banco até sua extinção, em 1986.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0209",
+      "pagina": 83,
+      "valor": "6",
+      "variavel": "participação dos programas alternativos do BNH (lotes urbanizados, PROMORAR, João-de-barro) nas unidades financiadas",
+      "unidade_de_medida": "%",
+      "denominador": "unidades financiadas pelo BNH"
+    },
+    {
+      "claim": "A Lei estadual paulista 6.556/89 vinculou 1% de toda a arrecadação do ICMS (imposto estadual sobre circulação de mercadorias) a políticas habitacionais.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0210",
+      "pagina": 83,
+      "valor": "1",
+      "variavel": "vinculação de receita do ICMS para política habitacional",
+      "unidade_de_medida": "%",
+      "denominador": "arrecadação do ICMS"
+    },
+    {
+      "claim": "No FUNAPS Comunitário de São Paulo, as famílias se agrupavam em associações comunitárias de no máximo 200 núcleos familiares para gerir os recursos financeiros liberados pela prefeitura.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0219",
+      "pagina": 87,
+      "valor": "200",
+      "variavel": "famílias por associação comunitária no FUNAPS Comunitário",
+      "unidade_de_medida": "núcleos familiares",
+      "denominador": "associação comunitária"
+    },
+    {
+      "claim": "O FUNAPS Comunitário, programa de autogestão da gestão Luiza Erundina em São Paulo (1989-1992), contratou cerca de 10 mil unidades habitacionais executadas em autogestão.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0225",
+      "pagina": 89,
+      "valor": "10 mil",
+      "variavel": "unidades habitacionais contratadas pelo FUNAPS Comunitário no governo Erundina",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "programa"
+    },
+    {
+      "claim": "Em Ipatinga, a contratação direta dos próprios mutirantes dispensava encargos sociais que, na construção civil, chegam a representar 112% sobre os salários.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0232",
+      "pagina": 92,
+      "valor": "112",
+      "variavel": "encargos sociais incidentes sobre salários na construção civil",
+      "unidade_de_medida": "%",
+      "denominador": "salários"
+    },
+    {
+      "claim": "Nas frentes de trabalho voluntárias de fim de semana em Ipatinga, 80% das trabalhadoras eram mulheres.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0233",
+      "pagina": 92,
+      "valor": "80",
+      "variavel": "participação de mulheres nas frentes de trabalho voluntárias de fim de semana (Ipatinga)",
+      "unidade_de_medida": "%",
+      "denominador": "trabalhadores das frentes voluntárias"
+    },
+    {
+      "claim": "O Programa de Produção de Moradias em Autogestão de Belo Horizonte viabilizou onze empreendimentos, num total de 1.231 unidades habitacionais.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0250",
+      "pagina": 100,
+      "valor": "1.231",
+      "variavel": "unidades habitacionais produzidas pelo Programa de Produção de Moradias em Autogestão de Belo Horizonte",
+      "unidade_de_medida": "unidades habitacionais (UH)",
+      "denominador": "onze empreendimentos"
+    },
+    {
+      "claim": "Nos mutirões obrigatórios de fim de semana do programa de autogestão de Belo Horizonte, cada família deveria cumprir 16 horas totais de trabalho entre sábado e domingo.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0250",
+      "pagina": 100,
+      "valor": "16",
+      "variavel": "horas de trabalho exigidas por família nos mutirões de fim de semana",
+      "unidade_de_medida": "horas",
+      "denominador": "família, por fim de semana"
+    },
+    {
+      "claim": "A segunda fase da autogestão habitacional de Belo Horizonte, financiada pelo Programa Crédito Solidário, viabilizou treze empreendimentos que somaram 1.356 unidades habitacionais.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0255",
+      "pagina": 101,
+      "valor": "1.356",
+      "variavel": "unidades habitacionais viabilizadas pelo Programa Crédito Solidário em Belo Horizonte",
+      "unidade_de_medida": "unidades habitacionais (UH)",
+      "denominador": "treze empreendimentos"
+    },
+    {
+      "claim": "A modalidade Minha Casa Minha Vida Entidades representou cerca de 2% do total contratado pelo programa Minha Casa Minha Vida até 2011.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0303",
+      "pagina": 118,
+      "valor": "2",
+      "variavel": "participação do PMCMV-Entidades no total contratado do PMCMV",
+      "unidade_de_medida": "%",
+      "denominador": "total contratado do PMCMV"
+    },
+    {
+      "claim": "Nos casos de autogestão analisados, a assessoria técnica representa, em média, 5% do custo do empreendimento.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0304",
+      "pagina": 119,
+      "valor": "5",
+      "variavel": "custo da assessoria técnica em relação ao custo do empreendimento (casos de autogestão)",
+      "unidade_de_medida": "%",
+      "denominador": "custo do empreendimento"
+    },
+    {
+      "claim": "Em 2014, 83,4% do déficit habitacional urbano brasileiro estava concentrado em famílias com renda de zero a três salários mínimos.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0325",
+      "pagina": 127,
+      "valor": "83,4",
+      "variavel": "participação das famílias com renda de zero a três salários mínimos no déficit habitacional urbano",
+      "unidade_de_medida": "%",
+      "denominador": "déficit habitacional urbano"
+    },
+    {
+      "claim": "Pesquisa do CAU de 2015 indica que 85% das pessoas autoproduzem a própria moradia, ou seja, constroem sem empresa contratada.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0326",
+      "pagina": 128,
+      "valor": "85",
+      "variavel": "proporção de pessoas que autoproduzem a própria moradia",
+      "unidade_de_medida": "%",
+      "denominador": "pessoas entrevistadas"
+    },
+    {
+      "claim": "O levantamento do laboratório LAGEAR (UFMG) já havia mapeado 11 municípios brasileiros com legislação própria ou programa de assistência técnica.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0328",
+      "pagina": 128,
+      "valor": "11",
+      "variavel": "municípios brasileiros com legislação própria ou programa de assistência técnica mapeados pelo LAGEAR",
+      "unidade_de_medida": "municípios",
+      "denominador": "território nacional"
+    },
+    {
+      "claim": "O plano municipal de assistência técnica de Florianópolis (SC) previa custo unitário médio de R$ 2.299,80 por unidade habitacional e atendimento de 24.246 famílias com renda de zero a três salários mínimos.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0337",
+      "pagina": 131,
+      "valor": "2.299,80",
+      "variavel": "custo unitário médio do atendimento de assistência técnica previsto no PMHIS",
+      "unidade_de_medida": "R$/unidade habitacional",
+      "denominador": "unidade habitacional"
+    },
+    {
+      "claim": "Em Suzano (SP), até 2014 havia noventa e cinco processos administrativos abertos no programa de assistência técnica: dezoito aprovados, setenta em análise e sete indeferidos.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0341",
+      "pagina": 132,
+      "valor": "noventa e cinco",
+      "variavel": "processos administrativos abertos no programa de assistência técnica de Suzano até 2014",
+      "unidade_de_medida": "processos administrativos",
+      "denominador": "total de processos"
+    },
+    {
+      "claim": "O Escritório Público de Salvador, que presta assistência técnica gratuita desde 2001, funcionava com trinta e quatro estudantes de Arquitetura e Urbanismo e seis de Engenharia Civil em regime de estágio.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0345",
+      "pagina": 133,
+      "valor": "trinta e quatro",
+      "variavel": "estudantes em estágio no Escritório Público de Salvador",
+      "unidade_de_medida": "estudantes",
+      "denominador": null
+    },
+    {
+      "claim": "No programa de melhorias habitacionais do Distrito Federal, o valor máximo por projeto e obra de reforma residencial era de R$ 13.500,00.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0361",
+      "pagina": 139,
+      "valor": "13.500,00",
+      "variavel": "valor máximo por projeto e obra de reforma residencial",
+      "unidade_de_medida": "R$",
+      "denominador": "família atendida"
+    },
+    {
+      "claim": "Segundo informação verbal registrada pela autora, o valor máximo por reforma no programa do Distrito Federal já havia sido atualizado para cerca de R$ 25.000,00.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0362",
+      "pagina": 139,
+      "valor": "25.000,00",
+      "variavel": "valor máximo atualizado por reforma residencial (informação verbal)",
+      "unidade_de_medida": "R$",
+      "denominador": "família atendida"
+    },
+    {
+      "claim": "De 2015 a junho de 2019, o programa de melhorias habitacionais do Distrito Federal realizou 460 projetos executivos, concluiu 230 reformas e beneficiou 2.300 pessoas.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0363",
+      "pagina": 140,
+      "valor": "460",
+      "variavel": "projetos executivos realizados pelo programa de melhorias habitacionais",
+      "unidade_de_medida": "projetos executivos",
+      "denominador": "período 2015-junho de 2019"
+    },
+    {
+      "claim": "Em 2017, o Programa Ações Urbanas do Distrito Federal registrou 39 ações urbanas e 3.782 famílias beneficiadas.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0367",
+      "pagina": 141,
+      "valor": "3.782",
+      "variavel": "famílias beneficiadas pelas ações urbanas",
+      "unidade_de_medida": "famílias",
+      "denominador": "ações urbanas de 2017"
+    },
+    {
+      "claim": "A Lei Federal 11.888/2008 completou 12 anos sem regulamentação, o que a autora associa a desinteresse político pelo tema.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0379",
+      "pagina": 146,
+      "valor": "12",
+      "variavel": "tempo decorrido sem regulamentação da Lei Federal 11.888",
+      "unidade_de_medida": "anos",
+      "denominador": "período desde a promulgação"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A pesquisa combinou revisão bibliográfica, análise de legislações, entrevistas com atores relevantes e observações de campo junto a moradoras de periferias urbanas.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0039",
+      "pagina": 23
+    },
+    {
+      "claim": "A Lei Federal 11.888/2008 garantiu assistência técnica pública e gratuita às famílias de baixa renda, mas até o fim da pesquisa seguia sem regulamentação própria que orientasse sua aplicação nacional.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0130",
+      "pagina": 53
+    },
+    {
+      "claim": "No caso de Joana, assessorada pelo Arquitetura na Periferia, a insistência em cobrir todo o lote com laje só foi compreendida quando ela revelou que o ex-marido pulava o muro para agredi-la: proteger-se da violência doméstica era a prioridade, não a iluminação.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0138",
+      "pagina": 55
+    },
+    {
+      "claim": "A autora declara preferir o termo “assessoria técnica”, mas conclui que as diferenças entre práticas não residem no nome adotado e sim na combinação entre a estrutura da política e o método de trabalho.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0153",
+      "pagina": 60
+    },
+    {
+      "claim": "O Esquema de Avaliação proposto sistematiza nove aspectos que diferenciam políticas e práticas, organizados numa gradação entre heteronomia (regras impostas de fora) e autonomia (regras construídas pelos próprios grupos).",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0155",
+      "pagina": 61
+    },
+    {
+      "claim": "A autora reconhece que práticas heterônomas pontuais — laudos, Anotação de Responsabilidade Técnica, desenhos para regularização — são necessárias e não devem ser simplesmente desqualificadas.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0155",
+      "pagina": 61
+    },
+    {
+      "claim": "A experiência do FUNAPS Comunitário mostrou que a ação política se esvazia quando vira programa: as rotinas administrativas do Estado são, por princípio, antagônicas às práticas autogestionárias.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0227",
+      "pagina": 90
+    },
+    {
+      "claim": "Em Ipatinga, a autogestão ocorreu apenas na execução das obras: os projetos vinham prontos da prefeitura e eram, no máximo, ajustados pela diretoria da associação.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0235",
+      "pagina": 93
+    },
+    {
+      "claim": "Em Belo Horizonte, a autogestão habitacional partiu de um grupo da administração pública, e não de reivindicação dos movimentos sociais como em São Paulo, o que gerou desconfiança de técnicos e da população.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0248",
+      "pagina": 99
+    },
+    {
+      "claim": "Os relatos das lideranças ouvidas no Rolezinho da Autogestão, embora não representem todos os moradores, indicam vínculo duradouro com o processo, taxa quase nula de evasão após mais de 20 anos e coesão de vizinhança.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0250",
+      "pagina": 100
+    },
+    {
+      "claim": "Bastos (2007) classificou os processos de autogestão que analisou como pseudoparticipação, pois ofereciam apenas os degraus de informação e consulta aos futuros moradores.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0257",
+      "pagina": 102
+    },
+    {
+      "claim": "Souza (2007) concluiu que a participação dos moradores no planejamento de conjuntos do Crédito Solidário foi “marginal” e não alcançou as questões centrais da produção.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0260",
+      "pagina": 103
+    },
+    {
+      "claim": "A autora estende a crítica de Chico de Oliveira a todo mutirão ou autoconstrução, mas localiza o ponto mais forte dessa crítica na institucionalização da prática por políticas públicas de viés socialista.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0274",
+      "pagina": 110
+    },
+    {
+      "claim": "A autora propõe relativizar o mutirão: ele deve ser opcional, acordado coletivamente e organizado em escala não abusiva, funcionando como complemento às empreitadas e às frentes de trabalho remuneradas.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0287",
+      "pagina": 113
+    },
+    {
+      "claim": "As leis municipais de ATHIS analisadas tratam os cidadãos como beneficiários passivos, que não participam da produção do espaço, e colocam o profissional como único detentor do conhecimento que resolve o problema habitacional.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0371",
+      "pagina": 143
+    },
+    {
+      "claim": "Exigir documento de posse ou propriedade para acessar a ATHIS é incoerente, porque a própria assistência técnica inclui a regularização fundiária que produziria esse documento, e o critério barra justamente quem mais precisa.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0377",
+      "pagina": 144
+    },
+    {
+      "claim": "O fato de as políticas de ATHIS não estarem atreladas à execução das obras ajuda a explicar o avanço dos negócios sociais de reforma, que entregam a obra pronta em uma única empreitada.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0389",
+      "pagina": 148
+    },
+    {
+      "claim": "Uma moradora da ocupação Dandara recusou o projeto que recebeu de um arquiteto com a frase “ficou muito bom, mas não era pra mim”, ilustrando como projetos prescritivos podem ser inúteis apesar da qualidade técnica.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0392",
+      "pagina": 149
+    },
+    {
+      "claim": "A Resolução nº LII do Conselho Municipal de Habitação de Belo Horizonte (2018) diferenciou assistência técnica — que enquadra demandas em critérios pré-definidos — de assessoria técnica, voltada a propiciar autonomia na tomada de decisão.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0404",
+      "pagina": 153
+    },
+    {
+      "claim": "Na Câmara Técnica de regulamentação da ATHIS em Belo Horizonte, a equipe da Urbel resistiu à priorização da autogestão e aos escritórios descentralizados, alegando dificuldades financeiras e operacionais, e manteve o PEAR como referência central.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0476",
+      "pagina": 178
+    },
+    {
+      "claim": "A conclusão central é que ganhos de autonomia dependem de fatores combinados — conjuntura política, estrutura da política e método de trabalho —, e não de qualquer autogestão em si, já que o aparelho estatal é estruturalmente heterônomo.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0480",
+      "pagina": 181
+    },
+    {
+      "claim": "A própria autora reconhece que o Esquema de Avaliação é uma proposta inicial, que pode ganhar mais aspectos e descrições mais finas para reduzir a subjetividade das marcações.",
+      "unidade_id": "borel-2020-assessoria-tecnica:u0491",
+      "pagina": 185
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "O Esquema de Avaliação é uma proposta inicial, com três caracterizações por aspecto e gradações intermediárias por aproximação, e não retrata todas as nuances e variações contextuais (u0175, u0491).",
+    "Burocracia, financiamento e critérios de elegibilidade ficaram fora do Esquema de Avaliação por não se enquadrarem na gradação heteronomia/autonomia (u0176).",
+    "O resgate histórico não se aprofunda em cada caso: extrai de estudos já realizados os aspectos considerados relevantes (u0189).",
+    "Os negócios sociais de reforma para baixa renda não foram objeto de estudo, apenas permearam a análise (u0028).",
+    "Faltam dados públicos de monitoramento sobre a prestação do serviço técnico; a análise se apoia em pesquisas acadêmicas e na memória dos profissionais (u0317).",
+    "Os relatos das lideranças no Rolezinho da Autogestão não representam a totalidade dos moradores (u0250).",
+    "A pesquisa foi feita em paralelo e com participação da autora no Coletivo Habite a Política e na Câmara Técnica de regulamentação, o que a obra declara explicitamente (u0419, u0477)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que a Lei Federal 11.888/2008 está regulamentada: a obra sustenta o contrário, que seguia sem regulamentação própria após 12 anos (u0130, u0379).",
+    "Não se pode generalizar os resultados dos casos emblemáticos (São Paulo, Ipatinga, Belo Horizonte) para o conjunto do país: a obra os trata como ganhos pontuais, dependentes de conjuntura política e vontade de governo (u0313, u0390).",
+    "Não se pode somar as 1.231 e as 1.356 unidades habitacionais de Belo Horizonte como produção nacional ou como total do Minha Casa Minha Vida: são dois programas municipais distintos, em duas fases (u0250, u0255).",
+    "Não se pode apresentar o Programa Municipal de Assistência e Assessoria Técnica (PMAAT) como política existente: é exercício propositivo da autora, não implementado (u0400, u0474).",
+    "Não se pode ler o dado de 85% de habitações sem suporte profissional como medição de 2020 nem como série histórica: é uma pesquisa de opinião do CAU/Datafolha de 2015, citada pela obra (u0080).",
+    "Não se pode dizer que a autogestão institucionalizada garante autonomia por si: a obra mostra casos em que ela se aproximou da produção heterônoma (u0313, u0484).",
+    "Não se pode tratar “assistência técnica” e “assessoria técnica” como termos com definição consensual no campo: a obra documenta a disputa e recusa resolver a questão pelo vocabulário (u0151, u0153).",
+    "Não se pode atribuir ao CAU uma posição crítica aos negócios sociais: a obra registra o apoio do Conselho a essas práticas e cita o grupo Vivenda como referência do CAU em seminários (u0028, u0150)."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "É uma dissertação diretamente sobre ATHIS e assessoria técnica: reconstrói a trajetória das políticas federais e municipais, compara métodos de trabalho e propõe instrumento de avaliação e programa municipal. Entra no acervo como referência conceitual e analítica central, não como estudo de caso de provisão habitacional."
+  }
+}

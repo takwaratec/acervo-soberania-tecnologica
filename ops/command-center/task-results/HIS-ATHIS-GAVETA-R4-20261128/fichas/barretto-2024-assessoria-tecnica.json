@@ -1,0 +1,391 @@
+{
+  "obra": "barretto-2024-assessoria-tecnica",
+  "titulo": "Cidade Canteiro: Autoconstrução, Mutirão e Assessoria Técnica em Fortaleza",
+  "autoria": "Barretto, Vinícius Saraiva",
+  "ano": 2024,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-Graduação em Arquitetura, Urbanismo e Design (PPGAU), Universidade Federal do Ceará (UFC)",
+  "doi_ou_url": null,
+  "tese": "A produção habitacional por mutirão em Fortaleza nos anos 1990 combinou assessoria técnica militante e autoconstrução institucionalizada, e a diferença entre esses arranjos — não o rótulo de 'mutirão' — é o que explica a qualidade urbana e a organização comunitária dos conjuntos resultantes.",
+  "objetivo": "Compreender a produção do espaço urbano de Fortaleza com a participação da assessoria técnica, resgatando a história dos mutirões habitacionais dos anos 1990 e examinando dois casos com arranjos de produção distintos.",
+  "metodo": "Pesquisa qualitativa com revisão bibliográfica, levantamento e leitura de documentos projetuais e relatórios técnicos, entrevistas semiestruturadas com ex-técnicos da COHAB, do Cearah Periferia e da Cáritas e com moradores, visitas de campo e dois estudos de caso estruturados em três eixos: pré-canteiro, canteiro e conjunto-canteiro (pós-ocupação).",
+  "corpus_da_obra": "Dois estudos de caso em Fortaleza: o Mutirão São Pedro (Conjunto São Pedro, produção estatal via COHAB com recursos próprios e federais) e o Mutirão do Bom Sucesso (Conjunto Santa Edwiges, produzido por ONGs — Cáritas, CPDDH e Cearah Periferia — com recursos internacionais). Inclui entrevistas com técnicos e moradores, relatórios da Cáritas, documentos da COHAB e levantamentos de tipologias de casas ampliadas.",
+  "achados_quantitativos": [
+    {
+      "claim": "Em Fortaleza, o Programa Minha Casa Minha Vida (PMCMV) Faixa 1 e a modalidade Entidades entregaram 22.248 unidades habitacionais entre 2015 e 2020.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0024",
+      "pagina": 22,
+      "valor": "22.248",
+      "variavel": "unidades habitacionais entregues",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "produção do período 2015-2020"
+    },
+    {
+      "claim": "Entre 2009 e junho de 2019, 340 denúncias de remoção ou ameaça de remoção em Fortaleza somaram 51.292 famílias afetadas.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0024",
+      "pagina": 22,
+      "valor": "51.292",
+      "variavel": "famílias afetadas por denúncias de remoção",
+      "unidade_de_medida": "famílias",
+      "denominador": "340 denúncias"
+    },
+    {
+      "claim": "O déficit habitacional brasileiro era de aproximadamente 5,8 milhões de domicílios no ano-base 2019, dos quais 5 milhões no meio urbano.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0025",
+      "pagina": 23,
+      "valor": "5,8 milhões",
+      "variavel": "déficit habitacional total",
+      "unidade_de_medida": "domicílios (milhões)",
+      "denominador": "Brasil, ano-base 2019"
+    },
+    {
+      "claim": "Em 1995 o déficit habitacional brasileiro era de 5,6 milhões de domicílios, dos quais 4 milhões no meio urbano.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0024",
+      "pagina": 22,
+      "valor": "5,6 milhões",
+      "variavel": "déficit habitacional total",
+      "unidade_de_medida": "domicílios (milhões)",
+      "denominador": "Brasil, 1995"
+    },
+    {
+      "claim": "A ocupação La Victoria, em Santiago do Chile, foi organizada na década de 1950 para moradia de 1.200 famílias que autoconstruíram a comunidade.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0080",
+      "pagina": 49,
+      "valor": "1.200",
+      "variavel": "famílias na ocupação",
+      "unidade_de_medida": "famílias",
+      "denominador": "ocupação La Victoria"
+    },
+    {
+      "claim": "Entre 2005 e 2018, a autoconstrução representou 34% do total de moradias produzidas em Bogotá, praticamente a mesma quantidade da produção privada.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0090",
+      "pagina": 52,
+      "valor": "34%",
+      "variavel": "participação da autoconstrução no total de moradias",
+      "unidade_de_medida": "%",
+      "denominador": "total de moradias produzidas em Bogotá, 2005-2018"
+    },
+    {
+      "claim": "No Brasil, 82% das construções nas cidades ocorrem sem nenhum acompanhamento de arquiteto ou engenheiro, segundo o CAU/BR (2022).",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0090",
+      "pagina": 52,
+      "valor": "82%",
+      "variavel": "construções sem acompanhamento técnico",
+      "unidade_de_medida": "%",
+      "denominador": "construções nas cidades brasileiras"
+    },
+    {
+      "claim": "Cerca de 77% das unidades produzidas, ampliadas ou reformadas no Brasil ocorrem por autoconstrução, e 84% dos materiais de construção são vendidos a pessoas físicas.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0090",
+      "pagina": 52,
+      "valor": "77%",
+      "variavel": "unidades produzidas, ampliadas ou reformadas por autoconstrução",
+      "unidade_de_medida": "%",
+      "denominador": "unidades produzidas, ampliadas ou reformadas no Brasil"
+    },
+    {
+      "claim": "A taxa de informalidade da força de trabalho no Brasil é de cerca de 39%, contra 51,8% no Nordeste e 54% no Ceará.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0091",
+      "pagina": 53,
+      "valor": "39%",
+      "variavel": "taxa de informalidade da força de trabalho",
+      "unidade_de_medida": "%",
+      "denominador": "força de trabalho brasileira (PNAD 2015-2023)"
+    },
+    {
+      "claim": "Em 1976, o sindicato dos arquitetos reivindicava atenção aos 70% da população da época que não tinha acesso a serviços de arquitetura, as famílias de baixa renda.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0139",
+      "pagina": 74,
+      "valor": "70%",
+      "variavel": "população sem acesso a serviços de arquitetos",
+      "unidade_de_medida": "%",
+      "denominador": "população brasileira da época"
+    },
+    {
+      "claim": "A partir de 2017, o Conselho de Arquitetura e Urbanismo (CAU) passou a exigir que no mínimo 2% de sua receita fosse dedicado a práticas de assistência técnica.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0156",
+      "pagina": 82,
+      "valor": "2%",
+      "variavel": "receita do CAU destinada à assistência técnica",
+      "unidade_de_medida": "% da receita do CAU",
+      "denominador": "receita total do CAU"
+    },
+    {
+      "claim": "O Programa de Financiamento de Lotes Urbanizados (PROFILURB), criado em 1975, produziu 42.904 lotes em todo o país.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0183",
+      "pagina": 93,
+      "valor": "42.904",
+      "variavel": "lotes urbanizados produzidos",
+      "unidade_de_medida": "lotes",
+      "denominador": "território nacional"
+    },
+    {
+      "claim": "O levantamento da Fundação PROAFA (Programa de Atendimento às Favelas da Região Metropolitana de Fortaleza) identificou cerca de 254 áreas de favela na cidade em 1985, concentrando 26% da população.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0200",
+      "pagina": 102,
+      "valor": "254",
+      "variavel": "áreas de favela identificadas",
+      "unidade_de_medida": "áreas",
+      "denominador": "Fortaleza, 1985"
+    },
+    {
+      "claim": "O censo de aglomerados subnormais da COHAB-CE (Companhia de Habitação do Ceará) mapeou 355 favelas em Fortaleza em 1990.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0201",
+      "pagina": 103,
+      "valor": "355",
+      "variavel": "favelas mapeadas",
+      "unidade_de_medida": "favelas",
+      "denominador": "Fortaleza, 1990"
+    },
+    {
+      "claim": "O Plano Local de Habitação de Interesse Social (PLHIS) de 2012 totalizou 843 assentamentos precários em Fortaleza, concentrando 41% da população da cidade.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0203",
+      "pagina": 103,
+      "valor": "843",
+      "variavel": "assentamentos precários",
+      "unidade_de_medida": "assentamentos",
+      "denominador": "Fortaleza, PLHIS 2012"
+    },
+    {
+      "claim": "O Conjunto Tancredo Neves realocou 2.156 famílias da comunidade do Lagamar, em quatro etapas, nas intervenções de 1981 a 1983.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0223",
+      "pagina": 112,
+      "valor": "2.156",
+      "variavel": "famílias realocadas",
+      "unidade_de_medida": "famílias",
+      "denominador": "Conjunto Tancredo Neves"
+    },
+    {
+      "claim": "Em 1987, auge das ocupações urbanas em Fortaleza, foram ocupados quase 14 mil lotes, com 60 mil pessoas envolvidas e 62,5% das ocupações em terrenos públicos.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0229",
+      "pagina": 115,
+      "valor": "14 mil",
+      "variavel": "lotes ocupados",
+      "unidade_de_medida": "lotes",
+      "denominador": "ocupações urbanas de Fortaleza em 1987"
+    },
+    {
+      "claim": "O Programa Nacional de Mutirões Habitacionais (PNMH) produziu cerca de 2.627 unidades habitacionais em Fortaleza, 82% delas pelo Governo do Estado.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0243",
+      "pagina": 122,
+      "valor": "2.627",
+      "variavel": "unidades habitacionais produzidas",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "PNMH em Fortaleza, 1987-1991"
+    },
+    {
+      "claim": "O Promoradia aprovou 21 projetos em Fortaleza que resultaram em 3.550 unidades habitacionais construídas.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0267",
+      "pagina": 132,
+      "valor": "3.550",
+      "variavel": "unidades habitacionais construídas",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "21 projetos aprovados em Fortaleza"
+    },
+    {
+      "claim": "Apesar de o Promoradia prever a construção de 15.000 moradias no Ceará, dados da COHAB indicam que foram produzidas apenas 1.701 unidades em sete mutirões.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0274",
+      "pagina": 134,
+      "valor": "1.701",
+      "variavel": "unidades efetivamente produzidas",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "sete mutirões executados"
+    },
+    {
+      "claim": "Cerca de 90,78% dos mutirões habitacionais identificados em Fortaleza estão hoje inseridos em assentamentos precários mapeados pelo PLHIS 2012.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0291",
+      "pagina": 147,
+      "valor": "90,78%",
+      "variavel": "mutirões inseridos em assentamentos precários",
+      "unidade_de_medida": "%",
+      "denominador": "mutirões identificados no levantamento"
+    },
+    {
+      "claim": "A obra de urbanização do Morro do Teixeira previa beneficiar cerca de 1.800 famílias, das quais 835 viviam na encosta e 352 foram removidas.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0336",
+      "pagina": 171,
+      "valor": "1.800",
+      "variavel": "famílias beneficiadas pela urbanização",
+      "unidade_de_medida": "famílias",
+      "denominador": "projeto de urbanização do Morro do Teixeira"
+    },
+    {
+      "claim": "O projeto do Mutirão São Pedro previu 818 lotes unifamiliares, quantidade superior à demanda gerada pela urbanização do morro.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0338",
+      "pagina": 172,
+      "valor": "818",
+      "variavel": "lotes unifamiliares previstos",
+      "unidade_de_medida": "lotes",
+      "denominador": "projeto do Conjunto São Pedro, 1993"
+    },
+    {
+      "claim": "O Mutirão do Bom Sucesso, que pretendia inicialmente abranger 1.000 famílias, construiu 228 unidades habitacionais em terreno ao lado das moradias antigas.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0415",
+      "pagina": 203,
+      "valor": "228",
+      "variavel": "unidades habitacionais construídas",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "projeto do Bom Sucesso"
+    },
+    {
+      "claim": "No Mutirão do Bom Sucesso, o custo total por família foi de R$ 8.000 na época, contra R$ 16.000 a R$ 20.000 por família no Programa Habitar Brasil BID.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0461",
+      "pagina": 223,
+      "valor": "8.000",
+      "variavel": "custo total do projeto por família",
+      "unidade_de_medida": "reais por família",
+      "denominador": "custo por família do projeto"
+    },
+    {
+      "claim": "No Mutirão do Bom Sucesso, as casas eram finalizadas entre 8 e 12 meses, enquanto a etapa coletiva do canteiro durava no máximo 3 meses.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0466",
+      "pagina": 224,
+      "valor": "8 e 12",
+      "variavel": "duração da construção das casas",
+      "unidade_de_medida": "meses",
+      "denominador": "casas do conjunto"
+    },
+    {
+      "claim": "No Conjunto Santa Edwiges (Mutirão do Bom Sucesso), a unidade embrião ocupava pouco mais de 35% do lote, deixando corredor lateral e fundo de 8,70 metros.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0485",
+      "pagina": 229,
+      "valor": "35%",
+      "variavel": "área do lote ocupada pela unidade embrião",
+      "unidade_de_medida": "%",
+      "denominador": "área do lote"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A obra parte da constatação de que as cidades brasileiras são majoritariamente autoconstruídas e de que Fortaleza foi palco de diversas práticas de mutirão habitacional nas últimas décadas do século XX.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0010",
+      "pagina": 13
+    },
+    {
+      "claim": "O objetivo principal declarado é compreender a produção do espaço urbano com a participação da assessoria técnica, com recorte na cidade de Fortaleza.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0022",
+      "pagina": 21
+    },
+    {
+      "claim": "A obra sustenta que, diante da insuficiência das políticas habitacionais, restam às famílias pobres a ocupação de terras e a autoconstrução, e que a presença de assessorias técnicas politizadas é condição para reduzir as dificuldades desses territórios.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0028",
+      "pagina": 23
+    },
+    {
+      "claim": "O Estado incorporou o discurso do mutirão nos anos 1990 ao mesmo tempo em que se retirava de responsabilidades na provisão habitacional; a obra distingue o mutirão autogerido da autoconstrução imposta às famílias.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0032",
+      "pagina": 25
+    },
+    {
+      "claim": "A pesquisa combinou fontes secundárias (relatórios técnicos, documentos de assessorias e da Prefeitura) com entrevistas semiestruturadas com técnicos, pesquisadores e moradores, e a quantidade de entrevistas dependeu da disponibilidade e mobilização das famílias.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0043",
+      "pagina": 30
+    },
+    {
+      "claim": "A prática do mutirão não nasce com os mutirões habitacionais institucionalizados: vem de relações coletivas de produção no campo, como a 'gauchada' uruguaia, depois transposta para a construção de moradias.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0129",
+      "pagina": 69
+    },
+    {
+      "claim": "A experiência do Mutirão 50, iniciada em 1988 pela Prefeitura de Fortaleza com o GRET (Grupo de Pesquisa e Troca Tecnológica), foi a semente da assessoria técnica Cearah Periferia, criada em 1991.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0146",
+      "pagina": 76
+    },
+    {
+      "claim": "A obra registra uma nova matriz de atuação: a Assessoria Técnica em Situação de Conflito, voltada a ocupações urbanas e ameaças de remoção, formulada por Santo Amore (2022).",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0158",
+      "pagina": 83
+    },
+    {
+      "claim": "A Fundação PROAFA é identificada como semente de uma prática política militante na produção de moradias em Fortaleza, com metodologias de trabalho social e participação dos moradores.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0226",
+      "pagina": 113
+    },
+    {
+      "claim": "Nos mutirões de Fortaleza a obra identifica deturpações da ideia de mutirão: falta de participação coletiva na negociação e no projeto, imposição da autoconstrução individualizada e acompanhamento técnico restrito à apresentação de projetos e fiscalização.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0302",
+      "pagina": 152
+    },
+    {
+      "claim": "Lopes e Rizek (2006), citados pela obra, afirmam que as possibilidades de gestão autônoma da produção se esvairiam em um 'mar de mutirões' que escondia a precariedade material das soluções habitacionais.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0312",
+      "pagina": 156
+    },
+    {
+      "claim": "A obra distingue autoconstrução pura de autoconstrução híbrida: esta última conta com apoio ou controle técnico e financeiro de outros agentes, dentro ou fora do Estado, e é o que a obra chama de autoconstrução institucionalizada.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0315",
+      "pagina": 158
+    },
+    {
+      "claim": "No Conjunto São Pedro, o que deveria ser mutirão de ajuda mútua ocorreu como autoconstrução individualizada de uma casa padrão por família, com sobrecarga das mulheres e contratação de pedreiros.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0363",
+      "pagina": 182
+    },
+    {
+      "claim": "O Conjunto São Pedro teve três formas de produção: casas prontas ou por finalizar construídas pelo Estado com empresa, o mutirão que se materializou em autoconstrução institucionalizada e a autoconstrução nos espaços remanescentes.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0369",
+      "pagina": 184
+    },
+    {
+      "claim": "No Mutirão do Bom Sucesso, as casas eram construídas coletivamente até a sétima fiada de tijolo e depois sorteadas para cada família terminar, com supervisão constante de mestre de obras, engenheiro, arquiteto e trabalho social.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0448",
+      "pagina": 217
+    },
+    {
+      "claim": "O Mutirão do Bom Sucesso contou majoritariamente com a participação das mulheres das famílias, e a questão de gênero assumiu destaque no processo e nos cursos realizados.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0462",
+      "pagina": 223
+    },
+    {
+      "claim": "A obra avalia que o Bom Sucesso viabilizou um projeto pioneiro de intervenção em área de risco, mas reconhece que as famílias enfrentaram sobretrabalho, obras noturnas e gastos com pedreiros.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0478",
+      "pagina": 227
+    },
+    {
+      "claim": "A ausência da Prefeitura após as obras de infraestrutura, a não continuidade de programas e a infiltração de forças políticas locais são apontadas como fatores do desmonte da organização comunitária do Bom Sucesso.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0509",
+      "pagina": 242
+    },
+    {
+      "claim": "Nos dois estudos de caso, a obra conclui que o poder público se fez presente de forma superficial ou com atuação reduzida na garantia do direito à moradia.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0514",
+      "pagina": 244
+    },
+    {
+      "claim": "Conjuntos habitacionais produzidos por autoconstrução institucionalizada funcionam como atratores da autoconstrução e da formação de territórios populares quando são abandonados pelo Estado após a entrega.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0546",
+      "pagina": 259
+    },
+    {
+      "claim": "A obra conclui que o mutirão habitacional autogerido, trinta anos depois das experiências estudadas, só é possível em contextos muito específicos, com alto nível de organização comunitária e integração entre os agentes.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0551",
+      "pagina": 261
+    },
+    {
+      "claim": "A obra propõe reconhecer a autoconstrução como modo de fazer cidade, e não como exceção, sem romantizá-la, em uma prática dialética entre o possível, o necessário e o ideal.",
+      "unidade_id": "barretto-2024-assessoria-tecnica:u0560",
+      "pagina": 264
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A atualização do levantamento dos mutirões foi feita apenas com as informações disponíveis, podendo ainda haver casos não identificados (u0290, p.146).",
+    "A pesquisa se restringe a um período específico — os anos 1990 — e a dois estudos de caso, não pretendendo esgotar o universo de mutirões de Fortaleza (u0561, p.264).",
+    "A quantidade de entrevistas dependeu da disponibilidade e da mobilização das famílias, não de uma amostra desenhada (u0043, p.30).",
+    "Os dados de déficit habitacional usados vão até 2019 e não refletem a realidade posterior às crises e à pandemia de COVID-19 (u0025, p.23).",
+    "A obra reconhece a pouca discussão sobre o tema na época estudada e a inserção dos agentes em um contexto de escassez de recursos e precariedades extremas (u0518, p.245)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Generalizar os números de Fortaleza para o Brasil: os 843 assentamentos precários, os 90,78% de mutirões em assentamentos precários e os quantitativos de unidades são levantamentos locais.",
+    "Afirmar que o Mutirão São Pedro foi um mutirão autogerido coletivo: a obra mostra que ele se materializou como autoconstrução individualizada, com pouca incidência do Estado no canteiro.",
+    "Afirmar que o Mutirão do Bom Sucesso manteve autogestão em todas as etapas: a partir da sétima fiada as casas eram sorteadas e terminadas por autoconstrução familiar, ainda que com material e supervisão.",
+    "Apresentar a economia de custos do Bom Sucesso (R$ 8.000 por família) como regra geral da assessoria técnica: é o custo de um projeto específico, comparado a estimativas do Habitar Brasil BID na mesma época.",
+    "Tratar o déficit de 5,8 milhões de domicílios como cifra atual: o dado tem ano-base 2019 e a própria obra alerta que não incorpora os efeitos posteriores, inclusive da pandemia.",
+    "Atribuir o desempenho pós-ocupação exclusivamente à presença da assessoria técnica: são dois casos, com agentes, financiadores e graus de atuação estatal distintos, sem grupo de comparação.",
+    "Dizer que a obra avalia o PMCMV ou o MCMV-Entidades em profundidade: esses programas aparecem por dados secundários e como contraponto, não como objeto de estudo.",
+    "Sustentar que os mutirões de Fortaleza formaram um 'mar de mutirões' autogerido: a obra usa a expressão de Lopes e Rizek (2006) justamente para criticar a distância entre o rótulo e a prática."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "A obra é central para ATHIS: examina a trajetória da assessoria técnica em habitação de interesse social em Fortaleza, seus arranjos com o Estado, ONGs e movimentos, e os efeitos do acompanhamento técnico em mutirões e na pós-ocupação. Dialoga com HIS e urbanização de favelas, sem tratar de ATER (extensão rural)."
+  }
+}

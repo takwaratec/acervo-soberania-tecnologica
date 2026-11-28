@@ -1,0 +1,432 @@
+{
+ "obra": "freitas-2022-assistencia-tecnica",
+ "titulo": "Assistência Técnica em Arquitetura e Urbanismo na Habitação Rural: o caso do PNHR em Rancho Queimado/SC",
+ "autoria": "Freitas, Sueme",
+ "ano": 2022,
+ "tipo": "dissertação",
+ "veiculo": "Programa de Pós-Graduação em Arquitetura e Urbanismo (PósARQ), Universidade Federal de Santa Catarina (UFSC), Florianópolis",
+ "doi_ou_url": null,
+ "tese": "A assistência técnica gratuita em arquitetura e urbanismo (ATHIS) existiu de fato na habitação rural do PNHR em Rancho Queimado/SC, mas com escopo maior e recursos muito menores do que o trabalho exigia: o programa só a reconhece e paga na etapa de obra, com valores rebaixados frente ao programa urbano equivalente.",
+ "objetivo": "Analisar o exercício da assistência técnica gratuita em arquitetura e urbanismo para habitação de interesse social em áreas rurais, a partir da experiência de uma entidade habitacional (Habitarq) com agricultores familiares de Rancho Queimado/SC, financiada pelo Programa Nacional de Habitação Rural (PNHR, integrante do Minha Casa Minha Vida), entre 2013 e 2016.",
+ "metodo": "Pesquisa qualitativa e exploratória, com estudo de caso descritivo. Combinou revisão bibliográfica e pesquisa documental (1.542 arquivos cedidos pela entidade: contratos, cadastros, projetos, relatórios do trabalho social) com pesquisa de campo em 2018-2020: entrevistas abertas e semiestruturadas com 22 participantes do programa (18 famílias agricultoras, um agricultor que atuou como operário, dirigentes da entidade e o arquiteto responsável), observação direta e registro fotográfico das casas já construídas. Os dados foram triangulados e confrontados com a literatura; a autora declara que a pesquisa não tem cunho quantitativo, usando tabelas e percentuais apenas como apoio.",
+ "corpus_da_obra": "Quatro contratos do PNHR executados pela Habitarq em Rancho Queimado/SC entre 2013 e 2016 (77 unidades habitacionais, além de 18 unidades anteriores sob proponente municipal), em um município com 95 unidades do programa; 19 famílias agricultoras entrevistadas e cerca de 30 propriedades visitadas; documentos da entidade, da Caixa Econômica Federal e da prefeitura; dados secundários da Fundação João Pinheiro, IBGE, CAU/BR e SNIS.",
+ "achados_quantitativos": [
+  {
+   "claim": "Em 2019 o déficit habitacional brasileiro superava 5,8 milhões de moradias (Fundação João Pinheiro).",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0024",
+   "pagina": 21,
+   "valor": "5,8",
+   "variavel": "déficit habitacional nacional",
+   "unidade_de_medida": "milhões de moradias",
+   "denominador": null
+  },
+  {
+   "claim": "O índice de inadequação habitacional apontava mais de 24,8 milhões de habitações, superando o déficit em todas as regiões — mas só é medido em áreas urbanas, o que subestima a situação.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0026",
+   "pagina": 21,
+   "valor": "24,8",
+   "variavel": "habitações inadequadas no Brasil",
+   "unidade_de_medida": "milhões de habitações",
+   "denominador": null
+  },
+  {
+   "claim": "Segundo a Fundação João Pinheiro (2019), 87,6% do déficit habitacional estava em famílias com renda de até 3 salários mínimos e 42,4% das habitações precárias estavam em áreas rurais.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0138",
+   "pagina": 62,
+   "valor": "87,6%",
+   "variavel": "déficit concentrado em famílias de até 3 salários mínimos",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "O déficit habitacional rural brasileiro era de 823.377 habitações em 2019, das quais 76,39% correspondiam a habitações precárias (Fundação João Pinheiro).",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0140",
+   "pagina": 63,
+   "valor": "823.377",
+   "variavel": "déficit habitacional rural",
+   "unidade_de_medida": "habitações",
+   "denominador": null
+  },
+  {
+   "claim": "Em Santa Catarina o déficit habitacional rural era de 11.247 unidades habitacionais em 2019, com 70,49% de habitações precárias.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0142",
+   "pagina": 63,
+   "valor": "11.247",
+   "variavel": "déficit habitacional rural em Santa Catarina",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null
+  },
+  {
+   "claim": "Entre 2009 e 2018 o PNHR contratou 215,7mil unidades habitacionais e concluiu 162,9 mil, distribuídas em 2.700 municípios.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0232",
+   "pagina": 95,
+   "valor": "215,7mil",
+   "variavel": "unidades contratadas pelo PNHR",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null
+  },
+  {
+   "claim": "Apenas 15% dos brasileiros que construíram ou reformaram contrataram arquiteto e/ou engenheiro (pesquisa CAU/BR com o Datafolha).",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0249",
+   "pagina": 100,
+   "valor": "15%",
+   "variavel": "brasileiros que contrataram serviço técnico",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "Até 2021 somente 23 cidades brasileiras (9 delas capitais) tinham lei municipal de ATHIS, o que corresponde a 0,4% do território nacional.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0297",
+   "pagina": 112,
+   "valor": "23",
+   "variavel": "cidades com lei municipal de ATHIS",
+   "unidade_de_medida": "cidades",
+   "denominador": null
+  },
+  {
+   "claim": "Apenas 29,05% da população de Rancho Queimado tinha acesso a esgotamento sanitário (SNIS 2019), contra 40,01% em Santa Catarina e 65,87% no país.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0376",
+   "pagina": 142,
+   "valor": "29,05%",
+   "variavel": "população com acesso a esgotamento sanitário",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "Em Rancho Queimado foram registradas 95 unidades habitacionais construídas pelo PNHR até 2016.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0393",
+   "pagina": 148,
+   "valor": "95",
+   "variavel": "unidades do PNHR no município",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null
+  },
+  {
+   "claim": "Essas 77 unidades equivaliam a 30,43% do total contratado na região; no auge (2012-2013) a entidade contratou 253 unidades do Grupo 1 em 11 contratos.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0412",
+   "pagina": 156,
+   "valor": "30,43%",
+   "variavel": "participação da Habitarq nas unidades contratadas na região",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "Das 353 propriedades agropecuárias do município, 95 foram atendidas pelo PNHR; a pesquisa entrevistou 19 famílias.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0415",
+   "pagina": 158,
+   "valor": "95",
+   "variavel": "estabelecimentos agropecuários atendidos pelo PNHR",
+   "unidade_de_medida": "estabelecimentos",
+   "denominador": null
+  },
+  {
+   "claim": "A entidade Habitarq construiu 77 unidades habitacionais no município, em quatro contratos sucessivos.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0435",
+   "pagina": 166,
+   "valor": "77",
+   "variavel": "unidades habitacionais construídas pela Habitarq no município",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null
+  },
+  {
+   "claim": "Cada unidade tinha financiamento de R$ 28.500, sendo 96% subsidiado e 4% (R$ 1.140) de contrapartida da família.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0447",
+   "pagina": 170,
+   "valor": "28.500",
+   "variavel": "valor do financiamento por unidade",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "O recurso previsto para a assistência técnica era de R$ 800 por família, dividido em três partes iguais entre a entidade e o arquiteto.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0470",
+   "pagina": 179,
+   "valor": "800",
+   "variavel": "recursos de assistência técnica por família",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "O programa exigia 36 m² de área mínima, mas o projeto aprovado no caso tinha 49,76 m², cerca de 15 m² acima do mínimo normativo.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0473",
+   "pagina": 179,
+   "valor": "49,76",
+   "variavel": "área construída da casa aprovada",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "Os dois modelos de projeto tinham 49,43 m² e 49,76 m² de área construída.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0474",
+   "pagina": 180,
+   "valor": "49,43",
+   "variavel": "área construída do projeto inicial",
+   "unidade_de_medida": "m²",
+   "denominador": null
+  },
+  {
+   "claim": "Os materiais de construção consumiam 70% do valor do financiamento, cerca de R$ 20.000 por casa.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0492",
+   "pagina": 189,
+   "valor": "70%",
+   "variavel": "participação dos materiais no financiamento",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "A mão de obra era limitada pelo programa a 35% do valor financiado e, no arranjo da Habitarq, correspondia a R$ 7.500 por unidade.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0504",
+   "pagina": 193,
+   "valor": "35%",
+   "variavel": "limite do financiamento para mão de obra",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "Os quatro contratos da entidade tinham, respectivamente, 11, 11, 25 e 30 unidades habitacionais.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0509",
+   "pagina": 194,
+   "valor": "30",
+   "variavel": "unidades do quarto contrato",
+   "unidade_de_medida": "unidades habitacionais",
+   "denominador": null
+  },
+  {
+   "claim": "O prazo previsto de obra era de 4 meses, mas a média praticada foi de 7 meses, chegando a 1 ano quando faltava mão de obra.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0517",
+   "pagina": 196,
+   "valor": "7",
+   "variavel": "prazo médio real de execução da obra",
+   "unidade_de_medida": "meses",
+   "denominador": null
+  },
+  {
+   "claim": "As localidades de um mesmo grupo de obras ficavam, em média, a 25 km umas das outras, por estradas não pavimentadas.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0518",
+   "pagina": 196,
+   "valor": "25",
+   "variavel": "distância média entre localidades do mesmo grupo",
+   "unidade_de_medida": "km",
+   "denominador": null
+  },
+  {
+   "claim": "Para vistoriar as 11 obras do grupo 2 o arquiteto percorria 97,1 km em um único trajeto.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0549",
+   "pagina": 208,
+   "valor": "97,1",
+   "variavel": "distância percorrida para as vistorias do grupo 2",
+   "unidade_de_medida": "km",
+   "denominador": null
+  },
+  {
+   "claim": "O acompanhamento de obra previa, em média, 8 visitas técnicas por unidade habitacional.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0591",
+   "pagina": 225,
+   "valor": "8",
+   "variavel": "visitas técnicas por unidade habitacional",
+   "unidade_de_medida": "visitas",
+   "denominador": null
+  },
+  {
+   "claim": "O teto de custeio da Instrução Normativa 46/2009 do FNHIS só tornava a assistência técnica sustentável com o mínimo de 40 famílias atendidas por ação, inviabilizando o atendimento individual ou de grupos pequenos.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0602",
+   "pagina": 230,
+   "valor": "40",
+   "variavel": "famílias atendidas por ação para viabilizar o teto do FNHIS",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "A assistência técnica correspondia a cerca de 3% do valor total do contrato.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0611",
+   "pagina": 232,
+   "valor": "3%",
+   "variavel": "recursos destinados à assistência técnica",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "A remuneração do arquiteto correspondia a 2,10% do valor da unidade nos grupos 1 e 2 e a 1,99% nos grupos 3 e 4.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0614",
+   "pagina": 234,
+   "valor": "2,10%",
+   "variavel": "remuneração do arquiteto sobre o valor da unidade",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "Na prática, os recursos de trabalho social e de assistência técnica foram somados e divididos entre quatro profissionais, e os honorários do arquiteto caíram de R$ 600 para R$ 250 por casa, redução de 58,34%.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0614",
+   "pagina": 234,
+   "valor": "58,34%",
+   "variavel": "redução da remuneração do arquiteto",
+   "unidade_de_medida": "%",
+   "denominador": null
+  },
+  {
+   "claim": "Com 8 visitas por obra e 7 meses de prazo médio, cada visita rendia R$ 31,25 ao arquiteto; no melhor cenário do grupo 1 a remuneração mensal seria de R$ 392,86.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0622",
+   "pagina": 237,
+   "valor": "31,25",
+   "variavel": "valor recebido por visita técnica",
+   "unidade_de_medida": "R$",
+   "denominador": null
+  },
+  {
+   "claim": "O acompanhamento do grupo 2 (11 unidades) exigia cerca de 90 horas de vistoria e deslocamento e rendeu R$ 2.750 no total do contrato.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0623",
+   "pagina": 238,
+   "valor": "90",
+   "variavel": "horas de serviço no grupo 2",
+   "unidade_de_medida": "horas",
+   "denominador": null
+  },
+  {
+   "claim": "Cerca de 90% das famílias permaneciam morando nas casas, 80% fizeram ampliações e 75% relataram aumento da produção agrícola.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0680",
+   "pagina": 255,
+   "valor": "90%",
+   "variavel": "famílias que permanecem nas casas",
+   "unidade_de_medida": "%",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A ATHIS é apresentada como política que complementa a produção de moradia e não se limita à unidade habitacional: o direito à moradia envolve todo o contexto socioterritorial do morar.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0030",
+   "pagina": 22
+  },
+  {
+   "claim": "A ocupação da casa rural não é mercadoria: a autoconstrução camponesa é parte da produção dos meios de vida da família, com trocas não monetárias e ajuda mútua, diferindo da autoconstrução operária urbana.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0135",
+   "pagina": 60
+  },
+  {
+   "claim": "A existência da lei federal não bastou: a obra conclui que ela não foi suficiente para constituir programas robustos e abrangentes de ATHIS.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0318",
+   "pagina": 120
+  },
+  {
+   "claim": "Em Santa Catarina, dos 11.467 arquitetos ativos, apenas 19% (2.175) estão nas regiões do interior, serrana e oeste; 81% concentram-se no litoral e próximo da capital.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0332",
+   "pagina": 124
+  },
+  {
+   "claim": "As reuniões do Trabalho Técnico Social davam contato direto com as famílias e, junto com as visitas de assistência técnica, permitiam negociar conflitos familiares e de obra com base numa relação de confiança.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0433",
+   "pagina": 165
+  },
+  {
+   "claim": "No caso estudado, as famílias tinham autonomia na produção da moradia, mas com auxílio constante do arquiteto; as poucas que tentaram autoconstruir não conseguiram terminar e a assistência técnica contratou profissionais para concluir.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0501",
+   "pagina": 192
+  },
+  {
+   "claim": "A entidade contabilizou 65 cadastros que não tiveram continuidade por interrupção de recursos federais, além de famílias excluídas por falta de documentação da terra.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0542",
+   "pagina": 204
+  },
+  {
+   "claim": "A assistência técnica ser local — prestada por entidade sediada no próprio município — favoreceu o trabalho, pela proximidade e confiança com as famílias e pela capilaridade nas comunidades.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0555",
+   "pagina": 213
+  },
+  {
+   "claim": "A obra identifica uma contradição: atores locais dificilmente conseguem adaptar normas federais ao território, mas recusar os mecanismos impostos do programa devolveria as famílias à precariedade anterior.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0556",
+   "pagina": 213
+  },
+  {
+   "claim": "Alguns agricultores ficaram fora do programa por razões burocráticas de documentação, mesmo tendo renda e perfil elegíveis.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0563",
+   "pagina": 216
+  },
+  {
+   "claim": "Quase seis anos após a construção as casas estavam conservadas pelas famílias, mas havia patologias (como umidade ascendente) que exigiam apoio técnico que o programa não prevê após a obra.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0569",
+   "pagina": 219
+  },
+  {
+   "claim": "As especificações mínimas do PNHR desconsideraram características regionais e o modo de vida rural: cozinha pequena, sem fogão a lenha, mesa de refeições na sala e área de serviço de concepção urbana.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0574",
+   "pagina": 220
+  },
+  {
+   "claim": "A obra defende que programas como o PNHR incorporem e preservem as relações funcionais e simbólicas do modo de vida rural, e não apenas absorver materiais e métodos construtivos urbanos.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0577",
+   "pagina": 221
+  },
+  {
+   "claim": "O trabalho do arquiteto no caso se distribuiu em 26% de atividades de articulação/gerencial, 26% de obra, 28% de projeto e cerca de um quinto de atividades operacionais.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0585",
+   "pagina": 223
+  },
+  {
+   "claim": "A obra conclui que os valores pagos pelo PNHR para a ATHIS estavam defasados e desconsideravam custos como deslocamento, hospedagem, projetos e horas não faturáveis.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0599",
+   "pagina": 229
+  },
+  {
+   "claim": "O programa reconhece a assistência técnica apenas na etapa de execução de obras, embora ela estivesse presente, sem previsão de pagamento, em todas as etapas do processo.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0643",
+   "pagina": 244
+  },
+  {
+   "claim": "A obra lista como problemas do processo critérios não definidos de seleção das famílias, demanda reprimida, limites de infraestrutura para as reuniões e trabalho realizado sem previsão de recursos.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0644",
+   "pagina": 245
+  },
+  {
+   "claim": "Os projetos eram padronizados e sem relação com o modo de vida das famílias, com especificações idênticas ao modelo urbano, e as famílias não participaram da elaboração do projeto.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0645",
+   "pagina": 245
+  },
+  {
+   "claim": "Não existe programa de assistência técnica estruturado no país: a previsão legal da ATHIS não garante sua implementação.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0658",
+   "pagina": 249
+  },
+  {
+   "claim": "Treze anos após a lei federal, o debate sobre ATHIS só se ampliou nos últimos cinco anos e a implementação segue ignorada por gestões públicas, e mais ainda nas áreas rurais.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0656",
+   "pagina": 249
+  },
+  {
+   "claim": "As normativas tratam realidades distintas como iguais: exigem o mesmo do projeto rural e do urbano, embora o rural demande mais tempo, deslocamento e orçamento, e com menos recursos.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0665",
+   "pagina": 250
+  },
+  {
+   "claim": "Na área rural a escassez de profissionais impede equipes multidisciplinares como nas cidades, o que reforça a necessidade de assessoria permanente e não apenas pontual.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0671",
+   "pagina": 252
+  },
+  {
+   "claim": "Ao concentrar a ATHIS nos centros urbanos e excluir a população do campo, a política empurra famílias a abandonar a agricultura familiar e migrar para periferias urbanas.",
+   "unidade_id": "freitas-2022-assistencia-tecnica:u0678",
+   "pagina": 254
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "O recorte é um único município e um único período (2013-2016); a autora afirma que a definição dos componentes de análise não pretendeu esgotar o tema e que o estudo poderia se estender a municípios vizinhos (p. 256).",
+  "A pesquisa de campo ocorreu depois do fim do programa (visitas entre 2019 e 2020, cerca de quatro anos e meio após a execução), de modo que a assistência técnica durante a obra não foi observada em campo, e sim reconstituída por documentos e relatos (p. 40).",
+  "Foram entrevistadas 19 famílias entre as 95 atendidas pelo PNHR no município; parte das propriedades foi visitada sem que a entrevista fosse possível (p. 158).",
+  "A autora declara que o trabalho não tem cunho quantitativo e que tabelas e percentuais serviram apenas de apoio à interpretação qualitativa (p. 52).",
+  "Temas como infraestrutura, trabalho, terra e sucessão rural não foram analisados, ficando como agenda de pesquisa, assim como a análise sob a perspectiva de outros agentes (p. 256-257)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Dizer que a ATHIS gratuita está implementada no Brasil: a obra mostra um caso viável e afirma que não existe programa de assistência técnica estruturado no país e que apenas 23 cidades tinham lei municipal até 2021.",
+  "Generalizar os valores do caso (R$ 800 por família, R$ 31,25 por visita, 3% do contrato) para toda ATHIS rural brasileira: são de um contrato de 2013-2016, com uma entidade, em um município, e valores nominais da época.",
+  "Afirmar que o PNHR resolveu o déficit habitacional rural: em um município o programa fez 95 unidades, enquanto o déficit rural nacional medido era de 823.377 habitações em 2019.",
+  "Atribuir causalmente a permanência de 90% das famílias e o aumento de produção de 75% ao programa: são declarações das famílias entrevistadas, sem grupo de comparação nem linha de base anterior ao programa.",
+  "Tratar os números de déficit e inadequação como medição da autora: eles são secundários, da Fundação João Pinheiro (2019), e a inadequação é medida apenas em áreas urbanas.",
+  "Estender a conclusão de que as 19 famílias representam as 95 atendidas ou os agricultores familiares de Santa Catarina: a amostra é intencional e pequena.",
+  "Dizer que a obra avaliou a qualidade construtiva das casas com instrumentos técnicos: as patologias (umidade, mofo) foram identificadas por observação e queixa dos moradores, não por laudo.",
+  "Afirmar que a autora propõe valores numéricos de honorários para ATHIS rural: ela declara explicitamente que os parâmetros propostos não estabelecem valores de referência."
+ ],
+ "pertinencia": {
+  "escopo": "ATHIS",
+  "justificativa": "É uma dissertação diretamente sobre ATHIS: analisa o exercício profissional do arquiteto e urbanista na assistência técnica gratuita de habitação de interesse social, no caso rural do PNHR em Rancho Queimado/SC. Entra no acervo como referência de ATHIS rural — vertente pouco estudada — e como evidência de como o desenho de um programa federal (escopo, etapas e valores) condiciona a prática da assistência técnica."
+ }
+}

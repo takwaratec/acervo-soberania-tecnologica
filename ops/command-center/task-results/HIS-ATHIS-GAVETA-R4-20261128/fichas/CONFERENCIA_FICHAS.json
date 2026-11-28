@@ -13,6 +13,12 @@
    "citacoes": 51
   },
   {
+   "obra": "barretto-2024-assessoria-tecnica",
+   "quantitativos": 27,
+   "qualitativos": 22,
+   "citacoes": 49
+  },
+  {
    "obra": "barroso-2025-assessoria-tecnica",
    "quantitativos": 39,
    "qualitativos": 30,
@@ -23,6 +29,12 @@
    "quantitativos": 35,
    "qualitativos": 19,
    "citacoes": 54
+  },
+  {
+   "obra": "borel-2020-assessoria-tecnica",
+   "quantitativos": 30,
+   "qualitativos": 22,
+   "citacoes": 52
   },
   {
    "obra": "camacho-2016-assistencia-tecnica",
@@ -67,6 +79,18 @@
    "citacoes": 57
   },
   {
+   "obra": "falcao-2020-assistencia-tecnica",
+   "quantitativos": 22,
+   "qualitativos": 16,
+   "citacoes": 38
+  },
+  {
+   "obra": "freitas-2022-assistencia-tecnica",
+   "quantitativos": 31,
+   "qualitativos": 23,
+   "citacoes": 54
+  },
+  {
    "obra": "friedrich-2022-assistencia-tecnica",
    "quantitativos": 13,
    "qualitativos": 16,
@@ -95,6 +119,12 @@
    "quantitativos": 34,
    "qualitativos": 20,
    "citacoes": 54
+  },
+  {
+   "obra": "lenoir-2025-regularizacao-fundiaria",
+   "quantitativos": 20,
+   "qualitativos": 17,
+   "citacoes": 37
   },
   {
    "obra": "lima-2018-sol-nascente",
@@ -145,6 +175,18 @@
    "citacoes": 33
   },
   {
+   "obra": "neres-2025-assistencia-tecnica",
+   "quantitativos": 43,
+   "qualitativos": 29,
+   "citacoes": 72
+  },
+  {
+   "obra": "nunes-2017-assessoria-tecnica",
+   "quantitativos": 60,
+   "qualitativos": 33,
+   "citacoes": 93
+  },
+  {
    "obra": "paim-2019-sol-nascente",
    "quantitativos": 26,
    "qualitativos": 13,
@@ -193,6 +235,12 @@
    "citacoes": 27
   },
   {
+   "obra": "rocha-2022-assistencia-tecnica",
+   "quantitativos": 28,
+   "qualitativos": 24,
+   "citacoes": 52
+  },
+  {
    "obra": "santos-2014-assistencia-tecnica",
    "quantitativos": 46,
    "qualitativos": 28,
@@ -229,10 +277,22 @@
    "citacoes": 63
   },
   {
+   "obra": "sousa-2023-sol-nascente",
+   "quantitativos": 30,
+   "qualitativos": 19,
+   "citacoes": 49
+  },
+  {
    "obra": "suassuna-fernandes-2010-habitacao-interesse-social",
    "quantitativos": 26,
    "qualitativos": 22,
    "citacoes": 48
+  },
+  {
+   "obra": "tavares-2023-assistencia-tecnica",
+   "quantitativos": 43,
+   "qualitativos": 21,
+   "citacoes": 64
   },
   {
    "obra": "vieira-2010-assistencia-tecnica",
@@ -242,16 +302,5 @@
   }
  ],
  "problemas": [],
- "sem_ficha": [
-  "barretto-2024-assessoria-tecnica",
-  "borel-2020-assessoria-tecnica",
-  "falcao-2020-assistencia-tecnica",
-  "freitas-2022-assistencia-tecnica",
-  "lenoir-2025-regularizacao-fundiaria",
-  "neres-2025-assistencia-tecnica",
-  "nunes-2017-assessoria-tecnica",
-  "rocha-2022-assistencia-tecnica",
-  "sousa-2023-sol-nascente",
-  "tavares-2023-assistencia-tecnica"
- ]
+ "sem_ficha": []
 }

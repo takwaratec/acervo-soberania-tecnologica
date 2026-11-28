@@ -1,0 +1,303 @@
+{
+  "obra": "lenoir-2025-regularizacao-fundiaria",
+  "titulo": "Mapeamento Online Participativo para subsidiar o Plano Comunitário de Regularização Fundiária: o caso de Santa Luzia no Distrito Federal",
+  "autoria": "Lenoir, Juliette Anna Fanny",
+  "ano": 2025,
+  "tipo": "tese",
+  "veiculo": "Programa de Pós-Graduação da Faculdade de Arquitetura e Urbanismo (PPG/FAU) da Universidade de Brasília (UnB) — Doutorado em Projeto e Planejamento Urbano e Regional; orientadora Liza Maria Souza de Andrade",
+  "doi_ou_url": null,
+  "tese": "Defende que uma ferramenta digital de mapeamento online participativo (MOP), construída em adequação sociotécnica com a assessoria técnica do Laboratório Periférico, pode subsidiar etapas do projeto urbanístico e do cadastro da regularização fundiária de interesse social (Reurb-S) — desde que integrada a uma estratégia de participação mais ampla, e não como substituta do encontro presencial.",
+  "objetivo": "Avaliar e testar uma ferramenta digital de Mapeamento Online Participativo (MOP) em adequação ao processo de Reurb-S no Distrito Federal e às metodologias de participação social e de assessoria sociotécnica do Laboratório Periférico, e integrá-la a um Plano Comunitário de Reurb da comunidade Santa Luzia.",
+  "metodo": "Pesquisa-ação socialmente crítica (Tripp, 2005), em dois ciclos, conduzida dentro do projeto de extensão Santa Luzia Resiste. Combina revisão de literatura, análise de seis práticas de assessoria técnica documentadas na plataforma da Rede Moradia Assessoria e entrevistas semidirecionadas com agentes da Reurb no DF e moradores. Testa duas versões do MOP na plataforma livre Kobotoolbox (uma baseada em padrões espaciais, outra de cadastro socioeconômico), aplicadas em Santa Luzia com apoio de bolsistas da comunidade, e as integra a duas oficinas de pactuação de diretrizes e a mapas produzidos em QGIS.",
+  "corpus_da_obra": "Seis estudos de caso de assessoria técnica para Reurb (Anchieta-SP, Conjunto dos Garis-Natal, Parque Presidente Vargas-Fortaleza, Muribeca-Recife, Vila Autódromo-Rio de Janeiro e Santa Luzia-DF), o caso do Plano Periferia Viva na comunidade Dorothy Stang (DF), entrevistas com representantes de SEDUH, Defensoria Pública, CODHAB e lideranças comunitárias, dados da Pesquisa Distrital por Amostra de Domicílios (PDAD 2021) da Chácara Santa Luzia, 169 respostas ao MOP_Padrões, 12 respostas ao MOP_Cadastro, duas oficinas participativas e os 16 trabalhos do Projeto Santa Luzia Resiste.",
+  "achados_quantitativos": [
+    {
+      "claim": "O assentamento Santa Luzia, na Cidade Estrutural (DF), reunia cerca de 18 mil pessoas, vivendo sem infraestrutura pública e sob ameaça de remoção.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0068",
+      "pagina": 40,
+      "valor": "18.000",
+      "variavel": "pessoas no assentamento",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "Santa Luzia contava com cerca de 4 mil famílias, das quais a assessoria técnica alcançou principalmente as integrantes da Associação Mulheres Poderosas (AMPSL).",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0358",
+      "pagina": 114,
+      "valor": "4 mil",
+      "variavel": "famílias residentes",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O dimensionamento das infraestruturas da Chácara Santa Luzia foi feito para 18.054 moradores em 2024, com previsão de 25.068 pessoas até 2054.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0468",
+      "pagina": 153,
+      "valor": "18.054",
+      "variavel": "população prevista no dimensionamento das infraestruturas",
+      "unidade_de_medida": "moradores",
+      "denominador": null
+    },
+    {
+      "claim": "Apenas 1,3% dos domicílios da Chácara Santa Luzia tinham escritura registrada, embora 89,3% dos moradores se declarassem donos que já pagaram o imóvel.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0474",
+      "pagina": 155,
+      "valor": "1,3%",
+      "variavel": "domicílios com escritura registrada",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios da Chácara Santa Luzia (PDAD 2021)"
+    },
+    {
+      "claim": "Em 83,8% dos domicílios da Chácara Santa Luzia a água chegava de forma clandestina (gambiarra, gato ou mangueira do vizinho); só 13,3% tinham acesso à rede geral da Caesb.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0475",
+      "pagina": 155,
+      "valor": "83,8%",
+      "variavel": "domicílios com água obtida de forma clandestina",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios da Chácara Santa Luzia (PDAD 2021)"
+    },
+    {
+      "claim": "Em 93,5% dos domicílios o acesso à energia elétrica era clandestino, por gambiarra.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0476",
+      "pagina": 155,
+      "valor": "93,5%",
+      "variavel": "domicílios com energia clandestina",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios da Chácara Santa Luzia (PDAD 2021)"
+    },
+    {
+      "claim": "94,8% dos moradores entrevistados na PDAD informaram que as ruas ficavam alagadas em ocasiões de chuva.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0476",
+      "pagina": 155,
+      "valor": "94,8%",
+      "variavel": "moradores que relatam ruas alagadas",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios da Chácara Santa Luzia (PDAD 2021)"
+    },
+    {
+      "claim": "65,3% dos entrevistados declararam possuir ao menos um celular de uso pessoal e 69,6% acessaram a internet nos três meses anteriores à pesquisa.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0477",
+      "pagina": 156,
+      "valor": "65,3%",
+      "variavel": "entrevistados com celular",
+      "unidade_de_medida": "%",
+      "denominador": "entrevistados da PDAD na Chácara Santa Luzia"
+    },
+    {
+      "claim": "A Chácara Santa Luzia tinha média de 4,04 moradores por domicílio e 60,8% dos domicílios abrigavam animais.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0699",
+      "pagina": 226,
+      "valor": "4,04",
+      "variavel": "moradores por domicílio",
+      "unidade_de_medida": "moradores por domicílio",
+      "denominador": "domicílios da Chácara Santa Luzia (PDAD 2021)"
+    },
+    {
+      "claim": "A camada de lotes do Geoportal usada no plano continha cerca de 3000 lotes, mas para 18 mil pessoas e 4,04 moradores por domicílio a comunidade deveria ter cerca de 4500 famílias/lotes — daí a necessidade de conferência em campo.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0752",
+      "pagina": 252,
+      "valor": "3000",
+      "variavel": "lotes delimitados na camada do Geoportal",
+      "unidade_de_medida": "lotes",
+      "denominador": null
+    },
+    {
+      "claim": "O primeiro mapeamento online participativo, baseado em padrões espaciais (MOP_Padrões), obteve 169 respostas.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0574",
+      "pagina": 190,
+      "valor": "169",
+      "variavel": "respostas ao MOP_Padrões",
+      "unidade_de_medida": "respostas",
+      "denominador": null
+    },
+    {
+      "claim": "A partir dos 169 registros do MOP_Padrões foram extraídos 25 padrões das áreas públicas de Santa Luzia.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0642",
+      "pagina": 208,
+      "valor": "25",
+      "variavel": "padrões extraídos dos registros",
+      "unidade_de_medida": "padrões",
+      "denominador": "169 registros do MOP_Padrões"
+    },
+    {
+      "claim": "A versão de cadastro socioeconômico (MOP_Cadastro) obteve 12 respostas e, por isso, não tem relevância estatística no trabalho.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0631",
+      "pagina": 204,
+      "valor": "12",
+      "variavel": "respostas ao MOP_Cadastro",
+      "unidade_de_medida": "respostas",
+      "denominador": null
+    },
+    {
+      "claim": "O Plano Comunitário de Reurb de Santa Luzia foi sistematizado em 32 diretrizes, organizadas pelas dimensões da sustentabilidade.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0741",
+      "pagina": 250,
+      "valor": "32",
+      "variavel": "diretrizes identificadas",
+      "unidade_de_medida": "diretrizes",
+      "denominador": null
+    },
+    {
+      "claim": "No Distrito Federal, 390.000 habitantes viviam sem rede pública de água e esgoto, somando as áreas já previstas para regularização no PDOT/2009 e as 508 ocupações informais mapeadas pela SEDUH em 2018.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0076",
+      "pagina": 43,
+      "valor": "390.000",
+      "variavel": "habitantes sem rede pública de água e esgoto",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "O relatório de informalidade fundiária da SEDUH (2018) contabilizou 194.453 terrenos não registrados no DF, o equivalente a 34,42% dos terrenos.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0455",
+      "pagina": 147,
+      "valor": "194.453",
+      "variavel": "terrenos não registrados",
+      "unidade_de_medida": "terrenos",
+      "denominador": "terrenos do Distrito Federal"
+    },
+    {
+      "claim": "42% dos agrupamentos (clusters) de ocupação informal identificados na pesquisa estavam na zona rural, e 60% deles próximos a uma Área de Preservação Permanente (APP).",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0460",
+      "pagina": 150,
+      "valor": "42%",
+      "variavel": "distribuição dos clusters de ocupação informal",
+      "unidade_de_medida": "%",
+      "denominador": "clusters de ocupação informal mapeados"
+    },
+    {
+      "claim": "O PDOT vigente contabilizava 110 áreas de regularização urbana (ARIS e ARINE), mas existiam mais de 300 ocupações informais fora delas.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0769",
+      "pagina": 262,
+      "valor": "110",
+      "variavel": "áreas de regularização urbana no PDOT",
+      "unidade_de_medida": "áreas",
+      "denominador": null
+    },
+    {
+      "claim": "O déficit habitacional brasileiro foi estimado em 6,2 milhões de domicílios em 2022, o equivalente a 8,3% dos domicílios particulares permanentes e improvisados.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0047",
+      "pagina": 34,
+      "valor": "6,2 milhões",
+      "variavel": "déficit habitacional",
+      "unidade_de_medida": "domicílios",
+      "denominador": "domicílios particulares permanentes e improvisados do país"
+    },
+    {
+      "claim": "82% das moradias brasileiras são feitas sem arquiteto ou engenheiro, o que caracteriza a autoconstrução como principal via de acesso à casa própria.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0167",
+      "pagina": 71,
+      "valor": "82%",
+      "variavel": "moradias autoconstruídas",
+      "unidade_de_medida": "%",
+      "denominador": "moradias brasileiras"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "Nos seis casos de assessoria técnica analisados na plataforma da Rede Moradia Assessoria, a participação social na Reurb ocorria, em geral, por meio de mapeamento comunitário — achado que orientou toda a pesquisa.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0091",
+      "pagina": 48
+    },
+    {
+      "claim": "As práticas de assessoria começam por uma reunião de articulação com os moradores, motivada por uma demanda nascida de um contexto político específico — quase sempre uma ameaça de remoção.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0366",
+      "pagina": 117
+    },
+    {
+      "claim": "Os casos estudados mostram que a Reurb vai muito além da titulação: exige equipes multidisciplinares para qualificar o espaço urbano, as moradias e a qualidade de vida.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0764",
+      "pagina": 261
+    },
+    {
+      "claim": "A estratégia de recrutamento 'bola de neve' (envio do link por WhatsApp para que os moradores repassassem) fracassou por baixa adesão; os próprios moradores atribuíram o fato ao uso apenas básico do celular, ao analfabetismo, ao custo da internet e ao descrédito acumulado em anos de pesquisas sem melhoria visível.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0620",
+      "pagina": 201
+    },
+    {
+      "claim": "Por mais interativa que seja, a ferramenta digital não substitui com a mesma eficiência a interação possível em uma reunião presencial no território.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0643",
+      "pagina": 208
+    },
+    {
+      "claim": "A transposição da participação presencial para a digital não é total: as tecnologias digitais são uma ferramenta entre outras, aplicável conforme o objetivo de cada ação.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0767",
+      "pagina": 262
+    },
+    {
+      "claim": "A capacitação é estratégia eficaz para a apropriação da tecnologia, mas seu sucesso depende da disponibilidade e do interesse dos participantes em aplicá-la no território.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0768",
+      "pagina": 262
+    },
+    {
+      "claim": "O MOP deve ser inserido em uma estratégia mais ampla de participação, sob pena de se tornar instrumento de legitimação criado apenas para cumprir a exigência legal de participação.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0775",
+      "pagina": 265
+    },
+    {
+      "claim": "O MOP_Cadastro, com 12 respostas e circulação restrita à Associação Mulheres Poderosas, só pode ser lido como exercício para entender a realidade daquele grupo, não como retrato da comunidade.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0632",
+      "pagina": 205
+    },
+    {
+      "claim": "A imagem de satélite não basta para delimitar lotes em Santa Luzia por causa da densidade dos telhados, o que reforça a necessidade de cadastro físico em campo.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0638",
+      "pagina": 206
+    },
+    {
+      "claim": "O plano de manejo do Parque Nacional de Brasília atualizado em 2023 não prevê faixa de tamponamento, o que torna insubsistente a exigência de remover as moradias da faixa de 300 metros.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0489",
+      "pagina": 162
+    },
+    {
+      "claim": "Três estudos de solo concluíram que os níveis de poluição são compatíveis com a permanência da população, o que levou a autora a inferir que a remoção se explica por racismo socioambiental institucional e/ou especulação imobiliária, e não por risco ambiental.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0495",
+      "pagina": 164
+    },
+    {
+      "claim": "A proposta da CODHAB de realocar a comunidade em um único edifício linear de 3,6 km foi recusada porque a população não foi consultada e o projeto ignorava famílias numerosas, crianças com deficiência, idosos e os meios de vida locais.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0486",
+      "pagina": 160
+    },
+    {
+      "claim": "O Plano Comunitário de Reurb exige equipe transdisciplinar numerosa; a pesquisa declarou como pendência a realização de cadastro censitário, viável apenas com ferramentas digitais e setorização do território.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0739",
+      "pagina": 249
+    },
+    {
+      "claim": "A Lei Complementar 1.040/2024 alterou o marco temporal da Reurb no DF de 2016 para 2021, o que a autora vê como possível incentivo à ocupação irregular, ao mesmo tempo em que se aprovava empreendimento de mais de 60 mil unidades no Setor Jóquei Clube sem previsão para as faixas de interesse social.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0770",
+      "pagina": 263
+    },
+    {
+      "claim": "Entre as instâncias de participação do planejamento territorial do DF, apenas o Comitê de Gestão Participativa (CGP) é majoritariamente composto por sociedade civil — e ainda assim não é deliberativo.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0541",
+      "pagina": 177
+    },
+    {
+      "claim": "Nenhum participante conseguiu anexar comprovante de residência, o que confirmou a precariedade que restringe o exercício da cidadania, da compra cotidiana à matrícula escolar.",
+      "unidade_id": "lenoir-2025-regularizacao-fundiaria:u0642",
+      "pagina": 208
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Não foi possível testar todos os critérios de avaliação da ferramenta: ficaram de fora a interação por comentários nos registros já mapeados e a integração dos registros comunitários com dados socioeconômicos e oficiais no mesmo mapa.",
+    "O MOP_Cadastro teve 12 respostas, restritas à Associação Mulheres Poderosas, sem relevância estatística.",
+    "A equipe de pesquisa foi reduzida — em geral a pesquisadora e a orientadora —, faltando assistente social, engenheiro civil, profissional de economia solidária e de saúde, além de pessoas para aplicar os cadastros.",
+    "A pandemia de COVID-19 afetou as decisões dos dois primeiros anos e a perda do espaço físico da AMPSL e de uma liderança comunitária limitou a atuação.",
+    "Não foi definida ordem de prioridade das obras e projetos, e o debate sobre drenagem de águas pluviais foi deixado para outro trabalho (TCC sobre soluções baseadas na natureza).",
+    "A transposição da participação do meio presencial para o digital não é total, e a adesão espontânea ao link ficou muito abaixo do esperado."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Que o mapeamento online participativo aumentou a participação dos moradores de Santa Luzia: a obra relata o contrário — baixa adesão ao link, com aplicação presencial por bolsistas.",
+    "Que os resultados do MOP representam a comunidade de Santa Luzia: 169 respostas no MOP_Padrões e 12 no MOP_Cadastro, este último restrito à AMPSL, configuram amostra não representativa.",
+    "Que Santa Luzia tem 4.000 famílias e 18.000 pessoas com precisão censitária: são estimativas que a própria obra confronta com a contagem de lotes (3.000 na camada do Geoportal contra cerca de 4.500 estimados).",
+    "Que a pesquisa concluiu a regularização fundiária de Santa Luzia: o que existe é um plano comunitário em elaboração, com etapas pendentes (cadastro censitário, cronograma de prioridades, definição do instrumento jurídico).",
+    "Que a remoção de Santa Luzia se justificava por risco de contaminação do solo: três estudos citados concluíram que os níveis de poluição são compatíveis com a permanência da população.",
+    "Que ferramentas digitais são mais eficientes que processos presenciais de participação: a obra afirma que a ferramenta não substitui a reunião presencial com a mesma eficiência.",
+    "Generalizar os números de Santa Luzia para as demais ocupações do DF: é estudo de caso único, em pesquisa-ação, e os dados de contexto citados (508 ocupações, 194.453 terrenos, 390.000 habitantes) vêm de relatórios da SEDUH, não de medição própria."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "A obra é sobre assessoria técnica em arquitetura e urbanismo para habitação de interesse social (ATHIS), aplicada à regularização fundiária de interesse social (Reurb-S): discute o papel da Lei 11.888/2008, a atuação do Laboratório Periférico e da Associação Mulheres Poderosas e propõe um método de plano comunitário de Reurb com mapeamento digital. Não é ATER nem trata de extensão rural; seu núcleo é a produção social do habitat urbano periférico."
+  }
+}

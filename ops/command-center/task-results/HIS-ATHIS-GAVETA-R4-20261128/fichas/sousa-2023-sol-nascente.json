@@ -1,0 +1,407 @@
+{
+ "obra": "sousa-2023-sol-nascente",
+ "titulo": "A produção da cidade do Sol Nascente e do Pôr do Sol/DF: entre o tempo da autoconstrução e o tempo do planejamento urbano",
+ "autoria": "Sousa, Natália Adriele Pereira de",
+ "ano": 2023,
+ "tipo": "tese",
+ "veiculo": "Universidade de Brasília (UnB), Instituto de Ciências Sociais (ICS), Departamento de Sociologia (SOL), Programa de Pós-Graduação em Sociologia (PPGSOL)",
+ "doi_ou_url": null,
+ "tese": "A produção do espaço no Sol Nascente e no Pôr do Sol, no Distrito Federal, se deu num movimento intermitente entre autoconstrução e planejamento urbano — duas formas de produzir a cidade com temporalidades distintas — e o Estado esteve presente desde a gênese das duas localidades, ao contrário das leituras que as explicam pela ausência estatal.",
+ "objetivo": "Analisar a dinâmica de produção da cidade do Sol Nascente e do Pôr do Sol/DF entre 1998, quando começam os parcelamentos de chácaras, e 2019, quando as duas localidades se tornam a 32ª Região Administrativa do Distrito Federal.",
+ "metodo": "Estudo de caso qualitativo com fontes múltiplas: análise documental de legislações distritais, projetos urbanísticos, memoriais, diagnósticos estatais (PDOT, Diagnóstico de parcelamentos informais), o EIA/RIMA Bordas de Ceilândia, o TAC 002/2007 e atas de audiências e sessões da Câmara Legislativa; análise de um banco de 289 reportagens (2010-2022); observação de eventos públicos (audiências, sessões, mutirões); caderno de campo e conversas cotidianas como moradora de Ceilândia; e dados secundários do Censo 2010 (IBGE) e das PDAD (Codeplan). O referencial articula a sociologia urbana brasileira, a literatura sobre cidades do sul global e a antropologia do Estado, tratando formalidade e informalidade como continuum.",
+ "corpus_da_obra": "As duas localidades (Condomínio Sol Nascente e Condomínio Pôr do Sol, depois Setor Habitacional Sol Nascente e Área de Regularização de Interesse Social Pôr do Sol, na área rural de Ceilândia/DF); legislação distrital de 1974 a 2019; documentos estatais e judiciais (ADI 2990/2003, ADI 1827, TAC 002/2007, EIA/RIMA Bordas de Ceilândia de 2009, PDOT 2009); 289 reportagens de G1, Correio Braziliense, Metrópoles, Carta Capital, Época, R7 e BBC; o blog local Sol Nascente Hoje; atas da audiência pública de março de 2019 e das sessões da CLDF de 13 e 14 de agosto de 2019; relatos de moradores (Dona Raimunda, Maria e lideranças comunitárias) e dados de projetos de pesquisa dos quais a autora participou (Um Toque de Mídias; pesquisa sobre sociabilidades juvenis).",
+ "achados_quantitativos": [
+  {
+   "claim": "A tese construiu um banco de dados com 289 reportagens sobre o Sol Nascente e o Pôr do Sol, publicadas entre 2010 e 2022 em jornais, telejornais e revistas.",
+   "unidade_id": "sousa-2023-sol-nascente:u0264",
+   "pagina": 94,
+   "valor": "289",
+   "variavel": "reportagens no banco de dados",
+   "unidade_de_medida": "reportagens",
+   "denominador": null
+  },
+  {
+   "claim": "Ceilândia, região administrativa onde o Sol Nascente e o Pôr do Sol se formaram, fica a 25 km do centro de Brasília e foi inaugurada em 27 de março de 1971.",
+   "unidade_id": "sousa-2023-sol-nascente:u0039",
+   "pagina": 26,
+   "valor": "25km",
+   "variavel": "distância de Ceilândia ao centro de Brasília",
+   "unidade_de_medida": "km",
+   "denominador": null
+  },
+  {
+   "claim": "Entre 1971 e 1975, cerca de 80.000 moradores das vilas removidas do entorno do Plano Piloto foram transferidos para Ceilândia.",
+   "unidade_id": "sousa-2023-sol-nascente:u0042",
+   "pagina": 27,
+   "valor": "80.000",
+   "variavel": "moradores removidos para Ceilândia",
+   "unidade_de_medida": "moradores",
+   "denominador": null
+  },
+  {
+   "claim": "O Setor Q, criado em 1989 ao lado da expansão do Setor O, em Ceilândia, tinha quase três mil lotes.",
+   "unidade_id": "sousa-2023-sol-nascente:u0044",
+   "pagina": 28,
+   "valor": "três mil",
+   "variavel": "lotes criados no Setor Q",
+   "unidade_de_medida": "lotes",
+   "denominador": null
+  },
+  {
+   "claim": "Em 1998, cerca de 180 famílias de carroceiros ocuparam um curral comunitário próximo às quadras QNQ, em Ceilândia, e ali começaram a construir barracos para morar.",
+   "unidade_id": "sousa-2023-sol-nascente:u0048",
+   "pagina": 29,
+   "valor": "180",
+   "variavel": "famílias de carroceiros ocupantes",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "Até 1998, os chacareiros da área rural de Ceilândia firmavam contratos de arrendamento com prazo de 15 anos, renováveis por igual período.",
+   "unidade_id": "sousa-2023-sol-nascente:u0157",
+   "pagina": 63,
+   "valor": "15 anos",
+   "variavel": "prazo do contrato de arrendamento",
+   "unidade_de_medida": "anos",
+   "denominador": null
+  },
+  {
+   "claim": "Um líder local relata ter registrado cada chácara como um condomínio em cartório, somando 93 condomínios registrados no setor.",
+   "unidade_id": "sousa-2023-sol-nascente:u0182",
+   "pagina": 71,
+   "valor": "93",
+   "variavel": "condomínios registrados em cartório",
+   "unidade_de_medida": "condomínios",
+   "denominador": null
+  },
+  {
+   "claim": "Em 2006, o Diagnóstico Preliminar dos Parcelamentos Urbanos Informais do DF contabilizava 523 parcelamentos de terras no Distrito Federal, sendo 379 urbanos e 134 rurais.",
+   "unidade_id": "sousa-2023-sol-nascente:u0217",
+   "pagina": 79,
+   "valor": "523",
+   "variavel": "parcelamentos de terras no DF em 2006",
+   "unidade_de_medida": "parcelamentos",
+   "denominador": null
+  },
+  {
+   "claim": "Entre os parcelamentos urbanos informais classificados por faixa de renda, 191 (60%) eram de baixa renda, 119 (38%) de média renda e 7 (2%) de alta renda.",
+   "unidade_id": "sousa-2023-sol-nascente:u0218",
+   "pagina": 79,
+   "valor": "191 (60%)",
+   "variavel": "parcelamentos urbanos informais de baixa renda",
+   "unidade_de_medida": "parcelamentos",
+   "denominador": "parcelamentos urbanos informais classificados por faixa de renda"
+  },
+  {
+   "claim": "O Distrito Federal contava, à época do Diagnóstico, com 20 setores habitacionais já criados por lei.",
+   "unidade_id": "sousa-2023-sol-nascente:u0221",
+   "pagina": 80,
+   "valor": "20",
+   "variavel": "setores habitacionais criados por lei",
+   "unidade_de_medida": "setores habitacionais",
+   "denominador": null
+  },
+  {
+   "claim": "O Termo de Ajustamento de Conduta (TAC) 002/2007, assinado em 30 de maio de 2007 entre o GDF e o Ministério Público do DF, tem 56 páginas.",
+   "unidade_id": "sousa-2023-sol-nascente:u0246",
+   "pagina": 87,
+   "valor": "56 páginas",
+   "variavel": "páginas do TAC 002/2007",
+   "unidade_de_medida": "páginas",
+   "denominador": null
+  },
+  {
+   "claim": "Segundo o Censo Demográfico de 2010, o Sol Nascente tinha 56.483 habitantes — a maior área classificada como aglomerado subnormal do Distrito Federal em população e a segunda do país, atrás da Rocinha (69.161 habitantes).",
+   "unidade_id": "sousa-2023-sol-nascente:u0268",
+   "pagina": 95,
+   "valor": "56.483",
+   "variavel": "população do Sol Nascente em 2010",
+   "unidade_de_medida": "habitantes",
+   "denominador": "população recenseada em 2010"
+  },
+  {
+   "claim": "O Pôr do Sol tinha 7.653 habitantes no Censo de 2010.",
+   "unidade_id": "sousa-2023-sol-nascente:u0268",
+   "pagina": 95,
+   "valor": "7.653",
+   "variavel": "população do Pôr do Sol em 2010",
+   "unidade_de_medida": "habitantes",
+   "denominador": "população recenseada em 2010"
+  },
+  {
+   "claim": "Reportagem reproduzida pela tese informa que o Sol Nascente tinha 56.483 moradores distribuídos em 15.737 domicílios.",
+   "unidade_id": "sousa-2023-sol-nascente:u0270",
+   "pagina": 96,
+   "valor": "15.737",
+   "variavel": "domicílios no Sol Nascente (Censo 2010)",
+   "unidade_de_medida": "domicílios",
+   "denominador": "moradores do Sol Nascente"
+  },
+  {
+   "claim": "A Pesquisa Distrital por Amostra de Domicílios (PDAD) de 2013 estimou 78.912 habitantes e 20.686 domicílios no conjunto Sol Nascente/Pôr do Sol.",
+   "unidade_id": "sousa-2023-sol-nascente:u0278",
+   "pagina": 98,
+   "valor": "78.912",
+   "variavel": "população urbana estimada do Sol Nascente e Pôr do Sol",
+   "unidade_de_medida": "habitantes",
+   "denominador": "domicílios e população pesquisados pela PDAD 2013"
+  },
+  {
+   "claim": "Segundo reportagem citada, lotes de até 200 metros quadrados eram vendidos por grileiros no Sol Nascente por um preço médio de R$ 30 mil.",
+   "unidade_id": "sousa-2023-sol-nascente:u0307",
+   "pagina": 104,
+   "valor": "R$ 30 mil",
+   "variavel": "preço médio do lote",
+   "unidade_de_medida": "R$",
+   "denominador": "lote de até 200 m²"
+  },
+  {
+   "claim": "As obras de pavimentação do Sol Nascente asfaltaram 243 ruas, somando 304,9 mil m² de vias, e incluíram 25,2 km de redes de drenagem e três bacias de retenção de água.",
+   "unidade_id": "sousa-2023-sol-nascente:u0345",
+   "pagina": 116,
+   "valor": "243",
+   "variavel": "ruas asfaltadas",
+   "unidade_de_medida": "ruas",
+   "denominador": null
+  },
+  {
+   "claim": "Em 2021, segundo a PDAD/2021, 56,4% das ruas de acesso principal aos domicílios do Sol Nascente e do Pôr do Sol eram asfaltadas ou pavimentadas, 48,2% tinham calçadas e 38,1% tinham drenagem de água da chuva.",
+   "unidade_id": "sousa-2023-sol-nascente:u0346",
+   "pagina": 117,
+   "valor": "56,4%",
+   "variavel": "ruas de acesso principal asfaltadas ou pavimentadas",
+   "unidade_de_medida": "%",
+   "denominador": "ruas de acesso principal aos domicílios"
+  },
+  {
+   "claim": "Ainda em 2021, apenas 8,5% dos domicílios do Sol Nascente e do Pôr do Sol tinham lote regularizado com escritura registrada em cartório.",
+   "unidade_id": "sousa-2023-sol-nascente:u0346",
+   "pagina": 117,
+   "valor": "8,5%",
+   "variavel": "domicílios com lote regularizado",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios do Sol Nascente e do Pôr do Sol (PDAD 2021)"
+  },
+  {
+   "claim": "A Lei Complementar nº 330/2000, que criou o Núcleo Habitacional Parque Sol Nascente, foi aprovada em primeiro e segundo turno por unanimidade, com 15 votos favoráveis.",
+   "unidade_id": "sousa-2023-sol-nascente:u0356",
+   "pagina": 120,
+   "valor": "15",
+   "variavel": "votos favoráveis na aprovação da LC 330/2000",
+   "unidade_de_medida": "votos",
+   "denominador": "votação em primeiro e segundo turno"
+  },
+  {
+   "claim": "Os dois dias da primeira fase de remoções no Condomínio Nova Jerusalém, em fevereiro de 2015, terminaram com 82 casas derrubadas e quatro moradores detidos.",
+   "unidade_id": "sousa-2023-sol-nascente:u0414",
+   "pagina": 140,
+   "valor": "82",
+   "variavel": "casas derrubadas",
+   "unidade_de_medida": "casas",
+   "denominador": "dois dias de operação"
+  },
+  {
+   "claim": "Um levantamento da Agefis uma semana antes das remoções contabilizou 363 casas no Condomínio Nova Jerusalém, das quais 121 estavam desocupadas.",
+   "unidade_id": "sousa-2023-sol-nascente:u0416",
+   "pagina": 141,
+   "valor": "363",
+   "variavel": "casas contabilizadas em levantamento",
+   "unidade_de_medida": "casas",
+   "denominador": "Condomínio Nova Jerusalém"
+  },
+  {
+   "claim": "Para retomar as remoções em março de 2015, o GDF mobilizou 544 policiais militares, 25 agentes da Secretaria de Ordem Pública e Social e 45 policiais civis.",
+   "unidade_id": "sousa-2023-sol-nascente:u0420",
+   "pagina": 142,
+   "valor": "544",
+   "variavel": "policiais militares mobilizados",
+   "unidade_de_medida": "policiais militares",
+   "denominador": "efetivo da operação de remoções"
+  },
+  {
+   "claim": "As remoções previstas para a construção da avenida de contorno do Trecho I atingiriam aproximadamente 300 pessoas, segundo assessor da CODHAB.",
+   "unidade_id": "sousa-2023-sol-nascente:u0424",
+   "pagina": 144,
+   "valor": "300",
+   "variavel": "pessoas atingidas pelas remoções da avenida de contorno",
+   "unidade_de_medida": "pessoas",
+   "denominador": "ocupantes das chácaras 51, 51A, 127, 127A e 157"
+  },
+  {
+   "claim": "No Trecho III do Sol Nascente, em 2019, estavam concluídos 71,49% das obras de drenagem e apenas 6,8% das obras de pavimentação previstas no projeto urbanístico.",
+   "unidade_id": "sousa-2023-sol-nascente:u0440",
+   "pagina": 147,
+   "valor": "71,49%",
+   "variavel": "obras de drenagem concluídas",
+   "unidade_de_medida": "%",
+   "denominador": "obras de drenagem previstas no projeto do Trecho III"
+  },
+  {
+   "claim": "A legislação distrital exige população mínima de 20.000 habitantes para a criação de uma região administrativa.",
+   "unidade_id": "sousa-2023-sol-nascente:u0461",
+   "pagina": 153,
+   "valor": "20.000",
+   "variavel": "população mínima exigida para criar uma região administrativa",
+   "unidade_de_medida": "habitantes",
+   "denominador": null
+  },
+  {
+   "claim": "A renda per capita do Sol Nascente/Pôr do Sol caiu de R$ 695,07 em 2015 para R$ 642,13 em 2018, enquanto em Ceilândia passou de R$ 1.108,49 para R$ 1.090,90 no mesmo período.",
+   "unidade_id": "sousa-2023-sol-nascente:u0465",
+   "pagina": 155,
+   "valor": "R$642,13",
+   "variavel": "renda per capita em 2018 no Sol Nascente/Pôr do Sol",
+   "unidade_de_medida": "R$",
+   "denominador": "renda real per capita (PDAD, dados preliminares)"
+  },
+  {
+   "claim": "Segundo a nota técnica da Codeplan, 97,04% dos domicílios de Ceilândia tinham esgoto, contra 52,02% no Sol Nascente/Pôr do Sol.",
+   "unidade_id": "sousa-2023-sol-nascente:u0466",
+   "pagina": 155,
+   "valor": "52,02%",
+   "variavel": "domicílios com acesso a esgoto no Sol Nascente/Pôr do Sol",
+   "unidade_de_medida": "%",
+   "denominador": "domicílios do Sol Nascente/Pôr do Sol"
+  },
+  {
+   "claim": "Na audiência pública de 09 de março de 2019 sobre a criação da região administrativa, 38 pessoas fizeram uso da palavra.",
+   "unidade_id": "sousa-2023-sol-nascente:u0479",
+   "pagina": 158,
+   "valor": "Trinta e oito",
+   "variavel": "pessoas que falaram na audiência pública",
+   "unidade_de_medida": "pessoas",
+   "denominador": null
+  },
+  {
+   "claim": "Segundo a PDAD/2021, 91,5% dos lotes do Sol Nascente e do Pôr do Sol não estavam regularizados no período analisado.",
+   "unidade_id": "sousa-2023-sol-nascente:u0566",
+   "pagina": 183,
+   "valor": "91,5%",
+   "variavel": "lotes não regularizados",
+   "unidade_de_medida": "%",
+   "denominador": "lotes da região (PDAD 2021)"
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "As fronteiras físicas do Sol Nascente e do Pôr do Sol são flexíveis: os próprios interlocutores da pesquisa não tinham resposta definitiva sobre onde uma localidade começa e a outra termina, e o nome Sol Nascente frequentemente é usado para abarcar as duas.",
+   "unidade_id": "sousa-2023-sol-nascente:u0029",
+   "pagina": 21
+  },
+  {
+   "claim": "Moradores acionam cotidianamente a compra do lote — e não a invasão — para atribuir legalidade à moradia e afirmar direitos sobre o terreno; Dona Raimunda fez questão de frisar que o pai 'não invadiu', mas comprou de um invasor.",
+   "unidade_id": "sousa-2023-sol-nascente:u0169",
+   "pagina": 68
+  },
+  {
+   "claim": "O registro de cada chácara como 'condomínio' em cartório, feito por lideranças locais, funcionou como instrumento para lidar com o Estado, e não como descrição de uma forma jurídica de propriedade.",
+   "unidade_id": "sousa-2023-sol-nascente:u0183",
+   "pagina": 71
+  },
+  {
+   "claim": "A categorização do Sol Nascente e do Pôr do Sol como condomínio foge da definição jurídica do termo, das características estéticas usuais (guaritas, áreas comuns) e do padrão de acesso das classes média e alta.",
+   "unidade_id": "sousa-2023-sol-nascente:u0199",
+   "pagina": 75
+  },
+  {
+   "claim": "A autora defende que as controvérsias sobre regularização nos anos 2000 fizeram a categoria 'condomínio' passar a designar genericamente, no Distrito Federal, qualquer área construída fora dos marcos estatais — sinônimo cotidiano de parcelamento informal.",
+   "unidade_id": "sousa-2023-sol-nascente:u0205",
+   "pagina": 77
+  },
+  {
+   "claim": "Estão em jogo moralidades distintas: a distinção entre quem comprou o lote e quem invadiu é acionada tanto no cotidiano dos moradores quanto no julgamento do STF, e hierarquiza direitos à regularização.",
+   "unidade_id": "sousa-2023-sol-nascente:u0240",
+   "pagina": 85
+  },
+  {
+   "claim": "Ao repercutir o Censo 2010, os jornais associaram o Sol Nascente à categoria favela sobretudo pela ausência de infraestrutura, publicizando a localidade e ao mesmo tempo fixando um estigma.",
+   "unidade_id": "sousa-2023-sol-nascente:u0277",
+   "pagina": 97
+  },
+  {
+   "claim": "O tema da violência entra na cobertura jornalística pela repercussão da atuação da Polícia Civil contra grupos que praticavam grilagem; para a autora, esse foi o germe da construção do Sol Nascente como problema de segurança pública.",
+   "unidade_id": "sousa-2023-sol-nascente:u0311",
+   "pagina": 105
+  },
+  {
+   "claim": "A autora declara não ter encontrado evidências de que a passagem da categoria 'grileiros' para 'milícia' corresponda a um fenômeno novo, com práticas distintas; a mudança de rótulo acompanha a constatação de policiais envolvidos no parcelamento irregular.",
+   "unidade_id": "sousa-2023-sol-nascente:u0339",
+   "pagina": 113
+  },
+  {
+   "claim": "O projeto de infraestrutura aprovado em 2014 foi desenhado sobre a ocupação mapeada em 2008; quando as obras começaram, em 2015, a cidade já era outra, produzindo uma série de desencontros entre cidade planejada e ocupação existente.",
+   "unidade_id": "sousa-2023-sol-nascente:u0410",
+   "pagina": 139
+  },
+  {
+   "claim": "Os moradores do Condomínio Nova Jerusalém não foram notificados previamente das remoções de fevereiro de 2015; o segundo dia de operação teve forte cobertura midiática, com cenas televisionadas de policiais usando blindado.",
+   "unidade_id": "sousa-2023-sol-nascente:u0413",
+   "pagina": 140
+  },
+  {
+   "claim": "A negociação em torno da avenida de contorno resultou em acordo para manter a via onde estava, com os moradores cedendo uma faixa frontal de seus lotes para ampliá-la — solução comemorada pelas lideranças como vitória parcial.",
+   "unidade_id": "sousa-2023-sol-nascente:u0427",
+   "pagina": 144
+  },
+  {
+   "claim": "A apresentação da nota técnica da Codeplan na audiência pública destacou as diferenças entre o Sol Nascente/Pôr do Sol e as demais áreas de Ceilândia em perfil populacional e acesso a infraestrutura, e essas diferenças foram usadas pelo GDF para justificar a necessidade administrativa da nova região.",
+   "unidade_id": "sousa-2023-sol-nascente:u0475",
+   "pagina": 157
+  },
+  {
+   "claim": "O debate sobre unir Sol Nascente e Pôr do Sol numa mesma região administrativa revelou o receio dos moradores do Pôr do Sol de terem suas demandas relegadas a segundo plano, o que levou à disputa por um novo nome para a RA.",
+   "unidade_id": "sousa-2023-sol-nascente:u0483",
+   "pagina": 159
+  },
+  {
+   "claim": "A criação da região administrativa foi apresentada, por moradores e deputados, como contraponto à classificação como favela — a mudança de categoria vista como conquista de reconhecimento e cidadania.",
+   "unidade_id": "sousa-2023-sol-nascente:u0539",
+   "pagina": 175
+  },
+  {
+   "claim": "Parlamentares de oposição lembraram que criar a região administrativa não basta: citaram a Fercal, criada como RA e até hoje com grande parte de suas terras não regularizadas.",
+   "unidade_id": "sousa-2023-sol-nascente:u0543",
+   "pagina": 176
+  },
+  {
+   "claim": "A demanda por 'tornar-se cidade' era, ao mesmo tempo, pleito por acesso a serviços e infraestrutura do Estado e forma de escapar dos rótulos pejorativos de favela e favelado.",
+   "unidade_id": "sousa-2023-sol-nascente:u0557",
+   "pagina": 180
+  },
+  {
+   "claim": "A execução das obras de infraestrutura, iniciada em 2016, promoveu o desencontro entre o tempo da autoconstrução e o tempo do planejamento urbano, produzindo camadas de formalidade e informalidade sobrepostas no mesmo território.",
+   "unidade_id": "sousa-2023-sol-nascente:u0564",
+   "pagina": 182
+  },
+  {
+   "claim": "A presença do Estado se manifestou de formas distintas ao longo de todo o processo: o Estado era proprietário das terras, promoveu infraestrutura e serviços de modo desigual e criou, recriou e mediou as regras que legitimaram os usos da terra.",
+   "unidade_id": "sousa-2023-sol-nascente:u0569",
+   "pagina": 183
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A observação participante de quatro meses prevista no posto da CODHAB não foi realizada: a licença-maternidade (abril a julho de 2018) e a troca de governo, com a perda dos contatos institucionais, inviabilizaram o campo planejado (p.22).",
+  "A autora optou por não realizar as entrevistas previstas: a leitura do conjunto do corpus documental acumulado desde 2016 se mostrou suficiente para a escrita da tese (p.23).",
+  "A pandemia de covid-19, com o lockdown do Distrito Federal a partir de 28 de fevereiro de 2020, obrigou a reorganizar as etapas planejadas da pesquisa (p.23).",
+  "A autora registra preocupação ética em escrever sobre o que lhe foi dito fora de um contexto demarcado de pesquisa e afirma que todas as histórias narradas foram autorizadas pelos interlocutores (p.24).",
+  "A busca por contratos de arrendamento e termos de concessão de uso nos arquivos foi infrutífera sem o nome do titular e o ano de emissão, o que a levou a analisar as legislações que regiam esses contratos (p.63).",
+  "A autora não participou da audiência pública de 09 de março de 2019; a análise desse evento se baseia na ata da audiência e em um programa de entrevistas que a transmitiu parcialmente (p.156).",
+  "As fronteiras do Sol Nascente e do Pôr do Sol são flexíveis e nem os interlocutores tinham resposta definitiva sobre onde começam e terminam, o que a obrigou a seguir o uso dos próprios atores (p.21)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Apresentar os números de população, renda e saneamento como medição própria da tese: todos vêm do Censo 2010 (IBGE), da PDAD (Codeplan) ou de reportagens, e a própria obra mostra que divergem (56.483 habitantes no Censo 2010, 78.912 na PDAD 2013, 61 mil e 110 mil em matérias jornalísticas).",
+  "Afirmar que 'o Estado esteve ausente' na produção do Sol Nascente e do Pôr do Sol: a tese sustenta o oposto — o Estado era proprietário das terras, criou as categorias jurídicas da área e executou obras e remoções.",
+  "Atribuir à autora o dado de que 91,5% dos lotes não estão regularizados: é resultado da PDAD/2021 (Codeplan), reproduzido por ela, e não um levantamento primário da tese.",
+  "Generalizar os achados para o Distrito Federal, para Ceilândia ou para o Brasil: o desenho é um estudo de caso de duas localidades contíguas, com dados secundários e análise qualitativa, sem pretensão estatística.",
+  "Tratar 'maior favela da América Latina' como constatação da obra: a tese analisa essa expressão como categoria midiática construída a partir do Censo 2010 e da PDAD/2013, contestada por moradores que reivindicam a categoria cidade.",
+  "Afirmar que as 82 casas derrubadas esgotam as remoções: é o saldo de dois dias da primeira fase no Condomínio Nova Jerusalém; a obra registra retomada em março, 15 lotes de realocação em 2017 e cerca de 300 pessoas que seriam atingidas pela avenida de contorno.",
+  "Dizer que a avenida de contorno foi construída: ela foi retirada do projeto em 2014 e substituída por uma via paralela de 7 metros de largura.",
+  "Ler a mudança de 'grileiros' para 'milícia' na imprensa como prova de um novo tipo de organização criminosa: a autora declara não ter encontrado evidências de que se trate de práticas distintas da grilagem anterior.",
+  "Tomar 1998 como data pacífica de origem: a obra registra divergência entre 1998 e 2000 quanto ao início dos parcelamentos e à forma de acesso ao local.",
+  "Classificar a obra como produção de ATHIS (Assistência Técnica em Habitação de Interesse Social): ela não propõe projeto, não dimensiona unidades nem discute assistência técnica — analisa a produção do espaço e a política de regularização fundiária."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "A tese é uma sociologia da produção de habitação popular autoconstruída e da regularização fundiária em duas das maiores ocupações irregulares do país, tratando diretamente de terra pública, grilagem, projeto urbanístico, infraestrutura e titulação — núcleo temático da HIS. Não é ATHIS: não há assistência técnica, projeto arquitetônico ou assessoria a moradores, e sim análise da ação estatal e das categorias que classificam o espaço. Entra no acervo como referência central sobre como o Estado produz e regula HIS de fato no Distrito Federal, e é limítrofe apenas porque seu objeto é a produção da cidade, não a unidade habitacional."
+ }
+}
