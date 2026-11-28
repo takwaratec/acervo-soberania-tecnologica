@@ -13,7 +13,14 @@ data_revisao: 2026-11-28
 
 # Conflito de registro — a frente CÁLCULADORA já existe, com outro repositório e outro escopo
 
-**Data:** 28/11/2026 · **Estado:** bloqueio declarado, aguardando decisão do soberano
+**Data:** 28/11/2026 · **Estado:** apuração de época — **superada pela decisão A do soberano no mesmo dia**
+
+> **Nota de leitura (28/11/2026, posterior a este documento).** O soberano decidiu a **saída A**:
+> frente nova `CUPULAS-GEODESICAS`, `CALCULADORA` intocada. A gaveta foi declarada no
+> `GAVETAS_R4.json`, a frente foi aberta no ledger e o corpus foi escrito em
+> `docs/analyses/cupulas-geodesicas/`. Este documento **não é reescrito**: ele registra o estado em
+> que a decisão foi tomada, e é a prova de que havia um bloqueio real. O item **C2** abaixo é o
+> único que descreve condição já resolvida.
 **Motivo:** antes de abrir frente/gaveta, o protocolo exige ler o registro. O registro tem conflito.
 
 ---
@@ -52,7 +59,7 @@ que não é nem o do mapa (`Resck/Takwara-Tech`) nem o do acervo.
 | # | conflito | efeito |
 |---|---|---|
 | **C1** | `CALCULADORA` já tem dono (`Resck/Takwara-Tech`) e escopo declarado (`overrides/`, `docs/`, `Chatbot_Takwara/backend-api/`) | abrir gaveta do acervo sob o mesmo nome **duplica dono**; o gate A9.2 recusa sobreposição |
-| **C2** | o catálogo de gavetas `GAVETAS_R4.json` **não tem** `cupulas-geodesicas` — nem em vigentes nem em declaradas-sem-conteúdo | o runner **recusa** o escopo `docs/analyses/cupulas-geodesicas` até a gaveta entrar no catálogo, no mesmo ato |
+| **C2** | o catálogo de gavetas `GAVETAS_R4.json` **não tinha** `cupulas-geodesicas` no momento desta apuração | o runner **recusaria** o escopo `docs/analyses/cupulas-geodesicas` até a gaveta entrar no catálogo. **RESOLVIDO em 28/11:** a gaveta foi declarada em `GAVETAS_DECLARADAS_SEM_CONTEUDO_MEDIDO` e o escopo passou a ser aceito — este item descreve o estado de antes, preservado como registro |
 | **C3** | a frente que hoje se chama `CALCULADORA` no contrato é, na prática, **outro objeto**: cálculo de geometria e quantitativos x corpus científico de cúpulas | nome de frente descrevendo dois objetos é exatamente o defeito que o protocolo bane |
 
 **Consequência:** não posso abrir frente nem escopo enquanto o soberano não decidir qual frente é dona

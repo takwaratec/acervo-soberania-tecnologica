@@ -49,10 +49,14 @@ espalhou por outras gavetas**, sob nomenclatura de autor:
 **criar stubs** na gaveta de cúpulas que apontam para as fichas existentes, e **produzir ficha
 própria** só do que ainda não tem nenhuma.
 
-**Duas fichas da herança não foram encontradas em `docs/analyses/`** — precisam ser procuradas
-antes de qualquer decisão: Velasco Vega 2023 (que existe em `docs/frentes-documentais/dom-hab-r1/
-fichas/`, caminho legado) e a ficha de Park com o código `A03-S1`, que aparece com **nome trocado**
-na publicação (`A03-S1` na herança × `Park 2022` no acervo — o mesmo conteúdo, dois nomes).
+**Uma ficha da herança não está em `docs/analyses/`: Velasco Vega 2023** — existe em
+`docs/frentes-documentais/dom-hab-r1/fichas/`, caminho legado, e tem de migrar.
+
+**Park NÃO está ausente** (correção de 28/11, apontada pela auditoria Teco): a ficha está em
+`docs/analyses/fundamentos/park-et-al-2022-wind-pressure-spherical-domes.md`, com o título e o DOI
+correspondentes. O que confundiu é que a herança a chama de `A03-S1` e o PDF em `03_originais` se
+chama `A03-S1_Jiang_2022_...` — **o arquivo traz o nome de outro autor**. É divergência de
+nomenclatura, não ausência de ficha.
 
 ---
 
@@ -66,7 +70,7 @@ AQUISIÇÃO concluída — PRÓXIMO GATE: aquisição A01–A08, aguarda autoriz
 | bloco | fontes | tema |
 |---|---|---|
 | `A_HISTORIA_PATENTES` | 3 | Fuller 1954, South 1979, primeiro domo monolítico 1976 |
-| `B_ENGENHARIA_ESTRUTURAL` / `B_TERMICA` / `B_ENERGIA_GEODESICA` / `B_THIN_SHELL` | 5 | Montes & Fernandez 2001, Faghih 2011, González-Avilés 2024, Velasco Vega 2023 |
+| `B_ENGENHARIA_ESTRUTURAL` / `B_TERMICA` / `B_ENERGIA_GEODESICA` / `B_THIN_SHELL` | **4** | Montes & Fernandez 2001, Faghih 2011, González-Avilés 2024, Velasco Vega 2023 |
 | `C_EVENTOS_EXTREMOS` | 4 | FEMA P-361 2021, Dome of a Home 2004-05, Aso Farm Land 2016 (Kumamoto), FEMA HMGP |
 | `D_MATERIAIS` (EPS, Japão, fogo, PU vegetal) | 5 | Japan Dome House, DOE/ORNL 30 anos, IBC cap. 26 + ASTM E84, **gavetas PU vegetal** |
 | `E_REGULACAO` | 6 | Freddie Mac 5601.12, Fannie Mae B4-1.3, IRC 2018 Apêndice, Banks County GA, Burleigh County ND, HUD/RVIA |

@@ -86,6 +86,13 @@ verificar edição vigente"*.
 
 **A edição de 2026 também está atrás do WAF** e não foi obtida — o Wayback não tem snapshot dela.
 
+**Qualificação obrigatória (apontada pela auditoria Teco, 28/11):** *"inclui todas as emendas até
+1º de janeiro de 2026"* **não significa vigente em novembro de 2026**. A página oficial de avisos do
+condado lista **emendas aprovadas em 2 de novembro de 2026**, com PDF próprio de 35 páginas. O
+estado jurídico consolidado depois dessas emendas **não foi verificado**, e não se sabe se elas
+tocam a cláusula dos 900 sq ft. A frase correta é: *"a compilação de 2026-01-01 é a mais recente
+publicada como consolidada; há emendas posteriores a verificar"* — nunca *"é a vigente"*.
+
 ---
 
 ## 3. O que fica registrado, e o que não

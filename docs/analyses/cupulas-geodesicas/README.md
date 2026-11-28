@@ -48,11 +48,16 @@ por integridade antes de ler o conteúdo.
 **Fase: revisão documental.** Não é homologação, não é Release 2. A R4 está em curso; o Release 2
 será o congelamento do repositório homologado ao final dela.
 
+**Auditoria interna de 28/11/2026: veredito `REPLANEJAR`** — 14 alvos atacados, 9 sustentados, 4
+parciais, 1 refutado. Os bloqueantes e o que mudou por causa deles estão em
+`04-auditoria-teco-e-reparos.md`. Nenhum documento desta gaveta é homologado nesta rodada.
+
 | documento | o que traz |
 |---|---|
 | `00-relatorio-de-corpus.md` | inventário real: o que a herança tem, o que a frente desta semana acrescenta, e o que falta |
 | `01-conflito-de-registro.md` | por que a gaveta nasceu com frente nova em vez de reusar `CALCULADORA` |
 | `02-recuperacao-dos-dois-binarios.md` | dois PDFs que eram placeholders de 481 e 95 bytes — um recuperado, um bloqueado com motivo medido |
+| `03-cruzamento-fonte-ficha.md` | **o mapa de identidade**: código de endpoint × catálogo × ficha pública × DOI/versão. Produzido por exigência da auditoria Teco, que reprovou a consolidação sem ele |
 
 ### A herança — pacote `DOM-HAB-R1`, por referência
 
@@ -78,6 +83,21 @@ sob nomenclatura de autor:
 **Consequência:** esta gaveta nasce com **stubs**, não com fichas duplicadas. Ficha própria cabe só
 ao que ainda não tem nenhuma — Ripper/LILD, Seixas 2024, Barth 2016, Salcido 2016, as normas, e o
 que a frente desta semana apurou.
+
+**Mas a decisão de stub não se toma pelo código de endpoint.** A auditoria Teco mostrou que os
+códigos da herança estão **deslocados em relação ao catálogo mestre** (a partir de González, todo o
+resto está +1), e que `A03` significa coisas diferentes nos dois lados. O mapa correto está em
+`03-cruzamento-fonte-ficha.md`: a identidade da obra é **autor + ano + DOI/versão**; o código é
+apenas proveniência.
+
+**Três consequências desse cruzamento que mudam o plano:**
+- **Park não está ausente** — está em `fundamentos/`, e o que confunde é o PDF em `03_originais` se
+  chamar `A03-S1_**Jiang**_2022_...`, com o nome de outro autor. Renomear o binário é pré-requisito
+  da custódia.
+- **Faghih são duas publicações** — a WREC (DOI `10.3384/ecp110571946`) e o artigo de *Energy and
+  Buildings* (DOI `10.1016/j.enbuild.2011.01.002`). Ficham-se as duas, com nota de relação.
+- **Santos 2021 não está no catálogo nem na herança** — é ficha do acervo público sem proveniência
+  no corpus herdado, e entra com essa declaração.
 
 ## O que já existe e serve de régua
 
@@ -107,7 +127,8 @@ pública desta gaveta é escrita sem passar por eles:
 1. Triagem das 29 fontes do catálogo mestre: ficha própria, stub, ou já publicada
 2. **Custódia dos binários** — os 10 PDFs válidos ganham hash; os 2 placeholders vão para falha de
    coleta, não para lacuna de mérito
-3. Regeneração das 10 fichas do pacote no molde R4 (**sobrenome de autor**, nunca código de endpoint)
+3. Regeneração das 10 fichas do pacote no molde R4 (**sobrenome de autor**, nunca código de endpoint),
+   **depois** de reconciliar o mapa de identidade de `03-cruzamento-fonte-ficha.md`
 4. Fichas novas do que a frente desta semana trouxe
 5. Stubs de referência cruzada com bambu, boro e PU vegetal
 6. Reconciliação do aparelho editorial da herança
