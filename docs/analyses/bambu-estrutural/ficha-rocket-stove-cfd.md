@@ -5,12 +5,13 @@ autores: Yotam Stefanditya; Felicia Maya Puspita Anastasya Kusbagyo; Agus Kurnia
 ano: 2023
 doi: 10.2991/978-94-6463-284-2_3
 estado_documental: em-revisao-documental
-fonte_primaria: "nao-custodiada"
-vestigio_custodiado: "pareceres/fichas-leitura-20261121/ficha-rocket-stove-cfd.html"
+fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
-fonte_lida: null
-fonte_status: "primaria-nao-custodiada"
+fonte_lida: "_privado/fontes-academicas/2023-stefanditya-rocket-stove-cfd/original.pdf"
+hash_sha256: "3160d068bd398431ca2c32b8723f0c5e812a9e3cf4c7b9e716e6bf8155abef12"
+fonte_bytes: 536506
+pacote_fonte_privado: "fontes-academicas/2023-stefanditya-rocket-stove-cfd/original.pdf"
 hash_verificado_em: "2026-11-28"
 
 ---
@@ -30,7 +31,7 @@ hash_verificado_em: "2026-11-28"
 | **Páginas** | 12–19 |
 | **Publicação** | 9 nov. 2023 |
 | **DOI** | [10.2991/978-94-6463-284-2_3](https://doi.org/10.2991/978-94-6463-284-2_3) |
-| **ISBN/ISSN** | ISBN 978-94-6463-284-2; ISSN 2352-5401 |
+| **ISBN/ISSN** | ISBN 978-94-6463-284-2 (impresso); ISSN 2352-5401 — da série AISR, **não impresso no artigo** |
 | **Instituição** | Polytechnic ATMI Surakarta, Indonésia |
 | **Fonte analisada** | PDF integral original em inglês |
 

@@ -5,12 +5,13 @@ autores: Xinzhou Wang; Dali Cheng; Xianai Huang; Lulu Song; Wenli Gu; Xingyu Lia
 ano: 2020
 doi: 10.1186/s10086-020-01899-8
 estado_documental: em-revisao-documental
-fonte_primaria: "nao-custodiada"
-vestigio_custodiado: "pareceres/fichas-leitura-20261121/ficha-high-temperature-saturated-steam-moso-bamboo.html"
+fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
-fonte_lida: null
-fonte_status: "primaria-nao-custodiada"
+fonte_lida: "_privado/fontes-academicas/2020-wang-moso-vapor-saturado/original.pdf"
+hash_sha256: "e73f4b50cd0faf10b4d268ce867fcef9ddabb17ce7a313196464e8013731a623"
+fonte_bytes: 2360308
+pacote_fonte_privado: "fontes-academicas/2020-wang-moso-vapor-saturado/original.pdf"
 hash_verificado_em: "2026-11-28"
 
 ---

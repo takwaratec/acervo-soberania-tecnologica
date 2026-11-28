@@ -5,12 +5,13 @@ autores: Weiwei Shangguan; Yingchun Gong; Rongjun Zhao; Haiqing Ren
 ano: 2016
 doi: 10.1007/s10086-016-1574-3
 estado_documental: em-revisao-documental
-fonte_primaria: "nao-custodiada"
-vestigio_custodiado: "pareceres/fichas-leitura-20261121/ficha-effects-heat-treatment-bamboo-scrimber.html"
+fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
-fonte_lida: null
-fonte_status: "primaria-nao-custodiada"
+fonte_lida: "_privado/fontes-academicas/2016-shangguan-heat-treatment-bambu-scrimber/original.pdf"
+hash_sha256: "299a392b83a551c05307b4c2d4850150aabdab6a280a03d859c4d6471ce044d4"
+fonte_bytes: 1671282
+pacote_fonte_privado: "fontes-academicas/2016-shangguan-heat-treatment-bambu-scrimber/original.pdf"
 hash_verificado_em: "2026-11-28"
 
 ---

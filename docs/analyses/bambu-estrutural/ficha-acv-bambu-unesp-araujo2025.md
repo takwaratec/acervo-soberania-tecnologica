@@ -5,13 +5,14 @@ autores: Letícia Medeiros de Araujo; Bruno Fernando Gianelli; Sandro Donnini Ma
 ano: 2025
 doi: 10.14295/bjs.v4i4.719
 estado_documental: em-revisao-documental
-fonte_primaria: "nao-custodiada"
-vestigio_custodiado: "pareceres/fichas-leitura-20261121/ficha-acv-bambu-unesp-araujo2025.html"
+fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
-fonte_lida: null
-fonte_status: "primaria-nao-custodiada"
+fonte_lida: "_privado/fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf"
+hash_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
+fonte_bytes: 427717
+pacote_fonte_privado: "fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf"
 hash_verificado_em: "2026-11-28"
 
 ---

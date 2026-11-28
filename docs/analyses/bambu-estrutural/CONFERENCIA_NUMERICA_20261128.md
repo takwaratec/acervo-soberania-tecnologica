@@ -76,22 +76,45 @@ voltarem como pendência:
 | Pimentel: "ficha diz 3 de 6 trincaram" | a ficha diz "três após sete minutos" **e** "ao final, somente uma das seis não trincou" — correto |
 | Ruggiero: "ficha apresenta simulação como desempenho" | a ficha diz "valida a viabilidade … por simulações (Karamba 3D)" — correto |
 
+## Custódia das sete fontes ausentes — fechada em 28/11
+
+As sete fichas sem fonte primária foram supridas: os PDFs originais foram obtidos em repositório ou
+editora, com licença aberta declarada, e custodiados em
+`_privado/fontes-academicas/<ano>-<slug>/original.pdf` com sha256 registrado no front matter de cada ficha.
+
+| ficha | fonte obtida | licença | páginas | bytes |
+|---|---|---|---|---|
+| china-bamboo-connections-review-2019 | Hong et al., *J. Renewable Materials* v. 7 n. 8 | acesso aberto TSP | 18 | 2.440.404 |
+| ficha-acv-bambu-unesp-araujo2025 | Araujo et al., *Brazilian Journal of Science* 4(4) | acesso aberto | 16 | 427.717 |
+| ficha-effects-heat-treatment-bamboo-scrimber | Shangguan et al., *J. Wood Sci.* 2016 | CC BY (híbrido) | 9 | 1.671.282 |
+| ficha-high-temperature-saturated-steam-moso-bamboo | Wang et al., *J. Wood Sci.* 66:52 (2020) | CC BY (GOLD) | 9 | 2.360.308 |
+| oliveira-2025-tratamentos-termicos-durabilidade | Oliveira et al., *Ambiente Construído* 25 (2025) | SciELO acesso aberto | 13 | 959.437 |
+| ficha-rocket-stove-cfd | Stefanditya et al., *AISR* (2023) | acesso aberto Atlantis | 8 | 536.506 |
+| pereira-2012-projeto-bambu | Pereira, Livre-Docência Unesp/Bauru 2012 | repositório Unesp | 210 | 2.391.412 |
+
+**Conferência refeita contra os PDFs.** Números afirmados nas sete fichas foram medidos no texto integral:
+todos localizados, exceto duas referências bibliográficas (faixa de páginas 713–730 de Hong et al. e o
+ISSN 2352-5401 da série AISR, que não é impresso no artigo — agora marcado como metadado externo).
+As 36 linhas antes declaradas `NAO_ENCONTRADO` deixam de existir como lacuna: eram ausência de fonte, não
+divergência de ficha.
+
+**Defeito de elo, segunda forma:** em `oliveira-2025` o `hash_sha256` registrado era o **do PDF do SciELO**
+(`fcf4d56d…`), enquanto o `fonte_lida` apontava para o HTML da ficha (`218207f2…`). Caminho e hash
+apontavam para objetos diferentes — o hash provava a existência de um arquivo que não era o declarado.
+
 ## Aberto, nomeado
 
-- **7 fichas sem fonte primária custodiada:** `china-bamboo-connections-review-2019`,
-  `ficha-acv-bambu-unesp-araujo2025`, `ficha-effects-heat-treatment-bamboo-scrimber`,
-  `ficha-high-temperature-saturated-steam-moso-bamboo`, `oliveira-2025-tratamentos-termicos-durabilidade`,
-  `ficha-rocket-stove-cfd`, `pereira-2012-projeto-bambu`. Os números dessas fichas **não** foram
-  conferidos contra o artigo; os registros dizem isso arquivo por arquivo.
-- **Tarverdi:** divergência interna da fonte (7,015 × 7,15) sem eleição de valor.
+- **Tarverdi:** divergência interna da fonte (7,015 no texto × 7,15 na Tabela 11) sem eleição de valor.
 - **Guadua 2014:** "10 colmos" — o resumo sugere 10 no total, o método lê-se como 10 por região (30).
   Fonte ambígua; a ficha não elege valor.
 - **Sá 2022:** §7 e "Relações" afirmam uso direto para dimensionamento de painéis, contradizendo a §8
-  desta mesma rodada. Pendente de decisão de redação.
+  desta rodada. Pendente de decisão de redação.
 - **Laroque 2022:** *Pinus elliottii*, zero ocorrências de "bambu" — o par não pertence ao eixo bambu.
+- **Custódia externa:** `drive:` segue em `invalid_grant`; as sete fontes estão custodiadas no acervo
+  local e **não** no drive eleito `TakwaraTec_Acervo/00_CUSTODIA_R4/`. Sincronizar exige reconexão OAuth.
 
 ## Estado
 
 - 49 fichas `em-revisao-documental`; **nenhuma homologada** nesta rodada (a PDMS segue homologada por
   ato anterior, não por este trabalho).
-- 42 fichas com fonte primária custodiada e hash verificado; 7 sem fonte, declaradas.
+- **49 de 49 com fonte primária custodiada**, hash verificado e números conferidos contra o texto.
