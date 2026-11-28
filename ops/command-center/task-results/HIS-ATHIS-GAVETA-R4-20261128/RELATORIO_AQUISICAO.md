@@ -114,3 +114,22 @@ por arquivo. Nenhum deles conta como custódia, e todos seguem listados como lac
 `VEREDITO: PASS · NOVOS: 0` na R5 (commit `6a7affc`), com 9/9 hashes da quarentena conferidos,
 50/50 hashes dos binários, 7.533 páginas medidas e nenhum dos 9 recusados de volta ao inventário.
 Histórico completo das cinco rodadas em `auditoria/TECO_CUSTODIA_HIS_ATHIS.md`.
+
+## 12. Custódia definitiva no Drive — feita e conferida
+
+Drive pessoal reautenticado pelo titular. Os binários foram para o remoto de custódia, na estrutura dos
+lotes anteriores (`CustodiaAcervo/<lote>/pdf/`):
+
+```
+gdrive-custodia:CustodiaAcervo/his-athis-gaveta-r4-20261128/
+├── pdf/                      50 arquivos · 931,4 MiB
+├── quarentena/               9 recusados + manifesto
+├── MANIFESTO_BINARIOS.txt    sha256, páginas
+└── MANIFESTO_QUARENTENA.txt  sha256, bytes, motivo
+```
+
+Verificação por `rclone check --one-way`: **50 de 50 arquivos casando, 0 diferenças**; quarentena
+**10 de 10, 0 diferenças**. Registro por obra em `custodia/CUSTODIA_DRIVE.json`, com sha256, bytes,
+páginas e o caminho exato no Drive — o git versiona o registro, não o binário.
+
+O scratch local (`.../obras/custodia/pdf/`) continua como cópia de trabalho; o Drive é a custódia.
