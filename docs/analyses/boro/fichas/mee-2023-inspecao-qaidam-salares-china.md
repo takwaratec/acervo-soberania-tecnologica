@@ -25,7 +25,7 @@ frente: BORO
 
 > **Síntese.** Fonte primária da inspeção chinesa que expôs a Bacia de Qaidam.
 > Sobreprodução de **78,8% / 70,7% / 57,9% / 84,1%** acima da licença entre 2019 e 2022;
-> capacidade construída de **500 mil t** contra licença **3,8 vezes menor**; **1,28
+> capacidade construída de **5 milhões t** contra licença **3,8 vezes menor**; **1,28
 > milhão de mu** de tanques sem estudo de impacto nem licença de solo; **126 milhões de
 > m³** de salmoura retirados ilegalmente; cerca de **2,5 milhões de mu** de área ocupada
 > ilegalmente, com **4.086 mu** de pastagem natural. **A palavra boro aparece ZERO

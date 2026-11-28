@@ -3,7 +3,7 @@ tipo_documental: ficha-academica
 titulo: "Liese: preservação do bambu em serviço e o descarte de 'bambu envenenado'"
 titulo_original: "Preservation of Bamboo in Service"
 autores: "Liese, Walter"
-ano: null
+ano: 1986
 instituicao: "Universidade de Hamburgo — Cátedra de Biologia da Madeira"
 estado_documental: em-revisao-documental
 homologacao_automatica: false

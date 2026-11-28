@@ -25,12 +25,12 @@ fonte_primaria: HTML integral custodiado (33.953 b)
 # O que a lei europeia diz sobre o boro — e não é "cancerígeno"
 
 > **Síntese.** O Regulamento Delegado (UE) 2023/1435 classifica, no anexo VI do CLP,
-> **quatro entradas** de boro como **Repr. 1B, H360FD**: ácido bórico (CAS
+> **três índices** de boro como **Repr. 1B, H360FD**: ácido bórico (CAS
 > 10043-35-3), trióxido de diboro (CAS 1303-86-2) e o grupo dos tetraboratos de
 > dissódio — anidro (1330-43-4), deca-hidratado (1303-96-4) e penta-hidratado
 > (12179-04-3). Aplica-se a partir de **1º de fevereiro de 2025**.
 
-## 1. As quatro entradas
+## 1. Os três índices — e a quarta entrada que não é boro
 
 | Índice | Substância | CAS | Classificação |
 |---|---|---|---|

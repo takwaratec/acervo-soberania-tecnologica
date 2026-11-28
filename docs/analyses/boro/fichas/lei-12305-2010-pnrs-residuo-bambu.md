@@ -70,7 +70,7 @@ idêntica a uma ausência real: sem o controle positivo, o número falso passari
 **A ausência é de listagem, não de avaliação.** A lei não isenta o bambu: ela sequer o
 considera como categoria.
 
-## 3. Competências (art. 6º)
+## 3. Os quatro sistemas (art. 2º) e o que o art. 13 equipara
 
 Normas a serem observadas vêm de quatro sistemas: **Sisnama** (meio ambiente), **SNVS**
 (vigilância sanitária), **Suasa** (sanidade agropecuária) e **Sinmetro** (metrologia).

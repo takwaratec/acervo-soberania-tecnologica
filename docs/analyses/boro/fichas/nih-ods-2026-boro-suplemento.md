@@ -3,7 +3,7 @@ tipo_documental: ficha-tecnica-de-produto
 titulo: "Boro na alimentação e em suplementos — o que o NIH registra e o que ele não estabelece"
 titulo_original: "Boron — Health Professional Fact Sheet"
 autores: "National Institutes of Health — Office of Dietary Supplements"
-ano: 2026
+ano: 2022
 instituicao: NIH / ODS (EUA)
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -19,7 +19,7 @@ hash_sha256: "7fba521b49df48b5b32119e333dcd7f3ffd22bc03e23e2c37fd37178056552cd"
 fonte_bytes: 9051
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_Consumer_20260807.extracao.md"
 hash_verificado_em: "2026-11-28"
-fonte_primaria: HTML custodiado (200.105 b) + extração integral, snapshot 2026-11-16
+fonte_primaria: HTML custodiado (9.051 b Consumer + 28.937 b Health Professional) + extração integral, snapshot 2026-11-16
 ---
 
 # Boro não é nutriente essencial — e o limite é 20 mg/dia

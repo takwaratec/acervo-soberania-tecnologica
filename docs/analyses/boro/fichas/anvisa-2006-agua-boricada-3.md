@@ -38,8 +38,14 @@ fonte_primaria: PDF custodiado (157.537 b) + extração integral (75.987 b)
 | Campo | Dado |
 |---|---|
 | **Norma** | RDC ANVISA nº 199, de 26/10/2006 |
-| **Anexo** | Regulamento técnico de antissépticos |
-| **Natureza** | norma sanitária brasileira vigente |
+| **Documento custodiado** | **Anexo I** da lista de notificação simplificada de produtos saneantes |
+| **Natureza** | trecho de norma sanitária brasileira vigente |
+
+**Ressalva de custódia (2026-11-28).** O arquivo custodiado não é o regulamento técnico de
+antissépticos em corpo inteiro: é o **Anexo I** da lista de notificação simplificada, e não
+traz o número da RDC nem a data de 26/10/2006 — esses vêm de índice externo. As exigências
+de especificação de produto que a ficha transcreve estão nesse anexo e conferem; o que não
+se pode dizer, a partir dele, é que se leu a RDC 199.
 
 ## 2. Especificação do produto
 

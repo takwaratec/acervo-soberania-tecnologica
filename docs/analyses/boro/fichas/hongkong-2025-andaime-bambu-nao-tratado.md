@@ -1,6 +1,6 @@
 ---
 tipo_documental: norma-ou-regulamento
-titulo: "Hong Kong: 50 mil toneladas por ano de andaime de bambu — e o bambu não é tratado"
+titulo: "Hong Kong: 50 mil toneladas por ano de andaime de bambu — e o código recomenda tratar"
 titulo_original: "Guidelines on the Design and Construction of Bamboo Scaffolds / Code of Practice for Bamboo Scaffolding Safety"
 autores: "Buildings Department (HKSAR); Labour Department (HKSAR)"
 ano: 2025
@@ -22,14 +22,22 @@ hash_verificado_em: "2026-11-28"
 fonte_primaria: 2 PDFs custodiados — BD 25 p (851.269 b); Labour Dept 60 p (7.408.618 b)
 ---
 
-# O maior fluxo efêmero do mundo é de bambu **não tratado**
+# O maior fluxo efêmero do mundo é de bambu que o código **recomenda tratar**
 
 > **Síntese.** Hong Kong descarta **mais de 50.000 toneladas por ano** de resíduo de
 > andaime de bambu como resíduo de construção. É o maior fluxo efêmero de bambu
-> documentado no mundo. **E esse bambu não passa por tratamento químico:** as
-> diretrizes oficiais exigem apenas **secagem ao ar, na vertical, em ambiente
-> coberto, por ao menos 3 meses**. Nas 25 páginas da norma de projeto, as palavras
-> *boro*, *borato*, *preservativo*, *químico* e *tratamento* aparecem **zero vezes**.
+> documentado no mundo. **E o código oficial recomenda que esse bambu seja tratado:** a
+> p. 23 (impressa 19) diz, literalmente, *"Bamboo should preferably be treated for
+> termite-resistance."* A exigência operacional que a norma detalha é outra — secagem ao
+> ar, na vertical, em ambiente coberto, por ao menos 3 meses. Nas 25 páginas da norma de
+> projeto, as palavras *boro*, *borato*, *preservativo* e *químico* aparecem **zero
+> vezes** (varredura conferida: *treatment* 0, *treated* **1** — a da p. 23).
+>
+> **Correção de 2026-11-28.** O título dizia "não tratado" e a síntese afirmava que o
+> bambu não passa por tratamento químico. A contagem de *treatment* era exata (0) e
+> sustentava a conclusão errada: o documento usa **treated**, uma vez, para recomendar o
+> tratamento. Contar a forma que falta e concluir ausência de conteúdo é o mesmo erro de
+> método que a ficha da Lei 12.305 registra em outro lugar.
 
 ## 1. O volume — dado NÃO custodiado
 

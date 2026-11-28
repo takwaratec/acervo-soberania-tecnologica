@@ -55,11 +55,12 @@ padrão. Comparações por ANOVA de uma via, p<0,05.
 ## 3. O achado desta ficha para a gaveta do boro
 
 **A palavra que não aparece no artigo é boro como contaminante.** O estudo inteiro existe
-porque o efluente da mina de bórax carrega arsênio. O boro aparece **duas vezes, e apenas
-como contexto econômico**: para dizer que 70% da reserva mundial está na Turquia e que a
-extração tem impacto ambiental. Não há medição de boro, nem na entrada nem na saída.
+porque o efluente da mina de bórax carrega arsênio. O boro aparece **14 vezes** no texto (e *borax* 10) — a ficha dizia duas, contagem que não
+se reproduz. Em todas elas o boro entra como **contexto econômico**: para dizer que 70% da
+reserva mundial está na Turquia e que a extração tem impacto ambiental. Não há medição de
+boro, nem na entrada nem na saída do wetland — o que o estudo mede é arsênio.
 
-Isso é o padrão que a seção 19 do artigo descreve: **o passivo da cadeia do boro é medido
+Isso é o padrão que a discussão do artigo descreve: **o passivo da cadeia do boro é medido
 sob outro nome**, e a norma que se aplica é a do arsênio.
 
 ## 4. Avaliação crítica

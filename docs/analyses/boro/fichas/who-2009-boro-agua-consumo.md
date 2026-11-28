@@ -32,7 +32,8 @@ frente: BORO
 > reprodutivo-desenvolvimental, não carcinogênico — a própria OMS registra que os
 > ensaios de mutagenicidade foram negativos e que estudos de longo prazo em ratos e
 > camundongos **não aumentaram a incidência de tumores**. Concentrações típicas:
-> **abaixo de 0,5 mg/L** na maior parte do mundo.
+> **abaixo de 0,5 mg/L** em **águas superficiais**, fora de áreas de boro natural alto — não é
+> afirmação sobre água de consumo no mundo.
 
 ## 1. Dados gerais
 
@@ -41,7 +42,7 @@ frente: BORO
 | **Documento** | *Boron in drinking-water* — background document for the WHO Guidelines for Drinking-water Quality |
 | **Autor institucional** | World Health Organization |
 | **Ano** | 2009 (avaliação toxicológica incorporada ao GDWQ 4ª ed.) |
-| **Páginas** | 16 (extração custodiada: 78.125 caracteres) |
+| **Páginas** | 16 (extração custodiada: **76.707 caracteres**) |
 | **Natureza** | documento técnico de referência — não é norma brasileira |
 | **Fonte** | PDF integral; extração conservadora, sem OCR, sem correção silenciosa |
 
@@ -68,11 +69,12 @@ ao boro.
 
 ## 3. Ocorrência
 
-- **A maior parte do mundo: abaixo de 0,5 mg/L** em água de consumo.
+- **Águas superficiais: abaixo de 0,5 mg/L** fora de áreas de boro natural alto. A formulação
+  "na maior parte do mundo" é da ficha de 2022 e foi importada para cá indevidamente.
 - Águas superficiais na América do Norte (Canadá, EUA): **0,02 a 360 mg/L** em
   depósitos ricos em boro; típico **< 0,1 mg/L**, percentil 90 ≈ **0,4 mg/L**.
 - Água de consumo no Chile, Alemanha, Reino Unido e EUA: **0,01 a 15,0 mg/L**, com a
-  maioria abaixo de 0,5 mg/L.
+  maioria abaixo de 0,5 mg/L — em **águas superficiais**.
 
 **A cauda de 360 mg/L é geologia, não contaminação.** Depósitos boratíferos elevam a
 concentração natural — o que importa para quem interpreta medição de campo.

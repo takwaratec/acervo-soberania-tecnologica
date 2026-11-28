@@ -26,7 +26,7 @@ frente: BORO
 > **Síntese.** A ficha química da OMS fixa o **valor de referência em 2,4 mg/L
 > (2.400 µg/L)** e declara a origem natural: boro em água subterrânea vem
 > primariamente da **lixiviação de rochas e solos com boratos e borossilicatos**.
-> Nomeia quatro usos industriais — **vidro, sabões e detergentes, e retardantes de
+> Nomeia três usos industriais — **vidro, sabões e detergentes, e retardantes de
 > chama** — e registra que a contribuição de efluente doméstico para boro em água
 > superficial **diminuiu de forma significativa** e segue caindo. Ocorrência típica
 > mundial: **abaixo de 0,5 mg/L**.
@@ -82,7 +82,10 @@ A ficha repete a base da ficha de 2009:
 **Força:** é a versão **oficial e citável** do valor de 2,4 mg/L — 2 páginas, linguagem
 de norma, sem derivação (a derivação está na ficha de 2009).
 
-**Limite:** por ser resumo, **omite a cadeia de cálculo** (BMDL05, fator 60, alocação
+**Limite — corrigido em 2026-11-28:** esta ficha dizia que o resumo "omite a cadeia de
+cálculo". A p. 351 do próprio documento traz **TDI 0,17 mg/kg/dia**, **BMDL05 de 10,3
+mg/kg/dia**, **fator de incerteza 60** e **60 kg** de peso corporal. O que a ficha de 2022
+condensa é a alocação (40% à água, 2 L/dia), que a de 2009 desenvolve. Dizia omitir: (BMDL05, fator 60, alocação
 40%). Quem cita só esta ficha não consegue auditar o número.
 
 **Uso no acervo:** citação canônica do valor; o cálculo fica na ficha

@@ -84,8 +84,11 @@ assimetria central desta ficha.
   de 80–100% (controle) para 40 (1%) e 0 (3%).
 - **Controle (imersão em água):** "praticamente não apresentou resistência", com
   índice de deterioração entre **80% e 100%**.
-- **Solo:** concentrações de metais foram mais expressivas nos locais com material
-  tratado. Sobre a distribuição ao longo da haste, a Tabela 3 **não mostra tendência**:
+- **Solo:** as concentrações de **cromo** foram mais expressivas nos locais com material
+  tratado. Para o **cobre**, a fonte diz o contrário do que "metais" sugere: as médias
+  ficaram **muito próximas** às dos locais com bambu sem tratamento. A generalização por
+  "metais" apaga a diferença entre os dois elementos — e é o cobre que a ficha usa para
+  falar de lixiviação. Sobre a distribuição ao longo da haste, a Tabela 3 **não mostra tendência**:
   os autores descrevem "comportamento aleatório". Coeficientes de variação: **cobre
   14%**, **cromo 66%**. A Tabela 4 (solo) relata médias **sem diferença significativa**
   (Tukey p>0,05) — ressalva que vale para as comparações de solo, não como selo geral

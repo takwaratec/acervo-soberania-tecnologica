@@ -67,7 +67,7 @@ exposição e efeito — e expressa o resultado em **ponto de impacto de toxicid
 ocupacional e ambiental**.
 
 **Depois há a normalização:** cada categoria é dividida pelo impacto de referência de
-uma população, e os resultados passam a ser lidos em **milipontos (mPt)** [fonte, p. 20].
+uma população, e os resultados passam a ser lidos em **milipontos (mPt)** [fonte, p. 19 impressa = p. 7 do PDF].
 
 **Portanto:** "93% de HCT" significa *"a categoria de toxicidade carcinogênica foi a que
 mais contribuiu em milipontos normalizados, entre as sete avaliadas"*. **Não significa**
@@ -111,9 +111,15 @@ contra-intuitivo é o valor do trabalho.
 
 **Limites — e são sérios:**
 
-- **Uma única unidade produtiva, num único município.** O Acre não é polo de produção
-  de bambu. **Extrapolar o percentual é erro.** Não há, nesta gaveta, fonte que descreva
-  a cadeia do Sudeste ou do Sul — nem para afirmar escala industrial, nem para negá-la.
+- **Uma única unidade produtiva, num único município.** O percentual vale para **um
+  colmo, um município, uma unidade**. **Extrapolar é erro.** Não há, nesta gaveta, fonte
+  que descreva a cadeia do Sudeste ou do Sul — nem para afirmar escala industrial, nem para
+  negá-la.
+- **Correção de 2026-11-28.** Esta ficha dizia "o Acre não é polo de produção de bambu", e
+  é o contrário do que o próprio artigo afirma: ele registra **62% do território do estado**
+  com ocorrência de bambu (**94.600 km²**), "one of the largest global reserves". A
+  ressalva metodológica correta é sobre a **amostra** (uma unidade), não sobre o potencial
+  do estado.
 - **Sete categorias foram selecionadas**, não as 18 do ReCiPe. O percentual depende
   desse recorte.
 - **ACV atribucional do berço ao portão**: não modela fim de vida do produto acabado.

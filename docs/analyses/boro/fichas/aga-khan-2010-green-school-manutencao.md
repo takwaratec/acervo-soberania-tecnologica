@@ -5,7 +5,7 @@ titulo_original: "2010 On Site Review Report — Green School, Bali, Indonesia"
 autores: "Shim, Brigitte"
 ano: 2010
 instituicao: Aga Khan Award for Architecture
-serie: On Site Review Report 3663.IDA, 32 páginas
+serie: On Site Review Report 3663.IDA, 83 páginas
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
@@ -20,7 +20,7 @@ hash_sha256: "840fb6d0e3362bd489a9e56bf7e9a7b508b8ffdf25052edb44c21277042e1511"
 fonte_bytes: 9147035
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/AgaKhan_2010_GreenSchool_alt.pdf"
 hash_verificado_em: "2026-11-28"
-fonte_primaria: PDF integral custodiado (5.855.869 b), 32 páginas; cópia alternativa de 9,1 MB
+fonte_primaria: PDF integral custodiado (9.147.035 b), 83 páginas
 ---
 
 # A manutenção da Green School, medida em anos
