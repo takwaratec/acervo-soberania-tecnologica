@@ -1,0 +1,645 @@
+{
+ "arquivos": [
+  {
+   "arquivo": "abreu-2025-habitacao-interesse-social.p01.jsonl",
+   "obra": "abreu-2025-habitacao-interesse-social",
+   "linhas": 56,
+   "invalidas": 0,
+   "bytes": 16354
+  },
+  {
+   "arquivo": "araujo-2019-assessoria-tecnica.p01.jsonl",
+   "obra": "araujo-2019-assessoria-tecnica",
+   "linhas": 93,
+   "invalidas": 0,
+   "bytes": 25823
+  },
+  {
+   "arquivo": "barretto-2024-assessoria-tecnica.p01.jsonl",
+   "obra": "barretto-2024-assessoria-tecnica",
+   "linhas": 103,
+   "invalidas": 0,
+   "bytes": 28218
+  },
+  {
+   "arquivo": "barretto-2024-assessoria-tecnica.p02.jsonl",
+   "obra": "barretto-2024-assessoria-tecnica",
+   "linhas": 132,
+   "invalidas": 0,
+   "bytes": 38441
+  },
+  {
+   "arquivo": "barretto-2024-assessoria-tecnica.p03.jsonl",
+   "obra": "barretto-2024-assessoria-tecnica",
+   "linhas": 58,
+   "invalidas": 0,
+   "bytes": 18454
+  },
+  {
+   "arquivo": "barroso-2025-assessoria-tecnica.p01.jsonl",
+   "obra": "barroso-2025-assessoria-tecnica",
+   "linhas": 101,
+   "invalidas": 0,
+   "bytes": 29846
+  },
+  {
+   "arquivo": "barroso-2025-assessoria-tecnica.p02.jsonl",
+   "obra": "barroso-2025-assessoria-tecnica",
+   "linhas": 93,
+   "invalidas": 0,
+   "bytes": 29570
+  },
+  {
+   "arquivo": "barroso-2025-assessoria-tecnica.p03.jsonl",
+   "obra": "barroso-2025-assessoria-tecnica",
+   "linhas": 8,
+   "invalidas": 0,
+   "bytes": 2453
+  },
+  {
+   "arquivo": "bastos-2023-athis.p01.jsonl",
+   "obra": "bastos-2023-athis",
+   "linhas": 145,
+   "invalidas": 0,
+   "bytes": 49154
+  },
+  {
+   "arquivo": "bastos-2023-athis.p02.jsonl",
+   "obra": "bastos-2023-athis",
+   "linhas": 165,
+   "invalidas": 0,
+   "bytes": 50052
+  },
+  {
+   "arquivo": "bastos-2023-athis.p03.jsonl",
+   "obra": "bastos-2023-athis",
+   "linhas": 57,
+   "invalidas": 0,
+   "bytes": 15685
+  },
+  {
+   "arquivo": "borel-2020-assessoria-tecnica.p01.jsonl",
+   "obra": "borel-2020-assessoria-tecnica",
+   "linhas": 108,
+   "invalidas": 0,
+   "bytes": 35419
+  },
+  {
+   "arquivo": "borel-2020-assessoria-tecnica.p02.jsonl",
+   "obra": "borel-2020-assessoria-tecnica",
+   "linhas": 106,
+   "invalidas": 0,
+   "bytes": 35366
+  },
+  {
+   "arquivo": "borel-2020-assessoria-tecnica.p03.jsonl",
+   "obra": "borel-2020-assessoria-tecnica",
+   "linhas": 139,
+   "invalidas": 0,
+   "bytes": 43170
+  },
+  {
+   "arquivo": "camacho-2016-assistencia-tecnica.p01.jsonl",
+   "obra": "camacho-2016-assistencia-tecnica",
+   "linhas": 144,
+   "invalidas": 0,
+   "bytes": 44118
+  },
+  {
+   "arquivo": "campos-2023-assistencia-tecnica-rural.p01.jsonl",
+   "obra": "campos-2023-assistencia-tecnica-rural",
+   "linhas": 147,
+   "invalidas": 0,
+   "bytes": 46019
+  },
+  {
+   "arquivo": "campos-2023-assistencia-tecnica-rural.p02.jsonl",
+   "obra": "campos-2023-assistencia-tecnica-rural",
+   "linhas": 5,
+   "invalidas": 0,
+   "bytes": 1640
+  },
+  {
+   "arquivo": "cardoso-2022-assessoria-tecnica.p01.jsonl",
+   "obra": "cardoso-2022-assessoria-tecnica",
+   "linhas": 45,
+   "invalidas": 0,
+   "bytes": 13929
+  },
+  {
+   "arquivo": "carvalho-2025-distrito-federal.p01.jsonl",
+   "obra": "carvalho-2025-distrito-federal",
+   "linhas": 126,
+   "invalidas": 0,
+   "bytes": 37652
+  },
+  {
+   "arquivo": "carvalho-2025-distrito-federal.p02.jsonl",
+   "obra": "carvalho-2025-distrito-federal",
+   "linhas": 92,
+   "invalidas": 0,
+   "bytes": 26353
+  },
+  {
+   "arquivo": "castro-2026-athis.p01.jsonl",
+   "obra": "castro-2026-athis",
+   "linhas": 95,
+   "invalidas": 0,
+   "bytes": 27404
+  },
+  {
+   "arquivo": "chaves-2019-reassentamento-belo-monte.p01.jsonl",
+   "obra": "chaves-2019-reassentamento-belo-monte",
+   "linhas": 67,
+   "invalidas": 0,
+   "bytes": 20479
+  },
+  {
+   "arquivo": "costa-2026-assistencia-tecnica.p01.jsonl",
+   "obra": "costa-2026-assistencia-tecnica",
+   "linhas": 109,
+   "invalidas": 0,
+   "bytes": 33938
+  },
+  {
+   "arquivo": "falcao-2020-assistencia-tecnica.p01.jsonl",
+   "obra": "falcao-2020-assistencia-tecnica",
+   "linhas": 102,
+   "invalidas": 0,
+   "bytes": 31719
+  },
+  {
+   "arquivo": "falcao-2020-assistencia-tecnica.p02.jsonl",
+   "obra": "falcao-2020-assistencia-tecnica",
+   "linhas": 124,
+   "invalidas": 0,
+   "bytes": 34249
+  },
+  {
+   "arquivo": "falcao-2020-assistencia-tecnica.p03.jsonl",
+   "obra": "falcao-2020-assistencia-tecnica",
+   "linhas": 122,
+   "invalidas": 0,
+   "bytes": 35790
+  },
+  {
+   "arquivo": "freitas-2022-assistencia-tecnica.p01.jsonl",
+   "obra": "freitas-2022-assistencia-tecnica",
+   "linhas": 113,
+   "invalidas": 0,
+   "bytes": 31795
+  },
+  {
+   "arquivo": "freitas-2022-assistencia-tecnica.p02.jsonl",
+   "obra": "freitas-2022-assistencia-tecnica",
+   "linhas": 130,
+   "invalidas": 0,
+   "bytes": 40565
+  },
+  {
+   "arquivo": "freitas-2022-assistencia-tecnica.p03.jsonl",
+   "obra": "freitas-2022-assistencia-tecnica",
+   "linhas": 134,
+   "invalidas": 0,
+   "bytes": 41352
+  },
+  {
+   "arquivo": "freitas-2022-assistencia-tecnica.p04.jsonl",
+   "obra": "freitas-2022-assistencia-tecnica",
+   "linhas": 58,
+   "invalidas": 0,
+   "bytes": 17780
+  },
+  {
+   "arquivo": "friedrich-2022-assistencia-tecnica.p01.jsonl",
+   "obra": "friedrich-2022-assistencia-tecnica",
+   "linhas": 66,
+   "invalidas": 0,
+   "bytes": 19889
+  },
+  {
+   "arquivo": "garrefa-2021-habitacao-interesse-social.p01.jsonl",
+   "obra": "garrefa-2021-habitacao-interesse-social",
+   "linhas": 42,
+   "invalidas": 0,
+   "bytes": 13708
+  },
+  {
+   "arquivo": "gomes-2019-assistencia-tecnica.p01.jsonl",
+   "obra": "gomes-2019-assistencia-tecnica",
+   "linhas": 140,
+   "invalidas": 0,
+   "bytes": 39553
+  },
+  {
+   "arquivo": "gomes-2019-assistencia-tecnica.p02.jsonl",
+   "obra": "gomes-2019-assistencia-tecnica",
+   "linhas": 100,
+   "invalidas": 0,
+   "bytes": 28172
+  },
+  {
+   "arquivo": "goncalves-2022-assistencia-tecnica.p01.jsonl",
+   "obra": "goncalves-2022-assistencia-tecnica",
+   "linhas": 166,
+   "invalidas": 0,
+   "bytes": 46030
+  },
+  {
+   "arquivo": "goncalves-2022-assistencia-tecnica.p02.jsonl",
+   "obra": "goncalves-2022-assistencia-tecnica",
+   "linhas": 100,
+   "invalidas": 0,
+   "bytes": 29889
+  },
+  {
+   "arquivo": "leal-2019-assistencia-tecnica.p01.jsonl",
+   "obra": "leal-2019-assistencia-tecnica",
+   "linhas": 108,
+   "invalidas": 0,
+   "bytes": 31296
+  },
+  {
+   "arquivo": "lenoir-2025-regularizacao-fundiaria.p01.jsonl",
+   "obra": "lenoir-2025-regularizacao-fundiaria",
+   "linhas": 168,
+   "invalidas": 0,
+   "bytes": 46195
+  },
+  {
+   "arquivo": "lenoir-2025-regularizacao-fundiaria.p02.jsonl",
+   "obra": "lenoir-2025-regularizacao-fundiaria",
+   "linhas": 135,
+   "invalidas": 0,
+   "bytes": 41332
+  },
+  {
+   "arquivo": "lenoir-2025-regularizacao-fundiaria.p03.jsonl",
+   "obra": "lenoir-2025-regularizacao-fundiaria",
+   "linhas": 129,
+   "invalidas": 0,
+   "bytes": 38338
+  },
+  {
+   "arquivo": "lenoir-2025-regularizacao-fundiaria.p04.jsonl",
+   "obra": "lenoir-2025-regularizacao-fundiaria",
+   "linhas": 87,
+   "invalidas": 0,
+   "bytes": 26316
+  },
+  {
+   "arquivo": "lima-2018-sol-nascente.p01.jsonl",
+   "obra": "lima-2018-sol-nascente",
+   "linhas": 129,
+   "invalidas": 0,
+   "bytes": 36372
+  },
+  {
+   "arquivo": "macedo-2025-assistencia-tecnica.p01.jsonl",
+   "obra": "macedo-2025-assistencia-tecnica",
+   "linhas": 105,
+   "invalidas": 0,
+   "bytes": 30367
+  },
+  {
+   "arquivo": "martins-2024-athis.p01.jsonl",
+   "obra": "martins-2024-athis",
+   "linhas": 108,
+   "invalidas": 0,
+   "bytes": 30730
+  },
+  {
+   "arquivo": "melo-2019-assistencia-tecnica.p01.jsonl",
+   "obra": "melo-2019-assistencia-tecnica",
+   "linhas": 142,
+   "invalidas": 0,
+   "bytes": 39822
+  },
+  {
+   "arquivo": "melo-2019-assistencia-tecnica.p02.jsonl",
+   "obra": "melo-2019-assistencia-tecnica",
+   "linhas": 124,
+   "invalidas": 0,
+   "bytes": 36869
+  },
+  {
+   "arquivo": "mendonca-2014-assessoria-tecnica.p01.jsonl",
+   "obra": "mendonca-2014-assessoria-tecnica",
+   "linhas": 60,
+   "invalidas": 0,
+   "bytes": 18447
+  },
+  {
+   "arquivo": "monteiro-2018-habitacao-interesse-social.p01.jsonl",
+   "obra": "monteiro-2018-habitacao-interesse-social",
+   "linhas": 30,
+   "invalidas": 0,
+   "bytes": 8963
+  },
+  {
+   "arquivo": "moura-2023-assistencia-tecnica.p01.jsonl",
+   "obra": "moura-2023-assistencia-tecnica",
+   "linhas": 128,
+   "invalidas": 0,
+   "bytes": 35937
+  },
+  {
+   "arquivo": "moura-2023-assistencia-tecnica.p02.jsonl",
+   "obra": "moura-2023-assistencia-tecnica",
+   "linhas": 65,
+   "invalidas": 0,
+   "bytes": 20327
+  },
+  {
+   "arquivo": "nascimento-2022-assistencia-tecnica.p01.jsonl",
+   "obra": "nascimento-2022-assistencia-tecnica",
+   "linhas": 53,
+   "invalidas": 0,
+   "bytes": 16982
+  },
+  {
+   "arquivo": "neres-2025-assistencia-tecnica.p01.jsonl",
+   "obra": "neres-2025-assistencia-tecnica",
+   "linhas": 138,
+   "invalidas": 0,
+   "bytes": 40237
+  },
+  {
+   "arquivo": "neres-2025-assistencia-tecnica.p02.jsonl",
+   "obra": "neres-2025-assistencia-tecnica",
+   "linhas": 167,
+   "invalidas": 0,
+   "bytes": 48389
+  },
+  {
+   "arquivo": "nunes-2017-assessoria-tecnica.p01.jsonl",
+   "obra": "nunes-2017-assessoria-tecnica",
+   "linhas": 176,
+   "invalidas": 0,
+   "bytes": 51363
+  },
+  {
+   "arquivo": "nunes-2017-assessoria-tecnica.p02.jsonl",
+   "obra": "nunes-2017-assessoria-tecnica",
+   "linhas": 189,
+   "invalidas": 0,
+   "bytes": 58973
+  },
+  {
+   "arquivo": "nunes-2017-assessoria-tecnica.p03.jsonl",
+   "obra": "nunes-2017-assessoria-tecnica",
+   "linhas": 88,
+   "invalidas": 0,
+   "bytes": 24527
+  },
+  {
+   "arquivo": "paim-2019-sol-nascente.p01.jsonl",
+   "obra": "paim-2019-sol-nascente",
+   "linhas": 161,
+   "invalidas": 0,
+   "bytes": 44898
+  },
+  {
+   "arquivo": "paim-2019-sol-nascente.p02.jsonl",
+   "obra": "paim-2019-sol-nascente",
+   "linhas": 14,
+   "invalidas": 0,
+   "bytes": 4104
+  },
+  {
+   "arquivo": "pazos-2025-sol-nascente.p01.jsonl",
+   "obra": "pazos-2025-sol-nascente",
+   "linhas": 9,
+   "invalidas": 0,
+   "bytes": 3042
+  },
+  {
+   "arquivo": "pereira-2021-reassentamento-belo-monte.p01.jsonl",
+   "obra": "pereira-2021-reassentamento-belo-monte",
+   "linhas": 107,
+   "invalidas": 0,
+   "bytes": 30967
+  },
+  {
+   "arquivo": "petean-2012-deficit-habitacional.p01.jsonl",
+   "obra": "petean-2012-deficit-habitacional",
+   "linhas": 98,
+   "invalidas": 0,
+   "bytes": 32990
+  },
+  {
+   "arquivo": "piana-2020-distrito-federal.p01.jsonl",
+   "obra": "piana-2020-distrito-federal",
+   "linhas": 82,
+   "invalidas": 0,
+   "bytes": 23766
+  },
+  {
+   "arquivo": "pinheiro-2024-regularizacao-fundiaria.p01.jsonl",
+   "obra": "pinheiro-2024-regularizacao-fundiaria",
+   "linhas": 122,
+   "invalidas": 0,
+   "bytes": 38413
+  },
+  {
+   "arquivo": "pinheiro-2024-regularizacao-fundiaria.p02.jsonl",
+   "obra": "pinheiro-2024-regularizacao-fundiaria",
+   "linhas": 87,
+   "invalidas": 0,
+   "bytes": 26968
+  },
+  {
+   "arquivo": "poletto-2023-assistencia-tecnica.p01.jsonl",
+   "obra": "poletto-2023-assistencia-tecnica",
+   "linhas": 120,
+   "invalidas": 0,
+   "bytes": 36665
+  },
+  {
+   "arquivo": "poletto-2023-assistencia-tecnica.p02.jsonl",
+   "obra": "poletto-2023-assistencia-tecnica",
+   "linhas": 134,
+   "invalidas": 0,
+   "bytes": 46800
+  },
+  {
+   "arquivo": "poletto-2023-assistencia-tecnica.p03.jsonl",
+   "obra": "poletto-2023-assistencia-tecnica",
+   "linhas": 20,
+   "invalidas": 0,
+   "bytes": 6448
+  },
+  {
+   "arquivo": "rangel-2020-habitacao-interesse-social.p01.jsonl",
+   "obra": "rangel-2020-habitacao-interesse-social",
+   "linhas": 41,
+   "invalidas": 0,
+   "bytes": 13056
+  },
+  {
+   "arquivo": "rocha-2022-assistencia-tecnica.p01.jsonl",
+   "obra": "rocha-2022-assistencia-tecnica",
+   "linhas": 124,
+   "invalidas": 0,
+   "bytes": 32843
+  },
+  {
+   "arquivo": "rocha-2022-assistencia-tecnica.p02.jsonl",
+   "obra": "rocha-2022-assistencia-tecnica",
+   "linhas": 135,
+   "invalidas": 0,
+   "bytes": 39593
+  },
+  {
+   "arquivo": "rocha-2022-assistencia-tecnica.p03.jsonl",
+   "obra": "rocha-2022-assistencia-tecnica",
+   "linhas": 89,
+   "invalidas": 0,
+   "bytes": 25115
+  },
+  {
+   "arquivo": "santos-2014-assistencia-tecnica.p01.jsonl",
+   "obra": "santos-2014-assistencia-tecnica",
+   "linhas": 105,
+   "invalidas": 0,
+   "bytes": 29826
+  },
+  {
+   "arquivo": "santos-2024-assistencia-tecnica.p01.jsonl",
+   "obra": "santos-2024-assistencia-tecnica",
+   "linhas": 121,
+   "invalidas": 0,
+   "bytes": 36673
+  },
+  {
+   "arquivo": "santos-2024-assistencia-tecnica.p02.jsonl",
+   "obra": "santos-2024-assistencia-tecnica",
+   "linhas": 51,
+   "invalidas": 0,
+   "bytes": 13934
+  },
+  {
+   "arquivo": "santos-2024-reassentamento-belo-monte.p01.jsonl",
+   "obra": "santos-2024-reassentamento-belo-monte",
+   "linhas": 144,
+   "invalidas": 0,
+   "bytes": 42350
+  },
+  {
+   "arquivo": "santos-2024-reassentamento-belo-monte.p02.jsonl",
+   "obra": "santos-2024-reassentamento-belo-monte",
+   "linhas": 90,
+   "invalidas": 0,
+   "bytes": 27163
+  },
+  {
+   "arquivo": "schafer-2014-habitacao-interesse-social.p01.jsonl",
+   "obra": "schafer-2014-habitacao-interesse-social",
+   "linhas": 28,
+   "invalidas": 0,
+   "bytes": 8933
+  },
+  {
+   "arquivo": "soares-2022-reassentamento-belo-monte.p01.jsonl",
+   "obra": "soares-2022-reassentamento-belo-monte",
+   "linhas": 143,
+   "invalidas": 0,
+   "bytes": 39924
+  },
+  {
+   "arquivo": "soares-2022-reassentamento-belo-monte.p02.jsonl",
+   "obra": "soares-2022-reassentamento-belo-monte",
+   "linhas": 82,
+   "invalidas": 0,
+   "bytes": 25094
+  },
+  {
+   "arquivo": "sombrio-2025-melhoria-habitacional.p01.jsonl",
+   "obra": "sombrio-2025-melhoria-habitacional",
+   "linhas": 123,
+   "invalidas": 0,
+   "bytes": 36752
+  },
+  {
+   "arquivo": "sombrio-2025-melhoria-habitacional.p02.jsonl",
+   "obra": "sombrio-2025-melhoria-habitacional",
+   "linhas": 159,
+   "invalidas": 0,
+   "bytes": 53635
+  },
+  {
+   "arquivo": "sousa-2023-sol-nascente.p01.jsonl",
+   "obra": "sousa-2023-sol-nascente",
+   "linhas": 131,
+   "invalidas": 0,
+   "bytes": 35375
+  },
+  {
+   "arquivo": "sousa-2023-sol-nascente.p02.jsonl",
+   "obra": "sousa-2023-sol-nascente",
+   "linhas": 133,
+   "invalidas": 0,
+   "bytes": 36671
+  },
+  {
+   "arquivo": "sousa-2023-sol-nascente.p03.jsonl",
+   "obra": "sousa-2023-sol-nascente",
+   "linhas": 121,
+   "invalidas": 0,
+   "bytes": 33500
+  },
+  {
+   "arquivo": "sousa-2023-sol-nascente.p04.jsonl",
+   "obra": "sousa-2023-sol-nascente",
+   "linhas": 3,
+   "invalidas": 0,
+   "bytes": 1031
+  },
+  {
+   "arquivo": "suassuna-fernandes-2010-habitacao-interesse-social.p01.jsonl",
+   "obra": "suassuna-fernandes-2010-habitacao-interesse-social",
+   "linhas": 120,
+   "invalidas": 0,
+   "bytes": 37071
+  },
+  {
+   "arquivo": "suassuna-fernandes-2010-habitacao-interesse-social.p02.jsonl",
+   "obra": "suassuna-fernandes-2010-habitacao-interesse-social",
+   "linhas": 40,
+   "invalidas": 0,
+   "bytes": 12378
+  },
+  {
+   "arquivo": "tavares-2023-assistencia-tecnica.p01.jsonl",
+   "obra": "tavares-2023-assistencia-tecnica",
+   "linhas": 133,
+   "invalidas": 0,
+   "bytes": 39342
+  },
+  {
+   "arquivo": "tavares-2023-assistencia-tecnica.p02.jsonl",
+   "obra": "tavares-2023-assistencia-tecnica",
+   "linhas": 94,
+   "invalidas": 0,
+   "bytes": 29134
+  },
+  {
+   "arquivo": "vieira-2010-assistencia-tecnica.p01.jsonl",
+   "obra": "vieira-2010-assistencia-tecnica",
+   "linhas": 143,
+   "invalidas": 0,
+   "bytes": 45515
+  },
+  {
+   "arquivo": "vieira-2010-assistencia-tecnica.p02.jsonl",
+   "obra": "vieira-2010-assistencia-tecnica",
+   "linhas": 13,
+   "invalidas": 0,
+   "bytes": 4265
+  }
+ ],
+ "unidades_exigidas": 9240,
+ "unidades_anotadas": 9240,
+ "problemas": [],
+ "pendentes": []
+}
