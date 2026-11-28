@@ -13,7 +13,7 @@ doi: 10.11606/T.74.2020.tde-12042021-165453
 identificador: tde-12042021-165453
 endpoint_pdf: https://teses.usp.br/teses/disponiveis/74/74133/tde-12042021-165453/publico/DO6403981COR.pdf
 pagina_registro: https://teses.usp.br/teses/disponiveis/74/74133/tde-12042021-165453/pt-br.html
-hash_sha256: dfc13c3cfcb9
+hash_sha256: "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a"
 data_acesso: 2026-07-31
 licenca: a confirmar
 palavras_chave:

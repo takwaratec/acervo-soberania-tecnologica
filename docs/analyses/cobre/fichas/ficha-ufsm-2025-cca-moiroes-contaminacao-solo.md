@@ -15,7 +15,8 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11c/2025_ufsm_ciencia_florestal_cca_moiroes_solo.pdf"
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "fontes/s11c/2025_ufsm_ciencia_florestal_cca_moiroes_solo.pdf"
 hash_sha256: "e8a6467d6f1b286da71ffc0d91b75211b1efa9df0879793047a291764cae9f7a"
 fonte_bytes: 1116265
 hash_verificado_em: "2026-11-28"

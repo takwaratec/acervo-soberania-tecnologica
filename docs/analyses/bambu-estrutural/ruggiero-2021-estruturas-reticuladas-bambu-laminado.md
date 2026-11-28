@@ -13,7 +13,7 @@ doi: 10.11606/T.16.2021.tde-18012022-115321
 identificador: tde-18012022-115321
 endpoint_pdf: https://teses.usp.br/teses/disponiveis/16/16132/tde-18012022-115321/publico/TEMirellaNassRuggiero_rev.pdf
 pagina_registro: https://teses.usp.br/teses/disponiveis/16/16132/tde-18012022-115321/pt-br.html
-hash_sha256: 0b9a526c62bb
+hash_sha256: "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7"
 data_acesso: 2026-07-31
 licenca: a confirmar
 palavras_chave:

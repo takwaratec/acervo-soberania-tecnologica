@@ -15,7 +15,8 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/md/ufmg-mom-tratamento-borax.md"
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "fontes/md/ufmg-mom-tratamento-borax.md"
 hash_sha256: "c0f28d50388e2125cfef1eda08ffa38499c6525273013fcabb8e1b28a7e7732d"
 fonte_bytes: 864
 hash_verificado_em: "2026-11-28"

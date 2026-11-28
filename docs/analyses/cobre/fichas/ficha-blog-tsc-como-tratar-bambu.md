@@ -12,7 +12,8 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/md/blog-tecnicas-construcao-sustentavel-como-tratar-bambu.md"
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "fontes/md/blog-tecnicas-construcao-sustentavel-como-tratar-bambu.md"
 hash_sha256: "54959a2685f2c1e1195c37388879e8757dfe73fa840ea22e71aed49eb21ad865"
 fonte_bytes: 20350
 hash_verificado_em: "2026-11-28"

@@ -12,7 +12,8 @@ nota_de_retificacao: >
   ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
   dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
   docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.fonte_lida: "fontes/s11c/2023_iema_es_nt01_preservacao_madeira.pdf"
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "fontes/s11c/2023_iema_es_nt01_preservacao_madeira.pdf"
 hash_sha256: "57576709749df7d43d5293080aa8ea160ef5a66df922abbf46dd0770151f4c22"
 fonte_bytes: 1258007
 hash_verificado_em: "2026-11-28"
