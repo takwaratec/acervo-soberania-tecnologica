@@ -72,7 +72,7 @@
    "denominador_literal": "Soma-se a isso o fato de ser um programa que atua há 25 anos ininterruptos, e que consegue ser efetivo em seu objetivo principal.39 Já o projeto Arquitetura na Periferia tem sua origem numa pesquisa acadêmica (GUEDES, 2014) e estrutura seu método de assessoria a partir de uma base crítica ao assiste"
   },
   {
-   "claim": "A proporção da população brasileira vivendo em grandes cidades passou de 26,3% na década de 1940 para 81,2% em 2000.",
+   "claim": "A proporção da população brasileira vivendo em grandes cidades passou de 26,3% para 81,2%.",
    "unidade_id": "borel-2020-assessoria-tecnica:u0189",
    "pagina": 77,
    "valor": "26,3",
@@ -82,7 +82,7 @@
    "denominador_literal": "Segundo Maricato (2010), na década de 40, apenas 26,3% da população total do país morava nas grandes cidades, sendo que em 2000 essa porcentagem já era de 81,2%."
   },
   {
-   "claim": "Entre 1940 e 2000, cerca de 125 milhões de novos habitantes passaram a ocupar as regiões urbanas brasileiras.",
+   "claim": "Cerca de 125 milhões de novos habitantes passaram a ocupar as regiões urbanas brasileiras.",
    "unidade_id": "borel-2020-assessoria-tecnica:u0190",
    "pagina": 77,
    "valor": "125",
@@ -122,7 +122,7 @@
    "denominador_literal": "As famílias deveriam se agrupar em associações comunitárias de no máximo 200 núcleos familiares para gerir os recursos financeiros, que eram liberados pela prefeitura segundo o andamento das obras."
   },
   {
-   "claim": "O FUNAPS Comunitário, programa de autogestão da gestão Luiza Erundina em São Paulo (1989-1992), contratou cerca de 10 mil unidades habitacionais executadas em autogestão.",
+   "claim": "O FUNAPS Comunitário, programa de autogestão da gestão Luiza Erundina em São Paulo, contratou cerca de 10 mil unidades habitacionais executadas em autogestão.",
    "unidade_id": "borel-2020-assessoria-tecnica:u0225",
    "pagina": 89,
    "valor": "10 mil",
@@ -292,7 +292,7 @@
    "denominador_literal": "De 2015 até Junho de 2019 foram realizaram 460 projetos executivos, concluídas 230 reformas, beneficiadas 2.300 pessoas, e conta com 50 obras em andamento."
   },
   {
-   "claim": "Em 2017, o Programa Ações Urbanas do Distrito Federal registrou 39 ações urbanas e 3.782 famílias beneficiadas.",
+   "claim": "O Programa Ações Urbanas do Distrito Federal registrou 39 ações urbanas e 3.782 famílias beneficiadas.",
    "unidade_id": "borel-2020-assessoria-tecnica:u0367",
    "pagina": 141,
    "valor": "3.782",
@@ -302,7 +302,7 @@
    "denominador_literal": "contando com 3.782 famílias beneficiadas."
   },
   {
-   "claim": "A Lei Federal 11.888/2008 completou 12 anos sem regulamentação, o que a autora associa a desinteresse político pelo tema.",
+   "claim": "A Lei Federal 11.888 completou 12 anos sem regulamentação, o que a autora associa a desinteresse político pelo tema.",
    "unidade_id": "borel-2020-assessoria-tecnica:u0379",
    "pagina": 146,
    "valor": "12",
@@ -364,7 +364,7 @@
    "pagina": 100
   },
   {
-   "claim": "Bastos (2007) classificou os processos de autogestão que analisou como pseudoparticipação, pois ofereciam apenas os degraus de informação e consulta aos futuros moradores.",
+   "claim": "Bastos classificou os processos de autogestão que analisou como pseudoparticipação, pois ofereciam apenas os degraus de informação e consulta aos futuros moradores.",
    "unidade_id": "borel-2020-assessoria-tecnica:u0257",
    "pagina": 102
   },

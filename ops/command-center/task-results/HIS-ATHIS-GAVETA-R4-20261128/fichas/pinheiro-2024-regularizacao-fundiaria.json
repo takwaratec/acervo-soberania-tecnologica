@@ -22,7 +22,7 @@
    "denominador_literal": "Inicialmente, a Lei nº 3.677, promulgada em 13 de outubro de 2005, estabeleceu a obrigatoriedade da instalação de reservatórios de captação de água para edificações coletivas residenciais com área computável construída igual ou superior a 300 m²."
   },
   {
-   "claim": "A Licença de Instalação nº 021/2016, específica do Setor Habitacional Vicente Pires, recomendava taxa de permeabilidade mínima de 20% e exigia caixas de infiltração quando a permeabilidade fosse menor.",
+   "claim": "A Licença de Instalação nº 021, específica do Setor Habitacional Vicente Pires, recomendava taxa de permeabilidade mínima de 20% e exigia caixas de infiltração quando a permeabilidade fosse menor.",
    "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0085",
    "pagina": 46,
    "valor": "20",
@@ -152,7 +152,7 @@
    "denominador_literal": "Um exemplo concreto dessa flexibilização pode ser observado no Anexo III33 da LUOS, que foi sintetizada na figura 19, onde terrenos residenciais exclusivos (UOS RO 1) com área entre 300m² e 1.600m² possuem uma taxa de permeabilidade mínima de apenas 10%."
   },
   {
-   "claim": "No Jardim Botânico, 9.717 lotes — 64,24% do total de terrenos da região — têm área igual ou superior a 600 m², faixa que, antes da flexibilização de 2022, obrigava a instalar captação de águas pluviais.",
+   "claim": "No Jardim Botânico, 9.717 lotes — 64,24% do total de terrenos da região — têm área igual ou superior a 600 m², faixa que, antes da flexibilização, obrigava a instalar captação de águas pluviais.",
    "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0168",
    "pagina": 91,
    "valor": "9.717",
@@ -302,7 +302,7 @@
    "denominador_literal": "Com base nesses parâmetros e utilizando a Equação 3, o volume do reservatório de retenção (V) necessário para cada domicílio foi estimado em 12,16m³."
   },
   {
-   "claim": "A Capacidade Total de Armazenamento Potencial (CTP) de águas pluviais de Vicente Pires, se a LC 929/2017 fosse plenamente aplicada aos 9.376 lotes, seria de aproximadamente 114.012,16 m³.",
+   "claim": "A Capacidade Total de Armazenamento Potencial (CTP) de águas pluviais de Vicente Pires, se a LC 929 fosse plenamente aplicada aos 9.376 lotes, seria de aproximadamente 114.012,16 m³.",
    "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0209",
    "pagina": 112,
    "valor": "114.012,16",
@@ -342,7 +342,7 @@
    "denominador_literal": "A regularização edilícia em Sol Nascente entre 2020 e 2024 apresenta um cenário peculiar, com a emissão de 72 Habite-se de Regularização (HR) concentrada exclusivamente no ano de 2023."
   },
   {
-   "claim": "As 72 edificações regularizadas no Sol Nascente em 2023 — 100% delas — estão em Área de Regularização de Interesse Social (ARIS).",
+   "claim": "As 72 edificações regularizadas no Sol Nascente — 100% delas — estão em Área de Regularização de Interesse Social (ARIS).",
    "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0224",
    "pagina": 120,
    "valor": "100%",
@@ -462,7 +462,7 @@
    "denominador_literal": "A atuação mais rigorosa dos órgãos de fiscalização e controle, visando coibir novas ocupações irregulares e construções sem a devida licença, pode ter limitado o surgimento de novas áreas impermeabilizadas, contribuindo para a Sol Nascente, por sua vez, embora tenha uma taxa de impermeabilização ele"
   },
   {
-   "claim": "O déficit de capacidade de armazenamento de águas pluviais causado pela flexibilização da LC 929/2017 é estimado em 114.012,16 m³ em Vicente Pires.",
+   "claim": "O déficit de capacidade de armazenamento de águas pluviais causado pela flexibilização da LC 929 é estimado em 114.012,16 m³ em Vicente Pires.",
    "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0273",
    "pagina": 144,
    "valor": "114.012,16",
@@ -524,7 +524,7 @@
    "pagina": 72
   },
   {
-   "claim": "A concentração de regularizações pelo Artigo 153 do COE-DF no Jardim Botânico indica que as políticas e incentivos ligados a esse artigo foram determinantes para o crescimento dos licenciamentos, sobretudo em 2021 e 2022.",
+   "claim": "A concentração de regularizações pelo Artigo 153 do COE-DF no Jardim Botânico indica que as políticas e incentivos ligados a esse artigo foram determinantes para o crescimento dos licenciamentos, sobretudo no pico de 2022.",
    "unidade_id": "pinheiro-2024-regularizacao-fundiaria:u0141",
    "pagina": 76
   },

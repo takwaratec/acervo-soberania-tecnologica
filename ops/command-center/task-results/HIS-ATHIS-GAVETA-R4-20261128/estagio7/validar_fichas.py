@@ -36,7 +36,7 @@ def unidades_de(slug):
 
 def main():
     indice = {p.stem: unidades_de(p.stem) for p in ENQ.glob("*.json") if p.name != "INDICE.json"}
-    rel, problemas = [], []
+    rel, problemas, riscos = [], [], []
     for f in sorted(FICHAS.glob("*.json")):
         AUX = {"AUTORIA_CAPA", "REVISAR_DENOMINADOR", "MANIFESTO_PARTES", "INDICE_REVISAO"}
         if f.name.startswith(("CONFERENCIA", "MANIFESTO", "_")) or f.stem in AUX:
@@ -70,6 +70,12 @@ def main():
                     continue
                 if str(a.get("pagina")) != str(u.get("pagina")):
                     problemas.append(f"{f.name}: achado {tipo} {i} página {a.get('pagina')} ≠ unidade p.{u.get('pagina')}")
+                # ano citado na afirmação tem de estar no trecho citado (ou ser o ano da própria obra).
+                # A auditoria pegou "em 2021" onde a unidade dizia "Na época": ano de memória, não de fonte.
+                anos_claim = set(re.findall(r"\b(?:19|20)\d{2}\b", str(a.get("claim") or "")))
+                for y in anos_claim:
+                    if y not in (u.get("texto_fonte") or "") and str(d.get("ano")) != y:
+                        problemas.append(f"{f.name}: achado {tipo} {i} cita ano {y} ausente do texto de {uid}")
                 if tipo == "quantitativo":
                     if u.get("decisao") != "ACEITA":
                         problemas.append(f"{f.name}: achado quantitativo {i} em unidade {u.get('decisao')}")
@@ -88,6 +94,13 @@ def main():
                             problemas.append(f"{f.name}: denominador sem denominador_literal em {uid}")
                         elif re.sub(r"\s+", "", lit) not in re.sub(r"\s+", "", (u.get("texto_fonte") or "")):
                             problemas.append(f"{f.name}: denominador_literal não é trecho do texto de {uid}")
+                        else:
+                            # âncora existe, mas pode não dizer a base: o validador mede e declara o risco
+                            den = str(a.get("denominador") or "").lower()
+                            palavras = [w for w in re.findall(r"[A-Za-zÀ-ÿ]{5,}", den) if w not in STOP]
+                            base_no_trecho = [w for w in palavras if w[:6] in lit.lower()]
+                            if palavras and not base_no_trecho:
+                                riscos.append(f"{f.name}: denominador {a.get('denominador')[:50]!r} sem eco na âncora de {uid}")
         if not (d.get("claims_que_nao_podem_ser_feitos") or []):
             problemas.append(f"{f.name}: claims_que_nao_podem_ser_feitos vazio")
         rel.append({"obra": slug, "quantitativos": len(quant), "qualitativos": len(qual),
@@ -98,11 +111,12 @@ def main():
     print(f"fichas válidas: {len(rel)} | obras sem ficha: {len(faltando)} | problemas: {len(problemas)}")
     for p in problemas[:15]:
         print("  !", p)
+    print(f"riscos declarados (não bloqueiam): {len(riscos)}")
     print("achados:", sum(r['quantitativos'] for r in rel), "quantitativos,",
           sum(r['qualitativos'] for r in rel), "qualitativos,",
           sum(r['citacoes'] for r in rel), "citações")
     (FICHAS / "CONFERENCIA_FICHAS.json").write_text(json.dumps(
-        {"fichas": rel, "problemas": problemas, "sem_ficha": faltando}, ensure_ascii=False, indent=1),
+        {"fichas": rel, "problemas": problemas, "riscos": riscos, "sem_ficha": faltando}, ensure_ascii=False, indent=1),
         encoding="utf-8")
 
 

@@ -32,7 +32,7 @@
    "denominador_literal": "Os dados indicam uma correlação significativa entre o déficit habitacional e a renda familiar: no Brasil, 74,5% das famílias em situação de déficit possuem renda mensal de até dois salários mínimos (FJP, 2022)."
   },
   {
-   "claim": "No Distrito Federal, mais de 20 mil domicílios estavam em situação de habitação precária — moradias rústicas ou improvisadas com limitações de segurança, salubridade e habitabilidade (dados do IPEDF, 2023).",
+   "claim": "No Distrito Federal, mais de 20 mil domicílios estavam em situação de habitação precária — moradias rústicas ou improvisadas com limitações de segurança, salubridade e habitabilidade (dados do IPEDF).",
    "unidade_id": "neres-2025-assistencia-tecnica:u0062",
    "pagina": 35,
    "valor": "20 mil",
@@ -152,7 +152,7 @@
    "denominador_literal": "O escopo delimitado constitui três estudos de famílias em cada grupo institucional."
   },
   {
-   "claim": "No recorte de 2021 do Subprograma de Melhorias Habitacionais havia recursos para cinco famílias credenciadas, com teto de R$ 35.000,00 por reforma e R$ 50.000,00 por reconstrução; três dessas famílias compõem o estudo de caso.",
+   "claim": "No recorte analisado, o Subprograma de Melhorias Habitacionais tinha recursos para cinco famílias credenciadas, com teto de R$ 35.000,00 por reforma e R$ 50.000,00 por reconstrução; três dessas famílias compõem o estudo de caso.",
    "unidade_id": "neres-2025-assistencia-tecnica:u0204",
    "pagina": 92,
    "valor": "35.000,00",

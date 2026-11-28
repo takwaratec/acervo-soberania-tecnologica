@@ -192,7 +192,7 @@
    "denominador_literal": "Já para o Núcleo I, apesar de ter infraestrutura e casas de alvenaria, a indicação foi de urbanização complexa devido ao adensamento excessivo, com remoção e reassentamento de pelo menos 18 domicílios."
   },
   {
-   "claim": "A estimativa da autora para 2022 aponta salto de 438 para 816 domicílios (87,5%) e de 2.040 para 3.507 moradores (71,9%) na Vila Brandina, sem expansão horizontal da área ocupada.",
+   "claim": "A estimativa da autora aponta salto de 438 para 816 domicílios (87,5%) e de 2.040 para 3.507 moradores (71,9%) na Vila Brandina, sem expansão horizontal da área ocupada.",
    "unidade_id": "bastos-2023-athis:u0357",
    "pagina": 130,
    "valor": "816",
@@ -222,11 +222,11 @@
    "denominador_literal": "Dos 421 lotes, cerca 301 possuem mais de um domicílio, o que representa 71,5% do"
   },
   {
-   "claim": "A creche Espaço Infantil Corrente do Bem atendia 79 crianças em 2021, e as famílias de todas foram convidadas a participar do projeto.",
+   "claim": "A creche Corrente do Bem atendia 79 crianças quando o convite às famílias foi feito; o texto não declara o ano.",
    "unidade_id": "bastos-2023-athis:u0414",
    "pagina": 151,
    "valor": "79",
-   "variavel": "crianças atendidas pela creche em 2021",
+   "variavel": "crianças atendidas pela creche Corrente do Bem",
    "unidade_de_medida": "crianças",
    "denominador": null,
    "denominador_literal": "Na época, a creche atendia 79 crianças e as famílias de todas elas foram convidadas a participar."

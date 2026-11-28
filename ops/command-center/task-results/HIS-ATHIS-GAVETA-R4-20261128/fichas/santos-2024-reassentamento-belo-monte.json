@@ -132,7 +132,7 @@
    "denominador_literal": "Sobre este contexto Miranda Neto (2021), diz que o processo migratório foi elevado, somando mais de 45 mil trabalhadores recrutados apenas entre 2011 e 2013."
   },
   {
-   "claim": "O perímetro urbano de Altamira, que era de 95,235 km², ampliou-se entre 2010 e 2019.",
+   "claim": "O perímetro urbano de Altamira, que era de 95,235 km², ampliou-se ao longo do período abordado pela obra.",
    "unidade_id": "santos-2024-reassentamento-belo-monte:u0165",
    "pagina": 51,
    "valor": "95,235",
@@ -378,8 +378,8 @@
    "valor": "61,1",
    "variavel": "edificações da ADA construídas em madeira",
    "unidade_de_medida": "%",
-   "denominador": "edificações da ADA (Pesquisa Censitária Urbana 2007/2008)",
-   "denominador_literal": "Ressalta-se que, a indenização da Norte Energia somente levou em consideração o aspecto material, ou seja, os cálculos indenizatórios basearam-se no tamanho da área construída e o tipo de material da casa (material, alvenaria, etc) e que constava no caderno de preços do empreendedor, deixando de lad"
+   "denominador": "edificações na ADA (Pesquisa Censitária Urbana 2007/2008)",
+   "denominador_literal": "demonstram que 61,1% das edificações na ADA eram construídas em madeira, 38,6% em Alvenaria (tijolo e cimento) e 0,3% de material reaproveitado"
   },
   {
    "claim": "Quase 10 anos após a realocação, moradores do RUC São Joaquim ainda relatam não ter relação de vizinhança.",

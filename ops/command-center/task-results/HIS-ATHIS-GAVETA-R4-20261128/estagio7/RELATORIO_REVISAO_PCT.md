@@ -1,45 +1,38 @@
-# Revisão de percentual — o que a auditoria obrigou a corrigir
+# Revisão de percentual — três rodadas até ficar correto
 
-## O defeito
+## O defeito original
 
-A primeira passagem classificou o tipo de cada unidade sem olhar o sinal `%`.
-Duas consequências medidas pela auditoria:
+A primeira classificação não olhava o sinal `%`. Resultado: medida física declarada "não medida" e
+percentual tipado como contagem — e uma ficha chegou a **inventar a base** ("acesso ao crédito rural antes
+do programa" não está no texto).
 
-1. **medida declarada como não-medida** — umidade de **43% e 64%** em `melo-2019` (p. 213);
-2. **percentual tipado como contagem** — aumento de **40%** em `santos-2024` (p. 98), e a ficha
-   preencheu uma base que o texto não dava ("acesso ao crédito rural antes do programa").
+## As três rodadas
 
-## A varredura
+| Rodada | Obras | Unidades | O que corrigiu |
+|---|---|---|---|
+| 1 | 47 | 468 | unidades com `%` e tipo errado |
+| 2 | 35 | 131 | unidades excluídas inteiras que ainda continham contagem |
+| 3 | 34 | 146 | proporção com base escrita × grandeza física × nada |
 
-| Etapa | Obras | Unidades |
-|---|---|---|
-| Unidades com `%` e tipo diferente de PERCENTUAL | 47 | **468** |
-| Unidades excluídas inteiras que ainda continham contagem | 35 | **131** |
-| Total reexaminado | — | **599** |
+## O erro de desenho que apareceu no meio
 
-Resultado da re-decisão: **71** percentuais com universo declarado voltaram como medida; **234** contagens
-estavam certas e só mal tipadas; **158** percentuais sem universo foram excluídos com motivo; **127**
-unidades mistas foram recuperadas — o percentual saiu, a contagem da mesma frase voltou (ex.: *"passou de
-40% para 85%, com 165 milhões de pessoas"* preserva os 165 milhões); **5** decisões exigiram correção
-manual do pai e estão registradas.
+Decidir por **unidade** quando a unidade tem vários números apaga medida boa junto com a ruim: *"passou de
+40% para 85%, com 165 milhões de pessoas"* perdeu os 165 milhões. Correção: unidade aceita carrega
+`valores_excluidos` — o número não desaparece, é declarado insuficiente.
 
-## O erro de desenho que a revisão expôs
+Segundo erro de desenho: `%` era tratado como uma coisa só. Umidade relativa de 43% não é fração de nada;
+é grandeza medida. Criado o tipo **GRANDEZA** para área, dinheiro, tempo, distância e percentual físico —
+**839 unidades** reclassificadas de `CONTAGEM` para `GRANDEZA` (e 11 devolvidas, quando o prefixo de
+magnitude não mudava a natureza da contagem).
 
-Decidir por **unidade** quando a unidade tem vários números apaga medida boa junto com a ruim. Por isso
-cada unidade aceita agora carrega `valores_excluidos`, com o valor e o motivo da exclusão — o número não
-desaparece, ele é declarado insuficiente.
+## Estado final do lote
 
-## Fichas
+- Unidades: **18.176**
+- Aceitas: **4249** · Excluídas: **6351** · Em revisão (prosa sem número): **7576**
+- Gates G1..G9: **todos em zero**
 
-- **4 autorias corrigidas** na folha de rosto do PDF: Nádia de Oliveira Camacho, Fabiana Lemos Gonçalves,
-  Rachel Benedet de Sousa Martins, Dayse Leite Pereira. A extração perdeu as capas porque o filtro de
-  parágrafo exige 15 palavras — nome e título de capa ficaram fora do corpus.
-- **614 denominadores** passaram a carregar `denominador_literal`, a frase exata do texto. O validador
-  reprova denominador sem essa âncora.
-- **1 achado inventado** removido dos quantitativos (`santos-2024`, base fabricada) e rebaixado a
-  qualitativo, com a ressalva de que a obra não declara a base.
+## O que a revisão não resolve
 
-## Estado final
-
-- Motor: **G1..G9 = 0** · 18.176 unidades · **4.213 ACEITA / 6.387 EXCLUIDA / 7.576 REVISAR**.
-- Fichas: **50 válidas**, 1.497 quantitativos, 1.037 qualitativos, 2.534 citações, **0 problemas**.
+A decisão de cada unidade foi tomada por leitura delegada. O pai conferiu **formato, literalidade, página e
+coerência de tipo** — não conferiu a semântica de cada uma das 745 unidades. Amostragem independente do
+auditor é o que mede essa camada.

@@ -142,7 +142,7 @@
    "denominador_literal": "Um bilhão de reais destina-se aos municípios de até cinqüenta mil habitantes para atendimento aos beneficiários com renda inferior a três salários mínimos mensais."
   },
   {
-   "claim": "No início da década de 1950, a região urbana de Campo Grande tinha pouco mais de 33 mil habitantes — escala que explica a fraca preocupação legislativa com habitação à época.",
+   "claim": "No início da década de 50, a região urbana de Campo Grande tinha pouco mais de 33 mil habitantes — escala que explica a fraca preocupação legislativa com habitação à época.",
    "unidade_id": "petean-2012-deficit-habitacional:u0100",
    "pagina": 52,
    "valor": "33 mil",
@@ -182,7 +182,7 @@
    "denominador_literal": "Mais de 14 mil metros quadrados foram destinados a este bairro e tal medida foi a primeira que se tem registros nestes documentos analisados, de projeto de urbanização de aglomerados subnormais na cidade de Campo Grande, MS."
   },
   {
-   "claim": "O Programa de Parcelamento Social (P.P.S.), criado em 1988, destinou às famílias carentes lotes com no máximo 200 metros quadrados.",
+   "claim": "O Programa de Parcelamento Social (P.P.S.) destinou às famílias carentes lotes com no máximo 200 metros quadrados.",
    "unidade_id": "petean-2012-deficit-habitacional:u0110",
    "pagina": 58,
    "valor": "200 metros quadrados",
@@ -288,7 +288,7 @@
    "valor": "40%",
    "variavel": "proporção dos gastos em adequação",
    "unidade_de_medida": "%",
-   "denominador": "gasto habitacional total (60% em domicílios novos)",
+   "denominador": "gastos (o texto opõe 40% em adequação a 60% em domicílios novos)",
    "denominador_literal": "Nestes trabalhos evidencia-se a relação de 40% dos gastos para adequação e 60% dos investimentos em domicílios novos."
   },
   {
@@ -334,7 +334,7 @@
  ],
  "achados_qualitativos": [
   {
-   "claim": "O déficit habitacional oficial brasileiro é calculado pela Fundação João Pinheiro (FJP, instituição do governo de Minas Gerais) com base nas pesquisas do IBGE, e o problema vem se arrastando desde os anos 1930, agravando-se com o êxodo rural a partir de 1950.",
+   "claim": "O déficit habitacional oficial brasileiro é calculado pela Fundação João Pinheiro (FJP, instituição do governo de Minas Gerais) com base nas pesquisas do IBGE, e o problema vem se arrastando desde a década de 30.",
    "unidade_id": "petean-2012-deficit-habitacional:u0005",
    "pagina": 7
   },
@@ -404,7 +404,7 @@
    "pagina": 75
   },
   {
-   "claim": "O mapeamento por bairros mostra que o perímetro central concentra apenas bairros com índice abaixo da média municipal, enquanto a periferia apresenta os maiores índices — padrão consistente com a valorização fundiária descrita por Maricato (2001).",
+   "claim": "O mapeamento por bairros mostra que o perímetro central concentra apenas bairros com índice abaixo da média municipal, enquanto a periferia apresenta os maiores índices — padrão consistente com a valorização fundiária descrita por Maricato.",
    "unidade_id": "petean-2012-deficit-habitacional:u0152",
    "pagina": 84
   },
