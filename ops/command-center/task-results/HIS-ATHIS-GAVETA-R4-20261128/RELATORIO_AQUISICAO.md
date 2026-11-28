@@ -108,3 +108,9 @@ documentação: eu indiquei `quarentena/` para os 6 HTML, que estavam em `nao_pd
 Corrigido: **uma só pasta `custodia/quarentena/`**, com os 9 arquivos recusados — 6 HTML de página de
 erro e 3 PDFs (2 de outra obra, 1 danificado) — e `MANIFESTO_QUARENTENA.txt` com sha256, bytes e motivo
 por arquivo. Nenhum deles conta como custódia, e todos seguem listados como lacuna.
+
+## 11. Auditoria encerrada — PASS
+
+`VEREDITO: PASS · NOVOS: 0` na R5 (commit `6a7affc`), com 9/9 hashes da quarentena conferidos,
+50/50 hashes dos binários, 7.533 páginas medidas e nenhum dos 9 recusados de volta ao inventário.
+Histórico completo das cinco rodadas em `auditoria/TECO_CUSTODIA_HIS_ATHIS.md`.
