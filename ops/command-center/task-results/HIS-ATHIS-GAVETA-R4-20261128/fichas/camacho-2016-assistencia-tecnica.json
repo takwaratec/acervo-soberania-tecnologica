@@ -1,0 +1,507 @@
+{
+  "obra": "camacho-2016-assistencia-tecnica",
+  "titulo": "A utilização da Lei nº 11.888/2008 - Lei de Assistência Técnica Pública e Gratuita - no Programa Minha Casa Minha Vida: limites e possibilidades na pós-ocupação das [título truncado na extração]",
+  "autoria": "Camacho, Nádia (inferência a partir do e-mail de contato no Termo de Consentimento; o nome não foi recuperado na folha de rosto extraída)",
+  "ano": 2016,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-graduação em Ambiente Construído (Mestrado), Faculdade de Engenharia, Universidade Federal de Juiz de Fora (UFJF)",
+  "doi_ou_url": null,
+  "tese": "As unidades unifamiliares da Faixa I do Programa Minha Casa Minha Vida (PMCMV) são sistematicamente modificadas pelos moradores sem apoio técnico, e a Lei nº 11.888/2008 — Lei de Assistência Técnica Pública e Gratuita para habitação de interesse social (LATHIS) — oferece base legal viável para lhes prestar assessoria de arquitetura e engenharia na pós-ocupação, embora sua efetivação dependa de regulamentação, recursos e estrutura municipal.",
+  "objetivo": "Investigar a possibilidade de usar a LATHIS no PMCMV, na faixa de renda de até três salários mínimos, tomando Juiz de Fora (MG) como estudo de caso, e apontar diretrizes para operacionalizar essa articulação.",
+  "metodo": "Pesquisa exploratória com base documental, combinando revisão sistemática de literatura no portal da CAPES (Periódicos e Banco de Teses, 2008-2015), pesquisa documental (leis, contrato PMCMV-FAR, Declaração do Beneficiário, Guia do Proprietário, documentos da prefeitura e da CEF) e análise de aerofotografias do Google Earth de cinco conjuntos, uma por região do país, para contar muros e ampliações visíveis. Completam o desenho quatro entrevistas semiestruturadas (um advogado, um representante da CEF e dois representantes da administração municipal), tratadas por análise de conteúdo em nove categorias.",
+  "corpus_da_obra": "Cinco empreendimentos PMCMV-FAR unifamiliares, um por região brasileira: CH1 em Rio Branco (AC), CH2 em São José de Ribamar (MA), CH3 em Jataí (GO), CH4 em Londrina (PR) e CH5 em Juiz de Fora (MG), com imagens aéreas de 2010 a 2015; as duas leis federais (11.888/2008 e 11.977/2009) e sua regulamentação; o contrato PMCMV-FAR, a Declaração do Beneficiário e o Guia do Proprietário da CEF; documentos de planejamento urbano e habitacional de Juiz de Fora; e quatro entrevistados codificados (RDI, RCEF, RADM1, RADM2).",
+  "achados_quantitativos": [
+    {
+      "claim": "O teto de renda mensal do PMCMV era de dez salários mínimos, distribuídos em quatro faixas.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0017",
+      "pagina": 18,
+      "valor": "dez salários mínimos",
+      "variavel": "renda mensal máxima (teto) do PMCMV",
+      "unidade_de_medida": "salários mínimos",
+      "denominador": null
+    },
+    {
+      "claim": "A primeira busca no portal de periódicos da CAPES, com o campo preenchido em \"Contém\" e período de 2008 a 2015, gerou 43 referências, nenhuma delas sobre os descritores propostos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0040",
+      "pagina": 26,
+      "valor": "43",
+      "variavel": "referências recuperadas na busca com o campo \"Contém\"",
+      "unidade_de_medida": "referências",
+      "denominador": null
+    },
+    {
+      "claim": "Das 108 referências obtidas na combinação dos descritores \"Assistência Técnica\" e \"Habitação de Interesse Social\", 15 foram selecionadas pela leitura dos resumos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0046",
+      "pagina": 29,
+      "valor": "15",
+      "variavel": "trabalhos selecionados pela leitura dos resumos",
+      "unidade_de_medida": "trabalhos",
+      "denominador": "108 referências"
+    },
+    {
+      "claim": "A combinação \"Assistência Técnica\" e \"Programa Minha Casa Minha Vida\" reduziu em 42,59% o número de resultados em relação à busca anterior.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0046",
+      "pagina": 29,
+      "valor": "42,59%",
+      "variavel": "redução no número de resultados entre duas combinações de descritores",
+      "unidade_de_medida": "% de resultados",
+      "denominador": "resultados da busca anterior"
+    },
+    {
+      "claim": "A pesquisa ouviu dois profissionais representantes da administração pública municipal: um da EMCASA (empresa municipal de habitação) e um da Supervisão de Habitação.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0051",
+      "pagina": 31,
+      "valor": "dois",
+      "variavel": "profissionais representantes da administração pública entrevistados",
+      "unidade_de_medida": "profissionais",
+      "denominador": null
+    },
+    {
+      "claim": "A Fundação da Casa Popular, primeiro órgão nacional de habitação, produziu em média 900 moradias por ano.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0070",
+      "pagina": 37,
+      "valor": "900",
+      "variavel": "produção média anual de moradias da Fundação da Casa Popular",
+      "unidade_de_medida": "moradias/ano",
+      "denominador": null
+    },
+    {
+      "claim": "O Banco Nacional da Habitação (BNH) financiou cerca de 4,3 milhões de moradias entre 1964 e 1986.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0075",
+      "pagina": 38,
+      "valor": "4,3 milhões",
+      "variavel": "moradias financiadas pelo BNH (1964-1986)",
+      "unidade_de_medida": "milhões de moradias",
+      "denominador": null
+    },
+    {
+      "claim": "O Sistema Financeiro de Habitação (SFH) entrou em crise após 15 anos de funcionamento, no início dos anos 1980.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0076",
+      "pagina": 39,
+      "valor": "15",
+      "variavel": "tempo de funcionamento do SFH até a crise",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    },
+    {
+      "claim": "A Constituição de 1988 obriga municípios com mais de 20 mil habitantes a elaborar e aprovar Plano Diretor.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0097",
+      "pagina": 47,
+      "valor": "20 mil",
+      "variavel": "população mínima do município para exigência de Plano Diretor",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Juiz de Fora tinha, em 2006, 144 áreas mapeadas de ocupação urbana subnormal.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0099",
+      "pagina": 48,
+      "valor": "144",
+      "variavel": "áreas mapeadas de ocupação urbana subnormal em Juiz de Fora (2006)",
+      "unidade_de_medida": "áreas",
+      "denominador": null
+    },
+    {
+      "claim": "O déficit habitacional total de Juiz de Fora foi estimado em 14.201 imóveis.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0100",
+      "pagina": 49,
+      "valor": "14.201",
+      "variavel": "déficit habitacional total de Juiz de Fora",
+      "unidade_de_medida": "imóveis",
+      "denominador": null
+    },
+    {
+      "claim": "Desse déficit de Juiz de Fora, 8.532 imóveis estavam na faixa de renda de até três salários mínimos — a mesma faixa de atendimento da Lei de Assistência Técnica.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0100",
+      "pagina": 49,
+      "valor": "8.532",
+      "variavel": "déficit habitacional na faixa de até três salários mínimos",
+      "unidade_de_medida": "imóveis",
+      "denominador": "14.201 imóveis de déficit total"
+    },
+    {
+      "claim": "A Prefeitura de Juiz de Fora, via EMCASA, contratou 3.422 unidades habitacionais do PMCMV nas duas primeiras fases em seis anos (2.632 na primeira e 790 na segunda).",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0102",
+      "pagina": 49,
+      "valor": "3.422",
+      "variavel": "unidades habitacionais contratadas pelo PMCMV em Juiz de Fora (fases 1 e 2)",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "O Plano Municipal de Habitação de Juiz de Fora identificou 12.591 lotes próprios para habitação de interesse social, de um total de 40.586 lotes vagos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0102",
+      "pagina": 49,
+      "valor": "12.591",
+      "variavel": "lotes próprios para habitação de interesse social",
+      "unidade_de_medida": "lotes",
+      "denominador": "40.586 lotes vagos"
+    },
+    {
+      "claim": "A Lei nº 11.888/2008 (LATHIS) fixa em três salários mínimos a renda mensal máxima das famílias com direito à assistência técnica pública e gratuita (Art. 2º).",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0115",
+      "pagina": 55,
+      "valor": "3 (três) salários mínimos",
+      "variavel": "renda mensal máxima das famílias beneficiárias da assistência técnica (Art. 2º)",
+      "unidade_de_medida": "salários mínimos",
+      "denominador": null
+    },
+    {
+      "claim": "A meta da primeira fase do PMCMV (2009-2011) era construir um milhão de unidades, com teto de renda mensal de R$ 4.600.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0123",
+      "pagina": 58,
+      "valor": "um milhão",
+      "variavel": "meta de unidades habitacionais do PMCMV fase 1",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "No PNHU (Programa Nacional de Habitação Urbana), as prestações das famílias com renda de até R$ 1.395,00 não ultrapassam 10% da renda familiar.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0125",
+      "pagina": 58,
+      "valor": "10%",
+      "variavel": "comprometimento máximo da renda mensal com a prestação (PNHU)",
+      "unidade_de_medida": "% da renda mensal",
+      "denominador": null
+    },
+    {
+      "claim": "O prazo de pagamento das prestações no PNHU é de 120 meses.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0127",
+      "pagina": 59,
+      "valor": "120",
+      "variavel": "prazo de pagamento das prestações",
+      "unidade_de_medida": "meses",
+      "denominador": null
+    },
+    {
+      "claim": "No Programa Nacional de Habitação Rural (PNHR), o máximo de unidades por projeto é de cinquenta.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0128",
+      "pagina": 60,
+      "valor": "cinquenta",
+      "variavel": "número máximo de unidades habitacionais por projeto (PNHR)",
+      "unidade_de_medida": "unidades habitacionais por projeto",
+      "denominador": null
+    },
+    {
+      "claim": "Para se enquadrar no PMCMV-FAR, a declaração do beneficiário exige renda familiar de até R$ 1.600,00 (ou até R$ 3.275,00 em calamidade pública).",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0131",
+      "pagina": 62,
+      "valor": "R$ 1.600,00",
+      "variavel": "renda familiar máxima para enquadramento no PNHU-FAR (declaração do beneficiário)",
+      "unidade_de_medida": "R$/mês",
+      "denominador": null
+    },
+    {
+      "claim": "A pesquisa encontrou três modelos distintos de contrato PMCMV-FAR e adotou o praticado em Juiz de Fora.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0132",
+      "pagina": 62,
+      "valor": "três",
+      "variavel": "modelos distintos de contrato PMCMV-FAR encontrados na pesquisa",
+      "unidade_de_medida": "modelos de contrato",
+      "denominador": null
+    },
+    {
+      "claim": "A Lei nº 12.424/2011 incluiu a exigência de 3% das unidades adaptadas ao uso por pessoas com deficiência.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0137",
+      "pagina": 64,
+      "valor": "3%",
+      "variavel": "unidades adaptadas ao uso por pessoas com deficiência (exigência da Lei 12.424/2011)",
+      "unidade_de_medida": "% das unidades do PMCMV",
+      "denominador": null
+    },
+    {
+      "claim": "A terceira fase do PMCMV, lançada em março de 2016, tinha meta de contratar dois milhões de unidades até 2018.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0137",
+      "pagina": 64,
+      "valor": "dois milhões de unidades até 2018",
+      "variavel": "meta de contratação da terceira fase do PMCMV",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "A obra registra cinco milhões de unidades habitacionais contratadas pelo PMCMV em nove anos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0139",
+      "pagina": 65,
+      "valor": "cinco milhões em 9 anos",
+      "variavel": "unidades habitacionais contratadas pelo PMCMV em nove anos",
+      "unidade_de_medida": "milhões de unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "Nos empreendimentos do PMCMV em Juiz de Fora foram adotadas três tipologias residenciais: casas isoladas em loteamento, edifícios de apartamentos e sobrados em condomínio.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0144",
+      "pagina": 67,
+      "valor": "três",
+      "variavel": "tipologias residenciais adotadas nos empreendimentos do PMCMV em Juiz de Fora",
+      "unidade_de_medida": "tipologias",
+      "denominador": null
+    },
+    {
+      "claim": "As unidades contratadas na segunda fase do PMCMV em Juiz de Fora caíram 70% em relação à primeira fase.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0145",
+      "pagina": 69,
+      "valor": "70%",
+      "variavel": "redução das unidades contratadas na segunda fase em relação à primeira",
+      "unidade_de_medida": "% de unidades",
+      "denominador": "unidades da primeira fase"
+    },
+    {
+      "claim": "O conjunto CH1, em Rio Branco (AC), tem 312 unidades unifamiliares térreas, entregues em 2011.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0152",
+      "pagina": 74,
+      "valor": "312",
+      "variavel": "unidades habitacionais do CH1 (Rio Branco, AC)",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "O conjunto CH2, em São José de Ribamar (MA), ocupa área total de 741.562,38 m².",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0154",
+      "pagina": 76,
+      "valor": "741.562,38 m²",
+      "variavel": "área total dos empreendimentos do conjunto CH2 (São José de Ribamar, MA)",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "O conjunto CH2 reúne 3.151 moradias térreas isoladas em lotes individuais.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0155",
+      "pagina": 77,
+      "valor": "3151",
+      "variavel": "moradias do conjunto CH2 (São José de Ribamar, MA)",
+      "unidade_de_medida": "moradias",
+      "denominador": null
+    },
+    {
+      "claim": "O conjunto CH3, em Jataí (GO), tem 990 moradias, contratadas em dezembro de 2010.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0156",
+      "pagina": 79,
+      "valor": "990",
+      "variavel": "moradias do conjunto CH3 (Jataí, GO)",
+      "unidade_de_medida": "moradias",
+      "denominador": null
+    },
+    {
+      "claim": "No conjunto CH4, em Londrina (PR), há 1.272 unidades unifamiliares isoladas em lotes individuais, além das torres de apartamentos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0157",
+      "pagina": 81,
+      "valor": "1272",
+      "variavel": "unidades unifamiliares do conjunto CH4 (Londrina, PR)",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "O conjunto CH4 tem 2.712 unidades no total, somando tipologia multifamiliar e unifamiliar.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0165",
+      "pagina": 89,
+      "valor": "2712",
+      "variavel": "total de unidades do conjunto CH4 (Londrina, PR)",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "O CH2, entregue no início de 2014, tinha apenas 24% de unidades modificadas, enquanto os demais conjuntos apresentavam entre 62% e 85%.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0166",
+      "pagina": 90,
+      "valor": "24%",
+      "variavel": "unidades modificadas no CH2",
+      "unidade_de_medida": "% das unidades do empreendimento",
+      "denominador": "unidades do empreendimento"
+    },
+    {
+      "claim": "Quatro dos cinco conjuntos analisados tinham no mínimo 62% das unidades modificadas por muros ou anexos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0168",
+      "pagina": 90,
+      "valor": "quatro",
+      "variavel": "empreendimentos com ao menos 62% das unidades modificadas",
+      "unidade_de_medida": "empreendimentos",
+      "denominador": "cinco empreendimentos analisados"
+    },
+    {
+      "claim": "As entrevistas foram organizadas em nove categorias de análise.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0170",
+      "pagina": 91,
+      "valor": "nove",
+      "variavel": "categorias de análise extraídas das entrevistas",
+      "unidade_de_medida": "categorias",
+      "denominador": null
+    },
+    {
+      "claim": "A garantia legal do construtor por vício construtivo (Art. 618 do Código Civil) tem duração irredutível de cinco anos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0182",
+      "pagina": 94,
+      "valor": "cinco anos",
+      "variavel": "prazo de garantia legal por vício construtivo (Art. 618 do Código Civil)",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    },
+    {
+      "claim": "A equipe mínima proposta para estruturar a assistência técnica no município é de um arquiteto, um engenheiro e duas pessoas de apoio.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0187",
+      "pagina": 96,
+      "valor": "duas",
+      "variavel": "pessoas de apoio na equipe mínima proposta para estruturação da ATHIS",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A obra conclui que a alteração das moradias é prática recorrente no PMCMV, o que demonstra a viabilidade do apoio de arquitetos e engenheiros pela Lei de Assistência Técnica, mas aponta como obstáculos a ausência de regulamentação da lei e a estrutura municipal insuficiente.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0006",
+      "pagina": 8
+    },
+    {
+      "claim": "A pesquisa ressalva que as decisões tomadas em Juiz de Fora não se refletem necessariamente nos demais municípios: a operacionalização da gestão local é específica de cada cidade.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0092",
+      "pagina": 45
+    },
+    {
+      "claim": "Juiz de Fora não criou lei municipal de assistência técnica, o que a obra atribui a fragilidade estrutural e institucional; a autora conclui que a instrumentalização legal é necessária, mas insuficiente sem implementação efetiva.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0106",
+      "pagina": 52
+    },
+    {
+      "claim": "As primeiras iniciativas de assistência técnica gratuita no Brasil vêm do Programa de Assistência Técnica e Construção de Moradia Econômica (ATME), de 1978, no Rio Grande do Sul, e da lei municipal de Porto Alegre elaborada em 1995 e aprovada em 1999.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0110",
+      "pagina": 54
+    },
+    {
+      "claim": "A LATHIS foi sancionada em 2008 e entrou em vigor em junho de 2009, mas até a conclusão da dissertação não havia sido regulamentada.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0112",
+      "pagina": 54
+    },
+    {
+      "claim": "Podem prestar a assistência técnica prevista em lei servidores públicos das três esferas, organizações não governamentais sem fins lucrativos, residentes de programas acadêmicos e profissionais autônomos ou de escritórios previamente credenciados.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0118",
+      "pagina": 55
+    },
+    {
+      "claim": "A aplicação da LATHIS depende de regulamentação e de fundos específicos; a obra lista ainda, com base em Moraes (2012), a adequação da estrutura administrativa municipal, o interesse dos profissionais, o financiamento das obras e a titularidade da terra como condições para sua efetivação.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0121",
+      "pagina": 57
+    },
+    {
+      "claim": "A escolha do subprograma PNHU-FAR se justifica por ele coincidir com a faixa de renda da LATHIS, concentrar o maior número de unidades e permitir assistência técnica na pós-ocupação — diferentemente do PNHR e do MCMV-Entidades, que já contam com assistência técnica antes dos projetos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0124",
+      "pagina": 58
+    },
+    {
+      "claim": "O contrato PMCMV-FAR (cláusula décima quinta) veda demolição, alteração ou acréscimo no imóvel sem consentimento prévio e expresso da CAIXA, e assegura ao banco o direito de vistoriar o imóvel a qualquer tempo.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0133",
+      "pagina": 63
+    },
+    {
+      "claim": "A cláusula décima sexta obriga o beneficiário a obter licenças administrativas (inclusive do condomínio), CND/INSS e averbações no registro imobiliário para fazer benfeitorias, que passam a integrar o imóvel e seu valor para leilão extrajudicial, sem direito de retenção.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0134",
+      "pagina": 63
+    },
+    {
+      "claim": "As aerofotografias mostram modificações frequentes para adequar as casas a cada família; a autora supõe que decorrem de projetos que desconsideraram as necessidades dos usuários e reforça a pertinência da atuação profissional pela Lei nº 11.888/08.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0162",
+      "pagina": 86
+    },
+    {
+      "claim": "Juiz de Fora não possui lei específica para operacionalizar a assistência técnica, e os entrevistados apontam a necessidade de um marco regulatório local que atribua responsabilidades aos órgãos competentes.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0173",
+      "pagina": 92
+    },
+    {
+      "claim": "Segundo o entrevistado RADM1, foi formulada uma minuta de lei municipal de assistência técnica para pleitear recursos nas três esferas, mas o documento não foi encaminhado ao legislativo por falta de recursos destinados à habitação de interesse social.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0177",
+      "pagina": 92
+    },
+    {
+      "claim": "O município oferece plantas baixas padronizadas à população, mas o próprio entrevistado reconhece que os projetos são rígidos e não consideram a topografia, fator determinante no projeto arquitetônico.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0179",
+      "pagina": 93
+    },
+    {
+      "claim": "Para RADM1, o principal obstáculo à implantação da ATHIS em Juiz de Fora é a falta de sensibilização do governo municipal, com conflitos de interesse político determinando a falta de prioridade.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0180",
+      "pagina": 93
+    },
+    {
+      "claim": "Para RADM2, a gestão municipal tem estrutura incipiente e arranjo institucional fragilizado, e a política habitacional local se restringe à implantação de empreendimentos do PMCMV como única forma de enfrentamento do problema.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0181",
+      "pagina": 93
+    },
+    {
+      "claim": "O entrevistado da área de Direito (RDI) considerou plenamente possível inserir a assistência técnica da Lei nº 11.888/08 nos custos do PNHU; o representante da CEF (RCEF) assumiu desconhecer essa lei e afirmou não haver previsão de pagamento por assistência técnica para reformas e ampliações.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0182",
+      "pagina": 94
+    },
+    {
+      "claim": "RDI aponta que caberia ação civil pública para obrigar os entes federativos a estruturar serviços de assistência técnica, ou ação individual; RCEF propõe reservar recursos do FAR com valor máximo por unidade para custear a ATHIS.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0185",
+      "pagina": 95
+    },
+    {
+      "claim": "A vedação da \"Declaração do Beneficiário\" a participar de outro programa similar não impede a assistência técnica da Lei nº 11.888/08, porque esta não financia aquisição de imóvel, mas ajuda profissional para alterar o imóvel já adquirido.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0193",
+      "pagina": 97
+    },
+    {
+      "claim": "Para RDI, a cláusula de benfeitorias inviabiliza na prática as alterações pretendidas pelos moradores, que em geral têm baixo grau de escolaridade e não conseguiriam cumprir as formalidades exigidas — o que torna a assistência técnica ainda mais necessária.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0194",
+      "pagina": 97
+    },
+    {
+      "claim": "O contrato PMCMV-FAR se submete ao Código de Defesa do Consumidor e, por ser contrato de adesão, deveria destacar de forma clara todas as limitações impostas ao proprietário.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0196",
+      "pagina": 97
+    },
+    {
+      "claim": "O Guia do Proprietário informa que a reforma faz perder a garantia do imóvel, que ampliações em casas só podem ser feitas com projeto técnico de profissional responsável aprovado pela prefeitura e que nunca se deve ampliar apartamentos.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0200",
+      "pagina": 98
+    },
+    {
+      "claim": "Há interesse da CEF em regularizar imóveis já modificados, mas ele esbarra no custo de remunerar a assistência técnica diante do montante de imóveis que precisariam de regularização.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0202",
+      "pagina": 98
+    },
+    {
+      "claim": "Na Faixa 1 o imóvel não é leiloado, de modo que as benfeitorias não valorizam nem depreciam o bem — o que reduz o interesse na regularização das modificações.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0204",
+      "pagina": 99
+    },
+    {
+      "claim": "Em Juiz de Fora existe o projeto \"engenharia popular\", da Câmara de Vereadores com uma faculdade de Arquitetura e Urbanismo, que presta assessoria a famílias de baixa renda em regularização fundiária e usucapião, seguindo os princípios da Lei nº 11.888/08.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0205",
+      "pagina": 99
+    },
+    {
+      "claim": "A obra avalia que a flexibilização dos projetos é o passo inicial para modificações mais seguras, e que, embora o PMCMV tenha se voltado ao mercado e representado retrocesso para a reforma urbana, houve mudanças graduais de melhoria.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0149",
+      "pagina": 72
+    },
+    {
+      "claim": "Entre os obstáculos à efetivação da LATHIS no PMCMV, a obra elenca ausência de recursos, fragilidade institucional local, falta de sensibilização e interesse político e desconhecimento da lei.",
+      "unidade_id": "camacho-2016-assistencia-tecnica:u0214",
+      "pagina": 102
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "O número reduzido de entrevistas realizadas impediu aplicar integralmente o método de análise de conteúdo de Bardin (u0059, p.34).",
+    "A revisão sistemática ficou restrita a uma única base, o portal da CAPES, e não houve tradução dos descritores para o inglês, por se tratar de documentos oficiais brasileiros (u0036 e u0037, p.25-26).",
+    "As aerofotografias revelam apenas modificações externas visíveis — construção de muros e ampliação da projeção da edificação — e não mostram o interior das casas nem alterações em apartamentos (u0054, p.33; u0159, p.83).",
+    "Para o conjunto CH3 (Jataí) o último levantamento aerofotográfico disponível era de 2014, sem imagem mais recente (u0156, p.79).",
+    "Não existiam casos reais de aplicação da ATHIS no PMCMV: os meios de operacionalização apresentados vêm exclusivamente dos depoimentos dos entrevistados (u0184, p.95).",
+    "As decisões tomadas em Juiz de Fora não se refletem necessariamente nos demais municípios, pois a operacionalização da gestão local é específica de cada cidade (u0092, p.45)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Dizer que a LATHIS já é aplicada no PMCMV: a obra demonstra viabilidade jurídica e sugere caminhos, mas declara não haver casos reais de aplicação (u0184, p.95).",
+    "Generalizar os percentuais de unidades modificadas (24% a 85%) para o PMCMV brasileiro: a base é de cinco empreendimentos unifamiliares, um por região, escolhidos sem sorteio probabilístico (u0151, p.73; u0166, p.90).",
+    "Afirmar que todas as modificações foram feitas sem assistência técnica: a obra escreve \"possivelmente sem assistência técnica\" (u0211, p.101).",
+    "Tratar Juiz de Fora como retrato do país em matéria de gestão habitacional (u0092, p.45).",
+    "Sustentar que a regulamentação federal da LATHIS resolveria o problema: a obra lista também ausência de recursos, fragilidade institucional local, desinteresse político e desconhecimento da lei (u0214, p.102).",
+    "Somar os \"cinco milhões em 9 anos\" e os \"três milhões em cinco anos\" como se medissem o mesmo estoque: são recortes temporais declarados em pontos distintos da obra e não devem ser adicionados (u0139, p.65; u0210, p.101).",
+    "Atribuir à obra a conclusão de que a ATHIS reduz o déficit habitacional em escala: ela fala de potencial de qualificação e adequação das moradias (u0210, p.101).",
+    "Identificar nominalmente os entrevistados ou seus cargos: a obra os codifica (RDI, RCEF, RADM1, RADM2) para preservar a identidade (u0051, p.31)."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "É uma dissertação diretamente sobre assistência técnica para habitação de interesse social: investiga como aplicar a Lei nº 11.888/2008 (ATHIS) a moradias já ocupadas do PMCMV Faixa I, com dados primários sobre modificações e sobre a estrutura municipal de Juiz de Fora. Entra no acervo como núcleo ATHIS, e não como obra periférica."
+  }
+}

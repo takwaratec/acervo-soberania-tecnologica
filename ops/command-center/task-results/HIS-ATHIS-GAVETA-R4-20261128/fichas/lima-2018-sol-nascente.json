@@ -1,0 +1,279 @@
+{
+  "obra": "lima-2018-sol-nascente",
+  "titulo": "Ocupação Urbana em Áreas de Fragilidade Ambiental: Estudo de Áreas de Risco Socioambiental no Setor Sol Nascente – DF",
+  "autoria": "Lima, Alice Cunha",
+  "ano": 2018,
+  "tipo": "dissertação",
+  "veiculo": "Universidade de Brasília (UnB), Faculdade de Arquitetura e Urbanismo (FAU), Programa de Pós-Graduação, Mestrado em Projeto e Planejamento Urbano",
+  "doi_ou_url": null,
+  "tese": "A regularização fundiária que privilegia a fixação dos moradores entra em conflito com a proteção de áreas de fragilidade ambiental, e no Sol Nascente o projeto urbanístico até considerou as indicações do estudo de impacto ambiental, mas a implantação as desrespeitou por decisões políticas e por falta de fiscalização, mantendo população em áreas de risco.",
+  "objetivo": "Identificar a contribuição dos estudos ambientais — zoneamento ambiental, mapa de risco e Estudo de Impacto Ambiental — para a elaboração de projetos de regularização fundiária em áreas de fragilidade ambiental, verificando como esses estudos foram considerados no projeto urbanístico do Setor Habitacional Sol Nascente (Ceilândia, Distrito Federal) e se o projeto foi de fato implantado.",
+  "metodo": "Revisão de literatura sobre urbanização brasileira, planejamento urbano e ambiental, regularização fundiária e métodos de mapeamento de risco, seguida de estudo de caso único em três etapas: (1) análise da metodologia e dos dados que produziram o mapa de risco do Sol Nascente; (2) sobreposição do mapa de risco e das restrições ambientais ao projeto urbanístico do Trecho III (chamado de Trecho I pela CODHAB), comparando também as recomendações do EIA/RIMA; (3) verificação do grau de implantação em visita de campo em 27 de março de 2018, com os engenheiros responsáveis e a planta do projeto.",
+  "corpus_da_obra": "O Estudo de Impacto Ambiental e seu Relatório de Impacto Ambiental (EIA/RIMA) 'Bordas da Ceilândia', contratado em 2009 pela Secretaria de Obras a pedido da Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB), em três volumes, com o mapa de risco e o mapa de restrições físico-ambientais; o projeto urbanístico de regularização fundiária elaborado pela CODHAB para o Setor Habitacional Sol Nascente, com foco no Trecho III (Trecho I na numeração da CODHAB); e a vistoria de campo com entrevista aos engenheiros responsáveis pela obra.",
+  "achados_quantitativos": [
+    {
+      "claim": "Em 1940, apenas 31,2% da população brasileira vivia em áreas urbanas.",
+      "unidade_id": "lima-2018-sol-nascente:u0008",
+      "pagina": 14,
+      "valor": "31,2",
+      "variavel": "população brasileira vivendo em áreas urbanas",
+      "unidade_de_medida": "%",
+      "denominador": "população total do país"
+    },
+    {
+      "claim": "No último censo citado pela obra, 84,4% da população brasileira vivia em áreas urbanas.",
+      "unidade_id": "lima-2018-sol-nascente:u0008",
+      "pagina": 14,
+      "valor": "84,4",
+      "variavel": "população brasileira vivendo em áreas urbanas",
+      "unidade_de_medida": "%",
+      "denominador": "população total do país"
+    },
+    {
+      "claim": "Em levantamento de 2015, 91,82% das cidades urbanas brasileiras foram classificadas como densas.",
+      "unidade_id": "lima-2018-sol-nascente:u0009",
+      "pagina": 15,
+      "valor": "91,82",
+      "variavel": "cidades urbanas brasileiras classificadas como densas",
+      "unidade_de_medida": "%",
+      "denominador": "cidades urbanas brasileiras pesquisadas"
+    },
+    {
+      "claim": "Apenas 8,18% das cidades urbanas brasileiras foram classificadas como pouco densas no mesmo levantamento.",
+      "unidade_id": "lima-2018-sol-nascente:u0009",
+      "pagina": 15,
+      "valor": "8,18",
+      "variavel": "cidades urbanas brasileiras classificadas como pouco densas",
+      "unidade_de_medida": "%",
+      "denominador": "cidades urbanas brasileiras pesquisadas"
+    },
+    {
+      "claim": "O Estatuto da Cidade (Lei Federal 10.257/2001) é composto por 16 diretrizes gerais que orientam os municípios.",
+      "unidade_id": "lima-2018-sol-nascente:u0088",
+      "pagina": 35,
+      "valor": "16",
+      "variavel": "diretrizes gerais do Estatuto da Cidade",
+      "unidade_de_medida": "diretrizes",
+      "denominador": null
+    },
+    {
+      "claim": "As quedas de blocos de rocha, um dos tipos de movimento de massa, ocorrem em encostas extremamente íngremes, com inclinação próxima a 90 graus.",
+      "unidade_id": "lima-2018-sol-nascente:u0194",
+      "pagina": 73,
+      "valor": "90",
+      "variavel": "inclinação da encosta em quedas de blocos",
+      "unidade_de_medida": "graus",
+      "denominador": null
+    },
+    {
+      "claim": "O EIA/RIMA e o mapa de risco foram elaborados para todo o Setor Sol Nascente, que o estudo divide em 3 trechos.",
+      "unidade_id": "lima-2018-sol-nascente:u0233",
+      "pagina": 85,
+      "valor": "3",
+      "variavel": "trechos em que o Sol Nascente foi dividido no EIA/RIMA",
+      "unidade_de_medida": "trechos",
+      "denominador": null
+    },
+    {
+      "claim": "O Estudo de Impacto Ambiental das Bordas da Ceilândia está organizado em 3 volumes: o EIA, o RIMA e as imagens e mapas.",
+      "unidade_id": "lima-2018-sol-nascente:u0238",
+      "pagina": 87,
+      "valor": "03",
+      "variavel": "volumes do EIA/RIMA",
+      "unidade_de_medida": "volumes",
+      "denominador": null
+    },
+    {
+      "claim": "O mapa de restrições físico-ambientais do Sol Nascente delimita como Área de Preservação Permanente (APP) a faixa de declividade maior que 45 graus, conforme o Código Florestal (Lei Federal 12.651/2012).",
+      "unidade_id": "lima-2018-sol-nascente:u0253",
+      "pagina": 92,
+      "valor": "45",
+      "variavel": "declividade mínima das áreas de APP delimitadas",
+      "unidade_de_medida": "graus",
+      "denominador": null
+    },
+    {
+      "claim": "A área de estudo situa-se na Chapada da Contagem, entre as elevações aproximadas de 1.115 m e 1.135 m.",
+      "unidade_id": "lima-2018-sol-nascente:u0267",
+      "pagina": 99,
+      "valor": "1.115",
+      "variavel": "altitude da Chapada da Contagem",
+      "unidade_de_medida": "m",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo a Tabela 1 do EIA, 369 famílias precisariam ser removidas por causa da implantação do sistema viário.",
+      "unidade_id": "lima-2018-sol-nascente:u0282",
+      "pagina": 103,
+      "valor": "369",
+      "variavel": "famílias a remover por implantação do sistema viário",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Ainda segundo a mesma tabela, 116 famílias precisariam ser removidas por causa de infraestrutura.",
+      "unidade_id": "lima-2018-sol-nascente:u0282",
+      "pagina": 103,
+      "valor": "116",
+      "variavel": "famílias a remover por infraestrutura",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O EIA apresentou 4 cenários de ordenamento da ocupação, dos quais o projeto urbanístico adotou os cenários 3 e 4, que diferem pela distância mantida em relação à linha de ruptura do relevo.",
+      "unidade_id": "lima-2018-sol-nascente:u0284",
+      "pagina": 104,
+      "valor": "4",
+      "variavel": "cenários de ocupação apresentados pelo EIA",
+      "unidade_de_medida": "cenários",
+      "denominador": null
+    },
+    {
+      "claim": "O cenário adotado define uma faixa de restrição de 30 m a partir da linha de ruptura do relevo, estabelecida com base no risco geotécnico da área.",
+      "unidade_id": "lima-2018-sol-nascente:u0285",
+      "pagina": 104,
+      "valor": "30",
+      "variavel": "faixa de restrição a partir da linha de ruptura do relevo",
+      "unidade_de_medida": "m",
+      "denominador": null
+    },
+    {
+      "claim": "Os latossolos locais apresentam coesão média em torno de 2 kg/cm², parâmetro que, com o ângulo de atrito, fundamentou a faixa de risco geotécnico.",
+      "unidade_id": "lima-2018-sol-nascente:u0286",
+      "pagina": 104,
+      "valor": "2",
+      "variavel": "coesão média do solo",
+      "unidade_de_medida": "kg/cm²",
+      "denominador": null
+    },
+    {
+      "claim": "A espessura do solo local é de 30 m, medida que corresponde ao raio da cunha de ruptura possível nesse tipo de solo.",
+      "unidade_id": "lima-2018-sol-nascente:u0287",
+      "pagina": 104,
+      "valor": "30",
+      "variavel": "espessura do solo local",
+      "unidade_de_medida": "m",
+      "denominador": null
+    },
+    {
+      "claim": "O projeto do Trecho III (Trecho I da CODHAB) terminou com 6 bacias de detenção, número definido após várias análises que modificaram o projeto inicial.",
+      "unidade_id": "lima-2018-sol-nascente:u0313",
+      "pagina": 113,
+      "valor": "06",
+      "variavel": "bacias de detenção no Trecho III",
+      "unidade_de_medida": "bacias",
+      "denominador": null
+    },
+    {
+      "claim": "O Estudo de Impacto Ambiental estava concluído havia mais de 10 anos quando a pesquisa avaliou a implantação do projeto, sem correção dos problemas que apontava.",
+      "unidade_id": "lima-2018-sol-nascente:u0340",
+      "pagina": 120,
+      "valor": "10",
+      "variavel": "tempo decorrido desde a realização do EIA",
+      "unidade_de_medida": "anos",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A obra sustenta que a regularização fundiária prevista no Estatuto da Cidade é fundamental para reverter quadros de ilegalidade, mas, ao privilegiar a fixação dos moradores, conflita com a necessidade de proteger áreas de fragilidade ambiental; o zoneamento ambiental é proposto como referencial para fixar limites aos projetos urbanísticos.",
+      "unidade_id": "lima-2018-sol-nascente:u0004",
+      "pagina": 8
+    },
+    {
+      "claim": "O projeto urbanístico do Sol Nascente considerou em sua maioria as indicações do EIA/RIMA, mas a implantação não teve coerência com o projeto por causa de interveniências políticas na gestão urbana, e a falha na interação com a população quanto à remoção das habitações em área de risco gerou conflito.",
+      "unidade_id": "lima-2018-sol-nascente:u0004",
+      "pagina": 8
+    },
+    {
+      "claim": "O dilema central da política de regularização em áreas de risco é decidir entre fixar ou remover a população, decisão que depende de saber quais elementos do meio físico caracterizam uma situação-limite de segurança.",
+      "unidade_id": "lima-2018-sol-nascente:u0011",
+      "pagina": 15
+    },
+    {
+      "claim": "Na regularização fundiária a ocupação antecede o projeto, o que inverte a lógica do planejamento: o zoneamento ambiental, pensado para orientar a ocupação futura, tem de ser refeito sobre um meio já modificado e sob pressão.",
+      "unidade_id": "lima-2018-sol-nascente:u0109",
+      "pagina": 40
+    },
+    {
+      "claim": "As Zonas Especiais de Interesse Social (ZEIS) permitem a permanência da população pela flexibilização das regras urbanísticas, mas a dimensão ambiental da regularização continua sendo tratada em segundo plano.",
+      "unidade_id": "lima-2018-sol-nascente:u0128",
+      "pagina": 44
+    },
+    {
+      "claim": "A legislação ambiental nunca editou normas de flexibilização equivalentes às da dimensão urbanística, o que a tornou um obstáculo aos processos de regularização.",
+      "unidade_id": "lima-2018-sol-nascente:u0134",
+      "pagina": 46
+    },
+    {
+      "claim": "A Lei Federal 13.465/2017 rompeu com o modelo pluridimensional de regularização e fragilizou a dimensão ambiental, dando ênfase à posse da terra, embora as definições legais de área de risco tenham permanecido as mesmas porque o Estatuto da Cidade não foi alterado.",
+      "unidade_id": "lima-2018-sol-nascente:u0137",
+      "pagina": 47
+    },
+    {
+      "claim": "A autora avalia que o processo usado pelo EIA para elaborar o mapa de risco considerou os dados e procedimentos técnicos adequados e seu resultado é aceitável para orientar quais áreas fixar e quais desocupar.",
+      "unidade_id": "lima-2018-sol-nascente:u0252",
+      "pagina": 91
+    },
+    {
+      "claim": "Os mapas do EIA foram entregues como anexos com legendas, sem banco de dados em Sistema de Informação Geográfica (SIG), o que abre margem a interpretações e dificulta seu uso direto na tomada de decisão do projeto urbanístico.",
+      "unidade_id": "lima-2018-sol-nascente:u0259",
+      "pagina": 95
+    },
+    {
+      "claim": "A sobreposição entre mapa de risco, mapa de restrições ambientais e projeto urbanístico mostrou que o projeto do Trecho III considerou a desocupação das zonas de risco e das restrições ambientais.",
+      "unidade_id": "lima-2018-sol-nascente:u0262",
+      "pagina": 96
+    },
+    {
+      "claim": "As zonas de risco sério e catastrófico foram mantidas sem qualquer uso ou ocupação, dentro do Parque Linear Grotão, criado para proteger a Área de Preservação Permanente e o córrego.",
+      "unidade_id": "lima-2018-sol-nascente:u0295",
+      "pagina": 106
+    },
+    {
+      "claim": "Uma área de chácara identificada como QNP 24 foi mantida no projeto e invade a Área de Preservação Permanente com recomendação de desocupação, sem explicação nem medida mitigadora apresentada.",
+      "unidade_id": "lima-2018-sol-nascente:u0298",
+      "pagina": 107
+    },
+    {
+      "claim": "O piso intertravado usado como pavimentação alternativa compacta a superfície natural do solo, de modo que a permeabilidade dessas vias fica próxima de zero.",
+      "unidade_id": "lima-2018-sol-nascente:u0312",
+      "pagina": 113
+    },
+    {
+      "claim": "Na vistoria, a população foi encontrada ocupando as áreas onde as encostas são estabilizadas e onde se constroem canais de drenagem e dissipadores, por parecerem mais estáveis, o que evidencia o descumprimento das remoções previstas.",
+      "unidade_id": "lima-2018-sol-nascente:u0316",
+      "pagina": 115
+    },
+    {
+      "claim": "O EIA apresentou análise dos condicionantes ambientais compatível com a base teórica da pesquisa e forneceu informações sobre riscos e recomendações, mas sua metodologia não permitiu incorporar essas informações à decisão sobre o projeto nem à gestão dos órgãos públicos.",
+      "unidade_id": "lima-2018-sol-nascente:u0318",
+      "pagina": 115
+    },
+    {
+      "claim": "A vistoria constatou que nem o EIA nem o projeto original de urbanismo estavam sendo seguidos, o que agravou as condições da área em relação a 2009, quando o EIA/RIMA foi elaborado.",
+      "unidade_id": "lima-2018-sol-nascente:u0321",
+      "pagina": 116
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A análise do projeto urbanístico se concentra em um único trecho do Sol Nascente — o Trecho III do EIA, renumerado como Trecho I pela CODHAB —, e não no assentamento inteiro.",
+    "A obra reconhece que as condições de gestão não eram o foco da pesquisa, ainda que a vistoria as tenha apontado como o ponto mais fraco para a redução de riscos.",
+    "A Lei Federal 13.465/2017 é tratada como norma recente demais para que sua aplicação pudesse ser verificada no caso estudado.",
+    "A autora ressalva que cada situação de risco é particular e que a regularização fundiária impõe dificuldades maiores do que a análise de áreas ainda livres, o que limita a generalização do método proposto.",
+    "O estudo depende de um único EIA/RIMA e de uma única vistoria, acompanhada pelos engenheiros da obra, sem levantamento próprio de campo junto aos moradores."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Que o caso do Sol Nascente representa a regularização fundiária brasileira: é um estudo de caso único, em área de fragilidade ambiental do Distrito Federal, e a própria obra afirma que cada situação de risco é particular.",
+    "Que o projeto urbanístico ignorou por completo o mapa de risco: a sobreposição de mapas mostrou que as zonas de risco sério e catastrófico foram deixadas sem ocupação; o que a obra demonstra é a incoerência da implantação, não a ausência de consideração no projeto.",
+    "Que o EIA era tecnicamente ruim: a autora considera sua análise de condicionantes compatível com a base teórica e o mapa de risco aceitável para os fins; a crítica recai sobre a forma de incorporar as informações à decisão e sobre a gestão.",
+    "Qualquer número de famílias efetivamente removidas, reassentadas ou ainda em área de risco: a obra cita 369 e 116 famílias apenas como previsão do EIA (Tabela 1), não como resultado medido, e relata que as remoções não seguiram o previsto.",
+    "Que a Lei 13.465/2017 produziu, na prática, o enfraquecimento da dimensão ambiental: a avaliação é sobre o texto legal e a obra declara não ser possível verificar sua aplicação por ser recente.",
+    "Que a causa das falhas de implantação foi exclusivamente política: a obra atribui as decisões ao Governo do Distrito Federal com base no relato dos engenheiros, sem medir ou isolar outros fatores.",
+    "Que a regularização fundiária por si só reduz risco: a obra mostra o oposto no caso estudado — a permanência em áreas de risco foi mantida e os riscos foram potencializados pelas obras de drenagem e pavimentação."
+  ],
+  "pertinencia": {
+    "escopo": "HIS",
+    "justificativa": "A obra trata de Habitação de Interesse Social (HIS) pelo ângulo da regularização fundiária de um assentamento irregular de baixa renda (Sol Nascente, Ceilândia-DF), incluindo ZEIS, projeto urbanístico de regularização e remoção/reassentamento por risco. É limítrofe em relação ao núcleo do Acervo porque seu objeto não é a produção habitacional nem a Assistência Técnica (ATHIS), mas o encontro entre planejamento urbano e ambiental: zoneamento ambiental, mapa de risco, EIA/RIMA e a implantação de infraestrutura de drenagem e viária."
+  }
+}

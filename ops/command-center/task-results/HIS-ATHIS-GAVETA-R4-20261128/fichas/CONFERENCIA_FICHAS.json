@@ -7,6 +7,24 @@
    "citacoes": 42
   },
   {
+   "obra": "araujo-2019-assessoria-tecnica",
+   "quantitativos": 28,
+   "qualitativos": 23,
+   "citacoes": 51
+  },
+  {
+   "obra": "camacho-2016-assistencia-tecnica",
+   "quantitativos": 37,
+   "qualitativos": 27,
+   "citacoes": 64
+  },
+  {
+   "obra": "campos-2023-assistencia-tecnica-rural",
+   "quantitativos": 33,
+   "qualitativos": 18,
+   "citacoes": 51
+  },
+  {
    "obra": "cardoso-2022-assessoria-tecnica",
    "quantitativos": 10,
    "qualitativos": 22,
@@ -19,10 +37,34 @@
    "citacoes": 36
   },
   {
+   "obra": "costa-2026-assistencia-tecnica",
+   "quantitativos": 36,
+   "qualitativos": 21,
+   "citacoes": 57
+  },
+  {
+   "obra": "friedrich-2022-assistencia-tecnica",
+   "quantitativos": 13,
+   "qualitativos": 16,
+   "citacoes": 29
+  },
+  {
    "obra": "garrefa-2021-habitacao-interesse-social",
    "quantitativos": 30,
    "qualitativos": 20,
    "citacoes": 50
+  },
+  {
+   "obra": "lima-2018-sol-nascente",
+   "quantitativos": 18,
+   "qualitativos": 16,
+   "citacoes": 34
+  },
+  {
+   "obra": "martins-2024-athis",
+   "quantitativos": 27,
+   "qualitativos": 14,
+   "citacoes": 41
   },
   {
    "obra": "monteiro-2018-habitacao-interesse-social",
@@ -49,10 +91,28 @@
    "citacoes": 38
   },
   {
+   "obra": "petean-2012-deficit-habitacional",
+   "quantitativos": 32,
+   "qualitativos": 21,
+   "citacoes": 53
+  },
+  {
+   "obra": "piana-2020-distrito-federal",
+   "quantitativos": 20,
+   "qualitativos": 12,
+   "citacoes": 32
+  },
+  {
    "obra": "rangel-2020-habitacao-interesse-social",
    "quantitativos": 10,
    "qualitativos": 17,
    "citacoes": 27
+  },
+  {
+   "obra": "santos-2014-assistencia-tecnica",
+   "quantitativos": 46,
+   "qualitativos": 28,
+   "citacoes": 74
   },
   {
    "obra": "schafer-2014-habitacao-interesse-social",
@@ -63,38 +123,28 @@
  ],
  "problemas": [],
  "sem_ficha": [
-  "araujo-2019-assessoria-tecnica",
   "barretto-2024-assessoria-tecnica",
   "barroso-2025-assessoria-tecnica",
   "bastos-2023-athis",
   "borel-2020-assessoria-tecnica",
-  "camacho-2016-assistencia-tecnica",
-  "campos-2023-assistencia-tecnica-rural",
   "carvalho-2025-distrito-federal",
   "castro-2026-athis",
-  "costa-2026-assistencia-tecnica",
   "falcao-2020-assistencia-tecnica",
   "freitas-2022-assistencia-tecnica",
-  "friedrich-2022-assistencia-tecnica",
   "gomes-2019-assistencia-tecnica",
   "goncalves-2022-assistencia-tecnica",
   "leal-2019-assistencia-tecnica",
   "lenoir-2025-regularizacao-fundiaria",
-  "lima-2018-sol-nascente",
   "macedo-2025-assistencia-tecnica",
-  "martins-2024-athis",
   "melo-2019-assistencia-tecnica",
   "mendonca-2014-assessoria-tecnica",
   "moura-2023-assistencia-tecnica",
   "neres-2025-assistencia-tecnica",
   "nunes-2017-assessoria-tecnica",
   "paim-2019-sol-nascente",
-  "petean-2012-deficit-habitacional",
-  "piana-2020-distrito-federal",
   "pinheiro-2024-regularizacao-fundiaria",
   "poletto-2023-assistencia-tecnica",
   "rocha-2022-assistencia-tecnica",
-  "santos-2014-assistencia-tecnica",
   "santos-2024-assistencia-tecnica",
   "santos-2024-reassentamento-belo-monte",
   "soares-2022-reassentamento-belo-monte",

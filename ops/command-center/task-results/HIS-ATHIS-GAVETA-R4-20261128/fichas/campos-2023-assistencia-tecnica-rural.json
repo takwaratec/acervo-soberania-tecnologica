@@ -1,0 +1,426 @@
+{
+  "obra": "campos-2023-assistencia-tecnica-rural",
+  "titulo": "Insegurança alimentar e nutricional em famílias assistidas pela assistência técnica e extensão rural de Montenegro/RS",
+  "autoria": "Campos, Luísa Leupolt",
+  "ano": 2023,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-Graduação em Desenvolvimento Rural, Faculdade de Ciências Econômicas, Universidade Federal do Rio Grande do Sul (UFRGS)",
+  "doi_ou_url": null,
+  "tese": "A insegurança alimentar e nutricional atinge quase metade das famílias pobres atendidas pela extensão rural oficial em Montenegro/RS, sobretudo no grau leve, e se concentra entre famílias sem produção agropecuária comercial e dependentes da venda de mão de obra; a ATER pode identificar e monitorar esse público, mas depende de dados locais e de políticas intersetoriais para enfrentá-lo.",
+  "objetivo": "Investigar se e com que magnitude a insegurança alimentar e nutricional ocorre entre as famílias atendidas pela Emater/RS-Ascar em Montenegro/RS, e como essa condição é percebida pelas próprias famílias, pelos agentes de ATER e pelo poder público municipal.",
+  "metodo": "Estudo de caso quantitativo-qualitativo conduzido em 2021 e 2022. Aplicou a Escala Brasileira de Insegurança Alimentar (EBIA, questionário de 14 perguntas sobre acesso a alimentos nos últimos três meses) a 49 famílias do Programa Socioassistencial, entre setembro de 2021 e fevereiro de 2022. Cruzou os escores com dados de perfil já conhecidos pela equipe (gênero e idade do responsável, presença de menores, Cadastro Único, fonte de renda) e analisou relatos espontâneos dos entrevistados. Complementou com duas entrevistas semiestruturadas: a Assistente Técnica Regional da área social da Emater (julho de 2022) e a diretora de Assistência Social do município (setembro de 2022).",
+  "corpus_da_obra": "49 famílias do Programa Socioassistencial da Emater/RS-Ascar de Montenegro/RS (de 50 previstas; uma mudou de município), duas entrevistas com gestoras (uma da ATER regional e uma da secretaria municipal de assistência social) e dados secundários municipais, estaduais e nacionais (IBGE, POF, Rede Penssan, IDSC-BR, IDESE).",
+  "achados_quantitativos": [
+    {
+      "claim": "Em 2022, 58% da população brasileira vivia com algum grau de insegurança alimentar e nutricional, segundo a Rede Penssan (rede de pesquisa sobre soberania e segurança alimentar).",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0009",
+      "pagina": 9,
+      "valor": "58%",
+      "variavel": "população brasileira em insegurança alimentar e nutricional",
+      "unidade_de_medida": "%",
+      "denominador": "população brasileira"
+    },
+    {
+      "claim": "Entre as 49 famílias do Programa Socioassistencial (PSA) da Emater/RS-Ascar em Montenegro, 53,06% estavam em segurança alimentar e nutricional.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0009",
+      "pagina": 9,
+      "valor": "53,06%",
+      "variavel": "famílias do PSA em segurança alimentar e nutricional",
+      "unidade_de_medida": "%",
+      "denominador": "49 famílias do PSA"
+    },
+    {
+      "claim": "Entre as mesmas famílias, 46,94% viviam em algum grau de insegurança alimentar e nutricional.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0009",
+      "pagina": 9,
+      "valor": "46,94%",
+      "variavel": "famílias do PSA em insegurança alimentar e nutricional",
+      "unidade_de_medida": "%",
+      "denominador": "49 famílias do PSA"
+    },
+    {
+      "claim": "O grau leve concentrava 26,53% das famílias do PSA, sendo o nível de insegurança alimentar mais frequente no grupo.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0009",
+      "pagina": 9,
+      "valor": "26,53%",
+      "variavel": "famílias do PSA em insegurança alimentar leve",
+      "unidade_de_medida": "%",
+      "denominador": "49 famílias do PSA"
+    },
+    {
+      "claim": "A insegurança alimentar moderada atingia 18,37% das famílias do PSA.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0009",
+      "pagina": 9,
+      "valor": "18,37%",
+      "variavel": "famílias do PSA em insegurança alimentar moderada",
+      "unidade_de_medida": "%",
+      "denominador": "49 famílias do PSA"
+    },
+    {
+      "claim": "A insegurança alimentar grave, em que a fome chega também às crianças, atingia 2,04% das famílias do PSA.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0009",
+      "pagina": 9,
+      "valor": "2,04%",
+      "variavel": "famílias do PSA em insegurança alimentar grave",
+      "unidade_de_medida": "%",
+      "denominador": "49 famílias do PSA"
+    },
+    {
+      "claim": "O levantamento com a Escala Brasileira de Insegurança Alimentar (EBIA) foi aplicado a 49 famílias do PSA de Montenegro.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0107",
+      "pagina": 47,
+      "valor": "49",
+      "variavel": "famílias do Programa Socioassistencial entrevistadas",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2022, 33,1 milhões de brasileiros conviviam com a fome, segundo a Rede Penssan.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0021",
+      "pagina": 15,
+      "valor": "33,1 milhões",
+      "variavel": "brasileiros convivendo com a fome",
+      "unidade_de_medida": "milhões de pessoas",
+      "denominador": "população brasileira"
+    },
+    {
+      "claim": "No meio rural, 18,6% dos domicílios que já estavam em insegurança alimentar conviviam com a fome.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0022",
+      "pagina": 15,
+      "valor": "18,6%",
+      "variavel": "domicílios rurais em insegurança alimentar que convivem com a fome",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios rurais em insegurança alimentar"
+    },
+    {
+      "claim": "A média nacional da mesma proporção era 15,5%, ou seja, a fome entre os domicílios rurais já inseguros era mais frequente que no conjunto do país.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0022",
+      "pagina": 15,
+      "valor": "15,5%",
+      "variavel": "domicílios brasileiros em insegurança alimentar que convivem com a fome",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios brasileiros em insegurança alimentar"
+    },
+    {
+      "claim": "Na Pesquisa de Orçamentos Familiares (POF) de 2017-2018, 36,7% dos domicílios brasileiros apresentavam algum grau de insegurança alimentar.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0058",
+      "pagina": 29,
+      "valor": "36,7%",
+      "variavel": "domicílios com algum grau de insegurança alimentar",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios brasileiros"
+    },
+    {
+      "claim": "Ainda na POF 2017-2018, a insegurança alimentar grave atingia 7,1% dos domicílios rurais, três pontos percentuais acima do meio urbano.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0058",
+      "pagina": 29,
+      "valor": "7,1%",
+      "variavel": "domicílios rurais em insegurança alimentar grave",
+      "unidade_de_medida": "%",
+      "denominador": "domicílios rurais"
+    },
+    {
+      "claim": "O percentual de brasileiros em insegurança alimentar grave passou de 9% em 2020 para 15,5% em 2022.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0061",
+      "pagina": 30,
+      "valor": "15,5%",
+      "variavel": "população brasileira em insegurança alimentar grave",
+      "unidade_de_medida": "%",
+      "denominador": "população brasileira"
+    },
+    {
+      "claim": "No meio rural, a insegurança alimentar grave chegou a 18,6% em 2022 (era 12% dos domicílios rurais em 2020).",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0061",
+      "pagina": 30,
+      "valor": "18,6%",
+      "variavel": "população rural em insegurança alimentar grave",
+      "unidade_de_medida": "%",
+      "denominador": "população rural"
+    },
+    {
+      "claim": "Montenegro/RS tinha 66.157 habitantes segundo a estimativa do IBGE para 2020.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0071",
+      "pagina": 35,
+      "valor": "66.157",
+      "variavel": "população do município",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "Apenas 9,74% da população de Montenegro residia no meio rural, proporção menor que a média do Rio Grande do Sul, de 14,9%.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0072",
+      "pagina": 35,
+      "valor": "9,74%",
+      "variavel": "população residente no meio rural",
+      "unidade_de_medida": "%",
+      "denominador": "população do município"
+    },
+    {
+      "claim": "Montenegro tinha 3.484 famílias em situação de pobreza ou extrema pobreza inscritas no Cadastro Único (CadÚnico, registro federal de famílias de baixa renda).",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0074",
+      "pagina": 36,
+      "valor": "3.484",
+      "variavel": "famílias em pobreza e extrema pobreza no CadÚnico",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Essas 3.484 famílias correspondiam a 61% das famílias relacionadas no Cadastro Único do município.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0074",
+      "pagina": 36,
+      "valor": "61%",
+      "variavel": "famílias do CadÚnico em pobreza ou extrema pobreza",
+      "unidade_de_medida": "%",
+      "denominador": "famílias cadastradas no CadÚnico"
+    },
+    {
+      "claim": "Das pessoas inscritas no CadÚnico de Montenegro, 2.602 residiam em localidades rurais, o que representava 19,7% do total de cadastros.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0074",
+      "pagina": 36,
+      "valor": "19,7%",
+      "variavel": "cadastros do CadÚnico em localidades rurais",
+      "unidade_de_medida": "%",
+      "denominador": "cadastros do CadÚnico do município"
+    },
+    {
+      "claim": "Em 2017, 58,24% da população de Montenegro estava abaixo da linha de pobreza após os efeitos do Bolsa Família, segundo o Índice de Desenvolvimento Sustentável das Cidades (IDSC-BR).",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0077",
+      "pagina": 37,
+      "valor": "58,24%",
+      "variavel": "população abaixo da linha de pobreza após o Bolsa Família",
+      "unidade_de_medida": "%",
+      "denominador": "população do município"
+    },
+    {
+      "claim": "As mulheres chefiavam 38,85% dos lares das famílias estudadas.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0113",
+      "pagina": 50,
+      "valor": "38,85%",
+      "variavel": "lares chefiados por mulheres",
+      "unidade_de_medida": "%",
+      "denominador": "lares das famílias do PSA"
+    },
+    {
+      "claim": "Entre os lares chefiados por mulheres, 63,2% viviam com algum grau de insegurança alimentar e nutricional.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0113",
+      "pagina": 50,
+      "valor": "63,2%",
+      "variavel": "lares chefiados por mulheres em insegurança alimentar",
+      "unidade_de_medida": "%",
+      "denominador": "lares chefiados por mulheres"
+    },
+    {
+      "claim": "Lares com moradores menores de 18 anos eram 38,78% do total e, neles, a insegurança alimentar incidia em 47,40%.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0115",
+      "pagina": 52,
+      "valor": "47,40%",
+      "variavel": "lares com menores de 18 anos em insegurança alimentar",
+      "unidade_de_medida": "%",
+      "denominador": "lares com menores de 18 anos"
+    },
+    {
+      "claim": "Os inscritos no Cadúnico representavam 32,65% dos entrevistados da pesquisa.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0118",
+      "pagina": 52,
+      "valor": "32,65%",
+      "variavel": "entrevistados inscritos no CadÚnico",
+      "unidade_de_medida": "%",
+      "denominador": "famílias entrevistadas"
+    },
+    {
+      "claim": "Entre os entrevistados inscritos no CadÚnico, 81,25% estavam em insegurança alimentar.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0119",
+      "pagina": 52,
+      "valor": "81,25%",
+      "variavel": "inscritos no CadÚnico em insegurança alimentar",
+      "unidade_de_medida": "%",
+      "denominador": "inscritos no CadÚnico entrevistados"
+    },
+    {
+      "claim": "Das famílias do PSA ocupadas com agricultura, 69,70% estavam em segurança alimentar e comercializavam a produção em feiras e mercados locais e institucionais.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0122",
+      "pagina": 53,
+      "valor": "69,70%",
+      "variavel": "famílias ocupadas com agricultura em segurança alimentar",
+      "unidade_de_medida": "%",
+      "denominador": "famílias do PSA ocupadas com agricultura"
+    },
+    {
+      "claim": "As famílias que viviam da venda de mão de obra ou de benefícios sociais eram 32,65% do PSA e, entre elas, 56,25% estavam inscritas no Cadastro Único.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0122",
+      "pagina": 53,
+      "valor": "56,25%",
+      "variavel": "famílias vivendo de venda de mão de obra ou benefícios inscritas no CadÚnico",
+      "unidade_de_medida": "%",
+      "denominador": "famílias do PSA vivendo de venda de mão de obra ou benefícios"
+    },
+    {
+      "claim": "A Emater/RS-Ascar estava presente em mais de 400 dos 497 municípios do Rio Grande do Sul.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0161",
+      "pagina": 69,
+      "valor": "400",
+      "variavel": "municípios com presença da Emater/RS-Ascar",
+      "unidade_de_medida": "municípios",
+      "denominador": "497 municípios do Rio Grande do Sul"
+    },
+    {
+      "claim": "Na passagem do plano 2021-2022 para o plano 2022-2023 do PSA, 14 famílias foram substituídas na lista de beneficiários.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0188",
+      "pagina": 80,
+      "valor": "14",
+      "variavel": "famílias substituídas no PSA",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Em pesquisa com 157 crianças e adolescentes de uma escola rural, 57,9% das famílias estavam em insegurança alimentar (estudo de Bueno et al., 2020, citado pela obra).",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0170",
+      "pagina": 72,
+      "valor": "57,9%",
+      "variavel": "famílias em insegurança alimentar",
+      "unidade_de_medida": "%",
+      "denominador": "famílias das 157 crianças e adolescentes pesquisadas"
+    },
+    {
+      "claim": "Em 2020, a Secretaria Municipal de Educação e Cultura de Montenegro distribuiu mais de 600 kits de alimentos durante a pandemia.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0178",
+      "pagina": 75,
+      "valor": "600",
+      "variavel": "kits de alimentos distribuídos",
+      "unidade_de_medida": "kits",
+      "denominador": null
+    },
+    {
+      "claim": "À época do Programa Brasil Sem Miséria (PBSM), 72 mil famílias do Rio Grande do Sul estavam em situação de extrema pobreza.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0149",
+      "pagina": 64,
+      "valor": "72 mil",
+      "variavel": "famílias em extrema pobreza no Rio Grande do Sul",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo Saravia-Matus e Hörmann (2019), 78% das 169 metas dos Objetivos de Desenvolvimento Sustentável (ODS) dependem do meio rural ou lhe são relevantes.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0045",
+      "pagina": 24,
+      "valor": "78%",
+      "variavel": "metas dos ODS ligadas ao meio rural",
+      "unidade_de_medida": "%",
+      "denominador": "169 metas dos ODS"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A experiência da ATER em tratar a segurança alimentar e nutricional de forma transversal e a capilaridade da Emater/RS-Ascar no meio rural são apontadas como potencialidades no enfrentamento da insegurança alimentar.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0010",
+      "pagina": 9
+    },
+    {
+      "claim": "A extensão rural é identificada como agente capaz de fomentar ações de enfrentamento à insegurança alimentar e nutricional, articulando políticas públicas.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0023",
+      "pagina": 15
+    },
+    {
+      "claim": "Por ser serviço público e gratuito com presença onde outros setores do Estado não chegam, a ATER é vista como estratégica também para diagnosticar e identificar situações de vulnerabilidade no meio rural.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0026",
+      "pagina": 16
+    },
+    {
+      "claim": "A pesquisa nasceu da percepção dos extensionistas de que, a partir de 2019, aumentaram os relatos de famílias com dificuldade de acesso à alimentação.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0028",
+      "pagina": 17
+    },
+    {
+      "claim": "A presença de atividade agropecuária comercial, com renda regular, aparece associada à segurança alimentar, enquanto a dependência da venda de mão de obra aparece associada à insegurança alimentar.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0129",
+      "pagina": 56
+    },
+    {
+      "claim": "A produção para autoconsumo é tratada como estratégia que reduz a dependência das famílias em relação ao mercado e às oscilações de preço.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0137",
+      "pagina": 59
+    },
+    {
+      "claim": "A fome permanece um tabu: entrevistados demonstraram vergonha de admitir a falta de alimentos, o que dificulta a identificação dessas situações.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0141",
+      "pagina": 60
+    },
+    {
+      "claim": "Famílias rurais em extrema pobreza eram, segundo a Assistente Técnica Regional, pouco conhecidas na região e tendiam a não demandar os serviços de extensão, permanecendo invisíveis.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0151",
+      "pagina": 65
+    },
+    {
+      "claim": "A segurança alimentar e nutricional é definida institucionalmente como área temática estratégica e transversal aos demais trabalhos da Emater/RS-Ascar.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0153",
+      "pagina": 65
+    },
+    {
+      "claim": "A obra alerta que a segurança alimentar costuma ser reduzida à produção para autoconsumo, embora também dependa de acesso à terra, disponibilidade de mão de obra e aspectos culturais.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0160",
+      "pagina": 68
+    },
+    {
+      "claim": "A gestora municipal relata que a ausência de diagnóstico local sobre insegurança alimentar e a vergonha das pessoas em falar do assunto dificultam o atendimento.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0171",
+      "pagina": 72
+    },
+    {
+      "claim": "A aplicação da EBIA transformou uma suspeita dos extensionistas em dado mensurável, permitindo planejar ações por família; a obra ressalva que a produção para autoconsumo, sozinha, não resolve a insegurança alimentar.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0179",
+      "pagina": 76
+    },
+    {
+      "claim": "A personalização dos kits de sementes, feita a partir das entrevistas, aumentou a adesão das famílias à implantação de hortas.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0182",
+      "pagina": 77
+    },
+    {
+      "claim": "A EBIA, embora validada para o meio rural, não pergunta sobre produção de alimentos e outros aspectos específicos desse espaço, o que limita seu alcance.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0196",
+      "pagina": 84
+    },
+    {
+      "claim": "Os relatos qualitativos foram organizados por temas e não pela frequência com que apareceram, o que impede tratá-los como contagem.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0098",
+      "pagina": 45
+    },
+    {
+      "claim": "A insegurança alimentar, ainda que fenômeno global, ocorre no âmbito individual e doméstico, o que exige aproximação da realidade de cada família.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0143",
+      "pagina": 61
+    },
+    {
+      "claim": "A pesquisa reconhece que os questionamentos além da EBIA não foram padronizados, impedindo comparar fatores entre famílias ou estabelecer causalidade.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0203",
+      "pagina": 86
+    },
+    {
+      "claim": "A obra declara que o estudo cobriu um recorte pequeno do público rural e que ampliar esse tipo de levantamento é necessário para diagnosticar o município.",
+      "unidade_id": "campos-2023-assistencia-tecnica-rural:u0204",
+      "pagina": 86
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Além das perguntas da EBIA, os demais questionamentos não foram padronizados (saúde, renda, acesso à terra), de modo que não se pode comparar esses fatores entre famílias nem estabelecer relações de causa e efeito (p.86).",
+    "A pesquisa foi realizada num recorte muito pequeno do público rural; diagnosticar o município exigiria ampliar esse tipo de ação (p.86).",
+    "Investigar relações de causalidade está fora dos limites e objetivos da pesquisa (p.53).",
+    "A EBIA não contempla aspectos específicos do meio rural, como a produção de alimentos; os autores sugerem uma versão rural da escala (p.84).",
+    "Os relatos qualitativos foram apresentados sem considerar a frequência com que apareceram, com foco nas percepções dos sujeitos (p.45).",
+    "A versão completa da EBIA só foi possível pelo tempo disponível; para um diagnóstico municipal mais amplo, a versão curta de oito perguntas seria mais adequada (p.84)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que 46,94% das famílias rurais de Montenegro estejam em insegurança alimentar: a amostra são 49 famílias de um programa social, escolhidas por critério de vulnerabilidade, e não uma amostra representativa da população rural.",
+    "Não se pode dizer que a ATER reduz a insegurança alimentar: o desenho é descritivo e a própria obra declara não investigar causalidade.",
+    "Não se pode usar '499 entrevistas' como tamanho da amostra: o trecho que traz esse número (p.41) contradiz o restante da obra (50 famílias no programa, uma mudou de município, 49 famílias respondentes) e deve ser tratado como inconsistência do texto extraído, não como dado.",
+    "Não se pode afirmar que a produção para autoconsumo resolve a insegurança alimentar: a obra diz explicitamente que ela não soluciona a situação por si só.",
+    "Não se pode dizer que a Emater atua em todos os municípios gaúchos: são mais de 400 dos 497.",
+    "Não se pode apresentar os 58% da população brasileira e os 33,1 milhões com fome como resultados desta pesquisa: são dados secundários da Rede Penssan (2022).",
+    "Não se pode tratar os lares chefiados por jovens como grupo crítico: são apenas dois casos, ainda que ambos em insegurança alimentar.",
+    "Não se pode classificar a insegurança alimentar grave como traço predominante do público: ela é 2,04% do grupo, enquanto o grau leve é 26,53%."
+  ],
+  "pertinencia": {
+    "escopo": "ATER",
+    "justificativa": "A obra é uma dissertação em Desenvolvimento Rural sobre assistência técnica e extensão rural (ATER) e segurança alimentar e nutricional em Montenegro/RS. Habitação aparece apenas no nome da secretaria municipal entrevistada (Habitação, Desenvolvimento Social e Cidadania) e no debate sobre direito à alimentação; não há conteúdo sobre ATHIS, déficit habitacional ou provisão de moradia. Entra no acervo como obra de referência sobre o público rural pobre atendido pela extensão, não como obra habitacional."
+  }
+}

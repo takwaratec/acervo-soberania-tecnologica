@@ -1,0 +1,352 @@
+{
+  "obra": "martins-2024-athis",
+  "titulo": "A experiência do projeto de extensão ATHOS/UnB em [título truncado na extração] — Reflections on the context of technical assistance for social housing in Brazil's Federal District: The experience of the partnership between the ATHOS/UnB university [extension project and the Federal District housing company]",
+  "autoria": "Martins (nome próprio não declarado no texto extraído); orientação: Guinancio, Cristiane",
+  "ano": 2024,
+  "tipo": "dissertação",
+  "veiculo": "Programa de Pós-Graduação da Faculdade de Arquitetura e Urbanismo da Universidade de Brasília (FAU/UnB)",
+  "doi_ou_url": null,
+  "tese": "A Assistência Técnica para Habitação de Interesse Social (ATHIS) — atendimento gratuito de arquitetos e engenheiros a famílias de baixa renda, garantido pela Lei 11.888/2008 — é uma via concreta de democratização da arquitetura, mas só se efetiva de forma ampla se for tratada como política de Estado, participativa, territorializada e multissetorial, e não como nicho de mercado ou ação voluntária.",
+  "objetivo": "Refletir sobre o campo da ATHIS a partir da experiência de extensão universitária do Projeto ATHOS/UnB em parceria com a Companhia de Desenvolvimento Habitacional do Distrito Federal (CODHAB/DF), entre 2018 e 2022, identificando barreiras, limites e potencialidades da atuação de arquitetos e urbanistas no atendimento habitacional de famílias de baixa renda.",
+  "metodo": "Pesquisa exploratória e qualitativa com estudo de caso, orientada pela pesquisa-ação, pela pesquisa participante e pela observação participante (Thiollent, 1986; Valladares, 2007). Combina revisão conceitual e historiográfica (habitar, função social do arquiteto, políticas habitacionais brasileiras e conformação territorial do DF) com acompanhamento do subprograma Melhorias Habitacionais da CODHAB/DF em Brazlândia (2022) e São Sebastião (2018-2019). Complementa-se com uma oficina de diálogo entre profissionais de ATHIS do DF, conduzida pelo método da Investigação Apreciativa (Ciclo 4-D).",
+  "corpus_da_obra": "14 famílias de baixa renda atendidas pelo Projeto ATHOS/UnB (10 em Brazlândia/DF em 2022 e 4 com obras executadas em São Sebastião/DF, atendidas em 2019); estudantes e docentes da FAU/UnB (6 bolsistas de graduação, 4 voluntários de graduação e 4 de pós-graduação); 9 profissionais de ATHIS do DF reunidos em oficina em 07/01/2023; documentos institucionais (Lei 11.888/2008, PDOT, LUOS, PDAD 2021, relatório de déficit habitacional do IPEDF 2021, Manifesto do CAU/BR 2021); e literatura sobre habitação social e assessoria técnica.",
+  "achados_quantitativos": [
+    {
+      "claim": "O déficit habitacional brasileiro foi estimado em 5,876 milhões de domicílios a serem substituídos ou produzidos, o equivalente a 8% do estoque total, segundo a Fundação João Pinheiro (2021).",
+      "unidade_id": "martins-2024-athis:u0011",
+      "pagina": 14,
+      "valor": "5,876 milhões de domicílios",
+      "variavel": "déficit habitacional",
+      "unidade_de_medida": "domicílios",
+      "denominador": "8% do estoque total de domicílios do país"
+    },
+    {
+      "claim": "A inadequação de domicílios urbanos no Brasil atinge 24,893 milhões de domicílios, cerca de 30% do total, somando problemas edilícios, fundiários e de infraestrutura urbana.",
+      "unidade_id": "martins-2024-athis:u0011",
+      "pagina": 14,
+      "valor": "24,893 milhões",
+      "variavel": "domicílios urbanos inadequados",
+      "unidade_de_medida": "domicílios",
+      "denominador": "cerca de 30% dos domicílios urbanos"
+    },
+    {
+      "claim": "Entre os entrevistados pela pesquisa CAU/BR–Datafolha (2015) que realizaram reformas ou construções, menos de 15% contrataram arquiteto ou engenheiro para acompanhar a obra.",
+      "unidade_id": "martins-2024-athis:u0013",
+      "pagina": 16,
+      "valor": "menos de 15%",
+      "variavel": "entrevistados que usaram arquiteto ou engenheiro",
+      "unidade_de_medida": "%",
+      "denominador": "entrevistados que realizaram reformas ou construções"
+    },
+    {
+      "claim": "Considerando apenas arquitetos, 93% da população brasileira não é atendida por esses profissionais.",
+      "unidade_id": "martins-2024-athis:u0014",
+      "pagina": 16,
+      "valor": "93%",
+      "variavel": "população não atendida por arquitetos",
+      "unidade_de_medida": "%",
+      "denominador": "população brasileira"
+    },
+    {
+      "claim": "O estudo de caso acompanhou 14 famílias atendidas pelo Projeto ATHOS: 10 em Brazlândia em 2022 e 4 com obras executadas em São Sebastião, atendidas em 2019.",
+      "unidade_id": "martins-2024-athis:u0037",
+      "pagina": 24,
+      "valor": "14 famílias",
+      "variavel": "famílias atendidas pelo Projeto ATHOS no estudo de caso",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "A equipe do Projeto ATHOS/UnB era composta por 6 bolsistas de graduação, 4 voluntários de graduação e 4 voluntários de pós-graduação, além de 9 profissionais de ATHIS do DF participantes da oficina de diálogo.",
+      "unidade_id": "martins-2024-athis:u0038",
+      "pagina": 24,
+      "valor": "6 bolsistas de Graduação, 4 voluntários da graduação e 4 voluntários da Pós-Graduação",
+      "variavel": "composição da equipe de extensão",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "O Programa ATME, criado em 1976 no Rio Grande do Sul como origem da assistência técnica, atendeu cerca de 700 famílias ao longo de quatro meses.",
+      "unidade_id": "martins-2024-athis:u0077",
+      "pagina": 39,
+      "valor": "cerca de 700 famílias",
+      "variavel": "famílias atendidas pelo Programa ATME",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O Manifesto do CAU/BR de 2021 defende melhorar a qualidade de 25 milhões de moradias no Brasil com carências de estrutura.",
+      "unidade_id": "martins-2024-athis:u0080",
+      "pagina": 41,
+      "valor": "25 milhões de moradias",
+      "variavel": "moradias com carências de estrutura a melhorar",
+      "unidade_de_medida": "moradias",
+      "denominador": null
+    },
+    {
+      "claim": "Desde 2018, os Conselhos de Arquitetura e Urbanismo estaduais (CAU/UF) reservam 2% de seu orçamento para estimular ações de ATHIS.",
+      "unidade_id": "martins-2024-athis:u0083",
+      "pagina": 42,
+      "valor": "2%",
+      "variavel": "orçamento dos CAU/UF destinado à ATHIS",
+      "unidade_de_medida": "%",
+      "denominador": "orçamento dos CAU/UF"
+    },
+    {
+      "claim": "A Jornada de Assistência Técnica para Habitações de Interesse Social (JATHIS), do CAU/DF, teve três edições anuais desde 2017, interrompidas em 2020 pela pandemia de Covid-19.",
+      "unidade_id": "martins-2024-athis:u0084",
+      "pagina": 42,
+      "valor": "três edições anuais",
+      "variavel": "edições da JATHIS",
+      "unidade_de_medida": "edições",
+      "denominador": null
+    },
+    {
+      "claim": "A Campanha de Erradicação de Invasões (CEI), que deu origem a Ceilândia no início dos anos 1970, expulsou cerca de 120 mil pessoas do Plano Piloto de Brasília.",
+      "unidade_id": "martins-2024-athis:u0092",
+      "pagina": 47,
+      "valor": "120 mil pessoas",
+      "variavel": "pessoas expulsas do Plano Piloto",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "As Áreas de Regularização de Interesse Social (ARIS) do Distrito Federal são constituídas majoritariamente por terrenos de até 250 m², ocupados por famílias com renda de até 5 salários mínimos.",
+      "unidade_id": "martins-2024-athis:u0094",
+      "pagina": 48,
+      "valor": "250m²",
+      "variavel": "área máxima dos lotes nas ARIS",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo a Pesquisa Distrital por Amostra de Domicílios (PDAD) de 2021, cerca de 25,7% das residências do Distrito Federal estão em situação irregular.",
+      "unidade_id": "martins-2024-athis:u0096",
+      "pagina": 49,
+      "valor": "25,7%",
+      "variavel": "residências em situação irregular no DF",
+      "unidade_de_medida": "%",
+      "denominador": "total de residências do Distrito Federal"
+    },
+    {
+      "claim": "O déficit habitacional do Distrito Federal totaliza 100.701 domicílios, cerca de 10% do estoque estimado de 963.812 unidades (IPEDF, 2023).",
+      "unidade_id": "martins-2024-athis:u0097",
+      "pagina": 49,
+      "valor": "100.701 domicílios",
+      "variavel": "déficit habitacional do DF",
+      "unidade_de_medida": "domicílios",
+      "denominador": "estoque total de 963.812 unidades (cerca de 10%)"
+    },
+    {
+      "claim": "Do déficit habitacional do DF, 48.977 domicílios (48,64% do total) concentram-se no grupo de renda média de R$ 3.933,00.",
+      "unidade_id": "martins-2024-athis:u0097",
+      "pagina": 49,
+      "valor": "48.977 domicílios",
+      "variavel": "domicílios em déficit no grupo de renda média de R$ 3.933,00",
+      "unidade_de_medida": "domicílios",
+      "denominador": "48,64% do déficit total"
+    },
+    {
+      "claim": "Em 2022, o subprograma Melhorias Habitacionais da CODHAB/DF previa o valor máximo de R$ 35.000,00 por obra executada, tendo iniciado em 2015 com o limite de R$ 10.000,00.",
+      "unidade_id": "martins-2024-athis:u0103",
+      "pagina": 52,
+      "valor": "R$35.000,00",
+      "variavel": "valor máximo por obra de melhoria habitacional em 2022",
+      "unidade_de_medida": "R$",
+      "denominador": "por obra executada"
+    },
+    {
+      "claim": "O teto por obra do subprograma Melhorias Habitacionais era de R$ 10.000,00 em 2015, quando o programa começou.",
+      "unidade_id": "martins-2024-athis:u0103",
+      "pagina": 52,
+      "valor": "R$10.000,00",
+      "variavel": "valor máximo por obra de melhoria habitacional em 2015",
+      "unidade_de_medida": "R$",
+      "denominador": "por obra executada"
+    },
+    {
+      "claim": "No âmbito do Acordo de Cooperação Técnica, o Projeto ATHOS atendeu 10 famílias em São Sebastião (2018-2019) e 10 famílias em Brazlândia (2022).",
+      "unidade_id": "martins-2024-athis:u0112",
+      "pagina": 57,
+      "valor": "10 famílias em São Sebastião (entre 2018 e 2019) e 10 famílias em Brazlândia (em 2022)",
+      "variavel": "famílias atendidas pelo Projeto ATHOS",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Em 2022, o Projeto ATHOS atendeu 10 famílias da ARIS Expansão Vila São José, em Brazlândia/DF, localizada a cerca de 50 km do Plano Piloto.",
+      "unidade_id": "martins-2024-athis:u0120",
+      "pagina": 58,
+      "valor": "10 famílias",
+      "variavel": "famílias atendidas na Expansão Vila São José",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O Grupo 01 do atendimento em Brazlândia, iniciado em abril de 2022, contou com 6 alunas bolsistas de graduação, cada uma responsável por uma família.",
+      "unidade_id": "martins-2024-athis:u0124",
+      "pagina": 61,
+      "valor": "6 alunas bolsistas de graduação",
+      "variavel": "bolsistas de graduação do Grupo 01",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "O ciclo de projeto do Grupo 2 (pós-graduação e voluntários) durou 3 meses, com cada profissional responsável por um projeto e um ou dois alunos.",
+      "unidade_id": "martins-2024-athis:u0125",
+      "pagina": 61,
+      "valor": "3 meses",
+      "variavel": "duração do ciclo de projeto",
+      "unidade_de_medida": "meses",
+      "denominador": null
+    },
+    {
+      "claim": "A execução da obra contratada pela CODHAB/DF tem duração entre 1 e 3 meses, prazo que o morador precisa confirmar como viável antes do início.",
+      "unidade_id": "martins-2024-athis:u0129",
+      "pagina": 65,
+      "valor": "entre 1 e 3 meses",
+      "variavel": "duração da execução da obra",
+      "unidade_de_medida": "meses",
+      "denominador": null
+    },
+    {
+      "claim": "A ARIS Vila do Boa, em São Sebastião/DF, está localizada a cerca de 25 km do Plano Piloto de Brasília.",
+      "unidade_id": "martins-2024-athis:u0133",
+      "pagina": 66,
+      "valor": "25km",
+      "variavel": "distância da Vila do Boa até o Plano Piloto",
+      "unidade_de_medida": "km",
+      "denominador": null
+    },
+    {
+      "claim": "Das 10 famílias atendidas pelo Projeto ATHOS na Vila do Boa entre 2018 e 2019, apenas 4 tiveram suas obras executadas e percorreram o processo completo de assessoria técnica.",
+      "unidade_id": "martins-2024-athis:u0137",
+      "pagina": 67,
+      "valor": "Quatro dessas famílias",
+      "variavel": "obras executadas na Vila do Boa",
+      "unidade_de_medida": "obras",
+      "denominador": "10 famílias atendidas"
+    },
+    {
+      "claim": "O teto do programa passou de R$ 20.000,00 em 2018 para R$ 25.000,00 em 2020, reajuste que obrigou a equipe da CODHAB a refazer projetos das famílias ainda não atendidas.",
+      "unidade_id": "martins-2024-athis:u0138",
+      "pagina": 68,
+      "valor": "R$20.000 em (2018), sofreu acréscimo para o valor máximo de R$25.000 em (2020)",
+      "variavel": "valor máximo por obra do programa",
+      "unidade_de_medida": "R$",
+      "denominador": "por obra"
+    },
+    {
+      "claim": "A oficina de diálogo com profissionais de ATHIS do DF teve duração de 2 horas e meia e cobriu 3 das 4 fases do Ciclo 4-D da Investigação Apreciativa.",
+      "unidade_id": "martins-2024-athis:u0152",
+      "pagina": 79,
+      "valor": "2 horas e meia",
+      "variavel": "duração da oficina",
+      "unidade_de_medida": "horas",
+      "denominador": null
+    },
+    {
+      "claim": "Uma das empresas privadas representadas na oficina, a ArqBSB, tinha contrato com a CODHAB/DF para atender 130 famílias em Melhorias Habitacionais.",
+      "unidade_id": "martins-2024-athis:u0213",
+      "pagina": 101,
+      "valor": "130 famílias",
+      "variavel": "famílias atendidas por contrato da ArqBSB com a CODHAB/DF",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A autora sustenta que os interesses corporativos de ampliação do mercado de trabalho dos arquitetos não devem se sobrepor às necessidades da população que vive em precariedade urbano-habitacional; a atuação profissional deve se orientar pelo direito à moradia e à cidade.",
+      "unidade_id": "martins-2024-athis:u0046",
+      "pagina": 27
+    },
+    {
+      "claim": "O trabalho adota o conceito ampliado de \"habitar\": morar não se reduz à unidade habitacional, mas envolve o conjunto urbanístico, os equipamentos e serviços coletivos e a apropriação do espaço urbano.",
+      "unidade_id": "martins-2024-athis:u0049",
+      "pagina": 29
+    },
+    {
+      "claim": "A revisão da literatura identifica entraves culturais entre profissionais e famílias atendidas em ATHIS: falta de comunicação, não entendimento do projeto proposto e dificuldade das famílias de expressarem suas demandas.",
+      "unidade_id": "martins-2024-athis:u0070",
+      "pagina": 37
+    },
+    {
+      "claim": "A mudança de gestão do governo do DF em 2018 reduziu o subprograma Melhorias Habitacionais: fecharam-se postos nas Regiões Administrativas e arquitetos da Diretoria de Assistência Técnica (DIATE) foram exonerados, inviabilizando o padrão de atendimento anterior.",
+      "unidade_id": "martins-2024-athis:u0105",
+      "pagina": 54
+    },
+    {
+      "claim": "Residências autoconstruídas sem acompanhamento técnico apresentam, em sua maioria, ventilação e iluminação naturais insuficientes ou inexistentes, ambientes sem revestimento e pisos inacabados.",
+      "unidade_id": "martins-2024-athis:u0110",
+      "pagina": 56
+    },
+    {
+      "claim": "As famílias atendidas desconheciam o direito ao acesso gratuito à ATHIS para renda de até 3 salários mínimos, e muitas associavam \"projeto habitacional do governo\" apenas à entrega de casas ou lotes.",
+      "unidade_id": "martins-2024-athis:u0126",
+      "pagina": 62
+    },
+    {
+      "claim": "Como o público atendido tem dificuldade de ler desenhos técnicos, a equipe do ATHOS passou a produzir maquetes físicas das residências para apresentar o Estudo Preliminar, o que ampliou a compreensão e a capacidade de questionar a proposta.",
+      "unidade_id": "martins-2024-athis:u0127",
+      "pagina": 63
+    },
+    {
+      "claim": "O orçamento fixo por residência obriga a equipe a priorizar demandas e, na maioria dos casos, não cobre a totalidade das necessidades ou expectativas das famílias atendidas.",
+      "unidade_id": "martins-2024-athis:u0131",
+      "pagina": 66
+    },
+    {
+      "claim": "A obra afirma explicitamente que não é possível dizer que as necessidades de moradia adequada foram atendidas em sua totalidade pelo subprograma: há melhora significativa em salubridade e segurança, mas a restrição orçamentária limita a intervenção a melhorias pontuais e relativamente padronizadas.",
+      "unidade_id": "martins-2024-athis:u0146",
+      "pagina": 76
+    },
+    {
+      "claim": "A padronização do processo de assessoria técnica pode ampliar o número de famílias atendidas por uma equipe enxuta, mas implica diminuição da qualidade do atendimento e das soluções oferecidas.",
+      "unidade_id": "martins-2024-athis:u0167",
+      "pagina": 86
+    },
+    {
+      "claim": "A ATHIS não se efetiva nacionalmente apesar da Lei 11.888/2008: depende de vontade política dos gestores, e o contato pontual previsto na metodologia da CODHAB/DF dificulta o desenvolvimento das ações.",
+      "unidade_id": "martins-2024-athis:u0161",
+      "pagina": 84
+    },
+    {
+      "claim": "A autora conclui que o empreendedorismo social em arquitetura não substitui a prestação do serviço público e não é capaz de atender à complexidade da demanda habitacional sem maior atuação e incentivo do Estado.",
+      "unidade_id": "martins-2024-athis:u0173",
+      "pagina": 88
+    },
+    {
+      "claim": "Os indicadores de déficit e inadequação captam apenas parte dos casos; a obra propõe um censo habitacional com equipes capacitadas e a inclusão de novos componentes edilícios (iluminação, ventilação, acessibilidade, instalações, estrutura) no cálculo da inadequação.",
+      "unidade_id": "martins-2024-athis:u0178",
+      "pagina": 90
+    },
+    {
+      "claim": "A autora declara que não pretende defender a ATHIS como solução única para o problema habitacional, mas como uma das maneiras de enfrentar a precariedade, dentro de um conjunto diversificado de soluções.",
+      "unidade_id": "martins-2024-athis:u0183",
+      "pagina": 92
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "O recorte de investigação é a unidade habitacional (melhorias em habitação unifamiliar), ainda que a obra reconheça que o habitar não se reduz a ela (u0070, p.37).",
+    "A ação de melhoria urbana na praça da Vila do Boa não é analisada em detalhe por estar fora do recorte centrado na melhoria habitacional (u0135, p.66).",
+    "Não é possível afirmar que as necessidades de moradia adequada das famílias foram atendidas em sua totalidade pelo subprograma Melhorias Habitacionais (u0146, p.76; u0167, p.86).",
+    "A oficina de Investigação Apreciativa não chegou à fase de Destino: não foi possível traçar um único plano de ação para um grupo com experiências institucionais tão diversas (u0150, p.78).",
+    "A pesquisa não se propõe a apresentar a ATHIS como solução para o problema habitacional, apenas como uma das frentes possíveis (u0183, p.92).",
+    "O financiamento da ATHIS e a lógica de financeirização da moradia ficam indicados como frente de pesquisa futura (doutorado), não desenvolvidos na dissertação (u0182, p.91)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que o subprograma Melhorias Habitacionais da CODHAB/DF resolve a inadequação habitacional das famílias atendidas: a própria obra diz que apenas parte das necessidades prioritárias foi contemplada (u0146, p.76).",
+    "Não se pode generalizar o desempenho do ATHIS no DF para o restante do Brasil: o estudo cobre duas ARIS do Distrito Federal e 14 famílias, e a obra trata o caso como exploratório e qualitativo (u0024, p.21; u0037, p.24).",
+    "Não se pode afirmar que a parceria universidade–gestor público garante a execução das obras: a execução depende de prioridades políticas e econômicas dos governos eleitos e sofreu suspensões e atrasos (u0138, p.68; u0163, p.85).",
+    "Não se pode usar o número de famílias atendidas como medida de demanda atendida no DF: a obra não apresenta denominador de famílias elegíveis nas ARIS.",
+    "Não se pode atribuir ao ATHIS a redução do déficit habitacional do DF: a obra discute melhoria de moradias já consolidadas, não produção de novas unidades (u0079, p.40).",
+    "Não se pode citar um total único e consistente de famílias atendidas em São Sebastião: a obra registra 4 famílias com obras executadas (u0037, p.24) e, em outro trecho, 10 famílias atendidas (u0112, p.57; u0132, p.66).",
+    "Não se pode tratar os valores de 5,876 milhões de domicílios e 25,7% de residências irregulares como dados primários da pesquisa: são indicadores de terceiros (FJP, 2021; PDAD 2021) apenas citados pela autora (u0011, p.14; u0096, p.49).",
+    "Não se pode afirmar que a autora propõe a ATHIS como política de Estado substituta de outras políticas habitacionais: ela a situa como parte de um conjunto multissetorial (u0046, p.27; u0183, p.92)."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "A obra é centralmente sobre Assistência Técnica para Habitação de Interesse Social: examina a Lei 11.888/2008, a implementação do subprograma Melhorias Habitacionais da CODHAB/DF, a parceria de extensão ATHOS/UnB e o mercado de trabalho de assessoria técnica no Distrito Federal. Entra no acervo como estudo de caso qualitativo sobre ATHIS em âmbito distrital, com dados secundários sobre déficit e inadequação habitacional."
+  }
+}
