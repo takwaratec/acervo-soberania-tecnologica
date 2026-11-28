@@ -19,7 +19,6 @@
 66e567f55a97577c9bd61e1db7241cbef4a5808305c5d5e84de220255b594731  campos-2022-assistencia-tecnica.pdf  103p  https://lume.ufrgs.br/bitstream/handle/10183/271892/001195342.pdf?sequ
 688082dc5e95fbb119fbdc64fb696c7b40af2099e85ae881b4b1921348d3b7a8  soares-2022-reassentamento-belo-monte.pdf  174p  https://repositorio.ufpa.br/bitstreams/475a92c8-f27c-45e6-b151-00d56fe
 797eea9c4ba10b53d03a4267c5bbabda224e467b462db257ccbbce21fa60d34d  rocha-2023-assistencia-tecnica.pdf  219p  http://app.uff.br/riuff/bitstream/handle/1/28659/Aline%20Rocha%20de%20
-7c143e5200ca60bf294a2c09c72e7446c6df7901030e9e4f89f526a1e4cfa26b  magalhaes-neto-2025-athis.pdf  130p  https://app.uff.br/riuff/bitstream/handle/1/37263/Honorio%20Pinto%20Pe
 8191426de7ce506a61c7fb890c3bbb5e087b9ddbd42c3cf916f7c3ad6b44eb74  cardoso-2022-assessoria-tecnica.pdf  Nonep  2022-cardoso-athis-assessoria-assistencia-tecnica/original.pdf
 842173f21a36f2d3d7ee76337e6af705ea5ebd553e9a254160e948d47da7fbfe  sousa-2024-sol-nascente.pdf  197p  http://repositorio.unb.br/bitstream/10482/49045/1/NataliaAdrielePereir
 882dfc9b56bb3dde3eb62aa823f7d44ad49996e28f924d3b00f05a9eb8294c90  suassuna-fernandes-2010-habitacao-interesse-social.pdf  157p  https://repositorio.ufpe.br/bitstream/123456789/7613/1/arquivo6575_1.p
@@ -40,8 +39,6 @@ be97b8593c472ad6a90ec20ce624a54c3868cbbc232f51af9f8980df8ee4e87a  martins-2024-a
 beaf6061d2930d7a2de4ee7efa2eb573c983d4814f56350af693e62b3ba93c57  freitas-2022-assistencia-tecnica.pdf  290p  https://repositorio.ufsc.br/bitstream/123456789/241045/-1/PARQ0465-D.p
 bef6538bfef578d22200ef6ccd6a13177311b99e79e8661bad17233b26f28ff8  mendonca-2014-assessoria-tecnica.pdf  120p  https://repositorio.ufmg.br/bitstreams/173d8906-7b5f-483b-887e-aeb5622
 cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd  santos-2024-reassentamento-belo-monte.pdf  120p  https://repositorio.ufpa.br/bitstreams/8351f375-57f4-4229-adf6-cc3ab1b
-cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd  schallenberger-2023-assistencia-tecnica.pdf  120p  https://repositorio.ufpa.br/bitstreams/8351f375-57f4-4229-adf6-cc3ab1b
-cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd  scotton-2020-assistencia-tecnica.pdf  120p  https://repositorio.ufpa.br/bitstreams/8351f375-57f4-4229-adf6-cc3ab1b
 de35753af84e762f7cf11190587b61ccc0156eea063673f16036c4e769a5bafb  santos-2024-assistencia-tecnica.pdf  134p  http://repositorio.unb.br/bitstream/10482/51784/1/AnaPaulaSantos_DISSE
 df40bd0f731cf5cd208a35d64667c67afa1ba55edb8d9c7f4e801b12a14da56c  piana-2020-distrito-federal.pdf  178p  https://repositorio.uniceub.br/bitstreams/8ae97b00-bd9d-41d4-9c53-9ea1
 e094a02ea869defe0ad2fa545dfc4bcbb7c956c1ac4570a9c49015afc23f8ddd  santos-2016-assistencia-tecnica.pdf  118p  https://repositorio.ufpb.br/jspui/bitstream/tede/8306/2/arquivototal.p

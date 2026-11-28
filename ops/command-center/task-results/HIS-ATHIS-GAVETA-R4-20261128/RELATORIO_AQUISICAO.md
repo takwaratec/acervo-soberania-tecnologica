@@ -13,8 +13,8 @@ Baixou o **binário de cada obra alcançável** e conferiu que é PDF de verdade
 
 | Estado | Obras | Páginas |
 |---|---|---|
-| **Custodiado** | **53** | **7.762** |
-| Sem PDF custodiado | 44 | — |
+| **Custodiado** | **50** | **7.392** |
+| Sem PDF custodiado | 47 | — |
 | Total no inventário | 97 | — |
 
 **Correções da auditoria:** quatro arquivos nasceram como `a-<ano>-…` porque o front matter do acervo trazia `autores: a`; o sobrenome passou a sair do slug catalográfico da pasta de origem (`joyce-santos-2009` → `santos`). O `RENOMEACAO.json` casava por prefixo de título e produziu transições falsas (`scotton-2020 → tavares-2023`); agora casa por chave do inventário, com 7 transições conferidas. Divergência de ano no nome: 0 (as duas que pareciam divergir têm sobrenome composto — `magalhaes-neto-2025`, `suassuna-fernandes-2010`).
@@ -53,3 +53,24 @@ por um caminho próprio:
 `/Users/fabiotakwara/.hermes/cache/scratch/his-athis-r4-r1/obras/custodia/pdf/` — **954 MB**, 53 PDFs.
 Não entram no git: o manifesto com sha256, páginas e origem está em `custodia/MANIFESTO_BINARIOS.txt`.
 Custódia definitiva no Drive aguarda a reconexão OAuth (`rclone gdrive-pessoal-rw`, `invalid_grant`).
+
+## 7. Auditoria Teco R1 — o que ela derrubou e o que foi corrigido
+
+O Teco reprovou o commit `c9bc571` e a reprovação era justa. Cinco defeitos reais:
+
+1. **6 arquivos `.pdf` eram HTML** de página de erro (bortolotti, godinho, leite, queiroz, santos-2016,
+   santos-2019). Estavam contados como custódia. → movidos para `quarentena/`, itens voltaram a lacuna.
+2. **Dois PDFs iguais para obras diferentes**: `scotton-2020` e `schallenberger-2023` eram o mesmo
+   arquivo, e o arquivo é de **outra obra** (Bruno Alves dos Santos, Belo Monte/RUC São Joaquim).
+   → quarentenados; a causa é a rota UFRGS por handle adivinhado (`0001.pdf`).
+3. **`magalhaes-neto-2025` danificado** (0 páginas) → quarentenado, lacuna declarada.
+4. **Manifesto não era conferível**: dois hashes não batiam porque o arquivo foi substituído depois do
+   manifesto. → manifesto agora é recalculado **do disco**, e cada sha256 é lido do binário.
+5. **Quatro nomes `a-<ano>-…`**: o front matter do acervo trazia `autores: a`; o sobrenome passou a sair
+   do slug catalográfico (`joyce-santos-2009` → `santos`). **Zero** `sem-autor` e zero prefixo de lote.
+
+Também: o mapa de renomeação casava por prefixo de título e produziu transições falsas
+(`scotton-2020 → tavares-2023`); agora casa por **chave** do inventário — 7 transições conferidas.
+
+Consequência na contagem: **50 custodiados (7.392 páginas)**, não 53. Os três a menos são os que a
+auditoria provou não serem custódia.

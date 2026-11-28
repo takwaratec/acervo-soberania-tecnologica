@@ -383,12 +383,9 @@
   "url": "http://hdl.handle.net/10183/216014",
   "url_bdtd": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_2daaa9b4e7faa7f7de373400833b85be",
   "custodia": {
-   "estado": "CUSTODIADO",
-   "rota": "rodada2_pagina",
-   "origem": "https://repositorio.ufpa.br/bitstreams/8351f375-57f4-4229-adf6-cc3ab1be3bd8/download",
-   "sha256": "cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd",
-   "bytes": 4343970,
-   "paginas": 120
+   "estado": "NAO_ALCANCADO",
+   "motivo": "PDF obtido é de outra obra (TERRITÓRIO E MULTITERRI.../Bruno Alves dos Santos, Belo Monte)",
+   "tentativas": []
   }
  },
  {
@@ -403,12 +400,9 @@
   "url": "http://hdl.handle.net/10183/290730",
   "url_bdtd": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_31292f948c403e595aa5b2a73e182379",
   "custodia": {
-   "estado": "CUSTODIADO",
-   "rota": "rodada2_pagina",
-   "origem": "https://repositorio.ufpa.br/bitstreams/8351f375-57f4-4229-adf6-cc3ab1be3bd8/download",
-   "sha256": "cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd",
-   "bytes": 4343970,
-   "paginas": 120
+   "estado": "NAO_ALCANCADO",
+   "motivo": "PDF obtido é de outra obra (mesmo arquivo de scotton-2020)",
+   "tentativas": []
   }
  },
  {
@@ -753,12 +747,9 @@
   "url": "https://app.uff.br/riuff/handle/1/37263",
   "url_bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_7544de3458e4c7fb92c4f0b1d11fe10d",
   "custodia": {
-   "estado": "CUSTODIADO",
-   "rota": "pdf_na_pagina",
-   "origem": "https://app.uff.br/riuff/bitstream/handle/1/37263/Honorio%20Pinto%20Pereira%20de%20Magalh%c3%a3es%20Neto.pdf?sequence=1&isAllowed=y",
-   "sha256": "7c143e5200ca60bf294a2c09c72e7446c6df7901030e9e4f89f526a1e4cfa26b",
-   "bytes": 47409828,
-   "paginas": 130
+   "estado": "NAO_ALCANCADO",
+   "motivo": "PDF danificado: 0 páginas legíveis",
+   "tentativas": []
   }
  },
  {
@@ -875,7 +866,8 @@
    "origem": "http://repositorio.ufc.br/bitstream/riufc/79888/1/2024_diss_vsbarreto.pdf",
    "sha256": "a39b1ab0cc9f51500f6ab6f5a314fe5fb0271c7ec324a49519ee5f842849ce97",
    "bytes": 89467130,
-   "paginas": 274
+   "paginas": 274,
+   "observacao": "PDF digitalizado sem camada de texto — exige OCR antes da extração"
   }
  },
  {
