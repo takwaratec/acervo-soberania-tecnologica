@@ -26,7 +26,7 @@ fonte_primaria: HTML oficial capturado de planalto.gov.br em 2026-11-24, 148.676
 > **Síntese.** A Política Nacional de Resíduos Sólidos define resíduo sólido de forma
 > ampla, **incluindo líquidos cujo lançamento em rede ou corpo d'água seja inviável** —
 > o que alcança o banho de tratamento com boro. Mas a lei **não menciona bambu nem
-> madeira nenhuma vez** em 69.103 caracteres de texto.
+> madeira nenhuma vez** em 64.938 caracteres de texto.
 
 ## 1. A definição que resolve a dúvida do banho
 
@@ -44,7 +44,7 @@ não pode ir para a rede nem para o corpo d'água, é resíduo sólido para todo
 
 ## 2. Verificação de ausência (com controle positivo)
 
-Varredura no texto integral (69.103 caracteres), em 2026-11-24:
+Varredura no texto integral (64.938 caracteres), em 2026-11-24:
 
 | Termo | Ocorrências |
 |---|---|
@@ -60,6 +60,12 @@ Varredura no texto integral (69.103 caracteres), em 2026-11-24:
 
 **Controle positivo** — termos que deveriam existir e existem, provando que a extração
 funcionou: **Sisnama 32**, **SNVS 21**, **municipal 36**.
+
+**Armadilha de leitura, registrada.** O HTML custodiado da Lei 12.305 está em **Latin-1**, não em
+UTF-8: lido como UTF-8, a busca por "resíduo" devolve **0** e a extração parece vazia — que é
+precisamente o resultado que a ficha quer demonstrar, mas pelo motivo errado. Lido corretamente, o
+termo aparece **249 vezes** e "líquidos" **1**. Uma ausência produzida por erro de decodificação é
+idêntica a uma ausência real: sem o controle positivo, o número falso passaria.
 
 **A ausência é de listagem, não de avaliação.** A lei não isenta o bambu: ela sequer o
 considera como categoria.
