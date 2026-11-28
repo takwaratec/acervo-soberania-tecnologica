@@ -1,3 +1,16 @@
+---
+schema: ACERVO_INSTRUMENTO_PESQUISA_R1
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+homologacao_automatica: false
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+titulo: "Conflito de registro — frente CALCULADORA"
+data_revisao: 2026-11-28
+---
+
 # Conflito de registro — a frente CÁLCULADORA já existe, com outro repositório e outro escopo
 
 **Data:** 28/11/2026 · **Estado:** bloqueio declarado, aguardando decisão do soberano

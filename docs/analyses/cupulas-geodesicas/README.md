@@ -1,0 +1,118 @@
+---
+schema: ACERVO_README_GAVETA_R1
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+tipo_documental: indice-tematico
+aberta_em: 2026-11-28T17:16:11Z
+ledger_commit: d5c81cb4
+titulo: "Cúpulas Geodésicas — análise documental do eixo"
+estado_documental: em-revisao-documental
+homologacao_automatica: false
+versao: 1
+data_revisao: 2026-11-28
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+---
+
+# Cúpulas Geodésicas
+
+Gaveta de um **eixo próprio** de pesquisa. Não é subdivisão do eixo bambu: **bambu estrutural é
+subdivisão do eixo bambu; cúpulas geodésicas é estudo à parte**, com fichas próprias e **referência
+cruzada** ao eixo bambu por arquivo-stub.
+
+## O objeto, em duas metades que não se misturam
+
+**1. A cúpula geodésica como estudo** — arquitetura, forma, origem, história. O domo geodésico como
+sistema construtivo: as patentes de Fuller (1954) e South (1979), a engenharia da casca, o
+comportamento térmico e energético, a ação do vento e dos eventos extremos, a regulação e o
+financiamento imobiliário, os materiais do envelope.
+
+**2. A cúpula geodésica como proposição** — o enfrentamento das crises climáticas, em duas frentes
+distintas: **habitação sustentável** e **abrigo temporário e emergencial**. É aqui que a TAKWARA e o
+PU vegetal entram, e é aqui que a gaveta se encontra com o eixo bambu.
+
+A separação é o que impede a gaveta de virar guarda-chuva: a metade 1 é história e ciência da forma;
+a metade 2 é proposição com consequência prática.
+
+## O que NÃO entra aqui
+
+- **bambu estrutural**, tratamento, fitossanitário, carbono — são gavetas do eixo bambu, e têm dono
+- **boro**, **pu-vegetal**, **cobre** — gavetas próprias, cada uma com o seu regime
+
+Ficha de bambu que sirva à cúpula entra por **stub de referência cruzada**, nunca por cópia. Duas
+fichas do mesmo texto em duas gavetas divergem na primeira correção e a auditoria seguinte reprova
+por integridade antes de ler o conteúdo.
+
+## Estado do corpus — 28/11/2026
+
+**Fase: revisão documental.** Não é homologação, não é Release 2. A R4 está em curso; o Release 2
+será o congelamento do repositório homologado ao final dela.
+
+| documento | o que traz |
+|---|---|
+| `00-relatorio-de-corpus.md` | inventário real: o que a herança tem, o que a frente desta semana acrescenta, e o que falta |
+| `01-conflito-de-registro.md` | por que a gaveta nasceu com frente nova em vez de reusar `CALCULADORA` |
+| `02-recuperacao-dos-dois-binarios.md` | dois PDFs que eram placeholders de 481 e 95 bytes — um recuperado, um bloqueado com motivo medido |
+
+### A herança — pacote `DOM-HAB-R1`, por referência
+
+`_privado/fontes-documentais/DOM-HAB-R1/` — **917 arquivos, 317 MB**, 29 fontes em seis blocos.
+**Herda-se por referência ao pacote, não por cópia:** a R1 nunca custodiou binários, e a custódia é
+da R4 e ainda não foi feita. Os PDFs existem só na base local; duplicar agora criaria cópia sem hash
+de origem.
+
+A pacote `DOM-HAB-R1` **não é alterado**. Ele é histórico, e fica marcado como `superseded` até a
+homologação do Release 2 — marcado, não apagado.
+
+### O achado que redimensiona a gaveta
+
+As fichas de cúpula **já estão publicadas** — não no pacote, mas em `docs/analyses/fundamentos/`,
+sob nomenclatura de autor:
+
+`fuller-1954-building-construction` · `south-1979-building-structure-method` ·
+`park-et-al-2022-wind-pressure-spherical-domes` · `faghih-bahadori-2011-thermal-performance-domed-roofs` ·
+`gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes` ·
+`mncwango-allopi-2019-expanded-polystyrene-dwellings` · `fema-2021-safe-rooms-tornadoes-hurricanes` ·
+`santos-2021-cupula-geodesica-analise-numerica`
+
+**Consequência:** esta gaveta nasce com **stubs**, não com fichas duplicadas. Ficha própria cabe só
+ao que ainda não tem nenhuma — Ripper/LILD, Seixas 2024, Barth 2016, Salcido 2016, as normas, e o
+que a frente desta semana apurou.
+
+## O que já existe e serve de régua
+
+O pacote herdado deixou quatro instrumentos que **decidem** o que a gaveta pode afirmar. Nenhuma peça
+pública desta gaveta é escrita sem passar por eles:
+
+| instrumento | onde | o que decide |
+|---|---|---|
+| `DO_NOT_SAY_REGISTER.md` | `DOM-HAB-R1/12_sintese/` | nove formulações **proibidas**, com a substituição correta |
+| `EDITORIAL_FACTCHECK_MATRIX.tsv` | idem | claim por claim, o que está sustentado |
+| `RIPPER_LILD_SOURCE_GAP_REGISTER.tsv` | idem | as lacunas P0 do LILD, com o item exato a obter |
+| `ZENODO_BIBLIOGRAPHIC_AUDIT_V1.tsv` (69 ref.) + `ZENODO_NORMATIVE_AUDIT_V1.tsv` (22 normas) | idem | o que já foi conferido contra DOI e catálogo |
+
+## O que a gaveta NÃO tem, e sabe que não tem
+
+- **ACV de estrutura espacial de bambu efêmera**, berço-ao-túmulo, com desmontagens declaradas
+- **norma de domo geodésico de bambu como sistema** — a NSR-10 colombiana G.9.3(c) nomeia "cúpulas
+  geodésicas", mas não de bambu
+- **ensaio de empuxo de colmo oco** — só a ISO/WD 26546, em rascunho
+- **norma brasileira de incêndio para bambu** — a NBR 16828-1 remete a normas de outros materiais
+- **ciclagem de montagem em colmo inteiro** — o melhor publicado parou em 4 ciclos
+- **o IASS-SLTE 2014, a tese de Lucas Ripper (2015) e o artigo de Moreira et al.** — registrados
+  como P0 desde setembro e ainda não adquiridos
+
+## Próximos passos, na ordem
+
+1. Triagem das 29 fontes do catálogo mestre: ficha própria, stub, ou já publicada
+2. **Custódia dos binários** — os 10 PDFs válidos ganham hash; os 2 placeholders vão para falha de
+   coleta, não para lacuna de mérito
+3. Regeneração das 10 fichas do pacote no molde R4 (**sobrenome de autor**, nunca código de endpoint)
+4. Fichas novas do que a frente desta semana trouxe
+5. Stubs de referência cruzada com bambu, boro e PU vegetal
+6. Reconciliação do aparelho editorial da herança
+7. **Só então** o artigo e o depósito Zenodo
+
+**Sobre o ensaio autoral:** não existe DOI Zenodo. O que existe é o aparelho de publicação pronto
+(metadados InvenioRDM, appendices, gate checklist, cinco matrizes). Falta o depósito — e o
+`PUBLICATION_MASTER_R2` ainda precisa de reconciliação com o que a frente apurou.

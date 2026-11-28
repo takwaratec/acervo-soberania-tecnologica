@@ -1,3 +1,16 @@
+---
+schema: ACERVO_INSTRUMENTO_PESQUISA_R1
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+homologacao_automatica: false
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+titulo: "Recuperação dos dois binários vazios"
+data_revisao: 2026-11-28
+---
+
 # Recuperação dos dois binários vazios — resolução e bloqueio
 
 **Data:** 28/11/2026 · **Estado:** 1 de 2 resolvido; o segundo é **bloqueio técnico medido**, não falha
