@@ -1,0 +1,107 @@
+{
+ "fichas": [
+  {
+   "obra": "abreu-2025-habitacao-interesse-social",
+   "quantitativos": 22,
+   "qualitativos": 20,
+   "citacoes": 42
+  },
+  {
+   "obra": "cardoso-2022-assessoria-tecnica",
+   "quantitativos": 10,
+   "qualitativos": 22,
+   "citacoes": 32
+  },
+  {
+   "obra": "chaves-2019-reassentamento-belo-monte",
+   "quantitativos": 24,
+   "qualitativos": 12,
+   "citacoes": 36
+  },
+  {
+   "obra": "garrefa-2021-habitacao-interesse-social",
+   "quantitativos": 30,
+   "qualitativos": 20,
+   "citacoes": 50
+  },
+  {
+   "obra": "monteiro-2018-habitacao-interesse-social",
+   "quantitativos": 9,
+   "qualitativos": 16,
+   "citacoes": 25
+  },
+  {
+   "obra": "nascimento-2022-assistencia-tecnica",
+   "quantitativos": 17,
+   "qualitativos": 16,
+   "citacoes": 33
+  },
+  {
+   "obra": "pazos-2025-sol-nascente",
+   "quantitativos": 8,
+   "qualitativos": 14,
+   "citacoes": 22
+  },
+  {
+   "obra": "pereira-2021-reassentamento-belo-monte",
+   "quantitativos": 20,
+   "qualitativos": 18,
+   "citacoes": 38
+  },
+  {
+   "obra": "rangel-2020-habitacao-interesse-social",
+   "quantitativos": 10,
+   "qualitativos": 17,
+   "citacoes": 27
+  },
+  {
+   "obra": "schafer-2014-habitacao-interesse-social",
+   "quantitativos": 18,
+   "qualitativos": 16,
+   "citacoes": 34
+  }
+ ],
+ "problemas": [],
+ "sem_ficha": [
+  "araujo-2019-assessoria-tecnica",
+  "barretto-2024-assessoria-tecnica",
+  "barroso-2025-assessoria-tecnica",
+  "bastos-2023-athis",
+  "borel-2020-assessoria-tecnica",
+  "camacho-2016-assistencia-tecnica",
+  "campos-2023-assistencia-tecnica-rural",
+  "carvalho-2025-distrito-federal",
+  "castro-2026-athis",
+  "costa-2026-assistencia-tecnica",
+  "falcao-2020-assistencia-tecnica",
+  "freitas-2022-assistencia-tecnica",
+  "friedrich-2022-assistencia-tecnica",
+  "gomes-2019-assistencia-tecnica",
+  "goncalves-2022-assistencia-tecnica",
+  "leal-2019-assistencia-tecnica",
+  "lenoir-2025-regularizacao-fundiaria",
+  "lima-2018-sol-nascente",
+  "macedo-2025-assistencia-tecnica",
+  "martins-2024-athis",
+  "melo-2019-assistencia-tecnica",
+  "mendonca-2014-assessoria-tecnica",
+  "moura-2023-assistencia-tecnica",
+  "neres-2025-assistencia-tecnica",
+  "nunes-2017-assessoria-tecnica",
+  "paim-2019-sol-nascente",
+  "petean-2012-deficit-habitacional",
+  "piana-2020-distrito-federal",
+  "pinheiro-2024-regularizacao-fundiaria",
+  "poletto-2023-assistencia-tecnica",
+  "rocha-2022-assistencia-tecnica",
+  "santos-2014-assistencia-tecnica",
+  "santos-2024-assistencia-tecnica",
+  "santos-2024-reassentamento-belo-monte",
+  "soares-2022-reassentamento-belo-monte",
+  "sombrio-2025-melhoria-habitacional",
+  "sousa-2023-sol-nascente",
+  "suassuna-fernandes-2010-habitacao-interesse-social",
+  "tavares-2023-assistencia-tecnica",
+  "vieira-2010-assistencia-tecnica"
+ ]
+}

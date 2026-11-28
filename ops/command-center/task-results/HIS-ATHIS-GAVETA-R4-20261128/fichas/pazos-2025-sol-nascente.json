@@ -1,0 +1,179 @@
+{
+  "obra": "pazos-2025-sol-nascente",
+  "titulo": "O AEROLEVANTAMENTO COMO FERRAMENTA PARA A IMPLEMENTAÇAO DE SOLUÇÕES BASEADAS NA NATUREZA: O CASO DA ESCOLA NO SOL NASCENTE",
+  "autoria": "Pazos, Valmor Cerqueira; Silva, Lenildo Santos da; Menezes, Érika Stella Silva; Correia, Ludmila de Araujo; Gonçalves, Beatriz Vicentin; Pantoja, Mafalda Fabiene Ferreira; Loureiro, Vânia Raquel Teles; Andrade, Liza Maria Souza de",
+  "ano": 2025,
+  "tipo": "artigo",
+  "veiculo": "Universidade de Brasília (UnB) — instituição de todos os autores; o corpus não reproduz o cabeçalho da revista/evento de publicação",
+  "doi_ou_url": null,
+  "tese": "O aerolevantamento com drones, quando articulado a processos participativos, é ferramenta estratégica para planejar e qualificar a implementação de Soluções Baseadas na Natureza (SbN — intervenções inspiradas e apoiadas pela natureza para responder a desafios sociais, como jardins de chuva e corredores verdes) em escolas públicas de territórios periféricos, atuando também como instrumento de justiça socioambiental.",
+  "objetivo": "Discutir o papel do aerolevantamento com Veículo Aéreo Não Tripulado (VANT, ou drone) como ferramenta estratégica para implementar SbN no entorno de uma escola pública do Setor Habitacional Sol Nascente, em Ceilândia (DF), e demonstrar como a integração entre dados técnicos e demandas comunitárias pode fortalecer a adaptação climática e a resiliência urbana.",
+  "metodo": "Estudo de caso com aerolevantamento por VANT multirrotor: voo a 58,9 m de altitude, 802 imagens com sobreposição frontal de 80% e lateral de 70%, câmera RGB de 20 MP e resolução espacial de 2 cm/pixel. O processamento fotogramétrico foi feito no Agisoft Metashape Professional (nuvem de pontos, MDS/MDE, ortomosaico e curvas de nível com equidistância de 0,5 m), com Pontos de Controle em Terra (GCPs) coletados por receptor GNSS de dupla frequência (L1/L2) e referidos à rede geodésica oficial do IBGE, resultando em precisão horizontal inferior a 5 cm e vertical inferior a 10 cm. A análise dos produtos seguiu critérios de SbN (drenagem natural e dinâmica hídrica; cobertura vegetal e fragmentos arbóreos) e foi combinada a um processo participativo — diálogos e reuniões com gestores escolares, professores e comunidade local —, inspirado na pesquisa-ação participativa e na assessoria sociotécnica do Plano Comunitário de Gestão e Redução de Riscos do Sol Nascente.",
+  "corpus_da_obra": "Caso único: a Escola P Norte (referida como \"a escola no Sol Nascente\") e seu entorno imediato, no Setor Habitacional Sol Nascente, Região Administrativa Sol Nascente/Pôr do Sol, Ceilândia (DF). Dados primários: imagens e produtos do voo de drone; diálogos e reuniões com gestores escolares, professores, estudantes e moradores; comparação entre as imagens obtidas e as bases cartográficas oficiais. Apoio bibliográfico em literatura sobre SbN, urbanização, justiça socioambiental e saúde/educação em áreas verdes.",
+  "achados_quantitativos": [
+    {
+      "claim": "O Setor Habitacional Sol Nascente, no Distrito Federal, tinha mais de 240 mil habitantes segundo o Censo de 2022 do IBGE, sendo apresentado pela obra como a maior favela urbanizada da América Latina.",
+      "unidade_id": "pazos-2025-sol-nascente:u0002",
+      "pagina": 4,
+      "valor": "240 mil",
+      "variavel": "população residente do Setor Habitacional Sol Nascente",
+      "unidade_de_medida": "habitantes",
+      "denominador": null
+    },
+    {
+      "claim": "Simulações hidrológicas citadas pela obra indicam que a aplicação de trincheiras de infiltração no Sol Nascente pode reduzir em até 50% o escoamento superficial.",
+      "unidade_id": "pazos-2025-sol-nascente:u0002",
+      "pagina": 4,
+      "valor": "50",
+      "variavel": "redução do escoamento superficial pela aplicação de trincheiras de infiltração (resultado de simulação hidrológica citada, não medida neste estudo)",
+      "unidade_de_medida": "%",
+      "denominador": "escoamento superficial do cenário de base da simulação hidrológica citada"
+    },
+    {
+      "claim": "O levantamento aéreo que gerou os produtos usados no estudo foi feito com 802 imagens capturadas por VANT multirrotor.",
+      "unidade_id": "pazos-2025-sol-nascente:u0001",
+      "pagina": 2,
+      "valor": "802",
+      "variavel": "imagens capturadas por VANT no aerolevantamento",
+      "unidade_de_medida": "imagens",
+      "denominador": null
+    },
+    {
+      "claim": "O voo do aerolevantamento foi realizado a 58,9 m de altitude.",
+      "unidade_id": "pazos-2025-sol-nascente:u0001",
+      "pagina": 2,
+      "valor": "58,9",
+      "variavel": "altitude de voo do VANT",
+      "unidade_de_medida": "m",
+      "denominador": null
+    },
+    {
+      "claim": "As imagens aéreas foram obtidas com resolução espacial de 2 cm por pixel.",
+      "unidade_id": "pazos-2025-sol-nascente:u0001",
+      "pagina": 2,
+      "valor": "2",
+      "variavel": "resolução espacial (tamanho do pixel no terreno) das imagens aéreas",
+      "unidade_de_medida": "cm/pixel",
+      "denominador": null
+    },
+    {
+      "claim": "As curvas de nível extraídas do modelo digital têm equidistância de 0,5 m, ou seja, cada curva representa um degrau de meio metro de altitude.",
+      "unidade_id": "pazos-2025-sol-nascente:u0017",
+      "pagina": 7,
+      "valor": "0,5",
+      "variavel": "equidistância das curvas de nível",
+      "unidade_de_medida": "m",
+      "denominador": null
+    },
+    {
+      "claim": "O uso de Pontos de Controle em Terra (GCPs) com receptor GNSS de dupla frequência assegurou precisão horizontal inferior a 5 cm no levantamento.",
+      "unidade_id": "pazos-2025-sol-nascente:u0018",
+      "pagina": 7,
+      "valor": "5",
+      "variavel": "precisão horizontal do levantamento",
+      "unidade_de_medida": "cm",
+      "denominador": null
+    },
+    {
+      "claim": "A precisão vertical do levantamento ficou inferior a 10 cm, conforme as recomendações da ASPRS (2015) e da ICAO (2019).",
+      "unidade_id": "pazos-2025-sol-nascente:u0019",
+      "pagina": 8,
+      "valor": "10",
+      "variavel": "precisão vertical do levantamento",
+      "unidade_de_medida": "cm",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "O Setor Habitacional Sol Nascente é descrito como a maior favela urbanizada da América Latina, território marcado por vulnerabilidade socioambiental e déficit de infraestrutura verde.",
+      "unidade_id": "pazos-2025-sol-nascente:u0002",
+      "pagina": 4
+    },
+    {
+      "claim": "Os produtos do aerolevantamento (ortomosaicos, modelos digitais de elevação e de superfície, nuvens de pontos e curvas de nível) permitem corrigir inconsistências das bases oficiais, comuns em áreas em processo de regularização como o Sol Nascente, onde os registros de pavimentação e uso do solo não refletem a realidade local.",
+      "unidade_id": "pazos-2025-sol-nascente:u0005",
+      "pagina": 5
+    },
+    {
+      "claim": "O aerolevantamento só adquire relevância plena quando articulado a processos participativos e de escuta ativa da comunidade, o que amplia a legitimidade das intervenções.",
+      "unidade_id": "pazos-2025-sol-nascente:u0012",
+      "pagina": 6
+    },
+    {
+      "claim": "O Modelo Digital de Elevação (MDE) identificou áreas críticas de escoamento superficial e pontos de acúmulo de água pluvial, indicando a necessidade de jardins de chuva e sistemas de infiltração natural no espaço escolar.",
+      "unidade_id": "pazos-2025-sol-nascente:u0024",
+      "pagina": 10
+    },
+    {
+      "claim": "As imagens de alta resolução revelaram a heterogeneidade do território escolar e do entorno (padrões de adensamento, áreas permeáveis e fragmentos de vegetação remanescente) e orientaram a priorização das áreas de intervenção.",
+      "unidade_id": "pazos-2025-sol-nascente:u0025",
+      "pagina": 11
+    },
+    {
+      "claim": "O aerolevantamento permitiu detalhar, na Escola P Norte, a relação entre o edifício escolar, as vias adjacentes e as áreas livres disponíveis para SbN, subsidiando o desenho de drenagem natural, sombreamento e recomposição vegetal.",
+      "unidade_id": "pazos-2025-sol-nascente:u0026",
+      "pagina": 11
+    },
+    {
+      "claim": "A escuta ativa de professores, estudantes e moradores fortaleceu a legitimidade das propostas e sua continuidade, como já observado no caso da Casa da Mulher Indígena (CAMI).",
+      "unidade_id": "pazos-2025-sol-nascente:u0027",
+      "pagina": 12
+    },
+    {
+      "claim": "A convergência entre dados geoespaciais de alta precisão e processos participativos confere robustez às SbN implementadas em escolas periféricas.",
+      "unidade_id": "pazos-2025-sol-nascente:u0028",
+      "pagina": 12
+    },
+    {
+      "claim": "Os custos operacionais e de manutenção dos equipamentos (aeronaves com sensores de alta precisão, licenciamento junto a órgãos reguladores e softwares de processamento fotogramétrico) são obstáculo significativo à difusão da metodologia, e a sustentabilidade financeira em escolas públicas vulneráveis depende de parcerias institucionais e editais.",
+      "unidade_id": "pazos-2025-sol-nascente:u0030",
+      "pagina": 13
+    },
+    {
+      "claim": "A replicabilidade da metodologia depende de capacitação técnica e de equipes interdisciplinares, pois a operação de drones, os protocolos de fotogrametria e a interpretação dos produtos exigem profissionais que muitas vezes não estão no quadro de gestores e professores.",
+      "unidade_id": "pazos-2025-sol-nascente:u0030",
+      "pagina": 13
+    },
+    {
+      "claim": "Persistem barreiras institucionais e normativas — burocracia administrativa, fragmentação das políticas públicas e ausência de diretrizes específicas para tecnologias emergentes em contextos escolares — que podem retardar a implementação das SbN e fragilizar a continuidade das ações.",
+      "unidade_id": "pazos-2025-sol-nascente:u0031",
+      "pagina": 13
+    },
+    {
+      "claim": "A metodologia tem caráter replicável, mas sua aplicação em maior escala exige redes colaborativas entre escolas, universidades e órgãos governamentais e protocolos simplificados de aplicação e capacitação comunitária para reduzir custos.",
+      "unidade_id": "pazos-2025-sol-nascente:u0032",
+      "pagina": 13
+    },
+    {
+      "claim": "As propostas de hortas pedagógicas, corredores verdes drenantes e espaços de aprendizagem ao ar livre indicam que a adoção de SbN em escolas pode atuar como vetor de transformação pedagógica, incorporando a educação ambiental crítica ao cotidiano escolar.",
+      "unidade_id": "pazos-2025-sol-nascente:u0034",
+      "pagina": 14
+    },
+    {
+      "claim": "O aerolevantamento, quando associado a processos formativos e participativos, transcende sua função técnica e se torna ferramenta de educação ambiental e de fortalecimento comunitário.",
+      "unidade_id": "pazos-2025-sol-nascente:u0035",
+      "pagina": 15
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Os custos de aquisição, licenciamento e manutenção de aeronaves, sensores e softwares limitam a difusão da metodologia, e em escolas públicas de territórios vulneráveis a sustentabilidade financeira depende de parcerias e editais (u0030, p.13).",
+    "A operação de drones e a interpretação dos produtos exigem capacitação técnica que muitas vezes falta no quadro de gestores e professores; a replicabilidade depende de equipes interdisciplinares (u0030, p.13).",
+    "Barreiras institucionais e normativas — burocracia, fragmentação de políticas e ausência de diretrizes para tecnologias emergentes em escolas — podem retardar as SbN e fragilizar a continuidade das ações (u0031, p.13).",
+    "A efetividade e a expansão da abordagem dependem de investimentos contínuos, formação técnica, políticas públicas consistentes, financiamento estável e engajamento comunitário (u0032, p.13; u0033, p.14).",
+    "O estudo é um caso único, de uma escola no Sol Nascente; a própria obra afirma que a metodologia é replicável, mas que a aplicação em maior escala exige redes colaborativas e protocolos simplificados (u0032, p.13)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que este estudo mediu redução de escoamento superficial: os 50% citados vêm de simulações hidrológicas anteriores no Sol Nascente (u0002, p.4), e o artigo apenas adota 'abordagem semelhante' à modelagem com PCSWMM feita para o trecho 3 (u0020, p.8).",
+    "Não se pode afirmar que jardins de chuva, corredores verdes ou hortas foram implantados ou avaliados depois de executados: a obra apresenta propostas e áreas prioritárias, sem monitoramento pós-implantação (u0025, p.11; u0034, p.14).",
+    "Não se pode generalizar o resultado para todas as escolas públicas periféricas do Brasil ou do DF: trata-se de estudo de caso único na Escola P Norte, no Sol Nascente, e a própria obra condiciona a escala a redes colaborativas e financiamento (u0032, p.13; u0034, p.14).",
+    "Não se pode apresentar a expressão 'maior favela urbanizada da América Latina' nem os 240 mil habitantes como medição dos autores: ambos são atribuídos ao IBGE, Censo 2022 (u0002, p.4).",
+    "Não se pode usar esta obra como fonte de dados habitacionais (déficit, unidades produzidas, remoções, regularização fundiária quantificada): o artigo não mede produção nem atendimento habitacional, apenas menciona processo de regularização como característica do território (u0005, p.5).",
+    "Não se pode atribuir à obra número de participantes dos diálogos e reuniões, nem seus resultados medidos: o texto informa que houve diálogos e reuniões com gestores, professores e comunidade, sem quantificar público ou efeitos (u0023, p.10).",
+    "Não se pode citar volume, número, páginas, DOI ou seção da revista: o corpus não reproduz o cabeçalho editorial da publicação, e a obra não declara DOI ou URL própria (u0000, p.1; u0001, p.2)."
+  ],
+  "pertinencia": {
+    "escopo": "outro",
+    "justificativa": "É uma obra limítrofe ao campo HIS/ATHIS: o território estudado é o Setor Habitacional Sol Nascente, apresentado como a maior favela urbanizada da América Latina e área em processo de regularização fundiária, mas o objeto não é habitação — é o uso de aerolevantamento com drones para planejar Soluções Baseadas na Natureza no entorno de uma escola pública, com ênfase em drenagem urbana, conforto térmico, infraestrutura verde e participação comunitária. Serve ao acervo como evidência de método (levantamento territorial de alta precisão em assentamento precário, com correção de bases oficiais) e como evidência de que a pauta socioambiental escolar se articula à agenda de regularização e de justiça socioambiental, sem oferecer dados de produção ou provisão habitacional."
+  }
+}

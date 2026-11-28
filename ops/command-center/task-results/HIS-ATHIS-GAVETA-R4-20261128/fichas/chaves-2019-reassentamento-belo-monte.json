@@ -1,0 +1,313 @@
+{
+  "obra": "chaves-2019-reassentamento-belo-monte",
+  "titulo": "UHE Belo Monte: reassentamentos rurais, participação social e direito à moradia adequada",
+  "autoria": "Chaves, Kena Azevedo; Monzoni, Mario; Artuso, Letícia Ferraro",
+  "ano": 2019,
+  "tipo": "artigo",
+  "veiculo": "Revista Direito GV, v. 15, n. 2, e1913, maio/ago. 2019 — Escola de Administração de Empresas de São Paulo da Fundação Getulio Vargas (FGV EAESP)",
+  "doi_ou_url": "http://dx.doi.org/10.1590/23176172201913",
+  "tese": "No reassentamento rural da Usina Hidrelétrica (UHE) de Belo Monte, a falta de acesso à informação e a ausência de participação social efetiva nas etapas de cadastro, negociação e realocação levaram à quase inexistência de reassentamentos coletivos e, com isso, à violação do direito à moradia adequada — entendido de forma ampla, para além da casa.",
+  "objetivo": "Investigar como o difícil acesso à informação e a falta de abertura para a participação social da população removida das áreas rurais atingidas pela UHE Belo Monte se relacionam com a violação do direito à moradia adequada, tomado como direito amplo.",
+  "metodo": "Estudo de caso único, conduzido no âmbito de pesquisa aplicada do Centro de Estudos em Sustentabilidade da Fundação Getulio Vargas (FGVces) para monitorar condicionantes do licenciamento ambiental de Belo Monte. Coleta entre setembro de 2014 e dezembro de 2015: 48 entrevistas semiestruturadas, observação participante de quatro audiências públicas e de duas reuniões do Fórum de Acompanhamento Social Belo Monte (FASBM), mais análise documental (EIA, PBA, relatórios de condicionantes, ações civis públicas). O material foi tratado por análise de conteúdo (Bardin) em três categorias: participação social, acesso à informação e acesso à moradia adequada.",
+  "corpus_da_obra": "O caso do deslocamento compulsório de famílias agricultoras atingidas pela UHE Belo Monte (rio Xingu, Pará), com foco no meio rural dos municípios de Altamira, Anapú, Brasil Novo, Senador José Porfírio e Vitória do Xingu. Fontes: 48 entrevistas com empreendedor (Norte Energia), sindicatos rurais, movimentos sociais, ONGs, instituições públicas (MPF, Incra, Terra Legal, Emater-Pará, Adepará, Casa de Governo) e secretários municipais; registros de audiências públicas e do FASBM; documentos do licenciamento ambiental e ações civis públicas.",
+  "achados_quantitativos": [
+    {
+      "claim": "A UHE Belo Monte removeu cerca de 10 mil famílias para instalar sua infraestrutura e seus reservatórios.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0002",
+      "pagina": 3,
+      "valor": "10 mil",
+      "variavel": "famílias removidas pela UHE Belo Monte",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Na área urbana de Altamira, o total de remoções girava em torno de 8 mil famílias.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0002",
+      "pagina": 3,
+      "valor": "8 mil",
+      "variavel": "famílias removidas na área urbana de Altamira",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Nas áreas rurais dos municípios afetados, apontava-se um total de quase 2,5 mil famílias removidas.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0002",
+      "pagina": 3,
+      "valor": "2,5 mil",
+      "variavel": "famílias removidas nas áreas rurais dos municípios afetados",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "75% das famílias atingidas no meio rural foram indenizadas em dinheiro.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0003",
+      "pagina": 4,
+      "valor": "75",
+      "variavel": "famílias atingidas indenizadas em dinheiro",
+      "unidade_de_medida": "%",
+      "denominador": "famílias atingidas pela UHE no meio rural"
+    },
+    {
+      "claim": "Apenas 2% das famílias atingidas optaram pelo reassentamento coletivo.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0003",
+      "pagina": 4,
+      "valor": "2",
+      "variavel": "famílias que optaram pelo reassentamento coletivo",
+      "unidade_de_medida": "%",
+      "denominador": "famílias atingidas pela UHE no meio rural"
+    },
+    {
+      "claim": "A pesquisa realizou 48 entrevistas semiestruturadas entre setembro de 2014 e dezembro de 2015.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0004",
+      "pagina": 4,
+      "valor": "48",
+      "variavel": "entrevistas semiestruturadas realizadas",
+      "unidade_de_medida": "entrevistas",
+      "denominador": null
+    },
+    {
+      "claim": "Segundo o Instituto Igarapé, mais de 7,7 milhões de pessoas foram deslocadas no Brasil nos últimos 17 anos.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0008",
+      "pagina": 6,
+      "valor": "7,7 milhões",
+      "variavel": "pessoas deslocadas no país em 17 anos",
+      "unidade_de_medida": "pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "A construção de grandes obras concentra ao menos 18% do total dos deslocados internos no país.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0008",
+      "pagina": 6,
+      "valor": "18",
+      "variavel": "participação da construção de grandes obras no total de deslocados internos",
+      "unidade_de_medida": "%",
+      "denominador": "total de deslocados internos no país"
+    },
+    {
+      "claim": "Segundo o Movimento dos Atingidos por Barragens (MAB), quase 70% dos atingidos por barragens não são reconhecidos como atingidos.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0008",
+      "pagina": 6,
+      "valor": "70",
+      "variavel": "atingidos por barragens não reconhecidos como tal",
+      "unidade_de_medida": "%",
+      "denominador": "atingidos por barragens"
+    },
+    {
+      "claim": "O Conselho de Defesa dos Direitos da Pessoa Humana (CDDPH) identificou 16 violações frequentes no contexto de barragens no Brasil, em 2010.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0010",
+      "pagina": 8,
+      "valor": "16",
+      "variavel": "violações frequentes identificadas no contexto barrageiro",
+      "unidade_de_medida": "violações",
+      "denominador": null
+    },
+    {
+      "claim": "A UHE Belo Monte atinge diretamente cinco municípios paraenses da região da Transamazônica-Xingu.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0013",
+      "pagina": 10,
+      "valor": "cinco",
+      "variavel": "municípios atingidos diretamente pela UHE",
+      "unidade_de_medida": "municípios",
+      "denominador": null
+    },
+    {
+      "claim": "O 11º relatório de andamento do Plano Básico Ambiental (PBA), de fevereiro de 2017, apontou 2.500 famílias alvo do projeto de negociação das terras.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0014",
+      "pagina": 11,
+      "valor": "2.500",
+      "variavel": "famílias alvo da negociação de terras no meio rural",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "A capacidade instalada da UHE Belo Monte é de 11.233,1 MW de potência.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0014",
+      "pagina": 11,
+      "valor": "11.233,1",
+      "variavel": "capacidade instalada da usina",
+      "unidade_de_medida": "MW",
+      "denominador": null
+    },
+    {
+      "claim": "A Área Diretamente Atingida (ADA) da UHE Belo Monte é de 1.552 km², cerca de 30% da Área de Influência Direta (AID).",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0014",
+      "pagina": 11,
+      "valor": "1.552",
+      "variavel": "Área Diretamente Atingida (ADA)",
+      "unidade_de_medida": "km²",
+      "denominador": "Área de Influência Direta (AID), da qual corresponde a cerca de 30%"
+    },
+    {
+      "claim": "A Comissão do Plano de Atendimento à População Atingida (CAPA) realizou nove reuniões até o final de 2014.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0015",
+      "pagina": 12,
+      "valor": "nove",
+      "variavel": "reuniões realizadas pela comissão até o final de 2014",
+      "unidade_de_medida": "reuniões",
+      "denominador": null
+    },
+    {
+      "claim": "A segunda resolução autorizativa da Aneel, de dezembro de 2011, declarou outros 282.369 hectares de utilidade pública em Vitória do Xingu, Altamira e Brasil Novo.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0018",
+      "pagina": 14,
+      "valor": "282.369",
+      "variavel": "área declarada de utilidade pública pela segunda resolução",
+      "unidade_de_medida": "hectares",
+      "denominador": null
+    },
+    {
+      "claim": "A condicionante 2.14 da licença de instalação exigia que os resultados do cadastro socioeconômico (CSE) ficassem disponíveis em locais públicos por 30 dias.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0018",
+      "pagina": 14,
+      "valor": "30",
+      "variavel": "prazo de publicização dos resultados do CSE em locais públicos",
+      "unidade_de_medida": "dias",
+      "denominador": null
+    },
+    {
+      "claim": "A 12ª ação civil pública do Ministério Público Federal (MPF), de 2011, pedia a apresentação do cadastro de atingidos em um prazo de 160 dias.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0020",
+      "pagina": 15,
+      "valor": "160",
+      "variavel": "prazo solicitado para apresentação do cadastro de atingidos",
+      "unidade_de_medida": "dias",
+      "denominador": null
+    },
+    {
+      "claim": "Entre as 1.798 famílias que passaram por negociação até fevereiro de 2015, apenas 62 tiveram seu processo judicializado.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0026",
+      "pagina": 17,
+      "valor": "1.798",
+      "variavel": "famílias que passaram por negociação até fevereiro de 2015",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "Das 1.798 famílias negociadas até fevereiro de 2015, 62 tiveram o processo judicializado.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0026",
+      "pagina": 17,
+      "valor": "62",
+      "variavel": "famílias com processo judicializado",
+      "unidade_de_medida": "famílias",
+      "denominador": "1.798 famílias que passaram por negociação até fevereiro de 2015"
+    },
+    {
+      "claim": "Após a revisão do caderno de preços, o valor do pé de cacau caiu de R$ 84, em 2010, para R$ 46, em 2013, desvalorização de mais de 50%.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0026",
+      "pagina": 17,
+      "valor": "R$ 46",
+      "variavel": "valor do pé de cacau no caderno de preços revisado de 2013",
+      "unidade_de_medida": "reais por pé de cacau",
+      "denominador": null
+    },
+    {
+      "claim": "Até janeiro de 2015, haviam sido reassentadas 33 famílias em áreas remanescentes, e 28 deveriam ser encaminhadas para reassentamento coletivo.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0028",
+      "pagina": 18,
+      "valor": "33",
+      "variavel": "famílias reassentadas em áreas remanescentes até janeiro de 2015",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O PBA apresentava meta inicial de reassentar 1.114 famílias.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0028",
+      "pagina": 18,
+      "valor": "1.114",
+      "variavel": "meta inicial de famílias a reassentar no PBA",
+      "unidade_de_medida": "famílias",
+      "denominador": null
+    },
+    {
+      "claim": "O processo de declaração de utilidade pública destinou área de mais de 119 mil hectares para a construção dos reassentamentos.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0028",
+      "pagina": 18,
+      "valor": "119 mil",
+      "variavel": "área destinada à construção dos reassentamentos",
+      "unidade_de_medida": "hectares",
+      "denominador": null
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A obra define moradia adequada de forma ampla: além das condições objetivas da habitação, ela abrange redes de relações sociais e laços de parentesco, formas de uso do território e significados imateriais e culturais dos grupos sociais.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0009",
+      "pagina": 7
+    },
+    {
+      "claim": "Apesar de a legislação brasileira assegurar informação e participação no licenciamento ambiental, a participação das famílias atingidas é insatisfatória: ela é tardia, superficial e não permite questionar a necessidade do próprio deslocamento.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0012",
+      "pagina": 10
+    },
+    {
+      "claim": "O Fórum de Acompanhamento Social Belo Monte (FASBM), principal instância de participação criada pelo Plano Básico Ambiental (PBA), tem caráter apenas consultivo, o que, segundo participantes, impede a inclusão de demandas sociais e o transforma em espaço de apresentação de resultados do empreendedor.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0015",
+      "pagina": 12
+    },
+    {
+      "claim": "A obra identifica ao menos três momentos de violação do direito à informação e à participação no caso de Belo Monte: a emissão da Declaração de Utilidade Pública (DUP) e o cadastro socioeconômico (CSE); as negociações de imóveis e benfeitorias sem acesso aos cadernos de preços nem suporte jurídico; e a realocação da população atingida.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0016",
+      "pagina": 13
+    },
+    {
+      "claim": "A declaração de utilidade pública de áreas muito maiores que as efetivamente usadas gerou expectativa de desapropriação, especulação imobiliária e paralisação das atividades produtivas por cerca de dois anos, sem que a Aneel promovesse a retificação prevista.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0018",
+      "pagina": 14
+    },
+    {
+      "claim": "Os cadernos de preços foram elaborados sem participação da população ou de instituições locais; a Emater e outras instituições de assistência técnica foram convidadas apenas a conhecer os resultados, sem espaço para questionar ou reelaborar os parâmetros.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0023",
+      "pagina": 16
+    },
+    {
+      "claim": "O escritório da Defensoria Pública Estadual em Altamira esteve fechado durante grande parte do deslocamento rural, e a Defensoria Pública da União (DPU) só chegou em ação itinerante no início de 2015, quando as remoções da população rural já estavam praticamente finalizadas.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0026",
+      "pagina": 17
+    },
+    {
+      "claim": "A Comunidade Santo Antônio, povoado em área estratégica para o início das obras, teve sua população majoritariamente indenizada em dinheiro e buscou realocação por conta própria, sem garantia de reassentamento coletivo ou de manutenção dos laços de proximidade, resultando na extinção da comunidade.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0028",
+      "pagina": 18
+    },
+    {
+      "claim": "Segundo lideranças e instituições locais, o projeto, os croquis, as plantas das casas e as áreas de convivência dos reassentamentos coletivos não foram apresentados às famílias, e as áreas destinadas nem podiam ser visitadas até o início de 2015.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0029",
+      "pagina": 19
+    },
+    {
+      "claim": "Ribeirinhos em processo de deslocamento foram inicialmente reassentados longe do rio, inviabilizando seu modo de vida; a mobilização do grupo, com apoio do MPF e de pesquisadores, levou à criação de um conselho ribeirinho em 2016, reconhecido pelo Ibama como instância de negociação coletiva.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0031",
+      "pagina": 20
+    },
+    {
+      "claim": "Como 75% das famílias foram indenizadas em dinheiro, a dispersão da maior parte dos atingidos impossibilitou o acompanhamento da recomposição dos modos de vida, comprometendo a efetiva mitigação dos impactos.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0032",
+      "pagina": 20
+    },
+    {
+      "claim": "A obra interpreta a prevalência da indenização em dinheiro como adesão do empreendedor a uma lógica de redução de custos e de tempo, em que a indenização funciona como espécie de 'quitação social e ambiental' da empresa.",
+      "unidade_id": "chaves-2019-reassentamento-belo-monte:u0033",
+      "pagina": 21
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A coleta de dados se encerra no final de 2015 (u0003, u0005); o que a obra afirma sobre reassentamentos descreve aquele momento, não o desfecho do processo.",
+    "O recorte espacial é genérico: a coleta não priorizou comunidades ou casos isolados, pela dificuldade de localizar famílias já removidas e dispersas (u0005).",
+    "Grande parte das famílias rurais já havia sido indenizada e removida quando a pesquisa começou, o que obrigou a apreender a situação por meio de atores intermediários (sindicatos, instituições, empreendedor), e não diretamente das famílias deslocadas (u0004).",
+    "A obra reconhece falta de informações e registros consistentes sobre o número de famílias deslocadas no país, o que limita a escala dos dados de contexto que utiliza (u0008).",
+    "A situação dos ribeirinhos reassentados permanecia pendente em dezembro de 2018, aguardando viabilização das áreas pelo conselho ribeirinho (u0031)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Que o caso de Belo Monte representa o padrão nacional de reassentamento de hidrelétricas: é estudo de caso único, com recorte temporal e espacial declarado, e a obra não compara outros empreendimentos com os mesmos instrumentos.",
+    "Que a falta de informação causou a baixa adesão ao reassentamento coletivo: a obra demonstra que a informação era indisponível e conclui que é 'factível' que as famílias tenham 'preferido' a realocação assistida, sem medir essa relação causal.",
+    "Que 75% das 10 mil famílias removidas (urbanas e rurais somadas) foram indenizadas em dinheiro: o percentual se refere ao universo rural negociado pela UHE e não é reconciliado com o total de remoções apresentado.",
+    "Que os números de famílias são contagem independente dos pesquisadores: os totais vêm de relatórios do empreendedor (Norte Energia) e de denúncia do MAB, e a obra não os submete a conferência própria.",
+    "Que houve Assistência Técnica em Habitação de Interesse Social (ATHIS) no caso: a 'Ates' mencionada é a Assistência Técnica Social e Ambiental prevista no reassentamento, voltada ao acompanhamento das famílias, e não assessoria técnica a projeto e autoconstrução de moradia.",
+    "Que a violação do direito à moradia adequada em Belo Monte foi reconhecida judicialmente: a obra sustenta a violação em análise própria e cita ações civis públicas e liminares, algumas suspensas, sem sentença definitiva sobre esse ponto.",
+    "Que o número de processos judicializados (62 de 1.798) indica ausência de conflito: a própria obra interpreta o índice baixo como efeito da falta de conhecimento de direitos e de assessoria jurídica, não como satisfação das famílias."
+  ],
+  "pertinencia": {
+    "escopo": "HIS",
+    "justificativa": "A obra entra no campo da Habitação de Interesse Social pelo eixo do direito à moradia adequada em deslocamento compulsório: examina como famílias rurais de baixa renda perderam terra, casa e redes de suporte na implantação de uma hidrelétrica, e como o reassentamento — política pública de provisão habitacional — foi oferecido em condições que a autoria considera violadoras de direitos. É limítrofe em relação à ATHIS: não trata de projeto, autoconstrução ou assessoria técnica habitacional, e sim de reassentamento rural conduzido pelo empreendedor sob licenciamento ambiental; a assistência técnica citada é a Ates do reassentamento, de acompanhamento produtivo e social."
+  }
+}

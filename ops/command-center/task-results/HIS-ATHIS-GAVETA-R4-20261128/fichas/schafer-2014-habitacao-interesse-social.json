@@ -1,0 +1,279 @@
+{
+ "obra": "schafer-2014-habitacao-interesse-social",
+ "titulo": "Avaliação Pós-Ocupação do conjunto habitacional Moradias União Ferroviária Bolsão Audi/União, Curitiba (PR)",
+ "autoria": "Schäfer, Eduardo Francisco; Gomide, Fernanda Paes de Barros",
+ "ano": 2014,
+ "tipo": "artigo",
+ "veiculo": "Engenharia Sanitária e Ambiental (Eng Sanit Ambient), Associação Brasileira de Engenharia Sanitária e Ambiental (ABES), v. 19, n. 2, p. 155-164",
+ "doi_ou_url": "https://doi.org/10.1590/S1413-41522014000200006",
+ "tese": "O conjunto habitacional Moradias União Ferroviária, empreendimento do SNHIS em Curitiba, entrega infraestrutura de água e coleta de resíduos considerada satisfatória e resolveu as inundações com obras de contenção de cheias, mas a drenagem pluvial e o esgotamento sanitário seguem como pontos negativos na pós-ocupação, e a salubridade só se sustenta com manutenção permanente pelos moradores e trabalho social continuado.",
+ "objetivo": "Analisar a situação de pós-ocupação do conjunto habitacional Moradias União Ferroviária (MUF), verificando se a proposta de promover salubridade à população reassentada e retirá-la de áreas consideradas de risco estava sendo atendida.",
+ "metodo": "Avaliação Pós-Ocupação (APO) no nível indicativa ou de curto prazo, combinando avaliação técnica (entrevistas com técnicos da COHAB-CT e da SANEPAR, visitas técnicas e relatório fotográfico) e avaliação comportamental (91 questionários aplicados aleatoriamente a moradores com mais de 16 anos, em 9, 11 e 21 de novembro de 2011). Os questionários foram dimensionados para nível de confiança de 90% sobre uma população de cerca de 1.000 moradores. A análise cobriu abastecimento de água, esgotamento sanitário, drenagem pluvial, coleta de resíduos e risco de inundação, com apoio de revisão bibliográfica e de dados de órgãos públicos.",
+ "corpus_da_obra": "Estudo de caso único do conjunto habitacional Moradias União Ferroviária (MUF), com 214 famílias, no Bolsão Audi/União, bairro Uberaba, Curitiba (PR), mais 91 questionários respondidos por moradores, entrevistas com técnicos e gestores da COHAB-CT (Companhia de Habitação Popular de Curitiba) e da SANEPAR (Companhia de Saneamento do Paraná), visitas de campo e legislação e bibliografia sobre HIS, SNHIS e APO.",
+ "achados_quantitativos": [
+  {
+   "claim": "O Bolsão Audi/União, onde o conjunto foi implantado, é um aglomerado de vilas irregulares que concentra 3,1 mil casas.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0001",
+   "pagina": 1,
+   "valor": "3,1 mil",
+   "variavel": "casas em vilas irregulares no Bolsão Audi/União",
+   "unidade_de_medida": "casas",
+   "denominador": null
+  },
+  {
+   "claim": "O conjunto habitacional Moradias União Ferroviária abriga 214 famílias.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0017",
+   "pagina": 5,
+   "valor": "214",
+   "variavel": "famílias residentes no conjunto",
+   "unidade_de_medida": "famílias",
+   "denominador": null
+  },
+  {
+   "claim": "A população do conjunto é estimada em cerca de 1.000 moradores, segundo a assistente social da COHAB-CT.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0017",
+   "pagina": 5,
+   "valor": "1.000",
+   "variavel": "moradores estimados no conjunto",
+   "unidade_de_medida": "moradores",
+   "denominador": null
+  },
+  {
+   "claim": "Foram aplicados 91 questionários aleatórios na avaliação comportamental.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0018",
+   "pagina": 5,
+   "valor": "91",
+   "variavel": "questionários aplicados",
+   "unidade_de_medida": "questionários",
+   "denominador": null
+  },
+  {
+   "claim": "O projeto Rebelo, da COHAB-CT, totaliza 250 moradias.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0019",
+   "pagina": 5,
+   "valor": "250",
+   "variavel": "moradias no projeto Rebelo",
+   "unidade_de_medida": "moradias",
+   "denominador": null
+  },
+  {
+   "claim": "Das 250 moradias do projeto Rebelo, 214 estão ocupadas pelas famílias reassentadas.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0019",
+   "pagina": 5,
+   "valor": "214",
+   "variavel": "moradias ocupadas no projeto Rebelo",
+   "unidade_de_medida": "moradias",
+   "denominador": "250 moradias do projeto Rebelo"
+  },
+  {
+   "claim": "80% dos entrevistados afirmaram que a água chega à residência sem nenhum gosto aparente.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0021",
+   "pagina": 6,
+   "valor": "80",
+   "variavel": "entrevistados que não percebem gosto na água",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "90% dos entrevistados afirmaram que a água chega de forma transparente.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0021",
+   "pagina": 6,
+   "valor": "90",
+   "variavel": "entrevistados que percebem água transparente",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "83 dos 91 entrevistados disseram não ter havido nenhum caso de doença por contaminação da água desde que residem no conjunto.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0021",
+   "pagina": 6,
+   "valor": "83",
+   "variavel": "entrevistados sem doença por contaminação da água",
+   "unidade_de_medida": "entrevistados",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "51% dos moradores entrevistados afirmaram que faltou água alguma vez na residência.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0021",
+   "pagina": 6,
+   "valor": "51",
+   "variavel": "moradores que relataram falta de água",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "97,8% dos entrevistados responderam ter instalação de esgoto na residência.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0021",
+   "pagina": 6,
+   "valor": "97,8",
+   "variavel": "entrevistados com instalação de esgoto",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "30% dos moradores entrevistados responderam ter tido algum tipo de vazamento ou entupimento na rede de esgoto.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0022",
+   "pagina": 7,
+   "valor": "30",
+   "variavel": "moradores com vazamento na rede de esgoto",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "44% dos moradores entrevistados afirmaram que há acúmulo significativo de água nas ruas do conjunto quando chove.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0024",
+   "pagina": 7,
+   "valor": "44",
+   "variavel": "moradores com acúmulo de água nas ruas",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "52% dos moradores entrevistados responderam ter problemas com a drenagem dentro do próprio terreno, principalmente nos fundos da casa.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0025",
+   "pagina": 7,
+   "valor": "52",
+   "variavel": "moradores com problemas de drenagem no terreno",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "Há coleta de lixo orgânico três vezes por semana no conjunto, conforme o Departamento de Limpeza Pública e confirmado pelos moradores.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0026",
+   "pagina": 8,
+   "valor": "3",
+   "variavel": "frequência de coleta de lixo orgânico",
+   "unidade_de_medida": "vezes por semana",
+   "denominador": null
+  },
+  {
+   "claim": "91% dos moradores informaram que o caminhão de coleta seletiva passa uma vez por semana na sua residência.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0027",
+   "pagina": 8,
+   "valor": "91",
+   "variavel": "moradores atendidos por coleta seletiva semanal",
+   "unidade_de_medida": "%",
+   "denominador": "91 entrevistados"
+  },
+  {
+   "claim": "O sistema de contenção de cheias inclui 2 diques com 2,5 km de extensão total de uma ponta a outra da área do bolsão.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0027",
+   "pagina": 8,
+   "valor": "2",
+   "variavel": "diques do sistema de contenção de cheias",
+   "unidade_de_medida": "diques",
+   "denominador": null
+  },
+  {
+   "claim": "Os diques do sistema de contenção têm 12,0 m de largura e 1,5 m de altura.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0027",
+   "pagina": 8,
+   "valor": "12,0",
+   "variavel": "largura dos diques",
+   "unidade_de_medida": "metros",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "A obra é uma Avaliação Pós-Ocupação (APO) do conjunto habitacional Moradias União Ferroviária, participante do Sistema Nacional de Habitação de Interesse Social (SNHIS), que reúne programas de habitação para população de baixa renda com retirada de famílias de áreas de risco e de insalubridade.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0000",
+   "pagina": 1
+  },
+  {
+   "claim": "O objetivo declarado dos conjuntos habitacionais de interesse social é retirar famílias de áreas consideradas de risco e insalubres, oferecendo habitação digna e condições ambientais de qualidade.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0001",
+   "pagina": 1
+  },
+  {
+   "claim": "A obra adota a definição de Habitação de Interesse Social (HIS) de Larcher (2005): é financiada pelo poder público, mas não necessariamente produzida pelos governos; destina-se sobretudo a faixas de baixa renda, notadamente até três salários-mínimos.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0004",
+   "pagina": 2
+  },
+  {
+   "claim": "A adesão ao SNHIS obriga Estados, municípios e Distrito Federal a constituir fundo de habitação de interesse social com conselho gestor e a elaborar plano local de habitação (PLHIS), sendo essa adesão condição para acessar recursos do Fundo Nacional (FNHIS).",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0006",
+   "pagina": 2
+  },
+  {
+   "claim": "O nível de avaliação adotado na pesquisa é a APO indicativa ou de curto prazo, baseada em entrevistas com usuários-chave para indicar aspectos positivos e negativos.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0012",
+   "pagina": 4
+  },
+  {
+   "claim": "As famílias que ocupam o conjunto são oriundas de áreas próximas: Vila Icaraí, Vila Audi, Jardim União, Vila União Ferroviária e Alvorada, algumas delas reassentadas.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0019",
+   "pagina": 5
+  },
+  {
+   "claim": "As bocas de lobo do sistema de drenagem estavam obstruídas por pedra, areia e resíduos, comprometendo a entrada da água das chuvas na rede pluvial.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0023",
+   "pagina": 7
+  },
+  {
+   "claim": "A varrição das ruas do conjunto, uma das alternativas de manutenção, só é realizada quando solicitada ao Departamento de Limpeza Pública.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0024",
+   "pagina": 7
+  },
+  {
+   "claim": "Não houve projeto para baixar o lençol freático na área estudada, além do sistema de contenção de enchentes.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0025",
+   "pagina": 7
+  },
+  {
+   "claim": "Segundo técnicos da COHAB-CT, não houve nenhum registro de inundação desde a criação do conjunto, o que atribuem ao sistema de contenção de cheias.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0027",
+   "pagina": 8
+  },
+  {
+   "claim": "Antes do reassentamento, todo o esgoto gerado pelas famílias era lançado em pequenos riachos (valetas) próximos às moradias, que desembocavam no rio Iguaçu.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0028",
+   "pagina": 9
+  },
+  {
+   "claim": "Alguns moradores refizeram por conta própria as instalações de esgoto, sem consentimento da COHAB-CT, direcionando as tubulações para a rede pluvial e afetando o sistema.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0029",
+   "pagina": 9
+  },
+  {
+   "claim": "A obra conclui que o risco de doenças de veiculação hídrica não foi solucionado, porque o esgoto lançado nas galerias pluviais volta à superfície em chuvas intensas.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0030",
+   "pagina": 9
+  },
+  {
+   "claim": "O acondicionamento e a coleta de resíduos foram avaliados como conformes e como ponto positivo da APO, havendo lixeiras para orgânicos e recicláveis em todo o conjunto.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0030",
+   "pagina": 9
+  },
+  {
+   "claim": "A conclusão reconhece que a maior parte da população dispõe de equipamentos urbanos e de situação considerada salubre e segura, mas condiciona a eficiência do projeto à manutenção do ambiente construído pelos próprios usuários.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0030",
+   "pagina": 9
+  },
+  {
+   "claim": "A obra recomenda elaboração de políticas sociais e ambientais pelo município e ações efetivas de educação ambiental de curto, médio e longo prazo, com trabalho social continuado na comunidade.",
+   "unidade_id": "schafer-2014-habitacao-interesse-social:u0031",
+   "pagina": 9
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A avaliação é de nível indicativa (curto prazo), baseada em entrevistas com usuários-chave e em questionários, sem medições de desempenho mais sofisticadas (unidade u0012).",
+  "Os questionários foram dimensionados para um nível de confiança de 90%, e não para certeza estatística (unidade u0017).",
+  "A obra atribui a percepção negativa sobre gosto e transparência da água a um período de manutenção do sistema de abastecimento, e não a falha no fornecimento, ressalvando a leitura desses resultados (unidade u0027).",
+  "A obra adverte que, sem manutenção das caixas de água pelos moradores e sem orientação, podem surgir problemas futuros de qualidade da água — isto é, o resultado medido é uma situação datada, não permanente (unidade u0027)."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Dizer que o conjunto Moradias União Ferroviária prova que o SNHIS funciona no Brasil: é um estudo de caso único, em Curitiba, com APO de curto prazo, sem comparação com outros empreendimentos.",
+  "Afirmar que o reassentamento eliminou o risco sanitário para as famílias: a própria obra conclui que o risco de doenças de veiculação hídrica não foi solucionado, com esgoto retornando à superfície em chuvas intensas e acúmulo de água em ruas e terrenos.",
+  "Afirmar que 100% das casas têm esgoto adequado: 97,8% dos entrevistados declararam ter instalação, e parte das ligações foi refeita por moradores sem autorização, desviada para a rede pluvial.",
+  "Atribuir os 30% de vazamentos a falha exclusiva da SANEPAR: o percentual é de moradores que relataram vazamento ou entupimento, e a obra registra religações irregulares feitas pelos próprios moradores.",
+  "Estender os percentuais (44% de acúmulo de água nas ruas, 52% nos terrenos, 30% de vazamentos) ao Bolsão Audi/União, a Curitiba ou ao país: a amostra de 91 questionários cobre apenas os moradores do MUF.",
+  "Dizer que a obra mediu efeitos da habitação sobre a saúde: houve apenas relato de casos de diarreia e de doença por contaminação da água, sem dados clínicos ou epidemiológicos.",
+  "Dizer que a obra trata de Assistência Técnica para Habitação de Interesse Social (ATHIS): não há assessoria técnica a autoconstrutores nem projeto participativo; o objeto é a avaliação pós-ocupação de um empreendimento já entregue.",
+  "Usar o DOI 10.1590/S1413-41522014000200008 para identificar esta obra: esse DOI corresponde a outro artigo da mesma revista (Menezes et al., sobre água subterrânea); o DOI impresso na p. 155 e usado em citações desta obra é 10.1590/S1413-41522014000200006."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "Entra como HIS: avalia um empreendimento do SNHIS entregue a famílias de baixa renda reassentadas de áreas de risco, com evidência sobre o que a produção pública de habitação entrega em saneamento, drenagem e coleta de resíduos na pós-ocupação. É limítrofe em relação a ATHIS porque não envolve assessoria técnica a autoconstrução, autogestão ou melhoria habitacional por mutirão; seu valor para o campo está em mostrar que a infraestrutura implantada não garante salubridade sem manutenção e trabalho social continuados."
+ }
+}

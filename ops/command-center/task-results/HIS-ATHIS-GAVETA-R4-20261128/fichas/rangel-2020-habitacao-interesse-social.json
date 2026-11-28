@@ -1,0 +1,213 @@
+{
+  "obra": "rangel-2020-habitacao-interesse-social",
+  "titulo": "Method for the post-occupation technical evaluation of the quality of social housing communal areas",
+  "autoria": "Rangel, Pablo Andrés; Formoso, Carlos Torres; Miron, Luciana Inês Gomes; Echeveste, Márcia Elisa Soares",
+  "ano": 2020,
+  "tipo": "artigo",
+  "veiculo": "Universidade Federal do Rio Grande do Sul (UFRGS) — Programa de Pós-Graduação em Engenharia Civil: Construção e Infraestrutura, Escola de Engenharia (afiliação declarada pelas autorias; o nome da revista não consta do texto extraído)",
+  "doi_ou_url": null,
+  "tese": "A qualidade técnica das áreas de uso comum dos empreendimentos habitacionais de interesse social (EHIS) pode ser avaliada de forma rápida, padronizada e comparável por meio de um método de inspeção visual que combina o atendimento a requisitos das normas de desempenho e de acessibilidade com um indicador de impacto das manifestações patológicas (falhas construtivas visíveis), calculado como o produto entre a ocorrência e a gravidade de cada falha.",
+  "objetivo": "Desenvolver e testar um método para a avaliação técnica pós-ocupação da qualidade das áreas de uso comum de EHIS, preenchendo a lacuna deixada pelas avaliações que se concentram apenas nas unidades habitacionais.",
+  "metodo": "Pesquisa construtiva (Design Science Research): revisão de estudos anteriores e das normas NBR 15575 (desempenho de edificações) e NBR 9050 (acessibilidade), discussão com síndicos, técnicos de órgãos públicos, especialistas e pesquisadores para escolher o que avaliar, e três versões sucessivas do instrumento. Duas escalas de medição: escolha simples (sim / não / não se aplica) para requisitos de norma e, para as manifestações patológicas, índices de ocorrência (1 a 10) e de gravidade (1 a 10) inspirados na técnica FMEA (Análise de Modo e Efeito de Falha), multiplicados em um indicador de impacto. Aplicação por inspeção visual e análise estatística descritiva e comparativa (ANOVA e Kruskal-Wallis, significância de 5%).",
+  "corpus_da_obra": "Dez EHIS (empreendimentos habitacionais de interesse social) do Programa Minha Casa, Minha Vida, faixas de renda I e II, na Região Metropolitana de Porto Alegre (RS), com mais de um ano de ocupação; 96 blocos (prédios) avaliados entre os 104 da amostra, todos em alvenaria estrutural, prédios de 5 pavimentos e fachadas com revestimento de argamassa. Entrevistas com os síndicos, oito professores/pesquisadores e três engenheiros da Caixa Econômica Federal (CEF); três elementos construtivos: calçadas e estacionamento, fachadas e circulação interna dos prédios.",
+  "achados_quantitativos": [
+    {
+      "claim": "O método foi testado em uma amostra de 10 empreendimentos habitacionais de interesse social na Região Metropolitana de Porto Alegre (RS).",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0000",
+      "pagina": 1,
+      "valor": "10",
+      "variavel": "empreendimentos habitacionais de interesse social avaliados",
+      "unidade_de_medida": "empreendimentos",
+      "denominador": null
+    },
+    {
+      "claim": "Na amostra, os prédios avaliados tinham tipologia de 5 pavimentos em alvenaria estrutural.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0029",
+      "pagina": 9,
+      "valor": "5",
+      "variavel": "pavimentos por prédio (tipologia construtiva da amostra)",
+      "unidade_de_medida": "pavimentos",
+      "denominador": null
+    },
+    {
+      "claim": "Foram avaliados 96 blocos (prédios) entre os 104 que compunham a amostra, distribuídos em 10 empreendimentos.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0030",
+      "pagina": 9,
+      "valor": "96",
+      "variavel": "blocos (prédios) efetivamente avaliados",
+      "unidade_de_medida": "blocos",
+      "denominador": "104 blocos da amostra"
+    },
+    {
+      "claim": "Em 80% das calçadas avaliadas existe uma interseção que dá acesso ao rebaixamento para a faixa de segurança de pedestre na rua, e esses rebaixamentos não estavam sinalizados com piso tátil direcional e de alerta, como exige a NBR 9050.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0045",
+      "pagina": 13,
+      "valor": "80",
+      "variavel": "calçadas com interseção de acesso ao rebaixamento de guia",
+      "unidade_de_medida": "%",
+      "denominador": "calçadas avaliadas nos 10 empreendimentos"
+    },
+    {
+      "claim": "A manifestação patológica 'desgaste superficial ou alteração de tonalidade do piso, visível a olho nu' foi detectada em 62% dos blocos avaliados, embora tivesse a terceira menor média de impacto entre as falhas analisadas.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0046",
+      "pagina": 15,
+      "valor": "62",
+      "variavel": "prédios com desgaste superficial no piso",
+      "unidade_de_medida": "%",
+      "denominador": "blocos avaliados"
+    },
+    {
+      "claim": "O subgrupo de prédios com menos de 4 anos de uso reunia 39 prédios, ou 41% do tamanho da amostra.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0050",
+      "pagina": 17,
+      "valor": "39",
+      "variavel": "prédios com menos de 4 anos de uso",
+      "unidade_de_medida": "prédios",
+      "denominador": "96 prédios da amostra (41%)"
+    },
+    {
+      "claim": "O subgrupo de prédios entre 4 e menos de 6 anos de uso era composto por 25 prédios, ou 26% da amostra.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0050",
+      "pagina": 17,
+      "valor": "25",
+      "variavel": "prédios entre 4 e menos de 6 anos de uso",
+      "unidade_de_medida": "prédios",
+      "denominador": "96 prédios da amostra (26%)"
+    },
+    {
+      "claim": "O subgrupo de prédios com 6 anos ou mais de uso era composto por 32 prédios, ou 33% da amostra.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0050",
+      "pagina": 17,
+      "valor": "32",
+      "variavel": "prédios com 6 anos ou mais de uso",
+      "unidade_de_medida": "prédios",
+      "denominador": "96 prédios da amostra (33%)"
+    },
+    {
+      "claim": "A coleta de dados consumiu, em média, 3h30min por empreendimento avaliado.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0059",
+      "pagina": 20,
+      "valor": "3h30min",
+      "variavel": "tempo médio de coleta de dados por empreendimento",
+      "unidade_de_medida": "horas e minutos",
+      "denominador": "por empreendimento"
+    },
+    {
+      "claim": "Desse tempo, cerca de 125 minutos eram dedicados às áreas comuns dos prédios (circulação interna e fachadas).",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0059",
+      "pagina": 20,
+      "valor": "125",
+      "variavel": "tempo de observação técnica nas áreas comuns dos prédios",
+      "unidade_de_medida": "minutos",
+      "denominador": "por empreendimento"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A falta de métodos padronizados de coleta de dados dificulta a avaliação dos empreendimentos na fase pós-ocupação, e a pesquisa sobre a qualidade dos espaços coletivos ainda é incipiente porque os estudos se dedicam sobretudo às unidades habitacionais.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0003",
+      "pagina": 2
+    },
+    {
+      "claim": "A obra define área de uso comum como todos os espaços coletivos de um EHIS que pertencem ao condomínio, seja de um edifício isolado, seja de um conjunto habitacional.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0004",
+      "pagina": 2
+    },
+    {
+      "claim": "A escolha dos três elementos construtivos avaliados foi feita em conjunto com síndicos, técnicos de órgãos públicos, especialistas e pesquisadores, e o foco exclusivamente técnico distingue o método das avaliações pós-ocupação centradas no uso e na percepção dos usuários.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0005",
+      "pagina": 2
+    },
+    {
+      "claim": "A norma de acessibilidade NBR 9050 exige que condomínios, edificações residenciais multifamiliares e conjuntos habitacionais sejam acessíveis em todas as áreas de uso comum, conectadas por rotas acessíveis que permitam deslocamento autônomo e seguro, inclusive às pessoas com mobilidade reduzida.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0008",
+      "pagina": 3
+    },
+    {
+      "claim": "A pesquisa construtiva (Design Science Research) busca soluções satisfatórias para uma classe de situações, não necessariamente soluções ótimas ou universais.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0016",
+      "pagina": 5
+    },
+    {
+      "claim": "O instrumento foi desenhado para ser preenchido apenas com inspeção visual das áreas comuns, de modo a tornar a avaliação expedita.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0036",
+      "pagina": 10
+    },
+    {
+      "claim": "A escala inspirada na técnica FMEA trata o risco como produto da severidade do efeito, da frequência de ocorrência e da probabilidade de detecção; no método, ela serve para medir o nível de falhas visíveis nas áreas comuns.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0023",
+      "pagina": 7
+    },
+    {
+      "claim": "A manutenção nos condomínios avaliados era predominantemente reativa: a maioria não fazia manutenção de pisos, fachadas e drenagem, e os reparos no sistema de cobertura decorriam de infiltrações nos apartamentos dos últimos andares, não de manutenção preventiva.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0043",
+      "pagina": 13
+    },
+    {
+      "claim": "O requisito de sinalização tátil e visual nas calçadas, previsto na NBR 9050 e vigente havia cerca de 15 anos, não era atendido na amostra de empreendimentos do Programa Minha Casa, Minha Vida, o que contraria o livre deslocamento com segurança e autonomia de pessoas com deficiência visual ou baixa visão.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0045",
+      "pagina": 13
+    },
+    {
+      "claim": "Frequência e gravidade das falhas não caminham juntas: as manchas em paredes ou laje por vazamentos da cobertura apareceram em menos da metade dos blocos, mas tiveram a maior média de impacto, enquanto o desgaste de piso, presente na maioria dos prédios, foi uma das falhas de menor impacto e sem ameaça à segurança de uso.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0046",
+      "pagina": 15
+    },
+    {
+      "claim": "As fissuras no entorno das esquadrias foram a manifestação menos detectada entre as avaliadas, mas a segunda maior média de impacto, por sua gravidade: podem desencadear infiltrações, umidade e desplacamento de revestimentos.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0047",
+      "pagina": 15
+    },
+    {
+      "claim": "As construtoras foram comparadas em subgrupos identificados por siglas, para preservar o sigilo das empresas, e a interpretação adotada é que quanto menor a média do indicador de impacto, melhor a qualidade do sistema avaliado.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0049",
+      "pagina": 17
+    },
+    {
+      "claim": "A construtora identificada como 'O' teve as maiores médias de impacto e incidência significativamente maior em três das cinco falhas de fachada analisadas, indicando o menor nível de qualidade relativo do grupo; a manifestação 'fantasmas' (manchamento por absorção diferenciada de umidade) concentrou-se na construtora 'L', cujos prédios são todos do subgrupo mais novo, de modo que idade e construtora ficam confundidas nesse caso.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0055",
+      "pagina": 19
+    },
+    {
+      "claim": "Nas entrevistas, engenheiros da Caixa Econômica Federal (CEF) apontaram a utilidade de aplicar o conjunto de requisitos de norma para identificar quais construtoras entregam obras em conformidade com as normas vigentes.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0058",
+      "pagina": 20
+    },
+    {
+      "claim": "A obra reconhece que a definição dos índices de ocorrência e de gravidade tem certo grau de subjetividade, dependente da experiência do avaliador, muito embora a verificação do atendimento a requisitos de norma seja bem menos subjetiva.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0060",
+      "pagina": 20
+    },
+    {
+      "claim": "O tamanho da amostra reduziu as possibilidades de análise estatística dos subgrupos e pode ter impedido a identificação de diferenças significativas, sem prejuízo, segundo a obra, do objetivo de desenvolver e testar o método.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0061",
+      "pagina": 20
+    },
+    {
+      "claim": "O método se destina a construtoras, agentes promotores e órgãos financiadores de EHIS, permitindo priorizar não conformidades e manifestações patológicas por um índice que combina frequência e gravidade, e comparar desempenho de construtoras, faixas de renda e localização dos empreendimentos.",
+      "unidade_id": "rangel-2020-habitacao-interesse-social:u0064",
+      "pagina": 21
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Grau de subjetividade na atribuição dos índices de ocorrência e de gravidade das falhas, que varia com a experiência do avaliador; o refinamento exigiria estudos específicos por tipo de manifestação patológica (u0060).",
+    "Tamanho da amostra reduzido, o que limitou as análises estatísticas dos subgrupos e pode ter ocultado diferenças significativas (u0061).",
+    "Escopo restrito a três elementos construtivos — calçadas e estacionamento, fachadas e circulação interna dos prédios —, deixando de fora outras áreas e sistemas (u0005).",
+    "Amostra homogênea por decisão metodológica: apenas alvenaria estrutural, prédios de 5 pavimentos, fachada em argamassa, faixas de renda I e II do PMCMV e mais de um ano de ocupação (u0029).",
+    "A avaliação é técnica e visual, não mede percepção, satisfação ou comportamento dos moradores nem custos de recuperação (u0005, u0064)."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode generalizar os resultados para o Brasil nem para o conjunto dos EHIS: a amostra é de 10 empreendimentos e 96 blocos da Região Metropolitana de Porto Alegre, todos em alvenaria estrutural de 5 pavimentos, faixas I e II do Programa Minha Casa, Minha Vida.",
+    "Não se pode afirmar que a habitação de interesse social tem qualidade pior que a produção de mercado: a obra não inclui grupo de comparação de outro segmento.",
+    "Não se pode tratar o indicador de impacto como medida objetiva e reprodutível: ocorrência e gravidade são estimativas de observador, com subjetividade declarada pela própria obra.",
+    "Não se pode estabelecer relação causal entre idade do empreendimento e degradação: a obra observa associação, sem controlar manutenção, e a construtora 'L' concentra prédios novos e a falha 'fantasmas', confundindo idade com executor.",
+    "Não se pode citar '80% das fachadas nunca recebeu manutenção' como taxa medida a partir desta ficha: a unidade que contém o dado (u0043) não foi tipada pelo motor como medida, portanto o número não foi promovido a achado quantitativo e deve ser conferido no original antes de uso.",
+    "Não se pode estender o método ou os resultados à ATHIS (assistência técnica para autoconstrução): a amostra é de produção por construtoras no âmbito do PMCMV, não de melhoria habitacional autogerida.",
+    "Não se pode afirmar conformidade ou não conformidade normativa dos EHIS em geral: a verificação de requisitos cobriu um conjunto delimitado de itens de acessibilidade e desempenho nas áreas comuns.",
+    "Não se pode inferir custo de recuperação das falhas: a obra mede ocorrência, gravidade e tempo de coleta, não orçamento de reparo."
+  ],
+  "pertinencia": {
+    "escopo": "HIS",
+    "justificativa": "É avaliação pós-ocupação de empreendimentos habitacionais de interesse social (EHIS) produzidos por construtoras no Programa Minha Casa, Minha Vida, portanto HIS e não ATHIS: não trata de assessoria técnica, autoconstrução ou melhoria habitacional. Entra no acervo como referencial de qualidade construtiva e de requisitos normativos (NBR 15575 e NBR 9050) aplicados às áreas comuns, útil para quem atua em ATHIS ao verificar acessibilidade e manifestações patológicas em conjuntos já entregues, com a ressalva de que o objeto e o método foram desenhados para a produção privada padronizada."
+  }
+}

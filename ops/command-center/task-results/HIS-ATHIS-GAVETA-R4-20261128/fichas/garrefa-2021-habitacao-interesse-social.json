@@ -1,0 +1,409 @@
+{
+  "obra": "garrefa-2021-habitacao-interesse-social",
+  "titulo": "Resiliência em conjuntos de habitação social: avaliação pós-ocupação e co-produção (Resilience in social housing developments through post-occupancy evaluation and co-production)",
+  "autoria": "Garrefa, Fernando; Villa, Simone Barbosa; Bortoli, Karen Carrer Ruman de; Stevenson, Fionn; Vasconcellos, Paula Barcelos",
+  "ano": 2021,
+  "tipo": "artigo",
+  "veiculo": "Ambiente Construído — revista da Associação Nacional de Tecnologia do Ambiente Construído (ANTAC), v. 21, n. 2, p. 151-175",
+  "doi_ou_url": "10.1590/s1678-86212021000200519",
+  "tese": "Um conjunto típico do programa Minha Casa Minha Vida, em Uberlândia (MG), é estruturalmente pouco resiliente, mas seus moradores desenvolvem capacidades adaptativas próprias — sobretudo ampliações e usos comerciais da casa — que a política habitacional não reconhece nem apoia tecnicamente.",
+  "objetivo": "Analisar a resiliência do ambiente construído em um empreendimento de habitação de interesse social do MCMV (Minha Casa Minha Vida) a partir de um estudo de caso em Uberlândia, delimitando os elementos do conceito de resiliência — impactos, vulnerabilidades e capacidades adaptativas — para orientar intervenções que a aumentem.",
+  "metodo": "Revisão de literatura sobre MCMV e resiliência, com categorização do objeto em cinco ordens de análise (geral, climático-natural, físico-arquitetônica, físico-urbanística e socioeconômica). Coleta em dados secundários e trabalho de campo com métodos mistos: APO (Avaliação Pós-Ocupação) por questionários, walkthrough e avaliação de desempenho, combinada com coprodução (discussões em grupo, dinâmicas, mapeamentos e oficinas) realizadas em 2016 e 2017. Os resultados são lidos em quatro escalas de resiliência: ambiental, da moradia, do bairro e social.",
+  "corpus_da_obra": "O Residencial Shopping Park, maior conjunto de habitação social de Uberlândia (MG), com mais de 3.000 casas térreas do MCMV construídas entre 2010 e 2012; dentro dele, o loteamento Residencial Sucesso Brasil foi o recorte detalhado. Inclui questionários e sessões de coprodução com moradores, entrevistas em campo em julho de 2016 e reuniões coletivas em 2017, além de dados secundários e de auditoria do TCU sobre o programa.",
+  "achados_quantitativos": [
+    {
+      "claim": "Entre 1940 e 2010 a taxa de urbanização brasileira passou de 40% para mais de 85% da população.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0011",
+      "pagina": 3,
+      "valor": "85",
+      "variavel": "taxa de urbanização em 2010",
+      "unidade_de_medida": "%",
+      "denominador": "população brasileira"
+    },
+    {
+      "claim": "Cerca de 165 milhões de pessoas deixaram o campo e se mudaram para cidades no Brasil entre 1940 e 2010.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0011",
+      "pagina": 3,
+      "valor": "165",
+      "variavel": "pessoas que migraram do campo para a cidade",
+      "unidade_de_medida": "milhões de pessoas",
+      "denominador": null
+    },
+    {
+      "claim": "A unidade padrão do programa Minha Casa Minha Vida (MCMV) entregue no empreendimento estudado tem apenas 32 m², com sala, dois quartos, banheiro, cozinha e lavanderia externa.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0013",
+      "pagina": 3,
+      "valor": "32",
+      "variavel": "área da unidade padrão MCMV",
+      "unidade_de_medida": "m²",
+      "denominador": null
+    },
+    {
+      "claim": "O MCMV entregou 4,44 milhões de unidades habitacionais, insuficientemente localizadas segundo a obra.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0016",
+      "pagina": 4,
+      "valor": "4.44",
+      "variavel": "unidades habitacionais entregues pelo MCMV",
+      "unidade_de_medida": "milhões de unidades",
+      "denominador": null
+    },
+    {
+      "claim": "O programa MCMV é descrito como um programa de US$ 950 bilhões.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0016",
+      "pagina": 4,
+      "valor": "950",
+      "variavel": "valor do programa MCMV",
+      "unidade_de_medida": "US$ bilhões",
+      "denominador": null
+    },
+    {
+      "claim": "Em auditoria do Tribunal de Contas da União divulgada em 2018, 73,4% dos moradores de empreendimentos do MCMV declararam falta de escolas e creches nas proximidades.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0016",
+      "pagina": 4,
+      "valor": "73.4",
+      "variavel": "moradores que relatam falta de escolas e creches próximas",
+      "unidade_de_medida": "% dos moradores ouvidos na auditoria do TCU (2018)",
+      "denominador": "moradores entrevistados na auditoria do TCU"
+    },
+    {
+      "claim": "Na mesma auditoria do TCU, 70,2% dos moradores disseram não ter unidade básica de saúde por perto.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0016",
+      "pagina": 4,
+      "valor": "70.2",
+      "variavel": "moradores que relatam ausência de unidade básica de saúde próxima",
+      "unidade_de_medida": "% dos moradores ouvidos na auditoria do TCU (2018)",
+      "denominador": "moradores entrevistados na auditoria do TCU"
+    },
+    {
+      "claim": "Ainda segundo a auditoria do TCU, 68,1% dos moradores não tinham comércio nas proximidades.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0016",
+      "pagina": 4,
+      "valor": "68.1",
+      "variavel": "moradores que relatam ausência de comércio próximo",
+      "unidade_de_medida": "% dos moradores ouvidos na auditoria do TCU (2018)",
+      "denominador": "moradores entrevistados na auditoria do TCU"
+    },
+    {
+      "claim": "Na auditoria do TCU, 46,8% dos moradores consideraram o transporte público insuficiente.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0016",
+      "pagina": 4,
+      "valor": "46.8",
+      "variavel": "moradores que consideram o transporte público insuficiente",
+      "unidade_de_medida": "% dos moradores ouvidos na auditoria do TCU (2018)",
+      "denominador": "moradores entrevistados na auditoria do TCU"
+    },
+    {
+      "claim": "O complexo Residencial Shopping Park, estudado na obra, tem mais de 3.000 unidades habitacionais de baixa renda construídas entre 2010 e 2012 pelo MCMV.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0023",
+      "pagina": 5,
+      "valor": "3,000",
+      "variavel": "unidades habitacionais do complexo Shopping Park",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": "unidades construídas no complexo entre 2010 e 2012"
+    },
+    {
+      "claim": "O Shopping Park é o maior conjunto de habitação social já construído em Uberlândia (MG), com mais de 3.000 casas térreas.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0045",
+      "pagina": 8,
+      "valor": "3.000",
+      "variavel": "unidades habitacionais do maior empreendimento de Uberlândia",
+      "unidade_de_medida": "unidades habitacionais",
+      "denominador": null
+    },
+    {
+      "claim": "As casas do conjunto estudado foram implantadas perpendiculares a uma declividade de 12%, em terreno muito impermeabilizado.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0047",
+      "pagina": 8,
+      "valor": "12",
+      "variavel": "declividade do terreno do conjunto",
+      "unidade_de_medida": "%",
+      "denominador": null
+    },
+    {
+      "claim": "O tempo de espera pelo ônibus no bairro Shopping Park varia de uma a duas horas, com paradas insuficientes para a demanda.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0048",
+      "pagina": 8,
+      "valor": "one to two",
+      "variavel": "tempo de espera pelo ônibus",
+      "unidade_de_medida": "horas",
+      "denominador": null
+    },
+    {
+      "claim": "Entre os moradores entrevistados, 23,1% não têm vegetação no lote por falta de tempo para mantê-la.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "23.1",
+      "variavel": "moradores sem vegetação no lote",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Dos moradores entrevistados, 92,3% fizeram alguma alteração na casa original.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "92.3",
+      "variavel": "moradores que fizeram alterações na casa",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Vinte e cinco por cento dos moradores entrevistados descartaram entulho de obra em lotes vazios, inviabilizando seu uso como área verde.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "25",
+      "variavel": "moradores que descartaram entulho em lotes vazios",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Sessenta e cinco por cento dos moradores entrevistados relataram ver vizinhos jogando lixo na rua.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "65",
+      "variavel": "moradores que relatam lixo na rua",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Para 74,3% dos moradores entrevistados, a limpeza e a manutenção dos equipamentos públicos do bairro são insatisfatórias.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "74.3",
+      "variavel": "moradores insatisfeitos com limpeza e manutenção de equipamentos públicos",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Entre as capacidades adaptativas medidas, 72,9% dos moradores entrevistados têm plantas em casa.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "72.9",
+      "variavel": "moradores com plantas em casa",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Cinquenta e dois vírgula cinco por cento (52,5%) dos moradores entrevistados produzem alimentos em casa, como frutas, hortaliças e ervas.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "52.5",
+      "variavel": "moradores que produzem alimentos em casa",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Cinquenta e sete vírgula cinco por cento (57,5%) dos moradores entrevistados separam resíduos recicláveis dos orgânicos.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "57.5",
+      "variavel": "moradores que separam resíduos recicláveis e orgânicos",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Setenta e seis vírgula três por cento (76,3%) dos moradores entrevistados separam o óleo de cozinha dos demais resíduos.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "76.3",
+      "variavel": "moradores que separam óleo de cozinha",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Oitenta e sete vírgula cinco por cento (87,5%) dos moradores entrevistados economizam água e energia para reduzir despesas.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "87.5",
+      "variavel": "moradores que economizam água e energia",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Trinta e sete vírgula cinco por cento (37,5%) dos moradores entrevistados usam lâmpadas econômicas.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0057",
+      "pagina": 12,
+      "valor": "37.5",
+      "variavel": "moradores que usam lâmpadas econômicas",
+      "unidade_de_medida": "% da amostra entrevistada",
+      "denominador": "moradores entrevistados"
+    },
+    {
+      "claim": "Metade (50%) dos lotes visitados não atinge a permeabilidade mínima exigida de 20% da área do terreno.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0058",
+      "pagina": 12,
+      "valor": "50",
+      "variavel": "lotes sem permeabilidade mínima do solo",
+      "unidade_de_medida": "% dos lotes visitados",
+      "denominador": "lotes visitados"
+    },
+    {
+      "claim": "Setenta por cento (70%) dos entrevistados sentem-se inseguros no bairro; o texto relaciona parte dessa insegurança a problemas de convivência gerados pelo desempenho acústico das casas.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0069",
+      "pagina": 16,
+      "valor": "70",
+      "variavel": "entrevistados que se sentem inseguros no bairro",
+      "unidade_de_medida": "% dos entrevistados",
+      "denominador": "entrevistados"
+    },
+    {
+      "claim": "Setenta e dois por cento dos respondentes declararam renda familiar mensal de cerca de R$ 1.000 a R$ 2.000, equivalente a um a dois salários mínimos.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0072",
+      "pagina": 18,
+      "valor": "72",
+      "variavel": "famílias com renda mensal de R$ 1.000 a R$ 2.000",
+      "unidade_de_medida": "% dos respondentes",
+      "denominador": "respondentes"
+    },
+    {
+      "claim": "Cinquenta e três vírgula oito por cento (53,8%) dos domicílios têm apenas uma pessoa trabalhando.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0072",
+      "pagina": 18,
+      "valor": "53.8",
+      "variavel": "domicílios com um único trabalhador",
+      "unidade_de_medida": "% dos domicílios",
+      "denominador": "domicílios pesquisados"
+    },
+    {
+      "claim": "A renda familiar mensal dos moradores fica abaixo do mínimo de R$ 2.765,44 calculado pelo DIEESE (Departamento Intersindical de Estatística e Estudos Socioeconômicos).",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0073",
+      "pagina": 18,
+      "valor": "2765.44",
+      "variavel": "renda familiar mínima de referência (DIEESE)",
+      "unidade_de_medida": "R$ por mês",
+      "denominador": null
+    },
+    {
+      "claim": "Cerca de 30% dos respondentes usam a casa para obter renda extra, o que torna a renda doméstica mais resistente a crises.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0074",
+      "pagina": 18,
+      "valor": "30",
+      "variavel": "respondentes que usam a casa para renda extra",
+      "unidade_de_medida": "% dos respondentes",
+      "denominador": "respondentes"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "A obra adota resiliência do ambiente construído como a capacidade de resistir, adaptar-se e transformar-se diante de mudanças ou impactos impostos ao longo do tempo, distinguindo impactos, vulnerabilidades e capacidades adaptativas.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0008",
+      "pagina": 2
+    },
+    {
+      "claim": "A autora e os autores citam que a periferização dos conjuntos e a baixa qualidade construtiva das unidades estão entre os fatores que mais interferem na resiliência da habitação social brasileira.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0010",
+      "pagina": 3
+    },
+    {
+      "claim": "O MCMV é descrito como uma lógica de produção industrial em larga escala, conduzida por grandes empresas, que ignora princípios de projeto derivados de contextos específicos — o que se vê na semelhança dos produtos entregues em regiões muito diferentes do país.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0012",
+      "pagina": 3
+    },
+    {
+      "claim": "A localização dos empreendimentos do MCMV é decidida segundo interesses do município, de empresários e de proprietários de terra, e não dos moradores, o que aumenta a vulnerabilidade socioambiental e compromete a resiliência.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0014",
+      "pagina": 3
+    },
+    {
+      "claim": "O modelo habitacional e a aplicação de especificações urbanas mínimas demonstram fraca orientação à resiliência, dificultando resistir, adaptar e transformar-se ao longo do tempo.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0017",
+      "pagina": 4
+    },
+    {
+      "claim": "A coprodução é tratada como método qualitativo e participativo em que um facilitador (pesquisador, arquiteto, planejador) coproduz com os usuários a gestão do lugar, visando demandas públicas não atendidas e a emancipação social e política dos moradores.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0026",
+      "pagina": 6
+    },
+    {
+      "claim": "A análise organiza o objeto em cinco ordens — características gerais, climático-natural, físico-arquitetônica, físico-urbanística e socioeconômica — desdobradas em aspectos medidos por diferentes instrumentos.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0028",
+      "pagina": 6
+    },
+    {
+      "claim": "O conjunto carece de comércio e equipamentos formais de educação, assistência social e saúde, mas desenvolveu comércio e serviços informais (oficinas, creches, salões, lojas de alimentos) nas áreas residenciais, o que a obra lê como resiliência social em formação.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0052",
+      "pagina": 11
+    },
+    {
+      "claim": "Casas foram adaptadas para comércio e serviços, isoladamente ou de forma conjunta, e essa tipologia híbrida se difundiu na área residencial, mostrando certo grau de adaptabilidade do modelo.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0053",
+      "pagina": 11
+    },
+    {
+      "claim": "A falta de privacidade acústica entre casas geminadas é associada a depressão e conflitos familiares, e o alto custo das reformas dificulta o acesso à assistência técnica.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0064",
+      "pagina": 14
+    },
+    {
+      "claim": "O layout reduzido das casas limita a redundância (flexibilidade) do projeto, mas os lotes amplos e o sistema construtivo simples permitem ampliações — que, feitas sem orientação técnica, não são robustas e geram infiltrações e risco estrutural.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0065",
+      "pagina": 15
+    },
+    {
+      "claim": "As dimensões dos lotes favorecem a adaptação das casas para comércio e serviços que, embora informais e muitas vezes não regularizados, oferecem oportunidades restritas de acesso e ascensão no conjunto.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0068",
+      "pagina": 16
+    },
+    {
+      "claim": "A capacidade da comunidade de produzir alimentos e reciclar resíduos é apontada como fator positivo de resiliência, mas é limitada por políticas locais que não oferecem pontos de coleta seletiva próximos.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0075",
+      "pagina": 18
+    },
+    {
+      "claim": "O principal fator de resiliência física é a flexibilidade do tamanho dos lotes frente às casas, que permitiu ampliar comércio e serviços; a obra argumenta que adensar por ampliações incrementais poderia reduzir a pressão sobre o transporte urbano.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0076",
+      "pagina": 19
+    },
+    {
+      "claim": "O sentimento de insegurança enfraquece a resiliência porque limita as relações de vizinhança e rígida os aspectos físicos das casas e lotes, como a construção de muros altos, além de reduzir a autovigilância comunitária.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0079",
+      "pagina": 20
+    },
+    {
+      "claim": "A obra conclui que os moradores já exercem alto grau de resiliência social e criam soluções criativas de adaptação, mas que recursos escassos, políticas locais e a ausência de assistência técnica limitam o crescimento da resiliência do ambiente construído.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0086",
+      "pagina": 20
+    },
+    {
+      "claim": "A pesquisa apresenta como inovação metodológica uma APO (Avaliação Pós-Ocupação) modificada combinada com coprodução para avaliar vulnerabilidades e resiliência de um empreendimento habitacional.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0088",
+      "pagina": 21
+    },
+    {
+      "claim": "A obra sustenta que o baixo consumo de água e energia e a reciclagem observados decorrem da condição socioeconômica dos moradores — da necessidade de economizar — e não de política pública de sustentabilidade, com exceção da exigência de aquecedor solar no projeto original.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0092",
+      "pagina": 21
+    },
+    {
+      "claim": "A obra defende coproduzir assessoria técnica com os moradores, e não para eles: o aconselhamento profissional gerado na coprodução ajudaria os moradores a formular suas próprias demandas e a decidir como atendê-las, com mais autonomia.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0098",
+      "pagina": 22
+    },
+    {
+      "claim": "A obra adverte que, sem engajamento direto dos moradores, iniciativas de melhoria tendem a fracassar, e que as comunidades dispõem de recursos sociais (comunicadores, organizadores, trabalhadores, pedreiros e eletricistas) a serem mobilizados.",
+      "unidade_id": "garrefa-2021-habitacao-interesse-social:u0095",
+      "pagina": 22
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "Estudo de caso único: a obra afirma que o caso permite generalizações potenciais, não estatísticas, sobre a resiliência de empreendimentos do MCMV (u0018).",
+    "O baixo consumo de água e energia precisa de investigação adicional para saber como mantê-lo caso os moradores enriqueçam (u0061).",
+    "As sessões de coprodução analisadas são a primeira etapa de um processo que continua em mais duas etapas entre 2017 e 2019; a intervenção piloto ainda seria monitorada antes de implantação mais ampla (u0093, u0095).",
+    "Os moradores se mostram céticos em razão de iniciativas e promessas anteriores não cumpridas, o que condiciona a leitura das expectativas levantadas (u0094).",
+    "A própria obra reconhece que recursos escassos, políticas locais e a falta de assistência técnica limitam o crescimento da resiliência observada (u0086).",
+    "O texto extraído não declara o número de moradores entrevistados nem o plano amostral; os percentuais são sempre apresentados como da amostra, o que impede tratar os valores como representativos do conjunto ou do programa."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Dizer que '92,3% das casas do MCMV no Brasil foram reformadas': o percentual se refere à amostra de um loteamento de Uberlândia, não ao programa nacional.",
+    "Tratar os 73,4%, 70,2%, 68,1% e 46,8% como medição desta pesquisa: são resultados de auditoria do Tribunal de Contas da União (2018) citados pela obra, com outra amostra e outro instrumento.",
+    "Afirmar que 'a unidade do MCMV tem 32 m²' como regra geral: o valor descreve a unidade padrão do empreendimento estudado; o próprio texto registra, em tabela, casas menores que o mínimo normativo de 36 m².",
+    "Sustentar que a renda das famílias do MCMV é de R$ 1.000 a R$ 2.000: é a faixa declarada por 72% dos respondentes do caso, não um dado do programa.",
+    "Concluir que as reformas informais são a solução para a resiliência: a obra mostra que elas ampliam capacidade adaptativa mas geram novas vulnerabilidades (infiltração, perda de ventilação e iluminação, risco estrutural).",
+    "Atribuir à obra uma avaliação de política de ATHIS (Assistência Técnica em Habitação de Interesse Social): ela trata da ausência de assistência técnica e propõe coprodução de assessoria, sem avaliar programas ou entidades de ATHIS.",
+    "Afirmar causalidade entre insegurança, tráfico e uso do centro comunitário: a obra relata percepção dos moradores, não mede relações causais.",
+    "Generalizar os achados de resiliência para todas as regiões brasileiras: o caso é de uma cidade média do Triângulo Mineiro, com projeto, terreno e gestão locais."
+  ],
+  "pertinencia": {
+    "escopo": "HIS",
+    "justificativa": "A obra é sobre habitação de interesse social produzida pelo MCMV — avaliação pós-ocupação e resiliência de um conjunto em Uberlândia —, não sobre ATHIS. A assistência técnica aparece como ausência que agrava vulnerabilidades e como proposta de assessoria coproduzida, o que a torna limítrofe ao campo da ATHIS, mas sem tratar da política, dos serviços ou dos arranjos de ATHIS."
+  }
+}

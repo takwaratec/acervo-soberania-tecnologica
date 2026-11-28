@@ -1,0 +1,342 @@
+{
+ "obra": "abreu-2025-habitacao-interesse-social",
+ "titulo": "Avaliando a construtibilidade de projetos de habitação de interesse social no Brasil: um sistema de benchmarking quantitativo",
+ "autoria": "Abreu, João Paulo Maciel de; Marchiori, Fernanda Fernandes; Signor, Regis",
+ "ano": 2025,
+ "tipo": "artigo",
+ "veiculo": "Ambiente Construído — Revista da Associação Nacional de Tecnologia do Ambiente Construído (ANTAC); número especial com os melhores artigos do SIBRAGEC 2025",
+ "doi_ou_url": "10.1590/s1678-86212025000100935",
+ "tese": "É possível comparar a construtibilidade (a facilidade com que um projeto pode ser construído com a tecnologia e os recursos disponíveis) de empreendimentos de habitação de interesse social no Brasil contra um padrão de mercado — e não apenas contra os próprios projetos da empresa — e, com isso, indicar metas concretas de melhoria.",
+ "objetivo": "Desenvolver um sistema de benchmarking quantitativo de construtibilidade para projetos de habitação de interesse social (HIS) no Brasil, que forneça metas por indicador e um panorama nacional do setor.",
+ "metodo": "Pesquisa de Design Science Research (DSR): revisão integrativa da literatura para caracterizar o problema, proposição do artefato a partir do HCAS (sistema de avaliação de construtibilidade de HIS de Abreu, 2020), construção de uma base de dados de projetos do Minha Casa, Minha Vida (questionário estruturado aplicado a profissionais + coleta direta em sites de construtoras), cálculo dos indicadores e das médias setoriais como benchmarks, e instanciação do artefato em 12 projetos para avaliar seu uso. A confiabilidade foi testada por alfa de Cronbach e teste-reteste; a validade, de forma qualitativa.",
+ "corpus_da_obra": "394 empreendimentos habitacionais multifamiliares do programa Minha Casa, Minha Vida, entregues por 83 construtoras identificadas em lista da Caixa Econômica Federal (2018); 73 respostas a questionário estruturado aplicado a profissionais dessas empresas; dados públicos e de acesso direto aos sites das construtoras (plantas, fotografias, memoriais, métodos construtivos); e 12 projetos HIS usados na instanciação do sistema (entre eles projetos da Cohab-MG e do município de Bauru).",
+ "achados_quantitativos": [
+  {
+   "claim": "A triagem partiu de 668 construtoras identificadas na lista de empreendimentos do Minha Casa, Minha Vida, que juntas haviam entregado 3.199 projetos.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0028",
+   "pagina": 5,
+   "valor": "668",
+   "variavel": "empresas construtoras identificadas na lista de empreendimentos",
+   "unidade_de_medida": "empresas",
+   "denominador": null
+  },
+  {
+   "claim": "As 668 construtoras identificadas somavam 3.199 projetos entregues, dos quais 394 entraram na amostra analisada.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0028",
+   "pagina": 5,
+   "valor": "3,199",
+   "variavel": "projetos entregues pelas empresas identificadas",
+   "unidade_de_medida": "projetos",
+   "denominador": "668 empresas"
+  },
+  {
+   "claim": "A base de dados de construtibilidade analisada reuniu 394 projetos.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0031",
+   "pagina": 6,
+   "valor": "394",
+   "variavel": "projetos analisados (base de construtibilidade)",
+   "unidade_de_medida": "projetos",
+   "denominador": null
+  },
+  {
+   "claim": "Os 394 projetos foram entregues por 83 empresas construtoras.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0031",
+   "pagina": 6,
+   "valor": "83",
+   "variavel": "empresas que entregaram os projetos analisados",
+   "unidade_de_medida": "empresas",
+   "denominador": "394 projetos"
+  },
+  {
+   "claim": "Esses 394 projetos correspondem a 31% da participação de mercado de HIS no Brasil, segundo dados da Caixa Econômica Federal de 2018.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0031",
+   "pagina": 6,
+   "valor": "31",
+   "variavel": "participação no mercado de HIS",
+   "unidade_de_medida": "%",
+   "denominador": "mercado de HIS brasileiro (Caixa Econômica Federal, 2018)"
+  },
+  {
+   "claim": "As empresas da amostra tinham de 1 a 70 projetos HIS em 2018, com média de 11,96 e mediana de 8 projetos por empresa.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0031",
+   "pagina": 6,
+   "valor": "11.96",
+   "variavel": "média de projetos HIS por empresa",
+   "unidade_de_medida": "projetos por empresa",
+   "denominador": "empresas da amostra"
+  },
+  {
+   "claim": "O questionário foi respondido por 73 profissionais, acima do mínimo de 29 respostas calculado pela fórmula de Cochran.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0032",
+   "pagina": 6,
+   "valor": "73",
+   "variavel": "respostas ao questionário",
+   "unidade_de_medida": "respostas",
+   "denominador": null
+  },
+  {
+   "claim": "O tamanho mínimo de amostra exigido para o questionário, calculado pela fórmula de Cochran, era de 29 respostas.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0032",
+   "pagina": 6,
+   "valor": "29",
+   "variavel": "amostra mínima exigida para o questionário",
+   "unidade_de_medida": "respostas",
+   "denominador": null
+  },
+  {
+   "claim": "A instanciação do sistema de benchmarking foi feita em 12 projetos HIS.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0056",
+   "pagina": 10,
+   "valor": "12",
+   "variavel": "projetos HIS usados na instanciação",
+   "unidade_de_medida": "projetos",
+   "denominador": null
+  },
+  {
+   "claim": "O alfa de Cronbach dos dados do questionário foi 0,69, valor que a obra considera dentro da faixa adequada de confiabilidade (0,60 a 0,90).",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0061",
+   "pagina": 11,
+   "valor": "0.69",
+   "variavel": "consistência interna do questionário (alfa de Cronbach)",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O teste-reteste da leitura de dados em ferramentas CAD resultou em R² de 0,94 entre leituras.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0061",
+   "pagina": 11,
+   "valor": "0.94",
+   "variavel": "coeficiente de determinação (R²) entre leituras repetidas",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O indicador geral de construtibilidade (IC) do setor, numa escala de 0 a 1, ficou em cerca de 0,7, o que indica espaço para melhoria nos projetos HIS.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0065",
+   "pagina": 14,
+   "valor": "0.7",
+   "variavel": "índice de construtibilidade geral (IC)",
+   "unidade_de_medida": "escala de 0 a 1",
+   "denominador": null
+  },
+  {
+   "claim": "O benchmark do indicador I.03 (relação perímetro/área construída) foi 0,648, com a faixa mais frequente entre 0,626 e 0,688.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0072",
+   "pagina": 14,
+   "valor": "0.648",
+   "variavel": "benchmark do indicador I.03 (perímetro/área)",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O benchmark do indicador I.04, que mede a proporção de pavimentos-tipo em relação ao total de pavimentos, foi 0,863.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0075",
+   "pagina": 15,
+   "valor": "0.863",
+   "variavel": "benchmark do indicador I.04 (padronização de pavimentos)",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O benchmark do indicador I.11, referente ao sistema estrutural, foi 0,633, refletindo sistemas construtivos intensivos em mão de obra.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0077",
+   "pagina": 17,
+   "valor": "0.633",
+   "variavel": "benchmark do indicador I.11 (sistema estrutural)",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "Paredes de concreto armado moldado no local eram o sistema estrutural de 46% dos projetos da amostra.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0077",
+   "pagina": 17,
+   "valor": "46",
+   "variavel": "projetos com paredes de concreto moldado in situ",
+   "unidade_de_medida": "% dos projetos",
+   "denominador": "394 projetos da amostra"
+  },
+  {
+   "claim": "Alvenaria estrutural era o sistema estrutural de 43% dos projetos da amostra.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0077",
+   "pagina": 17,
+   "valor": "43",
+   "variavel": "projetos com alvenaria estrutural",
+   "unidade_de_medida": "% dos projetos",
+   "denominador": "394 projetos da amostra"
+  },
+  {
+   "claim": "O benchmark do indicador I.01, sobre modelagem do projeto, foi 0,832 — praticamente igual ao 0,830 de projetos desenvolvidos apenas em CAD, o que mostra adoção ainda parcial de BIM (modelagem da informação da construção).",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0078",
+   "pagina": 17,
+   "valor": "0.832",
+   "variavel": "benchmark do indicador I.01 (modelagem do projeto)",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O benchmark do indicador I.10, sobre uso de equipamentos de transporte no canteiro, foi 0,486.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0079",
+   "pagina": 17,
+   "valor": "0.486",
+   "variavel": "benchmark do indicador I.10 (equipamentos de transporte)",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O benchmark do indicador I.19, sobre espaço do canteiro para entrega de materiais, foi 0,977, próximo do máximo de 1,000.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0080",
+   "pagina": 17,
+   "valor": "0.977",
+   "variavel": "benchmark do indicador I.19 (espaço para entrega no canteiro)",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O benchmark brasileiro para disponibilidade e alocação de área de armazenamento no canteiro foi 0,773.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0081",
+   "pagina": 17,
+   "valor": "0.773",
+   "variavel": "benchmark de área de armazenamento no canteiro",
+   "unidade_de_medida": "adimensional",
+   "denominador": null
+  },
+  {
+   "claim": "O sistema de avaliação que serve de base ao benchmarking é composto por 23 indicadores, agregados em indicadores parciais por etapa e em um indicador geral (IC).",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0016",
+   "pagina": 3,
+   "valor": "23",
+   "variavel": "indicadores do sistema de avaliação de construtibilidade (HCAS)",
+   "unidade_de_medida": "indicadores",
+   "denominador": null
+  }
+ ],
+ "achados_qualitativos": [
+  {
+   "claim": "Os sistemas de avaliação de construtibilidade existentes não oferecem metas para seus indicadores e foram pouco aplicados em projetos reais; sem metas, a comparação tende a ficar restrita aos projetos da própria empresa, o que introduz viés de avaliação.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0010",
+   "pagina": 2
+  },
+  {
+   "claim": "Não é adequado simplesmente importar um sistema de avaliação estrangeiro para o Brasil, porque as tecnologias construtivas diferem entre países; é preciso adaptar o sistema ao contexto local.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0007",
+   "pagina": 2
+  },
+  {
+   "claim": "Os sistemas de Singapura (BDAS) e de Hong Kong (BAM) avaliam a construtibilidade na fase de projeto, mas nenhum deles incorpora aspectos de organização do canteiro de obras.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0005",
+   "pagina": 2
+  },
+  {
+   "claim": "O HCAS, sistema brasileiro voltado especificamente a HIS, foi adotado como ponto de partida porque avalia todas as fases do projeto, mas tem a limitação de não definir metas para as métricas.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0025",
+   "pagina": 5
+  },
+  {
+   "claim": "O HCAS combina o sistema de avaliação de Singapura (BDAS) com métricas de produtividade do SINAPI (Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil).",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0015",
+   "pagina": 3
+  },
+  {
+   "claim": "A coleta exigiu duas fontes de evidência — questionário estruturado e dados de projetos obtidos em sites de construtoras — porque nenhuma delas, isolada, forneceria todos os benchmarks necessários.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0030",
+   "pagina": 6
+  },
+  {
+   "claim": "Os sites das construtoras ofereciam níveis muito variados de informação não estruturada, o que condicionou quais indicadores podiam ser calculados para cada elemento construtivo.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0046",
+   "pagina": 8
+  },
+  {
+   "claim": "A obra decidiu usar apenas os dados disponíveis, sem preencher lacunas, para que os benchmarks refletissem de perto o que foi efetivamente coletado.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0049",
+   "pagina": 9
+  },
+  {
+   "claim": "Preencher dados faltantes com zeros foi descartado porque produziria benchmarks rebaixados e metas fáceis de superar, que não estimulam melhoria real.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0051",
+   "pagina": 9
+  },
+  {
+   "claim": "As fachadas são mais difíceis de executar que as paredes internas — exigem equipamentos de acesso, controle de qualidade mais rigoroso e impermeabilização de vãos — e por isso apresentam menor produtividade e menor construtibilidade.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0073",
+   "pagina": 14
+  },
+  {
+   "claim": "A padronização de pavimentos fica abaixo do valor máximo porque os edifícios incluem unidades-jardim e unidades para pessoas com deficiência, que quebram a repetição do pavimento-tipo, ainda que atendam a exigências legais e comerciais.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0075",
+   "pagina": 15
+  },
+  {
+   "claim": "Nos projetos 01 a 03, os indicadores parciais de projeto (PID) e de execução (PIE) estavam no nível do benchmark ou acima, mas o indicador de planejamento da produção (PIPP) ficou abaixo: o gargalo estava em como executar, e não em como projetar.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0083",
+   "pagina": 18
+  },
+  {
+   "claim": "Sem o benchmarking quantitativo, a construtora responsável pelos projetos 01 a 03 não teria como perceber que os projetos 02 e 03, embora melhores que o 01, ainda precisavam melhorar no planejamento da produção.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0082",
+   "pagina": 18
+  },
+  {
+   "claim": "No projeto 04, a padronização de esquadrias ficou abaixo do desejável, o que aumenta a complexidade de gestão e de execução dos vãos pelos trabalhadores e reduz a construtibilidade de um projeto que é usado como projeto-padrão.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0068",
+   "pagina": 14
+  },
+  {
+   "claim": "No projeto 11, o uso de alvenaria de bloco cerâmico nas paredes internas levou o indicador de produtividade da mão de obra (I.09) para bem abaixo do benchmark, enquanto a estrutura metálica ficou acima dele.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0069",
+   "pagina": 14
+  },
+  {
+   "claim": "Unidades grandes e unidades-jardim no térreo, observadas nos projetos instanciados, afetam a padronização entre pavimentos e o efeito de aprendizagem da equipe, com impacto na construtibilidade.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0070",
+   "pagina": 14
+  },
+  {
+   "claim": "Gruas são pouco usadas nos canteiros por causa do custo e porque muitos projetos não têm volume de movimentação de materiais que justifique o investimento.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0079",
+   "pagina": 17
+  },
+  {
+   "claim": "A obra propõe que agências públicas de financiamento usem o sistema para estimular o setor, oferecendo condições de financiamento mais atrativas a projetos com maior construtibilidade.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0089",
+   "pagina": 18
+  },
+  {
+   "claim": "A validade do instrumento foi avaliada de forma qualitativa, e não por testes estatísticos: a validade aparente se apoia na validação prévia dos indicadores e pesos, e a validade de conteúdo nos princípios de construtibilidade de Kifokeris e Xenidis (2017).",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0062",
+   "pagina": 11
+  },
+  {
+   "claim": "A obra aponta como desdobramento futuro integrar ferramentas de BIM aos benchmarks e escalas obtidos e estender a avaliação a outros tipos de projeto.",
+   "unidade_id": "abreu-2025-habitacao-interesse-social:u0090",
+   "pagina": 18
+  }
+ ],
+ "limites_declarados_pela_obra": [
+  "A opção por excluir os dados ausentes, sem imputação, pode levar à perda de informação; a obra reconhece que existiam alternativas de tratamento (exclusão por caso, por par, substituição pela média ou por zeros) e optou por não usá-las.",
+  "Parte dos indicadores veio de informação não estruturada dos sites das construtoras, com níveis variados de detalhe, o que limita quais indicadores puderam ser calculados para cada elemento.",
+  "Apenas uma minoria dos respondentes do questionário enviou seus projetos, o que obrigou a complementar a amostra com dados públicos.",
+  "Para o indicador do sistema estrutural (I.11), adotou-se como referência de cálculo um projeto-tipo de quatro pavimentos mais cobertura, por ser a tipologia mais frequente nos dados coletados.",
+  "Para os projetos 04 a 12 usados na instanciação, apenas os arquivos de projeto foram revisados, sem contato com as construtoras para complementar informações.",
+  "A validade foi avaliada apenas qualitativamente, não por procedimento estatístico.",
+  "A adoção irrestrita de plantas quadradas, que seria ótima para o indicador de perímetro/área, não é viável por fatores comerciais e de restrição de uso do solo.",
+  "Os níveis de padronização ficam abaixo do máximo possível porque restrições legais e comerciais (unidades acessíveis, unidades-jardim) impedem a repetição total.",
+  "A obra declara que apenas um sistema de indicadores, sem considerar as condições mais amplas de mercado, não permite compreender o setor nem fixar metas adequadas."
+ ],
+ "claims_que_nao_podem_ser_feitos": [
+  "Não se pode dizer que o índice geral de construtibilidade de 0,7 mede a qualidade da moradia, o desempenho em uso ou a satisfação do morador: ele mede apenas a construtibilidade do projeto e da execução segundo o HCAS.",
+  "Não se pode generalizar os benchmarks para toda a construção civil brasileira nem para HIS de outros países: a amostra são 394 empreendimentos do Minha Casa Minha Vida, de 83 empresas, equivalentes a 31% do mercado de HIS de 2018.",
+  "Não se pode afirmar que a obra avalia assistência técnica, projeto participativo ou autogestão (ATHIS): o objeto é construtibilidade e gestão da produção em HIS de mercado financiado.",
+  "Não se pode afirmar causalidade entre adotar BIM e reduzir custos ou prazos: o indicador I.01 mede a presença de modelagem no projeto, não o efeito medido dela no canteiro.",
+  "Não se pode dizer que a obra demonstra que alvenaria estrutural ou paredes de concreto são tecnicamente piores: os indicadores refletem produtividade relativa e intensidade de mão de obra na amostra, não um julgamento do sistema construtivo.",
+  "Não se pode atribuir à pesquisa o número de seis milhões de moradias de déficit habitacional: é uma estimativa de terceiros (Eloy et al., 2021) citada pela obra, sem medição própria.",
+  "Não se pode tratar os 12 projetos da instanciação como amostra representativa do setor: eles ilustram o uso do artefato, não sustentam inferência estatística.",
+  "Não se pode afirmar que empresas ou agências de financiamento já adotaram o sistema: a obra o apresenta como proposta e demonstração, sem evidência de difusão.",
+  "Não se pode extrapolar os percentuais de sistemas construtivos (43% alvenaria estrutural, 46% paredes de concreto) para o universo do Minha Casa Minha Vida: eles descrevem apenas os 394 projetos analisados.",
+  "Não se pode afirmar que os benchmarks valem para projetos unifamiliares ou rurais: esses foram explicitamente excluídos da amostra, que é só de empreendimentos multifamiliares."
+ ],
+ "pertinencia": {
+  "escopo": "HIS",
+  "justificativa": "Entra no acervo como obra de HIS — trata de habitação de interesse social financiada (Minha Casa Minha Vida/Caixa) sob o ângulo da construtibilidade, da padronização e da produtividade —, mas é limítrofe em relação a ATHIS: não discute assistência técnica, autogestão, reforma ou melhoria habitacional, e seu foco é a avaliação de projetos de empresas construtoras e o uso de benchmarks por financiadores."
+ }
+}

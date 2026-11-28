@@ -1,0 +1,274 @@
+{
+  "obra": "nascimento-2022-assistencia-tecnica",
+  "titulo": "PROPOSIÇÃO DE GUIA PRÁTICO DE ASSISTÊNCIA TÉCNICA PRIVADA EM HABITAÇÃO SOCIAL PARA AS CLASSES C E D",
+  "autoria": "Nascimento, Jenyffer Thayná Santana do",
+  "ano": 2022,
+  "tipo": "dissertação",
+  "veiculo": "Trabalho de Conclusão de Curso do Mestrado Profissional em Eficiência Energética e Sustentabilidade (área de concentração: Sustentabilidade), Faculdade de Engenharias, Arquitetura e Urbanismo e Geografia — Fundação Universidade Federal de Mato Grosso do Sul (UFMS)",
+  "doi_ou_url": null,
+  "tese": "A assistência técnica privada em habitação social (ATHIS privada, praticada por escritórios 'populares' de arquitetura e engenharia) já existe e acumulou know-how de gestão, mas não havia material prático que ensinasse a abrir e operar esses escritórios, porque toda a literatura e os guias existentes tratam da ATHIS executada pelo poder público; a obra sistematiza as práticas desses escritórios e as converte em um guia introdutório.",
+  "objetivo": "Materializar um guia introdutório e prático de criação de escritórios populares de arquitetura e engenharia, dirigido a profissionais da iniciativa privada que querem atender famílias de baixa renda (classes C e D urbanas).",
+  "metodo": "Revisão e sistematização dos guias e manuais de ATHIS existentes (2005-2020) para verificar a lacuna; como o material publicado se mostrou insuficiente para o recorte privado, a autora incluiu coleta primária: busca de escritórios populares no Instagram e em sites com as palavras-chave 'ATHIS', 'escritório athis', 'escritório popular', 'arquitetura popular' e 'engenharia popular', contato com os selecionados e aplicação de questionário de 21 perguntas (perfil do cliente, estrutura e gestão, estrutura financeira, projeto e obra), complementado por entrevistas e por dois workshops de capacitação. As respostas foram analisadas de forma qualitativa, sem tratamento estatístico, e cruzadas com a bibliografia; o produto (o guia) foi elaborado em três fases — preconcepção, desenvolvimento e esboço — segundo o processo descrito por Nakamura (2018) e Sousa (2020).",
+  "corpus_da_obra": "Documentos técnicos e guias de ATHIS produzidos desde 2005 (entre eles o guia do CAU/SC de 2020 e a cartilha do CAU/DF de 2020); 42 empreendimentos de arquitetura e engenharia popular identificados em busca digital, dos quais dois já eram citados no trabalho (Viva! Arquitetura Popular e Arquiteto de Família, este ligado à ONG Soluções Urbanas); entrevistas e questionários com os profissionais desses escritórios; o Workshop I de Capacitação em ATHIS para Melhorias Habitacionais, em Campo Grande (2019), com projetos em casas da Comunidade Indígena Novo Dia; e o workshop 'Como implantar assessorias técnicas para habitação social', em Bertioga (2019).",
+  "achados_quantitativos": [
+    {
+      "claim": "Em junho de 2021, segundo o CAU/BR (Conselho de Arquitetura e Urbanismo), vinte e dois municípios de dez estados brasileiros, além do Distrito Federal, já tinham lei específica para promover assistência técnica à população de baixa renda.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0007",
+      "pagina": 9,
+      "valor": "vinte e dois",
+      "variavel": "municípios com lei específica de ATHIS",
+      "unidade_de_medida": "municípios",
+      "denominador": null
+    },
+    {
+      "claim": "Desde 2016 o CAU/BR destina 2% das receitas obtidas com anuidades, RRT (Registros de Responsabilidade Técnica), taxas e multas para ações de ATHIS.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0011",
+      "pagina": 10,
+      "valor": "2%",
+      "variavel": "percentual das receitas do CAU/BR destinado a ATHIS",
+      "unidade_de_medida": "%",
+      "denominador": "receitas do CAU/BR com anuidades, RRT, taxas e multas"
+    },
+    {
+      "claim": "Segundo o CAU/BR (2015), 82% da população brasileira ainda constrói ou reforma sem a assistência de um profissional de arquitetura ou engenharia.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0017",
+      "pagina": 13,
+      "valor": "82%",
+      "variavel": "população que constrói ou reforma sem assistência técnica",
+      "unidade_de_medida": "%",
+      "denominador": "população brasileira"
+    },
+    {
+      "claim": "O mapeamento do Instituto Vivenda para identificar negócios-modelo de arquitetura e engenharia popular no Brasil resultou em um rol de apenas 60 empreendimentos, o que a obra lê como sinal de nicho ainda embrionário.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0017",
+      "pagina": 13,
+      "valor": "60",
+      "variavel": "empreendimentos de arquitetura e engenharia popular mapeados pelo Instituto Vivenda",
+      "unidade_de_medida": "empreendimentos",
+      "denominador": null
+    },
+    {
+      "claim": "Até a data do trabalho, 500 iniciativas já haviam recebido apoio da Artemisia, organização sem fins lucrativos que apoia negócios de impacto social.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0035",
+      "pagina": 19,
+      "valor": "500",
+      "variavel": "iniciativas apoiadas pela Artemisia",
+      "unidade_de_medida": "iniciativas",
+      "denominador": null
+    },
+    {
+      "claim": "A busca digital feita pela autora, somada aos dois escritórios já citados no trabalho, totalizou 42 empreendimentos de arquitetura e engenharia popular identificados.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0063",
+      "pagina": 26,
+      "valor": "42",
+      "variavel": "empreendimentos de arquitetura e engenharia popular identificados",
+      "unidade_de_medida": "empreendimentos",
+      "denominador": null
+    },
+    {
+      "claim": "O Workshop de Campo Grande capacitou 46 arquitetos para realizar projetos, com visita e elaboração real de projetos em casos selecionados da Comunidade Indígena Novo Dia.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0074",
+      "pagina": 31,
+      "valor": "46",
+      "variavel": "arquitetos capacitados no workshop de Campo Grande",
+      "unidade_de_medida": "arquitetos",
+      "denominador": null
+    },
+    {
+      "claim": "De acordo com as entrevistas, a média de projetos de um escritório popular está entre 3 a 4 projetos mensais.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0084",
+      "pagina": 40,
+      "valor": "3 a 4",
+      "variavel": "projetos desenvolvidos por mês por escritório popular",
+      "unidade_de_medida": "projetos/mês",
+      "denominador": null
+    },
+    {
+      "claim": "44% dos entrevistados apontaram a indicação de terceiros (boca a boca) como a maneira mais eficiente de divulgar o escritório.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0085",
+      "pagina": 41,
+      "valor": "44%",
+      "variavel": "entrevistados que apontam a indicação de terceiros como mais eficiente",
+      "unidade_de_medida": "%",
+      "denominador": "entrevistados"
+    },
+    {
+      "claim": "Para 67% dos profissionais entrevistados, manter a estabilidade financeira é o maior desafio de quem empreende em escritório popular.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0085",
+      "pagina": 41,
+      "valor": "67%",
+      "variavel": "entrevistados que apontam a estabilidade financeira como maior desafio",
+      "unidade_de_medida": "%",
+      "denominador": "profissionais entrevistados"
+    },
+    {
+      "claim": "54% dos empreendedores entrevistados consideram a capacidade de pagamento do cliente a maior dificuldade desse perfil de público.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0086",
+      "pagina": 42,
+      "valor": "54%",
+      "variavel": "empreendedores que apontam a capacidade de pagamento do cliente como maior dificuldade",
+      "unidade_de_medida": "%",
+      "denominador": "empreendedores entrevistados"
+    },
+    {
+      "claim": "80% dos empreendedores entrevistados atuam em parceria com o Instituto Nova Vivenda.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0089",
+      "pagina": 44,
+      "valor": "80%",
+      "variavel": "empreendedores parceiros do Instituto Nova Vivenda",
+      "unidade_de_medida": "%",
+      "denominador": "empreendedores entrevistados"
+    },
+    {
+      "claim": "Entre os parceiros do Nova Vivenda, a taxa administrativa cobrada gira em média 25% do valor da obra, e cobre custos do escritório, do profissional e lucro.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0089",
+      "pagina": 44,
+      "valor": "25%",
+      "variavel": "taxa administrativa média sobre o valor da obra",
+      "unidade_de_medida": "%",
+      "denominador": "valor da obra"
+    },
+    {
+      "claim": "Os empreendedores sociais entrevistados oferecem parcelamento de até 30 vezes no boleto bancário como forma de pagamento dos serviços.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0092",
+      "pagina": 45,
+      "valor": "30",
+      "variavel": "parcelas máximas no boleto bancário",
+      "unidade_de_medida": "parcelas",
+      "denominador": null
+    },
+    {
+      "claim": "44% dos escritórios entrevistados não têm clientes inadimplentes.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0093",
+      "pagina": 45,
+      "valor": "44%",
+      "variavel": "escritórios sem clientes inadimplentes",
+      "unidade_de_medida": "%",
+      "denominador": "escritórios entrevistados"
+    },
+    {
+      "claim": "Entre os escritórios que têm inadimplentes (56%), os calotes ficaram restritos a uma média baixa de 5%.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0093",
+      "pagina": 45,
+      "valor": "5%",
+      "variavel": "média de inadimplência entre os escritórios que a registram",
+      "unidade_de_medida": "%",
+      "denominador": "clientes dos escritórios com inadimplência"
+    },
+    {
+      "claim": "100% dos profissionais entrevistados incluem seus clientes ou beneficiários durante as etapas de projeto e de execução de obra (metodologia participativa).",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0099",
+      "pagina": 47,
+      "valor": "100%",
+      "variavel": "profissionais que incluem clientes na metodologia participativa",
+      "unidade_de_medida": "%",
+      "denominador": "entrevistados da pesquisa"
+    }
+  ],
+  "achados_qualitativos": [
+    {
+      "claim": "Os profissionais que atendem baixa renda não se reconhecem como praticantes de ATHIS e usam majoritariamente o termo 'arquitetura/engenharia popular' para nomear seus serviços.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0002",
+      "pagina": 4
+    },
+    {
+      "claim": "A Lei federal 11.888/2008 (ATHIS) atende famílias com renda de até três salários mínimos, mas, quatorze anos depois de sua vigência, seguia pouco explorada, com atraso na aplicação.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0007",
+      "pagina": 9
+    },
+    {
+      "claim": "Leis municipais de Vitória/ES, Porto Alegre/RS, Florianópolis/SC e Jundiaí/SP ampliam a faixa de atendimento para famílias com até cinco salários mínimos, incluindo a classe C, e não apenas a classe D prevista na lei federal.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0008",
+      "pagina": 10
+    },
+    {
+      "claim": "A ATHIS resultou da luta da própria categoria: o Programa de Assistência Técnica à Moradia Econômica (ATME), criado em 1976 em Porto Alegre pelo sindicato dos arquitetos com o CREA, foi essencial para o projeto de lei nacional.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0009",
+      "pagina": 10
+    },
+    {
+      "claim": "Até 2020 todos os guias e manuais sobre ATHIS direcionavam o conteúdo à prática por meio de políticas públicas, sem abranger o trabalho de profissionais autônomos e do setor privado.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0044",
+      "pagina": 22
+    },
+    {
+      "claim": "O guia de ATHIS lançado pelo CAU/SC em 2020 tinha escopo amplo (setor público e privado, academia, movimentos sociais, população e poder público) e, por isso, abordagem genérica, carecendo das informações básicas de que um empreendedor precisa.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0045",
+      "pagina": 22
+    },
+    {
+      "claim": "A cartilha do CAU/DF de 2020 ('Escritórios Populares de Arquitetura – Organizar, Empreender e Inovar') trouxe modelos de negócio para profissionais que querem atender baixa renda, mas ainda faltavam informações sobre gerenciamento, organização financeira, metodologia de projeto, soluções construtivas e cobrança de honorários.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0054",
+      "pagina": 23
+    },
+    {
+      "claim": "As Oficinas ATHIS capacitaram e inseriram profissionais no campo, mas não resultaram em aumento das ações de ATHIS nas cidades onde ocorreram, e temas como gestão e administração não costumavam ser abordados.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0057",
+      "pagina": 24
+    },
+    {
+      "claim": "A meta inicial era elaborar o guia só com base na literatura e validá-lo com os escritórios; como os materiais de apoio se mostraram insuficientes, a pesquisa passou a depender de dados primários obtidos em entrevistas.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0061",
+      "pagina": 26
+    },
+    {
+      "claim": "Segundo a arquiteta Kézia Damazio, os profissionais não sabem como se aproximar desse público, como lidar com ele, como cobrar por um projeto para clientela de classe mais baixa nem como ter retorno financeiro.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0068",
+      "pagina": 29
+    },
+    {
+      "claim": "A população de baixa renda também não reconhece a necessidade do profissional de arquitetura ou engenharia e acredita que esse serviço 'não é para ela', o que a obra trata como segregação profissional por classe.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0070",
+      "pagina": 29
+    },
+    {
+      "claim": "Projetar para baixa renda exige soluções passivas de conforto (funcionais, sustentáveis, com eficiência energética), porque instalar ar-condicionado, como se faz nas classes altas, não está ao alcance dessas famílias; no evento do Banco do Povo ficou claro que havia crédito, mas faltavam profissionais para elaborar os projetos.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0073",
+      "pagina": 30
+    },
+    {
+      "claim": "O guia foi deliberadamente restrito às classes C e D urbanas; grupos rurais, indígenas, quilombolas e ribeirinhos ficaram fora porque exigem outras diretrizes e políticas públicas.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0095",
+      "pagina": 45
+    },
+    {
+      "claim": "Os escritórios usam metodologia participativa: o cliente é consultado sobre decisões de projeto, opina entre opções predefinidas ou participa do layout, e essa participação serve também para educá-lo sobre a finalidade das soluções técnicas.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0099",
+      "pagina": 47
+    },
+    {
+      "claim": "Os empreendedores entrevistados vinculam ATHIS à Lei, ao dever do Governo e às políticas públicas e por isso não se veem como parte dela — motivo pelo qual o guia adota o termo 'arquitetura/engenharia popular'.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0107",
+      "pagina": 51
+    },
+    {
+      "claim": "O produto entregue é a primeira versão de um guia (protótipo), que pode ser desatrelado da pesquisa e distribuído aos profissionais entrevistados para avaliação e feedback; os próprios entrevistados confirmaram a lacuna e a importância do material.",
+      "unidade_id": "nascimento-2022-assistencia-tecnica:u0108",
+      "pagina": 51
+    }
+  ],
+  "limites_declarados_pela_obra": [
+    "A obra declara que não buscou dados numéricos de maioria ou minoria: considerou todas as respostas igualmente importantes por se tratar de um nicho pouco conhecido (u0066, p.27).",
+    "A adesão dos escritórios à pesquisa foi apenas parcial, o que a autora registra explicitamente (u0107, p.51).",
+    "O guia é um protótipo, primeira versão, e pode receber novas informações e detalhes (u0108, p.51).",
+    "O recorte é restrito às classes C e D urbanas; grupos rurais, indígenas, quilombolas e ribeirinhos não são contemplados (u0095, p.45).",
+    "Do total de 60 empreendimentos do mapeamento do Instituto Vivenda, ao menos 18 não foram contatados pela pesquisa (u0063, p.26).",
+    "A sistematização cobre apenas as três primeiras fases do processo de elaboração de produto técnico (preconcepção, desenvolvimento e esboço); a materialização corresponde ao guia em si (u0059, u0067).",
+    "O título completo e a autoria constam do registro bibliográfico (BDTD/UFMS); a página de rosto extraída (u0000) traz apenas 'PROPOSIÇÃO DE GUIA PRÁTICO DE ASSISTÊNCIA TÉCNICA PRIVADA', sem o nome da autora."
+  ],
+  "claims_que_nao_podem_ser_feitos": [
+    "Não se pode afirmar que 82% da população brasileira constrói sem profissional como medição desta obra: o percentual é do CAU/BR (2015), citado de segunda mão, e a obra não o reconstrói nem o atualiza (u0017, p.13).",
+    "Não se pode dizer que existem 42 escritórios populares no Brasil: 42 é o número de empreendimentos que a autora conseguiu identificar em busca no Instagram e em sites, somados a dois contatos prévios; o mapeamento do Instituto Vivenda falava em 60, e a própria obra reconhece ao menos 18 não contatados (u0063, p.26).",
+    "Não se pode tratar os percentuais de 44%, 54%, 67%, 80% e 100% como retrato do setor: eles se referem apenas aos entrevistados que responderam a um questionário não probabilístico, e a autora afirma não ter buscado representatividade estatística (u0066, u0085, u0086, u0089, u0099).",
+    "Não se pode afirmar que escritórios populares operam com margem de lucro de 25%: o dado é a taxa administrativa média praticada entre parceiros do Instituto Nova Vivenda sobre o valor da obra, não a margem de lucro de todos os escritórios (u0089, p.44).",
+    "Não se pode dizer que 100% das moradias atendidas são insalubres: esse percentual aparece numa unidade que o motor de curadoria marcou como não medida, por falta de universo declarado, e o texto não diz de quantas moradias ou de quantos entrevistados se trata (u0097, p.46).",
+    "Não se pode usar o número de 22 municípios com lei de ATHIS como prova de implementação efetiva da assistência técnica: o dado do CAU/BR (2021) conta leis municipais existentes, não serviços prestados nem famílias atendidas (u0007, p.9).",
+    "Não se pode generalizar o guia para todo o Brasil nem para áreas rurais: o recorte é de classes C e D urbanas, e a própria obra exclui rural, indígena, quilombola e ribeirinho (u0095, p.45).",
+    "Não se pode afirmar que a ATHIS privada resolve o déficit habitacional: a obra trata do acesso a serviço de projeto e reforma de qualidade, não de produção de moradia nem de redução de déficit (u0017, u0106).",
+    "Não se pode citar esta obra como avaliação da Lei 11.888/2008 na esfera pública: o objeto é o atendimento privado, e a leitura sobre a lei é contextual, apoiada em literatura e em dados de terceiros (u0007, u0107)."
+  ],
+  "pertinencia": {
+    "escopo": "ATHIS",
+    "justificativa": "É uma dissertação de mestrado profissional inteiramente dedicada à ATHIS no setor privado: caracteriza os escritórios populares de arquitetura e engenharia, sua gestão, honorários, inadimplência e relação com clientes de baixa renda, e produz um guia de entrada nesse mercado. Entra no acervo como referência sobre a prática privada de assistência técnica e sobre o perfil dos profissionais que a exercem; é limítrofe em relação à ATHIS pública, porque não avalia a implementação da Lei 11.888/2008 por prefeituras ou estados, e sua base empírica é uma amostra pequena, não probabilística, de escritórios."
+  }
+}

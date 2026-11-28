@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Valida as fichas contra o lote do motor — o pai confere, não acredita no relato do filho.
+
+Por ficha, verifica:
+  1. JSON válido e campos obrigatórios presentes;
+  2. `obra` bate com o nome do arquivo;
+  3. **todo `unidade_id` existe no lote daquela obra** — citação órfã reprova;
+  4. **página da citação igual à página da unidade** — trocar de página reprova;
+  5. achado quantitativo só de unidade `ACEITA`, e `valor` presente no texto da unidade;
+  6. `claims_que_nao_podem_ser_feitos` não vazio (toda obra tem limite).
+
+Saída: `fichas/CONFERENCIA_FICHAS.json` e resumo no terminal.
+"""
+from __future__ import annotations
+import json
+from pathlib import Path
+
+BASE = Path("/Users/fabiotakwara/.hermes/cache/scratch/his-athis-r4-r1/obras")
+ENQ = BASE / "lote_motor_v2" / "enumeracao"
+FICHAS = BASE / "fichas"
+OBRIG = ["obra", "titulo", "autoria", "ano", "tipo", "tese", "objetivo", "metodo",
+         "achados_quantitativos", "achados_qualitativos", "claims_que_nao_podem_ser_feitos", "pertinencia"]
+
+
+def unidades_de(slug):
+    p = ENQ / f"{slug}.json"
+    if not p.exists():
+        return None
+    d = json.loads(p.read_text(encoding="utf-8"))
+    return {u["unidade_id"]: u for u in d["unidades"]}
+
+
+def main():
+    indice = {p.stem: unidades_de(p.stem) for p in ENQ.glob("*.json") if p.name != "INDICE.json"}
+    rel, problemas = [], []
+    for f in sorted(FICHAS.glob("*.json")):
+        if f.name.startswith(("CONFERENCIA", "MANIFESTO")):
+            continue
+        slug = f.stem
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            problemas.append(f"{f.name}: JSON inválido ({e})")
+            continue
+        falta = [c for c in OBRIG if c not in d]
+        if falta:
+            problemas.append(f"{f.name}: campos ausentes {falta}")
+        if d.get("obra") != slug:
+            problemas.append(f"{f.name}: campo obra = {d.get('obra')!r} não bate com o arquivo")
+        unis = indice.get(slug)
+        quant = d.get("achados_quantitativos") or []
+        qual = d.get("achados_qualitativos") or []
+        if not unis:
+            problemas.append(f"{f.name}: obra sem lote no motor")
+            continue
+        for tipo, lista in (("quantitativo", quant), ("qualitativo", qual)):
+            for i, a in enumerate(lista):
+                uid = a.get("unidade_id")
+                u = unis.get(uid)
+                if not u:
+                    problemas.append(f"{f.name}: achado {tipo} {i} cita {uid} inexistente no lote")
+                    continue
+                if str(a.get("pagina")) != str(u.get("pagina")):
+                    problemas.append(f"{f.name}: achado {tipo} {i} página {a.get('pagina')} ≠ unidade p.{u.get('pagina')}")
+                if tipo == "quantitativo":
+                    if u.get("decisao") != "ACEITA":
+                        problemas.append(f"{f.name}: achado quantitativo {i} em unidade {u.get('decisao')}")
+                    val = str(a.get("valor") or "").strip()
+                    if not val:
+                        problemas.append(f"{f.name}: achado quantitativo {i} sem valor")
+                    elif val.replace(".", "").replace(",", ".") not in (u.get("texto_fonte") or "").replace(".", "").replace(",", "."):
+                        problemas.append(f"{f.name}: valor {val!r} não aparece no texto de {uid}")
+        if not (d.get("claims_que_nao_podem_ser_feitos") or []):
+            problemas.append(f"{f.name}: claims_que_nao_podem_ser_feitos vazio")
+        rel.append({"obra": slug, "quantitativos": len(quant), "qualitativos": len(qual),
+                    "citacoes": len(quant) + len(qual)})
+
+    cobertas = {r["obra"] for r in rel}
+    faltando = sorted(set(indice) - cobertas)
+    print(f"fichas válidas: {len(rel)} | obras sem ficha: {len(faltando)} | problemas: {len(problemas)}")
+    for p in problemas[:15]:
+        print("  !", p)
+    print("achados:", sum(r['quantitativos'] for r in rel), "quantitativos,",
+          sum(r['qualitativos'] for r in rel), "qualitativos,",
+          sum(r['citacoes'] for r in rel), "citações")
+    (FICHAS / "CONFERENCIA_FICHAS.json").write_text(json.dumps(
+        {"fichas": rel, "problemas": problemas, "sem_ficha": faltando}, ensure_ascii=False, indent=1),
+        encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
