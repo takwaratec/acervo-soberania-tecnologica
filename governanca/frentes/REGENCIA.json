@@ -7,7 +7,8 @@
   "scripts/**",
   "tests/**",
   ".github/**",
-  "governanca/**"
+  "governanca/**",
+  "_privado/custodia-backup-001/**"
  ],
  "nome_humano": "Regência — regras, gates e instrumentos do acervo",
  "aberta_por": "FABIO_SOBERANO",
@@ -18,5 +19,29 @@
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nao_e_map": true,
  "aviso": "escopo declarado só nos caminhos de regra e instrumento; qualquer caminho de conteúdo fica fora e reprova no A9",
- "nota_emenda": "2026-11-26: acrescenta governanca/** — a frente mantem a copia derivada de r4-claims que o proprio A9 le. Emenda no registro, nao na lista do workflow."
+ "nota_emenda": "2026-11-28: A11 escrita; escopo ganha _privado/custodia-backup-001/** (recibo), scripts/tests/.github (instrumento) e AGENTS_LOCAL.md.",
+ "historico_write_scope": [
+  {
+   "em": "2026-11-28T17:40:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "scripts/**",
+    "tests/**",
+    ".github/**",
+    "governanca/**"
+   ],
+   "escopo_novo": [
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "scripts/**",
+    "tests/**",
+    ".github/**",
+    "governanca/**",
+    "_privado/custodia-backup-001/**"
+   ],
+   "motivo": "A11 (custodia de binario): recibo de custodia vive em _privado/custodia-backup-001/ e o regente corrige instrumento (scripts/tests/.github). Escopo anterior nao alcancava nenhum dos tres."
+  }
+ ]
 }
