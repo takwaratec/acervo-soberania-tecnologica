@@ -74,6 +74,31 @@ def main():
             for u in json.loads(f.read_text(encoding="utf-8"))["unidades"]:
                 dec[u["decisao"]] = dec.get(u["decisao"], 0) + 1
     aceitas = dec.get("ACEITA", 0)
+    medidas_extras = 0
+    subcobertura = 0
+    import re as _re
+    for _f in (BASE / "lote_motor_v2" / "enumeracao").glob("*.json"):
+        if _f.name == "INDICE.json":
+            continue
+        for _u in json.loads(_f.read_text(encoding="utf-8"))["unidades"]:
+            if _u.get("decisao") != "ACEITA":
+                continue
+            medidas_extras += len(_u.get("outras_medidas") or [])
+            _vt = _u.get("valor_tipado") or {}
+            reg = {str(_vt.get("valor", "")).replace("%", "").strip()}
+            for _om in _u.get("outras_medidas") or []:
+                reg.add(str(_om.get("valor", "")).replace("%", "").strip())
+            for _e in _u.get("valores_excluidos") or []:
+                reg.add(str(_e.get("valor", "")).replace("%", "").strip())
+            _t = _u.get("texto_fonte") or ""
+            if any(_m.group(1) not in reg for _m in _re.finditer(r"(\d+(?:[.,]\d+)?)\s?%", _t)):
+                subcobertura += 1
+    medidas_total = aceitas + medidas_extras
+    _reg = json.loads((BASE / "MEDICAO_VALOR.json").read_text(encoding="utf-8"))
+    fila_valor = _reg["fila_valor"]["registros"]
+    anot_total = _reg["anotacoes"]["total"]
+    desfecho_aceitas = _reg["desfecho"]["aceitas"]
+    desfecho_descartes = _reg["desfecho"]["anotacoes_descartadas_com_motivo"]
     excluidas = dec.get("EXCLUIDA", 0)
     revisar = dec.get("REVISAR", 0)
     unidades = sum(dec.values())
@@ -153,14 +178,34 @@ def main():
          "Expressão de classificação sem fronteira de palavra: <em>moradias</em> continha <em>dia</em> e 55 contagens viraram grandeza; campos de topo congelados contradizendo a tipagem em 18.176 unidades; segunda medida da mesma unidade sumia.",
          "Recálculo com fronteira; sincronia dos campos nas 18.176 unidades; campo de segundas medidas, com base literal obrigatória."],
         ["R4", "FAIL · 3 achados",
-         "3.070 unidades aceitas diziam a variável e a unidade da medida sem dizer <strong>qual número</strong> era a medida; cobertura incompleta de unidades com várias medidas; três literais de base que não eram eco do PDF.",
-         "Gate passou a reprovar valor sem número literal; 743 preenchidos por número único, 1.014 recuperados da ficha, 1.189 por leitura dirigida; 9 literais recortados contra o PDF."],
+         "Unidades aceitas diziam a variável e a unidade da medida sem dizer <strong>qual número</strong> era a medida; cobertura incompleta de unidades com várias medidas; literais de base que não eram eco do PDF.",
+         "Gate passou a reprovar valor sem número literal; o que não exigia escolha foi preenchido, o resto virou leitura registrada (1.313 unidades); 9 literais recortados contra o PDF."],
     ]
     t_rodadas = tabela(["Rodada", "Veredito", "O que a auditoria derrubou", "O que foi corrigido"], rodadas)
 
+    # lacunas de aquisição: lidas do registro, não digitadas
+    lac_path = Path("/Users/fabiotakwara/Takwara/worktrees/acervo-soberania-tecnologica/his-athis-gaveta-r4/"
+                    "ops/command-center/task-results/HIS-ATHIS-GAVETA-R4-20261128/custodia/LACUNAS_AQUISICAO.md")
+    lacunas = []
+    motivo_atual = ""
+    for linha in lac_path.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"- \*\*(\d+)\*\* — (.+)", linha)
+        if m:
+            motivo_atual = m.group(2).strip()
+            continue
+        m2 = re.match(r"- (\d{4}) · (.+?) · `([^`]+)`", linha)
+        if m2:
+            # o registro de origem traz ênfase em markdown; HTML não converte `*título*`
+            titulo_limpo = m2.group(2).replace("*", "").replace("Ficha — ", "")
+            lacunas.append([m2.group(1), titulo_limpo.strip(), m2.group(3)])
+    assert len(lacunas) == 47, f"esperava 47 lacunas, li {len(lacunas)}"
+    t_lacunas = tabela(["Ano", "Obra localizada", "Identificador"],
+                       [[a, esc(b), f"<code>{esc(c)}</code>"] for a, b, c in lacunas])
+
     titulo = "Gaveta HIS/ATHIS — 50 obras lidas integralmente, duas mil e quinhentas citações conferidas"
-    sub = ("Cada afirmação desta peça sai de uma página identificada de uma obra custodiada. "
-           "O que não tem página não entrou — e o que entrou continua aberto a conferência.")
+    sub = ("As afirmações das fichas saem de uma página identificada de uma obra custodiada; "
+           "o que não tem página não entrou. As afirmações sobre método, gate e auditoria saem dos "
+           "registros de execução, indicados onde aparecem.")
 
     secoes = {}
     secoes["p-1"] = f"""
@@ -175,7 +220,8 @@ def main():
   <div class="kpis">
     <div class="kpi"><div class="n">{len(fichas)}</div><div class="l">obras custodiadas</div></div>
     <div class="kpi"><div class="n">{milhar(totais['paginas'])}</div><div class="l">páginas lidas</div></div>
-    <div class="kpi"><div class="n">{milhar(aceitas)}</div><div class="l">medidas aceitas no corpus</div></div>
+    <div class="kpi"><div class="n">{milhar(aceitas)}</div><div class="l">unidades com medida aceita</div></div>
+    <div class="kpi"><div class="n">{milhar(medidas_total)}</div><div class="l">medidas registradas (principal + adicionais)</div></div>
     <div class="kpi"><div class="n">{milhar(cit)}</div><div class="l">citações conferidas nas fichas</div></div>
     <div class="kpi"><div class="n">{problemas}</div><div class="l">citações reprovadas na conferência</div></div>
   </div>
@@ -221,7 +267,7 @@ def main():
 
   <div class="okbox"><strong>O resultado que a etapa 5 mede</strong>
   Das {milhar(unidades)} unidades, <strong>{milhar(aceitas)}</strong> são medidas aceitas com número, variável e unidade;
-  <strong>{excluidas:,}</strong> foram excluídas com motivo escrito; <strong>{milhar(revisar)}</strong> seguem em revisão —
+  <strong>{milhar(excluidas)}</strong> foram excluídas com motivo escrito; <strong>{milhar(revisar)}</strong> seguem em revisão —
   em geral prosa sem número, que não vira afirmação quantitativa.</div>
 """
 
@@ -263,9 +309,10 @@ def main():
   <h2 id="h-p-5"><span class="num">05</span>O que a auditoria externa mudou</h2>
   <p class="meta">quatro rodadas · auditor ≠ executor · cada rodada derrubou algo real</p>
 
-  <p>O corpus foi auditado quatro vezes por um agente independente, que não escreve: só aponta. Todas as quatro
-  voltaram com falha. Todas as falhas foram defeito de verdade — três delas no trabalho de quem construiu, uma
-  delas no próprio conserto.</p>
+  <p>O corpus foi auditado quatro vezes por um agente independente, que não escreve: só aponta. As quatro
+  rodadas voltaram com falha, e cada uma apontou defeito que existia — inclusive defeito introduzido pela
+  correção da rodada anterior. Duas das rodadas (a segunda e a quarta) trataram justamente disso: a correção
+  anterior não tinha chegado ao lote ou não cobria o que dizia cobrir.</p>
 
   {t_rodadas}
 
@@ -276,8 +323,14 @@ def main():
     contagem. Uma linha de código errada virou erro em 55 unidades de uma vez.</li>
     <li><strong>Campo congelado.</strong> Cada unidade tem o campo no topo e o campo dentro do objeto tipado. Um
     ficou parado na primeira passagem e passou a contradizer o outro em 18.176 unidades.</li>
-    <li><strong>Rótulo sem número.</strong> 3.070 unidades declaravam a variável e a unidade da medida sem dizer
-    qual número era a medida. O gate aprovava, porque conferia forma e não conteúdo.</li>
+    <li><strong>Rótulo sem número.</strong> A auditoria R4 apontou unidades aceitas que declaravam a variável e a
+    unidade da medida sem dizer qual número era a medida; o gate aprovava porque conferia forma, não conteúdo.
+    A correção preencheu o que não exigia escolha e mandou para leitura registrada as demais:
+    <strong>{milhar(fila_valor)}</strong> unidades em fila, <strong>{milhar(anot_total)}</strong> anotações
+    gravadas, das quais <strong>{milhar(desfecho_aceitas)}</strong> voltaram com número literal e
+    <strong>{milhar(desfecho_descartes)}</strong> foram descartadas com motivo. O registro está em
+    <code>peca/MEDICAO_VALOR.json</code>, e cada linha da fila e cada anotação existem como arquivo — não como
+    afirmação desta peça.</li>
     <li><strong>Arquivo que não foi gravado.</strong> Numa rodada de leitura, as tarefas devolveram "164 linhas"
     no resumo e 493 unidades ficaram sem arquivo. Quem mediu linha por linha viu; quem lesse o resumo não.</li>
   </ul>
@@ -294,11 +347,16 @@ def main():
   <p>Esta seção existe porque a peça que só apresenta o que tem esconde justamente o que o leitor precisa saber.</p>
 
   {tabela(["Pendência", "Número", "O que significa para o leitor"], [
-      ["Percentual conhecido e não registrado", "584 unidades", "O trecho tem porcentagem com base escrita que não foi registrada como medida nem como segunda medida. Não é erro de leitura: é subcobertura medida."],
+      ["Percentual no texto sem registro como medida", f"{milhar(subcobertura)} unidades", "O trecho contém porcentagem que não foi registrada nem como medida principal nem como segunda medida. O corpus não afirma que essa porcentagem tenha base escrita; afirma que ela não foi tratada."],
       ["Base literal que não ecoa a base declarada", f"{riscos} denominadores", "A frase que ancora o denominador existe no texto, mas não repete as palavras da base. O vínculo é de leitura, não de máquina."],
       ["Unidades em revisão", f"{milhar(revisar)}", "Prosa sem número ou número não identificado. Estão fora do corpus aceito e contadas aqui."],
-      ["Obras não obtidas", "47", "Com motivo registrado por fonte: 23 sem endereço localizável, 12 PDF servido apenas por script, 3 conexão recusada, 3 não encontradas, 2 acesso proibido, 2 arquivo de outra obra ou danificado, 1 bloqueio de provedor, 1 PDF sem camada de texto."],
+      ["Obras localizadas e não obtidas", "47 de 97", "Sem binário custodiado não há extração, então não há ficha. Os motivos vão por tipo e as obras vão nomeadas na tabela seguinte — bloqueio técnico não é ausência de obra."],
   ])}
+
+  <h3>As 47 obras localizadas sem PDF custodiado</h3>
+  <p>Publicar só a contagem de lacunas esconde o viés: quem lê precisa poder avaliar se as obras que faltam
+  mudariam o quadro. A lista é a do inventário de aquisição, com o identificador usado na fonte.</p>
+  {t_lacunas}
 
   <div class="danger"><strong>O que este corpus nunca vai provar</strong>
   Que os dados de terceiros citados pelas {len(fichas)} obras sejam verdadeiros; que as relações causais que elas
@@ -380,10 +438,10 @@ nav.tabs{{grid-template-columns:repeat(7,minmax(0,1fr))}}
   <h1>50 obras lidas integralmente,<br>com {milhar(cit)} citações conferidas</h1>
   <p class="sub">{esc(sub)}</p>
   <div class="chips">
-    <span class="chip chip--gold">ESTADO · EM REVISÃO DECLARADA</span>
+    <span class="chip chip--gold">GATE · REVISAR · READINESS NAO_READY</span>
     <span class="chip">{len(fichas)} obras</span>
     <span class="chip">{milhar(totais['paginas'])} páginas</span>
-    <span class="chip">{milhar(aceitas)} medidas aceitas</span>
+    <span class="chip">{milhar(aceitas)} unidades aceitas</span>
     <span class="chip">4 auditorias externas</span>
   </div>
 </header>
@@ -418,6 +476,12 @@ nav.tabs{{grid-template-columns:repeat(7,minmax(0,1fr))}}
     assert "/Users/" not in pagina
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(pagina, encoding="utf-8")
+    medicao = {"obras": len(fichas), "paginas": totais["paginas"], "unidades": unidades,
+               "aceitas": aceitas, "medidas_extras": medidas_extras, "medidas_total": medidas_total,
+               "excluidas": excluidas, "revisar": revisar, "citacoes": cit,
+               "quantitativos": quant, "qualitativos": qual, "problemas_fichas": problemas,
+               "riscos_ancora": riscos, "subcobertura_percentual": subcobertura}
+    (OUT.parent / "MEDICAO_PECA.json").write_text(json.dumps(medicao, ensure_ascii=False, indent=1), encoding="utf-8")
     print("peça:", OUT)
     print("abas:", len(abas), "| células:", pagina.count("<td "), "| bytes:", OUT.stat().st_size)
 

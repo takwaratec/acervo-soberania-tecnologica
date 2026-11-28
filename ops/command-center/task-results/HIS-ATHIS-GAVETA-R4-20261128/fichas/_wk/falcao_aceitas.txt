@@ -1,0 +1,1223 @@
+
+=== falcao-2020-assistencia-tecnica:u0018 p17 [CONTAGEM · municípios beneficiados · municípios]
+Nosso interesse em estudar o tema está presente desde a escolha pela graduação em arquitetura e urbanismo, por entender a assistência técnica para
+camadas populares como um 1 Que assegura às famílias de baixa renda (até 3 salários mínimos mensais), residentes em áreas urbanas ou rurais, o direito
+à assistência técnica pública e gratuita de arquitetos urbanistas e engenheiros civis para o projeto e a construção de habitação de interesse social
+para sua própria moradia, cuja verba para sua realização é composta por repasse de recursos federais aos municípios via termo de compromisso ou termo
+de repasse, onde o município tem o papel de fazer a conexão entre profissionais e usuários. Desde então, apenas 122 cidades em 16 estados e no
+Distrito Federal foram beneficiadas com repasses do governo federal. Ao todo, foram investidos R$ 27,9 milhões e o último contrato assinado para
+transferência de recursos foi em 2010. 2 Apesar do município de Rio das Ostras oficialmente fazer parte da mesorregião das Baixadas Litorâneas, o
+consideramos neste trabalho como pertencente à mesorregião do Norte Fluminense, devido à influência que a Região Norte Fluminense exerce no interior
+do Estado, principalmente pela importância nos aspectos políticos, sociais e econômicos do município de Campos dos Goytacazes para esta pesquisa. A
+escolha do município de Rio das Ostras se deve à tentativa de implantação da ATHIS no ano de 2019, quando a Lei, que havia sido inicialmente
+sancionada, foi revogada para análise pelo executivo e, após 90 dias da análise, foi considerada nula e arquivada. Considerando também que, no final
+do mesmo ano, a ATHIS apareceu como pauta levantada pela entidade de engenheiros e arquitetos campistas na renovação do Plano Diretor de Campos dos
+Goytacazes, além do município ser um polo educacional na região, inclusive na formação de arquitetos urbanistas, possuindo três graduações na área. 3
+Escolhemos usar a denominação “popular”/ “populares” e não “baixa renda”, como geralmente é escolhido pelos estudos (pela separação por renda ser a
+diferenciação do acesso às políticas habitacionais), por entender que não é apenas o caráter econômico que diferencia as pessoas, mas também demais
+aspectos culturais, os quais definem gostos e formas de apropriação dos espaços, cuja compreensão é relevante para a temática da pesquisa e para a
+atuação em arquitetura e urbanismo.
+
+=== falcao-2020-assistencia-tecnica:u0019 p18 [PERCENTUAL · população atendida por arquitetos · %]
+campo necessário para a qualidade das habitações, assim como é realizado para as demais camadas da população. Além de um setor de mercado promissor,
+visto que a prática profissional se concentra em apenas 15% da população, segundo pesquisa do Datafolha encomendada pelo Conselho de Arquitetura e
+Urbanismo (CAU/BR, 2015). Interesse esse que vem pautando nossa Ao ter ciência da ATHIS por volta do ano de 2015, ou seja, sete anos após sua
+promulgação, e após ter terminado a graduação, pensamos no primeiro momento, que seria o instrumento que faltava para instituir e estruturar a
+assistência técnica em arquitetura e urbanismo como um sistema público de assistência habitacional. Porém, no segundo momento, ao aprofundarmos as
+pesquisas sobre o tema, começamos a perceber que ela não estava em processo de franca implantação pelo país, como imaginávamos, e sim estava sendo
+defendida por alguns agentes (as entidades representativas dos profissionais da arquitetura, urbanismo e engenharia e setores do governo) e não
+incentivada por outros (setores do governo e agentes ligados aos programas de construção de conjuntos habitacionais). Dessa forma, a primeira ideia
+para uma dissertação de mestrado, era desenvolver uma proposta para o desenvolvimento de um sistema de arquitetura pública, tendo como exemplo o
+Sistema Único de Saúde (SUS) e a Defensoria Pública a partir da ATHIS. Contudo, ao ingressar no curso, entendemos que o fator tempo seria um
+impeditivo para tamanha empreitada; além disso, antes de propor uma política pública, era necessário entender os motivos pelos quais esse sistema
+ainda não tenha sido criado com a total implementação da ATHIS, e dessa forma ser campo reconhecido como possível para a prática profissional dos
+arquitetos urbanistas no mercado habitacional popular, entendimento este que por si só já se constitui como um tema de pesquisa e, consequentemente,
+Portanto esta dissertação justifica-se pela necessidade de analisar as disputas dentro do campo que se constituem em potencialidades e desafios para
+prática profissional dos arquitetos urbanistas no atendimento de demandas populares através da ATHIS, e que se relacionam com a formação profissional
+como um todo e seu posicionamento perante a sociedade. Esta análise é necessária também porque os trabalhos encontrados até o momento que tratam sobre
+a Lei e outras políticas habitacionais focam na necessidade de sua implantação para dirimir o déficit habitacional, relatar experiências profissionais
+isoladas sob essa ótica ou criticar a qualidade dos empreendimentos construídos através de outras políticas habitacionais, mas sem relacionar ou
+aprofundar a discussão sobre as disputas do campo profissional.
+
+=== falcao-2020-assistencia-tecnica:u0020 p19 []
+Para entender a sua promoção, é importante situar a ATHIS e a prática profissional em uma escala maior, no contexto social, econômico e político dos
+diferentes agentes/interesses envolvidos, ao disputar o acesso ao mercado e o apoio do Estado, em recursos (financeiros, leis ou políticas públicas)
+que não podem ser vistos de forma maniqueísta. Por sua vez, a solução da questão da habitação não limita ao déficit habitacional, pois resulta de
+aspectos centrais do sistema capitalista, como a propriedade privada dos meios de produção, o trabalho assalariado e a busca pela rentabilidade
+(ENGELS, 1984); por isso, possui o potencial conflitivo em termos econômico, político e ambiental, gerando impactos na composição das cidades e nas
+decisões políticas e econômicas da nação. E se mostra amplamente relacionada com outras dimensões da questão urbana, por exemplo, a mobilidade urbana.
+Não podemos deixar de destacar também o caráter da construção civil como multiplicador de riquezas (MAMANI, 1996), por gerar emprego e lucro não
+apenas de forma direta, mas impactando toda uma cadeia de produtos e serviços, além de seu impacto na promoção e acesso da terra com infraestrutura
+urbana e as conexões dos agentes do setor com os governos.
+
+=== falcao-2020-assistencia-tecnica:u0028 p22 []
+Se tomarmos os arquitetos e urbanistas como um grupo profissional que defende sua posição de mercado, que vela pela qualidade de formação e ação de
+seus profissionais, e pela visibilidade e valorização de sua atuação pública, é possível tomá-lo como uma classe no sentido weberiano (2000) e seu
+universo de atuação como um campo (Bourdieu, 1989). Weber (2000) define classe a partir da posse e interesse econômico das pessoas; classe é todo
+grupo de pessoas que se encontram na mesma situação de classe, ou seja, na mesma oportunidade típica de aquisição de bens, status social e destino
+pessoal, e a sua oportunidade de extensão e obtenção de rendas ou outras receitas. Nas divisões de classe feitas pelo autor, a mais próxima para
+definir os arquitetos urbanistas é a classe aquisitiva, que é aquela que não necessariamente possui bens, porém tem a possibilidade de ter,
+principalmente através da qualificação profissional, descrição usada para os profissionais liberais, na qual se estuda para “ser rico” ou para ser um
+trabalhador qualificado. É importante salientar que Weber (2000) também via a classe em três partes: a parte social (prestígio, status), o âmbito
+político (ter poder ou possibilidade de poder) e a dimensão econômica (que é o capital econômico propriamente dito);
+
+=== falcao-2020-assistencia-tecnica:u0035 p25 [PERCENTUAL · comissão sobre venda (reserva técnica) · %]
+assim, na busca de uma legitimação específica para a profissão, Julien Guadet10 o criou para a reformulação da escola na qual lecionava, que a partir
+de 1867 começou a expedir diplomas de arquitetura, gerando novos contornos para a profissão na França. Para Segnini Jr. (2002), a criação do código11
+é também uma tentativa de deixar mais formal o status de utilidade pública, que a sociedade de arquitetos franceses consegue em 1892. Entendemos isto
+como uma busca do reconhecimento do capital simbólico da profissão e seu domínio no campo da construção [...] destacando-se das outras atividades
+ligadas à construção material (ou seja, afastando-se das artes mecânicas, sobretudo a engenharia). Mas entendeu-se que os arquitetos não poderiam ser
+considerados como artistas apenas: tinha-se que esclarecer 9 Ação generalista essa que gera questionamentos sobre a sua correta aplicação,
+principalmente ao se observar a ação mais especializada de advogados e médicos, e até mesmo de alguns engenheiros civis, vista por seus defensores
+como uma forma de equilibrar de uma melhor maneira a concorrência profissional e a qualidade do serviço prestado. 10 “O arquiteto não se confunde com
+nenhum outro agente”, de acordo com Castilho (2014, p. 1), essa era a lição que o arquiteto racionalista francês Julien Guadet passava. Ele também foi
+professor, perito, inspetor geral de edifícios. Sua produção data do final do séc. XIX na França. 11 Essa ideia de lealdade ao cliente assegurada pelo
+mesmo ser o único pagante, é utilizada até hoje no Código de Ética e Disciplina do CAU (Lei nº 12.378/10), sendo um item polêmico ao proibir uma
+prática comum, o recebimento de 5 à 10% da venda efetuada pelo cliente, em lojas de materiais de construção, a chamada “reserva técnica” (RT). 12
+Apresentado pelo Guadet no Congresso Nacional de Bordeaux e aprovado pela Sociedade Central dos Arquitetos Franceses, a escrita do documento se
+preocupa em afirmar a configuração como profissão liberal e, por isso, o pagamento dos serviços deveria ser feito por honorários exclusivamente pagos
+pelo cliente. Para ele, assim o arquiteto teria a liberdade de projetar conforme as necessidades do cliente e de ser leal ao mesmo, não sendo
+influenciado por pagamentos de fornecedores, construtores ou empresários.
+
+=== falcao-2020-assistencia-tecnica:u0038 p26 [PERCENTUAL · comissão sobre venda (reserva técnica) · %]
+Entendemos assim que o reconhecimento, o papel social profissional desejado naquele momento era, através da ação liberal, utilizar seus conhecimentos
+para atender as necessidades exclusivas do cliente, aquelas, claro, que não se sobreponham ao bem comum. E que essa necessidade de distinção entre a
+ação liberal e empresarial já poderia sinalizar disputas no Além disso, Segnini Jr. (2002) aponta que arquitetura tinha uma função simbólica, que se
+constituía em, através dos recursos decorativos (de fachadas e interiores dos estilos clássicos), afirmar de forma concreta o poder dos clientes,
+sendo a Igreja e a aristocracia os primeiros clientes. Com a ascensão da burguesia, foi esta classe que buscava expor sua riqueza e cultura pela
+exibição de seu acesso às artes, incluindo a arquitetura. No Brasil a partir da década de 193014, essa necessidade de simbolismo, agora como
+simbolismo nacionalista, se apresentou nos períodos de governo de Getúlio Vargas (1930-1945 e 1951-1954) e Juscelino 13 Essa ideia de lealdade ao
+cliente assegurada pelo mesmo ser o único pagante é utilizada até hoje no Código de Ética e Disciplina do CAU (Lei nº 12.378/10), sendo um item
+polêmico ao proibir uma prática comum, o recebimento de 5 a 10% da venda efetuada pelo cliente em lojas de materiais de construção, a chamada “reserva
+técnica” (RT). 14 A escolha do estilo moderno é a sua característica buscar novas formas de viver e produzir, mais conectadas com os avanços
+tecnológicos; de alinhar a forma conceitual à estrutura, a beleza à função, por meio de uma arquitetura honesta, ou seja, que não esconde as
+estruturas e a relação interior X exterior como os estilos clássicos e ecléticos faziam. Outro ponto importante do estilo moderno foi sua preocupação
+com o planejamento urbano e a questão social, pensando na cidade a partir de suas funções (habitar, trabalhar, lazer e circular). Porém, apesar de ter
+momentos de se pensar no uso da técnica para melhorar as condições sociais das cidades, os resultados foram de excesso de racionalismo, ocasionando
+setorização dessas funções e afastamento dos mais pobres das áreas “melhor planejadas”. O estabelecimento da mesma como a linguagem arquitetônica
+nacional foi através de disputas entre os defensores do modernismo (estilo internacional principalmente divulgado pelo arquiteto francosuíço Le
+Corbusier, mas adaptado às características brasileiras) com os defensores do estilo neocolonial (DEDECCA, 2018; LINARDI, 2017; NOVO, 2018).
+
+=== falcao-2020-assistencia-tecnica:u0051 p30 [CONTAGEM · profissionais do escritório · profissionais]
+(ACHDAYLE, 2020). Para o Achdayle (2020), esse objetivo do Pritzker faz com que ele seja dado aos profissionais e não aos escritórios onde eles atuam.
+O que gera o questionamento de como medir que tais características são realmente originadas de apenas um profissional e não de um trabalho projetual
+em equipe; apesar de em algumas edições o Prêmio ter sido dado para mais de um profissional, quando o mesmo tinha sócios - mostrando como o Prêmio
+legitima essa relação de trabalho entre os arquitetos chefes e os arquitetos subordinados e sua 16 Como principais agentes dominantes, temos Daniel
+Burnham, tido como um importante planejador urbano do movimento City Beautiful nos Estados Unidos e empresário intelectual, “que reservou para si a
+face capitalista” (COUTO, 1999, p. 163) pela função de administrador que exercia sobre as atividades de concepção (o chefe técnico do escritório) e o
+desenvolvimento (os demais empregados), proletarizando o intelectual clássico (COUTO, 2018). Todavia, Couto (2018) destaca o arquiteto e urbanista Le
+Corbusier, que, a partir da sua contribuição, aprimorou a proletarização do trabalho de sua classe profissional, pois ele adaptou o processo de
+trabalho ao produto final, ou seja, o trabalho de seus arquitetos urbanistas subordinados tinha etapas e tempo de execução previsíveis, monitoradas
+por ele, que intervinha em momentos onde a previsão não era possível. Outro exemplo utilizado pela autora, agora para os tempos atuais, na cidade
+global, é a arquiteta Zaha Hadid, que em seu “site Zaha Hadid Architects declarou em 2016 uma composição que integrava 400 profissionais, quatro
+diretores, dois diretores associados” (COUTO, 2018, p. 85). 17 De acordo com Silveira e Moura (2016, p. 106), “Sua importância está em servir como
+indicador dos pensamentos e decisões de inspiração e de projetação no campo da arquitetura e urbanismo, em nível internacional.”. Ele foi criado em
+1979 pela família Pritzker de Chicago, dona de uma empresa hoteleira e financiada e da fundação que o realiza, a The Hyatt Foundation. O prêmio em si
+consiste em US $ 100.000 (EUA) e um medalhão de bronze, dado em uma cerimônia realizada em um local arquitetonicamente significativo em todo o mundo.
+Até 2020, o Prêmio conta com quarenta e duas edições anuais ininterruptas, nas quais foram premiados arquitetos e arquitetas de 22 nacionalidades
+diferentes, sendo metade dos profissionais da Europa e a segunda metade da América, Ásia e Oceania, não tendo nenhum representante da África. Dos
+profissionais premiados, apenas cinco mulheres conseguiram entrar nessa lista, sendo elas a iraquiana-britânica Zaha Hadid (2004), a japonesa Kazuyo
+Sejima (2010, junto com Ryue Nishizawa), a espanhola Carme Pigem (2017, juntamente com Ramón Vilalta e Rafael Aranda) e as irlandesas Yvonne Farrell e
+Shelley McNamara (2020).
+
+=== falcao-2020-assistencia-tecnica:u0055 p31 [CONTAGEM · pessoas evacuadas por terremoto · pessoas]
+18 O prêmio é definido da seguinte forma: o diretor executivo solicita indicações de últimos premiados, arquitetos, acadêmicos, críticos, políticos e
+profissionais envolvidos em empreendimentos culturais, com experiência e interesse no campo da arquitetura. Além disso, qualquer arquiteto licenciado
+pode apresentar uma candidatura ao diretor executivo para apreciação pelo júri para o Prêmio Pritzker de Arquitetura, sendo divulgada a lista de
+indicados a cada mês de novembro, com o resultado da premiação no início do ano subsequente. (CLAYR; MOURA, 2016, p. 107). 19 No período de 2008 até
+2009, foram premiados profissionais europeus, momento em que a Europa estava passando pela maior crise em 80 anos. Já nos anos de 2012, 2013 e 2014,
+os profissionais asiáticos foram premiados consecutivamente, momento em que a Ásia começou a investir no desenvolvimento econômico sustentável interno
+e que ocorreu o Acidente Nuclear em Fukushima, no Japão, em 2011, quando foram atingidos por um tsunami ocasionado por um terremoto de 9,0 de
+magnitude na escala Richter, causando a evacuação de 300 mil pessoas e 15 mil mortes. Em 2016, este cenário novamente aconteceu na premiação de
+Alejandro Aravena, na qual foi a primeira vez que o Chile teve um premiado. Nessa época, o país também estava vivendo um cenário de crise pós-
+terremoto, nesse caso de magnitude 8,3 na escala Richter, que deixou 14 mil desabrigados. 20 Em Ciências Sociais, o conceito de ethos a partir de
+Weber significa caráter socialmente construído, mediante a institucionalização de uma ética (MAMANI, 2004).
+
+=== falcao-2020-assistencia-tecnica:u0058 p32 []
+A proletarização do trabalho agrava-se ainda mais com os efeitos das crises econômicas, pelo número cada vez maior de formados em relação ao número de
+vagas de trabalho ou clientes Com efeito, a partir da década de 1980 até grandes escritórios diminuíram o número de arquitetos e realizaram parcerias
+com profissionais recém-formados para atuarem em momentos de projetos maiores que o núcleo principal não conseguisse desenvolver, realizando trabalhos
+temporários, fragilizando a estabilidade econômica dos profissionais (LINARDI, 2017). Tal cenário se repetiu durante a crise de 2008, mais sentida
+pelo setor a partir de 2014.
+
+=== falcao-2020-assistencia-tecnica:u0069 p34 [CONTAGEM · países e territórios membros da UIA · países]
+1.3 Entidades de classe: estrutura objetiva e subjetiva em diferentes escalas Para tratar sobre as entidades ou associações de classe dos arquitetos
+urbanistas, apresentamos nesta sessão aquelas que se relacionam de alguma forma com as disputas no campo da arquitetura e urbanismo brasileiros até
+chegarmos na escala local. Seguindo esse propósito, dividimos as entidades pela escala de agência, sendo ela internacional, nacional, estadual e
+local, com o objetivo de relatar suas origens, seus objetivos como porta-voz de seus Começando pelas instituições internacionais de arquitetura e
+urbanismo, temos três entidades: a União Internacional dos Arquitetos (UIA), a Federação Pan-Americana de Associações de Arquitetos (FPAA) e o
+Conselho Internacional dos Arquitetos de Língua A UIA foi fundada em Lausanne, Suíça, em 28 de junho de 1948, com o objetivo de ser a organização
+máxima da categoria ao unir os arquitetos do mundo através de uma federação de suas organizações nacionais. Inicialmente contava com 27 delegações e
+atualmente contabiliza 115 países e territórios em todo o mundo. Caracteriza-se como uma organização não governamental internacional, reconhecida pela
+Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO) como a única união arquitetônica operando em
+
+=== falcao-2020-assistencia-tecnica:u0070 p35 [CONTAGEM · seções nacionais da FPAA · seções]
+nível internacional (UIA, 2020). Sua atuação é pautada em ser uma plataforma para compartilhamento de conhecimento e colaborar para o avanço da
+arquitetura, tendo como bandeira o desenvolvimento sustentável, o que procura realizar através de seus congressos, fóruns trienais, competições
+internacionais de design, grupos de trabalho e comissões. Para se associar, a entidade federativa do país ou território faz a solicitação para se
+tornar membro e obter os benefícios: ganho de visibilidade internacional, ser representado no conselho da UIA, organizar um congresso mundial de
+arquitetos da UIA e participar de outras atividades da entidade. O vínculo do Brasil é através do Instituto de Arquitetos do Brasil (IAB), integrando
+a Região III - Os americanos, em conjunto com Bolívia, Canadá, Colômbia, Costa Rica, Cuba, Equador, Honduras, México, Antilhas Holandesas, Peru, Porto
+Rico, Trinidad e Tobago, EUA Já a FPAA começou suas atividades em 1920, na realização do primeiro Congresso Pan- Americano de Arquitetos, onde foi
+criado o Comitê Permanente dos Congressos Pan- Americanos. No VII Congresso, realizado em 1950, de fato a FPAA foi criada, com o objetivo de reunir
+formalmente arquitetos de todos os países americanos sem distinções raciais, religiosas ou políticas (FPAA, 2020). Sua composição se organiza em cinco
+regiões geográficas: Região Norte, Região da América Central, Região do Caribe, Região Andina e Região do Cone Sul, representadas em seu Comitê
+Executivo, contemplando no total 32 Seções Nacionais. Dessa forma, atua na promoção da cultura profissional e proteção do exercício profissional,
+através de eventos como o Congresso Pan-Americano de Arquitetos, publicações periódicas, relacionamento com as instituições de formação na área e de
+defesa profissional.
+
+=== falcao-2020-assistencia-tecnica:u0072 p35 [CONTAGEM · arquitetos de língua portuguesa · arquitetos]
+Finalizando a divisão internacional, o CIALP é a primeira organização que une os países e territórios de Língua Portuguesa. Ele começou em 1990, no
+Encontro de Arquitetos de Língua Portuguesa, em Portugal. Em seu primeiro encontro oficial, Iº Encontro CIALP (Lisboa), foi aprovado o seu primeiro
+Estatuto pelos delegados de Angola, Brasil, Cabo Verde, Guiné- Bissau, Moçambique, Portugal e São Tomé e Príncipe. Dessa forma, foi instituída a
+organização não-governamental de direito privado sem fins lucrativos, com sede em Lisboa (Portugal). O principal objetivo do CIALP é a cooperação e
+promoção da arquitetura nos países e territórios de língua portuguesa. Atualmente é entendida como uma plataforma para os 150.000 arquitetos de língua
+portuguesa, representando nove países e territórios, sendo cerca de 10% dos profissionais de arquitetura do mundo (CIALP, 2020). Ele se relaciona à
+UIA pela parceria
+
+=== falcao-2020-assistencia-tecnica:u0074 p36 [PERCENTUAL · população urbana · %]
+[...] dedica esforços a questões como o fortalecimento do conceito e da dimensão cultural do projeto, que é a estrutura da própria profissão, a defesa
+de políticas públicas que considerem a nova realidade urbana brasileira, com 85% da população nas cidades e um enorme passivo sócio-habitacional, e
+ainda a retomada da defesa do concurso de projeto para as obras públicas, como um fator de qualificação das cidades e de fortalecimento da cultura
+nacional. (IAB, 2020, p. 3)
+
+=== falcao-2020-assistencia-tecnica:u0076 p37 [CONTAGEM · duração da luta pela criação do CAU · anos]
+filiação no CAU/UF é obrigatória para os profissionais de cada estado, pois apenas a partir da mesma, vide inscrição e contribuição anual, os
+profissionais são considerados legalmente habilitados para o exercício profissional (além da formação em instituição reconhecida pelo Ministério da
+Educação - MEC). Através da emissão de documentos essenciais para a prática profissional (Registros de Responsabilidade Técnica, Acervo Profissional
+entre outros), o CAU tem acesso às informações sobre o exercício profissional. A instituição do CAU ocorreu após 50 anos de luta do IAB, entendida
+como “a conquista da ‘liberdade profissional’”(PACHECO, 2018, p. 57), ao desvincular a categoria do Conselho Federal de Engenharia e Agronomia
+(CONFEA), antigo Conselho Federal de Engenharia e Arquitetura. Segundo Pacheco (2018), além da atuação do IAB, o fato também se deve à reunificação
+das entidades nacionais dos Com um fortalecimento de retomada da autonomia da profissão representada por entidades associativas, volta-se aqui às
+questões que buscam reaver o propósito de estreitamento com os laços de relacionamentos com o Estado, ocorrido em um suposto período de hegemonia da
+arquitetura. Nesse contexto, está envolta uma série de eventos que remetem à conquista do espaço para a consolidação da arquitetura e urbanismo no
+país, sobretudo por meio das lutas enfrentadas pelo IAB e da instalação do CAU. (PACHECO, 2018, p. 57).
+
+=== falcao-2020-assistencia-tecnica:u0079 p38 [CONTAGEM · estados com sindicato filiado à FNA · estados]
+Trabalhadores em 1983. Seu objetivo é coordenar e proteger a categoria profissional nas relações de trabalho (direitos e atribuições) (FNA, 2020). Seu
+trabalho se pauta desde sua criação, no Encontro Nacional de Sindicatos de Arquitetos Urbanistas (ENSA) e, a partir do mesmo, articula suas ações e
+propostas de trabalho de cada ano. O FNA também participa do CEAU, da Associação Brasileira de Normas Técnicas (ABNT), da organização do Congresso
+Mundial de Arquitetos (UIA) e é filiada da Arquitetos sem fronteiras/Seattle (organização voluntária que tem o objetivo de colaborar em comunidades
+carentes, com projetos ecologicamente e culturalmente sensíveis às realidades locais). Inicialmente foi proposto ser uma entidade que congregasse
+autônomos e assalariados, porém, pela disparidade de interesses, já que os autônomos também são patrões, a ideia foi recusada (SOUZA, 2013).
+Atualmente, os sindicatos que compõem a FNA são de 20 dos 26 estados mais o Distrito Federal, tendo um sindicato presente em cada estado da região
+sudeste e os sindicatos que não possuem presidência se situam nas instalações da representação da FNA de seu estado.
+
+=== falcao-2020-assistencia-tecnica:u0080 p38 [PERCENTUAL · profissionais autônomos · %]
+Aprofundando na trajetória da criação dos sindicatos dos arquitetos urbanistas no Brasil, percebemos que ela ocorreu devido a três questões: primeiro,
+a questão política nacional, junto às manifestações de diversos movimentos sociais na segunda metade dos anos de 1960 contra a ditadura militar de
+acordo com o Sindicato de Arquitetos Urbanistas do Rio de Janeiro (SARJ, 2020); a segunda questão era que “a heterogeneidade23 da classe dos
+arquitetos suscitou debates em congressos, palestras e periódicos especializados” (SOUZA, 2013, p. 187) 24, sendo já indicada pelo IAB em 1979 “a
+divisão tripartite da categoria profissional: empresários, servidores públicos e funcionários em firmas construtoras (públicas ou privadas)” (SOUZA,
+23 Segundo o mais recente Censo dos Arquitetos e Urbanistas do Brasil, realizado em 2012 (CAU/BR, 2015), 34% dos profissionais eram autônomos, 20%
+eram donos de escritórios e empresas ligados a Arquitetura e Urbanismo, 38% eram assalariados e 8% possuíam outras fontes de renda. Ademais, os
+resultados mostram também que até aquele ano, os profissionais que obtinham as maiores rendas, (acima de 8 salários mínimos) atuavam como pessoa
+jurídica, sendo dono do próprio negócio ou sócio de empresas e prestando serviços de: Execução de Obras; Especialização em Engenharia de Segurança do
+Trabalho; Geoprocessamento e Correlatas; Ensino; Planejamento Urbano e Regional; Sistemas construtivos e estruturais; e Tecnologia e resistências dos
+materiais. 24 Os dados apresentados no Censo de 2012 nos indicam que apenas a divisão apontada por SOUZA (2013), não representa o campo profissional,
+já que falta nessa classificação a categoria dos autônomos, que não podem ser agrupados como empresários, já que os dados mostram que eles tem menores
+ganhos (até 5 salários mínimos) e representavam 33,81% da categoria, atuando com projetos de arquitetura de interiores e paisagística, sendo os mais
+jovens (58% com menos de 40 anos, 40% entre 26 e 35 anos), principalmente as mulheres (os homens eram maioria apenas na faixa acima de 61 anos, sendo
+71%). Dessa forma, além dos menores ganhos, provavelmente frequentam diferentes setores da sociedade, não tendo assim, as mesmas oportunidades e
+acesso aos agentes dominantes que os de obtinham maiores rendas. Contudo, para nos aprofundarmos na discussão sobre a heterogeneidade atual na
+profissão, precisamos dos dados do novo Censo, pelas mudanças ocorridas nos âmbitos econômico, político e social no país, além dos dados sobre a
+divisão de renda dos profissionais que prestam os mesmos serviços, por região, gênero, cor e demais características relevantes para a questão.
+
+=== falcao-2020-assistencia-tecnica:u0086 p40 [CONTAGEM · empresas fundadoras da AsBEA · empresas]
+A AsBEA foi criada no início dos anos de 1970, sendo composta pelos profissionais que já se organizavam em empresas (menos de 20 na época, sendo a
+maioria sediados em São Paulo e Rio de Janeiro) para atuarem no mercado. Por meio de grupos de trabalho, seminários, conferências e encontros
+sociais/profissionais, atua em prol dos interesses de seus associados.
+
+=== falcao-2020-assistencia-tecnica:u0088 p40 []
+[...] na implantação e consolidação de uma política nacional para o estabelecimento de perfis e padrões que assegurem a qualificação do profissional
+arquiteto e urbanista a altura dos desafios sociais, econômicos e políticos do Brasil, bem como das demandas resultantes da conjuntura internacional.
+(ABEA, 2020).
+
+=== falcao-2020-assistencia-tecnica:u0090 p41 []
+avaliação de curso, do exame nacional de desempenho de estudantes (ENADE), ARCU-SUL (Avaliação Regional dos Cursos de Graduação do Mercosul) e
+principalmente nas formulações, revisões e acompanhamentos das diretrizes curriculares junto ao CNE – Conselho Nacional de Educação. (ABEA, 2020).
+
+=== falcao-2020-assistencia-tecnica:u0091 p41 []
+Além de se relacionar com as entidades da categoria, que representam os interesses de mercado (ABAP, AsBEA, FENEA, FNA e IAB). E, atualmente, vem se
+aproximando das entidades e organizações internacionais que “tratam do ensino de arquitetura e urbanismo como a UNESCO, a Comissão de Educação da UIA
+(União Internacional dos Arquitetos), ACSA (Association of Collegiate Schools of Architecture – USA & Canadá), EAAE (European Association for
+Architectural Education)” (ABEA, 2020). Outras formas de ação são os cursos, publicações, concursos e eventos que promove, dentre os quais os
+principais são: COSU – Reuniões do Conselho Superior da ABEA, com periodicidade anual ou semestral; ENSEA – Encontro Nacional sobre Ensino de
+Arquitetura e Urbanismo, com periodicidade anual;
+
+=== falcao-2020-assistencia-tecnica:u0092 p41 [CONTAGEM · estudantes de graduação congregados pela FeNEA · estudantes]
+CONABEA – Congresso Nacional da ABEA, instância de deliberação máxima da entidade com Continuando na categoria de ensino, os estudantes da área também
+possuem um porta- voz próprio desde 1932, a FeNEA, uma entidade pública sem fins lucrativos, “sem filiação partidária, livre e independente de órgãos
+públicos e privados, que hoje congrega mais de 80.000 estudantes de graduação em Arquitetura e Urbanismo, de mais de 305 instituições de ensino
+superior, e os representa perante órgãos governamentais e entidades de área” (FeNEA, 2020). Seu objetivo é representar os interesses dos estudantes da
+área, tanto nas questões de qualidade do ensino, como a sua participação na sociedade. Atua na forma de projetos (caravanas, concursos, escritórios
+modelo de arquitetura), seminários (SeNEMAU e SERES), informativos e publicações. Para que o centro acadêmico de uma instituição faça parte da FeNEA,
+a mesma deve pagar uma anuidade calculada a partir do seu número de alunos. O Seminário Nacional de Escritórios Modelo de Arquitetura e Urbanismo
+(SeNEMAU) é onde alunos e professores desenvolvem diversas atividades de ensino (apresentação dos trabalhos dos escritórios modelos, oficinas
+práticas, palestras, mesas redondas, vivência e intervenção em espaços da cidade). Sua primeira edição foi em 1997 e a mais recente, em 2015. Já o
+SERES, Seminário Regional de Ensino, tem a temática mais ampla sobre o ensino, acontecendo todos os anos nas 6 regionais que compõem a FeNEA (Centro,
+Nordeste, Norte, Leste, São Paulo e Sul). O estado do Rio de Janeiro faz parte da regional Leste junto com Espírito Santo e Minas Gerais (com exceção
+do Triângulo Mineiro), sendo ao todo 54 escolas representadas através de seus Centros e Diretórios Acadêmicos. As regionais também promovem eventos
+(EREA -
+
+=== falcao-2020-assistencia-tecnica:u0098 p43 []
+Dessa forma, é apresenta conforme os preceitos estratégicos de gestão de empresas, Missão - Congregar associados e promover capacitação e valorização
+profissional, zelando pela fiel observância de preceitos urbanísticos e técnicos, preservando a ética e o respeito profissional. VISÃO - Ter distinção
+e respeito da sociedade, colaborando com os poderes públicos e entidades privadas para solução dos problemas técnicos ligados à engenharia,
+arquitetura e urbanismo. VALORES - Integração e cooperação: o ponto de partida. Ética e respeito: referência de conduta. Participação e
+representatividade: o nosso compromisso. Posicionamento e atitude: comportamento coletivo. Qualificação tecnológica: atualização contínua. (AERO,
+2020).
+
+=== falcao-2020-assistencia-tecnica:u0100 p44 [CONTAGEM · prazo de análise do executivo municipal · dias]
+Município, em conjunto com o CAU e a prefeitura, aberto para profissionais da área e população. O objetivo do evento foi divulgar a lei da ATHIS para
+gerar interesse na sua implantação no município, explicando a sua aplicação nos quesitos: processo de regularização fundiária; processos de melhorias
+habitacionais e em processos de produção habitacional de novas unidades. Após esse evento, foi iniciado o processo de implantação da assistência
+técnica social no Município de Rio das Ostras, com divulgação no site do CAU, porém, segundo Almir Correia, presidente da Aero (2019), o mesmo “não
+avançou e a Lei que havia sido inicialmente sancionada, foi revogada para análise pelo executivo e após 90 dias da análise, foi considerada nula e
+arquivada”. Da mesma forma que na entidade anterior, mais informações dessa atuação em prol da ATHIS, apenas puderam ser acessadas através da
+entrevista do terceiro capítulo.
+
+=== falcao-2020-assistencia-tecnica:u0111 p49 [CONTAGEM · assinaturas em emendas populares · assinaturas]
+Chamada pelo presidente da Câmara na época, Ulysses Guimarães, de Constituição Cidadã, pelos avanços na área de direitos sociais e políticos das
+minorias (em volume de capital simbólico e não de volume de pessoas) e cidadãos em geral, a nova Constituição deu maior liberdade de atuação para os
+Estados e Municípios. Para a realização da nova Carta Magna, houve acesso da população em seu processo através da aceitação de emendas populares.
+Dentre as dezenas de emendas apresentadas com um total de 12 milhões de assinaturas, estava a emenda popular da reforma urbana proposta pelo MNRU à
+Comissão de Sistematização da Assembleia, com 31 mil assinaturas, que “desencadeou uma forte disputa com os setores Outro ponto importante da Carta
+Magna para este trabalho é a inclusão do direito à moradia, que estava implicitamente incluído entre os direitos fundamentais31 na redação original e
+teve sua inclusão de forma expressa através da edição da Emenda Constitucional nº 2632, de 14 de fevereiro de 2000 (DORNELLES; JÚNIOR, 2015). Nesse
+momento ocorreram manifestações de movimentos pró moradia e reforma urbana nacionais e internacionais, integradas por profissionais do planejamento
+urbano, incluindo arquitetos urbanistas e 30 No governo de José Sarney (1985-1990), vice-presidente que assumiu o poder com a morte do candidato
+eleito pela eleição indireta, Tancredo Neves, em 21 de abril de 1985. Sarney não tinha o apoio popular por anteriormente ser ligado ao ARENA, partido
+autoritário durante a ditadura; seus maiores desafios foram recuperar a economia, já que a inflação estava em 200% e dar continuidade ao processo de
+redemocratização. Nesse sentido, convocou uma nova constituinte, a qual publicou a Constituição de 1988 (MOTA; BRAICK, 2002). 31 A expressão “direitos
+humanos” é usada no sentido de direitos garantidos na esfera internacional, através dos documentos que são acordados por diversos países e tendo assim
+ação internacional. Enquanto os “direitos fundamentais” são os direitos garantidos pela Constituição de cada Estado. Como o direito à moradia é
+reconhecido e protegido nas esferas nacional e internacional, ele é ao mesmo tempo direito humano e direito fundamental. (DORNELLES; JÚNIOR, 2015). 32
+Essa Emenda foi realizada em Brasília, durante o primeiro mandato do governo de Fernando Henrique Cardoso (1994-2002) e com a assinatura composta pelo
+então Deputado Michel Temer e Presidente Mesa da Câmara dos Deputados, Deputados Heráclito Fortes, Severino Cavalcanti, Ubiratan Aguiar, Nelson Trad,
+Jaques Wagner, Efraim Morais, Senador e Presidente do Senado Antônio Carlos Magalhães, Senadores Eraldo Melo, Ademir Andrade, Ronaldo Cunha Lima,
+Senador Carlos Patrocínio, Nabor Júnior e Casildo Maldaner. (BRASIL, 2000).
+
+=== falcao-2020-assistencia-tecnica:u0126 p54 [PERCENTUAL · orçamento do CAU destinado à ATHIS · %]
+6º e 7º, na indicação dos fundos financeiros para financiamento dos serviços técnicos, através de recursos de fundos federais voltados à habitação de
+interesse social, o Sistema Nacional de Habitação de Interesse Social - SNHIS, e o Fundo Nacional de Habitação de Interesse Social – FNHIS. Também
+podem ser usada para esse financiamento a destinação dos orçamentos públicos e de recursos privados, como é o caso da destinação de 2% do orçamento do
+CAU para financiamento de ações em prol da ATHIS, incluindo honorários profissionais e estrutura de trabalho. Os municípios, a partir da implantação
+da Lei em instância municipal, poderiam obter esses recursos e realizar o seu papel como gestor ao coordenar recursos, técnicos e Os beneficiários são
+delimitados no segundo artigo pela faixa de renda, especificada por famílias que possuam renda mensal de até três salários mínimos, residentes tanto
+em áreas urbanas como rurais. Os técnicos delimitados para atuarem nessa questão também são definidos no Art 2º, sendo os profissionais das áreas de
+arquitetura, urbanismo e engenharia como os agentes indicados para atuarem nos serviços técnicos aos quais a Lei se destina, para o cumprimento de seu
+objetivo principal através de reforma, ampliação ou regularização fundiária da habitação. Estes podem ser profissionais ligados aos quadros do serviço
+público;
+
+=== falcao-2020-assistencia-tecnica:u0131 p55 [CONTAGEM · tempo desde a promulgação da Lei · anos]
+Após 12 anos de promulgação da Lei, segundo Duda e Furlan (2019), as universidades são, atualmente, as maiores produtoras de estudos e iniciativas em
+projetos habitacionais, dessa forma, “o público profissional que presta assessoria é normalmente composto por professores universitários, responsáveis
+por temas de informalidade e precariedade” (DURAN; FURLAN, 2019, p. 20); por isso, e para começar a compreender os impactos da ATHIS na formação
+profissional, na próxima sessão analisamos os trabalhos acadêmicos em nível de pós-graduação Para analisar o conhecimento e reconhecimento da ATHIS na
+academia, utilizamos os trabalhos que abordam como os agentes e questões se conjugam em prol da Lei ou não, através de pesquisa bibliográfica pública
+relacionada ao tema de pesquisa, com o objetivo de definir um panorama sobre o assunto e servir de suporte para as análises e tratamentos das
+informações e dados obtidos nas entrevistas. Dessa forma, utilizamos como ferramentas de buscas a Biblioteca Digital Brasileira de Teses e
+Dissertações (BDTD) e a plataforma “Periódicos “Habitação de Interesse Social”, “Lei 11.888” e “Assistência Técnica”. Além dos anais das duas edições
+mais recentes do Encontro Nacional da Associação Nacional de Pós-Graduação e
+
+=== falcao-2020-assistencia-tecnica:u0132 p56 [CONTAGEM · trabalhos encontrados na busca bibliográfica · trabalhos]
+Pesquisa em Planejamento Urbano e Regional (XVIII e XVIII ENANPUR, 2019), por sua importância em concentrar trabalhos da área de planejamento urbano,
+incluindo trabalhos de pesquisadores da área da arquitetura e urbanismo. Como resultado, foram encontrados 17 trabalhos, sendo eles seis artigos
+científicos e onze dissertações de mestrado, não sendo encontrada nenhuma tese de doutorado sobre o tema, apenas um artigo científico de uma Analisar
+o estado da arte da pesquisa científica sobre ATHIS, analisando as pesquisas publicadas nos eventos Urbfavelas e ENANPUR de 2016 e 2017.
+
+=== falcao-2020-assistencia-tecnica:u0154 p58 [CONTAGEM · trabalhos posteriores à promulgação da Lei · trabalhos]
+De acordo com o quadro 3, dos 17 trabalhos analisados, 15 foram desenvolvidos após a promulgação da Lei da ATHIS (2008), sendo 2019 o ano com maior
+número de trabalhos Quanto à regionalidade dos trabalhos encontrados, o gráfico 1 mostra que das 27 unidades federativas do país, encontramos
+trabalhos referentes a apenas nove delas, sendo a maior parte nas regiões sudeste com 11 trabalhos, nordeste com três trabalhos, sul com dois
+trabalhos e centro oeste com um trabalho, não sendo encontrado nenhum da região norte. E da região sudeste, o Estado com mais trabalhos encontrados
+foi Minas Gerais, com trabalhos nas
+
+=== falcao-2020-assistencia-tecnica:u0156 p59 [CONTAGEM · trabalhos em instituições públicas · trabalhos]
+Quanto aos cursos de pós-graduação que formaram os pesquisadores dos trabalhos analisados, três são privadas e 14 são públicas, sendo das públicas, 13
+universidades federais e uma estadual. Quanto às áreas dos cursos (gráfico 3), a maior parte (nove trabalhos), é de pesquisadores das pós-graduações
+em arquitetura e urbanismo e, em segundo lugar (três trabalhos), das pós-graduações em engenharia, tendo (dois trabalhos) em cursos mistos das duas
+primeiras áreas, provavelmente devido ao impacto maior da Lei nessas atuações práticas profissionais. Posteriormente, aparecem os trabalhos dos cursos
+em planejamento urbano (dois
+
+=== falcao-2020-assistencia-tecnica:u0158 p61 [CONTAGEM · trabalhos que analisaram a prática profissional · trabalhos]
+Outros: como parte de um grupo multidisciplinar, sem especificar vínculos empregatícios 17 1 Os desafios para a prática profissional foram tratados em
+sua maioria. A prática profissional também foi analisada em dois trabalhos e foi vista como oportunidade profissional, pela abertura de mais um leque
+de mercado para os profissionais da arquitetura, urbanismo e Em relação ao capital adquirido pelos profissionais em arquitetura, urbanismo e
+engenharia que atuam na questão, os trabalhos analisados apresentam que, em sua maioria, são práticas voluntárias e altruístas, dado que os
+profissionais não buscam o reconhecimento de autor desses projetos, atribuindo para isso um caráter positivo, não buscando visibilidade para aumentar
+seu capital simbólico. Analisamos que isto se deve primeiramente ao fato de que a maior parte das ações em ATHIS parte da academia, cujos técnicos
+formados são pagos pelos salários das instituições públicas e privadas e destinam parte do seu tempo de trabalho para atuarem na questão através de
+práticas de pesquisa e extensão, então não dependem dos possíveis honorários para sustento próprio. Outro motivo possível seria que a prática em
+
+=== falcao-2020-assistencia-tecnica:u0177 p65 [CONTAGEM · prefeituras com iniciativa em ATHIS · prefeituras]
+especulação imobiliária e à criação de conjuntos habitacionais (construtores e agentes imobiliários). Interesse político este que pode não incentivar
+o maior número de profissionais de arquitetura, urbanismo e engenharia nas vagas de concursos para servidores públicos, além dos cargos minimamente
+necessários para o controle do solo urbano e a captação de impostos territoriais. De acordo com Arruda (2019), o governo federal não disponibilizou os
+recursos para a ATHIS e destinou os mesmos para o PMCMV. Por sua vez, os governos municipais alegam falta de recursos para implementarem a Lei, sendo
+catalogadas menos de 50 das 5.570 prefeituras com alguma iniciativa no tema. Outro entrave dos agentes políticos é a ATHIS ser um programa de governo
+e não de Estado em nível nacional e, consequentemente, nos demais níveis governamentais, ocasionando a paralização das ações com as trocas de mandato
+político ou a mudança de servidores públicos atuantes nas ações (MORAES, 2012).
+
+=== falcao-2020-assistencia-tecnica:u0179 p65 []
+Tal como a sua importância em discutir a aplicação real das leis urbanísticas, não apenas para os interesses imobiliários ou de proteção do patrimônio
+natural e histórico, mas considerando também a qualidade habitacional e urbana para os locais onde as camadas populares mais se situam, onde a demanda
+é maior do que o número de profissionais dos quadros do setor público (LEITE, 2017). Esses desafios já apontam as oportunidades que vêm com a
+aplicação da ATHIS. Sobre o desafio de enfrentar as contradições da cidade real e as leis [...] os serviços de assistência técnica na área de
+engenharia e arquitetura podem ser um auxílio às políticas públicas de regularização fundiária e urbanização. Paralelamente, através dos estudos de
+caso analisados foi possível afirmar que a eficácia de um Programa de Engenharia e Arquitetura Pública também depende do auxílio e eficácia de outras
+políticas públicas, a fim de regularizar os terrenos, subsidiar as obras, oferecer material de construção. Estes fatores somados contribuem para que
+os projetos saiam do papel e sejam executados legalmente.
+
+=== falcao-2020-assistencia-tecnica:u0191 p68 [CONTAGEM · casos confirmados de COVID-19 · pessoas]
+Sobre os agentes e instituições que devem ser convocados para somar forças para a sua aplicação, temos os órgãos de justiça, pois, segundo Arruda
+(2019), tanto o Ministério Público como a Defensoria Pública não atuam exigindo a aplicação da ATHIS nas prefeituras, nem a A parceria dos órgãos
+governamentais na luta pela ATHIS nos mostrou que essas relações foram essenciais para a conquista que foi a promulgação da Lei, parceria essa que
+precisa ser recuperada para continuar esse processo. A participação popular é também necessária, na busca pelo seu direito à habitação de qualidade ao
+pressionar os agentes políticos para tomarem ações com esse objetivo. Por fim, também se faz necessária a colaboração das entidades de classe das
+demais profissões impactadas pela Lei, na realização de ações conjuntas Como a ocorrência da pandemia39 do novo corona vírus (COVID-19)40 e seu
+impacto nas discussões acerca do déficit habitacional qualitativo e por conseguinte, na luta pela ATHIS, foi reafirmada pelas entidades de classe dos
+arquitetos urbanistas, pois devido as dificuldades de manter o isolamento social, medida apontada pela Organização Mundial da Saúde (OMS), para conter
+a disseminação do vírus, logo que o isolamento social foi adotado, moradores de áreas periféricas, especialistas em temas urbanos e a mídia em geral
+começaram a questionar a impossibilidade de manter essa medida nas áreas de carência habitacional e urbana. A partir disso, alguns especialistas
+entendem essa conjuntura, como um momento de oportunidade, uma 39 O termo “pandemia” se refere à distribuição geográfica de uma doença e não à sua
+gravidade. A designação reconhece que, no momento, existem surtos de COVID-19 em vários países e regiões do mundo (OPAS BRASIL, 2020). Em 30 de
+janeiro de 2020 a OMS declarou a COVID-19 como uma Emergência de Saúde Pública de Importância Internacional e em 11 de março neste mesmo ano a
+declarou como pandemia (OPAS BRASIL, 2020). Até 1 de junho de 2020, foram confirmados no mundo 6.057.853 casos de COVID-19 e 371.166 mortes (OPAS
+BRASIL, 2020). No Brasil, até 31 de maio deste ano, foram confirmadas 526.447 pessoas com o vírus, tendo 29.937 mortes, 211.080 de casos recuperados e
+285.430 de pessoas contaminadas ainda em acompanhamento (BRASIL, 2020). 40 A COVID-19 é a doença infecciosa causada pelo novo corona vírus,
+identificado pela primeira vez em dezembro de 2019, em Wuhan, na China. A maioria das pessoas (cerca de 80%) se recupera da doença sem precisar de
+tratamento hospitalar. Uma em cada seis pessoas infectadas por COVID-19 fica gravemente doente e desenvolve dificuldade de respirar. As pessoas idosas
+e as que têm outras condições de saúde como pressão alta, problemas cardíacos e do pulmão, diabetes ou câncer, têm maior risco de ficarem gravemente
+doentes. Porém, qualquer pessoa pode apresentar sintomas graves de falta de capacidade respiratória, necessitando de maiores cuidados médicos e
+ocasionando o esgotamento da capacidade de atendimento hospitalar, devida ao número de leitos hospitalares serem proporcionalmente menores do que a
+projeção da população infectada (OPAS BRASIL, 2020).
+
+=== falcao-2020-assistencia-tecnica:u0194 p70 [PERCENTUAL · participação do 1% mais rico no PIB · %]
+representativas de arquitetos e urbanistas, pelas representações do CAU nos Estados de Santa Catarina, São Paulo, Ceará, Rio Grande do Sul e Distrito
+Federal (CAU/SC, 2020; CAU/SP, Na camada mais profunda dessa disputa, se apresenta o grande problema mundial, a concentração de renda, a qual o Brasil
+é vice-campeão mundial, já que 1% da camada mais rica da população concentra 28,3% do PIB, sendo o primeiro lugar ocupado pelo Catar, onde essa mesma
+camada concentra 29% do PIB (ONU, 2019). Este dado mostra não apenas a concentração de capital financeiro, porém com ele, o acesso à saúde, educação,
+habitação, segurança, mobilidade e lazer, pois as camadas que se apresentam como mais vulnerável à contaminação da doença é a popular, que não conta
+com condições de vida que possibilitam o isolamento social (PESSOA; TEIXEIRA, 2020). Condição essa caracterizada pela má qualidade das habitações e
+sítios urbanos que residem, as condições de lotação do transporte público e pela impossibilidade da maior parte destes realizar trabalho remoto. A
+pandemia deixou ainda mais clara a importância do trabalhador para a geração de riqueza, que não é proporcionalmente acessada pela população,
+ocasionando a sua vulnerabilidade econômica e social. E deixou mais evidente as pautas de crítica ao sistema capitalista, a retomada da pauta da renda
+básica, a evidência da luta pela manutenção, fortalecimento e importância do SUS para a saúde pública e a pauta dos problemas urbanos, dentre ele, a
+falta de qualidade nas moradias e a luta pela ATHIS. Dessa forma, o vírus que começou no país pelas camadas mais abastadas da população, já que essa é
+a que tem acesso à viagens internacionais podendo então entrar em contato com o vírus, em início do mês de maio, já mostrava o crescimento da
+disseminação nas camadas populares, principalmente a de zonas periféricas e mais carentes na cidade de São Paulo (PASTERNAK; D’OTTAVIANO; BARBON,
+2020), cuja migração da disseminação gerou comemoração de empresa de investimentos brasileira, ao constatar que os mais ricos passavam a correr menos
+risco (LIRIO; 2020). A pandemia também acentuou os questionamentos sobre a arquitetura residencial, na questão de sua falta de abrigo para atividades
+de trabalho, conexão com a natureza, falta de espaço para desenvolvimento infantil, principalmente nas habitações produzidas em série, aquelas
+voltadas para as faixas de renda menos abastadas, mostrando que em um momento onde a casa precisa concentrar todas essas atividades, elas se mostram
+ainda mais ineficientes do que em condições pré-pandemia (ARESTA; SALÍNGAROS, 2020). Com isso, a partir dos impactos verificados nos discursos das
+entidades profissionais em nível nacional e internacional, no próximo capítulo abordamos
+
+=== falcao-2020-assistencia-tecnica:u0196 p72 [CONTAGEM · carga horária mínima do curso · horas]
+A partir das ações do CAU nas demandas da categoria e em prol da ATHIS, supomos que ele é um agente central na formação profissional e no campo. Como
+mais um exemplo disso, temos o seu posicionamento contrário ao estabelecimento de graduações na área na modalidade de Educação à Distância (EaD). Além
+do CAU, a ABEA41 também não reconhece e não aceita registrar egressos de cursos dessa modalidade. Esse fato impacta o campo local, pois no
+desenvolvimento da pesquisa de campo, descobrimos através da busca no banco de dados do MEC que havia outros cursos de graduação em arquitetura e
+urbanismo próximos às duas cidades definidas como recorte de pesquisa, sendo encontrados nas cidades de Macaé (Norte Fluminense), Araruama, Arraial do
+Cabo, Cabo Frio e Rio das Ostras (ambas na Baixada Litorânea), de instituições com sede em outras cidades dentro e fora do Estado do Rio de Janeiro.
+Como em sua maioria42, os cursos são novos nessas cidades, não tendo formado turma e, ainda pelo posicionamento as entidades citadas, eles não podem
+atuar na área legalmente, portanto não consideramos a sua influência nas cidades definidas como objeto de estudo deste 3.1 As graduações em
+arquitetura e urbanismo no município de Campos dos Goytacazes O primeiro curso de arquitetura e urbanismo da cidade é o do UNIFLU, que iniciou suas
+atividades em 1º de janeiro de 2005, para absorver os candidatos interessados no curso, dos 41 O CAU decidiu essa recusa na 88ª Reunião Plenária do
+Conselho, realizada em Brasília no dia 29 de março. Considerou-se para essa decisão que a formação no campo da Arquitetura e Urbanismo está
+relacionado com a vivência em atividades práticas cotidianas em sala de aula, como aulas em ateliês e laboratórios, além de visitas a canteiros de
+obras, o que não pode ser feita na modalidade EaD. Além de questionar a qualidade da formação presencial, através da forma do conteúdo transmitido, o
+controle da realização das atividades realizadas pelos alunos e a precarização do trabalho dos docentes envolvidos e sucateamento das instituições de
+ensino já existentes. Outro ponto também é, que perante o MEC, o conteúdo que pode ser ofertado na modalidade EaD, de disciplinas complementares e não
+as profissionalizantes. Além da justificativa que os cursos foram abertos, sem uma avaliação prévia da existência de demanda ou não de profissionais
+formados nas regiões que foram implantados, dessa forma saturando mercados existentes e não contemplando demandas em áreas não atendidas (ABEA, 2017;
+CAU, 2017; CAU, 2019). 42 O único curso presencial encontrado nessas cidades foi o de Macaé, autorizado em janeiro de 2018, da Universidade Estácio de
+Sá (UNESA). Segundo dados do MEC (2020), o curso começou suas atividades em março de 2018, possuindo carga horária mínima de 3776 horas, com vagas
+anuais autorizadas de 100 alunos e, pelo pouco tempo de funcionamento, sem nenhum registro do índice de avaliação de curso.
+
+=== falcao-2020-assistencia-tecnica:u0198 p73 [CONTAGEM · carga horária mínima do curso · horas]
+A categoria administrativa da Instituição é privada sem fins lucrativos, tendo como dirigente principal Inês Cabral Ururahy de Souza e como
+representante legal Annelise Maria de Oliveira Wilken de Abreu (presidente da mantenedora) e localizando-se na área central da A graduação da
+instituição possui carga horária mínima de 4.320 horas, distribuídas em 10 semestres, tendo 60 vagas anuais autorizadas, não sendo gratuitas. Segundo
+a Instituição
+
+=== falcao-2020-assistencia-tecnica:u0199 p73 []
+[...] o curso de Arquitetura e Urbanismo do UNIFLU tem como propósito central formar profissionais com perfil generalista com olhar nos preceitos do
+“Projeto e das Tecnologias” face ao cenário local e regional que ora se encontra instalado, visando uma formação que objetive uma abordagem voltada
+para os aspectos que transcendem os campos estritamente pedagógicos, exigindo assim a prática de novos parâmetros de aprendizado. (UNIFLU, 2020).
+
+=== falcao-2020-assistencia-tecnica:u0200 p73 []
+[...] apto a oferecer respostas às necessidades da sociedade e dos indivíduos, contemplando os aspectos sociais, culturais, ambientais, técnicos e
+estéticos. Para tanto deverá adquirir uma formação humanista abrangente e generalista que lhe possibilite o domínio e aplicação de técnicas
+construtivas e dos conhecimentos essenciais que fundamentam a proposição de projetos de arquitetura, de urbanismo e de paisagismo, bem como daqueles
+requeridos para o planejamento e gestão do território. (UNIFLU, 2020).
+
+=== falcao-2020-assistencia-tecnica:u0202 p74 [CONTAGEM · nota do IDD do curso · pontos]
+Nacional de Desempenho dos Estudantes)44, CPC (Conceito Preliminar de Curso)45, CC (Conceito de Curso)46 e IDD (Indicador de Diferença entre os
+Desempenhos Observado e Como podemos ver na tabela acima, a nota no ENADE subiu um ponto desde a primeira participação no exame, porém ainda se
+mantendo como nota baixa. A do CPC se manteve na mesma pontuação baixa; a do CC caiu em um ponto, saindo da pontuação alta para a regular; e o IDD foi
+2, também considerado baixo, conforme os critérios do MEC. Como consequência disto, em 24 de agosto de 2018, através da Resolução nº 01/2018, o UNIFLU
+publicou o Ato Regulatório de Redução de Vagas, reduzindo para 60 vagas anuais para o curso de arquitetura e urbanismo, além de redução de vagas em
+outros cursos da instituição. Com a implantação de outros cursos de arquitetura e urbanismo na cidade (ISECENSA e IFF), a instituição foi perdendo o
+poder de atração de interessados pelo curso, não conseguindo formar todas as turmas e com número no entorno de 15 alunos por. A Instituição também já
+possuiu curso de 44 Avalia o rendimento dos concluintes dos cursos de graduação em relação aos conteúdos programáticos previstos nas diretrizes
+curriculares dos cursos, o desenvolvimento de competências e habilidades necessárias ao aprofundamento da formação geral e profissional, e o nível de
+atualização dos estudantes com relação à realidade brasileira e mundial. As notas vão de 0 a 5. Quanto mais próxima a nota for de 5, indica que melhor
+foi o desempenho dos alunos na prova. 45 O Conceito Preliminar de Curso (CPC) é um indicador de qualidade que avalia os cursos de graduação. Seu
+cálculo e divulgação ocorrem no ano seguinte ao da realização do ENADE, com base na avaliação de desempenho de estudantes, no valor agregado pelo
+processo formativo e em insumos referentes às condições de oferta (corpo docente, infraestrutura e recursos didático-pedagógicos), conforme orientação
+técnica aprovada pela Comissão Nacional de Avaliação da Educação Superior (CONAES). Ele conta com uma escala que vai de 1 a 5, sendo as notas a partir
+de 3 consideradas satisfatórias. Instituições com média inferior a 3 devem passar por uma visita de avaliação do Inep. A nota 5 é o nível mais alto de
+qualidade. As faculdades com nota baixa no CPC podem ser descredenciadas do MEC caso obtenham pontuação de 1 a 2 em mais de uma avaliação. Outro fator
+que culmina no descredenciamento é a baixa oferta de cursos e a falta de qualidade no ensino e na estrutura física da faculdade. 46 O Conceito de
+Curso (CC) é a nota final de qualidade dada pelo MEC aos cursos de graduação das instituições de ensino superior no Brasil. Este conceito final é
+feito a partir de uma avaliação presencial dos cursos pelos técnicos do MEC e pode confirmar ou modificar o CPC. 47 É um indicador de qualidade que
+busca mensurar o valor agregado pelo curso ao desenvolvimento dos estudantes concluintes, considerando seus desempenhos no Enade e no Enem, como
+medida proxy (aproximação) das suas características de desenvolvimento ao ingressar no curso de graduação avaliado. De acordo com o Ministério da
+Educação (MEC), os conceitos 1 e 2 são considerados baixos, o conceito 3 é considerado regular e os níveis 4 e 5 são classificados como altos.
+
+=== falcao-2020-assistencia-tecnica:u0204 p75 [CONTAGEM · docentes do curso · docentes]
+Analisando a atuação profissional dos docentes (quadro 5) podemos perceber que, dos 13 docentes apresentados, três são engenheiros civis, e o demais
+são formados em arquitetura e urbanismo, e destes, seis são do gênero feminino (uma engenheira e cinco arquitetas urbanistas). Quanto ao nível de
+formação, encontramos uma doutora, seis mestres, cinco especialistas e um que se manteve com o título acadêmico máximo de graduação. Sobre a atuação
+profissional, vemos que oito deles atuam ou já atuaram na gestão pública municipal, em dois encontramos atuação como profissional autônomo, quatro
+como arquiteto assalariado, 48 Neste quadro, consideramos apenas os docentes formados em arquitetura e engenharia civil, já que são os mais impactados
+pela lei da ATHIS. As informações foram coletadas a partir do quadro docente presente no site da Instituição e os dados sobre formação e atuação
+profissional foram complementados pela pesquisa nos currículos Lattes dos docentes, atualizados até janeiro de 2020.
+
+=== falcao-2020-assistencia-tecnica:u0205 p76 [CONTAGEM · carga horária da disciplina Projeto VII · horas]
+instituições de ensino, e três atuaram ou atuam em entidades da classe profissional e um no Conselho de Preservação do Patrimônio Histórico e Cultural
+de Campos (COPPAM). Como em um dos professores não encontrarmos vínculos profissionais com instituições ou empresas, Dentro do curso, a disciplina que
+contempla a temática da habitação de interesse social, é a Projeto VII, com carga horária de 160h ofertada no 9º período. Segundo a ementa, a proposta
+da disciplina é trabalhar o “projeto integrado de grande porte, abrangendo funções que impliquem intenso fluxo de público e que atenda a uma demanda
+social. Relação do processo projetual com o(s) cliente(s) de forma a exercitá-lo nas relações profissionais.” (UNIFLU, 2020, p. 24). Ainda segundo o
+documento, o objetivo da disciplina é apresentar a realidade da prática profissional em trabalhos voltados às demandas sociais, a partir da integração
+dos conhecimentos de concepção arquitetônica e urbanística; dessa forma, o trabalho final, projeto básico arquitetônico49 para habitação popular, deve
+considerar a integração da edificação ou conjunto de edificações com o entorno urbano. Também é indicada a necessidade de se considerar no ato
+projetual o meio ambiente do entorno, porém não é dito a partir de quais conceitos considera-se o respeito a essas condições ambientais, tampouco, se
+o conceito de projeto segue que tipo de política ou programa habitacional e se segue métodos participativos para possíveis beneficiários. Por fim, a
+bibliografia básica apresentada na ementa mostra publicações sobre loteamentos urbanos, arquitetura para habitação social e construção de moradias a
+partir da experiência construtiva das camadas populares, porém não cita a ATHIS.
+
+=== falcao-2020-assistencia-tecnica:u0206 p76 [CONTAGEM · carga horária total do curso · horas]
+Segunda graduação em arquitetura da cidade, o curso de arquitetura e urbanismo do ISECENSA teve suas atividades iniciadas no dia 2 de fevereiro de
+2006, com carga horária total de 4.480 horas. Sendo uma instituição com natureza jurídica de associação privada, categoria administrativa de
+instituição privada sem fins lucrativos, e como mantenedora o Centro Educacional Nossa Senhora de Auxiliadora, tradicional colégio particular católico
+da cidade, que ampliou sua oferta de ensino para o ensino superior, tem como dirigente principal Suraya Benjamin Chaloub e representante legal Osa
+Idalia Pesca (Diretora Geral).
+
+=== falcao-2020-assistencia-tecnica:u0208 p77 []
+O curso de Arquitetura e Urbanismo do ISECENSA adota objetivos gerais que buscam assegurar de forma abrangente e consistente uma formação referenciada
+nos princípios estabelecidos pela União Internacional dos Arquitetos - UIA e a UNESCO, os quais privilegiam os ambientes sustentáveis, naturais e
+construídos, os patrimônios culturais da humanidade e a segurança, saúde e qualidade de vida das presentes e futuras gerações. Educando, em total
+consonância com a natureza e as dimensões inerentes às exigências legais, uma nova geração de profissionais com distinto grau de sólida formação
+polivalente; ampla capacidade de adaptação às realidades e substancial estímulo à criatividade. (ISECENSA, 2020)
+
+=== falcao-2020-assistencia-tecnica:u0210 p77 [CONTAGEM · professores do corpo docente · professores]
+Como podemos ver na tabela 5, a nota no ENADE mais recente que os alunos do curso participaram foi alta, subindo um ponto desde a primeira
+participação no exame. A nota do CPC se manteve na mesma pontuação regular e acima da primeira nota conquistada; a do CC subiu em um ponto, saindo da
+pontuação baixa para a regular; e o IDD foi 2, considerado baixo, O corpo docente é composto por 19 professores (quadro 6)50, no qual três são
+engenheiros civis, e os demais são formados em arquitetura e urbanismo; destes, seis são do gênero feminino (todas arquitetas urbanistas). Quanto ao
+nível de formação, encontramos três doutores, doze mestres e quatro especialistas. Sobre a atuação profissional, vemos que seis deles atuam ou já
+atuaram na gestão pública municipal, em dois encontramos atuação como profissional autônomo, oito como arquiteto assalariado, oito como empresário
+arquiteto, 50 Neste quadro, consideramos apenas os docentes formados em arquitetura e engenharia civil, já que são os mais impactados pela lei da
+ATHIS. As informações foram coletadas a partir do quadro docente presente no site da Instituição e os dados sobre formação e atuação profissional
+foram complementados pela pesquisa nos currículos lattes dos docentes, atualizados até janeiro de 2020.
+
+=== falcao-2020-assistencia-tecnica:u0213 p79 [CONTAGEM · duração das pós-graduações · meses]
+A instituição também possui duas pós-graduações lato sensu: “Projeto de Arquitetura, Urbanismo e Paisagismo na Contemporaneidade” e “Design de
+Interiores”, sendo ambos com duração de 18 meses e iniciaram suas atividades em 2017. E a pós-graduação em “Projeto de Arquitetura”, que apresenta
+disciplinas sobre habitação de interesse social.
+
+=== falcao-2020-assistencia-tecnica:u0214 p79 [CONTAGEM · carga horária mínima do curso · horas]
+3.1.3 A graduação do Instituto Federal De Educação, Ciência e Tecnologia Fluminense e seu A graduação do IF Fluminense iniciou suas atividades em 7 de
+agosto de 2006, sendo a terceira em ordem de funcionamento da cidade e a única de ensino público. É um curso gratuito, com carga horária mínima de
+5.812 horas, tendo 40 vagas anuais autorizadas. O Instituto é uma autarquia federal, cuja categoria é administrativa pública federal, encontra-se em
+12 municípios, tendo 12 campus, um Polo de Inovação, um Centro de Referência em Tecnologia, Informação técnico-administrativos (IF Fluminense, 2018).
+O representante legal é Jefferson Manhães de
+
+=== falcao-2020-assistencia-tecnica:u0216 p80 [CONTAGEM · cursos iniciais da escola · cursos]
+Começando a funcionar em 23 de janeiro de 1910, com cinco cursos: alfaiataria, marcenaria, tornearia, sapataria e eletricidade. Em 1922, passou a ser
+Escola Industrial e Técnica, equiparando-se ao ensino médio e secundário. Na metade da década de 60, incluiu novos cursos na então Escola Técnica
+Federal de Campos: edificações, eletrotécnica e mecânica de máquinas.
+
+=== falcao-2020-assistencia-tecnica:u0218 p80 [CONTAGEM · nota do IDD do curso · pontos]
+Analisando o histórico de índices da avaliação do MEC apresentado na tabela 6, vemos que a nota no ENADE voltou à nota alta da primeira avaliação;
+sendo que a do CPC abaixou um ponto, saindo da nota alta para regular; o CC apresentado é o de 2011, com a pontuação alta; e o IDD é três, sendo
+considerado regular conforme avaliação do MEC.
+
+=== falcao-2020-assistencia-tecnica:u0219 p81 [CONTAGEM · diferença de carga horária entre cursos · horas]
+O horário de funcionamento do curso, que por possuir maior quantidade de horas (1.332 a mais que a graduação do ISECENSA e 1.492, que a graduação do
+UNIFLU), tem um quadro- horário de 16h30 até 22h00; dessa forma, prejudicando o acesso dos estudantes trabalhadores, questão que contradiz, em partes,
+o objetivo do Instituto desde a sua fundação, que inclui ser um local de oportunidade de ensino e formação para classes menos favorecidas.
+
+=== falcao-2020-assistencia-tecnica:u0220 p81 [CONTAGEM · professores do quadro fixo · professores]
+Analisando a formação do corpo docente (quadro 7)51, vemos que dos 13 professores do quadro fixo, três são engenheiros civis e os demais são
+arquitetos urbanistas; dentre eles, seis são do gênero feminino (duas engenheiras e quatro arquitetas). Quanto ao nível de formação, seis são doutores
+e oito são mestres. Sobre a atuação profissional, verificamos que três deles já atuaram na gestão pública municipal, um atuou como profissional
+autônomo, quatro atuaram como profissional assalariado, dois atuaram como empresário arquiteto, sete foram docentes de outras instituições de ensino e
+um atuou em órgão do setor público em nível 51 Neste quadro, consideramos apenas os docentes formados em arquitetura e engenharia civil, já que são os
+mais impactados pela lei da ATHIS, e os profissionais que acessaram o cargo através do concurso público do quadro efetivo da Instituição; dessa forma
+desconsideramos os professores que atuam no curso e são oriundos de outras formações, e os que possuem a formação em arquitetura e engenharia, porém
+estão na instituição como profissionais temporários. As informações foram coletadas a partir do quadro docente presente no site da Instituição, e os
+dados sobre formação e atuação profissional foram complementados pela pesquisa nos currículos Lattes dos docentes, atualizados até janeiro de 2020.
+
+=== falcao-2020-assistencia-tecnica:u0221 p82 []
+Além da graduação, o IFF possui duas pós-graduações na área, sendo uma lato sensu e outra stricto sensu. O Curso de Pós-Graduação Lato Sensu em
+Arquitetura da Cidade: Suas Demandas e Tecnologias começou em 2017, atualmente se encontra na segunda turma e tem Capacitar profissionais das mais
+diversas áreas para o debate e a atuação na arquitetura da cidade, contemplando requisitos tanto acadêmicos quanto profissionais, por meio de uma
+visão integrada de diversas áreas do conhecimento; bem como provê-los de ferramentas para concepção, planejamento, produção e gestão dos espaços da
+cidade. (IFF, 2020)
+
+=== falcao-2020-assistencia-tecnica:u0224 p83 [CONTAGEM · duração da formação em arquitetura · anos]
+para atuar no mercado habitacional popular e se essa preparação se baseia na ATHIS. Para isso, o roteiro das entrevistas incluiu perguntas sobre os
+cursos como um todo e as questões específicas sobre a ATHIS, para assim complementar as informações obtidas na sessão Observando as entrevistas
+podemos perceber que, acerca do diferencial de cada curso na cidade, enquanto a coordenadora do UNIFLU diz ser a matriz concisa e a preparação do
+aluno para a atuação no mercado, ela diz: “E então essa matriz foi uma matriz muito bem estudada, elaborada, tanto que ela é referência para outras
+instituições. Eu posso citar aqui, por exemplo, o IFF, que passou por uma reformulação de matriz curricular também há pouco tempo e, lá, eu fiz parte
+desse momento quando eu estava como profissional, arquiteta substituta, no final de 2018 (se eu não me engano). Então eu acredito ser realmente uma
+matriz que condensa, em termo não só de conteúdo, como horas acadêmicas voltadas para cada disciplina, mas bem estruturada também. Sem exceder muito,
+cansar muito o aluno, que é o que se reclama muito no IFF, o excesso de horas acadêmicas.” (CCAU-1). Já o coordenador do ISECENSA diz ser o foco nos
+três segmentos de formação (arquitetura, urbanismo e paisagismo), principalmente no fato do segmento de paisagismo ser visto de forma independente do
+urbanismo, o que alega não ser comum na maioria e, com isso, o curso possui uma carga horária maior do que os demais cursos noturnos. Já o coordenador
+do IFF, enfatiza o diferencial do curso em ser de uma instituição pública profissionalizante, ou seja, oferecer a formação como um direito, o direito
+à educação, não como um produto, e, com isso, ter como uma de suas funções retornar o que foi investido no setor para a comunidade; ainda, segundo o
+mesmo, o vínculo de funcionário público permite aos professores mais liberdade para tratar de Como maiores desafios, os entrevistados citam desafios
+gerais para qualquer curso, como a necessidade de constante reformulação da matriz (UNIFLU); a inserção da ATHIS e demais pautas importantes no curso
+(UNIFLU); o sombreamento de atividades com demais profissões (ISECENSA), conforme análise de Pacheco (2018) e Souza (2013); abarcar a quantidade de
+informação necessária para a formação em arquitetura e urbanismo, formação essa de artista e prático especificada por Castilho (2014) em apenas 5 anos
+(ISECENSA);
+
+=== falcao-2020-assistencia-tecnica:u0229 p84 [CONTAGEM · tempo de engajamento dos professores no Plano Diretor · anos]
+entendemos que foi um engajamento muito forte de alguns professores trabalhando intensamente na parte do novo Plano Diretor da cidade de Campos, isso
+nós fizemos durante os últimos dois anos de forma muito intensa.” (CCAU-2).
+
+=== falcao-2020-assistencia-tecnica:u0232 p85 [CONTAGEM · docentes do IFF filiados à ABEA · docentes]
+Sobre a relação dos cursos com as entidades profissionais, podemos perceber que elas se realizam em sua maioria por contatos pessoais entre agentes
+das entidades e dos cursos, e à nível institucional de forma menos frequente. Além disso, a maior parte das entidades estão ausentes nessas
+instituições, e como causa ou consequência, têm pouca adesão dos profissionais formados. Sobre isso o entrevistado do IFF relata: “Com a ABEA, agora
+temos um docente e ex-coordenador que está participando dela, então acredito que teremos mais uma aproximação. Essas entidades têm o mesmo problema
+que a ANFEA, muita gente para reclamar, mas não para participam. Com o sindicato nunca tivemos contato.” (CCAU-3).
+
+=== falcao-2020-assistencia-tecnica:u0237 p86 [CONTAGEM · docentes da disciplina no IFF · docentes]
+Na observação das respostas dos docentes da disciplina de habitação de interesse social nos cursos locais54, verificamos que, no caso do IFF,
+atualmente a disciplina de habitação de interesse social é ministrada por duas docentes, a primeira é professora efetiva do curso (DHIS- 3) e a
+segunda, professora substituta (DHIS-4), e as duas são também docentes do ISECENSA.
+
+=== falcao-2020-assistencia-tecnica:u0240 p87 []
+Analisando as entrevistas realizadas a partir da comparação das respostas e a aplicação dos conceitos estudados, podemos perceber que a disciplina de
+projeto de habitação de interesse social está presente nos cursos desde o seu início. Sobre a inserção da ATHIS nela, podemos perceber que os docentes
+entrevistados a utilizam no sentido da prática projetual voltada para a assistência técnica individual para cada morador ou comunidade, com o objetivo
+de intervir em edificações e seu entorno imediato já ocupados e não mais seguindo a lógica da remoção ou da construção de grandes conjuntos
+habitacionais em áreas distantes dos locais de origem de seus beneficiários. E, dessa forma, a terceira pergunta não foi necessária. Ao discorrerem
+sobre a disciplina, se mostrou presente a preocupação dos docentes em apresentar aos profissionais em formação a importância do respeito às
+necessidades de moradia das camadas populares, além do acesso à edificação que cumpra o mínimo dos requisitos de salubridade, conforto e ergonomia,
+como impõem as leis e códigos urbanísticos. Porém, entendendo os mesmos como clientes como quaisquer outros, ou seja, que precisam que suas
+necessidades objetivas e subjetivas sejam atendidas, além das suas necessidades de interação com o contexto urbano, fugindo do conceito de formação do
+arquiteto individualista e onipresente (SANTOS, 1980).
+
+=== falcao-2020-assistencia-tecnica:u0252 p91 []
+No entanto, atualmente a demanda está reduzida, sendo majoritariamente composta por pessoas do município de Campos dos Goytacazes, que ainda é diluída
+nesses cursos, prejudicando a continuação da oferta do mesmo em uma das instituições e gerando questionamentos entre seus próprios coordenadores sobre
+o possível inchamento desse mercado local. Esse cenário pode ser parcialmente alterado no caso do IFF, a partir da abertura de vagas por meio do Sisu
+e, com isso, maiores chances de ingresso de estudantes de outras regiões do país. No caso do município de Rio das Ostras, verificamos que a maior
+parte dos profissionais registrados no CAU não é oriunda de cursos campistas, nesse sentido, esses cursos não exercem, até o momento, grande
+Constatamos também que a preparação oferecida pelos cursos locais para a atuação profissional no mercado habitacional popular ainda segue a matriz
+generalista da formação em arquitetura e urbanismo (DURAND, 1974), todavia não podemos ignorar que a própria área de atuação profissional é ampla ao
+ponto de não ser possível ser completamente alcançada, conforme relatado pelos entrevistados. Fato que gera a necessidade de os cursos buscarem um
+enfoque, mesmo sem perder o caráter generalista, para diferenciar seus egressos; diferenciação que é impactada em primeiro momento pela natureza
+pública ou privada da instituição de ensino, de modo que, na primeira, os caráteres social e de produção científica são mais
+
+=== falcao-2020-assistencia-tecnica:u0254 p92 []
+Ainda sobre a falta de oportunidade de atuação nesta área após a formação, verificamos a partir dos relatos, que a falta de oportunidade não é apenas
+na não implantação da Lei no Município, mas também no próprio vínculo entre os profissionais e o setor público nas demais atividades profissionais do
+seu corpo técnico, que começa com o devido ganho de capital financeiro e termina na sua dificuldade de obter prestígio e renome (BOURDIEU, 1989) de
+seu trabalho.
+
+=== falcao-2020-assistencia-tecnica:u0255 p92 []
+Observamos também que nesse tópico, o campo apresentou mais dados confirmando a discussão sobre a proletarização da profissão (COUTO, 2018; SOARES,
+ROSSI, 2019) no setor público do que no setor privado; assim, o último foi mais citado como o campo de concorrência entre os próprios profissionais da
+área do que sua disputa de capital financeiro e simbólico conforme analisa Couto (2018). Por fim, no campo de disputa pelos ganhos políticos, vemos
+que os agentes do ISECENSA atualmente se encontram mais próximos do que poderíamos chamar de agentes dominantes (BOURDIEU, 1989) do que os agentes das
+demais Instituições locais analisadas, pelos seus vínculos profissionais e pessoais atuais com os agentes públicos locais e os projetos que
+desenvolveram ou estão desenvolvendo, porém não podemos desconsiderar que os agentes dos demais cursos já estiveram mais próximos do poder local e que
+essa proximidade poder ser recuperada em próximos governos municipais.
+
+=== falcao-2020-assistencia-tecnica:u0259 p93 [CONTAGEM · tempo de elaboração da proposta · meses]
+Nesse evento então, fizemos o convite para a entrevista, que foi realizada no dia 26 de maio de Iniciando a entrevista respondendo sobre qual é a
+política habitacional local, o entrevistado informou que eles (a equipe da Diretoria de Estudos Habitacionais e Urbanísticos – DEHURB) estavam à seis
+meses desenvolvendo a proposta e que ela ainda era um esboço de
+
+=== falcao-2020-assistencia-tecnica:u0260 p93 [CONTAGEM · mesas redondas do evento · mesas]
+“... uma proposta de política habitacional para o município voltada na requalificação das habitações. Isso foi uma prática que se iniciou no NUHAB,
+que foi um dos motivos que ocorreu esse convite para que eu pudesse assumir essa pasta, no sentido de que a academia e o poder público interagissem
+conforme as prerrogativas da Lei federal. Em cima disso, já tínhamos alguma experiência de algumas comunidades que tinham sido realizadas pelo corpo
+docente, experiências projetuais, que conseguiu estabelecer uma dinâmica operacional do projeto e das 56 O evento foi realizado pela terceira turma do
+PPGDAP e pelas docentes da disciplina de Estado e Políticas Públicas, como requisito de avaliação final através dos debates formados pelas quatro
+mesas redondas sobre políticas públicas definidas a partir dos objetos de pesquisa dos discentes.
+
+=== falcao-2020-assistencia-tecnica:u0262 p94 [CONTAGEM · tipos de moradia propostos · tipos]
+Ou seja, desde setembro (2019) trabalhamos em cima desse contexto.” (DHIS-2/GHISCG). E a base dessas intervenções seria o conceito de bairros sociais,
+que ele define como uma série de elementos construtivos, espaciais, na qual foram criados seis tipos de moradia inspirados em abrigos na natureza que
+nomeiam os tipos de residências chamadas de casco, concha e coral, como uma maneira de representar a sensação de aconchego e abrigo. E a partir disso,
+entraram as propostas paralelas de criação de trabalho e renda, já que essa camada da população geralmente não possui regularidade de vínculos de
+trabalho. Nesse sentido, ele diz: “Então nós propusemos o que chamamos de CPTM, as Cooperativas Público-Privadas de Manufaturados, que seriam
+colocadas nas comunidades para que as pessoas pudessem se cooperativar e trabalhar na produção de algo que fosse necessário, como uniformes escolares,
+uma série de coisas; agora, nessa pandemia, em máscaras. Seria uma produção dividida, rateada entre essas pessoas das comunidades, que não teriam um
+patrão, um chefe; elas seriam associadas dessa produção, a rentabilidade seria dividida e partilhada por todas elas.” (DHIS- 2/GHISCG). O agente
+explica também que durante a pandemia, o setor vem trabalhando duas vezes por semana de forma remota e que a previsão era divulgar a proposta para a
+sociedade até julho. E finaliza o tópico com a sua observação do que vem ocorrendo com a Cidade: “Mas é importante esclarecer que essa necessidade ela
+se faz premente porque, com essa condição atual, eu penso que está se agravando cada vez mais essa situação de segregação socioespacial na cidade, de
+uma fragmentação territorial; rico mora de um lado e pobre mora no outro, e a cidade não opera essa condição de sociabilidade, exatamente porque o
+contexto econômico é aquele que está mais visualizado no momento.” (DHIS-2/GHISCG).
+
+=== falcao-2020-assistencia-tecnica:u0264 p95 [CONTAGEM · duração do mandato do gestor público · anos]
+traçado, com o traçado arquitetônico bem elaborado, você pode estabelecer condições habitacionais de muito boa qualidade.” (DHIS-2/GHISCG). Outro
+ponto lembrado como desafio é a obtenção de recursos, porém ele acredita ser possível a partir de experiências anteriores no PMCMV- Entidades, nas
+quais esse tipo de proposta já foi levada para avaliação Para explicar como os profissionais da arquitetura e urbanismo seriam inseridos nessa
+proposta, ele diz que o poder público seria o gestor e a participação para profissionais externos seria através de empresas de pequeno porte,
+principalmente às mais próximas dos locais de intervenção, além de profissionais de áreas correlatas como sociologia, engenharia e de Nesse momento
+surgiu uma pergunta extra, questionando se esse esboço foi pensado de alguma forma a ser obrigatório para outros governos e não ser apenas uma ação do
+governo atual. Ele diz que não, mas que quando esse setor foi criado, ele foi pensado em ter certa relação com o Plano Diretor. E que o único recurso
+para estabelecer uma rotina operacional é através de lei, porém a proposta atual não envolve a criação da ATHIS no Município, apesar de ter base nela
+e nem propor uma outra lei municipal que obrigue a sua continuidade e diz: “Pois é, esse seria o único recurso, na verdade, você só pode estabelecer
+uma rotina operacional através de uma lei municipal. Então se isso tudo que nós estamos trabalhando, estudando, desenvolvendo, vier a ser útil para
+cidade, alguém pode propor que vire lei. Fora isso, o gestor público, que está lá de 4 em 4 anos, faz a sua política, vamos dizer assim. Estabelecer
+uma diretriz em que um determinado momento ela virasse lei, dessa forma sim se estabeleceria uma política habitacional. Até isso virar lei, os
+programas são estabelecidos conforme a visão de cada gestor público.” e continua: “Mas isso tudo tem que ser estabelecido por lei e não temos o poder
+de fazer com que isso seja prioridade. Só se a câmara de vereadores realmente tivesse essa intenção, essa abordagem. Depende do Legislativo
+estabelecer isso.” (DHIS-2/GHISCG).
+
+=== falcao-2020-assistencia-tecnica:u0265 p95 [CONTAGEM · déficit habitacional quantitativo · pessoas]
+Já para responder a sua avaliação do déficit habitacional quantitativo e qualitativo no Município, ele diz que esse quadro ainda estava sendo fechado,
+porém já era possível dizer que o déficit quantitativo local não é tão expressivo e é cerca de 12, 13 mil pessoas, porém o qualitativo é mais
+preocupante. E diz que: “Então você tem diversos parâmetros que podem ser perfeitamente estabelecidos para essa condição de suporte da HIS. Lembrando
+que, haja esse comprometimento das três esferas de governo, que permitam estabelecer esse repasse de verba, um fundo direcionado, para que se destine
+diretamente essa verba para os programas habitacionais, que sejam determinados pelo município.” (DHIS-2/GHISCG).
+
+=== falcao-2020-assistencia-tecnica:u0271 p98 [CONTAGEM · prazo de análise da lei pelo executivo · dias]
+ATHIS no Município, foi revogada para análise pelo executivo e, após 90 dias da análise, foi considerada nula e arquivada. A estratégia foi bem
+aceita, porém, no primeiro momento, parecia ser o fim do uso de Rio das Ostras como objeto de estudo, já que a implantação da ATHIS foi interrompida.
+No entanto, em segunda análise, ele se mostrou ainda propício, visto que se trata de uma lei que não foi amplamente sancionada nos municípios
+brasileiros; deste modo, esse caso poderia revelar desafios e potencialidades em sua implantação, que poderiam ter ocorrido ou ainda ocorrer em outros
+locais e assim ser um objeto relevante de análise.
+
+=== falcao-2020-assistencia-tecnica:u0276 p99 []
+Aqui a entrevistada começa a responder que a implantação da ATHIS no município não foi por questão de interesses contrários ou entendimento de não
+necessidade de sua implantação, porém sim pela burocracia. Quando ela diz que mesmo que a Lei tivesse sido sancionada, eles não poderiam estar
+atuando, é devido ao isolamento social, no sentido de regularizar edificações, porém para tentar dirimir efeitos da salubridade dos espaços atuais,
+ela poderia sim Já sobre a participação da academia nesse processo, ela responde que não houve participação, no entanto com a sua implantação, a ideia
+era integrar algumas faculdades
+
+=== falcao-2020-assistencia-tecnica:u0278 p100 [CONTAGEM · unidades da UFF em Rio das Ostras · unidades]
+Sobre a estruturação das atividades da ATHIS, o que foi pensado pela Entidade foi obter recursos públicos e privados para realizar o pagamento dos
+profissionais. Quanto à forma de trabalho, os projetos seriam sorteados, para que nenhum profissional possa escolher áreas mais fáceis do que outras e
+os levantamentos seriam realizados junto com os estagiários dos cursos de graduação em engenharia civil e provavelmente de arquitetura e urbanismo59.
+Ademais a execução desses serviços e a realização de cursos de capacitação, estava sendo providenciado um local na Cidade, já que a AERO não possui
+sede própria e se encontra funcionando nas Como maiores desafios para a implantação da ATHIS no Município, a entrevistada respondeu a vontade
+política. Tanto a vontade política dos governantes locais, a distribuição de 58 A parceria dessas unidades da UFF seria através a ação de
+profissionais e alunos de outras áreas impactadas pela ATHIS (Direito e Serviço Social) e não provenientes dos cursos de arquitetura e urbanismo e
+engenharia civil, pois não existem esses cursos nessas unidades. A unidade em Macaé é o Instituto de Ciências da Sociedade de Macaé, onde atualmente
+os cursos de graduação ofertados são: Administração, Ciências Contábeis e Direito. Já em Rio das Ostras a UFF possui duas unidades, a primeira é o
+Instituto de Ciência e Tecnologia, ofertando os cursos de graduação em Ciência da Computação e Engenharia de Produção e Instituto de Humanidades e
+Saúde (IHS), na qual são ofertadas as graduações de Enfermagem, Produção Cultural, Psicologia e Serviço Social.
+
+=== falcao-2020-assistencia-tecnica:u0300 p105 [CONTAGEM · arquitetos registrados em Rio das Ostras · profissionais]
+Outro ponto relevante é que, no primeiro caso, a questão habitacional apenas veio à pauta no final do período de governo e não foi interrompida no ano
+eleitoral, podendo ser até uma estratégia de campanha, enquanto no segundo caso, esse período foi utilizado como motivo para a sua não continuação.
+Acerca dos diferentes espectros políticos na pauta da ATHIS, o histórico da luta dos agentes (capítulo 2) na participação verificada pelos autores
+pesquisados foi dos partidos de esquerda, dentro e fora da área profissional; no campo local, observamos que o partido do governo atual de Rio das
+Ostras é o Partido Verde (esquerda) e o de Campos dos Goytacazes é o Cidadania (antigo PPS), que atualmente, segundo entrevista do seu líder na
+Câmara, Daniel Coelho (PE), assume uma postura de centro, com parlamentares de centro- direita e centro-esquerda (SARDINHA, 2019). Porém, no resultado
+do Elaborado pela autora, não obtivemos nenhum indício de influência específica da ação política desses partidos na pauta da ATHIS para afirmar que as
+ações tomadas ou não em prol da Lei converge aos seus ideais 60 Após pesquisa no portal do CAU, na seção “ache um arquiteto e urbanista”, local de
+acesso público aos registros profissionais no Conselho em cada localidade do país, encontramos como resultado 113 profissionais registrados como
+atuantes em Rio das Ostras e 679 em Campos dos Goytacazes, o que não quer dizer que todos esses profissionais registrados estão atualmente atuando na
+área, pois alguns se encontram com registro interrompido. O total atual (setembro de 2020) de registro no Estado do Rio e no Brasil são
+respectivamente 188.881 e 25.187 arquitetos urbanistas.
+
+=== falcao-2020-assistencia-tecnica:u0304 p106 []
+Acerca dos interesses que motivaram o início do processo de implantação da ATHIS em Rio das Ostras, os resultados confirmaram o suposto inicial que o
+objetivo é a defesa do primado técnico e ampliação da área para prática profissional, principalmente como resultado de ampliação de campo de trabalho
+para os novos profissionais, além do interesse em auxiliar na diminuição dos problemas urbanos, interesse típico desta formação profissional, conforme
+hipótese inicial. Sua interrupção ocorreu por falta de conhecimento das burocracias locais e, com isso, relações mais próximas de agentes do governo
+local dominantes neste campo. Além do não envolvimento da entidade com a disputa política pelo governo local, uma vez que preferiu esperar os
+resultados da próxima eleição, prevista para novembro de 2020, para Respondendo à última pergunta, descobrimos que os agentes de Campos dos Goytacazes
+tratam a ATHIS de forma distinta de como tratam os agentes de Rio das Ostras, e ainda de forma distinta entre si; que os agentes da associação
+profissional não se organizaram nesta pauta de modo a promover ações para a sua implantação, e não mantêm contínuo diálogo com as instituições de
+ensino nem com o setor responsável pelo poder público; consideramos
+
+=== falcao-2020-assistencia-tecnica:u0378 p124 [CONTAGEM · professores com atuação simultânea · professores]
+[Acerca da quarta questão, a entrevistada diz que apenas dois professores atuam simultaneamente entre a academia e no setor público, sendo o restante
+atuante como docente e como profissional autônomo. Sobre os egressos, a entrevistada diz não ter nenhum dado que informe quantos deles atuam
+profissionalmente na área de formação, todavia a realização desse levantamento é um plano que ainda não foi executado por falta de apoio
+administrativo para as CCAU-1: Eu tenho "n" coisas que eu queria fazer, porém um dos problemas contra qual eu também milito é a questão que eu só
+tenho dez horas semanais para cumprir; a minha contratação é de apenas dez horas semanais para cumprir com a coordenação e sem ajuda, não tem um
+secretário, não tem nenhum bolsista para trabalhar e nos ajudar na coordenação.
+
+=== falcao-2020-assistencia-tecnica:u0381 p125 [PERCENTUAL · alunos de outras regiões no curso · %]
+CCAU-1: De 2005, quando o curso foi criado, a demanda era muito grande. Nos primeiros anos tínhamos uma demanda forte da própria cidade, que era uma
+demanda reprimida, pela falta desse curso na cidade e na região. Então as primeiras turmas eram uma conformação muito forte de gente, de alunos de
+Campos mesmo e, conforme o curso foi sendo conhecido, as pessoas foram se inteirando da existência dele. Chegamos a ter quase 50% do curso de pessoas
+de outras regiões, de Itaperuna, de Macaé (muita gente de Macaé), de Rio das Ostras, enfim, de vários lugares aqui da Região. Mas atualmente temos
+praticamente só três alunos de fora e o demais 6. Como avalia a relação do curso com as entidades profissionais (CAU, ANFEA, IAB entre CCAU-1: Bom, eu
+enquanto docente, sei que o curso já teve vários contatos com o IAB através do ex-coordenador, até porque ele fazia parte. Ele já chegou a ser membro
+da Associação Brasileira do Ensino de Arquitetura; e, com o próprio CAU, a relação sempre foi muito estreita porque ele tinha amizades lá dentro.
+Então, as relações com os outros órgãos eram com o IAB, ABEA e do próprio CAU também. Era basicamente com esses três órgãos que eu sabia que havia uma
+aproximação grande do curso. Atualmente, como eu falei, são muitas demandas e eu ainda não tive a oportunidade de estar em contato com alguns órgãos,
+mas com o CAU que eu tenho mais estreitado relações nesse pouco tempo, porque eu também tenho amizade direta com membro do CAU e o pessoal da ANFEA.
+Então, atualmente, basicamente a relação é com esses 7. Como avalia a preparação dos futuros profissionais para os diferentes tipos de clientes quanto
+CCAU-1: Essa questão acredito que seja uma das falhas da maioria dos cursos. Porque, por mais que tratemos das demandas sociais, é só em uma
+disciplina. Eu estou falando do nosso curso, é uma disciplina apenas que trata dessas questões, de demandas sociais, de habitação popular. Então eu
+penso que não temos uma formação, porque, na verdade, os cursos preparam de uma forma generalista, mas existem assuntos que são tratados com mais
+afinco, por conta até do projeto Político Pedagógico. Na criação do nosso curso, a ênfase é projetual, então penso que isso vai muito do curso; cada
+curso tem o seu perfil, e eu noto no nosso perfil de egresso que é exatamente formar o profissional voltado para essa questão; então nós temos mais
+disciplinas, mais horas acadêmicas destinadas às disciplinas de projeto como um todo. Penso
+
+=== falcao-2020-assistencia-tecnica:u0386 p128 [CONTAGEM · tempo de experiência como avaliador · anos]
+CCAU-2: Porque eu fiquei quase 15 anos fazendo avaliação das escolas no Brasil, eu conheço escolas no Brasil inteiro. Então eu tive a oportunidade de
+fazer a avaliação, autorizar, reconhecer curso, não só de federais, como estaduais, municipais. Na verdade, as escolas de modo geral, elas usam, como
+referencial, aquelas resoluções básicas que todo mundo tem que seguir, todo curso tem que atender. Nós estamos na última norma, tinha aquela 1770 que
+era anterior da resolução 2 que é a última, você tem alguns pré-requisitos para serem seguidos.
+
+=== falcao-2020-assistencia-tecnica:u0388 p128 [PERCENTUAL · conteúdo autorizado a distância · %]
+No caso do ISECENSA, o diferencial é o enfoque nos três segmentos principais da atuação profissional, que é o segmento de edificações, de arquitetura,
+o segmento da escala urbana, que chamamos de urbanismo, e o segmento de paisagismo, que é atribuição específica de arquiteto. Várias escolas do Brasil
+não especificam esse segmento do paisagismo, elas partem do pressuposto que ele fica incluso nas disciplinas do urbanismo; no nosso caso, não
+aplicamos esse segmento, deixamos bastante específico, ou seja, tem um segmento de arquitetura bastante claro, um segmento de urbanismo bastante
+definido e um de paisagismo bem definido, que não é jardinagem, porque jardinagem não é profissão no Brasil, jardinagem é um hobby. O que existe
+quando eu falo de paisagismo é uma atribuição específica de arquiteto no Brasil, são coisas distintas. Outro ponto é a união desses diferentes
+segmentos em uma mesma disciplina de projeto, denominada de “projeto integrado”, que na Instituição é ofertada a partir do 7º período e, em um dos
+períodos, é pautada nas demandas de habitação de interesse social. Essa forma não é muito comum, você não vai achar isso nas escolas daqui e muito
+menos nas escolas do Brasil, isso é muito específico do nosso curso, da forma que estamos fazendo agora nessa matriz curricular. Agora, o conteúdo
+existe nas outras escolas sim, mas não dentro dessa estrutura, é diferente. Alguns dos conteúdos são distribuídos em outras disciplinas, outras Outro
+ponto é que nós temos, das cargas horárias dos cursos noturnos, a que deve ser a maior do Brasil, e isso permite ter uma carga horária específica para
+cada um desses 3 grandes segmentos, isso é bem específico. Outra coisa que distingue essa escola das outras é que apesar de existir uma legislação
+autorizando (antes do pandêmico, antes do vírus) 20% do conteúdo presencial ser online, essa legislação existe há um bom tempo. Outro diferencial da
+nossa escola
+
+=== falcao-2020-assistencia-tecnica:u0389 p129 [PERCENTUAL · percentual presencial do curso · %]
+é que aqui no curso é 100% presencial, realmente 100%. O que é dado online, chamamos de formação complementar, existe porque é natural, é uma
+tecnologia que não pode ser ignorada, e até que não trabalhamos muito com ela, agora é que a coisa se intensificou bastante. Mas, por exemplo, no
+retorno, ela continuará a ser 100%, que é a característica da escola e da forma CCAU-2: Existe uma legislação hoje que parte dela é contestada pelos
+engenheiros civis, que é aquele artigo 51, que praticamente incluímos como atribuição para o arquiteto e urbanista no Brasil, que aproximadamente
+cobre toda a área da engenharia civil, e que estava naquela legislação 1010 do CAU, isso é contestado na justiça e é independente. Agora, aos
+arquitetos da categoria, em nenhum momento foi acrescentado algo extra depois da criação do CAU, tudo que está especificado na atribuição ali no 51,
+que o que é profissional do arquiteto e urbanista no Brasil, já estava previsto de acordo com o CONFEA, com o pessoal das engenharias. Mas isso não é
+conhecido pelos engenheiros de forma geral. Existe, por exemplo, uma categoria bastante conhecida no Brasil, que são os agrônomos; os agrônomos
+entendem que eles podem assinar, eu estou dizendo assinar e não projetar, porque nas escolas de agronomia você não aprende a projetar paisagismo, não
+tem como, então vou usar o termo assinar; eles entendem que eles podem assinar um projeto de paisagismo. O fato de ele entender de plantas, de
+espécies de planta, o que é adubo, o que não é adubo, isso não é conceber um projeto, isso é um dado técnico, não é uma concepção projetual e nenhuma
+concepção curricular da agronomia ensina O desafio é que não existe nenhuma escola no Brasil que consiga cumprir academicamente toda essa área
+profissional, é impossível, porque é muita atribuição para pouco tempo de escola, é muita atribuição. No máximo, então, você pode justificar que a
+ideia seria a escola focar em certa característica, em um viés e se especializar naquilo. Seria uma opção, mas de modo geral, se eu pudesse falar
+assim: “fale em uma frase só a característica nossa, no Brasil”, de uma maneira geral, o viés é numa maneira genérica, isso se aplicaria a
+praticamente O diferencial nosso é que a carga horária de cada segmento desses realmente se destaca dos demais cursos do Brasil, ou seja, não vai ter
+juiz, não vai ter nenhuma categoria de agrônomo que vai dizer que terá a mesma atribuição profissional do que um egresso do curso de arquitetura e
+urbanismo do ISECENSA, não vai ter esse argumento. Por que eu estou dizendo
+
+=== falcao-2020-assistencia-tecnica:u0391 p130 [CONTAGEM · casas em projeto de TCC · casas]
+CCAU-2: Por exemplo, uma característica da escola é que transcende o posicionamento político, são outros vieses, os sociológicos, os econômicos, os
+religiosos, tem tudo isso. Lá na escola, eu trabalho com professores que são vinculados a vários partidos e geralmente é uma arena onde todo mundo
+pode se expor não só no nível do discurso; mas, lá realmente é assim, por exemplo, em estilo arquitetônico, dizer que esse estilo é melhor que aquele,
+ou se alguém desenvolve um projeto de TCC, alguém faz um resort ou alguém faz seis dúzias de casas para ATHIS, em nenhum momento vai haver uma crítica
+nem para um lado nem para o outro.
+
+=== falcao-2020-assistencia-tecnica:u0392 p130 [CONTAGEM · tempo à frente da escola · anos]
+Inclusive, nos nossos TCCS não existe um único orientador, são vários, quantos você quiser, você pode nomear três, quatro ou seis, dizendo coisas
+distintas. Então eu estenderia esse argumento não só numa questão política, e como estamos muito junto com todo mundo, sabemos qual é de cada um ali:
+um é mais PT, um é mais PSDB, um é mais Bolsonaro, outro é menos; em nenhum momento isso interfere no processo, eu vou dizer que em nenhum momento,
+nos 10 anos que eu estou à frente da escola, teve algum momento que isso foi motivo de Da mesma maneira, o ISECENSA é uma escola católica. E lá, no
+curso de arquitetura, nós temos todo um tipo de religião possível. Nós temos judeus, batistas, nós temos alunos umbandistas, o que não faz diferença
+nenhuma, não seria uma diferença política que faria Quanto à parte de engajamento, para viabilizar, por exemplo, eu desconheço esse tipo de
+engajamento via instituição, o que nós fazemos, na área de extensão, porque é da cultura das irmãs, é fazer um trabalho social. Por exemplo, na
+comunidade tamarindo, nós temos um trabalho lá há 10 anos continuamente. Nós temos até uma casa vazia, o escritório de arquitetura arrumou tudo, um
+lugar inabitável. Eu lembro que eu fiz um desafio com a equipe que estava fazendo o levantamento na casa, ninguém conseguia ficar mais de 2 minutos lá
+dentro, tinha a família que vivia lá, e ninguém conseguia ficar mais de 2 minutos de relógio. Hoje já reformamos tudo, é passado. E temos vários tipos
+de atendimento, inclusive a fábrica de vassouras de reciclagem. Então, esse trabalho existe por parte da instituição, e nosso trabalho é mais na
+construção e quem decide quem vai morar lá, ou aprova, é a própria comunidade. Você
+
+=== falcao-2020-assistencia-tecnica:u0393 p131 [CONTAGEM · tempo de trabalho no Plano Diretor · anos]
+fala desse viés político, é engraçado que o líder da comunidade lá, sempre foi Garotinho e isso E, mais específico, não fazemos com frequência porque
+a equipe não é tão grande assim, fazemos um trabalho com o ministério público, de regulação fundiária; o ministério público vive nos pedindo para
+continuar fazendo esse trabalho, mas simplesmente nós não temos capacidade operacional para atender todos os pedidos. Mas na medida do possível nós
+fazemos isso com maior prazer, não é que é complicado isso, mas dá trabalho, dá trabalho você descobrir onde é o terreno de um, o terreno de outro,
+uma área que foi loteada de forma irregular, quase Mas respondendo a sua questão, sim, esse é o lado prático, o nosso engajamento na sociedade é esse.
+Tivemos outros mais recentes, posso falar depois, entendemos que foi um engajamento muito forte de alguns professores trabalhando intensamente na
+parte do novo Plano Diretor da cidade de Campos, isso nós fizemos durante os últimos dois anos de forma 4. Como avalia a inserção no campo
+profissional dos professores e alunos formados?
+
+=== falcao-2020-assistencia-tecnica:u0396 p132 [CONTAGEM · tempo para consolidar a carreira · anos]
+[Nesse momento, o entrevistado também apresenta sua visão sobre a construção da carreira em CCAU-2: Nós estamos vivemos uma época que a demanda está
+extremamente reduzida, e o que dizemos dessa profissão nossa, seja no Brasil ou em outro lugar, você pode gastar, cinco, seis, sete, dez anos para
+construir o nome, isso não é uma coisa automática, isso demora, mesmo nos escritórios lá fora. Eu conheço alguns escritórios de celebridade no mundo
+que ficaram cinco anos pagando aluguel do bolso, sem cliente, é uma coisa que demora, tem que fazer vários investimentos. Tem até escritório inclusive
+que trabalha com projetos butique, ou seja, ele vai fazendo aquele monte de projeto e expõe, para ver se alguém tem interesse e ele ver se consegue um
+cliente. Em relação ao reconhecimento, nossa escola, o ISECENSA é reconhecido na Alemanha, por um aluno em pós-graduação, para fazer a pós-graduação,
+a graduação tem ser 5. Como avalia a regionalidade do curso, quanto à origem dos alunos e sua influência na região?
+
+=== falcao-2020-assistencia-tecnica:u0397 p132 [CONTAGEM · tempo de deslocamento dos alunos · horas]
+CCAU-2: Não tenho esse dado disponível agora, ele está variando um pouco, mas eu posso dizer que a abrangência do curso vai até o Espírito Santo. Eu
+tenho aluno que demora 2 horas para vir, 2 horas para voltar, é ali de Cachoeiro, Rio das Ostras. Eu não tenho o número exato, mas tenho o mapa na
+minha cabeça. Não inclui Vitória e Vila Velha, mas Cachoeiro inclui. Eu diria que no raio de 2 horas de ônibus. Eu não tenho o dado para te dar, um
+número exato.
+
+=== falcao-2020-assistencia-tecnica:u0398 p132 [CONTAGEM · tempo sem relação com entidades · anos]
+6. Como avalia a relação do curso com as entidades profissionais (CAU, ANFEA, IAB entre CCAU-2: Eu diria que nos últimos 2 anos não tivemos nenhuma
+relação. Mas eu frequento a ABEA, sou frequentador da ABEA desde que ela nasceu, em 1964, eu estudava em Brasília ainda, fui um dos poucos que
+participou. Na época, o nosso diretor da UNB, do curso, era presidente do IAB, eu pessoalmente sempre tive muito vínculo com esse pessoal. Agora, a 63
+Nesse ponto da entrevista, o coordenador retomou novamente a primeira questão, ele diz: “Eu lembrei da primeira pergunta, outro diferencial é o
+seguinte, comparação, se você for estudar, fazer um curso de arquitetura nas grandes cidades, YALE, EUA, Inglaterra, você chega lá, não tem aula de
+desenho, quando chega lá e vai fazer arquitetura, não tem aula de desenho, é um pré-requisito para entrar na escola. Eu já autorizei muita escola no
+Brasil, nisso eu notei algumas coisas curiosas, uma delas é que a carga horária de desenho é mínima, e você vai conversar com os alunos e você vê que
+muitos deles não têm um passado associado a alguma experiência com o desenho” (CCAU-2). E retoma a questão da relação entre horas de disciplinas
+profissionalizantes e as disciplinas complementares, ele diz: “Vou além, que é importante para você. Algumas, que eu chamo de distorções da categoria
+profissional, eu vejo, por exemplo, algumas disciplinas de formação complementar, não são atribuições específicas de arquiteto urbanista, com carga
+horária maior que disciplinas profissionalizantes. Faz sentido isso? Não faz o mínimo sentido. Isso eu vejo constantemente nas minhas avaliações”
+(CCAU-2).
+
+=== falcao-2020-assistencia-tecnica:u0403 p133 [CONTAGEM · população do município · habitantes]
+Eu desconheço - olha que eu conheço muito lugar no mundo - uma cidade de quase meio milhão de habitantes que não tem uma estrutura de profissionais
+para pensar a cidade 24 horas/dia, eu desconheço. Por exemplo, nós estamos em 2020, eu desconheço uma cidade com quase meio milhão de habitantes que
+não tem um plano, Campos 2040. Porque a questão urbana você não resolve, você tem as questões emergenciais, que podem ser resolvidas pelo governo
+atual, você tem as questões de médio prazo, eu estou trabalhando com 20 anos, você tem as questões de longo prazo, 40 anos; daqui a 40 anos qual vai
+ser a matriz energética que vai ser usada no Brasil? Que tipo de outra pandemia o Brasil vai enfrentar, nós estamos preparados para ela? Ou vamos
+pedir pelo amor de Deus para os Estados Unidos liberar as máscaras que ficaram presas em Miami? É um negócio que não faz muito sentido. Ninguém aqui
+pensa a cidade. Aqui deveria ter, pelos meus cálculos, no mínimo, uns 20 profissionais de várias áreas, sociólogos, arquitetos, geógrafos,
+economistas, filósofos, filósofos, é importante para pensar a cidade. E depois outra equipe pensando a cidade para 2020, 2040 e, possivelmente, um
+mais visionário,
+
+=== falcao-2020-assistencia-tecnica:u0404 p134 [CONTAGEM · horizonte de projeção da cidade · anos]
+tem muita gente, tem muitas organizações internacionais pedindo ajuda pros visionários, para as pessoas que tem visão de como deve ser a cidade,
+imagina que seja a cidade daqui a 20, 30, 40 anos, porque sem esses visionários, você não consegue pensar a cidade em quatro, três anos.
+
+=== falcao-2020-assistencia-tecnica:u0406 p134 [CONTAGEM · prazo para o congresso internacional · anos]
+Dentro da escola, o NUHAB está se tornando uma referência internacional agora, dentro do curso de arquitetura. E nós temos, dentro de 2 e 3 anos, o
+congresso internacional, que traz gente do mundo inteiro. O último que eu trouxe foi de Hong Kong.
+
+=== falcao-2020-assistencia-tecnica:u0407 p134 [CONTAGEM · municípios com problema fiscal · municípios]
+CCAU-2: Então você tem um instrumento poderosíssimo aqui, a questão é: quem vai? E nós temos outro dado para completar essa pesquisa que é o seguinte:
+desses 5 mil e 8 municípios que nós temos no Brasil, quase 3.500 municípios tem problema fiscal seríssimo, ele arrecada menos do que a folha de
+pagamento do servidor público. Mais de 3.500 municípios no Brasil arrecadam menos do que é necessário, então o que acontece? Esse pessoal consegue de
+vez e quando; você chega lá em Brasília, no Congresso, e por isso nós temos 40 partidos, o despachante eleito vai lá tentar conseguir uma verba em um
+ministério e trocar isso para conseguir um apoio para as próximas eleições, essa é a realidade brasileira.
+
+=== falcao-2020-assistencia-tecnica:u0410 p135 [CONTAGEM · habitantes de cidades novas · habitantes]
+Toda a experiência internacional para as cidades, até para a classe média, são áreas no valor de terra baixo, em todos os lugares no mundo. Eu
+desconheço um lugar; eu conheço praticamente as 10, as 20 principais cidades no mundo hoje, fazendo cidades novas de 40 mil habitantes, 50 mil
+habitantes, praticamente em todas elas é onde o valor da terra é baixo. Qual é o problema? O recurso para fazer transporte, para fazer isso e aquilo,
+ninguém quer morar lá porque é longe. O governo tem que subsidiar e vai por aí afora. Então isso é um quadro, uma 1.3 Entrevista com o coordenador da
+graduação em arquitetura e urbanismo do IFF 1. Como descreve o diferencial do curso perante os demais cursos da cidade?
+
+=== falcao-2020-assistencia-tecnica:u0419 p137 [PERCENTUAL · alunas mulheres no curso · %]
+Fizeram revisão da bibliografia que vai virar artigo daqui a pouco e o resultado foi que 70% do curso são de mulheres, porém a maior parte da
+bibliografia do curso é de autoria de homens europeus, então tem a preocupação de inserir autoras e de outras regiões do mundo.
+
+=== falcao-2020-assistencia-tecnica:u0420 p137 [PERCENTUAL · egressos atuando em arquitetura · %]
+CCAU-3: Falando primeiro dos alunos, fizemos uma pesquisa dos egressos, mas sei que mais de 50% estão atuando em arquitetura e urbanismo. E lá tem o
+índice de em qual área, pública ou privada, porém esse dado assim, quando entrei na coordenação, nós não tínhamos um banco de dados de egressos com
+contatos, então teve pouco retorno. Então essa pesquisa feita tem o Quanto aos professores, temos a seguinte problemática: a maioria deles é dedicação
+exclusiva, então eles acabam em sua maioria sendo focados no ensino, isso faz parte de uma ação pública. Os que não são atuam no setor privado.
+
+=== falcao-2020-assistencia-tecnica:u0421 p137 [PERCENTUAL · alunos da região Norte Fluminense · %]
+CCAU-3: 99% é da região Norte Fluminense, um ou outro vem de fora do Estado. É uma exceção vir de outro Estado e isso demostra o compromisso do IFF
+com o ensino regional, com a interiorização da educação. Também é um caráter, que também está previsto no projeto pedagógico do curso, que é um acesso
+pelo vestibular e não pelo ENEM; então, como não é por ENEM atualmente, os alunos não conseguem fazer inscrição pelo SISU64, e acaba tendo um controle
+maior e abrangendo mais a região. Assim, um aluno lá de Goiás não vai vir fazer a inscrição e o vestibular aqui. O que acaba regionalizando mais, e
+isso é um ponto positivo. Mas no novo projeto pedagógico fizemos também uma inserção pelo ENEM, porém vamos controlar 64 O Sisu (Sistema de Seleção
+Unificada) é o sistema informatizado do Ministério da Educação, no qual instituições públicas de ensino superior oferecem vagas para candidatos
+participantes do Exame Nacional do Ensino Médio (Enem), no qual os alunos com as melhores notas são selecionados para as vagas. (MEC, 2020).
+
+=== falcao-2020-assistencia-tecnica:u0422 p138 [PERCENTUAL · vagas ofertadas pelo ENEM · %]
+o percentual, vamos dizer quantas vagas pelo ENEM vamos querer no curso, para ampliar um pouco esse horizonte. Por exemplo, se fizermos 10% de vagas
+pelo ENEM, eu acredito que mais pessoas de fora da região Norte Fluminense venham para o curso.
+
+=== falcao-2020-assistencia-tecnica:u0427 p139 [CONTAGEM · duração do curso · anos]
+7. Como avalia a preparação dos futuros profissionais para os diferentes tipos de clientes quanto CCAU-3: Eu acredito que a nossa matriz vigente, que
+é a reformulada, é uma matriz que contempla o momento histórico que o Brasil estava se instrumentalizando, estava se tornando técnico, tinha uma gama
+de características para isso, que era pegar o arquiteto para se inserir numa determinada área da indústria. Assim, como toda a educação pós-revolução
+industrial, o objetivo não era preparar o cidadão para uma análise crítica, e sim para ocupar um espaço na Atualmente, a reformulação do curso mudou
+bastante; ela se deu para a construção do novo sujeito, o sujeito do século XXI, que não se encaixa mais na esteira de produção por causa
+automatização dos processos, apesar da indústria da arquitetura ser super atrasada, nós construímos como no início do século XX, talvez do século XVI
+para cá, porém esse sujeito que vem, ele já não é mais esse sujeito que tínhamos no início da década de 90 e no início dos anos 2000. O sujeito atual
+não é mais esse, é um sujeito que pensa diferente, mais crítico, com mais acesso à informação, que não a se encaixa numa hierarquia industrial, então
+fizemos essa reformulação que priorizasse a criatividade e a autonomia da pessoa. Sabemos que a velocidade da ciência aumentou muito, a informação
+passa a ser muito mais rápida; então, o que ensinamos no curso em cinco anos, pode ser que o aluno que aprendeu um conteúdo no primeiro período, se
+forme com conteúdo defasado. Então entendemos que a importância nesse período histórico agora é formar pessoas mais críticas capazes de aprender,
+desaprender e reaprender. Então não buscamos depositar mais esses conteúdos. “O curso era muito tecnicista”, e realmente era, não desmerecendo, era a
+visão daquele mundo e visão do próprio Instituto, de formar um eletrotécnico, um mecânico, de formar para suprir a demanda industrial. Agora não,
+então priorizamos aumentar a carga horária de disciplinas que sejam de análises mais críticas, as disciplinas, por exemplo, de urbanismo, paisagismo e
+arquitetura. Agora, as mais tecnicistas, que mudam constantemente, ou fundimos com outras disciplinas ou tornamos optativa. Nós
+
+=== falcao-2020-assistencia-tecnica:u0429 p140 [CONTAGEM · carga horária do projeto integrado · tempos]
+8. A disciplina de projeto de habitação de interesse social faz parte da matriz curricular do curso CCAU-3: Ela sempre fez parte, mas mudou de
+posições várias vezes. Agora, na nova matriz, ela se fundiu com outra disciplina de Urbano III e se tornou projeto integrado com 8 tempos, o penúltimo
+projeto integrado. Ou seja, resolvemos e vimos que eram disciplinas separadas e os projetos de habitação mais bem-sucedidos sãos em áreas já
+consolidadas, sem remoção, não é pegar um povo e jogar para além das margens da cidade. Então ela virou Arquitetura e Cidade, alguma coisa ligada a
+isso, mas vai tratar de habitação de interesse social, vinculado ao projeto urbano em áreas consolidadas, assim ela ganhou um plus. Ela teve um
+acréscimo de mérito Essa mudança foi por uma questão chamada de interdisciplinaridade, não foi pela ATHIS nem pela Lei, fizemos uma análise de
+disciplinas que já tinham ensaios. Essas tentativas, por causa de descompasso dos professores, da falta de tempo (não tínhamos tempo de conversar
+entre nós), o professor achava que estava fazendo algo integrado, mas acabava confundindo a cabeça do aluno e foi melhor separar. Então entendemos que
+só funcionaria se tivéssemos todos os professores juntos em todas as etapas, para facilitar a comunicação e evitar erros de informação para os alunos,
+apesar de que isso vai acontecer de uma forma ou outra, 9. O curso possui algum projeto de pesquisa, extensão ou escritório modelo atuando com a
+CCAU-3: Pesquisa, projeto de extensão, eu não me lembro se tem em vigor, eu te aconselho a procurar no site do IFF no CTB, onde tem todos os projetos
+em vigor, e você vai lá e filtra os temas. O escritório modelo, há muitos anos, tentamos implementar ações mais efetivas, eu tenho dois anos de
+coordenação e pretendo ficar esses dois anos, porque tenho mais interesses.
+
+=== falcao-2020-assistencia-tecnica:u0433 p141 [PERCENTUAL · brasileiros que nunca usaram arquitetura · %]
+Eu vou falar é claro no lugar como um urbanista, mas não especializado. Eu acho que é uma conquista assim como o SUS, da mesma forma que o SUS está
+pela saúde, a ATHIS está pela arquitetura. Assim eu vejo muita gente falar sobre o assunto, muito trabalho acadêmico falar sobre o assunto. Não sei se
+é por falta de interesse institucional, isso fica em aberto na minha cabeça, por causa da burocracia, mas eu entendo que é uma ação muito importante e
+que, assim como o SUS, o brasileiro sempre renegou (não sei se renegou é uma palavra adequada), enfim, o brasileiro não entendia a importância do SUS
+até a pandemia acontecer; eu acho que a ATHIS vai cair na cabeça do brasileiro: “olha, precisamos de arquitetura, é um bem para nossa própria
+qualidade de vida, seja para qualidade urbana, seja para qualidade habitacional, ventilação, conforto lumínico, tudo aquilo que imaginamos”. Eu penso
+que tem que ser um trabalho de divulgação muito importante, primeiro da profissão, porque 80% dos brasileiros, de acordo com a pesquisa do CAU em
+2015, não sabem, nunca utilizaram a arquitetura. Então eu não aceito nenhum argumento que fala que o mercado está saturado, porque só trabalhamos com
+20% do mercado. Existe um problema profissional, que nós não sabemos lidar ainda, que é como atingir 80% dos brasileiros. Como atingir isso? Primeiro
+dizer o que é a profissão, que não é uma profissão para os ricos. Depois entender a ATHIS, tentar explicar o que seria a ATHIS para a população e,
+assim, acredito que teríamos ações mais amplificadas. As pessoas buscarem a ATHIS, assim como buscam consultas, assim como buscam tratamentos. Claro
+que uma coisa, há analogia entre os serviços, mas claro que a saúde é em si é uma necessidade, não sei se vou dizer que mais essencial, mas caso de
+vida ou morte; a arquitetura em alguns
+
+=== falcao-2020-assistencia-tecnica:u0435 p142 [CONTAGEM · tempo de existência do curso · anos]
+2. Entrevistas com os docentes da disciplina de habitação de interesse social 2.1 Entrevista com o docente da disciplina de Habitação de Interesse
+Social do ISECENSA 1. A disciplina de projeto de habitação de interesse social faz parte da matriz curricular do curso DHIS-2/GHISCG: Na realidade, no
+caso do ISECENSA, me parece que desde a criação do curso, e eu acho que agora vai fazer 20 anos no ano que vem, então desde 2001, houve alguma
+abordagem ao longo do curso, mas eu particularmente entrei na instituição em 2013. E eu entrei solicitando, pois a minha prática é habitação social;
+então o coordenador tem uma disciplina que é a de Projeto Integrado I, que é uma disciplina que discorre sobre habitação de interesse social nos três
+campos do ISECENSA, que é de arquitetura, urbanismo e paisagismo.
+
+=== falcao-2020-assistencia-tecnica:u0439 p143 [CONTAGEM · comunidades favelizadas mapeadas · comunidades]
+Então, ao longo do semestre, no decurso da disciplina, visitas são realizadas nas comunidades selecionadas, no próprio núcleo de habitação nosso; nós
+temos um setor do núcleo chamado MAPEABES, onde nós mapeamos todas as comunidades favelizadas da cidade de Campos. No início, elas estavam
+quantificadas em 52 comunidades e agora elas já estão em 49, porque uma incluiu a outra, teve um movimento lá na comunidade e elas foram incorporadas.
+Então, nesse contexto, trabalhamos na linha projetual, que tem que ser elaborada frente à visita que se faz à comunidade, abordagem que se faz com a
+associação de moradores. A associação de moradores é um elemento importante que nos permite acessar os locais com segurança, para que possamos
+conseguir os dados necessários. Nós fazemos além da visita de campo, entrevista com os moradores e com o presidente da associação de moradores
+estendendo esse diálogo até líderes comunitários da comunidade que se prestam a trazer informações importantes. Nesse contexto a disciplina aborda
+essa prática projetual e ela discute também seminários que vão buscar o conhecimento de ações voltadas para habitação social, no momento que se
+pesquisa empreendimentos habitacionais que foram realizados, marcadamente com certa qualidade arquitetônica até 1964, quando houve o golpe militar,
+pouco tempo depois criaram o BNH e padronizaram a produção habitacional para as camadas sociais. Então são feitas pesquisas relacionadas aos conjuntos
+habitacionais de várias relevâncias tanto de São Paulo e Belo Horizonte, tem Realengo, Lagoinha e Pedregulho, que foi um projeto importante. Nessa
+etapa, o objetivo é perceber através da leitura e da pesquisa, quais foram essas diretrizes projetuais e conceituais a partir do momento que o
+profissional da arquitetura tem a necessidade de interagir com a dinâmica do local. É importante se compreender a dinâmica projetual, mas também o
+viés sociológico que tem uma importância nesse contexto de análise desse processo. Então essa
+
+=== falcao-2020-assistencia-tecnica:u0446 p145 [CONTAGEM · tempo de elaboração de projeto · anos]
+[Relatando a sua prática profissional nesta temática o agente diz que sempre teve o interesse nela, por ter vivido em um bairro no Rio de Janeiro
+cercado pelos morros, os quais ele frequentava na infância e presenciava as condições de ineficiência habitacional. Porém, só começou a se dedicar ao
+tema a partir da especialização em Sociologia na UERJ, da qual resultou na monografia que foi apresentada no Fundo de Alimentação da ONU (FAU),
+sediado DHIS-2/GHISCG: Eu fiquei três anos elaborando um projeto de atuação nessas comunidades, que me foi informado que ao momento que eu terminasse
+esses estudos, eu seria alocado em algum lugar em que o órgão tivesse interesse em requalificar o espaço de moradia das pessoas.
+
+=== falcao-2020-assistencia-tecnica:u0450 p146 [PERCENTUAL · população concentrada em grandes cidades · %]
+DHIS-2/GHISCG: Eu penso que essa décima questão tem uma gravidade tamanha, porque, na verdade, eu ontem inclusive estava ouvindo uma entrevista de um
+infectologista de São Paulo, falando que essa questão da pandemia tem 3 estágios de ocorrência. O primeiro é aquele que é a partir do momento que se
+verificou que isso estava se disseminando. O segundo estágio é justamente essa disseminação nas grandes cidades e nas metrópoles, que concentram, nós
+sabemos, 80% da população brasileira. Agora que ele estava muito preocupado porque, na realidade, o grande problema seria no momento que essa
+disseminação se interiorizasse e, então, na impossibilidade de um atendimento melhor, visto que as cidades menores não têm essa capacidade de
+atendimento. Então esse momento da pandemia, que é uma preocupação dos profissionais que lidam com habitação social, que uma das prerrogativas
+principais de tratamento da doença é justamente o afastamento, o isolamento social. E eu pergunto, como é que você, na favela, que tem um barraco de
+20 m² com dez pessoas, faz esse afastamento, como
+
+=== falcao-2020-assistencia-tecnica:u0462 p149 [CONTAGEM · tempo na Empresa Municipal de Habitação · anos]
+DHIS-2: Da minha experiência foi como falei, na Empresa Municipal de Habitação, nesses quatro anos; depois, desenvolvendo em outros governos,
+desenvolvendo projetos de habitação.
+
+=== falcao-2020-assistencia-tecnica:u0464 p150 [CONTAGEM · casas previstas no projeto habitacional · casas]
+que existia ali e a população toda, vizinha ao Flamboyant; essa população do Flamboyant e toda a redondeza fez um grande abaixo assinado, não
+aceitando a instalação de habitação social naquele lugar, e o governo acatou isso, não levou essa população porque ia agredir a área dos moradores
+dali. Foi muito triste, eu vivenciei isso, eu vi isso de perto, que isso não é só “conversa de academia”, não está nos estudos, está na realidade. Às
+vezes os estudos tratam a realidade, é lógico, mas eu vivenciei isso, eu estava lá. Isso foi acatado e eu discuti isso, mas o poder público acatou,
+porque tem várias questões envolvidas, a questão do voto, e essa população não pôde usar aquela área. Ao mesmo tempo, numa área na Tapera, tínhamos o
+projeto de construir 400 casas, mas eles tinham o projeto – eles, a prefeitura, outro setor - para construir 724 casas, onde daria 400. Qual a
+diferença? Porque fazíamos o projeto de conjunto habitacional, com área de recreação, área verde, de todos os equipamentos necessários e eles
+colocaram tudo de casa. E como que atende à lei de parcelamento do solo? “Mas próximo dessa área tem uma casa”, e a conversa fica difícil, porque não
+é por aí. Qualquer população que você trouxer vai demandar que tenha posto de saúde, a creche, ou seja, todos os equipamentos necessários. E a
+conversa vem sempre no sentido de tantas casas, e não ouvimos tantos conjuntos habitacionais que incluirão toda a população que usará esse espaço.
+
+=== falcao-2020-assistencia-tecnica:u0466 p150 [CONTAGEM · quartos por moradia · quartos]
+Assim, eu ou você gostaríamos de receber um projeto padrão? Então por que o José vai receber um projeto padrão? Quantas pessoas vão morar naquela
+casa? Na prefeitura, tivemos uma experiência que foi referência: o conjunto da Chatuba, que foi um conjunto projetado para as pessoas, para as
+famílias definidas. Então construíamos casas para o seu fulano, para o seu ciclano, porque foi feito um levantamento das famílias que ocupavam ali a
+Chatuba, a beira do canal67, e sabíamos que tinha o Seu José, que era viúvo, morava sozinho e precisava de 1 quarto.
+
+=== falcao-2020-assistencia-tecnica:u0468 p150 [CONTAGEM · extensão do Canal Campos-Macaé · km]
+67 O canal citado pela entrevistada é o Canal Campos-Macaé, que é uma das maiores obras da engenharia do século XIX e idealizado pelo inglês John
+Henry Freese com o objetivo de ligar o rio Paraíba do Sul ao rio Macaé. Ele atravessava a região das restingas e alagadiços utilizando parte do leito
+das lagoas de Jurubatiba, Carapebus, Paulista e Feia. O objetivo da construção era facilitar o escoamento da produção açucareira, através do canal, ao
+porto de Imbetiba em Macaé, seguindo para o Rio de Janeiro. Sua construção começou em 1844, dependendo da mão-de-obra escrava e foi considerada obra
+“faraônica” para época, o canal de 109 km foi inaugurado em 1861, somente começando a operar em 1872 com viagens regulares do vapor Visconde.
+Atualmente é tombado pelo Instituto Estadual do Patrimônio Histórico – INEPAC. (INEPAC, 2002).
+
+=== falcao-2020-assistencia-tecnica:u0470 p151 [CONTAGEM · largura mínima de calçada · m]
+Para mim, falta sensibilidade, vontade, e falta vontade porque falta, primeiro, sensibilidade, sensibilização com a questão. Como eu falei, se tem
+tantos prédios no centro vazios, por que essa população não pode ocupar? Então é complicado, pois ainda tem essa visão que tem que ser na periferia,
+de que essa população tem que ficar afastada, ficar recolhida, e os governos vêm atuando dessa forma. Era uma briga minha na prefeitura que a ela não
+cumpre a legislação municipal, tanto que não temos RRT, não tinha, a empresa que vai construir é que tem, o arquiteto, o autor do projeto, não, a
+prefeitura que é autora do projeto. E não tem o olhar criterioso de se aquilo pode ser feito ou não. E a questão da habitação e o descumprimento da
+legislação vem desde o cumprimento do tamanho, da dimensão dos ambientes, até o lote, dos afastamentos, do arruamento, o parcelamento do solo é muito
+descumprido. A calçada mínima aqui em Campos é de 2 metros; se você olhar os conjuntos, tem 1 metro e meio. Eu discutia no governo de Rosinha, um dia
+eu fui tirada de uma sala (eu falo isso, não tem problema nenhum), eu estava abordando a legislação para a Secretaria de Ação Social e a Empresa de
+Habitação, as pessoas envolvidas, porque estava iniciando o governo; na questão de fazer as casas, que aquele loteamento apresentado não cumpria as
+exigências, não poderia ser daquela forma, quando veio uma pessoa do secretario, um mero subsecretário, e disse: “gente, não considera nada disso que
+ela falou” e me chamou para sair, “não considere em nada”. Eu saí, muito chateada, e falei: “você está dizendo para mim que a próxima vez que eu falar
+de legislação eu
+
+=== falcao-2020-assistencia-tecnica:u0480 p154 [CONTAGEM · alunos reprovados na disciplina · alunos]
+sua profissão, que aquele ramo vai ser o que você vai seguir. Poucos alunos são assim. Na disciplina, chegamos a ter reprovação, tivemos três ou
+quatro reprovados na disciplina, mas só reprovaram porque não entregaram nada, se tivessem entregado o mínimo, não teriam sido reprovados, porque nem
+eu nem a DHIS-3 temos esse perfil. Mas eu senti neles uma boa receptividade. Não sei se eles gostariam, alguns eu sei que até fariam aquilo como
+profissão, mas talvez não a maioria, acho que a maioria ainda não.
+
+=== falcao-2020-assistencia-tecnica:u0486 p155 [CONTAGEM · metragem máxima da habitação de interesse social · m²]
+DHIS-4: Na verdade, eu tenho muitas críticas. Os alunos não fazem ideia do que é Habitação de Interesse Social. Se você fala para eles: “como é que
+vou te explicar”? Mas tem como explicar isso. Eles estão acostumados a fazer habitação, a glamourizar a Habitação de Interesse Social. Quando eu digo
+glamourizar, eu digo que vamos fazer uma boa ação, vamos fazer uma Habitação de Interesse Social, e os alunos respondem que até 120m² é muito pouco,
+pois é para passou de 100, deixa de ser Habitação de Interesse Social. Não é que não vamos dar uma habitação de qualidade, mas se eu aumentar além
+desse valor de metragem, primeiro, ele não tem direito à luz social, à água na tarifa social, ao cartório numa taxa reduzida; se ele quiser 70 A
+entrevistada percebe com suas experiências nas prefeituras citadas que a maior parte dos profissionais na maioria das prefeituras não trabalha todos
+os dias, já que a grande parte deles não é concursado e o salário recebido não corresponde ao tempo de trabalho de 40 horas semanais, o que
+impossibilita a sua dedicação às necessidades da cidade.
+
+=== falcao-2020-assistencia-tecnica:u0499 p158 [CONTAGEM · tempo à frente da diretoria de estudos habitacionais · meses]
+DHIS-2/GHISCG: Temos trabalhado na gestão há 6 meses à frente da Diretoria de Estudos Habitacionais e Urbanísticos, e nós viemos desenvolvendo, ao
+longo desse tempo, uma proposta de política habitacional para o município voltada na requalificação das habitações. Isso foi uma prática que se
+iniciou no NUHAB, que foi um dos motivos que ocorreu esse convite para que eu pudesse assumir essa pasta, no sentido de que a academia e o poder
+público interagissem conforme as prerrogativas da Lei federal. Em cima disso, já tínhamos alguma experiência de algumas comunidades que tinham sido
+realizadas pelo corpo docente, experiências projetuais, que conseguiu estabelecer uma dinâmica operacional do projeto e das condições possíveis de
+recuperação desses espaços. Então isso é a Assistência Técnica clara, ela é visível, pois se vê o engajamento dos profissionais nessas comunidades
+para se propor a recuperação e estabelecer o repasse financeiro, que chegamos a fazer um tipo de abordagem junto aos agentes financeiros, mas que em
+função dessa pandemia, não conseguimos avançar. Ou seja, desde setembro (2019)
+
+=== falcao-2020-assistencia-tecnica:u0501 p159 [CONTAGEM · área da casa entregue · m²]
+codificamos como bairros sociais, que é exatamente a forma de se estabelecer a ocupação de terras urbanas, principalmente no contexto de que a moradia
+é o maior requisito que as pessoas, que a população de baixa renda tem. E uma das dinâmicas que sempre foi colocada na condição habitacional, na
+habitação social, foi a demarcação de lote, então as pessoas recebem um a casa de 40m², mas com terreno de 125m² e aí ela começa a fazer, aumentar,
+colocar mais um, e coloca um bar, coloca uma birosca para suportar uma atividade econômica. Isso, na realidade, gera outra condição projetual que não
+foi pensada pelos técnicos. Cabe lembrar, que é importante, que o técnico não é o gestor da vontade alheia dos moradores, então quando projetamos,
+estamos sempre com a informação possível, de como que as pessoas recebem, quais são as demandas por elas repassadas, para que possamos interagir com
+aquilo que está sendo solicitado. Então nós já conseguimos esse programa habitacional, chamado de bairros sociais, que ele é composto de uma série de
+elementos construtivos, elementos espaciais, então dentro dos bairros sociais, utilizamos a experiência das células urbanas, aonde vamos assentando
+moradias, que nós criamos, todas elas, com alusão à proteção, inclusive nós fomos nos inspirar na natureza, então as moradias têm denominações de
+abrigos da natureza: casco, concha, coral.
+
+=== falcao-2020-assistencia-tecnica:u0504 p160 [CONTAGEM · prazo de execução da casa · dias]
+de 50m² fique pronta em 5 dias. Para que isso possa ser financiado pelo agente financeiro, que ele receba a casa pronta, com material de qualidade e
+que possibilite ser ajustado ao sistema financeiro, nada deve ser dado; compreendemos que a pessoa quando tem interesse em cuidar do que é seu,
+realmente vai querer adquirir (lógico que em um valor muito menor), mas que ela tenha a possibilidade de adquirir em um valor mais baixo, para que ela
+possa então cuidar Essa dinâmica foi importante, eu não acredito que seja ainda uma política pública, ela ainda é um esboço de um programa que estamos
+estabelecendo; porque, na minha compreensão, a política teria que ser inerente a todos os estados e municípios, isso tinha que vir numa forma
+conceitual para todos aqueles que necessitam atender esse problema. Eu penso que cada município busca uma dinâmica alternada que permita enquadrar
+esse processo. Agora, uns tem mais validação, outros conseguem atingir melhor; mas nessa situação, que ocorreu agora que viemos trabalhando desde
+setembro e quando chegou na parte que viemos aprimorando todas as dinâmicas no final, ainda que nós estejamos trabalhando toda semana (2 vezes por
+semana nós trabalhamos online), estamos avançando nesse sentido. Eu acredito que, no mais tardar em julho, nós conseguiremos ter isso tudo já
+estabelecido para poder divulgar na sociedade, ouvir como é que a gestão pública vai lidar com esse aspecto. Mas é importante esclarecer que essa
+necessidade ela se faz premente porque, com essa condição atual, eu penso que está se agravando cada vez mais essa situação de segregação
+socioespacial na cidade, de uma fragmentação territorial; rico mora de um lado e pobre mora no outro, e a cidade não opera essa condição de
+sociabilidade, exatamente porque o contexto econômico é aquele que está mais DHIS-2/GHISCG: O desafio é compreendermos ou, pelo menos, buscar a
+compreensão dessas camadas sociais para que elas consigam efetivamente se sentirem inseridas no contexto social da cidade. É lógico que a cidade,
+sendo objeto de uma sociabilidade para todos esses cidadãos, tem a necessidade de estabelecer posturas e parâmetros para que isso possa se
+desenvolver.
+
+=== falcao-2020-assistencia-tecnica:u0510 p162 [CONTAGEM · duração do mandato do gestor · anos]
+[Outra pergunta surgiu: estaria nesse esboço uma forma dele ser obrigatório de alguma forma, aplicado para futuros governos municipais, para não ser
+uma política de governo, de modo a DHIS-2/GHISCG: Pois é, esse seria o único recurso, na verdade, você só pode estabelecer uma rotina operacional
+através de uma lei municipal. Então se isso tudo que nós estamos trabalhando, estudando, desenvolvendo, vier a ser útil para cidade, alguém pode
+propor que vire lei. Fora isso, o gestor público, que está lá de 4 em 4 anos, faz a sua política, vamos dizer assim.
+
+=== falcao-2020-assistencia-tecnica:u0513 p163 [PERCENTUAL · orçamento federal destinado à HIS · %]
+DHIS-2/GHISCG: Nós ainda estamos fechando um pouco esse quadro, mas temos uma impressão que o quantitativo não é tão expressivo na cidade, não é uma
+coisa absurda. Mas o qualitativo é bem preocupante, porque Campos tem uma característica que no RJ não temos, que é a topografia; então Campos tem um
+terreno plano, que poderia ser um subsídio para melhorar a qualidade projetual. Mas as pessoas, no intuito de se alojarem, por não terem a capacidade
+financeira de adquirir um imóvel, eles vão cada vez mais ocupando e construindo Se nós tivéssemos exatamente um programa que atendesse essa situação,
+como a lei da ATHIS; está na lei que todo cidadão que receba entre 0 (0 é economia informal), ele tem direito a um projeto e a um engenheiro
+acompanhar a obra. Também penso que só o município estabelecer essa contrapartida econômica para essa situação ser desenvolvida nele, isso fere o
+contexto da lei 11.124, que fala de um sistema nacional de HIS, ou seja, 2% do orçamento da UNIÃO e 1% dos Estados e municípios deveria estar sendo
+direcionado para a HIS. Ou seja, existe um conjunto de leis que já estabelece essa condição, a situação é colocar em prática, ir colocando em prática
+com outros instrumentos que podem ser agregados, como outorga onerosa. Vamos colocar São Paulo, que ano passado arrecadou 2 milhões de outorga onerosa
+e destinou efetivamente para HIS. Eu estive em um seminário com o professor Nabil Bonduki, que é vereador hoje em São Paulo, ele fala isso de uma
+forma muito clara e ele foi muito bacana no seguinte sentido: não fez menção a ele, de estar presente como vereador, mas a presença de um arquiteto
+estar lá dentro, de ver isso nos olhos de um arquiteto, se faz valer importante, ou
+
+=== falcao-2020-assistencia-tecnica:u0514 p164 [CONTAGEM · pessoas desabrigadas no município · pessoas]
+seja, aqueles que constroem excedente vão ser compilados a estabelecer uma verba que acaba se direcionando a essa habitação social. Então você tem
+diversos parâmetros que podem ser perfeitamente estabelecidos para essa condição de suporte da HIS. Lembrando que, haja esse comprometimento das três
+esferas de governo, que permitam estabelecer esse repasse de verba, um fundo direcionado, para que se destine diretamente essa verba para os programas
+Então na condição quantitativa, temos de 12, 13 mil pessoas que não sejam aquelas desalojadas, mas aquelas realmente desabrigadas, no primeiro
+trabalho que fizemos; a qualitativa é muito preocupante, pois quando você ainda tem alguma relação com algum profissional da construção civil, que
+bota um tijolo e levanta um telhado, a condição é um pouco mais adequada, mas quando é uma situação adaptada, fica muito mais difícil realmente.
+
+=== falcao-2020-assistencia-tecnica:u0525 p168 [CONTAGEM · unidades habitacionais do empreendimento · unidades]
+Estadual de Habitação. Ela ofereceu para o Município uma verba; e para conseguirmos essa verba, temos que cumprir um checklist. Quem começa o processo
+é sempre o Fundo de Habitação, juntando esses documentos, incluindo a planta do terreno, área disponível e o projeto; é um momento que começamos a
+conversar com os arquitetos. Não sei se em outro município ocorre dessa forma, mas a nossa equipe de arquitetura não vai para a rua, para a comunidade
+saber como que é a comunidade antes de desenvolver um projeto. Temos uns projetos que não conseguimos entender. Por exemplo, no “Minha Casa, Minha
+Vida”, no primeiro momento, a elaboração do projeto é feito pela Prefeitura, seguindo parâmetros federais, mas feito pela Prefeitura; então eu entendo
+que o nosso grupo de arquitetura poderia, ali dentro daquele projeto, discutir com a comunidade, discutir com outros profissionais que não sejam
+arquitetos sobre a construção. Mas isso não ocorreu, e então você coloca um monte de pessoas dentro de um bloco, com 16 apartamentos, e as pessoas mal
+conseguem viver; eu não conseguiria viver em um apartamento, porque a vida toda eu vivi em casa e, como assistente social, percebemos a realidade,
+quer dizer, a dificuldade dessas famílias de ficarem nesses empreendimentos. Então, poderia ser uma situação que, se viessem desde o momento inicial
+de projeto, eles poderiam ter pensado em outro tipo de projeto; eu sei que eles têm inteligência para isso, outro tipo de projeto que pudesse de
+alguma forma fazer com que aquelas pessoas se sentissem mais integradas naquele momento ali. Porque construímos muita coisa e, o que vemos hoje, por
+exemplo, é angustiante; percebemos em um empreendimento com 480 unidades habitacionais do “Minha Casa, Minha Vida”, sabemos que o objetivo é o
+aproveitamento do terreno, eu entendo tudo isso, mas discordo. Dessa forma, o gestor se empolga porque, quanto mais unidades, melhor para ele, em
+todos os sentidos, então se tivéssemos uma equipe que batesse um pouquinho de frente, que debatesse mais o assunto até com profissionais da
+assistência social, eles iriam entender que já não daria certo.
+
+=== falcao-2020-assistencia-tecnica:u0528 p169 [CONTAGEM · déficit habitacional total · domicílios]
+[Respondendo sobre o déficit habitacional quantitativo e qualitativo no Município, a agente diz que o setor tem apenas o quantitativo do IBGE e ele
+está defasado, e que a Prefeitura só tem um estatístico na equipe para atuar, o que impossibilita a produção de indicadores mais Temos só o
+quantitativo, que hoje seria 4.537, sendo habitações precárias: 2.034, coabitação
+
+=== falcao-2020-assistencia-tecnica:u0529 p169 [CONTAGEM · déficit habitacional total · domicílios]
+372, ônus excessivo de aluguel: 105, adensamento: 127; então, juntando todos esses fatores, temos o déficit de 4.537, que eu entendo que não seja
+isso, porque moro no Município, no bairro que é o “Residencial Praia Âncora”, que é um dos mais populosos, e tem muito mais quantidade de problema
+habitacional do que 4.000. Então, esse déficit provavelmente está ultrapassado, e também é um assunto que precisa ser mais estudado; e entra a questão
+de equipe: eu sou uma pessoa que faz tudo no Fundo de Habitação, então não dá tempo de parar e pesquisar outras fontes, por ser um momento difícil que
+eu tenho que parar tudo.
+
+=== falcao-2020-assistencia-tecnica:u0545 p173 []
+Então é isso, eu acho que depende muito da atuação das pessoas em si. Se cada uma se concretizasse de alguma forma, colaborasse, mas não é todo mundo
+que vai ganhar, porque a ATHIS tem uma limitação de valor, então você vai ter que apresentar um projeto e você vai correr contra outra pessoa. Mas
+isso não quer dizer que o projeto não será aprovado, você pode levar para o seu município. Eu acredito que você nunca pode desistir. Se você não tem o
+braço do CAU naquele momento, vamos tentar a prefeitura, o governo. Porque eu penso que se é uma coisa boa, que vai ajudar muita gente, eu duvido que
+não tenha um prefeito ou um vereador que não queira apoiar. Sempre tem uma saída, porque temos que encontrá-la, mas dá trabalho. E,
+
+=== falcao-2020-assistencia-tecnica:u0549 p174 [CONTAGEM · casas por profissional para legalização · casas]
+Como estava tendo muito pouca demanda de projeto e as pessoas estavam com dificuldade, então a entidade se preocupou com isso. E não ficaria só com um
+grupo, um escritório, seria para todo mundo, teria um sorteio, assim ninguém iria escolher o projeto. A ideia do projeto era muito legal, cada um ia
+fazer um pouquinho, nós pegaríamos um arquiteto e iríamos ter direito a, por exemplo, 5 casas para legalizar, e depois teria outro, e assim todo mundo
+estaria trabalhando; não é muito, mas é melhor que nada. Você não pode cobrar muito, porque de onde vem esse dinheiro? Isso é um problema do CAU, das
+entidades, deve ter uma lei. Fizemos até uma palestra enorme aqui, com o apoio do CAU e com outros parceiros, algumas empresas apoiaram, fornecendo a
+estrutura para que o evento acontecesse. E o evento aconteceu e nós gerimos, nós nos doamos e foi muito bacana. E tiveram casos de sucesso de
+municípios, de
+
+=== falcao-2020-assistencia-tecnica:u0552 p175 [CONTAGEM · população do município · habitantes]
+O projeto estava organizado e estávamos querendo alugar um espaço para a realização de cursos e para o atendimento ao público. Porque Rio das Ostras
+não é pequena, são 130 mil, 150 mil habitantes, apesar de que, com o problema com a Petrobrás, muita gente saiu daqui e, agora com a pandemia, fugiu
+ainda mais. Mas agora está começando a voltar, vamos ver o que vai acontecer. Se o país não se entende, nós não sabemos o que vai acontecer, se vai,
+se fica, se abre, se fecha. Acho que precisamos entender, nesse momento, que as pessoas precisam sobreviver, que não adianta você ganhar dinheiro e
+morrer. O que deveria é ter uma ação muito forte dos governos para eles abraçassem as nossas necessidades, principalmente das pessoas carentes, eu
+volto a falar das pessoas carentes porque elas são sempre as mais abandonadas. É lógico, elas que vão cair no hospital ruim, elas que vão sofrer.
+
+=== falcao-2020-assistencia-tecnica:u0561 p177 [CONTAGEM · tempo de formação profissional · anos]
+EAURO: Eu tenho muito tempo de formada, 33 anos, e, na minha época, eu aprendi de tudo, inclusive a minha faculdade tinha um lado social forte. Então
+não podemos trabalhar só para quem tem recursos financeiros, temos que trabalhar para todo mundo. Eu acredito que isso é muito mais pessoal. As
+universidades ensinam a parte técnica, se você vai se disponibilizar para trabalhar com o social, ou não, é muito pessoal. Mas as pessoas estão
+preparadas sempre, para qualquer tipo. Eu penso que é até mais fácil, eu já fiz muita coisa para gente mais simples, de bom grado, e elas se encantam.
+Porque tudo o que você faz que tem um pouco de amor, eu acho que quando você pega um cliente com mais recursos, ele acha que sabe mais que você. Por
+isso creio que é mais difícil de lidar com esse público do que o público simples, que eles estão ali para ouvir, eles têm essa humildade, e a pessoa
+de mais recursos não tem essa humildade, ela demora para confiar em você, acreditar no seu potencial. E a pessoa humilde não, ela te É até mais
+difícil lidar emocionalmente, porque elas são mais sensíveis.
+
+=== falcao-2020-assistencia-tecnica:u0566 p178 [PERCENTUAL · renda concentrada nos 10% mais ricos · %]
+Mas é muita coisa acontecendo no mundo, temos que nos preocupar em manter a democracia, mas temos que fazer uma sociedade mais justa, é minha visão,
+menos distanciamento salarial, nós temos hoje, no Brasil, 50, 45% da renda está na mão de 10% dos brasileiros, e isso é uma covardia. Isso já é triste
+demais.
+
+=== falcao-2020-assistencia-tecnica:u0569 p180 [CONTAGEM · renda familiar máxima para assistência técnica · salários mínimos]
+Art. 2o As famílias com renda mensal de até 3 (três) salários mínimos, residentes em áreas urbanas ou rurais, têm o direito à assistência técnica
+pública e gratuita para o projeto e a construção de habitação de interesse social para sua própria moradia.

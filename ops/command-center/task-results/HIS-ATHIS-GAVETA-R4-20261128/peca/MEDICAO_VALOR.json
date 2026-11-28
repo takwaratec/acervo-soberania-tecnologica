@@ -1,0 +1,27 @@
+{
+ "fila_valor": {
+  "registros": 1313,
+  "fonte": "FILA_VALOR.json",
+  "script": "corrigir_valor_r4.py (unidades ACEITA sem número da medida com 2+ números no trecho)"
+ },
+ "anotacoes": {
+  "rodada1": {
+   "arquivos": 34,
+   "linhas": 820
+  },
+  "rodada2": {
+   "arquivos": 14,
+   "linhas": 493
+  },
+  "total": 1313,
+  "ids_unicos": 1313,
+  "cobrem_a_fila": 1313
+ },
+ "desfecho": {
+  "aceitas": 1188,
+  "revisar": 123,
+  "excluidas": 2,
+  "anotacoes_com_valor": 1190,
+  "anotacoes_descartadas_com_motivo": 123
+ }
+}

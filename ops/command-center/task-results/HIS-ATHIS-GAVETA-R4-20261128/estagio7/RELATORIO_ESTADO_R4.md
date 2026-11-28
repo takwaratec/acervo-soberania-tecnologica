@@ -4,7 +4,7 @@
 
 - **18.176** no lote · **4.222 ACEITA** · **6.353 EXCLUIDA** · **7.601 REVISAR**
 - Gates **G1..G9 = 0**
-- Segundas medidas (`outras_medidas`): **312** — medidas registradas no total: **4.534**
+- Segundas medidas (`outras_medidas`): **313** — medidas registradas no total: **4.535**
 
 ## O que a leitura dirigida do valor entregou
 
@@ -28,6 +28,13 @@ linha, redisparou só as faltantes e exigiu o arquivo como único entregável. S
    segunda medida — subcobertura conhecida.
 2. **104 denominadores** com âncora literal que não ecoa as palavras da base.
 3. **O corpus não prova** que os dados de terceiros citados pelas obras sejam verdadeiros, nem causalidade.
+
+## Fila do valor (registro conferível)
+
+- **1313** unidades na fila (`FILA_VALOR.json`)
+- **1313** anotações gravadas (820 + 493; 1313 de 1313 unidades cobertas)
+- desfecho: **1188 aceitas**, **123 descartadas com motivo**, 2 excluídas
+- registro: `peca/MEDICAO_VALOR.json`
 
 ## Fichas
 
