@@ -1,0 +1,3 @@
+{"unidade_id": "chaves-2019-reassentamento-belo-monte:u0001", "valor": null, "variavel": "sobrevivência", "descartar": true, "motivo": "'sobrevivência' não tem medida em anos no trecho; os números são anos de publicação, '40 milhões' de deslocados e a página 480 da citação"}
+{"unidade_id": "chaves-2019-reassentamento-belo-monte:u0005", "valor": null, "variavel": "entrevistas por tipo de entrevistado", "descartar": true, "motivo": "'entrevistas por tipo de entrevistado' tem quatro valores (2, 15, 28 e três), um por tipo; não há total nem valor único"}
+{"unidade_id": "chaves-2019-reassentamento-belo-monte:u0022", "valor": "500", "variavel": "famílias habitantes do bairro", "descartar": false, "motivo": ""}

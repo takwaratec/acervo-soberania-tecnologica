@@ -1,0 +1,165 @@
+{"unidade_id":"melo-2019-assistencia-tecnica:u0010","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('nine residences'); os numerais do trecho são lei (11.888/2008), ano (2008) e quadra (209)"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0015","valor":"54","variavel":"população brasileira que já construiu ou reformou (pesquisa CAU/BR-Datafolha, 2015)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0030","valor":"","variavel":"","descartar":true,"motivo":"quantidades grafadas em palavras ('nove habitações', 'dez residências', 'uma residência'); numerais são ano e quadra"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0065","valor":"3,7","variavel":"unidades habitacionais contratadas pelo programa (milhões de moradias, 2009-2014)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0076","valor":"942","variavel":"habitações precárias no Brasil em 2015 (mil habitações)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0077","valor":"3,177","variavel":"famílias urbanas com ônus excessivo de aluguel no país (milhões de famílias)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0078","valor":"332","variavel":"domicílios com adensamento excessivo no país em 2015 (mil domicílios)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0080","valor":"1.495","variavel":"déficit habitacional no estado de São Paulo (milhões de unidades)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0081","valor":"474","variavel":"déficit habitacional urbano em São Paulo (mil unidades)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0084","valor":"","variavel":"","descartar":true,"motivo":"total grafado em palavras ('quase um milhão de domicílios em condições precárias'); '960 mil' refere-se a moradias em más condições nos municípios com favelas, outra medida"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0086","valor":"870.563","variavel":"domicílios em habitação precária em 2012 (valor final da série)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0087","valor":"67,2","variavel":"total de domicílios no Brasil em 2014 (milhões de domicílios)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0089","valor":"924.812","variavel":"domicílios precários no Brasil em 2015","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0090","valor":"80","variavel":"tempo diário passado em ambiente construído (limite inferior do intervalo 80%-90%)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0139","valor":"","variavel":"","descartar":true,"motivo":"nenhum numeral quantifica as 'parcelas de território'; o trecho apenas as menciona (os numerais 4 e 2 referem-se a parques)"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0140","valor":"14","variavel":"praças previstas no projeto urbanístico","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0143","valor":"85","variavel":"escolas da rede pública na Ceilândia","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0144","valor":"13","variavel":"salas de aula da Escola Classe do Setor P. Norte","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0145","valor":"5.015,1","variavel":"área total para implantação de equipamentos públicos (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0156","valor":"4","variavel":"residências do conjunto A disponibilizadas pela Codhab","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0157","valor":"5","variavel":"residências analisadas no conjunto B","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0162","valor":"86","variavel":"orientação das fachadas dos estudos de caso 8, 2 e 6 em relação ao norte (graus)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0164","valor":"266","variavel":"orientação da fachada principal dos estudos de caso 9, 1, 4, 5, 3 e 7 em relação ao norte (graus)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0165","valor":"176","variavel":"orientação da fachada lateral voltada para o sul (graus)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0176","valor":"35","variavel":"distância da estação meteorológica do INMET ao setor das residências (km)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0177","valor":"","variavel":"","descartar":true,"motivo":"quantidades grafadas em palavras ('dez residências', 'nove foram escolhidas', 'uma foi descartada')"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0183","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('oito zonas bioclimáticas'); numerais do trecho são norma (15220), anos e parte (3)"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0198","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('dez residências', 'dez casas'); numerais são norma (15.575) e 'uma' em palavras"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0200","valor":"3","variavel":"intervalo de medição da ventilação (até 3 min)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0201","valor":"150","variavel":"iluminância geral mínima exigida pela NBR 5413 (lux)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0202","valor":"14","variavel":"medições por malha retangular definidas pela NBR 5382","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0203","valor":"0,75","variavel":"altura de medição da iluminância acima do piso (m)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0204","valor":"1,20","variavel":"altura de medição da temperatura acima do piso (m)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0207","valor":"1","variavel":"distância mínima das superfícies na medição de ruído (m)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0209","valor":"35","variavel":"nível de ruído de referência para dormitórios (limite inferior da faixa 35-45 dB(A))","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0211","valor":"8","variavel":"área mínima de abertura em relação à área do piso (NBR 15.575)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0212","valor":"10","variavel":"área mínima de abertura em relação à área do piso (RTQ-R)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0213","valor":"34","variavel":"idade da moradora (Rosely)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0214","valor":"2","variavel":"filhos da moradora (Rosely)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0215","valor":"116","variavel":"renda per capita da família (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0216","valor":"3","variavel":"ambientes da casa antes da reforma","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0218","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('duas camas'); numerais do trecho são referências de figura (41, 42, 43)"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0219","valor":"23,9","variavel":"temperatura medida na cozinha antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0220","valor":"24.8","variavel":"temperatura de bulbo seco do dia (INMET)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0222","valor":"294","variavel":"intervalo entre visitas (dias)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0225","valor":"0.3","variavel":"velocidade do ar no banheiro após a reforma (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0227","valor":"26,1","variavel":"temperatura observada na casa da Rosely (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0230","valor":"10","variavel":"nota de satisfação atribuída ao trabalho do arquiteto e da Codhab","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0231","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('família de três pessoas'); numerais são idade, endereço e data"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0232","valor":"7","variavel":"cômodos da residência no levantamento da Codhab","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0234","valor":"22,5","variavel":"temperatura medida nos ambientes antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0235","valor":"134","variavel":"intervalo entre visitas (dias)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0237","valor":"","variavel":"","descartar":true,"motivo":"o trecho não registra valor de temperatura; 1.3 é ventilação (m/s) e 203 é iluminação (lux), e a unidade declarada ('m') não corresponde à variável"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0238","valor":"28","variavel":"temperatura alcançada nos ambientes após a reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0239","valor":"19,88","variavel":"área de parede a construir (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0240","valor":"0.7","variavel":"ventilação no quarto 1 após a reforma (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0243","valor":"15","variavel":"duração da obra (dias)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0245","valor":"4","variavel":"ambientes da residência antes da reforma","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0246","valor":"","variavel":"","descartar":true,"motivo":"unidade sem variável declarada (variável e unidade nulas na origem); '1/6 da janela' não é medição coletada"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0249","valor":"22,7","variavel":"temperatura medida nos ambientes antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0250","valor":"","variavel":"","descartar":true,"motivo":"o trecho não informa temperatura do estudo de caso; 78.25 é umidade do INMET, 9.638,88 é orçamento e 3,62 é área de telhas"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0251","valor":"1,42","variavel":"área revestida da área de serviço (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0253","valor":"1,50","variavel":"altura do revestimento de parede do banheiro (texto em m; unidade declarada 'm²' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0254","valor":"134","variavel":"intervalo entre visitas (dias)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0255","valor":"27,7","variavel":"temperatura mínima nos ambientes após a reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0259","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('duas paredes'); numerais são referências de figura (79, 80)"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0261","valor":"23","variavel":"temperatura medida no banheiro antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0262","valor":"","variavel":"","descartar":true,"motivo":"apenas o valor do INMET (24.8 ºC); a temperatura do estudo de caso não é numerada no trecho"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0263","valor":"341","variavel":"dias entre visitas","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0264","valor":"27","variavel":"temperatura medida no banheiro após a reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0265","valor":"59","variavel":"ruído após a obra (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0268","valor":"3","variavel":"fiadas de tijolos acrescentadas ao pé direito","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0270","valor":"","variavel":"","descartar":true,"motivo":"quantidades grafadas em palavras ('cinco pessoas', 'três filhos'); numerais são idades (6, 8, 11) e endereço"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0271","valor":"7","variavel":"cômodos da casa","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0272","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('cinco moradores'); numerais são referências de figura (93, 94)"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0273","valor":"29,8","variavel":"temperatura medida nos ambientes antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0274","valor":"","variavel":"","descartar":true,"motivo":"trecho de memorial/orçamento, sem temperatura medida; numerais são valor do projeto, áreas e dimensões"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0275","valor":"341","variavel":"dias entre visitas","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0276","valor":"26.4","variavel":"temperatura mínima nos ambientes após a reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0277","valor":"26.4","variavel":"temperatura mínima observada no estudo de caso (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0279","valor":"10","variavel":"grau de satisfação da moradora (nota 0-10)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0280","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('família com duas pessoas')"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0281","valor":"1.000,00","variavel":"renda per capita da família (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0284","valor":"29,8","variavel":"temperatura medida nos ambientes antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0285","valor":"29,8","variavel":"temperatura observada no estudo de caso antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0286","valor":"74","variavel":"dias entre visitas","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0288","valor":"","variavel":"","descartar":true,"motivo":"o trecho trata de iluminação (78 para 307 lux) e não registra valor de temperatura"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0289","valor":"27,2","variavel":"temperatura nos ambientes após a reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0293","valor":"7","variavel":"total de pessoas que vivem na residência (família recomposta)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0298","valor":"29,8","variavel":"temperatura medida nos ambientes antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0299","valor":"","variavel":"","descartar":true,"motivo":"apenas o valor do INMET (25.8 ºC); a temperatura do estudo de caso não é numerada"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0300","valor":"13.306,36","variavel":"valor do projeto (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0303","valor":"3.45x3.96","variavel":"dimensões do novo quarto (texto em 'cm', provável erro de unidade)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0305","valor":"26.9","variavel":"temperatura mínima observada na casa após a reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0306","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('família de três pessoas')"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0307","valor":"325","variavel":"renda per capita da família (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0309","valor":"30,1","variavel":"temperatura medida nos ambientes antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0310","valor":"","variavel":"","descartar":true,"motivo":"apenas o valor do INMET (28.8 ºC); a temperatura do estudo de caso não é numerada"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0311","valor":"13.453,63","variavel":"valor do projeto (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0314","valor":"280","variavel":"dias entre visitas","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0318","valor":"0.6","variavel":"velocidade do ar na cozinha após a reforma (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0319","valor":"26,5","variavel":"temperatura mínima nos ambientes após a reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0321","valor":"","variavel":"","descartar":true,"motivo":"quantidade grafada em palavras ('família com seis pessoas')"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0322","valor":"1.247,00","variavel":"renda familiar (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0327","valor":"30,4","variavel":"temperatura medida nos ambientes antes da reforma (texto em ºC; unidade declarada '%' não confere)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0328","valor":"","variavel":"","descartar":true,"motivo":"apenas o valor do INMET (25.8 ºC); a temperatura do estudo de caso não é numerada"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0329","valor":"","variavel":"","descartar":true,"motivo":"variável 'imagens' não designa medida numérica; 72 é o intervalo em dias entre visitas"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0330","valor":"83","variavel":"iluminância da sala após a reforma (lux)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0331","valor":"28,4","variavel":"temperatura nos ambientes após a reforma (°C)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0332","valor":"","variavel":"","descartar":true,"motivo":"apenas o valor do INMET (22.4 ºC); a temperatura do estudo de caso não é numerada"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0336","valor":"35","variavel":"distância da estação meteorológica (km)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0337","valor":"9","variavel":"variação percentual da temperatura medida na casa 1 (Rosely)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0338","valor":"22","variavel":"variação percentual da temperatura na residência 2 (Soliron)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0339","valor":"20","variavel":"variação percentual da temperatura na casa 3 (Alcino)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0340","valor":"16","variavel":"variação percentual da temperatura na residência 4 (Amélia)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0341","valor":"9","variavel":"variação percentual da temperatura na casa 5 (Dalvino)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0342","valor":"-2,8","variavel":"variação da temperatura na casa 7 (Daltro), antes-depois (°C)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0343","valor":"-10","variavel":"variação percentual da temperatura na casa 7 (Daltro)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0346","valor":"","variavel":"","descartar":true,"motivo":"contagem grafada em palavras ('cinco dos casos'); os numerais 5 a 9 identificam as casas"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0347","valor":"35","variavel":"distância da estação meteorológica (km)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0357","valor":"0,13","variavel":"velocidade do ar após a obra na casa 1 (Rosely) (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0358","valor":"0,35","variavel":"velocidade do ar antes da obra na casa 2 (Soliron) (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0360","valor":"2,1","variavel":"velocidade do ar registrada pelo INMET (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0361","valor":"0,1","variavel":"velocidade do ar na casa 4 (Amélia), sem alteração antes/depois (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0362","valor":"0,2","variavel":"velocidade do ar na casa 5 (Dalvino), sem alteração antes/depois (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0363","valor":"0,22","variavel":"velocidade do ar após a obra na casa 6 (Valderi) (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0364","valor":"-0,04","variavel":"variação da velocidade do ar na casa 8 (Marly) (m/s)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0365","valor":"","variavel":"","descartar":true,"motivo":"variável 'NBR' não identifica medida; o trecho cita limites normativos (60 e 100 lux) sem percentual medido"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0367","valor":"228","variavel":"média de iluminação da casa 1 (Rosely) em relação ao mínimo de 60 lux da NBR 15.575 (% acima)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0368","valor":"371,5","variavel":"ganho de iluminação na casa 2 (Soliron) (lux)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0369","valor":"327","variavel":"média de iluminação da casa 3 (Alcino) em relação ao mínimo da NBR 15.575 (% acima)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0370","valor":"-26,6","variavel":"variação da iluminação na casa 5 (Dalvino) (lux)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0371","valor":"194","variavel":"média de iluminação da casa 6 (Valderi) em relação ao mínimo da NBR 15.575 (% acima)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0372","valor":"200,67","variavel":"iluminação após a obra na casa 7 (Daltro) (lux)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0373","valor":"394","variavel":"média de iluminação da casa 8 (Marly) em relação ao mínimo da NBR 15.575 (% acima)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0374","valor":"211,71","variavel":"iluminação após a obra na casa 9 (Rafaela) (lux)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0375","valor":"137,85","variavel":"iluminação média da residência (lux)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0379","valor":"55,87","variavel":"ruído após a obra na casa 1 (Rosely) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0380","valor":"60,68","variavel":"ruído antes da obra na casa 2 (Soliron) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0381","valor":"2,07","variavel":"variação do ruído na casa 2 (Soliron) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0382","valor":"58,07","variavel":"ruído após a obra na casa 3 (Alcino) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0383","valor":"59","variavel":"ruído após a obra na casa 4 (Amélia) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0384","valor":"66,4","variavel":"ruído após a obra na casa 5 (Dalvino) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0385","valor":"58,76","variavel":"ruído após a obra na casa 6 (Valderi) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0386","valor":"61,23","variavel":"ruído após a obra na casa 7 (Daltro) (dB)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0387","valor":"118","variavel":"média de ruído da casa 8 (Marly) em relação ao limite da NBR 10.152 (% acima)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0388","valor":"125","variavel":"média de ruído da casa 9 (Rafaela) em relação ao limite da NBR 10.152 (% acima)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0390","valor":"9,00","variavel":"área mínima normativa para sala de estar (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0391","valor":"3","variavel":"área mínima de área de serviço (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0392","valor":"25,75","variavel":"área total da residência 1 (Rosely) (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0394","valor":"55,55","variavel":"área total da residência 2 (Soliron) (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0395","valor":"4,27","variavel":"área total da residência 6 (Valderi) (m²), como grafada no texto (provável erro de digitação)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0396","valor":"93,24","variavel":"área total da residência 7 (Daltro) (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0397","valor":"","variavel":"","descartar":true,"motivo":"o trecho não quantifica ambientes abaixo do mínimo; diz 'apenas a sala' e 'apenas o quarto novo 1' em palavras"}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0398","valor":"4","variavel":"salas analisadas (estudos de caso 3, 6, 8 e 9)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0399","valor":"8,87","variavel":"área da sala da casa 8 (Marly) (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0400","valor":"12,75","variavel":"área de cozinha integrada com sala (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0401","valor":"3,00","variavel":"área mínima de área de serviço (m²)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0403","valor":"0,16","variavel":"percentual de abertura da área das janelas da sala e cozinha da casa 1 (fração)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0407","valor":"0,03","variavel":"diferença de abertura do novo quarto em relação ao parâmetro (0,03 abaixo; fração)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0409","valor":"-0,19","variavel":"média da residência 8 (Marly) em relação à norma, área de janela (fração)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0412","valor":"4","variavel":"áreas de serviço analisadas","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0413","valor":"13.500,00","variavel":"valor máximo do programa (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0415","valor":"9.638,88","variavel":"valor recebido pela residência 3 (Alcino) (R$)","descartar":false,"motivo":""}
+{"unidade_id":"melo-2019-assistencia-tecnica:u0429","valor":"89","variavel":"média de iluminação das residências em relação ao referencial de 60 lux da NBR 15.575 (% de superação)","descartar":false,"motivo":""}

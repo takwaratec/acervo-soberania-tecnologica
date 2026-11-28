@@ -1,0 +1,74 @@
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0025", "valor": "3,7", "variavel": "riqueza acumulada dos bilionários", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0026", "valor": "59", "variavel": "participação dos 10% mais ricos na renda", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0030", "valor": "21,9", "variavel": "população urbana em municípios acima de 1 milhão", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0042", "valor": "2", "variavel": "receita líquida destinada à ATHIS", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0043", "valor": "12", "variavel": "ações prioritárias do PEI ATHIS", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0048", "valor": "100", "variavel": "prazo de implementação das metas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0064", "valor": "61", "variavel": "população em concentrações urbanas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0080", "valor": "14,257", "variavel": "domicílios com inadequação de infraestrutura", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0082", "valor": "203", "variavel": "população brasileira", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0087", "valor": "10,725", "variavel": "domicílios brasileiros atingidos", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0090", "valor": null, "variavel": "tempo diário em ambiente construído", "descartar": true, "motivo": "o texto declara uma faixa de 80% a 90% do dia, não um valor único"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0094", "valor": "85", "variavel": "população residente em áreas urbanas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0096", "valor": null, "variavel": "parcelas", "descartar": true, "motivo": "a variável 'parcelas' é plural e o texto dá duas parcelas (15% e 85%), sem valor único"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0098", "valor": "56", "variavel": "domicílios em coabitação chefiados por mulheres", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0099", "valor": "76,2", "variavel": "horas de trabalho doméstico não remunerado das mulheres", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0100", "valor": "4", "variavel": "aumento da renda anual", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0101", "valor": "132.291", "variavel": "famílias ameaçadas de despejo", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0115", "valor": "14,7", "variavel": "pessoas que compraram imóvel com o programa", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0124", "valor": null, "variavel": "assinaturas do projeto de lei", "descartar": true, "motivo": "as assinaturas são 'mais de um milhão de pessoas', em palavra; os algarismos são a Lei 11.124 e '03 salários mínimos'"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0128", "valor": "61", "variavel": "projetos selecionados na Produção Social da Moradia", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0133", "valor": null, "variavel": "representantes no Conselho Gestor do FNHIS", "descartar": true, "motivo": "a composição é discriminada por segmento (12, 12, 3 e 1 representantes), sem total nem valor único"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0138", "valor": "75,5", "variavel": "recursos aplicados em urbanização e melhoria habitacional", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0182", "valor": "6.000", "variavel": "pessoas contratadas como agentes de saúde no Ceará", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0183", "valor": "40", "variavel": "jornada semanal do agente comunitário de saúde", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0186", "valor": "550", "variavel": "recursos previstos no PROESF", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0190", "valor": "64,3", "variavel": "cobertura", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0201", "valor": "50", "variavel": "porte populacional dos municípios atendidos", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0203", "valor": "65", "variavel": "recursos do FGTS destinados à habitação popular", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0207", "valor": "7", "variavel": "aspectos da moradia adequada", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0228", "valor": "70", "variavel": "tempo diário dentro de casa", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0230", "valor": "1", "variavel": "pessoas vivendo em favelas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0231", "valor": "6", "variavel": "domicílios com mais de três pessoas por quarto", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0233", "valor": "829.000", "variavel": "mortes por doenças diarreicas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0234", "valor": "110.000", "variavel": "mortes anuais por lesões em casa", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0242", "valor": null, "variavel": "temperatura interna ideal", "descartar": true, "motivo": "a temperatura ideal tem dois valores por clima: 18ºC em regiões frias e 24ºC em regiões quentes"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0243", "valor": "3", "variavel": "pessoas por cômodo dormitório", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0250", "valor": null, "variavel": "NBR", "descartar": true, "motivo": "variável 'NBR' com unidade 'g' não é medida; os números são códigos de normas (15526, 13523, 13103), frações e alturas"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0251", "valor": "60", "variavel": "países com amianto banido", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0253", "valor": "2000", "variavel": "volume nominal da caixa d'água", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0255", "valor": "1", "variavel": "altura do corrimão", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0256", "valor": "25", "variavel": "internações do SUS relacionadas a menores de 20 anos", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0258", "valor": "1.490", "variavel": "questionários aplicados", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0259", "valor": "5,2", "variavel": "idade média das crianças", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0266", "valor": "102", "variavel": "países com dados utilizados na modelagem", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0270", "valor": "10,5", "variavel": "crescimento econômico (RNB)", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0272", "valor": "41,6", "variavel": "crianças e jovens matriculados", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0273", "valor": "18", "variavel": "posições ganhas no ranking de IDH", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0278", "valor": "0,798", "variavel": "IDH do país teórico tipo 1", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0279", "valor": "58", "variavel": "população urbana vivendo em favelas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0282", "valor": null, "variavel": "sobrevivência", "descartar": true, "motivo": "as chances de sobrevivência são 1,35 a 2 (razão), não percentual; os percentuais do trecho são de renda (10–50%) e mortalidade (12,5–50%)"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0284", "valor": "10,5", "variavel": "crescimento econômico atribuído à melhoria habitacional", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0291", "valor": "8,4", "variavel": "variação percentual da pontuação do IDH", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0292", "valor": null, "variavel": "perda anual de PIB por infraestrutura não confiável", "descartar": true, "motivo": "o texto declara uma faixa de 0,1% a 0,2% do PIB, não um valor único"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0293", "valor": "80", "variavel": "anos de vida perdidos em desastres em países de renda baixa e média", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0300", "valor": "95", "variavel": "famílias com melhora na circulação interna", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0302", "valor": "11,4", "variavel": "famílias formadas por mães solteiras", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0303", "valor": "33,9", "variavel": "domicílios urbanos em favelas com chefia branca", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0311", "valor": "5", "variavel": "idade das crianças no domicílio", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0312", "valor": "39", "variavel": "intervenções de melhoria de banheiro", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0314", "valor": "52", "variavel": "famílias com membro com problemas respiratórios", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0318", "valor": "89", "variavel": "famílias com melhora dos sintomas respiratórios", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0329", "valor": null, "variavel": "saúde dos pacientes prevista pelos cuidados recebidos", "descartar": true, "motivo": "o texto declara uma faixa de 10% a 20%, não um valor único"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0331", "valor": "27", "variavel": "estados com CAU (CAU/UF)", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0332", "valor": "25", "variavel": "estoque imobiliário em déficit qualitativo", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0349", "valor": "23", "variavel": "entrevistas com CAU/UF analisadas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0379", "valor": "46", "variavel": "ações propostas", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0391", "valor": "8", "variavel": "assentamentos oficiais em Manguinhos", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0405", "valor": "30,84", "variavel": "famílias que usaram mão de obra de conhecido", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0408", "valor": "22", "variavel": "diferença de expectativa de vida conforme o local de moradia", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0421", "valor": null, "variavel": "reuniões online realizadas", "descartar": true, "motivo": "a medida é 'duas reuniões', grafada em palavra; 04, 06, 09 e 13 são partes das datas"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0438", "valor": null, "variavel": null, "descartar": true, "motivo": "sem variável e sem unidade declaradas (None); o trecho traz 5 pessoas por moradia e R$ 7.790,88 de custo"}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0445", "valor": "9,6", "variavel": "pessoas que ingressaram na pobreza", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0447", "valor": "1", "variavel": "pessoas sem acesso à moradia adequada", "descartar": false, "motivo": ""}
+{"unidade_id": "poletto-2023-assistencia-tecnica:u0459", "valor": "23", "variavel": "investimento do CAU no fomento da ATHIS", "descartar": false, "motivo": ""}

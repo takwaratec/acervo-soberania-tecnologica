@@ -1,0 +1,19 @@
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0011", "valor": "58", "variavel": "população em insegurança alimentar", "descartar": false, "motivo": "'58% of the Brazilian population'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0012", "valor": "53.06", "variavel": "famílias em segurança alimentar", "descartar": false, "motivo": "'53.06% of families had a food and nutritional security situation'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0016", "valor": "828 milhões", "variavel": "pessoas convivendo com a fome", "descartar": false, "motivo": "'subiu para 828 milhões'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0041", "valor": "quatorze", "variavel": "questões da escala EBIA", "descartar": false, "motivo": "'contendo quatorze questões'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0042", "valor": "onze", "variavel": "ODS ligados ao ODS 2", "descartar": false, "motivo": "'onze dos dezessete possuem ligação direta' (dez outros + o próprio ODS 2)"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0044", "valor": "sete", "variavel": "ODS ligados a questões agrícolas", "descartar": false, "motivo": "'pelo menos sete objetivos'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0056", "valor": null, "variavel": "taxa de desnutrição", "descartar": true, "motivo": "Duas taxas em série temporal (10,7% e menos de 5%) sem período especificado pela variável; não há medida única."}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0060", "valor": "15", "variavel": "domicílios com privação de alimentos e fome", "descartar": false, "motivo": "'15% dos domicílios brasileiros'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0063", "valor": "4,2", "variavel": "índice de IA grave", "descartar": false, "motivo": "'4,2 pontos percentuais a mais do que a média da região'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0076", "valor": "46,30", "variavel": "pontuação do IDSC-BR", "descartar": false, "motivo": "'a pontuação é de 46,30'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0079", "valor": "100", "variavel": "indicadores do IDSC-BR", "descartar": false, "motivo": "'utiliza 100 indicadores'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0088", "valor": "499", "variavel": "entrevistas realizadas", "descartar": false, "motivo": "'foram realizadas ... 499 entrevistas'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0094", "valor": "1", "variavel": "pontos por resposta afirmativa", "descartar": false, "motivo": "'cada resposta \"sim\" equivalia a um (1) ponto'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0108", "valor": "46,94", "variavel": "famílias com algum grau de insegurança alimentar", "descartar": false, "motivo": "'para 46,94% das famílias'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0109", "valor": "53,06", "variavel": "famílias do PSA em segurança alimentar e nutricional", "descartar": false, "motivo": "'53,06% encontra-se nessa condição'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0112", "valor": "49", "variavel": "famílias que responderam ao questionário", "descartar": false, "motivo": "'as 49 famílias que responderam ao questionário EBIA'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0114", "valor": "63,30", "variavel": "lares chefiados por homens em segurança alimentar", "descartar": false, "motivo": "'63,30% apresentam condição de segurança alimentar'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0126", "valor": "53,06", "variavel": "famílias em segurança alimentar", "descartar": false, "motivo": "'as 53,06% de famílias que estão em condição de segurança'"}
+{"unidade_id": "campos-2023-assistencia-tecnica-rural:u0129", "valor": "69,70", "variavel": "propriedades com produção e comercialização em segurança alimentar", "descartar": false, "motivo": "'SA (69,70% dos casos)'"}

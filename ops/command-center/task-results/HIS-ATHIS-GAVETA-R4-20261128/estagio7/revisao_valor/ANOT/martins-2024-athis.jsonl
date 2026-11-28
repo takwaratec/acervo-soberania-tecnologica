@@ -1,0 +1,3 @@
+{"unidade_id": "martins-2024-athis:u0007", "valor": null, "variavel": null, "descartar": true, "motivo": "sem variável declarada (None); o trecho traz '51 louças' e '69 trincas e fissuras', medidas de itens distintos, sem uma medida única a escolher"}
+{"unidade_id": "martins-2024-athis:u0132", "valor": "10", "variavel": "famílias atendidas na Vila do Boa", "descartar": false, "motivo": ""}
+{"unidade_id": "martins-2024-athis:u0217", "valor": null, "variavel": "duração das etapas da oficina", "descartar": true, "motivo": "a variável é plural (etapas da oficina): o texto dá três durações distintas — 5, 15 e 10 min —, sem duração única"}

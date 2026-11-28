@@ -1,0 +1,10 @@
+{"unidade_id": "petean-2012-deficit-habitacional:u0007", "valor": "31766", "variavel": "déficit habitacional", "descartar": false, "motivo": ""}
+{"unidade_id": "petean-2012-deficit-habitacional:u0072", "valor": null, "variavel": "indicadores simples do IDH", "descartar": true, "motivo": "a variável pede o número de indicadores simples do IDH, grafado em palavra ('três'); 0 e 1 são a escala do índice e os demais são anos"}
+{"unidade_id": "petean-2012-deficit-habitacional:u0085", "valor": "15", "variavel": "pessoas que chegaram com a família real", "descartar": false, "motivo": ""}
+{"unidade_id": "petean-2012-deficit-habitacional:u0101", "valor": null, "variavel": "área doada para construção", "descartar": true, "motivo": "a área doada é 'dez hectares', grafada em palavra; o algarismo 10 do trecho refere-se a '10 anos no País'"}
+{"unidade_id": "petean-2012-deficit-habitacional:u0102", "valor": "13", "variavel": "locais de pavimentação asfáltica", "descartar": false, "motivo": ""}
+{"unidade_id": "petean-2012-deficit-habitacional:u0111", "valor": "3500", "variavel": "área doada ao município", "descartar": false, "motivo": ""}
+{"unidade_id": "petean-2012-deficit-habitacional:u0119", "valor": "42", "variavel": "lotes adquiridos da EMHA", "descartar": false, "motivo": ""}
+{"unidade_id": "petean-2012-deficit-habitacional:u0146", "valor": "30", "variavel": "comprometimento da renda com aluguel", "descartar": false, "motivo": ""}
+{"unidade_id": "petean-2012-deficit-habitacional:u0155", "valor": "30", "variavel": "comprometimento da renda com aluguel", "descartar": false, "motivo": ""}
+{"unidade_id": "petean-2012-deficit-habitacional:u0158", "valor": null, "variavel": "NBR", "descartar": true, "motivo": "variável 'NBR' com unidade 'ano' não corresponde a medida; 14563 é o número da norma, 2004 seu ano e 50 anos é a idade de depreciação"}

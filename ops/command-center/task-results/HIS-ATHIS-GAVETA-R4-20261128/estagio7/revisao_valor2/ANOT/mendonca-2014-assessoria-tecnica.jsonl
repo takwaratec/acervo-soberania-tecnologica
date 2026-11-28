@@ -1,0 +1,11 @@
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0092", "valor": null, "variavel": "idade dos filhos", "descartar": true, "motivo": "Três idades distintas para filhos diferentes (19, 7 e 4 anos); a variável não especifica qual filho e somar é vedado."}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0093", "valor": "4", "variavel": "cômodos da casa", "descartar": false, "motivo": "'Casa Atual 4 cômodos sem acabamentos'"}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0094", "valor": null, "variavel": "idade dos filhos", "descartar": true, "motivo": "Idades heterogêneas e unidades mistas (16 anos, 7 anos, 5 meses); não há uma medida única."}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0095", "valor": "4", "variavel": "cômodos da casa", "descartar": false, "motivo": "'Casa Atual 4 cômodos sem acabamentos'"}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0096", "valor": null, "variavel": "idade dos filhos", "descartar": true, "motivo": "Três idades distintas (8, 5 e 1 ano); a variável não especifica qual filho."}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0097", "valor": "3", "variavel": "cômodos da casa", "descartar": false, "motivo": "'Casa Atual 3 cômodos sem acabamentos'"}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0176", "valor": "33", "variavel": "idade da entrevistada", "descartar": false, "motivo": "'tenho 33 anos'"}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0177", "valor": "28", "variavel": "idade da entrevistada", "descartar": false, "motivo": "'tenho 28 anos'"}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0181", "valor": "6, 7", "variavel": "idade ao chegar à ocupação", "descartar": false, "motivo": "idade aproximada: 'eu tinha uns 6, 7 anos de idade'"}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0192", "valor": "3 mil", "variavel": "valor do empréstimo bancário", "descartar": false, "motivo": "valor tomado: 'uns 3 mil reais'; os 6, 7 mil são o total pago"}
+{"unidade_id": "mendonca-2014-assessoria-tecnica:u0250", "valor": "3.000,00", "variavel": "valor do empréstimo", "descartar": false, "motivo": "'R$ 3.000,00 era pouco'"}

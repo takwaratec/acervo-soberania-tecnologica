@@ -1,40 +1,34 @@
-# Estado do lote depois da auditoria R4 — o que foi corrigido e o que ficou aberto
+# Estado do lote — medição, não relato
 
-## O achado que mudou o corpus
+## Unidades
 
-A auditoria R4 mostrou que **3.070 unidades aceitas diziam a variável e a unidade da medida, mas não
-diziam qual número era a medida**. Isso não é tipagem: é rótulo. O gate foi endurecido — valor tipado sem
-número, literal no texto, reprova (`VALOR_AUSENTE` / `VALOR_NAO_LITERAL`).
+- **18.176** no lote · **4222 ACEITA** · **6353 EXCLUIDA** · **7601 REVISAR**
+- Gates **G1..G9 = 0**
+- Segundas medidas (`outras_medidas`): **316**
 
-## O que foi feito
+## O que a leitura dirigida do valor entregou
 
-| Ação | Unidades |
+| Etapa | Unidades |
 |---|---|
-| Número preenchido por ser o único do trecho (sem escolha, sem invenção) | 743 |
-| Recuperadas com o número que a própria ficha já citava (literal já conferido) | 1.014 |
-| Demovidas para `REVISAR` — número não identificado, fila de leitura aberta | 1.313 |
-| Demovidas para `REVISAR` — tipagem legada sem número | 41 |
-| Segundas medidas registradas em `outras_medidas` | 316 em 252 unidades |
+| Número preenchido por ser único no trecho | 743 |
+| Número recuperado da própria ficha (literal já conferido) | 1.014 |
+| Número identificado em leitura dirigida (2 rodadas) | 1.189 |
+| Descartadas com motivo — a variável não corresponde a número no trecho | 125 |
+| Recusadas por valor não literal (número por extenso, faixa) e corrigidas uma a uma | 6 |
 
-## Estado atual, medido
+## Teste que os filhos falharam e o pai pegou
 
-- **18.176 unidades** · **3.034 ACEITA** · **6.351 EXCLUIDA** · **8.791 REVISAR**
-- Gates G1..G9: **todos em zero** (o gate agora reprova valor sem número)
-- Fichas: **50 válidas**, 1.497 quantitativos, 1.037 qualitativos, 2.534 citações, **0 problemas**
-- Riscos declarados (âncora de base sem eco nas palavras do denominador): **104**
+Na primeira rodada da leitura do valor, as 8 tarefas devolveram "164 linhas" no resumo e **493 unidades
+não tinham arquivo gravado** — 14 obras com arquivo vazio, incluindo `melo` inteiro. O pai mediu linha por
+linha, redisparou só as faltantes e exigiu o arquivo como único entregável. Segunda rodada: 493/493.
 
-## Dívida aberta, com número
+## Dívida aberta, com número medido
 
-1. **1.313 unidades** com variável e unidade declaradas, mas sem o número da medida — em leitura agora.
-2. **295 unidades aceitas** contêm percentual que não está registrado como medida principal nem como
-   segunda medida: subcobertura conhecida, não convertida em "nada há aqui".
-3. **104 denominadores** com âncora literal que não ecoa as palavras da base — âncora existe, vínculo
-   semântico é leitura.
-4. O que o corpus **não** prova, em nenhuma hipótese: que os dados de terceiros citados pelas obras sejam
-   verdadeiros, nem que as relações causais que elas afirmam existam.
+1. **584 unidades aceitas** contêm percentual que não está registrado nem como medida principal nem como
+   segunda medida — subcobertura conhecida.
+2. **104 denominadores** com âncora literal que não ecoa as palavras da base.
+3. **O corpus não prova** que os dados de terceiros citados pelas obras sejam verdadeiros, nem causalidade.
 
-## Por que o corpus encolheu em vez de crescer
+## Fichas
 
-Antes: 4.249 aceitas. Agora: 3.034. A diferença não é perda de trabalho — é retirada de rótulo que se
-apresentava como medida sem mostrar o número. Um corpus menor e conferível vale mais que um maior e
-opaco; e as 1.313 unidades voltam à medida que a leitura fecha.
+50 válidas · 1.497 quantitativos · 1.037 qualitativos · 2.534 citações · 0 problemas.

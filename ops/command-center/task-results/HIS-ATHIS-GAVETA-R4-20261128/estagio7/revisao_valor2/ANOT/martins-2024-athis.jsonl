@@ -1,0 +1,3 @@
+{"unidade_id": "martins-2024-athis:u0007", "valor": null, "variavel": null, "descartar": true, "motivo": "Unidade sem variável e sem unidade declaradas; trecho é fragmento de tabela/OCR (51 louças, 69 trincas) sem medida identificável."}
+{"unidade_id": "martins-2024-athis:u0132", "valor": "10", "variavel": "famílias atendidas na Vila do Boa", "descartar": false, "motivo": ""}
+{"unidade_id": "martins-2024-athis:u0217", "valor": null, "variavel": "duração das etapas da oficina", "descartar": true, "motivo": "Trecho traz três durações distintas para etapas diferentes (5, 15 e 10 min); não há uma medida única e somar é vedado."}
