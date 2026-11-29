@@ -1,0 +1,52 @@
+{
+ "front": "ALMANAKE",
+ "nome_humano": "Almanakê",
+ "topico": "Almanakê",
+ "repo": "takwaratec/TakwaraTec-Midia-Editorial",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-11-08T15:50:29.413695+00:00",
+ "origem": "MIGRADA_DO_REGISTRO_ANTIGO",
+ "estado": "ABERTA",
+ "write_scope": [
+  "almanake/**"
+ ],
+ "gavetas_tematicas": [
+  "almanake"
+ ],
+ "migracao": {
+  "em": "2026-11-29",
+  "por": "REGENCIA",
+  "autorizado_por": "FABIO_SOBERANO",
+  "de": "TakwaraTec-Laboratorio-Editorial@ops/command-center/transicao-r4/frentes/FRENTE_ALMANAKE_IDENTIDADE_R4.json",
+  "para": "r4-claims@frentes_abertas/ALMANAKE.json",
+  "por_que": "os gates (A9, A13, gate único) leem r4-claims/frentes_abertas/; a frente vivia só no registro antigo, então era invisível mesmo com o corpus publicado. O cartão antigo permanece como declaração de identidade e não foi apagado.",
+  "cartao_antigo": "preservado, campo a campo, nas chaves abaixo"
+ },
+ "escopo_declarado_e_nao_medido": {
+  "caminhos": [
+   "midia/**"
+  ],
+  "motivo": "declarados no cartão de identidade, sem nenhum arquivo no repositório da frente em 2026-11-29",
+  "regra": "caminho sem arquivo é escopo fantasma (A9.1): entra quando existir arquivo que o meça"
+ },
+ "aceita": [
+  "pauta editorial propria",
+  "recortes por canal (Instagram, YouTube, TikTok, newsletter)"
+ ],
+ "recusa": [
+  "inventar proveniencia",
+  "publicar sem linhagem MTCC/FABRICA",
+  "tocar acervo cientifico"
+ ],
+ "gatilho_de_recusa": "pedido de publicacao sem linhagem declarada",
+ "formato_de_recusa": "RECUSADO: este tópico é <esta frente>; o comando pede <frente pedida>; não executo fora da minha regência.",
+ "regra_de_branch": "uma frente escreve em uma branch; escrever na branch de outra frente e violacao de escopo, nao ajuda",
+ "nao_e_autoridade": "este cartao identifica escopo; nao autoriza execucao. Execucao exige contrato admitido e claim.",
+ "chancelado_por": "FABIO",
+ "chancelado_em": "2026-11-08",
+ "contrato": {
+  "presente": false,
+  "o_que_falta": "contrato admitido no ledger R4 — o corpus está publicado na main do repo da frente, mas sem contrato não tem estado documental",
+  "quem_assina": "dono do ledger (MTCC); a regência leva a declaração, não a assinatura"
+ }
+}
