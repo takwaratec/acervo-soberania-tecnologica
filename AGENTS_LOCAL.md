@@ -334,6 +334,21 @@ trabalho.
 espelho e ponteiro precisam declarar a mesma verdade. `NAO_SEI` não abre homologação nem merge — e `NAO_SEI`
 é o veredito correto para frente cuja primeira camada (contrato) não existe, não um defeito a esconder.
 
+## A14 — O índice do repositório
+
+**A14.1 — Artefato de execução não se versiona.** `.pyc`, `__pycache__/`, cache de ferramenta e saída
+temporária ficam fora do índice. O teste `tests/test_indice_limpo.py` lê o **índice do git**, não a árvore
+de trabalho — gerar bytecode em disco é normal, rastreá-lo é defeito.
+
+**A14.2 — `git add -f` exige alvo nomeado; `-Af .` é proibido.** O `-f` existe para forçar um caminho que a
+política ignora de propósito (ex.: `_privado/`). Usado com `.`, ele passa por cima do `.gitignore` inteiro e
+leva junto o que ninguém queria versionar. Escreva o caminho:
+`git add -f _privado/custodia-backup-001/` — nunca `git add -Af .`.
+
+**A14.3 — Ordem do commit: primeiro medir, depois adicionar.** Rodar os testes e só então `git add` é a
+ordem que deixa o defeito entrar: o teste mede a árvore, o `add` muda o índice. O que se mede é o que está
+**no índice** — `git add` e então o teste, ou medir com `git diff --cached`.
+
 ## Estados documentais
 
 Usar a taxonomia definida em `GOVERNANCA_DOCUMENTAL.md`. Estados canônicos: `recebido`, `identificacao-pendente`, `protegido-privado`, `duplicata-fonte-auxiliar`, `extracao-preliminar`, `em-revisao-documental`, `homologado-documentalmente`, `visao-autoral`, `historico`, `quarentena`, `retirado-da-publicacao`. Nenhum script pode homologar conteúdo automaticamente.
