@@ -95,8 +95,8 @@ commit `bed5ec31308cfb816d9fefb348595bda7112d703` (2026-11-29T10:29:41-03:00), c
 
 | classe | número anterior | **medido em R1** | delta |
 |---|---|---|---|
-| com PDF custodiado | 96 | **67** | −29 |
-| sem PDF localizado | 82 | **41** | −41 |
+| com PDF custodiado | 96 | **68** | −28 |
+| sem PDF localizado | 82 | **40** | −42 |
 | artefato interno (não é fonte externa) | 14 | **16** | +2 |
 | **total** | **192** | **124** | **−68** |
 

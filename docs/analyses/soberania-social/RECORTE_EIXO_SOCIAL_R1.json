@@ -35,7 +35,7 @@
  },
  "regra_artefato_interno": "Gaveta classificada SOCIAL entra inteira, artefatos inclusive: o eixo social e o objeto dela, logo o estado da arte dela e estado da arte do eixo. Gaveta de OUTRO eixo (mista) entra so por ficha nomeada de conteudo social, e nunca pelos artefatos dela — estado da arte, mapa de evidencia e indice de outro eixo nao sao fonte do eixo social. Por isso habitacao-social entra com as 7 (todas artefato) e bioeconomia nao entra com as 7 artefato dela.",
  "regra_classe_de_fonte": {
-  "com_pdf_custodiado": "fonte_primaria declara leitura integral conferida do documento (texto contem 'conferid' ou 'integral' e nao nega localizacao). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
+  "com_pdf_custodiado": "fonte_primaria OU proveniencia declara leitura integral conferida: o campo contem 'conferid' ou 'integral' e, no mesmo campo, nao nega localizacao. Guarda por campo; le so esses dois campos, nunca o corpo (24 fichas dizem 'ainda nao analisado integralmente' no corpo, e ler o texto inteiro as tornaria falso positivo). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
   "sem_pdf_localizado": "nenhuma declaracao de leitura integral na ficha. Ausencia declarada, nao inferida.",
   "artefato_interno": "tipo_documental de sintese/indice (estado-da-arte, indice, sintese-critica, visao-autoral, perfil) ou arquivo index.md/README.md — nao e fonte externa"
  },
@@ -308,7 +308,7 @@
    "bytes": 1493,
    "gaveta": "fundamentos",
    "tipo_documental": "documento-de-patente",
-   "classe_fonte": "sem_pdf_localizado",
+   "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "decisao_do_soberano",
    "categoria": "inspirador_do_eixo_social",
@@ -1673,8 +1673,8 @@
  ],
  "totais": {
   "fichas_medidas": 124,
-  "com_pdf_custodiado": 67,
-  "sem_pdf_localizado": 41,
+  "com_pdf_custodiado": 68,
+  "sem_pdf_localizado": 40,
   "artefato_interno": 16,
   "por_gaveta": {
    "reforma-agraria-agrofloresta": 71,
@@ -1705,16 +1705,16 @@
   {
    "campo": "com PDF custodiado",
    "declarado": 96,
-   "medido": 67,
-   "delta": -29,
+   "medido": 68,
+   "delta": -28,
    "causa": "ficha_reclassificada",
-   "nota": "29 fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"
+   "nota": "28 fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"
   },
   {
    "campo": "sem PDF localizado",
    "declarado": 82,
-   "medido": 41,
-   "delta": -41,
+   "medido": 40,
+   "delta": -42,
    "causa": "erro_do_numero_antigo",
    "nota": "o saldo nao e reclassificacao isolada: o universo encolheu 68, e o numero antigo foi calculado sobre universo maior"
   },
@@ -1744,7 +1744,7 @@
   }
  ],
  "limitacoes": [
-  "classe de fonte derivada de fonte_primaria, texto livre com 61 valores distintos — nao e campo tipado",
+  "classe de fonte derivada de fonte_primaria e proveniencia, texto livre com 72 valores distintos — nao e campo tipado",
   "'com_pdf_custodiado' significa que a ficha declara leitura integral; NAO foi verificado o binario no pacote privado nem hash de PDF",
   "3 index.md sem front matter classificados por nome de arquivo",
   "10 fichas de fundamentos e bioeconomia, e 1 de respaldo-academico, entram por nomeacao explicita: gaveta mista classificada por ficha, nao por gaveta",

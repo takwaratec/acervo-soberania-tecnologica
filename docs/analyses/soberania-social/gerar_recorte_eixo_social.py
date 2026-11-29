@@ -62,9 +62,15 @@ COMO ATRIBUI classe_fonte
 -------------------------
 artefato_interno     tipo_documental de sintese/indice (ARTEFATO) ou arquivo index.md /
                      README.md. Nao e fonte externa: e produto da curadoria.
-com_pdf_custodiado   fonte_primaria declara leitura integral conferida (texto contem
-                     "conferid" ou "integral", e nao nega localizacao). Significa
-                     DECLARACAO da ficha, nao binario custodiado com hash: este
+com_pdf_custodiado   `fonte_primaria` OU `proveniencia` declara leitura integral conferida:
+                     o campo contem "conferid" ou "integral" E, no mesmo campo, nao nega
+                     localizacao ("nao localizado", "nao analisado", "nao conferid",
+                     "nao lido", "nao verificado"). A guarda e POR CAMPO: um campo que
+                     afirma vale mesmo que o outro cale, e um campo que nega derruba a
+                     propria afirmacao. Le so estes dois campos de front matter, nunca o
+                     corpo — ha 24 fichas com "ainda nao analisado integralmente" no corpo,
+                     e ler o texto inteiro tornaria essas 24 em falso positivo.
+                     Significa DECLARACAO da ficha, nao binario custodiado com hash: este
                      programa nao abre o pacote privado.
 sem_pdf_localizado   nenhuma declaracao de leitura integral. Ausencia declarada,
                      nunca inferida.
@@ -107,7 +113,21 @@ ARTEFATO = {
     "ensaio-critico-autoral",
     "memoria-historica",
 }
+# Campos que declaram a fonte. A classe le os DOIS: ha ficha cuja evidencia esta apenas
+# em `proveniencia` (fuller-1954 diz "fonte integral e identidade documental conferidas no
+# acervo privado") e ficha cuja evidencia esta apenas em `fonte_primaria`.
+CAMPOS_FONTE = ("fonte_primaria", "proveniencia")
 EVID_PDF = ("conferid", "integral")
+# Guarda de negativa, aplicada POR CAMPO: a evidencia so vale se o mesmo campo nao negar a
+# localizacao. "Documento ainda nao analisado integralmente" contem "integral" e nao e prova.
+# A negativa pode viver no corpo da ficha (24 casos no corpus); por isso o programa le apenas
+# os dois campos de front matter e NUNCA o texto inteiro.
+NEGATIVA = (
+    "nao localizado", "não localizado", "nao analisado", "não analisado",
+    "nao conferid", "não conferid", "nao lido", "não lido",
+    "nao verificado", "não verificado", "not_verified", "sem pdf",
+    "nao encontrad", "não encontrad",
+)
 ARQ_ARTEFATO = ("index.md", "README.md")
 
 # --- especificacao de gaveta: (nome, classificacao, motivo, entra_no_recorte) ---
@@ -216,11 +236,18 @@ def front_matter(blob: bytes) -> dict[str, str]:
     return d
 
 
+def _campo_declara_leitura(valor: str) -> bool:
+    """True se o campo afirma leitura integral e nao nega localizacao NO MESMO campo."""
+    v = (valor or "").lower()
+    if not v or any(n in v for n in NEGATIVA):
+        return False
+    return any(e in v for e in EVID_PDF)
+
+
 def classe_fonte(nome: str, fm: dict[str, str]) -> str:
     if nome in ARQ_ARTEFATO or fm.get("tipo_documental", "") in ARTEFATO:
         return "artefato_interno"
-    fp = (fm.get("fonte_primaria") or "").lower()
-    if fp and any(e in fp for e in EVID_PDF) and "localizado" not in fp:
+    if any(_campo_declara_leitura(fm.get(c, "")) for c in CAMPOS_FONTE):
         return "com_pdf_custodiado"
     return "sem_pdf_localizado"
 
@@ -297,7 +324,7 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
         },
         "regra_artefato_interno": "Gaveta classificada SOCIAL entra inteira, artefatos inclusive: o eixo social e o objeto dela, logo o estado da arte dela e estado da arte do eixo. Gaveta de OUTRO eixo (mista) entra so por ficha nomeada de conteudo social, e nunca pelos artefatos dela — estado da arte, mapa de evidencia e indice de outro eixo nao sao fonte do eixo social. Por isso habitacao-social entra com as 7 (todas artefato) e bioeconomia nao entra com as 7 artefato dela.",
         "regra_classe_de_fonte": {
-            "com_pdf_custodiado": "fonte_primaria declara leitura integral conferida do documento (texto contem 'conferid' ou 'integral' e nao nega localizacao). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
+            "com_pdf_custodiado": "fonte_primaria OU proveniencia declara leitura integral conferida: o campo contem 'conferid' ou 'integral' e, no mesmo campo, nao nega localizacao. Guarda por campo; le so esses dois campos, nunca o corpo (24 fichas dizem 'ainda nao analisado integralmente' no corpo, e ler o texto inteiro as tornaria falso positivo). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
             "sem_pdf_localizado": "nenhuma declaracao de leitura integral na ficha. Ausencia declarada, nao inferida.",
             "artefato_interno": "tipo_documental de sintese/indice (estado-da-arte, indice, sintese-critica, visao-autoral, perfil) ou arquivo index.md/README.md — nao e fonte externa",
         },
@@ -336,7 +363,7 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
              "nota": "Montaigne e Morin ja estavam; entram Fuller 1954 (Building Construction) e Fuller 1969 (Manual de Operacao da Nave Espacial Terra) — inspiracao, nao evidencia"},
         ],
         "limitacoes": [
-            "classe de fonte derivada de fonte_primaria, texto livre com 61 valores distintos — nao e campo tipado",
+            "classe de fonte derivada de fonte_primaria e proveniencia, texto livre com 72 valores distintos — nao e campo tipado",
             "'com_pdf_custodiado' significa que a ficha declara leitura integral; NAO foi verificado o binario no pacote privado nem hash de PDF",
             "3 index.md sem front matter classificados por nome de arquivo",
             "10 fichas de fundamentos e bioeconomia, e 1 de respaldo-academico, entram por nomeacao explicita: gaveta mista classificada por ficha, nao por gaveta",
