@@ -116,7 +116,9 @@ Não é cortesia — é o que dá confiança ao resto:
 | refutado | **reparado** — contagem por bloco corrigida |
 | parciais | **3 de 4 reparados**; o 4º (write_scope com duas metades) não é defeito |
 | veredito desta rodada | **não homologado.** O `REPLANEJAR` do Teco vale até a próxima passada sobre o mapa de identidade |
-| o que falta para reauditar | reconciliar o catálogo mestre (renumerar ou declarar sinônimo), renomear o PDF de Park, decidir as duas versões de Faghih |
+| o que falta para reauditar | reconciliar o catálogo mestre (renumerar ou declarar sinônimo) e comparar o conteúdo das duas versões de Faghih |
+| **PDF de Park renomeado** | **feito** em 28/11 — `A03-S1_Park_2022_...pdf`, `sha256` idêntico. Ver `05` |
+| **as duas versões de Faghih** | **decididas** — ficham-se as duas; periódico sustenta, WREC é precursora documentada |
 
 **Regra que fica:** *replanejar* não é recomeçar do zero. É **produzir o mapa que faltava** e
 reavaliar **só as afirmações que dependem dele** — que é exatamente o que `03-cruzamento-fonte-ficha`

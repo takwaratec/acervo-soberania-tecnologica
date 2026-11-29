@@ -16,11 +16,17 @@ data_revisao: 2026-11-28
 **Data:** 28/11/2026 · **Estado:** apuração de época — **superada pela decisão A do soberano no mesmo dia**
 
 > **Nota de leitura (28/11/2026, posterior a este documento).** O soberano decidiu a **saída A**:
-> frente nova `CUPULAS-GEODESICAS`, `CALCULADORA` intocada. A gaveta foi declarada no
-> `GAVETAS_R4.json`, a frente foi aberta no ledger e o corpus foi escrito em
-> `docs/analyses/cupulas-geodesicas/`. Este documento **não é reescrito**: ele registra o estado em
-> que a decisão foi tomada, e é a prova de que havia um bloqueio real. O item **C2** abaixo é o
-> único que descreve condição já resolvida.
+> frente nova `CUPULAS-GEODESICAS`, `CALCULADORA` intocada. A frente foi aberta e publicada no
+> ledger `r4-claims`, e o corpus foi escrito em `docs/analyses/cupulas-geodesicas/`.
+>
+> **O que esta nota NÃO pode deixar implícito:** a entrada da gaveta no `GAVETAS_R4.json` está
+> publicada **numa branch** (`hermes/cupulas-geodesicas-catalogo-20261128-r1`), **não na `main`**,
+> porque o merge exige autorização do soberano. Quem rodar o validador de escopo a partir de um
+> checkout de `main` **não verá** `cupulas-geodesicas` e o escopo será **recusado como gaveta
+> inexistente**. A gaveta existe; o catálogo é que ainda não foi promovido.
+>
+> Este documento **não é reescrito**: ele registra o estado em que a decisão foi tomada, e é a prova
+> de que havia um bloqueio real. O item **C2** abaixo é o único que descreve condição já resolvida.
 **Motivo:** antes de abrir frente/gaveta, o protocolo exige ler o registro. O registro tem conflito.
 
 ---

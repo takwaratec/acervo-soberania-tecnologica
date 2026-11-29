@@ -52,11 +52,16 @@ própria** só do que ainda não tem nenhuma.
 **Uma ficha da herança não está em `docs/analyses/`: Velasco Vega 2023** — existe em
 `docs/frentes-documentais/dom-hab-r1/fichas/`, caminho legado, e tem de migrar.
 
-**Park NÃO está ausente** (correção de 28/11, apontada pela auditoria Teco): a ficha está em
+**Park NÃO está ausente** (correção de 28/11): a ficha está em
 `docs/analyses/fundamentos/park-et-al-2022-wind-pressure-spherical-domes.md`, com o título e o DOI
-correspondentes. O que confundiu é que a herança a chama de `A03-S1` e o PDF em `03_originais` se
-chama `A03-S1_Jiang_2022_...` — **o arquivo traz o nome de outro autor**. É divergência de
+correspondentes. O que confundiu é que a herança a chama de `A03-S1`, e o PDF em `03_originais` se
+chamava `A03-S1_**Jiang**_2022_...` — **trazia o nome de outro autor**. Isso é divergência de
 nomenclatura, não ausência de ficha.
+
+> **ESTADO ATUAL (28/11, posterior ao parágrafo acima):** o binário **já foi renomeado** para
+> `A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf`, e o nome antigo não existe mais. Detalhe em
+> `05-correcoes-ao-pacote-herdado.md`. O parágrafo acima descreve o estado em que a divergência foi
+> encontrada.
 
 ---
 

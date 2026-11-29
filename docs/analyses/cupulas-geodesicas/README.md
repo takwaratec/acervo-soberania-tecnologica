@@ -45,12 +45,27 @@ por integridade antes de ler o conteúdo.
 
 ## Estado do corpus — 28/11/2026
 
+> **LIMITE DE VERIFICAÇÃO, declarado no topo.** O corpus herdado (`DOM-HAB-R1`, 917 arquivos,
+> 317 MB) e os binários recuperados vivem em `_privado/`, que **o repositório ignora**: eles **não
+> acompanham worktree nem clone**. Todo número deste corpus que dependa deles — contagens, bytes,
+> páginas, `sha256` — é verificável **apenas na base local**. Auditor externo que clone o repositório
+> verá os documentos e **não verá a fonte**, e a resposta correta para ele é `NÃO MEDIDO`, não
+> `CONFERE`.
+
 **Fase: revisão documental.** Não é homologação, não é Release 2. A R4 está em curso; o Release 2
 será o congelamento do repositório homologado ao final dela.
 
 **Auditoria interna de 28/11/2026: veredito `REPLANEJAR`** — 14 alvos atacados, 9 sustentados, 4
 parciais, 1 refutado. Os bloqueantes e o que mudou por causa deles estão em
-`04-auditoria-teco-e-reparos.md`. Nenhum documento desta gaveta é homologado nesta rodada.
+`04-auditoria-teco-e-reparos.md`.
+
+**Segunda auditoria, de conciliação: veredito `DIVERGENTE`** — 14 alvos, 3 confirmados, 6 parciais,
+4 divergentes, 1 não verificável. Em `06-auditoria-conciliacao.md`.
+
+**E o estado de autorização é `NÃO SEI`.** Pela regra das três camadas, faltam duas coisas:
+o **contrato** da frente não existe (a frente está em `EM_SEMENTE`, sem nenhum `submit`), e o
+**catálogo de gavetas** está publicado numa branch, não na `main`. **Nenhum documento desta gaveta é
+homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 
 | documento | o que traz |
 |---|---|
@@ -60,6 +75,7 @@ parciais, 1 refutado. Os bloqueantes e o que mudou por causa deles estão em
 | `03-cruzamento-fonte-ficha.md` | **o mapa de identidade**: código de endpoint × catálogo × ficha pública × DOI/versão. Produzido por exigência da auditoria Teco, que reprovou a consolidação sem ele |
 | `04-auditoria-teco-e-reparos.md` | o parecer interno, os bloqueantes e o que cada reparo mudou |
 | `05-correcoes-ao-pacote-herdado.md` | o que foi renomeado no pacote, o que **não** foi editado, e por quê |
+| `06-auditoria-conciliacao.md` | a auditoria de ponteiros e registros: **`DIVERGENTE`**, e a autorização é **`NÃO SEI`** |
 
 ### A herança — pacote `DOM-HAB-R1`, por referência
 
@@ -93,9 +109,14 @@ resto está +1), e que `A03` significa coisas diferentes nos dois lados. O mapa 
 apenas proveniência.
 
 **Três consequências desse cruzamento que mudam o plano:**
-- **Park não está ausente** — está em `fundamentos/`, e o que confunde é o PDF em `03_originais` se
-  chamar `A03-S1_**Jiang**_2022_...`, com o nome de outro autor. Renomear o binário é pré-requisito
-  da custódia.
+- **Park não está ausente** — está em `fundamentos/`. O PDF em `03_originais` trazia o nome de outro
+  autor (`A03-S1_**Jiang**_2022_...`) e **já foi renomeado** para
+  `A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf`, `sha256` idêntico. O cabeçalho de extração
+  da herança **continua errado e não foi editado**: é registro de época, corrigido por anexo em
+  `05-correcoes-ao-pacote-herdado.md`.
+- **O catálogo de gavetas está publicado numa branch, não na `main`.** Quem rodar o validador a
+  partir de um checkout de `main` **não verá** `cupulas-geodesicas` e recusará o escopo. É o estado
+  real enquanto o merge não for autorizado.
 - **Faghih são duas publicações** — a WREC (DOI `10.3384/ecp110571946`) e o artigo de *Energy and
   Buildings* (DOI `10.1016/j.enbuild.2011.01.002`). Ficham-se as duas, com nota de relação.
 - **Santos 2021 não está no catálogo nem na herança** — é ficha do acervo público sem proveniência
