@@ -1,10 +1,10 @@
 {
  "origem_ref": "r4-claims",
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
- "origem_commit": "9093f9af63961776cebe5bc427ea2ccc7b9219df",
- "sincronizado_em": "2026-11-28",
- "por_que_uma_copia": "o acervo e publico e o registro de governanca e privado: o CI do acervo nao le o ref r4-claims. Esta e uma copia DERIVADA, com hash por arquivo — divergencia e NAO_MEDIDO, nunca PASS.",
- "emendas": "2026-11-28: saneamento — BAMBU-MOLDE-CURADORIA e GAVETA-GRAEBER-WENGROW deixam de ter estado nulo · REGENCIA ganha _privado/custodia-backup-001/** · CUPULAS-GEODESICAS aberta",
+ "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
+ "mantido_por": "REGENCIA",
+ "origem_commit": "5d8692430f65caac1e574baf36af10def93cca30",
+ "sincronizado_em": "2026-11-29",
  "arquivos": {
   "BAMBU-BAMBUSC.json": {
    "sha256": "d87a22e3f022a68d54c3cd37b2d365eab547c2fbf403e36857943b5ec4dc8b1e",
@@ -15,8 +15,8 @@
    "bytes": 869
   },
   "BAMBU-SCIENCE.json": {
-   "sha256": "967d37b12fe395024f87efb8eb88990f046f3dbd084a1bd05d88fc0df05ee475",
-   "bytes": 5946
+   "sha256": "ad2b3a7c2037a99afd6f7e9e140abc27820d5f5e315c0563b11fd554ab06b8af",
+   "bytes": 9712
   },
   "BORO.json": {
    "sha256": "d648ea25ea03364c3117dc8fb93ded7cc2d9717401d1c85d3106c8a955836a2b",
@@ -51,8 +51,8 @@
    "bytes": 1812
   },
   "REGENCIA.json": {
-   "sha256": "3754bb6d820c9a56ec2225ca1d2b90f6e515ec79ad1df75dfc4585b6902ade56",
-   "bytes": 1687
+   "sha256": "6f0a1774bbbf0e1bb84802acbd44cd82cccb077e4e63077aab1361b4f9c59bb2",
+   "bytes": 3044
   },
   "SOBERANIA-SOCIAL.json": {
    "sha256": "ebe51a75db19d00678bc8863ccbf2958b3cd4f0ec3fe586cd55621bd12ce6bbf",
@@ -63,15 +63,5 @@
    "bytes": 764
   }
  },
- "mantido_por": {
-  "frente": "REGENCIA",
-  "por_que": "o MANIFESTO e infraestrutura do A9, nao da frente que o consome. A frente que sincroniza a propria entrada NAO pode reescrever o indice — senao basta editar o hash junto e o gate deixa de conferir qualquer coisa. A conferencia do manifesto e do passo A9, antes de medir."
- },
- "sincronizado_por": {
-  "autorizado_por": "FABIO_SOBERANO",
-  "em": "2026-11-28",
-  "quem_executou": "HERMES (frente BAMBU-SCIENCE, autorizacao expressa)",
-  "fonte": "r4-claims a7996591",
-  "nota": "o MANIFESTO e da REGENCIA (mantido_por). Esta sincronizacao foi autorizada pelo soberano para fechar o #99, e e auditavel: cada sha256 abaixo e recomputavel contra a ref r4-claims no commit declarado."
- }
+ "emendas": "2026-11-29: BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado"
 }
