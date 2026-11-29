@@ -2,19 +2,55 @@
  "front": "BAMBU-SCIENCE",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/bambu-estrutural/**",
-  "docs/analyses/bambu-tratamento/**",
-  "docs/analyses/bambu-tratamento-sustentavel/**",
-  "docs/analyses/bambu-carbono/**",
-  "docs/analyses/bambu-biologia/**",
-  "docs/analyses/bambu-fitossanidade/**",
   "docs/analyses/bambu-acv/**",
-  "docs/analyses/bambu-normas/**",
   "docs/analyses/bambu-alimentacao-e-outros-usos/**",
-  "ops/command-center/task-results/BAMBU-SCIENCE/**",
+  "docs/analyses/bambu-biologia/**",
+  "docs/analyses/bambu-carbono/**",
+  "docs/analyses/bambu-estrutural/**",
+  "docs/analyses/bambu-fitossanidade/**",
+  "docs/analyses/bambu-normas/**",
+  "docs/analyses/bambu-tratamento-sustentavel/**",
+  "docs/analyses/bambu-tratamento/**",
+  "docs/analyses/bambusc-catalogo-20261119/**",
   "docs/analyses/boro/**",
-  "docs/analyses/cobre/**"
+  "docs/analyses/cobre/**",
+  "ops/command-center/task-results/BAMBU-SCIENCE/**",
+  "scripts/99-gerar-html-cobre-v1-superado.py",
+  "scripts/check_declaracao_conferencia.py",
+  "scripts/conteudo_cobre.py",
+  "scripts/corrigir_cascata_auditoria.py",
+  "scripts/gate_boro/**",
+  "scripts/gerar_artigo_cobre.py",
+  "scripts/gerar_corrido_cobre.py",
+  "scripts/gerar_manuscrito_cobre.py",
+  "scripts/medir_legibilidade_fontes.py",
+  "scripts/mtcc_reler_release1.py",
+  "scripts/publicar_fichas_cobre.py",
+  "scripts/publicar_fontes_cobre.py",
+  "scripts/publicar_fontes_normativas.py",
+  "scripts/publicar_fontes_s11c.py",
+  "scripts/publicar_fontes_s11d.py",
+  "scripts/registro_conferencia_citacoes.py",
+  "scripts/reselar_auditoria_cobre.py",
+  "scripts/s11c_custodia.py",
+  "scripts/s11c_diag.py",
+  "scripts/s11c_fichas.py",
+  "scripts/s11c_gate_fidelidade.py",
+  "scripts/s11d_custodia.py",
+  "scripts/s11d_fichas.py",
+  "scripts/s11e_gate_leitura.py",
+  "scripts/s11e_leitura_integral.py",
+  "scripts/s11e_sintese.py"
  ],
+ "recuperacao_de_campo": {
+  "em": "2026-11-29",
+  "por": "BAMBU-SCIENCE",
+  "autorizado_por": "FABIO_SOBERANO",
+  "origem": "acervo-soberania-tecnologica@2f7d0c2:governanca/frentes/BAMBU-SCIENCE.json",
+  "o_que": "27 caminhos operacionais e 4 chaves que existiam apenas na cópia derivada do acervo",
+  "o_que_ficou_fora": "6 caminhos governanca/frentes/*.json — frente não escreve o próprio registro",
+  "por_que": "espelho é derivado: escopo só vale onde o registro declara (A9.1/A13.4)"
+ },
  "nome_humano": "Bambu Science",
  "aberta_por": "FABIO_SOBERANO",
  "aberta_em": "2026-11-17T03:40:07Z",
@@ -135,5 +171,40 @@
     "homologado-documentalmente": 0
    }
   }
- }
+ },
+ "gavetas_irmas": {
+  "em": "2026-11-28",
+  "decidido_por": "FABIO_SOBERANO",
+  "regra": "gaveta tematica e IRMA, no mesmo nivel de docs/analyses. bambu-estrutural NAO e a gaveta-mae: e uma das tematicas, como tratamento, carbono, acv e normas.",
+  "declaracao": [
+   "bambu-estrutural",
+   "bambu-tratamento",
+   "bambu-tratamento-sustentavel",
+   "bambu-carbono",
+   "bambu-biologia",
+   "bambu-fitossanidade",
+   "bambu-acv",
+   "bambu-normas",
+   "bambu-alimentacao-e-outros-usos"
+  ],
+  "citacao": "'Bambu estrutural e uma das gavetas tematicas de bambu, assim como tratamentos, carbono, etc.'",
+  "vazias_autorizadas": "o soberano autorizou criar as gavetas vazias AGORA, com a condicao de haver material que as componha depois — a condicao viaja na criacao, nao no escopo."
+ },
+ "gavetas_tematicas_declaradas_na_main": {
+  "_status": "SUPERSEDED_2026-11-28",
+  "valor": [
+   "tratamento",
+   "estrutural",
+   "acv",
+   "normas"
+  ],
+  "_por_que": "ato do soberano: gavetas sao IRMAS nomeadas (ver gavetas_irmas), nao subpastas desta. Mantido como trilha do que vigorou antes."
+ },
+ "pendencia_declarada": {
+  "em": "2026-11-28",
+  "o_que": "As gavetas tematicas decididas pelo soberano em 2026-11-26/27 estao, no plano, como DIRETORIOS IRMAOS (docs/analyses/bambu-carbono, bambu-biologia, bambu-fitossanidade, bambu-tratamento, bambu-tratamento-sustentavel, bambu-alimentacao-e-outros-usos), nao como subpastas desta gaveta. O write_scope declarado hoje NAO as cobre. Enquanto elas nao existirem em disco, o escopo esta correto; no dia em que a primeira nascer como diretorio irmao, o write_scope precisa de emenda — senao a frente falha no proprio gate por escrever fora do que declarou.",
+  "quem_decide": "FABIO_SOBERANO — subpasta (gaveta unica, tema como subdivisao) x diretorio irmao (gaveta por tema).",
+  "nao_resolvido_por_mim": "nao criei escopo para diretorios que ainda nao existem, e nao converti as 6 gavetas do plano em subpastas por conta propria"
+ },
+ "pendencia_repo": "O campo repo aponta para TakwaraTec-Laboratorio-Editorial, mas o write_scope inclui docs/analyses/bambu-estrutural/**, que vive no acervo-soberania-tecnologica. Registro a divergencia em vez de corrigi-la: mudar o repo da frente e emenda de quem a declara, nao do executor."
 }
