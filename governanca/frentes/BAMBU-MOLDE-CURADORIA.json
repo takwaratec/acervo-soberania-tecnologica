@@ -10,5 +10,13 @@
  "topico": "Bambu",
  "nota": "frente declarada pelo soberano em 2026-11-20: o molde de curadoria e apresentacao do acervo usa a gaveta bambu como regua",
  "origem": "ORDEM_DIRETA_DO_SOBERANO",
- "nao_e_map": true
+ "nao_e_map": true,
+ "estado": "ABSORVIDA_INSTRUMENTO",
+ "saneamento": {
+  "em": "2026-11-28",
+  "por": "REGENCIA",
+  "autorizado_por": "FABIO_SOBERANO",
+  "estado_anterior": "AUSENTE",
+  "motivo": "estado nulo nao e estado: o gate unico devolve NAO_SEI para frente sem estado, e NAO_SEI nao abre homologacao nem merge. A frente nao tem dono ativo para emendar."
+ }
 }
