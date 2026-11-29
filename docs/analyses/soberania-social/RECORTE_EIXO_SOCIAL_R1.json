@@ -4,7 +4,7 @@
  "gaveta": "soberania-social",
  "frente": "SOBERANIA-SOCIAL",
  "item": "ITEM 1 — o recorte deixa de ser numero e passa a ser lista",
- "gerado_em": "2026-11-29T10:46:41-03:00",
+ "gerado_em": "2026-11-29T11:31:38-03:00",
  "fonte_de_verdade": {
   "repo": "takwaratec/acervo-soberania-tecnologica",
   "ref_nome": "main",
@@ -26,7 +26,14 @@
   },
   "nao_reproduzivel": "o numero 422 do README nao corresponde a nenhum estado medido do acervo; entra na reconciliacao como ORIGEM NAO LOCALIZADA"
  },
+ "adendo": "ITEM 1-b: inspirador do eixo social (Montaigne e Morin, decisao do soberano em 2026-11-29) e regra escrita de artefato interno",
  "criterio": "desigualdade, territorio e politica publica (README da gaveta soberania-social)",
+ "categorias": {
+  "fonte_do_eixo": "ficha de fonte externa do eixo social — pode sustentar claim",
+  "inspirador_do_eixo_social": "Montaigne (Ensaios, 1580) e Morin (Ciencia com consciencia, 2005): entram por decisao do soberano como inspiracao, nao como evidencia — nao sustentam claim, sustentam a pergunta",
+  "artefato_interno": "produto da curadoria, nao fonte externa"
+ },
+ "regra_artefato_interno": "Gaveta classificada SOCIAL entra inteira, artefatos inclusive: o eixo social e o objeto dela, logo o estado da arte dela e estado da arte do eixo. Gaveta de OUTRO eixo (mista) entra so por ficha nomeada de conteudo social, e nunca pelos artefatos dela — estado da arte, mapa de evidencia e indice de outro eixo nao sao fonte do eixo social. Por isso habitacao-social entra com as 7 (todas artefato) e bioeconomia nao entra com as 7 artefato dela.",
  "regra_classe_de_fonte": {
   "com_pdf_custodiado": "fonte_primaria declara leitura integral conferida do documento (texto contem 'conferid' ou 'integral' e nao nega localizacao). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
   "sem_pdf_localizado": "nenhuma declaracao de leitura integral na ficha. Ausencia declarada, nao inferida.",
@@ -92,7 +99,7 @@
   {
    "gaveta": "respaldo-academico",
    "classificacao": "misto",
-   "motivo": "11 perfis de pesquisadores + index sao artefato interno; entra 1 ficha de economia solidaria e tecnologia social",
+   "motivo": "12 perfis de pesquisadores + index sao artefato interno; entra 1 ficha de economia solidaria e tecnologia social",
    "md_hoje": 14,
    "entra_no_recorte": true
   },
@@ -184,6 +191,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (23 páginas)"
   },
   {
@@ -195,6 +203,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "nao_declarado",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": null
   },
   {
@@ -206,6 +215,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo integral conferido, 18 páginas"
   },
   {
@@ -217,6 +227,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (23 páginas)"
   },
   {
@@ -228,6 +239,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido, 76 páginas"
   },
   {
@@ -239,6 +251,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -250,6 +263,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (22 páginas)"
   },
   {
@@ -261,6 +275,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (16 páginas)"
   },
   {
@@ -272,6 +287,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "curado",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido em acervo privado"
   },
   {
@@ -283,7 +299,32 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "curado",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "manuscrito digital integral conferido"
+  },
+  {
+   "caminho": "docs/analyses/fundamentos/montaigne-1580-ensaios.md",
+   "sha256": "b89743d8638c8e37f9b713465105166ee2065025ee676420668cea232a2263d9",
+   "bytes": 4169,
+   "gaveta": "fundamentos",
+   "tipo_documental": "resenha-academica",
+   "classe_fonte": "com_pdf_custodiado",
+   "estado_documental": "curado",
+   "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "inspirador_do_eixo_social",
+   "fonte_primaria_declarada": "edição integral em domínio público conferida"
+  },
+  {
+   "caminho": "docs/analyses/fundamentos/morin-2005-ciencia-com-consciencia.md",
+   "sha256": "a515db2102adccb6a7d736b58b0e33cb1979b582f8e092611a7058f762fe631a",
+   "bytes": 3866,
+   "gaveta": "fundamentos",
+   "tipo_documental": "resenha-academica",
+   "classe_fonte": "com_pdf_custodiado",
+   "estado_documental": "curado",
+   "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "inspirador_do_eixo_social",
+   "fonte_primaria_declarada": "PDF integral conferido em acervo privado"
   },
   {
    "caminho": "docs/analyses/fundamentos/ribeiro-1995-povo-brasileiro.md",
@@ -294,6 +335,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "curado",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido em acervo privado"
   },
   {
@@ -305,6 +347,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "curado",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral institucional conferido"
   },
   {
@@ -316,6 +359,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "curado",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido em acervo privado"
   },
   {
@@ -327,6 +371,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "nao_declarado",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": null
   },
   {
@@ -338,6 +383,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (27 páginas)"
   },
   {
@@ -349,6 +395,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (20 páginas)"
   },
   {
@@ -360,6 +407,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (13 páginas)"
   },
   {
@@ -371,6 +419,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "estado-da-arte do eixo + fichas de avaliacao-pos-ocupacao, politica-habitacional e percecao-social (16 fichas)"
   },
   {
@@ -382,6 +431,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "post-occupancy assessment, housing policy and social perception records (26 records)"
   },
   {
@@ -393,6 +443,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "fichas de evaluación post-ocupación, política habitacional y percepción social (26 fichas)"
   },
   {
@@ -404,6 +455,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "fichas de avaliacao-pos-ocupacao, politica-habitacional e percecao-social (26 fichas)"
   },
   {
@@ -415,6 +467,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": null
   },
   {
@@ -426,6 +479,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "estado-da-arte do eixo + fichas de avaliacao-pos-ocupacao, politica-habitacional e percecao-social (16 fichas)"
   },
   {
@@ -437,6 +491,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "estado-da-arte do eixo + fichas de avaliacao-pos-ocupacao, politica-habitacional e percecao-social (16 fichas)"
   },
   {
@@ -448,6 +503,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (25 páginas)"
   },
   {
@@ -459,6 +515,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "nao_declarado",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": null
   },
   {
@@ -470,6 +527,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "dissertação integral conferida, 111 páginas no PDF"
   },
   {
@@ -481,6 +539,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "dissertação de mestrado integral defendida na FAU/UnB em 16/09/2010"
   },
   {
@@ -492,6 +551,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "tese de doutorado integral"
   },
   {
@@ -503,6 +563,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (19 páginas)"
   },
   {
@@ -514,6 +575,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo integral conferido, 26 páginas"
   },
   {
@@ -525,6 +587,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (17 páginas)"
   },
   {
@@ -536,6 +599,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (10 páginas)"
   },
   {
@@ -547,6 +611,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -558,6 +623,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -569,6 +635,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (24 páginas)"
   },
   {
@@ -580,6 +647,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (27 páginas)"
   },
   {
@@ -591,6 +659,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido, 116 páginas"
   },
   {
@@ -602,6 +671,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": null
   },
   {
@@ -613,6 +683,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -624,6 +695,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -635,6 +707,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -646,6 +719,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -657,6 +731,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -668,6 +743,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -679,6 +755,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -690,6 +767,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "homologado-documentalmente",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido"
   },
   {
@@ -701,6 +779,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo integral bilíngue conferido, 35 páginas"
   },
   {
@@ -712,6 +791,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "estado-da-arte do eixo + fichas com fonte integral conferida (66 fichas)"
   },
   {
@@ -723,6 +803,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "revista integral em numero tematico"
   },
   {
@@ -734,6 +815,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (5 páginas)"
   },
   {
@@ -745,6 +827,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -756,6 +839,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "autor/obra agroecologia"
   },
   {
@@ -767,6 +851,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -778,6 +863,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -789,6 +875,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -800,6 +887,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo integral"
   },
   {
@@ -811,6 +899,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -822,6 +911,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -833,6 +923,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -844,6 +935,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo em anais de congresso"
   },
   {
@@ -855,6 +947,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -866,6 +959,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -877,6 +971,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -888,6 +983,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -899,6 +995,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "pagina institucional web"
   },
   {
@@ -910,6 +1007,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "fichas do eixo com fonte integral conferida (66 fichas)"
   },
   {
@@ -921,6 +1019,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "autor/obra agroecologia"
   },
   {
@@ -932,6 +1031,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "autor/tecnica agroflorestal"
   },
   {
@@ -943,6 +1043,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (306 páginas)"
   },
   {
@@ -954,6 +1055,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "livro integral"
   },
   {
@@ -965,6 +1067,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": null
   },
   {
@@ -976,6 +1079,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -987,6 +1091,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -998,6 +1103,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "autores/obra agrofloresta brasileira"
   },
   {
@@ -1009,6 +1115,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1020,6 +1127,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1031,6 +1139,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1042,6 +1151,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (6 páginas)"
   },
   {
@@ -1053,6 +1163,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (12 páginas)"
   },
   {
@@ -1064,6 +1175,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (153 páginas digitalizadas)"
   },
   {
@@ -1075,6 +1187,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1086,6 +1199,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "livro tecnico"
   },
   {
@@ -1097,6 +1211,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "estado-da-arte do eixo + fichas com fonte integral conferida (66 fichas)"
   },
   {
@@ -1108,6 +1223,7 @@
    "classe_fonte": "artefato_interno",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "artefato_interno",
    "fonte_primaria_declarada": "fichas do eixo com fonte integral conferida (66 fichas)"
   },
   {
@@ -1119,6 +1235,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (21 páginas)"
   },
   {
@@ -1130,6 +1247,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (266 páginas)"
   },
   {
@@ -1141,6 +1259,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "autor/obra agrofloresta"
   },
   {
@@ -1152,6 +1271,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (6 páginas)"
   },
   {
@@ -1163,6 +1283,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "resenha acadêmica - obra integral não acessível"
   },
   {
@@ -1174,6 +1295,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1185,6 +1307,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "localidade/instituicao"
   },
   {
@@ -1196,6 +1319,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (scan, OCR seletivo; 380 páginas de imagem / 325 f. na paginação original)"
   },
   {
@@ -1207,6 +1331,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (250 páginas)"
   },
   {
@@ -1218,6 +1343,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "livro/monografia integral"
   },
   {
@@ -1229,6 +1355,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "obra comercial protegida por direitos autorais"
   },
   {
@@ -1240,6 +1367,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo eletronico em pagina web"
   },
   {
@@ -1251,6 +1379,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (6 páginas)"
   },
   {
@@ -1262,6 +1391,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (6 páginas)"
   },
   {
@@ -1273,6 +1403,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "organizacao/instituicao"
   },
   {
@@ -1284,6 +1415,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "relatorio tecnico"
   },
   {
@@ -1295,6 +1427,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo integral"
   },
   {
@@ -1306,6 +1439,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "dissertacao de mestrado integral"
   },
   {
@@ -1317,6 +1451,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "tese de doutorado integral"
   },
   {
@@ -1328,6 +1463,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1339,6 +1475,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "tese de doutorado integral"
   },
   {
@@ -1350,6 +1487,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "resumo de tese publicado em revista"
   },
   {
@@ -1361,6 +1499,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1372,6 +1511,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1383,6 +1523,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (14 páginas)"
   },
   {
@@ -1394,6 +1535,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "PDF integral conferido (34 páginas)"
   },
   {
@@ -1405,6 +1547,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "dissertacao de mestrado integral"
   },
   {
@@ -1416,6 +1559,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo em anais de congresso"
   },
   {
@@ -1427,6 +1571,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "dissertacao de mestrado integral"
   },
   {
@@ -1438,6 +1583,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "artigo integral"
   },
   {
@@ -1449,6 +1595,7 @@
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "edicao-publica-conformada",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "dissertacao de mestrado integral"
   },
   {
@@ -1460,6 +1607,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1471,6 +1619,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1482,6 +1631,7 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "gaveta_social",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "registro do manifesto Brienza (24 refs citadas)"
   },
   {
@@ -1493,12 +1643,13 @@
    "classe_fonte": "sem_pdf_localizado",
    "estado_documental": "em-revisao-documental",
    "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "categoria": "fonte_do_eixo",
    "fonte_primaria_declarada": "Tese de Doutorado em Sociologia (SOL/UnB); registro confirmado no Repositório Institucional da UnB (RIUnB)"
   }
  ],
  "totais": {
-  "fichas_medidas": 120,
-  "com_pdf_custodiado": 64,
+  "fichas_medidas": 122,
+  "com_pdf_custodiado": 66,
   "sem_pdf_localizado": 40,
   "artefato_interno": 16,
   "por_gaveta": {
@@ -1508,27 +1659,32 @@
    "percecao-social": 9,
    "avaliacao-pos-ocupacao": 5,
    "grandes-obras-amazonia": 4,
-   "fundamentos": 5,
+   "fundamentos": 7,
    "bioeconomia-amazonica": 3,
    "respaldo-academico": 1
+  },
+  "por_categoria": {
+   "fonte_do_eixo": 104,
+   "artefato_interno": 16,
+   "inspirador_do_eixo_social": 2
   }
  },
  "reconciliacao": [
   {
    "campo": "total de fichas",
    "declarado": 192,
-   "medido": 120,
-   "delta": -72,
+   "medido": 122,
+   "delta": -70,
    "causa": "origem_nao_localizada",
    "nota": "o 192 deriva do 422 do README, que nao existe em estado nenhum medido (338/368/441/456)"
   },
   {
    "campo": "com PDF custodiado",
    "declarado": 96,
-   "medido": 64,
-   "delta": -32,
+   "medido": 66,
+   "delta": -30,
    "causa": "ficha_reclassificada",
-   "nota": "32 fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"
+   "nota": "30 fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"
   },
   {
    "campo": "sem PDF localizado",
@@ -1536,7 +1692,7 @@
    "medido": 40,
    "delta": -42,
    "causa": "erro_do_numero_antigo",
-   "nota": "o saldo nao e reclassificacao isolada: o universo encolheu 72, e o numero antigo foi calculado sobre universo maior"
+   "nota": "o saldo nao e reclassificacao isolada: o universo encolheu 70, e o numero antigo foi calculado sobre universo maior"
   },
   {
    "campo": "artefato interno",
@@ -1551,7 +1707,8 @@
   "classe de fonte derivada de fonte_primaria, texto livre com 61 valores distintos — nao e campo tipado",
   "'com_pdf_custodiado' significa que a ficha declara leitura integral; NAO foi verificado o binario no pacote privado nem hash de PDF",
   "3 index.md sem front matter classificados por nome de arquivo",
-  "8 fichas de fundamentos e bioeconomia, e 1 de respaldo-academico, entram por nomeacao explicita: gaveta mista classificada por ficha, nao por gaveta",
+  "10 fichas de fundamentos e bioeconomia, e 1 de respaldo-academico, entram por nomeacao explicita: gaveta mista classificada por ficha, nao por gaveta",
+  "os 2 inspiradores (Montaigne, Morin) contam no total do recorte mas nao como fonte: categoria propria, declarada",
   "medicao feita sobre docs/analyses apenas; nada de _privado foi contado",
   "nenhuma ficha foi movida, editada ou reclassificada na colecao por este recorte"
  ]

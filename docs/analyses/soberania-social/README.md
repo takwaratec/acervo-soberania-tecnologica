@@ -56,10 +56,22 @@ commit `bed5ec31308cfb816d9fefb348595bda7112d703` (2026-11-29T10:29:41-03:00), c
 
 | classe | número anterior | **medido em R1** | delta |
 |---|---|---|---|
-| com PDF custodiado | 96 | **64** | −32 |
+| com PDF custodiado | 96 | **66** | −30 |
 | sem PDF localizado | 82 | **40** | −42 |
 | artefato interno (não é fonte externa) | 14 | **16** | +2 |
-| **total** | **192** | **120** | **−72** |
+| **total** | **192** | **122** | **−70** |
+
+Duas dessas 122 não são fonte e não contam como prova: **Montaigne** (*Ensaios*, 1580) e
+**Morin** (*Ciência com consciência*, 2005) entram por decisão do soberano na categoria
+`inspirador_do_eixo_social` — sustentam a pergunta, não o claim. Ficam separados no JSON
+(`categorias` e `totais.por_categoria`) para que nenhuma contagem os confunda com evidência.
+
+**Regra de artefato interno, escrita para não parecer arbítrio:** gaveta classificada **social**
+entra inteira, artefatos inclusive — o eixo social é o objeto dela, logo o estado da arte dela é
+estado da arte do eixo. Gaveta de **outro eixo** (mista) entra só por ficha nomeada de conteúdo
+social, e nunca pelos artefatos dela: estado da arte, mapa de evidência e índice de outro eixo não
+são fonte do eixo social. Por isso `habitacao-social` entra com as 7 (todas artefato) e
+`bioeconomia-amazonica` não entra com as 7 artefato dela.
 
 O **192 permanece visível como número anterior**, não como meta. Ele não é reproduzível: deriva do
 "422 da coleção", e 422 não corresponde a nenhum estado medido do acervo — entra na reconciliação

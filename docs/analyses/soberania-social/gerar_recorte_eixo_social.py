@@ -33,6 +33,24 @@ abaixo carrega a decisao e o motivo de UMA linha por gaveta — decisao de curad
 declarada, nao inferida por palavra-chave. Gaveta "misto" nao entra inteira: entram
 apenas as fichas nomeadas em MISTAS, uma a uma, por conterem objeto do eixo social.
 
+CATEGORIA (campo separado de classe_fonte)
+------------------------------------------
+fonte_do_eixo              ficha de fonte externa do eixo social
+inspirador_do_eixo_social  decisao do soberano em 2026-11-29: Montaigne (Ensaios, 1580) e Morin
+                           (Ciencia com consciencia, 2005) entram como INSPIRACAO, nao como
+                           evidencia. Nao sustentam claim; sustentam a pergunta. Ficam com
+                           categoria propria para que contagem de fonte nunca os tome por prova.
+artefato_interno           produto da curadoria (espelha classe_fonte)
+
+REGRA DE ARTEFATO INTERNO — por que habitacao-social entra inteira e bioeconomia nao
+--------------------------------------------------------------------------------------
+Gaveta classificada SOCIAL entra inteira, com artefatos e tudo: o eixo social E o objeto
+dela, entao o estado da arte dela e estado da arte do eixo. Gaveta de OUTRO eixo (mista)
+entra so por ficha nomeada de conteudo social; os artefatos dela — estado da arte, mapas de
+evidencia, indices — nao atravessam, porque artefato de outro eixo nao e fonte do eixo
+social. E por isso que as 7 fichas de habitacao-social (todas artefato) entram, e as 7
+artefato de bioeconomia nao. Sem essa regra escrita, a diferenca parece arbitraria.
+
 COMO ATRIBUI classe_fonte
 -------------------------
 artefato_interno     tipo_documental de sintese/indice (ARTEFATO) ou arquivo index.md /
@@ -105,7 +123,7 @@ GAVETAS = [
     ("bioeconomia-amazonica", "misto",
      "3 fichas sociais (desmatamento/populacao, sociobioeconomia, plataformas digitais) entre 18: o resto e biochar, dark earths e incendios", True),
     ("respaldo-academico", "misto",
-     "11 perfis de pesquisadores + index sao artefato interno; entra 1 ficha de economia solidaria e tecnologia social", True),
+     "12 perfis de pesquisadores + index sao artefato interno; entra 1 ficha de economia solidaria e tecnologia social", True),
     ("bambu-estrutural", "tecnico",
      "engenharia do bambu: ensaios, CLB, laminado, vigas — nao trata desigualdade, territorio nem politica publica", False),
     ("cobre", "tecnico",
@@ -130,9 +148,15 @@ GAVETAS = [
      "a propria gaveta: apenas README, 0 fichas medidas", False),
 ]
 
+# Inspiradores do eixo social: decisao do soberano em 2026-11-29. Entram no recorte como
+# INSPIRACAO, nao como evidencia: nao sustentam claim, sustentam a pergunta. Ficam com
+# categoria propria para que nenhuma contagem de fonte os confunda com prova.
+INSPIRADORES = ("montaigne-1580", "morin-2005")
+
 # Gaveta mista: quais fichas entram, por nomeacao explicita (nao por varredura).
 MISTAS = {
-    "fundamentos": ["fernandes-1976", "freire-1968", "ribeiro-1995", "ribeiro-2014", "santos-2001"],
+    "fundamentos": ["fernandes-1976", "freire-1968", "ribeiro-1995", "ribeiro-2014", "santos-2001",
+                    "montaigne-1580", "morin-2005"],
     "bioeconomia-amazonica": [
         "bologna-aquino-2020-desmatamento-populacao",
         "sociobioeconomia-tecnologia-social",
@@ -215,6 +239,9 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
             "classe_fonte": classe_fonte(nome, fm),
             "estado_documental": fm.get("estado_documental") or "nao_declarado",
             "entrada": entrada,
+            "categoria": ("inspirador_do_eixo_social" if any(k in caminho for k in INSPIRADORES)
+                          else "artefato_interno" if classe_fonte(nome, fm) == "artefato_interno"
+                          else "fonte_do_eixo"),
             "fonte_primaria_declarada": (fm.get("fonte_primaria") or "")[:120] or None,
         })
     fichas.sort(key=lambda r: r["caminho"])
@@ -242,7 +269,14 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
             "serie_historica_md": SERIE,
             "nao_reproduzivel": "o numero 422 do README nao corresponde a nenhum estado medido do acervo; entra na reconciliacao como ORIGEM NAO LOCALIZADA",
         },
+        "adendo": "ITEM 1-b: inspirador do eixo social (Montaigne e Morin, decisao do soberano em 2026-11-29) e regra escrita de artefato interno",
         "criterio": "desigualdade, territorio e politica publica (README da gaveta soberania-social)",
+        "categorias": {
+            "fonte_do_eixo": "ficha de fonte externa do eixo social — pode sustentar claim",
+            "inspirador_do_eixo_social": "Montaigne (Ensaios, 1580) e Morin (Ciencia com consciencia, 2005): entram por decisao do soberano como inspiracao, nao como evidencia — nao sustentam claim, sustentam a pergunta",
+            "artefato_interno": "produto da curadoria, nao fonte externa",
+        },
+        "regra_artefato_interno": "Gaveta classificada SOCIAL entra inteira, artefatos inclusive: o eixo social e o objeto dela, logo o estado da arte dela e estado da arte do eixo. Gaveta de OUTRO eixo (mista) entra so por ficha nomeada de conteudo social, e nunca pelos artefatos dela — estado da arte, mapa de evidencia e indice de outro eixo nao sao fonte do eixo social. Por isso habitacao-social entra com as 7 (todas artefato) e bioeconomia nao entra com as 7 artefato dela.",
         "regra_classe_de_fonte": {
             "com_pdf_custodiado": "fonte_primaria declara leitura integral conferida do documento (texto contem 'conferid' ou 'integral' e nao nega localizacao). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
             "sem_pdf_localizado": "nenhuma declaracao de leitura integral na ficha. Ausencia declarada, nao inferida.",
@@ -260,6 +294,7 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
             "artefato_interno": c["artefato_interno"],
             "por_gaveta": {g: sum(1 for f in fichas if f["gaveta"] == g)
                            for g, _, _, e in GAVETAS if e},
+            "por_categoria": dict(collections.Counter(f["categoria"] for f in fichas)),
         },
         "reconciliacao": [
             {"campo": "total de fichas", "declarado": 192, "medido": len(fichas),
@@ -267,10 +302,10 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
              "nota": "o 192 deriva do 422 do README, que nao existe em estado nenhum medido (338/368/441/456)"},
             {"campo": "com PDF custodiado", "declarado": 96, "medido": c["com_pdf_custodiado"],
              "delta": c["com_pdf_custodiado"] - 96, "causa": "ficha_reclassificada",
-             "nota": "32 fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"},
+             "nota": f"{96 - c['com_pdf_custodiado']} fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"},
             {"campo": "sem PDF localizado", "declarado": 82, "medido": c["sem_pdf_localizado"],
              "delta": c["sem_pdf_localizado"] - 82, "causa": "erro_do_numero_antigo",
-             "nota": "o saldo nao e reclassificacao isolada: o universo encolheu 72, e o numero antigo foi calculado sobre universo maior"},
+             "nota": f"o saldo nao e reclassificacao isolada: o universo encolheu {192 - len(fichas)}, e o numero antigo foi calculado sobre universo maior"},
             {"campo": "artefato interno", "declarado": 14, "medido": c["artefato_interno"],
              "delta": c["artefato_interno"] - 14, "causa": "erro_do_numero_antigo",
              "nota": "+2: tres index.md sem front matter passam a contar como artefato por regra de nome, e nao entravam na contagem anterior"},
@@ -279,7 +314,8 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
             "classe de fonte derivada de fonte_primaria, texto livre com 61 valores distintos — nao e campo tipado",
             "'com_pdf_custodiado' significa que a ficha declara leitura integral; NAO foi verificado o binario no pacote privado nem hash de PDF",
             "3 index.md sem front matter classificados por nome de arquivo",
-            "8 fichas de fundamentos e bioeconomia, e 1 de respaldo-academico, entram por nomeacao explicita: gaveta mista classificada por ficha, nao por gaveta",
+            "10 fichas de fundamentos e bioeconomia, e 1 de respaldo-academico, entram por nomeacao explicita: gaveta mista classificada por ficha, nao por gaveta",
+            "os 2 inspiradores (Montaigne, Morin) contam no total do recorte mas nao como fonte: categoria propria, declarada",
             "medicao feita sobre docs/analyses apenas; nada de _privado foi contado",
             "nenhuma ficha foi movida, editada ou reclassificada na colecao por este recorte",
         ],
