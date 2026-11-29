@@ -95,15 +95,20 @@ commit `bed5ec31308cfb816d9fefb348595bda7112d703` (2026-11-29T10:29:41-03:00), c
 
 | classe | número anterior | **medido em R1** | delta |
 |---|---|---|---|
-| com PDF custodiado | 96 | **66** | −30 |
-| sem PDF localizado | 82 | **40** | −42 |
+| com PDF custodiado | 96 | **67** | −29 |
+| sem PDF localizado | 82 | **41** | −41 |
 | artefato interno (não é fonte externa) | 14 | **16** | +2 |
-| **total** | **192** | **122** | **−70** |
+| **total** | **192** | **124** | **−68** |
 
-Duas dessas 122 não são fonte e não contam como prova: **Montaigne** (*Ensaios*, 1580) e
-**Morin** (*Ciência com consciência*, 2005) entram por decisão do soberano na categoria
-`inspirador_do_eixo_social` — sustentam a pergunta, não o claim. Ficam separados no JSON
-(`categorias` e `totais.por_categoria`) para que nenhuma contagem os confunda com evidência.
+Quatro dessas 124 não são fonte e não contam como prova: **Montaigne** (*Ensaios*, 1580),
+**Morin** (*Ciência com consciência*, 2005), **Fuller** (*Building Construction*, 1954) e
+**Fuller** (*Manual de Operação da Nave Espacial Terra*, 1969). Entram por decisão do soberano
+na categoria `inspirador_do_eixo_social` — sustentam a pergunta, não o claim. Ficam separados no
+JSON (`categorias` e `totais.por_categoria`) para que nenhuma contagem os confunda com evidência.
+
+Fuller **não sai** da gaveta das cúpulas geodésicas: gaveta é endereço de leitura, não posse. As
+fichas continuam onde estão; o que muda é que passam a constar também neste recorte, com
+`entrada=decisao_do_soberano`.
 
 **Regra de artefato interno, escrita para não parecer arbítrio:** gaveta classificada **social**
 entra inteira, artefatos inclusive — o eixo social é o objeto dela, logo o estado da arte dela é

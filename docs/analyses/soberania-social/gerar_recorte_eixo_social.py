@@ -37,10 +37,17 @@ CATEGORIA (campo separado de classe_fonte)
 ------------------------------------------
 fonte_do_eixo              ficha de fonte externa do eixo social
 inspirador_do_eixo_social  decisao do soberano em 2026-11-29: Montaigne (Ensaios, 1580) e Morin
-                           (Ciencia com consciencia, 2005) entram como INSPIRACAO, nao como
-                           evidencia. Nao sustentam claim; sustentam a pergunta. Ficam com
-                           categoria propria para que contagem de fonte nunca os tome por prova.
+                           (Ciencia com consciencia, 2005), Fuller (Building Construction, 1954) e
+                           Fuller (Manual de Operacao da Nave Espacial Terra, 1969) entram
+                           como INSPIRACAO, nao como evidencia. Nao sustentam claim; sustentam
+                           a pergunta. Ficam com categoria propria para que contagem de fonte
+                           nunca os tome por prova. Fuller nao sai da gaveta das cupulas
+                           geodesicas: gaveta e endereco de leitura, nao posse.
 artefato_interno           produto da curadoria (espelha classe_fonte)
+
+O campo `entrada` diz POR QUE a ficha esta no recorte: gaveta_social (a gaveta e do eixo),
+ficha_social_em_gaveta_de_outro_eixo (gaveta mista, ficha nomeada) ou decisao_do_soberano
+(inspirador, ato de 2026-11-29 — Montaigne, Morin, Fuller 1954 e Fuller 1969).
 
 REGRA DE ARTEFATO INTERNO — por que habitacao-social entra inteira e bioeconomia nao
 --------------------------------------------------------------------------------------
@@ -151,7 +158,16 @@ GAVETAS = [
 # Inspiradores do eixo social: decisao do soberano em 2026-11-29. Entram no recorte como
 # INSPIRACAO, nao como evidencia: nao sustentam claim, sustentam a pergunta. Ficam com
 # categoria propria para que nenhuma contagem de fonte os confunda com prova.
-INSPIRADORES = ("montaigne-1580", "morin-2005")
+INSPIRADORES = (
+    "montaigne-1580",
+    "morin-2005",
+    # 2026-11-29, decisao do soberano: o Manual de Operacao da Nave Espacial Terra e
+    # "reflexao da humanidade" e instrui forma harmonica de lidar com recursos — sustenta a
+    # pergunta, nao o claim. Fuller CONTINUA na gaveta das cupulas geodesicas: gaveta e
+    # endereco de leitura, nao posse. As duas fichas entram pelo mesmo ato.
+    "fuller-1954-building-construction",
+    "fuller-1969-manual-nave-espacial-terra",
+)
 
 # Gaveta mista: quais fichas entram, por nomeacao explicita (nao por varredura).
 MISTAS = {
@@ -224,7 +240,9 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
         b = git(repo, "show", f"{ref}:{caminho}")
         fm = front_matter(b)
         g, nome = gaveta_de(caminho), caminho.split("/")[-1]
-        if g in [x[0] for x in GAVETAS if x[3] and x[1] == "social"]:
+        if any(k in caminho for k in INSPIRADORES):
+            entrada = "decisao_do_soberano"
+        elif g in [x[0] for x in GAVETAS if x[3] and x[1] == "social"]:
             entrada = "gaveta_social"
         elif g in MISTAS and any(k in caminho for k in MISTAS[g]):
             entrada = "ficha_social_em_gaveta_de_outro_eixo"
@@ -247,6 +265,7 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
     fichas.sort(key=lambda r: r["caminho"])
 
     c = collections.Counter(f["classe_fonte"] for f in fichas)
+    n_insp = sum(1 for f in fichas if f["categoria"] == "inspirador_do_eixo_social")
     sha = git(repo, "rev-parse", ref).decode().strip()
     data = git(repo, "log", "-1", "--format=%cI", ref).decode().strip()
 
@@ -269,7 +288,7 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
             "serie_historica_md": SERIE,
             "nao_reproduzivel": "o numero 422 do README nao corresponde a nenhum estado medido do acervo; entra na reconciliacao como ORIGEM NAO LOCALIZADA",
         },
-        "adendo": "ITEM 1-b: inspirador do eixo social (Montaigne e Morin, decisao do soberano em 2026-11-29) e regra escrita de artefato interno",
+        "adendo": "ITEM 1-b: inspirador do eixo social e regra escrita de artefato interno (Montaigne e Morin, 2026-11-29). ITEM 2: Fuller 1954 e Fuller 1969 entram como inspirador por decisao do soberano de 2026-11-29 — nao como fonte, e sem sair da gaveta de cupulas geodesicas",
         "criterio": "desigualdade, territorio e politica publica (README da gaveta soberania-social)",
         "categorias": {
             "fonte_do_eixo": "ficha de fonte externa do eixo social — pode sustentar claim",
@@ -309,6 +328,12 @@ def build(repo: str, ref: str, gerado_em: str) -> dict:
             {"campo": "artefato interno", "declarado": 14, "medido": c["artefato_interno"],
              "delta": c["artefato_interno"] - 14, "causa": "erro_do_numero_antigo",
              "nota": "+2: tres index.md sem front matter passam a contar como artefato por regra de nome, e nao entravam na contagem anterior"},
+            {"campo": "total de fichas (desde o recorte anterior)", "declarado": 122, "medido": len(fichas),
+             "delta": len(fichas) - 122, "causa": "decisao_do_soberano",
+             "nota": "o recorte anterior tinha 122 fichas (sha256 34a854068e32276f); o delta e integralmente a entrada de Fuller 1954 e Fuller 1969"},
+            {"campo": "inspirador_do_eixo_social", "declarado": 2, "medido": n_insp,
+             "delta": n_insp - 2, "causa": "decisao_do_soberano",
+             "nota": "Montaigne e Morin ja estavam; entram Fuller 1954 (Building Construction) e Fuller 1969 (Manual de Operacao da Nave Espacial Terra) — inspiracao, nao evidencia"},
         ],
         "limitacoes": [
             "classe de fonte derivada de fonte_primaria, texto livre com 61 valores distintos — nao e campo tipado",
