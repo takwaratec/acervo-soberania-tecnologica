@@ -14,6 +14,45 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 ---
 
+## Regime de release e migração (declarado 2026-11-29)
+
+Esta gaveta é o destino do **Release 2** do acervo, e isso muda o que ela contém e quando.
+
+| | |
+|---|---|
+| Release 1 | gaveta `fundamentos` — os sete mestres, genealogia intelectual do autor |
+| Release 2 | esta gaveta absorve os sete mestres **e** o que veio da rodada Graeber & Wengrow |
+| `fundamentos` | **deixa de existir** quando a régua da R4 passar — por **migração com recibo**, nunca por exclusão |
+| congelamento | **depois** da régua da R4, não antes |
+
+**A ordem não é preferência, é condição.** Congelar antes da régua produz release com selo de conformidade
+sobre material não auditado — o mesmo defeito que um espelho derivado carregando conteúdo que a origem não
+tem. O recorte de 122 fichas (`RECORTE_EIXO_SOCIAL_R1.json`) é, portanto, **material de Release 2
+pré-régua**: mede o que existe hoje, não declara o que foi homologado.
+
+**Migração de `fundamentos`.** As fichas dos sete mestres passam a esta gaveta por cópia verificada
+(hash de origem e destino no mesmo ato). A gaveta `fundamentos` é preservada no histórico e marcada no
+registro de frentes como origem migrada; nada é apagado do repositório. Ficha técnica de outro eixo
+(domos, permacultura, patentes construtivas) permanece onde está: gaveta é endereço de leitura, não posse,
+e uma mesma ficha pode ser lida em duas gavetas sem ser duplicada.
+
+**Os sete mestres**, com a classe que cada um tem neste release:
+
+| mestre | obra no acervo | classe |
+|---|---|---|
+| Montaigne | Ensaios (1580) | inspirador do eixo social |
+| Buckminster Fuller | Manual de operação da Nave Espacial Terra (1969) | inspirador do eixo social |
+| Florestan Fernandes | A Revolução Burguesa no Brasil (1976) | fonte do eixo |
+| Edgar Morin | Ciência com consciência (2005) | inspirador do eixo social |
+| Paulo Freire | Manuscritos da Pedagogia do Oprimido (1968) | fonte do eixo |
+| Darcy Ribeiro | O povo brasileiro (1995) · Teoria do Brasil (2014) | fonte do eixo |
+| Milton Santos | Por uma outra globalização (2001) | fonte do eixo |
+
+Montaigne, Fuller e Morin entram por **decisão do soberano** (2026-11-29): sustentam a pergunta que a
+gaveta faz, não o claim que ela afirma. Fernandes, Freire, Ribeiro e Santos são fonte: podem sustentar
+afirmação. A distinção é registrada campo a campo no recorte, em `categoria` e `entrada`, para que a
+próxima geração não a reconstrua por inferência.
+
 # Soberania Social
 
 Gaveta do eixo social da coleção Soberania Tecnológica. Existe para tratar **desigualdade,
