@@ -3,9 +3,13 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "5d8692430f65caac1e574baf36af10def93cca30",
+ "origem_commit": "1d91d0de5481e1901eb83bedab20e493be1e4e64",
  "sincronizado_em": "2026-11-29",
  "arquivos": {
+  "ALMANAKE.json": {
+   "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
+   "bytes": 2243
+  },
   "BAMBU-BAMBUSC.json": {
    "sha256": "d87a22e3f022a68d54c3cd37b2d365eab547c2fbf403e36857943b5ec4dc8b1e",
    "bytes": 2230
@@ -63,5 +67,5 @@
    "bytes": 764
   }
  },
- "emendas": "2026-11-29: BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado"
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado"
 }
