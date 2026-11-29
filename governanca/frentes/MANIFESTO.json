@@ -1,18 +1,18 @@
 {
  "origem_ref": "r4-claims",
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
- "origem_commit": "a55a25dec7c0ee920cd15e25b7d751621d9aa181",
+ "origem_commit": "9093f9af63961776cebe5bc427ea2ccc7b9219df",
  "sincronizado_em": "2026-11-28",
  "por_que_uma_copia": "o acervo e publico e o registro de governanca e privado: o CI do acervo nao le o ref r4-claims. Esta e uma copia DERIVADA, com hash por arquivo — divergencia e NAO_MEDIDO, nunca PASS.",
- "emendas": "2026-11-28: REGENCIA ganha _privado/custodia-backup-001/** (A11) · CUPULAS-GEODESICAS aberta · BAMBUSC/BORO/COBRE absorvidas · SOBERANIA-SOCIAL emendada",
+ "emendas": "2026-11-28: saneamento — BAMBU-MOLDE-CURADORIA e GAVETA-GRAEBER-WENGROW deixam de ter estado nulo · REGENCIA ganha _privado/custodia-backup-001/** · CUPULAS-GEODESICAS aberta",
  "arquivos": {
   "BAMBU-BAMBUSC.json": {
    "sha256": "d87a22e3f022a68d54c3cd37b2d365eab547c2fbf403e36857943b5ec4dc8b1e",
    "bytes": 2230
   },
   "BAMBU-MOLDE-CURADORIA.json": {
-   "sha256": "25c6417287e71d3a701249dbe1da229d4f2a0bb626fcefdbef3350f76b76e859",
-   "bytes": 522
+   "sha256": "30d936308d820d63b2ca748da7f5ca747525f9b61f5cde1d2d491d8808fd4d3f",
+   "bytes": 869
   },
   "BAMBU-SCIENCE.json": {
    "sha256": "967d37b12fe395024f87efb8eb88990f046f3dbd084a1bd05d88fc0df05ee475",
@@ -35,8 +35,8 @@
    "bytes": 4056
   },
   "GAVETA-GRAEBER-WENGROW.json": {
-   "sha256": "7879e64e5def38bad4f46cf4ce6b418ba7e3711241aec4520dc66dc4a43a5e32",
-   "bytes": 827
+   "sha256": "6b28b26f43c82bda95ed7d011de10411c0c8919ca282b2ec9536e5f4b3b2981f",
+   "bytes": 1160
   },
   "INTEGRACAO_MIDIAS_SOCIAIS.json": {
    "sha256": "d011c874dc8d9e0531326c88fb430f497269cddfc6916e19f9d37b3f77e43e36",
