@@ -301,6 +301,39 @@ de sha256 X"*), não apenas *"continua lá"*. A frase que só declara pendência
 guard: é a etapa em que a decisão volta para quem responde por ela. Registrar o bloqueio como acerto —
 com o comando recusado e o motivo — não como falha superada.
 
+## A13 — Frentes simultâneas: o que impede não é o número, é a colisão
+
+**A13.1 — Paralelismo é requisito, não risco.** O sistema existe para sustentar muitas frentes ao mesmo
+tempo. Se trabalhar em paralelo quebra a governança, o defeito é da governança — e a resposta é um
+instrumento que diga *onde* duas frentes se cruzam, não a proibição de abrir a segunda.
+
+**A13.2 — A colisão é de caminho, e só conta o que está ABERTO.** Duas frentes podem coexistir desde que
+seus `write_scope` sejam disjuntos, ou que as duas declarem a sobreposição em `sobreposicao_autorizada`
+com `decidido_por`. Frente `ABSORVIDA`, `CANCELADA`, `ENCERRADA` ou `ABSORVIDA_INSTRUMENTO` não disputa
+escopo: escopo vazio é o normal delas, e o gate não as conta como colisão.
+
+**A13.3 — Quem mede colisão lê o estado, não só a lista.** A9.2 recusava pela lista de caminhos sem olhar
+`estado`. O resultado foi falso positivo em toda frente absorvida — escopo vazio contém tudo, então
+"absorvida" parecia colidir com o mundo inteiro. Colisão se mede entre frentes vivas.
+
+**A13.4 — O caminho é do dono, uma vez.** Um caminho pertence a uma frente por vez. Quando a frente A é
+absorvida pela B, os caminhos migram para B no mesmo ato (`escopo_absorvido_de`) e A fica vazia. Caminho em
+duas frentes vivas é ambíguo — e ambiguidade não se resolve por ordem de merge, resolve-se no registro.
+
+**A13.5 — A ordem de merge é indiferente quando o escopo é disjunto.** É o que permite paralelo: com gavetas
+disjuntas, PRs podem esperar na fila em qualquer ordem. Quando dois PRs válidos tocam o mesmo arquivo, o
+segundo se rebaseia — rebase não é conflito de autoridade, é ordem de chegada.
+
+**A13.6 — O que serializa não é o trabalho, é a sincronização.** Frentes podem produzir em paralelo sempre.
+O que não pode ser paralelo é *a mesma emenda no mesmo registro no mesmo instante*: dois agentes
+regenerando `governanca/frentes/` a partir de tips diferentes produzem conflito garantido. Isso se resolve
+com um passo de sincronização único (o espelho é derivado — regenera-se, não se mergeia), não com fila de
+trabalho.
+
+**A13.7 — O gate único mede as quatro cópias e devolve `NAO_SEI` onde falta contrato.** Registro, ledger,
+espelho e ponteiro precisam declarar a mesma verdade. `NAO_SEI` não abre homologação nem merge — e `NAO_SEI`
+é o veredito correto para frente cuja primeira camada (contrato) não existe, não um defeito a esconder.
+
 ## Estados documentais
 
 Usar a taxonomia definida em `GOVERNANCA_DOCUMENTAL.md`. Estados canônicos: `recebido`, `identificacao-pendente`, `protegido-privado`, `duplicata-fonte-auxiliar`, `extracao-preliminar`, `em-revisao-documental`, `homologado-documentalmente`, `visao-autoral`, `historico`, `quarentena`, `retirado-da-publicacao`. Nenhum script pode homologar conteúdo automaticamente.

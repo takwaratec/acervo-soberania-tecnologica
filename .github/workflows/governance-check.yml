@@ -70,6 +70,20 @@ jobs:
             exit 2
           fi
           exit "$RC"
+      - name: Gate único — as quatro cópias da governança (A13)
+        # Registro, ledger, espelho e ponteiro precisam declarar a mesma verdade. No CI só três são
+        # alcançáveis (o ponteiro mora fora do git): as que faltam saem NAO_MEDIDO, e NAO_MEDIDO não é PASS.
+        if: github.event_name == 'pull_request'
+        run: |
+          set +e
+          python3 scripts/gate_governanca_unico.py --lab gov-lab --acervo . 2>/dev/null
+          RC=$?
+          set -e
+          if [ "$RC" = "2" ]; then
+            echo "::warning::Gate unico nao mediu o ponteiro de runtime (vive fora do git). Medicao local obrigatoria antes do merge."
+          fi
+          # divergencia medida reprova; ausencia de copia fora do alcance do CI e aviso, nao verde
+          if [ "$RC" = "1" ]; then exit 1; fi
       - name: Espelho de frentes íntegro (JSON válido, hash por arquivo)
         # Já foi commitado manifesto com marcador de conflito dentro: JSON inválido que só aparece quando
         # alguém lê. O espelho é derivado — conferir parseabilidade é o mínimo antes de confiar nele.

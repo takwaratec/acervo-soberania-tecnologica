@@ -165,5 +165,37 @@ class TestEscopo(unittest.TestCase):
         self.assertIn("divergiu do manifesto", r.stdout)
 
 
+
+class TestA13FrenteAbsorvidaNaoColide(unittest.TestCase):
+    """A13.3 — escopo vazio de frente absorvida "contém" tudo pela regra de prefixo; não é colisão."""
+
+    def _registro(self, d, **frentes):
+        for nome, doc in frentes.items():
+            with open(os.path.join(d, f"{nome}.json"), "w", encoding="utf-8") as f:
+                json.dump(doc, f)
+
+    def test_absorvida_com_escopo_vazio_nao_colide(self):
+        import tempfile
+        d = tempfile.mkdtemp()
+        self._registro(d,
+                       VIVA={"estado": "ABERTA", "write_scope": ["docs/analyses/viva"]},
+                       MORTA={"estado": "ABSORVIDA", "write_scope": []})
+        esc, outros = g.escopo_do_registro(d, "VIVA")
+        colisoes = [n for n, e in outros.items()
+                    for o in e for p in esc if g.contem(o, p)]
+        self.assertEqual(colisoes, [])
+
+    def test_aberta_com_escopo_sobreposto_colide(self):
+        import tempfile
+        d = tempfile.mkdtemp()
+        self._registro(d,
+                       VIVA={"estado": "ABERTA", "write_scope": ["docs/analyses"]},
+                       OUTRA={"estado": "ABERTA", "write_scope": ["docs/analyses/viva"]})
+        esc, outros = g.escopo_do_registro(d, "VIVA")
+        colisoes = [n for n, e in outros.items()
+                    for o in e for p in esc if g.contem(o, p)]
+        self.assertEqual(colisoes, ["OUTRA"])
+
+
 if __name__ == "__main__":
     unittest.main()
