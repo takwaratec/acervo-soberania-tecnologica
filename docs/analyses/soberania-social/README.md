@@ -43,16 +43,35 @@ Já custodiados, sujeitos a re-curadoria no schema `MTCC/FICHA/2`:
 Aquisição nova declarada: Bauman, Zuboff, Christophers, Dean, Varoufakis. Contraditório obrigatório:
 Scheidel, *The Great Leveler* — sustenta a tese contrária e é citado pela obra central.
 
-## Recorte aprovado
+## Recorte medido — a lista precede o número
 
-**192 fichas do eixo social**, não as 422 da coleção. Dentro delas:
+O recorte agora é **lista**, não número: `RECORTE_EIXO_SOCIAL_R1.json`, nesta mesma gaveta.
+Cada ficha entra com caminho, `sha256`, gaveta, `tipo_documental` e classe de fonte. O número é
+consequência da lista.
 
-| classe | quantidade |
-|---|---|
-| com PDF custodiado | 96 |
-| sem PDF localizado | 82 |
-| artefato interno (não é fonte externa) | 14 |
-| **fontes reais** | **178** |
+**Fonte de verdade da medição** — `takwaratec/acervo-soberania-tecnologica`, ref `main`,
+commit `bed5ec31308cfb816d9fefb348595bda7112d703` (2026-11-29T10:29:41-03:00), caminho
+`docs/analyses`: 543 arquivos, 456 `.md`. Série medida de `.md`: 338 (20/11) · 368 (24/11) ·
+441 (25–27/11) · 456 (28–29/11).
+
+| classe | número anterior | **medido em R1** | delta |
+|---|---|---|---|
+| com PDF custodiado | 96 | **64** | −32 |
+| sem PDF localizado | 82 | **40** | −42 |
+| artefato interno (não é fonte externa) | 14 | **16** | +2 |
+| **total** | **192** | **120** | **−72** |
+
+O **192 permanece visível como número anterior**, não como meta. Ele não é reproduzível: deriva do
+"422 da coleção", e 422 não corresponde a nenhum estado medido do acervo — entra na reconciliação
+como **origem não localizada**. Se a medição tivesse dado 187 ou 205, o correto seria o medido.
+
+O que a diferença de 72 diz, em uma frase: o número antigo foi calculado sobre um universo maior e
+contou como "com PDF custodiado" fichas que **não declaram** leitura integral de fonte. As duas
+coisas estão nomeadas no campo `reconciliacao` do JSON.
+
+**Limite declarado:** `com_pdf_custodiado` significa que a ficha declara leitura integral conferida.
+Não significa binário custodiado com hash verificado — o recorte mediu a coleção versionada, não o
+pacote privado. Sem PDF localizado é sem PDF localizado.
 
 As fichas que hoje vivem em outras gavetas entram aqui **depois** de reprocessadas pelo
 `MTCC/FICHA/2` — com `claims` tipados e `cobertura_materiais` calculada. Ficha sem claims reprova
