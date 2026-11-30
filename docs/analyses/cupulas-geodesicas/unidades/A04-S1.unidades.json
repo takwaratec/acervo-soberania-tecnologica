@@ -1,0 +1,230 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A04-S1_WREC_2011",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
+  "texto_extraido_sha256": "7b9940221588088360add49a6f7c5733e7339355d0a8558a06352606e42ab123",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 8
+ },
+ "unidades": [
+  {
+   "id": "A04-U01",
+   "pagina": 4,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4 Condicoes iniciais e clima",
+   "texto_fonte": "Deviations of the IAT during a specified day (6 August) in the city of Yazd, in the central desert region of Iran (31.54 N; 54.17 E; maximum air temperature: 37.9 oC; minimum air temperature: 21.7 oC; dew point: 8 oC), for the domed and the FRBs are compared.",
+   "papel_semantico": "DADO_CLIMATICO_DO_CASO",
+   "sujeito": "o caso de estudo (Yazd)",
+   "verbo": "sao comparados",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "coordenadas e temperaturas do dia modelado",
+    "valores": [
+     31.54,
+     54.17,
+     37.9,
+     21.7,
+     8
+    ],
+    "unidade": "graus; graus Celsius",
+    "denominador": null,
+    "periodo": "6 de agosto (dia unico)",
+    "rotulo_estatistico": "maxima e minima do dia"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A FICHA PRECISA DESTE DADO: e UM DIA (6 de agosto) em UM lugar (Yazd). Generalizacao para 'clima quente e seco' e do artigo, nao do dado."
+  },
+  {
+   "id": "A04-U02",
+   "pagina": 4,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5 Rede termica - geometria",
+   "texto_fonte": "A cylinder with the height of 3m and diameter of 6m is assumed to be a building for both models (Fig. 2).",
+   "papel_semantico": "GEOMETRIA_DO_MODELO",
+   "sujeito": "os autores",
+   "verbo": "e assumido",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "altura e diametro do edificio-base",
+    "valores": [
+     3,
+     6
+    ],
+    "unidade": "metros",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O EDIFICIO-BASE E UM CILINDRO de 3 m por 6 m de diametro - iguais para os DOIS modelos. Isso controla a comparacao: mesma base, cobertura diferente."
+  },
+  {
+   "id": "A04-U03",
+   "pagina": 8,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.4 Resultado com vento",
+   "texto_fonte": "For the wind velocity profile similar to (4), the network flow method leads to the value of 1.28 m3/s. We use the reference velocity of 15 m/s. This amount is assumed to be constant during the day.",
+   "papel_semantico": "PARAMETRO_DE_MODELO",
+   "sujeito": "metodo de rede de fluxo",
+   "verbo": "leva ao valor",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "vazao de ar; velocidade de referencia",
+    "valores": [
+     1.28,
+     15
+    ],
+    "unidade": "m3/s; m/s",
+    "denominador": null,
+    "periodo": "constante ao longo do dia",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "1,28 m3/s e resultado da REDE DE FLUXO, nao medicao. E a velocidade de 15 m/s e ADOTADA constante - simplificacao declarada."
+  },
+  {
+   "id": "A04-U04",
+   "pagina": 8,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.4 Resultado com vento e aberturas",
+   "texto_fonte": "Maximum air temperature in this condition is 37.46 occurred at 15:09. In similar conditions with no openings, maximum air temperature was 37.09.",
+   "papel_semantico": "RESULTADO_COMPARATIVO_COM_VALORES",
+   "sujeito": "temperatura maxima do ar interno",
+   "verbo": "e / era",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "maxima do ar interno com e sem aberturas",
+    "valores": [
+     37.46,
+     37.09
+    ],
+    "unidade": "graus Celsius",
+    "denominador": null,
+    "periodo": "15:09",
+    "rotulo_estatistico": "maxima do dia modelado"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O NUMERO QUE DECIDE: 37,46 COM abertura contra 37,09 SEM abertura. A ABERTURA PIORA A MAXIMA em 0,37 C. Quem citar 'aberturas ajudam' sem citar isso esta citando metade."
+  },
+  {
+   "id": "A04-U05",
+   "pagina": 8,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.4 Discussao dos dois efeitos",
+   "texto_fonte": "So again in the wind flow condition the thermal performance of the building with no opening is better, however the air flow inside the building caused by openings can be helpful for human comfort on warm days.",
+   "papel_semantico": "RESULTADO_COM_CONCESSAO",
+   "sujeito": "desempenho termico x conforto",
+   "verbo": "e melhor / pode ser util",
+   "modalidade": "ASSERTIVO_DOS_AUTORES_COM_CONTRASTE",
+   "valor_tipado": {
+    "variavel": "desempenho termico vs conforto",
+    "valores": [
+     "melhor sem abertura",
+     "conforto melhor com abertura"
+    ],
+    "unidade": "qualitativo",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "AS DUAS METADES NO MESMO PARAGRAFO: sem abertura o desempenho TERMICO e melhor; com abertura o CONFORTO pode ser melhor. Sao grandezas diferentes. A ficha preserva as duas."
+  },
+  {
+   "id": "A04-U06",
+   "pagina": 8,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "6 Conclusoes",
+   "texto_fonte": "Thermal performance of the DRB under investigation is better than the building with FR on warm days, particularly when the dome is covered with glazed tiles. Wind flow direction is not an important parameter in decreasing room temperature of the DRB of the specified cases. For no wind flow condition, the FRB performs better than the DR one.",
+   "papel_semantico": "CONCLUSAO_CONDICIONAL",
+   "sujeito": "desempenho das duas coberturas",
+   "verbo": "e melhor / nao e importante / tem melhor desempenho",
+   "modalidade": "CONCLUSAO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "desempenho comparado sob tres condicoes",
+    "valores": [
+     "dia quente com vento: DRB melhor",
+     "sem vento: FRB melhor",
+     "direcao do vento: irrelevante nos casos"
+    ],
+    "unidade": "qualitativo",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A CONCLUSAO E CONDICIONAL EM TRES SENTIDOS: (1) so em dia quente, (2) especialmente com telha vidrada, (3) SEM VENTO a cobertura PLANA GANHA. Apresentar isso como 'domo e mais eficiente' apaga as tres condicoes."
+  },
+  {
+   "id": "A04-U07",
+   "pagina": 8,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.3.1 Sem vento - aberturas",
+   "texto_fonte": "The convection heat transfer coefficient between the inner surface of the building and the inside building air is assumed to be constant and equal to 6 w.m-2.K-1. This coefficient is the greatest one in comparison with the other cases (3 and 4 w.m-2.K-1) due to the higher air flow velocity near the inner surface of the building.",
+   "papel_semantico": "PREMISSA_DE_COEFICIENTE",
+   "sujeito": "coeficiente de conveccao interno",
+   "verbo": "e assumido",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "coeficiente convectivo interno",
+    "valores": [
+     6,
+     3,
+     4
+    ],
+    "unidade": "W/m2K",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "MEDIA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "6, 3 e 4 W/m2K sao ADOTADOS por caso, nao medidos. O resultado depende dessa escolha."
+  }
+ ],
+ "resumo": {
+  "total": 7,
+  "por_decisao": {
+   "PASS": 7,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A04-U01: o caso e UM dia (6 de agosto) em UM lugar (Yazd) - 'clima quente e seco' e generalizacao do artigo",
+   "A04-U04: a abertura PIORA a maxima (37,46 vs 37,09)",
+   "A04-U05: duas grandezas diferentes no mesmo paragrafo - desempenho termico e conforto",
+   "A04-U06: conclusao condicional em tres sentidos, e SEM VENTO a cobertura plana ganha",
+   "A04-U02: o edificio-base e o mesmo cilindro nos dois modelos - a comparacao e controlada"
+  ]
+ }
+}

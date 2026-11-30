@@ -1,0 +1,164 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_MAY_2015_JENA_ZEISS_DYWIDAG",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
+  "texto_extraido_sha256": "8fc38b53eac89f0b3bf2f5ed7e0578e7dca0568176ccc751dde5d1d4993f8bc5",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 8
+ },
+ "unidades": [
+  {
+   "id": "MAY-U01",
+   "pagina": 2,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Introducao",
+   "texto_fonte": "the international historiography studying this building type usually begins with a nondescript experimental planetarium erected 1922/23 on the roof of a factory building belonging to the optical company Carl Zeiss at Jena. This prototype developed by Zeiss engineer Walther Bauersfeld in cooperation with the building company Dyckerhoff & Widmann (Dywidag) boasted of a shotcreted network dome.",
+   "papel_semantico": "FATO_HISTORICO_DATADO",
+   "sujeito": "o planetario experimental (prototipo)",
+   "verbo": "foi erguido / desenvolvido",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_BASE_DE_ARQUIVO",
+   "valor_tipado": {
+    "variavel": "data, local, autores, tecnica",
+    "valores": [
+     1922,
+     1923
+    ],
+    "unidade": "ano",
+    "denominador": null,
+    "periodo": "1922/23",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A FONTE DIZ '1922/23' com barra - nao fixa um ano. E 'nondescript': o autor NAO da diametro nem espessura. A ficha respeita as duas coisas."
+  },
+  {
+   "id": "MAY-U02",
+   "pagina": 2,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Introducao - o que o prototipo inaugura",
+   "texto_fonte": "For the first time current theoretical knowledge pertaining to the membrane theory from the field of applied mechanics had been implemented into practical building with reinforced concrete.",
+   "papel_semantico": "PRIMAZIA_DECLARADA",
+   "sujeito": "o conhecimento teorico da teoria de membrana",
+   "verbo": "havia sido implementado (pela primeira vez)",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_ATRIBUICAO",
+   "valor_tipado": {
+    "variavel": "primazia historica",
+    "valores": [
+     "primeira implementacao pratica da teoria de membrana em concreto armado"
+    ],
+    "unidade": "afirmacao historica",
+    "denominador": null,
+    "periodo": "1922/23",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ESTA E A AFIRMACAO QUE MUDA A GENEALOGIA DO CORPUS: 'pela primeira vez' teoria de membrana em concreto armado. Sustentada por historiografia com base em arquivo Zeiss e espolio Dischinger - nao por ensaio."
+  },
+  {
+   "id": "MAY-U03",
+   "pagina": 1,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Abstract",
+   "texto_fonte": "It will tell in brief the story of a nondescript test planetarium that had been erected 1922/23 on a factory roof in the Zeiss works at Jena, Germany, and that became the cradle of modern thin concrete shell construction.",
+   "papel_semantico": "POSICAO_HISTORIOGRAFICA",
+   "sujeito": "o planetario de teste",
+   "verbo": "tornou-se",
+   "modalidade": "ASSERTIVO_DO_AUTOR",
+   "valor_tipado": {
+    "variavel": "posicao na historiografia",
+    "valores": [
+     "berco da casca fina moderna em concreto"
+    ],
+    "unidade": "afirmacao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "MAY-U04",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Conclusoes - difusao medida",
+   "texto_fonte": "then at least 35 countries and colonies, respectively, came into direct contact with the Z-D system between 1923 and 1939. Some 100 licensed constructions were built outside of Germany in this period. Their total shell surface of more than 280,000 m2 was roughly a third of the overall Z-D shell production until 1939.",
+   "papel_semantico": "RESULTADO_QUANTITATIVO",
+   "sujeito": "o sistema Zeiss-Dywidag",
+   "verbo": "came into contact / were built / was",
+   "modalidade": "RESULTADO_DE_LEVANTAMENTO_HISTORICO",
+   "valor_tipado": {
+    "variavel": "paises, obras licenciadas, area de casca",
+    "valores": [
+     35,
+     100,
+     280000,
+     0.3333333333333333
+    ],
+    "unidade": "paises; obras; m2; fracao",
+    "denominador": "producao total Z-D ate 1939",
+    "periodo": "1923-1939",
+    "rotulo_estatistico": "aproximado (~100, >280.000)"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "NUMEROS APROXIMADOS declarados com 'some' e 'more than'. A ficha nao os apresenta como exatos. E o unico dado de escala de difusao do corpus."
+  },
+  {
+   "id": "MAY-U05",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Recepcao internacional",
+   "texto_fonte": "Just some months after completion of the prototype Catalan architect Josep Puig i Cadafalch approached Zeiss, because he wanted to apply exactly such a modern structure for the Barcelona World Exhibition’s Gran Palau de les Nacions (Panyella 1924).",
+   "papel_semantico": "RECEPCAO_INTERNACIONAL_DOCUMENTADA",
+   "sujeito": "Josep Puig i Cadafalch",
+   "verbo": "procurou / caiu",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_BASE_DE_ARQUIVO",
+   "valor_tipado": {
+    "variavel": "primeira tentativa de aplicacao internacional",
+    "valores": [
+     "Barcelona, Gran Palau de les Nacions"
+    ],
+    "unidade": "evento",
+    "denominador": null,
+    "periodo": "poucos meses apos a conclusao",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 5,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "MAY-U02: 'pela primeira vez' teoria de membrana em concreto armado - a primazia que muda a genealogia",
+   "MAY-U01: a fonte diz '1922/23' e 'nondescript' - nao da diametro nem espessura",
+   "MAY-U04: difusao ~35 paises, ~100 obras, >280.000 m2 - aproximados, declarados como tais"
+  ]
+ }
+}

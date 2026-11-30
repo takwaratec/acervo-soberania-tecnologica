@@ -1,0 +1,218 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A02_South_US4155967A",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a",
+  "texto_extraido_sha256": "a31127b3142a060bcc4d0f31c3208298c7d00fb54c40d7497d45964079bf29bf",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 8
+ },
+ "unidades": [
+  {
+   "id": "A02-U01",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Campo da invencao",
+   "texto_fonte": "The present invention relates generally to building structures, and more particularly to what is generally termed a monolithic building structure and method for making the same which employs an inflatable form to which is applied, when inflated, interior layers of insulation foam and cementitious material",
+   "papel_semantico": "DEFINICAO_DO_INVENTO",
+   "sujeito": "a invencao",
+   "verbo": "refere-se",
+   "modalidade": "DEFINITORIO",
+   "valor_tipado": {
+    "variavel": "sistema construtivo",
+    "valores": [
+     "forma inflavel + camadas interiores de espuma de isolamento + material cimenticio"
+    ],
+    "unidade": "descricao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A ORDEM DAS CAMADAS E DECLARADA E E O QUE DEFINE O SISTEMA: forma inflavel POR FORA, espuma POR DENTRO, cimenticio POR DENTRO da espuma. Inverter isso descreve outro sistema."
+  },
+  {
+   "id": "A02-U02",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Antecedentes",
+   "texto_fonte": "Building structures made by in?ating an in?atable form and applying one or more layers of an insulating foam material interiorly of the in?atable form followed by an interior coating of a cementitious material applied to the foam layer are generally known.",
+   "papel_semantico": "ESTADO_DA_TECNICA_DECLARADO",
+   "sujeito": "estruturas feitas por forma inflavel + espuma + cimenticio",
+   "verbo": "sao geralmente conhecidas",
+   "modalidade": "ADMISSAO_DE_ANTERIORIDADE",
+   "valor_tipado": {
+    "variavel": "anterioridade",
+    "valores": [
+     "conhecida"
+    ],
+    "unidade": "declaracao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ACHADO QUE MUDA O TEOR: South ADMITE que o sistema forma inflavel + espuma + cimenticio JA ERA CONHECIDO. A novidade reivindicada sao os hangares e o controle de pressao, NAO o metodo geral. Quem atribuir a South a invencao do domo monolítico como sistema esta indo alem do que a patente reivindica. O '?' e o ligadura 'fl' que o extrator nao resolveu (inflating/inflatable). Preservado literalmente."
+  },
+  {
+   "id": "A02-U03",
+   "pagina": 5,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Descricao - elemento de suspensao",
+   "texto_fonte": "each hanger member 52 includes a planar base plate portion 54 which, in the illustrated embodiment, comprises a two inch square plate. The base plate 54 is preferably made of a suitable strength metallic sheet material such as galvanized steel sheet",
+   "papel_semantico": "DIMENSAO_DE_COMPONENTE",
+   "sujeito": "placa de base do hangar",
+   "verbo": "compreende",
+   "modalidade": "ASSERTIVO_DOS_INVENTORES",
+   "valor_tipado": {
+    "variavel": "placa de base do hangar",
+    "valores": [
+     2
+    ],
+    "unidade": "polegadas quadradas",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "A02-U04",
+   "pagina": 6,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Descricao - pressao de insuflamento",
+   "texto_fonte": "As the cementitious layer 18 is built-up by successive layers, the air pressure from the blower assembly 38 is gradually increased to, for example, approximately 3-4 inches water static pressure depending upon the thickness and density of cementitious material layer selected, to compensate for the added weight of the concrete layer and maintain a substantially constant uplift force on the form 14.",
+   "papel_semantico": "PARAMETRO_DE_PROCESSO",
+   "sujeito": "pressao de ar do soprador",
+   "verbo": "e aumentada gradualmente",
+   "modalidade": "ASSERTIVO_DOS_INVENTORES",
+   "valor_tipado": {
+    "variavel": "pressao estatica de agua",
+    "valores": [
+     3,
+     4
+    ],
+    "unidade": "polegadas de coluna de agua",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "3-4 in H2O e declarado como EXEMPLO ('for example') - nao e limite normativo."
+  },
+  {
+   "id": "A02-U05",
+   "pagina": 6,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Descricao - autoportancia",
+   "texto_fonte": "It may not be necessary to increase the air pressure internally of the shell structure after the first two layers of concrete are applied due to the fact that the built-up concrete layer reaches a point at which it can carry its own weight.",
+   "papel_semantico": "CRITERIO_DE_PROCESSO",
+   "sujeito": "a camada de concreto acumulada",
+   "verbo": "alcanca um ponto em que pode suportar o proprio peso",
+   "modalidade": "ASSERTIVO_DOS_INVENTORES_MITIGADO",
+   "valor_tipado": {
+    "variavel": "camadas ate autoportancia",
+    "valores": [
+     2
+    ],
+    "unidade": "camadas",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "MEDIA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "'Pode nao ser necessario' - modalidade fraca, e o numero 2 e do exemplo descrito."
+  },
+  {
+   "id": "A02-U06",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Reivindicacoes 10 a 12",
+   "texto_fonte": "10. The method of claim 1 wherein said first layer of insulation foam material comprises polyurethane foam applied at a thickness of approximately one-half inch. 11. The method of claim 10 wherein second layer of foam is applied to establish a composite built-up layer of foam of approximately 4 inches. 12. The method of claim 11 wherein said cementitious layers are applied to establish a final cementitious composite layer thickness of approximately 2 inches.",
+   "papel_semantico": "ESPESSURAS_REIVINDICADAS",
+   "sujeito": "as camadas (reivindicacoes)",
+   "verbo": "compreende / e aplicada",
+   "modalidade": "REIVINDICACAO",
+   "valor_tipado": {
+    "variavel": "espessura da espuma (1a e 2a) e do cimenticio",
+    "valores": [
+     0.5,
+     4,
+     2
+    ],
+    "unidade": "polegadas",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ESTE E O NUMERO QUE A FICHA PRECISA TER: 1/2 polegada de PU, 4 polegadas de espuma composta, 2 polegadas de cimenticio - e sao valores REIVINDICADOS com 'approximately', nao medidos."
+  },
+  {
+   "id": "A02-U07",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Reivindicacao 13",
+   "texto_fonte": "13. The method of claim 1 including the steps of gradually increasing the air pressure beneath said foam sufficiently to maintain a substantially constant uplift force on said form as said cementitious layers are applied.",
+   "papel_semantico": "REIVINDICACAO_PRINCIPAL_DO_METODO",
+   "sujeito": "o metodo",
+   "verbo": "inclui",
+   "modalidade": "REIVINDICACAO",
+   "valor_tipado": {
+    "variavel": "controle de pressao",
+    "valores": [
+     "uplift constante"
+    ],
+    "unidade": "criterio",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A NOVIDADE QUE ELE REALMENTE RECLAMA e o controle de pressao para uplift constante - nao o metodo de camadas, que ele proprio admite conhecido (U02)."
+  }
+ ],
+ "resumo": {
+  "total": 7,
+  "por_decisao": {
+   "PASS": 7,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A02-U02: os inventores ADMITEM anterioridade do metodo geral (forma inflavel + espuma + cimenticio). Atribuir a South a invencao do sistema e ir alem da patente",
+   "A02-U06: espessuras reivindicadas 1/2 in de PU + 4 in de espuma + 2 in de cimenticio - com 'approximately'",
+   "A02-U01: a ordem das camadas e o que define o sistema - forma por fora, espuma e cimenticio por dentro"
+  ]
+ }
+}

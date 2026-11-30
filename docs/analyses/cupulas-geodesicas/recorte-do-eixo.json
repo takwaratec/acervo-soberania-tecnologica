@@ -1,5 +1,5 @@
 {
- "schema": "ACERVO_RECORTE_EIXO/7",
+ "schema": "ACERVO_RECORTE_EIXO/8",
  "gaveta": "cupulas-geodesicas",
  "frente": "CUPULAS-GEODESICAS",
  "gerado_em": "2026-11-30",
@@ -314,25 +314,21 @@
   }
  ],
  "camadas_pendentes": [
-  "analise semantica por unidade nas 10 fontes restantes (hoje 1 de 11: A03-S1)",
-  "checagem sujeito-verbo por unidade",
-  "Osaka 1970: so descricao de projeto - decisao editorial do soberano",
+  "homologacao ficha a ficha - ato do soberano",
+  "Minke: aguardando a frente bambu-estrutural (obra em fase curatorial, sem caminho informado)",
   "Ripper/LILD (4 lacunas P0) e normas brasileiras - aquisicao de fonte inexistente na base",
-  "versao de periodico de Faghih (acesso fechado)",
-  "homologacao ficha a ficha - ato do soberano"
+  "versao de periodico de Faghih (acesso fechado)"
  ],
  "unidades_semanticas": {
-  "fontes_com_unidades": 1,
-  "fonte": "A03-S1",
-  "unidades": 12,
-  "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A03-S1.unidades.json",
+  "fontes_com_unidades": 11,
+  "unidades": 71,
   "por_decisao": {
-   "PASS": 10,
-   "FAIL": 1,
-   "REVISAR": 1,
-   "UNKNOWN": 0
+   "REVISAR": 3,
+   "PASS": 67,
+   "FAIL": 1
   },
-  "verificacao": "12/12 unidades ancoradas em 3 trechos do literal contra a extracao custodiada"
+  "indice": "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
+  "verificacao": "ancoragem por 3 trechos contra a pagina declarada; as 6 que falharam na 1a passada foram corrigidas (2 por pagina errada, 2 por transcricao com hifenizacao, 1 por quebra de pagina, 1 por titulo)"
  },
  "custodia_extracao": {
   "pasta": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-extracao-20261130",

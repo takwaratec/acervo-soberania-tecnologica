@@ -1,0 +1,173 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A07_Mncwango_2019_EPS",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
+  "texto_extraido_sha256": "3419b453a9eb462e1ba5eedd9858b39f8daed01792d6d0af3cf8666a328c6c87",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 14
+ },
+ "unidades": [
+  {
+   "id": "A07-U01",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "1.3 Observacao de campo",
+   "texto_fonte": "The dimensions of the model are 1200 mm diameter × 600 mm carved dome of 15 kg/m3 density. The shape of the dome was carved through a hot wiring process. The EPS dome house model was placed and exposed to the elements from the 1st of February 2018 to the 30th of April 2018 (three months).",
+   "papel_semantico": "MODELO_EXPOSTO",
+   "sujeito": "os autores",
+   "verbo": "foi colocado e exposto",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "diametro, altura, densidade, duracao da exposicao",
+    "valores": [
+     1200,
+     600,
+     15,
+     3
+    ],
+    "unidade": "mm; kg/m3; meses",
+    "denominador": null,
+    "periodo": "1 fev a 30 abr 2018",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "E UM MODELO DE 1,2 m de diametro, nao uma habitacao. Exposicao de 3 meses ao tempo. Nao houve ensaio de carga sobre o modelo."
+  },
+  {
+   "id": "A07-U02",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "1.4 Discussao da observacao",
+   "texto_fonte": "The highest recorded temperature during the 3-month observation was 36° on the 2nd of February 2018. Highest rainfall day was the 16th of March 2018 at 28 mm. Highest wind speeds were experienced on the 2nd of February 2018 at 39 km/h. Observations made on the model on the 3rd of February 2018 indicate that the high temperature from the previous day did not alter the structural composure of the model in any way.",
+   "papel_semantico": "OBSERVACAO_QUALITATIVA",
+   "sujeito": "observacoes no modelo",
+   "verbo": "indicam",
+   "modalidade": "OBSERVACAO_SEM_INSTRUMENTACAO",
+   "valor_tipado": {
+    "variavel": "extremas climaticas e resultado observado",
+    "valores": [
+     36,
+     28,
+     39
+    ],
+    "unidade": "graus C; mm; km/h",
+    "denominador": null,
+    "periodo": "3 meses",
+    "rotulo_estatistico": null
+   },
+   "confianca": "MEDIA",
+   "decisao": "REVISAR",
+   "motivo_de_exclusao": null,
+   "nota": "'NAO ALTEROU A COMPOSTURA ESTRUTURAL' E JULGAMENTO VISUAL, sem instrumentacao e sem criterio de falha declarado. 36 C e 39 km/h NAO SAO evento extremo - e por isso que esta observacao nao sustenta nada sobre resiliencia."
+  },
+  {
+   "id": "A07-U03",
+   "pagina": 10,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "2.2.1 TGA",
+   "texto_fonte": "Density of 30 ... Average degradation value = 345.71°C ... As the density of EPS increases, the maximum degradation temperature decreases, this is contrary to what would naturally be expected.",
+   "papel_semantico": "RESULTADO_EXPERIMENTAL_INVERSO",
+   "sujeito": "temperatura de degradacao",
+   "verbo": "diminui quando a densidade aumenta",
+   "modalidade": "RESULTADO_MEDIDO",
+   "valor_tipado": {
+    "variavel": "temperatura media de degradacao por densidade",
+    "valores": {
+     "15kgm3": 384.14,
+     "20kgm3": 350.39,
+     "30kgm3": 345.71
+    },
+    "unidade": "graus Celsius",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "media de 3 corridas"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ACHADO CONTRAINTUITIVO E MEDIDO: MAIS denso degrada em MENOR temperatura (384,14 -> 350,39 -> 345,71 C). Os autores dizem que isso contraria o esperado. E o dado de fogo mais concreto do corpus - e ele e DESFAVORAVEL ao EPS denso."
+  },
+  {
+   "id": "A07-U04",
+   "pagina": 13,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "2.3 resultados de flexao",
+   "texto_fonte": "The difference from the lowest modulus of 30 kg/m3 to the lowest modulus of 20 kg/m3 is 15.81683 MPa. The difference between the lowest modulus of 20 kg/m3 to 15 kg/m3 is 2.95991 MPa. ... The average value of the modulus of rupture for the lowest density of EPS considered during the above tests is 1.74659 MPa.",
+   "papel_semantico": "RESULTADO_MECANICO",
+   "sujeito": "modulo de ruptura",
+   "verbo": "e",
+   "modalidade": "RESULTADO_MEDIDO",
+   "valor_tipado": {
+    "variavel": "modulo de ruptura por densidade",
+    "valores": [
+     15.81683,
+     2.95991,
+     1.74659
+    ],
+    "unidade": "MPa",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "menor valor de cada densidade"
+   },
+   "confianca": "MEDIA",
+   "decisao": "REVISAR",
+   "motivo_de_exclusao": null,
+   "nota": "Os autores misturam DIFERENCA entre densidades com VALOR ABSOLUTO de modulo de ruptura: 15,8 MPa e 2,96 MPa sao DIFERENCAS, e 1,74659 MPa e o modulo da menor densidade. A ficha NAO pode citar 15,8 MPa como resistencia do EPS - e a diferenca entre duas resistencias."
+  },
+  {
+   "id": "A07-U05",
+   "pagina": 13,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "3 Conclusao",
+   "texto_fonte": "from the observation of the live model it can be seen that the individual manufacture of similar EPS dome houses as those constructed by commercial suppliers is possible through a hot wire method. However, from laboratory test results of EPS in its standard form, it is strongly recommend[ed]",
+   "papel_semantico": "CONCLUSAO_DOS_AUTORES",
+   "sujeito": "os autores",
+   "verbo": "pode ser visto / e recomendado",
+   "modalidade": "CONCLUSAO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "viabilidade de fabricacao propria e necessidade de reforco",
+    "valores": [
+     "possivel pelo metodo do fio quente",
+     "recomenda reforco"
+    ],
+    "unidade": "qualitativo",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A CONCLUSAO DELES E RESTRITIVA: fabricar o domo de EPS pelo fio quente e possivel, MAS o EPS na forma padrao precisa de reforco/recobrimento. Nao e endosso do EPS cru como parede."
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 3,
+   "REVISAR": 2,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A07-U03: MEDIDO - quanto mais denso o EPS, MENOR a temperatura de degradacao (384,14 -> 345,71 C); os autores dizem que contraria o esperado",
+   "A07-U04: 15,8 MPa NAO e a resistencia do EPS - e a DIFERENCA entre dois modulos de ruptura; o valor absoluto e 1,74659 MPa",
+   "A07-U02: 'nao alterou a compostura' e julgamento visual, com 36 C e 39 km/h - nao e evento extremo",
+   "A07-U05: a conclusao dos autores recomenda REFORCO do EPS na forma padrao"
+  ]
+ }
+}

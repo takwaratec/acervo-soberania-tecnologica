@@ -1,0 +1,189 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A06-S1_Velasco_Vega_2023_Thesis",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
+  "texto_extraido_sha256": "a9e2bcfb3a190d61a2326a89538b0acdcb06dd01659ab6f0d0f21fb6f115d489",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 51
+ },
+ "unidades": [
+  {
+   "id": "A06-U01",
+   "pagina": 21,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "3.1 The Triple Dome Home",
+   "texto_fonte": "The home was constructed by inflating a thin polyurethane membrane to create the building envelope. Afterwards, a layer of insulation about 76 mm (3 in) thick was sprayed on the interior of the membrane followed by a 76 mm (3 in) layer of sprayable concrete.",
+   "papel_semantico": "DESCRICAO_CONSTRUTIVA",
+   "sujeito": "a casa",
+   "verbo": "foi construida",
+   "modalidade": "ASSERTIVO_DA_AUTORA",
+   "valor_tipado": {
+    "variavel": "espessura do isolamento e do concreto",
+    "valores": [
+     76,
+     3
+    ],
+    "unidade": "mm; polegadas",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A FRASE ATRAVESSA A QUEBRA DE PAGINA 21/22 - 'thick was sprayed on the interior' abre a p.22. Unidade com dois spans. E o tipo de coisa que so aparece quando se ancora por pagina: quem ler so a p.21 acha que a descricao termina em 'insulation about 76 mm (3 in)' e perde a segunda camada.",
+   "paginas_span": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "A06-U02",
+   "pagina": 27,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Tabela 1 - propriedades do domo",
+   "texto_fonte": "Table 1: Material Properties for Concrete Dome Structure Thickness Thickness Density Thermal Conductivity Specific Heat Emissivity Material (in) (m) (kg·m−3) (W· m−1·◦K−1) (J·kg−1 · ◦K−1) (unitless) Concrete 3 0.0762 2215 2.711 1000 [29] - Insulation (SPF) 3 0.0762 38.4 [30] 0.022 [30] 2100 [31]",
+   "papel_semantico": "DADO_DE_MATERIAL_ADOTADO",
+   "sujeito": "as camadas do modelo",
+   "verbo": "(tabelado)",
+   "modalidade": "ADOTADO_NO_MODELO",
+   "valor_tipado": {
+    "variavel": "densidade, condutividade, calor especifico do concreto e do SPF",
+    "valores": [
+     2215,
+     2.711,
+     1000,
+     38.4,
+     0.022,
+     2100
+    ],
+    "unidade": "kg/m3; W/mK; J/kgK",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Densidade do concreto 2215 kg/m3 e condutividade 2,711 W/mK - sao valores de REFERENCIA adotados (citados [29][30][31]), nao medidos pela autora."
+  },
+  {
+   "id": "A06-U03",
+   "pagina": 32,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.3 Metodos numericos",
+   "texto_fonte": "For this research, one-dimensional transient thermal analysis was performed using a custom Python script. The finite difference method was used to approximate the solution using a finite dimensional function space that could be analyzed and interpreted. An implicit backward Euler scheme was used to discretize",
+   "papel_semantico": "METODO_DE_ANALISE",
+   "sujeito": "a autora",
+   "verbo": "foi realizada",
+   "modalidade": "ASSERTIVO_DA_AUTORA",
+   "valor_tipado": {
+    "variavel": "dimensionalidade e esquema numerico",
+    "valores": [
+     "1D",
+     "diferencas finitas",
+     "Euler implicito"
+    ],
+    "unidade": "metodo",
+    "denominador": null,
+    "periodo": "transiente",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ANALISE 1D, apesar de a cupula ser 3D - e a propria autora reconhece isso em A06-U05. Toda conclusao da tese carrega essa aproximacao."
+  },
+  {
+   "id": "A06-U04",
+   "pagina": 34,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Tabela 3 - resultado principal",
+   "texto_fonte": "Table 3: Lag Time, Decrement Factor, Average Heat Flux at the Interior Wall, and Average Absolute Heat Flux at the Same Wall for Varying Wall Thickness (L) and for the Wooden Studs (TW) and Insulated Space between the Studs (TI).",
+   "papel_semantico": "RESULTADO_PRINCIPAL_TABELADO",
+   "sujeito": "atraso termico e fator de decremento",
+   "verbo": "(tabelado)",
+   "modalidade": "RESULTADO_DO_MODELO",
+   "valor_tipado": {
+    "variavel": "lag time e decremento por espessura de parede",
+    "valores": {
+     "0in": {
+      "lag_hr": 2.05,
+      "DF": 0.00196
+     },
+     "36in": {
+      "lag_hr": 22.3,
+      "DF": 2e-05
+     },
+     "madeira_estrutura_TW": {
+      "lag_hr": 6.61,
+      "DF": 0.10082
+     },
+     "madeira_isolada_TI": {
+      "lag_hr": 1.21,
+      "DF": 0.03763
+     }
+    },
+    "unidade": "horas; adimensional; W/m2K",
+    "denominador": null,
+    "periodo": "quatro estacoes",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O NUMERO QUE SUSTENTA A TESE: o fator de decremento do concreto vai de 0,00196 (0 pol) a 0,00002 (36 pol), enquanto a ESTRUTURA DE MADEIRA tem 0,10082 - cinquenta vezes maior. O atraso do concreto com 36 pol e 22,3 h contra 6,61 h da madeira estrutural. E resultado de MODELO 1D."
+  },
+  {
+   "id": "A06-U05",
+   "pagina": 40,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Limitacoes declaradas",
+   "texto_fonte": "computed in one dimension although, in reality, the heat flow happens in three dimensions. The radiation and emissivity were not measured from the membrane placed on the model—instead the values where found in different research papers.",
+   "papel_semantico": "LIMITACAO_DECLARADA",
+   "sujeito": "a autora",
+   "verbo": "(reconhece)",
+   "modalidade": "RESSALVA_DA_AUTORA",
+   "valor_tipado": {
+    "variavel": "dimensionalidade e origem dos parametros radiativos",
+    "valores": [
+     "1D"
+    ],
+    "unidade": "limitacao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A AUTORA DECLARA QUE EMISSIVIDADE E RADIACAO NAO FORAM MEDIDAS - vieram de literatura. Isso e o limite do resultado, escrito pela propria fonte."
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 5,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A06-U03/U05: analise 1D numa geometria 3D, com emissividade e radiacao retiradas da literatura e nao medidas",
+   "A06-U04: o dado forte e o fator de decremento - 0,00002 (36 pol) contra 0,10082 da madeira estrutural, e atraso de 22,3 h contra 6,61 h",
+   "A06-U01: mesmo sistema construtivo de South (A02)"
+  ]
+ }
+}
