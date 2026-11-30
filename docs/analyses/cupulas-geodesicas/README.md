@@ -84,6 +84,8 @@ homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 | `fichas/` (8 arquivos) | **as fichas próprias do eixo**, no molde R4 com `ficha_id` por sobrenome de autor, DOI e fonte conferida por `sha256` |
 | `07-fichas-com-endereco-errado.md` | o registro de que `P03-01` e `P03-02` são do eixo `pu-vegetal` e já estão publicadas lá |
 | `08-extracao-propria-e-variancia.md` | **por que `04_canonical/` não é fonte**: cada PDF foi re-extraído, e a comparação página a página revelou 41 % de perda em uma das oito |
+| `09-retrato-do-corpus.md` | **o retrato do corpus a ser homologado, com o estado da arte por pergunta do eixo** — o que o corpus sustenta, o que não sustenta, e o que falta |
+| `unidades/` | análise semântica por unidade, ancorada em página e no literal (hoje: `A03-S1.unidades.json`, 12 unidades) |
 | `recorte-do-eixo.json` | **o recorte enumerado** (C4): cada ficha com caminho, `sha256`, gaveta de origem e modo (`STUB` × `PROPRIA`) |
 
 ### A herança — pacote `DOM-HAB-R1`, por referência
