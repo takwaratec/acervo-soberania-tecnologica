@@ -135,8 +135,12 @@ Relaciona-se a estudos de distribuição e ciclo de vida de *Guadua*, sensoriame
 
 - **Não autoriza idade exata nem data de floração de um povoamento** a partir da segmentação: o método
   estima o **ano de início** de eventos de mortalidade, com erro que a própria fonte discute.
-- **Não autoriza extrapolar para fora da área de treinamento** — é classificação supervisionada, e o
-  desempenho fora da amostra não é medido.
+- **Não autoriza extrapolar para fora da região de estudo** — mas atenção: o estudo **tem validação
+  fora da área de calibração**. A calibração foi feita em área de 1° × 1°, e a validação foi feita em
+  áreas separadas, com interpretação visual de imagens DigitalGlobe de altíssima resolução no Google
+  Earth (Fig. 1; Tabela S1 lista as datas das imagens por sítio). O que não está medido é o
+  desempenho **fora do sudoeste amazônico**, em outra região, outra espécie ou outro regime de
+  imagem — não o desempenho "fora da amostra".
 - **Não autoriza tratar a série Landsat como verdade de campo**: são imagens, não inventário.
 - **Não autoriza previsão do próximo ciclo** de floração.
 
