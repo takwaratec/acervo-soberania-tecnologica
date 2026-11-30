@@ -1,5 +1,5 @@
 ---
-tipo_documental: ficha-academica
+tipo_documental: ficha-dado-secundario
 titulo: Atlas da Violência 2024
 autores: Daniel Cerqueira e Samira Bueno (coordenadores)
 instituicoes: Ipea e Fórum Brasileiro de Segurança Pública
@@ -169,11 +169,25 @@ teoria descreve — e é a única do corpus que o faz com série nacional.
   outros, não. Onde não está, a taxa é um número sem base verificável — e a ficha marca isso;
 - **agregações de terceiros** (custo do proibicionismo, vidas poupadas pelo Estatuto do Desarmamento)
   entram como **estimativas de estudo citado**, não como medição do Atlas;
+- **a fonte publica taxa sem base estatística suficiente**: há taxas de até **33.333,3 por 100 mil** (AP)
+  e **16.666,7** (SC) calculadas sobre **1 a 2 casos** [p.86]. O próprio relatório nomeia o problema dos
+  "pequenos números", mas **não suprime as taxas**. Mesmo padrão em p.101 (AP 37,0 a partir de 2
+  internações). Número assim não mede risco: mede razão entre dois números minúsculos;
+- **duas seções não somam**: as tabelas de suicídio **excluem indígenas do denominador** na linha
+  "Brasil" [p.91], enquanto a seção 10 os inclui em "não negros" [nota p.99]. Quem somar as seções
+  conta duas vezes ou de menos, e o relatório não reconcilia;
 - **risco relativo não é causa**: 2,8 diz quantas vezes a taxa de negros supera a de não negros; não diz
   por quê. Explicação não é o que o Atlas entrega.
 
 **O que esta ficha não faz.** Não conclui tese a partir do número. A relação entre este dado e o mecanismo
 de Furtado é **inferência da curadoria**, e aparece rotulada como tal — nunca como achado do Atlas.
+
+**Erros da fonte que a ficha preserva em vez de corrigir.** Onde o relatório escreve algo que parece
+lapso, a ficha reproduz e sinaliza, porque corrigir em silêncio falsearia a citação: em p.40 lê-se "Em
+2002, entre os homens, somente 12,7% dos homicídios ocorreram nas residências" — num parágrafo sobre
+2022. Em p.107 um quadro da seção 11 é chamado de "Tabela 12.4". Em p.91 a linha "Brasil" das tabelas de
+suicídio não inclui indígenas no denominador. Nenhum desses é erro de leitura: são defeitos do
+documento, e ficam registrados com a página.
 
 ## 9. Inserção no estado da arte
 
