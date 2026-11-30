@@ -4,14 +4,14 @@
  "gaveta": "soberania-social",
  "frente": "SOBERANIA-SOCIAL",
  "item": "ITEM 1 — o recorte deixa de ser numero e passa a ser lista",
- "gerado_em": "2026-11-29T11:31:38-03:00",
+ "gerado_em": "2026-11-29T12:01:51-03:00",
  "fonte_de_verdade": {
   "repo": "takwaratec/acervo-soberania-tecnologica",
   "ref_nome": "main",
-  "ref_sha": "bed5ec31308cfb816d9fefb348595bda7112d703",
-  "ref_data": "2026-11-29T10:29:41-03:00",
+  "ref_sha": "121c1980b27d46cd1b5b4626a4f82e27e6ff723b",
+  "ref_data": "2026-11-29T11:57:28-03:00",
   "caminho_medido": "docs/analyses",
-  "arquivos_total_nesse_caminho": 543,
+  "arquivos_total_nesse_caminho": 545,
   "md_total": 456,
   "md_por_tipo": "contagem por tipo_documental no PASSO 1: ver campo tipos_documentais_do_universo",
   "serie_historica_md": {
@@ -26,7 +26,7 @@
   },
   "nao_reproduzivel": "o numero 422 do README nao corresponde a nenhum estado medido do acervo; entra na reconciliacao como ORIGEM NAO LOCALIZADA"
  },
- "adendo": "ITEM 1-b: inspirador do eixo social (Montaigne e Morin, decisao do soberano em 2026-11-29) e regra escrita de artefato interno",
+ "adendo": "ITEM 1-b: inspirador do eixo social e regra escrita de artefato interno (Montaigne e Morin, 2026-11-29). ITEM 2: Fuller 1954 e Fuller 1969 entram como inspirador por decisao do soberano de 2026-11-29 — nao como fonte, e sem sair da gaveta de cupulas geodesicas",
  "criterio": "desigualdade, territorio e politica publica (README da gaveta soberania-social)",
  "categorias": {
   "fonte_do_eixo": "ficha de fonte externa do eixo social — pode sustentar claim",
@@ -35,7 +35,7 @@
  },
  "regra_artefato_interno": "Gaveta classificada SOCIAL entra inteira, artefatos inclusive: o eixo social e o objeto dela, logo o estado da arte dela e estado da arte do eixo. Gaveta de OUTRO eixo (mista) entra so por ficha nomeada de conteudo social, e nunca pelos artefatos dela — estado da arte, mapa de evidencia e indice de outro eixo nao sao fonte do eixo social. Por isso habitacao-social entra com as 7 (todas artefato) e bioeconomia nao entra com as 7 artefato dela.",
  "regra_classe_de_fonte": {
-  "com_pdf_custodiado": "fonte_primaria declara leitura integral conferida do documento (texto contem 'conferid' ou 'integral' e nao nega localizacao). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
+  "com_pdf_custodiado": "fonte_primaria OU proveniencia declara leitura integral conferida: o campo contem 'conferid' ou 'integral' e, no mesmo campo, nao nega localizacao. Guarda por campo; le so esses dois campos, nunca o corpo (24 fichas dizem 'ainda nao analisado integralmente' no corpo, e ler o texto inteiro as tornaria falso positivo). NAO significa binario custodiado com hash: o recorte mediu a colecao versionada, nao o pacote privado.",
   "sem_pdf_localizado": "nenhuma declaracao de leitura integral na ficha. Ausencia declarada, nao inferida.",
   "artefato_interno": "tipo_documental de sintese/indice (estado-da-arte, indice, sintese-critica, visao-autoral, perfil) ou arquivo index.md/README.md — nao e fonte externa"
  },
@@ -303,6 +303,30 @@
    "fonte_primaria_declarada": "manuscrito digital integral conferido"
   },
   {
+   "caminho": "docs/analyses/fundamentos/fuller-1954-building-construction.md",
+   "sha256": "91cc62f3586850c314a219a4cb78b6f25d51f08551a59c4705f2b5d849464f87",
+   "bytes": 1493,
+   "gaveta": "fundamentos",
+   "tipo_documental": "documento-de-patente",
+   "classe_fonte": "com_pdf_custodiado",
+   "estado_documental": "homologado-documentalmente",
+   "entrada": "decisao_do_soberano",
+   "categoria": "inspirador_do_eixo_social",
+   "fonte_primaria_declarada": "US2682235A"
+  },
+  {
+   "caminho": "docs/analyses/fundamentos/fuller-1969-manual-nave-espacial-terra.md",
+   "sha256": "581b6c060a01709a0c6a270935a151a6440e7fb94d3b05f956ce61deda76ed72",
+   "bytes": 6583,
+   "gaveta": "fundamentos",
+   "tipo_documental": "resenha-academica",
+   "classe_fonte": "com_pdf_custodiado",
+   "estado_documental": "em-revisao-documental",
+   "entrada": "decisao_do_soberano",
+   "categoria": "inspirador_do_eixo_social",
+   "fonte_primaria_declarada": "PDF integral conferido"
+  },
+  {
    "caminho": "docs/analyses/fundamentos/montaigne-1580-ensaios.md",
    "sha256": "b89743d8638c8e37f9b713465105166ee2065025ee676420668cea232a2263d9",
    "bytes": 4169,
@@ -310,7 +334,7 @@
    "tipo_documental": "resenha-academica",
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "curado",
-   "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "entrada": "decisao_do_soberano",
    "categoria": "inspirador_do_eixo_social",
    "fonte_primaria_declarada": "edição integral em domínio público conferida"
   },
@@ -322,7 +346,7 @@
    "tipo_documental": "resenha-academica",
    "classe_fonte": "com_pdf_custodiado",
    "estado_documental": "curado",
-   "entrada": "ficha_social_em_gaveta_de_outro_eixo",
+   "entrada": "decisao_do_soberano",
    "categoria": "inspirador_do_eixo_social",
    "fonte_primaria_declarada": "PDF integral conferido em acervo privado"
   },
@@ -1648,8 +1672,8 @@
   }
  ],
  "totais": {
-  "fichas_medidas": 122,
-  "com_pdf_custodiado": 66,
+  "fichas_medidas": 124,
+  "com_pdf_custodiado": 68,
   "sem_pdf_localizado": 40,
   "artefato_interno": 16,
   "por_gaveta": {
@@ -1659,32 +1683,32 @@
    "percecao-social": 9,
    "avaliacao-pos-ocupacao": 5,
    "grandes-obras-amazonia": 4,
-   "fundamentos": 7,
+   "fundamentos": 9,
    "bioeconomia-amazonica": 3,
    "respaldo-academico": 1
   },
   "por_categoria": {
    "fonte_do_eixo": 104,
    "artefato_interno": 16,
-   "inspirador_do_eixo_social": 2
+   "inspirador_do_eixo_social": 4
   }
  },
  "reconciliacao": [
   {
    "campo": "total de fichas",
    "declarado": 192,
-   "medido": 122,
-   "delta": -70,
+   "medido": 124,
+   "delta": -68,
    "causa": "origem_nao_localizada",
    "nota": "o 192 deriva do 422 do README, que nao existe em estado nenhum medido (338/368/441/456)"
   },
   {
    "campo": "com PDF custodiado",
    "declarado": 96,
-   "medido": 66,
-   "delta": -30,
+   "medido": 68,
+   "delta": -28,
    "causa": "ficha_reclassificada",
-   "nota": "30 fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"
+   "nota": "28 fichas que constavam como PDF custodiado nao declaram leitura integral de fonte nas gavetas do eixo social"
   },
   {
    "campo": "sem PDF localizado",
@@ -1692,7 +1716,7 @@
    "medido": 40,
    "delta": -42,
    "causa": "erro_do_numero_antigo",
-   "nota": "o saldo nao e reclassificacao isolada: o universo encolheu 70, e o numero antigo foi calculado sobre universo maior"
+   "nota": "o saldo nao e reclassificacao isolada: o universo encolheu 68, e o numero antigo foi calculado sobre universo maior"
   },
   {
    "campo": "artefato interno",
@@ -1701,10 +1725,26 @@
    "delta": 2,
    "causa": "erro_do_numero_antigo",
    "nota": "+2: tres index.md sem front matter passam a contar como artefato por regra de nome, e nao entravam na contagem anterior"
+  },
+  {
+   "campo": "total de fichas (desde o recorte anterior)",
+   "declarado": 122,
+   "medido": 124,
+   "delta": 2,
+   "causa": "decisao_do_soberano",
+   "nota": "o recorte anterior tinha 122 fichas (sha256 34a854068e32276f); o delta e integralmente a entrada de Fuller 1954 e Fuller 1969"
+  },
+  {
+   "campo": "inspirador_do_eixo_social",
+   "declarado": 2,
+   "medido": 4,
+   "delta": 2,
+   "causa": "decisao_do_soberano",
+   "nota": "Montaigne e Morin ja estavam; entram Fuller 1954 (Building Construction) e Fuller 1969 (Manual de Operacao da Nave Espacial Terra) — inspiracao, nao evidencia"
   }
  ],
  "limitacoes": [
-  "classe de fonte derivada de fonte_primaria, texto livre com 61 valores distintos — nao e campo tipado",
+  "classe de fonte derivada de fonte_primaria e proveniencia, texto livre com 72 valores distintos — nao e campo tipado",
   "'com_pdf_custodiado' significa que a ficha declara leitura integral; NAO foi verificado o binario no pacote privado nem hash de PDF",
   "3 index.md sem front matter classificados por nome de arquivo",
   "10 fichas de fundamentos e bioeconomia, e 1 de respaldo-academico, entram por nomeacao explicita: gaveta mista classificada por ficha, nao por gaveta",
