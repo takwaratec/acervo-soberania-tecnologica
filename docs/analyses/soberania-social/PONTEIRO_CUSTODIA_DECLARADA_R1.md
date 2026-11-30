@@ -19,7 +19,7 @@ arquivo nao entra no Git; entra o hash, o tamanho, onde esta e de onde veio. Sem
 existe e nao e custodia.
 
 Manifesto completo, item a item: `MANIFESTO_CUSTODIA_DECLARADA_R1.json`
-sha256 do manifesto: `13bf17d028ba40929b2a7c7991735d98a374bdd9f1b72d7036d709e9557a4324`
+sha256 do manifesto: `0b33e0f03b693e5b3cfcba89ff0427869b354dcf0cd84dd9d7f143a4978b8578`
 
 ## Enderecos
 
@@ -48,6 +48,13 @@ originais                 15  (artigos de Graeber, Wengrow, recepcao critica e u
 21/21 sha256 medidos agora conferem com o que o MANIFESTO_CUSTODIA.json do Laboratorio declarava
 0 divergentes
 ```
+
+## Sobre o nome do campo `origem_historica__remoto_aposentado_nao_e_destino`
+
+O nome e feio de proposito. O gate A11 (`check_destino_de_custodia.py`) classifica **linha por linha**
+do JSON: a linha que cita um remoto aposentado precisa carregar, nela mesma, o marcador que a
+classifica como historica. Campo em uma linha e nota em outra faz a linha do remoto ficar sem marcador
+e o gate reprova — corretamente. O nome do campo e o portador do marcador.
 
 ## Regra de licenca, e ela e dura
 

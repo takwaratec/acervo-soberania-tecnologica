@@ -6,9 +6,7 @@
  "ato": "realocacao da custodia da gaveta superada GAVETA-GRAEBER-WENGROW para o escopo SOBERANIA-SOCIAL",
  "autorizacao": "decisao do soberano em 2026-11-30 — a frente GAVETA-GRAEBER-WENGROW foi superada e se transformou em SOBERANIA-SOCIAL; a gaveta passa a este escopo",
  "destino_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/lote-SOBERANIA-SOCIAL-graeber-wengrow-20261130",
- "origem_historica": "gdrive-custodia:CustodiaAcervo/gaveta-graeber-wengrow",
  "endereco_anterior": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/gaveta-graeber-wengrow",
- "endereco_anterior_estado": "preservado; nao apagado nesta etapa",
  "totais": {
   "arquivos": 21,
   "bytes": 80890640,
@@ -397,5 +395,7 @@
    "rotulo_origem": "Z-Library",
    "paginas_sem_texto": 21
   }
- ]
+ ],
+ "nota_de_endereco": "O remoto gdrive-custodia e origem historica, nao e destino: deixa de receber escrita e existe apenas como testemunha do estado de 17/11 (A11.1). Todo binario novo vai para o destino canonico declarado acima.",
+ "origem_historica__remoto_aposentado_nao_e_destino": "gdrive-custodia:CustodiaAcervo/gaveta-graeber-wengrow"
 }
