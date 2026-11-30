@@ -1,0 +1,1508 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homologação · cúpulas geodésicas</title>
+<meta name="description" content="As 11 fichas da gaveta de cúpulas geodésicas com a análise por unidade: o literal do original, a página, e como cada afirmação aparece na ficha. Peça de homologação, não homologa por si.">
+<meta property="og:title" content="Homologação · cúpulas geodésicas">
+<meta property="og:description" content="71 unidades ancoradas em página, comparadas com o texto da ficha.">
+<style>
+:root{--ink:#1c1c1c;--mut:#6b6b6b;--lin:#d8d3c8;--bg:#fbf9f4;--ok:#1f6f5c;--rev:#c98a1b;--fail:#a8322d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.62 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Georgia,serif}
+header{padding:38px 26px 26px;background:#f2ede2;border-bottom:3px solid var(--ink)}
+.kicker{font:600 11.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+h1{font-size:31px;line-height:1.16;margin:.35em 0 .2em;max-width:22ch}
+.sub{font-size:16px;color:var(--mut);max-width:62ch;margin:0}
+.chips{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 11.5px/1 ui-monospace,Menlo,monospace;padding:6px 10px;border:1px solid var(--lin);
+ border-radius:999px;background:#fff;color:var(--ink);text-decoration:none}
+a.chip{color:#1a4f8a}
+nav{position:sticky;top:0;z-index:5;background:rgba(251,249,244,.97);border-bottom:1px solid var(--lin);
+ padding:10px 26px;display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+nav a{color:#1a4f8a;text-decoration:none;border-bottom:1px solid transparent}
+nav a:hover{border-bottom-color:#1a4f8a}
+main{max-width:1080px;margin:0 auto;padding:0 26px 80px}
+section{padding:34px 0 8px;border-bottom:1px solid var(--lin)}
+h2{font-size:24px;margin:.2em 0 .5em;display:flex;align-items:baseline;gap:12px}
+h2 .badge{font:700 12px/1 ui-monospace,monospace;background:var(--ink);color:#fff;padding:5px 8px;border-radius:4px}
+h3{font-size:18px;margin:1.5em 0 .4em}h4{font-size:15.5px;margin:1.3em 0 .3em;color:#3a3a3a}
+p{margin:.6em 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.card{background:#fff;border:1px solid var(--lin);border-radius:8px;padding:14px}
+.card .n{font:700 26px/1 ui-monospace,monospace;display:block}
+.card .l{font-size:12.5px;color:var(--mut);margin-top:5px;display:block}
+.note,.ok,.danger,.rev{border-left:4px solid;padding:12px 14px;margin:16px 0;background:#fff;border-radius:0 6px 6px 0}
+.note{border-color:#1a4f8a}.ok{border-color:var(--ok)}.danger{border-color:var(--fail)}.rev{border-color:var(--rev)}
+.tab{overflow-x:auto;max-width:100%;margin:14px 0;border:1px solid var(--lin);border-radius:6px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid #ece7db;text-align:left;vertical-align:top;
+ overflow-wrap:anywhere;max-width:340px}
+th{background:#f5f1e7;font:600 12.5px/1.3 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:none}
+code{font:13px/1.4 ui-monospace,Menlo,monospace;background:#f2ede2;padding:1px 5px;border-radius:3px}
+pre{font:12.5px/1.5 ui-monospace,Menlo,monospace;background:#242424;color:#e8e3d8;padding:14px;
+ border-radius:6px;overflow-x:auto;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+article.ficha{border:1px solid var(--lin);border-radius:10px;background:#fff;margin:20px 0;overflow:hidden}
+article.ficha>.cab{padding:16px 18px;background:#f5f1e7;border-bottom:1px solid var(--lin)}
+article.ficha>.cab .meta{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--mut);margin-top:6px;overflow-wrap:anywhere}
+article.ficha>.corpo{padding:6px 18px 18px}
+.un{border:1px solid var(--lin);border-radius:8px;margin:14px 0;overflow:hidden}
+.un .topo{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:9px 12px;background:#f5f1e7;
+ border-bottom:1px solid var(--lin);font:600 12px/1 ui-monospace,monospace}
+.selo{padding:4px 8px;border-radius:4px;color:#fff;font:700 11px/1 ui-monospace,monospace}
+.selo.PASS{background:var(--ok)}.selo.REVISAR{background:var(--rev)}.selo.FAIL{background:var(--fail)}
+.selo.UNKNOWN{background:#6b6b6b}
+.un .orig{padding:10px 12px;background:#fcfaf5;border-bottom:1px dashed var(--lin);font-size:14.5px}
+.un .orig .rot,.un .depois .rot{font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.08em;
+ text-transform:uppercase;color:var(--mut);display:block;margin-bottom:6px}
+.un .orig q{font-family:Georgia,serif}
+.un .orig q::before{content:"“"}
+.un .orig q::after{content:"”"}
+.un .depois{padding:10px 12px;font-size:14px}
+.kv{display:grid;grid-template-columns:170px 1fr;gap:2px 12px;font-size:13px}
+.kv dt{font:600 11.5px/1.5 ui-monospace,monospace;color:var(--mut);text-transform:uppercase}
+.kv dd{margin:0}
+.legenda{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;font-size:12.5px}
+.lg{display:inline-flex;align-items:center;gap:5px}
+.lg i{width:11px;height:11px;border-radius:2px;display:inline-block}
+svg.svg{display:block;max-width:100%;height:auto}
+footer{padding:26px;background:#f2ede2;border-top:3px solid var(--ink);font-size:13.5px;color:#3a3a3a}
+footer .in{max-width:1080px;margin:0 auto}
+@media(max-width:760px){
+ h1{font-size:24px}main,header,nav,footer{padding-left:16px;padding-right:16px}
+ .kv{grid-template-columns:1fr}.kv dt{margin-top:9px;font-size:12px}
+ th,td{max-width:220px}
+ .kicker{font-size:12px}
+ .chip{font-size:12px;line-height:1.35;padding:7px 11px}
+ .selo{font-size:12px;line-height:1.2;padding:5px 9px}
+ .meta{font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+ .rot{font-size:12px;letter-spacing:.06em}
+ article.ficha>.corpo{padding:4px 13px 14px}
+ .un .orig{font-size:15px}.un .depois{font-size:14.5px}
+}
+@media(max-width:420px){h1{font-size:21px}.card .n{font-size:22px}}
+@media print{nav{display:none}section{break-inside:avoid}article.ficha{break-inside:avoid}}
+</style></head><body><header>
+<div class="kicker">Acervo Soberania Tecnológica · gaveta cupulas-geodesicas · peça de homologação</div>
+<h1>O que foi curado, onde está no original, e como aparece na ficha</h1>
+<p class="sub">Todas as fichas da gaveta em um documento só. Cada afirmação traz o literal da página de onde
+veio, ao lado do texto da ficha. É esta peça que se lê para homologar — ela não homologa.</p>
+<div class="chips">
+<span class="chip">12 fichas próprias · 9 stubs</span>
+<span class="chip">71 unidades ancoradas</span>
+<span class="chip">11 fontes com análise por unidade</span>
+<span class="chip">commit f5bf6850</span>
+<span class="chip">estado: EM REVIEW — aguardando homologação</span>
+</div></header>
+
+<nav>
+<a href="#panorama">Panorama</a><a href="#graficos">Gráficos</a><a href="#comoLer">Como ler cada unidade</a>
+<a href="#fichas">As 11 fichas</a><a href="#minke">Minke (fora)</a><a href="#limites">Limites desta peça</a>
+</nav><main><section id="panorama"><h2><span class="badge">1</span>Panorama</h2>
+<div class="grid">
+<div class="card"><span class="n">11</span><span class="l">fichas a homologar</span></div>
+<div class="card"><span class="n">71</span><span class="l">afirmações com página e literal</span></div>
+<div class="card"><span class="n">67</span><span class="l">PASS — afirmação bate com a fonte</span></div>
+<div class="card"><span class="n">3</span><span class="l">REVISAR — bate, mas com ressalva</span></div>
+<div class="card"><span class="n">1</span><span class="l">FAIL — excluída do uso</span></div>
+</div>
+<div class="danger"><strong>O que este documento não faz.</strong> Ele confere que o texto existe na página
+declarada e mostra como a ficha o usa. <strong>Não julga se a conclusão da ficha é legítima.</strong>
+PASS não é selo de verdade: é confirmação de que a frase está onde se disse que está.</div>
+<div class="note"><strong>O que a curadoria encontrou, em uma linha:</strong> o corpus herdado tinha
+erros que só aparecem quando a unidade é ancorada — 41% de um artigo perdido na extração, cronologia
+invertida entre duas versões da mesma obra, um número de resistência que era na verdade uma diferença,
+e um artigo escrevendo f/D = 0,5 onde o estudo inteiro é 0,05.</div>
+</section><section id="graficos"><h2><span class="badge">2</span>Gráficos</h2>
+<h3>Distribuição das decisões</h3>
+<div style="display:flex;gap:26px;align-items:center;flex-wrap:wrap"><svg viewBox="0 0 180 160" width="170" class="svg" role="img"><path d="M 90.00 10.00 A 70 70 0 1 1 65.74 14.34 L 75.44 40.60 A 42 42 0 1 0 90.00 38.00 Z" fill="#1f6f5c" stroke="#fff" stroke-width="1.5"/><path d="M 65.74 14.34 A 70 70 0 0 1 83.81 10.27 L 86.29 38.16 A 42 42 0 0 0 75.44 40.60 Z" fill="#c98a1b" stroke="#fff" stroke-width="1.5"/><path d="M 83.81 10.27 A 70 70 0 0 1 90.00 10.00 L 90.00 38.00 A 42 42 0 0 0 86.29 38.16 Z" fill="#a8322d" stroke="#fff" stroke-width="1.5"/><text x="90" y="84" text-anchor="middle" font-size="17" fill="#2b2b2b">71</text><text x="90" y="99" text-anchor="middle" font-size="9" fill="#6b6b6b">unidades</text></svg><div class="legenda"><span class="lg"><i style="background:#1f6f5c"></i>PASS 67</span><span class="lg"><i style="background:#c98a1b"></i>REVISAR 3</span><span class="lg"><i style="background:#a8322d"></i>FAIL 1</span></div></div>
+<h3>Afirmações por fonte</h3>
+<svg viewBox="0 0 560 300" width="100%" role="img" class="svg"><text x="0" y="21" font-size="12" fill="#2b2b2b">Park 2022</text><rect x="144" y="9" width="346.0" height="16" rx="3" fill="#1f6f5c"/><text x="498.0" y="22" font-size="12" fill="#2b2b2b">12</text><text x="0" y="47" font-size="12" fill="#2b2b2b">González-Avilés 2024</text><rect x="144" y="35" width="259.5" height="16" rx="3" fill="#1f6f5c"/><text x="411.5" y="48" font-size="12" fill="#2b2b2b">9</text><text x="0" y="73" font-size="12" fill="#2b2b2b">Faghih 2011</text><rect x="144" y="61" width="201.8" height="16" rx="3" fill="#1f6f5c"/><text x="353.8" y="74" font-size="12" fill="#2b2b2b">7</text><text x="0" y="99" font-size="12" fill="#2b2b2b">Fuller 1954</text><rect x="144" y="87" width="201.8" height="16" rx="3" fill="#1f6f5c"/><text x="353.8" y="100" font-size="12" fill="#2b2b2b">7</text><text x="0" y="125" font-size="12" fill="#2b2b2b">South 1979</text><rect x="144" y="113" width="201.8" height="16" rx="3" fill="#1f6f5c"/><text x="353.8" y="126" font-size="12" fill="#2b2b2b">7</text><text x="0" y="151" font-size="12" fill="#2b2b2b">FEMA P-361 2021</text><rect x="144" y="139" width="144.2" height="16" rx="3" fill="#1f6f5c"/><text x="296.2" y="152" font-size="12" fill="#2b2b2b">5</text><text x="0" y="177" font-size="12" fill="#2b2b2b">ICC 500 2020</text><rect x="144" y="165" width="144.2" height="16" rx="3" fill="#1f6f5c"/><text x="296.2" y="178" font-size="12" fill="#2b2b2b">5</text><text x="0" y="203" font-size="12" fill="#2b2b2b">May 2015</text><rect x="144" y="191" width="144.2" height="16" rx="3" fill="#1f6f5c"/><text x="296.2" y="204" font-size="12" fill="#2b2b2b">5</text><text x="0" y="229" font-size="12" fill="#2b2b2b">Mncwango 2019</text><rect x="144" y="217" width="144.2" height="16" rx="3" fill="#1f6f5c"/><text x="296.2" y="230" font-size="12" fill="#2b2b2b">5</text><text x="0" y="255" font-size="12" fill="#2b2b2b">Velasco Vega 2023</text><rect x="144" y="243" width="144.2" height="16" rx="3" fill="#1f6f5c"/><text x="296.2" y="256" font-size="12" fill="#2b2b2b">5</text><text x="0" y="281" font-size="12" fill="#2b2b2b">EEFIT 2017</text><rect x="144" y="269" width="115.3" height="16" rx="3" fill="#1f6f5c"/><text x="267.3" y="282" font-size="12" fill="#2b2b2b">4</text></svg>
+<h3>Tipo de afirmação — o que a fonte faz com a frase</h3>
+<svg viewBox="0 0 560 1756" width="100%" role="img" class="svg"><text x="0" y="21" font-size="12" fill="#2b2b2b">resultado com valor</text><rect x="269" y="9" width="221.0" height="16" rx="3" fill="#7a4e8a"/><text x="498.0" y="22" font-size="12" fill="#2b2b2b">3</text><text x="0" y="47" font-size="12" fill="#2b2b2b">definição do invento</text><rect x="269" y="35" width="147.3" height="16" rx="3" fill="#7a4e8a"/><text x="424.3" y="48" font-size="12" fill="#2b2b2b">2</text><text x="0" y="73" font-size="12" fill="#2b2b2b">resultado comparativo</text><rect x="269" y="61" width="147.3" height="16" rx="3" fill="#7a4e8a"/><text x="424.3" y="74" font-size="12" fill="#2b2b2b">2</text><text x="0" y="99" font-size="12" fill="#2b2b2b">dado climático do caso</text><rect x="269" y="87" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="100" font-size="12" fill="#2b2b2b">1</text><text x="0" y="125" font-size="12" fill="#2b2b2b">geometria do modelo</text><rect x="269" y="113" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="126" font-size="12" fill="#2b2b2b">1</text><text x="0" y="151" font-size="12" fill="#2b2b2b">parâmetro do modelo</text><rect x="269" y="139" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="152" font-size="12" fill="#2b2b2b">1</text><text x="0" y="177" font-size="12" fill="#2b2b2b">resultado comparativo com valores</text><rect x="269" y="165" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="178" font-size="12" fill="#2b2b2b">1</text><text x="0" y="203" font-size="12" fill="#2b2b2b">resultado com concessão</text><rect x="269" y="191" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="204" font-size="12" fill="#2b2b2b">1</text><text x="0" y="229" font-size="12" fill="#2b2b2b">conclusão condicional</text><rect x="269" y="217" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="230" font-size="12" fill="#2b2b2b">1</text><text x="0" y="255" font-size="12" fill="#2b2b2b">premissa de coeficiente</text><rect x="269" y="243" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="256" font-size="12" fill="#2b2b2b">1</text><text x="0" y="281" font-size="12" fill="#2b2b2b">definição do objeto</text><rect x="269" y="269" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="282" font-size="12" fill="#2b2b2b">1</text><text x="0" y="307" font-size="12" fill="#2b2b2b">relação normativa</text><rect x="269" y="295" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="308" font-size="12" fill="#2b2b2b">1</text><text x="0" y="333" font-size="12" fill="#2b2b2b">categoria inferior declarada</text><rect x="269" y="321" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="334" font-size="12" fill="#2b2b2b">1</text><text x="0" y="359" font-size="12" fill="#2b2b2b">requisito normativo condicional</text><rect x="269" y="347" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="360" font-size="12" fill="#2b2b2b">1</text><text x="0" y="385" font-size="12" fill="#2b2b2b">exceção normativa</text><rect x="269" y="373" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="386" font-size="12" fill="#2b2b2b">1</text><text x="0" y="411" font-size="12" fill="#2b2b2b">comparação de desempenho</text><rect x="269" y="399" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="412" font-size="12" fill="#2b2b2b">1</text><text x="0" y="437" font-size="12" fill="#2b2b2b">exemplo construído com valores</text><rect x="269" y="425" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="438" font-size="12" fill="#2b2b2b">1</text><text x="0" y="463" font-size="12" fill="#2b2b2b">definição de termo</text><rect x="269" y="451" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="464" font-size="12" fill="#2b2b2b">1</text><text x="0" y="489" font-size="12" fill="#2b2b2b">construção geométrica</text><rect x="269" y="477" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="490" font-size="12" fill="#2b2b2b">1</text><text x="0" y="515" font-size="12" fill="#2b2b2b">grau de liberdade do projeto</text><rect x="269" y="503" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="516" font-size="12" fill="#2b2b2b">1</text><text x="0" y="541" font-size="12" fill="#2b2b2b">método construtivo</text><rect x="269" y="529" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="542" font-size="12" fill="#2b2b2b">1</text><text x="0" y="567" font-size="12" fill="#2b2b2b">afirmação geométrica geral</text><rect x="269" y="555" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="568" font-size="12" fill="#2b2b2b">1</text><text x="0" y="593" font-size="12" fill="#2b2b2b">parametro do modelo</text><rect x="269" y="581" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="594" font-size="12" fill="#2b2b2b">1</text><text x="0" y="619" font-size="12" fill="#2b2b2b">resultado de semelhança</text><rect x="269" y="607" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="620" font-size="12" fill="#2b2b2b">1</text><text x="0" y="645" font-size="12" fill="#2b2b2b">conclusão com valor</text><rect x="269" y="633" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="646" font-size="12" fill="#2b2b2b">1</text><text x="0" y="671" font-size="12" fill="#2b2b2b">premissa do modelo</text><rect x="269" y="659" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="672" font-size="12" fill="#2b2b2b">1</text><text x="0" y="697" font-size="12" fill="#2b2b2b">natureza do documento</text><rect x="269" y="685" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="698" font-size="12" fill="#2b2b2b">1</text><text x="0" y="723" font-size="12" fill="#2b2b2b">gatilho de obrigatoriedade</text><rect x="269" y="711" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="724" font-size="12" fill="#2b2b2b">1</text><text x="0" y="749" font-size="12" fill="#2b2b2b">critério de ensaio</text><rect x="269" y="737" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="750" font-size="12" fill="#2b2b2b">1</text><text x="0" y="775" font-size="12" fill="#2b2b2b">mudança normativa com valor</text><rect x="269" y="763" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="776" font-size="12" fill="#2b2b2b">1</text><text x="0" y="801" font-size="12" fill="#2b2b2b">mudança normativa de governança</text><rect x="269" y="789" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="802" font-size="12" fill="#2b2b2b">1</text><text x="0" y="827" font-size="12" fill="#2b2b2b">escopo do documento</text><rect x="269" y="815" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="828" font-size="12" fill="#2b2b2b">1</text><text x="0" y="853" font-size="12" fill="#2b2b2b">achado negativo medido</text><rect x="269" y="841" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="854" font-size="12" fill="#2b2b2b">1</text><text x="0" y="879" font-size="12" fill="#2b2b2b">contexto histórico vulcânico</text><rect x="269" y="867" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="880" font-size="12" fill="#2b2b2b">1</text><text x="0" y="905" font-size="12" fill="#2b2b2b">dado institucional declarado</text><rect x="269" y="893" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="906" font-size="12" fill="#2b2b2b">1</text><text x="0" y="931" font-size="12" fill="#2b2b2b">fato histórico datado</text><rect x="269" y="919" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="932" font-size="12" fill="#2b2b2b">1</text><text x="0" y="957" font-size="12" fill="#2b2b2b">primazia declarada</text><rect x="269" y="945" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="958" font-size="12" fill="#2b2b2b">1</text><text x="0" y="983" font-size="12" fill="#2b2b2b">posição historiográfica</text><rect x="269" y="971" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="984" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1009" font-size="12" fill="#2b2b2b">resultado quantitativo</text><rect x="269" y="997" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1010" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1035" font-size="12" fill="#2b2b2b">recepção internacional documentada</text><rect x="269" y="1023" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1036" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1061" font-size="12" fill="#2b2b2b">modelo exposto</text><rect x="269" y="1049" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1062" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1087" font-size="12" fill="#2b2b2b">observação qualitativa</text><rect x="269" y="1075" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1088" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1113" font-size="12" fill="#2b2b2b">resultado experimental inverso</text><rect x="269" y="1101" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1114" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1139" font-size="12" fill="#2b2b2b">resultado mecânico</text><rect x="269" y="1127" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1140" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1165" font-size="12" fill="#2b2b2b">conclusão dos autores</text><rect x="269" y="1153" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1166" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1191" font-size="12" fill="#2b2b2b">dado do modelo</text><rect x="269" y="1179" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1192" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1217" font-size="12" fill="#2b2b2b">dado do modelo e escala real</text><rect x="269" y="1205" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1218" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1243" font-size="12" fill="#2b2b2b">justificativa do recorte</text><rect x="269" y="1231" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1244" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1269" font-size="12" fill="#2b2b2b">resultado com mecanismo</text><rect x="269" y="1257" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1270" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1295" font-size="12" fill="#2b2b2b">resultado não significante</text><rect x="269" y="1283" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1296" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1321" font-size="12" fill="#2b2b2b">método estatístico</text><rect x="269" y="1309" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1322" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1347" font-size="12" fill="#2b2b2b">resultado de invariância</text><rect x="269" y="1335" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1348" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1373" font-size="12" fill="#2b2b2b">resultado com contraste externo/interno</text><rect x="269" y="1361" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1374" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1399" font-size="12" fill="#2b2b2b">definição operacional</text><rect x="269" y="1387" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1400" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1425" font-size="12" fill="#2b2b2b">resultado</text><rect x="269" y="1413" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1426" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1451" font-size="12" fill="#2b2b2b">resultado com direção</text><rect x="269" y="1439" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1452" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1477" font-size="12" fill="#2b2b2b">estado da técnica declarado</text><rect x="269" y="1465" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1478" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1503" font-size="12" fill="#2b2b2b">dimensão de componente</text><rect x="269" y="1491" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1504" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1529" font-size="12" fill="#2b2b2b">parâmetro de processo</text><rect x="269" y="1517" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1530" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1555" font-size="12" fill="#2b2b2b">critério de processo</text><rect x="269" y="1543" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1556" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1581" font-size="12" fill="#2b2b2b">espessuras reivindicadas</text><rect x="269" y="1569" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1582" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1607" font-size="12" fill="#2b2b2b">reivindicação principal do método</text><rect x="269" y="1595" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1608" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1633" font-size="12" fill="#2b2b2b">descrição construtiva</text><rect x="269" y="1621" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1634" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1659" font-size="12" fill="#2b2b2b">dado de material adotado</text><rect x="269" y="1647" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1660" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1685" font-size="12" fill="#2b2b2b">método de análise</text><rect x="269" y="1673" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1686" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1711" font-size="12" fill="#2b2b2b">resultado principal tabelado</text><rect x="269" y="1699" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1712" font-size="12" fill="#2b2b2b">1</text><text x="0" y="1737" font-size="12" fill="#2b2b2b">limitação declarada</text><rect x="269" y="1725" width="73.7" height="16" rx="3" fill="#7a4e8a"/><text x="350.7" y="1738" font-size="12" fill="#2b2b2b">1</text></svg>
+<div class="note">Um corpus em que <code>RESULTADO_*</code> predomina tem número; um em que
+<code>DEFINITORIO</code> e <code>METODO</code> predominam tem descrição. Os dois aparecem aqui, e é
+a proporção que diz se a gaveta pode sustentar conclusão ou só descrever sistema.</div>
+</section><section id="comoLer"><h2><span class="badge">3</span>Como ler cada unidade</h2>
+<p>Cada afirmação aparece em dois blocos, um em cima do outro:</p>
+<div class="tab"><table><thead><tr><th>bloco</th><th>o que é</th><th>para que serve</th></tr></thead><tbody>
+<tr><td><strong>NO ORIGINAL</strong></td><td>o texto literal, copiado da página do PDF</td>
+<td>você confere contra o documento; se o literal não estiver lá, a ficha está errada</td></tr>
+<tr><td><strong>NA FICHA / DECISÃO</strong></td><td>o que a curadoria concluiu: papel da frase, sujeito,
+verbo, modalidade, valor tipado e a decisão</td>
+<td>mostra se a ficha usa a frase como a fonte a escreveu</td></tr>
+</tbody></table></div>
+<p><strong>Por que sujeito e verbo:</strong> a fonte escreve «os autores <em>propõem</em>» e uma ficha
+fácil de escrever diria «está <em>demonstrado</em>». A diferença entre esses dois verbos é a diferença
+entre hipótese e prova — e é o que se está conferindo aqui.</p>
+<p><strong>Por que a modalidade:</strong> «pode», «é provável», «é exigido», «foi medido» são coisas
+diferentes. Uma ficha que troca «pode» por «é» afirma mais do que a fonte.</p>
+<p><strong>O que significa cada decisão:</strong></p>
+<div class="tab"><table><thead><tr><th>selo</th><th>significado</th><th>o que fazer na homologação</th></tr></thead><tbody>
+<tr><td><span class="selo PASS">PASS</span></td><td>afirmação ancorada e uso compatível</td><td>pode aprovar</td></tr>
+<tr><td><span class="selo REVISAR">REVISAR</span></td><td>ancorada, mas com ressalva escrita no campo <code>motivo</code></td><td>leia o motivo antes de aprovar</td></tr>
+<tr><td><span class="selo FAIL">FAIL</span></td><td>a fonte contradiz ou não sustenta — <strong>excluída do uso</strong></td><td>confirme a exclusão</td></tr>
+</tbody></table></div></section><section id="fichas"><h2><span class="badge">4</span>As 11 fichas</h2><article class="ficha" id="ffaghih-bahadori-2011-thermal-performance-dom">
+<div class="cab"><h3 style="margin:0">1. Thermal Performance Evaluation of Domed Roofs</h3>
+<div class="meta">FICHA_A04-S1_WREC_2011 · ficha-cientifica ·
+Ahmadreza K. Faghih; Mehdi N. Bahadori 2011 · 7 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md · sha256 374f638c39b71d48…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 7</span></div></div>
+<div class="corpo"><h4>7 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A04-U01</span><span>·</span><span>p. 4</span><span>·</span>
+<span>DADO_CLIMATICO_DO_CASO</span></div>
+<div class="orig"><span class="rot">No original — p. 4</span><q>Deviations of the IAT during a specified day (6 August) in the city of Yazd, in the central desert region of Iran (31.54 N; 54.17 E; maximum air temperature: 37.9 oC; minimum air temperature: 21.7 oC; dew point: 8 oC), for the domed and the FRBs are compared.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o caso de estudo (Yazd)</dd>
+<dt>verbo</dt><dd>sao comparados</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[31.54, 54.17, 37.9, 21.7, 8] graus; graus Celsius</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A FICHA PRECISA DESTE DADO: e UM DIA (6 de agosto) em UM lugar (Yazd). Generalizacao para 'clima quente e seco' e do artigo, nao do dado.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A04-U02</span><span>·</span><span>p. 4</span><span>·</span>
+<span>GEOMETRIA_DO_MODELO</span></div>
+<div class="orig"><span class="rot">No original — p. 4</span><q>A cylinder with the height of 3m and diameter of 6m is assumed to be a building for both models (Fig. 2).</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>os autores</dd>
+<dt>verbo</dt><dd>e assumido</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[3, 6] metros</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O EDIFICIO-BASE E UM CILINDRO de 3 m por 6 m de diametro - iguais para os DOIS modelos. Isso controla a comparacao: mesma base, cobertura diferente.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A04-U03</span><span>·</span><span>p. 8</span><span>·</span>
+<span>PARAMETRO_DE_MODELO</span></div>
+<div class="orig"><span class="rot">No original — p. 8</span><q>For the wind velocity profile similar to (4), the network flow method leads to the value of 1.28 m3/s. We use the reference velocity of 15 m/s. This amount is assumed to be constant during the day.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>metodo de rede de fluxo</dd>
+<dt>verbo</dt><dd>leva ao valor</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[1.28, 15] m3/s; m/s</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>1,28 m3/s e resultado da REDE DE FLUXO, nao medicao. E a velocidade de 15 m/s e ADOTADA constante - simplificacao declarada.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A04-U04</span><span>·</span><span>p. 8</span><span>·</span>
+<span>RESULTADO_COMPARATIVO_COM_VALORES</span></div>
+<div class="orig"><span class="rot">No original — p. 8</span><q>Maximum air temperature in this condition is 37.46 occurred at 15:09. In similar conditions with no openings, maximum air temperature was 37.09.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>temperatura maxima do ar interno</dd>
+<dt>verbo</dt><dd>e / era</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[37.46, 37.09] graus Celsius</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O NUMERO QUE DECIDE: 37,46 COM abertura contra 37,09 SEM abertura. A ABERTURA PIORA A MAXIMA em 0,37 C. Quem citar 'aberturas ajudam' sem citar isso esta citando metade.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A04-U05</span><span>·</span><span>p. 8</span><span>·</span>
+<span>RESULTADO_COM_CONCESSAO</span></div>
+<div class="orig"><span class="rot">No original — p. 8</span><q>So again in the wind flow condition the thermal performance of the building with no opening is better, however the air flow inside the building caused by openings can be helpful for human comfort on warm days.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>desempenho termico x conforto</dd>
+<dt>verbo</dt><dd>e melhor / pode ser util</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES_COM_CONTRASTE</dd>
+<dt>valor</dt><dd>["melhor sem abertura", "conforto melhor com abertura"] qualitativo</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>AS DUAS METADES NO MESMO PARAGRAFO: sem abertura o desempenho TERMICO e melhor; com abertura o CONFORTO pode ser melhor. Sao grandezas diferentes. A ficha preserva as duas.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A04-U06</span><span>·</span><span>p. 8</span><span>·</span>
+<span>CONCLUSAO_CONDICIONAL</span></div>
+<div class="orig"><span class="rot">No original — p. 8</span><q>Thermal performance of the DRB under investigation is better than the building with FR on warm days, particularly when the dome is covered with glazed tiles. Wind flow direction is not an important parameter in decreasing room temperature of the DRB of the specified cases. For no wind flow condition, the FRB performs better than the DR one.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>desempenho das duas coberturas</dd>
+<dt>verbo</dt><dd>e melhor / nao e importante / tem melhor desempenho</dd>
+<dt>modalidade</dt><dd>CONCLUSAO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>["dia quente com vento: DRB melhor", "sem vento: FRB melhor", "direcao do vento: irrelevante nos casos"] qualitativo</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A CONCLUSAO E CONDICIONAL EM TRES SENTIDOS: (1) so em dia quente, (2) especialmente com telha vidrada, (3) SEM VENTO a cobertura PLANA GANHA. Apresentar isso como 'domo e mais eficiente' apaga as tres condicoes.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A04-U07</span><span>·</span><span>p. 8</span><span>·</span>
+<span>PREMISSA_DE_COEFICIENTE</span></div>
+<div class="orig"><span class="rot">No original — p. 8</span><q>The convection heat transfer coefficient between the inner surface of the building and the inside building air is assumed to be constant and equal to 6 w.m-2.K-1. This coefficient is the greatest one in comparison with the other cases (3 and 4 w.m-2.K-1) due to the higher air flow velocity near the inner surface of the building.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>coeficiente de conveccao interno</dd>
+<dt>verbo</dt><dd>e assumido</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[6, 3, 4] W/m2K</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>MEDIA</dd>
+
+<dt>nota</dt><dd>6, 3 e 4 W/m2K sao ADOTADOS por caso, nao medidos. O resultado depende dessa escolha.</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Thermal Performance Evaluation of Domed Roofs</h2>
+<p><strong>Ahmadreza K. Faghih; Mehdi N. Bahadori</strong> (2011) · WREC 2011, Linköping Electronic Conference Proceedings, pp. 1946-1953 · identificador <code>10.3384/ecp110571946</code></p>
+<h3>Escopo da ficha</h3>
+<p>Avaliação do desempenho térmico de coberturas em domo comparadas a cobertura plana, em clima quente e seco.</p>
+<h3>Evidência principal</h3>
+<p>Modelagem por <strong>rede térmica</strong> e <strong>rede de fluxo</strong> de um prédio de cobertura em domo (DRB) contra prédio de cobertura plana (FRB), em Yazd, Irã (31,54 N; 54,17 E), dia 6 de agosto.</p>
+<p><strong>Os números de resultado — extraídos por mim em 30/11, p. 8:</strong></p>
+<div class='tab'><table><thead><tr><th>caso</th><th>máxima temperatura do ar interno</th><th>leitura</th></tr></thead><tbody><tr><td><strong>com vento e aberturas</strong></td><td><strong>37,46 °C</strong>, às 15:09</td><td>—</td></tr><tr><td><strong>com vento, SEM aberturas</strong></td><td><strong>37,09 °C</strong></td><td><strong>a abertura piora a máxima em 0,37 °C</strong></td></tr><tr><td><strong>sem vento</strong></td><td>FRB tem desempenho <strong>melhor</strong> que o DRB</td><td><strong>a vantagem do domo depende do vento</strong></td></tr></tbody></table></div>
+<p><strong>Fato do modelo, não de campo:</strong> a vazão de ar pela rede de fluxo dá <strong>1,28 m³/s</strong>, com velocidade de referência de <strong>15 m/s</strong> adotada constante ao longo do dia.</p>
+<h3>Limitações</h3>
+<p><strong>Sobre a versão:</strong></p>
+<ul><li>É a versão de <strong>CONGRESSO</strong> (8 pp.), de <strong>novembro de 2011</strong>. Existe a versão de periódico — *Energy and</li></ul>
+<p>Buildings* <strong>43(6):1254–1263</strong>, DOI <code>10.1016/j.enbuild.2011.01.002</code>, <strong>junho de 2011</strong> — e ela é <strong>ANTERIOR</strong>, não posterior. A herança do pacote chamava a de congresso de "precursora": <strong>a cronologia está invertida.</strong></p>
+<ul><li><strong>A comparação de conteúdo continua NÃO feita</strong>, agora com motivo medido: a versão de periódico está</li></ul>
+<p><strong>fechada</strong> (<code>oa_status: closed</code>, nenhum repositório com texto completo). Registrada em <code>11-faghih-duas-publicacoes.md</code>.</p>
+<p><strong>Sobre o desenho:</strong></p>
+<ul><li><strong>A vantagem do domo é condicional</strong>: some sem vento, e depende do <strong>revestimento vidrado</strong> — a</li></ul>
+<p>conclusão dos autores diz "especialmente quando coberto com telha vidrada", o que faz a vantagem térmica ser do revestimento tanto quanto da forma.</p>
+<ul><li><strong>A abertura piora a temperatura máxima</strong> e melhora a <strong>sensação</strong> por movimento de ar. As duas coisas</li></ul>
+<p>estão no mesmo parágrafo da fonte, e a ficha preserva as duas: citar só a segunda metade é citar metade.</p>
+<ul><li><strong>Direção do vento não é parâmetro importante</strong> nos casos estudados — extrapolar para outra rosa dos</li></ul>
+<p>ventos não é sustentado.</p>
+<ul><li><strong>Clima específico</strong> (quente e seco, deserto central iraniano); não transfere para outras zonas sem</li></ul>
+<p>reavaliação.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf</code></td></tr><tr><td>bytes</td><td>1,577,108</td></tr><tr><td>sha256</td><td><code>61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A04-S1.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A04-S1.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article><article class="ficha" id="ffema-2021-safe-rooms-tornadoes-hurricanes">
+<div class="cab"><h3 style="margin:0">2. Safe Rooms for Tornadoes and Hurricanes: Guidance for Community and Residential Safe Rooms</h3>
+<div class="meta">FICHA_A08_FEMA_P361_2021 · manual-tecnico ·
+Federal Emergency Management Agency 2021 · 5 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md · sha256 4d34945fa3e04013…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 5</span></div></div>
+<div class="corpo"><h4>5 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A08-U01</span><span>·</span><span>p. 17</span><span>·</span>
+<span>DEFINICAO_DO_OBJETO</span></div>
+<div class="orig"><span class="rot">No original — p. 17</span><q>A safe room is a hardened structure specifically designed to meet FEMA criteria and provide life-safety protection in extreme-wind events, including tornadoes and hurricanes.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>um safe room</dd>
+<dt>verbo</dt><dd>e</dd>
+<dt>modalidade</dt><dd>DEFINITORIO</dd>
+<dt>valor</dt><dd>["estrutura endurecida para protecao de vida em vento extremo"] definicao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O OBJETO E ABRIGO, NAO HABITACAO. Toda a norma fala de protecao de vida durante o evento - nao de habitacao permanente. Aplicar FEMA P-361 a uma casa em cupula e mudar o objeto do documento.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A08-U02</span><span>·</span><span>p. 20</span><span>·</span>
+<span>RELAcaO_NORMATIVA</span></div>
+<div class="orig"><span class="rot">No original — p. 20</span><q>A safe room is an interior room, a space within a building, or an entirely separate building, designed and constructed to provide near-absolute life-safety protection for its occupants from extreme-wind events such as tornadoes or hurricanes. Safe rooms are designed and constructed to meet the criteria in this publication; which all meet or exceed the criteria in ICC 500. Criteria for FEMA safe rooms, "FEMA Funding Criteria," exceed ICC 500 criteria</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>criterios FEMA e ICC 500</dd>
+<dt>verbo</dt><dd>atendem ou excedem</dd>
+<dt>modalidade</dt><dd>DEFINITORIO</dd>
+<dt>valor</dt><dd>["FEMA &gt;= ICC 500"] relacao normativa</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A FONTE DECLARA A HIERARQUIA: criterios FEMA atendem ou EXCEDEM ICC 500. Isso resolve a duvida de qual norma citar - e permite dizer, com fonte, que a ICC 500 e o piso, nao o teto.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A08-U03</span><span>·</span><span>p. 20</span><span>·</span>
+<span>CATEGORIA_INFERIOR_DECLARADA</span></div>
+<div class="orig"><span class="rot">No original — p. 20</span><q>A lesser form of potential occupant protection may be provided by a "Best Available Refuge Area," or BARA. ... Regardless, because these areas were not specifically designed as safe rooms or storm shelters, their occupants may be injured or killed during an extreme-wind event.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>BARA</dd>
+<dt>verbo</dt><dd>pode ser provido / podem ser feridos</dd>
+<dt>modalidade</dt><dd>RESSALVA_NORMATIVA</dd>
+<dt>valor</dt><dd>["inferior a safe room"] categoria</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>EXISTE CATEGORIA INTERMEDIARIA, E ELA E DECLARADA INSUFICIENTE: BARA nao e safe room e os ocupantes 'podem ser feridos ou mortos'. Nao existe atalho normativo entre 'nao projetado para isso' e 'abrigo'.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A08-U04</span><span>·</span><span>p. 28</span><span>·</span>
+<span>REQUISITO_NORMATIVO_CONDICIONAL</span></div>
+<div class="orig"><span class="rot">No original — p. 28</span><q>For all residential safe rooms, the design wind speed should be 250 mph, regardless of location when FEMA funds are utilized.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>abrigos residenciais</dd>
+<dt>verbo</dt><dd>deve ser</dd>
+<dt>modalidade</dt><dd>NORMATIVO_CONDICIONAL</dd>
+<dt>valor</dt><dd>[250] mph</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>DECISIVO: 250 mph e requisito para abrigos RESIDENCIAIS QUANDO HA FUNDOS FEMA - nao e o vento de projeto de toda estrutura nem de toda cupula. Apresentar '250 mph' como requisito universal e erro de leitura que a fonte nao comete.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A08-U05</span><span>·</span><span>p. 165</span><span>·</span>
+<span>EXCECAO_NORMATIVA</span></div>
+<div class="orig"><span class="rot">No original — p. 165</span><q>Fire separation assemblies are not required for residential safe rooms or storm shelters. Four exceptions to the 2-hour fire separation requirements are now provided in ICC 500.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>conjuntos de separacao contra fogo</dd>
+<dt>verbo</dt><dd>nao sao exigidos</dd>
+<dt>modalidade</dt><dd>NORMATIVO</dd>
+<dt>valor</dt><dd>[2, "4 excecoes"] horas; quantidade</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A exigencia de 2 h NAO se aplica a abrigo RESIDENCIAL, e a ICC 500 traz 4 excecoes. A ficha do ICC 500 registra o requisito; esta registra a excecao - as duas juntas e que estao certas.</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Safe Rooms for Tornadoes and Hurricanes: Guidance for Community and Residential Safe Rooms</h2>
+<p><strong>Federal Emergency Management Agency</strong> (2021) · FEMA P-361, Fourth Edition, April 2021 · identificador <code>FEMA P-361</code></p>
+<h3>Escopo da ficha</h3>
+<p>Guia normativo do FEMA para projeto e construção de abrigos seguros contra tornados e furacões, residenciais e comunitários.</p>
+<h3>Evidência principal</h3>
+<p>Norma de projeto com critérios de carga, desempenho de envelope e requisitos de abrigo. Documento de referência regulatória dos EUA.</p>
+<h3>Limitações</h3>
+<p>Norma americana, não brasileira. Aplica-se a abrigo seguro, não a habitação permanente. Não cobre cúpula especificamente — cobre o desempenho exigido do abrigo.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf</code></td></tr><tr><td>bytes</td><td>22,692,552</td></tr><tr><td>sha256</td><td><code>4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A08.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A08.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article><article class="ficha" id="ffuller-1954-building-construction">
+<div class="cab"><h3 style="margin:0">3. Building Construction</h3>
+<div class="meta">FICHA_A01_Fuller_US2682235A · documento-de-patente ·
+Richard Buckminster Fuller 1954 · 7 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/fuller-1954-building-construction.md · sha256 f7e544ef14e6915e…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo REVISAR">REVISAR 1</span> <span class="selo PASS">PASS 6</span></div></div>
+<div class="corpo"><h4>7 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo REVISAR">REVISAR</span>
+<span>A01-U01</span><span>·</span><span>p. 7</span><span>·</span>
+<span>COMPARACAO_DE_DESEMPENHO</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>A good index to the performance of any build ing frame is the structural weight required to shelter a square foot of ?oor from the weather. In conventional wall and roof designs the ?gure is often 50 lbs. to the sq. ft. I have discovered how to do the job at around 0.78 lb. per sq. ft.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>peso estrutural por area de piso</dd>
+<dt>verbo</dt><dd>e / descobri</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_INVENTOR_SEM_ENSAIO</dd>
+<dt>valor</dt><dd>[50, 0.78] lb/ft2</dd>
+<dt>denominador</dt><dd>area de piso</dd>
+<dt>confiança</dt><dd>MEDIA</dd>
+
+<dt>nota</dt><dd>CRITICO: 50 lb/ft2 e a media que ele ATRIBUI a 'projetos convencionais de parede e cobertura' - nao e medicao, e estimativa do inventor sem fonte citada. 0,78 lb/ft2 e a afirmacao dele sobre o proprio sistema. A ficha NAO pode apresentar 50 lb/ft2 como dado medido da construcao convencional; e comparacao retorica dentro do documento de patente. Transcricao LITERAL: o extrator devolve 'build ing' (hifenizacao do PDF) e '?' no lugar do ligadura 'fl'. Preservado como esta na fonte - normalizar seria emendar a extracao.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A01-U02</span><span>·</span><span>p. 7</span><span>·</span>
+<span>DEFINICAO_DO_INVENTO</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>I have discovered how to do the job at around 0.78 lb. per sq. ft. by constructing a frame of generally spherical form in which the main structural elements are interconnected in a geodesic pattern of approximate great circle arcs intersecting to form a three-way grid, and covering or lining this frame with a skin of plastic material.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>inventor (Fuller)</dd>
+<dt>verbo</dt><dd>descobri</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_INVENTOR</dd>
+<dt>valor</dt><dd>["three-way grid de arcos de grande circulo"] descricao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ESTA e a definicao operacional do que a patente chama de geodesico: a malha de tres direcoes de arcos de grande circulo - NAO a cupula em si.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A01-U03</span><span>·</span><span>p. 7</span><span>·</span>
+<span>EXEMPLO_CONSTRUIDO_COM_VALORES</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>For example, the “8C270 Weather break” constructed in accordance with my inven tion will support 7 lbs. with each ounce of struc ture and is able to withstand wind velocities up to 150 miles per hour. It is a dome 49 ft. in diam eter, enclosing 20,815 cu. ft. of space, yet the frame is made of light short struts which pack into a bundle 2 ft. by 4 ft. by 5 ft., weighing only 1000 lbs. The plastic skin weighs 140 lbs., mak ing the total weight of this “weatherbreak” a mere 1140 lbs.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o "8C270 Weatherbreak"</dd>
+<dt>verbo</dt><dd>suportara / resistira / e</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_INVENTOR_SOBRE_EXEMPLO</dd>
+<dt>valor</dt><dd>[49, 20815, 1000, 140, 1140, 150, 7] ft; cu ft; lb; mph; razao lb/oz</dd>
+<dt>denominador</dt><dd>onca de estrutura</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O EXEMPLO CONSTRUIDO E O DADO MAIS FORTE DA PATENTE: cupula de 49 pes de diametro, 20.815 pes cubicos, estrutura de 1.000 lb empacotada em fardo de 2x4x5 pes, pele plastica de 140 lb, total 1.140 lb, vento ate 150 mph, suporta 7 lb por onca de estrutura. Sao declaracoes do inventor sobre um exemplar construido - NAO ensaio independente.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A01-U04</span><span>·</span><span>p. 7</span><span>·</span>
+<span>DEFINICAO_TERMO</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>Geodesic-Of or pertaining to great circles of a sphere, or of arcs of such circles; as a geodesic line, hence a line which is a great circle or arc thereof; and as a geodesic pattern, hence a pattern created by the intersections of great circle lines or arcs, or their chords.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>Fuller (definindo)</dd>
+<dt>verbo</dt><dd>e (definitorio)</dd>
+<dt>modalidade</dt><dd>DEFINITORIO</dd>
+<dt>valor</dt><dd>["grandes circulos de uma esfera e seus arcos"] definicao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A PATENTE DEFINE 'GEODESIC' ANTES DE USAR - e a definicao e geometrica (grandes circulos), nao construtiva. E o que permite dizer, com fonte primaria, que 'geodesico' nomeia a MALHA, nao o material nem a forma fechada.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A01-U05</span><span>·</span><span>p. 8</span><span>·</span>
+<span>CONSTRUCAO_GEOMETRICA</span></div>
+<div class="orig"><span class="rot">No original — p. 8</span><q>Each of the twenty equal spherical equilateral triangles which form the "faces" of this construction is modularly divided along its edges. Lines connecting these modularly divided edges in a three-way great circle grid provide the outline for t</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>cada um dos vinte triangulos esfericos equilateros</dd>
+<dt>verbo</dt><dd>e dividido</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_INVENTOR</dd>
+<dt>valor</dt><dd>[20] triangulos</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>20 faces - o icosaedro e a base geometrica, declarado numericamente na fonte.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A01-U06</span><span>·</span><span>p. 9</span><span>·</span>
+<span>GRAU_DE_LIBERDADE_DO_PROJETO</span></div>
+<div class="orig"><span class="rot">No original — p. 9</span><q>tially in great circle planes whose intersections with a common sphere form grids 22 comprising substantially equilateral triangles. The number of modules into which each edge of the spherical iscosahedron is divided is largely a matter of choice.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>numero de modulos por aresta</dd>
+<dt>verbo</dt><dd>e (questao de escolha)</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_INVENTOR</dd>
+<dt>valor</dt><dd>"variavel" adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>IMPORTANTE PARA A FICHA: a frequencia (quantos modulos por aresta) e ESCOLHA DE PROJETO, nao propriedade da cupula. Dizer 'cupula geodesica' sem dizer a frequencia e dizer metade.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A01-U07</span><span>·</span><span>p. 12</span><span>·</span>
+<span>METODO_CONSTRUTIVO</span></div>
+<div class="orig"><span class="rot">No original — p. 12</span><q>Domes constructed in accordance with Figs. 15-18 may be erected by ﬁrst assembling on the ground those sheets which are at the vertex of an icosacap, namely at that vertex which W111 be uppermost in the completed framework. Then, working around peripherally, additional sheets are interlocked. and/or riveted together, raising the partially completed dome as the work pro gresses.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>domos</dd>
+<dt>verbo</dt><dd>podem ser erguidos</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_INVENTOR</dd>
+<dt>valor</dt><dd>["do vertice do icosacap, perifericamente"] descricao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>Montagem de cima para baixo a partir do vertice, erguendo a cupula conforme progride - o metodo que faz a cupula ser erguivel sem andaime. A ficha pode dizer isso; o que ela NAO pode e chamar de 'validado' - e descricao de patente.</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Building Construction</h2>
+<p><strong>Richard Buckminster Fuller</strong> (1954) · United States Patent 2,682,235 · identificador <code>US2682235A</code></p>
+<h3>Escopo da ficha</h3>
+<p>Patente de 1954 do edifício geodésico de Fuller: a estrutura de treliça esférica em que barras e nós formam triângulos, base do sistema de cúpula geodésica.</p>
+<h3>Evidência principal</h3>
+<p>A patente descreve a construção por treliça de elementos triangulares, com tensão e compressão distribuídas nos membros. É documento primário de patente, não ensaio.</p>
+<h3>Limitações</h3>
+<p>Documento de patente descreve o princípio construtivo; não traz medição de desempenho estrutural, térmico, de vento ou de fogo.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A01_US2682235A_Fuller_Building_construction.pdf</code></td></tr><tr><td>bytes</td><td>1,412,987</td></tr><tr><td>sha256</td><td><code>0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A01.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A01.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article><article class="ficha" id="fgonzalez-aviles-et-al-2024-energy-benefits-g">
+<div class="cab"><h3 style="margin:0">4. Energy Benefits of Tourist Accommodation Using Geodesic Domes</h3>
+<div class="meta">FICHA_A05_Gonzalez_Aviles_2024_Energy_Benefits_Geodesic_Domes · ficha-academica ·
+Ángel Benigno González-Avilés; Carlos Pérez-Carramiñana; Antonio Galiano-Garrigós; María Isabel Pérez-Millán 2024 · 9 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md · sha256 40349ece3aefe536…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 9</span></div></div>
+<div class="corpo"><h4>9 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U01</span><span>·</span><span>p. 5</span><span>·</span>
+<span>AFIRMACAO_GEOMETRICA_GERAL</span></div>
+<div class="orig"><span class="rot">No original — p. 5</span><q>The dome is the geometric shape that encloses the greatest amount of volume with the least amount of surface area. This results in important savings (greater than any other structure with a different shape) in the building materials used to enclose a usable work area.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o domo</dd>
+<dt>verbo</dt><dd>e / resulta</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES_COM_ATRIBUICAO</dd>
+<dt>valor</dt><dd>"maxima razao volume/superficie" geometrica</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>E VERDADE GEOMETRICA (esfera maximiza volume/superficie), nao achado do estudo. A ficha nao pode apresentar isso como resultado medido - e premissa.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U02</span><span>·</span><span>p. 10</span><span>·</span>
+<span>PARAMETRO_DO_MODELO</span></div>
+<div class="orig"><span class="rot">No original — p. 10</span><q>Figure 9. Code for frequency IV geodesic dome generation. Source: own elaboration using Dynamo. Autodesk REVIT, like its counterparts from other commercial companies, allows for the creation, visualisation and documentation of parametric virtual models</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>modelo</dd>
+<dt>verbo</dt><dd>(gerado por codigo)</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[4] frequencia (IV)</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A legenda da Figura 9 e a fonte do dado de frequencia: 'frequency IV'. O texto seguinte e sobre o REVIT, incluido aqui por estar no mesmo bloco.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U03</span><span>·</span><span>p. 17</span><span>·</span>
+<span>RESULTADO_DE_SEMELHANCA</span></div>
+<div class="orig"><span class="rot">No original — p. 17</span><q>The values obtained from both analyses have a dispersion of less than 3%, which indicates that the behaviour of both architectures is similar at coping with the cooling of the area.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>as duas arquiteturas (bloco de referencia e domo)</dd>
+<dt>verbo</dt><dd>tem dispersao / indica</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[3] por cento</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ACHADO QUE CONTRADIZ A NARRATIVA: na refrigeração, os dois casos sao SEMELHANTES (dispersao &lt; 3%). O domo NAO ganha no resfriamento. Quem citar este artigo como 'o domo economiza energia' tem que dizer em qual demanda - porque aqui ele nao economiza.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U04</span><span>·</span><span>p. 21</span><span>·</span>
+<span>RESULTADO_COM_VALOR_TIPADO</span></div>
+<div class="orig"><span class="rot">No original — p. 21</span><q>The 5 m radius dome has 29% less joint length than the sum of the 3 m and 4 m domes in case 3. In linear metres, we are talking about 716 m in case 2 versus 1.001 m (429 + 572) in case 3.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>comprimento de juntas</dd>
+<dt>verbo</dt><dd>tem 29% menos</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[716, 1001, 429, 572, 29] metros; por cento</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U05</span><span>·</span><span>p. 21</span><span>·</span>
+<span>RESULTADO_COM_VALOR_TIPADO</span></div>
+<div class="orig"><span class="rot">No original — p. 21</span><q>In case study 3, the reduction in the occupied volume is indeed significant, with a total occupied volume of 176.6 m3. In case study 2 (a single geodesic dome), this volume is 225 m3, and in the reference block it is 270 m3. With the same occupiable surface as the reference block, cases 2 and 3 reduce the interior volume by 83% and 65%.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>volume ocupado</dd>
+<dt>verbo</dt><dd>e reduzido</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[176.6, 225, 270, 65, 83] m3; por cento</dd>
+<dt>denominador</dt><dd>mesma superficie util do bloco de referencia</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O DENOMINADOR ESTA DECLARADO NA FONTE: mesma superficie util do bloco de referencia. Sem isso, '83% menos volume' nao significa nada. E a base para o 35% que vem a seguir.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U06</span><span>·</span><span>p. 21</span><span>·</span>
+<span>RESULTADO_COMPARATIVO</span></div>
+<div class="orig"><span class="rot">No original — p. 21</span><q>Case 3 requires 24% less energy for lighting than case 2: 20,775 Wh/m² versus 27,060 Wh/m². Case 3 requires 52% less energy consumption for cooling than case 2: 5215 Wh/m² vs. 10,025 Wh/m².</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>caso 3 (dois domos) vs caso 2 (um domo)</dd>
+<dt>verbo</dt><dd>requer menos</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[20775, 27060, 5215, 10025, 24, 52] Wh/m2; por cento</dd>
+<dt>denominador</dt><dd>area</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>CRITICO: os 52% e 24% sao ENTRE DOIS DOMOS (caso 3 vs caso 2), NAO entre domo e bloco de referencia. Comparar domo com bloco tradicional usando estes numeros e erro de leitura - e foi assim que o artigo do corpus herdado tratou.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U07</span><span>·</span><span>p. 22</span><span>·</span>
+<span>CONCLUSAO_COM_VALOR_TIPADO</span></div>
+<div class="orig"><span class="rot">No original — p. 22</span><q>Geodesic domes with differentiated uses allows for a savings of 35% in volume for the same occupied surface area.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>dois domos com usos diferenciados</dd>
+<dt>verbo</dt><dd>permite economia</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[35] por cento</dd>
+<dt>denominador</dt><dd>mesma superficie ocupada</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O 35% e de VOLUME, nao de energia. E o handoff do pacote registra que esse cuidado ja foi tomado na versao anterior do artigo - preservado.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U08</span><span>·</span><span>p. 22</span><span>·</span>
+<span>RESULTADO_COMPARATIVO</span></div>
+<div class="orig"><span class="rot">No original — p. 22</span><q>The solar gains for the month of January for reference block 1 (33.26 KWh) are almost five times lower than those for case study 2 (135.27 KWh).</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>ganhos solares de janeiro</dd>
+<dt>verbo</dt><dd>sao quase cinco vezes menores</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[33.26, 135.27] kWh</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>GANHO SOLAR NAO E CONSUMO. 135 kWh de ganho em janeiro pode ser VANTAGEM no inverno (reduz aquecimento) e DESVANTAGEM no verao. A fonte diz isso; a ficha que citar o numero tem que citar o sinal.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A05-U09</span><span>·</span><span>p. 22</span><span>·</span>
+<span>PREMISSA_DO_MODELO</span></div>
+<div class="orig"><span class="rot">No original — p. 22</span><q>The maximum temperature for the extended comfort zone during summer is 29 °C, with humidity levels ranging from 20% to 80%. With mass cooling, the temperature can reach up to 31 °C, provided that the humidity remains between 5% and 80%. However, it should be noted that neither of these premises have been conclusively established.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>os autores</dd>
+<dt>verbo</dt><dd>deve ser notado</dd>
+<dt>modalidade</dt><dd>RESSALVA_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[29, 31] graus Celsius</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>OS AUTORES DIZEM QUE AS PREMISSAS NAO ESTAO CONCLUSIVAMENTE ESTABELECIDAS. E a ressalva deles sobre o proprio modelo - a ficha que omitir isso esta afirmando mais que a fonte.</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Energy Benefits of Tourist Accommodation Using Geodesic Domes</h2>
+<p><strong>Ángel Benigno González-Avilés; Carlos Pérez-Carramiñana; Antonio Galiano-Garrigós; María Isabel Pérez-Millán</strong> (2024) · Buildings 14(2):505 · identificador <code>10.3390/buildings14020505</code></p>
+<h3>Escopo da ficha</h3>
+<p>Simulação energética comparando um prisma de referência, um domo geodésico único e dois domos menores, com mesma área ocupável e mesma solução construtiva.</p>
+<h3>Evidência principal</h3>
+<p>Modelos com mesma área e mesma construção, geometria e volume distintos; resultado de demanda energética comparada por simulação.</p>
+<h3>Limitações</h3>
+<p>Simulação, não medição em campo. Geometria e volume não são controlados independentemente da forma — o ganho não é atribuível só à cúpula.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf</code></td></tr><tr><td>bytes</td><td>2,544,346</td></tr><tr><td>sha256</td><td><code>00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A05.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A05.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article><article class="ficha" id="ficc-500-2020-highlights-storm-shelters">
+<div class="cab"><h3 style="margin:0">5. Highlights of ICC 500-2020 — ICC/NSSA Standard for the Design and Construction of Storm Shelters</h3>
+<div class="meta">FICHA_P01-01_ICC_500_2020 · manual-tecnico ·
+International Code Council (ICC) e National Storm Shelter Association (NSSA) 2021 · 5 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md · sha256 435c99ca99da4e62…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 5</span></div></div>
+<div class="corpo"><h4>5 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>ICC-U01</span><span>·</span><span>p. 2</span><span>·</span>
+<span>NATUREZA_DO_DOCUMENTO</span></div>
+<div class="orig"><span class="rot">No original — p. 2</span><q>Portions of this publication reproduce excerpts from ICC 500-2020 ICC/NSSA Standard for the Design and Construction of Storm Shelters (ICC 500), International Code Council, Inc., Washington, D.C. Reproduced with permission.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>esta publicacao</dd>
+<dt>verbo</dt><dd>reproduz trechos</dd>
+<dt>modalidade</dt><dd>DECLARACAO_EDITORIAL</dd>
+<dt>valor</dt><dd>["trechos da norma, nao a norma"] declaracao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ESTA UNIDADE DECIDE O STATUS DO DOCUMENTO: ele REPRODUZ TRECHOS, com permissao. E resumo/highlights, nao texto normativo integral. A ficha ja declara isso no topo; agora tem lastro de pagina.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>ICC-U02</span><span>·</span><span>p. 5</span><span>·</span>
+<span>GATILHO_DE_OBRIGATORIEDADE</span></div>
+<div class="orig"><span class="rot">No original — p. 5</span><q>The following structures must include a storm shelter constructed in accordance with ICC 500 when located in a 250 mph wind speed zone for tornadoes per Figure 304.2(1) of ICC 500</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>estruturas criticas listadas</dd>
+<dt>verbo</dt><dd>devem incluir</dd>
+<dt>modalidade</dt><dd>NORMATIVO_CONDICIONAL</dd>
+<dt>valor</dt><dd>[250] mph</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>250 mph e GATILHO DE OBRIGATORIEDADE para estruturas criticas (centrais 911, centros de operacoes, bombeiros/resgate) - NAO e o requisito de projeto de toda estrutura. Cruzar com A08-U04: o FEMA usa 250 mph como requisito para abrigo residencial sob fundos FEMA. Mesmo numero, papeis diferentes - e essa distincao e o achado.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>ICC-U03</span><span>·</span><span>p. 7</span><span>·</span>
+<span>CRITERIO_DE_ENSAIO</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>Resistance to wind-borne debris hazards is addressed through missile impact testing requirements. Representative test missile sizes are a function of the shelter’s designated storm type, whereas test missile speeds vary with the sto</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>tamanho e velocidade do missil de ensaio</dd>
+<dt>verbo</dt><dd>sao funcao / variam com</dd>
+<dt>modalidade</dt><dd>NORMATIVO</dd>
+<dt>valor</dt><dd>["tamanho depende do tipo de tempestade", "velocidade depende do vento do abrigo"] criterio</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>ICC-U04</span><span>·</span><span>p. 19</span><span>·</span>
+<span>MUDANCA_NORMATIVA_COM_VALOR</span></div>
+<div class="orig"><span class="rot">No original — p. 19</span><q>The weight and weight tolerances for both tornado and hurricane missiles are unchanged, but missile lengths are now provided in ranges (e.g., 10 feet to 15 feet for tornado missiles) instead of lengths with tolerances.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>comprimento do missil de tornado</dd>
+<dt>verbo</dt><dd>e fornecido em faixas</dd>
+<dt>modalidade</dt><dd>NORMATIVO</dd>
+<dt>valor</dt><dd>[10, 15] pes</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O 'e.g.' da fonte: 10-15 pes e exemplo de faixa de missil de tornado. Peso e tolerancia NAO mudaram.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>ICC-U05</span><span>·</span><span>p. 11</span><span>·</span>
+<span>MUDANCA_NORMATIVA_DE_GOVERNANCA</span></div>
+<div class="orig"><span class="rot">No original — p. 11</span><q>Section 109.2, Peer Review: The 2014 edition of the standard required peer review of Chapters 3, 5, 6, and 7; the 2020 edition adds peer review requirements for Chapter 4 and Sections 106, 107, 110, and 111. Further, to discourage potential peer reviewer bias, the section now assigns the responsibility of hiring the peer reviewer to the storm shelter's owner.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>revisao por pares</dd>
+<dt>verbo</dt><dd>amplia / atribui</dd>
+<dt>modalidade</dt><dd>NORMATIVO</dd>
+<dt>valor</dt><dd>["cap 3,5,6,7 -&gt; +cap 4 e secoes 106,107,110,111", "contratacao passa ao proprietario"] norma</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Highlights of ICC 500-2020</h2>
+<p><strong>International Code Council (ICC) e National Storm Shelter Association (NSSA)</strong> (2021) · <em>Highlights of ICC 500-2020</em>, 19 p. · identificador <code>ICC 500-2020</code> · <strong>sem DOI</strong> (documento institucional)</p>
+<h3>O que este documento é — e o que não é</h3>
+<p><strong>É um resumo das mudanças</strong> da edição 2020 da norma ICC 500 em relação à de 2014, não a norma em si. A folha de rosto diz "Highlights"; a página 2 declara que "portions of this publication reproduce excerpts from ICC 500-2020 … Reproduced with permission". <strong>A ficha descreve o resumo, não a norma.</strong></p>
+<p>Isso importa: o resumo nomeia seções e requisitos, mas <strong>não reproduz o texto normativo inteiro</strong>. Quem precisa do critério completo de projeto precisa da norma, não deste arquivo.</p>
+<h3>Escopo</h3>
+<p>Norma americana para projeto e construção de <strong>abrigos contra tempestade</strong> (<em>storm shelters</em>), publicada pelo ICC com a NSSA. Referenciada nos I-Codes (IBC, IRC, IEBC). A edição 2020 é a quarta linha de revisão descrita pelo resumo, comparada com a de 2014.</p>
+<h3>Evidência principal — o que o resumo mede e nomeia</h3>
+<div class='tab'><table><thead><tr><th>requisito</th><th>o que o documento diz</th><th>página</th></tr></thead><tbody><tr><td><strong>vento de projeto</strong></td><td>estruturas críticas (centrais 911, centros de operações de emergência, bombeiros/resgate/ambulância) devem incluir abrigo quando em <strong>zona de 250 mph</strong> para tornados, conforme Figura 304.2(1)</td><td>p. 5</td></tr><tr><td><strong>mísseis de impacto</strong></td><td>tamanhos de míssil de teste são função do tipo de tempestade designado; <strong>velocidades variam com a velocidade do vento</strong> do abrigo</td><td>p. 7</td></tr><tr><td><strong>métodos de teste</strong></td><td>exige <strong>impacto de míssil</strong> e <strong>pressão estática e cíclica</strong> para abrigos e componentes</td><td>p. 9</td></tr><tr><td><strong>comprimento do míssil</strong></td><td>tornados agora em <strong>faixas de 10 a 15 pés</strong> em vez de comprimento com tolerância; peso e tolerância de peso <strong>inalterados</strong></td><td>p. 19</td></tr><tr><td><strong>resistência ao fogo</strong></td><td>paredes e montagens horizontais entre abrigo comunitário e o resto do edifício: <strong>mínimo 2 horas</strong> de resistência ao fogo</td><td>p. 17</td></tr><tr><td><strong>revisão por pares</strong></td><td>a edição 2020 <strong>amplia</strong> a exigência: além dos capítulos 3, 5, 6 e 7, passa a exigir revisão dos capítulos 4 e das seções 106, 107, 110 e 111; a contratação do revisor passa ao <strong>proprietário</strong> do abrigo</td><td>p. 11</td></tr><tr><td><strong>ventilação</strong></td><td>novas seções 702.4.1.2 (tornado) e 703.6.1.2 (furacão) sobre <strong>ventilações mecânicas</strong></td><td>p. 18</td></tr></tbody></table></div>
+<h3>Limitações</h3>
+<ul><li><strong>É resumo, não norma.</strong> Cita seções e resume mudanças; não dá o texto integral de nenhum critério.</li><li><strong>Norma americana</strong>, aplicável nos EUA. Não é norma brasileira e não se transfere por analogia.</li><li><strong>Abrigo não é habitação.</strong> O objeto da ICC 500 é <em>storm shelter</em> — espaço de sobrevivência por tempo</li></ul>
+<p>limitado — e não edifício de ocupação permanente. Um domo habitado não é um abrigo ICC 500 pelo fato de ser domo.</p>
+<ul><li><strong>250 mph é o gatilho de obrigatoriedade para estruturas críticas</strong>, não o requisito de projeto de</li></ul>
+<p>toda estrutura. A ficha não deve apresentar 250 mph como "o vento que a cúpula precisa resistir".</p>
+<ul><li><strong>Sem DOI e sem URL verificada.</strong> É documento institucional; o <code>identificador</code> é o nome da norma.</li></ul>
+<h3>Relação com o corpus</h3>
+<p><strong>O artigo proposto cita ICC 500 duas vezes e não havia ficha.</strong> Esta ficha fecha essa lacuna com o binário que a frente já tinha recuperado e custodiado — o placeholder de 481 bytes está na cópia de trabalho substituído, e o pacote histórico <strong>segue intacto</strong>.</p>
+<p>Junto com o FEMA P-361, a ICC 500 é a <strong>segunda norma americana</strong> do corpus. As duas definem <strong>requisito de abrigo</strong>, não certificam sistema construtivo: nenhuma das duas diz que uma cúpula geodésica atende o requisito. A distância entre "a norma define o alvo" e "o sistema atinge o alvo" é exatamente a lacuna experimental que o corpus registra na seção de estrutura.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/_recuperados_20261130/P01-01_ICC_500_2020_Highlights_FEMA.pdf</code></td></tr><tr><td>bytes</td><td>1.444.871</td></tr><tr><td>sha256</td><td><code>429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e</code></td></tr><tr><td>páginas</td><td>19</td></tr><tr><td>texto extraído</td><td><code>sha256 0b61b229c38e9262…</code>, 43.084 chars, extração própria de 2026-11-30</td></tr><tr><td>custódia</td><td>Drive <code>00_CUSTODIA_R4/dom-hab-r1-recuperados-20261130</code>, hash do provedor + reabertura</td></tr></tbody></table></div>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Análise semântica por unidade: PENDENTE.</strong> Esta ficha tem escopo, evidência e limitação conferidos</li></ul>
+<p>contra a extração; ainda <strong>não</strong> tem as unidades com página, papel semântico, sujeito, verbo e modalidade. Sem isso, ela está no mesmo estágio das outras sete — e abaixo da de Park.</p>
+<ul><li><strong>O pacote histórico não foi alterado:</strong> a substituição do placeholder foi feita na cópia de trabalho.</li></ul></div></div></article><article class="ficha" id="fkumamoto-2016-casas-domo-eps">
+<div class="cab"><h3 style="margin:0">6. Kumamoto 2016 e as casas-domo de poliestireno expandido — o que existe e o que não existe medido</h3>
+<div class="meta">FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS · ficha-cientifica ·
+EEFIT / IStructE; Japan Dome House Co., Ltd.; The Mainichi 2017 · 4 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/kumamoto-2016-casas-domo-eps.md · sha256 b09a009c6dc6879f…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 4</span></div></div>
+<div class="corpo"><h4>4 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>KUM-U01</span><span>·</span><span>p. 1</span><span>·</span>
+<span>ESCOPO_DO_DOCUMENTO</span></div>
+<div class="orig"><span class="rot">No original — p. 1</span><q>Seismic Skills Meeting THE KUMAMOTO JAPAN EARTHQUAKES OF 14 AND 16 APRIL 2016 A FIELD REPORT BY EEFIT</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o relatorio</dd>
+<dt>verbo</dt><dd>(intitula-se)</dd>
+<dt>modalidade</dt><dd>DECLARACAO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>["riscos geologicos em cascata e riscos compostos"] escopo</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>TITULO REAL DO DOCUMENTO lido na p.1: 'A field report by EEFIT'. A ficha havia descrito o titulo pelo tema; a transcricao agora e a do documento.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>KUM-U02</span><span>·</span><span>documento inteiro</span><span>·</span>
+<span>ACHADO_NEGATIVO_MEDIDO</span></div>
+<div class="orig"><span class="rot">No original — documento inteiro</span><q>(contagem propria sobre as 99 paginas extraidas: a palavra 'dome' ocorre 1 vez)</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>a busca no documento</dd>
+<dt>verbo</dt><dd>(nao ocorre)</dd>
+<dt>modalidade</dt><dd>MEDICAO_PROPRIA</dd>
+<dt>valor</dt><dd>[1] ocorrencias em 99 paginas</dd>
+<dt>denominador</dt><dd>99 paginas</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ACHADO NEGATIVO COM NUMERO: 1 ocorrencia em 99 paginas. E a base para afirmar que o relatorio de campo mais completo em acesso aberto NAO trata de cupula habitacional. Nao e ausencia de busca - e ausencia na literatura.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>KUM-U03</span><span>·</span><span>documento inteiro</span><span>·</span>
+<span>CONTEXTO_HISTORICO_VULCANICO</span></div>
+<div class="orig"><span class="rot">No original — documento inteiro</span><q>the 1792 M6.4 Shimabara-Shigatusaku (Unzen) earthquake triggered a lava-dome flank collapse in the Unzen volcanic area</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o terremoto de 1792</dd>
+<dt>verbo</dt><dd>desencadeou</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES_COM_REFERENCIA</dd>
+<dt>valor</dt><dd>[1792] ano / magnitude 6.4</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A UNICA ocorrencia de 'dome' e sobre DOMO DE LAVA vulcanica, nao edificacao. Registrar isso protege contra a tentacao de citar o EEFIT como se ele cobrisse cupulas.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>KUM-U04</span><span>·</span><span>documento inteiro</span><span>·</span>
+<span>DADO_INSTITUCIONAL_DECLARADO</span></div>
+<div class="orig"><span class="rot">No original — documento inteiro</span><q>Aso Farm Village opened in April 2001 with 330 units (currently 450). Japan Dome House Co., Ltd.'s expanded polystyrene structure dome house obtained certification from the Minister of Land, Infrastructure, Transport and Tourism (7000 model) in June 2004.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o fabricante</dd>
+<dt>verbo</dt><dd>declara</dd>
+<dt>modalidade</dt><dd>DECLARACAO_DO_FABRICANTE</dd>
+<dt>valor</dt><dd>[330, 450, 2001, 2004] unidades; ano</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>MEDIA</dd>
+
+<dt>nota</dt><dd>DECLARACAO DO FABRICANTE sobre o proprio produto - nao medicao independente. A certificacao japonesa e fato declarado; o ESCOPO SISMICO dela nao foi lido.</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Kumamoto 2016 e as casas-domo de EPS</h2>
+<blockquote><strong>Esta ficha é diferente das outras desta gaveta, e a diferença é declarada no topo:</strong> ela <strong>não</strong> repousa sobre um artigo revisado por pares que mediu o objeto. Ela repousa sobre <strong>um relatório de campo que não trata de cúpula</strong> e sobre <strong>um fabricante e uma reportagem que não medem nada</strong>. O que ela entrega é <strong>o que existe e o que não existe</strong> — e o achado é que não existe medição.</blockquote>
+<h3>O achado principal: a literatura de engenharia não estudo cúpulas em Kumamoto</h3>
+<p>O relatório de campo mais completo em acesso aberto sobre o terremoto de Kumamoto — <strong>EEFIT/IStructE, 99 páginas</strong>, missão de 22 a 26 de maio de 2016 — foi baixado, extraído inteiro (204.766 caracteres) e varrido.</p>
+<p><strong>A palavra "dome" aparece uma única vez em 99 páginas</strong>, e é sobre o <strong>colapso de flanco de um domo de lava vulcânica no terremoto de Unzen, em 1792</strong> — nada a ver com edificação.</p>
+<p><strong>O que isso significa:</strong> a ausência não é falha da busca. É <strong>lacuna da literatura</strong>: não há, em acesso aberto, estudo de engenharia medindo o comportamento sísmico das casas-domo de poliestireno expandido no terremoto de Kumamoto. Quem escrever "as cúpulas resistiram ao terremoto de Kumamoto" está citando imprensa, não engenharia.</p>
+<h3>O que as fontes obtidas efetivamente dizem</h3>
+<h4>Fonte institucional — Japan Dome House Co., Ltd. (Kaga, Ishikawa)</h4>
+<div class='tab'><table><thead><tr><th>afirmação</th><th>natureza</th></tr></thead><tbody><tr><td>empresa fundada em <strong>24 de março de 2004</strong>, capital de <strong>30 milhões de ienes</strong></td><td>registro societário</td></tr><tr><td>o modelo <strong>7000</strong> obteve <strong>certificação do Ministro de Terra, Infraestrutura, Transporte e Turismo</strong> em <strong>junho de 2004</strong>, sob a Lei de Padrões de Construção do Japão</td><td><strong>certificação declarada pelo fabricante</strong></td></tr><tr><td>declara o EPS como <strong>"quarto material estrutural"</strong>, depois de madeira, aço e concreto</td><td><strong>retórica comercial</strong>, não classificação normativa</td></tr><tr><td><strong>Aso Farm Village</strong> abriu em <strong>abril de 2001</strong> com <strong>330 unidades</strong>; hoje <strong>450</strong></td><td>dado histórico do grupo</td></tr><tr><td>em <strong>23 de abril de 2015</strong>, três ministérios responderam que, <strong>instaladas em terra agrícola para uso agrícola, não constituem edificação</strong> — dispensando pedido de aprovação</td><td><strong>fato regulatório datado</strong></td></tr><tr><td>declara patentes internacionais</td><td><strong>declaração, não prova documental na página</strong></td></tr></tbody></table></div>
+<p><strong>Limite duro:</strong> nada nessa fonte é medição. É <strong>declaração do fabricante sobre o próprio produto</strong>.</p>
+<h4>Imprensa — The Mainichi, 10/07/2016</h4>
+<p>Título: <em>"Quake-proof, dome guesthouses offer comfort to Kumamoto evacuees"</em>. O texto integral <strong>não foi obtido</strong> — o site devolve <strong>HTTP 403</strong> e o Wayback Machine <strong>não arquivou</strong> esta URL. Do resumo legível: casas-domo em <strong>Aso Farm Land, Minamiaso</strong>, usadas como <strong>abrigo para desabrigados</strong>.</p>
+<p><strong>O título diz "quake-proof". O corpo do texto não foi lido. Um título de jornal não é evidência de desempenho estrutural</strong> — e esta ficha não usa o título como se fosse.</p>
+<h3>O que se pode afirmar, e o que não se pode</h3>
+<div class='tab'><table><thead><tr><th>pode afirmar</th><th>base</th><th>força</th></tr></thead><tbody><tr><td>em Minamiaso (Kumamoto) existem casas-domo de EPS em uso desde 2001</td><td>fabricante</td><td><strong>média</strong> — fonte institucional, verificável por outra via</td></tr><tr><td>essas casas foram usadas como <strong>abrigo</strong> após o terremoto de abril de 2016</td><td>imprensa (resumo)</td><td><strong>média</strong> — a reportagem existe; o corpo não foi lido</td></tr><tr><td>o modelo 7000 tem certificação japonesa desde 2004</td><td>fabricante</td><td><strong>declarada</strong> — não verificada no texto da certificação</td></tr><tr><td>o sistema dispensou aprovação em terra agrícola por resposta ministerial de 2015</td><td>fabricante</td><td><strong>média-alta</strong> — é ato datado, vale buscar o documento oficial</td></tr></tbody></table></div>
+<div class='tab'><table><thead><tr><th><strong>NÃO</strong> pode afirmar</th><th>por quê</th></tr></thead><tbody><tr><td>"as cúpulas resistiram ao terremoto"</td><td>nenhuma fonte de engenharia mediu; um título de jornal não é medição</td></tr><tr><td>"o sistema é sismo-resistente"</td><td>a certificação japonesa citada trata de estruturas em EPS sob a Lei de Padrões de Construção — o <strong>escopo sísmico dela não foi lido</strong></td></tr><tr><td>qualquer taxa de dano</td><td><strong>não há denominador</strong>: não se sabe quantas unidades havia no raio afetado nem quantas foram danificadas</td></tr><tr><td>"há precedente observacional de desempenho em Kumamoto"</td><td><strong>é exatamente esse precedente que a literatura não tem</strong></td></tr></tbody></table></div>
+<h3>Limitações</h3>
+<ul><li><strong>Fonte mista, e o tipo está declarado no topo.</strong> Não é ficha de artigo científico. É ficha de</li></ul>
+<p><strong>estado de evidência</strong> — e o estado é: <em>relato de uso, sem medição</em>.</p>
+<ul><li><strong>O EEFIT foi lido inteiro e não cobre cúpulas.</strong> Isso torna a lacuna <strong>medida</strong>, não suspeitada.</li><li><strong>A reportagem do Mainichi não foi lida</strong> (403). Usada aqui apenas pelo que o índice público expõe.</li><li><strong>A certificação japonesa não foi lida.</strong> O que se registra é a <strong>declaração</strong> de que ela existe.</li><li><strong>O objeto real (casa-domo de EPS) não é cúpula geodésica de treliça.</strong> É casca de poliestireno</li></ul>
+<p>moldado. A relação com o eixo é de <strong>tipologia de habitação em domo</strong>, não de sistema construtivo.</p>
+<h3>O que esta ficha faz com o artigo proposto</h3>
+<p>O artigo cita <strong>Kumamoto seis vezes</strong>, na seção 3.5, como <em>"precedente observacional"</em>. Esta ficha mostra que <strong>precedente observacional, no sentido de observação de engenharia, não existe</strong> — o que existe é <strong>uso como abrigo, noticiado</strong>. Se o artigo apresenta Kumamoto como evidência de desempenho, <strong>o teor precisa mudar</strong>: de "as cúpulas resistiram" para "as cúpulas foram usadas como abrigo, e não há estudo publicado do desempenho".</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>objeto</th><th>natureza</th><th>prova</th></tr></thead><tbody><tr><td>EEFIT/IStructE, <em>The 2016 Kumamoto Earthquakes</em> (2017), 99 p.</td><td>relatório de campo, acesso aberto</td><td><code>sha256 6a37b058c2832b3d…</code>, 15.297.893 B — <strong>custodiado no Drive, com hash do provedor e reabertura</strong></td></tr><tr><td>Japan Dome House Co., <code>agri-dome.jp/en/company-overview/</code></td><td>institucional</td><td>capturado em 30/11, 64.620 B</td></tr><tr><td>The Mainichi, 10/07/2016</td><td>imprensa</td><td><strong>HTTP 403</strong>; Wayback sem arquivo — <code>nao_obtido</code></td></tr></tbody></table></div></div></div></article><article class="ficha" id="fmay-2015-shell-sellers-zeiss-dywidag-jena">
+<div class="cab"><h3 style="margin:0">7. Shell Sellers. The International Dissemination of the Zeiss-Dywidag System, 1923–1939</h3>
+<div class="meta">FICHA_MAY_2015_JENA_ZEISS_DYWIDAG · ficha-cientifica ·
+Roland May 2015 · 5 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md · sha256 16a32f8b55799780…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 5</span></div></div>
+<div class="corpo"><h4>5 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>MAY-U01</span><span>·</span><span>p. 2</span><span>·</span>
+<span>FATO_HISTORICO_DATADO</span></div>
+<div class="orig"><span class="rot">No original — p. 2</span><q>the international historiography studying this building type usually begins with a nondescript experimental planetarium erected 1922/23 on the roof of a factory building belonging to the optical company Carl Zeiss at Jena. This prototype developed by Zeiss engineer Walther Bauersfeld in cooperation with the building company Dyckerhoff &amp; Widmann (Dywidag) boasted of a shotcreted network dome.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o planetario experimental (prototipo)</dd>
+<dt>verbo</dt><dd>foi erguido / desenvolvido</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_AUTOR_COM_BASE_DE_ARQUIVO</dd>
+<dt>valor</dt><dd>[1922, 1923] ano</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A FONTE DIZ '1922/23' com barra - nao fixa um ano. E 'nondescript': o autor NAO da diametro nem espessura. A ficha respeita as duas coisas.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>MAY-U02</span><span>·</span><span>p. 2</span><span>·</span>
+<span>PRIMAZIA_DECLARADA</span></div>
+<div class="orig"><span class="rot">No original — p. 2</span><q>For the first time current theoretical knowledge pertaining to the membrane theory from the field of applied mechanics had been implemented into practical building with reinforced concrete.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o conhecimento teorico da teoria de membrana</dd>
+<dt>verbo</dt><dd>havia sido implementado (pela primeira vez)</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_AUTOR_COM_ATRIBUICAO</dd>
+<dt>valor</dt><dd>["primeira implementacao pratica da teoria de membrana em concreto armado"] afirmacao historica</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ESTA E A AFIRMACAO QUE MUDA A GENEALOGIA DO CORPUS: 'pela primeira vez' teoria de membrana em concreto armado. Sustentada por historiografia com base em arquivo Zeiss e espolio Dischinger - nao por ensaio.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>MAY-U03</span><span>·</span><span>p. 1</span><span>·</span>
+<span>POSICAO_HISTORIOGRAFICA</span></div>
+<div class="orig"><span class="rot">No original — p. 1</span><q>It will tell in brief the story of a nondescript test planetarium that had been erected 1922/23 on a factory roof in the Zeiss works at Jena, Germany, and that became the cradle of modern thin concrete shell construction.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o planetario de teste</dd>
+<dt>verbo</dt><dd>tornou-se</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_AUTOR</dd>
+<dt>valor</dt><dd>["berco da casca fina moderna em concreto"] afirmacao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>MAY-U04</span><span>·</span><span>p. 7</span><span>·</span>
+<span>RESULTADO_QUANTITATIVO</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>then at least 35 countries and colonies, respectively, came into direct contact with the Z-D system between 1923 and 1939. Some 100 licensed constructions were built outside of Germany in this period. Their total shell surface of more than 280,000 m2 was roughly a third of the overall Z-D shell production until 1939.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o sistema Zeiss-Dywidag</dd>
+<dt>verbo</dt><dd>came into contact / were built / was</dd>
+<dt>modalidade</dt><dd>RESULTADO_DE_LEVANTAMENTO_HISTORICO</dd>
+<dt>valor</dt><dd>[35, 100, 280000, 0.3333333333333333] paises; obras; m2; fracao</dd>
+<dt>denominador</dt><dd>producao total Z-D ate 1939</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>NUMEROS APROXIMADOS declarados com 'some' e 'more than'. A ficha nao os apresenta como exatos. E o unico dado de escala de difusao do corpus.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>MAY-U05</span><span>·</span><span>p. 3</span><span>·</span>
+<span>RECEPCAO_INTERNACIONAL_DOCUMENTADA</span></div>
+<div class="orig"><span class="rot">No original — p. 3</span><q>Just some months after completion of the prototype Catalan architect Josep Puig i Cadafalch approached Zeiss, because he wanted to apply exactly such a modern structure for the Barcelona World Exhibition’s Gran Palau de les Nacions (Panyella 1924).</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>Josep Puig i Cadafalch</dd>
+<dt>verbo</dt><dd>procurou / caiu</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DO_AUTOR_COM_BASE_DE_ARQUIVO</dd>
+<dt>valor</dt><dd>["Barcelona, Gran Palau de les Nacions"] evento</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Shell Sellers — a difusão internacional do sistema Zeiss-Dywidag, 1923–1939</h2>
+<p><strong>Roland May</strong> (2015) · 5th International Congress on Construction History · 8 p. · <strong>sem DOI</strong></p>
+<h3>Escopo</h3>
+<p>História da construção: como o protótipo de Jena virou o <strong>sistema Zeiss-Dywidag (Z-D)</strong> e como esse sistema se difundiu por licenciamento internacional entre 1923 e 1939. <strong>Não é</strong> estudo de desempenho estrutural — é historiografia com base em arquivo (Carl Zeiss Archiv, Jena; espólio Dischinger na TU Berlin).</p>
+<h3>Evidência principal — com página</h3>
+<div class='tab'><table><thead><tr><th>afirmação</th><th>página</th><th>papel semântico</th></tr></thead><tbody><tr><td>o protótipo foi um planetário experimental erguido em <strong>1922/23 no telhado de uma fábrica da Carl Zeiss, em Jena</strong></td><td>p. 2</td><td><strong>fato datado</strong></td></tr><tr><td>desenvolvido por <strong>Walther Bauersfeld</strong> (engenheiro da Zeiss) <strong>em cooperação com a Dyckerhoff & Widmann (Dywidag)</strong></td><td>p. 2</td><td><strong>autoria e corresponsabilidade</strong></td></tr><tr><td>era um <strong>domo de rede metálica recoberto por concreto projetado</strong> (<em>shotcreted network dome</em>)</td><td>p. 2</td><td><strong>descrição construtiva</strong></td></tr><tr><td>ali, <strong>pela primeira vez, o conhecimento teórico da teoria de membrana da mecânica aplicada foi implementado em construção prática de concreto armado</strong></td><td>p. 2</td><td><strong>o que o protótipo inaugura</strong></td></tr><tr><td>o protótipo é a <strong>"cradle of modern thin concrete shell construction"</strong></td><td>p. 1 (abstract)</td><td><strong>posição historiográfica</strong></td></tr><tr><td>a difusão alcançou <strong>≥ 35 países e colônias</strong>; <strong>~100 obras licenciadas</strong> fora da Alemanha; <strong>> 280.000 m²</strong> de casca, cerca de <strong>um terço</strong> da produção Z-D até 1939</td><td>p. 7</td><td><strong>escala medida</strong></td></tr><tr><td>o protótipo passou a ser chamado <strong>"Miracle of Jena"</strong> nos meses seguintes à conclusão</td><td>p. 3</td><td><strong>nome histórico</strong></td></tr><tr><td>as <strong>experiências do protótipo</strong> geraram o conhecimento que levou, em poucos anos, ao <strong>longo barril de casca</strong> de Dischinger e depois ao mercado de Leipzig, com <strong>recordes mundiais de vão</strong></td><td>p. 2</td><td><strong>linhagem técnica</strong></td></tr></tbody></table></div>
+<p><strong>Configuração do protótipo, nas palavras da fonte:</strong> uma estrutura de teste "nondescript", de rede metálica, recoberta por concreto projetado, sobre o telhado de uma fábrica. <strong>Sem medida de diâmetro nem de espessura da casca — o artigo não as dá.</strong></p>
+<h3>Limitações</h3>
+<ul><li><strong>É história, não ensaio.</strong> O artigo não mede capacidade portante, flecha, flambagem nem desempenho</li></ul>
+<p>térmico do protótipo. Descreve origem, patenteamento e difusão comercial.</p>
+<ul><li><strong>A data exata do protótipo varia entre as fontes.</strong> Este artigo diz <strong>1922/23</strong>; a tradição em inglês</li></ul>
+<p>alterna entre 1922 (estrutura), agosto de <strong>1924</strong> (primeira exibição pública no telhado) e <strong>1926</strong> (planetário definitivo de Jena). <strong>A ficha não fixa uma data única</strong> — registra que as fontes divergem e por quê: são marcos distintos (estrutura erguida, exibição pública, edifício definitivo).</p>
+<ul><li><strong>"Miracle of Jena" e "Wonder of Jena"</strong> são o mesmo objeto com traduções diferentes, não dois objetos.</li><li><strong>Não cobre a atribuição "Fuller inventou a cúpula geodésica"</strong> — o artigo trata do sistema Z-D e da</li></ul>
+<p>disseminação dele, não da prioridade de Fuller. A prioridade de Jena sobre Fuller é afirmação de outra literatura; esta fonte, sozinha, não a sustenta.</p>
+<h3>O que esta ficha corrige no corpus</h3>
+<p>O artigo proposto cita <strong>Bauersfeld / Jena oito vezes</strong> e <strong>não havia ficha</strong>. Esta ficha fecha a lacuna com fonte acadêmica revisada por congresso — <strong>não</strong> com a tradição oral de que "a primeira cúpula geodésica foi de Fuller em 1954".</p>
+<p><strong>A consequência é de teor, não de citação:</strong> se o artigo apresenta a cúpula geodésica como invenção de Fuller e trata Jena como antecedente vago, <strong>ele inverte a linhagem</strong> — o sistema de rede icosaédrica de Jena é anterior em três décadas e é o que a historiografia da construção trata como início da casca fina moderna.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo</td><td>custódia Drive <code>00_CUSTODIA_R4/cupulas-geodesicas-aquisicao-20261130/MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf</code></td></tr><tr><td>bytes</td><td>4.101.635</td></tr><tr><td>sha256</td><td><code>727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1</code></td></tr><tr><td>páginas</td><td>8</td></tr><tr><td>texto extraído</td><td><code>sha256 8fc38b53eac89f0b…</code>, 25.137 chars, extração própria de 2026-11-30</td></tr><tr><td>acesso</td><td>aberto, <code>bautechnikgeschichte.org</code></td></tr></tbody></table></div>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Análise semântica por unidade: PENDENTE.</strong> A ficha tem página por afirmação (é o mínimo que a</li></ul>
+<p>leitura permite), mas ainda não tem <code>papel_semantico</code> / <code>modalidade</code> / <code>valor_tipado</code> por unidade.</p>
+<ul><li><strong>Fonte nova, não herdada:</strong> não substitui nenhuma ficha do pacote <code>DOM-HAB-R1</code>, porque não havia ficha</li></ul>
+<p>de Jena no pacote.</p></div></div></article><article class="ficha" id="fmncwango-allopi-2019-expanded-polystyrene-dw">
+<div class="cab"><h3 style="margin:0">8. A Laboratory Investigation and an Appraisal of the Viability of Expanded Polystyrene Dwellings</h3>
+<div class="meta">FICHA_A07_Mncwango_2019_EPS · ficha-cientifica ·
+Bonke Mncwango; Dhiren Allopi 2019 · 5 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md · sha256 843662d999b7272e…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 3</span> <span class="selo REVISAR">REVISAR 2</span></div></div>
+<div class="corpo"><h4>5 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A07-U01</span><span>·</span><span>p. 3</span><span>·</span>
+<span>MODELO_EXPOSTO</span></div>
+<div class="orig"><span class="rot">No original — p. 3</span><q>The dimensions of the model are 1200 mm diameter × 600 mm carved dome of 15 kg/m3 density. The shape of the dome was carved through a hot wiring process. The EPS dome house model was placed and exposed to the elements from the 1st of February 2018 to the 30th of April 2018 (three months).</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>os autores</dd>
+<dt>verbo</dt><dd>foi colocado e exposto</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[1200, 600, 15, 3] mm; kg/m3; meses</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>E UM MODELO DE 1,2 m de diametro, nao uma habitacao. Exposicao de 3 meses ao tempo. Nao houve ensaio de carga sobre o modelo.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo REVISAR">REVISAR</span>
+<span>A07-U02</span><span>·</span><span>p. 3</span><span>·</span>
+<span>OBSERVACAO_QUALITATIVA</span></div>
+<div class="orig"><span class="rot">No original — p. 3</span><q>The highest recorded temperature during the 3-month observation was 36° on the 2nd of February 2018. Highest rainfall day was the 16th of March 2018 at 28 mm. Highest wind speeds were experienced on the 2nd of February 2018 at 39 km/h. Observations made on the model on the 3rd of February 2018 indicate that the high temperature from the previous day did not alter the structural composure of the model in any way.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>observacoes no modelo</dd>
+<dt>verbo</dt><dd>indicam</dd>
+<dt>modalidade</dt><dd>OBSERVACAO_SEM_INSTRUMENTACAO</dd>
+<dt>valor</dt><dd>[36, 28, 39] graus C; mm; km/h</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>MEDIA</dd>
+
+<dt>nota</dt><dd>'NAO ALTEROU A COMPOSTURA ESTRUTURAL' E JULGAMENTO VISUAL, sem instrumentacao e sem criterio de falha declarado. 36 C e 39 km/h NAO SAO evento extremo - e por isso que esta observacao nao sustenta nada sobre resiliencia.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A07-U03</span><span>·</span><span>p. 10</span><span>·</span>
+<span>RESULTADO_EXPERIMENTAL_INVERSO</span></div>
+<div class="orig"><span class="rot">No original — p. 10</span><q>Density of 30 ... Average degradation value = 345.71°C ... As the density of EPS increases, the maximum degradation temperature decreases, this is contrary to what would naturally be expected.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>temperatura de degradacao</dd>
+<dt>verbo</dt><dd>diminui quando a densidade aumenta</dd>
+<dt>modalidade</dt><dd>RESULTADO_MEDIDO</dd>
+<dt>valor</dt><dd>{"15kgm3": 384.14, "20kgm3": 350.39, "30kgm3": 345.71} graus Celsius</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ACHADO CONTRAINTUITIVO E MEDIDO: MAIS denso degrada em MENOR temperatura (384,14 -&gt; 350,39 -&gt; 345,71 C). Os autores dizem que isso contraria o esperado. E o dado de fogo mais concreto do corpus - e ele e DESFAVORAVEL ao EPS denso.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo REVISAR">REVISAR</span>
+<span>A07-U04</span><span>·</span><span>p. 13</span><span>·</span>
+<span>RESULTADO_MECANICO</span></div>
+<div class="orig"><span class="rot">No original — p. 13</span><q>The difference from the lowest modulus of 30 kg/m3 to the lowest modulus of 20 kg/m3 is 15.81683 MPa. The difference between the lowest modulus of 20 kg/m3 to 15 kg/m3 is 2.95991 MPa. ... The average value of the modulus of rupture for the lowest density of EPS considered during the above tests is 1.74659 MPa.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>modulo de ruptura</dd>
+<dt>verbo</dt><dd>e</dd>
+<dt>modalidade</dt><dd>RESULTADO_MEDIDO</dd>
+<dt>valor</dt><dd>[15.81683, 2.95991, 1.74659] MPa</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>MEDIA</dd>
+
+<dt>nota</dt><dd>Os autores misturam DIFERENCA entre densidades com VALOR ABSOLUTO de modulo de ruptura: 15,8 MPa e 2,96 MPa sao DIFERENCAS, e 1,74659 MPa e o modulo da menor densidade. A ficha NAO pode citar 15,8 MPa como resistencia do EPS - e a diferenca entre duas resistencias.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A07-U05</span><span>·</span><span>p. 13</span><span>·</span>
+<span>CONCLUSAO_DOS_AUTORES</span></div>
+<div class="orig"><span class="rot">No original — p. 13</span><q>from the observation of the live model it can be seen that the individual manufacture of similar EPS dome houses as those constructed by commercial suppliers is possible through a hot wire method. However, from laboratory test results of EPS in its standard form, it is strongly recommend[ed]</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>os autores</dd>
+<dt>verbo</dt><dd>pode ser visto / e recomendado</dd>
+<dt>modalidade</dt><dd>CONCLUSAO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>["possivel pelo metodo do fio quente", "recomenda reforco"] qualitativo</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A CONCLUSAO DELES E RESTRITIVA: fabricar o domo de EPS pelo fio quente e possivel, MAS o EPS na forma padrao precisa de reforco/recobrimento. Nao e endosso do EPS cru como parede.</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>A Laboratory Investigation and an Appraisal of the Viability of Expanded Polystyrene Dwellings</h2>
+<p><strong>Bonke Mncwango; Dhiren Allopi</strong> (2019) · International Journal of Computational Methods and Experimental Measurements 7(3):212-225 · identificador <code>10.2495/CMEM-V7-N3-212-225</code></p>
+<h3>Escopo da ficha</h3>
+<p>Investigação laboratorial e avaliação de viabilidade de habitações em poliestireno expandido (EPS).</p>
+<h3>Evidência principal</h3>
+<p>Ensaios laboratoriais sobre o sistema EPS para habitação, com avaliação de viabilidade construtiva.</p>
+<h3>Limitações</h3>
+<p>EPS não é cúpula geodésica nem bambu. Entra como evidência de sistema habitacional leve/emergencial, não como evidência do sistema de cúpula.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf</code></td></tr><tr><td>bytes</td><td>3,626,507</td></tr><tr><td>sha256</td><td><code>a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A07.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A07.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article><article class="ficha" id="fpark-et-al-2022-wind-pressure-spherical-dome">
+<div class="cab"><h3 style="margin:0">9. Wind Pressure Characteristics Based on the Rise–Span Ratio of Spherical Domes with Openings on the Roof</h3>
+<div class="meta">FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes · ficha-cientifica ·
+Min Jae Park; Sung Won Yoon; Yong Chul Kim; Dong Jin Cheon 2022 · 12 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/park-et-al-2022-wind-pressure-spherical-domes.md · sha256 ff49162335802ebd…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 11</span> <span class="selo FAIL">FAIL 1</span></div></div>
+<div class="corpo"><h4>12 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U01</span><span>·</span><span>p. 2</span><span>·</span>
+<span>DADO_DO_MODELO</span></div>
+<div class="orig"><span class="rot">No original — p. 2</span><q>As shown in Figure 1a, the model used in the experiment simulated a spherical dome with an opening. Figure 1b shows a section of the model, where f, H, and D denote the rise in the dome roof, wall height, and span length, respectively. In this study, a length scale of 1/150 was used.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>modelo de ensaio (os autores)</dd>
+<dt>verbo</dt><dd>foram (definidos)</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>["f=rise", "H=wall height", "D=span", "1/150"] m; escala</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>CORRIGIDO em 30/11: eu havia transcrito 'H = 0.04 m' quando a fonte diz '0.04-0.2 m'. H e FAIXA — e a faixa e o que gera os H/D 0,1 a 0,5 (ver U02).</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U02</span><span>·</span><span>p. 3</span><span>·</span>
+<span>DADO_DO_MODELO_ESCALA_REAL</span></div>
+<div class="orig"><span class="rot">No original — p. 3</span><q>Table 2. Model dimensions. f (in Full Scale, m) H (in Full Scale, m) D (in Full Scale, m) f/D H/D 0.02 (3) 0.04 (6) 0.4 (60) 0.05 0.1 0.08 (12) 0.2 0.12 (18) 0.3 0.16 (24) 0.4 0.2 (30) 0.5</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>autores (tabela)</dd>
+<dt>verbo</dt><dd>(tabelado)</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[[0.02, 3, 0.04, 6, 0.4, 60, 0.05, 0.1], [null, 12, null, null, null, null, null, 0.2], [null, 18, null, null, null, null, null, 0.3], [null, 24, null, null, null, null, null, 0.4], [null, 30, null, null, null, null, null, 0.5]] m (modelo e escala real 1/150); ratios adimensionais</dd>
+<dt>denominador</dt><dd>D</dd>
+<dt>confiança</dt><dd>MEDIA</dd>
+
+<dt>nota</dt><dd>CORRIGIDO em 30/11 — eu havia dito que a tabela 'deixava D sem conversao'. Errado: a tabela traz 0.4 (60), isto e, D=0,4 m no modelo e 60 m em escala real. A escala 1/150 e coerente (0,4 x 150 = 60). O que a tabela da e a SERIE: f fixo em 0,02 m e H variando de 0,04 a 0,20 m, produzindo H/D de 0,1 a 0,5 com f/D=0,05 constante.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U03</span><span>·</span><span>p. 2</span><span>·</span>
+<span>JUSTIFICATIVA_DO_RECORTE</span></div>
+<div class="orig"><span class="rot">No original — p. 2</span><q>According to Lee [14] and Ishii [15], the f/D values of constructed open or retractable dome roofs range from 0 to 0.2. Meanwhile, in previous studies on dome roofs with openings, the value of f/D was proposed to be 0.1. Therefore, in this study, the external, internal, and net pressure characteristics of open-dome roofs with low span-rise ratios (f/D = 0.05) and openings were analyzed.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>autores</dd>
+<dt>verbo</dt><dd>foram analisadas</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES_COM_ATRIBUICAO</dd>
+<dt>valor</dt><dd>[0, 0.2, 0.1, 0.05] adimensional</dd>
+<dt>denominador</dt><dd>D</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U04</span><span>·</span><span>p. 11</span><span>·</span>
+<span>RESULTADO_COM_MECANISMO</span></div>
+<div class="orig"><span class="rot">No original — p. 11</span><q>In the windward region, the absolute value increased in both cases, and the absolute value was larger when f/D = 0.05. This occurred because as f/D decreased, the reattachment distance increased, and a relatively large vortex was formed [13].</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>valor absoluto de Cpe,mean</dd>
+<dt>verbo</dt><dd>aumentou / foi maior</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>— adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U05</span><span>·</span><span>p. 11</span><span>·</span>
+<span>RESULTADO_NAO_SIGNIFICANTE</span></div>
+<div class="orig"><span class="rot">No original — p. 11</span><q>Figure 14c,d shows the internal mean pressure coefficients. The absolute value for f/D = 0.05 was slightly smaller than that for f/D = 0.1, although the difference was insi</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>|Cpi,mean|</dd>
+<dt>verbo</dt><dd>foi ligeiramente menor</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES_MITIGADO</dd>
+<dt>valor</dt><dd>— adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A extracao termina em 'insi' porque o artigo quebra a palavra entre colunas. A continuacao ('...insignificant') esta na coluna seguinte do PDF e nao no fluxo de texto. Registrado como transcricao literal truncada — NAO completada por inferencia.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U06</span><span>·</span><span>p. 12</span><span>·</span>
+<span>METODO_ESTATISTICO</span></div>
+<div class="orig"><span class="rot">No original — p. 12</span><q>In the figures, the markers indicate the value for each of the 10 samples, and the dotted line indicates the mean of the 10 sample values for each f/D.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>autores</dd>
+<dt>verbo</dt><dd>indicam</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[10] amostras</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>n=10 e o TAMANHO DE AMOSTRA — e o que permite dizer que 'media de 10 amostras' nao sustenta intervalo de confianca estreito. A ficha herdada nao registrava n.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U07</span><span>·</span><span>p. 12</span><span>·</span>
+<span>RESULTADO_DE_INVARIANCIA</span></div>
+<div class="orig"><span class="rot">No original — p. 12</span><q>The absolute values for each case were similar regardless of the H/D and turbulence intensity changes.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>valores absolutos de Cpe,min e Cpi,min</dd>
+<dt>verbo</dt><dd>foram similares</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>— adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U08</span><span>·</span><span>p. 12</span><span>·</span>
+<span>RESULTADO_COM_CONTRASTE_EXTERNO_INTERNO</span></div>
+<div class="orig"><span class="rot">No original — p. 12</span><q>As shown in Figure 16a, the absolute value of f/D = 0.1 for the external tap was greater than that for f/D = 0.05; however, the absolute value of the roof’s internal pressure tap was similar for both cases. This is because the roof had a different shape.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>|Cpe,min| (externo) x |Cpi,min| (interno)</dd>
+<dt>verbo</dt><dd>foi maior / foi similar</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>— adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ESTA UNIDADE MUDA A AFIRMACAO POSSIVEL: o efeito de f/D aparece no EXTERNO e nao aparece no INTERNO. Uma ficha que diga 'f/D afeta a pressao de pico' sem essa distincao afirma mais do que a fonte. Transcricao usa o apostrofo curvo do PDF (roof’s), nao o reto.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U09</span><span>·</span><span>p. 13</span><span>·</span>
+<span>DEFINICAO_OPERACIONAL</span></div>
+<div class="orig"><span class="rot">No original — p. 13</span><q>The positive peak net pressure coefficient was defined as the mean of the maximum values of Cpe and Cpi measured in the ten samples. However, a negative pressure value was observed in some regions. These regions were dominated by the separation and boundary layer effects formed on the dome surface, resulting in no positive pressure.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>coeficiente de pico positivo liquido</dd>
+<dt>verbo</dt><dd>foi definido (como media dos maximos de Cpe e Cpi em 10 amostras)</dd>
+<dt>modalidade</dt><dd>DEFINITORIO</dd>
+<dt>valor</dt><dd>— adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>DEFINICAO OPERACIONAL e o tipo de unidade que a regua cobra: sem ela nao se sabe o que 'pico positivo liquido' significa neste artigo.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo FAIL">FAIL</span>
+<span>A03-S1-U10</span><span>·</span><span>p. 14</span><span>·</span>
+<span>RESULTADO_COM_VALOR_TIPADO</span></div>
+<div class="orig"><span class="rot">No original — p. 14</span><q>In the case of f/D = 0.1, the normalized diameters ranging from 0.85 to 1 were influenced by the positive pressure. In the case of f/D = 0.5, the whole surface of the roof was influenced by the positive pressure.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>regiao do telhado sob pressao positiva</dd>
+<dt>verbo</dt><dd>foi influenciada</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>[0.85, 1] diametro normalizado (0=barlavento, 1=sotavento)</dd>
+<dt>denominador</dt><dd>diametro</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+<dt>motivo</dt><dd>O ARTIGO ESCREVE f/D = 0.5 NO SEGUNDO CASO, Mas O ESTUDO INTEIRO COMPARA f/D = 0.1 E f/D = 0.05. f/D = 0.5 nao existe no desenho experimental (a Tabela 2 e a Introducao dao 0.05; os domos construidos vao ate 0.2). E ERRO DO ARTIGO — provavelmente f/D=0.05. A unidade NAO PODE ser usada e a ficha NAO DEVE citar 'f/D=0,5'.</dd>
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U11</span><span>·</span><span>p. 14</span><span>·</span>
+<span>RESULTADO</span></div>
+<div class="orig"><span class="rot">No original — p. 14</span><q>In Figure 18a, the absolute value of the windward region for f/D = 0.1 was more affected by the positive pressure than for f/D = 0.05.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>|Cpn,mean| na regiao de barlavento</dd>
+<dt>verbo</dt><dd>foi mais afetado</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>— adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A03-S1-U12</span><span>·</span><span>p. 15</span><span>·</span>
+<span>RESULTADO_COM_DIRECAO</span></div>
+<div class="orig"><span class="rot">No original — p. 15</span><q>Compared with the case of f/D = 0.05, the absolute value was larger in the windward region and smaller in the leeward region for f/D = 0.1.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>|Cpn,max|</dd>
+<dt>verbo</dt><dd>foi maior / foi menor</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_AUTORES</dd>
+<dt>valor</dt><dd>— adimensional</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Wind Pressure Characteristics Based on the Rise–Span Ratio of Spherical Domes with Openings on the Roof</h2>
+<p><strong>Min Jae Park; Sung Won Yoon; Yong Chul Kim; Dong Jin Cheon</strong> (2022) · Buildings 12(5):576 · identificador <code>10.3390/buildings12050576</code></p>
+<h3>Escopo da ficha</h3>
+<p>Ensaio em túnel de vento de cúpula esférica com abertura central de 50% no topo, medindo pressão externa, interna e líquida em 56 tomadas e 7 direções de vento.</p>
+<h3>Evidência principal</h3>
+<p>56 tomadas de pressão, 7 direções, topografia urbana alfa=0,21, escala 1/150, f/D 0,05 e H/D 0,1-0,5. Coeficientes de pressão medidos, não simulados.</p>
+<p><strong>Coeficientes que a extração herdada não continha (§3.4 do artigo, perda de 41 % medida):</strong></p>
+<ul><li><strong>coeficiente de pressão líquida de pico negativo</strong> (<code>Cpn,min</code>) e <strong>de pico positivo</strong> (<code>Cpn,max</code>),</li></ul>
+<p>ambos medidos — não só os coeficientes médios</p>
+<ul><li>o pico líquido é <strong>menor em módulo</strong> que o pico <strong>externo</strong> correspondente; a tendência de variação se</li></ul>
+<p>mantém, o valor absoluto cai</p>
+<ul><li>na radius normalizada 0,5 da linha L7, <code>Cpn,min</code> e <code>Cpn,max</code> têm <strong>valor absoluto 1,2</strong> — a região onde</li></ul>
+<p>o fluxo desviado suprime a pressão positiva externa, e é o <strong>líquido</strong> que cresce por interação entre pressão externa e interna</p>
+<ul><li><strong>o f/D = 0,05 deste estudo é um ponto dentro de uma série</strong>: o artigo compara com Cheon et al. [13]</li></ul>
+<p>para <strong>f/D = 0,1</strong>, com todas as outras condições iguais. Isolar f/D = 0,05 é ler metade do desenho.</p>
+<h3>Limitações</h3>
+<p>Cúpula ABERTA com abertura no topo — não é a hemisférica fechada. Escala de túnel não reproduz cúpula real em terreno complexo. Não cobre vento de tempestade com detritos.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf</code></td></tr><tr><td>bytes</td><td>9,760,777</td></tr><tr><td>sha256</td><td><code>cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A03-S1.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A03-S1.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article><article class="ficha" id="fsouth-1979-building-structure-method">
+<div class="cab"><h3 style="margin:0">10. Building Structure and Method of Making Same</h3>
+<div class="meta">FICHA_A02_South_US4155967A · documento-de-patente ·
+David B. South; Barry South 1979 · 7 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/south-1979-building-structure-method.md · sha256 3b1fc0fca1e4c83d…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 7</span></div></div>
+<div class="corpo"><h4>7 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A02-U01</span><span>·</span><span>p. 3</span><span>·</span>
+<span>DEFINICAO_DO_INVENTO</span></div>
+<div class="orig"><span class="rot">No original — p. 3</span><q>The present invention relates generally to building structures, and more particularly to what is generally termed a monolithic building structure and method for making the same which employs an inflatable form to which is applied, when inflated, interior layers of insulation foam and cementitious material</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>a invencao</dd>
+<dt>verbo</dt><dd>refere-se</dd>
+<dt>modalidade</dt><dd>DEFINITORIO</dd>
+<dt>valor</dt><dd>["forma inflavel + camadas interiores de espuma de isolamento + material cimenticio"] descricao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A ORDEM DAS CAMADAS E DECLARADA E E O QUE DEFINE O SISTEMA: forma inflavel POR FORA, espuma POR DENTRO, cimenticio POR DENTRO da espuma. Inverter isso descreve outro sistema.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A02-U02</span><span>·</span><span>p. 3</span><span>·</span>
+<span>ESTADO_DA_TECNICA_DECLARADO</span></div>
+<div class="orig"><span class="rot">No original — p. 3</span><q>Building structures made by in?ating an in?atable form and applying one or more layers of an insulating foam material interiorly of the in?atable form followed by an interior coating of a cementitious material applied to the foam layer are generally known.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>estruturas feitas por forma inflavel + espuma + cimenticio</dd>
+<dt>verbo</dt><dd>sao geralmente conhecidas</dd>
+<dt>modalidade</dt><dd>ADMISSAO_DE_ANTERIORIDADE</dd>
+<dt>valor</dt><dd>["conhecida"] declaracao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ACHADO QUE MUDA O TEOR: South ADMITE que o sistema forma inflavel + espuma + cimenticio JA ERA CONHECIDO. A novidade reivindicada sao os hangares e o controle de pressao, NAO o metodo geral. Quem atribuir a South a invencao do domo monolítico como sistema esta indo alem do que a patente reivindica. O '?' e o ligadura 'fl' que o extrator nao resolveu (inflating/inflatable). Preservado literalmente.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A02-U03</span><span>·</span><span>p. 5</span><span>·</span>
+<span>DIMENSAO_DE_COMPONENTE</span></div>
+<div class="orig"><span class="rot">No original — p. 5</span><q>each hanger member 52 includes a planar base plate portion 54 which, in the illustrated embodiment, comprises a two inch square plate. The base plate 54 is preferably made of a suitable strength metallic sheet material such as galvanized steel sheet</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>placa de base do hangar</dd>
+<dt>verbo</dt><dd>compreende</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_INVENTORES</dd>
+<dt>valor</dt><dd>[2] polegadas quadradas</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A02-U04</span><span>·</span><span>p. 6</span><span>·</span>
+<span>PARAMETRO_DE_PROCESSO</span></div>
+<div class="orig"><span class="rot">No original — p. 6</span><q>As the cementitious layer 18 is built-up by successive layers, the air pressure from the blower assembly 38 is gradually increased to, for example, approximately 3-4 inches water static pressure depending upon the thickness and density of cementitious material layer selected, to compensate for the added weight of the concrete layer and maintain a substantially constant uplift force on the form 14.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>pressao de ar do soprador</dd>
+<dt>verbo</dt><dd>e aumentada gradualmente</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_INVENTORES</dd>
+<dt>valor</dt><dd>[3, 4] polegadas de coluna de agua</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>3-4 in H2O e declarado como EXEMPLO ('for example') - nao e limite normativo.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A02-U05</span><span>·</span><span>p. 6</span><span>·</span>
+<span>CRITERIO_DE_PROCESSO</span></div>
+<div class="orig"><span class="rot">No original — p. 6</span><q>It may not be necessary to increase the air pressure internally of the shell structure after the first two layers of concrete are applied due to the fact that the built-up concrete layer reaches a point at which it can carry its own weight.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>a camada de concreto acumulada</dd>
+<dt>verbo</dt><dd>alcanca um ponto em que pode suportar o proprio peso</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DOS_INVENTORES_MITIGADO</dd>
+<dt>valor</dt><dd>[2] camadas</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>MEDIA</dd>
+
+<dt>nota</dt><dd>'Pode nao ser necessario' - modalidade fraca, e o numero 2 e do exemplo descrito.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A02-U06</span><span>·</span><span>p. 7</span><span>·</span>
+<span>ESPESSURAS_REIVINDICADAS</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>10. The method of claim 1 wherein said first layer of insulation foam material comprises polyurethane foam applied at a thickness of approximately one-half inch. 11. The method of claim 10 wherein second layer of foam is applied to establish a composite built-up layer of foam of approximately 4 inches. 12. The method of claim 11 wherein said cementitious layers are applied to establish a final cementitious composite layer thickness of approximately 2 inches.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>as camadas (reivindicacoes)</dd>
+<dt>verbo</dt><dd>compreende / e aplicada</dd>
+<dt>modalidade</dt><dd>REIVINDICACAO</dd>
+<dt>valor</dt><dd>[0.5, 4, 2] polegadas</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ESTE E O NUMERO QUE A FICHA PRECISA TER: 1/2 polegada de PU, 4 polegadas de espuma composta, 2 polegadas de cimenticio - e sao valores REIVINDICADOS com 'approximately', nao medidos.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A02-U07</span><span>·</span><span>p. 7</span><span>·</span>
+<span>REIVINDICACAO_PRINCIPAL_DO_METODO</span></div>
+<div class="orig"><span class="rot">No original — p. 7</span><q>13. The method of claim 1 including the steps of gradually increasing the air pressure beneath said foam sufficiently to maintain a substantially constant uplift force on said form as said cementitious layers are applied.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>o metodo</dd>
+<dt>verbo</dt><dd>inclui</dd>
+<dt>modalidade</dt><dd>REIVINDICACAO</dd>
+<dt>valor</dt><dd>["uplift constante"] criterio</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A NOVIDADE QUE ELE REALMENTE RECLAMA e o controle de pressao para uplift constante - nao o metodo de camadas, que ele proprio admite conhecido (U02).</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Building Structure and Method of Making Same</h2>
+<p><strong>David B. South; Barry South</strong> (1979) · United States Patent 4,155,967 · identificador <code>US4155967A</code></p>
+<h3>Escopo da ficha</h3>
+<p>Patente de 1979 do método Monolithic Dome: membrana inflável coberta por poliuretano e concreto projetado, formando casca monolítica.</p>
+<h3>Evidência principal</h3>
+<p>A patente descreve o método construtivo: membrana, camada de PU, armadura e concreto projetado. É documento primário de patente.</p>
+<h3>Limitações</h3>
+<p>Descreve método; não relata ensaio de desempenho nem avaliação de falha. Não é evidência de comportamento sob fogo, vento extremo ou sismo.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A02_US4155967A_South_Building_structure.pdf</code></td></tr><tr><td>bytes</td><td>887,099</td></tr><tr><td>sha256</td><td><code>b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A02.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A02.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article><article class="ficha" id="fvelasco-vega-2023-thin-shell-concrete-dome">
+<div class="cab"><h3 style="margin:0">11. Thermal Performance of Thin-Shell Concrete Dome Structures</h3>
+<div class="meta">FICHA_A06-S1_Velasco_Vega_2023_Thesis · ficha-academica ·
+Daira Sofia Velasco Vega 2023 · 5 unidades · em-revisao-documental</div>
+<div class="meta">arquivo: docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md · sha256 edf5e3797d6c76a5…</div>
+<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap"><span class="selo PASS">PASS 5</span></div></div>
+<div class="corpo"><h4>5 afirmações conferidas contra a fonte</h4><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A06-U01</span><span>·</span><span>p. 21–22 (atravessa a quebra de página)</span><span>·</span>
+<span>DESCRICAO_CONSTRUTIVA</span></div>
+<div class="orig"><span class="rot">No original — p. 21–22 (atravessa a quebra de página)</span><q>The home was constructed by inflating a thin polyurethane membrane to create the building envelope. Afterwards, a layer of insulation about 76 mm (3 in) thick was sprayed on the interior of the membrane followed by a 76 mm (3 in) layer of sprayable concrete.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>a casa</dd>
+<dt>verbo</dt><dd>foi construida</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DA_AUTORA</dd>
+<dt>valor</dt><dd>[76, 3] mm; polegadas</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A FRASE ATRAVESSA A QUEBRA DE PAGINA 21/22 - 'thick was sprayed on the interior' abre a p.22. Unidade com dois spans. E o tipo de coisa que so aparece quando se ancora por pagina: quem ler so a p.21 acha que a descricao termina em 'insulation about 76 mm (3 in)' e perde a segunda camada.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A06-U02</span><span>·</span><span>p. 27</span><span>·</span>
+<span>DADO_DE_MATERIAL_ADOTADO</span></div>
+<div class="orig"><span class="rot">No original — p. 27</span><q>Table 1: Material Properties for Concrete Dome Structure Thickness Thickness Density Thermal Conductivity Specific Heat Emissivity Material (in) (m) (kg·m−3) (W· m−1·◦K−1) (J·kg−1 · ◦K−1) (unitless) Concrete 3 0.0762 2215 2.711 1000 [29] - Insulation (SPF) 3 0.0762 38.4 [30] 0.022 [30] 2100 [31]</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>as camadas do modelo</dd>
+<dt>verbo</dt><dd>(tabelado)</dd>
+<dt>modalidade</dt><dd>ADOTADO_NO_MODELO</dd>
+<dt>valor</dt><dd>[2215, 2.711, 1000, 38.4, 0.022, 2100] kg/m3; W/mK; J/kgK</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>Densidade do concreto 2215 kg/m3 e condutividade 2,711 W/mK - sao valores de REFERENCIA adotados (citados [29][30][31]), nao medidos pela autora.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A06-U03</span><span>·</span><span>p. 32</span><span>·</span>
+<span>METODO_DE_ANALISE</span></div>
+<div class="orig"><span class="rot">No original — p. 32</span><q>For this research, one-dimensional transient thermal analysis was performed using a custom Python script. The finite difference method was used to approximate the solution using a finite dimensional function space that could be analyzed and interpreted. An implicit backward Euler scheme was used to discretize</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>a autora</dd>
+<dt>verbo</dt><dd>foi realizada</dd>
+<dt>modalidade</dt><dd>ASSERTIVO_DA_AUTORA</dd>
+<dt>valor</dt><dd>["1D", "diferencas finitas", "Euler implicito"] metodo</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>ANALISE 1D, apesar de a cupula ser 3D - e a propria autora reconhece isso em A06-U05. Toda conclusao da tese carrega essa aproximacao.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A06-U04</span><span>·</span><span>p. 34</span><span>·</span>
+<span>RESULTADO_PRINCIPAL_TABELADO</span></div>
+<div class="orig"><span class="rot">No original — p. 34</span><q>Table 3: Lag Time, Decrement Factor, Average Heat Flux at the Interior Wall, and Average Absolute Heat Flux at the Same Wall for Varying Wall Thickness (L) and for the Wooden Studs (TW) and Insulated Space between the Studs (TI).</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>atraso termico e fator de decremento</dd>
+<dt>verbo</dt><dd>(tabelado)</dd>
+<dt>modalidade</dt><dd>RESULTADO_DO_MODELO</dd>
+<dt>valor</dt><dd>{"0in": {"lag_hr": 2.05, "DF": 0.00196}, "36in": {"lag_hr": 22.3, "DF": 2e-05}, "madeira_estrutura_TW": {"lag_hr": 6.61, "DF": 0.10082}, "madeira_isolada_TI": {"lag_hr": 1.21, "DF": 0.03763}} horas; adimensional; W/m2K</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>O NUMERO QUE SUSTENTA A TESE: o fator de decremento do concreto vai de 0,00196 (0 pol) a 0,00002 (36 pol), enquanto a ESTRUTURA DE MADEIRA tem 0,10082 - cinquenta vezes maior. O atraso do concreto com 36 pol e 22,3 h contra 6,61 h da madeira estrutural. E resultado de MODELO 1D.</dd>
+</dl></div></div><div class="un">
+<div class="topo"><span class="selo PASS">PASS</span>
+<span>A06-U05</span><span>·</span><span>p. 40</span><span>·</span>
+<span>LIMITACAO_DECLARADA</span></div>
+<div class="orig"><span class="rot">No original — p. 40</span><q>computed in one dimension although, in reality, the heat flow happens in three dimensions. The radiation and emissivity were not measured from the membrane placed on the model—instead the values where found in different research papers.</q></div>
+<div class="depois"><span class="rot">Na ficha / decisão</span>
+<dl class="kv">
+<dt>sujeito</dt><dd>a autora</dd>
+<dt>verbo</dt><dd>(reconhece)</dd>
+<dt>modalidade</dt><dd>RESSALVA_DA_AUTORA</dd>
+<dt>valor</dt><dd>["1D"] limitacao</dd>
+<dt>denominador</dt><dd>—</dd>
+<dt>confiança</dt><dd>ALTA</dd>
+
+<dt>nota</dt><dd>A AUTORA DECLARA QUE EMISSIVIDADE E RADIACAO NAO FORAM MEDIDAS - vieram de literatura. Isso e o limite do resultado, escrito pela propria fonte.</dd>
+</dl></div></div><h4>Texto da ficha</h4><div class="ficha-texto"><h2>Thermal Performance of Thin-Shell Concrete Dome Structures</h2>
+<p><strong>Daira Sofia Velasco Vega</strong> (2023) · BYU Honors Thesis 316 · identificador <code>BYU Honors Thesis 316</code></p>
+<h3>Escopo da ficha</h3>
+<p>Tese de graduação sobre desempenho térmico de cascas finas de concreto em forma de domo.</p>
+<h3>Evidência principal</h3>
+<p>Estudo de caso de casca fina de concreto; mede/modela comportamento térmico da envoltória em forma de domo.</p>
+<h3>Limitações</h3>
+<p>Tese de graduação, sem revisão por pares. Amostra única de tipologia. NÃO TEM FICHA PUBLICADA em gaveta alguma — esta é a única ficha que a gaveta de cúpulas escreve do zero.</p>
+<h3>Fonte</h3>
+<div class='tab'><table><thead><tr><th>item</th><th>valor</th></tr></thead><tbody><tr><td>arquivo no pacote histórico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/03_originais/A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf</code></td></tr><tr><td>bytes</td><td>41,617,191</td></tr><tr><td>sha256</td><td><code>b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6</code></td></tr><tr><td>texto canônico</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/04_canonical/A06-S1.canonical.txt</code></td></tr><tr><td>extração</td><td><code>_privado/fontes-documentais/DOM-HAB-R1/05_md/A06-S1.original.md</code></td></tr></tbody></table></div>
+<p><strong>A leitura foi feita sobre esta cópia, com este <code>sha256</code>.</strong> O pacote <code>DOM-HAB-R1</code> é histórico: esta ficha <strong>cita</strong> a fonte e <strong>não</strong> copia o binário.</p>
+<h3>Declaração de estado</h3>
+<ul><li><strong>Não homologada.</strong> <code>estado_documental: em-revisao-documental</code>.</li><li><strong>Não substitui</strong> a ficha herdada em <code>09_fichas/</code>, que segue intacta no pacote original.</li><li><strong>Proveniência:</strong> a fonte é de terceiro e o binário <strong>não acompanha o repositório</strong> (<code>_privado/</code> é</li></ul>
+<p>ignorada). Quem clona vê esta ficha e <strong>não vê o PDF</strong>: a verificação do <code>sha256</code> é <code>NÃO MEDIDO</code> fora da base local.</p></div></div></article></section><section id="minke"><h2><span class="badge">5</span>Minke — fora desta homologação</h2>
+<div class="rev"><strong>Não se homologa aqui.</strong> A obra <em>Building with Bamboo</em>, de Gernot Minke,
+está em <strong>fase curatorial na frente bambu-estrutural</strong>. O soberano determinou aguardar o
+caminho da ficha daquela frente, para não haver duplicidade de fonte. A ficha existe nesta gaveta com o
+bloco <em>divergência de registro</em> no topo, e <strong>não se apaga por divergência</strong>.</div>
+<p>Ficha: <code>docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md</code> ·
+sha256 bcc0beee5693c430… · custódia
+<code>cupulas-geodesicas-minke-20261130</code></p></section><section id="limites"><h2><span class="badge">6</span>Limites desta peça</h2>
+<ul>
+<li><strong>Ela mostra a afirmação, não a conclusão.</strong> Concluir que uma fonte sustenta o sistema
+Kawara é trabalho do artigo, não desta peça.</li>
+<li><strong>O literal é a extração do PDF, com as marcas dela</strong> — hifenização de fim de linha,
+ligaduras que o extrator não resolveu, páginas digitalizadas letra a letra. Preservado de propósito:
+normalizar esconderia que aquela página veio de outro processo.</li>
+<li><strong>Três unidades estão em REVISAR e uma em FAIL</strong> e aparecem como estão. O FAIL é um erro
+do próprio artigo — a fonte escreve f/D = 0,5 onde o estudo inteiro é 0,05.</li>
+<li><strong>Os números desta peça são contados do disco</strong>, não digitados à mão.</li>
+</ul>
+<h3>O que falta depois da homologação</h3>
+<div class="tab"><table><thead><tr><th>etapa</th><th>estado</th></tr></thead><tbody>
+<tr><td>fontes extraídas e custodiadas</td><td>feito</td></tr>
+<tr><td>fichas e unidades por afirmação</td><td>feito — esta peça</td></tr>
+<tr><td><strong>homologação ficha a ficha</strong></td><td><strong>sua decisão</strong></td></tr>
+<tr><td>estado da arte escrito</td><td>depois da homologação</td></tr>
+<tr><td>verificação de mudança de teor do artigo</td><td>depois do estado da arte</td></tr>
+</tbody></table></div></section></main><footer><div class="in">
+<strong>Peça de homologação — não homologa.</strong> Gerada por script a partir de
+<code>docs/analyses/cupulas-geodesicas/</code>. 11 fichas, 71 unidades,
+11 fontes com análise por unidade. Documento offline: nenhuma fonte externa, nenhum script, nenhuma imagem
+remota. Os gráficos são SVG desenhado no próprio arquivo.
+<div style="margin-top:10px;font:11.5px/1.6 ui-monospace,monospace;color:#6b6b6b">
+Gaveta: cupulas-geodesicas · frente CUPULAS-GEODESICAS · curadoria Fabio Takwara ·
+assistência documental por agente de IA, sujeita a revisão humana</div>
+</div></footer></body></html>
