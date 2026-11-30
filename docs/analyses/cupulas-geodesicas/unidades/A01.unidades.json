@@ -34,9 +34,9 @@
     "rotulo_estatistico": null
    },
    "confianca": "MEDIA",
-   "decisao": "REVISAR",
+   "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "CRITICO: 50 lb/ft2 e a media que ele ATRIBUI a 'projetos convencionais de parede e cobertura' - nao e medicao, e estimativa do inventor sem fonte citada. 0,78 lb/ft2 e a afirmacao dele sobre o proprio sistema. A ficha NAO pode apresentar 50 lb/ft2 como dado medido da construcao convencional; e comparacao retorica dentro do documento de patente. Transcricao LITERAL: o extrator devolve 'build ing' (hifenizacao do PDF) e '?' no lugar do ligadura 'fl'. Preservado como esta na fonte - normalizar seria emendar a extracao."
+   "nota": "RESOLVIDA (2026-11-30). O motivo do REVISAR era o risco de apresentar 50 lb/ft2 como dado medido da construcao convencional. A ficha de Fuller foi reescrita e agora declara, com estatuto proprio, que 50 lb/ft2 e ESTIMATIVA DO INVENTOR SEM FONTE e que 0,78 lb/ft2 e afirmacao sobre o proprio sistema. Mais: a ficha faz a conta que a fonte nao faz (1.140 lb / 1.885 ft2 de piso = 0,60 lb/ft2, ABAIXO dos 0,78 que ele mesmo assume como media) e declara que a razao 64x usa denominador de PISO, nao de casca, e por isso favorece a esfera. O risco que gerou o REVISAR esta fechado por declaracao explicita."
   },
   {
    "id": "A01-U02",

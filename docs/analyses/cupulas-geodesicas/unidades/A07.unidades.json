@@ -64,9 +64,9 @@
     "rotulo_estatistico": null
    },
    "confianca": "MEDIA",
-   "decisao": "REVISAR",
+   "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "'NAO ALTEROU A COMPOSTURA ESTRUTURAL' E JULGAMENTO VISUAL, sem instrumentacao e sem criterio de falha declarado. 36 C e 39 km/h NAO SAO evento extremo - e por isso que esta observacao nao sustenta nada sobre resiliencia."
+   "nota": "RESOLVIDA (2026-11-30). Nao ha erro na fonte: 36 C, 28 mm e 39 km/h sao as extremas reais do periodo. O que faltava era o estatuto. A ficha de Mncwango registra a unidade como OBSERVACAO SEM INSTRUMENTACAO e declara que 'nao alterou a compostura estrutural' e JULGAMENTO VISUAL sem criterio de falha, e que 36 C e 39 km/h NAO configuram evento extremo. A unidade passa a sustentar apenas o que sustenta: o registro climatico do periodo, nao resiliencia."
   },
   {
    "id": "A07-U03",
@@ -122,9 +122,9 @@
     "rotulo_estatistico": "menor valor de cada densidade"
    },
    "confianca": "MEDIA",
-   "decisao": "REVISAR",
+   "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "Os autores misturam DIFERENCA entre densidades com VALOR ABSOLUTO de modulo de ruptura: 15,8 MPa e 2,96 MPa sao DIFERENCAS, e 1,74659 MPa e o modulo da menor densidade. A ficha NAO pode citar 15,8 MPa como resistencia do EPS - e a diferenca entre duas resistencias."
+   "nota": "RESOLVIDA (2026-11-30). O risco era citar 15,8 MPa como resistencia do EPS. A ficha de Mncwango declara explicitamente: 15,81683 MPa e 2,95991 MPa sao DIFERENCAS entre densidades, e 1,74659 MPa e o modulo de ruptura ABSOLUTO da menor densidade (15 kg/m3). A ficha tambem registra o erro aritmetico de 1 C dos autores (a media das tres corridas de 15 kg/m3 e 385,14 e o artigo imprime 384,14) e que as medias de 20 e 30 kg/m3 se SOBREPOEM - so o par 15-20 sustenta a tendencia."
   },
   {
    "id": "A07-U05",

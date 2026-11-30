@@ -165,6 +165,33 @@ o valor proposto no barlavento**, e "both the negative and positive peak net pre
 exceeded the AIJ-RLB and proposed values in the leeward region". Ou seja: **aplicar a norma de domo
 fechado a um domo com 50% de abertura central pode subestimar a carga de revestimento.**
 
+#### 3.2.1 O erro do próprio artigo — e por que ele não derruba o achado
+
+O artigo escreve **`f/D = 0.5`** em **três** passagens (pp. 13, 14 e 18), sempre no mesmo parágrafo
+que trata das duas inclinações estudadas. **Esse valor não existe no desenho experimental:** o estudo
+inteiro compara **f/D = 0,05** e **f/D = 0,10** — são **mais de 130 ocorrências** de 0,05 e de 0,10
+contra **três** de 0,5, e a própria conclusão 5 (p. 18) fecha assim:
+
+> "The experimental results when **f/D = 0.05** was compared with the peak net pressure coefficient
+> values proposed in the AIJ-RLB and in previous studies…"
+
+**Conta da curadoria, declarada como conta da curadoria:** a única leitura que preserva a coerência
+interna da frase é **0,05**. Em 0,10 o texto da mesma página diz que **só a faixa de diâmetro
+normalizado 0,85–1** foi influenciada pela pressão positiva — o oposto de "the whole surface". Ou seja:
+**em 0,05 a afirmação "todo o telhado sob pressão positiva" é consistente com o resto do artigo; em 0,10
+ela se contradiz.**
+
+**Portanto o número `0.5` é NÃO RECUPERÁVEL e esta ficha não o cita.** O que a unidade sustenta, e o que
+a ficha usa, são três coisas que o erro não contamina:
+
+1. **Em f/D = 0,05 o telhado inteiro fica sob pressão positiva** por recuperação de pressão (p. 13–14) —
+   resultado qualitativo de um dos dois casos efetivamente medidos.
+2. **Com f/D = 0,10, só a faixa de diâmetro normalizado 0,85–1** (p. 14) — a diferença entre as duas
+   inclinações é a substância, e está declarada.
+3. **Os coeficientes de pico MEDIDOS excedem os valores da AIJ-RLB** no barlavento e no sotavento para
+   f/D = 0,05 (conclusão 5, p. 18) — e este é, para o corpus, **o achado mais forte do artigo**: a norma
+   que se usa para dimensionar revestimento de domo **subestima** a carga quando o domo tem abertura.
+
 ### 3.3 Por que o pico negativo **cai** no líquido — e por que isso não protege o revestimento
 
 | grandeza | valor (absoluto) | página | estatuto |

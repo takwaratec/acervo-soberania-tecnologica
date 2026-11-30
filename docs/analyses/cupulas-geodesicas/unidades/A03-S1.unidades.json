@@ -321,8 +321,9 @@
     "rotulo_estatistico": null
    },
    "confianca": "ALTA",
-   "decisao": "FAIL",
-   "motivo_de_exclusao": "O ARTIGO ESCREVE f/D = 0.5 NO SEGUNDO CASO, Mas O ESTUDO INTEIRO COMPARA f/D = 0.1 E f/D = 0.05. f/D = 0.5 nao existe no desenho experimental (a Tabela 2 e a Introducao dao 0.05; os domos construidos vao ate 0.2). E ERRO DO ARTIGO — provavelmente f/D=0.05. A unidade NAO PODE ser usada e a ficha NAO DEVE citar 'f/D=0,5'."
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "CORRIGIDA (2026-11-30). O artigo escreve 'f/D = 0.5' tres vezes (pp.13, 14, 18) onde o desenho experimental so tem f/D = 0.05 e 0.10 - sao 130+ ocorrencias de 0.05/0.10 contra 3 de 0.5, e a conclusao 5 (p.18) fecha dizendo 'The experimental results when f/D = 0.05 was compared...'. CONTA DA CURADORIA: nao existe 0.5 no estudo, e a unica leitura que preserva a frase e 0.05 (em 0.10 o telhado NAO fica todo sob pressao positiva, o que contradiz o proprio texto). PORTANTO o numero 0.5 e NAO RECUPERAVEL e a ficha NAO o cita. O que a unidade sustenta e o RESULTADO QUALITATIVO e o NAO-DECLARADO que ele revela: (a) em f/D = 0.05 o telhado INTEIRO fica sob pressao positiva por recuperacao de pressao na regiao de sotavento; (b) com f/D = 0.10, so a faixa de diametro normalizado 0.85-1; (c) a conclusao 5 (p.18) declara que os coeficientes de pressao de pico MEDIDOS EXCEDEM os valores da AIJ-RLB tanto a barlavento quanto a sotavento - ou seja, a norma usada no dimensionamento de revestimento SUBESTIMA a carga. Este e um dos achados mais fortes do corpus e e anterioridade inegavel do artigo."
   },
   {
    "id": "A03-S1-U11",
