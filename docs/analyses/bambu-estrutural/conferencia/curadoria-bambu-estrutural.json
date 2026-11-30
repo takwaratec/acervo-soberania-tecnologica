@@ -15,7 +15,7 @@
    "doi": "10.11606/D.11.2023.tde-17052023-142312"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "3a87aaee388cb5b45cc9060bc608bbd1a8139a6b44d5a6009055b664afec77ae",
    "bytes": 2638740,
    "paginas": 81,
@@ -106,7 +106,7 @@
    "doi": "10.1039/d0ra08713k"
   },
   "original": {
-   "arquivo": "REF_artigo_paginado.pdf",
+   "arquivo": "artigo_paginado.pdf",
    "sha256": "25502e660897334f7475099aeecf0e30cc69ebd91c1e1d40a43b5957860ce777",
    "bytes": 943056,
    "paginas": 9,
@@ -170,7 +170,7 @@
    "doi": "10.3390/buildings13102449"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127",
    "bytes": 9738973,
    "paginas": 38,
@@ -259,29 +259,34 @@
    "fonte_primaria": "PDF integral conferido, 15 páginas, SHA-256 de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5"
   },
   "original": {
-   "arquivo": "REF_scharfenberg-2020-dissertacao-dendrocalamus-cobre-boro.pdf",
-   "sha256": "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8",
-   "bytes": 2356041,
-   "paginas": 101,
-   "palavras": 22298,
+   "arquivo": "scharfenberg-2024-flexao-tres-especies.pdf",
+   "sha256": "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5",
+   "bytes": 3398702,
+   "paginas": 15,
+   "palavras": 6642,
    "metadados_do_pdf": {
     "format": "PDF 1.7",
-    "producer": "PDF Candy",
-    "creationDate": "D:20200220150218Z",
-    "modDate": "D:20200629111421-03'00'"
+    "title": "The Flexural Strength of Three Bamboo Species from Brazil: A Comparative Study of Internal and External Lamina Surfaces Using Static and Dynamic Bending Properties",
+    "author": "Hugo Rocha Scharfenberg, Ana Carolina Borella Marfil Anhê, Victor Almeida De Araujo, Maristela Gava, Fernando Júnior Resende Mascarenhas, Elen Aparecida Martines Morales, André Luis Christoforo, Marcos Massao Shimano and Juliana Cortez-Barbosa",
+    "subject": "Bamboo is already a convenient construction resource, as it offers an efficient structural performance. As this plant has native varieties adapted to different climates and soils of Brazil, bamboo silviculture can be intensified to supply the national industry. Three bamboo species from Brazil (Dendrocalamus asper, Bambusa tuldoides, and Phyllostachys aurea) were analyzed for the flexural load capacity applied on the internal and external surfaces. Specimens were prepared without knots and with knots centered at the middle of each sample. In total, 240 samples were tested in terms of static bending and dynamic bending (impact). The results showed a higher flexural elasticity and a higher proportional limit strength of knotted P. aurea. The presence of knots provided higher values of ultimate strength in P. aurea, even reducing the bamboo flexibility. Also, P. aurea exhibited the best characteristic of flexural dynamic energy absorption among the three bamboo species under evaluation.",
+    "keywords": "Brazilian bamboo; inner skin; external surface; mechanical resistance; flexion; impact",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.25",
+    "creationDate": "D:20240322134707+02'00'",
+    "modDate": "D:20240322125048+01'00'"
    }
   },
   "ficha_conferida": {
-   "sha256": "197f5dfb3d93b065b9fba3796315fc64eac56e61b22cfce6985203933bad53d2",
-   "bytes": 14445
+   "sha256": "ce0ef6465e401c48b2078b1c47bd7b4015bded6be0f7631d71458259129e9183",
+   "bytes": 14794
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 27,
-   "algarismos_citados": 169,
-   "formulas_e_unidades_compostas": 5,
+   "afirmacoes_em_prosa": 31,
+   "algarismos_citados": 174,
+   "formulas_e_unidades_compostas": 6,
    "tabelas": 48,
    "secoes": 8,
-   "remissoes_a_pagina": 6,
+   "remissoes_a_pagina": 9,
    "especies_mencionadas": [
     "Bambusa tuldoides",
     "Dendrocalamus asper",
@@ -339,7 +344,7 @@
    "doi": "10.1590/1517-7076-RMAT-2024-0364"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "4941e9c79b2ec99cdc5763c56fa6bf2a27536595cd16951d31cf0be6ecb7aa3b",
    "bytes": 7443160,
    "paginas": 17,
@@ -408,7 +413,7 @@
    "doi": "10.1590/01047760202127012979"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "20638f9029eada0e8f650eb972311d5dbdde3160e32219a629f0f888cbc8cbde",
    "bytes": 1804897,
    "paginas": 10,
@@ -457,7 +462,7 @@
    "doi": "10.11606/D.74.2024.tde-29072024-092748"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "4be269ac7976acafdf9cfe286f570de5db2e5a2c009c0597fb9f1d6c5dfa234f",
    "bytes": 2255086,
    "paginas": 106,
@@ -506,7 +511,7 @@
    "doi": "10.11606/D.74.2022.tde-27012023-145720"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7",
    "bytes": 2349479,
    "paginas": 72,
@@ -558,7 +563,7 @@
    "fonte_primaria": "trabalho de conclusão de curso integral conferido, 37 páginas"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "c8e4519e1838066f06f45a2081bbec27909e7847c7fd37451ab903a2c3c53f2a",
    "bytes": 1302062,
    "paginas": 37,
@@ -621,7 +626,7 @@
    "doi": "10.1590/s1678-86212025000100797 (DOI impresso na p. 1 do PDF; os metadados da operação registravam null — ver nota na seção 7)"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "fcf4d56db8d74da25d5010ab9adcaa0831caf0e853ef47f4d394d5b97814e8c5",
    "bytes": 959437,
    "paginas": 13,
@@ -680,7 +685,7 @@
    "doi": "10.1038/srep13554"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "7fb48631cee95391acc31f2b0f2c6673cbf2a33b4ea3901c3b2a1ff4f44e0d1a",
    "bytes": 1349915,
    "paginas": 9,
@@ -749,7 +754,7 @@
    "doi": "não declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "b5481780d7bb77652a9a98aa1fba47282105864c086d3953972e63d492dd9665",
    "bytes": 3881142,
    "paginas": 178,
@@ -812,7 +817,7 @@
    "doi": "10.1016/j.jag.2020.102196"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "f3b4a012da7d6a78ebda7da870b988f397289ddadca02b05f2e24bdc14df3b1c",
    "bytes": 9964969,
    "paginas": 11,
@@ -863,7 +868,7 @@
    "doi": "10.1631/jzus.B1400107"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "27c9f7fff035966ba597ef250f7b7c13152cf54b5b07388a71bd97939eb0a77d",
    "bytes": 1197591,
    "paginas": 8,
@@ -928,7 +933,7 @@
    "doi": "10.1590/1519-6984.277199"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "527685dbdff8ec3489effc87cb00c92d96b34e1ffef15dd6649aedebf2fe674f",
    "bytes": 628586,
    "paginas": 7,
@@ -982,7 +987,7 @@
    "doi": "não declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "45dbfd1b83bebe2ed68632ceeca50313bf6c8f8089d436fc672083f85e3248ed",
    "bytes": 1427190,
    "paginas": 16,
@@ -1041,7 +1046,7 @@
    "doi": "10.11606/D.74.2024.tde-26032025-095928"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
    "bytes": 3705951,
    "paginas": 127,
@@ -1111,7 +1116,7 @@
    "doi": "10.1111/1365-2745.13512"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "a5c4fd7e91f7adf14492b674e83b9e1a2a46408fe8d38ec3b272c31c4b4c52c9",
    "bytes": 10929702,
    "paginas": 17,
@@ -1168,7 +1173,7 @@
    "doi": "10.2991/978-94-6463-284-2_3"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "3160d068bd398431ca2c32b8723f0c5e812a9e3cf4c7b9e716e6bf8155abef12",
    "bytes": 536506,
    "paginas": 8,
@@ -1221,7 +1226,7 @@
    "doi": "10.1590/1519-6984.237813"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6",
    "bytes": 395210,
    "paginas": 5,
@@ -1284,7 +1289,7 @@
    "doi": "não declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "a4b4575e0645c030d5e9a58fd9257a35fcb8a15f9e8adaedeb339ea9074ca761",
    "bytes": 28014463,
    "paginas": 180,
@@ -1326,7 +1331,7 @@
    "doi": "10.14295/bjs.v4i4.719"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
    "bytes": 427717,
    "paginas": 16,
@@ -1380,7 +1385,7 @@
    "doi": "10.11606/T.74.2020.tde-12042021-165453"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a",
    "bytes": 15291496,
    "paginas": 333,
@@ -1444,7 +1449,7 @@
    "doi": "10.1371/journal.pone.0054852"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "7ecbd7342bc91beb29c7158dd02fb658235c665e785baf59fa48b9e3493403bd",
    "bytes": 5055304,
    "paginas": 13,
@@ -1502,7 +1507,7 @@
    "fonte_primaria": "PDF integral conferido com OCR visual"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "1157fdd70cd513071eb377530412ee2b3d1a34e9e43e81653c0d135b9131d6df",
    "bytes": 798799,
    "paginas": 6,
@@ -1549,7 +1554,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "73f688958de3220b77e9e6b739ffbb6bc06cc920fb13aea04c6875e3437dd020",
    "bytes": 8787444,
    "paginas": 193,
@@ -1629,7 +1634,7 @@
    "doi": "10.1007/s13280-019-01299-3"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "e4855ac42ad459e77f8bccf00a91478a53ea09f78b71863dad4d12cb88bfbd0c",
    "bytes": 1389720,
    "paginas": 11,
@@ -1677,7 +1682,7 @@
    "doi": "10.1590/1983-40632019v4953714"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "7c7ce6885af8d7b6604c992eedaec7dc33b548387693cd774afef9ff2607abbd",
    "bytes": 469387,
    "paginas": 8,
@@ -1735,7 +1740,7 @@
    "doi": "nao declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
    "bytes": 15716462,
    "paginas": 414,
@@ -1782,7 +1787,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8",
    "bytes": 2440404,
    "paginas": 18,
@@ -1835,7 +1840,7 @@
    "doi": "10.1007/s10086-016-1574-3"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "299a392b83a551c05307b4c2d4850150aabdab6a280a03d859c4d6471ce044d4",
    "bytes": 1671282,
    "paginas": 9,
@@ -1888,7 +1893,7 @@
    "doi": "10.11606/T.16.2021.tde-18012022-115321"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7",
    "bytes": 20320896,
    "paginas": 297,
@@ -1937,7 +1942,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "986b98d4bcff6c91079f04f04c0549839dc1de05ef21415e6879ab659972581d",
    "bytes": 3508114,
    "paginas": 21,
@@ -1981,7 +1986,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "d9bdbef0bb2a08a9b6bdcba632748e21a87d4dffc9a599c95b0301521266561b",
    "bytes": 215670,
    "paginas": 7,
@@ -2029,7 +2034,7 @@
    "doi": "10.1186/s10086-020-01899-8"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "e73f4b50cd0faf10b4d268ce867fcef9ddabb17ce7a313196464e8013731a623",
    "bytes": 2360308,
    "paginas": 9,
@@ -2081,7 +2086,7 @@
    "doi": "10.11606/D.18.1990.tde-25032026-113412"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741",
    "bytes": 6623238,
    "paginas": 154,
@@ -2163,7 +2168,7 @@
    "doi": "10.5380/rf.v44i1.30220"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9",
    "bytes": 305177,
    "paginas": 10,
@@ -2232,7 +2237,7 @@
    "doi": "10.11606/D.16.2024.tde-21012025-125540"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32",
    "bytes": 70142566,
    "paginas": 136,
@@ -2294,7 +2299,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a",
    "bytes": 5553319,
    "paginas": 110,
@@ -2339,7 +2344,7 @@
    "doi": "10.1007/s10086-017-1647-y"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "44dc6bd0ad57fb3c8dac59478bfb2b15451c0821fb49bcf6b47aab4d9093edeb",
    "bytes": 1323013,
    "paginas": 11,
@@ -2421,7 +2426,7 @@
    "doi": "não declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "5bacbf450b3c2eb593933e77fc323797f817b7ebf17d3470d8ca0dbcf8377de9",
    "bytes": 344125,
    "paginas": 6,
@@ -2483,7 +2488,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "a58ab235a126547e29a3ca498df5f8ac4b1a9717b891ddeb5682ee7098d0a809",
    "bytes": 9276845,
    "paginas": 375,
@@ -2526,7 +2531,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "9880327684178b9d215cfdcfef2ebe64b14b30713034e8456ead0436e0ed1c39",
    "bytes": 709880,
    "paginas": 14,
@@ -2573,7 +2578,7 @@
    "doi": "nao declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6",
    "bytes": 4365332,
    "paginas": 96,
@@ -2658,7 +2663,7 @@
    "doi": "nao declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "7f90970f427f48b308fbd5afbd070ace85b34f84a10b653545622e8cf6e53d96",
    "bytes": 3239000,
    "paginas": 120,
@@ -2736,7 +2741,7 @@
    "doi": "não declarado na fonte"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "a12727a212d2ad54c961ae9d9dfe2dee90e0300c262cdad871f1e7790f96d0ea",
    "bytes": 428951,
    "paginas": 4,
@@ -2795,7 +2800,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "79fca736489fd7f14a863436063f1c0cdd8c23ea004accee258b3385044b921c",
    "bytes": 2391412,
    "paginas": 210,
@@ -2890,7 +2895,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "bdcb7a683fb486e193553748d7ac36366fe894ea639e6da45a326e2f9e254a90",
    "bytes": 938791,
    "paginas": 68,
@@ -2931,7 +2936,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "6faa2da25ae58de94183a3bc7749961454f9f20cd8f5ce6fe347d21a57bb975d",
    "bytes": 1849716,
    "paginas": 160,
@@ -2976,7 +2981,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c",
    "bytes": 6103773,
    "paginas": 157,
@@ -3047,7 +3052,7 @@
    "fonte_primaria": "carta-patente integral conferida, 35 páginas"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "e93a34befb43a11fcf156389717501ca9040dda2a65199dd5e25b5a9de3f66ac",
    "bytes": 2449222,
    "paginas": 35,
@@ -3107,7 +3112,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "e853524f80dbdb9f40c3ebc31b7874d7c74b592212b2427fcb396503ce00936c",
    "bytes": 1890013,
    "paginas": 39,
@@ -3151,7 +3156,7 @@
    "fonte_primaria": "carta-patente integral conferida, 15 páginas"
   },
   "original": {
-   "arquivo": "FONTE.pdf",
+   "arquivo": "original.pdf",
    "sha256": "f35e46764074f11a7319de082ef782ce59eff4f49efc16f1d83e55abd684de21",
    "bytes": 11044370,
    "paginas": 15,
@@ -3211,7 +3216,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "77456c5fb06fd95bc64fda80f59b4936bc28e22fb6feea5803d0f41041bfdc37",
    "bytes": 4366223,
    "paginas": 165,
@@ -3270,7 +3275,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35",
    "bytes": 327793,
    "paginas": 7,
@@ -3316,7 +3321,7 @@
    "fonte_primaria": "PDF integral conferido"
   },
   "original": {
-   "arquivo": "REF_original.pdf",
+   "arquivo": "original.pdf",
    "sha256": "0c65ad4508ffa69f0e9b3359605bb2c352f3c545f42c9ef61dd99fe94e512e75",
    "bytes": 148240,
    "paginas": 8,

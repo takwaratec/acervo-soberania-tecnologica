@@ -98,26 +98,49 @@ for j in sorted(SAIDA.glob("bambu-estrutural-*.json")):
     idx = FONTE_DIRS.get(nome)
     fstat = None
     fp = None
-    if not idx and meta.get("fonte_lida"):
-        # fichas que declaram o caminho do original no próprio frontmatter
-        cand = []
+    resolucao = None
+    hdecl = (meta.get("hash_sha256") or "").strip().strip('"')
+
+    # candidatos: o caminho declarado no frontmatter e/ou os PDFs do diretório do índice
+    cands = []
+    if meta.get("fonte_lida"):
+        alvo = str(meta["fonte_lida"]).split(" (")[0].strip().strip('"')
         for raiz in (REPO, pathlib.Path("/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica")):
-            cand += list(raiz.glob("**/" + str(meta["fonte_lida"]).split(" (")[0]))
-        cand = [c for c in cand if c.suffix.lower() == ".pdf"]
-        if cand:
-            fp = cand[0]
-            idx = {"dir": str(fp.parent)}
+            cands += [c for c in raiz.glob("**/" + alvo) if c.suffix.lower() == ".pdf"]
     if idx:
         d = pathlib.Path(idx["dir"])
-        pdfs = [x for x in d.iterdir() if x.suffix.lower() == ".pdf"]
-        if pdfs:
-            fp = pdfs[0]
-            fstat = pdf_stats(fp)
-        if fstat:
-            fstat["bytes"] = fp.stat().st_size
-            fstat["arquivo"] = fp.name
-            fstat["sha256"] = sha(fp)
-            fstat["caminho"] = str(fp)
+        if d.is_dir():
+            cands += [x for x in d.iterdir() if x.suffix.lower() == ".pdf"]
+    vistos, uniq = set(), []
+    for c in cands:
+        r = str(c.resolve())
+        if r not in vistos:
+            vistos.add(r); uniq.append(c)
+    cands = uniq
+
+    # regra de resolução: o hash declarado manda. Um diretório com dois PDFs não é ambíguo
+    # quando a ficha diz qual é o seu.
+    if hdecl:
+        for c in cands:
+            if sha(c) == hdecl:
+                fp, resolucao = c, "hash-declarado"
+                break
+    if fp is None and meta.get("fonte_lida"):
+        alvo = str(meta["fonte_lida"]).split(" (")[0].strip().strip('"')
+        for c in cands:
+            if c.name == pathlib.Path(alvo).name:
+                fp, resolucao = c, "fonte_lida (hash NÃO confere)"
+                break
+    if fp is None and cands:
+        fp, resolucao = cands[0], "primeiro-pdf (AMBÍGUO — ficha não declara hash utilizável)"
+    if fp is not None:
+        fstat = pdf_stats(fp)
+        fstat["bytes"] = fp.stat().st_size
+        fstat["arquivo"] = fp.name
+        fstat["sha256"] = sha(fp)
+        fstat["caminho"] = str(fp)
+        fstat["resolucao"] = resolucao
+        fstat["hash_declarado_confere"] = (sha(fp) == hdecl) if hdecl else None
 
     fichas.append({
         "id": j.stem.replace("bambu-estrutural-", ""),

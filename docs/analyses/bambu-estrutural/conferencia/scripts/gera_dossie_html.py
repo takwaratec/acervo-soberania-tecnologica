@@ -171,6 +171,11 @@ def json_ficha(f):
 CRIT = __import__("json").load(open("/tmp/dossie_bambu/dossie_bruto.json"))["criterio_de_inclusao"]
 _G = collections.Counter(a.get("gravidade") for f in F for a in f["achados"])
 GRAV = {"material": _G["material"], "menor": _G["menor"]}
+DESFECHO = json.load(open("/tmp/dossie_bambu/desfechos.json"))  # sidecar: {(id, tipo, frag40): desfecho}
+for _f in F:
+    for _a in _f["achados"]:
+        _a["desfecho"] = DESFECHO.get("|".join([_f["id"], str(_a.get("tipo")),
+                                                (_a.get("o_que_a_fonte_diz") or "")[:40]]), "")
 registro = [json_ficha(f) for f in F]
 json.dump(registro, open("/tmp/dossie_bambu/curadoria.json", "w"), ensure_ascii=False, indent=1)
 
@@ -200,6 +205,10 @@ def tabela_fichas():
     return "".join(linhas)
 
 
+def _k(f, a):
+    return "|".join([f["id"], str(a.get("tipo")), (a.get("o_que_a_fonte_diz") or "")[:40]])
+
+
 def bloco_achados():
     out = []
     for f in F:
@@ -217,6 +226,7 @@ def bloco_achados():
     <div class="lado ruim"><h5>O que a ficha afirmava</h5><p>{md_para_html((a.get('afirmacao_ficha') or '').lstrip('- '))}</p></div>
     <div class="lado bom"><h5>O que o original diz</h5><p>{md_para_html((a.get('o_que_a_fonte_diz') or '').lstrip('- '))}</p></div>
   </div>
+  <div class="desfecho"><b>Desfecho:</b> {html.escape(DESFECHO.get(_k(f, a), 'não registrado'))}</div>
 </div>""")
     return "".join(out)
 
@@ -377,6 +387,7 @@ section{{scroll-margin-top:78px}}
   header.topo{{padding:36px 0 20px}}
 }}
 @media print{{section,.ficha,.achado{{break-inside:avoid}}nav.anchors{{display:none}}}}
+.desfecho{{margin-top:9px;padding-top:8px;border-top:1px dashed #d8d4cc;font-size:12.5px;color:#4a4a4a}}
 </style>
 </head>
 <body>
