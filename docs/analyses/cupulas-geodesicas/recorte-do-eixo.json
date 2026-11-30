@@ -1,5 +1,5 @@
 {
- "schema": "ACERVO_RECORTE_EIXO/4",
+ "schema": "ACERVO_RECORTE_EIXO/5",
  "gaveta": "cupulas-geodesicas",
  "frente": "CUPULAS-GEODESICAS",
  "gerado_em": "2026-11-30",
@@ -9,19 +9,23 @@
   "nota": "PROPRIA: sha256 do arquivo na branch + texto_extraido_sha256 da extracao propria do PDF. STUB: sha256 do blob em origin/main"
  },
  "recorte": {
-  "total": 17,
-  "proprias": 8,
+  "total": 20,
+  "proprias": 11,
   "stubs": 9,
   "por_tipo_documental": {
-   "ficha-cientifica": 7,
-   "manual-tecnico": 2,
+   "ficha-cientifica": 9,
+   "manual-tecnico": 3,
    "documento-de-patente": 4,
    "ficha-academica": 3,
    "resenha-academica": 1
   },
   "por_modo": {
-   "PROPRIA": 8,
+   "PROPRIA": 11,
    "STUB": 9
+  },
+  "por_origem": {
+   "DOM_HAB_R1": 9,
+   "AQUISICAO_20261130": 2
   },
   "nota_modo": "PROPRIA = ficha escrita nesta gaveta sobre extracao propria do PDF. STUB = ficha de outra gaveta, citada por caminho+sha256, sem edicao."
  },
@@ -53,9 +57,9 @@
    "doi": "10.3384/ecp110571946",
    "origem_sha256": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
    "texto_extraido_sha256": "7b9940221588088360add49a6f7c5733e7339355d0a8558a06352606e42ab123",
-   "texto_extraido_paginas": 8,
-   "sha256": "227e9642098c79de398f8260463d059ca8cd0f6b175f13da466737457c979f5b",
-   "bytes": 3195
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "374f638c39b71d484da00935a1b45cdb0a4f8db5dedcf348d7e7ff1f733a1815",
+   "bytes": 4870
   },
   {
    "gaveta": "cupulas-geodesicas",
@@ -67,7 +71,7 @@
    "doi": "NOT_VERIFIED",
    "origem_sha256": "4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f",
    "texto_extraido_sha256": "64b4e2ccc4218cc6fefd921fcfd528b1cff970d315a89147374a916dbd50958c",
-   "texto_extraido_paginas": 214,
+   "origem_heranca": "DOM-HAB-R1",
    "sha256": "4d34945fa3e0401399522a635fe9cc4a22c8b4fcedda1d7904650c49e2e5e86a",
    "bytes": 3021
   },
@@ -81,7 +85,7 @@
    "doi": "NOT_VERIFIED",
    "origem_sha256": "0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db",
    "texto_extraido_sha256": "844031d70ea392ede2fec90e0922f798937352c8d38a5e16a03191fc38818d09",
-   "texto_extraido_paginas": 12,
+   "origem_heranca": "DOM-HAB-R1",
    "sha256": "f7e544ef14e6915e86e1f2a4a7611aa160c32a142fadc4c23a8511e983f92c83",
    "bytes": 2879
   },
@@ -95,9 +99,51 @@
    "doi": "10.3390/buildings14020505",
    "origem_sha256": "00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163",
    "texto_extraido_sha256": "79cba51884416e24510db85b0aa0fc6973b22323a46a115415cdb6ace6adbb73",
-   "texto_extraido_paginas": 27,
+   "origem_heranca": "DOM-HAB-R1",
    "sha256": "40349ece3aefe536b3262b33c9b916b0de359be94180ebd51f62ab2c88e881b0",
    "bytes": 3227
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md",
+   "ficha_id": "FICHA_P01-01_ICC_500_2020",
+   "tipo_documental": "manual-tecnico",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
+   "texto_extraido_sha256": "0b61b229c38e92627a01b18920d53000713fcc1d2485257ff61308357c9a9ae7",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "435c99ca99da4e62d5cf7d8bc494d7a3253b198e2bd95319c3db78db9e7b86ab",
+   "bytes": 6306
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/kumamoto-2016-casas-domo-eps.md",
+   "ficha_id": "FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
+   "texto_extraido_sha256": "da2b55f9d53610e25a55e4fa7a41ad22adb216e46aaffe5d6ea13c51396e2b74",
+   "origem_heranca": "AQUISICAO_20261130",
+   "sha256": "b09a009c6dc6879f0cef382f74f877187e13cde4fc479cf260e4f9f5eb49c1aa",
+   "bytes": 7592
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md",
+   "ficha_id": "FICHA_MAY_2015_JENA_ZEISS_DYWIDAG",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
+   "texto_extraido_sha256": "8fc38b53eac89f0b3bf2f5ed7e0578e7dca0568176ccc751dde5d1d4993f8bc5",
+   "origem_heranca": "AQUISICAO_20261130",
+   "sha256": "16a32f8b5579978076cca5f1d543b13925cc0563d0af3b45d73fcf1d1782bca0",
+   "bytes": 6060
   },
   {
    "gaveta": "cupulas-geodesicas",
@@ -109,7 +155,7 @@
    "doi": "10.2495/CMEM-V7-N3-212-225",
    "origem_sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
    "texto_extraido_sha256": "3419b453a9eb462e1ba5eedd9858b39f8daed01792d6d0af3cf8666a328c6c87",
-   "texto_extraido_paginas": 14,
+   "origem_heranca": "DOM-HAB-R1",
    "sha256": "843662d999b7272e623ee6e100dd685f717f2f4d6065c121eff1306937707d8b",
    "bytes": 3126
   },
@@ -123,7 +169,7 @@
    "doi": "10.3390/buildings12050576",
    "origem_sha256": "cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b",
    "texto_extraido_sha256": "fe2920c02f3e103f37f92469bdcb28ecdaff99be7de4792c61c40766a3f6d93d",
-   "texto_extraido_paginas": 19,
+   "origem_heranca": "DOM-HAB-R1",
    "sha256": "ff49162335802ebd14b2c6c4f9cfb3dbf7bb684d9bb974a9eebbc0aa056b0493",
    "bytes": 4084
   },
@@ -137,7 +183,7 @@
    "doi": "NOT_VERIFIED",
    "origem_sha256": "b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a",
    "texto_extraido_sha256": "a31127b3142a060bcc4d0f31c3208298c7d00fb54c40d7497d45964079bf29bf",
-   "texto_extraido_paginas": 8,
+   "origem_heranca": "DOM-HAB-R1",
    "sha256": "3b1fc0fca1e4c83d0b33099eea26926776163300753472d3eaa9865552c042b8",
    "bytes": 2857
   },
@@ -151,7 +197,7 @@
    "doi": "NOT_VERIFIED",
    "origem_sha256": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
    "texto_extraido_sha256": "a9e2bcfb3a190d61a2326a89538b0acdcb06dd01659ab6f0d0f21fb6f115d489",
-   "texto_extraido_paginas": 51,
+   "origem_heranca": "DOM-HAB-R1",
    "sha256": "edf5e3797d6c76a5c64f378ccf1c1f8037ecd92e38b2d79f46279d6787399d63",
    "bytes": 2934
   },
@@ -259,10 +305,11 @@
   }
  ],
  "camadas_pendentes": [
-  "analise semantica por unidade nas 7 fontes restantes (hoje 1 de 8: A03-S1)",
-  "checagem sujeito-verbo por unidade nas 7",
-  "fichas que ainda nao existem: Ripper/LILD (4 lacunas P0), Seixas 2024/2025, Barth 2016, Salcido 2016, normas brasileiras",
-  "comparacao de conteudo entre as duas versoes de Faghih (WREC 8pp x Energy&Buildings 10pp)",
+  "analise semantica por unidade nas 10 fontes restantes (hoje 1 de 11: A03-S1)",
+  "checagem sujeito-verbo por unidade",
+  "Osaka 1970: so descricao de projeto - decisao editorial do soberano",
+  "Ripper/LILD (4 lacunas P0) e normas brasileiras - aquisicao de fonte inexistente na base",
+  "versao de periodico de Faghih (acesso fechado)",
   "homologacao ficha a ficha - ato do soberano"
  ],
  "unidades_semanticas": {
@@ -283,5 +330,17 @@
   "objetos": 10,
   "prova": "hash do provedor 10/10 + reabertura de 2",
   "ponteiro": "ops/command-center/task-results/CUPULAS-GEODESICAS/CUSTODIA_EXTRACAO_20261130.json"
- }
+ },
+ "custodia_aquisicao": {
+  "pasta": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-aquisicao-20261130",
+  "objetos": 3,
+  "prova": "rclone check --one-way: 3 matching, 0 differences + reabertura dos 3 com sha256 identico",
+  "ponteiro": "ops/command-center/task-results/CUPULAS-GEODESICAS/CUSTODIA_AQUISICAO_20261130.json"
+ },
+ "lacunas_fechadas_20261130": [
+  "ICC 500 (ficha escrita)",
+  "Faghih duas versoes (comparacao feita, limite medido)",
+  "Jena/Bauersfeld (fonte adquirida e fichada)",
+  "Kumamoto (fonte adquirida, fichada com tipo de fonte declarado)"
+ ]
 }

@@ -39,11 +39,41 @@ Avaliação do desempenho térmico de coberturas em domo comparadas a cobertura 
 
 ## Evidência principal
 
-Medição/modelagem de temperatura de superfície e fluxo de calor em domo versus laje plana, com o domo apresentando menor ganho térmico pela área e pela ventilação.
+Modelagem por **rede térmica** e **rede de fluxo** de um prédio de cobertura em domo (DRB) contra prédio
+de cobertura plana (FRB), em Yazd, Irã (31,54 N; 54,17 E), dia 6 de agosto.
+
+**Os números de resultado — extraídos por mim em 30/11, p. 8:**
+
+| caso | máxima temperatura do ar interno | leitura |
+|---|---|---|
+| **com vento e aberturas** | **37,46 °C**, às 15:09 | — |
+| **com vento, SEM aberturas** | **37,09 °C** | **a abertura piora a máxima em 0,37 °C** |
+| **sem vento** | FRB tem desempenho **melhor** que o DRB | **a vantagem do domo depende do vento** |
+
+**Fato do modelo, não de campo:** a vazão de ar pela rede de fluxo dá **1,28 m³/s**, com velocidade de
+referência de **15 m/s** adotada constante ao longo do dia.
 
 ## Limitações
 
-É a versão de CONGRESSO (8 pp.). Existe a versão de periódico (Energy and Buildings, 10 pp., DOI 10.1016/j.enbuild.2011.01.002) — a comparação de conteúdo entre as duas NÃO foi feita. Clima específico; não transfere para outras zonas sem reavaliação.
+**Sobre a versão:**
+- É a versão de **CONGRESSO** (8 pp.), de **novembro de 2011**. Existe a versão de periódico — *Energy and
+  Buildings* **43(6):1254–1263**, DOI `10.1016/j.enbuild.2011.01.002`, **junho de 2011** — e ela é
+  **ANTERIOR**, não posterior. A herança do pacote chamava a de congresso de "precursora": **a cronologia
+  está invertida.**
+- **A comparação de conteúdo continua NÃO feita**, agora com motivo medido: a versão de periódico está
+  **fechada** (`oa_status: closed`, nenhum repositório com texto completo). Registrada em
+  `11-faghih-duas-publicacoes.md`.
+
+**Sobre o desenho:**
+- **A vantagem do domo é condicional**: some sem vento, e depende do **revestimento vidrado** — a
+  conclusão dos autores diz "especialmente quando coberto com telha vidrada", o que faz a vantagem
+  térmica ser do revestimento tanto quanto da forma.
+- **A abertura piora a temperatura máxima** e melhora a **sensação** por movimento de ar. As duas coisas
+  estão no mesmo parágrafo da fonte, e a ficha preserva as duas: citar só a segunda metade é citar metade.
+- **Direção do vento não é parâmetro importante** nos casos estudados — extrapolar para outra rosa dos
+  ventos não é sustentado.
+- **Clima específico** (quente e seco, deserto central iraniano); não transfere para outras zonas sem
+  reavaliação.
 
 ## Fonte
 
