@@ -98,6 +98,9 @@ def converter(corpo_md: str) -> str:
     return corpo
 
 
+RE_LIVRE = re.compile(r"^Livre\s+([IVXLCDM]+)\s*,\s*Chapitre\s+([IVXLCDM]+)\s*[—–-]\s*(.+)$")
+
+
 def slug(s: str, i: int) -> str:
     b = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
     return f"{b or 'secao'}-{i}"
@@ -322,6 +325,13 @@ def main(argv=None) -> int:
     # índice: separa capítulos das seções numeradas
     idx = []
     for s in secoes:
+        # obra com livros e capítulos: "Livre III, Chapitre XII — titulo" precisa de rotação curta
+        # no índice, senão 48 entradas repetem "Livre ... Chapitre ..." e o leitor não navega.
+        lv = RE_LIVRE.match(s["titulo"])
+        if lv:
+            idx.append({"tipo": "cap", "id": s["id"],
+                        "rot": f"{lv.group(1)}·{lv.group(2)} — {lv.group(3)[:60]}"})
+            continue
         cap = re.match(r"^Cap[íi]tulo\s+([IVXLCDM\d]+)", s["titulo"])
         num = re.match(r"^(\d+)\.\s+(.*)$", s["titulo"])
         if cap:
@@ -340,10 +350,15 @@ def main(argv=None) -> int:
     partes = []
     for n, s in enumerate(secoes):
         t = s["titulo"]
+        lv = RE_LIVRE.match(t)
         cap = re.match(r"^Cap[íi]tulo\s+([IVXLCDM\d]+)\s*[—–-]\s*(.+)$", t)
         num = re.match(r"^(\d+)\.\s+(.+)$", t)
         nota = t.lower().startswith("nota de régua")
-        if cap:
+        if lv:
+            h = (f'<h2 id="{s["id"]}"><span class="badge">{lv.group(1)}·{lv.group(2)}</span> '
+                 f'<span>{html.escape(lv.group(3))}</span></h2>')
+            partes.append(f'<section aria-labelledby="{s["id"]}">{h}\n{s["html"]}</section>')
+        elif cap:
             h = (f'<h2 id="{s["id"]}"><span class="badge">{cap.group(1)}</span> '
                  f'<span>{html.escape(cap.group(2))}</span></h2>')
             partes.append(f'<section aria-labelledby="{s["id"]}">{h}\n{s["html"]}</section>')

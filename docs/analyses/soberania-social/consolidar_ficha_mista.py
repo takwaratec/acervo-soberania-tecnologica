@@ -121,8 +121,14 @@ def verificar(texto: str, linhas: set[int], paginas: set[int],
 
     # as próprias âncoras (l.1008, p.42) NÃO são números a verificar: removê-las antes,
     # senão cada âncora vira um falso positivo de 'número não encontrado'.
-    sem_metadado = re.sub(r"^FAIXA=.*$", "", novo_verif, flags=re.M)
-    sem_ancora = RE_ANCORA.sub(' [ANC] ', sem_metadado)
+    # rodapé de controle dos blocos (FAIXA=, ORIGINAIS_INSERIDOS=..., SECOES=) é metadado,
+    # não conteúdo: o inteiro dele não é dado da fonte.
+    sem_metadado = re.sub(r"^[A-Z][A-Z_]{2,}\s*=.*$", "", novo_verif, flags=re.M)
+    # listas de âncora escrevem o prefixo uma vez só — "l.620, 666, 676, 689" — e os números
+    # seguintes ficam nus; tratados como dado, viram acusação de número inventado.
+    sem_lista = re.sub(
+        r"\b[lp]\.\s?\d{1,5}(?:\s*(?:,|e|/|a|–|-)\s*\d{1,5})+", " [ANC] ", sem_metadado)
+    sem_ancora = RE_ANCORA.sub(' [ANC] ', sem_lista)
     # valor precedido de ≈ é resultado de conta da curadoria (ex.: 6.010/2.290 ≈ 2,62), não citação
     # da fonte; conferi-lo contra a fonte daria falso positivo em cima do trabalho correto.
     sem_derivado = re.sub(r"≈[\s*_]*\d[\d.,]*[*_]*", " [DERIV] ", sem_ancora)
@@ -130,7 +136,9 @@ def verificar(texto: str, linhas: set[int], paginas: set[int],
     # não dado da fonte. Sem isso, o número de página vira acusação de número inventado.
     linhas = []
     for ln in sem_derivado.split("\n"):
-        if re.search(r"[Pp]áginas?|p\.\s?\d", ln) and not re.search(r"\d[.,]\d", ln):
+        # "linhas 168–264" é faixa de LINHA escrita sem o prefixo l. — mesma classe da página.
+        if re.search(r"[Pp]áginas?|[Ll]inhas?\s|p\.\s?\d|l\.\s?\d|âncoras|faixa", ln) \
+           and not re.search(r"\d[.,]\d", ln):
             ln = re.sub(r"\b\d{1,4}\b", " [PAG] ", ln)
         linhas.append(ln)
     sem_derivado = "\n".join(linhas)
@@ -145,7 +153,7 @@ def verificar(texto: str, linhas: set[int], paginas: set[int],
         chave = re.sub(r"(?<=\d)[.,](?=\d{3}\b)", "", n)
         chave = re.sub(r"(?<=\d)[.,](?=\d)", ".", chave)
         # ano de publicação/edição (1900-2099) não é dado da fonte: é metadado da obra.
-        if re.fullmatch(r"(1[89]\d\d|20\d\d)", chave):
+        if re.fullmatch(r"(1[5-9]\d\d|20\d\d)", chave):
             continue
         if not (chave in corpus_digitos or n in corpus_cru or n in corpus_n
                 or chave in corpus_n_dig):
