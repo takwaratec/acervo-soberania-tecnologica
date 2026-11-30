@@ -36,9 +36,11 @@ def inline(s: str) -> str:
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<!\*)\*([^*\n]+?)\*(?!\*)", r"<em>\1</em>", s)
     s = re.sub(r"`([^`\n]+?)`", r"<code>\1</code>", s)
-    s = re.sub(r"\bl\.\s?(\d{2,5})(?:[–-](\d{2,5}))?",
-               lambda m: (f'<span class="anc">l.&nbsp;{m.group(1)}'
-                          + (f"–{m.group(2)}" if m.group(2) else "") + "</span>"), s)
+    # âncora de LINHA (obra textual) e de PÁGINA (relatório/PDF) — as duas precisam ficar visíveis,
+    # senão a régua "toda citação ancora" não é conferível na peça de leitura.
+    s = re.sub(r"\b([lp])\.\s?(\d{1,5})(?:[–-](\d{1,5}))?",
+               lambda m: (f'<span class="anc">{m.group(1)}.&nbsp;{m.group(2)}'
+                          + (f"–{m.group(3)}" if m.group(3) else "") + "</span>"), s)
     return s
 
 
