@@ -18,6 +18,10 @@ origem_local: _privado/fontes-documentais/DOM-HAB-R1/03_originais/A01_US2682235A
 origem_sha256: 0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db
 origem_bytes: 1412987
 data_revisao: 2026-11-30
+texto_extraido_sha256: 844031d70ea392ede2fec90e0922f798937352c8d38a5e16a03191fc38818d09
+texto_extraido_paginas: 12
+texto_extraido_chars: 41201
+extracao_propria: fitz 1.27.2.3, pagina a pagina, em 2026-11-30 — NAO herdada de 04_canonical
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 proveniencia: fonte integral no pacote historico DOM-HAB-R1, conferida por sha256 em 2026-11-30

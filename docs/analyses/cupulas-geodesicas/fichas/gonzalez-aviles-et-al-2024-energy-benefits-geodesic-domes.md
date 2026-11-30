@@ -18,6 +18,10 @@ origem_local: _privado/fontes-documentais/DOM-HAB-R1/03_originais/A05_Gonzalez-A
 origem_sha256: 00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163
 origem_bytes: 2544346
 data_revisao: 2026-11-30
+texto_extraido_sha256: 79cba51884416e24510db85b0aa0fc6973b22323a46a115415cdb6ace6adbb73
+texto_extraido_paginas: 27
+texto_extraido_chars: 77328
+extracao_propria: fitz 1.27.2.3, pagina a pagina, em 2026-11-30 — NAO herdada de 04_canonical
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 proveniencia: fonte integral no pacote historico DOM-HAB-R1, conferida por sha256 em 2026-11-30

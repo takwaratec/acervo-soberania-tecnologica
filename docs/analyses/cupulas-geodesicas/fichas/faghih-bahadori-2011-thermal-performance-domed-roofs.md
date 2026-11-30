@@ -18,6 +18,10 @@ origem_local: _privado/fontes-documentais/DOM-HAB-R1/03_originais/A04-S1_Faghih_
 origem_sha256: 61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285
 origem_bytes: 1577108
 data_revisao: 2026-11-30
+texto_extraido_sha256: 7b9940221588088360add49a6f7c5733e7339355d0a8558a06352606e42ab123
+texto_extraido_paginas: 8
+texto_extraido_chars: 22614
+extracao_propria: fitz 1.27.2.3, pagina a pagina, em 2026-11-30 — NAO herdada de 04_canonical
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 proveniencia: fonte integral no pacote historico DOM-HAB-R1, conferida por sha256 em 2026-11-30

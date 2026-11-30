@@ -18,6 +18,10 @@ origem_local: _privado/fontes-documentais/DOM-HAB-R1/03_originais/A06-S1_Velasco
 origem_sha256: b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6
 origem_bytes: 41617191
 data_revisao: 2026-11-30
+texto_extraido_sha256: a9e2bcfb3a190d61a2326a89538b0acdcb06dd01659ab6f0d0f21fb6f115d489
+texto_extraido_paginas: 51
+texto_extraido_chars: 58468
+extracao_propria: fitz 1.27.2.3, pagina a pagina, em 2026-11-30 — NAO herdada de 04_canonical
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 proveniencia: fonte integral no pacote historico DOM-HAB-R1, conferida por sha256 em 2026-11-30

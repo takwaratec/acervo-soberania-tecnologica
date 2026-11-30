@@ -18,6 +18,10 @@ origem_local: _privado/fontes-documentais/DOM-HAB-R1/03_originais/A07_Mncwango_2
 origem_sha256: a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23
 origem_bytes: 3626507
 data_revisao: 2026-11-30
+texto_extraido_sha256: 3419b453a9eb462e1ba5eedd9858b39f8daed01792d6d0af3cf8666a328c6c87
+texto_extraido_paginas: 14
+texto_extraido_chars: 25383
+extracao_propria: fitz 1.27.2.3, pagina a pagina, em 2026-11-30 — NAO herdada de 04_canonical
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 proveniencia: fonte integral no pacote historico DOM-HAB-R1, conferida por sha256 em 2026-11-30

@@ -18,6 +18,10 @@ origem_local: _privado/fontes-documentais/DOM-HAB-R1/03_originais/A08_FEMA_P361_
 origem_sha256: 4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f
 origem_bytes: 22692552
 data_revisao: 2026-11-30
+texto_extraido_sha256: 64b4e2ccc4218cc6fefd921fcfd528b1cff970d315a89147374a916dbd50958c
+texto_extraido_paginas: 214
+texto_extraido_chars: 572620
+extracao_propria: fitz 1.27.2.3, pagina a pagina, em 2026-11-30 — NAO herdada de 04_canonical
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 proveniencia: fonte integral no pacote historico DOM-HAB-R1, conferida por sha256 em 2026-11-30
