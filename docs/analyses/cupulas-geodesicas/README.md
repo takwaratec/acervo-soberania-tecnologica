@@ -90,6 +90,9 @@ homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 | `11-faghih-duas-publicacoes.md` | as duas versões de Faghih comparadas; a de periódico é **anterior** e está fechada |
 | `12-aquisicao-jena-kumamoto-osaka.md` | aquisição nova: Jena **obtida**, Kumamoto **parcial com achado negativo**, Osaka **não obtida** |
 | `13-politica-de-descarte.md` | o que se custodia e o que se descarta — e por que Minke passou batido (título buscado era o subtítulo) |
+| `13-politica-de-descarte.md` | o que se custodia e o que se descarta — e por que Minke passou batido (título buscado era o subtítulo) |
+| `14-encerramento-auditoria-teco-r1-r2.md` | encerramento da rodada adversarial: R1 reprovou (3 pontos), R2 fechou (0). Registra a limitação conhecida **uma vez** |
+| `auditoria/` | pareceres do Teco (R1 e R2) transcritos com proveniência, e os briefs que os originaram |
 | `recorte-do-eixo.json` | **o recorte enumerado** (C4): cada ficha com caminho, `sha256`, gaveta de origem e modo (`STUB` × `PROPRIA`) |
 
 ### A herança — pacote `DOM-HAB-R1`, por referência
