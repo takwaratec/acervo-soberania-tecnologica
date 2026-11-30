@@ -165,9 +165,14 @@ for p in sorted(FICHAS.glob("*.md")):
     fichas.append({"arq": p.name, "fm": fm, "corpo": corpo, "un": ud,
                    "sha": hashlib.sha256(p.read_bytes()).hexdigest()})
 
-# Minke tem ficha mas nao entra (fase curatorial na outra frente) — declarado
+# TODAS as fichas entram na peca (ordem do soberano: "eu preciso de todas as fichas no HTML").
+# A Minke entra MARCADA como fora do escopo de homologacao — ela e a fonte de outra frente
+# (bambu-estrutural), ainda em fase curatorial, e fica na peca para leitura, nao para homologar.
 minke = [f for f in fichas if "minke" in f["arq"]]
 fichas_homolog = [f for f in fichas if "minke" not in f["arq"]]
+fichas_peca = fichas          # o que a peca renderiza
+for f in minke:
+    f["fora_do_escopo"] = "fonte da frente bambu-estrutural, em fase curatorial; entra na peca para leitura, nao para homologacao"
 
 tot_u = sum(len(f["un"]["unidades"]) for f in fichas_homolog if f["un"])
 por_dec = {}
@@ -418,7 +423,7 @@ veio, ao lado do texto da ficha. É esta peça que se lê para homologar — ela
 # ---- panorama
 partes.append(f"""<section id="panorama"><h2><span class="badge">1</span>Panorama</h2>
 <div class="grid">
-<div class="card"><span class="n">{len(fichas_homolog)}</span><span class="l">fichas a homologar</span></div>
+<div class="card"><span class="n">{len(fichas_peca)}</span><span class="l">fichas na peca ({len(fichas_homolog)} a homologar + {len(minke)} fora do escopo)</span></div>
 <div class="card"><span class="n">{tot_u}</span><span class="l">afirmações com página e literal</span></div>
 <div class="card"><span class="n">{por_dec.get('PASS',0)}</span><span class="l">PASS — afirmação bate com a fonte</span></div>
 <div class="card"><span class="n">{por_dec.get('REVISAR',0)}</span><span class="l">REVISAR — bate, mas com ressalva</span></div>
@@ -438,7 +443,7 @@ partes.append(f"""<section id="graficos"><h2><span class="badge">2</span>Gráfic
 <h3>Distribuição das decisões</h3>
 <div style="display:flex;gap:26px;align-items:center;flex-wrap:wrap">{rosca(por_dec)}</div>
 <h3>Afirmações por fonte</h3>
-{barra({rotulo_fonte(f): len(f['un']['unidades']) for f in fichas_homolog if f['un']})}
+{barra({rotulo_fonte(f): len(f['un']['unidades']) for f in fichas_peca if f['un']})}
 <h3>Tipo de afirmação — o que a fonte faz com a frase</h3>
 {barra({papel_pt(k): v for k, v in por_papel.items()}, cor="#7a4e8a")}
 <div class="note">Um corpus em que <code>RESULTADO_*</code> predomina tem número; um em que
@@ -470,7 +475,7 @@ diferentes. Uma ficha que troca «pode» por «é» afirma mais do que a fonte.<
 
 # ---- fichas
 partes.append('<section id="fichas"><h2><span class="badge">4</span>As 11 fichas</h2>')
-for n, f in enumerate(fichas_homolog, 1):
+for n, f in enumerate(fichas_peca, 1):
     fm, un = f["fm"], f["un"]
     slug = "f" + re.sub(r"[^a-z0-9]+", "-", f["arq"].replace(".md", ""))[:44]
     tot = len(un["unidades"]) if un else 0
@@ -567,4 +572,4 @@ saida = GAV / "homologacao.html"
 saida.write_text("".join(partes), encoding="utf-8")
 print("gerado:", saida, saida.stat().st_size, "bytes")
 print("sha256:", hashlib.sha256(saida.read_bytes()).hexdigest())
-print("fichas:", len(fichas_homolog), "| unidades:", tot_u, "| decisoes:", por_dec)
+print("fichas:", len(fichas_peca), "| a homologar:", len(fichas_homolog), "| unidades:", tot_u, "| decisoes:", por_dec)
