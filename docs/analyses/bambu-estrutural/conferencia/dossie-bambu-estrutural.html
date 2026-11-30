@@ -186,7 +186,7 @@ As fichas foram contadas em markdown; os originais, abertos página a página co
 </div>
 
 <div class="cartoes">
-  <div class="cartao"><div class="v">1,213,032</div><div class="r">palavras nos originais</div></div>
+  <div class="cartao"><div class="v">1,213,031</div><div class="r">palavras nos originais</div></div>
   <div class="cartao"><div class="v">75,035</div><div class="r">palavras nas fichas</div></div>
   <div class="cartao"><div class="v">16×</div><div class="r">compressão média</div></div>
   <div class="cartao"><div class="v">292 MB</div><div class="r">de PDF lido</div></div>
@@ -409,6 +409,21 @@ completo de exemplo.</p>
   <div class="campo"><code>achados[].pagina_da_fonte</code><p>Onde, no original, está o trecho que decide a questão.
   Sem esta coordenada, o achado não é verificável — é opinião.</p></div>
 </div>
+<div class="painel">
+  <h4>Critério de inclusão — gerado do diretório, não do registro</h4>
+  <p>O número 56 prova cobertura do <b>registro</b>; para provar cobertura do <b>corpus</b> é preciso a regra de
+  inclusão. Ela está medida por script, não escrita de memória:</p>
+  <ul>
+    <li>Fichas da gaveta (<code>docs/analyses/bambu-estrutural/*.md</code>): <b>82</b> arquivos na raiz.</li>
+    <li>Registradas nesta conferência: <b>56</b> · registrada sem arquivo: <b>0</b>.</li>
+    <li>Arquivo da raiz fora do registro: <b>26</b> — são documentos de gaveta
+    (estado da arte, mapas, inventários, agenda, normas), não fichas de obra.</li>
+    <li>Achados por gravidade: <b>16</b> materiais e <b>53</b> menores — o total de
+    69 registros de achado está no JSON; a seção 3 mostra só os materiais.</li>
+  </ul>
+  <p class="small">Pendência declarada: <code>scharfenberg-2020</code> e <code>gauss-2023</code> estão na raiz e
+  ainda não entraram na conferência. A pendência está nomeada, não silenciada.</p>
+</div>
 <p>Registro completo de uma ficha (a 47, que teve três achados):</p>
 <pre>{
   &quot;id&quot;: &quot;47&quot;,
@@ -505,6 +520,19 @@ completo de exemplo.</p>
     }
   ]
 }</pre>
+<div class="painel"><h4>Régua de contagem — o que cada número significa, por extenso</h4>
+<ul>
+<li><b>afirmações em prosa</b> = sentenças com mais de 3 palavras, fora de tabelas, títulos, listas e citações
+recuadas. A lista e a tabela não contam porque nelas o número já é o próprio dado.</li>
+<li><b>algarismos citados</b> = toda ocorrência de <code>\d+([.,]\d+)?</code> no corpo da ficha. Não deduplica:
+8100 e 8.100 contam dois.</li>
+<li><b>fórmulas e unidades compostas</b> = expressão de unidade com barra (<code>MPa</code>, <code>kg/m³</code>,
+<code>t/ha</code>). Não há equação algébrica nas fichas.</li>
+<li><b>remissões a página</b> = ocorrências de <code>p. N</code> / <code>PDF p. N</code> no corpo.</li>
+</ul>
+<p class="small">Recalcular exige rodar o mesmo gerador: a régua acima é a implementação, não uma descrição dela.
+Contagem com régua diferente dá número diferente e nenhum dos dois é mentira — por isso a régua vai publicada.</p>
+</div>
 <p class="small">O mesmo registro, com as 56 fichas, está custodiado ao lado deste documento em
 <code>docs/analyses/bambu-estrutural/conferencia/curadoria-bambu-estrutural.json</code> — é este arquivo que permite
 recalcular a conferência por script, e é o que sustenta a frase “conferido no original” em cada ficha.</p>
@@ -1321,7 +1349,7 @@ original: hash do PDF, tamanho, páginas e metadados de geração do arquivo.</p
       <tr><th>SHA-256 do original</th><td class="mono small">a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7</td></tr>
       <tr><th>Bytes</th><td class="num">2,349,479</td></tr>
       <tr><th>Páginas</th><td class="num">72</td></tr>
-      <tr><th>Palavras no original</th><td class="num">15,490</td></tr>
+      <tr><th>Palavras no original</th><td class="num">15,489</td></tr>
       <tr><th>SHA-256 da ficha</th><td class="mono small">8544a533b0003bdd70edf90cd0989f4b9497a820689041ad374e82fd7136a357</td></tr>
     </table>
   </details>
