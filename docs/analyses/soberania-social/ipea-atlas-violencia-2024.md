@@ -1,5 +1,5 @@
 ---
-tipo_documental: ficha-dado-secundario
+tipo_documental: ficha-academica
 titulo: Atlas da Violência 2024
 autores: Daniel Cerqueira e Samira Bueno (coordenadores)
 instituicoes: Ipea e Fórum Brasileiro de Segurança Pública

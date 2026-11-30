@@ -1,3 +1,13 @@
+---
+tipo_documental: instrumento-de-pesquisa
+titulo: "Régua para obra de dado secundário — Atlas da Violência (Ipea/FBSP)"
+estado_documental: em-revisao-documental
+responsavel_curadoria: Fabio Takwara
+frente: SOBERANIA-SOCIAL
+gaveta: soberania-social
+data_revisao: 2026-11-30
+---
+
 # Régua para obra de DADO SECUNDÁRIO — Atlas da Violência (Ipea/FBSP)
 
 Esta régua é diferente da régua de obra teórica, e a diferença não é de forma: é de natureza do que se

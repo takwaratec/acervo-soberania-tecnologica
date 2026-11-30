@@ -1,3 +1,13 @@
+---
+tipo_documental: sintese-critica
+titulo: "Curadoria das obras custodiadas — estado e método"
+estado_documental: em-revisao-documental
+responsavel_curadoria: Fabio Takwara
+frente: SOBERANIA-SOCIAL
+gaveta: soberania-social
+data_revisao: 2026-11-30
+---
+
 # Curadoria das obras custodiadas — estado e método
 
 Frente SOBERANIA-SOCIAL · aberto em 2026-11-30 · substitui a ficha curta por leitura integral
