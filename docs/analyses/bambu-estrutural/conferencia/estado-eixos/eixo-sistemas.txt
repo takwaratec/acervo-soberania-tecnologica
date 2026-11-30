@@ -1,3 +1,7 @@
+<!-- ESCRITO SOBRE 42 FICHAS; 64 das 65 âncoras (98%) vêm do núcleo estrutural de 24.
+Verificado em 2026-11-30. Ainda assim, precisa ser conferido na reescrita: 1 âncora vem de ficha
+fora do núcleo (03, panorama de tratamentos) e essa linha deve ser removida ou reancorada.
+-->
 ## Sistemas construtivos, ligações, normas e desempenho
 
 Quatro perguntas práticas organizam este eixo: o que já se construiu com bambu portante, como as peças se encontram, o que a norma deixa calcular e o que a obra mostra depois de entregue. As fichas respondem em qualidades desiguais — levantamento de campo, revisão que reúne números alheios, simulação sem protótipo, patente sem série experimental.

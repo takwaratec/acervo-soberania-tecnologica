@@ -16,9 +16,19 @@ ESTADO = CONF / "estado-eixos"
 F = json.load(open("/tmp/dossie_bambu/dossie_bruto.json"))["fichas"]
 DESF = json.load(open("/tmp/dossie_bambu/desfechos.json"))
 TRAT = {"02", "09", "10", "23", "31", "35", "37", "40", "48", "49", "50", "52", "55", "56", "57", "58"}
+NUCLEO = {"04", "05", "07", "08", "12", "17", "21", "26", "28", "29", "30", "32", "34", "36",
+          "38", "39", "41", "43", "44", "45", "46", "47", "51", "53"}
 EST = [f for f in F if f["id"] not in TRAT]
+FORA = [f for f in EST if f["id"] not in NUCLEO]
+EST = [f for f in EST if f["id"] in NUCLEO]
 TRATADAS = [f for f in F if f["id"] in TRAT]
 
+MOTIVO = {"06": "propagação e muda", "11": "fitorremediação de cobre", "13": "ecologia de floresta",
+          "14": "fitorremediação de chumbo", "15": "química de extrato", "16": "mercado e matéria-prima",
+          "18": "fenologia de floresta", "19": "combustão (fogão)", "20": "entomologia",
+          "22": "ciclo de vida", "24": "ecologia de floresta", "25": "ecologia de floresta",
+          "27": "floresta e clima", "33": "uso e energia", "42": "política e cadeia",
+          "54": "entomologia", "01": "polpa celulósica", "03": "panorama de tratamentos"}
 ROT_TIPO = {"NEGATIVA_INDEVIDA": "Negativa indevida", "SUJEITO": "Sujeito trocado", "VALOR": "Valor",
             "PAGINA": "Página", "NOME": "Nome", "UNIDADE": "Unidade",
             "AUSENTE_NA_FONTE": "Ausente na fonte", "OMISSAO": "Omissão", "INVERSAO": "Inversão",
@@ -170,6 +180,11 @@ indice = "".join(f'<a href="#f{f["id"]}"><span class="mono">{f["id"]}</span> {ht
 
 # ---------------------------------------------------------------- estado da arte
 def bloco_estado():
+    return ('<div class="danger"><b>Estado da arte retirado de circulação.</b> A versão anterior foi escrita '
+            'sobre 42 fichas e misturava ecologia, fitorremediação, cultivo, entomologia e combustão com '
+            'estrutura. Medido depois: no eixo do material, 43 de 50 âncoras (86%) vinham de ficha fora do '
+            'núcleo; no eixo do território, 68 de 68 (100%). Fica retirado e será reescrito só sobre as 24 '
+            'fichas do núcleo — a lista de escopo está em ESCOPO_FRENTE_ESTRUTURAL.md.</div>')
     if not ESTADO.exists():
         return '<p class="vazio">Estado da arte em produção — esta seção é preenchida quando os três eixos voltarem.</p>'
     partes = []
@@ -270,7 +285,7 @@ H = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <header>
   <div class="kicker">Acervo Soberania Tecnológica · frente bambu estrutural · documento de trabalho</div>
   <h1>Onde cada achado está no original<br>— e o estado da arte que sai daí</h1>
-  <p class="sub">Esta peça cobre <b>somente a frente estrutural</b>. Tratamento, preservação e boro/cobre ficaram
+  <p class="sub">Esta peça cobre <b>somente o núcleo estrutural</b>. Tratamento, preservação e boro/cobre ficaram
   de fora por decisão de escopo, e estão listados no fim para não desaparecerem. Cada achado traz o literal da
   página de onde veio, ao lado do que a ficha afirmava.</p>
   <div class="chips">
@@ -335,7 +350,7 @@ H = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 </section>
 
 <section>
-  <h2>Estado da arte — derivado destas 42 fichas</h2>
+  <h2>Estado da arte — retirado para reescrita sobre o núcleo</h2>
   {bloco_estado()}
 </section>
 
@@ -353,6 +368,13 @@ H = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
   <div class="card">
     <ul>{''.join(f"<li><b>{f['id']}</b> {html.escape((f['meta'].get('titulo') or f['ficha'])[:110])}</li>" for f in sorted(TRATADAS, key=lambda x: x['id']))}</ul>
   </div>
+
+  <h2 style="margin-top:30px">Também fora — {len(FORA)} fichas que estão na gaveta mas não medem estrutura</h2>
+  <div class="danger"><b>Segunda contaminação, declarada.</b> Estas fichas ficam na gaveta de bambu por
+  tratarem de bambu — mas cada uma mede outra coisa: floresta, metal no solo, inseto, muda, combustão,
+  cadeia. Nenhuma mede colmo, painel, compósito, ligação ou sistema construtivo, e por isso nenhuma entra
+  nos gráficos nem no estado da arte desta frente.</div>
+  <div class="card"><ul>{''.join(f"<li><b>{f['id']}</b> {html.escape(MOTIVO.get(f['id'],''))} — {html.escape((f['meta'].get('titulo') or f['ficha'])[:78])}</li>" for f in sorted(FORA, key=lambda x: x['id']))}</ul></div>
 </section>
 
 <section>

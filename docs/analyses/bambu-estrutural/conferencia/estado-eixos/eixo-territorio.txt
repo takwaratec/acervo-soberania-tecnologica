@@ -1,3 +1,11 @@
+<!-- ANEXO RETIRADO — não é estado da arte desta frente.
+
+Este texto foi escrito sobre 42 fichas, antes do corte de escopo que isolou o núcleo estrutural de 24.
+O eixo do material teve 43 de 50 âncoras (86%) vindas de ficha fora do núcleo; o eixo do território,
+68 de 68 (100%). Fica preservado como material lido, para uso na frente de onde cada fonte vem.
+Não citar como estado da arte. Ver conferencia/ESCOPO_FRENTE_ESTRUTURAL.md.
+-->
+
 ## O território e a cadeia — onde o bambu estrutural nasce
 
 Antes do colmo em obra, existe um lugar: uma mancha de floresta que floresce, morre e volta em bloco. Este eixo reúne as fontes sobre esse lugar — extensão, ritmo, espécie, viveiro, mercado, praga, serviço ambiental e resíduo.

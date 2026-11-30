@@ -98,6 +98,73 @@ frente. Serão retomadas na frente de tratamento, na ordem definida pelo soberan
 ao tratamento genérico. Fica listada aqui, na frente de tratamento, até o soberano decidir se ela migra para
 a gaveta de boro. Não foi movida unilateralmente.
 
+## Terceira revisão de escopo — só o núcleo estrutural (decisão do soberano em 2026-11-30)
+
+A separação anterior (42 × 16) ainda deixava dentro do estado da arte material que **não é corpo estrutural**:
+o fogão Rocket (19), fitorremediação de cobre e chumbo (11, 14), cultivo in vitro e minijardim clonal (06),
+fenologia e ciclo de floração (13, 18, 24, 25, 27), entomologia (20, 54), oligoelementos/antimicrobianos (15),
+florestas e clima (33), e análise de ciclo de vida (22) — mais duas panorâmicas (16, 42).
+
+Cada uma dessas obras é boa no que faz. Nenhuma mede **colmo, painel, compósito, ligação ou sistema
+construtivo**. O critério desta vez é o objeto medido, não o material citado: **a obra tem de medir ou
+dimensionar o bambu como elemento construtivo.**
+
+### NÚCLEO — 24 fichas (2.532 páginas, 44 achados, 16 materiais)
+
+```
+04  Scharfenberg 2024 ... flexão de três espécies
+05  RMAT 2024 ........... bioconcreto com partículas de bambu
+07  Godoy Jr 2024 ....... pré-tratamento alcalino e densificação
+08  Sá 2022 ............. bambu densificado, propriedades
+12  Santos 2020 ......... compósito bambu + resíduo industrial
+17  Tarverdi 2024 ....... painéis de colmo achatado colado
+21  Santos 2024 ......... narrativa tectônica (projeto estrutural)
+26  Marçal 2018 ......... normas internacionais comparadas
+28  Rusch 2019 .......... painéis laminados
+29  Alves 2025 .......... bambu engenheirado / CLB
+30  China 2019 .......... revisão de ligações
+32  Ruggiero 2021 ....... estruturas reticuladas + fabricação digital
+34  Gutiérrez 2014 ...... umidade e tração na Guadua
+36  Cordero 1990 ........ casa de painéis bambu-argamassa
+38  Bussinger 2024 ...... sistemas estruturais na prática
+39  Reghin 2018 ......... laminado colado
+41  ContECC 2025 ........ patologias em obra (Quiosque do Coco)
+43  PUMA 2014 ........... desempenho sísmico bambu-concreto
+44  Mendonça 2018 ....... cinza de bambu no cimento
+45  Martins 2021 ........ industrialização do laminado
+46  ContECC 2025 ........ espécies nativas para construção
+47  Pereira 2012 ........ Projeto Bambu
+51  Pandoli 2023 ........ patente de microrreator
+53  Moreira-Silva 2022 .. patente de bambu protendido
+```
+
+### FORA — 18 fichas, por motivo declarado
+
+```
+06  minijardim clonal .......... propagação/muda
+11, 14  fitorremediação ....... metal no solo, não no colmo
+13, 18, 24, 25, 27  floresta e clima ... ecologia de floresta, não material
+15  extratos antimicrobianos ... química de extrato
+16  mercado/matéria-prima ..... panorama comercial
+19  fogão Rocket ............... combustão, não estrutura
+20, 54  entomologia ............. inseto, não material
+22  ACV ....................... ciclo de vida do colmo, não propriedade
+33  review neotropical ........ uso e energia
+42  iniciativas de cadeia ..... política e cadeia, não estrutura
+```
+
+### O que isso faz com o estado da arte
+
+O estado da arte foi escrito com 42 fichas e ficou **comprometido no eixo do material e no eixo do território**:
+
+- **eixo do material**: 43 das 50 âncoras (86%) vinham de fichas fora do núcleo;
+- **eixo do território**: 68 de 68 (100%) — o eixo inteiro é ecologia e cadeia, não estrutura;
+- **eixo de sistemas e normas**: 1 de 65 (2%) — este sobrevive quase inteiro.
+
+Os três eixos ficam **retirados de circulação** até serem reescritos sobre as 24. O material já lido não se
+perde: os dois eixos descartados viram anexo declarado, para uso na frente de onde vêm, e o texto novo sai
+só do núcleo. **Nada será recalculado em cima de número de ficha fora do núcleo.**
+
 ## O que não foi feito nesta etapa, e por quê
 
 **As fichas não foram fisicamente movidas de pasta.** Elas são citadas por `estado-da-arte.md`,

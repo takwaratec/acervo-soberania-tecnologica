@@ -1,3 +1,11 @@
+<!-- ANEXO RETIRADO — não é estado da arte desta frente.
+
+Este texto foi escrito sobre 42 fichas, antes do corte de escopo que isolou o núcleo estrutural de 24.
+O eixo do material teve 43 de 50 âncoras (86%) vindas de ficha fora do núcleo; o eixo do território,
+68 de 68 (100%). Fica preservado como material lido, para uso na frente de onde cada fonte vem.
+Não citar como estado da arte. Ver conferencia/ESCOPO_FRENTE_ESTRUTURAL.md.
+-->
+
 ## O material — espécies, propriedades mecânicas, painéis e compósitos
 
 Este eixo reúne treze fichas que medem o bambu em três estados: o colmo ou a ripa, quase natural; o elemento densificado, o colmo prensado a quente até perder espessura; e o produto engenheirado — painel colado, compósito com resina, bioconcreto. A distinção governa os números abaixo: a mesma espécie aparece nos três estados com valores que não se conversam. Resistências vêm em MPa (megapascal; 1 MPa ≈ 10 kgf/cm²) e rigidezes em GPa (1 GPa = 1.000 MPa). **MOR** é a tensão de ruptura na flexão; **MOE** é o módulo de elasticidade, a rigidez — quanto o material se deforma sob carga.
