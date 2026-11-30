@@ -100,7 +100,7 @@ no Livro II, cap. VI: a lei é definida por duas generalidades simultâneas — 
 
 Duas operações merecem registro porque a ficha as encontrou no texto:
 
-- **redução ao absurdo** — o direito do mais forte «n'est pas un droit» porque a força não obriga (l.175);
+- **redução ao absurdo** — o direito do mais forte «n'est jamais assez fort pour être toujours le maitre, s'il ne transforme sa force en droit» (l.189), e a conclusão do capítulo: «force ne fait pas droit» (l.192);
 - **aritmética política** — a proporção entre soberano, governo e povo é tratada como média proporcional
   (l.387, l.390), com a advertência de que a precisão geométrica «n'a point lieu dans les quantités
   morales» (l.395).
@@ -117,7 +117,7 @@ indépendance de tous les autres, & dans une excessive dépendance de la Cité»
 ces mêmes volontés les plus & les moins qui s'entredétruisent» (l.277). E o que a generaliza «est moins le
 nombre des voix, que l'intérêt commun qui les unit» (l.288).
 
-**O povo não se corrompe; se engana.** «Jamais on ne corrompe le peuple, mais souvent on le trompe»
+**O povo não se corrompe; se engana.** «Jamais on ne corrompt le peuple, mais souvent on le trompe»
 (l.276). E a causa é institucional: facções destroem a generalidade do resultado, e uma facção dominante
 a anula (l.278).
 
@@ -139,8 +139,7 @@ foible» (l.407); e «plus l'Etat s'agrandit, plus la liberté diminue» (l.390)
 **A modernização por imitação é condenada por nome.** Pedro, o Grande: «il a d'abord voulu faire des
 Allemands, des Anglois, quand il faloit commencer par faire des Russes» (l.335).
 
-**A constituição real está nos costumes.** «Les mœurs, des coutumes, & sur-tout de l'opinion ; partie
-inconnue à nos politiques, mais de laquelle dépend le succès de toutes les autres» (l.367).
+**A constituição real está nos costumes.** «des mœurs, des coutumes, & sur-tout de l'opinion ; partie inconnue à nos politiques, mais de laquelle dépend le succès de toutes les autres» (l.367).
 
 ## 7. Metodologia desta ficha
 
@@ -578,7 +577,7 @@ O capítulo termina com um ajuste de contas com Grotius. A falta de exatidão la
 3. «La vérité ne mene point à la fortune, & le peuple ne donne ni ambassades, ni chaires, ni pensions» (l.273) — A verdade não leva à fortuna, e o povo não dá embaixadas, nem cátedras, nem pensões.
 
 ## Livre II, Chapitre III — Si la volonté générale peut errer
-**Argumento do capítulo.** A resposta é uma distinção que sustenta todo o resto da obra. A vontade geral «est toujours droite & tend toujours à l'utilité publique» — mas disso não se segue que as deliberações do povo tenham a mesma retidão: «On veut toujours son bien, mais on ne le voit pas toujours» (l.276). O povo não se corrompe; **se engana**. «Jamais on ne corrompe le peuple, mais souvent on le trompe» (l.276).
+**Argumento do capítulo.** A resposta é uma distinção que sustenta todo o resto da obra. A vontade geral «est toujours droite & tend toujours à l'utilité publique» — mas disso não se segue que as deliberações do povo tenham a mesma retidão: «On veut toujours son bien, mais on ne le voit pas toujours» (l.276). O povo não se corrompe; **se engana**. «Jamais on ne corrompt le peuple, mais souvent on le trompe» (l.276).
 
 Daí a diferença decisiva entre **vontade de todos** e **vontade geral** (l.277). A segunda olha só o interesse comum; a primeira olha o interesse privado e é mera soma de vontades particulares. O procedimento que extrai uma da outra é aritmético: «ôtez de ces mêmes volontés les plus & les moins qui s'entredétruisent, reste pour somme des différences la volonté geral» (l.277).
 
@@ -592,7 +591,7 @@ A conclusão prática é uma regra de desenho institucional: «il importe donc p
 
 **Citações-chave.**
 1. «On veut toujours son bien, mais on ne le voit pas toujours» (l.276) — Quer-se sempre o próprio bem, mas não se o vê sempre.
-2. «Jamais on ne corrompe le peuple, mais souvent on le trompe» (l.276) — Nunca se corrompe o povo, mas frequentemente se o engana.
+2. «Jamais on ne corrompt le peuple, mais souvent on le trompe» (l.276) — Nunca se corrompe o povo, mas frequentemente se o engana.
 3. «Il n'y a plus de volonté générale, & l'avis qui l'emporte n'est qu'un avis particulier» (l.278) — Já não há vontade geral, e o parecer que vence é apenas um parecer particular.
 
 ## Livre II, Chapitre IV — Des bornes du pouvoir souverain
@@ -684,7 +683,7 @@ A tese é sobre **tempo**, não sobre virtude. «Les Peuples ainsi que les homme
 
 Rousseau admite exceções, e as nomeia: há épocas violentas em que revoluções fazem sobre os povos o que certas crises fazem sobre os indivíduos — «où l'horreur du passé tient lieu d'oubli» (l.333). Esparta no tempo de Licurgo, Roma depois dos Tarquínios, a Holanda e a Suíça depois da expulsão dos tiranos (l.333). Mas são raras, e não se repetem para o mesmo povo: «On peut acquérir la liberté ; mais on ne la recouvre jamais» (l.334).
 
-O capítulo fecha com o exemplo da Rússia, e é uma das passagens mais duras da obra. Pedro tinha «le génie imitativo» e não o gênio verdadeiro, «celui qui crée & fait tout de rien» (l.335). Viu que seu povo era bárbaro, «il n'a point vu qu'il n'étoit pas mur pour la police»; quis civilizá-lo quando cumpria aguerri-lo; «il a d'abord voulu faire des Allemands, des Anglois, quand il faloit commencer par faire des Russes» (l.335). E impediu seus súditos de se tornarem o que poderiam ser, persuadindo-os de que eram o que não são (l.335).
+O capítulo fecha com o exemplo da Rússia, e é uma das passagens mais duras da obra. Pedro tinha «le génie imitatif» e não o gênio verdadeiro, «celui qui crée & fait tout de rien» (l.335). Viu que seu povo era bárbaro, «il n'a point vu qu'il n'étoit pas mur pour la police»; quis civilizá-lo quando cumpria aguerri-lo; «il a d'abord voulu faire des Allemands, des Anglois, quand il faloit commencer par faire des Russes» (l.335). E impediu seus súditos de se tornarem o que poderiam ser, persuadindo-os de que eram o que não são (l.335).
 
 **Categorias e conceitos mobilizados.** aptidão do povo; juventude e velhice dos povos; revolução como exceção; costume e preconceito; imitação × criação.
 
@@ -846,7 +845,7 @@ O fecho é duplo. Primeiro a advertência: não há governo tão sujeito a guerr
 
 **Categorias e conceitos mobilizados.** separação entre legislativo e executivo; corrupção do legislador; democracia como limite; condições da democracia; princípio do governo (virtude); liberdade perigosa × servidão tranquila.
 
-**Achados com âncora.** A união de legislativo e executivo produz «um Governo sem Governo» (l.429). A corrupção do legislador é pior que o abuso da lei pelo governo (l.430). A democracia verdadeira nunca existiu nem existirá (l.431). Rousseau corrige Montesquieu explicitamente, e o faz nomeando-o (l.434).
+**Achados com âncora.** A união de legislativo e executivo produz «un Gouvernement sans Gouvernement» (l.429). A corrupção do legislador é pior que o abuso da lei pelo governo (l.430). A democracia verdadeira nunca existiu nem existirá (l.431). Rousseau corrige Montesquieu explicitamente, e o faz nomeando-o (l.434).
 
 **Citações-chave.**
 1. «Il n'a jamais existé de véritable Démocratie, & il n'en existera jamais» (l.431) — Nunca existiu verdadeira Democracia, e nunca existirá.
@@ -1245,7 +1244,7 @@ Unanimidade × pluralidade; dois Estados em um; aclamação servil; consentiment
 
 1. «Décider que le fils d'une esclave nait esclave, c'est décider qu'il ne nait pas homme» (l.607) — "Decidir que o filho de uma escrava nasce escravo é decidir que não nasce homem."
 2. «habiter le territoire c'est se soumettre à la souveraineté» (l.608) — "habitar o território é submeter-se à soberania."
-3. «quand l'avis contraire au mien l'emporte, cela ne prouve autre chose sinon que je m'étois trompé» (l.610) — "quando o parecer contrário ao meu prevalece, isso não prova outra coisa senão que eu me enganara."
+3. «Quand donc l'avis contraire au mien l'emporte, cela ne prouve autre chose sinon que je m'étois trompé» (l.610) — "quando o parecer contrário ao meu prevalece, isso não prova outra coisa senão que eu me enganara."
 
 ## Livre IV, Chapitre III — [título não legível no bloco] (eleições: escolha e sorte)
 **Argumento do capítulo.** O bloco termina em meio a um capítulo sobre o modo de eleger príncipes e magistrados, cujo título não consta. Rousseau parte da definição já dada: as eleições do Príncipe e dos Magistrados são atos complexos, e há duas vias para proceder, "a saber, a escolha e a sorte"; uma e outra foram empregadas em diversas Repúblicas, e ainda se vê uma mistura muito complicada das duas na eleição do Doge de Veneza (l.616).
