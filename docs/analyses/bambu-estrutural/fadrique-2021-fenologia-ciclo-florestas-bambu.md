@@ -129,3 +129,9 @@ Relaciona-se a estudos de distribuição e ciclo de *Guadua*, distúrbio por bam
 - **Não autoriza tratar os fluxos de carbono/gás como balanço fechado** sem a incerteza que o próprio
   artigo declara.
 
+## Localização por página (conferência 2026-11-30)
+
+A ficha não trazia localizador; a página foi conferida por extração do PDF.
+
+- Ciclo de aproximadamente **28 anos** e floração gregária — PDF p. 2.
+- Nova coorte no sub-bosque por **10 a 13 anos** antes de dominar o dossel — PDF p. 2.

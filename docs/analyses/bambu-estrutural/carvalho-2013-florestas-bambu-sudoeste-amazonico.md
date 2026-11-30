@@ -122,3 +122,12 @@ O artigo se relaciona a pesquisas sobre *Guadua*, distúrbio por bambu, fogo, bi
 - **Não autoriza idade nem data de ciclo** de floração: essa é outra fonte (Van doninck 2020, Fadrique
   2021).
 
+## Localização por página (conferência 2026-11-30)
+
+A ficha não trazia localizador para os números abaixo; a página foi conferida por extração do PDF e fica
+registrada aqui para que qualquer afirmação derivada desta obra possa ser ancorada.
+
+- **161.500 km²** de floresta dominada por bambu — PDF p. 1 (resumo e conclusão).
+- **330 km²** de área média de uma população em floração, e **2.570 km²** da maior mancha — PDF p. 5.
+- **74 populações** em floração e mortalidade entre 2001 e 2008 — PDF p. 8.
+- Ciclo médio de **27 a 28 anos** — PDF p. 9.

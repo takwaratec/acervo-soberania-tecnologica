@@ -12,7 +12,7 @@ from md_html import md_para_html
 REPO = pathlib.Path("/tmp/wtcobre")
 DOCS = REPO / "docs/analyses/bambu-estrutural"
 CONF = DOCS / "conferencia"
-ESTADO = pathlib.Path("/tmp/teco-bambu-estrutural-r1/ESTADO")
+ESTADO = CONF / "estado-eixos"
 F = json.load(open("/tmp/dossie_bambu/dossie_bruto.json"))["fichas"]
 DESF = json.load(open("/tmp/dossie_bambu/desfechos.json"))
 TRAT = {"02", "09", "10", "23", "31", "35", "37", "40", "48", "49", "50", "52", "55", "56", "57", "58"}
@@ -173,11 +173,16 @@ def bloco_estado():
     if not ESTADO.exists():
         return '<p class="vazio">Estado da arte em produção — esta seção é preenchida quando os três eixos voltarem.</p>'
     partes = []
-    for nome, titulo in [("eixo-material.md", "O material"), ("eixo-sistemas.md", "Sistemas, normas e desempenho"),
-                         ("eixo-territorio.md", "O território e a cadeia")]:
+    for nome in ["intro.txt", "eixo-material.txt", "eixo-sistemas.txt", "eixo-territorio.txt"]:
         p = ESTADO / nome
         if p.exists():
-            partes.append(f'<section class="eixo">{md_para_html(p.read_text(encoding="utf-8"))}</section>')
+            txt_eixo = p.read_text(encoding="utf-8")
+            if nome != "intro.txt":
+                txt_eixo = re.sub(r"^## ", "# ", txt_eixo, count=1, flags=re.M)  # título do eixo vira h2
+            partes.append(f'<section class="eixo">{md_para_html(txt_eixo)}</section>')
+    partes.append('<p class="nota-ancora"><b>Convenção de âncora.</b> Cada afirmação traz a ficha e a página. '
+                  'Quando a ficha não imprimia localizador, a página foi conferida por extração do PDF e está '
+                  'declarada na ficha correspondente — nenhuma página foi inventada.</p>')
     return "".join(partes) or '<p class="vazio">Estado da arte ainda não escrito.</p>'
 
 
@@ -233,7 +238,10 @@ article.ficha>.corpo{padding:8px 18px 18px}
 .vazio{font-size:13px;color:var(--suave);font-style:italic}
 .eixo{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:6px 22px 18px;margin:16px 0}
 .eixo h2{font-size:19px;text-transform:none;letter-spacing:-.01em;color:var(--tinta);border-bottom:1px solid var(--linha)}
-.eixo h3{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--suave);margin-top:1.4em}
+.eixo h3,.eixo h4{font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--suave);margin:1.6em 0 .5em;font-weight:700}
+.eixo li strong{font-weight:500;color:#111}
+.eixo li{font-size:15.5px;margin:.5em 0}
+.eixo code{font-size:11.5px}
 .eixo ul{margin:.4em 0 .9em;padding-left:1.1em}.eixo li{margin:.4em 0}
 .eixo code{background:#f2ede2;padding:1px 5px;border-radius:3px;font-size:12.5px}
 .danger{border-left:4px solid var(--fail);background:#fdf3f2;padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0}
