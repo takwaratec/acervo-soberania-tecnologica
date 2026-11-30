@@ -4,7 +4,7 @@ titulo: Formação Econômica do Brasil
 autores: Celso Furtado
 ano: 1959
 identificador: ausente-na-fonte
-edicao_conferida: 32. ed. São Paulo: Companhia Editora Nacional, 2003 (Biblioteca Universitária)
+edicao_conferida: "32. ed. São Paulo: Companhia Editora Nacional, 2003 (Biblioteca Universitária)"
 proveniencia: texto reconhecido do exemplar digitalizado no Internet Archive (item celso-furtado-formacao-economica-do-brasil-companhia-editora-nacional-2003); arquivo privado, não redistribuído
 estado_documental: em-revisao-documental
 homologacao_automatica: false
