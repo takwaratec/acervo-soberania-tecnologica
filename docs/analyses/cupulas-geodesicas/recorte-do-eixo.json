@@ -1,5 +1,5 @@
 {
- "schema": "ACERVO_RECORTE_EIXO/6",
+ "schema": "ACERVO_RECORTE_EIXO/7",
  "gaveta": "cupulas-geodesicas",
  "frente": "CUPULAS-GEODESICAS",
  "gerado_em": "2026-11-30",
@@ -151,8 +151,8 @@
    "origem_sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
    "texto_extraido_sha256": "fe3e6d28bb3d2e17d239a3ad8f1dfb6a117aadf4f365d39abae1d921ae1e8bbf",
    "origem_heranca": "AQUISICAO_20261130",
-   "sha256": "ef4cb839fba0a643d4dc797926b5c0ba9cb83dd2ceb7b951f8254a4b54a41c61",
-   "bytes": 7817
+   "sha256": "bcc0beee5693c4302131cfc1db579498cb2736b67dd40914dfd858dea0a38655",
+   "bytes": 9193
   },
   {
    "gaveta": "cupulas-geodesicas",
@@ -368,8 +368,28 @@
   ]
  },
  "osaka": {
-  "estado": "nao obtida como estudo",
-  "o_que_existe": "descricao de projeto (arquivo Kawaguchi, Wayback)",
-  "decisao": "do soberano - citar como contexto declarado ou retirar do artigo"
+  "decisao": "RETIRADA do artigo por decisao do soberano em 30/11 - nem como contexto",
+  "registro": "13-politica-de-descarte.md secao 3"
+ },
+ "extracoes": {
+  "status": "TODAS FEITAS",
+  "fichas_com_texto_extraido_sha256": 12,
+  "total_fichas": 12,
+  "metodo": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "nada_depende_de": "04_canonical/"
+ },
+ "retificacao_20261130": {
+  "stamm_velez": "conexoes NAO pertencem a gaveta de cupulas - eixo de conexoes/sistemas estruturais em bambu (frente bambu-estrutural)",
+  "minke_divergencia": {
+   "estado": "NAO SEI",
+   "medido": {
+    "git_grep_origin_main": "0 hits",
+    "bambu_estrutural_82_arquivos": "nenhum Minke, nenhum cita",
+    "_privado_981_pdfs": "0 por nome",
+    "rclone_gdrive_custodia_e_pessoal_ro": "0"
+   },
+   "acao": "ficha mantida com divergencia declarada no topo; nao se apaga por divergencia",
+   "pendente": "caminho da ficha da frente bambu"
+  }
  }
 }

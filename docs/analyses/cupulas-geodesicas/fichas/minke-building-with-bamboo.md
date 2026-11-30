@@ -39,6 +39,29 @@ homologacao_automatica: false
 > technology of a sustainable architecture"** — não é o título. Registrar a forma exata importa: buscar
 > pelo título abreviado não acha a obra, e foi por isso que ela passou batido.
 
+## DIVERGÊNCIA DE REGISTRO — declarada, não resolvida
+
+**O soberano informou (30/11/2026) que esta obra "já tem ficha produzida hoje pela frente
+bambu-estrutural" e que "a obra dele já está custodiada".** Medi e **não encontrei**:
+
+| onde procurei | resultado |
+|---|---|
+| `git grep -il minke origin/main` | **0 hits** em todo o repositório |
+| `docs/analyses/bambu-estrutural/` (82 arquivos) | nenhum arquivo de Minke; nenhuma ficha o cita |
+| `_privado/` (981 PDFs, busca por nome) | **0** arquivos com "minke" |
+| remotes `gdrive-custodia` e `gdrive-pessoal-ro` | **0** resultados |
+
+**O que existe de fato naquela gaveta:** `bussinger-2024-bambu-sistemas-estruturais.md` (dissertação
+FAU-USP sobre sistemas estruturais contemporâneos em bambu) e `adier-2023-propriedades-tratamento-bambu.md`
+(Buildings 13:2449, revisão sistemática PRISMA) — **nenhuma das duas cita Minke**.
+
+**Como esta ficha se posiciona enquanto a divergência existe:** ela **não se declara dona do registro**.
+Se a ficha da frente `bambu-estrutural` existir (por exemplo, em worktree ainda não publicada), **ela é a
+dona**, e esta passa a ser **duplicata** — que se resolve por nota e ponteiro, nunca por apagar. Duas
+fontes discordando é **`NÃO SEI`**, e `NÃO SEI` não autoriza remoção.
+
+**Pendente:** o caminho exato da ficha/obra na frente de bambu, para reconciliar.
+
 ## Escopo
 
 Manual técnico-construtivo de bambu. Cobre a planta, corte e tratamento, propriedades físicas, juntas,

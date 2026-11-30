@@ -77,7 +77,11 @@ exemplo de **estrutura leve de grande vão**. Isso é **contexto histórico**, n
 | **citar como contexto, declarando a fonte descritiva** | situa a linhagem das estruturas de grande vão | leitor pode ler como se fosse estudo; **só é seguro se a frase disser que é descrição de projeto** |
 | **retirar do artigo** | nada se perde de sustentação — não havia | perde-se um elo histórico, se o elo importava |
 
-**Recomendação registrada:** a seção 3.6 do artigo é *"estruturas leves de grande vão: Osaka 1970 como
+**DECISÃO DO SOBERANO (30/11/2026): retirar.** Osaka **não será citada** no artigo — nem como contexto.
+A seção 3.6 sai do texto. A fonte descritiva que existe não sustenta nem o papel de contexto, e o soberano
+decidiu que o elo histórico não compensa o risco de leitura como evidência.
+
+**Recomendação anterior (superada pela decisão acima, preservada como registro):** a seção 3.6 do artigo é *"estruturas leves de grande vão: Osaka 1970 como
 contexto"* — **o próprio título já diz "contexto"**. Se a frase se mantiver assim, citar é honesto. Se em
 algum ponto Osaka aparecer como evidência de desempenho, **sai**. A decisão é editorial e é do soberano.
 
@@ -91,3 +95,22 @@ algum ponto Osaka aparecer como evidência de desempenho, **sai**. A decisão é
    leitura é custódia de existência, não de conteúdo.
 4. **Achado negativo também se custodia quando é evidência** — o caso EEFIT: o relatório vale justamente
    por provar que a literatura não trata do objeto.
+
+## 5. Retificação de escopo recebida em 30/11
+
+**Ordem do soberano:** *"retifico a minha orientação: as conexões do Stamm e do Vélez não têm nada a ver
+com domos geodésicos."*
+
+**Consequência aplicada:** as conexões de **Jörg Stamm** e **Simón Vélez** — inclusive a de tubo metálico
+dentro da cana e o nó MERO que aparecem no livro de Minke — **não entram** nesta gaveta como objeto
+próprio. Elas pertencem ao eixo de **conexões e sistemas estruturais em bambu**, que é da frente
+`bambu-estrutural`.
+
+**O que permanece:** em Minke, essas conexões são citadas **como parte da descrição do sistema de domo de
+bambu** (o que faz a cúpula possível), não como fichamento de conexão. Se a frente de bambu quiser fichar
+a conexão, ela o faz na gaveta dela — e aqui não se escreve ficha de conexão.
+
+**E o achado que fica registrado para a outra frente:** a ficha `adier-2023-propriedades-tratamento-bambu.md`
+já existe em `bambu-estrutural` (Buildings 13(10):2449, De La Salle University) — é a **revisão sistemática
+PRISMA** sobre propriedades mecânicas, tratamentos e normatização. É por ali que se procura a crítica a
+conexões, não nesta gaveta.
