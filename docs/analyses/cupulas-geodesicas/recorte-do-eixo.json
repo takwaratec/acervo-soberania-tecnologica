@@ -1,0 +1,128 @@
+{
+ "schema": "ACERVO_RECORTE_EIXO/1",
+ "gaveta": "cupulas-geodesicas",
+ "frente": "CUPULAS-GEODESICAS",
+ "gerado_em": "2026-11-30",
+ "medido_em": "2026-11-29",
+ "ref_de_medicao": {
+  "repo": "takwaratec/acervo-soberania-tecnologica",
+  "branch": "origin/main",
+  "nota": "os sha256 sao do blob em origin/main (git show), nao do disco do worktree"
+ },
+ "recorte": {
+  "total": 9,
+  "por_tipo_documental": {
+   "documento-de-patente": 2,
+   "ficha-cientifica": 4,
+   "ficha-academica": 1,
+   "manual-tecnico": 1,
+   "resenha-academica": 1
+  },
+  "por_gaveta": {
+   "fundamentos": 9
+  },
+  "por_modo": {
+   "STUB": 9,
+   "PROPRIA": 0
+  },
+  "nota_modo": "STUB = a ficha ja existe em outra gaveta e e citada por ponteiro; esta frente nao a edita, nao a move e nao a duplica. PROPRIA = ficha que esta gaveta ainda deve escrever. Hoje o recorte tem 9 stubs e 0 proprias."
+ },
+ "itens": [
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/fuller-1954-building-construction.md",
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1493,
+   "sha256": "91cc62f3586850c314a219a4cb78b6f25d51f08551a59c4705f2b5d849464f87",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/south-1979-building-structure-method.md",
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1484,
+   "sha256": "1a1ea2fb7d0385e4a10bad63c92bb124e81db65902f965fc4bb3466ebf28cc80",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1512,
+   "sha256": "e8210f24f5d45c258a8601d3ed1f41f66150efae8dd6e6ab8ba237cce00b7af1",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/park-et-al-2022-wind-pressure-spherical-domes.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1734,
+   "sha256": "ae0e72a30e17739bfb500dfa5918f994265e709e31caa1a299e948e6e4295032",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1583,
+   "sha256": "1ddf2e7b5e9eecd5afd005de739af8758c550c6f13d854cdecc493cd4f81384a",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 15016,
+   "sha256": "38e5d085e5320ea6ffe7631cfbb52bb8a5ef20b5308d29c64e3ff3f485424a73",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/fema-2021-safe-rooms-tornadoes-hurricanes.md",
+   "tipo_documental": "manual-tecnico",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1333,
+   "sha256": "e2c94af43ec62d4f3c3810d2a2ad9e83adc74b269b4590cd72ca091b193bd377",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/santos-2021-cupula-geodesica-analise-numerica.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "bytes": 2655,
+   "sha256": "c21ef4a1b9bbcec602211add556fe3c63e98cc8ec1b6feaec0ce327fbeea8575",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/fuller-1969-manual-nave-espacial-terra.md",
+   "tipo_documental": "resenha-academica",
+   "estado_documental": "em-revisao-documental",
+   "bytes": 6583,
+   "sha256": "581b6c060a01709a0c6a270935a151a6440e7fb94d3b05f956ce61deda76ed72",
+   "modo": "STUB",
+   "editado_por_esta_frente": false
+  }
+ ],
+ "gaveta_sem_ficha_propria": true,
+ "o_que_falta_para_o_recorte_fechar": [
+  "fichas PROPRIAS do eixo geodésico que ainda nao existem em gaveta nenhuma: Ripper/LILD (4 lacunas P0), Seixas 2024/2025, Barth 2016, Salcido 2016, e as normas aplicaveis",
+  "decisao sobre as 2 publicacoes de Faghih (WREC e periodico): hoje ha 1 ficha; fichar as duas e ato desta frente",
+  "territorio orfao: docs/analyses/fundamentos/ nao tem frente dona (0 de 16 declaram o caminho); as 9 fichas citadas aqui ninguem promete atualizar"
+ ]
+}

@@ -67,7 +67,9 @@ nomenclatura, não ausência de ficha.
 
 ## 2. A herança do Release 1 (DOM-HAB-R1) — inventário real
 
-**917 arquivos, 317 MB.** Estado declarado na governança: *"PESQUISA DOCUMENTAL E PREPARAÇÃO DE
+**917 arquivos, 329.972.713 bytes (314,7 MiB).** ⚠️ *Cifra medida na base local, em `_privado/` — para
+quem clona o repositório ela é `NÃO MEDIDO` (ver o limite no topo do `README.md`). O "317 MB" que circula
+no registro é `du` arredondado, não soma lógica.* Estado declarado na governança: *"PESQUISA DOCUMENTAL E PREPARAÇÃO DE
 AQUISIÇÃO concluída — PRÓXIMO GATE: aquisição A01–A08, aguarda autorização"*.
 
 ### 2.1 Catálogo mestre — 29 fontes, seis blocos

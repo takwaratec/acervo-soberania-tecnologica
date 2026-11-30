@@ -109,3 +109,31 @@ publicada como consolidada; há emendas posteriores a verificar"* — nunca *"é
 **Não declaro o item 2 fechado.** Fechado é o de 2016; a pergunta — *qual é a exigência vigente em
 2026* — segue sem resposta, e isso é uma **lacuna de fonte com motivo medido**, não uma falha de
 execução.
+
+---
+
+## Custódia cumprida — 2026-11-30
+
+Os dois arquivos recuperados **saíram do cache de sessão e estão custodiados**. Ponteiro completo em
+`ponteiro-heranca-dom-hab-r1.json`, nesta mesma gaveta.
+
+| arquivo | bytes | sha256 | Drive |
+|---|---|---|---|
+| `P01-01_ICC_500_2020_Highlights_FEMA.pdf` | 1.444.871 | `429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e` | `1wOsWR5v5nE-ecf_e1sFoP0h` |
+| `P02-02_Burleigh_County_Zoning_Ordinance_2016.pdf` | 853.089 | `edb1d222c624e65bd2dda95f57de2b83b9a6cb329dc1880df928d5cd2a9ed4fa` | `1pG1uLbe6pAQtkQdRghiS2-1` |
+
+Destino: `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/dom-hab-r1-recuperados-20261130`.
+
+**Prova, não listagem:** o hash do provedor (`rclone hashsum SHA256`) bate com o local nos dois, **e**
+um dos arquivos foi **baixado de volta e recalculado** (`edb1d222…` idêntico) — é o teste de reabertura.
+Classe **S1**, sem cifra: corpus publicado, sem dado pessoal, e cifrar custaria a reabertura do auditor.
+
+**O cache desapareceu, e isso confirma o diagnóstico.** Em 2026-11-30 o diretório
+`~/.hermes/cache/scratch/vf/` **não existe mais** — poda de 24 h de ociosidade, exatamente como o
+documento previa. **Nenhum byte se perdeu** porque `_recuperados_20261130/` já tinha cópias idênticas e a
+custódia foi feita a partir dali. Se a custódia tivesse esperado mais um dia, o material recuperado teria
+sido perdido com o cache.
+
+**O que a custódia NÃO faz:** os dois **placeholders continuam no pacote** (481 B e 95 B). Substituir
+muda o pacote que este corpus descreve, e é decisão do soberano — condicionada a esta custódia, que agora
+está cumprida, e ao OAuth do `gdrive-pessoal-rw` que ela exigia.

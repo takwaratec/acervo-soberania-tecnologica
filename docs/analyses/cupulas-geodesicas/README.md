@@ -62,6 +62,10 @@ parciais, 1 refutado. Os bloqueantes e o que mudou por causa deles estão em
 **Segunda auditoria, de conciliação: veredito `DIVERGENTE`** — 14 alvos, 3 confirmados, 6 parciais,
 4 divergentes, 1 não verificável. Em `06-auditoria-conciliacao.md`.
 
+**Dois critérios fecharam em 30/11, sem contrato admitido:** C3 (ponteiro da herança) e C4 (recorte
+enumerado) agora têm arquivo. E C5.b fechou na metade que era da R4: os dois recuperados estão
+custodiados no Drive, verificados por hash do provedor **e** reabertura.
+
 **E o estado de autorização é `NÃO SEI`.** Pela regra das três camadas, faltam duas coisas:
 o **contrato** da frente não existe (a frente está em `EM_SEMENTE`, sem nenhum `submit`), e o
 **catálogo de gavetas** está publicado numa branch, não na `main`. **Nenhum documento desta gaveta é
@@ -76,6 +80,8 @@ homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 | `04-auditoria-teco-e-reparos.md` | o parecer interno, os bloqueantes e o que cada reparo mudou |
 | `05-correcoes-ao-pacote-herdado.md` | o que foi renomeado no pacote, o que **não** foi editado, e por quê |
 | `06-auditoria-conciliacao.md` | a auditoria de ponteiros e registros: **`DIVERGENTE`**, e a autorização é **`NÃO SEI`** |
+| `ponteiro-heranca-dom-hab-r1.json` | **o ponteiro da herança** (C3): pacote `DOM-HAB-R1` por referência, com bytes, contagens e os recuperados custodiados no Drive com `sha256` e `drive_id` |
+| `recorte-do-eixo.json` | **o recorte enumerado** (C4): cada ficha com caminho, `sha256`, gaveta de origem e modo (`STUB` × `PROPRIA`) |
 
 ### A herança — pacote `DOM-HAB-R1`, por referência
 
