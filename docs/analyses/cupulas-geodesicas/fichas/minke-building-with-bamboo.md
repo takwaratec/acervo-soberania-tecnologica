@@ -157,7 +157,9 @@ que ela carrega — e é o tipo de número que sustenta uma afirmação sobre le
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`.
+- **NÃO homologada por este ato.** Fonte da frente `bambu-estrutural`, em fase curatorial; entra na peça de
+  homologação marcada **fora do escopo**. A ata de 30/11/2026 (`15-ata-de-homologacao.md`) registra a
+  exclusão: a homologação das 12 fichas do eixo **não** homologa esta. `estado_documental: em-revisao-documental`.
 - **Análise semântica por unidade: PENDENTE.** A ficha tem página por afirmação e valores tipados do caso
   medido; falta o `papel_semantico`/`modalidade` por unidade.
 - **Edição não confirmada pelo texto** — inferida pela paginação. Confirmar na folha de rosto impressa

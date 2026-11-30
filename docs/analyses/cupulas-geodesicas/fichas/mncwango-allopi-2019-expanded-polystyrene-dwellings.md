@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: "International Journal of Computational Methods and Experimental Measurements, Vol. 7, No. 3 (2019) 212–225, WIT Press"
 identificador: 10.2495/CMEM-V7-N3-212-225
 doi: 10.2495/CMEM-V7-N3-212-225
@@ -333,7 +333,7 @@ achar a página impressa.
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`; homologação é do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`; homologação é do soberano.
 - **Leitura:** integral, 14/14 páginas.
 - **Análise por unidade:** `unidades/A07.unidades.json` — **5 unidades: 3 `PASS`, 2 `REVISAR`**
   (U02, exposição sem instrumentação; U04, 15,8 MPa como diferença).

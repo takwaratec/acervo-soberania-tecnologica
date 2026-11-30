@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: "5th International Congress on Construction History (Chicago, 2015), Proceedings"
 identificador: MAY_2015_SHELL_SELLERS
 doi: NOT_VERIFIED
@@ -241,7 +241,7 @@ Números que aparecem **só aqui**:
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, **8/8 páginas**.
 - **Análise por unidade:** `unidades/MAY.unidades.json` — 5 unidades, **5 PASS**, 0 REVISAR (sha256 `39ded5a3…`).
 - **Conferência desta ficha contra as unidades:** U01 (p. 2, 1922/23 e "nondescript") OK; U02 (p. 2, teoria de membrana) OK; U03 (p. 1, "berço") OK; U04 (p. 7, ≥ 35 países / ~100 obras / > 280.000 m²) OK; U05 (p. 3, Puig i Cadafalch) OK.

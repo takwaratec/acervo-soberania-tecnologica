@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: documento-de-patente
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: United States Patent 4,155,967
 identificador: US4155967A
 doi: NOT_VERIFIED
@@ -266,7 +266,7 @@ domos de 750 pés é viável; que a resistência de 8.000–10.000 psi foi medid
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, 8/8 páginas, incluindo a errata.
 - **Análise por unidade:** `unidades/A02.unidades.json` — 7 unidades, todas `PASS`.
 - **Hashes:** `origem_sha256` e `texto_extraido_sha256` conferem com `A02.unidades.json` (medidos).

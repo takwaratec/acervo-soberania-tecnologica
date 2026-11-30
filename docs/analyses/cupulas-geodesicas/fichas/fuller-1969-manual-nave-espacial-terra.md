@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: resenha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: "R. Buckminster Fuller, Operating Manual for Spaceship Earth (1969), PDF integral, 44 p."
 identificador: FULLER_1969_OPERATING_MANUAL
 doi: NOT_VERIFIED
@@ -220,7 +220,7 @@ tabela).
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, 44/44 páginas.
 - **Escopo:** fonte de **fundamentação conceitual**. Não é evidência construtiva, e a ficha diz isso no
   primeiro parágrafo.

@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: norma-ou-regulamento
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: FEMA P-361, quarta edição, abril de 2021
 identificador: FEMA P-361 (2021)
 doi: NOT_VERIFIED
@@ -257,7 +257,7 @@ Números que aparecem **só aqui**:
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, **214/214 páginas**.
 - **Análise por unidade:** `unidades/A08.unidades.json` — 5 unidades, **5 PASS**, 0 REVISAR (sha256 `0b812734…`).
 - **Conferência desta ficha contra as unidades:** U01 (p. 17) OK; U02 (p. 20) OK; U03 (p. 20) OK; U04 (p. 28) OK; U05 (p. 165) OK.

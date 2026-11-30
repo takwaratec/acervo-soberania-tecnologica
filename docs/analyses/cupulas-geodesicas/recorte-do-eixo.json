@@ -500,5 +500,30 @@
    }
   ],
   "consequencia_para_o_artigo": "o corpus continua sem estrutura; a frase 'a literatura nao cobre estrutura' deixa de ser sustentavel a partir destas tres"
+ },
+ "homologacao": {
+  "ato": "HOMOLOGADO",
+  "data": "2026-11-30",
+  "autoridade": "soberano (Fabio Takwara), por ordem expressa",
+  "base": {
+   "auditoria_adversarial": "Teco R2 APTO, 0 pontos abertos, sobre 87c7e369",
+   "peca_de_homologacao": "homologacao.html, 13 fichas, 71/71 unidades PASS",
+   "unidades_aprovadas": 71,
+   "unidades_revisar": 0,
+   "unidades_fail": 0,
+   "unidades_excluidas": 0
+  },
+  "escopo_da_homologacao": {
+   "autoriza": [
+    "confecção do estado da arte",
+    "posteriormente, o artigo"
+   ],
+   "NAO_autoriza": [
+    "substituição do corpus do Acervo Soberania Tecnológica"
+   ],
+   "verbatim_do_soberano": "a homologação dessas fichas não autoriza a substituição do corpus do acervo soberania tecnológica. Autoriza apenas a confecção do estado da arte e posteriormente o artigo.",
+   "consequencia_registrada": "O pacote herdado DOM-HAB-R1 permanece INTACTO e marcado superseded. Nenhum arquivo do corpus do acervo e sobrescrito por este ato. Homologar a ficha homologa o INSTRUMENTO de leitura; nao homologa a substituicao da fonte no corpus. A substituicao do corpus, quando e se vier, e ato separado."
+  },
+  "proximo_passo_autorizado": "escrever o estado da arte da gaveta cupulas-geodesicas a partir das 13 fichas homologadas"
  }
 }

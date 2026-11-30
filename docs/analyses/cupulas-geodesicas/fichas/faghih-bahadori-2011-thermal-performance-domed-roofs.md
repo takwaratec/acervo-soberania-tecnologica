@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: WREC 2011, Linköping Electronic Conference Proceedings, pp. 1946–1953
 identificador: 10.3384/ecp110571946
 doi: 10.3384/ecp110571946
@@ -319,7 +319,7 @@ absortância); que o número 37,09 °C é de um domo esférico real (é de uma p
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, 8/8 páginas.
 - **Análise por unidade:** `unidades/A04-S1.unidades.json` — 7 unidades, **7 `PASS`**.
 - **Nota de identificação:** este é o artigo **de congresso** (WREC 2011, novembro). Os mesmos

@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: norma-ou-regulamento
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: "FEMA / International Code Council — Highlights of ICC 500-2020, August 2021"
 identificador: ICC 500-2020 (highlights)
 doi: NOT_VERIFIED
@@ -296,7 +296,7 @@ certifica produto; que "10–15 pés" significa míssil menor que o de 2014.
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`; homologação é do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`; homologação é do soberano.
 - **Leitura:** integral, 19/19 páginas.
 - **Análise por unidade:** `unidades/ICC500.unidades.json` — **5 unidades, todas `PASS`**
   (natureza do documento, gatilho de 250 mph, critério de míssil, faixa de comprimento, revisão por

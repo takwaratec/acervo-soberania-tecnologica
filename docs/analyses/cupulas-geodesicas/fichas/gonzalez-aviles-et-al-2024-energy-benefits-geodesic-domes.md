@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: Buildings 14(2):505
 identificador: 10.3390/buildings14020505
 doi: 10.3390/buildings14020505
@@ -410,7 +410,7 @@ na refrigeração, empata no resfriamento); que há medição em campo (não há
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, 27/27 páginas.
 - **Análise por unidade:** `unidades/A05.unidades.json` — 9 unidades, **9 `PASS`**. As decisões de
   unidade e as desta ficha coincidem na separação domo-domo × domo-bloco, no 35% de volume e no

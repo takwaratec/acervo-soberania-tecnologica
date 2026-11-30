@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: ficha-academica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: "Brigham Young University — Undergraduate Honors Thesis 316"
 identificador: BYU-UHT-316
 doi: NOT_VERIFIED
@@ -330,7 +330,7 @@ validado de forma geral (um mês, sem erro); que o desempenho vale para cúpula 
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`; homologação é do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`; homologação é do soberano.
 - **Leitura:** integral, 51/51 páginas (4 vazias).
 - **Análise por unidade:** `unidades/A06-S1.unidades.json` — **5 unidades, todas `PASS`**; dois
   achados desta ficha **não estão nas unidades** e ficam como pendência: "460 mm/18 in" (§3) e a

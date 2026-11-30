@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: "EEFIT/IStructE, The 2016 Kumamoto Earthquakes (2017) + Japan Dome House Co. + imprensa (Mainichi 2016)"
 identificador: KUMAMOTO_2016_CASAS_DOMO_EPS
 doi: NOT_VERIFIED
@@ -273,7 +273,7 @@ coluna aparecem antes dos valores, e as três contagens de casas foram conferida
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** EEFIT integral, 99/99 páginas.
 - **Análise por unidade:** `unidades/KUMAMOTO.unidades.json` — 4 unidades, todas `PASS`.
 - **Escopo:** serve ao eixo **sísmico e de recuperação** e é o registro de um **achado negativo medido**

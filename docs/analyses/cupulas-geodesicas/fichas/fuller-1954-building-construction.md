@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: documento-de-patente
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: United States Patent 2,682,235
 identificador: US2682235A
 doi: NOT_VERIFIED
@@ -365,7 +365,7 @@ que Fuller demonstrou eficiência estrutural (ele reivindicou um arranjo, não m
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, 12/12 páginas.
 - **Análise por unidade:** `unidades/A01.unidades.json` — 7 unidades, 6 `PASS` e 1 `REVISAR`
   (a de U01, por causa dos 50 lb/pé²).

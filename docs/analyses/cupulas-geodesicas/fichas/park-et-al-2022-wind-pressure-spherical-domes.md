@@ -6,7 +6,7 @@ gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 eixo: CUPULAS-GEODESICAS
 tipo_documental: ficha-cientifica
-estado_documental: em-revisao-documental
+estado_documental: homologado-documentalmente
 fonte_primaria: Buildings 12(5):576
 identificador: 10.3390/buildings12050576
 doi: 10.3390/buildings12050576
@@ -391,7 +391,7 @@ diferente de 50%; que há confiabilidade estatística no pico (n = 10, sem dispe
 
 ## Declaração de estado
 
-- **Não homologada.** `estado_documental: em-revisao-documental`. Homologação é ato do soberano.
+- **Não homologada.** `estado_documental: homologado-documentalmente`. Homologação é ato do soberano.
 - **Leitura:** integral, 19/19 páginas.
 - **Análise por unidade:** `unidades/A03-S1.unidades.json` — 12 unidades: 11 `PASS` e 1 `FAIL`
   (U10, por causa do "f/D = 0,5" que não existe no desenho experimental).
