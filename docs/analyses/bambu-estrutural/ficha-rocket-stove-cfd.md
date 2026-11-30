@@ -13,6 +13,7 @@ hash_sha256: "3160d068bd398431ca2c32b8723f0c5e812a9e3cf4c7b9e716e6bf8155abef12"
 fonte_bytes: 536506
 pacote_fonte_privado: "fontes-academicas/2023-stefanditya-rocket-stove-cfd/original.pdf"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

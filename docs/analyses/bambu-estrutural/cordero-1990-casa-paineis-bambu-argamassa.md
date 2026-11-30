@@ -29,6 +29,7 @@ hash_sha256: "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741"
 fonte_bytes: 6623238
 pacote_fonte_privado: "fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

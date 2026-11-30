@@ -14,6 +14,7 @@ hash_sha256: "a58ab235a126547e29a3ca498df5f8ac4b1a9717b891ddeb5682ee7098d0a809"
 fonte_bytes: 9276845
 pacote_fonte_privado: "fontes-academicas/2019-lima-bambus-nativos-brasil"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

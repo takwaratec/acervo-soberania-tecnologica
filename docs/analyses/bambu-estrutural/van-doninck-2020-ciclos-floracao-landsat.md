@@ -30,6 +30,7 @@ hash_sha256: "f3b4a012da7d6a78ebda7da870b988f397289ddadca02b05f2e24bdc14df3b1c"
 fonte_bytes: 9964969
 pacote_fonte_privado: "fontes-documentais/2020-van-doninck-ciclos-floracao-landsat"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

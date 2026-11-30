@@ -23,6 +23,7 @@ fonte_bytes: 253785
 pacote_fonte_privado: "fontes-documentais/gaveta_preservantes_metalicos/pdf"
 hash_verificado_em: "2026-11-28"
 nota_custodia: "existem DUAS copias do mesmo artigo no _privado, com bytes diferentes: 253.785 B (esta, a que a ficha declarava) e 233.144 B em governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/pdf/ — mesmo artigo, 5 paginas cada; a sobrevivente nao foi eleita"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

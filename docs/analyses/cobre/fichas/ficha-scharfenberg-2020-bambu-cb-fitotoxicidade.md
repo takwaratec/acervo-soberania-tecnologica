@@ -20,6 +20,8 @@ fonte_lida: "_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/uftm-scharfenber
 hash_sha256: "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8"
 fonte_bytes: 2356041
 hash_verificado_em: "2026-11-28"
+pacote_fonte_privado: "_privado/fontes-documentais/ago_28_Sulfato_S11/pdf"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

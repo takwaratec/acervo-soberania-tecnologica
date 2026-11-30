@@ -30,6 +30,7 @@ hash_sha256: "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a"
 fonte_bytes: 15291496
 pacote_fonte_privado: "fontes-academicas/2020-gauss-tratamento-preservativo-modificacao-quimica"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

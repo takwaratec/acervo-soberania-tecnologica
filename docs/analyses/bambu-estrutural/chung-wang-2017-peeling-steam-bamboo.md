@@ -13,6 +13,7 @@ hash_sha256: "44dc6bd0ad57fb3c8dac59478bfb2b15451c0821fb49bcf6b47aab4d9093edeb"
 fonte_bytes: 1323013
 pacote_fonte_privado: "fontes-academicas/revisao-89/2017-chung-wang-peeling-steam"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

@@ -32,6 +32,7 @@ hash_sha256: "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6"
 fonte_bytes: 395210
 pacote_fonte_privado: "fontes-academicas/2023-bjb-coleobrocas-bambusa-amazonia-meridional"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

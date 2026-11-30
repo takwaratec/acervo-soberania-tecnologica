@@ -13,6 +13,7 @@ hash_sha256: "299a392b83a551c05307b4c2d4850150aabdab6a280a03d859c4d6471ce044d4"
 fonte_bytes: 1671282
 pacote_fonte_privado: "fontes-academicas/2016-shangguan-heat-treatment-bambu-scrimber/original.pdf"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

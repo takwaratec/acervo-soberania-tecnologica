@@ -13,6 +13,7 @@ hash_sha256: "7c7ce6885af8d7b6604c992eedaec7dc33b548387693cd774afef9ff2607abbd"
 fonte_bytes: 469387
 pacote_fonte_privado: "fontes-academicas/2019-rusch-paineis-bambu-laminado"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

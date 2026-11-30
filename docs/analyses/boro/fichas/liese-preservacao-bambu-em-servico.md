@@ -21,6 +21,9 @@ fonte_bytes: 85659
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
 hash_verificado_em: "2026-11-28"
 url: "https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_Bamboo_in_Service.pdf"
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # "Aterros comuns suportam apenas uma quantidade limitada de bambu envenenado"

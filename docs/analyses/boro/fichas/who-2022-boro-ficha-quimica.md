@@ -19,6 +19,9 @@ fonte_bytes: 59665
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Boron_Chemical-Fact-Sheet.pdf"
 hash_verificado_em: "2026-11-28"
 frente: BORO
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Boro — a ficha química oficial e os usos que ela nomeia

@@ -21,6 +21,9 @@ fonte_bytes: 2808075
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/INBAR_2019_Bamboo_Circular_Economy.pdf"
 hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado (2.808.075 b), obtido via Wayback — o sítio do INBAR bloqueia por ACL de user-agent
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # O relatório do bambu circular não fala de boro — e isso é o achado

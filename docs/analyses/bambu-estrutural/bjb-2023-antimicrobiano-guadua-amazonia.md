@@ -38,6 +38,7 @@ hash_sha256: "527685dbdff8ec3489effc87cb00c92d96b34e1ffef15dd6649aedebf2fe674f"
 fonte_bytes: 628586
 pacote_fonte_privado: "fontes-academicas/2023-bjb-antimicrobiano-guadua-lynclarkiae"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

@@ -13,6 +13,7 @@ hash_sha256: "e853524f80dbdb9f40c3ebc31b7874d7c74b592212b2427fcb396503ce00936c"
 fonte_bytes: 1890013
 pacote_fonte_privado: "fontes-academicas/2017-martins-licor-pirolenhoso-antifungico"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

@@ -20,6 +20,9 @@ fonte_bytes: 220976
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2009_Boron-in-Drinking-Water_Background.pdf"
 hash_verificado_em: "2026-11-28"
 frente: BORO
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Boro na água de consumo — a base toxicológica do valor de referência

@@ -21,6 +21,9 @@ fonte_bytes: 115584
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/USGS_MCS2026_Boron.pdf"
 hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 2 páginas (USGS_MCS2026_Boron.pdf, 115.584 b)
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Boro — o retrato institucional da oferta mundial

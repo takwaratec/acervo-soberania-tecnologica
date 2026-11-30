@@ -32,6 +32,7 @@ hash_sha256: "7ecbd7342bc91beb29c7158dd02fb658235c665e785baf59fa48b9e3493403bd"
 fonte_bytes: 5055304
 pacote_fonte_privado: "fontes-documentais/2013-carvalho-florestas-bambu-amazonia"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

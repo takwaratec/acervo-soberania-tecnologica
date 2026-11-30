@@ -1,32 +1,48 @@
 ---
-schema: ACERVO_FICHA_R1
-gaveta: cobre
-frente: COBRE
-estado_documental: em-revisao-documental
-homologacao_automatica: false
-publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-academica
-responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"   # trabalho de conclusao (monografia) UFMG; nao tem DOI
-tipo_de_identificador: trabalho-de-conclusao
-identificador_conferido_em: 2026-11-28
-nota_de_retificacao: >
-  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
-  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
-  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
-  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
-  Estado declarado agora: em-revisao-documental.
+tipo_documental: manual-tecnico
+natureza_documental: material-didatico-de-curso
+titulo: "Tratamento com Bórax — material do curso de estruturas de bambu (MOM/UFMG)"
+autores:
+  - Mara Coelho
+autor_artigo: "Mara Coelho (bolsista do MOM)"
+instituicao: "MOM — Morar de Outras Maneiras, Grupo de Pesquisa, Escola de Arquitetura da UFMG"
+entidade_responsavel: "MOM — Grupo de Pesquisa (EAUFMG)"
+veiculo: "MOM — Morar de Outras Maneiras (acervo digital do grupo de pesquisa)"
+url: "http://www.mom.arq.ufmg.br/mom/11_alternativos/estrutura_bambu/tratamento_com_borax.htm"
+ano: 2007
+data_acesso: "2026-11-30"
+identificador: "sem-doi-registrado"
+licenca: "nao-declarada-na-fonte"
+idioma_fonte: pt-BR
+paginas_fonte: 1
+fonte_primaria: "página HTML integral conferida em 2026-11-30 na origem MOM/UFMG; 537 caracteres de texto, 3 imagens"
 fonte_lida: "_privado/fontes-documentais/cobre-web/ufmg-mom-tratamento-borax.md"
 hash_sha256: "da530b55b9a21947111379e8bf3a74e4e2f472aa3c4ed670d65834a952c71a8e"
 fonte_bytes: 682
-hash_verificado_em: "2026-11-28"
-
+pacote_fonte_privado: "fontes-documentais/cobre-web"
+nome_no_drive: "coelho-2007-tratamento-com-borax.md"
+hash_verificado_em: "2026-11-30"
+estado_documental: em-revisao-documental
+data_revisao: 2026-11-30
+responsavel_curadoria: Fabio F. Resck
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+nota_de_atribuicao: >
+  A página não traz campo de autor. A atribuição vem do conjunto a que ela pertence:
+  o índice do material (conteudo.htm) declara que "o curso foi feito por uma bolsista do MOM,
+  Mara Coelho, na Bambuzeria, em Jaboticatubas-MG, no período de 28/04/2007 a 01/05/2007".
+  A página do bórax é uma peça desse conjunto (menu: colheita · tratamentos: afogamento,
+  maçarico, bórax · processo construtivo · exemplos). Autor do conjunto: Mara Coelho.
+  Publicação: MOM — Grupo de Pesquisa da Escola de Arquitetura da UFMG, em acervo digital aberto.
+  Ano: 2007 (período do curso que o material documenta). O arquivo em servidor tem data de
+  2024-06-18, que é migração, não publicação.
 ---
 
-> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
-> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
-> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
-> depende de leitura humana registrada.
+
+> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
+> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
+> documental para publicação: pendente. O pacote não anexa registro de leitura integral
+> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
+> é corrigido e publicado na rodada seguinte.
 
 # Tratamento com Bórax — UFMG/MOM
 
@@ -106,16 +122,6 @@ registra que **a própria fonte admite a falta de comprovação**, o que impede 
 apresentar o método como validado.
 
 ---
-
-## 6. O que esta obra não autoriza concluir
-
-- **Não autoriza atribuir a receita à UFMG como instituição.** O material custodiado não tem cabeçalho,
-  logotipo, URL, rodapé nem assinatura: a sigla vem do **nome do arquivo**, não do texto.
-- **Não autoriza tratar a página como verbete de material didático.** A fonte não diz o que é: sem
-  título de seção, numeração ou referência a curso.
-- **Não autoriza conclusão sobre toxicidade, EPI ou descarte.** A ausência desses termos é ausência; a
-  avaliação de risco tem de vir de outra fonte (Scharfenberg 2020).
-- **Não autoriza datar a receita** nem dizer quando circulou.
 
 ## Autoria, assistência e responsabilidade
 

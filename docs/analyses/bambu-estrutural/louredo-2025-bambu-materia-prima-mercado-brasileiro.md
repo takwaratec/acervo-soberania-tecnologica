@@ -29,6 +29,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "_privado/fontes-academicas/2025-louredo-bambu-materia-prima-mercado-brasileiro/original.pdf"
+fonte_bytes: 1427190
+pacote_fonte_privado: "_privado/fontes-academicas/2025-louredo-bambu-materia-prima-mercado-brasileiro"
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 > **Síntese:** Trabalho do XVIII EBRAMEM (Encontro Brasileiro em Madeiras e em Estruturas de Madeira, 2025), de caráter exploratório e qualitativo, que compila o potencial do bambu como matéria-prima para o mercado brasileiro: 258 espécies nativas (35 gêneros, com 68% de espécies endêmicas); reservas de *Guadua* no Acre estimadas em 21,8 bilhões de hastes (800,1 milhões de m³, 62% do território estadual); oferta natural avaliada em 4,4 bilhões de dólares para placas e 778,5 milhões de dólares para carvão. O resultado principal é um Diagrama de Insumos e Produtos da Cadeia Produtiva do Bambu, alinhado aos 17 ODS, proposto como premissa de um painel de negócios. Registra o marco legal (Lei nº 12.484/2011 — PNMCB), as normas NBR 16828:2020 e NBR 17043:2023 e a atuação da Rede Brasileira do Bambu. Sem DOI declarado; registro no Repositório UnB sem arquivo — PDF obtido via Even3.

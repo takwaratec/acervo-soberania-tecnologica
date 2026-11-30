@@ -22,6 +22,9 @@ fonte_bytes: 427717
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf"
 hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 16 páginas (427.717 b), obtido de periodicos.cerradopub.com.br
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # 93% de toxicidade carcinogênica: o que os autores afirmaram, e o que não afirmaram

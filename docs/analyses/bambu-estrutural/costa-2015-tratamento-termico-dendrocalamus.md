@@ -11,6 +11,7 @@ hash_sha256: "c8e4519e1838066f06f45a2081bbec27909e7847c7fd37451ab903a2c3c53f2a"
 fonte_bytes: 1302062
 pacote_fonte_privado: "fontes-academicas/sem-identificador/2015-costa-tratamento-termico-dendrocalamus"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

@@ -20,6 +20,9 @@ fonte_bytes: 9051
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_Consumer_20260807.extracao.md"
 hash_verificado_em: "2026-11-28"
 fonte_primaria: HTML custodiado (9.051 b Consumer + 28.937 b Health Professional) + extração integral, snapshot 2026-11-16
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Boro não é nutriente essencial — e o limite é 20 mg/dia

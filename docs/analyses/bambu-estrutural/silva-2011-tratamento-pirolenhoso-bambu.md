@@ -14,6 +14,7 @@ hash_sha256: "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c"
 fonte_bytes: 6103773
 pacote_fonte_privado: "fontes-academicas/2011-silva-tratamento-pirolenhoso-bambu"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

@@ -10,6 +10,7 @@ hash_sha256: "986b98d4bcff6c91079f04f04c0549839dc1de05ef21415e6879ab659972581d"
 fonte_bytes: 3508114
 pacote_fonte_privado: "fontes-academicas/revisao-89/2024-hernandez-mena-et-al-bambu-neotropical"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

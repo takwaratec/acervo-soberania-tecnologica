@@ -31,6 +31,7 @@ hash_sha256: "b5481780d7bb77652a9a98aa1fba47282105864c086d3953972e63d492dd9665"
 fonte_bytes: 3881142
 pacote_fonte_privado: "fontes-academicas/2020-santos-composito-bambu-residuos-industriais"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

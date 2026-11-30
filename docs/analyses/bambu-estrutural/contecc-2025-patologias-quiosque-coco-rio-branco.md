@@ -25,6 +25,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "_privado/fontes-academicas/2025-contecc-patologias-quiosque-coco-rio-branco/original.pdf"
+fonte_bytes: 344125
+pacote_fonte_privado: "_privado/fontes-academicas/2025-contecc-patologias-quiosque-coco-rio-branco"
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Ficha: Patologias em Estruturas de Bambu — Estudo de Caso do Quiosque do Coco, Rio Branco, Acre (Afonso, CONTECC 2025)
