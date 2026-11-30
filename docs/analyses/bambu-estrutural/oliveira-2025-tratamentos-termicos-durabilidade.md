@@ -36,6 +36,7 @@ fonte_bytes: 959437
 pacote_fonte_privado: "fontes-academicas/2025-ac-tratamentos-termicos-durabilidade"
 hash_verificado_em: "2026-11-28"
 nota_custodia: "duas copias do mesmo PDF: esta (canonica) e fontes-academicas/2025-oliveira-tratamentos-termicos-durabilidade/original.pdf (criada em 28/11 sem saber que a obra ja estava custodiada)"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

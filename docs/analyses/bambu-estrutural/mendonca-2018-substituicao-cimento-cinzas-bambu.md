@@ -29,6 +29,7 @@ hash_sha256: "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6"
 fonte_bytes: 4365332
 pacote_fonte_privado: "fontes-academicas/2018-mendonca-substituicao-cimento-cinzas-bambu"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

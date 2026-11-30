@@ -14,6 +14,7 @@ hash_sha256: "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a"
 fonte_bytes: 5553319
 pacote_fonte_privado: "fontes-academicas/2018-reghin-bambu-laminado-colado"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

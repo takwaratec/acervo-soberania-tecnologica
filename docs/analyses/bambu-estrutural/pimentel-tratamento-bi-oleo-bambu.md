@@ -13,6 +13,7 @@ hash_sha256: "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35"
 fonte_bytes: 327793
 pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/sd-pimentel-tratamento-bi-oleo-bambu"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

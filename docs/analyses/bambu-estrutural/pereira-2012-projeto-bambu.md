@@ -14,6 +14,7 @@ hash_sha256: "79fca736489fd7f14a863436063f1c0cdd8c23ea004accee258b3385044b921c"
 fonte_bytes: 2391412
 pacote_fonte_privado: "fontes-academicas/2012-pereira-projeto-bambu/original.pdf"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

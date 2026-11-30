@@ -10,6 +10,11 @@ fonte_primaria: PDF integral conferido, 15 páginas, SHA-256 de277d88abd3356de5e
 data_revisao: 2026-11-18
 nota_versao: "RESTRIÇÃO DE USO — a classificação de origem das três espécies no artigo diverge do registro taxonômico de referência (Kew POWO): o texto declara 'native to Brazil' na p.2 para Bambusa tuldoides, Dendrocalamus asper e Phyllostachys aurea, todas de origem asiática. Ver seção 7.2. A ficha registra os resultados mecânicos do artigo como dados de três espécies ASIÁTICAS cultivadas no Brasil, não de espécies nativas brasileiras. Não usar este artigo como evidência sobre bambu nativo do Brasil."
 responsavel_curadoria: Fabio Takwara
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+hash_verificado_em: "2026-11-30"
+pendencia_de_elo: "a ficha declara SHA-256 de277d88... na prosa de fonte_primaria, mas nenhum PDF custodiado tem esse hash; custódia desta fonte NÃO confirmada — o deriva de extração também não existe"
+
 ---
 
 # Resistência à flexão de três bambus cultivados no Brasil — superfície interna versus externa

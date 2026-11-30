@@ -40,6 +40,7 @@ hash_sha256: "20638f9029eada0e8f650eb972311d5dbdde3160e32219a629f0f888cbc8cbde"
 fonte_bytes: 1804897
 pacote_fonte_privado: "fontes-academicas/2021-cerne-minijardim-clonal-bambusa-vulgaris"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

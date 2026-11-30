@@ -29,6 +29,7 @@ hash_sha256: "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7"
 fonte_bytes: 20320896
 pacote_fonte_privado: "fontes-academicas/2021-ruggiero-estruturas-reticuladas-bambu-laminado"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

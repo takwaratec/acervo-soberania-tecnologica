@@ -31,6 +31,7 @@ hash_sha256: "4be269ac7976acafdf9cfe286f570de5db2e5a2c009c0597fb9f1d6c5dfa234f"
 fonte_bytes: 2255086
 pacote_fonte_privado: "fontes-academicas/2024-godoy-junior-pretratamento-alcalino-densificacao"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

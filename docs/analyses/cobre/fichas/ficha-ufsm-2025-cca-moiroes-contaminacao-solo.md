@@ -20,6 +20,8 @@ fonte_lida: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/2025_ufsm_c
 hash_sha256: "e8a6467d6f1b286da71ffc0d91b75211b1efa9df0879793047a291764cae9f7a"
 fonte_bytes: 1116265
 hash_verificado_em: "2026-11-28"
+pacote_fonte_privado: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

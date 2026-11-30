@@ -30,6 +30,7 @@ hash_sha256: "7f90970f427f48b308fbd5afbd070ace85b34f84a10b653545622e8cf6e53d96"
 fonte_bytes: 3239000
 pacote_fonte_privado: "fontes-academicas/2021-martins-industrializacao-bambu-laminado"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

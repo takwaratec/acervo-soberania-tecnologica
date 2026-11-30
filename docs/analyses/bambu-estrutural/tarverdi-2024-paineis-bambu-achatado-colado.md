@@ -30,6 +30,7 @@ hash_sha256: "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9"
 fonte_bytes: 3705951
 pacote_fonte_privado: "fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

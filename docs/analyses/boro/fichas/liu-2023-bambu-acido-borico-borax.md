@@ -26,6 +26,9 @@ fonte_bytes: 450061
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/Liu_2023_Bamboo_Boric-Acid_Borax.pdf"
 hash_verificado_em: "2026-11-28"
 frente: BORO
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Bambu tratado com ácido bórico + bórax: eficácia medida contra fungos

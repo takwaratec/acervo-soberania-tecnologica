@@ -13,6 +13,7 @@ hash_sha256: "0c65ad4508ffa69f0e9b3359605bb2c352f3c545f42c9ef61dd99fe94e512e75"
 fonte_bytes: 148240
 pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2007-embrapa-extrato-pirolenhoso"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

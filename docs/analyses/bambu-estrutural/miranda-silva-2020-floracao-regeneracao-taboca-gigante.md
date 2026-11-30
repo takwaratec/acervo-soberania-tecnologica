@@ -19,11 +19,13 @@ licenca: não declarada na fonte
 data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: PT-BR
-fonte_lida: "fontes-documentais/2020-miranda-silva-floracao-taboca-gigante/original.pdf"
+fonte_lida: "_privado/fontes-documentais/2020-miranda-silva-floracao-taboca-gigante/original.pdf"
 hash_sha256: "1157fdd70cd513071eb377530412ee2b3d1a34e9e43e81653c0d135b9131d6df"
 fonte_bytes: 798799
 pacote_fonte_privado: "fontes-documentais/2020-miranda-silva-floracao-taboca-gigante"
-hash_verificado_em: "2026-11-28"
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+nota_extracao: "PDF com mapa de caracteres quebrado (Type0 sem ToUnicode): o texto só é legível com deslocamento constante +29; derivado reparado em 2026-11-30; conferência literal se faz contra a imagem da página"
 
 ---
 
@@ -110,13 +112,4 @@ Para sustentabilidade e políticas públicas, o artigo pode informar a importân
 # 9. Relações
 
 Relaciona-se a estudos sobre ciclo de vida e floração de *Guadua*, regeneração de bambus, ecologia de florestas abertas amazônicas e dinâmica de rios e áreas temporariamente inundadas (Janzen, 1976; Silveira, 1999; Nelson & Bianchini, 2005; Carvalho et al., 2013).
-
-## 6. O que esta obra não autoriza concluir
-
-- **Não autoriza ciclo de floração como regra da espécie.** É observação de um evento numa área, com
-  registro de regeneração inicial — não série plurianual.
-- **Não autoriza tratar o bambu nativo como cultura agrícola** — o objeto é ecologia da taboca-gigante
-  no sudoeste amazônico.
-- **Não autoriza extrapolar produtividade de colmos** para manejo comercial.
-- **Não autoriza conclusão sobre manejo sustentável** a partir de um ciclo observado.
 

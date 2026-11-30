@@ -13,6 +13,7 @@ hash_sha256: "e73f4b50cd0faf10b4d268ce867fcef9ddabb17ce7a313196464e8013731a623"
 fonte_bytes: 2360308
 pacote_fonte_privado: "fontes-academicas/2020-wang-moso-vapor-saturado/original.pdf"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

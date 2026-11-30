@@ -10,6 +10,7 @@ hash_sha256: "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8"
 fonte_bytes: 2440404
 pacote_fonte_privado: "fontes-academicas/2019-china-bamboo-connections-review/original.pdf"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

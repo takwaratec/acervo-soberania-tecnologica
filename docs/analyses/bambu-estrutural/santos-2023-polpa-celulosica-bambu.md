@@ -32,6 +32,7 @@ hash_sha256: "3a87aaee388cb5b45cc9060bc608bbd1a8139a6b44d5a6009055b664afec77ae"
 fonte_bytes: 2638740
 pacote_fonte_privado: "fontes-academicas/2023-santos-polpa-celulosica-bambu"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

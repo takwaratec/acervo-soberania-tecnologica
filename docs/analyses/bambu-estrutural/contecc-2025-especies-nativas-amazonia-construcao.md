@@ -30,6 +30,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "_privado/fontes-academicas/2025-contecc-especies-nativas-amazonia-construcao/original.pdf"
+fonte_bytes: 428951
+pacote_fonte_privado: "_privado/fontes-academicas/2025-contecc-especies-nativas-amazonia-construcao"
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Ficha: Bambu — Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil (Coreia et al., CONTECC 2025)

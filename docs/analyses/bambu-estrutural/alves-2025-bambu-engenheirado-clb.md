@@ -31,6 +31,7 @@ hash_sha256: "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6"
 fonte_bytes: 15716462
 pacote_fonte_privado: "fontes-academicas/2025-alves-bambu-engenheirado-clb"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

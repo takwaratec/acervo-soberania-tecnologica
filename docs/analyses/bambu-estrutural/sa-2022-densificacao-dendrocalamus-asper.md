@@ -31,6 +31,7 @@ hash_sha256: "a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7"
 fonte_bytes: 2349479
 pacote_fonte_privado: "fontes-academicas/2022-sa-densificacao-dendrocalamus-asper"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

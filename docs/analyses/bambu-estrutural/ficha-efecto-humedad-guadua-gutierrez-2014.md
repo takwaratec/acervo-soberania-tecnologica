@@ -15,6 +15,7 @@ hash_sha256: "d9bdbef0bb2a08a9b6bdcba632748e21a87d4dffc9a599c95b0301521266561b"
 fonte_bytes: 215670
 pacote_fonte_privado: "fontes-academicas/revisao-89/2014-gutierrez-takeuchi-umidade-guadua"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

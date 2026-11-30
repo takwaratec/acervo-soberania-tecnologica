@@ -5,6 +5,13 @@ fonte_primaria: carta-patente integral conferida, 15 páginas
 identificador: BR PI 1106035-2 B1
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "_privado/fontes-documentais/fila-1-7/02-moreira-silva-patente/original.pdf"
+hash_sha256: "f35e46764074f11a7319de082ef782ce59eff4f49efc16f1d83e55abd684de21"
+fonte_bytes: 11044370
+pacote_fonte_privado: "_privado/fontes-documentais/fila-1-7/02-moreira-silva-patente"
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Elemento estrutural de bambu protendido

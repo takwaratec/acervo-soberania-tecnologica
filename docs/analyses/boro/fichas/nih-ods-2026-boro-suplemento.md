@@ -14,12 +14,16 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
 
-fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_Consumer_20260807.extracao.md"
-hash_sha256: "7fba521b49df48b5b32119e333dcd7f3ffd22bc03e23e2c37fd37178056552cd"
-fonte_bytes: 9051
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_HealthProfessional_20261116.extracao.md"
+hash_sha256: "afe03e11f7f5c27547514472c3e23d0416bcca190f591e19e32b5d0cec7bb7f0"
+fonte_bytes: 28937
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_Consumer_20260807.extracao.md"
 hash_verificado_em: "2026-11-28"
 fonte_primaria: HTML custodiado (9.051 b Consumer + 28.937 b Health Professional) + extração integral, snapshot 2026-11-16
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+nota_de_correcao: "os valores 0,15 a 6 mg e 15.000 a 20.000 mg (dose fatal) estão na versão Health Professional do NIH ODS, não na versão Consumer para a qual a ficha apontava. Elo corrigido em 2026-11-30; as duas versões estão custodiadas."
+
 ---
 
 # Boro não é nutriente essencial — e o limite é 20 mg/dia

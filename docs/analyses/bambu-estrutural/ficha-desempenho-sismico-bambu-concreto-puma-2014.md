@@ -13,6 +13,7 @@ hash_sha256: "9880327684178b9d215cfdcfef2ebe64b14b30713034e8456ead0436e0ed1c39"
 fonte_bytes: 709880
 pacote_fonte_privado: "fontes-documentais/reintegracao-2026-07-22/2014-puma-desempenho-dinamico-bambu-concreto"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

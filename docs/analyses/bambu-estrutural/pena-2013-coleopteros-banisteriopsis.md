@@ -13,6 +13,7 @@ hash_sha256: "77456c5fb06fd95bc64fda80f59b4936bc28e22fb6feea5803d0f41041bfdc37"
 fonte_bytes: 4366223
 pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2013-pena-coleopteros-banisteriopsis"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

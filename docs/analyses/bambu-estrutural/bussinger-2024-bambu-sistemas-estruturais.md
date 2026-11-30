@@ -31,6 +31,7 @@ hash_sha256: "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32"
 fonte_bytes: 70142566
 pacote_fonte_privado: "fontes-academicas/2024-bussinger-bambu-sistemas-estruturais"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

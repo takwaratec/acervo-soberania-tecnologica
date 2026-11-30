@@ -13,6 +13,7 @@ hash_sha256: "bdcb7a683fb486e193553748d7ac36366fe894ea639e6da45a326e2f9e254a90"
 fonte_bytes: 938791
 pacote_fonte_privado: "fontes-academicas/2022-laroque-pirolenhoso-pinus"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

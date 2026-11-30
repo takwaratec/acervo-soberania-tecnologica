@@ -22,6 +22,9 @@ fonte_bytes: 1350245
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf"
 hash_verificado_em: "2026-11-28"
 doi: 10.56330/TRBW8039
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Vida útil do bambu: a tabela que mostra onde o boro funciona e onde não

@@ -30,6 +30,10 @@ fonte_bytes: 28925
 custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical/Rusch_2023_CCB_Bambu.canonical.txt"
 hash_verificado_em: "2026-11-28"
 frente: BORO
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_CCA_CCB/canonical"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
+
 ---
 
 # CCB em bambu, 5 anos em campo — e o limite que os próprios autores declaram

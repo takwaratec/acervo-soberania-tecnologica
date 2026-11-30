@@ -13,6 +13,7 @@ hash_sha256: "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9"
 fonte_bytes: 305177
 pacote_fonte_privado: "fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 

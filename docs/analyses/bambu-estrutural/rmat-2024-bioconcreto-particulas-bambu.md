@@ -35,6 +35,7 @@ hash_sha256: "4941e9c79b2ec99cdc5763c56fa6bf2a27536595cd16951d31cf0be6ecb7aa3b"
 fonte_bytes: 7443160
 pacote_fonte_privado: "fontes-academicas/2024-rmat-bioconcreto-particulas-bambu"
 hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 
 ---
 
