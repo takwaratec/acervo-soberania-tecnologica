@@ -11,7 +11,12 @@
  "topico": "Eixo proprio de pesquisa: cupulas geodesicas como estudo de arquitetura, forma, origem e historia (Fuller 1954, South 1979, o domo geodesico como sistema construtivo), engenharia da casca, comportamento termico e energetico, vento e eventos extremos, regulacao e financiamento imobiliario, materiais do envelope; e as proposicoes para enfrentamento das crises climaticas, em habitacao sustentavel e em abrigo temporario/emergencial. NAO ENTRA: bambu estrutural, tratamento, fitossanitario e carbono (eixo bambu, tem gavetas proprias); boro; pu-vegetal; cobre. A cupula geodesica tem referencia cruzada ao eixo bambu por arquivo-stub, nunca por copia de ficha.",
  "nota": "Aberto por decisao do soberano em 2026-11-28. Herda as fontes do pacote historico DOM-HAB-R1 (29 fontes, 917 arquivos, 317 MB) por REFERENCIA ao pacote, nao por copia: a custodia de binarios e da R4 e ainda nao foi feita, e a R1 nunca custodiou binarios. As fichas de cupula ja publicadas em docs/analyses/fundamentos/ entram por stub. Fase: revisao documental. Nao e homologacao nem Release 2.",
  "estado": "EM_SEMENTE",
- "criterio_terminal": null,
+ "criterio_terminal": [
+  "a gaveta docs/analyses/cupulas-geodesicas/ existe na main do acervo com fichas medidas por tipo_documental",
+  "cada ficha declara fonte primaria e estado de leitura (A11), com contagem reconciliada contra a lista enumerada",
+  "o pacote herdado DOM-HAB-R1 esta referenciado por ponteiro (origem_repo/origem_ref/sha256), nunca por copia de binario",
+  "RECORTE do eixo publicado como JSON enumerado, com a lista de fichas (caminho + sha256 + gaveta), nao apenas o numero"
+ ],
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nao_e_map": true,
  "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
@@ -24,5 +29,30 @@
    "valor_novo": "takwaratec/acervo-soberania-tecnologica",
    "motivo": "abrir-frente gravou o PATH DO WORKTREE em vez do slug. Efeito medido: validar_gaveta compara o campo com REPO_DA_GAVETA por igualdade de string e, quando diverge, executa continue — o gate fica INERTE e nenhum escopo e conferido. Provei com o proprio validador: com o caminho, zero recusas; com o slug, a gaveta cupulas-geodesicas e reconhecida; e o controle negativo (gaveta inexistente + slug) RECUSA, o que prova que, com o slug, o gate esta vivo. `repo` e identidade, no valor exato do catalogo; caminho de trabalho vai em repo_path."
   }
- ]
+ ],
+ "contrato": {
+  "presente": false,
+  "o_que_falta": "nenhum contrato admitido no ledger. A frente foi aberta por decisao do soberano em 2026-11-28 e declarada EM_SEMENTE; sem contrato nao ha executor, auditor nem prazo, e a gaveta nao pode ser homologada",
+  "quem_assina": "dono do ledger (MTCC); a regencia leva a declaracao, nao assina pelo soberano"
+ },
+ "escopo_declarado_e_nao_medido": {
+  "caminhos": [
+   "docs/analyses/cupulas-geodesicas",
+   "_privado/governanca-operacional/extracoes/cupulas-geodesicas"
+  ],
+  "motivo": "medido em 2026-11-29: 0 arquivos nos dois caminhos, na main do acervo. A frente herda o pacote historico DOM-HAB-R1 (29 fontes, 917 arquivos, 317 MB) por REFERENCIA, nao por copia, e a extracao ainda nao entrou na gaveta",
+  "regra": "caminho sem arquivo e escopo fantasma (A9.1): o caminho permanece declarado porque e o destino do corpus, e entra na medicao quando existir arquivo que o meca"
+ },
+ "heranca": {
+  "pacote": "DOM-HAB-R1",
+  "modalidade": "POR_REFERENCIA",
+  "o_que_herda": "as 29 fontes do pacote historico de habitacao e abrigo, 917 arquivos, 317 MB",
+  "o_que_nao_herda": "posse dos binarios: a custodia e da R4 (regra A11), a frente declara o ponteiro e mede o corpus"
+ },
+ "atualizacao": {
+  "em": "2026-11-29",
+  "por": "REGENCIA",
+  "autorizado_por": "FABIO_SOBERANO",
+  "o_que_mudou": "preenchidos criterio_terminal, contrato e escopo_declarado_e_nao_medido, que estavam nulos. Nenhum caminho de escopo foi alterado e nenhuma afirmacao anterior foi reescrita"
+ }
 }

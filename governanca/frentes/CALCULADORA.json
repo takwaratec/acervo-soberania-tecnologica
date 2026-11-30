@@ -1,0 +1,64 @@
+{
+ "front": "CALCULADORA",
+ "nome_humano": "Calculadora de Domos — reparo e aprimoramento",
+ "topico": "Calculadora de domos geodesicos: numero de pecas, consumo de vara, cabo, PU vegetal, PU expansivo e conectores, com formula escrita e reproduzivel. O numero exibido na tela tem de sair do codigo versionado; nenhum campo aparece sem origem no backend.",
+ "repo": "Resck/Takwara-Tech",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-11-05T00:00:00+00:00",
+ "origem": "MIGRADA_DO_REGISTRO_ANTIGO",
+ "estado": "ABERTA",
+ "write_scope": [
+  "overrides/**",
+  "docs/**",
+  "Chatbot_Takwara/backend-api/**"
+ ],
+ "migracao": {
+  "em": "2026-11-29",
+  "por": "REGENCIA",
+  "autorizado_por": "FABIO_SOBERANO",
+  "de": "TakwaraTec-Laboratorio-Editorial@ops/command-center/transicao-r4/MAPA_DE_FRENTES_R4.json#CALCULADORA",
+  "para": "r4-claims@frentes_abertas/CALCULADORA.json",
+  "por_que": "a frente existia no mapa antigo, no portal e num cartao de agendamento fora do repositorio, mas nao em frentes_abertas; os gates (A9, A13, gate unico) leem esta ref, entao a frente era invisivel mesmo com contrato escrito e numeros fixados",
+  "cartao_antigo": "Acervo_Takwara_Custodia@active-fronts/calc_calculadora/FRENTE_AGENDADA.md — preservado, nao apagado",
+  "declaracao_do_portal": "ops/command-center/portal/declaracoes/CALCULADORA.json esta citada no indice do portal e AUSENTE da main: confirmar a declaracao, nao so a chave"
+ },
+ "contrato": {
+  "presente": true,
+  "contract_path": "ops/command-center/contracts/tasks/CALC_CALCULADORA_REPARO_20261105_R1.json",
+  "contract_commit": "7dbf092d588a8f716506ef4e0dea6494c093db75",
+  "envelope_path": "ops/command-center/contracts/tasks/ENVELOPE_CALC_CALCULADORA_REPARO_20261105_R1.json",
+  "task_id": "CALC-CALCULADORA-REPARO-20261105-R1",
+  "executor": "CODEX (modelo forte de programacao, slot C1 — requisito explicito do contrato)",
+  "auditor": "TECO_DEEPSEEK (nao-GPT)",
+  "o_que_falta": "o contrato esta escrito e versionado, mas nao ha admissao registrada nesta ref: state no ledger e pre-requisito para despacho"
+ },
+ "heranca": {
+  "pacote": "DOM-HAB-R1",
+  "modalidade": "POR_REFERENCIA",
+  "o_que_herda": "o sistema construtivo e as fontes do pacote historico de habitacao e abrigo, que fixam a geometria e o memorial de conexao",
+  "o_que_nao_herda": "as fichas: o corpus documental do eixo e da frente CUPULAS-GEODESICAS, no acervo. Esta frente mede o CALCULO, nao a curadoria"
+ },
+ "escopo_declarado_e_nao_medido": {
+  "caminhos": [
+   "overrides/**",
+   "docs/**"
+  ],
+  "motivo": "caminhos declarados no contrato e no mapa antigo; nao foram medidos contra o repositorio Resck/Takwara-Tech em 2026-11-29 porque esse repositorio nao foi clonado nesta medicao",
+  "regra": "escopo declarado e nao medido se publica como estado; declarar vazio e escopo fantasma, omitir perde intencao declarada"
+ },
+ "regra_de_branch": "uma frente escreve em uma branch; escrever na branch de outra frente e violacao de escopo, nao ajuda",
+ "nao_e_autoridade": "este cartao identifica escopo; nao autoriza execucao. Execucao exige contrato admitido e claim.",
+ "gates_humanos": [
+  "homologacao tecnica dos numeros",
+  "publicacao (repositorio publico)"
+ ],
+ "o_que_esta_certo_e_nao_se_mexe": [
+  "base de solidos, frequencias e truncagens conferida por Euler (icosaedro V3 5/8: 61 vertices, 165 arestas, 106 faces; 61-165+106=2)",
+  "fator de corda: V1 devolve 1,05146, que e a aresta de icosaedro de raio R — o coeficiente multiplica o RAIO, e a calculadora aplica certo",
+  "caso de aceitacao fixado: V3 5/8, diametro 6,0 m, vara 50 mm -> 165 pecas, 197,0 m de vara"
+ ],
+ "defeito_aberto": {
+  "o_que": "a tela exibe total_connectors, cable_info, total_pu_veg e total_pu_exp, e o backend versionado devolve apenas segment_lengths, num_segments, vertex_angles, total_segments e total_vertices",
+  "consequencia": "enquanto nao fechar, o numero de cabo e de PU que a tela mostra nao pode ser auditado — e numero que nao se reproduz nao entra em proposta"
+ }
+}
