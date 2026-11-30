@@ -1,7 +1,7 @@
 {
  "regra": "todo .md da raiz de docs/analyses/bambu-estrutural/ e ficha do corpus; subdiretorios (conferencia/) e os documentos de governanca da gaveta ficam de fora",
  "md_na_raiz": 82,
- "registradas": 56,
+ "registradas": 58,
  "registradas_sem_arquivo": [],
  "arquivo_sem_registro": [
   "00-inventario-corpus-autoral.md",
@@ -18,7 +18,6 @@
   "estado-da-arte-en.md",
   "estado-da-arte-es.md",
   "estado-da-arte.md",
-  "gauss-2023-tratamentos-bambu-palestra.md",
   "inbar-bru-v6n2-2025.md",
   "index.md",
   "mapa-de-evidencias.md",
@@ -28,8 +27,7 @@
   "maturidade-tecnologica-cobertura-normativa-bambu-es.md",
   "maturidade-tecnologica-cobertura-normativa-bambu.md",
   "nsr10-titulo-g-guadua.md",
-  "revista-bambu-rbb-2022.md",
-  "scharfenberg-2020-dissertacao-bambu-cobre-boro.md"
+  "revista-bambu-rbb-2022.md"
  ],
  "lista_registradas": [
   "adier-2023-propriedades-tratamento-bambu.md",
@@ -58,6 +56,7 @@
   "ficha-liu-2015-pb-moso-fitorremediacao.md",
   "ficha-rocket-stove-cfd.md",
   "gauss-2020-tratamento-preservativo-modificacao-quimica.md",
+  "gauss-2023-tratamentos-bambu-palestra.md",
   "godoy-junior-2024-pretratamento-alcalino-densificacao.md",
   "laroque-2022-liquido-pirolenhoso-pinus.md",
   "lima-2019-bambus-nativos-cadeia-conservacao.md",
@@ -83,6 +82,7 @@
   "santos-2020-composito-bambu-residuos-industriais.md",
   "santos-2023-polpa-celulosica-bambu.md",
   "santos-2024-poetica-narrativa-tectonica-bambu.md",
+  "scharfenberg-2020-dissertacao-bambu-cobre-boro.md",
   "scharfenberg-2024-flexao-tres-especies-brasil.md",
   "silva-2011-tratamento-pirolenhoso-bambu.md",
   "silveira-2015-controle-dinoderus.md",

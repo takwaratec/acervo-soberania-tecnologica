@@ -3357,5 +3357,105 @@
     "acao": null
    }
   ]
+ },
+ {
+  "id": "57",
+  "ficha": "scharfenberg-2020-dissertacao-bambu-cobre-boro.md",
+  "identificacao": {
+   "titulo": "Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro",
+   "ano": "2020",
+   "autores": "Hugo Rocha Scharfenberg",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "sem-doi-registrado",
+   "fonte_primaria": "PDF integral, 101 páginas, baixado do repositório BDTD/UFTM em 2026-11-30"
+  },
+  "original": {
+   "arquivo": "scharfenberg-2020-dissertacao-dendrocalamus-cobre-boro.pdf",
+   "sha256": "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8",
+   "bytes": 2356041,
+   "paginas": 101,
+   "palavras": 22298,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "producer": "PDF Candy",
+    "creationDate": "D:20200220150218Z",
+    "modDate": "D:20200629111421-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "ce4ead9bf6b691b8b63fa27e2915516801d4cfaea0a016646775e6f79bc19c65",
+   "bytes": 8880
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 15,
+   "algarismos_citados": 77,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 5,
+   "remissoes_a_pagina": 15,
+   "especies_mencionadas": [
+    "Bambusa tuldoides",
+    "Dendrocalamus asper",
+    "Gloeophyllum trabeum",
+    "Lactuca sativa",
+    "Phyllostachys aurea",
+    "Postia placenta",
+    "Trametes versicolor"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "AUSENTE_NA_FONTE",
+    "pagina_da_fonte": 6,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "justificativa do trabalho (p. 7) diz que os tratamentos 'usualmente indo contra a ineficiência...'",
+    "o_que_a_fonte_diz": "a frase é do RESUMO/justificativa em português na p. 6 ('muitas vezes esbarram na ineficiência ou no alto impacto ambiental'); a p. 7 é o abstract em inglês",
+    "acao": "referência de página corrigida e citação ajustada ao texto português"
+   }
+  ]
+ },
+ {
+  "id": "58",
+  "ficha": "gauss-2023-tratamentos-bambu-palestra.md",
+  "identificacao": {
+   "titulo": "Tratamentos para bambu — palestra de Christian Gauss",
+   "ano": "2023",
+   "autores": "Christian Gauss",
+   "tipo_documental": "material-didatico-institucional",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "captura integral conferida"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "e00f8cb9c5fb6aae8349b2521047b0fdae9dd2cc1e81efb8f0b66e25a107f84e",
+   "bytes": 136685,
+   "paginas": 12,
+   "palavras": 3774,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "creator": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) obsidian/1.4.16 Chrome/114.0.5735.289 Electron/25.8.1 Safari/537.36",
+    "producer": "Skia/PDF m114",
+    "creationDate": "D:20240207205330+00'00'",
+    "modDate": "D:20240207205330+00'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "f37101529c04c307214415ae5da96a3c914e204b4d9b6d726995bd0ee4fe2df2",
+   "bytes": 4552
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 12,
+   "algarismos_citados": 22,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": []
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": []
  }
 ]

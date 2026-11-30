@@ -510,8 +510,10 @@ completo de exemplo.</p>
     <li>Achados por gravidade: <b>{GRAV['material']}</b> materiais e <b>{GRAV['menor']}</b> menores — o total de
     {GRAV['material']+GRAV['menor']} registros de achado está no JSON; a seção 3 mostra só os materiais.</li>
   </ul>
-  <p class="small">Pendência declarada: <code>scharfenberg-2020</code> e <code>gauss-2023</code> estão na raiz e
-  ainda não entraram na conferência. A pendência está nomeada, não silenciada.</p>
+  <p class="small">Fechamento de cobertura: as duas fichas que faltavam quando este documento foi gerado pela
+  primeira vez — <code>scharfenberg-2020</code> (101 p., leitura integral) e <code>gauss-2023</code> (12 p., leitura
+  integral) — entraram na conferência. Toda ficha da gaveta está agora no registro; o que resta fora são
+  os documentos de gaveta listados acima, que não são fichas de obra.</p>
 </div>
 <p>Registro completo de uma ficha (a 47, que teve três achados):</p>
 <pre>{html.escape(json.dumps([r for r in registro if r['id'] == '47'][0] if any(r['id']=='47' for r in registro) else registro[0], ensure_ascii=False, indent=2))}</pre>

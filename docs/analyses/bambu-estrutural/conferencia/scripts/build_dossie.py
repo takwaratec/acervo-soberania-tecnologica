@@ -98,6 +98,15 @@ for j in sorted(SAIDA.glob("bambu-estrutural-*.json")):
     idx = FONTE_DIRS.get(nome)
     fstat = None
     fp = None
+    if not idx and meta.get("fonte_lida"):
+        # fichas que declaram o caminho do original no próprio frontmatter
+        cand = []
+        for raiz in (REPO, pathlib.Path("/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica")):
+            cand += list(raiz.glob("**/" + str(meta["fonte_lida"]).split(" (")[0]))
+        cand = [c for c in cand if c.suffix.lower() == ".pdf"]
+        if cand:
+            fp = cand[0]
+            idx = {"dir": str(fp.parent)}
     if idx:
         d = pathlib.Path(idx["dir"])
         pdfs = [x for x in d.iterdir() if x.suffix.lower() == ".pdf"]
@@ -108,6 +117,7 @@ for j in sorted(SAIDA.glob("bambu-estrutural-*.json")):
             fstat["bytes"] = fp.stat().st_size
             fstat["arquivo"] = fp.name
             fstat["sha256"] = sha(fp)
+            fstat["caminho"] = str(fp)
 
     fichas.append({
         "id": j.stem.replace("bambu-estrutural-", ""),
