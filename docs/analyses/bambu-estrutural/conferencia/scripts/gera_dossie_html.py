@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Gera o dossiê HTML único do bambu estrutural: gráficos inline (SVG), JSON da curadoria
-explicado e as 56 fichas integrais no mesmo arquivo."""
+explicado e as {N} fichas integrais no mesmo arquivo."""
 import json, pathlib, re, html, statistics, collections, sys
 
 sys.path.insert(0, "/Users/fabiotakwara/.hermes/cache/scratch")
@@ -105,7 +105,11 @@ def mapa_calor(matriz, rot_linhas, rot_cols, tam=15):
 
 # ---------------------------------------------------------------- dados dos gráficos
 g_veredito = [(ROT[k], v, COR[k]) for k, v in [("FIEL", ver["FIEL"]), ("FIEL_COM_RESSALVA", ver["FIEL_COM_RESSALVA"]), ("DIVERGE", ver["DIVERGE"])]]
-ROT_TIPO = {"NEGATIVA_INDEVIDA": "Negativa indevida", "SUJEITO": "Sujeito trocado", "VALOR": "Valor", "PAGINA": "Página (falso positivo)", "NOME": "Nome"}
+ROT_TIPO = {"NEGATIVA_INDEVIDA": "Negativa indevida", "SUJEITO": "Sujeito trocado", "VALOR": "Valor",
+            "PAGINA": "Página (falso positivo)", "NOME": "Nome", "UNIDADE": "Unidade",
+            "AUSENTE_NA_FONTE": "Ausente na fonte", "OMISSAO": "Omissão (fonte diz, ficha cala)",
+            "INVERSAO": "Inversão (conclusão trocada)", "COBERTURA": "Cobertura (resumo no lugar de leitura)",
+            "ELO": "Elo (página não contém o citado)"}
 _tipos = collections.Counter()
 for f in F:
     for a in f["achados"]:
@@ -304,9 +308,9 @@ HTML = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Conferência do bambu estrutural — 56 fichas contra os originais</title>
-<meta name="description" content="Dossiê de conferência de fidelidade à fonte: 56 fichas do bambu estrutural lidas contra os PDFs originais, com achados, gráficos, registro de curadoria e as fichas integrais.">
-<meta property="og:title" content="Conferência do bambu estrutural — 56 fichas contra os originais">
+<title>Conferência do bambu estrutural — {N} fichas contra os originais</title>
+<meta name="description" content="Dossiê de conferência de fidelidade à fonte: {N} fichas do bambu estrutural lidas contra os PDFs originais, com achados, gráficos, registro de curadoria e as fichas integrais.">
+<meta property="og:title" content="Conferência do bambu estrutural — {N} fichas contra os originais">
 <meta property="og:description" content="Achados materiais, métricas por ficha, hashes dos originais e as fichas integrais no mesmo documento.">
 <style>
 :root{{--tinta:#14181d;--suave:#5b6470;--linha:#e2e5ea;--fundo:#fbfbfa;--cartao:#fff;--verde:#1f7a4d;--ambar:#c98a00;--vermelho:#b3261e;--azul:#2b5d8a}}
@@ -395,7 +399,7 @@ section{{scroll-margin-top:78px}}
 
 <header class="topo">
   <div class="kicker">Acervo Soberania Tecnológica · gaveta bambu estrutural</div>
-  <h1>Conferência de fidelidade à fonte<br>56 fichas contra os originais</h1>
+  <h1>Conferência de fidelidade à fonte<br>{N} fichas contra os originais</h1>
   <p class="sub">Cada ficha do bambu estrutural foi lida integralmente contra o PDF que a sustenta. Este documento
   reúne o resultado — o que foi medido, o que estava errado, onde no original está a prova — e as fichas
   completas, para que a conferência não dependa da palavra de quem a fez.</p>

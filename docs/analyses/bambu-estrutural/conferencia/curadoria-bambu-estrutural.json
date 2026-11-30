@@ -476,24 +476,35 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "09eb5194b8d9648b70226b473c5340a14c761d790cc720962df493cb36155ba6",
-   "bytes": 21973
+   "sha256": "d5772dc7fbdc9f3e15111380af376640fe2985807c2373cb5935717230a5a94f",
+   "bytes": 34250
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 14,
-   "algarismos_citados": 479,
-   "formulas_e_unidades_compostas": 5,
-   "tabelas": 11,
+   "afirmacoes_em_prosa": 31,
+   "algarismos_citados": 818,
+   "formulas_e_unidades_compostas": 9,
+   "tabelas": 39,
    "secoes": 10,
-   "remissoes_a_pagina": 65,
+   "remissoes_a_pagina": 105,
    "especies_mencionadas": [
     "Dendrocalamus asper",
-    "Grupos experimentais",
+    "Mecanismo proposto",
+    "Objetivo geral",
     "Phyllostachys bambusoides"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "INVERSAO",
+    "pagina_da_fonte": 60,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Quantifica o benefício energético (até 60% de redução da tensão de compressão)'",
+    "o_que_a_fonte_diz": "'average compression stresses of 17 MPa for the reference... and 6.95 MPa for the boiled alkali solution treated samples'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "08",
@@ -947,16 +958,16 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "bb8348e701e186360fe78701a80ad5db33e4525cca192f1cc8fd113c8930f5ff",
-   "bytes": 17415
+   "sha256": "d308e82d1b0e8946296a68243921dadb7161cf8a96883afc8fe5207885a36c56",
+   "bytes": 19955
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 64,
-   "algarismos_citados": 252,
+   "afirmacoes_em_prosa": 76,
+   "algarismos_citados": 321,
    "formulas_e_unidades_compostas": 0,
-   "tabelas": 18,
+   "tabelas": 23,
    "secoes": 10,
-   "remissoes_a_pagina": 28,
+   "remissoes_a_pagina": 38,
    "especies_mencionadas": [
     "Bambusa bambos",
     "Dendrocalamus asper",
@@ -966,8 +977,18 @@
     "Streptococcus pneumoniae"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'CIM variando de 1,55 mg/ml (S. aureus) a 6,25 mg/ml (K. pneumoniae)'",
+    "o_que_a_fonte_diz": "Tabela 1: folha 6,25/6,25 (K. pneumoniae), 12,5/25 (S. pneumoniae), 1,55/1,55 (S. aureus)",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "16",
@@ -1191,22 +1212,32 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "bf68801925604e53c19d85fc915c5f11bd122e329c19149afb38a71df632fca8",
-   "bytes": 6519
+   "sha256": "eea7604ba76f2fc49bb66ee7fa86f6be16b1244d05c405e1b25dd484586debb9",
+   "bytes": 13414
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 17,
-   "algarismos_citados": 86,
+   "afirmacoes_em_prosa": 46,
+   "algarismos_citados": 216,
    "formulas_e_unidades_compostas": 0,
-   "tabelas": 27,
+   "tabelas": 30,
    "secoes": 9,
-   "remissoes_a_pagina": 1,
+   "remissoes_a_pagina": 63,
    "especies_mencionadas": [
     "Fonte analisada"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "ELO",
+    "pagina_da_fonte": 16,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'com as hipóteses de malha e turbulência declaradas'",
+    "o_que_a_fonte_diz": "'The CFD simulation was run with the assumption that the combustion process is a stream of hot air' — não há malha nem modelo de turbulência",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "20",
@@ -1652,22 +1683,33 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "ee13f2d958f0403741c08d500bc9d1aeac4e64b9be3cc24483aff475c206da4c",
-   "bytes": 13042
+   "sha256": "3b3a4bc0e0111fb157f836f34e425f1e38dd2a81e65672ee7994aee518631b61",
+   "bytes": 23047
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 58,
-   "algarismos_citados": 75,
+   "afirmacoes_em_prosa": 46,
+   "algarismos_citados": 252,
    "formulas_e_unidades_compostas": 3,
-   "tabelas": 8,
-   "secoes": 1,
-   "remissoes_a_pagina": 1,
+   "tabelas": 9,
+   "secoes": 0,
+   "remissoes_a_pagina": 118,
    "especies_mencionadas": [
-    "Guadua sarcocarpa"
+    "Guadua sarcocarpa",
+    "Melocanna baccifera"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 1358,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'pode se expandir vegetativamente em clareiras'",
+    "o_que_a_fonte_diz": "'It happens only when bamboo is already present in the cleared area or its immediate vicinity'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "28",
@@ -1858,24 +1900,45 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "200eb70c22dc10a5cfdbed83f7db0aaa94aa6b6aac66993a738e7e9d1e1c198b",
-   "bytes": 7701
+   "sha256": "e580575102f70c3836e0bf45d63c112fc4abe5599f35caf12b69591b64b5f54a",
+   "bytes": 19399
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 16,
-   "algarismos_citados": 76,
-   "formulas_e_unidades_compostas": 1,
-   "tabelas": 20,
+   "afirmacoes_em_prosa": 37,
+   "algarismos_citados": 487,
+   "formulas_e_unidades_compostas": 2,
+   "tabelas": 42,
    "secoes": 9,
-   "remissoes_a_pagina": 2,
+   "remissoes_a_pagina": 118,
    "especies_mencionadas": [
     "Bamboo scrimber",
+    "Cunninghamia lanceolata",
     "Fonte analisada",
-    "Neosinocalamus affinis"
+    "Neosinocalamus affinis",
+    "Pinus massoniana"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 384,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não registra recondicionamento",
+    "o_que_a_fonte_diz": "'samples were placed at room temperature (20 °C, 60 % humidity) for 24 h'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 389,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'A absorção de umidade caiu inicialmente e voltou a subir'",
+    "o_que_a_fonte_diz": "'Bending strength and bending MOE reached maximums at 170 °C, and then declined; MOE a 230 °C ainda acima do controle'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "32",
@@ -1958,20 +2021,37 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "68f489eddfc2d484c4554e7f503657189463d7171d97c2f4dd13c59dec393655",
-   "bytes": 6882
+   "sha256": "0e181171ea97ed93cef2786e87d9e1de6b7b78ae4d3cc19260230d871da2c52d",
+   "bytes": 15210
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 27,
-   "algarismos_citados": 42,
+   "afirmacoes_em_prosa": 58,
+   "algarismos_citados": 286,
    "formulas_e_unidades_compostas": 0,
-   "tabelas": 9,
+   "tabelas": 12,
    "secoes": 9,
-   "remissoes_a_pagina": 2,
-   "especies_mencionadas": []
+   "remissoes_a_pagina": 53,
+   "especies_mencionadas": [
+    "Bambusa oldhamii",
+    "Bambusa vulgaris",
+    "Chusquea subulata",
+    "Dendrocalamus giganteus",
+    "Guadua tagoara",
+    "Merostachys skvortzovii"
+   ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 1023,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Torrefação pode melhorar densidade energética, moagem e estabilidade'",
+    "o_que_a_fonte_diz": "'the yield of bamboo biomass was 100 t ha−1 yr−1 [...] even though these data are based on different origins and growth conditions'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "34",
@@ -2003,23 +2083,44 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "108d2114625f310710903c0c3a204350307ab027ffb94de72fbaf9127d276241",
-   "bytes": 7289
+   "sha256": "8f1edd46ff20585912f9f60516a5b688dff663a2e46c8e4e748995cfc3e45f70",
+   "bytes": 19703
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 14,
-   "algarismos_citados": 42,
+   "afirmacoes_em_prosa": 24,
+   "algarismos_citados": 237,
    "formulas_e_unidades_compostas": 0,
-   "tabelas": 20,
+   "tabelas": 22,
    "secoes": 9,
-   "remissoes_a_pagina": 3,
+   "remissoes_a_pagina": 105,
    "especies_mencionadas": [
+    "Datas declaradas",
     "Fonte analisada",
-    "Guadua angustifolia"
+    "Guadua angustifolia",
+    "Resultado amostral"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 246,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Dez colmos provenientes de três regiões'",
+    "o_que_a_fonte_diz": "métodos: 'De cada región se seleccionaron 10 culmos' (30 no total); resumo (p.245) diz '10 culmos obtenidos de 3 regiones'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 246,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'faixa observada aproximada de 12% a 70%'",
+    "o_que_a_fonte_diz": "'los contenidos de humedad de las probetas estuvieron en un rango entre 5% y 35%' (etapa final)",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "35",
@@ -2052,23 +2153,42 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "ad8996400403b0f1af8e91138ffe2de41c1f2daca5247a8e5a46e87555697145",
-   "bytes": 7240
+   "sha256": "5f46f514f5f98e472a0903ebf5a9438d5a55c106d2d8c12a47890e4d18b86c4f",
+   "bytes": 18159
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 15,
-   "algarismos_citados": 77,
+   "afirmacoes_em_prosa": 39,
+   "algarismos_citados": 394,
    "formulas_e_unidades_compostas": 0,
-   "tabelas": 21,
+   "tabelas": 46,
    "secoes": 9,
-   "remissoes_a_pagina": 0,
+   "remissoes_a_pagina": 67,
    "especies_mencionadas": [
     "Fonte analisada",
     "Phyllostachys heterocycla"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 2,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'colmos frescos, umidade inicial aproximada de 90%'",
+    "o_que_a_fonte_diz": "'conditioned at 65 ± 3% RH and 20 ± 2 °C until reaching constant moisture content'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 6,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'O teor de umidade de equilíbrio diminuiu com temperatura e duração'",
+    "o_que_a_fonte_diz": "'the reduction in EMC is 46.7% for the sample treated at 180 °C for 30 min'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "36",
@@ -2314,22 +2434,35 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "7901e1b75a8a80f292486d650208a699a9dd02a5158c6f8898d6d4306940bbc1",
-   "bytes": 3906
+   "sha256": "5b204c03f6afe6814a4494b104d0522b6cde020f6c5a4409708c383f31e0d740",
+   "bytes": 27370
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 10,
-   "algarismos_citados": 22,
-   "formulas_e_unidades_compostas": 3,
-   "tabelas": 6,
-   "secoes": 9,
-   "remissoes_a_pagina": 0,
+   "afirmacoes_em_prosa": 35,
+   "algarismos_citados": 591,
+   "formulas_e_unidades_compostas": 17,
+   "tabelas": 23,
+   "secoes": 10,
+   "remissoes_a_pagina": 102,
    "especies_mencionadas": [
-    "Dendrocalamus giganteus"
+    "Dendrocalamus giganteus",
+    "Natureza declarada",
+    "Tabebuia serratifolia",
+    "Tratamento preservativo"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 81,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'a pesquisa de opinião indicou necessidade de maior divulgação'",
+    "o_que_a_fonte_diz": "'foram recebidos 182 formulários-resposta, o equivalente a 36,33% de profissionais arquitetos atuantes na região'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "40",
@@ -2503,20 +2636,57 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "6cc6a8c36fc556e4fc00139fde6c9048417d3b67abc33113bbaece90e099a5f1",
-   "bytes": 5973
+   "sha256": "44d73dc1e463321e10639aa84c158e3121e0ddea3386694e21a7357b6815d602",
+   "bytes": 27154
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 15,
-   "algarismos_citados": 35,
+   "afirmacoes_em_prosa": 131,
+   "algarismos_citados": 440,
    "formulas_e_unidades_compostas": 0,
-   "tabelas": 7,
-   "secoes": 9,
-   "remissoes_a_pagina": 0,
-   "especies_mencionadas": []
+   "tabelas": 9,
+   "secoes": 13,
+   "remissoes_a_pagina": 117,
+   "especies_mencionadas": [
+    "Bambusa oldhamii",
+    "Bambusa tuldoides",
+    "Bambusa vulgares",
+    "Bambusa vulgaris",
+    "Dendrocalamus giganteus",
+    "Guadua angustifolia",
+    "Guadua latifolia",
+    "Guadua weberbaueri"
+   ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 35,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "ficha de 741 palavras para tese de 375 páginas",
+    "o_que_a_fonte_diz": "a tese tem 143.657 palavras; a ficha cita zero páginas",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 190,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "apresenta a PNMCB entre os fatores favoráveis",
+    "o_que_a_fonte_diz": "'a PNMCB ainda apresenta pouca ou nenhuma influência de forma geral, devido a falta da regulamentação'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 147,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não menciona risco de invasoras",
+    "o_que_a_fonte_diz": "'o uso indiscriminado e ausência do controle e monitoramento sobre a introdução de bambus exóticos invasores foi identificado'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "43",
@@ -2545,22 +2715,33 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "64969c9e22cf30b21617d65eddb2a8de6d0c38a15ec8308ab13d9756407f970b",
-   "bytes": 5481
+   "sha256": "c9692d9011a4a09343f074a16c560d9073be6a5d3adc35c4b6e4fa7e5c244895",
+   "bytes": 18080
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 15,
-   "algarismos_citados": 32,
-   "formulas_e_unidades_compostas": 0,
-   "tabelas": 7,
+   "afirmacoes_em_prosa": 29,
+   "algarismos_citados": 292,
+   "formulas_e_unidades_compostas": 9,
+   "tabelas": 15,
    "secoes": 9,
-   "remissoes_a_pagina": 2,
+   "remissoes_a_pagina": 97,
    "especies_mencionadas": [
+    "Datas declaradas",
     "Guadua angustifolia"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 110,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'deriva estimada de 7,6/1000'",
+    "o_que_a_fonte_diz": "'admisible para una estructura de bambú o madera... pero no para una de concreto armado que es de 7/1000'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "44",
@@ -2905,23 +3086,42 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "6e058bf84d95d7504bf9dcc316c9b54fcef0524963e1632448f1307f93676efb",
-   "bytes": 3241
+   "sha256": "a38bb49be0f5e2d56cc9f2004913ddfe59d53c5387c8ee59e908a000898bf8b7",
+   "bytes": 17848
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 11,
-   "algarismos_citados": 19,
+   "afirmacoes_em_prosa": 49,
+   "algarismos_citados": 374,
    "formulas_e_unidades_compostas": 0,
    "tabelas": 0,
    "secoes": 9,
-   "remissoes_a_pagina": 0,
+   "remissoes_a_pagina": 85,
    "especies_mencionadas": [
     "Pinus elliottii",
     "Trametes versicolor"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 54,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'os tratamentos não aumentaram a resistência à compressão'",
+    "o_que_a_fonte_diz": "'o tratamento por imersão (T3) conferiu maior resistência a compressão às amostras atacadas pelos cupins'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 33,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Compara controle, autoclave e imersão'",
+    "o_que_a_fonte_diz": "'Ao todo foram confeccionados 180 CPs' — sem desenho experimental na ficha",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "49",
@@ -2951,22 +3151,51 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "6a72dc091f2b5a7ce2601777a9fd4bc492483e7c33e79ef657ff56e6d1f55d54",
-   "bytes": 3886
+   "sha256": "ec1b09e6d88bb8eec7c48cf064efcaef8ce1d5aad09420f0c4128992d4ec333f",
+   "bytes": 20962
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 15,
-   "algarismos_citados": 23,
-   "formulas_e_unidades_compostas": 0,
-   "tabelas": 0,
+   "afirmacoes_em_prosa": 57,
+   "algarismos_citados": 446,
+   "formulas_e_unidades_compostas": 1,
+   "tabelas": 29,
    "secoes": 9,
-   "remissoes_a_pagina": 1,
+   "remissoes_a_pagina": 99,
    "especies_mencionadas": [
+    "Anacardium occidentale",
     "Dinoderus minutus"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 87,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "ficha de 419 palavras para tese de 160 páginas",
+    "o_que_a_fonte_diz": "40.947 palavras no original; 1 citação de página na ficha",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 87,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não registra o resultado do ensaio de LCC",
+    "o_que_a_fonte_diz": "'apenas as concentrações de 0,05 e 0,09 mg/mL apresentaram efeito de repelência... O efeito de repelência a 0,03 mg/mL de LCC foi equivalente à testemunha'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 81,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não registra que a fonte diverge de si mesma",
+    "o_que_a_fonte_diz": "resumo diz 'a dose de 0,03 mg/mL repeliu 56 carunchos diferindo da testemunha'; resultados (p.87) dizem o contrário",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "50",
@@ -3127,24 +3356,45 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "fc0daf4717a2c07e41047e67ca5348249d4cd3def47c7f184aba8862358c3d76",
-   "bytes": 3183
+   "sha256": "3628b2a21f7f1995a1e260eeddb7dfd470fb025d95cfd97217fb4d332e678e49",
+   "bytes": 14287
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 10,
-   "algarismos_citados": 14,
+   "afirmacoes_em_prosa": 33,
+   "algarismos_citados": 226,
    "formulas_e_unidades_compostas": 0,
    "tabelas": 0,
    "secoes": 9,
-   "remissoes_a_pagina": 0,
+   "remissoes_a_pagina": 58,
    "especies_mencionadas": [
+    "Crescimento micelial",
+    "Eucalyptus benthamii",
     "Hovenia dulcis",
     "Neolentinus lepideus",
     "Trametes versicolor"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 30,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Houve inibição'",
+    "o_que_a_fonte_diz": "'nenhum teste não paramétrico mostrou-se eficiente para os dados do experimento'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 26,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'ensaio in vitro em BDA com concentrações do licor'",
+    "o_que_a_fonte_diz": "'8 repetições em 6 tratamentos, totalizando 48 amostras por fungus'",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "53",
@@ -3291,22 +3541,41 @@
    }
   },
   "ficha_conferida": {
-   "sha256": "566e1ec2d33e15b373e543025b3d911855f0c2abb52e8571693dc0226f187ae1",
-   "bytes": 3282
+   "sha256": "5a072a2a08347afd115731fb1a8f3a7dc9b64701201e2a2dfbbfa56ae0c45900",
+   "bytes": 13571
   },
   "medido_na_ficha": {
-   "afirmacoes_em_prosa": 11,
-   "algarismos_citados": 10,
+   "afirmacoes_em_prosa": 23,
+   "algarismos_citados": 177,
    "formulas_e_unidades_compostas": 0,
-   "tabelas": 0,
+   "tabelas": 21,
    "secoes": 9,
-   "remissoes_a_pagina": 0,
+   "remissoes_a_pagina": 67,
    "especies_mencionadas": [
     "Dendrocalamus giganteus"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "descreve o método sem parâmetros",
+    "o_que_a_fonte_diz": "'banho de óleo de colza quente entre 110°C e 200°C (geralmente próximo a 140°C) por aproximadamente 10 minutos'; segundo banho de linhaça (p.4)",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "ficha de 362 palavras",
+    "o_que_a_fonte_diz": "2.631 palavras na fonte; zero localizador de página",
+    "acao": null
+   }
+  ]
  },
  {
   "id": "56",
