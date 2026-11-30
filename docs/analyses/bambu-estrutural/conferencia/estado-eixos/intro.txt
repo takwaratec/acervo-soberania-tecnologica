@@ -1,65 +1,57 @@
 # Estado da arte — bambu estrutural
 
-**Frente:** bambu estrutural (42 fichas, 3.349 páginas de original). **Fora:** as 16 fichas de tratamento,
-listadas no fim desta peça.
-**Base:** fichas auditadas contra o original nas rodadas R1–R3B. Cada afirmação abaixo traz a ficha e a
-página; nenhuma foi escrita sem âncora.
-**Data:** 2026-11-30 · **Estado:** em revisão documental, não homologado.
+**Frente:** núcleo estrutural — 24 fichas, 2.532 páginas de original.
+**Versão:** 2, refeita depois de isolar o escopo. A versão 1 (42 fichas) está retirada e arquivada.
+**Base:** fichas auditadas contra o original nas rodadas R1–R3B, e reconferidas por script nesta versão.
+**Estado:** em revisão documental. Não homologado.
 
-## O que este documento é, e o que não é
+## O que mudou da versão 1 para esta
 
-É uma leitura de conjunto do que as 42 fichas sustentam, organizada em três eixos — o material, os sistemas,
-o território. Não é revisão bibliográfica nova: não houve leitura de obra fora do corpus nesta rodada.
+A versão 1 foi escrita sobre 42 fichas e misturava outros corpos de pesquisa com estrutura: ecologia de
+floresta, fitorremediação, cultivo in vitro, entomologia, combustão em fogão e análise de ciclo de vida.
+O critério estava errado — classificava pelo **material citado** ("fala de bambu, entra") em vez do
+**objeto medido**.
 
-Três regras valem para tudo o que segue:
+O critério desta versão é o objeto: **a obra tem de medir ou dimensionar o bambu como elemento
+construtivo** — colmo, painel, compósito, ligação, norma, sistema, patologia de obra.
 
-1. **Ancora na ficha e na página**, não em memória. Se a ficha não traz localizador, a âncora diz `s/p.` e
-   o motivo aparece na nota da seção — nunca se inventa página.
-2. **Separa o que foi medido do que foi inferido.** Onde o autor mede tensão e conclui energia, o estado da
-   arte diz que ele infere.
-3. **Não harmoniza divergência.** Quando duas fontes discordam, ou quando uma fonte discorda de si mesma, a
-   divergência aparece como divergência.
+Consequência medida, e é o número que corrige o que eu havia dito antes:
 
-## A tensão que atravessa os três eixos
+- no eixo do material, **3 de 50 âncoras** da versão 1 vinham de fora do núcleo — não 43; o eixo estava
+  substancialmente correto e foi mantido, com as três linhas de fora removidas;
+- no eixo do território, **68 de 68** — o eixo inteiro era ecologia e cadeia, e foi retirado, não
+  reaproveitado aqui;
+- no eixo de sistemas, **1 de 65**, removida.
 
-O corpus não descreve um material com uma resistência; descreve um material cujo valor **depende de três
-escolhas anteriores à conta**: qual espécie, qual teor de umidade e qual norma. A mesma *Guadua angustifolia*,
-no mesmo 12% de umidade, é dimensionada com 5 MPa ou 15 MPa de resistência à flexão conforme a norma adotada
-— fator 3, na mesma página de comparação — `marcal-2018` (p. 122). E a orientação das lâminas num painel move a rigidez entre
-25,0 e 2,24 GPa, variação maior que qualquer diferença entre espécies medida no eixo do material — `tarverdi-2024` (p. 88).
+O total: **72 de 183 âncoras (39%)** da versão 1 estavam fora do núcleo, concentradas no eixo do
+território.
 
-Isso muda a pergunta prática. Não é "quanto resiste o bambu", é "com que regra, com que umidade e com que
-orientação este bambu foi medido". Um número de bambu sem essas três informações não é comparável — e boa
-parte da literatura comparada no corpus não as informa.
+## O que este documento sustenta
 
-## O que o conjunto já permite afirmar com segurança
+Duas seções, cada afirmação com ficha e página:
 
-- **Existe base normativa suficiente para construir e dimensionar** — ISO, NBR, NSR-10 e Eurocode tratam o
-  colmo e o bambu engenheirado —, mas os valores adotados divergem entre normas, e a divergência é de valor,
-  não de método.
-- **O bambu engenheirado (laminado colado, painéis, densificado) é a rota com controle de propriedade**, e é
-  onde estão os ganhos mecânicos mais robustos do corpus — com o preço declarado de perda de estabilidade
-  dimensional e de resistência quando se densifica ou se pré-trata.
-- **A conexão é o gargalo**, não o colmo: nenhuma solução reúne ao mesmo tempo capacidade, rigidez,
-  durabilidade, facilidade construtiva e baixo custo.
-- **O território é conhecido em extensão e desconhecido em produtividade.** Sabe-se quanta floresta de bambu
-  existe na Amazônia; não se sabe quantos colmos por hectare por ano ela entrega, porque ninguém mediu.
+1. **O material estrutural** — espécies, propriedades mecânicas, painéis, compósitos, densificação.
+2. **Sistemas, ligações, normas e desempenho** — tipologias em obra, conexões, valores normativos, comportamento sísmico, patologias, fabricação.
 
-## O que o conjunto não permite concluir
+## A tese que organiza as duas seções
 
-- **Durabilidade em serviço.** O corpus mede ensaio acelerado e patologia retrospectiva; não há série de
-  exposição longa com manutenção registrada. A evidência do Quiosque do Coco aponta a manutenção, não o
-  material, como variável dominante — mas é um caso — `contecc-2025` (p. 4).
-- **Desempenho de projeto em escala.** O ensaio sísmico é de modelo reduzido, com um sensor no topo e deriva
-  calculada, não medida.
-- **Transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo.
-- **Custo e cadeia em escala industrial.** Há descrição de cadeia e de barreiras, não há curva de custo.
+O corpus não descreve um material com uma resistência. Descreve um material cujo número **depende de três
+escolhas anteriores à conta**: a espécie, o teor de umidade e a norma adotada.
 
-## Lacunas de medição, em ordem de impacto
+A mesma *Guadua angustifolia*, no mesmo 12% de umidade, é dimensionada com **15 MPa** de flexão na Colômbia
+e no Equador e **5 MPa** no Peru — fator 3 (`marcal-2018-normas-internacionais-bambu`, p. 122).
 
-1. Produtividade de colmos por hectare e por ano, por espécie nativa — nenhuma fonte do eixo mede.
-2. Retenção e lixiviação de preservante (fica para a frente de tratamento, mas condiciona a durabilidade
-   estrutural).
-3. Ensaio de conexão em escala real, com repetição e protocolo comum.
-4. Séries de exposição longa com registro de manutenção.
-5. Resistência característica por espécie brasileira, com n declarado e base úmida/seca explícita.
+E a orientação da lâmina decide o painel mais que a espécie: girar de paralelo para perpendicular leva o
+módulo de 25.032 MPa a 2.237 MPa (`tarverdi-2024-paineis-bambu-achatado-colado`, p. 88).
+
+Um número de bambu sem essas três informações não é comparável — e boa parte do corpus não as informa.
+
+## O que continua fora do alcance, e não é falha desta versão
+
+- **Durabilidade em serviço.** Há ensaio acelerado e há patologia retrospectiva de uma obra; não há série
+  de exposição longa com manutenção registrada.
+- **Produtividade de colmo por hectare.** Nenhuma obra do núcleo mede. Área de floresta é outro corpo de
+  pesquisa, e foi retirada junto com o eixo do território.
+- **Custo e escala industrial.** Há descrição de barreiras, não curva de custo.
+- **Transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo, com dois
+  colmos por espécie no caso mais citável.

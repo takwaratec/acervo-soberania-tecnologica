@@ -180,25 +180,22 @@ indice = "".join(f'<a href="#f{f["id"]}"><span class="mono">{f["id"]}</span> {ht
 
 # ---------------------------------------------------------------- estado da arte
 def bloco_estado():
-    return ('<div class="danger"><b>Estado da arte retirado de circulação.</b> A versão anterior foi escrita '
-            'sobre 42 fichas e misturava ecologia, fitorremediação, cultivo, entomologia e combustão com '
-            'estrutura. Medido depois: no eixo do material, 43 de 50 âncoras (86%) vinham de ficha fora do '
-            'núcleo; no eixo do território, 68 de 68 (100%). Fica retirado e será reescrito só sobre as 24 '
-            'fichas do núcleo — a lista de escopo está em ESCOPO_FRENTE_ESTRUTURAL.md.</div>')
     if not ESTADO.exists():
-        return '<p class="vazio">Estado da arte em produção — esta seção é preenchida quando os três eixos voltarem.</p>'
-    partes = []
-    for nome in ["intro.txt", "eixo-material.txt", "eixo-sistemas.txt", "eixo-territorio.txt"]:
+        return '<p class="vazio">Estado da arte em produção.</p>'
+    partes = ['<div class="note"><b>Versão 2, sobre as 24.</b> Reescrito depois de isolar o núcleo '
+              'estrutural. A versão anterior (42 fichas) está retirada e arquivada; o eixo do território '
+              'dela não é reaproveitado aqui porque é ecologia e cadeia, não estrutura.</div>']
+    for nome in ["intro.txt", "eixo-material.txt", "eixo-sistemas.txt"]:
         p = ESTADO / nome
         if p.exists():
             txt_eixo = p.read_text(encoding="utf-8")
             if nome != "intro.txt":
-                txt_eixo = re.sub(r"^## ", "# ", txt_eixo, count=1, flags=re.M)  # título do eixo vira h2
+                txt_eixo = re.sub(r"^## ", "# ", txt_eixo, count=1, flags=re.M)
             partes.append(f'<section class="eixo">{md_para_html(txt_eixo)}</section>')
     partes.append('<p class="nota-ancora"><b>Convenção de âncora.</b> Cada afirmação traz a ficha e a página. '
                   'Quando a ficha não imprimia localizador, a página foi conferida por extração do PDF e está '
                   'declarada na ficha correspondente — nenhuma página foi inventada.</p>')
-    return "".join(partes) or '<p class="vazio">Estado da arte ainda não escrito.</p>'
+    return "".join(partes)
 
 
 CSS = """
@@ -350,7 +347,7 @@ H = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 </section>
 
 <section>
-  <h2>Estado da arte — retirado para reescrita sobre o núcleo</h2>
+  <h2>Estado da arte — versão 2, escrita sobre as 24 fichas do núcleo</h2>
   {bloco_estado()}
 </section>
 

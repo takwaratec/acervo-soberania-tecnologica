@@ -157,9 +157,14 @@ dimensionar o bambu como elemento construtivo.**
 
 O estado da arte foi escrito com 42 fichas e ficou **comprometido no eixo do material e no eixo do território**:
 
-- **eixo do material**: 43 das 50 âncoras (86%) vinham de fichas fora do núcleo;
-- **eixo do território**: 68 de 68 (100%) — o eixo inteiro é ecologia e cadeia, não estrutura;
-- **eixo de sistemas e normas**: 1 de 65 (2%) — este sobrevive quase inteiro.
+Medição corrigida em 2026-11-30, depois de refazer o cruzamento de âncora por ficha (a primeira medição
+estava errada por falha de casamento de apelido de ficha, e inflava o número):
+
+- **eixo do material**: **3 de 50 âncoras** vinham de fora do núcleo (6%), não 43 — o eixo estava
+  substancialmente correto e foi mantido, com as três linhas removidas;
+- **eixo do território**: **68 de 68** (100%) — o eixo inteiro é ecologia e cadeia, e foi retirado;
+- **eixo de sistemas e normas**: **1 de 65** (2%), removida.
+- **total**: **72 de 183 âncoras (39%)** fora do núcleo, concentradas no território.
 
 Os três eixos ficam **retirados de circulação** até serem reescritos sobre as 24. O material já lido não se
 perde: os dois eixos descartados viram anexo declarado, para uso na frente de onde vêm, e o texto novo sai
