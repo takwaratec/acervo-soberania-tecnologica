@@ -216,8 +216,6 @@ Fórum Brasileiro de Segurança Pública, 2024.
 
 ## Análise por seção do Atlas
 
-# FICHA — Atlas da Violência 2024 (Ipea/FBSP), bloco A
-
 **Natureza da obra:** dado secundário — relatório institucional que **mede e relata**, não argumenta tese.
 Coordenação: Daniel Cerqueira (Ipea/Diest) e Samira Bueno (FBSP). Referência completa declarada em
 [p.4]: *CERQUEIRA, Daniel; BUENO, Samira (coord.). Atlas da violência 2024. Brasília: Ipea; FBSP, 2024*,
@@ -486,8 +484,6 @@ acumulação, dependência ou soberania. A ponte exigiria ligar a série de homi
 posteriores do Atlas está bloqueada pela própria Nota dos Autores** [p.6]: número desta ficha não se
 transplanta para outra edição sem nova extração.
 
-# Ficha de dado secundário — Atlas da Violência 2024 (Ipea/FBSP), bloco B
-
 **Obra:** *Atlas da Violência 2024*. Elaboração Diest/Ipea e FBSP. Dado secundário: o relatório mede e relata; não argumenta tese.
 **Bloco lido:** páginas 27 a 46 do extrato ancorado (`IPEA-ATLAS-2024-blocoB.txt`). Nenhum outro bloco ou extrato foi aberto.
 **Seções cobertas:** o bloco contém integralmente a seção **5 — Violência contra a mulher** e, de forma residual, o **fechamento da seção 4** (violência contra infância e juventude: tabelas de homicídios 0-4, 5-14 e 15-19 anos e violência não letal no Sinan), cujo início está fora deste bloco.
@@ -497,7 +493,7 @@ transplanta para outra edição sem nova extração.
 
 ## Seção 4 (final) — Violência contra infância e juventude: homicídios por faixa etária
 
-### 4.2-4.3 — Violência contra crianças, adolescentes e considerações finais
+### <Seção 4 (cauda)> — Violência contra infância e juventude
 
 **O que a seção mede.** Óbitos por agressão (e por intervenção legal e operações de guerra) de residentes em três faixas etárias — infantes (0 a 4 anos), crianças (5 a 14 anos) e adolescentes (15 a 19 anos) — desdobrados em número absoluto e em taxa por 100 mil habitantes da faixa, por UF e Brasil, de 2012 a 2022. Complementa com violência não letal notificada no Sinan (quatro categorias: negligência/abandono, violência física e psicológica, violência sexual), distribuída por local de ocorrência, tipo de violência (doméstica, extrafamiliar, institucional) e sexo da vítima. Fecha com a distribuição dos homicídios por instrumento causador.
 
@@ -512,7 +508,7 @@ transplanta para outra edição sem nova extração.
 - Violência não letal (Sinan, 2012-2022, notificações): local residência em **67,5%** (0-4 anos), **65,6%** (5-14) e **47,5%** (15-19); via pública em **29,2%** entre adolescentes (p.34). Tipo de violência: doméstica em **79,2%** (0-4), **54,9%** (5-14) e **44,2%** (15-19) do total de **256.867 / 398.341 / 280.313** notificações por faixa (p.34). ⚠ O denominador populacional dessas proporções é a própria soma de notificações, não a população — é composição de notificações, não prevalência.
 - Por tipo e faixa: infantes são **61,7%** das vítimas de negligência, crianças **53,5%** das de violência psicológica e **65,1%** das de violência sexual, adolescentes **59,3%** das de violência física (p.34). Por sexo: mulheres são **60,1%** das vítimas no conjunto, **52,0%** na física, **64,7%** na psicológica, **86,7%** na sexual; homens são **53,3%** na negligência (p.35).
 
-**O que os autores interpretam.** A passagem do "maior instrumento conhecido" para PAF nas três faixas é lida como justificativa de política pública de controle de armas. A baixa identificação do instrumento entre infantes é interpretada como falha de preenchimento da declaração de óbito — interpretação razoável, mas é inferência sobre qualidade de registro, não medida. O crescimento das notificações do Sinan é lido como tendência de agravamento *com ressalva explícita* de que parte pode vir da expansão da cobertura do sistema. As diferenças por faixa são lidas como "transição do tipo de violência prevalecente ao longo da vida" — modelo interpretativo dos autores.
+**O que os autores interpretam.** A passagem do "arma de fogo apareceu como instrumento conhecido de maior frequência nos homicídios" para PAF nas três faixas é lida como justificativa de política pública de controle de armas. A baixa identificação do instrumento entre infantes é interpretada como falha de preenchimento da declaração de óbito — interpretação razoável, mas é inferência sobre qualidade de registro, não medida. O crescimento das notificações do Sinan é lido como tendência de agravamento *com ressalva explícita* de que parte pode vir da expansão da cobertura do sistema. As diferenças por faixa são lidas como "transição do tipo de violência prevalecente ao longo da vida" — modelo interpretativo dos autores.
 
 **Limites que a própria seção admite.** (a) Parcela do aumento das notificações pode ser atribuída à expansão da cobertura do Sinan (p.34). (b) Dados de 2022 do Sinan são preliminares (p.34, p.35). (c) Em proporção significativa das notificações o local de ocorrência é ignorado ou "outro" — em infantes, 22% (p.33), o que o texto classifica como problema de coleta. (d) O instrumento "desconhecido" concentra 37% dos óbitos de infantes (p.32). ⚠ Não há admissão de subnotificação do SIM nem discussão sobre a mudança de denominador; a régua exige marcar isso, e a fonte não o faz.
 
@@ -520,7 +516,7 @@ transplanta para outra edição sem nova extração.
 
 ## Seção 5.1 — Homicídios de mulheres
 
-### 5.1 — Homicídios de mulheres
+### <Seção 5.1> — Homicídios de mulheres
 
 **O que a seção mede.** Óbitos femininos por agressão (CID-10 X85-Y09 e Y35-Y36), em número absoluto e taxa por 100 mil mulheres, Brasil e UFs, 2012-2022. Desdobra em quatro medidas: (i) série registrada; (ii) série estimada após correção de mortes violentas por causa indeterminada (MVCI); (iii) homicídios segundo local de ocorrência, como proxy de feminicídio; (iv) homicídios por raça/cor (negras vs. não negras).
 
@@ -539,8 +535,6 @@ transplanta para outra edição sem nova extração.
 **Limites que a própria seção admite.** (a) O SIM não distingue feminicídio (p.40). (b) A proxy domiciliar é aproximação, e o próprio texto reconhece que os casos em casa incluem homicídios não motivados por gênero. (c) O crescimento das MVCI é declarado como problema que afeta a leitura da série registrada (p.36) — motivo pelo qual a estimativa é publicada ao lado. ⚠ Não há, no bloco, discussão de: efeito da mudança de denominador (projeções IBGE → PNADc) sobre a comparabilidade da série; margem de erro da PNADc; ou critério de rateio de raça/cor ignorada. A régua exige marcar essas ausências — elas não estão na fonte, e isso limita o reúso.
 
 ---
-
-# FICHA DE DADO SECUNDÁRIO — *Atlas da Violência 2024* (Ipea / FBSP), bloco C
 
 **Obra.** *Atlas da Violência 2024* — Relatório Institucional. Elaboração: Diest/Ipea e Fórum Brasileiro de
 Segurança Pública (FBSP). **Natureza:** dado secundário (mede e relata; não argumenta tese filosófica).
@@ -707,7 +701,7 @@ registro administrativo preliminar.
 direita, "ideologia de gênero" como discurso oficial na campanha de 2018, desmonte de políticas públicas
 [p.61–62]. Dizem explicitamente que "os incrementos significativos […] têm nessas dinâmicas perversas uma de
 suas explicações" [p.62] — interpretação declarada. Admitem leitura alternativa: o aumento "poderia ser
-explicado pelo espraiamento das redes de atendimento" e "poderia também ser atribuído a um aumento da
+explicado pelo espraiamento das redes de atendimento" e "poderia ser também atribuído a um aumento da
 violência" [p.65]. A subseção 7.1 (p.66–68) é quase toda **política pública de dados**: Política Nacional de
 Saúde Integral LGBT (2011), planos operativos I (2012–2015) e II (2017–2019), PNS 2020–2023, PEI/MS,
 PNIIS, ESD28, RNDS e Resolução CNS nº 719/2023, lidos como "quase inexistência de dados e informações
@@ -798,22 +792,20 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 
 ---
 
-# FICHA DE DADO SECUNDÁRIO — Atlas da Violência 2024 (Ipea/FBSP) — BLOCO D
-
 **Natureza da fonte.** Relatório institucional de dado secundário: não argumenta, mede e relata. Elaboração Diest/Ipea e FBSP. O bloco cobre **p.77 a p.103** e contém duas seções numeradas — **9** (Violência contra indígenas, subseções 9.1 e 9.2) e **10** (Violência contra pessoas idosas, subseções 10.1 e 10.2). As páginas 77–80 trazem o fecho do capítulo sobre pessoas com deficiência, sem numeração própria neste bloco.
 
 **Regra aplicada.** Toda referência numérica traz âncora `p.NNN`. As sete exigências da régua são declaradas sempre que o extrato permite; onde não permite, há ⚠ nomeando a exigência faltante. Interpretação dos autores e inferência de curadoria ficam em seções separadas.
 
 ---
 
-### 9 — Violência contra indígenas
+### Seção 9 — Violência contra indígenas
 
 **O que a seção mede.** Duas coisas, com bases distintas: (i) **homicídios de indígenas** — registrados e estimados, em número e taxa por 100 mil, para Brasil, UFs e municípios com/sem Terra Indígena (p.80, p.82–p.90); (ii) **suicídios de indígenas** — número e taxa, série 2012–2022 (p.90–p.95). O Box 9.1 quantifica o denominador (p.81–p.82).
 
 **Metodologia declarada pela fonte.**
 - Numerador: SIM/MS — CID-10 **X85-Y09 e Y35-Y36** para homicídio ("agressão, intervenção legal e operações de guerra"); **X60-X84** para suicídio (notas de p.83, p.91, p.94).
 - "Homicídios estimados" = registrados + ocultos, cálculo remetido ao capítulo 3. A fonte distingue **homicídio oculto** (no SIM, não classificado como homicídio) de **subnotificação** (ausente da base, não estimável) — nota 15, p.81.
-- **Denominador, com mudança declarada**: até o Atlas 2023, proporção municipal do Censo 2010 aplicada às estimativas TCU (p.81); em 2024, **PNADc** para Brasil e UFs (disponível desde 2012) e **Censo 2022** para municípios com TI (p.81; nota de p.86). A fonte afirma que a mudança "implicou mudanças significativas nas taxas em acompanhamento" (p.81).
+- **Denominador, com mudança declarada**: até o Atlas 2023, proporção municipal do Censo 2010 aplicada às estimativas TCU (p.81); em 2024, **PNADc** para Brasil e UFs (disponível desde 2012) e **Censo 2022** para municípios com TI (p.81; nota de p.86). A fonte afirma que a mudança "Essa mudança metodológica implicou na verificação de mudanças significativas nas taxas em acompanhamento" (p.81).
 - SIASI/SESAI excluído por "indisponibilidade em dados abertos" (p.80–p.81); a nota 14 (p.81) registra que cobre só a população atendida pela SESAI, em 24 UFs — RN e PI fora.
 
 **Números que a seção publica.**
@@ -843,13 +835,13 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 
 *Box 9.1 — mudança demográfica (p.81–p.82).* População indígena 896.917 (2010, 0,47%) → 1.693.535 (2022, 0,83%), **+88,8%** contra +6,5% do país (p.82). Em TI: 622.066 (36,73%); TIs de 505 para 573; incremento comparável em TI de 16,01% (p.82). 2.985 dos 4.832 municípios com presença indígena têm até 25 pessoas declaradas (p.82). Consequência declarada: até 2023 a taxa indígena era sempre menor que a nacional; em 2024 só é menor em 2022, chegando ao dobro em 2013 e 2014 (p.81). Suicídio passa de "duas vezes" para "até sete vezes" a taxa geral (p.82). ⚠ **Séries de 2023 e 2024 não são comparáveis para indígenas** — a fonte o diz e nomeia a causa (p.81–p.82, p.84).
 
-**O que os autores interpretam.** Que a violência letal foi vivenciada "de forma mais intensa pelos povos indígenas" na década 2012–2021 (p.83–p.84); que 2013 e 2020 foram "momentos de inequívoco recrudescimento" (p.83); que 2022 deve ser lido "de forma muito singular" (p.84); que homicídios em municípios com TI podem guardar conexão com a morosidade demarcatória (p.87), apoiado em 437 TIs homologadas e 598 sem providência entre 1.393 com procedimento iniciado (nota 18, p.87); e que as taxas de suicídio "sugerem que muitos indígenas preferem autoprovocar a morte a continuar a viver nessas condições" (p.92) — inferência explicitamente hipotética.
+**O que os autores interpretam.** Que a violência letal foi vivenciada "de forma mais intensa pelos povos indígenas" na década 2012–2021 (p.83–p.84); que 2013 e 2020 foram "um momento de inequívoco recrudescimento" (p.83); que 2022 deve ser lido "de forma muito singular" (p.84); que homicídios em municípios com TI podem guardar conexão com a morosidade demarcatória (p.87), apoiado em 437 TIs homologadas e 598 sem providência entre 1.393 com procedimento iniciado (nota 18, p.87); e que as taxas de suicídio "sugerem que muitos indígenas preferem autoprovocar a morte a continuar a viver nessas condições" (p.92) — inferência explicitamente hipotética.
 
 **Limites que a própria seção admite.** Efeitos de pequenos números (p.86); ausência de informação em várias UFs em 2022 (p.85); município ignorado — em GO atribuído a município sem TI, no PA só um homicídio com município conhecido (notas de p.86–p.87); subnotificação de suicídio sem correção (p.91); hipóteses que "não esgotam" o fenômeno e "carecendo de mais investigações" (p.92); limites do SIM remetidos ao Box 5 do Atlas 2023, p.79–80 (nota 16, p.82). ⚠ Não admitido: publicar taxas com denominador ínfimo sem supressão.
 
 ---
 
-### 10 — Violência contra pessoas idosas
+### Seção 10 — Violência contra pessoas idosas
 
 **O que a seção mede.** Violência letal e não letal contra pessoas de **60 anos ou mais**, comparando **negros e não negros**, por **sexo** e **UF**: demografia e idade média ao morrer (p.95–p.98); mortes por **causas externas** — homicídio, quedas, transporte (p.99); **internações por agressão** no SUS e **notificações** (p.100–p.103).
 
@@ -874,20 +866,18 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 
 *Notificações de violência autoprovocada (p.101–p.102).* **+400,1%** entre 2012 e 2022, de **1.102** para **5.511** casos (p.101); 2022: SP 1.168, CE 837, MG 626; taxas de RR 77,4 e CE 60,1 (p.102). Taxa: +246,9% em 60+. Sinan; 2022 **preliminar** (nota 3, p.102). Parte do crescimento de CE e ES decorre de "maior cobertura do sistema" (p.102).
 
-**O que os autores interpretam.** Que o envelhecimento "não pode ser tomado como um processo homogêneo" e que a violência "não pod[e] ser explicada em si mesma" (p.96); que a menor proporção de negros entre idosos "pode sugerir maiores dificuldades... para chegar à velhice" (p.97) — leitura, não medição: mede-se composição etária, não mortalidade diferencial; que o direito à vida "tem sido usufruído diferentemente" (p.98); que as internações "revela[m] mais uma vez a realidade de desigualdade racial estruturante" (p.100) — "estruturante" é palavra do autor, não categoria do dado.
+**O que os autores interpretam.** Que o envelhecimento "não pode ser tomado como um processo homogêneo" e que a violência "não podendo ser explicada em si mesma" (p.96); que a menor proporção de negros entre idosos "pode sugerir maiores dificuldades... para chegar à velhice" (p.97) — leitura, não medição: mede-se composição etária, não mortalidade diferencial; que o direito à vida "tem sido usufruído diferentemente" (p.98); que as internações "revela mais uma vez a realidade de desigualdade racial estruturante" (p.100) — "estruturante" é palavra do autor, não categoria do dado.
 
 **Limites que a própria seção admite.** Idade média ao morrer indisponível por UF (p.97); viés de oferta e procura nas internações (p.100); aumento de notificações em parte atribuído à cobertura (p.101–p.102); Sinan 2022 preliminar (p.102); UF não informada em alguns anos (nota 1, p.102); e que o tema "ainda tem muito a avançar" (p.96). ⚠ Não admitido: a divergência dos percentuais e a raça incompatível com a seção 9.
 
 ---
 
-### Nota de curadoria do bloco D (camada inferida)
+### Nota de curadoria (camada inferida — nossa, não do Atlas)
 
 - **O que o Atlas não faz.** Nas duas seções produz **magnitude por 100 mil** e **séries administrativas**. Não mede mecanismo nem causalidade, e não corrige subnotificação de suicídio ou de notificação de violência — apenas reconhece o problema.
 - **Teste possível, nunca feito pelo Atlas.** Uma hipótese do eixo sobre distribuição diferencial de violência letal por pertencimento racial e territorial encontra magnitudes mensuráveis em p.83 (série indígena), p.86 (TI vs. não TI) e p.99 (diferencial negro/não negro). Testá-la exigiria: (a) o procedimento de correção de ocultos do capítulo 3; (b) reconciliação das bases populacionais — a fonte usa **três** em onze páginas (PNADc, Censo 2022, estimativas TCU).
 - **Regra de citação herdada.** Nunca citar taxa de UF sem numerador absoluto: p.86 e p.101 produzem taxas de até 33.333,3 com 1–2 casos. Toda taxa deve ser replicada com o par (numerador, denominador).
 - **Comparação entre edições.** Seção 9 explicitamente não comparável com 2023 (p.81–p.82, p.84). Seção 10 não declara mudança de base no bloco, mas usa Censo 2022 onde edições anteriores usavam estimativas — ⚠ verificar antes de comparar.
-
-# FICHA DE DADO SECUNDÁRIO — Atlas da Violência 2024 (Ipea/FBSP), Bloco E
 
 **Obra:** *Atlas da Violência 2024* (Ipea/Diest e FBSP, Relatório Institucional). **Natureza:** dado secundário — o Atlas mede e relata, não argumenta tese filosófica. **Bloco E:** p.103-132; âncoras = página do extrato. **Seções declaradas:** 11 (Armas de fogo), 12 (Drogas ilícitas, prisões e violência). Fecho da seção 10, Referências e Apêndice vão em nota final.
 **Aviso:** edição 2024; não comparável automaticamente à edição 2026 (Censo 2022, complementação do Sinan). Nada abaixo é comparado entre edições.
@@ -948,7 +938,7 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 9. **Drogas apreendidas:** cannabis em 67% dos processos, cocaína em 70%; medianas de **85 g** e **24 g** (p.117). **⚠** a página admite ausência de método de pesagem. Da defesa: 49% disseram ser usuários; 30% que a droga era para uso próprio.
 10. **Simulação 12.4:** entre **23% e 35%** dos réus e **18,9% a 30,0%** dos presos por drogas portavam quantidades compatíveis com uso, ou **5,2% a 8,2%** da população prisional (p.118). Tabela p.120: **820.159** detentos (2022); cenário A = 42.631 e **R$ 1.303.635.622/ano**; cenário B = 67.583 e **R$ 2.066.670.216/ano** ("ultrapassa a marca de R$ 2 bilhões", p.119). **Contrafactual** — "não estariam no sistema prisional **caso** tivessem sido adotados critérios objetivos" (p.119).
 11. **Imputação:** "Em face da falta de dados para MG", os cenários dessa UF usaram a média de presos sobre o total nacional (p.120) — não medição.
-12. **Arrecadação potencial com legalização: R$ 12,8 bilhões/ano** (p.121), Teixeira (2016) — **⚠** estudo de 2016 sustentando afirmação de 2024, sem ano-base declarado. **"Descriminalização já é realidade em 30 países"** (p.121, nota 30) — **⚠** critério não declarado.
+12. **Arrecadação potencial com legalização: R$ 12,8 bilhões/ano** (p.121), Teixeira (2016) — **⚠** estudo de 2016 sustentando afirmação de 2024, sem ano-base declarado. **"modelo que já é realidade em 30 países"** (p.121, nota 30) — **⚠** critério não declarado.
 
 **O que os autores interpretam.**
 - Tese de abertura, não resultado: "A proibição de determinadas drogas psicoativas e a subsequente repressão […] redunda em milhares de mortes por ações violentas" (p.112).
@@ -961,7 +951,7 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 
 ---
 
-### Notas complementares — fecho da seção 10 e Apêndice do Atlas
+### Nota final do bloco — fecho da seção 10 e Apêndice
 
 - **Seção 10 (p.103-106):** agravos de **lesão autoprovocada em idosos**, Sinan, 2012-2022. Brasil 2022 = **5.511 notificações**, taxa **17,0/100 mil** (p.104, p.105); variações 2012→2022: +400,1% (número) e +246,9% (taxa). Natureza: **notificação** (subnotificação admitida, p.106); microdados de 2022 **preliminares**, coletados em fev/2024. Violência psicológica (PNS 2019): 11,0% idosas não negras, 10,5% negras; homens idosos não negros 4,3% (p.106).
 - **Apêndice (p.129):** homicídios ocultos, SIM, metodologia Cerqueira e Lins (2024b); Brasil **5.982 em 2022**, **51.726 no total** (p.129). **Estimativa** de correção, não integrada à seção 11.
@@ -969,7 +959,7 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 
 ---
 
-### Camada de curadoria do bloco E
+### Camada de curadoria (nossa, rotulada)
 
 - O eixo precisa de magnitude; o Atlas entrega duas coisas de naturezas distintas: **homicídio por arma de fogo medido** (registro administrativo, série UF 2012-2022, denominador PNADc) e **custo do proibicionismo estimado**. A régua manda não compará-las, e a ficha as mantém separadas.
 - A seção 12 enuncia um mecanismo (proibicionismo → encarceramento → facções → violência) com magnitude estimada. **Testá-lo** exigiria contrafactual identificado por UF e tempo, ausente da seção.
