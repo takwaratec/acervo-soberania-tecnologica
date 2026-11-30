@@ -1,5 +1,6 @@
 ---
-tipo_documental: ficha-dado-secundario
+tipo_documental: ficha-academica
+natureza: dado secundário — mede e relata; não argumenta tese
 titulo: Atlas da Violência 2024
 autores: Daniel Cerqueira e Samira Bueno (coordenadores)
 instituicoes: Ipea e Fórum Brasileiro de Segurança Pública
