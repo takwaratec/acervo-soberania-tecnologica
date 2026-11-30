@@ -12,6 +12,7 @@ fonte_bytes: 1302062
 pacote_fonte_privado: "fontes-academicas/sem-identificador/2015-costa-tratamento-termico-dendrocalamus"
 hash_verificado_em: "2026-11-28"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+nota_de_arredondamento: "tabela de MOE transcrita com 1 casa decimal; a fonte traz 3 (3.745,496 · 2.892,647 · 3.069,823 · 2.367,0xx). O arredondamento não altera conclusão e fica declarado para o leitor conferir."
 
 ---
 
