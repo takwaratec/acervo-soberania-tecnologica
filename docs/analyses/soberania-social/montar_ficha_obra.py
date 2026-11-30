@@ -70,6 +70,10 @@ def main(argv=None) -> int:
             continue
         # remove a linha de metadado da ficha final: ela é controle, não conteúdo
         corpo = re.sub(r"^FAIXA=.*$", "", t, flags=re.M).rstrip()
+        # blocos do leitor costumam abrir com "# FICHA — OBRA, bloco X". Esse título é do bloco,
+        # não da ficha: deixá-lo publica um H1 no meio do documento e o leitor perde a hierarquia.
+        corpo = re.sub(r"\A\s*#\s+[^\n]*\n+", "", corpo)
+        corpo = re.sub(r"\A\s*#\s+[^\n]*\n+", "", corpo)
         if len(corpo) < 400:
             erros.append(f"bloco {p.name} com {len(corpo)} chars — curto demais para ser análise")
         faixa = ler_faixa(t)

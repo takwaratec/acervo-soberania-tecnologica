@@ -156,9 +156,11 @@ h2.regua{color:#7a1f1f}
 h2.regua .badge{background:#7a1f1f}
 .parte{background:#e9e2d3;border-radius:8px;padding:12px 18px;margin:34px 0 6px;font-size:12.5px;
  letter-spacing:.13em;text-transform:uppercase;color:#5c5344;font-weight:700}
-p{margin:0 0 9px}
+p{margin:0 0 9px;overflow-wrap:break-word}
 ul,ol{margin:0 0 10px;padding-left:23px}
-li{margin:6px 0}
+li{margin:6px 0;overflow-wrap:break-word}
+/* cadeias como impactos→resultados→produtos não têm espaço onde quebrar e estouram a tela
+   do celular; break-word só quebra quando a palavra não cabe. */
 strong{font-weight:650}
 code{background:#f0ece2;border:1px solid #ddd4c2;border-radius:4px;padding:1.5px 5px;
  font:13.6px ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}

@@ -96,10 +96,14 @@ def verificar(texto: str, linhas: set[int], paginas: set[int],
     estrangeiras = []
     for m in RE_ANCORA.finditer(novo_verif):
         depois = novo_verif[m.end():m.end() + 45]
-        antes = novo_verif[max(0, m.start() - 70):m.start()]
+        antes = novo_verif[max(0, m.start() - 130):m.start()]
+        obra_alheia = re.search(
+            r"(Marx|O Capital|El Capital|Capital|Grundrisse|Elementos fundamentales|"
+            r"op\.\s*cit|FCE|Siglo XXI|Carabella|Engels|Lênin|Lenin|Hobsbawm)", antes)
         # referência a outra obra pode vir antes ("Carabella, p. 144") ou depois ("p. 144 da edição")
         if re.match(r"\s*(de|da|do|das|dos)\s+(ed\.|edição|obra|op\.)", depois) \
            or "op. cit" in depois or "Carabella" in depois \
+           or obra_alheia \
            or re.search(r"ed\.\s*$|edição\s*$|Carabella,\s*$|op\.\s*cit\.,\s*$", antes):
             estrangeiras.append(m.group(0))
             continue
@@ -122,6 +126,14 @@ def verificar(texto: str, linhas: set[int], paginas: set[int],
     # valor precedido de ≈ é resultado de conta da curadoria (ex.: 6.010/2.290 ≈ 2,62), não citação
     # da fonte; conferi-lo contra a fonte daria falso positivo em cima do trabalho correto.
     sem_derivado = re.sub(r"≈[\s*_]*\d[\d.,]*[*_]*", " [DERIV] ", sem_ancora)
+    # Em linha que fala de PÁGINAS, todo inteiro é menção de página (ex.: "fichadas vão de 206 a 236"),
+    # não dado da fonte. Sem isso, o número de página vira acusação de número inventado.
+    linhas = []
+    for ln in sem_derivado.split("\n"):
+        if re.search(r"[Pp]áginas?|p\.\s?\d", ln) and not re.search(r"\d[.,]\d", ln):
+            ln = re.sub(r"\b\d{1,4}\b", " [PAG] ", ln)
+        linhas.append(ln)
+    sem_derivado = "\n".join(linhas)
     nums = list(dict.fromkeys(RE_NUMERO.findall(sem_derivado)))
     nums_aus = []
     # normalizar TODO número para dígitos puros antes de comparar: "11.200", "11,200" e "11200" são o
