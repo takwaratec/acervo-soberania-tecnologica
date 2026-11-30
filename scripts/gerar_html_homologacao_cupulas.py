@@ -394,7 +394,7 @@ veio, ao lado do texto da ficha. É esta peça que se lê para homologar — ela
 <span class="chip">12 fichas próprias · 9 stubs</span>
 <span class="chip">{tot_u} unidades ancoradas</span>
 <span class="chip">11 fontes com análise por unidade</span>
-<span class="chip">commit {subprocess.run(["git","rev-parse","--short","HEAD"],capture_output=True,text=True,cwd=RAIZ).stdout.strip()}</span>
+<span class="chip">peça derivada — o commit se lê no git, não aqui</span>
 <span class="chip">estado: EM REVIEW — aguardando homologação</span>
 </div></header>
 

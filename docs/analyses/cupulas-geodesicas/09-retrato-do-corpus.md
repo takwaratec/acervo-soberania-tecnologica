@@ -91,20 +91,45 @@ não é enfeite: ela pegou o meu erro duas vezes em doze.**
 
 | pergunta | o que o corpus tem | veredito |
 |---|---|---|
-| **Qual é a forma e de onde vem?** | Fuller 1954 (patente), South 1979 (patente do Monolithic Dome) | **coberto** — mas por patente, não por estudo |
-| **Como se comporta termicamente?** | Faghih & Bahadori 2011 (WREC), González-Avilés 2024 (simulação) | **parcial** — uma modelagem, uma simulação; **zero medição em campo** |
+| **Qual é a forma e de onde vem?** | Fuller 1954 (patente), South 1979 (patente do Monolithic Dome), May 2015 (Jena, historiografia), Minke (domo de bambu, p. 62–64) | **coberto** — por patente e por historiografia; **nenhum estudo de forma** |
+| **Como se comporta termicamente?** | Faghih & Bahadori 2011 (WREC), González-Avilés 2024 (simulação), Velasco Vega 2023 (tese, modelo 1D) | **parcial** — duas modelagens e uma simulação; **zero medição em campo** |
 | **Como se comporta sob vento?** | Park 2022 (túnel, domo **aberto**) | **parcial e deslocado** — cobre cúpula com abertura no topo, não a fechada |
-| **Aguenta evento extremo?** | FEMA P-361 2021 (norma de **abrigo**, não de cúpula) | **não cobre** — a norma define o que o abrigo precisa cumprir, não o que a cúpula cumpre |
+| **Aguenta evento extremo?** | FEMA P-361 2021 e ICC 500 2020 (normas de **abrigo**, não de cúpula) | **não cobre** — as normas definem o que o abrigo precisa cumprir, não o que a cúpula cumpre |
+| **Como se comporta estruturalmente?** | **nada adquirido**; Minke (p. 62) descreve um domo construído que sustenta 60× o próprio peso | **não cobre** — há objeto em escala real com afirmação de carga, mas **sem ensaio**; e as três fontes que cobrem a lacuna não foram adquiridas (§3.2) |
 
 ### 3.2 As lacunas que o retrato expõe
 
-**Nenhuma fonte do corpus mede a cúpula geodésica em escala real.** As duas "medições" são túnel de
-vento (Park, escala 1/150) e laboratório de material (Mncwango, EPS — que nem é cúpula). As duas
-térmicas são modelo e simulação.
+**Nenhuma fonte do corpus submete a cúpula geodésica a ensaio estrutural com protocolo e curva
+carga-deslocamento.** As duas "medições" instrumentadas são túnel de vento (Park, escala 1/150) e
+laboratório de material (Mncwango, EPS — que nem é cúpula). As duas térmicas são modelo e simulação.
 
-**A estrutura está ausente.** Não há fonte sobre: capacidade portante da treliça geodésica, falha de
-nó, flambagem de membro, comportamento sísmico, ou durabilidade de junta. A patente de Fuller
-**descreve** o princípio; não mede nada.
+> **Correção de escopo (P3 do Teco R1, 30/11/2026).** A redação anterior dizia "nenhuma fonte do
+> corpus mede a cúpula geodésica em escala real" — **é falso e foi corrigido**. A ficha de **Minke**
+> (p. 62) descreve uma cúpula geodésica de bambu **construída**, com 20 m² e 200 kg, que sustenta
+> cobertura verde de **12 t = 60× o próprio peso**, no Building Research Laboratory (FEB). É um
+> objeto em escala real com **afirmação de carga**, e ele está na gaveta — ainda que fora desta
+> homologação por estar em fase curatorial na frente `bambu-estrutural`. A negativa que sobrevive é
+> a estreita: **não há ensaio estrutural** — a ficha de Minke não traz protocolo de ensaio nem curva
+> carga-deslocamento, e as demais fontes não medem a estrutura. A anterior era mais ampla do que o
+> corpus sustentava, e caiu porque o corpus cresceu (Minke entrou depois que este retrato foi
+> escrito).
+
+**A estrutura está ausente do corpus — mas não da literatura.** Não há fonte *adquirida* sobre:
+capacidade portante da treliça geodésica, falha de nó, flambagem de membro, comportamento sísmico,
+ou durabilidade de junta. A patente de Fuller **descreve** o princípio; não mede nada.
+
+**Três fontes que cobrem exatamente essa lacuna foram identificadas na auditoria do Teco R1
+(30/11/2026) e ainda NÃO estão no corpus** — a lacuna é de aquisição, não de inexistência:
+
+| fonte | o que cobre | situação |
+|---|---|---|
+| **Guan, Y.; Virgin, L.N.; Helm, D.** — *Structural behavior of shallow geodesic lattice domes*, Int. J. Solids and Structures, 2018 | pós-flambagem de treliça geodésica, com ensaio | `10.1016/j.ijsolstr.2018.07.022` — não adquirida |
+| **Pilarska, D.; Maleska, T.** — *Numerical Analysis of Steel Geodesic Dome under Seismic Excitations*, Materials 14(16):4493, 2021 | comportamento sísmico de domo geodésico | `10.3390/ma14164493` — não adquirida |
+| **Skejić, D. et al.** — *Analysis of prefabricated steel dome nodal connection behaviour*, Građevinar 71(2):85–93, 2019 | **nó** de ligação pré-fabricada, com ensaio laboratorial | `10.14256/JCE.2464.2018` — não adquirida |
+
+Atribuição: as três foram levantadas pelo auditor (P2 do Teco R1), não pela curadoria desta gaveta.
+A consequência para o artigo é direta — **"o corpus não cobre estrutura" continua verdadeiro sobre o
+corpus, e deixa de ser verdadeiro sobre a literatura no momento em que estas três entrarem**.
 
 **A transferência para o sistema de parede é sempre por analogia.** Mncwango (EPS) e Faghih (domo de
 tijolo/adobe, clima quente e seco) entram como evidência **relacionada**, não como evidência do sistema.

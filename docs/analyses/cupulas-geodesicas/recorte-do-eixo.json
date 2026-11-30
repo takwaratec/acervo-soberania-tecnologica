@@ -387,5 +387,36 @@
    "acao": "ficha mantida com divergencia declarada no topo; nao se apaga por divergencia",
    "pendente": "caminho da ficha da frente bambu"
   }
+ },
+ "lacunas_estruturais_identificadas_teco_r1": {
+  "origem": "P2 da auditoria adversarial Teco R1 (30/11/2026); levantadas pelo auditor, nao pela curadoria desta gaveta",
+  "situacao": "identificadas e NAO adquiridas - a lacuna estrutural da gaveta e de aquisicao, nao de inexistencia de literatura",
+  "fontes": [
+   {
+    "autores": "Guan, Y.; Virgin, L.N.; Helm, D.",
+    "titulo": "Structural behavior of shallow geodesic lattice domes",
+    "veiculo": "International Journal of Solids and Structures",
+    "ano": 2018,
+    "doi": "10.1016/j.ijsolstr.2018.07.022",
+    "cobre": "pos-flambagem de treliça geodesica, com ensaio"
+   },
+   {
+    "autores": "Pilarska, D.; Maleska, T.",
+    "titulo": "Numerical Analysis of Steel Geodesic Dome under Seismic Excitations",
+    "veiculo": "Materials 14(16):4493",
+    "ano": 2021,
+    "doi": "10.3390/ma14164493",
+    "cobre": "comportamento sismico de domo geodesico"
+   },
+   {
+    "autores": "Skejic, D. et al.",
+    "titulo": "Analysis of prefabricated steel dome nodal connection behaviour",
+    "veiculo": "Gradevinar 71(2):85-93",
+    "ano": 2019,
+    "doi": "10.14256/JCE.2464.2018",
+    "cobre": "no de ligacao pre-fabricada, com ensaio laboratorial"
+   }
+  ],
+  "consequencia_para_o_artigo": "o corpus continua sem estrutura; a frase 'a literatura nao cobre estrutura' deixa de ser sustentavel a partir destas tres"
  }
 }
