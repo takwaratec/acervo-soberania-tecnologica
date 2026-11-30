@@ -111,7 +111,13 @@ F-C-E: com nó, face externa; F-C-I: com nó, face interna; F-S-E: sem nó, face
 - Posicionar a superfície externa na região tracionada aumentou significativamente as três propriedades.
 - A combinação *P. aurea* + nó + superfície externa tracionada deu o melhor desempenho entre as doze configurações.
 - *P. aurea* foi a mais dúctil — comportamento desejável em projeto estrutural.
-- No impacto, *D. asper* foi superior, e a presença de nó **reduziu** a energia absorvida (comportamento oposto ao do ensaio estático).
+- No impacto, **o quadro se inverte e exige cuidado**: *D. asper* apresentou a maior média de energia
+  por área de seção (En/CSArea), **mas a fonte atribui isso ao tamanho dos corpos de prova** — "the
+  largest samples were associated with the D. aspen species". A própria fonte conclui (p.13) que, no
+  impacto, a melhor configuração foi ***P. aurea* com superfície externa tracionada e sem nó**, e
+  afirma que "if samples had statistically equivalent cross-sectional areas among the species, the
+  species with the best performance in impact energy would be *P. aurea*".
+- A presença de nó **reduziu** a energia absorvida no impacto (comportamento oposto ao do estático).
 - Os autores recomendam ampliar o número de espécies em estudos futuros.
 
 ## 7. Avaliação crítica
