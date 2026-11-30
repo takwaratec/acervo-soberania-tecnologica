@@ -14,11 +14,11 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ---
 
-# Processo de obtenção de microrreator capilar de bambu
+# Processo de corte e tratamento do bambu natural — dispositivo lignocelulósico e microrreator catalítico
 
 ## 1. Identificação e contexto
 
-Patente brasileira **BR 102019003286-3 B1**, intitulada *Processo de obtenção de microrreator capilar de bambu, microrreator capilar de bambu e seus usos*. Inventores: Omar Ginoble Pandoli, Khosrow Ghavami e Druval Santos de Sá. Titular: Faculdades Católicas. Depósito em 18 de fevereiro de 2019; concessão em 6 de junho de 2023. O documento está classificado no campo de reatores químicos.
+Patente brasileira **BR 102019003286-3 B1** (depósito 18/02/2019, concessão 06/06/2023), cujo título oficial é *Processo de corte e tratamento do bambu natural, dispositivo lignocelulósico, processo de deposição catalítica e um microrreator catalítico lignocelulósico* (p. 1 da carta-patente). Titular: Faculdades Católicas. Inventores: Omar Ginoble Pandoli, Khosrow Ghavami e Druval Santos de Sá. Titular: Faculdades Católicas. Depósito em 18 de fevereiro de 2019; concessão em 6 de junho de 2023. O documento está classificado no campo de reatores químicos.
 
 ## 2. Estrutura e organização
 

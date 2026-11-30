@@ -20,7 +20,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 # Ácido pirolenhoso e deterioração de bambu por brocas
 
-> **Síntese:** A dissertação submeteu corpos de prova de bambu laminado a diferentes diluições de ácido pirolenhoso e exposição a *Dinoderus minutus*. O ensaio de 20 semanas não permitiu demonstrar durabilidade nem diferença estatística entre tratamentos; essa limitação é central para interpretar o trabalho.
+> **Síntese:** A dissertação submeteu corpos de prova de bambu laminado a diferentes diluições de ácido pirolenhoso e exposição a *Dinoderus minutus*. O ensaio de 20 semanas **não comprovou proteção** — não houve queda de massa que caracterizasse ataque mortal —, mas **houve diferença estatística entre diluições** em dois indicadores: na variação de VPU (Tukey: 10% difere de 20% e 30%) e na variação de massa (Tukey: 20% difere das demais). A própria fonte levanta a hipótese de que o tempo de ensaio não completou uma geração do inseto. Interpretar como "sem nenhum efeito" é errado; interpretar como "eficaz" também.
 
 ## 1. Dados gerais
 

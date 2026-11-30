@@ -32,13 +32,13 @@ A tese integra três objetos: (a) introdução e manejo de espécies; (b) caract
 
 ## 3. Espécies e materiais
 
-*Dendrocalamus giganteus* (D. giganteus). Introdução de 20 espécies de bambu entouceirante (gêneros Bambusa, Dendrocalamus, Guadua, Gigantochloa, Melocanna e Phyllostachys).
+*Dendrocalamus giganteus* (D. giganteus). Introdução de 20 espécies de bambu entouceirante — os gêneros declarados no texto são **Bambusa, Dendrocalamus, Guadua e Gigantochloa**; *Melocanna baciffera* e *Thyrsostachis siamensis* aparecem na Tabela 1 de espécies introduzidas. O gênero **Phyllostachys foi explicitamente preterido**, por ser alastrante: "somente foram introduzidas espécies entouceirantes... sendo preteridas as espécies alastrantes, como as pertencentes principalmente ao gênero Phyllostachis" (cap. 6.1, PDF p. 104; Tabela 1 na PDF p. 105).
 
 ## 4. Manejo e produção (subseção — objeto a)
 
 - 20 espécies introduzidas; maturidade de *D. giganteus* ~8 anos após plantio (1994–2002); produção ~8,9 colmos/moita/ano.
 - Dados do período 1994–2011; não constituem produtividade atual nem recomendação geral.
-- A produtividade de 50–60 t/ha citada na revisão é de GOMIDE et al. (1988), não resultado da tese.
+- A produtividade de **50–60 t/ha** para *D. giganteus* na Unesp de Bauru é de **PEREIRA & BERALDO (2008)**; **GOMIDE et al. (1988)** é a fonte dos **10 t/ha** de *Bambusa vulgaris* no Brasil. As duas fontes aparecem na mesma frase da tese e não devem ser trocadas. Nenhum dos dois valores é resultado da própria tese.
 
 ## 5. Ripas de *D. giganteus* (caracterização — objeto b)
 
@@ -56,7 +56,7 @@ Condição: nos corpos de prova comparados neste estudo, os valores com nó fora
 - Tração paralela: 143,7 MPa.
 - Densidade aparente: 0,79 g/cm³.
 - Condições: adesivo Cascorez 2590 e Waterbond; prensagem a frio; umidade ~11%.
-- MOE de compressão NÃO é confiável (ausência de extensômetro).
+- **MOE de compressão: valores subestimados** — a tese atribui explicitamente à ausência de extensômetro nos corpos de prova "a obtenção de valores aquém dos esperados" (Tabela 25, PDF p. 146). Não se trata de o MOE ser inválido em geral, e sim de o número desta tese ficar abaixo do real; não usar como referência de módulo.
 
 ## 7. Extensão (componente qualitativo; referência cruzada)
 
