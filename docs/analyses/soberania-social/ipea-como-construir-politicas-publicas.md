@@ -118,7 +118,7 @@ Não são achados empíricos — são as posições que o guia sustenta e que a 
   produto da análise «precisa ser referendada… por instâncias… com direito a voz e, eventualmente, voto e
   veto» (p.21);
 - **problema público tem nome e endereço** (p.79–81) — a definição é operacional, não retórica;
-- **transparência tem custo**: melhor «uma dieta básica de indicadores fundamentais» que a profusão deles
+- **transparência tem custo**: melhor «uma espécie de dieta básica de indicadores fundamentais» que a profusão deles
   (p.200);
 - **o gargalo é institucional, não metodológico**: «a regra, na maioria dos órgãos públicos, é a ausência
   de unidades de monitoramento e avaliação profissionalizadas» (p.201), e «dados são muitas vezes uma
