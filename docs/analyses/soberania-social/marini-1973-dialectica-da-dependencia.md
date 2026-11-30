@@ -126,9 +126,7 @@ prolongamento da jornada e expropriação de parte do trabalho necessário (p.28
 hecho de la vinculación al mercado mundial… tiene como resultado inmediato desatar un afán de ganancia»
 (p.28).
 
-**O subimperialismo não é anomalia nem fenômeno brasileiro.** «el subimperialismo no es un fenómeno
-específicamente brasileño ni corresponde a una anomalía en la evolución del capitalismo dependiente»
-(p.60) — é forma que a dependência assume em certas condições.
+**O subimperialismo não é anomalia nem fenômeno brasileiro.** «subimperialismo no es un fenómeno específicamente brasileño ni corresponde a una anomalía en la evolución del capitalismo dependiente» (p.60) — é forma que a dependência assume em certas condições.
 
 ## 7. Metodologia desta ficha
 
@@ -155,7 +153,7 @@ salários. Marini fornece o conceito com que se mede isso.
 - **é dedução com ilustração, não teste**: os números servem para mostrar que o mecanismo é plausível no
   caso, não para estimá-lo. Tratá-los como medição de Marini é erro de atribuição;
 - **a terceira parte do mecanismo é a mais frágil**: intensificação e prolongamento da jornada são
-  observáveis; «expropriação de parte do trabalho necessário» é definição, e o próprio texto a apresenta
+  observáveis; «la expropiación de parte del trabajo necesario» é definição, e o próprio texto a apresenta
   dentro de um conjunto (p.28);
 - **a dívida externa como mecanismo tem página, não série**: os percentuais de p.9 são de segunda mão e a
   ficha os registra assim;
@@ -187,7 +185,7 @@ dependente compense o que perde. Isso muda a política recomendada — não é q
 desenvolvimento.
 
 **Segunda — o consumo do trabalhador entra como variável do ajuste externo.** Dos três mecanismos, um é
-diretamente «expropriação de parte do trabalho necessário» (p.28). O salário deixa de ser repartição e
+diretamente «la expropiación de parte del trabajo necesario» (p.28). O salário deixa de ser repartição e
 passa a ser instrumento de política externa.
 
 **Terceira — a crítica ao associacionismo é interna ao campo.** A Parte II.2 não acusa Cardoso de
@@ -234,7 +232,7 @@ A tese econômica que fecha a introdução é decisiva para a arquitetura do liv
 1. «…lo que se tiene es un capitalismo sui generis que sólo cobra sentido si lo contemplamos en la perspectiva del sistema en su conjunto» (p.6) — "o que se tem é um capitalismo *sui generis* que só ganha sentido contemplado na perspectiva do sistema em seu conjunto".
 2. «Acelerar la acumulación mediante un desarrollo superior de la capacidad productiva del trabajo y acelerarla a través de una mayor explotación del trabajador, son dos procedimientos totalmente distintos.» (p.4) — "Acelerar a acumulação mediante um desenvolvimento superior da capacidade produtiva do trabalho e acelerá-la mediante uma exploração maior do trabalhador são dois procedimentos totalmente distintos".
 3. «El rigor conceptual y metodológico: a esto se reduce en última instancia la ortodoxia marxista.» (p.7) — "O rigor conceitual e metodológico: a isso se reduz, em última instância, a ortodoxia marxista".
-4. «Cualquier limitación al proceso de investigación que de allí se derive no tiene ya nada que ver con la ortodoxia, sino tan sólo con el dogmatismo.» (p.7–8) — "Qualquer limitação do processo de investigação que daí derive já nada tem a ver com a ortodoxia, mas apenas com o dogmatismo".
+4. «al proceso de investigación que de allí se derive no tiene ya nada que ver con la ortodoxia, sino tan sólo con el dogmatismo» (p.8) — "Qualquer limitação do processo de investigação que daí derive já nada tem a ver com a ortodoxia, mas apenas com o dogmatismo".
 
 ---
 
