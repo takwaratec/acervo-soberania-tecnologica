@@ -67,8 +67,9 @@ descreve um processo. O que a obra sustenta está na segunda.
 
 A pergunta é enunciada na abertura: «Je conçois dans l'espèce humaine deux sortes d'inégalités : l'une,
 que j'appelle naturelle ou physique… l'autre qu'on peut appeler inégalité morale ou politique» (l.32). E o
-problema é saber se a segunda tem fundamento na primeira — «si celle-ci est autorisée par la loi
-naturelle» (l.32).
+problema é saber se a segunda tem fundamento na primeira. O extrato interrompe a frase exatamente aí, em
+«du moins autorisée par l» (l.32) — a conclusão do período não é citável por este arquivo, e a ficha não a
+inventa.
 
 A resposta antecipada, que a obra demonstra: não. A desigualdade moral não deriva da física; introduz-se
 por instituição, e a instituição tem momento e agente.
@@ -79,7 +80,7 @@ Rousseau argumenta contra os juristas e filósofos do seu tempo, e o alvo é dec
 
 - **os filósofos do contrato** — que «ont parlé du droit naturel que chacun a de conserver ce qui lui
   appartient, sans expliquer ce qu'ils entendaient par appartenir» (l.36);
-- **os que dão autoridade ao mais forte** — e assim «firent naître le gouvernement» sem fundamento
+- **os que dão autoridade ao mais forte** — e assim «fait naître le gouvernement» sem fundamento
   (l.36);
 - **Hobbes** — cujo erro é atribuir ao selvagem paixões que só a sociedade engendra;
 - **Locke** — contestado na Nota sobre a sociedade conjugal (l.233–236);
@@ -106,7 +107,7 @@ Isso tem duas consequências que a ficha registra:
 ## 6. Principais achados
 
 **A desigualdade moral não deriva da natural.** A distinção de l.32 é a tese, e a Segunda Parte mostra a
-operação: a desigualdade natural «se déploie enfin avec celle de combinaison» (l.130) — a desigualdade de
+operação: a desigualdade natural «se déploie insensiblement avec celle de combinaison» (l.130) — a desigualdade de
 instituição amplifica a física, mas não nasce dela.
 
 **A propriedade nasce do cercamento, e o cercamento é um ato de fala que encontra crédito.** «Le premier
@@ -410,7 +411,7 @@ ORIGINAIS_INSERIDOS=1 · SEM_ORIGINAL=0
 
 E o argumento que Rousseau extrai disso é o que interessa: se Herodoto não tivesse registrado a restrição posta a esse privilégio, seria preciso supô-la, «autrement Otanès, ne reconnaissant aucune sorte de loi et n'ayant de compte à rendre à personne, aurait été tout-puissant dans l'État» (l.176). Ou seja: o privilégio de não obedecer nem comandar só é compatível com o Estado se for limitado — e um homem capaz de se contentar com isso é justamente o que não o abusaria (l.176).
 
-**Nota 2 — o senso íntimo (l.178–179).** Rousseau declara apoiar-se numa «autoridade respectable pour les philosophes» (l.178) e transcreve o trecho: «Quelque intérêt que nous ayons à nous connaître nous-mêmes, je ne sais si nous ne connaissons pas mieux tout ce qui n'est pas nous» (l.179). O argumento é que os sentidos, feitos para a conservação, só recebem impressões estrangeiras — e que é do «sens intérieur qui nous réduit à nos vraies dimensions» que precisamos, embora o tenhamos perdido de uso: «elle s'est desséchée par le feu de nos passions» (l.179). É a base epistemológica do Discurso: o homem se conhece mal porque foi feito para fora.
+**Nota 2 — o senso íntimo (l.178–179).** Rousseau declara apoiar-se numa «autorités respectables pour les philosophes» (l.178) e transcreve o trecho: «Quelque intérêt que nous ayons à nous connaître nous-mêmes, je ne sais si nous ne connaissons pas mieux tout ce qui n'est pas nous» (l.179). O argumento é que os sentidos, feitos para a conservação, só recebem impressões estrangeiras — e que é do «sens intérieur qui nous réduit à nos vraies dimensions» que precisamos, embora o tenhamos perdido de uso: «elle s'est desséchée par le feu de nos passions» (l.179). É a base epistemológica do Discurso: o homem se conhece mal porque foi feito para fora.
 
 **Nota 3 — o homem é bípede (l.182–183).** A nota mais longa do trecho, e a mais reveladora do método. Rousseau examina a hipótese de que andar sobre dois pés seja costume adquirido, e acumula os fatos que a sustentariam: crianças começam engatinhando; hotentotes e caribenhos descuidam os filhos; «il y a divers exemples d'hommes quadrupèdes» (l.182) — a criança achada perto de Hesse em 1344, criada por lobos; a de 1694 nas florestas da Lituânia, entre ursos; a de Hanôver; as duas dos Pirenéus em 1719, que «couraient par les montagnes à la manière des quadrupèdes» (l.182).
 
@@ -480,7 +481,7 @@ propriedade o pressuposto das regras de justiça (l.129); que descreve o pacto s
 histórica, como ardil dos ricos (l.140); que distingue amor de si de amor-próprio (l.242–243).
 
 **O que permite afirmar com ressalva.** Toda a reconstrução do estado de natureza — que o próprio autor
-qualifica como «raisonnemens hypothétiques et conditionnels» (l.37) — e toda a erudição das Notas, que é
+qualifica como «raisonnements hypothétiques et conditionnels» (l.37) — e toda a erudição das Notas, que é
 de apoio e não de prova (l.183).
 
 **O que não permite afirmar.** Nada sobre história, arqueologia ou antropologia: Rousseau afasta os fatos
@@ -500,7 +501,7 @@ Aplicado o sexto critério do MTCC: **o que a fonte argumenta não é o que a cu
 
 **Sobre a passagem fundadora, e por que a ficha a trata com cuidado.** A frase do cercamento (l.106) é a
 mais citada do eixo e a mais recortada. Nas citações correntes ela aparece sozinha — e, sozinha, parece
-uma constatação elegíaca. Na mesma linha, o texto segue assim: «Que de crimes, de guerras, de meurtres, que
+uma constatação elegíaca. Na mesma linha, o texto segue assim: «Que de crimes, de guerres, de meurtres, que
 de misères et d'horreurs n'eût point épargnés au genre humain celui qui, arrachant les pieux ou comblant le
 fossé, eût crié à ses semblables : Gardez-vous d'écouter cet imposteur» (l.106). O fundador da sociedade
 civil é chamado de impostor — por aquele que Rousseau imagina advertindo os homens contra ele.
@@ -514,7 +515,7 @@ anatômica do bipedismo, Buffon sobre o empobrecimento do solo — ficaram sem f
 declarava cobertura completa. Foram lidas e escritas à parte.
 
 O achado que só apareceu nessa leitura é o da Nota 3: **o critério metodológico do Discurso está enunciado
-numa nota de rodapé** — «les faits particulares ont encore peu de force contre la pratique universelle de
+numa nota de rodapé** — «les faits particuliers ont encore peu de force contre la pratique universelle de
 tous les hommes» (l.183) — e é ele que autoriza a obra a usar viajantes e crianças selvagens como
 ilustração sem tratá-los como prova. Quem quiser saber como o Discurso argumenta precisa ler as notas, e
 elas costumam ficar fora de qualquer recorte.
