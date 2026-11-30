@@ -81,7 +81,7 @@ homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 | `05-correcoes-ao-pacote-herdado.md` | o que foi renomeado no pacote, o que **não** foi editado, e por quê |
 | `06-auditoria-conciliacao.md` | a auditoria de ponteiros e registros: **`DIVERGENTE`**, e a autorização é **`NÃO SEI`** |
 | `ponteiro-heranca-dom-hab-r1.json` | **o ponteiro da herança** (C3): pacote `DOM-HAB-R1` por referência, com bytes, contagens e os recuperados custodiados no Drive com `sha256` e `drive_id` |
-| `fichas/` (11 arquivos) | **as fichas próprias do eixo**, no molde R4 com `ficha_id` por sobrenome de autor, DOI e fonte conferida por `sha256` |
+| `fichas/` (12 arquivos) | **as fichas próprias do eixo**, no molde R4 com `ficha_id` por sobrenome de autor, DOI e fonte conferida por `sha256` |
 | `07-fichas-com-endereco-errado.md` | o registro de que `P03-01` e `P03-02` são do eixo `pu-vegetal` e já estão publicadas lá |
 | `08-extracao-propria-e-variancia.md` | **por que `04_canonical/` não é fonte**: cada PDF foi re-extraído, e a comparação página a página revelou 41 % de perda em uma das oito |
 | `09-retrato-do-corpus.md` | **o retrato do corpus a ser homologado, com o estado da arte por pergunta do eixo** — o que o corpus sustenta, o que não sustenta, e o que falta |
@@ -89,6 +89,7 @@ homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 | `10-mapa-de-cobertura-artigo.md` | artigo proposto × corpus medido: as 18 ocorrências sem ficha |
 | `11-faghih-duas-publicacoes.md` | as duas versões de Faghih comparadas; a de periódico é **anterior** e está fechada |
 | `12-aquisicao-jena-kumamoto-osaka.md` | aquisição nova: Jena **obtida**, Kumamoto **parcial com achado negativo**, Osaka **não obtida** |
+| `13-politica-de-descarte.md` | o que se custodia e o que se descarta — e por que Minke passou batido (título buscado era o subtítulo) |
 | `recorte-do-eixo.json` | **o recorte enumerado** (C4): cada ficha com caminho, `sha256`, gaveta de origem e modo (`STUB` × `PROPRIA`) |
 
 ### A herança — pacote `DOM-HAB-R1`, por referência

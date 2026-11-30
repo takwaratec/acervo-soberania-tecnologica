@@ -1,5 +1,5 @@
 {
- "schema": "ACERVO_RECORTE_EIXO/5",
+ "schema": "ACERVO_RECORTE_EIXO/6",
  "gaveta": "cupulas-geodesicas",
  "frente": "CUPULAS-GEODESICAS",
  "gerado_em": "2026-11-30",
@@ -9,25 +9,20 @@
   "nota": "PROPRIA: sha256 do arquivo na branch + texto_extraido_sha256 da extracao propria do PDF. STUB: sha256 do blob em origin/main"
  },
  "recorte": {
-  "total": 20,
-  "proprias": 11,
+  "total": 21,
+  "proprias": 12,
   "stubs": 9,
   "por_tipo_documental": {
    "ficha-cientifica": 9,
-   "manual-tecnico": 3,
+   "manual-tecnico": 4,
    "documento-de-patente": 4,
    "ficha-academica": 3,
    "resenha-academica": 1
   },
-  "por_modo": {
-   "PROPRIA": 11,
-   "STUB": 9
-  },
   "por_origem": {
-   "DOM_HAB_R1": 9,
-   "AQUISICAO_20261130": 2
-  },
-  "nota_modo": "PROPRIA = ficha escrita nesta gaveta sobre extracao propria do PDF. STUB = ficha de outra gaveta, citada por caminho+sha256, sem edicao."
+   "DOM-HAB-R1": 9,
+   "AQUISICAO_20261130": 3
+  }
  },
  "extracao": {
   "metodo": "fitz 1.27.2.3, pagina a pagina, feita em 2026-11-30",
@@ -144,6 +139,20 @@
    "origem_heranca": "AQUISICAO_20261130",
    "sha256": "16a32f8b5579978076cca5f1d543b13925cc0563d0af3b45d73fcf1d1782bca0",
    "bytes": 6060
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md",
+   "ficha_id": "FICHA_MINKE_BUILDING_WITH_BAMBOO",
+   "tipo_documental": "manual-tecnico",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
+   "texto_extraido_sha256": "fe3e6d28bb3d2e17d239a3ad8f1dfb6a117aadf4f365d39abae1d921ae1e8bbf",
+   "origem_heranca": "AQUISICAO_20261130",
+   "sha256": "ef4cb839fba0a643d4dc797926b5c0ba9cb83dd2ceb7b951f8254a4b54a41c61",
+   "bytes": 7817
   },
   {
    "gaveta": "cupulas-geodesicas",
@@ -342,5 +351,25 @@
   "Faghih duas versoes (comparacao feita, limite medido)",
   "Jena/Bauersfeld (fonte adquirida e fichada)",
   "Kumamoto (fonte adquirida, fichada com tipo de fonte declarado)"
- ]
+ ],
+ "custodia_minke": {
+  "pasta": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-minke-20261130",
+  "objetos": 3,
+  "prova": "rclone check 3 matching 0 differences + reabertura",
+  "ponteiro": "ops/command-center/task-results/CUPULAS-GEODESICAS/CUSTODIA_MINKE_20261130.json"
+ },
+ "politica_de_custodia": {
+  "arquivo": "13-politica-de-descarte.md",
+  "regra": "binario baixado na busca nao entra na custodia so por ter sido baixado; custodia exige pertinencia ao escopo",
+  "descartados": [
+   "paginas institucionais de fabricante",
+   "reportagem do Mainichi (nao obtida, 403)",
+   "resultados de busca sobre 'sustainable architecture' que nao eram obra"
+  ]
+ },
+ "osaka": {
+  "estado": "nao obtida como estudo",
+  "o_que_existe": "descricao de projeto (arquivo Kawaguchi, Wayback)",
+  "decisao": "do soberano - citar como contexto declarado ou retirar do artigo"
+ }
 }
