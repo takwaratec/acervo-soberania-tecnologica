@@ -12,8 +12,11 @@ nota_versao: "RESTRIÇÃO DE USO — a classificação de origem das três espé
 responsavel_curadoria: Fabio Takwara
 hash_verificado_em: "2026-11-30"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
-hash_verificado_em: "2026-11-30"
-pendencia_de_elo: "a ficha declara SHA-256 de277d88... na prosa de fonte_primaria, mas nenhum PDF custodiado tem esse hash; custódia desta fonte NÃO confirmada — o deriva de extração também não existe"
+fonte_lida: "_privado/fontes-documentais/scharfenberg-2024/scharfenberg-2024-flexao-tres-especies.pdf"
+hash_sha256: "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5"
+fonte_bytes: 3398702
+pacote_fonte_privado: "_privado/fontes-documentais/scharfenberg-2024"
+nota_de_custodia: "fonte baixada em 2026-11-30 do editor (MDPI Forests 15(4):580, DOI 10.3390/f15040580); o SHA-256 confere com o declarado em fonte_primaria. Companheira: a dissertação de 2020 do mesmo autor (UFTM, 101 p), baixada de BDTD/UFTM e custodiada na mesma pasta."
 
 ---
 
