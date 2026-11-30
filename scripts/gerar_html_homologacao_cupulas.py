@@ -131,25 +131,37 @@ def frontmatter(txt):
 recorte = json.loads((GAV / "recorte-do-eixo.json").read_text(encoding="utf-8"))
 indice = json.loads((UNID / "_indice.json").read_text(encoding="utf-8"))
 
-CHAVE = {  # ficha_id -> arquivo de unidades
-    "FICHA_A01_Fuller_US2682235A": "A01.unidades.json",
-    "FICHA_A02_South_US4155967A": "A02.unidades.json",
-    "FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes": "A03-S1.unidades.json",
-    "FICHA_A04-S1_WREC_2011": "A04-S1.unidades.json",
-    "FICHA_A05_Gonzalez_Aviles_2024_Energy_Benefits_Geodesic_Domes": "A05.unidades.json",
-    "FICHA_A06-S1_Velasco_Vega_2023_Thesis": "A06-S1.unidades.json",
-    "FICHA_A07_Mncwango_2019_EPS": "A07.unidades.json",
-    "FICHA_A08_FEMA_P361_2021": "A08.unidades.json",
-    "FICHA_P01-01_ICC_500_2020": "ICC500.unidades.json",
-    "FICHA_MAY_2015_JENA_ZEISS_DYWIDAG": "MAY.unidades.json",
-    "FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS": "KUMAMOTO.unidades.json",
-}
+# Vinculo ficha -> unidades derivado do PROPRIO JSON de unidades, nunca de um mapa paralelo.
+# Um mapa hard-coded aqui quebra em silencio quando o ficha_id muda (foi o que aconteceu: 7 unidades
+# desapareceram da peca sem erro). O JSON de unidades e a fonte da verdade do vinculo.
+UNID_POR_FICHA = {}
+UNID_POR_ARQ = {}
+for _uf in sorted(UNID.glob("*.unidades.json")):
+    _d = json.loads(_uf.read_text(encoding="utf-8"))
+    _fid = _d.get("ficha_id")
+    if _fid:
+        UNID_POR_FICHA[_fid] = _uf
+    UNID_POR_ARQ[_uf.name] = _d
+
+# fallback declarado: quando o ficha_id da ficha nao casa com o do JSON (renomeacao), casa por
+# prefixo de codigo (A01, A03-S1, ICC500...). Se nem assim casar, a ficha entra SEM unidades e a
+# peca DIZ isso em vez de omitir.
+def unidades_da_ficha(fm):
+    fid = fm.get("ficha_id") or ""
+    if fid in UNID_POR_FICHA:
+        return json.loads(UNID_POR_FICHA[fid].read_text(encoding="utf-8")), UNID_POR_FICHA[fid].name
+    cod = re.match(r"FICHA_([A-Z0-9-]+?)[_]", fid + "_")
+    if cod:
+        alvo = cod.group(1)
+        for arq, d in UNID_POR_ARQ.items():
+            if arq.startswith(alvo + "."):
+                return d, arq
+    return None, None
 
 fichas = []
 for p in sorted(FICHAS.glob("*.md")):
     fm, corpo = frontmatter(p.read_text(encoding="utf-8"))
-    uf = CHAVE.get(fm.get("ficha_id"))
-    ud = json.loads((UNID / uf).read_text(encoding="utf-8")) if uf else None
+    ud, uf = unidades_da_ficha(fm)
     fichas.append({"arq": p.name, "fm": fm, "corpo": corpo, "un": ud,
                    "sha": hashlib.sha256(p.read_bytes()).hexdigest()})
 
