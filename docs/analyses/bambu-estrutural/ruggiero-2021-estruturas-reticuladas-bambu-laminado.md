@@ -90,8 +90,11 @@ Revisão bibliográfica + estudo de caso: simulação estrutural de uma estrutur
 
 ## 8. O que esta obra não autoriza concluir
 
-- **Não autoriza verificação estrutural** de nenhuma estrutura reticulada descrita: é reflexão sobre
-  sistemas, não cálculo nem ensaio.
+- **Não autoriza verificação estrutural de obra construída**: o trabalho faz **verificação
+  computacional paramétrica** (plug-in Karamba 3D) de três opções de seção e a fonte conclui que
+  "os resultados demonstram a viabilidade técnica, do ponto de vista do comportamento estrutural,
+  das três opções de secções apresentadas" — mas não há protótipo, nem ensaio físico, nem
+  dimensionamento de ligações. Verificação em modelo não é verificação de estrutura real.
 - **Não autoriza vão máximo nem capacidade de carga** a partir dos casos apresentados.
 - **Não autoriza transpor para outra geometria, ligação ou espécie.**
 - **Não autoriza conclusão sobre durabilidade nem manutenção** das estruturas citadas.
