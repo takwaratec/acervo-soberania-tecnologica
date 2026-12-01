@@ -10,7 +10,7 @@ responsavel_curadoria: Fabio Takwara
 escopo: "23 fichas do núcleo estrutural; ver ESCOPO_FRENTE_ESTRUTURAL.md"
 escopo_head_auditado: "merge do PR #170 · e768210b"
 fontes_ancoradas: 23
-afirmacoes_ancoradas: 34
+afirmacoes_ancoradas: 36
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página e conferida por script"
 ---
 
@@ -28,7 +28,7 @@ escopo_head_auditado: "merge do PR #170 · e768210b"
 fontes_ancoradas: 23
 fontes_no_eixo_material: 12
 fontes_no_eixo_sistemas: 11
-afirmacoes_ancoradas: 119
+afirmacoes_ancoradas: 36
 afirmacoes_eixo_material: 60
 afirmacoes_eixo_sistemas: 59
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página e conferida por script"
@@ -105,7 +105,9 @@ densificado em resistência — e acima dele em estabilidade dimensional, o que 
 lado.
 
 O terceiro é uma variante artesanal dos dois: colar lâminas de *D. giganteus* com poliuretano de mamona,
-obtendo 0,79 g/cm³ e 74,67 MPa de compressão `reghin-2018-bambu-laminado-colado` (s/p.). Essa obra tem um
+obtendo 0,79 g/cm³ de densidade aparente `reghin-2018-bambu-laminado-colado` (p. 75-76) e 74,67 MPa de
+compressão `reghin-2018-bambu-laminado-colado` (p. 77) — com uma divergência interna que a ficha registra:
+a tabela de síntese do próprio autor dá 63,11 MPa para o mesmo material `reghin-2018-bambu-laminado-colado` (p. 79). Essa obra tem um
 mérito raro numa literatura cheia de resultados: **ela não mediu módulo de ruptura nem de elasticidade, e diz
 isso** — faltaram taliscas para compor os corpos de prova. Um estudo que declara o que não mediu vale mais,
 para quem vai citá-lo, do que três que escondem.

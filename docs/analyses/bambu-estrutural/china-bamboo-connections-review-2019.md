@@ -113,3 +113,7 @@ derivada desta revisão possa ser ancorada.
 - Braçadeiras de madeira (wooden clamp) — fólio 725.
 - Conclusão da revisão — fólio 726.
 - Recomendação de pesquisa futura / falta de ensaio — fólio 714.
+
+**Método de conferência do fólio.** O PDF em custódia é um extrato de 18 páginas que traz o fólio impresso
+no alto de cada página (714 a 729); a página 1 do arquivo não é numerada. A correspondência usada foi
+`fólio = PDF + 712` a partir da segunda página, e cada fólio foi lido na própria página, não deduzido.
