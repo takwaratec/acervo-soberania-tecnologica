@@ -1,21 +1,28 @@
 ---
 tipo_documental: estado-da-arte
-titulo: "Estado da arte — bambu estrutural (núcleo de 24 fichas)"
+titulo: "Estado da arte — bambu estrutural (núcleo de 23 fichas)"
 estado_documental: em-revisao-documental
 gaveta: bambu-estrutural
 ano: 2026
-data_revisao: 2026-11-30
-versao: 2
+data_revisao: 2026-12-01
+versao: 3
 responsavel_curadoria: Fabio Takwara
-escopo: "24 fichas do núcleo estrutural; ver ESCOPO_FRENTE_ESTRUTURAL.md"
-fontes_ancoradas: 24
-afirmacoes_ancoradas: 117
+escopo: "23 fichas do núcleo estrutural; ver ESCOPO_FRENTE_ESTRUTURAL.md"
+escopo_head_auditado: "merge do PR #169 · 17da2116"
+fontes_ancoradas: 23
+fontes_no_eixo_material: 12
+fontes_no_eixo_sistemas: 11
+afirmacoes_ancoradas: 119
+afirmacoes_eixo_material: 60
+afirmacoes_eixo_sistemas: 59
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página e conferida por script"
 ---
 
 # Estado da arte — bambu estrutural
 
-**Frente:** núcleo estrutural — 24 fichas, 2.532 páginas de original.
+**Frente:** núcleo estrutural — **23 fichas**, 2.442 páginas de original.
+**Âncoras:** 119 no total — **60 no eixo do material** (12 fichas) e **59 no eixo de sistemas** (11 fichas).
+A soma por eixo é a contagem oficial; nenhuma ficha é contada sem ser citada.
 **Versão:** 2, refeita depois de isolar o escopo. A versão 1 (42 fichas) está retirada e arquivada.
 **Base:** fichas auditadas contra o original nas rodadas R1–R3B, e reconferidas por script nesta versão.
 **Estado:** em revisão documental. Não homologado.
@@ -29,6 +36,9 @@ O critério estava errado — classificava pelo **material citado** ("fala de ba
 
 O critério desta versão é o objeto: **a obra tem de medir ou dimensionar o bambu como elemento
 construtivo** — colmo, painel, compósito, ligação, norma, sistema, patologia de obra.
+
+A patente do microrreator catalítico saiu do núcleo nesta revisão: o próprio texto a descrevia como "não
+estrutural", e mantê-la na contagem era contradição interna da peça.
 
 Consequência medida, e é o número que corrige o que eu havia dito antes:
 
@@ -70,7 +80,6 @@ Um número de bambu sem essas três informações não é comparável — e boa 
 - **Custo e escala industrial.** Há descrição de barreiras, não curva de custo.
 - **Transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo, com dois
   colmos por espécie no caso mais citável.
-
 
 ## O material estrutural
 
@@ -139,6 +148,8 @@ Um número de bambu sem essas três informações não é comparável — e boa 
 
 **Quanto bambu portante foi medido em obra.** O levantamento mais amplo do corpus é paulista: 16 obras, 2003-2023, das quais 6 em campo — `bussinger-2024-bambu-sistemas-estruturais` (p. 28). Cinco espécies dominam, as do INBAR (rede internacional do bambu); a *Guadua angustifolia*, referência mundial, não aparece na amostra — `bussinger-2024-bambu-sistemas-estruturais` (p. 30). Vão e altura aparecem em dois casos externos: o ginásio The ARC, em Bali (2021), com arcos de *D. asper* de 14 m e vão livre aproximado de 19 m — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 110) —, e o Refúgio das Borboletas, em Cavalcante-GO — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 146).
 
+**O precedente mais antigo do corpus: painel bambu-argamassa.** A dissertação de 1990 (EESC-USP) ensaiou 16 vigas de bambu-argamassa de 3 × 20 × 120 cm com *Bambusa gigantea* e três tratamentos — CCA, Pentox e frio asfalto —, e o frio asfalto deu a menor absorção de água em 24 h, 2,3% — `cordero-1990-casa-paineis-bambu-argamassa` (p. 70). A conclusão recomenda o sistema para habitação de baixa renda — `cordero-1990-casa-paineis-bambu-argamassa` (p. 112). Duas ressalvas medidas: o 3,8% que a própria fonte apresenta como comparação de absorção é declarado por ela como **evaporação** da testemunha — `cordero-1990-casa-paineis-bambu-argamassa` (p. 51) —, e o scan tem OCR imperfeito, com trechos ilegíveis marcados na ficha.
+
 **Ligações: o que a revisão de 2019 conclui.** A revisão divide as conexões em duas famílias tradicionais, encaixe e amarração, e quatro grupos modernos: parafusadas, com chapas de aço, com preenchimento interno e outras, incluindo impressão 3D — `china-bamboo-connections-review-2019` (p. 713). O ganho mais citado compara três juntas com braçadeiras de aço às tradicionais boca de peixe e às parafusadas com argamassa: rigidez 29% e resistência 250% maiores — `china-bamboo-connections-review-2019` (p. 719). Reforço de CFRP (polímero reforçado com fibra de carbono) elevou o cisalhamento em 18,4% — `china-bamboo-connections-review-2019` (p. 724); braçadeiras de madeira elevaram a capacidade em 40% — `china-bamboo-connections-review-2019` (p. 725). O gargalo é econômico: com diâmetro irregular, a conexão metálica é feita sob medida e "não pode ser industrializada em produção em massa" — `china-bamboo-connections-review-2019` (p. 720). Os métodos existentes "não são completamente satisfatórios" em capacidade, rigidez, durabilidade e eficiência construtiva — `china-bamboo-connections-review-2019` (p. 726). Na prática paulista, a boca de peixe foi abandonada a partir de 2003, por incompatibilidade com as espécies, fissura e dificuldade de execução — `bussinger-2024-bambu-sistemas-estruturais` (p. 122).
 
 **Normas: o que cada uma prescreve.** A dissertação de 2018 sistematiza a genealogia do bambu-colmo: a indiana IS 15912 e as ISO 22156/22157 como formadoras, a colombiana NSR-10 (Reglamento Colombiano de Construcción Sismo Resistente, Título G, 2010) como marco regional, e a peruana NTE E.100 e a equatoriana NEC-SE-GUADÚA, adaptadas — `marcal-2018-normas-internacionais-bambu` (s/p.). No Brasil, a série ABNT NBR 16828:2020 (Parte 1, projeto; Parte 2, ensaio) é o marco — `bussinger-2024-bambu-sistemas-estruturais` (p. 128); a NBR 17043:2023 padroniza varas de 3 ou 6 m, conicidade até 1% e encurvamento L/100 — `bussinger-2024-bambu-sistemas-estruturais` (p. 76). A ISO 22156:2021 cria três classes de serviço por umidade de equilíbrio: abaixo de 12%, abaixo de 20% e entre 20% e 30% — `bussinger-2024-bambu-sistemas-estruturais` (p. 101). A redundância estrutural — suportar a remoção de um elemento sem colapso —, ausente em 2004, entrou na ISO em 2021 e só em conceito na NBR 16828-1 — `bussinger-2024-bambu-sistemas-estruturais` (p. 99).
@@ -149,7 +160,7 @@ Um número de bambu sem essas três informações não é comparável — e boa 
 
 **Patologias em obra real.** O Quiosque do Coco, no Parque do Tucumã, em Rio Branco-AC, cobertura em *Guadua* sp. com cerca de 11 anos, tratada com InKabor a 5%, sem manutenção programada: 100% das 55 peças afetadas, 55% com mais de uma patologia, fissuras em 100% das peças (98% longas, ultrapassando o nó) — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4). O mesmo padrão aparece em São Paulo: fissuras nas varas em todos os seis casos, antes ou depois da entrega — `bussinger-2024-bambu-sistemas-estruturais` (p. 119).
 
-**Fabricação digital e protensão.** A tese de 2021 simulou três seções de laminado numa malha reticulada: 445, 892 e 1.355 kg, com deslocamentos de 13,94, 3,76 e 1,71 cm — `ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239). A patente UFMG PI 1106035-2 B1 (depósito 2011, concessão 2022) protege um colmo protendido por cabos externos: 6 m, espaçadores a cada 2 m, deslocamento lateral de 122 mm sob 10,73 kN — `moreira-silva-2022-bambu-protendido` (s/p.). A patente PUC-Rio BR 102019003286-3 B1 usa os canais do colmo como microrreator químico, não estrutural — `pandoli-ghavami-sa-2023-microrreator-bambu` (p. 1).
+**Fabricação digital e protensão.** A tese de 2021 simulou três seções de laminado numa malha reticulada: 445, 892 e 1.355 kg, com deslocamentos de 13,94, 3,76 e 1,71 cm — `ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239). A patente UFMG PI 1106035-2 B1 (depósito 2011, concessão 2022) protege um colmo protendido por cabos externos: 6 m, espaçadores a cada 2 m, deslocamento lateral de 122 mm sob 10,73 kN — `moreira-silva-2022-bambu-protendido` (s/p.).
 
 **Industrialização do laminado.** Sete etapas, da espécie à colagem — `martins-2021-industrializacao-bambu-laminado` (p. 47) —, com 30% do colmo em ripas — `martins-2021-industrializacao-bambu-laminado` (p. 101). No mundo, 20 empresas de bambu engenheirado, 13 na China — `alves-2025-bambu-engenheirado-clb` (p. 170); o CLB (cross-laminated bamboo) tem 3 a 8 camadas — `alves-2025-bambu-engenheirado-clb` (p. 381) — e supera o CLT (madeira laminada cruzada) em flexão e compressão — `alves-2025-bambu-engenheirado-clb` (p. 378).
 

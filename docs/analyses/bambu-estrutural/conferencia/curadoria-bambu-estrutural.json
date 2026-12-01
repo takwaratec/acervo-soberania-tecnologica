@@ -45,7 +45,6 @@
     "Material vegetal"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -54,7 +53,8 @@
     "linha_da_ficha": 62,
     "afirmacao_da_ficha": "- **1. Introdução** (p. 13 do PDF): contexto da indústria brasileira de polpa e justificativa do bambu como fibra não-madeira.",
     "o_que_a_fonte_diz": "13 \n1. INTRODUÇÃO",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -63,7 +63,8 @@
     "linha_da_ficha": 162,
     "afirmacao_da_ficha": "(kraft, oito cargas de álcali ativo, quatro espécies — Tabela 9, p. 42)",
     "o_que_a_fonte_diz": "Tabela 9. Médias aritméticas referentes aos parâmetros analisados dos cozimentos de caracterização frente a 8 cargas alcalinas",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -72,7 +73,8 @@
     "linha_da_ficha": 134,
     "afirmacao_da_ficha": "- pH: 10,0 (BT, 13%) a 14,7 (BO/BN, 25%); cozimentos a 11 e 13% não indicados (pH 10–11; reprecipitação de lignina para pH < 11,5 segundo Silva Júnior, 1997).",
     "o_que_a_fonte_diz": "BT \n10,0 ±0,2 \n11,1 ±0,1 \n11,6 ±0,2 \n12,2 ±0,1 \n13,1 ±0,3 \n13,6 ±0,2 \n13,9 ±0,3 \n14,1 ±0,3",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -81,9 +83,15 @@
     "linha_da_ficha": 133,
     "afirmacao_da_ficha": "- Álcali ativo residual: 0 g/L na carga de 11% (totalmente consumido em todas as espécies); < 5 g/L em 13% (risco de reprecipitação de lignina); 15–21% dentro da faixa recomendada de 5–12 g/L (Grace et al., 1989); 23–25% acima da faixa.",
     "o_que_a_fonte_diz": "As cargas de 15%, 17%, 19% e 21% apresentaram álcali ativo residual dentro da faixa referida pelo autor, com álcali ativo até 12 g.L-1",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "ressalva": 4
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "02",
@@ -138,7 +146,6 @@
     "Phyllostachys heterocycla"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -147,9 +154,15 @@
     "linha_da_ficha": 140,
     "afirmacao_da_ficha": "Na\nUR de 85% (p. 43441) e direção tangencial, o controle incha 2,72% e o tratamento a 210 °C incha 0,97% — redução de mais\nde dois terços.",
     "o_que_a_fonte_diz": "The control\n0.94 ± 0.13\n1.40 ± 0.21\n0.32 ± 0.04\n1.32 ± 0.15\n1.46 ± 0.25\n0.33 ± 0.05\n2.72 ± 0.35\n2.49 ± 0.42\n0.40 ± 0.04",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "03",
@@ -206,7 +219,6 @@
     "Phyllostachys edulis"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -215,7 +227,8 @@
     "linha_da_ficha": 107,
     "afirmacao_da_ficha": "**Tabela 6.2 — transcrição integral, sem atribuição de coluna (29 referências)**",
     "o_que_a_fonte_diz": "Table 6. Summary of ﬁndings on mechanical properties of bamboo. [linhas: [11] [74] [75] [76] [45] [49] [8] [53] [15] [61] [62] [63] [78] [24] [22] [51] [23] [56] [5] [27] [79] [80] [58] [81] [84] [59] [13] [1] [16] [12] [10] [60] [47] [14] [64] [65] [44] [82] [83]]",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -224,7 +237,8 @@
     "linha_da_ficha": 132,
     "afirmacao_da_ficha": "| [23] | 104.71–115.7 ∥ · 49.33–77.0 ⊥ · 111–144.75 ∥, 4.18–6.70 ⊥ · 131–166.5 ∥ · 11.89–17 | p. 24 |",
     "o_que_a_fonte_diz": "131–83-166.5 ∥",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -233,7 +247,8 @@
     "linha_da_ficha": 195,
     "afirmacao_da_ficha": "Resistência mecânica não mede resistência biológica: nenhum ensaio de campo ou de apodrecimento está nesta fonte.",
     "o_que_a_fonte_diz": "CuN-treated round bamboo showed notable improvements in decay and mold resistance.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -242,9 +257,15 @@
     "linha_da_ficha": 160,
     "afirmacao_da_ficha": "Demonstra a viabilidade técnica do bambu roliço como substituto do aço em elementos tracionados e da alvenaria em elementos de vedação, desde que atendidos os critérios de durabilidade e conexões flexíveis.",
     "o_que_a_fonte_diz": "Most of the physical and mechanical properties of bamboo surpasses all other types of wood and are comparable to steel with respect to tensile strength.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "ressalva": 4
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "04",
@@ -294,7 +315,6 @@
     "Phyllostachys aurea"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -303,7 +323,8 @@
     "linha_da_ficha": 114,
     "afirmacao_da_ficha": "- No impacto, *D. asper* foi superior, e a presença de nó **reduziu** a energia absorvida (comportamento oposto ao do ensaio estático).",
     "o_que_a_fonte_diz": "In the impact test, P. aurea with the external surface in the tensile region and without the presence of knots was the best configuration in relation to the other eleven conditions.",
-    "acao": null
+    "acao": "corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto",
+    "desfecho": "corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto"
    },
    {
     "gravidade": "menor",
@@ -312,7 +333,8 @@
     "linha_da_ficha": 132,
     "afirmacao_da_ficha": "\"Native to Brazil, these species were selected due to local availability and construction applicability in structural pa[nel production]\"",
     "o_que_a_fonte_diz": "Native to Brazil, these species were selected due to local availability and construction applicability in structural parts for housing, as confirmed by Souza [26].",
-    "acao": null
+    "acao": "corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto",
+    "desfecho": "corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto"
    },
    {
     "gravidade": "menor",
@@ -321,9 +343,15 @@
     "linha_da_ficha": 49,
     "afirmacao_da_ficha": "Doze configurações experimentais por espécie, quatro por tipo de ensaio.",
     "o_que_a_fonte_diz": "Twelve different experimental conditions were studied in static bending and impact tests, based on a combination of factors, namely species (B. tuldoides, D. aspen, and P. aurea), the presence of knots (knot and knotless), and the position of the external surface in relation to the loading",
-    "acao": null
+    "acao": "corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto",
+    "desfecho": "corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 3
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "05",
@@ -376,7 +404,6 @@
     "Phyllostachys pubescens"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -385,9 +412,15 @@
     "linha_da_ficha": 130,
     "afirmacao_da_ficha": "DOI, ISSN e licença CC BY conferidos no próprio PDF.",
     "o_que_a_fonte_diz": "REVISTAMATĒRIA / ISSN 1517-7076 articles e20240364, 2024 / V.29 N.4",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "06",
@@ -443,8 +476,10 @@
     "Guadua angustifolia"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "achados": [],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {},
+  "veredito_no_momento_da_conferencia": "FIEL"
  },
  {
   "id": "07",
@@ -493,7 +528,6 @@
     "Phyllostachys bambusoides"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -502,9 +536,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'Quantifica o benefício energético (até 60% de redução da tensão de compressão)'",
     "o_que_a_fonte_diz": "'average compression stresses of 17 MPa for the reference... and 6.95 MPa for the boiled alkali solution treated samples'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "08",
@@ -551,7 +591,6 @@
     "Dinoderus minutus"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -560,9 +599,15 @@
     "linha_da_ficha": 118,
     "afirmacao_da_ficha": "Após um ciclo úmido-seco, a rugosidade da superfície interna do DC saltou de 1,69 para 6,96 µm (perpendicular às fibras) — maior variação observada (Tabela 5.4, p.56).",
     "o_que_a_fonte_diz": "Tabela 5.3. Valores de rugosidade média superficial (Ra) das superfícies delineadas dos corpos de prova dos elementos de bambu ND, DS e DC ... (DC) superfície mais interna antes 1,69 ... depois 6,96",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "09",
@@ -604,7 +649,6 @@
     "Dendrocalamus giganteus"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -613,9 +657,15 @@
     "linha_da_ficha": 189,
     "afirmacao_da_ficha": "O MOEd mostrou baixa correlação com o MOE estático, especialmente para o BLC (R² = 5,7%), sugerindo que o Stress Wave Timer não foi um bom preditor para este material.",
     "o_que_a_fonte_diz": "para as taliscas o R deu uma confiabilidade de 55%, enquanto que para o BLC, a confiabilidade se mostrou muito baixa, sendo de 5,7%.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "10",
@@ -670,7 +720,6 @@
     "Material vegetal"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -679,9 +728,15 @@
     "linha_da_ficha": 120,
     "afirmacao_da_ficha": "A testemunha J aparece sem valores declarados na tabela.",
     "o_que_a_fonte_diz": "J \nx \nx \n17,83 \nx \nx",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "11",
@@ -727,7 +782,6 @@
     "Phyllostachys pubescens"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -736,7 +790,8 @@
     "linha_da_ficha": 68,
     "afirmacao_da_ficha": "### Tabela 2 — biomassa e clorofila sob estresse de Cu em vaso, 2 meses (p. 3)",
     "o_que_a_fonte_diz": "Table 2.  Biomass and chlorophyll of Moso bamboo as affected by copper stress in pots for two months. | Table 3.  Copper concentrations in roots, stems, leaves, bioaccumulation factor (BAF) and translocation factor (TF) of copper uptake in Moso bamboo for 2 months in pots.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -745,9 +800,15 @@
     "linha_da_ficha": 89,
     "afirmacao_da_ficha": "A Tabela 4 (hidroponia) reporta apenas atividade enzimática (SOD/POD/MDA) e prolina — **não há BAF/TF de hidroponia neste artigo**.",
     "o_que_a_fonte_diz": "Table 4.  Activity of SOD, POD, MDA contents and proline of Moso bamboo for 15 days copper stress in hydroponics. ... Cu conc. (μM) | Roots (mg kg−1) | Stem (mg kg−1) | Leaves (mg kg−1) ... 100 | 417 ± 57a | 45 ± 10a | 24 ± 5a",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "ressalva": 2
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "12",
@@ -795,7 +856,6 @@
     "Dendrocalamus asper"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -804,9 +864,15 @@
     "linha_da_ficha": 98,
     "afirmacao_da_ficha": "melhores resultados com fibras de 33,05 MPa (3% de fibras de bambu tratadas, 15 mm) e 33,11 MPa (3% de fibras de 30 mm sem tratamento)",
     "o_que_a_fonte_diz": "1 FB 33,11 (± 2,26) 5,91 1,09 2 FB 30,41 (± 4,23) 5,90 1,08 3 FB 19,58 (± 1,92)",
-    "acao": null
+    "acao": "corrigido no commit 7e19691a",
+    "desfecho": "corrigido no commit 7e19691a"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "13",
@@ -853,7 +919,6 @@
     "Guadua weberbauerii"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "material",
@@ -862,9 +927,15 @@
     "linha_da_ficha": 138,
     "afirmacao_da_ficha": "**Não autoriza extrapolar para fora da área de treinamento** — é classificação supervisionada, e o desempenho fora da amostra não é medido.",
     "o_que_a_fonte_diz": "Validation using the high resolution imagery available in Google Earth (Fig. 1, Fig. S1, Table S1) revealed that the Landsat SWIR1 band succeeded much better",
-    "acao": null
+    "acao": "corrigido no commit d4a0edb9",
+    "desfecho": "corrigido no commit d4a0edb9"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "14",
@@ -908,7 +979,6 @@
     "Phyllostachys pubescens"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -917,9 +987,15 @@
     "linha_da_ficha": 73,
     "afirmacao_da_ficha": "**Interpretação do artigo (p. 127):** \"All TF values were less than 1, whereas all BCF values were more than 10.\"",
     "o_que_a_fonte_diz": "It is noteworthy that all the TF values were less than 1, whereas all BCF values were more than 10.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "15",
@@ -977,7 +1053,6 @@
     "Streptococcus pneumoniae"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "menor",
@@ -986,9 +1061,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'CIM variando de 1,55 mg/ml (S. aureus) a 6,25 mg/ml (K. pneumoniae)'",
     "o_que_a_fonte_diz": "Tabela 1: folha 6,25/6,25 (K. pneumoniae), 12,5/25 (S. pneumoniae), 1,55/1,55 (S. aureus)",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "16",
@@ -1038,7 +1119,6 @@
     "Phyllostachys aurea"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -1047,9 +1127,15 @@
     "linha_da_ficha": 86,
     "afirmacao_da_ficha": "**Biodiversidade:** 258 espécies de bambus nativos no Brasil em 35 gêneros; 12 gêneros (34%) e 175 espécies (68%) endêmicos; tribo Olyreae com 17 gêneros/93 espécies e Bambuseae com 18 gêneros/165 espécies (Filgueiras; Viana, 2017, p. 3);",
     "o_que_a_fonte_diz": "Encontram-se no Brasil 35 gêneros, destacando-se o número significativo de bambus endêmicos, sendo 12 gêneros (34%) e 175 espécies (68%). A tribo Olyreae é composta por bambus herbáceos e tem 17 gêneros (49%) e 93 espécies (36%), enquanto Bambuseae é composta por bambus lignificados ou lenhosos e apresenta 18 gêneros (51%) e 165 espécies (64%)",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "17",
@@ -1095,7 +1181,6 @@
     "Dendrocalamus asper"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -1104,7 +1189,8 @@
     "linha_da_ficha": 51,
     "afirmacao_da_ficha": "| **Espécie** | *Dendrocalamus asper*, colmos maduros de 3 anos (p. 70) |",
     "o_que_a_fonte_diz": "Mature bamboo poles of the D. asper species, aged three years, were harvested from an experimental field situated in the state of São Paulo, Brazil (21°59'S 47°26'W).",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -1113,9 +1199,15 @@
     "linha_da_ficha": 86,
     "afirmacao_da_ficha": "- **Absorção de água (24 h):** 4,47% (P IN-IN) vs. 14,21% (P OUT-OUT); (600 h): 35% vs. 45,78% (p. 84–86);",
     "o_que_a_fonte_diz": "the P IN-IN group, absorbed the least amount of water after 24 h and 600 h, with 4.47 % and 35 % respectively, while the P OUT-OUT group absorbed 14.21 % and 45.78 %",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 2
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "18",
@@ -1168,7 +1260,6 @@
     "Guadua weberbaueri"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -1177,9 +1268,15 @@
     "linha_da_ficha": 55,
     "afirmacao_da_ficha": "A fonte identifica Belen Fadrique, Daniel Gann, Bruce W. Nelson, Sassan Saatchi e Kenneth J. Feeley e declara apoio da National Science Foundation, Tinker Field Research, Florida International University e DigitalGlobe Foundation. A licença Creative Commons é indicada no PDF.",
     "o_que_a_fonte_diz": "modalidade específica não individualizada no PDF",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "19",
@@ -1226,7 +1323,6 @@
     "Fonte analisada"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -1235,9 +1331,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'com as hipóteses de malha e turbulência declaradas'",
     "o_que_a_fonte_diz": "'The CFD simulation was run with the assumption that the combustion process is a stream of hot air' — não há malha nem modelo de turbulência",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "20",
@@ -1291,7 +1393,6 @@
     "Xyleborus spinolosus"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -1300,9 +1401,15 @@
     "linha_da_ficha": 51,
     "afirmacao_da_ficha": "2023 (o PDF custodiado não traz datas de recebimento nem de aceite: apenas v. 83, e237813 e DOI)",
     "o_que_a_fonte_diz": "Received: May 9, 2020 – Accepted: February 12, 2021",
-    "acao": null
+    "acao": "corrigido no commit 7e19691a",
+    "desfecho": "corrigido no commit 7e19691a"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "21",
@@ -1346,8 +1453,10 @@
     "Dendrocalamus asper"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "achados": [],
+  "escopo": "nucleo",
+  "estado_dos_achados": {},
+  "veredito_no_momento_da_conferencia": "FIEL"
  },
  {
   "id": "22",
@@ -1397,8 +1506,10 @@
     "Unidade funcional"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "achados": [],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {},
+  "veredito_no_momento_da_conferencia": "FIEL"
  },
  {
   "id": "23",
@@ -1446,7 +1557,6 @@
     "Pycnoporus sanguineus"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -1455,9 +1565,15 @@
     "linha_da_ficha": 46,
     "afirmacao_da_ficha": "| **Orientador** | Holmer Savastano Junior (p. 3 da extração) |",
     "o_que_a_fonte_diz": "Tese apresentada à Faculdade de Zootecnia e Engenharia de Alimentos da Universidade de São Paulo, como parte dos requisitos para a obtenção do Título de Doutor em Engenharia e Ciência dos Materiais. ... Orientador: Prof. Dr. Holmer Savastano Junior.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "24",
@@ -1509,7 +1625,6 @@
     "Guadua weberbaueri"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "material",
@@ -1518,9 +1633,15 @@
     "linha_da_ficha": 99,
     "afirmacao_da_ficha": "A escala do pixel MODIS é 1 km × 1 km no trecho metodológico citado",
     "o_que_a_fonte_diz": "Pixel size is 161 km.",
-    "acao": null
+    "acao": "confirmado na fonte — a frase existe no original (PDF p. 11); o erro é da fonte, não da ficha",
+    "desfecho": "confirmado na fonte — a frase existe no original (PDF p. 11); o erro é da fonte, não da ficha"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "confirmado": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "25",
@@ -1569,8 +1690,10 @@
     "Guadua weberbaueri"
    ]
   },
-  "veredito": "FIEL",
-  "achados": []
+  "achados": [],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {},
+  "veredito_no_momento_da_conferencia": "FIEL"
  },
  {
   "id": "26",
@@ -1616,7 +1739,6 @@
     "Guadua angustifolia"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -1625,7 +1747,8 @@
     "linha_da_ficha": 76,
     "afirmacao_da_ficha": "**verificação por estudo científico com pelo menos 30 ensaios** (p. 131)",
     "o_que_a_fonte_diz": "São permitidos outros tipos de união, sempre e quando estes sejam verificados por um num estudo cientifico com pelo menos 30 ensaios, que permitam verificar se a capacidade de união proposta é equivalente ou superior as conexões normatizadas.",
-    "acao": null
+    "acao": "falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)",
+    "desfecho": "falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)"
    },
    {
     "gravidade": "material",
@@ -1634,7 +1757,8 @@
     "linha_da_ficha": 78,
     "afirmacao_da_ficha": "estrutura de **63 m²** (p. 134), com área entre pilares de **8 × 6 m** (p. 136), de *Dendrocalamus asper* (p. 138) colhido em **maio de 2010** na região de Luziânia-GO (p. 139)",
     "o_que_a_fonte_diz": "Nesse capítulo é apresentado o processo de concepção e execução de uma estrutura de 63 m² em bambu desenvolvida pelo autor em 2011",
-    "acao": null
+    "acao": "falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)",
+    "desfecho": "falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)"
    },
    {
     "gravidade": "menor",
@@ -1643,9 +1767,15 @@
     "linha_da_ficha": 106,
     "afirmacao_da_ficha": "é nota das Tabelas 4 e 12 da tese (pp. 116 e 122)",
     "o_que_a_fonte_diz": "Tabela 12 - Esforços admissíveis Fi (MPa), CH=12%. Fonte: Norma Equatoriana (2017). ... *A resistência da compressão perpendicular está calculada para entrenós preenchidos de argamassa de cimento.",
-    "acao": null
+    "acao": "falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)",
+    "desfecho": "falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "falso": 3
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "27",
@@ -1698,7 +1828,6 @@
     "Melocanna baccifera"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -1707,9 +1836,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'pode se expandir vegetativamente em clareiras'",
     "o_que_a_fonte_diz": "'It happens only when bamboo is already present in the cleared area or its immediate vicinity'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "28",
@@ -1753,7 +1888,6 @@
     "Phyllostachys aurea"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -1762,9 +1896,15 @@
     "linha_da_ficha": 53,
     "afirmacao_da_ficha": "- Para *D. asper*, o artigo registra MOR de 146,8 MPa, cisalhamento de 6,36 MPa e dureza Janka de 3.852 N.",
     "o_que_a_fonte_diz": "4 D. asper TMLB 0.77 ab 7.83 b 146.8 a 14,904 b 6.36 a 3,852 a",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "29",
@@ -1806,7 +1946,6 @@
    "remissoes_a_pagina": 14,
    "especies_mencionadas": []
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -1815,9 +1954,15 @@
     "linha_da_ficha": 61,
     "afirmacao_da_ficha": "1.168 → 513 documentos analisados na RSL da indústria, p. 122 ... Conclusões e lacunas globais (p. 369–383)",
     "o_que_a_fonte_diz": "A pesquisa conduzida a partir das strings apresentadas no Quadro 11 resultou em 1168 documentos identificados. ... reduzindo o total para 513 documentos disponíveis para análise.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "30",
@@ -1856,7 +2001,6 @@
    "remissoes_a_pagina": 2,
    "especies_mencionadas": []
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -1865,9 +2009,15 @@
     "linha_da_ficha": 72,
     "afirmacao_da_ficha": "| Aumento mínimo de rigidez em três juntas com componentes de aço, frente a juntas tradicionais | 29% |",
     "o_que_a_fonte_diz": "Compared with the traditional fish mouth joints [48] and mortar-injected bolted joints, the average stiffness and strength of these three joints are increased by at least 29% and 250%.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "31",
@@ -1918,7 +2068,6 @@
     "Pinus massoniana"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "menor",
@@ -1927,7 +2076,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "não registra recondicionamento",
     "o_que_a_fonte_diz": "'samples were placed at room temperature (20 °C, 60 % humidity) for 24 h'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -1936,9 +2086,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'A absorção de umidade caiu inicialmente e voltou a subir'",
     "o_que_a_fonte_diz": "'Bending strength and bending MOE reached maximums at 170 °C, and then declined; MOE a 230 °C ainda acima do controle'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "32",
@@ -1982,7 +2138,6 @@
    "remissoes_a_pagina": 3,
    "especies_mencionadas": []
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -1991,9 +2146,15 @@
     "linha_da_ficha": 93,
     "afirmacao_da_ficha": "**Não autoriza verificação estrutural** de nenhuma estrutura reticulada descrita: é reflexão sobre sistemas, não cálculo nem ensaio.",
     "o_que_a_fonte_diz": "A definição paramétrica desenvolvida no plug-in Karamba 3D demonstrou que as propriedades mecânicas do bambu laminado permitem sua aplicação como fora proposto. Os resultados demonstram a viabilidade técnica, do ponto de vista do comportamento estrutural, das três opções de secções apresentadas.",
-    "acao": null
+    "acao": "corrigido no commit 7e19691a",
+    "desfecho": "corrigido no commit 7e19691a"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "33",
@@ -2040,7 +2201,6 @@
     "Merostachys skvortzovii"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -2049,9 +2209,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'Torrefação pode melhorar densidade energética, moagem e estabilidade'",
     "o_que_a_fonte_diz": "'the yield of bamboo biomass was 100 t ha−1 yr−1 [...] even though these data are based on different origins and growth conditions'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "34",
@@ -2100,7 +2266,6 @@
     "Resultado amostral"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -2109,7 +2274,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'Dez colmos provenientes de três regiões'",
     "o_que_a_fonte_diz": "métodos: 'De cada región se seleccionaron 10 culmos' (30 no total); resumo (p.245) diz '10 culmos obtenidos de 3 regiones'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -2118,9 +2284,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'faixa observada aproximada de 12% a 70%'",
     "o_que_a_fonte_diz": "'los contenidos de humedad de las probetas estuvieron en un rango entre 5% y 35%' (etapa final)",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "35",
@@ -2168,7 +2340,6 @@
     "Phyllostachys heterocycla"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "menor",
@@ -2177,7 +2348,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'colmos frescos, umidade inicial aproximada de 90%'",
     "o_que_a_fonte_diz": "'conditioned at 65 ± 3% RH and 20 ± 2 °C until reaching constant moisture content'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -2186,9 +2358,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'O teor de umidade de equilíbrio diminuiu com temperatura e duração'",
     "o_que_a_fonte_diz": "'the reduction in EMC is 46.7% for the sample treated at 180 °C for 30 min'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "36",
@@ -2235,7 +2413,6 @@
     "Bambusa gigantea"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2244,7 +2421,8 @@
     "linha_da_ficha": 36,
     "afirmacao_da_ficha": "Foram ensaiadas 16 vigas de bambu-argamassa (3 x 20 x 120 cm) com régua de *Bambusa gigantea*, tratamentos CCA, Pentox e frio asfalto",
     "o_que_a_fonte_diz": "reguas de bambu da espécie B.Gigante ... Para a confecção dos corpos de prova foram utilizados reguas de bambu da espécie B.Gigante, nestas foram aplicados três tipos de tratamentos: C.C.A.; Pentox, Frio asfalto e outra sem tratamento.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2253,7 +2431,8 @@
     "linha_da_ficha": 76,
     "afirmacao_da_ficha": "Impermeabilização com frio asfalto: menor absorção de água (2,3% vs. 3,8% da testemunha, p. 70)",
     "o_que_a_fonte_diz": "o melhor resultado foi apresentado pela amostra impermeabilizada com frio asfalto, atingindo 2,3% de absorção de agua.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2262,7 +2441,8 @@
     "linha_da_ficha": 94,
     "afirmacao_da_ficha": "Não autoriza extrapolar do painel ensaiado à casa em uso — a fonte não relata monitoramento de longo prazo.",
     "o_que_a_fonte_diz": "Até o presente momento (14 meses) vem sendo feito o acompanhamento para avaliar o comportamento dos painéis do protótipo. No início do segundo mês, começaram a aparecer algumas fissuras nas paredes externas",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2271,9 +2451,15 @@
     "linha_da_ficha": 70,
     "afirmacao_da_ficha": "ensaio de absorção de água, intemperismo, flexão e desempenho térmico",
     "o_que_a_fonte_diz": "também foram realizados ensaios de cisalhamento com três painéis de escala real",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 4
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "37",
@@ -2319,7 +2505,6 @@
     "Fonte analisada"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2328,7 +2513,8 @@
     "linha_da_ficha": 3,
     "afirmacao_da_ficha": "titulo: Avaliação do tratamento preservativo de taliscas de bambu com ácido pirolenhoso",
     "o_que_a_fonte_diz": "AVALIAÇÃO DO TRATAMENTO PRESERVATIVO DE TALISCAS DE BAMBU COM ÁCIDO PIROLENHOSO",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2337,9 +2523,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "tipo_documental: ficha-cientifica ... **Tipo** | Artigo experimental quantitativo",
     "o_que_a_fonte_diz": "O objetivo do presente estudo foi avaliar o efeito do ácido pirolenhoso no tratamento preservativo de taliscas de bambu-gigante contra fungos deterioradores. Para tal, foi realizado um ensaio de apodrecimento acelerado em laboratório",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 2
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "38",
@@ -2393,7 +2585,6 @@
     "Phyllostachys nigra"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2402,9 +2593,15 @@
     "linha_da_ficha": 119,
     "afirmacao_da_ficha": "Classes de serviço da ISO 22156:2021 — Classe 1 (umidade de equilíbrio abaixo de 12%), Classe 2 (abaixo de 20%), Classe 3 (acima de 20%, sem exceder 30%) (p.101).",
     "o_que_a_fonte_diz": "A norma ISO 22156 introduz o conceito de classes de serviço que permitem adaptar o projeto às variações da umidade ambiente onde o bambu será utilizado. As classes são definidas como: Classe 1 - umidade de equilíbrio abaixo de 12%; Classe 2 - abaixo de 20%; e Classe 3 - acima de 20%, mas não excedendo 30%.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "39",
@@ -2451,7 +2648,6 @@
     "Tratamento preservativo"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -2460,9 +2656,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'a pesquisa de opinião indicou necessidade de maior divulgação'",
     "o_que_a_fonte_diz": "'foram recebidos 182 formulários-resposta, o equivalente a 36,33% de profissionais arquitetos atuantes na região'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "40",
@@ -2512,7 +2714,6 @@
     "Phyllostachys pubescens"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2521,7 +2722,8 @@
     "linha_da_ficha": 82,
     "afirmacao_da_ficha": "Amostras com epiderme alcançaram os maiores valores de MOE e MOR; ambos tenderam a cair após SHT.",
     "o_que_a_fonte_diz": "Although the results showed no statistical signiﬁcance (p \\ 0.05), MOE and MOR tended to decrease after SHT for all specimens, exception for MOE of unpeeled makino bamboo (TPmE).",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2530,7 +2732,8 @@
     "linha_da_ficha": 83,
     "afirmacao_da_ficha": "o vapor reduziu a absorção nas amostras descascadas",
     "o_que_a_fonte_diz": "signiﬁcant changes after SHT were observed only in EPT moso bamboo specimens. That was SHT markedly reduced the water absorption in EPT specimens. In contrast, changes in water absorption in intact skin of makino and moso bamboos were slight (p \\ 0.05).",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2539,9 +2742,15 @@
     "linha_da_ficha": 81,
     "afirmacao_da_ficha": "A umidade de equilíbrio mostrou tendência geral de redução após SHT.",
     "o_que_a_fonte_diz": "Taken together, the results indicated that both SHT and EPT reduced EMC.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 3
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "41",
@@ -2586,7 +2795,6 @@
    "remissoes_a_pagina": 29,
    "especies_mencionadas": []
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2595,7 +2803,8 @@
     "linha_da_ficha": 38,
     "afirmacao_da_ficha": "constatou 100% das 55 peças estruturais afetadas: fissuras (100% das peças, 98% do tipo longa), fotodegradação (100%), fungos manchadores (100%), 4 peças com nichos de maribondos e 2 com conexão incorreta",
     "o_que_a_fonte_diz": "Foram identificados somente dois problemas de conexão, decorrente da execução imperfeita da boca de pescado",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2604,9 +2813,15 @@
     "linha_da_ficha": 91,
     "afirmacao_da_ficha": "cerca de 55% apresentaram mais de uma patologia",
     "o_que_a_fonte_diz": "Destas, cerca de 55% apresentaram mais de uma patologia.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 2
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "42",
@@ -2657,7 +2872,6 @@
     "Guadua weberbaueri"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -2666,7 +2880,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "ficha de 741 palavras para tese de 375 páginas",
     "o_que_a_fonte_diz": "a tese tem 143.657 palavras; a ficha cita zero páginas",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -2675,7 +2890,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "apresenta a PNMCB entre os fatores favoráveis",
     "o_que_a_fonte_diz": "'a PNMCB ainda apresenta pouca ou nenhuma influência de forma geral, devido a falta da regulamentação'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -2684,9 +2900,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "não menciona risco de invasoras",
     "o_que_a_fonte_diz": "'o uso indiscriminado e ausência do controle e monitoramento sobre a introdução de bambus exóticos invasores foi identificado'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 3
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "43",
@@ -2730,7 +2952,6 @@
     "Guadua angustifolia"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -2739,9 +2960,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'deriva estimada de 7,6/1000'",
     "o_que_a_fonte_diz": "'admisible para una estructura de bambú o madera... pero no para una de concreto armado que es de 7/1000'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "44",
@@ -2788,7 +3015,6 @@
     "Bambusa vulgaris"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2797,7 +3023,8 @@
     "linha_da_ficha": 78,
     "afirmacao_da_ficha": "- Consumo de hidróxido de cálcio mais expressivo com 10% de substituição (comportamento pozolânico).",
     "o_que_a_fonte_diz": "Foi determinado que a temperatura de 600 ºC é a mais adequada para a produção de cinzas ... As pastas contendo 10% de substituição do cimento pelas CCB600 apresentaram menores quantidades de hidróxido de cálcio aos 56 dias, dentre todas as avaliadas",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2806,7 +3033,8 @@
     "linha_da_ficha": 36,
     "afirmacao_da_ficha": "com ganho de resistência à compressão das argamassas entre 10 e 15%",
     "o_que_a_fonte_diz": "> Na resistência à compressão de argamassas, teores de 6% a 14% de substituição do cimento por CCB600 produziram um acréscimo de resistência, em relação à argamassa de referência, de 10 a 15% aos 28 dias;",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2815,7 +3043,8 @@
     "linha_da_ficha": 76,
     "afirmacao_da_ficha": "índice de desempenho com cimento Portland aos 28 dias superior ao exigido pela NBR 12653 (ABNT 2014)",
     "o_que_a_fonte_diz": "A argamassa com CCB600 foi a única que superou esse valor, com um índice de 93,51%. A CCB500 apresentou 75,93% de índice e a CCB700, 84,65%.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2824,9 +3053,15 @@
     "linha_da_ficha": 70,
     "afirmacao_da_ficha": "ensaios de argamassa (resistência à compressão aos 28 dias; consumo de hidróxido de cálcio); comparação com o índice de desempenho da NBR 12653.",
     "o_que_a_fonte_diz": "Os dados foram analisados estatisticamente ... testes de Shapiro-Wilk e Levene ... a análise de variância foi realizada pelos testes de Kruskal-wallis e ANOVA (Tukey)",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 4
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "45",
@@ -2871,7 +3106,6 @@
    "remissoes_a_pagina": 12,
    "especies_mencionadas": []
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2880,7 +3114,8 @@
     "linha_da_ficha": 58,
     "afirmacao_da_ficha": "duas categorias de análise: sustentabilidade socioambiental/socioeconômica e projeto para produtividade/diversificação (p. 77–82)",
     "o_que_a_fonte_diz": "mediante duas categorias principais de análise: a) a sustentabilidade socioambiental e desenvolvimento socioeconômico; b) o projeto para a produtividade e diversificação e qualidade dos produtos.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2889,7 +3124,8 @@
     "linha_da_ficha": 81,
     "afirmacao_da_ficha": "- **Adesivo:** resina de mamona (PU de óleo de rícino) sem alterar propriedades mecânicas (p. 64)",
     "o_que_a_fonte_diz": "a utilização desse novo adesivo não altera as características mecânicas das placas em BaLC indicadas em literatura",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    },
    {
     "gravidade": "menor",
@@ -2898,9 +3134,15 @@
     "linha_da_ficha": 67,
     "afirmacao_da_ficha": "- **Normas:** NBR 7190/97 para BaLC; NBR 9531/86 para ripas; NBR 16828 (colmo, dez/2020); sem norma específica para BaLC (p. 56–58);",
     "o_que_a_fonte_diz": "Recentemente, entrou em vigor a ABNT NBR 16828 (Estruturas de bambu), partes 1 e 2, sendo a primeira voltada para o projeto e a segunda para a determinação das propriedades físicas e mecânicas do bambu-colmo.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 3
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "46",
@@ -2955,7 +3197,6 @@
     "Guadua weberbaueri"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -2964,9 +3205,15 @@
     "linha_da_ficha": 52,
     "afirmacao_da_ficha": "Yuri Soter Bomfim Fraga",
     "o_que_a_fonte_diz": "YURI SOTERO BOMFIM FRAGA",
-    "acao": "corrigido na ficha (frontmatter e tabela)"
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "47",
@@ -3014,7 +3261,6 @@
     "Thyrsostachis siamensis"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3023,7 +3269,8 @@
     "linha_da_ficha": 41,
     "afirmacao_da_ficha": "A produtividade de 50–60 t/ha citada na revisão é de GOMIDE et al. (1988), não resultado da tese.",
     "o_que_a_fonte_diz": "No Brasil, os valores observados para a espécie Bambusa vulgaris seriam da ordem de 10 t/ha (GOMIDE et al., 1988), ou ainda 50 a 60 t/ha para  a espécie Dendrocalamus giganteus  em desenvolvimento na Unesp de Bauru-SP (PEREIRA & BERALDO, 2008).",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "material",
@@ -3032,7 +3279,8 @@
     "linha_da_ficha": 35,
     "afirmacao_da_ficha": "Introdução de 20 espécies de bambu entouceirante (gêneros Bambusa, Dendrocalamus, Guadua, Gigantochloa, Melocanna e Phyllostachys).",
     "o_que_a_fonte_diz": "somente foram introduzidas espécies entouceirantes, como as pertencentes aos gêneros Bambusa, Dendrocalamus, Guadua e Gigantoclhoa, sendo preteridas as espécies alastrantes, como as pertencentes principalmente ao gênero Phyllostachis.",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "material",
@@ -3041,7 +3289,8 @@
     "linha_da_ficha": 59,
     "afirmacao_da_ficha": "MOE de compressão NÃO é confiável (ausência de extensômetro).",
     "o_que_a_fonte_diz": "A ausência de extensômetro nos corpos de prova foi responsável pela obtenção de valores aquém dos esperados.",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "menor",
@@ -3050,7 +3299,8 @@
     "linha_da_ficha": 58,
     "afirmacao_da_ficha": "Condições: adesivo Cascorez 2590 e Waterbond; prensagem a frio; umidade ~11%.",
     "o_que_a_fonte_diz": "as amostras foram todas confeccionadas como uma mistura de ripas provenientes das três regiões, A , B e C indistintamente, sendo todas coladas com o adesivo Cascorez 2590.",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "menor",
@@ -3059,9 +3309,15 @@
     "linha_da_ficha": 63,
     "afirmacao_da_ficha": "A tese descreve extensão no assentamento Horto de Aimorés como componente qualitativo (aproximação, capacitação, Associação Viverde).",
     "o_que_a_fonte_diz": "O projeto de extensão em desenvolvimento junto à comunidade do Assentamento Rural Horto de Aimorés, está propiciando a capacitação e transferência de conhecimento na cadeia produtiva do bambu",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 5
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "48",
@@ -3101,7 +3357,6 @@
     "Trametes versicolor"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3110,7 +3365,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'os tratamentos não aumentaram a resistência à compressão'",
     "o_que_a_fonte_diz": "'o tratamento por imersão (T3) conferiu maior resistência a compressão às amostras atacadas pelos cupins'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -3119,9 +3375,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'Compara controle, autoclave e imersão'",
     "o_que_a_fonte_diz": "'Ao todo foram confeccionados 180 CPs' — sem desenho experimental na ficha",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "49",
@@ -3166,7 +3428,6 @@
     "Dinoderus minutus"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3175,7 +3436,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "ficha de 419 palavras para tese de 160 páginas",
     "o_que_a_fonte_diz": "40.947 palavras no original; 1 citação de página na ficha",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -3184,7 +3446,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "não registra o resultado do ensaio de LCC",
     "o_que_a_fonte_diz": "'apenas as concentrações de 0,05 e 0,09 mg/mL apresentaram efeito de repelência... O efeito de repelência a 0,03 mg/mL de LCC foi equivalente à testemunha'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -3193,9 +3456,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "não registra que a fonte diverge de si mesma",
     "o_que_a_fonte_diz": "resumo diz 'a dose de 0,03 mg/mL repeliu 56 carunchos diferindo da testemunha'; resultados (p.87) dizem o contrário",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "corrigido": 3
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "50",
@@ -3240,7 +3509,6 @@
     "Dinoderus minutus"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3249,7 +3517,8 @@
     "linha_da_ficha": 23,
     "afirmacao_da_ficha": "O ensaio de 20 semanas não permitiu demonstrar durabilidade nem diferença estatística entre tratamentos; essa limitação é central para interpretar o trabalho.",
     "o_que_a_fonte_diz": "O teste de Tukey apontou diferenças entre os resultados encontrados para a diluição B (10%) e aqueles encontrados para as diluições C (20%) e D (30%). ... O Teste de Tukey apontou diferenças entre os resultados encontrados para a diluição C (20%) e as demais diluições (A, B e D) e testemunhas (T).",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "menor",
@@ -3258,7 +3527,8 @@
     "linha_da_ficha": 49,
     "afirmacao_da_ficha": "A variação do pulso ultrassônico foi pequena e não diferenciou os tratamentos.",
     "o_que_a_fonte_diz": "Os resultados, portanto, apontam para diferença significativa na variação da VPU entre a diluição B (10%) e as diluições C (20%) e D (30%) (Tabela 17).",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "menor",
@@ -3267,9 +3537,15 @@
     "linha_da_ficha": 48,
     "afirmacao_da_ficha": "Dez dos onze corpos atacados apresentaram ataque na região do nó.",
     "o_que_a_fonte_diz": "Dos 11 corpos de prova com sinais de penetração dos insetos, 10 foram atacados na região do nó, evidenciando a preferência dos insetos por estas regiões ricas em amido",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "corrigido": 3
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "51",
@@ -3306,7 +3582,6 @@
    "remissoes_a_pagina": 1,
    "especies_mencionadas": []
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3315,7 +3590,8 @@
     "linha_da_ficha": 21,
     "afirmacao_da_ficha": "Patente brasileira **BR 102019003286-3 B1**, intitulada *Processo de obtenção de microrreator capilar de bambu, microrreator capilar de bambu e seus usos*.",
     "o_que_a_fonte_diz": "(54) Título: PROCESSO DE CORTE E TRATAMENTO DO BAMBU NATURAL, DISPOSITIVO LIGNOCELULÓSICO, PROCESSO DE DEPOSIÇÃO CATALÍTICA E UM MICRORREATOR CATALÍTICO LIGNOCELULÓSICO",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "menor",
@@ -3324,9 +3600,15 @@
     "linha_da_ficha": 41,
     "afirmacao_da_ficha": "As reivindicações abrangem o processo de preparação, o microrreator obtido e seus usos em síntese química.",
     "o_que_a_fonte_diz": "25. MICRORREATOR CATALÍTICO LIGNOCELULÓSICO (220), de acordo com a reivindicação 18, caracterizado pelo metal com propriedade catalítica ser o ferro.",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "52",
@@ -3374,7 +3656,6 @@
     "Trametes versicolor"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3383,7 +3664,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'Houve inibição'",
     "o_que_a_fonte_diz": "'nenhum teste não paramétrico mostrou-se eficiente para os dados do experimento'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -3392,9 +3674,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "'ensaio in vitro em BDA com concentrações do licor'",
     "o_que_a_fonte_diz": "'8 repetições em 6 tratamentos, totalizando 48 amostras por fungus'",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "53",
@@ -3431,7 +3719,6 @@
    "remissoes_a_pagina": 2,
    "especies_mencionadas": []
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3440,7 +3727,8 @@
     "linha_da_ficha": 41,
     "afirmacao_da_ficha": "A patente reivindica o elemento, seu processo de produção e usos estruturais.",
     "o_que_a_fonte_diz": "1. Dispositivo de bambu protendido, caracterizado por compreender, pelo menos, um elemento central (1), que é conectado a, pelo menos, um sistema de espaçadores (Figura 2) ... 14. Dispositivo de bambu protendido, de acordo com as reivindicações 1 a 13, caracterizado por compreender meios de sustentação ou de estruturação como viga, lastro ou mastro; utilizando o bambu.",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    },
    {
     "gravidade": "material",
@@ -3449,9 +3737,15 @@
     "linha_da_ficha": 21,
     "afirmacao_da_ficha": "Patente brasileira **PI 1106035-2 B1**, intitulada *Elemento estrutural de bambu protendido, processo de produção do mesmo, e, uso do mesmo*.",
     "o_que_a_fonte_diz": "(54) Título: DISPOSITIVO DE BAMBU PROTENDIDO",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    }
-  ]
+  ],
+  "escopo": "nucleo",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "54",
@@ -3499,7 +3793,6 @@
     "Xyleborus picea"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3508,9 +3801,15 @@
     "linha_da_ficha": 59,
     "afirmacao_da_ficha": "**Não autoriza tratar as espécies capturadas como pragas do bambu** — a associação é com outro hospedeiro.",
     "o_que_a_fonte_diz": "Espécie cosmopolita, provavelmente de origem oriental, D. minutus Fab. apresenta ampla distribuição nas regiões tropicais e subtropicais ... São polífagas, e preferencialmente atacam diversas espécies de bambu (Bambusa spp.) (LIMA, 1936; FISHER, 1950; LIMA, 1953; GARCIA e MORRELL, 2009), raízes de timbó ... Os principais pontos de entrada dos adultos são nos fins de corte dos colmos, mas também podem ganhar acesso através dos ramos laterais, corte nodais, e feridas na casca. Além dos danos diretos por perfuração, as larvas se alimentam dentro do colmo (GARCIA e MORRELL, 2009).",
-    "acao": null
+    "acao": "corrigido no commit 1783fab3",
+    "desfecho": "corrigido no commit 1783fab3"
    }
-  ]
+  ],
+  "escopo": "fora-do-nucleo",
+  "estado_dos_achados": {
+   "corrigido": 1
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "55",
@@ -3555,7 +3854,6 @@
     "Dendrocalamus giganteus"
    ]
   },
-  "veredito": "DIVERGE",
   "achados": [
    {
     "gravidade": "material",
@@ -3564,7 +3862,8 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "descreve o método sem parâmetros",
     "o_que_a_fonte_diz": "'banho de óleo de colza quente entre 110°C e 200°C (geralmente próximo a 140°C) por aproximadamente 10 minutos'; segundo banho de linhaça (p.4)",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    },
    {
     "gravidade": "material",
@@ -3573,9 +3872,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "ficha de 362 palavras",
     "o_que_a_fonte_diz": "2.631 palavras na fonte; zero localizador de página",
-    "acao": null
+    "acao": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)",
+    "desfecho": "corrigido — ficha reescrita a partir da leitura integral (rodada 3B)"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "corrigido": 2
+  },
+  "veredito_no_momento_da_conferencia": "DIVERGE"
  },
  {
   "id": "56",
@@ -3619,7 +3924,6 @@
    "remissoes_a_pagina": 0,
    "especies_mencionadas": []
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -3628,9 +3932,15 @@
     "linha_da_ficha": 71,
     "afirmacao_da_ficha": "**Não autoriza concluir nada sobre bambu**: o documento trata de uso agrícola, não de tratamento de material construtivo.",
     "o_que_a_fonte_diz": "No Brasil, a maioria da madeira para este fim é proveniente de eucalipto, pinus, bambu e acácia negra no Rio Grande do Sul. ... O bambu produz um extrato pirolenhoso com teor aproximado de 1,4% de ácido acético e deve evitar a queima quando contaminado com pesticidas, provenientes de cercas antigas.",
-    "acao": null
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "57",
@@ -3678,7 +3988,6 @@
     "Trametes versicolor"
    ]
   },
-  "veredito": "FIEL_COM_RESSALVA",
   "achados": [
    {
     "gravidade": "menor",
@@ -3687,9 +3996,15 @@
     "linha_da_ficha": null,
     "afirmacao_da_ficha": "justificativa do trabalho (p. 7) diz que os tratamentos 'usualmente indo contra a ineficiência...'",
     "o_que_a_fonte_diz": "a frase é do RESUMO/justificativa em português na p. 6 ('muitas vezes esbarram na ineficiência ou no alto impacto ambiental'); a p. 7 é o abstract em inglês",
-    "acao": "referência de página corrigida e citação ajustada ao texto português"
+    "acao": "ressalva registrada — não corrigida por decisão",
+    "desfecho": "ressalva registrada — não corrigida por decisão"
    }
-  ]
+  ],
+  "escopo": "tratamento",
+  "estado_dos_achados": {
+   "ressalva": 1
+  },
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  },
  {
   "id": "58",
@@ -3729,7 +4044,9 @@
    "remissoes_a_pagina": 0,
    "especies_mencionadas": []
   },
-  "veredito": "FIEL_COM_RESSALVA",
-  "achados": []
+  "achados": [],
+  "escopo": "tratamento",
+  "estado_dos_achados": {},
+  "veredito_no_momento_da_conferencia": "FIEL_COM_RESSALVA"
  }
 ]

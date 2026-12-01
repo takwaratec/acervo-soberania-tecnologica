@@ -14,10 +14,23 @@ DOCS = REPO / "docs/analyses/bambu-estrutural"
 CONF = DOCS / "conferencia"
 ESTADO = CONF / "estado-eixos"
 F = json.load(open("/tmp/dossie_bambu/dossie_bruto.json"))["fichas"]
-DESF = json.load(open("/tmp/dossie_bambu/desfechos.json"))
+REG = json.load(open(REPO / "docs/analyses/bambu-estrutural/conferencia/curadoria-bambu-estrutural.json"))
+DESF = {}
+_byid = {r["id"]: r for r in REG}
+for _f in F:
+    _r = _byid.get(_f["id"])
+    if not _r:
+        continue
+    _mapa = {}
+    for _a in _r["achados"]:
+        _mapa[(_a.get("tipo"), (_a.get("o_que_a_fonte_diz") or "")[:40])] = _a.get("desfecho")
+    for _a in _f["achados"]:
+        _k = (_a.get("tipo"), (_a.get("o_que_a_fonte_diz") or "")[:40])
+        if _mapa.get(_k):
+            _a["desfecho"] = _mapa[_k]
 TRAT = {"02", "09", "10", "23", "31", "35", "37", "40", "48", "49", "50", "52", "55", "56", "57", "58"}
 NUCLEO = {"04", "05", "07", "08", "12", "17", "21", "26", "28", "29", "30", "32", "34", "36",
-          "38", "39", "41", "43", "44", "45", "46", "47", "51", "53"}
+          "38", "39", "41", "43", "44", "45", "46", "47", "53"}
 EST = [f for f in F if f["id"] not in TRAT]
 FORA = [f for f in EST if f["id"] not in NUCLEO]
 EST = [f for f in EST if f["id"] in NUCLEO]
@@ -42,8 +55,10 @@ def fmt(n):
 
 
 def desfecho(f, a):
+    if a.get("desfecho"):
+        return a["desfecho"]
     k = "|".join([f["id"], str(a.get("tipo")), (a.get("o_que_a_fonte_diz") or "")[:40]])
-    return DESF.get(k) or a.get("desfecho") or "não registrado"
+    return DESF.get(k) or "não registrado"
 
 
 def selo(f, a):
@@ -62,6 +77,15 @@ def selo(f, a):
 
 
 unidades = [(f, a) for f in EST for a in f["achados"]]
+def _cls(d):
+    for k in ("corrigido", "falso", "confirmado", "pendente", "ressalva"):
+        if d.startswith(k):
+            return k
+    return "sem-desfecho"
+ESTADO_ACH = collections.Counter(_cls(desfecho(f, a)) for f, a in unidades)
+ROT_EST = {"corrigido": "corrigido no texto", "ressalva": "ressalva registrada, não corrigida",
+           "falso": "falso positivo do instrumento", "confirmado": "confirmado na fonte",
+           "pendente": "pendente", "sem-desfecho": "sem desfecho declarado"}
 n_mat = sum(1 for _, a in unidades if a.get("gravidade") == "material")
 paginas = sum(f["metricas_fonte"]["paginas"] for f in EST)
 palavras_fonte = sum(f["metricas_fonte"]["palavras"] for f in EST)
@@ -76,10 +100,11 @@ def barras_h(dados, largura=560, altura_linha=24, cor="#1f5b3d", maximo=None):
     out = [f'<svg viewBox="0 0 {largura} {h}" role="img">']
     for i, (rot, v) in enumerate(dados):
         y = i * altura_linha + 4
-        w = max(2, (v / mx) * (largura - 210))
+        w = max(2, (v / mx) * (largura - 270))
         out.append(f'<text x="0" y="{y+14}" font-size="12" fill="#333">{html.escape(str(rot))[:34]}</text>')
         out.append(f'<rect x="196" y="{y}" width="{w:.1f}" height="16" rx="3" fill="{cor}" opacity="0.85"/>')
-        out.append(f'<text x="{196+w+7:.1f}" y="{y+13}" font-size="12" fill="#333" font-weight="600">{v}</text>')
+        _tx = min(196 + w + 7, largura - 26)
+        out.append(f'<text x="{_tx:.1f}" y="{y+13}" font-size="12" fill="#333" font-weight="600">{v}</text>')
     out.append("</svg>")
     return "".join(out)
 
@@ -182,9 +207,10 @@ indice = "".join(f'<a href="#f{f["id"]}"><span class="mono">{f["id"]}</span> {ht
 def bloco_estado():
     if not ESTADO.exists():
         return '<p class="vazio">Estado da arte em produção.</p>'
-    partes = ['<div class="note"><b>Versão 2, sobre as 24.</b> Reescrito depois de isolar o núcleo '
-              'estrutural. A versão anterior (42 fichas) está retirada e arquivada; o eixo do território '
-              'dela não é reaproveitado aqui porque é ecologia e cadeia, não estrutura.</div>']
+    partes = ['<div class="note"><b>Versão 3, sobre as 23.</b> Reescrito depois de isolar o núcleo '
+              'estrutural e de retirar a patente do microrreator, que a própria peça chamava de não '
+              'estrutural. A versão de 42 fichas está retirada e arquivada; o eixo do território dela não é '
+              'reaproveitado aqui porque é ecologia e cadeia, não estrutura.</div>']
     for nome in ["intro.txt", "eixo-material.txt", "eixo-sistemas.txt"]:
         p = ESTADO / nome
         if p.exists():
@@ -291,6 +317,8 @@ H = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
     <span class="chip"><b>{n_mat}</b> materiais</span>
     <span class="chip"><b>{paginas}</b> páginas de original</span>
     <span class="chip"><b>{len(TRATADAS)}</b> fichas de tratamento, fora do escopo</span>
+    <span class="chip"><b>{ESTADO_ACH.get('corrigido',0)}</b> achados corrigidos</span>
+    <span class="chip"><b>{ESTADO_ACH.get('ressalva',0)}</b> ressalvas declaradas</span>
     <span class="chip">auditoria: rodadas R1–R3B · estado: em revisão</span>
   </div>
   <div class="numeros">
@@ -328,6 +356,21 @@ H = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
   <div class="card" style="margin-top:14px"><h3>Fichas com mais achados</h3>{barras_h(g_ficha, cor="#5b4b8a")}</div>
   <div class="card" style="margin-top:14px"><h3>Veredito das 42 fichas estruturais</h3>
     {barras_h([(ROT_V.get(k, k), v) for k, v in g_veredito.most_common()], cor="#6b6459")}</div>
+</section>
+
+<section>
+  <h2>Estado dos achados, medido no registro</h2>
+  <div class="card">
+    <p>Cada achado carrega um desfecho <b>no próprio registro de curadoria</b> — não num arquivo à parte.
+    Isso foi reconciliado em 2026-12-01: até então o registro deixava <span class="mono">acao: null</span>
+    em 45 achados que o arquivo de desfechos marcava como corrigidos, e a peça mostrava dois estados
+    para o mesmo objeto.</p>
+    {barras_h([(ROT_EST.get(k, k), v) for k, v in ESTADO_ACH.most_common()], cor="#1f5b3d")}
+    <p class="vazio">Soma: {sum(ESTADO_ACH.values())} achados nas {len(EST)} fichas do núcleo.</p>
+    <div class="note"><b>Ressalva não é pendência.</b> Ressalva registrada é achado conhecido que a curadoria
+    decidiu não corrigir, com o motivo no registro; pendência seria defeito apontado e sem decisão. Nesta
+    versão o núcleo tem <b>{ESTADO_ACH.get('pendente', 0)} pendentes</b> e <b>{ESTADO_ACH.get('sem-desfecho', 0)} sem desfecho declarado</b>.</div>
+  </div>
 </section>
 
 <section>
