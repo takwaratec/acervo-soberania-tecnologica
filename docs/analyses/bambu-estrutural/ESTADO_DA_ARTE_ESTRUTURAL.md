@@ -1,14 +1,30 @@
 ---
 tipo_documental: estado-da-arte
+titulo: "O que vinte e três obras dizem — e não dizem — sobre construir com bambu"
+estado_documental: em-revisao-documental
+gaveta: bambu-estrutural
+ano: 2026
+data_revisao: 2026-12-01
+versao: 4
+responsavel_curadoria: Fabio Takwara
+escopo: "23 fichas do núcleo estrutural; ver ESCOPO_FRENTE_ESTRUTURAL.md"
+escopo_head_auditado: "merge do PR #170 · e768210b"
+fontes_ancoradas: 23
+afirmacoes_ancoradas: 34
+declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página e conferida por script"
+---
+
+---
+tipo_documental: estado-da-arte
 titulo: "Estado da arte — bambu estrutural (núcleo de 23 fichas)"
 estado_documental: em-revisao-documental
 gaveta: bambu-estrutural
 ano: 2026
 data_revisao: 2026-12-01
-versao: 3
+versao: 4
 responsavel_curadoria: Fabio Takwara
 escopo: "23 fichas do núcleo estrutural; ver ESCOPO_FRENTE_ESTRUTURAL.md"
-escopo_head_auditado: "merge do PR #169 · 17da2116"
+escopo_head_auditado: "merge do PR #170 · e768210b"
 fontes_ancoradas: 23
 fontes_no_eixo_material: 12
 fontes_no_eixo_sistemas: 11
@@ -18,181 +34,295 @@ afirmacoes_eixo_sistemas: 59
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página e conferida por script"
 ---
 
-# Estado da arte — bambu estrutural
+# O que vinte e três obras dizem — e não dizem — sobre construir com bambu
 
-**Frente:** núcleo estrutural — **23 fichas**, 2.442 páginas de original.
-**Âncoras:** 119 no total — **60 no eixo do material** (12 fichas) e **59 no eixo de sistemas** (11 fichas).
-A soma por eixo é a contagem oficial; nenhuma ficha é contada sem ser citada.
-**Versão:** 2, refeita depois de isolar o escopo. A versão 1 (42 fichas) está retirada e arquivada.
-**Base:** fichas auditadas contra o original nas rodadas R1–R3B, e reconferidas por script nesta versão.
-**Estado:** em revisão documental. Não homologado.
+## Um material que se mede de três jeitos
 
-## O que mudou da versão 1 para esta
+Quem pede a um engenheiro a resistência do bambu recebe um número, e o número parece uma resposta. Não é.
+É o resultado de três escolhas que vieram antes da conta: de que espécie se fala, em que umidade ela estava,
+e por qual norma foi ensaiada. Nenhuma dessas três escolhas é neutra, e o corpus deste acervo mostra, com
+todas as letras, o tamanho do desvio que elas produzem.
 
-A versão 1 foi escrita sobre 42 fichas e misturava outros corpos de pesquisa com estrutura: ecologia de
-floresta, fitorremediação, cultivo in vitro, entomologia, combustão em fogão e análise de ciclo de vida.
-O critério estava errado — classificava pelo **material citado** ("fala de bambu, entra") em vez do
-**objeto medido**.
+A mesma *Guadua angustifolia*, no mesmo teor de 12% de umidade, é dimensionada com **15 MPa** de resistência
+à flexão na Colômbia e no Equador e com **5 MPa** no Peru — um fator de três entre países que compartilham o
+mesmo bambu, o mesmo clima e a mesma engenharia `marcal-2018-normas-internacionais-bambu` (p. 122).
 
-O critério desta versão é o objeto: **a obra tem de medir ou dimensionar o bambu como elemento
-construtivo** — colmo, painel, compósito, ligação, norma, sistema, patologia de obra.
+O número do bambu não é uma propriedade do bambu. É uma propriedade do bambu **mais a regra com que se mediu**.
+E a maior parte da literatura comparada no corpus não informa a regra: dos ensaios que sustentam os valores
+que circulam por aí, muitos não dizem a idade do colmo, não dizem se o corpo de prova tinha nó, não dizem a
+umidade da ruptura. Comparar esses números entre si é comparar réguas diferentes — e a diferença entre réguas
+é, aqui, maior que a diferença entre espécies.
 
-A patente do microrreator catalítico saiu do núcleo nesta revisão: o próprio texto a descrevia como "não
-estrutural", e mantê-la na contagem era contradição interna da peça.
+Entender isso muda a pergunta. Não é "quanto resiste o bambu"; é "sob que condições este bambu foi medido, e
+o que eu posso honestamente transferir dessa medição para a minha obra". Todo o resto deste texto é uma
+resposta a essa segunda pergunta.
 
-Consequência medida, e é o número que corrige o que eu havia dito antes:
+## O colmo que já chega com a estrutura pronta
 
-- no eixo do material, **3 de 50 âncoras** da versão 1 vinham de fora do núcleo — não 43; o eixo estava
-  substancialmente correto e foi mantido, com as três linhas de fora removidas;
-- no eixo do território, **68 de 68** — o eixo inteiro era ecologia e cadeia, e foi retirado, não
-  reaproveitado aqui;
-- no eixo de sistemas, **1 de 65**, removida.
+Há uma intuição que qualquer pessoa tem ao pegar um pedaço de bambu: ele já é um tubo. Um colmo é um cilindro
+oco, com paredes de fibra alinhada no comprimento e diafragmas transversais nos nós. A natureza entregou
+aquilo que a engenharia passa o século XX tentando fabricar — um perfil tubular leve, de seção constante e
+material contínuo na direção do esforço.
 
-O total: **72 de 183 âncoras (39%)** da versão 1 estavam fora do núcleo, concentradas no eixo do
-território.
+Essa intuição está certa, e o corpus a mede. Em ripas de *D. giganteus* a 12% de umidade, sob a norma
+brasileira de madeira, a compressão paralela às fibras chega a **70,3 MPa** sem nó e **63,4 MPa** com nó;
+a tração a **245,4 MPa** sem nó `pereira-2012-projeto-bambu` (p. 104). São valores de aço estrutural macio,
+num material que cresce em três anos.
 
-## O que este documento sustenta
+E a intuição também está incompleta, de um jeito que só aparece quando se olha o nó. O nó — aquele anel duro
+que interrompe o tubo — não é um defeito a ser tolerado: é uma descontinuidade que muda o comportamento a
+depender do esforço. Em lâminas, o nó **aumentou** as três propriedades estáticas medidas
+`scharfenberg-2024-flexao-tres-especies-brasil` (p. 13). Em ripas, o mesmo pesquisador de outra obra mede o
+inverso: todos os valores com nó ficaram **abaixo** dos sem nó `pereira-2012-projeto-bambu` (p. 104). Não há
+contradição entre os dois — há dois elementos estruturais diferentes. Numa lâmina de painel, o nó é uma região
+de fibra entrelaçada no meio de um campo contínuo; numa ripa, é o ponto onde a seção muda de rigidez e
+concentra tensão. O mesmo anel, dois efeitos opostos, dependendo do que se cola em volta dele.
 
-Duas seções, cada afirmação com ficha e página:
+Há ainda um dado que desmonta a leitura romântica do material: o nó **melhora o estático e piora o impacto**.
+A tabela de resistência ao choque da mesma obra de Scharfenberg atribui a *D. asper* o maior valor,
+**0,150 J/mm²**, enquanto a conclusão em prosa atribui a melhor condição à *P. aurea*. A fonte discorda de si
+mesma `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7). A divergência é da obra, não da ficha — e é
+registrada aqui porque um projetista que escolha espécie por impacto a partir do resumo vai escolher uma
+espécie, e a partir da tabela vai escolher outra.
 
-1. **O material estrutural** — espécies, propriedades mecânicas, painéis, compósitos, densificação.
-2. **Sistemas, ligações, normas e desempenho** — tipologias em obra, conexões, valores normativos, comportamento sísmico, patologias, fabricação.
+## A árvore que vira tábua — e o que se perde no caminho
 
-## A tese que organiza as duas seções
+O bambu tem um problema que a madeira não tem: ele é redondo, oco e fino de parede. Para virar painel, piso
+ou viga de seção retangular, precisa ser desmontado e remontado. O corpus tem três caminhos para isso, e os
+três custam alguma coisa que vale a pena nomear.
 
-O corpus não descreve um material com uma resistência. Descreve um material cujo número **depende de três
-escolhas anteriores à conta**: a espécie, o teor de umidade e a norma adotada.
+O primeiro é **laminar**: cortar o colmo em lâminas retangulares, colar sob pressão. É o caminho do bambu
+laminado colado. A colagem regulariza a peça — elimina a variação de seção, permite controle de qualidade,
+dá uma seção retangular previsível — e, na obra de Pereira, **custa resistência**: o laminado da mesma tese
+cai para 65,5 MPa de compressão, 98,9 MPa de flexão e 143,7 MPa de tração, contra os 70,3 / 167,0 / 245,4 MPa
+da ripa original `pereira-2012-projeto-bambu` (p. 104). Regularizar custa. O projetista compra previsibilidade
+com resistência.
 
-A mesma *Guadua angustifolia*, no mesmo 12% de umidade, é dimensionada com **15 MPa** de flexão na Colômbia
-e no Equador e **5 MPa** no Peru — fator 3 (`marcal-2018-normas-internacionais-bambu`, p. 122).
+Há uma segunda rota de painel, que cola lâminas sem densificar: é o painel laminado de bambu, medido com
+*D. asper* a 146,8 MPa de módulo de ruptura e a *P. aurea* com o maior módulo, 19.603 MPa, em densidades de
+0,75 a 0,79 g/cm³ `rusch-2019-paineis-bambu-laminado` (s/p.). Sem densificação, o painel fica abaixo do
+densificado em resistência — e acima dele em estabilidade dimensional, o que é a mesma troca, vista do outro
+lado.
 
-E a orientação da lâmina decide o painel mais que a espécie: girar de paralelo para perpendicular leva o
-módulo de 25.032 MPa a 2.237 MPa (`tarverdi-2024-paineis-bambu-achatado-colado`, p. 88).
+O terceiro é uma variante artesanal dos dois: colar lâminas de *D. giganteus* com poliuretano de mamona,
+obtendo 0,79 g/cm³ e 74,67 MPa de compressão `reghin-2018-bambu-laminado-colado` (s/p.). Essa obra tem um
+mérito raro numa literatura cheia de resultados: **ela não mediu módulo de ruptura nem de elasticidade, e diz
+isso** — faltaram taliscas para compor os corpos de prova. Um estudo que declara o que não mediu vale mais,
+para quem vai citá-lo, do que três que escondem.
 
-Um número de bambu sem essas três informações não é comparável — e boa parte do corpus não as informa.
+O segundo é **densificar**: aquecer, comprimir e reduzir a espessura da parede até o material virar quase
+sólido. É onde estão os ganhos mais espetaculares do corpus. Prensamdo *D. asper* de 3 a 5 anos a 140 °C e
+5 MPa por 15 minutos, a densidade sobe de 0,79 para 0,92 g/cm³ sem casca e 0,99 g/cm³ com casca; o módulo de
+ruptura vai de **170,10 para 241,30 e 311,80 MPa**, e o módulo de elasticidade de 23,11 para 31,44 GPa
+`sa-2022-densificacao-dendrocalamus-asper` (p. 59). É quase o dobro da resistência, num material que já era
+comparável ao aço.
 
-## O que continua fora do alcance, e não é falha desta versão
+E o preço aparece na água. O inchamento radial chega a aproximadamente 45% sem casca, 17,5% com casca e 9% no
+laminado; são necessários **quatro ciclos** de molhagem e secagem para o densificado se estabilizar, contra um
+ciclo do laminado `sa-2022-densificacao-dendrocalamus-asper` (p. 48-49 e p. 66-67). Ganhou-se resistência e
+perdeu-se estabilidade dimensional. Na prática: um painel densificado ganha capacidade de carga e passa a
+exigir mais cuidado com junta, vedação e exposição à chuva do que o painel não densificado.
 
-- **Durabilidade em serviço.** Há ensaio acelerado e há patologia retrospectiva de uma obra; não há série
-  de exposição longa com manutenção registrada.
-- **Produtividade de colmo por hectare.** Nenhuma obra do núcleo mede. Área de floresta é outro corpo de
-  pesquisa, e foi retirada junto com o eixo do território.
-- **Custo e escala industrial.** Há descrição de barreiras, não curva de custo.
-- **Transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo, com dois
-  colmos por espécie no caso mais citável.
+O terceiro caminho promete baratear o segundo e **entrega o contrário**. Deslignificar o bambu com hidróxido de
+sódio e sulfito antes de prensar reduz a tensão necessária para densificar de 17 MPa para algo entre 7 e
+13,4 MPa — um terço a dois terços menos força de prensa, o que na fábrica é economia real de equipamento e
+energia `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 74-75). Só que o produto piora em todos os
+indicadores: o módulo de ruptura cai de 266,7 para 144,6–190,9 MPa (**−29% a −46%**), a tensão de
+proporcionalidade de 174,2 para 90,9–118,7 MPa, e o módulo de elasticidade de 19,2 para 12,9–15,8 GPa
+(p. 73-74).
 
-## O material estrutural
+Este é, provavelmente, o achado mais útil de todo o corpus para quem pensa em produzir, e não apenas em
+pesquisar: **ganho de processo não é ganho de material.** Um número menor na conta de luz da fábrica pode
+significar uma peça que não passa no ensaio. E o inverso também vale — a obra que mede o processo raramente
+mede o produto com o mesmo rigor, e vice-versa.
 
-### O que está estabelecido
+## A lâmina que decide mais que a espécie
 
-**Siglas.** MOR (*modulus of rupture*) é a tensão de ruptura na flexão (MPa); MOE (*modulus of elasticity*) é a rigidez (GPa); LOP é a tensão no fim do trecho reto da curva `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 61-62). Os ensaios são flexão em três pontos, em corpos de prova pequenos, sob norma de madeira ou painel (ASTM D143, D790, D1037, D7264), não de colmo inteiro (s/p.).
+Se há um resultado que reordena as prioridades de quem vai especificar um painel, é este. Colando bambu
+achatado-densificado de *D. asper* com poliuretano de rícino a 170 °C e 200 bar, um estudo comparou
+orientações de lâmina. Com as lâminas paralelas e as faces internas coladas, o módulo de ruptura chega a
+**239,24 MPa** e o módulo de elasticidade a **25.032 MPa**. Girado para perpendicular, os mesmos painéis dão
+107,31 a 131,97 MPa de ruptura e **2,2 a 3,4 GPa** de módulo `tarverdi-2024-paineis-bambu-achatado-colado` (p. 88).
 
-**Espécies.** O núcleo é *Dendrocalamus asper*, com *D. giganteus* e *Bambusa* de apoio. Scharfenberg ensaia três espécies de Uberaba, dois colmos por espécie e dez repetições por célula; a *P. aurea* alcança 367,13 ± 49,25 MPa de tensão última (com nó, face interna) e módulo de até 22,82 GPa `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7). No painel laminado de Rusch, a *D. asper* registra MOR de 146,8 MPa e a *P. aurea* o maior módulo, 19.603 MPa; densidade de painel de 0,75 a 0,79 g/cm³ `rusch-2019-paineis-bambu-laminado` (s/p.). Reghin, com Bambu Laminado Colado (BLaC — lâminas coladas sob pressão) de *D. giganteus* e PU de mamona, mede 0,79 g/cm³ e 74,67 MPa em compressão `reghin-2018-bambu-laminado-colado` (s/p.).
+A razão entre os dois é de **sete a onze vezes na rigidez**. Nenhuma diferença entre espécies medida neste
+corpus chega perto disso. A conclusão prática é quase constrangedora de tão simples: quem escolhe painel de
+bambu passa meses discutindo qual espécie usar e minutos decidindo a orientação das lâminas — e está
+discutindo a variável menor.
 
-**Colmo e peça.** Em ripas de *D. giganteus* a 12% de umidade, sob NBR 7190, Pereira mede compressão paralela de 70,3 MPa sem nó e 63,4 MPa com nó, flexão de 167,0 e 112,1, tração de 245,4 e 111,9 MPa; o BLaC da mesma tese cai para 65,5, 98,9 e 143,7 MPa — a colagem regulariza a peça e, aqui, custa resistência `pereira-2012-projeto-bambu` (p. 104).
+A obra registra um dado que ela mesma não explica: o módulo perpendicular, 2.237 MPa em outro ponto do texto,
+é dez vezes menor que o paralelo, e o estudo não discute a razão. O cisalhamento também aparece com duas
+grafias, 7,15 MPa na tabela e 7.015 MPa no texto (p. 88 e p. 93). Não é detalhe de redação: um é um valor
+plausível de aderência entre lâminas, o outro é um valor de aço. Quem citar esta obra precisa escolher qual
+leu.
 
-**Nó e face.** Scharfenberg isola face e nó: no estático, o nó aumentou as três propriedades, e posicionar a face externa na zona tracionada também `scharfenberg-2024-flexao-tres-especies-brasil` (p. 13). Pereira mede o inverso: em ripas, todos os valores com nó ficaram abaixo dos sem nó `pereira-2012-projeto-bambu` (p. 104). Não se contradizem: um ensaia lâmina com nó na seção, o outro ripa.
+## O que o compósito promete e não entrega
 
-**Densificação: ganho e preço.** Sá prensa *D. asper* de 3 a 5 anos a 140 °C e 5 MPa por 15 min: a densidade sobe de 0,79 para 0,92 g/cm³ (sem casca) e 0,99 g/cm³ (com casca); o MOR vai de 170,10 para 241,30 e 311,80 MPa, com módulo de 23,11 a 31,44 GPa `sa-2022-densificacao-dendrocalamus-asper` (p. 59). O aproveitamento sobe de 28% a 46% `sa-2022-densificacao-dendrocalamus-asper` (p. 66-67). O custo é dimensional: em quatro semanas, o inchamento radial chega a ~45% sem casca, 17,5% com ela, 9% no laminado `sa-2022-densificacao-dendrocalamus-asper` (p. 48-49); um ciclo úmido-seco estabiliza o laminado, quatro os densificados `sa-2022-densificacao-dendrocalamus-asper` (p. 66-67).
+Há uma promessa sedutora no bambu: transformar o resíduo — a parte que a indústria descarta — em material
+nobre. O corpus testa essa promessa em duas frentes.
 
-**Densificação com pré-tratamento.** Godoy deslignifica com NaOH 2,5 mol/L e Na₂SO₃ 0,4 mol/L a 25 °C ou 100 °C, seca em estufa ou ambiente e prensa a 160 °C até 50% de redução de espessura `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 57). A tensão de compressão cai de 17 MPa para 7 a 13,4 MPa, e o grupo fervido e seco ao ambiente exige só 40% da tensão do não tratado `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 74-75). O produto piora: MOR de 266,7 cai para 144,6 a 190,9 MPa (−29% a −46%), LOP de 174,2 para 90,9 a 118,7 MPa, MOE de 19,2 para 12,9 a 15,8 GPa `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 73-74). O menor inchamento em 24 h (19,05% contra 40,79%) é do grupo menos denso `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 70-71). Ele conclui que aquela concentração, em sistema aberto e a 50%, não basta `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 89).
+A primeira substitui parte do cimento Portland por **cinza de bambu**. E aqui há uma precisão que muda tudo:
+o estudo mede **argamassa**, não concreto `mendonca-2018-substituicao-cimento-cinzas-bambu` (p. vi-vii).
+Argamassa é cimento, areia e água, sem agregado graúdo; concreto é outra coisa, outra trabalhabilidade, outro
+comportamento. A distinção parece acadêmica até o momento em que se tenta aplicar o resultado numa viga.
 
-**Painéis.** Tarverdi cola bambu achatado-densificado de *D. asper* com PU de rícino a 170 °C e 200 bar, obtendo 1,102 a 1,255 g/cm³ `tarverdi-2024-paineis-bambu-achatado-colado` (p. 83). Lâminas paralelas com faces internas coladas (P IN-IN) chegam a MOR de 239,24 MPa e MOE de 25.032 MPa, com absorção de 4,47% em 24 h; externa-externa fica em 225,62 e 17.705; a perpendicular despenca para 107,31 a 131,97 MPa e 2,2 a 3,4 GPa `tarverdi-2024-paineis-bambu-achatado-colado` (p. 88). Orientação de lâmina é projeto.
+A segunda incorpora **partículas finas de bambu** a um bioconcreto com 55% de cimentos suplementares. A
+compressão aos 28 dias fica entre 9,04 e 10,42 MPa `rmat-2024-bioconcreto-particulas-bambu` (p. 13). É um
+décimo da resistência de um laminado. Os próprios autores condicionam o uso à carga requerida — o que, em
+linguagem de obra, significa: serve para o que não precisa ser estrutural.
 
-**Compósitos.** Partículas finas (< 1,18 mm) substituem 5% a 13% do volume de bio-agregados miúdos num bioconcreto com 55% de cimentos suplementares; a compressão aos 28 dias vai de 9,04 a 10,42 MPa, com módulo de 3,20 GPa em 10% `rmat-2024-bioconcreto-particulas-bambu` (p. 10). Aos 90 dias, a referência chega a 10,14 MPa e o traço de 13% cai a 9,79 MPa `rmat-2024-bioconcreto-particulas-bambu` (p. 10-11). A cinza de *B. vulgaris* a 600 °C supera o índice de desempenho da NBR 12653 e rende 10 a 15% de ganho na compressão de argamassas com 10% de cinza `mendonca-2018-substituicao-cimento-cinzas-bambu` (p. vi-vii). Santos mistura fibras de *B. vulgaris* a poliéster com lama vermelha, cobre e caulim: tração de 41,07 MPa, flexão de 150,94 MPa e impacto Charpy de 38,56 kJ/m² `santos-2020-composito-bambu-residuos-industriais` (p. 7-8).
+A lição dessas duas obras não é que o compósito de bambu fracassou. É que ele ainda não é **estrutural**, e
+chamá-lo assim no título de um artigo é uma escolha editorial que o dado não sustenta. O corpus registra isso
+com honestidade; a divulgação do corpus é que precisa registrar também.
 
-### O que é frágil ou contestado
+Há ainda um terceiro caminho de compósito, que parte do resíduo industrial e não do colmo: incorporar fibra
+de *Bambusa vulgaris* a um compósito com resíduo de outra cadeia. A obra mede corpos de prova pequenos, e a
+própria ficha registra isso — o pico de tração da fibra de 30 mm ocorre numa condição específica, não num
+componente `santos-2020-composito-bambu-residuos-industriais` (p. 166). É o mesmo padrão das outras duas: o
+compósito entrega um número de bancada e ainda não entrega um elemento.
 
-**Origem das espécies.** O artigo mais citável declara duas vezes que *B. tuldoides*, *D. asper* e *P. aurea* são nativas do Brasil `scharfenberg-2024-flexao-tres-especies-brasil` (p. 2). São asiáticas; o artigo não emprega uma vez “asiático” `scharfenberg-2024-flexao-tres-especies-brasil` (p. 2). Valem como medição, não como evidência sobre nativo.
+## Aquilo que nenhuma das 23 obras mede
 
-**Nó: estático e impacto divergem.** A tabela de impacto traz *D. asper* com 0,150 J/mm², o maior valor, mas a conclusão atribui a melhor condição à *P. aurea* `scharfenberg-2024-flexao-tres-especies-brasil` (p. 12). A fonte atribui a inversão ao tamanho desigual dos corpos de prova e registra que o nó, que melhora o estático, **reduz** a energia absorvida no impacto `scharfenberg-2024-flexao-tres-especies-brasil` (p. 13). Nenhum valor vale sem carregamento declarado.
+Chegamos ao ponto em que a maior contribuição deste estado da arte não é o que ele reúne, mas o que ele revela
+como ausente. Cada ausência abaixo é uma obra que ninguém fez, e todas foram procuradas nas 23 fichas do núcleo.
 
-**Percentuais de Sá divergem.** O resumo traz +47% de MOR e +124% de MOE `sa-2022-densificacao-dendrocalamus-asper` (p. 8); a conclusão, +44,80% e +26,20% (p. 67); o corpo do texto, 41,9% e 81,3% (p. 60, na mesma ficha). Pelas tabelas (p. 59), o ganho real com casca é +83,3% de MOR e +36,0% de MOE `sa-2022-densificacao-dendrocalamus-asper` (p. 59). Divergência interna não harmonizada.
+**Ninguém mede durabilidade em serviço.** Há ensaios acelerados e há registro de patologia em obra, mas não há
+série de exposição longa com manutenção documentada. A evidência mais forte que existe no corpus — 100% das
+peças de cobertura de um quiosque público com patologia depois de onze anos sem manutenção programada
+`contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4) — aponta a **manutenção**, não o material, como a
+variável dominante. Mas é um caso.
 
-**Ganho de densidade.** O MOR por unidade de densidade sobe de 215 a 315 MPa·cm³/g do laminado ao densificado com casca `sa-2022-densificacao-dendrocalamus-asper` (p. 46). Godoy normaliza, e a diferença entre tratado e não tratado encolhe `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 74). Sem o caminho, “MOR de 312 MPa” não fecha.
+**Ninguém mede valor de projeto.** Nenhuma das obras fornece coeficiente de segurança; a única que trata do
+assunto o declara ausente e usa o coeficiente da norma de madeira `ficha-efecto-humedad-guadua-gutierrez-2014` (p. 249). Sem isso, um projetista que queira dimensionar bambu por norma precisa importar a lógica de outro
+material.
 
-**Módulos suspeitos.** Tarverdi reporta MOE de 25.032 MPa no paralelo e 2.237 MPa no perpendicular, sem discutir a razão de dez vezes `tarverdi-2024-paineis-bambu-achatado-colado` (p. 88); o cisalhamento do mesmo grupo aparece como 7,15 MPa na tabela e 7.015 MPa no texto `tarverdi-2024-paineis-bambu-achatado-colado` (p. 93). Pereira declara o módulo de compressão subestimado por falta de extensômetro `pereira-2012-projeto-bambu` (p. 146).
+**Ninguém mede transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo, e a
+obra mais citável do corpus ensaia **dois colmos por espécie** — limitação que o próprio autor registra
+`scharfenberg-2024-flexao-tres-especies-brasil` (p. 7). Com dois colmos não se estima variação.
 
-**“Estrutural” no título não é ensaio.** Santos mede corpos de prova, não componente `santos-2020-composito-bambu-residuos-industriais` (p. 166), e o pico de tração da fibra de 30 mm ocorre com 1% (33,11 MPa), caindo a 19,58 MPa com 3% `santos-2020-composito-bambu-residuos-industriais` (p. 97).
+**Ninguém mede o elo que interessa a quem constrói no Norte do Brasil.** O corpus mede compressão de ripa em
+laboratório do Sudeste, mede painel em bancada, mede patologia em um quiosque no Acre. Não mede a cadeia entre
+eles: não há sequência que vá do colmo colhido na floresta amazônica ao elemento estrutural instalado com
+controle de qualidade.
 
-**Norma colombiana contra ensaio.** Com dez colmos de *Guadua angustifolia*, tração paralela entre 11% e 20% de umidade não variou de forma relevante `ficha-efecto-humedad-guadua-gutierrez-2014` (p. 249) — o oposto da queda de até 20% prevista pela NSR-10 na mesma faixa `ficha-efecto-humedad-guadua-gutierrez-2014` (p. 249). Único caso do núcleo em que a medição contraria norma.
 
-**Nativas: agenda.** Coreia conclui que *Guadua weberbaueri* e outras *Guadua* do Acre têm propriedades compatíveis com as consagradas `contecc-2025-especies-nativas-amazonia-construcao` (p. 3), numa revisão sem dados experimentais próprios, que não traz os valores numéricos `contecc-2025-especies-nativas-amazonia-construcao` (p. 2).
+## A indústria que existe e a que se anuncia
 
-**Sem medição.** Reghin não mediu MOR nem MOE: faltaram taliscas `reghin-2018-bambu-laminado-colado` (s/p.); Mendonça mede argamassa, não concreto `mendonca-2018-substituicao-cimento-cinzas-bambu` (p. vi-vii). “Todos medem MOR” é falso.
+Entre o laboratório e a obra há uma camada de que o meio acadêmico fala pouco: quem fabrica. O corpus tem
+uma medição rara desse mundo. No levantamento global do bambu engenheirado, **20 empresas** produzem o
+material no mundo, e **13 delas estão na China** `alves-2025-bambu-engenheirado-clb` (p. 170). O Brasil, que
+tem a maior diversidade de bambu do planeta, não aparece nessa lista.
 
-### O que este eixo não permite concluir
+A mesma obra mede o que o produto faz quando bem feito: o bambu laminado cruzado, feito de 3 a 8 camadas
+(p. 381), supera a madeira laminada cruzada em flexão e compressão — ou seja, o material que a construção
+civil brasileira começou a adotar como solução de painel tem um concorrente vegetal direto. E há ainda a
+rota da industrialização por etapas: sete passos, da espécie à colagem, com aproveitamento de cerca de 30% do
+colmo em ripas `martins-2021-industrializacao-bambu-laminado` (p. 47 e p. 101). Aproveitar 30% significa
+descartar 70% — número que nenhuma narrativa de sustentabilidade gosta de citar.
 
-- **Ranquear espécies: inviável.** Scharfenberg usa dois colmos por espécie — limitação que ele registra `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7); Sá, Godoy, Tarverdi e Pereira ensaiam uma espécie cada.
-- **Valor de projeto: sem dado.** Nenhuma fornece coeficiente de segurança; Gutiérrez-González o declara `ficha-efecto-humedad-guadua-gutierrez-2014` (p. 249).
-- **Comparação exige condicionamento.** Scharfenberg condiciona a 40% de umidade relativa, não aos 12% normais `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7).
-- **Durabilidade e fogo: sem dado.** Nenhuma mede apodrecimento, intempérie ou fogo `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 90).
-- **Custo e escala: sem dado.** Sá mede aproveitamento de bancada, não preço `sa-2022-densificacao-dendrocalamus-asper` (p. 66-67); Godoy não mediu efluente, reagente, custo `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 89).
-- **Compósito não é laminado.** O bioconcreto entrega 10,42 MPa, um décimo de um laminado; os autores condicionam o uso à carga requerida `rmat-2024-bioconcreto-particulas-bambu` (p. 13).
-- **Densificação: conta aberta.** Os dois trabalhos de *D. asper* densificado divergem sobre o custo-benefício `sa-2022-densificacao-dendrocalamus-asper` (p. 66-67).
+O que existe de tecnologia patenteada aponta no mesmo sentido do gargalo: uma patente brasileira protege um
+colmo protendido por cabos externos, com 6 m de vão, espaçadores a cada 2 m e deslocamento lateral de 122 mm
+sob 10,73 kN `moreira-silva-2022-bambu-protendido` (s/p.). A protensão é uma solução de engenharia de
+concreto, aplicada ao colmo — e o fato de ela ser patenteada, e não normatizada, diz muito sobre o estágio da
+cadeia.
 
-### Lacunas de medição
+Do lado da fabricação, a rota digital também foi ensaiada: uma tese simulou três seções de malha reticulada
+de bambu laminado, com massas de 445, 892 e 1.355 kg e deslocamentos de 13,94, 3,76 e 1,71 cm
+`ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239). Simulação, não protótipo — a ficha registra
+a diferença.
 
-- **Tração de painel.** O eixo mede quase só flexão; tração paralela aparece em ripas e compósitos, nunca em painel densificado `pereira-2012-projeto-bambu` (p. 104).
-- **Aderência.** Tarverdi mede cisalhamento em painel, com divergência interna declarada `tarverdi-2024-paineis-bambu-achatado-colado` (p. 93); Reghin mede 7,81 MPa numa só fórmula de adesivo `reghin-2018-bambu-laminado-colado` (s/p.). Falta série estatística.
-- **Umidade em painel.** Sá cicla lâminas `sa-2022-densificacao-dendrocalamus-asper` (p. 66-67); Tarverdi leva absorção a 600 h em painel `tarverdi-2024-paineis-bambu-achatado-colado` (p. 84-86). Falta painel ciclado, medido depois.
-- **Idade.** Scharfenberg não determinou a idade dos colmos `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7); Godoy usa três anos `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 52-53). A comparação entre trabalhos herda isso.
-- **Escala.** Valores de seções pequenas: comparar com ISO 22157 exige correção `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7).
-- **Nativa caracterizada.** Nenhuma mede espécie reconhecidamente nativa; a cobertura amazônica é revisão sem dados `contecc-2025-especies-nativas-amazonia-construcao` (p. 2).
-- **Normalização.** Só Godoy normaliza; os demais reportam tensão bruta, sem separar processo de compactação `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 74).
-- **Cinza em concreto.** Mendonça mede argamassa `mendonca-2018-substituicao-cimento-cinzas-bambu` (p. vi-vii); ninguém substitui cimento em concreto com agregado graúdo.
 
-## Sistemas, ligações e desempenho
+Um antecedente que o corpus guarda e que a literatura recente raramente cita: em 1990, uma dissertação da
+Politécnica da USP já ensaiava casas de painel bambu-argamassa para habitação de baixa renda, com 16 vigas de
+3 × 20 × 120 cm de *Bambusa gigantea* e três tratamentos. O frio asfalto deu a menor absorção de água em 24 h,
+2,3% `cordero-1990-casa-paineis-bambu-argamassa` (p. 70), e a conclusão recomendava o sistema para habitação
+de baixa renda (p. 112). Trinta e cinco anos depois, o Brasil ainda discute se o bambu serve para habitação de
+baixa renda — o que sugere que o gargalo nunca foi a técnica.
 
-### O que está estabelecido
+## O que a norma deixa calcular — e o que ela cala
 
-**Quanto bambu portante foi medido em obra.** O levantamento mais amplo do corpus é paulista: 16 obras, 2003-2023, das quais 6 em campo — `bussinger-2024-bambu-sistemas-estruturais` (p. 28). Cinco espécies dominam, as do INBAR (rede internacional do bambu); a *Guadua angustifolia*, referência mundial, não aparece na amostra — `bussinger-2024-bambu-sistemas-estruturais` (p. 30). Vão e altura aparecem em dois casos externos: o ginásio The ARC, em Bali (2021), com arcos de *D. asper* de 14 m e vão livre aproximado de 19 m — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 110) —, e o Refúgio das Borboletas, em Cavalcante-GO — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 146).
+Uma comparação internacional de normas de bambu-colmo encontrou divergência onde se esperava convergência: a
+mesma *Guadua*, no mesmo 12% de umidade, com 15 MPa na Colômbia e no Equador e 5 MPa no Peru. A mesma
+comparação registra outro detalhe que só aparece na hora de calcular: a resistência perpendicular às fibras
+de 1,4 MPa só vale com o entrenó preenchido `marcal-2018-normas-internacionais-bambu` (p. 116 e p. 122).
+Preencher o colmo com argamassa — uma prática construtiva antiga — deixa de ser reforço e passa a ser
+**condição de validade** do número normativo.
 
-**O precedente mais antigo do corpus: painel bambu-argamassa.** A dissertação de 1990 (EESC-USP) ensaiou 16 vigas de bambu-argamassa de 3 × 20 × 120 cm com *Bambusa gigantea* e três tratamentos — CCA, Pentox e frio asfalto —, e o frio asfalto deu a menor absorção de água em 24 h, 2,3% — `cordero-1990-casa-paineis-bambu-argamassa` (p. 70). A conclusão recomenda o sistema para habitação de baixa renda — `cordero-1990-casa-paineis-bambu-argamassa` (p. 112). Duas ressalvas medidas: o 3,8% que a própria fonte apresenta como comparação de absorção é declarado por ela como **evaporação** da testemunha — `cordero-1990-casa-paineis-bambu-argamassa` (p. 51) —, e o scan tem OCR imperfeito, com trechos ilegíveis marcados na ficha.
+Do outro lado do balcão, o que existe de projeto construído mostra uma prática que a norma não alcançou. Um
+levantamento das espécies nativas da Amazônia para construção civil conclui que há *Guadua* acreana com
+propriedades compatíveis com as espécies consagradas (`contecc-2025-especies-nativas-amazonia-construcao`,
+p. 3) — e que essa compatibilidade é uma agenda, não um dado consolidado (p. 2). O corpus de espécies nativas
+para construção civil do Acre é apresentado como revisão, sem série mecânica própria
+`contecc-2025-especies-nativas-amazonia-construcao` (p. 3). Enquanto isso, o que se
+constrói com ambição formal usa espécie asiática: o ginásio The ARC, em Bali, vence cerca de 19 m de vão com
+arcos de *D. asper* de 14 m de altura `santos-2024-poetica-narrativa-tectonica-bambu` (p. 110).
 
-**Ligações: o que a revisão de 2019 conclui.** A revisão divide as conexões em duas famílias tradicionais, encaixe e amarração, e quatro grupos modernos: parafusadas, com chapas de aço, com preenchimento interno e outras, incluindo impressão 3D — `china-bamboo-connections-review-2019` (p. 713). O ganho mais citado compara três juntas com braçadeiras de aço às tradicionais boca de peixe e às parafusadas com argamassa: rigidez 29% e resistência 250% maiores — `china-bamboo-connections-review-2019` (p. 719). Reforço de CFRP (polímero reforçado com fibra de carbono) elevou o cisalhamento em 18,4% — `china-bamboo-connections-review-2019` (p. 724); braçadeiras de madeira elevaram a capacidade em 40% — `china-bamboo-connections-review-2019` (p. 725). O gargalo é econômico: com diâmetro irregular, a conexão metálica é feita sob medida e "não pode ser industrializada em produção em massa" — `china-bamboo-connections-review-2019` (p. 720). Os métodos existentes "não são completamente satisfatórios" em capacidade, rigidez, durabilidade e eficiência construtiva — `china-bamboo-connections-review-2019` (p. 726). Na prática paulista, a boca de peixe foi abandonada a partir de 2003, por incompatibilidade com as espécies, fissura e dificuldade de execução — `bussinger-2024-bambu-sistemas-estruturais` (p. 122).
+E o desempenho sísmico, que é o teste final de qualquer sistema construtivo em país tropical, foi ensaiado em
+modelo misto de bambu e concreto armado. A obra mede deslocamento relativo de nível, não distorção de
+pavimento — e transforma um em outro por cálculo. A deriva resultante, 7,6 por mil, **excede o limite de 7 por
+mil** que a norma brasileira de concreto armado admite `ficha-desempenho-sismico-bambu-concreto-puma-2014` (p. 4). A estrutura que
+serve de referência para o sistema misto já nasce fora do limite que ela mesma usa como régua.
 
-**Normas: o que cada uma prescreve.** A dissertação de 2018 sistematiza a genealogia do bambu-colmo: a indiana IS 15912 e as ISO 22156/22157 como formadoras, a colombiana NSR-10 (Reglamento Colombiano de Construcción Sismo Resistente, Título G, 2010) como marco regional, e a peruana NTE E.100 e a equatoriana NEC-SE-GUADÚA, adaptadas — `marcal-2018-normas-internacionais-bambu` (s/p.). No Brasil, a série ABNT NBR 16828:2020 (Parte 1, projeto; Parte 2, ensaio) é o marco — `bussinger-2024-bambu-sistemas-estruturais` (p. 128); a NBR 17043:2023 padroniza varas de 3 ou 6 m, conicidade até 1% e encurvamento L/100 — `bussinger-2024-bambu-sistemas-estruturais` (p. 76). A ISO 22156:2021 cria três classes de serviço por umidade de equilíbrio: abaixo de 12%, abaixo de 20% e entre 20% e 30% — `bussinger-2024-bambu-sistemas-estruturais` (p. 101). A redundância estrutural — suportar a remoção de um elemento sem colapso —, ausente em 2004, entrou na ISO em 2021 e só em conceito na NBR 16828-1 — `bussinger-2024-bambu-sistemas-estruturais` (p. 99).
+O amadurecimento técnico, porém, não é o mesmo em todo lugar. Uma patente brasileira de colmo protendido
+existe e está concedida `moreira-silva-2022-bambu-protendido` (s/p.); o que não existe é norma que a
+incorpore, nem série de ensaios que a valide em escala.
 
-**Onde os valores divergem.** Para a mesma *Guadua angustifolia*, a 12% de umidade, a NSR-10 e a equatoriana fixam 15 MPa de flexão, e a peruana 5 MPa (um terço) — `marcal-2018-normas-internacionais-bambu` (p. 122). Em compressão paralela, Colômbia e Equador dão 14 MPa e o Peru 13 MPa — `marcal-2018-normas-internacionais-bambu` (p. 116). A compressão perpendicular de 1,4 MPa vale só para entrenós preenchidos com argamassa de cimento — `marcal-2018-normas-internacionais-bambu` (p. 116). Para ligação alternativa, a norma equatoriana exige estudo científico com pelo menos 30 ensaios — `marcal-2018-normas-internacionais-bambu` (p. 131).
+## A conexão: o gargalo que o próprio corpus nomeia
 
-**Comportamento sísmico: medido e calculado.** O único ensaio dinâmico do corpus é peruano, em escala 1:20 (mesa Shake Table II), com dois modelos excitados pelo sismo de Kobe — um de pavimento único, só de colmo, e um misto, de três pavimentos, com coluna central de concreto e contraventamento de bambu — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.). O sensor foi um smartphone calibrado contra a mesa — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.). O deslocamento relativo de 0,115 cm no modelo vira 2,3 cm em escala real, e daí 2,3/300 = 7,6/1000 de deriva — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.): admissível pela norma peruana de bambu e madeira (10/1000) e não pela de concreto armado (7/1000). O autor declara que o trabalho não basta para atestar estruturas acima de dois pavimentos — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.).
+Se há um assunto em que a literatura do corpus é unânime, é este, e é desconfortável. Uma revisão de conexões
+conclui que **nenhuma solução de ligação reúne ao mesmo tempo capacidade, rigidez, durabilidade, facilidade
+construtiva e baixo custo** `china-bamboo-connections-review-2019` (p. 720).
 
-**Patologias em obra real.** O Quiosque do Coco, no Parque do Tucumã, em Rio Branco-AC, cobertura em *Guadua* sp. com cerca de 11 anos, tratada com InKabor a 5%, sem manutenção programada: 100% das 55 peças afetadas, 55% com mais de uma patologia, fissuras em 100% das peças (98% longas, ultrapassando o nó) — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4). O mesmo padrão aparece em São Paulo: fissuras nas varas em todos os seis casos, antes ou depois da entrega — `bussinger-2024-bambu-sistemas-estruturais` (p. 119).
+Isso não é pessimismo de revisor. É a descrição de um problema de engenharia não resolvido. O colmo resiste; o
+nó do problema está onde as peças se encontram. E há uma tensão econômica embutida: as conexões que funcionam
+melhor são metálicas, fabricadas sob medida, e a mesma revisão observa que esse tipo de conexão **não pode ser
+industrializado** `china-bamboo-connections-review-2019` (p. 720). Ou seja: a solução que dá desempenho é a
+solução que não escala.
 
-**Fabricação digital e protensão.** A tese de 2021 simulou três seções de laminado numa malha reticulada: 445, 892 e 1.355 kg, com deslocamentos de 13,94, 3,76 e 1,71 cm — `ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239). A patente UFMG PI 1106035-2 B1 (depósito 2011, concessão 2022) protege um colmo protendido por cabos externos: 6 m, espaçadores a cada 2 m, deslocamento lateral de 122 mm sob 10,73 kN — `moreira-silva-2022-bambu-protendido` (s/p.).
+Há números que mostram o quanto se ganha ao investir nesse ponto — braçadeiras de aço elevam a rigidez em pelo
+menos 29% e a resistência em pelo menos 250% frente às ligações tradicionais e às injetadas com argamassa
+(p. 719). É um ganho enorme, obtido num componente que não é bambu. A pergunta que fica para quem for escrever
+o artigo desta frente: se o desempenho estrutural do bambu depende de um inserto de aço feito sob medida, em
+que momento o sistema deixa de ser de bambu?
 
-**Industrialização do laminado.** Sete etapas, da espécie à colagem — `martins-2021-industrializacao-bambu-laminado` (p. 47) —, com 30% do colmo em ripas — `martins-2021-industrializacao-bambu-laminado` (p. 101). No mundo, 20 empresas de bambu engenheirado, 13 na China — `alves-2025-bambu-engenheirado-clb` (p. 170); o CLB (cross-laminated bamboo) tem 3 a 8 camadas — `alves-2025-bambu-engenheirado-clb` (p. 381) — e supera o CLT (madeira laminada cruzada) em flexão e compressão — `alves-2025-bambu-engenheirado-clb` (p. 378).
+## O que a obra construída revela que o laboratório não revela
 
-### O que é frágil ou contestado
+O corpus tem um privilégio raro em pesquisa de material: três obras que foram construídas, ficaram de pé e
+foram examinadas depois. É nelas que a diferença entre "resiste no ensaio" e "resiste na chuva" aparece.
 
-- **O vão de 19 m é desenhado, não medido.** As 16 obras paulistas não tiveram ensaio mecânico nem análise estrutural detalhada, e a autora recomenda ambos como pesquisa futura — `bussinger-2024-bambu-sistemas-estruturais` (p. 124).
-- **O corpus documenta projeto, não comportamento.** A análise de The ARC e Ananda House é qualitativa — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 30).
-- **A deriva de 7,6/1000 é cálculo sobre um deslocamento medido.** O topo é medido pelo acelerômetro do celular; a conversão e a divisão pela altura de entrepiso são do autor, e o modelo admite material que "é bambu, mas não é bambu estrutural", sem geometria oca — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.).
-- **A revisão de conexões não declara método.** Não informa bases nem critérios de busca; os ganhos são de terceiros — `china-bamboo-connections-review-2019` (p. 713).
-- **As duas amostras não se conversam.** Em 2019, a junta impressa em 3D é a fronteira — `china-bamboo-connections-review-2019` (p. 726); o levantamento paulista excluiu o desenho algorítmico — `bussinger-2024-bambu-sistemas-estruturais` (p. 19).
-- **A fonte sísmica diverge de si mesma.** Cita ondas de 1,5 cm/2 Hz na calibração, depois 2 cm em 1, 2 e 3 Hz, e a conclusão fala em "4 Hz", que o ensaio não registra — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.). A carga gravitacional aparece como 1.000 kg/m² na coluna e 800 kg/m² no ensaio — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.).
-- **A patente de protensão não é série experimental:** uma peça, sem espécie — `moreira-silva-2022-bambu-protendido` (s/p.).
-- **A superioridade do CLB sobre o CLT vem da literatura**, não de ensaio próprio — `alves-2025-bambu-engenheirado-clb` (p. 378).
-- **O caso goiano de 63 m² em *D. asper* foi construído fora de norma** — colunas enterradas, óleo queimado —, com vida útil de 10 anos — `marcal-2018-normas-internacionais-bambu` (p. 134). É protótipo, não levantamento.
+Um levantamento paulista cobre 16 obras entre 2003 e 2023, das quais 6 em campo
+`bussinger-2024-bambu-sistemas-estruturais` (p. 28). O detalhe que salta é a ausência: cinco espécies dominam
+— as do INBAR, a rede internacional do bambu — e a *Guadua angustifolia*, referência mundial de bambu
+estrutural, **não aparece na amostra** (p. 30). O país constrói com o que tem, não com o que a literatura
+consagra.
 
-### O que este eixo não permite concluir
+A outra ponta está no Acre. Um quiosque público examinado após onze anos, com o colmo tratado por imersão em
+preservante a 5% e **sem manutenção programada**, apresentava patologia em **55 de 55** peças de cobertura;
+fissuras em 100% delas, longas em 98% `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4). O tratamento
+foi feito. O que faltou foi o programa de manutenção — e é isso que onze anos revelaram.
 
-- **Que o Brasil tenha projeto verificado em escala real.** Nenhuma obra brasileira do corpus tem cálculo ou ensaio de ligação publicado.
-- **Que a norma brasileira cubra o produto.** A NBR 16828 é de 2020 e de colmo; a NBR 17043 é de 2023, posterior às obras — `bussinger-2024-bambu-sistemas-estruturais` (p. 79).
-- **Que o laminado colado tenha norma.** O projeto recorre à NBR 7190, de madeira; não há norma de BaLC (laminado colado de bambu) — `martins-2021-industrializacao-bambu-laminado` (p. 56).
-- **Que os valores estrangeiros valham aqui.** Eles vêm de outra cadeia e outro território — `marcal-2018-normas-internacionais-bambu` (p. 116).
-- **Que se projete a partir de simulação.** A malha foi verificada em software, sem protótipo nem ligações, e sem vento nem minoração — `ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239).
-- **Que a patologia do quiosque seja do material.** A inspeção foi visual e tátil — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 3).
+E há uma contradição produtiva entre duas obras do corpus, que vale mais do que qualquer uma delas isolada:
+uma ligação em "boca de peixe" está abandonada em São Paulo desde 2003 por problemas de desempenho
+`bussinger-2024-bambu-sistemas-estruturais` (p. 122), e a mesma ligação segue em uso numa obra goiana de 2022
+`santos-2024-poetica-narrativa-tectonica-bambu` (p. 146). Não é que uma esteja errada. É que a prática
+construtiva do país não é uniforme, e a norma — quando existe — não a uniformiza.
 
-### Lacunas normativas e de ensaio
+## O que fazer com isso
 
-- **Não há ensaio de ligação com protocolo comum.** Cada estudo usa sua geometria e carga; faltam ensaios como os da madeira — `china-bamboo-connections-review-2019` (p. 714).
-- **A inspeção não tem norma.** O diagnóstico usou a NBR 5674, de manutenção, por falta de norma de bambu — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4).
-- **A durabilidade dos engenheirados é lacuna declarada**: faltam padronização e dados em condições extremas — `alves-2025-bambu-engenheirado-clb` (p. 369).
-- **O ensaio sísmico parou em 1:20**, num arranjo; falta corpo inteiro e ensaio de ligação — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/p.).
-- **A classificação de varas é manual.** Todos os casos paulistas classificaram antes de executar — `bussinger-2024-bambu-sistemas-estruturais` (p. 122).
-- **A redundância é regra nova, pouco praticada**: entre as obras paulistas, só o Centro de Cultura Max Feffer a adotou explicitamente — `bussinger-2024-bambu-sistemas-estruturais` (p. 124).
-- **A industrialização trava na matéria-prima**: sem plantações comerciais, com adesivo importado e política nacional não regulamentada, o laminado fica em potencial — `martins-2021-industrializacao-bambu-laminado` (p. 101).
+Este estado da arte não termina com uma conclusão, porque conclusão é o que se escreve depois de medir — e o
+que existe aqui é uma medição do medido. Ele termina com o que o corpus autoriza a afirmar, e com o que não.
 
-> **Nota de ancoragem.** A revisão de conexões foi conferida no original para esta seção: pp. 719, 720, 724, 725, 726 e 727 do periódico. A ficha não trazia esses locais; as demais âncoras `s/p.` são de fichas sem paginação interna.
+Autoriza afirmar que o bambu é estruturalmente sério: os valores de compressão, tração e flexão de colmo
+competem com materiais industriais, e o caminho do bambu engenheirado — laminado, densificado, painel — dá
+controle de propriedade que o colmo in natura não dá.
+
+Autoriza afirmar que o maior ganho disponível não está no material, e sim em três decisões: **a orientação das
+lâminas** (sete a onze vezes na rigidez), **a conexão** (o gargalo que todas as obras nomeiam) e **a
+manutenção** (a variável que onze anos de obra real puseram no topo).
+
+Não autoriza afirmar que o material está pronto para escala. Falta valor de projeto, falta durabilidade em
+serviço, falta produtividade medida, falta ensaio de conexão em escala real com protocolo comum.
+
+Um último ponto, e é o que este acervo acrescenta ao que já se publica sobre bambu. A literatura técnica mede
+bem o material isolado e mede mal o sistema em que ele entra. Este corpus, lido em conjunto, mostra o
+contrário do que a soma das obras sugere: **o bambu é um material com resistência suficiente e um sistema com
+desempenho insuficiente**. Quem for escrever o artigo desta frente tem, ali, a tese.

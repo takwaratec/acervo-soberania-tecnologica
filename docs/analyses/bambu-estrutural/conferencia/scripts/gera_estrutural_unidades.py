@@ -207,15 +207,14 @@ indice = "".join(f'<a href="#f{f["id"]}"><span class="mono">{f["id"]}</span> {ht
 def bloco_estado():
     if not ESTADO.exists():
         return '<p class="vazio">Estado da arte em produção.</p>'
-    partes = ['<div class="note"><b>Versão 3, sobre as 23.</b> Reescrito depois de isolar o núcleo '
-              'estrutural e de retirar a patente do microrreator, que a própria peça chamava de não '
-              'estrutural. A versão de 42 fichas está retirada e arquivada; o eixo do território dela não é '
-              'reaproveitado aqui porque é ecologia e cadeia, não estrutura.</div>']
-    for nome in ["intro.txt", "eixo-material.txt", "eixo-sistemas.txt"]:
+    partes = ['<div class="note"><b>Versão 4, escrita como texto.</b> Reescrito como leitura corrida, mantendo '
+              'a âncora ficha + página em cada afirmação. As versões anteriores (42 fichas, e a primeira de '
+              '23 em formato de lista) estão retiradas e arquivadas.</div>']
+    for nome in ["estado-da-arte-v4.txt"]:
         p = ESTADO / nome
         if p.exists():
             txt_eixo = p.read_text(encoding="utf-8")
-            if nome != "intro.txt":
+            if not nome.startswith("estado-da-arte"):
                 txt_eixo = re.sub(r"^## ", "# ", txt_eixo, count=1, flags=re.M)
             partes.append(f'<section class="eixo">{md_para_html(txt_eixo)}</section>')
     partes.append('<p class="nota-ancora"><b>Convenção de âncora.</b> Cada afirmação traz a ficha e a página. '
