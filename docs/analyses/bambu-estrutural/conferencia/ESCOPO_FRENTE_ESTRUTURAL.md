@@ -109,7 +109,7 @@ Cada uma dessas obras é boa no que faz. Nenhuma mede **colmo, painel, compósit
 construtivo**. O critério desta vez é o objeto medido, não o material citado: **a obra tem de medir ou
 dimensionar o bambu como elemento construtivo.**
 
-### NÚCLEO — 24 fichas (2.532 páginas, 44 achados, 16 materiais)
+### NÚCLEO — 23 fichas (2.497 páginas, 42 achados, 15 materiais)
 
 ```
 04  Scharfenberg 2024 ... flexão de três espécies
@@ -134,9 +134,13 @@ dimensionar o bambu como elemento construtivo.**
 45  Martins 2021 ........ industrialização do laminado
 46  ContECC 2025 ........ espécies nativas para construção
 47  Pereira 2012 ........ Projeto Bambu
-51  Pandoli 2023 ........ patente de microrreator
 53  Moreira-Silva 2022 .. patente de bambu protendido
 ```
+
+**51 saiu do núcleo em 2026-12-01.** A patente BR 102019003286-3 B1 usa os canais do colmo como
+*microrreator químico* — engenharia de reação, não estrutura — e o próprio texto do estado da arte a
+chamava de "não estrutural" enquanto a contava no núcleo. Era contradição interna da peça, apontada
+em auditoria. A ficha permanece no acervo, fora do núcleo.
 
 ### FORA — 18 fichas, por motivo declarado
 
@@ -151,6 +155,8 @@ dimensionar o bambu como elemento construtivo.**
 22  ACV ....................... ciclo de vida do colmo, não propriedade
 33  review neotropical ........ uso e energia
 42  iniciativas de cadeia ..... política e cadeia, não estrutura
+51  microrreator catalítico ... engenharia de reação, não estrutura
+54  entomologia ............... inseto, não material
 ```
 
 ### O que isso faz com o estado da arte
