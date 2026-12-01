@@ -9,7 +9,7 @@ autores:
   - Dias, Márcio Jorge Ribeiro
   - Ramos, Bernardo Antonio Silva
   - Souza, Fernando da Silva
-  - Fraga, Yuri Soter Bomfim
+  - Fraga, Yuri Sotero Bomfim
 ano: 2025
 instituicao: "CONTECC 2025 (CONFEA) / UFAC e UnB"
 tipo: congresso
@@ -49,7 +49,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 | Campo | Valor |
 |---|---|
 | Título | Bambu: Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil |
-| Autores | Cândido Ricardo Tomazoni Coreia; Márcio Jorge Ribeiro Dias; Bernardo Antonio Silva Ramos; Fernando da Silva Souza; Yuri Soter Bomfim Fraga |
+| Autores | Cândido Ricardo Tomazoni Coreia; Márcio Jorge Ribeiro Dias; Bernardo Antonio Silva Ramos; Fernando da Silva Souza; Yuri Sotero Bomfim Fraga |
 | Ano | 2025 (evento de 09 a 11 de outubro de 2025) |
 | Evento | Congresso Técnico Científico da Engenharia e da Agronomia — CONTECC 2025 (CONFEA) |
 | Instituições | UFAC (Rio Branco-AC) e UnB (Brasília-DF) |

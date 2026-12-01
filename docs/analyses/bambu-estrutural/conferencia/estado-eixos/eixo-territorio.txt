@@ -1,0 +1,117 @@
+<!-- ANEXO RETIRADO — não é estado da arte desta frente.
+
+Este texto foi escrito sobre 42 fichas, antes do corte de escopo que isolou o núcleo estrutural de 24.
+O eixo do material teve 43 de 50 âncoras (86%) vindas de ficha fora do núcleo; o eixo do território,
+68 de 68 (100%). Fica preservado como material lido, para uso na frente de onde cada fonte vem.
+Não citar como estado da arte. Ver conferencia/ESCOPO_FRENTE_ESTRUTURAL.md.
+-->
+
+## O território e a cadeia — onde o bambu estrutural nasce
+
+Antes do colmo em obra, existe um lugar: uma mancha de floresta que floresce, morre e volta em bloco. Este eixo reúne as fontes sobre esse lugar — extensão, ritmo, espécie, viveiro, mercado, praga, serviço ambiental e resíduo.
+
+### O que está estabelecido
+
+**A extensão**
+
+- **As florestas dominadas por bambu do sudoeste amazônico cobrem pelo menos 161.500 km²** — `carvalho-2013-florestas-bambu-sudoeste-amazonico` (p. 1).
+- **Uma segmentação supervisionada de séries Landsat (satélites de observação da Terra, pixel de 30 m) identificou cerca de 118.000 km² com a banda SWIR1 (infravermelho de ondas curtas)** — `van-doninck-2020-ciclos-floracao-landsat` (p. 7).
+- **A literatura regional trabalha com cerca de 160.000 km² de floresta dominada por bambus semi-escandentes na fronteira Brasil–Peru** — `ferreira-kalliola-ruokolainen-2020-bambu-clima-uso-florestal` (p. 1).
+
+**O ciclo e a mortalidade**
+
+- **Cada população passa por floração, frutificação e mortalidade em massa a cada 28 anos aproximadamente** — `fadrique-2021-fenologia-ciclo-florestas-bambu` (p. 2).
+- **O ciclo médio estimado para as populações do sudoeste amazônico é de 27 a 28 anos** — `carvalho-2013-florestas-bambu-sudoeste-amazonico` (p. 9).
+- **Entre 2001 e 2008 foram identificadas 74 populações em floração e mortalidade, em manchas espacialmente exclusivas** — `carvalho-2013-florestas-bambu-sudoeste-amazonico` (p. 8).
+- **A população em floração mede 330 km² em média, e a maior mancha mapeada, 2.570 km²** — `carvalho-2013-florestas-bambu-sudoeste-amazonico` (p. 5).
+- **Após a morte, a nova coorte de plântulas permanece no sub-bosque por 10 a 13 anos antes de dominar o dossel** — `fadrique-2021-fenologia-ciclo-florestas-bambu` (p. 2).
+- **No Acre, a floração foi progressiva em três anos — mais de 10% das touceiras em 2011, cerca de 30% em 2012 e mais de 90% das plantas em 2013 — e apenas 6% das plantas jovens sobreviveu até o terceiro ano** — `miranda-silva-2020-floracao-regeneracao-taboca-gigante` (p. 95–100).
+
+**Bambus nativos e iniciativa produtiva**
+
+- **O Brasil tem 258 espécies nativas de bambu em 35 gêneros, das quais 175 (68%) são endêmicas** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 3).
+- **Dessas, 165 são bambus lenhosos — o grupo com colmo apto a uso construtivo** — `neotropical-bamboo-review-2024` (p. 1021).
+- **No Acre, as florestas de bambu ocupam 62% do território estadual, com 21,8 bilhões de hastes de *Guadua* (800,1 milhões de m³)** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 3-4).
+- **Um levantamento nacional identificou 407 iniciativas ligadas a bambus nativos entre 2014 e 2016** — `lima-2019-bambus-nativos-cadeia-conservacao` (p. 89).
+- **Das 407, 222 foram confirmadas e 189 estão no Brasil, concentradas no Sudeste e no Sul, com destaque para o Acre** — `lima-2019-bambus-nativos-cadeia-conservacao` (p. 90).
+- **Das 98 iniciativas confirmadas do setor produtivo, os benefícios são obtidos de forma informal e descontínua** — `lima-2019-bambus-nativos-cadeia-conservacao` (p. 90).
+
+**Matéria-prima e mercado**
+
+- **A oferta natural de *Guadua* no Acre foi avaliada em 4,4 bilhões de dólares para placas de bambu e 778,5 milhões de dólares para carvão** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 5).
+- **O valor da matéria-prima foi estimado em 33% de 1 dólar por haste comercializada** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 5).
+- **O bambu laminado colado (BaLC) é apontado como o beneficiamento industrial mais adotado, com processo similar ao da madeira laminada colada** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 9).
+
+**Viveiro e propagação**
+
+- **A produção de mudas por sementes é limitada pela floração cíclica, e a divisão de touceiras não atende à demanda crescente** — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 2).
+- **Um protocolo de micropropagação de *Bambusa vulgaris* estabeleceu in vitro 21,9% dos segmentos nodais ao longo de nove coletas** — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 1).
+- **O meio MS sem antibiótico resultou em 80,0% de sobrevivência e 50,0% de enraizamento adventício ex vitro** — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 6).
+- **Após aclimatização, 71,0% das plantas apresentaram raízes e crescimento adequado no minijardim clonal semi-hidropônico** — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 6).
+- **A contaminação fúngica foi o principal fator de mortalidade no estabelecimento in vitro** — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 1).
+- **Marcadores moleculares ISSR revelaram 39 bandas, todas monomórficas, após 16 subcultivos — nenhuma variação somaclonal detectada** — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 5-6).
+
+**Avaliação de ciclo de vida (ACV)**
+
+- **A unidade artesanal de Rio Branco produz cerca de 500 varas tratadas de 6 m por hectare por ano e emprega três trabalhadores** — `ficha-acv-bambu-unesp-araujo2025` (p. 4).
+- **O processo perdeu 25% da matéria-prima encaminhada ao tratamento químico** — `ficha-acv-bambu-unesp-araujo2025` (p. 7).
+- **A toxicidade carcinogênica humana (HCT, categoria de impacto potencial do método ReCiPe) representou cerca de 93% do impacto normalizado total** — `ficha-acv-bambu-unesp-araujo2025` (p. 7).
+- **Resíduos contaminados de aparas e colmos descartados responderam por 91% do impacto modelado** — `ficha-acv-bambu-unesp-araujo2025` (p. 7).
+- **O efluente do tratamento equivaleu a 10% da água utilizada e foi descartado diretamente no solo** — `ficha-acv-bambu-unesp-araujo2025` (p. 8).
+
+**Pragas que ameaçam o colmo em obra**
+
+- **Em 12 meses, 16 armadilhas etanólicas em plantio de *Bambusa* sp. em Alta Floresta (MT) capturaram 2.144 besouros xilófagos de 19 espécies** — `bjb-2023-coleobrocas-bambusa-amazonia-meridional` (p. 1-2).
+- **A espécie mais frequente foi *Xyleborus affinis*, com 1.177 dos 2.144 indivíduos** — `bjb-2023-coleobrocas-bambusa-amazonia-meridional` (p. 3).
+- **O bambu, rico em amido, oferece pouca resistência natural a insetos xilófagos** — `bjb-2023-coleobrocas-bambusa-amazonia-meridional` (p. 2).
+- **O caruncho *Dinoderus minutus* é polífago e prefere espécies de *Bambusa*** — `pena-2013-coleopteros-banisteriopsis` (p. 80).
+
+**Fitorremediação de área contaminada**
+
+- **Em vaso, o bambu-mossô concentrou cobre sobretudo na raiz — 340 mg/kg quando o solo tinha 600 mg/kg de cobre — contra 23 mg/kg nas folhas** — `ficha-chen-2015-cu-moso-fitorremediacao` (p. 3).
+- **O fator de bioacumulação da raiz caiu de 1,41 para 0,54 com o aumento da dose, e a fonte conclui que o bambu-mossô não é hiperacumulador de cobre** — `ficha-chen-2015-cu-moso-fitorremediacao` (p. 5).
+- **Em hidroponia, as raízes concentraram até 4.283 mg/kg de chumbo, com fator de translocação de 0,07 e fator de bioacumulação de 10,97** — `ficha-liu-2015-pb-moso-fitorremediacao` (p. 126).
+
+**Resíduo, energia e outros produtos**
+
+- ***Phyllostachys aurea* rendeu 18,91 MJ/kg in natura e 25,05 MJ/kg no carvão, e o teor médio de carbono fixo do bambu foi de 72,3%, contra 70,4% do eucalipto** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 8).
+- ***Bambusa vulgaris* teve a maior densidade energética em pellets, com 6,46 Gcal/m³** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 9).
+- **A pirólise pode transferir até 50% do carbono do tecido vegetal para o biochar** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 7).
+- **O extrato hidroalcoólico de colmo de *Guadua* aff. *lynnclarkiae* inibiu bactérias entre 1,55 e 6,25 mg/ml, com ação apenas bacteriostática** — `bjb-2023-antimicrobiano-guadua-amazonia` (p. 3).
+- **Um fogão foguete isolado com 30 mm de fibra cerâmica foi simulado em dinâmica dos fluidos computacional (CFD), com a temperatura sob a panela subindo de 374,91 °C para 452,94 °C** — `ficha-rocket-stove-cfd` (p. 12–19).
+
+### O que é frágil ou contestado
+
+- **As três estimativas de área — 161.500, 118.000 e 160.000 km² — vêm de métodos diferentes e não devem ser lidas como comparação direta** — `van-doninck-2020-ciclos-floracao-landsat` (p. 1).
+- **O melhor classificador por satélite teve kappa de 0,7333 e erro de omissão de 27,62%, deixando de identificar cerca de um quarto dos pixels de bambu** — `van-doninck-2020-ciclos-floracao-landsat` (p. 7).
+- **O PDF de referência sobre área imprime "Pixel size is 161 km" para o sensor MODIS, valor incompatível com a resolução real do sensor — erro registrado para não ser herdado como dado** — `carvalho-2013-florestas-bambu-sudoeste-amazonico` (p. 11).
+- **No Acre, o intervalo de 28 a 30 anos entre florações veio de entrevistas com moradores, não de série instrumental, e a espécie é identificada apenas como *Guadua* cf. *superba*** — `miranda-silva-2020-floracao-regeneracao-taboca-gigante` (p. 95–100).
+- **O ciclo de 28 anos é regularidade estatística: o método estima o ano de início da mortalidade, não a data, e não autoriza prever o próximo evento** — `van-doninck-2020-ciclos-floracao-landsat` (p. 7).
+- **A mesma planta é recurso e incômodo: em áreas de colonização agrícola o bambu é tratado como invasor e queimado, reduzindo o estoque que a cadeia estrutural pretende usar** — `bjb-2023-antimicrobiano-guadua-amazonia` (p. 2).
+- **Os 4,4 bilhões de dólares são valuation de oferta natural, não receita realizada; a fonte não traz consumo interno ou exportação** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 5).
+- **A mesma fonte diz que a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu (PNMCB) "aguarda promulgação", o que conflita com a sanção da Lei 12.484 em 2011 na mesma página** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 10).
+- **Quase metade do levantamento nacional era indício e não iniciativa confirmada: 185 dos 407 registros** — `lima-2019-bambus-nativos-cadeia-conservacao` (p. 90).
+- **Os 93% de toxicidade carcinogênica são participação de uma categoria em milipontos entre sete categorias, numa única unidade artesanal — não são risco clínico** — `ficha-acv-bambu-unesp-araujo2025` (p. 7).
+- **A fitorremediação está demonstrada em vaso e hidroponia, com fator de translocação abaixo de 1: a planta retém o metal na raiz — tolerância, não extração para colheita** — `ficha-liu-2015-pb-moso-fitorremediacao` (p. 126).
+- **O levantamento de pragas mede captura de adultos em armadilhas de etanol, não dano no colmo** — `bjb-2023-coleobrocas-bambusa-amazonia-meridional` (p. 2).
+- **O fogão a biomassa é resultado de simulação, sem protótipo comparativo, sem eficiência térmica medida e sem medição de emissões** — `ficha-rocket-stove-cfd` (p. 12–19).
+
+### O que este eixo não permite concluir
+
+- **A área de 161.500 km² descreve extensão de floresta, não estoque colhível: nenhuma fonte deste eixo mede produtividade de colmos por hectare** — `carvalho-2013-florestas-bambu-sudoeste-amazonico` (p. 1).
+- **Os 800,1 milhões de m³ do Acre são ocorrência estimada de *Guadua*, não biomassa disponível com preço, acesso e licença** — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 3-4).
+- **O minijardim clonal demonstra viabilidade técnica de propagação, não custo por muda, prazo comercial ou escala de viveiro** — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 8).
+- **A ACV cobre do plantio ao portão; transporte, uso em obra, durabilidade e fim de vida ficam fora** — `ficha-acv-bambu-unesp-araujo2025` (p. 7).
+- **Não há elo demonstrado entre presença de inseto, perda de seção do colmo e queda de resistência estrutural** — `bjb-2023-coleobrocas-bambusa-amazonia-meridional` (p. 4).
+- **Nada aqui autoriza tratar fitorremediação como prescrição de campo: são ensaios controlados de curta duração** — `ficha-chen-2015-cu-moso-fitorremediacao` (p. 5).
+
+### Lacunas de dado
+
+- **Estoque por hectare:** falta inventário de colmos comerciáveis por hectare e classe de diâmetro nas manchas amazônicas — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 3-4).
+- **Programação do ciclo:** falta série instrumental contínua que substitua a memória local na estimativa do intervalo entre florações — `miranda-silva-2020-floracao-regeneracao-taboca-gigante` (p. 95–100).
+- **Custo da muda:** o protocolo clonal não traz custo, prazo ou capacidade de produção por viveiro — `cerne-2021-minijardim-clonal-bambusa-vulgaris` (p. 8).
+- **Mercado real:** não há série de consumo interno, exportação ou preço transacionado de colmo brasileiro — `louredo-2025-bambu-materia-prima-mercado-brasileiro` (p. 5).
+- **Ensaio de dano:** falta teste que relacione ataque de coleobroca a perda de massa, seção ou módulo de elasticidade — `bjb-2023-coleobrocas-bambusa-amazonia-meridional` (p. 2).
+- **Campo contaminado:** não há ensaio de fitorremediação em solo contaminado real, com balanço de massa por ciclo de corte — `ficha-liu-2015-pb-moso-fitorremediacao` (p. 126).
+- **Resíduo energético:** faltam eficiência de combustão e emissões medidas para resíduo de beneficiamento em equipamentos reais — `ficha-rocket-stove-cfd` (p. 12–19).
+- **Cobertura do monitoramento:** a validação por satélite foi feita no sudoeste amazônico e a transferência exige calibração local — `van-doninck-2020-ciclos-floracao-landsat` (p. 7).

@@ -1,0 +1,3735 @@
+[
+ {
+  "id": "01",
+  "ficha": "santos-2023-polpa-celulosica-bambu.md",
+  "identificacao": {
+   "titulo": "Caracterização tecnológica de espécies de bambu visando a produção de polpa celulósica",
+   "ano": "2023",
+   "autores": [
+    "Santos, Andreza Rafaella Carneiro da Silva dos"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "DOI 10.11606/D.11.2023.tde-17052023-142312",
+   "fonte_primaria": "PDF integral conferido (81 páginas)",
+   "doi": "10.11606/D.11.2023.tde-17052023-142312"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "3a87aaee388cb5b45cc9060bc608bbd1a8139a6b44d5a6009055b664afec77ae",
+   "bytes": 2638740,
+   "paginas": 81,
+   "palavras": 23692,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "creator": "Microsoft® Word 2016",
+    "producer": "Microsoft® Word 2016",
+    "creationDate": "D:20230115114349-03'00'",
+    "modDate": "D:20230517115816-03'00'",
+    "encryption": "Standard V2 R3 128-bit RC4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "801b86cc6d473cf687d654f3d1e1b5db6fae617dcd16134cbe64dc57976442bd",
+   "bytes": 20685
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 20,
+   "algarismos_citados": 471,
+   "formulas_e_unidades_compostas": 6,
+   "tabelas": 12,
+   "secoes": 10,
+   "remissoes_a_pagina": 17,
+   "especies_mencionadas": [
+    "Bambusa vulgaris",
+    "Material vegetal"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 15,
+    "linha_da_ficha": 62,
+    "afirmacao_da_ficha": "- **1. Introdução** (p. 13 do PDF): contexto da indústria brasileira de polpa e justificativa do bambu como fibra não-madeira.",
+    "o_que_a_fonte_diz": "13 \n1. INTRODUÇÃO",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 44,
+    "linha_da_ficha": 162,
+    "afirmacao_da_ficha": "(kraft, oito cargas de álcali ativo, quatro espécies — Tabela 9, p. 42)",
+    "o_que_a_fonte_diz": "Tabela 9. Médias aritméticas referentes aos parâmetros analisados dos cozimentos de caracterização frente a 8 cargas alcalinas",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 56,
+    "linha_da_ficha": 134,
+    "afirmacao_da_ficha": "- pH: 10,0 (BT, 13%) a 14,7 (BO/BN, 25%); cozimentos a 11 e 13% não indicados (pH 10–11; reprecipitação de lignina para pH < 11,5 segundo Silva Júnior, 1997).",
+    "o_que_a_fonte_diz": "BT \n10,0 ±0,2 \n11,1 ±0,1 \n11,6 ±0,2 \n12,2 ±0,1 \n13,1 ±0,3 \n13,6 ±0,2 \n13,9 ±0,3 \n14,1 ±0,3",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 58,
+    "linha_da_ficha": 133,
+    "afirmacao_da_ficha": "- Álcali ativo residual: 0 g/L na carga de 11% (totalmente consumido em todas as espécies); < 5 g/L em 13% (risco de reprecipitação de lignina); 15–21% dentro da faixa recomendada de 5–12 g/L (Grace et al., 1989); 23–25% acima da faixa.",
+    "o_que_a_fonte_diz": "As cargas de 15%, 17%, 19% e 21% apresentaram álcali ativo residual dentro da faixa referida pelo autor, com álcali ativo até 12 g.L-1",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "ficha": "ficha-heat-treatment-pdms-bamboo.md",
+  "identificacao": {
+   "titulo": "Evaluating the comprehensive influences of heat treatment and polydimethylsiloxane on integrated performance of bamboo timber",
+   "ano": "2020",
+   "autores": [
+    "Ying Zhang",
+    "Xin Zhang",
+    "Youming Yu",
+    "Wenbo Che",
+    "Xiaochun Zhang",
+    "Junfeng Hou"
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "homologado-documentalmente",
+   "identificador": "https://doi.org/10.1039/d0ra08713k",
+   "fonte_primaria": "PDF integral paginado conferido (p. 43438-43446)",
+   "doi": "10.1039/d0ra08713k"
+  },
+  "original": {
+   "arquivo": "artigo_paginado.pdf",
+   "sha256": "25502e660897334f7475099aeecf0e30cc69ebd91c1e1d40a43b5957860ce777",
+   "bytes": 943056,
+   "paginas": 9,
+   "palavras": 6529,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "title": "Evaluating the comprehensive influences of heat treatment and polydimethylsiloxane on integrated performance of bamboo timber",
+    "author": "Ying Zhang",
+    "subject": "RSC Advances (2020), 10, 43438-43446, doi:10.1039/D0RA08713K",
+    "creator": "Aspose Ltd.",
+    "producer": "Aspose.PDF for .NET 20.8",
+    "creationDate": "D:20201130195133+05'30'",
+    "modDate": "D:20220502044711+00'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "b6d88508e41bf0b0eab7b04d754e72cf02718a99b28628755f1ec8e6657fea5a",
+   "bytes": 14708
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 23,
+   "algarismos_citados": 416,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 78,
+   "secoes": 11,
+   "remissoes_a_pagina": 29,
+   "especies_mencionadas": [
+    "Fonte analisada",
+    "Phyllostachys heterocycla"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 4,
+    "linha_da_ficha": 140,
+    "afirmacao_da_ficha": "Na\nUR de 85% (p. 43441) e direção tangencial, o controle incha 2,72% e o tratamento a 210 °C incha 0,97% — redução de mais\nde dois terços.",
+    "o_que_a_fonte_diz": "The control\n0.94 ± 0.13\n1.40 ± 0.21\n0.32 ± 0.04\n1.32 ± 0.15\n1.46 ± 0.25\n0.33 ± 0.05\n2.72 ± 0.35\n2.49 ± 0.42\n0.40 ± 0.04",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "ficha": "adier-2023-propriedades-tratamento-bambu.md",
+  "identificacao": {
+   "titulo": "'Ficha Científica: Propriedades Mecânicas, Métodos de Tratamento e Normatização do Bambu na Construção Sustentável'",
+   "ano": "2023",
+   "autores": [
+    "Adier, Maria Fe V.",
+    "Sevilla, Maria Emilia P.",
+    "Valerio, Daniel Nichol R.",
+    "Ongpeng, Jason Maximino C."
+   ],
+   "veiculo": "Buildings",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido (original.pdf, 9,7 MB, SHA-256 eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127; MDPI open access — https://doi.org/10.3390/buildings13102449; acesso 2026-07-16)",
+   "doi": "10.3390/buildings13102449"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127",
+   "bytes": 9738973,
+   "paginas": 38,
+   "palavras": 18638,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "title": "Bamboo as Sustainable Building Materials: A Systematic Review of Properties, Treatment Methods, and Standards",
+    "author": "Maria Fe V. Adier, Maria Emilia P. Sevilla, Daniel Nichol R. Valerio and Jason Maximino C. Ongpeng",
+    "subject": "Bamboo is the building material of the past and future. It offers numerous properties that make it versatile for various applications, including construction. Its impressive strength-to-weight ratio enables it to bear substantial loads and stresses, while its good elasticity allows efficient energy absorption. However, its mechanical properties can vary based on factors such as species, age, locations, methods, and treatment. Treating bamboo is essential to enhance its properties and durability. The literature provides various natural and chemical treatments that enhance some of the properties but also reported drawbacks regarding higher temperature, content, and duration. This paper reviewed 57 articles from the Scopus database, specifically focusing on article–document-type publications from the years 2003 to 2023. Additional references were also incorporated to address concerns in properties, treatment, and standards to provide systematic understanding. With extensive assessment of the articles, the following gaps and concerns were observed, and recommendations for further study and assessment were made: the bamboo’s properties, the development of centralized guidelines and procedures for the preparation and processing; the exploration of alternative materials to reinforce bamboo without compromising its ductility; and the development of joint connections, and testing of mechanical properties considering seismic, wind and vibration. For treatment methods, the standardization of procedures using natural, chemical, or a combination. Lastly, for bamboo codes and standards, the assessment of existing codes and standards for testing the mechanical properties of bamboo, highlighting the potential limitations and areas, uniformity, and differences with all existing similar standards. By filling these gaps, it can support the reliability and robustness of bamboo as a sustainable material, fostering its promotion and adoption in the construction industry.",
+    "keywords": "bamboo; bamboo culms; building materials; construction",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20230926165514+02'00'",
+    "modDate": "D:20230926173243+02'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "2e0ff050eb04aeca0eeca6111034d583276c00e3df422f83821d65555103ed4a",
+   "bytes": 12734
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 26,
+   "algarismos_citados": 328,
+   "formulas_e_unidades_compostas": 2,
+   "tabelas": 34,
+   "secoes": 11,
+   "remissoes_a_pagina": 43,
+   "especies_mencionadas": [
+    "Bambusa tulda",
+    "Bambusa vulgaris",
+    "Dendrocalamus asper",
+    "Guadua angustifolia",
+    "Phyllostachys edulis"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 24,
+    "linha_da_ficha": 107,
+    "afirmacao_da_ficha": "**Tabela 6.2 — transcrição integral, sem atribuição de coluna (29 referências)**",
+    "o_que_a_fonte_diz": "Table 6. Summary of ﬁndings on mechanical properties of bamboo. [linhas: [11] [74] [75] [76] [45] [49] [8] [53] [15] [61] [62] [63] [78] [24] [22] [51] [23] [56] [5] [27] [79] [80] [58] [81] [84] [59] [13] [1] [16] [12] [10] [60] [47] [14] [64] [65] [44] [82] [83]]",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 24,
+    "linha_da_ficha": 132,
+    "afirmacao_da_ficha": "| [23] | 104.71–115.7 ∥ · 49.33–77.0 ⊥ · 111–144.75 ∥, 4.18–6.70 ⊥ · 131–166.5 ∥ · 11.89–17 | p. 24 |",
+    "o_que_a_fonte_diz": "131–83-166.5 ∥",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 28,
+    "linha_da_ficha": 195,
+    "afirmacao_da_ficha": "Resistência mecânica não mede resistência biológica: nenhum ensaio de campo ou de apodrecimento está nesta fonte.",
+    "o_que_a_fonte_diz": "CuN-treated round bamboo showed notable improvements in decay and mold resistance.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "AUSENTE_NA_FONTE",
+    "pagina_da_fonte": 34,
+    "linha_da_ficha": 160,
+    "afirmacao_da_ficha": "Demonstra a viabilidade técnica do bambu roliço como substituto do aço em elementos tracionados e da alvenaria em elementos de vedação, desde que atendidos os critérios de durabilidade e conexões flexíveis.",
+    "o_que_a_fonte_diz": "Most of the physical and mechanical properties of bamboo surpasses all other types of wood and are comparable to steel with respect to tensile strength.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "ficha": "scharfenberg-2024-flexao-tres-especies-brasil.md",
+  "identificacao": {
+   "titulo": "The Flexural Strength of Three Bamboo Species from Brazil: A Comparative Study of Internal and External Lamina Surfaces Using Static and Dynamic Bending Properties",
+   "ano": "2024",
+   "autores": "Hugo Rocha Scharfenberg; Ana Carolina Borella Marfil Anhê; Victor Almeida De Araujo; Maristela Gava; Fernando Júnior Resende Mascarenhas; Elen Aparecida Martines Morales; André Luis Christoforo; Marcos Massao Shimano; Juliana Cortez-Barbosa",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "10.3390/f15040580",
+   "fonte_primaria": "PDF integral conferido, 15 páginas, SHA-256 de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5"
+  },
+  "original": {
+   "arquivo": "scharfenberg-2024-flexao-tres-especies.pdf",
+   "sha256": "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5",
+   "bytes": 3398702,
+   "paginas": 15,
+   "palavras": 6642,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "title": "The Flexural Strength of Three Bamboo Species from Brazil: A Comparative Study of Internal and External Lamina Surfaces Using Static and Dynamic Bending Properties",
+    "author": "Hugo Rocha Scharfenberg, Ana Carolina Borella Marfil Anhê, Victor Almeida De Araujo, Maristela Gava, Fernando Júnior Resende Mascarenhas, Elen Aparecida Martines Morales, André Luis Christoforo, Marcos Massao Shimano and Juliana Cortez-Barbosa",
+    "subject": "Bamboo is already a convenient construction resource, as it offers an efficient structural performance. As this plant has native varieties adapted to different climates and soils of Brazil, bamboo silviculture can be intensified to supply the national industry. Three bamboo species from Brazil (Dendrocalamus asper, Bambusa tuldoides, and Phyllostachys aurea) were analyzed for the flexural load capacity applied on the internal and external surfaces. Specimens were prepared without knots and with knots centered at the middle of each sample. In total, 240 samples were tested in terms of static bending and dynamic bending (impact). The results showed a higher flexural elasticity and a higher proportional limit strength of knotted P. aurea. The presence of knots provided higher values of ultimate strength in P. aurea, even reducing the bamboo flexibility. Also, P. aurea exhibited the best characteristic of flexural dynamic energy absorption among the three bamboo species under evaluation.",
+    "keywords": "Brazilian bamboo; inner skin; external surface; mechanical resistance; flexion; impact",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.25",
+    "creationDate": "D:20240322134707+02'00'",
+    "modDate": "D:20240322125048+01'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "ce0ef6465e401c48b2078b1c47bd7b4015bded6be0f7631d71458259129e9183",
+   "bytes": 14794
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 31,
+   "algarismos_citados": 174,
+   "formulas_e_unidades_compostas": 6,
+   "tabelas": 48,
+   "secoes": 8,
+   "remissoes_a_pagina": 9,
+   "especies_mencionadas": [
+    "Bambusa tuldoides",
+    "Dendrocalamus asper",
+    "Fonte analisada",
+    "Phyllostachys aurea"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 13,
+    "linha_da_ficha": 114,
+    "afirmacao_da_ficha": "- No impacto, *D. asper* foi superior, e a presença de nó **reduziu** a energia absorvida (comportamento oposto ao do ensaio estático).",
+    "o_que_a_fonte_diz": "In the impact test, P. aurea with the external surface in the tensile region and without the presence of knots was the best configuration in relation to the other eleven conditions.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 2,
+    "linha_da_ficha": 132,
+    "afirmacao_da_ficha": "\"Native to Brazil, these species were selected due to local availability and construction applicability in structural pa[nel production]\"",
+    "o_que_a_fonte_diz": "Native to Brazil, these species were selected due to local availability and construction applicability in structural parts for housing, as confirmed by Souza [26].",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 6,
+    "linha_da_ficha": 49,
+    "afirmacao_da_ficha": "Doze configurações experimentais por espécie, quatro por tipo de ensaio.",
+    "o_que_a_fonte_diz": "Twelve different experimental conditions were studied in static bending and impact tests, based on a combination of factors, namely species (B. tuldoides, D. aspen, and P. aurea), the presence of knots (knot and knotless), and the position of the external surface in relation to the loading",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "ficha": "rmat-2024-bioconcreto-particulas-bambu.md",
+  "identificacao": {
+   "titulo": "Análise das propriedades físico-mecânicas de bioconcretos de bambu produzidos com partículas finas em substituição parcial aos bio-agregados",
+   "ano": "2024",
+   "autores": [
+    "Gangorra, Ludmilla Cardoso de Carvalho",
+    "Gomes, Bruno Menezes da Cunha",
+    "Hasparyk, Nicole Pagan",
+    "Toledo Filho, Romildo Dias"
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1590/1517-7076-RMAT-2024-0364",
+   "fonte_primaria": "PDF integral conferido (17 páginas)",
+   "doi": "10.1590/1517-7076-RMAT-2024-0364"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "4941e9c79b2ec99cdc5763c56fa6bf2a27536595cd16951d31cf0be6ecb7aa3b",
+   "bytes": 7443160,
+   "paginas": 17,
+   "palavras": 10147,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "creator": "Adobe InDesign 16.0 (Windows)",
+    "producer": "Adobe PDF Library 15.0",
+    "creationDate": "D:20241109172920+05'30'",
+    "modDate": "D:20241109173028+05'30'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "8a0a007b6f3c3257e2808eea4fcb6f99dc9c4fe6432424972d6e39e08fffd0d5",
+   "bytes": 18668
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 54,
+   "algarismos_citados": 479,
+   "formulas_e_unidades_compostas": 5,
+   "tabelas": 17,
+   "secoes": 10,
+   "remissoes_a_pagina": 32,
+   "especies_mencionadas": [
+    "Bambusa chungii",
+    "Dendrocalamus asper",
+    "Guadua chacoensis",
+    "Phyllostachys aurea",
+    "Phyllostachys pubescens"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "AUSENTE_NA_FONTE",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": 130,
+    "afirmacao_da_ficha": "DOI, ISSN e licença CC BY conferidos no próprio PDF.",
+    "o_que_a_fonte_diz": "REVISTAMATĒRIA / ISSN 1517-7076 articles e20240364, 2024 / V.29 N.4",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "ficha": "cerne-2021-minijardim-clonal-bambusa-vulgaris.md",
+  "identificacao": {
+   "titulo": "Clonal micro-garden formation of Bambusa vulgaris: effect of seasonality, culture environment, antibiotic and plant growth regulator on in vitro culture",
+   "ano": "2021",
+   "autores": [
+    "Teixeira, G. C.",
+    "Gonçalves, D. S.",
+    "Modesto, A. C. B.",
+    "Souza, D. M. S. C.",
+    "Carvalho, D.",
+    "Magalhães, T. A.",
+    "Oliveira, L. S.",
+    "Teixeira, G. L.",
+    "Brondani, G. E."
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "e-102979 (CERNE, v. 27, 2021)",
+   "fonte_primaria": "PDF integral conferido (10 páginas)",
+   "doi": "10.1590/01047760202127012979"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "20638f9029eada0e8f650eb972311d5dbdde3160e32219a629f0f888cbc8cbde",
+   "bytes": 1804897,
+   "paginas": 10,
+   "palavras": 7803,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "creator": "Adobe InDesign 15.1 (Windows)",
+    "producer": "Adobe PDF Library 15.0",
+    "creationDate": "D:20220228224347-03'00'",
+    "modDate": "D:20220228224350-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "f180a4b376ebcde7c0bdb910e50a55c1f2a713d0975fd351057b54826b3f6f1f",
+   "bytes": 19617
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 20,
+   "algarismos_citados": 339,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 13,
+   "secoes": 10,
+   "remissoes_a_pagina": 20,
+   "especies_mencionadas": [
+    "Bambusa vulgaris",
+    "Drepanostachyum luodianense",
+    "Guadua angustifolia"
+   ]
+  },
+  "veredito": "FIEL",
+  "achados": []
+ },
+ {
+  "id": "07",
+  "ficha": "godoy-junior-2024-pretratamento-alcalino-densificacao.md",
+  "identificacao": {
+   "titulo": "Effects of alkali pretreatment and drying methods on densification process of bamboo",
+   "ano": "2024",
+   "autores": [
+    "Godoy Júnior, André Luiz Pereira de"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "DOI 10.11606/D.74.2024.tde-29072024-092748",
+   "fonte_primaria": "PDF integral conferido (106 páginas)",
+   "doi": "10.11606/D.74.2024.tde-29072024-092748"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "4be269ac7976acafdf9cfe286f570de5db2e5a2c009c0597fb9f1d6c5dfa234f",
+   "bytes": 2255086,
+   "paginas": 106,
+   "palavras": 25686,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "producer": "Microsoft® Word 2019",
+    "creationDate": "D:20240729091253-03'00'",
+    "modDate": "D:20240729091309-03'00'",
+    "encryption": "Standard V2 R3 128-bit RC4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "d5772dc7fbdc9f3e15111380af376640fe2985807c2373cb5935717230a5a94f",
+   "bytes": 34250
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 31,
+   "algarismos_citados": 818,
+   "formulas_e_unidades_compostas": 9,
+   "tabelas": 39,
+   "secoes": 10,
+   "remissoes_a_pagina": 105,
+   "especies_mencionadas": [
+    "Dendrocalamus asper",
+    "Mecanismo proposto",
+    "Objetivo geral",
+    "Phyllostachys bambusoides"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "INVERSAO",
+    "pagina_da_fonte": 60,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Quantifica o benefício energético (até 60% de redução da tensão de compressão)'",
+    "o_que_a_fonte_diz": "'average compression stresses of 17 MPa for the reference... and 6.95 MPa for the boiled alkali solution treated samples'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "ficha": "sa-2022-densificacao-dendrocalamus-asper.md",
+  "identificacao": {
+   "titulo": "Caracterização das propriedades tecnológicas dos elementos de bambu densificado",
+   "ano": "2022",
+   "autores": [
+    "Sá, Adriana Dominique da Costa Rocha de"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "DOI 10.11606/D.74.2022.tde-27012023-145720",
+   "fonte_primaria": "PDF integral conferido (72 páginas)",
+   "doi": "10.11606/D.74.2022.tde-27012023-145720"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7",
+   "bytes": 2349479,
+   "paginas": 72,
+   "palavras": 15489,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "producer": "iLovePDF",
+    "creationDate": "D:20230127135322-03'00'",
+    "modDate": "D:20230127135334-03'00'",
+    "encryption": "Standard V2 R3 128-bit RC4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "8544a533b0003bdd70edf90cd0989f4b9497a820689041ad374e82fd7136a357",
+   "bytes": 17236
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 12,
+   "algarismos_citados": 328,
+   "formulas_e_unidades_compostas": 7,
+   "tabelas": 11,
+   "secoes": 10,
+   "remissoes_a_pagina": 43,
+   "especies_mencionadas": [
+    "Dendrocalamus asper",
+    "Dinoderus minutus"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "MENOR (referência de tabela deslocada)",
+    "pagina_da_fonte": 55,
+    "linha_da_ficha": 118,
+    "afirmacao_da_ficha": "Após um ciclo úmido-seco, a rugosidade da superfície interna do DC saltou de 1,69 para 6,96 µm (perpendicular às fibras) — maior variação observada (Tabela 5.4, p.56).",
+    "o_que_a_fonte_diz": "Tabela 5.3. Valores de rugosidade média superficial (Ra) das superfícies delineadas dos corpos de prova dos elementos de bambu ND, DS e DC ... (DC) superfície mais interna antes 1,69 ... depois 6,96",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "ficha": "costa-2015-tratamento-termico-dendrocalamus.md",
+  "identificacao": {
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "ausente-na-fonte",
+   "fonte_primaria": "trabalho de conclusão de curso integral conferido, 37 páginas"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "c8e4519e1838066f06f45a2081bbec27909e7847c7fd37451ab903a2c3c53f2a",
+   "bytes": 1302062,
+   "paginas": 37,
+   "palavras": 7076,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "creator": "Microsoft® Word 2013",
+    "producer": "Microsoft® Word 2013",
+    "creationDate": "D:20151215205922+01'00'",
+    "modDate": "D:20151215205922+01'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "463a5bbbb629a5b7082e311994cfaf5640230d069bcd7287513f75cd78ca8b95",
+   "bytes": 10450
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 28,
+   "algarismos_citados": 196,
+   "formulas_e_unidades_compostas": 4,
+   "tabelas": 44,
+   "secoes": 9,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": [
+    "Bambusa tuldoides",
+    "Dendrocalamus asper",
+    "Dendrocalamus giganteus"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "UNIDADE",
+    "pagina_da_fonte": 26,
+    "linha_da_ficha": 189,
+    "afirmacao_da_ficha": "O MOEd mostrou baixa correlação com o MOE estático, especialmente para o BLC (R² = 5,7%), sugerindo que o Stress Wave Timer não foi um bom preditor para este material.",
+    "o_que_a_fonte_diz": "para as taliscas o R deu uma confiabilidade de 55%, enquanto que para o BLC, a confiabilidade se mostrou muito baixa, sendo de 5,7%.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "ficha": "oliveira-2025-tratamentos-termicos-durabilidade.md",
+  "identificacao": {
+   "titulo": "Influência de tratamentos térmicos na durabilidade e propriedades mecânicas do bambu",
+   "ano": "2025",
+   "autores": [
+    "Oliveira, B. H. de",
+    "Alves, M. M.",
+    "Almeida, R. de A.",
+    "Nahime, B. de O.",
+    "Silva, M. V. de O."
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "e135949 (Ambiente Construído, v. 25, jan./dez. 2025)",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1590/s1678-86212025000100797 (DOI impresso na p. 1 do PDF; os metadados da operação registravam null — ver nota na seção 7)"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "fcf4d56db8d74da25d5010ab9adcaa0831caf0e853ef47f4d394d5b97814e8c5",
+   "bytes": 959437,
+   "paginas": 13,
+   "palavras": 5895,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "author": "Isabel Luclktenberg",
+    "creator": "Microsoft® Word für Microsoft 365",
+    "producer": "Microsoft® Word für Microsoft 365",
+    "creationDate": "D:20241119171202-03'00'",
+    "modDate": "D:20241119171202-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "23857b67d2cfbfd73d52f7cb07ee6bf884dd28e0b7a141a1762594eb34a249a9",
+   "bytes": 17123
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 22,
+   "algarismos_citados": 371,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 23,
+   "secoes": 10,
+   "remissoes_a_pagina": 18,
+   "especies_mencionadas": [
+    "Bambusa vulgaris",
+    "Dendrocalamus asper",
+    "Dendrocalamus strictus",
+    "Dinoderus minutus",
+    "Material vegetal"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 8,
+    "linha_da_ficha": 120,
+    "afirmacao_da_ficha": "A testemunha J aparece sem valores declarados na tabela.",
+    "o_que_a_fonte_diz": "J \nx \nx \n17,83 \nx \nx",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "11",
+  "ficha": "ficha-chen-2015-cu-moso-fitorremediacao.md",
+  "identificacao": {
+   "titulo": "Copper induced oxidative stresses, antioxidant responses and phytoremediation potential of Moso bamboo (Phyllostachys pubescens)",
+   "ano": "2015",
+   "autores": "Junren Chen; Mohammad Shafi; Song Li; Ying Wang; Jiasen Wu; Zhengqian Ye; Danli Peng; Wenbo Yan; Dan Liu",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido (PMC4559668 + Nature)",
+   "doi": "10.1038/srep13554"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "7fb48631cee95391acc31f2b0f2c6673cbf2a33b4ea3901c3b2a1ff4f44e0d1a",
+   "bytes": 1349915,
+   "paginas": 9,
+   "palavras": 7115,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "title": "Copper induced oxidative stresses, antioxidant responses and phytoremediation potential of Moso bamboo (Phyllostachys pubescens)",
+    "author": "Junren Chen",
+    "subject": "srep ,  (2015). doi:10.1038/srep13554",
+    "producer": "Acrobat Distiller 11.0.9(Windows)",
+    "creationDate": "D:20150824223603+05'30'",
+    "modDate": "D:20170226155342+05'30'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "f03094bc1bf9b729e84990d3933d412a1154e1a14919e6370f1a34b8dac41dd5",
+   "bytes": 9100
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 18,
+   "algarismos_citados": 240,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 37,
+   "secoes": 9,
+   "remissoes_a_pagina": 28,
+   "especies_mencionadas": [
+    "Phyllostachys edulis",
+    "Phyllostachys pubescens"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": 68,
+    "afirmacao_da_ficha": "### Tabela 2 — biomassa e clorofila sob estresse de Cu em vaso, 2 meses (p. 3)",
+    "o_que_a_fonte_diz": "Table 2.  Biomass and chlorophyll of Moso bamboo as affected by copper stress in pots for two months. | Table 3.  Copper concentrations in roots, stems, leaves, bioaccumulation factor (BAF) and translocation factor (TF) of copper uptake in Moso bamboo for 2 months in pots.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": 89,
+    "afirmacao_da_ficha": "A Tabela 4 (hidroponia) reporta apenas atividade enzimática (SOD/POD/MDA) e prolina — **não há BAF/TF de hidroponia neste artigo**.",
+    "o_que_a_fonte_diz": "Table 4.  Activity of SOD, POD, MDA contents and proline of Moso bamboo for 15 days copper stress in hydroponics. ... Cu conc. (μM) | Roots (mg kg−1) | Stem (mg kg−1) | Leaves (mg kg−1) ... 100 | 417 ± 57a | 45 ± 10a | 24 ± 5a",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "12",
+  "ficha": "santos-2020-composito-bambu-residuos-industriais.md",
+  "identificacao": {
+   "titulo": "Caracterização de material compósito incorporado com fibras de bambu (Bambusa vulgaris) e resíduos sólidos industriais para utilização como componente estrutural para a construção civil",
+   "ano": "2020",
+   "autores": [
+    "Santos, Alessandro José Gomes dos"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://repositorio.ufpa.br/items/3f1e09be-8775-4e93-8a36-a2b52502be4e",
+   "fonte_primaria": "PDF integral conferido (178 páginas)",
+   "doi": "não declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "b5481780d7bb77652a9a98aa1fba47282105864c086d3953972e63d492dd9665",
+   "bytes": 3881142,
+   "paginas": 178,
+   "palavras": 38845,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "author": "Alessandro Gomes",
+    "creator": "Microsoft® Word 2013",
+    "producer": "Microsoft® Word 2013",
+    "creationDate": "D:20210420141021-03'00'",
+    "modDate": "D:20210526100027-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "5b06a0b8a51e19362be56e6964e3f63b2d70730dfad36c00b13c641d1be4b723",
+   "bytes": 18054
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 44,
+   "algarismos_citados": 349,
+   "formulas_e_unidades_compostas": 8,
+   "tabelas": 19,
+   "secoes": 10,
+   "remissoes_a_pagina": 44,
+   "especies_mencionadas": [
+    "Bambusa vulgaris",
+    "Dendrocalamus asper"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 97,
+    "linha_da_ficha": 98,
+    "afirmacao_da_ficha": "melhores resultados com fibras de 33,05 MPa (3% de fibras de bambu tratadas, 15 mm) e 33,11 MPa (3% de fibras de 30 mm sem tratamento)",
+    "o_que_a_fonte_diz": "1 FB 33,11 (± 2,26) 5,91 1,09 2 FB 30,41 (± 4,23) 5,90 1,08 3 FB 19,58 (± 1,92)",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "13",
+  "ficha": "van-doninck-2020-ciclos-floracao-landsat.md",
+  "identificacao": {
+   "titulo": "Dating flowering cycles of Amazonian bamboo-dominated forests by supervised Landsat time series segmentation",
+   "ano": "2020",
+   "autores": [
+    "Jasper Van doninck",
+    "Jan Westerholm",
+    "Kalle Ruokolainen",
+    "Hanna Tuomisto",
+    "Risto Kalliola"
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1016/j.jag.2020.102196",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1016/j.jag.2020.102196"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "f3b4a012da7d6a78ebda7da870b988f397289ddadca02b05f2e24bdc14df3b1c",
+   "bytes": 9964969,
+   "paginas": 11,
+   "palavras": 10552,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "e0663eb63fc49d65fc6ec1561c546833319535d7e810d6b03598f69ea0866bb4",
+   "bytes": 17730
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 86,
+   "algarismos_citados": 152,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 8,
+   "secoes": 1,
+   "remissoes_a_pagina": 6,
+   "especies_mencionadas": [
+    "Guadua sarcocarpa",
+    "Guadua weberbauerii"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 7,
+    "linha_da_ficha": 138,
+    "afirmacao_da_ficha": "**Não autoriza extrapolar para fora da área de treinamento** — é classificação supervisionada, e o desempenho fora da amostra não é medido.",
+    "o_que_a_fonte_diz": "Validation using the high resolution imagery available in Google Earth (Fig. 1, Fig. S1, Table S1) revealed that the Landsat SWIR1 band succeeded much better",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "14",
+  "ficha": "ficha-liu-2015-pb-moso-fitorremediacao.md",
+  "identificacao": {
+   "titulo": "Lead accumulation and tolerance of Moso bamboo (Phyllostachys pubescens) seedlings — applications of phytoremediation",
+   "ano": "2015",
+   "autores": "Dan Liu; Song Li; Ejazul Islam; Jun-ren Chen; Jia-sen Wu; Zheng-qian Ye; Dan-li Peng; Wen-bo Yan; Kou-ping Lu",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido (opentxt editor ZJU)",
+   "doi": "10.1631/jzus.B1400107"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "27c9f7fff035966ba597ef250f7b7c13152cf54b5b07388a71bd97939eb0a77d",
+   "bytes": 1197591,
+   "paginas": 8,
+   "palavras": 4780,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "creator": "PScript5.dll Version 5.2.2",
+    "producer": "Acrobat Distiller 11.0 (Windows)",
+    "creationDate": "D:20150203114739+08'00'",
+    "modDate": "D:20150419124147+08'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "37f707639ec2381341de7dccd4a6cbbcdaa71982a8269c653dc0b6dda140d6c2",
+   "bytes": 7727
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 12,
+   "algarismos_citados": 177,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 32,
+   "secoes": 9,
+   "remissoes_a_pagina": 8,
+   "especies_mencionadas": [
+    "Phyllostachys edulis",
+    "Phyllostachys pubescens"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 126,
+    "linha_da_ficha": 73,
+    "afirmacao_da_ficha": "**Interpretação do artigo (p. 127):** \"All TF values were less than 1, whereas all BCF values were more than 10.\"",
+    "o_que_a_fonte_diz": "It is noteworthy that all the TF values were less than 1, whereas all BCF values were more than 10.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "15",
+  "ficha": "bjb-2023-antimicrobiano-guadua-amazonia.md",
+  "identificacao": {
+   "titulo": "Potencial antimicrobiano de extratos de folhas e colmos de um bambu nativo da Amazônia",
+   "ano": "2023",
+   "autores": [
+    "Sola, G. S.",
+    "Costa, M. R. N.",
+    "Silva, T. A.",
+    "Costa, M. R. L.",
+    "Souza, R. R.",
+    "Peters, L. P.",
+    "Carvalho, C. M.",
+    "Silva, B. K. A."
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1590/1519-6984.277199",
+   "fonte_primaria": "PDF integral conferido (7 páginas)",
+   "doi": "10.1590/1519-6984.277199"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "527685dbdff8ec3489effc87cb00c92d96b34e1ffef15dd6649aedebf2fe674f",
+   "bytes": 628586,
+   "paginas": 7,
+   "palavras": 4619,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "creator": "Adobe InDesign 18.0 (Windows)",
+    "producer": "Adobe PDF Library 17.0",
+    "creationDate": "D:20231112101436-03'00'",
+    "modDate": "D:20231112101439-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "d308e82d1b0e8946296a68243921dadb7161cf8a96883afc8fe5207885a36c56",
+   "bytes": 19955
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 76,
+   "algarismos_citados": 321,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 23,
+   "secoes": 10,
+   "remissoes_a_pagina": 38,
+   "especies_mencionadas": [
+    "Bambusa bambos",
+    "Dendrocalamus asper",
+    "Klebsiella pneumoniae",
+    "Phyllostachys pubescens",
+    "Staphylococcus aureus",
+    "Streptococcus pneumoniae"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'CIM variando de 1,55 mg/ml (S. aureus) a 6,25 mg/ml (K. pneumoniae)'",
+    "o_que_a_fonte_diz": "Tabela 1: folha 6,25/6,25 (K. pneumoniae), 12,5/25 (S. pneumoniae), 1,55/1,55 (S. aureus)",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "16",
+  "ficha": "louredo-2025-bambu-materia-prima-mercado-brasileiro.md",
+  "identificacao": {
+   "titulo": "O bambu como matéria-prima promissora para o mercado brasileiro",
+   "ano": "2025",
+   "autores": [
+    "Louredo, Joelma da Mota",
+    "Pantoja, João da Costa",
+    "Teixeira, Anelizabete Alves"
+   ],
+   "tipo_documental": "documento-institucional",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "10482/53665",
+   "fonte_primaria": "PDF integral conferido (16 páginas)",
+   "doi": "não declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "45dbfd1b83bebe2ed68632ceeca50313bf6c8f8089d436fc672083f85e3248ed",
+   "bytes": 1427190,
+   "paginas": 16,
+   "palavras": 5382,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "author": "ANGELA DO VALLE",
+    "creator": "Microsoft® Word para Microsoft 365",
+    "producer": "Microsoft® Word para Microsoft 365",
+    "creationDate": "D:20250407160532-03'00'",
+    "modDate": "D:20250407160532-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "87358e37915721e758eac084ac41b9ae27aa1cb23bcb752c72af28bd116107c2",
+   "bytes": 13871
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 17,
+   "algarismos_citados": 254,
+   "formulas_e_unidades_compostas": 1,
+   "tabelas": 13,
+   "secoes": 9,
+   "remissoes_a_pagina": 33,
+   "especies_mencionadas": [
+    "Bambusa vulgaris",
+    "Phyllostachys aurea"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": 86,
+    "afirmacao_da_ficha": "**Biodiversidade:** 258 espécies de bambus nativos no Brasil em 35 gêneros; 12 gêneros (34%) e 175 espécies (68%) endêmicos; tribo Olyreae com 17 gêneros/93 espécies e Bambuseae com 18 gêneros/165 espécies (Filgueiras; Viana, 2017, p. 3);",
+    "o_que_a_fonte_diz": "Encontram-se no Brasil 35 gêneros, destacando-se o número significativo de bambus endêmicos, sendo 12 gêneros (34%) e 175 espécies (68%). A tribo Olyreae é composta por bambus herbáceos e tem 17 gêneros (49%) e 93 espécies (36%), enquanto Bambuseae é composta por bambus lignificados ou lenhosos e apresenta 18 gêneros (51%) e 165 espécies (64%)",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "17",
+  "ficha": "tarverdi-2024-paineis-bambu-achatado-colado.md",
+  "identificacao": {
+   "titulo": "Investigation of the effect of orientations and different side arrangements of Glued Flattened-Densified Bamboo Panels on Physical and Mechanical Properties",
+   "ano": "2024",
+   "autores": [
+    "Tarverdi, Abasalt"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "tde-26032025-095928",
+   "fonte_primaria": "PDF integral conferido (127 páginas)",
+   "doi": "10.11606/D.74.2024.tde-26032025-095928"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
+   "bytes": 3705951,
+   "paginas": 127,
+   "palavras": 29525,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "producer": "Microsoft® Word 2016",
+    "creationDate": "D:20250326095225-03'00'",
+    "modDate": "D:20250326095243-03'00'",
+    "encryption": "Standard V2 R3 128-bit RC4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "bb875c6ade56ec503ca3af1eaa0dd8dca74c8b6fbb3a8b3b1fce3638a5d16999",
+   "bytes": 7533
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 9,
+   "algarismos_citados": 122,
+   "formulas_e_unidades_compostas": 1,
+   "tabelas": 12,
+   "secoes": 10,
+   "remissoes_a_pagina": 16,
+   "especies_mencionadas": [
+    "Dendrocalamus asper"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 69,
+    "linha_da_ficha": 51,
+    "afirmacao_da_ficha": "| **Espécie** | *Dendrocalamus asper*, colmos maduros de 3 anos (p. 70) |",
+    "o_que_a_fonte_diz": "Mature bamboo poles of the D. asper species, aged three years, were harvested from an experimental field situated in the state of São Paulo, Brazil (21°59'S 47°26'W).",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 8,
+    "linha_da_ficha": 86,
+    "afirmacao_da_ficha": "- **Absorção de água (24 h):** 4,47% (P IN-IN) vs. 14,21% (P OUT-OUT); (600 h): 35% vs. 45,78% (p. 84–86);",
+    "o_que_a_fonte_diz": "the P IN-IN group, absorbed the least amount of water after 24 h and 600 h, with 4.47 % and 35 % respectively, while the P OUT-OUT group absorbed 14.21 % and 45.78 %",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "18",
+  "ficha": "fadrique-2021-fenologia-ciclo-florestas-bambu.md",
+  "identificacao": {
+   "titulo": "Bamboo phenology and life cycle drive seasonal and long-term functioning of Amazonian bamboo-dominated forests",
+   "ano": "2021",
+   "autores": [
+    "Belen Fadrique",
+    "Daniel Gann",
+    "Bruce W. Nelson",
+    "Sassan Saatchi",
+    "Kenneth J. Feeley"
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1111/1365-2745.13512",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1111/1365-2745.13512"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "a5c4fd7e91f7adf14492b674e83b9e1a2a46408fe8d38ec3b272c31c4b4c52c9",
+   "bytes": 10929702,
+   "paginas": 17,
+   "palavras": 12908,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "title": "Bamboo phenology and life cycle drive seasonal and long‐term functioning of Amazonian bamboo‐dominated forests",
+    "subject": "Journal of Ecology 2021.109:860-876",
+    "creator": "Adobe InDesign CC 2015 (Windows)",
+    "producer": "Adobe PDF Library 15.0; modified using iText 4.2.0 by 1T3XT",
+    "creationDate": "D:20210131214541+05'30'",
+    "modDate": "D:20260827073718-07'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "1a9a0cb84518882d4ac9fbf405e25df4aa3834f85627f27624ced32ca3069fb9",
+   "bytes": 12501
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 58,
+   "algarismos_citados": 81,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 8,
+   "secoes": 1,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": [
+    "Guadua sarcocarpa",
+    "Guadua weberbaueri"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "AUSENTE_NA_FONTE",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": 55,
+    "afirmacao_da_ficha": "A fonte identifica Belen Fadrique, Daniel Gann, Bruce W. Nelson, Sassan Saatchi e Kenneth J. Feeley e declara apoio da National Science Foundation, Tinker Field Research, Florida International University e DigitalGlobe Foundation. A licença Creative Commons é indicada no PDF.",
+    "o_que_a_fonte_diz": "modalidade específica não individualizada no PDF",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "19",
+  "ficha": "ficha-rocket-stove-cfd.md",
+  "identificacao": {
+   "titulo": "Design of Rocket Stove with Computational Fluid Dynamics (CFD) Simulation",
+   "ano": "2023",
+   "autores": "Yotam Stefanditya; Felicia Maya Puspita Anastasya Kusbagyo; Agus Kurniawan; Bayu Prabandono",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.2991/978-94-6463-284-2_3"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "3160d068bd398431ca2c32b8723f0c5e812a9e3cf4c7b9e716e6bf8155abef12",
+   "bytes": 536506,
+   "paginas": 8,
+   "palavras": 2123,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "title": "Design of Rocket Stove with Computational Fluid Dynamics (CFD) Simulation",
+    "author": "Yotam Stefanditya ",
+    "subject": "Proceedings of the 4th Borobudur International Symposium on Science and Technology 2022 (BIS-STE 2022), doi:10.2991/978-94-6463-284-2_3",
+    "keywords": "Rocket stove; simulation; computational fluid",
+    "creator": "Springer",
+    "producer": "Acrobat Distiller 10.1.8 (Windows)",
+    "creationDate": "D:20231025134004+05'30'",
+    "modDate": "D:20231106132347+05'30'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "eea7604ba76f2fc49bb66ee7fa86f6be16b1244d05c405e1b25dd484586debb9",
+   "bytes": 13414
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 46,
+   "algarismos_citados": 216,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 30,
+   "secoes": 9,
+   "remissoes_a_pagina": 63,
+   "especies_mencionadas": [
+    "Fonte analisada"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "ELO",
+    "pagina_da_fonte": 16,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'com as hipóteses de malha e turbulência declaradas'",
+    "o_que_a_fonte_diz": "'The CFD simulation was run with the assumption that the combustion process is a stream of hot air' — não há malha nem modelo de turbulência",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "20",
+  "ficha": "bjb-2023-coleobrocas-bambusa-amazonia-meridional.md",
+  "identificacao": {
+   "titulo": "Coleobrocas em Bambusa sp. na Amazônia Meridional",
+   "ano": "2023",
+   "autores": [
+    "Oliveira, A. G.",
+    "Silva, M. H. M.",
+    "Garlet, J."
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1590/1519-6984.237813",
+   "fonte_primaria": "PDF integral conferido (5 páginas)",
+   "doi": "10.1590/1519-6984.237813"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6",
+   "bytes": 395210,
+   "paginas": 5,
+   "palavras": 3425,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "creator": "Adobe InDesign 16.1 (Windows)",
+    "producer": "Adobe PDF Library 15.0",
+    "creationDate": "D:20210608140357-03'00'",
+    "modDate": "D:20210608140358-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "af74c25395ef3165b4837fe495423a73bb83b4c6d6bdb3e1c15dcd78f5ab08c4",
+   "bytes": 13986
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 38,
+   "algarismos_citados": 192,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 17,
+   "secoes": 10,
+   "remissoes_a_pagina": 27,
+   "especies_mencionadas": [
+    "Cnesinus dryografus",
+    "Dinoderus minutus",
+    "Eucalyptus urograndis",
+    "Lissonotus ephippiatus",
+    "Trachyderes succinctus",
+    "Xyleborus affinis",
+    "Xyleborus spinolosus"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": 51,
+    "afirmacao_da_ficha": "2023 (o PDF custodiado não traz datas de recebimento nem de aceite: apenas v. 83, e237813 e DOI)",
+    "o_que_a_fonte_diz": "Received: May 9, 2020 – Accepted: February 12, 2021",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "21",
+  "ficha": "santos-2024-poetica-narrativa-tectonica-bambu.md",
+  "identificacao": {
+   "titulo": "Poética da narrativa tectônica em projetos que utilizam o bambu como elemento estrutural do objeto edificado",
+   "ano": "2024",
+   "autores": [
+    "Santos, João Victor da Silva"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "123456789/35912",
+   "fonte_primaria": "PDF integral conferido (180 páginas)",
+   "doi": "não declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "a4b4575e0645c030d5e9a58fd9257a35fcb8a15f9e8adaedeb339ea9074ca761",
+   "bytes": 28014463,
+   "paginas": 180,
+   "palavras": 22832,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "producer": "iLovePDF",
+    "modDate": "D:20250211113717Z"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "1d9ab90cea1ce2a3e14cdf893d08e091635ffcdcb0f63835f2dc328310f7bb68",
+   "bytes": 17770
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 29,
+   "algarismos_citados": 255,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 21,
+   "secoes": 12,
+   "remissoes_a_pagina": 53,
+   "especies_mencionadas": [
+    "Dendrocalamus asper"
+   ]
+  },
+  "veredito": "FIEL",
+  "achados": []
+ },
+ {
+  "id": "22",
+  "ficha": "ficha-acv-bambu-unesp-araujo2025.md",
+  "identificacao": {
+   "titulo": "Life cycle assessment of the artisanal bamboo pole (Guadua angustifolia) production in the Brazilian Amazon",
+   "ano": "2025",
+   "autores": "Letícia Medeiros de Araujo; Bruno Fernando Gianelli; Sandro Donnini Mancini; Gerson Araujo de Medeiros",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.14295/bjs.v4i4.719"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "bytes": 427717,
+   "paginas": 16,
+   "palavras": 7448,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "title": "Contents",
+    "author": "abc",
+    "creator": "Microsoft® Word LTSC",
+    "producer": "Microsoft® Word LTSC",
+    "creationDate": "D:20250414094044-03'00'",
+    "modDate": "D:20250414094044-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "6ab0dacfa93540735e8fff07d52ccddb442bfc99a70d78a80dea60d8822b77e6",
+   "bytes": 11465
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 24,
+   "algarismos_citados": 272,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 40,
+   "secoes": 10,
+   "remissoes_a_pagina": 13,
+   "especies_mencionadas": [
+    "Fonte analisada",
+    "Guadua angustifolia",
+    "Normas declaradas",
+    "Tratamento observado",
+    "Unidade estudada",
+    "Unidade funcional"
+   ]
+  },
+  "veredito": "FIEL",
+  "achados": []
+ },
+ {
+  "id": "23",
+  "ficha": "gauss-2020-tratamento-preservativo-modificacao-quimica.md",
+  "identificacao": {
+   "titulo": "Tratamento preservativo e modificação química do bambu para fins estruturais",
+   "ano": "2020",
+   "autores": [
+    "Gauss, Christian"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "tde-12042021-165453",
+   "fonte_primaria": "PDF integral conferido (333 páginas)",
+   "doi": "10.11606/T.74.2020.tde-12042021-165453"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a",
+   "bytes": 15291496,
+   "paginas": 333,
+   "palavras": 86292,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "producer": "Microsoft® Word for Office 365",
+    "creationDate": "D:20210412164517-03'00'",
+    "modDate": "D:20210412164622-03'00'",
+    "encryption": "Standard V2 R3 128-bit RC4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "41c3a686f4f02d0ebb116bcfcfb46d611bdb6c7858cfb665debf085f019063fd",
+   "bytes": 5741
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 10,
+   "algarismos_citados": 74,
+   "formulas_e_unidades_compostas": 8,
+   "tabelas": 10,
+   "secoes": 10,
+   "remissoes_a_pagina": 4,
+   "especies_mencionadas": [
+    "Dendrocalamus asper",
+    "Gloeophyllum trabeum",
+    "Pycnoporus sanguineus"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": 46,
+    "afirmacao_da_ficha": "| **Orientador** | Holmer Savastano Junior (p. 3 da extração) |",
+    "o_que_a_fonte_diz": "Tese apresentada à Faculdade de Zootecnia e Engenharia de Alimentos da Universidade de São Paulo, como parte dos requisitos para a obtenção do Título de Doutor em Engenharia e Ciência dos Materiais. ... Orientador: Prof. Dr. Holmer Savastano Junior.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "24",
+  "ficha": "carvalho-2013-florestas-bambu-sudoeste-amazonico.md",
+  "identificacao": {
+   "titulo": "Bamboo-Dominated Forests of the Southwest Amazon: Detection, Spatial Extent, Life Cycle Length and Flowering Waves",
+   "ano": "2013",
+   "autores": [
+    "Anelena L. de Carvalho",
+    "Bruce W. Nelson",
+    "Milton C. Bianchini",
+    "Daniela Plagnol",
+    "Tatiana M. Kuplich",
+    "Douglas C. Daly"
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1371/journal.pone.0054852",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1371/journal.pone.0054852"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "7ecbd7342bc91beb29c7158dd02fb658235c665e785baf59fa48b9e3493403bd",
+   "bytes": 5055304,
+   "paginas": 13,
+   "palavras": 9258,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "title": "pone.0054852 1..13",
+    "creator": "3B2 Total Publishing System 7.51n/W",
+    "producer": "Acrobat Distiller 9.0.0 (Windows)",
+    "creationDate": "D:20130107113220+08'00'",
+    "modDate": "D:20121210113641+08'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "a8066ca36e5aacb628f709bf1957827ee0199b18e1e2f44418d40a50e069bac5",
+   "bytes": 11984
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 47,
+   "algarismos_citados": 89,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 8,
+   "secoes": 1,
+   "remissoes_a_pagina": 1,
+   "especies_mencionadas": [
+    "Guadua weberbaueri"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 11,
+    "linha_da_ficha": 99,
+    "afirmacao_da_ficha": "A escala do pixel MODIS é 1 km × 1 km no trecho metodológico citado",
+    "o_que_a_fonte_diz": "Pixel size is 161 km.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "25",
+  "ficha": "miranda-silva-2020-floracao-regeneracao-taboca-gigante.md",
+  "identificacao": {
+   "titulo": "Floração e Regeneração Inicial da Taboca-Gigante: um Bambu Nativo do Sudoeste Amazônico",
+   "ano": "2020",
+   "autores": [
+    "Elias Melo de Miranda",
+    "Marinete Flores da Silva"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "ausente-na-fonte",
+   "fonte_primaria": "PDF integral conferido com OCR visual"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "1157fdd70cd513071eb377530412ee2b3d1a34e9e43e81653c0d135b9131d6df",
+   "bytes": 798799,
+   "paginas": 6,
+   "palavras": 506,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "title": "p. 95-100",
+    "author": "Riquelma",
+    "creator": "PDFCreator Version 0.9.5",
+    "producer": "GPL Ghostscript 8.61",
+    "creationDate": "D:20220120132148-04'00'",
+    "modDate": "D:20220120132148-04'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "b6a901eb4309f6d82f26556c5d935e1cb95c3364328776b40da5a255103be24f",
+   "bytes": 11513
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 67,
+   "algarismos_citados": 84,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 8,
+   "secoes": 0,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": [
+    "Guadua superba",
+    "Guadua weberbaueri"
+   ]
+  },
+  "veredito": "FIEL",
+  "achados": []
+ },
+ {
+  "id": "26",
+  "ficha": "marcal-2018-normas-internacionais-bambu.md",
+  "identificacao": {
+   "titulo": "Análise comparativa de normas técnicas internacionais para o emprego do bambu-colmo em estruturas prediais",
+   "ano": "2018",
+   "autores": "Vitor Hugo Silva Marçal",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "UnB/FAU, Mestrado em Arquitetura e Urbanismo",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "73f688958de3220b77e9e6b739ffbb6bc06cc920fb13aea04c6875e3437dd020",
+   "bytes": 8787444,
+   "paginas": 193,
+   "palavras": 50214,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "author": "Vitor Marçal",
+    "creator": "Microsoft® Word 2016",
+    "producer": "Microsoft® Word 2016",
+    "creationDate": "D:20180817094859-03'00'",
+    "modDate": "D:20180817094859-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "f02d440eeb8aa6044282dcb29819ff225c8a9cfe0cf2b413fa337c6a105f381e",
+   "bytes": 10301
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 23,
+   "algarismos_citados": 102,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 13,
+   "secoes": 11,
+   "remissoes_a_pagina": 16,
+   "especies_mencionadas": [
+    "Dendrocalamus asper",
+    "Fonte integral",
+    "Guadua angustifolia"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 147,
+    "linha_da_ficha": 76,
+    "afirmacao_da_ficha": "**verificação por estudo científico com pelo menos 30 ensaios** (p. 131)",
+    "o_que_a_fonte_diz": "São permitidos outros tipos de união, sempre e quando estes sejam verificados por um num estudo cientifico com pelo menos 30 ensaios, que permitam verificar se a capacidade de união proposta é equivalente ou superior as conexões normatizadas.",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 150,
+    "linha_da_ficha": 78,
+    "afirmacao_da_ficha": "estrutura de **63 m²** (p. 134), com área entre pilares de **8 × 6 m** (p. 136), de *Dendrocalamus asper* (p. 138) colhido em **maio de 2010** na região de Luziânia-GO (p. 139)",
+    "o_que_a_fonte_diz": "Nesse capítulo é apresentado o processo de concepção e execução de uma estrutura de 63 m² em bambu desenvolvida pelo autor em 2011",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 123,
+    "linha_da_ficha": 106,
+    "afirmacao_da_ficha": "é nota das Tabelas 4 e 12 da tese (pp. 116 e 122)",
+    "o_que_a_fonte_diz": "Tabela 12 - Esforços admissíveis Fi (MPa), CH=12%. Fonte: Norma Equatoriana (2017). ... *A resistência da compressão perpendicular está calculada para entrenós preenchidos de argamassa de cimento.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "27",
+  "ficha": "ferreira-kalliola-ruokolainen-2020-bambu-clima-uso-florestal.md",
+  "identificacao": {
+   "titulo": "Bamboo, climate change and forest use: A critical combination for southwestern Amazonian forests?",
+   "ano": "2020",
+   "autores": [
+    "Evandro Ferreira",
+    "Risto Kalliola",
+    "Kalle Ruokolainen"
+   ],
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1007/s13280-019-01299-3",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1007/s13280-019-01299-3"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "e4855ac42ad459e77f8bccf00a91478a53ea09f78b71863dad4d12cb88bfbd0c",
+   "bytes": 1389720,
+   "paginas": 11,
+   "palavras": 8128,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "title": "Bamboo, climate change and forest use: A critical combination for southwestern Amazonian forests?",
+    "author": "Evandro Ferreira ",
+    "subject": "Ambio, https://doi.org/10.1007/s13280-019-01299-3",
+    "keywords": "Deciduous forest,Fire,Forest management,Guadua,Rain forest",
+    "creator": "Springer",
+    "producer": "Acrobat Distiller 10.1.8 (Windows)",
+    "creationDate": "D:20191202161043+05'30'",
+    "modDate": "D:20200514090701+05'30'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "3b3a4bc0e0111fb157f836f34e425f1e38dd2a81e65672ee7994aee518631b61",
+   "bytes": 23047
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 46,
+   "algarismos_citados": 252,
+   "formulas_e_unidades_compostas": 3,
+   "tabelas": 9,
+   "secoes": 0,
+   "remissoes_a_pagina": 118,
+   "especies_mencionadas": [
+    "Guadua sarcocarpa",
+    "Melocanna baccifera"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 1358,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'pode se expandir vegetativamente em clareiras'",
+    "o_que_a_fonte_diz": "'It happens only when bamboo is already present in the cleared area or its immediate vicinity'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "28",
+  "ficha": "rusch-2019-paineis-bambu-laminado.md",
+  "identificacao": {
+   "titulo": "Physical-mechanical properties of laminated bamboo panels",
+   "ano": "2019",
+   "autores": "Fernando Rusch; Rômulo Trevisan; Éverton Hillig; Erick Chagas Mustefaga",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1590/1983-40632019v4953714"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "7c7ce6885af8d7b6604c992eedaec7dc33b548387693cd774afef9ff2607abbd",
+   "bytes": 469387,
+   "paginas": 8,
+   "palavras": 4929,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "creator": "Adobe InDesign CC 2014 (Windows)",
+    "producer": "Adobe PDF Library 11.0",
+    "creationDate": "D:20190401090455-03'00'",
+    "modDate": "D:20190401090455-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "6d12af5fb4443206b8bdb20e393a699c06ec3c4549f41ed6d00d088510325f81",
+   "bytes": 3644
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 12,
+   "algarismos_citados": 39,
+   "formulas_e_unidades_compostas": 1,
+   "tabelas": 5,
+   "secoes": 9,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": [
+    "Dendrocalamus asper",
+    "Phyllostachys aurea"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 5,
+    "linha_da_ficha": 53,
+    "afirmacao_da_ficha": "- Para *D. asper*, o artigo registra MOR de 146,8 MPa, cisalhamento de 6,36 MPa e dureza Janka de 3.852 N.",
+    "o_que_a_fonte_diz": "4 D. asper TMLB 0.77 ab 7.83 b 146.8 a 14,904 b 6.36 a 3,852 a",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "29",
+  "ficha": "alves-2025-bambu-engenheirado-clb.md",
+  "identificacao": {
+   "titulo": "Bambu engenheirado estrutural, caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB)",
+   "ano": "2025",
+   "autores": [
+    "Alves, Larissa Fé"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "20.500.14289/21502",
+   "fonte_primaria": "PDF integral conferido (414 páginas)",
+   "doi": "nao declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
+   "bytes": 15716462,
+   "paginas": 414,
+   "palavras": 135739,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "producer": "iLovePDF",
+    "modDate": "D:20250226021522Z"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "895f2192ef3e8a9abfbf3269bd7461f1a55d37fc05afbc1df445ddfdac4fd711",
+   "bytes": 6929
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 13,
+   "algarismos_citados": 115,
+   "formulas_e_unidades_compostas": 1,
+   "tabelas": 13,
+   "secoes": 10,
+   "remissoes_a_pagina": 14,
+   "especies_mencionadas": []
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 125,
+    "linha_da_ficha": 61,
+    "afirmacao_da_ficha": "1.168 → 513 documentos analisados na RSL da indústria, p. 122 ... Conclusões e lacunas globais (p. 369–383)",
+    "o_que_a_fonte_diz": "A pesquisa conduzida a partir das strings apresentadas no Quadro 11 resultou em 1168 documentos identificados. ... reduzindo o total para 513 documentos disponíveis para análise.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "30",
+  "ficha": "china-bamboo-connections-review-2019.md",
+  "identificacao": {
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.32604/jrm.2019.07647",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8",
+   "bytes": 2440404,
+   "paginas": 18,
+   "palavras": 7862,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "author": "朝昆 洪",
+    "creator": "Acrobat PDFMaker 19 Word 版",
+    "producer": "Adobe PDF Library 19.12.66",
+    "creationDate": "D:20190731163139+08'00'",
+    "modDate": "D:20190731163151+08'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "25c568badd558bd17c7c7e4be9a27d93b873d3f6d2d0827eadfdcfaddac7433c",
+   "bytes": 6492
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 29,
+   "algarismos_citados": 38,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 14,
+   "secoes": 9,
+   "remissoes_a_pagina": 2,
+   "especies_mencionadas": []
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 7,
+    "linha_da_ficha": 72,
+    "afirmacao_da_ficha": "| Aumento mínimo de rigidez em três juntas com componentes de aço, frente a juntas tradicionais | 29% |",
+    "o_que_a_fonte_diz": "Compared with the traditional fish mouth joints [48] and mortar-injected bolted joints, the average stiffness and strength of these three joints are increased by at least 29% and 250%.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "31",
+  "ficha": "ficha-effects-heat-treatment-bamboo-scrimber.md",
+  "identificacao": {
+   "titulo": "Effects of heat treatment on the properties of bamboo scrimber",
+   "ano": "2016",
+   "autores": "Weiwei Shangguan; Yingchun Gong; Rongjun Zhao; Haiqing Ren",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1007/s10086-016-1574-3"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "299a392b83a551c05307b4c2d4850150aabdab6a280a03d859c4d6471ce044d4",
+   "bytes": 1671282,
+   "paginas": 9,
+   "palavras": 4690,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "title": "Effects of heat treatment on the properties of bamboo scrimber",
+    "author": "Weiwei Shangguan",
+    "subject": "Journal of Wood Science, doi:10.1007/s10086-016-1574-3",
+    "keywords": "Bamboo scrimber; Heat treatment; Failure types; Mechanical properties; FTIR",
+    "creator": "Springer",
+    "producer": "Acrobat Distiller 10.1.8 (Windows)",
+    "creationDate": "D:20160803091923+05'30'",
+    "modDate": "D:20160922181900+05'30'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "e580575102f70c3836e0bf45d63c112fc4abe5599f35caf12b69591b64b5f54a",
+   "bytes": 19399
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 37,
+   "algarismos_citados": 487,
+   "formulas_e_unidades_compostas": 2,
+   "tabelas": 42,
+   "secoes": 9,
+   "remissoes_a_pagina": 118,
+   "especies_mencionadas": [
+    "Bamboo scrimber",
+    "Cunninghamia lanceolata",
+    "Fonte analisada",
+    "Neosinocalamus affinis",
+    "Pinus massoniana"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 384,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não registra recondicionamento",
+    "o_que_a_fonte_diz": "'samples were placed at room temperature (20 °C, 60 % humidity) for 24 h'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 389,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'A absorção de umidade caiu inicialmente e voltou a subir'",
+    "o_que_a_fonte_diz": "'Bending strength and bending MOE reached maximums at 170 °C, and then declined; MOE a 230 °C ainda acima do controle'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "32",
+  "ficha": "ruggiero-2021-estruturas-reticuladas-bambu-laminado.md",
+  "identificacao": {
+   "titulo": "Estruturas reticuladas de bambu laminado: uma reflexão sobre o emprego da fabricação digital na arquitetura contemporânea",
+   "ano": "2021",
+   "autores": [
+    "Ruggiero, Mirella Nass"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "tde-18012022-115321",
+   "fonte_primaria": "PDF integral conferido (297 páginas)",
+   "doi": "10.11606/T.16.2021.tde-18012022-115321"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7",
+   "bytes": 20320896,
+   "paginas": 297,
+   "palavras": 46735,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "producer": "iTextSharp 4.1.6 by 1T3XT",
+    "creationDate": "D:20211206164421-03'00'",
+    "modDate": "D:20211207115215-03'00'",
+    "encryption": "Standard V2 R3 128-bit RC4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "be43f78e63d149415f41b0ab50da025087897977a7977f87d89ca080a6776f79",
+   "bytes": 6261
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 9,
+   "algarismos_citados": 65,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 10,
+   "secoes": 10,
+   "remissoes_a_pagina": 3,
+   "especies_mencionadas": []
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 256,
+    "linha_da_ficha": 93,
+    "afirmacao_da_ficha": "**Não autoriza verificação estrutural** de nenhuma estrutura reticulada descrita: é reflexão sobre sistemas, não cálculo nem ensaio.",
+    "o_que_a_fonte_diz": "A definição paramétrica desenvolvida no plug-in Karamba 3D demonstrou que as propriedades mecânicas do bambu laminado permitem sua aplicação como fora proposto. Os resultados demonstram a viabilidade técnica, do ponto de vista do comportamento estrutural, das três opções de secções apresentadas.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "33",
+  "ficha": "neotropical-bamboo-review-2024.md",
+  "identificacao": {
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "https://doi.org/10.1080/19397038.2024.2427020",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "986b98d4bcff6c91079f04f04c0549839dc1de05ef21415e6879ab659972581d",
+   "bytes": 3508114,
+   "paginas": 21,
+   "palavras": 17679,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "title": "Neotropical woody bamboo for sustainable biobased products and bioenergy: a review",
+    "keywords": "Non-timber forest productive chain; bambuseae; biorefinery; sustainable biobased-economy",
+    "creator": "PTC Arbortext Publishing Engine",
+    "producer": "PDFlib+PDI 9.2.0 (C++/Win64)",
+    "creationDate": "D:20241211235509+05'30'",
+    "modDate": "D:20241211235509+05'30'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "0e181171ea97ed93cef2786e87d9e1de6b7b78ae4d3cc19260230d871da2c52d",
+   "bytes": 15210
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 58,
+   "algarismos_citados": 286,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 12,
+   "secoes": 9,
+   "remissoes_a_pagina": 53,
+   "especies_mencionadas": [
+    "Bambusa oldhamii",
+    "Bambusa vulgaris",
+    "Chusquea subulata",
+    "Dendrocalamus giganteus",
+    "Guadua tagoara",
+    "Merostachys skvortzovii"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 1023,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Torrefação pode melhorar densidade energética, moagem e estabilidade'",
+    "o_que_a_fonte_diz": "'the yield of bamboo biomass was 100 t ha−1 yr−1 [...] even though these data are based on different origins and growth conditions'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "34",
+  "ficha": "ficha-efecto-humedad-guadua-gutierrez-2014.md",
+  "identificacao": {
+   "titulo": "Efecto del contenido de humedad en la resistencia a tensión paralela a la fibra del bambú Guadua angustifolia Kunth",
+   "ano": "2014",
+   "autores": "Mateo Gutiérrez-González; Caori Patricia Takeuchi-Tam",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "sem-doi-registrado",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "d9bdbef0bb2a08a9b6bdcba632748e21a87d4dffc9a599c95b0301521266561b",
+   "bytes": 215670,
+   "paginas": 7,
+   "palavras": 3706,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "title": "Redalyc.Efecto del contenido de humedad en la resistencia a tensión paralela a la fibra del bambú Guadua Angustifolia Kunth",
+    "author": "Gutiérrez-González, Mateo; Takeuchi-Tam, Caori Patricia\n\n",
+    "subject": "Efecto del contenido de humedad en la resistencia a tensión paralela a la fibra del bambú Guadua Angustifolia Kunth. Scientia Et Technica Gutiérrez-González, Mateo; Takeuchi-Tam, Caori Patricia\n\nvol. 19, núm. 3, septiembre, 2014, pp. 245-250\nUniversidad Tecnológica de Pereira Pereira, Colombia",
+    "creator": "Redalyc",
+    "producer": "iText 2.1.7 by 1T3XT",
+    "creationDate": "D:20150325004753-06'00'",
+    "modDate": "D:20150325004753-06'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "8f1edd46ff20585912f9f60516a5b688dff663a2e46c8e4e748995cfc3e45f70",
+   "bytes": 19703
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 24,
+   "algarismos_citados": 237,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 22,
+   "secoes": 9,
+   "remissoes_a_pagina": 105,
+   "especies_mencionadas": [
+    "Datas declaradas",
+    "Fonte analisada",
+    "Guadua angustifolia",
+    "Resultado amostral"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 246,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Dez colmos provenientes de três regiões'",
+    "o_que_a_fonte_diz": "métodos: 'De cada región se seleccionaron 10 culmos' (30 no total); resumo (p.245) diz '10 culmos obtenidos de 3 regiones'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 246,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'faixa observada aproximada de 12% a 70%'",
+    "o_que_a_fonte_diz": "'los contenidos de humedad de las probetas estuvieron en un rango entre 5% y 35%' (etapa final)",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "35",
+  "ficha": "ficha-high-temperature-saturated-steam-moso-bamboo.md",
+  "identificacao": {
+   "titulo": "Effect of high-temperature saturated steam treatment on the physical, chemical, and mechanical properties of moso bamboo",
+   "ano": "2020",
+   "autores": "Xinzhou Wang; Dali Cheng; Xianai Huang; Lulu Song; Wenli Gu; Xingyu Liang; Yanjun Li; Bin Xu",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1186/s10086-020-01899-8"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "e73f4b50cd0faf10b4d268ce867fcef9ddabb17ce7a313196464e8013731a623",
+   "bytes": 2360308,
+   "paginas": 9,
+   "palavras": 4764,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "title": "Effect of high-temperature saturated steam treatment on the physical, chemical, and mechanical properties of moso bamboo",
+    "author": "Xinzhou Wang ",
+    "subject": "Journal of Wood Science, https://doi.org/10.1186/s10086-020-01899-8",
+    "keywords": "Bamboo,Heat treatment,Saturated steam,Equilibrium moisture content,Mechanical properties",
+    "creator": "Springer",
+    "producer": "Acrobat Distiller 10.1.8 (Windows); modified using iText® 5.3.5 ©2000-2012 1T3XT BVBA (SPRINGER SBM; licensed version)",
+    "creationDate": "D:20200724132557+05'30'",
+    "modDate": "D:20200728130440+02'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "5f46f514f5f98e472a0903ebf5a9438d5a55c106d2d8c12a47890e4d18b86c4f",
+   "bytes": 18159
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 39,
+   "algarismos_citados": 394,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 46,
+   "secoes": 9,
+   "remissoes_a_pagina": 67,
+   "especies_mencionadas": [
+    "Fonte analisada",
+    "Phyllostachys heterocycla"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 2,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'colmos frescos, umidade inicial aproximada de 90%'",
+    "o_que_a_fonte_diz": "'conditioned at 65 ± 3% RH and 20 ± 2 °C until reaching constant moisture content'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 6,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'O teor de umidade de equilíbrio diminuiu com temperatura e duração'",
+    "o_que_a_fonte_diz": "'the reduction in EMC is 46.7% for the sample treated at 180 °C for 30 min'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "36",
+  "ficha": "cordero-1990-casa-paineis-bambu-argamassa.md",
+  "identificacao": {
+   "titulo": "Casa de painéis de bambu-argamassa",
+   "ano": "1990",
+   "autores": [
+    "Cordero, Valentin Mamani"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "tde-25032026-113412",
+   "fonte_primaria": "PDF integral conferido (154 páginas, scan digitalizado 2026 — OCR imperfeito)",
+   "doi": "10.11606/D.18.1990.tde-25032026-113412"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741",
+   "bytes": 6623238,
+   "paginas": 154,
+   "palavras": 31746,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "creator": "PaperStream ClickScan 1.4.0.3",
+    "producer": "Adobe Acrobat 10.116 Paper Capture Plug-in",
+    "creationDate": "D:20260318164833-03'00'",
+    "modDate": "D:20260319135341-03'00'",
+    "encryption": "Standard V4 R4 128-bit AES"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "b9a838cb3d4682280fc11b7ded34c5692683ab1e06d829b67bbbfaa333c7808d",
+   "bytes": 5330
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 13,
+   "algarismos_citados": 47,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 9,
+   "secoes": 10,
+   "remissoes_a_pagina": 5,
+   "especies_mencionadas": [
+    "Bambusa gigantea"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 83,
+    "linha_da_ficha": 36,
+    "afirmacao_da_ficha": "Foram ensaiadas 16 vigas de bambu-argamassa (3 x 20 x 120 cm) com régua de *Bambusa gigantea*, tratamentos CCA, Pentox e frio asfalto",
+    "o_que_a_fonte_diz": "reguas de bambu da espécie B.Gigante ... Para a confecção dos corpos de prova foram utilizados reguas de bambu da espécie B.Gigante, nestas foram aplicados três tipos de tratamentos: C.C.A.; Pentox, Frio asfalto e outra sem tratamento.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 69,
+    "linha_da_ficha": 76,
+    "afirmacao_da_ficha": "Impermeabilização com frio asfalto: menor absorção de água (2,3% vs. 3,8% da testemunha, p. 70)",
+    "o_que_a_fonte_diz": "o melhor resultado foi apresentado pela amostra impermeabilizada com frio asfalto, atingindo 2,3% de absorção de agua.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 108,
+    "linha_da_ficha": 94,
+    "afirmacao_da_ficha": "Não autoriza extrapolar do painel ensaiado à casa em uso — a fonte não relata monitoramento de longo prazo.",
+    "o_que_a_fonte_diz": "Até o presente momento (14 meses) vem sendo feito o acompanhamento para avaliar o comportamento dos painéis do protótipo. No início do segundo mês, começaram a aparecer algumas fissuras nas paredes externas",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "AUSENTE_NA_FONTE",
+    "pagina_da_fonte": 4,
+    "linha_da_ficha": 70,
+    "afirmacao_da_ficha": "ensaio de absorção de água, intemperismo, flexão e desempenho térmico",
+    "o_que_a_fonte_diz": "também foram realizados ensaios de cisalhamento com três painéis de escala real",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "37",
+  "ficha": "resenha-beraldo-bambu-pirolenhoso.md",
+  "identificacao": {
+   "titulo": "Avaliação do tratamento preservativo de taliscas de bambu com ácido pirolenhoso",
+   "ano": "2014",
+   "autores": "Jéssica Harue Matsuoka; Antonio Ludovico Beraldo",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral oficial conferido",
+   "doi": "10.5380/rf.v44i1.30220"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9",
+   "bytes": 305177,
+   "paginas": 10,
+   "palavras": 4981,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "title": "AVALIAÇÃO DA EFICIÊNCIA DO ÁCIDO PIROLENHOSO NO TRATAMENTO PRESERVATIVO DO BAMBU CONTRA FUNGOS ATRAVÉS DE ENSAIOS NÃO DESTRUTIVOS E DESTRUTIVOS",
+    "author": "gisleide.otavio",
+    "creator": "Microsoft® Word 2010",
+    "producer": "Microsoft® Word 2010",
+    "creationDate": "D:20140326165335-03'00'",
+    "modDate": "D:20140326165335-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "81425c40fee2c281c11dc629b27fc24c7022fc84986c6bff283977814b2887ad",
+   "bytes": 7613
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 18,
+   "algarismos_citados": 60,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 20,
+   "secoes": 9,
+   "remissoes_a_pagina": 2,
+   "especies_mencionadas": [
+    "Dendrocalamus giganteus",
+    "Fonte analisada"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": 3,
+    "afirmacao_da_ficha": "titulo: Avaliação do tratamento preservativo de taliscas de bambu com ácido pirolenhoso",
+    "o_que_a_fonte_diz": "AVALIAÇÃO DO TRATAMENTO PRESERVATIVO DE TALISCAS DE BAMBU COM ÁCIDO PIROLENHOSO",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "tipo_documental: ficha-cientifica ... **Tipo** | Artigo experimental quantitativo",
+    "o_que_a_fonte_diz": "O objetivo do presente estudo foi avaliar o efeito do ácido pirolenhoso no tratamento preservativo de taliscas de bambu-gigante contra fungos deterioradores. Para tal, foi realizado um ensaio de apodrecimento acelerado em laboratório",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "38",
+  "ficha": "bussinger-2024-bambu-sistemas-estruturais.md",
+  "identificacao": {
+   "titulo": "Bambu: sistemas estruturais contemporâneos na prática arquitetônica",
+   "ano": "2024",
+   "autores": [
+    "Bussinger, Brianna Catharina"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "DOI 10.11606/D.16.2024.tde-21012025-125540",
+   "fonte_primaria": "PDF integral conferido (136 páginas)",
+   "doi": "10.11606/D.16.2024.tde-21012025-125540"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32",
+   "bytes": 70142566,
+   "paginas": 136,
+   "palavras": 47784,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "creator": "PDFium",
+    "producer": "PDFium",
+    "creationDate": "D:20250121084819",
+    "encryption": "Standard V2 R3 128-bit RC4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "7da3e666153f027e0b1c40fed748709b07aed146f061b15b61a4e2fa7345ffe0",
+   "bytes": 16395
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 7,
+   "algarismos_citados": 239,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 11,
+   "secoes": 10,
+   "remissoes_a_pagina": 43,
+   "especies_mencionadas": [
+    "Dendrocalamus asper",
+    "Eixo arquitetura",
+    "Eixo durabilidade",
+    "Eixo qualidade",
+    "Guadua angustifolia",
+    "Guadua chacoensis",
+    "Phyllostachys aurea",
+    "Phyllostachys edulis",
+    "Phyllostachys nigra"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "PAGINA",
+    "pagina_da_fonte": 79,
+    "linha_da_ficha": 119,
+    "afirmacao_da_ficha": "Classes de serviço da ISO 22156:2021 — Classe 1 (umidade de equilíbrio abaixo de 12%), Classe 2 (abaixo de 20%), Classe 3 (acima de 20%, sem exceder 30%) (p.101).",
+    "o_que_a_fonte_diz": "A norma ISO 22156 introduz o conceito de classes de serviço que permitem adaptar o projeto às variações da umidade ambiente onde o bambu será utilizado. As classes são definidas como: Classe 1 - umidade de equilíbrio abaixo de 12%; Classe 2 - abaixo de 20%; e Classe 3 - acima de 20%, mas não excedendo 30%.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "39",
+  "ficha": "reghin-2018-bambu-laminado-colado.md",
+  "identificacao": {
+   "titulo": "Bambu laminado colado — produção, caracterização e aceitação cultural na região Noroeste do Paraná",
+   "ano": "2018",
+   "autores": "José Ricardo Reghin Filho",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "UEM, Mestrado em Engenharia Urbana",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a",
+   "bytes": 5553319,
+   "paginas": 110,
+   "palavras": 27547,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "title": "Microsoft Word - Dissertação_Versão Para Impressão2.docx",
+    "author": "Ricardo Reghin Filho",
+    "producer": "Microsoft: Print To PDF",
+    "creationDate": "D:20181025095247-03'00'",
+    "modDate": "D:20181025110955-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "5b204c03f6afe6814a4494b104d0522b6cde020f6c5a4409708c383f31e0d740",
+   "bytes": 27370
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 35,
+   "algarismos_citados": 591,
+   "formulas_e_unidades_compostas": 17,
+   "tabelas": 23,
+   "secoes": 10,
+   "remissoes_a_pagina": 102,
+   "especies_mencionadas": [
+    "Dendrocalamus giganteus",
+    "Natureza declarada",
+    "Tabebuia serratifolia",
+    "Tratamento preservativo"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 81,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'a pesquisa de opinião indicou necessidade de maior divulgação'",
+    "o_que_a_fonte_diz": "'foram recebidos 182 formulários-resposta, o equivalente a 36,33% de profissionais arquitetos atuantes na região'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "40",
+  "ficha": "chung-wang-2017-peeling-steam-bamboo.md",
+  "identificacao": {
+   "titulo": "Effects of peeling and steam-heating treatment on basic properties of two types of bamboo culms (Phyllostachys makinoi and Phyllostachys pubescens)",
+   "ano": "2017",
+   "autores": "Min jay Chung; Sheng Yang Wang",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "PDF integral conferido",
+   "doi": "10.1007/s10086-017-1647-y"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "44dc6bd0ad57fb3c8dac59478bfb2b15451c0821fb49bcf6b47aab4d9093edeb",
+   "bytes": 1323013,
+   "paginas": 11,
+   "palavras": 5536,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "title": "Effects of peeling and steam-heating treatment on basic properties of two types of bamboo culms (Phyllostachys makinoi and Phyllostachys pubescens)",
+    "author": "Min jay Chung",
+    "subject": "Journal of Wood Science, doi:10.1007/s10086-017-1647-y",
+    "keywords": "Phyllostachys pubescens,Phyllostachys makinoi,Epidermal peeling treatment,Steam-heating treatment,Chemical properties,Mechanical properties",
+    "creator": "Springer",
+    "producer": "Acrobat Distiller 10.1.8 (Windows)",
+    "creationDate": "D:20170721071510+05'30'",
+    "modDate": "D:20171005172101+05'30'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "3861be4056439bd20ac584f017d54cc02a85a97edfade53aa3b4578bdec649e4",
+   "bytes": 7651
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 15,
+   "algarismos_citados": 56,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 20,
+   "secoes": 9,
+   "remissoes_a_pagina": 2,
+   "especies_mencionadas": [
+    "Condicionamento inicial",
+    "Fonte analisada",
+    "Phyllostachys makinoi",
+    "Phyllostachys pubescens"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 8,
+    "linha_da_ficha": 82,
+    "afirmacao_da_ficha": "Amostras com epiderme alcançaram os maiores valores de MOE e MOR; ambos tenderam a cair após SHT.",
+    "o_que_a_fonte_diz": "Although the results showed no statistical signiﬁcance (p \\ 0.05), MOE and MOR tended to decrease after SHT for all specimens, exception for MOE of unpeeled makino bamboo (TPmE).",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 9,
+    "linha_da_ficha": 83,
+    "afirmacao_da_ficha": "o vapor reduziu a absorção nas amostras descascadas",
+    "o_que_a_fonte_diz": "signiﬁcant changes after SHT were observed only in EPT moso bamboo specimens. That was SHT markedly reduced the water absorption in EPT specimens. In contrast, changes in water absorption in intact skin of makino and moso bamboos were slight (p \\ 0.05).",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 8,
+    "linha_da_ficha": 81,
+    "afirmacao_da_ficha": "A umidade de equilíbrio mostrou tendência geral de redução após SHT.",
+    "o_que_a_fonte_diz": "Taken together, the results indicated that both SHT and EPT reduced EMC.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "41",
+  "ficha": "contecc-2025-patologias-quiosque-coco-rio-branco.md",
+  "identificacao": {
+   "titulo": "Patologias em estruturas de bambu – estudo de caso do Quiosque do Coco, Rio Branco, Acre",
+   "ano": "2025",
+   "autores": [
+    "Afonso, Dixon Gomes"
+   ],
+   "tipo_documental": "documento-institucional",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "ausente-na-fonte",
+   "fonte_primaria": "PDF integral conferido (6 páginas)",
+   "doi": "não declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "5bacbf450b3c2eb593933e77fc323797f817b7ebf17d3470d8ca0dbcf8377de9",
+   "bytes": 344125,
+   "paginas": 6,
+   "palavras": 2533,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "author": "ROLDAO LIMA JUNIOR",
+    "creator": "Microsoft® Word para Microsoft 365",
+    "producer": "Microsoft® Word para Microsoft 365",
+    "creationDate": "D:20251029163541-03'00'",
+    "modDate": "D:20251029163541-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "de5e480d1177fcef10e57b54b42edc72fa258d9a47cf439c88ab90fa0f126b9b",
+   "bytes": 13612
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 35,
+   "algarismos_citados": 177,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 17,
+   "secoes": 9,
+   "remissoes_a_pagina": 29,
+   "especies_mencionadas": []
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "UNIDADE",
+    "pagina_da_fonte": 4,
+    "linha_da_ficha": 38,
+    "afirmacao_da_ficha": "constatou 100% das 55 peças estruturais afetadas: fissuras (100% das peças, 98% do tipo longa), fotodegradação (100%), fungos manchadores (100%), 4 peças com nichos de maribondos e 2 com conexão incorreta",
+    "o_que_a_fonte_diz": "Foram identificados somente dois problemas de conexão, decorrente da execução imperfeita da boca de pescado",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 4,
+    "linha_da_ficha": 91,
+    "afirmacao_da_ficha": "cerca de 55% apresentaram mais de uma patologia",
+    "o_que_a_fonte_diz": "Destas, cerca de 55% apresentaram mais de uma patologia.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "42",
+  "ficha": "lima-2019-bambus-nativos-cadeia-conservacao.md",
+  "identificacao": {
+   "titulo": "Bambus nativos do Brasil — panorama das iniciativas para uma cadeia produtiva integrada à conservação",
+   "ano": "2019",
+   "autores": "Aline Lopes e Lima",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "Unicamp, Doutorado em Ambiente e Sociedade",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "a58ab235a126547e29a3ca498df5f8ac4b1a9717b891ddeb5682ee7098d0a809",
+   "bytes": 9276845,
+   "paginas": 375,
+   "palavras": 143657,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "author": "Aline Lima",
+    "creator": "Microsoft® Word 2010",
+    "producer": "Microsoft® Word 2010",
+    "creationDate": "D:20190906122833-03'00'",
+    "modDate": "D:20190906122833-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "44d73dc1e463321e10639aa84c158e3121e0ddea3386694e21a7357b6815d602",
+   "bytes": 27154
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 131,
+   "algarismos_citados": 440,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 9,
+   "secoes": 13,
+   "remissoes_a_pagina": 117,
+   "especies_mencionadas": [
+    "Bambusa oldhamii",
+    "Bambusa tuldoides",
+    "Bambusa vulgares",
+    "Bambusa vulgaris",
+    "Dendrocalamus giganteus",
+    "Guadua angustifolia",
+    "Guadua latifolia",
+    "Guadua weberbaueri"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 35,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "ficha de 741 palavras para tese de 375 páginas",
+    "o_que_a_fonte_diz": "a tese tem 143.657 palavras; a ficha cita zero páginas",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 190,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "apresenta a PNMCB entre os fatores favoráveis",
+    "o_que_a_fonte_diz": "'a PNMCB ainda apresenta pouca ou nenhuma influência de forma geral, devido a falta da regulamentação'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 147,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não menciona risco de invasoras",
+    "o_que_a_fonte_diz": "'o uso indiscriminado e ausência do controle e monitoramento sobre a introdução de bambus exóticos invasores foi identificado'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "43",
+  "ficha": "ficha-desempenho-sismico-bambu-concreto-puma-2014.md",
+  "identificacao": {
+   "titulo": "Evaluación del desempeño dinámico de estructuras mixtas de bambú estructural y concreto armado mediante ensayos a escala con un simulador de aceleraciones sísmicas",
+   "ano": "2014",
+   "autores": "Eduardo Puma Alvarez",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "ISSN 2310-4767",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "9880327684178b9d215cfdcfef2ebe64b14b30713034e8456ead0436e0ed1c39",
+   "bytes": 709880,
+   "paginas": 14,
+   "palavras": 4366,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "creator": "Adobe InDesign CS6 (Windows)",
+    "producer": "Adobe PDF Library 10.0.1",
+    "creationDate": "D:20141219154317-05'00'",
+    "modDate": "D:20141219154323-05'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "c9692d9011a4a09343f074a16c560d9073be6a5d3adc35c4b6e4fa7e5c244895",
+   "bytes": 18080
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 29,
+   "algarismos_citados": 292,
+   "formulas_e_unidades_compostas": 9,
+   "tabelas": 15,
+   "secoes": 9,
+   "remissoes_a_pagina": 97,
+   "especies_mencionadas": [
+    "Datas declaradas",
+    "Guadua angustifolia"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 110,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'deriva estimada de 7,6/1000'",
+    "o_que_a_fonte_diz": "'admisible para una estructura de bambú o madera... pero no para una de concreto armado que es de 7/1000'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "44",
+  "ficha": "mendonca-2018-substituicao-cimento-cinzas-bambu.md",
+  "identificacao": {
+   "titulo": "Substituição parcial do cimento Portland por cinzas de bambu",
+   "ano": "2018",
+   "autores": [
+    "Mendonça, Marcelly de Figueiredo"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "659cd786-f19e-4cd7-88d2-8977d7d2cfba",
+   "fonte_primaria": "PDF integral conferido (96 páginas)",
+   "doi": "nao declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6",
+   "bytes": 4365332,
+   "paginas": 96,
+   "palavras": 24577,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "author": "MARCELLY",
+    "creator": "Microsoft® Word 2016",
+    "producer": "Microsoft® Word 2016",
+    "creationDate": "D:20180711145930-03'00'",
+    "modDate": "D:20180711145930-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "5ed3cfc60cf7ec262d498d603bc28cc734c974f11a73ba6efe07fa7c025c881b",
+   "bytes": 5313
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 9,
+   "algarismos_citados": 55,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 10,
+   "secoes": 10,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": [
+    "Bambusa vulgaris"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 86,
+    "linha_da_ficha": 78,
+    "afirmacao_da_ficha": "- Consumo de hidróxido de cálcio mais expressivo com 10% de substituição (comportamento pozolânico).",
+    "o_que_a_fonte_diz": "Foi determinado que a temperatura de 600 ºC é a mais adequada para a produção de cinzas ... As pastas contendo 10% de substituição do cimento pelas CCB600 apresentaram menores quantidades de hidróxido de cálcio aos 56 dias, dentre todas as avaliadas",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 86,
+    "linha_da_ficha": 36,
+    "afirmacao_da_ficha": "com ganho de resistência à compressão das argamassas entre 10 e 15%",
+    "o_que_a_fonte_diz": "> Na resistência à compressão de argamassas, teores de 6% a 14% de substituição do cimento por CCB600 produziram um acréscimo de resistência, em relação à argamassa de referência, de 10 a 15% aos 28 dias;",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 67,
+    "linha_da_ficha": 76,
+    "afirmacao_da_ficha": "índice de desempenho com cimento Portland aos 28 dias superior ao exigido pela NBR 12653 (ABNT 2014)",
+    "o_que_a_fonte_diz": "A argamassa com CCB600 foi a única que superou esse valor, com um índice de 93,51%. A CCB500 apresentou 75,93% de índice e a CCB700, 84,65%.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 60,
+    "linha_da_ficha": 70,
+    "afirmacao_da_ficha": "ensaios de argamassa (resistência à compressão aos 28 dias; consumo de hidróxido de cálcio); comparação com o índice de desempenho da NBR 12653.",
+    "o_que_a_fonte_diz": "Os dados foram analisados estatisticamente ... testes de Shapiro-Wilk e Levene ... a análise de variância foi realizada pelos testes de Kruskal-wallis e ANOVA (Tukey)",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "45",
+  "ficha": "martins-2021-industrializacao-bambu-laminado.md",
+  "identificacao": {
+   "titulo": "A industrialização do bambu e a sustentabilidade: análise da potencialidade técnica do laminado colado na produção de componentes da construção civil no Brasil",
+   "ano": "2021",
+   "autores": [
+    "Martins, Gabriela de Medeiros Lopes"
+   ],
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "10482/42575",
+   "fonte_primaria": "PDF integral conferido (120 páginas)",
+   "doi": "nao declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "7f90970f427f48b308fbd5afbd070ace85b34f84a10b653545622e8cf6e53d96",
+   "bytes": 3239000,
+   "paginas": 120,
+   "palavras": 41794,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "title": "Microsoft Word - DISSERTAÇÃO_GABRIELA MARTINS",
+    "author": "Gabriela",
+    "producer": "Microsoft: Print To PDF",
+    "creationDate": "D:20210930100454-03'00'",
+    "modDate": "D:20210930100454-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "5ed95e58504565bfe8e9fda6cb9f95444a6efda00a306a55c7f313b75cc4a1d1",
+   "bytes": 6875
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 12,
+   "algarismos_citados": 76,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 11,
+   "secoes": 10,
+   "remissoes_a_pagina": 12,
+   "especies_mencionadas": []
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 77,
+    "linha_da_ficha": 58,
+    "afirmacao_da_ficha": "duas categorias de análise: sustentabilidade socioambiental/socioeconômica e projeto para produtividade/diversificação (p. 77–82)",
+    "o_que_a_fonte_diz": "mediante duas categorias principais de análise: a) a sustentabilidade socioambiental e desenvolvimento socioeconômico; b) o projeto para a produtividade e diversificação e qualidade dos produtos.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 64,
+    "linha_da_ficha": 81,
+    "afirmacao_da_ficha": "- **Adesivo:** resina de mamona (PU de óleo de rícino) sem alterar propriedades mecânicas (p. 64)",
+    "o_que_a_fonte_diz": "a utilização desse novo adesivo não altera as características mecânicas das placas em BaLC indicadas em literatura",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "VALOR",
+    "pagina_da_fonte": 56,
+    "linha_da_ficha": 67,
+    "afirmacao_da_ficha": "- **Normas:** NBR 7190/97 para BaLC; NBR 9531/86 para ripas; NBR 16828 (colmo, dez/2020); sem norma específica para BaLC (p. 56–58);",
+    "o_que_a_fonte_diz": "Recentemente, entrou em vigor a ABNT NBR 16828 (Estruturas de bambu), partes 1 e 2, sendo a primeira voltada para o projeto e a segunda para a determinação das propriedades físicas e mecânicas do bambu-colmo.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "46",
+  "ficha": "contecc-2025-especies-nativas-amazonia-construcao.md",
+  "identificacao": {
+   "titulo": "Bambu: Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil",
+   "ano": "2025",
+   "autores": [
+    "Coreia, Cândido Ricardo Tomazoni",
+    "Dias, Márcio Jorge Ribeiro",
+    "Ramos, Bernardo Antonio Silva",
+    "Souza, Fernando da Silva",
+    "Fraga, Yuri Sotero Bomfim"
+   ],
+   "tipo_documental": "documento-institucional",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "ausente-na-fonte",
+   "fonte_primaria": "PDF integral conferido (4 páginas)",
+   "doi": "não declarado na fonte"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "a12727a212d2ad54c961ae9d9dfe2dee90e0300c262cdad871f1e7790f96d0ea",
+   "bytes": 428951,
+   "paginas": 4,
+   "palavras": 1910,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "author": "ROLDAO LIMA JUNIOR",
+    "creator": "Microsoft® Word para Microsoft 365",
+    "producer": "Microsoft® Word para Microsoft 365",
+    "creationDate": "D:20251029164552-03'00'",
+    "modDate": "D:20251029164552-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "8ca7fa937616640b4966b99fd63aebdaada492d0a89dffbcb822269cba9d7aeb",
+   "bytes": 11422
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 31,
+   "algarismos_citados": 126,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 17,
+   "secoes": 9,
+   "remissoes_a_pagina": 17,
+   "especies_mencionadas": [
+    "Dendrocalamus asper",
+    "Dendrocalamus giganteus",
+    "Eucalyptus grandis",
+    "Guadua angustifolia",
+    "Guadua weberbaueri"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "NOME",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": 52,
+    "afirmacao_da_ficha": "Yuri Soter Bomfim Fraga",
+    "o_que_a_fonte_diz": "YURI SOTERO BOMFIM FRAGA",
+    "acao": "corrigido na ficha (frontmatter e tabela)"
+   }
+  ]
+ },
+ {
+  "id": "47",
+  "ficha": "pereira-2012-projeto-bambu.md",
+  "identificacao": {
+   "titulo": "Projeto Bambu — introdução de espécies, manejo, caracterização e aplicações",
+   "ano": "2012",
+   "autores": "Marco Antonio dos Reis Pereira",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "Unesp/Bauru, Livre-Docência na disciplina Design e Construção com Bambu",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "79fca736489fd7f14a863436063f1c0cdd8c23ea004accee258b3385044b921c",
+   "bytes": 2391412,
+   "paginas": 210,
+   "palavras": 41019,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "title": "SUMÀRIO",
+    "author": "pereira",
+    "creator": "Microsoft® Word 2010",
+    "producer": "Acrobat Distiller 8.1.0 (Windows)",
+    "creationDate": "D:20130425145740-03'00'",
+    "modDate": "D:20130425150626-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "80dc57f21ded0801e1d3ab52b4335a3c9cb236d6be60a21764510ca48fcf8cfb",
+   "bytes": 5574
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 13,
+   "algarismos_citados": 57,
+   "formulas_e_unidades_compostas": 1,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 4,
+   "especies_mencionadas": [
+    "Bambusa vulgaris",
+    "Dendrocalamus giganteus",
+    "Melocanna baciffera",
+    "Thyrsostachis siamensis"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 22,
+    "linha_da_ficha": 41,
+    "afirmacao_da_ficha": "A produtividade de 50–60 t/ha citada na revisão é de GOMIDE et al. (1988), não resultado da tese.",
+    "o_que_a_fonte_diz": "No Brasil, os valores observados para a espécie Bambusa vulgaris seriam da ordem de 10 t/ha (GOMIDE et al., 1988), ou ainda 50 a 60 t/ha para  a espécie Dendrocalamus giganteus  em desenvolvimento na Unesp de Bauru-SP (PEREIRA & BERALDO, 2008).",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 89,
+    "linha_da_ficha": 35,
+    "afirmacao_da_ficha": "Introdução de 20 espécies de bambu entouceirante (gêneros Bambusa, Dendrocalamus, Guadua, Gigantochloa, Melocanna e Phyllostachys).",
+    "o_que_a_fonte_diz": "somente foram introduzidas espécies entouceirantes, como as pertencentes aos gêneros Bambusa, Dendrocalamus, Guadua e Gigantoclhoa, sendo preteridas as espécies alastrantes, como as pertencentes principalmente ao gênero Phyllostachis.",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 131,
+    "linha_da_ficha": 59,
+    "afirmacao_da_ficha": "MOE de compressão NÃO é confiável (ausência de extensômetro).",
+    "o_que_a_fonte_diz": "A ausência de extensômetro nos corpos de prova foi responsável pela obtenção de valores aquém dos esperados.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 150,
+    "linha_da_ficha": 58,
+    "afirmacao_da_ficha": "Condições: adesivo Cascorez 2590 e Waterbond; prensagem a frio; umidade ~11%.",
+    "o_que_a_fonte_diz": "as amostras foram todas confeccionadas como uma mistura de ripas provenientes das três regiões, A , B e C indistintamente, sendo todas coladas com o adesivo Cascorez 2590.",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "AUSENTE_NA_FONTE",
+    "pagina_da_fonte": 188,
+    "linha_da_ficha": 63,
+    "afirmacao_da_ficha": "A tese descreve extensão no assentamento Horto de Aimorés como componente qualitativo (aproximação, capacitação, Associação Viverde).",
+    "o_que_a_fonte_diz": "O projeto de extensão em desenvolvimento junto à comunidade do Assentamento Rural Horto de Aimorés, está propiciando a capacitação e transferência de conhecimento na cadeia produtiva do bambu",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "48",
+  "ficha": "laroque-2022-liquido-pirolenhoso-pinus.md",
+  "identificacao": {
+   "titulo": "Uso do líquido pirolenhoso na preservação da madeira de Pinus elliottii",
+   "ano": "2022",
+   "autores": "Fabiana Fernandes Laroque",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "UFPel, Mestrado em Ciências Ambientais",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "bdcb7a683fb486e193553748d7ac36366fe894ea639e6da45a326e2f9e254a90",
+   "bytes": 938791,
+   "paginas": 68,
+   "palavras": 16234,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "a38bb49be0f5e2d56cc9f2004913ddfe59d53c5387c8ee59e908a000898bf8b7",
+   "bytes": 17848
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 49,
+   "algarismos_citados": 374,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 85,
+   "especies_mencionadas": [
+    "Pinus elliottii",
+    "Trametes versicolor"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 54,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'os tratamentos não aumentaram a resistência à compressão'",
+    "o_que_a_fonte_diz": "'o tratamento por imersão (T3) conferiu maior resistência a compressão às amostras atacadas pelos cupins'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 33,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Compara controle, autoclave e imersão'",
+    "o_que_a_fonte_diz": "'Ao todo foram confeccionados 180 CPs' — sem desenho experimental na ficha",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "49",
+  "ficha": "silveira-2015-controle-dinoderus.md",
+  "identificacao": {
+   "titulo": "Avaliação do controle sustentável do caruncho Dinoderus minutus em pós-colheita de bambu",
+   "ano": "2015",
+   "autores": "Edilson Soares da Silveira",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "UCDB, Doutorado em Ciências Ambientais e Sustentabilidade Agropecuária",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "6faa2da25ae58de94183a3bc7749961454f9f20cd8f5ce6fe347d21a57bb975d",
+   "bytes": 1849716,
+   "paginas": 160,
+   "palavras": 40947,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "author": "Prof Edilso",
+    "creator": "Microsoft® Word 2013",
+    "producer": "Microsoft® Word 2013",
+    "creationDate": "D:20150701080828-03'00'",
+    "modDate": "D:20150701080828-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "ec1b09e6d88bb8eec7c48cf064efcaef8ce1d5aad09420f0c4128992d4ec333f",
+   "bytes": 20962
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 57,
+   "algarismos_citados": 446,
+   "formulas_e_unidades_compostas": 1,
+   "tabelas": 29,
+   "secoes": 9,
+   "remissoes_a_pagina": 99,
+   "especies_mencionadas": [
+    "Anacardium occidentale",
+    "Dinoderus minutus"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 87,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "ficha de 419 palavras para tese de 160 páginas",
+    "o_que_a_fonte_diz": "40.947 palavras no original; 1 citação de página na ficha",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 87,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não registra o resultado do ensaio de LCC",
+    "o_que_a_fonte_diz": "'apenas as concentrações de 0,05 e 0,09 mg/mL apresentaram efeito de repelência... O efeito de repelência a 0,03 mg/mL de LCC foi equivalente à testemunha'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 81,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "não registra que a fonte diverge de si mesma",
+    "o_que_a_fonte_diz": "resumo diz 'a dose de 0,03 mg/mL repeliu 56 carunchos diferindo da testemunha'; resultados (p.87) dizem o contrário",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "50",
+  "ficha": "silva-2011-tratamento-pirolenhoso-bambu.md",
+  "identificacao": {
+   "titulo": "Tratamento de bambu com ácido pirolenhoso contra a deterioração por brocas",
+   "ano": "2011",
+   "autores": "Rodolfo Gomes da Silva",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "Unicamp/FEAGRI, Mestrado em Engenharia Agrícola",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c",
+   "bytes": 6103773,
+   "paginas": 157,
+   "palavras": 34073,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "title": "(Microsoft Word - TRATAMENTO DE BAMBU COM \\301CIDO PIROLENHOSO CONTRA A DETERIORA\\307\\303O POR BROCAS)",
+    "author": "Osmar",
+    "creator": "PScript5.dll Version 5.2",
+    "producer": "GPL Ghostscript 8.56",
+    "creationDate": "D:20110919212948Z",
+    "modDate": "D:20111215121253-02'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "edada49ea692871ea11174c0515abe4fec8de5429474739ae229af12f2e7185d",
+   "bytes": 4089
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 13,
+   "algarismos_citados": 28,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": [
+    "Dinoderus minutus"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 61,
+    "linha_da_ficha": 23,
+    "afirmacao_da_ficha": "O ensaio de 20 semanas não permitiu demonstrar durabilidade nem diferença estatística entre tratamentos; essa limitação é central para interpretar o trabalho.",
+    "o_que_a_fonte_diz": "O teste de Tukey apontou diferenças entre os resultados encontrados para a diluição B (10%) e aqueles encontrados para as diluições C (20%) e D (30%). ... O Teste de Tukey apontou diferenças entre os resultados encontrados para a diluição C (20%) e as demais diluições (A, B e D) e testemunhas (T).",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 61,
+    "linha_da_ficha": 49,
+    "afirmacao_da_ficha": "A variação do pulso ultrassônico foi pequena e não diferenciou os tratamentos.",
+    "o_que_a_fonte_diz": "Os resultados, portanto, apontam para diferença significativa na variação da VPU entre a diluição B (10%) e as diluições C (20%) e D (30%) (Tabela 17).",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 73,
+    "linha_da_ficha": 48,
+    "afirmacao_da_ficha": "Dez dos onze corpos atacados apresentaram ataque na região do nó.",
+    "o_que_a_fonte_diz": "Dos 11 corpos de prova com sinais de penetração dos insetos, 10 foram atacados na região do nó, evidenciando a preferência dos insetos por estas regiões ricas em amido",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "51",
+  "ficha": "pandoli-ghavami-sa-2023-microrreator-bambu.md",
+  "identificacao": {
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "BR 102019003286-3 B1",
+   "fonte_primaria": "carta-patente integral conferida, 35 páginas"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "e93a34befb43a11fcf156389717501ca9040dda2a65199dd5e25b5a9de3f66ac",
+   "bytes": 2449222,
+   "paginas": 35,
+   "palavras": 8068,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "creator": "PDFium",
+    "producer": "PDFium",
+    "creationDate": "D:20230618202036"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "b9ae8340d1286b0099ba0a5e56789dd9a2b9473398656e38a5d85cfc225f1c2c",
+   "bytes": 4406
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 23,
+   "algarismos_citados": 49,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 8,
+   "remissoes_a_pagina": 1,
+   "especies_mencionadas": []
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": 21,
+    "afirmacao_da_ficha": "Patente brasileira **BR 102019003286-3 B1**, intitulada *Processo de obtenção de microrreator capilar de bambu, microrreator capilar de bambu e seus usos*.",
+    "o_que_a_fonte_diz": "(54) Título: PROCESSO DE CORTE E TRATAMENTO DO BAMBU NATURAL, DISPOSITIVO LIGNOCELULÓSICO, PROCESSO DE DEPOSIÇÃO CATALÍTICA E UM MICRORREATOR CATALÍTICO LIGNOCELULÓSICO",
+    "acao": null
+   },
+   {
+    "gravidade": "menor",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 28,
+    "linha_da_ficha": 41,
+    "afirmacao_da_ficha": "As reivindicações abrangem o processo de preparação, o microrreator obtido e seus usos em síntese química.",
+    "o_que_a_fonte_diz": "25. MICRORREATOR CATALÍTICO LIGNOCELULÓSICO (220), de acordo com a reivindicação 18, caracterizado pelo metal com propriedade catalítica ser o ferro.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "52",
+  "ficha": "martins-2017-licor-pirolenhoso-antifungico.md",
+  "identificacao": {
+   "titulo": "Potencial da ação antifúngica do licor pirolenhoso de Hovenia dulcis a fungos xilófagos in vitro",
+   "ano": "2017",
+   "autores": "Vinicius Cantazini Martins",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "UTFPR, Trabalho de Conclusão em Engenharia Florestal",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "e853524f80dbdb9f40c3ebc31b7874d7c74b592212b2427fcb396503ce00936c",
+   "bytes": 1890013,
+   "paginas": 39,
+   "palavras": 8610,
+   "metadados_do_pdf": {
+    "format": "PDF 1.5",
+    "author": "Vinícius Cantazini",
+    "creator": "Microsoft® Word 2013",
+    "producer": "Microsoft® Word 2013",
+    "creationDate": "D:20170914174543-03'00'",
+    "modDate": "D:20170914174543-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "3628b2a21f7f1995a1e260eeddb7dfd470fb025d95cfd97217fb4d332e678e49",
+   "bytes": 14287
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 33,
+   "algarismos_citados": 226,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 58,
+   "especies_mencionadas": [
+    "Crescimento micelial",
+    "Eucalyptus benthamii",
+    "Hovenia dulcis",
+    "Neolentinus lepideus",
+    "Trametes versicolor"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 30,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'Houve inibição'",
+    "o_que_a_fonte_diz": "'nenhum teste não paramétrico mostrou-se eficiente para os dados do experimento'",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 26,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "'ensaio in vitro em BDA com concentrações do licor'",
+    "o_que_a_fonte_diz": "'8 repetições em 6 tratamentos, totalizando 48 amostras por fungus'",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "53",
+  "ficha": "moreira-silva-2022-bambu-protendido.md",
+  "identificacao": {
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "BR PI 1106035-2 B1",
+   "fonte_primaria": "carta-patente integral conferida, 15 páginas"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "f35e46764074f11a7319de082ef782ce59eff4f49efc16f1d83e55abd684de21",
+   "bytes": 11044370,
+   "paginas": 15,
+   "palavras": 4182,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "producer": "iText® 5.5.13.1 ©2000-2019 iText Group NV (AGPL-version); modified using iText® 5.5.13.1 ©2000-2019 iText Group NV (AGPL-version)",
+    "creationDate": "D:20220427005809-03'00'",
+    "modDate": "D:20220427005809-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "5a4d2ca2c84ce4759638634ab2a537e26df8b7262905b369f6104f55de2b93ab",
+   "bytes": 4230
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 23,
+   "algarismos_citados": 39,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 8,
+   "remissoes_a_pagina": 2,
+   "especies_mencionadas": []
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 11,
+    "linha_da_ficha": 41,
+    "afirmacao_da_ficha": "A patente reivindica o elemento, seu processo de produção e usos estruturais.",
+    "o_que_a_fonte_diz": "1. Dispositivo de bambu protendido, caracterizado por compreender, pelo menos, um elemento central (1), que é conectado a, pelo menos, um sistema de espaçadores (Figura 2) ... 14. Dispositivo de bambu protendido, de acordo com as reivindicações 1 a 13, caracterizado por compreender meios de sustentação ou de estruturação como viga, lastro ou mastro; utilizando o bambu.",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "SUJEITO",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": 21,
+    "afirmacao_da_ficha": "Patente brasileira **PI 1106035-2 B1**, intitulada *Elemento estrutural de bambu protendido, processo de produção do mesmo, e, uso do mesmo*.",
+    "o_que_a_fonte_diz": "(54) Título: DISPOSITIVO DE BAMBU PROTENDIDO",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "54",
+  "ficha": "pena-2013-coleopteros-banisteriopsis.md",
+  "identificacao": {
+   "titulo": "Coleópteros das famílias Bostrichidae e Curculionidae associados a Banisteriopsis caapi",
+   "ano": "2013",
+   "autores": "Rebeca Cristina Pena",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "UFSCar, Mestrado em Agroecologia e Desenvolvimento Rural",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "77456c5fb06fd95bc64fda80f59b4936bc28e22fb6feea5803d0f41041bfdc37",
+   "bytes": 4366223,
+   "paginas": 165,
+   "palavras": 43943,
+   "metadados_do_pdf": {
+    "format": "PDF 1.6",
+    "title": "Microsoft Word - dissertacao_Rebeca_colorido_Flechtmann",
+    "author": "bdtd",
+    "creator": "PScript5.dll Version 5.2.2",
+    "producer": "Acrobat Distiller 9.5.5 (Windows)",
+    "creationDate": "D:20131206151900-02'00'",
+    "modDate": "D:20131210165550-02'00'",
+    "encryption": "Standard V4 R4 128-bit AES"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "8aa5e8a870b689f84aed00a377e08aee407819967f8885686579be29b3084c7a",
+   "bytes": 3765
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 11,
+   "algarismos_citados": 17,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 1,
+   "especies_mencionadas": [
+    "Banisteriopsis caapi",
+    "Dinoderus minutus",
+    "Xyleborus picea"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 80,
+    "linha_da_ficha": 59,
+    "afirmacao_da_ficha": "**Não autoriza tratar as espécies capturadas como pragas do bambu** — a associação é com outro hospedeiro.",
+    "o_que_a_fonte_diz": "Espécie cosmopolita, provavelmente de origem oriental, D. minutus Fab. apresenta ampla distribuição nas regiões tropicais e subtropicais ... São polífagas, e preferencialmente atacam diversas espécies de bambu (Bambusa spp.) (LIMA, 1936; FISHER, 1950; LIMA, 1953; GARCIA e MORRELL, 2009), raízes de timbó ... Os principais pontos de entrada dos adultos são nos fins de corte dos colmos, mas também podem ganhar acesso através dos ramos laterais, corte nodais, e feridas na casca. Além dos danos diretos por perfuração, as larvas se alimentam dentro do colmo (GARCIA e MORRELL, 2009).",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "55",
+  "ficha": "pimentel-tratamento-bi-oleo-bambu.md",
+  "identificacao": {
+   "titulo": "Método de tratamento térmico bi-óleo aplicado ao bambu",
+   "ano": "s.d.",
+   "autores": "Giselle Lemos Amorim de Cerqueda Pimentel",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "PUC-Rio, Departamento de Engenharia Civil; autoria e orientação declaradas",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35",
+   "bytes": 327793,
+   "paginas": 7,
+   "palavras": 2503,
+   "metadados_do_pdf": {
+    "format": "PDF 1.3",
+    "title": "(Microsoft Word - Relat\\363rioPIBICJulho2010.doc)",
+    "author": "g08106338",
+    "creator": "PScript5.dll Version 5.2",
+    "producer": "GPL Ghostscript 8.15",
+    "creationDate": "D:20100804150627",
+    "modDate": "D:20100804150627"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "5a072a2a08347afd115731fb1a8f3a7dc9b64701201e2a2dfbbfa56ae0c45900",
+   "bytes": 13571
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 23,
+   "algarismos_citados": 177,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 21,
+   "secoes": 9,
+   "remissoes_a_pagina": 67,
+   "especies_mencionadas": [
+    "Dendrocalamus giganteus"
+   ]
+  },
+  "veredito": "DIVERGE",
+  "achados": [
+   {
+    "gravidade": "material",
+    "tipo": "OMISSAO",
+    "pagina_da_fonte": 3,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "descreve o método sem parâmetros",
+    "o_que_a_fonte_diz": "'banho de óleo de colza quente entre 110°C e 200°C (geralmente próximo a 140°C) por aproximadamente 10 minutos'; segundo banho de linhaça (p.4)",
+    "acao": null
+   },
+   {
+    "gravidade": "material",
+    "tipo": "COBERTURA",
+    "pagina_da_fonte": 1,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "ficha de 362 palavras",
+    "o_que_a_fonte_diz": "2.631 palavras na fonte; zero localizador de página",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "56",
+  "ficha": "embrapa-2007-extrato-pirolenhoso.md",
+  "identificacao": {
+   "titulo": "Técnicas para produção de extrato pirolenhoso para uso agrícola",
+   "ano": "2007",
+   "autores": "Ângela Diniz Campos",
+   "tipo_documental": "documento-institucional",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "Embrapa Clima Temperado, Circular Técnica 65, ISSN 1981-5999",
+   "fonte_primaria": "PDF integral conferido"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "0c65ad4508ffa69f0e9b3359605bb2c352f3c545f42c9ef61dd99fe94e512e75",
+   "bytes": 148240,
+   "paginas": 8,
+   "palavras": 3712,
+   "metadados_do_pdf": {
+    "format": "PDF 1.2",
+    "title": "CIRCULAR TÉCNICA_62_WALKYRIA",
+    "author": "Administrador",
+    "subject": "CIRCULAR TÉCNICA_62_WALKYRIA",
+    "creator": "Adobe PageMaker 7.0",
+    "producer": "Acrobat Distiller 5.0 (Windows)",
+    "creationDate": "D:20080812110808-03'00'",
+    "modDate": "D:20080812110820-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "f1f5d5aaef7d0822aa4720a29ec321c771dd1f9dfe00f6b794ee28bc464afe45",
+   "bytes": 3250
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 10,
+   "algarismos_citados": 22,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": []
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "NEGATIVA_INDEVIDA",
+    "pagina_da_fonte": 4,
+    "linha_da_ficha": 71,
+    "afirmacao_da_ficha": "**Não autoriza concluir nada sobre bambu**: o documento trata de uso agrícola, não de tratamento de material construtivo.",
+    "o_que_a_fonte_diz": "No Brasil, a maioria da madeira para este fim é proveniente de eucalipto, pinus, bambu e acácia negra no Rio Grande do Sul. ... O bambu produz um extrato pirolenhoso com teor aproximado de 1,4% de ácido acético e deve evitar a queima quando contaminado com pesticidas, provenientes de cercas antigas.",
+    "acao": null
+   }
+  ]
+ },
+ {
+  "id": "57",
+  "ficha": "scharfenberg-2020-dissertacao-bambu-cobre-boro.md",
+  "identificacao": {
+   "titulo": "Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro",
+   "ano": "2020",
+   "autores": "Hugo Rocha Scharfenberg",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "identificador": "sem-doi-registrado",
+   "fonte_primaria": "PDF integral, 101 páginas, baixado do repositório BDTD/UFTM em 2026-11-30"
+  },
+  "original": {
+   "arquivo": "scharfenberg-2020-dissertacao-dendrocalamus-cobre-boro.pdf",
+   "sha256": "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8",
+   "bytes": 2356041,
+   "paginas": 101,
+   "palavras": 22298,
+   "metadados_do_pdf": {
+    "format": "PDF 1.7",
+    "producer": "PDF Candy",
+    "creationDate": "D:20200220150218Z",
+    "modDate": "D:20200629111421-03'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "ce4ead9bf6b691b8b63fa27e2915516801d4cfaea0a016646775e6f79bc19c65",
+   "bytes": 8880
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 15,
+   "algarismos_citados": 77,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 5,
+   "remissoes_a_pagina": 15,
+   "especies_mencionadas": [
+    "Bambusa tuldoides",
+    "Dendrocalamus asper",
+    "Gloeophyllum trabeum",
+    "Lactuca sativa",
+    "Phyllostachys aurea",
+    "Postia placenta",
+    "Trametes versicolor"
+   ]
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": [
+   {
+    "gravidade": "menor",
+    "tipo": "AUSENTE_NA_FONTE",
+    "pagina_da_fonte": 6,
+    "linha_da_ficha": null,
+    "afirmacao_da_ficha": "justificativa do trabalho (p. 7) diz que os tratamentos 'usualmente indo contra a ineficiência...'",
+    "o_que_a_fonte_diz": "a frase é do RESUMO/justificativa em português na p. 6 ('muitas vezes esbarram na ineficiência ou no alto impacto ambiental'); a p. 7 é o abstract em inglês",
+    "acao": "referência de página corrigida e citação ajustada ao texto português"
+   }
+  ]
+ },
+ {
+  "id": "58",
+  "ficha": "gauss-2023-tratamentos-bambu-palestra.md",
+  "identificacao": {
+   "titulo": "Tratamentos para bambu — palestra de Christian Gauss",
+   "ano": "2023",
+   "autores": "Christian Gauss",
+   "tipo_documental": "material-didatico-institucional",
+   "estado_documental": "em-revisao-documental",
+   "fonte_primaria": "captura integral conferida"
+  },
+  "original": {
+   "arquivo": "original.pdf",
+   "sha256": "e00f8cb9c5fb6aae8349b2521047b0fdae9dd2cc1e81efb8f0b66e25a107f84e",
+   "bytes": 136685,
+   "paginas": 12,
+   "palavras": 3774,
+   "metadados_do_pdf": {
+    "format": "PDF 1.4",
+    "creator": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) obsidian/1.4.16 Chrome/114.0.5735.289 Electron/25.8.1 Safari/537.36",
+    "producer": "Skia/PDF m114",
+    "creationDate": "D:20240207205330+00'00'",
+    "modDate": "D:20240207205330+00'00'"
+   }
+  },
+  "ficha_conferida": {
+   "sha256": "f37101529c04c307214415ae5da96a3c914e204b4d9b6d726995bd0ee4fe2df2",
+   "bytes": 4552
+  },
+  "medido_na_ficha": {
+   "afirmacoes_em_prosa": 12,
+   "algarismos_citados": 22,
+   "formulas_e_unidades_compostas": 0,
+   "tabelas": 0,
+   "secoes": 9,
+   "remissoes_a_pagina": 0,
+   "especies_mencionadas": []
+  },
+  "veredito": "FIEL_COM_RESSALVA",
+  "achados": []
+ }
+]

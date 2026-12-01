@@ -100,3 +100,16 @@ A publicação é uma referência de entrada para pesquisas sobre ligações em 
 **Referência:** HONG, Chaokun et al. Review on connections for original bamboo structures. *Journal of Renewable Materials*, v. 7, n. 8, p. 713–730, 2019. DOI: [10.32604/jrm.2019.07647](https://doi.org/10.32604/jrm.2019.07647).
 
 > Fonte integral e extração por página preservadas em área privada para conferência documental. A licença da ficha não altera os direitos do artigo analisado.
+
+## Localização por página (conferência 2026-11-30)
+
+A ficha não trazia localizador por afirmação. As páginas abaixo foram conferidas por extração do PDF
+custodiado (fólio impresso da revista, conferido contra a numeração do PDF), para que toda afirmação
+derivada desta revisão possa ser ancorada.
+
+- Rigidez **+29%** e resistência **+250%** com três juntas parafusadas — fólio 719.
+- Gargalo: conexão metálica sob medida "cannot be industrialized" — fólio 720.
+- Reforço com **CFRP** em conexões — fólio 724.
+- Braçadeiras de madeira (wooden clamp) — fólio 725.
+- Conclusão da revisão — fólio 726.
+- Recomendação de pesquisa futura / falta de ensaio — fólio 714.

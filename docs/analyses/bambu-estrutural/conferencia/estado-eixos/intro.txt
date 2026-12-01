@@ -1,0 +1,57 @@
+# Estado da arte — bambu estrutural
+
+**Frente:** núcleo estrutural — 24 fichas, 2.532 páginas de original.
+**Versão:** 2, refeita depois de isolar o escopo. A versão 1 (42 fichas) está retirada e arquivada.
+**Base:** fichas auditadas contra o original nas rodadas R1–R3B, e reconferidas por script nesta versão.
+**Estado:** em revisão documental. Não homologado.
+
+## O que mudou da versão 1 para esta
+
+A versão 1 foi escrita sobre 42 fichas e misturava outros corpos de pesquisa com estrutura: ecologia de
+floresta, fitorremediação, cultivo in vitro, entomologia, combustão em fogão e análise de ciclo de vida.
+O critério estava errado — classificava pelo **material citado** ("fala de bambu, entra") em vez do
+**objeto medido**.
+
+O critério desta versão é o objeto: **a obra tem de medir ou dimensionar o bambu como elemento
+construtivo** — colmo, painel, compósito, ligação, norma, sistema, patologia de obra.
+
+Consequência medida, e é o número que corrige o que eu havia dito antes:
+
+- no eixo do material, **3 de 50 âncoras** da versão 1 vinham de fora do núcleo — não 43; o eixo estava
+  substancialmente correto e foi mantido, com as três linhas de fora removidas;
+- no eixo do território, **68 de 68** — o eixo inteiro era ecologia e cadeia, e foi retirado, não
+  reaproveitado aqui;
+- no eixo de sistemas, **1 de 65**, removida.
+
+O total: **72 de 183 âncoras (39%)** da versão 1 estavam fora do núcleo, concentradas no eixo do
+território.
+
+## O que este documento sustenta
+
+Duas seções, cada afirmação com ficha e página:
+
+1. **O material estrutural** — espécies, propriedades mecânicas, painéis, compósitos, densificação.
+2. **Sistemas, ligações, normas e desempenho** — tipologias em obra, conexões, valores normativos, comportamento sísmico, patologias, fabricação.
+
+## A tese que organiza as duas seções
+
+O corpus não descreve um material com uma resistência. Descreve um material cujo número **depende de três
+escolhas anteriores à conta**: a espécie, o teor de umidade e a norma adotada.
+
+A mesma *Guadua angustifolia*, no mesmo 12% de umidade, é dimensionada com **15 MPa** de flexão na Colômbia
+e no Equador e **5 MPa** no Peru — fator 3 (`marcal-2018-normas-internacionais-bambu`, p. 122).
+
+E a orientação da lâmina decide o painel mais que a espécie: girar de paralelo para perpendicular leva o
+módulo de 25.032 MPa a 2.237 MPa (`tarverdi-2024-paineis-bambu-achatado-colado`, p. 88).
+
+Um número de bambu sem essas três informações não é comparável — e boa parte do corpus não as informa.
+
+## O que continua fora do alcance, e não é falha desta versão
+
+- **Durabilidade em serviço.** Há ensaio acelerado e há patologia retrospectiva de uma obra; não há série
+  de exposição longa com manutenção registrada.
+- **Produtividade de colmo por hectare.** Nenhuma obra do núcleo mede. Área de floresta é outro corpo de
+  pesquisa, e foi retirada junto com o eixo do território.
+- **Custo e escala industrial.** Há descrição de barreiras, não curva de custo.
+- **Transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo, com dois
+  colmos por espécie no caso mais citável.
