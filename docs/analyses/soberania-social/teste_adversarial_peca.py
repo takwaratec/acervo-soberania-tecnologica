@@ -311,6 +311,14 @@ us6, _i6 = g.analisar_obra(o6)
 (OK if us6 and us6[0].decisao == g.REV and "quebra de página" in us6[0].motivo else FALHA).append(
     f"faixa não casa através da quebra: {[(u.decisao, u.motivo[:55]) for u in us6]}")
 
+# 30 — citação repetida: a descartada não pode sumir por ter o mesmo texto da útil
+# achado v13: listar_descartadas comparava CONTEÚDO, e a ocorrência curta idêntica à útil
+# desaparecia da lista, embora a peça prometa listar cada descartada
+_txt = "«frase curta» e «uma citação longa o suficiente para passar no filtro de utilidade»"
+_desc = g.listar_descartadas(_txt, "guillemet")
+(OK if len(_desc) == 1 and _desc[0] == "frase curta" else FALHA).append(
+    f"descartada por posição, não por conteúdo: {_desc}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)

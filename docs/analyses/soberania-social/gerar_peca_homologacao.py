@@ -228,8 +228,10 @@ def listar_descartadas(texto: str, marcador: str) -> list[str]:
     `contar_descartadas` só dava o número; o parecer pediu auditoria individual, e um total
     que não se abre é um total em que não se pode confiar.
     """
-    uteis = {c[2] for c in extrair_citacoes(texto, marcador)}
-    return [m.group(1) for m in PADRAO[marcador].finditer(texto) if m.group(1) not in uteis]
+    # compara POSIÇÃO, não conteúdo: duas ocorrências do mesmo texto podem ter destinos
+    # diferentes (uma útil, outra curta) e a descartada sumia da lista
+    uteis = {c[0] for c in extrair_citacoes(texto, marcador)}
+    return [m.group(1) for m in PADRAO[marcador].finditer(texto) if m.start() not in uteis]
 
 
 def contar_descartadas(texto: str, marcador: str) -> int:
@@ -1172,7 +1174,7 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
     else:
         A("<li><strong>Integridade não conferida nesta execução:</strong> sem manifesto, a peça não "
           "afirma que os arquivos são os declarados — apenas mostra o hash do que está em disco.</li>")
-    A("<li><strong>Os números vêm do disco</strong>, e o gráfico fecha no total <em>de unidades "
+    A("<li><strong>Os números vêm das fichas e extratos lidos do disco</strong>, e o gráfico fecha no total <em>de unidades "
       "medidas</em> — não no total de citações existentes: as curtas, que o instrumento não "
       "consegue conferir, são contadas à parte e ficam fora do gráfico, declaradas em cada obra.</li>")
     A("<li><strong>Quando há mais de uma âncora na mesma frase</strong>, o pareamento escolhe a "
