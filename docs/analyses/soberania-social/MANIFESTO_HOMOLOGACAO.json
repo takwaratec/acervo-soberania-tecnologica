@@ -18,8 +18,8 @@
    "titulo": "Atlas da Violência 2024",
    "ficha": {
     "arquivo": "atlas-violencia-2024.md",
-    "bytes": 98955,
-    "sha256": "813736b971fddbf361e517a3be814b28adee93bf437238ab27e7e8f608966bee"
+    "bytes": 99032,
+    "sha256": "5776d4abec2cba2c3ff54bb157f324d6017d8756297d75cd89c6670237347c73"
    },
    "extrato": {
     "arquivo": "IPEA-ATLAS-2024.json",
@@ -46,8 +46,8 @@
    "titulo": "Du contrat social",
    "ficha": {
     "arquivo": "contrato-social-ficha.md",
-    "bytes": 225808,
-    "sha256": "7915d391cbd72f2231c4b2e5dabf6b3245473a0c9d5d6a2bac66bf11e00e3758"
+    "bytes": 225882,
+    "sha256": "8505abcc356cc0768bec51644a53dc5cd4a9643298a99edef5e5c077bc0827f1"
    },
    "extrato": {
     "arquivo": "ROUSSEAU-1762.json",
@@ -60,8 +60,8 @@
    "titulo": "Discours sur l'origine de l'inégalité",
    "ficha": {
     "arquivo": "discurso-ficha.md",
-    "bytes": 64717,
-    "sha256": "18ad179caed59f6239cd0aadbda7ec54338d2f09bba5362bd09f995f4efbe5f5"
+    "bytes": 64718,
+    "sha256": "5d45fc2feda38fd86998783ba84ca20a13abac368874e368b9c614fd8d093d29"
    },
    "extrato": {
     "arquivo": "ROUSSEAU-1755.json",
