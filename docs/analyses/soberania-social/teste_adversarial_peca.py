@@ -296,6 +296,21 @@ so("[p.N] depois de outra frase não pareia",
    "«O conselho aprovou a medida após análise detalhada». Outra frase qualquer aqui [p.10]\n",
    g.SEM_PAR)
 
+# 29 — citação que só casa atravessando a quebra de página não é literal da faixa
+# achado v12: a junção das páginas com espaço permitia "atravessar" a quebra e receber PASS
+d6 = Path(tempfile.mkdtemp())
+(d6 / "e6.json").write_text(json.dumps({"ancoragem": "pagina", "conteudo": [
+    {"pagina": 20, "texto": "Fim da vigésima: o conselho aprovou"},
+    {"pagina": 21, "texto": "a medida após análise detalhada e publicou o ato."},
+]}), encoding="utf-8")
+(d6 / "f6.md").write_text("«o conselho aprovou a medida após análise detalhada» (p.20–21)",
+                          encoding="utf-8")
+o6 = g.Obra(sigla="F6", titulo="F6", autor="A", ano="2000", ficha=d6 / "f6.md",
+            extrato=d6 / "e6.json", natureza="x", estado_git="y")
+us6, _i6 = g.analisar_obra(o6)
+(OK if us6 and us6[0].decisao == g.REV and "quebra de página" in us6[0].motivo else FALHA).append(
+    f"faixa não casa através da quebra: {[(u.decisao, u.motivo[:55]) for u in us6]}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)

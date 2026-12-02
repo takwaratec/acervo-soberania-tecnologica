@@ -527,6 +527,18 @@ def verificar(u: Unidade, idx) -> None:
             u.motivo = (f"a citação começa depois de {u.ancora} — ela atravessa a quebra de "
                         "linha da extração; a âncora declarada é a primeira linha do trecho")
             return
+    # faixa: PASS exige que o trecho esteja contíguo DENTRO DE UMA página. A junção das
+    # páginas com espaço deixa uma citação "atravessar" a quebra e passar — texto que não
+    # existe contíguo em lugar nenhum da extração.
+    if ok and u.fim is not None and u.fim != u.pagina:
+        passo = 1 if u.fim > u.pagina else -1
+        paginas = range(u.pagina, u.fim + passo, passo)
+        if not any(all(f in mapa.get(p, "") for f in frags) for p in paginas):
+            u.decisao = REV
+            u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
+            u.motivo = ("a citação só casa atravessando a quebra de página: não há página da "
+                        "faixa em que o trecho esteja contíguo")
+            return
     if ok and not u.parcial:
         u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
         u.decisao = PASS
