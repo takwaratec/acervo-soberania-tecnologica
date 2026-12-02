@@ -27,36 +27,45 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Inventário
         run: python3 scripts/inventariar_acervo.py . --markdown /tmp/inventario.md --json /tmp/inventario.json
-      - name: Declaração de conferência (A2)
-        run: python3 scripts/check_declaracao_conferencia.py .
-      - name: Escopo do diff (A7)
-        # Em push nao existe github.base_ref: o gate recebia "origin/" e derrubava o job. Push na main
-        # nao e diff de frente — o A7 so julga PR. (Perdi esta linha ao reescrever o arquivo no #120.)
-        if: github.event_name == 'pull_request'
+      - name: Declaração de conferência (A2) — no diff do PR
+        # ATE 2026-12-02 o A2 recebia a raiz e varria os 586 .md do repositorio em 34 pastas: um arquivo
+        # mal declarado de outra frente reprovava o PR de todas, e empurrava cada frente a mexer em
+        # arquivo alheio para destravar o proprio trabalho. Agora mede o diff do PR; em push na main
+        # mede o repositorio inteiro, porque ali o escopo E a casa.
         run: |
-          python3 scripts/check_escopo_do_diff.py --base "origin/${{ github.base_ref }}" \
-            --permitir docs/ --permitir scripts/ --permitir tests/ --permitir ops/ \
-            --permitir configs/ --permitir .github/ --permitir AGENTS.md --permitir AGENTS_LOCAL.md \
-            --permitir governanca/ --permitir _privado/
-      - name: Escopo da frente, lido do registro vivo (A9)
-        # A7 acima usa a lista digitada no workflow — que e mais larga que a gaveta e deixou uma PR do
-        # bambu levar 25 arquivos do cobre. Este passo nao tem lista: le o write_scope da frente em
-        # governanca/frentes/<FRENTE>.json, copia derivada de r4-claims@<sha> com hash por arquivo no
-        # MANIFESTO.json. O repositorio de governanca e privado e este e publico, entao o CI nao alcanca
-        # o ref: a copia e conferida pelo manifesto antes de medir, e divergencia e NAO_MEDIDO.
-        # PR que nao declara FRENTE=<nome> no corpo nao e medida: sai NAO_MEDIDO, nunca PASS.
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python3 scripts/check_declaracao_conferencia.py . --base "origin/${{ github.base_ref }}"
+          else
+            python3 scripts/check_declaracao_conferencia.py .
+          fi
+      - name: Escopo da frente — A7 e A9 na mesma régua
+        # ATE 2026-12-02 havia DOIS passos fazendo a mesma pergunta com réguas diferentes:
+        #   A7 recebia uma lista digitada aqui (--permitir docs/ --permitir scripts/ ...), e
+        #      `--permitir docs/` autoriza a arvore inteira: e o repositorio com nome de escopo, nao a
+        #      gaveta. O comentario do A9 registrava o dano — "deixou uma PR do bambu levar 25
+        #      arquivos do cobre". Medido: o PR #155 levou 49 de bambu-estrutural + 14 de boro + 3 de
+        #      cobre num so diff.
+        #   A9 lia o write_scope do registro vivo e bloqueava de verdade.
+        # Duas reguas discordantes nao se corrigem: se anulam — o FAIL de uma e revertido pelo PASS da
+        # outra na leitura de quem decide, e a mais larga sempre vence. Agora e UMA regua: o write_scope.
+        #
+        # O escopo vem de governanca/frentes/<FRENTE>.json, copia derivada de r4-claims@<sha> com hash
+        # por arquivo no MANIFESTO.json (o repo de governanca e privado; o CI confere o manifesto antes
+        # de medir, e divergencia e NAO_MEDIDO). PR sem FRENTE=<nome> no corpo nao e medida: exit 2.
+        # A9.3: delecao so passa com ato registrado em governanca/ELIMINACOES.json.
         if: github.event_name == 'pull_request'
         env:
           CORPO: ${{ github.event.pull_request.body }}
         run: |
           FRENTE=$(printf '%s' "$CORPO" | grep -oiE 'FRENTE=[A-Z0-9_-]+' | head -1 | cut -d= -f2)
           if [ -z "$FRENTE" ]; then
-            echo "::error::A PR nao declara FRENTE=<nome> no corpo. Sem frente declarada o escopo nao e medido (A9). A lista do A7 acima e do repositorio, nao da gaveta."
+            echo "::error::A PR nao declara FRENTE=<nome> no corpo. Sem frente declarada nao ha escopo a medir."
             exit 2
           fi
           echo "FRENTE=$FRENTE"
           python3 scripts/check_escopo_do_diff.py --base "origin/${{ github.base_ref }}" \
-            --frente "$FRENTE" --registro governanca/frentes
+            --frente "$FRENTE" --registro governanca/frentes \
+            --eliminacoes governanca/ELIMINACOES.json
       - name: Destino de custódia — só o canônico (A11)
         # Recusa documento NOVO que mande executores publicarem binário fora do destino único.
         # Mede só o que o diff adiciona: linha antiga é registro histórico e não se reescreve (A11.6).
@@ -71,19 +80,39 @@ jobs:
           fi
           exit "$RC"
       - name: Gate único — as quatro cópias da governança (A13)
-        # Registro, ledger, espelho e ponteiro precisam declarar a mesma verdade. No CI só três são
-        # alcançáveis (o ponteiro mora fora do git): as que faltam saem NAO_MEDIDO, e NAO_MEDIDO não é PASS.
+        # Registro, ledger, espelho e ponteiro precisam declarar a mesma verdade.
+        #
+        # ATE 2026-12-02 este passo tratava RC=2 como AVISO e o job ficava VERDE. O script devolve 2
+        # (NAO_SEI) porque `gov-lab` nao existe no CI: o gate NUNCA comparou nada, e o comentario acima
+        # dizia o contrario. Medido: COPIAS_MEDIDAS=1/4, VEREDITO=NAO_SEI, RC=0 -> verde.
+        #
+        # O conserto tem duas partes, e as duas importam:
+        #  (a) o espelho passa a ser conferido contra o PROPRIO manifesto — a unica copia que o CI
+        #      alcanca, e que antes so era checada quando o registro abria (nunca, no CI). Divergencia
+        #      do espelho agora REPROVA;
+        #  (b) as copias que este ambiente NAO alcanca por construcao sao DECLARADAS aqui, com motivo,
+        #      e saem nomeadas no log como FORA_DO_ALCANCE. Nao medir por ambiente e diferente de
+        #      falhar ao medir: a primeira fica visivel e datada; a segunda reprova.
+        # O veredito EM_DIA so existe quando as quatro foram medidas. Aqui o veredito e MEDIDO_PARCIAL,
+        # e o log diz exatamente quais copias continuam sem prova nesta execucao.
         if: github.event_name == 'pull_request'
         run: |
           set +e
-          python3 scripts/gate_governanca_unico.py --lab gov-lab --acervo . 2>/dev/null
+          python3 scripts/gate_governanca_unico.py --lab gov-lab --acervo . \
+            --fora-do-alcance "registro:repo de governanca e privado, nao e clonado no CI" \
+            --fora-do-alcance "ledger:mesmo motivo — vive no repo de governanca" \
+            --fora-do-alcance "ponteiro:ponteiro de runtime se escreve fora do git (HOME do operador)"
           RC=$?
           set -e
           if [ "$RC" = "2" ]; then
-            echo "::warning::Gate unico nao mediu o ponteiro de runtime (vive fora do git). Medicao local obrigatoria antes do merge."
+            echo "::error::O gate unico (A13) nao conseguiu medir nem a copia que o CI alcanca (espelho). Falhar ao medir nao e aprovar."
+            exit 2
           fi
-          # divergencia medida reprova; ausencia de copia fora do alcance do CI e aviso, nao verde
-          if [ "$RC" = "1" ]; then exit 1; fi
+          if [ "$RC" = "1" ]; then
+            echo "::error::As copias da governanca divergem (A13). Corrija a divergencia — nao o gate."
+            exit 1
+          fi
+          exit 0
       - name: Espelho de frentes íntegro (JSON válido, hash por arquivo)
         # Já foi commitado manifesto com marcador de conflito dentro: JSON inválido que só aparece quando
         # alguém lê. O espelho é derivado — conferir parseabilidade é o mínimo antes de confiar nele.

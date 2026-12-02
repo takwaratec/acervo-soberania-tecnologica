@@ -1,0 +1,15 @@
+{
+ "fonte": "docs/analyses/bambu-estrutural/conferencia/ELIMINACOES.json (BAMBU-SCIENCE) — normalizado para o gate A9.3",
+ "regra": "delecao so passa com ato registrado aqui, com sha256 do conteudo eliminado e autorizacao. Sem ato, FAIL. Eliminar ficha nao e eliminar fonte: a origem continua custodiada.",
+ "eliminacoes": [
+  {
+   "slug": "ficha-rocket-stove-cfd",
+   "caminho": "docs/analyses/bambu-estrutural/ficha-rocket-stove-cfd.md",
+   "sha256": "eea7604ba76f2fc49bb66ee7fa86f6be16b1244d05c405e1b25dd484586debb9",
+   "data": "2026-12-02",
+   "motivo": "a fonte (Design of Rocket Stove with CFD Simulation, Stefanditya 2023) nao trata de bambu: zero ocorrencia de bamboo/bambu em 14.142 caracteres extraidos; objeto e fogao a lenha.",
+   "autorizacao": "auditoria TECO de 2026-12-02, FAIL por comprovacao (0,17) e por objeto; autorizado pelo soberano em 2026-12-02",
+   "por": "FABIO_SOBERANO"
+  }
+ ]
+}
