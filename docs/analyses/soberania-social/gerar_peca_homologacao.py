@@ -52,7 +52,6 @@ def norm(s: str) -> str:
     "nao aprovado", indistinguível de "não aprovado", e a fronteira de palavra e de
     frase desaparece. Aqui só se unificam variantes do mesmo sinal. NÃO remove dígitos.
     """
-    s = s.replace("\u00ad", "")          # hífen suave: invisível na fonte, não é texto
     s = unicodedata.normalize("NFKD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = s.replace("\u00a0", " ")
@@ -112,6 +111,7 @@ class Unidade:
     distancia: int = 0
     parcial: bool = False
     omitido: str = ""
+    fonte_trecho: str = ""      # o pedaço da extração contra o qual esta unidade foi conferida
     pareamento: str = ""
 
 
@@ -357,6 +357,21 @@ def _fragmentos(literal: str) -> list[str]:
     return [norm(p) for p in re.split(r"…|\.\.\.|\[\.\.\.\]|\[…\]", literal) if len(norm(p)) >= 4]
 
 
+def _janela(corpo: str, trecho: str, folga: int = 180) -> str:
+    """Pedaço da fonte em volta do que foi comparado — para o leitor ver o contexto.
+
+    Sem isso a peça mostra a citação da ficha e pede confiança; com isso, mostra as duas
+    e o leitor confere por conta própria.
+    """
+    if not trecho:
+        return ""
+    i = corpo.find(trecho)
+    if i < 0:
+        return trecho[:400]
+    de, ate = max(0, i - folga), min(len(corpo), i + len(trecho) + folga)
+    return ("…" if de > 0 else "") + corpo[de:ate].strip() + ("…" if ate < len(corpo) else "")
+
+
 def _em_ordem(frags, corpo):
     cursor, ini, fim = 0, -1, -1
     for p in frags:
@@ -395,6 +410,7 @@ def verificar(u: Unidade, idx) -> None:
 
     ok, trecho = _em_ordem(frags, corpo)
     if ok and not u.parcial:
+        u.fonte_trecho = _janela(corpo, trecho)
         u.decisao = PASS
         u.motivo = "texto contíguo, idêntico após normalização de acento e pontuação"
         if faixa:
@@ -403,10 +419,13 @@ def verificar(u: Unidade, idx) -> None:
     if ok and u.parcial:
         u.decisao = REV
         u.omitido = trecho[:600]
+        u.fonte_trecho = _janela(corpo, frags[0])
         u.motivo = ("citação parcial: os fragmentos estão presentes e na ordem, mas a elipse "
                     "suprime trecho — negação, condição ou resultado podem estar no omitido")
         return
 
+    if ok:
+        u.fonte_trecho = _janela(corpo, trecho)
     faltando = [p for p in frags if p not in corpo]
     if not faltando:
         u.decisao = REV
@@ -426,8 +445,17 @@ def verificar(u: Unidade, idx) -> None:
         u.motivo = ("difere apenas nos dígitos — a extração pode ter intercalado número de página, "
                     "mas número trocado muda o dado: conferir no PDF")
         return
-    colado = corpo.replace(" ", "")
-    if all(p.replace(" ", "") in colado for p in frags):
+    # hífen suave (U+00AD) e quebra hifenizada da extração: idêntico só depois de
+    # apagar o sinal — logo NÃO é literal contíguo, e o veredito é REVISAR
+    semhifen = lambda s: s.replace("\u00ad", "").replace("- ", "")
+    if all(semhifen(p) in semhifen(corpo) for p in frags):
+        u.decisao = REV
+        u.motivo = ("difere só por hífen suave ou quebra hifenizada da extração "
+                    "(«ad- ministração»); conferir no PDF")
+        return
+    # sem espaços E sem hífen suave: é o caso da quebra hifenizada da extração
+    colado = re.sub(r"[\s\u00ad]", "", corpo)
+    if all(re.sub(r"[\s\u00ad]", "", p) in colado for p in frags):
         u.decisao = REV
         u.motivo = "idêntico desconsiderando espaços — hifenização da extração; conferir no PDF"
         return
@@ -610,6 +638,8 @@ article.ficha>.corpo{padding:6px 18px 18px}
 .un .orig .rot,.un .depois .rot{font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.08em;
  text-transform:uppercase;color:var(--mut);display:block;margin-bottom:6px}
 .un .orig q{font-family:Georgia,serif}
+.un .orig .fonte{display:block;font:15px/1.55 Georgia,serif;color:#2f2f2f;background:#fff;
+ border-left:3px solid #cfc6b2;padding:8px 11px;margin-top:4px;overflow-wrap:break-word}
 .un .orig q::before{content:"\\201C"}.un .orig q::after{content:"\\201D"}
 .un .depois{padding:10px 12px;font-size:14px}
 .kv{display:grid;grid-template-columns:150px 1fr;gap:2px 12px;font-size:13px}
@@ -892,8 +922,16 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
             A(f'<div class="topo"><span class="selo {u.decisao}">{u.decisao}</span>'
               f'<span>{escape(u.oid)}</span><span>·</span><span>{escape(u.ancora)}</span>'
               f'<span>·</span><span>{escape(u.onde[:52])}</span></div>')
-            A(f'<div class="orig"><span class="rot">No original — {escape(u.ancora)}</span>'
+            A('<div class="orig"><span class="rot">Como a ficha cita</span>'
               f'<q>{escape(u.literal)}</q></div>')
+            if u.fonte_trecho:
+                A('<div class="orig"><span class="rot">O que a fonte diz em '
+                  f'{escape(u.ancora)}</span>'
+                  f'<span class="fonte">{escape(u.fonte_trecho)}</span></div>')
+            else:
+                A('<div class="orig"><span class="rot">O que a fonte diz</span>'
+                  '<span class="fonte mut">não foi possível extrair o trecho desta unidade — '
+                  'a unidade está sem confronto direto nesta peça</span></div>')
             A('<div class="depois"><span class="rot">Na ficha</span><dl class="kv">')
             A(f'<dt>âncora</dt><dd>{escape(u.ancora)}</dd>')
             A(f'<dt>onde na ficha</dt><dd>{escape(u.onde[:90])}</dd>')
@@ -958,8 +996,11 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
     else:
         A("<li><strong>Integridade não conferida nesta execução:</strong> sem manifesto, a peça não "
           "afirma que os arquivos são os declarados — apenas mostra o hash do que está em disco.</li>")
-    A("<li><strong>Os números vêm do disco</strong> e o gráfico fecha no total porque todas as categorias "
-      "entram nele. Isso prova aritmética interna, não integridade dos arquivos de origem.</li>")
+    A("<li><strong>Os números vêm do disco</strong>, e o gráfico fecha no total <em>de unidades "
+      "medidas</em> — não no total de citações existentes: as curtas, que o instrumento não "
+      "consegue conferir, são contadas à parte e ficam fora do gráfico, declaradas em cada obra.</li>")
+    A("<li><strong>Âncoras sem par aparecem só no inventário</strong>, como contagem por obra: "
+      "elas não viram linha individual porque não há citação a que pertençam nesta conferência.</li>")
     A("</ul></section></main>")
 
     A('<footer><div class="in"><strong>Peça de homologação — não homologa.</strong> Gerada por script. '

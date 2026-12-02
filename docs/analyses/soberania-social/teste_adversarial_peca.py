@@ -156,6 +156,27 @@ a10 = [u for u in us if u.ancora in ("l.10", "l.11")]
 (OK if len({u.ancora for u in a10}) == len(a10) else FALHA).append(
     f"âncora não reutilizada: {[(u.ancora, u.decisao) for u in us]}")
 
+# 15 — HÍFEN SUAVE na fonte: a citação sem hífen não pode ser PASS
+# o parecer v3 do Teco: norm apagava U+00AD e duas strings diferentes ficavam iguais
+so("hífen suave na fonte",
+   {10: "O relatório trata da co\u00adoper ação entre os órgãos do sistema."},
+   "«O relatório trata da cooperação entre os órgãos do sistema» (l.10)", g.REV)
+
+# 16 — toda unidade pareada tem de carregar o trecho da FONTE usado na comparação,
+# senão a peça promete mostrar o original e mostra a citação da ficha
+d = Path(tempfile.mkdtemp())
+(d / "e.json").write_text(json.dumps({
+    "ancoragem": "linha",
+    "conteudo": [{"linha": 10, "pagina": 1,
+                  "texto": "Antes disso, o conselho aprovou a medida após análise detalhada. Depois, encerrou."}]
+}), encoding="utf-8")
+(d / "f.md").write_text("«o conselho aprovou a medida após análise detalhada» (l.10)", encoding="utf-8")
+o = g.Obra(sigla="T", titulo="T", autor="A", ano="2000", ficha=d / "f.md",
+           extrato=d / "e.json", natureza="x", estado_git="y")
+us, _inv = g.analisar_obra(o)
+(OK if us and us[0].decisao == g.PASS and len(us[0].fonte_trecho) > len(us[0].literal)
+ else FALHA).append(f"trecho da fonte vem junto: {[(u.decisao, len(u.fonte_trecho)) for u in us]}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)
