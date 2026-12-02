@@ -46,13 +46,13 @@ EQUIV = {"\u2013": "-", "\u2014": "-", "\u2212": "-", "\u2010": "-", "\u2011": "
 
 
 def norm(s: str) -> str:
-    """Minúsculas, sem acento, **com a pontuação**.
+    """Minúsculas, sem acento canônico, **com a pontuação**.
 
     Apagar a pontuação não é normalização, é edição: "não—aprovado" vira
     "nao aprovado", indistinguível de "não aprovado", e a fronteira de palavra e de
     frase desaparece. Aqui só se unificam variantes do mesmo sinal. NÃO remove dígitos.
     """
-    s = unicodedata.normalize("NFKD", s)
+    s = unicodedata.normalize("NFD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = s.replace("\u00a0", " ")
     for de, para in EQUIV.items():
@@ -61,14 +61,14 @@ def norm(s: str) -> str:
 
 
 def norm_mapa(s: str) -> tuple[str, list[int]]:
-    """Normaliza e devolve, para cada caractere normalizado, sua posição no original.
+    """Normaliza (NFD canônico) e devolve, por caractere normalizado, a posição no original.
 
     Existe porque a peça compara texto normalizado e precisa MOSTRAR texto bruto: sem o
     mapa, o trecho exibido sai em minúsculas e sem acento, que não é o que a fonte diz.
     """
     saida, mapa = [], []
     for i, c in enumerate(s):
-        d = unicodedata.normalize("NFKD", c)
+        d = unicodedata.normalize("NFD", c)
         d = "".join(x for x in d if not unicodedata.combining(x))
         d = EQUIV.get(d, d).lower()
         for x in d:
@@ -519,6 +519,16 @@ def verificar(u: Unidade, idx) -> None:
                     "(«ad- ministração»); conferir no PDF")
         return
     # sem espaços E sem hífen suave: é o caso da quebra hifenizada da extração
+    # ligadura tipográfica (ﬁ, ﬂ) e formas de compatibilidade: mesma palavra no PDF, mas
+    # não é o mesmo texto. Casar só assim é REVISAR, nunca PASS.
+    comp = lambda t: re.sub(r"\s+", " ",
+                            "".join(c for c in unicodedata.normalize("NFKD", t)
+                                    if not unicodedata.combining(c)).lower()).strip()
+    if all(comp(p) in comp(corpo) for p in frags):
+        u.decisao = REV
+        u.motivo = ("difere só por ligadura ou forma de compatibilidade Unicode da extração "
+                    "(ﬁ, ﬂ, ²) — a grafia do PDF não é a da citação; conferir no PDF")
+        return
     colado = re.sub(r"[\s\u00ad]", "", corpo)
     if all(re.sub(r"[\s\u00ad]", "", p) in colado for p in frags):
         u.decisao = REV
@@ -908,7 +918,7 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
 
     A('<section id="panorama"><h2><span class="badge">2</span>Panorama</h2><div class="grid">')
     A(f'<div class="card"><span class="n">{len(dados)}</span><span class="l">obras fichadas</span></div>')
-    A(f'<div class="card"><span class="n">{total}</span><span class="l">unidades pareadas</span></div>')
+    A(f'<div class="card"><span class="n">{total}</span><span class="l">unidades medidas</span></div>')
     for estado in ESTADOS:
         if c.get(estado):
             A(f'<div class="card"><span class="n">{c[estado]}</span>'
@@ -1068,6 +1078,13 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
     A("<li><strong>Os números vêm do disco</strong>, e o gráfico fecha no total <em>de unidades "
       "medidas</em> — não no total de citações existentes: as curtas, que o instrumento não "
       "consegue conferir, são contadas à parte e ficam fora do gráfico, declaradas em cada obra.</li>")
+    A("<li><strong>Quando há mais de uma âncora na mesma frase</strong>, o pareamento escolhe a "
+      "mais próxima e a unidade declara isso. A escolha é por estrutura, mas o desempate é por "
+      "proximidade — e proximidade não prova que aquela âncora seja a daquela citação.</li>")
+    A("<li><strong>A detecção de citações usa um marcador por obra</strong> (« » ou aspas retas), "
+      "declarado no config. Citação escrita com o outro marcador não é encontrada — nem contada "
+      "como descartada. O total mede o que o marcador declarado alcança, não toda citação do "
+      "texto.</li>")
     A("<li><strong>Âncoras sem par aparecem só no inventário</strong>, como contagem por obra: "
       "elas não viram linha individual porque não há citação a que pertençam nesta conferência.</li>")
     A("</ul></section></main>")

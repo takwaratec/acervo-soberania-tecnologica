@@ -192,6 +192,12 @@ us, _inv = g.analisar_obra(o)
 (OK if us and us[0].decisao == g.REV else FALHA).append(
     f"janela não dá PASS fora da linha declarada: {[(u.decisao, u.motivo[:40]) for u in us]}")
 
+# 18 — LIGADURA Unicode não pode virar PASS por expansão de compatibilidade
+# achado v5 do Teco: NFKD expandia ﬁ (U+FB01) para "fi" e duas grafias diferentes casavam
+so("ligadura não casa",
+   {10: "A ﬁdelidade do relatório foi verificada pelo conselho competente."},
+   "«A fidelidade do relatório foi verificada pelo conselho competente» (l.10)", g.REV)
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)
