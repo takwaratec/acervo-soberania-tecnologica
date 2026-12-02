@@ -69,9 +69,23 @@ jobs:
       - name: Destino de custódia — só o canônico (A11)
         # Recusa documento NOVO que mande executores publicarem binário fora do destino único.
         # Mede só o que o diff adiciona: linha antiga é registro histórico e não se reescreve (A11.6).
+        #
+        # ATE 2026-12-02 no push para a main o passo recebia `--base origin/` — `github.base_ref` e
+        # vazio em push — e o git respondia `ambiguous argument 'origin/'`. O gate saia NAO_MEDIDO e
+        # derrubava o job: TODA main ficou vermelha desde 2026-12-01, enquanto as PRs ficavam verdes
+        # porque nelas base_ref existe. Medido: 8 runs seguidos com conclusion=failure (a87b39fe,
+        # a5176052, 38f54c03, b0bd39c6, 1ffed68b, e768210b...). Main vermelha e main sem gate: nenhum
+        # merge foi de fato medido pelo A11 desde entao.
+        # Conserto: em push, a base e o commit anterior — o diff do merge commit, que e o que entrou.
         run: |
           set +e
-          python3 scripts/check_destino_de_custodia.py --base "origin/${{ github.base_ref }}"
+          if [ -n "${{ github.base_ref }}" ]; then
+            BASE="origin/${{ github.base_ref }}"
+          else
+            BASE="HEAD~1"
+            echo "push na main: sem base_ref, medindo o diff do merge contra HEAD~1"
+          fi
+          python3 scripts/check_destino_de_custodia.py --base "$BASE"
           RC=$?
           set -e
           if [ "$RC" = "2" ]; then
