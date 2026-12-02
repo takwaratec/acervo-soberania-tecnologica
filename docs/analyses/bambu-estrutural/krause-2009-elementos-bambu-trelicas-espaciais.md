@@ -30,6 +30,13 @@ hash_verificado_em: "2026-12-02"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
 
+> **NOTA DE CUSTÓDIA (atualizada em 2026-12-02, depois desta ficha).** O PDF custodiado tem **138 páginas**,
+> não as que esta ficha registrou quando foi escrita: o repositório da PUC-Rio entrega a obra em **um arquivo por
+> capítulo**, e a primeira fusão parou antes do fim. O que ficou de fora — pp. 131–135 Cap. 6 (conclusões, recomendações e sugestões); 136–138 bibliografia — foi
+> acrescentado ao fim do arquivo, de modo que **toda página citada nesta ficha continua válida** (a numeração do
+> prefixo não mudou). O que muda: a ficha declarava o capítulo de conclusões ausente; ele existe, e o adendo de cauda o lê. Onde esta ficha disser que o arquivo
+> termina antes, vale esta nota.
+
 > **Síntese:** A resposta brasileira ao gargalo da ligação em bambu: em vez de ensaiar uma junta, Krause
 > **projeta e fabrica o elemento de ligação** e o submete a cargas isoladas. Três componentes, um sistema:
 > (i) **ponteira** em compósito particulado de resíduo de laminação de *Dendrocalamus giganteus* em matriz
@@ -78,9 +85,8 @@ repositório da PUC-Rio, registrada em `conferencia/GHAVAMI_CUSTODIA_FECHADA.md`
 `_1` trazia apenas 17). A fusão, porém, **termina na p. 130**, que é o último fólio de resultados do capítulo
 5. O sumário (p. 8–9) promete, depois dela: **capítulo 6 "Conclusões Recomendações e Sugestões para Trabalhos
 Futuros" (p. 131, com 6.1 Conclusões em 131, 6.2 Recomendações em 132, 6.3 Sugestões para trabalhos futuros
-em 133)** e **capítulo 7 "Bibliografia" (p. 136)**. Nenhuma das duas seções está no arquivo. Também não estão:
-a Figura 86, anunciada na Lista de Figuras para a p. 134 ("Sistema de ponteira ideal, com inclinação de 6º
-capa de ponteira em tronco de cone mais longa, sistema de aperto invertido…"); o Anexo da Lista de Figuras
+em 133)** e **capítulo 7 "Bibliografia" (p. 136)**. Nenhuma das duas seções está no arquivo. Também não estão: a Figura 86, anunciada
+na Lista de Figuras para a p. 134 e não reproduzida no arquivo;; o Anexo da Lista de Figuras
 (Fig. 51–86 na p. 15); e a folha de aprovação assinada. **O que a obra conclui não é verificável nesta
 cópia** — e isso limita tudo o que esta ficha pode afirmar sobre a avaliação final do próprio autor.
 
@@ -145,11 +151,10 @@ polipropileno; Wegst et al. (2004) para a leitura do bambu como compósito natur
 Thouless (1996) para a "funcionalidade graduada" e o efeito piezoelétrico (p. 24).
 
 **c) Normas — e é aqui que o referencial é estreito.** As normas citadas são INBAR (2000) para tração de
-bambu (p. 37), INBAR (1999) — "ISO/DIS - 22157" — para compressão (p. 39, p. 84), ASTM D 3039 para tração de
+bambu (p. 37), INBAR (1999) — "ISO/DIS - 22157" — para compressão (p. 39), ASTM D 3039 para tração de
 compósito (p. 52), NBR 8800 e NBR 6123 para carregamento (p. 118). **Não há nenhuma referência à NBR 7190
-(madeiras), a critério de valor característico, a coeficiente de minoração de resistência, a ISO 22156, a
-ISO 22157 como norma publicada (só como rascunho sob o rótulo INBAR 1999) nem a qualquer protocolo de ensaio
-de ligação.** O autor reconhece a lacuna para o contraplacado: "Por falta de uma metodologia preestabelecida
+(madeiras) nem a critério de valor característico, coeficiente de minoração de resistência, ISO 22156 ou
+protocolo de ensaio de ligação** — a ISO 22157 aparece só como rascunho sob o rótulo INBAR 1999. O autor reconhece a lacuna para o contraplacado: "Por falta de uma metodologia preestabelecida
 para o ensaio axial de contraplacados, seja em normas para madeira ou bambu, foi desenvolvida uma maneira
 simplificada" (p. 44).
 
@@ -192,13 +197,11 @@ cetona (MEK-P) em concentração de 1% em peso e 50% de resíduo bruto provenien
 ASTM D 3039, 120 mm × 25 mm × ~4 mm (p. 52); três ensaios a 2 mm/min (p. 52).
 
 **Bambu transversalmente reforçado.** Colmo de *P. aurea* lixado em torno Nardini TB 130, resina + cordoalha
-de sisal de 3 mm embebida, aplicada ao longo de todo o colmo (p. 55). "24 corpos-de-prova", em três alturas
-(1, 2 e 4 diâmetros), "variando a presença de diafragmas, fissuras e reforço" (p. 56); trincas artificialmente
+de sisal de 3 mm embebida, aplicada ao longo de todo o colmo (p. 55). "24 corpos-de-prova" com "alturas iguais a um, dois e quatro diâmetros", "variando a presença de diafragmas, fissuras e reforço" (p. 56); trincas artificialmente
 induzidas antes do reforço (p. 56). Tenacidade calculada como área sob a curva até 0,05 mm/mm — e, nos 4D,
 "até 0,027mm/mm" (p. 84).
 
-**Ponteira e arrancamento.** Bucha de compósito moldada em tronco de cone, capa, parafuso 5/8", porca, pinça
-fixada por parafuso 3/8" e castanha cilíndrica (p. 103–104). Três CPs (AP1–AP3), garras de 100 kN, macaco
+**Ponteira e arrancamento.** Bucha de compósito moldada em tronco de cone, capa, parafuso de aperto, porca, pinça com castanha cilíndrica e parafuso de fixação — peças da vista explodida (Fig. 63, p. 103), com a rosca interna de 3/8” no eixo do parafuso de aperto descrita na p. 104. Três CPs (AP1–AP3), garras de 100 kN, macaco
 Enerpac de 150 kN, "deslocamento constante de 1mm/min" (p. 105).
 
 **Nós e tração multidirecional.** Nó em três planos secantes ortogonais, placas prensadas em 390 × 390 mm
@@ -208,8 +211,7 @@ elementos foram ensaiados à tração seqüencialmente em quatro direções cada
 —, gerando oito resultados (p. 110).
 
 **Barras e comprimento.** Colmos de *P. aurea* com "diâmetro médio de 50mm e espessura média de parede de
-5,5mm", área "em torno de 769mm2"; carga de demanda de 20 kN; tensão crítica 26,011 MPa; esbeltez ~69;
-comprimento ~1311 mm; adotados **1500 mm entre eixos** e colmo de **1290 mm** (p. 114). **As barras no
+5,5mm", área "em torno de 769mm2" (p. 114); "carregamentos de até cerca de 20kN" (p. 114); "tensão crítica a ser resistida deve ser de 26,011MPa" (p. 114); "esbeltez crítica seja aproximadamente 69" (p. 114); comprimento "aproximadamente1311mm" e, adotados, "1500mm entre eixos, cabendo aos colmos o comprimento de 1290mm" (p. 114). **As barras no
 comprimento real nunca foram ensaiadas**: "Não foram ensaiadas barras nos tamanhos a serem efetivamente
 utilizados por conta de tempo" (p. 115).
 
@@ -241,13 +243,14 @@ gramatura do resorcinol; a temperatura ambiente dos ensaios; a deflexão admiss�
 
 - **A ponteira falhou por detalhamento, e a obra diz isso sem atenuar: em nenhum dos três corpos de prova houve ruptura** — literal: "de maneira geral, ponteira não funcionou conforme o esperado. Em nenhum dos casos ocorreu ruptura, tendo a ponteira se ausentado do colmo de bambu sem apresentar ou causar danos (Figura 68), o que denota falha de detalhamento." (p. 107); F_máx. de 20,29 / 7,44 / 9,18 kN e δ_máx. de 57,88 / 35 / 36,97 mm (Tabela 22, p. 107).
 
-- **A causa da falha da ponteira é geométrica e o autor quantifica: a inclinação de 3° da bucha era metade da máxima possível (6°), o que custaria 99,08% da parcela de força por compressão de paredes** — literal: "A inclinação insuficiente das paredes da bucha: cerca de 3o (5,5556%), que facilitou o deslocamento, diminuindo a restrição mecânica. Geometricamente, mantendo a altura da bucha, a inclinação máxima é de cerca de 6º (11,11%), o que proporcionaria um aumento de 99,084% na parcelaa de força relativa à resistência ao arrancamento por compressão das paredes" (p. 107–108).
+- **A causa da falha da ponteira é geométrica e o autor quantifica: a inclinação de 3° da bucha era metade da máxima possível (6°), o que custaria 99,08% da parcela de força por compressão de paredes** — literal: "A inclinação insuficiente das paredes da bucha: cerca de 3o (5,5556%), que facilitou o deslocamento, diminuindo a restrição mecânica. Geometricamente, mantendo a altura da bucha, a inclinação máxima é de cerca de 6º (11,11%), o que proporcionaria um aumento de 99,084% na 
+parcela de força relativa à resistência ao arrancamento por compressão das paredes" (p. 107–108).
 
 - **A segunda causa da falha da ponteira é a ordem de execução: ativou-se o sistema antes de aplicar o reforço transversal** — literal: "A ativação do sistema anterior à colocação do reforço: Seria possível obter ganho de resistência considerável se antes de apertar o sistema tivesse sido colocado o reforço transversal às barras de bambu. Desta maneira, ao ativar o sistema, as paredes de bambu estariam contidas uniformemente pelo reforço, ao invés de pontualmente pela capa" (p. 108); a terceira é a parede fina do lote: "os colmos apresentavam paredes de aproximadamente 5,5mm, diminuindo a possibilidade de aperto do sistema" (p. 108), contra "cerca de 7mm" esperados para a espécie com 50 mm de diâmetro (p. 108).
 
 - **O reforço transversal de sisal/poliéster não tem efeito constante: o ganho de resistência à compressão variou de −5,4% a +95% conforme nó, trinca e altura (Tabela 21, p. 100)** — células: SNST +20,7 / +28,2 / +47,1; SNCT **+95** / +28 / +65,7; CNST +16,8 / **−5,4** / +17,6; CNCT +14,7 / +32,63 / +43,1 (1D, 2D e 4D, na ordem da tabela); e o autor: "Em geral a maior influência do reforço se dá nos corpos-de-prova trincados e sem diafragma, embora haja uma variação não proporcional à alteração do comprimento dos corpos-de-prova" (p. 100).
 
-- **O diafragma substitui o reforço como mecanismo de travamento transversal, e por isso o reforço "rende menos" onde há nó (p. 85)** — literal: "Os nós exercem por si a função de travamento transversal, de modo que na sua presença o reforço não se mostra tão efetivo no ganho de resistência. Entretanto, por impedir a formação de trincas e a abertura das existentes ocorre ganho de tenacidade" (p. 85).
+- **O diafragma substitui o reforço como mecanismo de travamento transversal, e por isso o reforço é menos efetivo onde há nó** — literal: "Os nós exercem por si a função de travamento transversal, de modo que na sua presença o reforço não se mostra tão efetivo no ganho de resistência. Entretanto, por impedir a formação de trincas e a abertura das existentes ocorre ganho de tenacidade" (p. 85).
 
 - **A compressão de colmos reforçados contradiz a bibliografia do próprio grupo quanto ao efeito do nó: com diafragma deu resistência maior, não menor** — literal: "Diferentemente dos dados obtidos em bibliografia (Cruz, 2002), os corpos-de-prova com diafragma apresentaram resistência à compressão superior aos sem" (p. 85); no 2D, porém, o resultado se inverte sem explicação: "O corpo-de-prova com nó, sem trinca reforçado apresentou resistência última inferior à do não reforçado, o que não era esperado" (p. 91).
 
@@ -261,7 +264,7 @@ gramatura do resorcinol; a temperatura ambiente dos ensaios; a deflexão admiss�
 
 - **A obra iguala o sistema ao de aço em vão, com menos material — e é a única comparação que faz contra Moreira (1991)** — literal: "É interessante notar, que em comparação com o trabalho apresentado por Moreira (1991), foi possível, com geometria e condições de carregamento semelhantes, vencer o mesmo vão utilizando ligações feitas com bambu ao invés de aço, muito menos material, uma vez que a espécie Phyllostachys aurea é consideravelmente mais esbelta que a Dendrocalamus giganteus, e com inércia (da treliça) cerca de um quarto inferior, dado o comprimento dos colmos" (p. 123).
 
-- **O processo é desenhado para produção em série com insumos de prateleira — e o autor nomeia cada insumo industrial: resorcinol, parafusos 5/8" e 3/8", resina Resapol, cordoalha de sisal em rolo de 420 m** — literal: "O processo produtivo foi concebido de modo a favorecer a produção em série, utilizando materiais disponíveis no mercado em suas melhores relações custo x benefício e passíveis de barateamento se adquiridos em atacado, visando obter objetos que possam ser armazenados e comercializados em lojas de materiais de construção convencionais" (p. 102); a modularidade é geométrica: "As placas de bambu contraplacado foram prensadas na medida de 390 x 390mm, possibilitando a confecção de três nós a partir de cada uma com muito pouco desperdício" (p. 109).
+- **O processo é desenhado para produção em série com insumos de prateleira — e o autor nomeia cada insumo industrial: resorcinol, parafusos de 5/8” e de 3/8”, resina Resapol, cordoalha de sisal em rolo de 420 m** — literal: "O processo produtivo foi concebido de modo a favorecer a produção em série, utilizando materiais disponíveis no mercado em suas melhores relações custo x benefício e passíveis de barateamento se adquiridos em atacado, visando obter objetos que possam ser armazenados e comercializados em lojas de materiais de construção convencionais" (p. 102); a modularidade é geométrica: "As placas de bambu contraplacado foram prensadas na medida de 390 x 390mm, possibilitando a confecção de três nós a partir de cada uma com muito pouco desperdício" (p. 109).
 
 - **O controle de qualidade é declarado como condição de industrialização e não é executado: a variabilidade é atribuída a emendas entre réguas e a falhas de colagem** — literal: "Os valores de tensão máxima apresentam variabilidade decorrente da heterogeneidade do material, que pode no futuro ser reduzida mediante maior controle sobre a quantidade de emendas longitudinais entre as réguas, maior regularização da colagem e um serviço de controle de qualidade, no caso de um processo de produção industrial." (p. 79–80); e há um corpo de prova descartado por defeito de placa: "O primeiro corpo-de-prova ensaiado foi proveniente da primeira placa produzida, que possuía uma série de defeitos, principalmente em relação à colagem" (p. 79).
 
@@ -276,14 +279,14 @@ gramatura do resorcinol; a temperatura ambiente dos ensaios; a deflexão admiss�
 ## 8. O que esta obra não autoriza afirmar
 
 - **Não autoriza dizer que o nó resiste 10 kN em qualquer configuração de ligação.** O valor é de tração pura por direção, com parafusos não apertados e um comprimento de ancoragem específico (dimensões do nó, p. 109). Momento, cortante, compressão e ação combinada não foram medidos.
-- **Não autoriza usar 20 kN como resistência à compressão do nó.** É "extrapolação" declarada (p. 126), fundada na razão entre as resistências de tração e compressão **do material** (p. 113), não em ensaio do nó.
+- **Não autoriza usar 20 kN como resistência à compressão do nó.** O autor o obtém por extrapolação — "em equivalência à carga crítica de flambagem dos elementos de barra" (p. 126) —, fundada na razão entre as resistências de tração e compressão **do material** (p. 113), não em ensaio do nó.
 - **Não autoriza afirmar que a ponteira está resolvida.** Ela falhou nos três corpos de prova e a correção proposta (6°) não foi fabricada nem ensaiada (p. 107).
 - **Não autoriza dimensionar a ligação pela NBR 7190** nem afirmar que a obra o fez: não há coeficiente de minoração, combinação em ELU de madeira, valor característico nem verificação de ligação — só NBR 8800 como moldura de ações (p. 118).
-- **Não autoriza afirmar vida útil, durabilidade ou comportamento ao fogo.** A obra reconhece a lacuna: "Para a parametrização e o efetivo estabelecimento das normas fazem-se necessários ainda uma série de estudos … bem como pesquisas sobre as suas patologias (e tratamentos), sua durabilidade e confiabilidade" (p. 23–24); e trata do tema por prescrição ("a elaboração de um reforço transversal com uma matriz polimérica impermeável e resistente aos raios UV … pode aumentar a durabilidade", p. 55), sem um único ensaio de envelhecimento.
+- **Não autoriza afirmar vida útil, durabilidade ou comportamento ao fogo.** A obra reconhece a lacuna: "Para a parametrização e o efetivo estabelecimento das normas fazem-se necessários ainda uma série de estudos … bem como pesquisas sobre as suas patologias (e tratamentos), sua durabilidade e confiabilidade" (p. 23–24); e trata do tema por prescrição ("a elaboração de um reforço transversal com uma matriz polimérica impermeável e resistente aos raios UV e fibras resistentes o suficiente para evitarem a propagação das trincas pode aumentar a durabilidade", p. 55), sem um único ensaio de envelhecimento.
 - **Não autoriza afirmar desempenho sísmico nem de fadiga**: nenhum ensaio cíclico, nenhuma reversão de carga, nenhuma repetição além dos ciclos de ensaio.
 - **Não autoriza usar a treliça curva como validada**: o único modelo não plano foi analisado sem vento (p. 129).
 - **Não autoriza atribuir 138 folhas ou 136 páginas a este arquivo**: o arquivo tem 130 páginas e lhe faltam conclusões, bibliografia, Fig. 86 e anexos.
-- **Não autoriza tratar a *Phyllostachys aurea* de 50 mm / 5,5 mm de parede como a espécie do sistema**: é o que havia no lote comprado em São Paulo (p. 36) e é o motivo declarado da falha da ponteira (p. 108); o próprio autor propõe *D. giganteus* ou *P. pubescens* como alternativa "naturalmente mais robusta" (p. 127).
+- **Não autoriza tratar a *Phyllostachys aurea* de 50 mm / 5,5 mm de parede como a espécie do sistema**: é o que havia no lote comprado em São Paulo (p. 36) e é o motivo declarado da falha da ponteira (p. 108); o próprio autor propõe *D. giganteus* ou *P. pubescens*, "que por serem naturalmente mais robustos, teriam carga crítica de flambagem mais elevada" (p. 127).
 
 ## 9. Divergências internas e em relação ao corpus
 
@@ -291,13 +294,13 @@ gramatura do resorcinol; a temperatura ambiente dos ensaios; a deflexão admiss�
 
 1. **A árvore de resultados contradiz a média declarada na própria página.** Na p. 76 o autor diz "Nota-se ainda uma inclinação diferenciada na curva, provocada pelo esmagamento da rosca do parafuso" e, na p. 49, conclui que nos furos houve "marcas de estrias provocadas pela rosca de um parafuso" e que se "dispensados estudos adicionais sobre esmagamento". As duas afirmações convivem: o esmagamento não foi do contraplacado (que era o que importava), mas da rosca do parafuso da conexão pinada à garra — isto é, do dispositivo de ensaio. A curadoria registra que **parte da deformação medida é da garra, não do material**, o que enfraquece os valores de deformação das Tabelas 10–12 mais do que os de tensão.
 
-2. **Os ganhos percentuais da furação não fecham com a "resistência média" contra a qual são medidos.** O texto diz que TPC 25 aumentou "cerca de 12%" (p. 78) e TPC 1531 "cerca de 15%" — ou "cerca de 30%" sem o CP1 (p. 79) —"em relação ao parâmetro", mas nunca define qual é o parâmetro. Com as tensões máximas das três tabelas (p. 76, 77, 78), as médias são 8,53 / 9,56 / 9,91 MPa, e o acréscimo de TPC 25 sobre TPC 15 é 12,1% — coerente; já TPC 1531 daria 16,2%, e 30% só se comparado a um valor não declarado. A curadoria registra o intervalo **+12% a +16%** como o que os dados sustentam, e a observação de escopo: são **3 corpos de prova por configuração**, de modo que um único CP (o "material falho" da p. 79) responde por metade da variação.
+2. **Os ganhos percentuais da furação não fecham com a base contra a qual são medidos. O texto diz que TPC 25 elevou a resistência média "em cerca de 12% em relação ao parâmetro" (p. 78) e TPC 1531 "cerca de 15% em relação ao parâmetro" (p. 79) — ou cerca de 30% se o primeiro CP for descartado (p. 79). Em nenhum dos dois casos a obra define o que seja o parâmetro. Com as tensões máximas das três tabelas (p. 76, 77, 78), as médias são 8,53 / 9,56 / 9,91 MPa, e o acréscimo de TPC 25 sobre TPC 15 é 12,1% — coerente; já TPC 1531 daria 16,2%, e 30% só se comparado a um valor não declarado. A curadoria registra o intervalo **+12% a +16%** como o que os dados sustentam, e a observação de escopo: são **3 corpos de prova por configuração**, de modo que um único CP (o "material falho" da p. 79) responde por metade da variação.
 
 3. **A ponteira aparece descrita como bem-sucedida na revisão e como fracasso no ensaio, sem que a obra reconcilie as duas.** Na p. 103 a "capa de ponteira" é apresentada como "diferença essencial deste protótipo para os elaborados em trabalhos anteriores"; no ensaio, "ponteira não funcionou conforme o esperado" (p. 107). Não há contradição de dado — o detalhe novo é de compressão, e o ensaio foi de arrancamento —, mas a obra não explicita que **o componente foi ensaiado por uma solicitação para a qual não foi otimizado**, e um leitor apressado pode tomar o ensaio como reprovação do componente inteiro.
 
 4. **A "resistência à compressão do contraplacado" oscila entre 23,55 MPa (texto, p. 113) e 24,47 MPa (média das células da Tabela 9, p. 73).** A Tabela 9 traz 23,94 / 22,57 / 28,94 / 23,95 / 22,95 MPa; a média aritmética é 24,47 MPa, não 23,55 MPa. A diferença (4%) não é explicada; pode ser que o autor tenha excluído um CP ou usado outra ponderação. A curadoria usa **23,55 MPa apenas quando cita o texto** e a média das células quando cita a tabela.
 
-5. **A razão "resistência à tração / resistência à compressão" do contraplacado é declarada "cerca de 25%" e depois "cerca de 50%", na mesma obra e sobre o mesmo material** — "a relação entre resistência à tração e resistência à compressão é de cerca de 25%, muito embora os resultados dos ensaios realizados à tração não devam ser considerados corretos" (p. 74) e "a relação entre resistência à tração pinada e resistência à compressão é de cerca de 50%. Este resultado parece mais realista, uma vez que o modo de ruptura avaliado é o primário" (p. 80). Não é contradição: são **dois materiais de ensaio diferentes** (tração livre vs. tração pinada) contra a mesma compressão. Mas os números — 11,04/23,55 = 46,9% e 5,5/23,55 ≈ 23% — mostram que a diferença é a de sempre, e a obra deveria dizer que o "25%" é a tração livre, que ela própria considera inválida.
+5. **A razão entre resistência à tração e à compressão do contraplacado é declarada, na mesma obra e sobre o mesmo material, "cerca de 25%" (p. 74) e depois "cerca de 50%" (p. 80)** — "a relação entre resistência à tração e resistência à compressão é de cerca de 25%, muito embora os resultados dos ensaios realizados à tração não devam ser considerados corretos" (p. 74) e "a relação entre resistência à tração pinada e resistência à compressão é de cerca de 50%. Este resultado parece mais realista, uma vez que o modo de ruptura avaliado é o primário" (p. 80). Não é contradição: são **dois materiais de ensaio diferentes** (tração livre vs. tração pinada) contra a mesma compressão. Mas os números — 11,04/23,55 = 46,9% e 5,5/23,55 ≈ 23% — mostram que a diferença é a de sempre, e a obra deveria dizer que o "25%" é a tração livre, que ela própria considera inválida.
 
 6. **A paginação declarada não corresponde ao arquivo.** Ficha catalográfica: "138 f." (p. 3); resumo: "136p." (p. 6); arquivo: 130 páginas, terminando no capítulo 5. As três contagens são internamente consistentes se as páginas que faltam forem 6 (conclusões: 131–135) + bibliografia (136–138).
 

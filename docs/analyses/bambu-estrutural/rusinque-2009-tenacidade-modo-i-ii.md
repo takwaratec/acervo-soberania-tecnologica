@@ -33,6 +33,13 @@ hash_verificado_em: "2026-12-02"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
 
+> **NOTA DE CUSTÓDIA (atualizada em 2026-12-02, depois desta ficha).** O PDF custodiado tem **70 páginas**,
+> não as que esta ficha registrou quando foi escrita: o repositório da PUC-Rio entrega a obra em **um arquivo por
+> capítulo**, e a primeira fusão parou antes do fim. O que ficou de fora — pp. 64–67 referências bibliográficas; 68–70 Apêndice A (relações constitutivas σ–ε) — foi
+> acrescentado ao fim do arquivo, de modo que **toda página citada nesta ficha continua válida** (a numeração do
+> prefixo não mudou). O que muda: a ficha declarava referências e apêndice ausentes; ambos existem. Onde esta ficha disser que o arquivo
+> termina antes, vale esta nota.
+
 > **Síntese:** A obra mede a tenacidade à fratura de *Dendrocalamus giganteus* do campus da PUC-Rio em
 > três configurações de ensaio: tração simples com entalhe (TSCE, 15 corpos de prova, retângulo
 > 10 × 10 mm nominal, vão 100 mm), e flexão em quatro pontos com entalhe de extremidade (4-ENF) nos

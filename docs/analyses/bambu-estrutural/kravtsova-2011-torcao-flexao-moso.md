@@ -43,6 +43,13 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 licenca: "todos os direitos reservados (declaração de direitos na p. 3: “É proibida a reprodução total ou parcial do trabalho sem autorização da universidade, da autora e do orientador”)"
 ---
 
+> **NOTA DE CUSTÓDIA (atualizada em 2026-12-02, depois desta ficha).** O PDF custodiado tem **141 páginas**,
+> não as que esta ficha registrou quando foi escrita: o repositório da PUC-Rio entrega a obra em **um arquivo por
+> capítulo**, e a primeira fusão parou antes do fim. O que ficou de fora — pp. 114–116 referências; 117–118 Anexo A (tabelas de características físicas dos três colmos); 119 Anexo B; 120–141 Anexo C (teoria de Vlasov) — foi
+> acrescentado ao fim do arquivo, de modo que **toda página citada nesta ficha continua válida** (a numeração do
+> prefixo não mudou). O que muda: a ficha citava o Anexo C como ausente; ele existe e é a fundamentação teórica que a obra usa. Onde esta ficha disser que o arquivo
+> termina antes, vale esta nota.
+
 > **Síntese:** Dissertação de mestrado (PUC-Rio, setembro de 2011) que ensaia **três corpos de prova de
 > 1 m** de *Phyllostachys pubescens* (Mosô) — cortados de um único colmo de 3,5 m, com 4 anos na colheita,
 > fumigados e armazenados 3 anos (p. 35) — em **torção pura e flexão pura em balanço**, cada um em cinco

@@ -35,6 +35,13 @@ nota_custodia: "o arquivo custodiado leva o slug 'nunes-2011', mas a obra é de 
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
 
+> **NOTA DE CUSTÓDIA (atualizada em 2026-12-02, depois desta ficha).** O PDF custodiado tem **138 páginas**,
+> não as que esta ficha registrou quando foi escrita: o repositório da PUC-Rio entrega a obra em **um arquivo por
+> capítulo**, e a primeira fusão parou antes do fim. O que ficou de fora — pp. 119–120 Cap. 6 (conclusões e recomendações); 121–127 bibliografia; 128–138 Apêndice I (tabelas de armadura requerida) — foi
+> acrescentado ao fim do arquivo, de modo que **toda página citada nesta ficha continua válida** (a numeração do
+> prefixo não mudou). O que muda: a ficha dizia que o arquivo terminava no fólio 118; o adendo de cauda lê o que faltava. Onde esta ficha disser que o arquivo
+> termina antes, vale esta nota.
+
 > **Síntese:** A tese mede três coisas distintas, em três campi. (i) **Aderência:** 32 corpos de
 > prova de *push-out* com tiras de *Phyllostachys pubescens* (3-4 anos, fumigada) embutidas 20 mm em
 > concreto de 32,8 MPa, testando oito combinações de resina (epóxi/poliéster), granilha (2/4 mm), nó e

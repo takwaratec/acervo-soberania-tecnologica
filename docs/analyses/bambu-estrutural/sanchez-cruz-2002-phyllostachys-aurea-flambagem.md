@@ -32,6 +32,13 @@ hash_verificado_em: "2026-12-02"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
 
+> **NOTA DE CUSTÓDIA (atualizada em 2026-12-02, depois desta ficha).** O PDF custodiado tem **134 páginas**,
+> não as que esta ficha registrou quando foi escrita: o repositório da PUC-Rio entrega a obra em **um arquivo por
+> capítulo**, e a primeira fusão parou antes do fim. O que ficou de fora — pp. 123–126 referências; 127–129 Apêndice A (microscopia eletrônica de varredura); 130–134 Apêndice B (fotos dos ensaios de flambagem) — foi
+> acrescentado ao fim do arquivo, de modo que **toda página citada nesta ficha continua válida** (a numeração do
+> prefixo não mudou). O que muda: a ficha foi escrita sobre o arquivo de 122 páginas; nada do que ela afirma mudou, e as referências agora são verificáveis. Onde esta ficha disser que o arquivo
+> termina antes, vale esta nota.
+
 > **Síntese:** A obra **mede** três coisas e **não deriva** uma quarta. Mede (a) a geometria
 > de quatro colmos inteiros de *Phyllostachys aurea* de Bananal-SP, 10716 mm de comprimento, 36,12 mm
 > de diâmetro e 2,877 mm de parede em média (Tabela 3.3.2.1, p. 61); (b) a resistência à

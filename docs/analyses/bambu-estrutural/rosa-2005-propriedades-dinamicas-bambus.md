@@ -31,6 +31,13 @@ hash_verificado_em: "2026-12-02"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
 
+> **NOTA DE CUSTÓDIA (atualizada em 2026-12-02, depois desta ficha).** O PDF custodiado tem **103 páginas**,
+> não as que esta ficha registrou quando foi escrita: o repositório da PUC-Rio entrega a obra em **um arquivo por
+> capítulo**, e a primeira fusão parou antes do fim. O que ficou de fora — pp. 91–93 referências; 94–97 Apêndice A; 98–103 Apêndice B (páginas de imagem, com o encoding deslocado) — foi
+> acrescentado ao fim do arquivo, de modo que **toda página citada nesta ficha continua válida** (a numeração do
+> prefixo não mudou). O que muda: a ficha declarava os apêndices inexistentes; eles existem, mas são páginas de figura. Onde esta ficha disser que o arquivo
+> termina antes, vale esta nota.
+
 > **Síntese:** A obra mede o **fator de amortecimento (ξ)** e a **frequência natural** de colmos de três
 > espécies — *Dendrocalamus giganteus*, *Phyllostachys aurea* e *Guadua angustifolia* — por dois caminhos
 > (teste de vibração livre em balanço, e análise modal com martelo de impacto em 13 a 12 pontos), e
