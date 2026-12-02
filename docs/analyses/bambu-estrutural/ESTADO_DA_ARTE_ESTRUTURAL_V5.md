@@ -410,6 +410,14 @@ Andes, em Bogotá, opera dois simuladores unidirecionais, um deles com **4,5 × 
 toneladas**; a Universidad del Valle, em Cali, tem mesa uniaxial para modelos de até uma tonelada. O que falta
 não é equipamento: é **modelo de bambu em escala real para pôr em cima dele**.
 
+**E o mundo ensaiou mais do que este corpus registra** — o que é diferente de "ninguém ensaiou". Busca externa de
+2026-12-02 encontrou quatro: um pórtico de bambu engenheirado a **1/3 de escala e dois pavimentos**, na China
+(ZHU; LV, 2012), com deriva relativa entre pavimentos medida; um sistema de habitação em **escala real** na Índia,
+em shock table (VENGALA; RAO, 2020); e um modelo de **meia escala** no Paquistão (LARI et al., 2021), que
+resistiu a 250% da intensidade do sismo de Kobe e só flambou a 670% — este último conhecido por reportagem, sem
+artigo indexado que eu tenha achado. **Nenhum deles está custodiado neste acervo, e nenhum é de bambu laminado
+colado**: os ensaios existentes são de bambu em colmo. É aí que a lacuna é real e grande.
+
 ## O que vinte e quatro obras juntas revelam
 
 Chega-se ao ponto em que a maior contribuição deste texto não é o que ele reúne, mas o que ele revela como
@@ -707,7 +715,7 @@ máximo de conicidade por trecho `nec-2016-estruturas-guadua-equador` (p. 41).
 
 # PARTE III — Bibliografia (ABNT NBR 6023:2018)
 
-> **Como ler esta lista.** Quarenta e sete entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
+> **Como ler esta lista.** Quarenta e nove entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
 > quando há; entidade quando a obra é institucional). Ao fim de cada uma vem a **marca de fidelidade**:
 > `PASS` — a ficha se comprovou no original; `REVISAO` — a fonte confere, mas uma afirmação específica precisa de
 > ajuste; `ÁREA VIZINHA` — a obra é de área próxima e só sustenta o que este texto declara expressamente.
@@ -885,6 +893,11 @@ TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian et al. **Manual for the d
 according to ISO 22156**. [S.l.]: INBAR; IStructE, 2025. [PASS]
 
 ---
+
+ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [resumo lido; PDF sob paywall — NÃO custodiado]
+
+VENGALA, Jagadish; RAO, Raghunath Seshagiri. Sustainable bamboo housing for the earthquake prone areas. **IOP Conference Series: Materials Science and Engineering**, v. 955, art. 012019, 2020. DOI 10.1088/1757-899X/955/1/012019. [ensaio em shock table, escala real; resumo lido, não custodiado]
+
 
 ## Lacunas de referência declaradas
 
