@@ -114,6 +114,7 @@ def main():
     situacao = {f["slug"]: "sem-auditoria" for f in fichas}
     decisao = {f["slug"]: "—" for f in fichas}
     tema = {f["slug"]: "—" for f in fichas}
+    assunto = {f["slug"]: "—" for f in fichas}
     if aud:
         for s in situacao:
             r = aud.get(s)
@@ -122,6 +123,8 @@ def main():
             situacao[s] = {"PASS": "pass", "REVISAO": "revisao", "FAIL": "fail",
                            "INCONCLUSIVO": "sem-original"}.get(r["fidelidade"], "sem-auditoria")
             decisao[s] = r["decisao"]
+            if r["decisao"] == "registro-documental":
+                decisao[s] = "registro (não conta como obra)"
             tema[s] = r["tema"]
     conta = collections.Counter(situacao.values())
     conta_dec = collections.Counter(decisao.values())
@@ -185,7 +188,7 @@ input {{ padding:8px 11px; border:1px solid var(--line); border-radius:7px; font
 </div>
 
 <h2>Situação da auditoria</h2>
-{"<div class='aviso'>A auditoria TECO ainda não rodou sobre este corpus.</div>" if not aud else "<div class='aviso'><b>Auditoria TECO aplicada em 2026-12-02.</b> Fidelidade mede ancoragem no original (PASS ≥ 0,80; revisão 0,40–0,80). Tema e decisão são medidas separadas: uma ficha pode passar em fidelidade e ainda estar fora da gaveta. <b>Nada foi eliminado</b> — a coluna Decisão é proposta, pendente de autorização.</div>"}
+{"<div class='aviso'>A auditoria TECO ainda não rodou sobre este corpus.</div>" if not aud else "<div class='aviso'><b>Auditoria TECO aplicada em 2026-12-02.</b> Fidelidade mede ancoragem no original (PASS ≥ 0,80; revisão 0,40–0,80). Tema e decisão são medidas separadas: uma ficha pode passar em fidelidade e ainda estar fora da gaveta. <b>1 ficha eliminada</b> em 2026-12-02 (com sha256 em ELIMINACOES.json); as demais decisões de gaveta seguem pendentes de autorização.</div>"}
 <div class="grid">
   <div class="card"><div class="n">{conta_dec.get("manter", 0)}</div><div class="l">mantidas</div></div>
   <div class="card"><div class="n">{conta_dec.get("mudar-gaveta (pendente)", 0)}</div><div class="l">mudar de gaveta (pendente)</div></div>
