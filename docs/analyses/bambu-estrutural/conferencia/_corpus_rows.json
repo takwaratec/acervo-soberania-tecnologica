@@ -1,0 +1,862 @@
+[
+ {
+  "slug": "adier-2023-propriedades-tratamento-bambu",
+  "tipo": "ficha-cientifica",
+  "ano": 2023,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": 2449
+ },
+ {
+  "slug": "alves-2025-bambu-engenheirado-clb",
+  "tipo": "ficha-academica",
+  "ano": 2025,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "azadeh-2018-calor-propriedades-dendrocalamus",
+  "tipo": "ficha-academica",
+  "ano": 2018,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "bambus-2002-conexoes-bambu",
+  "tipo": "manual-tecnico",
+  "ano": 2002,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "bjb-2023-antimicrobiano-guadua-amazonia",
+  "tipo": "ficha-cientifica",
+  "ano": 2023,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "bjb-2023-coleobrocas-bambusa-amazonia-meridional",
+  "tipo": "ficha-cientifica",
+  "ano": 2023,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "botero-2006-manual-industrializacao-bambu",
+  "tipo": "manual-tecnico",
+  "ano": 2006,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "br-102018015711-vigas-bambucreto",
+  "tipo": "documento-de-patente",
+  "ano": 2020,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "bussinger-2024-bambu-sistemas-estruturais",
+  "tipo": "ficha-academica",
+  "ano": 2024,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "carvalho-2013-florestas-bambu-sudoeste-amazonico",
+  "tipo": "ficha-cientifica",
+  "ano": 2013,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "cerne-2021-minijardim-clonal-bambusa-vulgaris",
+  "tipo": "ficha-cientifica",
+  "ano": 2021,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "china-bamboo-connections-review-2019",
+  "tipo": "ficha-cientifica",
+  "ano": null,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "chung-wang-2017-peeling-steam-bamboo",
+  "tipo": "ficha-cientifica",
+  "ano": 2017,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "contecc-2025-especies-nativas-amazonia-construcao",
+  "tipo": "documento-institucional",
+  "ano": 2025,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "contecc-2025-patologias-quiosque-coco-rio-branco",
+  "tipo": "documento-institucional",
+  "ano": 2025,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "cordero-1990-casa-paineis-bambu-argamassa",
+  "tipo": "ficha-academica",
+  "ano": 1990,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "costa-2015-tratamento-termico-dendrocalamus",
+  "tipo": "ficha-academica",
+  "ano": null,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "embrapa-2007-extrato-pirolenhoso",
+  "tipo": "documento-institucional",
+  "ano": 2007,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "fadrique-2021-fenologia-ciclo-florestas-bambu",
+  "tipo": "ficha-cientifica",
+  "ano": 2021,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ferreira-kalliola-ruokolainen-2020-bambu-clima-uso-florestal",
+  "tipo": "ficha-cientifica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-acv-bambu-unesp-araujo2025",
+  "tipo": "ficha-cientifica",
+  "ano": 2025,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-chen-2015-cu-moso-fitorremediacao",
+  "tipo": "ficha-cientifica",
+  "ano": 2015,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-desempenho-sismico-bambu-concreto-puma-2014",
+  "tipo": "ficha-cientifica",
+  "ano": 2014,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-efecto-humedad-guadua-gutierrez-2014",
+  "tipo": "ficha-cientifica",
+  "ano": 2014,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-effects-heat-treatment-bamboo-scrimber",
+  "tipo": "ficha-cientifica",
+  "ano": 2016,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-heat-treatment-pdms-bamboo",
+  "tipo": "ficha-cientifica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "homologado-documentalmente",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-high-temperature-saturated-steam-moso-bamboo",
+  "tipo": "ficha-cientifica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-liu-2015-pb-moso-fitorremediacao",
+  "tipo": "ficha-cientifica",
+  "ano": 2015,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ficha-rocket-stove-cfd",
+  "tipo": "ficha-cientifica",
+  "ano": 2023,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "gauss-2020-tratamento-preservativo-modificacao-quimica",
+  "tipo": "ficha-academica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "gauss-2023-tratamentos-bambu-palestra",
+  "tipo": "material-didatico-institucional",
+  "ano": 2023,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ghavami-2003-propriedades-mecanicas-colmos",
+  "tipo": "ficha-academica",
+  "ano": 2003,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "godoy-junior-2024-pretratamento-alcalino-densificacao",
+  "tipo": "ficha-academica",
+  "ano": 2024,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "hidalgo-lopez-1981-construccion-bambu",
+  "tipo": "manual-tecnico",
+  "ano": 1981,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "inbar-2001-totem-preservacao-seiva",
+  "tipo": "manual-tecnico",
+  "ano": 2001,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "inbar-2025-manual-projeto-iso-22156",
+  "tipo": "manual-tecnico",
+  "ano": 2025,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "inbar-bru-v6n2-2025",
+  "tipo": "periodico-institucional",
+  "ano": 2025,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "iso-22156-2022-capacidade-ligacoes",
+  "tipo": "ficha-academica",
+  "ano": 2022,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "kaminski-2016-durabilidade-preservacao-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2016,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "krause-2009-elementos-bambu-trelicas-espaciais",
+  "tipo": "ficha-academica",
+  "ano": 2009,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "krause-2015-micromecanica-laminas-dendrocalamus",
+  "tipo": "ficha-academica",
+  "ano": 2015,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": 201
+ },
+ {
+  "slug": "kravtsova-2011-torcao-flexao-moso",
+  "tipo": "ficha-academica",
+  "ano": 2011,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": 113
+ },
+ {
+  "slug": "lao-2021-conexoes-estruturas-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2021,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "laroque-2022-liquido-pirolenhoso-pinus",
+  "tipo": "ficha-cientifica",
+  "ano": 2022,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "lima-2019-bambus-nativos-cadeia-conservacao",
+  "tipo": "ficha-academica",
+  "ano": 2019,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "longuinho-2006-estudo-propriedades-mecanicas-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2006,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "louredo-2025-bambu-materia-prima-mercado-brasileiro",
+  "tipo": "documento-institucional",
+  "ano": 2025,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "marcal-2018-normas-internacionais-bambu",
+  "tipo": "ficha-cientifica",
+  "ano": 2018,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "martins-2017-licor-pirolenhoso-antifungico",
+  "tipo": "ficha-cientifica",
+  "ano": 2017,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "martins-2021-industrializacao-bambu-laminado",
+  "tipo": "ficha-academica",
+  "ano": 2021,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "mendonca-2018-substituicao-cimento-cinzas-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2018,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "miranda-silva-2020-floracao-regeneracao-taboca-gigante",
+  "tipo": "ficha-academica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "montoya-2006-secagem-guadua-tropical",
+  "tipo": "ficha-academica",
+  "ano": 2006,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "moreira-2018-resistencia-mecanica-bambus",
+  "tipo": "ficha-academica",
+  "ano": 2018,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "moreira-silva-2022-bambu-protendido",
+  "tipo": "documento-de-patente",
+  "ano": null,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "navarro-2011-bambu-reforco-concreto",
+  "tipo": "ficha-academica",
+  "ano": 2011,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": 118
+ },
+ {
+  "slug": "nec-2016-estruturas-guadua-equador",
+  "tipo": "norma-ou-regulamento",
+  "ano": 2016,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "neotropical-bamboo-review-2024",
+  "tipo": "ficha-cientifica",
+  "ano": null,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "nsr10-titulo-g-guadua",
+  "tipo": "norma-ou-regulamento",
+  "ano": 2010,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "oliveira-2025-tratamentos-termicos-durabilidade",
+  "tipo": "ficha-cientifica",
+  "ano": 2025,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "pandoli-ghavami-sa-2023-microrreator-bambu",
+  "tipo": "documento-de-patente",
+  "ano": null,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "pena-2013-coleopteros-banisteriopsis",
+  "tipo": "ficha-cientifica",
+  "ano": 2013,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "pereira-2012-projeto-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2012,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "pimentel-tratamento-bi-oleo-bambu",
+  "tipo": "ficha-cientifica",
+  "ano": "s.d.",
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "reghin-2018-bambu-laminado-colado",
+  "tipo": "ficha-academica",
+  "ano": 2018,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "resenha-beraldo-bambu-pirolenhoso",
+  "tipo": "ficha-cientifica",
+  "ano": 2014,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "revista-bambu-rbb-2022",
+  "tipo": "periodico-institucional",
+  "ano": 2022,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "rincon-2025-caracterizacao-mecanica-guadua-villavicencio",
+  "tipo": "ficha-academica",
+  "ano": 2025,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "rmat-2024-bioconcreto-particulas-bambu",
+  "tipo": "ficha-cientifica",
+  "ano": 2024,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "rodrigues-2004-cinza-casca-arroz-polpa-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2004,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": 206
+ },
+ {
+  "slug": "rosa-2005-propriedades-dinamicas-bambus",
+  "tipo": "ficha-academica",
+  "ano": 2005,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "ruggiero-2021-estruturas-reticuladas-bambu-laminado",
+  "tipo": "ficha-academica",
+  "ano": 2021,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "rusch-2019-paineis-bambu-laminado",
+  "tipo": "ficha-cientifica",
+  "ano": 2019,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "rusinque-2009-tenacidade-modo-i-ii",
+  "tipo": "ficha-academica",
+  "ano": 2009,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "sa-2022-densificacao-dendrocalamus-asper",
+  "tipo": "ficha-academica",
+  "ano": 2022,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "sanchez-cruz-2002-phyllostachys-aurea-flambagem",
+  "tipo": "ficha-academica",
+  "ano": 2002,
+  "origem": "ghavami-9",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "sanchez-vivas-2019-propriedades-mecanicas-bambu-sintese",
+  "tipo": "ficha-academica",
+  "ano": 2019,
+  "origem": "lote2",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "santos-2020-composito-bambu-residuos-industriais",
+  "tipo": "ficha-academica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "santos-2023-polpa-celulosica-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2023,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "santos-2024-poetica-narrativa-tectonica-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2024,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "scharfenberg-2020-dissertacao-bambu-cobre-boro",
+  "tipo": "ficha-cientifica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "scharfenberg-2024-flexao-tres-especies-brasil",
+  "tipo": "ficha-cientifica",
+  "ano": 2024,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "silva-2011-tratamento-pirolenhoso-bambu",
+  "tipo": "ficha-academica",
+  "ano": 2011,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "silveira-2015-controle-dinoderus",
+  "tipo": "ficha-academica",
+  "ano": 2015,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "tarverdi-2024-paineis-bambu-achatado-colado",
+  "tipo": "ficha-academica",
+  "ano": 2024,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ },
+ {
+  "slug": "van-doninck-2020-ciclos-floracao-landsat",
+  "tipo": "ficha-cientifica",
+  "ano": 2020,
+  "origem": "nucleo-23",
+  "gaveta": null,
+  "estado": "em-revisao-documental",
+  "tem_hashes": true,
+  "paginas": null
+ }
+]
