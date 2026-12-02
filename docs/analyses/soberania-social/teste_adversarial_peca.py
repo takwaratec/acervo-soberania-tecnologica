@@ -288,6 +288,14 @@ _por_lit = {u.literal.strip().split()[0]: u.decisao for u in us5}
 (OK if _por_lit.get("Segundo") == g.PASS and _por_lit.get("Primeiro") != g.PASS else FALHA).append(
     f"âncora da segunda citação não serve à primeira: {_por_lit}")
 
+# 28 — regra 3 não existe mais: citação + texto + [p.N] não vira par fantasma
+# achado v11: a regra 3 exigia exatamente uma marca [p.N] num intervalo que por construção
+# não contém marca nenhuma. Era código morto anunciado como caminho ativo.
+so("[p.N] depois de outra frase não pareia",
+   {10: "O conselho aprovou a medida após análise detalhada e publicou o ato no diário."},
+   "«O conselho aprovou a medida após análise detalhada». Outra frase qualquer aqui [p.10]\n",
+   g.SEM_PAR)
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)

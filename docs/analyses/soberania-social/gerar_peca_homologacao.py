@@ -255,7 +255,7 @@ def extrair_ancoras(texto: str):
 
 # ---- pareamento por estrutura explícita ----
 # A citação pertence à âncora que está na MESMA frase; ou, quando ela encerra o
-# parágrafo, à âncora que abre o trecho seguinte. Distância deixa de ser critério
+# parágrafo. Distância deixa de ser critério
 # e passa a diagnóstico: proximidade não prova que a âncora seja daquela citação.
 # SÓ marcas de acento. `unicodedata.combining` cobre também U+0338 (barra sobreposta) e
 # outras marcas de notação: removê-las fazia "e̸xato" casar com "exato" e receber PASS.
@@ -389,25 +389,12 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
         usados_a.add(ai)
         pares.append((ci, ai, "citação fecha o parágrafo; âncora abre o seguinte"))
 
-    # regra 3 — a âncora abre o TRECHO seguinte ("[p.10] ..."), com no máximo um início
-    # de trecho entre as duas. É o formato das fichas que ancoram bloco, não frase.
-    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
-        if ci in usados_c:
-            continue
-        adiante = [(a[0], ai) for ai, a in enumerate(ancoras) if a[0] > c_fim and ai not in usados_a]
-        if not adiante:
-            continue
-        a_ini, ai = min(adiante)
-        trecho = texto[c_fim:a_ini]
-        if len(trecho) > 1200 or len(ANCORA_DE_TRECHO.findall(trecho)) != 1:
-            continue
-        if not _so_sinal(trecho, limite=120):
-            motivos[ci] = ("há texto entre a citação e a marca [p.N] seguinte: a marca pode "
-                           "abrir outro trecho, não o desta citação")
-            continue
-        pares.append((ci, ai, "citação encerra a unidade; âncora abre o trecho seguinte"))
-        usados_c[ci] = ai
-        usados_a.add(ai)
+    # REMOVIDA a "regra 3". Ela exigia exatamente UMA marca [p.N] no intervalo entre o fim
+    # da citação e a âncora escolhida — intervalo que, por construção, não contém essa marca
+    # nem outra. A condição era impossível: a regra nunca pareou uma única citação, embora a
+    # peça a anunciasse como caminho disponível. O que ela prometia (citação seguida de
+    # [p.N]) já é resolvido pela regra 2, porque a marca é lida como âncora em RE_ANCORA.
+    # Fica o registro, para que ninguém a reintroduza com a mesma condição.
 
     sem_c = [i for i in range(len(citacoes)) if i not in usados_c]
     sem_a = [i for i in range(len(ancoras)) if i not in usados_a]
@@ -1115,7 +1102,7 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
             A(f'<dt>verificação</dt><dd>{escape(u.motivo)}</dd>')
             if u.pareamento:
                 A(f'<dt>como foi pareada</dt><dd>{escape(u.pareamento)} — a ligação é por '
-                  'estrutura (mesma frase, ou âncora que abre o trecho seguinte); a distância '
+                  'estrutura — mesma frase, ou âncora imediatamente após a citação; a distância '
                   'só aparece quando havia mais de uma candidata, e aí está declarada</dd>')
             A(f'<dt>distância citação↔âncora</dt><dd>{u.distancia} caracteres (diagnóstico, não critério)</dd>')
             A("</dl></div></div>")
