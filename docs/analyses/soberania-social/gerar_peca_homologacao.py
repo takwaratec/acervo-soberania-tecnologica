@@ -99,7 +99,7 @@ class Obra:
     autor: str
     ano: str
     ficha: Path
-    extrato: Path
+    extrato: Path | None
     natureza: str
     estado_git: str
     marcador: str = "guillemet"
@@ -253,7 +253,8 @@ def verificar(u: Unidade, idx) -> None:
         u.motivo = "fragmentos presentes na página, mas fora da ordem em que a citação os apresenta"
         return
 
-    semdig = lambda s: re.sub(r"\d", "", s)
+    # removido o dígito, o espaço duplo que sobra não pode derrubar a comparação
+    semdig = lambda s: re.sub(r"\s+", " ", re.sub(r"\d", "", s)).strip()
     if all(semdig(p) in semdig(corpo) for p in frags):
         u.decisao = REV
         u.motivo = ("difere apenas nos dígitos — a extração pode ter intercalado número de página, "
@@ -286,6 +287,8 @@ def verificar(u: Unidade, idx) -> None:
 
 def analisar_obra(o: Obra):
     texto = o.ficha.read_text(encoding="utf-8")
+    if o.extrato is None:
+        return [], Inventario()
     idx = indexar(o.extrato)
     cit = extrair_citacoes(texto, o.marcador)
     anc, listas = extrair_ancoras(texto)
@@ -534,7 +537,10 @@ def construir(obras, achados_curadoria):
     dados = []
     for o in obras:
         us, inv = analisar_obra(o)
-        dados.append({"o": o, "texto": o.ficha.read_text(encoding="utf-8"), "us": us, "inv": inv})
+        dados.append({"o": o, "texto": o.ficha.read_text(encoding="utf-8"), "us": us, "inv": inv,
+                      "sem": o.extrato is None})
+    nao_conferidas = [d["o"] for d in dados if d["sem"]]
+    conferidas = [d for d in dados if not d["sem"]]
     todas = [u for d in dados for u in d["us"]]
     c = Counter(u.decisao for u in todas)
     total = len(todas)
@@ -597,6 +603,12 @@ def construir(obras, achados_curadoria):
     A("</div>")
     A('<div class="note"><strong>O que a curadoria encontrou, em uma linha:</strong> ' +
       " ".join(achados_curadoria) + "</div>")
+    if nao_conferidas:
+        nomes = ", ".join(o.titulo for o in nao_conferidas)
+        A(f'<div class="danger"><strong>{len(nao_conferidas)} obra(s) NÃO reconferida(s) nesta execução:</strong> '
+          f'{escape(nomes)}. O texto-fonte ancorado dessa obra foi perdido junto com o diretório de trabalho, e '
+          'não foi possível reconstruí-lo. As unidades dela <strong>não estão contadas</strong> nos totais abaixo — '
+          'contar o que não se mediu seria pior do que declarar a falta.</div>')
     A("</section>")
 
     A('<section id="graficos"><h2><span class="badge">3</span>Gráficos</h2>')
@@ -650,9 +662,14 @@ def construir(obras, achados_curadoria):
             if cw.get(estado):
                 A(f'<span class="selo {estado}">{estado} {cw[estado]}</span>')
         A('</div></div><div class="corpo">')
-        A(f'<h4>{len(us)} unidades conferidas contra a fonte</h4>')
-        if not us:
-            A('<p>Nenhuma unidade pareada nesta ficha. Ver o inventário.</p>')
+        if d.get("sem"):
+            A('<h4>não reconferida nesta execução</h4>')
+            A('<div class="danger">O extrato ancorado desta obra foi perdido e não pôde ser reconstruído. '
+              'As unidades dela não entram nos totais. O texto integral da ficha continua disponível abaixo.</div>')
+        else:
+            A(f'<h4>{len(us)} unidades conferidas contra a fonte</h4>')
+            if not us:
+                A('<p>Nenhuma unidade pareada nesta ficha. Ver o inventário.</p>')
         for u in us:
             A('<div class="un">')
             A(f'<div class="topo"><span class="selo {u.decisao}">{u.decisao}</span>'
@@ -723,7 +740,7 @@ def main(argv=None) -> int:
     for o in cfg["obras"]:
         o = dict(o)
         o["ficha"] = Path(o["ficha"])
-        o["extrato"] = Path(o["extrato"])
+        o["extrato"] = Path(o["extrato"]) if o.get("extrato") else None
         obras.append(Obra(**o))
     doc = construir(obras, cfg.get("achados", []))
     Path(args.out).write_text(doc, encoding="utf-8")

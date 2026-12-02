@@ -1,0 +1,85 @@
+{
+ "peca": "HOMOLOGACAO-soberania-social.html",
+ "obras": [
+  {
+   "sigla": "FUR",
+   "titulo": "Formação Econômica do Brasil",
+   "ficha": {
+    "arquivo": "furtado-1959-formacao-economica-do-brasil.md",
+    "bytes": 278896,
+    "sha256": "d9ab7432df9aa25adea0df5d35356a81d68c08a1534db673be895ad58d064c85"
+   },
+   "extrato": null
+  },
+  {
+   "sigla": "ATL",
+   "titulo": "Atlas da Violência 2024",
+   "ficha": {
+    "arquivo": "atlas-violencia-2024.md",
+    "bytes": 98318,
+    "sha256": "e12d01a802ee32c06fadd389244bfa40ee415daf2f8864d8ab685beb470e3d18"
+   },
+   "extrato": {
+    "arquivo": "IPEA-ATLAS-2024.json",
+    "bytes": 401725,
+    "sha256": "ea1d6894c1d3abace33c3eedbdb2d25d6cb6d43ee7fe9cff017567eeff1433a8"
+   }
+  },
+  {
+   "sigla": "POL",
+   "titulo": "Como construir políticas públicas (guia de análise ex ante)",
+   "ficha": {
+    "arquivo": "ipea-politicas-ficha.md",
+    "bytes": 115178,
+    "sha256": "88cb94602c4dcafc541731e1818d1cc7c1dc7b1daf4f6a9d6e67b3329b29a907"
+   },
+   "extrato": {
+    "arquivo": "IPEA-POLITICAS.json",
+    "bytes": 607314,
+    "sha256": "de1efa5aebbd9adc2c0ea2665012227b43d269cd98b309227a986d47d508202f"
+   }
+  },
+  {
+   "sigla": "CS",
+   "titulo": "Du contrat social",
+   "ficha": {
+    "arquivo": "contrato-social-ficha.md",
+    "bytes": 225600,
+    "sha256": "2038dbaa7defa6139d0685ada4b7e97e49c7da444dbfdc30358c3f63004fe9f7"
+   },
+   "extrato": {
+    "arquivo": "ROUSSEAU-1762.json",
+    "bytes": 284976,
+    "sha256": "924f04b7e86bd438b98cd7a2d9d255239f47986e84c1fe7c9781f0732e02ec61"
+   }
+  },
+  {
+   "sigla": "DIS",
+   "titulo": "Discours sur l'origine de l'inégalité",
+   "ficha": {
+    "arquivo": "discurso-ficha.md",
+    "bytes": 64483,
+    "sha256": "b94658f0a8853a64148b6d219bf591693f5c1c602c09ec0658a0870bc60907c8"
+   },
+   "extrato": {
+    "arquivo": "ROUSSEAU-1755.json",
+    "bytes": 256986,
+    "sha256": "0ac02a435080f008d213090035691578b9fda5e8bae4ba34abdfb09273206ec7"
+   }
+  },
+  {
+   "sigla": "MAR",
+   "titulo": "Dialéctica de la dependencia",
+   "ficha": {
+    "arquivo": "marini-ficha.md",
+    "bytes": 86461,
+    "sha256": "5f457dc149516b9226c05e0db6d0c542f6ad0867a9def489c1fcaa4698e6659c"
+   },
+   "extrato": {
+    "arquivo": "MARINI-1973.json",
+    "bytes": 134473,
+    "sha256": "83a17013a34bb323d87f44de44bb2cf1aae17022f984285f652782c393949a4e"
+   }
+  }
+ ]
+}

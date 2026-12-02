@@ -134,7 +134,7 @@ Estes são os achados que a leitura integral confirmou, e não os que a apresent
 
 - a ocupação econômica das terras americanas é **episódio da expansão comercial europeia**, não
   resultado de pressão demográfica (l. 490–491);
-- a colônia açucareira **"não constituía um sistema autônomo, sendo simples prolongamento de outros
+- a colônia açucareira **"não constituía, portanto, um sistema autônomo, sendo simples prolongamento de outros
   maiores"** (l. 4174);
 - na economia escravista, o investimento **"fazia crescer a renda real apenas no montante
   correspondente à criação de lucro"**, e o crescimento era **"puramente em extensão"**, sem
