@@ -835,7 +835,10 @@ tratamentos. 1990. Dissertação (Mestrado em Engenharia Civil) — Escola Polit
 São Paulo, 1990. [PASS]
 
 DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília:
-Embrapa; Instituto Ciência Hoje; MCTIC, 2017. 659 p. [PASS · custodiado; leitura por capítulo pendente]
+Embrapa; Instituto Ciência Hoje; MCTIC, 2017. 659 p. — publicação integrante do **Memorando de Entendimento
+Brasil–China de 2011** (MCTI × MOST), **Projeto 04.15.00.008**, executoras Embrapa e *Chinese Academy of Forestry*,
+coordenação Embrapa Acre (PDF p. 4 e 7). **Coletânea de capítulos, não revisão** — citar por capítulo.
+[PASS · custodiado na cópia da Infoteca-e, idêntica à que já existia no acervo local]
 
 GHANEM, Khalil. **Bamboo connections**. [S.l.]: INBAR Technical Series, 2002. Tradução do acervo. [REVISAO]
 

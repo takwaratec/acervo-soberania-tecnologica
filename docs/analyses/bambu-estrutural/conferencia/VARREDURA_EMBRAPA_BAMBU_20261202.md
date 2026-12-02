@@ -151,6 +151,12 @@ Capítulos do livro de 2017 ....................... custodiados, leitura integra
 Enquanto o portal estiver fora, a frase correta sobre esta gaveta é: **"embrapa.br não foi varrido em
 2026-12-02"**, e não "a Embrapa não publica X".
 
+**Correção de processo (2026-12-02, depois):** o livro de 2017 **já estava no acervo local** — sete cópias, em três
+variantes de sha256 — e a triagem não o pegou. O erro não foi de busca, foi de ordem: **procurei no repositório e
+na rede antes de procurar no disco.** A partir de agora, triagem de fonte começa por `find` no HD; só o que não
+existe em casa é adquirido. Registro completo em
+[REGISTRO_BAMBUS_NO_BRASIL_2017_COPIA_E_ORIGEM](REGISTRO_BAMBUS_NO_BRASIL_2017_COPIA_E_ORIGEM.md).
+
 ## 4. Impacto no estado da arte
 
 Entram na bibliografia do v5: **Marinho et al. (2013)** e **Teixeira et al. (2022)**, mais o livro de 2017 como
