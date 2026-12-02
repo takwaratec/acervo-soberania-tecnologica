@@ -63,7 +63,7 @@ esgotado, e quase nunca quer dizer que existe valor de projeto.
   segmento de 0,33 a 1 m, sem ligação e sem nós contados. E o recorte é só a base do colmo (p. 54).
 - **Residual:** nenhum ensaio em mesa vibratória; resposta sísmica segue aberta.
 
-### 5. Ligações — PARCIALMENTE FECHADA, e é o gargalo que continua
+### 5. Ligações — FECHADA para o laminado-concreto, ABERTA para o colmo
 
 - **Agora:** Krause 2009 mede o nó de bambu laminado contraplacado: **~10 kN de tração em oito direções**,
   ruptura frágil por cisalhamento interlaminar tipo 3 (p. 110–112). Padronização por material, não por
@@ -73,8 +73,16 @@ esgotado, e quase nunca quer dizer que existe valor de projeto.
   vez de 6°).
 - **O que não mede:** compressão do nó (os ~20 kN são extrapolação, p. 126), momento, cortante combinado,
   cíclico, e o sistema completo nunca foi ensaiado.
-- **Continua aberto:** ligação com pino/parafuso sob norma — **Moreira & Ghavami 2012** (KEM v. 517, p. 3–13)
-  é exatamente isso e **não está custodiado** (pago).
+- **FECHADA EM 2026-12-02, com medição brasileira de push-out:** Siqueira (2025, COPPE/UFRJ) ensaiou duas
+  configurações de ligação BLC–bioconcreto com o **mesmo parafuso** (5,5 mm, 7,6 cm). Parafuso reto: **24,20 kN**,
+  rigidez **10,64 kN/mm** a 0,4Fmáx, deslizamento em Fmáx **9,91 mm**, ductilidade 4,07. Entalhe de 2×1 cm com
+  parafuso no centro: **32,03 kN**, rigidez **61,25 kN/mm**, deslizamento **5,05 mm**, ductilidade **27,46**
+  (Tabela 6-2, tese 161; PDF 188). O ganho não é do conector: é do mecanismo de apoio direto.
+  **O que a obra não autoriza:** o deslizamento do entalhe tem **CV de 51,5%** e a tese não deriva valor
+  característico; não há cíclico, não há escala real, e o parafuso é único (5,5 mm).
+- **Continua aberto:** ligação com pino/parafuso **de colmo** sob norma — **Moreira & Ghavami 2012** (KEM v. 517,
+  p. 3–13) é exatamente isso e **não está custodiado** (pago). A Siqueira cobre a ligação do **laminado com
+  concreto**, que é outro problema.
 
 ### 6. Tratamento térmico — FECHADA, com faixa mais estreita que a literatura
 

@@ -8,11 +8,11 @@ data_revisao: 2026-12-02
 versao: 5
 versao_anterior: 4
 responsavel_curadoria: Fabio Takwara
-escopo: "48 fichas citadas na bibliografia (29 PASS, 17 em revisão, 2 de área vizinha) mais 2 obras externas não custodiadas"
-fontes_ancoradas: 48
-fidelidade_fontes: "29 PASS · 17 em revisão · 2 de área vizinha · 2 externas não custodiadas"
+escopo: "49 fichas citadas na bibliografia (30 PASS, 17 em revisão, 2 de área vizinha) mais 2 obras externas não custodiadas"
+fontes_ancoradas: 49
+fidelidade_fontes: "30 PASS · 17 em revisão · 2 de área vizinha · 2 externas não custodiadas"
 taxa_media_ancoragem: 0.72
-corpus_auditado: "87 fichas; auditorias TECO de 2026-12-02 (R0 e R1); ver conferencia/AUDITORIA_TECO_APLICADA_20261202.md e conferencia/TECO_R1_ACATAMENTO_20261202.md"
+corpus_auditado: "88 fichas; auditorias TECO de 2026-12-02 (R0 e R1); ver conferencia/AUDITORIA_TECO_APLICADA_20261202.md e conferencia/TECO_R1_ACATAMENTO_20261202.md"
 publico: "estudantes de engenharia e arquitetura iniciando em estruturas; leitor técnico não especialista"
 estrutura: "Parte I em prosa (sem tabelas) · Parte II glossário técnico · Parte III bibliografia ABNT NBR 6023"
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página, e a âncora foi testada contra o PDF por script"
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; cada afirmaç
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem
 > está começando: explica cada medida antes de usar o número. A **Parte II** é um glossário técnico, para
 > consulta. A **Parte III** é a bibliografia em ABNT, com a marcação de fidelidade de cada obra — e a marcação
-> não é enfeite: **17 das 48 obras estão em revisão de ficha**, e cada uma traz, na Parte III,
+> não é enfeite: **17 das 49 obras estão em revisão de ficha**, e cada uma traz, na Parte III,
 > o que exatamente está em dúvida.
 >
 > Números aparecem em **negrito** e sempre com a página de origem. Quando a fonte discorda de si mesma, as
@@ -237,6 +237,21 @@ Este é, provavelmente, o achado mais útil do corpus para quem pensa em produzi
 **ganho de processo não é ganho de material.** Um número menor na conta de luz da fábrica pode significar uma
 peça que não passa no ensaio.
 
+E há um quarto dado, de 2025, que desmonta a intuição mais comum sobre laminar — a de que colar mais camadas dá
+peça mais forte. Não dá. Colando ripas de *Phyllostachys edulis* com PVA a 250 g/m² e 1,6 MPa por 72 h, a peça
+de **duas ripas** rompeu a **87,39 ± 3,97 MPa** e a de **três ripas** a **53,17 ± 4,49 MPa**
+`siqueira-2025-vigas-blc-bioconcreto` (tese 136; PDF 163). Três ripas é **39% mais fraca** que duas, e **44%
+mais fraca** que a ripa isolada, que rompe a 95,53 MPa.
+
+O módulo, porém, não acompanha a queda: 9,69 GPa com duas ripas e 9,57 com três — **1,2% de diferença**. A
+leitura que os números sustentam é precisa: **colar aumenta a seção, não a qualidade.** A rigidez vem das fibras
+contínuas; a resistência depende da aderência entre lâminas, e cada linha de cola nova é uma descontinuidade onde
+a ruptura pode começar.
+
+Não por acaso, as quatro vigas mistas dessa mesma tese romperam **todas por delaminação do laminado** — e foi a
+posição da delaminação que decidiu se a viga chegava a 19,23 kN ou parava em 15,03 kN (tese 167; PDF 194). O elo
+fraco do produto engenheirado não é a ligação com o concreto: é a cola entre ripas de bambu.
+
 ## A lâmina decide mais que a espécie
 
 Se há um resultado que reordena as prioridades de quem vai especificar um painel, é este. Colando bambu
@@ -316,6 +331,29 @@ ligação de pino, a capacidade última média foi de **1428 N** com coeficiente
 característico derivado pela ISO 12122-5 caiu para **693 N** — 48,5% da média `iso-22156-2022-capacidade-ligacoes` (p. 8, Tabela 3; p. 9, Tabela 4).
 No escoamento o colapso estatístico foi mais severo: 115 N característicos contra 831 N medidos, razão de 0,14.
 Quem projeta com a média está projetando com o dobro do que a norma permite.
+
+**E há, agora, a medição que faltava: a conexão ensaiada sozinha, no Brasil, em 2025.** Um ensaio de push-out
+comparou duas configurações de ligação entre bambu laminado colado e bioconcreto de bambu, com o **mesmo
+parafuso** nas duas — 5,5 mm, 7,6 cm de comprimento —, mudando apenas o detalhe: parafuso reto contra **entalhe
+de 2 cm por 1 cm com o parafuso no centro** `siqueira-2025-vigas-blc-bioconcreto` (tese 141–142; PDF 168–169).
+
+| | Simplesmente parafusada | Entalhe + parafuso |
+|---|---|---|
+| Carga última | 24,20 kN | **32,03 kN** (+32%) |
+| Rigidez a 0,4Fmáx | 10,64 kN/mm | **61,25 kN/mm** (5,8×) |
+| Deslizamento em Fmáx | 9,91 mm | **5,05 mm** |
+| Ductilidade | 4,07 | **27,46** |
+
+(Tabela 6-2, tese 161; PDF 188)
+
+O achado é limpo e é o tipo de resultado que muda prática: **o ganho não vem do conector, vem do mecanismo.** O
+entalhe faz a carga passar por apoio direto e o parafuso deixa de trabalhar sozinho. A rigidez sextuplica, a
+ductilidade septuplica, e a dispersão da rigidez cai de 43,9% para 24,5% — mais rígido e mais previsível.
+
+Mas há um número que precisa ser dito junto, porque é o que separa entusiasmo de projeto: **o deslizamento do
+entalhe tem coeficiente de variação de 51,5%**. A configuração que vence na média é a que menos se repete, e a
+tese publica média e CV — não valor característico. Quem projetar com ela precisa de minoração que o trabalho
+não fornece.
 
 ## O que o compósito promete e não entrega
 
@@ -429,7 +467,7 @@ colado**: os ensaios existentes são de bambu em colmo. É aí que a lacuna é r
 ## O que estas obras juntas revelam
 
 Chega-se ao ponto em que a maior contribuição deste texto não é o que ele reúne, mas o que ele revela como
-ausente. Cada ausência abaixo é uma obra que **este corpus** não contém — e todas foram procuradas nas 48 fichas citadas. Isso não é o mesmo que dizer que ninguém, no mundo, a fez: a busca externa de 2026-12-02 encontrou, para duas delas, trabalho fora do acervo. A diferença entre "não medido aqui" e "não medido" é a diferença entre um mapa honesto e um mapa que se confunde com o território.
+ausente. Cada ausência abaixo é uma obra que **este corpus** não contém — e todas foram procuradas nas 49 fichas citadas. Isso não é o mesmo que dizer que ninguém, no mundo, a fez: a busca externa de 2026-12-02 encontrou, para duas delas, trabalho fora do acervo. A diferença entre "não medido aqui" e "não medido" é a diferença entre um mapa honesto e um mapa que se confunde com o território.
 
 **Ninguém mede a degradação alcalina no bambu.** Este é o mecanismo que a literatura nomeia e o corpus não
 mede. O cimento, ao hidratar, libera hidróxido de cálcio e o meio fica com pH acima de 12; nesse ambiente, a
@@ -482,15 +520,16 @@ o material isolado e mede mal o sistema em que ele entra. Este corpus, lido em c
 que a soma das obras sugere: **o bambu é um material com resistência suficiente e um sistema com desempenho
 insuficiente.** É essa a tese que a Parte II e a Parte III sustentam.
 
-## O que a auditoria externa achou fora do corpus, e que ainda não entrou
+## O que a auditoria externa achou fora do corpus
 
 Uma auditoria adversarial de 2026-12-02 foi autorizada a buscar fora do acervo, e voltou com cinco obras que
-**deveriam estar aqui** e não estão. Elas ficam declaradas, e não incorporadas — porque entrar no texto exige
-leitura integral, e leitura de resumo não sustenta afirmação.
+deveriam estar aqui. **Uma já entrou** — a tese de Siqueira, lida integralmente e citada acima. As quatro
+restantes seguem declaradas e não incorporadas, porque entrar no texto exige leitura, e leitura de resumo não
+sustenta afirmação.
 
 | Obra | O que é | Por que importa |
 |---|---|---|
-| SIQUEIRA, Thaís Pinto Lôbo. **Vigas compósitas de bambu laminado colado–bioconcreto de bambu**. Tese (Doutorado) — COPPE/UFRJ, 2025. 236 p. | vigas mistas BLC–bioconcreto, com **ensaio de push-out** de duas configurações de conexão (parafusada e entalhe + parafuso) e flexão a quatro pontos | ataca de uma vez as duas lacunas mais caras deste corpus: **conexão** e **valor de compósito**. Custodiada; resumo lido, leitura integral pendente |
+| ~~SIQUEIRA, Thaís Pinto Lôbo (2025)~~ | ~~push-out de conexões e vigas mistas BLC–bioconcreto~~ | **ENTROU.** Lida integralmente, fichada e citada nas seções de laminado e de conexão. É a obra que fechou duas lacunas deste corpus |
 | **ISO 7567:2024** — *Glued laminated bamboo — Product specifications for structures* | norma de produto para bambu laminado colado | o texto discute a ISO 22156 (projeto) e não a norma de produto do BLC. Lacuna normativa real |
 | **ABNT NBR 17043:2023** — varas de bambu para uso estrutural | colheita, tratamento e classificação por diâmetro | é a norma brasileira de colmo que falta no enquadramento normativo do texto |
 | TERAI, M. **Bond properties of bamboo reinforcement**. 2024 | aderência bambu-concreto | medição de aderência que o corpus não tem em versão internacional recente |
@@ -717,7 +756,7 @@ método "por não manchar o colmo" `hidalgo-lopez-1981-construccion-bambu` (p. 8
 `kaminski-2016-durabilidade-preservacao-bambu` (p. 7). É o argumento de todo detalhe que mantém o colmo seco.
 
 **Análise de ciclo de vida (ACV).** Contagem dos impactos ambientais de um produto desde a extração até o descarte.
-Não é medida de material, é medida de processo — e nenhuma das 48 obras deste corpus a realiza.
+Não é medida de material, é medida de processo — e nenhuma das 49 obras deste corpus a realiza.
 
 ## H. Manejo e obtenção
 
@@ -741,7 +780,7 @@ máximo de conicidade por trecho `nec-2016-estruturas-guadua-equador` (p. 41).
 
 # PARTE III — Bibliografia (ABNT NBR 6023:2018)
 
-> **Como ler esta lista.** Cinquenta entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
+> **Como ler esta lista.** Cinquenta e uma entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
 > quando há; entidade quando a obra é institucional). Ao fim de cada uma vem a **marca de fidelidade**:
 > `PASS` — a ficha se comprovou no original; `REVISAO` — a fonte confere, mas uma afirmação específica precisa de
 > ajuste; `ÁREA VIZINHA` — a obra é de área próxima e só sustenta o que este texto declara expressamente.
@@ -911,6 +950,10 @@ brasileira. 2024. Tese (Doutorado em Arquitetura) — Universidade de Brasília,
 SASAHARA, Antonio Toshiharu. **Estudo da aderência do bambu ao concreto**. 2025. Trabalho de conclusão —
 Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Manaus, 2025. 64 p. [PASS · custodiada em
 2026-12-02]
+
+SIQUEIRA, Thaís Pinto Lôbo. **Desenvolvimento de vigas compósitas de bambu laminado colado–bioconcreto de
+bambu**: experimentação e modelagem. 2025. Tese (Doutorado em Ciências em Engenharia Civil) — COPPE/UFRJ, Rio de
+Janeiro, 2025. Orientadores: Romildo Dias Toledo Filho e M'hamed Yassin Rajiv da Gloria. 236 p. [PASS]
 
 SCHARFENBERG, Eduardo. **Flexão em três espécies de bambu no Brasil**: efeito do nó e da espécie. 2024.
 Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2024. [REVISAO]
