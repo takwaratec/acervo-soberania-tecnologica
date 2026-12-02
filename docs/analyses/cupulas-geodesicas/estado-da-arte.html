@@ -1,0 +1,295 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cúpulas geodésicas — estado da arte</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fbfaf7;color:#1c1a17;
+ font:18px/1.72 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif}
+.capa{max-width:760px;margin:0 auto;padding:64px 24px 40px}
+.kicker{font:600 11.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;
+ text-transform:uppercase;color:#7a7268}
+.selo{display:inline-block;margin:14px 0 0;padding:4px 10px;border:1px solid #cfc7bb;border-radius:999px;
+ font:600 11px/1.4 ui-monospace,Menlo,monospace;color:#5c554c;background:#fff}
+h1{font-size:39px;line-height:1.14;letter-spacing:-.015em;margin:22px 0 0;font-weight:600}
+.tese{font-size:21px;line-height:1.55;margin:26px 0 0;color:#3a342d}
+.numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:38px 0 0;
+ border-top:1px solid #e2dbd1;border-bottom:1px solid #e2dbd1;padding:20px 0}
+.numeros div span{display:block}
+.numeros .n{font-size:25px;font-weight:600;letter-spacing:-.02em}
+.numeros .l{font:11px/1.35 ui-monospace,Menlo,monospace;color:#7a7268;text-transform:uppercase;
+ letter-spacing:.07em;margin-top:3px}
+main{max-width:760px;margin:0 auto;padding:0 24px 96px}
+.sumario{margin:0 0 54px;padding:22px 26px;background:#fff;border:1px solid #e6dfd5;border-radius:10px}
+.sumario h2{font:600 11.5px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;
+ color:#7a7268;margin:0 0 14px;border:0;padding:0}
+.sumario ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.sumario li{margin:0 0 7px}
+.sumario a{display:flex;gap:12px;color:#1c1a17;text-decoration:none;font-size:16.5px;line-height:1.45}
+.sumario a:hover{color:#1f6f5c}
+.sumario a span{font:600 11.5px/1.9 ui-monospace,Menlo,monospace;color:#a59c90;min-width:20px}
+h2{font-size:27px;line-height:1.25;letter-spacing:-.012em;margin:64px 0 20px;font-weight:600;
+ scroll-margin-top:18px}
+h2 .num{font:600 12px/1 ui-monospace,Menlo,monospace;color:#b9aea0;letter-spacing:.1em;
+ display:block;margin-bottom:10px}
+h3{font-size:20px;margin:40px 0 12px;font-weight:600;letter-spacing:-.008em}
+p{margin:0 0 21px}
+code{font:.72em/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1ece4;
+ padding:1.5px 5px;border-radius:3px;color:#4d675e;overflow-wrap:anywhere}
+strong{font-weight:600}
+ul{margin:0 0 22px;padding-left:22px}
+li{margin:0 0 9px}
+em{font-style:italic}
+a{color:#1f6f5c}
+.nota{margin:56px 0 0;padding:18px 22px;background:#fff;border-left:3px solid #d8cfc2;border-radius:0 6px 6px 0;
+ font-size:15.5px;line-height:1.6;color:#5c554c}
+.nota b{color:#3a342d}
+.topo{position:fixed;right:18px;bottom:18px;background:#1c1a17;color:#fbfaf7;border:0;border-radius:999px;
+ padding:11px 17px;font:600 12px/1 ui-monospace,Menlo,monospace;cursor:pointer;letter-spacing:.06em;
+ opacity:0;pointer-events:none;transition:opacity .2s}
+.topo.on{opacity:1;pointer-events:auto}
+@media(max-width:560px){
+ h1{font-size:29px} .tese{font-size:18.5px} .capa{padding:44px 18px 30px} main{padding:0 18px 80px}
+ h2{font-size:22px;margin:48px 0 16px} .numeros{grid-template-columns:repeat(2,1fr);gap:16px 10px}
+ .sumario{padding:18px 18px} body{font-size:17px}
+}
+@media print{
+ body{background:#fff;font-size:11.5pt} .sumario,.topo{display:none} main,.capa{max-width:none;padding:0}
+ h2{page-break-after:avoid;margin-top:22pt} h3{page-break-after:avoid}
+ p,li{orphans:3;widows:3}
+}
+</style></head><body>
+
+<div class="capa">
+ <div class="kicker">Acervo Soberania Tecnológica · gaveta cúpulas-geodésicas</div>
+ <div class="selo">estado da arte · versão 1 · 2026-12-02</div>
+ <h1>Cúpulas geodésicas: o que treze fontes medem, e o que nenhuma delas mede</h1>
+ <p class="tese">A cúpula geodésica é a estrutura mais eficiente já patenteada para fechar um volume com pouca matéria. Isso não é propaganda: é aritmética, e a aritmética está numa patente de 1954.</p>
+ <div class="numeros">
+  <div><span class="n">13</span><span class="l">fontes lidas por inteiro</span></div>
+  <div><span class="n">64</span><span class="l">afirmações ancoradas</span></div>
+  <div><span class="n">4,554</span><span class="l">palavras</span></div>
+  <div><span class="n">0</span><span class="l">ensaios de cúpula sob carga</span></div>
+ </div>
+</div>
+
+<main>
+ <div class="sumario"><h2>Neste texto</h2><ol><li><a href="#1-a-conta-que-ninguém-fez-e-que-a-patente-deixou-pela-metade"><span>02</span>1. A conta que ninguém fez, e que a patente deixou pela metade</a></li><li><a href="#2-o-vento-a-norma-mede-o-domo-fechado-e-o-domo-tem-buraco"><span>03</span>2. O vento: a norma mede o domo fechado, e o domo tem buraco</a></li><li><a href="#3-o-calor-o-ganho-que-a-curvatura-não-explica"><span>04</span>3. O calor: o ganho que a curvatura não explica</a></li><li><a href="#4-o-material-poliestireno-que-promete-e-não-entrega-o-que-promete"><span>05</span>4. O material: poliestireno que promete e não entrega o que promete</a></li><li><a href="#5-o-evento-extremo-abrigo-não-é-casa"><span>06</span>5. O evento extremo: abrigo não é casa</a></li><li><a href="#6-o-sismo-o-caso-que-todo-mundo-cita-e-que-ninguém-mediu"><span>07</span>6. O sismo: o caso que todo mundo cita e que ninguém mediu</a></li><li><a href="#7-a-história-nem-toda-cúpula-de-concreto-nasceu-geodésica-e-nem-toda-malha-viajou"><span>08</span>7. A história: nem toda cúpula de concreto nasceu geodésica, e nem toda malha viajou</a></li><li><a href="#8-o-que-foi-construído-o-bambu-que-fica-fora-da-conta"><span>09</span>8. O que foi construído: o bambu, que fica fora da conta</a></li><li><a href="#9-o-que-nenhuma-das-treze-fontes-mede"><span>10</span>9. O que nenhuma das treze fontes mede</a></li><li><a href="#10-a-especialização-que-é-o-problema-de-fundo"><span>11</span>10. A especialização, que é o problema de fundo</a></li><li><a href="#11-o-que-este-corpus-autoriza-afirmar-e-o-que-não-autoriza"><span>12</span>11. O que este corpus autoriza afirmar, e o que não autoriza</a></li></ol></div>
+ 
+
+
+
+<p>A cúpula geodésica é a estrutura mais eficiente já patenteada para fechar um volume com pouca matéria. Isso não é propaganda: é aritmética, e a aritmética está numa patente de 1954. O problema é que a mesma literatura que prova a eficiência nunca provou a segurança — e quando treze fontes são lidas por inteiro, o que aparece não é uma estrutura subestimada pela ciência. É uma estrutura <strong>bem descrita em cada eixo isolado e nunca medida como um todo</strong>. A pergunta que um construtor faz — <em>"posso confiar nesta cúpula para morar dentro?"</em> — não tem resposta em nenhuma das treze.</p>
+
+<p>E há uma segunda descoberta, mais incômoda: <strong>as normas de projeto que existem para domos medem o domo errado</strong>. A norma japonesa de vento foi construída sobre domos fechados; quando o domo tem abertura — como praticamente todo domo habitado tem — a carga real supera o que a norma manda usar. Quem dimensiona pelo caderno de encargos está, literalmente, calculando a menos.</p>
+
+<p>O resto deste texto percorre os casos que sustentam essas duas afirmações, na ordem em que um leigo precisaria deles para entender.</p>
+
+<p>---</p>
+
+<h2 id="1-a-conta-que-ninguém-fez-e-que-a-patente-deixou-pela-metade"><span class="num">02</span>1. A conta que ninguém fez, e que a patente deixou pela metade</h2>
+
+<p>Em 1954, Buckminster Fuller patenteou uma construção e, no resumo, escreveu a frase que fundaria uma indústria. Disse que um bom índice para julgar qualquer estrutura é <strong>quanto peso ela gasta para cobrir um metro quadrado de piso</strong>; que a construção convencional de parede e telhado gasta em torno de 50 libras por pé quadrado; e que ele havia descoberto <strong>como fazer o mesmo serviço com cerca de 0,78 libra por pé quadrado</strong>. São 64 vezes menos material — <em>ficha</em> <code>fuller-1954-building-construction</code> (p. 1).</p>
+
+<p>A primeira coisa que uma leitura honesta faz é perguntar de onde vêm esses dois números. <strong>Não vêm de lugar nenhum.</strong> As 50 libras são uma estimativa do próprio inventor, sem fonte citada. As 0,78 são a afirmação dele sobre o próprio sistema, sem ensaio. A razão de 64 que circula há setenta anos sai de dois números sem estatuto — e, pior, de uma divisão que favorece a esfera, porque o denominador é <strong>área de piso</strong> e não área de casca. Num domo, a casca curva tem mais superfície que o piso que ela cobre; comparar peso de casca com área de piso é comparar coisas de naturezas diferentes <em>ficha</em> <code>fuller-1954-building-construction</code> (p. 1).</p>
+
+<p>Isso não invalida a patente. Ajusta o que ela prova. E o que ela prova é considerável.</p>
+
+<p><strong>A conta que o inventor não fez.</strong> A própria patente declara que um exemplar de 49 pés de diâmetro pesa 1.140 libras. E declara, para o mesmo exemplar, 1.885 pés quadrados de área de piso. Dividindo — conta simples que o documento nunca faz — chega-se a <strong>0,60 libra por pé quadrado</strong>. Ou seja: o exemplar real é <strong>ainda mais leve</strong> que a média que o inventor atribuiu ao próprio sistema. Ele se subestimou <em>ficha</em> <code>fuller-1954-building-construction</code> (p. 1).</p>
+
+<p><strong>E uma terceira conta, que muda a forma.</strong> Um hemisfério perfeito de 49 pés de diâmetro encerraria cerca de 30.800 pés cúbicos. A patente declara 20.815. A razão é 68%. Isso significa que a estrutura não é meia-esfera: é <strong>calota rasa</strong>, menor que o hemisfério. E aqui vem o detalhe que decide tudo — a patente permite explicitamente deslocar a linha do chão, com o zênite dentro de um dos triângulos esféricos. Ou seja: <strong>a patente autoriza o corte, mas não declara o ângulo do corte</strong>. Sem esse ângulo, não se pode derivar a área de casca a partir do volume, nem o inverso. É a primeira lacuna do corpus, e ela está dentro do documento fundador <em>ficha</em> <code>fuller-1954-building-construction</code> (p. 9).</p>
+
+<p><strong>O que a patente de fato protege é geometria, não desempenho.</strong> São treze reivindicações, e nenhuma delas reivindica um número de resistência, de carga ou de comportamento. Reivindicar número exige provar número, e o inventor não tinha a prova. Protegeu o desenho <em>ficha</em> <code>fuller-1954-building-construction</code> (p. 12).</p>
+
+<p>Detalhe que quase ninguém nota: a patente <strong>define</strong> o termo antes de usá-lo. Geodésico, ali, designa <strong>grandes círculos</strong> — as linhas mais curtas sobre uma esfera. O nome não descreve a forma redonda: descreve a <strong>malha</strong> de triângulos cujos lados seguem essas linhas <em>ficha</em> <code>fuller-1954-building-construction</code> (p. 2).</p>
+
+<h3>E o livro que deu nome ao vocabulário não contém a cúpula</h3>
+
+<p>Quinze anos depois, em 1969, Fuller publicou o ensaio que atravessa todo o imaginário ecológico e de design até hoje: <em>Manual de Operação da Nave Espacial Terra</em>. É dele que sai a metáfora do planeta como nave com recursos finitos.</p>
+
+<p>A leitura integral das 44 páginas produz um resultado que surpreende: <strong>a palavra "dome" não aparece uma única vez.</strong> "Geodesic" aparece duas vezes, e nenhuma é sobre estrutura. Na página 21, no sentido matemático, atribuído a Einstein e Riemann — as linhas mais econômicas entre dois eventos que se movem. Na página 24, numa <strong>lista de ferramentas de pensamento</strong>, ao lado de topologia e teoria geral de sistemas <em>ficha</em> <code>fuller-1969-manual-nave-espacial-terra</code> (p. 21, 24).</p>
+
+<p>A mesma palavra nomeia dois objetos diferentes: no livro, um método de raciocínio; na patente, uma malha de triângulos. Quem citar o livro de 1969 para sustentar uma afirmação sobre cúpula está usando o documento errado para a afirmação certa.</p>
+
+<p>O que o livro oferece de verdade é outra coisa, e é importante: a definição de <strong>sinergia</strong> como <em>"o comportamento de sistemas inteiros que não se prevê pelas partes separadas"</em> <em>ficha</em> <code>fuller-1969-manual-nave-espacial-terra</code> (p. 22). É a razão conceitual de uma malha não se calcular somando barras — e é a razão pela qual uma cúpula precisa ser ensaiada, não apenas calculada.</p>
+
+<p>---</p>
+
+<h2 id="2-o-vento-a-norma-mede-o-domo-fechado-e-o-domo-tem-buraco"><span class="num">03</span>2. O vento: a norma mede o domo fechado, e o domo tem buraco</h2>
+
+<p>Uma equipe coreana levou a sério uma pergunta simples: o que acontece com a pressão do vento quando o domo tem um <strong>buraco no centro do telhado</strong>? Ensaio em túnel de vento, dezenove páginas, casca esférica lisa com 50% de abertura central.</p>
+
+<p><strong>O resultado mais forte do corpus inteiro está aqui.</strong> Os coeficientes de pressão de pico que a equipe <strong>mediu</strong> excedem os valores que a norma japonesa AIJ-RLB manda usar — tanto a barlavento quanto a sotavento <em><code>ficha</code></em> <code>park-et-al-2022-wind-pressure-spherical-domes</code> (p. 18). Traduzindo: a norma que se usa para dimensionar o revestimento de um domo foi construída sobre domos <strong>fechados</strong>. Aplicada a um domo com abertura, ela <strong>subestima a carga</strong>. A peça de vedação e o revestimento calculados por ela podem ser arrancados por uma força maior que a prevista.</p>
+
+<p>E há um segundo achado, que só aparece quando se lê a página inteira em vez de citar o resumo. Com a inclinação menor (f/D = 0,05 — a razão entre a altura da calota e o diâmetro), <strong>o telhado inteiro fica sob pressão positiva</strong>, por um fenômeno chamado recuperação de pressão. Com a inclinação maior (f/D = 0,10), só a faixa externa, de 85% a 100% do diâmetro <em><code>ficha</code></em> <code>park-et-al-2022-wind-pressure-spherical-domes</code> (p. 13–14).</p>
+
+<p>O artigo, porém, escreve <code>f/D = 0.5</code> em três passagens. <strong>Esse valor não existe no estudo</strong>, que compara 0,05 e 0,10 — são mais de cento e trinta ocorrências de 0,05 e 0,10 contra três de 0,5, e a própria conclusão fecha dizendo "quando f/D = 0,05 foi comparado". É erro do artigo, e a ficha registra que o número é irrecuperável e não deve ser citado <em><code>ficha</code></em> <code>park-et-al-2022-wind-pressure-spherical-domes</code> (p. 18).</p>
+
+<p><strong>O que fica de pé apesar do erro</strong> é o essencial: a abertura piora a carga, a norma não cobre isso, e o ensaio tem dez pontos de medição <strong>sem desvio-padrão, sem intervalo de confiança e sem fator de pico</strong>. Ou seja: nem a fonte mediu com o rigor que gostaria <em><code>ficha</code></em> <code>park-et-al-2022-wind-pressure-spherical-domes</code> (p. 14).</p>
+
+<p>Ainda assim — e isto é notável — a(s) cúpula(s) ensaiada(s) são <strong>casca lisa</strong>, não malha geodésica. O vento sobre uma cúpula de treliça, com seus milhares de nós e arestas, <strong>não está medido em nenhuma das treze fontes</strong>.</p>
+
+<p>---</p>
+
+<h2 id="3-o-calor-o-ganho-que-a-curvatura-não-explica"><span class="num">04</span>3. O calor: o ganho que a curvatura não explica</h2>
+
+<p>Se o vento é o eixo mais bem medido, o calor é o mais mal-entendido. A intuição diz que o domo é termicamente superior porque a cúpula tem menos superfície exposta ao sol do que um telhado plano de mesma área de piso. A simulação diz outra coisa.</p>
+
+<p>Um estudo iraniano comparou <strong>domo contra telhado plano, com o mesmo material</strong>, e a diferença foi de <strong>0,21 °C</strong> — 37,09 contra 37,30 °C. Praticamente nada <em><code>ficha</code></em> <code>faghih-bahadori-2011-thermal-performance-domed-roofs</code> (p. 8). O ganho grande que existe (36,04 °C) <strong>não vem da curvatura</strong>: vem da <strong>absortância 0,4 da telha vidrada</strong> — a propriedade do revestimento, não da forma. Trocando a telha, troca-se o resultado, mantendo o domo <em><code>ficha</code></em> <code>faghih-bahadori-2011-thermal-performance-domed-roofs</code> (p. 8).</p>
+
+<p>E a abertura, que no vento deixa o telhado inteiro sob pressão, no calor <strong>piora sempre</strong>: 37,46 °C com vento e 42,95 °C sem vento, contra 37,09 °C do domo fechado. A conclusão literal dos autores é que, sem escoamento de ar, <strong>o telhado plano se comporta melhor que o domo</strong> <code>faghih-bahadori-2011-thermal-performance-domed-roofs</code> (p. 8).</p>
+
+<p>Dois detalhes de honestidade: o "domo" simulado é uma <strong>pirâmide de quatro faces</strong>, não uma calota; e a radiação absorvida vem de uma referência que <strong>não está no corpus</strong> — o número circula sem a fonte que o sustenta <em><code>ficha</code></em> <code>faghih-bahadori-2011-thermal-performance-domed-roofs</code> (p. 6).</p>
+
+<p>O estudo mais ambicioso sobre energia é o mais confuso. Um trabalho de 2024 mediu aquecimento e refrigeração em domos geodésicos, e os números que mais circulam — <strong>52% e 24%</strong> — comparam <strong>dois domos contra um domo</strong>, não domo contra construção convencional <em><code>ficha</code></em> <code>gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes</code> (p. 21). O resumo e a conclusão do próprio artigo dizem o contrário. A fonte se contradiz.</p>
+
+<p>Quando se olha a comparação que interessa — domo contra bloco convencional —, o resultado é dividido, e com sinais opostos: o aquecimento cai 24%, mas <strong>a refrigeração sobe 29%</strong> <code>gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes</code> (p. 21). No resfriamento, a dispersão entre medições é menor que 3%: o domo <strong>não ganha</strong>. E o ganho solar pelas janelas é 3,4 vezes maior, o que <strong>inverte a vantagem com a estação</strong> — ajuda em janeiro, atrapalha em julho <code>gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes</code> (p. 16).</p>
+
+<p>O artigo ainda traz duas inconsistências internas que a ficha registra sem tentar harmonizar: o número de arestas aparece como 712 numa página e 480 em outra; o aquecimento aparece como −9% e como −24%. E a comparação mistura forma com volume — 225 m³ contra 270 m³ na mesma área de piso —, de modo que <strong>não isola o efeito da forma</strong> <em><code>ficha</code></em> <code>gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes</code> (p. 7, 16, 20).</p>
+
+<p>Há, por fim, uma tese de engenharia que tentou medir o desempenho térmico de um protótipo real de calota fina de concreto. Cinquenta e uma páginas, e o resultado que ela promete — "460 mm de espessura, 12 horas de atraso térmico" — <strong>não fecha</strong>. A série tabelada é 0, 3, 6, 12, 24 e 36 polegadas: <strong>18 polegadas não existe</strong> na tabela. O que a fonte sustenta é 15,3 horas a 0,61 metro e 22,3 horas a 0,91 metro de espessura <code>velasco-vega-2023-thin-shell-concrete-dome</code> (p. 23). E há uma contradição sobre a ordem das camadas: duas páginas põem a espuma no interior e o concreto depois; o resultado central exige a espuma do lado de fora <em><code>ficha</code></em> <code>velasco-vega-2023-thin-shell-concrete-dome</code> (p. 10, 24).</p>
+
+<p>---</p>
+
+<h2 id="4-o-material-poliestireno-que-promete-e-não-entrega-o-que-promete"><span class="num">05</span>4. O material: poliestireno que promete e não entrega o que promete</h2>
+
+<p>Se a cúpula geodésica de treliça precisa de material industrial, a cúpula habitacional de baixo custo no Sul Global foi construída de outro modo: casca de poliestireno expandido — o isopor de alta densidade. Um estudo sul-africano mediu as propriedades desse material, e a leitura integral desfaz um número que circula.</p>
+
+<p>O <strong>15,8 MPa</strong> que aparece citado como "resistência do EPS" <strong>não é resistência</strong>. É a <strong>diferença</strong> entre o módulo de ruptura de duas densidades. O valor absoluto é <strong>1,74659 MPa</strong>, para a densidade de 15 kg/m³ <em><code>ficha</code></em> <code>mncwango-allopi-2019-expanded-polystyrene-dwellings</code> (p. 13). A diferença entre 15,8 e 1,75 é de uma ordem de grandeza: citar o primeiro como se fosse o segundo é multiplicar a resistência real por nove.</p>
+
+<p>E o próprio artigo erra na conta: a média das três corridas de 15 kg/m³ é <strong>385,14</strong>, e o texto imprime <strong>384,14</strong> <em><code>ficha</code></em> <code>mncwango-allopi-2019-expanded-polystyrene-dwellings</code> (p. 13). Um grau de diferença numa média de três valores é erro aritmético, não arredondamento. Pior para a conclusão: as médias de 20 e 30 kg/m³ <strong>se sobrepõem</strong> — a corrida mais alta do lote de 30 supera a média do lote de 20 —, de modo que só o par 15–20 sustenta a tendência <em><code>ficha</code></em> <code>mncwango-allopi-2019-expanded-polystyrene-dwellings</code> (p. 13).</p>
+
+<p>A conclusão do artigo é <strong>seletiva</strong>. Em compressão, o EPS perde do tijolo por uma a três ordens de grandeza. Em flexão, ganha — 1,74659 contra 1,185 MPa — e é a segunda comparação que sustenta a frase sobre "perspectivas positivas" <em><code>ficha</code></em> <code>mncwango-allopi-2019-expanded-polystyrene-dwellings</code> (p. 13).</p>
+
+<p>A observação de campo do mesmo artigo também precisa de tradução. O modelo ficou três meses exposto, com máxima de 36 °C, 28 mm de chuva no dia mais úmido e ventos de 39 km/h, e os autores relatam que a estrutura "não alterou a compostura". <strong>Isso é julgamento visual</strong>, sem instrumentação e sem critério de falha declarado. E 36 °C com 39 km/h <strong>não são evento extremo</strong> — são um dia quente comum. A observação não sustenta nada sobre resiliência <em><code>ficha</code></em> <code>mncwango-allopi-2019-expanded-polystyrene-dwellings</code> (p. 3).</p>
+
+<p>---</p>
+
+<h2 id="5-o-evento-extremo-abrigo-não-é-casa"><span class="num">06</span>5. O evento extremo: abrigo não é casa</h2>
+
+<p>Existem normas rigorosas para estruturas que precisam resistir a tornado e furacão. Elas são, sistematicamente, mal lidas.</p>
+
+<p>A FEMA P-361 define <em>safe room</em> como <strong>estrutura endurecida de proteção da vida</strong>, com ocupação prevista de duas horas em vinte e quatro <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 17). Isso significa: <strong>não há requisito de conforto, de durabilidade ou de térmica</strong>. É abrigo, não habitação. Tratar uma cúpula habitacional como abrigo por analogia é inverter o sentido da norma.</p>
+
+<p>O número que mais circula — <strong>250 mph</strong> — tem na verdade <strong>três estatutos diferentes</strong>, e somá-los é erro. É velocidade de projeto para abrigo <strong>residencial de até 16 pessoas com fundo federal</strong>; é faixa de projeto para abrigo <strong>comunitário</strong> (130 a 250 mph, conforme o mapa); e é <strong>limiar de obrigação legal</strong> no código internacional de edificações <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 23, 28, 95). O mesmo número governa três coisas distintas.</p>
+
+<p>E os mísseis que a norma manda arremessar contra o abrigo são de uma concretude que desarma a intuição: para tornado comunitário, <strong>uma tábua de 2x4 de 15 libras lançada a 100 mph na horizontal e 67 na vertical</strong>, contra um vento de 250 mph; para furacão, <strong>um pedaço de 9 libras a 50% da velocidade do vento na vertical e 10% na horizontal</strong> <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 122–124). É contra isso que a parede tem de resistir.</p>
+
+<p>As únicas espessuras de ensaio de todo o corpus estão nessa norma — seis polegadas de concreto armado para parede, quatro para laje, aço de calibre 12, alvenaria grauteada de 6 e 8 polegadas <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 186–187, 189). Todas são <strong>parede de abrigo</strong>. Nenhuma é casca curva. O corpus não tem uma única espessura de concreto para casca esférica.</p>
+
+<p>A norma faz ainda uma coisa rara: <strong>compara-se com a norma inferior e lista as diferenças.</strong> O Anexo D enumera <strong>onze divergências</strong> entre o ICC 500 e a FEMA; e as quatro exceções à separação de duas horas contra incêndio <strong>desaparecem</strong> quando há fundo federal <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 163, 212–214).</p>
+
+<p>Sobre o ICC 500 <em>Highlights</em>, um cuidado de uso: o texto disponível é um <strong>resumo da norma</strong>, não a norma. E o <strong>250 mph</strong> aparece nele como <strong>gatilho de obrigatoriedade</strong>, não como carga a aplicar <code>icc-500-2020-highlights-storm-shelters</code> (p. 4).</p>
+
+<p>Um alerta que a própria FEMA escreve e que quase ninguém repete: sobre abrigos construídos segundo o "melhor refúgio disponível" — a solução improvisada quando não se atende à norma — a agência diz que <strong>"os ocupantes podem se ferir ou morrer"</strong> <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 20). É medida provisória, e a norma diz isso por escrito.</p>
+
+<p>---</p>
+
+<h2 id="6-o-sismo-o-caso-que-todo-mundo-cita-e-que-ninguém-mediu"><span class="num">07</span>6. O sismo: o caso que todo mundo cita e que ninguém mediu</h2>
+
+<p>A cúpula geodésica é frequentemente apresentada como solução para áreas de risco sísmico. O caso mais citado é Kumamoto, Japão, abril de 2016.</p>
+
+<p>O relatório de campo mais completo em acesso aberto sobre aquele terremoto — <strong>99 páginas</strong> da equipe EEFIT, com oito pesquisadores e quatro colaboradores japoneses — foi lido por inteiro. A palavra <strong>"dome" aparece uma única vez em 99 páginas</strong>, e é sobre o colapso de um domo de <strong>lava vulcânica</strong> no terremoto de Unzen, em 1792 <em><code>ficha</code></em> <code>kumamoto-2016-casas-domo-eps</code> (p. 17). O relatório <strong>não menciona</strong> as casas-domo de poliestireno que existem em Minamiaso, nem as cúpulas construídas.</p>
+
+<p>O que existe sobre o caso é imprensa e material do fabricante. Uma reportagem de julho de 2016 diz que casas-domo foram usadas como abrigo para desabrigados — mas o título é <em>"quake-proof"</em> e <strong>o corpo do texto nunca foi lido</strong>: o site devolve erro de acesso e o arquivo público não foi preservado <code>kumamoto-2016-casas-domo-eps</code> (s/p. — imprensa não obtida, sem paginação a citar). <strong>Título de jornal não é medição.</strong></p>
+
+<p>Isso não é falha da busca. É <strong>lacuna da literatura</strong>: não há, em acesso aberto, estudo de engenharia medindo o comportamento sísmico dessas casas. Quem escrever "as cúpulas resistiram ao terremoto de Kumamoto" está citando manchete.</p>
+
+<p>O relatório tem, porém, um valor enorme para quem quer que se dimensione qualquer coisa ali: <strong>diz contra o que se está dimensionando</strong>. A maior parte dos colapsos foi de <strong>casas de madeira com cobertura pesada</strong>, construídas antes de 1981 <em><code>ficha</code></em> <code>kumamoto-2016-casas-domo-eps</code> (p. 13). E a linha do tempo normativa japonesa mostra que <strong>a carga de projeto nacional ficou em 0,2 g desde 1950</strong> — não mudou em setenta e cinco anos; o que mudou em 1981 foi o método, não a intensidade <em><code>ficha</code></em> <code>kumamoto-2016-casas-domo-eps</code> (p. 50). E o próprio relatório registra que o sismo <strong>excedeu</strong> essa demanda na região próxima à falha <code>kumamoto-2016-casas-domo-eps</code> (p. 66).</p>
+
+<p>A lição transferível: o risco não é "falta de resistência absoluta", é <strong>cobertura pesada e detalhamento deficiente</strong>. Uma cúpula leve ataca a primeira metade desse problema. A segunda metade — a ligação entre as peças — não está medida em nenhuma das treze fontes.</p>
+
+<p>Há ainda um dado de aceitação que a engenharia raramente registra: um abrigo de colunas de papelão de Shigeru Ban, solução célebre da arquitetura de emergência, <strong>foi criticado pelas próprias famílias</strong> por impedir ver quem se aproxima <em><code>ficha</code></em> <code>kumamoto-2016-casas-domo-eps</code> (p. 84). Aceitação não se deduz da engenharia.</p>
+
+<p>---</p>
+
+<h2 id="7-a-história-nem-toda-cúpula-de-concreto-nasceu-geodésica-e-nem-toda-malha-viajou"><span class="num">08</span>7. A história: nem toda cúpula de concreto nasceu geodésica, e nem toda malha viajou</h2>
+
+<p>Duas fontes históricas corrigem mal-entendidos caros.</p>
+
+<p>A primeira, uma patente de 1979 sobre estrutura pneumática de casca, é frequentemente lida como precursora da cúpula geodésica. <strong>Não é.</strong> Os inventores <strong>admitem anterioridade</strong> do método geral e citam uma patente de 1966; a novidade que reivindicam é o mecanismo de suspensão e o controle de pressão <code>south-1979-building-structure-method</code> (p. 1). E a estrutura é <strong>casca contínua</strong> — sem malha, sem nó, sem frequência. O corpus passa a distinguir <strong>cúpula geodésica</strong> de <strong>cúpula monolítica</strong>, duas coisas que a literatura popular funde <em><code>ficha</code></em> <code>south-1979-building-structure-method</code> (p. 2).</p>
+
+<p>O número mais contraintuitivo do corpus está nessa patente. A estrutura inteira sobe com <strong>3 a 4 polegadas de coluna d'água</strong> de pressão — cerca de 0,0075 a 0,010 bar, <strong>um décimo de milésimo da pressão atmosférica</strong> <em><code>ficha</code></em> <code>south-1979-building-structure-method</code> (p. 2). É a ordem de grandeza de um aspirador de pó. Uma estrutura habitacional erguida por diferença de pressão que um eletrodoméstico produz.</p>
+
+<p>E há uma sutileza de honestidade na fonte: o mecanismo novo resolve um problema que eles <strong>quantificam</strong> — os clipes antigos suportavam cerca de 20 libras — mas a solução própria é descrita como <em>"substancialmente maior"</em>, <strong>sem número</strong> <em><code>ficha</code></em> <code>south-1979-building-structure-method</code> (p. 5). Quantificam o defeito do concorrente e não a virtude própria.</p>
+
+<p>A segunda fonte histórica é sobre a difusão internacional do sistema Zeiss-Dywidag, nascido em Jena em 1922–23. O achado que interessa ao corpus é negativo e decisivo: <strong>a malha Zeiss não difundiu.</strong> O autor registra o "abandono da rede Zeiss que dava forma ao desenho, deixada de fora na maioria dos edifícios no exterior" <em><code>ficha</code></em> <code>may-2015-shell-sellers-zeiss-dywidag-jena</code> (p. 5). Exportou-se o <strong>cálculo</strong> e a <strong>casca</strong>; não se exportou o <strong>esqueleto</strong>.</p>
+
+<p>Isso impede um erro de fusão que o tema convida: <strong>o legado Zeiss-Dywidag não é o mesmo legado da estrutura reticulada geodésica.</strong> São duas linhagens, e tratá-las como uma apaga justamente a diferença que interessa.</p>
+
+<p>A escala da difusão, essa sim, foi grande: licença de 0,33 marco por metro quadrado, <strong>mais de 35 países</strong>, cerca de <strong>100 obras</strong> e <strong>mais de 280.000 m²</strong> antes de 1940 <em><code>ficha</code></em> <code>may-2015-shell-sellers-zeiss-dywidag-jena</code> (p. 7). Com um dado de contexto histórico que o autor não esconde: a fase de maior volume coincidiu com o rearmamento nazista <em><code>ficha</code></em> <code>may-2015-shell-sellers-zeiss-dywidag-jena</code> (p. 5).</p>
+
+<p>---</p>
+
+<h2 id="8-o-que-foi-construído-o-bambu-que-fica-fora-da-conta"><span class="num">09</span>8. O que foi construído: o bambu, que fica fora da conta</h2>
+
+<p>Existe, fora do eixo, uma fonte que descreve domos geodésicos de bambu <strong>efetivamente construídos</strong> — cerca de 20 m², 200 kg, com telhado verde de <strong>12 toneladas</strong>, sessenta vezes o peso próprio <code>minke-building-with-bamboo</code> (p. 24). É a única descrição de cúpula geodésica em escala real do corpus.</p>
+
+<p>Ela fica <strong>fora do escopo de homologação</strong> desta gaveta — é fonte da frente de bambu estrutural, ainda em fase curatorial — e entra no texto como registro do que existe, não como evidência numérica. O que ela prova é que o sistema é <strong>construível</strong> com material vegetal e carga de cobertura muito acima da própria; não prova desempenho sob vento, sismo ou fogo.</p>
+
+<p>---</p>
+
+<h2 id="9-o-que-nenhuma-das-treze-fontes-mede"><span class="num">10</span>9. O que nenhuma das treze fontes mede</h2>
+
+<p>Aqui está o resultado que a leitura integral produz e que nenhum resumo individual entregaria.</p>
+
+<p><strong>Nenhuma fonte do corpus tem ensaio de cúpula geodésica com protocolo declarado e curva carga-deslocamento.</strong> Existem simulações, existem ensaios de material, existem ensaios de nó isolado, existem ensaios de vento em casca lisa. Não existe o ensaio que um engenheiro pediria antes de assinar: <strong>aplicar carga crescente até a ruptura, registrar o deslocamento, e declarar os modos de falha.</strong> É a negativa mais importante desta gaveta, e ela é verificável pelo silêncio das treze fontes.</p>
+
+<p>E ao lado dessa, outras quatro, igualmente verificáveis:</p>
+
+<p><strong>A conexão não está medida para esta geometria.</strong> A patente de 1954 declara que a junta tem um parafuso e uma <strong>mola</strong>, e que apertar mais ou menos o mesmo nó entrega rigidez ou flexibilidade — duas filosofias estruturais num único componente, por ajuste de aperto <em><code>ficha</code></em> <code>fuller-1954-building-construction</code> (p. 8). Isso é a cabeça do sistema e não há, no corpus, um único ensaio dessa junta.</p>
+
+<p><strong>A casca curva não tem espessura de referência.</strong> As únicas espessuras normativas do corpus são de parede plana de abrigo <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 186–187, 189).</p>
+
+<p><strong>O vento sobre malha não está medido.</strong> Todas as medições de vento são sobre casca lisa <code>park-et-al-2022-wind-pressure-spherical-domes</code> (p. 2).</p>
+
+<p><strong>A comparação forma-contra-forma quase nunca isola a forma.</strong> A Faghih isola (0,21 °C, e o ganho é da telha); a González não isola (225 contra 270 m³ na mesma área) <em><code>ficha</code></em> <code>gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes</code> (p. 21).</p>
+
+<p>Há ainda a lacuna que <strong>não é do corpus, é da literatura</strong>, e ela foi levantada por auditoria e não pela curadoria: existem estudos de flambagem pós-crítica de treliça geodésica <strong>com ensaio</strong> (2018), de comportamento sísmico de domo geodésico em aço (2021) e de conexão nodal de domo pré-fabricado <strong>com ensaio de laboratório</strong> (2019). Nenhum dos três foi adquirido. A negativa correta, portanto, não é "a estrutura está ausente da literatura" — é <strong>"ausente deste corpus"</strong>, e a próxima rodada de aquisição tem endereço.</p>
+
+<p>---</p>
+
+<h2 id="10-a-especialização-que-é-o-problema-de-fundo"><span class="num">11</span>10. A especialização, que é o problema de fundo</h2>
+
+<p>Voltando ao livro de 1969: Fuller escreveu que a especialização transforma quem a pratica em <strong>instrumento da própria especialização</strong> <em><code>ficha</code></em> <code>fuller-1969-manual-nave-espacial-terra</code> (p. 9).</p>
+
+<p>O corpus é a demonstração disso, involuntária. Park mede <strong>vento</strong>, e o vento é o eixo onde a cúpula tem o pior resultado relativo à norma. Faghih mede <strong>térmica</strong>, e a térmica desfaz o ganho atribuído à curvatura. González mede <strong>energia</strong>, e a energia troca de sinal com a estação. A FEMA mede <strong>abrigo</strong>, e abrigo não é casa. Kumamoto mede <strong>sismo</strong>, e não mediu cúpula.</p>
+
+<p>Cada uma dessas fontes está correta no seu eixo. Nenhuma responde — nem tenta responder — a pergunta que um construtor faz, porque essa pergunta <strong>atravessa todos os eixos ao mesmo tempo</strong>.</p>
+
+<p><strong>É por isso que este estado da arte não conclui que a cúpula geodésica é boa ou ruim.</strong> Conclui que ela é <strong>bem medida por partes e nunca medida como sistema</strong>, e que a parte que decide a segurança — a conexão, sob carga real, com protocolo — é justamente a que ninguém ensaiou.</p>
+
+<p>---</p>
+
+<h2 id="11-o-que-este-corpus-autoriza-afirmar-e-o-que-não-autoriza"><span class="num">12</span>11. O que este corpus autoriza afirmar, e o que não autoriza</h2>
+
+<p><strong>Autoriza:</strong></p>
+
+<ul><li>Que a cúpula geodésica encerra volume com muito menos material que a construção convencional — com a ressalva de que a razão de 64 vezes sai de dois números sem estatuto e de um denominador de piso, não de casca <em><code>ficha</code></em> <code>fuller-1954-building-construction</code> (p. 1).</li><li>Que <strong>a norma de vento para domo, construída sobre domos fechados, subestima a carga em domo com abertura</strong> — e este é o achado de maior consequência prática do corpus <code>park-et-al-2022-wind-pressure-spherical-domes</code> (p. 18).</li><li>Que o ganho térmico atribuído à forma é, no caso medido, ganho do <strong>revestimento</strong> (absortância 0,4), e que a abertura piora a temperatura máxima sempre <em><code>ficha</code></em> <code>faghih-bahadori-2011-thermal-performance-domed-roofs</code> (p. 8).</li><li>Que a comparação energética domo-contra-convencional <strong>troca de sinal</strong> entre aquecimento e refrigeração e entre estações <em><code>ficha</code></em> <code>gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes</code> (p. 21).</li><li>Que existe cúpula geodésica de bambu <strong>construída</strong> sob telhado verde de doze toneladas <code>minke-building-with-bamboo</code> (p. 24) — fora do escopo numérico, mas dentro do registro do construível.</li><li>Que o legado histórico das cascas de concreto (Zeiss-Dywidag) <strong>não é</strong> o legado da treliça geodésica <em><code>ficha</code></em> <code>may-2015-shell-sellers-zeiss-dywidag-jena</code> (p. 5).</li></ul>
+
+<p><strong>Não autoriza:</strong></p>
+
+<ul><li>Afirmar que a cúpula geodésica <strong>é segura</strong> sob vento, sismo, fogo ou impacto. Não há ensaio com protocolo.</li><li>Afirmar que oEPS das casas-domo <strong>resistiu</strong> ao terremoto de Kumamoto. Não há estudo; há manchete.</li><li>Citar <strong>15,8 MPa</strong> como resistência do poliestireno. É diferença entre densidades; o absoluto é 1,74659 MPa <em><code>ficha</code></em> <code>mncwango-allopi-2019-expanded-polystyrene-dwellings</code> (p. 13).</li><li>Citar <strong>250 mph</strong> como "a carga da norma". É carga de um caso, faixa de outro, e gatilho de obrigatoriedade num terceiro <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 23, 28, 95).</li><li>Dizer que a cúpula linear <strong>venceu</strong> o telhado plano em térmica. O resultado foi 0,21 °C, e a conclusão dos autores é que sem vento o plano se comporta melhor <code>faghih-bahadori-2011-thermal-performance-domed-roofs</code> (p. 8).</li><li>Tratar abrigo como habitação, ou habitação como abrigo <em><code>ficha</code></em> <code>fema-2021-safe-rooms-tornadoes-hurricanes</code> (p. 17).</li><li>Citar o livro de 1969 como fonte estrutural. Ele não contém a cúpula <code>fuller-1969-manual-nave-espacial-terra</code> (p. 21, 24).</li></ul>
+
+<p><strong>A tese que o artigo pode usar, e que este corpus sustenta com número:</strong> <em>a cúpula geodésica é a estrutura mais eficiente que existe para fechar um volume com pouca matéria, e essa eficiência é exatamente o motivo de ela ser mal regulada — porque a norma que a governa foi medida numa configuração (domo fechado, casca lisa) que não é a que se constrói (domo aberto, malha de treliça), e porque o componente que decide sua segurança — a conexão — nunca foi ensaiado sob carga real.</em></p>
+
+ <div class="nota">
+  <b>Sobre as âncoras.</b> Cada afirmação traz ao fim, em corpo menor, o nome da ficha e a página da fonte onde
+  ela está. As 13 fontes foram lidas por inteiro — não por resumo — e as citações de página foram
+  verificadas por script contra o corpo de cada ficha. Onde a fonte não tem paginação, está declarado.
+  <br><br>
+  <b>O que este texto não é.</b> Não é o artigo, e não é homologação. É um estado da arte comentado, escrito
+  em prosa para leitura — os termos técnicos aparecem explicados onde surgem, não num glossário.
+  <br><br>
+  <b>Fonte</b> <code>16-estado-da-arte-em-prosa.md</code> · sha do texto <code>b922539dd569f717</code> ·
+  versão 1, sem parecer de auditoria.
+ </div>
+</main>
+
+<button class="topo" id="topo" aria-label="Voltar ao início">↑ início</button>
+<script>
+var b=document.getElementById('topo');
+window.addEventListener('scroll',function(){b.className=window.scrollY>500?'topo on':'topo';},{passive:true});
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+</script>
+</body></html>
