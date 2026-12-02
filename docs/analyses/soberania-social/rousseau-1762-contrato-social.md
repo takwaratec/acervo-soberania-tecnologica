@@ -3,13 +3,13 @@ tipo_documental: ficha-academica
 natureza: obra teórica — argumenta; não mede
 titulo: Du contrat social, ou Principes du droit politique
 autores: Jean-Jacques Rousseau
-instituicoes: 
+instituicoes: ""
 ano: 1762
 identificador: edição Marc Michel Rey, Amsterdã, 1762 — sem DOI; obra em domínio público
 edicao_conferida: texto francês de 1762 em 794 linhas ancoradas, com sumário em l.44–159
 proveniencia: extrato ancorado por linha (texto_plano), 794 linhas, 652 blocos
 estado_documental: em-revisao-documental
-homologacao_automatica: false
+homologacao_automatica: "false"
 fonte_primaria: texto francês integral em custódia; âncora por LINHA
 ancoragem: linha — cada citação remete a l. NNN do texto de 1762
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra ROUSSEAU-1762

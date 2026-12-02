@@ -3,13 +3,13 @@ tipo_documental: ficha-academica
 natureza: obra teórica — argumenta a partir de dados históricos de segunda mão; não levanta série própria
 titulo: Dialéctica de la dependencia
 autores: Ruy Mauro Marini
-instituicoes: 
+instituicoes: ""
 ano: 1973
 identificador: edição mexicana de 1973 (Era) — sem DOI; obra em domínio público editorial não confirmado
 edicao_conferida: texto espanhol em 79 páginas ancoradas; 80 páginas no PDF, 2.548 blocos
 proveniencia: extrato ancorado por página (pdf_bloco), 79 páginas, 126.211 caracteres
 estado_documental: em-revisao-documental
-homologacao_automatica: false
+homologacao_automatica: "false"
 fonte_primaria: PDF integral em custódia; âncora por PÁGINA
 ancoragem: pdf_bloco — citação ancora por PÁGINA impressa
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra MARINI-1973

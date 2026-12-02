@@ -3,13 +3,13 @@ tipo_documental: ficha-academica
 natureza: obra teórica — argumenta; não mede
 titulo: Discours sur l'origine et les fondements de l'inégalité parmi les hommes
 autores: Jean-Jacques Rousseau
-instituicoes: 
+instituicoes: ""
 ano: 1755
 identificador: edição de 1755 — sem DOI; obra em domínio público
 edicao_conferida: texto francês de 1755 em 254 linhas ancoradas; 794 blocos de extração
 proveniencia: extrato ancorado por linha (texto_plano), 254 linhas, 247 blocos
 estado_documental: em-revisao-documental
-homologacao_automatica: false
+homologacao_automatica: "false"
 fonte_primaria: texto francês integral em custódia; âncora por LINHA
 ancoragem: linha — cada citação remete a l. NNN do texto de 1755
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra ROUSSEAU-1755

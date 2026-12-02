@@ -6,10 +6,10 @@ autores: Antonio Lassance
 instituicoes: Instituto de Pesquisa Econômica Aplicada (Ipea)
 ano: 2026
 identificador: ISBN 978-65-5635-109-4 (impresso) · 978-65-5635-108-7 (e-book)
-edicao_conferida: 1. ed., Brasília: Ipea, 2026 — um guia prático de análise ex ante, 242 páginas
+edicao_conferida: "1. ed., Brasília: Ipea, 2026 — um guia prático de análise ex ante, 242 páginas"
 proveniencia: PDF integral custodiado em lote-SOBERANIA-SOCIAL-lacunas-20261130 (9.504.551 B, 242 p)
 estado_documental: em-revisao-documental
-homologacao_automatica: false
+homologacao_automatica: "false"
 fonte_primaria: PDF integral em custódia declarada; extração ancorada por página
 ancoragem: pdf_bloco — 242 páginas; a citação ancora por PÁGINA
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra IPEA-POLITICAS · 2.393 blocos, 2.077 de corpo

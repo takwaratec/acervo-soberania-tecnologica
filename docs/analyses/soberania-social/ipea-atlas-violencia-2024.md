@@ -6,10 +6,10 @@ autores: Daniel Cerqueira e Samira Bueno (coordenadores)
 instituicoes: Ipea e Fórum Brasileiro de Segurança Pública
 ano: 2024
 identificador: ausente-na-fonte
-edicao_conferida: 1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas
+edicao_conferida: "1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas"
 proveniencia: PDF integral custodiado em lote-SOBERANIA-SOCIAL-lacunas-20261130 (2.741.252 B, 132 p)
 estado_documental: em-revisao-documental
-homologacao_automatica: false
+homologacao_automatica: "false"
 fonte_primaria: PDF integral em custódia declarada; extração ancorada por página
 ancoragem: pdf_bloco — 132 páginas; a citação ancora por PÁGINA
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra IPEA-ATLAS-2024 · 3.354 blocos, 2.169 de corpo
