@@ -251,8 +251,10 @@ def _so_sinal(trecho: str, limite: int = 25) -> bool:
     É o que sustenta dizer que a âncora abre o parágrafo seguinte. Qualquer palavra no meio
     significa que a âncora pode pertencer a outra afirmação, e aí não há vínculo provado.
     """
-    limpo = re.sub(r"[\s\"»“”'’().,!?;:—–\-\]]", "", trecho)
-    return len(limpo) <= 2 and len(trecho.strip()) <= limite
+    limpo = re.sub(r"[\s\"»“”'’«()[\]().,!?;:…—–\-–]", "", trecho)
+    # ZERO caractere residual: antes sobrava até dois, e 'xy' entre a citação e a âncora
+    # passava como se ali não houvesse texto — associação estrutural falsa.
+    return limpo == "" and len(trecho.strip()) <= limite
 
 
 
@@ -573,7 +575,13 @@ def verificar(u: Unidade, idx) -> None:
 def analisar_obra(o: Obra):
     texto = o.ficha.read_text(encoding="utf-8")
     if o.extrato is None:
-        return [], Inventario()
+        # sem extrato não há como medir — mas as citações da ficha EXISTEM. Contá-las como
+        # zero apagava do total o que o leitor pode ver na própria ficha (Furtado).
+        cit = extrair_citacoes(texto, o.marcador)
+        inv = Inventario()
+        inv.descartadas_curtas = len([c for c in cit if not _util(c[2])])
+        inv.citacoes = len([c for c in cit if _util(c[2])])
+        return [], inv
     idx = indexar(o.extrato)
     cit = extrair_citacoes(texto, o.marcador)
     anc, listas = extrair_ancoras(texto)
@@ -996,6 +1004,10 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
           + (f' · {inv.listas_nao_interpretadas} listas não interpretadas' if inv.listas_nao_interpretadas else '')
           + (f' · {inv.descartadas_curtas} citações curtas NÃO conferidas' if inv.descartadas_curtas else '')
           + '</div>')
+        if o.extrato is None:
+            A(f'<div class="meta" style="color:#8a1c1c;font-weight:600">sem extrato: '
+              f'{inv.citacoes} citações detectadas nesta ficha e ZERO medidas — elas não entram '
+              'em nenhum total desta peça; o que se segue é o aviso, não uma conferência</div>')
         A('<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap">')
         for estado in ESTADOS:
             if cw.get(estado):

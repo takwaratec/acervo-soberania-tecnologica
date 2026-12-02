@@ -198,6 +198,23 @@ so("ligadura não casa",
    {10: "A ﬁdelidade do relatório foi verificada pelo conselho competente."},
    "«A fidelidade do relatório foi verificada pelo conselho competente» (l.10)", g.REV)
 
+# 19 — texto residual entre citação e âncora não pode virar vínculo estrutural
+# achado v7 do Teco: _so_sinal tolerava até 2 caracteres arbitrários e 'xy' passava
+(OK if not g._so_sinal("xy") and g._so_sinal("».") and g._so_sinal("\n\n") else FALHA).append(
+    f"_so_sinal rejeita texto residual: {g._so_sinal('xy')}, {g._so_sinal('».')}")
+
+# 20 — obra sem extrato: as citações existem e não podem sumir da conta
+# achado v7: analisar_obra devolvia inventário vazio e as 597 citações do Furtado
+# desapareciam do total, como se a ficha não tivesse citação nenhuma
+d2 = Path(tempfile.mkdtemp())
+(d2 / "f2.md").write_text("«uma citação longa o suficiente para passar no filtro mínimo» (p.10)\n\n"
+                          "«outra citação longa o bastante para também passar no filtro» (p.11)\n",
+                          encoding="utf-8")
+o2 = g.Obra(sigla="S", titulo="S", autor="A", ano="2000", ficha=d2 / "f2.md",
+            extrato=None, natureza="x", estado_git="y")
+_us2, inv2 = g.analisar_obra(o2)
+(OK if inv2.citacoes == 2 else FALHA).append(f"obra sem extrato conta citações: {inv2.citacoes}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)
