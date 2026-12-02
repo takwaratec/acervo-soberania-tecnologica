@@ -2,8 +2,10 @@
  "front": "CUPULAS-GEODESICAS",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
+  "_privado/governanca-operacional/extracoes/cupulas-geodesicas",
   "docs/analyses/cupulas-geodesicas",
-  "_privado/governanca-operacional/extracoes/cupulas-geodesicas"
+  "scripts/gerar_html_estado_da_arte_cupulas.py",
+  "scripts/gerar_html_homologacao_cupulas.py"
  ],
  "nome_humano": "Cúpulas Geodésicas — análise documental do eixo",
  "aberta_por": "FABIO_SOBERANO",
@@ -28,20 +30,38 @@
    "valor_anterior": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica",
    "valor_novo": "takwaratec/acervo-soberania-tecnologica",
    "motivo": "abrir-frente gravou o PATH DO WORKTREE em vez do slug. Efeito medido: validar_gaveta compara o campo com REPO_DA_GAVETA por igualdade de string e, quando diverge, executa continue — o gate fica INERTE e nenhum escopo e conferido. Provei com o proprio validador: com o caminho, zero recusas; com o slug, a gaveta cupulas-geodesicas e reconhecida; e o controle negativo (gaveta inexistente + slug) RECUSA, o que prova que, com o slug, o gate esta vivo. `repo` e identidade, no valor exato do catalogo; caminho de trabalho vai em repo_path."
+  },
+  {
+   "em": "2026-12-02",
+   "por": "agente de documentacao, a mando do soberano",
+   "campo": "write_scope / estado_medido / escopo_declarado_e_nao_medido",
+   "valor_anterior": {
+    "write_scope": [
+     "docs/analyses/cupulas-geodesicas",
+     "_privado/governanca-operacional/extracoes/cupulas-geodesicas"
+    ]
+   },
+   "valor_novo": {
+    "write_scope": [
+     "_privado/governanca-operacional/extracoes/cupulas-geodesicas",
+     "docs/analyses/cupulas-geodesicas",
+     "scripts/gerar_html_estado_da_arte_cupulas.py",
+     "scripts/gerar_html_homologacao_cupulas.py"
+    ]
+   },
+   "motivo": "APPEND de dois caminhos de script que a frente usa para gerar a peca de homologacao e a pagina de leitura do estado da arte (nenhuma remocao); e atualizacao do estado MEDIDO, que estava em 0 arquivos na gaveta e hoje tem 49. `estado` permanece EM_SEMENTE porque nao ha contrato admitido: corpus grande nao promove frente."
   }
  ],
  "contrato": {
   "presente": false,
   "o_que_falta": "nenhum contrato admitido no ledger. A frente foi aberta por decisao do soberano em 2026-11-28 e declarada EM_SEMENTE; sem contrato nao ha executor, auditor nem prazo, e a gaveta nao pode ser homologada",
-  "quem_assina": "dono do ledger (MTCC); a regencia leva a declaracao, nao assina pelo soberano"
- },
- "escopo_declarado_e_nao_medido": {
-  "caminhos": [
-   "docs/analyses/cupulas-geodesicas",
-   "_privado/governanca-operacional/extracoes/cupulas-geodesicas"
-  ],
-  "motivo": "medido em 2026-11-29: 0 arquivos nos dois caminhos, na main do acervo. A frente herda o pacote historico DOM-HAB-R1 (29 fontes, 917 arquivos, 317 MB) por REFERENCIA, nao por copia, e a extracao ainda nao entrou na gaveta",
-  "regra": "caminho sem arquivo e escopo fantasma (A9.1): o caminho permanece declarado porque e o destino do corpus, e entra na medicao quando existir arquivo que o meca"
+  "quem_assina": "dono do ledger (MTCC); a regencia leva a declaracao, nao assina pelo soberano",
+  "evidencia_admissao_20261202": {
+   "ref": "origin/r4-claims (TakwaraTec-Laboratorio-Editorial)",
+   "comando": "git ls-tree -r --name-only origin/r4-claims -- queue | grep -c CUPULAS",
+   "saida": "0",
+   "leitura": "zero itens na fila: contrato nao admitido. presente:false e o valor correto"
+  }
  },
  "heranca": {
   "pacote": "DOM-HAB-R1",
@@ -50,9 +70,45 @@
   "o_que_nao_herda": "posse dos binarios: a custodia e da R4 (regra A11), a frente declara o ponteiro e mede o corpus"
  },
  "atualizacao": {
-  "em": "2026-11-29",
-  "por": "REGENCIA",
-  "autorizado_por": "FABIO_SOBERANO",
-  "o_que_mudou": "preenchidos criterio_terminal, contrato e escopo_declarado_e_nao_medido, que estavam nulos. Nenhum caminho de escopo foi alterado e nenhuma afirmacao anterior foi reescrita"
+  "em": "2026-12-02",
+  "por": "agente de documentacao, a mando do soberano",
+  "o_que": "estado medido atualizado, dois scripts acrescentados ao write_scope, escopo nao-medido reclassificado",
+  "o_que_NAO_muda": "estado (segue EM_SEMENTE), contrato (segue ausente), topico, heranca, e a regra de que a cupula geodesica nao absorve bambu/boro/cobre/pu-vegetal"
+ },
+ "medicao_20261202": {
+  "em": "2026-12-02",
+  "por": "agente de documentacao, a mando do soberano",
+  "ref_medido": "38f54c03c5295baacf7ec1a457e3eb64993bd0e9",
+  "gaveta": {
+   "arquivos": 49,
+   "fichas": 13,
+   "homologadas_documentalmente": 12,
+   "nao_homologadas": [
+    "minke-building-with-bamboo.md — fonte da frente bambu-estrutural, fora do escopo"
+   ]
+  },
+  "unidades_semanticas": 71,
+  "unidades_pass": 71,
+  "auditoria_adversarial": "Teco R2 APTO, 0 pontos abertos",
+  "o_que_mudou_desde_29_11": "a gaveta saiu de 0 para 49 arquivos: 13 fichas lidas integralmente, 71 unidades semânticas, peça de homologação e estado da arte em prosa",
+  "o_que_PERMANECE_pendente": "o _privado/governanca-operacional/extracoes/cupulas-geodesicas continua com 0 arquivos: a extracao custodiada vive no Drive, nao no repositorio",
+  "consequencia_de_leitura": "escopo_declarado_e_nao_medido abaixo estava correto em 29/11 e esta defasado hoje; a gaveta agora existe e e mensuravel, o caminho de extracao nao"
+ },
+ "escopo_declarado_e_nao_medido_declaradas_antes": {
+  "caminhos": [
+   "docs/analyses/cupulas-geodesicas",
+   "_privado/governanca-operacional/extracoes/cupulas-geodesicas"
+  ],
+  "motivo": "medido em 2026-11-29: 0 arquivos nos dois caminhos, na main do acervo. A frente herda o pacote historico DOM-HAB-R1 (29 fontes, 917 arquivos, 317 MB) por REFERENCIA, nao por copia, e a extracao ainda nao entrou na gaveta",
+  "regra": "caminho sem arquivo e escopo fantasma (A9.1): o caminho permanece declarado porque e o destino do corpus, e entra na medicao quando existir arquivo que o meca",
+  "_status": "SUPERSEDED_20261202",
+  "_motivo": "o motivo registrado em 29/11 ('0 arquivos nos dois caminhos') deixou de valer para o primeiro caminho: a gaveta passou a ter 49 arquivos. Preservado por trilha; o estado corrente esta em medicao_20261202"
+ },
+ "escopo_declarado_e_nao_medido": {
+  "caminhos": [
+   "_privado/governanca-operacional/extracoes/cupulas-geodesicas"
+  ],
+  "motivo": "medido em 2026-12-02: 0 arquivos neste caminho. A extracao dos PDFs foi custodiada no Drive (00_CUSTODIA_R4), nao no repositorio, e o caminho permanece declarado como destino",
+  "regra": "caminho sem arquivo e escopo fantasma (A9.1): permanece declarado porque e o destino, e entra na medicao quando existir arquivo que o meca"
  }
 }
