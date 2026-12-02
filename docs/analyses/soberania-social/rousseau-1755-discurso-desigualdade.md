@@ -94,7 +94,7 @@ desigualdade natural × moral, lei natural, direito de propriedade.
 
 O método é declarado e é o achado epistemológico do livro: «Commençons donc par écarter tous les faits, car
 ils ne touchent point à la question» (l.37). O que se segue não são «vérités historiques, mais seulement
-pour des raisonnemens hypothétiques et conditionnels» (l.37).
+pour des raisonnements hypothétiques et conditionnels» (l.37).
 
 Isso tem duas consequências que a ficha registra:
 
