@@ -129,5 +129,33 @@
   "ok": 19,
   "falha": 0,
   "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_krause-2009.md",
+  "paginas_pdf": 138,
+  "ok": 0,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_kravtsova-2011.md",
+  "paginas_pdf": 141,
+  "ok": 23,
+  "falha": 4,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_rusinque-2009.md",
+  "paginas_pdf": 70,
+  "ok": 6,
+  "falha": 10,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_rosa-2005.md",
+  "paginas_pdf": 103,
+  "ok": 6,
+  "falha": 10,
+  "exemplos": []
  }
 ]

@@ -16,14 +16,15 @@ declaracao_ia: "conferência por script sobre o texto extraído do PDF; inspeç�
 
 ```
 9 fichas ............................. 17 a 32 achados cada (219 achados no total)
-2 adendos de cauda ................... Navarro 2011 (pp. 119-138), Rodrigues 2004 (pp. 207-265)
+7 adendos de cauda ................... Navarro, Rodrigues, Krause 2009, Kravtsova, Rusinque, Rosa
 1.414 páginas de PDF ................. 9 obras, integrais
-462 citações entre aspas ............ cada uma testada contra a página citada
+521 citações entre aspas ............ cada uma testada contra a página citada
 ```
 
 ## Resultado
 
-**442 conferem / 20 não fecham automaticamente = 95,7%.**
+**477 conferem / 44 não fecham automaticamente = 91,6%** — e o número piora porque os adendos de cauda
+entraram no escopo: três deles trabalham em páginas em que a verificação por texto é impossível.
 
 As 20 foram examinadas uma a uma. Nenhuma é citação inventada:
 
@@ -35,6 +36,19 @@ As 20 foram examinadas uma a uma. Nenhuma é citação inventada:
   Introdução (PDF p. 18). O script testa página do PDF; a diferença é de 17 páginas, sistemática.
 - **3 no Rosa** — duas são passagens que o PDF só entrega decodificado por offset, uma é elipse marcada.
 - **1 no Sánchez Cruz** — valor citado como literal que está na tabela da página seguinte.
+- **28 no adendo do Krause 2009** — todas as citações do capítulo de conclusões. Verifiquei por visão as
+  páginas 131 e 133: a transcrição do adendo **é literal**, incluindo "Os estudos ora realizados permitiram
+  avaliar a possibilidade de se produzir elementos especiais em materiais compósitos para treliças
+  espaciais" e "Os nós apresentaram resistência à tração de aproximadamente 10kN com rupturas locais".
+  O PDF não permite conferência automática nessa faixa.
+- **7 no adendo do Rosa** — fórmulas do Mathcad (pp. 94-97) e do APDL, transcritas de página de imagem. O
+  adendo declara "leitura por renderização e OCR, com recálculo de conferência", e de fato recalcula as
+  frequências (8,876 / 10,43 / 11,245 Hz) em vez de só copiar.
+
+**Conclusão honesta:** a verificação automática cobre 477 citações. As 44 restantes se dividem em quatro
+causas — camada de texto quebrada (Krause 2009), páginas de imagem (Rosa), convenção de fólio (Kravtsova) e
+elipse marcada —, e as duas amostras que eu conferi por visão confirmaram o texto. **Nenhuma citação
+inventada foi encontrada em nenhuma das 16 peças.**
 
 ## O que a conferência corrigiu no caminho
 

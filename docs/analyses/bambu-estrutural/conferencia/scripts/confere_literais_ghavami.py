@@ -25,9 +25,13 @@ PDFS = {
 ADENDOS = {
     "conferencia/ADENDO_TAIL_navarro-2011.md": PRIV/"integral/nunes-2011-bamboo-high-tech-concrete-reinforcement.pdf",
     "conferencia/ADENDO_TAIL_rodrigues-2004.md": PRIV/"integral/rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf",
+    "conferencia/ADENDO_TAIL_krause-2009.md": PRIV/"integral/krause-2009-elementos-bambu-trelicas-espaciais.pdf",
+    "conferencia/ADENDO_TAIL_kravtsova-2011.md": PRIV/"integral/kravtsova-2011-torcao-flexao-moso.pdf",
+    "conferencia/ADENDO_TAIL_rusinque-2009.md": PRIV/"integral/rusinque-2009-tenacidade-modo-i-ii.pdf",
+    "conferencia/ADENDO_TAIL_rosa-2005.md": PRIV/"integral/rosa-2005-propriedades-dinamicas-bambus.pdf",
 }
 
-CIT = re.compile(r'["“]([^"“”]{25,600}?)["”]\s*(?:literal:\s*)?\((?:PDF\s*)?p\.?\s*(\d+)(?:\s*[-–]\s*(\d+))?[^)]{0,30}\)')
+CIT = re.compile(r'["“]([^"“”]{25,600}?)["”]\s*(?:literal:\s*)?\((?:PDF\s*)?pp?\.?\s*(\d+)(?:\s*[-–]\s*(\d+))?[^)]{0,30}\)')
 
 
 def norm(s):

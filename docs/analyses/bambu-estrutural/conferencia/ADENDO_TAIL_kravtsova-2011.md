@@ -14,6 +14,8 @@ declaracao_ia: "adendo com assistência de IA sobre leitura das páginas indicad
 
 # O que a cauda do arquivo entrega
 
+Leitura das pp. 114-141 do arquivo hoje custodiado (141 páginas, sha256 `c3a7e481862f83b5a48337d3e636ce6106a62f003d3eb2bca9b5b16f517b4a2a`, 14.149.526 bytes). Este adendo complementa — não substitui — a ficha `kravtsova-2011-torcao-flexao-moso.md`.
+
 A cauda tem quatro peças: as 26 referências (pp. 114-116), o Anexo A com as características físicas dos três colmos (pp. 117-118), o Anexo B com uma única figura de filtragem de sinal (p. 119) e o Anexo C, 22 páginas de exposição da teoria de Vlasov para hastes de parede delgada (pp. 120-141).
 
 O que muda na leitura da obra é isto: o Anexo A entrega diâmetro externo e espessura de parede de cada colmo — exatamente o dado que faltava para recomputar o momento de inércia que o Capítulo 3 usa no cálculo de G13 (pp. 43-45). E o Anexo C mostra que a fórmula que a obra atribui a Vlasov e efetivamente aplica (p. 44) é uma das expressões do anexo (p. 134), mas **não** é o momento setorial de inércia que o mesmo anexo desenvolve (p. 138). O Anexo B não acrescenta dado geométrico: é uma figura só, "Limpeza dos dados de ruído, utilizando filtro FIR em MatLab (colmo 2, seção fechada, ensaio de torção, ângulo de giro versus tempo)" (p. 119).
@@ -126,7 +128,7 @@ Três consequências verificáveis:
 
 1. **A hipótese de parede delgada da própria obra fica no limite.** A obra exige "δ/d ≤ 0,1" e "d/l ≤ 0,1" (p. 44, expressões 3-6 e 3-7; idênticas a C-1 e C-2, p. 120). Pelos números do Anexo A, t/D vale 0,0966 / 0,1011 / 0,0994 — o colmo 2 **excede** o critério. E a relação L/d dos corpos de prova "varia entre 9,5 e 10,5" (p. 103), isto é, d/l entre 0,095 e 0,105 — também cruzando o limite.
 2. **A passagem de fechada para aberta reduz J a cerca de metade, não a ordens de grandeza.** Pela expressão 3-8 com α = π, J = πR³δ, que é 0,49 do J da expressão 3-5 nos três colmos.
-3. **A expressão 3-8 não é a constante de torção de uma seção aberta de parede delgada.** Para o anel fendido, J_t = (1/3)·(2πR)·t³ dá 5,6 × 10⁴ / 1,03 × 10⁵ / 7,6 × 10⁴ mm⁴, isto é, 33 / 30 / 31 vezes menos que o valor de 3-8. O que 3-8 calcula é o momento de inércia de área do arco (ver item 2 da seção seguinte).
+3. **A expressão 3-8 não é a constante de torção de uma seção aberta de parede delgada.** Para o anel fendido, J_t = (1/3)·(2πR)·t³ dá 5,6 × 10⁴ / 1,03 × 10⁵ / 7,6 × 10⁴ mm⁴, isto é, 33 / 30 / 31 vezes menos que o valor de 3-8. O que 3-8 calcula é o momento de inércia de área do arco (ver "O que a obra usa de fato nos cálculos", adiante).
 
 ## 2. Anexo C — a teoria que sustenta o ensaio (pp. 120-141)
 
@@ -160,7 +162,7 @@ E o parágrafo que descreve exatamente o corpo de prova fissurado, literal: "Cas
 - para a seção fechada, J = π·(r2⁴ − r1⁴)/2 (3-5, p. 44);
 - para a seção aberta, uma única fórmula, creditada a Vlasov: "Segundo Vlasov (expressão 3-8) a fórmula para cálculo de momento de inércia é a seguinte: J = R³·δ(α − sinα·cosα)" (p. 44), com "R - raio médio da seção, δ - espessura da parede, α – 1/2 do ângulo de curvatura da haste" (p. 44) e "No caso deste trabalho α é igual a 180 graus" (p. 45).
 
-Essa expressão 3-8 é, termo a termo, a expressão **C-39** do Anexo C (p. 134) — onde ela é J_y = ∫x²dF, o momento de inércia de área do arco em relação ao eixo de simetria, não o momento setorial de inércia. Com α = π, 3-8 dá J = πR³δ; C-44 dá J_ω = 8,104 R³δ, cerca de 2,6 vezes maior; e a constante de torção de seção aberta, (1/3)·(2πR)·δ³, é ~30 vezes menor (números da seção 1). Três grandezas diferentes, uma só usada.
+Essa expressão 3-8 é, termo a termo, a expressão **C-39** do Anexo C (p. 134) — onde ela é J_y = ∫x²dF, o momento de inércia de área do arco em relação ao eixo de simetria, não o momento setorial de inércia. Com α = π, 3-8 dá J = πR³δ, que é metade do momento polar geométrico do anel (2πR³δ): é um momento de inércia de área (L⁴), coerente em dimensão com o J que G = TL/(Jθ) pede, mas não é a constante de torção de uma seção aberta de parede delgada, J_t = (1/3)·(2πR)·δ³, ~30 vezes menor (números da seção 1). E J_ω (C-44, p. 138) é outra grandeza ainda — momento setorial, R⁵δ — que a obra enuncia e nunca calcula. Três grandezas distintas; uma só entra no cálculo.
 
 **O que o anexo enuncia e não usa.** Nada do aparato setorial aparece no Capítulo 4: a palavra "setorial" não ocorre no corpo do trabalho (só em pp. 131-141 e na lista de figuras, p. 15), e "bimomento" ocorre uma única vez, na definição (p. 123). Em concreto, ficam sem aplicação aos três colmos: o centro de torção e o centro de flexão (C-47/C-48, p. 139; Tabela C.1, p. 135); o momento setorial de inércia J_ω (C-43/C-44, p. 138; C-49, p. 139); o momento setorial estático S_ω e o diagrama de tensões tangenciais (C-46, p. 139; Figura C.16); a tensão σω e o bimomento (pp. 123, 137); e a generalização para espessura variável (C-50 a C-53, pp. 140-141), que é justamente a que descreveria um colmo com parede não uniforme.
 
@@ -183,7 +185,7 @@ Duas notas de verificabilidade: a entrada [24] não traz cidade nem editora, e a
 2. **Nenhuma tabela de J.** O momento de inércia nunca é tabulado por ensaio nem por estágio de fissura; só existe como fórmula (pp. 44-45). Sem o Anexo A, G13 não é recomputável — e mesmo com ele só se recomputa com os valores globais (ver item 4).
 3. **Geometria da fissura não medida.** Os quatro estágios são descritos qualitativamente — "fissurado 1 – colmo fissurado no meio entre as diafragmas... fissurado 2 – a fissura foi prolongada até a próxima diafragma... fissurado 3 e fissurado 4 ( prolongação das fissuras até o colmo inteiro fique fissurado)" (p. 51). Não há abertura de fissura em mm, comprimento de fissura medido, nem posição do plano da fissura.
 4. **D e t não são dados na mesma seção.** O diâmetro sai de duas linhas de duas leituras e a espessura de duas linhas de quatro leituras, sem rótulo de estação; não há como parear D e t num mesmo anel, nem acompanhar a conicidade. Recomputa-se J com as médias globais, apenas.
-5. **Posição dos nós ao longo do comprimento.** O Anexo A dá distância média entre nós por seção (24,9125 a 32,2625 cm), não a cota de cada nó; logo não se localiza a fissura em relação a diafragma nenhum.
+5. **Posição dos nós ao longo do comprimento.** O Anexo A dá distância média entre nós por seção (de 16,15 a 32,2625 cm nos três colmos), não a cota de cada nó; logo não se localiza a fissura em relação a diafragma nenhum.
 6. **Umidade, massa específica e teor de água por corpo de prova.** Não há tabela; a umidade aparece só como explicação geral da fissuração ("Com perda da sua umidade variacional se fissuram inicialmente entre dois nós", p. 33).
 7. **O aparato setorial nunca é aplicado aos colmos.** Não existe, em nenhuma página, um J_ω numérico, uma posição de centro de flexão em mm, ou um diagrama de σω para os três colmos: o Anexo C fecha com as expressões gerais (C-52, C-53, p. 141) e a obra termina sem usá-las. Quem quiser o centro de flexão a D = 2R do centro (p. 135) tem de calculá-lo — e para isso tem agora D e t do Anexo A.
 
