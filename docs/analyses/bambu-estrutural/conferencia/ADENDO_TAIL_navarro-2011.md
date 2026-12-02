@@ -1,5 +1,10 @@
 ---
 tipo_documental: ficha-academica
+estado_documental: em-revisao-documental
+gaveta: bambu-estrutural
+ficha_principal: "navarro-2011-bambu-reforco-concreto"
+identificador: "adendo de cauda da ficha navarro-2011"
+url_fonte: "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/nunes-2011-bamboo-high-tech-concrete-reinforcement.pdf"
 titulo: "Adendo de cauda — Navarro 2011, páginas 119-138"
 ano: 2026
 data_revisao: 2026-12-02

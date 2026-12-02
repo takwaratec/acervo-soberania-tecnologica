@@ -1,5 +1,10 @@
 ---
 tipo_documental: ficha-academica
+estado_documental: em-revisao-documental
+gaveta: bambu-estrutural
+ficha_principal: "rodrigues-2004-cinza-casca-arroz-polpa-bambu"
+identificador: "adendo de cauda da ficha rodrigues-2004"
+url_fonte: "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf"
 titulo: "Adendo de cauda — Rodrigues 2004, páginas 207-265"
 ano: 2026
 data_revisao: 2026-12-02
