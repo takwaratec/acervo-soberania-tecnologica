@@ -9,20 +9,21 @@ responsavel_curadoria: Fabio Takwara
 declaracao_ia: "inventário produzido com assistência de IA; cada classificação foi conferida contra a folha de rosto do PDF e o manifesto de custódia"
 ---
 
-# 19 PDFs custodiados, 15 fichas novas — e por que 4 não geram ficha
+# 19 PDFs custodiados, 16 fichas novas — e por que 3 não geram ficha
 
 O lote 2 trouxe 19 PDFs com texto aproveitável. **Nem todo PDF vira ficha**, e o número que interessa ao
 soberano não é "19 obras novas": é quantas obras o corpus ganha de fato.
 
 ```
 19 PDFs custodiados (1.148 páginas)
- ├── 15 fichas novas ......................... o corpus cresce
+ ├── 16 fichas novas ......................... o corpus cresce
  ├──  2 integrais de ficha que já existia ..... o corpus não cresce (mas a ficha melhora)
- ├──  1 memorial autoral ...................... fora da literatura
- └──  1 terceiro sem corpo .................... descartado na custódia
+ └──  1 memorial autoral ...................... fora da literatura
+
+(fora dos 19: 1 PDF que era link morto de 1 página, descartado na custódia)
 ```
 
-## As 15 fichas novas
+## As 16 fichas novas
 
 | Obra | Páginas | Tipo | Slug da ficha |
 |---|---:|---|---|
@@ -65,8 +66,8 @@ soberano não é "19 obras novas": é quantas obras o corpus ganha de fato.
 
 ```
 núcleo atual ................................ 23 fichas
-fichas novas do lote 2 ...................... 15
-núcleo potencial ............................ 38 fichas
+fichas novas do lote 2 ...................... 16
+núcleo potencial ............................ 39 fichas
 
 Colômbia no núcleo, hoje .................... 1 obra (Gutiérrez 2014)
 Colômbia no lote 2 .......................... 4 obras (Hidalgo 1981, Botero 2004, Montoya 2006, Rincon 2025)
@@ -81,7 +82,15 @@ texto, com 38 obras, terá de ser reescrito, não remendado.
 
 ## Limite de escopo declarado
 
-Das 15, **quatro não são medição**: Hidalgo 1981, Botero 2004, o manual INBAR e o manual Bambus 2002
+Das 16, **quatro não são medição**: Hidalgo 1981, Botero 2004, o manual INBAR e o manual Bambus 2002
 prescrevem; a NEC-SE-GUADÚA e o INBAR são norma; o TOTEM é difusão tecnológica; e a patente descreve sem
 validar. Elas entram na gaveta como **fonte de regra e de prática construtiva**, e o estado da arte precisa
 dizê-las assim — não como evidência de resistência medida.
+
+## Correção de contagem (declarada)
+
+A primeira versão deste documento dizia **15 fichas novas** e contava quatro itens fora da conta
+("2 integrais + 1 autoral + 1 terceiro sem corpo"). O número certo é **16 novas para 19 PDFs**: as duas
+integrais e o memorial autoral são três; o link morto nunca entrou nos 19 — ele já havia sido descartado
+na custódia e é a razão de Villegas constar como ausente no plano de ampliação. A tabela acima está
+corrigida, e a contagem de fichas foi conferida contra os arquivos escritos em `LOTE2/FICHAS/`.
