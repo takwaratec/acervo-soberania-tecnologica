@@ -46,8 +46,10 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+# duas formas convivem nas fichas: "(p.33)" e "[p.10]". Ler só a primeira faz o
+# pareamento procurar âncora onde ela não está — e some com a metade das citações.
 RE_ANCORA = re.compile(
-    r"\((p{1,2}\.\s?\d{1,3}(?:\s*[–-]\s*\d{1,3})?|l\.\s?\d{1,4}(?:\s*[–-]\s*\d{1,4})?)\)")
+    r"[\(\[](p{1,2}\.\s?\d{1,3}(?:\s*[–-]\s*\d{1,3})?|l\.\s?\d{1,4}(?:\s*[–-]\s*\d{1,4})?)[\)\]]")
 RE_LISTA = re.compile(r"\(\s*[pl]\.\s?\d{1,4}(?:\s*(?:,|;|e|/)\s*(?:[pl]\.\s?)?\d{1,4})+\s*\)")
 
 
@@ -90,6 +92,7 @@ class Unidade:
     distancia: int = 0
     parcial: bool = False
     omitido: str = ""
+    pareamento: str = ""
 
 
 @dataclass
@@ -160,6 +163,230 @@ def extrair_ancoras(texto: str):
         ancoras.append((m.start(), m.end(), tipo, int(num.group(1)),
                         int(fim.group(1)) if fim else None, m.group(1)))
     return ancoras, listas
+
+
+# ---- pareamento por estrutura explícita ----
+# A citação pertence à âncora que está na MESMA frase; ou, quando ela encerra o
+# parágrafo, à âncora que abre o trecho seguinte. Distância deixa de ser critério
+# e passa a diagnóstico: proximidade não prova que a âncora seja daquela citação.
+FIM_FRASE = re.compile(r"[.!?][\"»”’)\]]?\s+(?=[A-ZÀ-Ý0-9«\"“])")
+# quebra de bloco: linha em branco, item de lista, cabeçalho — o parágrafo acabou aqui
+QUEBRA = re.compile(r"\n\s*\n|\n\s*(?:[-*+]|\d+\.)\s|^#{1,6}\s", re.M)
+# âncora que abre o trecho, na forma do Atlas: [p.10]
+ANCORA_DE_TRECHO = re.compile(r"\[\s*p\.\s?\d+\s*\]")
+
+
+def _fins_de_frase(texto: str) -> list[int]:
+    return [m.start() for m in FIM_FRASE.finditer(texto)]
+
+
+
+
+
+def _fins_de_frase(texto: str) -> list[int]:
+    return [m.start() for m in FIM_FRASE.finditer(texto)]
+
+
+def parear_por_estrutura(texto: str, citacoes, ancoras):
+    """Devolve (pares, citacoes_sem_par, ancoras_sem_par, motivos)."""
+    fins = _fins_de_frase(texto)
+    pares: list[tuple[int, int, str]] = []
+    motivos: dict[int, str] = {}
+
+    quebras = [m.start() for m in QUEBRA.finditer(texto)]
+
+    def frase_entre(a: int, b: int) -> bool:
+        """True se não há fim de frase nem quebra de bloco em [a, b)."""
+        return not any(a <= f < b for f in fins) and not any(a <= q < b for q in quebras)
+
+    usados_c: dict[int, int] = {}
+    usados_a: set[int] = set()
+
+    # regra 1 — mesma frase, nas duas direções (citação antes ou depois da âncora)
+    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
+        candidatos = []
+        for ai, a in enumerate(ancoras):
+            a_ini, a_fim = a[0], a[1]
+            if a_fim <= c_ini:
+                if frase_entre(a_fim, c_ini):
+                    candidatos.append((ci_fim_dist := c_ini - a_fim, ai, "mesma frase, âncora antes da citação"))
+            elif c_fim <= a_ini:
+                if frase_entre(c_fim, a_ini):
+                    candidatos.append((a_ini - c_fim, ai, "mesma frase, âncora depois da citação"))
+            else:
+                candidatos.append((0, ai, "mesma frase, âncora dentro da citação"))
+        if not candidatos:
+            motivos[ci] = "nenhuma âncora na mesma frase"
+            continue
+        candidatos.sort()
+        # empate por estrutura é ambíguo: fica sem par
+        if len(candidatos) > 1 and candidatos[1][0] == candidatos[0][0]:
+            motivos[ci] = f"duas âncoras igualmente estruturais ({candidatos[0][1]}, {candidatos[1][1]})"
+            continue
+        d, ai, como = candidatos[0]
+        if ai in usados_a:
+            motivos[ci] = f"âncora {ai} já pertence a outra citação na mesma frase"
+            continue
+        pares.append((ci, ai, como))
+        usados_c[ci] = ai
+        usados_a.add(ai)
+
+    # regra 2 — citação que fecha a frase, âncora que abre o parágrafo seguinte,
+    # sem outra citação no meio
+    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
+        if ci in usados_c:
+            continue
+        # próxima âncora adiante
+        adiante = [(a[0], ai) for ai, a in enumerate(ancoras) if a[0] > c_fim and ai not in usados_a]
+        if not adiante:
+            continue
+        a_ini, ai = min(adiante)
+        # citação intermediária só bloqueia quando ela mesma reivindica a âncora —
+        # citação sem par no meio não é dona da âncora seguinte
+        donas = {ci2 for ci2, _ai2, _c in pares}
+        intermediarias = [ci2 for ci2, (c_ini2, c_fim2, _l) in enumerate(citacoes)
+                          if c_ini2 > c_fim and c_fim2 <= a_ini and ci2 in donas]
+        if intermediarias:
+            motivos[ci] = f"a citação {intermediarias[0] + 1} entre esta e a âncora seguinte já é dona de uma âncora"
+            continue
+        # a citação tem de fechar frase, e o trecho intermediário tem de ser curto
+        fecha = re.search(r"[.!?][\"»”’)\]]?\s*$", texto[c_ini:c_fim + 3].split("»")[0]
+                        + texto[c_fim:c_fim + 3])
+        trecho = texto[c_fim:a_ini]
+        # o texto entre as duas pode conter abertura curta de parágrafo, mas não pode
+        # conter outra frase inteira nem outra âncora
+        if len(trecho.strip(" »\"“”'.!?—–-\n")) > 200 \
+                or sum(1 for f in fins if c_fim <= f < a_ini) > 1 \
+                or any(c_fim <= a[0] < a_ini for a in ancoras):
+            motivos[ci] = "âncora seguinte está longe demais para ser o parágrafo desta citação"
+            continue
+        pares.append((ci, ai, "citação fecha o parágrafo; âncora abre o seguinte"))
+        continue
+        usados_c[ci] = ai
+        usados_a.add(ai)
+
+    # regra 3 — a âncora abre o TRECHO seguinte ("[p.10] ..."), com no máximo um início
+    # de trecho entre as duas. É o formato das fichas que ancoram bloco, não frase.
+    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
+        if ci in usados_c:
+            continue
+        adiante = [(a[0], ai) for ai, a in enumerate(ancoras) if a[0] > c_fim and ai not in usados_a]
+        if not adiante:
+            continue
+        a_ini, ai = min(adiante)
+        trecho = texto[c_fim:a_ini]
+        if len(trecho) > 1200 or len(ANCORA_DE_TRECHO.findall(trecho)) != 1:
+            continue
+        pares.append((ci, ai, "citação encerra a unidade; âncora abre o trecho seguinte"))
+        usados_c[ci] = ai
+        usados_a.add(ai)
+
+    sem_c = [i for i in range(len(citacoes)) if i not in usados_c]
+    sem_a = [i for i in range(len(ancoras)) if i not in usados_a]
+    return pares, sem_c, sem_a, motivos
+
+
+def _fins_de_frase(texto: str) -> list[int]:
+    return [m.start() for m in FIM_FRASE.finditer(texto)]
+
+
+def parear_por_estrutura(texto: str, citacoes, ancoras):
+    """Devolve (pares, citacoes_sem_par, ancoras_sem_par, motivos)."""
+    fins = _fins_de_frase(texto)
+    pares: list[tuple[int, int, str]] = []
+    motivos: dict[int, str] = {}
+
+    quebras = [m.start() for m in QUEBRA.finditer(texto)]
+
+    def frase_entre(a: int, b: int) -> bool:
+        """True se não há fim de frase nem quebra de bloco em [a, b)."""
+        return not any(a <= f < b for f in fins) and not any(a <= q < b for q in quebras)
+
+    usados_c: dict[int, int] = {}
+    usados_a: set[int] = set()
+
+    # regra 1 — mesma frase, nas duas direções (citação antes ou depois da âncora)
+    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
+        candidatos = []
+        for ai, a in enumerate(ancoras):
+            a_ini, a_fim = a[0], a[1]
+            if a_fim <= c_ini:
+                if frase_entre(a_fim, c_ini):
+                    candidatos.append((ci_fim_dist := c_ini - a_fim, ai, "mesma frase, âncora antes da citação"))
+            elif c_fim <= a_ini:
+                if frase_entre(c_fim, a_ini):
+                    candidatos.append((a_ini - c_fim, ai, "mesma frase, âncora depois da citação"))
+            else:
+                candidatos.append((0, ai, "mesma frase, âncora dentro da citação"))
+        if not candidatos:
+            motivos[ci] = "nenhuma âncora na mesma frase"
+            continue
+        candidatos.sort()
+        # empate por estrutura é ambíguo: fica sem par
+        if len(candidatos) > 1 and candidatos[1][0] == candidatos[0][0]:
+            motivos[ci] = f"duas âncoras igualmente estruturais ({candidatos[0][1]}, {candidatos[1][1]})"
+            continue
+        d, ai, como = candidatos[0]
+        if ai in usados_a:
+            motivos[ci] = f"âncora {ai} já pertence a outra citação na mesma frase"
+            continue
+        pares.append((ci, ai, como))
+        usados_c[ci] = ai
+        usados_a.add(ai)
+
+    # regra 2 — citação que fecha a frase, âncora que abre o parágrafo seguinte,
+    # sem outra citação no meio
+    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
+        if ci in usados_c:
+            continue
+        # próxima âncora adiante
+        adiante = [(a[0], ai) for ai, a in enumerate(ancoras) if a[0] > c_fim and ai not in usados_a]
+        if not adiante:
+            continue
+        a_ini, ai = min(adiante)
+        # citação intermediária só bloqueia quando ela mesma reivindica a âncora —
+        # citação sem par no meio não é dona da âncora seguinte
+        donas = {ci2 for ci2, _ai2, _c in pares}
+        intermediarias = [ci2 for ci2, (c_ini2, c_fim2, _l) in enumerate(citacoes)
+                          if c_ini2 > c_fim and c_fim2 <= a_ini and ci2 in donas]
+        if intermediarias:
+            motivos[ci] = f"a citação {intermediarias[0] + 1} entre esta e a âncora seguinte já é dona de uma âncora"
+            continue
+        # a citação tem de fechar frase, e o trecho intermediário tem de ser curto
+        fecha = re.search(r"[.!?][\"»”’)\]]?\s*$", texto[c_ini:c_fim + 3].split("»")[0]
+                        + texto[c_fim:c_fim + 3])
+        trecho = texto[c_fim:a_ini]
+        # o texto entre as duas pode conter abertura curta de parágrafo, mas não pode
+        # conter outra frase inteira nem outra âncora
+        if len(trecho.strip(" »\"“”'.!?—–-\n")) > 200 \
+                or sum(1 for f in fins if c_fim <= f < a_ini) > 1 \
+                or any(c_fim <= a[0] < a_ini for a in ancoras):
+            motivos[ci] = "âncora seguinte está longe demais para ser o parágrafo desta citação"
+            continue
+        pares.append((ci, ai, "citação fecha o parágrafo; âncora abre o seguinte"))
+        continue
+        usados_c[ci] = ai
+        usados_a.add(ai)
+
+    # regra 3 — a âncora abre o TRECHO seguinte ("[p.10] ..."), com no máximo um início
+    # de trecho entre as duas. É o formato das fichas que ancoram bloco, não frase.
+    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
+        if ci in usados_c:
+            continue
+        adiante = [(a[0], ai) for ai, a in enumerate(ancoras) if a[0] > c_fim and ai not in usados_a]
+        if not adiante:
+            continue
+        a_ini, ai = min(adiante)
+        trecho = texto[c_fim:a_ini]
+        if len(trecho) > 1200 or len(ANCORA_DE_TRECHO.findall(trecho)) != 1:
+            continue
+        pares.append((ci, ai, "citação encerra a unidade; âncora abre o trecho seguinte"))
+        usados_c[ci] = ai
+        usados_a.add(ai)
+
+    sem_c = [i for i in range(len(citacoes)) if i not in usados_c]
+    sem_a = [i for i in range(len(ancoras)) if i not in usados_a]
+    return pares, sem_c, sem_a, motivos
 
 
 def parear(citacoes, ancoras, maximo: int = 120):
@@ -292,7 +519,9 @@ def analisar_obra(o: Obra):
     idx = indexar(o.extrato)
     cit = extrair_citacoes(texto, o.marcador)
     anc, listas = extrair_ancoras(texto)
-    pares, sem_c, sem_a = parear(cit, anc)
+    pares_crus, sem_c, sem_a, motivos = parear_por_estrutura(texto, cit, anc)
+    pares = [(ci, ai) for ci, ai, _como in pares_crus]
+    como = {ci: c for ci, _ai, c in pares_crus}
 
     linhas_txt = texto.split("\n")
     inicios = [0] + [m.end() for m in re.finditer(r"\n", texto)]
@@ -316,7 +545,8 @@ def analisar_obra(o: Obra):
                     fim=fim, literal=literal,
                     traducao=entre.strip(" —–-\u2014*\n")[:300],
                     onde=_cabecalho(linhas_txt, linha_de(a_ini)),
-                    distancia=(a_ini - c_fim) if c_fim <= a_ini else (c_ini - a_fim))
+                    distancia=(a_ini - c_fim) if c_fim <= a_ini else (c_ini - a_fim),
+                    pareamento=como.get(ci, ""))
         verificar(u, idx)
         us.append(u)
 
@@ -328,8 +558,9 @@ def analisar_obra(o: Obra):
                           pagina=None, fim=None, literal=literal, traducao="",
                           onde=_cabecalho(linhas_txt, linha_de(c_ini)),
                           decisao=SEM_PAR,
-                          motivo=("citação reconhecida sem âncora pareada dentro do limite — "
-                                  "não é possível conferir sem saber a página")))
+                          motivo=(motivos.get(ci, "citação sem âncora estruturalmente ligada")
+                                  + " — não há âncora que pertença a esta citação por estrutura, "
+                                    "então não se sabe contra qual página conferir")))
     # lista de âncoras reconhecida mas não interpretada
     for k, (pos, _fim_) in enumerate(listas, 1):
         us.append(Unidade(oid=f"{o.sigla}-L{k:02d}", tipo_ancora="—", ancora="lista de âncoras",
@@ -686,7 +917,10 @@ def construir(obras, achados_curadoria):
             if u.omitido:
                 A(f'<dt>fonte entre os fragmentos</dt><dd>{escape(u.omitido[:400])}</dd>')
             A(f'<dt>verificação</dt><dd>{escape(u.motivo)}</dd>')
-            A(f'<dt>distância citação↔âncora</dt><dd>{u.distancia} caracteres</dd>')
+            if u.pareamento:
+                A(f'<dt>como foi pareada</dt><dd>{escape(u.pareamento)} — ligação estrutural, '
+                  'não proximidade</dd>')
+            A(f'<dt>distância citação↔âncora</dt><dd>{u.distancia} caracteres (diagnóstico, não critério)</dd>')
             A("</dl></div></div>")
         A('<details><summary>Texto integral da ficha</summary><div class="txt">')
         A(md_para_html(d["texto"]))
