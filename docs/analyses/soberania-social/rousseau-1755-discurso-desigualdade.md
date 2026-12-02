@@ -1,12 +1,12 @@
 ---
 tipo_documental: ficha-academica
 natureza: obra teórica — argumenta; não mede
-titulo: "Discours sur l'origine et les fondements de l'inégalité parmi les hommes"
+titulo: Discours sur l'origine et les fondements de l'inégalité parmi les hommes
 autores: Jean-Jacques Rousseau
-instituicoes: ""
+instituicoes: 
 ano: 1755
-identificador: "edição de 1755 — sem DOI; obra em domínio público"
-edicao_conferida: "texto francês de 1755 em 254 linhas ancoradas; 794 blocos de extração"
+identificador: edição de 1755 — sem DOI; obra em domínio público
+edicao_conferida: texto francês de 1755 em 254 linhas ancoradas; 794 blocos de extração
 proveniencia: extrato ancorado por linha (texto_plano), 254 linhas, 247 blocos
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -198,7 +198,9 @@ dessa distinção.
 **Referência ABNT:** ROUSSEAU, Jean-Jacques. *Discours sur l'origine et les fondements de l'inégalité parmi
 les hommes*. Amsterdã: Marc Michel Rey, 1755.
 
+
 ## Análise por seção da obra
+
 
 **Eixo:** Soberania Social · **Bloco:** A (Préface + início da Primeira Parte) · **Idioma do original:** francês
 **Faixa coberta:** l.1 a l.66
@@ -302,6 +304,8 @@ O "premier qui, ayant enclos un terrain..." **não está no bloco A**, que encer
 
 ORIGINAIS_INSERIDOS=28 · SEM_ORIGINAL=1
 
+FAIXA=l.1 a l.66 · SECOES=2 · PALAVRAS=2964
+
 **Obra:** Jean-Jacques Rousseau, *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (1755)
 **Eixo:** Soberania Social
 **Bloco:** meio/fim da Primeira Parte, com passagem para o início da Segunda Parte (l.67 a l.125)
@@ -346,7 +350,7 @@ A ruptura decisiva: enquanto cada um bastava a si, «ils vécurent libres, sains
 4. «Mais dès l'instant qu'un homme eut besoin du secours d'un autre… l'égalité disparut, la propriété s'introduisit, le travail devint nécessaire.» (l. 124) — Desde que um homem precisou do socorro de outro… a igualdade desapareceu, a propriedade se introduziu, o trabalho tornou-se necessário.
 5. «Le premier qui, ayant enclos un terrain, s'avisa de dire : Ceci est à moi… fut le vrai fondateur de la société civile.» (l. 106) — O primeiro que, cercando um terreno, ousou dizer "Isto é meu"… foi o verdadeiro fundador da sociedade civil.
 
-
+FAIXA=l.67 a l.125 · SECOES=1 · PALAVRAS=957
 
 ## Citações sem original localizado
 
@@ -397,7 +401,7 @@ Os dois tipos de desigualdade são nomeados na conclusão: a natural, quase nula
 4. "L'inégalité morale... est contraire au droit naturel, toutes les fois qu'elle ne concourt pas en même proportion avec l'inégalité physique." (l.168) — *A desigualdade moral é contrária ao direito natural sempre que não corresponde proporcionalmente à desigualdade física.*
 
 5. "C'est ici que tous les particuliers redeviennent égaux parce qu'ils ne sont rien." (l.166) — *É aqui que todos voltam a ser iguais porque não são nada.*
-
+FAIXA=l.126 a l.168 · SECOES=1 · PALAVRAS=1023
 
 ORIGINAIS_INSERIDOS=1 · SEM_ORIGINAL=0
 
@@ -435,6 +439,8 @@ A conclusão de Buffon, transcrita por Rousseau, é uma tese sobre o Oriente: as
 
 **O que esta seção não autoriza concluir.** As notas são erudição de apoio, não demonstração: Rousseau cita Buffon para sustentar a fertilidade natural, mas não mede solo nenhum. E a Nota 3 refuta uma hipótese que ele mesmo levantou — o que é método, não prova do bipedismo original.
 
+FAIXA=l.169 a l.186 · SECOES=5 · PALAVRAS=1006
+
 ### SECONDE PARTE (final) e NOTES — natureza frugívora do homem, crítica à sociedade civil e a réplica a Locke
 
 **Argumento.** O bloco fecha a prova fisiológica do estado de natureza: dentição e intestinos de frugívoros (l.189), frutos contra trigo (l.187), número de crias e mamas (l.201). O homem comeria vegetais e viveria em paz, pois «la proie étant presque l’unique sujet de combat entre les animaux carnassiers» (l.189) — "a presa é quase o único motivo de combate entre os animais carnívoros". Daí a inversão da teodiceia: «la nature eût été justifiée» — "a natureza seria justificada", pois o homem «n’a guère de maux que ceux qu’il s’est donnés lui-même» (l.203) — "não tem quase males além dos que ele se deu". A acusação vira economia do dano (l.204): «les calamités publiques sont l’attente et l’espoir d’une multitude de particuliers» — "as calamidades públicas são a expectativa e a esperança de uma multidão de particulares", e cada um «trouvons notre avantage dans le préjudice de nos semblables» (l.204) — "encontra vantagem no prejuízo de seus semelhantes". O selvagem «quand il a dîné, est en paix avec toute la nature» (l.205) — "quando jantou está em paz com toda a natureza"; no civilizado, «moins les besoins sont naturels et pressants, plus les passions augmentent» (l.205) — "menos as necessidades são naturais e prementes, mais as paixões aumentam".
@@ -469,7 +475,7 @@ A distinção central: «Il ne faut pas confondre l’amour-propre et l’amour 
 4. "Il n'y a guère que quatre sortes d'hommes qui fassent des voyages de long cours ; les marins, les marchands, les soldats et les missionnaires." (l.223) — "Há apenas quatro tipos de homens que fazem viagens de longo curso: marinheiros, mercadores, soldados e missionários."
 5. "La justice distributive s'opposerait même à cette égalité rigoureuse de l'état de nature, quand elle serait praticable dans la société civile." (l.254) — "A justiça distributiva se oporia mesmo a essa igualdade rigorosa do estado de natureza, ainda que fosse praticável na sociedade civil."
 
-
+FAIXA=l.187 a l.254 · SECOES=2 · PALAVRAS=1000
 
 ORIGINAIS_INSERIDOS=35 · SEM_ORIGINAL=0
 
