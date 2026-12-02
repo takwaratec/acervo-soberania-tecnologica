@@ -1,0 +1,1468 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bambu estrutural — onde cada achado está no original</title>
+<meta name="description" content="42 fichas da frente estrutural, com os achados de fidelidade ancorados na página do original e o estado da arte derivado delas.">
+<style>
+:root{--tinta:#1d1d1b;--papel:#faf8f4;--linha:#ded8cd;--suave:#6b6459;--ok:#1f7a4d;--rev:#b7791f;--fail:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-wrap:break-word}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 90px}
+.kicker{font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+h1{font-size:clamp(26px,4.2vw,38px);line-height:1.15;margin:.35em 0 .35em;letter-spacing:-.02em}
+.sub{color:var(--suave);max-width:64ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:6px 12px;font-size:12.5px;color:#3d3a34}
+.chip b{font-weight:700}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:12px;margin:24px 0 4px}
+.num{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:13px 15px}
+.num b{display:block;font-size:25px;letter-spacing:-.02em}
+.num span{font-size:11.5px;color:var(--suave);text-transform:uppercase;letter-spacing:.07em}
+section{margin:38px 0}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);border-bottom:1px solid var(--linha);padding-bottom:8px}
+h3{font-size:17px;margin:.2em 0 .3em;letter-spacing:-.01em}
+.grid2{display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:center}
+.card{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:16px 18px}
+.legenda{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;margin-top:10px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:11px;height:11px;border-radius:3px;display:inline-block}
+nav.anchors{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:14px 16px;columns:3;column-gap:22px}
+nav.anchors a{display:block;break-inside:avoid;padding:4px 6px;border-radius:6px;color:var(--tinta);text-decoration:none;font-size:12.5px;line-height:1.35;border-left:2px solid transparent}
+nav.anchors a:hover{background:var(--papel)}
+nav.anchors a:has(+ a){border-left-color:transparent}
+article.ficha{border:1px solid var(--linha);border-radius:12px;background:#fff;margin:18px 0;overflow:hidden;scroll-margin-top:14px}
+article.ficha>.cab{padding:15px 18px;background:#f5f1e7;border-bottom:1px solid var(--linha)}
+.linha1{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:start}
+.fid{font:700 19px/1.2 ui-monospace,Menlo,monospace;color:var(--suave)}
+.badge{color:#fff;font:700 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.06em;padding:5px 8px;border-radius:5px;white-space:nowrap}
+.meta{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--suave);margin-top:6px}
+article.ficha>.corpo{padding:8px 18px 18px}
+.un{border:1px solid var(--linha);border-radius:9px;margin:13px 0;overflow:hidden;background:#fff}
+.un .topo{display:flex;gap:9px;align-items:center;flex-wrap:wrap;padding:9px 12px;background:#f5f1e7;border-bottom:1px solid var(--linha);font:600 12px/1 ui-monospace,Menlo,monospace}
+.selo{padding:4px 8px;border-radius:4px;color:#fff;font:700 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.05em}
+.uid{color:#3d3a34}.sep{color:#a9a29a}
+.gmat{color:var(--fail);font-weight:700}.gmen{color:var(--suave)}
+.un .orig{padding:11px 13px;background:#fcfaf5;border-bottom:1px dashed var(--linha);font-size:14.5px}
+.rot{font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);display:block;margin-bottom:6px}
+.un .orig q{font-family:Georgia,"Times New Roman",serif;quotes:"«" "»"}
+.un .orig q::before{content:"« "}.un .orig q::after{content:" »"}
+.un .depois{padding:11px 13px;font-size:14px}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:3px 12px;margin:0;font-size:13.5px}
+.kv dt{font:600 11px/1.5 ui-monospace,Menlo,monospace;color:var(--suave);text-transform:uppercase}
+.kv dd{margin:0}
+.kv dd p{margin:0}
+.mono{font-family:ui-monospace,Menlo,monospace}
+.vazio{font-size:13px;color:var(--suave);font-style:italic}
+.eixo{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:6px 22px 18px;margin:16px 0}
+.eixo h2{font-size:19px;text-transform:none;letter-spacing:-.01em;color:var(--tinta);border-bottom:1px solid var(--linha)}
+.eixo h3,.eixo h4{font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--suave);margin:1.6em 0 .5em;font-weight:700}
+.eixo li strong{font-weight:500;color:#111}
+.eixo li{font-size:15.5px;margin:.5em 0}
+.eixo code{font-size:11.5px}
+.eixo ul{margin:.4em 0 .9em;padding-left:1.1em}.eixo li{margin:.4em 0}
+.eixo code{background:#f2ede2;padding:1px 5px;border-radius:3px;font-size:12.5px}
+.danger{border-left:4px solid var(--fail);background:#fdf3f2;padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0}
+.note{border-left:4px solid var(--rev);background:#fdf9ef;padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0}
+footer{border-top:1px solid var(--linha);margin-top:36px;padding-top:14px;font-size:12.5px;color:var(--suave)}
+.voltar{position:fixed;right:16px;bottom:16px;background:#1d1d1b;color:#fff;text-decoration:none;font:600 12px/1 ui-monospace,Menlo,monospace;padding:10px 12px;border-radius:999px;opacity:.9}
+svg{max-width:100%;height:auto;display:block}
+@media(max-width:720px){
+ .wrap{padding:0 13px 60px}
+ .grid2{grid-template-columns:1fr}
+ nav.anchors{columns:1}
+ .linha1{grid-template-columns:1fr;gap:6px}
+ .kv{grid-template-columns:1fr}
+ .kv dt{margin-top:6px}
+ article.ficha>.cab,article.ficha>.corpo{padding-left:13px;padding-right:13px}
+ h1{font-size:25px}
+}
+</style></head><body><div class="wrap" id="topo">
+
+<header>
+  <div class="kicker">Acervo Soberania Tecnológica · frente bambu estrutural · documento de trabalho</div>
+  <h1>Onde cada achado está no original<br>— e o estado da arte que sai daí</h1>
+  <p class="sub">Esta peça cobre <b>somente o núcleo estrutural</b>. Tratamento, preservação e boro/cobre ficaram
+  de fora por decisão de escopo, e estão listados no fim para não desaparecerem. Cada achado traz o literal da
+  página de onde veio, ao lado do que a ficha afirmava.</p>
+  <div class="chips">
+    <span class="chip"><b>23</b> fichas nesta frente</span>
+    <span class="chip"><b>42</b> unidades ancoradas</span>
+    <span class="chip"><b>15</b> materiais</span>
+    <span class="chip"><b>2497</b> páginas de original</span>
+    <span class="chip"><b>16</b> fichas de tratamento, fora do escopo</span>
+    <span class="chip"><b>17</b> achados corrigidos</span>
+    <span class="chip"><b>22</b> ressalvas declaradas</span>
+    <span class="chip">auditoria: rodadas R1–R3B · estado: em revisão</span>
+  </div>
+  <div class="numeros">
+    <div class="num"><b>23</b><span>fichas estruturais</span></div>
+    <div class="num"><b>42</b><span>achados ancorados</span></div>
+    <div class="num"><b>15</b><span>achados materiais</span></div>
+    <div class="num"><b>625.809</b><span>palavras de original</span></div>
+    <div class="num"><b>41.612</b><span>palavras de ficha</span></div>
+  </div>
+</header>
+
+<section>
+  <h2>Panorama</h2>
+  <div class="grid2">
+    <div class="card" style="text-align:center"><svg viewBox="0 0 210 210" width="210" height="210" role="img"><circle cx="105.0" cy="105.0" r="70" fill="none" stroke="#8a8577" stroke-width="26" stroke-dasharray="230.38 209.44" stroke-dashoffset="-0.00" transform="rotate(-90 105.0 105.0)"/><circle cx="105.0" cy="105.0" r="70" fill="none" stroke="#1f7a4d" stroke-width="26" stroke-dasharray="178.02 261.80" stroke-dashoffset="-230.38" transform="rotate(-90 105.0 105.0)"/><circle cx="105.0" cy="105.0" r="70" fill="none" stroke="#6b6459" stroke-width="26" stroke-dasharray="31.42 408.41" stroke-dashoffset="-408.41" transform="rotate(-90 105.0 105.0)"/><text x="105.0" y="103.0" text-anchor="middle" font-size="26" font-weight="700">42</text><text x="105.0" y="122.0" text-anchor="middle" font-size="10.5" fill="#6b6459">ACHADOS</text></svg>
+      <div class="legenda"><span class="lg"><i style="background:#8a8577"></i>ressalva registrada · 22</span><span class="lg"><i style="background:#1f7a4d"></i>corrigido · 17</span><span class="lg"><i style="background:#6b6459"></i>falso positivo · 3</span></div>
+    </div>
+    <div>
+      <p><b>42 achados</b> distribuídos em <b>22 das 23 fichas</b>.
+      Destes, <b>15</b> mudam o que a ficha afirma e <b>27</b> são ressalvas que não mudam a afirmação.</p>
+      <p>O que este documento faz: confere que o trecho <b>existe na página declarada</b> e mostra o que a ficha fazia com ele.
+      O que ele não faz: julgar se a conclusão da ficha é legítima. <b>Corrigido não é selo de verdade</b> — é registro de
+      que a ficha passou a dizer o que a fonte diz.</p>
+      <div class="note"><b>Como o desfecho foi decidido.</b> Cada achado recebeu um desfecho declarado — corrigido (com o commit),
+      falso positivo do instrumento, confirmado na fonte ou pendente. Nenhum foi inferido por semelhança de texto: o desfecho
+      é campo do registro de curadoria, não do gerador.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Gráficos</h2>
+  <div class="card"><h3>Achados por tipo de defeito</h3><svg viewBox="0 0 560 274" role="img"><text x="0" y="18" font-size="12" fill="#333">Sujeito trocado</text><rect x="196" y="4" width="290.0" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="493.0" y="17" font-size="12" fill="#333" font-weight="600">12</text><text x="0" y="42" font-size="12" fill="#333">Valor</text><rect x="196" y="28" width="290.0" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="493.0" y="41" font-size="12" fill="#333" font-weight="600">12</text><text x="0" y="66" font-size="12" fill="#333">Página</text><rect x="196" y="52" width="169.2" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="372.2" y="65" font-size="12" fill="#333" font-weight="600">7</text><text x="0" y="90" font-size="12" fill="#333">Ausente na fonte</text><rect x="196" y="76" width="72.5" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="275.5" y="89" font-size="12" fill="#333" font-weight="600">3</text><text x="0" y="114" font-size="12" fill="#333">Negativa indevida</text><rect x="196" y="100" width="48.3" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="251.3" y="113" font-size="12" fill="#333" font-weight="600">2</text><text x="0" y="138" font-size="12" fill="#333">Inversão</text><rect x="196" y="124" width="24.2" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="227.2" y="137" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="162" font-size="12" fill="#333">Tabela deslocada</text><rect x="196" y="148" width="24.2" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="227.2" y="161" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="186" font-size="12" fill="#333">Cobertura</text><rect x="196" y="172" width="24.2" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="227.2" y="185" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="210" font-size="12" fill="#333">Unidade</text><rect x="196" y="196" width="24.2" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="227.2" y="209" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="234" font-size="12" fill="#333">Omissão</text><rect x="196" y="220" width="24.2" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="227.2" y="233" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="258" font-size="12" fill="#333">Nome</text><rect x="196" y="244" width="24.2" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="227.2" y="257" font-size="12" fill="#333" font-weight="600">1</text></svg></div>
+  <div class="card" style="margin-top:14px"><h3>Somente os materiais — o que muda o que a ficha afirma</h3><svg viewBox="0 0 560 178" role="img"><text x="0" y="18" font-size="12" fill="#333">Sujeito trocado</text><rect x="196" y="4" width="290.0" height="16" rx="3" fill="#b3261e" opacity="0.85"/><text x="493.0" y="17" font-size="12" fill="#333" font-weight="600">7</text><text x="0" y="42" font-size="12" fill="#333">Página</text><rect x="196" y="28" width="82.9" height="16" rx="3" fill="#b3261e" opacity="0.85"/><text x="285.9" y="41" font-size="12" fill="#333" font-weight="600">2</text><text x="0" y="66" font-size="12" fill="#333">Valor</text><rect x="196" y="52" width="82.9" height="16" rx="3" fill="#b3261e" opacity="0.85"/><text x="285.9" y="65" font-size="12" fill="#333" font-weight="600">2</text><text x="0" y="90" font-size="12" fill="#333">Inversão</text><rect x="196" y="76" width="41.4" height="16" rx="3" fill="#b3261e" opacity="0.85"/><text x="244.4" y="89" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="114" font-size="12" fill="#333">Negativa indevida</text><rect x="196" y="100" width="41.4" height="16" rx="3" fill="#b3261e" opacity="0.85"/><text x="244.4" y="113" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="138" font-size="12" fill="#333">Cobertura</text><rect x="196" y="124" width="41.4" height="16" rx="3" fill="#b3261e" opacity="0.85"/><text x="244.4" y="137" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="162" font-size="12" fill="#333">Omissão</text><rect x="196" y="148" width="41.4" height="16" rx="3" fill="#b3261e" opacity="0.85"/><text x="244.4" y="161" font-size="12" fill="#333" font-weight="600">1</text></svg></div>
+  <div class="card" style="margin-top:14px"><h3>Fichas com mais achados</h3><svg viewBox="0 0 560 298" role="img"><text x="0" y="18" font-size="12" fill="#333">47 pereira</text><rect x="196" y="4" width="290.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="493.0" y="17" font-size="12" fill="#333" font-weight="600">5</text><text x="0" y="42" font-size="12" fill="#333">36 cordero</text><rect x="196" y="28" width="232.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="435.0" y="41" font-size="12" fill="#333" font-weight="600">4</text><text x="0" y="66" font-size="12" fill="#333">44 mendonca</text><rect x="196" y="52" width="232.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="435.0" y="65" font-size="12" fill="#333" font-weight="600">4</text><text x="0" y="90" font-size="12" fill="#333">04 scharfenberg</text><rect x="196" y="76" width="174.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="377.0" y="89" font-size="12" fill="#333" font-weight="600">3</text><text x="0" y="114" font-size="12" fill="#333">26 marcal</text><rect x="196" y="100" width="174.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="377.0" y="113" font-size="12" fill="#333" font-weight="600">3</text><text x="0" y="138" font-size="12" fill="#333">45 martins</text><rect x="196" y="124" width="174.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="377.0" y="137" font-size="12" fill="#333" font-weight="600">3</text><text x="0" y="162" font-size="12" fill="#333">17 tarverdi</text><rect x="196" y="148" width="116.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="319.0" y="161" font-size="12" fill="#333" font-weight="600">2</text><text x="0" y="186" font-size="12" fill="#333">34 ficha</text><rect x="196" y="172" width="116.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="319.0" y="185" font-size="12" fill="#333" font-weight="600">2</text><text x="0" y="210" font-size="12" fill="#333">41 contecc</text><rect x="196" y="196" width="116.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="319.0" y="209" font-size="12" fill="#333" font-weight="600">2</text><text x="0" y="234" font-size="12" fill="#333">53 moreira</text><rect x="196" y="220" width="116.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="319.0" y="233" font-size="12" fill="#333" font-weight="600">2</text><text x="0" y="258" font-size="12" fill="#333">05 rmat</text><rect x="196" y="244" width="58.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="261.0" y="257" font-size="12" fill="#333" font-weight="600">1</text><text x="0" y="282" font-size="12" fill="#333">07 godoy</text><rect x="196" y="268" width="58.0" height="16" rx="3" fill="#5b4b8a" opacity="0.85"/><text x="261.0" y="281" font-size="12" fill="#333" font-weight="600">1</text></svg></div>
+  <div class="card" style="margin-top:14px"><h3>Veredito das 42 fichas estruturais</h3>
+    <svg viewBox="0 0 560 82" role="img"><text x="0" y="18" font-size="12" fill="#333">FIEL COM RESSALVA</text><rect x="196" y="4" width="290.0" height="16" rx="3" fill="#6b6459" opacity="0.85"/><text x="493.0" y="17" font-size="12" fill="#333" font-weight="600">12</text><text x="0" y="42" font-size="12" fill="#333">DIVERGE</text><rect x="196" y="28" width="241.7" height="16" rx="3" fill="#6b6459" opacity="0.85"/><text x="444.7" y="41" font-size="12" fill="#333" font-weight="600">10</text><text x="0" y="66" font-size="12" fill="#333">FIEL</text><rect x="196" y="52" width="24.2" height="16" rx="3" fill="#6b6459" opacity="0.85"/><text x="227.2" y="65" font-size="12" fill="#333" font-weight="600">1</text></svg></div>
+</section>
+
+<section>
+  <h2>Estado dos achados, medido no registro</h2>
+  <div class="card">
+    <p>Cada achado carrega um desfecho <b>no próprio registro de curadoria</b> — não num arquivo à parte.
+    Isso foi reconciliado em 2026-12-01: até então o registro deixava <span class="mono">acao: null</span>
+    em 45 achados que o arquivo de desfechos marcava como corrigidos, e a peça mostrava dois estados
+    para o mesmo objeto.</p>
+    <svg viewBox="0 0 560 82" role="img"><text x="0" y="18" font-size="12" fill="#333">ressalva registrada, não corrigida</text><rect x="196" y="4" width="290.0" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="493.0" y="17" font-size="12" fill="#333" font-weight="600">22</text><text x="0" y="42" font-size="12" fill="#333">corrigido no texto</text><rect x="196" y="28" width="224.1" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="427.1" y="41" font-size="12" fill="#333" font-weight="600">17</text><text x="0" y="66" font-size="12" fill="#333">falso positivo do instrumento</text><rect x="196" y="52" width="39.5" height="16" rx="3" fill="#1f5b3d" opacity="0.85"/><text x="242.5" y="65" font-size="12" fill="#333" font-weight="600">3</text></svg>
+    <p class="vazio">Soma: 42 achados nas 23 fichas do núcleo.</p>
+    <div class="note"><b>Ressalva não é pendência.</b> Ressalva registrada é achado conhecido que a curadoria
+    decidiu não corrigir, com o motivo no registro; pendência seria defeito apontado e sem decisão. Nesta
+    versão o núcleo tem <b>0 pendentes</b> e <b>0 sem desfecho declarado</b>.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Como ler cada unidade</h2>
+  <div class="card">
+    <dl class="kv">
+      <dt>selo</dt><dd><b>CORRIGIDO</b> a ficha passou a dizer o que a fonte diz · <b>PENDENTE</b> apontado e não corrigido ·
+      <b>FALSO POSITIVO</b> o instrumento errou, a ficha estava certa · <b>CONFIRMADO</b> o defeito é da fonte, não da ficha</dd>
+      <dt>identificador</dt><dd>ficha + número da unidade, para citar em auditoria (ex.: <span class="mono">13-U01</span>)</dd>
+      <dt>página</dt><dd>fólio impresso da obra. Quando fólio e página do PDF divergem, o literal foi confrontado com a página do PDF antes de concluir</dd>
+      <dt>tipo</dt><dd>o que o defeito é: sujeito trocado, valor, página, omissão, inversão, cobertura, elo, negativa indevida, ausente na fonte</dd>
+      <dt>no original</dt><dd>o trecho literal da fonte, não parafraseado</dd>
+      <dt>a ficha afirmava</dt><dd>o texto que a ficha trazia antes da correção</dd>
+      <dt>desfecho</dt><dd>o que foi feito, com o commit quando houve correção</dd>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <h2>Estado da arte — versão 2, escrita sobre as 24 fichas do núcleo</h2>
+  <div class="note"><b>Versão 3, sobre as 23.</b> Reescrito depois de isolar o núcleo estrutural e de retirar a patente do microrreator, que a própria peça chamava de não estrutural. A versão de 42 fichas está retirada e arquivada; o eixo do território dela não é reaproveitado aqui porque é ecologia e cadeia, não estrutura.</div><section class="eixo"><h2>Estado da arte — bambu estrutural</h2>
+<p><strong>Frente:</strong> núcleo estrutural — 24 fichas, 2.532 páginas de original. <strong>Versão:</strong> 2, refeita depois de isolar o escopo. A versão 1 (42 fichas) está retirada e arquivada. <strong>Base:</strong> fichas auditadas contra o original nas rodadas R1–R3B, e reconferidas por script nesta versão. <strong>Estado:</strong> em revisão documental. Não homologado.</p>
+<h3>O que mudou da versão 1 para esta</h3>
+<p>A versão 1 foi escrita sobre 42 fichas e misturava outros corpos de pesquisa com estrutura: ecologia de floresta, fitorremediação, cultivo in vitro, entomologia, combustão em fogão e análise de ciclo de vida. O critério estava errado — classificava pelo <strong>material citado</strong> (&quot;fala de bambu, entra&quot;) em vez do <strong>objeto medido</strong>.</p>
+<p>O critério desta versão é o objeto: <strong>a obra tem de medir ou dimensionar o bambu como elemento construtivo</strong> — colmo, painel, compósito, ligação, norma, sistema, patologia de obra.</p>
+<p>Consequência medida, e é o número que corrige o que eu havia dito antes:</p>
+<ul><li>no eixo do material, <strong>3 de 50 âncoras</strong> da versão 1 vinham de fora do núcleo — não 43; o eixo estava substancialmente correto e foi mantido, com as três linhas de fora removidas;</li><li>no eixo do território, <strong>68 de 68</strong> — o eixo inteiro era ecologia e cadeia, e foi retirado, não reaproveitado aqui;</li><li>no eixo de sistemas, <strong>1 de 65</strong>, removida.</li></ul>
+<p>O total: <strong>72 de 183 âncoras (39%)</strong> da versão 1 estavam fora do núcleo, concentradas no eixo do território.</p>
+<h3>O que este documento sustenta</h3>
+<p>Duas seções, cada afirmação com ficha e página:</p>
+<ol><li><strong>O material estrutural</strong> — espécies, propriedades mecânicas, painéis, compósitos, densificação.</li><li><strong>Sistemas, ligações, normas e desempenho</strong> — tipologias em obra, conexões, valores normativos, comportamento sísmico, patologias, fabricação.</li></ol>
+<h3>A tese que organiza as duas seções</h3>
+<p>O corpus não descreve um material com uma resistência. Descreve um material cujo número <strong>depende de três escolhas anteriores à conta</strong>: a espécie, o teor de umidade e a norma adotada.</p>
+<p>A mesma <em>Guadua angustifolia</em>, no mesmo 12% de umidade, é dimensionada com <strong>15 MPa</strong> de flexão na Colômbia e no Equador e <strong>5 MPa</strong> no Peru — fator 3 (<code>marcal-2018-normas-internacionais-bambu</code>, p. 122).</p>
+<p>E a orientação da lâmina decide o painel mais que a espécie: girar de paralelo para perpendicular leva o módulo de 25.032 MPa a 2.237 MPa (<code>tarverdi-2024-paineis-bambu-achatado-colado</code>, p. 88).</p>
+<p>Um número de bambu sem essas três informações não é comparável — e boa parte do corpus não as informa.</p>
+<h3>O que continua fora do alcance, e não é falha desta versão</h3>
+<ul><li><strong>Durabilidade em serviço.</strong> Há ensaio acelerado e há patologia retrospectiva de uma obra; não há série de exposição longa com manutenção registrada.</li><li><strong>Produtividade de colmo por hectare.</strong> Nenhuma obra do núcleo mede. Área de floresta é outro corpo de pesquisa, e foi retirada junto com o eixo do território.</li><li><strong>Custo e escala industrial.</strong> Há descrição de barreiras, não curva de custo.</li><li><strong>Transferência entre espécies.</strong> Quase toda medição mecânica é de uma espécie por estudo, com dois colmos por espécie no caso mais citável.</li></ul></section><section class="eixo"><h2>O material estrutural</h2>
+<h4>O que está estabelecido</h4>
+<p><strong>Siglas.</strong> MOR (<em>modulus of rupture</em>) é a tensão de ruptura na flexão (MPa); MOE (<em>modulus of elasticity</em>) é a rigidez (GPa); LOP é a tensão no fim do trecho reto da curva <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 61-62). Os ensaios são flexão em três pontos, em corpos de prova pequenos, sob norma de madeira ou painel (ASTM D143, D790, D1037, D7264), não de colmo inteiro (s/p.).</p>
+<p><strong>Espécies.</strong> O núcleo é <em>Dendrocalamus asper</em>, com <em>D. giganteus</em> e <em>Bambusa</em> de apoio. Scharfenberg ensaia três espécies de Uberaba, dois colmos por espécie e dez repetições por célula; a <em>P. aurea</em> alcança 367,13 ± 49,25 MPa de tensão última (com nó, face interna) e módulo de até 22,82 GPa <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 7). No painel laminado de Rusch, a <em>D. asper</em> registra MOR de 146,8 MPa e a <em>P. aurea</em> o maior módulo, 19.603 MPa; densidade de painel de 0,75 a 0,79 g/cm³ <code>rusch-2019-paineis-bambu-laminado</code> (s/p.). Reghin, com Bambu Laminado Colado (BLaC — lâminas coladas sob pressão) de <em>D. giganteus</em> e PU de mamona, mede 0,79 g/cm³ e 74,67 MPa em compressão <code>reghin-2018-bambu-laminado-colado</code> (s/p.).</p>
+<p><strong>Colmo e peça.</strong> Em ripas de <em>D. giganteus</em> a 12% de umidade, sob NBR 7190, Pereira mede compressão paralela de 70,3 MPa sem nó e 63,4 MPa com nó, flexão de 167,0 e 112,1, tração de 245,4 e 111,9 MPa; o BLaC da mesma tese cai para 65,5, 98,9 e 143,7 MPa — a colagem regulariza a peça e, aqui, custa resistência <code>pereira-2012-projeto-bambu</code> (p. 104).</p>
+<p><strong>Nó e face.</strong> Scharfenberg isola face e nó: no estático, o nó aumentou as três propriedades, e posicionar a face externa na zona tracionada também <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 13). Pereira mede o inverso: em ripas, todos os valores com nó ficaram abaixo dos sem nó <code>pereira-2012-projeto-bambu</code> (p. 104). Não se contradizem: um ensaia lâmina com nó na seção, o outro ripa.</p>
+<p><strong>Densificação: ganho e preço.</strong> Sá prensa <em>D. asper</em> de 3 a 5 anos a 140 °C e 5 MPa por 15 min: a densidade sobe de 0,79 para 0,92 g/cm³ (sem casca) e 0,99 g/cm³ (com casca); o MOR vai de 170,10 para 241,30 e 311,80 MPa, com módulo de 23,11 a 31,44 GPa <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 59). O aproveitamento sobe de 28% a 46% <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 66-67). O custo é dimensional: em quatro semanas, o inchamento radial chega a ~45% sem casca, 17,5% com ela, 9% no laminado <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 48-49); um ciclo úmido-seco estabiliza o laminado, quatro os densificados <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 66-67).</p>
+<p><strong>Densificação com pré-tratamento.</strong> Godoy deslignifica com NaOH 2,5 mol/L e Na₂SO₃ 0,4 mol/L a 25 °C ou 100 °C, seca em estufa ou ambiente e prensa a 160 °C até 50% de redução de espessura <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 57). A tensão de compressão cai de 17 MPa para 7 a 13,4 MPa, e o grupo fervido e seco ao ambiente exige só 40% da tensão do não tratado <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 74-75). O produto piora: MOR de 266,7 cai para 144,6 a 190,9 MPa (−29% a −46%), LOP de 174,2 para 90,9 a 118,7 MPa, MOE de 19,2 para 12,9 a 15,8 GPa <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 73-74). O menor inchamento em 24 h (19,05% contra 40,79%) é do grupo menos denso <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 70-71). Ele conclui que aquela concentração, em sistema aberto e a 50%, não basta <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 89).</p>
+<p><strong>Painéis.</strong> Tarverdi cola bambu achatado-densificado de <em>D. asper</em> com PU de rícino a 170 °C e 200 bar, obtendo 1,102 a 1,255 g/cm³ <code>tarverdi-2024-paineis-bambu-achatado-colado</code> (p. 83). Lâminas paralelas com faces internas coladas (P IN-IN) chegam a MOR de 239,24 MPa e MOE de 25.032 MPa, com absorção de 4,47% em 24 h; externa-externa fica em 225,62 e 17.705; a perpendicular despenca para 107,31 a 131,97 MPa e 2,2 a 3,4 GPa <code>tarverdi-2024-paineis-bambu-achatado-colado</code> (p. 88). Orientação de lâmina é projeto.</p>
+<p><strong>Compósitos.</strong> Partículas finas (&lt; 1,18 mm) substituem 5% a 13% do volume de bio-agregados miúdos num bioconcreto com 55% de cimentos suplementares; a compressão aos 28 dias vai de 9,04 a 10,42 MPa, com módulo de 3,20 GPa em 10% <code>rmat-2024-bioconcreto-particulas-bambu</code> (p. 10). Aos 90 dias, a referência chega a 10,14 MPa e o traço de 13% cai a 9,79 MPa <code>rmat-2024-bioconcreto-particulas-bambu</code> (p. 10-11). A cinza de <em>B. vulgaris</em> a 600 °C supera o índice de desempenho da NBR 12653 e rende 10 a 15% de ganho na compressão de argamassas com 10% de cinza <code>mendonca-2018-substituicao-cimento-cinzas-bambu</code> (p. vi-vii). Santos mistura fibras de <em>B. vulgaris</em> a poliéster com lama vermelha, cobre e caulim: tração de 41,07 MPa, flexão de 150,94 MPa e impacto Charpy de 38,56 kJ/m² <code>santos-2020-composito-bambu-residuos-industriais</code> (p. 7-8).</p>
+<h4>O que é frágil ou contestado</h4>
+<p><strong>Origem das espécies.</strong> O artigo mais citável declara duas vezes que <em>B. tuldoides</em>, <em>D. asper</em> e <em>P. aurea</em> são nativas do Brasil <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 2). São asiáticas; o artigo não emprega uma vez “asiático” <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 2). Valem como medição, não como evidência sobre nativo.</p>
+<p><strong>Nó: estático e impacto divergem.</strong> A tabela de impacto traz <em>D. asper</em> com 0,150 J/mm², o maior valor, mas a conclusão atribui a melhor condição à <em>P. aurea</em> <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 12). A fonte atribui a inversão ao tamanho desigual dos corpos de prova e registra que o nó, que melhora o estático, <strong>reduz</strong> a energia absorvida no impacto <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 13). Nenhum valor vale sem carregamento declarado.</p>
+<p><strong>Percentuais de Sá divergem.</strong> O resumo traz +47% de MOR e +124% de MOE <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 8); a conclusão, +44,80% e +26,20% (p. 67); o corpo do texto, 41,9% e 81,3% (p. 60, na mesma ficha). Pelas tabelas (p. 59), o ganho real com casca é +83,3% de MOR e +36,0% de MOE <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 59). Divergência interna não harmonizada.</p>
+<p><strong>Ganho de densidade.</strong> O MOR por unidade de densidade sobe de 215 a 315 MPa·cm³/g do laminado ao densificado com casca <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 46). Godoy normaliza, e a diferença entre tratado e não tratado encolhe <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 74). Sem o caminho, “MOR de 312 MPa” não fecha.</p>
+<p><strong>Módulos suspeitos.</strong> Tarverdi reporta MOE de 25.032 MPa no paralelo e 2.237 MPa no perpendicular, sem discutir a razão de dez vezes <code>tarverdi-2024-paineis-bambu-achatado-colado</code> (p. 88); o cisalhamento do mesmo grupo aparece como 7,15 MPa na tabela e 7.015 MPa no texto <code>tarverdi-2024-paineis-bambu-achatado-colado</code> (p. 93). Pereira declara o módulo de compressão subestimado por falta de extensômetro <code>pereira-2012-projeto-bambu</code> (p. 146).</p>
+<p><strong>“Estrutural” no título não é ensaio.</strong> Santos mede corpos de prova, não componente <code>santos-2020-composito-bambu-residuos-industriais</code> (p. 166), e o pico de tração da fibra de 30 mm ocorre com 1% (33,11 MPa), caindo a 19,58 MPa com 3% <code>santos-2020-composito-bambu-residuos-industriais</code> (p. 97).</p>
+<p><strong>Norma colombiana contra ensaio.</strong> Com dez colmos de <em>Guadua angustifolia</em>, tração paralela entre 11% e 20% de umidade não variou de forma relevante <code>ficha-efecto-humedad-guadua-gutierrez-2014</code> (p. 249) — o oposto da queda de até 20% prevista pela NSR-10 na mesma faixa <code>ficha-efecto-humedad-guadua-gutierrez-2014</code> (p. 249). Único caso do núcleo em que a medição contraria norma.</p>
+<p><strong>Nativas: agenda.</strong> Coreia conclui que <em>Guadua weberbaueri</em> e outras <em>Guadua</em> do Acre têm propriedades compatíveis com as consagradas <code>contecc-2025-especies-nativas-amazonia-construcao</code> (p. 3), numa revisão sem dados experimentais próprios, que não traz os valores numéricos <code>contecc-2025-especies-nativas-amazonia-construcao</code> (p. 2).</p>
+<p><strong>Sem medição.</strong> Reghin não mediu MOR nem MOE: faltaram taliscas <code>reghin-2018-bambu-laminado-colado</code> (s/p.); Mendonça mede argamassa, não concreto <code>mendonca-2018-substituicao-cimento-cinzas-bambu</code> (p. vi-vii). “Todos medem MOR” é falso.</p>
+<h4>O que este eixo não permite concluir</h4>
+<ul><li><strong>Ranquear espécies: inviável.</strong> Scharfenberg usa dois colmos por espécie — limitação que ele registra <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 7); Sá, Godoy, Tarverdi e Pereira ensaiam uma espécie cada.</li><li><strong>Valor de projeto: sem dado.</strong> Nenhuma fornece coeficiente de segurança; Gutiérrez-González o declara <code>ficha-efecto-humedad-guadua-gutierrez-2014</code> (p. 249).</li><li><strong>Comparação exige condicionamento.</strong> Scharfenberg condiciona a 40% de umidade relativa, não aos 12% normais <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 7).</li><li><strong>Durabilidade e fogo: sem dado.</strong> Nenhuma mede apodrecimento, intempérie ou fogo <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 90).</li><li><strong>Custo e escala: sem dado.</strong> Sá mede aproveitamento de bancada, não preço <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 66-67); Godoy não mediu efluente, reagente, custo <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 89).</li><li><strong>Compósito não é laminado.</strong> O bioconcreto entrega 10,42 MPa, um décimo de um laminado; os autores condicionam o uso à carga requerida <code>rmat-2024-bioconcreto-particulas-bambu</code> (p. 13).</li><li><strong>Densificação: conta aberta.</strong> Os dois trabalhos de <em>D. asper</em> densificado divergem sobre o custo-benefício <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 66-67).</li></ul>
+<h4>Lacunas de medição</h4>
+<ul><li><strong>Tração de painel.</strong> O eixo mede quase só flexão; tração paralela aparece em ripas e compósitos, nunca em painel densificado <code>pereira-2012-projeto-bambu</code> (p. 104).</li><li><strong>Aderência.</strong> Tarverdi mede cisalhamento em painel, com divergência interna declarada <code>tarverdi-2024-paineis-bambu-achatado-colado</code> (p. 93); Reghin mede 7,81 MPa numa só fórmula de adesivo <code>reghin-2018-bambu-laminado-colado</code> (s/p.). Falta série estatística.</li><li><strong>Umidade em painel.</strong> Sá cicla lâminas <code>sa-2022-densificacao-dendrocalamus-asper</code> (p. 66-67); Tarverdi leva absorção a 600 h em painel <code>tarverdi-2024-paineis-bambu-achatado-colado</code> (p. 84-86). Falta painel ciclado, medido depois.</li><li><strong>Idade.</strong> Scharfenberg não determinou a idade dos colmos <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 7); Godoy usa três anos <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 52-53). A comparação entre trabalhos herda isso.</li><li><strong>Escala.</strong> Valores de seções pequenas: comparar com ISO 22157 exige correção <code>scharfenberg-2024-flexao-tres-especies-brasil</code> (p. 7).</li><li><strong>Nativa caracterizada.</strong> Nenhuma mede espécie reconhecidamente nativa; a cobertura amazônica é revisão sem dados <code>contecc-2025-especies-nativas-amazonia-construcao</code> (p. 2).</li><li><strong>Normalização.</strong> Só Godoy normaliza; os demais reportam tensão bruta, sem separar processo de compactação <code>godoy-junior-2024-pretratamento-alcalino-densificacao</code> (p. 74).</li><li><strong>Cinza em concreto.</strong> Mendonça mede argamassa <code>mendonca-2018-substituicao-cimento-cinzas-bambu</code> (p. vi-vii); ninguém substitui cimento em concreto com agregado graúdo.</li></ul></section><section class="eixo"><h2>Sistemas, ligações e desempenho</h2>
+<h4>O que está estabelecido</h4>
+<p><strong>Quanto bambu portante foi medido em obra.</strong> O levantamento mais amplo do corpus é paulista: 16 obras, 2003-2023, das quais 6 em campo — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 28). Cinco espécies dominam, as do INBAR (rede internacional do bambu); a <em>Guadua angustifolia</em>, referência mundial, não aparece na amostra — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 30). Vão e altura aparecem em dois casos externos: o ginásio The ARC, em Bali (2021), com arcos de <em>D. asper</em> de 14 m e vão livre aproximado de 19 m — <code>santos-2024-poetica-narrativa-tectonica-bambu</code> (p. 110) —, e o Refúgio das Borboletas, em Cavalcante-GO — <code>santos-2024-poetica-narrativa-tectonica-bambu</code> (p. 146).</p>
+<p><strong>Ligações: o que a revisão de 2019 conclui.</strong> A revisão divide as conexões em duas famílias tradicionais, encaixe e amarração, e quatro grupos modernos: parafusadas, com chapas de aço, com preenchimento interno e outras, incluindo impressão 3D — <code>china-bamboo-connections-review-2019</code> (p. 713). O ganho mais citado compara três juntas com braçadeiras de aço às tradicionais boca de peixe e às parafusadas com argamassa: rigidez 29% e resistência 250% maiores — <code>china-bamboo-connections-review-2019</code> (p. 719). Reforço de CFRP (polímero reforçado com fibra de carbono) elevou o cisalhamento em 18,4% — <code>china-bamboo-connections-review-2019</code> (p. 724); braçadeiras de madeira elevaram a capacidade em 40% — <code>china-bamboo-connections-review-2019</code> (p. 725). O gargalo é econômico: com diâmetro irregular, a conexão metálica é feita sob medida e &quot;não pode ser industrializada em produção em massa&quot; — <code>china-bamboo-connections-review-2019</code> (p. 720). Os métodos existentes &quot;não são completamente satisfatórios&quot; em capacidade, rigidez, durabilidade e eficiência construtiva — <code>china-bamboo-connections-review-2019</code> (p. 726). Na prática paulista, a boca de peixe foi abandonada a partir de 2003, por incompatibilidade com as espécies, fissura e dificuldade de execução — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 122).</p>
+<p><strong>Normas: o que cada uma prescreve.</strong> A dissertação de 2018 sistematiza a genealogia do bambu-colmo: a indiana IS 15912 e as ISO 22156/22157 como formadoras, a colombiana NSR-10 (Reglamento Colombiano de Construcción Sismo Resistente, Título G, 2010) como marco regional, e a peruana NTE E.100 e a equatoriana NEC-SE-GUADÚA, adaptadas — <code>marcal-2018-normas-internacionais-bambu</code> (s/p.). No Brasil, a série ABNT NBR 16828:2020 (Parte 1, projeto; Parte 2, ensaio) é o marco — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 128); a NBR 17043:2023 padroniza varas de 3 ou 6 m, conicidade até 1% e encurvamento L/100 — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 76). A ISO 22156:2021 cria três classes de serviço por umidade de equilíbrio: abaixo de 12%, abaixo de 20% e entre 20% e 30% — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 101). A redundância estrutural — suportar a remoção de um elemento sem colapso —, ausente em 2004, entrou na ISO em 2021 e só em conceito na NBR 16828-1 — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 99).</p>
+<p><strong>Onde os valores divergem.</strong> Para a mesma <em>Guadua angustifolia</em>, a 12% de umidade, a NSR-10 e a equatoriana fixam 15 MPa de flexão, e a peruana 5 MPa (um terço) — <code>marcal-2018-normas-internacionais-bambu</code> (p. 122). Em compressão paralela, Colômbia e Equador dão 14 MPa e o Peru 13 MPa — <code>marcal-2018-normas-internacionais-bambu</code> (p. 116). A compressão perpendicular de 1,4 MPa vale só para entrenós preenchidos com argamassa de cimento — <code>marcal-2018-normas-internacionais-bambu</code> (p. 116). Para ligação alternativa, a norma equatoriana exige estudo científico com pelo menos 30 ensaios — <code>marcal-2018-normas-internacionais-bambu</code> (p. 131).</p>
+<p><strong>Comportamento sísmico: medido e calculado.</strong> O único ensaio dinâmico do corpus é peruano, em escala 1:20 (mesa Shake Table II), com dois modelos excitados pelo sismo de Kobe — um de pavimento único, só de colmo, e um misto, de três pavimentos, com coluna central de concreto e contraventamento de bambu — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.). O sensor foi um smartphone calibrado contra a mesa — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.). O deslocamento relativo de 0,115 cm no modelo vira 2,3 cm em escala real, e daí 2,3/300 = 7,6/1000 de deriva — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.): admissível pela norma peruana de bambu e madeira (10/1000) e não pela de concreto armado (7/1000). O autor declara que o trabalho não basta para atestar estruturas acima de dois pavimentos — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.).</p>
+<p><strong>Patologias em obra real.</strong> O Quiosque do Coco, no Parque do Tucumã, em Rio Branco-AC, cobertura em <em>Guadua</em> sp. com cerca de 11 anos, tratada com InKabor a 5%, sem manutenção programada: 100% das 55 peças afetadas, 55% com mais de uma patologia, fissuras em 100% das peças (98% longas, ultrapassando o nó) — <code>contecc-2025-patologias-quiosque-coco-rio-branco</code> (p. 4). O mesmo padrão aparece em São Paulo: fissuras nas varas em todos os seis casos, antes ou depois da entrega — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 119).</p>
+<p><strong>Fabricação digital e protensão.</strong> A tese de 2021 simulou três seções de laminado numa malha reticulada: 445, 892 e 1.355 kg, com deslocamentos de 13,94, 3,76 e 1,71 cm — <code>ruggiero-2021-estruturas-reticuladas-bambu-laminado</code> (p. 239). A patente UFMG PI 1106035-2 B1 (depósito 2011, concessão 2022) protege um colmo protendido por cabos externos: 6 m, espaçadores a cada 2 m, deslocamento lateral de 122 mm sob 10,73 kN — <code>moreira-silva-2022-bambu-protendido</code> (s/p.). A patente PUC-Rio BR 102019003286-3 B1 usa os canais do colmo como microrreator químico, não estrutural — <code>pandoli-ghavami-sa-2023-microrreator-bambu</code> (p. 1).</p>
+<p><strong>Industrialização do laminado.</strong> Sete etapas, da espécie à colagem — <code>martins-2021-industrializacao-bambu-laminado</code> (p. 47) —, com 30% do colmo em ripas — <code>martins-2021-industrializacao-bambu-laminado</code> (p. 101). No mundo, 20 empresas de bambu engenheirado, 13 na China — <code>alves-2025-bambu-engenheirado-clb</code> (p. 170); o CLB (cross-laminated bamboo) tem 3 a 8 camadas — <code>alves-2025-bambu-engenheirado-clb</code> (p. 381) — e supera o CLT (madeira laminada cruzada) em flexão e compressão — <code>alves-2025-bambu-engenheirado-clb</code> (p. 378).</p>
+<h4>O que é frágil ou contestado</h4>
+<ul><li><strong>O vão de 19 m é desenhado, não medido.</strong> As 16 obras paulistas não tiveram ensaio mecânico nem análise estrutural detalhada, e a autora recomenda ambos como pesquisa futura — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 124).</li><li><strong>O corpus documenta projeto, não comportamento.</strong> A análise de The ARC e Ananda House é qualitativa — <code>santos-2024-poetica-narrativa-tectonica-bambu</code> (p. 30).</li><li><strong>A deriva de 7,6/1000 é cálculo sobre um deslocamento medido.</strong> O topo é medido pelo acelerômetro do celular; a conversão e a divisão pela altura de entrepiso são do autor, e o modelo admite material que &quot;é bambu, mas não é bambu estrutural&quot;, sem geometria oca — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.).</li><li><strong>A revisão de conexões não declara método.</strong> Não informa bases nem critérios de busca; os ganhos são de terceiros — <code>china-bamboo-connections-review-2019</code> (p. 713).</li><li><strong>As duas amostras não se conversam.</strong> Em 2019, a junta impressa em 3D é a fronteira — <code>china-bamboo-connections-review-2019</code> (p. 726); o levantamento paulista excluiu o desenho algorítmico — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 19).</li><li><strong>A fonte sísmica diverge de si mesma.</strong> Cita ondas de 1,5 cm/2 Hz na calibração, depois 2 cm em 1, 2 e 3 Hz, e a conclusão fala em &quot;4 Hz&quot;, que o ensaio não registra — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.). A carga gravitacional aparece como 1.000 kg/m² na coluna e 800 kg/m² no ensaio — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.).</li><li><strong>A patente de protensão não é série experimental:</strong> uma peça, sem espécie — <code>moreira-silva-2022-bambu-protendido</code> (s/p.).</li><li><strong>A superioridade do CLB sobre o CLT vem da literatura</strong>, não de ensaio próprio — <code>alves-2025-bambu-engenheirado-clb</code> (p. 378).</li><li><strong>O caso goiano de 63 m² em <em>D. asper</em> foi construído fora de norma</strong> — colunas enterradas, óleo queimado —, com vida útil de 10 anos — <code>marcal-2018-normas-internacionais-bambu</code> (p. 134). É protótipo, não levantamento.</li></ul>
+<h4>O que este eixo não permite concluir</h4>
+<ul><li><strong>Que o Brasil tenha projeto verificado em escala real.</strong> Nenhuma obra brasileira do corpus tem cálculo ou ensaio de ligação publicado.</li><li><strong>Que a norma brasileira cubra o produto.</strong> A NBR 16828 é de 2020 e de colmo; a NBR 17043 é de 2023, posterior às obras — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 79).</li><li><strong>Que o laminado colado tenha norma.</strong> O projeto recorre à NBR 7190, de madeira; não há norma de BaLC (laminado colado de bambu) — <code>martins-2021-industrializacao-bambu-laminado</code> (p. 56).</li><li><strong>Que os valores estrangeiros valham aqui.</strong> Eles vêm de outra cadeia e outro território — <code>marcal-2018-normas-internacionais-bambu</code> (p. 116).</li><li><strong>Que se projete a partir de simulação.</strong> A malha foi verificada em software, sem protótipo nem ligações, e sem vento nem minoração — <code>ruggiero-2021-estruturas-reticuladas-bambu-laminado</code> (p. 239).</li><li><strong>Que a patologia do quiosque seja do material.</strong> A inspeção foi visual e tátil — <code>contecc-2025-patologias-quiosque-coco-rio-branco</code> (p. 3).</li></ul>
+<h4>Lacunas normativas e de ensaio</h4>
+<ul><li><strong>Não há ensaio de ligação com protocolo comum.</strong> Cada estudo usa sua geometria e carga; faltam ensaios como os da madeira — <code>china-bamboo-connections-review-2019</code> (p. 714).</li><li><strong>A inspeção não tem norma.</strong> O diagnóstico usou a NBR 5674, de manutenção, por falta de norma de bambu — <code>contecc-2025-patologias-quiosque-coco-rio-branco</code> (p. 4).</li><li><strong>A durabilidade dos engenheirados é lacuna declarada</strong>: faltam padronização e dados em condições extremas — <code>alves-2025-bambu-engenheirado-clb</code> (p. 369).</li><li><strong>O ensaio sísmico parou em 1:20</strong>, num arranjo; falta corpo inteiro e ensaio de ligação — <code>ficha-desempenho-sismico-bambu-concreto-puma-2014</code> (s/p.).</li><li><strong>A classificação de varas é manual.</strong> Todos os casos paulistas classificaram antes de executar — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 122).</li><li><strong>A redundância é regra nova, pouco praticada</strong>: entre as obras paulistas, só o Centro de Cultura Max Feffer a adotou explicitamente — <code>bussinger-2024-bambu-sistemas-estruturais</code> (p. 124).</li><li><strong>A industrialização trava na matéria-prima</strong>: sem plantações comerciais, com adesivo importado e política nacional não regulamentada, o laminado fica em potencial — <code>martins-2021-industrializacao-bambu-laminado</code> (p. 101).</li></ul>
+<blockquote><strong>Nota de ancoragem.</strong> A revisão de conexões foi conferida no original para esta seção: pp. 719, 720, 724, 725, 726 e 727 do periódico. A ficha não trazia esses locais; as demais âncoras <code>s/p.</code> são de fichas sem paginação interna.</blockquote></section><p class="nota-ancora"><b>Convenção de âncora.</b> Cada afirmação traz a ficha e a página. Quando a ficha não imprimia localizador, a página foi conferida por extração do PDF e está declarada na ficha correspondente — nenhuma página foi inventada.</p>
+</section>
+
+<section>
+  <h2>As 23 fichas e suas unidades</h2>
+  <nav class="anchors"><a href="#f04"><span class="mono">04</span> scharfenberg-2024-flexao-tres-especies-brasil · 3</a><a href="#f05"><span class="mono">05</span> rmat-2024-bioconcreto-particulas-bambu · 1</a><a href="#f07"><span class="mono">07</span> godoy-junior-2024-pretratamento-alcalino-densificacao · 1</a><a href="#f08"><span class="mono">08</span> sa-2022-densificacao-dendrocalamus-asper · 1</a><a href="#f12"><span class="mono">12</span> santos-2020-composito-bambu-residuos-industriais · 1</a><a href="#f17"><span class="mono">17</span> tarverdi-2024-paineis-bambu-achatado-colado · 2</a><a href="#f21"><span class="mono">21</span> santos-2024-poetica-narrativa-tectonica-bambu</a><a href="#f26"><span class="mono">26</span> marcal-2018-normas-internacionais-bambu · 3</a><a href="#f28"><span class="mono">28</span> rusch-2019-paineis-bambu-laminado · 1</a><a href="#f29"><span class="mono">29</span> alves-2025-bambu-engenheirado-clb · 1</a><a href="#f30"><span class="mono">30</span> china-bamboo-connections-review-2019 · 1</a><a href="#f32"><span class="mono">32</span> ruggiero-2021-estruturas-reticuladas-bambu-laminado · 1</a><a href="#f34"><span class="mono">34</span> ficha-efecto-humedad-guadua-gutierrez-2014 · 2</a><a href="#f36"><span class="mono">36</span> cordero-1990-casa-paineis-bambu-argamassa · 4</a><a href="#f38"><span class="mono">38</span> bussinger-2024-bambu-sistemas-estruturais · 1</a><a href="#f39"><span class="mono">39</span> reghin-2018-bambu-laminado-colado · 1</a><a href="#f41"><span class="mono">41</span> contecc-2025-patologias-quiosque-coco-rio-branco · 2</a><a href="#f43"><span class="mono">43</span> ficha-desempenho-sismico-bambu-concreto-puma-2014 · 1</a><a href="#f44"><span class="mono">44</span> mendonca-2018-substituicao-cimento-cinzas-bambu · 4</a><a href="#f45"><span class="mono">45</span> martins-2021-industrializacao-bambu-laminado · 3</a><a href="#f46"><span class="mono">46</span> contecc-2025-especies-nativas-amazonia-construcao · 1</a><a href="#f47"><span class="mono">47</span> pereira-2012-projeto-bambu · 5</a><a href="#f53"><span class="mono">53</span> moreira-silva-2022-bambu-protendido · 2</a></nav>
+  
+<article class="ficha" id="f04">
+  <div class="cab">
+    <div class="linha1"><span class="fid">04</span>
+      <h3>The Flexural Strength of Three Bamboo Species from Brazil: A Comparative Study of Internal and External Lamina Surfaces Using Static and Dynamic Bending Properties</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">scharfenberg-2024-flexao-tres-especies-brasil · 2024
+      · fonte: 15 p · 6.642 palavras · ficha: 2.144 palavras · 9 citações de página
+      · 3 achado(s)  1 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">04-U01</span><span class="sep">·</span>
+    <span>p. 13</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 13</span>
+    <q>In the impact test  P. aurea with the external surface in the tensile region and without the presence of knots was the best configuration in relation to the other eleven conditions.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>No impacto  <em>D. asper</em> foi superior  e a presença de nó <strong>reduziu</strong> a energia absorvida (comportamento oposto ao do ensaio estático).</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L114</dd>
+      
+      <dt>desfecho</dt><dd>corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">04-U02</span><span class="sep">·</span>
+    <span>p. 2</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 2</span>
+    <q>Native to Brazil  these species were selected due to local availability and construction applicability in structural parts for housing  as confirmed by Souza [26].</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>&quot;Native to Brazil  these species were selected due to local availability and construction applicability in structural pa[nel production]&quot;</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L132</dd>
+      
+      <dt>desfecho</dt><dd>corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">04-U03</span><span class="sep">·</span>
+    <span>p. 6</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 6</span>
+    <q>Twelve different experimental conditions were studied in static bending and impact tests  based on a combination of factors  namely species (B. tuldoides  D. aspen  and P. aurea)  the presence of knots (knot and knotless)  and the position of the external surface in relation to the loading</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Doze configurações experimentais por espécie  quatro por tipo de ensaio.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L49</dd>
+      
+      <dt>desfecho</dt><dd>corrigido — a ficha agora registra que a fonte diverge de si mesma no impacto</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f05">
+  <div class="cab">
+    <div class="linha1"><span class="fid">05</span>
+      <h3>Análise das propriedades físico-mecânicas de bioconcretos de bambu produzidos com partículas finas em substituição parcial aos bio-agregados</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">rmat-2024-bioconcreto-particulas-bambu · 2024
+      · fonte: 17 p · 10.147 palavras · ficha: 2.667 palavras · 32 citações de página
+      · 1 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">05-U01</span><span class="sep">·</span>
+    <span>p. 1</span><span class="sep">·</span>
+    <span>Ausente na fonte</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 1</span>
+    <q>REVISTAMATĒRIA / ISSN 1517-7076 articles e20240364  2024 / V.29 N.4</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>DOI  ISSN e licença CC BY conferidos no próprio PDF.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L130</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f07">
+  <div class="cab">
+    <div class="linha1"><span class="fid">07</span>
+      <h3>Effects of alkali pretreatment and drying methods on densification process of bamboo</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">godoy-junior-2024-pretratamento-alcalino-densificacao · 2024
+      · fonte: 106 p · 25.686 palavras · ficha: 5.326 palavras · 105 citações de página
+      · 1 achado(s)  1 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">07-U01</span><span class="sep">·</span>
+    <span>p. 60</span><span class="sep">·</span>
+    <span>Inversão</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 60</span>
+    <q>&#x27;average compression stresses of 17 MPa for the reference... and 6.95 MPa for the boiled alkali solution treated samples&#x27;</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>&#x27;Quantifica o benefício energético (até 60% de redução da tensão de compressão)&#x27;</p></dd>
+      
+      <dt>por que importa</dt><dd>a fonte mede tensão para 50% de densificação; energia não é medida — a inferência energética é do autor</dd>
+      <dt>desfecho</dt><dd>corrigido — ficha reescrita a partir da leitura integral (rodada 3B)</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f08">
+  <div class="cab">
+    <div class="linha1"><span class="fid">08</span>
+      <h3>Caracterização das propriedades tecnológicas dos elementos de bambu densificado</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">sa-2022-densificacao-dendrocalamus-asper · 2022
+      · fonte: 72 p · 15.489 palavras · ficha: 2.379 palavras · 43 citações de página
+      · 1 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">08-U01</span><span class="sep">·</span>
+    <span>p. 55</span><span class="sep">·</span>
+    <span>Tabela deslocada</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 55</span>
+    <q>Tabela 5.3. Valores de rugosidade média superficial (Ra) das superfícies delineadas dos corpos de prova dos elementos de bambu ND  DS e DC ... (DC) superfície mais interna antes 1 69 ... depois 6 96</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Após um ciclo úmido-seco  a rugosidade da superfície interna do DC saltou de 1 69 para 6 96 µm (perpendicular às fibras) — maior variação observada (Tabela 5.4  p.56).</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L118</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f12">
+  <div class="cab">
+    <div class="linha1"><span class="fid">12</span>
+      <h3>Caracterização de material compósito incorporado com fibras de bambu (Bambusa vulgaris) e resíduos sólidos industriais para utilização como componente estrutural para a construção </h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">santos-2020-composito-bambu-residuos-industriais · 2020
+      · fonte: 178 p · 38.845 palavras · ficha: 2.440 palavras · 44 citações de página
+      · 1 achado(s)  1 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">12-U01</span><span class="sep">·</span>
+    <span>p. 97</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 97</span>
+    <q>1 FB 33 11 (± 2 26) 5 91 1 09 2 FB 30 41 (± 4 23) 5 90 1 08 3 FB 19 58 (± 1 92)</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>melhores resultados com fibras de 33 05 MPa (3% de fibras de bambu tratadas  15 mm) e 33 11 MPa (3% de fibras de 30 mm sem tratamento)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L98</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 7e19691a</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f17">
+  <div class="cab">
+    <div class="linha1"><span class="fid">17</span>
+      <h3>Investigation of the effect of orientations and different side arrangements of Glued Flattened-Densified Bamboo Panels on Physical and Mechanical Properties</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">tarverdi-2024-paineis-bambu-achatado-colado · 2024
+      · fonte: 127 p · 29.525 palavras · ficha: 910 palavras · 16 citações de página
+      · 2 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">17-U01</span><span class="sep">·</span>
+    <span>p. 69</span><span class="sep">·</span>
+    <span>Página</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 69</span>
+    <q>Mature bamboo poles of the D. asper species  aged three years  were harvested from an experimental field situated in the state of São Paulo  Brazil (21°59&#x27;S 47°26&#x27;W).</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><div class="tab-wrap"><table>
+<tr><th><strong>Espécie</strong></th><th><em>Dendrocalamus asper</em>  colmos maduros de 3 anos (p. 70)</th></tr>
+</table></div></dd>
+      <dt>linha da ficha</dt><dd class="mono">L51</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">17-U02</span><span class="sep">·</span>
+    <span>p. 8</span><span class="sep">·</span>
+    <span>Página</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 8</span>
+    <q>the P IN-IN group  absorbed the least amount of water after 24 h and 600 h  with 4.47 % and 35 % respectively  while the P OUT-OUT group absorbed 14.21 % and 45.78 %</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p><strong>Absorção de água (24 h):</strong> 4 47% (P IN-IN) vs. 14 21% (P OUT-OUT); (600 h): 35% vs. 45 78% (p. 84–86);</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L86</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f21">
+  <div class="cab">
+    <div class="linha1"><span class="fid">21</span>
+      <h3>Poética da narrativa tectônica em projetos que utilizam o bambu como elemento estrutural do objeto edificado</h3>
+      <span class="badge" style="background:#1f7a4d">FIEL</span>
+    </div>
+    <div class="meta">santos-2024-poetica-narrativa-tectonica-bambu · 2024
+      · fonte: 180 p · 22.832 palavras · ficha: 2.499 palavras · 53 citações de página
+      · 0 achado(s)</div>
+  </div>
+  <div class="corpo"><p class="vazio">Nenhum achado de fidelidade registrado nesta ficha.</p></div>
+</article>
+<article class="ficha" id="f26">
+  <div class="cab">
+    <div class="linha1"><span class="fid">26</span>
+      <h3>Análise comparativa de normas técnicas internacionais para o emprego do bambu-colmo em estruturas prediais</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">marcal-2018-normas-internacionais-bambu · 2018
+      · fonte: 193 p · 50.214 palavras · ficha: 1.387 palavras · 16 citações de página
+      · 3 achado(s)  2 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#6b6459">FALSO POSITIVO</span>
+    <span class="uid">26-U01</span><span class="sep">·</span>
+    <span>p. 147</span><span class="sep">·</span>
+    <span>Página</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 147</span>
+    <q>São permitidos outros tipos de união  sempre e quando estes sejam verificados por um num estudo cientifico com pelo menos 30 ensaios  que permitam verificar se a capacidade de união proposta é equivalente ou superior as conexões normatizadas.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p><strong>verificação por estudo científico com pelo menos 30 ensaios</strong> (p. 131)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L76</dd>
+      
+      <dt>desfecho</dt><dd>falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#6b6459">FALSO POSITIVO</span>
+    <span class="uid">26-U02</span><span class="sep">·</span>
+    <span>p. 150</span><span class="sep">·</span>
+    <span>Página</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 150</span>
+    <q>Nesse capítulo é apresentado o processo de concepção e execução de uma estrutura de 63 m² em bambu desenvolvida pelo autor em 2011</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>estrutura de <strong>63 m²</strong> (p. 134)  com área entre pilares de <strong>8 × 6 m</strong> (p. 136)  de <em>Dendrocalamus asper</em> (p. 138) colhido em <strong>maio de 2010</strong> na região de Luziânia-GO (p. 139)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L78</dd>
+      
+      <dt>desfecho</dt><dd>falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#6b6459">FALSO POSITIVO</span>
+    <span class="uid">26-U03</span><span class="sep">·</span>
+    <span>p. 123</span><span class="sep">·</span>
+    <span>Página</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 123</span>
+    <q>Tabela 12 - Esforços admissíveis Fi (MPa)  CH=12%. Fonte: Norma Equatoriana (2017). ... *A resistência da compressão perpendicular está calculada para entrenós preenchidos de argamassa de cimento.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>é nota das Tabelas 4 e 12 da tese (pp. 116 e 122)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L106</dd>
+      
+      <dt>desfecho</dt><dd>falso-positivo-do-instrumento (fólio impresso ≠ página do PDF; a ficha estava certa)</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f28">
+  <div class="cab">
+    <div class="linha1"><span class="fid">28</span>
+      <h3>Physical-mechanical properties of laminated bamboo panels</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">rusch-2019-paineis-bambu-laminado · 2019
+      · fonte: 8 p · 4.929 palavras · ficha: 408 palavras · 0 citações de página
+      · 1 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">28-U01</span><span class="sep">·</span>
+    <span>p. 5</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 5</span>
+    <q>4 D. asper TMLB 0.77 ab 7.83 b 146.8 a 14 904 b 6.36 a 3 852 a</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Para <em>D. asper</em>  o artigo registra MOR de 146 8 MPa  cisalhamento de 6 36 MPa e dureza Janka de 3.852 N.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L53</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f29">
+  <div class="cab">
+    <div class="linha1"><span class="fid">29</span>
+      <h3>Bambu engenheirado estrutural  caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB)</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">alves-2025-bambu-engenheirado-clb · 2025
+      · fonte: 414 p · 135.739 palavras · ficha: 806 palavras · 14 citações de página
+      · 1 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">29-U01</span><span class="sep">·</span>
+    <span>p. 125</span><span class="sep">·</span>
+    <span>Página</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 125</span>
+    <q>A pesquisa conduzida a partir das strings apresentadas no Quadro 11 resultou em 1168 documentos identificados. ... reduzindo o total para 513 documentos disponíveis para análise.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>1.168 → 513 documentos analisados na RSL da indústria  p. 122 ... Conclusões e lacunas globais (p. 369–383)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L61</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f30">
+  <div class="cab">
+    <div class="linha1"><span class="fid">30</span>
+      <h3>china-bamboo-connections-review-2019</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">china-bamboo-connections-review-2019 · s/ ano
+      · fonte: 18 p · 7.862 palavras · ficha: 858 palavras · 2 citações de página
+      · 1 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">30-U01</span><span class="sep">·</span>
+    <span>p. 7</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 7</span>
+    <q>Compared with the traditional fish mouth joints [48] and mortar-injected bolted joints  the average stiffness and strength of these three joints are increased by at least 29% and 250%.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><div class="tab-wrap"><table>
+<tr><th>Aumento mínimo de rigidez em três juntas com componentes de aço  frente a juntas tradicionais</th><th>29%</th></tr>
+</table></div></dd>
+      <dt>linha da ficha</dt><dd class="mono">L72</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f32">
+  <div class="cab">
+    <div class="linha1"><span class="fid">32</span>
+      <h3>Estruturas reticuladas de bambu laminado: uma reflexão sobre o emprego da fabricação digital na arquitetura contemporânea</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">ruggiero-2021-estruturas-reticuladas-bambu-laminado · 2021
+      · fonte: 297 p · 46.735 palavras · ficha: 717 palavras · 3 citações de página
+      · 1 achado(s)  1 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">32-U01</span><span class="sep">·</span>
+    <span>p. 256</span><span class="sep">·</span>
+    <span>Negativa indevida</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 256</span>
+    <q>A definição paramétrica desenvolvida no plug-in Karamba 3D demonstrou que as propriedades mecânicas do bambu laminado permitem sua aplicação como fora proposto. Os resultados demonstram a viabilidade técnica  do ponto de vista do comportamento estrutural  das três opções de secções apresentadas.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p><strong>Não autoriza verificação estrutural</strong> de nenhuma estrutura reticulada descrita: é reflexão sobre sistemas  não cálculo nem ensaio.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L93</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 7e19691a</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f34">
+  <div class="cab">
+    <div class="linha1"><span class="fid">34</span>
+      <h3>Efecto del contenido de humedad en la resistencia a tensión paralela a la fibra del bambú Guadua angustifolia Kunth</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">ficha-efecto-humedad-guadua-gutierrez-2014 · 2014
+      · fonte: 7 p · 3.706 palavras · ficha: 3.231 palavras · 105 citações de página
+      · 2 achado(s)  2 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">34-U01</span><span class="sep">·</span>
+    <span>p. 246</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 246</span>
+    <q>métodos: &#x27;De cada región se seleccionaron 10 culmos&#x27; (30 no total); resumo (p.245) diz &#x27;10 culmos obtenidos de 3 regiones&#x27;</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>&#x27;Dez colmos provenientes de três regiões&#x27;</p></dd>
+      
+      <dt>por que importa</dt><dd>a fonte diverge de si mesma; a ficha escolhia uma versão sem declarar</dd>
+      <dt>desfecho</dt><dd>corrigido — ficha reescrita a partir da leitura integral (rodada 3B)</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">34-U02</span><span class="sep">·</span>
+    <span>p. 246</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 246</span>
+    <q>&#x27;los contenidos de humedad de las probetas estuvieron en un rango entre 5% y 35%&#x27; (etapa final)</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>&#x27;faixa observada aproximada de 12% a 70%&#x27;</p></dd>
+      
+      <dt>por que importa</dt><dd>atribui ao ensaio reportado o intervalo da etapa exploratória</dd>
+      <dt>desfecho</dt><dd>corrigido — ficha reescrita a partir da leitura integral (rodada 3B)</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f36">
+  <div class="cab">
+    <div class="linha1"><span class="fid">36</span>
+      <h3>Casa de painéis de bambu-argamassa</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">cordero-1990-casa-paineis-bambu-argamassa · 1990
+      · fonte: 154 p · 31.746 palavras · ficha: 593 palavras · 5 citações de página
+      · 4 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">36-U01</span><span class="sep">·</span>
+    <span>p. 83</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 83</span>
+    <q>reguas de bambu da espécie B.Gigante ... Para a confecção dos corpos de prova foram utilizados reguas de bambu da espécie B.Gigante  nestas foram aplicados três tipos de tratamentos: C.C.A.; Pentox  Frio asfalto e outra sem tratamento.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Foram ensaiadas 16 vigas de bambu-argamassa (3 x 20 x 120 cm) com régua de <em>Bambusa gigantea</em>  tratamentos CCA  Pentox e frio asfalto</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L36</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">36-U02</span><span class="sep">·</span>
+    <span>p. 69</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 69</span>
+    <q>o melhor resultado foi apresentado pela amostra impermeabilizada com frio asfalto  atingindo 2 3% de absorção de agua.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Impermeabilização com frio asfalto: menor absorção de água (2 3% vs. 3 8% da testemunha  p. 70)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L76</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">36-U03</span><span class="sep">·</span>
+    <span>p. 108</span><span class="sep">·</span>
+    <span>Negativa indevida</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 108</span>
+    <q>Até o presente momento (14 meses) vem sendo feito o acompanhamento para avaliar o comportamento dos painéis do protótipo. No início do segundo mês  começaram a aparecer algumas fissuras nas paredes externas</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Não autoriza extrapolar do painel ensaiado à casa em uso — a fonte não relata monitoramento de longo prazo.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L94</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">36-U04</span><span class="sep">·</span>
+    <span>p. 4</span><span class="sep">·</span>
+    <span>Ausente na fonte</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 4</span>
+    <q>também foram realizados ensaios de cisalhamento com três painéis de escala real</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>ensaio de absorção de água  intemperismo  flexão e desempenho térmico</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L70</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f38">
+  <div class="cab">
+    <div class="linha1"><span class="fid">38</span>
+      <h3>Bambu: sistemas estruturais contemporâneos na prática arquitetônica</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">bussinger-2024-bambu-sistemas-estruturais · 2024
+      · fonte: 136 p · 47.784 palavras · ficha: 2.138 palavras · 43 citações de página
+      · 1 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">38-U01</span><span class="sep">·</span>
+    <span>p. 79</span><span class="sep">·</span>
+    <span>Página</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 79</span>
+    <q>A norma ISO 22156 introduz o conceito de classes de serviço que permitem adaptar o projeto às variações da umidade ambiente onde o bambu será utilizado. As classes são definidas como: Classe 1 - umidade de equilíbrio abaixo de 12%; Classe 2 - abaixo de 20%; e Classe 3 - acima de 20%  mas não excedendo 30%.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Classes de serviço da ISO 22156:2021 — Classe 1 (umidade de equilíbrio abaixo de 12%)  Classe 2 (abaixo de 20%)  Classe 3 (acima de 20%  sem exceder 30%) (p.101).</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L119</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f39">
+  <div class="cab">
+    <div class="linha1"><span class="fid">39</span>
+      <h3>Bambu laminado colado — produção  caracterização e aceitação cultural na região Noroeste do Paraná</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">reghin-2018-bambu-laminado-colado · 2018
+      · fonte: 110 p · 27.547 palavras · ficha: 4.296 palavras · 102 citações de página
+      · 1 achado(s)  1 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">39-U01</span><span class="sep">·</span>
+    <span>p. 81</span><span class="sep">·</span>
+    <span>Cobertura</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 81</span>
+    <q>&#x27;foram recebidos 182 formulários-resposta  o equivalente a 36 33% de profissionais arquitetos atuantes na região&#x27;</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>&#x27;a pesquisa de opinião indicou necessidade de maior divulgação&#x27;</p></dd>
+      
+      <dt>por que importa</dt><dd>ficha de 455 palavras para 110 páginas  sem uma citação de página</dd>
+      <dt>desfecho</dt><dd>corrigido — ficha reescrita a partir da leitura integral (rodada 3B)</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f41">
+  <div class="cab">
+    <div class="linha1"><span class="fid">41</span>
+      <h3>Patologias em estruturas de bambu – estudo de caso do Quiosque do Coco  Rio Branco  Acre</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">contecc-2025-patologias-quiosque-coco-rio-branco · 2025
+      · fonte: 6 p · 2.533 palavras · ficha: 1.881 palavras · 29 citações de página
+      · 2 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">41-U01</span><span class="sep">·</span>
+    <span>p. 4</span><span class="sep">·</span>
+    <span>Unidade</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 4</span>
+    <q>Foram identificados somente dois problemas de conexão  decorrente da execução imperfeita da boca de pescado</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>constatou 100% das 55 peças estruturais afetadas: fissuras (100% das peças  98% do tipo longa)  fotodegradação (100%)  fungos manchadores (100%)  4 peças com nichos de maribondos e 2 com conexão incorreta</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L38</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">41-U02</span><span class="sep">·</span>
+    <span>p. 4</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 4</span>
+    <q>Destas  cerca de 55% apresentaram mais de uma patologia.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>cerca de 55% apresentaram mais de uma patologia</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L91</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f43">
+  <div class="cab">
+    <div class="linha1"><span class="fid">43</span>
+      <h3>Evaluación del desempeño dinámico de estructuras mixtas de bambú estructural y concreto armado mediante ensayos a escala con un simulador de aceleraciones sísmicas</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">ficha-desempenho-sismico-bambu-concreto-puma-2014 · 2014
+      · fonte: 14 p · 4.366 palavras · ficha: 2.916 palavras · 97 citações de página
+      · 1 achado(s)  1 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">43-U01</span><span class="sep">·</span>
+    <span>p. 110</span><span class="sep">·</span>
+    <span>Omissão</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 110</span>
+    <q>&#x27;admisible para una estructura de bambú o madera... pero no para una de concreto armado que es de 7/1000&#x27;</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>&#x27;deriva estimada de 7 6/1000&#x27;</p></dd>
+      
+      <dt>por que importa</dt><dd>omite que a estrutura mista excede o limite do concreto armado</dd>
+      <dt>desfecho</dt><dd>corrigido — ficha reescrita a partir da leitura integral (rodada 3B)</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f44">
+  <div class="cab">
+    <div class="linha1"><span class="fid">44</span>
+      <h3>Substituição parcial do cimento Portland por cinzas de bambu</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">mendonca-2018-substituicao-cimento-cinzas-bambu · 2018
+      · fonte: 96 p · 24.577 palavras · ficha: 610 palavras · 0 citações de página
+      · 4 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">44-U01</span><span class="sep">·</span>
+    <span>p. 86</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 86</span>
+    <q>Foi determinado que a temperatura de 600 ºC é a mais adequada para a produção de cinzas ... As pastas contendo 10% de substituição do cimento pelas CCB600 apresentaram menores quantidades de hidróxido de cálcio aos 56 dias  dentre todas as avaliadas</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Consumo de hidróxido de cálcio mais expressivo com 10% de substituição (comportamento pozolânico).</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L78</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">44-U02</span><span class="sep">·</span>
+    <span>p. 86</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 86</span>
+    <q>&gt; Na resistência à compressão de argamassas  teores de 6% a 14% de substituição do cimento por CCB600 produziram um acréscimo de resistência  em relação à argamassa de referência  de 10 a 15% aos 28 dias;</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>com ganho de resistência à compressão das argamassas entre 10 e 15%</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L36</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">44-U03</span><span class="sep">·</span>
+    <span>p. 67</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 67</span>
+    <q>A argamassa com CCB600 foi a única que superou esse valor  com um índice de 93 51%. A CCB500 apresentou 75 93% de índice e a CCB700  84 65%.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>índice de desempenho com cimento Portland aos 28 dias superior ao exigido pela NBR 12653 (ABNT 2014)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L76</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">44-U04</span><span class="sep">·</span>
+    <span>p. 60</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 60</span>
+    <q>Os dados foram analisados estatisticamente ... testes de Shapiro-Wilk e Levene ... a análise de variância foi realizada pelos testes de Kruskal-wallis e ANOVA (Tukey)</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>ensaios de argamassa (resistência à compressão aos 28 dias; consumo de hidróxido de cálcio); comparação com o índice de desempenho da NBR 12653.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L70</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f45">
+  <div class="cab">
+    <div class="linha1"><span class="fid">45</span>
+      <h3>A industrialização do bambu e a sustentabilidade: análise da potencialidade técnica do laminado colado na produção de componentes da construção civil no Brasil</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">martins-2021-industrializacao-bambu-laminado · 2021
+      · fonte: 120 p · 41.794 palavras · ficha: 790 palavras · 12 citações de página
+      · 3 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">45-U01</span><span class="sep">·</span>
+    <span>p. 77</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 77</span>
+    <q>mediante duas categorias principais de análise: a) a sustentabilidade socioambiental e desenvolvimento socioeconômico; b) o projeto para a produtividade e diversificação e qualidade dos produtos.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>duas categorias de análise: sustentabilidade socioambiental/socioeconômica e projeto para produtividade/diversificação (p. 77–82)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L58</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">45-U02</span><span class="sep">·</span>
+    <span>p. 64</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 64</span>
+    <q>a utilização desse novo adesivo não altera as características mecânicas das placas em BaLC indicadas em literatura</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p><strong>Adesivo:</strong> resina de mamona (PU de óleo de rícino) sem alterar propriedades mecânicas (p. 64)</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L81</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">45-U03</span><span class="sep">·</span>
+    <span>p. 56</span><span class="sep">·</span>
+    <span>Valor</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 56</span>
+    <q>Recentemente  entrou em vigor a ABNT NBR 16828 (Estruturas de bambu)  partes 1 e 2  sendo a primeira voltada para o projeto e a segunda para a determinação das propriedades físicas e mecânicas do bambu-colmo.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p><strong>Normas:</strong> NBR 7190/97 para BaLC; NBR 9531/86 para ripas; NBR 16828 (colmo  dez/2020); sem norma específica para BaLC (p. 56–58);</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L67</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f46">
+  <div class="cab">
+    <div class="linha1"><span class="fid">46</span>
+      <h3>Bambu: Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil</h3>
+      <span class="badge" style="background:#b7791f">FIEL COM RESSALVA</span>
+    </div>
+    <div class="meta">contecc-2025-especies-nativas-amazonia-construcao · 2025
+      · fonte: 4 p · 1.910 palavras · ficha: 1.414 palavras · 17 citações de página
+      · 1 achado(s)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#8a8577">RESSALVA</span>
+    <span class="uid">46-U01</span><span class="sep">·</span>
+    <span>p. 1</span><span class="sep">·</span>
+    <span>Nome</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 1</span>
+    <q>YURI SOTERO BOMFIM FRAGA</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Yuri Soter Bomfim Fraga</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L52</dd>
+      
+      <dt>desfecho</dt><dd>ressalva registrada — não corrigida por decisão</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f47">
+  <div class="cab">
+    <div class="linha1"><span class="fid">47</span>
+      <h3>Projeto Bambu — introdução de espécies  manejo  caracterização e aplicações</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">pereira-2012-projeto-bambu · 2012
+      · fonte: 210 p · 41.019 palavras · ficha: 698 palavras · 4 citações de página
+      · 5 achado(s)  3 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">47-U01</span><span class="sep">·</span>
+    <span>p. 22</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 22</span>
+    <q>No Brasil  os valores observados para a espécie Bambusa vulgaris seriam da ordem de 10 t/ha (GOMIDE et al.  1988)  ou ainda 50 a 60 t/ha para  a espécie Dendrocalamus giganteus  em desenvolvimento na Unesp de Bauru-SP (PEREIRA &amp; BERALDO  2008).</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>A produtividade de 50–60 t/ha citada na revisão é de GOMIDE et al. (1988)  não resultado da tese.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L41</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 1783fab3</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">47-U02</span><span class="sep">·</span>
+    <span>p. 89</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 89</span>
+    <q>somente foram introduzidas espécies entouceirantes  como as pertencentes aos gêneros Bambusa  Dendrocalamus  Guadua e Gigantoclhoa  sendo preteridas as espécies alastrantes  como as pertencentes principalmente ao gênero Phyllostachis.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Introdução de 20 espécies de bambu entouceirante (gêneros Bambusa  Dendrocalamus  Guadua  Gigantochloa  Melocanna e Phyllostachys).</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L35</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 1783fab3</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">47-U03</span><span class="sep">·</span>
+    <span>p. 131</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 131</span>
+    <q>A ausência de extensômetro nos corpos de prova foi responsável pela obtenção de valores aquém dos esperados.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>MOE de compressão NÃO é confiável (ausência de extensômetro).</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L59</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 1783fab3</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">47-U04</span><span class="sep">·</span>
+    <span>p. 150</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 150</span>
+    <q>as amostras foram todas confeccionadas como uma mistura de ripas provenientes das três regiões  A   B e C indistintamente  sendo todas coladas com o adesivo Cascorez 2590.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Condições: adesivo Cascorez 2590 e Waterbond; prensagem a frio; umidade ~11%.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L58</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 1783fab3</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">47-U05</span><span class="sep">·</span>
+    <span>p. 188</span><span class="sep">·</span>
+    <span>Ausente na fonte</span>
+    <span class="sep">·</span><span class="gmen">MENOR</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 188</span>
+    <q>O projeto de extensão em desenvolvimento junto à comunidade do Assentamento Rural Horto de Aimorés  está propiciando a capacitação e transferência de conhecimento na cadeia produtiva do bambu</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>A tese descreve extensão no assentamento Horto de Aimorés como componente qualitativo (aproximação  capacitação  Associação Viverde).</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L63</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 1783fab3</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+<article class="ficha" id="f53">
+  <div class="cab">
+    <div class="linha1"><span class="fid">53</span>
+      <h3>moreira-silva-2022-bambu-protendido</h3>
+      <span class="badge" style="background:#b3261e">DIVERGE</span>
+    </div>
+    <div class="meta">moreira-silva-2022-bambu-protendido · s/ ano
+      · fonte: 15 p · 4.182 palavras · ficha: 504 palavras · 2 citações de página
+      · 2 achado(s)  2 material(is)</div>
+  </div>
+  <div class="corpo">
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">53-U01</span><span class="sep">·</span>
+    <span>p. 11</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 11</span>
+    <q>1. Dispositivo de bambu protendido  caracterizado por compreender  pelo menos  um elemento central (1)  que é conectado a  pelo menos  um sistema de espaçadores (Figura 2) ... 14. Dispositivo de bambu protendido  de acordo com as reivindicações 1 a 13  caracterizado por compreender meios de sustentação ou de estruturação como viga  lastro ou mastro; utilizando o bambu.</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>A patente reivindica o elemento  seu processo de produção e usos estruturais.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L41</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 1783fab3</dd>
+    </dl>
+  </div>
+</div>
+<div class="un">
+  <div class="topo">
+    <span class="selo" style="background:#1f7a4d">CORRIGIDO</span>
+    <span class="uid">53-U02</span><span class="sep">·</span>
+    <span>p. 1</span><span class="sep">·</span>
+    <span>Sujeito trocado</span>
+    <span class="sep">·</span><span class="gmat">MATERIAL</span>
+  </div>
+  <div class="orig">
+    <span class="rot">No original — p. 1</span>
+    <q>(54) Título: DISPOSITIVO DE BAMBU PROTENDIDO</q>
+  </div>
+  <div class="depois">
+    <span class="rot">Na ficha</span>
+    <dl class="kv">
+      <dt>a ficha afirmava</dt><dd><p>Patente brasileira <strong>PI 1106035-2 B1</strong>  intitulada <em>Elemento estrutural de bambu protendido  processo de produção do mesmo  e  uso do mesmo</em>.</p></dd>
+      <dt>linha da ficha</dt><dd class="mono">L21</dd>
+      
+      <dt>desfecho</dt><dd>corrigido no commit 1783fab3</dd>
+    </dl>
+  </div>
+</div></div>
+</article>
+</section>
+
+<section>
+  <h2>Fora do escopo desta peça — 16 fichas de tratamento</h2>
+  <div class="danger"><b>Separação de frentes.</b> Estas fichas estavam na mesma gaveta e foram lidas junto com o
+  estrutural por herdarem o recorte. Elas tratam de preservação, modificação térmica, pirólise e cobre/boro —
+  pertencem à frente de tratamento, que será trabalhada depois, na ordem que você definiu.</div>
+  <div class="card">
+    <ul><li><b>02</b> Evaluating the comprehensive influences of heat treatment and polydimethylsiloxane on integrated performance o</li><li><b>09</b> costa-2015-tratamento-termico-dendrocalamus.md</li><li><b>10</b> Influência de tratamentos térmicos na durabilidade e propriedades mecânicas do bambu</li><li><b>23</b> Tratamento preservativo e modificação química do bambu para fins estruturais</li><li><b>31</b> Effects of heat treatment on the properties of bamboo scrimber</li><li><b>35</b> Effect of high-temperature saturated steam treatment on the physical, chemical, and mechanical properties of m</li><li><b>37</b> Avaliação do tratamento preservativo de taliscas de bambu com ácido pirolenhoso</li><li><b>40</b> Effects of peeling and steam-heating treatment on basic properties of two types of bamboo culms (Phyllostachys</li><li><b>48</b> Uso do líquido pirolenhoso na preservação da madeira de Pinus elliottii</li><li><b>49</b> Avaliação do controle sustentável do caruncho Dinoderus minutus em pós-colheita de bambu</li><li><b>50</b> Tratamento de bambu com ácido pirolenhoso contra a deterioração por brocas</li><li><b>52</b> Potencial da ação antifúngica do licor pirolenhoso de Hovenia dulcis a fungos xilófagos in vitro</li><li><b>55</b> Método de tratamento térmico bi-óleo aplicado ao bambu</li><li><b>56</b> Técnicas para produção de extrato pirolenhoso para uso agrícola</li><li><b>57</b> Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro</li><li><b>58</b> Tratamentos para bambu — palestra de Christian Gauss</li></ul>
+  </div>
+
+  <h2 style="margin-top:30px">Também fora — 19 fichas que estão na gaveta mas não medem estrutura</h2>
+  <div class="danger"><b>Segunda contaminação, declarada.</b> Estas fichas ficam na gaveta de bambu por
+  tratarem de bambu — mas cada uma mede outra coisa: floresta, metal no solo, inseto, muda, combustão,
+  cadeia. Nenhuma mede colmo, painel, compósito, ligação ou sistema construtivo, e por isso nenhuma entra
+  nos gráficos nem no estado da arte desta frente.</div>
+  <div class="card"><ul><li><b>01</b> polpa celulósica — Caracterização tecnológica de espécies de bambu visando a produção de polpa ce</li><li><b>03</b> panorama de tratamentos — &#x27;Ficha Científica: Propriedades Mecânicas, Métodos de Tratamento e Normatizaçã</li><li><b>06</b> propagação e muda — Clonal micro-garden formation of Bambusa vulgaris: effect of seasonality, cult</li><li><b>11</b> fitorremediação de cobre — Copper induced oxidative stresses, antioxidant responses and phytoremediation </li><li><b>13</b> ecologia de floresta — Dating flowering cycles of Amazonian bamboo-dominated forests by supervised La</li><li><b>14</b> fitorremediação de chumbo — Lead accumulation and tolerance of Moso bamboo (Phyllostachys pubescens) seedl</li><li><b>15</b> química de extrato — Potencial antimicrobiano de extratos de folhas e colmos de um bambu nativo da </li><li><b>16</b> mercado e matéria-prima — O bambu como matéria-prima promissora para o mercado brasileiro</li><li><b>18</b> fenologia de floresta — Bamboo phenology and life cycle drive seasonal and long-term functioning of Am</li><li><b>19</b> combustão (fogão) — Design of Rocket Stove with Computational Fluid Dynamics (CFD) Simulation</li><li><b>20</b> entomologia — Coleobrocas em Bambusa sp. na Amazônia Meridional</li><li><b>22</b> ciclo de vida — Life cycle assessment of the artisanal bamboo pole (Guadua angustifolia) produ</li><li><b>24</b> ecologia de floresta — Bamboo-Dominated Forests of the Southwest Amazon: Detection, Spatial Extent, L</li><li><b>25</b> ecologia de floresta — Floração e Regeneração Inicial da Taboca-Gigante: um Bambu Nativo do Sudoeste </li><li><b>27</b> floresta e clima — Bamboo, climate change and forest use: A critical combination for southwestern</li><li><b>33</b> uso e energia — neotropical-bamboo-review-2024.md</li><li><b>42</b> política e cadeia — Bambus nativos do Brasil — panorama das iniciativas para uma cadeia produtiva </li><li><b>51</b>  — pandoli-ghavami-sa-2023-microrreator-bambu.md</li><li><b>54</b> entomologia — Coleópteros das famílias Bostrichidae e Curculionidae associados a Banisteriop</li></ul></div>
+</section>
+
+<section>
+  <h2>Limites desta peça</h2>
+  <div class="card">
+    <ul>
+      <li>Não homologa nada. É leitura e decisão.</li>
+      <li>Ancora os <b>42 achados</b>, não todas as afirmações das fichas. Afirmação sem achado não aparece aqui como unidade.</li>
+      <li>Não julga mérito científico da fonte, nem adequação do método do autor.</li>
+      <li>O estado da arte é derivado das fichas auditadas, não de leitura nova dos PDFs nesta rodada.</li>
+      <li>Fichas de tratamento aparecem apenas listadas: foram lidas e corrigidas, mas ficam para a frente própria.</li>
+    </ul>
+  </div>
+</section>
+
+<a href="#topo" class="voltar">↑ topo</a>
+<footer>Gerado por script a partir do registro de curadoria e das fichas do repositório. Contagens medidas, não estimadas.
+Auditoria: Teco (rodadas R1, R2, R3B). Curadoria: Fabio Takwara.</footer>
+</div></body></html>

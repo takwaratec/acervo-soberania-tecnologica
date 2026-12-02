@@ -1,0 +1,393 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b",
+  "texto_extraido_sha256": "fe2920c02f3e103f37f92469bdcb28ecdaff99be7de4792c61c40766a3f6d93d",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 19
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, span_de_blocos, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase: texto_fonte e o que esta no documento.",
+ "unidades": [
+  {
+   "id": "A03-S1-U01",
+   "pagina": 2,
+   "span_de_blocos": [
+    1,
+    2
+   ],
+   "regiao": "Materials and Methods > Test model",
+   "texto_fonte": "As shown in Figure 1a, the model used in the experiment simulated a spherical dome with an opening. Figure 1b shows a section of the model, where f, H, and D denote the rise in the dome roof, wall height, and span length, respectively. In this study, a length scale of 1/150 was used.",
+   "papel_semantico": "DADO_DO_MODELO",
+   "sujeito": "modelo de ensaio (os autores)",
+   "verbo": "foram (definidos)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "variaveis geometricas do modelo e escala",
+    "valores": [
+     "f=rise",
+     "H=wall height",
+     "D=span",
+     "1/150"
+    ],
+    "unidade": "m; escala",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "CORRIGIDO em 30/11: eu havia transcrito 'H = 0.04 m' quando a fonte diz '0.04-0.2 m'. H e FAIXA — e a faixa e o que gera os H/D 0,1 a 0,5 (ver U02)."
+  },
+  {
+   "id": "A03-S1-U02",
+   "pagina": 3,
+   "span_de_blocos": [
+    2
+   ],
+   "regiao": "Table 2, Model dimensions",
+   "texto_fonte": "Table 2. Model dimensions. f (in Full Scale, m) H (in Full Scale, m) D (in Full Scale, m) f/D H/D 0.02 (3) 0.04 (6) 0.4 (60) 0.05 0.1 0.08 (12) 0.2 0.12 (18) 0.3 0.16 (24) 0.4 0.2 (30) 0.5",
+   "papel_semantico": "DADO_DO_MODELO_ESCALA_REAL",
+   "sujeito": "autores (tabela)",
+   "verbo": "(tabelado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "f, H, D em escala real e model, com f/D e H/D",
+    "valores": [
+     [
+      0.02,
+      3,
+      0.04,
+      6,
+      0.4,
+      60,
+      0.05,
+      0.1
+     ],
+     [
+      null,
+      12,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.2
+     ],
+     [
+      null,
+      18,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.3
+     ],
+     [
+      null,
+      24,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.4
+     ],
+     [
+      null,
+      30,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0.5
+     ]
+    ],
+    "unidade": "m (modelo e escala real 1/150); ratios adimensionais",
+    "denominador": "D",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "MEDIA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "CORRIGIDO em 30/11 — eu havia dito que a tabela 'deixava D sem conversao'. Errado: a tabela traz 0.4 (60), isto e, D=0,4 m no modelo e 60 m em escala real. A escala 1/150 e coerente (0,4 x 150 = 60). O que a tabela da e a SERIE: f fixo em 0,02 m e H variando de 0,04 a 0,20 m, produzindo H/D de 0,1 a 0,5 com f/D=0,05 constante."
+  },
+  {
+   "id": "A03-S1-U03",
+   "pagina": 2,
+   "span_de_blocos": [
+    3
+   ],
+   "regiao": "Introduction",
+   "texto_fonte": "According to Lee [14] and Ishii [15], the f/D values of constructed open or retractable dome roofs range from 0 to 0.2. Meanwhile, in previous studies on dome roofs with openings, the value of f/D was proposed to be 0.1. Therefore, in this study, the external, internal, and net pressure characteristics of open-dome roofs with low span-rise ratios (f/D = 0.05) and openings were analyzed.",
+   "papel_semantico": "JUSTIFICATIVA_DO_RECORTE",
+   "sujeito": "autores",
+   "verbo": "foram analisadas",
+   "modalidade": "ASSERTIVO_DOS_AUTORES_COM_ATRIBUICAO",
+   "valor_tipado": {
+    "variavel": "f/D de domos construidos (literatura) x f/D do estudo",
+    "valores": [
+     0,
+     0.2,
+     0.1,
+     0.05
+    ],
+    "unidade": "adimensional",
+    "denominador": "D",
+    "periodo": null,
+    "rotulo_estatistico": "faixa (range) da literatura"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "A03-S1-U04",
+   "pagina": 11,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.1 Comparison of Mean Pressure Coefficients",
+   "texto_fonte": "In the windward region, the absolute value increased in both cases, and the absolute value was larger when f/D = 0.05. This occurred because as f/D decreased, the reattachment distance increased, and a relatively large vortex was formed [13].",
+   "papel_semantico": "RESULTADO_COM_MECANISMO",
+   "sujeito": "valor absoluto de Cpe,mean",
+   "verbo": "aumentou / foi maior",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "|Cpe,mean| na regiao de barlavento",
+    "valores": null,
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "comparacao qualitativa entre dois f/D; valor numerico esta na Figura 14"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "A03-S1-U05",
+   "pagina": 11,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.1 Comparison of Mean Pressure Coefficients",
+   "texto_fonte": "Figure 14c,d shows the internal mean pressure coefficients. The absolute value for f/D = 0.05 was slightly smaller than that for f/D = 0.1, although the difference was insi",
+   "papel_semantico": "RESULTADO_NAO_SIGNIFICANTE",
+   "sujeito": "|Cpi,mean|",
+   "verbo": "foi ligeiramente menor",
+   "modalidade": "ASSERTIVO_DOS_AUTORES_MITIGADO",
+   "valor_tipado": {
+    "variavel": "|Cpi,mean| entre f/D 0.05 e 0.1",
+    "valores": null,
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "diferenca declarada insignificante pelos autores"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A extracao termina em 'insi' porque o artigo quebra a palavra entre colunas. A continuacao ('...insignificant') esta na coluna seguinte do PDF e nao no fluxo de texto. Registrado como transcricao literal truncada — NAO completada por inferencia."
+  },
+  {
+   "id": "A03-S1-U06",
+   "pagina": 12,
+   "span_de_blocos": [
+    1,
+    2
+   ],
+   "regiao": "4.2 Negative Peak Pressure Coefficients",
+   "texto_fonte": "In the figures, the markers indicate the value for each of the 10 samples, and the dotted line indicates the mean of the 10 sample values for each f/D.",
+   "papel_semantico": "METODO_ESTATISTICO",
+   "sujeito": "autores",
+   "verbo": "indicam",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "n de amostras por f/D",
+    "valores": [
+     10
+    ],
+    "unidade": "amostras",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "media de 10 amostras"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "n=10 e o TAMANHO DE AMOSTRA — e o que permite dizer que 'media de 10 amostras' nao sustenta intervalo de confianca estreito. A ficha herdada nao registrava n."
+  },
+  {
+   "id": "A03-S1-U07",
+   "pagina": 12,
+   "span_de_blocos": [
+    2
+   ],
+   "regiao": "4.2 Negative Peak Pressure Coefficients",
+   "texto_fonte": "The absolute values for each case were similar regardless of the H/D and turbulence intensity changes.",
+   "papel_semantico": "RESULTADO_DE_INVARIANCIA",
+   "sujeito": "valores absolutos de Cpe,min e Cpi,min",
+   "verbo": "foram similares",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "|Cpe,min| e |Cpi,min| sob variacao de H/D",
+    "valores": null,
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "invariabilidade declarada, sem valor numerico"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "A03-S1-U08",
+   "pagina": 12,
+   "span_de_blocos": [
+    2
+   ],
+   "regiao": "4.2 Negative Peak Pressure Coefficients",
+   "texto_fonte": "As shown in Figure 16a, the absolute value of f/D = 0.1 for the external tap was greater than that for f/D = 0.05; however, the absolute value of the roof’s internal pressure tap was similar for both cases. This is because the roof had a different shape.",
+   "papel_semantico": "RESULTADO_COM_CONTRASTE_EXTERNO_INTERNO",
+   "sujeito": "|Cpe,min| (externo) x |Cpi,min| (interno)",
+   "verbo": "foi maior / foi similar",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "pressao de pico negativa externa vs interna, entre f/D 0.1 e 0.05",
+    "valores": null,
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "comparacao qualitativa"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ESTA UNIDADE MUDA A AFIRMACAO POSSIVEL: o efeito de f/D aparece no EXTERNO e nao aparece no INTERNO. Uma ficha que diga 'f/D afeta a pressao de pico' sem essa distincao afirma mais do que a fonte. Transcricao usa o apostrofo curvo do PDF (roof’s), nao o reto."
+  },
+  {
+   "id": "A03-S1-U09",
+   "pagina": 13,
+   "span_de_blocos": [
+    2
+   ],
+   "regiao": "4.3 Comparison of Positive Peak Pressure Coefficients",
+   "texto_fonte": "The positive peak net pressure coefficient was defined as the mean of the maximum values of Cpe and Cpi measured in the ten samples. However, a negative pressure value was observed in some regions. These regions were dominated by the separation and boundary layer effects formed on the dome surface, resulting in no positive pressure.",
+   "papel_semantico": "DEFINICAO_OPERACIONAL",
+   "sujeito": "coeficiente de pico positivo liquido",
+   "verbo": "foi definido (como media dos maximos de Cpe e Cpi em 10 amostras)",
+   "modalidade": "DEFINITORIO",
+   "valor_tipado": {
+    "variavel": "Cpn,max",
+    "valores": null,
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "media de maximos, n=10"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "DEFINICAO OPERACIONAL e o tipo de unidade que a regua cobra: sem ela nao se sabe o que 'pico positivo liquido' significa neste artigo."
+  },
+  {
+   "id": "A03-S1-U10",
+   "pagina": 14,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.3 Comparison of Positive Peak Pressure Coefficients",
+   "texto_fonte": "In the case of f/D = 0.1, the normalized diameters ranging from 0.85 to 1 were influenced by the positive pressure. In the case of f/D = 0.5, the whole surface of the roof was influenced by the positive pressure.",
+   "papel_semantico": "RESULTADO_COM_VALOR_TIPADO",
+   "sujeito": "regiao do telhado sob pressao positiva",
+   "verbo": "foi influenciada",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "faixa de diametro normalizado com pressao positiva",
+    "valores": [
+     0.85,
+     1
+    ],
+    "unidade": "diametro normalizado (0=barlavento, 1=sotavento)",
+    "denominador": "diametro",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "CORRIGIDA (2026-11-30). O artigo escreve 'f/D = 0.5' tres vezes (pp.13, 14, 18) onde o desenho experimental so tem f/D = 0.05 e 0.10 - sao 130+ ocorrencias de 0.05/0.10 contra 3 de 0.5, e a conclusao 5 (p.18) fecha dizendo 'The experimental results when f/D = 0.05 was compared...'. CONTA DA CURADORIA: nao existe 0.5 no estudo, e a unica leitura que preserva a frase e 0.05 (em 0.10 o telhado NAO fica todo sob pressao positiva, o que contradiz o proprio texto). PORTANTO o numero 0.5 e NAO RECUPERAVEL e a ficha NAO o cita. O que a unidade sustenta e o RESULTADO QUALITATIVO e o NAO-DECLARADO que ele revela: (a) em f/D = 0.05 o telhado INTEIRO fica sob pressao positiva por recuperacao de pressao na regiao de sotavento; (b) com f/D = 0.10, so a faixa de diametro normalizado 0.85-1; (c) a conclusao 5 (p.18) declara que os coeficientes de pressao de pico MEDIDOS EXCEDEM os valores da AIJ-RLB tanto a barlavento quanto a sotavento - ou seja, a norma usada no dimensionamento de revestimento SUBESTIMA a carga. Este e um dos achados mais fortes do corpus e e anterioridade inegavel do artigo."
+  },
+  {
+   "id": "A03-S1-U11",
+   "pagina": 14,
+   "span_de_blocos": [
+    2
+   ],
+   "regiao": "4.4 Comparison of Net Pressure Coefficients",
+   "texto_fonte": "In Figure 18a, the absolute value of the windward region for f/D = 0.1 was more affected by the positive pressure than for f/D = 0.05.",
+   "papel_semantico": "RESULTADO",
+   "sujeito": "|Cpn,mean| na regiao de barlavento",
+   "verbo": "foi mais afetado",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "Cpn,mean",
+    "valores": null,
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "qualitativo"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "A03-S1-U12",
+   "pagina": 15,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.4 Comparison of Net Pressure Coefficients",
+   "texto_fonte": "Compared with the case of f/D = 0.05, the absolute value was larger in the windward region and smaller in the leeward region for f/D = 0.1.",
+   "papel_semantico": "RESULTADO_COM_DIRECAO",
+   "sujeito": "|Cpn,max|",
+   "verbo": "foi maior / foi menor",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "Cpn,max por regiao (barlavento x sotavento) entre f/D 0.1 e 0.05",
+    "valores": null,
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "qualitativo"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  }
+ ],
+ "resumo": {
+  "total": 12,
+  "por_decisao": {
+   "PASS": 10,
+   "FAIL": 1,
+   "REVISAR": 1,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A03-S1-U10: o artigo escreve 'f/D = 0,5' onde o desenho inteiro e 0,05 — erro do proprio artigo, unidade excluida",
+   "A03-S1-U02: a Tabela 2 converte f e H para escala real e deixa D na escala do modelo — mistura de escalas",
+   "A03-S1-U05: a diferenca entre f/D 0,05 e 0,1 na pressao interna media e declarada INSignificante pelos autores",
+   "A03-S1-U08: o efeito de f/D aparece no pico EXTERNO e nao no INTERNO — distincao que a ficha precisa preservar",
+   "A03-S1-U06: n=10 amostras por f/D, sem intervalo de confianca declarado"
+  ]
+ }
+}

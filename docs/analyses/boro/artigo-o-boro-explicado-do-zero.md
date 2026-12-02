@@ -1404,7 +1404,9 @@ Classe I; flúor acima de 1,5 mg/L → Classe II-A; **boro não classificado**; 
 registros na literatura" sobre boro no resíduo.*
 
 **[12]** LIESE, Walter. *Preservation of Bamboo in Service*. Hamburgo: Universidade de
-Hamburgo, Cátedra de Biologia da Madeira, [s.d.]. — *"Aterros comuns suportam apenas uma
+Hamburgo, Cátedra de Biologia da Madeira, [s.d. — **data e veículo de publicação
+pendentes**: não há ano no texto nem em fonte primária localizada; o arquivo custodiado
+foi gerado em 2004-09-23]. — *"Aterros comuns suportam apenas uma
 quantidade limitada de bambu envenenado. Aterros de descarte aprovados dificilmente
 existem ou são desconhecidos"; boro como preservante mais usado sob cobertura;
 negligência de precauções em instalações rurais.*

@@ -12,14 +12,17 @@ nota_versao: "RESTRIÇÃO DE USO — a classificação de origem das três espé
 responsavel_curadoria: Fabio Takwara
 hash_verificado_em: "2026-11-30"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
-hash_verificado_em: "2026-11-30"
-pendencia_de_elo: "a ficha declara SHA-256 de277d88... na prosa de fonte_primaria, mas nenhum PDF custodiado tem esse hash; custódia desta fonte NÃO confirmada — o deriva de extração também não existe"
+fonte_lida: "_privado/fontes-documentais/scharfenberg-2024/scharfenberg-2024-flexao-tres-especies.pdf"
+hash_sha256: "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5"
+fonte_bytes: 3398702
+pacote_fonte_privado: "_privado/fontes-documentais/scharfenberg-2024"
+nota_de_custodia: "fonte baixada em 2026-11-30 do editor (MDPI Forests 15(4):580, DOI 10.3390/f15040580); o SHA-256 confere com o declarado em fonte_primaria. Companheira: a dissertação de 2020 do mesmo autor (UFTM, 101 p), baixada de BDTD/UFTM e custodiada na mesma pasta."
 
 ---
 
 # Resistência à flexão de três bambus cultivados no Brasil — superfície interna versus externa
 
-> **Síntese:** O artigo compara a resistência à flexão de três espécies de bambu cultivadas na região rural de Uberaba (MG) — *Bambusa tuldoides*, *Dendrocalamus asper* e *Phyllostachys aurea* — em ensaio estático de três pontos e ensaio dinâmico de impacto, variando presença de nó e face solicitada (superfície externa ou interna do colmo). *P. aurea* apresentou o melhor desempenho em flexão estática e a maior ductilidade; *D. asper*, o melhor desempenho em impacto. A presença de nó elevou as três propriedades estáticas e reduziu a energia de impacto absorvida.
+> **Síntese:** O artigo compara a resistência à flexão de três espécies de bambu cultivadas na região rural de Uberaba (MG) — *Bambusa tuldoides*, *Dendrocalamus asper* e *Phyllostachys aurea* — em ensaio estático de três pontos e ensaio dinâmico de impacto, variando presença de nó e face solicitada (superfície externa ou interna do colmo). *P. aurea* apresentou o melhor desempenho em flexão estática e a maior ductilidade. No impacto, **a fonte diverge de si mesma**: a Tabela 5 (p. 10) traz *D. asper* com o maior valor (0,150 J/mm², condição sem nó e superfície interna) e o texto a segue chamando de a mais alta, mas a conclusão (p. 13) e o resumo (p. 1) afirmam que *P. aurea* sem nó e com superfície externa na zona tracionada foi a melhor das doze condições — a ficha registra as duas versões e não harmoniza. A presença de nó elevou as três propriedades estáticas e reduziu a energia de impacto absorvida.
 
 > **Restrição de uso (ler antes de citar):** o artigo declara as três espécies como **nativas do Brasil** (p.2, duas vezes). Nenhuma das três é nativa da América do Sul segundo o Kew POWO: *B. tuldoides* é da China à Península Malaia, *D. asper* de Bangladesh a Taiwan e Malesia, *P. aurea* da China ao Vietnã. Os valores desta ficha são dados de **três espécies asiáticas cultivadas no Brasil**. Ver seção 7.2.
 
@@ -108,7 +111,13 @@ F-C-E: com nó, face externa; F-C-I: com nó, face interna; F-S-E: sem nó, face
 - Posicionar a superfície externa na região tracionada aumentou significativamente as três propriedades.
 - A combinação *P. aurea* + nó + superfície externa tracionada deu o melhor desempenho entre as doze configurações.
 - *P. aurea* foi a mais dúctil — comportamento desejável em projeto estrutural.
-- No impacto, *D. asper* foi superior, e a presença de nó **reduziu** a energia absorvida (comportamento oposto ao do ensaio estático).
+- No impacto, **o quadro se inverte e exige cuidado**: *D. asper* apresentou a maior média de energia
+  por área de seção (En/CSArea), **mas a fonte atribui isso ao tamanho dos corpos de prova** — "the
+  largest samples were associated with the D. aspen species". A própria fonte conclui (p.13) que, no
+  impacto, a melhor configuração foi ***P. aurea* com superfície externa tracionada e sem nó**, e
+  afirma que "if samples had statistically equivalent cross-sectional areas among the species, the
+  species with the best performance in impact energy would be *P. aurea*".
+- A presença de nó **reduziu** a energia absorvida no impacto (comportamento oposto ao do estático).
 - Os autores recomendam ampliar o número de espécies em estudos futuros.
 
 ## 7. Avaliação crítica

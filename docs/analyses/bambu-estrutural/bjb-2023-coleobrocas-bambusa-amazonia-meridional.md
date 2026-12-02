@@ -48,7 +48,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 |---|---|
 | Título | Coleobrocas em *Bambusa* sp. na Amazônia Meridional (Coleoborers in *Bambusa* sp. in the Southern Amazon) |
 | Autores | A. G. Oliveira; M. H. M. Silva; J. Garlet |
-| Ano | 2023 (o PDF custodiado não traz datas de recebimento nem de aceite: apenas v. 83, e237813 e DOI) |
+| Ano | 2023 (v. 83, e237813) — **recebido em 9 de maio de 2020, aceito em 12 de fevereiro de 2021** (p. 1 do PDF custodiado) |
 | Periódico | Brazilian Journal of Biology, v. 83, e237813 |
 | Instituições | UNEMAT — Universidade do Estado de Mato Grosso (Faculdade de Ciências Biológicas e Agrárias, Curso de Engenharia Florestal, Campus II; PPG em Biodiversidade e Agroecossistemas Amazônicos, Campus I) e IFMT — Instituto Federal de Mato Grosso, Alta Floresta-MT |
 | Tipo | Artigo original de periódico |

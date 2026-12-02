@@ -14,11 +14,11 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ---
 
-# Elemento estrutural de bambu protendido
+# Dispositivo de bambu protendido
 
 ## 1. Identificação e contexto
 
-Patente brasileira **PI 1106035-2 B1**, intitulada *Elemento estrutural de bambu protendido, processo de produção do mesmo, e, uso do mesmo*. Inventores: Luis Eustáquio Moreira e Fernando José da Silva. Titular: Universidade Federal de Minas Gerais. Depósito em 21 de setembro de 2011; concessão publicada em 3 de maio de 2022. Classificação E04C 5/08.
+Patente brasileira **PI 1106035-2 B1** (depósito 21/09/2011, concessão 03/05/2022), cujo título oficial é *Dispositivo de bambu protendido* (p. 1 da carta-patente). Titular: Universidade Federal de Minas Gerais. Inventores: Luis Eustáquio Moreira e Fernando José da Silva. Titular: Universidade Federal de Minas Gerais. Depósito em 21 de setembro de 2011; concessão publicada em 3 de maio de 2022. Classificação E04C 5/08.
 
 ## 2. Estrutura e organização
 
@@ -38,7 +38,7 @@ O exemplo descreve um elemento de bambu com 6 m de comprimento e espaçadores a 
 
 ## 6. Resultados e reivindicações
 
-A patente reivindica o elemento, seu processo de produção e usos estruturais. O documento atribui à solução vantagens como baixo peso, custo reduzido e resistência às intempéries. Essas formulações são alegações do pedido de patente; o exemplo quantitativo demonstra o funcionamento descrito, mas não constitui validação independente ou série experimental comparativa.
+A patente reivindica **apenas o dispositivo**: são 14 reivindicações, todas encabeçadas por "Dispositivo de bambu protendido" — não há reivindicação de processo nem de uso. O uso estrutural (coluna, viga, lastro) aparece no relatório descritivo como aplicação, não como reivindicação (PDF pp. 11-13). O documento atribui à solução vantagens como baixo peso, custo reduzido e resistência às intempéries. Essas formulações são alegações do pedido de patente; o exemplo quantitativo demonstra o funcionamento descrito, mas não constitui validação independente ou série experimental comparativa.
 
 ## 7. Avaliação crítica e limitações
 

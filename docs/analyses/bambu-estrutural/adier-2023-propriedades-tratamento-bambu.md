@@ -193,7 +193,10 @@ fonte diverge de si mesma, a divergência fica registrada, sem harmonização po
 - **Não autoriza comparar tratamento como se fosse receita única.** Os métodos que a fonte reúne vêm de
   estudos distintos, com concentração, tempo e produto diferentes — agrupá-los apaga a dose.
 - **Não autoriza deduzir durabilidade de resistência.** Resistência mecânica não mede resistência
-  biológica: nenhum ensaio de campo ou de apodrecimento está nesta fonte.
+  biológica. A fonte **relata** resultados de apodrecimento e de ataque de cupim obtidos por estudos
+  que ela reúne (Jiang et al., com CuN: "the CuN-treated round bamboo showed notable improvements in
+  decay and mold resistance"), mas não conduziu ensaio de campo próprio — quem citar durabilidade a
+  partir desta ficha está citando a revisão de terceiros, não uma medição da revisão.
 - **Não autoriza extrapolar para bambu tratado industrialmente no Brasil.** A base é de experimentos
   publicados, não de planta industrial brasileira.
 

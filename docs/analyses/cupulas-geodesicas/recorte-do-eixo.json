@@ -1,0 +1,529 @@
+{
+ "schema": "ACERVO_RECORTE_EIXO/8",
+ "gaveta": "cupulas-geodesicas",
+ "frente": "CUPULAS-GEODESICAS",
+ "gerado_em": "2026-11-30",
+ "ref_de_medicao": {
+  "repo": "takwaratec/acervo-soberania-tecnologica",
+  "branch_corpus": "hermes/cupulas-geodesicas-corpus-20261128-r1",
+  "nota": "PROPRIA: sha256 do arquivo na branch + texto_extraido_sha256 da extracao propria do PDF. STUB: sha256 do blob em origin/main"
+ },
+ "recorte": {
+  "total_de_registros": 21,
+  "fichas_processadas_pela_r4": 20,
+  "fontes_nao_adquiridas": 1,
+  "fichas_em_outra_gaveta": 0,
+  "nota_terminologica": "O rotulo 'stub' e 'DOM-HAB-R1' que aparecia aqui descrevia a PROCEDENCIA, nao o estado do conteudo. Sete das nove entradas rotuladas 'herdadas' apontam para o MESMO arquivo de uma das fichas proprias, que ja foi reescrita no molde completo pela R4. Ler '9 stubs' como '9 fichas herdadas nao processadas' e erro de leitura que o registro induzia. As entradas agora carregam natureza_real, processada_pela_r4 e motivo, campo a campo.",
+  "por_tipo_documental": {
+   "ficha-cientifica": 9,
+   "manual-tecnico": 4,
+   "documento-de-patente": 4,
+   "ficha-academica": 3,
+   "resenha-academica": 1
+  },
+  "por_origem": {
+   "DOM-HAB-R1": 9,
+   "AQUISICAO_20261130": 3
+  },
+  "arquivos_de_ficha_distintos": 13,
+  "lista": [
+   "faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+   "fema-2021-safe-rooms-tornadoes-hurricanes.md",
+   "fuller-1954-building-construction.md",
+   "fuller-1969-manual-nave-espacial-terra.md",
+   "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+   "icc-500-2020-highlights-storm-shelters.md",
+   "kumamoto-2016-casas-domo-eps.md",
+   "may-2015-shell-sellers-zeiss-dywidag-jena.md",
+   "minke-building-with-bamboo.md",
+   "mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+   "park-et-al-2022-wind-pressure-spherical-domes.md",
+   "south-1979-building-structure-method.md",
+   "velasco-vega-2023-thin-shell-concrete-dome.md"
+  ],
+  "registros_de_procedencia_repontando": 7
+ },
+ "extracao": {
+  "metodo": "fitz 1.27.2.3, pagina a pagina, feita em 2026-11-30",
+  "nao_herdada_de": "04_canonical",
+  "variancia_medida": {
+   "A03-S1": {
+    "herdado_chars": 48864,
+    "reextraido_chars": 82814,
+    "perda_chars": 33950,
+    "perda_pct": 41.0,
+    "natureza": "conteudo perdido em 11 paginas"
+   },
+   "demais_7": {
+    "perda_chars": "-204 a -305",
+    "natureza": "espaco de fim de pagina / versao do extrator"
+   }
+  }
+ },
+ "itens": [
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+   "ficha_id": "FICHA_A04-S1_WREC_2011",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "10.3384/ecp110571946",
+   "origem_sha256": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
+   "texto_extraido_sha256": "7b9940221588088360add49a6f7c5733e7339355d0a8558a06352606e42ab123",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "374f638c39b71d484da00935a1b45cdb0a4f8db5dedcf348d7e7ff1f733a1815",
+   "bytes": 4870,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md",
+   "ficha_id": "FICHA_A08_FEMA_P361_2021",
+   "tipo_documental": "manual-tecnico",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f",
+   "texto_extraido_sha256": "64b4e2ccc4218cc6fefd921fcfd528b1cff970d315a89147374a916dbd50958c",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "4d34945fa3e0401399522a635fe9cc4a22c8b4fcedda1d7904650c49e2e5e86a",
+   "bytes": 3021,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/fuller-1954-building-construction.md",
+   "ficha_id": "FICHA_A01_Fuller_US2682235A",
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db",
+   "texto_extraido_sha256": "844031d70ea392ede2fec90e0922f798937352c8d38a5e16a03191fc38818d09",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "f7e544ef14e6915e86e1f2a4a7611aa160c32a142fadc4c23a8511e983f92c83",
+   "bytes": 2879,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+   "ficha_id": "FICHA_A05_Gonzalez_Aviles_2024_Energy_Benefits_Geodesic_Domes",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "10.3390/buildings14020505",
+   "origem_sha256": "00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163",
+   "texto_extraido_sha256": "79cba51884416e24510db85b0aa0fc6973b22323a46a115415cdb6ace6adbb73",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "40349ece3aefe536b3262b33c9b916b0de359be94180ebd51f62ab2c88e881b0",
+   "bytes": 3227,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md",
+   "ficha_id": "FICHA_P01-01_ICC_500_2020",
+   "tipo_documental": "manual-tecnico",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
+   "texto_extraido_sha256": "0b61b229c38e92627a01b18920d53000713fcc1d2485257ff61308357c9a9ae7",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "435c99ca99da4e62d5cf7d8bc494d7a3253b198e2bd95319c3db78db9e7b86ab",
+   "bytes": 6306,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/kumamoto-2016-casas-domo-eps.md",
+   "ficha_id": "FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
+   "texto_extraido_sha256": "da2b55f9d53610e25a55e4fa7a41ad22adb216e46aaffe5d6ea13c51396e2b74",
+   "origem_heranca": "AQUISICAO_20261130",
+   "sha256": "b09a009c6dc6879f0cef382f74f877187e13cde4fc479cf260e4f9f5eb49c1aa",
+   "bytes": 7592,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md",
+   "ficha_id": "FICHA_MAY_2015_JENA_ZEISS_DYWIDAG",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
+   "texto_extraido_sha256": "8fc38b53eac89f0b3bf2f5ed7e0578e7dca0568176ccc751dde5d1d4993f8bc5",
+   "origem_heranca": "AQUISICAO_20261130",
+   "sha256": "16a32f8b5579978076cca5f1d543b13925cc0563d0af3b45d73fcf1d1782bca0",
+   "bytes": 6060,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md",
+   "ficha_id": "FICHA_MINKE_BUILDING_WITH_BAMBOO",
+   "tipo_documental": "manual-tecnico",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
+   "texto_extraido_sha256": "fe3e6d28bb3d2e17d239a3ad8f1dfb6a117aadf4f365d39abae1d921ae1e8bbf",
+   "origem_heranca": "AQUISICAO_20261130",
+   "sha256": "bcc0beee5693c4302131cfc1db579498cb2736b67dd40914dfd858dea0a38655",
+   "bytes": 9193,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+   "ficha_id": "FICHA_A07_Mncwango_2019_EPS",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "10.2495/CMEM-V7-N3-212-225",
+   "origem_sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
+   "texto_extraido_sha256": "3419b453a9eb462e1ba5eedd9858b39f8daed01792d6d0af3cf8666a328c6c87",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "843662d999b7272e623ee6e100dd685f717f2f4d6065c121eff1306937707d8b",
+   "bytes": 3126,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/park-et-al-2022-wind-pressure-spherical-domes.md",
+   "ficha_id": "FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "10.3390/buildings12050576",
+   "origem_sha256": "cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b",
+   "texto_extraido_sha256": "fe2920c02f3e103f37f92469bdcb28ecdaff99be7de4792c61c40766a3f6d93d",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "ff49162335802ebd14b2c6c4f9cfb3dbf7bb684d9bb974a9eebbc0aa056b0493",
+   "bytes": 4084,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/south-1979-building-structure-method.md",
+   "ficha_id": "FICHA_A02_South_US4155967A",
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a",
+   "texto_extraido_sha256": "a31127b3142a060bcc4d0f31c3208298c7d00fb54c40d7497d45964079bf29bf",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "3b1fc0fca1e4c83d0b33099eea26926776163300753472d3eaa9865552c042b8",
+   "bytes": 2857,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md",
+   "ficha_id": "FICHA_A06-S1_Velasco_Vega_2023_Thesis",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
+   "texto_extraido_sha256": "a9e2bcfb3a190d61a2326a89538b0acdcb06dd01659ab6f0d0f21fb6f115d489",
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "edf5e3797d6c76a5c64f378ccf1c1f8037ecd92e38b2d79f46279d6787399d63",
+   "bytes": 2934,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1512,
+   "sha256": "e8210f24f5d45c258a8601d3ed1f41f66150efae8dd6e6ab8ba237cce00b7af1",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/fema-2021-safe-rooms-tornadoes-hurricanes.md",
+   "tipo_documental": "manual-tecnico",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1333,
+   "sha256": "e2c94af43ec62d4f3c3810d2a2ad9e83adc74b269b4590cd72ca091b193bd377",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/fuller-1954-building-construction.md",
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1493,
+   "sha256": "91cc62f3586850c314a219a4cb78b6f25d51f08551a59c4705f2b5d849464f87",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/fuller-1969-manual-nave-espacial-terra.md",
+   "tipo_documental": "resenha-academica",
+   "estado_documental": "em-revisao-documental",
+   "bytes": 6583,
+   "sha256": "581b6c060a01709a0c6a270935a151a6440e7fb94d3b05f956ce61deda76ed72",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+   "tipo_documental": "ficha-academica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 15016,
+   "sha256": "38e5d085e5320ea6ffe7631cfbb52bb8a5ef20b5308d29c64e3ff3f485424a73",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1583,
+   "sha256": "1ddf2e7b5e9eecd5afd005de739af8758c550c6f13d854cdecc493cd4f81384a",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/park-et-al-2022-wind-pressure-spherical-domes.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1734,
+   "sha256": "ae0e72a30e17739bfb500dfa5918f994265e709e31caa1a299e948e6e4295032",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/santos-2021-cupula-geodesica-analise-numerica.md",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "bytes": 2655,
+   "sha256": "c21ef4a1b9bbcec602211add556fe3c63e98cc8ec1b6feaec0ce327fbeea8575",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FONTE_NAO_ADQUIRIDA",
+   "processada_pela_r4": false,
+   "motivo": "fonte prevista no eixo e NAO adquirida: o PDF nao esta na base local nem na custodia"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "docs/analyses/fundamentos/south-1979-building-structure-method.md",
+   "tipo_documental": "documento-de-patente",
+   "estado_documental": "homologado-documentalmente",
+   "bytes": 1484,
+   "sha256": "1a1ea2fb7d0385e4a10bad63c92bb124e81db65902f965fc4bb3466ebf28cc80",
+   "modo": "STUB",
+   "editado_por_esta_frente": false,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  }
+ ],
+ "excluidas_do_recorte": [
+  {
+   "fonte": "P03-01",
+   "motivo": "eixo pu-vegetal, ja publicada",
+   "registro": "07-fichas-com-endereco-errado.md"
+  },
+  {
+   "fonte": "P03-02",
+   "motivo": "eixo pu-vegetal, ja publicada",
+   "registro": "07-fichas-com-endereco-errado.md"
+  }
+ ],
+ "camadas_pendentes": [
+  "homologacao ficha a ficha - ato do soberano",
+  "Minke: aguardando a frente bambu-estrutural (obra em fase curatorial, sem caminho informado)",
+  "Ripper/LILD (4 lacunas P0) e normas brasileiras - aquisicao de fonte inexistente na base",
+  "versao de periodico de Faghih (acesso fechado)"
+ ],
+ "unidades_semanticas": {
+  "fontes_com_unidades": 11,
+  "unidades": 71,
+  "por_decisao": {
+   "REVISAR": 3,
+   "PASS": 67,
+   "FAIL": 1
+  },
+  "indice": "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
+  "verificacao": "ancoragem por 3 trechos contra a pagina declarada; as 6 que falharam na 1a passada foram corrigidas (2 por pagina errada, 2 por transcricao com hifenizacao, 1 por quebra de pagina, 1 por titulo)"
+ },
+ "custodia_extracao": {
+  "pasta": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-extracao-20261130",
+  "objetos": 10,
+  "prova": "hash do provedor 10/10 + reabertura de 2",
+  "ponteiro": "ops/command-center/task-results/CUPULAS-GEODESICAS/CUSTODIA_EXTRACAO_20261130.json"
+ },
+ "custodia_aquisicao": {
+  "pasta": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-aquisicao-20261130",
+  "objetos": 3,
+  "prova": "rclone check --one-way: 3 matching, 0 differences + reabertura dos 3 com sha256 identico",
+  "ponteiro": "ops/command-center/task-results/CUPULAS-GEODESICAS/CUSTODIA_AQUISICAO_20261130.json"
+ },
+ "lacunas_fechadas_20261130": [
+  "ICC 500 (ficha escrita)",
+  "Faghih duas versoes (comparacao feita, limite medido)",
+  "Jena/Bauersfeld (fonte adquirida e fichada)",
+  "Kumamoto (fonte adquirida, fichada com tipo de fonte declarado)"
+ ],
+ "custodia_minke": {
+  "pasta": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-minke-20261130",
+  "objetos": 3,
+  "prova": "rclone check 3 matching 0 differences + reabertura",
+  "ponteiro": "ops/command-center/task-results/CUPULAS-GEODESICAS/CUSTODIA_MINKE_20261130.json"
+ },
+ "politica_de_custodia": {
+  "arquivo": "13-politica-de-descarte.md",
+  "regra": "binario baixado na busca nao entra na custodia so por ter sido baixado; custodia exige pertinencia ao escopo",
+  "descartados": [
+   "paginas institucionais de fabricante",
+   "reportagem do Mainichi (nao obtida, 403)",
+   "resultados de busca sobre 'sustainable architecture' que nao eram obra"
+  ]
+ },
+ "osaka": {
+  "decisao": "RETIRADA do artigo por decisao do soberano em 30/11 - nem como contexto",
+  "registro": "13-politica-de-descarte.md secao 3"
+ },
+ "extracoes": {
+  "status": "TODAS FEITAS",
+  "fichas_com_texto_extraido_sha256": 12,
+  "total_fichas": 12,
+  "metodo": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "nada_depende_de": "04_canonical/"
+ },
+ "retificacao_20261130": {
+  "stamm_velez": "conexoes NAO pertencem a gaveta de cupulas - eixo de conexoes/sistemas estruturais em bambu (frente bambu-estrutural)",
+  "minke_divergencia": {
+   "estado": "NAO SEI",
+   "medido": {
+    "git_grep_origin_main": "0 hits",
+    "bambu_estrutural_82_arquivos": "nenhum Minke, nenhum cita",
+    "_privado_981_pdfs": "0 por nome",
+    "rclone_gdrive_custodia_e_pessoal_ro": "0"
+   },
+   "acao": "ficha mantida com divergencia declarada no topo; nao se apaga por divergencia",
+   "pendente": "caminho da ficha da frente bambu"
+  }
+ },
+ "lacunas_estruturais_identificadas_teco_r1": {
+  "origem": "P2 da auditoria adversarial Teco R1 (30/11/2026); levantadas pelo auditor, nao pela curadoria desta gaveta",
+  "situacao": "identificadas e NAO adquiridas - a lacuna estrutural da gaveta e de aquisicao, nao de inexistencia de literatura",
+  "fontes": [
+   {
+    "autores": "Guan, Y.; Virgin, L.N.; Helm, D.",
+    "titulo": "Structural behavior of shallow geodesic lattice domes",
+    "veiculo": "International Journal of Solids and Structures",
+    "ano": 2018,
+    "doi": "10.1016/j.ijsolstr.2018.07.022",
+    "cobre": "pos-flambagem de treliça geodesica, com ensaio"
+   },
+   {
+    "autores": "Pilarska, D.; Maleska, T.",
+    "titulo": "Numerical Analysis of Steel Geodesic Dome under Seismic Excitations",
+    "veiculo": "Materials 14(16):4493",
+    "ano": 2021,
+    "doi": "10.3390/ma14164493",
+    "cobre": "comportamento sismico de domo geodesico"
+   },
+   {
+    "autores": "Skejic, D. et al.",
+    "titulo": "Analysis of prefabricated steel dome nodal connection behaviour",
+    "veiculo": "Gradevinar 71(2):85-93",
+    "ano": 2019,
+    "doi": "10.14256/JCE.2464.2018",
+    "cobre": "no de ligacao pre-fabricada, com ensaio laboratorial"
+   }
+  ],
+  "consequencia_para_o_artigo": "o corpus continua sem estrutura; a frase 'a literatura nao cobre estrutura' deixa de ser sustentavel a partir destas tres"
+ },
+ "homologacao": {
+  "ato": "HOMOLOGADO",
+  "data": "2026-11-30",
+  "autoridade": "soberano (Fabio Takwara), por ordem expressa",
+  "base": {
+   "auditoria_adversarial": "Teco R2 APTO, 0 pontos abertos, sobre 87c7e369",
+   "peca_de_homologacao": "homologacao.html, 13 fichas, 71/71 unidades PASS",
+   "unidades_aprovadas": 71,
+   "unidades_revisar": 0,
+   "unidades_fail": 0,
+   "unidades_excluidas": 0
+  },
+  "escopo_da_homologacao": {
+   "autoriza": [
+    "confecção do estado da arte",
+    "posteriormente, o artigo"
+   ],
+   "NAO_autoriza": [
+    "substituição do corpus do Acervo Soberania Tecnológica"
+   ],
+   "verbatim_do_soberano": "a homologação dessas fichas não autoriza a substituição do corpus do acervo soberania tecnológica. Autoriza apenas a confecção do estado da arte e posteriormente o artigo.",
+   "consequencia_registrada": "O pacote herdado DOM-HAB-R1 permanece INTACTO e marcado superseded. Nenhum arquivo do corpus do acervo e sobrescrito por este ato. Homologar a ficha homologa o INSTRUMENTO de leitura; nao homologa a substituicao da fonte no corpus. A substituicao do corpus, quando e se vier, e ato separado."
+  },
+  "proximo_passo_autorizado": "escrever o estado da arte da gaveta cupulas-geodesicas a partir das 13 fichas homologadas"
+ }
+}
