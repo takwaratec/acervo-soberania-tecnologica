@@ -1,6 +1,6 @@
 ---
 tipo_documental: estado-da-arte
-titulo: "Construir com bambu: o que 35 obras medem, e o que ainda não medem"
+titulo: "Construir com bambu: o que trinta e sete obras medem, e o que ainda não medem"
 estado_documental: em-revisao-documental
 gaveta: bambu-estrutural
 ano: 2026
@@ -8,9 +8,9 @@ data_revisao: 2026-12-02
 versao: 5
 versao_anterior: 4
 responsavel_curadoria: Fabio Takwara
-escopo: "35 fichas estruturais citadas (+ 3 de área vizinha declarada); ver MAPA_DE_LACUNAS_20261202.md"
-fontes_ancoradas: 35
-fidelidade_fontes: "21 PASS · 14 em revisão · 3 de área vizinha declarada"
+escopo: "37 fichas estruturais citadas (+ 3 de área vizinha declarada); ver MAPA_DE_LACUNAS_20261202.md"
+fontes_ancoradas: 37
+fidelidade_fontes: "23 PASS · 14 em revisão · 3 de área vizinha declarada"
 taxa_media_ancoragem: 0.72
 corpus_auditado: "85 fichas; auditoria TECO de 2026-12-02; ver conferencia/AUDITORIA_TECO_APLICADA_20261202.md"
 publico: "estudantes de engenharia e arquitetura iniciando em estruturas; leitor técnico não especialista"
@@ -18,7 +18,7 @@ estrutura: "Parte I em prosa (sem tabelas) · Parte II glossário técnico · Pa
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página, e a âncora foi testada contra o PDF por script"
 ---
 
-# Construir com bambu: o que 35 obras medem, e o que ainda não medem
+# Construir com bambu: o que trinta e sete obras medem, e o que ainda não medem
 
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem
 > está começando: explica cada medida antes de usar o número. A **Parte II** é um glossário técnico, para
@@ -178,6 +178,20 @@ O achado que vale mais que o número: **a ruptura nunca se dá no concreto**. El
 revestimento inteiro e a superfície do bambu (p. 51). Ou seja, o concreto não é o elo fraco; a interface é. E há
 um detalhe de execução que muda o desempenho: onde há nó, o nó funciona como cunha, reengaja o intertravamento e
 acrescenta cerca de **8%** de aderência — o nó, que atrapalha em outros contextos, aqui ajuda.
+
+Antes do revestimento, porém, a pergunta prática é outra: o que fazer para que o bambu não inche dentro do
+concreto antes de a peça endurecer. Há um trabalho da PUC-Rio, orientado por Ghavami, que testou exatamente isso
+— quatro grupos de corpos de prova, um sem recobrimento, um com epóxi, um com epóxi e areia, e um com **resina
+de poliuretano vegetal de óleo de mamona** (IMPERVEG UG 132 A). Mediu-se a variação de massa em imersão e
+secagem: os corpos nus variaram 13,3% e 15,8% (sem e com nó), os recobertos "pouca ou nenhuma variação", e a
+conclusão é categórica — *"o bambu não deve ser usado como reforço estrutural do concreto sem antes passar por
+um tratamento impermeabilizante"* (NACCACHE, s.d., pp. 11–13).
+
+Vale a precisão, porque é aqui que a leitura fácil erra: **esse trabalho mediu absorção de água, não
+aderência.** Resina de mamona impermeabiliza muito bem; se ela *melhora* a aderência é o que ninguém mediu — e
+há motivo para desconfiar, porque revestimentos espessos tendem a reduzir a aderência justamente por
+isolarem o bambu do concreto. Fica a lacuna nomeada: **o tratamento que impermeabiliza e o tratamento que
+adere nunca foram testados juntos.**
 
 ## O que acontece quando a árvore vira tábua
 
@@ -386,10 +400,29 @@ comportamento sísmico é limitado a **2,5** pela ISO 22156, e o próprio manual
 por falta de dados de redução de força `inbar-2025-manual-projeto-iso-22156` (p. 33). Um sistema que só pode contar
 com 1,5 de redução sísmica precisa de muito mais material do que o concreto, que conta com fatores maiores.
 
+Uma ressalva de método, e ela vale mais que o número. Esse ensaio foi feito em **mesa vibratória de escala
+reduzida**, e a aceleração foi medida com o **acelerômetro de um telefone celular**, porque o laboratório não
+tinha acelerômetros. O autor declara o expediente no resumo. Não é desqualificação — é o que a restrição de
+meios permitiu —, mas significa que o resultado mede uma tendência de escala, não uma resposta de protótipo.
+
+E há plataformas de ensaio sísmico no continente, ao contrário do que se costuma supor. A Universidade de los
+Andes, em Bogotá, opera dois simuladores unidirecionais, um deles com **4,5 × 4,5 m e capacidade de 50
+toneladas**; a Universidad del Valle, em Cali, tem mesa uniaxial para modelos de até uma tonelada. O que falta
+não é equipamento: é **modelo de bambu em escala real para pôr em cima dele**.
+
 ## O que vinte e quatro obras juntas revelam
 
 Chega-se ao ponto em que a maior contribuição deste texto não é o que ele reúne, mas o que ele revela como
 ausente. Cada ausência abaixo é uma obra que ninguém fez — e todas foram procuradas nas 24 fichas.
+
+**Ninguém mede a degradação alcalina no bambu.** Este é o mecanismo que a literatura nomeia e o corpus não
+mede. O cimento, ao hidratar, libera hidróxido de cálcio e o meio fica com pH acima de 12; nesse ambiente, a
+lignina e a hemicelulose da fibra vegetal são atacadas e a fibra perde resistência ao longo de meses e anos. Um
+trabalho de 2025 sobre aderência bambu-concreto resume o estado da questão sem meias palavras: *"havendo
+incompatibilidade do pH do concreto com o bambu que devido sua alcalinidade destrói a camada de fibras de
+celulose do bambu"* (SASAHARA, 2025, p. 21). É um ataque químico que começa no primeiro dia e não depende de
+clima úmido — diferente de cupim e fungo, que dependem. E nenhuma das 37 obras mede a perda de resistência da
+fibra nesse meio ao longo do tempo.
 
 **Ninguém mede durabilidade em série longa.** Há ensaios acelerados e há registro de patologia em obra, mas não há
 série de exposição longa com manutenção documentada. Os manuais de durabilidade enumeram as três causas de
@@ -674,7 +707,7 @@ máximo de conicidade por trecho `nec-2016-estruturas-guadua-equador` (p. 41).
 
 # PARTE III — Bibliografia (ABNT NBR 6023:2018)
 
-> **Como ler esta lista.** Quarenta e cinco entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
+> **Como ler esta lista.** Quarenta e sete entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
 > quando há; entidade quando a obra é institucional). Ao fim de cada uma vem a **marca de fidelidade**:
 > `PASS` — a ficha se comprovou no original; `REVISAO` — a fonte confere, mas uma afirmação específica precisa de
 > ajuste; `ÁREA VIZINHA` — a obra é de área próxima e só sustenta o que este texto declara expressamente.
@@ -769,6 +802,10 @@ Dissertação (Mestrado em Engenharia Civil) — Universidade Federal de Viçosa
 MINISTERIO DE DESARROLLO URBANO Y VIVIENDA (Equador). **NEC-SE-GUADÚA**: estructuras de Guadúa (GaK). Quito:
 MIDUVI, 2016. Norma ecuatoriana de la construcción. [PASS]
 
+NACCACHE, Anna Carolina Aiex. **Tratamentos do bambu como reforço em concreto**. Rio de Janeiro: Pontifícia
+Universidade Católica do Rio de Janeiro, Departamento de Engenharia Civil, [s.d.]. Orientador: Khosrow Ghavami.
+13 p. [PASS · fonte custodiada; mede absorção de água, não aderência]
+
 MONTOYA ARANGO, José Alejandro. **Procesos de secado de la especie de bambú Guadua angustifolia Kunth**. 2006.
 Tese (Doutorado) — Universität Hamburg, Hamburgo, 2006. [PASS]
 
@@ -833,6 +870,10 @@ Dissertação (Mestrado em Engenharia de Materiais) — Universidade Federal de 
 
 SANTOS, Carolina. **Poética e narrativa tectônica do bambu**: o ginásio The ARC e a prática construtiva
 brasileira. 2024. Tese (Doutorado em Arquitetura) — Universidade de Brasília, Brasília, 2024. [ÁREA VIZINHA]
+
+SASAHARA, Antonio Toshiharu. **Estudo da aderência do bambu ao concreto**. 2025. Trabalho de conclusão —
+Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Manaus, 2025. 64 p. [PASS · custodiada em
+2026-12-02]
 
 SCHARFENBERG, Eduardo. **Flexão em três espécies de bambu no Brasil**: efeito do nó e da espécie. 2024.
 Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2024. [REVISAO]
