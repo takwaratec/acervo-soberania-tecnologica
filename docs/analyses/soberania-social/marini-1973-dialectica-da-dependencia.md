@@ -3,10 +3,10 @@ tipo_documental: ficha-academica
 natureza: obra teórica — argumenta a partir de dados históricos de segunda mão; não levanta série própria
 titulo: Dialéctica de la dependencia
 autores: Ruy Mauro Marini
-instituicoes: ""
+instituicoes: 
 ano: 1973
-identificador: "edição mexicana de 1973 (Era) — sem DOI; obra em domínio público editorial não confirmado"
-edicao_conferida: "texto espanhol em 79 páginas ancoradas; 80 páginas no PDF, 2.548 blocos"
+identificador: edição mexicana de 1973 (Era) — sem DOI; obra em domínio público editorial não confirmado
+edicao_conferida: texto espanhol em 79 páginas ancoradas; 80 páginas no PDF, 2.548 blocos
 proveniencia: extrato ancorado por página (pdf_bloco), 79 páginas, 126.211 caracteres
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -195,7 +195,9 @@ precisão conceitual, a distinção entre dependência e situação colonial (p.
 
 **Referência ABNT:** MARINI, Ruy Mauro. *Dialéctica de la dependencia*. México: Era, 1973.
 
+
 ## Análise por seção da obra
+
 
 Faixa coberta: p.2 a p.24 · Seções: I (introdução metodológica, p.3), 1 (La integración al mercado mundial, p.8), 2 (El secreto del intercambio desigual, p.14 — corte em p.24).
 
@@ -316,7 +318,7 @@ Entre nações industriais, uma produtividade maior permite preços de produçã
 4. «…el mero hecho de que unas produzcan bienes que las demás no producen, o no lo pueden hacer con la misma facilidad, permite que las primeras eludan la ley del valor… configurando así un intercambio desigual.» (p.23) — "o simples fato de que umas produzam bens que as outras não produzem, ou não o podem fazer com a mesma facilidade, permite às primeiras eludir a lei do valor, configurando assim um intercâmbio desigual".
 5. «Trátase del recurso al incremento de valor intercambiado, por parte de la nación desfavorecida: sin impedir la transferencia operada…, esto permite neutralizarla total o parcialmente mediante el aumento del valor realizado.» (p.24) — "Trata-se do recurso ao incremento do valor intercambiado por parte da nação desfavorecida: sem impedir a transferência operada, isso permite neutralizá-la total ou parcialmente mediante o aumento do valor realizado".
 
-
+FAIXA=p.2 a p.24 · SECOES=3 · PALAVRAS=3522
 
 ---
 
@@ -415,6 +417,8 @@ O resultado repete o fundamento: reproduz-se a acumulação por superexploraçã
 2. «La industrialización latinoamericana no crea, por tanto, como en las economías clásicas, su propia demanda, sino que nace para atender a una demanda pre-existente, y se estructurará en función de los requerimientos de mercado procedentes de los países avanzados» (p. 47) — "a industrialização latinoamericana não cria, portanto, como nas economias clássicas, sua própria demanda, mas nasce para atender a uma demanda pré-existente e se estruturará em função dos requerimentos de mercado procedentes dos países avançados".
 3. «al no ser un elemento esencial del consumo individual del obrero, el valor de las manufacturas no determina el valor de la fuerza de trabajo» (p. 49) — "por não ser elemento essencial do consumo individual do operário, o valor das manufaturas não determina o valor da força de trabalho".
 4. «la economía industrial dependiente reproduce, en forma específica, la acumulación de capital basada en la superexplotación del trabajador» (p. 48) — "a economia industrial dependente reproduz, de forma específica, a acumulação de capital baseada na superexploração do trabalhador".
+
+FAIXA=p.24 a p.51 · SECOES=3 · PALAVRAS=2946
 
 **Bloco C** — fim da seção I (§6), seção II e subseções II.1 e II.2 (pp. 51–79). Original em espanhol; citações no original com aspas angulares, seguidas de tradução.
 
@@ -549,6 +553,8 @@ A conclusão golpeia a leitura etapista: a superexploração não é sobrevivên
 - «… la superexplotación no corresponde a una supervivencia de modos primitivos de acumulación de capital, sino que es inherente a ésta y crece correlativamente al desarrollo de la fuerza productiva del trabajo» (p. 76) — "… a superexploração não corresponde a uma sobrevivência de modos primitivos de acumulação de capital, mas é inerente a esta e cresce correlativamente ao desenvolvimento da força produtiva do trabalho".
 - «… las condiciones creadas por la superexplotación del trabajo en la economía capitalista dependiente tienden a obstaculizar su tránsito desde la producción de plusvalía absoluta a la de plusvalía relativa» (p. 78) — "… as condições criadas pela superexploração do trabalho na economia capitalista dependente tendem a obstaculizar seu trânsito da produção de mais-valia absoluta à de mais-valia relativa".
 - «… el fundamento de la dependencia es la superexplotación del trabajo» (p. 79) — "… o fundamento da dependência é a superexploração do trabalho".
+
+FAIXA=p.51 a p.79 · SECOES=4 · PALAVRAS=3862
 
 ## 10. O que esta obra permite e o que não permite afirmar
 
