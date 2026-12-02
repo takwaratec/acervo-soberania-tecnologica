@@ -1,0 +1,253 @@
+{
+ "SCHEMA": "TAKWARATEC/GAVETAS/1",
+ "STATUS": "VIGENTE",
+ "DATE": "2026-11-21",
+ "AUTORIDADE_QUE_RESOLVE": "FABIO_SOBERANO",
+ "ORIGEM": "declaracao do soberano em 2026-11-21: a frente bambu tem VARIAS gavetas (estrutural, tratamento, fitossanitário, carbono...); cada frente tem UMA gaveta custodiada no acervo; a mesma regra vale para os binarios",
+ "PRINCIPIO": "A gaveta e a unidade de custodia. Frente e quem trabalha; gaveta e onde o resultado mora.",
+ "REGRAS": [
+  "Todo material cientifico e passivel de homologacao cientifica vai para o acervo-soberania-tecnologica, dentro da gaveta do seu tema.",
+  "Cada frente declara a gaveta de destino; o acervo e o repositorio da verdade cientifica.",
+  "Fichas de temas diferentes NAO se misturam na mesma gaveta: bambu estrutural recebe engenharia e ensaios estruturais; artigo de tratamento vai em tratamento.",
+  "Binarios obedecem a mesma regra da ficha: binario de bambu estrutural fica na pasta de bambu estrutural no Drive, e assim por diante.",
+  "Tabelas e figuras EXTRAIDAS de artigos sao custodia binaria/sigilosa: ficam no Drive, NUNCA no acervo publico.",
+  "Do artigo pode-se extrair dado e produzir tabela PROPRIA; o que nunca se leva ao publico e o extrato original (tabela, figura, imagem de pagina)."
+ ],
+ "RAIZ_DA_GAVETA": "docs/analyses/<gaveta>/",
+ "REPO_DA_GAVETA": "takwaratec/acervo-soberania-tecnologica",
+ "REPO_DO_BINARIO": "Drive (custodia privada), na pasta homonima da gaveta",
+ "CUSTODIA_PRIVADA": "_privado/",
+ "GAVETAS_VIGENTES": [
+  {
+   "gaveta": "bambu-estrutural",
+   "tema": "bambu: engenharia, ensaios, propriedades mecanicas, CLB, laminado, cola, vigas, paineis",
+   "nao_e": "tratamento, fitossanitario, carbono",
+   "medido_em": "2026-11-21",
+   "fichas": 74
+  },
+  {
+   "gaveta": "pu-vegetal",
+   "tema": "poliuretano vegetal, resinas, adesivos de origem vegetal",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 41
+  },
+  {
+   "gaveta": "reforma-agraria-agrofloresta",
+   "tema": "reforma agraria, agrofloresta",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 71
+  },
+  {
+   "gaveta": "fundamentos",
+   "tema": "fundamentos do sistema construtivo",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 22
+  },
+  {
+   "gaveta": "bioeconomia-amazonica",
+   "tema": "bioeconomia amazonica",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 18
+  },
+  {
+   "gaveta": "tecnologia-takwara",
+   "tema": "tecnologia TakwaraTec",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 18
+  },
+  {
+   "gaveta": "visao-do-autor",
+   "tema": "visao do autor",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 18
+  },
+  {
+   "gaveta": "politica-habitacional",
+   "tema": "politica habitacional",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 15
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "tema": "cooperacao Brasil-China",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 14
+  },
+  {
+   "gaveta": "respaldo-academico",
+   "tema": "respaldo academico",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 14
+  },
+  {
+   "gaveta": "percecao-social",
+   "tema": "percepcao social",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 9
+  },
+  {
+   "gaveta": "arquitetura-vernacular",
+   "tema": "arquitetura vernacular",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 7
+  },
+  {
+   "gaveta": "habitacao-social",
+   "tema": "habitacao social",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 7
+  },
+  {
+   "gaveta": "avaliacao-pos-ocupacao",
+   "tema": "avaliacao pos-ocupacao",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 5
+  },
+  {
+   "gaveta": "grandes-obras-amazonia",
+   "tema": "grandes obras na Amazonia",
+   "nao_e": null,
+   "medido_em": "2026-11-21",
+   "fichas": 4
+  },
+  {
+   "gaveta": "bambu-tratamento",
+   "tema": "bambu: tratamento quimico e convencional — preservantes, boratos, sais de cobre, CCA/CCB, vernizes, acrilicos, isocianatos e exposicao ocupacional da cadeia de tratamento",
+   "nao_e": "tratamento sem aditivo (gaveta bambu-tratamento-sustentavel: so calor, so vapor, pirolenhoso, tanino, sal); estrutural; fitossanitario",
+   "subdivisoes": [
+    {
+     "nome": "boro",
+     "caminho": "docs/analyses/boro",
+     "fichas": 14,
+     "arquivos_md": 35,
+     "fichas_por_tipo": {
+      "ficha-academica": 7,
+      "ficha-tecnica-de-produto": 6,
+      "ficha-cientifica": 1
+     },
+     "origem": "frente BORO, absorvida por BAMBU-SCIENCE em 2026-11-28"
+    },
+    {
+     "nome": "cobre",
+     "caminho": "docs/analyses/cobre",
+     "fichas": 12,
+     "arquivos_md": 68,
+     "fichas_por_tipo": {
+      "ficha-cientifica": 12
+     },
+     "origem": "frente COBRE, absorvida por BAMBU-SCIENCE em 2026-11-28"
+    }
+   ],
+   "medido_em": "2026-11-28",
+   "fichas": 26,
+   "estado_documental": {
+    "em-revisao-documental": 26,
+    "homologado-documentalmente": 0
+   },
+   "como_foi_medido": "git ls-tree -r --name-only origin/main docs/analyses/boro docs/analyses/cobre -> 103 .md; tipo_documental e estado_documental lidos do front matter de CADA arquivo (ficha-* = ficha). Contar arquivos dentro de fichas/ superestima: a pasta tem norma, manual e ficha-de-produto misturados.",
+   "nota": "26 e o numero de FICHAS (tipo_documental ficha-*); 103 e o de arquivos .md. A contagem anterior de 32 vinha de contar arquivos nas pastas fichas/ — errada, corrigida por medicao campo a campo."
+  },
+  {
+   "gaveta": "personalidades-maturana-varela",
+   "tema": "nucleo epistemologico Maturana-Varela: autopoiese, enacao, biologia do conhecer; fundamentacao do eixo social",
+   "nao_e": "soberania social, Graeber-Wengrow, desigualdade; bambu; ATHIS",
+   "medido_em": "2026-11-28",
+   "fichas": 17,
+   "artefatos_documentais": 17,
+   "binarios": 6,
+   "lote": "LOTE_02_NUCLEO_MATURANA_VARELA_R1",
+   "localizacao_privada": "_privado/personalidades/LOTE_02_NUCLEO_MATURANA_VARELA_R1",
+   "estado_documental": "HOMOLOGACAO_PARCIAL_DOCUMENTADA",
+   "nota": "registrado em 2026-11-28 apos auditoria interna: o lote existia no disco desde 2026-09-20 sem registro em catalogo nem em frente; fiscalizado pelo parecer 17"
+  }
+ ],
+ "GAVETAS_DECLARADAS_SEM_CONTEUDO_MEDIDO": [
+  {
+   "gaveta": "bambu-tratamento",
+   "tema": "tratamento de bambu SINTETICO/QUIMICO: preservante de sintese (CCB, CCA, boro), impregnacao sob pressao, PDMS e demais compostos sinteticos",
+   "estado": "SEM_FICHAS_MEDIDAS",
+   "nota": "ATO DO SOBERANO 2026-11-26: a divisao do tratamento e por ORIGEM do agente, nao por funcao. Composto sintetico vai aqui com ou sem funcao biocida — o PDMS e sintetico, logo e daqui."
+  },
+  {
+   "gaveta": "bambu-tratamento-sustentavel",
+   "tema": "tratamento de bambu SEM aditivo de sintese biocida: vapor saturado (com pirolenhoso, tanino, sal ou so vapor), termorretificacao, extrato pirolenhoso, licor, bi-oleo",
+   "estado": "SEM_FICHAS_MEDIDAS",
+   "nota": "ATO DO SOBERANO 2026-11-26: o criterio de particao e O QUE SATURA, nao a temperatura. Vapor saturado e termorretificacao entram aqui; PDMS e CASO A PARTE (aditivo sintetico sem funcao biocida), sem endereco definido."
+  },
+  {
+   "gaveta": "bambu-fitossanitario",
+   "tema": "fitossanitario: pragas, coleobrocas, patologias do bambu",
+   "estado": "SEM_FICHAS_MEDIDAS",
+   "nota": "o soberano declarou a vertical; a gaveta ainda nao existe no acervo"
+  },
+  {
+   "gaveta": "bambu-carbono",
+   "tema": "carbono do bambu do estoque ao produto: estoque, sequestro, produtos de carbono, biochar, materiais de carbono, cinza, carvao e carvao ativado",
+   "estado": "SEM_FICHAS_MEDIDAS",
+   "nota": "ATO DO SOBERANO 2026-11-26: gaveta ABRE com escopo declarado (nao e pergunta em aberto). Fronteira com outros usos: o que vira carbono e da carbono; o que queima para gerar calor (forno, fogao, microreator) e da gaveta de outros usos."
+  },
+  {
+   "gaveta": "soberania-social",
+   "tema": "desigualdade, territorio e politica publica: Darcy Ribeiro, Milton Santos, Florestan Fernandes, Paulo Freire; Graeber & Wengrow como conteudo absorvido; Brasil-China para geopolitica",
+   "nao_e": "cobre, bambu (estrutural/tratamento/fitossanitario/carbono), pu-vegetal e boro — nenhum deles entra nesta gaveta",
+   "estado": "SEM_FICHAS_MEDIDAS",
+   "nota": "gaveta aberta por ordem do soberano em 2026-11-26 (frente SOBERANIA-SOCIAL). Nasce com README e sem ficha medida; o recorte aprovado e o eixo social de 192 fichas, que hoje vivem em outras gavetas e serao reprocessadas pelo MTCC/FICHA/2 antes de entrar aqui."
+  },
+  {
+   "gaveta": "saneamento",
+   "tema": "saneamento municipal sob pressao turistica sazonal: esgotamento sanitario, abastecimento, residuos, drenagem; capacidade de suporte e populacao flutuante; alternativas descentralizadas (banheiro seco, fossa biodigestora, tanque septico, wetland, filtro); raio-X nacional",
+   "estado": "SEM_FICHAS_MEDIDAS",
+   "nota": "gaveta criada em 2026-12-02 no mesmo ato do registro da frente SANEAMENTO: o validar_gaveta do runner recusa escopo em gaveta fora do catalogo, e escopo no vacuo e lock de caminho para lugar nenhum. Corpus medido: 95 obras na varredura MTCC-SANEAMENTO-VARREDURA-20261202-R1 (commit e2a89b41); 0 ficha produzida, porque a etapa vigente e custodia antes da ficha."
+  }
+ ],
+ "NOTA_DE_MEDICAO": "As contagens acima sao o retrato do acervo em 2026-11-21, medidas por `find docs/analyses/<gaveta> -name '*.md'`. Contagem ao lado de lista que cresce envelhece: se divergir do diretorio, o diretorio e que vale.",
+ "O_QUE_O_MOTOR_MEDE": [
+  "gaveta declarada por frente EXISTE em docs/analyses/ (ou esta em GAVETAS_DECLARADAS_SEM_CONTEUDO_MEDIDO)",
+  "a RAIZ da gaveta e o escopo de escrita, nao uma subpasta inventada",
+  "nenhuma frente declara gaveta de tema que outra ja cobre, sem particao explicita"
+ ],
+ "ATO_DO_SOBERANO_20261126": {
+  "autoridade": "FABIO_SOBERANO, instrucao direta em 2026-11-26",
+  "atos": [
+   "o frente Bambu se REGISTRA no portal/LIDIA (feito: REGISTRO_FRENTES + declaracoes/BAMBU.json, portal LIBERADO em 3 declaracoes)",
+   "o PR #137 NAO sera medido antes de o soberano ver o HTML das fichas",
+   "a gaveta bambu-carbono ABRE",
+   "a gaveta de tratamento se divide em CONVENCIONAL e SUSTENTAVEL, nas duas gavetas",
+   "o pirolenhoso vai para tratamento sustentavel, separado do pu-vegetal",
+   "criterio de particao do tratamento: O QUE SATURA, nao a temperatura — vapor saturado e termorretificacao vao para a sustentavel; PDMS e caso a parte",
+   "laroque-2022 (pinus) fica na gaveta sustentavel como referencia comparativa, com nota de escopo",
+   "bambu-carbono ABRE com escopo decidido: estoque, sequestro, produtos de carbono, biochar, materiais de carbono, cinza, carvao e carvao ativado",
+   "PDMS vai para bambu-tratamento (sintetico/quimico): composto sintetico nao e organico nem natural; criterio e origem do agente"
+  ]
+ },
+ "ATO_DO_SOBERANO_20261128": {
+  "autoridade": "FABIO_SOBERANO, instrucao direta em 2026-11-28",
+  "atos": [
+   "BAMBU-SCIENCE e BAMBU-BAMBUSC sao UMA SO frente: 'Bambu Science' nomeia o periodico, mas a frente e a ciencia do bambu em todos os contextos",
+   "a frente BAMBU-BAMBUSC nao e cabivel e nao deve existir como frente",
+   "o registro passa a ter a frente BAMBU-SCIENCE; a entrada BAMBU de 2026-11-26 foi retirada (nome errado em frente que nao deveria existir)"
+  ],
+  "consequencia": "as fontes do site bambusc.org.br entram pela frente BAMBU-SCIENCE, na custodia de fontes documentais ja declarada, sem frente propria"
+ },
+ "ATO_DO_SOBERANO_20261202": {
+  "autoridade": "FABIO_SOBERANO, instrucao direta em 2026-12-02 (telegram-7571)",
+  "atos": [
+   "registrar a frente SANEAMENTO no registro vivo R4 e passar a custodia do material antes da producao das fichas",
+   "a gaveta docs/analyses/saneamento/ nasce no mesmo ato, declarada SEM_FICHAS_MEDIDAS"
+  ],
+  "consequencia": "a frente declara docs/analyses/saneamento/** como escopo; o README da gaveta nomeia o objeto, o que fica fora e o limite de custodia de 42 obras sem PDF em disco nem no Drive"
+ }
+}
