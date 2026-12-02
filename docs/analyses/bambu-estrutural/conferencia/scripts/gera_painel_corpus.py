@@ -45,13 +45,28 @@ GHAVAMI9 = {
 }
 
 
+ELIM = pathlib.Path("/tmp/wtcobre/docs/analyses/bambu-estrutural/conferencia/ELIMINACOES.json")
+
+
+def eliminadas():
+    if not ELIM.exists():
+        return set()
+    try:
+        return {x["slug"] for x in json.loads(ELIM.read_text(encoding="utf-8"))}
+    except Exception:
+        return set()
+
+
 def ler_fichas():
     out = []
+    fora = eliminadas()
     for f in sorted(BASE.glob("*.md")):
         t = f.read_text(encoding="utf-8")
         m = re.match(r"^---\n(.*?)\n---\n", t, re.S)
         fm = yaml.safe_load(m.group(1)) if m else {}
         if fm.get("tipo_documental") not in FICHA_TIPOS:
+            continue
+        if f.stem in fora:
             continue
         fonte = str(fm.get("fonte_lida", "")) + str(fm.get("fonte_primaria", ""))
         if "puc-rio-orientados" in fonte or f.stem in GHAVAMI9:
@@ -163,6 +178,7 @@ input {{ padding:8px 11px; border:1px solid var(--line); border-radius:7px; font
 
 <div class="grid">
   <div class="card"><div class="n">{total}</div><div class="l">fichas no corpus</div></div>
+  <div class="card"><div class="n" style="color:{CORES['fail']}">{len(eliminadas())}</div><div class="l">eliminadas (com rastro)</div></div>
   <div class="card"><div class="n">{por_origem.get("Ghavami (9 obras orientadas)", 0)}</div><div class="l">obras de Ghavami (2ª rodada)</div></div>
   <div class="card"><div class="n">{por_origem.get("Lote 2 (2026-12-01)", 0)}</div><div class="l">lote 2</div></div>
   <div class="card"><div class="n">{por_origem.get("Núcleo anterior", 0)}</div><div class="l">núcleo anterior</div></div>

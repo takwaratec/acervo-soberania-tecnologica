@@ -6,15 +6,22 @@ ano: 2023
 identificador_tecnico: BambuBR e PET Madeira, material de palestra
 estado_documental: em-revisao-documental
 fonte_primaria: captura integral conferida
-data_revisao: 2026-07-14
+data_revisao: '2026-12-02'
 responsavel_curadoria: Fabio Takwara
-fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2023-gauss-tratamentos-bambu-palestra/original.pdf"
-hash_sha256: "e00f8cb9c5fb6aae8349b2521047b0fdae9dd2cc1e81efb8f0b66e25a107f84e"
+fonte_lida: fontes-documentais/chatbot-takwara-2026-07-14/2023-gauss-tratamentos-bambu-palestra/original.pdf
+hash_sha256: e00f8cb9c5fb6aae8349b2521047b0fdae9dd2cc1e81efb8f0b66e25a107f84e
 fonte_bytes: 136685
-pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2023-gauss-tratamentos-bambu-palestra"
-hash_verificado_em: "2026-11-30"
-nota_de_leitura: "LEITURA INTEGRAL em 2026-11-30, sobre o PDF de 12 páginas (136.685 b, sha256 conferido). O arquivo é roteiro/expansão de material didático da palestra, não transcrição; o texto declara isso na abertura."
-
+pacote_fonte_privado: fontes-documentais/chatbot-takwara-2026-07-14/2023-gauss-tratamentos-bambu-palestra
+hash_verificado_em: '2026-11-30'
+nota_de_leitura: LEITURA INTEGRAL em 2026-11-30, sobre o PDF de 12 páginas (136.685
+  b, sha256 conferido). O arquivo é roteiro/expansão de material didático da palestra,
+  não transcrição; o texto declara isso na abertura.
+gaveta: bambu-preservacao (registro)
+classe_documental: material-didatico
+fora_da_contagem_de_obra: true
+nota_de_gaveta: Apresentação de palestra sobre tratamentos de bambu. Organiza vocabulário
+  e decisões práticas; não apresenta resultados próprios verificáveis. Não entra na
+  contagem de fichas de obra.
 ---
 
 # Tratamentos para bambu — material de palestra

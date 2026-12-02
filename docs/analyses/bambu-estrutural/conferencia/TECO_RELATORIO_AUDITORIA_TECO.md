@@ -1,3 +1,15 @@
+---
+tipo_documental: instrumento-de-pesquisa
+titulo: "Relatório da auditoria TECO de 2026-12-02 — 86 fichas do corpus bambu-estrutural"
+estado_documental: em-revisao-documental
+gaveta: bambu-estrutural
+ano: 2026
+data_revisao: 2026-12-02
+responsavel_curadoria: Fabio Takwara
+identificador: "auditoria TECO 2026-12-02 do corpus bambu-estrutural"
+declaracao_ia: "relatório produzido por auditor delegado (IA) sobre os PDFs custodiados; cada veredito reconferido pelo curador"
+---
+
 # RELATÓRIO — AUDITORIA TECO
 
 **Corpus:** 86 fichas do eixo `bambu-estrutural` em `/tmp/wtcobre/docs/analyses/bambu-estrutural/`

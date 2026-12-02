@@ -194,15 +194,8 @@
  "ficha-liu-2015-pb-moso-fitorremediacao": {
   "fidelidade": "REVISAO",
   "tema": "fora",
-  "decisao": "sai-da-contagem",
+  "decisao": "movida para bambu-materiais",
   "taxa": 0.46,
-  "hash_ok": true
- },
- "ficha-rocket-stove-cfd": {
-  "fidelidade": "REVISAO",
-  "tema": "fora",
-  "decisao": "eliminar",
-  "taxa": 0.51,
   "hash_ok": true
  },
  "gauss-2020-tratamento-preservativo-modificacao-quimica": {
@@ -215,7 +208,7 @@
  "gauss-2023-tratamentos-bambu-palestra": {
   "fidelidade": "INCONCLUSIVO",
   "tema": "fora",
-  "decisao": "sai-da-contagem",
+  "decisao": "registro-documental",
   "taxa": 0.33,
   "hash_ok": true
  },
@@ -255,12 +248,11 @@
   "hash_ok": true
  },
  "inbar-bru-v6n2-2025": {
-  "fidelidade": "REVISAO",
+  "fidelidade": "INCONCLUSIVO",
   "tema": "estrutural",
-  "decisao": "sai-da-contagem",
+  "decisao": "registro-documental",
   "taxa": 0.0,
-  "hash_ok": true,
-  "nota": "§6 a reescrever com página/literal"
+  "hash_ok": true
  },
  "iso-22156-2022-capacidade-ligacoes": {
   "fidelidade": "REVISAO",
@@ -427,7 +419,7 @@
  "pandoli-ghavami-sa-2023-microrreator-bambu": {
   "fidelidade": "INCONCLUSIVO",
   "tema": "fora",
-  "decisao": "sai-da-contagem",
+  "decisao": "movida para bambu-materiais",
   "taxa": 0.38,
   "hash_ok": true
  },
@@ -604,6 +596,13 @@
   "tema": "fora",
   "decisao": "mudar-gaveta (pendente)",
   "taxa": 0.77,
+  "hash_ok": true
+ },
+ "ficha-rocket-stove-cfd": {
+  "fidelidade": "ELIMINADA",
+  "tema": "fora",
+  "decisao": "eliminada em 2026-12-02",
+  "taxa": 0.17,
   "hash_ok": true
  }
 }

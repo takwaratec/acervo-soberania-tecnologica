@@ -6,14 +6,19 @@ ano: 2025
 identificador_tecnico: Volume 6, issue 2, June 2025
 estado_documental: em-revisao-documental
 fonte_primaria: edição integral conferida
-data_revisao: 2026-07-14
+data_revisao: '2026-12-02'
 responsavel_curadoria: Fabio Takwara
-fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2025-inbar-bamboo-rattan-update-v6n2/original.pdf"
-hash_sha256: "1d5294cb838eff68787db7f4adac509441ca2ce6649b27148dd273456a28bd6a"
+fonte_lida: fontes-documentais/chatbot-takwara-2026-07-14/2025-inbar-bamboo-rattan-update-v6n2/original.pdf
+hash_sha256: 1d5294cb838eff68787db7f4adac509441ca2ce6649b27148dd273456a28bd6a
 fonte_bytes: 16587975
-pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2025-inbar-bamboo-rattan-update-v6n2"
-hash_verificado_em: "2026-11-28"
-
+pacote_fonte_privado: fontes-documentais/chatbot-takwara-2026-07-14/2025-inbar-bamboo-rattan-update-v6n2
+hash_verificado_em: '2026-11-28'
+gaveta: bambu-estrutural (registro)
+classe_documental: registro-documental
+fora_da_contagem_de_obra: true
+nota_de_gaveta: 'Boletim institucional do INBAR (v. 6, n. 2, 2025). Não é obra de
+  pesquisa: registra prioridades institucionais e aponta fontes primárias. Não entra
+  na contagem de fichas de obra.'
 ---
 
 # *Bamboo and Rattan Update* — junho de 2025
