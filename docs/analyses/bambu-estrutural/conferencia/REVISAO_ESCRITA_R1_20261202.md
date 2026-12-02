@@ -97,3 +97,41 @@ pilha: OK · ** cru: 0 · externos: 0 · links resolvem: True · travessões no 
 - tabelas agora vão em contêiner com rolagem própria, então a página não estoura: **375 = 375**.
 
 `validate_frontmatter.py` não vê nada disso — ele lê cabeçalho. O portão do render é o que faltava.
+
+## 7. Passagem 2 — a leitura do filho do autor
+
+O leitor que identificou o texto como gerado por IA em segundos entregou, por escrito, as marcas que viu. É a
+leitura humana que nenhum script substitui: ele apontou **estilo**, e a conclusão dele é a mais correta do
+processo — *"essas mudanças tratam de marcas de estilo; elas não permitem concluir se o texto foi ou não
+escrito com IA"*. Marca de estilo não decide autoria; ela só remove o que denuncia.
+
+Cinco apontamentos, cinco decisões:
+
+| # | Apontamento | Decisão | O que mudou no texto |
+|---|---|---|---|
+| 1 | tom dramático: "a diferença não está na planta: está na regra" | **acatado** | "A diferença decorre dos critérios de cálculo de cada norma, não da planta." |
+| 2 | metáfora: "quatro em cada dez unidades de rigidez evaporam" | **acatado** | descrição do efeito, com os três percentuais preservados: "Na condição mais úmida ensaiada, a rigidez medida fica em pouco mais da metade da que a peça seca apresenta." |
+| 3 | absolutos: "ninguém mede" | **acatado no diagnóstico, corrigido de outro modo** | os cinco títulos passaram a **"O corpus não mede…"**. Ver a nota abaixo |
+| 4 | conclusão maior que a evidência: "resistência suficiente × sistema insuficiente" | **acatado como formulação, preservado como conteúdo** | virou hipótese declarada, com o apoio à vista e o limite nomeado |
+| 5 | slogan de produção: "caro por desenho de cadeia" | **acatado** | "tem o custo determinado por esses dois fatores" — rendimento e adesivo importado, que estavam medidos ao lado |
+
+**Nota sobre o item 3 — por que não "permanece pouco documentado".** O defeito era de **escopo**, não de força:
+o título afirmava sobre o mundo ("ninguém mede") o que só valia sobre o corpus. A correção que nomeia o universo
+— "O corpus não mede X", seguido da frase que diz que X foi procurado nas 52 fichas e que a busca externa achou
+o que achou — é **mais forte e conferível** do que a original. "Pouco documentado" troca uma afirmação
+falsificável por uma que ninguém pode medir: não se sabe quanto é pouco. O mesmo ajuste foi feito em uma frase
+do corpo ("o que ninguém mediu" → "o que nenhuma das 52 obras mediu").
+
+**Nota sobre o item 4 — o que sobrou da tese.** "Há mais dados sobre material do que sobre sistemas" é verdade
+e é banal: qualquer manual diz. O juízo que o corpus acrescenta foi mantido, mas **declarado como hipótese**,
+com as três decisões de projeto que a sustentam (orientação das lâminas, conexão, manutenção) e com o limite
+dito em voz alta: nenhuma das 52 obras mediu o sistema inteiro. Apagar o juízo seria perder a contribuição;
+mantê-lo como resultado seria afirmar demais. Hipótese declarada é o lugar certo.
+
+**Sobre o amortecimento (item 6 da leitura dele).** A ressalva pedida já estava no texto desde a v5: "esse
+número é de **material**, medido em um segmento de 0,33 a 1 m, sem ligação nenhuma. Numa estrutura real, o
+amortecimento vem sobretudo das ligações e do atrito entre componentes." Nada a acrescentar; conferido.
+
+**Integridade depois desta passagem:** citações de ficha inalteradas; números idênticos, exceto a contagem
+"52 obras", que ganhou uma ocorrência na nova frase da hipótese. Travessões seguem em 33 no texto renderizado;
+`**` cru em 0; 375 px sem transbordo.

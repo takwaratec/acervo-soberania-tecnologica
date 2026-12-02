@@ -39,13 +39,11 @@ umidade ela estava** e **por qual norma foi ensaiada**. Trocar qualquer uma das 
 A demonstração mais direta está numa comparação internacional de normas. A mesma *Guadua angustifolia*, no
 mesmo teor de 12% de umidade, é dimensionada com **15 MPa** de resistência à flexão na Colômbia e no Equador
 e com **5 MPa** no Peru `marcal-2018-normas-internacionais-bambu` (p. 122). Um fator de três entre países que
-compartilham o mesmo bambu, o mesmo clima e a mesma engenharia. A diferença não está na planta: está na regra
-com que se mediu.
+compartilham o mesmo bambu, o mesmo clima e a mesma engenharia. A diferença decorre dos critérios de cálculo de cada norma, não da planta.
 
 A segunda escolha é a umidade, e ela pesa mais do que se imagina. O módulo de elasticidade de uma tábua de
 bambu cai **20,5%** quando o teor de água passa de seco para 4,5%, **28,4%** a 10% e **41,5%** a 23%
-`ficha-efecto-humedad-guadua-gutierrez-2014` (p. 94). Quatro em cada dez unidades de rigidez evaporam com a
-água. Há também uma segunda armadilha embutida aí: a umidade de equilíbrio do bambu depende da umidade do ar, e a
+`ficha-efecto-humedad-guadua-gutierrez-2014` (p. 94). Na condição mais úmida ensaiada, a rigidez medida fica em pouco mais da metade da que a peça seca apresenta. Há também uma segunda armadilha embutida aí: a umidade de equilíbrio do bambu depende da umidade do ar, e a
 mesma peça que está a 12% num galpão seco fica a 18% numa obra em Manaus, sem ter molhado.
 
 A terceira escolha é a norma de ensaio: onde se apoia o corpo de prova, com que velocidade se carrega, se o
@@ -176,7 +174,7 @@ secagem: os corpos nus variaram 13,3% e 15,8% (sem e com nó), os recobertos "po
 um tratamento impermeabilizante"* (NACCACHE, s.d., pp. 11–13).
 
 Vale a precisão, porque é aqui que a leitura fácil erra: **esse trabalho mediu absorção de água, não
-aderência.** Resina de mamona impermeabiliza muito bem; se ela *melhora* a aderência é o que ninguém mediu, e há motivo para desconfiar, porque revestimentos espessos tendem a reduzir a aderência justamente por
+aderência.** Resina de mamona impermeabiliza muito bem; se ela *melhora* a aderência é o que nenhuma das 52 obras mediu, e há motivo para desconfiar, porque revestimentos espessos tendem a reduzir a aderência justamente por
 isolarem o bambu do concreto. Fica a lacuna nomeada: **o tratamento que impermeabiliza e o tratamento que
 adere nunca foram testados juntos.**
 
@@ -238,10 +236,7 @@ E há um número que explica por que o laminado custa o que custa, e ele vinha f
 colmo de bambu gigante, o rendimento em ripas é de **31,34%**: para cada 1,68 m³ de ripa saem **3,68 m³ de
 aparas e serragem** `drumond-wiedman-2017-bambus-no-brasil` (fólio 445). Dois terços do colmo viram resíduo antes
 de virar peça. E o insumo que faz a cola, o adesivo estrutural, é, segundo o mesmo levantamento, **importado da
-Alemanha** (fólio 447). Um produto que depende de insumo importado e aproveita um terço da matéria-prima não é
-barato por falta de tecnologia: é caro por desenho de cadeia.
-
-Não por acaso, as quatro vigas mistas dessa mesma tese romperam **todas por delaminação do laminado**, e foi a posição da delaminação que decidiu se a viga chegava a 19,23 kN ou parava em 15,03 kN (tese 167; PDF 194). O elo
+Alemanha** (fólio 447). Um produto que depende de insumo importado e aproveita um terço da matéria-prima tem o custo determinado por esses dois fatores. As quatro vigas mistas dessa mesma tese romperam **todas por delaminação do laminado**, e foi a posição da delaminação que decidiu se a viga chegava a 19,23 kN ou parava em 15,03 kN (tese 167; PDF 194). O elo
 fraco do produto engenheirado não é a ligação com o concreto: é a cola entre ripas de bambu.
 
 ## A lâmina decide mais que a espécie
@@ -447,7 +442,7 @@ colado**: os ensaios existentes são de bambu em colmo. É aí que a lacuna é r
 Chega-se ao ponto em que a maior contribuição deste texto não é o que ele reúne, mas o que ele revela como
 ausente. Cada ausência abaixo é uma obra que **este corpus** não contém, e todas foram procuradas nas 52 fichas citadas. Isso não é o mesmo que dizer que ninguém, no mundo, a fez: a busca externa de 2026-12-02 encontrou, para duas delas, trabalho fora do acervo. A diferença entre "não medido aqui" e "não medido" é a diferença entre um mapa honesto e um mapa que se confunde com o território.
 
-**Ninguém mede a degradação alcalina no bambu.** Este é o mecanismo que a literatura nomeia e o corpus não
+**O corpus não mede a degradação alcalina no bambu.** Este é o mecanismo que a literatura nomeia e o corpus não
 mede. O cimento, ao hidratar, libera hidróxido de cálcio e o meio fica com pH acima de 12; nesse ambiente, a
 lignina e a hemicelulose da fibra vegetal são atacadas e a fibra perde resistência ao longo de meses e anos. Um
 trabalho de 2025 sobre aderência bambu-concreto resume o estado da questão sem meias palavras: *"havendo
@@ -455,20 +450,20 @@ incompatibilidade do pH do concreto com o bambu que devido sua alcalinidade dest
 celulose do bambu"* (SASAHARA, 2025, p. 21). É um ataque químico que começa no primeiro dia e não depende de clima úmido, diferente de cupim e fungo, que dependem. E nenhuma das 52 obras deste corpus mede a perda de resistência
 da fibra nesse meio ao longo do tempo.
 
-**Ninguém mede durabilidade em série longa.** Há ensaios acelerados e há registro de patologia em obra, mas não há
+**O corpus não mede durabilidade em série longa.** Há ensaios acelerados e há registro de patologia em obra, mas não há
 série de exposição longa com manutenção documentada. Os manuais de durabilidade enumeram as três causas de deterioração, a saber, besouro, cupim e fungo, e fixam o limiar de umidade da podridão em **20%**
 `kaminski-2016-durabilidade-preservacao-bambu` (p. 7), mas a coluna de vida útil por exposição é, por admissão do
 próprio manual, **inferida da madeira**, não medida em bambu.
 
-**Ninguém mede valor de projeto de forma uniforme.** A norma equatoriana entrega admissíveis; a ISO entrega
+**O corpus não mede valor de projeto de forma uniforme.** A norma equatoriana entrega admissíveis; a ISO entrega
 capacidades com FS; a academia entrega médias. Nenhuma das três entrega o que um projetista brasileiro precisa,
 que é um valor característico com coeficiente de minoração calibrado para o nosso material.
 
-**Ninguém mede transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo, e a obra
+**O corpus não mede transferência entre espécies.** Quase toda medição mecânica é de uma espécie por estudo, e a obra
 mais citável do corpus ensaia **dois colmos por espécie**, limitação que o próprio autor registra
 `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7), e com dois colmos não se estima variação.
 
-**Ninguém mede o elo que interessa a quem constrói no Norte do Brasil.** O corpus mede compressão de ripa em
+**O corpus não mede o elo que interessa a quem constrói no Norte do Brasil.** O corpus mede compressão de ripa em
 laboratório do Sudeste, mede painel em bancada, mede patologia em um quiosque no Acre. Não mede a cadeia entre
 eles: não há sequência que vá do colmo colhido na floresta amazônica ao elemento estrutural instalado com controle
 de qualidade. O que existe são revisões que apontam a *Guadua acreana* como compatível com as espécies consagradas
@@ -490,9 +485,7 @@ Não autoriza afirmar que o material está pronto para escala. Falta valor de pr
 serviço, falta produtividade medida, falta ensaio de conexão em escala real com protocolo comum.
 
 Um último ponto, e é o que este acervo acrescenta ao que já se publica sobre bambu. A literatura técnica mede bem
-o material isolado e mede mal o sistema em que ele entra. Este corpus, lido em conjunto, mostra o contrário do
-que a soma das obras sugere: **o bambu é um material com resistência suficiente e um sistema com desempenho
-insuficiente.** É essa a tese que a Parte II e a Parte III sustentam.
+o material isolado e mede mal o sistema em que ele entra. Este corpus, lido em conjunto, sustenta uma hipótese que a soma das obras não enuncia: **a resistência medida do material basta para boa parte do que se constrói, e o que falta é desempenho de sistema**, isto é, valor de projeto calibrado, conexão confiável, durabilidade em serviço e manutenção programada. É hipótese, não resultado: nenhuma das 52 obras mediu o sistema inteiro, e as três decisões que mais rendem (orientação das lâminas, conexão, manutenção) são as que o corpus mede pior.
 
 ## O que a auditoria externa achou fora do corpus
 
