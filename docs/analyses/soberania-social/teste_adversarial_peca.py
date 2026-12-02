@@ -319,6 +319,13 @@ _desc = g.listar_descartadas(_txt, "guillemet")
 (OK if len(_desc) == 1 and _desc[0] == "frase curta" else FALHA).append(
     f"descartada por posição, não por conteúdo: {_desc}")
 
+# 31 — diferença só de espaçamento não pode ser PASS
+# achado v14 do Teco: norm colapsa espaços, então "O  conselho" casava com "O conselho"
+# e recebia PASS, contra a regra documentada de que isso é REVISAR
+so("espaço duplo na fonte não é literal",
+   {10: "O  conselho aprovou a medida após análise detalhada do processo inteiro."},
+   "«O conselho aprovou a medida após análise detalhada do processo inteiro» (l.10)", g.REV)
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)

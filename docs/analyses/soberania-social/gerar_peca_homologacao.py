@@ -541,6 +541,21 @@ def verificar(u: Unidade, idx) -> None:
             u.motivo = ("a citação só casa atravessando a quebra de página: não há página da "
                         "faixa em que o trecho esteja contíguo")
             return
+    # espaçamento: `norm` colapsa espaços, então "O  conselho" e "O conselho" ficam iguais e
+    # recebiam PASS — contra a regra documentada de que diferença só de espaço é REVISAR.
+    if ok and corpo_bruto:
+        _nb, _mapa = norm_mapa(corpo_bruto)
+        _i = _nb.find(trecho)
+        if _i >= 0:
+            _ini = _mapa[_i]
+            _fim = _mapa[min(len(_nb) - 1, _i + len(trecho) - 1)] + 1
+            _bruto = corpo_bruto[_ini:_fim]
+            if bool(re.search(r"\S {2,}\S", _bruto)) != bool(re.search(r"\S {2,}\S", u.literal)):
+                u.decisao = REV
+                u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
+                u.motivo = ("idêntico desconsiderando espaços: a fonte tem espaçamento diferente "
+                            "do da citação — conferir no PDF")
+                return
     if ok and not u.parcial:
         u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
         u.decisao = PASS
