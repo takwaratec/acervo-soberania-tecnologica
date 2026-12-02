@@ -1,5 +1,10 @@
 ---
 tipo_documental: ficha-academica
+estado_documental: em-revisao-documental
+gaveta: bambu-estrutural
+ficha_principal: "kravtsova-2011-torcao-flexao-moso"
+identificador: "adendo de cauda da ficha kravtsova-2011"
+url_fonte: "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/kravtsova-2011-torcao-flexao-moso.pdf"
 titulo: "Adendo de cauda — Kravtsova 2011, páginas 114-141"
 ano: 2026
 data_revisao: 2026-12-02
@@ -147,7 +152,7 @@ E o parágrafo que descreve exatamente o corpo de prova fissurado, literal: "Cas
 
 **Estado de tensões na seção fendida** (p. 137): "na seção transversal do tubo há três pontos nos quais as tensões de torção são iguais a zero. Estes pontos não estão na mesma reta que significa deplanação da seção. As tensões σω assumem os valores máximos (absolutos) nos pontos E e F (sem contar os pontos da fissura)... No ponto da fissura a tensão σω rompe-se por causa de deslocamento livre das extremidades longitudinais."
 
-**O momento setorial de inércia** — o que o anexo realmente desenvolve e a obra não usa: ω = R·(a_y·sinφ + R·φ) (C-41, p. 138); J_ω = ∫ω²dF (C-42, p. 138; repetida como C-49, p. 139); a integral fechada em C-43 (p. 138) e, para α = π, C-44 (p. 138). O valor de C-44 confere com a integral: J_ω = (2/3)·π·R³·δ·(π² − 6) = 8,104·R³·δ — verificado numericamente nesta revisão contra ∫(φ − 2sinφ)²dφ entre −π e π. O momento setorial estático da parte cortada vem em C-45 e C-46, "S_ω = R²δ(2cosφ + φ²/2 − 2,93)" (pp. 138-139), com a leitura de que "as tensões tangenciais proporcionais a S_ω, assumem os valores máximos nos dois pontos da seção transversal" (p. 139). As expressões gerais do centro de torção e de J_ω são C-47, C-48 e C-49 (p. 139), e a generalização para espessura variável por setores é C-50 a C-53 (pp. 140-141).
+**O momento setorial de inércia** — o que o anexo realmente desenvolve e a obra não usa: ω = R·(a_y·sinφ + R·φ) (C-41, p. 138); J_ω = ∫ω²dF (C-42, p. 138; repetida como C-49, p. 139); a integral fechada em C-43 (p. 138) e, para α = π, C-44 (p. 138). A camada de texto do PDF devolve C-44 quebrada; o coeficiente confere com a integral: com ω = R²(φ − 2·sinφ) e dF = R·δ·dφ, J_ω = R⁵δ·∫(φ − 2sinφ)²dφ entre −π e π = 8,104·R⁵·δ, isto é, J_ω = (2/3)·π·R⁵·δ·(π² − 6) — conferido numericamente nesta revisão. O momento setorial estático da parte cortada vem em C-45 e C-46, "S_ω = R³δ(2cosφ + φ²/2 − 2,93)" (pp. 138-139), com a leitura de que "as tensões tangenciais proporcionais a S_ω, assumem os valores máximos nos dois pontos da seção transversal" (p. 139). As expressões gerais do centro de torção e de J_ω são C-47, C-48 e C-49 (p. 139), e a generalização para espessura variável por setores é C-50 a C-53 (pp. 140-141).
 
 **O que a obra usa de fato nos cálculos.** Pouco, e é verificável página a página. A formulação do Capítulo 3 (pp. 43-45) usa:
 
