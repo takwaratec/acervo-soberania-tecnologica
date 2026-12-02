@@ -1,12 +1,12 @@
 ---
 tipo_documental: ficha-academica
 natureza: obra metodológica institucional — prescreve um procedimento; não mede nem argumenta tese
-titulo: "Como construir políticas públicas, programas e projetos prontos para o monitoramento e a avaliação"
+titulo: Como construir políticas públicas, programas e projetos prontos para o monitoramento e a avaliação
 autores: Antonio Lassance
 instituicoes: Instituto de Pesquisa Econômica Aplicada (Ipea)
 ano: 2026
-identificador: "ISBN 978-65-5635-109-4 (impresso) · 978-65-5635-108-7 (e-book)"
-edicao_conferida: "1. ed., Brasília: Ipea, 2026 — um guia prático de análise ex ante, 242 páginas"
+identificador: ISBN 978-65-5635-109-4 (impresso) · 978-65-5635-108-7 (e-book)
+edicao_conferida: 1. ed., Brasília: Ipea, 2026 — um guia prático de análise ex ante, 242 páginas
 proveniencia: PDF integral custodiado em lote-SOBERANIA-SOCIAL-lacunas-20261130 (9.504.551 B, 242 p)
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -186,7 +186,9 @@ administrativa — e é inferência desta curadoria, não afirmação do autor.
 **Referência ABNT:** LASSANCE, Antonio. *Como construir políticas públicas, programas e projetos prontos
 para o monitoramento e a avaliação*: um guia prático de análise ex ante. Brasília: Ipea, 2026.
 
+
 ## Análise por capítulo
+
 
 **Obra.** Antonio Lassance, *Como construir políticas públicas, programas e projetos prontos para o monitoramento e a avaliação? Um guia prático de análise ex ante*. 2. ed. Brasília: Ipea; MGI, 2026. 235 p. DOI 10.38116/978-65-5635-109-4 (p.5).
 
@@ -333,6 +335,7 @@ O capítulo faz ainda uma defesa epistemológica do primado da teoria, com exemp
 **O que o autor afirma sem demonstrar.** (i) Que análises fundadas em teoria são "mais científicas" e mais confiáveis (p.52) — é definição normativa do que conta como ciência, não comparação empírica entre análises com e sem teoria. (ii) Que a teoria precede o instrumento e que isso se repete em políticas públicas (p.53) — a inferência é analógica; o exemplo da gravitação não demonstra nada sobre política social. (iii) Que consistência e coerência, assim definidas, sejam critérios suficientes de qualidade — o capítulo as propõe sem discutir teorias que explicam muito e orientam mal, nem o caso de duas teorias igualmente consistentes com políticas opostas. (iv) A tese de que "não há nada mais prático do que uma boa teoria" (p.53) é citação de autoridade (Lewin), não achado.
 
 **Citações-chave.** "enunciar o problema e elaborar sua explicação deveria ser o primeiro passo da concepção de políticas e programas" (p.52). "Quanto mais uma teoria é capaz de explicar um problema, mais consistente ela é" (p.54). "não há nada mais prático do que uma boa teoria" (p.53).
+FAIXA=p.1 a p.55 · SECOES=4 · PALAVRAS=3651
 
 **Obra:** Antonio Lassance, *Como construir políticas públicas, programas e projetos prontos para o monitoramento e a avaliação?* (Ipea, 2026).
 
@@ -429,6 +432,8 @@ Repositório do conhecimento; catálogo de políticas; nuvem de problemas; naipe
 > "A característica essencial de um problema de política não é que ele seja grande ou crítico, mas o de ser coletivo." (p.82)
 
 > "Não é o mapa que cria a explicação. É a explicação que cria o mapa." (p.89)
+
+FAIXA=p.55 a p.96 · SECOES=2 · PALAVRAS=1923
 
 **Faixa do bloco:** p.96 a p.145. **Seções declaradas:** Cap. 5 (a partir de p.106) e Cap. 6 (a partir de p.122). O bloco abre com o fecho do Cap. 4 (p.96–105) e fecha com o Cap. 6 interrompido no meio de uma frase (p.145), que continua fora deste bloco.
 
@@ -532,6 +537,8 @@ O fim tem dois movimentos. O primeiro: o indicador apenas indica, e substituir o
 ### Resíduo do Cap. 4 neste bloco (p.96–105) — não é seção declarada
 
 Três peças do fecho do capítulo anterior sustentam o Cap. 5. A análise ex ante parte do problema, não de solução pronta, e a sequência é concepção → modelagem → execução: a política é o campo da concepção, o programa o da modelagem, a implementação o da ação (p.96–97). A teoria da mudança é tratada como narrativa que explica a sequência do fenômeno e a expectativa de alteração se houver intervenção (p.97). E há um exercício de revisão: retirar dos nomes a qualificação "política" e "programa", classificar cada item pelo referencial em trabalho individual, grupos de até cinco e plenário com relator (p.100–101), para medir o grau de consistência do que existe; o autor invoca Hirschman contra a "fracassomania" de refazer tudo do zero (p.100).
+
+FAIXA=p.96 a p.145 · SECOES=2 · PALAVRAS=2070
 
 **Bloco D — p.145 a p.195.** Seções declaradas no bloco: Cap. 7 (a partir de p.152), Cap. 8 (a partir de p.168), Cap. 9 (a partir de p.190).
 
@@ -652,6 +659,8 @@ O fecho é político, não metodológico. A "conversa de elevador" é decomposta
 
 **Nota de fecho.** O bloco cobre três capítulos e dois terços: Cap. 7 completo (p.152-164), Cap. 8 completo na parte textual (p.168-185, com referências até p.189) e Cap. 9 incompleto: interrompe-se em p.195, na frase que anuncia os "requisitos essenciais da análise ex ante", e a enumeração correspondente não aparece na faixa — não deve ser atribuída por inferência.
 
+FAIXA=p.145 a p.195 · SECOES=3 · PALAVRAS=2804
+
 ### Capítulo 9 (continuação) — Seções 1.4 a 1.7: sequenciar, governar, instrumentar, medir
 
 **Limite desta seção, declarado.** O bloco D encerra em p.195, na frase que anuncia os requisitos essenciais. As seções 1.4 a 1.7 correm em **p.196–201**, e as referências do capítulo em p.202–204. Este trecho foi fichado à parte para que a ficha não declare cobertura de um capítulo que ela interrompia no meio. É aqui que o guia entrega o que promete no título: a lista de requisitos.
@@ -688,6 +697,8 @@ O diagnóstico institucional que fecha a seção é o que interessa a este eixo:
 3. «Dados são muitas vezes uma terra sem lei» (p.200) — Dados são muitas vezes uma terra sem lei.
 
 **Nota de cobertura.** p.202–204 são as referências bibliográficas do capítulo, não conteúdo analítico. Com esta seção, o guia está coberto de p.1 a p.236: as seções 1.1 a 1.3 estão no bloco D, as 1.4 a 1.7 aqui, e o Cap. 10, a Conclusão, o Apêndice e o Glossário no bloco E.
+
+FAIXA=p.196 a p.201 · SECOES=4 · PALAVRAS=912
 
 **Obra:** Antonio Lassance, *Como construir políticas públicas, programas e projetos prontos para o monitoramento e a avaliação?* (Brasília: Ipea, 2026).
 **Bloco:** fim do volume — Cap. 10, Conclusão, Apêndice A e glossário. O extrato cobre as páginas 196 a 242; as seções fichadas vão de 206 a 236.
@@ -781,6 +792,8 @@ O glossário também fixa o vocabulário de medição — indicador como sumári
 - "Governança – é a maneira como uma organização estrutura suas competências e atribuições para cumprir seus propósitos. As competências definem quem pode decidir sobre o quê. As atribuições estabelecem quem faz o quê." (p.234)
 - "Há apenas três instrumentos básicos à disposição dos governos: o porrete, a cenoura e o sermão." (p.234)
 - "Política – é uma concepção institucionalizada voltada para a solução de um problema central relevante para um determinado público." (p.235)
+
+FAIXA=p.206 a p.236 · SECOES=4 · PALAVRAS=3560
 
 ## 10. O que este guia permite e o que não permite afirmar
 
