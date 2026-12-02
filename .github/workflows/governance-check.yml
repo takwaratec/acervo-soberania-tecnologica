@@ -40,9 +40,9 @@ jobs:
           fi
       - name: Escopo da frente — A7 e A9 na mesma régua
         # ATE 2026-12-02 havia DOIS passos fazendo a mesma pergunta com réguas diferentes:
-        #   A7 recebia uma lista digitada no workflow (--permitir docs/ --permitir scripts/ ...), e
-        #      `--permitir docs/` autoriza a arvore inteira: e o repositorio com nome de escopo, nao
-        #      a gaveta. O comentario do A9 registrava o dano — "deixou uma PR do bambu levar 25
+        #   A7 recebia uma lista digitada aqui (--permitir docs/ --permitir scripts/ ...), e
+        #      `--permitir docs/` autoriza a arvore inteira: e o repositorio com nome de escopo, nao a
+        #      gaveta. O comentario do A9 registrava o dano — "deixou uma PR do bambu levar 25
         #      arquivos do cobre". Medido: o PR #155 levou 49 de bambu-estrutural + 14 de boro + 3 de
         #      cobre num so diff.
         #   A9 lia o write_scope do registro vivo e bloqueava de verdade.
@@ -80,24 +80,38 @@ jobs:
           fi
           exit "$RC"
       - name: Gate único — as quatro cópias da governança (A13)
-        # Registro, ledger, espelho e ponteiro precisam declarar a mesma verdade. No CI só três são
-        # alcançáveis (o ponteiro mora fora do git): as que faltam saem NAO_MEDIDO.
+        # Registro, ledger, espelho e ponteiro precisam declarar a mesma verdade.
         #
         # ATE 2026-12-02 este passo tratava RC=2 como AVISO e o job ficava VERDE. O script devolve 2
-        # (NAO_SEI) porque `gov-lab` nao existe no CI: o gate NUNCA comparou nada, e o comentario
-        # acima ("NAO_MEDIDO nao e PASS") era falso na pratica. Aviso com exit 0 e aprovacao silenciosa.
-        # Medido em 2026-12-02: COPIAS_MEDIDAS=2/4, registro=NAO_MEDI, VEREDITO=NAO_SEI, RC=0 -> verde.
+        # (NAO_SEI) porque `gov-lab` nao existe no CI: o gate NUNCA comparou nada, e o comentario acima
+        # dizia o contrario. Medido: COPIAS_MEDIDAS=1/4, VEREDITO=NAO_SEI, RC=0 -> verde.
+        #
+        # O conserto tem duas partes, e as duas importam:
+        #  (a) o espelho passa a ser conferido contra o PROPRIO manifesto — a unica copia que o CI
+        #      alcanca, e que antes so era checada quando o registro abria (nunca, no CI). Divergencia
+        #      do espelho agora REPROVA;
+        #  (b) as copias que este ambiente NAO alcanca por construcao sao DECLARADAS aqui, com motivo,
+        #      e saem nomeadas no log como FORA_DO_ALCANCE. Nao medir por ambiente e diferente de
+        #      falhar ao medir: a primeira fica visivel e datada; a segunda reprova.
+        # O veredito EM_DIA so existe quando as quatro foram medidas. Aqui o veredito e MEDIDO_PARCIAL,
+        # e o log diz exatamente quais copias continuam sem prova nesta execucao.
         if: github.event_name == 'pull_request'
         run: |
           set +e
-          python3 scripts/gate_governanca_unico.py --lab gov-lab --acervo . 2>/dev/null
+          python3 scripts/gate_governanca_unico.py --lab gov-lab --acervo . \
+            --fora-do-alcance "registro:repo de governanca e privado, nao e clonado no CI" \
+            --fora-do-alcance "ledger:mesmo motivo — vive no repo de governanca" \
+            --fora-do-alcance "ponteiro:ponteiro de runtime se escreve fora do git (HOME do operador)"
           RC=$?
           set -e
           if [ "$RC" = "2" ]; then
-            echo "::error::O gate unico (A13) nao mediu as copias da governanca (NAO_SEI). Nao medir nao e aprovar: faca o CI alcancar as copias ou meca localmente antes do merge."
+            echo "::error::O gate unico (A13) nao conseguiu medir nem a copia que o CI alcanca (espelho). Falhar ao medir nao e aprovar."
             exit 2
           fi
-          if [ "$RC" = "1" ]; then exit 1; fi
+          if [ "$RC" = "1" ]; then
+            echo "::error::As copias da governanca divergem (A13). Corrija a divergencia — nao o gate."
+            exit 1
+          fi
           exit 0
       - name: Espelho de frentes íntegro (JSON válido, hash por arquivo)
         # Já foi commitado manifesto com marcador de conflito dentro: JSON inválido que só aparece quando
