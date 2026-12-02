@@ -13,22 +13,29 @@ declaracao_ia: "custódia e fusão de anexos por script; integridade conferida p
 
 ## 1. Os sete "truncados" não estavam truncados — estavam partidos
 
-O repositório da PUC-Rio não entrega um PDF por obra. Entrega **seis arquivos numerados**, um por capítulo.
-O que eu havia baixado era o `_1` — capa, resumo, sumário, listas — e daí a leitura de "corpo reduzido".
+O repositório da PUC-Rio não entrega um PDF por obra. Entrega **um arquivo por capítulo**, numerado — e o
+número de capítulos **varia por obra**. O que eu havia baixado era o `_1` — capa, resumo, sumário, listas —
+e daí a leitura de "corpo reduzido".
 
-Baixei os anexos `_2` a `_6` de cada obra e fundi na ordem. Resultado:
+**Primeira correção:** baixei `_2` a `_6` e fundi. **Segunda correção, horas depois:** o número não para em
+seis. Sánchez Cruz tem **nove** partes; Rodrigues, também nove; Kravtsova, sete; Rosa, sete. Fichas escritas
+na primeira fusão declararam "PDF de 118 de 138 páginas" e "206 de 265" — corretas para o arquivo que leram,
+e ambas superadas pela fusão final. O total consolidado:
 
 | Obra | Antes | Agora | Páginas |
 |---|---|---|---|
-| Sánchez Cruz 2002 (flambagem) | 20 | **122** | +102 |
-| Krause 2009 (treliças espaciais) | 17 | **130** | +113 |
-| Rosa 2005 (propriedades dinâmicas) | 17 | **90** | +73 |
-| Navarro 2011 (reforço de concreto) | 20 | **118** | +98 |
-| Rusinque 2009 (tenacidade) | 14 | **63** | +49 |
-| Kravtsova 2011 (torção e flexão) | 17 | **113** | +96 |
-| Rodrigues 2004 (cinza de casca de arroz) | 20 | **206** | +186 |
+| Sánchez Cruz 2002 (flambagem) | 20 | **134** (9 partes) | +114 |
+| Krause 2009 (treliças espaciais) | 17 | **138** (8 partes) | +121 |
+| Rosa 2005 (propriedades dinâmicas) | 17 | **103** (7 partes) | +86 |
+| Navarro 2011 (reforço de concreto) | 20 | **138** (8 partes) | +118 |
+| Rusinque 2009 (tenacidade) | 14 | **70** (7 partes) | +56 |
+| Kravtsova 2011 (torção e flexão) | 17 | **141** (7 partes) | +124 |
+| Rodrigues 2004 (cinza de casca de arroz) | 20 | **265** (9 partes) | +245 |
 
-**São 842 páginas onde havia 125.** Os originais partidos ficam preservados em
+As duas obras de doutorado que já eram integrais seguem como estavam: **Azadeh 2018, 224 páginas** e
+**Krause 2015, 201 páginas**.
+
+**São 989 páginas onde havia 125** (as nove somam 1.414 com Azadeh e Krause 2015). Os originais partidos ficam preservados em
 `original/`; as fusões ficam em `integral/`, com sha256 próprio e o número de partes no manifesto.
 
 Isso muda o que se pode fazer: **as nove obras de Ghavami são ficháveis por inteiro**, sem a ressalva de
