@@ -361,11 +361,11 @@ h1{font-size:31px;line-height:1.16;margin:.35em 0 .2em;max-width:22ch}
 .chips{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
 .chip{font:600 11.5px/1 ui-monospace,Menlo,monospace;padding:6px 10px;border:1px solid var(--lin);
  border-radius:999px;background:#fff;color:var(--ink);text-decoration:none}
-nav{position:sticky;top:0;z-index:5;background:rgba(251,249,244,.97);border-bottom:1px solid var(--lin);
+nav{position:sticky;top:0;z-index:5;background:#fbf9f4;border-bottom:1px solid var(--lin);
  padding:10px 26px;display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
 nav a{color:#1a4f8a;text-decoration:none;border-bottom:1px solid transparent}
 main{max-width:1080px;margin:0 auto;padding:0 26px 80px}
-section{padding:34px 0 8px;border-bottom:1px solid var(--lin)}
+section{padding:34px 0 8px;border-bottom:1px solid var(--lin);scroll-margin-top:64px}
 h2{font-size:24px;margin:.2em 0 .5em;display:flex;align-items:baseline;gap:12px}
 h2 .badge{font:700 12px/1 ui-monospace,monospace;background:var(--ink);color:#fff;padding:5px 8px;border-radius:4px}
 h3{font-size:18px;margin:1.5em 0 .4em}h4{font-size:15.5px;margin:1.3em 0 .3em;color:#3a3a3a}
