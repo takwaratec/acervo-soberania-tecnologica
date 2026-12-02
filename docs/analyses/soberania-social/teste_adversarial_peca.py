@@ -215,6 +215,33 @@ o2 = g.Obra(sigla="S", titulo="S", autor="A", ano="2000", ficha=d2 / "f2.md",
 _us2, inv2 = g.analisar_obra(o2)
 (OK if inv2.citacoes == 2 else FALHA).append(f"obra sem extrato conta citações: {inv2.citacoes}")
 
+# 21 — elipse no INÍCIO não pode dar PASS
+# achado v8 do Teco: '…O conselho aprovou a medida' contra a fonte sem elipse retornava PASS,
+# porque _fragmentos apagava a elipse e parcial só olhava contagem de fragmentos
+so("elipse no início não passa",
+   {10: "Antes disso, o conselho aprovou a medida após análise detalhada. Depois, encerrou."},
+   "«…O conselho aprovou a medida após análise detalhada» (l.10)", g.REV)
+
+# 22 — elipse no FIM também não
+so("elipse no fim não passa",
+   {10: "Antes disso, o conselho aprovou a medida após análise detalhada. Depois, encerrou."},
+   "«o conselho aprovou a medida após análise detalhada…» (l.10)", g.REV)
+
+# 23 — faixa com página faltando não é 'conferida inteira'
+# achado v8: p.32–34 com 32 e 34 presentes e 33 ausente retornava PASS
+d3 = Path(tempfile.mkdtemp())
+(d3 / "e3.json").write_text(json.dumps({"ancoragem": "pagina", "conteudo": [
+    {"pagina": 32, "texto": "texto da trinta e dois com a frase que a ficha cita aqui dentro."},
+    {"pagina": 34, "texto": "texto da trinta e quatro, sem relacao com a citacao anterior."},
+]}), encoding="utf-8")
+(d3 / "f3.md").write_text("«texto da trinta e dois com a frase que a ficha cita» (p.32–34)",
+                          encoding="utf-8")
+o3 = g.Obra(sigla="F3", titulo="F3", autor="A", ano="2000", ficha=d3 / "f3.md",
+            extrato=d3 / "e3.json", natureza="x", estado_git="y")
+us3, _i3 = g.analisar_obra(o3)
+(OK if us3 and us3[0].decisao == g.REV and "não foi" in us3[0].motivo else FALHA).append(
+    f"faixa sem página intermediária: {[(u.decisao, u.motivo[:50]) for u in us3]}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)

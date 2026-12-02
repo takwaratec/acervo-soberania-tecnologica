@@ -176,6 +176,7 @@ class Inventario:
     listas_nao_interpretadas: int = 0
     unidades: int = 0
     descartadas_curtas: int = 0
+    descartadas_lista: list = field(default_factory=list)
 
 
 PADRAO = {"guillemet": re.compile(r"«([^»]{10,})»"), "aspas": re.compile(r'"([^"]{25,400})"')}
@@ -212,9 +213,18 @@ def extrair_citacoes(texto: str, marcador: str):
             for m in PADRAO[marcador].finditer(texto) if _util(m.group(1))]
 
 
+def listar_descartadas(texto: str, marcador: str) -> list[str]:
+    """As citações que a peça NÃO conferiu, uma por uma.
+
+    `contar_descartadas` só dava o número; o parecer pediu auditoria individual, e um total
+    que não se abre é um total em que não se pode confiar.
+    """
+    uteis = {c[2] for c in extrair_citacoes(texto, marcador)}
+    return [m.group(1) for m in PADRAO[marcador].finditer(texto) if m.group(1) not in uteis]
+
+
 def contar_descartadas(texto: str, marcador: str) -> int:
-    achadas = sum(1 for _ in PADRAO[marcador].finditer(texto))
-    return achadas - len(extrair_citacoes(texto, marcador))
+    return len(listar_descartadas(texto, marcador))
 
 
 def extrair_ancoras(texto: str):
@@ -472,7 +482,21 @@ def verificar(u: Unidade, idx) -> None:
     if not frags:
         u.decisao, u.motivo = FAIL, "citação sem fragmento legível"
         return
-    u.parcial = len(frags) > 1
+    # elipse em QUALQUER posição é citação parcial. Antes só contava fragmento múltiplo, e
+    # '…trecho' ou 'trecho…' caíam como citação completa e recebiam PASS — a peça prometia
+    # que elipse nunca passa.
+    tem_elipse = "…" in u.literal or "..." in u.literal or "…" in "".join(frags)
+    u.parcial = len(frags) > 1 or tem_elipse
+    if u.fim is not None and u.fim != u.pagina:
+        passo = 1 if u.fim > u.pagina else -1
+        faltam = [p for p in range(u.pagina, u.fim + passo, passo) if p not in mapa]
+        if faltam:
+            u.decisao = REV
+            u.motivo = (f"a faixa declarada inclui página{'s' if len(faltam) > 1 else ''} "
+                        f"{', '.join('p.' + str(p) for p in faltam)} que não existe"
+                        f"{'m' if len(faltam) > 1 else ''} na extração — a faixa não foi "
+                        "conferida inteira")
+            return
     corpo, corpo_bruto, faixa = _corpo(u, mapa, mapa_bruto)
     if not corpo:
         u.decisao, u.motivo = FAIL, f"âncora {u.ancora} não existe na extração"
@@ -579,7 +603,8 @@ def analisar_obra(o: Obra):
         # zero apagava do total o que o leitor pode ver na própria ficha (Furtado).
         cit = extrair_citacoes(texto, o.marcador)
         inv = Inventario()
-        inv.descartadas_curtas = len([c for c in cit if not _util(c[2])])
+        inv.descartadas_lista = listar_descartadas(texto, o.marcador)
+        inv.descartadas_curtas = len(inv.descartadas_lista)
         inv.citacoes = len([c for c in cit if _util(c[2])])
         return [], inv
     idx = indexar(o.extrato)
@@ -640,7 +665,8 @@ def analisar_obra(o: Obra):
     inv = Inventario(citacoes=len(cit), ancoras=len(anc), pareadas=len(pares),
                      citacoes_sem_par=len(sem_c), ancoras_sem_par=len(sem_a),
                      listas_nao_interpretadas=len(listas), unidades=len(us),
-                     descartadas_curtas=contar_descartadas(texto, o.marcador))
+                     descartadas_curtas=contar_descartadas(texto, o.marcador),
+                     descartadas_lista=listar_descartadas(texto, o.marcador))
     return us, inv
 
 
@@ -1004,6 +1030,13 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
           + (f' · {inv.listas_nao_interpretadas} listas não interpretadas' if inv.listas_nao_interpretadas else '')
           + (f' · {inv.descartadas_curtas} citações curtas NÃO conferidas' if inv.descartadas_curtas else '')
           + '</div>')
+        if inv.descartadas_lista:
+            A(f'<details style="margin:6px 0"><summary style="cursor:pointer;font-size:13px;'
+              f'color:#444">{inv.descartadas_curtas} citações NÃO conferidas — clique para ver '
+              f'cada uma</summary><ul style="font-size:13px">')
+            for dc in inv.descartadas_lista:
+                A(f'<li><code>{escape(dc[:90])}</code></li>')
+            A('</ul></details>')
         if o.extrato is None:
             A(f'<div class="meta" style="color:#8a1c1c;font-weight:600">sem extrato: '
               f'{inv.citacoes} citações detectadas nesta ficha e ZERO medidas — elas não entram '
