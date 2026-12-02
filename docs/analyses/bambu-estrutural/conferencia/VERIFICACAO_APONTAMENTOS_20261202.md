@@ -97,7 +97,7 @@ título (*Degradation behavior of the tensile properties of bamboo fibers under 
 revisões que listam a "susceptibility to alkaline degradation" como um dos três entraves práticos do bambu em
 concreto, ao lado da absorção de água e da incompatibilidade de interface.
 
-**O que a fonte em custódia diz com todas as letras.** O IFAM 2025 (Sasahara), p. 21, resume:
+**O que a fonte em custódia diz com todas as letras.** O IFAM 2025 (Sasahara), PDF p. 25, resume:
 
 > *"Ferreira (2020) comenta que a vida útil do bambu no concreto ainda é incerta, havendo incompatibilidade do
 > pH do concreto com o bambu que devido sua alcalinidade destrói a camada de fibras de cellulose do bambu."*
