@@ -15,8 +15,9 @@ Nunca viram PASS:
   - casamento apenas removendo espaços (hifenização da extração);
   - literal que existe em outra âncora.
 
-Nenhuma unidade é descartada por escolha de marcador ou por falha do pareamento: o
-inventário conta citações, âncoras, pares e o que sobrou de cada lado.
+Nenhuma unidade é descartada por falha do pareamento: o inventário conta citações, âncoras,
+pares e o que sobrou de cada lado. MAS a detecção lê UM marcador por obra — citação escrita
+no outro marcador não é encontrada, não é contada e não aparece em lugar nenhum.
 """
 from __future__ import annotations
 
@@ -53,7 +54,7 @@ def norm(s: str) -> str:
     frase desaparece. Aqui só se unificam variantes do mesmo sinal. NÃO remove dígitos.
     """
     s = unicodedata.normalize("NFD", s)
-    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = "".join(c for c in s if c not in ACENTOS)
     s = s.replace("\u00a0", " ")
     for de, para in EQUIV.items():
         s = s.replace(de, para)
@@ -69,7 +70,7 @@ def norm_mapa(s: str) -> tuple[str, list[int]]:
     saida, mapa = [], []
     for i, c in enumerate(s):
         d = unicodedata.normalize("NFD", c)
-        d = "".join(x for x in d if not unicodedata.combining(x))
+        d = "".join(x for x in d if x not in ACENTOS)
         d = EQUIV.get(d, d).lower()
         for x in d:
             if x.isspace():
@@ -177,6 +178,7 @@ class Inventario:
     unidades: int = 0
     descartadas_curtas: int = 0
     descartadas_lista: list = field(default_factory=list)
+    ancoras_lista: list = field(default_factory=list)
 
 
 PADRAO = {"guillemet": re.compile(r"«([^»]{10,})»"), "aspas": re.compile(r'"([^"]{25,400})"')}
@@ -248,7 +250,15 @@ def extrair_ancoras(texto: str):
 # A citação pertence à âncora que está na MESMA frase; ou, quando ela encerra o
 # parágrafo, à âncora que abre o trecho seguinte. Distância deixa de ser critério
 # e passa a diagnóstico: proximidade não prova que a âncora seja daquela citação.
-FIM_FRASE = re.compile(r"[.!?][\"»”’)\]]?\s+(?=[A-ZÀ-Ý0-9«\"“])")
+# SÓ marcas de acento. `unicodedata.combining` cobre também U+0338 (barra sobreposta) e
+# outras marcas de notação: removê-las fazia "e̸xato" casar com "exato" e receber PASS.
+ACENTOS = set("\u0300\u0301\u0302\u0303\u0304\u0306\u0307\u0308\u030a\u030b\u030c"
+              "\u0327\u0328\u0309\u031b\u0323\u032d\u032e")
+
+# Antes exigia maiúscula depois do sinal: «…». a frase seguinte (p.10) não criava limite e a
+# âncora era lida como 'mesma frase'. Qualquer sinal final seguido de espaço encerra frase —
+# abreviaturas partem frase a mais, e isso só torna o pareamento mais estreito, nunca frouxo.
+FIM_FRASE = re.compile(r"[.!?][\"»”’)\]]?\s+")
 # quebra de bloco: linha em branco, item de lista, cabeçalho — o parágrafo acabou aqui
 QUEBRA = re.compile(r"\n\s*\n|\n\s*(?:[-*+]|\d+\.)\s|^#{1,6}\s", re.M)
 # âncora que abre o trecho, na forma do Atlas: [p.10]
@@ -664,6 +674,9 @@ def analisar_obra(o: Obra):
 
     inv = Inventario(citacoes=len(cit), ancoras=len(anc), pareadas=len(pares),
                      citacoes_sem_par=len(sem_c), ancoras_sem_par=len(sem_a),
+                     ancoras_lista=[(texto[anc[i][0]:anc[i][1]],
+                                     _cabecalho(linhas_txt, linha_de(anc[i][0])))
+                                    for i in sem_a],
                      listas_nao_interpretadas=len(listas), unidades=len(us),
                      descartadas_curtas=contar_descartadas(texto, o.marcador),
                      descartadas_lista=listar_descartadas(texto, o.marcador))
@@ -1030,6 +1043,13 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
           + (f' · {inv.listas_nao_interpretadas} listas não interpretadas' if inv.listas_nao_interpretadas else '')
           + (f' · {inv.descartadas_curtas} citações curtas NÃO conferidas' if inv.descartadas_curtas else '')
           + '</div>')
+        if inv.ancoras_lista:
+            A(f'<details style="margin:6px 0"><summary style="cursor:pointer;font-size:13px;'
+              f'color:#444">{inv.ancoras_sem_par} âncoras sem par — clique para ver cada uma e '
+              f'onde está</summary><ul style="font-size:13px">')
+            for anc_txt, onde in inv.ancoras_lista:
+                A(f'<li><code>{escape(anc_txt)}</code> — {escape(onde)}</li>')
+            A('</ul></details>')
         if inv.descartadas_lista:
             A(f'<details style="margin:6px 0"><summary style="cursor:pointer;font-size:13px;'
               f'color:#444">{inv.descartadas_curtas} citações NÃO conferidas — clique para ver '
@@ -1089,7 +1109,10 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
     A("</section>")
 
     A('<section id="inventario"><h2><span class="badge">6</span>Inventário — o que não pareou</h2>')
-    A("<p>Nenhuma unidade é descartada por escolha de marcador nem por falha de pareamento. O que sobra aparece aqui.</p>")
+    A("<p>Nenhuma unidade é descartada por falha de pareamento — o que sobra aparece aqui, inclusive "
+      "citação por citação e âncora por âncora. Isto NÃO vale para marcador: a detecção lê um único "
+      "marcador por obra, declarado no config; citação escrita no outro marcador não é encontrada "
+      "nem contada.</p>")
     A('<div class="tab"><table><thead><tr><th>obra</th><th>citações</th><th>âncoras</th><th>pareadas</th>'
       '<th>citações sem par</th><th>âncoras sem par</th><th>listas não interpretadas</th></tr></thead><tbody>')
     for d in dados:

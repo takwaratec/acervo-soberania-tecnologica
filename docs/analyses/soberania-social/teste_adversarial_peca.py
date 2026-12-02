@@ -242,6 +242,22 @@ us3, _i3 = g.analisar_obra(o3)
 (OK if us3 and us3[0].decisao == g.REV and "não foi" in us3[0].motivo else FALHA).append(
     f"faixa sem página intermediária: {[(u.decisao, u.motivo[:50]) for u in us3]}")
 
+# 24 — marca combinante que NÃO é acento não pode ser apagada
+# achado v9 do Teco: U+0338 (barra sobreposta) era removida por unicodedata.combining,
+# e "e̸xato" casava com "exato" -> PASS
+so("barra sobreposta não é acento",
+   {10: "O valor e\u0338xato demonstra o resultado de forma consistente."},
+   "«O valor exato demonstra o resultado de forma consistente» (l.10)", g.REV)
+
+# 25 — ponto seguido de minúscula separa frase: a âncora não é da citação
+# achado v9: FIM_FRASE exigia maiúscula depois do sinal, então «citação». a afirmação
+# seguinte (p.10) não criava limite e a âncora era lida como 'mesma frase'
+so("ponto + minúscula separa frase",
+   {10: "Antes, o conselho aprovou a medida após análise detalhada. Depois encerrou o expediente "
+        "sem qualquer outra deliberação registrada em ata."},
+   "«O conselho aprovou a medida após análise detalhada». a afirmação seguinte é outra coisa (p.10)",
+   g.SEM_PAR)
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)
