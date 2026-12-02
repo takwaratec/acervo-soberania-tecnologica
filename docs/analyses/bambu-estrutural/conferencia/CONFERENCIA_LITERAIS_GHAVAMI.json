@@ -115,5 +115,19 @@
   "ok": 49,
   "falha": 0,
   "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_navarro-2011.md",
+  "paginas_pdf": 138,
+  "ok": 20,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_rodrigues-2004.md",
+  "paginas_pdf": 265,
+  "ok": 19,
+  "falha": 0,
+  "exemplos": []
  }
 ]

@@ -22,6 +22,11 @@ PDFS = {
     "navarro-2011-bambu-reforco-concreto": PRIV/"integral/nunes-2011-bamboo-high-tech-concrete-reinforcement.pdf",
 }
 
+ADENDOS = {
+    "conferencia/ADENDO_TAIL_navarro-2011.md": PRIV/"integral/nunes-2011-bamboo-high-tech-concrete-reinforcement.pdf",
+    "conferencia/ADENDO_TAIL_rodrigues-2004.md": PRIV/"integral/rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf",
+}
+
 CIT = re.compile(r'["“]([^"“”]{25,600}?)["”]\s*(?:literal:\s*)?\((?:PDF\s*)?p\.?\s*(\d+)(?:\s*[-–]\s*(\d+))?[^)]{0,30}\)')
 
 
@@ -84,6 +89,22 @@ def main():
             rel.append({"ficha": slug, "paginas_pdf": len(pgs), "ok": ok, "falha": fal, "exemplos": ex})
             print(f"{slug:52s} {len(pgs):3d}p  {ok:3d} ok / {fal:2d} falha")
             for e in ex: print("      ", e)
+    for nome, pdf in ADENDOS.items():
+        f = BASE.parent / nome if (BASE.parent / nome).exists() else BASE / nome
+        if not f.exists():
+            print(f"{nome:52s} ADENDO AUSENTE"); continue
+        corpo = f.read_text(encoding="utf-8")
+        pgs = [norm(x) for x in paginas_pdf(pdf)]
+        ok = fal = 0
+        for cita, a, b in CIT.findall(corpo):
+            a = int(a); b = int(b) if b else a
+            faixa = " \u0001 ".join(pgs[max(0, a-1):b])
+            m = cobre(cita, faixa) or 0
+            if m >= 0.85: ok += 1
+            else: fal += 1
+        rel.append({"ficha": nome, "paginas_pdf": len(pgs), "ok": ok, "falha": fal, "exemplos": []})
+        print(f"{nome:52s} {len(pgs):3d}p  {ok:3d} ok / {fal:2d} falha")
+
     t_ok = sum(r["ok"] for r in rel); t_f = sum(r["falha"] for r in rel)
     print(f"\nTOTAL: {t_ok} conferem / {t_f} falham | taxa {100*t_ok/max(t_ok+t_f,1):.1f}%")
     json.dump(rel, open(BASE.parent/"bambu-estrutural/conferencia/CONFERENCIA_LITERAIS_GHAVAMI.json", "w"), ensure_ascii=False, indent=1)
