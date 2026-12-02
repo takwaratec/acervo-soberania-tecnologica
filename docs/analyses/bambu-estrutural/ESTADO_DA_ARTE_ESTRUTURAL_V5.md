@@ -1,6 +1,6 @@
 ---
 tipo_documental: estado-da-arte
-titulo: "Construir com bambu: o que trinta e sete obras medem, e o que ainda não medem"
+titulo: "Construir com bambu: o que este corpus mede, e o que ainda não mede"
 estado_documental: em-revisao-documental
 gaveta: bambu-estrutural
 ano: 2026
@@ -18,7 +18,7 @@ estrutura: "Parte I em prosa (sem tabelas) · Parte II glossário técnico · Pa
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página, e a âncora foi testada contra o PDF por script"
 ---
 
-# Construir com bambu: o que trinta e sete obras medem, e o que ainda não medem
+# Construir com bambu: o que este corpus mede, e o que ainda não mede
 
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem
 > está começando: explica cada medida antes de usar o número. A **Parte II** é um glossário técnico, para
@@ -489,8 +489,8 @@ lignina e a hemicelulose da fibra vegetal são atacadas e a fibra perde resistê
 trabalho de 2025 sobre aderência bambu-concreto resume o estado da questão sem meias palavras: *"havendo
 incompatibilidade do pH do concreto com o bambu que devido sua alcalinidade destrói a camada de fibras de
 celulose do bambu"* (SASAHARA, 2025, p. 21). É um ataque químico que começa no primeiro dia e não depende de
-clima úmido — diferente de cupim e fungo, que dependem. E nenhuma das 37 obras mede a perda de resistência da
-fibra nesse meio ao longo do tempo.
+clima úmido — diferente de cupim e fungo, que dependem. E nenhuma das 52 obras deste corpus mede a perda de resistência
+da fibra nesse meio ao longo do tempo.
 
 **Ninguém mede durabilidade em série longa.** Há ensaios acelerados e há registro de patologia em obra, mas não há
 série de exposição longa com manutenção documentada. Os manuais de durabilidade enumeram as três causas de
@@ -770,7 +770,7 @@ método "por não manchar o colmo" `hidalgo-lopez-1981-construccion-bambu` (p. 8
 `kaminski-2016-durabilidade-preservacao-bambu` (p. 7). É o argumento de todo detalhe que mantém o colmo seco.
 
 **Análise de ciclo de vida (ACV).** Contagem dos impactos ambientais de um produto desde a extração até o descarte.
-Não é medida de material, é medida de processo — e nenhuma das 49 obras deste corpus a realiza.
+Não é medida de material, é medida de processo — e nenhuma das 52 obras deste corpus a realiza.
 
 ## H. Manejo e obtenção
 
