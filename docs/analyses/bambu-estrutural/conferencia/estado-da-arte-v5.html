@@ -13,7 +13,7 @@ html { scroll-behavior:smooth; }
 body { margin:0; background:var(--papel); color:var(--tinta);
   font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
   font-size:18px; line-height:1.68; }
-.wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:0; max-width:1240px; margin:0 auto; }
+.wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:0; max-width:1240px; margin:0 auto; min-width:0; }
 nav { position:sticky; top:0; align-self:start; max-height:100vh; overflow:auto;
   padding:32px 20px 40px 24px; border-right:1px solid var(--linha);
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; }
@@ -23,12 +23,15 @@ nav a { display:block; color:var(--tinta); text-decoration:none; padding:3px 0 3
 nav a:hover { border-left-color:var(--destaque); color:var(--destaque); }
 nav a.lvl1 { font-weight:600; margin-top:14px; }
 nav a.lvl2 { color:var(--suave); font-size:12.5px; }
-main { padding:56px 64px 120px; max-width:760px; }
+main { padding:56px 64px 120px; max-width:760px; min-width:0; }
 h1 { font-size:2.05rem; line-height:1.2; margin:0 0 .5rem; letter-spacing:-.01em; }
 h1 + h1 { margin-top:3.4rem; padding-top:2.2rem; border-top:2px solid var(--linha); }
 h2 { font-size:1.32rem; margin:2.6rem 0 .7rem; line-height:1.3; }
 h3 { font-size:1.08rem; margin:1.9rem 0 .5rem; color:#333; }
-p { margin:0 0 1.05rem; text-align:justify; hyphens:auto; }
+p { margin:0 0 1.05rem; text-align:justify; hyphens:auto; overflow-wrap:break-word; }
+li, blockquote { overflow-wrap:break-word; }
+.tabela { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.tabela table { min-width:100%; }
 blockquote { margin:1.4rem 0; padding:14px 18px; background:#f3efe6; border-left:3px solid var(--destaque);
   font-size:.95rem; }
 blockquote p:last-child { margin-bottom:0; }
@@ -44,7 +47,7 @@ a { color:var(--destaque); }
 footer { margin-top:4rem; padding-top:1.4rem; border-top:1px solid var(--linha);
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11.5px; color:var(--suave); }
 footer code { font-size:11px; }
-@media (max-width:900px) { .wrap { grid-template-columns:1fr; } nav { display:none; } main { padding:32px 22px 80px; } }
+@media (max-width:900px) { .wrap { grid-template-columns:minmax(0,1fr); } nav { display:none; } main { padding:32px 22px 80px; } }
 @media print { nav { display:none; } .wrap { display:block; } main { max-width:none; padding:0; }
   body { font-size:11pt; background:#fff; } h1 + h1 { page-break-before:always; } }
 </style>
@@ -74,7 +77,7 @@ footer code { font-size:11px; }
 <a class="lvl2" href="#o-que-fazer-com-isso">O que fazer com isso</a>
 <a class="lvl2" href="#o-que-a-auditoria-externa-achou-fora-do-corpus">O que a auditoria externa achou fora do corpus</a>
 <a class="lvl1" href="#parte-ii-glossario-tecnico">PARTE II. Glossário técnico</a>
-<a class="lvl2" href="#a-solicitacoes-e-propriedades-mecanicas">A. Solicitacões e propriedades mecânicas</a>
+<a class="lvl2" href="#a-solicitacoes-e-propriedades-mecanicas">A. Solicitações e propriedades mecânicas</a>
 <a class="lvl2" href="#b-estados-modos-e-teoria-de-fratura">B. Estados, modos e teoria de fratura</a>
 <a class="lvl2" href="#c-umidade-e-estabilidade-dimensional">C. Umidade e estabilidade dimensional</a>
 <a class="lvl2" href="#d-classes-de-solicitacao-projeto-e-norma">D. Classes de solicitação, projeto e norma</a>
@@ -258,8 +261,8 @@ colmos de <em>Phyllostachys pubescens</em>, o torque máximo ficou entre
 <code>kravtsova-2011-torcao-flexao-moso</code> (p. 83–89).</p>
 <p>O dado que muda o projeto é o seguinte: quando se introduz uma
 <strong>fissura longitudinal</strong>, exatamente o que um furo de
-parafuso produz, o torque cai para 158 ou 198 kN·mm, uma perda de **70%
-a 75%, e o giro quase dobra.</p>
+parafuso produz, o torque cai para 158 ou 198 kN·mm, uma perda de
+<strong>70% a 75%</strong>, e o giro quase dobra.</p>
 <p>O mesmo trabalho mede o módulo de cisalhamento transversal G₁₃ em
 <strong>1148 MPa</strong> (p. 90), e registra, com honestidade rara, que
 a dispersão foi grande demais para publicar os resultados por ponto de
@@ -536,7 +539,7 @@ de bambu, com o <strong>mesmo parafuso</strong> nas duas, de 5,5 mm e
 <strong>entalhe de 2 cm por 1 cm com o parafuso no centro</strong>
 <code>siqueira-2025-vigas-blc-bioconcreto</code> (tese 141–142; PDF
 168–169).</p>
-<table>
+<div class="tabela"><table>
 <thead>
 <tr>
 <th></th>
@@ -566,7 +569,7 @@ de bambu, com o <strong>mesmo parafuso</strong> nas duas, de 5,5 mm e
 <td><strong>27,46</strong></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>(Tabela 6-2, tese 161; PDF 188)</p>
 <p>O achado é limpo e é o tipo de resultado que muda prática: <strong>o
 ganho não vem do conector, vem do mecanismo.</strong> O entalhe faz a
@@ -811,7 +814,7 @@ já entrou</strong>: a tese de Siqueira, lida integralmente e citada
 acima. As quatro restantes seguem declaradas e não incorporadas, porque
 entrar no texto exige leitura, e leitura de resumo não sustenta
 afirmação.</p>
-<table>
+<div class="tabela"><table>
 <colgroup>
 <col style="width: 33%" />
 <col style="width: 33%" />
@@ -860,7 +863,7 @@ de parafuso e de pino de bambu. <strong>Buildings</strong>, 2024</td>
 <td>segunda frente sobre o mesmo gargalo</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Nenhuma delas está na Parte III, e isso é deliberado: bibliografia é
 o que foi lido. Declarar a existência e declarar a ausência da leitura é
 o que separa uma lista de referências de um índice de intenções.</p>
@@ -870,7 +873,7 @@ o que separa uma lista de referências de um índice de intenções.</p>
 quando relevante, o número que este corpus mediu, com a ficha. Verbete
 sem unidade é conceito; com unidade, é grandeza.</p>
 </blockquote>
-<h2 id="a-solicitacoes-e-propriedades-mecanicas">A. Solicitacões e
+<h2 id="a-solicitacoes-e-propriedades-mecanicas">A. Solicitações e
 propriedades mecânicas</h2>
 <p><strong>Aderência (bond stress).</strong> Tensão que se opõe ao
 escorregamento entre a armadura e o concreto que a envolve. Unidade:
@@ -1433,7 +1436,7 @@ lacuna declarada teria sido mais elegante, e falsa.</p>
 <p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnológica · gaveta bambu-estrutural · versão 5 · 2026-12-02</p>
 <p>11264 palavras. Documento derivado por script de
 <code>docs/analyses/bambu-estrutural/ESTADO_DA_ARTE_ESTRUTURAL_V5.md</code>.
-sha256 do fonte: <code>6276f816323e6a7d3128c6ba1382653585cd183109465dd000e5acaabf2cf066</code></p>
+sha256 do fonte: <code>e092a07125ad0f4bca3b5641bceb74884b7b8d74e85a729b67c1965f981abb0f</code></p>
 <p>Produção assistida por inteligência artificial. Cada afirmação numérica foi ancorada em ficha e página, e a
 âncora foi testada contra o PDF por script. PASS não é homologação.</p>
 </footer>

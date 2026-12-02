@@ -135,7 +135,7 @@ Um colmo inteiro resiste razoavelmente à torção, e isso importa em treliças 
 fora do plano. Medido em colmos de *Phyllostachys pubescens*, o torque máximo ficou entre **445 e 800 kN·mm**,
 com giro de 5,6° a 7,0° `kravtsova-2011-torcao-flexao-moso` (p. 83–89).
 
-O dado que muda o projeto é o seguinte: quando se introduz uma **fissura longitudinal**, exatamente o que um furo de parafuso produz, o torque cai para 158 ou 198 kN·mm, uma perda de **70% a 75%, e o giro quase dobra.
+O dado que muda o projeto é o seguinte: quando se introduz uma **fissura longitudinal**, exatamente o que um furo de parafuso produz, o torque cai para 158 ou 198 kN·mm, uma perda de **70% a 75%**, e o giro quase dobra.
 
 O mesmo trabalho mede o módulo de cisalhamento transversal G₁₃ em **1148 MPa** (p. 90), e registra, com honestidade rara, que a dispersão foi grande demais para publicar os resultados por ponto de medição. Traduzindo
 em linguagem de projeto: existe um valor médio, não existe um valor característico.
@@ -517,7 +517,7 @@ declarar a ausência da leitura é o que separa uma lista de referências de um 
 > Para quem está começando. Cada verbete traz a definição, a unidade e, quando relevante, o número que este
 > corpus mediu, com a ficha. Verbete sem unidade é conceito; com unidade, é grandeza.
 
-## A. Solicitacões e propriedades mecânicas
+## A. Solicitações e propriedades mecânicas
 
 **Aderência (bond stress).** Tensão que se opõe ao escorregamento entre a armadura e o concreto que a envolve.
 Unidade: MPa. Se a aderência falha antes do concreto, a armadura não trabalha. Neste corpus: 3,12 a 7,19 MPa em

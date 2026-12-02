@@ -22,7 +22,7 @@ html { scroll-behavior:smooth; }
 body { margin:0; background:var(--papel); color:var(--tinta);
   font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
   font-size:18px; line-height:1.68; }
-.wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:0; max-width:1240px; margin:0 auto; }
+.wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:0; max-width:1240px; margin:0 auto; min-width:0; }
 nav { position:sticky; top:0; align-self:start; max-height:100vh; overflow:auto;
   padding:32px 20px 40px 24px; border-right:1px solid var(--linha);
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; }
@@ -32,12 +32,15 @@ nav a { display:block; color:var(--tinta); text-decoration:none; padding:3px 0 3
 nav a:hover { border-left-color:var(--destaque); color:var(--destaque); }
 nav a.lvl1 { font-weight:600; margin-top:14px; }
 nav a.lvl2 { color:var(--suave); font-size:12.5px; }
-main { padding:56px 64px 120px; max-width:760px; }
+main { padding:56px 64px 120px; max-width:760px; min-width:0; }
 h1 { font-size:2.05rem; line-height:1.2; margin:0 0 .5rem; letter-spacing:-.01em; }
 h1 + h1 { margin-top:3.4rem; padding-top:2.2rem; border-top:2px solid var(--linha); }
 h2 { font-size:1.32rem; margin:2.6rem 0 .7rem; line-height:1.3; }
 h3 { font-size:1.08rem; margin:1.9rem 0 .5rem; color:#333; }
-p { margin:0 0 1.05rem; text-align:justify; hyphens:auto; }
+p { margin:0 0 1.05rem; text-align:justify; hyphens:auto; overflow-wrap:break-word; }
+li, blockquote { overflow-wrap:break-word; }
+.tabela { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.tabela table { min-width:100%; }
 blockquote { margin:1.4rem 0; padding:14px 18px; background:#f3efe6; border-left:3px solid var(--destaque);
   font-size:.95rem; }
 blockquote p:last-child { margin-bottom:0; }
@@ -53,7 +56,7 @@ a { color:var(--destaque); }
 footer { margin-top:4rem; padding-top:1.4rem; border-top:1px solid var(--linha);
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11.5px; color:var(--suave); }
 footer code { font-size:11px; }
-@media (max-width:900px) { .wrap { grid-template-columns:1fr; } nav { display:none; } main { padding:32px 22px 80px; } }
+@media (max-width:900px) { .wrap { grid-template-columns:minmax(0,1fr); } nav { display:none; } main { padding:32px 22px 80px; } }
 @media print { nav { display:none; } .wrap { display:block; } main { max-width:none; padding:0; }
   body { font-size:11pt; background:#fff; } h1 + h1 { page-break-before:always; } }
 """
@@ -76,6 +79,8 @@ def main(origem: str, destino: str) -> int:
         ["pandoc", str(tmp), "-f", "markdown+pipe_tables+footnotes", "-t", "html5"],
         capture_output=True, text=True, check=True).stdout
 
+    html = html.replace("<table>", '<div class="tabela"><table>').replace("</table>", "</table></div>")
+
     # id estável em cada título, derivado do texto (não do índice)
     html = re.sub(
         r"<(h[1-3])[^>]*>(.*?)</\1>",
@@ -88,6 +93,30 @@ def main(origem: str, destino: str) -> int:
         titulo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(2))).strip()
         itens.append(f'<a class="lvl{nivel}" href="#{slug(m.group(2))}">{titulo}</a>')
     nav = "\n".join(itens)
+
+    # --- portão do render: mede o artefato, não o gerador --------------------
+    texto = re.sub(r"<[^>]+>", "", re.sub(r"<script.*?</script>|<style.*?</style>", " ", html, flags=re.S))
+    problemas = []
+    if "**" in texto:
+        ctx = re.sub(r"\s+", " ", texto[max(0, texto.find("**") - 80):texto.find("**") + 40])
+        problemas.append("markdown não convertido ('**' cru) em: …" + ctx + "…")
+    for tag in ("div", "table", "tr", "td", "th", "p", "blockquote", "strong", "em", "ul", "li", "ol"):
+        abertos = len(re.findall(rf"<{tag}[ >]", html))
+        fechados = len(re.findall(rf"</{tag}>", html))
+        if abertos != fechados:
+            problemas.append(f"tag desbalanceada: <{tag}> {abertos} abertas, {fechados} fechadas")
+    ids = set(re.findall(r'id="([^"]+)"', html))
+    semdestino = sorted(set(re.findall(r'href="#([^"]+)"', html)) - ids)
+    if semdestino:
+        problemas.append(f"âncoras sem destino: {semdestino[:5]}")
+    externos = len(re.findall(r'(?:src|href)="https?://', html))
+    if externos:
+        problemas.append(f"{externos} recursos externos — a peça deve ser offline")
+    if problemas:
+        for pr in problemas:
+            print("ERRO:", pr)
+        raise SystemExit("render reprovado: " + str(len(problemas)) + " problema(s)")
+    print(f"pilha: OK · ** cru: 0 · externos: 0 · links resolvem: True · travessões no texto: {texto.count(chr(8212))}")
 
     sha = hashlib.sha256(md.read_bytes()).hexdigest()
     palavras = len(corpo.split())

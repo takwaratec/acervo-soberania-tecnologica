@@ -71,3 +71,29 @@ Script comparou a versão anterior com esta, token a token:
 | 4 | voz: se parece alguém falando com você | autor |
 
 O passe 2 é o mais barato e o mais valioso. Uma frase do tipo "parei de acreditar aqui" vale por uma revisão inteira.
+
+## 6. Defeitos que só apareceram no arquivo ENTREGUE
+
+Conferir o gerador não confere o artefato. Duas falhas passaram pela revisão e foram encontradas medindo o HTML
+que o leitor abriu, não o `.md` que eu editei:
+
+1. **Negrito partido.** Na passagem sobre torção, a edição que trocou o travessão por vírgula deixou o marcador
+   aberto: a peça publicou `uma perda de **70% a 75%` com o asterisco à mostra. O `.md` já estava errado desde
+   a passagem 1, e nenhum validador de front matter olha o corpo.
+2. **Transbordo em celular.** Com viewport de 375 px, `scrollWidth` era **406** contra `clientWidth` **375** — a
+   página rolava de lado. Causa: a coluna do sumário somada ao conteúdo, mais tabela larga sem contêiner.
+
+**O que passou a existir por causa disso.** O gerador não termina mais sem medir o próprio produto:
+
+```
+pilha: OK · ** cru: 0 · externos: 0 · links resolvem: True · travessões no texto: 33
+```
+
+- `**` cru no texto renderizado → `rc≠0`, com o trecho impresso. Testado ao contrário: reintroduzido o defeito,
+  o gerador falhou como devia.
+- tags desbalanceadas (`div table tr td th p blockquote strong em ul li ol`) → falha;
+- `href="#x"` sem `id="x"` → falha;
+- recurso externo (`http(s)://` em `src`/`href`) → falha, porque a peça é offline;
+- tabelas agora vão em contêiner com rolagem própria, então a página não estoura: **375 = 375**.
+
+`validate_frontmatter.py` não vê nada disso — ele lê cabeçalho. O portão do render é o que faltava.
