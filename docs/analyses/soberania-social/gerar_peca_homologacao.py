@@ -553,8 +553,8 @@ def verificar(u: Unidade, idx) -> None:
             if bool(re.search(r"\S {2,}\S", _bruto)) != bool(re.search(r"\S {2,}\S", u.literal)):
                 u.decisao = REV
                 u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
-                u.motivo = ("idêntico desconsiderando espaços: a fonte tem espaçamento diferente "
-                            "do da citação — conferir no PDF")
+                u.motivo = ("espaço duplo ou tab na fonte onde a citação traz espaço simples — "
+                            "conferir no PDF (o instrumento não distingue duas de três espaços)")
                 return
     if ok and not u.parcial:
         u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
@@ -1164,6 +1164,10 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
     A('<section id="limites"><h2><span class="badge">7</span>Limites desta peça</h2><ul>')
     A("<li><strong>Mede fidelidade documental, não sustentação científica.</strong> Nenhum selo aprova uma ficha.</li>")
     A("<li><strong>Elipse é sempre REVISAR.</strong> Citação parcial pode esconder negação, condição ou resultado.</li>")
+    A("<li><strong>Diferença de espaçamento tem regra estreita, e o limite dela está aqui:</strong> "
+      "espaço duplo ou tab onde a citação traz um espaço simples é REVISAR. Quebra de linha da "
+      "extração conta como espaço e NÃO é diferença. O instrumento não distingue duas de três "
+      "espaços — se a fonte tem corrida de espaços e a citação também, o selo pode ser PASS.</li>")
     A("<li><strong>O trecho da fonte é transcrito da extração</strong>, com as marcas dela. Diferença só de espaçamento ou de dígito "
       "continua sendo REVISAR, com o motivo escrito.</li>")
     A("<li><strong>Não há análise por unidade no padrão MTCC/FICHA/2.</strong> As fichas deste eixo não carregam "
