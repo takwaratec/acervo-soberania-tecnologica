@@ -8,11 +8,11 @@ data_revisao: 2026-12-02
 versao: 5
 versao_anterior: 4
 responsavel_curadoria: Fabio Takwara
-escopo: "37 fichas estruturais citadas (+ 3 de área vizinha declarada); ver MAPA_DE_LACUNAS_20261202.md"
-fontes_ancoradas: 37
-fidelidade_fontes: "23 PASS · 14 em revisão · 3 de área vizinha declarada"
+escopo: "48 fichas citadas na bibliografia (29 PASS, 17 em revisão, 2 de área vizinha) mais 2 obras externas não custodiadas"
+fontes_ancoradas: 48
+fidelidade_fontes: "29 PASS · 17 em revisão · 2 de área vizinha · 2 externas não custodiadas"
 taxa_media_ancoragem: 0.72
-corpus_auditado: "85 fichas; auditoria TECO de 2026-12-02; ver conferencia/AUDITORIA_TECO_APLICADA_20261202.md"
+corpus_auditado: "87 fichas; auditorias TECO de 2026-12-02 (R0 e R1); ver conferencia/AUDITORIA_TECO_APLICADA_20261202.md e conferencia/TECO_R1_ACATAMENTO_20261202.md"
 publico: "estudantes de engenharia e arquitetura iniciando em estruturas; leitor técnico não especialista"
 estrutura: "Parte I em prosa (sem tabelas) · Parte II glossário técnico · Parte III bibliografia ABNT NBR 6023"
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação foi ancorada em ficha e página, e a âncora foi testada contra o PDF por script"
@@ -23,13 +23,13 @@ declaracao_ia: "produção assistida por inteligência artificial; cada afirmaç
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem
 > está começando: explica cada medida antes de usar o número. A **Parte II** é um glossário técnico, para
 > consulta. A **Parte III** é a bibliografia em ABNT, com a marcação de fidelidade de cada obra — e a marcação
-> não é enfeite: **18 das 38 obras estão em revisão de ficha**, e cada uma traz, na Parte III,
+> não é enfeite: **17 das 48 obras estão em revisão de ficha**, e cada uma traz, na Parte III,
 > o que exatamente está em dúvida.
 >
 > Números aparecem em **negrito** e sempre com a página de origem. Quando a fonte discorda de si mesma, as
 > duas versões aparecem lado a lado — porque esconder a divergência seria mentir sobre a qualidade da prova.
 
-# PARTE I — O que vinte e quatro obras dizem sobre construir com bambu
+# PARTE I — O que estas obras dizem sobre construir com bambu
 
 ## Antes de qualquer número: três decisões que vêm antes da conta
 
@@ -162,7 +162,8 @@ O bambu amortece muito. Em segmentos de colmo em balanço, mediu-se **1,518%** p
 A consequência prática é favorável e limitada ao mesmo tempo. Favorável porque estruturas com mais
 amortecimento respondem menos a excitações dinâmicas. Limitada porque esse número é de **material**, medido em
 um segmento de 0,33 a 1 m, sem ligação nenhuma. Numa estrutura real, o amortecimento vem sobretudo das ligações
-e do atrito entre componentes — e o corpus não tem nenhuma estrutura de bambu ensaiada em mesa vibratória.
+e do atrito entre componentes — e o corpus tem um único ensaio em mesa vibratória, de **modelo reduzido a 1:20** (PUMA, 2014) — nenhuma
+estrutura de bambu em escala real.
 
 ## Aderência: onde a ligação bambu-concreto realmente rompe
 
@@ -192,6 +193,13 @@ aderência.** Resina de mamona impermeabiliza muito bem; se ela *melhora* a ader
 há motivo para desconfiar, porque revestimentos espessos tendem a reduzir a aderência justamente por
 isolarem o bambu do concreto. Fica a lacuna nomeada: **o tratamento que impermeabiliza e o tratamento que
 adere nunca foram testados juntos.**
+
+E há uma medição de aderência genuinamente brasileira, feita em Manaus e defendida em 2025: taliscas de bambu
+tratadas por **bórax em banho quente e frio** — o tratamento preservativo usual — deram **1,72 ± 0,35 MPa** na
+talisca inteira e **1,83 ± 0,28 MPa** na talisca bipartida, contra 1,41 ± 0,29 MPa de referência anterior
+`SASAHARA` (PDF pp. 53-54). O número vale por duas coisas: mostra que o tratamento preservativo **não destrói a
+aderência**, e dá a primeira referência nacional com desvio declarado. O limite é o de sempre: talisca pequena,
+uma espécie, um lote, sem ensaio de elemento estrutural.
 
 ## O que acontece quando a árvore vira tábua
 
@@ -305,7 +313,7 @@ detalhamento", diz o autor.
 
 Sob norma, a determinação de capacidade de ligação tem margem conhecida. Ensaiando 40 corpos de prova de uma
 ligação de pino, a capacidade última média foi de **1428 N** com coeficiente de variação de 0,29, e o valor
-característico derivado pela ISO 12122-5 caiu para **693 N** — 48,5% da média `iso-22156-2022-capacidade-ligacoes`.
+característico derivado pela ISO 12122-5 caiu para **693 N** — 48,5% da média `iso-22156-2022-capacidade-ligacoes` (p. 8, Tabela 3; p. 9, Tabela 4).
 No escoamento o colapso estatístico foi mais severo: 115 N característicos contra 831 N medidos, razão de 0,14.
 Quem projeta com a média está projetando com o dobro do que a norma permite.
 
@@ -418,10 +426,10 @@ resistiu a 250% da intensidade do sismo de Kobe e só flambou a 670% — este ú
 artigo indexado que eu tenha achado. **Nenhum deles está custodiado neste acervo, e nenhum é de bambu laminado
 colado**: os ensaios existentes são de bambu em colmo. É aí que a lacuna é real e grande.
 
-## O que vinte e quatro obras juntas revelam
+## O que estas obras juntas revelam
 
 Chega-se ao ponto em que a maior contribuição deste texto não é o que ele reúne, mas o que ele revela como
-ausente. Cada ausência abaixo é uma obra que ninguém fez — e todas foram procuradas nas 24 fichas.
+ausente. Cada ausência abaixo é uma obra que **este corpus** não contém — e todas foram procuradas nas 48 fichas citadas. Isso não é o mesmo que dizer que ninguém, no mundo, a fez: a busca externa de 2026-12-02 encontrou, para duas delas, trabalho fora do acervo. A diferença entre "não medido aqui" e "não medido" é a diferença entre um mapa honesto e um mapa que se confunde com o território.
 
 **Ninguém mede a degradação alcalina no bambu.** Este é o mecanismo que a literatura nomeia e o corpus não
 mede. O cimento, ao hidratar, libera hidróxido de cálcio e o meio fica com pH acima de 12; nesse ambiente, a
@@ -473,6 +481,23 @@ Um último ponto, e é o que este acervo acrescenta ao que já se publica sobre 
 o material isolado e mede mal o sistema em que ele entra. Este corpus, lido em conjunto, mostra o contrário do
 que a soma das obras sugere: **o bambu é um material com resistência suficiente e um sistema com desempenho
 insuficiente.** É essa a tese que a Parte II e a Parte III sustentam.
+
+## O que a auditoria externa achou fora do corpus, e que ainda não entrou
+
+Uma auditoria adversarial de 2026-12-02 foi autorizada a buscar fora do acervo, e voltou com cinco obras que
+**deveriam estar aqui** e não estão. Elas ficam declaradas, e não incorporadas — porque entrar no texto exige
+leitura integral, e leitura de resumo não sustenta afirmação.
+
+| Obra | O que é | Por que importa |
+|---|---|---|
+| SIQUEIRA, Thaís Pinto Lôbo. **Vigas compósitas de bambu laminado colado–bioconcreto de bambu**. Tese (Doutorado) — COPPE/UFRJ, 2025. 236 p. | vigas mistas BLC–bioconcreto, com **ensaio de push-out** de duas configurações de conexão (parafusada e entalhe + parafuso) e flexão a quatro pontos | ataca de uma vez as duas lacunas mais caras deste corpus: **conexão** e **valor de compósito**. Custodiada; resumo lido, leitura integral pendente |
+| **ISO 7567:2024** — *Glued laminated bamboo — Product specifications for structures* | norma de produto para bambu laminado colado | o texto discute a ISO 22156 (projeto) e não a norma de produto do BLC. Lacuna normativa real |
+| **ABNT NBR 17043:2023** — varas de bambu para uso estrutural | colheita, tratamento e classificação por diâmetro | é a norma brasileira de colmo que falta no enquadramento normativo do texto |
+| TERAI, M. **Bond properties of bamboo reinforcement**. 2024 | aderência bambu-concreto | medição de aderência que o corpus não tem em versão internacional recente |
+| LI, X.; SINGH, A.; ZHOU, Z. Vigas I de bambu laminado com conectores de parafuso e de pino de bambu. **Buildings**, 2024 | conexão + elemento fletido | segunda frente sobre o mesmo gargalo |
+
+Nenhuma delas está na Parte III, e isso é deliberado: bibliografia é o que foi lido. Declarar a existência e
+declarar a ausência da leitura é o que separa uma lista de referências de um índice de intenções.
 
 # PARTE II — Glossário técnico
 
@@ -668,8 +693,9 @@ pavimento. Adimensional, expressa em "por mil". É o critério de desempenho sí
 **Distorção de pavimento.** A deriva propriamente dita. Medir "deslocamento relativo" e converter por cálculo é
 diferente de medir distorção diretamente — e a diferença importa quando o resultado fica perto do limite.
 
-**Mesa vibratória.** Equipamento que submete o modelo a acelerações de terremoto, medindo a resposta real. O corpus
-**não tem** nenhum ensaio em mesa vibratória de estrutura de bambu.
+**Mesa vibratória.** Equipamento que submete o modelo a acelerações de terremoto, medindo a resposta real. Neste corpus há **um** ensaio em mesa: modelo
+**1:20**, misto de bambu e concreto, sob simulador unidirecional (PUMA, 2014). Nenhum em escala real, e
+nenhum de bambu laminado colado.
 
 ## G. Preservação, durabilidade e ciclo de vida
 
@@ -691,7 +717,7 @@ método "por não manchar o colmo" `hidalgo-lopez-1981-construccion-bambu` (p. 8
 `kaminski-2016-durabilidade-preservacao-bambu` (p. 7). É o argumento de todo detalhe que mantém o colmo seco.
 
 **Análise de ciclo de vida (ACV).** Contagem dos impactos ambientais de um produto desde a extração até o descarte.
-Não é medida de material, é medida de processo — e nenhuma das 24 obras deste corpus a realiza.
+Não é medida de material, é medida de processo — e nenhuma das 48 obras deste corpus a realiza.
 
 ## H. Manejo e obtenção
 
@@ -715,13 +741,15 @@ máximo de conicidade por trecho `nec-2016-estruturas-guadua-equador` (p. 41).
 
 # PARTE III — Bibliografia (ABNT NBR 6023:2018)
 
-> **Como ler esta lista.** Quarenta e nove entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
+> **Como ler esta lista.** Cinquenta entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
 > quando há; entidade quando a obra é institucional). Ao fim de cada uma vem a **marca de fidelidade**:
 > `PASS` — a ficha se comprovou no original; `REVISAO` — a fonte confere, mas uma afirmação específica precisa de
 > ajuste; `ÁREA VIZINHA` — a obra é de área próxima e só sustenta o que este texto declara expressamente.
-> Nenhuma entrada está em `FAIL`: as que falharam foram corrigidas ou retiradas antes desta versão.
+> Nenhuma entrada está em `FAIL`: as que falharam foram corrigidas ou retiradas antes desta versão. Duas entradas
+> — Zhu & Lv (2012) e Vengala & Rao (2020) — são **externas**: achadas por busca, resumo lido, fonte **não
+> custodiada**, e por isso entram sem marca de fidelidade.
 >
-> **Sobre as lacunas.** Quatro entradas trazem campos incompletos, marcados por `[S.l.]`, `[s.n.]` ou a ausência de
+> **Sobre as lacunas.** Cinco entradas trazem campos incompletos, marcados por `[S.l.]`, `[s.n.]` ou a ausência de
 > volume e página. Não são falhas de estilo: são lacunas reais de conferência — o exemplar custodiado não traz, na
 > primeira página, o dado que falta. Estão listadas ao fim e precisam ser fechadas antes de qualquer publicação
 > fora do acervo.
@@ -837,8 +865,9 @@ PUMA ALVAREZ, Eduardo. **Desempenho sísmico de sistema misto bambu-concreto arm
 REGHIN, Fernando. **Bambu laminado colado com poliuretano de mamona**: densidade e resistência à compressão. 2018.
 Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2018. [REVISAO]
 
-REVISTA BRASILEIRA DE BAMBU. **Revisão de conexões para estruturas de bambu**: revisão chinesa de 2019. [S.l.],
-2019. [REVISAO · autoria institucional a conferir]
+HONG, Chaokun; LI, Haitao; LORENZO, Rodolfo; WU, Gang; CORBI, Ileana; CORBI, Ottavia; XIONG, Zhenhua; YANG,
+Dong; ZHANG, Huizhong. Review on connections for original bamboo structures. **Journal of Renewable Materials**,
+v. 7, n. 8, p. 713-730, 2019. DOI 10.32604/jrm.2019.07647. [REVISAO]
 
 RINCÓN, Juan Pablo; CHOQUE, Bregy. Caracterización mecánica comparativa de la Guadua angustifolia en seis
 localidades. 2025. [PASS · veículo não conferido]
@@ -894,9 +923,9 @@ according to ISO 22156**. [S.l.]: INBAR; IStructE, 2025. [PASS]
 
 ---
 
-ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [resumo lido; PDF sob paywall — NÃO custodiado]
+ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [EXTERNA · resumo lido; PDF sob paywall — não custodiada]
 
-VENGALA, Jagadish; RAO, Raghunath Seshagiri. Sustainable bamboo housing for the earthquake prone areas. **IOP Conference Series: Materials Science and Engineering**, v. 955, art. 012019, 2020. DOI 10.1088/1757-899X/955/1/012019. [ensaio em shock table, escala real; resumo lido, não custodiado]
+VENGALA, Jagadish; RAO, Raghunath Seshagiri. Sustainable bamboo housing for the earthquake prone areas. **IOP Conference Series: Materials Science and Engineering**, v. 955, art. 012019, 2020. DOI 10.1088/1757-899X/955/1/012019. [EXTERNA · resumo lido; fonte não custodiada]
 
 
 ## Lacunas de referência declaradas
