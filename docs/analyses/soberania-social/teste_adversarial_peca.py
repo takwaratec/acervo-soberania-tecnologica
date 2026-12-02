@@ -1,13 +1,23 @@
 """Regressão adversarial do verificador da peça de homologação.
 
-Cada caso reproduz uma falha apontada no parecer. O teste falha se o verificador
+Cada caso reproduz uma falha apontada em parecer. O teste falha se o verificador
 voltar a dar PASS onde não pode dar.
+
+Importa o módulo **deste diretório** — o arquivo que vai ao repositório —, nunca uma
+cópia de trabalho. A versão anterior importava /tmp/gerar_peca_v2.py e, por isso,
+aprovava 10 de 10 sem nunca ter executado o instrumento publicado.
 """
-import json, sys, tempfile
+import importlib.util
+import json
+import sys
+import tempfile
 from pathlib import Path
 
-sys.path.insert(0, "/tmp")
-import gerar_peca_v2 as g
+AQUI = Path(__file__).resolve().parent
+_spec = importlib.util.spec_from_file_location("gerar_peca_homologacao", AQUI / "gerar_peca_homologacao.py")
+g = importlib.util.module_from_spec(_spec)
+sys.modules["gerar_peca_homologacao"] = g
+_spec.loader.exec_module(g)
 
 OK, FALHA = [], []
 
@@ -30,57 +40,81 @@ def cenario(nome, fonte_linhas, ficha_txt, esperado, marcador="guillemet"):
         FALHA.append(f"{nome}: esperado {esperado}, obtido {estados} / inv={inv}")
 
 
+def so(nome, fonte_linhas, ficha_txt, esperado, marcador="guillemet"):
+    """Cenário de uma unidade: exige exatamente UM estado, não 'contém'."""
+    d = Path(tempfile.mkdtemp())
+    (d / "e.json").write_text(json.dumps({
+        "ancoragem": "linha",
+        "conteudo": [{"linha": n, "pagina": 1, "texto": t} for n, t in fonte_linhas.items()]
+    }), encoding="utf-8")
+    (d / "f.md").write_text(ficha_txt, encoding="utf-8")
+    o = g.Obra(sigla="T", titulo="T", autor="A", ano="2000",
+               ficha=d / "f.md", extrato=d / "e.json", natureza="x", estado_git="y",
+               marcador=marcador)
+    us, _inv = g.analisar_obra(o)
+    estados = [u.decisao for u in us]
+    (OK if estados == [esperado] else FALHA).append(
+        f"{nome}: esperado [{esperado}], obtido {estados}")
+
+
 # 1 — dígito trocado NÃO pode ser PASS
-cenario("dígito trocado",
-        {10: "A taxa observada foi de 15 por cento no período analisado."},
-        "«A taxa observada foi de 25 por cento no período analisado» (l.10)",
-        g.REV)
+so("dígito trocado",
+   {10: "A taxa observada foi de 15 por cento no período analisado."},
+   "«A taxa observada foi de 25 por cento no período analisado» (l.10)", g.REV)
 
-# 2 — prefixo igual e resto diferente NÃO pode ser PASS (a borda diverge)
-# o caso do parecer: a citação casa só no começo e diverge no resto — truncamento
-# sem elipse, que apresenta como íntegro um excerto cortado
-cenario("prefixo divergente",
-        {10: "A medida foi aprovada após análise detalhada do processo."},
-        "«A medida foi aprovada após análise minuciosa do processo» (l.10)",
-        g.REV)
+# 2 — borda divergente NÃO pode ser PASS
+so("prefixo divergente",
+   {10: "A medida foi aprovada após análise detalhada do processo."},
+   "«A medida foi aprovada após análise minuciosa do processo» (l.10)", g.REV)
 
-# 3 — fragmentos fora de ordem NÃO pode ser PASS
-cenario("elipse fora de ordem",
-        {10: "segundo fragmento aparece antes; primeiro fragmento aparece depois."},
-        "«primeiro fragmento aparece depois … segundo fragmento aparece antes» (l.10)",
-        g.REV)
+# 3 — elipse fora de ordem NÃO pode ser PASS
+so("elipse fora de ordem",
+   {10: "segundo fragmento aparece antes; primeiro fragmento aparece depois."},
+   "«primeiro fragmento aparece depois … segundo fragmento aparece antes» (l.10)", g.REV)
 
 # 4 — elipse na ordem certa é REVISAR, nunca PASS
-cenario("elipse na ordem",
-        {10: "primeiro fragmento aparece aqui e depois segundo fragmento aparece adiante."},
-        "«primeiro fragmento aparece aqui … segundo fragmento aparece adiante» (l.10)",
-        g.REV)
+so("elipse na ordem",
+   {10: "primeiro fragmento aparece aqui e depois segundo fragmento aparece adiante."},
+   "«primeiro fragmento aparece aqui … segundo fragmento aparece adiante» (l.10)", g.REV)
 
-# 5 — elipse escondendo negação: fragmentos presentes, sentido invertido
-cenario("elipse esconde negação",
-        {10: "A medida não foi aprovada pelo conselho naquela sessão."},
-        "«A medida … aprovada pelo conselho naquela sessão» (l.10)",
-        g.REV)
+# 5 — elipse escondendo negação
+so("elipse esconde negação",
+   {10: "A medida não foi aprovada pelo conselho naquela sessão."},
+   "«A medida … aprovada pelo conselho naquela sessão» (l.10)", g.REV)
 
 # 6 — literal exato e contíguo é PASS (controle positivo)
-cenario("literal exato",
-        {10: "O conselho aprovou a medida após análise detalhada do processo."},
-        "«O conselho aprovou a medida após análise detalhada do processo» (l.10)",
-        g.PASS)
+so("literal exato",
+   {10: "O conselho aprovou a medida após análise detalhada do processo."},
+   "«O conselho aprovou a medida após análise detalhada do processo» (l.10)", g.PASS)
 
 # 7 — citação inexistente é FAIL
-cenario("citação inexistente",
-        {10: "O conselho aprovou a medida após análise detalhada do processo."},
-        "«frase que não existe em lugar nenhum deste documento» (l.10)",
-        g.FAIL)
+so("citação inexistente",
+   {10: "O conselho aprovou a medida após análise detalhada do processo."},
+   "«frase que não existe em lugar nenhum deste documento» (l.10)", g.FAIL)
 
-# 8 — âncora longe: pareamento fraco não vira unidade
+# 8 — âncora longe: pareamento fraco não vira unidade passível de PASS
 cenario("sem âncora perto",
         {10: "O conselho aprovou a medida após análise detalhada do processo."},
         "«O conselho aprovou a medida após análise detalhada do processo»\n\n" + "x" * 400 + " (l.10)",
         g.SEM_PAR)
 
-# 9 — faixa de páginas resolve as páginas do meio
+# 9 — PONTUAÇÃO: travessão trocado por espaço NÃO pode ser PASS
+# o parecer do Teco: ambas as formas normalizavam para "nao aprovado"
+so("travessão vira espaço",
+   {10: "O parecer final foi não—aprovado pela comissão reunida."},
+   "«O parecer final foi não aprovado pela comissão reunida» (l.10)", g.REV)
+
+# 10 — PONTUAÇÃO: ponto final engolido não pode passar por espaço
+so("ponto vira espaço",
+   {10: "O relatório foi rejeitado. A comissão seguiu adiante sem ele."},
+   "«O relatório foi rejeitado a comissão seguiu adiante sem ele» (l.10)", g.REV)
+
+# 11 — pontuação tipograficamente equivalente continua PASS (não punir o inofensivo)
+so("aspas tipográficas equivalentes",
+   {10: 'O texto diz "medida provisória" no corpo do parecer.'},
+   '«O texto diz "medida provisória" no corpo do parecer» (l.10)', g.PASS)
+
+# 12 — faixa de páginas resolve as páginas do meio
 d = Path(tempfile.mkdtemp())
 (d / "e.json").write_text(json.dumps({"ancoragem": "pdf_bloco", "conteudo": [
     {"pagina": 32, "blocos": [{"texto": "início da faixa"}]},
@@ -93,7 +127,7 @@ o = g.Obra(sigla="T", titulo="T", autor="A", ano="2000", ficha=d / "f.md",
 us, inv = g.analisar_obra(o)
 (OK if us and us[0].decisao == g.PASS else FALHA).append(f"faixa 32–34 inclui p.33: {[u.decisao for u in us]}")
 
-# 10 — lista de âncoras é contada como não interpretada, não descartada
+# 13 — lista de âncoras é contada como não interpretada, não descartada
 d = Path(tempfile.mkdtemp())
 (d / "e.json").write_text(json.dumps({"ancoragem": "pdf_bloco", "conteudo": [
     {"pagina": 33, "blocos": [{"texto": "texto qualquer"}]}]}), encoding="utf-8")
@@ -104,6 +138,23 @@ o = g.Obra(sigla="T", titulo="T", autor="A", ano="2000", ficha=d / "f.md",
 us, inv = g.analisar_obra(o)
 (OK if inv.listas_nao_interpretadas == 1 else FALHA).append(
     f"lista (p.33, p.35) contada: listas={inv.listas_nao_interpretadas}")
+
+# 14 — uma âncora não pode sustentar duas citações (o 'continue' antes da marcação
+# fazia a regra 3 reutilizar o par já usado)
+d = Path(tempfile.mkdtemp())
+(d / "e.json").write_text(json.dumps({"ancoragem": "linha", "conteudo": [
+    {"linha": 10, "pagina": 1, "texto": "primeira afirmação qualquer do texto."},
+    {"linha": 11, "pagina": 1, "texto": "segunda afirmação qualquer do texto."},
+]}), encoding="utf-8")
+(d / "f.md").write_text(
+    "«primeira afirmação qualquer do texto» (l.10)\n\n"
+    "«segunda afirmação qualquer do texto» (l.11)", encoding="utf-8")
+o = g.Obra(sigla="T", titulo="T", autor="A", ano="2000", ficha=d / "f.md",
+           extrato=d / "e.json", natureza="x", estado_git="y")
+us, inv = g.analisar_obra(o)
+a10 = [u for u in us if u.ancora in ("l.10", "l.11")]
+(OK if len({u.ancora for u in a10}) == len(a10) else FALHA).append(
+    f"âncora não reutilizada: {[(u.ancora, u.decisao) for u in us]}")
 
 print("PASSARAM:", len(OK))
 for x in OK:

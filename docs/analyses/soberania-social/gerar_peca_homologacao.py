@@ -38,12 +38,32 @@ ROTULO = {PASS: "correspondência literal", REV: "revisar", FAIL: "sem correspon
 COR = {PASS: "#1f6f5c", REV: "#c98a1b", FAIL: "#a8322d", SEM_PAR: "#6b6b6b", NAO_INT: "#7a4e8a"}
 
 
+# variantes tipográficas do MESMO sinal: unificar é leitura, não é edição
+EQUIV = {"\u2013": "-", "\u2014": "-", "\u2212": "-", "\u2010": "-", "\u2011": "-",
+         "\u2018": "'", "\u2019": "'", "\u00b4": "'",
+         "\u201c": '"', "\u201d": '"', "\u201e": '"', "\u00ab": '"', "\u00bb": '"',
+         "\u2026": "..."}
+
+
 def norm(s: str) -> str:
-    """Minúsculas, sem acento, sem pontuação. NÃO remove dígitos."""
+    """Minúsculas, sem acento, **com a pontuação**.
+
+    Apagar a pontuação não é normalização, é edição: "não—aprovado" vira
+    "nao aprovado", indistinguível de "não aprovado", e a fronteira de palavra e de
+    frase desaparece. Aqui só se unificam variantes do mesmo sinal. NÃO remove dígitos.
+    """
+    s = s.replace("\u00ad", "")          # hífen suave: invisível na fonte, não é texto
     s = unicodedata.normalize("NFKD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
-    s = re.sub(r"[^a-z0-9 ]", " ", s.lower())
-    return re.sub(r"\s+", " ", s).strip()
+    s = s.replace("\u00a0", " ")
+    for de, para in EQUIV.items():
+        s = s.replace(de, para)
+    return re.sub(r"\s+", " ", s.lower()).strip()
+
+
+def norm_frouxo(s: str) -> str:
+    """Sem pontuação nenhuma — só para CLASSIFICAR uma divergência, nunca para dar PASS."""
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", norm(s))).strip()
 
 
 # duas formas convivem nas fichas: "(p.33)" e "[p.10]". Ler só a primeira faz o
@@ -118,6 +138,7 @@ class Inventario:
     ancoras_sem_par: int = 0
     listas_nao_interpretadas: int = 0
     unidades: int = 0
+    descartadas_curtas: int = 0
 
 
 PADRAO = {"guillemet": re.compile(r"«([^»]{10,})»"), "aspas": re.compile(r'"([^"]{25,400})"')}
@@ -144,8 +165,19 @@ def _cabecalho(linhas: list[str], i: int) -> str:
 
 
 def extrair_citacoes(texto: str, marcador: str):
+    """Só citações verificáveis viram unidade.
+
+    O que o filtro descarta (curta demais, com markdown dentro, com âncora embutida)
+    não é conferível e por isso NÃO entra no total — mas também não pode desaparecer
+    em silêncio: `contar_descartadas` mede esse resto para a peça declará-lo.
+    """
     return [(m.start(), m.end(), _limpar(m.group(1)))
             for m in PADRAO[marcador].finditer(texto) if _util(m.group(1))]
+
+
+def contar_descartadas(texto: str, marcador: str) -> int:
+    achadas = sum(1 for _ in PADRAO[marcador].finditer(texto))
+    return achadas - len(extrair_citacoes(texto, marcador))
 
 
 def extrair_ancoras(texto: str):
@@ -255,118 +287,19 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
         trecho = texto[c_fim:a_ini]
         # o texto entre as duas pode conter abertura curta de parágrafo, mas não pode
         # conter outra frase inteira nem outra âncora
+        if not fecha:
+            motivos[ci] = "citação não fecha a frase — a âncora seguinte pode ser de outra afirmação"
+            continue
         if len(trecho.strip(" »\"“”'.!?—–-\n")) > 200 \
                 or sum(1 for f in fins if c_fim <= f < a_ini) > 1 \
                 or any(c_fim <= a[0] < a_ini for a in ancoras):
             motivos[ci] = "âncora seguinte está longe demais para ser o parágrafo desta citação"
             continue
+        # marcar ANTES de sair: com o 'continue' no meio, a citação e a âncora
+        # ficavam livres e a regra 3 podia reutilizá-las — par contado duas vezes
+        usados_c[ci] = ai
+        usados_a.add(ai)
         pares.append((ci, ai, "citação fecha o parágrafo; âncora abre o seguinte"))
-        continue
-        usados_c[ci] = ai
-        usados_a.add(ai)
-
-    # regra 3 — a âncora abre o TRECHO seguinte ("[p.10] ..."), com no máximo um início
-    # de trecho entre as duas. É o formato das fichas que ancoram bloco, não frase.
-    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
-        if ci in usados_c:
-            continue
-        adiante = [(a[0], ai) for ai, a in enumerate(ancoras) if a[0] > c_fim and ai not in usados_a]
-        if not adiante:
-            continue
-        a_ini, ai = min(adiante)
-        trecho = texto[c_fim:a_ini]
-        if len(trecho) > 1200 or len(ANCORA_DE_TRECHO.findall(trecho)) != 1:
-            continue
-        pares.append((ci, ai, "citação encerra a unidade; âncora abre o trecho seguinte"))
-        usados_c[ci] = ai
-        usados_a.add(ai)
-
-    sem_c = [i for i in range(len(citacoes)) if i not in usados_c]
-    sem_a = [i for i in range(len(ancoras)) if i not in usados_a]
-    return pares, sem_c, sem_a, motivos
-
-
-def _fins_de_frase(texto: str) -> list[int]:
-    return [m.start() for m in FIM_FRASE.finditer(texto)]
-
-
-def parear_por_estrutura(texto: str, citacoes, ancoras):
-    """Devolve (pares, citacoes_sem_par, ancoras_sem_par, motivos)."""
-    fins = _fins_de_frase(texto)
-    pares: list[tuple[int, int, str]] = []
-    motivos: dict[int, str] = {}
-
-    quebras = [m.start() for m in QUEBRA.finditer(texto)]
-
-    def frase_entre(a: int, b: int) -> bool:
-        """True se não há fim de frase nem quebra de bloco em [a, b)."""
-        return not any(a <= f < b for f in fins) and not any(a <= q < b for q in quebras)
-
-    usados_c: dict[int, int] = {}
-    usados_a: set[int] = set()
-
-    # regra 1 — mesma frase, nas duas direções (citação antes ou depois da âncora)
-    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
-        candidatos = []
-        for ai, a in enumerate(ancoras):
-            a_ini, a_fim = a[0], a[1]
-            if a_fim <= c_ini:
-                if frase_entre(a_fim, c_ini):
-                    candidatos.append((ci_fim_dist := c_ini - a_fim, ai, "mesma frase, âncora antes da citação"))
-            elif c_fim <= a_ini:
-                if frase_entre(c_fim, a_ini):
-                    candidatos.append((a_ini - c_fim, ai, "mesma frase, âncora depois da citação"))
-            else:
-                candidatos.append((0, ai, "mesma frase, âncora dentro da citação"))
-        if not candidatos:
-            motivos[ci] = "nenhuma âncora na mesma frase"
-            continue
-        candidatos.sort()
-        # empate por estrutura é ambíguo: fica sem par
-        if len(candidatos) > 1 and candidatos[1][0] == candidatos[0][0]:
-            motivos[ci] = f"duas âncoras igualmente estruturais ({candidatos[0][1]}, {candidatos[1][1]})"
-            continue
-        d, ai, como = candidatos[0]
-        if ai in usados_a:
-            motivos[ci] = f"âncora {ai} já pertence a outra citação na mesma frase"
-            continue
-        pares.append((ci, ai, como))
-        usados_c[ci] = ai
-        usados_a.add(ai)
-
-    # regra 2 — citação que fecha a frase, âncora que abre o parágrafo seguinte,
-    # sem outra citação no meio
-    for ci, (c_ini, c_fim, _lit) in enumerate(citacoes):
-        if ci in usados_c:
-            continue
-        # próxima âncora adiante
-        adiante = [(a[0], ai) for ai, a in enumerate(ancoras) if a[0] > c_fim and ai not in usados_a]
-        if not adiante:
-            continue
-        a_ini, ai = min(adiante)
-        # citação intermediária só bloqueia quando ela mesma reivindica a âncora —
-        # citação sem par no meio não é dona da âncora seguinte
-        donas = {ci2 for ci2, _ai2, _c in pares}
-        intermediarias = [ci2 for ci2, (c_ini2, c_fim2, _l) in enumerate(citacoes)
-                          if c_ini2 > c_fim and c_fim2 <= a_ini and ci2 in donas]
-        if intermediarias:
-            motivos[ci] = f"a citação {intermediarias[0] + 1} entre esta e a âncora seguinte já é dona de uma âncora"
-            continue
-        # a citação tem de fechar frase, e o trecho intermediário tem de ser curto
-        fecha = re.search(r"[.!?][\"»”’)\]]?\s*$", texto[c_ini:c_fim + 3].split("»")[0]
-                        + texto[c_fim:c_fim + 3])
-        trecho = texto[c_fim:a_ini]
-        # o texto entre as duas pode conter abertura curta de parágrafo, mas não pode
-        # conter outra frase inteira nem outra âncora
-        if len(trecho.strip(" »\"“”'.!?—–-\n")) > 200 \
-                or sum(1 for f in fins if c_fim <= f < a_ini) > 1 \
-                or any(c_fim <= a[0] < a_ini for a in ancoras):
-            motivos[ci] = "âncora seguinte está longe demais para ser o parágrafo desta citação"
-            continue
-        pares.append((ci, ai, "citação fecha o parágrafo; âncora abre o seguinte"))
-        continue
-        usados_c[ci] = ai
-        usados_a.add(ai)
 
     # regra 3 — a âncora abre o TRECHO seguinte ("[p.10] ..."), com no máximo um início
     # de trecho entre as duas. É o formato das fichas que ancoram bloco, não frase.
@@ -480,6 +413,12 @@ def verificar(u: Unidade, idx) -> None:
         u.motivo = "fragmentos presentes na página, mas fora da ordem em que a citação os apresenta"
         return
 
+    # pontuação contada: se só ela diverge, a citação foi reescrita — não é literal
+    if all(norm_frouxo(p) in norm_frouxo(corpo) for p in frags):
+        u.decisao = REV
+        u.motivo = ("difere só em pontuação — trocar um sinal muda a leitura "
+                    "(um travessão por vírgula, um ponto por vírgula); conferir no PDF")
+        return
     # removido o dígito, o espaço duplo que sobra não pode derrubar a comparação
     semdig = lambda s: re.sub(r"\s+", " ", re.sub(r"\d", "", s)).strip()
     if all(semdig(p) in semdig(corpo) for p in frags):
@@ -492,13 +431,15 @@ def verificar(u: Unidade, idx) -> None:
         u.decisao = REV
         u.motivo = "idêntico desconsiderando espaços — hifenização da extração; conferir no PDF"
         return
-    if len(frags) == 1:
-        p = frags[0]
+    # a borda pode divergir no fim de uma citação parcial também: o excerto foi
+    # cortado no meio de uma palavra e apresentado como se terminasse ali
+    for p in reversed(frags):
         for corte in (60, 40, 24):
             if len(p) > corte and p[:corte] in corpo:
+                parte = "final da citação" if p is frags[-1] else "borda do excerto"
                 u.decisao = REV
-                u.motivo = (f"casa apenas nos primeiros {corte} caracteres — a borda do excerto "
-                            "diverge; não é citação literal")
+                u.motivo = (f"{parte} diverge: o começo casa nos primeiros {corte} caracteres, "
+                            "o resto não — não é citação literal")
                 return
     for tipo_mapa in ("pagina", "linha"):
         achados = [n for n, c in idx[tipo_mapa].items() if all(p in c for p in frags)]
@@ -559,8 +500,9 @@ def analisar_obra(o: Obra):
                           onde=_cabecalho(linhas_txt, linha_de(c_ini)),
                           decisao=SEM_PAR,
                           motivo=(motivos.get(ci, "citação sem âncora estruturalmente ligada")
-                                  + " — não há âncora que pertença a esta citação por estrutura, "
-                                    "então não se sabe contra qual página conferir")))
+                                  + " — NÃO é defeito da ficha: a âncora pode existir, mas a "
+                                    "ligação estrutural não se provou, e o instrumento se recusa "
+                                    "a conferir contra uma página que não é comprovadamente a dela")))
     # lista de âncoras reconhecida mas não interpretada
     for k, (pos, _fim_) in enumerate(listas, 1):
         us.append(Unidade(oid=f"{o.sigla}-L{k:02d}", tipo_ancora="—", ancora="lista de âncoras",
@@ -572,12 +514,51 @@ def analisar_obra(o: Obra):
 
     inv = Inventario(citacoes=len(cit), ancoras=len(anc), pareadas=len(pares),
                      citacoes_sem_par=len(sem_c), ancoras_sem_par=len(sem_a),
-                     listas_nao_interpretadas=len(listas), unidades=len(us))
+                     listas_nao_interpretadas=len(listas), unidades=len(us),
+                     descartadas_curtas=contar_descartadas(texto, o.marcador))
     return us, inv
 
 
 def sha256(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def conferir_manifesto(obras, caminho: Path | None) -> list[dict]:
+    """Compara bytes e sha256 de cada ficha e extrato com o manifesto.
+
+    Exibir o hash não é conferir o hash: sem esta comparação, a peça afirma integridade
+    que ninguém mediu. O manifesto é a testemunha do que foi conferido; se o arquivo
+    mudou depois dele, a peça tem de dizer isso em vez de mostrar um hash bonito.
+    """
+    if caminho is None or not Path(caminho).exists():
+        return []
+    man = json.loads(Path(caminho).read_text(encoding="utf-8"))
+    por_sigla = {o["sigla"]: o for o in man.get("obras", [])}
+    achados: list[dict] = []
+    for o in obras:
+        m = por_sigla.get(o.sigla)
+        if not m:
+            achados.append({"sigla": o.sigla, "arquivo": o.ficha.name, "tipo": "ficha",
+                            "estado": "não consta do manifesto", "declarado": "—", "atual": "—"})
+            continue
+        for tipo, arq in (("ficha", o.ficha), ("extrato", o.extrato)):
+            decl = m.get(tipo)
+            if arq is None and decl is None:
+                continue
+            if arq is None or decl is None:
+                achados.append({"sigla": o.sigla, "arquivo": Path(arq).name if arq else "—",
+                                "tipo": tipo, "estado": "ausente de um dos lados",
+                                "declarado": str(decl and decl.get("sha256", "—"))[:16],
+                                "atual": "—"})
+                continue
+            at = sha256(Path(arq))
+            tam = Path(arq).stat().st_size
+            if at != decl.get("sha256") or tam != decl.get("bytes"):
+                achados.append({"sigla": o.sigla, "arquivo": Path(arq).name, "tipo": tipo,
+                                "estado": "difere do manifesto",
+                                "declarado": f"{decl.get('sha256','—')[:16]}… · {decl.get('bytes')} B",
+                                "atual": f"{at[:16]}… · {tam} B"})
+    return achados
 
 
 CSS = """
@@ -765,7 +746,8 @@ def md_para_html(md: str) -> str:
     return "\n".join(out)
 
 
-def construir(obras, achados_curadoria):
+def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0):
+    divergencias = divergencias or []
     dados = []
     for o in obras:
         us, inv = analisar_obra(o)
@@ -782,6 +764,7 @@ def construir(obras, achados_curadoria):
                     citacoes_sem_par=sum(d["inv"].citacoes_sem_par for d in dados),
                     ancoras_sem_par=sum(d["inv"].ancoras_sem_par for d in dados),
                     listas_nao_interpretadas=sum(d["inv"].listas_nao_interpretadas for d in dados),
+                    descartadas_curtas=sum(d["inv"].descartadas_curtas for d in dados),
                     unidades=total)
     por_obra = sorted(((d["o"].titulo[:30], len(d["us"])) for d in dados), key=lambda x: -x[1])
     por_onde = Counter(u.onde.split("—")[0].strip()[:32] for u in todas).most_common(10)
@@ -888,7 +871,9 @@ def construir(obras, achados_curadoria):
           f'{len(us)} unidades · literal em {"«»" if o.marcador=="guillemet" else chr(34)*2} · {escape(o.estado_git)}</div>')
         A(f'<div class="meta">inventário: {inv.citacoes} citações · {inv.ancoras} âncoras · {inv.pareadas} pareadas · '
           f'{inv.citacoes_sem_par} citações sem par · {inv.ancoras_sem_par} âncoras sem par'
-          + (f' · {inv.listas_nao_interpretadas} listas não interpretadas' if inv.listas_nao_interpretadas else '') + '</div>')
+          + (f' · {inv.listas_nao_interpretadas} listas não interpretadas' if inv.listas_nao_interpretadas else '')
+          + (f' · {inv.descartadas_curtas} citações curtas NÃO conferidas' if inv.descartadas_curtas else '')
+          + '</div>')
         A('<div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap">')
         for estado in ESTADOS:
             if cw.get(estado):
@@ -948,12 +933,33 @@ def construir(obras, achados_curadoria):
     A('<section id="limites"><h2><span class="badge">7</span>Limites desta peça</h2><ul>')
     A("<li><strong>Mede fidelidade documental, não sustentação científica.</strong> Nenhum selo aprova uma ficha.</li>")
     A("<li><strong>Elipse é sempre REVISAR.</strong> Citação parcial pode esconder negação, condição ou resultado.</li>")
-    A("<li><strong>O literal é o da extração</strong>, com as marcas dela. Diferença só de espaçamento ou de dígito "
+    A("<li><strong>O trecho da fonte é transcrito da extração</strong>, com as marcas dela. Diferença só de espaçamento ou de dígito "
       "continua sendo REVISAR, com o motivo escrito.</li>")
     A("<li><strong>Não há análise por unidade no padrão MTCC/FICHA/2.</strong> As fichas deste eixo não carregam "
       "sujeito, verbo, modalidade, valor tipado, denominador ou confiança por unidade — e esta peça não inventa "
       "esses campos.</li>")
-    A("<li><strong>Os números vêm do disco</strong> e o gráfico fecha no total porque todas as categorias entram nele.</li>")
+    if divergencias:
+        A("<li><strong>Integridade: a peça NÃO corresponde ao manifesto.</strong> "
+          f"{len(divergencias)} arquivo(s) diferem do que o manifesto declara — a conferência abaixo "
+          "foi feita sobre os arquivos <em>como estão agora</em>, e o manifesto é anterior a eles:</li>")
+        A('<div class="tab"><table><thead><tr><th>obra</th><th>arquivo</th><th>estado</th>'
+          '<th>no manifesto</th><th>agora</th></tr></thead><tbody>')
+        for dv in divergencias:
+            A(f"<tr><td>{escape(dv['sigla'])}</td><td><code>{escape(dv['arquivo'])}</code> "
+              f"<span class=\"mut\">({escape(dv['tipo'])})</span></td>"
+              f"<td><strong>{escape(dv['estado'])}</strong></td>"
+              f"<td><code>{escape(str(dv['declarado']))}</code></td>"
+              f"<td><code>{escape(str(dv['atual']))}</code></td></tr>")
+        A("</tbody></table></div>")
+    elif manifesto_conferido:
+        A(f"<li><strong>Integridade conferida contra o manifesto:</strong> os {manifesto_conferido} "
+          "arquivos de ficha e extrato batem em bytes e sha256 com o que o manifesto declara. "
+          "Isso prova que a conferência foi feita sobre estes arquivos, não que os arquivos estão certos.</li>")
+    else:
+        A("<li><strong>Integridade não conferida nesta execução:</strong> sem manifesto, a peça não "
+          "afirma que os arquivos são os declarados — apenas mostra o hash do que está em disco.</li>")
+    A("<li><strong>Os números vêm do disco</strong> e o gráfico fecha no total porque todas as categorias "
+      "entram nele. Isso prova aritmética interna, não integridade dos arquivos de origem.</li>")
     A("</ul></section></main>")
 
     A('<footer><div class="in"><strong>Peça de homologação — não homologa.</strong> Gerada por script. '
@@ -969,6 +975,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--obras", required=True)
+    ap.add_argument("--manifesto", default=None,
+                    help="manifesto com bytes e sha256; sem ele a peça NÃO afirma integridade")
     args = ap.parse_args(argv)
     cfg = json.loads(Path(args.obras).read_text(encoding="utf-8"))
     obras = []
@@ -977,7 +985,17 @@ def main(argv=None) -> int:
         o["ficha"] = Path(o["ficha"])
         o["extrato"] = Path(o["extrato"]) if o.get("extrato") else None
         obras.append(Obra(**o))
-    doc = construir(obras, cfg.get("achados", []))
+    divergencias = conferir_manifesto(obras, args.manifesto)
+    conferidos = 0
+    if args.manifesto and Path(args.manifesto).exists():
+        man = json.loads(Path(args.manifesto).read_text(encoding="utf-8"))
+        conferidos = sum(1 + (1 if o.get("extrato") else 0) for o in man.get("obras", []))
+        conferidos -= len(divergencias)
+    doc = construir(obras, cfg.get("achados", []), divergencias, conferidos)
+    if divergencias:
+        print(f"AVISO: {len(divergencias)} arquivo(s) diferem do manifesto — a peça declara isso")
+    elif args.manifesto:
+        print(f"integridade: {conferidos} arquivos batem com o manifesto")
     Path(args.out).write_text(doc, encoding="utf-8")
     print(f"escrito {args.out} ({len(doc):,} bytes)")
     return 0
