@@ -3,10 +3,10 @@ tipo_documental: ficha-academica
 natureza: obra teórica — argumenta; não mede
 titulo: Du contrat social, ou Principes du droit politique
 autores: Jean-Jacques Rousseau
-instituicoes: ""
+instituicoes: 
 ano: 1762
-identificador: "edição Marc Michel Rey, Amsterdã, 1762 — sem DOI; obra em domínio público"
-edicao_conferida: "texto francês de 1762 em 794 linhas ancoradas, com sumário em l.44–159"
+identificador: edição Marc Michel Rey, Amsterdã, 1762 — sem DOI; obra em domínio público
+edicao_conferida: texto francês de 1762 em 794 linhas ancoradas, com sumário em l.44–159
 proveniencia: extrato ancorado por linha (texto_plano), 794 linhas, 652 blocos
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -205,7 +205,9 @@ diz isso nomeando o modernizador.
 **Referência ABNT:** ROUSSEAU, Jean-Jacques. *Du contrat social, ou Principes du droit politique*.
 Amsterdã: Marc Michel Rey, 1762.
 
+
 ## Análise capítulo por capítulo
+
 
 **Bloco A** · edição Marc Michel Rey, 1762 (p. i–323) · texto em francês
 **Eixo:** Soberania Social — formação histórica da desigualdade e fundação da soberania
@@ -558,6 +560,8 @@ A conclusão é a dissolução: se o povo promete simplesmente obedecer, dissolv
 - **A coação legítima é interna ao pacto.** "Forçar a ser livre" (l.236) não é paradoxo retórico: é a cláusula que substitui a dependência pessoal pela dependência da vontade geral (l.236).
 - **O bloco cobre apenas o Livre I completo e o capítulo inaugural do Livre II.** Livre II cap. II–XII, Livre III (18 capítulos) e Livre IV (9 capítulos) aparecem somente como títulos no sumário (l.44–l.159) e exigem blocos seguintes.
 
+FAIXA=l.3 a l.264 · CAPITULOS=15 · PALAVRAS=7473
+
 ## Livre II, Chapitre II — Que la souveraineté est indivisible
 **Argumento do capítulo.** Rousseau abre com a mesma razão que usou para a inalienabilidade: a soberania é indivisível **porque a vontade ou é geral ou não é**. «Car la volonté est générale, ou elle ne l'est pas ; elle est celle du corps du peuple, ou seulement d'une partie» (l.268–269). No primeiro caso, o ato declarado é ato de soberania e faz lei; no segundo, é vontade particular ou ato de magistratura — «c'est un décret tout au plus» (l.269). A indivisibilidade, portanto, não é tese sobre o poder: é consequência lógica de uma definição.
 
@@ -871,6 +875,8 @@ A tipologia final é de três aristocracias: «naturelle, élective, héréditai
 1. «Il ne peut jamais parler au peuple qu'au nom du Souverain» (l.439) — Nunca pode falar ao povo senão em nome do Soberano.
 2. «Les sauvages de l'amérique septentrionale se gouvernent encore ainsi de nos jours, & sont très bien gouvernés» (l.440) — Os selvagens da América setentrional ainda hoje se governam assim, e são muito bem governados.
 3. «La troisieme est le pire de tous les Gouvernemens. La deuxieme est le meilleur» (l.442) — A terceira é a pior de todos os Governos. A segunda é a melhor.
+
+FAIXA=l.265 a l.442 · CAPITULOS=16 · PALAVRAS=6489
 
 ## Bloco C · Livre III (cap. VI–XVIII) e Livre IV (cap. I–III)
 
@@ -1277,6 +1283,8 @@ Escolha × sorte; ato complexo de eleição; função do Governo × função da 
 
 Rousseau entra no eixo como **teórico da soberania como exercício e não como posse**: (i) a soberania é inalienável e indivisível e não admite representação (l.532; l.547); (ii) o governo é delegação revogável de oficiais, não contrato com amos (l.559–l.563; l.575); (iii) a lei só existe se ratificada pelo povo em pessoa (l.547); (iv) o meio de conservação é a assembleia periódica automática, aberta por duas perguntas obrigatórias (l.528–l.530; l.580–l.582); (v) a vontade geral é indestrutível, mas pode ser muda e iludida (l.598–l.599). O bloco também registra os limites do próprio Rousseau: a lei climática que naturaliza formas de governo (l.481–l.484), a concessão sobre a escravidão antiga (l.552) e a dificuldade de sustentar a liberdade do vencido numa votação (l.610–l.611). Para uso no eixo, o núcleo operatório está em Livre III, cap. XV–XVIII e Livre IV, cap. I–II.
 
+FAIXA=l.443 a l.619 · CAPITULOS=16 · PALAVRAS=9373
+
 **Fonte lida:** `ROUSSEAU-1762-blocoD.txt` (faixa declarada l.620–794; 163 âncoras, sem lacunas internas na faixa de corpo l.620–740).
 **Recorte:** fim do Livro III (Cap. IV em diante) + inteiro Livro IV (incluindo a religião civil), o desfecho da obra.
 **Eixo:** Soberania Social — Rousseau como componente teórico.
@@ -1441,7 +1449,7 @@ A nota (l.765) faz a defesa metodológica mais importante do livro: não se deve
 - **Opinião e costumes são objeto de governo indireto.** A legislação produz as opiniões (l.694); a censura conserva mas não restaura (l.695).
 - **A soberania exige generalidade efetiva, não formal.** Toda exclusão formal rompe a generalidade (l.747); nenhum tem demais, todos têm algo (l.746).
 
-
+FAIXA=l.620 a l.794 · CAPITULOS=6 · PALAVRAS=5996
 
 ## Citações sem original localizado
 
