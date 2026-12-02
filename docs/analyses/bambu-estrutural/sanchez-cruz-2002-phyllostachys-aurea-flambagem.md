@@ -25,7 +25,8 @@ palavras_chave:
 data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf"
-hash_sha256: "bdf3ee0cc624616126e20178c5928347c2eaef4f83af2c6950cd4dcab24c4659"
+hash_sha256: "f92ac3732beeb7ac999a2b18162f2eb424ee9055a168692681d47ff1c182546c"
+hash_nota: "sha256 do PDF integral refundido (integral), 3881808 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 2970272
 pacote_fonte_privado: "fontes-academicas/puc-rio-orientados-ghavami-20261202/integral"
 hash_verificado_em: "2026-12-02"

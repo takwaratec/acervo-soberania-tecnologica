@@ -23,7 +23,8 @@ palavras_chave:
 data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/krause-2009-elementos-bambu-trelicas-espaciais.pdf"
-hash_sha256: "16be71735eea5d4441b00d33c2b32a3d8d8c833bbcf428def04bd893656f6ca4"
+hash_sha256: "6e63fa4950110e2f3ef64b2e7c2bfa3b1da03cf7035aec1d08f95eec810470ae"
+hash_nota: "sha256 do PDF integral refundido (integral), 26003000 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 25840797
 pacote_fonte_privado: "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202"
 hash_verificado_em: "2026-12-02"

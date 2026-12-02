@@ -24,7 +24,8 @@ palavras_chave:
 data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rosa-2005-propriedades-dinamicas-bambus.pdf"
-hash_sha256: "60b9aacb7592d1b6866f75948a1159bf7a29b1fa6c89689d5e5581f0ca509de4"
+hash_sha256: "2bb2d9d9b16803bf3782c3fafc167ee2eb4087021d3d12ec6fe958414dfd2fd9"
+hash_nota: "sha256 do PDF integral refundido (integral), 3931602 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 3749249
 pacote_fonte_privado: "puc-rio-orientados-ghavami-20261202/integral"
 hash_verificado_em: "2026-12-02"

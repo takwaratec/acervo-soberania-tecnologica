@@ -27,7 +27,8 @@ paginas_pdf: 206
 paginacao_editorial: "1–206 (fólio impresso coincide com o índice do PDF a partir da p. 21); a ficha catalográfica declara 265 f. e o sumário remete a pp. 207–265, ausentes neste arquivo"
 sistema_citacao_paginas: "fólio impresso = índice do PDF; páginas sem fólio citadas como 'PDF p. N'"
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf"
-hash_sha256: "8f47450df13c599557923878ea9ca42563865d2c50f2c7a5c1211eff51995363"
+hash_sha256: "c60acbac46f5dcea339bb16edaee5504ac105b37def7edc2b972aa0d752a04c6"
+hash_nota: "sha256 do PDF integral refundido (integral), 7309548 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 3508654
 hash_verificado_em: "2026-12-02"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"

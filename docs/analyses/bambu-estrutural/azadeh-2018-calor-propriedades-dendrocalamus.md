@@ -25,6 +25,7 @@ data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/original/azadeh-2018-calor-propriedades-dendrocalamus.pdf"
 hash_sha256: "d6d1b50ef1a93089786ca6740d1a8827dd153919283336c36eb369aea1a00d39"
+hash_nota: "sha256 do PDF integral refundido (original), 15136792 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 15136792
 pacote_fonte_privado: "puc-rio-orientados-ghavami-20261202"
 hash_verificado_em: "2026-12-02"

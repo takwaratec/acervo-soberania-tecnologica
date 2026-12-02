@@ -35,7 +35,8 @@ data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/kravtsova-2011-torcao-flexao-moso.pdf"
-hash_sha256: "e5be6d4b9aac33aed0d7386ec7d1395464b04f54277a1fdfbf56863fa041627a"
+hash_sha256: "c3a7e481862f83b5a48337d3e636ce6106a62f003d3eb2bca9b5b16f517b4a2a"
+hash_nota: "sha256 do PDF integral refundido (integral), 14149526 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 13071431
 pacote_fonte_privado: "fontes-academicas/puc-rio-orientados-ghavami-20261202"
 hash_verificado_em: "2026-12-02"

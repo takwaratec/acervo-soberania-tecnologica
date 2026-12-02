@@ -25,7 +25,8 @@ palavras_chave:
 data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/nunes-2011-bamboo-high-tech-concrete-reinforcement.pdf"
-hash_sha256: "fb1a0b1f744c1008f66f2a148b4411047d8c9469e7a8154c81df46ae842d92fa"
+hash_sha256: "6613a3780348fd6afcc1aba571a8b46dc8e1b5ffffcd3461af95cd8eb59d95ac"
+hash_nota: "sha256 do PDF integral refundido (integral), 15999351 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 15146043
 pacote_fonte_privado: "fontes-academicas/puc-rio-orientados-ghavami-20261202"
 hash_verificado_em: "2026-12-02"

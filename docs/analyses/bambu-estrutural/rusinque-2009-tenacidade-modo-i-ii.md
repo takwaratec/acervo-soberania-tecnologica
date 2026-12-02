@@ -26,7 +26,8 @@ palavras_chave:
 data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf"
-hash_sha256: "e683453c479d5c6fb7a9938282b26402689d666b057f7bf446a0ed8ba96194fb"
+hash_sha256: "8df720ac79bae44f33e46de5c851299ef5682f569a8d88960e867b4532bb3e5e"
+hash_nota: "sha256 do PDF integral refundido (integral), 1174466 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 1109872
 pacote_fonte_privado: "fontes-academicas/puc-rio-orientados-ghavami-20261202/integral"
 hash_verificado_em: "2026-12-02"

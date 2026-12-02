@@ -28,6 +28,7 @@ data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/original/krause-2015-micromecanica-laminas-dendrocalamus.pdf"
 hash_sha256: "7fbc9803360fd2060e46afa562197c633d33cd8ee55529eb40de950a8d93db72"
+hash_nota: "sha256 do PDF integral refundido (original), 16179853 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 16179853
 pacote_fonte_privado: "fontes-academicas/puc-rio-orientados-ghavami-20261202"
 hash_verificado_em: "2026-12-02"

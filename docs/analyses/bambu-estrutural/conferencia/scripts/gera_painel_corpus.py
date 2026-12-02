@@ -11,7 +11,7 @@ import re, json, sys, pathlib, datetime, collections
 import yaml
 
 BASE = pathlib.Path("/tmp/wtcobre/docs/analyses/bambu-estrutural")
-AUD = pathlib.Path("/tmp/auditoria_teco/auditoria_teco.json")
+AUD = pathlib.Path("/tmp/auditoria_teco/auditoria_por_ficha.json")
 
 FICHA_TIPOS = {
     "ficha-cientifica": "Ficha científica",
@@ -97,18 +97,19 @@ def main():
     por_estado = collections.Counter(f["estado"] for f in fichas)
 
     situacao = {f["slug"]: "sem-auditoria" for f in fichas}
+    decisao = {f["slug"]: "—" for f in fichas}
+    tema = {f["slug"]: "—" for f in fichas}
     if aud:
-        for s in aud.get("pass", []):
-            situacao[s] = "pass"
-        for s in aud.get("revisao", []):
-            situacao[s] = "revisao"
-        for s in aud.get("fail", []):
-            situacao[s] = "fail"
-        for s in aud.get("sem_original", []):
-            situacao[s] = "sem-original"
-        for s in aud.get("fora_de_tema", []):
-            situacao[s] = "fora-de-tema"
+        for s in situacao:
+            r = aud.get(s)
+            if not r:
+                continue
+            situacao[s] = {"PASS": "pass", "REVISAO": "revisao", "FAIL": "fail",
+                           "INCONCLUSIVO": "sem-original"}.get(r["fidelidade"], "sem-auditoria")
+            decisao[s] = r["decisao"]
+            tema[s] = r["tema"]
     conta = collections.Counter(situacao.values())
+    conta_dec = collections.Counter(decisao.values())
 
     CORES = {"pass": "#1a7f37", "revisao": "#9a6700", "fail": "#cf222e",
              "sem-original": "#6639ba", "fora-de-tema": "#57606a", "sem-auditoria": "#8c959f"}
@@ -119,7 +120,8 @@ def main():
         linhas.append(
             f'<tr class="st-{st}"><td><code>{f["slug"]}</code></td><td>{f["titulo"][:90]}</td>'
             f'<td>{f["ano"]}</td><td>{f["tipo"]}</td><td>{f["origem"]}</td>'
-            f'<td><span class="tag" style="background:{CORES[st]}">{st}</span></td></tr>'
+            f'<td><span class="tag" style="background:{CORES[st]}">{st}</span></td>'
+            f'<td>{tema[f["slug"]]}</td><td>{decisao[f["slug"]]}</td></tr>'
         )
 
     opcoes = "".join(f"<option value='{k}'>{k} ({v})</option>" for k, v in por_origem.items())
@@ -167,7 +169,13 @@ input {{ padding:8px 11px; border:1px solid var(--line); border-radius:7px; font
 </div>
 
 <h2>Situação da auditoria</h2>
-{"<div class='aviso'>A auditoria TECO ainda não rodou sobre este corpus. As fichas aparecem como <b>sem-auditoria</b>; nenhuma foi declarada conforme. O painel será regerado quando o relatório existir.</div>" if not aud else ""}
+{"<div class='aviso'>A auditoria TECO ainda não rodou sobre este corpus.</div>" if not aud else "<div class='aviso'><b>Auditoria TECO aplicada em 2026-12-02.</b> Fidelidade mede ancoragem no original (PASS ≥ 0,80; revisão 0,40–0,80). Tema e decisão são medidas separadas: uma ficha pode passar em fidelidade e ainda estar fora da gaveta. <b>Nada foi eliminado</b> — a coluna Decisão é proposta, pendente de autorização.</div>"}
+<div class="grid">
+  <div class="card"><div class="n">{conta_dec.get("manter", 0)}</div><div class="l">mantidas</div></div>
+  <div class="card"><div class="n">{conta_dec.get("mudar-gaveta (pendente)", 0)}</div><div class="l">mudar de gaveta (pendente)</div></div>
+  <div class="card"><div class="n">{conta_dec.get("sai-da-contagem", 0)}</div><div class="l">saem da contagem</div></div>
+  <div class="card"><div class="n">{conta_dec.get("eliminar", 0)}</div><div class="l">eliminar</div></div>
+</div>
 <div class="grid">
   <div class="card"><div class="n" style="color:{CORES['pass']}">{conta['pass']}</div><div class="l">PASS</div>{barra(conta['pass'], total, CORES['pass'])}</div>
   <div class="card"><div class="n" style="color:{CORES['revisao']}">{conta['revisao']}</div><div class="l">revisão</div>{barra(conta['revisao'], total, CORES['revisao'])}</div>
@@ -183,7 +191,7 @@ input {{ padding:8px 11px; border:1px solid var(--line); border-radius:7px; font
 
 <h2>As {total} fichas</h2>
 <input id="filtro" placeholder="filtrar por slug, título ou origem…" oninput="filtrar()">
-<table id="tab"><thead><tr><th>Slug</th><th>Título</th><th>Ano</th><th>Tipo</th><th>Origem</th><th>Situação</th></tr></thead>
+<table id="tab"><thead><tr><th>Slug</th><th>Título</th><th>Ano</th><th>Tipo</th><th>Origem</th><th>Fidelidade</th><th>Tema</th><th>Decisão</th></tr></thead>
 <tbody>
 {"".join(linhas)}
 </tbody></table>
