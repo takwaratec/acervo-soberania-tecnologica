@@ -22,12 +22,12 @@ declaracao_ia: "produção assistida por inteligência artificial; cada afirmaç
 
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem
 > está começando: explica cada medida antes de usar o número. A **Parte II** é um glossário técnico, para
-> consulta. A **Parte III** é a bibliografia em ABNT, com a marcação de fidelidade de cada obra — e a marcação
+> consulta. A **Parte III** é a bibliografia em ABNT, com a marcação de fidelidade de cada obra, e a marcação
 > não é enfeite: **17 das 52 obras estão em revisão de ficha**, e cada uma traz, na Parte III,
 > o que exatamente está em dúvida.
 >
 > Números aparecem em **negrito** e sempre com a página de origem. Quando a fonte discorda de si mesma, as
-> duas versões aparecem lado a lado — porque esconder a divergência seria mentir sobre a qualidade da prova.
+> duas versões aparecem lado a lado, porque esconder a divergência seria mentir sobre a qualidade da prova.
 
 # PARTE I. O que estas obras dizem sobre construir com bambu
 

@@ -19,7 +19,7 @@ Esta passagem ataca só isso, sem tocar em nenhum número, nenhuma citação e n
 
 | Métrica | Antes | Depois |
 |---|---|---|
-| Travessões (—) no documento | **157** | **35** |
+| Travessões (—) no documento | **157** | **33** |
 | Travessões na Parte I (prosa) | 92 | **2** (ambos em título de norma, dentro de tabela) |
 | Travessões na Parte II (glossário) | 15 | **0** |
 | Travessões na Parte III | 48 | 31 (todos do padrão ABNT "Dissertação (...) — Universidade" ou título de norma) |
