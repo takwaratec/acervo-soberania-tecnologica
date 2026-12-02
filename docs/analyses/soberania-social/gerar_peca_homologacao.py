@@ -245,8 +245,14 @@ QUEBRA = re.compile(r"\n\s*\n|\n\s*(?:[-*+]|\d+\.)\s|^#{1,6}\s", re.M)
 ANCORA_DE_TRECHO = re.compile(r"\[\s*p\.\s?\d+\s*\]")
 
 
-def _fins_de_frase(texto: str) -> list[int]:
-    return [m.start() for m in FIM_FRASE.finditer(texto)]
+def _so_sinal(trecho: str, limite: int = 25) -> bool:
+    """True se entre a citação e a âncora não há TEXTO — só aspas, pontuação e espaço.
+
+    É o que sustenta dizer que a âncora abre o parágrafo seguinte. Qualquer palavra no meio
+    significa que a âncora pode pertencer a outra afirmação, e aí não há vínculo provado.
+    """
+    limpo = re.sub(r"[\s\"»“”'’().,!?;:—–\-\]]", "", trecho)
+    return len(limpo) <= 2 and len(trecho.strip()) <= limite
 
 
 
@@ -330,6 +336,10 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
         if not fecha:
             motivos[ci] = "citação não fecha a frase — a âncora seguinte pode ser de outra afirmação"
             continue
+        if not _so_sinal(trecho):
+            motivos[ci] = ("há texto entre a citação e a âncora seguinte: não se prova que a "
+                           "âncora abra o parágrafo da citação")
+            continue
         if len(trecho.strip(" »\"“”'.!?—–-\n")) > 200 \
                 or sum(1 for f in fins if c_fim <= f < a_ini) > 1 \
                 or any(c_fim <= a[0] < a_ini for a in ancoras):
@@ -352,6 +362,10 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
         a_ini, ai = min(adiante)
         trecho = texto[c_fim:a_ini]
         if len(trecho) > 1200 or len(ANCORA_DE_TRECHO.findall(trecho)) != 1:
+            continue
+        if not _so_sinal(trecho, limite=120):
+            motivos[ci] = ("há texto entre a citação e a marca [p.N] seguinte: a marca pode "
+                           "abrir outro trecho, não o desta citação")
             continue
         pares.append((ci, ai, "citação encerra a unidade; âncora abre o trecho seguinte"))
         usados_c[ci] = ai
@@ -1004,7 +1018,7 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
               f'<q>{escape(u.literal)}</q></div>')
             if u.fonte_trecho:
                 A('<div class="orig"><span class="rot">O que a fonte diz em '
-                  f'{escape(u.ancora)}</span>'
+                  f'{escape(u.ancora)} — com contexto</span>'
                   f'<span class="fonte">{escape(u.fonte_trecho)}</span></div>')
             else:
                 A('<div class="orig"><span class="rot">O que a fonte diz</span>'
