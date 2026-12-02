@@ -78,6 +78,9 @@ Elas não são mais do mesmo. Cada uma preenche uma linha que hoje o texto decla
 
 ## 5. O que NÃO está resolvido, dito sem rodeio
 
+> **Atualizado em seguida:** o item 1 abaixo foi resolvido — os seis anexos de cada obra foram baixados e
+> fundidos. Ver `GHAVAMI_CUSTODIA_FECHADA.md`. O texto fica como registro do erro de leitura.
+
 1. **Nem todos os arquivos são a obra inteira.** Medi página a página quantas têm texto: Azadeh 2018 tem
    **207 de 224** com corpo (92 %) e Krause 2015, **189 de 201** (94 %) — essas duas se ficham. As outras
    sete vêm com 75 a 95 % das páginas: dá para fichar o que está lá, mas cada ficha precisa declarar em §1
