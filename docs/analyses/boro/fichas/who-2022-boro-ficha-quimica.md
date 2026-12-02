@@ -13,7 +13,15 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (2 paginas)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Boron_Chemical-Fact-Sheet.pdf"
+hash_sha256: "b068328cc2aa7b2dc0b94bf8f62a47784f28eec7c9f0105c7ccc2412dd933ad3"
+fonte_bytes: 59665
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Boron_Chemical-Fact-Sheet.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Boro — a ficha química oficial e os usos que ela nomeia
@@ -21,7 +29,7 @@ frente: BORO
 > **Síntese.** A ficha química da OMS fixa o **valor de referência em 2,4 mg/L
 > (2.400 µg/L)** e declara a origem natural: boro em água subterrânea vem
 > primariamente da **lixiviação de rochas e solos com boratos e borossilicatos**.
-> Nomeia quatro usos industriais — **vidro, sabões e detergentes, e retardantes de
+> Nomeia três usos industriais — **vidro, sabões e detergentes, e retardantes de
 > chama** — e registra que a contribuição de efluente doméstico para boro em água
 > superficial **diminuiu de forma significativa** e segue caindo. Ocorrência típica
 > mundial: **abaixo de 0,5 mg/L**.
@@ -77,7 +85,10 @@ A ficha repete a base da ficha de 2009:
 **Força:** é a versão **oficial e citável** do valor de 2,4 mg/L — 2 páginas, linguagem
 de norma, sem derivação (a derivação está na ficha de 2009).
 
-**Limite:** por ser resumo, **omite a cadeia de cálculo** (BMDL05, fator 60, alocação
+**Limite — corrigido em 2026-11-28:** esta ficha dizia que o resumo "omite a cadeia de
+cálculo". A p. 351 do próprio documento traz **TDI 0,17 mg/kg/dia**, **BMDL05 de 10,3
+mg/kg/dia**, **fator de incerteza 60** e **60 kg** de peso corporal. O que a ficha de 2022
+condensa é a alocação (40% à água, 2 L/dia), que a de 2009 desenvolve. Dizia omitir: (BMDL05, fator 60, alocação
 40%). Quem cita só esta ficha não consegue auditar o número.
 
 **Uso no acervo:** citação canônica do valor; o cálculo fica na ficha
@@ -86,3 +97,16 @@ de norma, sem derivação (a derivação está na ficha de 2009).
 **Referência ABNT:** WORLD HEALTH ORGANIZATION. Boron. In: *Guidelines for
 drinking-water quality*. 4. ed. incorporating the first and second addenda. Geneva:
 WHO, 2022. Chemical fact sheet.
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza lista completa de usos.** Nomeia três; não menciona agricultura, cerâmica, fertilizante,
+  medicamento nem preservante de madeira — e isso não prova que não existam.
+- **Não autoriza estender 2,4 mg/L a efluente, solo ou resíduo.** É água de consumo, com alocação de 40%
+  do TDI fixada na caixa de derivação.
+- **Não autoriza dizer que efluente é a fonte dominante de boro em água.** A fonte diz que a
+  contribuição de descarga diminuiu e segue caindo, e atribui a origem à geologia.
+- **Não autoriza usar os três usos como rateio setorial**: não há percentual, tonelagem nem
+  participação.
+- **Não autoriza datar a avaliação em 2022.** A avaliação é de **2009**; 2022 é a edição que a
+  reproduz.
+

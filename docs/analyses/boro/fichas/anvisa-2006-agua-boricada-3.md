@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/BVS_ANVISA_RDC199_2006.extracao.md"
+hash_sha256: "da15f9033ae2de418237467bd0a33b69e732f80dcf94b6f7014a406ba899adfb"
+fonte_bytes: 75987
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/BVS_ANVISA_RDC199_2006.extracao.md"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF custodiado (157.537 b) + extração integral (75.987 b)
 ---
 
@@ -32,8 +38,14 @@ fonte_primaria: PDF custodiado (157.537 b) + extração integral (75.987 b)
 | Campo | Dado |
 |---|---|
 | **Norma** | RDC ANVISA nº 199, de 26/10/2006 |
-| **Anexo** | Regulamento técnico de antissépticos |
-| **Natureza** | norma sanitária brasileira vigente |
+| **Documento custodiado** | **Anexo I** da lista de notificação simplificada de produtos saneantes |
+| **Natureza** | trecho de norma sanitária brasileira vigente |
+
+**Ressalva de custódia (2026-11-28).** O arquivo custodiado não é o regulamento técnico de
+antissépticos em corpo inteiro: é o **Anexo I** da lista de notificação simplificada, e não
+traz o número da RDC nem a data de 26/10/2006 — esses vêm de índice externo. As exigências
+de especificação de produto que a ficha transcreve estão nesse anexo e conferem; o que não
+se pode dizer, a partir dele, é que se leu a RDC 199.
 
 ## 2. Especificação do produto
 
@@ -81,3 +93,16 @@ e restrições explícitas no texto. É a régua que vale no Brasil.
 **Referência ABNT:** BRASIL. Agência Nacional de Vigilância Sanitária. *Resolução da
 Diretoria Colegiada — RDC nº 199, de 26 de outubro de 2006*. Dispõe sobre o regulamento
 técnico de antissépticos. Brasília: ANVISA, 2006.
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza chamá-la de "regulamento técnico de antissépticos".** O custodiado é o **Anexo I** da
+  lista de notificação simplificada; "antisséptico, bacteriostático e fungistático" é campo de
+  indicação de um item, não o objeto da norma.
+- **Não autoriza afirmar vigência.** Não há ementa, data de publicação nem cláusula de vigência no
+  documento; "RDC nº 199" e "26/10/2006" vêm de índice externo — o texto só traz "RDC ANVISA
+  Nº......../2006".
+- **Não autoriza transportar a especificação para banho de preservação, agricultura ou bambu.** O
+  escopo é medicamento de notificação simplificada de uso tópico humano.
+- **Não autoriza nenhuma afirmação toxicológica** — absorção por pele lesada, efeito crítico,
+  toxicidade do desenvolvimento — nem dose sistêmica ou limite ocupacional: é anexo de especificação.
+

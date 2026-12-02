@@ -1,10 +1,17 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido
+fonte_primaria: "PDF integral conferido"
 identificador: https://doi.org/10.32604/jrm.2019.07647
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "_privado/fontes-academicas/2019-china-bamboo-connections-review/original.pdf"
+hash_sha256: "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8"
+fonte_bytes: 2440404
+pacote_fonte_privado: "fontes-academicas/2019-china-bamboo-connections-review/original.pdf"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Conexões para estruturas de bambu roliço — Hong et al. (2019)
@@ -76,10 +83,33 @@ O principal mérito é oferecer uma taxonomia clara das conexões e reunir solu�
 
 As limitações são a ausência de protocolo sistemático, a heterogeneidade entre os ensaios citados e a forte presença da literatura chinesa. A revisão também não fornece base suficiente para dimensionar uma conexão específica sem consultar os estudos experimentais e normas aplicáveis.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza ler revisão de conexões como norma de projeto.** É levantamento de tipologias e
+  pesquisas, não documento normativo.
+- **Não autoriza capacidade de carga de uma conexão a partir das que a revisão descreve** — os valores
+  são dos ensaios originais, de outra fonte.
+- **Não autoriza transpor para bambu brasileiro**, nem para outra espécie, diâmetro ou geometria de
+  parede.
+- **Não autoriza conclusão sobre durabilidade da conexão** — a revisão trata de comportamento mecânico.
+
+## 9. Inserção no estado da arte
 
 A publicação é uma referência de entrada para pesquisas sobre ligações em bambu roliço. No Acervo, deve ser relacionada a fichas sobre caracterização mecânica, normas estruturais e durabilidade, mantendo separadas as propostas tecnológicas de Fabio Takwara. O artigo não valida automaticamente sistemas de reforço interno, conexões geodésicas ou níveis de maturidade tecnológica.
 
 **Referência:** HONG, Chaokun et al. Review on connections for original bamboo structures. *Journal of Renewable Materials*, v. 7, n. 8, p. 713–730, 2019. DOI: [10.32604/jrm.2019.07647](https://doi.org/10.32604/jrm.2019.07647).
 
 > Fonte integral e extração por página preservadas em área privada para conferência documental. A licença da ficha não altera os direitos do artigo analisado.
+
+## Localização por página (conferência 2026-11-30)
+
+A ficha não trazia localizador por afirmação. As páginas abaixo foram conferidas por extração do PDF
+custodiado (fólio impresso da revista, conferido contra a numeração do PDF), para que toda afirmação
+derivada desta revisão possa ser ancorada.
+
+- Rigidez **+29%** e resistência **+250%** com três juntas parafusadas — fólio 719.
+- Gargalo: conexão metálica sob medida "cannot be industrialized" — fólio 720.
+- Reforço com **CFRP** em conexões — fólio 724.
+- Braçadeiras de madeira (wooden clamp) — fólio 725.
+- Conclusão da revisão — fólio 726.
+- Recomendação de pesquisa futura / falta de ensaio — fólio 714.

@@ -6,9 +6,15 @@ ano: 2014
 doi: 10.5380/rf.v44i1.30220
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral oficial conferido
-pacote_fonte_privado: 2014-beraldo-matsuoka-pirolenhoso
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso/original.pdf"
+hash_sha256: "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9"
+fonte_bytes: 305177
+pacote_fonte_privado: "fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Ácido pirolenhoso no tratamento de taliscas de bambu
@@ -93,7 +99,15 @@ Os autores não concluem que o ácido pirolenhoso eliminou fungos nem estabelece
 - A distribuição desigual de seis e quatro corpos de prova por tipo de solo e o período de 16 semanas limitam inferências.
 - Não foram avaliados toxicidade, lixiviação, durabilidade externa ou desempenho de longo prazo.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza eficácia do pirolenhoso como preservante de bambu.** A resenha avalia um experimento
+  com taliscas; não é ensaio próprio nem revisão sistemática.
+- **Não autoriza transpor a concentração** para outro licor, outra espécie ou outro tempo de imersão.
+- **Não autoriza durabilidade de campo** a partir de ensaio laboratorial.
+- **Não autoriza conclusão sobre toxicidade ou destino do licor usado.**
+
+## 9. Inserção no estado da arte
 
 O artigo é uma referência experimental preliminar sobre ácido pirolenhoso e taliscas de bambu. Seu principal valor para o Acervo é delimitar o que ainda precisa ser testado: caracterização do produto, controle por água aquecida, fungos ou organismos definidos, preservante comparador, exposição prolongada e ensaios de lixiviação e segurança. Não valida automaticamente processos Takwara nem justifica afirmar que o tratamento é atóxico ou eficaz em escala aplicada.
 

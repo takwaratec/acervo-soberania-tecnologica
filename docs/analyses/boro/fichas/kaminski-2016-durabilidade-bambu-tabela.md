@@ -4,7 +4,7 @@ titulo: "Uso estrutural do bambu — durabilidade e preservação: a tabela que 
 titulo_original: "Structural use of bamboo. Part 2: Durability and preservation"
 autores: "Kaminski, Sebastian; Lawrence, Andrew; Trujillo, David; King, Charlotte"
 ano: 2016
-instituicao: "Arup; Universidade de Cambridge; Universidade de Warwick; INBAR"
+instituicao: "Institution of Structural Engineers (ISTRUCTE) — nota tecnica; autores de Arup e Coventry University"
 serie: The Structural Engineer, v. 94, n. 10, p. 38-43
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -15,7 +15,16 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
 fonte_primaria: PDF integral custodiado, pós-print aceito (1.350.245 b, 13 páginas)
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf"
+hash_sha256: "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d"
+fonte_bytes: 1350245
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf"
+hash_verificado_em: "2026-11-28"
 doi: 10.56330/TRBW8039
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Vida útil do bambu: a tabela que mostra onde o boro funciona e onde não
@@ -31,11 +40,11 @@ doi: 10.56330/TRBW8039
 
 | Campo | Dado |
 |---|---|
-| **Autores** | Sebastian Kaminski (Arup), Andrew Lawrence (Cambridge), David Trujillo (Warwick), Charlotte King |
+| **Autores** | Sebastian Kaminski (Arup), Andrew Lawrence, David Trujillo (**Coventry University**), Charlotte King |
 | **Veículo** | *The Structural Engineer*, v. 94, n. 10, p. 38-43 |
-| **Data** | 3 de outubro de 2016 |
+| **Data** | 2016 (a data de 3 de outubro **não consta** do pós-print custodiado — vem de índice externo) |
 | **Páginas** | 13 (pós-print aceito) |
-| **DOI** | 10.56330/TRBW8039 |
+| **DOI** | 10.56330/TRBW8039 — **não consta** do pós-print; atribuído por índice externo |
 | **Natureza** | nota técnica de série do IStructE |
 
 ## 2. A Tabela 1 — texto literal
@@ -109,3 +118,18 @@ por condição de exposição.
 **Referência ABNT:** KAMINSKI, Sebastian; LAWRENCE, Andrew; TRUJILLO, David; KING,
 Charlotte. Structural use of bamboo. Part 2: Durability and preservation. *The Structural
 Engineer*, v. 94, n. 10, p. 38-43, 2016. DOI 10.56330/TRBW8039.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que boro "não serve para uso externo" em bloco.** A Tabela 1 dá **2 a 15 anos**
+  para externo acima do solo com boro; a frase "cannot be used externally" é do parágrafo que opõe
+  boro a preservantes fixos e vale para chuva e contato com solo. O próprio Summary se corrige: "must
+  be used in areas protected from rain".
+- **Não autoriza tratar a Tabela 1 como medição.** Os autores a rotulam "suggested approximate", e a
+  coluna de preservantes fixos é "an inferred estimate" baseada em ensaios de estaca em **madeira**.
+- **Não autoriza usar 30+ anos como valor de projeto.** Não há função de degradação, coeficiente de
+  segurança nem base estatística: é ordem de grandeza.
+- **Não autoriza atribuir os números a clima ameno.** A tabela assume "warm aggressive environment with
+  a risk of termite and beetle attack".
+- **Não autoriza tratar a nota como avaliação de risco à saúde ou ao ambiente** — ela é de durabilidade
+  estrutural.
+

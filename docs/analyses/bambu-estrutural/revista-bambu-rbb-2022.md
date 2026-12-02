@@ -6,9 +6,14 @@ ano: 2022
 identificador_tecnico: Ano 3, n. 3, novembro de 2022
 estado_documental: em-revisao-documental
 fonte_primaria: edição integral conferida
-pacote_fonte_privado: 2022-revista-bambu-rbb-03
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2022-revista-bambu-rbb-03/original.pdf"
+hash_sha256: "5c752c5be85d2f7ff1d7966ba5337c8ca6e71d8eab275dd5c40b758848856ddb"
+fonte_bytes: 3408646
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2022-revista-bambu-rbb-03"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Revista Bambu — edição brasileira de novembro de 2022
@@ -48,3 +53,12 @@ Números de mercado, desempenho e impacto não devem ser reutilizados como evid�
 Manter como registro de periódico. Matérias relevantes podem gerar fichas separadas somente quando autoria, fonte e evidência forem conferidas.
 
 **Referência documental:** REDE BRASILEIRA DO BAMBU. *Revista Bambu*, ano 3, n. 3, nov. 2022.
+
+## 9. O que esta obra não autoriza concluir
+
+- **Não autoriza reutilizar número de mercado, desempenho ou impacto** publicado na revista sem a fonte
+  primária que o originou.
+- **Não autoriza tratar matéria jornalística como evidência científica.** O gênero é reportagem.
+- **Não autoriza presumir licença** de texto ou imagem da edição.
+- **Não autoriza atribuir à Rede Brasileira do Bambu** posição técnica que a revista apenas reporta.
+- **Não autoriza generalização nacional** a partir de experiências locais relatadas nas matérias.

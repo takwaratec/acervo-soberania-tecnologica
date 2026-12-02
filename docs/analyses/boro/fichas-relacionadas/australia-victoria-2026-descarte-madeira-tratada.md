@@ -15,6 +15,12 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: preservantes-metalicos
 nota_de_origem: material separado da gaveta BORO por tratar de preservantes genuinamente perigosos, sem relacao toxicológica com o boro
 fonte_primaria: HTML custodiado (255.003 b), atualizado em 17/03/2026
+fonte_lida: "_privado/fontes-documentais/gaveta_preservantes_metalicos/html/EPA_Victoria_manage_dispose_treated_timber.html"
+hash_sha256: "839f3f198b8d72ab453c4fba7daff97f453cbdaf379c46a941d081700bfb48b8"
+fonte_bytes: 255003
+pacote_fonte_privado: "fontes-documentais/gaveta_preservantes_metalicos/html"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # A jurisdição que trata madeira tratada como resíduo prioritário
@@ -84,3 +90,14 @@ próprio. A distinção "tratada x não tratada" é operacional, não retórica.
 
 **Referência ABNT:** ENVIRONMENT PROTECTION AUTHORITY VICTORIA. *Manage and dispose
 of treated timber*. Melbourne: EPA Victoria, 2026.
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza concluir nada sobre bambu.** O documento trata de **madeira tratada**; bambu não é
+  sujeito da norma australiana.
+- **Não autoriza transpôr a classificação para o Brasil.** O enquadramento é do *Environment Protection
+  Act 2017* de Victoria; aqui vale a NBR 10004 e a disciplina do Ibama.
+- **Não autoriza dizer que "madeira tratada é resíduo perigoso" em geral.** O regime separa correntes —
+  o creosoto tem avaliação própria, e a regra de destinação depende do preservante.
+- **Não autoriza preço, taxa ou obrigação de transporte** para fora de Victoria.
+- **Não autoriza uso como argumento de proibição**: a fonte organiza descarte, não proíbe o material.

@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: "PDF integral conferido (13 páginas)"
+fonte_primaria: "PDF integral conferido"
 titulo: "Influência de tratamentos térmicos na durabilidade e propriedades mecânicas do bambu"
 autores:
   - "Oliveira, B. H. de"
@@ -18,7 +18,6 @@ issn: "1678-8621"
 identificador: "e135949 (Ambiente Construído, v. 25, jan./dez. 2025)"
 endpoint_pdf: "https://www.scielo.br/j/ac/a/Zf79Vx8QYd4DvNHf9XQ58mJ/?format=pdf&lang=pt&ilang=pt_BR"
 pagina_registro: "https://www.scielo.br/j/ac/a/Zf79Vx8QYd4DvNHf9XQ58mJ/?format=html"
-hash_sha256: "fcf4d56db8d74da25d5010ab9adcaa0831caf0e853ef47f4d394d5b97814e8c5"
 data_acesso: 2026-07-31
 licenca: "CC BY (Creative Commons Attribution License)"
 palavras_chave:
@@ -31,6 +30,14 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
+fonte_lida: "_privado/fontes-academicas/2025-ac-tratamentos-termicos-durabilidade/original.pdf"
+hash_sha256: "fcf4d56db8d74da25d5010ab9adcaa0831caf0e853ef47f4d394d5b97814e8c5"
+fonte_bytes: 959437
+pacote_fonte_privado: "fontes-academicas/2025-ac-tratamentos-termicos-durabilidade"
+hash_verificado_em: "2026-11-28"
+nota_custodia: "duas copias do mesmo PDF: esta (canonica) e fontes-academicas/2025-oliveira-tratamentos-termicos-durabilidade/original.pdf (criada em 28/11 sem saber que a obra ja estava custodiada)"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Influência de tratamentos térmicos na durabilidade e propriedades mecânicas do bambu — Oliveira et al. (2025)
@@ -150,7 +157,15 @@ Objetivo declarado (p. 2–3): verificar a influência da variação da temperat
 - DOI não registrado nos metadados da operação, mas impresso na p. 1 do PDF (10.1590/s1678-86212025000100797); a ficha o registra com fonte no original.
 - Não há ensaios de flexão (MOE/MOR) nem avaliação estatística da perda de massa no teste biológico.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza durabilidade de campo** a partir de tratamento térmico em laboratório: o ensaio mede
+  propriedades após tratamento, não serviço.
+- **Não autoriza receita** — temperatura, tempo e atmosfera condicionam o resultado.
+- **Não autoriza transpor para outra espécie** nem para colmo com outro teor de umidade inicial.
+- **Não autoriza conclusão sobre custo energético ou escala** do tratamento térmico.
+
+## 9. Inserção no estado da arte
 
 O artigo se insere na frente de tratamento térmico de bambu para construção (Bui, Grillet e Tran 2017; Yuan et al. 2020; Xu et al. 2017; Tang et al. 2019; Brito et al. 2018; Azadeh, Ghavami e García 2021; Fabiani et al. 2023; Du et al. 2023; Lin et al. 2023), com a especificidade de testar *Dendrocalamus strictus* (bambu maciço) em estufa convencional — e não vapor, óleo ou forno especializado — e de combinar ensaios mecânicos normatizados (NBR 16828-2) com ensaio biológico contra *D. minutus*, a principal broca do bambu. No Acervo, complementa diretamente a ficha de Costa (2015) — tratamento térmico de *Dendrocalamus asper* para BLC, que identificou 150 °C/2 h como condição favorável e recomendou testes de durabilidade — e dialoga com a linha de preservação (Silveira 2015, controle de *D. minutus*), fornecendo evidência de que 160 °C por até 2 h retarda o ataque do caruncho sem prejuízo aparente das resistências à compressão e à tração, com a ressalva da amostragem mínima.
 

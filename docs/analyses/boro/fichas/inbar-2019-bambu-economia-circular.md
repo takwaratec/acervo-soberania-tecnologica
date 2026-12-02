@@ -14,7 +14,16 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/INBAR_2019_Bamboo_Circular_Economy.pdf"
+hash_sha256: "45d21f85d75ac352d1ad5e2c2c3f263beb1196b34247e88b64e494c1f6d9a3bc"
+fonte_bytes: 2808075
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/INBAR_2019_Bamboo_Circular_Economy.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado (2.808.075 b), obtido via Wayback — o sítio do INBAR bloqueia por ACL de user-agent
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # O relatório do bambu circular não fala de boro — e isso é o achado
@@ -103,3 +112,17 @@ no documento do próprio setor.**
 **Referência ABNT:** VAN DER LUGT, Pablo; KING, Charlotte. *Bamboo in the Circular
 Economy: The potential of bamboo in a zero-waste, low-carbon future*. Pequim:
 INBAR, 2019. (Policy Synthesis Report 6).
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o INBAR considera o boro seguro.** Zero ocorrências de boro é silêncio de
+  escopo: o relatório não avalia nenhum preservante específico.
+- **Não autoriza tratar o relatório como fonte sobre preservação.** Ele não descreve tratamento,
+  dosagem, retenção nem lixiviação de produto algum.
+- **Não autoriza atribuir ao INBAR a prescrição de "queimar bambu tratado com boro".** A frase sobre
+  "nenhuma outra opção senão a queima" é sobre **compósitos engenheirados** com resinas, colas e
+  preservantes artificiais — não sobre colmos banhados em boro.
+- **Não autoriza transformar contagem de palavras em prova de ocultação.** Contar termos mede escopo
+  do documento, não intenção do emissor.
+- **Não autoriza concluir nada sobre destino de resíduo de oficina de tratamento** — o assunto não está
+  no relatório.
+

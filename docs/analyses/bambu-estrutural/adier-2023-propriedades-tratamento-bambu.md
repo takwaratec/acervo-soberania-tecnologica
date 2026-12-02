@@ -21,6 +21,11 @@ data_fichamento: 2026-07-23
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 estado_documental: em-revisao-documental
+fonte_lida: "fontes-documentais/cefetmg-2026-07-16/adier-2023-bamboo-sustainable-materials/original.pdf"
+hash_sha256: "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127"
+fonte_bytes: 9738973
+pacote_fonte_privado: "fontes-documentais/cefetmg-2026-07-16/adier-2023-bamboo-sustainable-materials"
+hash_verificado_em: "2026-11-28"
 
 ---
 
@@ -52,7 +57,7 @@ Realizar uma revisão sistemática da literatura para mapear e compilar as propr
 ---
 
 ## 4. Metodologia e Rigores Experimentais
-Revisão sistemática conduzida segundo as diretrizes PRISMA, analisando artigos indexados nas bases Scopus e Web of Science entre 2010 e 2023.
+Revisão sistemática conduzida segundo as diretrizes PRISMA, com **57 artigos da base Scopus, de 2003 a 2023** (o resumo é explícito quanto ao número e ao intervalo). *Web of Science*: zero ocorrências no texto. *NBR 16828* e *NSR-10*: zero ocorrências — a menção a essas normas no corpo desta ficha é acréscimo da curadoria, não do artigo.
 
 ---
 
@@ -179,3 +184,20 @@ número existe na página não substitui esse julgamento.
 **O que não foi feito:** nenhum valor foi estimado, interpolado ou arredondado para fechar conta. Quando a fonte
 não permitiu confirmar um valor, a ficha diz isso no próprio texto, em vez de completar por inferência. Quando a
 fonte diverge de si mesma, a divergência fica registrada, sem harmonização por plausibilidade.
+
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza tratar os valores de resistência como constantes da espécie.** São de corpos de prova de
+  um lote, com teor de umidade e método de ensaio declarados: outra umidade, outro nó, outro diâmetro,
+  outro valor.
+- **Não autoriza comparar tratamento como se fosse receita única.** Os métodos que a fonte reúne vêm de
+  estudos distintos, com concentração, tempo e produto diferentes — agrupá-los apaga a dose.
+- **Não autoriza deduzir durabilidade de resistência.** Resistência mecânica não mede resistência
+  biológica. A fonte **relata** resultados de apodrecimento e de ataque de cupim obtidos por estudos
+  que ela reúne (Jiang et al., com CuN: "the CuN-treated round bamboo showed notable improvements in
+  decay and mold resistance"), mas não conduziu ensaio de campo próprio — quem citar durabilidade a
+  partir desta ficha está citando a revisão de terceiros, não uma medição da revisão.
+- **Não autoriza extrapolar para bambu tratado industrialmente no Brasil.** A base é de experimentos
+  publicados, não de planta industrial brasileira.
+
+

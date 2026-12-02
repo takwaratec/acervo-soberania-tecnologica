@@ -13,6 +13,11 @@ data_revisao: 2026-11-25
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/MEE_2023_12_01_Qaidam_salares_inspecao.html"
+hash_sha256: "29f9038e2d7f837ed12276f1b9dd3784a65a9871149f4161a3c30188d4976945"
+fonte_bytes: 52396
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/MEE_2023_12_01_Qaidam_salares_inspecao.html"
+hash_verificado_em: "2026-11-28"
 frente: BORO
 ---
 
@@ -20,7 +25,7 @@ frente: BORO
 
 > **Síntese.** Fonte primária da inspeção chinesa que expôs a Bacia de Qaidam.
 > Sobreprodução de **78,8% / 70,7% / 57,9% / 84,1%** acima da licença entre 2019 e 2022;
-> capacidade construída de **500 mil t** contra licença **3,8 vezes menor**; **1,28
+> capacidade construída de **5 milhões t** contra licença **3,8 vezes menor**; **1,28
 > milhão de mu** de tanques sem estudo de impacto nem licença de solo; **126 milhões de
 > m³** de salmoura retirados ilegalmente; cerca de **2,5 milhões de mu** de área ocupada
 > ilegalmente, com **4.086 mu** de pastagem natural. **A palavra boro aparece ZERO
@@ -77,3 +82,18 @@ Para afirmar que **a China tem política ambiental de mineração que funciona a
 Estado publicar sua própria falha**, e que **mesmo essa política não trata o boro**. Para
 os números de sobreprodução e ocupação. **Não** para afirmar contaminação por boro na
 China: isso não está no documento e não localizei quem tenha medido.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza afirmar contaminação por boro na China.** O texto **não contém a palavra 硼** — zero
+  ocorrência. Ele fiscaliza excesso de produção, captação e ocupação, não emissão medida.
+- **Não autoriza tratar os números como dano ambiental quantificado.** O que está medido é
+  **ilegalidade administrativa**: produção acima da licença, área ocupada, volume captado. Não há
+  amostragem de solo, água ou biota.
+- **Não autoriza apresentar como tese do documento** a explicação de que "a fiscalização não alcança
+  o boro porque não há licença de boro". O texto não discute boro; a inferência é da ficha.
+- **Não autoriza atribuir os 2,5万亩 a "ocupação ilegal da bacia".** O número é dos depósitos de
+  efluente de **duas empresas**; outras somam 3,3万亩, 9.599亩, mais de 1,7万亩 e 1,5万亩 — a
+  ocupação documentada é muito maior.
+- **Não autoriza ler a capacidade de 5 milhões t como produção efetiva**: é capacidade **construída**
+  de uma empresa, comparada à licença de 397万吨/ano.
+

@@ -7,14 +7,20 @@ identificador: Unicamp/FEAGRI, Mestrado em Engenharia Agrícola
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2011-silva-tratamento-pirolenhoso-bambu
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2011-silva-tratamento-pirolenhoso-bambu/original.pdf"
+hash_sha256: "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c"
+fonte_bytes: 6103773
+pacote_fonte_privado: "fontes-academicas/2011-silva-tratamento-pirolenhoso-bambu"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Ácido pirolenhoso e deterioração de bambu por brocas
 
-> **Síntese:** A dissertação submeteu corpos de prova de bambu laminado a diferentes diluições de ácido pirolenhoso e exposição a *Dinoderus minutus*. O ensaio de 20 semanas não permitiu demonstrar durabilidade nem diferença estatística entre tratamentos; essa limitação é central para interpretar o trabalho.
+> **Síntese:** A dissertação submeteu corpos de prova de bambu laminado a diferentes diluições de ácido pirolenhoso e exposição a *Dinoderus minutus*. O ensaio de 20 semanas **não comprovou proteção** — não houve queda de massa que caracterizasse ataque mortal —, mas **houve diferença estatística entre diluições** em dois indicadores: na variação de VPU (Tukey: 10% difere de 20% e 30%) e na variação de massa (Tukey: 20% difere das demais). A própria fonte levanta a hipótese de que o tempo de ensaio não completou uma geração do inseto. Interpretar como "sem nenhum efeito" é errado; interpretar como "eficaz" também.
 
 ## 1. Dados gerais
 
@@ -48,7 +54,15 @@ Corpos de prova foram tratados com diluente e soluções a 10%, 20% e 30%, expos
 
 O autor reconhece que tempo, umidade e características do material impediram concluir sobre durabilidade. Portanto, a dissertação não comprova proteção eficaz do ácido pirolenhoso.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza eficácia do ácido pirolenhoso.** O próprio autor declara que o resultado não permite
+  conclusão — 46,67% intactos não é prova de proteção.
+- **Não autoriza transpor a diluição** para outro licor, outra espécie ou outra duração.
+- **Não autoriza durabilidade de campo**: 20 semanas em laboratório não são anos em serviço.
+- **Não autoriza conclusão sobre ataque em nó como regra** — é observação de dez corpos em onze.
+
+## 9. Inserção no estado da arte
 
 É valiosa por documentar um resultado inconclusivo e requisitos para experimentos posteriores: controle ambiental, matéria-prima rastreada e duração compatível com o ciclo do inseto.
 

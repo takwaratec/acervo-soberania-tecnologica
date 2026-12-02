@@ -15,6 +15,12 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: preservantes-metalicos
 nota_de_origem: material separado da gaveta BORO por tratar de preservantes genuinamente perigosos, sem relacao toxicológica com o boro
 fonte_primaria: HTML do padrão custodiado (106.603 b) — prévia oficial; PDF completo é pago
+fonte_lida: "_privado/fontes-documentais/gaveta_preservantes_metalicos/html/China_GBT_40245_2021_recovery_waste_preservative_wood.html"
+hash_sha256: "a8def07d12bd8bfa027d0309144d12952b3815dd6d37141aba678635984b499d"
+fonte_bytes: 106603
+pacote_fonte_privado: "fontes-documentais/gaveta_preservantes_metalicos/html"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # A norma que separa o veneno do resto
@@ -93,3 +99,14 @@ os preservantes que considera perigosos. Traz a bifurcação de rotas explícita
 **Referência ABNT:** CHINA. State Administration for Market Regulation;
 Standardization Administration. *GB/T 40245-2021 — Specification for recovery of
 waste preservative-treated wood*. Pequim: SAMR/SAC, 2021.
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza tratamento de bambu.** A norma é de **recuperação de madeira preservada residual**;
+  bambu não aparece como sujeito.
+- **Não autoriza ler a lista de preservantes como limite toxicológico.** Cobre, cromo, arsênio e
+  creosoto aparecem como classes a segregar, não como valores de exposição.
+- **Não autoriza aplicar no Brasil.** GB/T é norma chinesa; a classificação brasileira é a NBR 10004.
+- **Não autoriza o texto completo.** O custodiado é a **prévia oficial** (HTML, 106.603 b); o padrão
+  pago tem 15 páginas, e o que não está na prévia não foi lido.
+- **Não autoriza conclusão sobre fiscalização** ou sanção pelo descumprimento.

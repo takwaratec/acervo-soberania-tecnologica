@@ -14,7 +14,16 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/USGS_MCS2026_Boron.pdf"
+hash_sha256: "a7606ad4a3c2b0b24d3fd7f3092fdd71f6256b196875137d9b9dfb1c591d2ec9"
+fonte_bytes: 115584
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/USGS_MCS2026_Boron.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 2 páginas (USGS_MCS2026_Boron.pdf, 115.584 b)
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Boro — o retrato institucional da oferta mundial
@@ -110,3 +119,16 @@ por contradizê-los, mas por não os listar onde listaria.
 
 **Referência ABNT:** BRIOCHE, Amanda S. Boron. In: U.S. GEOLOGICAL SURVEY. *Mineral
 Commodity Summaries 2026*. Reston: USGS, 2026. cap. Boron, p. 1-2.
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza somar o mundo.** O rodapé 4 declara que os totais mundiais **não podem ser
+  calculados**, porque as formas reportadas diferem; qualquer total global exige conversão que a fonte
+  não faz.
+- **Não autoriza "a Turquia tem 87% do boro do mundo".** 87,5% é fração das reservas **listadas**, não
+  das reservas mundiais.
+- **Não autoriza tratar reserva como produção, nem produção como consumo.** São três colunas distintas,
+  e o consumo dos EUA é **W** (sigilo comercial).
+- **Não autoriza dado de produção ou consumo dos Estados Unidos** — tudo é W.
+- **Não autoriza nenhuma afirmação toxicológica, de exposição ou de resíduo**, nem conclusão sobre o
+  Brasil: o país não é citado como produtor nem como detentor de reservas.
+

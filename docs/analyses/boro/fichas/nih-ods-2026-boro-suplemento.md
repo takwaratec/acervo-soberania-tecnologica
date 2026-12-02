@@ -3,7 +3,7 @@ tipo_documental: ficha-tecnica-de-produto
 titulo: "Boro na alimentação e em suplementos — o que o NIH registra e o que ele não estabelece"
 titulo_original: "Boron — Health Professional Fact Sheet"
 autores: "National Institutes of Health — Office of Dietary Supplements"
-ano: 2026
+ano: 2022
 instituicao: NIH / ODS (EUA)
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -13,7 +13,17 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
-fonte_primaria: HTML custodiado (200.105 b) + extração integral, snapshot 2026-11-16
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_HealthProfessional_20261116.extracao.md"
+hash_sha256: "afe03e11f7f5c27547514472c3e23d0416bcca190f591e19e32b5d0cec7bb7f0"
+fonte_bytes: 28937
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods/NIH_ODS_Boron_Consumer_20260807.extracao.md"
+hash_verificado_em: "2026-11-28"
+fonte_primaria: HTML custodiado (9.051 b Consumer + 28.937 b Health Professional) + extração integral, snapshot 2026-11-16
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/nih_ods"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+nota_de_correcao: "os valores 0,15 a 6 mg e 15.000 a 20.000 mg (dose fatal) estão na versão Health Professional do NIH ODS, não na versão Consumer para a qual a ficha apontava. Elo corrigido em 2026-11-30; as duas versões estão custodiadas."
+
 ---
 
 # Boro não é nutriente essencial — e o limite é 20 mg/dia
@@ -95,3 +105,19 @@ nutricional reconhecida** e os limites superiores por idade. Desarma tanto o arg
 
 **Referência ABNT:** NATIONAL INSTITUTES OF HEALTH. Office of Dietary Supplements.
 *Boron — Health Professional Fact Sheet*. Bethesda: NIH, 2026.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza usar 20 mg/dia como limite de água, de alimento ou de exposição ocupacional.** É **UL
+  de ingestão total diária** por via alimentar/suplemento; o documento não converte nada para
+  concentração em líquido.
+- **Não autoriza afirmar que o boro é essencial para humanos**, nem que suplemento previne osteoartrite
+  ou câncer: o texto diz "More research is needed" nas duas frentes, e que o boro "não é
+  classificado como nutriente essencial".
+- **Não autoriza dose terapêutica.** A faixa 0,15–6 mg é o que existe no mercado, não prescrição.
+- **Não autoriza tratar 15.000 a 20.000 mg como DL50.** É dose relatada que "can cause death in
+  adults", com duas referências — não valor derivado em experimento.
+- **Não autoriza extrapolar para trabalhador, efluente ou resíduo** — a fronteira mais fácil de cruzar
+  nesta ficha.
+- **Não autoriza dizer que a fonte é de 2026.** As duas páginas se declaram atualizadas em **2021** e
+  **2022**; o ano do front matter é o da coleta, e deve ser lido assim.
+

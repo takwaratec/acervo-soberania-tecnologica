@@ -3,39 +3,27 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: norma-ou-regulamento
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/1989_pi292_preservativos_registro.pdf"
+hash_sha256: "a7d085cd9bd0bdd85d17a72ccc4c2bf17bdf18c7858b4b1ffb8bfc1c2cbd23cb"
+fonte_bytes: 103925
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
-
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # Portaria Interministerial 292/89 — a norma que registra o preservativo e nomeia quem fiscaliza
 
@@ -149,6 +137,18 @@ as obrigações gerais não a distinguem, e a norma específica registra a empre
   responde" — para a **usina**. Para o resíduo doméstico, não há resposta nesta norma.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que a Portaria regula o uso doméstico.** O art. 4º apenas **dispensa do registro**
+  os preservativos para "experimentação e uso domissanitário" — dispensa não é regulação, e
+  "domissanitário" não é definido.
+- **Não autoriza dizer que proíbe o banho caseiro.** A palavra proibição não aparece; a norma cria
+  obrigação de registro.
+- **Não autoriza conclusão sobre destinação de resíduo:** "resíduo" não ocorre nenhuma vez no texto
+  integral (p. 1–4).
+- **Não autoriza padrão de qualidade de tratamento.** O art. 12 remete às Normas Brasileiras do Conmetro
+  e o art. 5º exige comprovação de eficiência, mas nenhum índice de penetração ou retenção é fixado.
 
 ## Declaração de uso de IA
 

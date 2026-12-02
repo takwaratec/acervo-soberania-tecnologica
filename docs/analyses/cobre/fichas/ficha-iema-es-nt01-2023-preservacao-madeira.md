@@ -3,46 +3,35 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: norma-ou-regulamento
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/ago_28_Madeira_Tratada_S11c/2023_iema_es_nt01_preservacao_madeira.pdf"
+hash_sha256: "57576709749df7d43d5293080aa8ea160ef5a66df922abbf46dd0770151f4c22"
+fonte_bytes: 1258007
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
-
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # Iema-ES, NT 01/2023 — o regulador descrevendo o que não sabe
 
 > **Em uma frase.** Nota técnica do órgão ambiental capixaba sobre o licenciamento da preservação de
 madeira. É a fonte mais reveladora da gaveta: o próprio regulador escreve que **não existem
 muitas informações sobre o CCB e sobre a disposição de resíduos**, ao mesmo tempo em que
-registra que **não há proibição de uso no Brasil**.
+registra que **não há proibição de uso no Brasil** — e a frase está no parágrafo que trata do **CCA**,
+não de todos os preservantes.
 
 ---
 
@@ -148,6 +137,19 @@ alcança quem trata no quintal.
   fonte mais forte da peça para dizer que o problema é reconhecido por dentro do Estado.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza generalizar a frase "não há proibição no Brasil".** Ela está no parágrafo sobre o
+  **CCA**; aplicá-la ao CCB, ao boro ou ao banho caseiro transborda o parágrafo.
+- **Não autoriza dizer que o CCB é seguro ou desconhecido em absoluto.** O texto diz que "não existem
+  muitas informações" sobre o CCB quanto a aspectos ambientais e disposição de resíduos.
+- **Não autoriza dizer que o resíduo do CCB não tem destino legal.** A NT classifica resíduo contaminado
+  como Classe I (NBR 10004) e manda aterro industrial classe I.
+- **Não autoriza exigir 100% de reuso de efluente do uso doméstico ou rural.** A condicionante é do
+  efluente "gerado na empresa, durante o processo produtivo".
+- **Não vincula o Espírito Santo com força normativa:** é Nota Técnica **Orientativa**, que declara não
+  esgotar a análise e pode ser superada por avaliação caso a caso.
 
 ## Declaração de uso de IA
 

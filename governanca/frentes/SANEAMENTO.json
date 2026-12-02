@@ -1,0 +1,54 @@
+{
+ "front": "SANEAMENTO",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/saneamento/**",
+  "_privado/governanca-operacional/extracoes/saneamento/**",
+  "_privado/fontes-documentais/saneamento/**"
+ ],
+ "escopo_declarado_e_nao_medido": [
+  {
+   "caminho": "ops/command-center/task-results/MTCC-SANEAMENTO/**",
+   "motivo": "o pacote da frente (varredura, extracao, custodia, auditoria) vive no Laboratorio Editorial, nao no acervo; o repo desta frente e o acervo e o runner exige que todo caminho do write_scope seja gaveta ou custodia privada. O corpus do pacote morre junto com o repo dele: se o arquivo de trabalho mudar de casa, a emenda traz o caminho e so entao ele entra no escopo."
+  }
+ ],
+ "nome_humano": "Saneamento e pressão turística municipal",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-02T00:00:00Z",
+ "topico": "telegram-7571",
+ "nota": "Aberta por ordem do soberano em 2026-12-02: 'registrar na Klein do R4, nessa frente, siga o protocolo de registro de frentes da R4 e passamos então a custódia desse material antes da produção das fichas'. Objeto: saneamento (esgoto, água, resíduos, drenagem) sob pressão turística sazonal em município brasileiro, mais raio-X nacional e alternativas técnicas descentralizadas. A base da abertura é a varredura de fontes PDF medida em MTCC-SANEAMENTO-VARREDURA-20261202-R1 (commit e2a89b41 da branch hermes/mtcc-saneamento-varredura-20261202): 95 obras distintas, 39 custodiadas, 56 fora do Drive, 6.280 PDFs varridos no disco. A varredura passou por auditoria interna adversarial em três rodadas (Teco/Codex-Luna) com 9 achados acatados. ETAPA VIGENTE: custódia antes da produção de fichas — nada de ficha antes de o binário estar custodiado. LIMITE DECLARADO: 42 obras não têm PDF no disco nem no Drive; o corpus não pode ser citado como 'conferido na fonte' enquanto isso durar. Creche de custódia: gdrive-custodia (CustodiaAcervo/saneamento-mtcc-20261118/pdf), 50 objetos, 93,3 MiB, sha256 do provedor conferido em 2026-11-19.",
+ "estado": "ABERTA",
+ "criterio_terminal": [
+  {
+   "id": "C1.a",
+   "descricao": "as 95 obras do corpus com binário custodiado e sha256 conferido contra o índice",
+   "satisfeito_por": "R4"
+  },
+  {
+   "id": "C1.b",
+   "descricao": "índice de custódia publicado no repositório sem PDF versionado (artigo 10.2 da Constituição)",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C2",
+   "descricao": "fichas por município produzidas sobre binário custodiado, com página e documento em cada afirmação material",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C3",
+   "descricao": "gaveta docs/analyses/saneamento/ publicada na main",
+   "satisfeito_por": "SOBERANO"
+  }
+ ],
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "registro": {
+  "em": "2026-12-02",
+  "por": "HERMES_OPENCODE",
+  "autorizado_por": "FABIO_SOBERANO",
+  "base_medida": "e2a89b41 (hermes/mtcc-saneamento-varredura-20261202)",
+  "o_que_a_base_prova": "95 obras, 39 custodiadas, 56 fora, 0 PDF versionado no Git",
+  "auditoria_da_base": "Teco r1/r2/r3 (REPLANEJAR nas tres); acatamentos versionados no pacote"
+ }
+}

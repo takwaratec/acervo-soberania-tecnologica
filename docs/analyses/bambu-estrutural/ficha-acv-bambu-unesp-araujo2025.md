@@ -5,10 +5,17 @@ autores: Letícia Medeiros de Araujo; Bruno Fernando Gianelli; Sandro Donnini Ma
 ano: 2025
 doi: 10.14295/bjs.v4i4.719
 estado_documental: em-revisao-documental
-fonte_primaria: artigo integral conferido
+fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+fonte_lida: "fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf"
+hash_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
+fonte_bytes: 427717
+pacote_fonte_privado: "fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia"
+hash_verificado_em: "2026-11-28"
+nota_custodia: "tres copias do mesmo PDF no _privado: esta (canonica), governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Araujo_2025_ACV_colmo_bambu_Amazonia.pdf e fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf (criada em 28/11 sem saber que a obra ja estava custodiada)"
+
 ---
 
 # ACV da produção artesanal de colmos de bambu na Amazônia
@@ -133,7 +140,17 @@ Os percentuais são resultados de impacto potencial normalizado no modelo de ACV
 - A modelagem estima impactos potenciais; não mede exposição ocupacional, dose nem desfecho clínico em trabalhadores.
 - O artigo não ensaia tratamento térmico, PU vegetal, Mamonex ou processo Takwara e não permite atribuir a essas alternativas um percentual de redução.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza "93% de risco" nem "causa câncer".** O número é participação de uma categoria de
+  impacto potencial normalizada em milipontos, entre sete categorias selecionadas.
+- **Não autoriza transferir o percentual para o bambu em geral nem para outra região** — uma unidade
+  produtiva, um município, uma espécie (*Guadua angustifolia*), método artesanal.
+- **Não autoriza escala industrial nem autoclave** — o processo medido é imersão artesanal.
+- **Não autoriza ler o impacto da categoria como massa de resíduo**: massa e impacto são grandezas
+  distintas, e o resíduo de aparas é que carrega massa.
+
+## 9. Inserção no estado da arte
 
 O artigo constitui referência direta para bioeconomia amazônica, ACV de bambu e gestão de tratamento preservativo. No ecossistema Takwara, deve ser usado para formular hipóteses, cenários comparativos e requisitos de ensaio. A validação de uma alternativa exige ACV própria, inventário equivalente e avaliação de desempenho e segurança.
 

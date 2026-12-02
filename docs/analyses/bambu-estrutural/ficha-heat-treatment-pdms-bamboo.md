@@ -2,7 +2,6 @@
 tipo_documental: ficha-cientifica
 estado_documental: homologado-documentalmente
 fonte_primaria: PDF integral paginado conferido (p. 43438-43446)
-pacote_fonte_privado: fontes-cientificas/2020-zhang-heat-treatment-pdms-bambu
 identificador: https://doi.org/10.1039/d0ra08713k
 titulo: Evaluating the comprehensive influences of heat treatment and polydimethylsiloxane on integrated performance of bamboo timber
 autores:
@@ -28,6 +27,12 @@ data_revisao: 2026-11-21
 responsavel_curadoria: Fabio Takwara
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 autorizacao_homologacao: "FABIO_SOBERANO - decisao opcao 1, 21/11/2026 (governanca: ORDEM_HOMOLOGACAO_PDMS_20261121.md, commit 9e851095)"
+fonte_lida: "fontes-cientificas/2020-zhang-heat-treatment-pdms-bambu/artigo_paginado.pdf"
+hash_sha256: "25502e660897334f7475099aeecf0e30cc69ebd91c1e1d40a43b5957860ce777"
+fonte_bytes: 943056
+pacote_fonte_privado: "fontes-cientificas/2020-zhang-heat-treatment-pdms-bambu"
+hash_verificado_em: "2026-11-28"
+
 ---
 
 # Tratamento térmico de bambu em meio de polidimetilsiloxano
@@ -70,7 +75,7 @@ O referencial articula tratamento térmico de bambu, degradação de hemicelulos
 | **Material** | Colmos de cinco anos de *Phyllostachys heterocycla*, Zhejiang, China |
 | **Corpos de prova iniciais** | Tiras de 250 × 20 × 5 mm, secas ao ar até 12 ± 0,5% de umidade |
 | **Grupos** | Controle e quatro temperaturas, com 12 amostras por grupo |
-| **Meio térmico** | PDMS tipo 201, viscosidade de 1000 MPa·s a 25 °C |
+| **Meio térmico** | PDMS tipo 201, viscosidade de 1000 MPa·s a **250 °C** (p. 2) |
 | **Tratamento** | 120, 150, 180 e 210 °C por 3 h em banho de imersão |
 | **Análises** | EMC, inchamento, ângulo de contato, MOR, MOE, FTIR, XRD, TG-DTG e cor |
 | **Condicionamento** | Diferentes condições de umidade relativa para propriedades físicas; replicações conforme ensaio |
@@ -204,7 +209,15 @@ Demais achados qualitativos (sem número em prosa nem em tabela — não há val
 - Ausência de envelhecimento externo, ensaios biológicos e escala estrutural.
 - O PDMS não é PU vegetal; a ficha não deve ser usada como evidência de desempenho ou segurança de produtos Imperveg.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza ler o efeito do tratamento térmico isolado do PDMS.** O desenho combina calor e
+  modificação com PDMS: separar os dois fatores exige outro experimento.
+- **Não autoriza transferir para outra espécie** nem para outro ciclo de calor.
+- **Não autoriza durabilidade em serviço** — mede propriedades e comportamento em laboratório.
+- **Não autoriza registro de produto nem uso comercial** de bambu tratado com PDMS no Brasil.
+
+## 9. Inserção no estado da arte
 
 O artigo amplia o estado da arte sobre meios líquidos de tratamento térmico e mostra que a escolha do meio modifica não apenas a transferência de calor, mas a superfície e a química do bambu. É útil como contraponto aos estudos com vapor saturado e óleo. Para futuras pesquisas Takwara, sugere a necessidade de controles separados por meio, temperatura e aditivo, além de ensaios ambientais e mecânicos específicos.
 

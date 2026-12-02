@@ -3,33 +3,27 @@ schema: ACERVO_FICHA_R1
 gaveta: cobre
 frente: COBRE
 estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
 homologacao_automatica: false
 publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
+tipo_documental: manual-tecnico
 responsavel_curadoria: Fabio F. Resck
-identificador: "sem-doi-registrado"
+nota_de_retificacao: >
+  O bloco homologacao: INTERNA que existia aqui foi RETIRADO em 2026-11-28 por ordem do soberano
+  ("Nada de homologacao interna. Estado e em revisao documental."). Declarava ato datado de 24/11
+  dentro da ficha, sem contrato, ledger ou ato na governanca que o registrasse. Preservado em
+  docs/analyses/cobre/CORRECAO_FRONT_MATTER_20261128.json (campo homologacao_interna_retirada).
+  Estado declarado agora: em-revisao-documental.
+fonte_lida: "_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/nmba-2006-preservation-bamboo-manual.pdf"
+hash_sha256: "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41"
+fonte_bytes: 744646
+hash_verificado_em: "2026-11-28"
+
 ---
 
-> **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
-> (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação
-> documental para publicação: pendente. O pacote não anexa registro de leitura integral
-> do HTML nem parecer de auditoria externa. Furo material apontado pelo auditor externo
-> é corrigido e publicado na rodada seguinte.
+> **Estado documental: `em-revisao-documental`.** Não homologada. A homologação interna que aparecia aqui
+> foi retirada em 2026-11-28 por ordem do soberano — "nada de homologação interna; o estado é em revisão
+> documental". O texto retirado está preservado em `../CORRECAO_FRONT_MATTER_20261128.json`. Homologação
+> depende de leitura humana registrada.
 
 # Preservation of Bamboo — NMBA 2006
 
@@ -182,6 +176,19 @@ duas instruções mandam reusar; nenhuma resolve o descarte final do volume que 
 mais** — a brasileira silencia, a indiana manda enterrar.
 
 ---
+
+## 5. O que esta obra não autoriza concluir
+
+- **Não autoriza a frase de abertura desta ficha** de que seria "a única fonte da gaveta" com instrução
+  de destino: a própria ficha registra que o COT110 manda guardar e reutilizar a solução excedente. Duas
+  fontes, não uma.
+- **Não autoriza transpor "buried in the ground" para o Brasil como destinação aceita.** O manual é
+  indiano, de 2006, e descreve o circuito de uma unidade de tratamento; não menciona Brasil, PNRS, nem
+  classe de resíduo.
+- **Não autoriza dizer que o manual proíbe enterrar.** Ele **prescreve** enterrar com serragem — e
+  enterrar também é dispor no ambiente.
+- **Não autoriza padrão de segurança do trabalhador comparável** ao brasileiro: o manual descreve
+  práticas de outra jurisdição e de outra década.
 
 ## Autoria, assistência e responsabilidade
 

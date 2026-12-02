@@ -9,7 +9,7 @@ autores:
   - Dias, Márcio Jorge Ribeiro
   - Ramos, Bernardo Antonio Silva
   - Souza, Fernando da Silva
-  - Fraga, Yuri Soter Bomfim
+  - Fraga, Yuri Sotero Bomfim
 ano: 2025
 instituicao: "CONTECC 2025 (CONFEA) / UFAC e UnB"
 tipo: congresso
@@ -30,6 +30,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "_privado/fontes-academicas/2025-contecc-especies-nativas-amazonia-construcao/original.pdf"
+fonte_bytes: 428951
+pacote_fonte_privado: "_privado/fontes-academicas/2025-contecc-especies-nativas-amazonia-construcao"
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Ficha: Bambu — Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil (Coreia et al., CONTECC 2025)
@@ -43,7 +49,7 @@ operacao: OPERACAO_BAMBU_BRASIL_2021_2026
 | Campo | Valor |
 |---|---|
 | Título | Bambu: Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil |
-| Autores | Cândido Ricardo Tomazoni Coreia; Márcio Jorge Ribeiro Dias; Bernardo Antonio Silva Ramos; Fernando da Silva Souza; Yuri Soter Bomfim Fraga |
+| Autores | Cândido Ricardo Tomazoni Coreia; Márcio Jorge Ribeiro Dias; Bernardo Antonio Silva Ramos; Fernando da Silva Souza; Yuri Sotero Bomfim Fraga |
 | Ano | 2025 (evento de 09 a 11 de outubro de 2025) |
 | Evento | Congresso Técnico Científico da Engenharia e da Agronomia — CONTECC 2025 (CONFEA) |
 | Instituições | UFAC (Rio Branco-AC) e UnB (Brasília-DF) |

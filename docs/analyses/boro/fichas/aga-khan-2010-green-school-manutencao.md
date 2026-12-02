@@ -5,7 +5,7 @@ titulo_original: "2010 On Site Review Report — Green School, Bali, Indonesia"
 autores: "Shim, Brigitte"
 ano: 2010
 instituicao: Aga Khan Award for Architecture
-serie: On Site Review Report 3663.IDA, 32 páginas
+serie: On Site Review Report 3663.IDA, 83 páginas
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
@@ -14,7 +14,16 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
-fonte_primaria: PDF integral custodiado (5.855.869 b), 32 páginas; cópia alternativa de 9,1 MB
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/AgaKhan_2010_GreenSchool_alt.pdf"
+hash_sha256: "840fb6d0e3362bd489a9e56bf7e9a7b508b8ffdf25052edb44c21277042e1511"
+fonte_bytes: 9147035
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/AgaKhan_2010_GreenSchool_alt.pdf"
+hash_verificado_em: "2026-11-28"
+fonte_primaria: PDF integral custodiado (9.147.035 b), 83 páginas
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # A manutenção da Green School, medida em anos
@@ -99,3 +108,17 @@ relatório de 2010, e — pelo FAQ do construtor (IBUKU, ficha própria) — man
 
 **Referência ABNT:** SHIM, Brigitte. *2010 On Site Review Report — Green School,
 Bali, Indonesia*. Aga Khan Award for Architecture, 2010. (3663.IDA).
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que o tratamento foi verificado.** O parágrafo é descritivo ("extensively treated
+  using an organic Borax compound"), sem retenção medida, concentração de banho nem análise do bambu.
+  Não há um único número de química nesta fonte.
+- **Não autoriza taxa nem intervalo de substituição do bambu.** "Selective replacement is anticipated"
+  não define quanto nem quando.
+- **Não autoriza periodicidade de vistoria.** Diz que haverá exames visuais por engenheiros, **sem
+  prazo**. Qualquer "a cada X anos" nesta obra é invenção.
+- **Não autoriza os 20 anos como desempenho observado.** É "based on conservative estimates", num
+  relatório de 2010 sobre obra de 2007 — **três** anos de uso, não vinte.
+- **Não autoriza afirmar retenção ou lixiviação de boro ao longo da vida útil**, nem a manutenção
+  "cosmética a cada 2 a 4 anos": esse dado é de outra fonte (FAQ/IBU), não do relatório do prêmio.
+

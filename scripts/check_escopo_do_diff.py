@@ -101,10 +101,16 @@ def escopo_do_registro(registro_dir, frente):
                 r = json.load(fh)
         except Exception:
             continue
-        if str(r.get("estado", "")).upper() == "CANCELADA":
+        # A13.3: frente que não disputa escopo não colide. `ABSORVIDA` tem write_scope vazio — e escopo
+        # vazio "contém" tudo pela regra de prefixo, o que transformava toda absorvida num falso positivo
+        # contra o mundo inteiro.
+        if str(r.get("estado", "")).upper() in NAO_DISPUTAM_ESCOPO:
             continue
         outros[nome] = [_prefixo(e) for e in (r.get("write_scope") or []) if isinstance(e, str) and e.strip()]
     return escopos, outros
+
+
+NAO_DISPUTAM_ESCOPO = {"CANCELADA", "ABSORVIDA", "ENCERRADA", "ABSORVIDA_INSTRUMENTO"}
 
 
 def contem(outro, proprio):

@@ -4,10 +4,16 @@
  "write_scope": [
   "AGENTS.md",
   "AGENTS_LOCAL.md",
-  "scripts/**",
-  "tests/**",
-  ".github/**",
-  "governanca/**"
+  ".github",
+  "governanca",
+  "_privado/custodia-backup-001",
+  "scripts/check_escopo_do_diff.py",
+  "scripts/verifica_ponteiro_runtime.py",
+  "scripts/check_destino_de_custodia.py",
+  "scripts/check_remocao_bloqueada.py",
+  "scripts/gate_governanca_unico.py",
+  "scripts/inventariar_acervo.py",
+  "scripts/validate_frontmatter.py"
  ],
  "nome_humano": "Regência — regras, gates e instrumentos do acervo",
  "aberta_por": "FABIO_SOBERANO",
@@ -18,5 +24,64 @@
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nao_e_map": true,
  "aviso": "escopo declarado só nos caminhos de regra e instrumento; qualquer caminho de conteúdo fica fora e reprova no A9",
- "nota_emenda": "2026-11-26: acrescenta governanca/** — a frente mantem a copia derivada de r4-claims que o proprio A9 le. Emenda no registro, nao na lista do workflow."
+ "nota_emenda": "2026-11-28: A11 escrita; escopo ganha _privado/custodia-backup-001/** (recibo), scripts/tests/.github (instrumento) e AGENTS_LOCAL.md.",
+ "historico_write_scope": [
+  {
+   "em": "2026-11-28T17:40:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "scripts/**",
+    "tests/**",
+    ".github/**",
+    "governanca/**"
+   ],
+   "escopo_novo": [
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "scripts/**",
+    "tests/**",
+    ".github/**",
+    "governanca/**",
+    "_privado/custodia-backup-001/**"
+   ],
+   "motivo": "A11 (custodia de binario): recibo de custodia vive em _privado/custodia-backup-001/ e o regente corrige instrumento (scripts/tests/.github). Escopo anterior nao alcancava nenhum dos tres."
+  },
+  {
+   "em": "2026-11-29",
+   "por": "REGENCIA",
+   "escopo_anterior": [
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "scripts/**",
+    "tests/**",
+    ".github/**",
+    "governanca/**",
+    "_privado/custodia-backup-001/**"
+   ],
+   "escopo_novo": [
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    ".github",
+    "governanca",
+    "_privado/custodia-backup-001",
+    "scripts/check_escopo_do_diff.py",
+    "scripts/verifica_ponteiro_runtime.py",
+    "scripts/check_destino_de_custodia.py",
+    "scripts/check_remocao_bloqueada.py",
+    "scripts/gate_governanca_unico.py",
+    "scripts/inventariar_acervo.py",
+    "scripts/validate_frontmatter.py"
+   ],
+   "motivo": "scripts/** e tests/** eram largos demais: com os 26 scripts da BAMBU-SCIENCE restaurados no registro vivo, o escopo da regencia passou a conter 26 caminhos de outra frente (A9.2/A13.4). O gate mordeu. A regencia declara so os instrumentos que ela propria mantem — caminho que a frente declara nao se pega por atacado.",
+   "o_que_saiu": [
+    "scripts/**",
+    "tests/**",
+    ".github/**",
+    "governanca/**",
+    "_privado/custodia-backup-001/**"
+   ]
+  }
+ ]
 }

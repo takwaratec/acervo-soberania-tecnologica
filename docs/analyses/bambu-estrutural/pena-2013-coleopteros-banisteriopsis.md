@@ -6,9 +6,15 @@ ano: 2013
 identificador: UFSCar, Mestrado em Agroecologia e Desenvolvimento Rural
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2013-pena-coleopteros-banisteriopsis
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-documentais/chatbot-takwara-2026-07-14/2013-pena-coleopteros-banisteriopsis/original.pdf"
+hash_sha256: "77456c5fb06fd95bc64fda80f59b4936bc28e22fb6feea5803d0f41041bfdc37"
+fonte_bytes: 4366223
+pacote_fonte_privado: "fontes-documentais/chatbot-takwara-2026-07-14/2013-pena-coleopteros-banisteriopsis"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Coleópteros associados a *Banisteriopsis caapi*
@@ -46,7 +52,19 @@ Armadilhas e inspeções em setores de cultivo, identificação taxonômica e an
 
 O hospedeiro, a ecologia e o tipo de dano estudados são distintos daqueles associados ao besouro-do-bambu. A contribuição para esse campo é taxonômica e metodológica, não evidência direta de controle ou deterioração de colmos.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza nada sobre tratamento de bambu.** O hospedeiro é *Banisteriopsis caapi*, não bambu, e
+  não há colmo no estudo — os dados deste levantamento não servem como evidência sobre bambu.
+- **Não autoriza negar que as espécies capturadas ataquem bambu.** A própria fonte, ao revisar cada
+  espécie, registra que *Dinoderus minutus* é polífaga e "preferencialmente atacam diversas espécies
+  de bambu (*Bambusa* spp.)", e que *Xyleborus picea* foi descrita atacando eucalipto, **bambu** e
+  *Acacia* (PDF p. 80). Ou seja: o vínculo com bambu existe na literatura; o que falta é o dado
+  deste trabalho sobre bambu.
+- **Não autoriza método de controle** de nenhuma praga: o trabalho é levantamento taxonômico.
+- **Não autoriza extrapolar de um município paulista para outra região.**
+
+## 9. Inserção no estado da arte
 
 Deve permanecer como referência correlata de entomologia e não integrar o núcleo de evidência sobre tratamento do bambu.
 

@@ -26,6 +26,13 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2020-santos-composito-bambu-residuos-industriais/original.pdf"
+hash_sha256: "b5481780d7bb77652a9a98aa1fba47282105864c086d3953972e63d492dd9665"
+fonte_bytes: 3881142
+pacote_fonte_privado: "fontes-academicas/2020-santos-composito-bambu-residuos-industriais"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Ficha Acadêmica: Caracterização de Material Compósito com Fibras de Bambu e Resíduos Sólidos Industriais (Santos, 2020)
@@ -88,7 +95,7 @@ Caracterizações: química das fibras (extrativos — NBR 14660, sequência tol
 - Caracterização química das fibras de *Bambusa vulgaris* (Tabela 4.1, p. 77): extrativos 7,6%; lignina insolúvel 16,3%; lignina solúvel 1,7%; lignina total 18,0%; holocelulose 74,5% — valores declarados dentro do esperado na literatura (Antal, 1983).
 - DRX dos resíduos (p. 73-75): resíduo de cobre — quartzo, albita e magnetita; lama vermelha — hematita, sodalita, gibsita, goethita e anatásio; resíduo de caulim — caulinita e quartzo. A fonte atribui ao quartzo do resíduo de cobre uma "dureza consistente" à matriz (p. 73).
 - Propriedades físicas: AA e PA aumentam com o teor de fibras (AA máxima de 0,80% em 3FB15NT versus 0,25% da matriz plena) e diminuem com o tratamento alcalino (3FB30TR: AA 0,35%); MEA pouco alterada pelas fibras (1,18-1,20 g/cm³) e fortemente aumentada pelos resíduos — até 1,71 g/cm³ com 50% de resíduo de cobre e +65,6% no compósito RCA40/3FB30TR em relação à matriz plena (Tabelas 4.2-4.8, p. 78-91).
-- Tração (resumo p. 7-8; conclusões p. 167): matriz plena 19,54 MPa (Tabela 4.9, p. 92); melhores resultados com fibras de 33,05 MPa (3% de fibras de bambu tratadas, 15 mm) e 33,11 MPa (3% de fibras de 30 mm sem tratamento); com incorporação de resíduos, 40,25 MPa (40% de resíduo de cobre); nos híbridos, 41,07 MPa (20% de resíduo de caulim/3% de fibras de 15 mm com tratamento).
+- Tração (resumo p. 7-8; conclusões p. 167): matriz plena 19,54 MPa (Tabela 4.9, p. 92); melhores resultados com fibras de 33,05 MPa (**3 FB, 15 mm tratadas** — Tabela 4.10, p. 94) e 33,11 MPa (**1 FB, 30 mm sem tratamento** — Tabela 4.11, p. 97, o pico da série, que cai para 19,58 MPa em 3 FB); com incorporação de resíduos, 40,25 MPa (40% de resíduo de cobre); nos híbridos, 41,07 MPa (20% de resíduo de caulim/3% de fibras de 15 mm com tratamento).
 - Flexão (p. 7-8; p. 167-168): 150,94 MPa para adição de fibras de 30 mm tratadas; 140,34 MPa para 20% de resíduo de caulim; nos híbridos, 137,27 MPa (30% de resíduo de caulim/3% de fibras de 30 mm tratadas).
 - Impacto Charpy (p. 8; p. 168): 23,02 kJ/m² para 10% de resíduo de cobre e 38,56 kJ/m² para o híbrido com 20% de resíduo e 3% de fibras de 30 mm tratadas. Nota de curadoria: a fonte apresenta divergência interna — o resumo (p. 8) atribui o valor de 38,56 kJ/m² a "20% de resíduo de cobre/3% de fibras", enquanto as conclusões (p. 168) o atribuem a "RCA20%/3% de FB30mmTR" (resíduo de caulim).
 - Flamabilidade (Tabela 4.40, p. 166): todas as séries apresentaram queima total, sem interrupção da chama, enquadrando-se na classificação HB (ASTM D635-10); velocidades de queima de 14,51 a 23,81 mm/min — a fonte compara com o parâmetro de 250 mm/min da Resolução CONTRAN nº 675 para revestimentos internos da indústria automotiva e conclui enquadramento HB com "utilização útil" nessa aplicação (p. 168).
@@ -99,7 +106,15 @@ Caracterizações: química das fibras (extrativos — NBR 14660, sequência tol
 
 Tese experimental de grande amplitude (3 resíduos × 2 comprimentos de fibra × 2 condições de tratamento × 4 frações, mais híbridos; 40 tabelas e 78 figuras), com origem dos resíduos documentada (Alunorte/Barcarena, VALE/Mina do Sossego, Imerys/Rio Capim) e norma explícita por ensaio (ASTM D3039, D790-10, D6110-04, D635-10; NBR 14660). Pontos fortes: caracterização multi-técnica (DRX, química, física, mecânica, MEV, chama) e uso de resíduos industriais reais da Amazônia Oriental. Limitações: a matriz é poliéster isoftálica de origem petroquímica — a sustentabilidade alegada refere-se ao aproveitamento de resíduos e fibras, não ao conjunto do material; não há análise estatística formal declarada (desvios padrão são reportados, sem ANOVA ou testes de comparação); a divergência interna resumo/conclusões quanto ao compósito híbrido de impacto (38,56 kJ/m² — cobre ou caulim?) exige cautela; o título promete "componente estrutural para a construção civil", mas os ensaios são de caracterização de material, sem demonstração de componente ou norma de aplicação estrutural final — a aplicação estrutural permanece prospectiva (TRL laboratorial); o ensaio de chama indica queima total, com a classificação HB justificada por velocidade inferior ao parâmetro automotivo citado. Para o Acervo, o valor está na evidência direta de viabilidade técnica da rota bambu + resíduos industriais regionais, não em qualquer homologação de produto.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza resistência de projeto** do compósito: valores de traços e corpos de prova específicos.
+- **Não autoriza tratar a composição química das fibras como constante** — varia com espécie, idade e
+  parte do colmo.
+- **Não autoriza durabilidade nem vida útil** do material.
+- **Não autoriza conclusão sobre disponibilidade de resíduo industrial** em escala.
+
+## 9. Inserção no estado da arte
 
 A tese integra a linha de materiais compósitos do Acervo — painéis de bambu laminado (Rusch, 2019), industrialização do bambu laminado (Martins, 2021), bambu laminado colado (Reghin, 2018), densificação de *Dendrocalamus asper* (Sá, 2022), bambu engenheirado CLB (Alves, 2025) — ao adicionar a vertente "bambu + resíduos industriais amazônicos": lama vermelha do processo Bayer, resíduo de flotação de cobre e caulim do Rio Capim, todos do estado do Pará, em matriz polimérica. Complementa a cadeia PRODERNA de compósitos com fibras vegetais da região Norte (Costa, 2016; Cunha, 2014; El Banna, 2017) e dialoga com a linha de aproveitamento de resíduos do Acervo e com a agenda de materiais renováveis (Toledo Filho, 1997). Geograficamente, cobre a Amazônia Oriental (PA), complementar às fichas do Acre (Amazônia Ocidental). Documento sem DOI — a identidade documental é verificada pelo repositório institucional da UFPA (registro 3f1e09be-8775-4e93-8a36-a2b52502be4e), conforme a regra do Acervo de registrar a ausência de identificador persistente sem preenchê-la por aproximação.
 

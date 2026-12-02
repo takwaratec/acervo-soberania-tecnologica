@@ -25,6 +25,13 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 11
+fonte_lida: "fontes-documentais/2020-van-doninck-ciclos-floracao-landsat/original.pdf"
+hash_sha256: "f3b4a012da7d6a78ebda7da870b988f397289ddadca02b05f2e24bdc14df3b1c"
+fonte_bytes: 9964969
+pacote_fonte_privado: "fontes-documentais/2020-van-doninck-ciclos-floracao-landsat"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # 1. Dados gerais
@@ -123,4 +130,17 @@ Para políticas públicas e sustentabilidade, o estudo pode contribuir como refe
 # 9. Relações
 
 Relaciona-se a estudos de distribuição e ciclo de vida de *Guadua*, sensoriamento remoto de florestas amazônicas, detecção de mudanças em séries Landsat e normalização de reflectância (de Carvalho et al., 2013; Dalagnol et al., 2018; Van doninck & Tuomisto, 2017a, 2017b).
+
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza idade exata nem data de floração de um povoamento** a partir da segmentação: o método
+  estima o **ano de início** de eventos de mortalidade, com erro que a própria fonte discute.
+- **Não autoriza extrapolar para fora da região de estudo** — mas atenção: o estudo **tem validação
+  fora da área de calibração**. A calibração foi feita em área de 1° × 1°, e a validação foi feita em
+  áreas separadas, com interpretação visual de imagens DigitalGlobe de altíssima resolução no Google
+  Earth (Fig. 1; Tabela S1 lista as datas das imagens por sítio). O que não está medido é o
+  desempenho **fora do sudoeste amazônico**, em outra região, outra espécie ou outro regime de
+  imagem — não o desempenho "fora da amostra".
+- **Não autoriza tratar a série Landsat como verdade de campo**: são imagens, não inventário.
+- **Não autoriza previsão do próximo ciclo** de floração.
 

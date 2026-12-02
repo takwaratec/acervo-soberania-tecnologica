@@ -14,7 +14,15 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (ver SHA no frontmatter da extracao)
 gaveta: boro
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2009_Boron-in-Drinking-Water_Background.pdf"
+hash_sha256: "67228568b04741638cf5c5c31ecb2515d4237a35c013969392cc038c42b72b51"
+fonte_bytes: 220976
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2009_Boron-in-Drinking-Water_Background.pdf"
+hash_verificado_em: "2026-11-28"
 frente: BORO
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Boro na água de consumo — a base toxicológica do valor de referência
@@ -27,7 +35,8 @@ frente: BORO
 > reprodutivo-desenvolvimental, não carcinogênico — a própria OMS registra que os
 > ensaios de mutagenicidade foram negativos e que estudos de longo prazo em ratos e
 > camundongos **não aumentaram a incidência de tumores**. Concentrações típicas:
-> **abaixo de 0,5 mg/L** na maior parte do mundo.
+> **abaixo de 0,5 mg/L** em **águas superficiais**, fora de áreas de boro natural alto — não é
+> afirmação sobre água de consumo no mundo.
 
 ## 1. Dados gerais
 
@@ -36,7 +45,7 @@ frente: BORO
 | **Documento** | *Boron in drinking-water* — background document for the WHO Guidelines for Drinking-water Quality |
 | **Autor institucional** | World Health Organization |
 | **Ano** | 2009 (avaliação toxicológica incorporada ao GDWQ 4ª ed.) |
-| **Páginas** | 16 (extração custodiada: 78.125 caracteres) |
+| **Páginas** | 16 (extração custodiada: **76.707 caracteres**) |
 | **Natureza** | documento técnico de referência — não é norma brasileira |
 | **Fonte** | PDF integral; extração conservadora, sem OCR, sem correção silenciosa |
 
@@ -63,11 +72,12 @@ ao boro.
 
 ## 3. Ocorrência
 
-- **A maior parte do mundo: abaixo de 0,5 mg/L** em água de consumo.
+- **Águas superficiais: abaixo de 0,5 mg/L** fora de áreas de boro natural alto. A formulação
+  "na maior parte do mundo" é da ficha de 2022 e foi importada para cá indevidamente.
 - Águas superficiais na América do Norte (Canadá, EUA): **0,02 a 360 mg/L** em
   depósitos ricos em boro; típico **< 0,1 mg/L**, percentil 90 ≈ **0,4 mg/L**.
 - Água de consumo no Chile, Alemanha, Reino Unido e EUA: **0,01 a 15,0 mg/L**, com a
-  maioria abaixo de 0,5 mg/L.
+  maioria abaixo de 0,5 mg/L — em **águas superficiais**.
 
 **A cauda de 360 mg/L é geologia, não contaminação.** Depósitos boratíferos elevam a
 concentração natural — o que importa para quem interpreta medição de campo.
@@ -86,12 +96,6 @@ concentração natural — o que importa para quem interpreta medição de campo
 - Estudos de longo prazo em ratos e camundongos: **sem aumento de incidência
   tumoral**.
 
-**Não autoriza:**
-
-- Chamar o boro de carcinógeno. A OMS, nesta fonte, **descarta** genotoxicidade e
-  carcinogenicidade em roedores.
-- Estender o valor de 2,4 mg/L a solo, efluente, alimento ou material de construção.
-  É **água de consumo**.
 
 ## 5. Tratamento da água
 
@@ -115,3 +119,16 @@ resíduo da gaveta (§9.6 da peça principal). Não substitui norma brasileira.
 **Referência ABNT:** WORLD HEALTH ORGANIZATION. *Boron in drinking-water: background
 document for development of WHO Guidelines for Drinking-water Quality*. Geneva: WHO,
 2009.
+## 7. O que esta obra não autoriza concluir
+
+- **Não autoriza chamar 2,4 mg/L de limite legal.** É valor de referência de diretriz internacional —
+  não é norma brasileira nem ato vinculante.
+- **Não autoriza estender 2,4 mg/L a solo, efluente, alimento ou material de construção.** É água de
+  consumo, com alocação de 40% do TDI a essa via.
+- **Não autoriza dizer que o boro é carcinógeno ou genotóxico.** Esta fonte descarta as duas coisas em
+  roedores e em ensaios de mutagenicidade — o descarte é dela.
+- **Não autoriza tratar 2,4 mg/L como proteção individual de gestante.** Vem de desfecho em ratos, com
+  fator 60 e alocação de 40%: proteção populacional derivada.
+- **Não autoriza ler a faixa até 360 mg/L como contaminação antrópica** (a fonte a atribui a depósitos
+  boratíferos) nem extrair valor ocupacional: não há TLV, PEL ou limite de poeira aqui.
+

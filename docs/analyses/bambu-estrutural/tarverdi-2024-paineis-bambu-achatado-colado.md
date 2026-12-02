@@ -25,6 +25,13 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado/original.pdf"
+hash_sha256: "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9"
+fonte_bytes: 3705951
+pacote_fonte_privado: "fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 > **Síntese:** Dissertação de mestrado (USP-FZEA, aprovada em 27/08/2024) que investiga o efeito da orientação das lâminas e de diferentes arranjos laterais na colagem de painéis de bambu achatado-densificado (glued flattened-densified bamboo panels) de *Dendrocalamus asper*. Foram testados seis grupos (paralelos e perpendiculares, com faces internas/externas em diferentes combinações), com adesivo de poliuretano à base de óleo de rícino e prensagem a 170 °C. O grupo paralelo com faces internas coladas (P IN-IN) apresentou os melhores resultados de flexão (MOR 239,24 MPa; MOE 25.032 MPa) e menor absorção de água (4,47% em 24 h), evidenciando que a orientação das lâminas é determinante para o desempenho físico-mecânico do painel.
@@ -79,7 +86,7 @@ Como a orientação das lâminas (paralela ou perpendicular) e o arranjo lateral
 - **Absorção de água (24 h):** 4,47% (P IN-IN) vs. 14,21% (P OUT-OUT); (600 h): 35% vs. 45,78% (p. 84–86);
 - **Inchamento (24 h):** 7% (P IN-IN) vs. 12–20% nos demais; (600 h): máximos de 34–35% (p. 85);
 - **Flexão (MOR/MOE, MPa):** P OUT-OUT 225,62/17.705; P IN-IN **239,24/25.032**; P OUT-IN 144,83/20.037; PER OUT-OUT 107,31/2.237; PER IN-IN 117,76/2.294; PER OUT-IN 131,97/3.373 (Tabela 10, p. 88);
-- **Cisalhamento:** P IN-IN 7,15 MPa; P OUT-OUT 6,61; P OUT-IN 6,53 (p. 94–95); grupos perpendiculares romperam fora da linha de cola → ensaio de tração: 5,30/4,79/3,9 MPa;
+- **Cisalhamento:** P IN-IN 7,15 MPa na Tabela 11; P OUT-OUT 6,61; P OUT-IN 6,53 (p. 94–95). O texto da p. 93 traz **7.015 MPa** para o P IN-IN — divergência interna da fonte, registrada sem eleição de valor; grupos perpendiculares romperam fora da linha de cola → ensaio de tração: 5,30/4,79/3,9 MPa;
 - **DIC:** a cola perpendicular se adapta à deformação; a linha paralela descola sob maior pressão e menor deformação (p. 91–92);
 - **SEM:** penetração do PU nas células (perpendicular); linha paralela mais fraca (p. 97–100).
 
@@ -95,7 +102,15 @@ Como a orientação das lâminas (paralela ou perpendicular) e o arranjo lateral
 - Sem ensaios de durabilidade (fogo, intempérie) — indicados como trabalhos futuros (p. 101–102);
 - Padronização de grandes dimensões ainda não abordada.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza valor de projeto** para painel de outra orientação, outra espessura ou outro adesivo:
+  a fonte mede justamente o efeito desses fatores.
+- **Não autoriza durabilidade nem exposição externa.**
+- **Não autoriza escala industrial** nem custo de produção.
+- **Não autoriza transpor entre espécies** — o resultado é do material ensaiado.
+
+## 9. Inserção no estado da arte
 
 A dissertação soma-se ao núcleo de bambu engenheirado do Acervo (densificação, laminado colado, painéis) como **evidência direta** da relação entre orientação de lâminas, arranjo de colagem e desempenho físico-mecânico. Complementa as fichas de Sá (2022), Godoy Júnior (2024) e a literatura de bamboo scrimber/CLB.
 

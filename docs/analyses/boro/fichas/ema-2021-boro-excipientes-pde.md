@@ -14,6 +14,12 @@ responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/EMA_BoricAcid_Borates_Excipients.pdf"
+hash_sha256: "0bdd9aaa3fb35df2effaadc98f9dfeac76f5a51b70d14c856f746faa67e26982"
+fonte_bytes: 1376513
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/EMA_BoricAcid_Borates_Excipients.pdf"
+hash_verificado_em: "2026-11-28"
 fonte_primaria: PDF integral custodiado, 19 páginas (1.376.513 b)
 ---
 
@@ -97,3 +103,16 @@ oral.
 
 **Referência ABNT:** EUROPEAN MEDICINES AGENCY. *Boric acid and borate used as
 excipients*. London: EMA, 2021. (EMA/CHMP/765436/2012 Rev. 1).
+## 7. O que esta obra não autoriza concluir
+
+- **Não é limite de água, solo, efluente ou alimento.** O objeto é **excipiente em medicamento** de uso
+  humano; o limite de água aparece só como referência externa (1,0 mg/L, p. 5).
+- **Não autoriza usar o PDE como dose segura para exposição ambiental, ocupacional ou para tratar
+  bambu.** O PDE é calculado para paciente que ingere o excipiente.
+- **Não autoriza a classificação Repr. 1B / H360FD.** Este documento diz **Repr. cat. 2** (pp. 4 e 15);
+  1B/H360FD vem do CLP de 2023 — outra fonte, outro ano.
+- **Não autoriza dizer que o boro "não é cancerígeno" em sentido regulatório.** "No genotoxic or
+  carcinogenic potential … was evidenced" (p. 3) é conclusão sobre os estudos disponíveis, não
+  classificação harmonizada.
+- **Não autoriza PDE por via dérmica ou inalatória**, nem PDE distinto para gestantes e lactantes.
+

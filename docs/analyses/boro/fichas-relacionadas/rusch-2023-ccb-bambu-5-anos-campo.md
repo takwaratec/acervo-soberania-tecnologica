@@ -27,6 +27,15 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 fonte_primaria: PDF integral custodiado (extracao 29.458 caracteres, sem OCR)
 gaveta: preservantes-metalicos
 frente: BORO
+copia_de: "docs/analyses/boro/fichas/rusch-2023-ccb-bambu-5-anos-campo.md"
+eleicao_de_versao: "canonica = fichas/rusch-2023-ccb-bambu-5-anos-campo.md (7.964 B, com elo ficha-fonte, hash e secao 6 de limites). Esta e copia de referencia para a gaveta de preservantes metalicos; NAO e fonte independente e nao recebe elo proprio."
+fonte_lida: "fontes-documentais/ago_28_CCA_CCB/Rusch_2023_CCB_Bambu.pdf"
+hash_sha256: "c394489567bc801af4bb1fa983e397322324f63478aacb035266da8a77264db1"
+fonte_bytes: 2251942
+pacote_fonte_privado: "fontes-documentais/ago_28_CCA_CCB"
+hash_verificado_em: "2026-11-30"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # CCB em bambu, 5 anos em campo — e o limite que os próprios autores declaram

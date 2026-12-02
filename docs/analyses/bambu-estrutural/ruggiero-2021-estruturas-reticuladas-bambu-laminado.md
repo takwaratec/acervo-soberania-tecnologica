@@ -13,7 +13,7 @@ doi: 10.11606/T.16.2021.tde-18012022-115321
 identificador: tde-18012022-115321
 endpoint_pdf: https://teses.usp.br/teses/disponiveis/16/16132/tde-18012022-115321/publico/TEMirellaNassRuggiero_rev.pdf
 pagina_registro: https://teses.usp.br/teses/disponiveis/16/16132/tde-18012022-115321/pt-br.html
-hash_sha256: 0b9a526c62bb
+hash_sha256: "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7"
 data_acesso: 2026-07-31
 licenca: a confirmar
 palavras_chave:
@@ -24,6 +24,13 @@ palavras_chave:
   - simulação estrutural
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2021-ruggiero-estruturas-reticuladas-bambu-laminado/original.pdf"
+hash_sha256: "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7"
+fonte_bytes: 20320896
+pacote_fonte_privado: "fontes-academicas/2021-ruggiero-estruturas-reticuladas-bambu-laminado"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 > **Síntese:** Tese de doutorado (FAU-USP, aprovada em 19/11/2021) que investiga o emprego do bambu laminado em estruturas reticuladas, com ênfase na fabricação digital como meio de viabilizar a complexidade geométrica. A autora valida a viabilidade do bambu laminado em estruturas reticuladas por simulações (Karamba 3D) de uma estrutura com três secções de laminado (10x3,8 / 10x7,6 / 15,2x7,6 cm → massas 445 / 892 / 1355 kg; deslocamentos máximos 13,94 / 3,76 / 1,71 cm) sem colapso em nenhuma opção, relacionando a fabricação digital ao controle de qualidade e à reprodutibilidade.
@@ -81,7 +88,18 @@ Revisão bibliográfica + estudo de caso: simulação estrutural de uma estrutur
 - Estudo de caso simulado (sem ensaio físico do protótipo);
 - Uma única tipologia estrutural analisada em profundidade.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza verificação estrutural de obra construída**: o trabalho faz **verificação
+  computacional paramétrica** (plug-in Karamba 3D) de três opções de seção e a fonte conclui que
+  "os resultados demonstram a viabilidade técnica, do ponto de vista do comportamento estrutural,
+  das três opções de secções apresentadas" — mas não há protótipo, nem ensaio físico, nem
+  dimensionamento de ligações. Verificação em modelo não é verificação de estrutura real.
+- **Não autoriza vão máximo nem capacidade de carga** a partir dos casos apresentados.
+- **Não autoriza transpor para outra geometria, ligação ou espécie.**
+- **Não autoriza conclusão sobre durabilidade nem manutenção** das estruturas citadas.
+
+## 9. Inserção no estado da arte
 
 A tese amplia o eixo de bambu laminado do Acervo (Rusch 2019, Reghin 2018, Martins 2021) na direção da fabricação digital e das estruturas reticuladas, dialogando com a revisão de conexões (Hong et al. 2019) e com o CLB (Alves 2025). Conexão TTR: **direta** (bambu laminado, estruturas e fabricação digital).
 

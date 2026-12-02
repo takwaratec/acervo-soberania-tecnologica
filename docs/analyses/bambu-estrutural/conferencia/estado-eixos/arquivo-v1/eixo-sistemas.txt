@@ -1,0 +1,106 @@
+<!-- ESCRITO SOBRE 42 FICHAS; 64 das 65 âncoras (98%) vêm do núcleo estrutural de 24.
+Verificado em 2026-11-30. Ainda assim, precisa ser conferido na reescrita: 1 âncora vem de ficha
+fora do núcleo (03, panorama de tratamentos) e essa linha deve ser removida ou reancorada.
+-->
+## Sistemas construtivos, ligações, normas e desempenho
+
+Quatro perguntas práticas organizam este eixo: o que já se construiu com bambu portante, como as peças se encontram, o que a norma deixa calcular e o que a obra mostra depois de entregue. As fichas respondem em qualidades desiguais — levantamento de campo, revisão que reúne números alheios, simulação sem protótipo, patente sem série experimental.
+
+### O que está estabelecido
+
+**Tipologias documentadas**
+
+- **Foram identificadas 16 obras com colmo de bambu como elemento estrutural principal em São Paulo, entre 2003 e 2023** — `bussinger-2024-bambu-sistemas-estruturais` (p. 7)
+- **Cada estrutura usa mais de um tipo de conector, sem correlação clara entre forma e detalhe de conexão** — `bussinger-2024-bambu-sistemas-estruturais` (p. 72)
+- **O encaixe "boca-de-peixe" foi progressivamente abandonado nas obras paulistas a partir de 2003** — `bussinger-2024-bambu-sistemas-estruturais` (p. 122)
+- **Três obras analisadas usam a conexão do grupo 2, que transfere carga por contato na parede interna do colmo** — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 164)
+- **O ginásio The ARC, em Bali (2021), vence 19 m de vão livre com arcos de *Dendrocalamus asper* de 14 m de altura** — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 110)
+- **Nas bases engastadas usa-se concreto nos entrenós com vergalhões; no The ARC as bases ficam a 70 cm do solo** — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 111)
+
+**Ligações: o que a revisão de conexões conclui**
+
+- **A revisão cobre 73 referências e divide as conexões em duas famílias tradicionais, encaixe e amarração, e quatro grupos modernos; parte de quatro dificuldades do colmo: geometria tubular, parede fina, anisotropia e variabilidade** — `china-bamboo-connections-review-2019` (s/ p. na ficha)
+- **Juntas com componentes de aço elevaram a rigidez em pelo menos 29% e a resistência em pelo menos 250%, em três casos comparados às tradicionais** — `china-bamboo-connections-review-2019` (s/ p. na ficha)
+- **Reforço de CFRP (polímero reforçado com fibra de carbono) de camada única elevou o cisalhamento em 18,4%; braçadeiras de madeira, a capacidade em cerca de 40%** — `china-bamboo-connections-review-2019` (s/ p. na ficha)
+- **Juntas preenchidas com argamassa multiplicaram a massa por pelo menos 2,5** — `china-bamboo-connections-review-2019` (s/ p. na ficha)
+- **Nenhuma solução reúne ao mesmo tempo capacidade, rigidez, durabilidade, facilidade construtiva e baixo custo** — `china-bamboo-connections-review-2019` (s/ p. na ficha)
+
+**Normas**
+
+- **Para a mesma *Guadua angustifolia*, a colombiana NSR-10 (Reglamento Colombiano de Construcción Sismo Resistente) e a equatoriana NEC-SE-GUADÚA fixam 15 MPa de flexão, e a peruana NTE E.100 fixa 5 MPa** — `marcal-2018-normas-internacionais-bambu` (p. 122)
+- **A compressão perpendicular de 1,4 MPa vale apenas para entrenós preenchidos com argamassa de cimento** — `marcal-2018-normas-internacionais-bambu` (p. 116)
+- **Para ligações alternativas, a norma equatoriana exige verificação por estudo científico com pelo menos 30 ensaios** — `marcal-2018-normas-internacionais-bambu` (p. 131)
+- **O Brasil tem, desde 2020, a ABNT NBR 16828-1 (Associação Brasileira de Normas Técnicas) e a -2, e desde 2023 a NBR 17043, para varas de bambu** — `bussinger-2024-bambu-sistemas-estruturais` (p. 128)
+- **A ISO 22156:2021 (International Organization for Standardization) define três classes de serviço por umidade de equilíbrio: abaixo de 12%, abaixo de 20% e entre 20% e 30%** — `bussinger-2024-bambu-sistemas-estruturais` (p. 101)
+- **A redundância estrutural só entrou na ISO 22156 na revisão de 2021; a NBR 16828-1 incorporou o conceito sem usar o termo** — `bussinger-2024-bambu-sistemas-estruturais` (p. 99)
+- **A indústria de bambu engenheirado se apresenta com Eurocode 5 (norma europeia de estruturas de madeira), ASTM D5456, ICC-ES AC47 e IBC** — `alves-2025-bambu-engenheirado-clb` (p. 372)
+
+**Comportamento sísmico e deriva**
+
+- **O único ensaio dinâmico do corpus usou modelos em escala 1:20 em mesa vibratória, com o sismo de Kobe e ondas senoidais** — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/ p. na ficha)
+- **O deslocamento relativo máximo medido correspondeu a 2,3 cm na escala equivalente, com deriva estimada de 7,6/1000** — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/ p. na ficha)
+- **No sistema misto, a coluna de concreto absorve parte da carga gravitacional e o bambu faz o contraventamento lateral** — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/ p. na ficha)
+- **O CLB (cross-laminated bamboo) já aparece como parede oscilante protendida para sismos** — `alves-2025-bambu-engenheirado-clb` (p. 381)
+
+**Patologias observadas em obra**
+
+- **No Quiosque do Coco, em Rio Branco-AC, 100% das 55 peças de cobertura tinham alguma patologia após cerca de 11 anos sem manutenção programada** — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4)
+- **Fissuras atingiam 100% das peças, e em 98% delas a fissura era longa, ultrapassando a divisão do nó** — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4)
+- **Fungos manchadores apareceram em todas as peças, e duas já estavam comprometidas, sustentando-se só pela área concretada** — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 5)
+- **A manutenção prevista era de 6 meses a 1 ano e não era realizada** — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4)
+- **Nos seis casos paulistas houve fissuras nas varas, antes ou depois da obra concluída** — `bussinger-2024-bambu-sistemas-estruturais` (p. 119)
+- **Em quase todos os projetos paulistas houve troca de varas logo após a entrega** — `bussinger-2024-bambu-sistemas-estruturais` (p. 120)
+- **Entre os projetos paulistas, só o Centro de Cultura Max Feffer adotou a redundância estrutural como requisito explícito** — `bussinger-2024-bambu-sistemas-estruturais` (p. 124)
+
+**Fabricação digital, protensão e patentes**
+
+- **Três seções de bambu laminado simuladas em estrutura reticulada deram massas de 445, 892 e 1.355 kg e deslocamentos máximos de 13,94, 3,76 e 1,71 cm, sem colapso** — `ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239)
+- **A patente PI 1106035-2 B1 protege um dispositivo de bambu protendido com cabos externos, depositado em 2011 e concedido em 2022** — `moreira-silva-2022-bambu-protendido` (p. 1)
+- **O exemplo da patente traz um elemento de 6 m com espaçadores a cada 2 m, que sob 10,73 kN teve deslocamento lateral de 122 mm** — `moreira-silva-2022-bambu-protendido` (s/ p. na ficha)
+- **A patente tem 14 reivindicações, todas de dispositivo, nenhuma de processo ou de uso estrutural** — `moreira-silva-2022-bambu-protendido` (pp. 11–13)
+- **Outra patente brasileira usa os canais vasculares do bambu como microrreator químico de fluxo, sem função estrutural** — `pandoli-ghavami-sa-2023-microrreator-bambu` (p. 1)
+
+**Industrialização e barreiras**
+
+- **O beneficiamento do laminado colado de bambu (BaLC) tem sete etapas, da espécie à colagem e aos protótipos** — `martins-2021-industrializacao-bambu-laminado` (p. 47)
+- **Apenas cerca de 30% do colmo vira ripa aproveitável no laminado colado** — `martins-2021-industrializacao-bambu-laminado` (p. 101)
+- **Não existe norma brasileira para o laminado colado: o projeto recorre à NBR 7190, escrita para madeira** — `martins-2021-industrializacao-bambu-laminado` (p. 56)
+- **As barreiras declaradas incluem falta de plantações comerciais, adesivo importado, norma ausente e política nacional não regulamentada** — `martins-2021-industrializacao-bambu-laminado` (p. 101)
+- **A indústria global de bambu engenheirado foi caracterizada em 20 empresas, 13 delas na China** — `alves-2025-bambu-engenheirado-clb` (p. 170)
+- **O CLB supera o CLT (cross-laminated timber, madeira laminada cruzada) em flexão, compressão e cisalhamento transversal** — `alves-2025-bambu-engenheirado-clb` (p. 378)
+
+### O que é frágil ou contestado
+
+- **A mesma espécie, no mesmo teor de umidade de 12%, é dimensionada com 5 MPa ou 15 MPa de flexão conforme a norma — fator de três** — `marcal-2018-normas-internacionais-bambu` (p. 122)
+- **A resistência à flexão na literatura varia de 50 a 220 MPa, faixa de 4,4 vezes que nenhuma norma resolve** — `adier-2023-propriedades-tratamento-bambu` (p. 24)
+- **A norma brasileira de varas é de 2023, posterior às seis obras paulistas, que só puderam ser analisadas de forma ilustrativa** — `bussinger-2024-bambu-sistemas-estruturais` (p. 79)
+- **A revisão de conexões é narrativa, concentrada na literatura chinesa, sem bases, descritores nem critérios de seleção declarados** — `china-bamboo-connections-review-2019` (s/ p. na ficha)
+- **O ensaio sísmico usa escala 1:20, bambu maciço e sensor de smartphone, e o autor declara que não basta para estruturas reais com mais de dois pavimentos** — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/ p. na ficha)
+- **A estrutura reticulada foi verificada só em modelo computacional, sem protótipo nem ensaio físico** — `ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239)
+- **O estudo paulista não fez ensaio mecânico das obras que analisou** — `bussinger-2024-bambu-sistemas-estruturais` (p. 124)
+- **A inspeção do quiosque foi visual e tátil, sem retirada de amostras nem ensaio de laboratório** — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 3)
+- **A superioridade do CLB sobre o CLT vem de revisão da literatura, não de ensaio próprio** — `alves-2025-bambu-engenheirado-clb` (p. 378)
+- **O caso de 63 m² em Luziânia-GO foi executado fora de norma, com colunas enterradas e óleo queimado, e vida útil projetada em cerca de 10 anos** — `marcal-2018-normas-internacionais-bambu` (p. 134)
+- **A patente demonstra o funcionamento descrito, mas não é validação independente nem série comparativa** — `moreira-silva-2022-bambu-protendido` (s/ p. na ficha)
+- **A "boca de peixe", abandonada em São Paulo desde 2003, segue em uso em obra recente no Cerrado goiano** — `santos-2024-poetica-narrativa-tectonica-bambu` (p. 146)
+
+### O que este eixo não permite concluir
+
+- **Nenhuma das obras brasileiras documentadas foi ensaiada, e 16 obras de um estado não descrevem o país** — `bussinger-2024-bambu-sistemas-estruturais` (p. 124)
+- **A revisão de conexões não permite dimensionar uma ligação específica sem voltar aos ensaios originais** — `china-bamboo-connections-review-2019` (s/ p. na ficha)
+- **Os valores admissíveis colombianos, peruanos e equatorianos não são valores brasileiros, ainda que a espécie seja a mesma** — `marcal-2018-normas-internacionais-bambu` (p. 116)
+- **A concessão de patente não homologa desempenho estrutural para uso geral** — `moreira-silva-2022-bambu-protendido` (pp. 11–13)
+- **A simulação de três seções não fixa vão nem carga para outra geometria ou ligação** — `ruggiero-2021-estruturas-reticuladas-bambu-laminado` (p. 239)
+- **Os parâmetros do CLB valem para lamelas coladas sob prensa, não para colmo roliço** — `alves-2025-bambu-engenheirado-clb` (p. 381)
+
+### Lacunas normativas e de ensaio
+
+- **A exigência equatoriana de 30 ensaios para ligações alternativas mede o vazio normativo, e nenhuma fonte deste eixo apresenta método de dimensionamento** — `marcal-2018-normas-internacionais-bambu` (p. 131)
+- **Não há ensaio de corpo inteiro: a mesa vibratória parou em 1:20, com um único arranjo construtivo** — `ficha-desempenho-sismico-bambu-concreto-puma-2014` (s/ p. na ficha)
+- **A durabilidade de produtos engenheirados, incluindo o CLB, é lacuna declarada da literatura** — `alves-2025-bambu-engenheirado-clb` (p. 369)
+- **As normas de ensaio do CLB são emprestadas da madeira e de compósitos: ASTM D198, EN 789, EN 392 e ASTM D2718** — `alves-2025-bambu-engenheirado-clb` (p. 379)
+- **Sem norma de bambu para inspeção, o estudo de patologias usou a NBR 5674, de manutenção de edificações** — `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 3)
+- **A classificação das varas depende de profissional qualificado e foi feita em todos os casos, por falta de controle na cadeia anterior** — `bussinger-2024-bambu-sistemas-estruturais` (p. 122)
+- **As estruturas de colmo não são naturalmente padronizáveis, e não se identificaram padrões reprodutíveis em larga escala** — `bussinger-2024-bambu-sistemas-estruturais` (p. 72)
+
+> **Nota de ancoragem.** Quatro fichas não registram paginação interna para o conteúdo citado: a revisão de conexões (artigo das pp. 713–730), o ensaio sísmico (pp. 99–112) e as duas patentes. Nelas a referência sai como `(s/ p. na ficha)` — a página não foi inventada. Onde a ficha traz localizador, como `pp. 11–13`, ele é usado.

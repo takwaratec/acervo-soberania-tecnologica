@@ -27,6 +27,13 @@ data_revisao: "2026-08-27"
 responsavel_curadoria: "Fabio Takwara"
 idioma_fonte: EN
 paginas_fonte: 13
+fonte_lida: "fontes-documentais/2013-carvalho-florestas-bambu-amazonia/original.pdf"
+hash_sha256: "7ecbd7342bc91beb29c7158dd02fb658235c665e785baf59fa48b9e3493403bd"
+fonte_bytes: 5055304
+pacote_fonte_privado: "fontes-documentais/2013-carvalho-florestas-bambu-amazonia"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # 1. Dados gerais
@@ -89,7 +96,7 @@ A Tabela 1 mostra diferenças entre solos com e sem bambu: o primeiro grupo tem 
 
 **Limitações de detecção.** Bambu juvenil sob o dossel pode ser indistinguível de floresta sem bambu em imagens Landsat/MODIS. Floresta pioneira após morte do bambu pode produzir assinatura semelhante à de bambu maduro. Deciduidade de árvores na estação seca pode imitar bambu morto. Os autores mitigam isso com séries temporais, mas não eliminam a ambiguidade.
 
-**Limitações espaciais e de solo.** O mapeamento é interpretação visual em escala regional; o estudo de solos cobre pequena parte da borda. A coincidência com unidades pedológicas e relevo é associação espacial, não experimento causal. A escala do pixel MODIS é 1 km × 1 km no trecho metodológico citado, enquanto outras análises usam Landsat; não se deve misturar resoluções como se fossem equivalentes.
+**Limitações espaciais e de solo.** O mapeamento é interpretação visual em escala regional; o estudo de solos cobre pequena parte da borda. A coincidência com unidades pedológicas e relevo é associação espacial, não experimento causal. **Atenção ao pixel MODIS nesta fonte:** o trecho metodológico imprime literalmente *"Pixel size is 161 km"* (p. 11) — valor incompatível com a resolução real do MODIS e com o próprio uso que os autores fazem do mosaico de 16 dias; trata-se de erro tipográfico do artigo, **não** de um pixel de 161 km. A ficha registra a frase como ela está impressa para que o erro não seja herdado como dado, e não corrige a fonte em silêncio: o valor operacional do MODIS continua sendo 1 km, como no restante do artigo. Também não se deve misturar MODIS e Landsat como se tivessem a mesma resolução.
 
 **Transferência.** Os resultados são diretamente pertinentes ao sudoeste amazônico estudado e às espécies/conjuntos de sensores descritos. Aplicação em outras regiões exige imagens comparáveis, validação de campo, conhecimento do ciclo local e avaliação de solos/relevo. O artigo não autoriza estimar produtividade, estoque de carbono, segurança de trilhas ou manejo de uma área específica sem dados adicionais.
 
@@ -105,3 +112,22 @@ Também fornece uma hipótese espacialmente explícita para ondas de floração:
 
 O artigo se relaciona a pesquisas sobre *Guadua*, distúrbio por bambu, fogo, biomassa, biodiversidade, solos amazônicos, tectônica subandina, Arco de Fitzcarrald, classificação espectral, sensores Landsat/MODIS e sincronização reprodutiva em bambus semelparos (Griscom & Ashton, 2006; Smith & Nelson, 2011; Franklin, 2004; Keeley & Bond, 1999; Janzen, 1976).
 
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza inventário exaustivo** das florestas dominadas por bambu: o mapeamento cobre a região
+  estudada, com método e limiar de classificação declarados.
+- **Não autoriza extrapolar a área para toda a Amazônia** sem a ressalva do recorte geográfico.
+- **Não autoriza produtividade de colmos nem potencial de manejo** — o objeto é a extensão e dinâmica
+  das florestas.
+- **Não autoriza idade nem data de ciclo** de floração: essa é outra fonte (Van doninck 2020, Fadrique
+  2021).
+
+## Localização por página (conferência 2026-11-30)
+
+A ficha não trazia localizador para os números abaixo; a página foi conferida por extração do PDF e fica
+registrada aqui para que qualquer afirmação derivada desta obra possa ser ancorada.
+
+- **161.500 km²** de floresta dominada por bambu — PDF p. 1 (resumo e conclusão).
+- **330 km²** de área média de uma população em floração, e **2.570 km²** da maior mancha — PDF p. 5.
+- **74 populações** em floração e mortalidade entre 2001 e 2008 — PDF p. 8.
+- Ciclo médio de **27 a 28 anos** — PDF p. 9.

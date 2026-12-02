@@ -5,6 +5,8 @@ titulo_original: "Preservation of Bamboo in Service"
 autores: "Liese, Walter"
 ano: null
 instituicao: "Universidade de Hamburgo — Cátedra de Biologia da Madeira"
+veiculo: nao-identificado-na-fonte
+nota_de_data: "ano de publicação não declarado no texto nem localizado em fonte primária. O arquivo custodiado foi gerado em 2004-09-23 (metadado do PDF: Acrobat PDFMaker 6.0 per Word). A data 1986 que constava aqui vinha de índice externo, não da fonte; foi retirada por falta de prova."
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 1
@@ -14,7 +16,16 @@ assistencia_documental: agente de IA, sujeito a revisao humana
 gaveta: boro
 frente: BORO
 fonte_primaria: PDF integral custodiado, 5 páginas (85.659 b)
+
+fonte_lida: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
+hash_sha256: "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c"
+fonte_bytes: 85659
+custodia_local: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia/Liese_Preservation_of_Bamboo_in_Service.pdf"
+hash_verificado_em: "2026-11-28"
 url: "https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_Bamboo_in_Service.pdf"
+pacote_fonte_privado: "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/asia"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # "Aterros comuns suportam apenas uma quantidade limitada de bambu envenenado"
@@ -33,7 +44,9 @@ url: "https://www.greenb.it/wp-content/uploads/2021/06/W._Liese_-_Protection_of_
 | **Autor** | Walter Liese — Cátedra de Biologia da Madeira, Univ. de Hamburgo |
 | **Páginas** | 5 |
 | **Natureza** | texto técnico de referência |
-| **Onde aparece** | também citado como INBAR Technical Report 22 (Kumar) |
+| **Veículo** | não identificado nesta rodada — texto da Cátedra de Biologia da Madeira, Univ. de Hamburgo; publicado em via não localizada |
+| **Data** | não declarada na fonte; arquivo gerado em 2004-09-23 (metadado) |
+| **Nota de atribuição** | a ficha dizia antes "também citado como INBAR Technical Report 22 (Kumar)" — **atribuição errada, retirada**: o INBAR Technical Report sobre preservação é o **TR-03** (*Bamboo Preservation Techniques: A Review*, Kumar, Shukla, Dev & Dobriyal, INBAR/ICFRE, 1994, 64 p.), em que **Liese aparece como revisor do texto**, não como autor |
 
 ## 2. Os preservantes, segundo Liese
 
@@ -91,9 +104,26 @@ opinião de crítico: é o principal nome da área descrevendo o que viu em camp
 - **Não é estudo quantitativo.** É texto de referência, sem amostragem ou medição.
 - **Não separa gravidade por preservante.** Trata boro, CCA, CCB e creosoto sob o
   mesmo guarda-chuva de "quimicamente tratado".
-- **Sem data explícita no arquivo custodiado.**
+- **Sem data explícita no arquivo custodiado.** 2004 é data de geração do arquivo, não de publicação.
 - Descreve a realidade de **instalações rurais de países produtores** — não mede o
   caso brasileiro.
 
 **Referência ABNT:** LIESE, Walter. *Preservation of Bamboo in Service*. Hamburgo:
-Universidade de Hamburgo, Cátedra de Biologia da Madeira. [s.d.].
+Universidade de Hamburgo, Cátedra de Biologia da Madeira. [s.d.] — data e veículo de
+publicação pendentes de confirmação (ver `nota_de_data`).
+## 6. O que esta obra não autoriza concluir
+
+- **Não autoriza dizer que existe levantamento de aterros.** "Aterros aprovados dificilmente existem ou
+  são desconhecidos" é impressão de visitas, não censo: o texto não mede quantos aterros existem em
+  país nenhum.
+- **Não autoriza hierarquizar risco por preservante.** Boro, CCA, CCB e creosoto aparecem na mesma
+  seção, sem comparação de toxicidade, lixiviação ou destino entre eles.
+- **Não autoriza atribuir a Liese prazo, concentração ou retenção.** Ele cita "7-10 days" de imersão em
+  preservante de boro (p. 3) e "about two weeks" para o VDS (p. 4) — descrição de prática, não
+  receita, e nenhum alvo de retenção.
+- **Não autoriza tratar "bambu envenenado" como categoria jurídica de resíduo.** Não há classe de
+  resíduo, norma, limite de lixiviação nem enquadramento legal no texto.
+- **Não autoriza usar o texto como referência datada.** Não há ano de publicação no documento. O campo
+  `ano` está em `null` porque 2004 é data de geração do arquivo e a data anterior (1986) vinha de índice
+  externo, sem prova na fonte. Uma citação com ano exige que o ano seja confirmado antes.
+

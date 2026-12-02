@@ -1,9 +1,7 @@
 {
  "front": "GAVETA-GRAEBER-WENGROW",
  "repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
- "write_scope": [
-  "projetos/gaveta-graeber-wengrow/**"
- ],
+ "write_scope": [],
  "nome_humano": "Gaveta David Graeber & David Wengrow",
  "aberta_por": "FABIO_SOBERANO",
  "aberta_em": "2026-11-17T20:44:58Z",
@@ -11,5 +9,14 @@
  "nota": "Linha de pesquisa aberta por ordem do soberano: gaveta digital dos autores David Graeber e David Wengrow vinculada a O despertar de tudo / The Dawn of Everything. Consumidora do MTCC (motor de curadoria). Escopo declarado: projetos/gaveta-graeber-wengrow/**. Binarios (PDF) nao entram no Git; custodia por hash e ponteiro.",
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nao_e_map": true,
- "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas"
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABSORVIDA",
+ "saneamento": {
+  "em": "2026-11-28",
+  "por": "REGENCIA",
+  "autorizado_por": "FABIO_SOBERANO",
+  "estado_anterior": "AUSENTE",
+  "motivo": "estado nulo nao e estado: o gate unico devolve NAO_SEI para frente sem estado, e NAO_SEI nao abre homologacao nem merge. A frente nao tem dono ativo para emendar."
+ },
+ "absorvida_por": "SOBERANIA-SOCIAL"
 }

@@ -27,6 +27,13 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 operacao: OPERACAO_BAMBU_BRASIL_2021_2026
+fonte_lida: "fontes-academicas/2023-bjb-coleobrocas-bambusa-amazonia-meridional/original.pdf"
+hash_sha256: "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6"
+fonte_bytes: 395210
+pacote_fonte_privado: "fontes-academicas/2023-bjb-coleobrocas-bambusa-amazonia-meridional"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Ficha Científica: Coleobrocas em Bambusa sp. na Amazônia Meridional (Oliveira, Silva e Garlet, 2023)
@@ -41,7 +48,7 @@ operacao: OPERACAO_BAMBU_BRASIL_2021_2026
 |---|---|
 | Título | Coleobrocas em *Bambusa* sp. na Amazônia Meridional (Coleoborers in *Bambusa* sp. in the Southern Amazon) |
 | Autores | A. G. Oliveira; M. H. M. Silva; J. Garlet |
-| Ano | 2023 (recebido em 09/05/2020; aceito em 12/02/2021) |
+| Ano | 2023 (v. 83, e237813) — **recebido em 9 de maio de 2020, aceito em 12 de fevereiro de 2021** (p. 1 do PDF custodiado) |
 | Periódico | Brazilian Journal of Biology, v. 83, e237813 |
 | Instituições | UNEMAT — Universidade do Estado de Mato Grosso (Faculdade de Ciências Biológicas e Agrárias, Curso de Engenharia Florestal, Campus II; PPG em Biodiversidade e Agroecossistemas Amazônicos, Campus I) e IFMT — Instituto Federal de Mato Grosso, Alta Floresta-MT |
 | Tipo | Artigo original de periódico |
@@ -98,7 +105,16 @@ Identificação: famílias, subfamílias e tribos identificadas no CEPTAM (Centr
 
 Estudo observacional de levantamento com desenho amostral claro (16 armadilhas de dois modelos, dois transectos centrais, coletas quinzenais por 12 meses). Pontos fortes: identificação em nível de espécie por especialistas (UFPR/UFRJ), uso de dois modelos de armadilha para ampliar a captura e registro inédito no Brasil para plantios de *Bambusa*. Limitações: área única (800 m²) e método baseado em armadilhas etanólicas, que amostram preferencialmente Scolytinae/Platypodinae (atraídos por etanol), com possível sub-representação de outras famílias; não houve avaliação de dano efetivo em colmos — apenas captura de adultos; a relação com durabilidade é estabelecida por inferência a partir da literatura (riqueza de amido, suscetibilidade conhecida de *Dinoderus minutus*), não por ensaio de ataque em peças. Natureza do estudo: levantamento entomológico; não é ensaio de durabilidade nem teste de tratamento.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza inferir que o bambu não tratado é mais atacado** — o desenho não compara tratamentos.
+- **Não autoriza converter captura em dano econômico nem em perda de colmo estrutural.** Mede
+  ocorrência de insetos, não resistência do material.
+- **Não autoriza generalizar para todas as espécies de bambu da Amazônia**: o hospedeiro é *Bambusa* sp.,
+  num sítio do sudoeste amazônico.
+- **Não autoriza uso como evidência de eficácia de nenhum tratamento** — a fonte não testa nenhum.
+
+## 9. Inserção no estado da arte
 
 O artigo preenche lacuna explícita — levantamentos de coleobrocas em plantios de *Bambusa* no Brasil — e conecta-se diretamente à linha de preservação e durabilidade do Acervo: a ficha de controle de *Dinoderus minutus* (Silveira, 2015), a conservação de bambu com ácido pirolenhoso (Silva, 2011) e a resistência de bambu tratado com CCB a cupins e coleópteros (Tiburtino et al., 2015). Complementa o estudo de caso de patologias do Quiosque do Coco (Afonso, CONTECC 2025), que cita brocas como risco ao bambu não protegido, e amplia o quadro de insetos xilófagos para além do caruncho clássico, incluindo Scolytinae/Platypodinae associados a bambu cultivado na Amazônia Meridional — território próximo ao de atuação do Acervo.
 

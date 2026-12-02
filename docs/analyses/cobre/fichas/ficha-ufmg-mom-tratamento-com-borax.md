@@ -1,29 +1,42 @@
 ---
-schema: ACERVO_FICHA_R1
-gaveta: cobre
-frente: COBRE
-estado_documental: em-revisao-documental
-homologacao:
-  tipo: INTERNA
-  autoridade: FABIO
-  data: 2026-11-24
-  instrumento: "instrução direta do soberano no tópico da frente COBRE"
-  transcricao: >
-    "Sim, você vai colocar como homologação interna. Internamente nós estamos homologando.
-    Se o auditor externo disser que não, nós alteramos o status. Mas a princípio sim, estamos
-    homologando, vai para o repositório público, entra na pasta de análises do acervo soberania
-    tecnológica conforme foi instruído."
-  alcance: >
-    Homologação INTERNA: vale dentro do acervo e autoriza a publicação. NÃO é homologação
-    científica por par, NÃO é homologação regulatória e NÃO substitui a auditoria externa.
-    O estado reverte para ficha-em-revisao se o auditor externo apontar furo material.
-  auditoria_externa: PENDENTE
-homologacao_automatica: false
-publicacao: docs/analyses/cobre/fichas/
-tipo_documental: ficha-cientifica
-responsavel_curadoria: Fabio F. Resck
+tipo_documental: manual-tecnico
+natureza_documental: material-didatico-de-curso
+titulo: "Tratamento com Bórax — material do curso de estruturas de bambu (MOM/UFMG)"
+autores:
+  - Mara Coelho
+autor_artigo: "Mara Coelho (bolsista do MOM)"
+instituicao: "MOM — Morar de Outras Maneiras, Grupo de Pesquisa, Escola de Arquitetura da UFMG"
+entidade_responsavel: "MOM — Grupo de Pesquisa (EAUFMG)"
+veiculo: "MOM — Morar de Outras Maneiras (acervo digital do grupo de pesquisa)"
+url: "http://www.mom.arq.ufmg.br/mom/11_alternativos/estrutura_bambu/tratamento_com_borax.htm"
+ano: 2007
+data_acesso: "2026-11-30"
 identificador: "sem-doi-registrado"
+licenca: "nao-declarada-na-fonte"
+idioma_fonte: pt-BR
+paginas_fonte: 1
+fonte_primaria: "página HTML integral conferida em 2026-11-30 na origem MOM/UFMG; 537 caracteres de texto, 3 imagens"
+fonte_lida: "_privado/fontes-documentais/cobre-web/ufmg-mom-tratamento-borax.md"
+hash_sha256: "da530b55b9a21947111379e8bf3a74e4e2f472aa3c4ed670d65834a952c71a8e"
+fonte_bytes: 682
+pacote_fonte_privado: "fontes-documentais/cobre-web"
+nome_no_drive: "coelho-2007-tratamento-com-borax.md"
+hash_verificado_em: "2026-11-30"
+estado_documental: em-revisao-documental
+data_revisao: 2026-11-30
+responsavel_curadoria: Fabio F. Resck
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+nota_de_atribuicao: >
+  A página não traz campo de autor. A atribuição vem do conjunto a que ela pertence:
+  o índice do material (conteudo.htm) declara que "o curso foi feito por uma bolsista do MOM,
+  Mara Coelho, na Bambuzeria, em Jaboticatubas-MG, no período de 28/04/2007 a 01/05/2007".
+  A página do bórax é uma peça desse conjunto (menu: colheita · tratamentos: afogamento,
+  maçarico, bórax · processo construtivo · exemplos). Autor do conjunto: Mara Coelho.
+  Publicação: MOM — Grupo de Pesquisa da Escola de Arquitetura da UFMG, em acervo digital aberto.
+  Ano: 2007 (período do curso que o material documenta). O arquivo em servidor tem data de
+  2024-06-18, que é migração, não publicação.
 ---
+
 
 > **Estado: em revisão documental.** Homologação interna declarada em 2026-11-24
 > (autoridade: FABIO) — declaração do ato, não registro de leitura. Homologação

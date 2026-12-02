@@ -6,9 +6,15 @@ ano: 2019
 doi: 10.1590/1983-40632019v4953714
 estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
-pacote_fonte_privado: 2019-rusch-paineis-bambu-laminado
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+fonte_lida: "fontes-academicas/2019-rusch-paineis-bambu-laminado/original.pdf"
+hash_sha256: "7c7ce6885af8d7b6604c992eedaec7dc33b548387693cd774afef9ff2607abbd"
+fonte_bytes: 469387
+pacote_fonte_privado: "fontes-academicas/2019-rusch-paineis-bambu-laminado"
+hash_verificado_em: "2026-11-28"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
+
 ---
 
 # Propriedades físico-mecânicas de painéis laminados de bambu
@@ -51,7 +57,15 @@ Compara *P. aurea* e *D. asper* em painéis colados e termomecânicos. Corpos de
 
 O desenho compara duas espécies e dois processos, mas não cobre envelhecimento, durabilidade biológica, escala industrial ou outras combinações de adesivo e pressão. Os valores pertencem aos painéis ensaiados.
 
-## 8. Inserção no estado da arte
+## 8. O que esta obra não autoriza concluir
+
+- **Não autoriza valor de projeto** para painel de outra espécie, outro adesivo ou outra pressão.
+- **Não autoriza durabilidade nem exposição externa** — o estudo mede propriedade física e mecânica.
+- **Não autoriza escala industrial** a partir de painéis de laboratório.
+- **Não autoriza transpor o MOR/MOE de *D. asper* para *P. aurea*** nem o contrário: o artigo separa
+  espécie e processo, e somá-los apaga o fator.
+
+## 9. Inserção no estado da arte
 
 É referência brasileira direta para painéis laminados e ajuda a separar o efeito da espécie do efeito de processamento. Não estuda PU vegetal.
 
