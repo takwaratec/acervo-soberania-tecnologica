@@ -6,7 +6,7 @@ autores: Daniel Cerqueira e Samira Bueno (coordenadores)
 instituicoes: Ipea e Fórum Brasileiro de Segurança Pública
 ano: 2024
 identificador: ausente-na-fonte
-edicao_conferida: "1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas"
+edicao_conferida: 1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas
 proveniencia: PDF integral custodiado em lote-SOBERANIA-SOCIAL-lacunas-20261130 (2.741.252 B, 132 p)
 estado_documental: em-revisao-documental
 homologacao_automatica: false
@@ -14,7 +14,6 @@ fonte_primaria: PDF integral em custódia declarada; extração ancorada por pá
 ancoragem: pdf_bloco — 132 páginas; a citação ancora por PÁGINA
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra IPEA-ATLAS-2024 · 3.354 blocos, 2.169 de corpo
 cobertura: 12 de 12 seções · 5 blocos de leitura · 167 números conferidos contra a fonte
-natureza: dado secundário — mede e relata; não argumenta tese
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 categoria_no_eixo: dado secundário
@@ -214,7 +213,9 @@ Para a pergunta do eixo — *quem decide o centro interno de decisão* — ele n
 **Referência ABNT:** CERQUEIRA, Daniel; BUENO, Samira (coord.). *Atlas da violência 2024*. Brasília: Ipea;
 Fórum Brasileiro de Segurança Pública, 2024.
 
+
 ## Análise por seção do Atlas
+
 
 **Natureza da obra:** dado secundário — relatório institucional que **mede e relata**, não argumenta tese.
 Coordenação: Daniel Cerqueira (Ipea/Diest) e Samira Bueno (FBSP). Referência completa declarada em
@@ -263,9 +264,11 @@ seção 3, não aqui).
   Recorte: Brasil, população total, residentes. Natureza: **registro administrativo** dividido por
   estimativa populacional [p.13].
 - **Variação da taxa Brasil 2012→2022:** −24,9%; **2017→2022:** −31,8%; **2021→2022:** −3,6% [p.13].
-- **Variação da taxa 2019→2022 por região:** Nordeste +6,1%, Sul +1,2%, Centro-Oeste −14,1%; "nos demais
-  [Brasil] a variação foi nula" [p.10]. ⚠ O arquivo não informa a variação do Norte nem a do Sudeste em
-  números, e não há tabela que permita conferi-las.
+- **Variação da taxa 2019→2022:** "entre 2019 e 2022, a variação da taxa de homicídio no país foi nula,
+  tendo voltado a aumentar no Nordeste (6,1%) e no Sul (1,2%) e diminuído nas demais regiões, com destaque
+  para a forte redução da letalidade no Centro-Oeste (-14,1%)" [p.10]. ⚠ O arquivo **não informa a variação
+  do Norte nem a do Sudeste em números**, e não há tabela que permita conferi-las: a frase diz que caíram,
+  não quanto.
 - **Taxa de homicídios de São Paulo em 1999:** 44 por 100 mil [p.12]. ⚠ Número citado no texto sem fonte
   primária, sem nota de denominador e sem gráfico correspondente no bloco.
 - **Estimativa de efeito demográfico:** queda potencial da taxa de 27,2 para 20 homicídios por 100 mil
@@ -274,17 +277,20 @@ seção 3, não aqui).
 - **Estimativa do Estatuto do Desarmamento:** "até 14.000 vidas" poupadas entre 2004 e 2007, equivalente a
   cerca de 7,4% dos homicídios do período (Cerqueira e De Mello, 2013) [p.9]. Natureza: **estimativa de
   impacto** de artigo citado.
-- **Estimativa do FBSP (2023a):** "pelo menos 6.379 vidas" que não teriam sido perdidas entre 2019 e 2021
-  na ausência da legislação armamentista, e elasticidade de "aumento de 1,0% na difusão de armas" →
-  +1,2% nas taxas de homicídios e latrocínios [p.10]. ⚠ Número de estudo citado, sem fonte primária
+- **Estimativa do FBSP (2023a):** "a redução dos homicídios teria sido ainda maior do que a observada entre
+  2019 e 2021, sendo que pelo menos 6.379 vidas teriam sido poupadas" na ausência da legislação armamentista [p.10]; e
+  "o aumento de 1,0% na difusão de armas de fogo gera aumento nas taxas de homicídios e de latrocínios de
+  1,2%" [p.10]. ⚠ Número de estudo citado, sem fonte primária
   reproduzida no Atlas, sem recorte geográfico explícito e sem denominador.
 
 **O que os autores interpretam.** A seção vai muito além do dado: atribui o "crescimento nos índices de
 letalidade" de 2016–2017 à **guerra entre facções pelo corredor internacional de narcotráfico** no Norte e
 Nordeste [p.8]; atribui a queda à **transição demográfica** [p.8], ao **Estatuto do Desarmamento** [p.9] e
-a uma **"revolução invisível"** de gestão por resultados [p.9]; e conclui que, "ao contrário do propalado,
-não houve qualquer sinal de melhoria na conjuntura da segurança pública no Brasil no período Bolsonaro",
-creditando a estagnação à "legislação armamentista negacionista" [p.10]. Trata-se de **leitura dos
+a uma **"revolução invisível"** de gestão por resultados [p.9]; e conclui que "ao contrário do propalado,
+não houve qualquer sinal de melhoria na conjuntura da segurança pública no Brasil no período Bolsonaro. A
+tendência de queda das Mortes Violentas Intencionais se exauriu, no rastro de uma legislação armamentista
+negacionista" [p.10]; a estagnação a partir de 2020 é atribuída pelos autores à "legislação armamentista do
+Governo Bolsonaro" [p.10]. Trata-se de **leitura dos
 autores** — explicativa e política —, não de dado bruto, e a própria obra a declara como opinião dos
 autores em [p.4].
 
@@ -484,6 +490,8 @@ acumulação, dependência ou soberania. A ponte exigiria ligar a série de homi
 posteriores do Atlas está bloqueada pela própria Nota dos Autores** [p.6]: número desta ficha não se
 transplanta para outra edição sem nova extração.
 
+FAIXA=p.1 a p.27 · SECOES=4 · PALAVRAS=3391
+
 **Obra:** *Atlas da Violência 2024*. Elaboração Diest/Ipea e FBSP. Dado secundário: o relatório mede e relata; não argumenta tese.
 **Bloco lido:** páginas 27 a 46 do extrato ancorado (`IPEA-ATLAS-2024-blocoB.txt`). Nenhum outro bloco ou extrato foi aberto.
 **Seções cobertas:** o bloco contém integralmente a seção **5 — Violência contra a mulher** e, de forma residual, o **fechamento da seção 4** (violência contra infância e juventude: tabelas de homicídios 0-4, 5-14 e 15-19 anos e violência não letal no Sinan), cujo início está fora deste bloco.
@@ -535,6 +543,8 @@ transplanta para outra edição sem nova extração.
 **Limites que a própria seção admite.** (a) O SIM não distingue feminicídio (p.40). (b) A proxy domiciliar é aproximação, e o próprio texto reconhece que os casos em casa incluem homicídios não motivados por gênero. (c) O crescimento das MVCI é declarado como problema que afeta a leitura da série registrada (p.36) — motivo pelo qual a estimativa é publicada ao lado. ⚠ Não há, no bloco, discussão de: efeito da mudança de denominador (projeções IBGE → PNADc) sobre a comparabilidade da série; margem de erro da PNADc; ou critério de rateio de raça/cor ignorada. A régua exige marcar essas ausências — elas não estão na fonte, e isso limita o reúso.
 
 ---
+
+FAIXA=p.27 a p.46 · SECOES=2 · PALAVRAS=1704
 
 **Obra.** *Atlas da Violência 2024* — Relatório Institucional. Elaboração: Diest/Ipea e Fórum Brasileiro de
 Segurança Pública (FBSP). **Natureza:** dado secundário (mede e relata; não argumenta tese filosófica).
@@ -673,8 +683,8 @@ sexual" e "identidade de gênero" incorporados à Ficha de Notificação a parti
 **violência autoprovocada** ("não foram incluídos os casos de violência em que o único autor é a própria
 vítima") e homicídios [p.63–65]. Ano analisado **2022**, microdados **preliminares coletados em fevereiro de
 2024**. Aviso metodológico explícito e importante: os dados "não dev[em] ser confundidos com registros
-indicadores de LGBTfobia necessariamente" — são violência contra vítimas LGBTQIAPN+ "por quaisquer que sejam
-as motivações" [p.61]. Também alerta (Box 7.2) que **identidade de gênero e orientação sexual não podem ser
+indicadores de LGBTfobia necessariamente" — são "registros de violência contra vítimas LGBTQIAPN+
+por quaisquer que sejam as motivações" [p.61]. Também alerta (Box 7.2) que **identidade de gênero e orientação sexual não podem ser
 somadas** num total, porque uma pessoa trans homossexual seria contada duas vezes [p.61]. Denominador das
 percentagens: o próprio conjunto de notificações (composição interna), não a população — ⚠ a seção **não
 publica denominador populacional** e portanto **não produz taxa por 100 mil** para este capítulo. Natureza:
@@ -792,6 +802,8 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 
 ---
 
+FAIXA=p.46 a p.77 · SECOES=4 · PALAVRAS=2977
+
 **Natureza da fonte.** Relatório institucional de dado secundário: não argumenta, mede e relata. Elaboração Diest/Ipea e FBSP. O bloco cobre **p.77 a p.103** e contém duas seções numeradas — **9** (Violência contra indígenas, subseções 9.1 e 9.2) e **10** (Violência contra pessoas idosas, subseções 10.1 e 10.2). As páginas 77–80 trazem o fecho do capítulo sobre pessoas com deficiência, sem numeração própria neste bloco.
 
 **Regra aplicada.** Toda referência numérica traz âncora `p.NNN`. As sete exigências da régua são declaradas sempre que o extrato permite; onde não permite, há ⚠ nomeando a exigência faltante. Interpretação dos autores e inferência de curadoria ficam em seções separadas.
@@ -878,6 +890,7 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 - **Teste possível, nunca feito pelo Atlas.** Uma hipótese do eixo sobre distribuição diferencial de violência letal por pertencimento racial e territorial encontra magnitudes mensuráveis em p.83 (série indígena), p.86 (TI vs. não TI) e p.99 (diferencial negro/não negro). Testá-la exigiria: (a) o procedimento de correção de ocultos do capítulo 3; (b) reconciliação das bases populacionais — a fonte usa **três** em onze páginas (PNADc, Censo 2022, estimativas TCU).
 - **Regra de citação herdada.** Nunca citar taxa de UF sem numerador absoluto: p.86 e p.101 produzem taxas de até 33.333,3 com 1–2 casos. Toda taxa deve ser replicada com o par (numerador, denominador).
 - **Comparação entre edições.** Seção 9 explicitamente não comparável com 2023 (p.81–p.82, p.84). Seção 10 não declara mudança de base no bloco, mas usa Censo 2022 onde edições anteriores usavam estimativas — ⚠ verificar antes de comparar.
+FAIXA=p.77 a p.103 · SECOES=2 · PALAVRAS=1917
 
 **Obra:** *Atlas da Violência 2024* (Ipea/Diest e FBSP, Relatório Institucional). **Natureza:** dado secundário — o Atlas mede e relata, não argumenta tese filosófica. **Bloco E:** p.103-132; âncoras = página do extrato. **Seções declaradas:** 11 (Armas de fogo), 12 (Drogas ilícitas, prisões e violência). Fecho da seção 10, Referências e Apêndice vão em nota final.
 **Aviso:** edição 2024; não comparável automaticamente à edição 2026 (Censo 2022, complementação do Sinan). Nada abaixo é comparado entre edições.
@@ -964,6 +977,8 @@ deficiência convivem no capítulo sem que a seção declare se reconciliam.
 - O eixo precisa de magnitude; o Atlas entrega duas coisas de naturezas distintas: **homicídio por arma de fogo medido** (registro administrativo, série UF 2012-2022, denominador PNADc) e **custo do proibicionismo estimado**. A régua manda não compará-las, e a ficha as mantém separadas.
 - A seção 12 enuncia um mecanismo (proibicionismo → encarceramento → facções → violência) com magnitude estimada. **Testá-lo** exigiria contrafactual identificado por UF e tempo, ausente da seção.
 - **Reuso:** todo número citado fora daqui precisa de âncora de página, natureza (registro/estimativa/projeção) e a declaração de que é edição 2024.
+
+FAIXA=p.103 a p.132 · SECOES=2 · PALAVRAS=1991
 
 ## 10. O que este dado permite e o que não permite afirmar
 
