@@ -1,0 +1,132 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
+  "texto_extraido_sha256": "da2b55f9d53610e25a55e4fa7a41ad22adb216e46aaffe5d6ea13c51396e2b74",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 99
+ },
+ "unidades": [
+  {
+   "id": "KUM-U01",
+   "pagina": 1,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Documento - verificacao de escopo",
+   "texto_fonte": "Seismic Skills Meeting THE KUMAMOTO JAPAN EARTHQUAKES OF 14 AND 16 APRIL 2016 A FIELD REPORT BY EEFIT",
+   "papel_semantico": "ESCOPO_DO_DOCUMENTO",
+   "sujeito": "o relatorio",
+   "verbo": "(intitula-se)",
+   "modalidade": "DECLARACAO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "objeto do relatorio",
+    "valores": [
+     "riscos geologicos em cascata e riscos compostos"
+    ],
+    "unidade": "escopo",
+    "denominador": null,
+    "periodo": "2016",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "TITULO REAL DO DOCUMENTO lido na p.1: 'A field report by EEFIT'. A ficha havia descrito o titulo pelo tema; a transcricao agora e a do documento."
+  },
+  {
+   "id": "KUM-U02",
+   "pagina": null,
+   "span_de_blocos": null,
+   "regiao": "Documento inteiro - contagem",
+   "texto_fonte": "(contagem propria sobre as 99 paginas extraidas: a palavra 'dome' ocorre 1 vez)",
+   "papel_semantico": "ACHADO_NEGATIVO_MEDIDO",
+   "sujeito": "a busca no documento",
+   "verbo": "(nao ocorre)",
+   "modalidade": "MEDICAO_PROPRIA",
+   "valor_tipado": {
+    "variavel": "ocorrencias de 'dome'",
+    "valores": [
+     1
+    ],
+    "unidade": "ocorrencias em 99 paginas",
+    "denominador": "99 paginas",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ACHADO NEGATIVO COM NUMERO: 1 ocorrencia em 99 paginas. E a base para afirmar que o relatorio de campo mais completo em acesso aberto NAO trata de cupula habitacional. Nao e ausencia de busca - e ausencia na literatura."
+  },
+  {
+   "id": "KUM-U03",
+   "pagina": null,
+   "span_de_blocos": null,
+   "regiao": "A ocorrencia unica",
+   "texto_fonte": "the 1792 M6.4 Shimabara-Shigatusaku (Unzen) earthquake triggered a lava-dome flank collapse in the Unzen volcanic area",
+   "papel_semantico": "CONTEXTO_HISTORICO_VULCANICO",
+   "sujeito": "o terremoto de 1792",
+   "verbo": "desencadeou",
+   "modalidade": "ASSERTIVO_DOS_AUTORES_COM_REFERENCIA",
+   "valor_tipado": {
+    "variavel": "colapso de flanco de domo de lava",
+    "valores": [
+     1792
+    ],
+    "unidade": "ano / magnitude 6.4",
+    "denominador": null,
+    "periodo": "1792",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A UNICA ocorrencia de 'dome' e sobre DOMO DE LAVA vulcanica, nao edificacao. Registrar isso protege contra a tentacao de citar o EEFIT como se ele cobrisse cupulas."
+  },
+  {
+   "id": "KUM-U04",
+   "pagina": null,
+   "span_de_blocos": null,
+   "regiao": "Sintese do que a fonte institucional sustenta",
+   "texto_fonte": "Aso Farm Village opened in April 2001 with 330 units (currently 450). Japan Dome House Co., Ltd.'s expanded polystyrene structure dome house obtained certification from the Minister of Land, Infrastructure, Transport and Tourism (7000 model) in June 2004.",
+   "papel_semantico": "DADO_INSTITUCIONAL_DECLARADO",
+   "sujeito": "o fabricante",
+   "verbo": "declara",
+   "modalidade": "DECLARACAO_DO_FABRICANTE",
+   "valor_tipado": {
+    "variavel": "unidades e certificacao",
+    "valores": [
+     330,
+     450,
+     2001,
+     2004
+    ],
+    "unidade": "unidades; ano",
+    "denominador": null,
+    "periodo": "2001-2004",
+    "rotulo_estatistico": null
+   },
+   "confianca": "MEDIA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "DECLARACAO DO FABRICANTE sobre o proprio produto - nao medicao independente. A certificacao japonesa e fato declarado; o ESCOPO SISMICO dela nao foi lido."
+  }
+ ],
+ "resumo": {
+  "total": 4,
+  "por_decisao": {
+   "PASS": 4,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "KUM-U02: 1 ocorrencia de 'dome' em 99 paginas - achado negativo medido",
+   "KUM-U03: a unica ocorrencia e domo de LAVA vulcanica, nao edificacao",
+   "KUM-U04: certificacao japonesa e declaracao do fabricante, nao ensaio independente"
+  ]
+ }
+}

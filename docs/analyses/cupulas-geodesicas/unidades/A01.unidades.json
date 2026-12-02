@@ -1,0 +1,223 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A01_Fuller_US2682235A",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db",
+  "texto_extraido_sha256": "844031d70ea392ede2fec90e0922f798937352c8d38a5e16a03191fc38818d09",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 12
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, texto_fonte literal, papel_semantico, sujeito, verbo, modalidade, valor_tipado e decisao.",
+ "unidades": [
+  {
+   "id": "A01-U01",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "SUMMARY (folha de rosto da patente)",
+   "texto_fonte": "A good index to the performance of any build ing frame is the structural weight required to shelter a square foot of ?oor from the weather. In conventional wall and roof designs the ?gure is often 50 lbs. to the sq. ft. I have discovered how to do the job at around 0.78 lb. per sq. ft.",
+   "papel_semantico": "COMPARACAO_DE_DESEMPENHO",
+   "sujeito": "peso estrutural por area de piso",
+   "verbo": "e / descobri",
+   "modalidade": "ASSERTIVO_DO_INVENTOR_SEM_ENSAIO",
+   "valor_tipado": {
+    "variavel": "peso estrutural por area de piso",
+    "valores": [
+     50,
+     0.78
+    ],
+    "unidade": "lb/ft2",
+    "denominador": "area de piso",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "MEDIA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "RESOLVIDA (2026-11-30). O motivo do REVISAR era o risco de apresentar 50 lb/ft2 como dado medido da construcao convencional. A ficha de Fuller foi reescrita e agora declara, com estatuto proprio, que 50 lb/ft2 e ESTIMATIVA DO INVENTOR SEM FONTE e que 0,78 lb/ft2 e afirmacao sobre o proprio sistema. Mais: a ficha faz a conta que a fonte nao faz (1.140 lb / 1.885 ft2 de piso = 0,60 lb/ft2, ABAIXO dos 0,78 que ele mesmo assume como media) e declara que a razao 64x usa denominador de PISO, nao de casca, e por isso favorece a esfera. O risco que gerou o REVISAR esta fechado por declaracao explicita."
+  },
+  {
+   "id": "A01-U02",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "SUMMARY",
+   "texto_fonte": "I have discovered how to do the job at around 0.78 lb. per sq. ft. by constructing a frame of generally spherical form in which the main structural elements are interconnected in a geodesic pattern of approximate great circle arcs intersecting to form a three-way grid, and covering or lining this frame with a skin of plastic material.",
+   "papel_semantico": "DEFINICAO_DO_INVENTO",
+   "sujeito": "inventor (Fuller)",
+   "verbo": "descobri",
+   "modalidade": "ASSERTIVO_DO_INVENTOR",
+   "valor_tipado": {
+    "variavel": "padrao geodesico",
+    "valores": [
+     "three-way grid de arcos de grande circulo"
+    ],
+    "unidade": "descricao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ESTA e a definicao operacional do que a patente chama de geodesico: a malha de tres direcoes de arcos de grande circulo - NAO a cupula em si."
+  },
+  {
+   "id": "A01-U03",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "SUMMARY - exemplo construido",
+   "texto_fonte": "For example, the “8C270 Weather break” constructed in accordance with my inven tion will support 7 lbs. with each ounce of struc ture and is able to withstand wind velocities up to 150 miles per hour. It is a dome 49 ft. in diam eter, enclosing 20,815 cu. ft. of space, yet the frame is made of light short struts which pack into a bundle 2 ft. by 4 ft. by 5 ft., weighing only 1000 lbs. The plastic skin weighs 140 lbs., mak ing the total weight of this “weatherbreak” a mere 1140 lbs.",
+   "papel_semantico": "EXEMPLO_CONSTRUIDO_COM_VALORES",
+   "sujeito": "o \"8C270 Weatherbreak\"",
+   "verbo": "suportara / resistira / e",
+   "modalidade": "ASSERTIVO_DO_INVENTOR_SOBRE_EXEMPLO",
+   "valor_tipado": {
+    "variavel": "diametro, volume, peso da estrutura, peso da pele, vento",
+    "valores": [
+     49,
+     20815,
+     1000,
+     140,
+     1140,
+     150,
+     7
+    ],
+    "unidade": "ft; cu ft; lb; mph; razao lb/oz",
+    "denominador": "onca de estrutura",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O EXEMPLO CONSTRUIDO E O DADO MAIS FORTE DA PATENTE: cupula de 49 pes de diametro, 20.815 pes cubicos, estrutura de 1.000 lb empacotada em fardo de 2x4x5 pes, pele plastica de 140 lb, total 1.140 lb, vento ate 150 mph, suporta 7 lb por onca de estrutura. Sao declaracoes do inventor sobre um exemplar construido - NAO ensaio independente."
+  },
+  {
+   "id": "A01-U04",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Definitions of terms",
+   "texto_fonte": "Geodesic-Of or pertaining to great circles of a sphere, or of arcs of such circles; as a geodesic line, hence a line which is a great circle or arc thereof; and as a geodesic pattern, hence a pattern created by the intersections of great circle lines or arcs, or their chords.",
+   "papel_semantico": "DEFINICAO_TERMO",
+   "sujeito": "Fuller (definindo)",
+   "verbo": "e (definitorio)",
+   "modalidade": "DEFINITORIO",
+   "valor_tipado": {
+    "variavel": "termo 'geodesic'",
+    "valores": [
+     "grandes circulos de uma esfera e seus arcos"
+    ],
+    "unidade": "definicao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A PATENTE DEFINE 'GEODESIC' ANTES DE USAR - e a definicao e geometrica (grandes circulos), nao construtiva. E o que permite dizer, com fonte primaria, que 'geodesico' nomeia a MALHA, nao o material nem a forma fechada."
+  },
+  {
+   "id": "A01-U05",
+   "pagina": 8,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Descricao",
+   "texto_fonte": "Each of the twenty equal spherical equilateral triangles which form the \"faces\" of this construction is modularly divided along its edges. Lines connecting these modularly divided edges in a three-way great circle grid provide the outline for t",
+   "papel_semantico": "CONSTRUCAO_GEOMETRICA",
+   "sujeito": "cada um dos vinte triangulos esfericos equilateros",
+   "verbo": "e dividido",
+   "modalidade": "ASSERTIVO_DO_INVENTOR",
+   "valor_tipado": {
+    "variavel": "faces do icosaedro esferico",
+    "valores": [
+     20
+    ],
+    "unidade": "triangulos",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "20 faces - o icosaedro e a base geometrica, declarado numericamente na fonte."
+  },
+  {
+   "id": "A01-U06",
+   "pagina": 9,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Descricao",
+   "texto_fonte": "tially in great circle planes whose intersections with a common sphere form grids 22 comprising substantially equilateral triangles. The number of modules into which each edge of the spherical iscosahedron is divided is largely a matter of choice.",
+   "papel_semantico": "GRAU_DE_LIBERDADE_DO_PROJETO",
+   "sujeito": "numero de modulos por aresta",
+   "verbo": "e (questao de escolha)",
+   "modalidade": "ASSERTIVO_DO_INVENTOR",
+   "valor_tipado": {
+    "variavel": "subdivisao por aresta",
+    "valores": "variavel",
+    "unidade": "adimensional",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "IMPORTANTE PARA A FICHA: a frequencia (quantos modulos por aresta) e ESCOLHA DE PROJETO, nao propriedade da cupula. Dizer 'cupula geodesica' sem dizer a frequencia e dizer metade."
+  },
+  {
+   "id": "A01-U07",
+   "pagina": 12,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Metodo de montagem",
+   "texto_fonte": "Domes constructed in accordance with Figs. 15-18 may be erected by ﬁrst assembling on the ground those sheets which are at the vertex of an icosacap, namely at that vertex which W111 be uppermost in the completed framework. Then, working around peripherally, additional sheets are interlocked. and/or riveted together, raising the partially completed dome as the work pro gresses.",
+   "papel_semantico": "METODO_CONSTRUTIVO",
+   "sujeito": "domos",
+   "verbo": "podem ser erguidos",
+   "modalidade": "ASSERTIVO_DO_INVENTOR",
+   "valor_tipado": {
+    "variavel": "sequencia de montagem",
+    "valores": [
+     "do vertice do icosacap, perifericamente"
+    ],
+    "unidade": "descricao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Montagem de cima para baixo a partir do vertice, erguendo a cupula conforme progride - o metodo que faz a cupula ser erguivel sem andaime. A ficha pode dizer isso; o que ela NAO pode e chamar de 'validado' - e descricao de patente."
+  }
+ ],
+ "resumo": {
+  "total": 7,
+  "por_decisao": {
+   "PASS": 6,
+   "REVISAR": 1,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A01-U01: os '50 lb/ft2' da construcao convencional sao estimativa do inventor, nao medicao - nao citar como dado",
+   "A01-U03: o unico dado empirico da patente e o exemplar '8C270 Weatherbreak' - 49 ft, 1.140 lb total, 150 mph, 7 lb por onca",
+   "A01-U04: a patente DEFINE 'geodesic' como grande circulo - 'geodesico' nomeia a MALHA, nao a forma fechada",
+   "A01-U06: a frequencia da subdivisao e escolha de projeto - 'cupula geodesica' sem frequencia e metade da informacao"
+  ]
+ }
+}

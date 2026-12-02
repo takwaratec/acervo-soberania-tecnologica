@@ -1,0 +1,163 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_P01-01_ICC_500_2020",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
+  "texto_extraido_sha256": "0b61b229c38e92627a01b18920d53000713fcc1d2485257ff61308357c9a9ae7",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 19
+ },
+ "unidades": [
+  {
+   "id": "ICC-U01",
+   "pagina": 2,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Credito e natureza do documento",
+   "texto_fonte": "Portions of this publication reproduce excerpts from ICC 500-2020 ICC/NSSA Standard for the Design and Construction of Storm Shelters (ICC 500), International Code Council, Inc., Washington, D.C. Reproduced with permission.",
+   "papel_semantico": "NATUREZA_DO_DOCUMENTO",
+   "sujeito": "esta publicacao",
+   "verbo": "reproduz trechos",
+   "modalidade": "DECLARACAO_EDITORIAL",
+   "valor_tipado": {
+    "variavel": "natureza",
+    "valores": [
+     "trechos da norma, nao a norma"
+    ],
+    "unidade": "declaracao",
+    "denominador": null,
+    "periodo": "2021",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ESTA UNIDADE DECIDE O STATUS DO DOCUMENTO: ele REPRODUZ TRECHOS, com permissao. E resumo/highlights, nao texto normativo integral. A ficha ja declara isso no topo; agora tem lastro de pagina."
+  },
+  {
+   "id": "ICC-U02",
+   "pagina": 5,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "1 Introducao",
+   "texto_fonte": "The following structures must include a storm shelter constructed in accordance with ICC 500 when located in a 250 mph wind speed zone for tornadoes per Figure 304.2(1) of ICC 500",
+   "papel_semantico": "GATILHO_DE_OBRIGATORIEDADE",
+   "sujeito": "estruturas criticas listadas",
+   "verbo": "devem incluir",
+   "modalidade": "NORMATIVO_CONDICIONAL",
+   "valor_tipado": {
+    "variavel": "zona de velocidade de vento que obriga abrigo",
+    "valores": [
+     250
+    ],
+    "unidade": "mph",
+    "denominador": null,
+    "periodo": "2020",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "250 mph e GATILHO DE OBRIGATORIEDADE para estruturas criticas (centrais 911, centros de operacoes, bombeiros/resgate) - NAO e o requisito de projeto de toda estrutura. Cruzar com A08-U04: o FEMA usa 250 mph como requisito para abrigo residencial sob fundos FEMA. Mesmo numero, papeis diferentes - e essa distincao e o achado."
+  },
+  {
+   "id": "ICC-U03",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "2.2 Criterios estruturais e de ensaio",
+   "texto_fonte": "Resistance to wind-borne debris hazards is addressed through missile impact testing requirements. Representative test missile sizes are a function of the shelter’s designated storm type, whereas test missile speeds vary with the sto",
+   "papel_semantico": "CRITERIO_DE_ENSAIO",
+   "sujeito": "tamanho e velocidade do missil de ensaio",
+   "verbo": "sao funcao / variam com",
+   "modalidade": "NORMATIVO",
+   "valor_tipado": {
+    "variavel": "missil de ensaio",
+    "valores": [
+     "tamanho depende do tipo de tempestade",
+     "velocidade depende do vento do abrigo"
+    ],
+    "unidade": "criterio",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "ICC-U04",
+   "pagina": 19,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Misseis - comprimento",
+   "texto_fonte": "The weight and weight tolerances for both tornado and hurricane missiles are unchanged, but missile lengths are now provided in ranges (e.g., 10 feet to 15 feet for tornado missiles) instead of lengths with tolerances.",
+   "papel_semantico": "MUDANCA_NORMATIVA_COM_VALOR",
+   "sujeito": "comprimento do missil de tornado",
+   "verbo": "e fornecido em faixas",
+   "modalidade": "NORMATIVO",
+   "valor_tipado": {
+    "variavel": "comprimento do missil de tornado",
+    "valores": [
+     10,
+     15
+    ],
+    "unidade": "pes",
+    "denominador": null,
+    "periodo": "2020 vs 2014",
+    "rotulo_estatistico": "faixa"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O 'e.g.' da fonte: 10-15 pes e exemplo de faixa de missil de tornado. Peso e tolerancia NAO mudaram."
+  },
+  {
+   "id": "ICC-U05",
+   "pagina": 11,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "109.2 Revisao por pares",
+   "texto_fonte": "Section 109.2, Peer Review: The 2014 edition of the standard required peer review of Chapters 3, 5, 6, and 7; the 2020 edition adds peer review requirements for Chapter 4 and Sections 106, 107, 110, and 111. Further, to discourage potential peer reviewer bias, the section now assigns the responsibility of hiring the peer reviewer to the storm shelter's owner.",
+   "papel_semantico": "MUDANCA_NORMATIVA_DE_GOVERNANCA",
+   "sujeito": "revisao por pares",
+   "verbo": "amplia / atribui",
+   "modalidade": "NORMATIVO",
+   "valor_tipado": {
+    "variavel": "escopo e contratante da revisao",
+    "valores": [
+     "cap 3,5,6,7 -> +cap 4 e secoes 106,107,110,111",
+     "contratacao passa ao proprietario"
+    ],
+    "unidade": "norma",
+    "denominador": null,
+    "periodo": "2020 vs 2014",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 5,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "ICC-U01: o documento REPRODUZ TRECHOS - nao e a norma",
+   "ICC-U02: 250 mph e GATILHO de obrigatoriedade para estruturas criticas, nao requisito universal",
+   "ICC-U02 x A08-U04: o mesmo numero 250 mph tem DOIS papeis diferentes nas duas normas - e a distincao que o corpus precisa preservar"
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A08_FEMA_P361_2021",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f",
+  "texto_extraido_sha256": "64b4e2ccc4218cc6fefd921fcfd528b1cff970d315a89147374a916dbd50958c",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 214
+ },
+ "unidades": [
+  {
+   "id": "A08-U01",
+   "pagina": 17,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "A1 Proposito e contexto",
+   "texto_fonte": "A safe room is a hardened structure specifically designed to meet FEMA criteria and provide life-safety protection in extreme-wind events, including tornadoes and hurricanes.",
+   "papel_semantico": "DEFINICAO_DO_OBJETO",
+   "sujeito": "um safe room",
+   "verbo": "e",
+   "modalidade": "DEFINITORIO",
+   "valor_tipado": {
+    "variavel": "objeto da norma",
+    "valores": [
+     "estrutura endurecida para protecao de vida em vento extremo"
+    ],
+    "unidade": "definicao",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O OBJETO E ABRIGO, NAO HABITACAO. Toda a norma fala de protecao de vida durante o evento - nao de habitacao permanente. Aplicar FEMA P-361 a uma casa em cupula e mudar o objeto do documento."
+  },
+  {
+   "id": "A08-U02",
+   "pagina": 20,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "A1 Terminologia",
+   "texto_fonte": "A safe room is an interior room, a space within a building, or an entirely separate building, designed and constructed to provide near-absolute life-safety protection for its occupants from extreme-wind events such as tornadoes or hurricanes. Safe rooms are designed and constructed to meet the criteria in this publication; which all meet or exceed the criteria in ICC 500. Criteria for FEMA safe rooms, \"FEMA Funding Criteria,\" exceed ICC 500 criteria",
+   "papel_semantico": "RELAcaO_NORMATIVA",
+   "sujeito": "criterios FEMA e ICC 500",
+   "verbo": "atendem ou excedem",
+   "modalidade": "DEFINITORIO",
+   "valor_tipado": {
+    "variavel": "relacao entre FEMA P-361 e ICC 500",
+    "valores": [
+     "FEMA >= ICC 500"
+    ],
+    "unidade": "relacao normativa",
+    "denominador": null,
+    "periodo": "2021",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A FONTE DECLARA A HIERARQUIA: criterios FEMA atendem ou EXCEDEM ICC 500. Isso resolve a duvida de qual norma citar - e permite dizer, com fonte, que a ICC 500 e o piso, nao o teto."
+  },
+  {
+   "id": "A08-U03",
+   "pagina": 20,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "A1 Best Available Refuge Area",
+   "texto_fonte": "A lesser form of potential occupant protection may be provided by a \"Best Available Refuge Area,\" or BARA. ... Regardless, because these areas were not specifically designed as safe rooms or storm shelters, their occupants may be injured or killed during an extreme-wind event.",
+   "papel_semantico": "CATEGORIA_INFERIOR_DECLARADA",
+   "sujeito": "BARA",
+   "verbo": "pode ser provido / podem ser feridos",
+   "modalidade": "RESSALVA_NORMATIVA",
+   "valor_tipado": {
+    "variavel": "nivel de protecao",
+    "valores": [
+     "inferior a safe room"
+    ],
+    "unidade": "categoria",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "EXISTE CATEGORIA INTERMEDIARIA, E ELA E DECLARADA INSUFICIENTE: BARA nao e safe room e os ocupantes 'podem ser feridos ou mortos'. Nao existe atalho normativo entre 'nao projetado para isso' e 'abrigo'."
+  },
+  {
+   "id": "A08-U04",
+   "pagina": 28,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "B3 Cargas de vento",
+   "texto_fonte": "For all residential safe rooms, the design wind speed should be 250 mph, regardless of location when FEMA funds are utilized.",
+   "papel_semantico": "REQUISITO_NORMATIVO_CONDICIONAL",
+   "sujeito": "abrigos residenciais",
+   "verbo": "deve ser",
+   "modalidade": "NORMATIVO_CONDICIONAL",
+   "valor_tipado": {
+    "variavel": "velocidade de projeto",
+    "valores": [
+     250
+    ],
+    "unidade": "mph",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "DECISIVO: 250 mph e requisito para abrigos RESIDENCIAIS QUANDO HA FUNDOS FEMA - nao e o vento de projeto de toda estrutura nem de toda cupula. Apresentar '250 mph' como requisito universal e erro de leitura que a fonte nao comete."
+  },
+  {
+   "id": "A08-U05",
+   "pagina": 165,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Separacao contra fogo",
+   "texto_fonte": "Fire separation assemblies are not required for residential safe rooms or storm shelters. Four exceptions to the 2-hour fire separation requirements are now provided in ICC 500.",
+   "papel_semantico": "EXCECAO_NORMATIVA",
+   "sujeito": "conjuntos de separacao contra fogo",
+   "verbo": "nao sao exigidos",
+   "modalidade": "NORMATIVO",
+   "valor_tipado": {
+    "variavel": "exigencia de separacao contra fogo",
+    "valores": [
+     2,
+     "4 excecoes"
+    ],
+    "unidade": "horas; quantidade",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A exigencia de 2 h NAO se aplica a abrigo RESIDENCIAL, e a ICC 500 traz 4 excecoes. A ficha do ICC 500 registra o requisito; esta registra a excecao - as duas juntas e que estao certas."
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 5,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A08-U01: o objeto e ABRIGO para protecao de vida, nao habitacao",
+   "A08-U02: FEMA >= ICC 500 - a ICC 500 e o piso, nao o teto",
+   "A08-U04: 250 mph e requisito de abrigo RESIDENCIAL sob fundos FEMA - nao e requisito universal de estrutura",
+   "A08-U05: a exigencia de 2 h nao se aplica a abrigo residencial, e ha 4 excecoes",
+   "A08-U03: BARA existe, e a propria norma a declara insuficiente"
+  ]
+ }
+}
