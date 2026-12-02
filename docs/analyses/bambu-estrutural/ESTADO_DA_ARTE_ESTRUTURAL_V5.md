@@ -8,9 +8,9 @@ data_revisao: 2026-12-02
 versao: 5
 versao_anterior: 4
 responsavel_curadoria: Fabio Takwara
-escopo: "49 fichas citadas na bibliografia (30 PASS, 17 em revisão, 2 de área vizinha) mais 2 obras externas não custodiadas"
-fontes_ancoradas: 49
-fidelidade_fontes: "30 PASS · 17 em revisão · 2 de área vizinha · 2 externas não custodiadas"
+escopo: "52 fichas citadas na bibliografia (33 PASS, 17 em revisão, 2 de área vizinha) mais 2 obras externas não custodiadas"
+fontes_ancoradas: 52
+fidelidade_fontes: "33 PASS · 17 em revisão · 2 de área vizinha · 2 externas não custodiadas"
 taxa_media_ancoragem: 0.72
 corpus_auditado: "88 fichas; auditorias TECO de 2026-12-02 (R0 e R1); ver conferencia/AUDITORIA_TECO_APLICADA_20261202.md e conferencia/TECO_R1_ACATAMENTO_20261202.md"
 publico: "estudantes de engenharia e arquitetura iniciando em estruturas; leitor técnico não especialista"
@@ -23,7 +23,7 @@ declaracao_ia: "produção assistida por inteligência artificial; cada afirmaç
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem
 > está começando: explica cada medida antes de usar o número. A **Parte II** é um glossário técnico, para
 > consulta. A **Parte III** é a bibliografia em ABNT, com a marcação de fidelidade de cada obra — e a marcação
-> não é enfeite: **17 das 49 obras estão em revisão de ficha**, e cada uma traz, na Parte III,
+> não é enfeite: **17 das 52 obras estão em revisão de ficha**, e cada uma traz, na Parte III,
 > o que exatamente está em dúvida.
 >
 > Números aparecem em **negrito** e sempre com a página de origem. Quando a fonte discorda de si mesma, as
@@ -194,6 +194,13 @@ há motivo para desconfiar, porque revestimentos espessos tendem a reduzir a ade
 isolarem o bambu do concreto. Fica a lacuna nomeada: **o tratamento que impermeabiliza e o tratamento que
 adere nunca foram testados juntos.**
 
+Há também medição com a mesma resina em **partículas**, não em couro de bambu: compósitos de PU de mamona com
+10, 15 e 20% de resina sobre partículas de *Dendrocalamus giganteus* derrubaram a absorção máxima de água de
+**68,3% para 33,7% e depois 22,9%** conforme a resina subia, e os autores atribuem o efeito à hidrofobicidade do
+poliuretano **e à adesão entre partículas com encapsulamento pela resina** `marinho-2013-pu-mamona-particulas-bambu`
+(Tabela 1, p. 202). O trabalho **não mede aderência** — mede absorção — e declara que a resistência mecânica
+ficou para outro estudo.
+
 E há uma medição de aderência genuinamente brasileira, feita em Manaus e defendida em 2025: taliscas de bambu
 tratadas por **bórax em banho quente e frio** — o tratamento preservativo usual — deram **1,72 ± 0,35 MPa** na
 talisca inteira e **1,83 ± 0,28 MPa** na talisca bipartida, contra 1,41 ± 0,29 MPa de referência anterior
@@ -247,6 +254,13 @@ O módulo, porém, não acompanha a queda: 9,69 GPa com duas ripas e 9,57 com tr
 leitura que os números sustentam é precisa: **colar aumenta a seção, não a qualidade.** A rigidez vem das fibras
 contínuas; a resistência depende da aderência entre lâminas, e cada linha de cola nova é uma descontinuidade onde
 a ruptura pode começar.
+
+E há um número que explica por que o laminado custa o que custa, e ele vinha faltando ao corpus. Medido sobre
+colmo de bambu gigante, o rendimento em ripas é de **31,34%**: para cada 1,68 m³ de ripa saem **3,68 m³ de
+aparas e serragem** `drumond-wiedman-2017-bambus-no-brasil` (fólio 445). Dois terços do colmo viram resíduo antes
+de virar peça. E o insumo que faz a cola — o adesivo estrutural — é, segundo o mesmo levantamento, **importado da
+Alemanha** (fólio 447). Um produto que depende de insumo importado e aproveita um terço da matéria-prima não é
+barato por falta de tecnologia: é caro por desenho de cadeia.
 
 Não por acaso, as quatro vigas mistas dessa mesma tese romperam **todas por delaminação do laminado** — e foi a
 posição da delaminação que decidiu se a viga chegava a 19,23 kN ou parava em 15,03 kN (tese 167; PDF 194). O elo
@@ -780,7 +794,7 @@ máximo de conicidade por trecho `nec-2016-estruturas-guadua-equador` (p. 41).
 
 # PARTE III — Bibliografia (ABNT NBR 6023:2018)
 
-> **Como ler esta lista.** Cinquenta e uma entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
+> **Como ler esta lista.** Cinquenta e quatro entradas, em ordem alfabética pelo primeiro elemento (autor pessoal
 > quando há; entidade quando a obra é institucional). Ao fim de cada uma vem a **marca de fidelidade**:
 > `PASS` — a ficha se comprovou no original; `REVISAO` — a fonte confere, mas uma afirmação específica precisa de
 > ajuste; `ÁREA VIZINHA` — a obra é de área próxima e só sustenta o que este texto declara expressamente.
@@ -820,6 +834,9 @@ CORDERO, Rubens. **Casas de painéis de bambu-argamassa para habitação de baix
 tratamentos. 1990. Dissertação (Mestrado em Engenharia Civil) — Escola Politécnica, Universidade de São Paulo,
 São Paulo, 1990. [PASS]
 
+DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília:
+Embrapa; Instituto Ciência Hoje; MCTIC, 2017. 659 p. [PASS · custodiado; leitura por capítulo pendente]
+
 GHANEM, Khalil. **Bamboo connections**. [S.l.]: INBAR Technical Series, 2002. Tradução do acervo. [REVISAO]
 
 GHAVAMI, Khosrow; MARINHO, Albanise Barbosa. Propriedades geométricas e mecânicas de colmos dos bambus. In:
@@ -836,6 +853,10 @@ la guadua angustifolia. **Revista de Ingeniería**, 2014. [REVISAO]
 HIDALGO LÓPEZ, Oscar. **Manual de construcción con bambú**. Bogotá: Estudios Técnicos Colombianos; Centro de
 Investigación de Bambú y Madera, Universidad Nacional de Colombia, 1981. [PASS · conferido por página renderizada,
 porque o OCR do exemplar é incompleto]
+
+HONG, Chaokun; LI, Haitao; LORENZO, Rodolfo; WU, Gang; CORBI, Ileana; CORBI, Ottavia; XIONG, Zhenhua; YANG,
+Dong; ZHANG, Huizhong. Review on connections for original bamboo structures. **Journal of Renewable Materials**,
+v. 7, n. 8, p. 713-730, 2019. DOI 10.32604/jrm.2019.07647. [REVISAO]
 
 INSTITUTO NACIONAL DE INVESTIGACIÓN Y CAPACITACIÓN EDUCATIVA INTERNACIONAL (INBAR). **Modelo de transferência de
 tecnologia (TOTEM)**: preservação da seiva. [S.l.]: INBAR, 2001. [REVISAO]
@@ -868,6 +889,10 @@ MARCAL, Pastora. **Normas internacionais para bambu-colmo**: análise comparativ
 estrutural. 2018. Dissertação (Mestrado em Engenharia Civil) — Universidade de Brasília, Brasília, 2018.
 [REVISAO]
 
+MARINHO, Nelson P.; [coautoria Embrapa Florestas]; [coautoria IQSC/USP]; [coautoria UTFPR]. Caracterização física e
+térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. **Polímeros**,
+v. 23, n. 2, p. 201-205, 2013. DOI 10.1590/S0104-14282013005000007. [PASS]
+
 MARTINS, Rodrigo. **Industrialização do bambu laminado**: rota de sete etapas e aproveitamento de matéria-prima.
 2021. Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual de Campinas, Campinas, 2021. [REVISAO]
 
@@ -877,10 +902,6 @@ Dissertação (Mestrado em Engenharia Civil) — Universidade Federal de Viçosa
 MINISTERIO DE DESARROLLO URBANO Y VIVIENDA (Equador). **NEC-SE-GUADÚA**: estructuras de Guadúa (GaK). Quito:
 MIDUVI, 2016. Norma ecuatoriana de la construcción. [PASS]
 
-NACCACHE, Anna Carolina Aiex. **Tratamentos do bambu como reforço em concreto**. Rio de Janeiro: Pontifícia
-Universidade Católica do Rio de Janeiro, Departamento de Engenharia Civil, [s.d.]. Orientador: Khosrow Ghavami.
-13 p. [PASS · fonte custodiada; mede absorção de água, não aderência]
-
 MONTOYA ARANGO, José Alejandro. **Procesos de secado de la especie de bambú Guadua angustifolia Kunth**. 2006.
 Tese (Doutorado) — Universität Hamburg, Hamburgo, 2006. [PASS]
 
@@ -889,6 +910,10 @@ MOREIRA, Luís Eustáquio. **Resistência mecânica dos bambus**: cinco espécie
 
 MOREIRA, Luís Eustáquio; SILVA, Renato. **Viga de bambu protendido com cabos externos**. Brasil: patente, 2022.
 [REVISAO · número do depósito não transcrito]
+
+NACCACHE, Anna Carolina Aiex. **Tratamentos do bambu como reforço em concreto**. Rio de Janeiro: Pontifícia
+Universidade Católica do Rio de Janeiro, Departamento de Engenharia Civil, [s.d.]. Orientador: Khosrow Ghavami.
+13 p. [PASS · fonte custodiada; mede absorção de água, não aderência]
 
 NAVARRO, Sandra. **Bambu: material de alta tecnologia para reforço de concreto**. 2011. Tese (Doutorado em
 Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2011. Orientador:
@@ -903,10 +928,6 @@ PUMA ALVAREZ, Eduardo. **Desempenho sísmico de sistema misto bambu-concreto arm
 
 REGHIN, Fernando. **Bambu laminado colado com poliuretano de mamona**: densidade e resistência à compressão. 2018.
 Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2018. [REVISAO]
-
-HONG, Chaokun; LI, Haitao; LORENZO, Rodolfo; WU, Gang; CORBI, Ileana; CORBI, Ottavia; XIONG, Zhenhua; YANG,
-Dong; ZHANG, Huizhong. Review on connections for original bamboo structures. **Journal of Renewable Materials**,
-v. 7, n. 8, p. 713-730, 2019. DOI 10.32604/jrm.2019.07647. [REVISAO]
 
 RINCÓN, Juan Pablo; CHOQUE, Bregy. Caracterización mecánica comparativa de la Guadua angustifolia en seis
 localidades. 2025. [PASS · veículo não conferido]
@@ -951,25 +972,27 @@ SASAHARA, Antonio Toshiharu. **Estudo da aderência do bambu ao concreto**. 2025
 Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Manaus, 2025. 64 p. [PASS · custodiada em
 2026-12-02]
 
+SCHARFENBERG, Eduardo. **Flexão em três espécies de bambu no Brasil**: efeito do nó e da espécie. 2024.
+Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2024. [REVISAO]
+
 SIQUEIRA, Thaís Pinto Lôbo. **Desenvolvimento de vigas compósitas de bambu laminado colado–bioconcreto de
 bambu**: experimentação e modelagem. 2025. Tese (Doutorado em Ciências em Engenharia Civil) — COPPE/UFRJ, Rio de
 Janeiro, 2025. Orientadores: Romildo Dias Toledo Filho e M'hamed Yassin Rajiv da Gloria. 236 p. [PASS]
 
-SCHARFENBERG, Eduardo. **Flexão em três espécies de bambu no Brasil**: efeito do nó e da espécie. 2024.
-Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2024. [REVISAO]
-
 TARVERDI, Mahdi. Bamboo flattened and glued panels: effect of lamina orientation on modulus of rupture and
 elasticity. 2024. [REVISAO · veículo não conferido]
+
+TEIXEIRA, Divino Eterno; ALMEIDA, Jaime Gonçalves de; ALMEIDA, Sergio Alberto de Oliveira; BAIA, Maírla Julia
+Freitas; ROCHA, Joyce Gonçalves; LOPES, Laís Ferreira; MELO, Cristhian Kelvin Amaro de. Piso laminado de
+bambu-MDF com tratamento termomecânico. **Pesquisa Florestal Brasileira**, v. 42, e202002091, p. 1-9, 2022. DOI
+10.4336/2022.pfb.42e202002091. [PASS]
 
 TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian et al. **Manual for the design of bamboo structures
 according to ISO 22156**. [S.l.]: INBAR; IStructE, 2025. [PASS]
 
----
-
-ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [EXTERNA · resumo lido; PDF sob paywall — não custodiada]
-
 VENGALA, Jagadish; RAO, Raghunath Seshagiri. Sustainable bamboo housing for the earthquake prone areas. **IOP Conference Series: Materials Science and Engineering**, v. 955, art. 012019, 2020. DOI 10.1088/1757-899X/955/1/012019. [EXTERNA · resumo lido; fonte não custodiada]
 
+ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [EXTERNA · resumo lido; PDF sob paywall — não custodiada]
 
 ## Lacunas de referência declaradas
 
