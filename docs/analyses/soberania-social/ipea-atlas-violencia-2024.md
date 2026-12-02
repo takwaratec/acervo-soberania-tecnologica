@@ -9,7 +9,7 @@ identificador: ausente-na-fonte
 edicao_conferida: "1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas"
 proveniencia: PDF integral custodiado em lote-SOBERANIA-SOCIAL-lacunas-20261130 (2.741.252 B, 132 p)
 estado_documental: em-revisao-documental
-homologacao_automatica: "false"
+homologacao_automatica: false
 fonte_primaria: PDF integral em custódia declarada; extração ancorada por página
 ancoragem: pdf_bloco — 132 páginas; a citação ancora por PÁGINA
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra IPEA-ATLAS-2024 · 3.354 blocos, 2.169 de corpo
@@ -538,7 +538,7 @@ FAIXA=p.1 a p.27 · SECOES=4 · PALAVRAS=3391
 - Local de ocorrência: **34,5%** dos homicídios femininos em domicílio, **1.313** vítimas em 2022 (p.40). Taxa fora da residência: 3,5 (2012) → 2,3 (2022), −34,2%; taxa dentro da residência **estável em 1,2** (p.40). Comparação de gênero declarada: entre homens, "somente 12,7% dos homicídios ocorreram nas residências" — ⚠ **o texto diz "em 2002"**, não 2022, o que é provável erro de digitação, mas é o que está publicado (p.40).
 - Raça/cor: **2.526** mulheres negras assassinadas em 2022, **66,4%** do total registrado; taxa de negras **4,2** vs. não negras **2,5** por 100 mil — razão de **1,7** (p.41). 2012-2022: negras −25,0%, não negras −24,2%; interanual: negras −2,3%, não negras +4,2% (p.41). Em Alagoas, razão declarada de **7,1 vezes**; Ceará 72,2%; RN 64%; SE 62,9%; MA 61,5% (p.42). ⚠ A tabela de taxas de negras (p.44) mostra Alagoas em 5,7 em 2022 — a razão de 7,1 exigiria um denominador não negras próximo de 0,8, coerente com a p.46, mas o bloco não traz a razão calculada em tabela, só no texto.
 
-**O que os autores interpretam.** (1) A proxy de feminicídio: como o SIM não tipifica feminicídio (tipificação é ato do sistema de justiça, não da saúde), homicídio em domicílio é tratado como aproximação — os próprios autores chamam de "inferência dos casos de feminicídios" (p.40). (2) A estabilidade da taxa domiciliar contra a queda da taxa fora de casa é lida como "os casos motivados por razões de gênero permaneceram estáveis" — leitura dos autores, não medida. (3) A concentração em Roraima, Rondônia e Mato Grosso é lida como problema da **Amazônia Legal**, ancorada no 17º Anuário do FBSP (taxas de MVI 54% acima da média nacional) (p.37). (4) As diferenças raciais são atribuídas a "racismo estrutural e institucional, interseccionalidade entre gênero e raça e insuficiência de políticas específicas" (p.42) — enquadramento interpretativo declarado como "chaves interpretativas", não como achado.
+**O que os autores interpretam.** (1) A proxy de feminicídio: como o SIM não tipifica feminicídio (tipificação é ato do sistema de justiça, não da saúde), homicídio em domicílio é tratado como aproximação — os próprios autores chamam de "inferência dos casos de feminicídios" (p.40). (2) A estabilidade da taxa domiciliar contra a queda da taxa fora de casa é lida como "os casos motivados por razões de gênero permaneceram estáveis" — leitura dos autores, não medida. (3) A concentração em Roraima, Rondônia e Mato Grosso é lida como problema da **Amazônia Legal**, ancorada no 17º Anuário do FBSP (taxas de MVI 54% acima da média nacional) (p.37). (4) As diferenças raciais são atribuídas a "O racismo estrutural e institucional, a interseccionalidade entre gênero e raça, bem como a insuficiência de políticas específicas de proteção a esse público" (p.42) — enquadramento interpretativo declarado como "chaves interpretativas", não como achado.
 
 **Limites que a própria seção admite.** (a) O SIM não distingue feminicídio (p.40). (b) A proxy domiciliar é aproximação, e o próprio texto reconhece que os casos em casa incluem homicídios não motivados por gênero. (c) O crescimento das MVCI é declarado como problema que afeta a leitura da série registrada (p.36) — motivo pelo qual a estimativa é publicada ao lado. ⚠ Não há, no bloco, discussão de: efeito da mudança de denominador (projeções IBGE → PNADc) sobre a comparabilidade da série; margem de erro da PNADc; ou critério de rateio de raça/cor ignorada. A régua exige marcar essas ausências — elas não estão na fonte, e isso limita o reúso.
 
@@ -609,7 +609,7 @@ amostra de **cinco UBS de uma cidade paulista**, não Brasil, e assim está rotu
 desigualdade de gênero […] consolidada ao longo de centenas de anos, segue delineando as assimetrias de poder"
 [p.52] — frase de interpretação, não achado.
 
-**Limites que a própria seção admite.** (a) "a violência contra a mulher [é] um fenômeno subnotificado",
+**Limites que a própria seção admite.** (a) "sendo a violência contra a mulher um fenômeno subnotificado",
 de modo que "independentemente da métrica que se use, possivelmente os resultados não darão conta do número
 real" [p.46]; (b) os microdados de 2022 são **preliminares** [p.47]; (c) a categoria doméstica é recodificação
 de autoria, não campo do Sinan [p.47]. O que a seção **não** admite: não declara o denominador das
@@ -734,8 +734,8 @@ deficiência (intelectual, física, auditiva, visual, múltipla, transtorno ment
 etária e natureza da violência.
 
 **Metodologia declarada pela fonte.** Duas bases: (i) **Sinan/Viva** para as notificações; (ii) **PNS 2013
-(IBGE)** para o **número da população com deficiência "projetado para 2022, a partir das proporções estimadas
-pela PNS 2013"** [p.69]. Lá onde há taxa por 10 mil, o denominador é essa projeção — não é contagem
+(IBGE)** para o **número da população com deficiência "projetado para 2022, a partir das proporções da população
+com deficiência estimadas pela PNS 2013"** [p.69]. Lá onde há taxa por 10 mil, o denominador é essa projeção — não é contagem
 populacional observada. Conceito: **modelo médico** de deficiência; inclui transtorno mental como deficiência
 mental, mas **exceto no cálculo das taxas**, por diferença conceitual entre as bases [p.69]. Diferença de
 declaração: no Sinan a deficiência é declarada por **profissional de saúde**; na PNS, pelo **entrevistado**
