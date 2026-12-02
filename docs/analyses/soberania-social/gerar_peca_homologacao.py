@@ -60,6 +60,32 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s.lower()).strip()
 
 
+def norm_mapa(s: str) -> tuple[str, list[int]]:
+    """Normaliza e devolve, para cada caractere normalizado, sua posição no original.
+
+    Existe porque a peça compara texto normalizado e precisa MOSTRAR texto bruto: sem o
+    mapa, o trecho exibido sai em minúsculas e sem acento, que não é o que a fonte diz.
+    """
+    saida, mapa = [], []
+    for i, c in enumerate(s):
+        d = unicodedata.normalize("NFKD", c)
+        d = "".join(x for x in d if not unicodedata.combining(x))
+        d = EQUIV.get(d, d).lower()
+        for x in d:
+            if x.isspace():
+                if not saida or saida[-1] == " ":
+                    continue
+                saida.append(" ")
+                mapa.append(i)
+            else:
+                saida.append(x)
+                mapa.append(i)
+    while saida and saida[-1] == " ":
+        saida.pop()
+        mapa.pop()
+    return "".join(saida), mapa
+
+
 def norm_frouxo(s: str) -> str:
     """Sem pontuação nenhuma — só para CLASSIFICAR uma divergência, nunca para dar PASS."""
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", norm(s))).strip()
@@ -89,11 +115,22 @@ def indexar(extrato: Path) -> dict[str, dict[int, str]]:
                 paginas.setdefault(b["pagina"], []).append(b["texto"])
             if b.get("linha"):
                 linhas.setdefault(b["linha"], []).append(b["texto"])
-    janelas = {}
+    janelas, janelas_bruto, limites = {}, {}, {}
     for k in linhas:
         pedacos = [" ".join(linhas[k + d_]) for d_ in (0, 1, 2) if k + d_ in linhas]
-        janelas[k] = norm(" ".join(pedacos))
-    return {"pagina": {k: norm(" ".join(v)) for k, v in paginas.items()}, "linha": janelas}
+        bruto = " ".join(pedacos)
+        janelas[k] = norm(bruto)
+        janelas_bruto[k] = bruto
+        # a janela existe porque a extração reflui a frase por várias linhas. Mas só a
+        # PRIMEIRA linha é a âncora declarada: o que casa a partir da segunda é continuação,
+        # e o pareamento tem de dizer isso em vez de dar PASS na linha declarada.
+        limites[k] = len(norm(" ".join(linhas[k])) if k in linhas else "")
+    pag_norm = {k: norm(" ".join(v)) for k, v in paginas.items()}
+    pag_bruto = {k: " ".join(v) for k, v in paginas.items()}
+    # o bruto é o que a peça MOSTRA; o normalizado é o que ela COMPARA
+    return {"pagina": pag_norm, "linha": janelas,
+            "pagina_bruto": pag_bruto, "linha_bruto": janelas_bruto,
+            "linha_limite": limites}
 
 
 @dataclass
@@ -256,6 +293,9 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
             motivos[ci] = f"duas âncoras igualmente estruturais ({candidatos[0][1]}, {candidatos[1][1]})"
             continue
         d, ai, como = candidatos[0]
+        if len(candidatos) > 1:
+            como += (f" — havia {len(candidatos)} âncoras nesta frase; escolhida a mais próxima "
+                     f"({candidatos[1][0] - d} caracteres mais distante a outra)")
         if ai in usados_a:
             motivos[ci] = f"âncora {ai} já pertence a outra citação na mesma frase"
             continue
@@ -357,19 +397,26 @@ def _fragmentos(literal: str) -> list[str]:
     return [norm(p) for p in re.split(r"…|\.\.\.|\[\.\.\.\]|\[…\]", literal) if len(norm(p)) >= 4]
 
 
-def _janela(corpo: str, trecho: str, folga: int = 180) -> str:
-    """Pedaço da fonte em volta do que foi comparado — para o leitor ver o contexto.
+def _janela(corpo: str, trecho: str, bruto: str = "", folga: int = 180) -> str:
+    """Pedaço da FONTE em volta do que foi comparado, no texto original.
 
-    Sem isso a peça mostra a citação da ficha e pede confiança; com isso, mostra as duas
-    e o leitor confere por conta própria.
+    `corpo` está normalizado (é contra ele que se compara); `bruto` é o texto da extração
+    como está. Mostrar o normalizado seria exibir minúsculas sem acento e chamar aquilo de
+    transcrição. O mapa devolve a posição real no bruto.
     """
     if not trecho:
         return ""
-    i = corpo.find(trecho)
-    if i < 0:
+    if not bruto:
         return trecho[:400]
-    de, ate = max(0, i - folga), min(len(corpo), i + len(trecho) + folga)
-    return ("…" if de > 0 else "") + corpo[de:ate].strip() + ("…" if ate < len(corpo) else "")
+    norm_bruto, mapa = norm_mapa(bruto)
+    i = norm_bruto.find(trecho)
+    if i < 0:
+        return bruto[:400]
+    ini_bruto = mapa[i]
+    fim_norm = min(len(norm_bruto) - 1, i + len(trecho) - 1)
+    fim_bruto = mapa[fim_norm] + 1
+    de, ate = max(0, ini_bruto - folga), min(len(bruto), fim_bruto + folga)
+    return ("…" if de > 0 else "") + bruto[de:ate].strip() + ("…" if ate < len(bruto) else "")
 
 
 def _em_ordem(frags, corpo):
@@ -385,32 +432,50 @@ def _em_ordem(frags, corpo):
     return True, corpo[ini:fim] if ini >= 0 else ""
 
 
-def _corpo(u: Unidade, mapa):
-    """Faixa resolve a faixa INTEIRA, não só as pontas."""
+def _corpo(u: Unidade, mapa, mapa_bruto=None):
+    """Faixa resolve a faixa INTEIRA, não só as pontas. Devolve (normalizado, bruto, faixa).
+
+    `mapa` é o dicionário de UMA forma de âncora (página ou linha); o texto bruto vem de
+    `mapa_bruto`, do mesmo tipo. Passar o índice inteiro aqui devolvia corpo vazio.
+    """
     if u.pagina is None:
-        return "", ""
+        return "", "", ""
+    bruto = mapa_bruto or {}
     if u.fim is None or u.fim == u.pagina:
-        return mapa.get(u.pagina, ""), ""
+        return mapa.get(u.pagina, ""), bruto.get(u.pagina, ""), ""
     passo = 1 if u.fim > u.pagina else -1
     alvos = list(range(u.pagina, u.fim + passo, passo))
-    return " ".join(mapa.get(a, "") for a in alvos), f"{u.pagina}–{u.fim}"
+    return (" ".join(mapa.get(a, "") for a in alvos),
+            " ".join(bruto.get(a, "") for a in alvos), f"{u.pagina}–{u.fim}")
 
 
 def verificar(u: Unidade, idx) -> None:
     mapa = idx[u.tipo_ancora]
+    mapa_bruto = idx.get(u.tipo_ancora + "_bruto", {})
     frags = _fragmentos(u.literal)
     if not frags:
         u.decisao, u.motivo = FAIL, "citação sem fragmento legível"
         return
     u.parcial = len(frags) > 1
-    corpo, faixa = _corpo(u, mapa)
+    corpo, corpo_bruto, faixa = _corpo(u, mapa, mapa_bruto)
     if not corpo:
         u.decisao, u.motivo = FAIL, f"âncora {u.ancora} não existe na extração"
         return
 
     ok, trecho = _em_ordem(frags, corpo)
+    # extrato por linha: a janela tem 3 linhas, mas a âncora declara uma. Citação que só
+    # existe da segunda linha em diante NÃO é literal da âncora declarada.
+    if ok and u.tipo_ancora == "linha":
+        limite = (idx.get("linha_limite") or {}).get(u.pagina)
+        ini_na_janela = corpo.find(frags[0]) if frags else -1
+        if limite is not None and ini_na_janela > limite:
+            u.decisao = REV
+            u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
+            u.motivo = (f"a citação começa depois de {u.ancora} — ela atravessa a quebra de "
+                        "linha da extração; a âncora declarada é a primeira linha do trecho")
+            return
     if ok and not u.parcial:
-        u.fonte_trecho = _janela(corpo, trecho)
+        u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
         u.decisao = PASS
         u.motivo = "texto contíguo, idêntico após normalização de acento e pontuação"
         if faixa:
@@ -419,13 +484,13 @@ def verificar(u: Unidade, idx) -> None:
     if ok and u.parcial:
         u.decisao = REV
         u.omitido = trecho[:600]
-        u.fonte_trecho = _janela(corpo, frags[0])
+        u.fonte_trecho = _janela(corpo, frags[0], corpo_bruto)
         u.motivo = ("citação parcial: os fragmentos estão presentes e na ordem, mas a elipse "
                     "suprime trecho — negação, condição ou resultado podem estar no omitido")
         return
 
     if ok:
-        u.fonte_trecho = _janela(corpo, trecho)
+        u.fonte_trecho = _janela(corpo, trecho, corpo_bruto)
     faltando = [p for p in frags if p not in corpo]
     if not faltando:
         u.decisao = REV
@@ -661,6 +726,9 @@ details .txt pre{font:12px/1.45 ui-monospace,monospace;background:#242424;color:
 footer{padding:26px;background:#f2ede2;border-top:3px solid var(--ink);font-size:13.5px;color:#3a3a3a}
 footer .in{max-width:1080px;margin:0 auto}
 @media(max-width:760px){
+ /* no celular o menu não fica preso: em duas linhas ele come metade da tela e cobre
+    justamente a unidade que o leitor está conferindo */
+ nav{position:static}
  h1{font-size:24px}main,header,nav,footer{padding-left:16px;padding-right:16px}
  .kv{grid-template-columns:1fr}.kv dt{margin-top:9px;font-size:12px}
  th,td{max-width:200px}
@@ -941,8 +1009,9 @@ def construir(obras, achados_curadoria, divergencias=None, manifesto_conferido=0
                 A(f'<dt>fonte entre os fragmentos</dt><dd>{escape(u.omitido[:400])}</dd>')
             A(f'<dt>verificação</dt><dd>{escape(u.motivo)}</dd>')
             if u.pareamento:
-                A(f'<dt>como foi pareada</dt><dd>{escape(u.pareamento)} — ligação estrutural, '
-                  'não proximidade</dd>')
+                A(f'<dt>como foi pareada</dt><dd>{escape(u.pareamento)} — a ligação é por '
+                  'estrutura (mesma frase, ou âncora que abre o trecho seguinte); a distância '
+                  'só aparece quando havia mais de uma candidata, e aí está declarada</dd>')
             A(f'<dt>distância citação↔âncora</dt><dd>{u.distancia} caracteres (diagnóstico, não critério)</dd>')
             A("</dl></div></div>")
         A('<details><summary>Texto integral da ficha</summary><div class="txt">')

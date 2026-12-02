@@ -177,6 +177,21 @@ us, _inv = g.analisar_obra(o)
 (OK if us and us[0].decisao == g.PASS and len(us[0].fonte_trecho) > len(us[0].literal)
  else FALHA).append(f"trecho da fonte vem junto: {[(u.decisao, len(u.fonte_trecho)) for u in us]}")
 
+# 17 — a janela de 3 linhas não pode dar PASS fora da linha declarada
+# achado v4 do Teco: indexar guarda linhas 10–12 sob a chave 10, e a busca na janela
+# aceitava como correspondência o que só existe em l.11
+d = Path(tempfile.mkdtemp())
+(d / "e.json").write_text(json.dumps({"ancoragem": "linha", "conteudo": [
+    {"linha": 10, "pagina": 1, "texto": "linha dez sem a frase procurada aqui."},
+    {"linha": 11, "pagina": 1, "texto": "frase totalmente diferente sem correspondencia nenhuma."},
+]}), encoding="utf-8")
+(d / "f.md").write_text("«frase totalmente diferente sem correspondencia» (l.10)", encoding="utf-8")
+o = g.Obra(sigla="T", titulo="T", autor="A", ano="2000", ficha=d / "f.md",
+           extrato=d / "e.json", natureza="x", estado_git="y")
+us, _inv = g.analisar_obra(o)
+(OK if us and us[0].decisao == g.REV else FALHA).append(
+    f"janela não dá PASS fora da linha declarada: {[(u.decisao, u.motivo[:40]) for u in us]}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)
