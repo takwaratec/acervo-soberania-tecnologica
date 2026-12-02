@@ -118,7 +118,14 @@ def indexar(extrato: Path) -> dict[str, dict[int, str]]:
                 linhas.setdefault(b["linha"], []).append(b["texto"])
     janelas, janelas_bruto, limites = {}, {}, {}
     for k in linhas:
-        pedacos = [" ".join(linhas[k + d_]) for d_ in (0, 1, 2) if k + d_ in linhas]
+        # SÓ linhas CONSECUTIVAS a partir de k: se l.11 não existe, a janela para em l.10.
+        # Antes ela colava l.10 em l.12, e uma citação podia casar através da lacuna —
+        # contiguidade fabricada por ausência.
+        pedacos = []
+        for d_ in (0, 1, 2):
+            if k + d_ not in linhas:
+                break
+            pedacos.append(" ".join(linhas[k + d_]))
         bruto = " ".join(pedacos)
         janelas[k] = norm(bruto)
         janelas_bruto[k] = bruto
@@ -296,6 +303,15 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
         """True se não há fim de frase nem quebra de bloco em [a, b)."""
         return not any(a <= f < b for f in fins) and not any(a <= q < b for q in quebras)
 
+    def outra_citacao(a: int, b: int, ci: int) -> bool:
+        """True se OUTRA citação cai entre a citação `ci` e a âncora.
+
+        Sem isso, a âncora da segunda citação da frase podia ser lida como âncora da primeira
+        — mesma frase, mas a referência é da outra afirmação.
+        """
+        return any(cj != ci and c2_ini < b and c2_fim > a
+                   for cj, (c2_ini, c2_fim, _l) in enumerate(citacoes))
+
     usados_c: dict[int, int] = {}
     usados_a: set[int] = set()
 
@@ -305,10 +321,10 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
         for ai, a in enumerate(ancoras):
             a_ini, a_fim = a[0], a[1]
             if a_fim <= c_ini:
-                if frase_entre(a_fim, c_ini):
-                    candidatos.append((ci_fim_dist := c_ini - a_fim, ai, "mesma frase, âncora antes da citação"))
+                if frase_entre(a_fim, c_ini) and not outra_citacao(a_fim, c_ini, ci):
+                    candidatos.append((c_ini - a_fim, ai, "mesma frase, âncora antes da citação"))
             elif c_fim <= a_ini:
-                if frase_entre(c_fim, a_ini):
+                if frase_entre(c_fim, a_ini) and not outra_citacao(c_fim, a_ini, ci):
                     candidatos.append((a_ini - c_fim, ai, "mesma frase, âncora depois da citação"))
             else:
                 candidatos.append((0, ai, "mesma frase, âncora dentro da citação"))

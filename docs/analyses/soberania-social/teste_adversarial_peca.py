@@ -258,6 +258,36 @@ so("ponto + minúscula separa frase",
    "«O conselho aprovou a medida após análise detalhada». a afirmação seguinte é outra coisa (p.10)",
    g.SEM_PAR)
 
+# 26 — lacuna de linha não pode fabricar contiguidade
+# achado v10: a janela colava l.10 em l.12 quando l.11 faltava, e a citação atravessava o vazio
+d4 = Path(tempfile.mkdtemp())
+(d4 / "e4.json").write_text(json.dumps({"ancoragem": "linha", "conteudo": [
+    {"linha": 10, "pagina": 1, "texto": "A comissão aprovou"},
+    {"linha": 12, "pagina": 1, "texto": "a medida após análise detalhada e publicou o ato."},
+]}), encoding="utf-8")
+(d4 / "f4.md").write_text("«A comissão aprovou a medida após análise detalhada» (l.10)", encoding="utf-8")
+o4 = g.Obra(sigla="F4", titulo="F4", autor="A", ano="2000", ficha=d4 / "f4.md",
+            extrato=d4 / "e4.json", natureza="x", estado_git="y")
+us4, _i4 = g.analisar_obra(o4)
+(OK if us4 and us4[0].decisao != g.PASS else FALHA).append(
+    f"lacuna de linha não dá PASS: {[(u.decisao, u.motivo[:40]) for u in us4]}")
+
+# 27 — a âncora da segunda citação não pode ser atribuída à primeira
+# achado v10: regra 1 aceitava qualquer âncora da mesma frase, inclusive a da citação vizinha
+d5 = Path(tempfile.mkdtemp())
+(d5 / "e5.json").write_text(json.dumps({"ancoragem": "linha", "conteudo": [
+    {"linha": 10, "pagina": 1,
+     "texto": "Primeiro fato registrado no documento. Segundo fato distinto no mesmo paragrafo."}
+]}), encoding="utf-8")
+(d5 / "f5.md").write_text("«Primeiro fato registrado no documento». "
+                          "«Segundo fato distinto no mesmo paragrafo» (l.10)", encoding="utf-8")
+o5 = g.Obra(sigla="F5", titulo="F5", autor="A", ano="2000", ficha=d5 / "f5.md",
+            extrato=d5 / "e5.json", natureza="x", estado_git="y")
+us5, _i5 = g.analisar_obra(o5)
+_por_lit = {u.literal.strip().split()[0]: u.decisao for u in us5}
+(OK if _por_lit.get("Segundo") == g.PASS and _por_lit.get("Primeiro") != g.PASS else FALHA).append(
+    f"âncora da segunda citação não serve à primeira: {_por_lit}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)
