@@ -1,0 +1,106 @@
+{
+ "schema": "ACERVO_PONTEIRO_HERANCA/1",
+ "gaveta": "cupulas-geodesicas",
+ "frente": "CUPULAS-GEODESICAS",
+ "gerado_em": "2026-11-30",
+ "medido_em": "2026-11-29",
+ "pacote_herdado": {
+  "id": "DOM-HAB-R1",
+  "modalidade": "POR_REFERENCIA_NAO_POR_COPIA",
+  "origem_repo": "takwaratec/acervo-soberania-tecnologica",
+  "origem_path": "_privado/fontes-documentais/DOM-HAB-R1",
+  "origem_ref": "nao_versionado",
+  "motivo_nao_versionado": "_privado/ e ignorada pelo repositorio: o pacote nao acompanha worktree nem clone. Todo numero deste ponteiro e verificavel APENAS na base local",
+  "medido": {
+   "arquivos": 917,
+   "arquivos_sem_ds_store": 916,
+   "bytes": 329972713,
+   "mib": 314.7,
+   "mb_decimal": 330.0,
+   "nota": "o '317 MB' que circula no registro e du arredondado; 329.972.713 B e a soma logica"
+  },
+  "fontes_no_catalogo_mestre": 29,
+  "blocos": {
+   "A_HISTORIA_PATENTES": 3,
+   "B_ENGENHARIA_ESTRUTURAL": 1,
+   "B_TERMICA": 1,
+   "B_ENERGIA_GEODESICA": 1,
+   "B_THIN_SHELL": 1,
+   "C_EVENTOS_EXTREMOS": 4,
+   "D_MATERIAIS_EPS": 1,
+   "D_MATERIAIS_JAPAO": 1,
+   "D_MATERIAIS_EPS_30Y": 1,
+   "D_MATERIAIS_FOGO": 1,
+   "D_MATERIAIS_PU_VEGETAL": 1,
+   "E_REGULACAO": 6,
+   "F_MIDIA": 7
+  },
+  "originais": {
+   "arquivos": 17,
+   "pdf_reais": 10,
+   "headers_sidecar": 5,
+   "placeholders": 2
+  },
+  "transparencia": "ARQUIVO DO PACOTE NAO SUBSTITUIDO: substituicao dos 2 placeholders e decisao do soberano, condicionada a custodia (cumprida em 2026-11-30) e ao OAuth do gdrive"
+ },
+ "recuperados": {
+  "custodia": {
+   "remoto": "gdrive-pessoal-rw",
+   "raiz_canonica": "TakwaraTec_Acervo/00_CUSTODIA_R4",
+   "pasta": "dom-hab-r1-recuperados-20261130",
+   "caminho_completo": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/dom-hab-r1-recuperados-20261130",
+   "classe": "S1",
+   "cifrado": false,
+   "motivo_sem_cifra": "corpus publicado, sem dado pessoal; cifrar S1 e opcional e custa a reabertura do auditor",
+   "verificada_em": "2026-11-30",
+   "prova": "hash do provedor (rclone hashsum SHA256) + reabertura (download de 1 arquivo e recalculo local)",
+   "fato_que_justifica_a_custodia": "O cache de sessao ~/.hermes/cache/scratch/vf/ existia em 2026-11-29 com as duas copias boas e DESAPARECEU em 2026-11-30 (poda de 24h de ociosidade). Medido: o diretorio nao existe mais, zero arquivos. Nenhum byte se perdeu porque _recuperados_20261130/ ja tinha as copias identicas; a custodia no Drive foi feita a partir dali, nao do cache.",
+   "cache_de_sessao": {
+    "caminho": "~/.hermes/cache/scratch/vf/",
+    "estado_em": "2026-11-30",
+    "existe": false
+   }
+  },
+  "itens": [
+   {
+    "arquivo": "P01-01_ICC_500_2020_Highlights_FEMA.pdf",
+    "bytes": 1444871,
+    "sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
+    "drive_id": "1wOsWR5v5nE-ecf_e1sFoP0h",
+    "placeholder_no_pacote": {
+     "bytes": 481,
+     "sha256": "0a258d47708f8b67be26789e"
+    },
+    "substituido_no_pacote": false,
+    "paginas": 19
+   },
+   {
+    "arquivo": "P02-02_Burleigh_County_Zoning_Ordinance_2016.pdf",
+    "bytes": 853089,
+    "sha256": "edb1d222c624e65bd2dda95f57de2b83b9a6cb329dc1880df928d5cd2a9ed4fa",
+    "drive_id": "1pG1uLbe6pAQtkQdRghiS2-1",
+    "placeholder_no_pacote": {
+     "bytes": 95,
+     "sha256": "f2ac36221e77b475f855dbff"
+    },
+    "substituido_no_pacote": false,
+    "paginas": 216
+   }
+  ],
+  "manifesto_no_drive": {
+   "arquivo": "MANIFESTO_SHA256.txt",
+   "bytes": 221,
+   "drive_id": "1ZL-hHB-cLZd08WULFhpTdg2",
+   "sha256": "9ed0e596d96dbd2f01ae46af3b4dc5323eb52c8eec6a35476a881401c37c5abc"
+  },
+  "manifesto_local": {
+   "caminho": "_privado/fontes-documentais/DOM-HAB-R1/_recuperados_20261130/MANIFESTO_RECUPERADOS.json",
+   "bytes": 1093,
+   "sha256": "87519afd11281bff4d9abd1a"
+  }
+ },
+ "nao_medido_por_terceiro": [
+  "todos os numeros de pacote_herdado: dependem de _privado/, que nao acompanha clone",
+  "os placeholder_no_pacote: idem"
+ ]
+}

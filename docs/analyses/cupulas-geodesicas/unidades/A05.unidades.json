@@ -1,0 +1,285 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A05_Gonzalez_Aviles_2024_Energy_Benefits_Geodesic_Domes",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163",
+  "texto_extraido_sha256": "79cba51884416e24510db85b0aa0fc6973b22323a46a115415cdb6ace6adbb73",
+  "extracao": "fitz 1.27.2.3, pagina a pagina, 2026-11-30",
+  "paginas": 27
+ },
+ "unidades": [
+  {
+   "id": "A05-U01",
+   "pagina": 5,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "1.3 Caracteristicas geometricas e energeticas",
+   "texto_fonte": "The dome is the geometric shape that encloses the greatest amount of volume with the least amount of surface area. This results in important savings (greater than any other structure with a different shape) in the building materials used to enclose a usable work area.",
+   "papel_semantico": "AFIRMACAO_GEOMETRICA_GERAL",
+   "sujeito": "o domo",
+   "verbo": "e / resulta",
+   "modalidade": "ASSERTIVO_DOS_AUTORES_COM_ATRIBUICAO",
+   "valor_tipado": {
+    "variavel": "razao superficie/volume",
+    "valores": "maxima razao volume/superficie",
+    "unidade": "geometrica",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "E VERDADE GEOMETRICA (esfera maximiza volume/superficie), nao achado do estudo. A ficha nao pode apresentar isso como resultado medido - e premissa."
+  },
+  {
+   "id": "A05-U02",
+   "pagina": 10,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "2.2 Geracao do modelo",
+   "texto_fonte": "Figure 9. Code for frequency IV geodesic dome generation. Source: own elaboration using Dynamo. Autodesk REVIT, like its counterparts from other commercial companies, allows for the creation, visualisation and documentation of parametric virtual models",
+   "papel_semantico": "PARAMETRO_DO_MODELO",
+   "sujeito": "modelo",
+   "verbo": "(gerado por codigo)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "frequencia da cupula",
+    "valores": [
+     4
+    ],
+    "unidade": "frequencia (IV)",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A legenda da Figura 9 e a fonte do dado de frequencia: 'frequency IV'. O texto seguinte e sobre o REVIT, incluido aqui por estar no mesmo bloco."
+  },
+  {
+   "id": "A05-U03",
+   "pagina": 17,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "3 Resultados - comparacao caso 1 vs caso 2",
+   "texto_fonte": "The values obtained from both analyses have a dispersion of less than 3%, which indicates that the behaviour of both architectures is similar at coping with the cooling of the area.",
+   "papel_semantico": "RESULTADO_DE_SEMELHANCA",
+   "sujeito": "as duas arquiteturas (bloco de referencia e domo)",
+   "verbo": "tem dispersao / indica",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "dispersao entre casos",
+    "valores": [
+     3
+    ],
+    "unidade": "por cento",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "dispersao"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ACHADO QUE CONTRADIZ A NARRATIVA: na refrigeração, os dois casos sao SEMELHANTES (dispersao < 3%). O domo NAO ganha no resfriamento. Quem citar este artigo como 'o domo economiza energia' tem que dizer em qual demanda - porque aqui ele nao economiza."
+  },
+  {
+   "id": "A05-U04",
+   "pagina": 21,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "3 Resultados - caso 3 vs caso 2",
+   "texto_fonte": "The 5 m radius dome has 29% less joint length than the sum of the 3 m and 4 m domes in case 3. In linear metres, we are talking about 716 m in case 2 versus 1.001 m (429 + 572) in case 3.",
+   "papel_semantico": "RESULTADO_COM_VALOR_TIPADO",
+   "sujeito": "comprimento de juntas",
+   "verbo": "tem 29% menos",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "comprimento total de juntas",
+    "valores": [
+     716,
+     1001,
+     429,
+     572,
+     29
+    ],
+    "unidade": "metros; por cento",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null
+  },
+  {
+   "id": "A05-U05",
+   "pagina": 21,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "3 Resultados - volumes",
+   "texto_fonte": "In case study 3, the reduction in the occupied volume is indeed significant, with a total occupied volume of 176.6 m3. In case study 2 (a single geodesic dome), this volume is 225 m3, and in the reference block it is 270 m3. With the same occupiable surface as the reference block, cases 2 and 3 reduce the interior volume by 83% and 65%.",
+   "papel_semantico": "RESULTADO_COM_VALOR_TIPADO",
+   "sujeito": "volume ocupado",
+   "verbo": "e reduzido",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "volume ocupado por caso",
+    "valores": [
+     176.6,
+     225,
+     270,
+     65,
+     83
+    ],
+    "unidade": "m3; por cento",
+    "denominador": "mesma superficie util do bloco de referencia",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O DENOMINADOR ESTA DECLARADO NA FONTE: mesma superficie util do bloco de referencia. Sem isso, '83% menos volume' nao significa nada. E a base para o 35% que vem a seguir."
+  },
+  {
+   "id": "A05-U06",
+   "pagina": 21,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "3 Resultados - consumos por caso",
+   "texto_fonte": "Case 3 requires 24% less energy for lighting than case 2: 20,775 Wh/m² versus 27,060 Wh/m². Case 3 requires 52% less energy consumption for cooling than case 2: 5215 Wh/m² vs. 10,025 Wh/m².",
+   "papel_semantico": "RESULTADO_COMPARATIVO",
+   "sujeito": "caso 3 (dois domos) vs caso 2 (um domo)",
+   "verbo": "requer menos",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "iluminacao; refrigeracao",
+    "valores": [
+     20775,
+     27060,
+     5215,
+     10025,
+     24,
+     52
+    ],
+    "unidade": "Wh/m2; por cento",
+    "denominador": "area",
+    "periodo": "anual",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "CRITICO: os 52% e 24% sao ENTRE DOIS DOMOS (caso 3 vs caso 2), NAO entre domo e bloco de referencia. Comparar domo com bloco tradicional usando estes numeros e erro de leitura - e foi assim que o artigo do corpus herdado tratou."
+  },
+  {
+   "id": "A05-U07",
+   "pagina": 22,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.1 conclusao do caso 3",
+   "texto_fonte": "Geodesic domes with differentiated uses allows for a savings of 35% in volume for the same occupied surface area.",
+   "papel_semantico": "CONCLUSAO_COM_VALOR_TIPADO",
+   "sujeito": "dois domos com usos diferenciados",
+   "verbo": "permite economia",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "economia de volume",
+    "valores": [
+     35
+    ],
+    "unidade": "por cento",
+    "denominador": "mesma superficie ocupada",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O 35% e de VOLUME, nao de energia. E o handoff do pacote registra que esse cuidado ja foi tomado na versao anterior do artigo - preservado."
+  },
+  {
+   "id": "A05-U08",
+   "pagina": 22,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.3 Ganhos solares",
+   "texto_fonte": "The solar gains for the month of January for reference block 1 (33.26 KWh) are almost five times lower than those for case study 2 (135.27 KWh).",
+   "papel_semantico": "RESULTADO_COMPARATIVO",
+   "sujeito": "ganhos solares de janeiro",
+   "verbo": "sao quase cinco vezes menores",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "ganho solar em janeiro",
+    "valores": [
+     33.26,
+     135.27
+    ],
+    "unidade": "kWh",
+    "denominador": null,
+    "periodo": "janeiro (mes unico)",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "GANHO SOLAR NAO E CONSUMO. 135 kWh de ganho em janeiro pode ser VANTAGEM no inverno (reduz aquecimento) e DESVANTAGEM no verao. A fonte diz isso; a ficha que citar o numero tem que citar o sinal."
+  },
+  {
+   "id": "A05-U09",
+   "pagina": 22,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.2 Temperaturas",
+   "texto_fonte": "The maximum temperature for the extended comfort zone during summer is 29 °C, with humidity levels ranging from 20% to 80%. With mass cooling, the temperature can reach up to 31 °C, provided that the humidity remains between 5% and 80%. However, it should be noted that neither of these premises have been conclusively established.",
+   "papel_semantico": "PREMISSA_DO_MODELO",
+   "sujeito": "os autores",
+   "verbo": "deve ser notado",
+   "modalidade": "RESSALVA_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "limite da zona de conforto estendida",
+    "valores": [
+     29,
+     31
+    ],
+    "unidade": "graus Celsius",
+    "denominador": null,
+    "periodo": "verao",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "OS AUTORES DIZEM QUE AS PREMISSAS NAO ESTAO CONCLUSIVAMENTE ESTABELECIDAS. E a ressalva deles sobre o proprio modelo - a ficha que omitir isso esta afirmando mais que a fonte."
+  }
+ ],
+ "resumo": {
+  "total": 9,
+  "por_decisao": {
+   "PASS": 9,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "A05-U03: no RESFRIAMENTO os dois casos sao semelhantes (dispersao <3%) - o domo NAO ganha aí",
+   "A05-U06: os 52% e 24% sao caso 3 vs caso 2 (dois domos contra um domo), NAO domo contra bloco - erro de leitura que o corpus herdado cometeu",
+   "A05-U07: o 35% e de VOLUME, nao de energia",
+   "A05-U08: ganho solar nao e consumo - 135 kWh em janeiro pode ser vantagem ou desvantagem conforme a estacao",
+   "A05-U09: os proprios autores dizem que as premissas NAO estao conclusivamente estabelecidas",
+   "A05-U02: frequencia IV declarada - comparavel com A01-U06"
+  ]
+ }
+}

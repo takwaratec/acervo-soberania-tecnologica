@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "02d0fe1ad79d27b363a7e32b56a2bfad8eae155b",
- "sincronizado_em": "2026-11-29",
+ "origem_commit": "b2de5e68afc52fa9edd73bf20eda496a8ea15168",
+ "sincronizado_em": "2026-12-02",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -35,8 +35,8 @@
    "bytes": 3299
   },
   "CUPULAS-GEODESICAS.json": {
-   "sha256": "37177daa0deb37672fa21b60d9896088b775ecb9a0afc7b2684b2d8c826e7ecc",
-   "bytes": 4475
+   "sha256": "898558afa6d10132c9de599d51adde9f74294d7958c9999fcc4bd343cd8bd5a7",
+   "bytes": 7652
   },
   "EDITORIAL.json": {
    "sha256": "7973dda262b0b953cbb3dd795c803c7970f8c0f4200105e298d20a8e257b9527",
@@ -62,6 +62,10 @@
    "sha256": "6f0a1774bbbf0e1bb84802acbd44cd82cccb077e4e63077aab1361b4f9c59bb2",
    "bytes": 3044
   },
+  "SANEAMENTO.json": {
+   "sha256": "a1ad13312a6aa6eadd0ed0ae88463c4c8129c514e828a9575b939aec5e2fb972",
+   "bytes": 3269
+  },
   "SOBERANIA-SOCIAL.json": {
    "sha256": "ebe51a75db19d00678bc8863ccbf2958b3cd4f0ec3fe586cd55621bd12ce6bbf",
    "bytes": 2739
@@ -71,5 +75,5 @@
    "bytes": 764
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado"
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano)"
 }

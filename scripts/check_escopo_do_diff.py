@@ -17,6 +17,7 @@ import glob
 import hashlib
 import json
 import os
+import os
 import subprocess
 import sys
 
@@ -113,6 +114,41 @@ def escopo_do_registro(registro_dir, frente):
 NAO_DISPUTAM_ESCOPO = {"CANCELADA", "ABSORVIDA", "ENCERRADA", "ABSORVIDA_INSTRUMENTO"}
 
 
+def ato_de_eliminacao(caminho_json, path):
+    """Devolve o ato registrado para `path`, ou None.
+
+    Ato = o caminho aparece num arquivo de eliminações com sha256 do conteúdo eliminado e commit de
+    autorização. Arquivo de ato declarado mas ausente NÃO é ato — é ausência de recibo, e não medir
+    não é aprovar.
+    """
+    if not caminho_json:
+        return None
+    try:
+        with open(caminho_json, encoding="utf-8") as fh:
+            reg = json.load(fh)
+    except FileNotFoundError:
+        raise MedicaoFalhou(
+            f"arquivo de eliminações '{caminho_json}' não existe: sem registro de ato, toda deleção "
+            f"é recusada (A9.3).")
+    except Exception as e:
+        raise MedicaoFalhou(f"arquivo de eliminações ilegível: {e}")
+    itens = reg.get("eliminacoes") if isinstance(reg, dict) else reg
+    for it in itens or []:
+        if not isinstance(it, dict):
+            continue
+        alvos = it.get("caminho") or it.get("path") or it.get("arquivo") or ""
+        alvos = [alvos] if isinstance(alvos, str) else list(alvos)
+        alvos = [x.strip() for x in alvos if isinstance(x, str) and x.strip()]
+        # `slug` (nome do arquivo sem diretório) também vale: o ato da BAMBU-SCIENCE registra o slug,
+        # e exigir o caminho completo obrigaria a reescrever um ato já autorizado pelo soberano.
+        slug = it.get("slug")
+        if path in alvos or (slug and (os.path.basename(path) == slug or
+                                       os.path.basename(path).startswith(slug + ".md"))):
+            return {"commit": it.get("commit") or it.get("autorizacao_commit") or it.get("autorizacao"),
+                    "sha256": it.get("sha256"), "motivo": it.get("motivo")}
+    return None
+
+
 def contem(outro, proprio):
     """`proprio` contém `outro`? (A9.2 — escopo de uma frente não pode englobar o de outra.)"""
     return outro == proprio or outro.startswith(proprio + "/")
@@ -126,6 +162,8 @@ def main(argv=None):
                     help="caminho ou prefixo permitido (repetível)")
     ap.add_argument("--frente", help="nome da frente no registro vivo; a gaveta vem do write_scope dela")
     ap.add_argument("--registro", help="diretório com frentes_abertas/<FRENTE>.json (ref r4-claims)")
+    ap.add_argument("--eliminacoes",
+                    help="JSON com os atos de eliminação autorizados (A9.3): deleção sem ato é FAIL")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
 
@@ -178,7 +216,7 @@ def main(argv=None):
     except MedicaoFalhou as e:
         print(f"NAO_MEDIDO o instrumento não conseguiu ler o diff: {e}")
         return 2
-    fora, deles, total = [], [], 0
+    fora, deles, total, apagados = [], [], 0, []
     for it in itens:
         for p in it["paths"]:
             total += 1
@@ -187,14 +225,28 @@ def main(argv=None):
             if not dentro(p, a.permitir):
                 fora.append({"status": it["status"], "path": p})
 
+    # A9.3 — deleção não é aviso. Arquivo apagado só passa com ATO REGISTRADO: o caminho precisa
+    # constar de um arquivo de eliminações, com sha256 e commit de autorização. Sem ato, FAIL.
+    # A distinção importa: a casa exige recibo para remover, e recusar TODA remoção paralisaria a
+    # limpeza legítima (23 índices de hash trocados por SELOS, ficha eliminada por não tratar do tema).
+    try:
+        for d in deles:
+            d["ato"] = ato_de_eliminacao(a.eliminacoes, d["path"])
+            if not d["ato"]:
+                apagados.append(d)
+    except MedicaoFalhou as e:
+        print(f"NAO_MEDIDO {e}")
+        return 2
+
     resultado = {
         "base": a.base, "base_sha": base_sha[:12], "ref": a.ref, "permitido": a.permitir,
         "frente": a.frente, "colisoes_de_escopo": colisoes,
         "total_no_diff": total, "fora_do_escopo": len(fora),
         "dentro_do_escopo": total - len(fora),
         "delecoes": deles,
+        "delecoes_sem_ato": apagados,
         "fora": fora,
-        "veredito": "PASS" if not fora and not colisoes else "FAIL",
+        "veredito": "PASS" if not fora and not colisoes and not apagados else "FAIL",
     }
     if a.json:
         print(json.dumps(resultado, ensure_ascii=False, indent=2))
@@ -204,7 +256,11 @@ def main(argv=None):
               "PR medida contra uma main antiga acusa deleção de trabalho que já entrou.")
         print(f"TOTAL_NO_DIFF={total} DENTRO={resultado['dentro_do_escopo']} FORA={len(fora)}")
         for d in deles:
-            print(f"  DELECAO {d['path']} — branch atrasada apaga trabalho alheio? confirme")
+            if d.get("ato"):
+                print(f"  DELECAO {d['path']} — COM ATO registrado "
+                      f"({str(d['ato'].get('commit') or d['ato'].get('motivo') or 'ato')[:40]})")
+            else:
+                print(f"  DELECAO {d['path']} — SEM ATO: recusa (A9.3)")
         for f in fora:
             print(f"  FORA {f['status']} {f['path']}")
         print(f"VEREDITO={resultado['veredito']}")
