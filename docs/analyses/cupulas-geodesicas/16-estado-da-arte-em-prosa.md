@@ -3,7 +3,7 @@ tipo_documental: estado-da-arte
 titulo: "Cúpulas geodésicas: o que treze obras medem, e o que ainda não medem"
 gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
-versao: 4
+versao: 5
 data_revisao: 2026-12-02
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
@@ -177,8 +177,13 @@ Esta seção tem estatuto diferente das anteriores, e a diferença precisa ser d
 - o cabo de aço corre **por dentro** do colmo, pré-tensionado, e não por fora, de modo que o metal não fica exposto à chuva nem ao atrito da peça vizinha;
 - a preparação do colmo usa **quatro orifícios por extremidade**, dois a cerca de **5 cm** e dois a cerca de **3 cm** da ponta, com entrada a **45°** em relação à superfície, e é essa angulação que permite o cruzamento interno das pontas;
 - o tensionamento acontece em dois estágios, um interno por prensa-cabo contra arruela externa e um final por abraçadeira formada pelos próprios olhais;
+- a união das duas ponteiras de aço com sapatilha é **amortecida por arruelas de borracha**, e a pilha é explícita: **duas arruelas de aço prendem as sapatilhas, uma arruela de borracha vai por cima e por baixo, e sobre a borracha vai outra arruela de aço que faz a pressão**. A borracha vem de **disco de pneu** `conexao-semiflexivel-arruelas-borracha` (descrição do autor, 2026-12-03);
 - a fixação e a vedação são feitas por **injeção de PU vegetal expansivo de alta densidade**, que preenche o vazio da extremidade e engloba o cabo e a prensa interna;
 - o acabamento externo é laminação de **PU vegetal com fibra de sisal** sobre cerca de **6 cm** da ponta, cobrindo a arruela metálica `a1-4-conexoes-semiflexiveis-geodesicas` (memorial descritivo, seções 2 a 5).
+
+**O que a arruela faz, dito com o verbo certo.** O argumento do autor é que o domo geodésico trabalha por compressão, e a arruela de borracha **amortece o impacto da ponta do bambu contra a conexão sem atrito destrutivo** `roteiro-ensaios-fogo-e-junta` (seção 2.1). A formulação defensável, porém, é mais estreita que "absorve a compressão": elastômero não absorve energia indefinidamente, ele **distribui a tensão de contato** `roteiro-ensaios-fogo-e-junta` (seção 2.3). É distribuição de pressão de contato, e essa distinção não é preciosismo: é a diferença entre uma afirmação que pode ser medida e uma que não pode.
+
+A segunda função da arruela é vedação mecânica. Como ela pressiona a ponteira, a conexão deixa de ser caminho de água no domo: **o corpo da vara é que fica exposto, envelopado em PU, e a conexão não fica exposta** `roteiro-ensaios-pu-vegetal` (seção 2.3).
 
 **Por que a semiflexibilidade, e não a rigidez.** O argumento não é preferência de projeto, é consequência do que esta gaveta mediu. A braçadeira rígida aperta um colmo que incha e retrai, e o aperto de janeiro não é o de julho `lao-2021-conexoes-estruturas-bambu` (p. 3). A ligação rígida também concentra tensão no furo, e o bambu é material fissurável: o furo vira trinca que corre ao longo das fibras, e a lignina que governa esse desvio resiste cerca de **4 MPa**, uma ordem de grandeza abaixo da fibra `rusinque-2009-tenacidade-modo-i-ii` (p. 45, 54, 62). Toda conexão parafusada em colmo paga esse preço. O sistema semiflexível ataca os dois problemas de uma vez, porque distribui a força por quatro pontos em vez de concentrá-la num, e porque o cabo acompanha a variação dimensional em vez de resistir a ela.
 
@@ -188,7 +193,9 @@ Primeiro, a **curva carga-deslocamento da conexão isolada**, em ensaio de arran
 
 Segundo, a **rigidez da ligação em função da pré-tensão do cabo**. É o parâmetro que o sistema manipula e o único que promete semiflexibilidade controlada. Hoje ele é ajustado por ofício, sem curva que diga quanto de pré-tensão corresponde a quanto de rigidez.
 
-Terceiro, o **ciclo de histerese sob carga reversa**, que é o que separa amortecimento de mera folga. O sistema com anéis de borracha como amortecedores é a concepção final, escrita, e é a que mais precisa desse ensaio: sem histerese medida, o anel é hipótese de projeto. **Não há memorial escrito dos anéis de borracha no acervo consultado**, e isso está declarado aqui como lacuna de documentação, não como omissão.
+Terceiro, o **ciclo de histerese sob carga reversa**, que é o que separa amortecimento de mera folga. E aqui há um dado externo que muda a prioridade, e que precisa entrar antes de qualquer promessa. Uma tese de doutorado defendida na PUC-Rio em 2024 ensaiou protótipo de bambu com **juntas flexíveis** e registrou que a falha foi local, sem colapso progressivo, e que **nenhuma das amarras ou anéis de bandagem rompeu**; o que falhou foi o **colmo, por esmagamento em flexão seguido de flambagem local**, a **6,5 kN**, ou **7,5 vezes o peso próprio** `seixas-2024-juntas-flexiveis-esmagamento` (p. 149). O mesmo registro aponta que o preenchimento com resina de PU expandível foi **insuficiente** para evitar o esmagamento `seixas-2024-juntas-flexiveis-esmagamento` (p. 149).
+
+Isso não é absolvição nem condenação do sistema semiflexível, e as duas leituras fáceis são igualmente falsas. Não é absolvição porque é outro dispositivo, com bandagem e pad, e não cabo passante com arruela de borracha. Não é condenação porque a junta mostrou o que se esperava dela: **ela não rompeu, e transferiu a falha para o colmo.** A formulação que sobrevive, e que este texto adota, é mais honesta que a que eu havia escrito antes: **a conexão flexível não elimina o limite, ela o desloca**, e o desloca para o esmagamento do tubo no contato `seixas-2024-juntas-flexiveis-esmagamento` (p. 149). O ensaio que falta, portanto, não mede só se a arruela ajuda. Mede **contra quanto de esmagamento ela ajuda**, e é isso que o comparativo pareado com e sem arruela responde `roteiro-ensaios-fogo-e-junta` (seção 2.2).
 
 Quarto, a **variação do diâmetro do colmo ao longo de um ciclo anual**, em peça tratada e não tratada. É o mesmo ensaio que a literatura de conexões pede e ninguém fez `lao-2021-conexoes-estruturas-bambu` (p. 3), e ele decide se a semiflexibilidade é necessária por um motivo que se confirma ou por um motivo que a impermeabilização resolve.
 
@@ -196,7 +203,7 @@ Quinto, o **desempenho do PU vegetal na interface**, separando o que ele faz com
 
 **O que este programa não é.** Não é resultado, e não deve ser lido como tal. É uma linha de pesquisa com intimidade de material declarada e sem titulação acadêmica, o que na prática significa que o trabalho existe no canteiro e nos memoriais, e não na literatura indexada. Apresentá-lo como achado consolidado seria desonesto com o leitor e injusto com o próprio trabalho, que é mais sólido no que construiu do que no que ainda não mediu.
 
-A tese que ele sustenta é a mesma que esta gaveta sustenta por outro caminho, e é isso que o torna pertinente aqui: **o gargalo da cúpula geodésica não é a geometria nem o material, é a conexão, e a conexão rígida é a errada para um material que se move.** A patente de 1954 escreveu a mola e não a ensaiou. A literatura mediu o vento e não mediu o nó. Este programa construiu o nó e ainda não o mediu. As três frases descrevem a mesma lacuna, e a próxima rodada de aquisição desta gaveta deve começar por ela.
+A tese que ele sustenta é a mesma que esta gaveta sustenta por outro caminho, com uma correção que o ensaio da PUC-Rio obriga a fazer: **o gargalo da cúpula geodésica não é a geometria nem o material, é a conexão, e a conexão rígida é a errada para um material que se move.** Mas mover a conexão não basta, porque o limite apenas se desloca: passa da junta para o esmagamento do colmo `seixas-2024-juntas-flexiveis-esmagamento` (p. 149). A patente de 1954 escreveu a mola e não a ensaiou. A literatura mediu o vento e não mediu o nó. Este programa construiu o nó, e o que falta não é construí-lo mais: é medir **até onde ele empurra o limite**, e a que custo. As três frases descrevem a mesma lacuna, e a próxima rodada de aquisição desta gaveta deve começar por ela.
 
 ## O que estas treze obras juntas revelam
 
@@ -376,6 +383,8 @@ MINKE, Gernot. **Building with bamboo**: design and technology of a sustainable 
 
 PARK, Min Jae; YOON, Sung Won; KIM, Yong Chul; CHEON, Dong Jin. Wind pressure characteristics based on the rise-span ratio of spherical domes with openings on the roof. **Buildings**, v. 12, n. 5, art. 576, 2022. DOI 10.3390/buildings12050576. [PASS]
 
+SEIXAS, [prenome a conferir]. **Estruturas espaciais de bambu com juntas flexíveis**: ensaio de protótipo e análise de falha. 2024. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2024. Maxwell 68688, p. 149. Registra falha local por esmagamento em flexão a 6,5 kN, sem ruptura das amarras. [PASS · lida no original]
+
 SOUTH, David B.; SOUTH, Barry. **Building structure and method of making same**. Estados Unidos: patente de invenção, 1979. Certificado de correção de 18 dez. 1979, sete emendas. [PASS]
 
 TAKWARA, Fabio Resck. **Sistema de conexões semiflexíveis com cabo de aço para estruturas geodésicas de bambu**: memorial descritivo. Acervo próprio, [s.d.]. Depósito de patente. Descreve o sistema em nove etapas de montagem, com preparação do colmo, tensionamento em dois estágios e vedação por PU vegetal. [MEMORIAL · fonte primária do autor, sem ensaio de laboratório anexo]
@@ -389,6 +398,8 @@ VELASCO VEGA, Daira Sofía. **Thermal performance of thin-shell concrete dome st
 EEFIT/IStructE. **The 2016 Kumamoto earthquakes**: report of the EEFIT mission. [S.l.]: EEFIT; IStructE, 2017. 99 p. Relatório de campo, com oito pesquisadores e quatro colaboradores japoneses. [PASS]
 
 > **Nota sobre as três entradas de autoria própria.** Duas delas são memorial e documentação de ofício, não literatura revisada por pares, e por isso levam marca própria em vez de `PASS`. Elas entram na bibliografia porque a seção de agenda de pesquisa as cita como fonte primária do sistema que descreve, e omiti-las seria esconder a origem do que ali se afirma. Não sustentam número, e não são usadas para sustentar nenhum.
+>
+> **O que a tecnologia Takwara reivindica, e o que não reivindica.** O princípio de vedar e fixar a ponta sem nó rígido, com elemento flexível de amarração, não é original: pertence a uma linhagem anterior, e a patente PI 9403412-5 usa bandagem e pad para o mesmo fim. O que a tecnologia descrita aqui acrescenta é outra camada: o envelopamento com PU vegetal, a vedação interna com espuma e resina, as arruelas de borracha, a carga mineral entre camadas e o protocolo de montagem. A distinção está registrada porque confundir as duas coisas seria reivindicar o que não é próprio.
 
 ## Lacunas de referência declaradas
 
@@ -397,5 +408,6 @@ Três entradas com dado incompleto no exemplar custodiado, que precisam de confe
 1. **FULLER 1954**: número da patente não transcrito na ficha; o exemplar custodiado é a cópia do documento, sem o número de registro.
 2. **MAY 2015**: local e editora ausentes na primeira página do exemplar; a obra é capítulo ou artigo de periódico, e o veículo não consta do PDF.
 3. **VELASCO VEGA 2023**: instituição de defesa não consta da primeira página do exemplar custodiado.
+4. **SEIXAS 2024**: prenome do autor não transcrito na varredura; o identificador Maxwell 68688 e a página 149 estão conferidos.
 
 Declarar a lacuna é a única forma honesta de listar uma referência que não se pode citar por completo.
