@@ -3,7 +3,7 @@ tipo_documental: estado-da-arte
 titulo: "Cúpulas geodésicas: o que treze obras medem, e o que ainda não medem"
 gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
-versao: 3
+versao: 4
 data_revisao: 2026-12-02
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
@@ -19,6 +19,8 @@ politica_de_controversia: "somente o demonstrado; divergência interna de fonte 
 # Cúpulas geodésicas: o que treze obras medem, e o que ainda não medem
 
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido, escrito para quem está começando: cada medida é explicada antes de o número aparecer. A **Parte II** é um glossário técnico, para consulta. A **Parte III** é a bibliografia em ABNT, com a marca de fidelidade de cada obra e a indicação do que está fora do escopo desta gaveta.
+>
+> Uma seção da Parte I tem estatuto diferente das demais e o declara em voz alta: a **agenda de pesquisa** sobre a conexão semiflexível. Ela apresenta um programa em curso, com memorial escrito e patente depositada, e **não** medição de laboratório. Está marcada assim para que ninguém a leia como resultado.
 >
 > Números aparecem em **negrito** e sempre com a página de origem. As medidas são dadas como a fonte as dá, com a conversão brasileira ao lado, porque metro e quilo são as unidades de quem vai construir. Onde a conversão depende de uma taxa, o texto diz qual taxa foi usada e de onde ela vem.
 
@@ -163,6 +165,38 @@ Existe, fora do eixo e fora do escopo de homologação desta gaveta, uma fonte q
 O telhado pesa sessenta vezes mais que a estrutura que o sustenta. Doze toneladas sobre uma armação de 200 kg equivalem a pendurar doze carros populares sobre o peso de três pessoas. Se a estrutura aguenta, é porque a malha distribui, e nenhuma barra isolada explicaria por quê. É a sinergia de que falava o livro de 1969, agora com número.
 
 A fonte é da frente de bambu estrutural e está em revisão documental, de modo que entra no texto como registro do construível, não como evidência numérica. O que ela prova é que o sistema é construível com material vegetal e com carga de cobertura muito acima da própria. Não prova desempenho sob vento, sismo ou fogo.
+
+## Agenda de pesquisa: a conexão semiflexível como programa, e a mola que já estava na patente
+
+Esta seção tem estatuto diferente das anteriores, e a diferença precisa ser declarada na primeira linha. Tudo o que veio antes são medições de terceiros, ancoradas em ficha e página. O que vem agora é **programa de pesquisa**: uma linha de trabalho com mais de uma década de experimentação construtiva, memorial técnico escrito e patente depositada, mas **sem ensaio de laboratório que a sustente numericamente**. Apresento o programa, digo o que dele já é verificável por documento, e digo com precisão o que falta medir. Não há aqui número inventado, e não há promessa de desempenho.
+
+**O encontro que dá sentido à seção.** A patente de 1954 descreve a junta com parafuso e mola, e afirma que o aperto regula o comportamento entre rígido e flexível `fuller-1954-building-construction` (p. 8). A literatura de cúpula tratou essa junta como detalhe construtivo e nunca a ensaiou. Em 2014, sem conhecer o documento, a pesquisa que este texto apresenta chegou à mesma conclusão por outro caminho: a cúpula de bambu falha na conexão porque a conexão rígida concentra tensão num colmo que muda de diâmetro com a umidade. Duas rotas independentes, setenta anos de distância, apontando para o mesmo componente. A patente autorizou a ideia e não a mediu. A experimentação construiu a ideia e ainda não a mediu. O encontro é o programa de pesquisa, e o programa é o mesmo experimento que falta aos dois.
+
+**O que existe construído, e o que é verificável.** O sistema de conexão semiflexível com cabo de aço foi concebido em 2014 e aplicado em protótipo conceitual naquele ano, com registro fotográfico de domo de bambu de 10 metros datado de 2013 em acervo próprio. Ao longo da década seguinte o sistema foi refeito em versões sucessivas, cujo número exato não está registrado em documento e por isso não é afirmado aqui. O que está documentado é o **memorial descritivo** do sistema, e dele se pode afirmar com precisão o seguinte:
+
+- o cabo de aço corre **por dentro** do colmo, pré-tensionado, e não por fora, de modo que o metal não fica exposto à chuva nem ao atrito da peça vizinha;
+- a preparação do colmo usa **quatro orifícios por extremidade**, dois a cerca de **5 cm** e dois a cerca de **3 cm** da ponta, com entrada a **45°** em relação à superfície, e é essa angulação que permite o cruzamento interno das pontas;
+- o tensionamento acontece em dois estágios, um interno por prensa-cabo contra arruela externa e um final por abraçadeira formada pelos próprios olhais;
+- a fixação e a vedação são feitas por **injeção de PU vegetal expansivo de alta densidade**, que preenche o vazio da extremidade e engloba o cabo e a prensa interna;
+- o acabamento externo é laminação de **PU vegetal com fibra de sisal** sobre cerca de **6 cm** da ponta, cobrindo a arruela metálica `a1-4-conexoes-semiflexiveis-geodesicas` (memorial descritivo, seções 2 a 5).
+
+**Por que a semiflexibilidade, e não a rigidez.** O argumento não é preferência de projeto, é consequência do que esta gaveta mediu. A braçadeira rígida aperta um colmo que incha e retrai, e o aperto de janeiro não é o de julho `lao-2021-conexoes-estruturas-bambu` (p. 3). A ligação rígida também concentra tensão no furo, e o bambu é material fissurável: o furo vira trinca que corre ao longo das fibras, e a lignina que governa esse desvio resiste cerca de **4 MPa**, uma ordem de grandeza abaixo da fibra `rusinque-2009-tenacidade-modo-i-ii` (p. 45, 54, 62). Toda conexão parafusada em colmo paga esse preço. O sistema semiflexível ataca os dois problemas de uma vez, porque distribui a força por quatro pontos em vez de concentrá-la num, e porque o cabo acompanha a variação dimensional em vez de resistir a ela.
+
+**O que falta medir, em ordem de prioridade.** Aqui a seção é explícita, porque uma agenda de pesquisa que não nomeia seus ensaios é uma declaração de intenção.
+
+Primeiro, a **curva carga-deslocamento da conexão isolada**, em ensaio de arrancamento como o que a literatura usa para ligação pino-bambu `iso-22156-2022-capacidade-ligacoes` (p. 8). Sem ela não há valor característico, e sem valor característico a conexão não entra em cálculo. O corpus desta gaveta não tem esse ensaio para nenhuma conexão de cúpula, e o da conexão semiflexível também não existe ainda.
+
+Segundo, a **rigidez da ligação em função da pré-tensão do cabo**. É o parâmetro que o sistema manipula e o único que promete semiflexibilidade controlada. Hoje ele é ajustado por ofício, sem curva que diga quanto de pré-tensão corresponde a quanto de rigidez.
+
+Terceiro, o **ciclo de histerese sob carga reversa**, que é o que separa amortecimento de mera folga. O sistema com anéis de borracha como amortecedores é a concepção final, escrita, e é a que mais precisa desse ensaio: sem histerese medida, o anel é hipótese de projeto. **Não há memorial escrito dos anéis de borracha no acervo consultado**, e isso está declarado aqui como lacuna de documentação, não como omissão.
+
+Quarto, a **variação do diâmetro do colmo ao longo de um ciclo anual**, em peça tratada e não tratada. É o mesmo ensaio que a literatura de conexões pede e ninguém fez `lao-2021-conexoes-estruturas-bambu` (p. 3), e ele decide se a semiflexibilidade é necessária por um motivo que se confirma ou por um motivo que a impermeabilização resolve.
+
+Quinto, o **desempenho do PU vegetal na interface**, separando o que ele faz como adesivo do que ele faz como selante. O corpus tem medição de absorção de água com poliuretano de mamona em partículas de bambu, com queda de **68,3% para 33,7% e depois 22,9%** conforme a resina sobe `marinho-2013-pu-mamona-particulas-bambu` (Tabela 1, p. 202), e tem aderência de talisca tratada com bórax em **1,72 ± 0,35 MPa** `SASAHARA` (PDF pp. 53-54). Não tem, para o PU vegetal, a medição de aderência na interface da conexão.
+
+**O que este programa não é.** Não é resultado, e não deve ser lido como tal. É uma linha de pesquisa com intimidade de material declarada e sem titulação acadêmica, o que na prática significa que o trabalho existe no canteiro e nos memoriais, e não na literatura indexada. Apresentá-lo como achado consolidado seria desonesto com o leitor e injusto com o próprio trabalho, que é mais sólido no que construiu do que no que ainda não mediu.
+
+A tese que ele sustenta é a mesma que esta gaveta sustenta por outro caminho, e é isso que o torna pertinente aqui: **o gargalo da cúpula geodésica não é a geometria nem o material, é a conexão, e a conexão rígida é a errada para um material que se move.** A patente de 1954 escreveu a mola e não a ensaiou. A literatura mediu o vento e não mediu o nó. Este programa construiu o nó e ainda não o mediu. As três frases descrevem a mesma lacuna, e a próxima rodada de aquisição desta gaveta deve começar por ela.
 
 ## O que estas treze obras juntas revelam
 
@@ -344,9 +378,17 @@ PARK, Min Jae; YOON, Sung Won; KIM, Yong Chul; CHEON, Dong Jin. Wind pressure ch
 
 SOUTH, David B.; SOUTH, Barry. **Building structure and method of making same**. Estados Unidos: patente de invenção, 1979. Certificado de correção de 18 dez. 1979, sete emendas. [PASS]
 
+TAKWARA, Fabio Resck. **Sistema de conexões semiflexíveis com cabo de aço para estruturas geodésicas de bambu**: memorial descritivo. Acervo próprio, [s.d.]. Depósito de patente. Descreve o sistema em nove etapas de montagem, com preparação do colmo, tensionamento em dois estágios e vedação por PU vegetal. [MEMORIAL · fonte primária do autor, sem ensaio de laboratório anexo]
+
+TAKWARA, Fabio Resck. **Solda vegetal: conexões estruturais e biocompósitos em bambu**. Série Técnica Plataforma Amazônia Regenerativa — Investigação e Desenvolvimento. Boletim técnico-científico, versão 2.1, 4 mar. 2026. DOI 10.5281/zenodo.21520019. [PASS · publicado no Zenodo, CC BY 4.0]
+
+TAKWARA, Fabio Resck. **O poliuretano vegetal e a bio-solda**. Módulo Técnico 03, Jornada de Mentoria Tecnologia Takwara. [s.d.]. [MEMORIAL · documentação de ofício, sem valor de referência científica]
+
 VELASCO VEGA, Daira Sofía. **Thermal performance of thin-shell concrete dome structures**. 2023. Dissertação (Mestrado) — [instituição a conferir no exemplar], 2023. [PASS · instituição a conferir]
 
 EEFIT/IStructE. **The 2016 Kumamoto earthquakes**: report of the EEFIT mission. [S.l.]: EEFIT; IStructE, 2017. 99 p. Relatório de campo, com oito pesquisadores e quatro colaboradores japoneses. [PASS]
+
+> **Nota sobre as três entradas de autoria própria.** Duas delas são memorial e documentação de ofício, não literatura revisada por pares, e por isso levam marca própria em vez de `PASS`. Elas entram na bibliografia porque a seção de agenda de pesquisa as cita como fonte primária do sistema que descreve, e omiti-las seria esconder a origem do que ali se afirma. Não sustentam número, e não são usadas para sustentar nenhum.
 
 ## Lacunas de referência declaradas
 
