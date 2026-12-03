@@ -118,6 +118,18 @@ def main(origem: str, destino: str) -> int:
         raise SystemExit("render reprovado: " + str(len(problemas)) + " problema(s)")
     print(f"pilha: OK · ** cru: 0 · externos: 0 · links resolvem: True · travessões no texto: {texto.count(chr(8212))}")
 
+    # título e descrição vêm do front matter: peça de outro documento não herda o título da v5
+    _fm = re.match(r"^---\n(.*?)\n---\n", md.read_text(encoding="utf-8"), flags=re.S)
+    _fm = _fm.group(1) if _fm else ""
+    _t = re.search(r"^titulo:\s*\"?(.+?)\"?$", _fm, flags=re.M)
+    titulo = _t.group(1) if _t else md.stem
+    _n = re.search(r"^gaveta:\s*(.+?)$", _fm, flags=re.M)
+    gaveta = _n.group(1).strip() if _n else ""
+    _refs = re.search(r"^referencias:\s*(\d+)$", _fm, flags=re.M)
+    nrefs = _refs.group(1) if _refs else ""
+
+    origem = str(md).split("/docs/")[-1]
+
     sha = hashlib.sha256(md.read_bytes()).hexdigest()
     palavras = len(corpo.split())
     pagina = f"""<!doctype html>
@@ -125,9 +137,9 @@ def main(origem: str, destino: str) -> int:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Construir com bambu — estado da arte em prosa (v5)</title>
+<title>{titulo}</title>
 <meta name="author" content="Fabio Takwara">
-<meta name="description" content="Estado da arte estrutural do bambu em prosa, com glossário e bibliografia ABNT: {palavras} palavras, 54 entradas.">
+<meta name="description" content="{titulo} · gaveta {gaveta} · {palavras} palavras em prosa, {nrefs} referências em ABNT NBR 6023.">
 <style>{CSS}</style>
 </head>
 <body>
@@ -138,9 +150,9 @@ def main(origem: str, destino: str) -> int:
 <main>
 {html}
 <footer>
-<p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnológica · gaveta bambu-estrutural · versão 5 · 2026-12-02</p>
+<p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnológica · gaveta {gaveta} · {titulo}</p>
 <p>{palavras} palavras. Documento derivado por script de
-<code>docs/analyses/bambu-estrutural/ESTADO_DA_ARTE_ESTRUTURAL_V5.md</code>.
+<code>{origem}</code>.
 sha256 do fonte: <code>{sha}</code></p>
 <p>Produção assistida por inteligência artificial. Cada afirmação numérica foi ancorada em ficha e página, e a
 âncora foi testada contra o PDF por script. PASS não é homologação.</p>
