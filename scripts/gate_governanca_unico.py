@@ -170,6 +170,15 @@ def comparar(reg, led, esp, pon) -> list[dict]:
                 "detalhe": parte.get("erro", "sem dado"),
             })
 
+    # O espelho contra o PRÓPRIO manifesto não depende do registro vivo: ele se prova sozinho, e é a
+    # única cópia que o CI alcança. Antes esta checagem morava dentro do `if reg.ok and esp.ok`, e como
+    # `reg` nunca abre no CI (o repo de governança é privado), a divergência do espelho era calculada e
+    # NUNCA reportada — o gate das cópias deixava passar a cópia que ele mesmo sabe medir.
+    if esp.get("ok"):
+        for d in esp.get("divergentes_do_manifesto", []):
+            achados.append({"tipo": "MANIFESTO_DIVERGENTE", "copia": "espelho",
+                            "detalhe": f"{d['arquivo']}: {d['motivo']}"})
+
     # 2 x 3: o espelho declara a origem do registro?
     if reg.get("ok") and esp.get("ok"):
         if esp.get("origem_commit") != reg.get("tip"):
@@ -191,10 +200,6 @@ def comparar(reg, led, esp, pon) -> list[dict]:
                     "detalhe": f"espelho concede {len(extra)} caminho(s) que o registro não concede, "
                                f"e omite {len(falta)}; exemplo extra: {(extra or ['-'])[0]}",
                 })
-        for d in esp.get("divergentes_do_manifesto", []):
-            achados.append({"tipo": "MANIFESTO_DIVERGENTE", "copia": "espelho",
-                            "detalhe": f"{d['arquivo']}: {d['motivo']}"})
-
     # 4 x 2: o ponteiro sela o ledger publicado?
     if pon.get("ok") and led.get("ok"):
         if pon.get("copia_sha256") != led.get("sha256"):
@@ -226,6 +231,11 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Mede as quatro cópias da governança e onde elas divergem.")
     ap.add_argument("--lab", required=True, help="clone do laboratório (tem origin/r4-claims)")
     ap.add_argument("--acervo", default=".", help="clone do acervo (tem governanca/frentes/)")
+    ap.add_argument("--fora-do-alcance", action="append", default=[],
+                    metavar="COPIA:MOTIVO",
+                    help=("cópia que este ambiente NÃO consegue medir, com o motivo (repetível). "
+                          "Cópia fora do alcance é nomeada no log; cópia que falhou sem declaração "
+                          "continua NAO_SEI. As duas não são a mesma coisa."))
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
 
@@ -243,12 +253,30 @@ def main(argv=None) -> int:
     nao_medidos = len(achados) and sum(1 for x in achados if x["tipo"] == "NAO_MEDIDO")
     divergencias = [x for x in achados if x["tipo"] not in ("NAO_MEDIDO",)]
 
-    if not divergencias and not nao_medidos:
+    # `NAO_MEDIDO` por INSTRUMENTO QUEBRADO e `NAO_MEDIDO` por AMBIENTE QUE NÃO ALCANÇA não são a
+    # mesma coisa, e tratá-las igual produziu o defeito de 2026-12-02: o CI nunca alcança `gov-lab`,
+    # o veredito era NAO_SEI e o passo saía VERDE por aviso. Agora a segunda exige declaração
+    # explícita — nome da cópia e motivo — e o veredito diz o que foi medido e o que não foi.
+    declarado = {}
+    for item in a.fora_do_alcance:
+        nome, _, motivo = item.partition(":")
+        if not nome.strip() or not motivo.strip():
+            print(f"NAO_MEDIDO --fora-do-alcance mal formado: {item!r} (esperado COPIA:MOTIVO)")
+            return 2
+        declarado[nome.strip()] = motivo.strip()
+
+    sem_medida = [x for x in achados if x["tipo"] == "NAO_MEDIDO"]
+    nao_declarado = [x for x in sem_medida if x["copia"] not in declarado]
+
+    if not divergencias and not sem_medida:
         veredito = "EM_DIA"
-    elif not divergencias and nao_medidos:
+    elif divergencias:
+        veredito = "DIVERGENTE"
+    elif nao_declarado:
+        # Cópia que não foi medida e ninguém declarou por quê: é falha de instrumento, não de ambiente.
         veredito = "NAO_SEI"
     else:
-        veredito = "DIVERGENTE"
+        veredito = "MEDIDO_PARCIAL"
 
     r = {
         "veredito": veredito,
@@ -265,8 +293,15 @@ def main(argv=None) -> int:
               f"· ledger={led.get('total')} contratos · ponteiro={pon.get('copia_contratos')} contratos")
         for x in achados:
             print(f"  {x['tipo']:22s} [{x['copia']:9s}] {x['detalhe']}")
+        for nome, motivo in sorted(declarado.items()):
+            marca = "não mediu" if any(x["copia"] == nome for x in sem_medida) else "medida"
+            print(f"  FORA_DO_ALCANCE        [{nome:9s}] {motivo} ({marca} neste ambiente)")
+        if veredito == "MEDIDO_PARCIAL":
+            print(f"  AVISO: {len(sem_medida)} de 4 copias nao foram medidas por este ambiente "
+                  f"({', '.join(sorted(x['copia'] for x in sem_medida))}). O veredito e PARCIAL, "
+                  f"nao EM_DIA: elas continuam sem prova nesta execucao.")
         print(f"VEREDITO={veredito}")
-    return 0 if veredito == "EM_DIA" else (2 if veredito == "NAO_SEI" else 1)
+    return 0 if veredito in ("EM_DIA", "MEDIDO_PARCIAL") else (2 if veredito == "NAO_SEI" else 1)
 
 
 if __name__ == "__main__":
