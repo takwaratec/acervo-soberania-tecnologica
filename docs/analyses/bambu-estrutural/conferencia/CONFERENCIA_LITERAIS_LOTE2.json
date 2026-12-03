@@ -1,0 +1,169 @@
+[
+ {
+  "ficha": "hidalgo-lopez-1981-construccion-bambu",
+  "ok": 18,
+  "falha": 2,
+  "exemplos": [
+   [
+    "p.21-21",
+    0.69,
+    "Bambúes sazonados o ma-yores de [OCR ilegível] años, previamente curados, secado"
+   ],
+   [
+    "p.8-8",
+    0.83,
+    "el menos recomendable por no ser muy efecti-vO. Además los tallos se manchan si "
+   ]
+  ]
+ },
+ {
+  "ficha": "botero-2006-manual-industrializacao-bambu",
+  "ok": 35,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "montoya-2006-secagem-guadua-tropical",
+  "ok": 32,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "nec-2016-estruturas-guadua-equador",
+  "ok": 35,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "inbar-2025-manual-projeto-iso-22156",
+  "ok": 41,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "kaminski-2016-durabilidade-preservacao-bambu",
+  "ok": 35,
+  "falha": 2,
+  "exemplos": [
+   [
+    "p.1-1",
+    0.8,
+    "Kaminski, S., Lawrence, A. and\nTrujillo, D."
+   ],
+   [
+    "p.1-1",
+    0.75,
+    "Kaminski, S., Lawrence, A., Trujillo, D. and King, C. (2016)"
+   ]
+  ]
+ },
+ {
+  "ficha": "ghavami-2003-propriedades-mecanicas-colmos",
+  "ok": 29,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "moreira-2018-resistencia-mecanica-bambus",
+  "ok": 23,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "rincon-2025-caracterizacao-mecanica-guadua-villavicencio",
+  "ok": 18,
+  "falha": 4,
+  "exemplos": [
+   [
+    "p.7-7",
+    0.83,
+    "These results indicate that the portion has the best performance in the allowabl"
+   ],
+   [
+    "p.1-1",
+    0.82,
+    "the behaviour of its mechanical properties is inversely proportional to the mois"
+   ],
+   [
+    "p.3-3",
+    0.37,
+    "To calculate the allowable stress. it is first necessary to determine the charac"
+   ]
+  ]
+ },
+ {
+  "ficha": "sanchez-vivas-2019-propriedades-mecanicas-bambu-sintese",
+  "ok": 32,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "lao-2021-conexoes-estruturas-bambu",
+  "ok": 31,
+  "falha": 3,
+  "exemplos": [
+   [
+    "p.7-7",
+    0.36,
+    "the average stiffness and strength of these three joints are increased by at lea"
+   ],
+   [
+    "p.2017-2017",
+    "página fora do documento",
+    "Influence of Bolt Tightening's Force to the Strength of Connection System of Bam"
+   ],
+   [
+    "p.2015-2015",
+    "página fora do documento",
+    "The Study of Wooden Clamps for Strengthening of Connection on Bamboo Truss Struc"
+   ]
+  ]
+ },
+ {
+  "ficha": "bambus-2002-conexoes-bambu",
+  "ok": 45,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "iso-22156-2022-capacidade-ligacoes",
+  "ok": 18,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "inbar-2001-totem-preservacao-seiva",
+  "ok": 37,
+  "falha": 1,
+  "exemplos": [
+   [
+    "p.16-16",
+    0.25,
+    "Satish Kumar, P.S. Kainth and K.S. Chauhan (1998)"
+   ]
+  ]
+ },
+ {
+  "ficha": "longuinho-2006-estudo-propriedades-mecanicas-bambu",
+  "ok": 19,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "br-102018015711-vigas-bambucreto",
+  "ok": 23,
+  "falha": 2,
+  "exemplos": [
+   [
+    "p.5-5",
+    0.82,
+    "Os conectores são fixados e colados nos\n  referidos furos das 'meias canas' de b"
+   ],
+   [
+    "p.7-7",
+    0.8,
+    "Se caracteriza por ser um sistema leve…"
+   ]
+  ]
+ }
+]

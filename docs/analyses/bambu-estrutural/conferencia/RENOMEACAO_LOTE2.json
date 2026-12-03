@@ -1,0 +1,44 @@
+[
+ {
+  "nome_antigo": "botero-2004-manual-industrializacao-bambu",
+  "nome_novo": "botero-2006-manual-industrializacao-bambu",
+  "sha256_antes": "b5ed8156b26950a22aa3f65f2b47e3abe998f5370b01c8cf3e01dd4ac719f100",
+  "sha256_depois": "b5ed8156b26950a22aa3f65f2b47e3abe998f5370b01c8cf3e01dd4ac719f100",
+  "conteudo_identico": true
+ },
+ {
+  "nome_antigo": "inbar-2021-manual-projeto-iso-22156",
+  "nome_novo": "inbar-2025-manual-projeto-iso-22156",
+  "sha256_antes": "2658492a790e26510ec53b69e74b550ab262e02bec608e47191ee19f86936cdf",
+  "sha256_depois": "2658492a790e26510ec53b69e74b550ab262e02bec608e47191ee19f86936cdf",
+  "conteudo_identico": true
+ },
+ {
+  "nome_antigo": "nec-2017-estruturas-guadua-equador",
+  "nome_novo": "nec-2016-estruturas-guadua-equador",
+  "sha256_antes": "e48106161e69eed893d1135474ab2ae6ed015fa4f6a90ee581e154aa068a4b6e",
+  "sha256_depois": "e48106161e69eed893d1135474ab2ae6ed015fa4f6a90ee581e154aa068a4b6e",
+  "conteudo_identico": true
+ },
+ {
+  "nome_antigo": "sanchez-vivas-propriedades-mecanicas-bambu-sintese",
+  "nome_novo": "sanchez-vivas-2019-propriedades-mecanicas-bambu-sintese",
+  "sha256_antes": "3ddd87fdd3809456ca8778cfee1dc077fc4be0cc33bebbc183e330d01e86a282",
+  "sha256_depois": "3ddd87fdd3809456ca8778cfee1dc077fc4be0cc33bebbc183e330d01e86a282",
+  "conteudo_identico": true
+ },
+ {
+  "nome_antigo": "longuinho-estudo-propriedades-mecanicas-bambu",
+  "nome_novo": "longuinho-2006-estudo-propriedades-mecanicas-bambu",
+  "sha256_antes": "cea8fc217a173bdd4a90e4d0e307844bd5f9d2ec2e6538c997c262ce7c06861b",
+  "sha256_depois": "cea8fc217a173bdd4a90e4d0e307844bd5f9d2ec2e6538c997c262ce7c06861b",
+  "conteudo_identico": true
+ },
+ {
+  "nome_antigo": "inbar-totem-preservacao-seiva",
+  "nome_novo": "inbar-2001-totem-preservacao-seiva",
+  "sha256_antes": "cd47b4803935136fb83a6b7a54d9e82d590ebd34e1772393f524cf8e1b3d9d7a",
+  "sha256_depois": "cd47b4803935136fb83a6b7a54d9e82d590ebd34e1772393f524cf8e1b3d9d7a",
+  "conteudo_identico": true
+ }
+]

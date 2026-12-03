@@ -1,0 +1,127 @@
+[
+ {
+  "slug": "ficha-chen-2015-cu-moso-fitorremediacao",
+  "tema": "fitoremediação de cobre em Moso — química ambiental",
+  "gaveta_sugerida": "bambu-materiais (ou fora)"
+ },
+ {
+  "slug": "ficha-liu-2015-pb-moso-fitorremediacao",
+  "tema": "fitoremediação de chumbo em Moso",
+  "gaveta_sugerida": "bambu-materiais (ou fora)"
+ },
+ {
+  "slug": "ficha-rocket-stove-cfd",
+  "tema": "combustão em fogão rocket",
+  "gaveta_sugerida": "energia-bambu (fora do estrutural)"
+ },
+ {
+  "slug": "pena-2013-coleopteros-banisteriopsis",
+  "tema": "entomologia de coleópteros",
+  "gaveta_sugerida": "ecologia (fora)"
+ },
+ {
+  "slug": "bjb-2023-coleobrocas-bambusa-amazonia-meridional",
+  "tema": "coleobrocas em Bambusa — praga",
+  "gaveta_sugerida": "durabilidade/preservação (limite)"
+ },
+ {
+  "slug": "bjb-2023-antimicrobiano-guadua-amazonia",
+  "tema": "atividade antimicrobiana de Guadua",
+  "gaveta_sugerida": "bambu-materiais (fora)"
+ },
+ {
+  "slug": "carvalho-2013-florestas-bambu-sudoeste-amazonico",
+  "tema": "fitossociologia de florestas de bambu",
+  "gaveta_sugerida": "ecologia (fora)"
+ },
+ {
+  "slug": "cerne-2021-minijardim-clonal-bambusa-vulgaris",
+  "tema": "minijardim clonal — propagação",
+  "gaveta_sugerida": "silvicultura (fora)"
+ },
+ {
+  "slug": "fadrique-2021-fenologia-ciclo-florestas-bambu",
+  "tema": "fenologia de florestas de bambu",
+  "gaveta_sugerida": "ecologia (fora)"
+ },
+ {
+  "slug": "van-doninck-2020-ciclos-floracao-landsat",
+  "tema": "ciclos de floração por satélite",
+  "gaveta_sugerida": "ecologia (fora)"
+ },
+ {
+  "slug": "miranda-silva-2020-floracao-regeneracao-taboca-gigante",
+  "tema": "floração e regeneração de taboca",
+  "gaveta_sugerida": "ecologia (fora)"
+ },
+ {
+  "slug": "lima-2019-bambus-nativos-cadeia-conservacao",
+  "tema": "cadeia produtiva e conservação",
+  "gaveta_sugerida": "cadeia/mercado (fora)"
+ },
+ {
+  "slug": "louredo-2025-bambu-materia-prima-mercado-brasileiro",
+  "tema": "mercado brasileiro de bambu",
+  "gaveta_sugerida": "cadeia/mercado (fora)"
+ },
+ {
+  "slug": "pereira-2012-projeto-bambu",
+  "tema": "projeto de bambu (arquitetura/produção)",
+  "gaveta_sugerida": "a confirmar pela auditoria"
+ },
+ {
+  "slug": "silveira-2015-controle-dinoderus",
+  "tema": "controle de Dinoderus (broca)",
+  "gaveta_sugerida": "durabilidade/preservação (limite)"
+ },
+ {
+  "slug": "laroque-2022-liquido-pirolenhoso-pinus",
+  "tema": "líquido pirolenhoso de PINUS — não é bambu",
+  "gaveta_sugerida": "preservação (limite: espécie errada)"
+ },
+ {
+  "slug": "resenha-beraldo-bambu-pirolenhoso",
+  "tema": "resenha sobre pirolenhoso",
+  "gaveta_sugerida": "preservação (limite)"
+ },
+ {
+  "slug": "ficha-acv-bambu-unesp-araujo2025",
+  "tema": "análise de ciclo de vida",
+  "gaveta_sugerida": "ACV (fora do estrutural)"
+ },
+ {
+  "slug": "ferreira-kalliola-ruokolainen-2020-bambu-clima-uso-f",
+  "tema": "bambu, clima e uso da floresta",
+  "gaveta_sugerida": "cadeia/ecologia (fora)"
+ },
+ {
+  "slug": "neotropical-bamboo-review-2024",
+  "tema": "revisão neotropical de bambu",
+  "gaveta_sugerida": "ecologia (fora)"
+ },
+ {
+  "slug": "revista-bambu-rbb-2022",
+  "tema": "periódico institucional",
+  "gaveta_sugerida": "institucional (não é obra)"
+ },
+ {
+  "slug": "inbar-bru-v6n2-2025",
+  "tema": "boletim institucional INBAR",
+  "gaveta_sugerida": "institucional (não é obra)"
+ },
+ {
+  "slug": "gauss-2023-tratamentos-bambu-palestra",
+  "tema": "slides de palestra",
+  "gaveta_sugerida": "material didático (não é obra)"
+ },
+ {
+  "slug": "pandoli-ghavami-sa-2023-microrreator-bambu",
+  "tema": "microrreator de bambu (química)",
+  "gaveta_sugerida": "bambu-materiais (fora)"
+ },
+ {
+  "slug": "santos-2023-polpa-celulosica-bambu",
+  "tema": "polpa celulósica",
+  "gaveta_sugerida": "bambu-materiais (fora)"
+ }
+]

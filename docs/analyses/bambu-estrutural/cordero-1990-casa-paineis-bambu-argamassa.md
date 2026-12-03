@@ -103,3 +103,10 @@ Registro histórico fundamental para o eixo de bambu estrutural: documenta a tra
 
 - **Conexão com tecnologias do Acervo (TTR):** analogia-tecnica (painéis de bambu-argamassa; histórico que precede os bioconcretos atuais).
 - **Proveniência:** download 2026-07-31 via teses USP; 154 páginas (scan) conferidas; hash 41baaf2b…; operação de fichamento curatorial (BAMBU-COMP-006; tipo historico).
+
+## Localização: fólio impresso × página do PDF (conferência 2026-12-01)
+
+O scan tem duas numerações que divergem em dezoito páginas. Conferido por extração: a página **70 do PDF**
+traz no alto o **fólio impresso 52**, e é ali que está o valor de absorção de 2,3% do frio asfalto contra
+3,8% da testemunha. Toda citação desta ficha deve trazer as duas quando o dado vier de página com essa
+divergência.

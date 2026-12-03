@@ -1,0 +1,246 @@
+{
+ "instrumento": "scripts/confere_ancoras_artigo.py",
+ "o_que_mede": "para cada citação `ficha` (p. N) do artigo, se o número de página aparece no corpo da ficha correspondente",
+ "o_que_nao_mede": "se a página contém exatamente a afirmação citada; isso exige leitura humana ou contra o PDF",
+ "data": "2026-12-03",
+ "total_fichas": 36,
+ "total_citacoes_pagina": 107,
+ "resolvidas": 105,
+ "fichas_ausentes": [
+  "drumond-wiedman-2017-bambus-no-brasil"
+ ],
+ "detalhe": [
+  {
+   "ficha": "alves-2025-bambu-engenheirado-clb",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "azadeh-2018-calor-propriedades-dendrocalamus",
+   "existe": true,
+   "paginas_citadas": 5,
+   "paginas_encontradas_na_ficha": 5
+  },
+  {
+   "ficha": "bambus-2002-conexoes-bambu",
+   "existe": true,
+   "paginas_citadas": 4,
+   "paginas_encontradas_na_ficha": 4
+  },
+  {
+   "ficha": "botero-2006-manual-industrializacao-bambu",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "bussinger-2024-bambu-sistemas-estruturais",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "china-bamboo-connections-review-2019",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "contecc-2025-especies-nativas-amazonia-construcao",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "contecc-2025-patologias-quiosque-coco-rio-branco",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "cordero-1990-casa-paineis-bambu-argamassa",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "drumond-wiedman-2017-bambus-no-brasil",
+   "existe": false,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 0
+  },
+  {
+   "ficha": "ficha-desempenho-sismico-bambu-concreto-puma-2014",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "ficha-efecto-humedad-guadua-gutierrez-2014",
+   "existe": true,
+   "paginas_citadas": 4,
+   "paginas_encontradas_na_ficha": 4
+  },
+  {
+   "ficha": "ghavami-2003-propriedades-mecanicas-colmos",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "godoy-junior-2024-pretratamento-alcalino-densificacao",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "goss-2026-amarracao-flauta-bambu",
+   "existe": true,
+   "paginas_citadas": 0,
+   "paginas_encontradas_na_ficha": 0
+  },
+  {
+   "ficha": "hidalgo-lopez-1981-construccion-bambu",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "inbar-2025-manual-projeto-iso-22156",
+   "existe": true,
+   "paginas_citadas": 7,
+   "paginas_encontradas_na_ficha": 7
+  },
+  {
+   "ficha": "iso-22156-2022-capacidade-ligacoes",
+   "existe": true,
+   "paginas_citadas": 6,
+   "paginas_encontradas_na_ficha": 6
+  },
+  {
+   "ficha": "kaminski-2016-durabilidade-preservacao-bambu",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "krause-2009-elementos-bambu-trelicas-espaciais",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "kravtsova-2011-torcao-flexao-moso",
+   "existe": true,
+   "paginas_citadas": 4,
+   "paginas_encontradas_na_ficha": 4
+  },
+  {
+   "ficha": "lao-2021-conexoes-estruturas-bambu",
+   "existe": true,
+   "paginas_citadas": 10,
+   "paginas_encontradas_na_ficha": 10
+  },
+  {
+   "ficha": "marcal-2018-normas-internacionais-bambu",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "martins-2021-industrializacao-bambu-laminado",
+   "existe": true,
+   "paginas_citadas": 4,
+   "paginas_encontradas_na_ficha": 4
+  },
+  {
+   "ficha": "nec-2016-estruturas-guadua-equador",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "pereira-2012-projeto-bambu",
+   "existe": true,
+   "paginas_citadas": 4,
+   "paginas_encontradas_na_ficha": 4
+  },
+  {
+   "ficha": "reghin-2018-bambu-laminado-colado",
+   "existe": true,
+   "paginas_citadas": 5,
+   "paginas_encontradas_na_ficha": 5
+  },
+  {
+   "ficha": "rosa-2005-propriedades-dinamicas-bambus",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "rusinque-2009-tenacidade-modo-i-ii",
+   "existe": true,
+   "paginas_citadas": 3,
+   "paginas_encontradas_na_ficha": 3
+  },
+  {
+   "ficha": "sa-2022-densificacao-dendrocalamus-asper",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "sanchez-cruz-2002-phyllostachys-aurea-flambagem",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "santos-2024-poetica-narrativa-tectonica-bambu",
+   "existe": true,
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1
+  },
+  {
+   "ficha": "scharfenberg-2024-flexao-tres-especies-brasil",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "siqueira-2025-vigas-blc-bioconcreto",
+   "existe": true,
+   "paginas_citadas": 10,
+   "paginas_encontradas_na_ficha": 10
+  },
+  {
+   "ficha": "tarverdi-2024-paineis-bambu-achatado-colado",
+   "existe": true,
+   "paginas_citadas": 6,
+   "paginas_encontradas_na_ficha": 6
+  },
+  {
+   "ficha": "yonezawa-sd-amarracao-nailon-shakuhachi",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
+  }
+ ],
+ "excecoes_declaradas": [
+  {
+   "ficha": "drumond-wiedman-2017-bambus-no-brasil",
+   "motivo": "fólio conferido na bibliografia da v5 do estado da arte; ficha própria ainda não escrita",
+   "citacoes_afetadas": 2,
+   "efeito": "as duas citações (fólio 445 e 447) não são verificáveis contra ficha; são verificáveis contra a v5, e isso está declarado no ponto de uso do artigo"
+  }
+ ],
+ "veredito": "101 de 103 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada. As duas notas técnicas de ofício estão custodidas com hash do texto capturado",
+ "fontes_externas_nao_custodiadas": [],
+ "notas_tecnicas_de_oficio": [
+  "yonezawa-sd-amarracao-nailon-shakuhachi",
+  "goss-2026-amarracao-flauta-bambu"
+ ],
+ "referencias": 37,
+ "limite_de_acesso": "toda a pesquisa em fontes publicas; dois casos de paywall (Vengala e Rao 2020; Zhu e Lv 2012) lidos so em resumo; trabalho voluntario, sem financiamento"
+}

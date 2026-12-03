@@ -1,0 +1,161 @@
+[
+ {
+  "ficha": "sanchez-cruz-2002-phyllostachys-aurea-flambagem",
+  "paginas_pdf": 134,
+  "ok": 42,
+  "falha": 1,
+  "exemplos": [
+   [
+    "p.113",
+    0.4,
+    "deflexão máxima em L/2 foi de 52,66 mm"
+   ]
+  ]
+ },
+ {
+  "ficha": "krause-2009-elementos-bambu-trelicas-espaciais",
+  "paginas_pdf": 138,
+  "ok": 61,
+  "falha": 12,
+  "exemplos": [
+   [
+    "p.33",
+    0.43,
+    "As\npatologias relacionadas a degradação do material e falhas estrutura"
+   ],
+   [
+    "p.34",
+    0.47,
+    "toda a sua segurança depende da faixa de adesão, não\nhavendo nenhum si"
+   ],
+   [
+    "p.56",
+    0.8,
+    "variando a presença de diafragmas, fissuras e reforço"
+   ]
+  ]
+ },
+ {
+  "ficha": "rosa-2005-propriedades-dinamicas-bambus",
+  "paginas_pdf": 103,
+  "ok": 17,
+  "falha": 3,
+  "exemplos": [
+   [
+    "p.21",
+    0.77,
+    "fazer um estudo experimental para levantar as propriedades dinâmicas, "
+   ],
+   [
+    "p.74",
+    0.33,
+    "os valores de freqüências naturais obtidas numericamente e analiticame"
+   ],
+   [
+    "p.104",
+    "página fora do PDF",
+    "no es bambú estructural, con las características\n   geométricas de una"
+   ]
+  ]
+ },
+ {
+  "ficha": "rusinque-2009-tenacidade-modo-i-ii",
+  "paginas_pdf": 70,
+  "ok": 61,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "kravtsova-2011-torcao-flexao-moso",
+  "paginas_pdf": 141,
+  "ok": 59,
+  "falha": 4,
+  "exemplos": [
+   [
+    "p.1",
+    0.27,
+    "continuação dos estudos sobre o comportamento de bambu para aplicação "
+   ],
+   [
+    "p.1",
+    0.1,
+    "estabelecer os módulos de\nelasticidade e cisalhamento para os corpos d"
+   ],
+   [
+    "p.110",
+    0.83,
+    "deformações variam entre 0,6% [...] e 52,1%"
+   ]
+  ]
+ },
+ {
+  "ficha": "rodrigues-2004-cinza-casca-arroz-polpa-bambu",
+  "paginas_pdf": 265,
+  "ok": 25,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "azadeh-2018-calor-propriedades-dendrocalamus",
+  "paginas_pdf": 224,
+  "ok": 50,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "krause-2015-micromecanica-laminas-dendrocalamus",
+  "paginas_pdf": 201,
+  "ok": 39,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "navarro-2011-bambu-reforco-concreto",
+  "paginas_pdf": 138,
+  "ok": 49,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_navarro-2011.md",
+  "paginas_pdf": 138,
+  "ok": 20,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_rodrigues-2004.md",
+  "paginas_pdf": 265,
+  "ok": 19,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_krause-2009.md",
+  "paginas_pdf": 138,
+  "ok": 0,
+  "falha": 0,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_kravtsova-2011.md",
+  "paginas_pdf": 141,
+  "ok": 23,
+  "falha": 4,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_rusinque-2009.md",
+  "paginas_pdf": 70,
+  "ok": 6,
+  "falha": 10,
+  "exemplos": []
+ },
+ {
+  "ficha": "conferencia/ADENDO_TAIL_rosa-2005.md",
+  "paginas_pdf": 103,
+  "ok": 6,
+  "falha": 10,
+  "exemplos": []
+ }
+]

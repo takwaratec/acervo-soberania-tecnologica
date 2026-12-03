@@ -1,0 +1,608 @@
+{
+ "adier-2023-propriedades-tratamento-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.13,
+  "hash_ok": true,
+  "nota": "§6 a reescrever com página/literal (FAIL de conteúdo na TECO)"
+ },
+ "alves-2025-bambu-engenheirado-clb": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.9,
+  "hash_ok": true
+ },
+ "azadeh-2018-calor-propriedades-dendrocalamus": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.73,
+  "hash_ok": true
+ },
+ "bambus-2002-conexoes-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.75,
+  "hash_ok": true
+ },
+ "bjb-2023-antimicrobiano-guadua-amazonia": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.75,
+  "hash_ok": true
+ },
+ "bjb-2023-coleobrocas-bambusa-amazonia-meridional": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.7,
+  "hash_ok": true
+ },
+ "botero-2006-manual-industrializacao-bambu": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.87,
+  "hash_ok": true
+ },
+ "br-102018015711-vigas-bambucreto": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.85,
+  "hash_ok": true
+ },
+ "bussinger-2024-bambu-sistemas-estruturais": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.84,
+  "hash_ok": true
+ },
+ "carvalho-2013-florestas-bambu-sudoeste-amazonico": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.61,
+  "hash_ok": true
+ },
+ "cerne-2021-minijardim-clonal-bambusa-vulgaris": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.69,
+  "hash_ok": true
+ },
+ "china-bamboo-connections-review-2019": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.15,
+  "hash_ok": true,
+  "nota": "§6 a reescrever com página/literal (FAIL de conteúdo na TECO)"
+ },
+ "chung-wang-2017-peeling-steam-bamboo": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.47,
+  "hash_ok": true,
+  "nota": "§6 a reescrever com página/literal (FAIL de conteúdo na TECO)"
+ },
+ "contecc-2025-especies-nativas-amazonia-construcao": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.87,
+  "hash_ok": true
+ },
+ "contecc-2025-patologias-quiosque-coco-rio-branco": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.92,
+  "hash_ok": true
+ },
+ "cordero-1990-casa-paineis-bambu-argamassa": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.81,
+  "hash_ok": true
+ },
+ "costa-2015-tratamento-termico-dendrocalamus": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.78,
+  "hash_ok": true
+ },
+ "embrapa-2007-extrato-pirolenhoso": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.76,
+  "hash_ok": true
+ },
+ "fadrique-2021-fenologia-ciclo-florestas-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.64,
+  "hash_ok": true
+ },
+ "ferreira-kalliola-ruokolainen-2020-bambu-clima-uso-florestal": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.56,
+  "hash_ok": true
+ },
+ "ficha-acv-bambu-unesp-araujo2025": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.57,
+  "hash_ok": true
+ },
+ "ficha-chen-2015-cu-moso-fitorremediacao": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.75,
+  "hash_ok": true
+ },
+ "ficha-desempenho-sismico-bambu-concreto-puma-2014": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.61,
+  "hash_ok": true
+ },
+ "ficha-efecto-humedad-guadua-gutierrez-2014": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.71,
+  "hash_ok": true
+ },
+ "ficha-effects-heat-treatment-bamboo-scrimber": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.6,
+  "hash_ok": true
+ },
+ "ficha-heat-treatment-pdms-bamboo": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.58,
+  "hash_ok": true
+ },
+ "ficha-high-temperature-saturated-steam-moso-bamboo": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.63,
+  "hash_ok": true
+ },
+ "ficha-liu-2015-pb-moso-fitorremediacao": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "movida para bambu-materiais",
+  "taxa": 0.46,
+  "hash_ok": true
+ },
+ "gauss-2020-tratamento-preservativo-modificacao-quimica": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.65,
+  "hash_ok": true
+ },
+ "gauss-2023-tratamentos-bambu-palestra": {
+  "fidelidade": "INCONCLUSIVO",
+  "tema": "fora",
+  "decisao": "registro-documental",
+  "taxa": 0.33,
+  "hash_ok": true
+ },
+ "ghavami-2003-propriedades-mecanicas-colmos": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.87,
+  "hash_ok": true
+ },
+ "godoy-junior-2024-pretratamento-alcalino-densificacao": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.63,
+  "hash_ok": true
+ },
+ "hidalgo-lopez-1981-construccion-bambu": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.0,
+  "hash_ok": true
+ },
+ "inbar-2001-totem-preservacao-seiva": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.84,
+  "hash_ok": true
+ },
+ "inbar-2025-manual-projeto-iso-22156": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.87,
+  "hash_ok": true
+ },
+ "inbar-bru-v6n2-2025": {
+  "fidelidade": "INCONCLUSIVO",
+  "tema": "estrutural",
+  "decisao": "registro-documental",
+  "taxa": 0.0,
+  "hash_ok": true
+ },
+ "iso-22156-2022-capacidade-ligacoes": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.75,
+  "hash_ok": true
+ },
+ "kaminski-2016-durabilidade-preservacao-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.78,
+  "hash_ok": true
+ },
+ "krause-2009-elementos-bambu-trelicas-espaciais": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.85,
+  "hash_ok": false
+ },
+ "krause-2015-micromecanica-laminas-dendrocalamus": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.73,
+  "hash_ok": true
+ },
+ "kravtsova-2011-torcao-flexao-moso": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.7,
+  "hash_ok": false
+ },
+ "lao-2021-conexoes-estruturas-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.69,
+  "hash_ok": true
+ },
+ "laroque-2022-liquido-pirolenhoso-pinus": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.74,
+  "hash_ok": true
+ },
+ "lima-2019-bambus-nativos-cadeia-conservacao": {
+  "fidelidade": "PASS",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.89,
+  "hash_ok": true
+ },
+ "longuinho-2006-estudo-propriedades-mecanicas-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.74,
+  "hash_ok": true
+ },
+ "louredo-2025-bambu-materia-prima-mercado-brasileiro": {
+  "fidelidade": "PASS",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.95,
+  "hash_ok": true
+ },
+ "marcal-2018-normas-internacionais-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.59,
+  "hash_ok": true
+ },
+ "martins-2017-licor-pirolenhoso-antifungico": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.71,
+  "hash_ok": true
+ },
+ "martins-2021-industrializacao-bambu-laminado": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.75,
+  "hash_ok": true
+ },
+ "mendonca-2018-substituicao-cimento-cinzas-bambu": {
+  "fidelidade": "PASS",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.9,
+  "hash_ok": true
+ },
+ "miranda-silva-2020-floracao-regeneracao-taboca-gigante": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.77,
+  "hash_ok": true
+ },
+ "montoya-2006-secagem-guadua-tropical": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.66,
+  "hash_ok": true
+ },
+ "moreira-2018-resistencia-mecanica-bambus": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.79,
+  "hash_ok": true
+ },
+ "moreira-silva-2022-bambu-protendido": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.45,
+  "hash_ok": true,
+  "nota": "§6 a reescrever com página/literal (FAIL de conteúdo na TECO)"
+ },
+ "navarro-2011-bambu-reforco-concreto": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.72,
+  "hash_ok": false
+ },
+ "nec-2016-estruturas-guadua-equador": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.81,
+  "hash_ok": true
+ },
+ "neotropical-bamboo-review-2024": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.69,
+  "hash_ok": true
+ },
+ "nsr10-titulo-g-guadua": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.45,
+  "hash_ok": true
+ },
+ "oliveira-2025-tratamentos-termicos-durabilidade": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.8,
+  "hash_ok": true
+ },
+ "pandoli-ghavami-sa-2023-microrreator-bambu": {
+  "fidelidade": "INCONCLUSIVO",
+  "tema": "fora",
+  "decisao": "movida para bambu-materiais",
+  "taxa": 0.38,
+  "hash_ok": true
+ },
+ "pena-2013-coleopteros-banisteriopsis": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.76,
+  "hash_ok": true
+ },
+ "pereira-2012-projeto-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.58,
+  "hash_ok": true
+ },
+ "pimentel-tratamento-bi-oleo-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.6,
+  "hash_ok": true
+ },
+ "reghin-2018-bambu-laminado-colado": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.78,
+  "hash_ok": true
+ },
+ "resenha-beraldo-bambu-pirolenhoso": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.74,
+  "hash_ok": true
+ },
+ "revista-bambu-rbb-2022": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.64,
+  "hash_ok": true
+ },
+ "rincon-2025-caracterizacao-mecanica-guadua-villavicencio": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.81,
+  "hash_ok": true
+ },
+ "rmat-2024-bioconcreto-particulas-bambu": {
+  "fidelidade": "PASS",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.89,
+  "hash_ok": true
+ },
+ "rodrigues-2004-cinza-casca-arroz-polpa-bambu": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.75,
+  "hash_ok": false
+ },
+ "rosa-2005-propriedades-dinamicas-bambus": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.74,
+  "hash_ok": false
+ },
+ "ruggiero-2021-estruturas-reticuladas-bambu-laminado": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.56,
+  "hash_ok": true
+ },
+ "rusch-2019-paineis-bambu-laminado": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.86,
+  "hash_ok": true
+ },
+ "rusinque-2009-tenacidade-modo-i-ii": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.78,
+  "hash_ok": false
+ },
+ "sa-2022-densificacao-dendrocalamus-asper": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.65,
+  "hash_ok": true
+ },
+ "sanchez-cruz-2002-phyllostachys-aurea-flambagem": {
+  "fidelidade": "PASS",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.87,
+  "hash_ok": false
+ },
+ "sanchez-vivas-2019-propriedades-mecanicas-bambu-sintese": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.78,
+  "hash_ok": true
+ },
+ "santos-2020-composito-bambu-residuos-industriais": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.78,
+  "hash_ok": true
+ },
+ "santos-2023-polpa-celulosica-bambu": {
+  "fidelidade": "PASS",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.93,
+  "hash_ok": true
+ },
+ "santos-2024-poetica-narrativa-tectonica-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.77,
+  "hash_ok": true
+ },
+ "scharfenberg-2020-dissertacao-bambu-cobre-boro": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.68,
+  "hash_ok": true
+ },
+ "scharfenberg-2024-flexao-tres-especies-brasil": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.48,
+  "hash_ok": true
+ },
+ "silva-2011-tratamento-pirolenhoso-bambu": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.64,
+  "hash_ok": true
+ },
+ "silveira-2015-controle-dinoderus": {
+  "fidelidade": "PASS",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.82,
+  "hash_ok": true
+ },
+ "tarverdi-2024-paineis-bambu-achatado-colado": {
+  "fidelidade": "REVISAO",
+  "tema": "estrutural",
+  "decisao": "manter",
+  "taxa": 0.77,
+  "hash_ok": true
+ },
+ "van-doninck-2020-ciclos-floracao-landsat": {
+  "fidelidade": "REVISAO",
+  "tema": "fora",
+  "decisao": "mudar-gaveta (pendente)",
+  "taxa": 0.77,
+  "hash_ok": true
+ },
+ "ficha-rocket-stove-cfd": {
+  "fidelidade": "ELIMINADA",
+  "tema": "fora",
+  "decisao": "eliminada em 2026-12-02",
+  "taxa": 0.17,
+  "hash_ok": true
+ }
+}

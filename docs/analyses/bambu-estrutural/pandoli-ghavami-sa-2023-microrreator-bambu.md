@@ -3,15 +3,20 @@ tipo_documental: documento-de-patente
 estado_documental: em-revisao-documental
 fonte_primaria: carta-patente integral conferida, 35 páginas
 identificador: BR 102019003286-3 B1
-data_revisao: 2026-07-14
+data_revisao: '2026-12-02'
 responsavel_curadoria: Fabio Takwara
-fonte_lida: "_privado/fontes-documentais/fila-1-7/03-pandoli-ghavami-sa-patente/original.pdf"
-hash_sha256: "e93a34befb43a11fcf156389717501ca9040dda2a65199dd5e25b5a9de3f66ac"
+fonte_lida: _privado/fontes-documentais/fila-1-7/03-pandoli-ghavami-sa-patente/original.pdf
+hash_sha256: e93a34befb43a11fcf156389717501ca9040dda2a65199dd5e25b5a9de3f66ac
 fonte_bytes: 2449222
-pacote_fonte_privado: "_privado/fontes-documentais/fila-1-7/03-pandoli-ghavami-sa-patente"
-hash_verificado_em: "2026-11-30"
-declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
-
+pacote_fonte_privado: _privado/fontes-documentais/fila-1-7/03-pandoli-ghavami-sa-patente
+hash_verificado_em: '2026-11-30'
+declaracao_ia: produção assistida por inteligência artificial; conferência na fonte
+  e responsabilidade de homologação são humanas
+gaveta: bambu-materiais
+classe_documental: documento-de-patente
+fora_da_contagem_de_obra: false
+nota_de_gaveta: 'Patente de síntese de nanopartículas com suporte de bambu. O objeto
+  é química de materiais, não estrutura: sai da gaveta bambu-estrutural.'
 ---
 
 # Processo de corte e tratamento do bambu natural — dispositivo lignocelulósico e microrreator catalítico
