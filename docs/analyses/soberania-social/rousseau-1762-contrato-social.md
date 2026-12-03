@@ -51,7 +51,7 @@ Genebra não foram conferidos.
 ## 2. Estrutura e organização
 
 **Livre I (9 capítulos) — a passagem do direito natural ao pacto.** Começa com a constatação da
-servidão (l.174), refuta o direito do mais forte (l.175, l.188) e a escravidão (l.202), e chega ao pacto:
+servidão (l.174), refuta o direito do mais forte (cf. l.175, l.188) e a escravidão (l.202), e chega ao pacto:
 «Chacun de nous met en commun sa personne & toute sa puissance sous la suprême direction de la volonté
 générale» (l.224). A alienação é **total** (l.221) — e é dessa totalidade que Rousseau extrai a
 legitimidade.
@@ -102,7 +102,7 @@ Duas operações merecem registro porque a ficha as encontrou no texto:
 
 - **redução ao absurdo** — o direito do mais forte «n'est jamais assez fort pour être toujours le maitre, s'il ne transforme sa force en droit» (l.189), e a conclusão do capítulo: «force ne fait pas droit» (l.192);
 - **aritmética política** — a proporção entre soberano, governo e povo é tratada como média proporcional
-  (l.387, l.390), com a advertência de que a precisão geométrica «n'a point lieu dans les quantités
+  (cf. l.387, l.390), com a advertência de que a precisão geométrica «n'a point lieu dans les quantités
   morales» (l.395).
 
 ## 6. Principais achados
@@ -168,7 +168,7 @@ critério normativo contra o qual a desigualdade brasileira pode ser medida.
   (cancelamento de extremos, ausência de facções), e sem o procedimento a expressão não designa nada;
 - **a coação legítima é um limite, não uma licença**: «on le forcera d'être libre» é a cláusula que fecha
   o pacto, e Rousseau a enuncia no mesmo capítulo em que proíbe ao Soberano onerar um súdito mais que
-  outro (l.290);
+  outro (l.236);
 - **o capítulo do legislador é o mais frágil**: os «deuses» que dariam leis aos homens (l.316) e a
   religião como instrumento (l.324–l.327) introduzem um elemento que a teoria não deduz — e Rousseau
   mesmo desmonta os falsos legisladores duas linhas depois;
@@ -337,9 +337,9 @@ Desse princípio decorrem limites: cessada a resistência, o vencido volta a ser
 **Achados com âncora.**
 - A análise do termo "alienar" (dar/vender) converte a tese de Grotius em impossibilidade conceitual (l.196).
 - A tranquilidade do despotismo é rebaixada por duas imagens: calabouço e antro do Ciclope (l.197).
-- A nulidade é fundada na irracionalidade do ato e na ausência de equivalência, não apenas na imoralidade (l.198, l.200).
+- A nulidade é fundada na irracionalidade do ato e na ausência de equivalência, não apenas na imoralidade (cf. l.198, l.200).
 - A barreira intergeracional impede que o pacto de servidão se transmita: cada geração teria de ratificá-lo (l.199).
-- A guerra é redefinida como relação entre coisas/Estados, retirando do vencedor todo título sobre pessoas (l.202, l.204).
+- A guerra é redefinida como relação entre coisas/Estados, retirando do vencedor todo título sobre pessoas (cf. l.202, l.204).
 - O argumento do círculo vicioso desarma a reciprocidade entre direito de matar e direito de escravizar (l.206).
 
 **Citações-chave.**
@@ -404,7 +404,7 @@ O capítulo termina com a nomenclatura, que é também uma teoria: essa pessoa p
 **Achados com âncora.**
 - A passagem é fundada na insustentabilidade material do estado de natureza, não em imperativo moral (l.216).
 - O problema é formulado com dupla exigência simultânea: proteção comum e liberdade individual intacta (l.219).
-- A alienação total é justificada por igualdade de condição e por economia de litígio, não por sacrifício (l.221, l.222).
+- A alienação total é justificada por igualdade de condição e por economia de litígio, não por sacrifício (cf. l.221, l.222).
 - "Dar-se a todos é não se dar a ninguém" é a fórmula que converte submissão em não-dependência (l.223).
 - O corpo político é gerado instantaneamente pelo ato, com unidade, eu comum, vida e vontade próprias (l.225).
 - A nomenclatura distingue Estado, Soberano e Potência segundo o regime de relação (passivo, ativo, comparativo) (l.226).
@@ -441,7 +441,7 @@ Daí a cláusula final, que é a mais célebre e a mais mal compreendida: para q
 - A dupla relação é o que permite obrigação sem superior externo (l.229).
 - A inexistência de lei fundamental obrigatória para o corpo do povo é consequência explícita, não descuido (l.230).
 - A inalienabilidade do Soberano é deduzida ontologicamente: violar o contrato seria aniquilar-se (l.231).
-- O Soberano dispensa garantia porque seu interesse coincide com o dos membros; a assimetria está nos súditos (l.233, l.234).
+- O Soberano dispensa garantia porque seu interesse coincide com o dos membros; a assimetria está nos súditos (cf. l.233, l.234).
 - A "vontade particular" é descrita em termos econômicos: contribuição tida por gratuita cuja perda é pequena (l.235).
 - "Forçar a ser livre" é apresentado como garantia contra a dependência pessoal (l.236).
 
@@ -507,7 +507,7 @@ O sétimo passo fecha a doutrina da subordinação: o direito de cada particular
 - desigualdade física vs. desigualdade de direito
 
 **Achados com âncora.**
-- A propriedade entra no pacto sem ser abolida: o Estado assegura o que o particular possuía, mudando usurpação em direito (l.244, l.249).
+- A propriedade entra no pacto sem ser abolida: o Estado assegura o que o particular possuía, mudando usurpação em direito (cf. l.244, l.249).
 - O direito de primeiro ocupante só existe *depois* da instituição da propriedade — inversão de precedência (l.245).
 - As três condições de validade (desocupação, necessidade, trabalho/cultura) limitam a apropriação e são o cerne da crítica à concentração (l.246).
 - A apropriação de território imenso é caracterizada como usurpação punível contra o gênero humano (l.247).
@@ -554,7 +554,7 @@ A conclusão é a dissolução: se o povo promete simplesmente obedecer, dissolv
 
 ## Síntese para o eixo Soberania Social
 
-- **A propriedade não é abolida nem naturalizada.** O pacto converte posse em propriedade (l.240, l.249), mas sob três condições restritivas — desocupação, medida da necessidade, trabalho efetivo (l.246) — e sob subordinação ao direito da comunidade sobre o todo (l.250). A apropriação territorial ilimitada é nomeada usurpação punível contra o gênero humano (l.247).
+- **A propriedade não é abolida nem naturalizada.** O pacto converte posse em propriedade (cf. l.240, l.249), mas sob três condições restritivas — desocupação, medida da necessidade, trabalho efetivo (l.246) — e sob subordinação ao direito da comunidade sobre o todo (l.250). A apropriação territorial ilimitada é nomeada usurpação punível contra o gênero humano (l.247).
 - **A igualdade é produto do direito.** O contraste de l.251 (desigualdade física → igualdade moral e legítima) é a proposição que articula Rousseau com o estudo da formação histórica da desigualdade: a desigualdade natural não funda nada; a igualdade é artefato convencional.
 - **A soberania é exercício, não propriedade.** Inalienável (l.263) e sem lei fundamental obrigatória para si (l.230), ela não pode ser transferida; a transferência a dissolve (l.264).
 - **A coação legítima é interna ao pacto.** "Forçar a ser livre" (l.236) não é paradoxo retórico: é a cláusula que substitui a dependência pessoal pela dependência da vontade geral (l.236).
@@ -581,9 +581,9 @@ O capítulo termina com um ajuste de contas com Grotius. A falta de exatidão la
 3. «La vérité ne mene point à la fortune, & le peuple ne donne ni ambassades, ni chaires, ni pensions» (l.273) — A verdade não leva à fortuna, e o povo não dá embaixadas, nem cátedras, nem pensões.
 
 ## Livre II, Chapitre III — Si la volonté générale peut errer
-**Argumento do capítulo.** A resposta é uma distinção que sustenta todo o resto da obra. A vontade geral «est toujours droite & tend toujours à l'utilité publique» — mas disso não se segue que as deliberações do povo tenham a mesma retidão: «On veut toujours son bien, mais on ne le voit pas toujours» (l.276). O povo não se corrompe; **se engana**. «Jamais on ne corrompt le peuple, mais souvent on le trompe» (l.276).
+**Argumento do capítulo.** A resposta é uma distinção que sustenta todo o resto da obra. A vontade geral «est toujours droite & tend toujours à l'utilité publique» (l. 276) — mas disso não se segue que as deliberações do povo tenham a mesma retidão: «On veut toujours son bien, mais on ne le voit pas toujours» (l.276). O povo não se corrompe; **se engana**. «Jamais on ne corrompt le peuple, mais souvent on le trompe» (l.276).
 
-Daí a diferença decisiva entre **vontade de todos** e **vontade geral** (l.277). A segunda olha só o interesse comum; a primeira olha o interesse privado e é mera soma de vontades particulares. O procedimento que extrai uma da outra é aritmético: «ôtez de ces mêmes volontés les plus & les moins qui s'entredétruisent, reste pour somme des différences la volonté geral» (l.277).
+Daí a diferença decisiva entre **vontade de todos** e **vontade geral** (l.277). A segunda olha só o interesse comum; a primeira olha o interesse privado e é mera soma de vontades particulares. O procedimento que extrai uma da outra é aritmético: «ôtez de ces mêmes volontés les plus & les moins qui s'entredétruisent, reste pour somme des différences la volonté générale» (l.277).
 
 A condição de validade é institucional, e é aqui que o capítulo se torna político. Se o povo, suficientemente informado, deliberasse **sem comunicação entre os cidadãos**, do grande número de pequenas diferenças resultaria sempre a vontade geral (l.278). Mas quando se formam «brigues», associações parciais contra a grande, a vontade de cada associação é geral em relação aos seus membros e particular em relação ao Estado (l.278). Então não há mais tantos votantes quantos homens, mas tantos quantos associações; «les différences deviennent moins nombreuses & donnent un résultat moins général» (l.278). E se uma dessas associações for tão grande que sobreponha às outras, «vous n'avez plus pour résultat une somme de petites différences, mais une différence unique ; alors il n'y a plus de volonté générale» (l.278).
 
@@ -603,7 +603,7 @@ A conclusão prática é uma regra de desenho institucional: «il importe donc p
 
 O problema aparece imediatamente: além da pessoa pública há as pessoas privadas que a compõem, «dont la vie & la liberté sont naturellement indépendantes d'elle» (l.283). É preciso distinguir os direitos recíprocos de cidadãos e Soberano, e os deveres dos primeiros como súditos do direito natural de que devem gozar como homens (l.283).
 
-A solução começa pela cláusula de alienação: cada um aliena «seulement la partie de tout cela dont l'usage importe à la communauté» — mas «il faut convenir aussi que le Souverain seul est juge de cette importance» (l.284). Aí está o problema inteiro: o limite é definido por quem é limitado.
+A solução começa pela cláusula de alienação: cada um aliena «seulement la partie de tout cela dont l'usage importe à la communauté» (l. 284) — mas «il faut convenir aussi que le Souverain seul est juge de cette importance» (l.284). Aí está o problema inteiro: o limite é definido por quem é limitado.
 
 Rousseau responde com dois argumentos. O primeiro é de reciprocidade: os compromissos só obrigam porque são mútuos, e sua natureza é tal que, cumprindo-os, «on ne peut travailler pour autrui sans travailler aussi pour soi» (l.286). A igualdade de direito e a noção de justiça derivam da preferência que cada um se dá — e por isso a vontade geral, para ser verdadeiramente geral, «doit l'être dans son objet ainsi que dans son essence, qu'elle doit partir de tous pour s'appliquer à tous» (l.286).
 
@@ -613,7 +613,7 @@ O que generaliza a vontade, portanto, «est moins le nombre des voix, que l'int�
 
 **Categorias e conceitos mobilizados.** poder absoluto sobre os membros; alienação parcial; interesse comum como critério de generalidade; ato de soberania × ato de magistratura; matéria geral × objeto particular; troca vantajosa (independência natural por liberdade).
 
-**Achados com âncora.** O limite do poder soberano é interno à definição de vontade geral, não externo a ela (l.287, l.290). O critério de generalidade é **o interesse comum**, não o número de votos (l.288). Todo ato de soberania obriga ou favorece igualmente todos os cidadãos, e o Soberano «ne distingue aucun de ceux qui la composent» (l.289). O que se aliena no pacto não é renúncia, é troca: «au lieu d'une aliénation, ils n'ont fait qu'un échange avantageux» (l.291).
+**Achados com âncora.** O limite do poder soberano é interno à definição de vontade geral, não externo a ela (cf. l.287, l.290). O critério de generalidade é **o interesse comum**, não o número de votos (l.288). Todo ato de soberania obriga ou favorece igualmente todos os cidadãos, e o Soberano «ne distingue aucun de ceux qui la composent» (l.289). O que se aliena no pacto não é renúncia, é troca: «au lieu d'une aliénation, ils n'ont fait qu'un échange avantageux» (l.291).
 
 **Citações-chave.**
 1. «Le Souverain seul est juge de cette importance» (l.284) — Só o Soberano é juiz dessa importância.
@@ -627,7 +627,7 @@ O tratado social tem por fim a conservação dos contratantes, e «qui veut la f
 
 Aplica o mesmo raciocínio à pena de morte: é para não ser vítima de um assassino que se consente em morrer se se tornar um — e «il n'est pas à presumér qu'aucun des contractans prémédite alors de se faire pendre» (l.296). O malfeitor que ataca o direito social torna-se «rebelle & traître à la patrie» (l.297); a conservação do Estado torna-se incompatível com a sua, e quando se faz morrer o culpado «c'est moins comme Citoyen que comme ennemi» (l.297).
 
-O capítulo fecha com uma inversão que interessa a qualquer leitura sobre punição: «la fréquence des supplices est toujours un signe de foiblesse ou de paresse dans le Gouvernement» (l.299). E: «On n'a droit de faire mourir, même pour l'exemple, que celui qu'on ne peut conserver sans danger» (l.299). Sobre a graça, ela pertence a quem está acima do juiz e da lei — o Soberano — mas «les cas d'en user sont-ils très rares»; num Estado bem governado há poucas punições «non parce qu'on fait beaucoup de graces, mais parce qu'il y a peu de criminels» (l.300).
+O capítulo fecha com uma inversão que interessa a qualquer leitura sobre punição: «la fréquence des supplices est toujours un signe de foiblesse ou de paresse dans le Gouvernement» (l.299). E: «On n'a droit de faire mourir, même pour l'exemple, que celui qu'on ne peut conserver sans danger» (l.299). Sobre a graça, ela pertence a quem está acima do juiz e da lei — o Soberano — mas «les cas d'en user sont-ils très rares» (l.300); num Estado bem governado há poucas punições «non parce qu'on fait beaucoup de graces, mais parce qu'il y a peu de criminels» (l.300).
 
 **Categorias e conceitos mobilizados.** direito de vida e de morte; consentimento condicional; pena como defesa do pacto; criminoso como inimigo; graça; economia da punição.
 
@@ -643,11 +643,11 @@ O capítulo fecha com uma inversão que interessa a qualquer leitura sobre puni�
 
 Daí a pergunta que o capítulo inteiro arma: «qu'est-ce donc enfin qu'une loi ?» (l.305). A resposta exige duas negativas. Não há vontade geral sobre objeto particular: se o objeto é externo ao Estado, a vontade que lhe é estranha não é geral; se é interno, forma-se entre o todo e sua parte uma relação que faz dois seres separados — «mais le tout moins une partie n'est point le tout» (l.306).
 
-A definição vem por construção: «quand tout le peuple statue sur tout le peuple il ne considere que lui-même», e a matéria sobre a qual se estatui é geral como a vontade que estatui — «c'est cet acte que j'appelle une loi» (l.307). A lei considera «les sujets en corps & les actions comme abstraites, jamais un homme comme individu ni une action particuliére» (l.308). Pode estabelecer privilégios, mas não nomear quem os recebe; pode criar classes de cidadãos e atribuir as qualidades que dão direito a elas, mas não nomear tais e tais para serem admitidos; pode estabelecer governo real e sucessão hereditária, mas não eleger um rei nem nomear uma família real (l.308).
+A definição vem por construção: «quand tout le peuple statue sur tout le peuple il ne considere que lui-même» (l. 307), e a matéria sobre a qual se estatui é geral como a vontade que estatui — «c'est cet acte que j'appelle une loi» (l.307). A lei considera «les sujets en corps & les actions comme abstraites, jamais un homme comme individu ni une action particuliére» (l.308). Pode estabelecer privilégios, mas não nomear quem os recebe; pode criar classes de cidadãos e atribuir as qualidades que dão direito a elas, mas não nomear tais e tais para serem admitidos; pode estabelecer governo real e sucessão hereditária, mas não eleger um rei nem nomear uma família real (l.308).
 
-A consequência é uma bateria de perguntas dissolvidas de uma vez: não é preciso perguntar a quem cabe fazer as leis, «puisqu'elles sont des actes de la volonté générale»; nem se o Príncipe está acima das leis, «puisqu'il est membre de l'Etat»; nem se a lei pode ser injusta, «puisque nul n'est injuste envers lui-même»; nem como se é livre e submisso às leis, «puisqu'elles ne sont que des régistres de nos volontés» (l.309).
+A consequência é uma bateria de perguntas dissolvidas de uma vez: não é preciso perguntar a quem cabe fazer as leis, «puisqu'elles sont des actes de la volonté générale» (l. 309); nem se o Príncipe está acima das leis, «puisqu'il est membre de l'Etat» (l. 309); nem se a lei pode ser injusta, «puisque nul n'est injuste envers lui-même» (l. 309); nem como se é livre e submisso às leis, «puisqu'elles ne sont que des régistres de nos volontés» (l.309).
 
-E uma definição que a tradição costuma esquecer: «j'appelle donc République tout État régi par des loix, sous quelque forme d'administration que ce puisse être» — «tout Gouvernement légitime est républicain» (l.311). República, aqui, não é forma de governo: é o governo das leis.
+E uma definição que a tradição costuma esquecer: «j'appelle donc République tout État régi par des loix, sous quelque forme d'administration que ce puisse être» (l. 311) — «tout Gouvernement légitime est républicain» (l.311). República, aqui, não é forma de governo: é o governo das leis.
 
 O capítulo termina abrindo o problema do capítulo seguinte: o povo quer sempre o bem, mas «de lui-même il ne le voit pas toujours» (l.313); a vontade geral é sempre reta, mas o juízo que a guia não é sempre esclarecido. «Les particuliers voyent le bien qu'ils rejettent : le public veut le bien qu'il ne voit pas» (l.313). Daí «la nécessité d'un Législateur» (l.313).
 
@@ -661,7 +661,7 @@ O capítulo termina abrindo o problema do capítulo seguinte: o povo quer sempre
 3. «Le public veut le bien qu'il ne voit pas» (l.313) — O público quer o bem que não vê.
 
 ## Livre II, Chapitre VII — Du législateur
-**Argumento do capítulo.** O legislador é apresentado por uma hipérbole que se tornou célebre: para descobrir as melhores regras de sociedade seria preciso «une intelligence supérieure, qui vît toutes les passions des hommes & qui n'en éprouvât aucune» (l.316) — e a frase que resume: «Il faudroit des Dieux pour donner des lois aux hommes» (l.316).
+**Argumento do capítulo.** O legislador é apresentado por uma hipérbole que se tornou célebre: para descobrir as melhores regras de sociedade seria preciso «une intelligence supérieure, qui vît toutes les passions des hommes & qui n'en éprouvât aucune» (l.316) — e a frase que resume: «Il faudroit des Dieux pour donner des loix aux hommes» (l.316).
 
 A tarefa é de conversão de natureza. Quem ousa instituir um povo «doit se sentir en état de changer, pour ainsi dire, la nature humaine» (l.318): transformar cada indivíduo, que por si é «un tout parfait & solitaire», em parte de um todo maior do qual receba sua vida e seu ser; «d'altérer la constitution de l'homme pour la renforcer» (l.318). A fórmula do sucesso é aritmética: se cada cidadão «n'est rien, ne peut rien, que par tous les autres», e se a força adquirida pelo todo é igual ou superior à soma das forças naturais de todos, «on peut dire que la législation est au plus haut point de perfection» (l.318).
 
@@ -673,7 +673,7 @@ A saída é a religião como instrumento político, e Rousseau a trata com friez
 
 **Categorias e conceitos mobilizados.** legislador; conversão da natureza humana; força adquirida × força natural; autoridade sem poder; religião como instrumento; prestígio × sabedoria.
 
-**Achados com âncora.** O legislador não tem poder legislativo — redige, o povo estatui (l.322). A obra da legislação é definida como mudança da natureza humana, e Rousseau o diz sem metáfora (l.318). A religião entra como instrumento de persuasão sem violência, e o próprio Rousseau a desmonta em seguida (l.324, l.327). Prestígio dura pouco; só a sabedoria sustenta (l.327).
+**Achados com âncora.** O legislador não tem poder legislativo — redige, o povo estatui (l.322). A obra da legislação é definida como mudança da natureza humana, e Rousseau o diz sem metáfora (l.318). A religião entra como instrumento de persuasão sem violência, e o próprio Rousseau a desmonta em seguida (cf. l.324, l.327). Prestígio dura pouco; só a sabedoria sustenta (l.327).
 
 **Citações-chave.**
 1. «Il faudroit des Dieux pour donner des loix aux hommes» (l.316) — Seriam precisos Deuses para dar leis aos homens.
@@ -739,9 +739,9 @@ O fecho é sobre o momento. Há uma condição que não supre nenhuma outra: «q
 
 A definição de igualdade é o ponto mais mal lido da obra, e Rousseau a fecha com precisão: não que os graus de poder e riqueza sejam absolutamente os mesmos, mas que, quanto ao poder, ele esteja abaixo de toda violência e só se exerça em virtude do posto e das leis; e quanto à riqueza, «que nul citoyen ne soit assez opulent pour en pouvoir acheter un autre, & nul assez pauvre pour être contraint de se vendre» (l.356). O que supõe, dos grandes, moderação de bens e de crédito, e dos pequenos, moderação de avareza e cobiça (l.356).
 
-E a réplica ao realismo político: «cette égalité, disent-ils, est une chimere de spéculation qui ne peut exister dans la pratique». A resposta é a frase que funda a política redistributiva moderna: «c'est précisément parce que la force des choses tend toujours à détruire l'égalité, que la force de la législation doit toujours tendre à la maintenir» (l.357).
+E a réplica ao realismo político: «cette égalité, disent-ils, est une chimere de spéculation qui ne peut exister dans la pratique» (l. 357). A resposta é a frase que funda a política redistributiva moderna: «c'est précisément parce que la force des choses tend toujours à détruire l'égalité, que la force de la législation doit toujours tendre à la maintenir» (l.357).
 
-O capítulo então pluraliza: esses objetos gerais devem ser modificados em cada país «par les rapports qui naissent, tant de la situation locale, que du caractere des habitans» (l.358). Solo ingrato e estéril: indústria e artes. Planícies ricas com falta de habitantes: agricultura, e afastar as artes que despovoariam o país (l.358). Rivas extensas e cómodas: comércio e navegação, «vous aurez une existence brillante & courte»; costas de rochedos: «restez barbares & Ichtyophages ; vous en vivrez plus tranquilles, meilleurs peut-être, & surement plus heureux» (l.359).
+O capítulo então pluraliza: esses objetos gerais devem ser modificados em cada país «par les rapports qui naissent, tant de la situation locale, que du caractere des habitans» (l.358). Solo ingrato e estéril: indústria e artes. Planícies ricas com falta de habitantes: agricultura, e afastar as artes que despovoariam o país (l.358). Rivas extensas e cómodas: comércio e navegação, «vous aurez une existence brillante & courte» (l.359); costas de rochedos: «restez barbares & Ichtyophages ; vous en vivrez plus tranquilles, meilleurs peut-être, & surement plus heureux» (l.359).
 
 E o critério de solidez: a constituição é durável «quand les convenances sont tellement observées que les rapports naturels & les loix tombent toujours de concert sur les mêmes points» (l.360) — quando as leis apenas asseguram, acompanham e retificam as relações naturais. Se o legislador toma princípio contrário ao que nasce da natureza das coisas, as leis enfraquecem, a constituição se altera, e o Estado não cessa de ser agitado «jusqu'à ce qu'il soit détruit ou changé, & que l'invincible nature ait repris son empire» (l.360).
 
@@ -763,7 +763,7 @@ A segunda relação é a dos membros entre si e com o corpo inteiro: no primeiro
 
 A terceira é a relação entre o homem e a lei — a da desobediência à pena — e dá lugar às **leis criminais**, «qui dans le fond sont moins une espece particuliere de loix, que la sanction de toutes les autres» (l.366).
 
-A quarta é a mais importante e não se escreve em mármore nem bronze, mas «dans les cœurs des citoyens»: «qui fait la véritable constitution de l'Etat»; que toma novas forças todos os dias; que, quando as outras envelhecem ou se extinguem, as reanima ou as supre, «& substitue insensiblement la force de l'habitude à celle de l'autorité» (l.367). São os costumes, as tradições e sobretudo a opinião — «partie inconnue à nos politiques, mais de laquelle dépend le succès de toutes les autres» (l.367). E a imagem: o legislador cuida dela em segredo enquanto parece limitar-se a regulamentos particulares, que são apenas o arco da abóbada, cujos costumes, mais lentos a nascer, formam enfim «l'inébranlable Clef» (l.367).
+A quarta é a mais importante e não se escreve em mármore nem bronze, mas «dans les cœurs des citoyens» (l. 367): «qui fait la véritable constitution de l'Etat» (l. 367); que toma novas forças todos os dias; que, quando as outras envelhecem ou se extinguem, as reanima ou as supre, «& substitue insensiblement la force de l'habitude à celle de l'autorité» (l.367). São os costumes, as tradições e sobretudo a opinião — «partie inconnue à nos politiques, mais de laquelle dépend le succès de toutes les autres» (l.367). E a imagem: o legislador cuida dela em segredo enquanto parece limitar-se a regulamentos particulares, que são apenas o arco da abóbada, cujos costumes, mais lentos a nascer, formam enfim «l'inébranlable Clef» (l.367).
 
 **Categorias e conceitos mobilizados.** leis políticas, civis, criminais e costumes; independência dos cidadãos entre si; dependência da Cidade; lei como sanção; costume como constituição real.
 
@@ -775,9 +775,9 @@ A quarta é a mais importante e não se escreve em mármore nem bronze, mas «da
 3. «La force de l'habitude à celle de l'autorité» (l.367) — A força do hábito à da autoridade.
 
 ## Livre III, Chapitre I — Du gouvernement en général
-**Argumento do capítulo.** Rousseau adverte que o capítulo «doit être lû posément» e que não sabe a arte de ser claro «pour qui ne veut pas être attentif» (l.380). A construção é mecânica. Toda ação livre tem duas causas concorrentes: uma moral, «la volonté qui détermine l'acte», outra física, «la puissance qui l'exécute» (l.381). No corpo político distinguem-se igualmente a força e a vontade — a primeira sob o nome de potência executiva, a segunda sob o de potência legislativa (l.381).
+**Argumento do capítulo.** Rousseau adverte que o capítulo «doit être lû posément» (l. 380) e que não sabe a arte de ser claro «pour qui ne veut pas être attentif» (l.380). A construção é mecânica. Toda ação livre tem duas causas concorrentes: uma moral, «la volonté qui détermine l'acte», outra física, «la puissance qui l'exécute» (l.381). No corpo político distinguem-se igualmente a força e a vontade — a primeira sob o nome de potência executiva, a segunda sob o de potência legislativa (l.381).
 
-A distribuição é assimétrica por natureza: a potência legislativa «appartient au peuple, & ne peut appartenir qu'à lui»; a executiva, ao contrário, não pode pertencer à generalidade como legisladora ou soberana, «parce que cette puissance ne consiste qu'en des actes particuliers qui ne sont point du ressort de la loi» (l.382).
+A distribuição é assimétrica por natureza: a potência legislativa «appartient au peuple, & ne peut appartenir qu'à lui» (l. 382); a executiva, ao contrário, não pode pertencer à generalidade como legisladora ou soberana, «parce que cette puissance ne consiste qu'en des actes particuliers qui ne sont point du ressort de la loi» (l.382).
 
 Daí a definição, que é o eixo de todo o Livro III: «le Gouvernement » é «un corps intermédiaire établi entre les sujets & le Souverain pour leur mutuelle correspondance, chargé de l'exécution des loix, & du maintien de la liberté, tant civile que politique» (l.384). Seus membros chamam-se magistrados ou reis — «c'est-à-dire Gouverneurs» — e o corpo inteiro chama-se Príncipe (l.385).
 
@@ -785,7 +785,7 @@ E a consequência institucional mais forte do capítulo: «ceux qui prétendent 
 
 O capítulo termina com uma proporção. O Governo é a média proporcional entre o Soberano e o Estado (l.387); alterar qualquer dos três termos rompe a proporção — «si le Souverain veut gouverner, ou si le magistrat veut donner des loix, ou si les sujets refusent d'obéir, le désordre succede à la regle» (l.388). E como só há uma média proporcional entre cada relação, «il n'y a non plus qu'un bon gouvernement possible dans un État»; mas como mil eventos mudam as relações de um povo, «non seulement différens Gouvernemens peuvent être bons à divers peuples, mais au même peuple en différens tems» (l.388).
 
-O exemplo aritmético é o mais lembrado: com dez mil cidadãos, cada um tem a décima-milésima parte da autoridade soberana «quoi qu'il lui soit soumis tout entier»; com cem mil, seu sufrágio tem dez vezes menos influência na redação das leis — «d'où il suit que plus l'Etat s'agrandit, plus la liberté diminue» (l.390).
+O exemplo aritmético é o mais lembrado: com dez mil cidadãos, cada um tem a décima-milésima parte da autoridade soberana «quoi qu'il lui soit soumis tout entier» (l. 390); com cem mil, seu sufrágio tem dez vezes menos influência na redação das leis — «d'où il suit que plus l'Etat s'agrandit, plus la liberté diminue» (l.390).
 
 **Categorias e conceitos mobilizados.** potência legislativa × executiva; Governo como corpo intermediário; Príncipe; comissão × contrato; média proporcional; liberdade e tamanho do Estado.
 
@@ -797,7 +797,7 @@ O exemplo aritmético é o mais lembrado: com dez mil cidadãos, cada um tem a d
 3. «Plus l'Etat s'agrandit, plus la liberté diminue» (l.390) — Quanto mais o Estado se engrandece, mais a liberdade diminui.
 
 ## Livre III, Chapitre II — Du principe qui constitue les diverses formes de Gouvernement
-**Argumento do capítulo.** O capítulo produz o critério que classifica os governos. «La force totale du Gouvernement étant toujours celle de l'Etat, ne varie point»; segue-se que «plus il use de cette force sur ses propres membros, menos lhe resta para agir sobre o povo inteiro» (l.406). E a máxima fundamental: «plus les Magistrats sont nombreux, plus le Gouvernement est foible» (l.407).
+**Argumento do capítulo.** O capítulo produz o critério que classifica os governos. «La force totale du Gouvernement étant toujours celle de l'Etat, ne varie point» (l. 406); segue-se que «plus il use de cette force sur ses propres membros, menos lhe resta para agir sobre o povo inteiro» (l.406). E a máxima fundamental: «plus les Magistrats sont nombreux, plus le Gouvernement est foible» (l.407).
 
 A demonstração passa por três vontades. Na pessoa do magistrado distinguem-se: a vontade própria do indivíduo, que tende só ao seu proveito; a vontade comum dos magistrados, «qu'on peut appeller volonté de corps», geral em relação ao Governo e particular em relação ao Estado; e a vontade do povo ou soberana, geral tanto em relação ao Estado como em relação ao Governo (l.408).
 
@@ -805,7 +805,7 @@ Numa legislação perfeita, «la volonté particuliere ou individuelle doit êtr
 
 Daí a conclusão sobre a forma: concentrar todo o Governo num só homem reúne a vontade particular e a de corpo no mais alto grau de intensidade — «il s'ensuit que le plus actif des Gouvernemens est celui d'un seul» (l.411). Ao contrário, unir o Governo à autoridade legislativa deixa a vontade particular em toda a sua força porque a vontade de corpo se confunde com a geral (l.412).
 
-E a regra de proporção que fecha: «plus l'Etat s'aggrandit, plus le Gouvernement doit se resserrer» (l.415) — o número de chefes diminui à medida que o povo aumenta. Mas — e o capítulo é honesto quanto ao trade-off — «je ne parle ici que de la force rélative du Gouvernement, & non de sa rectitude»: quanto mais numeroso o magistrado, mais a vontade de corpo se aproxima da geral; «ainsi l'on perd d'un côté ce qu'on peut gagner de l'autre» (l.416). «L'art du Législateur est de savoir fixer o ponto onde força e vontade se combinam na relação mais vantajosa ao Estado» (l.416).
+E a regra de proporção que fecha: «plus l'Etat s'aggrandit, plus le Gouvernement doit se resserrer» (l.415) — o número de chefes diminui à medida que o povo aumenta. Mas — e o capítulo é honesto quanto ao trade-off — «je ne parle ici que de la force rélative du Gouvernement, & non de sa rectitude»: quanto mais numeroso o magistrado, mais a vontade de corpo se aproxima da geral; «ainsi l'on perd d'un côté ce qu'on peut gagner de l'autre» (l.416). «l'art du Législateur est de savoir fixer le point où la force & la volonté du Gouvernement, toujours en proportion réciproque, se combinent dans le rapport le plus avantageux à l'Etat» (l.416).
 
 **Categorias e conceitos mobilizados.** força relativa × força absoluta; três vontades (individual, de corpo, geral); concentração de poder; retidão × força; ponto ótimo do legislador.
 
@@ -837,11 +837,11 @@ O capítulo termina com uma advertência metodológica sobre a disputa clássica
 ## Livre III, Chapitre IV — De la démocratie
 **Argumento do capítulo.** O capítulo começa pela objeção mais óbvia ao governo do povo: «celui qui fait la loi sait mieux que personne comment elle doit être éxecutée & interprêtée» — pareceria então que não há melhor constituição que aquela em que o poder executivo se junta ao legislativo (l.429). Rousseau concede e recusa: «c'est cela même qui rend ce Gouvernement insuffisant à certains égards, parce que les choses qui doivent être distinguées ne le sont pas» — e quando Príncipe e Soberano são a mesma pessoa, forma-se «un Gouvernement sans Gouvernement» (l.429).
 
-A razão da recusa é a corrupção do legislador: «rien n'est plus dangereux que l'influence des intérêts privés dans les affaires publiques», e «l'abus des loix par le Gouvernement est um mal moindre que la corruption du Législateur» (l.430). Quando o Estado é alterado em sua substância, «toute réforme devient impossible» (l.430).
+A razão da recusa é a corrupção do legislador: «rien n'est plus dangereux que l'influence des intérêts privés dans les affaires publiques» (l. 430), e «l'abus des loix par le Gouvernement est um mal moindre que la corruption du Législateur» (l.430). Quando o Estado é alterado em sua substância, «toute réforme devient impossible» (l.430).
 
 Segue-se o veredicto, e é sem meias-palavras: «à prendre le terme dans la rigueur de l'acception, il n'a jamais existé de véritable Démocratie, & il n'en existera jamais» (l.431). A razão é natural: «il est contre l'ordre naturel que le grand nombre gouverne & que le petit soit gouverné» (l.431) — e é impossível que o povo permaneça incessantemente reunido para tratar dos negócios públicos.
 
-Se existisse, exigiria condições que Rousseau enumera: «premierement, un État très petit où le peuple soit facile à rassembler»; «une grande simplicité de mœurs»; «beaucoup d'égalité dans les rangs & dans les fortunes»; «enfin peu ou point de luxe» — porque o luxo «corrompt à la fois le riche & le pauvre, l'un par la possession l'autre par la convoitise» (l.433).
+Se existisse, exigiria condições que Rousseau enumera: «premierement, un État très petit où le peuple soit facile à rassembler» (l. 433); «une grande simplicité de mœurs» (l. 433); «beaucoup d'égalité dans les rangs & dans les fortunes» (l. 433); «enfin peu ou point de luxe» (l. 433) — porque o luxo «corrompt à la fois le riche & le pauvre, l'un par la possession l'autre par la convoitise» (l.433).
 
 Vem então a nota sobre Montesquieu, e Rousseau a faz com respeito e sem concessão: «un Auteur célebre a donné la vertu pour principe à la République» (l.434); mas, «faute d'avoir fait les distinctions nécessaires, ce beau génie a manqué souvent de justesse, quelquefois de clarté» — não viu que, sendo a autoridade soberana em toda parte a mesma, o mesmo princípio deve vigorar em todo Estado bem constituído, «plus ou moins, il est vrai, selon la forme du Gouvernement» (l.434).
 
@@ -857,13 +857,13 @@ O fecho é duplo. Primeiro a advertência: não há governo tão sujeito a guerr
 3. «S'il y avoit un peuple de Dieux, il se gouverneroit Démocratiquement» (l.436) — Se houvesse um povo de Deuses, governar-se-ia Democraticamente.
 
 ## Livre III, Chapitre V — De l'aristocratie
-**Argumento do capítulo — e um limite declarado.** Há aqui duas pessoas morais distintas — o Governo e o Soberano — e portanto duas vontades gerais: uma em relação a todos os cidadãos, outra só para os membros da administração (l.439). Daí a regra: «bien que le Gouvernement puisse régler sa police intérieure comme il lui plait, il ne peut jamais parler au peuple qu'au nom du Souverain, c'est-à-dire au nom do povo mesmo» (l.439) — «ce qu'il ne faut jamais oublier».
+**Argumento do capítulo — e um limite declarado.** Há aqui duas pessoas morais distintas — o Governo e o Soberano — e portanto duas vontades gerais: uma em relação a todos os cidadãos, outra só para os membros da administração (l.439). Daí a regra: «bien que le Gouvernement puisse régler sa police intérieure comme il lui plait, il ne peut jamais parler au peuple qu'au nom du Souverain, c'est-à-dire au nom du peuple même» (l.439) — «ce qu'il ne faut jamais oublier».
 
 Rousseau apresenta então a aristocracia como forma **histórica** antes de ser forma classificatória. «Les premieres sociétés se gouvernerent aristocratiquement»: os chefes de família deliberavam entre si os negócios públicos, e os jovens cediam sem pena à autoridade da experiência — daí os nomes de sacerdotes, anciãos, senado, gerontes (l.440). E o exemplo etnográfico: «les sauvages de l'amérique septentrionale se gouvernent encore ainsi de nos jours, & sont très bien gouvernés» (l.440).
 
 A transformação é a da desigualdade: «à mésure que l'inégalité d'institution l'emporta sur l'inégalité naturelle, la richesse ou la puissance fut préférée à l'âge, & l'Aristocratie devint élective» (l.441). Depois, transmitido o poder com os bens do paio aos filhos, «rendant les familles patriciennes, rendit le Gouvernement héréditaire, & l'on vit des Sénateurs de vingt ans» (l.441).
 
-A tipologia final é de três aristocracias: «naturelle, élective, héréditaire» — e o julgamento vem na mesma linha: «la premiere ne convient qu'à des peuples simples ; la troisieme est le pire de tous les Gouvernemens. La deuxieme est le meilleur : c'est l'Aristocratie proprement dite» (l.442).
+A tipologia final é de três aristocracias: «naturelle, élective, héréditaire» (l. 442) — e o julgamento vem na mesma linha: «la premiere ne convient qu'à des peuples simples ; la troisieme est le pire de tous les Gouvernemens. La deuxieme est le meilleur : c'est l'Aristocratie proprement dite» (l.442).
 
 **Limite declarado desta seção.** O capítulo **não está completo neste bloco**: o texto termina em l.442, na classificação das três aristocracias. A discussão que Rousseau faz em seguida — sobre a aristocracia eletiva, a proporção entre governantes e governados e a assembleia — está fora da faixa lida. O que se afirma aqui é só o que o trecho sustenta.
 
@@ -895,7 +895,7 @@ Governo monárquico como pessoa física; inversão da representação (indivídu
 
 **Achados com âncora.**
 
-- A concentração dos "reSortes" numa só mão produz o máximo de força com o mínimo de esforço, mas dirige esse máximo a um fim que não é a felicidade pública (l.453; l.454).
+- A concentração dos "reSortes" numa só mão produz o máximo de força com o mínimo de esforço, mas dirige esse máximo a um fim que não é a felicidade pública (cf. l.453; l.454).
 - Rousseau formula o interesse do príncipe como estruturalmente oposto ao do povo, e não como acidente moral: o povo fraco é o interesse "primário" e "imediatamente útil" (l.455).
 - A monarquia exige Estados grandes, e Estados grandes exigem ordens intermediárias que nenhum Estado pequeno suporta (l.456).
 
@@ -945,7 +945,7 @@ Sobretrabalho e supérfluo (l.478); excedente do trabalho como condição do est
 
 **Achados com âncora.**
 
-- O critério do governo legítimo-adequado deixa o plano moral e passa a ser o excedente: é o supérfluo do trabalho que sustenta o público (l.478), e a sua variação comanda a forma (l.479, l.483).
+- O critério do governo legítimo-adequado deixa o plano moral e passa a ser o excedente: é o supérfluo do trabalho que sustenta o público (l.478), e a sua variação comanda a forma (cf. l.479, l.483).
 - A carga fiscal é medida em percurso, não em montante: "não é sobre a quantidade das imposições que se deve medir essa carga, mas sobre o caminho que elas têm a fazer" (l.480).
 - A monarquia aparece aqui justificada por função econômica — absorver o excedente pelo luxo do Príncipe (l.483) — e isso contradiz o tom de condenação dos capítulos anteriores; a ficha registra a tensão sem resolvê-la.
 
@@ -1049,7 +1049,7 @@ Soberania como exercício legislativo em assembleia; quimera como historicamente
 **Achados com âncora.**
 
 - A demonstração é deliberadamente indireta: não se prova o direito, mas se refuta a impossibilidade prática pelo exemplo romano (l.523–l.524).
-- O emprego de números — «quatre cent mille Citoyens portans armes» e «plus de quatre millions de Citoyens» (l.523), grafados por extenso por Rousseau — sustenta o argumento do capítulo IX, que fizera da população o critério (l.498).
+- O emprego de números — «quatre cent mille Citoyens portans armes» (l. 523) e «plus de quatre millions de Citoyens» (l.523), grafados por extenso por Rousseau — sustenta o argumento do capítulo IX, que fizera da população o critério (l.498).
 - A tese "os homens mudaram de natureza?" (l.521) desloca a questão da viabilidade do terreno institucional para o dos vícios e preconceitos: a assembleia torna-se questão de vontade, não de escala.
 
 **Citações-chave.**
@@ -1140,7 +1140,7 @@ Instituição × contrato; separação legislativo/executivo pela natureza dos a
 
 - A tese "limitar a autoridade suprema é destruí-la" (l.560) é a chave da recusa de qualquer pacto de sujeição — inclusive dos que fundam governos por tratado.
 - O argumento da "lei de natureza sem garantia" (l.562) mostra que o problema do contrato povo–governo é de enforcement, não apenas de dignidade.
-- A distinção ato geral/ato particular (l.557, l.561) é o instrumento que permite instituir o governo sem contrato: ele é lei seguida de ato particular.
+- A distinção ato geral/ato particular (cf. l.557, l.561) é o instrumento que permite instituir o governo sem contrato: ele é lei seguida de ato particular.
 
 **Citações-chave.**
 
@@ -1157,7 +1157,7 @@ A dificuldade é então formulada: como ter um ato de Governo antes que o Govern
 
 Para provar que não é subtileza especulativa, Rousseau dá o exemplo do Parlamento inglês: a Câmara baixa se converte em grande Comitê e depois se reporta a si mesma o que regulou sob outro título (l.571). Daí a vantagem do Governo Democrático: poder ser estabelecido de fato por um simples ato da vontade geral — e não é possível instituir o Governo de nenhuma outra maneira legítima (l.572).
 
-É por isso que o capítulo não descreve o governo como nascendo de um pacto, mas como resultado de uma operação em que o próprio povo, sem deixar de ser Soberano, se põe provisoriamente na condição de magistrado para nomear os que governarão em seu nome (l.570; l.571).
+É por isso que o capítulo não descreve o governo como nascendo de um pacto, mas como resultado de uma operação em que o próprio povo, sem deixar de ser Soberano, se põe provisoriamente na condição de magistrado para nomear os que governarão em seu nome (cf. l.570; l.571).
 
 **Categorias e conceitos mobilizados.**
 
@@ -1281,14 +1281,14 @@ Escolha × sorte; ato complexo de eleição; função do Governo × função da 
 
 ## Síntese para a ficha do eixo Soberania Social
 
-Rousseau entra no eixo como **teórico da soberania como exercício e não como posse**: (i) a soberania é inalienável e indivisível e não admite representação (l.532; l.547); (ii) o governo é delegação revogável de oficiais, não contrato com amos (l.559–l.563; l.575); (iii) a lei só existe se ratificada pelo povo em pessoa (l.547); (iv) o meio de conservação é a assembleia periódica automática, aberta por duas perguntas obrigatórias (l.528–l.530; l.580–l.582); (v) a vontade geral é indestrutível, mas pode ser muda e iludida (l.598–l.599). O bloco também registra os limites do próprio Rousseau: a lei climática que naturaliza formas de governo (l.481–l.484), a concessão sobre a escravidão antiga (l.552) e a dificuldade de sustentar a liberdade do vencido numa votação (l.610–l.611). Para uso no eixo, o núcleo operatório está em Livre III, cap. XV–XVIII e Livre IV, cap. I–II.
+Rousseau entra no eixo como **teórico da soberania como exercício e não como posse**: (i) a soberania é inalienável e indivisível e não admite representação (cf. l.532; l.547); (ii) o governo é delegação revogável de oficiais, não contrato com amos (l.559–l.563; l.575); (iii) a lei só existe se ratificada pelo povo em pessoa (l.547); (iv) o meio de conservação é a assembleia periódica automática, aberta por duas perguntas obrigatórias (l.528–l.530; l.580–l.582); (v) a vontade geral é indestrutível, mas pode ser muda e iludida (l.598–l.599). O bloco também registra os limites do próprio Rousseau: a lei climática que naturaliza formas de governo (l.481–l.484), a concessão sobre a escravidão antiga (l.552) e a dificuldade de sustentar a liberdade do vencido numa votação (l.610–l.611). Para uso no eixo, o núcleo operatório está em Livre III, cap. XV–XVIII e Livre IV, cap. I–II.
 
 FAIXA=l.443 a l.619 · CAPITULOS=16 · PALAVRAS=9373
 
 **Fonte lida:** `ROUSSEAU-1762-blocoD.txt` (faixa declarada l.620–794; 163 âncoras, sem lacunas internas na faixa de corpo l.620–740).
 **Recorte:** fim do Livro III (Cap. IV em diante) + inteiro Livro IV (incluindo a religião civil), o desfecho da obra.
 **Eixo:** Soberania Social — Rousseau como componente teórico.
-**Nota de método:** o bloco traz apenas os marcadores `CHAPITRE N.` (l.626, 666, 676, 689, 699, 738), **sem os títulos**. Os títulos indicados abaixo são os canônicos da edição de 1762 e estão marcados como tal. As âncoras dos títulos aparecem como cabeçalhos, sem texto no arquivo.
+**Nota de método:** o bloco traz apenas os marcadores `CHAPITRE N.` (cf. l.626, 666, 676, 689, 699, 738), **sem os títulos**. Os títulos indicados abaixo são os canônicos da edição de 1762 e estão marcados como tal. As âncoras dos títulos aparecem como cabeçalhos, sem texto no arquivo.
 
 ---
 
@@ -1445,7 +1445,7 @@ A nota (l.765) faz a defesa metodológica mais importante do livro: não se deve
 
 - **Soberania é indivisível no seu princípio e limitada no seu exercício.** O capítulo da religião civil fixa o limite: o direito do Soberano «ne passe point […] les bornes de l’utilité publique» (l.731) — "não passa as fronteiras da utilidade pública" — e o que o excede deixa de ser soberania.
 - **A unidade política é a condição de todo o resto.** «l’Etat cessa d’être un» (l.708) — "O Estado cessou de ser um"; «Tout ce qui rompt l’unité sociale ne vaut rien» (l.717) — "nada do que rompe a unidade social vale"; «sans laquelle jamais État ni Gouvernement ne sera bien constitué» (l.713) — "sem a unidade política jamais Estado nem governo será bem constituído".
-- **Instituições de correção são necessárias e perigosas.** Tribunato (poder de impedir sem fazer, l.670) e ditadura (suspender sem legislar, l.681) são as duas peças de exceção; ambos se curam por limitação temporal e intermitência (l.674, l.688).
+- **Instituições de correção são necessárias e perigosas.** Tribunato (poder de impedir sem fazer, l.670) e ditadura (suspender sem legislar, l.681) são as duas peças de exceção; ambos se curam por limitação temporal e intermitência (cf. l.674, l.688).
 - **Opinião e costumes são objeto de governo indireto.** A legislação produz as opiniões (l.694); a censura conserva mas não restaura (l.695).
 - **A soberania exige generalidade efetiva, não formal.** Toda exclusão formal rompe a generalidade (l.747); nenhum tem demais, todos têm algo (l.746).
 
@@ -1463,7 +1463,7 @@ ORIGINAIS_INSERIDOS=108 · SEM_ORIGINAL=0
 simultâneas — da vontade e do objeto (l.307); que a soberania é inalienável e indivisível porque a
 vontade ou é geral ou não é (l.268); que o governo é comissão revogável e não contrato (l.385); que o
 fim de toda legislação é liberdade e igualdade, com igualdade definida como proibição de compra e venda
-de pessoas (l.355–356); que a coação legítima existe para impedir a dependência pessoal (l.236, l.365).
+de pessoas (l.355–356); que a coação legítima existe para impedir a dependência pessoal (cf. l.236, l.365).
 
 **O que permite afirmar com ressalva.** Tudo o que Rousseau apresenta como exemplo histórico — Esparta,
 Roma, os comícios, Licurgo, Sólon. São exemplos mobilizados para sustentar um argumento, não pesquisa
