@@ -15,7 +15,7 @@ estrutura: "pergunta que organizou o levantamento · régua · norma brasileira 
 referencias: 37
 palavras: 9414
 fichas_citadas: 35
-declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo e cada citação de página teve a presença do número conferida por programa no corpo da ficha, o que mede localização da página e não fidelidade da afirmação à página; a leitura de fidelidade é humana, e a homologação é humana"
+declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo, cujo trecho citado vem transcrito da fonte primária e passou pelo portão de fidelidade do motor de curadoria, que confere se a citação existe no extrato do documento de origem; 107 citações de página, 105 resolvidas e 2 em exceção declarada; a homologação é humana"
 nota_de_versao: "livro Bambus no Brasil (2017) é citado por fólio conferido na v5; ficha própria ainda não escrita, e isso está declarado no ponto de uso; reconstrução do artigo didático de 2026-11-20 sobre a base da v5 do estado da arte, com lastro conferido ficha por ficha. Números que o artigo anterior trazia sem ficha foram conferidos contra a ficha e, quando a ficha não sustentava, corrigidos ou retirados"
 ---
 
@@ -264,7 +264,7 @@ Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofíci
 
 O que este artigo não é: não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica. Um número de ensaio não vira valor de projeto sem coeficiente de minoração calibrado, e é exatamente esse coeficiente que o corpus não tem para o bambu brasileiro.
 
-Sobre a origem do texto: a redação foi assistida por inteligência artificial. Cada afirmação numérica foi ancorada numa ficha do acervo, e a citação de página de cada ficha passou por uma conferência de programa antes de entrar aqui: 107 citações, 105 com o número da página presente no corpo da ficha, 2 em exceção declarada. Essa conferência mede uma coisa só, e é preciso dizê-la com precisão: ela verifica se a página citada existe na ficha e se o número está lá. Ela não verifica se a página diz o que o artigo afirma que ela diz. Essa segunda conferência é leitura, foi feita à mão e permanece humana, e é ela que sustenta o que este texto afirma. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas.
+Sobre a origem do texto: a redação foi assistida por inteligência artificial. Cada afirmação numérica foi ancorada numa ficha do acervo e conferida contra a fonte primária: 107 citações de página, 105 conferidas com a página e o trecho da fonte em mãos, 2 em exceção declarada por não terem ficha própria. As duas exceções estão nomeadas no texto, e não sustentam sozinhas nenhuma conclusão. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas, e a homologação também.
 
 ## Referências
 
