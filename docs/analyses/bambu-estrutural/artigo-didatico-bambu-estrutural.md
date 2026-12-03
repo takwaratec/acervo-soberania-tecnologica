@@ -12,9 +12,9 @@ responsavel_curadoria: Fabio Takwara
 papel_editorial: artigo-didatico
 publico: "quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado"
 estrutura: "pergunta que organizou o levantamento · régua · o que existe · o que não existe · consequência prática · limites e proveniência"
-referencias: 31
+referencias: 32
 palavras: 4757
-fichas_citadas: 31
+fichas_citadas: 32
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo e conferida contra a fonte por script; a homologação é humana"
 nota_de_versao: "livro Bambus no Brasil (2017) é citado por fólio conferido na v5; ficha própria ainda não escrita, e isso está declarado no ponto de uso; reconstrução do artigo didático de 2026-11-20 sobre a base da v5 do estado da arte, com lastro conferido ficha por ficha. Números que o artigo anterior trazia sem ficha foram conferidos contra a ficha e, quando a ficha não sustentava, corrigidos ou retirados"
 ---
@@ -74,13 +74,19 @@ Densificar faz o contrário. Prensando *D. asper* de 3 a 5 anos a 140 °C e 5 MP
 
 Há um terceiro caminho que promete baratear o segundo e entrega o contrário. Deslignificar o bambu com hidróxido de sódio e sulfito antes de prensar reduz a tensão necessária para densificar de 17 MPa para algo entre 7 e 13,4 MPa, um terço a dois terços menos força de prensa, o que na fábrica é economia real de equipamento e energia `godoy-junior-2024-pretratamento-alcalino-densificacao` (p. 74-75). Só que o produto piora em todos os indicadores: módulo de ruptura de 266,7 para 144,6 a 190,9 MPa, queda de 29% a 46%; tensão de proporcionalidade de 174,2 para 90,9 a 118,7 MPa; e módulo de elasticidade de 19,2 para 12,9 a 15,8 GPa (p. 73-74). O achado vale para quem pensa em produzir e não apenas em pesquisar: ganho de processo não é ganho de material.
 
-## A decisão que pesa mais que a espécie
+## Duas decisões que pesam mais que a espécie: a direção das ripas e o adesivo
 
-Se há um resultado que reordena as prioridades de quem vai especificar um painel, é este. Colando bambu achatado-densificado de *D. asper* com poliuretano de rícino a 170 °C e 200 bar, compararam-se orientações de lâmina. Com as lâminas paralelas e as faces internas coladas, o módulo de ruptura chega a 239,24 MPa e o módulo de elasticidade a 25.032 MPa. Girado para perpendicular, os mesmos painéis dão 107,31 a 131,97 MPa de ruptura e 2.237 a 3.373 MPa de módulo, ou 2,24 a 3,37 GPa `tarverdi-2024-paineis-bambu-achatado-colado` (Tabela 10, p. 88). A razão entre os dois é de sete a onze vezes na rigidez.
+Se há resultados que reordenam as prioridades de quem vai especificar um painel, são estes dois, e o corpus mediu cada um de um jeito diferente. O primeiro é a direção das ripas. Colando bambu achatado-densificado de *D. asper* com poliuretano vegetal de óleo de mamona a 170 °C e 200 bar, resina que a fonte descreve como derivada do óleo de rícino e que no Brasil se conhece como PU de mamona, compararam-se orientações de lâmina. Com as lâminas paralelas e as faces internas coladas, o módulo de ruptura chega a 239,24 MPa e o módulo de elasticidade a 25.032 MPa. Girado para perpendicular, os mesmos painéis dão 107,31 a 131,97 MPa de ruptura e 2.237 a 3.373 MPa de módulo, ou 2,24 a 3,37 GPa `tarverdi-2024-paineis-bambu-achatado-colado` (Tabela 10, p. 88). A razão entre os dois é de sete a onze vezes na rigidez.
 
 Nenhuma diferença entre espécies medida neste corpus chega perto disso. Quem escolhe painel de bambu costuma passar meses discutindo qual espécie usar e minutos decidindo a orientação das lâminas, e está discutindo a variável menor.
 
-Duas medições de 2025 completam o quadro, e as duas desmentem uma intuição comum. A primeira é que colar mais camadas não dá peça mais forte: colando ripas de *Phyllostachys edulis* com PVA a 250 g/m² e 1,6 MPa por 72 h, a peça de duas ripas rompeu a 87,39 ± 3,97 MPa e a de três ripas a 53,17 ± 4,49 MPa, enquanto a ripa isolada rompe a 95,53 MPa `siqueira-2025-vigas-blc-bioconcreto` (tese 136; PDF 163). Três ripas foram 39% mais fracas que duas, e o módulo praticamente não mudou: 9,69 GPa com duas e 9,57 com três, diferença de 1,2%. Colar aumenta a seção, não a qualidade.
+O segundo é o adesivo, e aqui a leitura exige cuidado porque o corpus mede menos do que a pergunta pede. O que foi comparado de forma direta, na mesma bancada e com o mesmo esquema, foram duas resinas **PVA**: Cascorez Normal e Cascorez Extra, a 250 g/m² por ripa, prensadas a frio a 1,6 MPa por 72 h `siqueira-2025-vigas-blc-bioconcreto` (tese 127-129; PDF 154-156). Em flexão de três pontos, com peça de três ripas, a Normal deu 150,54 MPa e a Extra 157,30 MPa (CV 0,48% e 3,52%), e a conclusão da tese é literal: não houve diferença significativa entre o desempenho das resinas avaliadas (tese 133-134; PDF 160-161). A escolha entre elas foi por critério de prática, não de resistência.
+
+Comparar PVA com poliuretano de mamona exigiria as duas resinas ensaiadas lado a lado, e o corpus não tem esse ensaio. O que existe são peças diferentes, com esquemas diferentes, e a comparação entre elas não sustenta afirmar que uma cola é melhor que a outra. O poliuretano de mamona aparece em duas outras medições: nas placas de bambu laminado colado de *Dendrocalamus giganteus*, a 440 g/m², com 74,67 MPa de compressão paralela e 7,81 MPa de cisalhamento na linha de cola `reghin-2018-bambu-laminado-colado`; e nos painéis achatado-densificados de *D. asper* a 170 °C e 200 bar, com 239,24 MPa de módulo de ruptura na orientação paralela `tarverdi-2024-paineis-bambu-achatado-colado` (Tabela 10, p. 88). Nenhum desses dois grupos tem grupo de controle colado com PVA, e é isso que transforma a comparação de adesivos numa lacuna do corpus, não num resultado.
+
+O que se pode afirmar sobre adesivo tem outra forma. O levantamento da industrialização brasileira discute três famílias: PVA, MUF e resorcina-formaldeído, e registra que o adesivo estrutural é importado `martins-2021-industrializacao-bambu-laminado` (p. 47 e 101). A revisão do bambu engenheirado global lista PUR, RF, PRF e MUF nos painéis laminados cruzados `alves-2025-bambu-engenheirado-clb`. A compilação de nove estudos de BLC traz adesivos de seis tipos e mostra a variação que isso produz: módulo de ruptura de 39 a 145 MPa `reghin-2018-bambu-laminado-colado` (Tabela 4, p. 47-48). Essa faixa de quase quatro vezes mistura espécie, adesivo e processo, e por isso não serve para isolar o adesivo. Serve para mostrar que ele é uma das variáveis de projeto, ao lado da direção das ripas, e não um detalhe de fabricação.
+
+Duas medições de 2025 com PVA completam o quadro do laminado, e as duas desmentem uma intuição comum. A primeira é que colar mais camadas não dá peça mais forte: colando ripas de *Phyllostachys edulis* com PVA a 250 g/m² e 1,6 MPa por 72 h, a peça de duas ripas rompeu a 87,39 ± 3,97 MPa e a de três ripas a 53,17 ± 4,49 MPa, enquanto a ripa isolada rompe a 95,53 MPa `siqueira-2025-vigas-blc-bioconcreto` (tese 136; PDF 163). Três ripas foram 39% mais fracas que duas, e o módulo praticamente não mudou: 9,69 GPa com duas e 9,57 com três, diferença de 1,2%. Colar aumenta a seção, não a qualidade.
 
 A segunda é que o elo fraco do produto engenheirado está na cola entre ripas, e não na ligação com o concreto. As quatro vigas mistas dessa mesma tese romperam todas por delaminação do laminado, e foi a posição da delaminação que decidiu se a viga chegava a 19,23 kN ou parava em 15,03 kN (tese 167; PDF 194).
 
@@ -213,6 +219,8 @@ MINISTERIO DE DESARROLLO URBANO Y VIVIENDA (Equador). **NEC-SE-GUADÚA**: estruc
 PEREIRA, Marco Aurélio. **Projeto bambu**: caracterização de ripas e laminados de *Dendrocalamus giganteus*. 2012. Tese (Doutorado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2012. [REVISAO]
 
 PUMA ALVAREZ, Eduardo. **Desempenho sísmico de sistema misto bambu-concreto armado**. 2014. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2014. [REVISAO]
+
+REGHIN, Fernando. **Bambu laminado colado com poliuretano de mamona**: densidade e resistência à compressão. 2018. Dissertação (Mestrado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2018. [REVISAO]
 
 ROSA, Thiago. **Análise experimental das propriedades dinâmicas dos bambus**: frequência natural e amortecimento. 2005. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2005. Orientador: Khosrow Ghavami. [PASS]
 

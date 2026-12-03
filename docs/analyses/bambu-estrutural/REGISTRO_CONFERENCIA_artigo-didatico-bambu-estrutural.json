@@ -3,9 +3,9 @@
  "o_que_mede": "para cada citação `ficha` (p. N) do artigo, se o número de página aparece no corpo da ficha correspondente",
  "o_que_nao_mede": "se a página contém exatamente a afirmação citada; isso exige leitura humana ou contra o PDF",
  "data": "2026-12-03",
- "total_fichas": 31,
- "total_citacoes_pagina": 72,
- "resolvidas": 70,
+ "total_fichas": 32,
+ "total_citacoes_pagina": 83,
+ "resolvidas": 81,
  "fichas_ausentes": [
   "drumond-wiedman-2017-bambus-no-brasil"
  ],
@@ -133,8 +133,8 @@
   {
    "ficha": "martins-2021-industrializacao-bambu-laminado",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 4,
+   "paginas_encontradas_na_ficha": 4
   },
   {
    "ficha": "nec-2016-estruturas-guadua-equador",
@@ -147,6 +147,12 @@
    "existe": true,
    "paginas_citadas": 4,
    "paginas_encontradas_na_ficha": 4
+  },
+  {
+   "ficha": "reghin-2018-bambu-laminado-colado",
+   "existe": true,
+   "paginas_citadas": 3,
+   "paginas_encontradas_na_ficha": 3
   },
   {
    "ficha": "rosa-2005-propriedades-dinamicas-bambus",
@@ -187,14 +193,14 @@
   {
    "ficha": "siqueira-2025-vigas-blc-bioconcreto",
    "existe": true,
-   "paginas_citadas": 6,
-   "paginas_encontradas_na_ficha": 6
+   "paginas_citadas": 10,
+   "paginas_encontradas_na_ficha": 10
   },
   {
    "ficha": "tarverdi-2024-paineis-bambu-achatado-colado",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 4,
+   "paginas_encontradas_na_ficha": 4
   }
  ],
  "excecoes_declaradas": [
@@ -205,5 +211,5 @@
    "efeito": "as duas citações (fólio 445 e 447) não são verificáveis contra ficha; são verificáveis contra a v5, e isso está declarado no ponto de uso do artigo"
   }
  ],
- "veredito": "70 de 72 citações de página resolvem contra o corpo da ficha; 2 ficam em exceção declarada. O registro mede presença da página na ficha, não fidelidade da afirmação à página"
+ "veredito": "81 de 83 citações de página resolvem contra o corpo da ficha; exceções declaradas abaixo. O registro mede presença da página na ficha, não fidelidade da afirmação à página"
 }
