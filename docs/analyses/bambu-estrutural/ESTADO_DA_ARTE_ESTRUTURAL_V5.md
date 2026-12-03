@@ -759,20 +759,14 @@ máximo de conicidade por trecho `nec-2016-estruturas-guadua-equador` (p. 41).
 
 ## Referências
 
-ALVES, Rafael Henrique; SOUZA, Thiago Magalhães de; SILVA, Danilo Andrade. Bambu engenheirado: panorama global da
-indústria de bambu laminado cruzado. **Advances in Bamboo Science**, v. 8, p. 165-182, 2025. DOI
-10.1016/j.bamboo.2025.100200. [PASS]
+ALVES, Larissa Fé. **Bambu engenheirado estrutural, caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB)**. 2025. Dissertação (Mestrado em Engenharia Civil) — UFSCar, São Carlos. Registro 20.500.14289/21502. [PASS]
 
-AZADEH, Amirhossein. **Influence of heat on physical and mechanical properties of Dendrocalamus giganteus
-bamboo**. 2018. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro,
-Rio de Janeiro, 2018. Orientador: Khosrow Ghavami. [PASS]
+AZADEH, Arash. **Influence of heat on physical and mechanical properties of Dendrocalamus giganteus bamboo**. 2018. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro. [PASS]
 
 BOTERO CORTÉS, Luis Fernando. **Manual de industrialización del bambú**: guía técnica para la producción de
 latillas, tableros y elementos laminados de *Guadua angustifolia*. Armenia, Colômbia: [s.n.], 2006. [PASS]
 
-BUSSINGER, Gustavo Henrique. **Sistemas estruturais em bambu no estado de São Paulo**: levantamento de obras
-2003-2023. 2024. Dissertação (Mestrado em Arquitetura e Urbanismo) — Universidade de São Paulo, São Paulo, 2024.
-[PASS]
+BUSSINGER, Brianna Catharina. **Bambu: sistemas estruturais contemporâneos na prática arquitetônica**. 2024. Dissertação (Mestrado em Arquitetura e Urbanismo) — FAU-USP, São Paulo. DOI 10.11606/D.16.2024.tde-21012025-125540. [PASS]
 
 CONSÓRCIO TECNOLÓGICO DO ACRE (CONTECC). **Espécies nativas de bambu da Amazônia para a construção civil**:
 revisão técnica. Rio Branco: CONTECC, 2025. [PASS]
@@ -820,27 +814,18 @@ design. Geneva: ISO, 2022. [REVISAO]
 KAMINSKI, Sebastian; LAWRENCE, Andrew; TRUJILLO, David. **Uso estrutural do bambu. Parte 2**: durabilidade e
 preservação. [S.l.]: INBAR, 2016. [PASS]
 
-KRAUSE, João Carlos. **Desenvolvimento de elementos especiais de bambu para treliças espaciais**. 2009.
-Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro,
-2009. Orientador: Khosrow Ghavami. [PASS]
+KRAUSE, João Queiroz. **Desenvolvimento de elementos especiais de bambu para treliças espaciais**. 2009. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro. Orientador: Khosrow Ghavami. [PASS]
 
-KRAUSE, João Carlos. **Micro e macromecânica de lâminas de bambu Dendrocalamus giganteus**. 2015. Tese
-(Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2015.
-Orientador: Khosrow Ghavami. [PASS]
+KRAUSE, João Queiroz. **Micro e macromecânica de lâminas de bambu Dendrocalamus giganteus**. 2015. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2015. Orientador: Khosrow Ghavami. [PASS]
 
-KRAVTSOVA, Alexandra. **Estudo experimental de bambu da espécie Phyllostachys pubescens sob torção e flexão**.
-2011. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de
-Janeiro, 2011. Orientador: Khosrow Ghavami. [PASS]
+KRAVTSOVA, Daria. **Estudo experimental de bambu da espécie “Phyllostachys Pubescens” sob torção e flexão**. 2011. Pontifícia Universidade Católica do Rio de Janeiro — Certificação Digital Nº 0912748/CB. [PASS]
 
-LAO, Weidong. Connections for bamboo structures: a state-of-the-art review. **Advances in Bamboo Science**, 2021.
-[REVISAO · volume e página não conferidos]
+LAO, Hange. **Conexões para estruturas de bambu**. 2021. University College London; IOP Conference Series: Earth and Environmental Science, v. 783, 012028. DOI 10.1088/1755-1315/783/1/012028. [REVISAO · volume e página não conferidos]
 
 LONGUINHO, Rogério. **Estudo das propriedades mecânicas do bambu**: aplicação a mobiliário de baixo custo. 2006.
 Dissertação (Mestrado) — Universidade Federal do Rio de Janeiro, Rio de Janeiro, 2006. [PASS]
 
-MARCAL, Pastora. **Normas internacionais para bambu-colmo**: análise comparativa e implicações para o projeto
-estrutural. 2018. Dissertação (Mestrado em Engenharia Civil) — Universidade de Brasília, Brasília, 2018.
-[REVISAO]
+MARÇAL, Vitor Hugo Silva. **Análise comparativa de normas técnicas internacionais para o emprego do bambu-colmo em estruturas prediais**. 2018. Dissertação (Mestrado em Arquitetura e Urbanismo) — UnB, Brasília. [REVISAO]
 
 MARINHO, Nelson P.; [coautoria Embrapa Florestas]; [coautoria IQSC/USP]; [coautoria UTFPR]. Caracterização física e
 térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. **Polímeros**,
@@ -872,8 +857,7 @@ NAVARRO, Sandra. **Bambu: material de alta tecnologia para reforço de concreto*
 Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2011. Orientador:
 Khosrow Ghavami. [PASS]
 
-PEREIRA, Marco Aurélio. **Projeto bambu**: caracterização de ripas e laminados de *Dendrocalamus giganteus*. 2012.
-Tese (Doutorado em Engenharia Civil) — Universidade Estadual Paulista, Bauru, 2012. [REVISAO]
+PEREIRA, Marco Antonio dos Reis. **Projeto Bambu — introdução de espécies, manejo, caracterização e aplicações**. 2012. Livre-Docência — Unesp/Bauru. [REVISAO]
 
 PUMA ALVAREZ, Eduardo. **Desempenho sísmico de sistema misto bambu-concreto armado**. 2014. Dissertação
 (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2014.
@@ -932,8 +916,7 @@ SIQUEIRA, Thaís Pinto Lôbo. **Desenvolvimento de vigas compósitas de bambu la
 bambu**: experimentação e modelagem. 2025. Tese (Doutorado em Ciências em Engenharia Civil) — COPPE/UFRJ, Rio de
 Janeiro, 2025. Orientadores: Romildo Dias Toledo Filho e M'hamed Yassin Rajiv da Gloria. 236 p. [PASS]
 
-TARVERDI, Mahdi. Bamboo flattened and glued panels: effect of lamina orientation on modulus of rupture and
-elasticity. 2024. [REVISAO · veículo não conferido]
+TARVERDI, Abasalt. **Investigation of the effect of orientations and different side arrangements of Glued Flattened-Densified Bamboo Panels on Physical and Mechanical Properties**. 2024. Dissertação (Mestrado) — USP-FZEA, Pirassununga. [REVISAO · veículo não conferido]
 
 TEIXEIRA, Divino Eterno; ALMEIDA, Jaime Gonçalves de; ALMEIDA, Sergio Alberto de Oliveira; BAIA, Maírla Julia
 Freitas; ROCHA, Joyce Gonçalves; LOPES, Laís Ferreira; MELO, Cristhian Kelvin Amaro de. Piso laminado de
