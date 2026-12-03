@@ -217,5 +217,9 @@
    "efeito": "as duas citações (fólio 445 e 447) não são verificáveis contra ficha; são verificáveis contra a v5, e isso está declarado no ponto de uso do artigo"
   }
  ],
- "veredito": "99 de 101 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada. Mede presença da página na ficha, não fidelidade da afirmação à página"
+ "veredito": "99 de 101 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada. Duas fontes externas não custodiadas, identificadas no texto e na bibliografia",
+ "fontes_externas_nao_custodiadas": [
+  "GOSS, Clint. Binding a flute... Flutopedia, 2026 (consultada em 2026-12-03)",
+  "YONEZAWA, Hiroshi. Shakuhachi kanri kouza... s.d. (consultada em 2026-12-03)"
+ ]
 }

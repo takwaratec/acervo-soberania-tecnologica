@@ -107,7 +107,11 @@ Isso abre duas saídas, e nenhuma das duas está resolvida no corpus. A primeira
 
 A segunda saída é trocar o componente que aperta. No lugar da braçadeira de prateleira, a própria amarração feita na confecção da conexão: cabo de aço ou fio sintético enrolado nas pontas do colmo ou junto ao nó, com as voltas se prendendo e formando um nó por baixo. Não é invenção recente nem exótica: a classificação de conexões de 2002 já trata a amarração por atrito como uma das quatro famílias, com tira de bambu, cipó, rattan, arame zincado e fita plástica entre os materiais citados `bambus-2002-conexoes-bambu` (p. 3 e 6-9), e a revisão de 2021 a mantém como família própria, chamada de lashing `lao-2021-conexoes-estruturas-bambu` (p. 3). A vantagem sobre a braçadeira rígida é que a amarração acompanha a variação do diâmetro em vez de resistir a ela, e não introduz um componente que enferruja dentro da peça. A desvantagem é a que a mesma literatura registra: a rigidez da amarração é justamente o eixo em que ela é mais fraca, e a força depende de habilidade de execução, não de torque controlado.
 
-**Sobre o nome do nó, este texto não pode afirmar nada.** O soberano descreve a amarração japonesa usada no shakuhachi para conter rachaduras com fio de náilon, em que as voltas se prendem e formam um nó por baixo, e pediu o nome técnico. Não localizei fonte no corpus, e a busca externa não foi feita. Escrever um nome aqui, sem fonte, seria adivinhar. A descrição funcional fica registrada, e o nome fica pendente de verificação.
+**A amarração que se fecha por baixo tem nome genérico, e o procedimento, não o nó, é o que a define.** A busca externa de 2026-12-03 não encontrou um nome próprio japonês para a amarração do shakuhachi: as oficinas japonesas chamam o serviço de ito-maki (糸巻き, enrolar o fio) ou, quando a tira é de rattan, de take-maki (籐巻き), e descrevem o fecho como a ponta sendo puxada para dentro das voltas já dadas, sem batizar o nó.
+
+O procedimento está documentado passo a passo, e é exatamente o que o soberano descreveu. Numa oficina japonesa, enrolam-se de cinco a seis voltas, deixa-se uma alça (a "orelha") sob as voltas seguintes, e no fim a ponta é passada pela alça e puxada, de modo que o nó inteiro deslize para baixo da amarração e desapareça; o fio é então cortado rente e fixado com adesivo de cianoacrilato (YONEZAWA, s.d., passos 8 a 19). Uma técnica americana de referência para flautas de bambu descreve o mesmo fecho com a mesma exigência: o nó fica embaixo da amarração e aparece como um ressalto na superfície, por isso deve ser posicionado nas costas do instrumento (GOSS, 2026).
+
+Em inglês, o nome genérico é tie-off sob as voltas. Em vocabulário de nós, o mecanismo é o de um nó que se trava por constrição: o constritor e suas variantes são os que a literatura de flauta recomenda quando se quer segurança e reajustabilidade (GOSS, 2026). O nome japonês próprio, se existir num manual de oficina não indexado, não foi localizado, e não será inventado aqui.
 
 Quem for usar amarração em conexão estrutural precisa de duas coisas que o corpus não tem: ensaio de capacidade da amarração e protocolo de execução que fixe número de voltas, diâmetro do fio, pré-tensão e critério de aceitação. Sem esses dois, a amarração é prática de campo com resultado empírico, não ligação estrutural calculável. O mesmo vale para a hipótese oposta, a de impermeabilizar a peça até que ela pare de responder à umidade: se ela se confirmar em ensaio, a braçadeira rígida deixa de ter o defeito que hoje tem, e a amarração deixa de ser necessária por esse motivo. As duas saídas apontam para o mesmo experimento que falta: medir o diâmetro do colmo ao longo de um ciclo anual, em condição tratada e não tratada.
 
@@ -182,13 +186,15 @@ Não use número de bancada como valor de projeto. Um módulo de ruptura de 311,
 
 Este artigo deriva do estado da arte da gaveta bambu-estrutural, versão 5, e cobre as 52 obras que ali estão citadas com fonte custodiada. Das 52, 33 tiveram a ficha comprovada no original, 17 seguem em revisão de ficha com a dúvida declarada, 2 são de área vizinha ao objeto e 2 são externas, conhecidas por resumo e não custodiadas. Onde a ficha está em revisão, o número entra com a ressalva na própria bibliografia deste texto.
 
+Duas fontes deste artigo são externas ao corpus e não estão custodiadas: o procedimento de amarração de Yonezawa (oficina japonesa, publicado em sítio próprio) e a referência técnica de Goss (Flutopedia). As duas foram consultadas em 2026-12-03 para o parágrafo sobre amarração, entram identificadas no texto e não foram incorporadas como ficha do Acervo.
+
 O que este artigo não é: não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica. Um número de ensaio não vira valor de projeto sem coeficiente de minoração calibrado, e é exatamente esse coeficiente que o corpus não tem para o bambu brasileiro.
 
 Sobre a origem do texto: a redação foi assistida por inteligência artificial, e cada afirmação numérica foi ancorada numa ficha do acervo e conferida contra a fonte por programa antes de entrar aqui. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas.
 
 ## Referências
 
-As entradas abaixo seguem a ABNT NBR 6023 e são as mesmas da bibliografia da versão 5 do estado da arte, restritas às obras efetivamente citadas neste artigo.
+As entradas abaixo seguem a ABNT NBR 6023 e são as mesmas da bibliografia da versão 5 do estado da arte, restritas às obras efetivamente citadas neste artigo. As duas últimas são externas e estão identificadas como não custodiadas.
 
 ALVES, Rafael Henrique; SOUZA, Thiago Magalhães de; SILVA, Danilo Andrade. Bambu engenheirado: panorama global da indústria de bambu laminado cruzado. **Advances in Bamboo Science**, v. 8, p. 165-182, 2025. DOI 10.1016/j.bamboo.2025.100200. [PASS]
 
@@ -255,3 +261,7 @@ SÁNCHEZ CRUZ, Martha Lissette. **Caracterização física e mecânica de colmos
 TARVERDI, Mahdi. Bamboo flattened and glued panels: effect of lamina orientation on modulus of rupture and elasticity. 2024. [REVISAO · veículo não conferido]
 
 TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian et al. **Manual for the design of bamboo structures according to ISO 22156**. [S.l.]: INBAR; IStructE, 2025. [PASS]
+
+GOSS, Clint. **Binding a flute to repair or prevent cracking**. Flutopedia, versão 4.25, 2026. Disponível em: https://www.flutopedia.com/binding.htm. Acesso em: 3 dez. 2026. [fonte externa, não custodiada]
+
+YONEZAWA, Hiroshi. **Shakuhachi kanri kouza: tetsu no shuuri teijun** [Curso de manutenção do shakuhachi: procedimento de reparo de rachaduras]. Sítio do autor, s.d. Disponível em: http://yonezawa.art.coocan.jp/shuuri-tejun.htm. Acesso em: 3 dez. 2026. [fonte externa, não custodiada]
