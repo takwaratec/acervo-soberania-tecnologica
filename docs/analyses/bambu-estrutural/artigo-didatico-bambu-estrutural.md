@@ -11,11 +11,11 @@ data_redacao: 2026-12-03
 responsavel_curadoria: Fabio Takwara
 papel_editorial: artigo-didatico
 publico: "quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado"
-estrutura: "pergunta que organizou o levantamento · régua · o que existe · o que não existe · consequência prática · limites e proveniência"
+estrutura: "pergunta que organizou o levantamento · régua · norma brasileira · três decisões · o que existe · o que o corpus não mede · evidência e hipótese · limites e proveniência"
 referencias: 37
-palavras: 8921
+palavras: 9414
 fichas_citadas: 35
-declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo e conferida contra a fonte por script; a homologação é humana"
+declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo e cada citação de página teve a presença do número conferida por programa no corpo da ficha, o que mede localização da página e não fidelidade da afirmação à página; a leitura de fidelidade é humana, e a homologação é humana"
 nota_de_versao: "livro Bambus no Brasil (2017) é citado por fólio conferido na v5; ficha própria ainda não escrita, e isso está declarado no ponto de uso; reconstrução do artigo didático de 2026-11-20 sobre a base da v5 do estado da arte, com lastro conferido ficha por ficha. Números que o artigo anterior trazia sem ficha foram conferidos contra a ficha e, quando a ficha não sustentava, corrigidos ou retirados"
 ---
 
@@ -29,12 +29,27 @@ A pergunta útil, então, deixa de ser "quanto resiste o bambu" e passa a ser "s
 
 ## A régua, antes de qualquer número
 
-Uma tensão é uma força dividida por uma área, e a unidade é o megapascal, escrito MPa. Um MPa equivale a dez quilos apoiados em cada centímetro quadrado, então 60 MPa significa seiscentos quilos em cada centímetro quadrado de seção. Esse é o número que decide se uma peça trabalha com folga ou no limite.
+Quatro palavras deste texto serão confundidas entre si se não forem separadas agora, e a confusão custa caro em obra.
 
-A rigidez tem outra unidade, o gigapascal, que são mil MPa. A diferença entre tensão e rigidez importa: tensão é a força que a peça aguenta antes de romper, rigidez é o quanto ela se deforma enquanto a força é aplicada. Duas peças podem aguentar a mesma carga e vergar de forma completamente diferente, e é por isso que os dois números aparecem separados neste texto.
+**Tensão** é força dividida por área, e a unidade é o pascal, ou o seu múltiplo megapascal, escrito MPa. Um MPa equivale a dez quilos apoiados em cada centímetro quadrado, então 60 MPa significa seiscentos quilos em cada centímetro quadrado de seção.
+
+**Resistência** é a tensão correspondente a um limite: a tensão em que a peça rompe, escoa ou atinge a deformação que se convencionou aceitar. A resistência é sempre uma tensão, mas nem toda tensão é resistência, porque a peça pode estar trabalhando a 20 MPa de tensão enquanto sua resistência é 60 MPa.
+
+**O módulo de elasticidade** é a razão entre tensão e deformação específica dentro da faixa elástica, e a unidade é também o pascal, porque deformação específica não tem unidade. É uma propriedade do material, medida no ensaio.
+
+**A rigidez** é a resposta da peça, não apenas do material: depende do módulo, da geometria da seção, do comprimento, das condições de apoio e do ponto onde a carga é aplicada. A rigidez de uma viga tem unidade de força por deslocamento, como kN/mm, e não se confunde com a do material.
+
+O MPa e o GPa, portanto, não pertencem exclusivamente a ninguém: megapascal é unidade de tensão, de resistência e de módulo; gigapascal é a mesma unidade mil vezes maior.
 
 Uma última convenção, que vale para tudo o que vem depois. Os valores são de corpo de prova, pedaços cortados e ensaiados em laboratório, e não de peça de obra. Quando o texto diz que uma ripa de *Dendrocalamus giganteus* suporta 70,3 MPa de compressão paralela às fibras `pereira-2012-projeto-bambu` (p. 104), isso descreve aquele ensaio naquelas condições. Levar o número para uma viga de oito metros exige mais três decisões, que vêm a seguir.
 
+
+
+## A norma brasileira que existe, e o que ela não resolve
+
+Antes de seguir, uma delimitação que impede uma leitura errada deste texto. O Brasil tem norma para estrutura de bambu: a **ABNT NBR 16828** trata do projeto de estruturas de bambu, e é dela que sai o procedimento brasileiro para dimensionar uma peça, com suas verificações e seus coeficientes. O que este levantamento discute é outra camada: a caracterização do material, isto é, de onde vêm os valores de propriedade que alimentam essa conta.
+
+As duas coisas não se substituem. Que o corpus não tenha um valor característico com coeficiente calibrado para bambu brasileiro não significa que não exista procedimento normativo brasileiro de projeto; significa que o insumo numérico para esse procedimento é justamente o que falta medir com a sistemática que uma norma de projeto exige. Nada neste texto dispensa projeto com responsabilidade técnica, nem propõe que se dimensione por média de ensaio.
 
 ## As três decisões que vêm antes da conta
 
@@ -99,7 +114,7 @@ A segunda é que o elo fraco do produto engenheirado está na cola entre ripas, 
 
 Se há um assunto em que a literatura é unânime, é este. Uma revisão de conexões conclui que nenhuma solução de ligação reúne ao mesmo tempo capacidade, rigidez, durabilidade, facilidade construtiva e baixo custo `china-bamboo-connections-review-2019` (p. 720). Uma segunda revisão confirma e acrescenta o motivo: a geometria do colmo, cilíndrico, oco, de parede fina e variável, é o que impede a padronização industrial das conexões `lao-2021-conexoes-estruturas-bambu` (p. 1 e seguintes).
 
-O que se ganha ao investir nesse ponto é medido. Braçadeiras de aço elevam a rigidez em pelo menos 29% e a resistência em pelo menos 250% frente às ligações tradicionais e às injetadas com argamassa `lao-2021-conexoes-estruturas-bambu` (p. 5 e seguintes). O ganho é grande e vem de um componente que não é bambu.
+O que se ganha ao investir nesse ponto é medido. Braçadeiras de aço aparecem, numa revisão de 2021, com ganho de rigidez de 29% e de resistência de 250% em relação a ligações tradicionais e injetadas com argamassa `lao-2021-conexoes-estruturas-bambu` (p. 6). Esse percentual tem estatuto fraco, e é preciso dizer qual. A revisão é narrativa e tipológica, não ensaiou nada, e os números que publica são de segunda mão, transplantados dos estudos que cita sem reproduzir as condições de ensaio; a própria ficha registra que o único valor de capacidade da obra, 2830 N, aparece sem número de corpos de prova e sem modo de ruptura. O ganho existe e é grande, mas é relato de terceiro, não medição da revisão, e as configurações ensaiadas são as do estudo original, não ligações em geral. O ganho vem de um componente que não é bambu.
 
 Há um preço nesse ganho que o ensaio não cobra e a obra cobra. A braçadeira de aço parafusada aperta um colmo que muda de diâmetro com a umidade: incha na estação úmida e retrai na seca, e o torque aplicado em janeiro não é o mesmo aperto em julho. O efeito é conhecido na literatura de conexões há mais de duas décadas, e a causa está no material, não no parafuso: a ligação afrouxa porque o colmo expande e contrai `lao-2021-conexoes-estruturas-bambu` (p. 3). Numa ligação amarrada, o mesmo fenômeno aparece descrito como afrouxamento por higroscopicidade, e a amarração tradicional resolve o problema pelo lado oposto, usando tira de bambu verde, que encurta ao secar e aperta sozinha `bambus-2002-conexoes-bambu` (p. 3).
 
@@ -119,7 +134,9 @@ Quem for usar amarração em conexão estrutural precisa de duas coisas que o co
 
 O padrão de referência do corpus é um nó de bambu laminado contraplacado, ensaiado em oito direções, que sustentou cerca de 10 kN de tração com variação estreita, e cuja ruptura foi frágil, por cisalhamento entre as lâminas `krause-2009-elementos-bambu-trelicas-espaciais` (p. 110-112). Ruptura frágil quer dizer que o material avisa pouco antes de romper. A mesma obra mostra o que acontece quando a conexão é projetada com componentes pré-fabricados: a ponteira de compósito falhou nos três corpos de prova, sem ruptura, por erro geométrico de detalhamento, porque a inclinação interna era de 3° quando a máxima admissível era 6° (p. 107).
 
-Sob norma, a determinação de capacidade de ligação tem margem conhecida. Ensaiando 40 corpos de prova de uma ligação de pino, a capacidade última média foi de 1428 N com coeficiente de variação de 0,29, e o valor característico derivado pela ISO 12122-5 caiu para 693 N, 48,5% da média `iso-22156-2022-capacidade-ligacoes` (p. 8, Tabela 3; p. 9, Tabela 4). No escoamento o colapso estatístico foi mais severo: 115 N característicos contra 831 N medidos, razão de 0,14. Quem projeta com a média está projetando com o dobro do que a norma permite.
+Sob norma, a determinação de capacidade de ligação tem margem conhecida, e há três grandezas que não podem ser confundidas. Ensaiando ligações boca de peixe parafusadas em *Guadua angustifolia*, os autores mediram a capacidade última média de 1428 N, com coeficiente de variação de 0,29, e derivaram o valor característico de 693 N, 48,5% da média `iso-22156-2022-capacidade-ligacoes` (p. 8, Tabela 3; p. 9, Tabela 4). Os dois números vêm de operações distintas: a média é o que saiu do ensaio; o característico é o 5º percentil, com 75% de confiança e k igual a 1,834. E o característico **não é** ainda a resistência de cálculo, porque a ele se aplica depois o coeficiente de minoração da norma de projeto. No escoamento o colapso estatístico foi mais severo: 115 N característicos contra 831 N medidos, razão de 0,14.
+
+A unidade amostral também precisa ser lida com cuidado. Foram 20 ligações, cada uma ensaiada nos dois sentidos, o que produziu 40 envoltórias carga-deslocamento. O k igual a 1,834 corresponde a n igual a 40 no procedimento adotado pelos autores. Tratar as 40 envoltórias como 40 corpos de prova independentes é erro de leitura: são dois registros por peça ensaiada, e o próprio número de peças, 20, é o que limita o que se pode inferir sobre variabilidade. Quem projeta com a média está projetando com o dobro do que a norma entrega depois da minoração.
 
 Há agora a medição que faltava, feita no Brasil em 2025. Antes dos números, vale montar a peça com as mãos, porque a diferença entre as duas configurações é de desenho e não aparece na tabela.
 
@@ -151,7 +168,9 @@ As três alternativas ficam como problema de ensaio, não de texto, e o ensaio �
 
 ## A indústria que existe e a que se anuncia
 
-Entre o laboratório e a obra há uma camada de que o meio acadêmico fala pouco: quem fabrica. No levantamento global do bambu engenheirado, 20 empresas produzem o material no mundo, e 13 delas estão na China `alves-2025-bambu-engenheirado-clb` (p. 170). O Brasil, que tem a maior diversidade de bambu do planeta, não aparece nessa lista.
+Entre o laboratório e a obra há uma camada de que o meio acadêmico fala pouco: quem fabrica. No levantamento global do bambu engenheirado, foram identificadas e selecionadas 20 empresas fabricantes do material, 13 delas na China `alves-2025-bambu-engenheirado-clb` (p. 170). O procedimento partiu de mais de 635 sítios empresariais avaliados em inglês e em chinês, com critério declarado de seleção. É uma amostra construída por busca, não um censo: o que a obra sustenta é que estas 20 empresas fabricam o material e são encontráveis naqueles dois idiomas.
+
+O Brasil, que tem a maior diversidade de bambu do planeta, não aparece nessa lista, e isso também tem limite de leitura. Ausência numa amostra selecionada por busca não prova ausência de produção brasileira. Prova que nenhuma empresa brasileira foi localizada pelos critérios daquele levantamento, e isso é uma afirmação sobre o alcance da busca, não sobre a indústria do país.
 
 A rota artesanal de industrialização também está documentada, e traz o dado que nenhuma narrativa de sustentabilidade gosta de citar. São sete etapas da espécie à colagem, com aproveitamento de cerca de 30% do colmo em ripas `martins-2021-industrializacao-bambu-laminado` (p. 47 e 101). Aproveitar 30% significa descartar 70%. Um manual argentino de industrialização dá os parâmetros de processo do começo ao fim: idade de corte de 4 a 6 anos, imersão em boro a 60 °C, secagem em câmara a 80 a 100 °C até abaixo de 15% de umidade, prensagem a 1,5 a 2 MPa a 100 a 110 °C, consumo de adesivo de 150 g/m², e de um colmo saem de 5 a 10 lâminas de 3 cm `botero-2006-manual-industrializacao-bambu` (pp. 30-60).
 
@@ -192,21 +211,33 @@ Não há transferência entre espécies nos ensaios consultados. Quase toda medi
 
 E não há, nas fontes consultadas, a cadeia que interessa a quem constrói no Norte do Brasil. O corpus mede compressão de ripa em laboratório do Sudeste, mede painel em bancada, mede patologia em um quiosque no Acre. Não mede a sequência que vai do colmo colhido na floresta amazônica ao elemento estrutural instalado com controle de qualidade. O que existe são revisões que apontam a *Guadua acreana* como compatível com as espécies consagradas `contecc-2025-especies-nativas-amazonia-construcao` (p. 3), e compatibilidade apontada é agenda de pesquisa, não dado consolidado.
 
-## O que fazer com isso
+## O que a evidência permite concluir, e o que ainda depende de ensaio
 
-Quem vai construir com bambu não precisa esperar que a pesquisa feche as lacunas. Precisa saber onde elas estão para não apoiar peso nelas.
+Esta seção tem duas partes, e a separação entre elas é o ponto. Na primeira, o que a medição já sustenta e pode ser usado sem pedir mais nada. Na segunda, o que este texto propõe como investigação, e que **não é conclusão**: são hipóteses de trabalho com desenho de ensaio declarado, e lê-las como recomendação técnica seria erro de leitura.
 
-Trate termicamente dentro da janela medida e não passe dela. A evidência do corpus vai de 150 °C a 175 °C, com queda de tração que vai de 26% a 58% conforme o tempo de exposição, e a 200 °C a perda chega a 82% `azadeh-2018-calor-propriedades-dendrocalamus` (p. 181-189). Tratar mais forte não é tratar melhor.
+### O que a medição já sustenta
 
-Controle a umidade antes de fechar a peça. Entre 12% e 19% a resistência medida varia pouco, e é fora dessa faixa que a queda aparece `ficha-efecto-humedad-guadua-gutierrez-2014` (p. 249; PDF p. 6), mas a umidade de equilíbrio acompanha o clima e uma peça estabilizada num galpão seco não está estabilizada numa obra úmida.
+Número de bancada não é valor de projeto, e isso vale antes de qualquer outra coisa. Um módulo de ruptura de 311,80 MPa `sa-2022-densificacao-dendrocalamus-asper` (p. 59) é resultado de prensa a 140 °C e 5 MPa, não de peça instalada em obra. Entre a média medida e o número que se usa na conta há duas etapas distintas: o valor característico, que é um tratamento estatístico do que foi medido, e a resistência de cálculo, que aplica a esse característico o coeficiente de minoração previsto na norma de projeto. No caso da ligação ensaiada sob a ISO 22156, o característico ficou em 48,5% da média `iso-22156-2022-capacidade-ligacoes` (p. 8-9), e o coeficiente de projeto ainda vem depois disso. Para o bambu brasileiro, esse coeficiente calibrado não existe no corpus.
 
-Projete a conexão antes da forma. É onde a literatura é unânime sobre a deficiência, é onde o ganho por intervenção é maior, e é onde a média engana mais: 1428 N de média contra 693 N de valor característico `iso-22156-2022-capacidade-ligacoes` (p. 8-9).
+A conexão é o gargalo, e é onde a média engana mais. Projetar a ligação antes de fechar a forma da peça é o que a literatura sustenta com mais consistência.
 
-Presuma fissura. Ela apareceu em 100% das peças de cobertura do quiosque examinado depois de onze anos `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4), e ela retira de 70% a 75% do torque de uma seção `kravtsova-2011-torcao-flexao-moso` (p. 83-89). O que se controla é a consequência: detalhe, redundância, inspeção.
+A umidade precisa estar controlada antes de a peça ser fechada. Entre 12% e 19% a resistência à tração paralela medida varia pouco, e é fora dessa faixa que a queda aparece `ficha-efecto-humedad-guadua-gutierrez-2014` (p. 249; PDF p. 6). Mas a umidade de equilíbrio acompanha o clima, e uma peça estabilizada num galpão seco não está estabilizada numa obra úmida.
 
-Trate a durabilidade como sistema, não como produto. Manutenção programada, proteção contra sol e chuva e redundância pesam tanto quanto o preservativo, e a norma equatoriana chega ao ponto de datar a manutenção, exigindo reaperto dos parafusos seis meses após a construção e inspeção anual `nec-2016-estruturas-guadua-equador` (pp. 41-60).
+Presuma fissura. Ela apareceu em 100% das peças de cobertura do quiosque examinado depois de onze anos `contecc-2025-patologias-quiosque-coco-rio-branco` (p. 4), e retira de 70% a 75% do torque de uma seção `kravtsova-2011-torcao-flexao-moso` (p. 83-89). O que se controla é a consequência: detalhe, redundância, inspeção.
 
-Não use número de bancada como valor de projeto. Um módulo de ruptura de 311,80 MPa `sa-2022-densificacao-dendrocalamus-asper` (p. 59) é resultado de prensa a 140 °C e 5 MPa, não de peça instalada em obra.
+Trate a durabilidade como sistema, não como produto. Manutenção programada, proteção contra sol e chuva e redundância pesam tanto quanto o preservativo, e a norma equatoriana chega a datar a manutenção, exigindo reaperto dos parafusos seis meses após a construção e inspeção anual `nec-2016-estruturas-guadua-equador` (pp. 41-60).
+
+### O que ainda depende de ensaio, e o que este texto propõe
+
+Estas são hipóteses do autor, não resultado de medição. Cada uma vem com o desenho de ensaio que a testaria, e nenhuma delas tem número hoje.
+
+*A janela térmica.* O programa de calor mede degradação depois da exposição, e não avaliou eficácia de preservação, resistência a fungo ou a inseto nem durabilidade em serviço. De uma curva de perda não sai receita de tratamento: receita exige ensaio de eficácia. A hipótese, a ser testada, é que exista uma combinação de tempo e temperatura que estabilize o colmo sem levar a tração abaixo do que a peça precisa; encontrá-la é objeto de ensaio, e este corpus não o fez.
+
+*A amarração de ofício como conexão calculável.* A documentação de oficina sustenta que o procedimento existe e descreve como se faz, e não sustenta capacidade estrutural, durabilidade, manutenção da pré-tensão nem equivalência com braçadeira metálica. A hipótese é usar fio impregnado com resina de mamona em lugar de fio com cianoacrilato, e ela depende de duas coisas que faltam: um protocolo de execução que fixe número de voltas, diâmetro do fio, pré-tensão e critério de aceitação, e um ensaio de tração em ciclos de umidade.
+
+*O feixe de ripas no lugar do parafuso.* É o mesmo estatuto: coerente como proposta, sem medição. O feixe é do mesmo material, dilata junto e trabalha contra fibra na parede do furo; o que o condena ou aprova é o cisalhamento transversal, que é a direção fraca do bambu, e isso só se sabe ensaiando. O dimensionamento por área de seção, 240 a 480 mm² contra os 23,8 mm² do parafuso, indica que o feixe deixa de ser pino e passa a ser trecho de amarração, o que muda a geometria do entalhe. Nenhuma das três alternativas tem número hoje, e o programa que as compararia é um só: o mesmo push-out da geometria já ensaiada, trocando apenas o conector.
+
+*A impermeabilização do colmo até que ele pare de responder à umidade.* Hipótese de campo do autor, sem medição no corpus. Se se confirmar, a braçadeira rígida perde o defeito que hoje tem, e a amarração deixa de ser necessária por esse motivo. O experimento que a testaria é medir o diâmetro do colmo ao longo de um ciclo anual, em peça tratada e não tratada.
 
 ## Limites e proveniência
 
@@ -233,7 +264,7 @@ Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofíci
 
 O que este artigo não é: não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica. Um número de ensaio não vira valor de projeto sem coeficiente de minoração calibrado, e é exatamente esse coeficiente que o corpus não tem para o bambu brasileiro.
 
-Sobre a origem do texto: a redação foi assistida por inteligência artificial. Cada afirmação numérica foi ancorada numa ficha do acervo, e a citação de página de cada ficha foi conferida por programa antes de entrar aqui: 107 citações, 105 resolvidas contra o corpo da ficha, 2 em exceção declarada. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas.
+Sobre a origem do texto: a redação foi assistida por inteligência artificial. Cada afirmação numérica foi ancorada numa ficha do acervo, e a citação de página de cada ficha passou por uma conferência de programa antes de entrar aqui: 107 citações, 105 com o número da página presente no corpo da ficha, 2 em exceção declarada. Essa conferência mede uma coisa só, e é preciso dizê-la com precisão: ela verifica se a página citada existe na ficha e se o número está lá. Ela não verifica se a página diz o que o artigo afirma que ela diz. Essa segunda conferência é leitura, foi feita à mão e permanece humana, e é ela que sustenta o que este texto afirma. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas.
 
 ## Referências
 
