@@ -3,9 +3,9 @@
  "o_que_mede": "para cada citação `ficha` (p. N) do artigo, se o número de página aparece no corpo da ficha correspondente",
  "o_que_nao_mede": "se a página contém exatamente a afirmação citada; isso exige leitura humana ou contra o PDF",
  "data": "2026-12-03",
- "total_fichas": 33,
- "total_citacoes_pagina": 101,
- "resolvidas": 99,
+ "total_fichas": 35,
+ "total_citacoes_pagina": 103,
+ "resolvidas": 101,
  "fichas_ausentes": [
   "drumond-wiedman-2017-bambus-no-brasil"
  ],
@@ -93,6 +93,12 @@
    "existe": true,
    "paginas_citadas": 2,
    "paginas_encontradas_na_ficha": 2
+  },
+  {
+   "ficha": "goss-2026-amarracao-flauta-bambu",
+   "existe": true,
+   "paginas_citadas": 0,
+   "paginas_encontradas_na_ficha": 0
   },
   {
    "ficha": "inbar-2025-manual-projeto-iso-22156",
@@ -207,6 +213,12 @@
    "existe": true,
    "paginas_citadas": 6,
    "paginas_encontradas_na_ficha": 6
+  },
+  {
+   "ficha": "yonezawa-sd-amarracao-nailon-shakuhachi",
+   "existe": true,
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2
   }
  ],
  "excecoes_declaradas": [
@@ -217,9 +229,10 @@
    "efeito": "as duas citações (fólio 445 e 447) não são verificáveis contra ficha; são verificáveis contra a v5, e isso está declarado no ponto de uso do artigo"
   }
  ],
- "veredito": "99 de 101 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada. Duas fontes externas não custodiadas, identificadas no texto e na bibliografia",
- "fontes_externas_nao_custodiadas": [
-  "GOSS, Clint. Binding a flute... Flutopedia, 2026 (consultada em 2026-12-03)",
-  "YONEZAWA, Hiroshi. Shakuhachi kanri kouza... s.d. (consultada em 2026-12-03)"
+ "veredito": "101 de 103 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada. As duas notas técnicas de ofício estão custodidas com hash do texto capturado",
+ "fontes_externas_nao_custodiadas": [],
+ "notas_tecnicas_de_oficio": [
+  "yonezawa-sd-amarracao-nailon-shakuhachi",
+  "goss-2026-amarracao-flauta-bambu"
  ]
 }
