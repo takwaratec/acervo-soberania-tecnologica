@@ -4,6 +4,7 @@ titulo: "Vigas mistas de bambu laminado colado e bioconcreto de bambu: o push-ou
 estado_documental: em-revisao-documental
 gaveta: bambu-estrutural
 ano: 2025
+autores: "Siqueira, Thaís Pinto Lôbo"
 data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
 fontes_ancoradas: 1
