@@ -4,7 +4,7 @@
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
  "origem_commit": "b2de5e68afc52fa9edd73bf20eda496a8ea15168",
- "sincronizado_em": "2026-12-02",
+ "sincronizado_em": "2026-12-03",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -19,8 +19,8 @@
    "bytes": 869
   },
   "BAMBU-SCIENCE.json": {
-   "sha256": "b5c8a7344625fce344bb3073070dcd7a5264a73a21b968867d0349b211fe80a0",
-   "bytes": 10517
+   "sha256": "6af9ce052e05bf39550ff4a16b0e899bf4bb6d5737f2392f19d48990e3a35917",
+   "bytes": 10780
   },
   "BORO.json": {
    "sha256": "d648ea25ea03364c3117dc8fb93ded7cc2d9717401d1c85d3106c8a955836a2b",

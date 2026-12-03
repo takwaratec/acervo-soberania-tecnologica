@@ -151,14 +151,15 @@
    "por": "FABIO_SOBERANO",
    "escopo_anterior": [
     "docs/analyses/bambu-estrutural/**",
-    "(lista integral preservada no campo write_scope)"
+    "ops/command-center/task-results/BAMBU-SCIENCE/**"
    ],
    "escopo_novo": [
     "scripts/gera_v5_html_standalone.py",
     "scripts/guarda_contagem_v5.py"
    ],
-   "motivo": "os dois scripts geram e guardam a peça da gaveta bambu-estrutural (HTML autônomo do estado da arte e do artigo; guarda de contagem da bibliografia). Escritos por esta frente, dentro da gaveta, e o gate A9 os recusava por não estarem declarados.",
-   "autorizacao": "soberano, 2026-12-03 — 'Você vai fazer o commit e o merge desse material todo para que eu possa fazer essa auditoria externa pelo repositório'"
+   "motivo": "Os dois scripts geram e guardam a peça da gaveta bambu-estrutural: HTML autônomo do estado da arte e do artigo didático (derivado do .md, com sha256 do fonte no rodapé) e guarda de contagem da bibliografia. Foram escritos por esta frente, dentro da gaveta, e o gate A9 os recusava por não estarem declarados.",
+   "autorizacao": "soberano, 2026-12-03 — 'como soberano eu posso te autorizar a fazer esse registro... então você me poupa dessa tarefa, faz o registro e aí sim nós fazemos o merge do #171'",
+   "medição": "check_escopo_do_diff --base origin/main --frente BAMBU-SCIENCE: antes DENTRO=92 FORA=2, depois DENTRO=94 FORA=0 (verificado no worktree do acervo)"
   }
  ],
  "escopo_absorvido_de_BORO_E_COBRE": {
