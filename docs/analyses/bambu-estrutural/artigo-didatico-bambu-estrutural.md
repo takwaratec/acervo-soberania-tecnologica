@@ -1,7 +1,7 @@
 ---
 tipo_documental: material-didatico-institucional
 estado_documental: em-revisao-documental
-titulo: "Bambu estrutural: o que a medição sustenta, o que não foi medido e o que o acesso restrito não deixa ver"
+titulo: "Bambu estrutural: a evidência que existe, a lacuna que ninguém publicou e a que está trancada atrás de credencial"
 gaveta: bambu-estrutural
 colecao: bambu-estrutural
 base_editorial: ESTADO_DA_ARTE_ESTRUTURAL_V5.md
@@ -19,7 +19,7 @@ declaracao_ia: "produção assistida por inteligência artificial; cada afirmaç
 nota_de_versao: "livro Bambus no Brasil (2017) é citado por fólio conferido na v5; ficha própria ainda não escrita, e isso está declarado no ponto de uso; reconstrução do artigo didático de 2026-11-20 sobre a base da v5 do estado da arte, com lastro conferido ficha por ficha. Números que o artigo anterior trazia sem ficha foram conferidos contra a ficha e, quando a ficha não sustentava, corrigidos ou retirados"
 ---
 
-# Bambu estrutural: o que a medição sustenta, o que não foi medido e o que o acesso restrito não deixa ver
+# Bambu estrutural: a evidência que existe, a lacuna que ninguém publicou e a que está trancada atrás de credencial
 
 ## A pergunta que começou este levantamento
 
@@ -214,6 +214,8 @@ Este artigo deriva do estado da arte da gaveta bambu-estrutural, versão 5. **El
 
 As outras 17 obras que a versão 5 levanta não foram citadas por não terem, no momento da redação, fonte custodiada e página conferível. Não foram retiradas do acervo, e não são julgadas improcedentes: são a próxima camada a fichar. Ler este artigo como se ele esgotasse o levantamento da gaveta seria erro, e o erro não é de escopo, é de denominador. Onde a ficha está em revisão, o número entra com a ressalva na própria bibliografia deste texto.
 
+**Sobre o que este texto não alcançou.** Além do recorte de escopo, há um limite de acesso que precisa ser lido junto com o título. Existem fontes que não são acessíveis a este autor: base que só abre por assinatura institucional, literatura publicada atrás de paywall e trabalho que não aparece em buscador aberto. O autor é autodidata, sem vínculo institucional, e escreve um trabalho voluntário, sem financiamento; nessas condições, não teve como acessar parte do que está publicado sobre o tema. As lacunas apontadas neste artigo são, por isso, pergunta aberta sobre o que existe e está fora de alcance, e não prova de que o assunto não foi estudado. Quem tiver a credencial que faltou aqui pode fechar a pergunta.
+
 Duas fontes deste artigo são notas técnicas de ofício, e não estudos: o procedimento de amarração de Yonezawa (oficina japonesa) e a referência de Goss (Flutopedia). As duas foram lidas em 2026-12-03, custodiadas com hash do texto capturado e fichadas como nota-técnica-de-ofício. Não medem nada, não trazem carga nem norma, e é assim que devem ser citadas: descrevem procedimento, não desempenho.
 
 **O levantamento foi feito em fonte de acesso aberto, e isso é uma limitação declarada.** Toda a pesquisa deste artigo partiu de material que não exige credencial: artigos com PDF liberado, teses e dissertações de repositórios institucionais, normas publicadas em resumo ou em texto público, manuais de organismos internacionais e páginas técnicas de ofício.
@@ -222,7 +224,9 @@ O que ficou de fora não é apenas o que se paga por artigo. Há três barreiras
 
 Por isso a afirmação que este texto faz sobre o desconhecido é mais estreita do que a pergunta gostaria. Ele não afirma que determinado ensaio não existe. Afirma que esse ensaio não foi localizado em fonte acessível a um autor sem vínculo institucional, e que a lacuna pode ter três naturezas: não foi pesquisado, foi pesquisado e não foi publicado, ou foi publicado e o acesso está restrito. As três produzem o mesmo silêncio em quem lê de fora, e é esse silêncio que o texto mede. Quem tem credencial para atravessar a barreira pode dizer qual das três é a verdadeira. Este levantamento não pode, e diz que não pode.
 
-A razão disso é direta: é um trabalho voluntário e espontâneo, sem financiamento e sem vínculo institucional. Quem ler este texto deve tratar a ausência de uma referência como ausência de acesso, não como ausência de pesquisa publicada. E deve ler cada lacuna apontada aqui como pergunta sobre o que está trancado, nunca como atestado de que ninguém pesquisou.
+**O que isso significa na prática, e a declaração que fecha esta nota.** A condição do autor explica o alcance do texto. Isto é um trabalho voluntário e espontâneo, sem financiamento, feito por quem é autodidata e não tem vínculo institucional. Sem vínculo não há assinatura de base fechada, sem financiamento não há compra de artigo e sem credencial não há porta de entrada em parte da literatura que existe. Não é falta de método. É falta de meio, e o texto diz qual é o meio que lhe faltou.
+
+Por essa razão, a afirmação mais forte que este artigo pode fazer sobre o desconhecido é negativa. Ele não pode afirmar que não há medição; pode afirmar que não a encontrou em fonte a que tivesse acesso, e que existem fontes que não são acessíveis a um autor nesta condição. Quem lê este texto deve tratar a ausência de uma referência como ausência de acesso, não como ausência de pesquisa publicada, e deve ler cada lacuna apontada aqui como pergunta aberta sobre o que está publicado e fora de alcance, nunca como atestado de que ninguém pesquisou.
 Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofício de Yonezawa e de Goss, a mesma regra vale: são páginas públicas, lidas em 2026-12-03, e não substituem literatura revisada.
 
 **Sobre a voz deste texto.** O levantamento, a seleção do que entra e a tese que o articula são do autor, Fabio Takwara, que escreve como autodidata, sem credencial acadêmica e sem vínculo institucional. A redação foi assistida por inteligência artificial, conforme declarado acima. O texto está em primeira pessoa onde expressa escolha e juízo, e em terceira onde relata o que a fonte mediu. Essa distinção é deliberada: o dado não é do autor, a leitura é.
