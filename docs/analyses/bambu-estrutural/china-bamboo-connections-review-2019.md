@@ -1,5 +1,9 @@
 ---
 tipo_documental: ficha-cientifica
+titulo: "Review on Connections for Original Bamboo Structures"
+autores: "Hong, Chaokun; Li, Haitao; Lorenzo, Rodolfo; Wu, Gang; Corbi, Ileana; Corbi, Ottavia; Xiong, Zhenhua; Yang, Dong; Zhang, Huizhong"
+ano: 2019
+veiculo: "Journal of Renewable Materials"
 estado_documental: em-revisao-documental
 fonte_primaria: "PDF integral conferido"
 identificador: https://doi.org/10.32604/jrm.2019.07647

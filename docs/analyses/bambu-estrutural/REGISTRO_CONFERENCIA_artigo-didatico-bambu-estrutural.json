@@ -242,5 +242,6 @@
   "goss-2026-amarracao-flauta-bambu"
  ],
  "referencias": 37,
- "limite_de_acesso": "toda a pesquisa em fontes publicas; dois casos de paywall (Vengala e Rao 2020; Zhu e Lv 2012) lidos so em resumo; trabalho voluntario, sem financiamento"
+ "limite_de_acesso": "toda a pesquisa em fontes publicas; dois casos de paywall (Vengala e Rao 2020; Zhu e Lv 2012) lidos so em resumo; trabalho voluntario, sem financiamento",
+ "nota_bibliografia": "bibliografia reconstruida em 2026-12-03 a partir do frontmatter das 35 fichas (autores, titulo, ano, identificador), nao da bibliografia da v5. 12 referencias tinham nome de autor inventado e titulo divergente da fonte; corrigidas contra a folha de rosto."
 }
