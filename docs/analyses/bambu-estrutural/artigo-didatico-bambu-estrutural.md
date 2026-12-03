@@ -214,13 +214,19 @@ Este artigo deriva do estado da arte da gaveta bambu-estrutural, versão 5, e co
 
 Duas fontes deste artigo são notas técnicas de ofício, e não estudos: o procedimento de amarração de Yonezawa (oficina japonesa) e a referência de Goss (Flutopedia). As duas foram lidas em 2026-12-03, custodiadas com hash do texto capturado e fichadas como nota-técnica-de-ofício. Não medem nada, não trazem carga nem norma, e é assim que devem ser citadas: descrevem procedimento, não desempenho.
 
+**A busca foi feita em fontes públicas, e isso é uma limitação declarada.** Toda a pesquisa deste artigo partiu de material de acesso aberto: artigos com PDF liberado, teses e dissertações de repositórios institucionais, normas publicadas em resumo ou em texto público, manuais de organismos internacionais e páginas técnicas de ofício. Não houve acesso a artigo protegido por paywall. Os dois casos de paywall que a própria bibliografia registra, Vengala e Rao (2020) e Zhu e Lv (2012), ambos sobre comportamento sísmico de estruturas em bambu, entraram pela leitura do resumo e estão marcados como não custodiados. O mesmo vale para a literatura paga sobre o tema que sequer chegou a ser identificada: existe muito publicado que este levantamento não leu, e o silêncio do artigo sobre um assunto não é prova de que o assunto não tenha sido estudado.
+
+A razão é direta: este é um trabalho voluntário e espontâneo, sem financiamento, e não houve investimento na compra de artigos. Quem ler este texto deve tratar a ausência de uma referência como ausência de acesso, não como ausência de pesquisa publicada. Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofício de Yonezawa e de Goss, a mesma regra vale: são páginas públicas, lidas em 2026-12-03, e não substituem literatura revisada.
+
+**Sobre a voz deste texto.** O levantamento, a seleção do que entra e a tese que o articula são do autor, Fabio Takwara, que escreve como autodidata, sem credencial acadêmica e sem vínculo institucional. A redação foi assistida por inteligência artificial, conforme declarado acima. O texto está em primeira pessoa onde expressa escolha e juízo, e em terceira onde relata o que a fonte mediu. Essa distinção é deliberada: o dado não é do autor, a leitura é.
+
 O que este artigo não é: não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica. Um número de ensaio não vira valor de projeto sem coeficiente de minoração calibrado, e é exatamente esse coeficiente que o corpus não tem para o bambu brasileiro.
 
-Sobre a origem do texto: a redação foi assistida por inteligência artificial, e cada afirmação numérica foi ancorada numa ficha do acervo e conferida contra a fonte por programa antes de entrar aqui. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas.
+Sobre a origem do texto: a redação foi assistida por inteligência artificial. Cada afirmação numérica foi ancorada numa ficha do acervo, e a citação de página de cada ficha foi conferida por programa antes de entrar aqui: 107 citações, 105 resolvidas contra o corpo da ficha, 2 em exceção declarada. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas.
 
 ## Referências
 
-As entradas abaixo seguem a ABNT NBR 6023 e são as mesmas da bibliografia da versão 5 do estado da arte, restritas às obras efetivamente citadas neste artigo. As duas últimas são notas técnicas de ofício, custodidas como texto capturado.
+As entradas abaixo seguem a ABNT NBR 6023 e são as mesmas da bibliografia da versão 5 do estado da arte, restritas às obras efetivamente citadas neste artigo. As duas últimas antes das notas de ofício são externas, lidas só em resumo.
 
 ALVES, Rafael Henrique; SOUZA, Thiago Magalhães de; SILVA, Danilo Andrade. Bambu engenheirado: panorama global da indústria de bambu laminado cruzado. **Advances in Bamboo Science**, v. 8, p. 165-182, 2025. DOI 10.1016/j.bamboo.2025.100200. [PASS]
 
@@ -288,6 +294,7 @@ TARVERDI, Mahdi. Bamboo flattened and glued panels: effect of lamina orientation
 
 TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian et al. **Manual for the design of bamboo structures according to ISO 22156**. [S.l.]: INBAR; IStructE, 2025. [PASS]
 
-GOSS, Clint. **Binding a flute to repair or prevent cracking**. Flutopedia, versão 4.25, 2026. Disponível em: https://www.flutopedia.com/binding.htm. Acesso em: 3 dez. 2026.
+VENGALA, Jagadish; RAO, Raghunath Seshagiri. Sustainable bamboo housing for the earthquake prone areas. **IOP Conference Series: Materials Science and Engineering**, v. 955, art. 012019, 2020. DOI 10.1088/1757-899X/955/1/012019. [EXTERNA · resumo lido; fonte não custodiada]
 
-YONEZAWA, Hiroshi. **Shakuhachi kanri kouza: tetsu no shuuri teijun** [Curso de manutenção do shakuhachi: procedimento de reparo de rachaduras]. Sítio do autor, s.d. Disponível em: http://yonezawa.art.coocan.jp/shuuri-tejun.htm. Acesso em: 3 dez. 2026.
+ZHU, Jin; LV, Qingfang. Shake Table Test of a Bamboo Frame Structure. **Key Engineering Materials**, v. 517, p. 217-221, 2012. DOI 10.4028/www.scientific.net/KEM.517.217. [EXTERNA · resumo lido; PDF sob paywall, não custodiada]
+
