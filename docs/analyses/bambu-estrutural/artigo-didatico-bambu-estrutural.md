@@ -15,7 +15,7 @@ estrutura: "pergunta que organizou o levantamento · régua · norma brasileira 
 referencias: 37
 palavras: 9414
 fichas_citadas: 35
-declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo, cujo trecho citado vem transcrito da fonte primária e passou pelo portão de fidelidade do motor de curadoria, que confere se a citação existe no extrato do documento de origem; 107 citações de página, 105 resolvidas e 2 em exceção declarada; a homologação é humana"
+declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo, cujo trecho citado vem transcrito da fonte primária e passou pelo portão de fidelidade do motor de curadoria, que confere se a citação existe no extrato do documento de origem; 107 citações de página, 105 resolvidas e 2 em exceção declarada; o sistema foi construído pelo autor com testes exaustivos, e os portões de reprovação estão publicados no acervo para quem quiser usá-los; ainda assim, um sistema construído e testado por uma pessoa pode conter erro residual ou exigir ajuste, e o autor não garante ausência de falha; a homologação é humana"
 nota_de_versao: "livro Bambus no Brasil (2017) é citado por fólio conferido na v5; ficha própria ainda não escrita, e isso está declarado no ponto de uso; reconstrução do artigo didático de 2026-11-20 sobre a base da v5 do estado da arte, com lastro conferido ficha por ficha. Números que o artigo anterior trazia sem ficha foram conferidos contra a ficha e, quando a ficha não sustentava, corrigidos ou retirados"
 ---
 
