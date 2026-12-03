@@ -213,7 +213,7 @@ A dificuldade real é que a economia latinoamericana, medida contra o parâmetro
 
 Essa proposição é válida sobretudo para o capitalismo industrial latinoamericano das duas últimas décadas anteriores a 1973, mas também para a etapa da economia exportadora. Na economia exportadora a insuficiência ainda prevalece sobre a distorção; contudo, é à luz desta última que a primeira deve ser estudada — ou seja, é o conhecimento da forma particular que acabou por adotar o capitalismo dependente latinoamericano que ilumina o estudo de sua gestação (p.6).
 
-Aqui Marini explicitamente adota a dupla direção do método: cita Marx («la anatomía del hombre es una clave para la anatomía del mono») para afirmar que o estudo das formas mais desenvolvidas ilumina as embrionárias, mas acrescenta que o desenvolvimento insuficiente de uma sociedade, ao ressaltar um elemento simples, torna mais compreensível sua forma complexa, que integra e subordina esse elemento (p.6–7). Apoia-se então na passagem dos *Grundrisse*: «la categoría más simple puede expresar las relaciones dominantes de un todo no desarrollado o las relaciones subordinadas de un todo más desarrollado…» (p.7, nota 2 — da edição *Introducción general a la crítica de la economía política/1857*, Carabella, p. 144) — "a categoria mais simples pode expressar as relações dominantes de um todo não desenvolvido ou as relações subordinadas de um todo mais desenvolvido".
+Aqui Marini explicitamente adota a dupla direção do método: cita Marx («la anatomía del hombre es una clave para la anatomía del mono») para afirmar que o estudo das formas mais desenvolvidas ilumina as embrionárias, mas acrescenta que o desenvolvimento insuficiente de uma sociedade, ao ressaltar um elemento simples, torna mais compreensível sua forma complexa, que integra e subordina esse elemento (p.6–7). Apoia-se então na passagem dos *Grundrisse*: «la categoría más simple puede expresar las relaciones dominantes de un todo no desarrollado o las relaciones subordinadas de un todo más desarrollado» (p.7) — nota 2 da edição *Introducción general a la crítica de la economía política/1857*, Carabella, p. 144) — "a categoria mais simples pode expressar as relações dominantes de um todo não desenvolvido ou as relações subordinadas de um todo mais desenvolvido".
 
 A consequência prática é metodológica: as categorias marxistas devem ser aplicadas à realidade como instrumentos de análise e antecipações de seu desenvolvimento ulterior, sem substituir nem mistificar os fenômenos a que se aplicam; o analista deve ponderá-las sem romper o fio do raciocínio marxista nem enxertar-lhe corpos estranhos que não podem ser assimilados por ele (p.7).
 
@@ -246,13 +246,13 @@ Marini periodiza a inserção latinoamericana: forjada no calor da expansão com
 
 É a partir daí que as relações se inserem numa estrutura definida, a divisão internacional do trabalho, que determinará o curso ulterior da região. Marini define então o conceito central: dependência é «una relación de subordinación entre naciones formalmente independientes, en cuyo marco las relaciones de producción de las naciones subordinadas son modificadas o recreadas para asegurar la reproducción ampliada de la dependencia» (p.9) — fórmula que faz da dependência um processo autorreprodutivo, cujo fruto não pode ser senão mais dependência, e cuja liquidação supõe necessariamente a supressão das relações de produção que ela envolve (p.9).
 
-Aqui Marini endossa a fórmula de Andre Gunder Frank sobre o «desarrollo del subdesarrollo» como «impecable», assim como suas conclusões políticas (p.9), mas aponta uma debilidade real: a situação colonial não é o mesmo que a situação de dependência; há continuidade, mas não homogeneidade (p.10), e o trabalho teórico está justamente em captar essa originalidade e discernir o momento em que ela implica mudança de qualidade (p.10). A datação precisa é então fixada: só no curso do século XIX, especificamente depois de 1840, a articulação com a economia mundial se realiza plenamente (p.10–11), porque é apenas com o surgimento da grande indústria que a divisão internacional do trabalho se estabelece em bases sólidas (p.11).
+Aqui Marini endossa a fórmula de Andre Gunder Frank «desarrollo del subdesarrollo» (p.9) como «impecable», assim como suas conclusões políticas (p.9). Mas aponta uma debilidade real: a situação colonial não é o mesmo que a situação de dependência; há continuidade, mas não homogeneidade (p.10), e o trabalho teórico está justamente em captar essa originalidade e discernir o momento em que ela implica mudança de qualidade (p.10). A datação precisa é então fixada: só no curso do século XIX, especificamente depois de 1840, a articulação com a economia mundial se realiza plenamente (p.10–11), porque é apenas com o surgimento da grande indústria que a divisão internacional do trabalho se estabelece em bases sólidas (p.11).
 
 A seguir Marini expõe a função econômica concreta da região no sistema: a grande indústria exigia enorme disponibilidade de bens agrícolas que permitisse especializar parte da sociedade na atividade especificamente industrial (p.11–12); sem a oferta de subsistências de origem agropecuária fornecida em forma considerável pelos países latinoamericanos, o forte incremento da classe operária industrial e da população urbana nos países industriais não teria podido ocorrer (p.12). Isso permitiu aprofundar a divisão do trabalho e especializar os países industriais como produtores mundiais de manufaturas (p.12). A essa capacidade de criar uma oferta mundial de alimentos — condição necessária da inserção — somou-se em seguida a de contribuir para a formação de um mercado de matérias-primas industriais, cuja importância cresce com o próprio desenvolvimento industrial (p.12–13): o crescimento da classe trabalhadora e a elevação ainda mais notável de sua produtividade levaram a que a massa de matérias-primas lançada ao processo aumentasse em maior proporção (p.13). Essa função, diz Marini, revelar-se-ia a mais duradoura para a América Latina, preservando sua importância mesmo depois que a divisão internacional do trabalho atingiu novo estágio (p.13).
 
 O ponto analítico culminante da seção é a dupla face da dependência: a oferta latinoamericana de alimentos e matérias-primas contribui para que o eixo da acumulação na economia industrial se desloque da produção de mais-valia absoluta para a de mais-valia relativa, isto é, que a acumulação passe a depender mais do aumento da capacidade produtiva do trabalho que simplesmente da exploração do trabalhador (p.14). Contudo, o desenvolvimento da produção latinoamericana que permite à região coadjuvar esse câmbio qualitativo nos países centrais dá-se fundamentalmente com base em uma maior exploração do trabalhador (p.14). É esse caráter contraditório — a região ajuda a produzir mais-valia relativa alheia enquanto produz a sua sobre base de exploração redobrada — que deve reter a atenção (p.14).
 
-**Categorias e conceitos mobilizados.** divisão internacional do trabalho; dependência (relação de subordinação entre nações formalmente independentes); «desarrollo del subdesarrollo» (Frank); situação colonial vs. situação de dependência; oferta mundial de alimentos e de matérias-primas industriais; mais-valia absoluta vs. mais-valia relativa; mercado mundial como produto da grande indústria.
+**Categorias e conceitos mobilizados.** divisão internacional do trabalho; dependência (relação de subordinação entre nações formalmente independentes); desarrollo del subdesarrollo (Frank — cf. p.9); situação colonial vs. situação de dependência; oferta mundial de alimentos e de matérias-primas industriais; mais-valia absoluta vs. mais-valia relativa; mercado mundial como produto da grande indústria.
 
 **Achados com âncora.**
 - A dependência se configura plenamente apenas após 1840, com a consolidação da grande indústria (p.10–11).
@@ -372,7 +372,7 @@ Na economia exportadora o circuito se rompe: como a circulação se efetua no â
 
 **Achados com âncora.**
 - A dependência é definida por contradição precisa: acumular como o centro exige, mas acumulando por superexploração (p. 36-37).
-- A separação produção/circulação é o mecanismo formal que libera a superexploração: sem demanda interna, o salário deixa de ser condição de realização (p. 37, 39).
+- A separação produção/circulação é o mecanismo formal que libera a superexploração: sem demanda interna, o salário deixa de ser condição de realização (cf. p.37, p.39).
 - A oferta elástica de força de trabalho é a condição histórica que permite comprimir o consumo sem travar a acumulação (p. 39).
 - A diferenciação das esferas antecipa o padrão industrial: a alta se abastece por importação, a baixa pela produção interna (p. 40).
 - O comércio mundial "harmônico" é forma de superfície de uma cisão interna (p. 41).
@@ -434,7 +434,7 @@ O progresso técnico é tratado pelo seu caráter: poupança de força de trabal
 
 A introdução do progresso técnico não depende de preferências dos dependentes, mas da dinâmica objetiva da acumulação em escala mundial (p. 55). Incidindo sobre estrutura produtiva já baseada na maior exploração, ele permite intensificar o ritmo de trabalho, elevar a produtividade e, simultaneamente, remunerar abaixo do valor real (p. 56). Decisivo é o destino das novas técnicas: ramos voltados a consumos que não podem tornar-se populares nas sociedades dependentes — automóveis, eletrodomésticos — destinam-se à esfera alta da circulação, de modo que o ganho de produtividade não se traduz em maior quota de mais-valia, apenas em maior massa de valor realizado (p. 56-57).
 
-Daí os problemas de realização, administrados por intervenção estatal (aparelho burocrático, subsídios, financiamento ao consumo suntuário) e por inflação, que transferem poder de compra da esfera baixa para a alta e rebaixam ainda mais os salários reais (p. 57). Configura-se a clivagem entre «industrias dinámicas» e «industrias tradicionales»: as primeiras crescem a taxas elevadas, as segundas estagnam ou regridem (p. 57-58). A produção baseada na superexploração reengendra o modo de circulação que lhe corresponde (p. 58).
+Daí os problemas de realização, administrados por intervenção estatal (aparelho burocrático, subsídios, financiamento ao consumo suntuário) e por inflação, que transferem poder de compra da esfera baixa para a alta e rebaixam ainda mais os salários reais (p. 57). Configura-se a clivagem entre «industrias dinámicas» (p. 58) e «industrias tradicionales»: as primeiras crescem a taxas elevadas, as segundas estagnam ou regridem (p. 57-58). A produção baseada na superexploração reengendra o modo de circulação que lhe corresponde (p. 58).
 
 A saída é a exteriorização: a partir de meados dos anos 1960, exportar manufaturas torna-se «la tabla de salvación» de uma economia incapaz de superar seus fatores disruptivos — a ressurreição do velho modelo exportador, agora sobre base industrial (p. 59). É nesse registro que surge o subimperialismo, expressão das tendências brasileiras, cuja caracterização «va más allá de la simple economía», exigindo sociologia e política (p. 59). Marini adverte que não se trata de fenômeno especificamente brasileiro nem de anomalia: é forma particular da economia industrial no capitalismo dependente, e a dialética em Argentina, El Salvador, México, Chile e Peru não é essencialmente distinta (p. 60).
 
@@ -446,7 +446,7 @@ A saída é a exteriorização: a partir de meados dos anos 1960, exportar manuf
 - O progresso técnico aprofunda a exploração porque as técnicas se vinculam a ramos de consumo suntuário, inviabilizando ganhos de quota de mais-valia (p. 56).
 - O subimperialismo é definido como forma particular, não anomalia, do capitalismo dependente (p. 60).
 
-**Números e dados citados pelo autor.** 1950 (reorganização da economia mundial sob hegemonia dos EUA); década de 1910 (início da crise superada); «últimos cincuenta años»; meados dos anos 1960 (virada exportadora).
+**Números e dados citados pelo autor.** 1950 (reorganização da economia mundial sob hegemonia dos EUA); década de 1910 (início da crise superada); «últimos cincuenta años» (p. 54); meados dos anos 1960 (virada exportadora).
 
 **Citações-chave.**
 - «… prácticamente a la mitad …» (p. 52-53) — "… praticamente pela metade …" (prazo de reposição do capital fixo nos países centrais).
@@ -543,7 +543,7 @@ A conclusão golpeia a leitura etapista: a superexploração não é sobrevivên
 **Achados com âncora.**
 - A superexploração é definida por oposição à mais-valia absoluta e inclui modalidade de mais-valia relativa (aumento de intensidade) (p. 71-72).
 - Marini acusa Cardoso de excluir do plano teórico as formas «inferiores» de exploração, contra o procedimento de Marx (p. 72).
-- A marginalidade só é teoricamente integrável se derivada da lei geral de acumulação, não como polo autônomo (p. 73, 77).
+- A marginalidade só é teoricamente integrável se derivada da lei geral de acumulação, não como polo autônomo (cf. p.73, p.77).
 - A superexploração tende a bloquear a passagem à mais-valia relativa como forma dominante, e a mais-valia extraordinária ganha peso desproporcionado (p. 78).
 
 **Números e dados citados pelo autor.** Nenhuma cifra própria; referências de página de *O Capital* (I, XIV, p. 246, edição FCE).
@@ -559,7 +559,7 @@ FAIXA=p.51 a p.79 · SECOES=4 · PALAVRAS=3862
 ## 10. O que esta obra permite e o que não permite afirmar
 
 **O que o livro permite afirmar.** Que o intercâmbio desigual produz transferência de valor e que a
-economia dependente responde no plano da produção interna (p.24, p.26); que a superexploração se define
+economia dependente responde no plano da produção interna (cf. p.24, p.26); que a superexploração se define
 por aumento de exploração e não de produtividade (p.27); que ela opera por três mecanismos nomeados
 (p.28); que o subimperialismo é forma da dependência e não anomalia (p.60).
 
