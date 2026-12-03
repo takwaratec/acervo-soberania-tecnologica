@@ -1,5 +1,5 @@
 {
- "instrumento": "scripts/confere_ancoras_artigo.py",
+ "instrumento": "scripts/confere_ancoras_artigo.py (nao versionado — a medicao e reproduzivel pelo procedimento descrito em o_que_mede; o relatorio por ficha esta em detalhe)",
  "o_que_mede": "para cada citação `ficha` (p. N) do artigo, se o número de página aparece no corpo da ficha correspondente",
  "o_que_nao_mede": "se a página contém exatamente a afirmação citada; isso exige leitura humana ou contra o PDF",
  "data": "2026-12-03",
@@ -235,7 +235,7 @@
    "efeito": "as duas citações (fólio 445 e 447) não são verificáveis contra ficha; são verificáveis contra a v5, e isso está declarado no ponto de uso do artigo"
   }
  ],
- "veredito": "101 de 103 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada. As duas notas técnicas de ofício estão custodidas com hash do texto capturado",
+ "veredito": "105 de 107 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada (drumond-wiedman-2017, fólios 445 e 447). As duas notas técnicas de ofício estão custodiadas com hash do texto capturado",
  "fontes_externas_nao_custodiadas": [],
  "notas_tecnicas_de_oficio": [
   "yonezawa-sd-amarracao-nailon-shakuhachi",

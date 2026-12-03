@@ -27,7 +27,7 @@ fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_
 hash_sha256: "2bb2d9d9b16803bf3782c3fafc167ee2eb4087021d3d12ec6fe958414dfd2fd9"
 hash_nota: "sha256 do PDF integral refundido (integral), 3931602 bytes; as citações de página referem-se a ESTE arquivo"
 fonte_bytes: 3749249
-pacote_fonte_privado: "puc-rio-orientados-ghavami-20261202/integral"
+pacote_fonte_privado: "puc-rio-orientados-ghavami-20261202"
 hash_verificado_em: "2026-12-02"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
