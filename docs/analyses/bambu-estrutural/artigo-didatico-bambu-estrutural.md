@@ -1,7 +1,7 @@
 ---
 tipo_documental: material-didatico-institucional
 estado_documental: em-revisao-documental
-titulo: "Bambu estrutural: o que a medição sustenta, e o que ninguém mediu ainda"
+titulo: "Bambu estrutural: o que a medição sustenta, o que não foi medido e o que o acesso restrito não deixa ver"
 gaveta: bambu-estrutural
 colecao: bambu-estrutural
 base_editorial: ESTADO_DA_ARTE_ESTRUTURAL_V5.md
@@ -12,20 +12,20 @@ responsavel_curadoria: Fabio Takwara
 papel_editorial: artigo-didatico
 publico: "quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado"
 estrutura: "pergunta que organizou o levantamento · régua · o que existe · o que não existe · consequência prática · limites e proveniência"
-referencias: 33
-palavras: 4757
+referencias: 37
+palavras: 8921
 fichas_citadas: 35
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo e conferida contra a fonte por script; a homologação é humana"
 nota_de_versao: "livro Bambus no Brasil (2017) é citado por fólio conferido na v5; ficha própria ainda não escrita, e isso está declarado no ponto de uso; reconstrução do artigo didático de 2026-11-20 sobre a base da v5 do estado da arte, com lastro conferido ficha por ficha. Números que o artigo anterior trazia sem ficha foram conferidos contra a ficha e, quando a ficha não sustentava, corrigidos ou retirados"
 ---
 
-# Bambu estrutural: o que a medição sustenta, e o que ninguém mediu ainda
+# Bambu estrutural: o que a medição sustenta, o que não foi medido e o que o acesso restrito não deixa ver
 
 ## A pergunta que começou este levantamento
 
 Quem vai usar bambu numa estrutura faz uma pergunta simples: quanto isso aguenta? A resposta que se ouve no mercado varia de 5 a 220 MPa para o mesmo material, o que não ajuda ninguém a decidir. Essa variação é o assunto deste texto. Ela não é ruído de medição ruim, e também não é sinal de que o material é imprevisível. É o resultado de escolhas que se fazem antes de qualquer cálculo, e que quase nunca aparecem na conversa.
 
-A pergunta útil, então, deixa de ser "quanto resiste o bambu" e passa a ser "sob que condições este bambu foi medido, e o que dá para transferir dessa medição para a obra na minha frente". O que segue é uma resposta a essa segunda pergunta, construída sobre 52 obras que estão custodiadas neste acervo, cada uma com a página de onde saiu cada número.
+A pergunta útil, então, deixa de ser "quanto resiste o bambu" e passa a ser "sob que condições este bambu foi medido, e o que dá para transferir dessa medição para a obra na minha frente". O que segue é uma resposta a essa segunda pergunta, construída sobre 35 fontes custodiadas neste acervo, cada uma com a página de onde saiu cada número.
 
 ## A régua, antes de qualquer número
 
@@ -178,19 +178,19 @@ Um antecedente que a literatura recente raramente cita fecha essa parte. Em 1990
 Uma ressalva de método vale mais que o número. Esse ensaio foi feito em mesa vibratória de escala reduzida, e a aceleração foi medida com o acelerômetro de um telefone celular, porque o laboratório não tinha acelerômetros. O autor declara o expediente no resumo, e isso não desqualifica o trabalho: é o que a restrição de meios permitiu. Mas significa que o resultado mede uma tendência de escala, não uma resposta de protótipo.
 
 
-## O que não existe neste corpus, e por que isso importa
+## O que o corpus não mede, e por que isso importa
 
-A maior contribuição deste levantamento talvez seja o que ele revelou como ausente. Cada ausência abaixo foi procurada nas 52 fichas citadas, e isso não é o mesmo que dizer que ninguém, no mundo, fez o trabalho. A busca externa de 2026-12-02 encontrou, para duas delas, pesquisa fora deste acervo.
+A contribuição mais honesta deste levantamento talvez seja o que ele revelou como ausente. Cada ausência abaixo foi procurada nas 35 fichas citadas aqui, e ausência neste corpus não é ausência no mundo. Quando a busca externa de 2026-12-02 encontrou pesquisa sobre um desses pontos fora do acervo, o texto diz onde. Quando não encontrou, o que o artigo pode afirmar é mais estreito: não achou em fonte a que um autor sem vínculo institucional tenha acesso, e a lacuna pode ser de pesquisa não feita, de pesquisa não publicada ou de publicação trancada atrás de credencial. As três se parecem, daqui de fora.
 
-Não há medição de degradação alcalina no bambu. É o mecanismo que a literatura nomeia e o corpus não mede: o cimento, ao hidratar, libera hidróxido de cálcio e o meio fica com pH acima de 12, e nesse ambiente a lignina e a hemicelulose da fibra vegetal são atacadas, e a fibra perde resistência ao longo de meses e anos. Um trabalho de 2025 sobre aderência bambu-concreto resume o estado da questão sem meias palavras, ao dizer que a incompatibilidade do pH do concreto destrói a camada de fibras de celulose do bambu (SASAHARA, 2025, p. 21). É um ataque químico que começa no primeiro dia e não depende de clima úmido, ao contrário de cupim e fungo. Nenhuma das 52 obras mede a perda de resistência da fibra nesse meio ao longo do tempo.
+Não há, neste corpus, medição de degradação alcalina no bambu. É o mecanismo que a literatura nomeia e o corpus não mede: o cimento, ao hidratar, libera hidróxido de cálcio e o meio fica com pH acima de 12, e nesse ambiente a lignina e a hemicelulose da fibra vegetal são atacadas, e a fibra perde resistência ao longo de meses e anos. Um trabalho de 2025 sobre aderência bambu-concreto resume o estado da questão sem meias palavras, ao dizer que a incompatibilidade do pH do concreto destrói a camada de fibras de celulose do bambu (SASAHARA, 2025, p. 21). É um ataque químico que começa no primeiro dia e não depende de clima úmido, ao contrário de cupim e fungo. Nenhuma das 35 fichas que este artigo cita mede a perda de resistência da fibra nesse meio ao longo do tempo. O que isso não autoriza dizer é que a medição não exista: autor sem credencial institucional não alcança boa parte da literatura sobre durabilidade de compósitos vegetais em meio alcalino, que é publicada em periódico de acesso fechado.
 
-Não há série longa de durabilidade. Existem ensaios acelerados e existe registro de patologia em obra, mas não existe série de exposição longa com manutenção documentada. Os manuais de durabilidade enumeram as três causas de deterioração, besouro, cupim e fungo, e fixam o limiar de umidade da podridão em 20% `kaminski-2016-durabilidade-preservacao-bambu` (p. 7), mas a coluna de vida útil por exposição é, por admissão do próprio manual, inferida da madeira e não medida em bambu.
+Não há, neste corpus, série longa de durabilidade. Existem ensaios acelerados e existe registro de patologia em obra, mas não existe série de exposição longa com manutenção documentada. Os manuais de durabilidade enumeram as três causas de deterioração, besouro, cupim e fungo, e fixam o limiar de umidade da podridão em 20% `kaminski-2016-durabilidade-preservacao-bambu` (p. 7), mas a coluna de vida útil por exposição é, por admissão do próprio manual, inferida da madeira e não medida em bambu.
 
-Não há valor de projeto uniforme. A norma equatoriana entrega tensões admissíveis, a ISO entrega capacidades com coeficiente de segurança, a academia entrega médias. Nenhuma das três entrega o que um projetista brasileiro precisa, que é um valor característico com coeficiente de minoração calibrado para o material daqui.
+Não há valor de projeto uniforme entre as fontes consultadas. A norma equatoriana entrega tensões admissíveis, a ISO entrega capacidades com coeficiente de segurança, a academia entrega médias. Nenhuma das três entrega o que um projetista brasileiro precisa, que é um valor característico com coeficiente de minoração calibrado para o material daqui.
 
-Não há transferência entre espécies. Quase toda medição mecânica é de uma espécie por estudo, e a obra mais citável do corpus ensaia dois colmos por espécie, limitação que o próprio autor registra `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7), e com dois colmos não se estima variação.
+Não há transferência entre espécies nos ensaios consultados. Quase toda medição mecânica é de uma espécie por estudo, e a obra mais citável do corpus ensaia dois colmos por espécie, limitação que o próprio autor registra `scharfenberg-2024-flexao-tres-especies-brasil` (p. 7), e com dois colmos não se estima variação.
 
-E não há a cadeia que interessa a quem constrói no Norte do Brasil. O corpus mede compressão de ripa em laboratório do Sudeste, mede painel em bancada, mede patologia em um quiosque no Acre. Não mede a sequência que vai do colmo colhido na floresta amazônica ao elemento estrutural instalado com controle de qualidade. O que existe são revisões que apontam a *Guadua acreana* como compatível com as espécies consagradas `contecc-2025-especies-nativas-amazonia-construcao` (p. 3), e compatibilidade apontada é agenda de pesquisa, não dado consolidado.
+E não há, nas fontes consultadas, a cadeia que interessa a quem constrói no Norte do Brasil. O corpus mede compressão de ripa em laboratório do Sudeste, mede painel em bancada, mede patologia em um quiosque no Acre. Não mede a sequência que vai do colmo colhido na floresta amazônica ao elemento estrutural instalado com controle de qualidade. O que existe são revisões que apontam a *Guadua acreana* como compatível com as espécies consagradas `contecc-2025-especies-nativas-amazonia-construcao` (p. 3), e compatibilidade apontada é agenda de pesquisa, não dado consolidado.
 
 ## O que fazer com isso
 
@@ -210,13 +210,20 @@ Não use número de bancada como valor de projeto. Um módulo de ruptura de 311,
 
 ## Limites e proveniência
 
-Este artigo deriva do estado da arte da gaveta bambu-estrutural, versão 5, e cobre as 52 obras que ali estão citadas com fonte custodiada. Das 52, 33 tiveram a ficha comprovada no original, 17 seguem em revisão de ficha com a dúvida declarada, 2 são de área vizinha ao objeto e 2 são externas, conhecidas por resumo e não custodiadas. Onde a ficha está em revisão, o número entra com a ressalva na própria bibliografia deste texto.
+Este artigo deriva do estado da arte da gaveta bambu-estrutural, versão 5. **Ele cita 35 fontes, e não as 52 obras que a versão 5 levanta.** Essa diferença é proposital e tem de ficar clara: a versão 5 é o levantamento amplo da gaveta; este artigo é a síntese que sobreviveu ao recorte do que tinha fonte custodiada e página conferível. Das 35 citadas aqui, 33 têm PDF no pacote privado com sha256 conferido contra o declarado na ficha, e 2 são notas técnicas de ofício, páginas públicas lidas em 2026-12-03 e custodiadas com hash do texto.
+
+As outras 17 obras que a versão 5 levanta não foram citadas por não terem, no momento da redação, fonte custodiada e página conferível. Não foram retiradas do acervo, e não são julgadas improcedentes: são a próxima camada a fichar. Ler este artigo como se ele esgotasse o levantamento da gaveta seria erro, e o erro não é de escopo, é de denominador. Onde a ficha está em revisão, o número entra com a ressalva na própria bibliografia deste texto.
 
 Duas fontes deste artigo são notas técnicas de ofício, e não estudos: o procedimento de amarração de Yonezawa (oficina japonesa) e a referência de Goss (Flutopedia). As duas foram lidas em 2026-12-03, custodiadas com hash do texto capturado e fichadas como nota-técnica-de-ofício. Não medem nada, não trazem carga nem norma, e é assim que devem ser citadas: descrevem procedimento, não desempenho.
 
-**A busca foi feita em fontes públicas, e isso é uma limitação declarada.** Toda a pesquisa deste artigo partiu de material de acesso aberto: artigos com PDF liberado, teses e dissertações de repositórios institucionais, normas publicadas em resumo ou em texto público, manuais de organismos internacionais e páginas técnicas de ofício. Não houve acesso a artigo protegido por paywall. Os dois casos de paywall que a própria bibliografia registra, Vengala e Rao (2020) e Zhu e Lv (2012), ambos sobre comportamento sísmico de estruturas em bambu, entraram pela leitura do resumo e estão marcados como não custodiados. O mesmo vale para a literatura paga sobre o tema que sequer chegou a ser identificada: existe muito publicado que este levantamento não leu, e o silêncio do artigo sobre um assunto não é prova de que o assunto não tenha sido estudado.
+**O levantamento foi feito em fonte de acesso aberto, e isso é uma limitação declarada.** Toda a pesquisa deste artigo partiu de material que não exige credencial: artigos com PDF liberado, teses e dissertações de repositórios institucionais, normas publicadas em resumo ou em texto público, manuais de organismos internacionais e páginas técnicas de ofício.
 
-A razão é direta: este é um trabalho voluntário e espontâneo, sem financiamento, e não houve investimento na compra de artigos. Quem ler este texto deve tratar a ausência de uma referência como ausência de acesso, não como ausência de pesquisa publicada. Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofício de Yonezawa e de Goss, a mesma regra vale: são páginas públicas, lidas em 2026-12-03, e não substituem literatura revisada.
+O que ficou de fora não é apenas o que se paga por artigo. Há três barreiras diferentes, e só uma delas é financeira. A primeira é o paywall propriamente dito: os dois casos que a bibliografia deste artigo registra, Vengala e Rao (2020) e Zhu e Lv (2012), ambos sobre comportamento sísmico, entraram pela leitura do resumo e estão marcados como não custodiados. A segunda é a credencial: há base cujo conteúdo só abre por assinatura institucional ou vínculo de pesquisa, e um autor sem vínculo não entra nela, mesmo quando o resumo está público. A terceira é chegar a saber que o trabalho existe: revisão que só se faz em base fechada, anais de congresso não indexados, tese em repositório que buscador nenhum rastreia.
+
+Por isso a afirmação que este texto faz sobre o desconhecido é mais estreita do que a pergunta gostaria. Ele não afirma que determinado ensaio não existe. Afirma que esse ensaio não foi localizado em fonte acessível a um autor sem vínculo institucional, e que a lacuna pode ter três naturezas: não foi pesquisado, foi pesquisado e não foi publicado, ou foi publicado e o acesso está restrito. As três produzem o mesmo silêncio em quem lê de fora, e é esse silêncio que o texto mede. Quem tem credencial para atravessar a barreira pode dizer qual das três é a verdadeira. Este levantamento não pode, e diz que não pode.
+
+A razão disso é direta: é um trabalho voluntário e espontâneo, sem financiamento e sem vínculo institucional. Quem ler este texto deve tratar a ausência de uma referência como ausência de acesso, não como ausência de pesquisa publicada. E deve ler cada lacuna apontada aqui como pergunta sobre o que está trancado, nunca como atestado de que ninguém pesquisou.
+Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofício de Yonezawa e de Goss, a mesma regra vale: são páginas públicas, lidas em 2026-12-03, e não substituem literatura revisada.
 
 **Sobre a voz deste texto.** O levantamento, a seleção do que entra e a tese que o articula são do autor, Fabio Takwara, que escreve como autodidata, sem credencial acadêmica e sem vínculo institucional. A redação foi assistida por inteligência artificial, conforme declarado acima. O texto está em primeira pessoa onde expressa escolha e juízo, e em terceira onde relata o que a fonte mediu. Essa distinção é deliberada: o dado não é do autor, a leitura é.
 
@@ -226,7 +233,7 @@ Sobre a origem do texto: a redação foi assistida por inteligência artificial.
 
 ## Referências
 
-As entradas abaixo foram geradas a partir do frontmatter das fichas do acervo — não da bibliografia da versão anterior do estado da arte — e conferidas contra a folha de rosto de cada fonte custodiada. Onde o campo `identificador` da ficha traz DOI, ele aparece como DOI; onde traz o registro institucional, aparece como registro. As duas notas de ofício e a coletânea Drumond & Wiedman vêm marcadas, porque não são fichas.
+As entradas abaixo foram geradas a partir do frontmatter das fichas do acervo, não da bibliografia da versão anterior do estado da arte, e conferidas contra a folha de rosto de cada fonte custodiada. Onde o campo `identificador` da ficha traz DOI, ele aparece como DOI; onde traz o registro institucional, aparece como registro. As duas notas de ofício e a coletânea Drumond & Wiedman vêm marcadas, porque não são fichas.
 
 AFONSO, Dixon Gomes. **Patologias em estruturas de bambu – estudo de caso do Quiosque do Coco, Rio Branco, Acre**. 2025. CONTECC 2025 (CONFEA) / FUNTAC.
 
