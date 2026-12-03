@@ -8,10 +8,16 @@
    "titulo": "Formação Econômica do Brasil",
    "ficha": {
     "arquivo": "furtado-1959-formacao-economica-do-brasil.md",
-    "bytes": 278896,
-    "sha256": "d9ab7432df9aa25adea0df5d35356a81d68c08a1534db673be895ad58d064c85"
+    "bytes": 284594,
+    "sha256": "fcee260a4c0112b88665c02a89992828b3778a9ce4632a6881a4ccd0362c143e"
    },
-   "extrato": null
+   "extrato": {
+    "arquivo": "FURTADO-1959.json",
+    "bytes": 1111086,
+    "sha256": "4771687aaaee7ad063a21edadf5e187da0c4718ec63a10263563032bba40f94c",
+    "ancoragem": "linha",
+    "origem": "Internet Archive — celso-furtado-formacao-economica-do-brasil-companhia-editora-nacional-2003 (32. ed., Companhia Editora Nacional, 2003); camada de texto nativa, sem OCR"
+   }
   },
   {
    "sigla": "ATL",
