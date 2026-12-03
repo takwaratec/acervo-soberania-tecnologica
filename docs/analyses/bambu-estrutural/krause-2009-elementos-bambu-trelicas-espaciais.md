@@ -22,11 +22,11 @@ palavras_chave:
   - phyllostachys-aurea
 data_revisao: 2026-12-02
 responsavel_curadoria: Fabio Takwara
-fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/krause-2009-elementos-bambu-trelicas-espaciais.pdf"
+fonte_lida: "fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/krause-2009-elementos-bambu-trelicas-espaciais.pdf"
 hash_sha256: "6e63fa4950110e2f3ef64b2e7c2bfa3b1da03cf7035aec1d08f95eec810470ae"
 hash_nota: "sha256 do PDF integral refundido (integral), 26003000 bytes; as citações de página referem-se a ESTE arquivo"
-fonte_bytes: 25840797
-pacote_fonte_privado: "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202"
+fonte_bytes: 26003000
+pacote_fonte_privado: "fontes-academicas/puc-rio-orientados-ghavami-20261202"
 hash_verificado_em: "2026-12-02"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
