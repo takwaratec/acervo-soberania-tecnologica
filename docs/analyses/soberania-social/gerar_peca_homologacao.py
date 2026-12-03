@@ -98,6 +98,13 @@ RE_ANCORA = re.compile(
     r"[\(\[](p{1,2}\.\s?\d{1,3}(?:\s*[–-]\s*\d{1,3})?|l\.\s?\d{1,4}(?:\s*[–-]\s*\d{1,4})?)[\)\]]")
 RE_LISTA = re.compile(r"\(\s*[pl]\.\s?\d{1,4}(?:\s*(?:,|;|e|/)\s*(?:[pl]\.\s?)?\d{1,4})+\s*\)")
 
+# Referência de conceito: `(cf. l. N)` aponta ONDE o conceito é tratado, não promete
+# citação literal. Contá-la como citação reprovava a ficha por uma promessa que ela não fez.
+# A distinção precisa ser da NOTAÇÃO, não do julgamento do instrumento: se o instrumento
+# adivinhasse "isto parece referência", o mesmo texto poderia virar citação ou não conforme
+# o humor da heurística — e um PASS deixaria de provar qualquer coisa.
+RE_REFERENCIA = re.compile(r"\(\s*cf\.\s*l\.\s?\d{1,4}(?:\s*(?:,|;|e|/)\s*(?:l\.\s?)?\d{1,4})*\s*\)")
+
 
 def indexar(extrato: Path) -> dict[str, dict[int, str]]:
     """{'pagina': {n: norm}, 'linha': {n: norm}} — linha com janela de 3 pela quebra de reflow."""
@@ -186,6 +193,8 @@ class Inventario:
     descartadas_curtas: int = 0
     descartadas_lista: list = field(default_factory=list)
     ancoras_lista: list = field(default_factory=list)
+    referencias: int = 0
+    referencias_lista: list = field(default_factory=list)
 
 
 PADRAO = {"guillemet": re.compile(r"«([^»]{10,})»"), "aspas": re.compile(r'"([^"]{25,400})"')}
@@ -240,9 +249,15 @@ def contar_descartadas(texto: str, marcador: str) -> int:
 
 def extrair_ancoras(texto: str):
     listas = [(m.start(), m.end()) for m in RE_LISTA.finditer(texto)]
+    referencias = [(m.start(), m.end()) for m in RE_REFERENCIA.finditer(texto)]
     ancoras = []
     for m in RE_ANCORA.finditer(texto):
         if any(a <= m.start() < b for a, b in listas):
+            continue
+        # `(cf. l. N)` é referência de conceito, não âncora de citação. Fica fora do
+        # pareamento — e não some: `extrair_referencias` a devolve para a peça declarar
+        # quantas são e onde estão, em vez de contá-las como citação que falhou.
+        if any(a <= m.start() < b for a, b in referencias):
             continue
         bruto = m.group(1).replace(" ", "")
         tipo = "pagina" if bruto[0] == "p" else "linha"
@@ -253,6 +268,19 @@ def extrair_ancoras(texto: str):
         ancoras.append((m.start(), m.end(), tipo, int(num.group(1)),
                         int(fim.group(1)) if fim else None, m.group(1)))
     return ancoras, listas
+
+
+def extrair_referencias(texto: str) -> list[dict]:
+    """As `(cf. l. N)`: onde o conceito é tratado, sem promessa de literal.
+
+    Contadas e declaradas, não conferidas como citação. O instrumento não julga se a
+    referência é boa; ele só impede que ela seja lida como promessa que a ficha não fez.
+    """
+    refs = []
+    for m in RE_REFERENCIA.finditer(texto):
+        nums = re.findall(r"\d{1,4}", m.group(0))
+        refs.append({"pos": m.start(), "bruto": m.group(0)[:40], "linhas": nums})
+    return refs
 
 
 # ---- pareamento por estrutura explícita ----
@@ -361,22 +389,32 @@ def parear_por_estrutura(texto: str, citacoes, ancoras):
         a_ini, ai = min(adiante)
         # citação intermediária só bloqueia quando ela mesma reivindica a âncora —
         # citação sem par no meio não é dona da âncora seguinte
+        # A citação intermediária só bloqueia se ela AINDA reivindica esta âncora — isto é,
+        # se está sem par. Antes, qualquer citação já pareada no meio bloqueava, mesmo que
+        # ela estivesse pareada com uma âncora ANTERIOR: uma citação com âncora antes de si
+        # não impede a seguinte de usar a âncora que vem depois. Isso custava 72 citações
+        # legítimas em SEM_ANCORA.
         donas = {ci2 for ci2, _ai2, _c in pares}
         intermediarias = [ci2 for ci2, (c_ini2, c_fim2, _l) in enumerate(citacoes)
-                          if c_ini2 > c_fim and c_fim2 <= a_ini and ci2 in donas]
+                          if c_ini2 > c_fim and c_fim2 <= a_ini and ci2 not in donas]
         if intermediarias:
-            motivos[ci] = f"a citação {intermediarias[0] + 1} entre esta e a âncora seguinte já é dona de uma âncora"
+            motivos[ci] = f"a citação {intermediarias[0] + 1} entre esta e a âncora seguinte está sem par e reivindica esta âncora"
             continue
-        # a citação tem de fechar frase, e o trecho intermediário tem de ser curto
+        # a citação tem de fechar frase, e o trecho intermediário tem de ser curto.
+        # OU a âncora pode estar no fim da MESMA frase, depois de mais prosa: quando o autor
+        # escreve "havia procura grande (animais ferrados «por dezenas de milhares»), minério
+        # abundante — «o desenvolvimento...»", a citação do meio pertence à frase que a âncora
+        # fecha. Exigir que a citação feche a frase reprovava 31 citações legítimas.
         fecha = re.search(r"[.!?][\"»”’)\]]?\s*$", texto[c_ini:c_fim + 3].split("»")[0]
                         + texto[c_fim:c_fim + 3])
         trecho = texto[c_fim:a_ini]
-        # o texto entre as duas pode conter abertura curta de parágrafo, mas não pode
-        # conter outra frase inteira nem outra âncora
-        if not fecha:
+        na_mesma_frase = (not any(c_fim <= f < a_ini for f in fins)
+                          and not any(c_fim <= q < a_ini for q in quebras)
+                          and not any(c_fim <= a[0] < a_ini for a in ancoras))
+        if not fecha and not na_mesma_frase:
             motivos[ci] = "citação não fecha a frase — a âncora seguinte pode ser de outra afirmação"
             continue
-        if not _so_sinal(trecho):
+        if fecha and not _so_sinal(trecho):
             motivos[ci] = ("há texto entre a citação e a âncora seguinte: não se prova que a "
                            "âncora abra o parágrafo da citação")
             continue
@@ -478,12 +516,27 @@ def _corpo(u: Unidade, mapa, mapa_bruto=None):
 
     `mapa` é o dicionário de UMA forma de âncora (página ou linha); o texto bruto vem de
     `mapa_bruto`, do mesmo tipo. Passar o índice inteiro aqui devolvia corpo vazio.
+
+    Numa âncora de LINHA, `mapa[n]` já é a janela de n, n+1, n+2 — porque a extração reflui
+    a frase por várias linhas. Então somar todas as âncoras da faixa REPETE o texto: em
+    l.3156–3159, l.3157 já traz l.3158, e o corpo virava
+    "…teve portugal naquele responsabilidade pelo grande atraso…" — a frase colada nela
+    mesma. Uma faixa de linha é resolvida pela janela da PRIMEIRA âncora, que já vai até
+    dois adiante; só se estende quando o fim declarado passa dessa janela.
+
+    Isso vale SÓ para `ancoragem: "linha"`. Em `pdf_bloco` a chave é a página e o valor são
+    os blocos daquela página, sem janela — estender a regra para lá derrubou o Marini de 44
+    para 41 PASS. O tipo de âncora é que decide, não o formato do mapa.
     """
     if u.pagina is None:
         return "", "", ""
     bruto = mapa_bruto or {}
     if u.fim is None or u.fim == u.pagina:
         return mapa.get(u.pagina, ""), bruto.get(u.pagina, ""), ""
+    if u.tipo_ancora == "linha" and u.fim > u.pagina:
+        alcance = u.pagina + 2          # a janela do índice cobre página, +1 e +2
+        if u.fim <= alcance:
+            return mapa.get(u.pagina, ""), bruto.get(u.pagina, ""), f"{u.pagina}–{u.fim}"
     passo = 1 if u.fim > u.pagina else -1
     alvos = list(range(u.pagina, u.fim + passo, passo))
     return (" ".join(mapa.get(a, "") for a in alvos),
@@ -652,6 +705,7 @@ def analisar_obra(o: Obra):
     idx = indexar(o.extrato)
     cit = extrair_citacoes(texto, o.marcador)
     anc, listas = extrair_ancoras(texto)
+    refs = extrair_referencias(texto)
     pares_crus, sem_c, sem_a, motivos = parear_por_estrutura(texto, cit, anc)
     pares = [(ci, ai) for ci, ai, _como in pares_crus]
     como = {ci: c for ci, _ai, c in pares_crus}
@@ -670,7 +724,7 @@ def analisar_obra(o: Obra):
         return lo
 
     us = []
-    for n, (ci, ai) in enumerate(sorted(pares, key=lambda p: anc[p[1]][0]), 1):
+    for n, (ci, ai) in enumerate(sorted(pares, key=lambda p: p[1]), 1):
         c_ini, c_fim, literal = cit[ci]
         a_ini, a_fim, tipo, alvo, fim, ancora_txt = anc[ai]
         entre = texto[c_fim:a_ini] if c_fim <= a_ini else ""
@@ -682,6 +736,52 @@ def analisar_obra(o: Obra):
                     pareamento=como.get(ci, ""))
         verificar(u, idx)
         us.append(u)
+
+    # Citação que CONTINUA outra citação da mesma frase herda a âncora dela.
+    # Caso real (Rousseau/DIS): «Le premier qui… Ceci est à moi» (l.106). O parágrafo
+    # segue: "é uma alegação aceita por «gens assez simples pour le croire»" — a segunda
+    # citação é o fim da MESMA frase da fonte, e o autor não repete a âncora. Tratá-la como
+    # sem pareamento inventava defeito em 72 unidades.
+    # Não é PASS de graça: a herança só vale para a citação que vem DEPOIS, na mesma frase,
+    # sem outra âncora entre as duas — e o texto continua sendo conferido contra a fonte.
+    herdadas = 0
+    for ci, (c_ini, c_fim, literal) in enumerate(cit):
+        if ci in como:
+            continue
+        # `como` mapeia citação -> DESCRIÇÃO do pareamento; o índice da âncora vem de `pares`.
+        # Procura a última citação PAREADA antes desta, ignorando as sem par: no Rousseau a
+        # citação 11 é precedida pela 10, que também está sem par, e a base real é a 10? não —
+        # é a citação anterior que TEM âncora, e o texto entre elas precisa ser só pontuação
+        # e explicação curta, não outro parágrafo inteiro.
+        indice_ancora = {ci2: ai2 for ci2, ai2 in pares}
+        anterior = [(ci2, indice_ancora[ci2]) for ci2, (c2i, c2f, _l) in enumerate(cit)
+                    if c2f <= c_ini and ci2 in indice_ancora]
+        if not anterior:
+            continue
+        ci2, ai2 = anterior[-1]
+        ponte = texto[cit[ci2][1]:c_ini]
+        # a ponte pode conter a âncora repetida e pontuação; não pode conter um parágrafo
+        if len(ponte.strip()) > 220 or "\n\n" in ponte.strip():
+            continue
+        # ... e a âncora herdada tem de estar PERTO da citação-base. Sem isso, a herança
+        # pegava a citação lá de cima do documento (ATL-X01, no front matter) e herdava a
+        # âncora de 300 linhas abaixo.
+        a_ini0 = anc[ai2][0]
+        if not (cit[ci2][0] - 400 <= a_ini0 <= cit[ci2][1] + 400):
+            continue
+        a_ini, a_fim, tipo, alvo, fim, ancora_txt = anc[ai2]
+        herdadas += 1
+        u = Unidade(oid=f"{o.sigla}-H{herdadas:02d}", tipo_ancora=tipo, ancora=ancora_txt,
+                    pagina=alvo, fim=fim, literal=literal, traducao="",
+                    onde=_cabecalho(linhas_txt, linha_de(c_ini)),
+                    distancia=0,
+                    pareamento=f"continuação literal da citação anterior, que tem a âncora {ancora_txt}")
+        verificar(u, idx)
+        us.append(u)
+        # a citação herdou âncora: sai da lista de sem-par, senão ela aparece DUAS vezes na
+        # peça — uma conferida como H, outra declarada sem âncora — e o leitor conta o mesmo
+        # defeito duas vezes.
+        sem_c = [k for k in sem_c if k != ci]
 
     # Citação sem par NÃO desaparece: vira unidade com estado próprio. Unidade que some
     # por falha de pareamento é o defeito que transforma cobertura em ilusão.
@@ -711,7 +811,11 @@ def analisar_obra(o: Obra):
                                     for i in sem_a],
                      listas_nao_interpretadas=len(listas), unidades=len(us),
                      descartadas_curtas=contar_descartadas(texto, o.marcador),
-                     descartadas_lista=listar_descartadas(texto, o.marcador))
+                     descartadas_lista=listar_descartadas(texto, o.marcador),
+                     referencias=len(refs),
+                     referencias_lista=[(r["bruto"], r["linhas"],
+                                         _cabecalho(linhas_txt, linha_de(r["pos"])))
+                                        for r in refs])
     return us, inv
 
 

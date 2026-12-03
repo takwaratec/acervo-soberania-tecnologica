@@ -326,6 +326,26 @@ so("espaço duplo na fonte não é literal",
    {10: "O  conselho aprovou a medida após análise detalhada do processo inteiro."},
    "«O conselho aprovou a medida após análise detalhada do processo inteiro» (l.10)", g.REV)
 
+# 32 — faixa de linha não pode colar a frase nela mesma
+# achado desta rodada: o índice guarda a janela de 3 linhas por âncora, então somar todas
+# as âncoras da faixa repetia o texto ("teve portugal naquele responsabilidade pelo grande
+# atraso") e a citação literal de l.3156–3159 era reprovada. A faixa de LINHA se resolve
+# pela janela da primeira âncora; em pdf_bloco, que não tem janela, a soma continua certa.
+d7 = Path(tempfile.mkdtemp())
+(d7 / "e7.json").write_text(json.dumps({"ancoragem": "linha", "conteudo": [
+    {"linha": 10, "texto": "O conselho aprovou"},
+    {"linha": 11, "texto": "a medida após análise"},
+    {"linha": 12, "texto": "detalhada do processo."},
+    {"linha": 13, "texto": "Outra frase qualquer aqui."},
+]}), encoding="utf-8")
+(d7 / "f7.md").write_text("«O conselho aprovou a medida após análise detalhada do processo» (l.10–12)",
+                          encoding="utf-8")
+o7 = g.Obra(sigla="F7", titulo="F7", autor="A", ano="2000", ficha=d7 / "f7.md",
+            extrato=d7 / "e7.json", natureza="x", estado_git="y")
+us7, _i7 = g.analisar_obra(o7)
+(OK if us7 and us7[0].decisao == g.PASS else FALHA).append(
+    f"faixa de linha não cola a frase nela mesma: {[(u.decisao, u.motivo[:60]) for u in us7]}")
+
 print("PASSARAM:", len(OK))
 for x in OK:
     print("  ok", x)
