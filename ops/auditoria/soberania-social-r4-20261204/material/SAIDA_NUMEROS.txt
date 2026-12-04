@@ -1,3 +1,3 @@
-números afirmados conferidos: 707 · que não aparecem nas linhas citadas: 0
+números afirmados conferidos: 699 · que não aparecem nas linhas da SUA citação: 0
 
-OK — todo número com forma de dado está em alguma linha citada.
+OK — todo número com forma de dado está na linha citada da sua própria cláusula.
