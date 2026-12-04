@@ -38,6 +38,7 @@ Os estudos desta seção fundamentam a síntese crítica dos **Cadernos de Revis
 - [Tratamento térmico de *Dendrocalamus asper* para BLC — Costa (2015)](costa-2015-tratamento-termico-dendrocalamus.md)
 - [Painéis laminados de bambu — Rusch et al. (2019)](rusch-2019-paineis-bambu-laminado.md)
 - [Produção e aceitação de bambu laminado colado — Reghin Filho (2018)](reghin-2018-bambu-laminado-colado.md)
+- [Rendimento do colmo e gargalos do bambu laminado colado — Almeida (2017), capítulo da coletânea *Bambus no Brasil*](almeida-2017-balc-insumo-industrial-brasil.md)
 - [Comparação internacional de normas para bambu-colmo — Marçal (2018)](marcal-2018-normas-internacionais-bambu.md)
 - [Bambus nativos, cadeia produtiva e conservação — Lima (2019)](lima-2019-bambus-nativos-cadeia-conservacao.md)
 - [Tratamento térmico de *bamboo scrimber* — Shangguan et al. (2016)](ficha-effects-heat-treatment-bamboo-scrimber.md)
