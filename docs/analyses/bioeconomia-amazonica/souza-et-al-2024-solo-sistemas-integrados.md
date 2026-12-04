@@ -10,6 +10,8 @@ arquivo_sha256: "7f503280107a6dc4edbd768d9ed8db4e672fb8a21e15fe990b82b768166c296
 status_licenca: "CC-BY"
 arquivo_paginas: 14
 
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário adquirido em 2026-12-04; sha256 no front matter"
 ---
 
 # Qualidade química do solo em sistemas integrados na Amazônia oriental — Souza et al. (2024)

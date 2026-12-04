@@ -5,6 +5,8 @@ fonte_primaria: PDF integral conferido, 76 páginas
 identificador: https://hdl.handle.net/10183/235722
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Avaliação pós-ocupação do Conjunto Habitacional Porto Novo

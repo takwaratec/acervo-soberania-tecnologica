@@ -21,6 +21,8 @@ natureza: revisao-de-literatura
 traducao_adaptacao: adaptação/tradução seletiva em português sob CC BY 4.0, com atribuição e indicação de alterações
 data_revisao: 2026-08-20
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Construções vernáculas em terra: a taipa de mão

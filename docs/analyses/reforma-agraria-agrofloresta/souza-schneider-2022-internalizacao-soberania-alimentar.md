@@ -29,6 +29,8 @@ palavras_chave:
   - oeste-do-parana
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha: Internalização da soberania alimentar: desafios do MST em construir caminhos alternativos (Souza & Schneider, 2022)

@@ -5,6 +5,8 @@ fonte_primaria: artigo integral conferido, 26 páginas
 identificador: https://doi.org/10.20396/parc.v15i00.8674782
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Impactos da COVID-19 na qualidade da habitação social brasileira

@@ -6,6 +6,8 @@ identificador: ausente-na-fonte
 proveniencia: dados catalográficos e folha de aprovação conferidos no original
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Joyce Costa Santos (2009) — percepção social em reassentamento habitacional

@@ -23,6 +23,8 @@ palavras_chave:
   - reassentamento
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Avaliação Pós-Ocupação do conjunto habitacional Moradias União Ferroviária Bolsão Audi/União, Curitiba (PR)

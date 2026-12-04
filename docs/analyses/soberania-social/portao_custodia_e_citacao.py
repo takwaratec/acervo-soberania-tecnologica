@@ -72,6 +72,56 @@ for m in CIT.finditer(corpo):
             continue
         n_l += 1
 
+# regime de custódia declarado: frase de conferência sem arquivo é o defeito que a auditoria derruba
+REGIMES_LICITOS = {"pagina-de-original", "linha-de-extrato", "custodia-sem-ocr",
+                   "citacao-por-secao-xml",
+                   "referencia-bibliografica", "citacao-encadeada-apud",
+                   "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial"}
+LINGUAGEM_DE_LEITURA = ("integral conferido", "conferido integralmente", "conferi",
+                        "lido integralmente", "leitura integral")
+# o portão mede as gavetas DESTE eixo. As demais gavetas do repositório têm as fichas
+# que ainda não passaram por esta rodada; contá-las aqui produz 111 falhas de outro eixo,
+# que nem este portão tem base para julgar (o casamento ficha-binário cobriu só o eixo social).
+GAVETAS_DO_EIXO = {
+    "politica-habitacional", "grandes-obras-amazonia", "percecao-social",
+    "avaliacao-pos-ocupacao", "bioeconomia-amazonica", "fundamentos",
+    "habitacao-social", "reforma-agraria-agrofloresta", "respaldo-academico",
+    "cooperacao-brasil-china", "soberania-social", "arquitetura-vernacular",
+}
+arquivos_ficha = sorted(f for f in (AQUI.parent).glob("*/**.md") if f.parent.name in GAVETAS_DO_EIXO)
+problemas_regime = []
+for f in arquivos_ficha:
+    try:
+        txtf = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        continue
+    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+    if not m:
+        continue
+    fmf = m.group(1)
+    reg = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+    fp = re.search(r"^fonte_primaria:\s*(.+)$", fmf, re.M)
+    # estado da arte, mapa, agenda e instrumento DESCREVEM a conferência das obras que citam;
+    # não afirmam ter lido a obra. Exigir regime deles confunde documento com ficha.
+    tipo = re.search(r"^tipo_documental:\s*(\S+)", fmf, re.M)
+    tipo_v = tipo.group(1).strip().strip('"') if tipo else ""
+    if tipo_v.startswith(("estado-da-arte", "instrumento-de-pesquisa", "indice")):
+        continue
+    if not fp:
+        continue
+    valor = fp.group(1).lower()
+    declara_leitura = any(l in valor for l in LINGUAGEM_DE_LEITURA)
+    if not declara_leitura:
+        continue
+    regime = reg.group(1).strip().strip('"') if reg else None
+    if regime is None:
+        problemas_regime.append(f"{f.parent.name}/{f.name}: afirma conferência integral sem regime_de_custodia")
+    elif regime in ("referencia-bibliografica", "citacao-encadeada-apud",
+                    "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial"):
+        problemas_regime.append(f"{f.parent.name}/{f.name}: regime {regime} não autoriza afirmar leitura integral")
+    elif regime not in REGIMES_LICITOS:
+        problemas_regime.append(f"{f.parent.name}/{f.name}: regime desconhecido ({regime})")
+
 # total de citações no corpo: medir e exigir (derivar, não repetir)
 if fm.get("ancoras_no_texto", "").strip() != str(n_p + n_l):
     falhas.append(f"ancoras_no_texto={fm.get('ancoras_no_texto')} x medido={n_p + n_l}")
@@ -122,6 +172,11 @@ if "--registro" in sys.argv:
     print(f"registro: {destino.name}")
 
 print(f"obras citadas: {len(citadas)} · p.: {n_p} · l.: {n_l}")
+print(f"fichas do eixo medidas: {len(arquivos_ficha)} · sem regime declarado apesar de afirmar leitura: {len(problemas_regime)}")
+for pr in problemas_regime:
+    print("  REGIME:", pr)
+if problemas_regime:
+    falhas.extend(f"regime: {pr}" for pr in problemas_regime)
 if falhas:
     print(f"\nFALHAS ({len(falhas)}):")
     for f in falhas:

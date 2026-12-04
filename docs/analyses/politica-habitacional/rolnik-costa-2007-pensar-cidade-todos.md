@@ -18,6 +18,8 @@ nota_direitos: "não declarada na fonte"
 fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-08-30
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha — Pensar a cidade como lugar para todos

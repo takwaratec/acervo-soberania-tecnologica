@@ -26,6 +26,8 @@ palavras_chave:
   - deslocamento compulsório
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 > **Síntese:** Artigo da Revista Direito GV (v.15 n.2, e1913, maio-ago 2019) sobre os reassentamentos rurais da UHE Belo Monte. Os autores analisam o processo de reassentamento à luz do direito à moradia adequada — que compreende não só condições objetivas da habitação, mas também as redes de relações sociais, os locais de realização dos meios de vida e a participação social dos atingidos — discutindo os limites do reassentamento como resposta aos deslocamentos compulsórios.

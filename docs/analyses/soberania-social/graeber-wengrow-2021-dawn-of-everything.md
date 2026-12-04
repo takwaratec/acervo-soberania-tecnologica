@@ -14,6 +14,8 @@ fonte_primaria: "transcrição integral conferida contra o binário FSG 2021 (71
 arquivo_caminho: "/Users/fabiotakwara/Takwara/worktrees/gaveta-gw-r4-r1/projetos/gaveta-graeber-wengrow/06_Processados/texto_extraido/ODE-Q-B.txt"
 arquivo_sha256: "6d97bc843bd70bb8"
 status_licenca: NAO_AUTORIZADA
+regime_de_custodia: pagina-de-original
+regime_probatorio: "transcrição ODE-Q-B.txt ancorada por marcador de página; 16/16 literais conferidos no binário; offset +16"
 regime_de_uso: "análise interna; nenhum derivado em docs/ público"
 data_revisao: 2026-12-04
 responsavel_curadoria: Fabio Takwara

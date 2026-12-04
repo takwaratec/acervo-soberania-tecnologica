@@ -13,6 +13,8 @@ licenca: "Licença Creative Commons CC BY-NC 4.0"
 data_revisao: 2026-08-27
 fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 # Ficha Cavichiolli — A habitação para a população de baixa renda no Brasil: termos e conceitos difundidos pela Política Nacional de Habitação
 

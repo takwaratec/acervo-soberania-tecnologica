@@ -29,6 +29,8 @@ palavras_chave:
   - terra preta de índio
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 > **Síntese:** Capítulo 13 (p. 589-610) do livro "O eucalipto e a Embrapa: quatro décadas de pesquisa e desenvolvimento" (Embrapa Florestas, 2021), de autoria de Claudia Maria Branco de Freitas Maia, Marcela Guiotoku, Ricardo Trippia dos Guimarães Peixoto e Lucília Maria Parron Vargas. O capítulo define biochar (matriz heterogênea rica em carbono aromático, produzida por pirólise de biomassa obtida por critérios sustentáveis, para uso agropecuário ou florestal), situa sua origem conceitual nas Terras Pretas de Índio amazônicas (carbono pirogênico + fertilidade de longa duração) e revisa a pesquisa brasileira com eucalipto: composição química da madeira, efeito da temperatura de pirólise na qualidade do carvão, uso em substratos de mudas e em plantios (caso Embrapa/empresa reflorestadora no Paraná), além das lacunas de padronização analítica e regulamentação no Brasil.

@@ -10,6 +10,8 @@ pacote_fonte_privado: mollison-1981-curso-design-permacultura
 proveniencia: série de 15 cadernos publicada por Yankee Permaculture a partir do curso de 1981
 data_revisao: 2026-07-15
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Curso de design em permacultura — Bill Mollison

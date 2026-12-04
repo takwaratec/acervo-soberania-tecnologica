@@ -10,6 +10,8 @@ arquivo_sha256: "e23744f5c2ec58edd75eccc5d8ff967be8fc623616b87d937b2d626d08b2ecd
 status_licenca: "CC-BY"
 arquivo_paginas: 9
 
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário adquirido em 2026-12-04; sha256 no front matter"
 ---
 
 # Desmatamento e sustentabilidade da população mundial — Bologna e Aquino (2020)

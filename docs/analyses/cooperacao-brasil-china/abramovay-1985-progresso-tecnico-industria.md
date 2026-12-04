@@ -12,6 +12,9 @@ documentary_status: homologada-com-restricoes
 bamboo_relevance: "sem relevância setorial para bambu — enquadramento teórico e histórico sobre progresso técnico e agricultura"
 public_provenance: "Cadernos de Difusão de Tecnologia, Brasília, v.2, n.2, p.233-245, maio/ago. 1985. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+fonte_primaria: "referência bibliográfica; obra não consultada — sem identificador e sem via aberta localizada"
+regime_de_custodia: referencia-bibliografica
+nota_de_regime: "Ficha não declarava fonte_primaria. Obra sob direitos, sem exemplar."
 ---
 
 > **Restrição:** Ensaio teórico de 1985; não constitui evidência sobre bambu, China, PNMCB ou cooperação Brasil-China em bambu. Transferência apenas como pergunta analítica.

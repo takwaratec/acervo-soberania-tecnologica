@@ -5,6 +5,8 @@ fonte_primaria: PDF integral conferido
 identificador: https://repositorio.inpa.gov.br/handle/1/4992
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Dinâmica dos incêndios florestais no Estado do Acre — Silva (2017)

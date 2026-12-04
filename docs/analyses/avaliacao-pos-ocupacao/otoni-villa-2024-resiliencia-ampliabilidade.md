@@ -5,6 +5,8 @@ fonte_primaria: artigo integral conferido, 18 páginas
 identificador: https://doi.org/10.46421/entac.v20i1.5801
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Resiliência, ampliabilidade e sistemas construtivos em habitações sociais

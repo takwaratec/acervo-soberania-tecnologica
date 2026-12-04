@@ -9,6 +9,8 @@ estado_documental: curado
 fonte_primaria: PDF integral conferido em acervo privado
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # A Revolução Burguesa no Brasil — Florestan Fernandes

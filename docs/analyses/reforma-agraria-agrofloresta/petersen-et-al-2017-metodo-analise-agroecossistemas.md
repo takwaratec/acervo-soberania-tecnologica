@@ -30,6 +30,8 @@ palavras_chave:
   - agricultura-familiar
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha: Método de Análise Econômico-Ecológica de Agroecossistemas (Petersen et al., 2017)

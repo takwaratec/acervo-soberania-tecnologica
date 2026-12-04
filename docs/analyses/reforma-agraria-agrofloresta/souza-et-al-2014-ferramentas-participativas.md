@@ -33,6 +33,8 @@ palavras_chave:
   - transicao-agroecologica
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha: A utilização de ferramentas participativas na construção do conhecimento agroecológico nos assentamentos Pirituba e Sepé Tiarajú (Souza et al., 2014)

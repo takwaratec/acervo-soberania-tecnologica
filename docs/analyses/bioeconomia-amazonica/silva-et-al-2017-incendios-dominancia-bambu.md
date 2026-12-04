@@ -5,6 +5,8 @@ fonte_primaria: PDF integral conferido
 identificador: ISBN 978-85-17-00088-1
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Incêndios e dominância do bambu no leste do Acre — Silva et al. (2017)

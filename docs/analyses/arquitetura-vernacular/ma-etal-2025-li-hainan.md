@@ -25,6 +25,8 @@ arquivo_sha256: "523c9cca3fcaa8353fb9b9b8d41fbc6ba6a60e15399298a57973bb40c787c38
 status_licenca: "CC-BY"
 ancoragem: "secao"
 
+regime_de_custodia: citacao-por-secao-xml
+nota_de_regime: "binário adquirido em 2026-12-04; sha256 no front matter"
 ---
 
 # Casas em forma de barco do povo indígena Li na Ilha de Hainan

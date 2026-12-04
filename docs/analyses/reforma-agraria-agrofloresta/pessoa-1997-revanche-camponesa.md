@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido (scan, OCR seletivo; 380 páginas de imagem / 325 f. na paginação original)
+fonte_primaria: "binário em custódia (380 páginas de imagem, sem camada de texto); citação literal impossível até OCR declarado"
 titulo: 'A revanche camponesa: cotidiano e história em assentamentos de Goiás'
 autores:
   - Pessoa, Jadir de Morais
@@ -30,6 +30,8 @@ palavras_chave:
   - socio-antropologia-do-cotidiano
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: custodia-sem-ocr
+nota_de_regime: "O binário existe. O que falta é OCR, não a obra."
 ---
 
 # Ficha: A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997)

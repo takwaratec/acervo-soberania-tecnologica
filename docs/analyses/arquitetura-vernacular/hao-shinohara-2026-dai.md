@@ -23,6 +23,8 @@ arquivo_sha256: "78c9589c63f9eb39ae96affa9957f5e1ff631acb9d01fca5549312ce40c131c
 status_licenca: "CC-BY"
 arquivo_paginas: 15
 
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário adquirido em 2026-12-04; sha256 no front matter"
 ---
 
 # Continuidade através da mudança: adaptação comunitária das casas de bambu Dai

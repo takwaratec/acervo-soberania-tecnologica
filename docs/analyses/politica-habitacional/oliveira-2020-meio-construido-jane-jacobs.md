@@ -16,6 +16,8 @@ nota_direitos: "Copyright © 2010, Universidade Federal do Ceará"
 data_revisao: 2026-08-27
 fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha — O meio construído e as cidades na obra de Jane Jacobs
