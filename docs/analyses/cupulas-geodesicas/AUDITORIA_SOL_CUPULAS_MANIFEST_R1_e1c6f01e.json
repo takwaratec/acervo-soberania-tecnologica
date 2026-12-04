@@ -3,12 +3,12 @@
   "versao": "2.0.0",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-04T14:09:12+00:00",
+  "gerado_utc": "2026-12-04T14:11:19+00:00",
   "tipo": "CONTEUDO",
   "frente": "cupulas",
   "autoridade": "FABIO (soberano) — pedido verbal em 2026-12-04: preparar pacote para auditoria externa do GPT-Sol",
   "alvo_branch": "hermes/cupulas-geodesicas-corpus-20261128-r1",
-  "alvo_commit": "508e6cf3d702c0f6c391a386dae33bb4596e648c",
+  "alvo_commit": "e1c6f01eaf3e77bf9d3a0f9350989a2b7ff07fee",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
   "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit, se houver: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes e do indice SELOS.md.",
   "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa e das treze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Nenhum numero foi conferido contra o artigo original por quem escreveu o texto alem do que as fichas transcrevem — e exatamente isso que se pede a voce.",
@@ -201,8 +201,8 @@
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md",
-      "sha256": "40b132a3c0b03885c36df3194f5d300fc8cff79df776da37aa8fa1f4876a0387",
-      "bytes": 12041,
+      "sha256": "27475cc5f9c8632e00fff06c93bdf7c68f04488649e2b728690810d3141c5aeb",
+      "bytes": 12394,
       "papel": "ficha — Building with Bamboo — Design and Technology of a Sustainable Architec",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -339,8 +339,8 @@
     "o merito das normas citadas (ISO, FEMA, ICC)"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO 508e6cf3d702c0f6c391a386dae33bb4596e648c: faca `git checkout 508e6cf3d702c0f6c391a386dae33bb4596e648c` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_508e6cf3.json` e leia o mais recente. Procurar o manifesto em 508e6cf3 encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO e1c6f01eaf3e77bf9d3a0f9350989a2b7ff07fee: faca `git checkout e1c6f01eaf3e77bf9d3a0f9350989a2b7ff07fee` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_e1c6f01e.json` e leia o mais recente. Procurar o manifesto em e1c6f01e encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
     "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
     "5. Leia docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md de ponta a ponta.",
@@ -431,8 +431,8 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_508e6cf3.json",
-    "commit_do_conteudo": "508e6cf3d702c0f6c391a386dae33bb4596e648c",
+    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_e1c6f01e.json",
+    "commit_do_conteudo": "e1c6f01eaf3e77bf9d3a0f9350989a2b7ff07fee",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },
