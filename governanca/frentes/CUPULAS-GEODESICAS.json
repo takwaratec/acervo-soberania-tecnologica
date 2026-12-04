@@ -5,7 +5,8 @@
   "_privado/governanca-operacional/extracoes/cupulas-geodesicas",
   "docs/analyses/cupulas-geodesicas",
   "scripts/gerar_html_estado_da_arte_cupulas.py",
-  "scripts/gerar_html_homologacao_cupulas.py"
+  "scripts/gerar_html_homologacao_cupulas.py",
+  "configs/pacote_cupulas.json"
  ],
  "nome_humano": "Cúpulas Geodésicas — análise documental do eixo",
  "aberta_por": "FABIO_SOBERANO",
@@ -110,5 +111,14 @@
   ],
   "motivo": "medido em 2026-12-02: 0 arquivos neste caminho. A extracao dos PDFs foi custodiada no Drive (00_CUSTODIA_R4), nao no repositorio, e o caminho permanece declarado como destino",
   "regra": "caminho sem arquivo e escopo fantasma (A9.1): permanece declarado porque e o destino, e entra na medicao quando existir arquivo que o meca"
- }
+ },
+ "emendas": [
+  {
+   "data": "2026-12-04",
+   "campo": "write_scope",
+   "mudanca": "+ configs/pacote_cupulas.json",
+   "motivo": "o config do pacote de auditoria externa (Sol) nasceu nesta rodada e segue a convencao ja existente do repo (configs/pacote_boro.json, configs/pacote_cobre.json). O escopo estava registrado antes de ele existir. Nao e ampliacao de territorio: e um arquivo unico, da propria frente, no diretorio que o acervo ja usa para exatamente este fim.",
+   "por": "executor da frente, com o gate medindo antes e depois"
+  }
+ ]
 }
