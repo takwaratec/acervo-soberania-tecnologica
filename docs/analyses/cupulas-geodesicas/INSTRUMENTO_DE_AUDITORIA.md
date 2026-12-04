@@ -118,6 +118,26 @@ O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a respo
 
 **Furos ainda abertos nesta versão, declarados ao auditor:** os demais (05, 06, 07, 08, 09, 10, 12 a 21, 28) não foram corrigidos nesta rodada. O autor não os considera refutados; considera-os pendentes. O mais grave deles é o **05** — a tese de que a cúpula geodésica é a estrutura mais eficiente que existe — que o próprio texto não sustenta e que deveria sair ou ser rebaixada na próxima versão.
 
+### 5.2 Auditoria interna (Teco/gpt-6-luna) — antes de voltar ao auditor externo
+
+Esta versão não foi reenviada diretamente ao auditor externo: passou primeiro por auditoria interna, com o texto, as unidades, as fichas e os instrumentos na mão do auditor. Ele leu o que o externo não podia ler — a passagem ficha→prosa.
+
+Duas rodadas. A primeira devolveu `FAIL` com cinco achados; **os cinco procediam**, e dois eram erro do curador introduzido no próprio ato de corrigir.
+
+| achado | o que era | o que se fez |
+|---|---|---|
+| A-1 (alta) | a prosa dizia "0,61 m de espessura de **laje**"; a ficha diz espessura de **solo**. E `A06-U04` só tipava 0in e 36in — o par 15,3 h / 24 in não tinha unidade | **aceito**. "Solo", com a distinção explícita; `valor_tipado` recebeu a série completa da Tabela 3 (0, 3, 6, 12, 24, 36 in); `A06-U05` passou a carregar as **duas** limitações da autora, não só a 1D |
+| A-2 (média) | a correção do furo 04 trocou uma omissão por outra: apagou a camada de isolamento | **aceito**. "76 mm de isolamento ... e 76 mm de concreto" |
+| A-3 (alta) | o gate devolvia `PASS` com 95 de 125 âncoras conferidas: limiar de metade virou licença | **aceito**. Estado `PASS_PARCIAL` com exit 4; `PASS` só com cobertura total; o código imprime a porcentagem |
+| A-4 (média) | `--check` aprovava com arquivo de unidade ausente, se as contagens coincidissem | **aceito**. Reprova por `erro_de_leitura`; provado com o arquivo da MINKE faltando |
+| A-5 (média) | L39, L133 e L268 com negativa sem universo declarado | **aceito**. As três escopadas; L268 passou a "nunca ensaiada **isoladamente**", porque o próprio texto cita Ostapiv carregando domos até a ruptura |
+
+**Furo que o curador achou ao investigar o A-3, e que nenhum dos dois auditores viu:** a ficha do Fuller 1969 tem selo desde antes e **nunca teve arquivo de unidades** — quatro âncoras do texto sem nada que as conferisse, incluindo a contagem de palavras que o parecer externo disputou. O arquivo foi criado, com contagem refeita no PDF custodiado: "dome" **0**, "geodesic" **5** (4 na p. 21, 1 na p. 24). O índice passou de 79 para **83 unidades**, em 13 fontes.
+
+Segunda rodada, só de confirmação: `PASS_COM_RESSALVAS`, cinco dos seis itens `RESOLVIDO`, e a única ressalva — a docstring do gate não listava o exit 4 que o próprio curador acabara de criar — foi fechada. Rodadas encerradas.
+
+**Cobertura, declarada e não escondida:** das 124 âncoras de página, **98 foram medidas** contra unidade e **26 não foram**, por caírem em fontes sem arquivo de unidade. Entre estas está o número mais forte do texto, o de 38 vezes o peso próprio, que vem de Ostapiv. O instrumento diz isso porque o placar não pode ser lido como conferência total.
+
 ## 6. Tabela de custódia
 
 As treze fontes primárias são PDFs de terceiros. **Não vão para o repositório público**: o que se publica é a custódia com `sha256`, e é isso que permite conferir sem redistribuir.
