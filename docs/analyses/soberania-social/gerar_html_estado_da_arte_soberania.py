@@ -119,55 +119,52 @@ def main() -> int:
     sha = hashlib.sha256(FONTE.read_bytes()).hexdigest()
 
     OBRIG = ["titulo", "natureza_declarada", "gaveta", "estado_documental", "versao",
-             "fichas_no_eixo", "obras_citadas", "obras_sem_binario", "obras_scan_sem_texto",
-             "ancoras_no_texto"]
+             "fichas_no_eixo", "obras_citaveis", "obras_citadas", "ancoras_no_texto",
+             "citadas_pagina_de_original", "citadas_linha_de_extrato"]
     faltando = [c for c in OBRIG if not fm.get(c, "").strip()]
     if faltando:
         print("FALHA: front matter sem campo obrigatório: " + ", ".join(faltando), file=sys.stderr)
         return 1
 
-    cust = json.load(open(CUST, encoding="utf-8"))
+    # chips contam FICHAS por classe medida no registro derivado — a mesma fonte do portão. Antes
+    # contavam regime de uma lista escrita à mão e somavam 25, número que não fechava com nada no painel.
+    cob = json.load(open(AQUI / "REGISTRO_DE_COBERTURA_DO_EIXO.json", encoding="utf-8"))
     regimes: dict[str, int] = {}
-    for o in cust["obras"]:
-        regimes[o["regime"]] = regimes.get(o["regime"], 0) + 1
+    for f in cob["fichas"]:
+        regimes[f["classe"]] = regimes.get(f["classe"], 0) + 1
     esc = html.escape
 
     painel = f"""
     <div class="contas">
       <b>A regra, antes da leitura.</b> {esc(fm['natureza_declarada'][:1].upper() + fm['natureza_declarada'][1:])}.
-      Só entra aqui obra com binário provado e citação com página de original, ou em regime de
-      linha declarado no próprio texto.
+      Só entra aqui obra com binário custodiado — arquivo no caminho declarado e sha256 conferido — e ao
+      menos uma âncora conferível. Obra fora disso não aparece neste texto em nenhuma forma.
       <ul>
-        <li><b>{esc(fm['fichas_no_eixo'])} fichas</b> no eixo · <b>{esc(fm.get('fichas_com_binario_declarado', ''))}</b>
-            declaram fonte primária com binário · <b>{esc(fm.get('obras_no_registro_de_custodia', ''))}</b> obras
-            no registro de custódia</li>
-        <li><b>{esc(fm['obras_citadas'])} obras sustentam este texto</b> ·
-            <b>{esc(fm['ancoras_no_texto'])} citações</b> conferidas na página do PDF ou na linha de extrato
-            — <b>{esc(fm['citadas_pagina_de_original'])}</b> obras por página de original,
-            <b>{esc(fm['citadas_linha_de_extrato'])}</b> por linha de extrato declarada</li>
-        <li><b>{esc(fm['obras_sem_binario'])}</b> obras sem binário localizado ·
-            <b>{esc(fm['obras_scan_sem_texto'])}</b> em scan sem camada de texto — fora do
-            argumento, com motivo nomeado</li>
-        <li>Estado das fichas: <b>{esc(fm['estado_documental'])}</b> · versão {esc(fm['versao'])} ·
+        <li><b>{esc(fm['fichas_no_eixo'])} fichas</b> no eixo · <b>{esc(fm['obras_citaveis'])} obras
+            citáveis</b> (binário + sha256 + âncora conferidos) · <b>{esc(fm['obras_citadas'])} citadas
+            aqui</b></li>
+        <li><b>{esc(fm['ancoras_no_texto'])} âncoras</b> no corpo:
+            <b>{esc(fm['citadas_pagina_de_original'])}</b> conferidas na página do PDF e
+            <b>{esc(fm['citadas_linha_de_extrato'])}</b> na linha de extrato declarada</li>
+        <li>Estado do documento: <b>{esc(fm['estado_documental'])}</b> · versão {esc(fm['versao'])} ·
             gaveta <code>{esc(fm['gaveta'])}</code></li>
       </ul>
     </div>"""
 
     # chips contam OBRA por regime, incluindo as que estão em custódia e não foram citadas.
     # Por isso a legenda diz "obras por regime" — sem isso, o número parece contradizer as 12 citadas.
-    rotulo = {"PAGINA_DE_ORIGINAL": "página de original", "LINHA_DE_EXTRATO": "linha de extrato",
-              "SCAN_SEM_TEXTO": "scan sem texto", "SEM_BINARIO": "sem binário",
-              "PAGINACAO_DIVERGENTE": "paginação divergente"}
+    rotulo = {"CITAVEL": "citável", "CUSTODIADO_SEM_ANCORA": "custodiada sem âncora",
+              "SEM_CUSTODIA_DECLARADA": "sem custódia declarada",
+              "SHA_DIVERGENTE": "sha divergente", "CAMINHO_MORTO": "caminho morto"}
     chips = "".join(
-        f'<span class="regua{" alerta" if k in ("SEM_BINARIO", "SCAN_SEM_TEXTO", "PAGINACAO_DIVERGENTE") else ""}">'
+        f'<span class="regua{" alerta" if k in ("SEM_CUSTODIA_DECLARADA", "SHA_DIVERGENTE", "CAMINHO_MORTO") else ""}">'
         f'{esc(rotulo.get(k, k))} · {n}</span>'
         for k, n in sorted(regimes.items(), key=lambda kv: -kv[1]))
 
     aviso = """
-    <div class="dl"><b>O que este texto se recusa a fazer.</b> Não cita obra sem binário, não cita
-    obra em regime de exceção como se fosse página de original, e não usa scan sem camada de texto
-    como base de afirmação. As fichas do urbanismo marcadas como homologadas aparecem na lista de
-    lacunas porque o arquivo não está em nenhuma raiz varrida.</div>"""
+    <div class="dl"><b>O que este texto se recusa a fazer.</b> Não cita obra sem binário conferido, não
+    cita obra em regime de exceção como se fosse página de original, e não usa scan sem camada de texto como
+    base de afirmação. Obra fora do regime citável não aparece aqui nem para dizer que falta.</div>"""
 
     doc = f"""<!doctype html>
 <html lang="pt-BR">
@@ -182,17 +179,16 @@ def main() -> int:
 <header><div class="miolo">
   <p class="kicker">Acervo Soberania Tecnológica · Eixo Soberania Social</p>
   <h1>{esc(fm['titulo'])}</h1>
-  <p class="sub">{esc(fm['obras_citadas'])} obras citadas, todas custodiadas: {esc(fm['citadas_pagina_de_original'])} com página de original
-  conferida em cada citação, {esc(fm['citadas_linha_de_extrato'])} em regime de linha declarado no próprio texto</p>
+  <p class="sub">{esc(fm['obras_citadas'])} obras citadas, todas com binário conferido; {esc(fm['ancoras_no_texto'])} citações
+  no corpo, {esc(fm['citadas_pagina_de_original'])} conferidas na página do PDF e {esc(fm['citadas_linha_de_extrato'])} na linha de extrato declarada</p>
 </div></header>
 <main><div class="miolo">
 {painel}
 <div class="reguas">{chips}</div>
-<p class="legenda"><b>Obras por regime de custódia</b> (não por citação): 13 estão em página de
-original, 3 em linha de extrato, 1 em scan sem texto, 1 com paginação divergente e 7 sem binário.
-As <b>{esc(fm['obras_citadas'])} citadas</b> são subconjunto: {esc(fm['citadas_pagina_de_original'])} em página de
-original e {esc(fm['citadas_linha_de_extrato'])} em linha de extrato. Obras em scan, com paginação divergente ou
-sem binário não sustentam afirmação nenhuma neste texto.</p>
+<p class="legenda"><b>Fichas do eixo por classe medida</b> (não por citação): cada ficha é classificada
+abrindo o arquivo declarado e conferindo o sha256. As <b>{esc(fm['obras_citaveis'])} citáveis</b> são a
+interseção de binário conferido com âncora; as demais são dívida de custódia ou de fichamento, listadas uma a
+uma no registro de cobertura.</p>
 {aviso}
 {converter(corpo)}
   <div class="rodape">

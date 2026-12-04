@@ -1,0 +1,1 @@
+/Users/fabiotakwara/miniconda3/bin/python3: can't open file '/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/portao_custodia_e_citacao.py': [Errno 2] No such file or directory

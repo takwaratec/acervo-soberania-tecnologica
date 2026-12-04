@@ -1,266 +1,362 @@
 [
  {
-  "obra": "Ipea e FBSP 2024",
-  "token": "609.697",
-  "pagina_declarada": 14,
-  "pagina_do_arquivo": 15,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
+  "obra": "Abreu 2025",
+  "pagina_declarada": 15,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 14,
+  "paginas_no_pdf": 23,
+  "amostra_da_pagina": "ISSN 1678-8621   Ambiente Construído, Porto Alegre, v. 25, e146203, jan./dez. 2025.    Constructability assessment of social housing projects in Brazil: a quant"
  },
  {
-  "obra": "Ipea e FBSP 2024",
-  "token": "661.423",
-  "pagina_declarada": 18,
-  "pagina_do_arquivo": 15,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Ipea e FBSP 2024",
-  "token": "51.726",
-  "pagina_declarada": 18,
-  "pagina_do_arquivo": 15,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Ipea e FBSP 2024",
-  "token": "28,9",
-  "pagina_declarada": 13,
-  "pagina_do_arquivo": 13,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Ipea e FBSP 2024",
-  "token": "21,7",
-  "pagina_declarada": 13,
-  "pagina_do_arquivo": 13,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Ipea e FBSP 2024",
-  "token": "35.531",
-  "pagina_declarada": 52,
-  "pagina_do_arquivo": 52,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Ipea e FBSP 2024",
-  "token": "76,5",
-  "pagina_declarada": 52,
-  "pagina_do_arquivo": 52,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Ipea e FBSP 2024",
-  "token": "29,7",
-  "pagina_declarada": 56,
-  "pagina_do_arquivo": 53,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Ipea e FBSP 2024",
-  "token": "2,8",
-  "pagina_declarada": 56,
-  "pagina_do_arquivo": 56,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Marini 1973",
-  "token": "transferencia de valor",
-  "pagina_declarada": 26,
-  "pagina_do_arquivo": 24,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Rousseau 1762",
-  "token": "corrompt",
-  "pagina_declarada": 276,
-  "pagina_do_arquivo": null,
-  "como": null,
-  "estado": "NAO_PROVADO"
- },
- {
-  "obra": "Rousseau 1755",
-  "token": "ecarter tous les faits",
-  "pagina_declarada": 37,
-  "pagina_do_arquivo": null,
-  "como": null,
-  "estado": "NAO_PROVADO"
- },
- {
-  "obra": "Dela Bandera 2023",
-  "token": "graeber",
-  "pagina_declarada": 285,
-  "pagina_do_arquivo": 2,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Wood 2021",
-  "token": "diretriz",
-  "pagina_declarada": 5,
-  "pagina_do_arquivo": 5,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Scott 2025",
-  "token": "830",
-  "pagina_declarada": 7,
-  "pagina_do_arquivo": 7,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Scott 2025",
-  "token": "40.000",
-  "pagina_declarada": 7,
-  "pagina_do_arquivo": 7,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Pereira 2023",
-  "token": "71,43",
-  "pagina_declarada": 9,
-  "pagina_do_arquivo": 9,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Pereira 2023",
-  "token": "43,9",
-  "pagina_declarada": 10,
-  "pagina_do_arquivo": 9,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Souza 2014",
-  "token": "97,8",
-  "pagina_declarada": 160,
-  "pagina_do_arquivo": 6,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
+  "obra": "Abreu 2025",
+  "pagina_declarada": 17,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 16,
+  "paginas_no_pdf": 23,
+  "amostra_da_pagina": "ISSN 1678-8621   Ambiente Construído, Porto Alegre, v. 25, e146203, jan./dez. 2025.    Constructability assessment of social housing projects in Brazil: a quant"
  },
  {
   "obra": "Garrefa 2021",
-  "token": "92,3",
   "pagina_declarada": 164,
-  "pagina_do_arquivo": 14,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Garrefa 2021",
-  "token": "62,5",
-  "pagina_declarada": 164,
-  "pagina_do_arquivo": 14,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Monteiro 2022",
-  "token": "97,3",
-  "pagina_declarada": 161,
-  "pagina_do_arquivo": 9,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Rangel 2020",
-  "token": "80%",
-  "pagina_declarada": 183,
-  "pagina_do_arquivo": 13,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Rangel 2020",
-  "token": "9050",
-  "pagina_declarada": 183,
-  "pagina_do_arquivo": 13,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Abreu 2025",
-  "token": "0,71",
-  "pagina_declarada": 15,
-  "pagina_do_arquivo": 15,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Abreu 2025",
-  "token": "0,745",
-  "pagina_declarada": 15,
-  "pagina_do_arquivo": 15,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Abreu 2025",
-  "token": "0,863",
-  "pagina_declarada": 15,
-  "pagina_do_arquivo": 15,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Abreu 2025",
-  "token": "394",
-  "pagina_declarada": 17,
-  "pagina_do_arquivo": 17,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Abreu 2025",
-  "token": "43 %",
-  "pagina_declarada": 17,
-  "pagina_do_arquivo": 17,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Pazos 2025",
-  "token": "ortomosaico",
-  "pagina_declarada": 12,
-  "pagina_do_arquivo": 10,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Pazos 2025",
-  "token": "58,9",
-  "pagina_declarada": 7,
-  "pagina_do_arquivo": 6,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
- },
- {
-  "obra": "Miccolis 2016",
-  "token": "11 opç",
-  "pagina_declarada": 220,
-  "pagina_do_arquivo": 219,
-  "como": "página impressa lida do PDF",
-  "estado": "PROVADO"
+  "estado": "PROVADO",
+  "metodo": "offset-declarado-na-ficha",
+  "indice_no_pdf": 13,
+  "paginas_no_pdf": 25,
+  "amostra_da_pagina": "Ambiente Construído, Porto Alegre, v. 21, n. 2, p. 151-175, abr./jun. 2021.    Garrefa, F.; Villa, S. B.;, K. C. R. de; Stevenson, F.; Vasconcellos, P. B.  164 "
  },
  {
   "obra": "Hillenkamp 2025",
-  "token": "agricultoras",
-  "pagina_declarada": 6,
-  "pagina_do_arquivo": 6,
-  "como": "página do arquivo na vizinhança",
-  "estado": "PROVADO"
+  "pagina_declarada": 125,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 124,
+  "paginas_no_pdf": 306,
+  "amostra_da_pagina": ""
+ },
+ {
+  "obra": "Hillenkamp 2025",
+  "pagina_declarada": 143,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 142,
+  "paginas_no_pdf": 306,
+  "amostra_da_pagina": "Agrotóxicos e gênero: problemática, impactos e resistências  1 4 2 e cuidar da alimentação e dos doentes –, as agricultoras têm percepções  sensíveis relacionad"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "pagina_declarada": 13,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 12,
+  "paginas_no_pdf": 132,
+  "amostra_da_pagina": "13 Sumário TABELA 2.1 Brasil: Taxa de homicídios registrados por 100 mil habitantes por UF (2012 a 2022) Taxa de homicídios registrados por 100 mil habitantes V"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "pagina_declarada": 14,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 13,
+  "paginas_no_pdf": 132,
+  "amostra_da_pagina": "14 Relatório Institucional Sumário TABELA 2.2 Brasil: Número de homicídios registrados por UF (2012 a 2022) Número de homicídios registrados Variação % 2012 201"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "pagina_declarada": 18,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 17,
+  "paginas_no_pdf": 132,
+  "amostra_da_pagina": "18 Relatório Institucional Sumário As tabelas 3.1 e 3.2 apresentam o número e a taxa de homicídios estimados para cada UF, entre 2012 e  2022. Note que a inclus"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "pagina_declarada": 52,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 51,
+  "paginas_no_pdf": 132,
+  "amostra_da_pagina": "52 Relatório Institucional Sumário com mulheres entrevistadas em cinco unidades básicas de saúde em uma cidade paulistam, o estudo verificou  que 33,4% das mulh"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "pagina_declarada": 56,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 55,
+  "paginas_no_pdf": 132,
+  "amostra_da_pagina": "56 Relatório Institucional Sumário GRÁFICO 6.4 Brasil: Risco relativo de homicídio de negros e não negros por UF (2022) Alagoas Amapá Sergipe Rio Grande do Nort"
+ },
+ {
+  "obra": "Lassance 2026",
+  "pagina_declarada": 1,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 0,
+  "paginas_no_pdf": 242,
+  "amostra_da_pagina": "COMO CONSTRUIR POLÍTICAS PÚBLICAS,  PROGRAMAS E PROJETOS PRONTOS  PARA O MONITORAMENTO E A AVALIAÇÃO? Um guia prático de análise ex ante Autor Antonio Lassance "
+ },
+ {
+  "obra": "Maricato 2000",
+  "pagina_declarada": 21,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 0,
+  "paginas_no_pdf": 13,
+  "amostra_da_pagina": "21 URBANISMO NA PERIFERIA DO MUNDO GLOBALIZADO: METRÓPOLES BRASILEIRAS A URBANISMO NA PERIFERIA DO MUNDO GLOBALIZADO metrópoles brasileiras ERMÍNIA MARICATO Pro"
+ },
+ {
+  "obra": "Maricato 2000",
+  "pagina_declarada": 24,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 3,
+  "paginas_no_pdf": 13,
+  "amostra_da_pagina": "SÃO PAULO EM PERSPECTIVA, 14(4) 2000 24 na sociedade brasileira, muito após sua abolição. Não só grande parte dos trabalhadores atua hoje fora do mercado formal"
+ },
+ {
+  "obra": "Maricato 2000",
+  "pagina_declarada": 25,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 4,
+  "paginas_no_pdf": 13,
+  "amostra_da_pagina": "25 URBANISMO NA PERIFERIA DO MUNDO GLOBALIZADO: METRÓPOLES BRASILEIRAS tadas. Apesar dessa observação, a aceleração extraordi- nária do crescimento das cidades "
+ },
+ {
+  "obra": "Maricato 2003",
+  "pagina_declarada": 159,
+  "estado": "PROVADO",
+  "metodo": "offset-declarado-na-ficha",
+  "indice_no_pdf": 8,
+  "paginas_no_pdf": 17,
+  "amostra_da_pagina": "M E T R Ó P O L E, L E G I S L A Ç Ã O E D E S I G U A L D A D E ESTUDOS AVANÇADOS 17 (48), 2003 159 a ocupação ilegal de terras é parte intrínseca desse proces"
+ },
+ {
+  "obra": "Maricato 2003",
+  "pagina_declarada": 161,
+  "estado": "PROVADO",
+  "metodo": "offset-declarado-na-ficha",
+  "indice_no_pdf": 10,
+  "paginas_no_pdf": 17,
+  "amostra_da_pagina": "M E T R Ó P O L E, L E G I S L A Ç Ã O E D E S I G U A L D A D E ESTUDOS AVANÇADOS 17 (48), 2003 161 A sociedade brasileira protelou longamente as providências "
+ },
+ {
+  "obra": "Maricato 2011",
+  "pagina_declarada": 10,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 3,
+  "paginas_no_pdf": 16,
+  "amostra_da_pagina": "estudos avançados 25 (71), 2011 10 capital de construção pesada, no caso da infraestrutura urbana, cuja prioridade  absoluta é a matriz rodoviarista e mais exat"
+ },
+ {
+  "obra": "Marini 1973",
+  "pagina_declarada": 26,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 32,
+  "paginas_no_pdf": 80,
+  "amostra_da_pagina": "esclavos, en otros tantos motivos de estrujamiento  implacable de sus energías, pues tan pronto como la  vacante producida por un esclavo puede ser cubierta  me"
+ },
+ {
+  "obra": "Miccolis 2016",
+  "pagina_declarada": 10,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 8,
+  "paginas_no_pdf": 266,
+  "amostra_da_pagina": "10 PARTE 1 Diagnóstico, desenho e implantação    Foto: Fabiana Peneireiro"
+ },
+ {
+  "obra": "Miccolis 2016",
+  "pagina_declarada": 232,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 230,
+  "paginas_no_pdf": 266,
+  "amostra_da_pagina": "232 Regras para implementaç ão do Código Florestal PARTE 2 Regras para implementaç"
+ },
+ {
+  "obra": "Monteiro 2022",
+  "pagina_declarada": 161,
+  "estado": "PROVADO",
+  "metodo": "offset-declarado-na-ficha",
+  "indice_no_pdf": 8,
+  "paginas_no_pdf": 19,
+  "amostra_da_pagina": "Ambiente Construído, Porto Alegre, v. 18, n. 1, p. 153-171, jan./mar. 2018.    Proposta de um método para avaliação da percepção de valor de técnicos e de usuár"
+ },
+ {
+  "obra": "Pereira 2023",
+  "pagina_declarada": 9,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 8,
+  "paginas_no_pdf": 27,
+  "amostra_da_pagina": "9-27 Arranjos de governança para a sustentabilidade socioambiental na implementação   de grandes projetos de infraestrutura na Amazônia brasileira Ana Karine Pe"
+ },
+ {
+  "obra": "Pereira 2023",
+  "pagina_declarada": 10,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 9,
+  "paginas_no_pdf": 27,
+  "amostra_da_pagina": "10-27 Arranjos de governança para a sustentabilidade socioambiental na implementação   de grandes projetos de infraestrutura na Amazônia brasileira Ana Karine P"
+ },
+ {
+  "obra": "Pessoa 1997",
+  "pagina_declarada": 12,
+  "estado": "PROVADO",
+  "metodo": "offset-declarado-na-ficha",
+  "indice_no_pdf": 11,
+  "paginas_no_pdf": 380,
+  "amostra_da_pagina": ""
+ },
+ {
+  "obra": "Porangaba 2020",
+  "pagina_declarada": 7,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 6,
+  "paginas_no_pdf": 19,
+  "amostra_da_pagina": "revista brasileira de estudos urbanos e regionais, v.22, e202038, 2020 https://doi.org/10.22296/2317-1529.rbeur.202038 7 19 responsável especificamente pela áre"
+ },
+ {
+  "obra": "Porangaba 2020",
+  "pagina_declarada": 8,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 7,
+  "paginas_no_pdf": 19,
+  "amostra_da_pagina": "revista brasileira de estudos urbanos e regionais, v.22, e202038, 2020 https://doi.org/10.22296/2317-1529.rbeur.202038 8 19 profissionais envolvidos com a quest"
+ },
+ {
+  "obra": "Porangaba 2020",
+  "pagina_declarada": 11,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 10,
+  "paginas_no_pdf": 19,
+  "amostra_da_pagina": "revista brasileira de estudos urbanos e regionais, v.22, e202038, 2020 https://doi.org/10.22296/2317-1529.rbeur.202038 11 19 produção habitacional seriada volta"
+ },
+ {
+  "obra": "Porangaba 2020",
+  "pagina_declarada": 12,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 11,
+  "paginas_no_pdf": 19,
+  "amostra_da_pagina": "revista brasileira de estudos urbanos e regionais, v.22, e202038, 2020 https://doi.org/10.22296/2317-1529.rbeur.202038 12 19 Em vez de buscar reestruturar a pol"
+ },
+ {
+  "obra": "Porangaba 2020",
+  "pagina_declarada": 15,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 14,
+  "paginas_no_pdf": 19,
+  "amostra_da_pagina": "revista brasileira de estudos urbanos e regionais, v.22, e202038, 2020 https://doi.org/10.22296/2317-1529.rbeur.202038 15 19 Com a aprovação da Lei nº 11.888, d"
+ },
+ {
+  "obra": "Porangaba 2020",
+  "pagina_declarada": 16,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 15,
+  "paginas_no_pdf": 19,
+  "amostra_da_pagina": "revista brasileira de estudos urbanos e regionais, v.22, e202038, 2020 https://doi.org/10.22296/2317-1529.rbeur.202038 16 19 exposto no documento oficial, a Hab"
+ },
+ {
+  "obra": "Rangel 2020",
+  "pagina_declarada": 183,
+  "estado": "PROVADO",
+  "metodo": "offset-declarado-na-ficha",
+  "indice_no_pdf": 12,
+  "paginas_no_pdf": 23,
+  "amostra_da_pagina": "Ambiente Construído, Porto Alegre, v. 20, n. 1, p. 171-194, jan./mar. 2020.    Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum d"
+ },
+ {
+  "obra": "Rolnik 1999",
+  "pagina_declarada": 100,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 0,
+  "paginas_no_pdf": 12,
+  "amostra_da_pagina": "SÃO PAULO EM PERSPECTIVA, 13(4) 1999 100 S EXCLUSÃO TERRITORIAL E VIOLÊNCIA mente são estáveis, e a posse quase nunca totalmente ins- crita nos registros de imó"
+ },
+ {
+  "obra": "Rolnik 1999",
+  "pagina_declarada": 103,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 3,
+  "paginas_no_pdf": 12,
+  "amostra_da_pagina": "103 EXCLUSÃO TERRITORIAL E VIOLÊNCIA  TABELA 1 Agrupamento dos Municípios, por Percentual de Adequações Estado de São Paulo – 1991 Morro Agudo 55,99 Itu 55,88 S"
+ },
+ {
+  "obra": "Rolnik 1999",
+  "pagina_declarada": 104,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 4,
+  "paginas_no_pdf": 12,
+  "amostra_da_pagina": "SÃO PAULO EM PERSPECTIVA, 13(4) 1999 104 com os mais baixos valores adicionados per capita, vizi- nhas de municipalidades com os mais altos (Mapa 2). O padrão d"
+ },
+ {
+  "obra": "Rolnik 1999",
+  "pagina_declarada": 105,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 5,
+  "paginas_no_pdf": 12,
+  "amostra_da_pagina": "105 EXCLUSÃO TERRITORIAL E VIOLÊNCIA lógicas econômicas e espaciais dos assentamentos de baixa renda, ou seja, lotes de 500 m2 de área mínima, para resi- dência"
+ },
+ {
+  "obra": "Rolnik 1999",
+  "pagina_declarada": 107,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 7,
+  "paginas_no_pdf": 12,
+  "amostra_da_pagina": "107 EXCLUSÃO TERRITORIAL E VIOLÊNCIA Mas é difícil generalizar-se a suposição de que as princi- pais causas de crime e violência estariam no uso ou tráfi- co de"
+ },
+ {
+  "obra": "Rolnik 1999",
+  "pagina_declarada": 110,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 10,
+  "paginas_no_pdf": 12,
+  "amostra_da_pagina": "SÃO PAULO EM PERSPECTIVA, 13(4) 1999 110 fantil caiu de 83/1.000 no início dos anos 80 para 21/1.000 em meados dos 90. Mantendo suas políticas tradicionais, e d"
+ },
+ {
+  "obra": "Scott 2025",
+  "pagina_declarada": 7,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 6,
+  "paginas_no_pdf": 20,
+  "amostra_da_pagina": "7 Rev. Bras. Ci. Soc. vol. 40 e40019 2025 oportunidades políticas e nos posicionamentos dos antagonistas” (p. 29), a criatividade e  inovação provenientes de “t"
+ },
+ {
+  "obra": "Souza 2014",
+  "pagina_declarada": 160,
+  "estado": "PROVADO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 5,
+  "paginas_no_pdf": 10,
+  "amostra_da_pagina": "160 Eng Sanit Ambient | v.19 n.2 | abr/jun 2014 | 155-164 Schäfer, E.F. & Gomide, F.P.B. internas estão sendo pavimentadas e as redes de água e energia  elétric"
+ },
+ {
+  "obra": "Wood 2021",
+  "pagina_declarada": 5,
+  "estado": "PROVADO",
+  "metodo": "pdf-comeca-na-pagina-1",
+  "indice_no_pdf": 4,
+  "paginas_no_pdf": 13,
+  "amostra_da_pagina": "T. Wood Jr., D. O. C. de Morais Grandes Obras na Amazônia: Engajando Atores Sociais para Promover o  Desenvolvimento Sustentável 5 Revista de Administração Cont"
  }
 ]

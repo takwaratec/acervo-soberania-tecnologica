@@ -34,7 +34,7 @@ regime_de_custodia: pagina-de-original
 nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
 correcao_de_pagina: "2026-12-04: a ficha referenciava p.163 e p.294 do PDF, que tem 250 páginas. O conteúdo está em p.100 (entrevista etapa 1, impressa 97) e p.133 (análise após a primeira etapa, impressa 130); conferido no binário."
 arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/12-paulo-petersen-luciano-marcal-da-silveir-metodo-de-analise-economico-ecologica-de-agroecoss.pdf"
-arquivo_sha256: "ec1a359e1a2faa997e828942523fc4bbc5c3151d49b96f464ff07d828a2b513e"
+arquivo_sha256: "e6d9dca0fbadb0f9e41f980acaaa98596420e7393d3927aba9e3729f58bf9250"
 arquivo_paginas: 250
 motivo_escopo: "agroecossistemas camponeses"
 offset_paginacao: 4

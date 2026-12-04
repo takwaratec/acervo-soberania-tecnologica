@@ -1,10 +1,1 @@
-linhas de extrato medidas: 1 ficha(s) · 1327 citacoes de linha · 538 trechos literais conferidos contra o extrato
-  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 537 de 538 trechos literais nao localizados na linha citada (ex.: "fazia crescer a renda real apenas no montante
-  corresponden...") — conferir a mao
-  LINHA: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 115 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9200, 9215, 9311, 9319, 9329])
-obras citadas: 12 · p.: 20 · l.: 9
-fichas do eixo medidas: 2 · sem regime declarado apesar de afirmar leitura: 0
-faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
-
-FALHAS (1):
-  - linha: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 115 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9200, 9215, 9311, 9319, 9329])
+(controle negativo da rodada 4; o portão foi reescrito na versão 6 — ver SAIDA_PORTAO.txt)

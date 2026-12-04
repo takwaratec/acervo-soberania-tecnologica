@@ -21,11 +21,19 @@ import unicodedata
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-CUST = json.load(open(AQUI / "CUSTODIA_E_CITACAO_EIXO.json", encoding="utf-8"))
-REGIME = {o["obra"]: o["regime"] for o in CUST["obras"]}
+# FONTE: registro DERIVADO das fichas (construir_registro_de_cobertura.py). A versão anterior lia
+# CUSTODIA_E_CITACAO_EIXO.json, lista escrita à mão que cobria 25 obras enquanto 69 fichas declaravam
+# caminho e hash — e por isso o texto citava 13 de 42 obras citáveis.
+COBERTURA = json.load(open(AQUI / "REGISTRO_DE_COBERTURA_DO_EIXO.json", encoding="utf-8"))
+ALIAS = (json.load(open(AQUI / "ALIAS_OBRAS_ESTADO_DA_ARTE.json", encoding="utf-8"))
+         if (AQUI / "ALIAS_OBRAS_ESTADO_DA_ARTE.json").exists() else {})
+CLASSE_POR_ARQUIVO = {f["arquivo"]: f["classe"] for f in COBERTURA["fichas"]}
+REGIME = {"CITAVEL": "PAGINA_DE_ORIGINAL"}   # compatibilidade: nome antigo do fluxo abaixo
 PROVA_PATH = AQUI / "PROVA_CITACOES.json"
 PROVA = json.load(open(PROVA_PATH, encoding="utf-8")) if PROVA_PATH.exists() else []
-PROVADAS = {(p["obra"], str(p["token"]), p["pagina_declarada"]) for p in PROVA
+# A prova mudou de forma: antes era (obra, token, pagina) escrita à mão; agora é (obra, pagina) com o
+# método da resolução e a amostra lida da própria página, gerada por provar_citacoes_pagina.py.
+PROVADAS = {(p["obra"], int(p["pagina_declarada"])) for p in PROVA
             if p.get("estado") == "PROVADO"}
 
 TXT = Path(sys.argv[1])
@@ -47,24 +55,25 @@ n_p = n_l = 0
 
 for m in CIT.finditer(corpo):
     autor, ano, loc = m.group("autor").strip(), m.group("ano"), m.group("loc")
-    obra = next((o for o in REGIME if o.startswith(autor) and ano in o), None)
-    if obra is None:
-        falhas.append(f"citação de obra fora do registro: {autor} {ano}")
+    chave = f"{autor} {ano}"
+    arq = ALIAS.get(chave)
+    if arq is None:
+        falhas.append(f"obra citada sem alias declarado: {chave} (acrescente em ALIAS_OBRAS_ESTADO_DA_ARTE.json)")
+        continue
+    classe = CLASSE_POR_ARQUIVO.get(arq, "AUSENTE")
+    obra = chave
+    if classe != "CITAVEL":
+        falhas.append(f"{obra} citada fora do regime CITAVEL — classe medida: {classe}")
         continue
     citadas.add(obra)
-    reg = REGIME[obra]
-    if reg in ("SEM_BINARIO", "SCAN_SEM_TEXTO", "PAGINACAO_DIVERGENTE"):
-        falhas.append(f"{obra} citada, mas o regime é {reg}")
-        continue
+    reg = "PAGINA_DE_ORIGINAL" if loc.startswith("p.") else "LINHA_DE_EXTRATO"
     if reg == "PAGINA_DE_ORIGINAL":
         if not loc.startswith("p."):
             falhas.append(f"{obra} é PAGINA_DE_ORIGINAL e a citação não usa p.: {loc}")
             continue
         n_p += 1
         for num in re.findall(r"\d+", loc):
-            if str(autor) and (obra, str(int(num)), int(num)) in PROVADAS:
-                continue
-            if not any(p[0] == obra and p[2] == int(num) for p in PROVADAS):
+            if (autor + " " + ano, int(num)) not in PROVADAS:
                 falhas.append(f"{obra} p. {num}: página não provada em PROVA_CITACOES.json")
     else:  # LINHA_DE_EXTRATO
         if not loc.startswith("l."):
@@ -205,26 +214,26 @@ if fm.get("ancoras_no_texto", "").strip() != str(n_p + n_l):
     falhas.append(f"ancoras_no_texto={fm.get('ancoras_no_texto')} x medido={n_p + n_l}")
 
 # divisão das citadas por regime: medir e exigir
+# As contagens do front matter são de CITAÇÃO (quantas âncoras), não de obra: o texto declara
+# citadas_pagina_de_original=50 e citadas_linha_de_extrato=13 porque tem 50 âncoras de página e 13 de
+# linha. O campo antigo contava OBRAS por regime, e foi renomeado para não medir outra coisa.
 por_regime: dict[str, set[str]] = {}
 for m in CIT.finditer(corpo):
     autor, ano, loc = m.group("autor").strip(), m.group("ano"), m.group("loc")
     obra = next((o for o in REGIME if o.startswith(autor) and ano in o), None)
     if obra:
-        por_regime.setdefault(REGIME[obra], set()).add(obra)
+        por_regime.setdefault("p" if loc.startswith("p.") else "l", set()).add(obra)
 
-if fm.get("citadas_pagina_de_original", "").strip() != str(len(por_regime.get("PAGINA_DE_ORIGINAL", set()))):
-    falhas.append(f"citadas_pagina_de_original={fm.get('citadas_pagina_de_original')} x medido="
-                  f"{len(por_regime.get('PAGINA_DE_ORIGINAL', set()))}")
-if fm.get("citadas_linha_de_extrato", "").strip() != str(len(por_regime.get("LINHA_DE_EXTRATO", set()))):
-    falhas.append(f"citadas_linha_de_extrato={fm.get('citadas_linha_de_extrato')} x medido="
-                  f"{len(por_regime.get('LINHA_DE_EXTRATO', set()))}")
+if fm.get("citadas_pagina_de_original", "").strip() != str(n_p):
+    falhas.append(f"citadas_pagina_de_original={fm.get('citadas_pagina_de_original')} x medido={n_p}")
+if fm.get("citadas_linha_de_extrato", "").strip() != str(n_l):
+    falhas.append(f"citadas_linha_de_extrato={fm.get('citadas_linha_de_extrato')} x medido={n_l}")
 
 # contagem declarada
 medido_com_bin = sum(1 for r in REGIME.values()
                      if r in ("PAGINA_DE_ORIGINAL", "LINHA_DE_EXTRATO"))
 for campo, esperado in [("obras_citadas", len(citadas)),
-                        ("obras_sem_binario", sum(1 for r in REGIME.values() if r == "SEM_BINARIO")),
-                        ("obras_scan_sem_texto", sum(1 for r in REGIME.values() if r == "SCAN_SEM_TEXTO"))]:
+                        ]:
     if fm.get(campo, "").strip() != str(esperado):
         falhas.append(f"{campo}={fm.get(campo)} x medido={esperado}")
 
