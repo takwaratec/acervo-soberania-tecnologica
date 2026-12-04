@@ -44,13 +44,15 @@ def diff_status(base, ref="HEAD"):
     return itens
 
 
-def diff_status_staged(base):
-    """O que o PRÓXIMO commit vai levar: a base contra o ÍNDICE.
+def diff_status_staged():
+    """O que o PRÓXIMO commit MUDA: o índice contra HEAD.
 
-    Usado pelo hook de pré-commit. Arquivo modificado no disco e não adicionado NÃO entra: o commit
-    não o leva, e medir o que não vai entrar é o começo da mentira.
+    Não é a base, é o HEAD. Arquivo modificado no disco e não adicionado não entra (o commit não o
+    leva). E medir contra `origin/main` em vez de HEAD repete o defeito de dois pontos dentro do
+    hook: todo arquivo que a main ganhou depois do checkout aparece como alteração que o commit não
+    faz — e o commit é recusado por contaminação que não existe.
     """
-    saida = git("diff", "--name-status", "--cached", base, "--")
+    saida = git("diff", "--name-status", "--cached", "HEAD", "--")
     itens = []
     for linha in saida.splitlines():
         if not linha.strip():
@@ -231,7 +233,7 @@ def main(argv=None):
         return 2
 
     try:
-        itens = diff_status_staged(base_sha) if a.staged else diff_status(base_sha, a.ref)
+        itens = diff_status_staged() if a.staged else diff_status(base_sha, a.ref)
     except MedicaoFalhou as e:
         print(f"NAO_MEDIDO o instrumento não conseguiu ler o diff: {e}")
         return 2
