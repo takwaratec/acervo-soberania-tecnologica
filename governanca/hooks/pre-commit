@@ -16,24 +16,17 @@
 # Para pular conscientemente: `git commit --no-verify` (o CI continua medindo).
 set -u
 
-GIT_DIR=$(git rev-parse --git-dir 2>/dev/null) || {
-  echo "SEM MEDICAO: nao foi possivel achar o diretorio git." >&2
-  exit 2
-}
-
 FRENTE=$(git config --get frente.ativa || true)
 
-# O hook pre-commit roda ANTES de o git escrever COMMIT_EDITMSG: a mensagem chega pelo argv
-# (`git commit -m`) ou por $2 (`git commit -F arquivo`). Ler só o COMMIT_EDITMSG nunca funcionaria.
-MSG=$(git rev-parse --git-path COMMIT_EDITMSG)
-if [ -z "${FRENTE}" ]; then
-  FRENTE=$(printf '%s\n' "$*" | grep -oE 'Frente: [A-Z0-9_-]+' | head -1 | sed 's/^Frente: //')
-fi
-if [ -z "${FRENTE}" ] && [ -n "${2:-}" ] && [ -f "${2}" ]; then
-  FRENTE=$(grep -oE '^Frente: [A-Z0-9_-]+' "${2}" 2>/dev/null | head -1 | sed 's/^Frente: //')
-fi
+# O git escreve COMMIT_EDITMSG antes de chamar este hook (medido: o arquivo existe e já tem a
+# mensagem). argv dos hooks é vazio — não conte com `$1`/`$2`.
+MSG=$(git rev-parse --git-path COMMIT_EDITMSG 2>/dev/null || echo .git/COMMIT_EDITMSG)
 if [ -z "${FRENTE}" ] && [ -f "${MSG}" ]; then
   FRENTE=$(grep -oE '^Frente: [A-Z0-9_-]+' "${MSG}" 2>/dev/null | head -1 | sed 's/^Frente: //')
+fi
+# Ainda vazio: tenta o argv por completude (outros hooks recebem argumentos).
+if [ -z "${FRENTE}" ]; then
+  FRENTE=$(printf '%s\n' "$*" | grep -oE 'Frente: [A-Z0-9_-]+' | head -1 | sed 's/^Frente: //')
 fi
 
 if [ -z "${FRENTE}" ]; then
@@ -49,8 +42,10 @@ EOF
   exit 2
 fi
 
-# Raiz do repositorio: em worktree, caminhos relativos ao .git NAO servem para o script.
-RAIZ=$(git rev-parse --show-toplevel 2>/dev/null) || exit 2
+RAIZ=$(git rev-parse --show-toplevel 2>/dev/null) || {
+  echo "SEM MEDICAO: nao foi possivel achar a raiz do repositorio." >&2
+  exit 2
+}
 cd "${RAIZ}" || exit 2
 
 if [ ! -d governanca/frentes ]; then

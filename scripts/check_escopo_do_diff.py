@@ -44,6 +44,22 @@ def diff_status(base, ref="HEAD"):
     return itens
 
 
+def diff_status_staged(base):
+    """O que o PRÓXIMO commit vai levar: a base contra o ÍNDICE.
+
+    Usado pelo hook de pré-commit. Arquivo modificado no disco e não adicionado NÃO entra: o commit
+    não o leva, e medir o que não vai entrar é o começo da mentira.
+    """
+    saida = git("diff", "--name-status", "--cached", base, "--")
+    itens = []
+    for linha in saida.splitlines():
+        if not linha.strip():
+            continue
+        partes = linha.split("\t")
+        itens.append({"status": partes[0], "paths": [p for p in partes[1:] if p]})
+    return itens
+
+
 def dentro(caminho, prefixos):
     return any(caminho == p.rstrip("/") or caminho.startswith(p.rstrip("/") + "/") for p in prefixos)
 
@@ -164,6 +180,9 @@ def main(argv=None):
     ap.add_argument("--registro", help="diretório com frentes_abertas/<FRENTE>.json (ref r4-claims)")
     ap.add_argument("--eliminacoes",
                     help="JSON com os atos de eliminação autorizados (A9.3): deleção sem ato é FAIL")
+    ap.add_argument("--staged", action="store_true",
+                    help="mede o ÍNDICE (o que o próximo commit leva) contra --base, em vez de --ref. "
+                         "É o modo do hook de pré-commit: pega a contaminação antes de o commit existir.")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
 
@@ -212,7 +231,7 @@ def main(argv=None):
         return 2
 
     try:
-        itens = diff_status(base_sha, a.ref)
+        itens = diff_status_staged(base_sha) if a.staged else diff_status(base_sha, a.ref)
     except MedicaoFalhou as e:
         print(f"NAO_MEDIDO o instrumento não conseguiu ler o diff: {e}")
         return 2
@@ -251,7 +270,7 @@ def main(argv=None):
     if a.json:
         print(json.dumps(resultado, ensure_ascii=False, indent=2))
     else:
-        print(f"BASE={a.base} BASE_SHA={base_sha[:12]} REF={a.ref}")
+        print(f"BASE={a.base} BASE_SHA={base_sha[:12]} REF={'INDICE' if a.staged else a.ref}")
         print("Nota: o escopo medido vale para esta base. Se a base andar, remeça antes de mergear — "
               "PR medida contra uma main antiga acusa deleção de trabalho que já entrou.")
         print(f"TOTAL_NO_DIFF={total} DENTRO={resultado['dentro_do_escopo']} FORA={len(fora)}")
