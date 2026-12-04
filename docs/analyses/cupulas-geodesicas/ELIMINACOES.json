@@ -57,6 +57,24 @@
    "motivo": "par de selo do alvo 5dc95bbc, substituido pelo par regerado no alvo b15760d0 (v10, correcoes do R3)",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor (substituicao de par de selo superado)",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_3344cbdb",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_3344cbdb.json",
+   "sha256": "72591156b98dd3f0612e458b1c90c2aed9f93547be723ae0b6b27f2d05fd6ba3",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 3344cbdb, substituido pelo par regerado no alvo 5563b776 (fontes recuperadas)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_3344cbdb",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_3344cbdb.json",
+   "sha256": "9f34c15dfb6430758661705dfabe1df3dfcc1bfb89445b4f131a47404dce0c40",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 3344cbdb, substituido pelo par regerado no alvo 5563b776 (fontes recuperadas)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
   }
  ]
 }
