@@ -44,10 +44,10 @@ Antes: `python3 conferir_pacote.py` (esperado `rc=0`). Se divergir, o resto não
 
 ## As três perguntas desta rodada
 
-**(A) O reancoramento é real, ou eu apenas troquei números por números plausíveis?** A prova que você tem é o
-extrato `material/FURTADO-1959.json` — se ele não estiver no pacote, diga e eu passo a considerar o achado como
-`NAO_VERIFICAVEL` por falta de material, não por ausência de prova. **Confira, na amostra que você escolher,
-que a linha citada contém o número/cláusula que a ficha afirma.**
+**(A) O reancoramento é real, ou eu apenas troquei números por números plausíveis?** O extrato está no
+pacote: `material/FURTADO-1959.json` (1.111.086 B, 9.170 blocos) — é a primeira vez nesta auditoria que a
+prova fica ao seu alcance. **Confira, na amostra que você escolher, que a linha citada contém o
+número/cláusula que a ficha afirma.**
 
 **(B) Algum número da ficha NÃO está na linha para onde a citação aponta?** Este é o furo que me importa. Um
 número trocado por linha vizinha passa pelo portão — o portão confere existência e trecho literal, não aritmética
