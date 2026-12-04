@@ -1,5 +1,5 @@
 ---
-tipo_documental: capitulo-de-livro
+tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
 slug: 2017-almeida-balc-insumo-industrial-brasil
 titulo: "Bambu como insumo industrial no Brasil: reflexão sobre o papel da pesquisa na produção do bambu laminado colado (BaLC)"
