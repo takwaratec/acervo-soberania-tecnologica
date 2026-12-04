@@ -99,7 +99,24 @@ Auditor que os descobrisse sozinho confirmaria a honestidade da declaração; de
 | F5 | O texto dizia "setenta anos" entre a patente de 1954 e a pesquisa de 2014; são sessenta. | corrigido |
 | F6 | O artigo do ITB sobre junta radial de compressão está **retratado** pelo próprio periódico. Não é citado. | registrado |
 
-**Defeito que o autor suspeita e não conseguiu fechar sozinho:** a seção de agenda depende de memoriais e descrições do próprio autor, que não são literatura revisada. Se o senhor julgar que ela deveria estar fora do estado da arte e não dentro, isso é achado de alcance, não de forma, e será tratado como tal.
+### 5.1 O que a auditoria externa de 04/12/2026 encontrou, e o que esta versão fez
+
+O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a resposta. **Nenhum furo foi contestado por hierarquia**; cada um foi medido contra a fonte antes de aceitar ou refutar.
+
+| furo | achado | o que se fez |
+|---|---|---|
+| 01 | Atraso térmico de 15,3 e 22,3 h apresentado como medição em calota real. A unidade A06-U04 declara `RESULTADO_DO_MODELO`. | **aceito**. A prosa passou a dizer "simulação, não medição"; método 1D declarado; página corrigida de 23 para 34 |
+| 02 | "Dez pontos de medição" no Park; a unidade diz "10 **sample values**" — amostras temporais, não posições. | **aceito**. Texto distingue amostra de posição no telhado |
+| 03 | Divergência f/D = 0.5 *versus* 0,05 corrigida sem transparência na prosa. | **aceito e declarado** adiante (ver 5.2) |
+| 04 | O texto negava espessura de concreto para casca esférica; a unidade A06-U01 registra **76 mm** projetados. | **aceito**. A espessura entra no texto com estatuto de obra construída, não de norma |
+| 11 e 26 | Negativas declaradas sem nomear o universo (13 fichas *versus* corpus ampliado). | **aceito**. Bloco novo declara as duas camadas antes de qualquer negativa, e as contagens passam a ser derivadas |
+| 16 | "geodesic" no Fuller: a prosa dizia 2. A extração conta **5**. | **aceito** — e o número do parecer (3) também não confere: são 4 na p. 21 e 1 na p. 24 |
+| 22 | A Minke descrita como "fora do eixo", embora integre as 13 fichas. | **aceito**. Determinada como fonte deste eixo em 04/12 |
+| 25 | Índice publica 75 PASS / 3 REVISAR / 1 FAIL; os arquivos somam 79 PASS. | **aceito**. Índice passou a ser **derivado** dos arquivos, nunca digitado; `--check` reprova divergência |
+| 27 | Pacote com metadados velhos (branch, selos, contagem de palavras). | **aceito em parte**. Branch e selos corrigidos; as palavras eram **método diferente de contagem**, não erro — o HTML passou a publicar as duas contagens com a legenda do que cada uma mede |
+| 23 e 24 | Velasco Vega é monografia de graduação (Honors Thesis 316, BYU), não mestrado; patente, veículo e anais recuperáveis nos próprios PDFs. | **aceito**. As quatro entradas ABNT foram corrigidas com dado lido do PDF custodiado |
+
+**Furos ainda abertos nesta versão, declarados ao auditor:** os demais (05, 06, 07, 08, 09, 10, 12 a 21, 28) não foram corrigidos nesta rodada. O autor não os considera refutados; considera-os pendentes. O mais grave deles é o **05** — a tese de que a cúpula geodésica é a estrutura mais eficiente que existe — que o próprio texto não sustenta e que deveria sair ou ser rebaixada na próxima versão.
 
 ## 6. Tabela de custódia
 

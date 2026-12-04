@@ -279,7 +279,7 @@ A tese que o artigo pode usar, e que este corpus sustenta com número, é esta: 
 
 **Grande círculo.** Circunferência que divide a esfera em duas metades iguais. É a linha mais curta entre dois pontos sobre a esfera, e é o que "geodésico" designa `fuller-1954-building-construction` (p. 2).
 
-**Razão altura-diâmetro (f/D).** Altura da calota dividida pelo diâmetro da base. Adimensional. Governa o comportamento sob vento: em 0,05 o telhado inteiro fica sob pressão positiva, em 0,10 só a faixa externa `park-et-al-2022-wind-pressure-spherical-domes` (p. 13–14).
+**Razão altura-diâmetro (f/D).** Altura da calota dividida pelo diâmetro da base. Adimensional. Governa o comportamento sob vento: em 0,05 o telhado inteiro fica sob pressão positiva, em 0,10 só a faixa externa `park-et-al-2022-wind-pressure-spherical-domes` (p. 13–14). **Divergência do original, registrada:** na página 14 o artigo escreve *f/D = 0,5*, mas o desenho experimental só tem 0,05 e 0,10, e a Tabela 2 fecha em 0,05 como menor valor. A leitura adotada é 0,05, e o 0,5 do original é erro de digitação do próprio artigo, não medida. Fica visível para quem for conferir no PDF.
 
 **Abertura central.** Área vazada no topo do domo, para luz e ar. Neste corpus, 50% do telhado `park-et-al-2022-wind-pressure-spherical-domes` (p. 13).
 
