@@ -177,17 +177,17 @@ def main() -> int:
 <header><div class="miolo">
   <p class="kicker">Acervo Soberania Tecnológica · Eixo Soberania Social</p>
   <h1>{esc(fm['titulo'])}</h1>
-  <p class="sub">{esc(fm['obras_citadas'])} obras, todas custodiadas: dez com página de original
-  conferida em cada citação, duas em regime de linha declarado no próprio texto</p>
+  <p class="sub">{esc(fm['obras_citadas'])} obras citadas, todas custodiadas: {esc(fm['citadas_pagina_de_original'])} com página de original
+  conferida em cada citação, {esc(fm['citadas_linha_de_extrato'])} em regime de linha declarado no próprio texto</p>
 </div></header>
 <main><div class="miolo">
 {painel}
 <div class="reguas">{chips}</div>
 <p class="legenda"><b>Obras por regime de custódia</b> (não por citação): 13 estão em página de
-original, 2 em linha de extrato, 2 em scan sem texto, 1 com paginação divergente e 7 sem binário.
-As <b>{esc(fm['obras_citadas'])} citadas</b> são subconjunto: 10 em página de original e 2 em linha
-de extrato. Obras em scan, com paginação divergente ou sem binário não sustentam afirmação
-nenhuma neste texto.</p>
+original, 3 em linha de extrato, 1 em scan sem texto, 1 com paginação divergente e 7 sem binário.
+As <b>{esc(fm['obras_citadas'])} citadas</b> são subconjunto: {esc(fm['citadas_pagina_de_original'])} em página de
+original e {esc(fm['citadas_linha_de_extrato'])} em linha de extrato. Obras em scan, com paginação divergente ou
+sem binário não sustentam afirmação nenhuma neste texto.</p>
 {aviso}
 {converter(corpo)}
   <div class="rodape">
