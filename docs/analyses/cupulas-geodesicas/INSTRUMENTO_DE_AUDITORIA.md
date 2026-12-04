@@ -3,11 +3,13 @@ schema: ACERVO_INSTRUMENTO_AUDITORIA_R1
 titulo: "Instrumento de auditoria externa — Cúpulas Geodésicas"
 gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
-tipo_documental: instrumento-de-auditoria
-estado_documental: vigente
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
 manifest_id: CUPULAS-AUDITORIA-EXTERNA-20261204-R1
 auditor_destinatario: GPT-Sol (auditor externo)
 responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
 data_revisao: 2026-12-04
 ---
 
