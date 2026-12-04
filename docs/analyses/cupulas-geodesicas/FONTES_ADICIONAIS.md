@@ -16,7 +16,7 @@ O parecer R3 pediu que as fontes adicionais usadas na argumentação fossem **id
 
 Dezesseis identificadores aparecem no corpo sem ficha selada neste eixo. Eles se dividem em três grupos, e a diferença importa: dois deles já são recuperáveis hoje, o terceiro não é.
 
-## Grupo 1 — têm ficha em outra gaveta do acervo (3)
+## Grupo 1 — têm ficha em outra gaveta do acervo (4)
 
 Recuperáveis pela ficha, que traz DOI e página conferida. Nenhuma delas está selada neste eixo porque pertencem a `bambu-estrutural`.
 
@@ -24,6 +24,7 @@ Recuperáveis pela ficha, que traz DOI e página conferida. Nenhuma delas está 
 |---|---|---|
 | `iso-22156-2022-capacidade-ligacoes` | HARRIES, K. A.; ROGERS, C.; BRANCACCIO, M. Bamboo joint capacity determined by ISO 22156 'complete joint testing' provisions. **Advances in Bamboo Science**, v. 1, art. 100003, 2022. | DOI `10.1016/j.bamboo.2022.100003` · ficha `docs/analyses/bambu-estrutural/iso-22156-2022-capacidade-ligacoes.md` |
 | `lao-2021-conexoes-estruturas-bambu` | LAO, H. Connections for bamboo structures. **IOP Conf. Series: Earth and Environmental Science**, v. 783, art. 012028, 2021. | DOI `10.1088/1755-1315/783/1/012028` · ficha `docs/analyses/bambu-estrutural/lao-2021-conexoes-estruturas-bambu.md` |
+| `sasahara-2025-aderencia-bambu-concreto` | Estudo da aderência do bambu ao concreto: tratamento por bórax em água quente e fria e a tensão de aderência medida. Trabalho de conclusão, IFAM, Campus Manaus Centro, 2025. **Autoria não transcrita na ficha** — pendência declarada. | ficha `docs/analyses/bambu-estrutural/sasahara-2025-aderencia-bambu-concreto.md` · PDF custodiado, sha256 `23cff388…` · 1,72 ± 0,35 MPa (talisca normal) na Tabela 10, PDF p. 53 · `ri.ifam.edu.br`, bitstream `4173c766` |
 | `rusinque-2009-tenacidade-modo-i-ii` | RUSINQUE GUATIBONZA, C. A. **Determinação experimental da tenacidade do bambu do modo I (KIC) e modo II (KIIC)**. 2009. Dissertação (Mestrado) — PUC-Rio. | ficha `docs/analyses/bambu-estrutural/rusinque-2009-tenacidade-modo-i-ii.md` · sem DOI registrado |
 
 ## Grupo 2 — obras externas com referência completa na ABNT (6)
