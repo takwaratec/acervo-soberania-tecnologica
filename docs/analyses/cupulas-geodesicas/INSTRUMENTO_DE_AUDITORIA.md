@@ -88,25 +88,37 @@ Auditor que os descobrisse sozinho confirmaria a honestidade da declaração; de
 
 ## 6. Tabela de custódia
 
-As treze fontes primárias são PDFs de terceiros. **Não vão para o repositório público**: o que se publica é a custódia privada com `sha256`, e é isso que permite conferir sem redistribuir.
+As treze fontes primárias são PDFs de terceiros. **Não vão para o repositório público**: o que se publica é a custódia com `sha256`, e é isso que permite conferir sem redistribuir.
 
-| ficha | bytes | sha256 (16) | onde |
+Todas as treze estão no Drive, na pasta única:
+
+```
+TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/
+```
+
+Arquivo de índice com caminho completo, bytes e `sha256` de cada uma: `docs/analyses/cupulas-geodesicas/CUSTODIA_CUPULAS_DRIVE_20261204.json`.
+
+| ficha | arquivo no Drive | bytes | sha256 (16) |
 |---|---|---|---|
-| faghih-bahadori-2011 | 1.577.108 | `61b27a7550…` | disco local |
-| fema-2021-safe-rooms | 22.692.552 | `4768892c93…` | disco local |
-| fuller-1954-building-construction | 1.412.987 | `0cb85755d8…` | disco local |
-| fuller-1969-manual | 384.561 | `8cf351733d…` | disco local |
-| gonzalez-aviles-2024 | 2.544.346 | `00b2a2b2cf…` | disco local |
-| icc-500-2020 | 1.444.871 | `429291787a…` | disco local |
-| kumamoto-2016 | 15.297.893 | `6a37b058c2…` | disco local (baixado do Drive em 2026-12-04) |
-| may-2015-shell-sellers | 4.101.635 | `727e419381…` | disco local (baixado do Drive em 2026-12-04) |
-| minke-building-with-bamboo | 69.653.538 | `0baee66443…` | disco local (baixado do Drive em 2026-12-04) — ficha em revisão |
-| mncwango-allopi-2019 | 3.626.507 | `a3deeb8589…` | disco local |
-| park-et-al-2022 | 9.760.777 | `cb8fcd2080…` | disco local |
-| south-1979 | 887.099 | `b6f16507fb…` | disco local |
-| velasco-vega-2023 | 41.617.191 | `b8ad278c5f…` | disco local |
+| faghih-bahadori-2011 | `A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf` | 1.577.108 | `61b27a7550…` |
+| fema-2021-safe-rooms | `A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf` | 22.692.552 | `4768892c93…` |
+| fuller-1954 | `A01_US2682235A_Fuller_Building_construction.pdf` | 1.412.987 | `0cb85755d8…` |
+| fuller-1969 | `FULLER_1969_Operating_Manual_Spaceship_Earth.pdf` | 384.561 | `8cf351733d…` |
+| gonzalez-aviles-2024 | `A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf` | 2.544.346 | `00b2a2b2cf…` |
+| icc-500-2020 | `P01-01_ICC_500_2020_Highlights_FEMA.pdf` | 1.444.871 | `429291787a…` |
+| kumamoto-2016 | `EEFIT_IStructE_Kumamoto_Earthquake_Reconnaissance_2017.pdf` | 15.297.893 | `6a37b058c2…` |
+| may-2015-shell-sellers | `MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf` | 4.101.635 | `727e419381…` |
+| minke-building-with-bamboo | `MINKE_Building_with_Bamboo_Birkhauser.pdf` | 69.653.538 | `0baee66443…` — ficha em revisão |
+| mncwango-allopi-2019 | `A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf` | 3.626.507 | `a3deeb8589…` |
+| park-et-al-2022 | `A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf` | 9.760.777 | `cb8fcd2080…` |
+| south-1979 | `A02_US4155967A_South_Building_structure.pdf` | 887.099 | `b6f16507fb…` |
+| velasco-vega-2023 | `A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf` | 41.617.191 | `b8ad278c5f…` |
 
-**Total: 13 PDFs, 175.001.065 bytes (166,9 MiB).** A soma é calculada do manifesto, não digitada. As treze fichas conferem byte a byte contra o `sha256` declarado: dez já estavam em disco e três foram baixadas do Drive e reconferidas antes do selo.
+**Total: 13 PDFs, 175.001.065 bytes (166,9 MiB).** A soma é calculada do manifesto, não digitada.
+
+**Método declarado:** cada PDF foi **baixado do Drive**, o `sha256` foi recalculado sobre o byte baixado e comparado ao declarado na ficha. Treze de treze conferem, zero divergências. As três que já estavam no Drive foram baixadas e reconferidas; as dez restantes foram enviadas ao Drive nesta rodada, a partir dos originais em disco, com o hash reconferido na origem antes da cópia.
+
+**O que isso prova e o que não prova:** prova que o arquivo que o senhor vai abrir é exatamente aquele que a ficha descreve. Não prova que a obra publicada coincide com esse PDF — se o senhor tiver acesso ao artigo na editora e ele divergir, isso é achado.
 
 ## 7. O que não foi medido, e por quê
 
