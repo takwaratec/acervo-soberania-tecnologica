@@ -399,7 +399,11 @@ def gerar_resposta(cfg, repo, commit, m, por_metodo, path_manifesto):
         ),
         "sha256_por_metodo": por_metodo,
         "total_fontes": m["total_fontes"],
-        "fontes_sha256": {f["path"]: f["sha256"] for f in m["fontes"]},
+        # A chave e (metodo, path), nao o path: a MESMA obra entra duas vezes — o PDF no repositorio
+        # (`git_show_no_commit`) e o arquivo em custodia privada (`registro_custodia_privada`). Com
+        # `path` como chave o dicionario colapsava 26 fontes em 13 chaves, e a sobrevivente ficava com
+        # o hash do ultimo da lista — o selo declarava metade das fontes, e com o metodo trocado.
+        "fontes_sha256": {f"{f['metodo']}:{f['path']}": f["sha256"] for f in m["fontes"]},
         "bytes_do_manifesto": len(b),
     }
 

@@ -44,6 +44,24 @@ def diff_status(base, ref="HEAD"):
     return itens
 
 
+def diff_status_staged():
+    """O que o PRÓXIMO commit MUDA: o índice contra HEAD.
+
+    Não é a base, é o HEAD. Arquivo modificado no disco e não adicionado não entra (o commit não o
+    leva). E medir contra `origin/main` em vez de HEAD repete o defeito de dois pontos dentro do
+    hook: todo arquivo que a main ganhou depois do checkout aparece como alteração que o commit não
+    faz — e o commit é recusado por contaminação que não existe.
+    """
+    saida = git("diff", "--name-status", "--cached", "HEAD", "--")
+    itens = []
+    for linha in saida.splitlines():
+        if not linha.strip():
+            continue
+        partes = linha.split("\t")
+        itens.append({"status": partes[0], "paths": [p for p in partes[1:] if p]})
+    return itens
+
+
 def dentro(caminho, prefixos):
     return any(caminho == p.rstrip("/") or caminho.startswith(p.rstrip("/") + "/") for p in prefixos)
 
@@ -164,6 +182,9 @@ def main(argv=None):
     ap.add_argument("--registro", help="diretório com frentes_abertas/<FRENTE>.json (ref r4-claims)")
     ap.add_argument("--eliminacoes",
                     help="JSON com os atos de eliminação autorizados (A9.3): deleção sem ato é FAIL")
+    ap.add_argument("--staged", action="store_true",
+                    help="mede o ÍNDICE (o que o próximo commit leva) contra --base, em vez de --ref. "
+                         "É o modo do hook de pré-commit: pega a contaminação antes de o commit existir.")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
 
@@ -212,7 +233,7 @@ def main(argv=None):
         return 2
 
     try:
-        itens = diff_status(base_sha, a.ref)
+        itens = diff_status_staged() if a.staged else diff_status(base_sha, a.ref)
     except MedicaoFalhou as e:
         print(f"NAO_MEDIDO o instrumento não conseguiu ler o diff: {e}")
         return 2
@@ -251,7 +272,7 @@ def main(argv=None):
     if a.json:
         print(json.dumps(resultado, ensure_ascii=False, indent=2))
     else:
-        print(f"BASE={a.base} BASE_SHA={base_sha[:12]} REF={a.ref}")
+        print(f"BASE={a.base} BASE_SHA={base_sha[:12]} REF={'INDICE' if a.staged else a.ref}")
         print("Nota: o escopo medido vale para esta base. Se a base andar, remeça antes de mergear — "
               "PR medida contra uma main antiga acusa deleção de trabalho que já entrou.")
         print(f"TOTAL_NO_DIFF={total} DENTRO={resultado['dentro_do_escopo']} FORA={len(fora)}")

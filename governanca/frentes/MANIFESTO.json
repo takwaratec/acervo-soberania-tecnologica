@@ -59,8 +59,8 @@
    "bytes": 1812
   },
   "REGENCIA.json": {
-   "sha256": "6f0a1774bbbf0e1bb84802acbd44cd82cccb077e4e63077aab1361b4f9c59bb2",
-   "bytes": 3044
+   "sha256": "b5b1cb001bc4fe2a1986397efa33068ded362791d071766a3de1860e8d1c5264",
+   "bytes": 4502
   },
   "SANEAMENTO.json": {
    "sha256": "a1ad13312a6aa6eadd0ed0ae88463c4c8129c514e828a9575b939aec5e2fb972",
@@ -75,5 +75,6 @@
    "bytes": 764
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03)"
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03)",
+ "nota_emenda_local": "2026-12-04: REGENCIA.json emendado neste repositorio (scripts/pacote_auditoria). Esta copia derivada avanca antes do r4-claims; registrar a mesma emenda la na proxima sincronizacao, senao a proxima resincronizacao desfaz o escopo e o defeito do selo volta."
 }
