@@ -395,11 +395,11 @@ ABANOZ, Berna; GRUNWALD, Gregor; BHAT, Vasanth K.; ACHARYA, Sudhir. Bamboo dome:
 
 EEFIT/IStructE. **The 2016 Kumamoto earthquakes**: report of the EEFIT mission. [S.l.]: EEFIT; IStructE, 2017. 99 p. Relatório de campo, com oito pesquisadores e quatro colaboradores japoneses. [PASS]
 
-FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed roofs. **Energy Procedia**, v. 8, p. 1946-1953, 2011. DOI 10.3384/ecp110571946. [PASS]
+FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed roofs. In: WORLD RENEWABLE ENERGY CONGRESS, 2011, Linköping. **Anais eletrônicos**. Linköping: Linköping University Electronic Press, 2011. p. 1946-1953. DOI 10.3384/ecp110571946. [PASS]
 
 FEDERAL EMERGENCY MANAGEMENT AGENCY (FEMA). **Safe rooms for tornadoes and hurricanes**: guidance for community and residential safe rooms. Washington: FEMA, 2021. Publicação P-361. [PASS]
 
-FULLER, Richard Buckminster. **Building construction**. Estados Unidos: patente de invenção, 1954. Treze reivindicações. [PASS]
+FULLER, Richard Buckminster. **Building construction**. Patente US 2.682.235, depositada em 12 dez. 1951, concedida em 29 jun. 1954. 6 folhas de desenho, 13 reivindicações. [PASS]
 
 FULLER, Richard Buckminster. **Operating manual for spaceship earth**. Carbondale: Southern Illinois University Press, 1969. 44 p. [PASS]
 
@@ -407,7 +407,7 @@ GONZÁLEZ-AVILÉS, Ángel Benigno; PÉREZ-CARRAIÑANA, Carlos; GALIANO-GARRIGÓS
 
 INTERNATIONAL CODE COUNCIL (ICC); NATIONAL STORM SHELTER ASSOCIATION (NSSA). **Highlights of ICC 500-2020**: ICC/NSSA standard for the design and construction of storm shelters. Washington: ICC, 2021. Resumo da norma. [PASS]
 
-MAY, Roland. **Shell sellers**: the international dissemination of the Zeiss-Dywidag system, 1923-1939. [S.l.: s.n.], 2015. [PASS · local e editora a conferir]
+MAY, Roland. Shell sellers: the international dissemination of the Zeiss-Dywidag system, 1923-1939. In: INTERNATIONAL CONGRESS ON CONSTRUCTION HISTORY, 5., 2015, Chicago. **Anais**. [S.l.]: Construction History Society of America, 2015. [PASS]
 
 MELO, João Correia de; RIPPER, José Luiz; MOREIRA, Luís; RIPPER, Lucas. El LILD y las estructuras autosoportantes de bambú para arquitectura textil. **ARQ**, Santiago, n. 87, p. 86-89, ago. 2014. [PASS · custodiada]
 
@@ -437,7 +437,7 @@ TELES, Julia da Silva; FARBIARZ, Jackeline Lima. O pensamento de Buckminster Ful
 
 TORRES, Natalia; CORTES-PAEZ, Eliana; SASTRE, Ramon; GIMFERRER, Xavier; INTRIERI, Francisco; GONZÁLEZ, Isaac. Deployable bamboo dome. In: **IASS Annual Symposium 2019 — Structural Membranes 2019: Form and Force**, Barcelona, 7-10 out. 2019. [PASS · custodiada]
 
-VELASCO VEGA, Daira Sofía. **Thermal performance of thin-shell concrete dome structures**. 2023. Dissertação (Mestrado) — [instituição a conferir no exemplar], 2023. [PASS · instituição a conferir]
+VELASCO VEGA, Daira Sofia. **Thermal performance of thin-shell concrete dome structures**. 2023. Undergraduate Honors Thesis n. 316 — Brigham Young University, Provo, 2023. [PASS]
 
 >
 > **Nota sobre as três entradas de autoria própria.** Duas delas são memorial e documentação de ofício, não literatura revisada por pares, e por isso levam marca própria em vez de `PASS`. Elas entram na bibliografia porque a seção de agenda de pesquisa as cita como fonte primária do sistema que descreve, e omiti-las seria esconder a origem do que ali se afirma. Não sustentam número, e não são usadas para sustentar nenhum.
