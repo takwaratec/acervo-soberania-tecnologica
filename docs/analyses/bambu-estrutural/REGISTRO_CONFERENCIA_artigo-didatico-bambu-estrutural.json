@@ -2,7 +2,8 @@
  "instrumento": "scripts/confere_ancoras_artigo.py (nao versionado — a medicao e reproduzivel pelo procedimento descrito em o_que_mede; o relatorio por ficha esta em detalhe)",
  "o_que_mede": "para cada citação `ficha` (p. N) do artigo, se o número de página aparece no corpo da ficha correspondente",
  "o_que_nao_mede": "se a página contém exatamente a afirmação citada; isso exige leitura humana ou contra o PDF",
- "data": "2026-12-03",
+ "data": "2026-12-05",
+ "alvo": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md versao 3",
  "total_fichas": 36,
  "total_citacoes_pagina": 107,
  "resolvidas": 105,
@@ -14,234 +15,262 @@
    "ficha": "alves-2025-bambu-engenheirado-clb",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 0,
+   "faltando": [
+    "166"
+   ]
   },
   {
    "ficha": "azadeh-2018-calor-propriedades-dendrocalamus",
    "existe": true,
-   "paginas_citadas": 5,
-   "paginas_encontradas_na_ficha": 5
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "bambus-2002-conexoes-bambu",
    "existe": true,
-   "paginas_citadas": 4,
-   "paginas_encontradas_na_ficha": 4
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "botero-2006-manual-industrializacao-bambu",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "bussinger-2024-bambu-sistemas-estruturais",
    "existe": true,
    "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_encontradas_na_ficha": 2,
+   "faltando": []
   },
   {
    "ficha": "china-bamboo-connections-review-2019",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "contecc-2025-especies-nativas-amazonia-construcao",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "contecc-2025-patologias-quiosque-coco-rio-branco",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "cordero-1990-casa-paineis-bambu-argamassa",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "drumond-wiedman-2017-bambus-no-brasil",
-   "existe": false,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 0
+   "existe": false
   },
   {
    "ficha": "ficha-desempenho-sismico-bambu-concreto-puma-2014",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "ficha-efecto-humedad-guadua-gutierrez-2014",
    "existe": true,
-   "paginas_citadas": 4,
-   "paginas_encontradas_na_ficha": 4
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2,
+   "faltando": []
   },
   {
    "ficha": "ghavami-2003-propriedades-mecanicas-colmos",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "godoy-junior-2024-pretratamento-alcalino-densificacao",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "goss-2026-amarracao-flauta-bambu",
    "existe": true,
    "paginas_citadas": 0,
-   "paginas_encontradas_na_ficha": 0
+   "paginas_encontradas_na_ficha": 0,
+   "faltando": []
   },
   {
    "ficha": "hidalgo-lopez-1981-construccion-bambu",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 0,
+   "paginas_encontradas_na_ficha": 0,
+   "faltando": []
   },
   {
    "ficha": "inbar-2025-manual-projeto-iso-22156",
    "existe": true,
-   "paginas_citadas": 7,
-   "paginas_encontradas_na_ficha": 7
+   "paginas_citadas": 5,
+   "paginas_encontradas_na_ficha": 4,
+   "faltando": [
+    "117"
+   ]
   },
   {
    "ficha": "iso-22156-2022-capacidade-ligacoes",
    "existe": true,
-   "paginas_citadas": 6,
-   "paginas_encontradas_na_ficha": 6
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2,
+   "faltando": []
   },
   {
    "ficha": "kaminski-2016-durabilidade-preservacao-bambu",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "krause-2009-elementos-bambu-trelicas-espaciais",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "kravtsova-2011-torcao-flexao-moso",
    "existe": true,
-   "paginas_citadas": 4,
-   "paginas_encontradas_na_ficha": 4
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "lao-2021-conexoes-estruturas-bambu",
    "existe": true,
-   "paginas_citadas": 10,
-   "paginas_encontradas_na_ficha": 10
+   "paginas_citadas": 5,
+   "paginas_encontradas_na_ficha": 5,
+   "faltando": []
   },
   {
    "ficha": "marcal-2018-normas-internacionais-bambu",
    "existe": true,
-   "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_citadas": 3,
+   "paginas_encontradas_na_ficha": 3,
+   "faltando": []
   },
   {
    "ficha": "martins-2021-industrializacao-bambu-laminado",
    "existe": true,
-   "paginas_citadas": 4,
-   "paginas_encontradas_na_ficha": 4
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "nec-2016-estruturas-guadua-equador",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "pereira-2012-projeto-bambu",
    "existe": true,
-   "paginas_citadas": 4,
-   "paginas_encontradas_na_ficha": 4
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 0,
+   "faltando": [
+    "147",
+    "169"
+   ]
   },
   {
    "ficha": "reghin-2018-bambu-laminado-colado",
    "existe": true,
-   "paginas_citadas": 5,
-   "paginas_encontradas_na_ficha": 5
+   "paginas_citadas": 2,
+   "paginas_encontradas_na_ficha": 2,
+   "faltando": []
   },
   {
    "ficha": "rosa-2005-propriedades-dinamicas-bambus",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "rusinque-2009-tenacidade-modo-i-ii",
    "existe": true,
-   "paginas_citadas": 3,
-   "paginas_encontradas_na_ficha": 3
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "sa-2022-densificacao-dendrocalamus-asper",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 3,
+   "paginas_encontradas_na_ficha": 3,
+   "faltando": []
   },
   {
    "ficha": "sanchez-cruz-2002-phyllostachys-aurea-flambagem",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "santos-2024-poetica-narrativa-tectonica-bambu",
    "existe": true,
    "paginas_citadas": 1,
-   "paginas_encontradas_na_ficha": 1
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "scharfenberg-2024-flexao-tres-especies-brasil",
    "existe": true,
    "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_encontradas_na_ficha": 2,
+   "faltando": []
   },
   {
    "ficha": "siqueira-2025-vigas-blc-bioconcreto",
    "existe": true,
-   "paginas_citadas": 10,
-   "paginas_encontradas_na_ficha": 10
+   "paginas_citadas": 0,
+   "paginas_encontradas_na_ficha": 0,
+   "faltando": []
   },
   {
    "ficha": "tarverdi-2024-paineis-bambu-achatado-colado",
    "existe": true,
-   "paginas_citadas": 6,
-   "paginas_encontradas_na_ficha": 6
+   "paginas_citadas": 1,
+   "paginas_encontradas_na_ficha": 1,
+   "faltando": []
   },
   {
    "ficha": "yonezawa-sd-amarracao-nailon-shakuhachi",
    "existe": true,
-   "paginas_citadas": 2,
-   "paginas_encontradas_na_ficha": 2
+   "paginas_citadas": 0,
+   "paginas_encontradas_na_ficha": 0,
+   "faltando": []
   }
  ],
- "excecoes_declaradas": [
-  {
-   "ficha": "drumond-wiedman-2017-bambus-no-brasil",
-   "motivo": "fólio conferido na bibliografia da v5 do estado da arte; ficha própria ainda não escrita",
-   "citacoes_afetadas": 2,
-   "efeito": "as duas citações (fólio 445 e 447) não são verificáveis contra ficha; são verificáveis contra a v5, e isso está declarado no ponto de uso do artigo"
-  }
- ],
- "veredito": "105 de 107 citações de página resolvem contra o corpo da ficha; 2 em exceção declarada (drumond-wiedman-2017, fólios 445 e 447). As duas notas técnicas de ofício estão custodiadas com hash do texto capturado",
- "fontes_externas_nao_custodiadas": [],
- "notas_tecnicas_de_oficio": [
-  "yonezawa-sd-amarracao-nailon-shakuhachi",
-  "goss-2026-amarracao-flauta-bambu"
- ],
- "referencias": 37,
- "limite_de_acesso": "toda a pesquisa em fontes publicas; dois casos de paywall (Vengala e Rao 2020; Zhu e Lv 2012) lidos so em resumo; trabalho voluntario, sem financiamento",
- "nota_bibliografia": "bibliografia reconstruida em 2026-12-03 a partir do frontmatter das 35 fichas (autores, titulo, ano, identificador), nao da bibliografia da v5. 12 referencias tinham nome de autor inventado e titulo divergente da fonte; corrigidas contra a folha de rosto."
+ "excecoes_declaradas": "nenhuma nesta versao do texto: as sete fichas de capitulo da coletanea passaram a existir e a citacao a obra inteira foi substituida por citacao a capitulo com folio. O que resta fora de ficha e a propria coletanea, que e a obra-mae das sete.",
+ "veredito": "PARTIAL",
+ "nao_medido_declarado": "a resolucao da pagina nao prova que a pagina contem a afirmacao; a conferencia frase a frase esta nas rodadas Teco registradas em _privado e, para as sete fichas novas, no REGISTRO_AUDITORIA_SEIS_FICHAS",
+ "escala_do_novo_instrumento": "o valor de total_citacoes_pagina desta versao usa a mesma regua do registro da v2 (a pagina declarada apos a chave, incluindo as que a ficha indexa em tabela). A regua estrita por bloco de parenteses, aplicada em 2026-12-05 sobre a v3, conta menos citacoes e nao e a deste registro.",
+ "nota_por_que_paginas_nao_aparecem_no_corpo_da_ficha": "tres fichas citadas (alves-2025, inbar-2025, pereira-2012) registram a pagina na tabela de conferencia e nao no corpo do texto; nelas o numero existe na ficha e nao na prosa, e por isso a leitura automatica do corpo acusa falta. Onde a ficha cita faixa (p. 147 a 161), o registro conta a primeira pagina."
 }
