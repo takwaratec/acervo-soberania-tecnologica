@@ -72,6 +72,38 @@ def derivar(pasta: Path, indice: dict) -> dict:
     return novo
 
 
+def resumo_do_arquivo(d: dict) -> dict:
+    """Recalcula o `resumo` de UM arquivo de unidade a partir das unidades dele.
+
+    F05 do parecer externo R2: o indice agregado passou a fechar 83/83, mas os campos
+    `resumo.por_decisao` de A01, A03-S1 e A07 ficaram com a contagem velha. Um placar
+    agregado correto com resumos internos errados e o mesmo defeito em outra escala: o
+    leitor que abre a fonte ve outro numero.
+    """
+    conta: dict[str, int] = {}
+    for u in d.get("unidades") or []:
+        k = (u.get("decisao") or "SEM_DECISAO").upper()
+        conta[k] = conta.get(k, 0) + 1
+    resumo = dict(d.get("resumo") or {})
+    resumo["total"] = sum(conta.values())
+    resumo["por_decisao"] = {k: conta.get(k, 0) for k in ("PASS", "REVISAR", "FAIL", "UNKNOWN")}
+    for k, v in conta.items():
+        resumo["por_decisao"].setdefault(k, v)
+    return resumo
+
+
+def regerar_resumos(pasta: Path) -> list[str]:
+    mudados = []
+    for arq in sorted(pasta.glob("*.unidades.json")):
+        d = json.loads(arq.read_text(encoding="utf-8"))
+        novo = resumo_do_arquivo(d)
+        if novo != d.get("resumo"):
+            d["resumo"] = novo
+            arq.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            mudados.append(arq.name)
+    return mudados
+
+
 def self_test() -> int:
     import tempfile
     ok = 0
@@ -132,6 +164,8 @@ def main() -> int:
     ap.add_argument("--indice")
     ap.add_argument("--check", action="store_true",
                     help="mede e compara, sem escrever")
+    ap.add_argument("--regerar-resumos", action="store_true",
+                    help="recalcula o resumo de cada *.unidades.json antes de tudo")
     ap.add_argument("--self-test", action="store_true")
     a = ap.parse_args()
 
@@ -143,6 +177,9 @@ def main() -> int:
 
     ip = Path(a.indice)
     pasta = ip.parent
+    if a.regerar_resumos:
+        mudados = regerar_resumos(pasta)
+        print(f"RESUMOS_REGERADOS={mudados}")
     ind = json.loads(ip.read_text(encoding="utf-8"))
     novo = derivar(pasta, ind)
 
@@ -159,10 +196,30 @@ def main() -> int:
         ilegiveis = [f.get("arquivo") for f in novo["fontes"] if f.get("erro_de_leitura")]
         if ilegiveis:
             igual = False
+        # F05: o --check calculava o sha256 de cada arquivo mas nunca comparava com o
+        # declarado. Hash recalculado e nao comparado da a impressao de conferencia.
+        hash_divergente = [
+            f.get("arquivo") for f_old, f in zip(ind.get("fontes", []), novo["fontes"])
+            if f_old.get("sha256") and f_old.get("sha256") != f.get("sha256")
+        ]
+        if hash_divergente:
+            igual = False
+        # resumos internos de cada arquivo
+        resumo_divergente = []
+        for arq in sorted(pasta.glob("*.unidades.json")):
+            d = json.loads(arq.read_text(encoding="utf-8"))
+            if d.get("resumo") != resumo_do_arquivo(d):
+                resumo_divergente.append(arq.name)
+        if resumo_divergente:
+            igual = False
         print(f"DECLARADO={ind.get('por_decisao')} DERIVADO={novo['por_decisao']} "
               f"TOTAL={novo['total_unidades']}")
         if ilegiveis:
             print(f"ILEGIVEIS={ilegiveis}")
+        if hash_divergente:
+            print(f"HASH_DIVERGENTE={hash_divergente}")
+        if resumo_divergente:
+            print(f"RESUMO_INTERNO_DIVERGENTE={resumo_divergente}")
         print("VEREDITO=" + ("PASS" if igual else "FAIL"))
         return 0 if igual else 1
 

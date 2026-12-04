@@ -208,8 +208,8 @@
  "resumo": {
   "total": 7,
   "por_decisao": {
-   "PASS": 6,
-   "REVISAR": 1,
+   "PASS": 7,
+   "REVISAR": 0,
    "FAIL": 0,
    "UNKNOWN": 0
   },

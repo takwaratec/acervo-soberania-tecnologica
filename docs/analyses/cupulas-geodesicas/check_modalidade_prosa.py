@@ -238,15 +238,20 @@ def medir(prosa: Path, unidades: Path) -> dict:
     total = len(ANCORA.findall(texto))
     # gate cego nao pode devolver PASS. Se menos da metade das ancoras encontra unidade,
     # o elo ficha<->slug esta quebrado e o silencio nao significa conformidade.
-    if total and conferidas < total / 2:
+    if total == 0:
+        # F02(a) do parecer externo R2: sem nenhuma ancora reconhecida o gate devolvia PASS.
+        # Regex que nao casa nada nao e manuscrito conforme — e gate cego.
+        veredito = "SEM_MEDICAO"
+    elif total and conferidas < total / 2:
         veredito = "SEM_MEDICAO"
     elif achados:
         veredito = "FAIL"
-    elif nao_classificadas:
-        # PASS so existe quando TODA ancora foi medida. Com ancora sem unidade o
-        # resultado e PARCIAL, e dizer "PASS" seria afirmar cobertura que nao houve:
-        # medido nesta frente, PASS com 95/125 conferidas e 30 sem unidade. Gate que
-        # devolve PASS cobrindo 3/4 da prosa ensina o leitor a confiar no numero errado.
+    elif nao_classificadas or aproximadas:
+        # PASS so existe quando TODA ancora casa com unidade NA PAGINA CITADA.
+        # F01/F02(b) do parecer externo R2: o gate somava "unidade da mesma fonte em outra
+        # pagina" na mesma coluna de "unidade na pagina" e anunciava 98 conferidas. Nao sao
+        # a mesma coisa — a segunda nao prova que a pagina citada existe nem que ela diz
+        # aquilo. Medido: 52 na pagina exata, 46 por fonte, 26 sem unidade.
         veredito = "PASS_PARCIAL"
     else:
         veredito = "PASS"
@@ -306,12 +311,22 @@ def self_test() -> int:
         assert r3["veredito"] == "PASS" and r3["ancoras_conferidas"] == 1, r3
         ok += 1
 
-        # caso 4: âncora de fonte que o índice conhece, mas em página sem unidade,
-        # resolve pela fonte (aproximada) e NÃO vira falha nem se esconde
+        # caso 4 (CORRIGIDO no R2): âncora em página que não existe na fonte casava com
+        # as unidades de OUTRAS páginas e o gate devolvia PASS. Isso codificava a leniência:
+        # "fonte conhecida" não prova que a página 99 existe nem que ela diz aquilo.
         p4 = Path(td) / "p4.md"
         p4.write_text("O atraso foi simulado `fonte-x` (p. 99).", encoding="utf-8")
         r4 = medir(p4, ud)
-        assert r4["veredito"] == "PASS" and r4["ancoras_por_fonte"] == 1, r4
+        assert r4["veredito"] == "PASS_PARCIAL", r4
+        assert r4["ancoras_por_fonte"] == 1 and r4["ancoras_conferidas"] == 1, r4
+        ok += 1
+
+        # caso 4c (novo no R2): manuscrito sem NENHUMA âncora reconhecida não é conforme,
+        # é gate cego. Antes, total=0 dava PASS.
+        p4c = Path(td) / "p4c.md"
+        p4c.write_text("Texto sem âncora nenhuma, e portanto sem nada a conferir.", encoding="utf-8")
+        r4c = medir(p4c, ud)
+        assert r4c["veredito"] == "SEM_MEDICAO" and r4c["ancoras_encontradas"] == 0, r4c
         ok += 1
 
         # caso 4b: fonte desconhecida entra na contagem de não classificadas
@@ -373,8 +388,9 @@ def main() -> int:
         print(json.dumps(r, ensure_ascii=False, indent=1))
     else:
         print(f"PROSA={r['prosa']}")
-        print(f"ANCORAS={r['ancoras_encontradas']} CONFERIDAS={r['ancoras_conferidas']} "
-              f"SEM_UNIDADE={r['ancoras_sem_unidade']}")
+        ex = r["ancoras_conferidas"] - r["ancoras_por_fonte"]
+        print(f"ANCORAS={r['ancoras_encontradas']} PAGINA_EXATA={ex} "
+              f"POR_FONTE={r['ancoras_por_fonte']} SEM_UNIDADE={r['ancoras_sem_unidade']}")
         for x in r["achados"]:
             print(f"  FAIL L{x['linha']} {x['fonte']} p.{x['pagina']} "
                   f"unidade={x['modalidade_da_unidade']} prosa='{x['verbo_na_prosa']}'")
@@ -384,9 +400,11 @@ def main() -> int:
         print("  GATE CEGO: o elo ficha<->slug nao fecha. Isto NAO e aprovacao.")
         return 3
     if r["veredito"] == "PASS_PARCIAL":
-        c, t_ = r["ancoras_conferidas"], r["ancoras_encontradas"]
-        print(f"  PARCIAL: {c}/{t_} ancoras medidas ({100*c//t_ if t_ else 0}%); "
-              f"{r['ancoras_sem_unidade']} sem unidade nao foram conferidas. "
+        ex = r["ancoras_conferidas"] - r["ancoras_por_fonte"]
+        t_ = r["ancoras_encontradas"]
+        print(f"  PARCIAL: {ex}/{t_} ancoras com unidade NA PAGINA citada "
+              f"({100*ex//t_ if t_ else 0}%); {r['ancoras_por_fonte']} casaram so a FONTE "
+              f"(outra pagina); {r['ancoras_sem_unidade']} sem unidade. "
               f"Isto NAO e aprovacao do texto inteiro.")
         return 4
     return 0 if r["veredito"] == "PASS" else 1

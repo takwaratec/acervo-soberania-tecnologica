@@ -38,7 +38,7 @@ Peço quatro coisas, e as quatro podem dar negativo:
 | Estado da arte, peça de leitura | `docs/analyses/cupulas-geodesicas/estado-da-arte.html` | derivado do `.md` por script; serve para conferir se o gerador não alterou conteúdo |
 | Gerador da peça | `scripts/gerar_html_estado_da_arte_cupulas.py` | imprime o `sha256` do fonte no rodapé — é assim que se prova que o HTML é derivado e não editado à mão |
 | As 13 fichas | `docs/analyses/cupulas-geodesicas/fichas/` | cada ficha é a ponte entre a fonte e a afirmação |
-| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 79 unidades, cada uma com a página declarada |
+| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 83 unidades, cada uma com a página declarada |
 | Relatório de corpus | `docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md` e `09-retrato-do-corpus.md` | como as 13 obras foram selecionadas e o que ficou fora |
 | Manifesto do pacote | `docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_337cd181.json` | hashes e método por fonte |
 | Resposta de hashes | `..._HASHES_RESPONSE_R1_337cd181.json` | o selo do manifesto, relido do disco |

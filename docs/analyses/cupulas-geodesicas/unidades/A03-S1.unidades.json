@@ -377,9 +377,9 @@
  "resumo": {
   "total": 12,
   "por_decisao": {
-   "PASS": 10,
-   "FAIL": 1,
-   "REVISAR": 1,
+   "PASS": 12,
+   "REVISAR": 0,
+   "FAIL": 0,
    "UNKNOWN": 0
   },
   "achados_criticos": [

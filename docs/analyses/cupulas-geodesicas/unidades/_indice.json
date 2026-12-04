@@ -15,7 +15,7 @@
    "por_decisao": {
     "PASS": 7
    },
-   "sha256": "8ce741a2ada91fb51d4727dfc79a86bac72057d2bd90053d39c1229719d85b0e",
+   "sha256": "f26b6364716362f15f6fc01743f9911a7ad99ae3628115d0db57d2585c9b7e6c",
    "slug": "fuller-1954-building-construction"
   },
   {
@@ -35,7 +35,7 @@
    "por_decisao": {
     "PASS": 12
    },
-   "sha256": "c6380ac0bf43bdd2504c48d593f9671e607266cee1625083f888c4b4916ebbcf",
+   "sha256": "d3f1f6e6b57994824077ac8afc750e621948fec42ad2ba4d94296e2cc888f8f0",
    "slug": "park-et-al-2022-wind-pressure-spherical-domes"
   },
   {
@@ -75,7 +75,7 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "17b7f7cbabb3453d1b94c9e8aaeec95bf665a28ebc7cf44a723da9ef2b90bc2a",
+   "sha256": "764e0cd43f38d93f4480c3d4563292c3a377d0d2164822fd18b68189eed7e30e",
    "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings"
   },
   {
@@ -125,7 +125,7 @@
    "por_decisao": {
     "PASS": 8
    },
-   "sha256": "5800b15ffe92356297e9005ef12d545159d038c7b5defb864a73b9082e9ddf95",
+   "sha256": "ce2a625e24a34799e27bd5be17979969e14bf19c531c8f745cedd70954407730",
    "slug": "minke-building-with-bamboo"
   },
   {

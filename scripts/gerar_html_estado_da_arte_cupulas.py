@@ -178,6 +178,7 @@ palavras_cru = len(corpo_md.split())                           # split cru, com 
 n_anc = len(re.findall(r"`[a-z0-9\-]+`\s*\([^)]*p\.", texto))
 n_fichas = fm.get("fontes_no_eixo_cupulas", "13")
 versao = fm.get("versao", "3")
+data_revisao = fm.get("data_revisao", "")
 
 HTML = f"""<!doctype html>
 <html lang="pt-BR">
@@ -198,12 +199,12 @@ HTML = f"""<!doctype html>
 <h1 id="capa">{inline(titulo)}</h1>
 {corpo}
 <footer>
-<p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnologica · gaveta cupulas-geodesicas · versao {esc(versao)} · 2026-12-02</p>
+<p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnologica · gaveta cupulas-geodesicas · versao {esc(versao)} · {esc(data_revisao)}</p>
 <p><strong>{palavras}</strong> palavras (corpo sem frontmatter e sem o titulo H1, ancoras removidas) · <strong>{palavras_cru}</strong> palavras em contagem crua por espaco sobre o mesmo corpo, ancoras incluidas. Documento derivado por script de
 <code>docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md</code>.
 sha256 do fonte: <code>{sha}</code></p>
 <p>{n_anc} ancoras de ficha e pagina em {n_fichas} obras. Producao assistida por inteligencia artificial.
-Cada afirmacao numerica foi ancorada em ficha e pagina, e a ancora foi testada contra a extracao por script.
+Cada afirmacao numerica foi ancorada em ficha e pagina. NEM TODAS foram testadas contra a extracao: das 124 ancoras de pagina, 98 encontram unidade (52 na pagina exata, 46 na mesma fonte) e 26 caem em fontes sem arquivo de unidade. A cobertura e parcial e esta declarada aqui para nao ser lida como total.
 PASS nao e homologacao.</p>
 </footer>
 </main>

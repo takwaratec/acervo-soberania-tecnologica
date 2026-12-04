@@ -209,7 +209,8 @@
   "por_decisao": {
    "PASS": 8,
    "REVISAR": 0,
-   "FAIL": 0
+   "FAIL": 0,
+   "UNKNOWN": 0
   }
  }
 }

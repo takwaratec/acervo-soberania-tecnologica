@@ -3,12 +3,12 @@
   "versao": "2.0.0",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-04T19:16:00+00:00",
+  "gerado_utc": "2026-12-04T19:30:48+00:00",
   "tipo": "CONTEUDO",
   "frente": "cupulas",
   "autoridade": "FABIO (soberano) — pedido verbal em 2026-12-04: preparar pacote para auditoria externa do GPT-Sol",
-  "alvo_branch": "hermes/cupulas-geodesicas-corpus-20261128-r1",
-  "alvo_commit": "bccfe9b9dd44524f518bea9e2fcecaa415311de7",
+  "alvo_branch": "hermes/cupulas-auditoria-sol-20261204",
+  "alvo_commit": "bb9f42ba542ed31560b0cce96c3e1fd95dd1f3bd",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
   "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit, se houver: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes e do indice SELOS.md.",
   "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa e das treze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Nenhum numero foi conferido contra o artigo original por quem escreveu o texto alem do que as fichas transcrevem — e exatamente isso que se pede a voce.",
@@ -17,7 +17,7 @@
     "estado_da_arte_md": "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md",
     "estado_da_arte_html": "docs/analyses/cupulas-geodesicas/estado-da-arte.html",
     "fichas": "docs/analyses/cupulas-geodesicas/fichas/",
-    "unidades": "docs/analyses/cupulas-geodesicas/unidades/ — 71 unidades ancoradas com pagina",
+    "unidades": "docs/analyses/cupulas-geodesicas/unidades/ — 83 unidades ancoradas com pagina",
     "relatorio_de_corpus": "docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md e 09-retrato-do-corpus.md",
     "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
   },
@@ -58,7 +58,7 @@
       "id": "Q5",
       "pergunta": "O que o texto declara NAO MEDIDO e de fato nao medido — e o que declara medido esta medido?",
       "arquivo": "16-estado-da-arte-em-prosa.md, secao de lacunas + unidades/_indice.json",
-      "criterio": "As declaracoes de cobertura sao afirmacoes sobre o proprio trabalho. Compare com o indice de 71 unidades gravado, nao com a prosa. Nesta frente ja houve afirmacao falsa de que 'ninguem ensaiou domo de bambu' quando o acervo do proprio soberano tinha o ensaio de Ostapiv — procure esse tipo de afirmacao negativa nao sustentada."
+      "criterio": "As declaracoes de cobertura sao afirmacoes sobre o proprio trabalho. Compare com o indice de 83 unidades gravado, nao com a prosa. Nesta frente ja houve afirmacao falsa de que 'ninguem ensaiou domo de bambu' quando o acervo do proprio soberano tinha o ensaio de Ostapiv — procure esse tipo de afirmacao negativa nao sustentada."
     },
     {
       "id": "Q6",
@@ -339,13 +339,13 @@
     "o merito das normas citadas (ISO, FEMA, ICC)"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO bccfe9b9dd44524f518bea9e2fcecaa415311de7: faca `git checkout bccfe9b9dd44524f518bea9e2fcecaa415311de7` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_bccfe9b9.json` e leia o mais recente. Procurar o manifesto em bccfe9b9 encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO bb9f42ba542ed31560b0cce96c3e1fd95dd1f3bd: faca `git checkout bb9f42ba542ed31560b0cce96c3e1fd95dd1f3bd` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_bb9f42ba.json` e leia o mais recente. Procurar o manifesto em bb9f42ba encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
     "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
     "5. Leia docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md de ponta a ponta.",
     "6. Para cada marca de ancora, abra a ficha em docs/analyses/cupulas-geodesicas/fichas/ e localize a pagina declarada.",
-    "7. Confira os 71 registros de unidade em docs/analyses/cupulas-geodesicas/unidades/_indice.json contra as fichas.",
+    "7. Confira os 83 registros de unidade em docs/analyses/cupulas-geodesicas/unidades/_indice.json contra as fichas.",
     "8. Rode o gerador do HTML e confira que o sha256 do fonte impresso bate com o do .md: python3 scripts/gerar_html_estado_da_arte_cupulas.py",
     "9. Compare o que o texto declara NAO MEDIDO com o indice de unidades e com a secao de lacunas da Parte III."
   ],
@@ -432,8 +432,8 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_bccfe9b9.json",
-    "commit_do_conteudo": "bccfe9b9dd44524f518bea9e2fcecaa415311de7",
+    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_bb9f42ba.json",
+    "commit_do_conteudo": "bb9f42ba542ed31560b0cce96c3e1fd95dd1f3bd",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },
@@ -444,7 +444,7 @@
   },
   "nao_medido_declarado": {
     "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
-    "citacoes": "O placar de unidades esta em unidades/_indice.json — 71 unidades, 67 PASS, 3 REVISAR, 1 FAIL na extracao. Nenhum numero e redigitado aqui.",
+    "citacoes": "O placar de unidades esta em unidades/_indice.json — 83 unidades, 83 PASS, 0 REVISAR, 0 FAIL na extracao. Nenhum numero e redigitado aqui.",
     "o_que_o_registro_mede_e_o_que_nao_mede": "O registro de unidades mede se o bloco citado e literal na pagina declarada e onde ele esta. Ele NAO mede se a fonte sustenta a afirmacao — isso e o objeto desta auditoria.",
     "conexao_semiflexivel": "A secao de agenda apresenta o sistema do autor SEM ensaio de laboratorio. Os cinco ensaios que faltam estao nomeados um por um no proprio texto. Nao ha numero de desempenho prometido.",
     "obras_localizadas_e_nao_adquiridas": "Cinco obras foram localizadas na varredura e nao estao custodiadas: junta boca-de-peixe de Princeton (Archer 2016, acesso restrito a Net ID, so o resumo lido), domo do IIT Delhi, domo de Friedman, conexao radial de compressao do ITB (retratada) e artigo de 2025 sobre abrigos de bambu sob sismo. Ausencia de referencia deve ser lida como ausencia de acesso, nao como ausencia de pesquisa publicada."

@@ -3,14 +3,14 @@ tipo_documental: estado-da-arte
 titulo: "Cúpulas geodésicas: o que treze obras medem, e o que ainda não medem"
 gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
-versao: 7
-data_revisao: 2026-12-02
+versao: 8
+data_revisao: 2026-12-04
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 fontes_no_eixo_cupulas: 13
-afirmacoes_ancoradas: 96
+afirmacoes_ancoradas: 124
 fontes_ancoradas: 13
-escopo_head_auditado: "a87b39fe — estado da arte v2 na main; esta versão v3 não foi auditada por terceiro"
+escopo_head_auditado: "v8 — corrigida após parecer externo de 04/12/2026 (28 furos) e auditoria interna; 98 de 124 âncoras medidas contra unidade, 26 declaradas sem unidade"
 publico_alvo: leitor brasileiro, prosa comentada, unidades no sistema métrico
 politica_de_unidades: "valor original com a conversão brasileira ao lado, e o método de conversão declarado quando há taxa"
 politica_de_controversia: "somente o demonstrado; divergência interna de fonte e erro de fonte não entram no texto"
@@ -164,7 +164,7 @@ Existe uma fonte deste eixo, ainda em revisão documental e não homologada, que
 
 O telhado pesa sessenta vezes mais que a estrutura que o sustenta. Doze toneladas sobre uma armação de 200 kg equivalem a pendurar doze carros populares sobre o peso de três pessoas. Se a estrutura aguenta, é porque a malha distribui, e nenhuma barra isolada explicaria por quê. É a sinergia de que falava o livro de 1969, agora com número.
 
-A fonte é da frente de bambu estrutural e está em revisão documental, de modo que entra no texto como registro do construível, não como evidência numérica. O que ela prova é que o sistema é construível com material vegetal e com carga de cobertura muito acima da própria. Não prova desempenho sob vento, sismo ou fogo.
+A fonte é deste eixo e está em revisão documental, de modo que entra no texto como registro do construível, não como evidência numérica. O que ela prova é que o sistema é construível com material vegetal e com carga de cobertura muito acima da própria. Não prova desempenho sob vento, sismo ou fogo.
 
 ## O que a literatura de domo de bambu já ensaiou, e o que ela ainda não ensaiou
 
@@ -237,7 +237,13 @@ Chega-se ao ponto em que a maior contribuição deste texto não é o que ele re
 
 > **Qual corpus, antes de qualquer negativa.** O texto usa duas camadas de fonte, e a distinção importa. As **treze fichas seladas** são as obras com página conferida uma a uma e hash registrado. As **onze fontes de leitura direta** entram com página citada, mas sem ficha selada: Ostapiv (2018 e 2020), Rottke, Melo, Torres, Seixas, Lao, Rusinque, Abanoz, Teles e a norma ISO 22156. Toda ausência abaixo é declarada contra estas **vinte e quatro** fontes, e não contra a literatura mundial. Isso não é o mesmo que dizer que ninguém, no mundo, a fez.
 
-**E há uma diferença de conferência entre as duas camadas, que não deve ser escondida.** As treze fichas têm unidade ancorada página a página: 83 unidades ao todo. Das 124 âncoras de página do texto, **98 foram medidas contra unidade** e **26 não foram**, porque caem em fontes que não têm arquivo de unidade. Entre essas 26 está justamente o número mais forte do texto, o de 38 vezes o peso próprio, que vem de Ostapiv e não tem unidade que o confira — ele está apoiado na leitura da fonte, não no sistema de unidades. Quem auditar deve tratar as duas camadas como elas são, e não como iguais.
+**E há uma diferença de conferência entre as duas camadas, que não deve ser escondida.** As treze fichas têm unidade ancorada página a página: 83 unidades ao todo. Das **124 âncoras de página** do texto:
+
+- **52 casam com unidade na página citada** — é a única forma de conferência que prova que a página existe e diz aquilo;
+- **46 casam apenas com a fonte, em outra página** — a fonte tem unidade, a página citada não. Isso não é conferência da âncora; é indicação de que a obra está no sistema;
+- **26 não têm unidade nenhuma**, porque caem em fontes sem arquivo de unidade.
+
+Entre essas 26 está o número mais forte do texto, o de 38 vezes o peso próprio, que vem de Ostapiv: está apoiado na leitura da fonte, não no sistema de unidades. Quem auditar deve tratar as duas camadas como elas são, e não como iguais. Quando este texto diz "conferido", quer dizer a primeira coluna — 52 de 124.
 
 **Nenhuma das treze fichas seladas tem ensaio de cúpula geodésica com protocolo declarado e curva carga-deslocamento.** Existem simulações, existem ensaios de material, existem ensaios de vento em casca lisa. Não existe o ensaio que um engenheiro pediria antes de assinar: aplicar carga crescente até a ruptura, registrar quanto a estrutura cede a cada etapa e declarar por onde ela quebra.
 
@@ -305,7 +311,7 @@ A tese que o artigo pode usar, e que este corpus sustenta, é mais estreita: **o
 
 ## C. Térmica e energia
 
-**Atraso térmico.** Tempo entre o pico de temperatura externa e o pico interno. Unidade: horas. Neste corpus, calculado por modelo unidirecional: 15,3 h com 0,61 m de laje e 22,3 h com 0,91 m `velasco-vega-2023-thin-shell-concrete-dome` (p. 34).
+**Atraso térmico.** Tempo entre o pico de temperatura externa e o pico interno. Unidade: horas. Neste corpus, calculado por modelo unidirecional: 15,3 h com 0,61 m de solo e 22,3 h com 0,91 m `velasco-vega-2023-thin-shell-concrete-dome` (p. 34).
 
 **Carga de refrigeração.** Energia gasta para retirar calor de um ambiente. Unidade: kWh, ou percentual comparativo. Neste corpus, sobe 29% no domo contra construção convencional `gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes` (p. 21).
 
@@ -349,7 +355,7 @@ A tese que o artigo pode usar, e que este corpus sustenta, é mais estreita: **o
 
 **Deriva.** Deslocamento horizontal relativo entre pavimentos dividido pela altura do pavimento. Adimensional, expressa em "por mil". Limite brasileiro para concreto armado: 7 por mil.
 
-**Curva carga-deslocamento.** Registro de quanto a estrutura cede a cada incremento de carga, até a ruptura. É o que um ensaio com protocolo produz, e é o que o corpus não tem.
+**Curva carga-deslocamento.** Registro de quanto a estrutura cede a cada incremento de carga, até a ruptura. É o que um ensaio com protocolo produz. O corpus tem curva de **estrutura** de bambu, medida por Ostapiv `ostapiv-2018-cupulas-geodesicas-bambu`; não tem curva de **conexão isolada**, que é outra coisa e é a que falta.
 
 **Ruptura frágil.** Ruptura que acontece com pouca deformação antes, avisando pouco. O oposto é a ruptura dúctil.
 
@@ -447,11 +453,14 @@ VELASCO VEGA, Daira Sofia. **Thermal performance of thin-shell concrete dome str
 
 ## Lacunas de referência declaradas
 
-Três entradas com dado incompleto no exemplar custodiado, que precisam de conferência no volume impresso antes de qualquer publicação fora do acervo:
+Uma entrada com dado incompleto no exemplar custodiado, que precisa de conferência no volume impresso antes de qualquer publicação fora do acervo:
 
-1. **FULLER 1954**: número da patente não transcrito na ficha; o exemplar custodiado é a cópia do documento, sem o número de registro.
-2. **MAY 2015**: local e editora ausentes na primeira página do exemplar; a obra é capítulo ou artigo de periódico, e o veículo não consta do PDF.
-3. **VELASCO VEGA 2023**: instituição de defesa não consta da primeira página do exemplar custodiado.
-4. **SEIXAS 2024**: prenome do autor não transcrito na varredura; o identificador Maxwell 68688 e a página 149 estão conferidos.
+1. **SEIXAS 2024**: prenome do autor não transcrito na varredura; o identificador Maxwell 68688 e a página 149 estão conferidos.
 
-Declarar a lacuna é a única forma honesta de listar uma referência que não se pode citar por completo.
+Três lacunas que esta lista tinha e que foram **fechadas na revisão de 04/12/2026**, com o dado lido no próprio PDF custodiado — ficam registradas para que a correção não se perca:
+
+- **FULLER 1954**: o número está na folha de rosto do exemplar — *US 2.682.235*, depositada em 12/12/1951 e concedida em 29/06/1954. Eu tinha escrito que o exemplar não trazia o número; trazia.
+- **MAY 2015**: o cabeçalho do PDF identifica o *5th International Congress on Construction History*. O veículo estava no documento.
+- **VELASCO VEGA 2023**: a página 1 traz *Undergraduate Honors Theses 316*, Brigham Young University, 2023. A instituição estava no documento, e o trabalho não é dissertação de mestrado.
+
+Declarar a lacuna é a única forma honesta de listar uma referência que não se pode citar por completo. Mas lacuna declarada que o documento já respondia é defeito de leitura, não de fonte — e as três acima eram isso.

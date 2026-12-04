@@ -399,7 +399,15 @@ def gerar_resposta(cfg, repo, commit, m, por_metodo, path_manifesto):
         ),
         "sha256_por_metodo": por_metodo,
         "total_fontes": m["total_fontes"],
-        "fontes_sha256": {f["path"]: f["sha256"] for f in m["fontes"]},
+        # F04 do parecer externo R2: as 13 fichas e os 13 PDFs compartilham o mesmo
+        # `path` (o caminho da ficha), e o dict comprehension colapsava 26 objetos em 13
+        # chaves — o hash de uma das metades se perdia silenciosamente. A chave passa a
+        # nomear o TIPO do objeto, para que 26 fontes deem 26 chaves ou nada.
+        "fontes_sha256": {
+            f"{f.get('tipo_do_objeto') or f.get('metodo') or 'obra'}::{f['path']}": f["sha256"]
+            for f in m["fontes"]
+        },
+        "fontes_declaradas": m["total_fontes"],
         "bytes_do_manifesto": len(b),
     }
 

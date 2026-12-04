@@ -3,14 +3,14 @@
   "pasta": "docs/analyses/cupulas-geodesicas",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
   "autoridade": "FABIO (soberano) — pedido verbal em 2026-12-04: preparar pacote para auditoria externa do GPT-Sol",
-  "alvo_branch": "hermes/cupulas-geodesicas-corpus-20261128-r1",
+  "alvo_branch": "hermes/cupulas-auditoria-sol-20261204",
   "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa e das treze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Nenhum numero foi conferido contra o artigo original por quem escreveu o texto alem do que as fichas transcrevem — e exatamente isso que se pede a voce.",
   "pedido_do_soberano": "O Soberano revisou o estado da arte v7 e pediu pacote para auditoria externa do GPT-Sol, que so tem acesso ao GitHub.",
   "objeto": {
     "estado_da_arte_md": "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md",
     "estado_da_arte_html": "docs/analyses/cupulas-geodesicas/estado-da-arte.html",
     "fichas": "docs/analyses/cupulas-geodesicas/fichas/",
-    "unidades": "docs/analyses/cupulas-geodesicas/unidades/ — 71 unidades ancoradas com pagina",
+    "unidades": "docs/analyses/cupulas-geodesicas/unidades/ — 83 unidades ancoradas com pagina",
     "relatorio_de_corpus": "docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md e 09-retrato-do-corpus.md",
     "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
   },
@@ -51,7 +51,7 @@
       "id": "Q5",
       "pergunta": "O que o texto declara NAO MEDIDO e de fato nao medido — e o que declara medido esta medido?",
       "arquivo": "16-estado-da-arte-em-prosa.md, secao de lacunas + unidades/_indice.json",
-      "criterio": "As declaracoes de cobertura sao afirmacoes sobre o proprio trabalho. Compare com o indice de 71 unidades gravado, nao com a prosa. Nesta frente ja houve afirmacao falsa de que 'ninguem ensaiou domo de bambu' quando o acervo do proprio soberano tinha o ensaio de Ostapiv — procure esse tipo de afirmacao negativa nao sustentada."
+      "criterio": "As declaracoes de cobertura sao afirmacoes sobre o proprio trabalho. Compare com o indice de 83 unidades gravado, nao com a prosa. Nesta frente ja houve afirmacao falsa de que 'ninguem ensaiou domo de bambu' quando o acervo do proprio soberano tinha o ensaio de Ostapiv — procure esse tipo de afirmacao negativa nao sustentada."
     },
     {
       "id": "Q6",
@@ -113,7 +113,7 @@
     "2. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
     "3. Leia docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md de ponta a ponta.",
     "4. Para cada marca de ancora, abra a ficha em docs/analyses/cupulas-geodesicas/fichas/ e localize a pagina declarada.",
-    "5. Confira os 71 registros de unidade em docs/analyses/cupulas-geodesicas/unidades/_indice.json contra as fichas.",
+    "5. Confira os 83 registros de unidade em docs/analyses/cupulas-geodesicas/unidades/_indice.json contra as fichas.",
     "6. Rode o gerador do HTML e confira que o sha256 do fonte impresso bate com o do .md: python3 scripts/gerar_html_estado_da_arte_cupulas.py",
     "7. Compare o que o texto declara NAO MEDIDO com o indice de unidades e com a secao de lacunas da Parte III."
   ],
@@ -154,7 +154,7 @@
   },
   "nao_medido_declarado": {
     "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
-    "citacoes": "O placar de unidades esta em unidades/_indice.json — 71 unidades, 67 PASS, 3 REVISAR, 1 FAIL na extracao. Nenhum numero e redigitado aqui.",
+    "citacoes": "O placar de unidades esta em unidades/_indice.json — 83 unidades, 83 PASS, 0 REVISAR, 0 FAIL na extracao. Nenhum numero e redigitado aqui.",
     "o_que_o_registro_mede_e_o_que_nao_mede": "O registro de unidades mede se o bloco citado e literal na pagina declarada e onde ele esta. Ele NAO mede se a fonte sustenta a afirmacao — isso e o objeto desta auditoria.",
     "conexao_semiflexivel": "A secao de agenda apresenta o sistema do autor SEM ensaio de laboratorio. Os cinco ensaios que faltam estao nomeados um por um no proprio texto. Nao ha numero de desempenho prometido.",
     "obras_localizadas_e_nao_adquiridas": "Cinco obras foram localizadas na varredura e nao estao custodiadas: junta boca-de-peixe de Princeton (Archer 2016, acesso restrito a Net ID, so o resumo lido), domo do IIT Delhi, domo de Friedman, conexao radial de compressao do ITB (retratada) e artigo de 2025 sobre abrigos de bambu sob sismo. Ausencia de referencia deve ser lida como ausencia de acesso, nao como ausencia de pesquisa publicada."
