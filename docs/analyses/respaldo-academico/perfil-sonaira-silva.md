@@ -5,6 +5,15 @@ estado_documental: em-revisao-documental
 identificador: http://lattes.cnpq.br/7877159779121386
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 130
+ancoras_verificadas: 0
+motivo_escopo: "pesquisadora do Acre (incêndios/bambu) — credencial do território"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/sonaira-silva/2017-tese-dinamica-incendios-acre.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "629c3d5d33992ad80b6cf2c741fe9cbe7925cf3c79f64dea8025df3dde128e77"
 ---
 
 # Sonaira Souza da Silva

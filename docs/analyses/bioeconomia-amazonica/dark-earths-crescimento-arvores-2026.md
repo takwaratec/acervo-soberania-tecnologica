@@ -33,6 +33,11 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2026-dark-earths-crescimento-arvores-amazonia/original.pdf"
+arquivo_sha256: "04af62a6c3b2dee3f649b1f23d22ece1f617a1151ceb7b445d94da0e5ee6de02"
+arquivo_paginas: 12
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
 ---
 
 > **Síntese:** Estudo experimental de campo (BMC Ecology and Evolution, 2026, 26:15) que testou pela primeira vez, em condições de campo para restauração florestal, o uso de Terra Preta Amazônica (ADE) como bio-inóculo microbiano em pequeno volume (mudas produzidas em 290 cm³ de ADE). Em 180 dias, *Schizolobium amazonicum* cresceu ~20% mais em altura (caule ~15% maior) e *Handroanthus avellanedae* ~55% mais em altura (caule ~88% maior) em relação ao controle. O mecanismo identificado foi a reestruturação do microbioma da rizosfera: a ADE atuou como solo supressivo, depletando gêneros oportunistas e patogênicos (fungo Lasiodiplodia, bactéria Pseudoxanthomonas) e promovendo agentes de biocontrole e promoção de crescimento (Metarhizium, Tomentella, Rhizobium, Enterobacter). Autores confirmados na folha: Anderson Santos de Freitas (CENA-USP, correspondente), Guilherme Lucio Martins, Juan Andrés de Domini, Rogério Eiji Hanada (INPA), Aleksander Westphal Muniz (Embrapa Amazônia Ocidental) e Siu Mui Tsai (CENA-USP).

@@ -1,12 +1,19 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: artigo integral conferido, 18 páginas
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 18 páginas"
 identificador: https://doi.org/10.46421/entac.v20i1.5801
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-otoni-villa-resiliencia-ampliabilidade/original.pdf"
+arquivo_sha256: "4a013c2a30b2d97bb61eaa28271f07d4ca099bab14eef278c201567d9ca27860"
+arquivo_paginas: 18
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Resiliência, ampliabilidade e sistemas construtivos em habitações sociais

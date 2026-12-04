@@ -8,6 +8,16 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 36
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/04-revista-agriculturas-v-4-n-2-jul-2007-or-revista-agriculturas-v-4-n-2-jul-2007-organizacoes.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+arquivo_sha256: "3d3ea023cdbe583d78ebecb384116a7106e3f8713ce16aafeed991f9d8f5b035"
 ---
 
 # Revista Agriculturas, v. 4, n. 2 (jul. 2007) — Organizações locais na promoção do desenvolvimento

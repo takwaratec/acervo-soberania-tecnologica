@@ -5,6 +5,15 @@ estado_documental: em-revisao-documental
 identificador: https://orcid.org/0000-0002-2666-2593
 data_revisao: 2026-07-30
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 17
+ancoras_verificadas: 0
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec"
 ---
 
 # Ludmila de Araújo Correia

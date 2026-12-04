@@ -14,6 +14,8 @@ public_provenance: "Fundação Alexandre de Gusmão (FUNAG), Brasília, 2008. IS
 last_reviewed: 2026-09-11
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "história institucional ou cooperação técnica"
+escopo_do_eixo: fora
 ---
 
 > **Restrição:** Síntese historiográfica 1974-2004 sem menção a bambu; caso CBERS serve como caso-controle e não prova continuidade pós-2004.

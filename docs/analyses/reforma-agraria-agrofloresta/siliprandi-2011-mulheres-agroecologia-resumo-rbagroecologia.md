@@ -8,6 +8,15 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 3
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/07-emma-cademartori-siliprandi-mulheres-e-agroecologia-a-construcao-de-novos-suje.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "ae16cd9bf57d154069e12c3338961d98e12df4f29690fabc30d8659713e1b263"
 ---
 
 # Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia

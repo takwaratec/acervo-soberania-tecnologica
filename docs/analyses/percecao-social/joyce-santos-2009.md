@@ -1,13 +1,20 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: dissertação integral conferida, 111 páginas no PDF
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 111 páginas"
 identificador: ausente-na-fonte
 proveniencia: dados catalográficos e folha de aprovação conferidos no original
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/22009JoyceCostaSantosdiss_1781917216222.pdf"
+arquivo_sha256: "9b99f1747cfd6c07dc739f749aeebe99f4f8a613c797e4ccccf100ee31d09443"
+arquivo_paginas: 111
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Joyce Costa Santos (2009) — percepção social em reassentamento habitacional

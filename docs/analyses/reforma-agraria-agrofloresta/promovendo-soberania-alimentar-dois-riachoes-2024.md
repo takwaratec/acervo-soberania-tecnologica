@@ -31,7 +31,15 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-promovendo-soberania-alimentar-dois-riachoes/original.pdf"
+arquivo_sha256: "827e4bb1e60544c03cf2315362121c84e8c1670c57938f9a4042eadb544c296a"
+arquivo_paginas: 6
+ancoras_verificadas: 2
+paginas_verificadas: "3,4"
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: citações literais localizadas no binário por casamento de 60+ caracteres normalizados"
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Promovendo a soberania alimentar: a experiência agroecológica do Assentamento Dois Riachões, no Litoral Sul da Bahia (Santana e Freitas, 2024)

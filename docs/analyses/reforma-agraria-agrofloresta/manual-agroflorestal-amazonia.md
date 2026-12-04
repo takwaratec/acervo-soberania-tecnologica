@@ -5,7 +5,8 @@ fonte_primaria: livro tecnico
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
-
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
 ---
 
 # Manual Agroflorestal para a Amazônia

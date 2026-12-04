@@ -12,6 +12,11 @@ regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/morin-sete-saberes/ciencia-com-consciencia-local.pdf"
+arquivo_sha256: "d28e97ccd37aea0c970291806e4bf202dbb782e514c0d97a6a4def54a3425c26"
+arquivo_paginas: 344
+motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
+escopo_do_eixo: fora
 ---
 
 # Ciência com consciência — Edgar Morin

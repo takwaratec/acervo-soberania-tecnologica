@@ -1,12 +1,19 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido, 76 páginas
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 76 páginas"
 identificador: https://hdl.handle.net/10183/235722
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/fila-1-7/01-thielke-2021/original.pdf"
+arquivo_sha256: "8f0270e7dcc5493df95e6b18719edc30adf932d22bfaf98a1115194c0e85e709"
+arquivo_paginas: 76
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Avaliação pós-ocupação do Conjunto Habitacional Porto Novo

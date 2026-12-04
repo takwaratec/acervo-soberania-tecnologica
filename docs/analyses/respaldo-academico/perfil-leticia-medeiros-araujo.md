@@ -5,6 +5,15 @@ estado_documental: em-revisao-documental
 identificador: https://orcid.org/0000-0003-2152-3348
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 16
+ancoras_verificadas: 0
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
 ---
 
 # Letícia Medeiros de Araújo

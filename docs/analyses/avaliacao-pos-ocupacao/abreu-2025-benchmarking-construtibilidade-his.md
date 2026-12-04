@@ -25,6 +25,11 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-abreu-benchmarking-construtibilidade-his/original.pdf"
+arquivo_sha256: "50e2cc58f96bd0f29857f78037c9a04dc8aee810d3de074458226c1963ccde6b"
+arquivo_paginas: 23
+motivo_escopo: "método, desempenho ou técnica construtiva"
+escopo_do_eixo: fora
 ---
 
 # Constructability assessment of social housing projects in Brazil: a quantitative benchmarking system

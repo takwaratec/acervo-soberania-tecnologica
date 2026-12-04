@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido (6 páginas)
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 6 páginas"
 titulo: 'Produção agroecológica em assentamentos - soberania e segurança alimentar'
 autores:
   - Nascimento, Marcos Vinicius do
@@ -40,8 +40,15 @@ palavras_chave:
   - monitoramento
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: referencia-bibliografica
+nota_de_regime: "nenhum binário localizado no disco; a ficha citava o PDF dos quintais produtivos 2024, que é outra obra"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-quintais-produtivos-assentamentos-agroecologicos/original.pdf"
+arquivo_sha256: "ec1a359e1a2faa997e828942523fc4bbc5c3151d49b96f464ff07d828a2b513e"
+arquivo_paginas: 6
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Produção agroecológica em assentamentos - soberania e segurança alimentar (Nascimento et al., 2018)

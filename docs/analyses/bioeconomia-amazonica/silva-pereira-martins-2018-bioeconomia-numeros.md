@@ -7,7 +7,14 @@ issn: 1414-9230
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fila-1-7/05-bndes-setorial-47-bioeconomia/original.pdf"
+arquivo_sha256: "6cc96b7c70d8a26c3624fb00f7a51ba2a9e13e33cf552548c15c8b61c20ad398"
+arquivo_paginas: 56
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+offset_paginacao: 276
+escopo_do_eixo: dentro
+paginas_impressas: "277-332 (PDF: 56 páginas)"
 ---
 
 # A bioeconomia brasileira em números

@@ -39,7 +39,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf"
+arquivo_sha256: "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec"
+arquivo_paginas: 17
+motivo_escopo: "tese central de desigualdade/política"
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Aerolevantamento como ferramenta para SbN — Escola no Sol Nascente (Pazos et al., 2025)

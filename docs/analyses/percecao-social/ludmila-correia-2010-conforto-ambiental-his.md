@@ -8,6 +8,15 @@ data_revisao: 2026-07-30
 responsavel_curadoria: Fabio Takwara
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 203
+ancoras_verificadas: 0
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2010-correia-conforto-ambiental-his/original.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "312157d53eb931805c9edc342d3ff17078987ce8e9244ee080ba8450b3163b0f"
 ---
 
 # Ludmila de Araújo Correia (2010) — conforto ambiental e relações subjetivas em HIS

@@ -5,7 +5,15 @@ fonte_primaria: tese de doutorado integral
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
-
+arquivo_paginas: 10
+ancoras_verificadas: 0
+motivo_escopo: "assentamento e cooperação agrícola"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/43-silvio-brienza-junior-rosana-quaresma-ma-sistemas-agroflorestais-na-amazonia-brasileira-ana.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "2cebac53eb3503c40bb5d0cabc2b440c1b340ffbbac0cecbd6f7b55eb412ad47"
 ---
 
 # USP — A pecuária e os SAFs no Projeto RECA

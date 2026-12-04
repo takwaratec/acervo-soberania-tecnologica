@@ -5,13 +5,20 @@ autores: Milton Santos
 ano: 2001
 identificador: ISBN 85-01-05878-5
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido em acervo privado
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/milton-outra-globalizacao/original.pdf"
+arquivo_sha256: "928dbc50aaf6693eb155df1a528c13db353492a927ca09b4a5cf7059bbc2cb83"
+arquivo_paginas: 88
+ancoras_verificadas: 0
+motivo_escopo: "leitura geopolítica da desigualdade (Santos)"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Por uma outra globalização — Milton Santos

@@ -17,13 +17,20 @@ issn: "não declarado na fonte"
 orcid: "não declarado na fonte"
 licenca: "não declarada na fonte"
 nota_direitos: "não declarada na fonte"
-fonte_primaria: "PDF integral conferido"
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 data_revisao: 2026-08-30
 responsavel_curadoria: "Fabio Takwara"
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/crisleme,+16-ribeiro.pdf"
+arquivo_sha256: "a0feb7bbf02ce82eca0fe6d3db75b2a42617df3482e5f0f4fd73cc1cd13840ba"
+arquivo_paginas: 3
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Ficha — *Origens da habitação social no Brasil*

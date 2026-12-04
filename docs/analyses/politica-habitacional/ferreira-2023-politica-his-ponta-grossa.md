@@ -1,12 +1,19 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido, 116 páginas
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 116 páginas"
 identificador: http://tede2.uepg.br/jspui/handle/prefix/3964
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/fila-1-7/06-ferreira-2023-his/original.pdf"
+arquivo_sha256: "1561eb2ca1fbb998e0b57ac44f965c5f3ca106c44d0270a92528f64d5e0ac796"
+arquivo_paginas: 116
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Avaliação da eficácia da política habitacional de interesse social em Ponta Grossa

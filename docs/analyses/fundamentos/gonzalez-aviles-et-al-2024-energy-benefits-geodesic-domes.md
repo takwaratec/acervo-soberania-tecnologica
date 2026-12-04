@@ -11,6 +11,8 @@ data_revisao: 2026-09-11
 proveniencia: artigo de acesso aberto; canonical preservado; síntese baseada na fonte integral
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
+escopo_do_eixo: fora
 ---
 
 # Energy Benefits of Tourist Accommodation Using Geodesic Domes

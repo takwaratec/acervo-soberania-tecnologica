@@ -17,9 +17,17 @@ data_revisao: 2026-08-27
 fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Jane Jacobs.pdf"
+arquivo_sha256: "0d6c242cec5e84f96eba3f00eea87de4ea5fa68ce5178f271030fd6ce770799a"
+arquivo_paginas: 16
+motivo_escopo: "urbanismo e direito à cidade"
+offset_paginacao: 370
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+paginas_impressas: "371-385 (PDF: 16 páginas)"
 ---
 
 # Ficha — Jane Jacobs: *Morte e vida de grandes cidades*

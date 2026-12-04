@@ -6,13 +6,20 @@ ano: 1995
 identificador: ausente-na-fonte
 proveniencia: segunda edição integral conferida em recurso digital de curso da Universidade de São Paulo; arquivo não redistribuído
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido em acervo privado
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/set_03_Poder_Gastos_Publicos/frente_A_pt_elite/01_bibliografia/A0_1_corpus_conceitual_piloto/03_originais/A01-04_Singer_2010_A_segunda_alma_PT.pdf"
+arquivo_sha256: "70bd11c5c018ec73cc65032192ca01f79b2305843323d96f71717c3bb2ba9d5c"
+arquivo_paginas: 23
+ancoras_verificadas: 0
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # O povo brasileiro — Darcy Ribeiro

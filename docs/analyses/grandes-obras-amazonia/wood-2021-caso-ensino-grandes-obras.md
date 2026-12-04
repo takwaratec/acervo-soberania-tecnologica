@@ -28,7 +28,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-wood-morais-caso-ensino-grandes-obras/original.pdf"
+arquivo_sha256: "8dfce555f983c894cb98fc5b3910db55c96b72d72c637c80fe5f751f1319d098"
+arquivo_paginas: 13
+motivo_escopo: "atores sociais em conflito distributivo"
+escopo_do_eixo: dentro
 ---
 
 # Ficha GOA-002: Grandes Obras na Amazônia — caso de ensino sobre engajamento de atores sociais (Wood Jr. & Morais, 2021)

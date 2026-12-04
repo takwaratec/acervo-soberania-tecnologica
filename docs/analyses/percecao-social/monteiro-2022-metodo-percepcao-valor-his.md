@@ -25,6 +25,13 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-monteiro-metodo-percepcao-valor-his/original.pdf"
+arquivo_sha256: "43189ded511861299cbc6a6129ed49088fccec6888d47c035182a076b6d002a4"
+arquivo_paginas: 19
+motivo_escopo: "método, desempenho ou técnica construtiva"
+escopo_do_eixo: fora
+offset_paginacao: 152
+paginas_impressas: "153-171 (PDF: 19 páginas)"
 ---
 
 # Proposta de um método para avaliação da percepção de valor de técnicos e de usuários em Habitação de Interesse Social

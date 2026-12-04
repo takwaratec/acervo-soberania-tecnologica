@@ -12,6 +12,11 @@ data_revisao: 2026-07-15
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-15/mollison-1981-curso-design-permacultura/original.pdf"
+arquivo_sha256: "f8f1efe4d3b479b4ccd85c92d9e9b87f4ad73bdc7edc248db2ec2578267218cf"
+arquivo_paginas: 155
+motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
+escopo_do_eixo: fora
 ---
 
 # Curso de design em permacultura — Bill Mollison

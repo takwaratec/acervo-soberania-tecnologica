@@ -26,7 +26,15 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-cardoso-athis-assessoria-assistencia-tecnica/original.pdf"
+arquivo_sha256: "8191426de7ce506a61c7fb890c3bbb5e087b9ddbd42c3cf916f7c3ad6b44eb74"
+arquivo_paginas: 24
+ancoras_verificadas: 1
+paginas_verificadas: "3"
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: citações literais localizadas no binário por casamento de 60+ caracteres normalizados"
+escopo_do_eixo: dentro
 ---
 
 > **Síntese:** Artigo da RBEUR (v.24, e202210pt, 2022) que propõe um diálogo entre as noções de Assessoria e Assistência Técnica para Habitação de Interesse Social (ATHIS), tendo como ponto comum a atividade de arquitetos e urbanistas. Comenta o histórico de ações da área, a Lei 11.888/2008 e a construção da prática profissional, distinguindo assessoria (vínculo com movimentos e autogestão) de assistência técnica (serviço público), e discutindo a agenda institucional da ATHIS no Brasil.

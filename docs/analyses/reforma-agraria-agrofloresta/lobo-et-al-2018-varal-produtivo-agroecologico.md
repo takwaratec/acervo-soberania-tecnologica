@@ -42,7 +42,15 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2018-lobo-varal-produtivo-agroecologico/original.pdf"
+arquivo_sha256: "bf1cb0c1e9c8c892b62c4c0c6396d3e10e1dac91c4fdaf09c0b19742b8a0ed26"
+arquivo_paginas: 6
+ancoras_verificadas: 1
+paginas_verificadas: "6"
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: citações literais localizadas no binário por casamento de 60+ caracteres normalizados"
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Varal produtivo agroecológico como ferramenta de construção participativa do conhecimento em assentamentos rurais do Sul da Bahia (Lobo et al., 2018)

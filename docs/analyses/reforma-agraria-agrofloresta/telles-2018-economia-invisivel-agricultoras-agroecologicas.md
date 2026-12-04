@@ -8,6 +8,8 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+nota_de_regime: "A ficha dizia dissertacao de mestrado integral sem arquivo em raiz de custódia."
+regime_de_custodia: referencia-bibliografica
 ---
 
 # Telles (2018) — Desvelando a economia invisível das agricultoras agroecológicas

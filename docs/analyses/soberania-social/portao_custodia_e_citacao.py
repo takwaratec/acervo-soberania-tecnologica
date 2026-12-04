@@ -73,8 +73,9 @@ for m in CIT.finditer(corpo):
         n_l += 1
 
 # regime de custódia declarado: frase de conferência sem arquivo é o defeito que a auditoria derruba
+PAGINAS = re.compile(r"\bp{1,2}\.\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?")
 REGIMES_LICITOS = {"pagina-de-original", "linha-de-extrato", "custodia-sem-ocr",
-                   "citacao-por-secao-xml",
+                   "citacao-por-secao-xml", "sintese-sem-ancora", "custodia-parcial",
                    "referencia-bibliografica", "citacao-encadeada-apud",
                    "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial"}
 LINGUAGEM_DE_LEITURA = ("integral conferido", "conferido integralmente", "conferi",
@@ -117,10 +118,87 @@ for f in arquivos_ficha:
     if regime is None:
         problemas_regime.append(f"{f.parent.name}/{f.name}: afirma conferência integral sem regime_de_custodia")
     elif regime in ("referencia-bibliografica", "citacao-encadeada-apud",
-                    "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial"):
+                    "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial",
+                    "sintese-sem-ancora", "custodia-parcial"):
         problemas_regime.append(f"{f.parent.name}/{f.name}: regime {regime} não autoriza afirmar leitura integral")
     elif regime not in REGIMES_LICITOS:
         problemas_regime.append(f"{f.parent.name}/{f.name}: regime desconhecido ({regime})")
+
+# pagina citada acima do total do PDF exige offset de paginacao declarado.
+# Um recorte com paginacao propria e legitimo; citar p.180 num PDF de 6 paginas sem declarar
+# o deslocamento e o mesmo defeito que citar pagina inexistente.
+problemas_faixa = []
+for f in arquivos_ficha:
+    try:
+        txtf = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        continue
+    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+    if not m:
+        continue
+    fmf = m.group(1)
+    cam = re.search(r'^arquivo_caminho:\s*"?([^"\n]+)"?', fmf, re.M)
+    reg_f = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+    if not cam:
+        # regime que afirma custodia com pagina de original tem de apontar o arquivo.
+        if reg_f and reg_f.group(1) in ("pagina-de-original", "linha-de-extrato", "custodia-sem-ocr"):
+            problemas_faixa.append(
+                f"{f.parent.name}/{f.name}: regime {reg_f.group(1)} sem arquivo_caminho declarado")
+        continue
+    arq = Path(cam.group(1).strip())
+    if not arq.exists():
+        problemas_faixa.append(f"{f.parent.name}/{f.name}: arquivo_caminho declarado nao existe")
+        continue
+    pg = re.search(r"^arquivo_paginas:\s*(\d+)", fmf, re.M)
+    if pg:
+        total = int(pg.group(1))
+    else:
+        # sem arquivo_paginas declarado, medir o PDF: deixar passar faria a checagem
+        # depender de a ficha declarar o campo que se quer verificar.
+        try:
+            import pymupdf as _fitz
+            _d = _fitz.open(arq)
+            total = _d.page_count
+            _d.close()
+        except Exception:
+            problemas_faixa.append(f"{f.parent.name}/{f.name}: binario ilegivel para medir paginas")
+            continue
+    # medir so o CORPO: no front matter, "p. 589-610" e a faixa do periodico e
+    # "p. 194" pode ser a pagina da licenca — metadado, nao citacao de conteudo.
+    corpo_f = re.sub(r"^---\n.*?\n---\n", "", txtf, count=1, flags=re.S)
+    citadas_faixa = sorted({int(a) for a, b in PAGINAS.findall(corpo_f)} |
+                           {int(b) for a, b in PAGINAS.findall(corpo_f) if b})
+    # páginas de OUTRAS obras citadas dentro da ficha não pertencem a este binário e
+    # devem estar declaradas, não simplesmente ignoradas.
+    terc = re.search(r'^paginas_de_terceiros:\s*"([^"]*)"', fmf, re.M)
+    if terc:
+        for n_t in re.findall(r"\d+", terc.group(1)):
+            if int(n_t) in citadas_faixa:
+                citadas_faixa.remove(int(n_t))
+    # páginas declaradas como NÃO custodiadas (†) também saem da conta, mas só se o
+    # regime for custodia-parcial — declarar página faltante em regime de página de
+    # original seria dar nome ao atalho.
+    if reg_f and reg_f.group(1) == "custodia-parcial":
+        nc = re.search(r'^paginas_nao_custodiadas:\s*"([^"]*)"', fmf, re.M)
+        if nc:
+            for n_t in re.findall(r"\d+", nc.group(1)):
+                if int(n_t) in citadas_faixa:
+                    citadas_faixa.remove(int(n_t))
+    if citadas_faixa and max(citadas_faixa) > total:
+        off_m = re.search(r"^offset_paginacao:\s*(-?\d+)", fmf, re.M)
+        if not off_m:
+            problemas_faixa.append(
+                f"{f.parent.name}/{f.name}: cita p.{max(citadas_faixa)} num PDF de {total} paginas sem offset_paginacao declarado")
+        else:
+            # o offset tem de fechar a aritmetica: a pagina impressa existe se
+            # offset < impressa <= offset + total. Offset declarado que nao cobre
+            # a maior pagina citada e atalho para produzir PASS.
+            off = int(off_m.group(1))
+            if not (total + off >= max(citadas_faixa) >= off + 1):
+                problemas_faixa.append(
+                    f"{f.parent.name}/{f.name}: offset {off} nao fecha com a maior pagina citada "
+                    "(" + str(max(citadas_faixa)) + " num PDF de " + str(total)
+                    + " paginas; faixa valida com esse offset: " + str(off + 1) + "-" + str(off + total) + ")")
 
 # total de citações no corpo: medir e exigir (derivar, não repetir)
 if fm.get("ancoras_no_texto", "").strip() != str(n_p + n_l):
@@ -177,6 +255,11 @@ for pr in problemas_regime:
     print("  REGIME:", pr)
 if problemas_regime:
     falhas.extend(f"regime: {pr}" for pr in problemas_regime)
+print(f"faixa de paginacao: {len(problemas_faixa)} ficha(s) citando alem do PDF sem offset declarado")
+for pf in problemas_faixa:
+    print("  FAIXA:", pf)
+if problemas_faixa:
+    falhas.extend(f"faixa: {pf}" for pf in problemas_faixa)
 if falhas:
     print(f"\nFALHAS ({len(falhas)}):")
     for f in falhas:

@@ -28,6 +28,9 @@ arquivo_sha256: "3ecafea343ab07ff"
 arquivo_paginas: 262
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+ancoras_verificadas: 3
+paginas_verificadas: "60,83,236"
+nota_de_ancora: "2026-12-04: citações literais localizadas no binário por casamento de 60+ caracteres normalizados"
 ---
 
 # Du contrat social — Jean-Jacques Rousseau (1762)

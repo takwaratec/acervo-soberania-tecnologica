@@ -8,6 +8,12 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_regime: "o único PDF existente é o resumo de 3 páginas (Siliprandi 2011); a tese de 2009 não está no disco"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+regime_de_custodia: referencia-bibliografica
+escopo_do_eixo: dentro
 ---
 
 # Siliprandi (2009) — Mulheres e agroecologia: a construção de novos sujeitos políticos na agricultura familiar

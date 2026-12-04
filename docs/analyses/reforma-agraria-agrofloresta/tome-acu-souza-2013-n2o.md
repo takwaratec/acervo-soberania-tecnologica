@@ -8,6 +8,8 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
 ---
 
 # Souza (2013) — Fluxo de óxido nitroso (N2O) do solo em sistema agroflorestal em Tomé Açu

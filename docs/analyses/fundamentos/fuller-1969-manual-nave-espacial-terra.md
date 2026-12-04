@@ -12,6 +12,11 @@ data_revisao: 2026-07-15
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-15/fuller-1969-manual-nave-espacial-terra/original.pdf"
+arquivo_sha256: "8cf351733d7aef0d52b8ac2905aa6d6e523dae6739d08f83a7778fe595944177"
+arquivo_paginas: 44
+motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
+escopo_do_eixo: fora
 ---
 
 # Manual de operação da Nave Espacial Terra — Buckminster Fuller

@@ -32,6 +32,9 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: custodia-sem-ocr
 nota_de_regime: "O binário existe. O que falta é OCR, não a obra."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/1997-pessoa-revanche-camponesa/original.pdf"
+arquivo_sha256: "b20a890660af4b3833c8c3170228df13fe419c144a1cd3c5179000c6b8015ef1"
+arquivo_paginas: 380
 ---
 
 # Ficha: A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997)

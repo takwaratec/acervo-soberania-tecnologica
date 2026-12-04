@@ -29,7 +29,12 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-sociobioeconomia-tecnologia-social-amazonia/original.pdf"
+arquivo_sha256: "830e4924a63ddb6a5b2bad828021c2954f71d8d675173e03112dad6308b6c4ea"
+arquivo_paginas: 16
+motivo_escopo: "tese central de desigualdade/política"
+escopo_do_eixo: dentro
 ---
 
 > **Síntese:** Artigo teórico-empírico (RAC, v. 28, n. 6, e240223, 2024) que propõe um framework analítico integrando a sociobioeconomia (concepção contra-hegemônica de bioeconomia defendida por movimentos sociais amazônicos) à abordagem de tecnologia social, ancorada no conceito de sistema tecnológico social (Thomas, Dagnino, Juárez). O framework articula três dimensões da sociobioeconomia — social, bioterritorial e econômica (12 propriedades) — a um eixo transversal tecnológico. Foi aplicado à cadeia da borracha natural no Pará (caso Poloprobio, com três tecnologias sociais integradas: Encauchados de Vegetais da Amazônia, Cernambi Virgem Ecológico e metodologia de reaplicação), evidenciando viabilidade analítica inicial. Autores confirmados na folha: Diana Cruz Rodrigues (autora correspondente), Artur da Silva Ribeiro e João Paulo dos Santos da Silva (Universidade da Amazônia) e Cláudia Souza Passador (USP/FEA-RP).

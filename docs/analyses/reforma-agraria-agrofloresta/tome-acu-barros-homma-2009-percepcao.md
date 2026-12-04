@@ -8,6 +8,15 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 5
+ancoras_verificadas: 0
+motivo_escopo: "percepção social no campo"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/23-andrea-vieira-lourenco-de-barros-alfredo-percepcao-dos-agricultores-nipo-brasileiros-do-mun.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "1d55ab89f9347cec0f434a33687886cfd6bc18f684d31b7dd179fb72fe9a91e6"
 ---
 
 # Barros & Homma (2009) — Percepção dos agricultores nipo-brasileiros de Tomé-Açu sobre SAFs

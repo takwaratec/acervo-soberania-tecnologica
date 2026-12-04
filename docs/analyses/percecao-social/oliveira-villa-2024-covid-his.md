@@ -1,12 +1,19 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: artigo integral conferido, 26 páginas
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 26 páginas"
 identificador: https://doi.org/10.20396/parc.v15i00.8674782
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-oliveira-villa-covid-his/original.pdf"
+arquivo_sha256: "b2cea4fcfb6a78dc369c35d37f66f7990ecb1f6e9079c1f8cee1d55af0e8f040"
+arquivo_paginas: 26
+ancoras_verificadas: 0
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
 ---
 
 # Impactos da COVID-19 na qualidade da habitação social brasileira

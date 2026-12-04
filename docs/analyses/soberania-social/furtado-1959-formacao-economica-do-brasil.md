@@ -26,6 +26,9 @@ fila_reprocessamento_r4: "sim"
 arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
 arquivo_sha256: "9b616675c8a013a5"
 arquivo_paginas: 267
+ancoras_verificadas: 284
+paginas_verificadas: "16,17,23,24,30,31,33,34,35,36,38,39,40,41,42,43,44,45,48,49,50,51,52,53,54 (+111)"
+nota_de_ancora: "2026-12-04: citações literais localizadas no binário por casamento de 60+ caracteres normalizados"
 ---
 
 # Formação Econômica do Brasil — Celso Furtado (1959)

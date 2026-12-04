@@ -6,13 +6,21 @@ ano: 1976
 identificador: ausente-na-fonte
 proveniencia: segunda edição integral conferida em cópia digital de consulta; arquivo não redistribuído
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido em acervo privado
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
-regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+regime_de_custodia: sintese-sem-ancora
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/florestan-revolucao-burguesa/original.pdf"
+arquivo_sha256: "f24e82476bdbbf89d89e2563a93f8903e7248d64ea46d9b44ab7f7941dace73c"
+arquivo_paginas: 430
+ancoras_verificadas: 0
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
 ---
 
 # A Revolução Burguesa no Brasil — Florestan Fernandes

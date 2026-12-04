@@ -17,9 +17,16 @@ data_revisao: 2026-08-27
 fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Jane Jacobs2.pdf"
+arquivo_sha256: "0d6c242cec5e84f96eba3f00eea87de4ea5fa68ce5178f271030fd6ce770799a"
+arquivo_paginas: 14
+motivo_escopo: "urbanismo e direito à cidade"
+offset_paginacao: 250
+escopo_do_eixo: dentro
+paginas_impressas: "251-264 (PDF: 14 páginas)"
 ---
 
 # Ficha — O meio construído e as cidades na obra de Jane Jacobs

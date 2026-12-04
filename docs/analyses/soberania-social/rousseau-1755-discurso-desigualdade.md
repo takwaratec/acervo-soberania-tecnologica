@@ -26,8 +26,10 @@ fila_reprocessamento_r4: "sim"
 arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/gaveta-graeber-wengrow/originais/PR-PDF-49.pdf"
 arquivo_sha256: "018aadc2fc87346a"
 arquivo_paginas: 14
-regime_de_custodia: pagina-de-original
+regime_de_custodia: sintese-sem-ancora
 nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+ancoras_verificadas: 0
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
 ---
 
 # Discurso sobre a origem da desigualdade — Rousseau (1755)

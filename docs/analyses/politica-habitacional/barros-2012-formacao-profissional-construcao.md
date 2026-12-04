@@ -17,9 +17,14 @@ fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-08-30
 responsavel_curadoria: "Fabio Takwara"
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/mestrado_franciscob_original.pdf"
+arquivo_sha256: "8e27f6ef3f6387ad636fd2a0df7ff5fe8ade588f52c02aa1f09de5ce665ccd78"
+arquivo_paginas: 750
+motivo_escopo: "trabalho e qualificação na construção"
+escopo_do_eixo: dentro
 ---
 
 # Ficha — Formação profissional na construção civil

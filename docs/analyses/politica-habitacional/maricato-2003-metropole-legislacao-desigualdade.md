@@ -16,9 +16,16 @@ data_revisao: 2026-08-27
 fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Erminia Maricato2.pdf"
+arquivo_sha256: "f0a392b25334b66daf927f91e46ed161f98e079dea5d314f4102712f9e7d2b7e"
+arquivo_paginas: 17
+motivo_escopo: "tese central de desigualdade/política"
+offset_paginacao: 150
+escopo_do_eixo: dentro
+paginas_impressas: "151-167 (PDF: 17 páginas)"
 ---
 # Ficha Cavichiolli — Metrópole, legislação e desigualdade
 

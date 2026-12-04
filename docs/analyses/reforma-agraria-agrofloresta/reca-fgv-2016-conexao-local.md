@@ -8,6 +8,15 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 21
+ancoras_verificadas: 0
+motivo_escopo: "assentamento e cooperação agrícola"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/28-francisco-raniere-moreira-da-silva-naila-relatorio-final-projeto-conexao-local-projeto-reca.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "768cb8c150cc84d3e5855d435790732c48274fc30676f24aada9ae2dd8674b54"
 ---
 
 # FGV (2016) — Projeto Conexão Local: Projeto RECA

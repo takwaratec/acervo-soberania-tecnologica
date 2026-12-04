@@ -31,6 +31,13 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-maia-biochar-eucalipto/original.pdf"
+arquivo_sha256: "2551cad3d99a4a4576241d39f8aeab93d87bd5056d967eccbacb383bc23d02e5"
+arquivo_paginas: 22
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
+offset_paginacao: 588
+paginas_impressas: "589-610 (PDF: 22 páginas)"
 ---
 
 > **Síntese:** Capítulo 13 (p. 589-610) do livro "O eucalipto e a Embrapa: quatro décadas de pesquisa e desenvolvimento" (Embrapa Florestas, 2021), de autoria de Claudia Maria Branco de Freitas Maia, Marcela Guiotoku, Ricardo Trippia dos Guimarães Peixoto e Lucília Maria Parron Vargas. O capítulo define biochar (matriz heterogênea rica em carbono aromático, produzida por pirólise de biomassa obtida por critérios sustentáveis, para uso agropecuário ou florestal), situa sua origem conceitual nas Terras Pretas de Índio amazônicas (carbono pirogênico + fertilidade de longa duração) e revisa a pesquisa brasileira com eucalipto: composição química da madeira, efeito da temperatura de pirólise na qualidade do carvão, uso em substratos de mudas e em plantios (caso Embrapa/empresa reflorestadora no Paraná), além das lacunas de padronização analítica e regulamentação no Brasil.

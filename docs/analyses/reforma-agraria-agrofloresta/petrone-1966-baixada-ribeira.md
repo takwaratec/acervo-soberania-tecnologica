@@ -8,6 +8,15 @@ identificador: ausente-na-fonte
 
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 432
+ancoras_verificadas: 0
+motivo_escopo: "geografia humana da pobreza rural"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/51-pasquale-petrone-a-baixada-do-ribeira-estudo-de-geografia-humana.pdf"
+regime_de_custodia: sintese-sem-ancora
+escopo_do_eixo: dentro
+arquivo_sha256: "30d2269a690b8682869afe54bc13a28a3b75a09b29796426b14da86fc205d6d5"
 ---
 
 # Petrone (1966) — A Baixada do Ribeira: estudo de geografia humana

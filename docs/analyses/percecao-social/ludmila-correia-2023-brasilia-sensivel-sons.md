@@ -8,6 +8,8 @@ data_revisao: 2026-07-30
 responsavel_curadoria: Fabio Takwara
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "método, desempenho ou técnica construtiva"
+escopo_do_eixo: fora
 ---
 
 # Ludmila de Araujo Correia (2023) — Brasília sensível aos sons

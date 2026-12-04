@@ -47,7 +47,15 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/38-paulo-rogerio-lopes-et-al-19-autores-enriquecimento-de-500-quintais-produtivos-com-espe.pdf"
+arquivo_sha256: "ec1a359e1a2faa997e828942523fc4bbc5c3151d49b96f464ff07d828a2b513e"
+arquivo_paginas: 12
+motivo_escopo: "tese central de desigualdade/política"
+offset_paginacao: 180
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+paginas_impressas: "181-192 (PDF: 12 páginas)"
 ---
 
 # Ficha: Enriquecimento de 500 quintais produtivos com espécies nativas (Lopes et al., 2018)

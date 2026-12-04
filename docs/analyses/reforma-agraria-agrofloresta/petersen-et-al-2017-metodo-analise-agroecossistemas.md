@@ -31,8 +31,16 @@ palavras_chave:
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
 correcao_de_pagina: "2026-12-04: a ficha referenciava p.163 e p.294 do PDF, que tem 250 páginas. O conteúdo está em p.100 (entrevista etapa 1, impressa 97) e p.133 (análise após a primeira etapa, impressa 130); conferido no binário."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/12-paulo-petersen-luciano-marcal-da-silveir-metodo-de-analise-economico-ecologica-de-agroecoss.pdf"
+arquivo_sha256: "ec1a359e1a2faa997e828942523fc4bbc5c3151d49b96f464ff07d828a2b513e"
+arquivo_paginas: 250
+motivo_escopo: "agroecossistemas camponeses"
+offset_paginacao: 4
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+paginas_impressas: "5-294 (PDF: 250 páginas)"
 ---
 
 # Ficha: Método de Análise Econômico-Ecológica de Agroecossistemas (Petersen et al., 2017)

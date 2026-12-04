@@ -7,6 +7,11 @@ data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/sonaira-silva/2017-tese-dinamica-incendios-acre.pdf"
+arquivo_sha256: "629c3d5d33992ad80b6cf2c741fe9cbe7925cf3c79f64dea8025df3dde128e77"
+arquivo_paginas: 130
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
 ---
 
 # Dinâmica dos incêndios florestais no Estado do Acre — Silva (2017)

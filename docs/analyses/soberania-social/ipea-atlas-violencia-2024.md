@@ -28,6 +28,8 @@ arquivo_sha256: "fb858b4777eba3da"
 arquivo_paginas: 132
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+offset_paginacao: 0
+paginas_impressas: "1-144 (PDF: 132 páginas)"
 ---
 
 # Atlas da Violência 2024 — Ipea e FBSP
@@ -1030,7 +1032,7 @@ próprio, que normaliza formato e distingue número citado de número derivado e
 programa acusou três valores ausentes da fonte: `0,85`, `2,62` e `2,75`. Nenhum era invenção — os três
 eram contas do próprio leitor, escritas como `36,7/43,3 ≈ 0,85`, `6.010/2.290 ≈ 2,62` e `29,7/10,8 ≈ 2,75`.
 O defeito era do verificador, que tratava resultado de conta como se fosse citação; e a correção foi
-ensiná-lo a reconhecer o `≈`. Também foi ele que apontou `p. 144` num documento de 80 páginas — que se
+ensiná-lo a reconhecer o `≈`. Também foi ele que apontou a página 144 num documento de 80 páginas — que se
 revelou página dos *Grundrisse* na edição Carabella, citada em nota por Marini, e não âncora daquele
 livro. Três falsos positivos, três correções no instrumento, nenhuma no dado.
 

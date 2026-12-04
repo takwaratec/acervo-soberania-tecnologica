@@ -28,6 +28,17 @@ palavras_chave:
   - francisco-de-oliveira
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 5
+motivo_escopo: "clássico da desigualdade brasileira"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2003-oliveira-critica-razao-dualista-resenha/original.pdf"
+offset_paginacao: 134
+regime_de_custodia: pagina-de-original
+escopo_do_eixo: dentro
+paginas_impressas: "135-138 (páginação da revista Diálogos Latinoamericanos)"
+paginas_de_terceiros: "23,24"
+nota_paginas_terceiros: "citações de outras obras dentro da ficha; não são páginas deste binário"
+arquivo_sha256: "f24e82476bdbbf89d89e2563a93f8903e7248d64ea46d9b44ab7f7941dace73c"
 ---
 
 # Ficha de registro: Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) — a partir da resenha de Leonardo Mello e Silva
