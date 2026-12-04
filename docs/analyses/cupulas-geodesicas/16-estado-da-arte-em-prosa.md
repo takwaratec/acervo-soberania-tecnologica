@@ -235,7 +235,7 @@ Isso não é absolvição nem condenação do sistema semiflexível, e as duas l
 
 O quarto: a **variação do diâmetro do colmo ao longo de um ciclo anual**, em peça tratada e não tratada. É o mesmo ensaio que a literatura de conexões pede e ninguém fez `lao-2021-conexoes-estruturas-bambu` (p. 3), e ele decide se a semiflexibilidade é necessária por um motivo que se confirma ou por um motivo que a impermeabilização resolve.
 
-O quinto é o **desempenho do PU na interface**, separando o que ele faz como adesivo do que ele faz como selante. O corpus tem medição de absorção de água com poliuretano de mamona em partículas de bambu, com queda de **68,3% para 33,7% e depois 22,9%** conforme a resina sobe `marinho-2013-pu-mamona-particulas-bambu` (Tabela 1, p. 202), e tem aderência de talisca tratada com bórax em **1,72 ± 0,35 MPa** em talisca normal (1,25 a 2,10 MPa) `sasahara-2025-aderencia-bambu-concreto` (PDF pp. 53-54). Não tem, para a conexão, a medição de aderência na interface.
+O quinto é o **desempenho do PU na interface**, separando o que ele faz como adesivo do que ele faz como selante. O corpus tem medição de absorção de água com poliuretano de mamona em partículas de bambu, com queda de **68,3% para 33,7% e depois 22,9%** conforme a resina sobe `marinho-2013-pu-mamona-particulas-bambu` (Tabela 1, p. 202), e tem aderência de talisca tratada com bórax em **1,72 ± 0,35 MPa** em talisca normal (1,25 a 2,10 MPa) `sasahara-2025-aderencia-bambu-concreto` (Tabela 10, PDF p. 53; discussão p. 54). Não tem, para a conexão, a medição de aderência na interface.
 
 O sexto, o corpus já sabe desenhar inteiro porque alguém o fez antes: **o ensaio de carga da estrutura em escala real com a conexão nova**. Ostapiv fez em modelo de 3 e 4 mm de diâmetro `ostapiv-2018-cupulas-geodesicas-bambu` (p. 108-116); a RWTH montou 13 metros sem ensaiar a estrutura `rottke-2004-bamboo-dome-rwth` (p. 2). Ninguém uniu as duas coisas: escala real e curva de carga até a ruptura.
 
@@ -458,6 +458,8 @@ PARK, Min Jae; YOON, Sung Won; KIM, Yong Chul; CHEON, Dong Jin. Wind pressure ch
 ROTTKE, Evelin; TÖNGES, Christoph. **Bamboo dome**: projeto e montagem de domo de bambu de 13 m. Aachen: Institute for Structural Design, RWTH Aachen University, 2004. 6 p. [PASS · custodiada]
 
 RUSINQUE GUATIBONZA, Camilo Andrés. **Determinação experimental da tenacidade do bambu do modo I (KIC) e modo II (KIIC)**. 2009. Dissertação (Mestrado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2009. [ficha em bambu-estrutural · em revisão documental]
+
+SASAHARA, Antonio Toshiharu. **Estudo da aderência do bambu ao concreto**. 2025. 62 f. Trabalho de Conclusão de Curso (Bacharelado em Engenharia Civil) — Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Campus Manaus Centro, Manaus, 2025. Orientadora: Profa. Ma. Luz Marina Andrade Maruoka. [PASS · custodiada, sha256 23cff388…]
 
 SEIXAS, [prenome a conferir]. **Estruturas espaciais de bambu com juntas flexíveis**: ensaio de protótipo e análise de falha. 2024. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2024. Maxwell 68688, p. 149. Registra falha local por esmagamento em flexão a 6,5 kN, sem ruptura das amarras. [PASS · lida no original]
 

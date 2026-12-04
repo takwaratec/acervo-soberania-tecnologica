@@ -24,7 +24,7 @@ Recuperáveis pela ficha, que traz DOI e página conferida. Nenhuma delas está 
 |---|---|---|
 | `iso-22156-2022-capacidade-ligacoes` | HARRIES, K. A.; ROGERS, C.; BRANCACCIO, M. Bamboo joint capacity determined by ISO 22156 'complete joint testing' provisions. **Advances in Bamboo Science**, v. 1, art. 100003, 2022. | DOI `10.1016/j.bamboo.2022.100003` · ficha `docs/analyses/bambu-estrutural/iso-22156-2022-capacidade-ligacoes.md` |
 | `lao-2021-conexoes-estruturas-bambu` | LAO, H. Connections for bamboo structures. **IOP Conf. Series: Earth and Environmental Science**, v. 783, art. 012028, 2021. | DOI `10.1088/1755-1315/783/1/012028` · ficha `docs/analyses/bambu-estrutural/lao-2021-conexoes-estruturas-bambu.md` |
-| `sasahara-2025-aderencia-bambu-concreto` | Estudo da aderência do bambu ao concreto: tratamento por bórax em água quente e fria e a tensão de aderência medida. Trabalho de conclusão, IFAM, Campus Manaus Centro, 2025. **Autoria não transcrita na ficha** — pendência declarada. | ficha `docs/analyses/bambu-estrutural/sasahara-2025-aderencia-bambu-concreto.md` · PDF custodiado, sha256 `23cff388…` · 1,72 ± 0,35 MPa (talisca normal) na Tabela 10, PDF p. 53 · `ri.ifam.edu.br`, bitstream `4173c766` |
+| `sasahara-2025-aderencia-bambu-concreto` | SASAHARA, Antonio Toshiharu. Estudo da aderência do bambu ao concreto. 2025. 62 f. TCC (Bacharelado em Engenharia Civil) — IFAM, Campus Manaus Centro, Manaus, 2025. Orientadora: Profa. Ma. Luz Marina Andrade Maruoka. | ficha `docs/analyses/bambu-estrutural/sasahara-2025-aderencia-bambu-concreto.md` · PDF custodiado, sha256 `23cff388…`, 64 pp. · **1,72 ± 0,35 MPa** (talisca normal, faixa 1,25-2,10) na **Tabela 10, PDF p. 53**, discussão p. 54 · `ri.ifam.edu.br`, bitstream `4173c766` |
 | `rusinque-2009-tenacidade-modo-i-ii` | RUSINQUE GUATIBONZA, C. A. **Determinação experimental da tenacidade do bambu do modo I (KIC) e modo II (KIIC)**. 2009. Dissertação (Mestrado) — PUC-Rio. | ficha `docs/analyses/bambu-estrutural/rusinque-2009-tenacidade-modo-i-ii.md` · sem DOI registrado |
 
 ## Grupo 2 — obras externas com referência completa na ABNT (6)
@@ -51,7 +51,15 @@ Não são literatura: são registros internos do programa experimental. Não tê
 | `roteiro-ensaios-fogo-e-junta` | roteiro de ensaios de fogo e de junta (seções 2.1 a 2.3) |
 | `roteiro-ensaios-pu-vegetal` | roteiro de ensaios de poliuretano vegetal |
 
-Estes quatro são a **hipótese autoral**, não evidência de terceiro. O texto os cita como tal, e o parecer de 04/12/2026 aprovou essa separação em três camadas.
+Estes quatro são a **hipótese autoral**, não evidência de terceiro. O texto os cita como tal, e o parecer de 04/12/2026 aprovou essa separação em três camadas. Por não serem obra de terceiro, não entram na ABNT — e a citação no corpo diz isso na própria chamada, com "descrição do autor" e "seção 2.1" em vez de página de obra alheia.
+
+## Citação órfã — o erro que este arquivo registra
+
+Houve, nesta rodada, uma citação **sem autor e sem entrada bibliográfica**, aberta no texto como `` `SASAHARA` `` — só um sobrenome em maiúsculas, entre crases, apontando para lugar nenhum. Tornou-se pior quando, ao corrigi-la, escrevi "SASAHARA, [autor]" **inventando a ausência de um dado que estava a uma página de distância**.
+
+O autor existe e está na capa do PDF já custodiado: **Antonio Toshiharu Sasahara**, TCC de Engenharia Civil do IFAM, 2025, 62 páginas, orientadora Profa. Ma. Luz Marina Andrade Maruoka. Não faltava fonte; faltava abrir o arquivo.
+
+A regra que fica: **identificador entre crases só vale se resolver para uma entrada da bibliografia, para uma ficha do acervo ou para um documento do próprio autor declarado como tal.** Sobrenome solto não é citação. E "[autor]" nunca substitui uma consulta de trinta segundos.
 
 ## Grupo 4 — obras externas recuperadas por busca local e externa (3)
 
