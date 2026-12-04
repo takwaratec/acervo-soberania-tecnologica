@@ -1,0 +1,5 @@
+(A) **AINDA_AFIRMA_MAIS** — a contagem nova no campo `fonte_primaria` está sustentada, mas `defeitos_de_extracao` ainda afirma que “a divergência é marcada com [sic] no ponto”, sem ressalvar as 12 variantes tipográficas listadas. [Ficha, linha 23](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:23)
+
+(B) **CLASSIFICACAO_CORRETA** — os 12 casos sem `[sic]` aparecem na saída, com classificação e linhas. [Saída da conferência](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/SAIDA_NUMEROS.txt:1)
+
+(C) **PARTIAL** — o registro discrimina as duas classes, mas a afirmação antiga ainda contradiz essa discriminação. `python3 conferir_pacote.py` retornou `rc=0`. A execução de `conferir_numeros.py` sem argumentos não encontrou a ficha; portanto, não conto isso como nova medição dos 783 números.

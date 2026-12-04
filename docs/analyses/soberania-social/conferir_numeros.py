@@ -153,6 +153,9 @@ def expandir(trecho: str) -> list[int]:
 
 def achar_ficha() -> Path | None:
     for cand in (
+        Path.cwd() / "material" / "PUBLICADO_furtado-1959-formacao-economica-do-brasil.md",
+        Path.cwd() / "PUBLICADO_furtado-1959-formacao-economica-do-brasil.md",
+        Path.cwd() / "furtado-1959-formacao-economica-do-brasil.md",
         AQUI / "furtado-1959-formacao-economica-do-brasil.md",
         AQUI / "material" / "PUBLICADO_furtado-1959-formacao-economica-do-brasil.md",
         AQUI.parent / "soberania-social" / "furtado-1959-formacao-economica-do-brasil.md",
@@ -164,6 +167,8 @@ def achar_ficha() -> Path | None:
 
 def achar_extrato() -> Path | None:
     for cand in (
+        Path.cwd() / "material" / "FURTADO-1959.json",
+        Path.cwd() / "FURTADO-1959.json",
         AQUI / "FURTADO-1959.json",
         AQUI / "material" / "FURTADO-1959.json",
         Path.home() / "Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/FURTADO-1959.json",
