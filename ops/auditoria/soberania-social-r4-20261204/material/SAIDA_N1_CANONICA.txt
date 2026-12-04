@@ -1,9 +1,9 @@
-linhas de extrato medidas: 2 ficha(s) · 1710 citacoes de linha · 764 trechos literais conferidos contra o extrato
-  DISPENSA: furtado-1959-formacao-economica-do-brasil.md: 45 citacao(oes) fora da custodia por declaracao, de 1351 citacoes no total — o veredito deste portao nao pode ser PASS
-  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 588 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+linhas de extrato medidas: 2 ficha(s) · 1711 citacoes de linha · 767 trechos literais conferidos contra o extrato
+  DISPENSA: furtado-1959-formacao-economica-do-brasil.md: 30 citacao(oes) fora da custodia por declaracao, de 1352 citacoes no total — o veredito deste portao nao pode ser PASS
+  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 218 de 591 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
   LINHA-AVISO: soberania-social/rousseau-1755-discurso-desigualdade.md: 68 de 176 trechos literais nao localizados na linha citada (ex.: "Je conçois dans l'espèce humaine deux sortes d'inégalités : ...") — conferir a mao
 obras citadas: 12 · p.: 20 · l.: 9
 fichas do eixo medidas: 205 · sem regime declarado apesar de afirmar leitura: 0
 faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
 
-PARTIAL — dispensa declarada em 1 ficha(s) (45 citacoes) — sem manifesto independente, o maximo e PARTIAL. O que o portao provou: pagina de original conferida e linha existente no extrato. O que ele NAO prova: as linhas dispensadas por declaracao.
+PARTIAL — dispensa declarada em 1 ficha(s) (30 citacoes) — sem manifesto independente, o maximo e PARTIAL. O que o portao provou: pagina de original conferida e linha existente no extrato. O que ele NAO prova: as linhas dispensadas por declaracao.

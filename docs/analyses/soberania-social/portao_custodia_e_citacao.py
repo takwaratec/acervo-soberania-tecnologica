@@ -469,7 +469,7 @@ if "--registro" in sys.argv:
         "citadas_por_regime": {k: sorted(v) for k, v in por_regime.items()},
         },
         "veredito": ("FALHA" if falhas else ("PARTIAL" if dispensa else "PASS")),
-        "dispensa": [{"ficha": nome_f, "linhas_dispensadas": n_disp, "citacoes_no_total": total_f}
+        "dispensa": [{"ficha": nome_f, "citacoes_dispensadas": n_disp, "citacoes_no_total": total_f}
                      for nome_f, n_disp, total_f in dispensa],
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"registro: {destino.name}")

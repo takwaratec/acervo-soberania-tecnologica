@@ -178,10 +178,16 @@ faixas dentro delas. O número certo está publicado na ficha, no corpo (`†`) 
 
 ## O que continua aberto, e por que eu não fecho sozinho
 
-**45 citações de 13 parágrafos continuam sem âncora verificável no extrato.** Reancorar exige localizar cada
-afirmação no texto — e fazer isso por inferência é reintroduzir exatamente o defeito que a auditoria pegou.
-Ficam declaradas, com `†` no corpo, regime `custodia-parcial` e veredito `PARTIAL`. Fechar exige uma rodada
-dedicada a esses 13 parágrafos, com o texto aberto lado a lado.
+**Reancoramento feito onde havia prova, declarado onde não há.** Dos 13 parágrafos com citação fora do
+extrato, **8 foram reancorados**: o trecho literal entre aspas citado pela ficha foi localizado no extrato e a
+citação passou a apontar para a linha onde ele está (8240–8241, 8637–8717, 8760–8785, 8852–8864, 8870, 8887,
+8916–8917, 9080–9081) — conferido um a um. **Restam 30 citações em 5 parágrafos** — os blocos estatísticos
+finais: 198 números de linha, entre 9645 e 10520, em 21 intervalos declarados em `linhas_nao_custodiadas`.
+Não foram apagadas nem reancoradas por estimativa. Regime `custodia-parcial`, `†` no corpo, veredito `PARTIAL`.
+
+O que falta é editorial, não de instrumento: os 5 blocos estatísticos exigem ler os capítulos finais número a
+número — e os números existem no extrato (as séries de 8938–8955 e 8828–8835 foram localizadas ao passar;
+o que falta é o mapeamento de cada cláusula).
 
 **A ficha do Rousseau 1762 e do IPEA** seguem com canonicidade apoiada em medição minha, não reproduzida —
 declarado no `ACATAMENTO`, sem extrato no pacote.
