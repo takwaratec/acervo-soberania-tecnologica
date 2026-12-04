@@ -35,6 +35,8 @@ palavras_chave:
   - mulheres
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha: Raízes da Resistência — construindo territórios feministas e agroecológicos no Brasil (Hillenkamp et al., orgs., 2025)

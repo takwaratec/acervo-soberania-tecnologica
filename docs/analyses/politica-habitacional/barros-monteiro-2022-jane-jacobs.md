@@ -1,7 +1,7 @@
 ---
 tipo_documental: resenha-academica
 natureza_fonte: resenha acadêmica de obra
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 titulo: "Jane Jacobs: Morte e vida de grandes cidades"
 autor: "Thayanna Paula Neves Barros; Érica Corrêa Monteiro"
 instituicao: "Universidade Federal do Pará — Núcleo de Altos Estudos Amazônicos (NAEA), PPGDSTU"
@@ -16,6 +16,10 @@ licenca: "não declarada na fonte"
 data_revisao: 2026-08-27
 fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Ficha — Jane Jacobs: *Morte e vida de grandes cidades*

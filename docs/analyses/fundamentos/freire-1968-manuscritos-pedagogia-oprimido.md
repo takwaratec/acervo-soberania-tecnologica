@@ -5,12 +5,16 @@ autores: Paulo Freire
 ano: 1968
 identificador: ausente-na-fonte
 identificador_tecnico: FPF_OPF_09_084
-estado_documental: curado
-fonte_primaria: manuscrito digital integral conferido
+estado_documental: em-revisao-documental
+fonte_primaria: "referência bibliográfica; manuscrito não consultado — nenhum binário localizado"
 proveniencia: item arquivístico integral preservado pelo Instituto Paulo Freire
 licenca: CC BY-SA 4.0
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: referencia-bibliografica
+nota_de_regime: "A ficha afirmava manuscrito digital integral conferido sem arquivo em raiz de custódia."
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Manuscritos da Pedagogia do Oprimido — Paulo Freire

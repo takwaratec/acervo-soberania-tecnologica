@@ -30,6 +30,8 @@ palavras_chave:
   - inseguranca-alimentar
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha: Promovendo a soberania alimentar: a experiência agroecológica do Assentamento Dois Riachões, no Litoral Sul da Bahia (Santana e Freitas, 2024)

@@ -8,6 +8,8 @@ estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Tecnologias de produção de biochar como estratégia de emissões negativas

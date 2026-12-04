@@ -5,6 +5,8 @@ fonte_primaria: artigo integral bilíngue conferido, 35 páginas
 identificador: https://doi.org/10.22296/2317-1529.rbeur.202424pt
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Do assentamento irregular para a habitação seriada no Brasil

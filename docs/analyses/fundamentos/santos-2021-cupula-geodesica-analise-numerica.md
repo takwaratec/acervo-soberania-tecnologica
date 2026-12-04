@@ -9,6 +9,8 @@ fonte_primaria: PDF integral conferido
 pacote_fonte_privado: 2021-santos-cupula-geodesica-analise-numerica
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Análise numérica de uma cúpula geodésica

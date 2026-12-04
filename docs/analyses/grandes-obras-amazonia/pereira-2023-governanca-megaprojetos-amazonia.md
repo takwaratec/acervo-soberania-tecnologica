@@ -29,6 +29,8 @@ palavras_chave:
   - amazonia
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha GOA-001: Arranjos de governança e sustentabilidade socioambiental em megaprojetos na Amazônia (Pereira, Gomide, Machado & Ibiapino, 2023)

@@ -25,6 +25,8 @@ palavras_chave:
   - prática profissional
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 > **Síntese:** Artigo da RBEUR (v.24, e202210pt, 2022) que propõe um diálogo entre as noções de Assessoria e Assistência Técnica para Habitação de Interesse Social (ATHIS), tendo como ponto comum a atividade de arquitetos e urbanistas. Comenta o histórico de ações da área, a Lei 11.888/2008 e a construção da prática profissional, distinguindo assessoria (vínculo com movimentos e autogestão) de assistência técnica (serviço público), e discutindo a agenda institucional da ATHIS no Brasil.

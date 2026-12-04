@@ -1,11 +1,13 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: dissertacao de mestrado integral
+fonte_primaria: "referência bibliográfica; dissertação não localizada em repositório aberto"
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
 
+regime_de_custodia: referencia-bibliografica
+nota_de_regime: "A ficha dizia dissertacao de mestrado integral sem arquivo em raiz de custódia."
 ---
 
 # UFRRJ — Indicadores edáficos e potencial agrícola em áreas do RECA

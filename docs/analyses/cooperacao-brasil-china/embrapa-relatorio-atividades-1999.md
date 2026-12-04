@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "Relatório de Atividades — Gestão 1999 (Embrapa)"
 document_type: ficha-documental
@@ -12,6 +12,11 @@ documentary_status: homologada-com-restricoes
 bamboo_relevance: "indireta — contexto de cooperação internacional da Embrapa; sem menção setorial de bambu"
 public_provenance: "Empresa Brasileira de Pesquisa Agropecuária. Relatório de Atividades — Gestão 1999, Brasília, abr. 2000. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+fonte_primaria: "referência bibliográfica; documento institucional não localizado em repositório aberto"
+regime_de_custodia: referencia-bibliografica
+nota_de_regime: "Ficha não declarava fonte_primaria."
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 > **Restrição:** Visitas e missões não equivalem a projetos ou transferência de tecnologia.

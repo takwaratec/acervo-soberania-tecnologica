@@ -36,6 +36,8 @@ palavras_chave:
   - conservacao
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Ficha: Restauração Ecológica com Sistemas Agroflorestais (Miccolis et al., 2016)

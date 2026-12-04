@@ -1,11 +1,13 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: edicao-publica-conformada
+estado_documental: em-revisao-documental
 fonte_primaria: dissertação de mestrado integral defendida na FAU/UnB em 16/09/2010
 identificador: http://repositorio.unb.br/handle/10482/7725
 proveniencia: Repositório Institucional da Universidade de Brasília
 data_revisao: 2026-07-30
 responsavel_curadoria: Fabio Takwara
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Ludmila de Araújo Correia (2010) — conforto ambiental e relações subjetivas em HIS

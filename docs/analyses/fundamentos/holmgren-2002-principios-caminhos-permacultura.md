@@ -10,6 +10,8 @@ pacote_fonte_privado: holmgren-2002-principios-caminhos-permacultura
 proveniencia: primeira edição britânica, publicada por Permanent Publications; original australiana de 2002
 data_revisao: 2026-07-15
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Princípios e caminhos da permacultura — David Holmgren

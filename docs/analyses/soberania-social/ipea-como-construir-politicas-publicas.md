@@ -20,6 +20,9 @@ categoria_no_eixo: norma de procedimento — como o Estado decide
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+escopo_do_eixo: dentro
+motivo_escopo: "política pública é a tese central; é o manual do próprio eixo"
+fila_reprocessamento_r4: "sim"
 ---
 
 # Como construir políticas públicas — Antonio Lassance (Ipea, 2026)

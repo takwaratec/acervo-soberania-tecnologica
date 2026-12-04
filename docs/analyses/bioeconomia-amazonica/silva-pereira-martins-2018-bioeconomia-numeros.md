@@ -6,6 +6,8 @@ identificador: http://web.bndes.gov.br/bib/jspui/handle/1408/15383
 issn: 1414-9230
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # A bioeconomia brasileira em números

@@ -5,6 +5,8 @@ fonte_primaria: PDF integral conferido, 116 páginas
 identificador: http://tede2.uepg.br/jspui/handle/prefix/3964
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Avaliação da eficácia da política habitacional de interesse social em Ponta Grossa

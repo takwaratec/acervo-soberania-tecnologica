@@ -11,11 +11,15 @@ idioma: "Português"
 paginas_pdf: 750
 extensao_bibliografica: "750 f."
 sistema_de_citacao_paginas: "paginação impressa/editorial da obra, indicada nas citações como p.; distinta das páginas físicas do PDF"
-estado_documental: "homologado-documentalmente"
+estado_documental: em-revisao-documental
 identificador: ausente-na-fonte
 fonte_primaria: "PDF integral conferido"
 data_revisao: 2026-08-30
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Ficha — Formação profissional na construção civil

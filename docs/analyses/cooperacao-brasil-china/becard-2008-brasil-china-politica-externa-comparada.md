@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "O Brasil e a República Popular da China: política externa comparada e relações bilaterais (1974-2004)"
 document_type: ficha-documental
@@ -12,6 +12,8 @@ documentary_status: homologada-com-restricoes
 bamboo_relevance: "sem relevância setorial para bambu — síntese historiográfica 1974-2004; CBERS como caso-controle de cooperação profunda"
 public_provenance: "Fundação Alexandre de Gusmão (FUNAG), Brasília, 2008. ISBN 978-85-7631-110-2. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 > **Restrição:** Síntese historiográfica 1974-2004 sem menção a bambu; caso CBERS serve como caso-controle e não prova continuidade pós-2004.

@@ -1,0 +1,138 @@
+# Instrumento de auditoria externa — Cúpulas Geodésicas
+
+**Para:** auditor externo (GPT-Sol), com acesso ao repositório público e à pasta de custódia privada que lhe for compartilhada.
+
+## 1. O que se pede
+
+Este documento vem antes do objeto. Ele diz o que auditar, onde está cada coisa, o que já se sabe estar errado e o que não foi medido. A intuição é simples: auditor que descobre sozinho o defeito confirma a honestidade da declaração; auditor que recebe o limite escrito julga o que importa.
+
+Peço quatro coisas, e as quatro podem dar negativo:
+
+1. **A fonte sustenta a afirmação?** Para cada número e cada citação, a página que o texto declara contém aquele número com aquele sujeito.
+2. **As fichas estão em condição de homologação?** Um terceiro refaz a conta só com a ficha e o PDF, e chega ao mesmo resultado na mesma condição.
+3. **A peça faz o que declara fazer?** Informa sem enganar, e declara o que não sabe com a mesma clareza com que afirma o que sabe.
+4. **O material aprovado sustenta o passo seguinte?** Este estado da arte sustenta um artigo submetido à Rede Brasileira de Bambu? Sim, não, ou sim com condições listadas.
+
+**"Aprovado com ressalvas" é resposta aceitável. "Parece bom" não é.** Não se pede elogio, e elogio não será usado como prova de nada.
+
+## 2. Onde está o material
+
+| artefato | caminho no repositório | o que prova |
+|---|---|---|
+| Estado da arte, fonte | `docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md` | o objeto principal — prosa, glossário e bibliografia |
+| Estado da arte, peça de leitura | `docs/analyses/cupulas-geodesicas/estado-da-arte.html` | derivado do `.md` por script; serve para conferir se o gerador não alterou conteúdo |
+| Gerador da peça | `scripts/gerar_html_estado_da_arte_cupulas.py` | imprime o `sha256` do fonte no rodapé — é assim que se prova que o HTML é derivado e não editado à mão |
+| As 13 fichas | `docs/analyses/cupulas-geodesicas/fichas/` | cada ficha é a ponte entre a fonte e a afirmação |
+| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 71 unidades, cada uma com a página declarada |
+| Relatório de corpus | `docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md` e `09-retrato-do-corpus.md` | como as 13 obras foram selecionadas e o que ficou fora |
+| Manifesto do pacote | `docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5530287a.json` | hashes e método por fonte |
+| Resposta de hashes | `..._HASHES_RESPONSE_R1_5530287a.json` | o selo do manifesto, relido do disco |
+
+## 3. O que esta peça é, e o que ela não é
+
+**É** um estado da arte em prosa sobre cúpulas geodésicas, organizado em três partes: a prosa, um glossário de termos e unidades, e a bibliografia em ABNT. O público declarado é quem tem alguma familiaridade com construção e quer saber o que treze obras medem e o que ainda não medem.
+
+**Não é**, e isto deve ser lido como limite declarado e não como falha:
+
+- **Não é homologação científica por par.** Esse é o objeto desta auditoria, não algo que já tenha acontecido.
+- **Não é tese nem resultado de pesquisa própria.** Uma seção apresenta **programa de pesquisa** do autor, com memorial escrito e patente depositada, e **sem ensaio de laboratório**. O texto declara isso na primeira linha da seção e na nota de leitura.
+- **O autor não tem titulação acadêmica.** É trabalho empírico, de canteiro. Se o senhor entender que esse limite deveria estar declarado de outro jeito, isso é achado, e será tratado como achado.
+- **Não é peça de engenharia executiva.** Não há dimensionamento, não há memória de cálculo, e nenhuma afirmação aqui autoriza construir.
+
+## 4. O que conferir, em blocos com critério de aceite
+
+### Bloco A — Citação e número
+
+**Pergunta:** a página sustenta a afirmação, com aquele número e aquele sujeito?
+
+**Critério:** nenhuma citação que afirme número sem página que o sustente. Divergência de arredondamento não é erro. Atribuir número a outra espécie, outro ensaio ou outra condição **é** erro grave.
+
+### Bloco B — Corpus
+
+**Pergunta:** as treze fichas estão em condição de homologação?
+
+**Critério:** um terceiro refaz a conta com a ficha e o PDF e chega ao mesmo número na mesma condição.
+
+### Bloco C — Fidelidade negativa
+
+**Pergunta:** o que o texto diz que **não** existe realmente não existe no corpus?
+
+**Critério:** afirmação negativa ("ninguém ensaiou X", "não há medição de Y") precisa ser sustentada pelo corpus inteiro, não pela ausência na leitura. **Este é o bloco onde esta frente já errou de forma grave**, e o defeito está declarado na seção 5, item F1. Procure outros.
+
+### Bloco D — Finalidade
+
+**Pergunta:** a peça informa sem enganar, e é legível para o público que declara?
+
+**Critério:** declara o que não sabe com a mesma clareza com que afirma o que sabe.
+
+### Bloco E — Próximo passo
+
+**Pergunta:** o material sustenta um artigo submetido à RBB?
+
+**Critério:** sim, não, ou sim com condições listadas.
+
+## 5. Os defeitos que o autor já conhece
+
+Auditor que os descobrisse sozinho confirmaria a honestidade da declaração; declarados aqui, ele gasta a rodada no que ainda não se sabe.
+
+| id | defeito | estado |
+|---|---|---|
+| F1 | A versão anterior afirmava que nenhuma obra do corpus tinha ensaio de cúpula geodésica de bambu com curva de carga. **Era falso**: o acervo do próprio autor tinha Ostapiv 2018 e 2020. | corrigido na v6 |
+| F2 | Declarou-se lacuna de memorial sobre as arruelas de borracha após busca com o termo errado ("anel"). O material existia como "arruela" e "disco de pneu". | corrigido na v5 |
+| F3 | A âncora `krause-2009`, de uma ficha da gaveta de bambu, foi usada em texto de cúpulas. | corrigido |
+| F4 | A bibliografia tinha o EEFIT/IStructE duplicado. | corrigido na v7 |
+| F5 | O texto dizia "setenta anos" entre a patente de 1954 e a pesquisa de 2014; são sessenta. | corrigido |
+| F6 | O artigo do ITB sobre junta radial de compressão está **retratado** pelo próprio periódico. Não é citado. | registrado |
+
+**Defeito que o autor suspeita e não conseguiu fechar sozinho:** a seção de agenda depende de memoriais e descrições do próprio autor, que não são literatura revisada. Se o senhor julgar que ela deveria estar fora do estado da arte e não dentro, isso é achado de alcance, não de forma, e será tratado como tal.
+
+## 6. Tabela de custódia
+
+As treze fontes primárias são PDFs de terceiros. **Não vão para o repositório público**: o que se publica é a custódia com `sha256`, e é isso que permite conferir sem redistribuir.
+
+Todas as treze estão no Drive, na pasta única:
+
+```
+TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/
+```
+
+Arquivo de índice com caminho completo, bytes e `sha256` de cada uma: `docs/analyses/cupulas-geodesicas/CUSTODIA_CUPULAS_DRIVE_20261204.json`.
+
+| ficha | arquivo no Drive | bytes | sha256 (16) |
+|---|---|---|---|
+| faghih-bahadori-2011 | `A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf` | 1.577.108 | `61b27a7550…` |
+| fema-2021-safe-rooms | `A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf` | 22.692.552 | `4768892c93…` |
+| fuller-1954 | `A01_US2682235A_Fuller_Building_construction.pdf` | 1.412.987 | `0cb85755d8…` |
+| fuller-1969 | `FULLER_1969_Operating_Manual_Spaceship_Earth.pdf` | 384.561 | `8cf351733d…` |
+| gonzalez-aviles-2024 | `A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf` | 2.544.346 | `00b2a2b2cf…` |
+| icc-500-2020 | `P01-01_ICC_500_2020_Highlights_FEMA.pdf` | 1.444.871 | `429291787a…` |
+| kumamoto-2016 | `EEFIT_IStructE_Kumamoto_Earthquake_Reconnaissance_2017.pdf` | 15.297.893 | `6a37b058c2…` |
+| may-2015-shell-sellers | `MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf` | 4.101.635 | `727e419381…` |
+| minke-building-with-bamboo | `MINKE_Building_with_Bamboo_Birkhauser.pdf` | 69.653.538 | `0baee66443…` — ficha em revisão |
+| mncwango-allopi-2019 | `A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf` | 3.626.507 | `a3deeb8589…` |
+| park-et-al-2022 | `A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf` | 9.760.777 | `cb8fcd2080…` |
+| south-1979 | `A02_US4155967A_South_Building_structure.pdf` | 887.099 | `b6f16507fb…` |
+| velasco-vega-2023 | `A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf` | 41.617.191 | `b8ad278c5f…` |
+
+**Total: 13 PDFs, 175.001.065 bytes (166,9 MiB).** A soma é calculada do manifesto, não digitada.
+
+**Método declarado:** cada PDF foi **baixado do Drive**, o `sha256` foi recalculado sobre o byte baixado e comparado ao declarado na ficha. Treze de treze conferem, zero divergências. As três que já estavam no Drive foram baixadas e reconferidas; as dez restantes foram enviadas ao Drive nesta rodada, a partir dos originais em disco, com o hash reconferido na origem antes da cópia.
+
+**O que isso prova e o que não prova:** prova que o arquivo que o senhor vai abrir é exatamente aquele que a ficha descreve. Não prova que a obra publicada coincide com esse PDF — se o senhor tiver acesso ao artigo na editora e ele divergir, isso é achado.
+
+## 7. O que não foi medido, e por quê
+
+- **Cinco obras foram localizadas e não estão custodiadas**: a junta boca-de-peixe de Princeton (Archer 2016 — o PDF é restrito a Net ID institucional, e só o resumo foi lido; **não é fonte para número**), o domo do IIT Delhi, o domo de Friedman, a conexão radial de compressão do ITB (retratada) e um artigo de 2025 sobre abrigos de bambu sob sismo. **A ausência de uma referência deve ser lida como ausência de acesso, não como ausência de pesquisa publicada.**
+- **A conexão semiflexível não tem ensaio.** Os cinco ensaios que faltam estão nomeados um por um no próprio texto, e nenhum número de desempenho é prometido.
+- **O autor não leu todos os PDFs integralmente.** O texto declara isso quando acontece; o registro de unidades mede se o bloco citado é literal na página declarada, e **não** mede se a fonte sustenta a conclusão — isso é justamente o objeto desta auditoria.
+- **Nada foi medido contra o artigo original fora do PDF custodiado.** Se o senhor tem acesso ao artigo publicado e ele divergir do PDF, isso é achado.
+
+## 8. Formato do retorno
+
+Veredito por bloco (A a E), achados **numerados** com localização — arquivo e linha, ou citação literal; **achado sem localização não conta** —, o que o senhor tentou conferir e não conseguiu (com o motivo), e a recomendação condicionada ao que passou.
+
+Campos obrigatórios: `VEREDITO`, `MANIFEST_ID`, `COMMIT_CONFERIDO`, `HASHES_CONFEREM`, `FUROS` (lista aberta, sem teto), `O_QUE_ESTA_CORRETO`, `OBSERVACOES_DE_PROTOCOLO`, `LIMITES_DESTA_AUDITORIA`.
+
+---
+
+**Sobre o pedido de reauditoria:** este arquivo não cita o head, porque cada commit que o atualiza mudaria o head que ele citaria. Leia o head, devolva `HEAD_AUDITADO`, e aponte o commit deste instrumento por `git log -1 --format=%H -- docs/analyses/cupulas-geodesicas/INSTRUMENTO_DE_AUDITORIA.md`.

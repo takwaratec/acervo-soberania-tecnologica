@@ -10,6 +10,8 @@ pacote_fonte_privado: fuller-1969-manual-nave-espacial-terra
 proveniencia: cópia digital integral com autoria, título e ano declarados; editora e ISBN não preservados
 data_revisao: 2026-07-15
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 ---
 
 # Manual de operação da Nave Espacial Terra — Buckminster Fuller
