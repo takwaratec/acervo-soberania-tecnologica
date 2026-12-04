@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: tese de doutorado integral
+fonte_primaria: "referência bibliográfica; tese não localizada — o binário vinculado é o artigo de Brienza Júnior et al. (2009), outra obra"
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte

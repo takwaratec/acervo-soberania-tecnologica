@@ -9,6 +9,10 @@ estado_documental: curado
 fonte_primaria: PDF integral conferido em acervo privado
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/darcy-povo-brasileiro/original.pdf"
+arquivo_sha256: "18e38815105f350528dd1138967e72721e991d2abfc5de1ebe322bf117ed80cd"
+arquivo_paginas: 477
+binario_corrigido_em: "2026-12-04: o binário anterior era um artigo da Novos Estudos sobre o PT, de André Singer — outra obra"
 ---
 
 # O povo brasileiro — Darcy Ribeiro
