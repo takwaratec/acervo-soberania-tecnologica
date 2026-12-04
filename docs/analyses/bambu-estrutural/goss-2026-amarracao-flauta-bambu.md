@@ -21,9 +21,9 @@ palavras_chave:
 data_revisao: 2026-12-03
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "captura web integral em 2026-12-03 — https://www.flutopedia.com/binding.htm"
-hash_sha256: "99f199deb4dbeda65d553730201f1da3a6cd2db09969904579ca50d5b767a1fb"
-fonte_bytes: 8291
-custodia: "texto capturado no próprio registro; a página não foi baixada como PDF e pode mudar"
+hash_sha256: "db479c330297973a81a022cdbb5e8e8e62fd57ce942f5156d8cf0215b1c5dba7"
+fonte_bytes: 18260
+custodia: "HTML da página capturado com curl em 2026-12-04 (sha256 db479c330297973a…, 18260 bytes), custodiado em 00_CUSTODIA_R4/bambu-estrutural-artigo-20261203/recaptura-20261204; a página pode mudar ou sair do ar"
 natureza: "nota-tecnica-de-oficio — não é estudo, não mede, prescreve procedimento"
 declaracao_ia: "produção assistida por inteligência artificial; a leitura da fonte e a decisão de custodiar são humanas"
 ---
