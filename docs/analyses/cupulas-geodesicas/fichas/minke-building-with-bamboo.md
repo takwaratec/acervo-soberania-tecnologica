@@ -17,15 +17,17 @@ origem_heranca: AQUISICAO_20261130
 origem_local: "custódia Drive 00_CUSTODIA_R4/cupulas-geodesicas-minke-20261130/MINKE_Building_with_Bamboo_Birkhauser.pdf"
 origem_sha256: 0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216
 origem_bytes: 69653538
-texto_extraido_sha256: fe3e6d28bb3d2e17d239a3ad8f1dfb6a117aadf4f365d39abae1d921ae1e8bbf
+texto_extraido_sha256: e15df50c63c3d617237b84c66aae3203605ad9096fc4799cec370d3f50ca4030
 texto_extraido_paginas: 160
-texto_extraido_chars: 146929
-extracao_propria: fitz 1.27.2.3, pagina a pagina, em 2026-11-30
-data_revisao: 2026-11-30
+texto_extraido_chars: 146289
+extracao_propria: PyMuPDF 1.24.14 (MuPDF 1.24.11), pagina a pagina, reextracao conferida em 2026-12-04 — a extracao de 2026-11-30 nao se reproduzia com o binario disponivel e foi substituida
+data_revisao: 2026-12-04
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisao humana
 proveniencia: aquisicao nova de 2026-11-30, indicada pelo soberano; custodiada com hash e reabertura
 mediada_por_terceiro: false
+unidades_json: unidades/MINKE.unidades.json
+unidades_json_sha256: 5800b15ffe92356297e9005ef12d545159d038c7b5defb864a73b9082e9ddf95
 homologacao_automatica: false
 ---
 
@@ -125,7 +127,7 @@ concluído em **2010**.
   curva carga-deslocamento, nem fator de segurança declarado. O "60 vezes o peso próprio" é o resultado
   de um caso construído, não uma capacidade de projeto verificada por ensaio destrutivo.
 - **O binário obtido é de um repositório de terceiro** (`bambucultura.co`), não do editor. O texto
-  extraído tem **146.929 caracteres em 160 páginas** — é a edição impressa escaneada/convertida, e
+  extraído tem **146.289 caracteres em 160 páginas** — é a edição impressa escaneada/convertida, e
   **figuras não vêm no texto**. Toda referência a figura (10.70, 10.73…) é **cego para quem lê o texto
   extraído**: as imagens precisam ser abertas no PDF.
 - **Não há DOI.** É livro impresso. O identificador é o ISBN, e a edição importa: há três (1ª, 2ª revista,
@@ -152,15 +154,29 @@ que ela carrega — e é o tipo de número que sustenta uma afirmação sobre le
 | bytes | 69.653.538 |
 | sha256 | `0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216` |
 | páginas | 160 |
-| texto extraído | `sha256 fe3e6d28bb3d2e17…`, 146.929 chars, extração própria de 2026-11-30 |
+| texto extraído | `sha256 e15df50c63c3d617…`, 146.289 chars, extração própria reconferida em 2026-12-04 |
 | origem | `bambucultura.co` (repositório de terceiro) — **não** o editor |
 
 ## Declaração de estado
 
-- **NÃO homologada por este ato.** Fonte da frente `bambu-estrutural`, em fase curatorial; entra na peça de
-  homologação marcada **fora do escopo**. A ata de 30/11/2026 (`15-ata-de-homologacao.md`) registra a
-  exclusão: a homologação das 12 fichas do eixo **não** homologa esta. `estado_documental: em-revisao-documental`.
-- **Análise semântica por unidade: PENDENTE.** A ficha tem página por afirmação e valores tipados do caso
-  medido; falta o `papel_semantico`/`modalidade` por unidade.
-- **Edição não confirmada pelo texto** — inferida pela paginação. Confirmar na folha de rosto impressa
-  antes de citar edição no artigo.
+- **NÃO homologada por este ato.** `estado_documental: em-revisao-documental`. A homologação é ato do soberano (Constituição R4, Art. 7.4), e esta ficha entra na fila com a documentação fechada.
+- **Análise semântica por unidade: FEITA em 2026-12-04.** `unidades/MINKE.unidades.json`, oito unidades (U01 a U08), todas PASS, cada uma com o trecho literal conferido contra a página declarada. O índice da gaveta passa de 71 para 79 unidades.
+- **Reextração de 2026-12-04, e o defeito que ela encontrou.** O texto extraído declarado na versão anterior desta ficha (`sha256 fe3e6d28…`, 146.929 caracteres) **não se reproduzia** com o binário disponível: a reextração com PyMuPDF 1.24.14 deu `e15df50c…` e 146.289 caracteres. A diferença de 640 caracteres vem de versão de extrator, não de página perdida — as 160 páginas continuam lá e as cinco páginas que a ficha cita foram conferidas uma a uma. O hash e a contagem foram corrigidos nesta ficha. **A lição: hash de extração sem o binário declarado não é reprodutível**, e por isso o campo passou a nomear a versão.
+- **Edição não confirmada pelo texto** — inferida pela paginação de 160 páginas. O PDF não traz folha de rosto com ISBN legível na extração. Confirmar na folha de rosto impressa antes de citar edição no artigo.
+- **Procedência declarada como derivada:** o binário veio de repositório de terceiro (`bambucultura.co`), não do editor. O productor do PDF é Ghostscript 9.07, criado em 2014-06-15, o que é compatível com digitalização de exemplar impresso.
+
+## Divergência de registro — estado em 2026-12-04
+
+O soberano informou, em 2026-11-30 e de novo em 2026-12-04, que **existiria uma ficha desta obra na frente `bambu-estrutural`**. Procurei onde era possível procurar, e o resultado se mantém:
+
+| onde procurei | resultado |
+|---|---|
+| `git grep -il minke` em **todas as branches remotas** | nenhuma ocorrência em `bambu-estrutural/` |
+| `docs/analyses/bambu-estrutural/` na `main` (192 arquivos) | nenhum arquivo de Minke; nenhuma ficha o cita |
+| `git ls-tree` de todas as branches com fichas daquela gaveta | **zero** fichas em subdiretório `fichas/` |
+| disco local, qualquer arquivo com "minke" | só esta ficha e o PDF custodiado |
+| `_privado/` e remotes de custódia | só o PDF, sem ficha |
+
+**O que isso significa e o que não significa.** Não significa que o soberano esteja errado sobre o que viu; significa que **o registro não é alcançável por mim** — pode estar em worktree não publicada, em rascunho fora do git, ou na memória de outra sessão. Duas fontes discordando é `NÃO SEI`, e `NÃO SEI` não autoriza remoção nem duplicação silenciosa.
+
+**Enquanto a divergência existir, esta ficha não se declara dona única do registro.** Se a ficha da gaveta de bambu aparecer, a reconciliação é por nota e ponteiro, nunca por apagar. **Pendente:** o caminho exato da ficha/obra naquela frente.

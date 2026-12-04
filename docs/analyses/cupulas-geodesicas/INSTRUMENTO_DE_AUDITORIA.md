@@ -1,3 +1,16 @@
+---
+schema: ACERVO_INSTRUMENTO_AUDITORIA_R1
+titulo: "Instrumento de auditoria externa — Cúpulas Geodésicas"
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+tipo_documental: instrumento-de-auditoria
+estado_documental: vigente
+manifest_id: CUPULAS-AUDITORIA-EXTERNA-20261204-R1
+auditor_destinatario: GPT-Sol (auditor externo)
+responsavel: Fabio Takwara
+data_revisao: 2026-12-04
+---
+
 # Instrumento de auditoria externa — Cúpulas Geodésicas
 
 **Para:** auditor externo (GPT-Sol), com acesso ao repositório público e à pasta de custódia privada que lhe for compartilhada.
