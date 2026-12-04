@@ -10,7 +10,10 @@ frente: SOBERANIA-SOCIAL
 versao: 5
 recorte: "desigualdade, território e política pública — apenas o que está custodiado e citável com página de original ou com linha de extrato declarada"
 natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não é revisão sistemática e não houve busca em base de dados"
-fichas_no_eixo: 131
+fichas_no_eixo: 116
+fichas_com_binario_declarado: 71
+fichas_citadas: 13
+obras_no_registro_de_custodia: 25
 obras_custodiadas_provadas: 13
 obras_sem_binario: 7
 obras_scan_sem_texto: 1
@@ -32,9 +35,18 @@ arquivo existe numa raiz declarada; o arquivo é a obra, provado pelo título e 
 dentro do PDF e não pelo nome da pasta; e o número que aparece nesta página está na página
 impressa que a citação indica, lida do próprio PDF.
 
-Trinta e duas citações passaram por esse teste. As obras que não passaram não entram no argumento:
-entram na lista de lacunas, com o motivo nomeado. Das 131 fichas do eixo, treze obras sustentam
-este texto — duas delas por linha de extrato, com a diferença declarada.
+Trinta e quatro citações passaram por esse teste. As obras que não passaram não entram no
+argumento: entram na lista de lacunas, com o motivo nomeado.
+
+Vale escrever a distância entre o eixo e este texto, porque ela é grande e não é acidente. O eixo
+tem 116 fichas, das quais 71 declaram fonte primária com binário. O registro de custódia deste
+texto cobre 25 obras, e 13 delas sustentam o argumento: dez por página de original, três por linha
+de extrato. As outras 12 estão no registro justamente para mostrar por que não entraram — sete sem
+binário, uma em scan sem texto, uma com paginação divergente e três que têm binário e ainda não
+passaram pela conferência de citação.
+
+Treze obras é pouco, e a razão é o critério, não o acervo: só entra aqui o que tem binário provado
+e citação conferível. Ficha boa com PDF fora de alcance continua sendo lacuna.
 
 Há uma frase que este texto não pode usar, e vale dizer por quê. A conferência que sustenta as
 páginas acima mede **se o número está na linha citada**; não mede se a frase em volta diz o que o

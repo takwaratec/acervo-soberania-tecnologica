@@ -181,7 +181,7 @@
     }
   ],
   "totais": {
-    "fichas_no_eixo": 131,
+    "fichas_no_eixo": 116,
     "obras_com_binario_provado": 13,
     "obras_citadas_na_peca": 13,
     "citacoes_com_pagina_de_original": 20,
@@ -189,7 +189,9 @@
     "obras_sem_binario": 7,
     "obras_scan_sem_texto": 1,
     "citacoes_no_texto": 34,
-    "gerado_em": "2026-12-05"
+    "gerado_em": "2026-12-05",
+    "fichas_com_binario_declarado": 71,
+    "obras_no_registro": 25
   },
   "o_que_nao_mede": [
     "fidelidade argumentativa: número na página certa não prova que a frase em volta sustenta o parágrafo",

@@ -138,8 +138,13 @@ def main() -> int:
       Só entra aqui obra com binário provado e citação com página de original, ou em regime de
       linha declarado no próprio texto.
       <ul>
-        <li><b>{esc(fm['fichas_no_eixo'])} fichas</b> no eixo · <b>{esc(fm['obras_citadas'])} obras
-            citadas</b> · <b>{esc(fm['ancoras_no_texto'])} citações</b> provadas na página do PDF</li>
+        <li><b>{esc(fm['fichas_no_eixo'])} fichas</b> no eixo · <b>{esc(fm.get('fichas_com_binario_declarado', ''))}</b>
+            declaram fonte primária com binário · <b>{esc(fm.get('obras_no_registro_de_custodia', ''))}</b> obras
+            no registro de custódia</li>
+        <li><b>{esc(fm['obras_citadas'])} obras sustentam este texto</b> ·
+            <b>{esc(fm['ancoras_no_texto'])} citações</b> conferidas na página do PDF ou na linha de extrato
+            — <b>{esc(fm['citadas_pagina_de_original'])}</b> obras por página de original,
+            <b>{esc(fm['citadas_linha_de_extrato'])}</b> por linha de extrato declarada</li>
         <li><b>{esc(fm['obras_sem_binario'])}</b> obras sem binário localizado ·
             <b>{esc(fm['obras_scan_sem_texto'])}</b> em scan sem camada de texto — fora do
             argumento, com motivo nomeado</li>
