@@ -5,6 +5,11 @@ fonte_primaria: PDF integral conferido
 identificador: https://doi.org/10.1038/s41598-020-63657-6
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2020-bologna-aquino-desmatamento/original.pdf"
+arquivo_sha256: "e23744f5c2ec58edd75eccc5d8ff967be8fc623616b87d937b2d626d08b2ecd3"
+status_licenca: "CC-BY"
+arquivo_paginas: 9
+
 ---
 
 # Desmatamento e sustentabilidade da população mundial — Bologna e Aquino (2020)

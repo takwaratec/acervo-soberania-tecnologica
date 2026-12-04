@@ -20,6 +20,11 @@ nivel: 1
 traducao_adaptacao: adaptação/tradução seletiva em português sob CC BY 4.0, com atribuição e indicação de alterações
 data_revisao: 2026-08-20
 responsavel_curadoria: Fabio Takwara
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2025-ma-li-hainan/fulltext.xml"
+arquivo_sha256: "523c9cca3fcaa8353fb9b9b8d41fbc6ba6a60e15399298a57973bb40c787c386"
+status_licenca: "CC-BY"
+ancoragem: "secao"
+
 ---
 
 # Casas em forma de barco do povo indígena Li na Ilha de Hainan

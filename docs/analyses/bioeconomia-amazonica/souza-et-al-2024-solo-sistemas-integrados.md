@@ -5,6 +5,11 @@ fonte_primaria: PDF integral conferido
 identificador: https://doi.org/10.3390/f15071078
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2024-souza-solo-sistemas-integrados/original.pdf"
+arquivo_sha256: "7f503280107a6dc4edbd768d9ed8db4e672fb8a21e15fe990b82b768166c2968"
+status_licenca: "CC-BY"
+arquivo_paginas: 14
+
 ---
 
 # Qualidade química do solo em sistemas integrados na Amazônia oriental — Souza et al. (2024)

@@ -18,6 +18,11 @@ nivel: 1
 traducao_adaptacao: adaptação/tradução seletiva em português sob CC BY 4.0, com atribuição e indicação de alterações
 data_revisao: 2026-08-20
 responsavel_curadoria: Fabio Takwara
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2026-hao-shinohara-dai/original.pdf"
+arquivo_sha256: "78c9589c63f9eb39ae96affa9957f5e1ff631acb9d01fca5549312ce40c131c3"
+status_licenca: "CC-BY"
+arquivo_paginas: 15
+
 ---
 
 # Continuidade através da mudança: adaptação comunitária das casas de bambu Dai
