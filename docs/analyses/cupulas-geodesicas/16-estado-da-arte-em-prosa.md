@@ -10,7 +10,7 @@ responsavel_curadoria: Fabio Takwara
 fontes_no_eixo_cupulas: 13
 afirmacoes_ancoradas: 124
 fontes_ancoradas: 13
-escopo_head_auditado: "v9 — corrigida após parecer externo de 04/12/2026 (28 furos) e auditoria interna; 52 de 122 âncoras com unidade NA PÁGINA citada, 44 com unidade apenas na mesma fonte (outra página) e 26 sem unidade nenhuma"
+escopo_head_auditado: "v9 — corrigida após parecer externo de 04/12/2026 (28 furos) e auditoria interna; 52 de 123 âncoras com unidade NA PÁGINA citada, 44 com unidade apenas na mesma fonte (outra página) e 27 sem unidade nenhuma"
 publico_alvo: leitor brasileiro, prosa comentada, unidades no sistema métrico
 politica_de_unidades: "valor original com a conversão brasileira ao lado, e o método de conversão declarado quando há taxa"
 politica_de_controversia: "somente o demonstrado; divergência interna de fonte e erro de fonte não entram no texto"
@@ -184,7 +184,9 @@ Em escala real, houve um domo de **13 metros de diâmetro e 11 metros de altura*
 
 **A conexão flexível já existe em outra forma, e é vizinha do sistema que este capítulo apresenta.** Um domo construído em projeto indo-alemão usou conectores de **chapa de aço galvanizado de 1,5 mm**, e a razão declarada é explícita: a flexibilidade do aço permite que o conector **tome forma nos três eixos** `abanoz-2025-bamboo-dome-digital` (p. 264). É a mesma intuição que o sistema deste capítulo persegue, resolvida por outro dispositivo: lá, a flexibilidade vem da chapa; aqui, do cabo passante com arruela elastomérica. A obra relata ainda que os elementos foram modelados em Rhino e **testados diretamente na estrutura**, e que a precisão dimensional da fabricação digital é condição sem a qual o domo fica "não só distorcido mas estruturalmente fraco" `abanoz-2025-bamboo-dome-digital` (p. 264-265).
 
-Em geometria e tipologia, já se tentou de tudo um pouco. Um domo dobrável de seis semi-arcos com articulações tipo tesoura foi projetado e prototipado na Universitat Politècnica de Catalunya, com o método de poliedros regulares de Escrig como referência e o objetivo declarado de transporte e desmontagem: parte em modelo de madeira com barras comerciais de 300 mm por 15 mm e, depois, em barras de bambu com conexões impressas em 3D, no capítulo 10.5 do trabalho doutoral da autora `torres-2021-domos-desplegables-tese` (p. 489–490). E o LILD da PUC-Rio construiu, por volta de 2000, uma estrutura cupular de *Phyllostachys aurea* inscrita em hemisfério de **8 metros de diâmetro por 3,8 metros de altura**, chegando depois a uma configuração de **36 peças inteiras de 6 metros** quando se decidiu não cortar o colmo `melo-2014-lild-estruturas-autoportantes` (p. 86-89). A decisão de não cortar o colmo, tomada contra um modelo já produzido, é um dado de projeto que raramente aparece na literatura.
+Em geometria e tipologia, já se tentou de tudo um pouco. Um domo dobrável de seis semi-arcos com articulações tipo tesoura foi projetado e prototipado na Universitat Politècnica de Catalunya, com o método de poliedros regulares de Escrig como referência e o objetivo declarado de transporte e desmontagem `torres-2019-deployable-bamboo-dome` (p. 1-10): primeiro em modelo de madeira com barras comerciais de 300 mm por 15 mm e, depois, em barras de bambu com conexões impressas em 3D, conforme o capítulo 10.5 do trabalho doutoral da primeira autora `torres-2021-domos-desplegables-tese` (p. 489–490).
+
+> **Nota de procedência.** O artigo de 2019 tem registro bibliográfico completo e conferível — dez páginas nos Anais do IASS, editados por Lázaro, Bletzinger e Oñate — mas o texto integral não foi consultado: o acesso ao PDF é restrito, e nenhuma cópia aberta foi localizada. O desenvolvimento experimental que este parágrafo resume foi lido **na tese** de 2021, custodiada, que o descreve em detalhe e remete ao artigo. Quem quiser conferir a fonte primária precisa obtê-la por acesso institucional. E o LILD da PUC-Rio construiu, por volta de 2000, uma estrutura cupular de *Phyllostachys aurea* inscrita em hemisfério de **8 metros de diâmetro por 3,8 metros de altura**, chegando depois a uma configuração de **36 peças inteiras de 6 metros** quando se decidiu não cortar o colmo `melo-2014-lild-estruturas-autoportantes` (p. 86-89). A decisão de não cortar o colmo, tomada contra um modelo já produzido, é um dado de projeto que raramente aparece na literatura.
 
 O LILD merece registro próprio, porque é a linhagem brasileira que liga Fuller ao bambu de forma explícita. O laboratório declara que os domos geodésicos e as estruturas tensionadas que constrói são **legado de Buckminster Fuller**, e que sua inovação foi aliá-los ao bambu e a cordas sintéticas `teles-2016-fuller-lild-pucrio` (p. 2, 12). A técnica de união que adotou é a **amarração em giro**, por ser o método tradicional de unir bambus e por ser, na formulação dos autores, "uma solução estruturalmente resistente e adequada ao bambu com amarrações" `teles-2016-fuller-lild-pucrio` (p. 6). A escolha é deliberada e vai na direção oposta à da conexão metálica: onde a engenharia põe parafuso, o LILD põe corda tensionada.
 
@@ -253,13 +255,13 @@ Chega-se ao ponto em que a maior contribuição deste texto não é o que ele re
 >
 > **As fontes fora das treze fichas estão listadas uma a uma em [`FONTES_ADICIONAIS.md`](FONTES_ADICIONAIS.md)**, com o que se sabe de cada uma e onde ela se recupera: três têm ficha em outra gaveta (ISO 22156, Lao, Rusinque), seis têm referência completa na bibliografia deste texto, quatro são documentos do próprio autor, e **três foram recuperadas na custódia local e por busca externa** — Teles 2016, Torres 2019 e Marinho 2013 estão hoje custodiadas com sha256 registrado e referência completa transcrita na bibliografia deste texto. A de Marinho teve os valores conferidos na Tabela 1, p. 202; a de Torres é o resumo de uma página, e as afirmações do texto estão todas nela.
 
-**E há uma diferença de conferência entre as duas camadas, que não deve ser escondida.** As treze fichas têm unidade ancorada página a página: 83 unidades ao todo. Das **122 âncoras de página** do texto:
+**E há uma diferença de conferência entre as duas camadas, que não deve ser escondida.** As treze fichas têm unidade ancorada página a página: 83 unidades ao todo. Das **123 âncoras de página** do texto:
 
 - **52 casam com unidade na página citada** — a página existe e foi lida, e há uma unidade tipada nela. Isso não prova que a unidade sustenta a frase: correspondência de página não é correspondência semântica, e o instrumento compara verbo com modalidade, não sentido. É condição necessária, não suficiente;
 - **44 casam apenas com a fonte, em outra página** — a fonte tem unidade, a página citada não. Isso não é conferência da âncora; é indicação de que a obra está no sistema;
-- **26 não têm unidade nenhuma**, porque caem em fontes sem arquivo de unidade.
+- **27 não têm unidade nenhuma**, porque caem em fontes sem arquivo de unidade.
 
-Entre essas 26 está o número mais forte do texto, o de 38 vezes o peso próprio, que vem de Ostapiv: está apoiado na leitura da fonte, não no sistema de unidades. Quem auditar deve tratar as duas camadas como elas são, e não como iguais. Quando este texto diz "conferido", quer dizer a primeira coluna — 52 de 122.
+Entre essas 27 está o número mais forte do texto, o de 38 vezes o peso próprio, que vem de Ostapiv: está apoiado na leitura da fonte, não no sistema de unidades. Quem auditar deve tratar as duas camadas como elas são, e não como iguais. Quando este texto diz "conferido", quer dizer a primeira coluna — 52 de 123.
 
 **Nenhuma das treze fichas seladas tem ensaio de cúpula geodésica com protocolo declarado e curva carga-deslocamento.** Existem simulações, existem ensaios de material, existem ensaios de vento em casca lisa.
 
@@ -471,9 +473,9 @@ TELES, Julia da Silva; FARBIARZ, Jackeline Lima. O pensamento de Buckminster Ful
 
 TELES DA SILVA, Julia; FARBIARZ, Jackeline Lima. O pensamento de Buckminster Fuller e o LILD, PUC-Rio. In: CONGRESSO BRASILEIRO DE PESQUISA E DESENVOLVIMENTO EM DESIGN, 12., 2016, Belo Horizonte. **Blucher Design Proceedings**, v. 2, n. 5, p. 1-12, 2016. [PASS · custodiada]
 
-TORRES, Natalia; CORTES-PAEZ, Eliana; SASTRE, Ramon; GIMFERRER, Xavier; INTRIERI, Francisco; GONZÁLEZ, Isaac. Deployable bamboo dome. In: **IASS Annual Symposium 2019 — Structural Membranes 2019: Form and Force**, Barcelona, 7-10 out. 2019. [PASS · custodiada]
 
-TORRES, Natalia; CORTES-PAEZ, Eliana; SASTRE, Ramon; GIMFERRER, Xavier; INTRIERI, Francisco; GONZÁLEZ, Isaac. Deployable bamboo dome. In: IASS ANNUAL SYMPOSIUM / STRUCTURAL MEMBRANES, 2019, Barcelona. **Form and Force — Proceedings**. Barcelona: IASS, 2019. [PASS · custodiada — resumo de 1 p.]
+
+TORRES, Natalia; CORTES-PAEZ, Eliana; SASTRE, Ramon; GIMFERRER, Xavier; INTRIERI, Francisco; GONZÁLEZ, Isaac. Deployable bamboo dome. In: LÁZARO, C.; BLETZINGER, K.-U.; OÑATE, E. (ed.). **Proceedings of the IASS Annual Symposium 2019 — Structural Membranes 2019: Form and Force**. Barcelona, 7-10 out. 2019. p. 1-10. **Artigo completo não consultado**; resumo e desenvolvimento conferidos na tese da primeira autora (TORRES LONDOÑO, 2021, cap. 10.5). [registro UPC/FUTUR 32200456]
 
 TORRES LONDOÑO, Natalia Paola. **Domos desplegables: método geométrico a partir de polígonos regulares**. 2021. Tese (Doutorado em Tecnologia da Arquitetura, da Edificação e do Urbanismo) — Universitat Politècnica de Catalunya, Barcelona, 2021. Cap. 10.5, p. 489-500. [PASS · custodiada]
 

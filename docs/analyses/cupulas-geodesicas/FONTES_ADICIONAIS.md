@@ -76,7 +76,13 @@ O que se apurou depois:
 - **O artigo completo não foi obtido.** O Ingenta Connect serve o PDF atrás de Cloudflare e recusa acesso automatizado; não há cópia em repositório aberto.
 - **O conteúdo que o texto cita está custodiado em outro documento da mesma autora:** a tese doutoral de Natalia Torres Londoño, UPC 2021, 641 páginas, obtida do TDX e do UPCommons. O capítulo 10.5, "Domo Bambú" (a partir da p. 489), descreve o mesmo experimento — modelo em madeira de 300 mm × 15 mm, depois barras de bambu com conexões impressas em 3D — e remete explicitamente ao artigo de 2019.
 
-**Consequência para o texto:** as afirmações sobre Torres ficam ancoradas na **tese custodiada**, não no resumo solto. O resumo de uma página permanece no acervo apenas como peça do evento, com nota de que não é documento de referência.
+**Consequência para o texto, na versão vigente:** o manuscrito **cita o artigo de 2019 e a tese de 2021**, e diz de cada um o que ele sustenta.
+
+- **O artigo é citado pelo registro completo** — dez páginas, anais do IASS 2019, editores identificados —, e a citação traz a ressalva de que o texto integral não foi consultado.
+- **A tese é citada pelo que foi lido** — capítulo 10.5, p. 489-490 —, e é ela que sustenta o desenvolvimento experimental descrito.
+- **O resumo de uma página não é citado.** Não é fonte: é peça de evento sem paginação nem procedência, e citá-lo daria a um print o estatuto de documento.
+
+**Pendência de acesso, não de redação:** obter o PDF integral do artigo por via institucional (pedido à autora ou à UPC). Até lá, quem auditar encontra no manuscrito a indicação de que a fonte primária do parágrafo é a tese, e de que o artigo existe com registro verificável.
 
 A de Teles sustenta a filiação declarada do LILD a Fuller e a escolha da amarração em giro (p. 2, 12), e a página foi conferida.
 
