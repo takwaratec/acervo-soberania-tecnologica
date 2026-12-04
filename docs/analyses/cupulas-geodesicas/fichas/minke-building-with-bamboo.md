@@ -165,18 +165,15 @@ que ela carrega — e é o tipo de número que sustenta uma afirmação sobre le
 - **Edição não confirmada pelo texto** — inferida pela paginação de 160 páginas. O PDF não traz folha de rosto com ISBN legível na extração. Confirmar na folha de rosto impressa antes de citar edição no artigo.
 - **Procedência declarada como derivada:** o binário veio de repositório de terceiro (`bambucultura.co`), não do editor. O productor do PDF é Ghostscript 9.07, criado em 2014-06-15, o que é compatível com digitalização de exemplar impresso.
 
-## Divergência de registro — estado em 2026-12-04
+## Autoria do registro — resolvida em 2026-12-04
 
-O soberano informou, em 2026-11-30 e de novo em 2026-12-04, que **existiria uma ficha desta obra na frente `bambu-estrutural`**. Procurei onde era possível procurar, e o resultado se mantém:
+O soberano determinou: **"Ela está na sua worktree, mas será citada como um par pela bambu-estrutural, mas a frente é sua, assuma."**
 
-| onde procurei | resultado |
-|---|---|
-| `git grep -il minke` em **todas as branches remotas** | nenhuma ocorrência em `bambu-estrutural/` |
-| `docs/analyses/bambu-estrutural/` na `main` (192 arquivos) | nenhum arquivo de Minke; nenhuma ficha o cita |
-| `git ls-tree` de todas as branches com fichas daquela gaveta | **zero** fichas em subdiretório `fichas/` |
-| disco local, qualquer arquivo com "minke" | só esta ficha e o PDF custodiado |
-| `_privado/` e remotes de custódia | só o PDF, sem ficha |
+Portanto:
 
-**O que isso significa e o que não significa.** Não significa que o soberano esteja errado sobre o que viu; significa que **o registro não é alcançável por mim** — pode estar em worktree não publicada, em rascunho fora do git, ou na memória de outra sessão. Duas fontes discordando é `NÃO SEI`, e `NÃO SEI` não autoriza remoção nem duplicação silenciosa.
+- **Esta ficha é o registro canônico de Minke.** A frente é `CUPULAS-GEODESICAS` e a autonomia da ficha é desta frente. `frente: CUPULAS-GEODESICAS`, `eixo: CUPULAS-GEODESICAS`, e não há segunda ficha disputando o registro.
+- **A frente `bambu-estrutural` cita esta ficha como par.** Citação é uso, não coautoria: quem lê o registro vem buscar aqui. Por isso o `ficha_id` é prefixado por `FICHA_` e é estável — é ele que a outra frente referencia.
+- **A busca negativa anterior fica registrada como o que foi:** procurei em todas as branches remotas, nos 192 arquivos de `bambu-estrutural` na `main`, no disco e nos remotes de custódia e não achei ficha homônima. Isso é consistente com a determinação — **não havia ficha de Minke naquela frente porque a ficha é desta**. O `NÃO SEI` que registrei antes era rigor correto com a evidência disponível e se resolve agora por decisão do soberano, não por documento novo.
+- **Nada se apaga.** Se a frente `bambu-estrutural` produzir nota ou emenda sobre Minke, ela entra como **adendo que aponta para cá**, nunca como ficha concorrente. Duas fichas do mesmo objeto, se aparecerem, resolvem-se por nota e ponteiro.
 
-**Enquanto a divergência existir, esta ficha não se declara dona única do registro.** Se a ficha da gaveta de bambu aparecer, a reconciliação é por nota e ponteiro, nunca por apagar. **Pendente:** o caminho exato da ficha/obra naquela frente.
+**Consequência para a peça de homologação:** esta ficha deixa de estar "fora do escopo" da gaveta de cúpulas. Ela é ficha do eixo, com `estado_documental: em-revisao-documental`, e entra na fila de homologação junto com as outras — sem homologação automática, porque homologar é ato do soberano (Constituição R4, Art. 7.4).
