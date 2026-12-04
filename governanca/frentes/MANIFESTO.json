@@ -19,8 +19,8 @@
    "bytes": 869
   },
   "BAMBU-SCIENCE.json": {
-   "sha256": "ad2b3a7c2037a99afd6f7e9e140abc27820d5f5e315c0563b11fd554ab06b8af",
-   "bytes": 9712
+   "sha256": "6af9ce052e05bf39550ff4a16b0e899bf4bb6d5737f2392f19d48990e3a35917",
+   "bytes": 10780
   },
   "BORO.json": {
    "sha256": "d648ea25ea03364c3117dc8fb93ded7cc2d9717401d1c85d3106c8a955836a2b",
@@ -75,5 +75,5 @@
    "bytes": 764
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · CUPULAS-GEODESICAS: write_scope ganha configs/pacote_cupulas.json (config do pacote de auditoria externa Sol, na convencao de configs/pacote_boro.json e configs/pacote_cobre.json) — sincronizacao 2026-12-04"
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · CUPULAS-GEODESICAS: write_scope ganha configs/pacote_cupulas.json (config do pacote de auditoria externa Sol, na convencao de configs/pacote_boro.json e configs/pacote_cobre.json) — sincronizacao 2026-12-04"
 }
