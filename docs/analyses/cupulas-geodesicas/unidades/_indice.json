@@ -18,7 +18,8 @@
     "REVISAR": 1,
     "PASS": 6
    },
-   "sha256": "3c3f2a75b3e901572f1ab44b60dc83e59d020668125bd01579f2907986b0a305"
+   "sha256": "3c3f2a75b3e901572f1ab44b60dc83e59d020668125bd01579f2907986b0a305",
+   "slug": "fuller-1954-building-construction"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A02.unidades.json",
@@ -27,7 +28,8 @@
    "por_decisao": {
     "PASS": 7
    },
-   "sha256": "eb0e806ed0b9340bba7c7184ed42a7048103d53e6b6167a828155d7aa1e54edd"
+   "sha256": "eb0e806ed0b9340bba7c7184ed42a7048103d53e6b6167a828155d7aa1e54edd",
+   "slug": "south-1979-building-structure-method"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A03-S1.unidades.json",
@@ -37,7 +39,8 @@
     "PASS": 11,
     "FAIL": 1
    },
-   "sha256": "46ae269eb430e5b96116ed90461ee41f0003b66a69d06b0659dd2798e706cb59"
+   "sha256": "46ae269eb430e5b96116ed90461ee41f0003b66a69d06b0659dd2798e706cb59",
+   "slug": "park-et-al-2022-wind-pressure-spherical-domes"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A04-S1.unidades.json",
@@ -46,7 +49,8 @@
    "por_decisao": {
     "PASS": 7
    },
-   "sha256": "183d1dc9bb987b352e80f10bd4edda97363d7253a8b2c8dbc6886c049f8d1adb"
+   "sha256": "183d1dc9bb987b352e80f10bd4edda97363d7253a8b2c8dbc6886c049f8d1adb",
+   "slug": "faghih-bahadori-2011-thermal-performance-domed-roofs"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A05.unidades.json",
@@ -55,7 +59,8 @@
    "por_decisao": {
     "PASS": 9
    },
-   "sha256": "fbd91e6824d9e66683fc8ad5cf4f00445ac03a2740721977d6608616a5ae05da"
+   "sha256": "fbd91e6824d9e66683fc8ad5cf4f00445ac03a2740721977d6608616a5ae05da",
+   "slug": "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A06-S1.unidades.json",
@@ -64,7 +69,8 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "946eb81d13f7e6197061f2d56866b482d17e05ea6ded4d5d83f477ed38625148"
+   "sha256": "946eb81d13f7e6197061f2d56866b482d17e05ea6ded4d5d83f477ed38625148",
+   "slug": "velasco-vega-2023-thin-shell-concrete-dome"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A07.unidades.json",
@@ -74,7 +80,8 @@
     "PASS": 3,
     "REVISAR": 2
    },
-   "sha256": "adec93418dd3499fa4e1e6bd74828cfc474734f804d505d17cedc43ab12ba1a0"
+   "sha256": "adec93418dd3499fa4e1e6bd74828cfc474734f804d505d17cedc43ab12ba1a0",
+   "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A08.unidades.json",
@@ -83,7 +90,8 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "0b81273471fd6a6fd63105cea063be6f95fa557017c13aee90d3982160944218"
+   "sha256": "0b81273471fd6a6fd63105cea063be6f95fa557017c13aee90d3982160944218",
+   "slug": "fema-2021-safe-rooms-tornadoes-hurricanes"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/ICC500.unidades.json",
@@ -92,7 +100,8 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "821a8169eb7edfe57b4b714e672dddf53f39d80982700b621f56f528c7e072bd"
+   "sha256": "821a8169eb7edfe57b4b714e672dddf53f39d80982700b621f56f528c7e072bd",
+   "slug": "icc-500-2020-highlights-storm-shelters"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/KUMAMOTO.unidades.json",
@@ -101,7 +110,8 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "766711039e345972b9baa11261bec2338fc98173314e7c01bd70cfe1bf901797"
+   "sha256": "766711039e345972b9baa11261bec2338fc98173314e7c01bd70cfe1bf901797",
+   "slug": "kumamoto-2016-casas-domo-eps"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/MAY.unidades.json",
@@ -110,7 +120,8 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "39ded5a3bc578e9b72a79172e6b132dee4fed74dd38c6d20d63c043cdb0b8cdb"
+   "sha256": "39ded5a3bc578e9b72a79172e6b132dee4fed74dd38c6d20d63c043cdb0b8cdb",
+   "slug": "may-2015-shell-sellers-zeiss-dywidag-jena"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/MINKE.unidades.json",
@@ -121,7 +132,9 @@
     "REVISAR": 0,
     "FAIL": 0
    },
-   "sha256": "5800b15ffe92356297e9005ef12d545159d038c7b5defb864a73b9082e9ddf95"
+   "sha256": "5800b15ffe92356297e9005ef12d545159d038c7b5defb864a73b9082e9ddf95",
+   "slug": "minke-building-with-bamboo"
   }
- ]
+ ],
+ "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)"
 }

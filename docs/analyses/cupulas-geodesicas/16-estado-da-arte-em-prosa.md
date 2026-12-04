@@ -94,7 +94,7 @@ A comparação que interessa ao construtor é outra, e o resultado tem sinais op
 
 No resfriamento, a dispersão entre medições fica abaixo de **3%**, o que significa que o domo não ganha de forma discernível nesse item. O ganho solar pelas janelas é **3,4 vezes** maior, o que inverte a vantagem com a estação: ajuda em janeiro, atrapalha em julho `gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes` (p. 16). E a comparação mistura forma com volume, **225 m³** contra **270 m³** na mesma área de piso, de modo que não isola o efeito da forma `gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes` (p. 21).
 
-Há uma terceira medição, de uma tese sobre calota fina de concreto real, que trata de outro fenômeno. O **atraso térmico** medido foi de **15,3 horas** com **0,61 metro** de espessura de laje e de **22,3 horas** com **0,91 metro** `velasco-vega-2023-thin-shell-concrete-dome` (p. 23). O calor que bate no teto ao meio-dia chega ao interior depois da meia-noite, e é o mesmo princípio das paredes de adobe e das casas de taipa: a massa adia o pico, e o pico chega quando o ar de fora já esfriou.
+Há uma terceira fonte sobre calota fina de concreto, que trata de outro fenômeno, e cujo resultado é **de simulação, não de medição**. A tese fez uma análise **unidirecional** por diferenças finitas, e a própria autora declara a aproximação `velasco-vega-2023-thin-shell-concrete-dome` (p. 32). O que o **modelo calculou** foi um atraso térmico de **15,3 horas** com **0,61 metro** de espessura de laje e de **22,3 horas** com **0,91 metro** `velasco-vega-2023-thin-shell-concrete-dome` (p. 34). O calor que bate no teto ao meio-dia chegaria ao interior depois da meia-noite, e é o mesmo princípio das paredes de adobe e das casas de taipa: a massa adia o pico, e o pico chega quando o ar de fora já esfriou.
 
 ## O poliestireno: o que ele resiste e o que ele não resiste
 
@@ -301,7 +301,7 @@ A tese que o artigo pode usar, e que este corpus sustenta com número, é esta: 
 
 ## C. Térmica e energia
 
-**Atraso térmico.** Tempo entre o pico de temperatura externa e o pico interno. Unidade: horas. Neste corpus, 15,3 h com 0,61 m de laje e 22,3 h com 0,91 m `velasco-vega-2023-thin-shell-concrete-dome` (p. 23).
+**Atraso térmico.** Tempo entre o pico de temperatura externa e o pico interno. Unidade: horas. Neste corpus, calculado por modelo unidirecional: 15,3 h com 0,61 m de laje e 22,3 h com 0,91 m `velasco-vega-2023-thin-shell-concrete-dome` (p. 34).
 
 **Carga de refrigeração.** Energia gasta para retirar calor de um ambiente. Unidade: kWh, ou percentual comparativo. Neste corpus, sobe 29% no domo contra construção convencional `gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes` (p. 21).
 
