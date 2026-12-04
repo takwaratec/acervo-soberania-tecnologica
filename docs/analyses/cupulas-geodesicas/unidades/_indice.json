@@ -5,9 +5,7 @@
  "metodo": "fitz 1.27.2.3, pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
  "total_unidades": 79,
  "por_decisao": {
-  "PASS": 75,
-  "REVISAR": 3,
-  "FAIL": 1
+  "PASS": 79
  },
  "fontes": [
   {
@@ -15,10 +13,9 @@
    "ficha_id": "FICHA_A01_Fuller_US2682235A",
    "unidades": 7,
    "por_decisao": {
-    "REVISAR": 1,
-    "PASS": 6
+    "PASS": 7
    },
-   "sha256": "3c3f2a75b3e901572f1ab44b60dc83e59d020668125bd01579f2907986b0a305",
+   "sha256": "8ce741a2ada91fb51d4727dfc79a86bac72057d2bd90053d39c1229719d85b0e",
    "slug": "fuller-1954-building-construction"
   },
   {
@@ -36,10 +33,9 @@
    "ficha_id": "FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes",
    "unidades": 12,
    "por_decisao": {
-    "PASS": 11,
-    "FAIL": 1
+    "PASS": 12
    },
-   "sha256": "46ae269eb430e5b96116ed90461ee41f0003b66a69d06b0659dd2798e706cb59",
+   "sha256": "c6380ac0bf43bdd2504c48d593f9671e607266cee1625083f888c4b4916ebbcf",
    "slug": "park-et-al-2022-wind-pressure-spherical-domes"
   },
   {
@@ -77,10 +73,9 @@
    "ficha_id": "FICHA_A07_Mncwango_2019_EPS",
    "unidades": 5,
    "por_decisao": {
-    "PASS": 3,
-    "REVISAR": 2
+    "PASS": 5
    },
-   "sha256": "adec93418dd3499fa4e1e6bd74828cfc474734f804d505d17cedc43ab12ba1a0",
+   "sha256": "17b7f7cbabb3453d1b94c9e8aaeec95bf665a28ebc7cf44a723da9ef2b90bc2a",
    "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings"
   },
   {
@@ -128,13 +123,13 @@
    "ficha_id": "FICHA_MINKE_BUILDING_WITH_BAMBOO",
    "unidades": 8,
    "por_decisao": {
-    "PASS": 8,
-    "REVISAR": 0,
-    "FAIL": 0
+    "PASS": 8
    },
    "sha256": "5800b15ffe92356297e9005ef12d545159d038c7b5defb864a73b9082e9ddf95",
    "slug": "minke-building-with-bamboo"
   }
  ],
- "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)"
+ "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",
+ "derivado_por": "scripts/regerar_indice_unidades.py",
+ "nota_de_derivacao": "por_decisao e total_unidades sao derivados da leitura dos arquivos de unidade a cada execucao; nao sao digitados. Ver furo 25 do parecer externo de 2026-12-04."
 }

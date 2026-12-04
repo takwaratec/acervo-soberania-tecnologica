@@ -170,7 +170,11 @@ corpo, indice = converte(corpo_md)
 nav = "".join(f'<a class="lvl{n}" href="#{sid}">{esc(txt)}</a>' for n, sid, txt in indice)
 
 sha = hashlib.sha256(texto.encode()).hexdigest()
-palavras = len(re.sub(r"`[^`]+`", "", corpo_md).split())
+# DUAS contagens, as duas impressas. O parecer externo de 2026-12-04 comparou a contagem
+# do HTML com `split()` cru do markdown e concluiu que o HTML estava velho. Nao estava:
+# contava metodo diferente. Numero sem metodo declarado e numero que nao se pode conferir.
+palavras = len(re.sub(r"`[^`]+`", "", corpo_md).split())      # sem ancoras
+palavras_cru = len(corpo_md.split())                           # split cru, com ancoras
 n_anc = len(re.findall(r"`[a-z0-9\-]+`\s*\([^)]*p\.", texto))
 n_fichas = fm.get("fontes_no_eixo_cupulas", "13")
 versao = fm.get("versao", "3")
@@ -195,7 +199,7 @@ HTML = f"""<!doctype html>
 {corpo}
 <footer>
 <p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnologica · gaveta cupulas-geodesicas · versao {esc(versao)} · 2026-12-02</p>
-<p>{palavras} palavras. Documento derivado por script de
+<p><strong>{palavras}</strong> palavras (corpo sem frontmatter e sem o titulo H1, ancoras removidas) · <strong>{palavras_cru}</strong> palavras em contagem crua por espaco sobre o mesmo corpo, ancoras incluidas. Documento derivado por script de
 <code>docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md</code>.
 sha256 do fonte: <code>{sha}</code></p>
 <p>{n_anc} ancoras de ficha e pagina em {n_fichas} obras. Producao assistida por inteligencia artificial.
