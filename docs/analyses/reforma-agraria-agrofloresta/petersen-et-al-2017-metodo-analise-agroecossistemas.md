@@ -32,6 +32,7 @@ data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+correcao_de_pagina: "2026-12-04: a ficha referenciava p.163 e p.294 do PDF, que tem 250 páginas. O conteúdo está em p.100 (entrevista etapa 1, impressa 97) e p.133 (análise após a primeira etapa, impressa 130); conferido no binário."
 ---
 
 # Ficha: Método de Análise Econômico-Ecológica de Agroecossistemas (Petersen et al., 2017)
@@ -92,10 +93,10 @@ O sumário inclui ainda seções sobre análise da economia, indicadores e plani
 
 O método proposto é uma ferramenta de **construção coletiva de conhecimentos** com famílias agricultoras e organizações parceiras. Seu itinerário compreende:
 
-1. **Etapa 1 — Entrevista semiestruturada** orientada por um guia básico de questões (Quadro 5), conduzida como diálogo com liberdade para acrescentar aspectos relevantes (p. 163 ss. do PDF);
+1. **Etapa 1 — Entrevista semiestruturada** orientada por um guia básico de questões (Quadro 5), conduzida como diálogo com liberdade para acrescentar aspectos relevantes (p. 100 ss. do PDF; impressa 97);
 2. **Ordenamento e análise qualitativa das informações**: linha do tempo do agroecossistema, modelização (estrutura e funcionamento econômico-ecológico);
 3. **Análise qualitativa do agroecossistema**: dimensão subjetiva e caráter aproximativo; etapas e focos da análise (atributos sistêmicos); análise comparativa longitudinal retrospectiva e transversal;
-4. **Etapa 2 — Entrevista semiestruturada** com apresentação e debate das sistematizações previamente realizadas, refinamento de lacunas (p. 294 ss. do PDF);
+4. **Etapa 2 — Entrevista semiestruturada** com apresentação e debate das sistematizações previamente realizadas, refinamento de lacunas (p. 133 ss. do PDF; impressa 130);
 5. **Quantificação dos fluxos econômico-ecológicos** e análise da economia do agroecossistema, com lançamento de dados em planilha (abas verdes).
 
 ## 6. Principais achados

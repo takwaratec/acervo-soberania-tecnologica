@@ -1,0 +1,660 @@
+{
+ "schema": "TAKWARATEC/CUSTODIA_64/1",
+ "data": "2026-12-04",
+ "escopo": "as 64 fichas do eixo SOBERANIA-SOCIAL com binario, apos triagem de 106",
+ "contagem": {
+  "pagina-de-original": 61,
+  "custodia-parcial": 1,
+  "referencia-bibliografica": 2
+ },
+ "com_sha": 61,
+ "corrigidas_nesta_rodada": [
+  "fundamentos/fernandes-1976-revolucao-burguesa-brasil.md",
+  "politica-habitacional/barros-monteiro-2022-jane-jacobs.md",
+  "reforma-agraria-agrofloresta/agriculturas-2007-organizacoes-locais-desenvolvimento.md",
+  "reforma-agraria-agrofloresta/lopes-et-al-2018-enriquecimento-500-quintais.md",
+  "reforma-agraria-agrofloresta/petersen-et-al-2017-metodo-analise-agroecossistemas.md"
+ ],
+ "fichas": [
+  {
+   "rel": "avaliacao-pos-ocupacao/otoni-villa-2024-resiliencia-ampliabilidade.md",
+   "gaveta": "avaliacao-pos-ocupacao",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-otoni-villa-resiliencia-ampliabilidade/original.pdf",
+   "sha": "4a013c2a30b2d97b",
+   "paginas": "18",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "avaliacao-pos-ocupacao/thielke-2021-apo-porto-alegre.md",
+   "gaveta": "avaliacao-pos-ocupacao",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/fila-1-7/01-thielke-2021/original.pdf",
+   "sha": "8f0270e7dcc5493d",
+   "paginas": "76",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "bioeconomia-amazonica/plataformas-digitais-bioeconomia-amazonica-2025.md",
+   "gaveta": "bioeconomia-amazonica",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-plataformas-digitais-bioeconomia-amazonica/original.pdf",
+   "sha": "f609df07a427f714",
+   "paginas": "22",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "bioeconomia-amazonica/silva-pereira-martins-2018-bioeconomia-numeros.md",
+   "gaveta": "bioeconomia-amazonica",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fila-1-7/05-bndes-setorial-47-bioeconomia/original.pdf",
+   "sha": "6cc96b7c70d8a26c",
+   "paginas": "56",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "bioeconomia-amazonica/sociobioeconomia-tecnologia-social-amazonia-2024.md",
+   "gaveta": "bioeconomia-amazonica",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-sociobioeconomia-tecnologia-social-amazonia/original.pdf",
+   "sha": "830e4924a63ddb6a",
+   "paginas": "16",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "fundamentos/fernandes-1976-revolucao-burguesa-brasil.md",
+   "gaveta": "fundamentos",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/florestan-revolucao-burguesa/original.pdf",
+   "sha": "0aa1100042003928b92b14f2f60bb71b5836b9ab686a7be0ab3a83506e167273",
+   "paginas": "430",
+   "nota": "binário correto localizado e conferido em 2026-12-04",
+   "correcao": "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+  },
+  {
+   "rel": "fundamentos/ribeiro-1995-povo-brasileiro.md",
+   "gaveta": "fundamentos",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/set_03_Poder_Gastos_Publicos/frente_A_pt_elite/01_bibliografia/A0_1_corpus_conceitual_piloto/03_originais/A01-04_Singer_2010_A_segunda_alma_PT.pdf",
+   "sha": "70bd11c5c018ec73",
+   "paginas": "23",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "fundamentos/ribeiro-2014-teoria-do-brasil.md",
+   "gaveta": "fundamentos",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/darcy-teoria-brasil/original.pdf",
+   "sha": "c34c88f5f2f4c0d9",
+   "paginas": "116",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "fundamentos/santos-2001-outra-globalizacao.md",
+   "gaveta": "fundamentos",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/milton-outra-globalizacao/original.pdf",
+   "sha": "928dbc50aaf6693e",
+   "paginas": "88",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "grandes-obras-amazonia/pereira-2023-governanca-megaprojetos-amazonia.md",
+   "gaveta": "grandes-obras-amazonia",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2023-pereira-governanca-megaprojetos-amazonia/original.pdf",
+   "sha": "a76ccbebe79d1b80",
+   "paginas": "27",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "grandes-obras-amazonia/scott-2025-retiradas-triunfais-deslocados.md",
+   "gaveta": "grandes-obras-amazonia",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-scott-retiradas-triunfais-deslocados/original.pdf",
+   "sha": "6d0833bb3ef287f7",
+   "paginas": "20",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "grandes-obras-amazonia/wood-2021-caso-ensino-grandes-obras.md",
+   "gaveta": "grandes-obras-amazonia",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-wood-morais-caso-ensino-grandes-obras/original.pdf",
+   "sha": "8dfce555f983c894",
+   "paginas": "13",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "percecao-social/garrefa-2021-resiliencia-his-apo-coproducao.md",
+   "gaveta": "percecao-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-garrefa-resiliencia-his-apo-coproducao/original.pdf",
+   "sha": "9f50c60d46e6c0c7",
+   "paginas": "25",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "percecao-social/joyce-santos-2009.md",
+   "gaveta": "percecao-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/22009JoyceCostaSantosdiss_1781917216222.pdf",
+   "sha": "9b99f1747cfd6c07",
+   "paginas": "111",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "percecao-social/ludmila-correia-2010-conforto-ambiental-his.md",
+   "gaveta": "percecao-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2010-correia-conforto-ambiental-his/original.pdf",
+   "sha": "312157d53eb93180",
+   "paginas": "203",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "percecao-social/oliveira-villa-2024-covid-his.md",
+   "gaveta": "percecao-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-oliveira-villa-covid-his/original.pdf",
+   "sha": "b2cea4fcfb6a78dc",
+   "paginas": "26",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "percecao-social/pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.md",
+   "gaveta": "percecao-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf",
+   "sha": "e14880dd395cd510",
+   "paginas": "17",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "percecao-social/souza-2014-apo-moradias-uniao-ferroviaria.md",
+   "gaveta": "percecao-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2014-souza-apo-moradias-uniao-ferroviaria/original.pdf",
+   "sha": "0426a9e340e1824d",
+   "paginas": "10",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/barros-2012-formacao-profissional-construcao.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/mestrado_franciscob_original.pdf",
+   "sha": "8e27f6ef3f6387ad",
+   "paginas": "750",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/barros-monteiro-2022-jane-jacobs.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Jane Jacobs.pdf",
+   "sha": "a1ed5178646bc105ca2d621417062650dbe5a5186c94bea51c294fb8c50eb105",
+   "paginas": "16",
+   "nota": "binário correto localizado e conferido em 2026-12-04",
+   "correcao": "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+  },
+  {
+   "rel": "politica-habitacional/cardoso-2022-athis-assessoria-assistencia.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-cardoso-athis-assessoria-assistencia-tecnica/original.pdf",
+   "sha": "8191426de7ce506a",
+   "paginas": "24",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/chaves-2019-belo-monte-reassentamentos-rurais.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2019-belo-monte-reassentamentos-rurais-moradia/original.pdf",
+   "sha": "53ca6685a893704d",
+   "paginas": "27",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/ferreira-2023-politica-his-ponta-grossa.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/fila-1-7/06-ferreira-2023-his/original.pdf",
+   "sha": "1561eb2ca1fbb998",
+   "paginas": "116",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/maricato-2000-urbanismo-periferia-globalizada.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Erminia Maricato3.pdf",
+   "sha": "0200d0273608923e",
+   "paginas": "13",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/maricato-2003-metropole-legislacao-desigualdade.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Erminia Maricato2.pdf",
+   "sha": "f0a392b25334b66d",
+   "paginas": "17",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/maricato-2011-metropoles-desgovernadas.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/download (1).pdf",
+   "sha": "8b9ebf073dbdb0a8",
+   "paginas": "16",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/oliveira-2020-meio-construido-jane-jacobs.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Jane Jacobs2.pdf",
+   "sha": "0d6c242cec5e84f9",
+   "paginas": "14",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/porangaba-2020-habitacao-baixa-renda.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Alexsandro Tenório Porangaba.pdf",
+   "sha": "0e3cfbf9bb7af4ef",
+   "paginas": "19",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/ribeiro-1999-origens-habitacao-social-bonduki.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/crisleme,+16-ribeiro.pdf",
+   "sha": "a0feb7bbf02ce82e",
+   "paginas": "3",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/rolnik-1999-exclusao-territorial-violencia.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/RAQUEL ROLNIK.pdf",
+   "sha": "f33fe3d87b95fe74",
+   "paginas": "12",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/rolnik-costa-2007-pensar-cidade-todos.md",
+   "gaveta": "politica-habitacional",
+   "regime": "custodia-parcial",
+   "arquivo": null,
+   "sha": null,
+   "paginas": null,
+   "nota": "binário tem 4 das 8 páginas da entrevista (24-27 de 24-31); as páginas 28-31 não estão em custódia",
+   "correcao": null
+  },
+  {
+   "rel": "politica-habitacional/simoes-leder-2024-assentamento-seriado.md",
+   "gaveta": "politica-habitacional",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-simoes-leder-habitacao-seriada/original.pdf",
+   "sha": "8923a32550331829",
+   "paginas": "35",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/agriculturas-2007-organizacoes-locais-desenvolvimento.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/04-revista-agriculturas-v-4-n-2-jul-2007-or-revista-agriculturas-v-4-n-2-jul-2007-organizacoes.pdf",
+   "sha": "3d3ea023cdbe583d78ebecb384116a7106e3f8713ce16aafeed991f9d8f5b035",
+   "paginas": "36",
+   "nota": "binário correto localizado e conferido em 2026-12-04",
+   "correcao": "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/agroecologia-soberania-alimentar-pds-mario-lago-2024.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-agroecologia-soberania-alimentar-pds-mario-lago/original.pdf",
+   "sha": "ed49ee106f7f32af",
+   "paginas": "5",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/ecovida-caderno-certificacao-participativa-2004.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/agroecologia-ecovida-20261117/ecovida-2004-caderno-certificacao-participativa.pdf",
+   "sha": "af1111a8c8538b55",
+   "paginas": "48",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/hillenkamp-et-al-2025-raizes-da-resistencia.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/15-raizes-da-resistencia-construindo-territ-raizes-da-resistencia-construindo-territorios-femi.pdf",
+   "sha": "288cf7533fbdb2bd",
+   "paginas": "306",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/lobo-et-al-2018-varal-produtivo-agroecologico.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2018-lobo-varal-produtivo-agroecologico/original.pdf",
+   "sha": "bf1cb0c1e9c8c892",
+   "paginas": "6",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/lopes-et-al-2018-enriquecimento-500-quintais.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/38-paulo-rogerio-lopes-et-al-19-autores-enriquecimento-de-500-quintais-produtivos-com-espe.pdf",
+   "sha": "db454f56419c7b3aed545d84eb462c56d2e3ffad9dddb83d5a2ee11268b0ffd8",
+   "paginas": "12",
+   "nota": "binário correto localizado e conferido em 2026-12-04",
+   "correcao": "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/machin-sosa-et-al-2012-revolucao-agroecologica.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2012-machin-sosa-revolucao-agroecologica-anap-cuba/original.pdf",
+   "sha": "cf2fc80e2f0cf386",
+   "paginas": "153",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2023-marchetti-escola-egidio-brunetto-bioinsumos/original.pdf",
+   "sha": "6ed17edeaaf4a397",
+   "paginas": "21",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/miccolis-et-al-2016-restauracao-ecologica-safs.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2016-miccolis-restauracao-ecologica-safs/original.pdf",
+   "sha": "27783eb4143cb7c1",
+   "paginas": "266",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/nascimento-et-al-2018-producao-agroecologica-assentamentos.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "referencia-bibliografica",
+   "arquivo": null,
+   "sha": null,
+   "paginas": null,
+   "nota": "nenhum binário localizado no disco; a ficha citava o PDF dos quintais produtivos 2024, que é outra obra",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/oliveira-2003-critica-razao-dualista.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2003-oliveira-critica-razao-dualista-resenha/original.pdf",
+   "sha": "f24e82476bdbbf89",
+   "paginas": "5",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/petersen-et-al-2017-metodo-analise-agroecossistemas.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/12-paulo-petersen-luciano-marcal-da-silveir-metodo-de-analise-economico-ecologica-de-agroecoss.pdf",
+   "sha": "e6d9dca0fbadb0f9e41f980acaaa98596420e7393d3927aba9e3729f58bf9250",
+   "paginas": "250",
+   "nota": "binário correto localizado e conferido em 2026-12-04",
+   "correcao": "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/petrone-1966-baixada-ribeira.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/51-pasquale-petrone-a-baixada-do-ribeira-estudo-de-geografia-humana.pdf",
+   "sha": "30d2269a690b8682",
+   "paginas": "432",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/promovendo-soberania-alimentar-dois-riachoes-2024.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-promovendo-soberania-alimentar-dois-riachoes/original.pdf",
+   "sha": "827e4bb1e60544c0",
+   "paginas": "6",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/quintais-produtivos-assentamentos-agroecologicos-2024.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-quintais-produtivos-assentamentos-agroecologicos/original.pdf",
+   "sha": "ec1a359e1a2faa99",
+   "paginas": "6",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/reca-fgv-2016-conexao-local.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/28-francisco-raniere-moreira-da-silva-naila-relatorio-final-projeto-conexao-local-projeto-reca.pdf",
+   "sha": "768cb8c150cc84d3",
+   "paginas": "21",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/40-alfredo-alejandro-gugliano-fabio-rycheck-espacos-participativos-em-projetos-cooperativos-su.pdf",
+   "sha": "08fc63b32708cc97",
+   "paginas": "19",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/reca-usp-pecuaria-safs.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/43-silvio-brienza-junior-rosana-quaresma-ma-sistemas-agroflorestais-na-amazonia-brasileira-ana.pdf",
+   "sha": "2cebac53eb3503c4",
+   "paginas": "10",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/siliprandi-2009-mulheres-agroecologia.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "referencia-bibliografica",
+   "arquivo": null,
+   "sha": null,
+   "paginas": null,
+   "nota": "o único PDF existente é o resumo de 3 páginas (Siliprandi 2011); a tese de 2009 não está no disco",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/07-emma-cademartori-siliprandi-mulheres-e-agroecologia-a-construcao-de-novos-suje.pdf",
+   "sha": "ae16cd9bf57d1540",
+   "paginas": "3",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/souza-et-al-2014-ferramentas-participativas.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2014-souza-ferramentas-participativas-pirituba-sepe/original.pdf",
+   "sha": "f79b2fddab3f159d",
+   "paginas": "14",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/souza-schneider-2022-internalizacao-soberania-alimentar.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-souza-schneider-internalizacao-soberania-alimentar/original.pdf",
+   "sha": "e652806c2c06982a",
+   "paginas": "34",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "reforma-agraria-agrofloresta/tome-acu-barros-homma-2009-percepcao.md",
+   "gaveta": "reforma-agraria-agrofloresta",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/23-andrea-vieira-lourenco-de-barros-alfredo-percepcao-dos-agricultores-nipo-brasileiros-do-mun.pdf",
+   "sha": "1d55ab89f9347cec",
+   "paginas": "5",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "respaldo-academico/perfil-leticia-medeiros-araujo.md",
+   "gaveta": "respaldo-academico",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf",
+   "sha": "0c0037760870a02e",
+   "paginas": "16",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "respaldo-academico/perfil-ludmila-correia.md",
+   "gaveta": "respaldo-academico",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf",
+   "sha": "e14880dd395cd510",
+   "paginas": "17",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "respaldo-academico/perfil-sonaira-silva.md",
+   "gaveta": "respaldo-academico",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/sonaira-silva/2017-tese-dinamica-incendios-acre.pdf",
+   "sha": "629c3d5d33992ad8",
+   "paginas": "130",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "soberania-social/furtado-1959-formacao-economica-do-brasil.md",
+   "gaveta": "soberania-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf",
+   "sha": "9b616675c8a013a5",
+   "paginas": "267",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "soberania-social/ipea-atlas-violencia-2024.md",
+   "gaveta": "soberania-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/atlas-violencia-2024.pdf",
+   "sha": "fb858b4777eba3da",
+   "paginas": "132",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "soberania-social/ipea-como-construir-politicas-publicas.md",
+   "gaveta": "soberania-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/ipea-como-construir-politicas-publicas-2ed.pdf",
+   "sha": "35119875b20400ec",
+   "paginas": "242",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "soberania-social/marini-1973-dialectica-da-dependencia.md",
+   "gaveta": "soberania-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/marini-1973-dialetica-dependencia.pdf",
+   "sha": "62801e03439a488e",
+   "paginas": "80",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "soberania-social/rousseau-1755-discurso-desigualdade.md",
+   "gaveta": "soberania-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Takwara/bruto/gaveta-graeber-wengrow/originais/PR-PDF-49.pdf",
+   "sha": "018aadc2fc87346a",
+   "paginas": "14",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  },
+  {
+   "rel": "soberania-social/rousseau-1762-contrato-social.md",
+   "gaveta": "soberania-social",
+   "regime": "pagina-de-original",
+   "arquivo": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1762-du-contrat-social.pdf",
+   "sha": "3ecafea343ab07ff",
+   "paginas": "262",
+   "nota": "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto",
+   "correcao": null
+  }
+ ]
+}

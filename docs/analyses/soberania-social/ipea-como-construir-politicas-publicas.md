@@ -23,6 +23,11 @@ assistencia_documental: agente de IA, sujeito a revisão humana
 escopo_do_eixo: dentro
 motivo_escopo: "política pública é a tese central; é o manual do próprio eixo"
 fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/ipea-como-construir-politicas-publicas-2ed.pdf"
+arquivo_sha256: "35119875b20400ec"
+arquivo_paginas: 242
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 ---
 
 # Como construir políticas públicas — Antonio Lassance (Ipea, 2026)

@@ -23,6 +23,11 @@ assistencia_documental: agente de IA, sujeito a revisão humana
 escopo_do_eixo: dentro
 motivo_escopo: "tese central de desigualdade/política"
 fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/atlas-violencia-2024.pdf"
+arquivo_sha256: "fb858b4777eba3da"
+arquivo_paginas: 132
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 ---
 
 # Atlas da Violência 2024 — Ipea e FBSP

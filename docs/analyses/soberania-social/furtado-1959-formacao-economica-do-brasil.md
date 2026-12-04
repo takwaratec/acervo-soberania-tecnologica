@@ -19,10 +19,13 @@ data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
 regime_de_custodia: pagina-de-original
-nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 escopo_do_eixo: dentro
 motivo_escopo: "tese central de desigualdade/política"
 fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+arquivo_sha256: "9b616675c8a013a5"
+arquivo_paginas: 267
 ---
 
 # Formação Econômica do Brasil — Celso Furtado (1959)

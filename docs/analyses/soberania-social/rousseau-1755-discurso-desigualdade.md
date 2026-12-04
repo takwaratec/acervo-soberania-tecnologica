@@ -23,6 +23,11 @@ assistencia_documental: agente de IA, sujeito a revisão humana
 escopo_do_eixo: dentro
 motivo_escopo: "tese central de desigualdade/política"
 fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/gaveta-graeber-wengrow/originais/PR-PDF-49.pdf"
+arquivo_sha256: "018aadc2fc87346a"
+arquivo_paginas: 14
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 ---
 
 # Discurso sobre a origem da desigualdade — Rousseau (1755)

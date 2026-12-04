@@ -23,6 +23,11 @@ assistencia_documental: agente de IA, sujeito a revisão humana
 escopo_do_eixo: dentro
 motivo_escopo: "tese central de desigualdade/política"
 fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/marini-1973-dialetica-dependencia.pdf"
+arquivo_sha256: "62801e03439a488e"
+arquivo_paginas: 80
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 ---
 
 # Dialéctica de la dependencia — Ruy Mauro Marini (1973)
