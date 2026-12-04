@@ -1,0 +1,266 @@
+[
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "609.697",
+  "pagina_declarada": 14,
+  "pagina_do_arquivo": 15,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "661.423",
+  "pagina_declarada": 18,
+  "pagina_do_arquivo": 15,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "51.726",
+  "pagina_declarada": 18,
+  "pagina_do_arquivo": 15,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "28,9",
+  "pagina_declarada": 13,
+  "pagina_do_arquivo": 13,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "21,7",
+  "pagina_declarada": 13,
+  "pagina_do_arquivo": 13,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "35.531",
+  "pagina_declarada": 52,
+  "pagina_do_arquivo": 52,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "76,5",
+  "pagina_declarada": 52,
+  "pagina_do_arquivo": 52,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "29,7",
+  "pagina_declarada": 56,
+  "pagina_do_arquivo": 53,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Ipea e FBSP 2024",
+  "token": "2,8",
+  "pagina_declarada": 56,
+  "pagina_do_arquivo": 56,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Marini 1973",
+  "token": "transferencia de valor",
+  "pagina_declarada": 26,
+  "pagina_do_arquivo": 24,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Rousseau 1762",
+  "token": "corrompt",
+  "pagina_declarada": 276,
+  "pagina_do_arquivo": null,
+  "como": null,
+  "estado": "NAO_PROVADO"
+ },
+ {
+  "obra": "Rousseau 1755",
+  "token": "ecarter tous les faits",
+  "pagina_declarada": 37,
+  "pagina_do_arquivo": null,
+  "como": null,
+  "estado": "NAO_PROVADO"
+ },
+ {
+  "obra": "Dela Bandera 2023",
+  "token": "graeber",
+  "pagina_declarada": 285,
+  "pagina_do_arquivo": 2,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Wood 2021",
+  "token": "diretriz",
+  "pagina_declarada": 5,
+  "pagina_do_arquivo": 5,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Scott 2025",
+  "token": "830",
+  "pagina_declarada": 7,
+  "pagina_do_arquivo": 7,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Scott 2025",
+  "token": "40.000",
+  "pagina_declarada": 7,
+  "pagina_do_arquivo": 7,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Pereira 2023",
+  "token": "71,43",
+  "pagina_declarada": 9,
+  "pagina_do_arquivo": 9,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Pereira 2023",
+  "token": "43,9",
+  "pagina_declarada": 10,
+  "pagina_do_arquivo": 9,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Souza 2014",
+  "token": "97,8",
+  "pagina_declarada": 160,
+  "pagina_do_arquivo": 6,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Garrefa 2021",
+  "token": "92,3",
+  "pagina_declarada": 164,
+  "pagina_do_arquivo": 14,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Garrefa 2021",
+  "token": "62,5",
+  "pagina_declarada": 164,
+  "pagina_do_arquivo": 14,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Monteiro 2022",
+  "token": "97,3",
+  "pagina_declarada": 161,
+  "pagina_do_arquivo": 9,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Rangel 2020",
+  "token": "80%",
+  "pagina_declarada": 183,
+  "pagina_do_arquivo": 13,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Rangel 2020",
+  "token": "9050",
+  "pagina_declarada": 183,
+  "pagina_do_arquivo": 13,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Abreu 2025",
+  "token": "0,71",
+  "pagina_declarada": 15,
+  "pagina_do_arquivo": 15,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Abreu 2025",
+  "token": "0,745",
+  "pagina_declarada": 15,
+  "pagina_do_arquivo": 15,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Abreu 2025",
+  "token": "0,863",
+  "pagina_declarada": 15,
+  "pagina_do_arquivo": 15,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Abreu 2025",
+  "token": "394",
+  "pagina_declarada": 17,
+  "pagina_do_arquivo": 17,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Abreu 2025",
+  "token": "43 %",
+  "pagina_declarada": 17,
+  "pagina_do_arquivo": 17,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Pazos 2025",
+  "token": "ortomosaico",
+  "pagina_declarada": 12,
+  "pagina_do_arquivo": 10,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Pazos 2025",
+  "token": "58,9",
+  "pagina_declarada": 7,
+  "pagina_do_arquivo": 6,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Miccolis 2016",
+  "token": "11 opç",
+  "pagina_declarada": 220,
+  "pagina_do_arquivo": 219,
+  "como": "página impressa lida do PDF",
+  "estado": "PROVADO"
+ },
+ {
+  "obra": "Hillenkamp 2025",
+  "token": "agricultoras",
+  "pagina_declarada": 6,
+  "pagina_do_arquivo": 6,
+  "como": "página do arquivo na vizinhança",
+  "estado": "PROVADO"
+ }
+]

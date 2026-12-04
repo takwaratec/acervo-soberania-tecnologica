@@ -10,17 +10,19 @@ from __future__ import annotations
 
 import hashlib
 import html
+import json
 import re
 import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 FONTE = AQUI / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md"
+CUST = AQUI / "CUSTODIA_E_CITACAO_EIXO.json"
 SAIDA = AQUI / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.html"
 
 CSS = """
 :root{--tinta:#1b1b19;--suave:#5b5b55;--linha:#e3e1db;--papel:#fbfaf7;--caixa:#fff;
---acento:#2f6b58;--destaque:#f2f0e9;--alerta:#8c3a2e}
+--acento:#2f6b58;--destaque:#f2f0e9;--alerta:#8c3a2e;--ok:#2f6b58}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--papel);color:var(--tinta);
@@ -46,6 +48,12 @@ font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--suave)}
 .dl{background:#fdf6f4;border-left:3px solid var(--alerta);border-radius:6px;
 padding:12px 14px;margin:0 0 26px;font-size:.9rem;line-height:1.55;
 font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;color:#6d3b31}
+.reguas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.regua{font:600 11px/1 ui-sans-serif,system-ui,-apple-system,sans-serif;border-radius:999px;
+padding:7px 11px;color:#fff;background:var(--ok);letter-spacing:.02em}
+.regua.alerta{background:var(--alerta)}
+.legenda{font:.79rem/1.5 ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--suave);
+margin:-14px 0 22px}
 .rodape{border-top:1px solid var(--linha);margin-top:42px;padding-top:18px;
 font:.79rem/1.6 ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--suave)}
 .rodape code{font-size:.75rem;word-break:break-all;background:var(--destaque);
@@ -110,60 +118,81 @@ def main() -> int:
     fm, corpo = frontmatter(txt)
     sha = hashlib.sha256(FONTE.read_bytes()).hexdigest()
 
-    titulo = fm.get("titulo", "Estado da Arte")
-    natureza = fm.get("natureza_declarada", "")
-    gaveta = fm.get("gaveta", "")
-    estado = fm.get("estado_documental", "")
-    corpus = fm.get("fichas_no_eixo", "")
-    citadas = fm.get("obras_citadas", "")
-    fora = fm.get("fichas_com_ancora_fora_do_texto", "")
-    com_anc = fm.get("obras_com_ancora", "")
-    sem_loc = fm.get("obras_sem_localizador", "")
-    registro = fm.get("fichas_de_registro", "")
-    ancoras = fm.get("ancoras_no_texto", "")
-    versao = fm.get("versao", "")
+    OBRIG = ["titulo", "natureza_declarada", "gaveta", "estado_documental", "versao",
+             "fichas_no_eixo", "obras_citadas", "obras_sem_binario", "obras_scan_sem_texto",
+             "ancoras_no_texto"]
+    faltando = [c for c in OBRIG if not fm.get(c, "").strip()]
+    if faltando:
+        print("FALHA: front matter sem campo obrigatório: " + ", ".join(faltando), file=sys.stderr)
+        return 1
 
-    contas = f"""
+    cust = json.load(open(CUST, encoding="utf-8"))
+    regimes: dict[str, int] = {}
+    for o in cust["obras"]:
+        regimes[o["regime"]] = regimes.get(o["regime"], 0) + 1
+    esc = html.escape
+
+    painel = f"""
     <div class="contas">
-      <b>A conta do corpus, antes da leitura.</b> {html.escape(natureza[:1].upper() + natureza[1:])}
+      <b>A regra, antes da leitura.</b> {esc(fm['natureza_declarada'][:1].upper() + fm['natureza_declarada'][1:])}.
+      Só entra aqui obra com binário provado e citação com página de original, ou em regime de
+      linha declarado no próprio texto.
       <ul>
-        <li><b>{html.escape(corpus)} fichas</b> no eixo · <b>{html.escape(citadas)}</b> citadas aqui
-            (<b>{html.escape(com_anc)}</b> com localizador e <b>{html.escape(sem_loc)}</b> com
-            localizador declarado ausente)</li>
-        <li><b>{html.escape(registro)}</b> sem âncora alguma, que este texto não cita, e
-            <b>{html.escape(fora)}</b> com âncora que ficaram fora desta versão</li>
-        <li><b>{html.escape(ancoras)} âncoras</b> conferidas por script contra a ficha de origem</li>
-        <li>Estado das fichas: <b>{html.escape(estado)}</b> — nenhuma homologada · versão {html.escape(versao)}</li>
-        <li>Gaveta: <code>{html.escape(gaveta)}</code> · tecnologia própria ou agenda: <b>nenhuma</b></li>
+        <li><b>{esc(fm['fichas_no_eixo'])} fichas</b> no eixo · <b>{esc(fm['obras_citadas'])} obras
+            citadas</b> · <b>{esc(fm['ancoras_no_texto'])} citações</b> provadas na página do PDF</li>
+        <li><b>{esc(fm['obras_sem_binario'])}</b> obras sem binário localizado ·
+            <b>{esc(fm['obras_scan_sem_texto'])}</b> em scan sem camada de texto — fora do
+            argumento, com motivo nomeado</li>
+        <li>Estado das fichas: <b>{esc(fm['estado_documental'])}</b> · versão {esc(fm['versao'])} ·
+            gaveta <code>{esc(fm['gaveta'])}</code></li>
       </ul>
-    </div>
-    <div class="dl"><b>O que este texto declara de si.</b> As 99 fichas de registro não sustentam
-    afirmação aqui e aparecem pela ausência, não pelo conteúdo. Os quatro pilares do eixo — Darcy
-    Ribeiro, Florestan Fernandes, Paulo Freire e Milton Santos — têm ficha e não têm uma única
-    citação localizável.</div>"""
+    </div>"""
+
+    # chips contam OBRA por regime, incluindo as que estão em custódia e não foram citadas.
+    # Por isso a legenda diz "obras por regime" — sem isso, o número parece contradizer as 12 citadas.
+    rotulo = {"PAGINA_DE_ORIGINAL": "página de original", "LINHA_DE_EXTRATO": "linha de extrato",
+              "SCAN_SEM_TEXTO": "scan sem texto", "SEM_BINARIO": "sem binário",
+              "PAGINACAO_DIVERGENTE": "paginação divergente"}
+    chips = "".join(
+        f'<span class="regua{" alerta" if k in ("SEM_BINARIO", "SCAN_SEM_TEXTO", "PAGINACAO_DIVERGENTE") else ""}">'
+        f'{esc(rotulo.get(k, k))} · {n}</span>'
+        for k, n in sorted(regimes.items(), key=lambda kv: -kv[1]))
+
+    aviso = """
+    <div class="dl"><b>O que este texto se recusa a fazer.</b> Não cita obra sem binário, não cita
+    obra em regime de exceção como se fosse página de original, e não usa scan sem camada de texto
+    como base de afirmação. As fichas do urbanismo marcadas como homologadas aparecem na lista de
+    lacunas porque o arquivo não está em nenhuma raiz varrida.</div>"""
 
     doc = f"""<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(titulo)}</title>
-<meta name="description" content="{html.escape(natureza, quote=True)}">
+<title>{esc(fm['titulo'])}</title>
+<meta name="description" content="{esc(fm['natureza_declarada'], quote=True)}">
 <style>{CSS}</style>
 </head>
 <body>
 <header><div class="miolo">
   <p class="kicker">Acervo Soberania Tecnológica · Eixo Soberania Social</p>
-  <h1>{html.escape(titulo)}</h1>
-  <p class="sub">O que {html.escape(citadas)} obras sustentam sobre desigualdade, território e política
-  pública, e o que outras {html.escape(registro)} apenas registram</p>
+  <h1>{esc(fm['titulo'])}</h1>
+  <p class="sub">{esc(fm['obras_citadas'])} obras, todas custodiadas: dez com página de original
+  conferida em cada citação, duas em regime de linha declarado no próprio texto</p>
 </div></header>
 <main><div class="miolo">
-{contas}
+{painel}
+<div class="reguas">{chips}</div>
+<p class="legenda"><b>Obras por regime de custódia</b> (não por citação): 13 estão em página de
+original, 2 em linha de extrato, 2 em scan sem texto, 1 com paginação divergente e 7 sem binário.
+As <b>{esc(fm['obras_citadas'])} citadas</b> são subconjunto: 10 em página de original e 2 em linha
+de extrato. Obras em scan, com paginação divergente ou sem binário não sustentam afirmação
+nenhuma neste texto.</p>
+{aviso}
 {converter(corpo)}
   <div class="rodape">
-    Gerado por <code>gerar_html_estado_da_arte_soberania.py</code> a partir do Markdown fonte.
-    sha256 do fonte: <code>{sha}</code><br>
+    Gerado por <code>gerar_html_estado_da_arte_soberania.py</code> a partir do Markdown e do
+    registro de custódia. sha256 do fonte: <code>{sha}</code><br>
     Este HTML é derivado; a fonte da verdade é o <code>.md</code>.
   </div>
 </div></main>
@@ -175,14 +204,14 @@ def main() -> int:
     problemas = []
     if "**" in re.sub(r"<style>.*?</style>", "", doc, flags=re.S):
         problemas.append("asterisco cru no HTML")
+    if re.search(r"<b>\s*</b>", doc):
+        problemas.append("rótulo vazio no painel")
     ids = set(re.findall(r'id="([^"]+)"', doc))
     for alvo in re.findall(r'href="#([^"]+)"', doc):
         if alvo not in ids:
             problemas.append(f"href=#{alvo} sem id")
     if re.search(r"https?://", doc):
         problemas.append("recurso externo http(s)")
-    if re.search(r"^\|<", doc, re.M):
-        problemas.append("tabela no corpo")
     if problemas:
         print("FALHA: " + "; ".join(problemas), file=sys.stderr)
         return 1

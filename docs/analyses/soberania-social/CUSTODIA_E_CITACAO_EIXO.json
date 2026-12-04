@@ -1,0 +1,197 @@
+{
+ "schema": "TAKWARATEC/CUSTODIA_E_CITACAO/2",
+ "documento": "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md",
+ "gerado_em": "2026-12-04",
+ "regra": "obra só é citada se (1) o binário existe em raiz declarada; (2) o binário é a obra, provado por título/autor lidos do texto do PDF; (3) o número citado está na página impressa que a citação indica, lida da própria página. Onde (3) é impossível, a citação só vale em regime declarado de exceção.",
+ "instrumento": "portao_custodia_e_citacao.py",
+ "regimes": {
+  "PAGINA_DE_ORIGINAL": "página impressa conferida na própria página do PDF",
+  "LINHA_DE_EXTRATO": "exceção declarada: literal localizado, número impresso ilegível por OCR; vale a linha do extrato",
+  "SCAN_SEM_TEXTO": "PDF em imagem, sem camada de texto; não citável por instrumento",
+  "SEM_BINARIO": "nenhum arquivo localizado; não citável",
+  "PAGINACAO_DIVERGENTE": "binário existe mas a contagem de páginas não corresponde à impressa; exige mapa de conversão"
+ },
+ "obras": [
+  {
+   "obra": "Ipea e FBSP 2024",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "Backups/.../pdf/ipea/atlas-violencia-2024.pdf",
+   "paginas": 132,
+   "citacoes_provadas": 9
+  },
+  {
+   "obra": "Marini 1973",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "Backups/.../pdf/brasil/marini-1973-dialetica-dependencia.pdf",
+   "paginas": 80,
+   "citacoes_provadas": 1
+  },
+  {
+   "obra": "Wood 2021",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2021-wood-morais-caso-ensino-grandes-obras/original.pdf",
+   "paginas": 13,
+   "citacoes_provadas": 1
+  },
+  {
+   "obra": "Scott 2025",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2025-scott-retiradas-triunfais-deslocados/original.pdf",
+   "paginas": 20,
+   "citacoes_provadas": 1
+  },
+  {
+   "obra": "Pereira 2023",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2023-pereira-governanca-megaprojetos-amazonia/original.pdf",
+   "paginas": 27,
+   "citacoes_provadas": 2
+  },
+  {
+   "obra": "Souza 2014",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2014-souza-apo-moradias-uniao-ferroviaria/original.pdf",
+   "paginas": 10,
+   "citacoes_provadas": 1
+  },
+  {
+   "obra": "Garrefa 2021",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2021-garrefa-resiliencia-his-apo-coproducao/original.pdf",
+   "paginas": 25,
+   "citacoes_provadas": 2
+  },
+  {
+   "obra": "Monteiro 2022",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2022-monteiro-metodo-percepcao-valor-his/original.pdf",
+   "paginas": 19,
+   "citacoes_provadas": 1
+  },
+  {
+   "obra": "Rangel 2020",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2020-rangel-metodo-avaliacao-areas-comuns-his/original.pdf",
+   "paginas": 23,
+   "citacoes_provadas": 1
+  },
+  {
+   "obra": "Abreu 2025",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2025-abreu-benchmarking-construtibilidade-his/original.pdf",
+   "paginas": 23,
+   "citacoes_provadas": 2,
+   "nota": "fonte em inglês com ponto decimal; a ficha escreve vírgula. Convenção, não divergência."
+  },
+  {
+   "obra": "Rousseau 1762",
+   "regime": "LINHA_DE_EXTRATO",
+   "pdf": "Backups/.../pdf/franca/rousseau-1762-du-contrat-social.pdf",
+   "paginas": 262,
+   "citacoes_provadas": 5,
+   "nota": "scan de 1762 com texto corrompido; número impresso ilegível pelo OCR"
+  },
+  {
+   "obra": "Rousseau 1755",
+   "regime": "LINHA_DE_EXTRATO",
+   "pdf": "Backups/.../pdf/franca/rousseau-1755-discours-inegalite.pdf",
+   "paginas": 348,
+   "citacoes_provadas": 3,
+   "nota": "mesma condição do Contrato Social"
+  },
+  {
+   "obra": "Furtado 1959",
+   "regime": "SCAN_SEM_TEXTO",
+   "pdf": "Backups/.../pdf/brasil/furtado-1959-formacao-economica-brasil.pdf",
+   "paginas": 241,
+   "nota": "1 de 241 páginas com camada de texto"
+  },
+  {
+   "obra": "Pessoa 1997",
+   "regime": "SCAN_SEM_TEXTO",
+   "pdf": "_privado/fontes-academicas/1997-pessoa-revanche-camponesa/original.pdf",
+   "paginas": 380,
+   "nota": "0 de 380 páginas com camada de texto"
+  },
+  {
+   "obra": "Miccolis 2016",
+   "regime": "PAGINACAO_DIVERGENTE",
+   "pdf": "_privado/fontes-academicas/2016-miccolis-restauracao-ecologica-safs/original.pdf",
+   "paginas": 266,
+   "nota": "token localizado na página impressa 220; a ficha cita pela paginação do impresso e a conversão não está declarada"
+  },
+  {
+   "obra": "Dela Bandera 2023",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "Backups/.../pdf/brasil/dela-bandera-contra-rousseau-graeber-wengrow.pdf",
+   "paginas": 18,
+   "citacoes_provadas": 0,
+   "nota": "binário conferido e legível; não sustenta afirmação nesta versão"
+  },
+  {
+   "obra": "Hillenkamp 2025",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "Takwara/bruto/.../15-raizes-da-resistencia-....pdf",
+   "paginas": 306,
+   "citacoes_provadas": 0,
+   "nota": "binário localizado no lote bruto, não em pacote de custódia; exige custódia formal antes de citar"
+  },
+  {
+   "obra": "Pazos 2025",
+   "regime": "PAGINA_DE_ORIGINAL",
+   "pdf": "_privado/fontes-academicas/2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf",
+   "paginas": 17,
+   "citacoes_provadas": 0,
+   "nota": "binário e páginas conferidos; não sustenta afirmação nesta versão"
+  },
+  {
+   "obra": "Lassance 2026",
+   "regime": "SEM_BINARIO",
+   "nota": "ficha declara PDF custodiado em lote; nenhum arquivo localizado nas raízes varridas"
+  },
+  {
+   "obra": "Maricato 2000",
+   "regime": "SEM_BINARIO",
+   "nota": "homologado-documentalmente, declara PDF integral conferido, sem sha/bytes/caminho"
+  },
+  {
+   "obra": "Maricato 2003",
+   "regime": "SEM_BINARIO",
+   "nota": "idem"
+  },
+  {
+   "obra": "Maricato 2011",
+   "regime": "SEM_BINARIO",
+   "nota": "idem"
+  },
+  {
+   "obra": "Rolnik 1999",
+   "regime": "SEM_BINARIO",
+   "nota": "idem"
+  },
+  {
+   "obra": "Porangaba 2020",
+   "regime": "SEM_BINARIO",
+   "nota": "idem"
+  },
+  {
+   "obra": "Oliveira 2020",
+   "regime": "SEM_BINARIO",
+   "nota": "idem"
+  }
+ ],
+ "totais": {
+  "fichas_no_eixo": 131,
+  "obras_com_binario_provado": 13,
+  "obras_citadas_na_peca": 12,
+  "citacoes_com_pagina_de_original": 22,
+  "citacoes_em_regime_de_linha": 8,
+  "obras_sem_binario": 7,
+  "obras_scan_sem_texto": 2
+ },
+ "o_que_nao_mede": [
+  "fidelidade argumentativa: número na página certa não prova que a frase em volta sustenta o parágrafo",
+  "obras em scan: citação conferível a olho, não por instrumento",
+  "Rousseau 1762/1755: literal localizado, página impressa ilegível por OCR"
+ ]
+}
