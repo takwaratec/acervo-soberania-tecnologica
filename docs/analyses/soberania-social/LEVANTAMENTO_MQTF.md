@@ -74,21 +74,39 @@ E o dossiê tem uma pasta `04_REGENCIA_CIENTIFICA/01_CREDENCIAIS_CIENTIFICAS/` c
 bioeconomia, tecnologia social, gênero e trabalho. É ali que está a "leitura interessante" das
 mestras e doutoras que você mencionou — **como ficha de credencial, não como artigo publicado**.
 
-## 4. O que eu preciso de você para avançar
+## 4. O que ficou pendente, e o que foi resolvido depois
 
-Três coisas, e cada uma muda o resultado:
+_(Esta seção foi escrita quando eu ainda pedia informação. O item 1 foi resolvido na mesma data; os
+demais seguem abertos.)_
 
-1. **Onde estão os estudos do Jordão, Juruá e Rio Branco?** Não estão neste repositório. Se estiverem
-   num drive ou em outro disco, o caminho. Se forem relatórios de campo não digitalizados, isso é
-   regime de leitura humana e muda a citação.
-2. **As mestras e doutoras têm artigo publicado com DOI?** Nome e sobrenome de cada uma — os artigos
-   de acesso aberto eu adquiro como fiz com as quatro de hoje. Sem DOI, o que existe é ficha de
-   credencial, e ficha de credencial não é fonte do eixo.
-3. **O DIAG_009 pode ir para o acervo como está?** Ele é um documento de projeto, com números sem
-   fonte. A minha recomendação é **não** incorporá-lo ao estado da arte; em vez disso, usar os três
-   números como **pista de busca** na fonte oficial e citar a oficial.
+1. ~~Onde estão os estudos do Jordão, Juruá e Rio Branco?~~ **Resolvido em 2026-12-04**: nunca foram
+   digitalizados, o soberano não tem os físicos, e **não se cita** (ver seção 6).
+2. **As mestras e doutoras têm artigo publicado com DOI?** Cinco nomes confirmados no repositório;
+   três obras adquiridas (Cruz e Carvalho 2025, Ferko 2025, Carvalho 2020). Faltam o identificador do
+   artigo de Cruz (2008) e do trabalho de ACV de Letícia Medeiros Araújo — sem DOI, busca por autor
+   devolve homônimos e não há como adquirir com segurança.
+3. ~~O DIAG_009 pode ir para o acervo como está?~~ **Resolvido**: não. Dois dos três números não
+   existem em fonte oficial e o terceiro foi convertido de taxa em percentual — ver
+   `NUMEROS_DIAG009_CONFERIDOS.md`.
 
-## 5. O que já está decidido e não depende de resposta
+## 5. Decisão do soberano sobre Jordão, Juruá e Rio Branco (2026-12-04)
+
+Os estudos **nunca foram digitalizados** e o soberano não tem os dados físicos. A decisão é direta:
+
+> «Não havendo fontes externas com essa medição, nós não citaremos.»
+
+Fica encerrado o assunto no eixo. Não há o que adquirir, não há regime de leitura humana a declarar, e
+nenhuma afirmação sobre violência de gênero, saneamento ou bioeconomia **nesses territórios
+específicos** entrará no estado da arte por esta via. Se um dia a fonte externa aparecer — relatório de
+órgão, tese depositada, dado de secretaria estadual —, ela entra pela régua normal: binário em
+custódia, página conferida, e só então citação.
+
+**O que continua valendo** é a medição regional que tem fonte em custódia: o relatório do Unicef sobre
+a Amazônia Legal (ver `NUMEROS_DIAG009_CONFERIDOS.md`). Ele fala da região e dos municípios de faixa de
+fronteira, **não** do Jordão, do Juruá ou de Rio Branco em particular — e é assim que será citado, sem
+estender o alcance do dado.
+
+## 6. O que já está decidido e não depende de resposta
 
 - O repositório entra como **fonte de biografia institucional**, não como corpus de estado da arte.
 - Nada do DIAG_009 é citado com número até a fonte oficial ser localizada.

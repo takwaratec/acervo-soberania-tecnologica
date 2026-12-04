@@ -20,6 +20,9 @@ categoria_no_eixo: mecanismo — como a perda no intercâmbio é compensada sobr
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+escopo_do_eixo: dentro
+motivo_escopo: "tese central de desigualdade/política"
+fila_reprocessamento_r4: "sim"
 ---
 
 # Dialéctica de la dependencia — Ruy Mauro Marini (1973)

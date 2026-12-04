@@ -20,6 +20,9 @@ categoria_no_eixo: dado secundário
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+escopo_do_eixo: dentro
+motivo_escopo: "tese central de desigualdade/política"
+fila_reprocessamento_r4: "sim"
 ---
 
 # Atlas da Violência 2024 — Ipea e FBSP

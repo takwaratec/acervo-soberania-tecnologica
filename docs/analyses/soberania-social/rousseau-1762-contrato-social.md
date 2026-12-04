@@ -20,6 +20,9 @@ categoria_no_eixo: fundamento teórico — propriedade, vontade geral e soberani
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+escopo_do_eixo: dentro
+motivo_escopo: "contrato social: funda a pergunta da desigualdade legítima"
+fila_reprocessamento_r4: "sim"
 ---
 
 # Du contrat social — Jean-Jacques Rousseau (1762)
