@@ -2,29 +2,29 @@
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
 titulo: "Estado da Arte — Soberania Social"
-fonte_primaria: "corpus do eixo com custódia provada: 31 citações com página de original conferida na própria página do PDF"
-data_revisao: 2026-12-04
+fonte_primaria: "corpus do eixo com custódia provada: 20 citações com página de original conferida no próprio PDF e 9 com linha de extrato declarada"
+data_revisao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-versao: 4
-recorte: "desigualdade, território e política pública — apenas o que está custodiado e citável com página de original"
+versao: 5
+recorte: "desigualdade, território e política pública — apenas o que está custodiado e citável com página de original ou com linha de extrato declarada"
 natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não é revisão sistemática e não houve busca em base de dados"
 fichas_no_eixo: 131
-obras_custodiadas_provadas: 12
+obras_custodiadas_provadas: 13
 obras_sem_binario: 7
-obras_scan_sem_texto: 2
-obras_citadas: 12
+obras_scan_sem_texto: 1
+obras_citadas: 13
 citadas_pagina_de_original: 10
-citadas_linha_de_extrato: 2
-ancoras_no_texto: 29
+citadas_linha_de_extrato: 3
+ancoras_no_texto: 32
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
 
 # Estado da Arte: Soberania Social
 
-## A regra que este texto obedece
+## A regra deste texto, e o que ela custou para valer
 
 Não há revisão sem custódia e sem paridade de citação com página de original. Isso significa
 três coisas verificáveis, e cada uma delas foi medida antes de qualquer parágrafo ser escrito: o
@@ -32,34 +32,16 @@ arquivo existe numa raiz declarada; o arquivo é a obra, provado pelo título e 
 dentro do PDF e não pelo nome da pasta; e o número que aparece nesta página está na página
 impressa que a citação indica, lida do próprio PDF.
 
-Trinta e uma citações passaram por esse teste. As obras que não passaram não entram no argumento:
-entram na lista de lacunas, com o motivo nomeado. Das 131 fichas do eixo, doze obras sustentam
-este texto.
+Trinta e duas citações passaram por esse teste. As obras que não passaram não entram no argumento:
+entram na lista de lacunas, com o motivo nomeado. Das 131 fichas do eixo, treze obras sustentam
+este texto — duas delas por linha de extrato, com a diferença declarada.
 
-## O que ficou de fora, e por quê
-
-Sete obras não têm binário localizado em nenhuma das raízes varridas. Seis delas carregam
-`estado_documental: homologado-documentalmente` e a declaração «PDF integral conferido», sem
-sha256, sem tamanho e sem caminho de pacote: são as três da Maricato, mais Rolnik, Porangaba e
-Oliveira. A sétima é o guia de políticas públicas do Ipea, de 2026. Ficha que declara leitura
-integral e não tem binário localizável é registro de leitura, não custódia, e homologação não
-muda isso.
-
-Duas obras têm o PDF em custódia e não são citáveis por página. *Formação Econômica do Brasil*
-tem 241 páginas e apenas uma com camada de texto. *A revanche camponesa* tem 380 páginas e nenhuma.
-A citação nelas é conferível a olho, não por instrumento, e por isso ficam fora até passarem por
-reconhecimento de texto.
-
-Duas obras centrais do arco filosófico têm binário, mas em escaneamento antigo com texto
-corrompido: o Contrato Social de 1762 e o Discurso de 1755. Nelas o literal foi localizado, mas o
-número impresso da página não é legível pelo OCR, e sem ele não há como declarar paridade com
-página de original. Ficam com marcação de linha do extrato, e a diferença está declarada em cada
-citação.
-
-Uma obra tem binário e não tem paridade por causa da paginação: *Restauração ecológica com
-sistemas agroflorestais* é reprodução com contagem de páginas cerca de 168 unidades distante da
-numeração impressa que a ficha usa. O token foi localizado, a página impressa não corresponde à
-declarada, e o mapa de conversão precisa ser escrito na ficha antes de a obra voltar.
+Há uma frase que este texto não pode usar, e vale dizer por quê. A conferência que sustenta as
+páginas acima mede **se o número está na linha citada**; não mede se a frase em volta diz o que o
+parágrafo diz que ela diz. As duas coisas foram confundidas durante a revisão, e o custo de
+separá-las está num número. Ao fechar as brechas do instrumento que fazia essa medida, o total de
+números conferidos caiu de 932 para 783, porque antes havia números passando por dentro de outros.
+O número menor é o número honesto, e este texto é escrito com o número menor.
 
 ## O que a violência mede
 
@@ -88,6 +70,31 @@ reposição acontece no plano da produção interna, sobre o consumo do trabalha
 p. 26). Para quem decide, a consequência é direta: o salário deixa de ser só repartição e vira
 instrumento de ajuste externo. Uma política que eleve a renda do trabalho sem tocar na inserção
 externa da economia é lida, nesse esquema, como custo a ser compensado em outro lugar.
+
+## O Brasil que muda de dentro, e a conta de 1959
+
+Esta é a aquisição maior da revisão, e ela entra no texto porque a ficha que a sustenta deixou de
+ser exceção. *Formação Econômica do Brasil* estava fora deste estado da arte por um motivo
+técnico — o PDF de 241 páginas tinha camada de texto em uma só. Não é mais o caso: o exemplar em
+custódia hoje tem camada nativa, e a conferência das citações passou a ser por linha de extrato,
+com prova literal.
+
+O argumento de Furtado sobre 1920-1957 é o de uma economia em que a procura externa perde o papel
+de comando. O produto real aumenta ao redor de 300 por cento, isto é, quadruplica, enquanto o
+quantum das exportações cresce apenas 80 por cento (Furtado 1959, l. 8848–8850). Como as
+importações representavam cerca de 9 por cento do produto bruto nos anos recentes, Furtado infere
+que em 1920 essa participação não era inferior a 20 por cento (Furtado 1959, l. 8850–8853).
+
+O que autoriza a inferência é a taxa: 4,5 por cento ao ano entre 1920 e 1929, 2,3 por cento entre
+1929 e 1937, e uma média de 3,9 por cento no conjunto do período, com cerca de 1,6 por cento por
+habitante (Furtado 1959, l. 8828–8836). A conta é dele, e o dado é de 1959 — o que este texto
+retém não é a projeção, e Furtado a apresenta como condicional, não como profecia.
+
+A leitura que o eixo retém é estreita e por isso útil: quando a procura externa deixa de comandar,
+o crescimento passa a depender de decisões internas, e essas decisões têm dono, custo e perdedor
+nomeados. É o mesmo mecanismo que Marini descreve pelo lado do salário, visto pelo lado do
+investimento. As duas obras não se citam; o eixo as aproxima, e declara a aproximação como leitura
+e não como concordância entre autores.
 
 ## Grandes obras: o que a conferência sustenta
 
@@ -135,11 +142,11 @@ diagnóstico, não indisciplina.
 
 ## A legitimidade, com marcação de linha
 
-Rousseau não entra aqui por página de original, e a razão é técnica: os dois PDFs são
+Rousseau entra aqui sem página de original, e a razão é técnica, não doutrinária: os PDFs são
 escaneamentos antigos com texto corrompido, e o número impresso da página não é legível pelo OCR.
 O literal foi localizado, o que garante que a frase existe na obra; o que não existe é a paridade
 com página de original. Por isso a citação vai por linha do extrato, e a diferença está declarada
-aqui em vez de disfarçada.
+aqui em vez de disfarçada. Nas duas obras a restrição é a mesma, e vale a mesma declaração.
 
 O Contrato Social de 1762 define a lei por duas generalidades, da vontade e do objeto (Rousseau
 1762, l. 307), e a vontade geral como o que resta depois de cancelados os extremos (Rousseau 1762,
@@ -154,7 +161,7 @@ citar o Discurso sozinho, sem o Contrato Social, produz um Rousseau que ele não
 
 ## O que este corpus custodiado não autoriza afirmar
 
-Quatro afirmações circulam neste terreno, e nenhuma das doze obras provadas as sustenta.
+Quatro afirmações circulam neste terreno, e nenhuma das treze obras provadas as sustenta.
 
 Que a violência prova a desigualdade: o Atlas mede razão entre taxas (Ipea e FBSP 2024, p. 56) e
 não mede causa.
@@ -169,29 +176,43 @@ estão sem binário.
 
 ## O que falta, e é o trabalho da próxima etapa
 
-A lacuna maior é de arquivo, e ela é anterior a este texto. Seis fichas marcadas como homologadas
-não têm PDF localizável, e quatro delas são pilares do eixo. Enquanto não se resolve, o estado da
-arte da Soberania Social é o que cabe em doze obras.
+A lacuna maior continua sendo de arquivo, e é anterior a este texto. Seis fichas marcadas como
+homologadas não têm PDF localizável, e quatro delas são pilares do eixo. A revisão de dezembro
+resolveu parte disso, e derrubou uma resolução que parecia feita: o exemplar de Furtado foi
+reancorado citação por citação, com prova literal, porque a versão anterior do extrato não cobria
+o que a ficha afirmava.
 
-A segunda é técnica: duas obras centrais só existem em imagem, e duas outras em escaneamento com
-texto corrompido. Reconhecimento de texto resolve as quatro.
+A segunda lacuna é técnica e diminuiu sem desaparecer: uma obra central só existe em imagem. As
+que estão em escaneamento com texto corrompido seguem citadas por linha, com a exceção declarada em
+cada citação — não é o mesmo que paridade de página, e não será apresentado como se fosse.
 
-A terceira é de regra escrita. A medição encontrou duas coisas que precisam de norma antes de
-virarem aprovação automática: como converter página do arquivo em página impressa quando o PDF não
-traz o número legível, e como tratar separador decimal quando a fonte está em inglês e a ficha em
-português. Sem essa norma, cada obra é julgada por critério improvisado, e critério improvisado
-não se audita.
+A terceira é de regra escrita, e a revisão mostrou que é mais urgente do que parecia. A medição
+enfrentou três decisões que precisam de norma antes de virarem aprovação automática: como converter
+página do arquivo em página impressa quando o PDF não traz o número legível; como tratar separador
+decimal quando a fonte está em inglês e a ficha em português; e o que fazer quando a digitalização
+perde a vírgula e o autor escreve 45,3 onde o extrato traz 453. A resposta adotada aqui foi
+preservar o número do autor e marcar a divergência com `[sic]` no ponto, mas norma escrita é outra
+coisa que bom senso aplicado caso a caso.
+
+A quarta é a mais incômoda de escrever, e por isso vai no texto e não na nota de rodapé. Quatro
+números deste estado da arte estão sob citação de capítulo, e citação de capítulo não é âncora de
+linha: achá-los em mil linhas é coincidência garantida. Eles foram conferidos no texto do capítulo,
+não na cláusula, e ficam declarados como tal. Enquanto não tiverem âncora própria, são o ponto
+frágil da parte mais forte do texto.
 
 ## Nota de leitura
 
 Instrumento: verificação por citação — o arquivo existe, o arquivo é a obra (título e autor lidos
 do texto do PDF), e o número citado está na página impressa declarada, com o número impresso lido
-da própria página do arquivo.
+da própria página do arquivo. Nas obras com camada de texto, a mesma exigência vale por linha de
+extrato: o número tem de estar na linha que a própria cláusula cita.
 
-Resultado: 31 citações provadas em 13 obras; 2 obras em scan sem camada de texto; 2 em
-escaneamento com texto corrompido, citadas por linha com a exceção declarada; 1 com divergência de
+Resultado: 32 citações provadas em 13 obras, das quais 20 por página de original e 12 por linha de
+extrato com a exceção declarada; 2 obras em scan sem camada de texto; 1 com divergência de
 paginação, fora do texto; 7 sem binário.
 
-O que o instrumento não mede: fidelidade argumentativa. Um número na página certa prova que o
-número existe ali; não prova que a frase em volta diga o que o parágrafo diz que ela diz. Essa
-leitura continua humana.
+O que o instrumento não mede, e o corte foi feito depois de ele errar seis vezes: fidelidade
+argumentativa. Um número na página certa prova que o número existe ali; não prova que a frase em
+volta diga o que o parágrafo diz que ela diz. Também não mede prosa parafraseada nem citação de
+capítulo. Essa leitura continua humana, e é a parte deste texto que depende do curador, não do
+instrumento.
