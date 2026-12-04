@@ -231,7 +231,22 @@ def main() -> int:
                 if re.fullmatch(r"\d{1,3}", v) and int(v) in linhas:
                     continue
                 conferidos += 1
-                if any(_contem(citado, x) for x in _variantes(v)):
+                if _contem(citado, v):
+                    continue
+                # Separador decimal trocado (ponto por vírgula) é tipografia da extração: aceito, mas
+                # REGISTRADO. A ficha não pode dizer que "todas as divergências têm [sic]" se estas
+                # passam em silêncio — foi o achado da rodada 10.
+                if "," in v and _contem(citado, v.replace(",", ".")):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): o extrato traz ponto decimal "
+                                  f"({v.replace(',', '.')}) por vírgula — variante tipográfica, sem [sic]")
+                    continue
+                if "." in v and "," not in v and _contem(citado, v.replace(".", "")):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): o extrato traz sem o separador "
+                                  f"de milhar — variante tipográfica, sem [sic]")
+                    continue
+                if "." in v and _contem(citado, v.replace(".", ",")):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): o extrato traz milhar no padrão "
+                                  f"inglês — variante tipográfica, sem [sic]")
                     continue
                 # fração partida pela extração: "13 15/16" aparece como "1315/l6". Aceita só com [sic].
                 mf = re.fullmatch(r"(\d+)\s+(\d+)/(\d+)", v)

@@ -8,7 +8,7 @@ edicao_conferida: "32. ed. São Paulo: Companhia Editora Nacional, 2003 (Bibliot
 proveniencia: texto reconhecido do exemplar digitalizado no Internet Archive (item celso-furtado-formacao-economica-do-brasil-companhia-editora-nacional-2003); arquivo privado, não redistribuído
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-fonte_primaria: "PDF integral em custódia (267 páginas, camada de texto nativa); leitura por linha do extrato. Registro da conferência: conferir_numeros.py, 783 números afirmados com forma de dado medidos contra as linhas da própria cláusula, 0 fora delas; 4 números sob citação de capítulo ficam SEM âncora de linha e estão declarados; 10 citações de capítulo idem; as divergências de digitalização estão marcadas com [sic] no ponto"
+fonte_primaria: "PDF integral em custódia (267 páginas, camada de texto nativa); leitura por linha do extrato. Registro: conferir_numeros.py mede 783 números afirmados com forma de dado contra as linhas da própria cláusula — 0 fora delas; 4 números sob citação de capítulo ficam sem âncora de linha (declarados); são 10 as citações de capítulo. Divergências de digitalização: 24 avisos na saída — 12 marcados com [sic] no ponto (6 vírgulas suprimidas, 6 frações partidas) e 12 aceitos como variante tipográfica, também listados na saída (11 pontos decimais por vírgula, 1 milhar no padrão inglês)."
 ancoragem: texto_plano — 10.526 linhas; a citação ancora por LINHA, porque o arquivo não traz página impressa
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra FURTADO-1959 · 9.172 blocos, 8.878 de corpo
 cobertura: 36 de 36 capítulos · 2.550 referências de linha · 0 âncoras ausentes
