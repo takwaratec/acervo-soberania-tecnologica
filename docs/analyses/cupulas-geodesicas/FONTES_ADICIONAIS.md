@@ -61,14 +61,22 @@ Todas as três estão agora em `Acervo_Takwara_Custodia/estado-arte-geodesicas/o
 | identificador | referência | onde recuperar |
 |---|---|---|
 | `teles-2016-fuller-lild-pucrio` | TELES DA SILVA, J.; FARBIARZ, J. L. O pensamento de Buckminster Fuller e o LILD, PUC-Rio. In: **P&D 2016**, Blucher Design Proceedings, v. 2, n. 5, p. 1-12, 2016. | `original/teles2016_fuller_lild.pdf` (12 p., camada de texto em 12/12) · sha256 `c7fedec2…` |
-| `torres-2019-deployable-bamboo-dome` | TORRES, N.; CORTES-PAEZ, E.; SASTRE, R.; GIMFERRER, X.; INTRIERI, F.; GONZÁLEZ, I. Deployable bamboo dome. In: **IASS Annual Symposium 2019 — Form and Force**, Barcelona, 2019. | `original/torres2019_iass.pdf` (resumo de 1 p., texto em 1/1) · sha256 `f1091c59…` |
+| `torres-2019-deployable-bamboo-dome` | TORRES, N.; CORTES-PAEZ, E.; SASTRE, R.; GIMFERRER, X.; INTRIERI, F.; GONZÁLEZ, I. Deployable bamboo dome. In: LÁZARO, C.; BLETZINGER, K.-U.; OÑATE, E. (ed.). **Proceedings of the IASS Annual Symposium 2019 — Structural Membranes 2019: Form and Force**, Barcelona, 7-10 out. 2019. p. 1-10. | **artigo completo NÃO custodiado** — ver nota abaixo · resumo em `original/torres2019_iass.pdf` · **tese que o contém**: `original/torres2021_tese_domos_desplegables_upc.pdf` (641 p., sha256 `b6d63743…`) |
 | `marinho-2013-pu-mamona-particulas-bambu` | MARINHO, N. P.; NASCIMENTO, E. M.; NISGOSKI, S.; MAGALHÃES, W. L. E.; NETO, S. C.; AZEVEDO, E. C. Caracterização física e térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. **Polímeros**, v. 23, n. 2, p. 201-205, 2013. | `original/marinho2013_polimeros_pu_mamona_bambu.pdf` (5 p.) · sha256 `805b96eb…` · DOI `10.1590/S0104-14282013005000007` |
 
 **Duas notas de honestidade sobre o que cada uma sustenta.**
 
 A de Marinho foi conferida valor a valor: os 68,3% → 33,7% → 22,9% de absorção de água estão na **Tabela 1, p. 202** — página exata, como o texto cita. É o único dos três cujo dado numérico o texto usa.
 
-A de Torres é o **resumo** do simpósio, uma página. As afirmações do texto sobre ela — seis semi-arcos, articulações tipo tesoura, referência nos poliedros de Escrig, objetivo de transporte e desmontagem — estão todas nessa página, e é por isso que a citação `(p. 1)` é correta. Mas o artigo completo não está em custódia, e quem precisar de detalhe construtivo não o encontra aqui.
+A de Torres exigiu esta correção, e ela é importante: **o PDF que estava na custódia era uma página solta, sem DOI, sem paginação e sem origem verificável** — o metadado do arquivo diz `author: carloslazaro`, criado em Word em 01/03/2019. Não era documento custodiável, e o senhor estava certo em recusá-lo.
+
+O que se apurou depois:
+
+- **Registro bibliográfico completo e verificável** (UPC/FUTUR, registro 32200456): IASS Annual Symposium 2019 — Form and Force, Barcelona, 7-10 out. 2019, editores C. Lázaro, K.-U. Bletzinger e E. Oñate, **páginas 1 a 10**, DOI de coleção `10.20898` (IASS Proceedings), seis autores com afiliação declarada.
+- **O artigo completo não foi obtido.** O Ingenta Connect serve o PDF atrás de Cloudflare e recusa acesso automatizado; não há cópia em repositório aberto.
+- **O conteúdo que o texto cita está custodiado em outro documento da mesma autora:** a tese doutoral de Natalia Torres Londoño, UPC 2021, 641 páginas, obtida do TDX e do UPCommons. O capítulo 10.5, "Domo Bambú" (a partir da p. 489), descreve o mesmo experimento — modelo em madeira de 300 mm × 15 mm, depois barras de bambu com conexões impressas em 3D — e remete explicitamente ao artigo de 2019.
+
+**Consequência para o texto:** as afirmações sobre Torres ficam ancoradas na **tese custodiada**, não no resumo solto. O resumo de uma página permanece no acervo apenas como peça do evento, com nota de que não é documento de referência.
 
 A de Teles sustenta a filiação declarada do LILD a Fuller e a escolha da amarração em giro (p. 2, 12), e a página foi conferida.
 
