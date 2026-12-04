@@ -142,6 +142,12 @@ O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a respo
 
 **Furo 26 — perímetro bibliográfico.** Procede e permanece: 30 identificadores distintos no corpo, 13 cobertos por ficha selada. O selo cobre as fichas, não o argumento, e o texto agora declara isso explicitamente na seção de corpus.
 
+### 5.1.0 Onde está a configuração canônica do pacote
+
+A configuração que gera este pacote vive em **`configs/pacote_cupulas.json`**, versionada na `main` desde a PR #202 (commit `1cd5833d`). Existe também uma cópia em `docs/analyses/cupulas-geodesicas/pacote_cupulas.json`, **byte-idêntica**, mantida só porque a remoção exige ato em `governanca/ELIMINACOES.json`, que é arquivo da regência e não desta frente.
+
+Quem for reproduzir o selo deve usar a de `configs/`. As duas são iguais hoje, e é por isso que a duplicação não produz divergência — mas duas cópias iguais são uma divergência esperando acontecer, e a consolidação está pendente para a regência.
+
 ### 5.1.1 Defeito conhecido no selo de hashes, declarado e não corrigido aqui
 
 O arquivo `AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_<alvo>.json` declara `total_fontes: 26` e traz **13 chaves** em `fontes_sha256`. Não é perda de arquivo nem de hash: é colapso de chave.

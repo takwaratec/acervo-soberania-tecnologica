@@ -2,7 +2,7 @@
  "fonte": "atos desta frente, para consolidacao em governanca/ELIMINACOES.json pela regencia",
  "regra": "delecao so passa com ato registrado, com sha256 do conteudo eliminado e autorizacao. Sem ato, FAIL.",
  "frente": "CUPULAS-GEODESICAS",
- "nota": "Pares de selo que se sucederam nesta frente: e1c6f01e (v7), 33cfd717, efdd6f98 (v9 redacao), 5dc95bbc (v9 metadados) e o par final regerado com a chave metodo:path da #201. Cada par substitui o anterior; nenhum objeto se perdeu — todos recuperaveis no historico do git por `git show <commit>:<caminho>`.",
+ "nota": "Pares de selo que se sucederam nesta frente: e1c6f01e (v7), 33cfd717, efdd6f98 (v9 redacao), 5dc95bbc (v9 metadados) e o par final regerado com a chave metodo:path da #201. Cada par substitui o anterior; nenhum objeto se perdeu — todos recuperaveis no historico do git por `git show <commit>:<caminho>`. A copia da configuracao na gaveta NAO foi eliminada: a delecao exige ato em governanca/ELIMINACOES.json, que e da regencia, e o gate recusou por isso. Ela fica como espelho byte-identico de configs/pacote_cupulas.json, e a via canonica e configs/ (#202).",
  "eliminacoes": [
   {
    "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_33cfd717",
@@ -38,6 +38,24 @@
    "data": "2026-12-04",
    "motivo": "resposta do par efdd6f98; trazia 13 chaves para 26 fontes, defeito corrigido pela #201",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5dc95bbc",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5dc95bbc.json",
+   "sha256": "c1cfb5916f1198eb1f46ee829559982161e27a9f4227d517d57c013ca935408d",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5dc95bbc, substituido pelo par regerado no alvo b15760d0 (v10, correcoes do R3)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5dc95bbc",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5dc95bbc.json",
+   "sha256": "d0e98df8e4517062e1217be9b16f1703e4de9091e966c6003d535a604c244bd9",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5dc95bbc, substituido pelo par regerado no alvo b15760d0 (v10, correcoes do R3)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor (substituicao de par de selo superado)",
    "por": "COORDENACAO"
   }
  ]
