@@ -52,20 +52,28 @@ Não são literatura: são registros internos do programa experimental. Não tê
 
 Estes quatro são a **hipótese autoral**, não evidência de terceiro. O texto os cita como tal, e o parecer de 04/12/2026 aprovou essa separação em três camadas.
 
-## O que continua não recuperável, e por que está declarado
+## Grupo 4 — obras externas recuperadas por busca local e externa (3)
 
-Três obras externas não têm ficha **nem** entrada na ABNT, e não há cópia custodiada neste acervo:
+Estas três estavam declaradas irrecuperáveis na v10. **Deixaram de estar.** Duas estavam na custódia local, numa pasta que a busca inicial não alcançou; a terceira foi localizada por busca externa e custodiada hoje.
 
-- `teles-2016-fuller-lild-pucrio`
-- `torres-2019-deployable-bamboo-dome`
-- `marinho-2013-pu-mamona-particulas-bambu`
+Todas as três estão agora em `Acervo_Takwara_Custodia/estado-arte-geodesicas/original/`, com sha256 no `MANIFESTO_INTERNO.json` daquela pasta e texto extraído em `extraido/`.
 
-Foram lidas diretamente na composição deste estado da arte, com página citada no corpo, mas a referência completa não foi transcrita em lugar nenhum do repositório. **Isso é defeito, e é o que este arquivo não consegue fechar sozinho**: transcrever a referência de memória seria inventar, e inventar referência é o erro mais grave que este acervo pode cometer.
+| identificador | referência | onde recuperar |
+|---|---|---|
+| `teles-2016-fuller-lild-pucrio` | TELES DA SILVA, J.; FARBIARZ, J. L. O pensamento de Buckminster Fuller e o LILD, PUC-Rio. In: **P&D 2016**, Blucher Design Proceedings, v. 2, n. 5, p. 1-12, 2016. | `original/teles2016_fuller_lild.pdf` (12 p., camada de texto em 12/12) · sha256 `c7fedec2…` |
+| `torres-2019-deployable-bamboo-dome` | TORRES, N.; CORTES-PAEZ, E.; SASTRE, R.; GIMFERRER, X.; INTRIERI, F.; GONZÁLEZ, I. Deployable bamboo dome. In: **IASS Annual Symposium 2019 — Form and Force**, Barcelona, 2019. | `original/torres2019_iass.pdf` (resumo de 1 p., texto em 1/1) · sha256 `f1091c59…` |
+| `marinho-2013-pu-mamona-particulas-bambu` | MARINHO, N. P.; NASCIMENTO, E. M.; NISGOSKI, S.; MAGALHÃES, W. L. E.; NETO, S. C.; AZEVEDO, E. C. Caracterização física e térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. **Polímeros**, v. 23, n. 2, p. 201-205, 2013. | `original/marinho2013_polimeros_pu_mamona_bambu.pdf` (5 p.) · sha256 `805b96eb…` · DOI `10.1590/S0104-14282013005000007` |
 
-O que se sabe com segurança, porque está no próprio texto:
+**Duas notas de honestidade sobre o que cada uma sustenta.**
 
-- **Teles 2016** — documento do LILD/PUC-Rio sobre a linhagem Fuller; sustenta que os domos do laboratório são declarados legado de Buckminster Fuller e que a união adotada é a amarração em giro (p. 2, 12).
-- **Torres 2019** — domo dobrável de seis semi-arcos com articulações tipo tesoura, Universitat Politècnica de Catalunya, referência nos poliedros regulares de Escrig (p. 1).
-- **Marinho 2013** — absorção de água de partículas de bambu com poliuretano de mamona, Tabela 1.
+A de Marinho foi conferida valor a valor: os 68,3% → 33,7% → 22,9% de absorção de água estão na **Tabela 1, p. 202** — página exata, como o texto cita. É o único dos três cujo dado numérico o texto usa.
 
-**Ação necessária, e é de aquisição, não de redação:** localizar os três documentos, transcrever a referência da folha de rosto e custodiá-los. Até lá, o texto cita o que leu e declara que a referência completa está pendente.
+A de Torres é o **resumo** do simpósio, uma página. As afirmações do texto sobre ela — seis semi-arcos, articulações tipo tesoura, referência nos poliedros de Escrig, objetivo de transporte e desmontagem — estão todas nessa página, e é por isso que a citação `(p. 1)` é correta. Mas o artigo completo não está em custódia, e quem precisar de detalhe construtivo não o encontra aqui.
+
+A de Teles sustenta a filiação declarada do LILD a Fuller e a escolha da amarração em giro (p. 2, 12), e a página foi conferida.
+
+## O que mudou desde a v10
+
+Na v10 este arquivo declarava Teles, Torres e Marinho como não recuperáveis, com a justificativa de que transcrever de memória seria inventar. A recusa estava certa; a conclusão, não. A busca que faltava era local, e duas das três estavam a um `find` de distância. A terceira exigiu busca externa e foi baixada da fonte oficial.
+
+O erro que eu cometi vale registro: declarei "não recuperável" sobre um acervo que eu não tinha varrido inteiro. **Ausência de busca não é ausência de fonte.**

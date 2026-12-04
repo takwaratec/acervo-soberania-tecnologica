@@ -251,7 +251,7 @@ Chega-se ao ponto em que a maior contribuição deste texto não é o que ele re
 
 > **Qual corpus, antes de qualquer negativa.** O texto usa duas camadas de fonte, e a distinção importa. As **treze fichas seladas** são as obras com página conferida uma a uma e hash registrado. As **onze fontes de leitura direta** entram com página citada, mas sem ficha selada: Ostapiv (2018 e 2020), Rottke, Melo, Torres, Seixas, Lao, Rusinque, Abanoz, Teles e a norma ISO 22156. Toda ausência abaixo é declarada contra estas **vinte e quatro** fontes, e não contra a literatura mundial. Isso não é o mesmo que dizer que ninguém, no mundo, a fez.
 >
-> **As fontes fora das treze fichas estão listadas uma a uma em [`FONTES_ADICIONAIS.md`](FONTES_ADICIONAIS.md)**, com o que se sabe de cada uma e onde ela se recupera: três têm ficha em outra gaveta (ISO 22156, Lao, Rusinque), seis têm referência completa na bibliografia deste texto, quatro são documentos do próprio autor, e **três não são recuperáveis hoje** — Teles 2016, Torres 2019 e Marinho 2013 foram lidas com página citada, mas a referência completa não foi transcrita em lugar nenhum do acervo. Está declarado lá como pendência de aquisição, e não como detalhe.
+> **As fontes fora das treze fichas estão listadas uma a uma em [`FONTES_ADICIONAIS.md`](FONTES_ADICIONAIS.md)**, com o que se sabe de cada uma e onde ela se recupera: três têm ficha em outra gaveta (ISO 22156, Lao, Rusinque), seis têm referência completa na bibliografia deste texto, quatro são documentos do próprio autor, e **três foram recuperadas na custódia local e por busca externa** — Teles 2016, Torres 2019 e Marinho 2013 estão hoje custodiadas com sha256 registrado e referência completa transcrita na bibliografia deste texto. A de Marinho teve os valores conferidos na Tabela 1, p. 202; a de Torres é o resumo de uma página, e as afirmações do texto estão todas nela.
 
 **E há uma diferença de conferência entre as duas camadas, que não deve ser escondida.** As treze fichas têm unidade ancorada página a página: 83 unidades ao todo. Das **122 âncoras de página** do texto:
 
@@ -437,6 +437,8 @@ HARRIES, Kent A.; ROGERS, Chase; BRANCACCIO, Matthew. Bamboo joint capacity dete
 
 LAO, Hange. Connections for bamboo structures. **IOP Conference Series: Earth and Environmental Science**, [S.l.], v. 783, art. 012028, 2021. DOI 10.1088/1755-1315/783/1/012028. [ficha em bambu-estrutural · em revisão documental]
 
+MARINHO, Nelson P.; NASCIMENTO, Eduardo M.; NISGOSKI, Silvana; MAGALHÃES, Washington L. E.; NETO, Salvador C.; AZEVEDO, Elaine C. Caracterização física e térmica de compósito de poliuretano derivado de óleo de mamona associado com partículas de bambu. **Polímeros**, São Carlos, v. 23, n. 2, p. 201-205, 2013. DOI 10.1590/S0104-14282013005000007. [PASS · custodiada]
+
 MAY, Roland. Shell sellers: the international dissemination of the Zeiss-Dywidag system, 1923-1939. In: INTERNATIONAL CONGRESS ON CONSTRUCTION HISTORY, 5., 2015, Chicago. **Anais**. [S.l.]: Construction History Society of America, 2015. [PASS]
 
 MELO, João Correia de; RIPPER, José Luiz; MOREIRA, Luís; RIPPER, Lucas. El LILD y las estructuras autosoportantes de bambú para arquitectura textil. **ARQ**, Santiago, n. 87, p. 86-89, ago. 2014. [PASS · custodiada]
@@ -467,7 +469,11 @@ TAKWARA, Fabio Resck. **O poliuretano vegetal e a bio-solda**. Módulo Técnico 
 
 TELES, Julia da Silva; FARBIARZ, Jackeline Lima. O pensamento de Buckminster Fuller e o LILD, PUC-Rio. In: **Congresso** [evento a conferir], 2016. [PASS · custodiada]
 
+TELES DA SILVA, Julia; FARBIARZ, Jackeline Lima. O pensamento de Buckminster Fuller e o LILD, PUC-Rio. In: CONGRESSO BRASILEIRO DE PESQUISA E DESENVOLVIMENTO EM DESIGN, 12., 2016, Belo Horizonte. **Blucher Design Proceedings**, v. 2, n. 5, p. 1-12, 2016. [PASS · custodiada]
+
 TORRES, Natalia; CORTES-PAEZ, Eliana; SASTRE, Ramon; GIMFERRER, Xavier; INTRIERI, Francisco; GONZÁLEZ, Isaac. Deployable bamboo dome. In: **IASS Annual Symposium 2019 — Structural Membranes 2019: Form and Force**, Barcelona, 7-10 out. 2019. [PASS · custodiada]
+
+TORRES, Natalia; CORTES-PAEZ, Eliana; SASTRE, Ramon; GIMFERRER, Xavier; INTRIERI, Francisco; GONZÁLEZ, Isaac. Deployable bamboo dome. In: IASS ANNUAL SYMPOSIUM / STRUCTURAL MEMBRANES, 2019, Barcelona. **Form and Force — Proceedings**. Barcelona: IASS, 2019. [PASS · custodiada — resumo de 1 p.]
 
 VELASCO VEGA, Daira Sofia. **Thermal performance of thin-shell concrete dome structures**. 2023. Undergraduate Honors Thesis n. 316 — Brigham Young University, Provo, 2023. [PASS]
 
