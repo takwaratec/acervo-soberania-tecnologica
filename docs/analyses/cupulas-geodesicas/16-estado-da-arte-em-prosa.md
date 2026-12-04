@@ -160,7 +160,7 @@ Dois avisos são obrigatórios aqui. Essa conversão mede poder de compra em our
 
 ## A cúpula de bambu construída, fora da conta
 
-Existe, fora do eixo e fora do escopo de homologação desta gaveta, uma fonte que descreve domos geodésicos de bambu efetivamente construídos. Um deles tem cerca de **20 metros quadrados**, pesa **200 kg** e sustenta telhado verde de **12 toneladas** `minke-building-with-bamboo` (p. 24).
+Existe, fora do eixo e fora do escopo de homologação desta gaveta, uma fonte que descreve domos geodésicos de bambu efetivamente construídos. Um deles tem cerca de **20 metros quadrados**, pesa **200 kg** e sustenta telhado verde de **12 toneladas** `minke-building-with-bamboo` (p. 62).
 
 O telhado pesa sessenta vezes mais que a estrutura que o sustenta. Doze toneladas sobre uma armação de 200 kg equivalem a pendurar doze carros populares sobre o peso de três pessoas. Se a estrutura aguenta, é porque a malha distribui, e nenhuma barra isolada explicaria por quê. É a sinergia de que falava o livro de 1969, agora com número.
 
@@ -259,7 +259,7 @@ Autoriza afirmar que o ganho térmico atribuído à forma é, no caso medido, ga
 
 Autoriza afirmar que a comparação energética contra a construção convencional troca de sinal entre aquecimento e refrigeração e entre estações `gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes` (p. 21).
 
-Autoriza afirmar que existe cúpula geodésica de bambu construída sob telhado verde de doze toneladas `minke-building-with-bamboo` (p. 24), o que é registro do construível e não evidência de desempenho.
+Autoriza afirmar que existe cúpula geodésica de bambu construída sob telhado verde de doze toneladas `minke-building-with-bamboo` (p. 62), o que é registro do construível e não evidência de desempenho.
 
 Não autoriza afirmar que a cúpula geodésica é segura sob vento, sismo, fogo ou impacto, porque não há ensaio com protocolo. Não autoriza afirmar que o poliestireno das casas-domo resistiu ao terremoto de Kumamoto, porque não há estudo, apenas relato de uso. Não autoriza citar **15,8 MPa** como resistência do poliestireno, porque esse número é diferença entre densidades e o absoluto é 1,74659 MPa `mncwango-allopi-2019-expanded-polystyrene-dwellings` (p. 13). Não autoriza citar **400 km/h** como "a carga da norma", porque é carga de um caso, topo de faixa de outro e limiar de obrigatoriedade num terceiro `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 23, 28, 95). Não autoriza dizer que a cúpula venceu o telhado plano em térmica, porque o resultado foi 0,21 °C e a conclusão dos autores é que sem escoamento o plano se comporta melhor `faghih-bahadori-2011-thermal-performance-domed-roofs` (p. 8). Não autoriza tratar abrigo como habitação nem habitação como abrigo `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 17). Não autoriza citar o livro de 1969 como fonte estrutural, porque ele não contém a cúpula `fuller-1969-manual-nave-espacial-terra` (p. 21, 24).
 
@@ -385,7 +385,7 @@ A tese que o artigo pode usar, e que este corpus sustenta com número, é esta: 
 
 # PARTE III. Bibliografia (ABNT NBR 6023:2018)
 
-> **Como ler esta lista.** Treze entradas, em ordem alfabética pelo primeiro elemento. Ao fim de cada uma vem a **marca de fidelidade**: `PASS` indica que a ficha foi reprocessada pela régua R4, com cada afirmação ancorada em página, e homologada documentalmente em 2 de dezembro de 2026. `FORA DO ESCOPO` indica obra de frente vizinha, lida e citada como registro do construível, sem homologação nesta gaveta. Nenhuma entrada está em `FAIL`.
+> **Como ler esta lista.** Treze entradas, em ordem alfabética pelo primeiro elemento. Ao fim de cada uma vem a **marca de fidelidade**: `PASS` indica que a ficha foi reprocessada pela régua R4, com cada afirmação ancorada em página, e homologada documentalmente em 2 de dezembro de 2026. `FORA DO ESCOPO` indica obra que ainda não foi homologada nesta gaveta, citada como registro do construível. Nenhuma entrada está em `FAIL`.
 
 ## Referências
 
@@ -409,7 +409,7 @@ MAY, Roland. **Shell sellers**: the international dissemination of the Zeiss-Dyw
 
 MELO, João Correia de; RIPPER, José Luiz; MOREIRA, Luís; RIPPER, Lucas. El LILD y las estructuras autosoportantes de bambú para arquitectura textil. **ARQ**, Santiago, n. 87, p. 86-89, ago. 2014. [PASS · custodiada]
 
-MINKE, Gernot. **Building with bamboo**: design and technology of a sustainable architecture. 2. ed. Basel: Birkhäuser, 2012. [FORA DO ESCOPO · frente bambu-estrutural, em revisão documental]
+MINKE, Gernot. **Building with bamboo**: design and technology of a sustainable architecture. 2. ed. Basel: Birkhäuser, 2012. [ficha do eixo · em revisão documental, documentação fechada em 2026-12-04]
 
 MNCWANGO, Bonke; ALLOPI, Dhiren. A laboratory investigation and an appraisal of the viability of expanded polystyrene dwellings. **International Journal of Computational Methods and Experimental Measurements**, v. 7, n. 3, p. 212-225, 2019. DOI 10.2495/CMEM-V7-N3-212-225. [PASS]
 
