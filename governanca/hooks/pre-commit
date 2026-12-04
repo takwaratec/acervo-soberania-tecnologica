@@ -1,0 +1,65 @@
+#!/usr/bin/env bash
+# Hook de pré-commit da REGENCIA — mede o escopo ANTES de o commit existir.
+#
+# Por que existe: o gate do CI só vê o commit depois de ele estar no histórico. Quando a frente
+# errada aparece ali, o conserto custa commits de reparo dentro da branch de outro — e foi assim
+# que nasceram os 6cef2e29 e bb9f42ba. Medir no commit é a diferença entre impedir e remediar.
+#
+# Liga uma vez por clone (vale para todos os worktrees, salvo extensions.worktreeConfig):
+#   git config core.hooksPath governanca/hooks
+#
+# A frente vem de, nesta ordem:
+#   1. `git config frente.ativa <NOME>`   (o jeito barato: uma vez por sessão)
+#   2. trailer `Frente: <NOME>` na mensagem do commit
+#
+# Sem frente declarada não há escopo a medir, e sem escopo NÃO HÁ PASS. exit 2.
+# Para pular conscientemente: `git commit --no-verify` (o CI continua medindo).
+set -u
+
+GIT_DIR=$(git rev-parse --git-dir 2>/dev/null) || {
+  echo "SEM MEDICAO: nao foi possivel achar o diretorio git." >&2
+  exit 2
+}
+
+FRENTE=$(git config --get frente.ativa || true)
+
+# O hook pre-commit roda ANTES de o git escrever COMMIT_EDITMSG: a mensagem chega pelo argv
+# (`git commit -m`) ou por $2 (`git commit -F arquivo`). Ler só o COMMIT_EDITMSG nunca funcionaria.
+MSG=$(git rev-parse --git-path COMMIT_EDITMSG)
+if [ -z "${FRENTE}" ]; then
+  FRENTE=$(printf '%s\n' "$*" | grep -oE 'Frente: [A-Z0-9_-]+' | head -1 | sed 's/^Frente: //')
+fi
+if [ -z "${FRENTE}" ] && [ -n "${2:-}" ] && [ -f "${2}" ]; then
+  FRENTE=$(grep -oE '^Frente: [A-Z0-9_-]+' "${2}" 2>/dev/null | head -1 | sed 's/^Frente: //')
+fi
+if [ -z "${FRENTE}" ] && [ -f "${MSG}" ]; then
+  FRENTE=$(grep -oE '^Frente: [A-Z0-9_-]+' "${MSG}" 2>/dev/null | head -1 | sed 's/^Frente: //')
+fi
+
+if [ -z "${FRENTE}" ]; then
+  cat >&2 <<'EOF'
+SEM FRENTE: o commit nao declara de quem e o trabalho.
+
+  git config frente.ativa <NOME>      # uma vez nesta sessao
+  ou trailer na mensagem:  Frente: <NOME>
+
+Sem frente declarada nao ha escopo a medir — e sem escopo nao ha PASS.
+Para pular conscientemente: git commit --no-verify (o CI continua medindo).
+EOF
+  exit 2
+fi
+
+# Raiz do repositorio: em worktree, caminhos relativos ao .git NAO servem para o script.
+RAIZ=$(git rev-parse --show-toplevel 2>/dev/null) || exit 2
+cd "${RAIZ}" || exit 2
+
+if [ ! -d governanca/frentes ]; then
+  echo "SEM MEDICAO: governanca/frentes ausente em ${RAIZ}." >&2
+  exit 2
+fi
+
+echo "frente: ${FRENTE}"
+exec python3 scripts/check_escopo_do_diff.py \
+  --frente "${FRENTE}" --staged \
+  --registro governanca/frentes \
+  --eliminacoes governanca/ELIMINACOES.json
