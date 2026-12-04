@@ -24,7 +24,8 @@ escopo_do_eixo: dentro
 motivo_escopo: "tese central de desigualdade/política"
 fila_reprocessamento_r4: "sim"
 arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/atlas-violencia-2024.pdf"
-arquivo_sha256: "fb858b4777eba3da"
+arquivo_sha256: "fb858b4777eba3da49f213482001a16dedf496cb2e4c05af6cde0a168969c223"
+nota_sha: "2026-12-04: hash publicado antes com 16 caracteres (truncado, sem declarar truncamento). Recalculado sobre o binario em custodia e agora com os 64 caracteres."
 arquivo_paginas: 132
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"

@@ -24,7 +24,8 @@ escopo_do_eixo: dentro
 motivo_escopo: "tese central de desigualdade/política"
 fila_reprocessamento_r4: "sim"
 arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/marini-1973-dialetica-dependencia.pdf"
-arquivo_sha256: "62801e03439a488e"
+arquivo_sha256: "62801e03439a488e1424da48ebc3ed7b51b95331e51a51af690493b08cd4b28b"
+nota_sha: "2026-12-04: hash publicado antes com 16 caracteres (truncado, sem declarar truncamento). Recalculado sobre o binario em custodia e agora com os 64 caracteres."
 arquivo_paginas: 80
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"

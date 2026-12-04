@@ -24,7 +24,8 @@ escopo_do_eixo: dentro
 motivo_escopo: "contrato social: funda a pergunta da desigualdade legítima"
 fila_reprocessamento_r4: "sim"
 arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1762-du-contrat-social.pdf"
-arquivo_sha256: "3ecafea343ab07ff"
+arquivo_sha256: "3ecafea343ab07ff3f963e011d1954cfb502caf1d0af5409c90e3be75564a648"
+nota_sha: "2026-12-04: hash publicado antes com 16 caracteres (truncado, sem declarar truncamento). Recalculado sobre o binario em custodia e agora com os 64 caracteres."
 arquivo_paginas: 262
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"

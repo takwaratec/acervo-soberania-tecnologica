@@ -12,7 +12,8 @@ identificador: "ISBN 9780374157357"
 doi: NOT_VERIFIED
 fonte_primaria: "transcrição integral conferida contra o binário FSG 2021 (712 p.); 12/12 capítulos localizados no corpo; 16/16 literais conferidos na página declarada"
 arquivo_caminho: "/Users/fabiotakwara/Takwara/worktrees/gaveta-gw-r4-r1/projetos/gaveta-graeber-wengrow/06_Processados/texto_extraido/ODE-Q-B.txt"
-arquivo_sha256: "6d97bc843bd70bb8"
+arquivo_sha256: "6d97bc843bd70bb8b52d76d1b17f306d3859d6edfd0eae6d66e8995b107399d2"
+nota_sha: "2026-12-04: hash publicado antes com 16 caracteres (truncado, sem declarar truncamento). Recalculado sobre o binario em custodia e agora com os 64 caracteres."
 status_licenca: NAO_AUTORIZADA
 regime_de_custodia: pagina-de-original
 regime_probatorio: "transcrição ODE-Q-B.txt ancorada por marcador de página; 16/16 literais conferidos no binário; offset +16"

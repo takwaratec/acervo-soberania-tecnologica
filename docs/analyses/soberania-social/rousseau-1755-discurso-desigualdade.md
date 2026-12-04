@@ -32,6 +32,8 @@ ancoras_verificadas: 254
 nota_de_ancora: "2026-12-04: 215 blocos do extrato cobrem l.1-l.254. Conferida a citacao central: l.106 traz a frase do cercado e, na mesma linha, os crimes e guerras que a ficha registra. O campo de blocos estava declarado como 794 e 247 em pontos diferentes; o numero real e 215."
 paginas_verificadas: ""
 arquivo_transcricao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1755-discours-inegalite.transcricao.txt"
+arquivo_extracao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/ROUSSEAU-1755.json"
+arquivo_extracao_sha256: "0ac02a435080f008d213090035691578b9fda5e8bae4ba34abdfb09273206ec7"
 ---
 
 # Discurso sobre a origem da desigualdade — Rousseau (1755)

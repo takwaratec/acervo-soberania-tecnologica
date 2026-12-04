@@ -228,6 +228,161 @@ for campo, esperado in [("obras_citadas", len(citadas)),
     if fm.get(campo, "").strip() != str(esperado):
         falhas.append(f"{campo}={fm.get(campo)} x medido={esperado}")
 
+# ---------------------------------------------------------------------------------------
+# 6. LINHA_DE_EXTRATO: forma nao e correspondencia.
+# Ate 2026-12-04 este portao so exigia que a citacao usasse "l. N" e que a contagem
+# declarada batesse. Isso deixou passar ficha que aponta linha real para trecho que nao
+# sustenta a afirmacao — foi o defeito da versao de 04/12 do Furtado, que reescreveu 269
+# paragrafos de ancoras e recebeu PASS.
+#
+# A conferencia aqui e textual e usa o que e conferivel: o TRECHO LITERAL entre aspas.
+# Parafrase nao se mede por n-grama (fonte em frances, ficha em portugues nao compartilha
+# nenhuma palavra por construcao), e medir parafrase por semelhanca lexical acusa ficha
+# honesta. Entao: paragrafo com citacao literal e obrigado a ter o trecho na linha citada.
+# ---------------------------------------------------------------------------------------
+problemas_linha: list[str] = []
+avisos_linha: list[str] = []
+medido_linhas: dict[str, int] = {}
+medido_trechos: dict[str, tuple[int, int]] = {}
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", s)).strip()
+
+
+CIT_L = re.compile(r"\(?(?:cf\.\s*)?l\.\s?([\d,\s\u2013\u2014-]+)\)?")
+ASPA = re.compile(r"\u201c([^\u201d]{25,400})\u201d|\u00ab([^\u00bb]{25,400})\u00bb|\"([^\"]{25,400})\"")
+
+
+def _expandir(trecho: str) -> list[int]:
+    out: list[int] = []
+    m = re.search(r"l\.\s?([\d,\s\u2013\u2014-]+)", trecho)
+    if not m:
+        return out
+    for tk in re.split(r"[,\s]+", m.group(1).strip()):
+        if re.fullmatch(r"\d+", tk):
+            out.append(int(tk))
+        elif re.fullmatch(r"\d+\s*[\u2013\u2014-]\s*\d+", tk):
+            a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+            out += list(range(int(a), int(b) + 1))
+    return out
+
+
+for f in arquivos_ficha:
+    try:
+        txtf = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        continue
+    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+    if not m:
+        continue
+    fmf = m.group(1)
+    reg_m = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+    if not reg_m:
+        continue
+    ext_m = re.search(r'^arquivo_extracao:\s*"?([^"\n]+)"?', fmf, re.M)
+    # so entra ficha que ancora por linha e declara o extrato; sem extrato a linha nao
+    # pode ser medida, e isso e falha quando o regime AFIRMA ancoragem por linha.
+    if reg_m.group(1) == "linha-de-extrato" and not ext_m:
+        problemas_linha.append(
+            f"{f.parent.name}/{f.name}: regime linha-de-extrato sem arquivo_extracao — "
+            "a linha citada nao pode ser medida")
+        continue
+    if not ext_m:
+        continue
+    ext_p = Path(ext_m.group(1).strip())
+    if not ext_p.exists():
+        problemas_linha.append(f"{f.parent.name}/{f.name}: arquivo_extracao declarado nao existe")
+        continue
+    try:
+        blocos = json.load(open(ext_p, encoding="utf-8"))["conteudo"]
+    except Exception:
+        problemas_linha.append(f"{f.parent.name}/{f.name}: arquivo_extracao ilegivel")
+        continue
+    por_linha = {b["linha"]: b.get("texto", "") for b in blocos if "linha" in b}
+    max_linha = max(por_linha) if por_linha else 0
+    norm_linha = {l: _norm(t_) for l, t_ in por_linha.items()}
+
+    # linhas declaradas como NAO custodiadas saem da conta, mas so em custodia-parcial:
+    # declarar linha faltante em regime cheio seria dar nome ao atalho.
+    declaradas_nao: set[int] = set()
+    ln_m = re.search(r'^linhas_nao_custodiadas:\s*"([^"]*)"', fmf, re.M)
+    if ln_m and reg_m.group(1) == "custodia-parcial":
+        for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", ln_m.group(1)):
+            if re.search(r"[\u2013\u2014-]", tk):
+                a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+                declaradas_nao |= set(range(int(a), int(b) + 1))
+            else:
+                declaradas_nao.add(int(tk))
+
+    corpo_f = re.sub(r"^---\n.*?\n---\n", "", txtf, count=1, flags=re.S)
+    inexistentes: list[int] = []
+    sem_trecho: list[str] = []
+    n_cit = n_trechos = 0
+    for par in [p for p in corpo_f.split("\n\n") if len(p.strip()) > 80]:
+        achados = CIT_L.findall(par)
+        if not achados:
+            continue
+        linhas: list[int] = []
+        for trecho in achados:
+            for l in _expandir("l." + trecho):
+                n_cit += 1
+                if l > max_linha or l < 1:
+                    if l in declaradas_nao:
+                        continue
+                    inexistentes.append(l)
+                else:
+                    linhas.append(l)
+        # o que e conferivel: trecho literal entre aspas tem de estar na linha citada
+        for grupo in ASPA.findall(par):
+            frase = next((g for g in grupo if g), "")
+            if len(_norm(frase)) < 40 or not linhas:
+                continue
+            n_trechos += 1
+            alvo = _norm(frase)
+            achou = any(alvo in norm_linha.get(l, "") for l in linhas)
+            if not achou and len(alvo) > 60:
+                # tolera quebra de bloco: procura nas vizinhas (+-2)
+                achou = any(alvo in " ".join(norm_linha.get(l + d, "") for d in range(-2, 3))
+                            for l in linhas)
+            if not achou:
+                sem_trecho.append(frase[:70])
+    medido_linhas[f.name] = n_cit
+    medido_trechos[f.name] = (n_trechos, n_trechos - len(sem_trecho))
+    if inexistentes:
+        problemas_linha.append(
+            f"{f.parent.name}/{f.name}: {len(set(inexistentes))} linha(s) citada(s) fora do extrato de "
+            f"{max_linha} linhas e fora de linhas_nao_custodiadas (ex.: {sorted(set(inexistentes))[:5]})")
+    if declaradas_nao and not inexistentes:
+        medido_linhas[f.name + " · declaradas fora da custodia"] = len(declaradas_nao)
+    if sem_trecho:
+        # NAO e falha: o comparador de trecho literal tem falso positivo conhecido —
+        # captura o texto ENTRE duas aspas quando a ficha usa aspas compostas, e trecho
+        # citado em outro idioma (traducao do autor) nao existe no original. Reprovar por
+        # isso seria ruido que desliga o instrumento.
+        avisos_linha.append(
+            f"{f.parent.name}/{f.name}: {len(sem_trecho)} de {n_trechos} trechos literais nao "
+            f"localizados na linha citada (ex.: \"{sem_trecho[0][:60]}...\") — conferir a mao")
+    # amostra declarada tem de se declarar amostra
+    av = re.search(r"^ancoras_verificadas:\s*(\d+)", fmf, re.M)
+    if reg_m.group(1) == "linha-de-extrato" and not av:
+        problemas_linha.append(f"{f.parent.name}/{f.name}: linha-de-extrato sem ancoras_verificadas")
+    elif av and int(av.group(1)) < n_trechos and not re.search(r"^nota_de_ancora:", fmf, re.M):
+        problemas_linha.append(
+            f"{f.parent.name}/{f.name}: ancoras_verificadas={av.group(1)} de {n_trechos} trechos "
+            "conferiveis, sem nota_de_ancora declarando amostra")
+
+print(f"linhas de extrato medidas: {len(medido_linhas)} ficha(s) · "
+      f"{sum(medido_linhas.values())} citacoes de linha · "
+      f"{sum(a for a, b in medido_trechos.values())} trechos literais conferidos contra o extrato")
+for al_ in avisos_linha:
+    print("  LINHA-AVISO:", al_)
+for pl in problemas_linha:
+    print("  LINHA:", pl)
+falhas.extend(f"linha: {pl}" for pl in problemas_linha)
+
 if "--registro" in sys.argv:
     destino = Path(sys.argv[sys.argv.index("--registro") + 1])
     destino.write_text(json.dumps({

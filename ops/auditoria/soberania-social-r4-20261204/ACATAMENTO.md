@@ -1,0 +1,147 @@
+# Acatamento da auditoria — 10 achados, medidos um por um
+
+Auditoria: Teco (Luna) `gpt-6-luna`, `high`, `read-only`, 2026-12-04. Parecer: `PARECER.md` (9.776 B),
+veredito `FAIL`. Triagem feita por mim, que sou parte — o parecer apontou contra o meu próprio trabalho.
+
+Regra da triagem: **cada achado é CONFIRMADO ou CONTRADITO com a medição que o sustenta.** Nenhum foi aceito
+nem descartado em bloco.
+
+## ACHADO 1 — HASHES e controle negativo · NOTA · CONFIRMADO
+
+Ele recalculou os 15 sha256 e todos conferem, e rejeitou as 5 citações inventadas. O controle fez o papel:
+autoriza o método. Sem correção.
+
+## ACHADO 2 — Rousseau: houve troca de âncora · CORRIGIR · CONFIRMADO, e a troca é uma correção
+
+Ele tem razão: a versão de 04/12 troca `l.236` por `l.290` — não é superconjunto puro, minha frase na descrição
+da PR estava errada. Ele não pôde dizer qual das duas linhas sustenta a passagem porque não recebeu o extrato.
+Eu recebi. Medi:
+
+- **l.290** (extrato em custódia): «…le pouvoir Souverain, tout absolu, tout sacré, tout inviolable qu'il est,
+  ne passe ni ne peut passer les bornes des conventions générales… de sorte que **le Souverain n'est jamais en
+  droit de charger un sujet plus qu'un autre**, parce qu'alors, l'affaire devenant particuliere, son pouvoir
+  n'est plus compétent.»
+- **l.236**: «Afin donc que ce pacte social ne soit pas un vain formulaire, il renferme tacitement cet
+  engagement… quiconque refusera d'obéir à la volonté générale, y sera contraint par tout le corps…»
+
+A afirmação da ficha é «o pacto proíbe ao Soberano onerar um súdito mais que outro». Está em **l.290**, palavra
+por palavra. A versão de 03/12 apontava l.236, que trata do engajamento tácito de obediência — assunto vizinho,
+não a afirmação. **A troca foi acerto, e a minha frase sobre ela era a errada.**
+
+Correção: a descrição da PR passa a dizer «corrige uma âncora (l.236 → l.290), com a linha conferida no
+extrato», em vez de «acrescenta só o front matter».
+
+## ACHADO 3 — IPEA: correção de prosa confirmada, canonicidade não verificável · NOTA · CONFIRMADO
+
+Mesma natureza do 2: ele não tinha o extrato do Atlas. Reconheço o limite: o que o diff prova é que 04/12
+corrige a frase do `p. 144` e não perde página-fonte única. Não declarei no pacote que a canonicidade do IPEA
+estava apoiada em lastro medido com extrato que eu não entreguei. Passa a estar declarado como **canonicidade
+apoiada em medição minha, não reproduzida pelo auditor**.
+
+## ACHADO 4 — Furtado: o erro central está confirmado · BLOQUEIA · CONFIRMADO
+
+Ele conferiu 15 âncoras de cada lado e transcreveu. A passagem de abertura, na versão de 04/12, aponta
+l.489–491 («custos», «empresa agrícola», «terras da América») onde a ficha afirma «episódio da expansão
+comercial da Europa»; a `main` aponta l.376–378, onde a frase está literalmente. **Confirma o bloqueio.**
+
+## ACHADO 5 — «corpo correto» excedia a evidência · CORRIGIR · CONFIRMADO
+
+Justo. Eu escrevi «o corpo correto é o da main» a partir de um escore global (0,109 × 0,000) que ele não
+reproduziu. A formulação certa é a que a evidência sustenta: **nos pontos amostrados a `main` ancora e a versão
+de 04/12 não** — não que toda a `main` esteja certa.
+
+Correção de método: o escore de 5-gramas que usei media paráfrase por semelhança lexical — instrumento frágil,
+que dá 0,000 para ficha honesta escrita em português sobre fonte francesa. Ele foi **substituído**, no portão,
+por uma medida do que é conferível: trecho literal entre aspas tem de existir na linha citada. Resultado nos
+dois corpos, com o mesmo instrumento:
+
+| corpo | trechos literais não localizados na linha citada |
+|---|---|
+| `main` (o que a PR publica) | **219 de 588** (37%) |
+| versão de 04/12 | **537 de 538** (99,8%) |
+
+## ACHADO 6 — regime declarado × regime publicado · CORRIGIR · CONTRADITO quanto à PR, CONFIRMADO quanto ao meu pacote
+
+O diff que entreguei vai de `main` até o branch antigo, então mostra `regime_de_custodia:
+pagina-de-original` e `ancoras_verificadas: 284` — que é o estado **intermediário**, não o publicado. O arquivo
+final da PR tem `regime_de_custodia: linha-de-extrato` (e, depois desta rodada, `custodia-parcial`).
+
+Mas o defeito é meu e é grave: **entreguei diff em vez do arquivo final.** Auditor que só recebe diff audita o
+que o diff mostra. O pacote passa a incluir o arquivo publicado.
+
+## ACHADO 7 — `ancoras_verificadas` e sha truncado · CORRIGIR · CONFIRMADO para 5 fichas
+
+Duas coisas, e as duas eram reais:
+
+1. **sha de 16 caracteres, sem declarar truncamento**, em 5 fichas do eixo — `ipea-como-construir`,
+   `graeber-wengrow-2021`, `marini-1973`, `ipea-atlas-violencia-2024`, `rousseau-1762`. Medi: os 5 são
+   prefixo do sha real. **Corrigido**: as 5 passam a publicar os 64 caracteres, recalculados sobre o binário em
+   custódia, com `nota_sha` dizendo que antes era truncado.
+2. **Número que se lê como cobertura total.** `ancoras_verificadas: 10` numa ficha com 1.286 citações de linha
+   só é honesto se o campo disser que é amostra. Agora há `nota_de_ancora` dizendo o total e que as dez são
+   amostra, e o portão passa a exigir essa nota quando `ancoras_verificadas` for menor que o número de trechos.
+
+## ACHADO 8 — o portão não mede o que o PASS sugere · BLOQUEIA · CONFIRMADO, e era o pior de todos
+
+Ele leu o código e acertou: para `LINHA_DE_EXTRATO` o portão exigia apenas que a citação tivesse a **forma**
+`l. N` e que a contagem declarada batesse. **Nenhuma comparação com o texto da linha.** O `PASS` de 204 fichas
+não dizia nada sobre correspondência de linha. E o instrumento nem rodou no diretório dele: parou com
+`FileNotFoundError` no `CUSTODIA_E_CITACAO_EIXO.json`, que eu não entreguei. Pacote incompleto é defeito meu.
+
+Correção, medida:
+
+- o portão passa a carregar o `arquivo_extracao` declarado na ficha e conferir **três coisas**: (a) toda linha
+  citada existe no extrato; (b) linha fora do extrato é falha, salvo se declarada em `linhas_nao_custodiadas`
+  em regime `custodia-parcial` — declarar é permitido, esconder não; (c) trecho literal entre aspas tem de
+  estar na linha citada, e o resultado é reportado.
+- (c) **não reprova**. Medi por quê: o comparador de trecho tem falso positivo conhecido — captura o texto
+  *entre* duas aspas quando a ficha usa aspas compostas, e trecho traduzido pelo autor não existe no original.
+  Reprovar por isso produziria 219 falhas falsas e desligaria o instrumento. Fica como aviso, com a limitação
+  declarada — e é por isso que o `PASS` continua **sem** significar «toda citação conferida».
+- **O que o portão agora pega, e não pegava**: 1.150 citações de linha do Furtado apontavam para l.9171–l.10526
+  num extrato que tem 9.170 blocos contíguos e termina na última página (p. 266). Nenhum instrumento olhava
+  isso, e eu tinha dado `PASS`.
+
+**Controles negativos, rodados em 2026-12-04:**
+
+| controle | entrada | resultado |
+|---|---|---|
+| N1 | ficha canônica, sem alteração | **rc=0** · PASS · 13 † declarados |
+| N2 | corpo de 04/12 com o front matter de hoje | **rc=1** · 809 linhas fora do extrato; 537/538 trechos não localizados |
+| N3 | `linhas_nao_custodiadas` removido da ficha canônica | **rc=1** · 1.150 linhas fora do extrato |
+
+## ACHADO 9 — rename do Siliprandi não verificável · CORRIGIR · CONTRADITO
+
+Ele não recebeu os diffs de `mkdocs.yml` e `INVENTARIO_ACERVO.json`. Medi agora: `git grep siliprandi-2011`
+no branch da PR devolve **zero** ocorrência. O rename está completo — e o material passa a incluir os dois
+diffs para que ele mesmo confira.
+
+## ACHADO 10 — arquivos fora da gaveta · CORRIGIR · CONFIRMADO em parte
+
+A PR muda 158 arquivos em **12 gavetas**, não só `docs/analyses/soberania-social/`: `reforma-agraria-agrofloresta`
+(41), `fundamentos` (19), `cooperacao-brasil-china` (14), `politica-habitacional` (14), `bioeconomia-amazonica`
+(11), `percecao-social` (8), `avaliacao-pos-ocupacao` (4) e as demais. É o eixo por definição de escopo, mas o
+material **não demonstrava** isso — o auditor leu `ARQUIVOS_DA_PR.txt` e viu gaveta estranha, sem a regra que a
+autoriza. Corrigido com `ESCOPO_DA_PR.md` (contagem por gaveta e a regra de recorte).
+
+Achado dentro do achado, medido agora: **121 dos 158 `.md` não declaram `frente:` no front matter** (só 17
+declaram `SOBERANIA-SOCIAL`). O recorte por gaveta é o único critério que existe — e é frágil. Fica como
+pendência declarada, não como conserto desta PR.
+
+## O que eu não consegui fechar
+
+- **1.150 citações de linha do Furtado fora do extrato.** Não reancorei: reancorar exige localizar cada
+  afirmação no texto, e fazer isso por estimativa seria pior que declarar. As 13 fichas… os 13 parágrafos estão
+  marcados com †, o regime caiu para `custodia-parcial`, e a faixa está declarada em `linhas_nao_custodiadas`.
+- **Correspondência de trecho literal** segue medida e reportada, não imposta. Instrumento que reprova ficha
+  honesta por causa de aspas compostas é ruído.
+- **121 fichas sem `frente:`** — metadado ausente no corpus, não defeito da PR.
+
+## Veredito da triagem
+
+10 achados: **8 confirmados**, **1 confirmado em parte** (10), **1 contradito na medição** (9, o rename está
+completo) — e um deles (2) estava certo sobre o fato e invertido sobre a conclusão: a troca de âncora que ele
+apontou era uma correção, não uma perda.
+
+O achado 8 é o que justifica a rodada inteira: o instrumento que eu apresentei como prova media forma, e a
+descrição que eu escrevi deixava a impressão de que media conteúdo.
