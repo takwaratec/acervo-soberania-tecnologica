@@ -3,14 +3,14 @@ tipo_documental: estado-da-arte
 titulo: "Cúpulas geodésicas: o que treze obras medem, e o que ainda não medem"
 gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
-versao: 8
+versao: 9
 data_revisao: 2026-12-04
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 fontes_no_eixo_cupulas: 13
 afirmacoes_ancoradas: 124
 fontes_ancoradas: 13
-escopo_head_auditado: "v8 — corrigida após parecer externo de 04/12/2026 (28 furos) e auditoria interna; 98 de 124 âncoras medidas contra unidade, 26 declaradas sem unidade"
+escopo_head_auditado: "v9 — corrigida após parecer externo de 04/12/2026 (28 furos) e auditoria interna; 98 de 124 âncoras medidas contra unidade, 26 declaradas sem unidade"
 publico_alvo: leitor brasileiro, prosa comentada, unidades no sistema métrico
 politica_de_unidades: "valor original com a conversão brasileira ao lado, e o método de conversão declarado quando há taxa"
 politica_de_controversia: "somente o demonstrado; divergência interna de fonte e erro de fonte não entram no texto"
