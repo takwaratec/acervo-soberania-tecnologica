@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
-  "commit_alvo": "d1d49715fbecb5501ed6cea79fb5b1e3906e616d",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_d1d49715.json",
-  "sha256_do_manifesto": "832e3100adfba23c1ec29589efcdec8802bfb810d42de42005a6664562b18bb9",
+  "commit_alvo": "7a3776918160fec8ef300a76f48a572b6eb4c671",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7a377691.json",
+  "sha256_do_manifesto": "fada28c0666ee20e3868a1d93c56ae6a5afe30ac845f0483c88fb33f37c855b7",
   "metodo": "Para os 13 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
