@@ -1,0 +1,44 @@
+{
+ "fonte": "atos desta frente, para consolidacao em governanca/ELIMINACOES.json pela regencia",
+ "regra": "delecao so passa com ato registrado, com sha256 do conteudo eliminado e autorizacao. Sem ato, FAIL.",
+ "frente": "CUPULAS-GEODESICAS",
+ "nota": "Pares de selo que se sucederam nesta frente: e1c6f01e (v7), 33cfd717, efdd6f98 (v9 redacao), 5dc95bbc (v9 metadados) e o par final regerado com a chave metodo:path da #201. Cada par substitui o anterior; nenhum objeto se perdeu — todos recuperaveis no historico do git por `git show <commit>:<caminho>`.",
+ "eliminacoes": [
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_33cfd717",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_33cfd717.json",
+   "sha256": "435463a6a80f25ad3dbc91755006a9cca99a8320952e966c406e4ab6cef95331",
+   "data": "2026-12-04",
+   "motivo": "selo do commit de conteudo 33cfd717, substituido ao ser regerado em 5dc95bbc",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_33cfd717",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_33cfd717.json",
+   "sha256": "becd55372e0d25912bf0d2b734d6a465622e7e7f15d544abbc850449234cad2d",
+   "data": "2026-12-04",
+   "motivo": "resposta do par 33cfd717; junto com o manifesto, forma o par substituido",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_efdd6f98",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_efdd6f98.json",
+   "sha256": "57ff1aee8fa53154c804e5ce445c3170f58aa603fda3d39245144918f8a0bc67",
+   "data": "2026-12-04",
+   "motivo": "selo do commit efdd6f98 (v9, furos de redacao); o alvo correto passou a ser 5dc95bbc, que mudou a prosa depois",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_efdd6f98",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_efdd6f98.json",
+   "sha256": "d0e47323e1e3a7231f68a2994779161eb1ac60529242db05e25d17e1b862e243",
+   "data": "2026-12-04",
+   "motivo": "resposta do par efdd6f98; trazia 13 chaves para 26 fontes, defeito corrigido pela #201",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  }
+ ]
+}
