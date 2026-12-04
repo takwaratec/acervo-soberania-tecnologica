@@ -1,3 +1,15 @@
+---
+tipo_documental: instrumento-de-pesquisa
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+estado_documental: em-revisao-documental
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+versao: 1
+data_revisao: 2026-12-04
+---
+
 CONTROLE N3 — o limite do instrumento, medido agora
 
 Tentei um controle negativo trocando a frase de flexao do furo 09 por:

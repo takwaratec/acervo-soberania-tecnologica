@@ -1,3 +1,15 @@
+---
+tipo_documental: instrumento-de-pesquisa
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+estado_documental: em-revisao-documental
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+versao: 1
+data_revisao: 2026-12-04
+---
+
 ESTOU ERRADO — A1: a prosa também diz que **98 de 124 âncoras foram medidas contra unidade**, embora só 52 casem com unidade na página citada.
 
 A1 = CONTRADITO  

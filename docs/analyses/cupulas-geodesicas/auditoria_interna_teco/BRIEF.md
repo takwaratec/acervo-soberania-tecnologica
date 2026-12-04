@@ -1,3 +1,15 @@
+---
+tipo_documental: instrumento-de-pesquisa
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+estado_documental: em-revisao-documental
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+versao: 1
+data_revisao: 2026-12-04
+---
+
 # BRIEF — auditoria interna das CÚPULAS GEODÉSICAS, v9
 
 Você audita a versão 9 do estado da arte sobre cúpulas geodésicas de bambu, corrigida após um parecer externo que reprovou a v8, e o pacote de custódia que a acompanha. **Se você concluir que eu estou errado, escreva isso em maiúsculas antes de qualquer outra coisa.** Não quero concordância; quero que o que eu publique esteja certo.

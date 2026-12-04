@@ -1,3 +1,15 @@
+---
+tipo_documental: instrumento-de-pesquisa
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+estado_documental: em-revisao-documental
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+versao: 1
+data_revisao: 2026-12-04
+---
+
 # BRIEF R2 — confirmação das quatro correções
 
 Você auditou a v9 e reprovou com `CORRIGIR_ANTES`. **Os quatro apontamentos procederam, e eu os aceitei todos.** Esta rodada trata **só deles**. Não reabra o resto: A2 já está `CONFIRMADO` e os furos 07, 10 e 28 já estão `CONFIRMADO`.
