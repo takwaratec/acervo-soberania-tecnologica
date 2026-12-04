@@ -38,7 +38,13 @@ USO
   python3 scripts/check_modalidade_prosa.py --prosa ... --unidades ... --json
   python3 scripts/check_modalidade_prosa.py --self-test
 
-SAÍDA: 0 = PASS, 1 = FAIL (promoção de modalidade), 2 = erro de uso
+SAÍDA
+  0 = PASS             toda âncora foi medida e nada foi promovido
+  1 = FAIL             promoção de modalidade encontrada
+  2 = erro de uso
+  3 = SEM_MEDICAO      o elo ficha<->slug não fecha; gate cego não aprova
+  4 = PASS_PARCIAL     mediu e não achou promoção, mas há âncora sem unidade:
+                       cobertura parcial NÃO é aprovação do texto inteiro
 """
 from __future__ import annotations
 

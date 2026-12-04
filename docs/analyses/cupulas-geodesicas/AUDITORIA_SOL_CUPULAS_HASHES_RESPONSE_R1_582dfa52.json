@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
-  "commit_alvo": "48671e80dcdc392c2a2eb6c9312a791c8f27cc82",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_48671e80.json",
-  "sha256_do_manifesto": "60ea4eab20464f95921e975b79148e258fa7e64fcf0c225452bb1dc06d6eb4f7",
+  "commit_alvo": "582dfa522b48ca1101ae2e3983ccdd6f2438bd8d",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_582dfa52.json",
+  "sha256_do_manifesto": "0a273f90198afe1adc40b7f3f602e3dbe00b542b6f8e58ad92f40b95ec07d720",
   "metodo": "Para os 13 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -53,5 +53,5 @@
     "docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
     "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e"
   },
-  "bytes_do_manifesto": 27881
+  "bytes_do_manifesto": 27930
 }
