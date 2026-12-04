@@ -10,7 +10,7 @@ responsavel_curadoria: Fabio Takwara
 fontes_no_eixo_cupulas: 13
 afirmacoes_ancoradas: 124
 fontes_ancoradas: 13
-escopo_head_auditado: "v9 — corrigida após parecer externo de 04/12/2026 (28 furos) e auditoria interna; 98 de 124 âncoras medidas contra unidade, 26 declaradas sem unidade"
+escopo_head_auditado: "v9 — corrigida após parecer externo de 04/12/2026 (28 furos) e auditoria interna; 52 de 124 âncoras com unidade NA PÁGINA citada, 46 com unidade apenas na mesma fonte (outra página) e 26 sem unidade nenhuma"
 publico_alvo: leitor brasileiro, prosa comentada, unidades no sistema métrico
 politica_de_unidades: "valor original com a conversão brasileira ao lado, e o método de conversão declarado quando há taxa"
 politica_de_controversia: "somente o demonstrado; divergência interna de fonte e erro de fonte não entram no texto"
@@ -170,7 +170,7 @@ A fonte é deste eixo e está em revisão documental, de modo que entra no texto
 
 Antes de apresentar qualquer programa de pesquisa nesta área, é preciso medir o que já foi feito, porque a resposta muda o estatuto do que se propõe. Uma varredura do acervo custodiado e uma busca externa de 2026-12-03 localizaram **nove trabalhos** que tratam de domo geodésico de bambu. Deles, **dois carregaram a estrutura sob protocolo**: o de 2018 levou o modelo até **38 vezes o peso próprio sem ruptura**, e o de 2020 registrou ruptura — de uma barra **e** de uma conexão, simultaneamente. Os outros sete medem projeto, montagem, geometria ou conexão sem curva de carga. A distinção importa: "não rompeu sob a carga aplicada" e "rompeu com curva registrada" são resultados diferentes, e só o segundo é curva até a ruptura. Isso obriga a corrigir uma afirmação que este texto faria com facilidade: **não é verdade que ninguém ensaiou domo de bambu.** É verdade, e é diferente, que quase ninguém ensaiou a **conexão**.
 
-O ensaio mais completo do corpus veio de uma equipe da UTFPR, e é o mais próximo do argumento deste capítulo. Eles construiu dois domos de mesma geometria e massa semelhante, um em bambu mossô com barras de **3 mm** de diâmetro e outro em aço de baixo carbono com **1 mm**, e carregou os dois hidraulicamente `ostapiv-2018-cupulas-geodesicas-bambu` (p. 108-116). O resultado é o mais expressivo do corpus: o domo de bambu resistiu a **38 vezes o próprio peso**, com deslocamento pontual de **3,2 cm**; o domo de aço entrou em colapso **antes de receber carga**, ao receber o recipiente vazio `ostapiv-2018-cupulas-geodesicas-bambu` (p. 113-115). Trinta e oito vezes o peso próprio é a ordem de grandeza de uma estrutura que carrega a si mesma e mais trinta e sete cópias de si. O aço, com a mesma massa, não chegou a carregar um copo.
+O ensaio mais completo do corpus veio de uma equipe da UTFPR, e é o mais próximo do argumento deste capítulo. A equipe construiu dois domos de mesma geometria e massa semelhante, um em bambu mossô com barras de **3 mm** de diâmetro e outro em aço de baixo carbono com **1 mm**, e carregou os dois hidraulicamente `ostapiv-2018-cupulas-geodesicas-bambu` (p. 108-116). O resultado é o mais expressivo do corpus: o domo de bambu resistiu a **38 vezes o próprio peso**, com deslocamento pontual de **3,2 cm**; o domo de aço entrou em colapso **antes de receber carga**, ao receber o recipiente vazio `ostapiv-2018-cupulas-geodesicas-bambu` (p. 113-115). Trinta e oito vezes o peso próprio é a ordem de grandeza de uma estrutura que carrega a si mesma e mais trinta e sete cópias de si. O aço, com a mesma massa, não chegou a carregar um copo.
 
 A segunda etapa mediu o efeito de reforço e produziu a curva que faltava. Com cabos de nylon amarrados, a estrutura resistiu **o dobro** da carga vertical final com apenas **40%** da deflexão da estrutura sem reforço `ostapiv-2020-estruturas-geodesicas-tirantes` (p. 71-82). Em valores: sem reforço a carga máxima foi de **3.572 g**, com reforço **6.630 g**. A deflexão para as mesmas cargas está tabelada de 1,0 mm a 13,3 mm (Tabela 2). Foi também a única obra do corpus que **rompeu** a estrutura. A ruptura se deu **ao mesmo tempo numa conexão entre as barras e numa barra de bambu de menor densidade** (p. 80). A previsão numérica era de 85 N e o ensaio deu **72 N**, diferença que os autores atribuem à seleção inadequada das barras (p. 79).
 
@@ -301,7 +301,7 @@ A tese que o artigo pode usar, e que este corpus sustenta, é mais estreita: **o
 
 **Razão altura-diâmetro (f/D).** Altura da calota dividida pelo diâmetro da base. Adimensional. Governa o comportamento sob vento: em 0,05 o telhado inteiro fica sob pressão positiva, em 0,10 só a faixa externa `park-et-al-2022-wind-pressure-spherical-domes` (p. 13–14). **Divergência do original, registrada:** na página 14 o artigo escreve *f/D = 0,5*, mas o desenho experimental só tem 0,05 e 0,10, e a Tabela 2 fecha em 0,05 como menor valor. A leitura adotada é 0,05, e o 0,5 do original é erro de digitação do próprio artigo, não medida. Fica visível para quem for conferir no PDF.
 
-**Abertura central.** Área vazada no topo do domo, para luz e ar. Neste corpus, 50% do telhado `park-et-al-2022-wind-pressure-spherical-domes` (p. 13).
+**Abertura central.** Vão no topo do domo, para luz e ar. Neste corpus, **50% é a razão entre o diâmetro do furo e o do modelo** (0,20 m em 0,40 m), e não a fração da superfície: numa abertura circular sobre projeção circular a área removida é **25%** `park-et-al-2022-wind-pressure-spherical-domes` (p. 13).
 
 **Absortância (α).** Fração da radiação solar que uma superfície absorve em vez de refletir. Adimensional, de 0 a 1. Neste corpus, α = 0,4 na telha vidrada, e é ela, não a curvatura, que produz o ganho térmico `faghih-bahadori-2011-thermal-performance-domed-roofs` (p. 8).
 
@@ -335,11 +335,11 @@ A tese que o artigo pode usar, e que este corpus sustenta, é mais estreita: **o
 
 ## D. Materiais e tensões
 
-**Tensão (σ).** Força por unidade de área. Unidade: MPa (1 MPa = 1 N/mm² ≈ 10 kgf/cm²). Dizer que um material resiste 1,75 MPa é dizer que suporta 1,75 newton em cada milímetro quadrado, ou cerca de 17,5 kg em cada centímetro quadrado.
+**Tensão (σ).** Força por unidade de área. Unidade: MPa (1 MPa = 1 N/mm² ≈ 10 kgf/cm²). Dizer que um material rompe a 1,75 MPa é dizer que a **tensão** na seção do corpo de prova chega a 1,75 newton por milímetro quadrado. **Isso não é o mesmo que suportar 17,5 kg apoiados sobre um centímetro quadrado**: tensão vem de ensaio com geometria própria, e converter MPa em carga pontual é erro de leitura que este texto já cometeu uma vez. A unidade se converte; a equivalência física, não.
 
 **MPa (megapascal).** Um milhão de pascal. Equivale a 10 kg de força por centímetro quadrado. É a unidade de toda resistência neste texto.
 
-**Resistência à flexão.** Tensão máxima que a peça suporta sendo dobrada antes de romper. Unidade: MPa. Neste corpus, 1,74659 MPa no poliestireno de menor densidade e 1,185 MPa no tijolo `mncwango-allopi-2019-expanded-polystyrene-dwellings` (p. 13).
+**Resistência à flexão.** Tensão de **ruptura** em flexão: o valor da tensão no instante em que a peça, sendo dobrada, rompe. Unidade: MPa. Neste corpus, 1,74659 MPa no poliestireno de menor densidade e 1,185 MPa no tijolo `mncwango-allopi-2019-expanded-polystyrene-dwellings` (p. 13).
 
 **Resistência à compressão.** Tensão máxima que a peça suporta sendo apertada. Unidade: MPa. No poliestireno, perde do tijolo por uma a três ordens de grandeza `mncwango-allopi-2019-expanded-polystyrene-dwellings` (p. 13).
 
