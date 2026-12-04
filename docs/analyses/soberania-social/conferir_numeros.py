@@ -32,11 +32,13 @@ AQUI = Path(__file__).resolve().parent
 CIT = re.compile(
     r"\((?:cf\.\s*)?(?:cap\.\s*)?l\.[^)]*\)"   # grupo: (cf. l. A e l. B) · (cf. cap. l. A–B)
     r"|(?:cf\.\s*)?l\.\s?[\d,\s\u2013\u2014-]+")  # solto: cf. l. A
-NUM = re.compile(r"\d+\.\d{3}|\d+,\d+|\b\d{2,}\b")
+# Milhar é UM token ("1.300.000"), senão "000" vira número solto. "1.800" e "1,8" também não podem
+# gerar um "8" avulso: os algarismos têm de começar depois de não-dígito E não-separador.
+NUM = re.compile(r"\d{1,3}(?:\.\d{3})+|\d+\s\d+/\d+|\d+,\d+|(?<!\d)\d{2,}(?!\d)")
 # Algarismo único também é dado quando vem com unidade ("5%", "3 mil", "2 d."). Antes passava sem
 # conferência: brecha apontada na rodada 7.
 NUM_UNITARIO = re.compile(
-    r"\b\d\b(?=\s*(?:%|por cento|mil|milh\u00e3o|milh\u00f5es|conto|contos|d\.| libras|d\u00f3lares"
+    r"(?<![\d,.])\d(?![\d,.])(?=\s*(?:%|por cento|mil|milh\u00e3o|milh\u00f5es|conto|contos|d\.| libras|d\u00f3lares"
     r"|toneladas|cruzeiros|anos))", re.I)
 # Faixa de citação longa demais deixa de ser âncora e passa a ser carimbo: era o caso de l. 6534-7502
 # (968 linhas), que "provava" qualquer coisa. Acima disso o script avisa.
@@ -95,6 +97,11 @@ def _variantes(v: str) -> list[str]:
         formas.append(v.replace(".", ""))                       # 11.200 -> 11200
         formas.append(v.replace(".", ","))                      # 11.200 -> 11,200 (padrão inglês)
     return formas
+
+
+def _contem(texto: str, v: str) -> bool:
+    """Presença do número com limite: 45 não casa dentro de 145, nem 1,3 dentro de 11,33."""
+    return re.search(r"(?<!\d)" + re.escape(v) + r"(?!\d)", texto) is not None
 
 
 def _palavra(texto: str, forma: str) -> bool:
@@ -187,6 +194,7 @@ def main() -> int:
     conferidos = 0
     achados: list[tuple[str, list[int], str]] = []
     avisos: list[str] = []
+    sem_ancora: list[tuple[str, int]] = []
 
     for par in [p for p in corpo.split("\n\n") if len(p.strip()) > 80]:
         # Segmenta pelas citações: cada trecho de texto é medido contra a citação que o FECHA.
@@ -204,21 +212,36 @@ def main() -> int:
             linhas = {l for l in expandir(citacao) if 1 <= l <= max_linha}
             if not linhas:
                 continue
-            if len(linhas) > FAIXA_MAXIMA and "cap." not in citacao:
+            capitulo = "cap." in citacao
+            if len(linhas) > FAIXA_MAXIMA and not capitulo:
                 avisos.append(f"faixa larga em \"{citacao.strip()}\": {len(linhas)} linhas "
                               f"(acima de {FAIXA_MAXIMA} a citação deixa de ser âncora)")
             citado = " ".join(por_linha.get(l, "") for l in sorted(linhas))
             for m in list(NUM.finditer(texto)) + list(NUM_UNITARIO.finditer(texto)):
+                # Citação de capítulo NÃO prova nada: achar o número em 1.000 linhas é coincidência
+                # garantida. Todo número sob ela vai para a classe "sem âncora", mesmo quando "achado".
+                if capitulo:
+                    v0 = m.group(0)
+                    if not (ANO.fullmatch(v0) or _referencia(texto, m) or _calculo(texto, m)):
+                        sem_ancora.append((v0, len(linhas)))
+                    continue
                 v = m.group(0)
                 if ANO.fullmatch(v) or _referencia(texto, m) or _calculo(texto, m):
                     continue
                 if re.fullmatch(r"\d{1,3}", v) and int(v) in linhas:
                     continue
                 conferidos += 1
-                if any(x in citado for x in _variantes(v)):
+                if any(_contem(citado, x) for x in _variantes(v)):
+                    continue
+                # fração partida pela extração: "13 15/16" aparece como "1315/l6". Aceita só com [sic].
+                mf = re.fullmatch(r"(\d+)\s+(\d+)/(\d+)", v)
+                if mf and _contem(citado, mf.group(1) + mf.group(2)) and re.search(
+                        r"\[sic", texto[m.end():m.end() + 60], re.I):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): fração partida no extrato, "
+                                  f"com [sic] declarado")
                     continue
                 # vírgula perdida na extração: aceita só com [sic] declarado no ponto
-                if "," in v and v.replace(",", "") in citado and re.search(
+                if "," in v and _contem(citado, v.replace(",", "")) and re.search(
                         r"\[sic", texto[m.end():m.end() + 40], re.I):
                     avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): vírgula perdida no extrato, "
                                   f"com [sic] declarado")
@@ -229,12 +252,19 @@ def main() -> int:
 
                 if any(_palavra(citado, f) for f in _por_extenso(v)):
                     continue
+                if capitulo:
+                    # sem âncora de linha: o número pode estar em qualquer ponto do capítulo. Não é
+                    # prova e não é falha — é uma classe que a ficha tem de declarar.
+                    sem_ancora.append((v, len(linhas)))
+                    continue
                 achados.append((v, sorted(linhas)[:5], re.sub(r"\s+", " ", texto)[:110]))
 
     print(f"números afirmados conferidos: {conferidos} · "
           f"que não aparecem nas linhas da SUA citação: {len(achados)}")
     for v, ls, ctx in achados:
         print(f"  - {v} (linhas {ls}): {ctx}")
+    print(f"números sob citação de CAPÍTULO (sem âncora de linha): {len(sem_ancora)}"
+          + (f" — {sorted({v for v, _ in sem_ancora})}" if sem_ancora else ""))
     for a in avisos:
         print(f"  AVISO: {a}")
     if achados:
