@@ -111,6 +111,24 @@
    "motivo": "par de selo do alvo 1ef83bd8, substituido pelo par regerado no alvo 7115c1f8",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7115c1f8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7115c1f8.json",
+   "sha256": "bf4266176293f9657ad8d783159c48c589fb08150fe23e935e5ab9e9ea760355",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7115c1f8, substituido pelo par regerado no alvo d1d49715 (seis achados do Teco)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7115c1f8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7115c1f8.json",
+   "sha256": "7b1d873f675813d61e6fb6d5361b9c7512eb7bd65aea25f91df3490d963ee8bf",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7115c1f8, substituido pelo par regerado no alvo d1d49715 (seis achados do Teco)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
   }
  ]
 }
