@@ -75,6 +75,24 @@
    "motivo": "par de selo do alvo 3344cbdb, substituido pelo par regerado no alvo 5563b776 (fontes recuperadas)",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 (substituicao de par de selo superado)",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5563b776",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5563b776.json",
+   "sha256": "9cf36ed6a14a10b44870a76aa018b14152eab73961b9f3725f3176c0b4fac203",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5563b776, substituido pelo par regerado no alvo 1ef83bd8 (Torres ancorado na tese)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5563b776",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5563b776.json",
+   "sha256": "d13814a6ce863f87cd12f89addb62cef6817e23b0ba4abdf221c4bb1ff7f5b34",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5563b776, substituido pelo par regerado no alvo 1ef83bd8 (Torres ancorado na tese)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
   }
  ]
 }
