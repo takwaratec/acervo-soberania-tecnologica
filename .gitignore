@@ -39,6 +39,3 @@ clean_unlisted.py
 
 # Pasta de depósito Zenodo (não versionada — apenas preparação de depósito)
 publicacoes-zenodo/deposito-*/
-
-# Worktrees locais (nunca entram no acervo)
-_worktrees/
