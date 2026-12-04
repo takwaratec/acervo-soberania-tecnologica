@@ -236,6 +236,12 @@ def medir(prosa: Path, unidades: Path) -> dict:
         veredito = "SEM_MEDICAO"
     elif achados:
         veredito = "FAIL"
+    elif nao_classificadas:
+        # PASS so existe quando TODA ancora foi medida. Com ancora sem unidade o
+        # resultado e PARCIAL, e dizer "PASS" seria afirmar cobertura que nao houve:
+        # medido nesta frente, PASS com 95/125 conferidas e 30 sem unidade. Gate que
+        # devolve PASS cobrindo 3/4 da prosa ensina o leitor a confiar no numero errado.
+        veredito = "PASS_PARCIAL"
     else:
         veredito = "PASS"
 
@@ -317,6 +323,18 @@ def self_test() -> int:
         assert r5["veredito"] == "SEM_MEDICAO", r5
         ok += 1
 
+        # caso 7: ancora sem unidade -> PASS_PARCIAL, nunca PASS. Um gate que cobre
+        # parte da prosa e diz PASS afirma cobertura que nao teve.
+        import shutil
+        ud7 = Path(td) / "u7"; shutil.copytree(ud, ud7)
+        p7 = Path(td) / "p7.md"
+        p7.write_text("A pressao medida foi 0,9 kPa `fonte-x` (p. 30). "
+                      "Outra frase `fonte-sem-unidade` (p. 5).", encoding="utf-8")
+        r7 = medir(p7, ud7)
+        assert r7["veredito"] == "PASS_PARCIAL", r7
+        assert r7["ancoras_conferidas"] == 1 and r7["ancoras_sem_unidade"] == 1, r7
+        ok += 1
+
         # caso 6: negacao nao promove modalidade ("sem ensaio" sobre inventor -> PASS)
         p6 = Path(td) / "p6.md"
         p6.write_text("Os numeros sao afirmacao dele sobre o proprio sistema, sem ensaio "
@@ -359,6 +377,12 @@ def main() -> int:
     if r["veredito"] == "SEM_MEDICAO":
         print("  GATE CEGO: o elo ficha<->slug nao fecha. Isto NAO e aprovacao.")
         return 3
+    if r["veredito"] == "PASS_PARCIAL":
+        c, t_ = r["ancoras_conferidas"], r["ancoras_encontradas"]
+        print(f"  PARCIAL: {c}/{t_} ancoras medidas ({100*c//t_ if t_ else 0}%); "
+              f"{r['ancoras_sem_unidade']} sem unidade nao foram conferidas. "
+              f"Isto NAO e aprovacao do texto inteiro.")
+        return 4
     return 0 if r["veredito"] == "PASS" else 1
 
 

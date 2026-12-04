@@ -112,6 +112,17 @@ def self_test() -> int:
         assert n2["total_unidades"] == 0 and n2["fontes"][0]["erro_de_leitura"]
         ok += 1
 
+        # ...e o --check tem de REPROVAR por isso, mesmo quando as contagens batem
+        # (zero declarado == zero derivado). Arquivo ausente que passa é o pior caso.
+        ind3 = {"fontes": [{"arquivo": "NAO_EXISTE.unidades.json"}],
+                "total_unidades": 0, "por_decisao": {}}
+        n3 = derivar(p, ind3)
+        contagens_batem = (n3["por_decisao"] == ind3["por_decisao"]
+                           and n3["total_unidades"] == ind3["total_unidades"])
+        ilegiveis = [f.get("arquivo") for f in n3["fontes"] if f.get("erro_de_leitura")]
+        assert contagens_batem and ilegiveis, (contagens_batem, ilegiveis)
+        ok += 1
+
     print(f"SELF-TEST: PASS ({ok} asserções)")
     return 0
 
@@ -141,8 +152,17 @@ def main() -> int:
         for f_old, f_new in zip(ind.get("fontes", []), novo["fontes"]):
             if f_old.get("por_decisao") != f_new.get("por_decisao"):
                 igual = False
+        # Fonte ilegivel NAO e fonte vazia. Antes, arquivo ausente virava zero unidades
+        # e o --check so olhava contagem: se o indice declarasse zero, ele aprovava com
+        # o arquivo sumido. Indice que aprova sobre arquivo ausente e pior que indice
+        # desatualizado — ele afirma que conferiu o que nao abriu.
+        ilegiveis = [f.get("arquivo") for f in novo["fontes"] if f.get("erro_de_leitura")]
+        if ilegiveis:
+            igual = False
         print(f"DECLARADO={ind.get('por_decisao')} DERIVADO={novo['por_decisao']} "
               f"TOTAL={novo['total_unidades']}")
+        if ilegiveis:
+            print(f"ILEGIVEIS={ilegiveis}")
         print("VEREDITO=" + ("PASS" if igual else "FAIL"))
         return 0 if igual else 1
 

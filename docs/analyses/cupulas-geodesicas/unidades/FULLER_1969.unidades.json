@@ -1,0 +1,140 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_FULLER_1969_Operating_Manual",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "8cf351733d7aef0d52b8ac2905aa6d6e523dae6739d08f83a7778fe595944177",
+  "texto_extraido_sha256": "a27ef24cdd8e7136601d8848e22398d70aca633cf1d1c96bc2c09f6ae20a8b76",
+  "extracao": "fitz 1.24.14, pagina a pagina, 2026-12-04",
+  "paginas": 44
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, texto_fonte literal, papel_semantico, sujeito, verbo, modalidade, valor_tipado e decisao.",
+ "unidades": [
+  {
+   "id": "FULLER69-U01",
+   "pagina": 21,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "capitulo 5, secao sobre trajetorias",
+   "texto_fonte": "Einstein and Reiman, the Hindu mathematician, gave the name geodesic lines to these curvilinear and most economical lines of interrelationship between two independently moving events\" the events in this case being the two airplanes. A great circle is a line formed on a sphere’s surface by a plane going through the sphe",
+   "papel_semantico": "DEFINICAO_TERMO",
+   "sujeito": "linhas geodesicas",
+   "verbo": "deram o nome",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_ATRIBUICAO",
+   "valor_tipado": {
+    "variavel": "origem do termo geodesica",
+    "valores": [
+     "Einstein",
+     "Reiman"
+    ],
+    "unidade": "atribuicao historica",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Fuller atribui o termo a Einstein e a 'Reiman' (grafia dele para Riemann), chamando este ultimo de 'o matematico hindu'. A atribuicao a Riemann e correta; a nacionalidade nao. Registrado para que a prosa nao repita a atribuicao como se fosse precisa."
+  },
+  {
+   "id": "FULLER69-U02",
+   "pagina": 21,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "capitulo 5, mesma secao",
+   "texto_fonte": "Great circles are geodesic lines because they provide the most economical (energy, effort) distances between any two points on a spherical system’s surface; therefore, nature, which always employs only the most economical realizations, must use those great circles which, unlike spiral lines, always ",
+   "papel_semantico": "AFIRMACAO_GEOMETRICA_GERAL",
+   "sujeito": "circulos maximos como geodesicas",
+   "verbo": "sao",
+   "modalidade": "DEFINITORIO",
+   "valor_tipado": {
+    "variavel": "geodesica em superficie esferica",
+    "valores": [
+     "circunferencia maxima"
+    ],
+    "unidade": "definicao geometrica",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Unico uso de 'geodesic' com conteudo geometrico no livro: circulo maximo como caminho mais economico em energia e esforco. NAO e sobre estrutura, malha ou cupula. E a base do furo 16 do parecer externo."
+  },
+  {
+   "id": "FULLER69-U03",
+   "pagina": 24,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "capitulo 6, synergy, abertura",
+   "texto_fonte": "nergy We will now tackle our present world problems with the family of powerful thought tools: topology, geodesics, synergetics, general systems theory, and the computer’s operational \"bitting.\" To insure our inclusion of all the variables with which we must eventually deal, we will always start synergetically with universe -now that universe ",
+   "papel_semantico": "ESCOPO_DO_DOCUMENTO",
+   "sujeito": "ferramentas de pensamento",
+   "verbo": "usara",
+   "modalidade": "DECLARACAO_DO_AUTOR",
+   "valor_tipado": {
+    "variavel": "ferramentas listadas",
+    "valores": [
+     "topologia",
+     "geodesicas",
+     "synergetics",
+     "teoria geral de sistemas",
+     "computador"
+    ],
+    "unidade": "lista",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "'geodesics' aqui e item de uma lista de ferramentas conceituais, junto com topologia e teoria geral de sistemas. Nenhuma mencao a construcao, a domo ou a trelica."
+  },
+  {
+   "id": "FULLER69-U04",
+   "pagina": 21,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "contagem sobre as 44 paginas",
+   "texto_fonte": "Contagem integral do PDF custodiado (44 paginas): 'dome' = 0 ocorrencias; 'geodesic' = 5 ocorrencias, sendo 4 na pagina 21 e 1 na pagina 24.",
+   "papel_semantico": "ACHADO_NEGATIVO_MEDIDO",
+   "sujeito": "vocabulario de cupula no livro",
+   "verbo": "contem",
+   "modalidade": "MEDICAO_PROPRIA",
+   "valor_tipado": {
+    "variavel": "ocorrencias das palavras dome e geodesic",
+    "valores": {
+     "dome": 0,
+     "geodesic": 5
+    },
+    "unidade": "ocorrencias",
+    "denominador": "44 paginas",
+    "periodo": null,
+    "rotulo_estatistico": "contagem exaustiva"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Medicao propria, reproduzivel no PDF custodiado (sha256 8cf35173...). O parecer externo contou 3 ocorrencias de 'geodesic'; sao 5. Foi esta contagem que corrigiu a prosa, que dizia 2."
+  }
+ ],
+ "resumo": {
+  "total": 4,
+  "por_decisao": {
+   "PASS": 4,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  },
+  "achados_criticos": [
+   "O livro de 1969 nao trata de cupula geodesica: 'dome' nao aparece nenhuma vez e 'geodesic' aparece 5 vezes, todas em contexto matematico ou como item de lista. A ficha existia desde antes, mas o arquivo de unidades nunca foi criado — as 4 ancoras do texto ficavam sem unidade conferivel."
+  ]
+ }
+}

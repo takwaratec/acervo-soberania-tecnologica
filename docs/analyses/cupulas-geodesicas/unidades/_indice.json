@@ -3,9 +3,9 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-04",
  "metodo": "fitz 1.27.2.3, pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 79,
+ "total_unidades": 83,
  "por_decisao": {
-  "PASS": 79
+  "PASS": 83
  },
  "fontes": [
   {
@@ -65,7 +65,7 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "946eb81d13f7e6197061f2d56866b482d17e05ea6ded4d5d83f477ed38625148",
+   "sha256": "c0c0b340d73f0c2a1617f7e7df122f2b389bf0080e70c78f2053aa7682215205",
    "slug": "velasco-vega-2023-thin-shell-concrete-dome"
   },
   {
@@ -127,6 +127,16 @@
    },
    "sha256": "5800b15ffe92356297e9005ef12d545159d038c7b5defb864a73b9082e9ddf95",
    "slug": "minke-building-with-bamboo"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/FULLER_1969.unidades.json",
+   "ficha_id": "FICHA_FULLER_1969_Operating_Manual",
+   "slug": "fuller-1969-manual-nave-espacial-terra",
+   "unidades": 4,
+   "por_decisao": {
+    "PASS": 4
+   },
+   "sha256": "5d2e82421d5f061c08fd164fc1ca62eeadf665c6d915bb82398cfec01d1f7c09"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",
