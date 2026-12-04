@@ -2,18 +2,19 @@
  "front": "REGENCIA",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
+  ".github",
   "AGENTS.md",
   "AGENTS_LOCAL.md",
-  ".github",
-  "governanca",
   "_privado/custodia-backup-001",
-  "scripts/check_escopo_do_diff.py",
-  "scripts/verifica_ponteiro_runtime.py",
+  "governanca",
   "scripts/check_destino_de_custodia.py",
+  "scripts/check_escopo_do_diff.py",
   "scripts/check_remocao_bloqueada.py",
   "scripts/gate_governanca_unico.py",
   "scripts/inventariar_acervo.py",
-  "scripts/validate_frontmatter.py"
+  "scripts/pacote_auditoria",
+  "scripts/validate_frontmatter.py",
+  "scripts/verifica_ponteiro_runtime.py"
  ],
  "nome_humano": "Regência — regras, gates e instrumentos do acervo",
  "aberta_por": "FABIO_SOBERANO",
@@ -24,7 +25,7 @@
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nao_e_map": true,
  "aviso": "escopo declarado só nos caminhos de regra e instrumento; qualquer caminho de conteúdo fica fora e reprova no A9",
- "nota_emenda": "2026-11-28: A11 escrita; escopo ganha _privado/custodia-backup-001/** (recibo), scripts/tests/.github (instrumento) e AGENTS_LOCAL.md.",
+ "nota_emenda": "2026-11-28: A11 escrita; escopo ganha _privado/custodia-backup-001/** (recibo), scripts/tests/.github (instrumento) e AGENTS_LOCAL.md. 2026-12-04: scripts/pacote_auditoria entra no escopo (ferramenta de selagem orfa; sem dono desde 2026-11-29).",
  "historico_write_scope": [
   {
    "em": "2026-11-28T17:40:00Z",
@@ -82,6 +83,40 @@
     "governanca/**",
     "_privado/custodia-backup-001/**"
    ]
+  },
+  {
+   "em": "2026-12-04T20:30:00Z",
+   "por": "REGENCIA",
+   "escopo_anterior": [
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    ".github",
+    "governanca",
+    "_privado/custodia-backup-001",
+    "scripts/check_escopo_do_diff.py",
+    "scripts/verifica_ponteiro_runtime.py",
+    "scripts/check_destino_de_custodia.py",
+    "scripts/check_remocao_bloqueada.py",
+    "scripts/gate_governanca_unico.py",
+    "scripts/inventariar_acervo.py",
+    "scripts/validate_frontmatter.py"
+   ],
+   "escopo_novo": [
+    ".github",
+    "AGENTS.md",
+    "AGENTS_LOCAL.md",
+    "_privado/custodia-backup-001",
+    "governanca",
+    "scripts/check_destino_de_custodia.py",
+    "scripts/check_escopo_do_diff.py",
+    "scripts/check_remocao_bloqueada.py",
+    "scripts/gate_governanca_unico.py",
+    "scripts/inventariar_acervo.py",
+    "scripts/pacote_auditoria",
+    "scripts/validate_frontmatter.py",
+    "scripts/verifica_ponteiro_runtime.py"
+   ],
+   "motivo": "scripts/pacote_auditoria ficou orfao no estreitamento de 2026-11-29 (scripts/** -> um a um). E a ferramenta que sela os pacotes de auditoria externa (Sol) de COBRE, BORO e CUPULAS — instrumento transversal, sem dono. Defeito medido: o selo colapsava 26 fontes em 13 chaves. Emenda nasce aqui, nao no r4-claims: registrar la na proxima sincronizacao do MANIFESTO."
   }
  ]
 }
