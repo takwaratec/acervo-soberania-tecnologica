@@ -17,7 +17,7 @@ obras_scan_sem_texto: 1
 obras_citadas: 13
 citadas_pagina_de_original: 10
 citadas_linha_de_extrato: 3
-ancoras_no_texto: 32
+ancoras_no_texto: 34
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
@@ -39,9 +39,11 @@ este texto — duas delas por linha de extrato, com a diferença declarada.
 Há uma frase que este texto não pode usar, e vale dizer por quê. A conferência que sustenta as
 páginas acima mede **se o número está na linha citada**; não mede se a frase em volta diz o que o
 parágrafo diz que ela diz. As duas coisas foram confundidas durante a revisão, e o custo de
-separá-las está num número. Ao fechar as brechas do instrumento que fazia essa medida, o total de
-números conferidos caiu de 932 para 783, porque antes havia números passando por dentro de outros.
-O número menor é o número honesto, e este texto é escrito com o número menor.
+separá-las está num número — mas o número é de outro documento e o escopo tem de ser dito. Na ficha
+de Furtado, o instrumento mede 783 números afirmados; ao fechar as brechas dele, esse total caiu
+de 932 para 783, porque antes havia números passando por dentro de outros. Este estado da arte tem
+34 âncoras, não 783: as duas contagens contam coisas diferentes. O número menor é o número honesto,
+e a ficha é escrita com o número menor.
 
 ## O que a violência mede
 
@@ -85,10 +87,16 @@ quantum das exportações cresce apenas 80 por cento (Furtado 1959, l. 8848–88
 importações representavam cerca de 9 por cento do produto bruto nos anos recentes, Furtado infere
 que em 1920 essa participação não era inferior a 20 por cento (Furtado 1959, l. 8850–8853).
 
-O que autoriza a inferência é a taxa: 4,5 por cento ao ano entre 1920 e 1929, 2,3 por cento entre
-1929 e 1937, e uma média de 3,9 por cento no conjunto do período, com cerca de 1,6 por cento por
-habitante (Furtado 1959, l. 8828–8836). A conta é dele, e o dado é de 1959 — o que este texto
-retém não é a projeção, e Furtado a apresenta como condicional, não como profecia.
+O que sustenta essa inferência sobre as importações é o próprio trecho: os 9 por cento do produto
+bruto nos anos recentes e a comparação com 1920 estão nas mesmas três linhas (Furtado 1959,
+l. 8850–8853), e a frase é dele, não deste texto. O ritmo que dá base à conta está logo antes:
+4,5 por cento ao ano entre 1920 e 1929, 2,3 por cento entre 1929 e 1937, e uma média de 3,9 por
+cento no conjunto do período, com cerca de 1,6 por cento por habitante (Furtado 1959, l. 8828–8836).
+A projeção que ele extrai disso — 620 dólares per capita ao fim do século, com 2,4 por cento de
+crescimento populacional e mais de 225 milhões de habitantes — vem marcada por condicional: «caso
+progrida essa integração», «se se admite que a taxa a longo prazo de 1,6 se eleve para 2,0 por
+cento» (Furtado 1959, l. 9071–9082). Este texto não retém a projeção; retém o condicional, que é o
+que continua verdadeiro sessenta e seis anos depois.
 
 A leitura que o eixo retém é estreita e por isso útil: quando a procura externa deixa de comandar,
 o crescimento passa a depender de decisões internas, e essas decisões têm dono, custo e perdedor
@@ -207,7 +215,7 @@ do texto do PDF), e o número citado está na página impressa declarada, com o 
 da própria página do arquivo. Nas obras com camada de texto, a mesma exigência vale por linha de
 extrato: o número tem de estar na linha que a própria cláusula cita.
 
-Resultado: 32 citações provadas em 13 obras, das quais 20 por página de original e 12 por linha de
+Resultado: 34 citações provadas em 13 obras, das quais 20 por página de original e 14 por linha de
 extrato com a exceção declarada; 2 obras em scan sem camada de texto; 1 com divergência de
 paginação, fora do texto; 7 sem binário.
 
