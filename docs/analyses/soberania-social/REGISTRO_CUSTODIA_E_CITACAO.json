@@ -1,7 +1,7 @@
 {
  "schema": "TAKWARATEC/REGISTRO_CONFERENCIA/1",
  "documento": "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md",
- "sha256_documento": "af807919496883418651d2ad693219925c562784e9c84e40577da6d9d2edfe44",
+ "sha256_documento": "59102fabd02504c743597edfb32004c187b3f611e10cbeb5e942467753081dc5",
  "instrumento": "docs/analyses/soberania-social/portao_custodia_e_citacao.py",
  "fonte_de_custodia": "CUSTODIA_E_CITACAO_EIXO.json",
  "evidencia": "PROVA_CITACOES.json",

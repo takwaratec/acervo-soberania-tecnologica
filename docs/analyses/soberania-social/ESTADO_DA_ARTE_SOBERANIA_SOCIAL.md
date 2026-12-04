@@ -17,7 +17,7 @@ obras_scan_sem_texto: 2
 obras_citadas: 12
 citadas_pagina_de_original: 10
 citadas_linha_de_extrato: 2
-ancoras_no_texto: 25
+ancoras_no_texto: 29
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---

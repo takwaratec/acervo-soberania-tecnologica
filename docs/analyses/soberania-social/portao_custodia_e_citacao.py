@@ -72,6 +72,10 @@ for m in CIT.finditer(corpo):
             continue
         n_l += 1
 
+# total de citações no corpo: medir e exigir (derivar, não repetir)
+if fm.get("ancoras_no_texto", "").strip() != str(n_p + n_l):
+    falhas.append(f"ancoras_no_texto={fm.get('ancoras_no_texto')} x medido={n_p + n_l}")
+
 # divisão das citadas por regime: medir e exigir
 por_regime: dict[str, set[str]] = {}
 for m in CIT.finditer(corpo):
