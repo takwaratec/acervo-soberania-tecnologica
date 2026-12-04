@@ -397,9 +397,9 @@
  ],
  "camadas_pendentes": [
   "homologacao ficha a ficha - ato do soberano",
-  "Minke: aguardando a frente bambu-estrutural (obra em fase curatorial, sem caminho informado)",
   "Ripper/LILD (4 lacunas P0) e normas brasileiras - aquisicao de fonte inexistente na base",
-  "versao de periodico de Faghih (acesso fechado)"
+  "versao de periodico de Faghih (acesso fechado)",
+  "Minke: ficha do eixo, em-revisao-documental, documentacao fechada em 2026-12-04 (reextracao corrigida, 8 unidades); aguarda ato de homologacao do soberano"
  ],
  "unidades_semanticas": {
   "fontes_com_unidades": 11,
@@ -459,15 +459,22 @@
  "retificacao_20261130": {
   "stamm_velez": "conexoes NAO pertencem a gaveta de cupulas - eixo de conexoes/sistemas estruturais em bambu (frente bambu-estrutural)",
   "minke_divergencia": {
-   "estado": "NAO SEI",
-   "medido": {
+   "estado": "RESOLVIDO_POR_DETERMINACAO_DO_SOBERANO",
+   "data_da_determinacao": "2026-12-04",
+   "determinacao": "a frente e CUPULAS-GEODESICAS; a bambu-estrutural cita a ficha Minke como par",
+   "medido_em_20261130": {
     "git_grep_origin_main": "0 hits",
     "bambu_estrutural_82_arquivos": "nenhum Minke, nenhum cita",
     "_privado_981_pdfs": "0 por nome",
     "rclone_gdrive_custodia_e_pessoal_ro": "0"
    },
-   "acao": "ficha mantida com divergencia declarada no topo; nao se apaga por divergencia",
-   "pendente": "caminho da ficha da frente bambu"
+   "medido_em_20261204": {
+    "git_grep_todas_branches_remotas": "0 hits em bambu-estrutural/",
+    "bambu_estrutural_main": "192 arquivos, nenhum Minke",
+    "disco_local": "so a ficha desta gaveta e o PDF custodiado"
+   },
+   "acao": "ficha assumida como registro canonico desta frente; nada apagado",
+   "nota": "a busca negativa era correta com a evidencia disponivel. Nao havia ficha de Minke na bambu-estrutural porque a ficha e desta frente. Se aquela frente produzir nota ou emenda sobre Minke, entra como adendo que aponta para ca, nunca como ficha concorrente."
   }
  },
  "lacunas_estruturais_identificadas_teco_r1": {
