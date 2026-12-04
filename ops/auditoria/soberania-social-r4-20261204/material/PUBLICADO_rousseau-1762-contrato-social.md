@@ -31,7 +31,7 @@ regime_de_custodia: pagina-de-original
 nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 ancoras_verificadas: 3
 paginas_verificadas: "60,83,236"
-nota_de_ancora: "2026-12-04: citações literais localizadas no binário por casamento de 60+ caracteres normalizados"
+nota_de_ancora: "2026-12-04: as 3 ancoras verificadas sao AMOSTRA, nao o conjunto — a ficha tem 935 citacoes de linha em 792 numeros distintos, e o conjunto foi medido contra o extrato, identico entre as duas versoes. O campo conta o que foi lido a mao; nao afirma cobertura total."
 ---
 
 # Du contrat social — Jean-Jacques Rousseau (1762)
