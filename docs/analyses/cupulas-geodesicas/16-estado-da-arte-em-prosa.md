@@ -60,7 +60,7 @@ O que a patente de fato protege é geometria, não desempenho. São treze reivin
 
 Quinze anos depois, Fuller publicou o ensaio que atravessa o imaginário do design e da ecologia até hoje, o *Manual de Operação da Nave Espacial Terra*. Dele sai a metáfora do planeta como nave com recursos finitos, e é comum encontrá-lo citado como base conceitual da cúpula `fuller-1969-manual-nave-espacial-terra`.
 
-A leitura integral das 44 páginas produz um resultado que surpreende. A palavra "dome" não aparece uma única vez. "Geodesic" aparece duas vezes, e nenhuma delas é sobre estrutura. Na página 21, no sentido matemático, atribuído a Einstein e a Riemann, como as linhas mais econômicas entre dois eventos que se movem. Na página 24, numa lista de ferramentas de pensamento, ao lado de topologia e de teoria geral de sistemas `fuller-1969-manual-nave-espacial-terra` (p. 21, 24). A mesma palavra nomeia dois objetos distintos: no livro, um método de raciocínio; na patente, uma malha de triângulos.
+A leitura integral das 44 páginas produz um resultado que surpreende. A palavra "dome" não aparece uma única vez. "Geodesic" aparece cinco vezes, e nenhuma delas é sobre estrutura. Quatro estão na página 21, no sentido matemático, atribuído a Einstein e a Riemann, como as linhas mais econômicas entre dois eventos que se movem. Na página 24, numa lista de ferramentas de pensamento, ao lado de topologia e de teoria geral de sistemas `fuller-1969-manual-nave-espacial-terra` (p. 21, 24). A mesma palavra nomeia dois objetos distintos: no livro, um método de raciocínio; na patente, uma malha de triângulos.
 
 O livro oferece outra coisa, e é importante. Define **sinergia** como o comportamento de sistemas inteiros que não se prevê pelas partes separadas `fuller-1969-manual-nave-espacial-terra` (p. 22). Essa definição é a razão conceitual de uma malha não se calcular somando barras, e a razão pela qual uma cúpula precisa ser ensaiada, não apenas calculada. O mesmo autor escreve, na página 9, que a especialização transforma quem a pratica em instrumento da própria especialização `fuller-1969-manual-nave-espacial-terra` (p. 9), e essa frase descreve bem o que o corpus revela na seção 12.
 
@@ -72,7 +72,7 @@ O resultado é o achado de maior consequência prática de todo o corpus. Os coe
 
 Há um segundo achado, que só aparece quando se lê a página inteira. Com a inclinação menor, em que a razão entre a altura da calota e o diâmetro é de 0,05, o telhado inteiro fica sob pressão positiva, por um fenômeno chamado recuperação de pressão. Com a inclinação maior, de 0,10, só a faixa externa, de 85% a 100% do diâmetro `park-et-al-2022-wind-pressure-spherical-domes` (p. 13–14). Um domo de 10 metros de diâmetro com razão 0,05 tem apenas 50 centímetros de altura no centro, praticamente plano; com razão 0,10, tem 1 metro. É na mais rasa que o telhado inteiro fica sob pressão positiva, e é essa a configuração em que a norma erra mais.
 
-Dois limites precisam ser ditos. A cúpula ensaiada é casca lisa, não malha geodésica, e o vento sobre uma cúpula de treliça, com seus milhares de nós e arestas, não está medido em nenhuma das treze obras `park-et-al-2022-wind-pressure-spherical-domes` (p. 2). Além disso, a série é de **dez pontos de medição**, sem desvio padrão, sem intervalo de confiança e sem fator de pico declarado, o que sustenta a comparação com a norma, mas não sustenta um valor de projeto.
+Dois limites precisam ser ditos. A cúpula ensaiada é casca lisa, não malha geodésica, e o vento sobre uma cúpula de treliça, com seus milhares de nós e arestas, não está medido em nenhuma das treze obras `park-et-al-2022-wind-pressure-spherical-domes` (p. 2). Além disso, a média de cada coeficiente sai de **dez amostras**, e as dez são repetições temporais, não dez posições no telhado `park-et-al-2022-wind-pressure-spherical-domes` (p. 12). Coeficiente médio de dez amostras, sem desvio padrão, sem intervalo de confiança e sem fator de pico declarado, sustenta a comparação com a norma, mas não sustenta um valor de projeto.
 
 ## O calor: ganho do revestimento, não da curvatura
 
@@ -120,7 +120,7 @@ O número que mais circula, **250 milhas por hora**, cerca de **400 km/h**, não
 
 Os mísseis que a norma manda arremessar contra o abrigo dão a dimensão do que se está projetando. Para tornado comunitário, uma tábua de 2x4 de **15 libras**, ou **6,8 kg**, lançada a **161 km/h** na horizontal e **108 km/h** na vertical, contra vento de 400 km/h. Para furacão, um pedaço de **9 libras**, ou **4 kg**, a 50% da velocidade do vento na vertical e 10% na horizontal `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 122–124). Uma tábua de 6,8 kg a 161 km/h carrega a energia de um golpe de marreta, e é contra isso que a parede tem de resistir.
 
-As únicas espessuras de ensaio de todo o corpus estão nessa norma: **152 mm de concreto armado** para parede, **102 mm** para laje, **aço de calibre 12**, com chapa de cerca de 2,8 mm, e **alvenaria grauteada de 152 e 203 mm** `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 186–187, 189). Cento e cinquenta e dois milímetros é o comprimento de um celular moderno deitado. Todas essas medidas são de parede de abrigo, e nenhuma é de casca curva. O corpus não tem uma única espessura de concreto para casca esférica.
+As únicas espessuras de ensaio de todo o corpus estão nessa norma: **152 mm de concreto armado** para parede, **102 mm** para laje, **aço de calibre 12**, com chapa de cerca de 2,8 mm, e **alvenaria grauteada de 152 e 203 mm** `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 186–187, 189). Cento e cinquenta e dois milímetros é o comprimento de um celular moderno deitado. Todas essas medidas são de parede de abrigo, e nenhuma é de casca curva. O corpus tem **uma única** espessura de concreto para casca esférica, e ela não vem de norma: uma casa-domo de **76 mm** de concreto projetado sobre membrana, descrita pela autora que a analisou `velasco-vega-2023-thin-shell-concrete-dome` (p. 21). Não é espessura de dimensionamento nem recomendação: é o que aquela construção recebeu.
 
 A norma faz ainda uma coisa rara em documento normativo: compara-se com a norma inferior e lista as diferenças. O Anexo D enumera **onze divergências** entre o ICC 500 e a FEMA, e as quatro exceções à separação de duas horas contra incêndio desaparecem quando há financiamento federal `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 163, 212). Sobre o resumo do ICC 500 disponível no corpus, um cuidado de uso: é resumo da norma, não a norma `icc-500-2020-highlights-storm-shelters` (p. 4).
 
@@ -160,7 +160,7 @@ Dois avisos são obrigatórios aqui. Essa conversão mede poder de compra em our
 
 ## A cúpula de bambu construída, fora da conta
 
-Existe, fora do eixo e fora do escopo de homologação desta gaveta, uma fonte que descreve domos geodésicos de bambu efetivamente construídos. Um deles tem cerca de **20 metros quadrados**, pesa **200 kg** e sustenta telhado verde de **12 toneladas** `minke-building-with-bamboo` (p. 62).
+Existe uma fonte deste eixo, ainda em revisão documental e não homologada, que descreve domos geodésicos de bambu efetivamente construídos. Um deles tem cerca de **20 metros quadrados**, pesa **200 kg** e sustenta telhado verde de **12 toneladas** `minke-building-with-bamboo` (p. 62).
 
 O telhado pesa sessenta vezes mais que a estrutura que o sustenta. Doze toneladas sobre uma armação de 200 kg equivalem a pendurar doze carros populares sobre o peso de três pessoas. Se a estrutura aguenta, é porque a malha distribui, e nenhuma barra isolada explicaria por quê. É a sinergia de que falava o livro de 1969, agora com número.
 
@@ -233,13 +233,15 @@ A tese que ele sustenta é a mesma que esta gaveta sustenta por outro caminho, c
 
 ## O que estas treze obras juntas revelam
 
-Chega-se ao ponto em que a maior contribuição deste texto não é o que ele reúne, e sim o que ele revela como ausente. Cada ausência abaixo é uma medição que este corpus não contém, e todas foram procuradas nas treze fichas. Isso não é o mesmo que dizer que ninguém, no mundo, a fez.
+Chega-se ao ponto em que a maior contribuição deste texto não é o que ele reúne, e sim o que ele revela como ausente.
 
-**Nenhuma das treze obras tem ensaio de cúpula geodésica com protocolo declarado e curva carga-deslocamento.** Existem simulações, existem ensaios de material, existem ensaios de vento em casca lisa. Não existe o ensaio que um engenheiro pediria antes de assinar: aplicar carga crescente até a ruptura, registrar quanto a estrutura cede a cada etapa e declarar por onde ela quebra.
+> **Qual corpus, antes de qualquer negativa.** O texto usa duas camadas de fonte, e a distinção importa. As **treze fichas seladas** são as obras com página conferida uma a uma e hash registrado. As **onze fontes de leitura direta** entram com página citada, mas sem ficha selada: são as três de autoria própria, mais Ostapiv (2018 e 2020), Rottke, Melo, Torres, Seixas, Lao, Rusinque, Abanoz e a norma ISO 22156. Toda ausência abaixo é declarada contra estas **vinte e quatro** fontes, e não contra a literatura mundial. Isso não é o mesmo que dizer que ninguém, no mundo, a fez.
+
+**Nenhuma das treze fichas seladas tem ensaio de cúpula geodésica com protocolo declarado e curva carga-deslocamento.** Existem simulações, existem ensaios de material, existem ensaios de vento em casca lisa. Não existe o ensaio que um engenheiro pediria antes de assinar: aplicar carga crescente até a ruptura, registrar quanto a estrutura cede a cada etapa e declarar por onde ela quebra.
 
 **A conexão não está medida para esta geometria.** A patente de 1954 declara que a junta tem parafuso e mola, e é a cabeça do sistema `fuller-1954-building-construction` (p. 8). Não há, no corpus, um único ensaio dessa junta.
 
-**A casca curva não tem espessura de referência.** As únicas espessuras normativas do corpus são de parede plana de abrigo `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 186–187, 189).
+**A casca curva não tem espessura de referência normativa.** As únicas espessuras normativas do corpus são de parede plana de abrigo `fema-2021-safe-rooms-tornadoes-hurricanes` (p. 186–187, 189). Há uma espessura construída, de 76 mm, mas ela é descrição de uma obra, não referência de projeto `velasco-vega-2023-thin-shell-concrete-dome` (p. 21).
 
 **O vento sobre malha não está medido.** Todas as medições de vento são sobre casca lisa `park-et-al-2022-wind-pressure-spherical-domes` (p. 2).
 
