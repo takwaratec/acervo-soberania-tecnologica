@@ -34,7 +34,17 @@ def git(*args):
 
 
 def diff_status(base, ref="HEAD"):
-    saida = git("diff", "--name-status", f"{base}...{ref}", "--")
+    """Diff de DOIS pontos: estado final contra estado final.
+
+    Três pontos (base...ref) comparam contra o merge-base. Numa branch cortada de um
+    ponto antigo, isso traz para dentro da conta todo arquivo que a base ganhou depois do
+    corte — arquivo que a branch nunca tocou aparece como se fosse dela. Isso já produziu
+    um diagnóstico falso nesta frente: 87 'deleções' que o merge real desmentiu (0 de 1017).
+
+    O que interessa a um gate de escopo é o que a branch MUDA em relação ao estado atual da
+    base, e isso é dois pontos. Quem quiser o histórico usa `git log base..ref`.
+    """
+    saida = git("diff", "--name-status", f"{base}..{ref}", "--")
     itens = []
     for linha in saida.splitlines():
         if not linha.strip():
