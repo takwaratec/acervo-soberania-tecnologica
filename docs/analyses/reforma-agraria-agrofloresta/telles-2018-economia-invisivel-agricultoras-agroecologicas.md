@@ -1,11 +1,15 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: edicao-publica-conformada
+estado_documental: em-revisao-documental
 fonte_primaria: dissertacao de mestrado integral
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
 
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+nota_de_regime: "A ficha dizia dissertacao de mestrado integral sem arquivo em raiz de custódia."
+regime_de_custodia: referencia-bibliografica
 ---
 
 # Telles (2018) — Desvelando a economia invisível das agricultoras agroecológicas

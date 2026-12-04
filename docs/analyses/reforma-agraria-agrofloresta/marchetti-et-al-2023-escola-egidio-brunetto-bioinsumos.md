@@ -32,6 +32,15 @@ palavras_chave:
   - sistemas-agroflorestais
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2023-marchetti-escola-egidio-brunetto-bioinsumos/original.pdf"
+arquivo_sha256: "6ed17edeaaf4a3975066c69db3a0d3740bd1e2268407f8cb033a2b9371d15b81"
+arquivo_paginas: 21
+motivo_escopo: "tese central de desigualdade/política"
+offset_paginacao: 192
+escopo_do_eixo: dentro
+paginas_impressas: "193-213 (PDF: 21 páginas)"
 ---
 
 # Ficha: Experiências agroecológicas da Escola Popular de Agroecologia e Agrofloresta Egídio Brunetto e seu potencial para o desenvolvimento de bioinsumos no Extremo Sul da Bahia (Marchetti et al., 2023)

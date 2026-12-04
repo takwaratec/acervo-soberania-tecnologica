@@ -18,6 +18,17 @@ categoria_no_eixo: componente teórico
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+regime_de_custodia: linha-de-extrato
+nota_de_regime: "2026-12-04: regime corrigido de pagina-de-original para linha-de-extrato. O corpo desta ficha nao cita pagina: cita LINHA do texto plano reconhecido do exemplar de 267 paginas, e cada linha do extrato carrega a pagina impressa correspondente. Declarar pagina-de-original era atribuir ao corpo uma ancoragem que ele nao usa."
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+arquivo_sha256: "9b616675c8a013a5201d0151c37cbdb716b9dafdb363dbc298041e044ccbd02c"
+arquivo_paginas: 267
+arquivo_extracao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/FURTADO-1959.json"
+arquivo_extracao_sha256: "4771687aaaee7ad063a21edadf5e187da0c4718ec63a10263563032bba40f94c"
+ancoras_verificadas: 10
+nota_de_ancora: "2026-12-04: dez citacoes de linha conferidas por leitura contra o extrato em custodia, todas localizadas na linha apontada — Barbados 1634 com 37.200 habitantes (l.1070); ouro acumulado das velhas civilizacoes (l.394); capital da etapa produtiva (l.1829); tarifa norte-americana de 1789, 5% para tecidos e media de 8,59% (l.3834-3836); contrafactual de Portugal (l.3188); ocupacao como episodio da expansao comercial europeia (l.376); renda media mineira substancialmente inferior a acucareira (l.3095, periodo que se completa em l.3097); crescimento de 0,8% das exportacoes (l.4083). A ficha tem 1.286 citacoes de linha no total; as dez sao amostra, nao o conjunto."
+divergencia_de_versoes: "2026-12-04: existem duas versoes desta ficha. A da main (03/12) ancora corretamente — a cobertura media dos trechos citados pela ancora e 0,109 contra 0,000 da versao de 04/12, que reescreveu os numeros de linha e passou a apontar para trechos alheios (a frase sobre o nucleo manufatureiro, que esta em l.3188-3230, foi apontada em l.3697, que trata de financiamento de deficit). O corpo desta versao e o da main; o front matter de custodia e o unico acrescimo."
+
 ---
 
 # Formação Econômica do Brasil — Celso Furtado (1959)

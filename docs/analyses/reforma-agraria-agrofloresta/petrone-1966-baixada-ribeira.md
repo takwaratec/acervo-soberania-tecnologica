@@ -1,11 +1,25 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: edicao-publica-conformada
+estado_documental: em-revisao-documental
 fonte_primaria: livro/monografia integral
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
 
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 432
+ancoras_verificadas: 5
+motivo_escopo: "geografia humana da pobreza rural"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+nota_de_ancora: "2026-12-04: leitura ancorada na Explicacao (pp. 6-8 impressas). O PDF tem offset de 2: a p.4 do PDF imprime 6. O paradoxo que organiza o estudo esta enunciado na p.6; as experiencias de colonizacao com estrangeiros na p.7; o metodo — percursos a pe e entrevistas diretas com o homem do campo — na p.8. OCR da digitalizacao e imperfeito; as citacoes foram lidas no que o texto permite ler."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/51-pasquale-petrone-a-baixada-do-ribeira-estudo-de-geografia-humana.pdf"
+regime_de_custodia: pagina-de-original
+escopo_do_eixo: dentro
+arquivo_sha256: "30d2269a690b8682869afe54bc13a28a3b75a09b29796426b14da86fc205d6d5"
+paginas_verificadas: "6,7,8"
+offset_paginacao: 2
+paginas_impressas: "1-430 (PDF: 432 páginas)"
 ---
 
 # Petrone (1966) — A Baixada do Ribeira: estudo de geografia humana
@@ -30,9 +44,9 @@ Monografia em geografia humana. Divide-se em partes que descrevem e interpretam 
 
 ## 3. Problema e objetivos
 
-**Problema:** compreender por que uma região litorânea do Estado de São Paulo permanecia pouco povoada, economicamente subdesenvolvida e à margem dos principais processos de valorização do território paulista.
+**Problema:** compreender o «paradoxo» de uma região litorânea permanecer «em sua maior parte a aproveitar» num Estado onde a posse e a valorização das terras avançavam para oeste — «Julgamos do maior interesse perceber as razões desse paradoxo» (p. 6).
 
-**Objetivo:** produzir um estudo de geografia humana integrado que relacione meio físico, ocupação territorial, atividades econômicas e organização social da Baixada do Ribeira.
+**Objetivo:** produzir um estudo de geografia humana integrado que relacione meio físico, ocupação territorial, atividades econômicas e organização social da Baixada do Ribeira. O método é declarado na «Explicação»: percursos a pé por todas as partes da região, «tomando contacto direto com suas paisagens culturais, tentando interpretá-las e promovendo entrevistas diretas com o homem do campo» (p. 8).
 
 ## 4. Referencial e conceitos
 

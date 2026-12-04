@@ -30,6 +30,16 @@ palavras_chave:
   - mst
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-agroecologia-soberania-alimentar-pds-mario-lago/original.pdf"
+arquivo_sha256: "ed49ee106f7f32af0a610b8c83921a66aa4d604ab57e09d723475ab98426e7de"
+arquivo_paginas: 5
+ancoras_verificadas: 2
+paginas_verificadas: "3,5"
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: citações literais localizadas no binário por casamento de 60+ caracteres normalizados"
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Agroecologia e soberania alimentar: o caso do PDS Mário Lago (Veron e Carvalho, 2024)

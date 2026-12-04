@@ -29,6 +29,17 @@ palavras_chave:
   - oeste-do-parana
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-souza-schneider-internalizacao-soberania-alimentar/original.pdf"
+arquivo_sha256: "e652806c2c06982a57969b2f9e6745ea7b6f518d3e034e98eaf5c6546139de66"
+arquivo_paginas: 34
+motivo_escopo: "tese central de desigualdade/política"
+offset_paginacao: 265
+escopo_do_eixo: dentro
+paginas_impressas: "266-299 (PDF: 34 páginas)"
+paginas_de_terceiros: "75"
+nota_paginas_terceiros: "citações de outras obras dentro da ficha; não são páginas deste binário"
 ---
 
 # Ficha: Internalização da soberania alimentar: desafios do MST em construir caminhos alternativos (Souza & Schneider, 2022)

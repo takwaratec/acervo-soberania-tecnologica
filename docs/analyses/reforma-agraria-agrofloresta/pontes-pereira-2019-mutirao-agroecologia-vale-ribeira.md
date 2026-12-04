@@ -5,7 +5,8 @@ fonte_primaria: artigo eletronico em pagina web
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
-
+nota_de_regime: "A ficha dizia artigo eletronico em pagina web sem arquivo localizado nem URL registrada."
+regime_de_custodia: referencia-bibliografica
 ---
 
 # Pontes Pereira (2019) — Mutirão de práticas agroecológicas, economia feminista e solidária no Vale do Ribeira

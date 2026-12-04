@@ -1,11 +1,23 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: dissertação integral conferida, 111 páginas no PDF
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 111 páginas"
 identificador: ausente-na-fonte
 proveniencia: dados catalográficos e folha de aprovação conferidos no original
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário em custódia conferido por leitura das páginas que sustentam cada número citado; dissertação de 111 páginas"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/22009JoyceCostaSantosdiss_1781917216222.pdf"
+arquivo_sha256: "9b99f1747cfd6c07dc739f749aeebe99f4f8a613c797e4ccccf100ee31d09443"
+arquivo_paginas: 111
+ancoras_verificadas: 9
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: leitura ancorada dos numeros. 151 familias na p.22; amostra de 60 residencias na p.32; 69% e 60% nas pp.74 e 82; 43% Bolsa Familia na p.100; 55% origem urbana, 87% melhoria e 29% casa como fator na p.99; 68% na p.100."
+escopo_do_eixo: dentro
+paginas_verificadas: "22,32,74,82,86,88,99,100"
+offset_paginacao: 0
+paginas_impressas: "1-111 (PDF: 111 páginas)"
 ---
 
 # Joyce Costa Santos (2009) — percepção social em reassentamento habitacional
@@ -91,7 +103,7 @@ responsavel_curadoria: Fabio Takwara
 **Dados amostrais:** N = 60 residências (questionários); bola de neve para entrevistas em profundidade.
 
 **Limitações metodológicas identificadas:**
-- Amostra de 60 residências para 151 famílias (~40%) — sem cálculo de poder amostral
+- Amostra de 60 residências (p. 32) para 151 famílias (p. 22) — ~40%, sem cálculo de poder amostral
 - Sem protocolo explícito de codificação/categorização das entrevistas
 - SWOT/FOFA é ferramenta de planejamento estratégico empresarial; falta discussão de sua validade para pesquisa sociológica
 - Bola de neve pode introduzir viés de rede
@@ -103,13 +115,13 @@ responsavel_curadoria: Fabio Takwara
 
 | Achado | Dado | Implicação |
 |--------|------|------------|
-| Origem dos moradores | **55%** da área urbana de Montes Claros | Desmitifica associação automática entre assentamento precário e migração rural |
-| Melhoria qualidade de vida | **87%** avaliam positivamente | Intervenção bem-sucedida no aspecto material |
-| Renda familiar | **68% a 69%**, conforme passagens distintas da dissertação, com renda de até 1 salário mínimo (R$ 415,00 em 2009) | Permanência da vulnerabilidade econômica; a divergência de um ponto percentual foi preservada |
-| Bolsa Família | **43%** referenciados | Dependência de transferência de renda |
+| Origem dos moradores | **55%** da área urbana de Montes Claros (p. 99) | Desmitifica associação automática entre assentamento precário e migração rural |
+| Melhoria qualidade de vida | **87%** avaliam positivamente (p. 99) | Intervenção bem-sucedida no aspecto material |
+| Renda familiar | **68% a 69%**, conforme passagens distintas da dissertação, com renda de até 1 salário mínimo (R$ 415,00 em 2009) — 69% na p. 74, 68% na p. 100 | Permanência da vulnerabilidade econômica; a divergência de um ponto percentual foi preservada |
+| Bolsa Família | **43%** referenciados (p. 100) | Dependência de transferência de renda |
 | Adensamento excessivo | **55%** com ≥3 pessoas por dormitório | Inadequação do tamanho das casas |
-| Alterações na casa | **60%** fizeram modificações | Busca por personalização, rejeição à homogeneidade |
-| Fator casa como QoL | **29%** atribuem melhoria à casa | Predomínio do aspecto material sobre o social |
+| Alterações na casa | **60%** fizeram modificações (pp. 82 e 100) | Busca por personalização, rejeição à homogeneidade |
+| Fator casa como QoL | **29%** atribuem melhoria à casa (p. 99) | Predomínio do aspecto material sobre o social |
 
 ---
 

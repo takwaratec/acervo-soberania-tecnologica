@@ -56,7 +56,7 @@ Contagem por eixo sobre as 66 fichas da gaveta; fichas que dialogam com mais de 
 - **2007** — [Revista Agriculturas v. 4 n. 2 (AS-PTA)](agriculturas-2007-organizacoes-locais-desenvolvimento.md): organizações locais e desenvolvimento.
 - **2009** — [Siliprandi](siliprandi-2009-mulheres-agroecologia.md): tese sobre mulheres como sujeito político na ANA (UnB); [Barros & Homma](tome-acu-barros-homma-2009-percepcao.md): percepção de 96 agricultores nipo-brasileiros sobre SAFs em Tomé-Açu.
 - **2010** — [Brancher](tome-acu-brancher-2010-carbono.md): estoque e ciclagem de carbono em SAFs de Tomé-Açu (UFPA).
-- **2011** — [Siliprandi](siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md): resumo da tese na RBA; [Brienza Júnior et al.](brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.md): análise de 25 anos de pesquisas em SAFs na Amazônia.
+- **2011** — [Siliprandi](siliprandi-2009-mulheres-agroecologia-resumo-rbagroecologia.md): resumo da tese na RBA; [Brienza Júnior et al.](brienza-junior-et-al-2011-sistemas-agroflorestais-amazonia.md): análise de 25 anos de pesquisas em SAFs na Amazônia.
 - **2012** — [Machín Sosa et al.](machin-sosa-et-al-2012-revolucao-agroecologica.md): *Revolução Agroecológica* (MACAC/ANAP, Cuba; 1.ª ed. em português, 2012 conforme ficha CIP).
 - **2013** — [Souza](tome-acu-souza-2013-n2o.md): fluxos de N₂O do solo em SAF de Tomé-Açu (UFPA).
 - **2014** — [Souza et al.](souza-et-al-2014-ferramentas-participativas.md): ferramentas participativas nos assentamentos Pirituba e Sepé Tiarajú (RBA v. 9 n. 1).
@@ -127,7 +127,7 @@ A [ficha de Souza et al. (2014)](souza-et-al-2014-ferramentas-participativas.md)
 
 ### 4.1. Mulheres como sujeito político da agroecologia
 
-A [tese de Siliprandi (2009)](siliprandi-2009-mulheres-agroecologia.md), com [resumo em RBA (2011)](siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md), investiga a construção das mulheres como **sujeito político** nos movimentos agroecológicos brasileiros. O argumento central é que a agroecologia não é neutra em gênero: ela pode tanto reforçar a invisibilidade do trabalho feminino quanto criar espaços de protagonismo. A [ficha de Agriculturas v. 4 n. 2 (2007)](agriculturas-2007-organizacoes-locais-desenvolvimento.md) complementa o quadro ao analisar como organizações locais de base (cooperativas, associações, redes) medeiam o desenvolvimento rural e a democratização do conhecimento técnico.
+A [tese de Siliprandi (2009)](siliprandi-2009-mulheres-agroecologia.md), com [resumo em RBA (2009)](siliprandi-2009-mulheres-agroecologia-resumo-rbagroecologia.md), investiga a construção das mulheres como **sujeito político** nos movimentos agroecológicos brasileiros. O argumento central é que a agroecologia não é neutra em gênero: ela pode tanto reforçar a invisibilidade do trabalho feminino quanto criar espaços de protagonismo. A [ficha de Agriculturas v. 4 n. 2 (2007)](agriculturas-2007-organizacoes-locais-desenvolvimento.md) complementa o quadro ao analisar como organizações locais de base (cooperativas, associações, redes) medeiam o desenvolvimento rural e a democratização do conhecimento técnico.
 
 ### 4.2. Economia invisível das agricultoras
 
@@ -276,7 +276,7 @@ As fichas citadas neste estado da arte são documentos do próprio Acervo, local
 - [RECA — USP — pecuária e SAFs](reca-usp-pecuaria-safs.md)
 - [Rede Ecovida — certificação participativa](ecovida-certificacao-participativa.md)
 - [Siliprandi (2009) — mulheres e agroecologia](siliprandi-2009-mulheres-agroecologia.md)
-- [Siliprandi (2011) — resumo em RBA](siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md)
+- [Siliprandi (2009) — resumo em RBA](siliprandi-2009-mulheres-agroecologia-resumo-rbagroecologia.md)
 - [Souza et al. (2014) — ferramentas participativas](souza-et-al-2014-ferramentas-participativas.md)
 - [Souza & Schneider (2022) — internalização da soberania alimentar](souza-schneider-2022-internalizacao-soberania-alimentar.md)
 - [Souza (2013) — emissões de N₂O em Tomé-Açu](tome-acu-souza-2013-n2o.md)

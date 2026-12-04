@@ -6,11 +6,11 @@ autores: Jean-Jacques Rousseau
 instituicoes: ""
 ano: 1755
 identificador: edição de 1755 — sem DOI; obra em domínio público
-edicao_conferida: texto francês de 1755 em 254 linhas ancoradas; 794 blocos de extração
-proveniencia: extrato ancorado por linha (texto_plano), 254 linhas, 247 blocos
+edicao_conferida: texto francês de 1755 em 254 linhas ancoradas; 215 blocos de extração
+proveniencia: extrato ancorado por linha (texto_plano), 254 linhas, 215 blocos
 estado_documental: em-revisao-documental
 homologacao_automatica: "false"
-fonte_primaria: texto francês integral em custódia; âncora por LINHA
+fonte_primaria: "ROUSSEAU, Jean-Jacques. Discours sur l'origine et les fondements de l'inégalité parmi les hommes. 1755. Texto francês integral em custódia (348 p.); citação ancorada por linha do extrato (l.1 a l.254) e conferida em 2026-12-04"
 ancoragem: linha — cada citação remete a l. NNN do texto de 1755
 extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra ROUSSEAU-1755
 cobertura: Prefácio · Primeira Parte · Segunda Parte · Notas 1 a 4 e notas finais · l.1 a l.254
@@ -20,6 +20,18 @@ categoria_no_eixo: fundamento teórico — a propriedade como origem da desigual
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+escopo_do_eixo: dentro
+motivo_escopo: "tese central de desigualdade/política"
+fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1755-discours-inegalite.pdf"
+arquivo_sha256: "ba9f8df9dd4684e2093fdd7a8b19edcca70e4ded09687e3a3736c72ca4ce1bbf"
+arquivo_paginas: 348
+regime_de_custodia: linha-de-extrato
+nota_de_regime: "2026-12-04: corrigido o binario. O arquivo_caminho anterior apontava para um artigo de Celia Abele (2024) SOBRE Rousseau e Graeber & Wengrow — nao para o Discurso. Agora aponta para o PDF do Discurso de 1755 (348 p.) e para a transcricao de onde saem as linhas. Regime correto: ancoragem por LINHA, nao por pagina."
+ancoras_verificadas: 254
+nota_de_ancora: "2026-12-04: 215 blocos do extrato cobrem l.1-l.254. Conferida a citacao central: l.106 traz a frase do cercado e, na mesma linha, os crimes e guerras que a ficha registra. O campo de blocos estava declarado como 794 e 247 em pontos diferentes; o numero real e 215."
+paginas_verificadas: ""
+arquivo_transcricao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1755-discours-inegalite.transcricao.txt"
 ---
 
 # Discurso sobre a origem da desigualdade — Rousseau (1755)
@@ -94,7 +106,7 @@ desigualdade natural × moral, lei natural, direito de propriedade.
 
 O método é declarado e é o achado epistemológico do livro: «Commençons donc par écarter tous les faits, car
 ils ne touchent point à la question» (l.37). O que se segue não são «vérités historiques, mais seulement
-pour des raisonnements hypothétiques et conditionnels» (l.37).
+pour des raisonnemens hypothétiques et conditionnels» (l.37).
 
 Isso tem duas consequências que a ficha registra:
 
@@ -221,11 +233,11 @@ A saída é uma redução a dois princípios «antérieurs à la raison» — "a
 O último movimento da Préface é o mais diretamente político. Considerando a sociedade humana com olhar «tranquille et désintéressé» — "tranquilo e desinteressado", ela mostra à primeira vista apenas violência dos poderosos e opressão dos fracos; e como nada é menos estável entre os homens que essas relações exteriores que o acaso produz mais frequentemente que a sabedoria — chamadas fraqueza ou potência, riqueza ou pobreza —, os estabelecimentos humanos parecem fundados sobre montes de areia movediça (l.17). Só afastando a poeira e a areia se vê a base inabalável (l.17). É a promessa do eixo: a desigualdade não é fundamento, é sedimento.
 
 **Categorias e conceitos mobilizados.**
-- *Connaissance de l'homme* / estado de natureza como hipótese heurística (cf. l.5, l.8)
+- *Connaissance de l'homme* / estado de natureza como hipótese heurística (l.5, l.8)
 - Estátua de Glauco — corrupção da natureza pela história (l.5)
-- *Droit naturel* e sua definição circular (cf. l.9, l.10, l.11, l.12)
+- *Droit naturel* e sua definição circular (l.9, l.10, l.11, l.12)
 - *Amour de soi* — princípio de conservação anterior à razão (l.14)
-- *Pitié* / commisération — repugnância natural ao sofrimento do sensível (cf. l.14, l.15)
+- *Pitié* / commisération — repugnância natural ao sofrimento do sensível (l.14, l.15)
 - Sensibilidade como fundamento do direito (crítica ao racionalismo jurídico) (l.15)
 - Desigualdade moral e fundamentos do corpo político como objeto (l.16)
 - Instabilidade das relações exteriores: fraqueza/potência, riqueza/pobreza (l.17)
@@ -268,13 +280,13 @@ O fecho do bloco mede o abismo temporal. O homem selvagem, entregue ao puro inst
 
 **Categorias e conceitos mobilizados.**
 - *Inégalité naturelle ou physique* / *inégalité morale ou politique* (l.32)
-- *Convention* e consentimento como fonte da desigualdade moral (cf. l.32, l.34)
+- *Convention* e consentimento como fonte da desigualdade moral (l.32, l.34)
 - Direito sucedendo à violência; natureza submetida à lei (l.34)
 - Método: hipótese, conjectura, «écarter tous les faits» (l.37) — "afastar os fatos"
-- *Agent libre* / liberdade como diferença específica (cf. l.57, l.58)
+- *Agent libre* / liberdade como diferença específica (l.57, l.58)
 - *Perfectibilité* — faculdade distintiva e quase ilimitada (l.59)
 - *Amour de soi* / necessidades físicas como limite dos desejos (l.61)
-- Imaginação, previdência, linguagem como efeitos tardios da história (cf. l.63, l.64, l.66)
+- Imaginação, previdência, linguagem como efeitos tardios da história (l.63, l.64, l.66)
 
 **Achados com âncora.**
 - Distinção canônica entre desigualdade natural e desigualdade moral/política, com esta última definida como convencional (l.32).
@@ -284,7 +296,7 @@ O fecho do bloco mede o abismo temporal. O homem selvagem, entregue ao puro inst
 - Declaração metodológica: «écarter tous les faits» — "afastemos todos os fatos"; raciocínios hipotéticos à maneira dos físicos (l.37).
 - A técnica como atrofia: «notre industrie qui nous ôte la force et l’agilité que la nécessité l’oblige d’acquérir» (l.44) — "é nossa indústria que nos tira a força e a agilidade que a necessidade o obriga a adquirir".
 - Perfectibilidade como «la source de tous les malheurs de l’homme» — "fonte de todos os males do homem" e tirania de si mesmo e da natureza (l.59).
-- Desejos do selvagem limitados às necessidades físicas; sem previdência nem curiosidade (cf. l.61, l.63).
+- Desejos do selvagem limitados às necessidades físicas; sem previdência nem curiosidade (l.61, l.63).
 
 **Citações-chave.**
 - "je ne serai pas mécontent de moi-même si je me rends digne de mon sujet et de mes juges" (l.31) — "não ficarei descontente de mim mesmo se me tornar digno de meu assunto e de meus juízes."
@@ -328,8 +340,8 @@ A ruptura decisiva: enquanto cada um bastava a si, «ils vécurent libres, sains
 - Estado de natureza como hipótese heurística, não como história (l. 92, l. 97-98)
 - Perfectibilidade e suas condições externas (l. 96)
 - Amor de si, amor-próprio, piedade natural e identificação com o sofrimento (l. 82-83)
-- Sociabilidade não natural; dependência mútua como condição da servidão (cf. l. 75, l. 95)
-- Propriedade como instituição tardia, dependente de «beaucoup d'idées antérieures» (l. 106) (cf. l. 106, l. 116)
+- Sociabilidade não natural; dependência mútua como condição da servidão (l. 75, l. 95)
+- Propriedade como instituição tardia, dependente de «beaucoup d'idées antérieures» (l. 106, l. 116)
 - Estima pública, comparação, preferência (l. 120-122)
 - Conjectura como método legítimo (l. 97-98); tese de Locke sobre injúria e propriedade (l. 122)
 
@@ -374,7 +386,7 @@ Quando as heranças se tocaram por toda a superfície, uns só podiam crescer à
 
 Os dois tipos de desigualdade são nomeados na conclusão: a natural, quase nula no estado de natureza, cresce com as faculdades e se estabiliza pela propriedade e pelas leis; e "l'inégalité morale, autorisée par le seul droit positif, est contraire au droit naturel, toutes les fois qu'elle ne concourt pas en même proportion avec l'inégalité physique" (l.168). Daí o critério: é contra a lei natural "qu'une poignée de gens regorge de superfluités, tandis que la multitude affamée manque du nécessaire" (l.168). O despotismo fecha o círculo: "tous les particuliers redeviennent égaux parce qu'ils ne sont rien" (l.166).
 
-**Categorias e conceitos mobilizados.** Desigualdade natural (*physique*) x moral (*d'institution*) (cf. l.130, l.168); propriedade como direito positivo nascido do trabalho (cf. l.129, l.149); amor-próprio, ser x parecer (l.132); pacto fraudulento (l.137–l.140); três épocas da desigualdade (l.156); contrato bilateral e revogável (l.151–l.153); despotismo como "nouvel état de nature" por excesso de corrupção (l.166).
+**Categorias e conceitos mobilizados.** Desigualdade natural (*physique*) x moral (*d'institution*) (l.130, l.168); propriedade como direito positivo nascido do trabalho (l.129, l.149); amor-próprio, ser x parecer (l.132); pacto fraudulento (l.137–l.140); três épocas da desigualdade (l.156); contrato bilateral e revogável (l.151–l.153); despotismo como "nouvel état de nature" por excesso de corrupção (l.166).
 
 **Achados com âncora.**
 
@@ -443,7 +455,7 @@ FAIXA=l.169 a l.186 · SECOES=5 · PALAVRAS=1006
 
 ### SECONDE PARTE (final) e NOTES — natureza frugívora do homem, crítica à sociedade civil e a réplica a Locke
 
-**Argumento.** O bloco fecha a prova fisiológica do estado de natureza: dentição e intestinos de frugívoros (l.189), frutos contra trigo (l.187), número de crias e mamas (l.201). O homem comeria vegetais e viveria em paz, pois «la proie étant presque l’unique sujet de combat entre les animaux carnassiers» (l.189) — "a presa é quase o único motivo de combate entre os animais carnívoros". Daí a inversão da teodiceia: «la nature eût été justifiée» (l. 203) — "a natureza seria justificada", pois o homem «n’a guère de maux que ceux qu’il s’est donnés lui-même» (l.203) — "não tem quase males além dos que ele se deu". A acusação vira economia do dano (l.204): «les calamités publiques sont l’attente et l’espoir d’une multitude de particuliers» — "as calamidades públicas são a expectativa e a esperança de uma multidão de particulares", e cada um «trouvons notre avantage dans le préjudice de nos semblables» (l.204) — "encontra vantagem no prejuízo de seus semelhantes". O selvagem «quand il a dîné, est en paix avec toute la nature» (l.205) — "quando jantou está em paz com toda a natureza"; no civilizado, «moins les besoins sont naturels et pressants, plus les passions augmentent» (l.205) — "menos as necessidades são naturais e prementes, mais as paixões aumentam".
+**Argumento.** O bloco fecha a prova fisiológica do estado de natureza: dentição e intestinos de frugívoros (l.189), frutos contra trigo (l.187), número de crias e mamas (l.201). O homem comeria vegetais e viveria em paz, pois «la proie étant presque l’unique sujet de combat entre les animaux carnassiers» (l.189) — "a presa é quase o único motivo de combate entre os animais carnívoros". Daí a inversão da teodiceia: «la nature eût été justifiée» — "a natureza seria justificada", pois o homem «n’a guère de maux que ceux qu’il s’est donnés lui-même» (l.203) — "não tem quase males além dos que ele se deu". A acusação vira economia do dano (l.204): «les calamités publiques sont l’attente et l’espoir d’une multitude de particuliers» — "as calamidades públicas são a expectativa e a esperança de uma multidão de particulares", e cada um «trouvons notre avantage dans le préjudice de nos semblables» (l.204) — "encontra vantagem no prejuízo de seus semelhantes". O selvagem «quand il a dîné, est en paix avec toute la nature» (l.205) — "quando jantou está em paz com toda a natureza"; no civilizado, «moins les besoins sont naturels et pressants, plus les passions augmentent» (l.205) — "menos as necessidades são naturais e prementes, mais as paixões aumentam".
 
 Segue a contabilidade dos mortos (l.206–l.208): luxo, medicina corrupta, epidemias urbanas, minas e os empreendedores de víveres militares, cujas manobras «font plus périr de soldats que n’en moissonne le fer ennemi» (l.207) — "fazem perecer mais soldados do que ceifa o ferro inimigo". Rousseau lança «il faut mettre aussi sur le compte de la propriété établie» — "na conta da propriedade estabelecida" os crimes «et les punitions mêmes de ces crimes» (l.207) — "e as próprias punições desses crimes": a sociedade, com sua justiça penal, é deficitária em vidas. O luxo é «un remède beaucoup pire que le mal qu’il prétend guérir» (l.210) — "um remédio muito pior que o mal que pretende curar" e dele nascem artes, comércio e letras (l.211). Daí a regra estrutural: «les arts sont lucratifs en raison inverse de leur utilité» (l.211) — "os ofícios são lucrativos na razão inversa de sua utilidade", porque o produto agrícola tem preço limitado pela capacidade «le prix en doit être proportionné aux facultés des plus pauvres» (l.211) — "dos mais pobres". O camponês sobrecarregado abandona os campos (l.212) e o Estado «s’enrichissant d’un côté, s’affaiblit et se dépeuple de l’autre» (l.212) — "enriquecendo de um lado, enfraquece-se e se despovoa do outro".
 
@@ -454,7 +466,7 @@ As NOTES têm conteúdo teórico próprio. Crítica etnológica: a diversidade d
 A distinção central: «Il ne faut pas confondre l’amour-propre et l’amour de soi-même» (l.242) — "não se deve confundir o amor-próprio e o amor de si mesmo". O amor de si é natural e, «dirigé dans l’homme par la raison et modifié par la pitié, produit l’humanité et la vertu» (l.242) — "modificado pela piedade produz a humanidade e a virtude"; o amor-próprio é «un sentiment relatif, factice et né dans la société» — "relativo, factício e nascido na sociedade", «qui est la véritable source de l’honneur» (l.242) — "a verdadeira fonte da honra", e no estado puro «l’amour-propre n’existe pas» (l.243) — "não existe" — sem comparação, os homens podem se violentar «sans jamais s’offenser réciproquement» (l.243) — "sem jamais se ofenderem reciprocamente". A prova pela recusa: os europeus «n’aient pas pu encore en gagner un seul» — "não puderam ganhar um só" selvagem (l.245), e a felicidade «l’estimation du bonheur est moins l’affaire de la raison que du sentiment» (l.245) — "é menos assunto da razão que do sentimento"; o chefe norte-americano (l.246) e o hotentote de Van der Stel, que devolve roupas e cristianismo (l.248), confirmam. A nota final opõe igualdade rigorosa e justiça distributiva: esta «s’opposerait même à cette égalité rigoureuse de l’état de nature» (l.254) — "se oporia mesmo a essa igualdade rigorosa"; o mérito cabe «à l’estime publique» — "à estima pública", não ao magistrado (l.254).
 
 **Categorias e conceitos mobilizados.**
-- Estado de natureza / estado civil; frugivorismo como prova natural (cf. l.187, l.189, l.201)
+- Estado de natureza / estado civil; frugivorismo como prova natural (l.187, l.189, l.201)
 - Propriedade como causa dos males (l.207); economia do dano (l.204)
 - Luxo como «un remède beaucoup pire que le mal qu’il prétend guérir» (l.210) — "remédio pior que o mal"; indústria lucrativa na razão inversa da utilidade (l.211)
 - Amor de si mesmo × amor-próprio (l.242); piedade como modificador do amor de si (l.242)
@@ -465,7 +477,7 @@ A distinção central: «Il ne faut pas confondre l’amour-propre et l’amour 
 - A sociedade é contabilizada como perda líquida de vidas: crimes, punições, ofícios insalubres e administração militar entram no mesmo balanço (l.207–l.208).
 - A regra «les arts sont lucratifs en raison inverse de leur utilité» (l.211) — "os ofícios são lucrativos na razão inversa de sua utilidade" explica a miséria camponesa e a fuga às cidades (l.212).
 - A recusa da consequência primitivista é explícita e apresentada como antecipação da objeção alheia (l.214).
-- Locke é refutado por deslocamento de prova: Rousseau exige observação física onde Locke oferece conveniência moral (cf. l.233, l.235).
+- Locke é refutado por deslocamento de prova: Rousseau exige observação física onde Locke oferece conveniência moral (l.233, l.235).
 - O amor-próprio é datado como «né dans la société» — "nascido na sociedade" e a honra identificada como sua fonte, o que converte a desigualdade moral em efeito de instituição (l.242).
 
 **Citações-chave.**

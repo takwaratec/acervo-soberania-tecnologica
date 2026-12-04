@@ -33,6 +33,15 @@ palavras_chave:
   - transicao-agroecologica
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2014-souza-ferramentas-participativas-pirituba-sepe/original.pdf"
+arquivo_sha256: "f79b2fddab3f159d0ebc26fe1e6c7ba52ade4547a1c380e919bd4f60c68d7450"
+arquivo_paginas: 14
+motivo_escopo: "construção participativa do conhecimento"
+offset_paginacao: 71
+escopo_do_eixo: dentro
+paginas_impressas: "72-85 (PDF: 14 páginas)"
 ---
 
 # Ficha: A utilização de ferramentas participativas na construção do conhecimento agroecológico nos assentamentos Pirituba e Sepé Tiarajú (Souza et al., 2014)

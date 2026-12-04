@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "Embrapa and the construction of scientific heritage in Brazilian agriculture: Sowing memory"
 document_type: ficha-documental
@@ -12,6 +12,10 @@ documentary_status: homologada
 bamboo_relevance: "sem relevância setorial para bambu — patrimônio científico da Embrapa"
 public_provenance: "Development Policy Review, v.39, p.789-810, 2021. DOI https://doi.org/10.1111/dpr.12531"
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "história institucional ou cooperação técnica"
+escopo_do_eixo: fora
 ---
 
 # 1. Dados gerais

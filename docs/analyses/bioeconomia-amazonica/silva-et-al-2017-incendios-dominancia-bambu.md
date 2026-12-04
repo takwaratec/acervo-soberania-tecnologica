@@ -5,6 +5,15 @@ fonte_primaria: PDF integral conferido
 identificador: ISBN 978-85-17-00088-1
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/sonaira-silva/2017-sbsr-incendios-dominancia-bambu.pdf"
+arquivo_sha256: "a53970f5b1bcdc2920662f54163bb22c2d9714b9ce47790cdad9ccc9dd762a39"
+arquivo_paginas: 8
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
+offset_paginacao: 559
+paginas_impressas: "560-560 (PDF: 8 páginas)"
 ---
 
 # Incêndios e dominância do bambu no leste do Acre — Silva et al. (2017)

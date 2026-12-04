@@ -29,6 +29,13 @@ palavras_chave:
   - sustentabilidade
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-plataformas-digitais-bioeconomia-amazonica/original.pdf"
+arquivo_sha256: "f609df07a427f714d89a94a5adba1d624b8f50cde2845e436e9fd0c4223e102d"
+arquivo_paginas: 22
+motivo_escopo: "tese central de desigualdade/política"
+escopo_do_eixo: dentro
 ---
 
 > **Síntese:** Revisão sistemática de literatura (Gestão & Produção, v. 32, e14724, 2025) baseada em 56 artigos (Scopus, Web of Science e SciELO; 2018-2024) sobre como plataformas digitais podem valorizar produtos florestais não madeireiros (PFNMs) na Amazônia. Os achados indicam que blockchain e Internet das Coisas (IoT) aprimoram rastreabilidade, autenticidade e conformidade sustentável, e que inteligência artificial apoia previsão de demanda e acesso a mercado. Os autores propõem um framework de plataforma digital com quatro pilares: rastreabilidade e autenticação; previsão de demanda e gestão de mercado; capacitação comunitária; e monitoramento ambiental com certificações sustentáveis. Barreiras estruturais (infraestrutura tecnológica, conectividade, capacidade local) permanecem como desafios centrais. Autores confirmados na folha: Júlio César Klipel Silva, Rodrigo Duarte Soliani, Genildo Cavalcante Ferreira-Júnior (IFAC/PROFNIT), Nataša Lovrić (University of Eastern Finland) e Mario Sérgio Pedroza Lobão (IFAC) — Pedro Munari figura apenas como editor-chefe do periódico.

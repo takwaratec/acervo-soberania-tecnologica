@@ -1,10 +1,22 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: artigo integral conferido, 18 páginas
+fonte_primaria: "OTONI, M. E. F.; VILLA, S. B. Resiliência, Ampliabilidade e Sistemas Construtivos em Habitações Sociais: uma Revisão de Literatura. In: ENTAC, 20., 2024, Maceió. Anais... Maceió: ANTAC, 2024. DOI 10.46421/entac.v20i1.5801; lido página a página em 2026-12-04"
 identificador: https://doi.org/10.46421/entac.v20i1.5801
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário em custódia conferido por leitura integral das 18 páginas; paginação do evento igual à do PDF"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-otoni-villa-resiliencia-ampliabilidade/original.pdf"
+arquivo_sha256: "4a013c2a30b2d97bb61eaa28271f07d4ca099bab14eef278c201567d9ca27860"
+arquivo_paginas: 18
+ancoras_verificadas: 8
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: leitura ancorada integral. Resumo e objetivo na p.1; 66% dos estudos brasileiros e os cinco temas na p.5; reformas e ampliacoes com os percentuais de Bortoli (87,5%) e Logston (70%, 88%) na p.10; conclusao e fomento na p.15."
+escopo_do_eixo: dentro
+paginas_verificadas: "1,5,9,10,15"
+offset_paginacao: 0
+paginas_impressas: "1-18 (PDF: 18 páginas)"
 ---
 
 # Resiliência, ampliabilidade e sistemas construtivos em habitações sociais
@@ -115,7 +127,7 @@ O artigo constitui a **etapa (i)** de uma pesquisa de mestrado estruturada em tr
 
 ### 4.4 Fomento
 
-Não informado no artigo (deriva de pesquisa de mestrado vinculada ao PPGAU-UFU).
+Declarado nos agradecimentos (p. 15): «Agradecemos ao Programa de Pós-Graduação em Arquitetura e Urbanismo da Faculdade de Arquitetura, Urbanismo e Design da Universidade Federal de Uberlândia, ao Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq - Bolsa Produtividade em Pesquisa, Nº 311624/2021-9), e à Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)».
 
 ---
 
@@ -123,7 +135,7 @@ Não informado no artigo (deriva de pesquisa de mestrado vinculada ao PPGAU-UFU)
 
 ### 5.1 O Problema: Sistema Construtivo Rígido × Necessidade de Ampliação
 
-- A HIS brasileira é predominantemente construída com **sistema construtivo rígido** (paredes de concreto moldadas *in loco*)
+- A HIS brasileira é predominantemente construída com **sistema construtivo rígido** (paredes de concreto moldadas *in loco*) — o resumo registra que as ampliações e reformas em HS «em sua maioria, são feitas sem supervisão técnica, ocasionando diversas patologias e problemas de saúde aos moradores» (p. 1)
 - As unidades são sistematicamente **subdimensionadas** para as necessidades das famílias ao longo do tempo
 - Os moradores **modificam e ampliam** suas casas com frequência, mas **quase sempre sem supervisão técnica**
 - O sistema construtivo rígido **inviabiliza ou dificulta severamente** ampliações seguras
@@ -139,7 +151,7 @@ Não informado no artigo (deriva de pesquisa de mestrado vinculada ao PPGAU-UFU)
 
 ### 5.3 Lacuna na Literatura (Hiato)
 
-> **Hiato identificado:** Embora a resiliência seja amplamente discutida na literatura contemporânea, há uma lacuna significativa na **correlação entre HS e sua resiliência com o sistema construtivo rígido** no qual essas edificações são executadas.
+> **Hiato identificado:** Embora a resiliência seja amplamente discutida na literatura contemporânea, há uma lacuna significativa na **correlação entre HS e sua resiliência com o sistema construtivo rígido** no qual essas edificações são executadas. A conclusão o enuncia como contribuição: o estudo «contribui com novos conhecimentos ao destacar a importância da flexibilidade nas HS e confirmar a necessidade de sistemas construtivos adaptáveis» (p. 15).
 
 - Existem estudos robustos sobre resiliência (teoria geral, urbana, de edificações)
 - Existem estudos sobre APO e modificações em HIS
@@ -155,6 +167,15 @@ Não informado no artigo (deriva de pesquisa de mestrado vinculada ao PPGAU-UFU)
 - A **ampliabilidade** (capacidade de expansão segura) emerge como dimensão crítica da resiliência habitacional
 
 ---
+
+### 5.5 Os números que a revisão reuniu
+
+A revisão não produz dados primários, mas reúne medidas de outros estudos que sustentam a premissa. Vale
+registrá-las porque são o que há de quantitativo no artigo: **66% dos textos analisados são estudos
+brasileiros — 37 trabalhos** (p. 5); **87,5% dos moradores de um conjunto habitacional de Uberlândia-MG
+reformaram suas casas** (Bortoli, 2018, *apud* p. 10); **70% das moradias analisadas em Cuiabá-MT haviam
+sido modificadas, e 88% dos entrevistados pretendiam fazer alguma alteração** (Logston, *apud* p. 10).
+São dados de terceiros, citados de segunda mão pelo artigo — e assim devem ser citados.
 
 ## 6. Conclusões e Contribuições
 

@@ -5,10 +5,25 @@ autores: Florestan Fernandes
 ano: 1976
 identificador: ausente-na-fonte
 proveniencia: segunda edição integral conferida em cópia digital de consulta; arquivo não redistribuído
-estado_documental: curado
-fonte_primaria: PDF integral conferido em acervo privado
+estado_documental: em-revisao-documental
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/florestan-revolucao-burguesa/original.pdf"
+arquivo_sha256: "f24e82476bdbbf89d89e2563a93f8903e7248d64ea46d9b44ab7f7941dace73c"
+arquivo_paginas: 430
+ancoras_verificadas: 9
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: leitura ancorada pelo indice. Offset de 9 conferido: a Nota Explicativa que o indice situa na p.3 esta na p.12 do PDF. Partes e capitulos: Introducao p.13; cap.1 p.15; cap.2 p.31; cap.3 p.86; cap.4 (fragmento da segunda parte) p.149; cap.7 p.289; bibliografia p.367. A folha de direitos (p.7 do PDF) registra copyright 1974 e 1976 e a edicao Zahar — a ficha datava a segunda edicao em 1976, o que confere."
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+paginas_verificadas: "3,13,15,31,86,149,289,367"
+offset_paginacao: 9
+paginas_impressas: "1-421 (PDF: 430 páginas)"
 ---
 
 # A Revolução Burguesa no Brasil — Florestan Fernandes

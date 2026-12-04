@@ -6,7 +6,7 @@ autores: Daniel Cerqueira e Samira Bueno (coordenadores)
 instituicoes: Ipea e Fórum Brasileiro de Segurança Pública
 ano: 2024
 identificador: ausente-na-fonte
-edicao_conferida: '1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas'
+edicao_conferida: "1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas"
 proveniencia: PDF integral custodiado em lote-SOBERANIA-SOCIAL-lacunas-20261130 (2.741.252 B, 132 p)
 estado_documental: em-revisao-documental
 homologacao_automatica: "false"
@@ -20,6 +20,16 @@ categoria_no_eixo: dado secundário
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+escopo_do_eixo: dentro
+motivo_escopo: "tese central de desigualdade/política"
+fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/atlas-violencia-2024.pdf"
+arquivo_sha256: "fb858b4777eba3da"
+arquivo_paginas: 132
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+offset_paginacao: 0
+paginas_impressas: "1-144 (PDF: 132 páginas)"
 ---
 
 # Atlas da Violência 2024 — Ipea e FBSP
@@ -184,7 +194,7 @@ de Furtado é **inferência da curadoria**, e aparece rotulada como tal — nunc
 
 **Erros da fonte que a ficha preserva em vez de corrigir.** Onde o relatório escreve algo que parece
 lapso, a ficha reproduz e sinaliza, porque corrigir em silêncio falsearia a citação: em p.40 lê-se "Em
-2002, entre os homens, somente 12,7% dos homicídios ocorreram nas residências" (p. 40) — num parágrafo sobre
+2002, entre os homens, somente 12,7% dos homicídios ocorreram nas residências" — num parágrafo sobre
 2022. Em p.107 um quadro da seção 11 é chamado de "Tabela 12.4". Em p.91 a linha "Brasil" das tabelas de
 suicídio não inclui indígenas no denominador. Nenhum desses é erro de leitura: são defeitos do
 documento, e ficam registrados com a página.
@@ -431,7 +441,7 @@ sexo masculino [p.21–p.24]. Natureza: **registro administrativo** (séries de 
 auxiliar que também traz a taxa **estimada** [p.20].
 
 **Metodologia declarada pela fonte.** Declara o recorte etário ("o número de óbitos e da população foi obtido
-pela soma de indivíduos de 15 a 29 anos" (p. 20)), a CID e o denominador PNADc nas taxas [p.20, p.22]; e, para o
+pela soma de indivíduos de 15 a 29 anos"), a CID e o denominador PNADc nas taxas [p.20, p.22]; e, para o
 sub-recorte masculino, que o número e a população se referem a homens de 15 a 29 anos [p.23, p.24]. Para o
 APVP, declara o método de Romeder e McWhinnie (1978) e a **expectativa de vida fixada em 70 anos em todas as
 idades**, seguindo Fraga et al. (2016) — e registra em nota que usar a expectativa de vida do IBGE
@@ -505,20 +515,20 @@ FAIXA=p.1 a p.27 · SECOES=4 · PALAVRAS=3391
 
 **O que a seção mede.** Óbitos por agressão (e por intervenção legal e operações de guerra) de residentes em três faixas etárias — infantes (0 a 4 anos), crianças (5 a 14 anos) e adolescentes (15 a 19 anos) — desdobrados em número absoluto e em taxa por 100 mil habitantes da faixa, por UF e Brasil, de 2012 a 2022. Complementa com violência não letal notificada no Sinan (quatro categorias: negligência/abandono, violência física e psicológica, violência sexual), distribuída por local de ocorrência, tipo de violência (doméstica, extrafamiliar, institucional) e sexo da vítima. Fecha com a distribuição dos homicídios por instrumento causador.
 
-**Metodologia declarada pela fonte.** Fonte primária dos óbitos: MS/SVS/CGIAE, Sistema de Informações sobre Mortalidade (SIM). Causa básica somada pelas CID-10 X85-Y09 e Y35-Y36 — agressão, intervenção legal e operações de guerra. Recorte geográfico: UF de residência (não de ocorrência). Denominador das taxas: IBGE, *Projeções da População do Brasil e UFs por sexo e idade: 2010-2060* (cf. p.28, p.30, p.32). A violência não letal vem do Sinan/MS, com a ressalva declarada de que os microdados de 2022 são preliminares, coletados em fevereiro de 2024 (cf. p.34, p.35). O instrumento causador vem do SIM (p.33).
+**Metodologia declarada pela fonte.** Fonte primária dos óbitos: MS/SVS/CGIAE, Sistema de Informações sobre Mortalidade (SIM). Causa básica somada pelas CID-10 X85-Y09 e Y35-Y36 — agressão, intervenção legal e operações de guerra. Recorte geográfico: UF de residência (não de ocorrência). Denominador das taxas: IBGE, *Projeções da População do Brasil e UFs por sexo e idade: 2010-2060* (p.28, p.30, p.32). A violência não letal vem do Sinan/MS, com a ressalva declarada de que os microdados de 2022 são preliminares, coletados em fevereiro de 2024 (p.34, p.35). O instrumento causador vem do SIM (p.33).
 
 **Números que a seção publica.**
 
 - Homicídios de crianças (5-14 anos) no Brasil: **348** em 2022, contra **861** em 2012 (−59,6%) (p.29). Taxa correspondente: **1,2** por 100 mil em 2022, contra 2,7 em 2012 (−55,6%) (p.30). É: registro; fonte: SIM; série: 2012-2022 anual; recorte: Brasil, 5-14 anos, ambos os sexos; denominador: projeções IBGE 2010-2060; natureza: registro administrativo (sem correção de subnotificação declarada).
-- Homicídios de adolescentes (15-19 anos): **5.220** em 2022 contra 9.337 em 2012 (−44,1%) (p.31); taxa de **34,1** por 100 mil em 2022 contra 53,9 em 2012 (p.32). Mesma fonte, série, recorte e denominador da linha anterior. Pico da série: 11.152 homicídios em 2017 e taxa de 66,3 (cf. p.31, p.32). ⚠ Nada no texto explica a queda de ~2 mil casos entre 2018 (9.249) e 2019 (6.538).
+- Homicídios de adolescentes (15-19 anos): **5.220** em 2022 contra 9.337 em 2012 (−44,1%) (p.31); taxa de **34,1** por 100 mil em 2022 contra 53,9 em 2012 (p.32). Mesma fonte, série, recorte e denominador da linha anterior. Pico da série: 11.152 homicídios em 2017 e taxa de 66,3 (p.31, p.32). ⚠ Nada no texto explica a queda de ~2 mil casos entre 2018 (9.249) e 2019 (6.538).
 - Homicídios de infantes (0-4 anos): taxa nacional de **1,0** por 100 mil em 2022 e 1,4 em 2012 (p.28). ⚠ O número absoluto nacional de infantes não aparece no bloco; a tabela de taxa (p.28) é a única medida.
-- Instrumento causador no agregado 2012-2022: **104.123** homicídios classificados no total das três faixas; arma de fogo (PAF) em **84.884** (81,5%). Entre adolescentes, PAF em **79.544** de 94.970 (83,8%); entre crianças, **4.911** de 7.000 (70,2%); entre infantes, **429** de 2.153 (19,9%), com "instrumento desconhecido" liderando (**797**, 37,0%) (cf. p.32, p.33). Natureza: registro administrativo com campo de causa mal preenchido — os próprios autores apontam o fato.
+- Instrumento causador no agregado 2012-2022: **104.123** homicídios classificados no total das três faixas; arma de fogo (PAF) em **84.884** (81,5%). Entre adolescentes, PAF em **79.544** de 94.970 (83,8%); entre crianças, **4.911** de 7.000 (70,2%); entre infantes, **429** de 2.153 (19,9%), com "instrumento desconhecido" liderando (**797**, 37,0%) (p.32, p.33). Natureza: registro administrativo com campo de causa mal preenchido — os próprios autores apontam o fato.
 - Violência não letal (Sinan, 2012-2022, notificações): local residência em **67,5%** (0-4 anos), **65,6%** (5-14) e **47,5%** (15-19); via pública em **29,2%** entre adolescentes (p.34). Tipo de violência: doméstica em **79,2%** (0-4), **54,9%** (5-14) e **44,2%** (15-19) do total de **256.867 / 398.341 / 280.313** notificações por faixa (p.34). ⚠ O denominador populacional dessas proporções é a própria soma de notificações, não a população — é composição de notificações, não prevalência.
 - Por tipo e faixa: infantes são **61,7%** das vítimas de negligência, crianças **53,5%** das de violência psicológica e **65,1%** das de violência sexual, adolescentes **59,3%** das de violência física (p.34). Por sexo: mulheres são **60,1%** das vítimas no conjunto, **52,0%** na física, **64,7%** na psicológica, **86,7%** na sexual; homens são **53,3%** na negligência (p.35).
 
-**O que os autores interpretam.** A passagem do "arma de fogo apareceu como instrumento conhecido de maior frequência nos homicídios" (p. 32) para PAF nas três faixas é lida como justificativa de política pública de controle de armas. A baixa identificação do instrumento entre infantes é interpretada como falha de preenchimento da declaração de óbito — interpretação razoável, mas é inferência sobre qualidade de registro, não medida. O crescimento das notificações do Sinan é lido como tendência de agravamento *com ressalva explícita* de que parte pode vir da expansão da cobertura do sistema. As diferenças por faixa são lidas como "transição do tipo de violência prevalecente ao longo da vida" (p. 34) — modelo interpretativo dos autores.
+**O que os autores interpretam.** A passagem do "arma de fogo apareceu como instrumento conhecido de maior frequência nos homicídios" para PAF nas três faixas é lida como justificativa de política pública de controle de armas. A baixa identificação do instrumento entre infantes é interpretada como falha de preenchimento da declaração de óbito — interpretação razoável, mas é inferência sobre qualidade de registro, não medida. O crescimento das notificações do Sinan é lido como tendência de agravamento *com ressalva explícita* de que parte pode vir da expansão da cobertura do sistema. As diferenças por faixa são lidas como "transição do tipo de violência prevalecente ao longo da vida" — modelo interpretativo dos autores.
 
-**Limites que a própria seção admite.** (a) Parcela do aumento das notificações pode ser atribuída à expansão da cobertura do Sinan (p.34). (b) Dados de 2022 do Sinan são preliminares (cf. p.34, p.35). (c) Em proporção significativa das notificações o local de ocorrência é ignorado ou "outro" — em infantes, 22% (p.33), o que o texto classifica como problema de coleta. (d) O instrumento "desconhecido" concentra 37% dos óbitos de infantes (p.32). ⚠ Não há admissão de subnotificação do SIM nem discussão sobre a mudança de denominador; a régua exige marcar isso, e a fonte não o faz.
+**Limites que a própria seção admite.** (a) Parcela do aumento das notificações pode ser atribuída à expansão da cobertura do Sinan (p.34). (b) Dados de 2022 do Sinan são preliminares (p.34, p.35). (c) Em proporção significativa das notificações o local de ocorrência é ignorado ou "outro" — em infantes, 22% (p.33), o que o texto classifica como problema de coleta. (d) O instrumento "desconhecido" concentra 37% dos óbitos de infantes (p.32). ⚠ Não há admissão de subnotificação do SIM nem discussão sobre a mudança de denominador; a régua exige marcar isso, e a fonte não o faz.
 
 ---
 
@@ -528,17 +538,17 @@ FAIXA=p.1 a p.27 · SECOES=4 · PALAVRAS=3391
 
 **O que a seção mede.** Óbitos femininos por agressão (CID-10 X85-Y09 e Y35-Y36), em número absoluto e taxa por 100 mil mulheres, Brasil e UFs, 2012-2022. Desdobra em quatro medidas: (i) série registrada; (ii) série estimada após correção de mortes violentas por causa indeterminada (MVCI); (iii) homicídios segundo local de ocorrência, como proxy de feminicídio; (iv) homicídios por raça/cor (negras vs. não negras).
 
-**Metodologia declarada pela fonte.** Óbitos: MS/SVS/CGIAE — SIM, sobre declaração de óbito. Denominador: **não é mais as projeções do IBGE** usadas na seção 4; aqui a fonte declara **IBGE, PNAD Contínua (PNADc)** (cf. p.36, p.37, p.39, p.41, p.42, p.44, p.46). Local de ocorrência: terceiro dígito da CID-10 da causa básica (nota 6, p.40). Correção de MVCI: metodologia de **Cerqueira e Lins (2024b)**, aplicada a 2022 (p.36). Raça/cor: negras = pretas + pardas; não negras = brancas + amarelas + indígenas (cf. p.42, p.43, p.45). Nenhuma menção, no bloco, ao Censo 2022 como base populacional.
+**Metodologia declarada pela fonte.** Óbitos: MS/SVS/CGIAE — SIM, sobre declaração de óbito. Denominador: **não é mais as projeções do IBGE** usadas na seção 4; aqui a fonte declara **IBGE, PNAD Contínua (PNADc)** (p.36, p.37, p.39, p.41, p.42, p.44, p.46). Local de ocorrência: terceiro dígito da CID-10 da causa básica (nota 6, p.40). Correção de MVCI: metodologia de **Cerqueira e Lins (2024b)**, aplicada a 2022 (p.36). Raça/cor: negras = pretas + pardas; não negras = brancas + amarelas + indígenas (p.42, p.43, p.45). Nenhuma menção, no bloco, ao Censo 2022 como base populacional.
 
 **Números que a seção publica.**
 
-- Registro: **3.806** mulheres assassinadas em 2022; taxa de **3,5** por 100 mil mulheres; **48.289** vítimas acumuladas em 2012-2022 (p.35); variação 2012-2022 de **−19,5%** em absoluto e **−25,5%** em taxa; 2021-2022 de **−1,3%** e **0,0%** (cf. p.38, p.39). Recorte: Brasil, sexo feminino, todos os municípios agregados por UF de residência; denominador: população feminina PNADc; natureza: **registro administrativo**.
+- Registro: **3.806** mulheres assassinadas em 2022; taxa de **3,5** por 100 mil mulheres; **48.289** vítimas acumuladas em 2012-2022 (p.35); variação 2012-2022 de **−19,5%** em absoluto e **−25,5%** em taxa; 2021-2022 de **−1,3%** e **0,0%** (p.38, p.39). Recorte: Brasil, sexo feminino, todos os municípios agregados por UF de residência; denominador: população feminina PNADc; natureza: **registro administrativo**.
 - Estimativa corrigida: **4.172** mortes violentas de mulheres classificadas como MVCI em 2022 — número que, segundo o texto, *supera* o de homicídios classificados como tal no SIM; estimativa de **4.670** homicídios de mulheres em 2022, taxa de **4,3**, **22,8%** acima do registrado (p.36). Natureza: **estimativa corrigida**, dependente de modelo publicado em Cerqueira e Lins (2024b) — não do SIM diretamente.
 - Distribuição subnacional 2021-2022: 13 UFs reduziram a taxa (Tocantins −24,5%, DF −24,1%, Acre −20,3%), 12 aumentaram (Roraima 52,9%, Mato Grosso 31,9%, Paraná 20,6%), 2 estáveis (Goiás, Santa Catarina) (p.36). Apenas 6 UFs abaixo da taxa nacional em 2022: SP 1,5; DF 2,2; MG 2,5; SC 2,5; RJ 2,8; SE 2,9. Três piores: Roraima 10,4; Rondônia 7,2; Mato Grosso 6,2 (p.36, confirmados na Tabela 5.2, p.39).
 - Local de ocorrência: **34,5%** dos homicídios femininos em domicílio, **1.313** vítimas em 2022 (p.40). Taxa fora da residência: 3,5 (2012) → 2,3 (2022), −34,2%; taxa dentro da residência **estável em 1,2** (p.40). Comparação de gênero declarada: entre homens, "somente 12,7% dos homicídios ocorreram nas residências" — ⚠ **o texto diz "em 2002"**, não 2022, o que é provável erro de digitação, mas é o que está publicado (p.40).
 - Raça/cor: **2.526** mulheres negras assassinadas em 2022, **66,4%** do total registrado; taxa de negras **4,2** vs. não negras **2,5** por 100 mil — razão de **1,7** (p.41). 2012-2022: negras −25,0%, não negras −24,2%; interanual: negras −2,3%, não negras +4,2% (p.41). Em Alagoas, razão declarada de **7,1 vezes**; Ceará 72,2%; RN 64%; SE 62,9%; MA 61,5% (p.42). ⚠ A tabela de taxas de negras (p.44) mostra Alagoas em 5,7 em 2022 — a razão de 7,1 exigiria um denominador não negras próximo de 0,8, coerente com a p.46, mas o bloco não traz a razão calculada em tabela, só no texto.
 
-**O que os autores interpretam.** (1) A proxy de feminicídio: como o SIM não tipifica feminicídio (tipificação é ato do sistema de justiça, não da saúde), homicídio em domicílio é tratado como aproximação — os próprios autores chamam de "inferência dos casos de feminicídios" (p.40). (2) A estabilidade da taxa domiciliar contra a queda da taxa fora de casa é lida como "os casos motivados por razões de gênero permaneceram estáveis" — leitura dos autores, não medida. (3) A concentração em Roraima, Rondônia e Mato Grosso é lida como problema da **Amazônia Legal**, ancorada no 17º Anuário do FBSP (taxas de MVI 54% acima da média nacional) (p.37). (4) As diferenças raciais são atribuídas a "O racismo estrutural e institucional, a interseccionalidade entre gênero e raça, bem como a insuficiência de políticas específicas de proteção a esse público" (p.42) — enquadramento interpretativo declarado como "chaves interpretativas", não como achado.
+**O que os autores interpretam.** (1) A proxy de feminicídio: como o SIM não tipifica feminicídio (tipificação é ato do sistema de justiça, não da saúde), homicídio em domicílio é tratado como aproximação — os próprios autores chamam de "inferência dos casos de feminicídios" (p.40). (2) A estabilidade da taxa domiciliar contra a queda da taxa fora de casa é lida como "os casos motivados por razões de gênero permaneceram estáveis" — leitura dos autores, não medida. (3) A concentração em Roraima, Rondônia e Mato Grosso é lida como problema da **Amazônia Legal**, ancorada no 17º Anuário do FBSP (taxas de MVI 54% acima da média nacional) (p.37). (4) As diferenças raciais são atribuídas a "racismo estrutural e institucional, interseccionalidade entre gênero e raça e insuficiência de políticas específicas" (p.42) — enquadramento interpretativo declarado como "chaves interpretativas", não como achado.
 
 **Limites que a própria seção admite.** (a) O SIM não distingue feminicídio (p.40). (b) A proxy domiciliar é aproximação, e o próprio texto reconhece que os casos em casa incluem homicídios não motivados por gênero. (c) O crescimento das MVCI é declarado como problema que afeta a leitura da série registrada (p.36) — motivo pelo qual a estimativa é publicada ao lado. ⚠ Não há, no bloco, discussão de: efeito da mudança de denominador (projeções IBGE → PNADc) sobre a comparabilidade da série; margem de erro da PNADc; ou critério de rateio de raça/cor ignorada. A régua exige marcar essas ausências — elas não estão na fonte, e isso limita o reúso.
 
@@ -609,7 +619,7 @@ amostra de **cinco UBS de uma cidade paulista**, não Brasil, e assim está rotu
 desigualdade de gênero […] consolidada ao longo de centenas de anos, segue delineando as assimetrias de poder"
 [p.52] — frase de interpretação, não achado.
 
-**Limites que a própria seção admite.** (a) "sendo a violência contra a mulher um fenômeno subnotificado" (p. 46),
+**Limites que a própria seção admite.** (a) "a violência contra a mulher [é] um fenômeno subnotificado",
 de modo que "independentemente da métrica que se use, possivelmente os resultados não darão conta do número
 real" [p.46]; (b) os microdados de 2022 são **preliminares** [p.47]; (c) a categoria doméstica é recodificação
 de autoria, não campo do Sinan [p.47]. O que a seção **não** admite: não declara o denominador das
@@ -625,7 +635,7 @@ de 2012 a 2022, e o **risco relativo** entre negros e não negros.
 
 **Metodologia declarada pela fonte.** Fonte primária: **MS/SVS/CGIAE — Sistema de Informação sobre
 Mortalidade (SIM)**. Homicídio é definido por CID-10 **X85–Y09 e Y35–Y36** ("óbitos causados por agressão,
-intervenção legal e operações de guerra" (p. 53)) — nota repetida em todas as tabelas [p.53, 54, 57–60].
+intervenção legal e operações de guerra") — nota repetida em todas as tabelas [p.53, 54, 57–60].
 "Negros" = soma de **pretos + pardos**; "não negros" = soma de **brancos + amarelos + indígenas**;
 **ignorados excluídos das contas** [p.53, 56]. Denominador: **população residente por raça/cor**, cuja fonte
 está declarada de forma **desigual** entre gráficos — PNADc em p.53, p.54, p.58, p.60; **Censo Demográfico
@@ -734,8 +744,8 @@ deficiência (intelectual, física, auditiva, visual, múltipla, transtorno ment
 etária e natureza da violência.
 
 **Metodologia declarada pela fonte.** Duas bases: (i) **Sinan/Viva** para as notificações; (ii) **PNS 2013
-(IBGE)** para o **número da população com deficiência "projetado para 2022, a partir das proporções da população
-com deficiência estimadas pela PNS 2013"** [p.69]. Lá onde há taxa por 10 mil, o denominador é essa projeção — não é contagem
+(IBGE)** para o **número da população com deficiência "projetado para 2022, a partir das proporções estimadas
+pela PNS 2013"** [p.69]. Lá onde há taxa por 10 mil, o denominador é essa projeção — não é contagem
 populacional observada. Conceito: **modelo médico** de deficiência; inclui transtorno mental como deficiência
 mental, mas **exceto no cálculo das taxas**, por diferença conceitual entre as bases [p.69]. Diferença de
 declaração: no Sinan a deficiência é declarada por **profissional de saúde**; na PNS, pelo **entrevistado**
@@ -815,7 +825,7 @@ FAIXA=p.46 a p.77 · SECOES=4 · PALAVRAS=2977
 **O que a seção mede.** Duas coisas, com bases distintas: (i) **homicídios de indígenas** — registrados e estimados, em número e taxa por 100 mil, para Brasil, UFs e municípios com/sem Terra Indígena (p.80, p.82–p.90); (ii) **suicídios de indígenas** — número e taxa, série 2012–2022 (p.90–p.95). O Box 9.1 quantifica o denominador (p.81–p.82).
 
 **Metodologia declarada pela fonte.**
-- Numerador: SIM/MS — CID-10 **X85-Y09 e Y35-Y36** para homicídio ("agressão, intervenção legal e operações de guerra" (p. 8)); **X60-X84** para suicídio (notas de p.83, p.91, p.94).
+- Numerador: SIM/MS — CID-10 **X85-Y09 e Y35-Y36** para homicídio ("agressão, intervenção legal e operações de guerra"); **X60-X84** para suicídio (notas de p.83, p.91, p.94).
 - "Homicídios estimados" = registrados + ocultos, cálculo remetido ao capítulo 3. A fonte distingue **homicídio oculto** (no SIM, não classificado como homicídio) de **subnotificação** (ausente da base, não estimável) — nota 15, p.81.
 - **Denominador, com mudança declarada**: até o Atlas 2023, proporção municipal do Censo 2010 aplicada às estimativas TCU (p.81); em 2024, **PNADc** para Brasil e UFs (disponível desde 2012) e **Censo 2022** para municípios com TI (p.81; nota de p.86). A fonte afirma que a mudança "Essa mudança metodológica implicou na verificação de mudanças significativas nas taxas em acompanhamento" (p.81).
 - SIASI/SESAI excluído por "indisponibilidade em dados abertos" (p.80–p.81); a nota 14 (p.81) registra que cobre só a população atendida pela SESAI, em 24 UFs — RN e PI fora.
@@ -837,7 +847,7 @@ FAIXA=p.46 a p.77 · SECOES=4 · PALAVRAS=2977
 - Indígena supera a geral em: RN 51,9 vs. 32,5; AC 30,3 vs. 26,4; SC 16,2 vs. 9,1; DF 13,3 vs. 11,4 (p.85–p.86).
 - Maiores em municípios com TI: MT 133,0; RS 84,1; MG 81,0; PR 78,5; MS 68,7 (p.88).
 - Absolutos: **205** homicídios em 2022 — **166** com TI, **39** sem; RR 48, MS 39, AM 38 (p.86–p.87).
-- ⚠ **Artefatos publicados sem supressão**: AP 33.333,3 e SC 16.666,7 (p.86), MG 2.173,9 e RN 2.150,5 (p.86) em municípios sem TI — numerador de 1–2 sobre denominador ínfimo, não magnitude de violência. A fonte nomeia o problema ("efeitos dos pequenos números" (p. 86), p.86) mas publica assim mesmo.
+- ⚠ **Artefatos publicados sem supressão**: AP 33.333,3 e SC 16.666,7 (p.86), MG 2.173,9 e RN 2.150,5 (p.86) em municípios sem TI — numerador de 1–2 sobre denominador ínfimo, não magnitude de violência. A fonte nomeia o problema ("efeitos dos pequenos números", p.86) mas publica assim mesmo.
 
 *Suicídios (p.91, Tabela 9.4; p.94–p.95)* — fonte: SIM/X60-X84 + PNADc; natureza: registro administrativo, subnotificação admitida e **não corrigida**.
 - Taxa Brasil: 5,0 (2012) → 7,6 (2022); indígenas: 19,8 → **16,1** (2022), pico 38,3 em 2014 (p.91).
@@ -878,7 +888,7 @@ FAIXA=p.46 a p.77 · SECOES=4 · PALAVRAS=2977
 
 *Notificações de violência autoprovocada (p.101–p.102).* **+400,1%** entre 2012 e 2022, de **1.102** para **5.511** casos (p.101); 2022: SP 1.168, CE 837, MG 626; taxas de RR 77,4 e CE 60,1 (p.102). Taxa: +246,9% em 60+. Sinan; 2022 **preliminar** (nota 3, p.102). Parte do crescimento de CE e ES decorre de "maior cobertura do sistema" (p.102).
 
-**O que os autores interpretam.** Que o envelhecimento "não pode ser tomado como um processo homogêneo" (p. 96) e que a violência "não podendo ser explicada em si mesma" (p.96); que a menor proporção de negros entre idosos "pode sugerir maiores dificuldades... para chegar à velhice" (p.97) — leitura, não medição: mede-se composição etária, não mortalidade diferencial; que o direito à vida "tem sido usufruído diferentemente" (p.98); que as internações "revela mais uma vez a realidade de desigualdade racial estruturante" (p.100) — "estruturante" é palavra do autor, não categoria do dado.
+**O que os autores interpretam.** Que o envelhecimento "não pode ser tomado como um processo homogêneo" e que a violência "não podendo ser explicada em si mesma" (p.96); que a menor proporção de negros entre idosos "pode sugerir maiores dificuldades... para chegar à velhice" (p.97) — leitura, não medição: mede-se composição etária, não mortalidade diferencial; que o direito à vida "tem sido usufruído diferentemente" (p.98); que as internações "revela mais uma vez a realidade de desigualdade racial estruturante" (p.100) — "estruturante" é palavra do autor, não categoria do dado.
 
 **Limites que a própria seção admite.** Idade média ao morrer indisponível por UF (p.97); viés de oferta e procura nas internações (p.100); aumento de notificações em parte atribuído à cobertura (p.101–p.102); Sinan 2022 preliminar (p.102); UF não informada em alguns anos (nota 1, p.102); e que o tema "ainda tem muito a avançar" (p.96). ⚠ Não admitido: a divergência dos percentuais e a raça incompatível com a seção 9.
 
@@ -899,20 +909,20 @@ FAIXA=p.77 a p.103 · SECOES=2 · PALAVRAS=1917
 
 ### 11 — Armas de fogo
 
-**O que a seção mede.** Homicídios por arma de fogo em número absoluto, taxa por 100 mil, e proporção sobre o total de homicídios — Brasil e 27 UFs, 2012-2022 (p.106-110). Mede também uma correlação entre variação quinquenal da taxa e variação quinquenal da proporção, em sete janelas móveis (cf. p.107, p.110). A subseção 11.2 não mede: relata auditoria do TCU (p.111-112).
+**O que a seção mede.** Homicídios por arma de fogo em número absoluto, taxa por 100 mil, e proporção sobre o total de homicídios — Brasil e 27 UFs, 2012-2022 (p.106-110). Mede também uma correlação entre variação quinquenal da taxa e variação quinquenal da proporção, em sete janelas móveis (p.107, p.110). A subseção 11.2 não mede: relata auditoria do TCU (p.111-112).
 
 **Metodologia declarada pela fonte.**
-- **Numerador:** CIDs-10 **X93-X95 e Y35.0** — "óbitos causados por agressão por disparo de arma de fogo e intervenções legais causadas por arma de fogo" (p. 108); fonte **MS/SVS/CGIAE — SIM** (cf. p.108, p.109).
+- **Numerador:** CIDs-10 **X93-X95 e Y35.0** — "óbitos causados por agressão por disparo de arma de fogo e intervenções legais causadas por arma de fogo"; fonte **MS/SVS/CGIAE — SIM** (p.108, p.109).
 - **Denominador da taxa:** **PNAD Contínua/IBGE** (p.109). A fonte é nomeada, mas não se declara método (projeção demográfica vs. contagem) nem quebra de série — é o ponto em que edições posteriores mudam de referência.
 - **Denominador da proporção:** total de homicídios, CIDs **X85-Y09 e Y35-Y36** ("agressão, intervenção legal e operações de guerra"), mesmo SIM (p.110).
 - **Natureza:** registro administrativo (óbito consolidado no SIM); não é estimativa corrigida nem projeção. **Não aplica** correção de subnotificação — os homicídios ocultos existem no Apêndice (p.129) mas não entram nestas tabelas.
 
 **Números que a seção publica.**
-1. **33.580 homicídios por arma de fogo, Brasil, 2022** (cf. p.106, p.108); 35.070 em 2021, 35.828 em 2020, 32.091 em 2019 (p.106). Série 2012-2022: 40.648 / 40.870 / 43.397 / 42.656 / 45.616 / 49.085 / 42.908 / 32.091 / 35.828 / 35.070 / 33.580 (p.108). Variações: −17,4% (2012→2022), −4,2% (2021→2022), −31,6% (2017→2022) (p.108). *Sete exigências:* óbito por X93-X95/Y35.0 · SIM · 2012-2022 · Brasil e UF de residência · contagem (sem denominador) · registro administrativo · p.106/p.108. **⚠** não se declara a fração de causa mal definida.
-2. **Taxa de 15,7 por 100 mil, Brasil, 2022** (cf. p.106, p.109). Série: 20,6 (2012), pico 23,8 (2017), 15,3 (2019), 15,7 (2022) (p.109). Variações: −23,8% (2012→2022), −4,8% (2021→2022), −34,0% (2017→2022) (p.109). *Sete exigências:* numerador SIM, denominador PNADc, recorte Brasil/UF, registro sobre base populacional, p.109. **⚠** o método do denominador não é declarado — a taxa não é reproduzível só pela página.
-3. **Proporção de 72,4%, Brasil, 2022** (cf. p.107, p.110). Série: 71,3% (2012), pico 74,8% (2017), 72,4% (2022) (p.110). Variações: +1,5% (2012→2022), −1,2% (2021→2022), −3,2% (2017→2022) (p.110). *Natureza:* razão de dois registros administrativos do SIM.
-4. **Variações UF 2021→2022:** positivas em nove UFs — MT 25,8%, AC 17,3%, RO 12,4%, PR 12,0% (cf. p.107, p.109); negativas — RJ −23,9%, AP −22,7%, CE −16,8%, SC −14,5% (cf. p.107, p.109). *Nota de consistência:* a variação percentual do RJ é −23,9% em taxa (p.109) e −23,4% em contagem (p.108); a diferença é de denominador, não explicitada.
-5. **Proporção 2017→2022:** quatorze UFs em alta; destaque AP 39,0%, PI 27,0%, RR 22,4%, AM 15,1% (cf. p.107, p.110).
+1. **33.580 homicídios por arma de fogo, Brasil, 2022** (p.106, p.108); 35.070 em 2021, 35.828 em 2020, 32.091 em 2019 (p.106). Série 2012-2022: 40.648 / 40.870 / 43.397 / 42.656 / 45.616 / 49.085 / 42.908 / 32.091 / 35.828 / 35.070 / 33.580 (p.108). Variações: −17,4% (2012→2022), −4,2% (2021→2022), −31,6% (2017→2022) (p.108). *Sete exigências:* óbito por X93-X95/Y35.0 · SIM · 2012-2022 · Brasil e UF de residência · contagem (sem denominador) · registro administrativo · p.106/p.108. **⚠** não se declara a fração de causa mal definida.
+2. **Taxa de 15,7 por 100 mil, Brasil, 2022** (p.106, p.109). Série: 20,6 (2012), pico 23,8 (2017), 15,3 (2019), 15,7 (2022) (p.109). Variações: −23,8% (2012→2022), −4,8% (2021→2022), −34,0% (2017→2022) (p.109). *Sete exigências:* numerador SIM, denominador PNADc, recorte Brasil/UF, registro sobre base populacional, p.109. **⚠** o método do denominador não é declarado — a taxa não é reproduzível só pela página.
+3. **Proporção de 72,4%, Brasil, 2022** (p.107, p.110). Série: 71,3% (2012), pico 74,8% (2017), 72,4% (2022) (p.110). Variações: +1,5% (2012→2022), −1,2% (2021→2022), −3,2% (2017→2022) (p.110). *Natureza:* razão de dois registros administrativos do SIM.
+4. **Variações UF 2021→2022:** positivas em nove UFs — MT 25,8%, AC 17,3%, RO 12,4%, PR 12,0% (p.107, p.109); negativas — RJ −23,9%, AP −22,7%, CE −16,8%, SC −14,5% (p.107, p.109). *Nota de consistência:* a variação percentual do RJ é −23,9% em taxa (p.109) e −23,4% em contagem (p.108); a diferença é de denominador, não explicitada.
+5. **Proporção 2017→2022:** quatorze UFs em alta; destaque AP 39,0%, PI 27,0%, RR 22,4%, AM 15,1% (p.107, p.110).
 6. **Correlação linear** taxa × proporção, por UF: janelas 0,65 / 0,73 / 0,89 / 0,74 / 0,74 / 0,76 / 0,60; mediana 0,74 (p.110); valor da janela 2018-2022 = 0,60 (p.107). **⚠** não se declara coeficiente (Pearson/Spearman), n, nem significância; e o texto (p.107) chama o quadro de "Tabela 12.4", rótulo errado.
 7. **TCU (auditoria 2019-2022), reportado pelo Atlas:** 70.646 boletins de ocorrência, 9.387 mandados de prisão e 19.479 execuções penais relativos a pessoas cadastradas no **Sigma** (p.111); **14,7%** dos registros pós-02/11/2018 do **Sicovem** com CRAF inexistente no Sigma, e registros anteriores sem CPF/CR/CRAF (p.111); **10,4%** dos CRs de caçador (2019-2022) com autorização do Ibama no período (p.111); até **76%** das armas apreendidas pela PF (2013-2021) possivelmente adquiridas legalmente e desviadas (p.112). *Natureza:* achado de controle externo reportado pela fonte secundária — fonte primária é o relatório do TCU, que o bloco cita apenas por link de notícia (p.111, nota 22).
 
@@ -925,7 +935,7 @@ FAIXA=p.77 a p.103 · SECOES=2 · PALAVRAS=1917
 - O numerador soma agressão (X93-X95) e **intervenção legal** (Y35.0): homicídio e morte por ação policial no mesmo agregado, sem separação publicada (p.108).
 - Sem correção de subnotificação; homicídios ocultos só no Apêndice (p.129).
 - A queda de 2018 para 2019 (49.085 → 32.091, p.108) é relatada sem discussão de mudança de registro.
-- Correlação sem método, n ou significância declarados (cf. p.107, p.110).
+- Correlação sem método, n ou significância declarados (p.107, p.110).
 - A 11.2 depende inteiramente de terceiro: o Atlas não audita a auditoria.
 
 ---
@@ -935,13 +945,13 @@ FAIXA=p.77 a p.103 · SECOES=2 · PALAVRAS=1917
 **O que a seção mede.** Seção atípica: **12.1 é revisão de literatura** (três canais causais, p.113-114); **12.2 agrega estimativas de terceiros** sobre o custo do proibicionismo (p.114-116); **12.3 relata pesquisa do próprio Ipea** sobre processos de tráfico (5.121 réus, p.116-117); **12.4 é exercício contrafactual** sobre critérios de quantidade e custo prisional (p.117-120). Só 12.3 e 12.4 dão número próprio.
 
 **Metodologia declarada pela fonte.**
-- **12.1:** revisão não sistemática; três canais em Cerqueira (2024, p.5-8) — psicofarmacológico, compulsão econômica, sistêmico (p.113-114). **12.2:** CESeC ("Drogas: Quanto Custa Proibir" (p. 114), 2019) e TD Ipea nº 2985 (Cerqueira, 2024; ref. p.124).
+- **12.1:** revisão não sistemática; três canais em Cerqueira (2024, p.5-8) — psicofarmacológico, compulsão econômica, sistêmico (p.113-114). **12.2:** CESeC ("Drogas: Quanto Custa Proibir", 2019) e TD Ipea nº 2985 (Cerqueira, 2024; ref. p.124).
 - **12.3:** pesquisa "Perfil do processado e produção de provas em ações criminais por tráfico de drogas" (Ipea 2023a/2023b; Maciel e Soares 2024); **5.121 réus**, amostra representativa dos sentenciados no 1º semestre de 2019 nos tribunais estaduais (p.116). Natureza: amostra de processos, não censo — desenho amostral não declarado.
 - **12.4:** projeções de Ipea (2023b) e Maciel e Soares (2024), cenários A (25 g cannabis / 10 g cocaína) e B (100 g / 15 g), padrões de uso de Igarapé (2015) (p.118); custos da **Senappen (2022)**, média de julho e dezembro × 12 (p.120); "crimes de drogas são responsáveis por 27,5% das incidências penais" (p.118). **Natureza: projeção**, no vocabulário da fonte (p.118-119).
 
 **Números que a seção publica.**
 1. **1.460 mortes por envenenamento/overdose de drogas ilícitas, Brasil, 2022** (p.115), indicador de Cerqueira (2014): canabinoides, opiáceas, cocaína, anfetaminas, outros alucinógenos (nota 28). *Sete exigências:* intoxicação · SIM/MS · 2022 · Brasil · contagem · registro administrativo · p.115. **⚠** códigos CID e nível (causa básica vs. múltipla) não declarados.
-2. **22 mortes pelo proibicionismo para cada morte por overdose** (cf. p.115, p.121) — **condicional**: assume que a declaração da Sindpol-MG ("quase 70% das mortes em MG" (p. 115)) valha para o Brasil (32 mil / 1.460); extrapolação de declaração sindical.
+2. **22 mortes pelo proibicionismo para cada morte por overdose** (p.115, p.121) — **condicional**: assume que a declaração da Sindpol-MG ("quase 70% das mortes em MG") valha para o Brasil (32 mil / 1.460); extrapolação de declaração sindical.
 3. **Mortes associadas ao proibicionismo: 32,4% em Belo Horizonte, 34,3% como média nacional** (p.115), Cerqueira (2024) — "aproximações tímidas e extremamente conservadoras"; em APVP, **1,148 milhão** (texto: "um milhão cento e quarenta e oito mil") e **−4,2 meses** de expectativa de vida, Brasil, 2017.
 4. **Custo de bem-estar ≈ R$ 51 bilhões anuais** — "limite inferior" (p.116). **⚠** ano-base e deflator não declarados.
 5. **R$ 5,2 bilhões/ano** no sistema de justiça criminal de RJ e SP (p.114), CESeC; **"mais de quatro mil tiroteios"** no Rio em 2019 (p.114). **⚠** ano da estimativa não declarado; sem método de contagem.
@@ -949,13 +959,13 @@ FAIXA=p.77 a p.103 · SECOES=2 · PALAVRAS=1917
 7. **Perfil dos réus (n=5.121):** 86% homens; 72% até 30 anos; 67% sem concluir educação básica; 68% negros; **53,9%** jovens até 30 e negros ao mesmo tempo (p.116). Amostra de processos, 1º semestre de 2019.
 8. **Circunstâncias:** 85% presos em flagrante; 76,8% dos flagrantes por PM; 16% dos inquéritos com investigação anterior; 49% com entrada em domicílio, só 15% com mandado — o texto deriva "cerca de 41%" sem mandado (p.116); derivação aritmética, não contagem.
 9. **Drogas apreendidas:** cannabis em 67% dos processos, cocaína em 70%; medianas de **85 g** e **24 g** (p.117). **⚠** a página admite ausência de método de pesagem. Da defesa: 49% disseram ser usuários; 30% que a droga era para uso próprio.
-10. **Simulação 12.4:** entre **23% e 35%** dos réus e **18,9% a 30,0%** dos presos por drogas portavam quantidades compatíveis com uso, ou **5,2% a 8,2%** da população prisional (p.118). Tabela p.120: **820.159** detentos (2022); cenário A = 42.631 e **R$ 1.303.635.622/ano**; cenário B = 67.583 e **R$ 2.066.670.216/ano** ("ultrapassa a marca de R$ 2 bilhões" (p. 119), p.119). **Contrafactual** — "não estariam no sistema prisional **caso** tivessem sido adotados critérios objetivos" (p.119).
+10. **Simulação 12.4:** entre **23% e 35%** dos réus e **18,9% a 30,0%** dos presos por drogas portavam quantidades compatíveis com uso, ou **5,2% a 8,2%** da população prisional (p.118). Tabela p.120: **820.159** detentos (2022); cenário A = 42.631 e **R$ 1.303.635.622/ano**; cenário B = 67.583 e **R$ 2.066.670.216/ano** ("ultrapassa a marca de R$ 2 bilhões", p.119). **Contrafactual** — "não estariam no sistema prisional **caso** tivessem sido adotados critérios objetivos" (p.119).
 11. **Imputação:** "Em face da falta de dados para MG", os cenários dessa UF usaram a média de presos sobre o total nacional (p.120) — não medição.
-12. **Arrecadação potencial com legalização: R$ 12,8 bilhões/ano** (p.121), Teixeira (2016) — **⚠** estudo de 2016 sustentando afirmação de 2024, sem ano-base declarado. **"modelo que já é realidade em 30 países" (p. 121)** (p.121, nota 30) — **⚠** critério não declarado.
+12. **Arrecadação potencial com legalização: R$ 12,8 bilhões/ano** (p.121), Teixeira (2016) — **⚠** estudo de 2016 sustentando afirmação de 2024, sem ano-base declarado. **"modelo que já é realidade em 30 países"** (p.121, nota 30) — **⚠** critério não declarado.
 
 **O que os autores interpretam.**
 - Tese de abertura, não resultado: "A proibição de determinadas drogas psicoativas e a subsequente repressão […] redunda em milhares de mortes por ações violentas" (p.112).
-- Leem a PEC 45/2023 como "um longo pulo em direção ao passado" (p.113), com debate no Senado "não […] em torno de racionalidade, evidências científicas, saúde pública"; concluem que a proibição "não contribui para a melhoria da justiça e equidade social" (p.115), "estimula o tráfico", "gera estigma" e "sustenta o racismo estrutural"; afirmam que é "totalmente ineficaz para fazer diminuir a prevalência" (p.120) — sem série de prevalência citada no bloco.
+- Leem a PEC 45/2023 como "um longo pulo em direção ao passado", com debate no Senado "não […] em torno de racionalidade, evidências científicas, saúde pública" (p.113); concluem que a proibição "não contribui para a melhoria da justiça e equidade social", "estimula o tráfico", "gera estigma" e "sustenta o racismo estrutural" (p.115); afirmam que é "totalmente ineficaz para fazer diminuir a prevalência" (p.120) — sem série de prevalência citada no bloco.
 - Defendem descriminalização e regulação de mercados, com ressalva: "não se defende aqui a legalização irrestrita" (p.121); recomendam critérios objetivos de quantidade e rigor judicial sobre busca domiciliar sem mandado.
 
 **Limites que a própria seção admite.**
@@ -966,7 +976,7 @@ FAIXA=p.77 a p.103 · SECOES=2 · PALAVRAS=1917
 
 ### Nota final do bloco — fecho da seção 10 e Apêndice
 
-- **Seção 10 (p.103-106):** agravos de **lesão autoprovocada em idosos**, Sinan, 2012-2022. Brasil 2022 = **5.511 notificações**, taxa **17,0/100 mil** (cf. p.104, p.105); variações 2012→2022: +400,1% (número) e +246,9% (taxa). Natureza: **notificação** (subnotificação admitida, p.106); microdados de 2022 **preliminares**, coletados em fev/2024. Violência psicológica (PNS 2019): 11,0% idosas não negras, 10,5% negras; homens idosos não negros 4,3% (p.106).
+- **Seção 10 (p.103-106):** agravos de **lesão autoprovocada em idosos**, Sinan, 2012-2022. Brasil 2022 = **5.511 notificações**, taxa **17,0/100 mil** (p.104, p.105); variações 2012→2022: +400,1% (número) e +246,9% (taxa). Natureza: **notificação** (subnotificação admitida, p.106); microdados de 2022 **preliminares**, coletados em fev/2024. Violência psicológica (PNS 2019): 11,0% idosas não negras, 10,5% negras; homens idosos não negros 4,3% (p.106).
 - **Apêndice (p.129):** homicídios ocultos, SIM, metodologia Cerqueira e Lins (2024b); Brasil **5.982 em 2022**, **51.726 no total** (p.129). **Estimativa** de correção, não integrada à seção 11.
 - **Referências (p.121-128):** sustentam as fontes citadas (Cerqueira 2024; Ipea 2023a/2023b; Maciel e Soares 2024; Senappen 2022; Igarapé 2015; Teixeira 2016).
 
@@ -1022,7 +1032,7 @@ próprio, que normaliza formato e distingue número citado de número derivado e
 programa acusou três valores ausentes da fonte: `0,85`, `2,62` e `2,75`. Nenhum era invenção — os três
 eram contas do próprio leitor, escritas como `36,7/43,3 ≈ 0,85`, `6.010/2.290 ≈ 2,62` e `29,7/10,8 ≈ 2,75`.
 O defeito era do verificador, que tratava resultado de conta como se fosse citação; e a correção foi
-ensiná-lo a reconhecer o `≈`. Também foi ele que apontou `p. 144` num documento de 80 páginas — que se
+ensiná-lo a reconhecer o `≈`. Também foi ele que apontou a página 144 num documento de 80 páginas — que se
 revelou página dos *Grundrisse* na edição Carabella, citada em nota por Marini, e não âncora daquele
 livro. Três falsos positivos, três correções no instrumento, nenhuma no dado.
 

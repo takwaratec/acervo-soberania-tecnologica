@@ -5,6 +5,8 @@ fonte_primaria: registro do manifesto Brienza (24 refs citadas)
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
 ---
 
 # Registro: MANESCHY, R. Q.; SARMENTO, C. M. B.; BRIENZA JUNIOR, S.; YARED, J. A. G.; VEIGA, J. B. da (2005)

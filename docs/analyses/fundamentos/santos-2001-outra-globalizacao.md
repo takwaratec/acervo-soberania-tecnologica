@@ -4,15 +4,29 @@ titulo: Por uma outra globalização
 autores: Milton Santos
 ano: 2001
 identificador: ISBN 85-01-05878-5
-estado_documental: curado
-fonte_primaria: PDF integral conferido em acervo privado
+estado_documental: em-revisao-documental
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/milton-outra-globalizacao/original.pdf"
+arquivo_sha256: "928dbc50aaf6693eb155df1a528c13db353492a927ca09b4a5cf7059bbc2cb83"
+arquivo_paginas: 88
+ancoras_verificadas: 6
+motivo_escopo: "leitura geopolítica da desigualdade (Santos)"
+nota_de_ancora: "2026-12-04: leitura ancorada. As tres teses estao na Introducao geral (p.8-9 do PDF): o mundo como fabula, como perversidade e como possibilidade. Sumario com as cinco partes nas pp.3-4; prefacio na p.5."
+escopo_do_eixo: dentro
+paginas_verificadas: "3,4,5,8,9"
+offset_paginacao: 0
+paginas_impressas: "1-88 (PDF: 88 páginas). ATENÇÃO: a paginação impressa do livro difere da do PDF e não tem deslocamento constante — a p.9 do PDF é a p.18 da edição. As citações desta ficha usam a página do PDF e declaram isso."
 ---
 
 # Por uma outra globalização — Milton Santos
 
-> **Síntese:** Milton Santos analisa a globalização como sistema técnico, informacional, financeiro e territorial. Ao distinguir fábula, perversidade e possibilidade, mostra que as mesmas técnicas subordinadas à competição podem ser apropriadas para outros projetos sociais.
+> **Síntese:** Milton Santos analisa a globalização como sistema técnico, informacional, financeiro e territorial. Ao distinguir fábula, perversidade e possibilidade, mostra que as mesmas técnicas subordinadas à competição podem ser apropriadas para outros projetos sociais. A distinção é enunciada assim: «O primeiro seria o mundo tal como nos fazem vê-lo: a globalização como fábula; o segundo seria o mundo tal como ele é: a globalização como perversidade; e o terceiro, o mundo como ele pode ser: uma outra globalização» (p. 9 do PDF).
 
 ## 1. Dados gerais
 

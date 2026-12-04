@@ -1,11 +1,25 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: edicao-publica-conformada
-fonte_primaria: tese de doutorado integral
+estado_documental: em-revisao-documental
+fonte_primaria: "SILIPRANDI, Emma Cademartori. Mulheres e agroecologia: a construção de novos sujeitos políticos na agricultura familiar. 2009. 291 f. Tese (Doutorado em Desenvolvimento Sustentável) — Centro de Desenvolvimento Sustentável, Universidade de Brasília, Brasília, 2009; baixada e lida em 2026-12-04"
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
-identificador: ausente-na-fonte
+identificador: http://repositorio.unb.br/handle/10482/5591
 
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+ancoras_verificadas: 6
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_regime: "binário baixado do Repositório Institucional da UnB em 2026-12-04 (handle 10482/5591, HTTP 200, 292 páginas com camada de texto) e lido integralmente"
+nota_de_ancora: "2026-12-04: leitura ancorada. Capa e folha de rosto nas pp.1-2; ficha catalografica (291 f., orientadora Laura Duarte, co-orientadora Alicia Puleo) na p.3; sumario integral na p.15 — Introducao p.16, capitulo 1 Mulheres como sujeitos politicos p.38."
+regime_de_custodia: pagina-de-original
+escopo_do_eixo: dentro
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2009-siliprandi-mulheres-agroecologia/original.pdf"
+arquivo_sha256: "729d03a9dc40c4b5ffa52dd953d30456246d6f2224f1f757de0ffb294ea31d0a"
+arquivo_paginas: 292
+paginas_verificadas: "1,2,3,15,16,38"
+offset_paginacao: 0
+paginas_impressas: "1-291 (PDF: 292 páginas)"
 ---
 
 # Siliprandi (2009) — Mulheres e agroecologia: a construção de novos sujeitos políticos na agricultura familiar

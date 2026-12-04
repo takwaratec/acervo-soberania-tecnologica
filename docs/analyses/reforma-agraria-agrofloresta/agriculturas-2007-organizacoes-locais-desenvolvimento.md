@@ -1,16 +1,31 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: edicao-publica-conformada
+estado_documental: em-revisao-documental
 fonte_primaria: revista integral em numero tematico
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
 
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 36
+ancoras_verificadas: 5
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
+nota_de_ancora: "2026-12-04: leitura ancorada. Sumario integral conferido na p.3; editorial de Eugenio Ferrari na p.4; os agentes agroflorestais indigenas do Acre (Bianchini e Bianchini) na p.18; a experiencia de (des)envolvimento local na Zona da Mata na p.24; as cisterneiras do Rio Grande do Norte, de Conceicao Dantas, na p.28."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/04-revista-agriculturas-v-4-n-2-jul-2007-or-revista-agriculturas-v-4-n-2-jul-2007-organizacoes.pdf"
+regime_de_custodia: pagina-de-original
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+arquivo_sha256: "3d3ea023cdbe583d78ebecb384116a7106e3f8713ce16aafeed991f9d8f5b035"
+paginas_verificadas: "3,4,18,24,28"
+offset_paginacao: 0
+paginas_impressas: "1-36 (PDF: 36 páginas)"
 ---
 
 # Revista Agriculturas, v. 4, n. 2 (jul. 2007) — Organizações locais na promoção do desenvolvimento
 
-> **Resumo:** Número temático da revista Agriculturas dedicado a organizações locais, cooperativas, redes de produtores e formas associativas no desenvolvimento rural; inclui textos sobre Agentes Agroflorestais Indígenas e desenvolvimento local na Zona da Mata.
+> **Resumo:** Número temático da revista Agriculturas dedicado a organizações locais, cooperativas, redes de produtores e formas associativas no desenvolvimento rural; inclui textos sobre os agentes agroflorestais indígenas do Acre (p. 18) e a experiência de (des)envolvimento local na Zona da Mata (p. 24), além dos piquizeiros na Chapada do Araripe (p. 21) e das cisterneiras do Rio Grande do Norte (p. 28).
 
 ## 1. Dados gerais
 

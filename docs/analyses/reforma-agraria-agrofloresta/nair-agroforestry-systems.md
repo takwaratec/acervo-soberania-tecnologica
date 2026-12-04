@@ -1,11 +1,13 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: autor/obra agrofloresta
+fonte_primaria: "referência bibliográfica; obra não consultada"
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
 
+regime_de_custodia: referencia-bibliografica
+nota_de_regime: "A ficha declarava autor/obra agrofloresta, que não é fonte."
 ---
 
 # P. K. R. Nair — Agroforestry Systems

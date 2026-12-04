@@ -26,6 +26,13 @@ palavras_chave:
   - reassentamento
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-scott-retiradas-triunfais-deslocados/original.pdf"
+arquivo_sha256: "6d0833bb3ef287f751ea8f992641e31cef3a347d736018b341dc1bc425c78cec"
+arquivo_paginas: 20
+motivo_escopo: "deslocamento forçado é desigualdade como objeto"
+escopo_do_eixo: dentro
 ---
 
 # Ficha GOA-004: Retiradas triunfais e populações deslocadas por projetos de desenvolvimento (Scott, 2025)
