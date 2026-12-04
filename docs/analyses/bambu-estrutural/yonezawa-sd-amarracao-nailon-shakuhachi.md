@@ -21,9 +21,9 @@ palavras_chave:
 data_revisao: 2026-12-03
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "captura web integral em 2026-12-03 — http://yonezawa.art.coocan.jp/shuuri-tejun.htm"
-hash_sha256: "ce1cc73c994051c37d7a0c0fafd45e688ca9b3c78a04f917261bef8a6249832e"
-fonte_bytes: 9207
-custodia: "texto capturado no próprio registro; a página não foi baixada como PDF e pode mudar ou sair do ar"
+hash_sha256: "34f35d1eb97b429e17196c1967445552dfd9bf9fe94e3e090f65c536a483676d"
+fonte_bytes: 12997
+custodia: "HTML da página capturado com curl em 2026-12-04 (sha256 34f35d1eb97b429e…, 12997 bytes), custodiado em 00_CUSTODIA_R4/bambu-estrutural-artigo-20261203/recaptura-20261204; a página pode mudar ou sair do ar"
 natureza: "nota-tecnica-de-oficio — não é estudo, não mede, prescreve procedimento"
 declaracao_ia: "produção assistida por inteligência artificial; a leitura da fonte em japonês e a decisão de custodiar são humanas"
 ---
