@@ -1,3 +1,9 @@
-números afirmados conferidos: 699 · que não aparecem nas linhas da SUA citação: 0
+números afirmados conferidos: 932 · que não aparecem nas linhas da SUA citação: 0
+  AVISO: 1,3 (linhas [4081, 4082, 4083]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 1,3 (linhas [4084]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
 
 OK — todo número com forma de dado está na linha citada da sua própria cláusula.

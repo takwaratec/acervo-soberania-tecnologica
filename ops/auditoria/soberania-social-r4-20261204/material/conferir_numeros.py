@@ -30,9 +30,17 @@ AQUI = Path(__file__).resolve().parent
 # Um parêntese pode listar VÁRIOS intervalos ("cf. l. 5623–5624 e l. 5720–5723"). Tratar cada um como
 # citação separada fazia a cláusula ser medida só contra o primeiro — falso vermelho.
 CIT = re.compile(
-    r"\((?:cf\.\s*)?l\.[^)]*\)"          # grupo: (cf. l. A e l. B)
+    r"\((?:cf\.\s*)?(?:cap\.\s*)?l\.[^)]*\)"   # grupo: (cf. l. A e l. B) · (cf. cap. l. A–B)
     r"|(?:cf\.\s*)?l\.\s?[\d,\s\u2013\u2014-]+")  # solto: cf. l. A
 NUM = re.compile(r"\d+\.\d{3}|\d+,\d+|\b\d{2,}\b")
+# Algarismo único também é dado quando vem com unidade ("5%", "3 mil", "2 d."). Antes passava sem
+# conferência: brecha apontada na rodada 7.
+NUM_UNITARIO = re.compile(
+    r"\b\d\b(?=\s*(?:%|por cento|mil|milh\u00e3o|milh\u00f5es|conto|contos|d\.| libras|d\u00f3lares"
+    r"|toneladas|cruzeiros|anos))", re.I)
+# Faixa de citação longa demais deixa de ser âncora e passa a ser carimbo: era o caso de l. 6534-7502
+# (968 linhas), que "provava" qualquer coisa. Acima disso o script avisa.
+FAIXA_MAXIMA = 60
 ANO = re.compile(r"(1[5-9]|20)\d\d")
 # Referência bibliográfica/metaliterária não é dado afirmado.
 REF = re.compile(
@@ -73,6 +81,22 @@ def _por_extenso(v: str) -> list[str]:
     return [f for f in (EXTENSO.get(n), EXTENSO_EN.get(n)) if f]
 
 
+def _variantes(v: str) -> list[str]:
+    """Formas do MESMO número que a digitalização pode ter produzido.
+
+    O extrato de Furtado escreve decimal com ponto ("12.1 por cento", "13.9 por cento") e às vezes perde
+    a vírgula de vez ("453" para 45,3). Só essas duas variantes são aceitas, e a segunda exige [sic] na
+    ficha. Nada de comparar sem pontuação em geral: "1,3" casando com "13 mil" é outro número.
+    """
+    formas = [v]
+    if "," in v:
+        formas.append(v.replace(",", "."))                      # ponto decimal
+    if "." in v and "," not in v:
+        formas.append(v.replace(".", ""))                       # 11.200 -> 11200
+        formas.append(v.replace(".", ","))                      # 11.200 -> 11,200 (padrão inglês)
+    return formas
+
+
 def _palavra(texto: str, forma: str) -> bool:
     """Casamento com limite de palavra: 'cem' não casa dentro de 'trezentos e cinquenta'."""
     return re.search(r"(?<![a-z0-9])" + re.escape(_sem_acento(forma)) + r"(?![a-z0-9])",
@@ -80,11 +104,13 @@ def _palavra(texto: str, forma: str) -> bool:
 
 
 # Número que a PRÓPRIA ficha declara como cálculo seu não é citação do autor: não tem linha onde estar.
-CALCULO = re.compile(r"c[aá]lculo\s+(?:nosso|desta ficha|do eixo)|derivad[oa] de|calculad[oa] a partir", re.I)
+# Só o número IMEDIATAMENTE seguido da declaração é dispensado. Olhar 80 caracteres adiante dispensava
+# também o 127% que vinha antes na mesma frase (rodada 7).
+CALCULO = re.compile(r"^\s*(?:%|por cento)?\s*(?:\u00e9|s\u00e3o|foi|foram)?\s*c[aá]lculo", re.I)
 
 
 def _calculo(txt: str, m: re.Match) -> bool:
-    return CALCULO.search(txt[m.start():m.end() + 80]) is not None
+    return CALCULO.search(txt[m.end():m.end() + 40]) is not None
 
 
 def _referencia(txt: str, m: re.Match) -> bool:
@@ -160,6 +186,7 @@ def main() -> int:
 
     conferidos = 0
     achados: list[tuple[str, list[int], str]] = []
+    avisos: list[str] = []
 
     for par in [p for p in corpo.split("\n\n") if len(p.strip()) > 80]:
         # Segmenta pelas citações: cada trecho de texto é medido contra a citação que o FECHA.
@@ -177,16 +204,29 @@ def main() -> int:
             linhas = {l for l in expandir(citacao) if 1 <= l <= max_linha}
             if not linhas:
                 continue
+            if len(linhas) > FAIXA_MAXIMA and "cap." not in citacao:
+                avisos.append(f"faixa larga em \"{citacao.strip()}\": {len(linhas)} linhas "
+                              f"(acima de {FAIXA_MAXIMA} a citação deixa de ser âncora)")
             citado = " ".join(por_linha.get(l, "") for l in sorted(linhas))
-            for m in NUM.finditer(texto):
+            for m in list(NUM.finditer(texto)) + list(NUM_UNITARIO.finditer(texto)):
                 v = m.group(0)
                 if ANO.fullmatch(v) or _referencia(texto, m) or _calculo(texto, m):
                     continue
                 if re.fullmatch(r"\d{1,3}", v) and int(v) in linhas:
                     continue
                 conferidos += 1
-                if v in citado or flat(v) in flat(citado):     # variantes: 45,3 -> 453
+                if any(x in citado for x in _variantes(v)):
                     continue
+                # vírgula perdida na extração: aceita só com [sic] declarado no ponto
+                if "," in v and v.replace(",", "") in citado and re.search(
+                        r"\[sic", texto[m.end():m.end() + 40], re.I):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): vírgula perdida no extrato, "
+                                  f"com [sic] declarado")
+                    continue
+                # Formato de milhar (11.200 -> 11200) é tipografia, não conteúdo: só isso é aceito
+                # sem pontuação. Vírgula decimal NÃO: "1,3" casando com "13 mil" é coincidência, não
+                # prova — e era por aí que o instrumento aprovava o que não devia.
+
                 if any(_palavra(citado, f) for f in _por_extenso(v)):
                     continue
                 achados.append((v, sorted(linhas)[:5], re.sub(r"\s+", " ", texto)[:110]))
@@ -195,6 +235,8 @@ def main() -> int:
           f"que não aparecem nas linhas da SUA citação: {len(achados)}")
     for v, ls, ctx in achados:
         print(f"  - {v} (linhas {ls}): {ctx}")
+    for a in avisos:
+        print(f"  AVISO: {a}")
     if achados:
         print("\nFALHA — número afirmado sem lastro na linha citada para aquela cláusula.")
         return 1
