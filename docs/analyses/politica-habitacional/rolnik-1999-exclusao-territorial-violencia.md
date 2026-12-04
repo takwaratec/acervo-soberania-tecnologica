@@ -1,6 +1,6 @@
 ---
 tipo_documental: ficha-cientifica
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 titulo: "Exclusão territorial e violência"
 autor: "Raquel Rolnik"
 afiliação: "Professora de Planejamento e Coordenadora do curso de mestrado em urbanismo da PUC–Campinas"
@@ -17,6 +17,8 @@ data_revisao: 2026-08-30
 responsavel_curadoria: "Fabio Takwara"
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Ficha — Exclusão territorial e violência

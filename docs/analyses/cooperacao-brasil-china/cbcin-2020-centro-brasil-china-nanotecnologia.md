@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "Centro Brasil-China de Pesquisa e Inovação em Nanotecnologia (CBCIN, 2020)"
 document_type: ficha-documental
@@ -12,6 +12,8 @@ documentary_status: homologada-com-restricoes
 bamboo_relevance: "sem relevância setorial para bambu — cooperação em nanotecnologia, útil apenas como benchmark institucional"
 public_provenance: "Ministério da Ciência, Tecnologia e Inovações (MCTI), Secretaria de Empreendedorismo e Inovação. ISBN 978-85-88063-68-6. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 > **Restrição:** O documento descreve execução tecnológica (projetos, visitas, fabricação no exterior) sem demonstrar absorção industrial no Brasil.

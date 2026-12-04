@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-cientifica
 natureza_fonte: artigo científico teórico-interpretativo
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 titulo: "O meio construído e as cidades na obra de Jane Jacobs"
 autor: "Edilson Luis de Oliveira"
 instituicao: "Programa de Pós-graduação em Geografia, Universidade Estadual de Londrina (UEL)"
@@ -18,6 +18,8 @@ fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Ficha — O meio construído e as cidades na obra de Jane Jacobs

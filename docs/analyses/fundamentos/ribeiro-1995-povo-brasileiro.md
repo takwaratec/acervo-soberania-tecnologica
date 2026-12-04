@@ -5,12 +5,14 @@ autores: Darcy Ribeiro
 ano: 1995
 identificador: ausente-na-fonte
 proveniencia: segunda edição integral conferida em recurso digital de curso da Universidade de São Paulo; arquivo não redistribuído
-estado_documental: curado
+estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido em acervo privado
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
 regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # O povo brasileiro — Darcy Ribeiro
