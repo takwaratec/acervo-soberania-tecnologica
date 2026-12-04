@@ -1,0 +1,33 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-04",
+  "descricao": "Índice das atas de decisão do acervo. Cada ata é um ato de autoridade registrado; o campo governa o objeto, não o contrário. Este índice existe para que uma decisão não fique só dentro das fichas que ela afeta.",
+  "atas": [
+    {
+      "ata_id": "ATA-2026-12-04-REVISAO-R4",
+      "arquivo": "governanca/decisoes/ATA-2026-12-04-REVISAO-R4.md",
+      "data": "2026-12-04",
+      "autoridade": "FABIO_SOBERANO",
+      "registrou": "REGENCIA",
+      "estado": "VIGENTE",
+      "assunto": "Todo o acervo do Release 1 é revisto pela régua R4; reabrir ficha homologada é política permanente.",
+      "efeitos": [
+        "homologado-documentalmente deixa de ser estado terminal no acervo",
+        "toda ficha homologada por régua anterior passa por reavaliação R4",
+        "custódia obrigatória de tudo que for citado"
+      ],
+      "medicao_na_data": {
+        "base": "origin/main 75200a01",
+        "fichas_com_estado": 574,
+        "equivalente_a_homologado_reabertas": 101,
+        "em_revisao_documental": 439,
+        "protegido_privado": 20,
+        "historico": 14
+      },
+      "revoga": [],
+      "substitui_como_registro": [
+        "campo repasse_r4 isolado em front matter de fichas (branch hermes/cupulas-geodesicas-corpus-20261128-r1)"
+      ]
+    }
+  ]
+}
