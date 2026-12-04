@@ -29,7 +29,7 @@ arquivo_paginas: 348
 regime_de_custodia: linha-de-extrato
 nota_de_regime: "2026-12-04: corrigido o binario. O arquivo_caminho anterior apontava para um artigo de Celia Abele (2024) SOBRE Rousseau e Graeber & Wengrow — nao para o Discurso. Agora aponta para o PDF do Discurso de 1755 (348 p.) e para a transcricao de onde saem as linhas. Regime correto: ancoragem por LINHA, nao por pagina."
 ancoras_verificadas: 254
-nota_de_ancora: "2026-12-04: 215 blocos do extrato cobrem l.1-l.254. Conferida a citacao central: l.106 traz a frase do cercado e, na mesma linha, os crimes e guerras que a ficha registra. O campo de blocos estava declarado como 794 e 247 em pontos diferentes; o numero real e 215."
+nota_de_ancora: "2026-12-04: as secoes sao declaradas pela linha do MARCADOR no extrato (l.1 PRÉFACE, l.23 PREMIÈRE PARTIE, l.102 SECONDE PARTIE, l.171 NOTES), nao por estimativa — linha em branco no original nao tem texto no extrato e citar numero vazio nao era conferivel."
 paginas_verificadas: ""
 arquivo_transcricao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1755-discours-inegalite.transcricao.txt"
 arquivo_extracao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/ROUSSEAU-1755.json"
@@ -62,13 +62,13 @@ objeções (a carta a Voltaire, a resposta a Charles Bordes) não foram conferid
 
 ## 2. Estrutura e organização
 
-**Prefácio (l.4–22).** O conhecimento do homem como problema; Glauco; a crítica circular ao direito
+**Prefácio (l.1–22).** O conhecimento do homem como problema; Glauco; a crítica circular ao direito
 natural; e a declaração de que se busca o homem anterior às instituições.
 
-**Primeira Parte (l.39–101).** O estado de natureza: o homem físico, o agente livre, a perfectibilidade,
+**Primeira Parte (l.23–101).** O estado de natureza: o homem físico, o agente livre, a perfectibilidade,
 a piedade natural, a linguagem como dificuldade insolúvel, e a recusa de Hobbes.
 
-**Segunda Parte (l.105–168).** Metalurgia e agricultura; o cercamento; a desigualdade de combinação; a
+**Segunda Parte (l.102–170).** Metalurgia e agricultura; o cercamento; a desigualdade de combinação; a
 guerra de todos; o pacto fraudulento dos ricos; e o círculo completo do despotismo.
 
 **Notas (l.171–254).** Erudição de apoio com conteúdo teórico: Herodoto, o bipedismo, Buffon, a réplica a

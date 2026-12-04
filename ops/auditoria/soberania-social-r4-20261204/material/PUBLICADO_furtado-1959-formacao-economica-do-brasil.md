@@ -19,7 +19,7 @@ data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
 regime_de_custodia: custodia-parcial
-nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia em linha-de-extrato. Ligada a conferencia contra o extrato, apareceram 1.150 citacoes de linha acima de l.9170 — o extrato em custodia tem 9.170 blocos contiguos e termina na p.266, ultima do volume. Sao 13 paragrafos de 285, marcados com †: cinco deles nao tem nenhuma ancora dentro do extrato. Nada foi apagado nem reescrito por estimativa; o que nao se prova contra a custodia fica declarado. Regime rebaixado de linha-de-extrato para custodia-parcial por isso."
+nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia em linha-de-extrato. Ligada a conferencia contra o extrato, apareceram 45 citacoes de linha (1.150 numeros de linha distintos) acima de l.9170 — o extrato em custodia tem 9.170 blocos contiguos e termina na p.266, ultima do volume. Sao 13 paragrafos de 285, marcados com †: cinco deles nao tem nenhuma ancora dentro do extrato. Nada foi apagado nem reescrito por estimativa; o que nao se prova contra a custodia fica declarado. Regime rebaixado de linha-de-extrato para custodia-parcial por isso."
 arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
 arquivo_sha256: "9b616675c8a013a5201d0151c37cbdb716b9dafdb363dbc298041e044ccbd02c"
 arquivo_paginas: 267
@@ -30,6 +30,7 @@ nota_de_ancora: "2026-12-04: dez citacoes de linha conferidas por leitura contra
 divergencia_de_versoes: "2026-12-04: existem duas versoes desta ficha. A da main (03/12) ancora corretamente — a cobertura media dos trechos citados pela ancora e 0,109 contra 0,000 da versao de 04/12, que reescreveu os numeros de linha e passou a apontar para trechos alheios (a frase sobre o nucleo manufatureiro, que esta em l.3188-3230, foi apontada em l.3697, que trata de financiamento de deficit). O corpo desta versao e o da main; o front matter de custodia e o unico acrescimo."
 
 linhas_nao_custodiadas: "9171-10526"
+citacoes_fora_da_custodia: 45
 marcas_dagger: 13
 paragrafos_sem_ancora_no_extrato: 5
 ---

@@ -242,6 +242,7 @@ for campo, esperado in [("obras_citadas", len(citadas)),
 # ---------------------------------------------------------------------------------------
 problemas_linha: list[str] = []
 avisos_linha: list[str] = []
+dispensa: list[tuple[str, int, int]] = []
 medido_linhas: dict[str, int] = {}
 medido_trechos: dict[str, tuple[int, int]] = {}
 
@@ -319,6 +320,9 @@ for f in arquivos_ficha:
 
     corpo_f = re.sub(r"^---\n.*?\n---\n", "", txtf, count=1, flags=re.S)
     inexistentes: list[int] = []
+    dispensadas_citadas: set[int] = set()
+    linhas_em_branco: list[int] = []
+    n_dispensadas = 0
     sem_trecho: list[str] = []
     n_cit = n_trechos = 0
     for par in [p for p in corpo_f.split("\n\n") if len(p.strip()) > 80]:
@@ -327,12 +331,47 @@ for f in arquivos_ficha:
             continue
         linhas: list[int] = []
         for trecho in achados:
-            for l in _expandir("l." + trecho):
+            for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", trecho):
+                faixa = re.search(r"[\u2013\u2014-]", tk)
+                if faixa:
+                    a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+                    faixa_ls = list(range(int(a), int(b) + 1))
+                    presentes = [x for x in faixa_ls if x in por_linha]
+                    n_cit += 1
+                    if presentes:
+                        linhas.extend(presentes)
+                        # Fronteira = fora do INTERVALO do extrato. Linha em branco DENTRO do
+                        # intervalo e fato do original (o extrato guarda so linha com texto), e
+                        # faixa que cobre linha em branco e citacao normal.
+                        fora = [x for x in faixa_ls if x > max_linha or x < 1]
+                        if fora:
+                            if all(x in declaradas_nao for x in fora):
+                                dispensadas_citadas.update(fora)
+                                n_dispensadas += 1
+                            else:
+                                inexistentes.append(fora[0])
+                    elif faixa_ls and all(x in declaradas_nao for x in faixa_ls):
+                        # faixa inteira dentro do que a ficha declara fora da custodia
+                        dispensadas_citadas.update(faixa_ls)
+                        n_dispensadas += 1
+                    else:
+                        inexistentes.append(int(a))
+                    continue
+                l = int(tk)
                 n_cit += 1
+                # citacao de UMA linha tem de existir. Faixa nao: linha em branco no
+                # original nao tem texto no extrato e isso nao e defeito da ficha.
                 if l > max_linha or l < 1:
+                    # fora do intervalo do extrato: so vale se declarado
                     if l in declaradas_nao:
+                        dispensadas_citadas.add(l)
+                        n_dispensadas += 1
                         continue
                     inexistentes.append(l)
+                elif l not in por_linha:
+                    # linha em branco no original: citacao sem texto para conferir. Nao e
+                    # fabricacao, mas tambem nao e prova — vai para aviso, com contagem.
+                    linhas_em_branco.append(l)
                 else:
                     linhas.append(l)
         # o que e conferivel: trecho literal entre aspas tem de estar na linha citada
@@ -355,8 +394,25 @@ for f in arquivos_ficha:
         problemas_linha.append(
             f"{f.parent.name}/{f.name}: {len(set(inexistentes))} linha(s) citada(s) fora do extrato de "
             f"{max_linha} linhas e fora de linhas_nao_custodiadas (ex.: {sorted(set(inexistentes))[:5]})")
-    if declaradas_nao and not inexistentes:
-        medido_linhas[f.name + " · declaradas fora da custodia"] = len(declaradas_nao)
+    if dispensadas_citadas:
+        # A dispensa nao pode ser faixa auto-declarada. Ela e CONFERIDA contra a contagem
+        # que a ficha declara: se o numero nao fechar, e falha (nao aviso).
+        decl_n = re.search(r"^citacoes_fora_da_custodia:\s*(\d+)", fmf, re.M)
+        if not decl_n:
+            problemas_linha.append(
+                f"{f.parent.name}/{f.name}: {n_dispensadas} citacao(oes) dispensada(s) por "
+                "linhas_nao_custodiadas sem o campo citacoes_fora_da_custodia declarando quantas sao")
+        elif int(decl_n.group(1)) != n_dispensadas:
+            problemas_linha.append(
+                f"{f.parent.name}/{f.name}: citacoes_fora_da_custodia declara {decl_n.group(1)} "
+                f"e a medicao encontra {n_dispensadas} citacao(oes) — a faixa declarada nao "
+                "fecha com o uso que a ficha faz dela")
+        # e o veredito do portao nao pode ser PASS enquanto houver dispensa
+        dispensa.append((f.name, n_dispensadas, n_cit))
+    if linhas_em_branco:
+        avisos_linha.append(
+            f"{f.parent.name}/{f.name}: {len(set(linhas_em_branco))} citacao(oes) apontam linha em branco no "
+            f"extrato (ex.: {sorted(set(linhas_em_branco))[:5]}) — sem texto para conferir")
     if sem_trecho:
         # NAO e falha: o comparador de trecho literal tem falso positivo conhecido —
         # captura o texto ENTRE duas aspas quando a ficha usa aspas compostas, e trecho
@@ -377,11 +433,23 @@ for f in arquivos_ficha:
 print(f"linhas de extrato medidas: {len(medido_linhas)} ficha(s) · "
       f"{sum(medido_linhas.values())} citacoes de linha · "
       f"{sum(a for a, b in medido_trechos.values())} trechos literais conferidos contra o extrato")
+for nome_f, n_disp, total_f in dispensa:
+    print(f"  DISPENSA: {nome_f}: {n_disp} citacao(oes) fora da custodia por declaracao, de {total_f} "
+          f"citacoes no total — o veredito deste portao nao pode ser PASS")
 for al_ in avisos_linha:
     print("  LINHA-AVISO:", al_)
 for pl in problemas_linha:
     print("  LINHA:", pl)
 falhas.extend(f"linha: {pl}" for pl in problemas_linha)
+if dispensa:
+    # Regra: dispensa declarada impede PASS. O portao mede o que pode provar; o que a ficha
+    # dispensa fica fora da prova, e veredito que ignora isso e o fail-open que a auditoria
+    # apontou duas vezes.
+    veredito_limitado = (
+        f"dispensa declarada em {len(dispensa)} ficha(s) "
+        f"({sum(d[1] for d in dispensa)} citacoes) — sem manifesto independente, o maximo e PARTIAL")
+else:
+    veredito_limitado = ""
 
 if "--registro" in sys.argv:
     destino = Path(sys.argv[sys.argv.index("--registro") + 1])
@@ -400,7 +468,9 @@ if "--registro" in sys.argv:
             "obras_citadas": sorted(citadas),
         "citadas_por_regime": {k: sorted(v) for k, v in por_regime.items()},
         },
-        "veredito": "PASS" if not falhas else "FALHA",
+        "veredito": ("FALHA" if falhas else ("PARTIAL" if dispensa else "PASS")),
+        "dispensa": [{"ficha": nome_f, "linhas_dispensadas": n_disp, "citacoes_no_total": total_f}
+                     for nome_f, n_disp, total_f in dispensa],
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"registro: {destino.name}")
 
@@ -420,4 +490,13 @@ if falhas:
     for f in falhas:
         print("  -", f)
     sys.exit(1)
-print("\nPASS — toda obra citada é citável e toda página foi provada")
+if dispensa:
+    print(f"\nPARTIAL — {veredito_limitado}. O que o portao provou: pagina de original conferida e linha"
+          f" existente no extrato. O que ele NAO prova: as linhas dispensadas por declaracao.")
+else:
+    print("\nPASS — toda obra citada é citável e toda página foi provada")
+
+if dispensa:
+    # rc=2 e PARTIAL, nao rc=0: dispensa declarada nao e "verde". CI que leia rc=0 como
+    # aprovacao veria PASS onde ha prova incompleta.
+    sys.exit(2)

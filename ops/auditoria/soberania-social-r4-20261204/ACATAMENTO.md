@@ -98,7 +98,7 @@ Correção, medida:
   *entre* duas aspas quando a ficha usa aspas compostas, e trecho traduzido pelo autor não existe no original.
   Reprovar por isso produziria 219 falhas falsas e desligaria o instrumento. Fica como aviso, com a limitação
   declarada — e é por isso que o `PASS` continua **sem** significar «toda citação conferida».
-- **O que o portão agora pega, e não pegava**: 1.150 citações de linha do Furtado apontavam para l.9171–l.10526
+- **O que o portão agora pega, e não pegava**: 45 citações de linha do Furtado (cobrindo 1.150 números distintos) apontavam para l.9171–l.10526
   num extrato que tem 9.170 blocos contíguos e termina na última página (p. 266). Nenhum instrumento olhava
   isso, e eu tinha dado `PASS`.
 
@@ -106,9 +106,9 @@ Correção, medida:
 
 | controle | entrada | resultado |
 |---|---|---|
-| N1 | ficha canônica, sem alteração | **rc=0** · PASS · 13 † declarados |
+| N1 | ficha canônica, sem alteração | **rc=2** · PARTIAL · dispensa de 45 citações declarada |
 | N2 | corpo de 04/12 com o front matter de hoje | **rc=1** · 809 linhas fora do extrato; 537/538 trechos não localizados |
-| N3 | `linhas_nao_custodiadas` removido da ficha canônica | **rc=1** · 1.150 linhas fora do extrato |
+| N3 | `linhas_nao_custodiadas` removido da ficha canônica | **rc=1** · 1.150 números citados fora do extrato |
 
 ## ACHADO 9 — rename do Siliprandi não verificável · CORRIGIR · CONTRADITO
 
@@ -130,7 +130,7 @@ pendência declarada, não como conserto desta PR.
 
 ## O que eu não consegui fechar
 
-- **1.150 citações de linha do Furtado fora do extrato.** Não reancorei: reancorar exige localizar cada
+- **45 citações de linha do Furtado fora do extrato**, cobrindo 1.150 números distintos. Não reancorei: reancorar exige localizar cada
   afirmação no texto, e fazer isso por estimativa seria pior que declarar. As 13 fichas… os 13 parágrafos estão
   marcados com †, o regime caiu para `custodia-parcial`, e a faixa está declarada em `linhas_nao_custodiadas`.
 - **Correspondência de trecho literal** segue medida e reportada, não imposta. Instrumento que reprova ficha
@@ -145,3 +145,43 @@ apontou era uma correção, não uma perda.
 
 O achado 8 é o que justifica a rodada inteira: o instrumento que eu apresentei como prova media forma, e a
 descrição que eu escrevi deixava a impressão de que media conteúdo.
+
+
+---
+
+# Adendo — segunda e terceira rodadas (o que eu ainda errei)
+
+## Rodada 2: 6 RESOLVIDO, 3 PARCIAL, 1 NAO_RESOLVIDO — e a causa era sempre a mesma
+
+`FURO_8` voltou **NAO_RESOLVIDO (fail-open)** com a evidência `material/portao_custodia_e_citacao.py:24–28,
+69–74 não carrega arquivo_extracao`. **Procedia.** Eu endureci o portão no repositório e **empacotei a cópia
+anterior**. O auditor auditou a cópia certa de um arquivo errado.
+
+Mesma raiz nos três parciais: `ESCOPO_DA_PR.md` citado e ausente; `CUSTODIA_E_CITACAO_EIXO.json` e
+`PROVA_CITACOES.json`, que o instrumento exige e que nunca viajaram — foi por isso que a primeira rodada
+recebeu `FileNotFoundError`; e a `nota_de_ancora` do Rousseau, que eu afirmei existir e não existia.
+
+Correção de classe, não de item: **`conferir_pacote.py`**, que falha quando uma cópia em `material/` diverge
+do original, quando um objeto publicado diverge, e quando o instrumento não implementa a conferência de linha.
+
+## Rodada 3: três objeções ao portão, todas aceitas
+
+1. **faixaauto-declarada dispensava tudo e ainda dava PASS.** Correção: dispensa declarada **impede PASS** — o
+   portão devolve `PARTIAL` com `rc=2`, e a saída identifica a ficha, quantas citações e sobre quantas;
+2. **o código só via linha acima do máximo, não linha ausente dentro do limite.** Correção: a citação de uma
+   linha passa a ser testada contra o extrato inteiro, não contra `max_linha`;
+3. **o total dispensado não aparecia identificado.** Correção: linha `DISPENSA:` própria, e o campo
+   `citacoes_fora_da_custodia` na ficha tem de bater com a medção — declarar número errado é falha.
+
+E a medição corrigiu o meu próprio número: **não são 1.150 citações, são 45** — as 1.150 eram a expansão das
+faixas dentro delas. O número certo está publicado na ficha, no corpo (`†`) e na nota de regime.
+
+## O que continua aberto, e por que eu não fecho sozinho
+
+**45 citações de 13 parágrafos continuam sem âncora verificável no extrato.** Reancorar exige localizar cada
+afirmação no texto — e fazer isso por inferência é reintroduzir exatamente o defeito que a auditoria pegou.
+Ficam declaradas, com `†` no corpo, regime `custodia-parcial` e veredito `PARTIAL`. Fechar exige uma rodada
+dedicada a esses 13 parágrafos, com o texto aberto lado a lado.
+
+**A ficha do Rousseau 1762 e do IPEA** seguem com canonicidade apoiada em medição minha, não reproduzida —
+declarado no `ACATAMENTO`, sem extrato no pacote.
