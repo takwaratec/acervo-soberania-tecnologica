@@ -1,0 +1,453 @@
+{
+  "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+  "versao": "2.0.0",
+  "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
+  "status": "ABERTO",
+  "gerado_utc": "2026-12-04T19:32:18+00:00",
+  "tipo": "CONTEUDO",
+  "frente": "cupulas",
+  "autoridade": "FABIO (soberano) — pedido verbal em 2026-12-04: preparar pacote para auditoria externa do GPT-Sol",
+  "alvo_branch": "hermes/cupulas-auditoria-sol-20261204",
+  "alvo_commit": "33cfd717eac2c1f0e213017127ea3c434b69ee80",
+  "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
+  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit, se houver: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes e do indice SELOS.md.",
+  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa e das treze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Nenhum numero foi conferido contra o artigo original por quem escreveu o texto alem do que as fichas transcrevem — e exatamente isso que se pede a voce.",
+  "pedido_do_soberano": "O Soberano revisou o estado da arte v7 e pediu pacote para auditoria externa do GPT-Sol, que so tem acesso ao GitHub.",
+  "objeto": {
+    "estado_da_arte_md": "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md",
+    "estado_da_arte_html": "docs/analyses/cupulas-geodesicas/estado-da-arte.html",
+    "fichas": "docs/analyses/cupulas-geodesicas/fichas/",
+    "unidades": "docs/analyses/cupulas-geodesicas/unidades/ — 83 unidades ancoradas com pagina",
+    "relatorio_de_corpus": "docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md e 09-retrato-do-corpus.md",
+    "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
+  },
+  "estado_declarado": {
+    "fichas": "12 em homologado-documentalmente e 1 (Minke) em em-revisao-documental: homologacao interna e ato declarado do soberano, nao leitura medida por par",
+    "estado_da_arte": "v7 em prosa, tres partes (prosa, glossario A-H, bibliografia ABNT com 24 entradas), 10.640 palavras na pagina",
+    "homologacao_automatica": false,
+    "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria. Se voce apontar furo material, o estado reverte para ficha-em-revisao.",
+    "a_agenda_de_pesquisa_e_declarada_como_agenda": "A secao sobre conexao semiflexivel apresenta PROGRAMA DE PESQUISA do proprio autor, sem ensaio de laboratorio. O texto declara isso na primeira linha da secao e na nota de leitura. Nao e resultado, e nao deve ser julgado como resultado."
+  },
+  "pergunta": "As afirmacoes do estado da arte e das treze fichas sao fielmente sustentadas pelas fontes custodiadas neste pacote, e o que nao esta medido esta declarado como tal?",
+  "parte_1_perguntas": [
+    {
+      "id": "Q1",
+      "pergunta": "Cada uma das 24 referencias da bibliografia ABNT existe, e identificavel pelo que o texto declara (autor, ano, titulo, veiculo) e corresponde a uma fonte real?",
+      "arquivo": "16-estado-da-arte-em-prosa.md, secao Referencias, mais as fichas em fichas/",
+      "criterio": "Para cada referencia: o documento existe; autor/ano/titulo/veiculo declarados correspondem ao documento; DOI ou identificador, quando ausente, esta declarado como lacuna em vez de inventado. Referencia que nao corresponde a documento real e furo material."
+    },
+    {
+      "id": "Q2",
+      "pergunta": "Cada marca de ancora no corpo aponta para a ficha certa, e a pagina declarada contem o trecho?",
+      "arquivo": "16-estado-da-arte-em-prosa.md + fichas/ + unidades/*.unidades.json",
+      "criterio": "Abra a ficha citada, localize a pagina declarada e verifique se o numero e o sujeito sao os da fonte. Esta frente ja teve caso de ancora apontando para ficha de OUTRA gaveta (krause-2009, de bambu, citada em texto de cupulas) — ainda que corrigido, o padrao de erro existe e deve ser procurado."
+    },
+    {
+      "id": "Q3",
+      "pergunta": "Cada numero do texto confere com o documento que o texto lhe atribui — e o SUJEITO do numero e o sujeito da fonte?",
+      "arquivo": "16-estado-da-arte-em-prosa.md + fichas/",
+      "criterio": "Numero presente na pagina nao basta. Confira o sujeito: especie, pais, escala, condicao de ensaio. Exemplo de erro desta frente: generalizar resultado de um domo para todos os domos. A secao H (unidades e conversao) declara 24 conversoes ao SI — confira a aritmetica."
+    },
+    {
+      "id": "Q4",
+      "pergunta": "As treze fichas descrevem o que a fonte descreve, sem generalizar alem do medido (pais, especie, escala, condicao)?",
+      "arquivo": "fichas/ + as fontes custodiadas",
+      "criterio": "Um terceiro refaz a conta com a ficha e o PDF e chega ao mesmo numero na mesma condicao. Generalizacao — resumir tabela por frase, atribuir a um pais o que vale para o mundo — e o padrao de erro desta frente."
+    },
+    {
+      "id": "Q5",
+      "pergunta": "O que o texto declara NAO MEDIDO e de fato nao medido — e o que declara medido esta medido?",
+      "arquivo": "16-estado-da-arte-em-prosa.md, secao de lacunas + unidades/_indice.json",
+      "criterio": "As declaracoes de cobertura sao afirmacoes sobre o proprio trabalho. Compare com o indice de 83 unidades gravado, nao com a prosa. Nesta frente ja houve afirmacao falsa de que 'ninguem ensaiou domo de bambu' quando o acervo do proprio soberano tinha o ensaio de Ostapiv — procure esse tipo de afirmacao negativa nao sustentada."
+    },
+    {
+      "id": "Q6",
+      "pergunta": "O manuscrito .md e a peca .html dizem a mesma coisa?",
+      "arquivo": "16-estado-da-arte-em-prosa.md + estado-da-arte.html",
+      "criterio": "Duas pecas do mesmo corpo de fontes nao podem divergir em fato, numero ou forca da afirmacao. O HTML e gerado por script a partir do .md — verifique se o gerador nao perdeu ou alterou conteudo."
+    },
+    {
+      "id": "Q7",
+      "pergunta": "As instrucoes de leitura do pacote sao executaveis — todo caminho que elas nomeiam existe no commit alvo?",
+      "arquivo": "este manifesto (campo como_reproduzir) + o proprio commit alvo",
+      "criterio": "Instrucao que manda abrir caminho inexistente e furo de metodo, nao de conteudo."
+    },
+    {
+      "id": "Q8",
+      "pergunta": "A secao de agenda de pesquisa esta declarada como agenda, e nao como resultado — e isso e suficiente para o leitor nao confundir?",
+      "arquivo": "16-estado-da-arte-em-prosa.md, secao 'Agenda de pesquisa'",
+      "criterio": "Nenhuma afirmacao de desempenho do sistema do autor pode ser lida como medida. Se a declaracao de estatuto for insuficiente para impedir leitura errada, isso e achado, mesmo que o conteudo esteja correto."
+    }
+  ],
+  "fontes": [
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+      "sha256": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
+      "bytes": 22007,
+      "papel": "ficha — Thermal Performance Evaluation of Domed Roofs",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+      "sha256": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
+      "bytes": 1577108,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md",
+      "sha256": "3f8ca95043b9385cf18966167475a36be438acfa428a99c3d075b6b71dac3c54",
+      "bytes": 21729,
+      "papel": "ficha — Safe Rooms for Tornadoes and Hurricanes — Guidance for Community and R",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md",
+      "sha256": "4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f",
+      "bytes": 22692552,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/fuller-1954-building-construction.md",
+      "sha256": "f83d6454af64785b6e181097d9b93b796ef27cf8a1642dd7d87ecac9fd4a7059",
+      "bytes": 24269,
+      "papel": "ficha — Building Construction",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/fuller-1954-building-construction.md",
+      "sha256": "0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db",
+      "bytes": 1412987,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A01_US2682235A_Fuller_Building_construction.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/fuller-1969-manual-nave-espacial-terra.md",
+      "sha256": "e42e4dd3008b8f4f7e562750b1059b243e26ef3874d2f2269a0a8e756bae3a37",
+      "bytes": 12832,
+      "papel": "ficha — Operating Manual for Spaceship Earth — Buckminster Fuller (1969)",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/fuller-1969-manual-nave-espacial-terra.md",
+      "sha256": "8cf351733d7aef0d52b8ac2905aa6d6e523dae6739d08f83a7778fe595944177",
+      "bytes": 384561,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/fundamentos-2026-07-15/fuller-1969-manual-nave-espacial-terra/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+      "sha256": "29953a6d997a041f73dd9c94ecb19d08fddd8775737e055fccd125032432448b",
+      "bytes": 28577,
+      "papel": "ficha — Energy Benefits of Tourist Accommodation Using Geodesic Domes",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+      "sha256": "00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163",
+      "bytes": 2544346,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/kumamoto-2016-casas-domo-eps.md",
+      "sha256": "002492825e03028da11f12e8bc40bf0be649cbc93410368737109416548aa3c5",
+      "bytes": 17309,
+      "papel": "ficha — Kumamoto 2016 e as casas-domo de poliestireno expandido — o que existe",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/kumamoto-2016-casas-domo-eps.md",
+      "sha256": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
+      "bytes": 15297893,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/CUPULAS-DRIVE-20261204/EEFIT_IStructE_Kumamoto_Earthquake_Reconnaissance_2017.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md",
+      "sha256": "36cdc62807b4fb92160dde8438e343e6d49b483d80dead5e6bfb32d7edf7f71d",
+      "bytes": 24212,
+      "papel": "ficha — Shell Sellers — The International Dissemination of the Zeiss-Dywidag S",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md",
+      "sha256": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
+      "bytes": 4101635,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/CUPULAS-DRIVE-20261204/MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md",
+      "sha256": "27475cc5f9c8632e00fff06c93bdf7c68f04488649e2b728690810d3141c5aeb",
+      "bytes": 12394,
+      "papel": "ficha — Building with Bamboo — Design and Technology of a Sustainable Architec",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md",
+      "sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
+      "bytes": 69653538,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/CUPULAS-DRIVE-20261204/MINKE_Building_with_Bamboo_Birkhauser.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+      "sha256": "a6a20ea090f7332e6e5bef4e1e61185ca2720b6f34b08c0efbb5f9c305761156",
+      "bytes": 21237,
+      "papel": "ficha — A Laboratory Investigation and an Appraisal of the Viability of Expand",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+      "sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
+      "bytes": 3626507,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/park-et-al-2022-wind-pressure-spherical-domes.md",
+      "sha256": "c9d9873d7c72e43a3dc34dea26b0d19018c4fb0361fd0e012258b8f89004f0eb",
+      "bytes": 26886,
+      "papel": "ficha — Wind Pressure Characteristics Based on the Rise–Span Ratio of Spherica",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/park-et-al-2022-wind-pressure-spherical-domes.md",
+      "sha256": "cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b",
+      "bytes": 9760777,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/south-1979-building-structure-method.md",
+      "sha256": "c22286fce46a342f8232db0bddb00d24a56c5fc9db28bd19d93ad3ca5f1fe978",
+      "bytes": 15956,
+      "papel": "ficha — Building Structure and Method of Making Same",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/south-1979-building-structure-method.md",
+      "sha256": "b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a",
+      "bytes": 887099,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A02_US4155967A_South_Building_structure.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md",
+      "sha256": "30c396d359846df221ee5f64cf01d39a556bbb65dfa3ecab740aecda4ca6cffc",
+      "bytes": 20602,
+      "papel": "ficha — Thermal Performance of Thin-Shell Concrete Dome Structures",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md",
+      "sha256": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
+      "bytes": 41617191,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/03_originais/A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md",
+      "sha256": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
+      "bytes": 20611,
+      "papel": "ficha — ICC 500 2020 highlights",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md",
+      "sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
+      "bytes": 1444871,
+      "papel": "__PDF__",
+      "no_repositorio": false,
+      "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/_recuperados_20261130/P01-01_ICC_500_2020_Highlights_FEMA.pdf",
+      "metodo": "registro_custodia_privada"
+    }
+  ],
+  "criterios": {
+    "PASS": "Nenhum furo material. Furos de forma (typo, formatacao, numeracao) podem existir e sao listados sem bloquear.",
+    "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada (ex.: generalizacao alem do medido).",
+    "FAIL": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; afirmacao contrariada por fonte que o proprio texto cita; referencia inexistente."
+  },
+  "severidade": {
+    "ALTO": "Altera conclusao ou afirmacao central. Exige correcao antes de qualquer publicacao definitiva.",
+    "MEDIO": "Afirmacao periferica mal sustentada, ou atribuicao de fonte imprecisa. Corrigivel na rodada seguinte.",
+    "BAIXO": "Forma, estilo, numeracao, formatacao."
+  },
+  "formato_resposta": {
+    "campos_obrigatorios": [
+      "VEREDITO",
+      "MANIFEST_ID",
+      "COMMIT_CONFERIDO",
+      "HASHES_CONFEREM",
+      "FUROS (lista aberta — sem teto; um item por achado, com arquivo, trecho e gravidade)",
+      "O_QUE_ESTA_CORRETO (o que voce conferiu e passou — para a frente saber o que nao precisa refazer)",
+      "OBSERVACOES_DE_PROTOCOLO",
+      "LIMITES_DESTA_AUDITORIA"
+    ],
+    "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+  },
+  "limites": [
+    "Voce le apenas o que esta publicado no commit fixado ou no caminho_privado declarado. Nao ha runtime, ledger, claim ou codigo em execucao neste pacote — nada disso e afirmado aqui.",
+    "As fontes primarias sao PDFs de terceiros e NAO estao no repositorio publico: estao em custodia privada com sha256 declarado. A ausencia do PDF deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
+    "Doze fichas estao homologadas documentalmente e uma (Minke) em revisao. Homologacao e ato do soberano (Constituicao R4, Art. 7.4). Sua aprovacao NAO homologa — ela confirma ou refuta fidelidade a fonte.",
+    "Esta rodada audita CONTEUDO. Ela nao autoriza merge, promocao nem mudanca de estado do sistema.",
+    "A secao de agenda de pesquisa apresenta um programa do autor sem ensaio de laboratorio. Voce NAO deve julga-la como resultado medido; deve julgar se o texto a apresenta honestamente como agenda."
+  ],
+  "nao_homologa": [
+    "a correcao cientifica das fichas",
+    "a homologacao interna, que e ato do soberano",
+    "a instalacao ou o runtime do sistema R4",
+    "o merito das normas citadas (ISO, FEMA, ICC)"
+  ],
+  "como_reproduzir": [
+    "1. Os objetos auditados estao no commit de CONTEUDO 33cfd717eac2c1f0e213017127ea3c434b69ee80: faca `git checkout 33cfd717eac2c1f0e213017127ea3c434b69ee80` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_33cfd717.json` e leia o mais recente. Procurar o manifesto em 33cfd717 encontra a rodada anterior, ou nada.",
+    "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+    "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
+    "5. Leia docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md de ponta a ponta.",
+    "6. Para cada marca de ancora, abra a ficha em docs/analyses/cupulas-geodesicas/fichas/ e localize a pagina declarada.",
+    "7. Confira os 83 registros de unidade em docs/analyses/cupulas-geodesicas/unidades/_indice.json contra as fichas.",
+    "8. Rode o gerador do HTML e confira que o sha256 do fonte impresso bate com o do .md: python3 scripts/gerar_html_estado_da_arte_cupulas.py",
+    "9. Compare o que o texto declara NAO MEDIDO com o indice de unidades e com a secao de lacunas da Parte III."
+  ],
+  "erro_anterior_declarado": {
+    "nota": "Declarar o que ja se sabe, para o auditor nao gastar a rodada no que foi medido antes dele.",
+    "itens": [
+      {
+        "id": "F1",
+        "status": "corrigido",
+        "descricao": "A versao v5 do estado da arte afirmava que nenhuma obra do corpus tinha ensaio de cupula geodesica de bambu com curva carga-deslocamento. Era FALSO: o acervo do proprio soberano (Acervo_Takwara_Custodia/estado-arte-geodesicas/) tinha Ostapiv 2018 e 2020, com ensaio e curva. Corrigido na v6, com as nove obras incorporadas."
+      },
+      {
+        "id": "F2",
+        "status": "corrigido",
+        "descricao": "A v4 declarou lacuna de memorial dos aneis de borracha apos busca com o termo errado ('anel'); o material existia como 'arruela de borracha' e 'disco de pneu'. Lacuna falsa declarada e tao ruim quanto dado inventado. Corrigido na v5."
+      },
+      {
+        "id": "F3",
+        "status": "corrigido",
+        "descricao": "A ancora krause-2009 (fonte da gaveta bambu) foi usada em texto de cupulas sem existir nas 13 fichas. Substituida por fonte da propria gaveta."
+      },
+      {
+        "id": "F4",
+        "status": "corrigido",
+        "descricao": "A bibliografia tinha EEFIT/IStructE duplicado. Removida duplicata na v7; 24 entradas conferidas e ordenadas por sobrenome em caixa alta."
+      },
+      {
+        "id": "F5",
+        "status": "corrigido",
+        "descricao": "O texto dizia 'setenta anos' entre a patente Fuller de 1954 e a pesquisa de 2014; sao sessenta. Corrigido."
+      },
+      {
+        "id": "F6",
+        "status": "aberto e declarado",
+        "descricao": "O artigo ITB sobre junta radial de compressao foi localizado, mas esta RETRATADO pelo proprio periodico. Nao e citado no texto. Registrado para que a varredura seguinte nao o reencontre."
+      }
+    ]
+  },
+  "metodos_de_hash": {
+    "git_show_no_commit": "bytes servidos por `git show <alvo>:<path>`, nunca copia local",
+    "registro_custodia_privada": "bytes do arquivo em disco no caminho privado declarado, hash conferido contra o registro de custodia; `git show` NAO se aplica"
+  },
+  "registros_de_conferencia": [
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
+      "sha256": "fb4939e732a20688170b1180f13f12dbcf44da788b9462d5914003d3d07c7523",
+      "bytes": 5032,
+      "campo_de_veredito": "ficha_id",
+      "total": 13,
+      "por_veredito": {
+        "FICHA_A01_Fuller_US2682235A": 1,
+        "FICHA_A02_South_US4155967A": 1,
+        "FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes": 1,
+        "FICHA_A04-S1_WREC_2011": 1,
+        "FICHA_A05_Gonzalez_Aviles_2024_Energy_Benefits_Geodesic_Domes": 1,
+        "FICHA_A06-S1_Velasco_Vega_2023_Thesis": 1,
+        "FICHA_A07_Mncwango_2019_EPS": 1,
+        "FICHA_A08_FEMA_P361_2021": 1,
+        "FICHA_P01-01_ICC_500_2020": 1,
+        "FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS": 1,
+        "FICHA_MAY_2015_JENA_ZEISS_DYWIDAG": 1,
+        "FICHA_MINKE_BUILDING_WITH_BAMBOO": 1,
+        "FICHA_FULLER_1969_Operating_Manual": 1
+      },
+      "nota": "contagem derivada do registro neste commit; nenhum numero deste bloco foi escrito a mao"
+    }
+  ],
+  "denominador": {
+    "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA: uma obra pode ter PDF custodiado, extrato textual e ficha, e tres arquivos contam uma fonte.",
+    "fontes_no_manifesto": 26,
+    "no_repositorio": 13,
+    "em_custodia_privada": 13,
+    "por_metodo": {
+      "git_show_no_commit": 13,
+      "registro_custodia_privada": 13
+    },
+    "o_que_conta_como_fonte": "obra cientifica ou normativa referenciada pelo texto do estado da arte ou pelas fichas",
+    "o_que_NAO_conta": [
+      "extrato textual (derivado da obra)",
+      "ficha (documento proprio da frente)",
+      "instrumento de medicao",
+      "registro de conferencia",
+      "relatorio interno de corpus"
+    ]
+  },
+  "pacote": {
+    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_33cfd717.json",
+    "commit_do_conteudo": "33cfd717eac2c1f0e213017127ea3c434b69ee80",
+    "commit_do_pacote": null,
+    "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
+  },
+  "total_fontes": 26,
+  "fontes_por_metodo": {
+    "git_show_no_commit": 13,
+    "registro_custodia_privada": 13
+  },
+  "nao_medido_declarado": {
+    "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
+    "citacoes": "O placar de unidades esta em unidades/_indice.json — 83 unidades, 83 PASS, 0 REVISAR, 0 FAIL na extracao. Nenhum numero e redigitado aqui.",
+    "o_que_o_registro_mede_e_o_que_nao_mede": "O registro de unidades mede se o bloco citado e literal na pagina declarada e onde ele esta. Ele NAO mede se a fonte sustenta a afirmacao — isso e o objeto desta auditoria.",
+    "conexao_semiflexivel": "A secao de agenda apresenta o sistema do autor SEM ensaio de laboratorio. Os cinco ensaios que faltam estao nomeados um por um no proprio texto. Nao ha numero de desempenho prometido.",
+    "obras_localizadas_e_nao_adquiridas": "Cinco obras foram localizadas na varredura e nao estao custodiadas: junta boca-de-peixe de Princeton (Archer 2016, acesso restrito a Net ID, so o resumo lido), domo do IIT Delhi, domo de Friedman, conexao radial de compressao do ITB (retratada) e artigo de 2025 sobre abrigos de bambu sob sismo. Ausencia de referencia deve ser lida como ausencia de acesso, nao como ausencia de pesquisa publicada."
+  },
+  "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, ao lado da resposta de hashes (AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_<alvo>.json) e do indice SELOS.md."
+}

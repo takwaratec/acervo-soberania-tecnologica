@@ -116,7 +116,43 @@ O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a respo
 | 27 | Pacote com metadados velhos (branch, selos, contagem de palavras). | **aceito em parte**. Branch e selos corrigidos; as palavras eram **método diferente de contagem**, não erro — o HTML passou a publicar as duas contagens com a legenda do que cada uma mede |
 | 23 e 24 | Velasco Vega é monografia de graduação (Honors Thesis 316, BYU), não mestrado; patente, veículo e anais recuperáveis nos próprios PDFs. | **aceito**. As quatro entradas ABNT foram corrigidas com dado lido do PDF custodiado |
 
-**Furos ainda abertos nesta versão, declarados ao auditor:** os demais (05, 06, 07, 08, 09, 10, 12 a 21, 28) não foram corrigidos nesta rodada. O autor não os considera refutados; considera-os pendentes. O mais grave deles é o **05** — a tese de que a cúpula geodésica é a estrutura mais eficiente que existe — que o próprio texto não sustenta e que deveria sair ou ser rebaixada na próxima versão.
+**Segunda leva — os furos de redação, corrigidos antes de qualquer nova rodada externa.** Por decisão do soberano, esta versão não voltou ao auditor enquanto restassem erros de prosa. Foram tratados um a um, medindo contra a unidade correspondente:
+
+| furo | o que era | correção |
+|---|---|---|
+| 05 | "a estrutura mais eficiente que existe" | rebaixada: o que se mediu é a eficiência da geometria fechada; a superioridade universal não foi comparada sob mesmo protocolo |
+| 06 | abertura de 50% lida como metade da superfície | é razão entre diâmetros (0,20 m / 0,40 m); a área removida é **25%** |
+| 07 | "dois ensaiaram até a ruptura" | 2018 levou a **38× o peso próprio sem ruptura**; 2020 rompeu barra **e** conexão. E a **borracha de câmara de pneu** do Ostapiv 2018 entra como anterioridade conceitual da arruela |
+| 08 | abertura "piora sempre" o desempenho térmico | eleva a **temperatura máxima**, o que não é o mesmo que conforto; os autores registram que a circulação passiva pode favorecer o conforto |
+| 09 | 1,74659 MPa convertido em carga pontual | é **tensão de ruptura em flexão**; a unidade se converte, a equivalência física não existe |
+| 10 | "duas horas em vinte e quatro" | são **períodos mínimos distintos**: 2 h para tornado, 24 h para furacão |
+| 11 | lacuna sem universo declarado | negativa agora nomeia as três camadas: 13 fichas, corpus ampliado, literatura |
+| 12 | González-Avilés como medição | é **simulação** |
+| 13 | dispersão de 3% apresentada como comparação anual | é de **um dia desfavorável de verão** |
+| 14 | "um décimo de milésimo da pressão atmosférica" | é **0,75% a 1%** |
+| 15 | licença por "metro quadrado" sem qualificar; ouro como poder de compra | a licença incidia sobre **área de casca**; paridade em ouro **não é** poder aquisitivo |
+| 17 | "0,2 g desde 1950" | coeficiente não é constante única: varia com estrutura, solo e combinação |
+| 18 | limite de deriva de 7 por mil | a norma não está no corpus; o valor é **ordem de grandeza**, não exigência verificável |
+| 19 | leveza apresentada como ausência de risco | leveza **reduz carga sísmica e não livra de flambagem** |
+| 20 | resultados de conexão de bambu transferidos para cúpula | transfere-se o **mecanismo**, não o valor característico |
+| 21 | grandes círculos e barras retas indistintos | grande círculo → arco → **corda reta** que se constrói |
+| 28 | agenda autoral apresentando efeito esperado como mecanismo | a seção ganhou as **três camadas** explícitas (evidência / hipótese / programa) e a convergência entre equipes passou a valer como **princípio, não eficácia** |
+
+**Furo 16 — retificação do próprio auditor.** Ele contou 3 ocorrências de *geodesic* no Fuller 1969; a contagem que eu fiz dá **5**, e inclui variantes lexicais. Ele corrigiu a própria contagem na reauditoria: "a contagem anterior considerou a palavra inglesa exata; a de cinco inclui variantes". As duas precisam declarar o método — e nesta ficha está declarado: contagem por `re.findall(r"geodesic", ..., re.I)`, que casa *geodesic*, *geodesics* e *geodesicly*. "dome" = **0**.
+
+**Furo 26 — perímetro bibliográfico.** Procede e permanece: 30 identificadores distintos no corpo, 13 cobertos por ficha selada. O selo cobre as fichas, não o argumento, e o texto agora declara isso explicitamente na seção de corpus.
+
+### 5.1.1 Defeito conhecido no selo de hashes, declarado e não corrigido aqui
+
+O arquivo `AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_<alvo>.json` declara `total_fontes: 26` e traz **13 chaves** em `fontes_sha256`. Não é perda de arquivo nem de hash: é colapso de chave.
+
+O gerador (`scripts/pacote_auditoria/gerar.py`, linha `"fontes_sha256": {f["path"]: f["sha256"] ...}`) usa o **caminho da ficha** como chave tanto do objeto ficha quanto do objeto PDF. Os dois compartilham esse caminho, então o dicionário guarda 26 valores em 13 posições e o hash de uma das metades se perde.
+
+**Onde está a verdade:** o **manifesto** mantém `fontes[]` com os 26 objetos separados, cada um com `path`, `metodo` e `sha256`. Quem for conferir hash deve ler `AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json`, campo `fontes[]`, e não o índice consolidado da resposta.
+
+**Por que não está corrigido nesta versão:** o gerador é instrumento compartilhado, fora do `write_scope` desta frente. A correção é de uma linha — usar chave que nomeie o tipo do objeto (`tipo::path`) — e foi medida e testada nesta frente, mas emendar ferramenta da regência de dentro de uma frente de conteúdo foi erro já cometido e revertido neste mesmo trabalho. A correção está proposta ao soberano; até a autorização, o defeito fica declarado em vez de silencioso.
+
+Se o senhor conferir por conta própria: rodar o gerador recalcula o mesmo arquivo com as mesmas 13 chaves. O defeito é reproduzível, e é isso que o torna auditável.
 
 ### 5.2 Auditoria interna (Teco/gpt-6-luna) — antes de voltar ao auditor externo
 
