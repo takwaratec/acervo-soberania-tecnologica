@@ -176,18 +176,42 @@ do original, quando um objeto publicado diverge, e quando o instrumento não imp
 E a medição corrigiu o meu próprio número: **não são 1.150 citações, são 45** — as 1.150 eram a expansão das
 faixas dentro delas. O número certo está publicado na ficha, no corpo (`†`) e na nota de regime.
 
-## O que continua aberto, e por que eu não fecho sozinho
+## Reancoramento final — autorizado pelo soberano em 2026-12-04
 
-**Reancoramento feito onde havia prova, declarado onde não há.** Dos 13 parágrafos com citação fora do
-extrato, **8 foram reancorados**: o trecho literal entre aspas citado pela ficha foi localizado no extrato e a
-citação passou a apontar para a linha onde ele está (8240–8241, 8637–8717, 8760–8785, 8852–8864, 8870, 8887,
-8916–8917, 9080–9081) — conferido um a um. **Restam 30 citações em 5 parágrafos** — os blocos estatísticos
-finais: 198 números de linha, entre 9645 e 10520, em 21 intervalos declarados em `linhas_nao_custodiadas`.
-Não foram apagadas nem reancoradas por estimativa. Regime `custodia-parcial`, `†` no corpo, veredito `PARTIAL`.
+Os 5 blocos estatísticos restantes foram reancorados **pelo próprio número citado, localizado no extrato** —
+não por estimativa. Cada cláusula foi procurada no texto e a citação passou a apontar para a linha onde o número
+está:
 
-O que falta é editorial, não de instrumento: os 5 blocos estatísticos exigem ler os capítulos finais número a
-número — e os números existem no extrato (as séries de 8938–8955 e 8828–8835 foram localizadas ao passar;
-o que falta é o mapeamento de cada cláusula).
+| cláusula da ficha | linha no extrato |
+|---|---|
+| taxas de crescimento 1920–57 (4,5 / 2,3 / 2,9 / 5,3 / 3,9) | 8828–8835 |
+| per capita por período (2,5 / 0,3 / 0,7 / 2,8 / 1,6) | 9085–9089 |
+| concentração industrial e renda regional (29,1 → 38,6; 27,0 → 17,0; 15,9 → 12,9; 39,6 → 45,3; 16,3 → 9,6) | 8938–8956 |
+| SP 10.330.000 hab. contra Nordeste 20.100.000; 2,3× e 4,7× | 8951–8956 |
+| SP 2,1× Minas e 33% acima do RS | 9137–9139 |
+| projeção: 620 dólares, mais de 225 milhões, 2,4% a.a. | 9073–9082 |
+| Argentina 1900–1929 (5,1%; per capita 1,7%) e 1929–1955 (0,5%) | 9097–9105 |
+| PNB de 673 bilhões e importações de 60 bilhões em 1955 | 9110–9112 |
+| cabotagem do Nordeste: quatro vezes as vendas ao exterior em 1954, duas em 1938 | 9122–9125 |
+| produto bruto per capita de ≈230 dólares em 1950 | 9164–9166 |
+| nota do autor: população não deve alcançar 170 milhões | 9167–9170 |
 
-**A ficha do Rousseau 1762 e do IPEA** seguem com canonicidade apoiada em medição minha, não reproduzida —
-declarado no `ACATAMENTO`, sem extrato no pacote.
+Também reancorados os dois achados teóricos que ainda estavam fora: «esta só canalizou» → l. 8431–8441 («foi
+necessário que houvesse algo a redistribuir, cuja origem independia dela… canalizou para as mãos do empresário»)
+e «não um fenômeno monetário» → l. 8637–8640 («não é em sua origem um fenômeno monetário»).
+
+**Resultado medido pelo instrumento:** `regime_de_custodia` voltou a `pagina-de-original`,
+`linhas_nao_custodiadas` e `citacoes_fora_da_custodia` saíram (não há mais dispensa), zero `†` no corpo, e o
+portão devolve **`PASS` com `rc=0`** — não `PARTIAL`.
+
+**Verificação independente:** as linhas foram conferidas contra o extrato fora do portão, número a número
+(29,1 em l. 8938; 34,9 em 8940; 12,9 em 8945; 4,5 em 8830; 5,3 em 8834; 2,5 em 9088; 620 em 9075; 225 em 9079;
+673 em 9110; «quatro vezes» em 9123; 2,1 em 9137; 230 em 9165; 170 em 9169). Quando o número está no miolo de
+uma faixa (ex.: 10.330.000 em 8952–8953), a citação é da faixa inteira — e a faixa contém o número.
+
+## O que continua aberto
+
+- **Correspondência de trecho literal** é medida e reportada como aviso, não imposta — o comparador tem falso
+  positivo conhecido (aspas compostas, tradução do autor). O `PASS` **não** significa «toda citação conferida».
+- **Canonicidade do Rousseau 1762 e do IPEA** apoiada em medição minha, não reproduzida pelo auditor.
+- **121 dos 158 `.md` sem `frente:`** — dívida de metadado do corpus.
