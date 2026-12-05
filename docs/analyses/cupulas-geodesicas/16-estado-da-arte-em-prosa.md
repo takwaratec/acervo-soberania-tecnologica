@@ -208,7 +208,13 @@ Não há, aqui, resultado da camada 2. O que existe é a camada 1 medida e a cam
 
 **O encontro que dá sentido à seção.** A patente de 1954 descreve a junta com parafuso e mola, e afirma que o aperto regula o comportamento entre rígido e flexível `fuller-1954-building-construction` (p. 8). A literatura de cúpula tratou essa junta como detalhe construtivo, e as nove obras de domo de bambu medidas acima confirmam: nenhuma delas ensaiou a junta isolada. Em 2014, sem conhecer o documento, a pesquisa que este texto apresenta chegou à mesma conclusão por outro caminho: a cúpula de bambu falha na conexão porque a conexão rígida concentra tensão num colmo que muda de diâmetro com a umidade. Duas rotas independentes, sessenta anos de distância, apontando para o mesmo componente. A patente autorizou a ideia e não a mediu. A experimentação construiu a ideia e ainda não a mediu. O encontro é o programa de pesquisa.
 
-**O que existe construído, e o que é verificável.** O sistema de conexão semiflexível com cabo de aço foi concebido em 2014 e aplicado em protótipo conceitual naquele ano, com registro fotográfico de domo de bambu de 10 metros datado de 2013 em acervo próprio. Ao longo da década seguinte o sistema foi refeito em versões sucessivas, cujo número exato não está registrado em documento e por isso não é afirmado aqui. O que está documentado é o **memorial descritivo** do sistema, e dele se pode afirmar com precisão o seguinte:
+**O que existe construído, e o que é verificável.** O sistema de conexão semiflexível com cabo de aço foi concebido em 2014 e aplicado em protótipo conceitual naquele ano, com registro fotográfico de domo de bambu de 10 metros datado de 2013 em acervo próprio. Ao longo da década seguinte o sistema foi refeito em versões sucessivas, cujo número exato não está registrado em documento e por isso não é afirmado aqui.
+
+**O que a trajetória tem de datado.** Um painel apresentado no Congresso Mundial de Bambu de 2018 registra o estado do sistema naquele ano: domo **3V de 10 metros de diâmetro**, montado em **1 hora e 30 minutos**, coberto com papelão resinado, com o interior fotografado em **dezembro de 2017** e a cobertura em **agosto de 2014** `painel-2018-congresso-mundial-bambu` (§4 e legendas). O mesmo documento declara o financiamento — *"investigação empírica e totalmente financiado pelo pesquisador"*, ao longo de oito anos — e nomeia a única correção que a estrutura exigiu no período: **colmos rachados por exposição ao sol, preenchidos com a resina expansível** (MAMONEX® RD70). Esse é o registro mais antigo de campo do sistema, e ele é anterior à literatura que esta seção cita.
+
+**O que existe de ensaio instrumental, e é preciso — mas é de outro objeto.** A série laboratorial do poliuretano, em norma europeia, mede **aderência do filme ao concreto**: **1,4 MPa** de referência por pull-off (EN 1542), **1,3 MPa** depois de sete dias a 70 °C sem bolha nem delaminação, e **1,1 MPa** depois de choque térmico e cinquenta ciclos de gelo-degelo com sais (EN 13687-1 e -2). Mede também permeabilidade: **0,37 g/(m²·d)** ao vapor contra **252** do substrato nu, e **0,560 g/(m²·d)** ao CO₂. **Nenhum desses ensaios mede a conexão, nem o bambu, nem a resistência mecânica do nó** — medem o revestimento sobre concreto. A evidência do sistema construtivo continua sendo de campo.
+
+O que está documentado sobre o nó é o **memorial descritivo** do sistema, e dele se pode afirmar com precisão o seguinte:
 
 - o cabo de aço corre **por dentro** do colmo, pré-tensionado, e não por fora, de modo que o metal não fica exposto à chuva nem ao atrito da peça vizinha;
 - a preparação do colmo usa **quatro orifícios por extremidade**, dois a cerca de **5 cm** e dois a cerca de **3 cm** da ponta, com entrada a **45°** em relação à superfície, e é essa angulação que permite o cruzamento interno das pontas;
@@ -418,15 +424,17 @@ FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed
 
 FEDERAL EMERGENCY MANAGEMENT AGENCY (FEMA). **Safe rooms for tornadoes and hurricanes**: guidance for community and residential safe rooms. Washington: FEMA, 2021. Publicação P-361.
 
+FERNANDES, Fabio; LUCIANO, Donizeti Cúrcio; LUCIANO, Tiago Cúrcio. **Imperveg: o poliuretano vegetal de mamona e o bambu — impermeabilização, imunização e união de colmos inteiros**. Painel apresentado no Congresso Mundial de Bambu, 2018. Autoria gráfica e pesquisa: Fabio Fernandes (Takwara Rapuy). [documento próprio · registro do sistema]
+
 FULLER, Richard Buckminster. **Building construction**. Patente US 2.682.235, depositada em 12 dez. 1951, concedida em 29 jun. 1954. 6 folhas de desenho, 13 reivindicações.
 
 FULLER, Richard Buckminster. **Operating manual for spaceship earth**. Carbondale: Southern Illinois University Press, 1969. 44 p.
 
 GONZÁLEZ-AVILÉS, Ángel Benigno; PÉREZ-CARRAIÑANA, Carlos; GALIANO-GARRIGÓS, Antonio; PÉREZ-MILLÁN, María Isabel. Energy benefits of tourist accommodation using geodesic domes. **Buildings**, v. 14, n. 2, art. 505, 2024. DOI 10.3390/buildings14020505.
 
-INTERNATIONAL CODE COUNCIL (ICC); NATIONAL STORM SHELTER ASSOCIATION (NSSA). **Highlights of ICC 500-2020**: ICC/NSSA standard for the design and construction of storm shelters. Washington: ICC, 2021. Resumo da norma.
-
 HARRIES, Kent A.; ROGERS, Chase; BRANCACCIO, Matthew. Bamboo joint capacity determined by ISO 22156 'complete joint testing' provisions. **Advances in Bamboo Science**, [S.l.], v. 1, art. 100003, 2022. DOI 10.1016/j.bamboo.2022.100003.
+
+INTERNATIONAL CODE COUNCIL (ICC); NATIONAL STORM SHELTER ASSOCIATION (NSSA). **Highlights of ICC 500-2020**: ICC/NSSA standard for the design and construction of storm shelters. Washington: ICC, 2021. Resumo da norma.
 
 LAO, Hange. Connections for bamboo structures. **IOP Conference Series: Earth and Environmental Science**, [S.l.], v. 783, art. 012028, 2021. DOI 10.1088/1755-1315/783/1/012028.
 
@@ -462,7 +470,7 @@ TAKWARA, Fabio Resck. **Solda vegetal: conexões estruturais e biocompósitos em
 
 TAKWARA, Fabio Resck. **O poliuretano vegetal e a bio-solda**. Módulo Técnico 03, Jornada de Mentoria Tecnologia Takwara. [s.d.]. [MEMORIAL · documentação de ofício, sem valor de referência científica]
 
-TELES, Julia da Silva; FARBIARZ, Jackeline Lima. O pensamento de Buckminster Fuller e o LILD, PUC-Rio. In: **Congresso** [evento a conferir], 2016.
+TECNOVEG; IMPERVEG. **Ensaios de aderência (pull-off, EN 1542), permeabilidade ao vapor e ao CO₂ e resistência a ciclos térmicos do sistema Imperveg**: relatórios laboratoriais 2024-2025, resumidos no acervo Mulheres Que Tecem a Floresta. [documento de terceiro · ensaio laboratorial sobre concreto]
 
 TELES DA SILVA, Julia; FARBIARZ, Jackeline Lima. O pensamento de Buckminster Fuller e o LILD, PUC-Rio. In: CONGRESSO BRASILEIRO DE PESQUISA E DESENVOLVIMENTO EM DESIGN, 12., 2016, Belo Horizonte. **Blucher Design Proceedings**, v. 2, n. 5, p. 1-12, 2016.
 
