@@ -116,7 +116,7 @@ O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a respo
 | 27 | Pacote com metadados velhos (branch, selos, contagem de palavras). | **aceito em parte**. Branch e selos corrigidos; as palavras eram **método diferente de contagem**, não erro — o HTML passou a publicar as duas contagens com a legenda do que cada uma mede |
 | 23 e 24 | Velasco Vega é monografia de graduação (Honors Thesis 316, BYU), não mestrado; patente, veículo e anais recuperáveis nos próprios PDFs. | **aceito**. As quatro entradas ABNT foram corrigidas com dado lido do PDF custodiado |
 
-**Segunda leva — os furos de redação, corrigidos antes de qualquer nova rodada externa.** Por decisão do soberano, esta versão não voltou ao auditor enquanto restassem erros de prosa. Foram tratados um a um, medindo contra a unidade correspondente:
+**Segunda leva — os furos de redação, corrigidos antes de qualquer nova rodada externa.** Por decisão do pesquisador, esta versão não voltou ao auditor enquanto restassem erros de prosa. Foram tratados um a um, medindo contra a unidade correspondente:
 
 | furo | o que era | correção |
 |---|---|---|
@@ -201,7 +201,7 @@ O gerador (`scripts/pacote_auditoria/gerar.py`, linha `"fontes_sha256": {f["path
 
 **Onde está a verdade:** o **manifesto** mantém `fontes[]` com os 26 objetos separados, cada um com `path`, `metodo` e `sha256`. Quem for conferir hash deve ler `AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json`, campo `fontes[]`, e não o índice consolidado da resposta.
 
-**Por que não está corrigido nesta versão:** o gerador é instrumento compartilhado, fora do `write_scope` desta frente. A correção é de uma linha — usar chave que nomeie o tipo do objeto (`tipo::path`) — e foi medida e testada nesta frente, mas emendar ferramenta da regência de dentro de uma frente de conteúdo foi erro já cometido e revertido neste mesmo trabalho. A correção está proposta ao soberano; até a autorização, o defeito fica declarado em vez de silencioso.
+**Por que não está corrigido nesta versão:** o gerador é instrumento compartilhado, fora do `write_scope` desta frente. A correção é de uma linha — usar chave que nomeie o tipo do objeto (`tipo::path`) — e foi medida e testada nesta frente, mas emendar ferramenta da regência de dentro de uma frente de conteúdo foi erro já cometido e revertido neste mesmo trabalho. A correção está proposta a quem mantém o instrumento compartilhado; até a autorização, o defeito fica declarado em vez de silencioso.
 
 Se o senhor conferir por conta própria: rodar o gerador recalcula o mesmo arquivo com as mesmas 13 chaves. O defeito é reproduzível, e é isso que o torna auditável.
 
