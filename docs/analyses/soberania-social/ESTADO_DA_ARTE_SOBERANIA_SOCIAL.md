@@ -49,8 +49,8 @@ não 783 — as contagens contam coisas diferentes, e o número menor é o núme
 O *Atlas da Violência 2024* é a obra que mais se deixa conferir neste corpus, e serve de padrão:
 nove números, nove conferidos na página impressa lida do próprio PDF.
 
-O país registrou 609.697 homicídios entre 2012 e 2022 (Ipea e FBSP 2024, p. 14) e teve 661.423
-estimados, dos quais 51.726 são homicídios ocultos (Ipea e FBSP 2024, p. 18). A taxa de homicídios
+O país registrou 609.697 homicídios entre 2012 e 2022 (Ipea e FBSP 2024, p. 15) e teve 661.423
+estimados, dos quais 51.726 são homicídios ocultos (Ipea e FBSP 2024, p. 15). A taxa de homicídios
 registrados cai de 28,9 para 21,7 por cem mil habitantes no período (Ipea e FBSP 2024, p. 13). Em
 2022, 35.531 homicídios de pessoas negras correspondem a 76,5 por cento do total (Ipea e FBSP 2024,
 p. 52), com taxa de 29,7 e risco relativo de 2,8 (Ipea e FBSP 2024, p. 56).
@@ -72,14 +72,14 @@ exclusão (Rolnik 1999, p. 103). Cidade planejada não é cidade menos desigual.
 
 O que aparece com força é a associação com o resultado. O artigo registra taxa brasileira de 23,35
 homicídios por 100 mil habitantes em 1988, São Paulo com 28,79 em 1991 e 29,70 em 1994 (Rolnik
-1999, p. 107). Entre as dez cidades com maior valor adicionado per capita, seis estão no grupo com
+1999, p. 106). Entre as dez cidades com maior valor adicionado per capita, seis estão no grupo com
 menor percentual de domicílios em situação adequada (Rolnik 1999, p. 104). Diadema mostra o
 mecanismo por dentro: a chegada industrial nos anos 1960–1970, a estrada de 1971 e o Plano Diretor
 de 1973 reservaram mais de dois terços das terras bem urbanizadas para uso industrial (Rolnik 1999,
 p. 105).
 
-Nada disso é fatalidade, e a autora o diz. Em 1995, 121 das 197 favelas de Diadema estavam em
-processo de regularização, com infraestrutura e urbanização (Rolnik 1999, p. 110). Exclusão
+Nada disso é fatalidade, e a autora o diz. Em 1995, 121 das 197 favelas de Diadema tinham sido urbanizadas, e a rede de água cobria 95 por cento dos
+domicílios (Rolnik 1999, p. 109). Exclusão
 territorial responde a decisão pública — e este é o único ponto em que o texto se permite
 inferência, declarando-a como interpretação do eixo, não como achado da fonte.
 
@@ -129,7 +129,7 @@ por cento no período (Maricato 2000, p. 25).
 A consequência sanitária é medida na mesma obra: aproximadamente 60 milhões de habitantes de áreas
 urbanas sem coleta de esgoto, e dos esgotos coletados, 75 por cento lançados in natura (Maricato
 2003, p. 161). Entre 1988 e 2003, 1.303 pessoas morreram por soterramento no Brasil, 53 delas nos
-cinco primeiros meses de 2003 (Maricato 2003, p. 159).
+cinco primeiros meses de 2003 (Maricato 2003, p. 161).
 
 O número que fecha o argumento é o das favelas: aproximadamente dois milhões de pessoas em favelas no
 município de São Paulo, com o próprio texto advertindo que é aproximação, porque seria necessário
@@ -266,11 +266,11 @@ pandemia, e o resultado publicado é de estresse: espaços pequenos e insuficien
 e reparos constantes, geram insatisfação (Oliveira e Villa 2024, p. 1). A pandemia funcionou como teste de
 carga sobre o que já estava apertado.
 
-Otone e Villa revisaram 37 trabalhos sobre resiliência e ampliabilidade em habitação social e registraram que
+Otoni e Villa revisaram 37 trabalhos sobre resiliência e ampliabilidade em habitação social e registraram que
 87,5 por cento dos moradores de um conjunto de Uberlândia ampliaram ou reformaram a unidade (Otoni e Villa
-2024, p. 5), em sua maioria sem supervisão técnica, o que produz patologias (Otoni e Villa 2024, p. 5). A
+2024, p. 10), em sua maioria sem supervisão técnica, ocasionando patologias e problemas de saúde (Otoni e Villa 2024, p. 1). A
 conclusão dos autores é sobre flexibilidade: sistemas construtivos precisam ser adaptáveis (Otoni e Villa
-2024, p. 5).
+2024, p. 10).
 
 Aqui o eixo junta o que estava separado. A ampliação sem supervisão que Otoni e Villa medem é a mesma alteração
 que Garrefa encontrou em 92,3 por cento dos casos (Garrefa 2021, p. 164). Duas obras, dois métodos, o mesmo
@@ -290,7 +290,7 @@ condição de projeto, não detalhe.
 ## O que a escolha dos moradores mede
 
 Joyce e Santos avaliaram um assentamento em Montes Claros com amostra de 60 residências (Joyce e Santos 2009,
-p. 32) para 151 famílias (Joyce e Santos 2009, p. 22). Os resultados invertem três expectativas.
+p. 32) para 151 famílias (Joyce e Santos 2009, p. 17). Os resultados invertem três expectativas.
 
 Dos moradores, 55 por cento vieram da área urbana do próprio município (Joyce e Santos 2009, p. 94) — o
 assentamento precário não é porta de entrada do campo para a cidade. 87 por cento avaliam positivamente a
@@ -345,7 +345,7 @@ do solo; 8 Mg/ha aumentou o fósforo; 32 Mg/ha aumentou a produtividade e as con
 O achado mais forte é de floresta. Em terra preta amazônica, *S. amazonicum* cresceu cerca de 20 por cento mais
 em altura e 15 por cento mais em caule (p < 0,05), com a maioria das árvores passando de 1,5 metro aos seis
 meses; *H. avellanedae* respondeu mais, com cerca de 55 por cento mais altura e 88 por cento mais caule
-(Rodrigues 2026, p. 1). A conclusão que o eixo retém é controlada: o efeito é medido contra controle e com
+(Rodrigues 2026, p. 4). A conclusão que o eixo retém é controlada: o efeito é medido contra controle e com
 significância declarada, não é promessa de produtividade.
 
 As duas obras de revisão fecham pelo desenho institucional. A revisão de literatura sobre plataformas digitais
@@ -464,9 +464,9 @@ arquivo; e o número citado está na página impressa ou na linha de extrato que
 quatro contagens do front matter são medidas por `construir_registro_de_cobertura.py` e pelo portão
 de custódia, não escritas à mão.
 
-Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 112 âncoras — 85 por página de original e
-3 por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas
-nesta rodada.
+Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 112 âncoras — 99 por página de original e 13
+por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas nesta
+revisão.
 
 O que o instrumento não mede: fidelidade argumentativa. Um número na página certa prova que o número
 existe ali; não prova que a frase em volta diga o que o parágrafo diz que ela diz. Essa leitura

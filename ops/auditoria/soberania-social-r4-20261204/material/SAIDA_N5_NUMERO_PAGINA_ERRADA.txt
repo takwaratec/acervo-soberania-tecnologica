@@ -1,0 +1,4 @@
+pares obra/página: 76 · provados: 75 · falhas: 1
+  FALHA Ipea e FBSP 2024 p. 14: PROVADO_PAGINA_NUMERO_NAO_ACHADO
+escrito /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/soberania-social/PROVA_CITACOES.json
+rc=1

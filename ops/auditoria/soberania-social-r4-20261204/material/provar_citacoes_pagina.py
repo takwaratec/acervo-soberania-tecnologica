@@ -32,6 +32,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 MAPA_PATH = AQUI / "ALIAS_OBRAS_ESTADO_DA_ARTE.json"
 SAIDA = AQUI / "PROVA_CITACOES.json"
+NUM = re.compile(r"\d[\d.,]*\d|\d")
 CIT_P = re.compile(r"\((?P<autor>[A-ZÉÁÍÓÚÂÊÔÃÕÇ][\w\.\s e&]{2,28}?)\s+(?P<ano>\d{4}),\s*p\.\s*(?P<pg>\d+)")
 
 
@@ -65,17 +66,30 @@ def main() -> int:
     corpo = peca.read_text(encoding="utf-8").split("---", 2)[2]
     mapa = mapa_das_obras()
 
-    pares: list[tuple[str, int]] = []
+    # Cada citação leva junto a CLÁUSULA que a antecede: é dela que saem os números afirmados.
+    # Sem isso a prova só diz "a página existe" — e foi assim que p. 99 (REFERÊNCIAS) passou como
+    # resultado de Joyce e Santos na rodada 13.
+    pares: list[tuple[str, int, str]] = []
     for m in CIT_P.finditer(corpo):
         chave = f"{m.group('autor').strip()} {m.group('ano')}"
-        pares.append((chave, int(m.group("pg"))))
-    pares = sorted(set(pares))
+        ini = max(0, m.start() - 260)
+        clausula = corpo[ini:m.start()]
+        corte = max(clausula.rfind(". "), clausula.rfind("\n\n"))
+        if corte > 0:
+            clausula = clausula[corte + 1:]
+        pares.append((chave, int(m.group("pg")), " ".join(clausula.split())))
+    # dedupe por (obra, página) preservando a cláusula mais longa
+    melhor: dict[tuple[str, int], str] = {}
+    for chave, pg, cl in pares:
+        if len(cl) > len(melhor.get((chave, pg), "")):
+            melhor[(chave, pg)] = cl
+    pares = sorted((k[0], k[1], v) for k, v in melhor.items())
 
     provas: list[dict] = []
     falhas = 0
     cache: dict[str, object] = {}
 
-    for chave, pagina in pares:
+    for chave, pagina, clausula in pares:
         info = mapa.get(chave)
         if not info or not info["caminho"] or not Path(info["caminho"]).exists():
             provas.append({"obra": chave, "pagina_declarada": pagina, "estado": "SEM_ARQUIVO"})
@@ -90,10 +104,12 @@ def main() -> int:
         idx = None
         for i, pg in enumerate(doc):
             linhas = [l.strip() for l in pg.get_text().split("\n") if l.strip()]
-            for l in linhas[:2] + linhas[-2:]:
-                if re.fullmatch(str(pagina), l):
-                    idx = i
-                    break
+            candidatas = list(linhas[:2]) + list(linhas[-2:])
+            # "Page 4 of 12" (rodapé de periódico) e "…profissional     10" (número no fim do cabeçalho)
+            candidatas += [m.group(1) for l in linhas[:2] for m in [re.search(r"\bPage\s+(\d+)\s+of\s+\d+", l)] if m]
+            candidatas += [m.group(1) for l in linhas[:2] for m in [re.search(r"\s(\d{1,4})\s*$", l)] if m]
+            if any(re.fullmatch(str(pagina), c) for c in candidatas):
+                idx = i
             if idx is not None:
                 break
         metodo = "numero-impresso-na-pagina" if idx is not None else ""
@@ -125,9 +141,44 @@ def main() -> int:
                            "amostra_da_pagina": texto[:160]})
             falhas += 1
             continue
+        # NÚMERO NA PÁGINA: a cláusula afirma números; eles têm de estar no texto desta página.
+        # Aceita as variantes reais de digitalização (vírgula/ponto decimal, milhar) e as formas
+        # por extenso e percentual. Número não achado NÃO é falha automática — vira NAO_ENCONTRADO,
+        # porque a cláusula pode citar dado de outra página ou referência bibliográfica.
+        # Só número DISTINTIVO: com %, com casa decimal, com separador de milhar ou com 3+ dígitos.
+        # Ano solto, número de capítulo e locator da citação anterior são ruído — comparar tudo
+        # produzia 25 avisos para 8 defeitos, e aviso que sempre aparece não é aviso.
+        # A cláusula carrega locators de outras citações — "(p. 125)", "(p. 215)". Eles não são número
+        # afirmado: são endereço. Removidos antes de medir.
+        clausula_limpa = re.sub(r"\((?:cf\.\s*)?(?:p\.|l\.)\s*\d+[^)]*\)", " ", clausula)
+        clausula_limpa = re.sub(r"^\s*\d+\s*\)\s*", "", clausula_limpa)
+        numeros = [n for n in NUM.findall(clausula_limpa)
+                   if "%" in clausula_limpa[max(0, clausula_limpa.find(n) - 0):clausula_limpa.find(n) + len(n) + 12]
+                   or re.fullmatch(r"\d+[.,]\d+", n)
+                   or re.fullmatch(r"\d{1,3}(\.\d{3})+", n)
+                   or (n.isdigit() and len(n) >= 3 and not re.fullmatch(r"(19|20)\d\d", n))]
+        achados, faltando = [], []
+        for n in numeros:
+            alvo_txt = texto.replace("–", "-").replace("—", "-")
+            if (n in alvo_txt or n.replace(".", ",") in alvo_txt
+                    or n.replace(",", ".") in alvo_txt or n.replace(".", " ") in alvo_txt):
+                achados.append(n)
+            else:
+                faltando.append(n)
+        # Número FORTE — com %, casa decimal ou milhar — é afirmação. Se não está na página, é falha.
+        # Inteiro solto pode ser endereço de página ("páginas 10 a 231"), ano ou contagem de capítulo:
+        # fica registrado como aviso e não derruba a prova. Sem essa separação o aviso vira ruído e o
+        # ruído esconde o defeito — que foi o que aconteceu com p. 99 de Joyce e Santos.
+        fortes = [n for n in faltando if "%" in n or re.fullmatch(r"\d+[.,]\d+", n) or re.fullmatch(r"\d{1,3}(\.\d{3})+", n)]
+        estado = "PROVADO_PAGINA_NUMERO_NAO_ACHADO" if fortes else "PROVADO"
+        if fortes:
+            falhas += 1
         provas.append({
-            "obra": chave, "pagina_declarada": pagina, "estado": "PROVADO",
+            "obra": chave, "pagina_declarada": pagina, "estado": estado,
             "metodo": metodo, "indice_no_pdf": idx, "paginas_no_pdf": len(doc),
+            "numeros_na_clausula": numeros[:8], "numeros_achados": achados[:8],
+            "numeros_nao_achados": faltando[:8], "numeros_fortes_nao_achados": fortes[:8],
+            "clausula": clausula[-200:],
             "amostra_da_pagina": texto[:160],
         })
 
