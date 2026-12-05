@@ -95,7 +95,7 @@ Nenhuma foi resolvida por decisão do curador. Todas ficam registradas com as du
 | 4 | Nature Awards: cerca de US$ 150 mil investidos em uma década | nenhum lastro contábil no corpus (financeiro da empresa ficou fora por decisão) | valor é declaração autoral, não auditada |
 | 5 | Proposta à incubadora, fev/2023 | pagamento da taxa em fev/2024, sem contrato localizado | ingresso aparente com instrumento jurídico ausente |
 
-A contradição **1 está resolvida por declaração do autor, em 5/12/2026**: não há patente concedida nem pedido em andamento, e a proteção foi abandonada. O "patented" de 2023 foi uso indevido da palavra pelo próprio formulário; não se propaga para texto nenhum. A decisão sobre eventual correção pública do documento submetido ao prêmio é do autor, e ela não é matéria deste inventário.
+A contradição **1 foi esclarecida por declaração do autor, em 5/12/2026**: ele afirma que não há patente concedida nem pedido em andamento, e que a proteção foi abandonada. O esclarecimento é dele, não verificação independente — a tensão entre o "patented" do formulário e o Projeto de PI que apenas **propõe** patentes permanece registrada na tabela acima, e é isso que impede que o "patented" seja citado como fato. A decisão sobre eventual correção pública do documento submetido ao prêmio é do autor, e não é matéria deste inventário.
 
 As demais seguem abertas por falta de peça, e nenhuma é cobrança ao autor: são limites do corpus, registrados para que ninguém os apresente como resolvidos.
 

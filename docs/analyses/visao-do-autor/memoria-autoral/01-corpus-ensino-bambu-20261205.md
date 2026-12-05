@@ -85,7 +85,7 @@ Isso é registro contemporâneo de 2023 sobre a origem, não prova de atividade 
 | A formação visava agentes multiplicadores certificados | formulário (seção modelo de negócio) | certificação era meta para 2025, não obtida no corpus |
 | Havia material didático previsto: manuais e cartilhas | proposta São Thomé | previsto, não localizado como artefato pronto |
 | A origem da tecnologia era datada pelo autor em 2011 | proposta São Thomé | afirmação de 2023 sobre 2011 |
-| Em 2023 circulou a palavra "patented" para o sistema de infusão por vapor pressurizado | formulário Nature Awards, dez/2023 | uso da palavra pelo autor; **não** houve patente nem pedido em andamento — §§8.1–8.2 |
+| Em 2023 circulou a palavra "patented" para o sistema de infusão por vapor pressurizado | formulário Nature Awards, dez/2023 | uso da palavra pelo autor; conforme declaração dele (5/12/2026), não há patente nem pedido em andamento — §§8.1–8.2 |
 
 ---
 
@@ -163,6 +163,6 @@ Duas coisas que esta seção não faz, de propósito: não declara o documento a
 
 **Rodada seguinte — a §8 encurtou por decisão do autor, não por auditoria.** Em 5/12/2026 o autor declarou, em áudio: *"Não tem a menor relevância esse depósito [...] Eu abandonei essa patente. Não há depósito de patente, não é preciso citar isso, não tem apoio. É pesquisa independente social bancada por mim."*
 
-A §8 deixou de ser análise probatória daquele depósito e passou a dizer o que basta: **não há patente nem pedido em andamento, a proteção foi abandonada, a pesquisa é independente e bancada pelo autor**. Saíram a citação do depoimento de 2012, a lista de "estabelece / não estabelece" e a ação de consulta ao INPI. O autor determina o que entra no relato da própria trajetória; a tarefa do curador é não criar afirmação que ele não sustente — não exigir dele comprovação de algo que ele já encerrou.
+A §8 deixou de ser análise probatória daquele depósito e passou a registrar o que o autor declara: **não há patente nem pedido em andamento, a proteção foi abandonada, a pesquisa é independente e bancada por ele** — declaração de 5/12/2026, não situação verificada por terceiro. Saíram a citação do depoimento de 2012, a lista de "estabelece / não estabelece" e a ação de consulta ao INPI. O autor determina o que entra no relato da própria trajetória; a tarefa do curador é não criar afirmação que ele não sustente — não exigir dele comprovação de algo que ele já encerrou.
 
 
