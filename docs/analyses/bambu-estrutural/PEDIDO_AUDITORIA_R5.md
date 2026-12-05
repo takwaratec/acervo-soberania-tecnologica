@@ -17,12 +17,12 @@ Você é o auditor externo. Este arquivo é a instrução; o manifesto é o paco
 
 - **Repositório:** `https://github.com/takwaratec/acervo-soberania-tecnologica`
 - **Branch:** `hermes/bambu-v91-residuos-acv-20261205`
-- **Commit do conteúdo:** `8167cfe2` — é o último commit que mudou os bytes auditados
-- **Entrada do pacote:** `docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_af761aab.json`, ao lado de `..._HASHES_RESPONSE_R5_af761aab.json`
+- **Commit do conteúdo:** `6c0cd5af` — é o último commit que mudou os bytes auditados
+- **Entrada do pacote:** `docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_6c0cd5af.json`, ao lado de `..._HASHES_RESPONSE_R5_6c0cd5af.json`
 - **Leia o instrumento antes do objeto:** `docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md`
 - **Os PDFs:** pasta compartilhada em leitura, `TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-estrutural-auditoria-sol-20261205/pdf/` — 37 arquivos, todos com `sha256` no manifesto
 
-Não leia o head da branch como se fosse o objeto: os commits posteriores ao `8167cfe2` só carregam o próprio selo. O manifesto declara isso no campo `alvo_commit`.
+Não leia o head da branch como se fosse o objeto: os commits posteriores ao `6c0cd5af` só carregam o próprio selo. O manifesto declara isso no campo `alvo_commit`.
 
 ## 2. A pergunta
 

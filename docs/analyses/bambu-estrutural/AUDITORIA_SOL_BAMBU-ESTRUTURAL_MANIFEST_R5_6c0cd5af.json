@@ -7,7 +7,7 @@
  "frente": "bambu-estrutural",
  "autoridade": "Fabio Takwara, autor deste acervo, que responde por ele. Pediu, em 2026-12-05, a auditoria externa da versao nova.",
  "alvo_branch": "hermes/bambu-v91-residuos-acv-20261205",
- "alvo_commit": "af761aab077b0c552c6fc0a6fb3985149aa79c6e",
+ "alvo_commit": "6c0cd5afb54275109dbaa82c24db8304e6fe29f5",
  "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash.",
  "versao_do_objeto": "9.2",
  "entrada_do_pacote": "este manifesto, ao lado da resposta de hashes. O instrumento se le antes do objeto: docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md",
@@ -429,6 +429,14 @@
    "path": "docs/analyses/bambu-estrutural/peac-60224-2018-acao-extensao.md",
    "bytes": 3235,
    "sha256": "ef90a426843bb7a2a4206150ccd5969c6cb60a706e2f79b6ec1df1e49f2b58d7",
+   "papel": "artefato do pacote",
+   "no_repositorio": true,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/bambu-estrutural/PEDIDO_AUDITORIA_R5.md",
+   "bytes": 5883,
+   "sha256": "557f67933af55905cb9ead2b1184fe3e598a3efef4715284caed5be5eccab130",
    "papel": "artefato do pacote",
    "no_repositorio": true,
    "metodo": "git_show_no_commit"
@@ -1066,17 +1074,17 @@
    "metodo": "git_show_no_commit"
   }
  ],
- "total_fontes": 122,
+ "total_fontes": 123,
  "fontes_por_metodo": {
   "registro_custodia_privada_byte_baixado_do_drive": 37,
-  "git_show_no_commit": 85
+  "git_show_no_commit": 86
  },
  "denominador": {
   "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA.",
-  "fontes_no_manifesto": 122,
+  "fontes_no_manifesto": 123,
   "artefatos_de_custodia": 37,
   "fichas_citadas_no_artigo": 43,
-  "no_repositorio": 85,
+  "no_repositorio": 86,
   "em_custodia_privada": 37,
   "o_que_conta_como_fonte": "obra cientifica ou normativa referenciada pelo texto, ficha do acervo e PDF custodiado da obra",
   "o_que_NAO_conta": [
@@ -1126,7 +1134,7 @@
  ],
  "como_reproduzir": [
   "git clone --branch hermes/bambu-v91-residuos-acv-20261205 https://github.com/takwaratec/acervo-soberania-tecnologica",
-  "git show af761aab077b0c552c6fc0a6fb3985149aa79c6e:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md | shasum -a 256",
+  "git show 6c0cd5afb54275109dbaa82c24db8304e6fe29f5:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md | shasum -a 256",
   "python3 -c \"import json;r=json.load(open('docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json'));print(r.get('placar') or r.get('resumo'))\"",
   "os PDFs: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-estrutural-auditoria-sol-20261205/pdf/"
  ],
@@ -1135,8 +1143,8 @@
   "registro_custodia_privada_byte_baixado_do_drive": "sha256 do arquivo baixado do Drive nesta rodada, conferido contra o declarado na ficha"
  },
  "pacote": {
-  "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_af761aab.json",
-  "commit_do_conteudo": "af761aab077b0c552c6fc0a6fb3985149aa79c6e",
+  "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_6c0cd5af.json",
+  "commit_do_conteudo": "6c0cd5afb54275109dbaa82c24db8304e6fe29f5",
   "commit_do_pacote": null,
   "nota": "o commit do pacote fica nulo porque um commit nao pode nomear a si mesmo; localize o pacote pelo caminho no historico"
  },
