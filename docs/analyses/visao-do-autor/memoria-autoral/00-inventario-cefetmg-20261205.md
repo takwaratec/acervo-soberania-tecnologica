@@ -126,7 +126,7 @@ As demais seguem abertas por falta de peça, e nenhuma é cobrança ao autor: s�
 
 ---
 
-## 7. Rastreabilidade dos documentos citados
+## 6. Rastreabilidade dos documentos citados
 
 Para que qualquer auditor confira a identidade dos documentos sem que o conteúdo saia da custódia privada: o hash de cada um está aqui, o arquivo integral está em `00_CUSTODIA_R4/memoria-autoral-20261205/icloud-ecolaborativa-CEFETMG/`. A lista completa dos 767 hashes está em `INVENTARIO_CEFETMG_20261205.json`, na mesma pasta.
 
@@ -139,12 +139,14 @@ Para que qualquer auditor confira a identidade dos documentos sem que o conteúd
 | 2.4 | `Proposta CEFET Incubadora.docx` | 298496 | `dfe7d1e94570c37f` |
 | 2.5 | `GRU29414342402861121.pdf` | 9688 | `074ad68d1becc233` |
 | 2.6 | `2023-CEFETMG Ensaios Destrutivos – 162 _ Departamento de Engenharia de Materiais.pdf` | 575546 | `c337149369261ad2` |
-| 2.7 | `SEI_81239123_FAPEMIG___Chamada_6 (2).pdf` | 447861 | `2fb0a2b3437993a3` |
+| A.1 | `SEI_81239123_FAPEMIG___Chamada_6 (2).pdf` | 447861 | `2fb0a2b3437993a3` |
+
+A linha `A.1` identifica um **documento adicional**: o edital da FAPEMIG não é um dos seis documentos-chave das §2.1–2.6, e por isso não recebe número de subseção. Ele aparece aqui porque é citado na §3 — o edital é fonte da afirmação sobre submissão, não prova de que ela ocorreu.
 
 A correspondência entre estes hashes e os arquivos em custódia é o que um auditor de fora do computador consegue medir. O **conteúdo** dos documentos originais não está no repositório: quem auditar apenas pelo git pode confirmar identidade e leitura declarada, não a fidelidade da leitura.
 
 
-## 6. Limites deste instrumento
+## 7. Limites deste instrumento
 
 - Não leu GPS nem EXIF completo: `exiftool` não está instalado na máquina do regente.
 - Não viu o conteúdo das imagens: leu nomes, datas e hashes.
