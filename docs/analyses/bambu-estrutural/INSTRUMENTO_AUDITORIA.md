@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 6"
+titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 7"
 gaveta: bambu-estrutural
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
@@ -33,14 +33,14 @@ São seis perguntas, e cada uma espera um veredito próprio.
 
 - **Repositório público:** https://github.com/takwaratec/acervo-soberania-tecnologica
 - **Objeto auditado:** `docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md`
-- **As fichas que ele cita:** 42 arquivos em `docs/analyses/bambu-estrutural/`, um por obra
+- **As fichas que ele cita:** 43 arquivos em `docs/analyses/bambu-estrutural/`, um por obra
 - **Registro de conferência de âncoras:** `docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json`
 - **Índice de custódia:** `docs/analyses/bambu-estrutural/INDICE_CUSTODIA.json`
 - **Os PDFs:** pasta compartilhada em leitura no Drive, `TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-estrutural-auditoria-sol-20261205/pdf/`
 
 ## 3. O que a peça é e o que ela não é
 
-É um artigo didático para quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado. Deriva do estado da arte da gaveta, e cita 42 referências.
+É um artigo didático para quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado. Deriva do estado da arte da gaveta, e cita 45 referências.
 
 Não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica.
 
@@ -72,15 +72,19 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 
 **E4, corrigido.** Uma ficha chamava o T08 de melhor absorção, quando o melhor valor aparece duas vezes, em T07 e T09.
 
-**E5, aberto e declarado.** O registro de conferência mede, para cada citação do tipo ficha, se cada número contido na referência aparece em algum lugar do corpo da ficha. Placar: 143 de 171 resolvidos, e os 28 restantes ficam em 9 blocos, nomeados no registro. Todos os blocos foram conferidos à mão contra o PDF custodiado e todos os números conferem na fonte: o que falha é o registro da ficha, não o artigo. A lista completa, com a régua de contagem declarada, está publicada no REGISTRO_CONFERENCIA ao lado.
+**E5, fechado nesta rodada.** O registro de conferência mede, para cada citação do tipo ficha, se cada número contido na referência aparece em algum lugar do corpo da ficha. Placar: 171 de 171 resolvidos, e 0 blocos em aberto. Os dois últimos pendentes eram de página errada, não de ficha omissa: a citação de Sasahara dizia p. 21 e o trecho está no PDF p. 25 (fólio 23), e a de China carregava a faixa de fólios do extrato numa frase que não precisava dela.
 
 **E6, aberto e declarado.** A ficha de Pereira (2012) descreve as tabelas por assunto, não por número, e por isso a resolução automática de página falha nela. A conferência existe, a resolução automática não.
 
 **E7, corrigido nesta versão.** A v4 publicada, que é a anterior a esta, **perdeu conteúdo científico da v3 por erro de operação**: o arquivo foi restaurado de uma cópia de trabalho presa na v2, e não do commit que carregava a v3. Voltaram com isso a citação à coletânea inteira, os fólios errados (445 e 447) e a leitura de aproveitamento sem a distinção entre volume e peças. A v5 recupera o conteúdo da v3 e mantém só as duas correções editoriais legítimas da v4: a voz em primeira pessoa e o negrito nos valores com unidade. A perda foi identificada pelo auditor externo na conferência de recebimento do pacote R2, e o achado dele está aceito por inteiro.
 
-**E8, corrigido nesta versão.** As contagens de fonte do texto eram herdadas, não medidas: o artigo declarava 39 fichas citadas e 41 referências, e o texto tem 42 fichas e 42 entradas de referência. As contagens do corpo e do front matter passam a ser as medidas.
+**E8, corrigido nesta versão.** As contagens de fonte do texto eram herdadas, não medidas: o artigo declarava 39 fichas citadas e 41 referências, e o texto tem 43 fichas e 45 entradas de referência. As contagens do corpo e do front matter passam a ser as medidas.
 
 **E9, aberto e declarado.** A ficha de Siqueira (2025) declara os bytes na nota e o hash no campo do hash, sem `fonte_bytes` preenchido. É desvio de forma no front matter.
+
+**E10, corrigido nesta versão.** A reauditoria externa da v6 encontrou sete inconsistências que alteravam o sentido da evidência, e todas foram corrigidas: a perda de tração a 150 °C (7,3% em 3 h e 23% em 24 h, e não um quarto na menor exposição), a divergência interna da fonte de Reghin entre 74,67 e 63,11 MPa, a leitura do teor de umidade de 12% como classe de serviço e não como ponto em que a parede deixa de responder, o nó da amarração que existe e fica oculto, o coeficiente de variação de 51,53% que é do deslizamento e não da configuração inteira, o aproveitamento de 72% que é medido em comprimento, e o verbete de tratamento preservativo que afirmava não alterar a resistência.
+
+**E11, corrigido nesta versão.** A bibliografia foi refeita à mão, entrada por entrada: 45 entradas em ABNT, com o título impresso no lugar do título editorial da ficha (o caso de Siqueira), autoria recomposta (o caso de Scharfenberg), e três referências que existiam no corpo e não estavam na lista (Sasahara, Vengala e Rao, Zhu e Lv). A tabela de correspondência estava quebrada por um título de artigo inserido no meio dela, e foi refeita.
 
 ## 6. O que esta versão tem de diferente da v3, e como isso foi verificado
 
@@ -94,7 +98,7 @@ Três correções incidem sobre o corpo da v3, e nenhuma delas toca número de m
 
 ## 7. Tabela de custódia
 
-36 artefatos para 42 fichas: 34 PDFs, 2 capturas web, e um livro que serve a 7 fichas de capítulo. Soma de 324.1 MB em disco na pasta original. Os dezesseis primeiros caracteres do `sha256` estão aqui; o hash completo está no `INDICE_CUSTODIA.json`.
+37 artefatos para 43 fichas: 35 PDFs, 2 capturas web, e um livro que serve a 7 fichas de capítulo. Soma de 326.7 MB em disco na pasta original. Os dezesseis primeiros caracteres do `sha256` estão aqui; o hash completo está no `INDICE_CUSTODIA.json`.
 
 | arquivo na pasta da rodada | bytes | sha256 (16) | fichas que apontam para ele |
 |---|---|---|---|
@@ -130,12 +134,13 @@ Três correções incidem sobre o corpo da v3, e nenhuma delas toca número de m
 | `sa-2022-densificacao-dendrocalamus-asper.pdf` | 2.349.479 | `a308eee0fdd4ec77` | `sa-2022-densificacao-dendrocalamus-asper` |
 | `sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf` | 3.881.808 | `f92ac3732beeb7ac` | `sanchez-cruz-2002-phyllostachys-aurea-flambagem` |
 | `santos-2024-poetica-narrativa-tectonica-bambu.pdf` | 28.014.463 | `a4b4575e0645c030` | `santos-2024-poetica-narrativa-tectonica-bambu` |
+| `sasahara-2025-aderencia-bambu-concreto.pdf` | 2.637.631 | `23cff388330d58da` | `sasahara-2025-aderencia-bambu-concreto` |
 | `scharfenberg-2024-flexao-tres-especies-brasil.pdf` | 3.398.702 | `de277d88abd3356d` | `scharfenberg-2024-flexao-tres-especies-brasil` |
 | `siqueira-2025-vigas-blc-bioconcreto.pdf` | 10.161.461 | `ee91fb1ea0d8678d` | `siqueira-2025-vigas-blc-bioconcreto` |
 | `tarverdi-2024-paineis-bambu-achatado-colado.pdf` | 3.705.951 | `16ce059893b8205c` | `tarverdi-2024-paineis-bambu-achatado-colado` |
 | `yonezawa-sd-amarracao-nailon-shakuhachi.html` | 12.997 | `34f35d1eb97b429e` | `yonezawa-sd-amarracao-nailon-shakuhachi` |
 
-**Método.** Para cada ficha citada, o hash e o caminho saem do front matter da ficha no commit. O arquivo é localizado no disco privado, o `sha256` é recalculado sobre os bytes, e depois recalculado outra vez sobre o byte **baixado do Drive**. Conferir contra o disco prova que o disco está certo; não prova que o auditor abre o arquivo. As 36 conferem nas duas medidas.
+**Método.** Para cada ficha citada, o hash e o caminho saem do front matter da ficha no commit. O arquivo é localizado no disco privado, o `sha256` é recalculado sobre os bytes, e depois recalculado outra vez sobre o byte **baixado do Drive**. Conferir contra o disco prova que o disco está certo; não prova que o auditor abre o arquivo. As 37 conferem nas duas medidas.
 
 Isso prova que o arquivo que você abre é o que a ficha descreve. **Não** prova que ele coincide com o publicado na editora.
 
