@@ -52,7 +52,8 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 | **Título** | Bambu engenheirado estrutural, caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB) |
 | **DOI** | Não declarado na fonte |
 | **Identificador** | 20.500.14289/21502 (Repositório UFSCar) |
-| **Páginas** | 414 (411 f. na ficha catalográfica, p. 3) |
+| **Páginas** | 414 (411 f. na ficha catalográfica, p. 3), com folio impresso = PDF - 3 |
+| **Localização das passagens citadas** | As 20 empresas selecionadas no PDF p. 169 (folio 166); as 13 empresas da China no PDF p. 170 (folio 167) |
 | **Hash SHA-256** | 60c32dab… (completo no front matter) |
 | **Banca** | André Luis Christoforo (presidente); Sérgio Augusto Mello da Silva; Maristela Gava |
 

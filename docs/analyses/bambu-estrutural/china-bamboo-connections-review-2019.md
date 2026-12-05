@@ -27,7 +27,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 | Título | *Review on Connections for Original Bamboo Structures* |
 | Autores | Chaokun Hong; Haitao Li; Rodolfo Lorenzo; Gang Wu; Ileana Corbi; Ottavia Corbi; Zhenhua Xiong; Dong Yang; Huizhong Zhang |
 | Periódico | *Journal of Renewable Materials* |
-| Ano, volume e páginas | 2019, v. 7, n. 8, p. 713–730 |
+| Ano, volume e páginas | 2019, v. 7, n. 8, p. 713–730 (folio impresso); o extrato em custodia tem 18 paginas, com folio = PDF + 712, entao o folio 727 e o PDF p. 15 |
 | DOI | [10.32604/jrm.2019.07647](https://doi.org/10.32604/jrm.2019.07647) |
 | Tipo | Artigo de revisão |
 | Objeto | Métodos de conexão para estruturas feitas com colmos de bambu roliço |
