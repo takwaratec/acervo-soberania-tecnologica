@@ -111,11 +111,13 @@ Esta seção existe por um motivo só: a palavra "patented" aparece no formulár
 
 O Projeto de PI de **31/10/2023** propõe **marca de certificação** e **duas patentes**. O formulário Nature Awards, de dezembro do mesmo ano, afirma "our patented pressurized vapor infusion system".
 
-**Fato, pelo autor: não houve patente concedida, nem pedido em andamento.** O autor abandonou a proteção e a pesquisa seguiu como pesquisa independente, bancada por ele próprio. Isso está encerrado e não precisa de documento: a ausência de patente é a condição declarada da obra, não uma lacuna a preencher.
+**O que os documentos mostram:** o Projeto de PI de **31/10/2023** **propõe** marca de certificação e duas patentes; o formulário Nature Awards, de dezembro do mesmo ano, **usa a expressão** "our patented pressurized vapor infusion system". Nenhum dos dois registra concessão nem número de pedido. Esse é o limite dos documentos — e é limite do documento, não exigência de prova ao autor.
+
+**Situação, conforme declarada pelo autor em 5/12/2026:** não há patente concedida nem pedido em andamento. A proteção foi abandonada e a pesquisa seguiu como pesquisa independente, bancada por ele próprio. A ausência de patente é a condição declarada da obra, não uma lacuna a preencher.
 
 ### 8.2 O que dizer nos textos editoriais
 
-Nunca "patenteado", nunca "patente requerida", nunca "em processo de patente". A formulação sustentada é: **tecnologia em desenvolvimento aberto, sem proteção industrial, sob pesquisa independente**.
+Nunca "patenteado", nunca "patente requerida", nunca "em processo de patente". A formulação sustentada é: **tecnologia em desenvolvimento aberto, sem proteção industrial, sob pesquisa independente** — situação declarada pelo autor em 5/12/2026. **Toda vez que essa formulação aparecer num texto, ela leva a data**: é o estado em 2026, não uma condição permanente, e um depósito futuro a tornaria obsoleta.
 
 O "patented" de 2023 é erro de redação do próprio formulário, do autor para si mesmo, e não se propaga para texto nenhum.
 

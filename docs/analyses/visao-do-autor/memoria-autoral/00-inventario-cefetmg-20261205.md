@@ -31,7 +31,7 @@ Consequência, escrita para não ser descoberta depois: **o LOTE 1 não tem conj
 
 Duas observações de método, para que o número não engane:
 
-- A pasta `INPI/` tem 327 arquivos e **não contém pedido de patente**. Contém módulos de curso do INPI, um vault de notas e imagens coladas.
+- A pasta `INPI/` tem 327 arquivos: módulos de curso do INPI, um vault de notas e imagens coladas. **Nenhum documento de pedido de patente dentro dessa pasta** — o que é medição do conteúdo dela, não afirmação sobre o que existe fora.
 - "Ensaios Destrutivos" é o nome de um arquivo, não de um ensaio executado (§2.6).
 
 ---
@@ -95,7 +95,9 @@ Nenhuma foi resolvida por decisão do curador. Todas ficam registradas com as du
 | 4 | Nature Awards: cerca de US$ 150 mil investidos em uma década | nenhum lastro contábil no corpus (financeiro da empresa ficou fora por decisão) | valor é declaração autoral, não auditada |
 | 5 | Proposta à incubadora, fev/2023 | pagamento da taxa em fev/2024, sem contrato localizado | ingresso aparente com instrumento jurídico ausente |
 
-A contradição 1 é a mais sensível: a expressão "patented" circulou em documento submetido a prêmio internacional. Se não houver depósito, ela precisa de correção pública — e essa decisão é do autor, não do curador.
+A contradição **1 está resolvida por declaração do autor, em 5/12/2026**: não há patente concedida nem pedido em andamento, e a proteção foi abandonada. O "patented" de 2023 foi uso indevido da palavra pelo próprio formulário; não se propaga para texto nenhum. A decisão sobre eventual correção pública do documento submetido ao prêmio é do autor, e ela não é matéria deste inventário.
+
+As demais seguem abertas por falta de peça, e nenhuma é cobrança ao autor: são limites do corpus, registrados para que ninguém os apresente como resolvidos.
 
 ---
 
@@ -103,7 +105,6 @@ A contradição 1 é a mais sensível: a expressão "patented" circulou em docum
 
 - **Contrato de incubação** CEFET-MG/Nascente — ausente. É o documento que separa "pagou taxa" de "está incubada sob contrato".
 - **Comprovante de submissão à FAPEMIG** — ausente. Os dois PDFs do edital são byte-idênticos entre si.
-- **Protocolo INPI**, se existir depósito — ausente.
 - **Laudo de ensaio** de qualquer material — ausente.
 - **2010–2013** — nenhuma mídia nem documento localizado.
 
