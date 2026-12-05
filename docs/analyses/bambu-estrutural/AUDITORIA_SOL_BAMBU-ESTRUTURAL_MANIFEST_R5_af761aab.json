@@ -1135,7 +1135,7 @@
   "registro_custodia_privada_byte_baixado_do_drive": "sha256 do arquivo baixado do Drive nesta rodada, conferido contra o declarado na ficha"
  },
  "pacote": {
-  "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_<curto>.json",
+  "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_af761aab.json",
   "commit_do_conteudo": "af761aab077b0c552c6fc0a6fb3985149aa79c6e",
   "commit_do_pacote": null,
   "nota": "o commit do pacote fica nulo porque um commit nao pode nomear a si mesmo; localize o pacote pelo caminho no historico"

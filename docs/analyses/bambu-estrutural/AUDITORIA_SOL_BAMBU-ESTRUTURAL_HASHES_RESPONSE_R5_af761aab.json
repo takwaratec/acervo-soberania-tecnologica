@@ -3,7 +3,7 @@
  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R5",
  "commit_alvo": "af761aab077b0c552c6fc0a6fb3985149aa79c6e",
  "manifest_path_lido": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_af761aab.json",
- "sha256_do_manifesto": "b4a9f88039df46af5decde0982c45baf8be5dd5d0e3ad555fe3f0d8af5deb91b",
+ "sha256_do_manifesto": "cd3fd682b48fec4fefb1b61607f65ccb0fbde8e6b38e635dc7d08097787df065",
  "metodo": "Ver metodos_de_hash no manifesto: para os objetos do repositorio, git show; para os PDFs, o byte baixado do Drive.",
  "total_fontes": 122,
  "chave": "<metodo>::<path>",
@@ -131,5 +131,5 @@
   "git_show_no_commit::docs/analyses/bambu-estrutural/tarverdi-2024-paineis-bambu-achatado-colado.md": "bb875c6ade56ec503ca3af1eaa0dd8dca74c8b6fbb3a8b3b1fce3638a5d16999",
   "git_show_no_commit::docs/analyses/bambu-estrutural/van-doninck-2020-ciclos-floracao-landsat.md": "e0663eb63fc49d65fc6ec1561c546833319535d7e810d6b03598f69ea0866bb4"
  },
- "bytes_do_manifesto": 48223
+ "bytes_do_manifesto": 48224
 }
