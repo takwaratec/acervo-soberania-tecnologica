@@ -1,0 +1,33 @@
+{
+ "front": "MTCC-MEMORIA-AUTORAL",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/visao-do-autor/**",
+  "governanca/frentes/MTCC-MEMORIA-AUTORAL.json"
+ ],
+ "nome_humano": "MTCC — memoria da pesquisa empirica autoral (custodia e reconciliacao)",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-05T12:25:41Z",
+ "topico": "telegram-36938",
+ "nota": "Frente transversal de custodia da memoria autoral: recupera, reconcilia e custodia a producao documental da trajetoria de pesquisa empirica do autor, para referenciamento nos estados da arte das frentes tematicas. Nao produz artigo, nao abre gaveta, nao edita gaveta alheia.",
+ "estado": "ABERTA",
+ "criterio_terminal": [
+  "inventario reconciliado do corpus autoral com a custodia declarada por pasta e hash, sem refazer ficha satisfatoria",
+  "matriz transversal documento x experiencia x fonte cientifica x hipotese x gaveta, servindo de consulta unica pelas frentes editoriais",
+  "sintese documental da trajetoria com o que cada unidade permite e nao permite afirmar, e o que exige juizo autoral marcado como PENDENTE_DO_AUTOR",
+  "contradicoes registradas com as duas fontes lado a lado e a versao historica preservada, nunca apagada",
+  "fonte nao localizada e NAO_OBTIDO e acesso bloqueado e NAO_VERIFICAVEL, e nenhum dos dois e PASS"
+ ],
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime no ledger r4-claims; este arquivo apenas torna a mesma frente mensuravel pelo gate de escopo do repositorio. Nao amplia escopo: write_scope reproduz o escopo declarado no ledger (docs/analyses/visao-do-autor/**) e acrescenta somente este proprio registro, sem o qual o gate nao consegue medir nada.",
+ "autorreferencia_declarada": "a frente declara o proprio arquivo de registro no write_scope. Isso permite escrita do proprio escopo, e o diff mostra o que mudou: o registro reproduz o ledger, nao o altera. Registrado aqui como fragilidade conhecida, para o auditor decidir se o padrao deve mudar.",
+ "referencias": {
+  "ledger_ref": "refs/heads/r4-claims",
+  "abertura_commit": "01bb1ec95440b36849a724c177359454f1e83cb1",
+  "registro_ledger": "frentes_abertas/MTCC-MEMORIA-AUTORAL.json",
+  "mandato_nos_anais": "ops/command-center/transicao-r4/ABERTURA_FRENTE_MTCC_MEMORIA_AUTORAL_20261205.md",
+  "plano_diretor": "ops/command-center/anais/2026-12-05_ANAIS_PLANO_DIRETOR_OBRA_AUTORAL_TAKWARA_R1.md",
+  "custodia_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/memoria-autoral-20261205"
+ }
+}

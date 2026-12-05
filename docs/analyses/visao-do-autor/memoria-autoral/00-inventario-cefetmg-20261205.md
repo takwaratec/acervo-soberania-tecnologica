@@ -1,0 +1,127 @@
+# Inventário CEFET-MG — reconhecimento intelectual dos 767 arquivos recuperados
+
+**Frente:** MTCC-MEMORIA-AUTORAL · tarefa `R4-MTCC-MEMORIA-AUTORAL-ICONOGRAFIA-20261205-R1`
+**Data:** 5 de dezembro de 2026
+**Escopo:** leitura e classificação do conjunto `icloud-ecolaborativa-CEFETMG`, já em custódia privada
+**Natureza:** instrumento de reconhecimento documental. Não homologa nada, não publica nada.
+
+Este documento é a camada pública. O inventário completo, com nomes de arquivo, hashes e caminhos, fica em custódia privada, na mesma raiz declarada pela PR #229: `00_CUSTODIA_R4/memoria-autoral-20261205`. Documentos com dados pessoais (CPF, CNPJ, recibos) não são reproduzidos aqui.
+
+---
+
+## 1. Composição medida
+
+767 arquivos, 2,58 GB, com sha256 calculado por arquivo.
+
+| Natureza | Arquivos | Leitura |
+|---|---:|---|
+| Dossiê Nature Awards / Spinoff Prize | 50 | formulários, pitch e vídeos de anexo |
+| Proposta à incubadora Nascente/CEFET-MG | 9 | proposta, canvas e revisão por terceiro |
+| FAPEMIG — Chamada 6 | 14 | edital e export com memoriais descritivos |
+| Propriedade intelectual e curso INPI | 327 | maioria material de formação, não pedido de patente |
+| Declarações e comprovantes institucionais | 4 | IFB, GRU da incubação, processos |
+| Mídia (fotografia e vídeo) | 161 | domos, forno, conexões, pitch |
+| Texto autoral | 40 | artigos, relatos, históricos |
+| Ruído de captura (js/css/html, plugins) | 88 | não é documento: é página salva e configuração |
+| Outros (livros de terceiro, projetos, questionários) | 182 | mistura heterogênea |
+
+Duas observações de método, para que o número não engane:
+
+- A pasta `INPI/` tem 327 arquivos e **não contém pedido de patente**. Contém módulos de curso do INPI, um vault de notas e imagens coladas.
+- "Ensaios Destrutivos" é o nome de um arquivo, não de um ensaio executado (§2.6).
+
+---
+
+## 2. Os seis documentos que mudam o que se pode afirmar
+
+### 2.1 Declaração institucional do IFB — 11 de maio de 2022
+
+Documento assinado eletronicamente no SUAP, com código verificador e código de autenticação. Atesta que o autor atuou em **Editais de Pesquisa e Extensão do IFB** — 12/2019 PIBIC, 41/2018 PROGRUPOS, 14/2019 PIBITI e 40/2018 — no grupo de planejamento, coordenação, execução, acompanhamento de bolsistas e apresentação de relatórios técnicos e financeiros, referentes ao projeto **"Produção de uma unidade de tratamento para bambu — tecnologia social de apoio à agricultura familiar"**. Anexa termos de finalização de processo com prestação de contas técnica e financeira **aprovada**.
+
+- **Permite afirmar:** participação documentada em projeto de pesquisa e extensão do IFB entre 2018 e 2021, com coordenação de bolsistas e prestação de contas aprovada, e o nome exato do projeto.
+- **Não permite:** afirmar vínculo empregatício, bolsa própria, coordenação formal do projeto (a declaração atribui participação) ou resultados técnicos obtidos.
+
+Este é o documento mais forte do conjunto para o período 2018–2022, e resolve uma lacuna que a linha do tempo autoral vinha sustentando por referência indireta.
+
+### 2.2 Projeto de Proteção da Propriedade Intelectual — 31 de outubro de 2023
+
+Documento assinado que propõe três atos: marca de certificação "Takwara Green" em três níveis; patente de invenção do forno ecológico, com licenciamento aberto e co-titularidade CEFET-MG; patente de invenção das conexões flexíveis para domos geodésicos.
+
+- **Permite afirmar:** que em 31/10/2023 existia **projeto** de proteção, com escopo e estratégia definidos.
+- **Não permite:** afirmar depósito, exame ou concessão. Não há número de pedido, protocolo ou comprovante no corpus.
+
+### 2.3 Formulário Nature Awards / Spinoff Prize — 7 e 12 de dezembro de 2023
+
+Texto submetido em primeira pessoa: trajetória, motivação ecológica, mais de dez anos de desenvolvimento, investimento familiar declarado, incubação no CEFET-MG e a expressão "our patented pressurized vapor infusion system".
+
+- **Permite afirmar:** o que foi **submetido** em dezembro de 2023, com data e conteúdo preservados, e a formulação intelectual daquele momento.
+- **Não permite:** afirmar patente (ver contradição 1) nem validação científica concluída.
+
+### 2.4 Proposta à incubadora Nascente CEFET-MG — fevereiro de 2023
+
+Proposta completa, canvas e uma revisão por terceiro nomeado.
+
+- **Permite afirmar:** o conteúdo da proposta de incubação e que houve leitura crítica externa antes do envio.
+
+### 2.5 Comprovante de pagamento à incubadora — 2 de fevereiro de 2024
+
+Guia de Recolhimento da União no valor de R$ 180,00, paga em 02/02/2024, com tipo de pagamento identificado como **programa de incubação da Nascente**, contribuinte a pessoa jurídica familiar.
+
+- **Permite afirmar:** que houve **pagamento de taxa do programa de incubação** em fevereiro de 2024 — indício material de ingresso efetivo, não apenas de proposta.
+- **Não permite:** afirmar contrato assinado, prazo, obrigações ou contrapartidas. **O contrato de incubação não está neste conjunto.**
+
+### 2.6 "Ensaios Destrutivos – 162" — 17 de abril de 2023
+
+É a **impressão da página do laboratório** do Departamento de Engenharia de Materiais do CEFET-MG, não um laudo. A própria página declara que há limitações quanto ao uso para emissão de laudos, principalmente por falta de calibração e manutenção adequada.
+
+- **Permite afirmar:** que o laboratório foi identificado e suas condições de acesso conhecidas em abril de 2023.
+- **Não permite:** afirmar que qualquer ensaio de bambu foi executado ali.
+
+---
+
+## 3. Contradições abertas, preservadas
+
+Nenhuma foi resolvida por decisão do curador. Todas ficam registradas com as duas fontes lado a lado.
+
+| # | Uma fonte diz | Outra fonte mostra | Leitura |
+|---|---|---|---|
+| 1 | Nature Awards, 12/12/2023: sistema "patenteado" | Projeto de PI, 31/10/2023: patente **proposta**, sem número de depósito | afirmação de patente sem lastro no corpus |
+| 2 | Nature Awards: validação científica em curso com o CEFET-MG | "Ensaios Destrutivos" é página de laboratório que declara não emitir laudo por falta de calibração | validação declarada, não executada no corpus |
+| 3 | Nature Awards: mais de dez anos de desenvolvimento | registro contemporâneo mais antigo do corpus: fotografia de 08/05/2014 | o início em 2010 permanece retrospectivo |
+| 4 | Nature Awards: cerca de US$ 150 mil investidos em uma década | nenhum lastro contábil no corpus (financeiro da empresa ficou fora por decisão) | valor é declaração autoral, não auditada |
+| 5 | Proposta à incubadora, fev/2023 | pagamento da taxa em fev/2024, sem contrato localizado | ingresso aparente com instrumento jurídico ausente |
+
+A contradição 1 é a mais sensível: a expressão "patented" circulou em documento submetido a prêmio internacional. Se não houver depósito, ela precisa de correção pública — e essa decisão é do autor, não do curador.
+
+---
+
+## 4. Lacunas declaradas
+
+- **Contrato de incubação** CEFET-MG/Nascente — ausente. É o documento que separa "pagou taxa" de "está incubada sob contrato".
+- **Comprovante de submissão à FAPEMIG** — ausente. Os dois PDFs do edital são byte-idênticos entre si.
+- **Protocolo INPI**, se existir depósito — ausente.
+- **Laudo de ensaio** de qualquer material — ausente.
+- **2010–2013** — nenhuma mídia nem documento localizado.
+
+---
+
+## 5. Aproveitamento editorial imediato
+
+| Gaveta | Conjunto que já serve | Limite de uso |
+|---|---|---|
+| Bambu estrutural | vídeos de domos, sequência do icosaedro, fotografia de conexão (2014) | documenta construção, não resistência |
+| Tratamentos e preservação | vídeos do forno, memoriais descritivos, texto do formulário Nature | documenta protótipo e método proposto, não eficácia |
+| PU vegetal e biocompósitos | passagens do formulário sobre fornecedores e formulação; notas de pesquisa | relato de prática, sem medição |
+| Pirólise e biomassa | animações do forno, memoriais, projeto de briquetes | proposta e protótipo |
+| Perfil autoral e ORCID | declaração do IFB, comprovante da incubadora, formulário Nature | base institucional verificável |
+| Livro autoral | formulário Nature (narrativa em primeira pessoa), histórico São Tomé | fonte de voz e contexto, não de fato científico |
+
+---
+
+## 6. Limites deste instrumento
+
+- Não leu GPS nem EXIF completo: `exiftool` não está instalado na máquina do regente.
+- Não viu o conteúdo das imagens: leu nomes, datas e hashes.
+- Não mediu os remotes de backup inacessíveis.
+- Não verifica o mérito científico de nenhuma afirmação — apenas o que cada documento permite sustentar.
+- Nada foi movido, renomeado, recortado ou publicado.
