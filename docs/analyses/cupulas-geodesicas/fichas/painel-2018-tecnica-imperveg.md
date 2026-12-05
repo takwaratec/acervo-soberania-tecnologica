@@ -8,6 +8,8 @@ frente: CUPULAS-GEODESICAS
 slug: painel-2018-tecnica-imperveg
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
+fonte_primaria: JPEG de 17.716 x 11.811 px, 1.696.001 B, peca unica de pagina unica; original em Drive, copia local em 4 partes
+leitura: INTEGRAL da peca (transcricao por visao, 2 recortes: integral e cabecalho)
 identificador: sem-doi-registrado
 source_url: https://drive.google.com/file/d/1pUzKYt_-ThRTg6gpG_TjmvIKW_f0tqc-/view
 data_revisao: 2026-12-05

@@ -7,6 +7,8 @@ frente: CUPULAS-GEODESICAS
 slug: melo-2019-forno-ecologico-ifb
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
+fonte_primaria: Relatorio Final PRO GRUPOS (IFB, 29 p.) - o projeto que originou o trabalho de 2019; os anais do XI CBA nao foram localizados
+leitura: INTEGRAL do relatorio final (29 p.), dos 4 .docx de secao e dos 2 paineis de evento; anais NAO lidos
 identificador: sem-doi-registrado
 source_url: NOT_VERIFIED
 ficha_id: FICHA_MELO_2019_Forno_Ecologico_IFB

@@ -19,6 +19,7 @@ origem_sha256: 0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216
 origem_bytes: 69653538
 texto_extraido_sha256: e15df50c63c3d617237b84c66aae3203605ad9096fc4799cec370d3f50ca4030
 texto_extraido_paginas: 160
+leitura: INTEGRAL — as 160 páginas extraídas por PyMuPDF, com o capítulo "Domes" conferido página a página
 texto_extraido_chars: 146289
 extracao_propria: PyMuPDF 1.24.14 (MuPDF 1.24.11), pagina a pagina, reextracao conferida em 2026-12-04 — a extracao de 2026-11-30 nao se reproduzia com o binario disponivel e foi substituida
 data_revisao: 2026-12-04
