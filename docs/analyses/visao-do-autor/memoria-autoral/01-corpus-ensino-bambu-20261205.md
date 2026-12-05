@@ -85,6 +85,8 @@ Isso é registro contemporâneo de 2023 sobre a origem, não prova de atividade 
 | A formação visava agentes multiplicadores certificados | formulário (seção modelo de negócio) | certificação era meta para 2025, não obtida no corpus |
 | Havia material didático previsto: manuais e cartilhas | proposta São Thomé | previsto, não localizado como artefato pronto |
 | A origem da tecnologia era datada pelo autor em 2011 | proposta São Thomé | afirmação de 2023 sobre 2011 |
+| Em 2023 circulou a palavra "patented" para o sistema de infusão por vapor pressurizado | formulário Nature Awards, dez/2023 | uso da palavra pelo autor, **não** prova de patente concedida nem de pedido ativo |
+| O autor declara que não há pedido de patente em andamento e que não deu seguimento no INPI | depoimento de 5/12/2026 | depoimento citado; a situação do depósito de 2012 é matéria de consulta ao INPI, não deste corpus |
 
 ---
 
@@ -119,11 +121,13 @@ O que esse depoimento estabelece, e o que não estabelece:
 - **Estabelece** que o autor não considera haver pedido em andamento, e que não houve prosseguimento no INPI.
 - **Estabelece** a existência **alegada** de um depósito de 2012, anterior a toda a documentação do corpus.
 - **Não estabelece** que o depósito de 2012 tenha sido feito, nem em que modalidade, nem se caducou, nem se continua resgatável. Isso é matéria de consulta ao INPI, não de memória.
-- **Não estabelece** qual sistema técnico o depósito de 2012 cobria. A "pressurized vapor infusion system" que o formulário de 2023 declara "patented" é uma tecnologia **posterior**, e o depoimento não a alcança.
+- **Não estabelece** qual sistema técnico o depósito de 2012 cobria. Se ele cobria o mesmo sistema que o formulário de 2023 chama de "pressurized vapor infusion", ou um estágio anterior diferente, **este corpus não permite decidir**: o documento de 2012 não está no conjunto, e o formulário de 2023 não descreve o protocolo do depósito anterior. Não afirmo que a tecnologia de 2012 seja anterior nem que seja outra — afirmo que a relação não foi medida.
 
 ### 8.3 O que dizer nos textos editoriais
 
-Nunca "patenteado", nunca "patente requerida". A formulação sustentada por este corpus é: **sistema em desenvolvimento, com pedido de patente proposto em 2023 e não levado a depósito**. Se o depósito de 2012 for localizado e estiver vivo, isso muda — mas só a consulta ao INPI muda isso, não este documento.
+Nunca "patenteado", nunca "patente requerida". A formulação sustentada por este corpus é: **sistema em desenvolvimento, com proposta de proteção registrada em projeto de PI de outubro de 2023 e sem número de depósito neste corpus**.
+
+Cuidado com o erro simétrico: este corpus **não registra** número, protocolo ou comprovante de depósito em 2023 — o que é diferente de afirmar que nenhum depósito houve. Quem escrever sobre isso deve dizer *"não há registro documental de depósito no conjunto"*, não *"não houve depósito"*. A única afirmação sobre ausência que este corpus pode reproduzir é a do próprio autor, e ela vem citada e datada (§8.2).
 
 ### 8.4 Ação pendente, e é do autor
 
@@ -145,6 +149,8 @@ Consultar o INPI pelo depósito de 2012: número, data, modalidade, situação a
 
 Rodada **R1** (`CODEX_LUNA_MEDIUM`, esforço `medium`) sobre o commit `75851909`: veredito **NAO_APTO**. O parecer declarou `PONTOS_ABERTOS=2` e, no corpo, nomeou **três** abertos — P3, P5 e P7. A contagem do próprio parecer estava inconsistente, e isso é registrado aqui em vez de arredondado.
 
+**O que este `APTO` alcança, e o que não alcança:** a rodada **R3** deu `APTO` com zero pontos abertos sobre o commit **`595bdc6c`**. Depois disso o documento recebeu a §8 (propriedade intelectual) e a renumeração das seções, no commit **`014de84d`**. **O `APTO` não se estende ao texto novo** — ele aprovou um alvo que deixou de existir. A §8 responde a uma rodada própria, a **R4**, cujos pontos estão listados abaixo.
+
 Estado depois da correção (commit `47a17e49`), conforme a rodada de fecho **R2**:
 
 | Ponto | Assunto | R1 | R2 | O que sustenta |
@@ -159,5 +165,12 @@ Estado depois da correção (commit `47a17e49`), conforme a rodada de fecho **R2
 | P8 | fidelidade deste relato | — | aberto na primeira versão, **corrigido aqui** | a versão anterior repetia "dois pontos abertos"; a tabela acima substitui a contagem pelo estado por ponto |
 
 Duas coisas que esta seção não faz, de propósito: não declara o documento aprovado — quem aprova é o autor, com o parecer em mãos — e não fecha o risco do P5, porque fechá-lo exige alterar o instrumento de escopo do repositório, que não é desta frente.
+
+**Rodada R4 — o que ela abriu e o que mudou aqui.** A R4 auditou a §8 e devolveu `NAO_APTO` com quatro pontos, todos acatados:
+
+- **B1** — a tabela da §5 não tinha linha sobre propriedade intelectual, deixando a §8 sem espelho na seção que prescreve o que se pode escrever. Acrescentadas duas linhas, com o limite de cada uma.
+- **B2** — eu afirmava que a tecnologia de 2023 era "posterior" e que o depoimento de 2012 "não a alcança". O auditor mostrou que isso é **suposição minha**, não leitura: faltam os dois documentos para comparar. A conclusão foi **retirada** e substituída pela afirmação de que a relação não foi medida.
+- **B3** — eu prescrevia "não levado a depósito", o que afirma ausência no mundo. O corpus só permite dizer que **não há registro documental** de depósito. Corrigido, com a proibição explícita do erro simétrico.
+- **B5** — esta seção não registrava a R3 nem delimitava o alcance do seu `APTO`. Corrigido acima.
 
 
