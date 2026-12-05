@@ -1,374 +1,461 @@
 {
- "instrumento": "gerado a partir do front matter das fichas e do tamanho em disco, em 2026-12-05",
+ "instrumento": "gerado a partir do front matter das fichas no origin/main e do tamanho em disco, em 2026-12-05",
  "remote": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-estrutural-auditoria-sol-20261205/pdf",
- "metodo": "para cada ficha citada, o PDF foi localizado no disco privado, o sha256 recalculado sobre o arquivo e comparado com o hash declarado na ficha; onde o hash do corpo nao conferia, o valor veio da nota do pacote e o desvio esta declarado na ficha",
- "o_que_isto_prova": "que o arquivo aberto na pasta compartilhada é o que a ficha descreve",
+ "metodo": "para cada ficha citada pelo artigo, o hash e o caminho saem do front matter da ficha no commit; o arquivo e localizado no disco privado, e o sha256 e recalculado sobre os bytes do arquivo. Depois, o mesmo hash e conferido sobre o byte baixado do Drive",
+ "o_que_isto_prova": "que o arquivo aberto na pasta compartilhada e o que a ficha descreve",
  "o_que_isto_nao_prova": "que esse arquivo coincide com o publicado na editora",
- "total_fontes": 36,
+ "artefatos": 36,
+ "fichas_citadas": 42,
  "soma_bytes": 324062273,
- "sem_pdf": [
-  "goss-2026-amarracao-flauta-bambu captura web integral",
-  "yonezawa-sd-amarracao-nailon-shakuhachi captura web integral"
- ],
- "obra_mae_sem_ficha": "drumond-wiedman-2017-bambus-no-brasil — obra-mae das sete fichas de capitulo",
+ "artefato_compartilhado": {
+  "arquivo": "drumond-wiedman-2017-bambus-no-brasil.pdf",
+  "serve": [
+   "almeida-2017-balc-insumo-industrial-brasil",
+   "azambuja-2017-esquadrias-bambu-laminado-colado",
+   "beraldo-2017-compositos-cimento-bambu-telhas",
+   "cortez-barbosa-2017-materiais-lignocelulosicos-reforcados-bambu",
+   "lima-2017-guadua-weberbaueri-paineis-compensados",
+   "mendes-2017-paineis-aglomerados-bambu",
+   "noia-2017-sistema-construtivo-bambu-his"
+  ],
+  "nota": "a coletanea tem um PDF e sete fichas de capitulo; cada ficha declara o folio que leu, e a conferencia de folio e por ficha"
+ },
  "itens": [
   {
-   "ficha": "alves-2025-bambu-engenheirado-clb",
-   "arquivo_no_remote": "alves-2025-bambu-engenheirado-clb.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2025-alves-bambu-engenheirado-clb/original.pdf",
-   "bytes": 15716462,
-   "sha256": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "azadeh-2018-calor-propriedades-dendrocalamus",
-   "arquivo_no_remote": "azadeh-2018-calor-propriedades-dendrocalamus.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/original/azadeh-2018-calor-propriedades-dendrocalamus.pdf",
-   "bytes": 15136792,
-   "sha256": "d6d1b50ef1a93089786ca6740d1a8827dd153919283336c36eb369aea1a00d39",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "bambus-2002-conexoes-bambu",
-   "arquivo_no_remote": "bambus-2002-conexoes-bambu.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2002-bamboo-connections.pdf",
-   "bytes": 1155972,
-   "sha256": "e5ced461b192887272c8e6b9ac9dce5e5b04b784b3f61ea6e9c4899b2c7b8fe9",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "botero-2006-manual-industrializacao-bambu",
-   "arquivo_no_remote": "botero-2006-manual-industrializacao-bambu.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2004-botero-manual-bambu-indus.pdf",
-   "bytes": 5518069,
-   "sha256": "223e1e035d6d05beb851694cb555b1d228fda0ccf05306e7a6f07ebd846010aa",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "bussinger-2024-bambu-sistemas-estruturais",
-   "arquivo_no_remote": "bussinger-2024-bambu-sistemas-estruturais.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2024-bussinger-bambu-sistemas-estruturais/original.pdf",
-   "bytes": 70142566,
-   "sha256": "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "china-bamboo-connections-review-2019",
-   "arquivo_no_remote": "china-bamboo-connections-review-2019.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2019-china-bamboo-connections-review/original.pdf",
-   "bytes": 2440404,
-   "sha256": "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "contecc-2025-especies-nativas-amazonia-construcao",
-   "arquivo_no_remote": "contecc-2025-especies-nativas-amazonia-construcao.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2025-contecc-especies-nativas-amazonia-construcao/original.pdf",
-   "bytes": 428951,
-   "sha256": "a12727a212d2ad54c961ae9d9dfe2dee90e0300c262cdad871f1e7790f96d0ea",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "contecc-2025-patologias-quiosque-coco-rio-branco",
-   "arquivo_no_remote": "contecc-2025-patologias-quiosque-coco-rio-branco.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2025-contecc-patologias-quiosque-coco-rio-branco/original.pdf",
-   "bytes": 344125,
-   "sha256": "5bacbf450b3c2eb593933e77fc323797f817b7ebf17d3470d8ca0dbcf8377de9",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "cordero-1990-casa-paineis-bambu-argamassa",
-   "arquivo_no_remote": "cordero-1990-casa-paineis-bambu-argamassa.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa/original.pdf",
-   "bytes": 6623238,
-   "sha256": "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741",
-   "sha256_recalculado_do_disco": true,
-   "no_repositorio_publico": false,
-   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
-  },
-  {
-   "ficha": "drumond-wiedman-2017-bambus-no-brasil",
    "arquivo_no_remote": "drumond-wiedman-2017-bambus-no-brasil.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2017-drumond-wiedman-bambus-brasil-livro/original.pdf",
    "bytes": 22523164,
    "sha256": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "almeida-2017-balc-insumo-industrial-brasil",
+    "azambuja-2017-esquadrias-bambu-laminado-colado",
+    "beraldo-2017-compositos-cimento-bambu-telhas",
+    "cortez-barbosa-2017-materiais-lignocelulosicos-reforcados-bambu",
+    "lima-2017-guadua-weberbaueri-paineis-compensados",
+    "mendes-2017-paineis-aglomerados-bambu",
+    "noia-2017-sistema-construtivo-bambu-his"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2017-drumond-wiedman-bambus-brasil-livro/original.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra-mae de coletanea: um PDF serve as fichas de capitulo, e cada ficha declara o folio que leu"
+  },
+  {
+   "arquivo_no_remote": "alves-2025-bambu-engenheirado-clb.pdf",
+   "bytes": 15716462,
+   "sha256": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "alves-2025-bambu-engenheirado-clb"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2025-alves-bambu-engenheirado-clb/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "ficha-desempenho-sismico-bambu-concreto-puma-2014",
+   "arquivo_no_remote": "azadeh-2018-calor-propriedades-dendrocalamus.pdf",
+   "bytes": 15136792,
+   "sha256": "d6d1b50ef1a93089786ca6740d1a8827dd153919283336c36eb369aea1a00d39",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "azadeh-2018-calor-propriedades-dendrocalamus"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/original/azadeh-2018-calor-propriedades-dendrocalamus.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
+   "arquivo_no_remote": "bambus-2002-conexoes-bambu.pdf",
+   "bytes": 1155972,
+   "sha256": "e5ced461b192887272c8e6b9ac9dce5e5b04b784b3f61ea6e9c4899b2c7b8fe9",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "bambus-2002-conexoes-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2002-bamboo-connections.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
+   "arquivo_no_remote": "botero-2006-manual-industrializacao-bambu.pdf",
+   "bytes": 5518069,
+   "sha256": "223e1e035d6d05beb851694cb555b1d228fda0ccf05306e7a6f07ebd846010aa",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "botero-2006-manual-industrializacao-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2004-botero-manual-bambu-indus.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
+   "arquivo_no_remote": "bussinger-2024-bambu-sistemas-estruturais.pdf",
+   "bytes": 70142566,
+   "sha256": "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "bussinger-2024-bambu-sistemas-estruturais"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2024-bussinger-bambu-sistemas-estruturais/original.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
+   "arquivo_no_remote": "china-bamboo-connections-review-2019.pdf",
+   "bytes": 2440404,
+   "sha256": "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "china-bamboo-connections-review-2019"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2019-china-bamboo-connections-review/original.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
+   "arquivo_no_remote": "contecc-2025-especies-nativas-amazonia-construcao.pdf",
+   "bytes": 428951,
+   "sha256": "a12727a212d2ad54c961ae9d9dfe2dee90e0300c262cdad871f1e7790f96d0ea",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "contecc-2025-especies-nativas-amazonia-construcao"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2025-contecc-especies-nativas-amazonia-construcao/original.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
+   "arquivo_no_remote": "contecc-2025-patologias-quiosque-coco-rio-branco.pdf",
+   "bytes": 344125,
+   "sha256": "5bacbf450b3c2eb593933e77fc323797f817b7ebf17d3470d8ca0dbcf8377de9",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "contecc-2025-patologias-quiosque-coco-rio-branco"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2025-contecc-patologias-quiosque-coco-rio-branco/original.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
+   "arquivo_no_remote": "cordero-1990-casa-paineis-bambu-argamassa.pdf",
+   "bytes": 6623238,
+   "sha256": "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "cordero-1990-casa-paineis-bambu-argamassa"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa/original.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
    "arquivo_no_remote": "ficha-desempenho-sismico-bambu-concreto-puma-2014.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/reintegracao-2026-07-22/2014-puma-desempenho-dinamico-bambu-concreto/original.pdf",
    "bytes": 709880,
    "sha256": "9880327684178b9d215cfdcfef2ebe64b14b30713034e8456ead0436e0ed1c39",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "ficha-desempenho-sismico-bambu-concreto-puma-2014"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/reintegracao-2026-07-22/2014-puma-desempenho-dinamico-bambu-concreto/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "ficha-efecto-humedad-guadua-gutierrez-2014",
    "arquivo_no_remote": "ficha-efecto-humedad-guadua-gutierrez-2014.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/revisao-89/2014-gutierrez-takeuchi-umidade-guadua/original.pdf",
    "bytes": 215670,
    "sha256": "d9bdbef0bb2a08a9b6bdcba632748e21a87d4dffc9a599c95b0301521266561b",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "ficha-efecto-humedad-guadua-gutierrez-2014"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/revisao-89/2014-gutierrez-takeuchi-umidade-guadua/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "ghavami-2003-propriedades-mecanicas-colmos",
    "arquivo_no_remote": "ghavami-2003-propriedades-mecanicas-colmos.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2003-propriedades-bambu-khosrow-ghavami.pdf",
    "bytes": 583931,
    "sha256": "e80ce921f05f1c029e72508a4b125356417cb3b82cd05b7226fc50dc86f1c151",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "ghavami-2003-propriedades-mecanicas-colmos"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2003-propriedades-bambu-khosrow-ghavami.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "godoy-junior-2024-pretratamento-alcalino-densificacao",
    "arquivo_no_remote": "godoy-junior-2024-pretratamento-alcalino-densificacao.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2024-godoy-junior-pretratamento-alcalino-densificacao/original.pdf",
    "bytes": 2255086,
    "sha256": "4be269ac7976acafdf9cfe286f570de5db2e5a2c009c0597fb9f1d6c5dfa234f",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "godoy-junior-2024-pretratamento-alcalino-densificacao"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2024-godoy-junior-pretratamento-alcalino-densificacao/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "goss-2026-amarracao-flauta-bambu",
    "arquivo_no_remote": "goss-2026-amarracao-flauta-bambu.html",
-   "caminho_no_acervo": "_privado/recaptura-bambu-20261204/goss-2026-amarracao-flauta-bambu.html",
    "bytes": 18260,
    "sha256": "db479c330297973a81a022cdbb5e8e8e62fd57ce942f5156d8cf0215b1c5dba7",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "goss-2026-amarracao-flauta-bambu"
+   ],
+   "caminho_no_acervo": "_privado/recaptura-bambu-20261204/goss-2026-amarracao-flauta-bambu.html",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "hidalgo-lopez-1981-construccion-bambu",
    "arquivo_no_remote": "hidalgo-lopez-1981-construccion-bambu.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/1981-colombia-construccion-con-bambu-hidalgo-lopez.pdf",
    "bytes": 7318254,
    "sha256": "3e527b60769ef646c61e7c39eeeced58f9905e0612f47d668801e3fc41be0039",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "hidalgo-lopez-1981-construccion-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/1981-colombia-construccion-con-bambu-hidalgo-lopez.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "inbar-2025-manual-projeto-iso-22156",
    "arquivo_no_remote": "inbar-2025-manual-projeto-iso-22156.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/Manual-for-the-design-of-bamboo-structures-to-ISO22156.pdf",
    "bytes": 41316253,
    "sha256": "f5c278d80eb3bf4ad7a94895d36a60ebc4ccf6c6430954a62ddbbe694d39079c",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "inbar-2025-manual-projeto-iso-22156"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/manual-for-the-design-of-bamboo-structures-to-iso22156.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "iso-22156-2022-capacidade-ligacoes",
    "arquivo_no_remote": "iso-22156-2022-capacidade-ligacoes.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Bamboo-joint-capacity-determined-by-ISO-22156--comple_2022_Advances-in-Bambo.pdf",
    "bytes": 6005336,
    "sha256": "c6ff68a54fea4456732e7a43de610e6f675e0c20c1ec3ab274a47459dba2c8bf",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "iso-22156-2022-capacidade-ligacoes"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/bamboo-joint-capacity-determined-by-iso-22156-comple-2022-advances-in-.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "kaminski-2016-durabilidade-preservacao-bambu",
    "arquivo_no_remote": "kaminski-2016-durabilidade-preservacao-bambu.pdf",
-   "caminho_no_acervo": "_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf",
    "bytes": 1350245,
    "sha256": "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "kaminski-2016-durabilidade-preservacao-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/kaminski-2016-structural-use-of-bamboo-part2-durability.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "krause-2009-elementos-bambu-trelicas-espaciais",
    "arquivo_no_remote": "krause-2009-elementos-bambu-trelicas-espaciais.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/krause-2009-elementos-bambu-trelicas-espaciais.pdf",
    "bytes": 26003000,
    "sha256": "6e63fa4950110e2f3ef64b2e7c2bfa3b1da03cf7035aec1d08f95eec810470ae",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "krause-2009-elementos-bambu-trelicas-espaciais"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/krause-2009-elementos-bambu-trelicas-espaciais.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "kravtsova-2011-torcao-flexao-moso",
    "arquivo_no_remote": "kravtsova-2011-torcao-flexao-moso.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/kravtsova-2011-torcao-flexao-moso.pdf",
    "bytes": 14149526,
    "sha256": "c3a7e481862f83b5a48337d3e636ce6106a62f003d3eb2bca9b5b16f517b4a2a",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "kravtsova-2011-torcao-flexao-moso"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/kravtsova-2011-torcao-flexao-moso.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "lao-2021-conexoes-estruturas-bambu",
    "arquivo_no_remote": "lao-2021-conexoes-estruturas-bambu.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2021-connections-for-bamboo-structures.pdf",
    "bytes": 2195322,
    "sha256": "9090b08f140b03df6e9dfd591c0116a46b01f0536be0458ef2609b37afdad084",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "lao-2021-conexoes-estruturas-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2021-connections-for-bamboo-structures.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "marcal-2018-normas-internacionais-bambu",
    "arquivo_no_remote": "marcal-2018-normas-internacionais-bambu.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2018-marcal-normas-internacionais-bambu/original.pdf",
    "bytes": 8787444,
    "sha256": "73f688958de3220b77e9e6b739ffbb6bc06cc920fb13aea04c6875e3437dd020",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "marcal-2018-normas-internacionais-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/chatbot-takwara-2026-07-14/2018-marcal-normas-bambu/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "martins-2021-industrializacao-bambu-laminado",
    "arquivo_no_remote": "martins-2021-industrializacao-bambu-laminado.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2021-martins-industrializacao-bambu-laminado/original.pdf",
    "bytes": 3239000,
    "sha256": "7f90970f427f48b308fbd5afbd070ace85b34f84a10b653545622e8cf6e53d96",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "martins-2021-industrializacao-bambu-laminado"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2021-martins-industrializacao-bambu-laminado/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "nec-2016-estruturas-guadua-equador",
    "arquivo_no_remote": "nec-2016-estruturas-guadua-equador.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/equador-nec-se-guadua-2017.pdf",
    "bytes": 5309663,
    "sha256": "b5a4ae2d3feeb3fab776e4c73b6bf5c08413a654dedb6ebff7307f15b30ebb42",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "nec-2016-estruturas-guadua-equador"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/equador-nec-se-guadua-2017.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "pereira-2012-projeto-bambu",
    "arquivo_no_remote": "pereira-2012-projeto-bambu.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2012-pereira-projeto-bambu/original.pdf",
    "bytes": 2391412,
    "sha256": "79fca736489fd7f14a863436063f1c0cdd8c23ea004accee258b3385044b921c",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "pereira-2012-projeto-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2012-pereira-projeto-bambu/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "reghin-2018-bambu-laminado-colado",
    "arquivo_no_remote": "reghin-2018-bambu-laminado-colado.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2018-reghin-bambu-laminado-colado/original.pdf",
    "bytes": 5553319,
    "sha256": "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "reghin-2018-bambu-laminado-colado"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2018-reghin-bambu-laminado-colado/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "rosa-2005-propriedades-dinamicas-bambus",
    "arquivo_no_remote": "rosa-2005-propriedades-dinamicas-bambus.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rosa-2005-propriedades-dinamicas-bambus.pdf",
    "bytes": 3931602,
    "sha256": "2bb2d9d9b16803bf3782c3fafc167ee2eb4087021d3d12ec6fe958414dfd2fd9",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "rosa-2005-propriedades-dinamicas-bambus"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rosa-2005-propriedades-dinamicas-bambus.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "rusinque-2009-tenacidade-modo-i-ii",
    "arquivo_no_remote": "rusinque-2009-tenacidade-modo-i-ii.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf",
    "bytes": 1174466,
    "sha256": "8df720ac79bae44f33e46de5c851299ef5682f569a8d88960e867b4532bb3e5e",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "rusinque-2009-tenacidade-modo-i-ii"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "sa-2022-densificacao-dendrocalamus-asper",
    "arquivo_no_remote": "sa-2022-densificacao-dendrocalamus-asper.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2022-sa-densificacao-dendrocalamus-asper/original.pdf",
    "bytes": 2349479,
    "sha256": "a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "sa-2022-densificacao-dendrocalamus-asper"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2022-sa-densificacao-dendrocalamus-asper/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "sanchez-cruz-2002-phyllostachys-aurea-flambagem",
    "arquivo_no_remote": "sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
    "bytes": 3881808,
    "sha256": "f92ac3732beeb7ac999a2b18162f2eb424ee9055a168692681d47ff1c182546c",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "sanchez-cruz-2002-phyllostachys-aurea-flambagem"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "santos-2024-poetica-narrativa-tectonica-bambu",
    "arquivo_no_remote": "santos-2024-poetica-narrativa-tectonica-bambu.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2024-santos-poetica-narrativa-tectonica-bambu/original.pdf",
    "bytes": 28014463,
    "sha256": "a4b4575e0645c030d5e9a58fd9257a35fcb8a15f9e8adaedeb339ea9074ca761",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "santos-2024-poetica-narrativa-tectonica-bambu"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2024-santos-poetica-narrativa-tectonica-bambu/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "scharfenberg-2024-flexao-tres-especies-brasil",
    "arquivo_no_remote": "scharfenberg-2024-flexao-tres-especies-brasil.pdf",
-   "caminho_no_acervo": "_privado/fontes-documentais/scharfenberg-2024/scharfenberg-2024-flexao-tres-especies.pdf",
    "bytes": 3398702,
    "sha256": "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "scharfenberg-2024-flexao-tres-especies-brasil"
+   ],
+   "caminho_no_acervo": "_privado/fontes-documentais/scharfenberg-2024/scharfenberg-2024-flexao-tres-especies.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "siqueira-2025-vigas-blc-bioconcreto",
    "arquivo_no_remote": "siqueira-2025-vigas-blc-bioconcreto.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2025-siqueira-vigas-blc-bioconcreto/original.pdf",
    "bytes": 10161461,
    "sha256": "ee91fb1ea0d8678dfbdecc3080c7eea963978549e7a9fbc778568621e437751b",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "siqueira-2025-vigas-blc-bioconcreto"
+   ],
+   "caminho_no_acervo": "acervo-soberania-tecnologica/_privado/fontes-academicas/2025-siqueira-vigas-blc-bioconcreto/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "tarverdi-2024-paineis-bambu-achatado-colado",
    "arquivo_no_remote": "tarverdi-2024-paineis-bambu-achatado-colado.pdf",
-   "caminho_no_acervo": "_privado/fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado/original.pdf",
    "bytes": 3705951,
    "sha256": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "tarverdi-2024-paineis-bambu-achatado-colado"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
-   "ficha": "yonezawa-sd-amarracao-nailon-shakuhachi",
    "arquivo_no_remote": "yonezawa-sd-amarracao-nailon-shakuhachi.html",
-   "caminho_no_acervo": "_privado/recaptura-bambu-20261204/yonezawa-sd-amarracao-nailon-shakuhachi.html",
    "bytes": 12997,
    "sha256": "34f35d1eb97b429e17196c1967445552dfd9bf9fe94e3e090f65c536a483676d",
    "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "yonezawa-sd-amarracao-nailon-shakuhachi"
+   ],
+   "caminho_no_acervo": "_privado/recaptura-bambu-20261204/yonezawa-sd-amarracao-nailon-shakuhachi.html",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   }
