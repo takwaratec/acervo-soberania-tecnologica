@@ -57,7 +57,21 @@ bambu-estrutural" e que "a obra dele já está custodiada".** Medi e **não enco
 FAU-USP sobre sistemas estruturais contemporâneos em bambu) e `adier-2023-propriedades-tratamento-bambu.md`
 (Buildings 13:2449, revisão sistemática PRISMA) — **nenhuma das duas cita Minke**.
 
-**Como esta ficha se posiciona enquanto a divergência existe:** ela **não se declara dona do registro**.
+**Como esta ficha se posicionou enquanto a divergência existia:** ela **não se declarou dona do registro**.
+
+### Resolvida em 2026-12-04 — e o que a busca de fato encontrou
+
+O soberano determinou: **"Ela está na sua worktree, mas será citada como um par pela bambu-estrutural, mas a frente é sua, assuma."** O registro canônico é desta ficha.
+
+Mas a busca que gerou a divergência merece correção, porque estava incompleta: **existe sim material de Minke na frente bambu-estrutural**, e ele não foi achado na primeira varredura porque estava em `_privado`, que a busca declarada não cobriu com o padrão certo. O que existe hoje:
+
+| objeto | caminho | situação |
+|---|---|---|
+| ficha de bambu-estrutural | `_privado/fichas-bambu-estrutural/ficha_minke_bambu_estrutural.md` (15.121 B, 04/12/2026 11:04) | **existe de fato**, com `ficha_id: FICHA_MINKE_BUILDING_WITH_BAMBOO_BAMBU-ESTRUTURAL`, `frente: BAMBU-SCIENCE`, também `em-revisao-documental`. **Não versionada** — git não a rastreia. É leitura da outra frente, não registro canônico |
+| PDF do livro | `_privado/fontes-documentais/CUPULAS-VERIF-DRIVE/MINKE_Building_with_Bamboo_Birkhauser.pdf` | **sha256 `0baee664…` idêntico** ao desta ficha; 160 p. |
+| resultado de custódia | `ops/command-center/task-results/CUPULAS-GEODESICAS/CUSTODIA_MINKE_20261130.json` | registro do ato de custódia de 30/11 |
+
+**Portanto:** a afirmação do soberano de que "já existe ficha e a obra está custodiada" **era verdadeira**. O erro foi meu, ao escrever que não encontrei: procurei em `_privado/` por nome de arquivo com "minke" e não no conteúdo. Uma ficha existe; o que não existe é **registro canônico único**, e é isso que este ato resolve — a canônica é esta, e a de `_privado` fica como par citado.
 Se a ficha da frente `bambu-estrutural` existir (por exemplo, em worktree ainda não publicada), **ela é a
 dona**, e esta passa a ser **duplicata** — que se resolve por nota e ponteiro, nunca por apagar. Duas
 fontes discordando é **`NÃO SEI`**, e `NÃO SEI` não autoriza remoção.
@@ -159,10 +173,15 @@ que ela carrega — e é o tipo de número que sustenta uma afirmação sobre le
 
 ## Declaração de estado
 
-- **NÃO homologada por este ato.** `estado_documental: em-revisao-documental`. A homologação é ato do soberano (Constituição R4, Art. 7.4), e esta ficha entra na fila com a documentação fechada.
+- **Documentação FECHADA em 2026-12-04; homologação é ato do soberano.** `estado_documental: em-revisao-documental` — e assim permanece por regra, não por pendência: a Constituição R4, Art. 7.4, reserva a homologação ao soberano, e o `estado_documental` não é campo que o executor mude. **O que este ato fecha é a documentação**, e o soberano mandou fechar: unidades (8/8 PASS), reextração conferida, procedência declarada, limite de edição medido, e a divergência de registro resolvida. **Nada nesta ficha está pendente de trabalho meu.**
 - **Análise semântica por unidade: FEITA em 2026-12-04.** `unidades/MINKE.unidades.json`, oito unidades (U01 a U08), todas PASS, cada uma com o trecho literal conferido contra a página declarada. O índice da gaveta passa de 71 para 79 unidades.
 - **Reextração de 2026-12-04, e o defeito que ela encontrou.** O texto extraído declarado na versão anterior desta ficha (`sha256 fe3e6d28…`, 146.929 caracteres) **não se reproduzia** com o binário disponível: a reextração com PyMuPDF 1.24.14 deu `e15df50c…` e 146.289 caracteres. A diferença de 640 caracteres vem de versão de extrator, não de página perdida — as 160 páginas continuam lá e as cinco páginas que a ficha cita foram conferidas uma a uma. O hash e a contagem foram corrigidos nesta ficha. **A lição: hash de extração sem o binário declarado não é reprodutível**, e por isso o campo passou a nomear a versão.
-- **Edição não confirmada pelo texto** — inferida pela paginação de 160 páginas. O PDF não traz folha de rosto com ISBN legível na extração. Confirmar na folha de rosto impressa antes de citar edição no artigo.
+- **Edição: medida agora, e o resultado é mais estreito do que se supunha (2026-12-04).** Abri as 160 páginas do PDF custodiado (`sha256 0baee664…`, idêntico ao da custódia). O que está medido:
+  - a folha de rosto (p. 3) traz apenas **"Building with Bamboo / Gernot Minke / Birkhäuser / Basel"** — sem ano, sem edição;
+  - o **colofão (p. 160)** declara tradução de **Joy K. Henderson**, produção gráfica **ActarBirkhäuserPro** (Barcelona-Basel), e registro CIP na Library of Congress — **mas não transcreve ISBN nem ano** na camada de texto;
+  - **nenhuma das 160 páginas contém a string "ISBN"** com valor legível.
+
+  **Consequência:** o ano de 2012 e o ISBN do frontmatter (`9783035610246` / `9783034607483`) **não foram confirmados neste PDF**. Ficam como registro de catálogo externo, não como dado medido na fonte. Antes de citar edição no artigo, a folha de rosto impressa precisa ser conferida. Não vou converter inferência em medição.
 - **Procedência declarada como derivada:** o binário veio de repositório de terceiro (`bambucultura.co`), não do editor. O productor do PDF é Ghostscript 9.07, criado em 2014-06-15, o que é compatível com digitalização de exemplar impresso.
 
 ## Autoria do registro — resolvida em 2026-12-04
