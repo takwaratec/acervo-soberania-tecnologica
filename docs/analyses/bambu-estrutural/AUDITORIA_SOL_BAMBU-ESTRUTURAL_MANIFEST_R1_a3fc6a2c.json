@@ -1,18 +1,18 @@
 {
   "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
   "versao": "2.0.0",
-  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R3",
+  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R4",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-05T10:36:02+00:00",
+  "gerado_utc": "2026-12-05T11:04:08+00:00",
   "tipo": "CONTEUDO",
   "frente": "bambu-estrutural",
   "autoridade": "Fabio Takwara, autor deste acervo, que responde por ele. Em 2026-12-05 pediu o fechamento do pacote para a auditoria GPT-SOL, e mandou seguir depois do achado de regressao do auditor.",
   "alvo_branch": "main",
-  "alvo_commit": "0ce4c2f179fa7e439ec22780cee545fa1acfc5f6",
+  "alvo_commit": "a3fc6a2c160bd52dc1325fb667ef52e001edc6d2",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
   "aviso_de_leitura": "Este arquivo descreve o alvo_commit abaixo e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes. O instrumento lido antes do objeto e docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md.",
   "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do artigo didatico de bambu estrutural e das fichas que ele cita. Nao e auditoria de runtime, de codigo nem de autoridade. O que se pede e o que nenhum instrumento da casa mede: se a fonte custodiada sustenta cada afirmacao com a forca com que o texto a faz.",
-  "pedido_do_soberano": "Submeter o artigo didatico de bambu estrutural, versao 5, as fichas que ele cita e os objetos de leitura que o acompanham a auditoria externa do ChatGPT Sol. Esta rodada R3 substitui a R2, que o proprio auditor recusou no recebimento, com razao: a R2 selou uma versao que perdeu conteudo cientifico da v3 por erro de operacao. A R3 e selada sobre o commit que carrega a versao 5, recuperada do blob da v3.",
+  "pedido_do_soberano": "Submeter o artigo didatico de bambu estrutural, versao 5, as fichas que ele cita e os objetos de leitura que o acompanham a auditoria externa do ChatGPT Sol. Esta rodada R4 substitui a R3, que ficou superada no mesmo dia: depois dela as nove paginas que nao resolviam nas fichas foram conferidas uma a uma contra o PDF custodiado, e cinco fichas foram atualizadas com a localizacao. A R4 e selada sobre o commit que carrega essa correcao. A R2 foi recusada pelo auditor por regressao de conteudo, e a R3 corrigiu o conteudo; a R4 corrige o registro.",
   "objeto": {
     "artigo": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md, versao 5 do front matter, recuperada do blob da v3",
     "fichas": "docs/analyses/bambu-estrutural/*.md — uma ficha por obra citada",
@@ -26,7 +26,7 @@
   "estado_declarado": {
     "homologacao": "NADA ESTA HOMOLOGADO. O artigo e as fichas estao em revisao documental.",
     "homologacao_automatica": false,
-    "o_que_ja_foi_medido": "Numeros de pagina resolvidos contra as fichas, com a regua de contagem declarada no registro de conferencia; auditoria propria das sete fichas de capitulo da coletanea de 2017 contra o PDF em imagem; e hash de cada artefato custodiado recalculado sobre o byte baixado do Drive, nao apenas sobre o disco local.",
+    "o_que_ja_foi_medido": "Numeros de pagina conferidos contra o PDF custodiado, um a um, para as citacoes que nao resolviam automaticamente; auditoria propria das sete fichas de capitulo da coletanea de 2017 contra o PDF em imagem; e hash de cada artefato custodiado recalculado sobre o byte baixado do Drive.",
     "o_que_nunca_foi_feito": "Nenhuma auditoria externa do conjunto. O que se pede a voce e o julgamento que nenhum instrumento da casa faz: se a fonte sustenta a conclusao.",
     "placar_de_conferencia": "nao escrito a mao: vem do registro fixado no commit de conteudo, bloco registros_de_conferencia."
   },
@@ -72,16 +72,16 @@
   "fontes": [
     {
       "path": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md",
-      "sha256": "2c67a5428cf85bbcfbededd836f2270763e7e70378fc4482e766a5b61d477bbd",
-      "bytes": 82904,
+      "sha256": "5239c2b06452841f0d890c8b8dd60d62ab850d887833cf5240a9a9e469e518e9",
+      "bytes": 83425,
       "papel": "artigo didatico auditado",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/bambu-estrutural/alves-2025-bambu-engenheirado-clb.md",
-      "sha256": "895f2192ef3e8a9abfbf3269bd7461f1a55d37fc05afbc1df445ddfdac4fd711",
-      "bytes": 7148,
+      "sha256": "9e96fcf9698d0471f623121855369d5883b0642a79e0460c4d7442e3f951f06b",
+      "bytes": 7329,
       "papel": "ficha do acervo citada pelo artigo",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -120,8 +120,8 @@
     },
     {
       "path": "docs/analyses/bambu-estrutural/china-bamboo-connections-review-2019.md",
-      "sha256": "6241f0e58e296dd44c9f8c309944b78e97e068aafed7ef86d19c9bd06bde8868",
-      "bytes": 8004,
+      "sha256": "13b624eeb8ffd8783e2fd43a49f19da55b41d8c0fbc6be7f99b9d5600f70936f",
+      "bytes": 8115,
       "papel": "ficha do acervo citada pelo artigo",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -200,8 +200,8 @@
     },
     {
       "path": "docs/analyses/bambu-estrutural/inbar-2025-manual-projeto-iso-22156.md",
-      "sha256": "2658492a790e26510ec53b69e74b550ab262e02bec608e47191ee19f86936cdf",
-      "bytes": 34420,
+      "sha256": "f8366f846ae0fdd885b2fe50d3fcced00bd6003d8d2cb609d992220cef8570e3",
+      "bytes": 34604,
       "papel": "ficha do acervo citada pelo artigo",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -256,8 +256,8 @@
     },
     {
       "path": "docs/analyses/bambu-estrutural/martins-2021-industrializacao-bambu-laminado.md",
-      "sha256": "5ed95e58504565bfe8e9fda6cb9f95444a6efda00a306a55c7f313b75cc4a1d1",
-      "bytes": 7116,
+      "sha256": "aa77a919eee8c114030767cc3e7ee286e086c1b319e0545d717f7428aaaed7e4",
+      "bytes": 7377,
       "papel": "ficha do acervo citada pelo artigo",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -272,8 +272,8 @@
     },
     {
       "path": "docs/analyses/bambu-estrutural/pereira-2012-projeto-bambu.md",
-      "sha256": "80dc57f21ded0801e1d3ab52b4335a3c9cb236d6be60a21764510ca48fcf8cfb",
-      "bytes": 5798,
+      "sha256": "ac5bd5b0ea0d1b25e1384fef5c6e5b80af7bc681de944685f347721b4fa8c5a7",
+      "bytes": 6053,
       "papel": "ficha do acervo citada pelo artigo",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -360,16 +360,16 @@
     },
     {
       "path": "docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json",
-      "sha256": "7fea5f7e3bf069db24db2b89151084d883ea40dc71d4da6e0ef2bf43752ace09",
-      "bytes": 2637,
+      "sha256": "617eee9fb998988e222f324353be35e6ed5f8b4a1c8baedd2c06c5fc5510fe9e",
+      "bytes": 4713,
       "papel": "registro de conferencia de ancoras",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md",
-      "sha256": "a51682830f53bc1a50efef1f8ab2b723e7635e61e41a39ae7b69c9b4549606f1",
-      "bytes": 13701,
+      "sha256": "e6814731d55d3bd9aba3881e2cff6946265e0d79287f30ed7d9ea3eb425d3e6c",
+      "bytes": 15930,
       "papel": "instrumento de auditoria externa",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -708,8 +708,8 @@
     },
     {
       "path": "docs/analyses/bambu-estrutural/LEITURA_estado_da_arte_bambu_estrutural.html",
-      "sha256": "ac515045b65c654ba101b74e120a261b149cc3ae57784f379db046cfac4b8749",
-      "bytes": 103055,
+      "sha256": "b1b0de94d46fffa5e3f4dea847d8078b6a62c558da01e26f2410fe6cc3b6b3ec",
+      "bytes": 103817,
       "papel": "objeto de auditoria: indice, registro ou leitura gerada",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -753,8 +753,8 @@
     "a qualidade da literatura consultada"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO 0ce4c2f179fa7e439ec22780cee545fa1acfc5f6: faca `git checkout 0ce4c2f179fa7e439ec22780cee545fa1acfc5f6` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_0ce4c2f1.json` e leia o mais recente. Procurar o manifesto em 0ce4c2f1 encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO a3fc6a2c160bd52dc1325fb667ef52e001edc6d2: faca `git checkout a3fc6a2c160bd52dc1325fb667ef52e001edc6d2` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_a3fc6a2c.json` e leia o mais recente. Procurar o manifesto em a3fc6a2c encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
     "4. Leia docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md antes do artigo.",
     "5. Leia docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md de ponta a ponta.",
@@ -786,16 +786,6 @@
         "descricao": "Uma ficha chamava o T08 de melhor absorcao quando o melhor valor aparece duas vezes, em T07 e T09. Corrigido."
       },
       {
-        "id": "E5",
-        "status": "aberto",
-        "descricao": "O registro de conferencia declara bloqueio parcial: duas citacoes de pagina nao resolvem nas fichas, e 13 fichas registram a pagina em tabela de conferencia e nao no corpo do texto. O onde esta no registro, e nao e escondido."
-      },
-      {
-        "id": "E6",
-        "status": "aberto",
-        "descricao": "A ficha de Pereira (2012) descreve as tabelas por assunto, nao por numero, e por isso a resolucao automatica de pagina falha nela. A conferencia existe, a resolucao automatica nao."
-      },
-      {
         "id": "E7",
         "status": "corrigido",
         "descricao": "A v4 publicada perdeu conteudo cientifico da v3: o arquivo foi restaurado, depois de um truncamento por script, de uma copia de trabalho presa na v2. Voltaram a citacao a coletanea pela obra inteira, os folios 445 e 447 no lugar de 450 e 449, e a leitura de aproveitamento sem distinguir volume de pecas. Identificado pelo auditor externo na conferencia de recebimento da R2, e aceito. A v5 recupera o blob da v3 e mantem so as correcoes editoriais declaradas."
@@ -804,6 +794,16 @@
         "id": "E8",
         "status": "corrigido",
         "descricao": "As contagens de fonte do artigo eram herdadas e nao medidas: o texto declarava 39 fichas e 41 referencias, e tem 42 e 42. Corrigidas no corpo e no front matter."
+      },
+      {
+        "id": "E5",
+        "status": "corrigido",
+        "descricao": "Nove numeros de citacao nao resolviam no corpo das fichas. Os nove foram conferidos a mao contra o PDF custodiado e conferem na fonte. O defeito era de registro: a ficha de Pereira nao declara folio impresso porque o exemplar nao tem; e as fichas de Martins, China, Alves e Inbar omitiam a pagina. As cinco fichas passam a declarar a localizacao, e o registro publica o placar com a regua de contagem."
+      },
+      {
+        "id": "E6",
+        "status": "corrigido",
+        "descricao": "O aproveitamento de 31,34% estava citado como medicao de Martins, que na verdade cita de Almeida. O artigo separa as sete etapas (Martins, p. 48) do aproveitamento citado (p. 17), e a medicao original fica na ficha do capitulo de Almeida."
       }
     ]
   },
@@ -814,13 +814,13 @@
   "registros_de_conferencia": [
     {
       "path": "docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json",
-      "sha256": "7fea5f7e3bf069db24db2b89151084d883ea40dc71d4da6e0ef2bf43752ace09",
-      "bytes": 2637,
+      "sha256": "617eee9fb998988e222f324353be35e6ed5f8b4a1c8baedd2c06c5fc5510fe9e",
+      "bytes": 4713,
       "campo_de_veredito": "ficha",
-      "total": 8,
+      "total": 9,
       "por_veredito": {
         "pereira-2012-projeto-bambu": 4,
-        "martins-2021-industrializacao-bambu-laminado": 1,
+        "martins-2021-industrializacao-bambu-laminado": 2,
         "china-bamboo-connections-review-2019": 1,
         "alves-2025-bambu-engenheirado-clb": 1,
         "inbar-2025-manual-projeto-iso-22156": 1
@@ -845,8 +845,8 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_0ce4c2f1.json",
-    "commit_do_conteudo": "0ce4c2f179fa7e439ec22780cee545fa1acfc5f6",
+    "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_a3fc6a2c.json",
+    "commit_do_conteudo": "a3fc6a2c160bd52dc1325fb667ef52e001edc6d2",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },
