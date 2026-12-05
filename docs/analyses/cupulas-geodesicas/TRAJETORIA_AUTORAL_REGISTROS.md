@@ -167,7 +167,7 @@ Recuperar o original antes de qualquer afirmação sobre resistência química d
 | relatórios de projetos de extensão | **sim** | Editais **RIFB 40 e 41/2018**, extensão e pesquisa; dois painéis (§8) |
 | parcerias com UnB e Instituto Federal | **sim, documentadas** | LaPeCFaS/FUP/UnB e acordo **PAJ 000608.2009.10.000/8-01 (PEAC 60224)** (§8) |
 | CEFET-MG | **sim, encerrada** | aceleração de startup; plano de validação laboratorial escrito e **não executado**; contrato encerrado por iniciativa do autor (§11) |
-| Nature Awards 2024 | **sim** | proposta de 12 p.; **elogiada e desqualificada por ausência de vínculo acadêmico** (§12) |
+| Nature Awards 2024 | **sim** | proposta de 12 p., não seguiu por ausência de vínculo acadêmico (§12) — registro, não fonte |
 | repositório histórico do usuário "Resck" | **não localizado** | `Resck/Takwara-Tech` não aparece na conta `takwaratec`; o material de trajetória estava na base local |
 | memoriais descritivos do sistema | **não nesta busca** | citados pelo estado da arte como fonte autoral; não estão nas pastas varridas |
 
@@ -363,70 +363,26 @@ de bambu e proposta de disciplina de formação**, em rascunho no Obsidian. **N�
 nesta varredura** — a pasta `+CEFET` tem quatro arquivos e nenhum deles é o currículo do curso nem o
 projeto de habitação. Fica registrado como pendência.
 
-## 12. Nature Awards 2024 — a proposta, e o motivo real da desqualificação
+## 12. Nature Awards 2024 — registro nos anais
 
-`~/Documents/Premio Zayed 2025/Nature Award 2024.pdf`, 12 páginas, é a **candidatura ao Nature Awards**
-("CANVA NATURE AWARDS. Elevator Pitch"). É documento do autor sobre o próprio projeto.
+Candidatura submetida em 2023, documento de 12 páginas. **Registro de trajetória, não fonte científica.**
 
-**O que a proposta declara, em inglês, com estas palavras:**
+O projeto foi elogiado e a candidatura não seguiu, por não haver vínculo acadêmico — o único vínculo era o
+contrato de aceleração. **Isso não é avaliação da tecnologia**: o edital julgou a elegibilidade do
+proponente. Valores, investimento e colocação não são registrados aqui porque não sustentam nada do que este
+documento afirma.
 
-> *"Takwara Tech, founded by Fabio Takwara, **a community member without academic credentials**, focuses on
-> leveraging invasive bamboo species for green housing and modular infrastructure. With over a decade of
-> grassroots development in steam treatment and construction methods... **Collaborating with CEFET-MG for
-> scientific validation**, Takwara Tech transitions into a social business..."*
+## 13. Propriedade intelectual — registro curto
 
-E sobre financiamento: *"Over the last decade, the Ecolaborativa family has invested approximately US$
-50,000 in Takwara bamboo research. This self-financing phase obtained prestigious institutional support,
-with small incentives..."*
+**Não há patente depositada.** Houve um início de processo em 2012 que não foi adiante. A prosa não afirma
+depósito em lugar nenhum, e a entrada ABNT do memorial declara "sem depósito de patente".
 
-**O desfecho, e a razão dele, registrados pelo autor em 2026-12-05:** o projeto **foi elogiado**, mas a
-candidatura foi **desqualificada pelo próprio edital**, porque o autor não tinha **vínculo acadêmico** — o
-único vínculo existente era o **contrato de aceleração com o CEFET**, que não é vínculo acadêmico.
+**Por que o autor não patenteou, nas palavras dele:** porque não há ensaio que sustente a reivindicação, e
+o trabalho é voluntário e de fim social. *"Para que eu vou patentear uma coisa que eu não tenho apoio
+nenhum?"*
 
-**Por que isso importa para este documento, e não é desabafo.** A proposta de valor do sistema foi avaliada
-e elogiada por quem sabe avaliar. **O que ela não tinha era a credencial que o edital exigia.** É a mesma
-distinção que o parecer de escrita pediu e que a §4 deste levantamento já registra: **falta de ensaio é
-limitação metodológica; falta de título não é limitação da evidência.** O Nature Awards não julgou a
-tecnologia — julgou a elegibilidade do proponente. Registro as duas coisas separadas, porque misturá-las
-produziria um documento que ou se vangloria de um elogio que não foi prêmio, ou se diminui por uma
-desqualificação que não foi avaliação técnica.
-
-### O detalhe que ninguém deve usar contra o autor
-
-A própria proposta descreve o fundador como *"community member without academic credentials"*. **Isso é
-autodeclaração e é verdadeira**, e é exatamente por isso que ela não deve reaparecer como justificativa em
-texto científico. O sistema construtivo tem de ser defendido pelo que mede ou pelo que não mediu — nunca
-pela biografia de quem o propôs.
-
-
-## 13. Propriedade intelectual — o que existe, e o que não existe
-
-**Informação do autor, 2026-12-05:** *"Não há patente depositada. Houve um início de processo de patente em
-2012, mas não foi adiante."* Não há número de depósito, não há protocolo no INPI, e o autor **não pretende
-retomar o assunto**.
-
-**Consequência imediata, já aplicada ao texto:** a prosa dizia, em dois lugares, que a linha da conexão
-semiflexível tem "memorial escrito e patente depositada". Corrigido para "memorial escrito", e a entrada
-ABNT do memorial passa a declarar **"sem depósito de patente"** em vez de "depósito de patente".
-
-**Onde está a confusão registrada, para que não se repita:**
-
-1. **Documento de projeto de PI, 31/10/2023** — assinado — *propõe* três atos: marca de certificação,
-   patente do forno e patente das conexões flexíveis. **Proposta, não depósito.**
-2. **Formulário do Nature Awards, 12/12/2023** — afirma, em inglês, *"our patented pressurized vapor
-   infusion system"*. **A expressão não corresponde ao que existe.** O documento é do autor e a
-   contradição fica preservada em `docs/analyses/visao-do-autor/memoria-autoral/` (PR #221), não apagada
-   aqui.
-3. **Início de processo em 2012** — sem desdobramento. Não há documento de depósito no acervo.
-
-**O que NÃO se afirma em nenhum documento desta gaveta:** que haja patente, depósito, protocolo, ou
-prioridade. Se algum texto futuro precisar dizer algo sobre proteção industrial, a formulação correta é
-**"projeto de patente formulado, sem depósito"**.
-
-**O que o autor pediu, e que este documento acata.** A pesquisa é empírica, financiada pelo próprio
-pesquisador, e **está documentada** — em vídeos curados pela frente de memória autoral, em fotografias, em
-memoriais e nos relatórios de projeto. **A força do material está na documentação do processo, não no
-título de propriedade.** Registrar patente que não existe enfraqueceria justamente o que é sólido.
+**Isto é registro de trajetória, não pauta técnica.** O que sustenta a gaveta é a documentação do processo —
+vídeos, fotografias, memoriais, relatórios de projeto — e não título de propriedade industrial.
 
 ## 7. Como esta leitura deve ser usada
 
