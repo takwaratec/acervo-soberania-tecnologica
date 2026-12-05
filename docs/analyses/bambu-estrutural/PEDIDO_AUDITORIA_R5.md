@@ -1,3 +1,14 @@
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+titulo: "Pedido de auditoria externa: artigo didático de bambu estrutural, versão 9.2"
+gaveta: bambu-estrutural
+data_redacao: 2026-12-05
+responsavel_curadoria: Fabio Takwara
+autoridade: "Fabio Takwara, autor deste acervo, que responde por ele. Pediu, em 2026-12-05, a auditoria externa da versão nova."
+publico: "auditor externo sem acesso ao disco do autor"
+---
+
 # Pedido de auditoria externa — bambu estrutural, versão 9.2
 
 Você é o auditor externo. Este arquivo é a instrução; o manifesto é o pacote.
