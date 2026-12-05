@@ -1,0 +1,867 @@
+{
+  "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+  "versao": "2.0.0",
+  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R3",
+  "status": "ABERTO",
+  "gerado_utc": "2026-12-05T10:36:02+00:00",
+  "tipo": "CONTEUDO",
+  "frente": "bambu-estrutural",
+  "autoridade": "Fabio Takwara, autor deste acervo, que responde por ele. Em 2026-12-05 pediu o fechamento do pacote para a auditoria GPT-SOL, e mandou seguir depois do achado de regressao do auditor.",
+  "alvo_branch": "main",
+  "alvo_commit": "0ce4c2f179fa7e439ec22780cee545fa1acfc5f6",
+  "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
+  "aviso_de_leitura": "Este arquivo descreve o alvo_commit abaixo e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes. O instrumento lido antes do objeto e docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md.",
+  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do artigo didatico de bambu estrutural e das fichas que ele cita. Nao e auditoria de runtime, de codigo nem de autoridade. O que se pede e o que nenhum instrumento da casa mede: se a fonte custodiada sustenta cada afirmacao com a forca com que o texto a faz.",
+  "pedido_do_soberano": "Submeter o artigo didatico de bambu estrutural, versao 5, as fichas que ele cita e os objetos de leitura que o acompanham a auditoria externa do ChatGPT Sol. Esta rodada R3 substitui a R2, que o proprio auditor recusou no recebimento, com razao: a R2 selou uma versao que perdeu conteudo cientifico da v3 por erro de operacao. A R3 e selada sobre o commit que carrega a versao 5, recuperada do blob da v3.",
+  "objeto": {
+    "artigo": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md, versao 5 do front matter, recuperada do blob da v3",
+    "fichas": "docs/analyses/bambu-estrutural/*.md — uma ficha por obra citada",
+    "registro_de_conferencia": "docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json",
+    "instrumento": "docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md",
+    "indice_de_custodia": "docs/analyses/bambu-estrutural/INDICE_CUSTODIA.json",
+    "nota": "a contagem de fichas e de citacoes nao e escrita aqui: o denominador do pacote e calculado pelo gerador, e o placar de ancoras vem do registro de conferencia.",
+    "obra_mae_sem_ficha": "a coletanea Drumond e Wiedman (2017) nao tem ficha propria no repositorio: ela e a obra-mae das sete fichas de capitulo, e o PDF dela esta na pasta de custodia com o nome do slug. Ela nao e fonte de numero neste artigo; cada numero da coletanea vem da ficha do capitulo que o mediu.",
+    "artefatos_de_leitura": "o instrumento, o indice de custodia, o registro de conferencia e o HTML de leitura entram como objetos declarados, cada um com hash"
+  },
+  "estado_declarado": {
+    "homologacao": "NADA ESTA HOMOLOGADO. O artigo e as fichas estao em revisao documental.",
+    "homologacao_automatica": false,
+    "o_que_ja_foi_medido": "Numeros de pagina resolvidos contra as fichas, com a regua de contagem declarada no registro de conferencia; auditoria propria das sete fichas de capitulo da coletanea de 2017 contra o PDF em imagem; e hash de cada artefato custodiado recalculado sobre o byte baixado do Drive, nao apenas sobre o disco local.",
+    "o_que_nunca_foi_feito": "Nenhuma auditoria externa do conjunto. O que se pede a voce e o julgamento que nenhum instrumento da casa faz: se a fonte sustenta a conclusao.",
+    "placar_de_conferencia": "nao escrito a mao: vem do registro fixado no commit de conteudo, bloco registros_de_conferencia."
+  },
+  "pergunta": "As afirmacoes do artigo didatico de bambu estrutural sao sustentadas pelas fontes custodiadas que ele indica, com a forca com que sao feitas, e o que nao esta medido esta declarado como tal?",
+  "parte_1_perguntas": [
+    {
+      "id": "Q1",
+      "pergunta": "Cada citacao aponta para a pagina que de fato sustenta a afirmacao, com o numero e o sujeito da fonte?",
+      "arquivo": "artigo .md + fichas + PDFs em custodia",
+      "criterio": "Numero sem pagina que o sustente e furo material. Atribuir a uma especie, ensaio ou condicao o numero de outro e furo grave, mesmo quando o arredondamento confere."
+    },
+    {
+      "id": "Q2",
+      "pergunta": "As fichas descrevem o que a fonte descreve, sem generalizar alem do medido (especie, escala, condicao de ensaio, pais)?",
+      "arquivo": "fichas citadas + PDFs",
+      "criterio": "Generalizacao e o padrao de erro esperado: resumir tabela por frase, tratar corpo de prova como peca de obra, tratar dois tratamentos como um."
+    },
+    {
+      "id": "Q3",
+      "pergunta": "O artigo usa a forca certa: onde diz 'promissor' nao diz 'superior', onde a fonte declara ausencia de comparacao o texto nao compara?",
+      "arquivo": "artigo .md",
+      "criterio": "Comparacao entre fontes diferentes so vale se o texto declarar que nao e ensaio comparativo. Veredito de superioridade exige braco de controle na mesma bancada."
+    },
+    {
+      "id": "Q4",
+      "pergunta": "O que o artigo declara nao medido e de fato nao medido neste corpus, e o que declara medido esta medido?",
+      "arquivo": "artigo .md + registro de conferencia",
+      "criterio": "Declaracao de cobertura e afirmacao sobre o proprio trabalho: compare com o registro, nao com a prosa."
+    },
+    {
+      "id": "Q5",
+      "pergunta": "As instrucoes de leitura do pacote sao executaveis: todo caminho que elas nomeiam existe no commit alvo?",
+      "arquivo": "este manifesto + o proprio commit alvo",
+      "criterio": "Instrucao que manda abrir caminho inexistente e furo de metodo."
+    },
+    {
+      "id": "Q6",
+      "pergunta": "As sete fichas de capitulo da coletanea Bambus no Brasil (2017) descrevem o que cada capitulo mede, sem atribuir ao livro o que e de um autor?",
+      "arquivo": "fichas de 2017 + PDF do livro em custodia",
+      "criterio": "Capitulo de coletanea gera ficha propria com autor e paginas; citar o livro inteiro para um numero de capitulo e furo de atribuicao."
+    }
+  ],
+  "fontes": [
+    {
+      "path": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md",
+      "sha256": "2c67a5428cf85bbcfbededd836f2270763e7e70378fc4482e766a5b61d477bbd",
+      "bytes": 82904,
+      "papel": "artigo didatico auditado",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/alves-2025-bambu-engenheirado-clb.md",
+      "sha256": "895f2192ef3e8a9abfbf3269bd7461f1a55d37fc05afbc1df445ddfdac4fd711",
+      "bytes": 7148,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/azadeh-2018-calor-propriedades-dendrocalamus.md",
+      "sha256": "425650adaf58f1646fcd74fdeb27fb3b1e2e410eca130bf81f1f53a41dbca0db",
+      "bytes": 43594,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/bambus-2002-conexoes-bambu.md",
+      "sha256": "1e906b14eca53dce76d1c7184adcbbad269cbd7bff7625e925e6ac090da9ebea",
+      "bytes": 25389,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/botero-2006-manual-industrializacao-bambu.md",
+      "sha256": "4b5ee8c8c8a6c53da857561421d3af0c0d694bafcb0c881df2858d07b2b655d5",
+      "bytes": 28370,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/bussinger-2024-bambu-sistemas-estruturais.md",
+      "sha256": "7da3e666153f027e0b1c40fed748709b07aed146f061b15b61a4e2fa7345ffe0",
+      "bytes": 16895,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/china-bamboo-connections-review-2019.md",
+      "sha256": "6241f0e58e296dd44c9f8c309944b78e97e068aafed7ef86d19c9bd06bde8868",
+      "bytes": 8004,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/contecc-2025-especies-nativas-amazonia-construcao.md",
+      "sha256": "8ca7fa937616640b4966b99fd63aebdaada492d0a89dffbcb822269cba9d7aeb",
+      "bytes": 11774,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/contecc-2025-patologias-quiosque-coco-rio-branco.md",
+      "sha256": "de5e480d1177fcef10e57b54b42edc72fa258d9a47cf439c88ab90fa0f126b9b",
+      "bytes": 14061,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/cordero-1990-casa-paineis-bambu-argamassa.md",
+      "sha256": "cdee1a7f96495b2871741c46ac2044bce14a764a81b4fd6d3691a0c7bac2d7d0",
+      "bytes": 5921,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/ficha-desempenho-sismico-bambu-concreto-puma-2014.md",
+      "sha256": "c9692d9011a4a09343f074a16c560d9073be6a5d3adc35c4b6e4fa7e5c244895",
+      "bytes": 18671,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/ficha-efecto-humedad-guadua-gutierrez-2014.md",
+      "sha256": "8f1edd46ff20585912f9f60516a5b688dff663a2e46c8e4e748995cfc3e45f70",
+      "bytes": 20344,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/ghavami-2003-propriedades-mecanicas-colmos.md",
+      "sha256": "3c637ac15839a5abc535f64d94c4e2093df882dd7a60b990fd41281c43465543",
+      "bytes": 23002,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/godoy-junior-2024-pretratamento-alcalino-densificacao.md",
+      "sha256": "d5772dc7fbdc9f3e15111380af376640fe2985807c2373cb5935717230a5a94f",
+      "bytes": 35711,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/goss-2026-amarracao-flauta-bambu.md",
+      "sha256": "6d84c98d9e36a03244c57d7c709be9814b71de6a967c545dfc68af6f718915a4",
+      "bytes": 5402,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/hidalgo-lopez-1981-construccion-bambu.md",
+      "sha256": "95301d19e88fee51c299101155404079e0115ec38218522e7222ce39123ab9fa",
+      "bytes": 21950,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/inbar-2025-manual-projeto-iso-22156.md",
+      "sha256": "2658492a790e26510ec53b69e74b550ab262e02bec608e47191ee19f86936cdf",
+      "bytes": 34420,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/iso-22156-2022-capacidade-ligacoes.md",
+      "sha256": "f9959d29a6fad75e530f299dd6934257d4571bd6afb38232a175d7fae01d77a0",
+      "bytes": 20027,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/kaminski-2016-durabilidade-preservacao-bambu.md",
+      "sha256": "d2476cc8a50810d4c7a64d4cde69a5f3d52378ce2d1b119e1d837ce0ab302127",
+      "bytes": 20703,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/krause-2009-elementos-bambu-trelicas-espaciais.md",
+      "sha256": "8ccba2738e396c9bc39c569b10a3cbbfc33ac79c4665e120a77377a3526fce48",
+      "bytes": 46776,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/kravtsova-2011-torcao-flexao-moso.md",
+      "sha256": "6cf9ee95e27b9498e1f6f450ae1c1d18bc3d999d0f5cee58d025ba293c248aea",
+      "bytes": 53949,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/lao-2021-conexoes-estruturas-bambu.md",
+      "sha256": "055fe20a14de5c7fe50d5871007ca1cacde56634156e35cf2cd0d3df6567a103",
+      "bytes": 20774,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/marcal-2018-normas-internacionais-bambu.md",
+      "sha256": "f02d440eeb8aa6044282dcb29819ff225c8a9cfe0cf2b413fa337c6a105f381e",
+      "bytes": 10689,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/martins-2021-industrializacao-bambu-laminado.md",
+      "sha256": "5ed95e58504565bfe8e9fda6cb9f95444a6efda00a306a55c7f313b75cc4a1d1",
+      "bytes": 7116,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/nec-2016-estruturas-guadua-equador.md",
+      "sha256": "e48106161e69eed893d1135474ab2ae6ed015fa4f6a90ee581e154aa068a4b6e",
+      "bytes": 23756,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/pereira-2012-projeto-bambu.md",
+      "sha256": "80dc57f21ded0801e1d3ab52b4335a3c9cb236d6be60a21764510ca48fcf8cfb",
+      "bytes": 5798,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/reghin-2018-bambu-laminado-colado.md",
+      "sha256": "5b204c03f6afe6814a4494b104d0522b6cde020f6c5a4409708c383f31e0d740",
+      "bytes": 28357,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/rosa-2005-propriedades-dinamicas-bambus.md",
+      "sha256": "bc02ac86080a8358bbb3c9ac8495bbcb7fe4483fb7bfb245540dfba82b73e7c7",
+      "bytes": 34739,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/rusinque-2009-tenacidade-modo-i-ii.md",
+      "sha256": "d06810b50d32c32fe3478272b13e7fef5d1f87be7778c98ade7ab73489085ef4",
+      "bytes": 45226,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/sa-2022-densificacao-dendrocalamus-asper.md",
+      "sha256": "8544a533b0003bdd70edf90cd0989f4b9497a820689041ad374e82fd7136a357",
+      "bytes": 17925,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/sanchez-cruz-2002-phyllostachys-aurea-flambagem.md",
+      "sha256": "66afa670b318d24210e4be8903b5afc76bf43e75dff0823669d3d7dc355be4f6",
+      "bytes": 44395,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/santos-2024-poetica-narrativa-tectonica-bambu.md",
+      "sha256": "1d9ab90cea1ce2a3e14cdf893d08e091635ffcdcb0f63835f2dc328310f7bb68",
+      "bytes": 18398,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/scharfenberg-2024-flexao-tres-especies-brasil.md",
+      "sha256": "ce0ef6465e401c48b2078b1c47bd7b4015bded6be0f7631d71458259129e9183",
+      "bytes": 15265,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/siqueira-2025-vigas-blc-bioconcreto.md",
+      "sha256": "2804ca6e4458069d4b7b37115715e7f9ebc2de6ed359a43a66525b14d81c885c",
+      "bytes": 15263,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/tarverdi-2024-paineis-bambu-achatado-colado.md",
+      "sha256": "bb875c6ade56ec503ca3af1eaa0dd8dca74c8b6fbb3a8b3b1fce3638a5d16999",
+      "bytes": 7782,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/yonezawa-sd-amarracao-nailon-shakuhachi.md",
+      "sha256": "fca378643354bf3f9edcd4fcb8efe51570853064eaa6381fc5530606e25919d3",
+      "bytes": 6158,
+      "papel": "ficha do acervo citada pelo artigo",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json",
+      "sha256": "7fea5f7e3bf069db24db2b89151084d883ea40dc71d4da6e0ef2bf43752ace09",
+      "bytes": 2637,
+      "papel": "registro de conferencia de ancoras",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md",
+      "sha256": "a51682830f53bc1a50efef1f8ab2b723e7635e61e41a39ae7b69c9b4549606f1",
+      "bytes": 13701,
+      "papel": "instrumento de auditoria externa",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "_privado/alves-2025-bambu-engenheirado-clb",
+      "sha256": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
+      "bytes": 15716462,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-alves-bambu-engenheirado-clb/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/azadeh-2018-calor-propriedades-dendrocalamus",
+      "sha256": "d6d1b50ef1a93089786ca6740d1a8827dd153919283336c36eb369aea1a00d39",
+      "bytes": 15136792,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/original/azadeh-2018-calor-propriedades-dendrocalamus.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/bambus-2002-conexoes-bambu",
+      "sha256": "e5ced461b192887272c8e6b9ac9dce5e5b04b784b3f61ea6e9c4899b2c7b8fe9",
+      "bytes": 1155972,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2002-bamboo-connections.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/botero-2006-manual-industrializacao-bambu",
+      "sha256": "223e1e035d6d05beb851694cb555b1d228fda0ccf05306e7a6f07ebd846010aa",
+      "bytes": 5518069,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2004-botero-manual-bambu-indus.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/bussinger-2024-bambu-sistemas-estruturais",
+      "sha256": "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32",
+      "bytes": 70142566,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-bussinger-bambu-sistemas-estruturais/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/china-bamboo-connections-review-2019",
+      "sha256": "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8",
+      "bytes": 2440404,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2019-china-bamboo-connections-review/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/contecc-2025-especies-nativas-amazonia-construcao",
+      "sha256": "a12727a212d2ad54c961ae9d9dfe2dee90e0300c262cdad871f1e7790f96d0ea",
+      "bytes": 428951,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-contecc-especies-nativas-amazonia-construcao/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/contecc-2025-patologias-quiosque-coco-rio-branco",
+      "sha256": "5bacbf450b3c2eb593933e77fc323797f817b7ebf17d3470d8ca0dbcf8377de9",
+      "bytes": 344125,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-contecc-patologias-quiosque-coco-rio-branco/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/cordero-1990-casa-paineis-bambu-argamassa",
+      "sha256": "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741",
+      "bytes": 6623238,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/drumond-wiedman-2017-bambus-no-brasil",
+      "sha256": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b",
+      "bytes": 22523164,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2017-drumond-wiedman-bambus-brasil-livro/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/ficha-desempenho-sismico-bambu-concreto-puma-2014",
+      "sha256": "9880327684178b9d215cfdcfef2ebe64b14b30713034e8456ead0436e0ed1c39",
+      "bytes": 709880,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/reintegracao-2026-07-22/2014-puma-desempenho-dinamico-bambu-concreto/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/ficha-efecto-humedad-guadua-gutierrez-2014",
+      "sha256": "d9bdbef0bb2a08a9b6bdcba632748e21a87d4dffc9a599c95b0301521266561b",
+      "bytes": 215670,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2014-gutierrez-takeuchi-umidade-guadua/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/ghavami-2003-propriedades-mecanicas-colmos",
+      "sha256": "e80ce921f05f1c029e72508a4b125356417cb3b82cd05b7226fc50dc86f1c151",
+      "bytes": 583931,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2003-propriedades-bambu-khosrow-ghavami.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/godoy-junior-2024-pretratamento-alcalino-densificacao",
+      "sha256": "4be269ac7976acafdf9cfe286f570de5db2e5a2c009c0597fb9f1d6c5dfa234f",
+      "bytes": 2255086,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-godoy-junior-pretratamento-alcalino-densificacao/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/goss-2026-amarracao-flauta-bambu",
+      "sha256": "db479c330297973a81a022cdbb5e8e8e62fd57ce942f5156d8cf0215b1c5dba7",
+      "bytes": 18260,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/recaptura-bambu-20261204/goss-2026-amarracao-flauta-bambu.html",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/hidalgo-lopez-1981-construccion-bambu",
+      "sha256": "3e527b60769ef646c61e7c39eeeced58f9905e0612f47d668801e3fc41be0039",
+      "bytes": 7318254,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/1981-colombia-construccion-con-bambu-hidalgo-lopez.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/inbar-2025-manual-projeto-iso-22156",
+      "sha256": "f5c278d80eb3bf4ad7a94895d36a60ebc4ccf6c6430954a62ddbbe694d39079c",
+      "bytes": 41316253,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/Manual-for-the-design-of-bamboo-structures-to-ISO22156.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/iso-22156-2022-capacidade-ligacoes",
+      "sha256": "c6ff68a54fea4456732e7a43de610e6f675e0c20c1ec3ab274a47459dba2c8bf",
+      "bytes": 6005336,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Bamboo-joint-capacity-determined-by-ISO-22156--comple_2022_Advances-in-Bambo.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/kaminski-2016-durabilidade-preservacao-bambu",
+      "sha256": "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d",
+      "bytes": 1350245,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/krause-2009-elementos-bambu-trelicas-espaciais",
+      "sha256": "6e63fa4950110e2f3ef64b2e7c2bfa3b1da03cf7035aec1d08f95eec810470ae",
+      "bytes": 26003000,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/krause-2009-elementos-bambu-trelicas-espaciais.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/kravtsova-2011-torcao-flexao-moso",
+      "sha256": "c3a7e481862f83b5a48337d3e636ce6106a62f003d3eb2bca9b5b16f517b4a2a",
+      "bytes": 14149526,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/kravtsova-2011-torcao-flexao-moso.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/lao-2021-conexoes-estruturas-bambu",
+      "sha256": "9090b08f140b03df6e9dfd591c0116a46b01f0536be0458ef2609b37afdad084",
+      "bytes": 2195322,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2021-connections-for-bamboo-structures.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/marcal-2018-normas-internacionais-bambu",
+      "sha256": "73f688958de3220b77e9e6b739ffbb6bc06cc920fb13aea04c6875e3437dd020",
+      "bytes": 8787444,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2018-marcal-normas-internacionais-bambu/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/martins-2021-industrializacao-bambu-laminado",
+      "sha256": "7f90970f427f48b308fbd5afbd070ace85b34f84a10b653545622e8cf6e53d96",
+      "bytes": 3239000,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-martins-industrializacao-bambu-laminado/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/nec-2016-estruturas-guadua-equador",
+      "sha256": "b5a4ae2d3feeb3fab776e4c73b6bf5c08413a654dedb6ebff7307f15b30ebb42",
+      "bytes": 5309663,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/equador-nec-se-guadua-2017.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/pereira-2012-projeto-bambu",
+      "sha256": "79fca736489fd7f14a863436063f1c0cdd8c23ea004accee258b3385044b921c",
+      "bytes": 2391412,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2012-pereira-projeto-bambu/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/reghin-2018-bambu-laminado-colado",
+      "sha256": "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a",
+      "bytes": 5553319,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2018-reghin-bambu-laminado-colado/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/rosa-2005-propriedades-dinamicas-bambus",
+      "sha256": "2bb2d9d9b16803bf3782c3fafc167ee2eb4087021d3d12ec6fe958414dfd2fd9",
+      "bytes": 3931602,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rosa-2005-propriedades-dinamicas-bambus.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/rusinque-2009-tenacidade-modo-i-ii",
+      "sha256": "8df720ac79bae44f33e46de5c851299ef5682f569a8d88960e867b4532bb3e5e",
+      "bytes": 1174466,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/sa-2022-densificacao-dendrocalamus-asper",
+      "sha256": "a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7",
+      "bytes": 2349479,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-sa-densificacao-dendrocalamus-asper/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/sanchez-cruz-2002-phyllostachys-aurea-flambagem",
+      "sha256": "f92ac3732beeb7ac999a2b18162f2eb424ee9055a168692681d47ff1c182546c",
+      "bytes": 3881808,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/santos-2024-poetica-narrativa-tectonica-bambu",
+      "sha256": "a4b4575e0645c030d5e9a58fd9257a35fcb8a15f9e8adaedeb339ea9074ca761",
+      "bytes": 28014463,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-santos-poetica-narrativa-tectonica-bambu/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/scharfenberg-2024-flexao-tres-especies-brasil",
+      "sha256": "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5",
+      "bytes": 3398702,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/scharfenberg-2024/scharfenberg-2024-flexao-tres-especies.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/siqueira-2025-vigas-blc-bioconcreto",
+      "sha256": "ee91fb1ea0d8678dfbdecc3080c7eea963978549e7a9fbc778568621e437751b",
+      "bytes": 10161461,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-siqueira-vigas-blc-bioconcreto/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/tarverdi-2024-paineis-bambu-achatado-colado",
+      "sha256": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
+      "bytes": 3705951,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-tarverdi-paineis-bambu-achatado-colado/original.pdf",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "_privado/yonezawa-sd-amarracao-nailon-shakuhachi",
+      "sha256": "34f35d1eb97b429e17196c1967445552dfd9bf9fe94e3e090f65c536a483676d",
+      "bytes": 12997,
+      "papel": "PDF custodiado da fonte citada",
+      "no_repositorio": false,
+      "caminho_privado": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/recaptura-bambu-20261204/yonezawa-sd-amarracao-nailon-shakuhachi.html",
+      "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/INDICE_CUSTODIA.json",
+      "sha256": "8cfe9266bd10742d9485d72c8e625dc4b212b1777e17e31f5e199a731836c08a",
+      "bytes": 20893,
+      "papel": "objeto de auditoria: indice, registro ou leitura gerada",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/bambu-estrutural/LEITURA_estado_da_arte_bambu_estrutural.html",
+      "sha256": "ac515045b65c654ba101b74e120a261b149cc3ae57784f379db046cfac4b8749",
+      "bytes": 103055,
+      "papel": "objeto de auditoria: indice, registro ou leitura gerada",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    }
+  ],
+  "criterios": {
+    "PASS": "Nenhum furo material. Furos de forma (typo, formatacao, numeracao) podem existir e sao listados sem bloquear.",
+    "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada.",
+    "FAIL": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; afirmacao contrariada por fonte que o proprio texto cita; referencia inexistente."
+  },
+  "severidade": {
+    "ALTO": "Altera conclusao ou afirmacao central. Exige correcao antes de qualquer publicacao definitiva.",
+    "MEDIO": "Afirmacao periferica mal sustentada, ou atribuicao de fonte imprecisa. Corrigivel na rodada seguinte.",
+    "BAIXO": "Forma, estilo, numeracao, formatacao."
+  },
+  "formato_resposta": {
+    "campos_obrigatorios": [
+      "VEREDITO",
+      "MANIFEST_ID",
+      "COMMIT_CONFERIDO",
+      "HASHES_CONFEREM",
+      "FUROS (lista aberta, um item por achado, com arquivo, trecho e gravidade)",
+      "O_QUE_ESTA_CORRETO",
+      "O_QUE_TENTEI_E_NAO_CONSEGUI_CONFERIR",
+      "OBSERVACOES_DE_PROTOCOLO",
+      "LIMITES_DESTA_AUDITORIA"
+    ],
+    "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+  },
+  "limites": [
+    "Voce le o que esta publicado no commit fixado, mais a pasta de custodia compartilhada em leitura.",
+    "Os PDFs de terceiros NAO estao no repositorio publico: a custodia vive fora, com sha256, e o que se publica e a custodia e o indice, nao a obra.",
+    "Onde o artigo diz 'o corpus nao mede', isso significa que este conjunto de fontes nao mediu, nao que ninguem mediu no mundo.",
+    "Homologacao e ato do soberano. Sua aprovacao confirma ou refuta fidelidade a fonte, nao homologa.",
+    "Esta rodada audita CONTEUDO. Ela nao autoriza merge, promocao nem mudanca de estado do sistema."
+  ],
+  "nao_homologa": [
+    "a correcao cientifica das fichas",
+    "a homologacao interna, que e ato do soberano",
+    "o merito das normas brasileiras citadas",
+    "a qualidade da literatura consultada"
+  ],
+  "como_reproduzir": [
+    "1. Os objetos auditados estao no commit de CONTEUDO 0ce4c2f179fa7e439ec22780cee545fa1acfc5f6: faca `git checkout 0ce4c2f179fa7e439ec22780cee545fa1acfc5f6` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_0ce4c2f1.json` e leia o mais recente. Procurar o manifesto em 0ce4c2f1 encontra a rodada anterior, ou nada.",
+    "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+    "4. Leia docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md antes do artigo.",
+    "5. Leia docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md de ponta a ponta.",
+    "6. Abra docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json e leia o_que_mede e o_que_nao_mede antes do placar.",
+    "7. Abra docs/analyses/bambu-estrutural/INDICE_CUSTODIA.json e confira o sha256 do PDF que voce abrir na pasta compartilhada contra o hash da linha.",
+    "8. Para cada afirmacao numerica do artigo, localize a ficha indicada e o trecho, e julgue se o trecho sustenta a afirmacao com aquela forca."
+  ],
+  "erro_anterior_declarado": {
+    "nota": "Declarar o que ja se sabe, para nao gastar a rodada no que foi medido antes de voce.",
+    "itens": [
+      {
+        "id": "E1",
+        "status": "corrigido",
+        "descricao": "A versao anterior do artigo citava a coletanea de 2017 pela obra inteira, com a marca 'ficha ainda nao escrita', e errava o folio nas duas citacoes: o rendimento de 31,34% estava atribuido ao folio 445 e esta no 450; o adesivo importado estava no 447 e esta no 449. As sete fichas de capitulo foram escritas e o folio conferido."
+      },
+      {
+        "id": "E2",
+        "status": "corrigido",
+        "descricao": "O artigo dizia 'aproveitar 30% significa descartar 70%' sem dizer de que medida. O mesmo capitulo mede 72% de aproveitamento em pecas. As duas leituras passaram a aparecer separadas."
+      },
+      {
+        "id": "E3",
+        "status": "corrigido",
+        "descricao": "Uma ficha afirmava que os autores nao discutem a causa da falha em agua; o capitulo discute, e diz que o PVAc nao resiste a umidade. Corrigido apos auditoria propria."
+      },
+      {
+        "id": "E4",
+        "status": "corrigido",
+        "descricao": "Uma ficha chamava o T08 de melhor absorcao quando o melhor valor aparece duas vezes, em T07 e T09. Corrigido."
+      },
+      {
+        "id": "E5",
+        "status": "aberto",
+        "descricao": "O registro de conferencia declara bloqueio parcial: duas citacoes de pagina nao resolvem nas fichas, e 13 fichas registram a pagina em tabela de conferencia e nao no corpo do texto. O onde esta no registro, e nao e escondido."
+      },
+      {
+        "id": "E6",
+        "status": "aberto",
+        "descricao": "A ficha de Pereira (2012) descreve as tabelas por assunto, nao por numero, e por isso a resolucao automatica de pagina falha nela. A conferencia existe, a resolucao automatica nao."
+      },
+      {
+        "id": "E7",
+        "status": "corrigido",
+        "descricao": "A v4 publicada perdeu conteudo cientifico da v3: o arquivo foi restaurado, depois de um truncamento por script, de uma copia de trabalho presa na v2. Voltaram a citacao a coletanea pela obra inteira, os folios 445 e 447 no lugar de 450 e 449, e a leitura de aproveitamento sem distinguir volume de pecas. Identificado pelo auditor externo na conferencia de recebimento da R2, e aceito. A v5 recupera o blob da v3 e mantem so as correcoes editoriais declaradas."
+      },
+      {
+        "id": "E8",
+        "status": "corrigido",
+        "descricao": "As contagens de fonte do artigo eram herdadas e nao medidas: o texto declarava 39 fichas e 41 referencias, e tem 42 e 42. Corrigidas no corpo e no front matter."
+      }
+    ]
+  },
+  "metodos_de_hash": {
+    "git_show_no_commit": "bytes servidos por `git show <alvo>:<path>`, nunca copia local",
+    "registro_custodia_privada": "bytes do arquivo em disco no caminho privado declarado, hash conferido contra o registro de custodia; `git show` NAO se aplica"
+  },
+  "registros_de_conferencia": [
+    {
+      "path": "docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json",
+      "sha256": "7fea5f7e3bf069db24db2b89151084d883ea40dc71d4da6e0ef2bf43752ace09",
+      "bytes": 2637,
+      "campo_de_veredito": "ficha",
+      "total": 8,
+      "por_veredito": {
+        "pereira-2012-projeto-bambu": 4,
+        "martins-2021-industrializacao-bambu-laminado": 1,
+        "china-bamboo-connections-review-2019": 1,
+        "alves-2025-bambu-engenheirado-clb": 1,
+        "inbar-2025-manual-projeto-iso-22156": 1
+      },
+      "nota": "contagem derivada do registro neste commit; nenhum numero deste bloco foi escrito a mao"
+    }
+  ],
+  "denominador": {
+    "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA: uma obra pode ter PDF custodiado, extrato textual e ficha, e tres arquivos contam uma fonte.",
+    "fontes_no_manifesto": 76,
+    "no_repositorio": 40,
+    "em_custodia_privada": 36,
+    "por_metodo": {
+      "git_show_no_commit": 40,
+      "registro_custodia_privada": 36
+    },
+    "o_que_conta_como_fonte": "obra cientifica ou normativa referenciada pelo texto, ficha do acervo e PDF custodiado da obra",
+    "o_que_NAO_conta": [
+      "extrato textual (derivado da obra)",
+      "instrumento de medicao",
+      "indice de custodia"
+    ]
+  },
+  "pacote": {
+    "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_0ce4c2f1.json",
+    "commit_do_conteudo": "0ce4c2f179fa7e439ec22780cee545fa1acfc5f6",
+    "commit_do_pacote": null,
+    "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
+  },
+  "total_fontes": 76,
+  "fontes_por_metodo": {
+    "git_show_no_commit": 40,
+    "registro_custodia_privada": 36
+  },
+  "nao_medido_declarado": {
+    "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto.",
+    "placar": "O placar esta em registros_de_conferencia, lido do registro no commit de conteudo, com sha256 por arquivo.",
+    "o_que_o_registro_mede_e_o_que_nao_mede": "O registro mede se o numero de pagina aparece na ficha. Ele NAO mede se a pagina contem a afirmacao, e NAO mede se a fonte sustenta a conclusao: isso e o objeto desta auditoria.",
+    "custodia": "Os PDFs foram conferidos por sha256 contra a ficha, um a um. Os que nao tinham hash conferivel no corpo da ficha foram conferidos pela nota do pacote e estao declarados no indice. Conferir o hash prova que o arquivo aberto e o que a ficha descreve; nao prova que ele coincide com o publicado na editora.",
+    "fontes_sem_pdf": "As duas notas tecnicas de oficio (Goss e Yonezawa) sao capturas web integrais com hash do texto, e nao medem nada: descrevem procedimento.",
+    "obra_mae": "A coletanea de 2017 nao tem ficha propria porque e a obra-mae das sete fichas de capitulo. O PDF dela esta na pasta de custodia e nao entra como fonte de numero."
+  },
+  "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. A entrada do pacote e este manifesto, ao lado da resposta de hashes."
+}
