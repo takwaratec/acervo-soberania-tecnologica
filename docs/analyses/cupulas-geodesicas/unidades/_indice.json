@@ -3,10 +3,10 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-05",
  "metodo": "fitz 1.27.2.3, pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 94,
+ "total_unidades": 104,
  "por_decisao": {
-  "PASS": 90,
-  "REVISAR": 4
+  "PASS": 97,
+  "REVISAR": 7
  },
  "fontes": [
   {
@@ -150,6 +150,17 @@
     "REVISAR": 3
    },
    "sha256": "27b8c967a6867c71239a1ef2a791526b602049d0bab766578cfc554ea5d52198"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/IMPERVEG.unidades.json",
+   "ficha_id": "FICHA_PAINEL_2018_Tecnica_Imperveg",
+   "slug": "painel-2018-tecnica-imperveg",
+   "unidades": 10,
+   "por_decisao": {
+    "PASS": 7,
+    "REVISAR": 3
+   },
+   "sha256": "6f9ed64c89b558f30404e3648e805dd0b320f56ac085ca7e475e95bd819550fb"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",

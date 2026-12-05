@@ -24,7 +24,7 @@ O que não foi encontrado está nomeado como não encontrado, sem preenchimento 
 
 | fonte | repositório | caminho | situação |
 |---|---|---|---|
-| Painel do Congresso Mundial de Bambu 2018 | Google Drive (link citado no acervo MQTF) | `drive.google.com/file/d/1pUzKYt_-ThRTg6gpG_TjmvIKW_f0tqc-` | **lido** — imagem JPG, 17.716 × 11.811 px |
+| Painel confeccionado para o Congresso Mundial de Bambu 2018 — **não apresentado** | Google Drive (link citado no acervo MQTF) | `drive.google.com/file/d/1pUzKYt_-ThRTg6gpG_TjmvIKW_f0tqc-` | **lido** — imagem JPG, 17.716 × 11.811 px |
 | Ficha do Nature Awards 2024 com bibliografia da trajetória | `takwaratec/Mulheres-Tecem-Amazonia` | `_BIBLIOTECA_LEGADA/04_PESQUISA_ANDAMENTO/ACERVO_DIGITAL_WTF/01_RAW_TRANSCRIPTS/01_CIENTIFICO/FICHA_WTF_RAW_2023_-_Nature-Awards-2024.md` | **lida** |
 | Anais de 2018 — artigo de Ostapiv et al. | `takwaratec/Mulheres-Tecem-Amazonia` | `.../01_CIENTIFICO/TECNOLOGIA/WTF_RAW_2018-Geodesicas_de_bambu.txt` | **lido** — Mix Sustentável v.4 n.1 p.108-116 |
 | Guia prático de construção de geodésicas de bambu | idem | `.../01_CIENTIFICO/TECNOLOGIA/WTF_RAW_2018-_Guia_prático_para_construção_de_geodésicas_de_bambu.txt` | **lido** |
@@ -33,6 +33,9 @@ O que não foi encontrado está nomeado como não encontrado, sem preenchimento 
 | **Relatório final do projeto IFB — forno ecológico** | **base local do pesquisador** | `~/Documents/IFB Relatorio Final/Relatório Final PRO GRUPOS.pdf` (29 p.) + 4 `.docx` de seção | **lido integralmente** (§8) |
 | **Painel do forno e painel da unidade de tratamento** | idem | `+PAINEL FORNO ECOLOGICO - MPTDF.pdf`, `+PAINEL UNIDADE DE TRATAMENTO - MPTDF.pdf` | **lidos** (§8) |
 | **Painel do World Bamboo 2018 — 4 partes** | idem | `PAinel World Bamboo  Mexico/` (4 JPG) | **localizado** — resolve o país: a pasta do próprio autor nomeia **México** (§2) |
+| **Plano de validação laboratorial da TTR, para o CEFET-MG** | **base local — Obsidian** | `~/Documents/Obsidian Vault/+CEFET/Roteiro de Testes de validação TTR.md` (30 KB) | **lido** (§11) |
+| **Canva C / modelo de negócio, incubação CEFET-MG** | idem | `~/Documents/Obsidian Vault/+CEFET/{Estrutura.md (36 KB), Canva C.md}` | **lidos** (§11) |
+| **Proposta ao Nature Awards 2024** | **base local** | `~/Documents/Premio Zayed 2025/Nature Award 2024.pdf`, **12 p.** | **lida** (§12) |
 | Acervo fotográfico do projeto | idem | `Fotos_IFB/` (97 arquivos) | **não aberto** — declarado |
 | Bibliografia consultada do projeto | idem | `Bibliografia Consultada/` (86 arquivos) | **não aberta** — declarada |
 
@@ -44,6 +47,8 @@ encontrado", e o registro estava errado: procurava-se em repositório um materia
 Corrigido na §8.
 
 ## 2. O painel de 2018 — o que ele é, e o que ele corrige
+
+> **Correção de registro, dada pelo autor em 2026-12-05.** O painel foi **confeccionado** para o Congresso Mundial de Bambu de 2018 e **não chegou a ser apresentado**. Ele **não é comunicação em evento** e não deve ser citado como tal. Vale como **peça técnica datada** — registro do estado do sistema em 2018 —, que é o que de fato ele documenta. A referência ao congresso, onde aparecer, nomeia apenas o destino para o qual o painel foi produzido.
 
 **Título:** *Imperveg® O Poliuretano Vegetal de Mamona e o Bambu: Impermeabilização, Imunização e União
 de Colmos Inteiros.*
@@ -157,10 +162,12 @@ Recuperar o original antes de qualquer afirmação sobre resistência química d
 
 | o soberano indicou | encontrado? | observação |
 |---|---|---|
-| painel do Congresso Mundial de Bambu 2018 | **sim** | JPG no Drive e 4 partes em pasta local; lido |
+| painel confeccionado para o Congresso Mundial de Bambu 2018 | **sim** | JPG no Drive e 4 partes em pasta local; lido — **mas não foi apresentado** |
 | anais da pesquisa | **sim, na base local** | relatório final do IFB, 29 p., e três `.docx` de seção (§8) |
 | relatórios de projetos de extensão | **sim** | Editais **RIFB 40 e 41/2018**, extensão e pesquisa; dois painéis (§8) |
 | parcerias com UnB e Instituto Federal | **sim, documentadas** | LaPeCFaS/FUP/UnB e acordo **PAJ 000608.2009.10.000/8-01 (PEAC 60224)** (§8) |
+| CEFET-MG | **sim, encerrada** | aceleração de startup; plano de validação laboratorial escrito e **não executado**; contrato encerrado por iniciativa do autor (§11) |
+| Nature Awards 2024 | **sim** | proposta de 12 p.; **elogiada e desqualificada por ausência de vínculo acadêmico** (§12) |
 | repositório histórico do usuário "Resck" | **não localizado** | `Resck/Takwara-Tech` não aparece na conta `takwaratec`; o material de trajetória estava na base local |
 | memoriais descritivos do sistema | **não nesta busca** | citados pelo estado da arte como fonte autoral; não estão nas pastas varridas |
 
@@ -292,6 +299,104 @@ Conferir se os anais do XI CBA têm o texto completo é a próxima ação de cus
 | `Bibliografia Consultada/` (86 arquivos) | **não aberta** — pode conter fonte que o texto ainda não cita |
 | painel World Bamboo em 4 partes | **localizado**, não lido em detalhe — o JPG único já foi lido integralmente |
 | memoriais descritivos do sistema de conexão | **não estavam nesta pasta** — seguem como fonte citada pelo estado da arte |
+
+## 11. CEFET-MG — a incubação e o plano de validação que não se executou
+
+O CEFET-MG aparece em dois lugares do acervo do autor, e **nos dois a relação terminou**. Isso precisa
+ficar dito antes de qualquer coisa, porque a proposta ao Nature Awards cita o CEFET como parceiro, e a
+leitura desavisada pode tomar a parceria por vigente.
+
+### 11.1 O que foi proposto — o plano de validação laboratorial
+
+`~/Documents/Obsidian Vault/+CEFET/Roteiro de Testes de validação TTR.md`, 30 KB, é um **plano de
+validação laboratorial** da Tecnologia de Tratamento de Resíduos (TTR), a ser executado pela **incubadora
+de base tecnológica do CEFET-MG**, nas escolas de engenharia civil e de materiais. É o documento mais
+próximo de **protocolo experimental** que o acervo do autor tem sobre o sistema.
+
+**Descrição do tratamento, como o plano a registra:**
+
+- vapor d'água saturado com **ácido pirolenhoso e sal marinho**, elevando a temperatura interna do colmo a
+  cerca de **90 °C por 4 a 6 horas**;
+- impermeabilização dos colmos com poliuretano vegetal;
+- **conexões mecânicas com aço flexível e injeção de PU vegetal expansivo**, descritas como dispensando
+  "embuchamento, grampos, parafusos ou amarrações";
+- usinagem de pilares, vigas, tesouras e treliças;
+- aproveitamento de resíduos em aglomerados e compósitos fibra + PU;
+- uso de espécies invasoras dos gêneros *Bambusa*, *Guadua* e *Phyllostachys* — "aprox. 60 espécies" no
+  território nacional.
+
+**O plano cobre sete frentes**, com norma de referência declarada para cada uma: caracterização
+físico-mecânica (densidade, compressão, tração, flexão, dureza, umidade, absorção); durabilidade após
+tratamento térmico; resistência das conexões; precisão dimensional da usinagem; produtos de resíduo;
+espécies invasoras; e resíduos sólidos não perigosos. **Dimensões de corpo de prova estão especificadas**
+— por exemplo, flexão estática em **25,4 × 25,4 × 457,2 mm** e compressão paralela em **25,4 × 25,4 ×
+254 mm**, ambas por ASTM D143-14; impacto Izod em **12,7 × 12,7 × 127 mm** por ASTM D256-10; e
+intemperismo acelerado por ISO 4892-3:2016.
+
+**Ressalva técnica que o próprio documento exige.** Várias das normas citadas são **de madeira, usadas por
+comparação** — o texto diz "pode ser comparado com ASTM D143-14", não "conforme". O documento também
+descreve a ASTM D143 de modo incorreto ao final (atribui a ela um método de densidade por deslocamento de
+água que não corresponde ao escopo da norma). **É um plano competente na estrutura e impreciso na
+normatização**, e quem o citar deve citá-lo como plano, não como protocolo validado.
+
+### 11.2 Como a relação terminou
+
+**Registro do autor, dado em 2026-12-05:** foi um **edital de aceleração de startups**; o autor
+**manifestou-se pelo encerramento do contrato** por não ter tido o apoio devido ao desenvolvimento da
+pesquisa estrutural. **Não houve, portanto, ensaio executado pelo CEFET-MG.**
+
+Consequência para o texto: **o plano de validação existe e é bom; a validação não aconteceu.** É a mesma
+situação do forno do IFB, e pela mesma razão de fundo — o sistema tem método descrito e não tem ensaio
+concluído. A diferença é que no IFB a coleta foi interrompida pela pandemia; aqui, pela interrupção do
+contrato de aceleração.
+
+### 11.3 O material que a incubação produziu, e que tem valor próprio
+
+`Estrutura.md` (36 KB) e `Canva C.md` compõem o **modelo de negócio** submetido à incubação: razão social
+**Ecolaborativa**, empreendedor Fabio Takwara, núcleo incubador Varginha — engenharia civil e de materiais;
+Canva com segmentos, proposta de valor, canais, receita, recursos e atividades. **Isto é documentação de
+incubação, não de engenharia**, e serve como registro da trajetória empreendedora — não como evidência
+técnica do sistema construtivo.
+
+O autor menciona ainda material produzido no período sobre **habitação, tiny houses, estruturação de curso
+de bambu e proposta de disciplina de formação**, em rascunho no Obsidian. **Não localizei esses arquivos
+nesta varredura** — a pasta `+CEFET` tem quatro arquivos e nenhum deles é o currículo do curso nem o
+projeto de habitação. Fica registrado como pendência.
+
+## 12. Nature Awards 2024 — a proposta, e o motivo real da desqualificação
+
+`~/Documents/Premio Zayed 2025/Nature Award 2024.pdf`, 12 páginas, é a **candidatura ao Nature Awards**
+("CANVA NATURE AWARDS. Elevator Pitch"). É documento do autor sobre o próprio projeto.
+
+**O que a proposta declara, em inglês, com estas palavras:**
+
+> *"Takwara Tech, founded by Fabio Takwara, **a community member without academic credentials**, focuses on
+> leveraging invasive bamboo species for green housing and modular infrastructure. With over a decade of
+> grassroots development in steam treatment and construction methods... **Collaborating with CEFET-MG for
+> scientific validation**, Takwara Tech transitions into a social business..."*
+
+E sobre financiamento: *"Over the last decade, the Ecolaborativa family has invested approximately US$
+50,000 in Takwara bamboo research. This self-financing phase obtained prestigious institutional support,
+with small incentives..."*
+
+**O desfecho, e a razão dele, registrados pelo autor em 2026-12-05:** o projeto **foi elogiado**, mas a
+candidatura foi **desqualificada pelo próprio edital**, porque o autor não tinha **vínculo acadêmico** — o
+único vínculo existente era o **contrato de aceleração com o CEFET**, que não é vínculo acadêmico.
+
+**Por que isso importa para este documento, e não é desabafo.** A proposta de valor do sistema foi avaliada
+e elogiada por quem sabe avaliar. **O que ela não tinha era a credencial que o edital exigia.** É a mesma
+distinção que o parecer de escrita pediu e que a §4 deste levantamento já registra: **falta de ensaio é
+limitação metodológica; falta de título não é limitação da evidência.** O Nature Awards não julgou a
+tecnologia — julgou a elegibilidade do proponente. Registro as duas coisas separadas, porque misturá-las
+produziria um documento que ou se vangloria de um elogio que não foi prêmio, ou se diminui por uma
+desqualificação que não foi avaliação técnica.
+
+### O detalhe que ninguém deve usar contra o autor
+
+A própria proposta descreve o fundador como *"community member without academic credentials"*. **Isso é
+autodeclaração e é verdadeira**, e é exatamente por isso que ela não deve reaparecer como justificativa em
+texto científico. O sistema construtivo tem de ser defendido pelo que mede ou pelo que não mediu — nunca
+pela biografia de quem o propôs.
 
 ## 7. Como esta leitura deve ser usada
 
