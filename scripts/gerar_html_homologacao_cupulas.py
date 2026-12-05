@@ -175,6 +175,18 @@ for f in minke:
     f["fora_do_escopo"] = "fonte da frente bambu-estrutural, em fase curatorial; entra na peca para leitura, nao para homologacao"
 
 tot_u = sum(len(f["un"]["unidades"]) for f in fichas_homolog if f["un"])
+
+# PISO DE COBERTURA: ficha sem unidades nao pode sumir em silencio da contagem. O caso medido foi
+# FULLER_1969 — o ficha_id do JSON divergia (caixa e sufixo) e 4 unidades desapareceram da peca
+# sem erro, com o total saindo 72 em vez de 76. Agora falha alto.
+_sem_un = [f["arq"] for f in fichas_homolog if not f["un"]]
+if _sem_un:
+    raise SystemExit(
+        f"ERRO: ficha sem unidades vinculadas: {_sem_un}. "
+        f"O ficha_id do arquivo de unidades nao casa com o da ficha. Corrija o dado; "
+        f"nao deixe a peca sair com contagem incompleta."
+    )
+
 por_dec = {}
 for f in fichas_homolog:
     if f["un"]:
