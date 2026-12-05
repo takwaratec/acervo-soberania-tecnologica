@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
-  "commit_alvo": "7a3776918160fec8ef300a76f48a572b6eb4c671",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7a377691.json",
-  "sha256_do_manifesto": "fada28c0666ee20e3868a1d93c56ae6a5afe30ac845f0483c88fb33f37c855b7",
+  "commit_alvo": "36b97da75c3e3a1cc1b4e67ec532b80f7e6743c6",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_36b97da7.json",
+  "sha256_do_manifesto": "2be92e9150d1049258b34b51d5fd6f6010d2c0dcffbf5655756952684c5498ae",
   "metodo": "Para os 13 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -53,7 +53,7 @@
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/kumamoto-2016-casas-domo-eps.md": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md": "36cdc62807b4fb92160dde8438e343e6d49b483d80dead5e6bfb32d7edf7f71d",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md": "27475cc5f9c8632e00fff06c93bdf7c68f04488649e2b728690810d3141c5aeb",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md": "318bb23e102b582694300a55ebdd93fc72394c026095be8adc06d426d382cdd7",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md": "a6a20ea090f7332e6e5bef4e1e61185ca2720b6f34b08c0efbb5f9c305761156",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",

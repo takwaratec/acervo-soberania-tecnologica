@@ -147,6 +147,24 @@
    "motivo": "par de selo do alvo d1d49715, substituido pelo par regerado no alvo 7a377691 (Sasahara com autoria)",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7a377691",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7a377691.json",
+   "sha256": "fada28c0666ee20e3868a1d93c56ae6a5afe30ac845f0483c88fb33f37c855b7",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7a377691, substituido pelo par regerado no alvo 36b97da7 (ficha Minke fechada)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7a377691",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7a377691.json",
+   "sha256": "99e0bec00f60be17aee872cbf7a4f89e2d10153c784cce7eb7363c217f9f5e55",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7a377691, substituido pelo par regerado no alvo 36b97da7 (ficha Minke fechada)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
   }
  ]
 }
