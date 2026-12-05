@@ -38,7 +38,7 @@ Peço quatro coisas, e as quatro podem dar negativo:
 | Estado da arte, peça de leitura | `docs/analyses/cupulas-geodesicas/estado-da-arte.html` | derivado do `.md` por script; serve para conferir se o gerador não alterou conteúdo |
 | Gerador da peça | `scripts/gerar_html_estado_da_arte_cupulas.py` | imprime o `sha256` do fonte no rodapé — é assim que se prova que o HTML é derivado e não editado à mão |
 | As 13 fichas | `docs/analyses/cupulas-geodesicas/fichas/` | cada ficha é a ponte entre a fonte e a afirmação |
-| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 84 unidades (83 `PASS`, 1 `REVISAR` — A07-U04), cada uma com a página declarada |
+| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 94 unidades (90 `PASS`, 1 `REVISAR` — A07-U04), cada uma com a página declarada |
 | Relatório de corpus | `docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md` e `09-retrato-do-corpus.md` | como as 13 obras foram selecionadas e o que ficou fora |
 | Manifesto do pacote | `docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_337cd181.json` | hashes e método por fonte |
 | Resposta de hashes | `..._HASHES_RESPONSE_R1_337cd181.json` | o selo do manifesto, relido do disco |
@@ -142,7 +142,22 @@ O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a respo
 
 **Furo 26 — perímetro bibliográfico.** Procede e permanece: 30 identificadores distintos no corpo, 13 cobertos por ficha selada. O selo cobre as fichas, não o argumento, e o texto agora declara isso explicitamente na seção de corpus.
 
-### Rodada R4 da auditoria externa (2026-12-04) — o achado que ela trouxe
+### Trajetória autoral e o projeto do IFB (2026-12-05)
+
+Entrou uma **décima quarta fonte**: `melo-2019-forno-ecologico-ifb`, com **10 unidades** — 7 `PASS` e
+3 `REVISAR`. O total passa de **84** para **94 unidades**, e as `REVISAR` de 1 para 4.
+
+As três novas `REVISAR` não são defeito de leitura. São registros que **proíbem** uso indevido da fonte:
+**MELO-U07** registra que a coleta de resultados dos 80 corpos de prova foi obstruída pela pandemia, de
+modo que o projeto do IFB **não mede durabilidade**; **MELO-U09** registra que a versão inicial do
+relatório concluía que não houve conclusão, e a final substituiu a frase — a divergência entre versões do
+mesmo documento fica declarada; **MELO-U10** registra três grafias divergentes para a espécie, que o texto
+público resolve usando apenas o gênero.
+
+O levantamento completo, com caminho de cada arquivo, está em
+[`TRAJETORIA_AUTORAL_REGISTROS.md`](TRAJETORIA_AUTORAL_REGISTROS.md).
+
+## Rodada R4 da auditoria externa (2026-12-04) — o achado que ela trouxe
 
 O auditor externo recontou os hashes por conta própria, reconciliou fichas, manifesto, Markdown e
 índice, e confirmou o placar de âncoras em **123 / 52 / 44 / 27** — os mesmos números que este

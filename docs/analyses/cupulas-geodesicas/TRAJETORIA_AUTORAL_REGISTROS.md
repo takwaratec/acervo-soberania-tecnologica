@@ -30,14 +30,18 @@ O que não foi encontrado está nomeado como não encontrado, sem preenchimento 
 | Guia prático de construção de geodésicas de bambu | idem | `.../01_CIENTIFICO/TECNOLOGIA/WTF_RAW_2018-_Guia_prático_para_construção_de_geodésicas_de_bambu.txt` | **lido** |
 | Catálogo do ecossistema | `takwaratec/projetos` | `CATALOGO_MESTRE.md` | **lido** |
 | Ensaios de laboratório do PU (série Tecnoveg/Imperveg) | `takwaratec/Mulheres-Tecem-Amazonia` | `.../02_TECHNICAL_REVIEWS/Tecnoveg-Imperveg/` | **6 arquivos; 5 com dados lidos, 1 vazio** (ver §5) |
+| **Relatório final do projeto IFB — forno ecológico** | **base local do pesquisador** | `~/Documents/IFB Relatorio Final/Relatório Final PRO GRUPOS.pdf` (29 p.) + 4 `.docx` de seção | **lido integralmente** (§8) |
+| **Painel do forno e painel da unidade de tratamento** | idem | `+PAINEL FORNO ECOLOGICO - MPTDF.pdf`, `+PAINEL UNIDADE DE TRATAMENTO - MPTDF.pdf` | **lidos** (§8) |
+| **Painel do World Bamboo 2018 — 4 partes** | idem | `PAinel World Bamboo  Mexico/` (4 JPG) | **localizado** — resolve o país: a pasta do próprio autor nomeia **México** (§2) |
+| Acervo fotográfico do projeto | idem | `Fotos_IFB/` (97 arquivos) | **não aberto** — declarado |
+| Bibliografia consultada do projeto | idem | `Bibliografia Consultada/` (86 arquivos) | **não aberta** — declarada |
 
 **Sobre a localização dos repositórios.** O soberano indicou dois repositórios: *Mulheres que Tecem a
-Floresta* e um repositório histórico associado ao usuário "Resck". Medi as duas hipóteses: o acervo está
-em `takwaratec/Mulheres-Tecem-Amazonia`, e o repositório histórico citado no `CATALOGO_MESTRE.md` como
-`Resck/Takwara-Tech` **não está entre os repositórios da conta `takwaratec`** — a listagem da conta não
-o contém. O material de trajetória técnica que ali existiria também aparece no repositório `projetos`,
-que foi clonado e vasculhado. **Não confirmei a existência do repositório sob o usuário `Resck`**; se
-ele existir fora desta conta, não tenho acesso por aqui, e isso está declarado em vez de suprido.
+Floresta* e um repositório histórico. O acervo está em `takwaratec/Mulheres-Tecem-Amazonia`. **O acervo
+de trajetória que faltava não estava em GitHub nenhum: estava na base local do pesquisador** —
+`~/Documents/IFB Relatorio Final/`. A primeira versão deste documento registrou isso como "não
+encontrado", e o registro estava errado: procurava-se em repositório um material que nunca esteve lá.
+Corrigido na §8.
 
 ## 2. O painel de 2018 — o que ele é, e o que ele corrige
 
@@ -84,12 +88,7 @@ referência ABNT precisa decidir, com o autor, sob qual forma o nome entra, porq
 traz uma e a ficha catalográfica de outros trabalhos pode trazer outra. **Essa decisão é do autor, não
 minha**, e por isso está aqui como pendência declarada e não como escolha.
 
-**Nota sobre reconhecimento no exterior.** A ficha de arquivo (`FICHA_WTF_RAW_2023_-_Nature-Awards-2024.md`)
-registra, em sua tabela de dados, a linha *"Ano do Congresso Mundial de Bambu — 2018"*. O painel está
-citado ali como *"COORDENAÇÃO TÉCNICA. Painel apresentado no Congresso Mundial de Bambu 2018"*. **O país
-sede não está declarado em nenhum dos dois documentos.** O soberano recorda o México; a ficha e o cartaz
-não confirmam nem negam. Registro como **não conferido** — não escrevo "México" numa peça pública por
-memória de terceiro.
+**Nota sobre reconhecimento no exterior.** A pasta local do próprio autor, `~/Documents/IFB Relatorio Final/PAinel World Bamboo  Mexico/`, contém o painel em **quatro partes** (`+Painel part 1.jpg` a `part 4.jpg`), e **o nome da pasta declara México**. É indicação do autor, não do documento: o cartaz lido (§2) não imprime país nem cidade, e a ficha do acervo MQTF também não. **Registro as duas coisas separadas** — o cartaz não declara; o arquivo do autor nomeia México. Para uma peça pública, o correto é descrever a participação como *"Congresso Mundial de Bambu, 2018"* sem cidade, e usar a localização mexicana apenas se o autor confirmar, porque a pasta é organização pessoal e não fonte documental.
 
 ## 3. O acervo MQTF — o que a busca encontrou
 
@@ -158,16 +157,141 @@ Recuperar o original antes de qualquer afirmação sobre resistência química d
 
 | o soberano indicou | encontrado? | observação |
 |---|---|---|
-| painel do Congresso Mundial de Bambu 2018 | **sim** | JPG no Drive; lido integralmente; não versionado |
-| anais da pesquisa | **parcial** | os de 2018 são de Ostapiv, terceiro; o acervo MQTF é acervo, não anais próprios |
-| relatórios de projetos de extensão | **não** | nenhum relatório de extensão do autor localizado |
-| parcerias com UnB e Instituto Federal | **não como documento** | o carimbo institucional do MQTF é origem do acervo |
-| repositório histórico do usuário "Resck" | **não localizado** | `Resck/Takwara-Tech` não está na conta `takwaratec` que consultei |
-| memoriais descritivos do sistema | **não nesta busca** | citados pelo estado da arte como fonte autoral; não estavam nos dois repositórios varridos |
+| painel do Congresso Mundial de Bambu 2018 | **sim** | JPG no Drive e 4 partes em pasta local; lido |
+| anais da pesquisa | **sim, na base local** | relatório final do IFB, 29 p., e três `.docx` de seção (§8) |
+| relatórios de projetos de extensão | **sim** | Editais **RIFB 40 e 41/2018**, extensão e pesquisa; dois painéis (§8) |
+| parcerias com UnB e Instituto Federal | **sim, documentadas** | LaPeCFaS/FUP/UnB e acordo **PAJ 000608.2009.10.000/8-01 (PEAC 60224)** (§8) |
+| repositório histórico do usuário "Resck" | **não localizado** | `Resck/Takwara-Tech` não aparece na conta `takwaratec`; o material de trajetória estava na base local |
+| memoriais descritivos do sistema | **não nesta busca** | citados pelo estado da arte como fonte autoral; não estão nas pastas varridas |
 
 **Isso não é recusa: é o mapa do que ainda falta puxar.** Se os memoriais e os relatórios de extensão
 estiverem em outro lugar — Drive, outro usuário do GitHub, cópia local —, me indique o caminho e eu leio
 com o mesmo procedimento: abrir, medir, citar página, declarar o que falta.
+
+## 8. O projeto do IFB — a unidade de tratamento de bambu e o forno ecológico
+
+Este é o registro de extensão e pesquisa que faltava, e **não estava em repositório nenhum**: está em
+`~/Documents/IFB Relatorio Final/`, na base local do pesquisador. Documento principal: **Relatório Final
+PRO GRUPOS**, 29 páginas, mais quatro `.docx` de seção (Introdução, Metodologia, Materiais, Objetivos e
+Conclusão). Dois painéis de evento, um por edital. **As duas fontes não dizem o mesmo e não têm o mesmo estatuto:** o relatório final é o documento de pesquisa; os painéis são peças de divulgação do projeto. Quando um dado existe só no painel, ele vem marcado como tal.
+
+### 8.1 Enquadramento institucional — a parceria que o texto não tinha
+
+| dado | registro |
+|---|---|
+| Editais | **RIFB 40 e 41/2018** — Extensão e Pesquisa |
+| Instituição executora | **IFB, campus Planaltina**, curso de Agroecologia, galpão do LAPA |
+| Parceiro | **LaPeCFaS/FUP/UnB** — Laboratório de Pesquisas em Construções e Fazeres Sustentáveis, Faculdade UnB Planaltina |
+| Instrumento jurídico | **Acordo com a UnB no PAJ 000608.2009.10.000/8-01 (PEAC 60224)** — consta do **painel da unidade de tratamento**, não do relatório final |
+| Equipe do painel | Flávio da Rocha Melo (discente bolsista); Prof. Dr. Vicente Virgolino (orientador); **Fabio Takwara (pesquisa e instrução)**; Profa. Dra. Tânia Cristina Cruz (orientadora) |
+| Curso ofertado | **40 vagas gratuitas, 40 h certificadas**, 18/4/2019 a 27/6/2019, quintas-feiras, 8h-12h — painel da unidade; **54 certificados emitidos**, e o público foi 70% da comunidade local, 40% de mulheres |
+
+**Isto é o que faltava para o parágrafo de extensão:** parceria com a UnB existe e tem número de processo;
+parceria com Instituto Federal existe e é o IFB, com edital e campus. Não é carimbo de acervo — é
+documento de projeto, com equipe nomeada e instrumento jurídico.
+
+### 8.2 O equipamento — a inovação está descrita em detalhe
+
+O forno parte de um **queimador Rocket** (fogão portátil econômico) e acrescenta o que o relatório chama
+de principal inovação: **separação da fumaça do núcleo de combustão**. O calor filtrado vai por exaustão
+para uma câmara de tambores **paralela e inferior** à câmara de vapor, onde o bambu seca depois de cozido.
+Um terceiro compartimento deixa o bambu **atravessar o fogo direto** por um tubo sob a caldeira, produzindo
+o acabamento de **flambagem** que substitui o maçarico.
+
+| componente | especificação registrada |
+|---|---|
+| câmaras | duas — **vapor** e **calor** — em **tambores de aço reaproveitados** |
+| comprimento útil | varas inteiras de **6 m**, tratadas na horizontal |
+| isolamento | reboco de **terra crua, fibra de cana-de-açúcar e cinzas** |
+| geração de vapor | **panela de pressão industrial de 30 L** sobre câmara de combustão em chapa cortada a **CNC plasma** |
+| regime de cozimento | **60 a 70 °C por não menos de 60 min**, em vapor de cascas e galhos de espécies taninosas (angico, barbatimão, aroeira, acácia negra, bananeira) |
+| subproduto | **ácido pirolenhoso** por condensação, decantado 6 meses, separando ~**20% óleos vegetais, 50% ácido pirolenhoso, 30% alcatrão** |
+| emissão | fumaça residual passada em **filtro vivo** de epífitas e trepadeiras, "reduzindo as emissões a quase zero" |
+| custo de construção | cerca de **4 meses** de obra coletiva; galpão de **120 m²** |
+
+**Nota de precisão sobre um número que circula.** O painel do forno descreve a decantação como *"20% de
+óleos vegetais, 50% do ácido pirolenhoso e 30% de alcatrão"*. Esses percentuais são **rendimento da
+decantação**, não composição do ácido; e o mesmo painel diz que o ácido "é composto aproximadamente por
+200 substâncias". São duas informações de natureza diferente, e quem citar precisa dizer qual está usando.
+
+### 8.3 A origem do material — e um conflito de identificação na própria fonte
+
+O bambu é coletado na **Estação Ecológica de Águas Emendadas (ESECAE)**, área de proteção integral sob
+a SEMARH-DF, onde a espécie exótica ocupa cerca de **1 hectare** e a erradicação é tratada como
+necessária. O uso produtivo do material removido é o que o projeto chama de ciclo: manejo obrigatório
+convertido em matéria-prima.
+
+**Mas a fonte se contradiz na identificação da espécie**, e isso precisa ficar dito:
+
+- o **relatório final** (p. 18-19) escreve *"Phyllostachys Edullis, também catalogado como P. Bambusoides
+  ou ainda P. Pubencens"*;
+- o **painel da unidade de tratamento** escreve *"Phyllostachys Pubencens (Mossô)"*;
+- o **painel de 2018 do Congresso** escreve *"Phyllostachys Pubecens"*.
+
+Três grafias, e o relatório trata como sinônimos nomes que a taxonomia não trata assim. **O estado da arte
+não deve repetir nenhuma das três como se fosse identificação botânica confirmada**; o correto é dizer
+"espécie do gênero *Phyllostachys*", que é o que as três grafias têm em comum.
+
+### 8.4 O resultado que o relatório declara — e o que ele NÃO declara
+
+Aqui está o achado mais importante desta seção, e ele é desconfortável.
+
+**O relatório final (PDF, 29 p.) descreve resultados de processo, não de desempenho.** A seção "Resultados
+e Discussão" fala de adesão, de popularidade do projeto, de unidade fabril pronta para operar, de
+dificuldades de infraestrutura — e registra a causa da interrupção: *"Os efeitos da COVID-19 foram
+cruciais na obstrução da coleta de resultados"*. **Não há tabela de resultados dos 80 corpos de prova.**
+O `.docx` de seção não tem uma única tabela (medido: zero elementos `<w:tbl>`).
+
+**E existe uma versão anterior do relatório que diz, na conclusão, com todas as letras:**
+
+> *"Conclusão: Não foi possível chegar a qualquer tipo de conclusão."*
+
+Essa frase está em `Relatorio Final Dinailza-Fabio (1).docx`, e o mesmo arquivo lista como trabalho futuro
+*"promovendo testes laboratoriais mais apurados"*. A versão final, `Relatório Final PRO GRUPOS`, substitui
+essa conclusão por outra, sobre o projeto ser "uma realidade dentro do campus", e acrescenta um trabalho
+apresentado — **MELO, Flávio da Rocha. "Geração de Autonomia Sustentável na Construção de um Forno
+Ecológico para Tratamento de Bambu". XI Congresso Brasileiro de Agroecologia, Revista ABA, nov/2019**.
+
+**O que isso significa para o estado da arte, sem eufemismo:** o projeto do IFB **construiu e operou** um
+equipamento de tratamento de bambu, com curso, parceria formal e descrição técnica completa. **Ele não
+produziu resultado de desempenho do bambu tratado**, e a razão está escrita nas duas versões — a COVID
+interrompeu a coleta, e a versão inicial admitia não ter conclusão. Portanto:
+
+- **é legítimo** citar o IFB como registro do construível e do método: existe equipamento, existe processo
+  descrito, existe curso que emitiu **54 certificados**;
+- **não é legítimo** citar o IFB como evidência de que o tratamento com PU ou com ácido pirolenhoso
+  preserva o bambu por mais tempo — **essa medição não foi concluída**, e nenhum dos documentos lidos
+  traz número de durabilidade, perda de massa, absorção ou resistência residual.
+
+Isso não diminui o projeto: um forno que trata vara de 6 m com vapor a 60-70 °C, capta pirolenhoso e
+queima sem fumaça visível é engenharia de verdade. Só não é ensaio de durabilidade, e a diferença entre as
+duas coisas é exatamente o que esta gaveta existe para não confundir.
+
+## 9. Trabalhos que o projeto declara ter apresentado
+
+Os dois relatórios citam, em "Trabalhos apresentados ou publicados":
+
+1. **MELO, Flávio da Rocha.** *Geração de Autonomia Sustentável na Construção de um Forno Ecológico para
+   Tratamento de Bambu*. **XI Congresso Brasileiro de Agroecologia**, Revista ABA, **nov/2019**.
+2. **ACIOLE, Luca V. Pereira.** *Painel Acústico de Baixo Custo e Impacto Ambiental para Espaços Abertos*.
+   PIBIT, **CEUB**, orientação de Ludmila de Araújo Correia, Brasília, **2021** — arquivo local:
+   `Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrão CEUB Revisão
+   Final_2021.pdf`, 6,8 MB, presente na pasta.
+
+**Nenhum dos dois foi localizado em repositório público.** O primeiro é o registro acadêmico do forno — é
+**a citação correta para o equipamento**, e não o relatório interno do IFB, que não tem DOI nem anais.
+Conferir se os anais do XI CBA têm o texto completo é a próxima ação de custódia, e está pendente.
+
+## 10. O que segue faltando, depois desta rodada
+
+| item | situação |
+|---|---|
+| anais do XI Congresso Brasileiro de Agroecologia (2019), texto do forno | **não localizado** — a referência existe nos dois relatórios |
+| resultado numérico dos 80 corpos de prova | **não existe nos documentos** — coleta interrompida pela COVID |
+| `Fotos_IFB/` (97 arquivos) | **não abertas** — podem conter registro datado de montagem |
+| `Bibliografia Consultada/` (86 arquivos) | **não aberta** — pode conter fonte que o texto ainda não cita |
+| painel World Bamboo em 4 partes | **localizado**, não lido em detalhe — o JPG único já foi lido integralmente |
+| memoriais descritivos do sistema de conexão | **não estavam nesta pasta** — seguem como fonte citada pelo estado da arte |
 
 ## 7. Como esta leitura deve ser usada
 

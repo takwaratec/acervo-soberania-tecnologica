@@ -8,6 +8,7 @@ data_revisao: 2026-12-04
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 fontes_no_eixo_cupulas: 13
+fontes_com_unidades: 14
 afirmacoes_ancoradas: 123
 fontes_ancoradas: 13
 escopo_head_auditado: "v10 — corrigida após parecer externo R3 (onze furos) e R4 (A07-U04) e auditoria interna; 52 de 123 âncoras com unidade NA PÁGINA citada, 44 com unidade apenas na mesma fonte (outra página) e 27 sem unidade nenhuma"
@@ -213,6 +214,10 @@ Não há, aqui, resultado da camada 2. O que existe é a camada 1 medida e a cam
 **O que a trajetória tem de datado.** Um painel apresentado no Congresso Mundial de Bambu de 2018 registra o estado do sistema naquele ano: domo **3V de 10 metros de diâmetro**, montado em **1 hora e 30 minutos**, coberto com papelão resinado, com o interior fotografado em **dezembro de 2017** e a cobertura em **agosto de 2014** `painel-2018-congresso-mundial-bambu` (§4 e legendas). O mesmo documento declara o financiamento — *"investigação empírica e totalmente financiado pelo pesquisador"*, ao longo de oito anos — e nomeia a única correção que a estrutura exigiu no período: **colmos rachados por exposição ao sol, preenchidos com a resina expansível** (MAMONEX® RD70). Esse é o registro mais antigo de campo do sistema, e ele é anterior à literatura que esta seção cita.
 
 **O que existe de ensaio instrumental, e é preciso — mas é de outro objeto.** A série laboratorial do poliuretano, em norma europeia, mede **aderência do filme ao concreto**: **1,4 MPa** de referência por pull-off (EN 1542), **1,3 MPa** depois de sete dias a 70 °C sem bolha nem delaminação, e **1,1 MPa** depois de choque térmico e cinquenta ciclos de gelo-degelo com sais (EN 13687-1 e -2). Mede também permeabilidade: **0,37 g/(m²·d)** ao vapor contra **252** do substrato nu, e **0,560 g/(m²·d)** ao CO₂. **Nenhum desses ensaios mede a conexão, nem o bambu, nem a resistência mecânica do nó** — medem o revestimento sobre concreto. A evidência do sistema construtivo continua sendo de campo.
+
+**A extensão que sustenta o sistema, e o que ela mediu.** O tratamento do bambu foi levado a um projeto de extensão no Instituto Federal de Brasília, campus Planaltina, nos editais **RIFB 40 e 41/2018**, em parceria com o laboratório de construções sustentáveis da Universidade de Brasília (LaPeCFaS/FUP/UnB, acordo PAJ 000608.2009.10.000/8-01). O produto é um **forno ecológico** que parte de um queimador tipo Rocket e separa a fumaça do núcleo de combustão: o calor filtrado seca o bambu numa câmara paralela, um tubo sob a caldeira deixa a vara atravessar o fogo direto para o acabamento de flambagem, e a fumaça condensada rende **ácido pirolenhoso** depois de seis meses de decantação. Trata varas inteiras de **6 metros**, em vapor de **60 a 70 °C por no mínimo 60 minutos**, com as câmaras em tambores de aço reaproveitados e revestidas de terra crua, fibra de cana e cinzas `melo-2019-forno-ecologico-ifb`.
+
+**O que esse projeto prova, e o que ele não prova.** Ele prova que o equipamento existe e opera, e o método está descrito passo a passo. Ele **não** prova que o bambu tratado dure mais: a coleta de resultados dos oitenta corpos de prova foi interrompida, e o próprio relatório registra que os efeitos da pandemia obstruíram a coleta. A versão inicial do relatório é mais direta — sua conclusão diz que não foi possível chegar a conclusão alguma. Portanto o forno entra aqui como **registro do construível e do método**, não como evidência de durabilidade. A durabilidade do bambu tratado segue sem medição publicada neste corpus.
 
 O que está documentado sobre o nó é o **memorial descritivo** do sistema, e dele se pode afirmar com precisão o seguinte:
 
@@ -443,6 +448,8 @@ MARINHO, Nelson P.; NASCIMENTO, Eduardo M.; NISGOSKI, Silvana; MAGALHÃES, Washi
 MAY, Roland. Shell sellers: the international dissemination of the Zeiss-Dywidag system, 1923-1939. In: INTERNATIONAL CONGRESS ON CONSTRUCTION HISTORY, 5., 2015, Chicago. **Anais**. [S.l.]: Construction History Society of America, 2015.
 
 MELO, João Correia de; RIPPER, José Luiz; MOREIRA, Luís; RIPPER, Lucas. El LILD y las estructuras autosoportantes de bambú para arquitectura textil. **ARQ**, Santiago, n. 87, p. 86-89, ago. 2014.
+
+MELO, Flávio da Rocha. **Geração de autonomia sustentável na construção de um forno ecológico para tratamento de bambu**. In: CONGRESSO BRASILEIRO DE AGROECOLOGIA, 11., 2019. **Revista ABA**, nov. 2019. [documento próprio · extensão com IFB e UnB]
 
 MINKE, Gernot. **Building with bamboo**: design and technology of a sustainable architecture. 2. ed. Basel: Birkhäuser, 2012. [ficha do eixo · em revisão documental, documentação fechada em 2026-12-04]
 

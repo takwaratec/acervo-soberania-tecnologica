@@ -3,10 +3,10 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-05",
  "metodo": "fitz 1.27.2.3, pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 84,
+ "total_unidades": 94,
  "por_decisao": {
-  "PASS": 83,
-  "REVISAR": 1
+  "PASS": 90,
+  "REVISAR": 4
  },
  "fontes": [
   {
@@ -139,6 +139,17 @@
     "PASS": 4
    },
    "sha256": "07945034fa86f3951eecb5205f98f8d31961a314eb1ed0c6c9c8e6c7b7b477f5"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/MELO.unidades.json",
+   "ficha_id": "FICHA_MELO_2019_Forno_Ecologico_IFB",
+   "slug": "melo-2019-forno-ecologico-ifb",
+   "unidades": 10,
+   "por_decisao": {
+    "PASS": 7,
+    "REVISAR": 3
+   },
+   "sha256": "27b8c967a6867c71239a1ef2a791526b602049d0bab766578cfc554ea5d52198"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",
