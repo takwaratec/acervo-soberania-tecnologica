@@ -144,7 +144,8 @@ def main() -> int:
             citáveis</b> (binário + sha256 + âncora conferidos) · <b>{esc(fm['obras_citadas'])} citadas
             aqui</b></li>
         <li><b>{esc(fm['ancoras_no_texto'])} âncoras</b> no corpo:
-            <b>{esc(fm['citadas_pagina_de_original'])}</b> conferidas na página do PDF e
+            <b>{esc(fm['citadas_pagina_de_original'])}</b> conferidas em
+            <b>{esc(fm.get('pares_obra_pagina_provados','?'))}</b> pares obra/página abertos no PDF e
             <b>{esc(fm['citadas_linha_de_extrato'])}</b> na linha de extrato declarada</li>
         <li>Estado do documento: <b>{esc(fm['estado_documental'])}</b> · versão {esc(fm['versao'])} ·
             gaveta <code>{esc(fm['gaveta'])}</code></li>
@@ -155,7 +156,7 @@ def main() -> int:
     # Por isso a legenda diz "obras por regime" — sem isso, o número parece contradizer as 12 citadas.
     rotulo = {"CITAVEL": "citável", "CUSTODIADO_SEM_ANCORA": "custodiada sem âncora",
               "SEM_CUSTODIA_DECLARADA": "sem custódia declarada",
-              "SHA_DIVERGENTE": "sha divergente", "CAMINHO_MORTO": "caminho morto"}
+              "SHA_DIVERGENTE": "sha divergente", "CAMINHO_MORTO": "caminho morto", "RESENHA_NAO_CITAVEL": "resenha, não citável"}
     chips = "".join(
         f'<span class="regua{" alerta" if k in ("SEM_CUSTODIA_DECLARADA", "SHA_DIVERGENTE", "CAMINHO_MORTO") else ""}">'
         f'{esc(rotulo.get(k, k))} · {n}</span>'
@@ -180,7 +181,7 @@ def main() -> int:
   <p class="kicker">Acervo Soberania Tecnológica · Eixo Soberania Social</p>
   <h1>{esc(fm['titulo'])}</h1>
   <p class="sub">{esc(fm['obras_citadas'])} obras citadas, todas com binário conferido; {esc(fm['ancoras_no_texto'])} citações
-  no corpo, {esc(fm['citadas_pagina_de_original'])} conferidas na página do PDF e {esc(fm['citadas_linha_de_extrato'])} na linha de extrato declarada</p>
+  no corpo, {esc(fm['citadas_pagina_de_original'])} conferidas em {esc(fm.get('pares_obra_pagina_provados','?'))} pares obra/página abertos no PDF e {esc(fm['citadas_linha_de_extrato'])} na linha de extrato declarada</p>
 </div></header>
 <main><div class="miolo">
 {painel}

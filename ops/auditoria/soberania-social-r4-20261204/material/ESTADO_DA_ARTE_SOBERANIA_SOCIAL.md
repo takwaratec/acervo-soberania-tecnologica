@@ -16,6 +16,7 @@ obras_citadas: 41
 citadas_pagina_de_original: 100
 citadas_linha_de_extrato: 13
 ancoras_no_texto: 113
+pares_obra_pagina_provados: 76
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
