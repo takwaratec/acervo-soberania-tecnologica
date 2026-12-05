@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
-  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R1",
-  "commit_alvo": "5fecf094f1e7180a3d3dacc05239290b91e08409",
-  "manifest_path_lido": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_5fecf094.json",
-  "sha256_do_manifesto": "5838b2b728c29e650758b028a277e3f68420e3fd9c5153462ece541178fa6a7f",
+  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R2",
+  "commit_alvo": "c8561efe185e1423b7520e9c2f5bbdd321251b8f",
+  "manifest_path_lido": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_c8561efe.json",
+  "sha256_do_manifesto": "03001d2c6170281edbbef2bb7729cf5cd222ed1c93fa75d272ee5fd58cd97c1c",
   "metodo": "Para os 38 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 36 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -87,7 +87,7 @@
   },
   "total_fontes": 74,
   "fontes_sha256": {
-    "git_show_no_commit:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md": "1a7022778425bcd12df6f282692bc5f01ef772cf4a951ec210398da0cc85b419",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md": "b1240fa30d26dcd5c9abcfa70aef5f319ca17282bcda23bca1bbf666d85b45ba",
     "git_show_no_commit:docs/analyses/bambu-estrutural/alves-2025-bambu-engenheirado-clb.md": "895f2192ef3e8a9abfbf3269bd7461f1a55d37fc05afbc1df445ddfdac4fd711",
     "git_show_no_commit:docs/analyses/bambu-estrutural/azadeh-2018-calor-propriedades-dendrocalamus.md": "425650adaf58f1646fcd74fdeb27fb3b1e2e410eca130bf81f1f53a41dbca0db",
     "git_show_no_commit:docs/analyses/bambu-estrutural/bambus-2002-conexoes-bambu.md": "1e906b14eca53dce76d1c7184adcbbad269cbd7bff7625e925e6ac090da9ebea",
@@ -124,7 +124,7 @@
     "git_show_no_commit:docs/analyses/bambu-estrutural/tarverdi-2024-paineis-bambu-achatado-colado.md": "bb875c6ade56ec503ca3af1eaa0dd8dca74c8b6fbb3a8b3b1fce3638a5d16999",
     "git_show_no_commit:docs/analyses/bambu-estrutural/yonezawa-sd-amarracao-nailon-shakuhachi.md": "fca378643354bf3f9edcd4fcb8efe51570853064eaa6381fc5530606e25919d3",
     "git_show_no_commit:docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json": "db537a73f4cd4d80e3165335d037630285de1c25758a7d1ab5239e98bb5c8193",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md": "1a7d4aa8cf719a23530f50d5c8c7133ce29848e3702457423ff9d5097c305cd9",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md": "f4c61f8a11054ba9f3ff0e79c248e2d289770d304b905da2bbccbccb925f7adb",
     "registro_custodia_privada:_privado/alves-2025-bambu-engenheirado-clb": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
     "registro_custodia_privada:_privado/azadeh-2018-calor-propriedades-dendrocalamus": "d6d1b50ef1a93089786ca6740d1a8827dd153919283336c36eb369aea1a00d39",
     "registro_custodia_privada:_privado/bambus-2002-conexoes-bambu": "e5ced461b192887272c8e6b9ac9dce5e5b04b784b3f61ea6e9c4899b2c7b8fe9",
@@ -162,5 +162,5 @@
     "registro_custodia_privada:_privado/tarverdi-2024-paineis-bambu-achatado-colado": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
     "registro_custodia_privada:_privado/yonezawa-sd-amarracao-nailon-shakuhachi": "34f35d1eb97b429e17196c1967445552dfd9bf9fe94e3e090f65c536a483676d"
   },
-  "bytes_do_manifesto": 44864
+  "bytes_do_manifesto": 45625
 }
