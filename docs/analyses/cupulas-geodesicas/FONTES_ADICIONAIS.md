@@ -14,7 +14,10 @@ data_revisao: 2026-12-04
 
 O parecer R3 pediu que as fontes adicionais usadas na argumentação fossem **identificáveis, recuperáveis e conferíveis**. Este arquivo é a resposta, fonte por fonte, com o que se sabe e o que falta.
 
-Dezesseis identificadores aparecem no corpo sem ficha selada neste eixo. Eles se dividem em três grupos, e a diferença importa: dois deles já são recuperáveis hoje, o terceiro não é.
+**Dezoito identificadores** aparecem no corpo sem ficha selada neste eixo — número medido em 2026-12-05 sobre o commit
+publicado na main, não estimado. Eles se dividem em quatro grupos, e a diferença importa: o Grupo 1 tem ficha em outra
+gaveta; o Grupo 2 tem referência completa na bibliografia; o Grupo 3 é documento do próprio autor; o Grupo 4 foi
+recuperado por busca local e externa.
 
 ## Grupo 1 — têm ficha em outra gaveta do acervo (4)
 
@@ -86,6 +89,13 @@ O que se apurou depois:
 - **O conteúdo que o texto cita está custodiado em outro documento da mesma autora:** a tese doutoral de Natalia Torres Londoño, UPC 2021, 641 páginas, obtida do TDX e do UPCommons. O capítulo 10.5, "Domo Bambú" (a partir da p. 489), descreve o mesmo experimento — modelo em madeira de 300 mm × 15 mm, depois barras de bambu com conexões impressas em 3D — e remete explicitamente ao artigo de 2019.
 
 **Consequência para o texto, na versão vigente:** o manuscrito **cita o artigo de 2019 e a tese de 2021**, e diz de cada um o que ele sustenta.
+
+Os dois identificadores, para quem procurar no texto:
+
+| identificador | o que é | onde recuperar |
+|---|---|---|
+| `torres-2019-deployable-bamboo-dome` | artigo nos anais do IASS 2019, 10 p. | **integral não custodiado** — registro verificável em UPC/FUTUR 32200456; resumo em `original/torres2019_iass.pdf` |
+| `torres-2021-domos-desplegables-tese` | tese doutoral, UPC 2021, 641 p. | `original/torres2021_tese_domos_desplegables_upc.pdf`, sha256 `b6d63743…` · **cap. 10.5, "Domo Bambú", a partir da p. 489** — é o que o texto cita |
 
 - **O artigo é citado pelo registro completo** — dez páginas, anais do IASS 2019, editores identificados —, e a citação traz a ressalva de que o texto integral não foi consultado.
 - **A tese é citada pelo que foi lido** — capítulo 10.5, p. 489-490 —, e é ela que sustenta o desenvolvimento experimental descrito.

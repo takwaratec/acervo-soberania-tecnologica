@@ -39,7 +39,7 @@ O que não foi encontrado está nomeado como não encontrado, sem preenchimento 
 | Acervo fotográfico do projeto | idem | `Fotos_IFB/` (97 arquivos) | **não aberto** — declarado |
 | Bibliografia consultada do projeto | idem | `Bibliografia Consultada/` (86 arquivos) | **não aberta** — declarada |
 
-**Sobre a localização dos repositórios.** O soberano indicou dois repositórios: *Mulheres que Tecem a
+**Sobre a localização dos repositórios.** A pesquisa partiu de dois repositórios indicados: *Mulheres que Tecem a
 Floresta* e um repositório histórico. O acervo está em `takwaratec/Mulheres-Tecem-Amazonia`. **O acervo
 de trajetória que faltava não estava em GitHub nenhum: estava na base local do pesquisador** —
 `~/Documents/IFB Relatorio Final/`. A primeira versão deste documento registrou isso como "não
@@ -160,7 +160,7 @@ Recuperar o original antes de qualquer afirmação sobre resistência química d
 
 ## 6. O que ficou faltando, e por quê
 
-| o soberano indicou | encontrado? | observação |
+| o que se procurou | encontrado? | observação |
 |---|---|---|
 | painel confeccionado para o Congresso Mundial de Bambu 2018 | **sim** | JPG no Drive e 4 partes em pasta local; lido — **mas não foi apresentado** |
 | anais da pesquisa | **sim, na base local** | relatório final do IFB, 29 p., e três `.docx` de seção (§8) |

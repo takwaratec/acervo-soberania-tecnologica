@@ -1,117 +1,212 @@
 {
-  "schema": "CUSTODIA_CUPULAS_SOL/1",
-  "gerado_utc": "2026-12-04T13:42:45+00:00",
-  "frente": "cupulas-geodesicas",
-  "remoto": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204",
-  "total_fontes": 13,
-  "total_bytes": 175001065,
-  "metodo": "cada PDF foi baixado do Drive, o sha256 foi recalculado do byte baixado e comparado ao declarado na ficha",
-  "verificados_em_20261204": 13,
-  "divergencias": 0,
-  "fontes": [
-    {
-      "ficha": "faghih-bahadori-2011-thermal-performance-domed-roofs",
-      "arquivo_no_drive": "A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf",
-      "bytes": 1577108,
-      "sha256": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf",
-      "citacao_abnt": "FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed roofs. Energy Procedia, v. 8, 2011."
-    },
-    {
-      "ficha": "fuller-1954-building-construction",
-      "arquivo_no_drive": "A01_US2682235A_Fuller_Building_construction.pdf",
-      "bytes": 1412987,
-      "sha256": "0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A01_US2682235A_Fuller_Building_construction.pdf",
-      "citacao_abnt": "FULLER, R. B. Building construction. Patente US 2.682.235, 1954."
-    },
-    {
-      "ficha": "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes",
-      "arquivo_no_drive": "A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf",
-      "bytes": 2544346,
-      "sha256": "00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf",
-      "citacao_abnt": "GONZÁLEZ-AVILÉS et al. Energy benefits of geodesic domes. 2024."
-    },
-    {
-      "ficha": "mncwango-allopi-2019-expanded-polystyrene-dwellings",
-      "arquivo_no_drive": "A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf",
-      "bytes": 3626507,
-      "sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf",
-      "citacao_abnt": "MNCWANGO, B.; ALLOPI, D. Laboratory investigation and appraisal of EPS dwellings. 2019."
-    },
-    {
-      "ficha": "park-et-al-2022-wind-pressure-spherical-domes",
-      "arquivo_no_drive": "A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf",
-      "bytes": 9760777,
-      "sha256": "cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf",
-      "citacao_abnt": "PARK, M. J. et al. Wind pressure characteristics of spherical domes with openings. Buildings, v. 12, 2022."
-    },
-    {
-      "ficha": "south-1979-building-structure-method",
-      "arquivo_no_drive": "A02_US4155967A_South_Building_structure.pdf",
-      "bytes": 887099,
-      "sha256": "b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A02_US4155967A_South_Building_structure.pdf",
-      "citacao_abnt": "SOUTH, D. B.; SOUTH, B. Building structure and method of making same. Patente US 4.155.967, 1979."
-    },
-    {
-      "ficha": "velasco-vega-2023-thin-shell-concrete-dome",
-      "arquivo_no_drive": "A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf",
-      "bytes": 41617191,
-      "sha256": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf",
-      "citacao_abnt": "VELASCO VEGA, D. S. Thermal performance of thin-shell concrete dome structures. 2023."
-    },
-    {
-      "ficha": "fema-2021-safe-rooms-tornadoes-hurricanes",
-      "arquivo_no_drive": "A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf",
-      "bytes": 22692552,
-      "sha256": "4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf",
-      "citacao_abnt": "FEMA. Safe rooms for tornadoes and hurricanes. Publicação P-361, 2021."
-    },
-    {
-      "ficha": "icc-500-2020-highlights-storm-shelters",
-      "arquivo_no_drive": "P01-01_ICC_500_2020_Highlights_FEMA.pdf",
-      "bytes": 1444871,
-      "sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/P01-01_ICC_500_2020_Highlights_FEMA.pdf",
-      "citacao_abnt": "ICC; NSSA. ICC 500-2020 highlights for storm shelters."
-    },
-    {
-      "ficha": "kumamoto-2016-casas-domo-eps",
-      "arquivo_no_drive": "EEFIT_IStructE_Kumamoto_Earthquake_Reconnaissance_2017.pdf",
-      "bytes": 15297893,
-      "sha256": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/EEFIT_IStructE_Kumamoto_Earthquake_Reconnaissance_2017.pdf",
-      "citacao_abnt": "EEFIT/IStructE. The 2016 Kumamoto earthquakes: report of the EEFIT mission. 2017."
-    },
-    {
-      "ficha": "may-2015-shell-sellers-zeiss-dywidag-jena",
-      "arquivo_no_drive": "MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf",
-      "bytes": 4101635,
-      "sha256": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf",
-      "citacao_abnt": "MAY, R. Shell sellers: the Zeiss-Dywidag system, 1923-1939. 5ICCH, 2015."
-    },
-    {
-      "ficha": "minke-building-with-bamboo",
-      "arquivo_no_drive": "MINKE_Building_with_Bamboo_Birkhauser.pdf",
-      "bytes": 69653538,
-      "sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/MINKE_Building_with_Bamboo_Birkhauser.pdf",
-      "citacao_abnt": "MINKE, G. Building with bamboo. 2. ed. Basel: Birkhäuser, 2012."
-    },
-    {
-      "ficha": "fuller-1969-manual-nave-espacial-terra",
-      "arquivo_no_drive": "FULLER_1969_Operating_Manual_Spaceship_Earth.pdf",
-      "bytes": 384561,
-      "sha256": "8cf351733d7aef0d52b8ac2905aa6d6e523dae6739d08f83a7778fe595944177",
-      "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/FULLER_1969_Operating_Manual_Spaceship_Earth.pdf",
-      "citacao_abnt": "FULLER, R. B. Operating manual for spaceship earth. 1969."
-    }
-  ]
+ "schema": "CUSTODIA_CUPULAS_SOL/1",
+ "gerado_utc": "2026-12-04T13:42:45+00:00",
+ "frente": "cupulas-geodesicas",
+ "remoto": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204",
+ "total_fontes": 21,
+ "total_bytes": 251404333,
+ "metodo": "cada PDF foi baixado do Drive, o sha256 foi recalculado do byte baixado e comparado ao declarado na ficha",
+ "verificados_em_20261204": 13,
+ "divergencias": 0,
+ "fontes": [
+  {
+   "ficha": "faghih-bahadori-2011-thermal-performance-domed-roofs",
+   "arquivo_no_drive": "A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf",
+   "bytes": 1577108,
+   "sha256": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A04-S1_Faghih_Bahadori_2011_WREC_Thermal_Performance_Domed_Roofs.pdf",
+   "citacao_abnt": "FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed roofs. Energy Procedia, v. 8, 2011."
+  },
+  {
+   "ficha": "fuller-1954-building-construction",
+   "arquivo_no_drive": "A01_US2682235A_Fuller_Building_construction.pdf",
+   "bytes": 1412987,
+   "sha256": "0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A01_US2682235A_Fuller_Building_construction.pdf",
+   "citacao_abnt": "FULLER, R. B. Building construction. Patente US 2.682.235, 1954."
+  },
+  {
+   "ficha": "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes",
+   "arquivo_no_drive": "A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf",
+   "bytes": 2544346,
+   "sha256": "00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A05_Gonzalez-Aviles_2024_Energy_Benefits_Geodesic_Domes.pdf",
+   "citacao_abnt": "GONZÁLEZ-AVILÉS et al. Energy benefits of geodesic domes. 2024."
+  },
+  {
+   "ficha": "mncwango-allopi-2019-expanded-polystyrene-dwellings",
+   "arquivo_no_drive": "A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf",
+   "bytes": 3626507,
+   "sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A07_Mncwango_2019_Laboratory_Investigation_Appraisal.pdf",
+   "citacao_abnt": "MNCWANGO, B.; ALLOPI, D. Laboratory investigation and appraisal of EPS dwellings. 2019."
+  },
+  {
+   "ficha": "park-et-al-2022-wind-pressure-spherical-domes",
+   "arquivo_no_drive": "A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf",
+   "bytes": 9760777,
+   "sha256": "cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A03-S1_Park_2022_Wind_Pressure_Spherical_Domes.pdf",
+   "citacao_abnt": "PARK, M. J. et al. Wind pressure characteristics of spherical domes with openings. Buildings, v. 12, 2022."
+  },
+  {
+   "ficha": "south-1979-building-structure-method",
+   "arquivo_no_drive": "A02_US4155967A_South_Building_structure.pdf",
+   "bytes": 887099,
+   "sha256": "b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A02_US4155967A_South_Building_structure.pdf",
+   "citacao_abnt": "SOUTH, D. B.; SOUTH, B. Building structure and method of making same. Patente US 4.155.967, 1979."
+  },
+  {
+   "ficha": "velasco-vega-2023-thin-shell-concrete-dome",
+   "arquivo_no_drive": "A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf",
+   "bytes": 41617191,
+   "sha256": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A06-S1_Velasco_Vega_2023_Thermal_Performance_Thin_Shell_Concrete_Domes.pdf",
+   "citacao_abnt": "VELASCO VEGA, D. S. Thermal performance of thin-shell concrete dome structures. 2023."
+  },
+  {
+   "ficha": "fema-2021-safe-rooms-tornadoes-hurricanes",
+   "arquivo_no_drive": "A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf",
+   "bytes": 22692552,
+   "sha256": "4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/A08_FEMA_P361_2021_Safe_Rooms_Tornadoes_Hurricanes.pdf",
+   "citacao_abnt": "FEMA. Safe rooms for tornadoes and hurricanes. Publicação P-361, 2021."
+  },
+  {
+   "ficha": "icc-500-2020-highlights-storm-shelters",
+   "arquivo_no_drive": "P01-01_ICC_500_2020_Highlights_FEMA.pdf",
+   "bytes": 1444871,
+   "sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/P01-01_ICC_500_2020_Highlights_FEMA.pdf",
+   "citacao_abnt": "ICC; NSSA. ICC 500-2020 highlights for storm shelters."
+  },
+  {
+   "ficha": "kumamoto-2016-casas-domo-eps",
+   "arquivo_no_drive": "EEFIT_IStructE_Kumamoto_Earthquake_Reconnaissance_2017.pdf",
+   "bytes": 15297893,
+   "sha256": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/EEFIT_IStructE_Kumamoto_Earthquake_Reconnaissance_2017.pdf",
+   "citacao_abnt": "EEFIT/IStructE. The 2016 Kumamoto earthquakes: report of the EEFIT mission. 2017."
+  },
+  {
+   "ficha": "may-2015-shell-sellers-zeiss-dywidag-jena",
+   "arquivo_no_drive": "MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf",
+   "bytes": 4101635,
+   "sha256": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/MAY_Shell_Sellers_Zeiss-Dywidag_1923-1939_5ICCH.pdf",
+   "citacao_abnt": "MAY, R. Shell sellers: the Zeiss-Dywidag system, 1923-1939. 5ICCH, 2015."
+  },
+  {
+   "ficha": "minke-building-with-bamboo",
+   "arquivo_no_drive": "MINKE_Building_with_Bamboo_Birkhauser.pdf",
+   "bytes": 69653538,
+   "sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/MINKE_Building_with_Bamboo_Birkhauser.pdf",
+   "citacao_abnt": "MINKE, G. Building with bamboo. 2. ed. Basel: Birkhäuser, 2012."
+  },
+  {
+   "ficha": "fuller-1969-manual-nave-espacial-terra",
+   "arquivo_no_drive": "FULLER_1969_Operating_Manual_Spaceship_Earth.pdf",
+   "bytes": 384561,
+   "sha256": "8cf351733d7aef0d52b8ac2905aa6d6e523dae6739d08f83a7778fe595944177",
+   "caminho_drive": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-auditoria-20261204/FULLER_1969_Operating_Manual_Spaceship_Earth.pdf",
+   "citacao_abnt": "FULLER, R. B. Operating manual for spaceship earth. 1969."
+  },
+  {
+   "ficha": "ostapiv-2018-cupulas-geodesicas-bambu",
+   "arquivo_no_drive": null,
+   "bytes": 821422,
+   "sha256": "b8dc580aac59b62b7f333277030aa20f21801ac350790012a09430324f6a8380",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/ostapiv2018_mix2506.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  },
+  {
+   "ficha": "ostapiv-2020-estruturas-geodesicas-tirantes",
+   "arquivo_no_drive": null,
+   "bytes": 2159326,
+   "sha256": "86b9f9711c80224303ba78bc4e157e4397d2b8420583094285d13b2657d6800a",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/ostapiv2020_mix3867.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  },
+  {
+   "ficha": "melo-2014-lild-estruturas-autoportantes",
+   "arquivo_no_drive": null,
+   "bytes": 255875,
+   "sha256": "cca2f3b515fbb3a40747e487f0446a31cbd51e6c63939ece295d49761ee234ac",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/melo2014_redalyc.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  },
+  {
+   "ficha": "marinho-2013-pu-mamona-particulas-bambu",
+   "arquivo_no_drive": null,
+   "bytes": 4194304,
+   "sha256": "805b96eb8990a5c6bcaeed1e72d8a695b9708c2421b9b86e8eea37f91f37dbd4",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/marinho2013_polimeros_pu_mamona_bambu.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  },
+  {
+   "ficha": "teles-2016-fuller-lild-pucrio",
+   "arquivo_no_drive": null,
+   "bytes": 1235852,
+   "sha256": "c7fedec26597255a5953af142478be4adb7b760b30fe86f25a51d5e5e7b1c296",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/teles2016_fuller_lild.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  },
+  {
+   "ficha": "torres-2019-deployable-bamboo-dome",
+   "arquivo_no_drive": null,
+   "bytes": 238431,
+   "sha256": "f1091c592236914ae3dad87d5e119e7320c49c01aede103e52ac0f73adf83c76",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/torres2019_iass.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  },
+  {
+   "ficha": "torres-2021-domos-desplegables-tese",
+   "arquivo_no_drive": null,
+   "bytes": 66430683,
+   "sha256": "b6d63743bb1af6d71771e78c9fb167cabc06e35c453fbb7797a22ec3e061c65a",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/torres2021_tese_domos_desplegables_upc.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  },
+  {
+   "ficha": "abanoz-2025-bamboo-dome-digital",
+   "arquivo_no_drive": null,
+   "bytes": 1067375,
+   "sha256": "2d50fd771d9b35bf714db2e877f73ca57677ed748bc536309b774dc7bada1727",
+   "caminho_drive": null,
+   "caminho_local": "/Users/fabiotakwara/Documents/GitHub/Acervo_Takwara_Custodia/estado-arte-geodesicas/original/iccaua2025_bamboo_dome_digital.pdf",
+   "citacao_abnt": "(ver FONTES_ADICIONAIS.md)",
+   "onde": "local",
+   "nota": "custodia local medida em 2026-12-05 (sha256 recalculado do disco); NAO replicado no Drive nesta rodada"
+  }
+ ],
+ "adendo_20261205": {
+  "o_que_entrou": "8 fontes citadas sem ficha, custodiadas localmente e medidas",
+  "onde": "Acervo_Takwara_Custodia/estado-arte-geodesicas/original/",
+  "nao_replicadas_no_drive": true,
+  "motivo": "rclone gdrive-pessoal-rw exige reconexao OAuth; sem isso nao se declara custodia em nuvem",
+  "nota_para_o_auditor": "As 8 novas fontes estao em disco local do pesquisador, nao no Drive. O auditor sem esse disco recebe identificador, ficha e sha256, mas nao o binario. Esta e a limitacao declarada."
+ }
 }
