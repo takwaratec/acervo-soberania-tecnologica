@@ -5,7 +5,7 @@ titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural,
 gaveta: bambu-estrutural
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
-autoridade: "FABIO (soberano), 2026-12-05: fechar o pacote para a auditoria GPT-Sol"
+autoridade: "Fabio Takwara, autor do acervo, que responde por este acervo. Em 2026-12-05 pediu o fechamento do pacote para a auditoria GPT-Sol"
 publico: "auditor externo sem acesso ao disco do autor"
 ---
 
