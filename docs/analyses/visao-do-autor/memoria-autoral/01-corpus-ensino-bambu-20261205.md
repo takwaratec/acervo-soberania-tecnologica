@@ -102,7 +102,37 @@ Ficam como referência documental da trajetória institucional, por ordem expres
 
 ---
 
-## 8. Lacunas que este corpus expõe
+## 8. Propriedade intelectual — o que é fato e o que é declaração
+
+Esta seção existe porque a palavra "patented" aparece no formulário de dezembro de 2023 e o corpus **não a sustenta na letra**. O autor prestou depoimento direto em 5 de dezembro de 2026, e o depoimento é aqui tratado como depoimento — não como documento.
+
+### 8.1 Fato documentado
+
+O Projeto de PI de **31/10/2023** propõe **marca de certificação** e **duas patentes**. Não traz número de depósito, nem protocolo, nem comprovante. O formulário Nature Awards, de dezembro do mesmo ano, afirma "our patented pressurized vapor infusion system".
+
+### 8.2 Depoimento do autor (5/12/2026)
+
+Nas palavras dele: *"houve, sim, um depósito inicial lá em 2012. Eu já vinha pesquisando, mas eu não dei sequência no INPI. Não sei se eu posso resgatar esse depósito inicial, mas, enfim, de fato, não existe depósito nenhum."*
+
+O que esse depoimento estabelece, e o que não estabelece:
+
+- **Estabelece** que o autor não considera haver pedido em andamento, e que não houve prosseguimento no INPI.
+- **Estabelece** a existência **alegada** de um depósito de 2012, anterior a toda a documentação do corpus.
+- **Não estabelece** que o depósito de 2012 tenha sido feito, nem em que modalidade, nem se caducou, nem se continua resgatável. Isso é matéria de consulta ao INPI, não de memória.
+- **Não estabelece** qual sistema técnico o depósito de 2012 cobria. A "pressurized vapor infusion system" que o formulário de 2023 declara "patented" é uma tecnologia **posterior**, e o depoimento não a alcança.
+
+### 8.3 O que dizer nos textos editoriais
+
+Nunca "patenteado", nunca "patente requerida". A formulação sustentada por este corpus é: **sistema em desenvolvimento, com pedido de patente proposto em 2023 e não levado a depósito**. Se o depósito de 2012 for localizado e estiver vivo, isso muda — mas só a consulta ao INPI muda isso, não este documento.
+
+### 8.4 Ação pendente, e é do autor
+
+Consultar o INPI pelo depósito de 2012: número, data, modalidade, situação atual. O resultado entra como documento, com hash. Até lá, a §8.2 fica como depoimento citado e datado, com esta ressalva escrita.
+
+---
+
+## 9. Lacunas que este corpus expõe
+
 
 - **Certificação CEFET-MG prevista para 2025** — não há registro de obtida ou não obtida no corpus.
 - **Material didático** (manuais, cartilhas) prometido na proposta — não localizado como artefato.
@@ -111,7 +141,7 @@ Ficam como referência documental da trajetória institucional, por ordem expres
 
 ---
 
-## 9. Auditoria adversarial — estado por ponto
+## 10. Auditoria adversarial — estado por ponto
 
 Rodada **R1** (`CODEX_LUNA_MEDIUM`, esforço `medium`) sobre o commit `75851909`: veredito **NAO_APTO**. O parecer declarou `PONTOS_ABERTOS=2` e, no corpo, nomeou **três** abertos — P3, P5 e P7. A contagem do próprio parecer estava inconsistente, e isso é registrado aqui em vez de arredondado.
 
