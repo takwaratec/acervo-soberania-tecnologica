@@ -69,14 +69,19 @@ def main() -> int:
     # Cada citação leva junto a CLÁUSULA que a antecede: é dela que saem os números afirmados.
     # Sem isso a prova só diz "a página existe" — e foi assim que p. 99 (REFERÊNCIAS) passou como
     # resultado de Joyce e Santos na rodada 13.
+    # CLÁUSULA = trecho entre a citação ANTERIOR e esta. Segmentação determinística, não heurística de
+    # frase: tentar achar "fim de frase" quebrava em "E. alba" (abreviação de gênero) e em "Em 2022"
+    # (palavra de duas letras), e os números de OUTRA obra vazavam para a página errada.
     pares: list[tuple[str, int, str]] = []
+    anterior_fim = 0
     for m in CIT_P.finditer(corpo):
         chave = f"{m.group('autor').strip()} {m.group('ano')}"
-        ini = max(0, m.start() - 260)
-        clausula = corpo[ini:m.start()]
-        corte = max(clausula.rfind(". "), clausula.rfind("\n\n"))
-        if corte > 0:
-            clausula = clausula[corte + 1:]
+        clausula = corpo[anterior_fim:m.start()]
+        # limita a 900 caracteres: se a citação anterior está longe, fica só o último parágrafo
+        if len(clausula) > 900:
+            quebra = clausula.rfind("\n\n")
+            clausula = clausula[quebra + 2:] if quebra > 0 else clausula[-900:]
+        anterior_fim = m.end()
         pares.append((chave, int(m.group("pg")), " ".join(clausula.split())))
     # dedupe por (obra, página) preservando a cláusula mais longa
     # TODAS as cláusulas da mesma página entram: guardar só a mais longa deixava números de fora
@@ -153,10 +158,25 @@ def main() -> int:
         # A cláusula carrega locators de outras citações — "(p. 125)", "(p. 215)". Eles não são número
         # afirmado: são endereço. Removidos antes de medir.
         clausula_limpa = re.sub(r"\((?:cf\.\s*)?(?:p\.|l\.)\s*\d+[^)]*\)", " ", clausula)
+        clausula_limpa = re.sub(r"\([^()]*?\d{4},\s*(?:p\.|l\.)\s*\d+[^)]*\)", " ", clausula_limpa)
+        clausula_limpa = re.sub(r"\((?:cf\.\s*)?(?:p\.|l\.)\s*\d+", " ", clausula_limpa)
         clausula_limpa = re.sub(r"^\s*\d+\s*\)\s*", "", clausula_limpa)
+        def eh_distintivo(n: str) -> bool:
+            pos = clausula_limpa.find(n)
+            janela = clausula_limpa[max(0, pos): pos + len(n) + 18]
+            jl = janela.lower()
+            if "%" in janela or "por cento" in jl:
+                return True
+            if re.fullmatch(r"\d+[.,]\d+", n) or re.fullmatch(r"\d{1,3}(\.\d{3})+", n):
+                return True
+            if re.search(r"\s(mg/ha|kg|g|t|ha|m2|m²|m3|m³|mil|milh|bilh|r\$|litros?|mm|cm|km)\b", jl):
+                return True
+            return n.isdigit() and len(n) >= 3 and not re.fullmatch(r"(19|20)\d\d", n)
+
+        # TODOS os números da cláusula entram no registro (o auditor quer ver 53 conferido); só os
+        # FORTES derrubam a prova quando não estão na página.
         numeros = [n for n in NUM.findall(clausula_limpa)
-                   if "%" in clausula_limpa[max(0, clausula_limpa.find(n) - 0):clausula_limpa.find(n) + len(n) + 14]
-                   or "por cento" in clausula_limpa[max(0, clausula_limpa.find(n)):clausula_limpa.find(n) + len(n) + 14].lower()
+                   if True
                    or re.fullmatch(r"\d+[.,]\d+", n)
                    or re.fullmatch(r"\d{1,3}(\.\d{3})+", n)
                    or (n.isdigit() and len(n) >= 3 and not re.fullmatch(r"(19|20)\d\d", n))]
@@ -176,8 +196,12 @@ def main() -> int:
             if re.fullmatch(r"\d+[.,]\d+", n) or re.fullmatch(r"\d{1,3}(\.\d{3})+", n):
                 return True
             pos = clausula_limpa.find(n)
-            janela = clausula_limpa[max(0, pos): pos + len(n) + 14]
-            return "%" in janela or "por cento" in janela.lower()
+            janela = clausula_limpa[max(0, pos): pos + len(n) + 18]
+            jl = janela.lower()
+            if "%" in janela or "por cento" in jl:
+                return True
+            # unidade dá sentido ao inteiro: dose, massa, área, volume, valor
+            return bool(re.search(r"\s(mg/ha|kg|g|t|ha|m2|m²|m3|m³|mil|milh|bilh|r\$|litros?|mm|cm|km)\b", jl))
 
         fortes = [n for n in faltando if eh_forte(n)]
         estado = "PROVADO_PAGINA_NUMERO_NAO_ACHADO" if fortes else "PROVADO"

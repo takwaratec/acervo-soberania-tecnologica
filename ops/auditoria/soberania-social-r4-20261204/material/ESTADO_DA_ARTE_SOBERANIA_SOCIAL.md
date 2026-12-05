@@ -64,7 +64,7 @@ arranjo em corpos.
 
 Rolnik responde pelo território, e não pela metáfora. O estudo foi conduzido em 1997–1998 com apoio
 da FAPESP e do Lincoln Institute of Land Policy, em cidades paulistas de mais de 20 mil habitantes
-(Rolnik 1999, p. 100).
+(Rolnik 1999, p. 101).
 
 O achado que interessa é uma negativa. Cruzando o ranking da regulação urbanística com o ranking da
 exclusão territorial, o trabalho não encontra conexão entre presença de planejamento e grau de
@@ -467,9 +467,10 @@ Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 113 âncoras — 99 por
 por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas nesta
 revisão.
 
-Dos números afirmados sob citação de página, 65 foram extraídos da cláusula que antecede a citação e
-62 foram encontrados no texto da própria página; os 3 restantes são inteiros que podem ser endereço
-de página, e ficam como aviso, não como prova. Página que abre em bibliografia reprova, e número forte que não
+Dos números afirmados sob citação de página, 139 foram extraídos do trecho que antecede a citação e 118
+foram encontrados no texto da própria página; os 21 restantes são anos, números de capítulo e faixas de
+página, que ficam como aviso e não como prova. Página que abre em bibliografia reprova, e número com
+porcentagem, decimal, milhar ou unidade que não está na página reprova. Página que abre em bibliografia reprova, e número forte que não
 está na página reprova.
 
 O que o instrumento não mede: fidelidade argumentativa. Um número na página certa prova que o número
