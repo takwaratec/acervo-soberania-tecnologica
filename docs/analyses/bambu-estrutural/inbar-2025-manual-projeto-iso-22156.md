@@ -53,6 +53,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 | **Instituição** | The Institution of Structural Engineers, International HQ, 47–58 Bastwick Street, Londres EC1V 3PS (p. 3). Produção apoiada por INBAR, INBAR BCTF e Base Bahay Foundation (p. 4–6) |
 | **Ano** | 2025 — "First published (version 1.0) November 2025" (p. 3). O nome do arquivo ("inbar-2021") **não** corresponde ao ano nem ao editor: a obra é do IStructE e comenta a norma ISO 22156:**2021**, publicada quatro anos antes |
 | **Tipo** | Manual técnico (guia normativo comentado), com exemplos de cálculo |
+| **Localização das passagens citadas** | O fator de modificação sísmica R = 1,5 e o 2 permitido pelos códigos do Equador e da Colômbia estão ambos no PDF p. 128 (folio 117) |
 | **Páginas** | 188 (PDF), com fólio impresso = página do PDF − 11; texto principal até fólio 175 (PDF p. 186), seguido de contracapa |
 | **Idioma** | Inglês |
 | **ISBN** | 978-1-906335-97-7 (impresso); 978-1-906335-82-3 (PDF) (p. 3) |
