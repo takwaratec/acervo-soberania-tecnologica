@@ -183,6 +183,24 @@
    "motivo": "par de selo do alvo 36b97da7, substituido pelo par regerado no alvo 88933032 (correcao A07-U04 do R4)",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_88933032",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_88933032.json",
+   "sha256": "c8d68cbd13fb5cf80df890b45c399a4a1dd4dd49e541cd079a3d1d87bf40e467",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 88933032, substituido pelo par regerado no alvo 9b0b7e0b (retirada dos artificios retoricos)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_88933032",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_88933032.json",
+   "sha256": "586d8a7843f1d65d5c738ce4f0b4b4559ebcd72b9e631ebc27b5b58d897146df",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 88933032, substituido pelo par regerado no alvo 9b0b7e0b (retirada dos artificios retoricos)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
   }
  ]
 }
