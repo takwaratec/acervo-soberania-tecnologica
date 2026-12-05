@@ -219,6 +219,24 @@
    "motivo": "par de selo do alvo 9b0b7e0b, substituido pelo par regerado no alvo 4e3117ec (trajetoria autoral)",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4e3117ec",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4e3117ec.json",
+   "sha256": "ac0786f30b1d24981f3216174ae875474bff781f3c9c6253c502464246b4d3ef",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 4e3117ec, substituido pelo par regerado no alvo 79270cd8 (projeto IFB / fonte MELO)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4e3117ec",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4e3117ec.json",
+   "sha256": "c5ea6117a0db4bdde971c38084b259d89d5adfa648b477b838f0bca9b8242390",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 4e3117ec, substituido pelo par regerado no alvo 79270cd8 (projeto IFB / fonte MELO)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
   }
  ]
 }

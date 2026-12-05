@@ -3,12 +3,12 @@
   "versao": "2.0.0",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-05T11:33:30+00:00",
+  "gerado_utc": "2026-12-05T12:03:06+00:00",
   "tipo": "CONTEUDO",
   "frente": "cupulas",
   "autoridade": "FABIO (soberano) — pedido verbal em 2026-12-04: preparar pacote para auditoria externa do GPT-Sol",
   "alvo_branch": "hermes/cupulas-auditoria-sol-20261204",
-  "alvo_commit": "4e3117ec9b618f1fc5872af8d5a4f000a9fc81c7",
+  "alvo_commit": "79270cd87276653224e22783a22bb9879800fd9e",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
   "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit, se houver: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes e do indice SELOS.md.",
   "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa e das treze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Nenhum numero foi conferido contra o artigo original por quem escreveu o texto alem do que as fichas transcrevem — e exatamente isso que se pede a voce.",
@@ -339,8 +339,8 @@
     "o merito das normas citadas (ISO, FEMA, ICC)"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO 4e3117ec9b618f1fc5872af8d5a4f000a9fc81c7: faca `git checkout 4e3117ec9b618f1fc5872af8d5a4f000a9fc81c7` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4e3117ec.json` e leia o mais recente. Procurar o manifesto em 4e3117ec encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO 79270cd87276653224e22783a22bb9879800fd9e: faca `git checkout 79270cd87276653224e22783a22bb9879800fd9e` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_79270cd8.json` e leia o mais recente. Procurar o manifesto em 79270cd8 encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
     "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
     "5. Leia docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md de ponta a ponta.",
@@ -391,10 +391,10 @@
   "registros_de_conferencia": [
     {
       "path": "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
-      "sha256": "cba4856f3413bcd2faff9fbb9955fa5653f1b2fd1da7057ec166b797f9c2035f",
-      "bytes": 5066,
+      "sha256": "aa55430e29c56128214d00b675c693cce5fa43815328f38e4bbbb61969ec77c9",
+      "bytes": 5408,
       "campo_de_veredito": "ficha_id",
-      "total": 13,
+      "total": 14,
       "por_veredito": {
         "FICHA_A01_Fuller_US2682235A": 1,
         "FICHA_A02_South_US4155967A": 1,
@@ -408,7 +408,8 @@
         "FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS": 1,
         "FICHA_MAY_2015_JENA_ZEISS_DYWIDAG": 1,
         "FICHA_MINKE_BUILDING_WITH_BAMBOO": 1,
-        "FICHA_FULLER_1969_Operating_Manual": 1
+        "FICHA_FULLER_1969_Operating_Manual": 1,
+        "FICHA_MELO_2019_Forno_Ecologico_IFB": 1
       },
       "nota": "contagem derivada do registro neste commit; nenhum numero deste bloco foi escrito a mao"
     }
@@ -432,8 +433,8 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4e3117ec.json",
-    "commit_do_conteudo": "4e3117ec9b618f1fc5872af8d5a4f000a9fc81c7",
+    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_79270cd8.json",
+    "commit_do_conteudo": "79270cd87276653224e22783a22bb9879800fd9e",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },

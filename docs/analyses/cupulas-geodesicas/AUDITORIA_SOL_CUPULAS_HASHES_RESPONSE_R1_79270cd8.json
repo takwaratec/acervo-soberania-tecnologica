@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
-  "commit_alvo": "4e3117ec9b618f1fc5872af8d5a4f000a9fc81c7",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4e3117ec.json",
-  "sha256_do_manifesto": "c5ea6117a0db4bdde971c38084b259d89d5adfa648b477b838f0bca9b8242390",
+  "commit_alvo": "79270cd87276653224e22783a22bb9879800fd9e",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_79270cd8.json",
+  "sha256_do_manifesto": "13549593a6272194c163d5b3b682ff9cc3fa691595c8e419f589b3d8b4ec894b",
   "metodo": "Para os 13 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -66,5 +66,5 @@
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e"
   },
-  "bytes_do_manifesto": 27923
+  "bytes_do_manifesto": 27973
 }
