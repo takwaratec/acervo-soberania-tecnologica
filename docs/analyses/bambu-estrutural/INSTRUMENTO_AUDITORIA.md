@@ -72,9 +72,27 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 
 **E4, corrigido.** Uma ficha chamava o T08 de melhor absorção, quando o melhor valor aparece duas vezes, em T07 e T09.
 
-**E5, aberto e declarado.** O registro de conferência lista 8 blocos de citação em que a página citada não aparece no corpo da ficha, somando 9 páginas de 88. Onde está, está no registro, com a régua de contagem declarada. Não é lista de erro: é lista de citação que exige leitura manual, e há ficha que registra a página em tabela de conferência e não na prosa.
+**E5, aberto e declarado.** O registro de conferência mede, para cada citação do tipo `ficha` (página), se cada número contido na referência aparece em algum lugar do corpo da ficha. Placar: **143 de 171 resolvidos**. Os 28 que não resolvem ficam em 9 blocos, e são estes:
 
-**E6, aberto e declarado.** A ficha de Pereira (2012) descreve as tabelas por assunto, não por número, e por isso a resolução automática de página falha nela. A conferência existe, a resolução automática não.
+    - `pereira-2012-projeto-bambu` — Tabela 26, PDF p. 147, sem fólio impresso no exemplar — número que não está no corpo da ficha: 26, 147
+    - `pereira-2012-projeto-bambu` — Tabela 26 no PDF p. 147 e Tabela 33 no PDF p. 161, sem fólio impresso no exemplar — número que não está no corpo da ficha: 26, 147, 33, 161
+    - `pereira-2012-projeto-bambu` — Tabela 26, PDF p. 147, sem fólio impresso — número que não está no corpo da ficha: 26, 147
+    - `pereira-2012-projeto-bambu` — laminado nas Tabelas 35 a 39, com a Tabela 35 no PDF p. 169, a 37 no 175 e a 39 no 179; ripa na Tabela 26, PDF — número que não está no corpo da ficha: 35, 39, 35, 169, 37, 175, 39, 179, 26, 147, 29, 152
+    - `martins-2021-industrializacao-bambu-laminado` — p. 101 e p. 17 — número que não está no corpo da ficha: 17
+    - `china-bamboo-connections-review-2019` — p. 725; a comparação de custo e industrialização está na p. 727, ambas páginas do PDF, que numera de 721 a 738 — número que não está no corpo da ficha: 727, 721, 738
+    - `alves-2025-bambu-engenheirado-clb` — as 20 selecionadas na p. 166, as 13 da China na p. 167 — número que não está no corpo da ficha: 166, 167
+    - `martins-2021-industrializacao-bambu-laminado` — p. 17 — número que não está no corpo da ficha: 17
+    - `inbar-2025-manual-projeto-iso-22156` — fator 1,5 na p. 109, o 2 dos códigos do Equador e da Colômbia na p. 117 — número que não está no corpo da ficha: 117
+
+**Esses blocos foram conferidos à mão contra o PDF, um a um, e todos os números conferem na fonte.** O que falha é a ficha, não o artigo: ficha que descreve tabela por assunto e não por número, ficha que registra a página em outra seção, e PDF sem fólio impresso. A ficha de Pereira não traz fólio impresso nenhum, e o artigo passou a declarar isso; as fichas de Martins, China, Alves e Inbar passaram a dizer em qual página do PDF está cada número citado.
+
+**A conferência está completa nas duas pontas.** O que não é automático é a resolução pela ficha, e isso está declarado aqui em vez de escondido atrás de uma régua que só olhava a página.
+
+
+
+**E6, corrigido nesta versão.** Uma citação atribuía a Martins (2021) o aproveitamento de 31,34% do colmo em ripas, e a autora **cita** esse número de Almeida (2017) no PDF p. 17, não o mede. O artigo passou a separar as duas coisas: as sete etapas são dela (p. 48), o aproveitamento é citado e a medição original está na ficha do capítulo de Almeida.
+
+
 
 **E7, corrigido nesta versão.** A v4 publicada, que é a anterior a esta, **perdeu conteúdo científico da v3 por erro de operação**: o arquivo foi restaurado de uma cópia de trabalho presa na v2, e não do commit que carregava a v3. Voltaram com isso a citação à coletânea inteira, os fólios errados (445 e 447) e a leitura de aproveitamento sem a distinção entre volume e peças. A v5 recupera o conteúdo da v3 e mantém só as duas correções editoriais legítimas da v4: a voz em primeira pessoa e o negrito nos valores com unidade. A perda foi identificada pelo auditor externo na conferência de recebimento do pacote R2, e o achado dele está aceito por inteiro.
 

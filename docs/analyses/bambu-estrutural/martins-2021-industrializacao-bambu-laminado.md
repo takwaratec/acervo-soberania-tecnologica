@@ -50,7 +50,8 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 | **Título** | A industrialização do bambu e a sustentabilidade: análise da potencialidade técnica do laminado colado na produção de componentes da construção civil no Brasil |
 | **DOI** | Não declarado na fonte |
 | **Identificador** | 10482/42575 (Repositório UnB) |
-| **Páginas** | 120 |
+| **Páginas** | 120 (PDF), com folio impresso igual a pagina do PDF |
+| **Localização das passagens citadas** | As três famílias de adesivo do BaLC no PDF p. 55; o adesivo importado no PDF p. 101 e repetido no p. 17; o rendimento de 31,34% no PDF p. 17, citando Almeida (2017) |
 | **Hash SHA-256** | 7f90970f… (completo no front matter) |
 
 ## 2. Estrutura e organização

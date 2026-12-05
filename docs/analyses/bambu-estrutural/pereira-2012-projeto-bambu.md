@@ -7,6 +7,8 @@ identificador: Unesp/Bauru, Livre-Docência na disciplina Design e Construção 
 estado_documental: em-revisao-documental
 estado_anterior: "homologado-documentalmente (sem ato de homologacao registrado; rebaixada em 2026-11-25)"
 fonte_primaria: "PDF integral conferido"
+paginas: "210 paginas de PDF, sem folio impresso; a convencao de citacao e PDF p. N"
+tabelas_citadas: "Tabela 24 no PDF p. 146; 26 no 147; 29 no 152; 31 no 157; 33 no 161; 35 no 169; 36 no 172; 37 no 175; 38 no 177; 39 no 179, todas conferidas na pagina"
 data_revisao: 2026-08-19
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "_privado/fontes-academicas/2012-pereira-projeto-bambu/original.pdf"

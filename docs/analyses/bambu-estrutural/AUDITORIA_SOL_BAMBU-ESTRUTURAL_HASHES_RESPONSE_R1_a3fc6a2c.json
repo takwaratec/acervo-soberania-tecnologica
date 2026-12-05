@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
-  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R3",
-  "commit_alvo": "0ce4c2f179fa7e439ec22780cee545fa1acfc5f6",
-  "manifest_path_lido": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_0ce4c2f1.json",
-  "sha256_do_manifesto": "660eb5d2af0a03c5308bb73aa4977df3b7c2654143729bffe85a38ab4978c6af",
+  "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R4",
+  "commit_alvo": "a3fc6a2c160bd52dc1325fb667ef52e001edc6d2",
+  "manifest_path_lido": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R1_a3fc6a2c.json",
+  "sha256_do_manifesto": "c8e30efaf02f6f9be30d3a40983ee0cf4574f03ed15616c6f97dc3471b0f0c48",
   "metodo": "Para os 40 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 36 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -89,13 +89,13 @@
   },
   "total_fontes": 76,
   "fontes_sha256": {
-    "git_show_no_commit:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md": "2c67a5428cf85bbcfbededd836f2270763e7e70378fc4482e766a5b61d477bbd",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/alves-2025-bambu-engenheirado-clb.md": "895f2192ef3e8a9abfbf3269bd7461f1a55d37fc05afbc1df445ddfdac4fd711",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md": "5239c2b06452841f0d890c8b8dd60d62ab850d887833cf5240a9a9e469e518e9",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/alves-2025-bambu-engenheirado-clb.md": "9e96fcf9698d0471f623121855369d5883b0642a79e0460c4d7442e3f951f06b",
     "git_show_no_commit:docs/analyses/bambu-estrutural/azadeh-2018-calor-propriedades-dendrocalamus.md": "425650adaf58f1646fcd74fdeb27fb3b1e2e410eca130bf81f1f53a41dbca0db",
     "git_show_no_commit:docs/analyses/bambu-estrutural/bambus-2002-conexoes-bambu.md": "1e906b14eca53dce76d1c7184adcbbad269cbd7bff7625e925e6ac090da9ebea",
     "git_show_no_commit:docs/analyses/bambu-estrutural/botero-2006-manual-industrializacao-bambu.md": "4b5ee8c8c8a6c53da857561421d3af0c0d694bafcb0c881df2858d07b2b655d5",
     "git_show_no_commit:docs/analyses/bambu-estrutural/bussinger-2024-bambu-sistemas-estruturais.md": "7da3e666153f027e0b1c40fed748709b07aed146f061b15b61a4e2fa7345ffe0",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/china-bamboo-connections-review-2019.md": "6241f0e58e296dd44c9f8c309944b78e97e068aafed7ef86d19c9bd06bde8868",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/china-bamboo-connections-review-2019.md": "13b624eeb8ffd8783e2fd43a49f19da55b41d8c0fbc6be7f99b9d5600f70936f",
     "git_show_no_commit:docs/analyses/bambu-estrutural/contecc-2025-especies-nativas-amazonia-construcao.md": "8ca7fa937616640b4966b99fd63aebdaada492d0a89dffbcb822269cba9d7aeb",
     "git_show_no_commit:docs/analyses/bambu-estrutural/contecc-2025-patologias-quiosque-coco-rio-branco.md": "de5e480d1177fcef10e57b54b42edc72fa258d9a47cf439c88ab90fa0f126b9b",
     "git_show_no_commit:docs/analyses/bambu-estrutural/cordero-1990-casa-paineis-bambu-argamassa.md": "cdee1a7f96495b2871741c46ac2044bce14a764a81b4fd6d3691a0c7bac2d7d0",
@@ -105,16 +105,16 @@
     "git_show_no_commit:docs/analyses/bambu-estrutural/godoy-junior-2024-pretratamento-alcalino-densificacao.md": "d5772dc7fbdc9f3e15111380af376640fe2985807c2373cb5935717230a5a94f",
     "git_show_no_commit:docs/analyses/bambu-estrutural/goss-2026-amarracao-flauta-bambu.md": "6d84c98d9e36a03244c57d7c709be9814b71de6a967c545dfc68af6f718915a4",
     "git_show_no_commit:docs/analyses/bambu-estrutural/hidalgo-lopez-1981-construccion-bambu.md": "95301d19e88fee51c299101155404079e0115ec38218522e7222ce39123ab9fa",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/inbar-2025-manual-projeto-iso-22156.md": "2658492a790e26510ec53b69e74b550ab262e02bec608e47191ee19f86936cdf",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/inbar-2025-manual-projeto-iso-22156.md": "f8366f846ae0fdd885b2fe50d3fcced00bd6003d8d2cb609d992220cef8570e3",
     "git_show_no_commit:docs/analyses/bambu-estrutural/iso-22156-2022-capacidade-ligacoes.md": "f9959d29a6fad75e530f299dd6934257d4571bd6afb38232a175d7fae01d77a0",
     "git_show_no_commit:docs/analyses/bambu-estrutural/kaminski-2016-durabilidade-preservacao-bambu.md": "d2476cc8a50810d4c7a64d4cde69a5f3d52378ce2d1b119e1d837ce0ab302127",
     "git_show_no_commit:docs/analyses/bambu-estrutural/krause-2009-elementos-bambu-trelicas-espaciais.md": "8ccba2738e396c9bc39c569b10a3cbbfc33ac79c4665e120a77377a3526fce48",
     "git_show_no_commit:docs/analyses/bambu-estrutural/kravtsova-2011-torcao-flexao-moso.md": "6cf9ee95e27b9498e1f6f450ae1c1d18bc3d999d0f5cee58d025ba293c248aea",
     "git_show_no_commit:docs/analyses/bambu-estrutural/lao-2021-conexoes-estruturas-bambu.md": "055fe20a14de5c7fe50d5871007ca1cacde56634156e35cf2cd0d3df6567a103",
     "git_show_no_commit:docs/analyses/bambu-estrutural/marcal-2018-normas-internacionais-bambu.md": "f02d440eeb8aa6044282dcb29819ff225c8a9cfe0cf2b413fa337c6a105f381e",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/martins-2021-industrializacao-bambu-laminado.md": "5ed95e58504565bfe8e9fda6cb9f95444a6efda00a306a55c7f313b75cc4a1d1",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/martins-2021-industrializacao-bambu-laminado.md": "aa77a919eee8c114030767cc3e7ee286e086c1b319e0545d717f7428aaaed7e4",
     "git_show_no_commit:docs/analyses/bambu-estrutural/nec-2016-estruturas-guadua-equador.md": "e48106161e69eed893d1135474ab2ae6ed015fa4f6a90ee581e154aa068a4b6e",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/pereira-2012-projeto-bambu.md": "80dc57f21ded0801e1d3ab52b4335a3c9cb236d6be60a21764510ca48fcf8cfb",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/pereira-2012-projeto-bambu.md": "ac5bd5b0ea0d1b25e1384fef5c6e5b80af7bc681de944685f347721b4fa8c5a7",
     "git_show_no_commit:docs/analyses/bambu-estrutural/reghin-2018-bambu-laminado-colado.md": "5b204c03f6afe6814a4494b104d0522b6cde020f6c5a4409708c383f31e0d740",
     "git_show_no_commit:docs/analyses/bambu-estrutural/rosa-2005-propriedades-dinamicas-bambus.md": "bc02ac86080a8358bbb3c9ac8495bbcb7fe4483fb7bfb245540dfba82b73e7c7",
     "git_show_no_commit:docs/analyses/bambu-estrutural/rusinque-2009-tenacidade-modo-i-ii.md": "d06810b50d32c32fe3478272b13e7fef5d1f87be7778c98ade7ab73489085ef4",
@@ -125,8 +125,8 @@
     "git_show_no_commit:docs/analyses/bambu-estrutural/siqueira-2025-vigas-blc-bioconcreto.md": "2804ca6e4458069d4b7b37115715e7f9ebc2de6ed359a43a66525b14d81c885c",
     "git_show_no_commit:docs/analyses/bambu-estrutural/tarverdi-2024-paineis-bambu-achatado-colado.md": "bb875c6ade56ec503ca3af1eaa0dd8dca74c8b6fbb3a8b3b1fce3638a5d16999",
     "git_show_no_commit:docs/analyses/bambu-estrutural/yonezawa-sd-amarracao-nailon-shakuhachi.md": "fca378643354bf3f9edcd4fcb8efe51570853064eaa6381fc5530606e25919d3",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json": "7fea5f7e3bf069db24db2b89151084d883ea40dc71d4da6e0ef2bf43752ace09",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md": "a51682830f53bc1a50efef1f8ab2b723e7635e61e41a39ae7b69c9b4549606f1",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json": "617eee9fb998988e222f324353be35e6ed5f8b4a1c8baedd2c06c5fc5510fe9e",
+    "git_show_no_commit:docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md": "e6814731d55d3bd9aba3881e2cff6946265e0d79287f30ed7d9ea3eb425d3e6c",
     "registro_custodia_privada:_privado/alves-2025-bambu-engenheirado-clb": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
     "registro_custodia_privada:_privado/azadeh-2018-calor-propriedades-dendrocalamus": "d6d1b50ef1a93089786ca6740d1a8827dd153919283336c36eb369aea1a00d39",
     "registro_custodia_privada:_privado/bambus-2002-conexoes-bambu": "e5ced461b192887272c8e6b9ac9dce5e5b04b784b3f61ea6e9c4899b2c7b8fe9",
@@ -164,7 +164,7 @@
     "registro_custodia_privada:_privado/tarverdi-2024-paineis-bambu-achatado-colado": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
     "registro_custodia_privada:_privado/yonezawa-sd-amarracao-nailon-shakuhachi": "34f35d1eb97b429e17196c1967445552dfd9bf9fe94e3e090f65c536a483676d",
     "git_show_no_commit:docs/analyses/bambu-estrutural/INDICE_CUSTODIA.json": "8cfe9266bd10742d9485d72c8e625dc4b212b1777e17e31f5e199a731836c08a",
-    "git_show_no_commit:docs/analyses/bambu-estrutural/LEITURA_estado_da_arte_bambu_estrutural.html": "ac515045b65c654ba101b74e120a261b149cc3ae57784f379db046cfac4b8749"
+    "git_show_no_commit:docs/analyses/bambu-estrutural/LEITURA_estado_da_arte_bambu_estrutural.html": "b1b0de94d46fffa5e3f4dea847d8078b6a62c558da01e26f2410fe6cc3b6b3ec"
   },
-  "bytes_do_manifesto": 47086
+  "bytes_do_manifesto": 47444
 }
