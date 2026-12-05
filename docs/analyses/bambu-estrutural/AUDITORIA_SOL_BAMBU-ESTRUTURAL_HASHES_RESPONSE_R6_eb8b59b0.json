@@ -1,9 +1,9 @@
 {
  "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
- "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R5",
- "commit_alvo": "8451d2ec3b9402d7e57f8fce8e30252a419d269d",
- "manifest_path_lido": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_6c0cd5af.json",
- "sha256_do_manifesto": "3c576d01ebfcf1362b324f09a3684d3251156ac9d711182dc2e2dc5c48980feb",
+ "manifest_id": "BAMBU-ESTRUTURAL-AUDITORIA-EXTERNA-20261205-R6",
+ "commit_alvo": "eb8b59b0463b40b3cd16fd4c577334120da9d0e0",
+ "manifest_path_lido": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R6_eb8b59b0.json",
+ "sha256_do_manifesto": "fea5ef83a6454d6cbe156212ce4e31b6eb5ba07293e385a41781cc52e07d34ce",
  "metodo": "Ver metodos_de_hash no manifesto: para os objetos do repositorio, git show; para os PDFs, o byte baixado do Drive.",
  "total_fontes": 123,
  "chave": "<metodo>::<path>",
@@ -45,13 +45,13 @@
   "registro_custodia_privada_byte_baixado_do_drive::siqueira-2025-vigas-blc-bioconcreto.pdf": "ee91fb1ea0d8678dfbdecc3080c7eea963978549e7a9fbc778568621e437751b",
   "registro_custodia_privada_byte_baixado_do_drive::tarverdi-2024-paineis-bambu-achatado-colado.pdf": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
   "registro_custodia_privada_byte_baixado_do_drive::yonezawa-sd-amarracao-nailon-shakuhachi.html": "34f35d1eb97b429e17196c1967445552dfd9bf9fe94e3e090f65c536a483676d",
-  "git_show_no_commit::docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md": "0dc5ad85a6e2304799647cac668af873e2c02d9605537d49686a45f5e38df956",
-  "git_show_no_commit::docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md": "6b5c672cdda5f134d4eb42c9d70e52545d40342c3b65c048c649b2b3ccd5867c",
-  "git_show_no_commit::docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json": "77f7fedb139cf2daf3ba7e6d3a3e5c89bc87cae0502644406988906cce5b4de6",
+  "git_show_no_commit::docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md": "031ae73baed50a78ce2626ebc358a4bf92d32a7ffdf24242cc2f41a41425a3c8",
+  "git_show_no_commit::docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md": "0ee6e7393a985781cd0ac5ed8d90c5cae3c05cf04dd98fd01a22e54d4882acab",
+  "git_show_no_commit::docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json": "dc06a608e3f5ae75e5c2646d3d9f8c185b29360c46f9cb118c0226c6db7b976d",
   "git_show_no_commit::docs/analyses/bambu-estrutural/INDICE_CUSTODIA.json": "5f3915132a21f0b1d4c1a760723ed9782d9dc5065ab91b637ad99d242badda65",
-  "git_show_no_commit::docs/analyses/bambu-estrutural/LEITURA_estado_da_arte_bambu_estrutural.html": "d8b02560d842ff7813a52a04813ad4964244e2edcfc09f6b7049d1e33d6be77a",
+  "git_show_no_commit::docs/analyses/bambu-estrutural/LEITURA_estado_da_arte_bambu_estrutural.html": "59424872107b719668217a379b1664a30d052212e79e27b8941737768db9c546",
   "git_show_no_commit::docs/analyses/bambu-estrutural/peac-60224-2018-acao-extensao.md": "ef90a426843bb7a2a4206150ccd5969c6cb60a706e2f79b6ec1df1e49f2b58d7",
-  "git_show_no_commit::docs/analyses/bambu-estrutural/PEDIDO_AUDITORIA_R5.md": "ca31dabda92ab0d562c011f467e2f82ea8105de534070f38f970a1f5086e6f4a",
+  "git_show_no_commit::docs/analyses/bambu-estrutural/PEDIDO_AUDITORIA_R6.md": "19e583765c6ca39ec5c9b0e6fd30cbe0a7472a43cfed1062033e53b800208ca4",
   "git_show_no_commit::docs/analyses/bambu-estrutural/adier-2023-propriedades-tratamento-bambu.md": "2e0ff050eb04aeca0eeca6111034d583276c00e3df422f83821d65555103ed4a",
   "git_show_no_commit::docs/analyses/bambu-estrutural/almeida-2017-balc-insumo-industrial-brasil.md": "639e84f4d7875c8a2cf621e55adbc465736d1fa99349ccef3929adb4154d3e27",
   "git_show_no_commit::docs/analyses/bambu-estrutural/alves-2025-bambu-engenheirado-clb.md": "9e96fcf9698d0471f623121855369d5883b0642a79e0460c4d7442e3f951f06b",
@@ -132,5 +132,5 @@
   "git_show_no_commit::docs/analyses/bambu-estrutural/tarverdi-2024-paineis-bambu-achatado-colado.md": "bb875c6ade56ec503ca3af1eaa0dd8dca74c8b6fbb3a8b3b1fce3638a5d16999",
   "git_show_no_commit::docs/analyses/bambu-estrutural/van-doninck-2020-ciclos-floracao-landsat.md": "e0663eb63fc49d65fc6ec1561c546833319535d7e810d6b03598f69ea0866bb4"
  },
- "bytes_do_manifesto": 48762
+ "bytes_do_manifesto": 48814
 }
