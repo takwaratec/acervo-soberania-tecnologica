@@ -1,1 +1,8 @@
-/Users/fabiotakwara/miniconda3/bin/python3: can't open file '/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/construir_registro_de_cobertura.py': [Errno 2] No such file or directory
+fichas medidas: 116
+  SEM_CUSTODIA_DECLARADA   47
+  CITAVEL                  42
+  CUSTODIADO_SEM_ANCORA    27
+
+escrito /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/soberania-social/REGISTRO_DE_COBERTURA_DO_EIXO.json (53633 B)
+
+OK — nenhuma ficha com defeito de registro.

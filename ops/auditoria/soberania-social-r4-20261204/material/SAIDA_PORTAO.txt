@@ -1,1 +1,8 @@
-/Users/fabiotakwara/miniconda3/bin/python3: can't open file '/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/portao_custodia_e_citacao.py': [Errno 2] No such file or directory
+linhas de extrato medidas: 2 ficha(s) · 1709 citacoes de linha · 767 trechos literais conferidos contra o extrato
+  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 591 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+  LINHA-AVISO: soberania-social/rousseau-1755-discurso-desigualdade.md: 68 de 176 trechos literais nao localizados na linha citada (ex.: "Je conçois dans l'espèce humaine deux sortes d'inégalités : ...") — conferir a mao
+obras citadas: 41 · p.: 95 · l.: 13
+fichas do eixo medidas: 205 · sem regime declarado apesar de afirmar leitura: 0
+faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+
+PASS — toda obra citada é citável e toda página foi provada
