@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 7"
+titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 8"
 gaveta: bambu-estrutural
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
@@ -85,6 +85,8 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 **E10, corrigido nesta versão.** A reauditoria externa da v6 encontrou sete inconsistências que alteravam o sentido da evidência, e todas foram corrigidas: a perda de tração a 150 °C (7,3% em 3 h e 23% em 24 h, e não um quarto na menor exposição), a divergência interna da fonte de Reghin entre 74,67 e 63,11 MPa, a leitura do teor de umidade de 12% como classe de serviço e não como ponto em que a parede deixa de responder, o nó da amarração que existe e fica oculto, o coeficiente de variação de 51,53% que é do deslizamento e não da configuração inteira, o aproveitamento de 72% que é medido em comprimento, e o verbete de tratamento preservativo que afirmava não alterar a resistência.
 
 **E11, corrigido nesta versão.** A bibliografia foi refeita à mão, entrada por entrada: 45 entradas em ABNT, com o título impresso no lugar do título editorial da ficha (o caso de Siqueira), autoria recomposta (o caso de Scharfenberg), e três referências que existiam no corpo e não estavam na lista (Sasahara, Vengala e Rao, Zhu e Lv). A tabela de correspondência estava quebrada por um título de artigo inserido no meio dela, e foi refeita.
+
+**E12, corrigido nesta versão.** A v7 lia como relatório técnico o que é investigação com história e finalidade. A v8 não reescreve o corpo científico: acrescenta a origem empírica da investigação na abertura (2010 autoral, 2018 em diante institucional documentado), a finalidade de alfabetização científica na régua, e cinco inserções autorais localizadas, cada uma com o limite declarado: a unidade de tratamento do IFB Planaltina, a pergunta sobre PU vegetal anterior à literatura, a formulação das conexões, a construção comunitária dos mutirões e o destino da fração residual. As lacunas passam a ser perguntas com desenho de ensaio, a contribuição autoral passa a ser dita, a condição de pesquisador independente passa a ser afirmada, e um encerramento liga o texto à série de oito estados da arte.
 
 ## 6. O que esta versão tem de diferente da v3, e como isso foi verificado
 
