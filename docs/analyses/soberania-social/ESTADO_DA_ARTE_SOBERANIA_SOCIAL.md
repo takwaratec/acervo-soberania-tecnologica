@@ -467,7 +467,7 @@ Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 113 âncoras — 100 po
 por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas nesta
 revisão.
 
-Dos números afirmados sob citação de página, 139 foram extraídos do trecho que antecede a citação e 119
+Dos números afirmados sob citação de página, 140 foram extraídos do trecho que antecede a citação e 119
 foram encontrados no texto da própria página — incluindo os escritos por extenso, conferidos na forma em
 que a fonte os grafou («cem mil» contra «100 mil»). Os 21 restantes são anos, números de capítulo e faixas
 de página: ficam como aviso, não como prova. Página que abre em bibliografia reprova, e número com

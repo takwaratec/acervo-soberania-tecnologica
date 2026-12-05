@@ -189,11 +189,12 @@ def main() -> int:
         extensos = [e.group(0).strip() for e in EXTENSO.finditer(clausula_limpa)
                     if re.search(r"\b(mil|milh|bilh)\b", e.group(0), re.I)
                     and len(e.group(0).split()) >= 2]
-        numeros = [n for n in NUM.findall(clausula_limpa)
-                   if True
-                   or re.fullmatch(r"\d+[.,]\d+", n)
-                   or re.fullmatch(r"\d{1,3}(\.\d{3})+", n)
-                   or (n.isdigit() and len(n) >= 3 and not re.fullmatch(r"(19|20)\d\d", n))]
+        # TODOS os números entram na lista — inclusive os por extenso. Sem isso o registro não fecha:
+        # havia 140 entradas entre achados e não achados com 139 em numeros_na_clausula (parecer 18).
+        numeros = [n for n in NUM.findall(clausula_limpa)]
+        for e in extensos:
+            if e not in numeros:
+                numeros.append(e)
         achados, faltando = [], []
         # "cem mil" no texto corresponde a "100 mil" na página: compara também a forma em dígito,
         # senão a paráfrase correta reprova por diferença de grafia.
@@ -217,7 +218,7 @@ def main() -> int:
                 forma = em_digitos(e)
                 ok = forma and re.search(re.escape(forma), texto) is not None
             (achados if ok else faltando).append(e)
-        for n in numeros:
+        for n in [x for x in numeros if x not in extensos]:
             alvo_txt = texto.replace("–", "-").replace("—", "-")
             if (n in alvo_txt or n.replace(".", ",") in alvo_txt
                     or n.replace(",", ".") in alvo_txt or n.replace(".", " ") in alvo_txt):
@@ -240,6 +241,12 @@ def main() -> int:
             return bool(re.search(r"\s(mg/ha|kg|g|t|ha|m2|m²|m3|m³|mil|milh|bilh|r\$|litros?|mm|cm|km)\b", jl))
 
         fortes = [n for n in faltando if eh_forte(n)]
+        # GUARDA DE FECHAMENTO: todo número extraído tem de aparecer como achado ou como não achado.
+        # Sem isso o registro não fecha e o auditor tem de descobrir a conta por conta (parecer 18).
+        if len(achados) + len(faltando) != len(numeros):
+            raise SystemExit(
+                f"registro inconsistente em {chave} p.{pagina}: {len(numeros)} extraídos, "
+                f"{len(achados)} achados, {len(faltando)} não achados")
         estado = "PROVADO_PAGINA_NUMERO_NAO_ACHADO" if fortes else "PROVADO"
         if fortes:
             falhas += 1
