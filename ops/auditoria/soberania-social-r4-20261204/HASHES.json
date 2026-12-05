@@ -11,10 +11,10 @@
  "DIFF_mkdocs.patch": "f4e113c1acda750f99306a75eb3e80c5787714ca42164af0c51c42decefe3b23",
  "DIFF_rousseau-1762-contrato-social.patch": "4984675d40e057f7091e5c1580439790c981ab7798e47ff10a0bfd44943a620e",
  "ESCOPO_DA_PR.md": "be52127195cb8edb0a2462173e5fb8c1543d83376afcdb3b30dd14ffab7afab2",
- "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.html": "6d676a0c93e0ba6cd64822b4998fd7b6dd198e8ffee99dc67e5ac54a5fa65e3e",
- "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md": "94ecf3638754bfa6cfbe304e71cb73402eea923d31e3331d7a4aa02d0dbe7721",
+ "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.html": "1faeba8b921446ab6bcdbcc42765702dc400757910d89fc65ae3ec0878c8e30a",
+ "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md": "0a00e8e1bcd1a1da596c527b77cf764c4bc3f36940949526b72ea301f2395795",
  "FURTADO-1959.json": "4771687aaaee7ad063a21edadf5e187da0c4718ec63a10263563032bba40f94c",
- "PROVA_CITACOES.json": "481147091f6489492173933a65804b82b989faa59046537103f8f4c78a81e1f4",
+ "PROVA_CITACOES.json": "55d696efc029e0f328e88df4e05a7d4d9e518967cb4c5b670a85b19ff1b30e82",
  "PROVA_PENDENTES.json": "f3b693164e41a5091a26ed2c050065a21e029f96b95637c60c37090434a322bd",
  "PUBLICADO_furtado-1959-formacao-economica-do-brasil.md": "70e3c0d587b7ae2fdfbe08c56715786e706936ad597b0b266ce73b3274826f6d",
  "PUBLICADO_ipea-atlas-violencia-2024.md": "d60f35c41e5f21c86a8b3b8f205086e971e1e150ef60113dd4c30a7090297485",
@@ -39,7 +39,7 @@
  "gerar_html_estado_da_arte_soberania.py": "7631cf944e5fa5b99a848701e1ce5b7092ae9084ab21e3d5eab438009a87ef2a",
  "localizar_numero.py": "5b86da9b98487102eebb222783bfbb6d9df30eac0ce2206d5a26cb0cb2a482be",
  "portao_custodia_e_citacao.py": "1102c9cb8a000d302439ec6373c995b6ea7c6ef318f7db6da6389d7895b8ec7f",
- "provar_citacoes_pagina.py": "2a7fec68d879eca93dc905c99fcb0b43c297af79f3a57a8b907eba6dc8efca79",
+ "provar_citacoes_pagina.py": "ece94a36b069adb9bdad02b45eb09f7a041458b442bf653472ae3c67e3f53c25",
  "provar_paginas_pendentes.py": "49036b4f9227adf09cd652268a996540ed90b6d6729369143032a00351b06209",
  "rastrear_eixo_social.py": "a43905f926e299ae31d93a6e7513a1d52086dd8315e51ab8a7b6a18d07786dd6"
 }

@@ -463,13 +463,15 @@ arquivo; e o número citado está na página impressa ou na linha de extrato que
 quatro contagens do front matter são medidas por `construir_registro_de_cobertura.py` e pelo portão
 de custódia, não escritas à mão.
 
-Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 113 âncoras — 99 por página de original e 13
+Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 113 âncoras — 100 por página de original e 13
 por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas nesta
 revisão.
 
-Dos números afirmados sob citação de página, 139 foram extraídos do trecho que antecede a citação e 118
-foram encontrados no texto da própria página; os 21 restantes são anos, números de capítulo e faixas de
-página, que ficam como aviso e não como prova. Página que abre em bibliografia reprova, e número com
+Dos números afirmados sob citação de página, 139 foram extraídos do trecho que antecede a citação e 119
+foram encontrados no texto da própria página — incluindo os escritos por extenso, conferidos na forma em
+que a fonte os grafou («cem mil» contra «100 mil»). Os 21 restantes são anos, números de capítulo e faixas
+de página: ficam como aviso, não como prova. Página que abre em bibliografia reprova, e número com
+porcentagem, decimal, milhar ou unidade que não está na página reprova. Página que abre em bibliografia reprova, e número com
 porcentagem, decimal, milhar ou unidade que não está na página reprova. Página que abre em bibliografia reprova, e número forte que não
 está na página reprova.
 

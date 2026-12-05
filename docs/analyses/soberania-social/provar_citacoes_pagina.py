@@ -33,6 +33,16 @@ AQUI = Path(__file__).resolve().parent
 MAPA_PATH = AQUI / "ALIAS_OBRAS_ESTADO_DA_ARTE.json"
 SAIDA = AQUI / "PROVA_CITACOES.json"
 NUM = re.compile(r"\d[\d.,]*\d|\d")
+# Número POR EXTENSO: o extrator só via algarismo, e "cem mil", "dois milhões" e "vinte mil" escapavam —
+# a prova tem de conferir o que o texto afirma, não só o que está em dígito.
+EXTENSO = re.compile(
+    r"\b(?:um|uma|dois|duas|tr[êe]s|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|treze|catorze|quatorze|"
+    r"quinze|dezesseis|dezessete|dezoito|dezenove|vinte|trinta|quarenta|cinquenta|sessenta|setenta|oitenta|"
+    r"noventa|cem|cento|duzentos|trezentos|quatrocentos|quinhentos|seiscentos|setecentos|oitocentos|"
+    r"novecentos|mil|milh[ãa]o|milh[õo]es|bilh[ãa]o|bilh[õo]es)"
+    r"(?:\s+(?:e\s+)?(?:um|uma|dois|duas|tr[êe]s|quatro|cinco|seis|sete|oito|nove|dez|vinte|trinta|quarenta|"
+    r"cinquenta|sessenta|setenta|oitenta|noventa|cem|cento|mil|milh[ãa]o|milh[õo]es|bilh[ãa]o|bilh[õo]es))*\b",
+    re.I)
 CIT_P = re.compile(r"\((?P<autor>[A-ZÉÁÍÓÚÂÊÔÃÕÇ][\w\.\s e&]{2,28}?)\s+(?P<ano>\d{4}),\s*p\.\s*(?P<pg>\d+)")
 
 
@@ -175,12 +185,38 @@ def main() -> int:
 
         # TODOS os números da cláusula entram no registro (o auditor quer ver 53 conferido); só os
         # FORTES derrubam a prova quando não estão na página.
+        # por extenso entra como termo literal: confere-se a EXPRESSÃO na página, não uma conversão
+        extensos = [e.group(0).strip() for e in EXTENSO.finditer(clausula_limpa)
+                    if re.search(r"\b(mil|milh|bilh)\b", e.group(0), re.I)
+                    and len(e.group(0).split()) >= 2]
         numeros = [n for n in NUM.findall(clausula_limpa)
                    if True
                    or re.fullmatch(r"\d+[.,]\d+", n)
                    or re.fullmatch(r"\d{1,3}(\.\d{3})+", n)
                    or (n.isdigit() and len(n) >= 3 and not re.fullmatch(r"(19|20)\d\d", n))]
         achados, faltando = [], []
+        # "cem mil" no texto corresponde a "100 mil" na página: compara também a forma em dígito,
+        # senão a paráfrase correta reprova por diferença de grafia.
+        CARD = {"um":1,"uma":1,"dois":2,"duas":2,"três":3,"tres":3,"quatro":4,"cinco":5,"seis":6,"sete":7,
+                "oito":8,"nove":9,"dez":10,"onze":11,"doze":12,"treze":13,"catorze":14,"quatorze":14,
+                "quinze":15,"dezesseis":16,"dezessete":17,"dezoito":18,"dezenove":19,"vinte":20,"trinta":30,
+                "quarenta":40,"cinquenta":50,"sessenta":60,"setenta":70,"oitenta":80,"noventa":90,"cem":100,
+                "cento":100,"duzentos":200,"trezentos":300,"quatrocentos":400,"quinhentos":500,
+                "seiscentos":600,"setecentos":700,"oitocentos":800,"novecentos":900}
+        def em_digitos(expr: str) -> str:
+            # Troca só o CARDINAL por dígito e mantém a palavra de escala: "cem mil" -> "100 mil",
+            # "dois milhões" -> "2 milhões". É a forma como a fonte costuma escrever.
+            saida = []
+            for w in expr.lower().split():
+                saida.append(str(CARD[w]) if w in CARD else w)
+            return " ".join(saida)
+
+        for e in extensos:
+            ok = re.search(re.escape(e), texto, re.I) is not None
+            if not ok:
+                forma = em_digitos(e)
+                ok = forma and re.search(re.escape(forma), texto) is not None
+            (achados if ok else faltando).append(e)
         for n in numeros:
             alvo_txt = texto.replace("–", "-").replace("—", "-")
             if (n in alvo_txt or n.replace(".", ",") in alvo_txt
