@@ -9,7 +9,7 @@ autoridade: "Fabio Takwara, autor deste acervo, que responde por ele. Em 2026-12
 publico: "auditor externo sem acesso ao disco do autor"
 ---
 
-# Instrumento de auditoria externa: bambu estrutural, versão 6
+# Instrumento de auditoria externa: bambu estrutural, versão 9.2
 
 ## 1. O pedido
 
@@ -72,7 +72,7 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 
 **E4, corrigido.** Uma ficha chamava o T08 de melhor absorção, quando o melhor valor aparece duas vezes, em T07 e T09.
 
-**E5, fechado nesta rodada.** O registro de conferência mede, para cada citação do tipo ficha, se cada número contido na referência aparece em algum lugar do corpo da ficha. Placar: 172 de 172 resolvidos, e 0 blocos em aberto.
+**E5, fechado nesta rodada.** O registro de conferência mede, para cada citação do tipo ficha, se cada número contido na referência aparece em algum lugar do corpo da ficha. Placar: 172 de 172 resolvidos, e 0 blocos em aberto. Os dois últimos pendentes eram de página errada, não de ficha omissa: Sasahara citado na p. 21 quando o trecho está no PDF p. 25, e a revisão de conexões da China carregando uma faixa de fólios que a frase não precisava.
 
 **E6, aberto e declarado.** A ficha de Pereira (2012) descreve as tabelas por assunto, não por número, e por isso a resolução automática de página falha nela. A conferência existe, a resolução automática não.
 
@@ -90,19 +90,15 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 
 **E13, corrigido nesta versão.** O Plano Diretor da Obra Autoral, recebido em apreciação, respondeu a duas das três pendências da v8 e criou uma terceira. A pergunta sobre PU vegetal ganhou data e fonte: o texto de 23 de agosto de 2021, em que o autor declara pesquisar o produto na colagem do bambu havia oito anos, citado como antecedente e nao como fonte cientifica, e cujas afirmacoes de biodegradabilidade e atoxicidade o artigo nao repete. Os domos passam a ser nomeados como antecedente declarado e nao documentado, porque o acervo nao tem memorial, desenho datado nem registro de montagem. A terceira: o encerramento deixa de propor serie propria e passa a seguir o programa tematico do Plano Diretor, organizado por fluxo material.
 
-**E15, corrigido nesta versão.** A PR #229 do Laboratório Editorial declara a custódia do material autoral no Drive (`memoria-autoral-20261205`, 842 entradas, manifesto com hash). Com isso, três ausências que as versões anteriores deste texto declaravam passam a ter fonte: a cronologia documental da trajetória; a declaração institucional do IFB de 27 jan. 2020, processo 23098.014691.2018-20, que reconhece dez anos de trabalho e a conclusão da unidade; e o segundo projeto do IFB, de impermeabilização de colmo com resina vegetal, registrado no plano de ação PEAC 60224 de julho de 2018, interrompido pela pandemia. O que continua ausente, e o próprio texto declara: as fotografias originais não estão entre os 846 arquivos copiados, e os 23 PDFs originais dos Anais seguem por baixar.
-
 **E14, corrigido nesta versão.** O capitulo das aparas tratava o residuo como insumo neutro. A avaliacao de ciclo de vida de Araujo et al. (2025), sobre uma unidade artesanal de Rio Branco, mede 93% do impacto potencial normalizado em toxicidade carcinogenica humana, com 91% vindo de residuos contaminados, e o texto passa a dar esses numeros, separando modelo de unidade de taxa clinica e impacto de destino de impacto de produto. Entram as duas saidas: encapsular a apara em tijolo ou painel de PU vegetal, declarada como proposicao autoral sem ensaio de lixiviacao, e trocar a carga preservativa por uma que nao inviabilize a conversao termica.
 
-## 6. O que esta versão tem de diferente da v3, e como isso foi verificado
+**E15, corrigido nesta versão.** A PR #229 do Laboratório Editorial declara a custódia do material autoral no Drive (`memoria-autoral-20261205`, 842 entradas, manifesto com hash). Com isso, três ausências que as versões anteriores deste texto declaravam passam a ter fonte: a cronologia documental da trajetória; a declaração institucional do IFB de 27 jan. 2020, processo 23098.014691.2018-20, que reconhece dez anos de trabalho e a conclusão da unidade; e o segundo projeto do IFB, de impermeabilização de colmo com resina vegetal, registrado no plano de ação PEAC 60224 de julho de 2018, interrompido pela pandemia. O que continua ausente, e o próprio texto declara: as fotografias originais não estão entre os 846 arquivos copiados, e os 23 PDFs originais dos Anais seguem por baixar.
 
-Três correções incidem sobre o corpo da v3, e nenhuma delas toca número de medição, citação ou fólio:
+## 6. O que mudou da versão 7 para esta, e como isso se verifica
 
-1. a frase de voz, que nomeava por cargo a pessoa que encomendou a pesquisa e agora está em primeira pessoa;
-2. o negrito nos valores com unidade, que é a marcação da versão 1;
-3. as contagens de fonte, de herdadas para medidas.
+A v7 passou por três rodadas de correção (v8, v9, v9.1 e v9.2), e cada uma está registrada nos defeitos E10 a E16 da seção 5, com o que foi corrigido e por quê. Em resumo: sete afirmações científicas foram ajustadas ao que a fonte mede; a bibliografia foi refeita à mão; a autoria passou a ser declarada e a finalidade pedagógica também; o capítulo dos resíduos ganhou o número da avaliação de ciclo de vida; e o material autoral custodiado no Drive em 5 dez. 2026 passou a sustentar três afirmações antes sem fonte.
 
-**A verificação é executável e não depende de confiança.** O script que gerou o arquivo remove os marcadores de negrito do corpo e compara com a v3: só as seis frases declaradas podem diferir. Desfazendo as seis substituições, o corpo volta a ser byte a byte igual ao da v3, e foi assim que se mediu zero divergência.
+**A verificação é executável.** O registro de conferência é regerado por script a cada mudança, e o placar dele é o da seção 5, E5. Os comandos que reproduzem cada número estão no README do pacote.
 
 ## 7. Tabela de custódia
 
@@ -152,7 +148,25 @@ Três correções incidem sobre o corpo da v3, e nenhuma delas toca número de m
 
 Isso prova que o arquivo que você abre é o que a ficha descreve. **Não** prova que ele coincide com o publicado na editora.
 
+## 7A. As citações que NÃO pertencem ao corpus científico, e o regime de cada uma
+
+O selo cobre as fichas. Ele **não** cobre todo identificador que o texto cita, e a lista abaixo existe para que a diferença não seja descoberta pelo auditor como omissão. Cinco entradas da bibliografia não têm ficha de custódia científica, e cada uma declara o próprio regime na entrada:
+
+| entrada | o que é | regime | o que NÃO pode ser lido dela |
+|---|---|---|---|
+| TAKWARA (2021), *O poliuretano vegetal* | texto de divulgação do próprio autor, publicado no Medium em 23 ago. 2021 | antecedente documentado da pergunta; arquivo-mestre no repositório público do autor, `sha256` `497b2446` | não é fonte científica, e o texto **não repete** as afirmações de biodegradabilidade e atoxicidade que ele faz |
+| TAKWARA (2026), *Tijolos ecológicos de biomassa prensada com PU vegetal* | nota técnica autoral da Série T | proposição de pesquisa | não há ensaio de lixiviação nem de resistência associado |
+| IMPERVEG, ficha técnica UG 132 A | ficha de fabricante, sem data e sem versão declaradas | dado de produto | não é medição no colmo de bambu, e não foi conferida por terceiro |
+| VENGALA e RAO (2020) | artigo em anais de conferência | resumo lido; texto integral sob paywall | o que está no resumo, e nada além |
+| ZHU e LV (2012) | artigo de periódico | resumo lido | o que está no resumo, e nada além |
+
+Além dessas, o texto cita um documento de direção editorial — o **Plano Diretor da Obra Autoral Takwara**, recebido do autor em 5 dez. 2026 — e diz, no próprio corpo, que ele **não está registrado no acervo**, porque nenhuma frente aberta tem escrita sobre a gaveta de autoria. Ele não entra na lista de referências: é citado como direção editorial em apreciação, não como fonte.
+
+E a evidência empírica autoral — a unidade de tratamento do IFB, os mutirões, o PEAC 60224 — não é fonte científica: é **experiência documentada**, com registro no acervo e na custódia do Drive, e o texto a apresenta sempre com o limite ao lado. A ficha do PEAC 60224 e a da ficha técnica da Imperveg estão na gaveta e entram no índice de custódia; as duas **não** são PDF de terceiro e não estão na pasta de PDFs.
+
 ## 8. O que não foi medido, e por quê
+
+**Regua das contagens deste instrumento.** As palavras e as referencias nao sao contadas a mao: saem do front matter do artigo, que por sua vez e regenerado por script a partir do proprio texto. Palavras contam o corpo a partir do titulo, sem bloco de codigo e sem o front matter; referencias contam as entradas numeradas da secao de Referencias. Se a sua contagem crua divergir daqui, a diferenca e de regua, e a regua e esta.
 
 O registro de conferência mede se o número de página aparece na ficha. **Ele não mede** se a página contém a afirmação, e não mede se a fonte sustenta a conclusão. O placar está no registro, com a régua declarada, e não foi redigitado em lugar nenhum.
 
@@ -163,3 +177,5 @@ O que não está nesta pasta não é objeto desta rodada.
 ## Formato do retorno
 
 Veredito por bloco, achados numerados com localização (arquivo e linha, ou citação literal; achado sem localização não conta), **o que você tentou conferir e não conseguiu** com o motivo, e recomendação condicionada ao que passou.
+
+**O que veta e o que não veta.** Veta a publicação: afirmação numérica cuja fonte não a contém; atribuição a espécie, ensaio ou condição diferente da que a ficha declara; e conclusão do texto mais ampla que o corpus. **Não** veta: divergência de arredondamento, diferença de régua de contagem (a régua está declarada no item 8), forma de citação, e limite de material declarado (obra de terceiro fora do repositório, resumo em vez de integral, evidência empírica que não é ensaio). Esses entram como achado de manutenção, e recomendação que trate limite declarado como falha será lida como excesso de classificação.
