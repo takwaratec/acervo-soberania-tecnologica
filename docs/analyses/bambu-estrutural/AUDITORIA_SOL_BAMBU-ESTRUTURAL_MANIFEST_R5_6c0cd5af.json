@@ -1144,9 +1144,10 @@
  },
  "pacote": {
   "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R5_6c0cd5af.json",
-  "commit_do_conteudo": "6c0cd5afb54275109dbaa82c24db8304e6fe29f5",
+  "commit_do_conteudo": "8451d2ec3b9402d7e57f8fce8e30252a419d269d",
   "commit_do_pacote": null,
   "nota": "o commit do pacote fica nulo porque um commit nao pode nomear a si mesmo; localize o pacote pelo caminho no historico"
  },
- "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele."
+ "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele.",
+ "aviso_de_emenda": "O commit que carrega este par tambem carrega a emenda que corrigiu o commit_do_conteudo, porque o campo apontava o commit anterior. O campo foi corrigido para o commit que carrega o par, e o selo foi refeito nele. Os demais campos nao mudaram."
 }
