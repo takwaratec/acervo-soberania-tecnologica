@@ -398,6 +398,36 @@ autodeclaração e é verdadeira**, e é exatamente por isso que ela não deve r
 texto científico. O sistema construtivo tem de ser defendido pelo que mede ou pelo que não mediu — nunca
 pela biografia de quem o propôs.
 
+
+## 13. Propriedade intelectual — o que existe, e o que não existe
+
+**Informação do autor, 2026-12-05:** *"Não há patente depositada. Houve um início de processo de patente em
+2012, mas não foi adiante."* Não há número de depósito, não há protocolo no INPI, e o autor **não pretende
+retomar o assunto**.
+
+**Consequência imediata, já aplicada ao texto:** a prosa dizia, em dois lugares, que a linha da conexão
+semiflexível tem "memorial escrito e patente depositada". Corrigido para "memorial escrito", e a entrada
+ABNT do memorial passa a declarar **"sem depósito de patente"** em vez de "depósito de patente".
+
+**Onde está a confusão registrada, para que não se repita:**
+
+1. **Documento de projeto de PI, 31/10/2023** — assinado — *propõe* três atos: marca de certificação,
+   patente do forno e patente das conexões flexíveis. **Proposta, não depósito.**
+2. **Formulário do Nature Awards, 12/12/2023** — afirma, em inglês, *"our patented pressurized vapor
+   infusion system"*. **A expressão não corresponde ao que existe.** O documento é do autor e a
+   contradição fica preservada em `docs/analyses/visao-do-autor/memoria-autoral/` (PR #221), não apagada
+   aqui.
+3. **Início de processo em 2012** — sem desdobramento. Não há documento de depósito no acervo.
+
+**O que NÃO se afirma em nenhum documento desta gaveta:** que haja patente, depósito, protocolo, ou
+prioridade. Se algum texto futuro precisar dizer algo sobre proteção industrial, a formulação correta é
+**"projeto de patente formulado, sem depósito"**.
+
+**O que o autor pediu, e que este documento acata.** A pesquisa é empírica, financiada pelo próprio
+pesquisador, e **está documentada** — em vídeos curados pela frente de memória autoral, em fotografias, em
+memoriais e nos relatórios de projeto. **A força do material está na documentação do processo, não no
+título de propriedade.** Registrar patente que não existe enfraqueceria justamente o que é sólido.
+
 ## 7. Como esta leitura deve ser usada
 
 Este documento **não escreve a voz do autor** e não deve ser colado no estado da arte. Ele dá ao autor
