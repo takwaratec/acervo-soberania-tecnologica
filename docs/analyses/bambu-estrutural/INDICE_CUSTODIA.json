@@ -4,9 +4,9 @@
  "metodo": "para cada ficha citada pelo artigo, o hash e o caminho saem do front matter da ficha no commit; o arquivo e localizado no disco privado, e o sha256 e recalculado sobre os bytes do arquivo. Depois, o mesmo hash e conferido sobre o byte baixado do Drive",
  "o_que_isto_prova": "que o arquivo aberto na pasta compartilhada e o que a ficha descreve",
  "o_que_isto_nao_prova": "que esse arquivo coincide com o publicado na editora",
- "artefatos": 36,
- "fichas_citadas": 42,
- "soma_bytes": 324062273,
+ "artefatos": 37,
+ "fichas_citadas": 43,
+ "soma_bytes": 326699904,
  "artefato_compartilhado": {
   "arquivo": "drumond-wiedman-2017-bambus-no-brasil.pdf",
   "serve": [
@@ -412,6 +412,18 @@
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },
   {
+   "arquivo_no_remote": "sasahara-2025-aderencia-bambu-concreto.pdf",
+   "bytes": 2637631,
+   "sha256": "23cff388330d58da6669f0a8ae13f5a6eab3886e7c05c8125808c8cdf83b04da",
+   "sha256_recalculado_do_disco": true,
+   "fichas_que_apontam": [
+    "sasahara-2025-aderencia-bambu-concreto"
+   ],
+   "caminho_no_acervo": "_privado/fontes-academicas/2025-sasahara-aderencia-bambu-concreto/original.pdf",
+   "no_repositorio_publico": false,
+   "motivo": "obra de terceiro: custodia privada, nao redistribuida"
+  },
+  {
    "arquivo_no_remote": "scharfenberg-2024-flexao-tres-especies-brasil.pdf",
    "bytes": 3398702,
    "sha256": "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5",
@@ -431,7 +443,7 @@
    "fichas_que_apontam": [
     "siqueira-2025-vigas-blc-bioconcreto"
    ],
-   "caminho_no_acervo": "acervo-soberania-tecnologica/_privado/fontes-academicas/2025-siqueira-vigas-blc-bioconcreto/original.pdf",
+   "caminho_no_acervo": "_privado/fontes-academicas/2025-siqueira-vigas-blc-bioconcreto/original.pdf",
    "no_repositorio_publico": false,
    "motivo": "obra de terceiro: custodia privada, nao redistribuida"
   },

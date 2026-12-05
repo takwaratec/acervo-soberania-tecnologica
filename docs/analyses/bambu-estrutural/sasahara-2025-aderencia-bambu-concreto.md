@@ -1,6 +1,11 @@
 ---
 tipo_documental: ficha-academica
 titulo: "Estudo da aderência do bambu ao concreto: tratamento por bórax em água quente e fria e a tensão de aderência medida"
+autores:
+  - Sasahara, Antonio Toshiharu
+instituicao: "Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM), campus Manaus Centro"
+tipo: trabalho-de-conclusao
+orientacao: "Ms. Luz Marina Andrade Maruoka"
 estado_documental: em-revisao-documental
 gaveta: bambu-estrutural
 ano: 2025
