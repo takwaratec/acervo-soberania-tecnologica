@@ -85,8 +85,7 @@ Isso é registro contemporâneo de 2023 sobre a origem, não prova de atividade 
 | A formação visava agentes multiplicadores certificados | formulário (seção modelo de negócio) | certificação era meta para 2025, não obtida no corpus |
 | Havia material didático previsto: manuais e cartilhas | proposta São Thomé | previsto, não localizado como artefato pronto |
 | A origem da tecnologia era datada pelo autor em 2011 | proposta São Thomé | afirmação de 2023 sobre 2011 |
-| Em 2023 circulou a palavra "patented" para o sistema de infusão por vapor pressurizado | formulário Nature Awards, dez/2023 | uso da palavra pelo autor, **não** prova de patente concedida nem de pedido ativo |
-| O autor declara que não há pedido de patente em andamento e que não deu seguimento no INPI | depoimento de 5/12/2026 | depoimento citado; a situação do depósito de 2012 é matéria de consulta ao INPI, não deste corpus |
+| Em 2023 circulou a palavra "patented" para o sistema de infusão por vapor pressurizado | formulário Nature Awards, dez/2023 | uso da palavra pelo autor; **não** houve patente nem pedido em andamento — §§8.1–8.2 |
 
 ---
 
@@ -104,34 +103,21 @@ Ficam como referência documental da trajetória institucional, por ordem expres
 
 ---
 
-## 8. Propriedade intelectual — o que é fato e o que é declaração
+## 8. Propriedade intelectual — o que este corpus tem
 
-Esta seção existe porque a palavra "patented" aparece no formulário de dezembro de 2023 e o corpus **não a sustenta na letra**. O autor prestou depoimento direto em 5 de dezembro de 2026, e o depoimento é aqui tratado como depoimento — não como documento.
+Esta seção existe por um motivo só: a palavra "patented" aparece no formulário de dezembro de 2023, e os textos editoriais não podem repeti-la. Ela **não** existe para acompanhar processo administrativo.
 
-### 8.1 Fato documentado
+### 8.1 O que os documentos mostram
 
-O Projeto de PI de **31/10/2023** propõe **marca de certificação** e **duas patentes**. Não traz número de depósito, nem protocolo, nem comprovante. O formulário Nature Awards, de dezembro do mesmo ano, afirma "our patented pressurized vapor infusion system".
+O Projeto de PI de **31/10/2023** propõe **marca de certificação** e **duas patentes**. O formulário Nature Awards, de dezembro do mesmo ano, afirma "our patented pressurized vapor infusion system".
 
-### 8.2 Depoimento do autor (5/12/2026)
+**Fato, pelo autor: não houve patente concedida, nem pedido em andamento.** O autor abandonou a proteção e a pesquisa seguiu como pesquisa independente, bancada por ele próprio. Isso está encerrado e não precisa de documento: a ausência de patente é a condição declarada da obra, não uma lacuna a preencher.
 
-Nas palavras dele: *"houve, sim, um depósito inicial lá em 2012. Eu já vinha pesquisando, mas eu não dei sequência no INPI. Não sei se eu posso resgatar esse depósito inicial, mas, enfim, de fato, não existe depósito nenhum."*
+### 8.2 O que dizer nos textos editoriais
 
-O que esse depoimento estabelece, e o que não estabelece:
+Nunca "patenteado", nunca "patente requerida", nunca "em processo de patente". A formulação sustentada é: **tecnologia em desenvolvimento aberto, sem proteção industrial, sob pesquisa independente**.
 
-- **Estabelece** que o autor não considera haver pedido em andamento, e que não houve prosseguimento no INPI.
-- **Estabelece** a existência **alegada** de um depósito de 2012, anterior a toda a documentação do corpus.
-- **Não estabelece** que o depósito de 2012 tenha sido feito, nem em que modalidade, nem se caducou, nem se continua resgatável. Isso é matéria de consulta ao INPI, não de memória.
-- **Não estabelece** qual sistema técnico o depósito de 2012 cobria. Se ele cobria o mesmo sistema que o formulário de 2023 chama de "pressurized vapor infusion", ou um estágio anterior diferente, **este corpus não permite decidir**: o documento de 2012 não está no conjunto, e o formulário de 2023 não descreve o protocolo do depósito anterior. Não afirmo que a tecnologia de 2012 seja anterior nem que seja outra — afirmo que a relação não foi medida.
-
-### 8.3 O que dizer nos textos editoriais
-
-Nunca "patenteado", nunca "patente requerida". A formulação sustentada por este corpus é: **sistema em desenvolvimento, com proposta de proteção registrada em projeto de PI de outubro de 2023 e sem número de depósito neste corpus**.
-
-Cuidado com o erro simétrico: este corpus **não registra** número, protocolo ou comprovante de depósito em 2023 — o que é diferente de afirmar que nenhum depósito houve. Quem escrever sobre isso deve dizer *"não há registro documental de depósito no conjunto"*, não *"não houve depósito"*. A única afirmação sobre ausência que este corpus pode reproduzir é a do próprio autor, e ela vem citada e datada (§8.2).
-
-### 8.4 Ação pendente, e é do autor
-
-Consultar o INPI pelo depósito de 2012: número, data, modalidade, situação atual. O resultado entra como documento, com hash. Até lá, a §8.2 fica como depoimento citado e datado, com esta ressalva escrita.
+O "patented" de 2023 é erro de redação do próprio formulário, do autor para si mesmo, e não se propaga para texto nenhum.
 
 ---
 
@@ -168,9 +154,13 @@ Duas coisas que esta seção não faz, de propósito: não declara o documento a
 
 **Rodada R4 — o que ela abriu e o que mudou aqui.** A R4 auditou a §8 e devolveu `NAO_APTO` com quatro pontos, todos acatados:
 
-- **B1** — a tabela da §5 não tinha linha sobre propriedade intelectual, deixando a §8 sem espelho na seção que prescreve o que se pode escrever. Acrescentadas duas linhas, com o limite de cada uma.
-- **B2** — eu afirmava que a tecnologia de 2023 era "posterior" e que o depoimento de 2012 "não a alcança". O auditor mostrou que isso é **suposição minha**, não leitura: faltam os dois documentos para comparar. A conclusão foi **retirada** e substituída pela afirmação de que a relação não foi medida.
-- **B3** — eu prescrevia "não levado a depósito", o que afirma ausência no mundo. O corpus só permite dizer que **não há registro documental** de depósito. Corrigido, com a proibição explícita do erro simétrico.
+- **B1** — a tabela da §5 não tinha linha sobre propriedade intelectual, deixando a §8 sem espelho na seção que prescreve o que se pode escrever. Acrescentada a linha, com o limite.
+- **B2** — eu afirmava que a tecnologia de 2023 era "posterior" e que o depoimento de 2012 "não a alcança". O auditor mostrou que isso é **suposição minha**, não leitura: faltam os dois documentos para comparar. A conclusão foi **retirada**.
+- **B3** — eu prescrevia "não levado a depósito", o que afirma ausência no mundo sem documento que a sustente. Corrigido.
 - **B5** — esta seção não registrava a R3 nem delimitava o alcance do seu `APTO`. Corrigido acima.
+
+**Rodada seguinte — a §8 encurtou por decisão do autor, não por auditoria.** Em 5/12/2026 o autor declarou, em áudio: *"Não tem a menor relevância esse depósito [...] Eu abandonei essa patente. Não há depósito de patente, não é preciso citar isso, não tem apoio. É pesquisa independente social bancada por mim."*
+
+A §8 deixou de ser análise probatória daquele depósito e passou a dizer o que basta: **não há patente nem pedido em andamento, a proteção foi abandonada, a pesquisa é independente e bancada pelo autor**. Saíram a citação do depoimento de 2012, a lista de "estabelece / não estabelece" e a ação de consulta ao INPI. O autor determina o que entra no relato da própria trajetória; a tarefa do curador é não criar afirmação que ele não sustente — não exigir dele comprovação de algo que ele já encerrou.
 
 
