@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 9.2"
+titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 10"
 gaveta: bambu-estrutural
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
@@ -9,7 +9,7 @@ autoridade: "Fabio Takwara, autor deste acervo, que responde por ele. Em 2026-12
 publico: "auditor externo sem acesso ao disco do autor"
 ---
 
-# Instrumento de auditoria externa: bambu estrutural, versão 9.2
+# Instrumento de auditoria externa: bambu estrutural, versão 10
 
 ## 1. O pedido
 
@@ -40,7 +40,7 @@ São seis perguntas, e cada uma espera um veredito próprio.
 
 ## 3. O que a peça é e o que ela não é
 
-É um artigo didático para quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado. Deriva do estado da arte da gaveta, e cita 48 referências.
+É um artigo didático para quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado. Deriva do estado da arte da gaveta, e cita 50 referências.
 
 Não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica.
 
@@ -72,13 +72,13 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 
 **E4, corrigido.** Uma ficha chamava o T08 de melhor absorção, quando o melhor valor aparece duas vezes, em T07 e T09.
 
-**E5, fechado nesta rodada.** O registro de conferência mede, para cada citação do tipo ficha, se cada número contido na referência aparece em algum lugar do corpo da ficha. Placar: 172 de 172 resolvidos, e 0 blocos em aberto. Os dois últimos pendentes eram de página errada, não de ficha omissa: Sasahara citado na p. 21 quando o trecho está no PDF p. 25, e a revisão de conexões da China carregando uma faixa de fólios que a frase não precisava.
+**E5, fechado nesta rodada.** O registro de conferência mede, para cada citação, se cada número contido nos parênteses aparece em algum lugar do corpo da ficha correspondente. Placar: 250 de 250 resolvidos, e 0 blocos em aberto, sobre 45 fontes. A régua mudou junto com a citação: ela passou de chave interna da ficha para autor e ano, e o ano conta como número e passa pela mesma prova. Três fontes não têm ficha e ficam declaradas no registro: os dois textos autorais, de 2021 e 2026.
 
 **E6, aberto e declarado.** A ficha de Pereira (2012) descreve as tabelas por assunto, não por número, e por isso a resolução automática de página falha nela. A conferência existe, a resolução automática não.
 
 **E7, corrigido nesta versão.** A v4 publicada, que é a anterior a esta, **perdeu conteúdo científico da v3 por erro de operação**: o arquivo foi restaurado de uma cópia de trabalho presa na v2, e não do commit que carregava a v3. Voltaram com isso a citação à coletânea inteira, os fólios errados (445 e 447) e a leitura de aproveitamento sem a distinção entre volume e peças. A v5 recupera o conteúdo da v3 e mantém só as duas correções editoriais legítimas da v4: a voz em primeira pessoa e o negrito nos valores com unidade. A perda foi identificada pelo auditor externo na conferência de recebimento do pacote R2, e o achado dele está aceito por inteiro.
 
-**E8, corrigido nesta versão.** As contagens de fonte do texto eram herdadas, não medidas: o artigo declarava 39 fichas citadas e 41 referências, e o texto tem 43 fichas e 48 entradas de referência. As contagens do corpo e do front matter passam a ser as medidas.
+**E8, corrigido nesta versão.** As contagens de fonte do texto eram herdadas, não medidas: o artigo declarava 39 fichas citadas e 41 referências, e o texto tem 43 fichas de obra e 50 entradas de referência. As contagens do corpo e do front matter passam a ser as medidas.
 
 **E9, aberto e declarado.** A ficha de Siqueira (2025) declara os bytes na nota e o hash no campo do hash, sem `fonte_bytes` preenchido. É desvio de forma no front matter.
 
@@ -94,15 +94,17 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 
 **E15, corrigido nesta versão.** A PR #229 do Laboratório Editorial declara a custódia do material autoral no Drive (`memoria-autoral-20261205`, 842 entradas, manifesto com hash). Com isso, três ausências que as versões anteriores deste texto declaravam passam a ter fonte: a cronologia documental da trajetória; a declaração institucional do IFB de 27 jan. 2020, processo 23098.014691.2018-20, que reconhece dez anos de trabalho e a conclusão da unidade; e o segundo projeto do IFB, de impermeabilização de colmo com resina vegetal, registrado no plano de ação PEAC 60224 de julho de 2018, interrompido pela pandemia. O que continua ausente, e o próprio texto declara: as fotografias originais não estão entre os 846 arquivos copiados, e os 23 PDFs originais dos Anais seguem por baixar.
 
+**E16, corrigido nesta versão.** O texto destinado ao leitor estava carregando o relato de como foi produzido. Saíram do corpo o histórico de versões, as contagens de fichas e de conferências, as referências a commits e manifestos, o relato de aquisição de documentos, a repetição das advertências metodológicas e as construções que falavam sobre o próprio texto. Ficaram os resultados, as divergências entre pesquisas, as limitações que mudam a interpretação de um número, as hipóteses e as perguntas abertas. A citação deixou de usar a chave interna da ficha e passou a usar autor e ano, apontando para a entrada da bibliografia; o mapa entre as duas formas é o arquivo CORRESPONDENCIA_CITACOES.json. Cinco obras citadas no corpo não tinham entrada na lista e entraram. A proveniência virou nota curta ao final, e os registros completos seguem nos instrumentos do Acervo. Nenhum número de medição, citação ou fólio foi alterado nesta passagem.
+
 ## 6. O que mudou da versão 7 para esta, e como isso se verifica
 
-A v7 passou por três rodadas de correção (v8, v9, v9.1 e v9.2), e cada uma está registrada nos defeitos E10 a E16 da seção 5, com o que foi corrigido e por quê. Em resumo: sete afirmações científicas foram ajustadas ao que a fonte mede; a bibliografia foi refeita à mão; a autoria passou a ser declarada e a finalidade pedagógica também; o capítulo dos resíduos ganhou o número da avaliação de ciclo de vida; e o material autoral custodiado no Drive em 5 dez. 2026 passou a sustentar três afirmações antes sem fonte.
+A v7 passou por cinco rodadas de correção (v8, v9, v9.1, v9.2 e v10), e cada uma está registrada nos defeitos E10 a E16 da seção 5, com o que foi corrigido e por quê. Em resumo: sete afirmações científicas foram ajustadas ao que a fonte mede; a bibliografia foi refeita à mão; a autoria passou a ser declarada e a finalidade pedagógica também; o capítulo dos resíduos ganhou o número da avaliação de ciclo de vida; e o material autoral custodiado no Drive em 5 dez. 2026 passou a sustentar três afirmações antes sem fonte.
 
 **A verificação é executável.** O registro de conferência é regerado por script a cada mudança, e o placar dele é o da seção 5, E5. Os comandos que reproduzem cada número estão no README do pacote.
 
 ## 7. Tabela de custódia
 
-37 artefatos para 43 fichas: 35 PDFs, 2 capturas web, e um livro que serve a 7 fichas de capítulo. Soma de 326.7 MB em disco na pasta original. Os dezesseis primeiros caracteres do `sha256` estão aqui; o hash completo está no `INDICE_CUSTODIA.json`.
+37 artefatos para 43 fichas de obra: 35 PDFs, 2 capturas web, e um livro que serve a 7 fichas de capítulo. Soma de 326.7 MB em disco na pasta original. Os dezesseis primeiros caracteres do `sha256` estão aqui; o hash completo está no `INDICE_CUSTODIA.json`.
 
 | arquivo na pasta da rodada | bytes | sha256 (16) | fichas que apontam para ele |
 |---|---|---|---|

@@ -1,19 +1,17 @@
 {
  "instrumento": "gerado por script a partir do artigo publicado e das fichas no origin/main, em 2026-12-05",
- "o_que_mede": "para cada citacao do tipo `ficha` (referencia), se cada numero contido na referencia aparece em algum lugar do corpo da ficha",
- "o_que_nao_mede": "se aquela pagina contem exatamente a afirmacao citada. Isto exige leitura contra o PDF, e foi feito a mao, item a item, para as citacoes que nao resolviam; o resultado esta em conferencia_manual_contra_pdf",
- "regua": "regua ampla e explicita: todo numero dentro dos parenteses conta, inclusive numero de tabela, numero de tese e numero de segunda pagina. A regua anterior (so pagina) foi descartada por esconder citacao que nao resolvia",
+ "o_que_mede": "para cada citacao autor-ano, se cada numero dentro dos parenteses aparece em algum lugar do corpo da ficha correspondente",
+ "o_que_nao_mede": "se aquela pagina contem exatamente a afirmacao citada. Isto exige leitura contra o PDF, e foi feito a mao, item a item, para as citacoes que nao resolviam no corpo da ficha",
+ "regua": "todo numero dentro dos parenteses conta, inclusive o ano, o numero de tabela e a segunda pagina; ano e pagina sao numeros como os outros e passam pela mesma prova",
  "alvo": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md",
- "total_fichas_citadas": 48,
- "total_numeros_citados": 172,
- "resolvidos_no_corpo_da_ficha": 172,
+ "total_fontes_citadas": 45,
+ "total_numeros_citados": 250,
+ "resolvidos_no_corpo_da_ficha": 250,
  "veredito": "PASS",
  "blocos_que_nao_resolvem": [],
- "conferencia_manual_contra_pdf": {
-  "metodo": "cada bloco que nao resolvia foi aberto no PDF custodiado, pagina por pagina, e o numero foi confrontado com a pagina impressa e com o texto da afirmacao",
-  "resultado": "os nove numeros conferem no PDF; o que falhava era a ficha, que omitia a pagina, ou o numero era de tabela, ou o PDF nao tem folio impresso",
-  "nao_resolvidos_por_limite_da_ficha": [],
-  "correcoes_no_artigo": "a referencia a Pereira passa a declarar que o exemplar nao tem folio impresso; a de Martin passa a distinguir onde estao as sete etapas, o aproveitamento e o adesivo importado; as de China, Alves e Inbar passam a dizer qual numero esta em qual pagina"
- },
- "nota": "as citacoes que nao resolvem no corpo da ficha nao sao necessariamente erradas: ha ficha que descreve tabela por assunto e nao por numero, e ha PDF sem folio impresso. A lista acima e o que exige leitura manual, e essa leitura foi feita contra o PDF, com o resultado declarado"
+ "fontes_sem_ficha_declaradas": [
+  "TAKWARA, 2021",
+  "TAKWARA, 2026"
+ ],
+ "nota": "citacao que nao resolve no corpo da ficha nao e necessariamente errada: ha ficha que descreve tabela por assunto e nao por numero, e ha PDF sem folio impresso"
 }
