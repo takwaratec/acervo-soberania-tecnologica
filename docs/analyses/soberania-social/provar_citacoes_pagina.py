@@ -79,11 +79,13 @@ def main() -> int:
             clausula = clausula[corte + 1:]
         pares.append((chave, int(m.group("pg")), " ".join(clausula.split())))
     # dedupe por (obra, página) preservando a cláusula mais longa
-    melhor: dict[tuple[str, int], str] = {}
+    # TODAS as cláusulas da mesma página entram: guardar só a mais longa deixava números de fora
+    # (o Atlas tinha três citações em p. 15 e só uma cláusula sobrevivia).
+    melhor: dict[tuple[str, int], list[str]] = {}
     for chave, pg, cl in pares:
-        if len(cl) > len(melhor.get((chave, pg), "")):
-            melhor[(chave, pg)] = cl
-    pares = sorted((k[0], k[1], v) for k, v in melhor.items())
+        if cl not in melhor.setdefault((chave, pg), []):
+            melhor[(chave, pg)].append(cl)
+    pares = sorted((k[0], k[1], " … ".join(v)) for k, v in melhor.items())
 
     provas: list[dict] = []
     falhas = 0
@@ -153,7 +155,8 @@ def main() -> int:
         clausula_limpa = re.sub(r"\((?:cf\.\s*)?(?:p\.|l\.)\s*\d+[^)]*\)", " ", clausula)
         clausula_limpa = re.sub(r"^\s*\d+\s*\)\s*", "", clausula_limpa)
         numeros = [n for n in NUM.findall(clausula_limpa)
-                   if "%" in clausula_limpa[max(0, clausula_limpa.find(n) - 0):clausula_limpa.find(n) + len(n) + 12]
+                   if "%" in clausula_limpa[max(0, clausula_limpa.find(n) - 0):clausula_limpa.find(n) + len(n) + 14]
+                   or "por cento" in clausula_limpa[max(0, clausula_limpa.find(n)):clausula_limpa.find(n) + len(n) + 14].lower()
                    or re.fullmatch(r"\d+[.,]\d+", n)
                    or re.fullmatch(r"\d{1,3}(\.\d{3})+", n)
                    or (n.isdigit() and len(n) >= 3 and not re.fullmatch(r"(19|20)\d\d", n))]
@@ -169,7 +172,14 @@ def main() -> int:
         # Inteiro solto pode ser endereço de página ("páginas 10 a 231"), ano ou contagem de capítulo:
         # fica registrado como aviso e não derruba a prova. Sem essa separação o aviso vira ruído e o
         # ruído esconde o defeito — que foi o que aconteceu com p. 99 de Joyce e Santos.
-        fortes = [n for n in faltando if "%" in n or re.fullmatch(r"\d+[.,]\d+", n) or re.fullmatch(r"\d{1,3}(\.\d{3})+", n)]
+        def eh_forte(n: str) -> bool:
+            if re.fullmatch(r"\d+[.,]\d+", n) or re.fullmatch(r"\d{1,3}(\.\d{3})+", n):
+                return True
+            pos = clausula_limpa.find(n)
+            janela = clausula_limpa[max(0, pos): pos + len(n) + 14]
+            return "%" in janela or "por cento" in janela.lower()
+
+        fortes = [n for n in faltando if eh_forte(n)]
         estado = "PROVADO_PAGINA_NUMERO_NAO_ACHADO" if fortes else "PROVADO"
         if fortes:
             falhas += 1
@@ -179,7 +189,7 @@ def main() -> int:
             "numeros_na_clausula": numeros[:8], "numeros_achados": achados[:8],
             "numeros_nao_achados": faltando[:8], "numeros_fortes_nao_achados": fortes[:8],
             "clausula": clausula[-200:],
-            "amostra_da_pagina": texto[:160],
+            "texto_da_pagina": texto[:6000],
         })
 
     SAIDA.write_text(json.dumps(provas, ensure_ascii=False, indent=1), encoding="utf-8")

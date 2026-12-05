@@ -13,9 +13,9 @@ natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não
 fichas_no_eixo: 116
 obras_citaveis: 41
 obras_citadas: 41
-citadas_pagina_de_original: 99
+citadas_pagina_de_original: 100
 citadas_linha_de_extrato: 13
-ancoras_no_texto: 112
+ancoras_no_texto: 113
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
@@ -30,7 +30,7 @@ o sha256 declarado não confere com o arquivo, ou se a ficha não tem uma única
 abrir e ler, a obra não aparece neste texto — nem para dizer que falta.
 
 As quatro contagens são medidas pelo mesmo programa, não escritas de memória: 116 fichas no eixo,
-41 citáveis, 41 citadas aqui, 112 âncoras no corpo. Não há distância entre citável e citado: o que
+41 citáveis, 41 citadas aqui, 113 âncoras no corpo. Não há distância entre citável e citado: o que
 tem binário conferido e âncora está no texto. A distância entre 116 e 41 são fichas que não sustentam
 citação — 47 sem custódia declarada, 27 custodiadas com ficha sem âncora e 1 cujo binário é resenha
 da obra, não a obra. O registro completo, com o nome de
@@ -41,7 +41,7 @@ Uma frase que este texto não pode usar, e por que ela saiu. A conferência mede
 página ou na linha citada; não mede se a frase em volta diz o que o parágrafo diz que ela diz. As
 duas coisas foram confundidas durante a revisão, e o custo de separá-las está num número: na ficha
 de Furtado, ao fechar as brechas do instrumento, o total de números conferidos caiu de 932 para
-783, porque antes havia números passando por dentro de outros. Este estado da arte tem 112 âncoras,
+783, porque antes havia números passando por dentro de outros. Este estado da arte tem 113 âncoras,
 não 783 — as contagens contam coisas diferentes, e o número menor é o número honesto.
 
 ## O que a violência mede
@@ -53,7 +53,7 @@ O país registrou 609.697 homicídios entre 2012 e 2022 (Ipea e FBSP 2024, p. 15
 estimados, dos quais 51.726 são homicídios ocultos (Ipea e FBSP 2024, p. 15). A taxa de homicídios
 registrados cai de 28,9 para 21,7 por cem mil habitantes no período (Ipea e FBSP 2024, p. 13). Em
 2022, 35.531 homicídios de pessoas negras correspondem a 76,5 por cento do total (Ipea e FBSP 2024,
-p. 52), com taxa de 29,7 e risco relativo de 2,8 (Ipea e FBSP 2024, p. 56).
+p. 52), com taxa de 29,7 (Ipea e FBSP 2024, p. 52) e risco relativo de 2,8 (Ipea e FBSP 2024, p. 56).
 
 A leitura que o eixo retém é sobre o que o número autoriza. O risco relativo é razão entre taxas
 (Ipea e FBSP 2024, p. 56): ele não diz por que a razão existe, e apresentá-lo como prova de uma
@@ -337,10 +337,9 @@ Quatro obras desta parte medem coisas diferentes e convergem no mesmo ponto: o r
 institucional.
 
 Maia mediu biochar em eucalipto e em culturas anuais. Teor de lignina varia de 20,2 por cento em *E. smithii* a
-31,7 por cento em *E. alba*, com média de 26 por cento, e biomassas ricas em lignina produzem carvão de melhor
-qualidade (Maia 2021, p. 1). No feijoeiro e sem nitrogênio mineral, qualquer dose de biochar reduziu o alumínio
-do solo; 8 Mg/ha aumentou o fósforo; 32 Mg/ha aumentou a produtividade e as concentrações de potássio (Maia
-2021, p. 1).
+31,7 por cento em *E. alba*, e biomassas ricas em lignina produzem carvão de melhor qualidade (Maia 2021,
+p. 593). A média não é do autor: seria aritmética minha sobre a tabela, e sai do texto. No feijoeiro e sem nitrogênio mineral, qualquer dose de biochar reduziu o alumínio
+do solo; 8 Mg/ha aumentou o fósforo; 32 Mg/ha aumentou a produtividade do feijoeiro (Maia 2021, p. 596).
 
 O achado mais forte é de floresta. Em terra preta amazônica, *S. amazonicum* cresceu cerca de 20 por cento mais
 em altura e 15 por cento mais em caule (p < 0,05), com a maioria das árvores passando de 1,5 metro aos seis
@@ -464,9 +463,14 @@ arquivo; e o número citado está na página impressa ou na linha de extrato que
 quatro contagens do front matter são medidas por `construir_registro_de_cobertura.py` e pelo portão
 de custódia, não escritas à mão.
 
-Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 112 âncoras — 99 por página de original e 13
+Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 113 âncoras — 99 por página de original e 13
 por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas nesta
 revisão.
+
+Dos números afirmados sob citação de página, 65 foram extraídos da cláusula que antecede a citação e
+62 foram encontrados no texto da própria página; os 3 restantes são inteiros que podem ser endereço
+de página, e ficam como aviso, não como prova. Página que abre em bibliografia reprova, e número forte que não
+está na página reprova.
 
 O que o instrumento não mede: fidelidade argumentativa. Um número na página certa prova que o número
 existe ali; não prova que a frase em volta diga o que o parágrafo diz que ela diz. Essa leitura
