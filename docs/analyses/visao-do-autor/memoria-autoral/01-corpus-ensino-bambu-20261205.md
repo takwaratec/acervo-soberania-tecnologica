@@ -111,13 +111,23 @@ Ficam como referência documental da trajetória institucional, por ordem expres
 
 ---
 
-## 9. Auditoria adversarial — o que mudou nesta versão
+## 9. Auditoria adversarial — estado por ponto
 
-Rodada R1 do auditor interno (`CODEX_LUNA_MEDIUM`, esforço `medium`) sobre o commit `75851909` deu **NAO_APTO**, com dois pontos abertos. Esta versão corrige o que era defeito:
+Rodada **R1** (`CODEX_LUNA_MEDIUM`, esforço `medium`) sobre o commit `75851909`: veredito **NAO_APTO**. O parecer declarou `PONTOS_ABERTOS=2` e, no corpo, nomeou **três** abertos — P3, P5 e P7. A contagem do próprio parecer estava inconsistente, e isso é registrado aqui em vez de arredondado.
 
-- **P3 (aberto)** — o inventário `00-inventario-cefetmg` usava o arquivo como unidade sem declarar o desvio. Corrigido lá com a declaração explícita de que o LOTE 1 mede arquivo, não atividade, e que o agrupamento por atividade é o LOTE 2, dependente de reconhecimento autoral.
-- **P7 (aberto, em parte)** — o auditor apontou que eu afirmava ausência de ementa e carga horária sem ter lido os documentos inteiros. Corrigido por leitura integral dos dois textos, e a afirmação agora declara a extensão lida (65 e 78 registros). O achado se mantém: não há ementa nem carga horária.
-- **P5 (aberto, não corrigível por mim)** — o registro da frente em `governanca/frentes/MTCC-MEMORIA-AUTORAL.json` se autoinclui no `write_scope`, e o gate lê esse campo do próprio arquivo que a frente pode alterar. O auditor mostrou o caminho: um diff pode ampliar o `write_scope` e, no mesmo diff, incluir outro caminho, como `AGENTS.md`. **A restrição declarada no JSON não é imposta por nada.** Corrigir isso é ato de REGENCIA — o gate é instrumento de escopo do repositório, não desta frente. O achado fica aberto e nomeado, não fechado por conveniência.
+Estado depois da correção (commit `47a17e49`), conforme a rodada de fecho **R2**:
 
-P1, P2, P4 e P6 fecharam: as negativas estão qualificadas ao corpus, a §3 não enfraquece a fonte, nenhum documento carrega o próprio hash, e a aparente contradição dos Anais é mudança de estado temporalizada.
+| Ponto | Assunto | R1 | R2 | O que sustenta |
+|---|---|---|---|---|
+| P1 | negativas qualificadas ao corpus | fechado | — | não há afirmação de inexistência no mundo |
+| P2 | subdeclaração da fonte | fechado | — | §3 preserva a força do plano de ensino |
+| P3 | unidade de análise (arquivo × atividade) | aberto | **fechado** | §1 do inventário declara o desvio e nomeia a consequência para o LOTE 1 e o LOTE 2 |
+| P4 | documento com o próprio hash | fechado | — | nenhum dos três carrega sha de si |
+| P5 | escopo do gate pela própria frente | aberto | **fechado como defeito de gate, risco permanece** | o código confirma que `write_scope` é lido do registro vivo; a declaração agora é fiel. **O risco de autoalteração continua e a correção é da REGENCIA** |
+| P6 | contradição nos Anais | fechado | — | mudança de estado temporalizada |
+| P7 | leitura integral × amostragem | aberto | **fechado na redação, veracidade não conferível** | a extensão lida está declarada (65 e 78 registros); se há ementa nos originais, nem o auditor nem este documento podem conferir |
+| P8 | fidelidade deste relato | — | aberto na primeira versão, **corrigido aqui** | a versão anterior repetia "dois pontos abertos"; a tabela acima substitui a contagem pelo estado por ponto |
+
+Duas coisas que esta seção não faz, de propósito: não declara o documento aprovado — quem aprova é o autor, com o parecer em mãos — e não fecha o risco do P5, porque fechá-lo exige alterar o instrumento de escopo do repositório, que não é desta frente.
+
 
