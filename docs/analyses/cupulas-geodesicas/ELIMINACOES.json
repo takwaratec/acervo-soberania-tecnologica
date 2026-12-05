@@ -165,6 +165,24 @@
    "motivo": "par de selo do alvo 7a377691, substituido pelo par regerado no alvo 36b97da7 (ficha Minke fechada)",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_36b97da7",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_36b97da7.json",
+   "sha256": "2be92e9150d1049258b34b51d5fd6f6010d2c0dcffbf5655756952684c5498ae",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 36b97da7, substituido pelo par regerado no alvo 88933032 (correcao A07-U04 do R4)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_36b97da7",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_36b97da7.json",
+   "sha256": "a6df1d0c701e6099511f3d85bfe3a0bf955e94a0c1fe5540c40cb0c901b3b3f6",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 36b97da7, substituido pelo par regerado no alvo 88933032 (correcao A07-U04 do R4)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
   }
  ]
 }
