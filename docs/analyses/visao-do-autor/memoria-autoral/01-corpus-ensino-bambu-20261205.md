@@ -106,5 +106,18 @@ Ficam como referência documental da trajetória institucional, por ordem expres
 
 - **Certificação CEFET-MG prevista para 2025** — não há registro de obtida ou não obtida no corpus.
 - **Material didático** (manuais, cartilhas) prometido na proposta — não localizado como artefato.
-- **Carga horária e ementa** do programa de formação — não localizadas. A proposta descreve módulos, não grade curricular fechada.
+- **Carga horária e ementa** — não existem em nenhum dos dois documentos, e isto foi conferido por leitura integral, não por amostragem: os 65 registros da proposta de São Thomé e os 78 do projeto de oficinas. O primeiro descreve duração (maio a outubro de 2023), módulos e plano operacional; o segundo descreve plano estratégico, resultados esperados e desafios. Nenhum dos dois traz grade curricular com horas. O que existe é **conteúdo programático em prosa**, não currículo formal — e é isso que os textos editoriais podem citar.
 - **A divergência 2010 × 2011** sobre a origem permanece aberta, e é do autor, não do curador.
+
+---
+
+## 9. Auditoria adversarial — o que mudou nesta versão
+
+Rodada R1 do auditor interno (`CODEX_LUNA_MEDIUM`, esforço `medium`) sobre o commit `75851909` deu **NAO_APTO**, com dois pontos abertos. Esta versão corrige o que era defeito:
+
+- **P3 (aberto)** — o inventário `00-inventario-cefetmg` usava o arquivo como unidade sem declarar o desvio. Corrigido lá com a declaração explícita de que o LOTE 1 mede arquivo, não atividade, e que o agrupamento por atividade é o LOTE 2, dependente de reconhecimento autoral.
+- **P7 (aberto, em parte)** — o auditor apontou que eu afirmava ausência de ementa e carga horária sem ter lido os documentos inteiros. Corrigido por leitura integral dos dois textos, e a afirmação agora declara a extensão lida (65 e 78 registros). O achado se mantém: não há ementa nem carga horária.
+- **P5 (aberto, não corrigível por mim)** — o registro da frente em `governanca/frentes/MTCC-MEMORIA-AUTORAL.json` se autoinclui no `write_scope`, e o gate lê esse campo do próprio arquivo que a frente pode alterar. O auditor mostrou o caminho: um diff pode ampliar o `write_scope` e, no mesmo diff, incluir outro caminho, como `AGENTS.md`. **A restrição declarada no JSON não é imposta por nada.** Corrigir isso é ato de REGENCIA — o gate é instrumento de escopo do repositório, não desta frente. O achado fica aberto e nomeado, não fechado por conveniência.
+
+P1, P2, P4 e P6 fecharam: as negativas estão qualificadas ao corpus, a §3 não enfraquece a fonte, nenhum documento carrega o próprio hash, e a aparente contradição dos Anais é mudança de estado temporalizada.
+

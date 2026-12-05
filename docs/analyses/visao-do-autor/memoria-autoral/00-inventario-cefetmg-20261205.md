@@ -13,6 +13,10 @@ Este documento é a camada pública. O inventário completo, com nomes de arquiv
 
 767 arquivos, 2,58 GB, com sha256 calculado por arquivo.
 
+**Unidade de curadoria deste inventário: o arquivo.** Isto é um desvio declarado do critério da tarefa, que pede a **atividade** como unidade. O motivo é de método: para agrupar por atividade é preciso primeiro saber o que existe, e essa varredura só pode ser feita arquivo a arquivo. O que este documento entrega é a **condição de possibilidade** do agrupamento, não o agrupamento.
+
+Consequência, escrita para não ser descoberta depois: **o LOTE 1 não tem conjuntos por atividade**. Tem arquivos classificados, datados e hasheados. O agrupamento por oficina, obra, protótipo ou experiência é o trabalho do LOTE 2 — e ele depende de o autor reconhecer as sequências a partir de folhas de contato, não de o curador adivinhar atividade por nome de arquivo.
+
 | Natureza | Arquivos | Leitura |
 |---|---:|---|
 | Dossiê Nature Awards / Spinoff Prize | 50 | formulários, pitch e vídeos de anexo |
