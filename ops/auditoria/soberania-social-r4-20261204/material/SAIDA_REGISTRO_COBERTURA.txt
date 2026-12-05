@@ -1,8 +1,9 @@
 fichas medidas: 116
   SEM_CUSTODIA_DECLARADA   47
-  CITAVEL                  42
+  CITAVEL                  41
   CUSTODIADO_SEM_ANCORA    27
+  RESENHA_NAO_CITAVEL      1
 
-escrito /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/soberania-social/REGISTRO_DE_COBERTURA_DO_EIXO.json (53633 B)
+escrito /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/soberania-social/REGISTRO_DE_COBERTURA_DO_EIXO.json (53772 B)
 
 OK — nenhuma ficha com defeito de registro.

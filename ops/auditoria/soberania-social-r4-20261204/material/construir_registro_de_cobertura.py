@@ -77,7 +77,12 @@ def main() -> int:
                 except OSError:
                     sha_ok = False
 
-            if existe and sha_ok and ancoras > 0:
+            # Resenha não é a obra: o binário em custódia é o texto de terceiro sobre o livro, e a
+            # paginação dele não é a do autor resenhado. Citar por página aqui seria apud disfarçado.
+            natureza = fm.get("natureza_da_evidencia", "") or fm.get("fonte_primaria", "")
+            if "resenha" in natureza.lower():
+                classe = "RESENHA_NAO_CITAVEL"
+            elif existe and sha_ok and ancoras > 0:
                 classe = "CITAVEL"
             elif existe and sha_ok:
                 classe = "CUSTODIADO_SEM_ANCORA"
@@ -113,6 +118,7 @@ def main() -> int:
             "SHA_DIVERGENTE": "sha declarado não corresponde ao arquivo — defeito de registro",
             "CAMINHO_MORTO": "declara caminho, arquivo ausente — custódia a restaurar",
             "SEM_CUSTODIA_DECLARADA": "nem caminho nem sha — registro de leitura",
+            "RESENHA_NAO_CITAVEL": "binário é resenha da obra, não a obra — não citável por página",
         },
         "totais": {"fichas": len(fichas), **contagem},
         "fichas": fichas,

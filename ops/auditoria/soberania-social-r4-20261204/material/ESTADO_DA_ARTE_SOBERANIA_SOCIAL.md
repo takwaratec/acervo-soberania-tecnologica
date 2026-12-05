@@ -11,11 +11,11 @@ versao: 7
 recorte: "desigualdade, território e política pública — apenas obra com binário custodiado e citação conferível"
 natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não é revisão sistemática e não houve busca em base de dados"
 fichas_no_eixo: 116
-obras_citaveis: 42
+obras_citaveis: 41
 obras_citadas: 41
-citadas_pagina_de_original: 95
+citadas_pagina_de_original: 99
 citadas_linha_de_extrato: 13
-ancoras_no_texto: 108
+ancoras_no_texto: 112
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
@@ -30,9 +30,10 @@ o sha256 declarado não confere com o arquivo, ou se a ficha não tem uma única
 abrir e ler, a obra não aparece neste texto — nem para dizer que falta.
 
 As quatro contagens são medidas pelo mesmo programa, não escritas de memória: 116 fichas no eixo,
-42 citáveis, 38 citadas aqui, 98 âncoras no corpo. A distância entre 42 e 20 são obras custodiadas
-que este texto ainda não usou; a distância entre 116 e 42 são fichas que não sustentam citação —
-47 sem custódia declarada e 27 custodiadas com ficha sem âncora. O registro completo, com o nome de
+41 citáveis, 41 citadas aqui, 112 âncoras no corpo. Não há distância entre citável e citado: o que
+tem binário conferido e âncora está no texto. A distância entre 116 e 41 são fichas que não sustentam
+citação — 47 sem custódia declarada, 27 custodiadas com ficha sem âncora e 1 cujo binário é resenha
+da obra, não a obra. O registro completo, com o nome de
 cada uma, está em `REGISTRO_DE_COBERTURA_DO_EIXO.json`, gerado por
 `construir_registro_de_cobertura.py` a partir das fichas.
 
@@ -40,7 +41,7 @@ Uma frase que este texto não pode usar, e por que ela saiu. A conferência mede
 página ou na linha citada; não mede se a frase em volta diz o que o parágrafo diz que ela diz. As
 duas coisas foram confundidas durante a revisão, e o custo de separá-las está num número: na ficha
 de Furtado, ao fechar as brechas do instrumento, o total de números conferidos caiu de 932 para
-783, porque antes havia números passando por dentro de outros. Este estado da arte tem 98 âncoras,
+783, porque antes havia números passando por dentro de outros. Este estado da arte tem 112 âncoras,
 não 783 — as contagens contam coisas diferentes, e o número menor é o número honesto.
 
 ## O que a violência mede
@@ -291,11 +292,11 @@ condição de projeto, não detalhe.
 Joyce e Santos avaliaram um assentamento em Montes Claros com amostra de 60 residências (Joyce e Santos 2009,
 p. 32) para 151 famílias (Joyce e Santos 2009, p. 22). Os resultados invertem três expectativas.
 
-Dos moradores, 55 por cento vieram da área urbana do próprio município (Joyce e Santos 2009, p. 99) — o
+Dos moradores, 55 por cento vieram da área urbana do próprio município (Joyce e Santos 2009, p. 94) — o
 assentamento precário não é porta de entrada do campo para a cidade. 87 por cento avaliam positivamente a
-melhoria na qualidade de vida (Joyce e Santos 2009, p. 99), e 29 por cento atribuem essa melhoria à casa
-(Joyce e Santos 2009, p. 99): o aspecto material predomina sobre o social. E 43 por cento são referenciados no
-Bolsa Família (Joyce e Santos 2009, p. 100) — a política habitacional convive com dependência de transferência
+melhoria na qualidade de vida (Joyce e Santos 2009, p. 94), e 29 por cento atribuem essa melhoria à casa
+(Joyce e Santos 2009, p. 94): o aspecto material predomina sobre o social. E 43 por cento são referenciados no
+Bolsa Família (Joyce e Santos 2009, p. 95) — a política habitacional convive com dependência de transferência
 de renda, não a substitui.
 
 Os autores declaram o limite: a amostra é de cerca de 40 por cento do universo, sem cálculo de poder amostral
@@ -324,9 +325,11 @@ região litorânea permanece em sua maior parte a aproveitar enquanto a posse e 
 avançavam para o oeste (Petrone 1966, p. 31), e responde com método declarado: percursos a pé por todas as
 partes da região, contato direto com as paisagens culturais e entrevistas (Petrone 1966, p. 33).
 
-O que as cinco sustentam junto: a produção que se mantém no lugar não é a de maior escala, é a que tem método
-próprio, organização coletiva e mão de obra com nome — e o eixo já viu esse mesmo padrão em Miccolis e em
-Hillenkamp.
+O que essas quatro obras sustentam, cada uma na sua página: método próprio, organização coletiva e mão de obra
+com nome aparecem em todas as quatro como condição de permanência — em Cuba (Machin Sosa 2012, p. 75), no
+método brasileiro (Petersen 2017, p. 15), entre os nipo-brasileiros de Tomé-Açu (Torné Açu 2009, p. 1) e no
+Vale do Ribeira de 1966 (Petrone 1966, p. 31). Que isso implique menor escala é leitura do eixo, não achado de
+nenhuma delas, e fica declarado como leitura.
 
 ## Bioeconomia: o que cresce, e sob que condição
 
@@ -404,7 +407,7 @@ quem estava no lugar.
 
 ## O mapa da custódia, e o que ele mudou neste texto
 
-Este estado da arte nasceu com 13 obras citadas de 42 citáveis. A distância não era de acervo: era de leitura.
+Este estado da arte nasceu com 13 obras citadas de 41 citáveis. A distância não era de acervo: era de leitura.
 A revisão desta rodada incorporou as 27 restantes, e o que ela mostrou foi outra coisa — que a parte mais fraca
 do texto não era a custódia, era a inferência. As obras não faltavam; faltava perguntar o que cada uma mede.
 
@@ -431,7 +434,7 @@ vigente (Maricato 2000, p. 25).
 
 ## O que falta, e o que não falta mais
 
-Não falta acervo, e esta é a diferença desta rodada. Das 42 obras citáveis, 41 estão citadas neste texto — as
+Não falta acervo, e esta é a diferença desta rodada. Das 41 obras citáveis, todas as 41 estão citadas neste texto — as
 que faltavam entraram com página provada, e o que elas acrescentaram está escrito acima, não só listado.
 
 Uma ficou de fora por defeito próprio, e o defeito é de classificação, não de acervo: a ficha de *Crítica à
@@ -461,7 +464,7 @@ arquivo; e o número citado está na página impressa ou na linha de extrato que
 quatro contagens do front matter são medidas por `construir_registro_de_cobertura.py` e pelo portão
 de custódia, não escritas à mão.
 
-Resultado: 116 fichas no eixo, 42 citáveis, 41 citadas, 108 âncoras — 85 por página de original e
+Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 112 âncoras — 85 por página de original e
 3 por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas
 nesta rodada.
 

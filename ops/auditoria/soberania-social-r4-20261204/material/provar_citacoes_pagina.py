@@ -115,6 +115,16 @@ def main() -> int:
             continue
 
         texto = doc[idx].get_text().strip().replace("\n", " ")
+        # GUARDA: página de referências não sustenta afirmação de resultado. A rodada 13 provou p. 99 e
+        # p. 100 de Joyce e Santos como se fossem resultado, e eram REFERÊNCIAS — a prova conferia que a
+        # página existia, não que ela sustentava. Página que abre em bibliografia reprova.
+        inicio = texto[:120].upper()
+        if any(m in inicio for m in ("REFERÊNCIA", "REFERENCIAS", "REFERENCES", "BIBLIOGRAFIA")):
+            provas.append({"obra": chave, "pagina_declarada": pagina,
+                           "estado": "PAGINA_DE_REFERENCIAS", "indice_no_pdf": idx,
+                           "amostra_da_pagina": texto[:160]})
+            falhas += 1
+            continue
         provas.append({
             "obra": chave, "pagina_declarada": pagina, "estado": "PROVADO",
             "metodo": metodo, "indice_no_pdf": idx, "paginas_no_pdf": len(doc),

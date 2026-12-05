@@ -8,13 +8,15 @@
   "CUSTODIADO_SEM_ANCORA": "arquivo existe + sha confere, ficha sem âncora — não citável até ancorar",
   "SHA_DIVERGENTE": "sha declarado não corresponde ao arquivo — defeito de registro",
   "CAMINHO_MORTO": "declara caminho, arquivo ausente — custódia a restaurar",
-  "SEM_CUSTODIA_DECLARADA": "nem caminho nem sha — registro de leitura"
+  "SEM_CUSTODIA_DECLARADA": "nem caminho nem sha — registro de leitura",
+  "RESENHA_NAO_CITAVEL": "binário é resenha da obra, não a obra — não citável por página"
  },
  "totais": {
   "fichas": 116,
-  "CITAVEL": 42,
+  "CITAVEL": 41,
   "CUSTODIADO_SEM_ANCORA": 27,
-  "SEM_CUSTODIA_DECLARADA": 47
+  "SEM_CUSTODIA_DECLARADA": 47,
+  "RESENHA_NAO_CITAVEL": 1
  },
  "fichas": [
   {
@@ -562,7 +564,7 @@
    "arquivo": "oliveira-2003-critica-razao-dualista.md",
    "titulo": "Crítica à Razão Dualista / O Ornitorrinco",
    "ano": "2003",
-   "classe": "CITAVEL",
+   "classe": "RESENHA_NAO_CITAVEL",
    "ancoras": 2,
    "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2003-oliveira-critica-razao-dualista-resenha/original.pdf",
    "sha256": "f24e82476bdbbf89d89e2563a93f8903e7248d64ea46d9b44ab7f7941dace73c",
