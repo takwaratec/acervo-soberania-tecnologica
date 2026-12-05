@@ -14,7 +14,7 @@ endpoint_pdf: "https://www.scielo.br/j/ac/a/ZZTzVGw8p7f7XJJS3P6LMzn/?format=pdf&
 pagina_registro: "v. 20, n. 1, p. 171-194, jan./mar. 2020 (recebido 25/03/19; aceito 01/08/19)"
 hash_sha256: "e0cba9fe8497e849fd0072998affde8793773047aaca2f226734d298292c2fe0"
 data_acesso: 2026-07-31
-licenca: "CC BY (Creative Commons Attribution License — declarada na p. 194 do PDF)"
+licenca: "CC BY (Creative Commons Attribution License — declarada na p. 23 do PDF, última página)"
 palavras_chave:
   - áreas comuns
   - habitação de interesse social
@@ -23,6 +23,15 @@ palavras_chave:
   - manifestações patológicas
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2020-rangel-metodo-avaliacao-areas-comuns-his/original.pdf"
+arquivo_sha256: "e0cba9fe8497e849fd0072998affde8793773047aaca2f226734d298292c2fe0"
+arquivo_paginas: 23
+motivo_escopo: "método, desempenho ou técnica construtiva"
+escopo_do_eixo: fora
+offset_paginacao: 170
+paginas_impressas: "171-193 (PDF: 23 páginas; o periódico declara 171-194)"
 ---
 
 # Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de Habitações de Interesse Social
@@ -40,7 +49,7 @@ responsavel_curadoria: Fabio Takwara
 | **Autores** | Pablo Andrés Rangel; Carlos Torres Formoso; Luciana Inês Gomes Miron; Márcia Elisa Soares Echeveste |
 | **Afiliação** | Universidade Federal do Rio Grande do Sul (UFRGS) — Programa de Pós-Graduação em Engenharia Civil: Construção e Infraestrutura; Departamento de Arquitetura; Departamento de Estatística/PPGEP |
 | **Periódico** | Ambiente Construído (ANTAC), Porto Alegre |
-| **Ano / Volume** | 2020 — v. 20, n. 1, p. 171-194, jan./mar. 2020 |
+| **Ano / Volume** | 2020 — v. 20, n. 1 (o periódico declara o intervalo 171 a 194; o binário traz 23 páginas, 171 a 193) |
 | **DOI** | 10.1590/s1678-862120200001003 |
 | **ISSN** | 1678-8621 |
 | **Páginas** | 23 |
@@ -159,4 +168,4 @@ O artigo está organizado em: Resumo/Abstract; Introdução; Revisão bibliográ
 
 **Conexão TTR:** metodologica — fornece instrumento de inspeção visual com índices de ocorrência/gravidade e indicador de impacto, diretamente aplicável à avaliação de qualidade pós-ocupação de áreas comuns de soluções construtivas do Acervo.
 
-**Nota de proveniência:** ficha elaborada a partir da extração integral do PDF em documentação privada do acervo e dos metadados do pacote (APO-COMP-001). Licença CC BY declarada na p. 194. Data de acesso: 2026-07-31.
+**Nota de proveniência:** ficha elaborada a partir da extração integral do PDF em documentação privada do acervo e dos metadados do pacote (APO-COMP-001). Licença CC BY declarada na p. 23 do PDF (última página). Data de acesso: 2026-07-31.

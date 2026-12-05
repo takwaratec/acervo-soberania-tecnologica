@@ -46,6 +46,16 @@ palavras_chave:
   - extremo-sul-da-bahia
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/38-paulo-rogerio-lopes-et-al-19-autores-enriquecimento-de-500-quintais-produtivos-com-espe.pdf"
+arquivo_sha256: "db454f56419c7b3aed545d84eb462c56d2e3ffad9dddb83d5a2ee11268b0ffd8"
+arquivo_paginas: 12
+motivo_escopo: "tese central de desigualdade/política"
+offset_paginacao: 180
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+paginas_impressas: "181-192 (PDF: 12 páginas)"
 ---
 
 # Ficha: Enriquecimento de 500 quintais produtivos com espécies nativas (Lopes et al., 2018)

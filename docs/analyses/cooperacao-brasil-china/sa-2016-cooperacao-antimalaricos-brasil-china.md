@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "Produtos naturais e antimaláricos: a cooperação científica entre Brasil e China na década de 1980"
 document_type: ficha-documental
@@ -12,6 +12,10 @@ documentary_status: homologada
 bamboo_relevance: "sem relevância setorial para bambu — cooperação em saúde/antimaláricos"
 public_provenance: "Anais do Instituto de Higiene e Medicina Tropical, v.15, p.141-146, 2016. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "história institucional ou cooperação técnica"
+escopo_do_eixo: fora
 ---
 
 # 1. Dados gerais

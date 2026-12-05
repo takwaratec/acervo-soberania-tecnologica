@@ -1,0 +1,31 @@
+{
+ "schema": "ACERVO/MAPA_OBRAS_EIXO/1",
+ "nota": "Mapa explícito nome usado na peça -> ficha. Nome que aparece na peça e não está aqui é falha, não aviso: citação órfã é a forma mais silenciosa de inventar fonte.",
+ "obras": [
+  {"nome": "Furtado", "ano": "1959", "ficha": "/Users/fabiotakwara/.hermes/cache/scratch/recorte-social-r1/acervo/docs/analyses/soberania-social/furtado-1959-formacao-economica-do-brasil.md"},
+  {"nome": "Marini", "ano": "1973", "ficha": "/Users/fabiotakwara/.hermes/cache/scratch/recorte-social-r1/acervo/docs/analyses/soberania-social/marini-1973-dialectica-da-dependencia.md"},
+  {"nome": "Ipea e FBSP", "ano": "2024", "ficha": "/Users/fabiotakwara/.hermes/cache/scratch/recorte-social-r1/acervo/docs/analyses/soberania-social/ipea-atlas-violencia-2024.md"},
+  {"nome": "Lassance", "ano": "2026", "ficha": "/Users/fabiotakwara/.hermes/cache/scratch/recorte-social-r1/acervo/docs/analyses/soberania-social/ipea-como-construir-politicas-publicas.md"},
+  {"nome": "Rousseau", "ano": "1762", "ficha": "/Users/fabiotakwara/.hermes/cache/scratch/recorte-social-r1/acervo/docs/analyses/soberania-social/rousseau-1762-contrato-social.md"},
+  {"nome": "Rousseau", "ano": "1755", "ficha": "/Users/fabiotakwara/.hermes/cache/scratch/recorte-social-r1/acervo/docs/analyses/soberania-social/rousseau-1755-discurso-desigualdade.md"},
+  {"nome": "Dela Bandera", "ano": "2023", "ficha": "/Users/fabiotakwara/.hermes/cache/scratch/recorte-social-r1/acervo/docs/analyses/soberania-social/dela-bandera-2023-contra-rousseau-graeber-wengrow.md"},
+  {"nome": "Maricato", "ano": "2000", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/politica-habitacional/maricato-2000-urbanismo-periferia-globalizada.md"},
+  {"nome": "Maricato", "ano": "2003", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/politica-habitacional/maricato-2003-metropole-legislacao-desigualdade.md"},
+  {"nome": "Maricato", "ano": "2011", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/politica-habitacional/maricato-2011-metropoles-desgovernadas.md"},
+  {"nome": "Rolnik", "ano": "1999", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/politica-habitacional/rolnik-1999-exclusao-territorial-violencia.md"},
+  {"nome": "Porangaba", "ano": "2020", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/politica-habitacional/porangaba-2020-habitacao-baixa-renda.md"},
+  {"nome": "Oliveira", "ano": "2020", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/politica-habitacional/oliveira-2020-meio-construido-jane-jacobs.md"},
+  {"nome": "Wood", "ano": "2021", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/grandes-obras-amazonia/wood-2021-caso-ensino-grandes-obras.md"},
+  {"nome": "Scott", "ano": "2025", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/grandes-obras-amazonia/scott-2025-retiradas-triunfais-deslocados.md"},
+  {"nome": "Pereira", "ano": "2023", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/grandes-obras-amazonia/pereira-2023-governanca-megaprojetos-amazonia.md"},
+  {"nome": "Souza", "ano": "2014", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/percecao-social/souza-2014-apo-moradias-uniao-ferroviaria.md"},
+  {"nome": "Garrefa", "ano": "2021", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/percecao-social/garrefa-2021-resiliencia-his-apo-coproducao.md"},
+  {"nome": "Monteiro", "ano": "2022", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/percecao-social/monteiro-2022-metodo-percepcao-valor-his.md"},
+  {"nome": "Pazos", "ano": "2025", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/percecao-social/pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.md"},
+  {"nome": "Rangel", "ano": "2020", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/avaliacao-pos-ocupacao/rangel-2020-metodo-avaliacao-areas-comuns-his.md"},
+  {"nome": "Abreu", "ano": "2025", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/avaliacao-pos-ocupacao/abreu-2025-benchmarking-construtibilidade-his.md"},
+  {"nome": "Miccolis", "ano": "2016", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/reforma-agraria-agrofloresta/miccolis-et-al-2016-restauracao-ecologica-safs.md"},
+  {"nome": "Pessoa", "ano": "1997", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/reforma-agraria-agrofloresta/pessoa-1997-revanche-camponesa.md"},
+  {"nome": "Hillenkamp", "ano": "2025", "ficha": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/docs/analyses/reforma-agraria-agrofloresta/hillenkamp-et-al-2025-raizes-da-resistencia.md"}
+ ]
+}

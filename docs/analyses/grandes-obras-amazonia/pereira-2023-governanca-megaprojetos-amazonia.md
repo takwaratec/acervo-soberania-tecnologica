@@ -29,6 +29,13 @@ palavras_chave:
   - amazonia
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2023-pereira-governanca-megaprojetos-amazonia/original.pdf"
+arquivo_sha256: "a76ccbebe79d1b8071559143aea42f0b53b7e4da3189d0285b52411fd5aed2cb"
+arquivo_paginas: 27
+motivo_escopo: "governança e populações atingidas"
+escopo_do_eixo: dentro
 ---
 
 # Ficha GOA-001: Arranjos de governança e sustentabilidade socioambiental em megaprojetos na Amazônia (Pereira, Gomide, Machado & Ibiapino, 2023)

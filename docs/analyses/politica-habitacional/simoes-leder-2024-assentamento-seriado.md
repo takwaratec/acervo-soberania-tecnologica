@@ -1,10 +1,21 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: artigo integral bilíngue conferido, 35 páginas
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 35 páginas"
 identificador: https://doi.org/10.22296/2317-1529.rbeur.202424pt
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-simoes-leder-habitacao-seriada/original.pdf"
+arquivo_sha256: "8923a325503318291fba4d069d94ed51d6f71d598140e4ef323e0c4627c69459"
+arquivo_paginas: 35
+ancoras_verificadas: 6
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: leitura ancorada do resumo e da introducao. 156 unidades e o metodo (avaliacoes in loco, observacoes e entrevistas semiestruturadas) na p.1; 19,0% dos domicilios ocupados por beneficiarios nao originarios, por venda ou aluguel, na p.2."
+escopo_do_eixo: dentro
+paginas_verificadas: "1,2"
+offset_paginacao: 0
 ---
 
 # Do assentamento irregular para a habitação seriada no Brasil
@@ -71,7 +82,7 @@ A pesquisa mobiliza três eixos conceituais principais:
 | **Tipo** | Estudo de campo empírico, abordagem multimétodos |
 | **Abordagem** | Quali-quantitativa (mista) |
 | **Local** | Brasil (conjuntos habitacionais oriundos de reassentamento de população vulnerável) |
-| **Amostra** | 156 unidades habitacionais |
+| **Amostra** | 156 unidades habitacionais (p. 1) |
 
 ### 4.2 Instrumentos e Procedimentos
 
@@ -116,7 +127,7 @@ O processo de adaptação à moradia formal e seriada envolve **conflitos de viz
 
 ### 5.3 Venda e Aluguel como Indicador de Inadaptação
 
-> **19,0%** dos domicílios da amostra estavam ocupados por **beneficiários não originários**.
+> **19,0%** (p. 2) dos domicílios da amostra estavam ocupados por **beneficiários não originários**.
 
 A incapacidade de adaptação à moradia formal leva à venda ou aluguel da unidade, transformando o benefício habitacional em mercadoria. O dado sugere que o modelo fracassa para uma parcela significativa da população-alvo, gerando um mercado secundário de habitação social.
 

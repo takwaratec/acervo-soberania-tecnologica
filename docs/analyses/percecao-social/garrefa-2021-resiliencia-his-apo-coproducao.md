@@ -23,6 +23,15 @@ palavras_chave:
   - Minha Casa Minha Vida
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-garrefa-resiliencia-his-apo-coproducao/original.pdf"
+arquivo_sha256: "9f50c60d46e6c0c7758a3f5d91d9e5af21d667eb7c888b989d04371bfa7c2bab"
+arquivo_paginas: 25
+motivo_escopo: "habitação social e resiliência"
+offset_paginacao: 150
+escopo_do_eixo: dentro
+paginas_impressas: "151-175 (PDF: 25 páginas)"
 ---
 
 # Resilience in social housing developments through post-occupancy evaluation and co-production

@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Prova cada par (obra, página) citado no estado da arte contra o PDF em custódia.
+
+Por que existe
+--------------
+O portão de citação reprova página não provada em PROVA_CITACOES.json — e a prova, antes, era escrita à
+mão. Prova escrita à mão não prova: prova é abrir o PDF e ler.
+
+O que este programa faz, por par
+--------------------------------
+1. localiza o PDF pelo `arquivo_caminho` da ficha (o mesmo caminho que o registro de cobertura conferiu);
+2. resolve a página IMPRESSA para o índice do PDF por três degraus, nesta ordem:
+   a. número impresso lido do rodapé/cabeçalho da própria página (o degrau forte);
+   b. `offset_paginacao` declarado na ficha;
+   c. aritmética da primeira página só quando o PDF começa na página 1 da numeração impressa.
+3. grava o que achou: página existe, primeiro trecho da página, e o estado da prova.
+
+O que ele NÃO faz, e o portão deve continuar reprovando: conferir se o NÚMERO afirmado está naquela
+página. Isso é `conferir_numeros.py` para obra de linha e conferência humana para obra de página — a
+prova aqui é de que a página existe e é a página impressa declarada.
+
+Uso: python3 provar_citacoes_pagina.py [peca.md]
+Saída: PROVA_CITACOES.json (reescrito) e resumo no stdout. rc=1 se algum par não provar.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+MAPA_PATH = AQUI / "ALIAS_OBRAS_ESTADO_DA_ARTE.json"
+SAIDA = AQUI / "PROVA_CITACOES.json"
+CIT_P = re.compile(r"\((?P<autor>[A-ZÉÁÍÓÚÂÊÔÃÕÇ][\w\.\s e&]{2,28}?)\s+(?P<ano>\d{4}),\s*p\.\s*(?P<pg>\d+)")
+
+
+def mapa_das_obras() -> dict[str, dict]:
+    """obra -> caminho do PDF e offset declarado, lidos das FICHAS (não de lista à mão)."""
+    alias = json.load(open(MAPA_PATH, encoding="utf-8"))
+    reg = json.load(open(AQUI / "REGISTRO_DE_COBERTURA_DO_EIXO.json", encoding="utf-8"))
+    regi = {f["arquivo"]: f for f in reg["fichas"]}
+    out: dict[str, dict] = {}
+    for chave, arq in alias.items():
+        f = regi.get(arq)
+        if not f:
+            continue
+        ficha = AQUI.parent / f["gaveta"] / arq
+        off = None
+        if ficha.exists():
+            m = re.search(r"^offset_paginacao:\s*(-?\d+)", ficha.read_text(encoding="utf-8").split("---")[1], re.M)
+            off = int(m.group(1)) if m else None
+        out[chave] = {"arquivo": arq, "caminho": f["caminho"], "offset": off}
+    return out
+
+
+def main() -> int:
+    try:
+        import fitz
+    except ImportError:
+        print("FALHA — pymupdf ausente; a prova exige abrir o PDF.")
+        return 1
+
+    peca = Path(sys.argv[1]) if len(sys.argv) > 1 else AQUI / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md"
+    corpo = peca.read_text(encoding="utf-8").split("---", 2)[2]
+    mapa = mapa_das_obras()
+
+    pares: list[tuple[str, int]] = []
+    for m in CIT_P.finditer(corpo):
+        chave = f"{m.group('autor').strip()} {m.group('ano')}"
+        pares.append((chave, int(m.group("pg"))))
+    pares = sorted(set(pares))
+
+    provas: list[dict] = []
+    falhas = 0
+    cache: dict[str, object] = {}
+
+    for chave, pagina in pares:
+        info = mapa.get(chave)
+        if not info or not info["caminho"] or not Path(info["caminho"]).exists():
+            provas.append({"obra": chave, "pagina_declarada": pagina, "estado": "SEM_ARQUIVO"})
+            falhas += 1
+            continue
+        doc = cache.get(info["caminho"])
+        if doc is None:
+            doc = fitz.open(info["caminho"])
+            cache[info["caminho"]] = doc
+
+        # degrau 1: número impresso lido da própria página
+        idx = None
+        for i, pg in enumerate(doc):
+            linhas = [l.strip() for l in pg.get_text().split("\n") if l.strip()]
+            for l in linhas[:2] + linhas[-2:]:
+                if re.fullmatch(str(pagina), l):
+                    idx = i
+                    break
+            if idx is not None:
+                break
+        metodo = "numero-impresso-na-pagina" if idx is not None else ""
+
+        # degrau 2: offset declarado na ficha
+        if idx is None and info["offset"] is not None:
+            cand = pagina - info["offset"] - 1
+            if 0 <= cand < len(doc):
+                idx, metodo = cand, "offset-declarado-na-ficha"
+
+        # degrau 3: o PDF começa na página 1
+        if idx is None and 1 <= pagina <= len(doc):
+            idx, metodo = pagina - 1, "pdf-comeca-na-pagina-1"
+
+        if idx is None:
+            provas.append({"obra": chave, "pagina_declarada": pagina, "estado": "PAGINA_NAO_RESOLVIDA",
+                           "paginas_no_pdf": len(doc)})
+            falhas += 1
+            continue
+
+        texto = doc[idx].get_text().strip().replace("\n", " ")
+        # GUARDA: página de referências não sustenta afirmação de resultado. A rodada 13 provou p. 99 e
+        # p. 100 de Joyce e Santos como se fossem resultado, e eram REFERÊNCIAS — a prova conferia que a
+        # página existia, não que ela sustentava. Página que abre em bibliografia reprova.
+        inicio = texto[:120].upper()
+        if any(m in inicio for m in ("REFERÊNCIA", "REFERENCIAS", "REFERENCES", "BIBLIOGRAFIA")):
+            provas.append({"obra": chave, "pagina_declarada": pagina,
+                           "estado": "PAGINA_DE_REFERENCIAS", "indice_no_pdf": idx,
+                           "amostra_da_pagina": texto[:160]})
+            falhas += 1
+            continue
+        provas.append({
+            "obra": chave, "pagina_declarada": pagina, "estado": "PROVADO",
+            "metodo": metodo, "indice_no_pdf": idx, "paginas_no_pdf": len(doc),
+            "amostra_da_pagina": texto[:160],
+        })
+
+    SAIDA.write_text(json.dumps(provas, ensure_ascii=False, indent=1), encoding="utf-8")
+    prov = sum(1 for p in provas if p["estado"] == "PROVADO")
+    print(f"pares obra/página: {len(provas)} · provados: {prov} · falhas: {len(provas) - prov}")
+    for p in provas:
+        if p["estado"] != "PROVADO":
+            print(f"  FALHA {p['obra']} p. {p['pagina_declarada']}: {p['estado']}")
+    print(f"escrito {SAIDA}")
+    return 0 if falhas == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

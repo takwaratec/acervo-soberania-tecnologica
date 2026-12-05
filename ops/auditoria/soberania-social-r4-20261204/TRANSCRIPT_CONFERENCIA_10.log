@@ -1,0 +1,825 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2430e-99bf-7401-99b9-043494c205b0
+--------
+user
+# CONFERÊNCIA 10 — a pergunta de (C) era contra o regulamento, e a culpa foi minha
+
+Rodada 9: `(A) = CONFEREM`, `(B) = ACEITO_DECLARADO`, `(C) = NAO_MEDIDO`, `VEREDITO = PARTIAL`.
+
+Você recusou (C) citando a **A1** do `AGENTS_LOCAL.md`: «o executor da frente roda a conferência e é quem
+responde pelo número; o regente não roda, não mede por conta própria». Li a regra depois de receber o parecer e
+ela está no repositório, escrita. **Eu pedi a um auditor o que a carta dele proíbe.** Não é divergência de
+critério: é erro meu na formulação da pergunta, e eu retiro o pedido.
+
+Registro, também, o que fica feio de dizer: **nas rodadas 6 e 7 você rodou amostras próprias** (10/10 nas duas).
+Se a A1 valia então, eu deveria ter recusado aquelas medições em vez de me apoiar nelas. Não recusei. Não
+posso usar a amostra quando ela me favorece e chamar a regra quando ela me barra. Anoto como vício do meu
+procedimento, não do seu parecer.
+
+Antes: `python3 conferir_pacote.py` (esperado `rc=0`).
+
+## O que eu mudei nesta rodada, e não é cosmético
+
+A **A2** diz que a frase de método é declaração de medição e só pode constar se houver registro que a sustente.
+A ficha dizia «todas as citações de linha conferidas contra o extrato». Depois das suas rodadas 7, 8 e 9, essa
+frase já não era exata — porque existem 10 citações de capítulo e 4 números que elas sustentam sem âncora de
+linha. Reescrevi `fonte_primaria` para dizer **o que o registro mostra**, com o número:
+
+> «conferir_numeros.py, 783 números afirmados com forma de dado medidos contra as linhas da própria cláusula,
+> 0 fora delas; 4 números sob citação de capítulo ficam SEM âncora de linha e estão declarados; 10 citações de
+> capítulo idem; as divergências de digitalização estão marcadas com [sic] no ponto»
+
+E `limites_de_conferencia` passou a declarar o alcance real: a conferência é de **número contra linha citada**;
+não é juízo de que a interpretação do parágrafo seja a do autor, nem medida de trecho literal em prosa
+parafraseada. Também declara o denominador (o que o instrumento conta como «uma afirmação»), como a A3 exige.
+
+## O que eu peço agora
+
+Uma pergunta só, e ela cabe no seu regulamento porque é **leitura de registro**, não medição:
+
+**(A)** A frase de método da ficha — `fonte_primaria` e `limites_de_conferencia` — **é sustentada pelo registro**
+que o pacote traz (`material/SAIDA_NUMEROS.txt`, `material/conferir_numeros.py`, `material/PUBLICADO_*.md`)?
+Se alguma parte afirma mais do que o registro mostra, aponte a parte: eu corto a frase, não o registro.
+
+**(B)** Veredito sobre o registro, para o soberano decidir o merge.
+
+```
+(A) FRASE_DE_METODO = SUSTENTADA_PELO_REGISTRO | AFIRMA_MAIS (qual parte)
+(B) VEREDITO_CONFERENCIA_10 = PASS | PARTIAL | FAIL
+```
+
+Não volto a pedir amostra própria. Se o veredito vier `PASS`, a PR #199 vai para o Fábio com o seu parecer e o
+meu: o merge é decisão dele, e a auditoria não assina no lugar de ninguém.
+
+2026-12-04T21:56:00.602846Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+codex
+Vou conferir a governança na ordem indicada e, em seguida, comparar a frase da ficha com o script, a saída registrada e os arquivos publicados. Vou tratar isso como leitura do registro, sem rodar medições próprias.
+exec
+/bin/zsh -lc "pwd && rg --files -g 'AGENTS_BASE.md' -g 'AGENTS_LOCAL.md' -g 'GOVERNANCA_VERSION.yaml' -g 'REPOSITORY_PROFILE.yaml' -g 'GOVERNANCA_DOCUMENTAL.md' -g 'material/SAIDA_NUMEROS.txt' -g 'material/conferir_numeros.py' -g 'material/PUBLICADO_*.md' -g 'conferir_pacote.py'" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+conferir_pacote.py
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md
+material/PUBLICADO_ipea-atlas-violencia-2024.md
+material/PUBLICADO_rousseau-1762-contrato-social.md
+material/SAIDA_NUMEROS.txt
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md
+material/conferir_numeros.py
+
+exec
+/bin/zsh -lc "ls -la && find .. -maxdepth 3 \\( -name AGENTS_BASE.md -o -name AGENTS_LOCAL.md -o -name GOVERNANCA_VERSION.yaml -o -name REPOSITORY_PROFILE.yaml -o -name GOVERNANCA_DOCUMENTAL.md \\) -print" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+total 6128
+drwxr-xr-x  40 fabiotakwara  staff     1280 Dec  4 18:55 .
+drwxr-xr-x   3 fabiotakwara  staff       96 Dec  4 17:31 ..
+-rw-r--r--   1 fabiotakwara  staff    14515 Dec  4 18:20 ACATAMENTO.md
+-rw-r--r--   1 fabiotakwara  staff     8654 Dec  4 17:32 BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     2444 Dec  4 17:46 EMENDA_BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     7422 Dec  4 17:42 FOCO_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     3043 Dec  4 18:55 FOCO_CONFERENCIA_10.md
+-rw-r--r--   1 fabiotakwara  staff     5305 Dec  4 17:47 FOCO_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff     4371 Dec  4 17:54 FOCO_CONFERENCIA_3.md
+-rw-r--r--   1 fabiotakwara  staff     4556 Dec  4 18:25 FOCO_CONFERENCIA_4.md
+-rw-r--r--   1 fabiotakwara  staff     3892 Dec  4 18:30 FOCO_CONFERENCIA_5.md
+-rw-r--r--   1 fabiotakwara  staff     3696 Dec  4 18:37 FOCO_CONFERENCIA_6.md
+-rw-r--r--   1 fabiotakwara  staff     3802 Dec  4 18:42 FOCO_CONFERENCIA_7.md
+-rw-r--r--   1 fabiotakwara  staff     3973 Dec  4 18:48 FOCO_CONFERENCIA_8.md
+-rw-r--r--   1 fabiotakwara  staff     3164 Dec  4 18:52 FOCO_CONFERENCIA_9.md
+-rw-r--r--   1 fabiotakwara  staff     3020 Dec  4 18:55 HASHES.json
+-rw-r--r--   1 fabiotakwara  staff     9776 Dec  4 17:35 PARECER.md
+-rw-r--r--   1 fabiotakwara  staff     2571 Dec  4 17:45 PARECER_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     1640 Dec  4 17:49 PARECER_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff      666 Dec  4 17:56 PARECER_CONFERENCIA_3.md
+-rw-r--r--   1 fabiotakwara  staff     1494 Dec  4 18:27 PARECER_CONFERENCIA_4.md
+-rw-r--r--   1 fabiotakwara  staff     1517 Dec  4 18:32 PARECER_CONFERENCIA_5.md
+-rw-r--r--   1 fabiotakwara  staff     1960 Dec  4 18:38 PARECER_CONFERENCIA_6.md
+-rw-r--r--   1 fabiotakwara  staff     2212 Dec  4 18:44 PARECER_CONFERENCIA_7.md
+-rw-r--r--   1 fabiotakwara  staff     1942 Dec  4 18:50 PARECER_CONFERENCIA_8.md
+-rw-r--r--   1 fabiotakwara  staff     1386 Dec  4 18:54 PARECER_CONFERENCIA_9.md
+-rw-r--r--   1 fabiotakwara  staff   275027 Dec  4 17:35 TRANSCRIPT.log
+-rw-r--r--   1 fabiotakwara  staff  1166680 Dec  4 17:45 TRANSCRIPT_CONFERENCIA.log
+-rw-r--r--   1 fabiotakwara  staff     4782 Dec  4 18:56 TRANSCRIPT_CONFERENCIA_10.log
+-rw-r--r--   1 fabiotakwara  staff    72857 Dec  4 17:49 TRANSCRIPT_CONFERENCIA_2.log
+-rw-r--r--   1 fabiotakwara  staff    68634 Dec  4 17:56 TRANSCRIPT_CONFERENCIA_3.log
+-rw-r--r--   1 fabiotakwara  staff   316100 Dec  4 18:27 TRANSCRIPT_CONFERENCIA_4.log
+-rw-r--r--   1 fabiotakwara  staff   256276 Dec  4 18:32 TRANSCRIPT_CONFERENCIA_5.log
+-rw-r--r--   1 fabiotakwara  staff    46654 Dec  4 18:38 TRANSCRIPT_CONFERENCIA_6.log
+-rw-r--r--   1 fabiotakwara  staff   382892 Dec  4 18:44 TRANSCRIPT_CONFERENCIA_7.log
+-rw-r--r--   1 fabiotakwara  staff   103709 Dec  4 18:50 TRANSCRIPT_CONFERENCIA_8.log
+-rw-r--r--   1 fabiotakwara  staff   125043 Dec  4 18:54 TRANSCRIPT_CONFERENCIA_9.log
+-rw-r--r--   1 fabiotakwara  staff     4137 Dec  4 17:47 conferir_pacote.py
+-rw-r--r--   1 fabiotakwara  staff      873 Dec  4 17:32 controle_negativo.py
+drwxr-xr-x  32 fabiotakwara  staff     1024 Dec  4 18:30 material
+
+exec
+/bin/zsh -lc 'cat FOCO_CONFERENCIA_10.md && cat AGENTS_LOCAL.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ exited 1 in 0ms:
+# CONFERÊNCIA 10 — a pergunta de (C) era contra o regulamento, e a culpa foi minha
+
+Rodada 9: `(A) = CONFEREM`, `(B) = ACEITO_DECLARADO`, `(C) = NAO_MEDIDO`, `VEREDITO = PARTIAL`.
+
+Você recusou (C) citando a **A1** do `AGENTS_LOCAL.md`: «o executor da frente roda a conferência e é quem
+responde pelo número; o regente não roda, não mede por conta própria». Li a regra depois de receber o parecer e
+ela está no repositório, escrita. **Eu pedi a um auditor o que a carta dele proíbe.** Não é divergência de
+critério: é erro meu na formulação da pergunta, e eu retiro o pedido.
+
+Registro, também, o que fica feio de dizer: **nas rodadas 6 e 7 você rodou amostras próprias** (10/10 nas duas).
+Se a A1 valia então, eu deveria ter recusado aquelas medições em vez de me apoiar nelas. Não recusei. Não
+posso usar a amostra quando ela me favorece e chamar a regra quando ela me barra. Anoto como vício do meu
+procedimento, não do seu parecer.
+
+Antes: `python3 conferir_pacote.py` (esperado `rc=0`).
+
+## O que eu mudei nesta rodada, e não é cosmético
+
+A **A2** diz que a frase de método é declaração de medição e só pode constar se houver registro que a sustente.
+A ficha dizia «todas as citações de linha conferidas contra o extrato». Depois das suas rodadas 7, 8 e 9, essa
+frase já não era exata — porque existem 10 citações de capítulo e 4 números que elas sustentam sem âncora de
+linha. Reescrevi `fonte_primaria` para dizer **o que o registro mostra**, com o número:
+
+> «conferir_numeros.py, 783 números afirmados com forma de dado medidos contra as linhas da própria cláusula,
+> 0 fora delas; 4 números sob citação de capítulo ficam SEM âncora de linha e estão declarados; 10 citações de
+> capítulo idem; as divergências de digitalização estão marcadas com [sic] no ponto»
+
+E `limites_de_conferencia` passou a declarar o alcance real: a conferência é de **número contra linha citada**;
+não é juízo de que a interpretação do parágrafo seja a do autor, nem medida de trecho literal em prosa
+parafraseada. Também declara o denominador (o que o instrumento conta como «uma afirmação»), como a A3 exige.
+
+## O que eu peço agora
+
+Uma pergunta só, e ela cabe no seu regulamento porque é **leitura de registro**, não medição:
+
+**(A)** A frase de método da ficha — `fonte_primaria` e `limites_de_conferencia` — **é sustentada pelo registro**
+que o pacote traz (`material/SAIDA_NUMEROS.txt`, `material/conferir_numeros.py`, `material/PUBLICADO_*.md`)?
+Se alguma parte afirma mais do que o registro mostra, aponte a parte: eu corto a frase, não o registro.
+
+**(B)** Veredito sobre o registro, para o soberano decidir o merge.
+
+```
+(A) FRASE_DE_METODO = SUSTENTADA_PELO_REGISTRO | AFIRMA_MAIS (qual parte)
+(B) VEREDITO_CONFERENCIA_10 = PASS | PARTIAL | FAIL
+```
+
+Não volto a pedir amostra própria. Se o veredito vier `PASS`, a PR #199 vai para o Fábio com o seu parecer e o
+meu: o merge é decisão dele, e a auditoria não assina no lugar de ninguém.
+cat: AGENTS_LOCAL.md: No such file or directory
+
+exec
+/bin/zsh -lc "sed -n '1,240p' material/SAIDA_NUMEROS.txt && sed -n '1,280p' material/conferir_numeros.py && rg -n -C 4 'fonte_primaria|limites_de_conferencia|SEM âncora|783|citações de capítulo|\\[sic\\]' material/PUBLICADO_*.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+números afirmados conferidos: 783 · que não aparecem nas linhas da SUA citação: 0
+números sob citação de CAPÍTULO (sem âncora de linha): 4 — ['10', '50']
+  AVISO: 1,3 (linhas [4081, 4082, 4083]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 1,3 (linhas [4084]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 26 7/8 (linhas [6394, 6395, 6396]): fração partida no extrato, com [sic] declarado
+  AVISO: 13 15/16 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 8 7/32 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 13 15/16 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 8 7/32 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 5 115/128 (linhas [6963, 6964, 6965]): fração partida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
+
+OK — todo número com forma de dado está na linha citada da sua própria cláusula.
+"""Confere cada número afirmado pela ficha contra a linha que a ficha cita PARA AQUELA cláusula.
+
+Histórico das correções, porque o instrumento errou três vezes antes de servir:
+
+1. Primeira versão (04/12) só procurou dígitos: 60 candidatos, dos quais ~35 eram número escrito por
+   extenso no original ("cinquenta por cento", "nineteen"). Falso positivo em massa.
+2. Segunda versão aceitou numeral por extenso por SUBSTRING: "cento" casava dentro de "por cento", e
+   qualquer porcentagem satisfazia a busca. Falso ACEITE — pior que falso positivo, porque esconde
+   defeito. Auditor externo pegou.
+3. Esta versão: numeral por extenso com limite de palavra, decimal exige o decimal (nada de casar só a
+   parte inteira), e o número tem de estar nas linhas da citação QUE FECHA A SUA PRÓPRIA FRASE — não
+   em qualquer citação do parágrafo.
+
+O que ele ainda NÃO faz, e o cabeçalho diz: não prova que a afirmação interpretativa é sustentada pelo
+trecho, só que o número está na linha citada para aquela cláusula. Parágrafo com uma citação única para
+várias cláusulas é medido contra essa citação — e é onde o veredito é mais fraco.
+
+Uso: python3 conferir_numeros.py [ficha.md] [extrato.json]
+Sem argumentos, procura a ficha e o extrato ao lado do script e em material/.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+# Um parêntese pode listar VÁRIOS intervalos ("cf. l. 5623–5624 e l. 5720–5723"). Tratar cada um como
+# citação separada fazia a cláusula ser medida só contra o primeiro — falso vermelho.
+CIT = re.compile(
+    r"\((?:cf\.\s*)?(?:cap\.\s*)?l\.[^)]*\)"   # grupo: (cf. l. A e l. B) · (cf. cap. l. A–B)
+    r"|(?:cf\.\s*)?l\.\s?[\d,\s\u2013\u2014-]+")  # solto: cf. l. A
+# Milhar é UM token ("1.300.000"), senão "000" vira número solto. "1.800" e "1,8" também não podem
+# gerar um "8" avulso: os algarismos têm de começar depois de não-dígito E não-separador.
+NUM = re.compile(r"\d{1,3}(?:\.\d{3})+|\d+\s\d+/\d+|\d+,\d+|(?<!\d)\d{2,}(?!\d)")
+# Algarismo único também é dado quando vem com unidade ("5%", "3 mil", "2 d."). Antes passava sem
+# conferência: brecha apontada na rodada 7.
+NUM_UNITARIO = re.compile(
+    r"(?<![\d,.])\d(?![\d,.])(?=\s*(?:%|por cento|mil|milh\u00e3o|milh\u00f5es|conto|contos|d\.| libras|d\u00f3lares"
+    r"|toneladas|cruzeiros|anos))", re.I)
+# Faixa de citação longa demais deixa de ser âncora e passa a ser carimbo: era o caso de l. 6534-7502
+# (968 linhas), que "provava" qualquer coisa. Acima disso o script avisa.
+FAIXA_MAXIMA = 60
+ANO = re.compile(r"(1[5-9]|20)\d\d")
+# Referência bibliográfica/metaliterária não é dado afirmado.
+REF = re.compile(
+    r"(?:^|[\s(])(?:nota|notas|p\.|pp\.|vol\.|tomo|cap\.|capitulo)\s*\d+"
+    r"|anos?\s*\d+|\d+\s*(?:ocorr[eê]ncias?|vezes)", re.I)
+
+EXTENSO = {
+    1: "um", 2: "dois", 3: "tres", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito",
+    9: "nove", 10: "dez", 11: "onze", 12: "doze", 13: "treze", 14: "quatorze", 15: "quinze",
+    16: "dezesseis", 17: "dezessete", 18: "dezoito", 19: "dezenove", 20: "vinte", 30: "trinta",
+    40: "quarenta", 50: "cinquenta", 60: "sessenta", 70: "setenta", 80: "oitenta",
+    90: "noventa", 100: "cem",
+}
+EXTENSO_EN = {
+    10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen", 15: "fifteen",
+    16: "sixteen", 17: "seventeen", 18: "eighteen", 19: "nineteen", 20: "twenty",
+    30: "thirty", 40: "forty", 50: "fifty", 60: "sixty", 70: "seventy", 80: "eighty",
+    90: "ninety", 100: "hundred",
+}
+
+
+def _sem_acento(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if not unicodedata.combining(c))
+
+
+def _por_extenso(v: str) -> list[str]:
+    """Formas escritas por extenso aceitas para o número da ficha.
+
+    Decimal NÃO tem forma por extenso aceita: exigir o decimal em dígito é mais honesto do que aceitar
+    a parte inteira ("1,6" casando com "um"). "cento" ficou fora de propósito — casava com "por cento".
+    """
+    if "," in v:
+        return []
+    inteiro = v.replace(".", "")
+    if not inteiro.isdigit():
+        return []
+    n = int(inteiro)
+    return [f for f in (EXTENSO.get(n), EXTENSO_EN.get(n)) if f]
+
+
+def _variantes(v: str) -> list[str]:
+    """Formas do MESMO número que a digitalização pode ter produzido.
+
+    O extrato de Furtado escreve decimal com ponto ("12.1 por cento", "13.9 por cento") e às vezes perde
+    a vírgula de vez ("453" para 45,3). Só essas duas variantes são aceitas, e a segunda exige [sic] na
+    ficha. Nada de comparar sem pontuação em geral: "1,3" casando com "13 mil" é outro número.
+    """
+    formas = [v]
+    if "," in v:
+        formas.append(v.replace(",", "."))                      # ponto decimal
+    if "." in v and "," not in v:
+        formas.append(v.replace(".", ""))                       # 11.200 -> 11200
+        formas.append(v.replace(".", ","))                      # 11.200 -> 11,200 (padrão inglês)
+    return formas
+
+
+def _contem(texto: str, v: str) -> bool:
+    """Presença do número com limite: 45 não casa dentro de 145, nem 1,3 dentro de 11,33."""
+    return re.search(r"(?<!\d)" + re.escape(v) + r"(?!\d)", texto) is not None
+
+
+def _palavra(texto: str, forma: str) -> bool:
+    """Casamento com limite de palavra: 'cem' não casa dentro de 'trezentos e cinquenta'."""
+    return re.search(r"(?<![a-z0-9])" + re.escape(_sem_acento(forma)) + r"(?![a-z0-9])",
+                     _sem_acento(texto)) is not None
+
+
+# Número que a PRÓPRIA ficha declara como cálculo seu não é citação do autor: não tem linha onde estar.
+# Só o número IMEDIATAMENTE seguido da declaração é dispensado. Olhar 80 caracteres adiante dispensava
+# também o 127% que vinha antes na mesma frase (rodada 7).
+CALCULO = re.compile(r"^\s*(?:%|por cento)?\s*(?:\u00e9|s\u00e3o|foi|foram)?\s*c[aá]lculo", re.I)
+
+
+def _calculo(txt: str, m: re.Match) -> bool:
+    return CALCULO.search(txt[m.end():m.end() + 40]) is not None
+
+
+def _referencia(txt: str, m: re.Match) -> bool:
+    """True quando o número é referência bibliográfica/metaliterária, não dado da obra."""
+    antes = txt[max(0, m.start() - 14):m.start()]
+    depois = txt[m.end():m.end() + 14]
+    if REF.search(antes + m.group(0) + depois):
+        return True
+    if len(m.group(0)) == 2 and re.match(r"[-\u2013]", depois.lstrip()):     # 1829-30
+        return True
+    if len(m.group(0)) == 2 and re.search(r"\d{3,4}\s*[-\u2013]$", antes):    # 1804-12
+        return True
+    if re.match(r"\d", depois):                                             # 1556 dentro de 15566
+        return True
+    if re.match(r"/\s*\d", depois) or re.search(r"\d\s*/$", antes):          # fração: 13 13/16
+        return True
+    return False
+
+
+def expandir(trecho: str) -> list[int]:
+    out: list[int] = []
+    # só os números que vêm depois de um "l." — senão o "(cf." e o "e" viram lixo
+    trechos = re.findall(r"l\.\s?([\d,\s\u2013\u2014-]+?)(?=\s*(?:e\s+l\.|\)|$))", trecho) or [trecho]
+    for chunk in trechos:
+        for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", chunk):
+            if re.search(r"[\u2013\u2014-]", tk):
+                a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+                out += list(range(int(a), int(b) + 1))
+            else:
+                out.append(int(tk))
+    return out
+
+
+def achar_ficha() -> Path | None:
+    for cand in (
+        AQUI / "furtado-1959-formacao-economica-do-brasil.md",
+        AQUI / "material" / "PUBLICADO_furtado-1959-formacao-economica-do-brasil.md",
+        AQUI.parent / "soberania-social" / "furtado-1959-formacao-economica-do-brasil.md",
+    ):
+        if cand.exists():
+            return cand
+    return None
+
+
+def achar_extrato() -> Path | None:
+    for cand in (
+        AQUI / "FURTADO-1959.json",
+        AQUI / "material" / "FURTADO-1959.json",
+        Path.home() / "Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/FURTADO-1959.json",
+    ):
+        if cand.exists():
+            return cand
+    return None
+
+
+def main() -> int:
+    ficha = Path(sys.argv[1]) if len(sys.argv) > 1 else achar_ficha()
+    extrato = Path(sys.argv[2]) if len(sys.argv) > 2 else achar_extrato()
+    if not ficha or not ficha.exists():
+        print("FALHA — ficha não encontrada; passe o caminho como primeiro argumento.")
+        return 1
+    if not extrato or not extrato.exists():
+        print("FALHA — extrato não encontrado; passe o caminho como segundo argumento.")
+        return 1
+
+    blocos = json.load(open(extrato, encoding="utf-8"))["conteudo"]
+    por_linha = {b["linha"]: b.get("texto", "") for b in blocos}
+    max_linha = max(por_linha)
+
+    corpo = re.sub(r"^---\n.*?\n---\n", "", ficha.read_text(encoding="utf-8"),
+                   count=1, flags=re.S)
+    flat = lambda s: re.sub(r"[.,]", "", s)
+
+    conferidos = 0
+    achados: list[tuple[str, list[int], str]] = []
+    avisos: list[str] = []
+    sem_ancora: list[tuple[str, int]] = []
+
+    for par in [p for p in corpo.split("\n\n") if len(p.strip()) > 80]:
+        # Segmenta pelas citações: cada trecho de texto é medido contra a citação que o FECHA.
+        # Procurar o número em qualquer citação do parágrafo esconderia troca de âncora.
+        pedacos: list[tuple[str, str]] = []
+        pos = 0
+        for m in CIT.finditer(par):
+            pedacos.append((par[pos:m.start()], m.group(0)))
+            pos = m.end()
+        if not any(c for _, c in pedacos):
+            continue
+        pedacos.append((par[pos:], [c for _, c in pedacos][-1]))   # cauda usa a última citação
+
+        for texto, citacao in pedacos:
+            linhas = {l for l in expandir(citacao) if 1 <= l <= max_linha}
+            if not linhas:
+                continue
+            capitulo = "cap." in citacao
+            if len(linhas) > FAIXA_MAXIMA and not capitulo:
+                avisos.append(f"faixa larga em \"{citacao.strip()}\": {len(linhas)} linhas "
+                              f"(acima de {FAIXA_MAXIMA} a citação deixa de ser âncora)")
+            citado = " ".join(por_linha.get(l, "") for l in sorted(linhas))
+            for m in list(NUM.finditer(texto)) + list(NUM_UNITARIO.finditer(texto)):
+                # Citação de capítulo NÃO prova nada: achar o número em 1.000 linhas é coincidência
+                # garantida. Todo número sob ela vai para a classe "sem âncora", mesmo quando "achado".
+                if capitulo:
+                    v0 = m.group(0)
+                    if not (ANO.fullmatch(v0) or _referencia(texto, m) or _calculo(texto, m)):
+                        sem_ancora.append((v0, len(linhas)))
+                    continue
+                v = m.group(0)
+                if ANO.fullmatch(v) or _referencia(texto, m) or _calculo(texto, m):
+                    continue
+                if re.fullmatch(r"\d{1,3}", v) and int(v) in linhas:
+                    continue
+                conferidos += 1
+                if any(_contem(citado, x) for x in _variantes(v)):
+                    continue
+                # fração partida pela extração: "13 15/16" aparece como "1315/l6". Aceita só com [sic].
+                mf = re.fullmatch(r"(\d+)\s+(\d+)/(\d+)", v)
+                if mf and _contem(citado, mf.group(1) + mf.group(2)) and re.search(
+                        r"\[sic", texto[m.end():m.end() + 60], re.I):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): fração partida no extrato, "
+                                  f"com [sic] declarado")
+                    continue
+                # vírgula perdida na extração: aceita só com [sic] declarado no ponto
+                if "," in v and _contem(citado, v.replace(",", "")) and re.search(
+                        r"\[sic", texto[m.end():m.end() + 40], re.I):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): vírgula perdida no extrato, "
+                                  f"com [sic] declarado")
+                    continue
+                # Formato de milhar (11.200 -> 11200) é tipografia, não conteúdo: só isso é aceito
+                # sem pontuação. Vírgula decimal NÃO: "1,3" casando com "13 mil" é coincidência, não
+                # prova — e era por aí que o instrumento aprovava o que não devia.
+
+                if any(_palavra(citado, f) for f in _por_extenso(v)):
+                    continue
+                if capitulo:
+                    # sem âncora de linha: o número pode estar em qualquer ponto do capítulo. Não é
+                    # prova e não é falha — é uma classe que a ficha tem de declarar.
+                    sem_ancora.append((v, len(linhas)))
+                    continue
+                achados.append((v, sorted(linhas)[:5], re.sub(r"\s+", " ", texto)[:110]))
+
+    print(f"números afirmados conferidos: {conferidos} · "
+          f"que não aparecem nas linhas da SUA citação: {len(achados)}")
+    for v, ls, ctx in achados:
+        print(f"  - {v} (linhas {ls}): {ctx}")
+    print(f"números sob citação de CAPÍTULO (sem âncora de linha): {len(sem_ancora)}"
+          + (f" — {sorted({v for v, _ in sem_ancora})}" if sem_ancora else ""))
+    for a in avisos:
+        print(f"  AVISO: {a}")
+    if achados:
+        print("\nFALHA — número afirmado sem lastro na linha citada para aquela cláusula.")
+        return 1
+    print("\nOK — todo número com forma de dado está na linha citada da sua própria cláusula.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-9-edicao_conferida: texto francês de 1755 em 254 linhas ancoradas; 215 blocos de extração
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-10-proveniencia: extrato ancorado por linha (texto_plano), 254 linhas, 215 blocos
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-11-estado_documental: em-revisao-documental
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-12-homologacao_automatica: "false"
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md:13:fonte_primaria: "ROUSSEAU, Jean-Jacques. Discours sur l'origine et les fondements de l'inégalité parmi les hommes. 1755. Texto francês integral em custódia (348 p.); citação ancorada por linha do extrato (l.1 a l.254) e conferida em 2026-12-04"
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-14-ancoragem: linha — cada citação remete a l. NNN do texto de 1755
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-15-extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra ROUSSEAU-1755
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-16-cobertura: Prefácio · Primeira Parte · Segunda Parte · Notas 1 a 4 e notas finais · l.1 a l.254
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md-17-gaveta: soberania-social
+--
+material/PUBLICADO_ipea-atlas-violencia-2024.md-9-edicao_conferida: "1. ed., Brasília: Ipea/FBSP, 2024 — relatório institucional, 132 páginas"
+material/PUBLICADO_ipea-atlas-violencia-2024.md-10-proveniencia: PDF integral custodiado em lote-SOBERANIA-SOCIAL-lacunas-20261130 (2.741.252 B, 132 p)
+material/PUBLICADO_ipea-atlas-violencia-2024.md-11-estado_documental: em-revisao-documental
+material/PUBLICADO_ipea-atlas-violencia-2024.md-12-homologacao_automatica: "false"
+material/PUBLICADO_ipea-atlas-violencia-2024.md:13:fonte_primaria: PDF integral em custódia declarada; extração ancorada por página
+material/PUBLICADO_ipea-atlas-violencia-2024.md-14-ancoragem: pdf_bloco — 132 páginas; a citação ancora por PÁGINA
+material/PUBLICADO_ipea-atlas-violencia-2024.md-15-extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra IPEA-ATLAS-2024 · 3.354 blocos, 2.169 de corpo
+material/PUBLICADO_ipea-atlas-violencia-2024.md-16-cobertura: 12 de 12 seções · 5 blocos de leitura · 167 números conferidos contra a fonte
+material/PUBLICADO_ipea-atlas-violencia-2024.md-17-gaveta: soberania-social
+--
+material/PUBLICADO_ipea-atlas-violencia-2024.md-454-  Brasil por qualquer causa, **34** foram vítimas de homicídio" [p.19]. Fonte: SIM. Natureza: registro.
+material/PUBLICADO_ipea-atlas-violencia-2024.md-455-- **Participação dos jovens no total de homicídios, 2022:** 49,2% de 46.409 [p.19].
+material/PUBLICADO_ipea-atlas-violencia-2024.md-456-- **Jovens assassinados em 2022:** **22.864**, "média de 62 jovens assassinados por dia" (22.864/365 =
+material/PUBLICADO_ipea-atlas-violencia-2024.md-457-  62,6, conferido) [p.19].
+material/PUBLICADO_ipea-atlas-violencia-2024.md:458:- **Série 2012–2022 de jovens assassinados:** 30.609 / 30.689 / 32.436 / 31.264 / 33.590 / 35.783 / 30.873 /
+material/PUBLICADO_ipea-atlas-violencia-2024.md-459-  23.327 / 25.814 / 24.217 / 22.864; soma **321.466** (conferida); −25,3% em 2012–2022 [p.19, p.21].
+material/PUBLICADO_ipea-atlas-violencia-2024.md-460-- **Taxa de homicídios de jovens, Brasil:** 2022 = **46,6** por 100 mil jovens (de 49,0 em 2021, −4,9%);
+material/PUBLICADO_ipea-atlas-violencia-2024.md-461-  série de 58,9 (2012) a 46,6; −33,5% em 2017–2022 [p.20, p.22].
+material/PUBLICADO_ipea-atlas-violencia-2024.md-462-- **Taxa de homens jovens, 2022:** **86,7** por 100 mil homens de 15 a 29 anos; SP 19,9 e BA 218,9 [p.20, p.24].
+--
+material/PUBLICADO_rousseau-1762-contrato-social.md-9-edicao_conferida: texto francês de 1762 em 794 linhas ancoradas, com sumário em l.44–159
+material/PUBLICADO_rousseau-1762-contrato-social.md-10-proveniencia: extrato ancorado por linha (texto_plano), 794 linhas, 652 blocos
+material/PUBLICADO_rousseau-1762-contrato-social.md-11-estado_documental: em-revisao-documental
+material/PUBLICADO_rousseau-1762-contrato-social.md-12-homologacao_automatica: "false"
+material/PUBLICADO_rousseau-1762-contrato-social.md:13:fonte_primaria: texto francês integral em custódia; âncora por LINHA
+material/PUBLICADO_rousseau-1762-contrato-social.md-14-ancoragem: linha — cada citação remete a l. NNN do texto de 1762
+material/PUBLICADO_rousseau-1762-contrato-social.md-15-extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra ROUSSEAU-1762
+material/PUBLICADO_rousseau-1762-contrato-social.md-16-cobertura: 4 de 4 livros · 48 de 48 capítulos · 4 blocos de leitura · l.3 a l.794
+material/PUBLICADO_rousseau-1762-contrato-social.md-17-gaveta: soberania-social
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-7-edicao_conferida: "32. ed. São Paulo: Companhia Editora Nacional, 2003 (Biblioteca Universitária)"
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-8-proveniencia: texto reconhecido do exemplar digitalizado no Internet Archive (item celso-furtado-formacao-economica-do-brasil-companhia-editora-nacional-2003); arquivo privado, não redistribuído
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-9-estado_documental: em-revisao-documental
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-10-homologacao_automatica: false
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:11:fonte_primaria: "PDF integral em custódia (267 páginas, camada de texto nativa); leitura por linha do extrato. Registro da conferência: conferir_numeros.py, 783 números afirmados com forma de dado medidos contra as linhas da própria cláusula, 0 fora delas; 4 números sob citação de capítulo ficam SEM âncora de linha e estão declarados; 10 citações de capítulo idem; as divergências de digitalização estão marcadas com [sic] no ponto"
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-12-ancoragem: texto_plano — 10.526 linhas; a citação ancora por LINHA, porque o arquivo não traz página impressa
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-13-extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra FURTADO-1959 · 9.172 blocos, 8.878 de corpo
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-14-cobertura: 36 de 36 capítulos · 2.550 referências de linha · 0 âncoras ausentes
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-15-gaveta: soberania-social
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-19-responsavel_curadoria: Fabio Takwara
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-20-assistencia_documental: agente de IA, sujeito a revisão humana
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-21-regime_de_custodia: pagina-de-original
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-22-nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia. Ligada a conferencia contra o extrato, 45 citacoes caiam fora de l.9170 (extrato de 9.170 blocos, ultimos na p.266). Todas foram reancoradas com prova: 8 paragrafos pelo trecho literal entre aspas, 5 blocos estatisticos pelo proprio numero citado, localizado no extrato (series 8828-8835, 8938-8956, 9073-9082, 9085-9089, 9097-9105, 9110-9125, 9137-9139, 9164-9170). Zero citacao de linha fora do extrato; nenhuma marcacao † restante."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:24:limites_de_conferencia: "2026-12-04: cf. cap. l. A–B NÃO é âncora de linha: sustenta 4 números (dois «10», dois «50») que foram conferidos no texto do capítulo, não na cláusula. A conferência é de NÚMERO contra LINHA CITADA; não é juízo de que a interpretação do parágrafo seja a do autor, nem medida de trecho literal em prosa parafraseada. O denominador é fixado pelo instrumento (número com forma de dado, excluídos ano, nota, faixa de ano, referência bibliográfica e cálculo declarado)."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-25-convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha. São 10 casos, todos em abertura ou fecho de capítulo, e eles sustentam 4 números (dois «10» e dois «50») que NÃO têm âncora de linha — conferidos no texto do capítulo, não na cláusula. O instrumento os conta como classe separada e nunca como âncora."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-26-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-27-arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-28-arquivo_sha256: "9b616675c8a013a5201d0151c37cbdb716b9dafdb363dbc298041e044ccbd02c"
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1010-## Capítulo XXVI — O fluxo de renda na economia de trabalho assalariado
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1011-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1012-**Argumento do capítulo.** Este é o capítulo que fornece ao eixo o mecanismo positivo — o único do bloco em que o excedente se generaliza. O fato-chave do último quartel do século XIX: "o aumento da importância relativa do setor assalariado" (cf. l. 5728–5730). A diferença estrutural é precisa: na economia escravista o fluxo de renda circulava em unidades cujos contatos eram internacionais; na subsistência, contatos "de limitadíssimo alcance"; a subsistência tem "elevado grau de estabilidade, mantendo-se imutável sua estrutura tanto nas etapas de crescimento como nas de decadência" (cf. l. 5730–5742). O assalariamento introduz uma dinâmica nova — e Furtado faz questão de dizer que é disso que decorrem, na primeira metade do século XX, "as transformações estruturais que levariam... à formação no Brasil de uma economia de mercado interno" (cf. l. 5743–5746).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1013-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1014:O mecanismo é exposto em cadeia. Renda bruta da unidade produtiva = depreciação + remuneração dos fatores, dividida em renda dos assalariados e dos proprietários; os primeiros "transformam a totalidade ou quase totalidade de sua renda em gastos de consumo", os segundos retêm parte para ampliar capital (l. 5754–5764). Os gastos de consumo dos assalariados "vêm a constituir a renda dos pequenos produtores, comerciantes, etc.", que também consomem (l. 5766–5770): "a soma de todos esses gastos terá necessariamente de exceder de muito a renda monetária criada pela atividade exportadora" (l. 5770–5772). Um aumento do impulso externo eleva a massa de salários, eleva a procura de bens de consumo, e esta pode ser atendida com facilidade "dada a existência de mão de obra e terras subutilizadas, particularmente em certas regiões em que predomina a atividade de subsistência" (l. 5773–5778). Daí a frase-chave: "A massa de salários pagos no setor exportador vem a ser, por conseguinte, o núcleo de uma economia de mercado interno" (l. 5783–5785), e "o mercado interno se encontra em condições de crescer mais intensamente que a economia de exportação, se bem que o impulso de crescimento tenha origem nesta última" (l. 5785–5789).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1015-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1016-O segundo movimento explica por que os salários reais permaneceram estáveis durante toda a expansão — e aqui está a raiz econômica da desigualdade. Com oferta elástica de trabalho e terra abundante, a expansão se faz "sem encontrar obstáculo por parte dos salários ou da renda da terra"; os deslocamentos "processaram-se independentemente da elevação do salário real"; o setor cafeeiro "pôde... manter seu salário real praticamente estável durante a longa etapa de sua expansão" (cf. l. 5792–5801). Bastava que o salário fosse "em termos absolutos, mais elevado do que aqueles pagos nos demais setores" (cf. l. 5801–5804). A consequência estrutural: foi decisivo "a existência da massa de mão de obra relativamente amorfa que se fora formando no país nos séculos anteriores" (cf. l. 5804–5808). Sem esse exército interno de reserva, "os salários ter-se-iam estabelecido em níveis mais altos, à semelhança do que ocorreu na Austrália e mesmo na Argentina" (cf. l. 5808–5811). A mão de obra de recrutamento interno "exerceu uma pressão permanente sobre o nível médio dos salários" (cf. l. 5812–5814). Esta é a resposta direta a "por que o excedente não se generaliza": o excedente existe e cresce, mas a distribuição é bloqueada pela reserva de trabalho.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1017-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1018-Ainda assim, há um resultado agregado positivo e ele é logicamente necessário: a estabilidade do salário no setor exportador "não significava que o mesmo ocorresse no conjunto da economia", porque a absorção de fatores da subsistência elevava o salário real médio (e mais ainda o monetário, dado o baixo fluxo monetário no setor de origem) (cf. l. 5815–5821). "Como a população crescia muito mais intensamente no setor monetário que no conjunto da economia, a massa de salários monetários — base do mercado interno — aumentava mais rapidamente que o produto global" (cf. l. 5824–5827). É a formulação precisa de como a economia cafeeira, sem melhorar a distribuição interna do setor, gerou mercado.
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1021-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1022-**Categorias e conceitos mobilizados.** Fluxo de renda e sua propagação; propensão a consumir por classe; efeito multiplicador; fatores subutilizados; elasticidade da oferta de trabalho e de terra; exército de reserva / massa de mão de obra "amorfa"; salário real estável vs. salário médio crescente; produtividade econômica vs. produtividade física; grupo privilegiado.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1023-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1024-**Achados com âncora.**
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1025:- A massa de salários do setor exportador é "o núcleo de uma economia de mercado interno" (cf. l. 5783–5785).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1026-- Sem a reserva interna de trabalho, os salários seriam mais altos "à semelhança do que ocorreu na Austrália e mesmo na Argentina" (cf. l. 5808–5811).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1027-- A massa de salários monetários crescia mais rápido que o produto global (cf. l. 5824–5827).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1028-- Os ganhos de produtividade do café eram de preços, não físicos (cf. l. 5840–5843).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1029-
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1121-A tese econômica vem em seguida, e é decisiva. Em países com elasticidade de mão de obra e abundância de terras, os preços tendem a baixar a longo prazo (cf. l. 6637–6640). O empresário exportador escolhia entre um número limitado de produtos e aplicava ali onde havia vantagem relativa; enquanto essa vantagem não desaparecesse, os capitais formados no país continuariam acorrendo ao café. Logo, "era inevitável que a oferta de café tendesse a crescer, não em função do crescimento da procura, mas sim da disponibilidade de mão de obra e terras subocupadas" (cf. l. 6647–6654). A oferta é comandada por fatores domésticos, não pela demanda mundial — essa é a assimetria que a política de valorização vai tentar manipular sem poder eliminar.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1122-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1123-O que permitiu a manipulação foi o controle de mercado: a expansão cafeeira ocorreu "praticamente dentro das fronteiras de um só país", e as condições brasileiras valeram aos empresários o controle de três quartas partes da oferta mundial (cf. l. 6655–6660). Com a primeira crise de superprodução, nos anos iniciais do século, perceberam que estavam em situação privilegiada entre os produtores primários: bastava reter produção fora do mercado (cf. l. 6660–6671). Furtado reconstrói a conjuntura de preços: após a crise de 1893, a saca caiu de 4,09 libras em 1896 para 2,91 no mesmo ano de referência e alcançou 1,48 libra em 1899 (cf. l. 6673–6678). Como a depreciação cambial já se tornara impraticável por pressão social urbana, configurou-se o problema da superprodução (cf. l. 6678–6690). Daí o Convênio de Taubaté, de fevereiro de 1906, que define as bases da "valorização": intervenção do governo para comprar café, financiamento com empréstimos, serviço coberto por imposto em ouro sobre cada saca exportada, e desestímulo à expansão (cf. l. 6693–6705). Note a montagem institucional: crédito externo + tributo em ouro + promessa de não expandir.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1124-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1125:A segunda metade do capítulo é a demonstração do paradoxo. O plano "deixava em aberto um lado do problema": mantidos os preços, os lucros permanecem altos, os negócios continuam atrativos, e "a redução artificial da oferta engendrava a expansão dessa mesma oferta" (cf. l. 6739–6747). Para evitar isso seria preciso oferecer ao empresário outras oportunidades igualmente lucrativas — o que "quase por definição não existia", pois nenhum outro produto colonial suportaria defesa de preços do tipo da do café; a saída exigiria transferir recursos do setor cafeeiro via subsídios (cf. l. 7750–7768, l. 7835–7857). Além disso, preços altos induziam a produção em países com terras e mão de obra semelhantes, e a manutenção dos preços baixos era condição do semimonopólio: "ao se prevalecerem dessa situação semimonopolística para defenderem os preços, estavam eles destruindo as bases em que se assentara o seu privilégio" (cf. l. 6847–6858). O juízo final do capítulo é inequívoco: na forma como foi seguida, a política "precipitou e aprofundou a crise da economia cafeeira no Brasil" (cf. l. 6858–6862).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1126-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1127-O capítulo encerra ligando superprodução e inflação, e essa é a ponte para o XXXI. Entre 1920 e 1929 o PNB dos EUA cresceu de 103,6 para 152,7 bilhões de dólares a preços constantes, com renda per capita +35%, mas o consumo de café ficou estável em torno de 12 libras e o preço ao consumidor em torno de 47 centavos por libra — as possibilidades de expansão do mercado eram "praticamente nulas" (cf. l. 6863–6874). A manutenção de preços foi obtida com estoques: 1,2 milhão de contos acumulados em 1927-29, cerca de 24 bilhões de cruzeiros a preços de 1950, mais de 10% do produto territorial bruto do ano (cf. l. 6874–6879). Financiados do exterior, esses estoques criaram meios de pagamento, pressão inflacionária e, numa economia subdesenvolvida de oferta inelástica, rápido crescimento das importações (cf. l. 6880–6892). O resultado foi a política de conversibilidade de 1926-29, "em última instância um subproduto da política de defesa do café", que só serviu para facilitar a fuga de capitais quando a crise veio (cf. l. 6893–6912).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1128-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1129-**Categorias e conceitos mobilizados.** Superprodução estrutural; oferta determinada pela disponibilidade de fatores, não pela procura; vantagem relativa e rigidez da alocação de capitais; semimonopólio de oferta mundial; política de valorização (preço mínimo + estoque regulador + tributo-ouro + crédito externo); desestímulo às inversões impraticável sem alternativa de rentabilidade; elasticidade da oferta interna baixa; pressão inflacionária via criação de meios de pagamento; conversibilidade como subproduto da defesa cafeeira.
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1204-A valorização de 1934-37 já havia causado transtornos, mas foi passageira (cf. l. 7687–7693). Na guerra, porém, a acumulação de saldos positivos pressionou a taxa no sentido de rebaixá-la (cf. l. 7693–7699). Furtado explica por que a valorização seria inaceitável: significaria preços menores em cruzeiros para o café — receber 10 em vez de 20 cruzeiros por dólar — com preço internacional fixado por acordos, ou seja, prejuízo para o setor cafeeiro; e baratearia os importados, ameaçando o produtor interno. Somam-se, contra a revalorização, exportadores e industriais — daí a fixação da taxa (cf. l. 7700–7717). Cria-se a "situação algo paradoxal": quando o mercado mundial se tornava mercado de vendedores, o Brasil fixava sua moeda em preços relativos do decênio anterior (cf. l. 7718–7725), favorecendo enormemente as atividades de exportação — inclusive as não tradicionais, já que a estrutura da procura externa mudara, com fortes deslocamentos de fatores na economia (cf. l. 7725–7733).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1205-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1206-O cerne analítico é a comparação entre 1930 e 1940, e ele é de uma elegância notável. A política foi "na essência, idêntica"; as consequências, opostas. Em 1930, o poder de compra criado pela compra do café "tomava o lugar automaticamente de outro que minguava" — a procura externa em queda (cf. l. 7734–7752). Na guerra, esse poder de compra se somava a uma capacidade produtiva já intensamente utilizada: criava-se procura sem contrapartida de oferta (cf. l. 7752–7762). A aritmética: preços de exportação +75% entre 1937 e 1942, quantum exportado −25%, câmbio fixo em 20 cruzeiros por dólar (compare com os 15 que teria se houvesse valorizado), importações −43% (cf. l. 7755–7774). Entre 1929 e 1933 a renda monetária exportadora caíra cerca de 35%; entre 1937 e 1942 subiu cerca de 45% (cf. l. 7765–7774).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1207-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1208:Furtado demonstra então que o desequilíbrio era inevitável: a revalorização não seria seguida de mais importações, porque a produção e o transporte marítimo estavam controlados pelos países em guerra e "independiam do sistema de preços" (cf. l. 7812–7828); a esterilização da renda era politicamente impraticável diante das pressões de guerra nas importações (cf. l. 7828–7834); e, mesmo congelados os preços ao produtor, o desequilíbrio se formaria pela acumulação de reservas (cf. l. 7835–7845). "O desequilíbrio se teria formado, com ou sem revalorização monetária" (cf. l. 7848–7850). Daí a razão do Brasil ter aberto a inflação mais rapidamente que outros países: a maioria entrou na guerra com capacidade ociosa e desemprego, que funcionaram como amortecedor e deram tempo para montar controles; o Brasil já estava com a capacidade utilizada e não teve "período de transição" (cf. l. 7906–7941). A taxa de inflação salta: preços +31% entre 1929 e 1939, mas +86% entre 1940 e 1944, com +18% já em 1942 (cf. l. 7943–7946).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1209-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1210-**Categorias e conceitos mobilizados.** Poder aquisitivo externo da moeda; taxa cambial como instrumento de política industrial; mercado único (concorrência interno/importado); fluxo de renda sem contrapartida real; esterilização da renda; período de transição/amortecedor (capacidade ociosa); inflação como sintoma de redistribuição.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1211-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1212-**Achados com âncora.**
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1273-## Capítulo XXXVI — Perspectiva dos próximos decênios
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1274-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1275-**Argumento do capítulo.** O capítulo final tem duas partes que precisam ser lidas juntas, e é aí que está a síntese do livro. A primeira é a teoria das etapas do desenvolvimento e do papel do comércio exterior; a segunda é a questão regional, que Furtado apresenta como o problema central do futuro e que interessa diretamente ao eixo da desigualdade.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1276-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1277:Furtado enquadra o século XX como transição estrutural: "assim como a segunda metade do século XIX se caracteriza pela transformação de uma economia escravista de grandes plantações em um sistema econômico baseado no trabalho assalariado, a primeira metade do século XX está marcada pela progressiva emergência de um sistema cujo principal centro dinâmico é o mercado interno" (cf. l. 8760, 8782, 8785). Mas adverte de imediato contra uma leitura linear: o desenvolvimento "não acarreta necessariamente redução da participação do comércio exterior no produto nacional" (cf. l. 8766–8767). Nas regiões de escassa população e abundantes recursos, a rápida expansão externa possibilita a capitalização inicial e abre caminho à absorção do progresso técnico (cf. l. 8768–8773). Contudo, na primeira etapa, a indução externa é o fator dinâmico principal; ao debilitar-se, "todo o sistema se contrai em um processo de atrofiamento", e as reações da etapa de contração não bastam para engendrar transformações estruturais cumulativas em sentido inverso — se a contração se prolonga, há "desagregação e a consequente reversão a formas de economia de subsistência" (cf. l. 8775–8783). Esse tipo de interdependência "existiu plenamente na economia brasileira até a Primeira Guerra Mundial, e de forma atenuada até fins do terceiro decênio do século XX" (cf. l. 8783–8786).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1278-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1279-A segunda etapa inverte a hierarquia sem dispensar o exterior. O comércio exterior perde importância como determinante do nível da renda, mas ganha importância "como elemento estratégico no processo de formação de capital" (cf. l. 8787–8791). A razão é tecnológica: numa economia agrícola extensiva, capitalizar é incorporar mão de obra e terras (desflorestamento, plantações, estradas, rebanhos); ao começar a transformação estrutural com aumento das inversões industriais, "cresce rapidamente a procura de equipamentos mecânicos", e o sistema entra numa etapa de intensa assimilação de processos tecnológicos mais complexos, "aos quais tem acesso através do intercâmbio externo" (cf. l. 8802–8802). A etapa intermediária caracteriza-se, assim, por mudanças na composição das importações e por maior dependência do comércio exterior para ampliar capacidade produtiva. E a proposição decisiva: como a procura externa já não determina a renda, "o crescimento pode continuar mesmo com estagnação da capacidade para importar. Em tais condições, entretanto, é de esperar que o desenvolvimento seja acompanhado de forte pressão inflacionária" (cf. l. 8810–8810). Eis por que a inflação é, no Brasil, estrutural e não acidental — e por que Furtado a trata como sintoma no capítulo XXXV.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1280-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1281-A verificação empírica segue. O desenvolvimento brasileiro desde a Primeira Guerra se enquadra "perfeitamente nesse tipo intermediário": o fator determinante da procura foram as inversões ligadas ao mercado interno, mas só nos períodos de elevação da capacidade para importar (1920-29 e 1946-54) o crescimento foi realmente intenso (cf. l. 8818–8827). As taxas: 4,5% ao ano (1920-29), 2,3% (1929-37), 2,9% (1937-47), 5,3% (1947-57), 3,9% no conjunto — cerca de 1,6% por habitante (cf. l. 8828–8836). Comparativamente, é taxa elevada, algo inferior à secular dos EUA e superior à da Argentina, o único país latino-americano com séries longas. E o teste da tese do deslocamento: o produto real quadruplicou (+≈300%) entre 1920 e 1957, enquanto o quantum exportado cresceu apenas 80%; se em 1955 as importações eram cerca de 9% do produto bruto, "pode-se inferir que em 1920 essa participação não era inferior a 20%" (cf. l. 8845–8853). Contrariamente ao "crescimento extensivo observado nos séculos anteriores", o desenvolvimento foi de mudança estrutural: grande parte das inversões criou capacidade para atender a procura antes satisfeita por importações. Mas isso não elimina a vulnerabilidade — "se uma redução brusca da procura externa já não afeta necessariamente o nível de emprego no país, seu efeito na taxa de crescimento é imediato".
+
+exec
+/bin/zsh -lc "sed -n '1,40p' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md && cat material/SAIDA_NUMEROS.txt && rg -n 'cap\\. l\\.|cf\\. cap\\.|\\[sic' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+---
+tipo_documental: ficha-academica
+titulo: Formação Econômica do Brasil
+autores: Celso Furtado
+ano: 1959
+identificador: ausente-na-fonte
+edicao_conferida: "32. ed. São Paulo: Companhia Editora Nacional, 2003 (Biblioteca Universitária)"
+proveniencia: texto reconhecido do exemplar digitalizado no Internet Archive (item celso-furtado-formacao-economica-do-brasil-companhia-editora-nacional-2003); arquivo privado, não redistribuído
+estado_documental: em-revisao-documental
+homologacao_automatica: false
+fonte_primaria: "PDF integral em custódia (267 páginas, camada de texto nativa); leitura por linha do extrato. Registro da conferência: conferir_numeros.py, 783 números afirmados com forma de dado medidos contra as linhas da própria cláusula, 0 fora delas; 4 números sob citação de capítulo ficam SEM âncora de linha e estão declarados; 10 citações de capítulo idem; as divergências de digitalização estão marcadas com [sic] no ponto"
+ancoragem: texto_plano — 10.526 linhas; a citação ancora por LINHA, porque o arquivo não traz página impressa
+extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra FURTADO-1959 · 9.172 blocos, 8.878 de corpo
+cobertura: 36 de 36 capítulos · 2.550 referências de linha · 0 âncoras ausentes
+gaveta: soberania-social
+frente: SOBERANIA-SOCIAL
+categoria_no_eixo: componente teórico
+data_revisao: 2026-11-30
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisão humana
+regime_de_custodia: pagina-de-original
+nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia. Ligada a conferencia contra o extrato, 45 citacoes caiam fora de l.9170 (extrato de 9.170 blocos, ultimos na p.266). Todas foram reancoradas com prova: 8 paragrafos pelo trecho literal entre aspas, 5 blocos estatisticos pelo proprio numero citado, localizado no extrato (series 8828-8835, 8938-8956, 9073-9082, 9085-9089, 9097-9105, 9110-9125, 9137-9139, 9164-9170). Zero citacao de linha fora do extrato; nenhuma marcacao † restante."
+defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+limites_de_conferencia: "2026-12-04: cf. cap. l. A–B NÃO é âncora de linha: sustenta 4 números (dois «10», dois «50») que foram conferidos no texto do capítulo, não na cláusula. A conferência é de NÚMERO contra LINHA CITADA; não é juízo de que a interpretação do parágrafo seja a do autor, nem medida de trecho literal em prosa parafraseada. O denominador é fixado pelo instrumento (número com forma de dado, excluídos ano, nota, faixa de ano, referência bibliográfica e cálculo declarado)."
+convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha. São 10 casos, todos em abertura ou fecho de capítulo, e eles sustentam 4 números (dois «10» e dois «50») que NÃO têm âncora de linha — conferidos no texto do capítulo, não na cláusula. O instrumento os conta como classe separada e nunca como âncora."
+
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+arquivo_sha256: "9b616675c8a013a5201d0151c37cbdb716b9dafdb363dbc298041e044ccbd02c"
+arquivo_paginas: 267
+arquivo_extracao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/FURTADO-1959.json"
+arquivo_extracao_sha256: "4771687aaaee7ad063a21edadf5e187da0c4718ec63a10263563032bba40f94c"
+ancoras_verificadas: 10
+nota_de_ancora: "2026-12-04: dez citacoes de linha conferidas por leitura contra o extrato em custodia, todas localizadas na linha apontada — Barbados 1634 com 37.200 habitantes (l.1070); ouro acumulado das velhas civilizacoes (l.394); capital da etapa produtiva (l.1829); tarifa norte-americana de 1789, 5% para tecidos e media de 8,59% (l.3834-3836); contrafactual de Portugal (l.3188); ocupacao como episodio da expansao comercial europeia (l.376); renda media mineira substancialmente inferior a acucareira (l.3095, periodo que se completa em l.3097); crescimento de 0,8% das exportacoes (l.4083). A ficha tem 1.286 citacoes de linha no total; as dez sao amostra, nao o conjunto."
+divergencia_de_versoes: "2026-12-04: existem duas versoes desta ficha. A da main (03/12) ancora corretamente — a cobertura media dos trechos citados pela ancora e 0,109 contra 0,000 da versao de 04/12, que reescreveu os numeros de linha e passou a apontar para trechos alheios (a frase sobre o nucleo manufatureiro, que esta em l.3188-3230, foi apontada em l.3697, que trata de financiamento de deficit). O corpo desta versao e o da main; o front matter de custodia e o unico acrescimo."
+
+---
+
+# Formação Econômica do Brasil — Celso Furtado (1959)
+
+> **Síntese:** Furtado reconstrói cinco séculos de economia brasileira para demonstrar que a
+números afirmados conferidos: 783 · que não aparecem nas linhas da SUA citação: 0
+números sob citação de CAPÍTULO (sem âncora de linha): 4 — ['10', '50']
+  AVISO: 1,3 (linhas [4081, 4082, 4083]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 1,3 (linhas [4084]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 26 7/8 (linhas [6394, 6395, 6396]): fração partida no extrato, com [sic] declarado
+  AVISO: 13 15/16 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 8 7/32 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 13 15/16 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 8 7/32 (linhas [6534, 6535, 6536]): fração partida no extrato, com [sic] declarado
+  AVISO: 5 115/128 (linhas [6963, 6964, 6965]): fração partida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
+
+OK — todo número com forma de dado está na linha citada da sua própria cláusula.
+11:fonte_primaria: "PDF integral em custódia (267 páginas, camada de texto nativa); leitura por linha do extrato. Registro da conferência: conferir_numeros.py, 783 números afirmados com forma de dado medidos contra as linhas da própria cláusula, 0 fora delas; 4 números sob citação de capítulo ficam SEM âncora de linha e estão declarados; 10 citações de capítulo idem; as divergências de digitalização estão marcadas com [sic] no ponto"
+23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+24:limites_de_conferencia: "2026-12-04: cf. cap. l. A–B NÃO é âncora de linha: sustenta 4 números (dois «10», dois «50») que foram conferidos no texto do capítulo, não na cláusula. A conferência é de NÚMERO contra LINHA CITADA; não é juízo de que a interpretação do parágrafo seja a do autor, nem medida de trecho literal em prosa parafraseada. O denominador é fixado pelo instrumento (número com forma de dado, excluídos ano, nota, faixa de ano, referência bibliográfica e cálculo declarado)."
+25:convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha. São 10 casos, todos em abertura ou fecho de capítulo, e eles sustentam 4 números (dois «10» e dois «50») que NÃO têm âncora de linha — conferidos no texto do capítulo, não na cláusula. O instrumento os conta como classe separada e nunca como âncora."
+161:  por incapacidade técnica dos imigrantes, não por falta de mercado nem por decreto (cf. cap. l. 3098–3633);
+326:A primeira fase da colonização antilhana operava com uma divisão de tarefas implícita: "aparentemente se dava por assentado que ao Brasil cabia o monopólio da produção açucareira", reservando-se às Antilhas os demais produtos tropicais (cf. l. 1164–1166), divisão que derivava dos objetivos políticos de concentrar população europeia (cf. l. 1167–1170). Mas "esses objetivos políticos tiveram de ser abandonados sob a forte pressão de fatores econômicos" (cf. l. 1170–1171), pois o açúcar, "mais que qualquer outro" produto tropical, era incompatível com o sistema da pequena propriedade (cf. cap. l. 1161–1388).
+455:O desfecho trata do crescimento e da decadência. Com mercado externo absorvendo quantidades crescentes a preços adequados e oferta externa de trabalho elástica, "o sistema poderia crescer (...) até ocupar todas as terras disponíveis" (cf. l. 2134–2137) — e, como a rentabilidade permitia autofinanciar expansão mais rápida que a ocorrida, "o aumento da capacidade produtiva foi regulado com vistas a evitar um colapso , nos preços" (cf. l. 2144–2146). Mas "esse crescimento se realizava sem que houvesse modificações sensíveis na estrutura do sistema econômico" (cf. l. 2150–2152): "o crescimento da empresa escravista tendia a ser puramente em extensão" (cf. l. 2159–2160); "crescimento significava (...) ocupação de novas terras e aumento de importações. Decadência vinha a ser redução dos gastos em bens importados e na reposição da força de trabalho (...), com diminuição progressiva, mas lenta, no ativo da empresa" (cf. cap. l. 2162–2531). Daí a tese: "Não havia (...) nenhuma possibilidade de que o crescimento com base no impulso externo originasse um processo de desenvolvimento de autopropulsão" (cf. l. 2169–2171), porque "o mecanismo da economia, que não permitia uma articulação direta entre os sistemas de produção e de consumo, anulava as vantagens desse crescimento demográfico como elemento dinâmico do desenvolvimento econômico" (cf. l. 2173–2177). Por fim, a resistência da estrutura: a economia açucareira do Nordeste "resistiu mais de três séculos às mais prolongadas depressões, logrando recuperar-se sempre que o permitiam as condições do mercado externo sem sofrer nenhuma modificação estrutural significativa" (cf. l. 2205–2210); com os preços à metade e a concorrência antilhana, os empresários "fizeram o possível para manter um nível de produção relativamente elevado" (cf. l. 2213–2215), e o avanço da mineração, elevando o preço do escravo, reduziu a rentabilidade: "O sistema entrou, em consequência, numa letargia secular. Sua estrutura preservou-se, entretanto, intacta" (cf. l. 2218–2221).
+485:Disso decorre a hipótese dinâmica do capítulo: um mercado de dimensões relativamente grandes deveria funcionar como fator dinâmico de outras regiões (cf. l. 2297–2300). Duas causas são nomeadas: os interesses criados dos exportadores portugueses e holandeses, com fretes excepcionalmente baixos nos barcos que iam buscar açúcar, e a "preocupação política de evitar o surgimento na colônia de qualquer atividade que concorresse com a economia" açucareira (cf. cap. l. 2301–2693).
+805:A demonstração quantitativa é a espinha do capítulo. A taxa de crescimento médio anual do valor em libras das exportações não excedeu 0,8% enquanto a população crescia ~1,3% ao ano [sic: o extrato traz «13 por cento»] (cf. l. 4081–4084). Mas mesmo esse 0,8% é enganoso: "todo o aumento das exportações no período referido deve-se ao café" (cf. l. 4083–4087); excluído o café, o valor das exportações de 1850 é inferior ao do começo do século (cf. l. 4088–4089). Produto a produto: açúcar +24% em valor (1,1% a.a.), algodão reduzido à metade, couros -12%, fumo estacionário (cf. l. 4092–4096). O dado decisivo é a física por trás dos valores: os exportadores de açúcar precisaram "mais que dobrar" a quantidade para receber 24% mais; os de couros mais que dobraram a quantidade para receber 12% menos; os de algodão exportando só 10% menos receberam metade do valor (cf. l. 4097–4102).
+821:- Taxa anual de crescimento do valor em libras das exportações: 0,8% (cf. l. 4083); população: ~1,3% a.a. [sic: o extrato traz «13 por cento»] (cf. l. 4084).
+1060:- Nota 144 (Wileman): preço da saca de café de 5$729 para 4$952 (ouro) entre 1861-64 e 1865-69, com câmbio de 26 7/8 para 21,31 [sic: o extrato traz «267/8» e «21,31»]; 1870-75 saca a 6$339 e câmbio 24,3; 1876-79 saca a 3$247 e câmbio 22; 1886-89 saca a 5$432 e câmbio 24½ (cf. l. 6394–6400).
+1098:O segundo vetor do efeito regressivo é fiscal. O imposto de importação, base da receita do governo central, era cobrado a uma taxa de câmbio fixa (cf. l. 6423–6424). Depreciando-se a moeda, a importância ad valorem do imposto cai, e Furtado desdobra o efeito em dois: a redução real do gravame é maior justamente para os artigos que pagavam mais imposto, isto é, para os bens de consumo das classes de altas rendas (cf. l. 6425–6429); e a redução relativa das receitas obrigava o governo a emitir, e as emissões funcionavam como imposto altamente regressivo, pois incidiam particularmente sobre as classes assalariadas urbanas (cf. cap. l. 6429–7389). Ao mesmo tempo, a queda do valor em ouro da receita tornava mais pesado o serviço da dívida externa, forçando nova emissão de papel-moeda (cf. l. 6434–6440). Estabelece-se então, nas palavras do autor, uma "íntima conexão" entre empréstimos externos, déficits orçamentários, emissões e desequilíbrios da conta corrente — todos acoplados pelas flutuações do câmbio (cf. l. 6448–6452). É a primeira formulação completa, no livro, do circuito que reaparecerá em 1930 e na guerra: a depressão externa se transforma internamente em processo inflacionário (cf. cap. l. 6453–7426).
+1100:A política monetária imperial agrava o quadro pela via oposta. Entre 1880 e 1889 o papel-moeda em circulação caiu de 216 para 197 mil contos, enquanto o comércio exterior crescia de 411 para 477 mil contos — num período em que a escravidão era substituída pelo trabalho assalariado e entravam cerca de 200 mil imigrantes (cf. l. 6475–6481). O sistema monetário, destituído de elasticidade, era "totalmente inadequado para uma economia baseada no trabalho assalariado" (cf. l. 6482–6488). A incapacidade imperial de resolver moeda e mão de obra reflete divergências crescentes de interesses regionais, até então inexistentes (cf. l. 6499–6509). A República, como "movimento de reivindicação da autonomia regional" (cf. l. 6521–6522), transfere aos estados o comando da política econômico-financeira; a reforma de 1888, aplicada pelo governo provisório, concede emissão a inúmeros bancos regionais e provoca uma "febril atividade econômica" (cf. l. 6525–6531). A taxa média de câmbio desce de 26 d. em 1890 para 13 15/16 em 1893 e alcança 8 7/32 ao fim do decênio [sic: o extrato traz «1315/l6» e «87/32»] (cf. l. 6534–6536).
+1108:- O imposto de importação a câmbio fixo protege as rendas altas (bens de maior gravame) e força emissão que recai sobre assalariados: regressividade dupla (cf. cap. l. 6425–7389).
+1113:**Números citados pelo autor.** Papel-moeda em circulação: 216 → 197 mil contos, entre 1880 e 1889 (cf. l. 6475–6476); comércio exterior: 411 → 477 mil contos, no mesmo período (cf. l. 6477–6478); cerca de 200 mil imigrantes entraram no país (cf. l. 6480); notas de bancos ≈ 20% do meio circulante nos anos oitenta (cf. l. 6486); câmbio médio: 26 d. (1890) → 13 15/16 (1893) [sic: o extrato traz «1315/l6»] → 8 7/32 (fim do decênio) [sic: «87/32»] (cf. l. 6534–6536); exportações: 26 milhões de libras em 1896-99 → 37 milhões em 1900-03 (cf. l. 6549–6550); imposto fixado a 27 d./mil-réis, reforma Belisário a 24 d. em 1886 (cf. l. 6574–6575 e l. 6581–6582); relação receita/exportações: 0,72 → 0,49 entre os decênios (cf. l. 6592–6593); receita ordinária = 80% da despesa nos anos noventa, contra 88% nos oitenta (cf. l. 6597–6599).
+1138:**Números citados pelo autor.** Produção: 3,7 milhões de sacas (1880-81) → 5,5 (1890-91) → 16,3 milhões (1901-02), sacas de 60 kg (cf. l. 6634–6637); preço médio da saca exportada: 4,09 libras (1896) e 2,91 (1896, conforme o texto) → 1,48 libra (1899) (cf. l. 6673–6678); controle de três quartas partes da oferta mundial (cf. l. 6659); PNB dos EUA: 103,6 → 152,7 bilhões de dólares (1920-1929, preços constantes), renda per capita +35% (cf. l. 6866–6870); consumo ≈ 12 libras por habitante; preço ao consumidor ≈ 47 centavos/libra (cf. l. 6870–6873); estoques 1927-29: 1,2 milhão de contos ≈ 24 bilhões de cruzeiros a preços de 1950 (cf. l. 6874–6878); estoques > 10% do produto territorial bruto em 1929 (cf. l. 6878–6879); paridade de 0,200 g de ouro fino por mil-réis = 5 115/128 d. [sic: o extrato traz «5115/128»] (cf. l. 6963–6965); notas não conversíveis de 2,543 milhões de contos e conversíveis de 848 mil contos em 1929 (cf. l. 6970–6972); reservas de ouro: 31.100.000 libras em setembro de 1919, zeradas em dezembro de 1930 (cf. l. 6973–6975).
+1154:Mas o efeito maior foi involuntário. Ao garantir preços mínimos remuneradores, mantinha-se o nível de emprego na economia exportadora e, indiretamente, nos setores de mercado interno; evitando a contração da renda monetária do exportador, reduziam-se os efeitos do multiplicador de desemprego (cf. l. 7130–7139). Como a produção cresceu (colheita máxima de todos os tempos em 1933), a renda global dos produtores caiu menos que os preços (cf. l. 7139–7143). Furtado formaliza com um exemplo numérico: multiplicador 3, setor autônomo de subsistência = 40% da renda; o caso (c) — preço cortado pela metade com quantidade +20% — resulta em queda de 24% da renda global, enquanto o caso (d) — produção cortada em 50% para defender preços, com queda de preço de apenas 25% — produz contração de 37,5%, "a maior de todas" (cf. l. 7163–7188). O caso (c) reflete a experiência brasileira (cf. l. 7189–7192). A renda monetária brasileira caiu entre 25 e 30% entre 1929 e o fundo da crise, contra mais de 50% nos EUA, onde a baixa de preços acarretava enorme desemprego (cf. l. 7192–7201). "Estávamos, em verdade, construindo as famosas pirâmides que anos depois preconizaria [Keynes]" (cf. cap. l. 7201–8285).
+1178:O passo seguinte é a medição do deslocamento. Entre 1929 e o fundo da depressão a renda monetária caiu 25-30%, o índice de preços dos importados subiu 33% e o quantum das importações caiu mais de 60%; o valor das importações baixou de 14% para 8% da renda territorial bruta, e a oferta interna passou a atender parte da procura antes coberta por importações (cf. l. 7382–7392). Com a procura interna mais firme que a externa, "o setor que produzia para o mercado interno passa a oferecer melhores oportunidades de inversão que o setor exportador", criando "a preponderância do setor ligado ao mercado interno no processo de formação de capital" (cf. l. 7394–7401). A cafeicultura, em regime de destruir um terço do que produzia, afugentava capitais: a capacidade produtiva dos cafezais caiu à metade nos quinze anos seguintes (cf. l. 7402–7408). Parte desses capitais foi absorvida pelo algodão, cujo preço mundial foi sustentado em benefício dos produtores norte-americanos: em 1934 o valor da produção algodoeira equivalia a 50% do valor da produção cafeeira, contra menos de 10% em 1929 (cf. cap. l. 7408–8529).
+1196:**Números citados pelo autor.** Multiplicador 3; coeficiente de importações 0,33; 1 bilhão de cruzeiros → 3 bilhões de renda (cf. l. 7316–7341); queda do poder de compra externo 50% maior que a interna (1929-1931) (cf. l. 7365–7368); renda monetária −25 a −30%; preços de importados +33%; importações de 14% para 8% da renda (cf. l. 7385–7391); algodão: 50% do valor da produção cafeeira em 1934 contra menos de 10% em 1929 (cf. cap. l. 7415–8529); produção industrial −10% na depressão, recuperada em 1933 (cf. l. 7422–7424); ferro/aço/cimento +60% em 1932 sobre 1929; importações de bens de capital a cerca de 1/5 (cf. l. 7476–7481); 1935: inversões líquidas acima de 1929 com 50% das importações de bens de capital (cf. l. 7481–7485); importações 1937: 23% abaixo de 1929 (cf. l. 7498–7500); produção agrícola 7,5 → 7,8 bilhões de cruzeiros; exportação 5,5 → 4,5; participação 70% → 57% (cf. l. 7504–7509); indústria +50%, primária de mercado interno +40%, renda nacional +20% e per capita +7% (1929-1937) (cf. l. 7513–7519); tecidos de algodão: 448 → 689 (1933) → 915 milhões de metros (1936) (cf. l. 7637–7639).
+1289:Os números são o núcleo do argumento: operários industriais em São Paulo, 29,1% (1920) → 34,9% (1940) → 38,6% (1950); participação do Nordeste (incluída a Bahia), 27,0% (1920) → 17,7% (1940) → 17,0% (1950); força motriz instalada do Nordeste, de 15,9% para 12,9% (1940-1950) (cf. l. 8938–8945). No pós-guerra a concentração se intensifica: a participação de São Paulo no produto industrial passa de 39,6% para 45,3% entre 1948 e 1955 *[sic: o extrato traz «453», sem a vírgula — perda de digitalização, não do autor]*, enquanto a do Nordeste cai de 16,3% para 9,6% *[sic: o extrato traz «163», sem a vírgula]* (cf. l. 8940–8950). Em 1955, São Paulo, com 10.330.000 habitantes, desfrutou de um produto 2,3 vezes maior que o do Nordeste, com 20.100.000 — renda per capita 4,7 vezes mais alta (cf. l. 8951–8956).
+1307:**Números citados pelo autor.** Taxa de crescimento do produto: 4,5% (1920-29), 2,3% (1929-37), 2,9% (1937-47), 5,3% (1947-57), 3,9% (1920-57) e 1,6% per capita (cf. l. 8828–8836); per capita por período: 2,5 / 0,3 / 0,7 / 2,8 / 1,6 (cf. l. 9085–9089); produto real +≈300% («quadruplica») e quantum exportado +80% (1920-1957) (cf. l. 8845–8850); importações ≈9% do produto bruto em 1955, não inferior a 20% em 1920 (cf. l. 8850–8853); produto nacional bruto de 673 bilhões de cruzeiros e importações de 60 bilhões em 1955 (cf. l. 9110–9112); operários industriais em SP: 29,1% (1920), 34,9% (1940), 38,6% (1950); Nordeste: 27,0% → 17,7% → 17,0% (cf. l. 8938–8942); força motriz Nordeste: 15,9% → 12,9% (1940-1950) (cf. l. 8943–8945); SP no produto industrial: 39,6% → 45,3% [sic: «453» no extrato]; Nordeste: 16,3% → 9,6% [sic: «163» no extrato] (cf. l. 8947–8950); 1955: SP 10.330.000 hab., produto 2,3× o do Nordeste, que tinha 20.100.000 hab.; renda per capita 4,7× maior (cf. l. 8951–8956); renda per capita de SP 2,1× a de Minas e 33% acima da do Rio Grande do Sul (cf. l. 9137–9139); projeção: 2,0% a.a. → 620 dólares per capita ao fim do século; população de mais de 225 milhões com 2,4% a.a. (cf. l. 9073–9079); produto bruto per capita de ≈230 dólares em 1950 (cf. l. 9164–9166); nota do autor: população não deve alcançar 170 milhões no fim do século (cf. l. 9167–9170); Argentina: 5,1% a.a. (1900-1929) com per capita 1,7%, e 0,5% per capita (1929-1955) (cf. l. 9097–9103); exportações de cabotagem do Nordeste em 1954 quatro vezes maiores que as vendas ao exterior, contra duas vezes em 1938 (cf. l. 9122–9125).
+
+exec
+/bin/zsh -lc "rg -n '12\\.1|13\\.9|0\\.7|0\\.200|16\\.0|15\\.0|11,200|12,1|13,9|0,7|0,200|16,0|15,0' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+1055:- Nota 142: o serviço dos capitais estrangeiros subiu de 9,4% das exportações (1861-64) para 12,1% (1890-92); em 1886-89 a entrada de capitais foi 14,3% contra 14,6% de serviço; em 1876-85, 5,3% contra 12,2% (cf. l. 6103–6117).
+1058:- Nota 142: 9,4% (1861-64) → 12,1% (1890-92); 1886-89: entrada 14,3% vs. serviço 14,6%; 1876-85: 5,3% vs. 12,2% (cf. l. 6106–6117).
+1113:**Números citados pelo autor.** Papel-moeda em circulação: 216 → 197 mil contos, entre 1880 e 1889 (cf. l. 6475–6476); comércio exterior: 411 → 477 mil contos, no mesmo período (cf. l. 6477–6478); cerca de 200 mil imigrantes entraram no país (cf. l. 6480); notas de bancos ≈ 20% do meio circulante nos anos oitenta (cf. l. 6486); câmbio médio: 26 d. (1890) → 13 15/16 (1893) [sic: o extrato traz «1315/l6»] → 8 7/32 (fim do decênio) [sic: «87/32»] (cf. l. 6534–6536); exportações: 26 milhões de libras em 1896-99 → 37 milhões em 1900-03 (cf. l. 6549–6550); imposto fixado a 27 d./mil-réis, reforma Belisário a 24 d. em 1886 (cf. l. 6574–6575 e l. 6581–6582); relação receita/exportações: 0,72 → 0,49 entre os decênios (cf. l. 6592–6593); receita ordinária = 80% da despesa nos anos noventa, contra 88% nos oitenta (cf. l. 6597–6599).
+1138:**Números citados pelo autor.** Produção: 3,7 milhões de sacas (1880-81) → 5,5 (1890-91) → 16,3 milhões (1901-02), sacas de 60 kg (cf. l. 6634–6637); preço médio da saca exportada: 4,09 libras (1896) e 2,91 (1896, conforme o texto) → 1,48 libra (1899) (cf. l. 6673–6678); controle de três quartas partes da oferta mundial (cf. l. 6659); PNB dos EUA: 103,6 → 152,7 bilhões de dólares (1920-1929, preços constantes), renda per capita +35% (cf. l. 6866–6870); consumo ≈ 12 libras por habitante; preço ao consumidor ≈ 47 centavos/libra (cf. l. 6870–6873); estoques 1927-29: 1,2 milhão de contos ≈ 24 bilhões de cruzeiros a preços de 1950 (cf. l. 6874–6878); estoques > 10% do produto territorial bruto em 1929 (cf. l. 6878–6879); paridade de 0,200 g de ouro fino por mil-réis = 5 115/128 d. [sic: o extrato traz «5115/128»] (cf. l. 6963–6965); notas não conversíveis de 2,543 milhões de contos e conversíveis de 848 mil contos em 1929 (cf. l. 6970–6972); reservas de ouro: 31.100.000 libras em setembro de 1919, zeradas em dezembro de 1930 (cf. l. 6973–6975).
+1152:A segunda metade demonstra a inelasticidade da procura e o efeito macroeconômico. O preço do café atravessou os anos trinta alheio à recuperação de 1934, enquanto o açúcar subiu 140% e o cobre mais de 100% entre 1933 e 1937 (cf. l. 7096–7108). O consumo per capita norte-americano ficou praticamente imóvel — 13,1 libras em 1937, 13,9 em 1931, 12,5 em 1933 (cf. l. 7125–7129). Daí a conclusão central: "o preço do café é condicionado fundamentalmente pelos fatores que prevalecem do lado da oferta" (cf. l. 7109–7112).
+1168:**Números citados pelo autor.** Preço internacional: 22,5 → 8 centavos/libra (set/1929 a set/1931) (cf. l. 7017–7019); preço ao consumidor nos EUA: 47,9 → 32,8 centavos/libra (cf. l. 7023–7025); queda do preço internacional de 60% e depreciação cambial de 40% (cf. l. 7033–7035); volume físico exportado +25% (1929-1937) (cf. l. 7044–7046); um terço da produção não colhida entre 1931 e 1939 (cf. l. 7147–7149); açúcar +140% e cobre pouco mais de 100% (1933-1937) (cf. l. 7105–7107); consumo per capita: 13,1 libras (1937), 13,9 (1931), 12,5 (1933) (cf. l. 7128–7129); preço ao consumidor: 25,5 centavos (1937) vs. 26,4 (1933) (cf. l. 7124–7125); multiplicador = 3 (cf. l. 8211, l. 8392–8398); casos (b) −30%, (c) −24%, (d) −37,5% (cf. l. 7177–7188); renda monetária brasileira −25 a −30%, EUA > −50% (cf. l. 7192–7196); inversões líquidas: 2,3 milhões de contos (1929) → 300 mil contos (1931) → 1 milhão (1933), com estoques de 1 milhão em 1931 e 1,1 milhão em 1933 (cf. l. 7211–7230); 2,3 = 9% do produto líquido em 1929; 2,1 = 10% em 1933 (cf. l. 7232–7235); saca exportada: 4,71 libras (1929) → 1,80 (1932-34), −62%; em mil-réis 192 → 145, −25%; triênio seguinte 1,29 libra e 159 mil-réis (cf. l. 7274–7279); produção exportável média: 21,3 milhões de sacas (1925-29), 27,7 (1930-34), 22,6 milhões (1935-39) (cf. l. 7290–7292).
+1244:**Números citados pelo autor.** Coeficiente de importações: 15% em 1947 (cf. l. 8140–8141); renda nacional +50% sobre 1929 (cf. l. 8149–8150); preços de importação +7% e manufaturados internos +54% (1945-1950) (cf. l. 8206–8210); equipamentos industriais +338% (1945-1951) contra +83% do total (cf. l. 8210–8213); produtos industriais +60% contra nível geral +130% (1945-1953) (cf. l. 8217–8220); manufaturas de consumo: 11% (1938-39), >13% (1947), 7% (1950) (cf. l. 8252–8259); preços agrícolas +30% (1939-1945) e +20% (1949-1953) (cf. l. 8285–8289); produção total +pouco mais de 100% e consumo +mais de 130% (1939-1954) (cf. l. 8296–8301); renda real +237 bilhões, produção +209, consumo +201 bi (preços de 1952) (cf. l. 8322–8330); taxa de inversões brutas: 12,9% → 14,3% (cf. l. 8334); crescimento do produto real per capita: 1,9% (1940-46), 3,0% (1946-49), 3,5% (1949-54); poupança 13,9% (1946-48), 16,0% (1949-51), 15,0% (1952-54) (cf. l. 8363–8368).
+1307:**Números citados pelo autor.** Taxa de crescimento do produto: 4,5% (1920-29), 2,3% (1929-37), 2,9% (1937-47), 5,3% (1947-57), 3,9% (1920-57) e 1,6% per capita (cf. l. 8828–8836); per capita por período: 2,5 / 0,3 / 0,7 / 2,8 / 1,6 (cf. l. 9085–9089); produto real +≈300% («quadruplica») e quantum exportado +80% (1920-1957) (cf. l. 8845–8850); importações ≈9% do produto bruto em 1955, não inferior a 20% em 1920 (cf. l. 8850–8853); produto nacional bruto de 673 bilhões de cruzeiros e importações de 60 bilhões em 1955 (cf. l. 9110–9112); operários industriais em SP: 29,1% (1920), 34,9% (1940), 38,6% (1950); Nordeste: 27,0% → 17,7% → 17,0% (cf. l. 8938–8942); força motriz Nordeste: 15,9% → 12,9% (1940-1950) (cf. l. 8943–8945); SP no produto industrial: 39,6% → 45,3% [sic: «453» no extrato]; Nordeste: 16,3% → 9,6% [sic: «163» no extrato] (cf. l. 8947–8950); 1955: SP 10.330.000 hab., produto 2,3× o do Nordeste, que tinha 20.100.000 hab.; renda per capita 4,7× maior (cf. l. 8951–8956); renda per capita de SP 2,1× a de Minas e 33% acima da do Rio Grande do Sul (cf. l. 9137–9139); projeção: 2,0% a.a. → 620 dólares per capita ao fim do século; população de mais de 225 milhões com 2,4% a.a. (cf. l. 9073–9079); produto bruto per capita de ≈230 dólares em 1950 (cf. l. 9164–9166); nota do autor: população não deve alcançar 170 milhões no fim do século (cf. l. 9167–9170); Argentina: 5,1% a.a. (1900-1929) com per capita 1,7%, e 0,5% per capita (1929-1955) (cf. l. 9097–9103); exportações de cabotagem do Nordeste em 1954 quatro vezes maiores que as vendas ao exterior, contra duas vezes em 1938 (cf. l. 9122–9125).
+
+codex
+A leitura inicial confirma a contagem 783/0 e os quatro números sem âncora na saída. Também achei um ponto a conferir na redação sobre `[sic]`: o script aceita certas variações de decimal silenciosamente. Vou comparar isso com a ficha e verificar se o próprio pacote permite afirmar que todas as divergências estão marcadas no ponto.
+exec
+/bin/zsh -lc "cat conferir_pacote.py && rg -n '\\[sic' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+"""Verificador do pacote de auditoria.
+
+Existe por um defeito medido: na rodada de conferencia o auditor recebeu uma copia do portao
+ANTERIOR ao endurecimento, concluiu FURO_8=NAO_RESOLVIDO (fail-open) e estava certo — a copia
+em material/ divergia do original em docs/analyses/soberania-social/.
+
+Este script falha quando:
+  1. uma copia em material/ diverge, byte a byte, do original no repositorio;
+  2. um objeto publicado (PUBLICADO_<slug>.md) diverge do arquivo do repositorio;
+  3. um arquivo citado no FOCO/BRIEF/ACATAMENTO nao existe no pacote.
+
+Uso: python3 conferir_pacote.py
+Saida: rc=0 tudo confere; rc=1 com a lista do que nao confere.
+"""
+from __future__ import annotations
+
+import hashlib
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+MAT = AQUI / "material"
+RAIZ = AQUI.parent.parent.parent          # raiz do worktree da PR
+REPO = RAIZ / "docs" / "analyses" / "soberania-social"
+
+# copia em material/ -> original no repositorio
+ESPELHOS = {
+    "portao_custodia_e_citacao.py": REPO / "portao_custodia_e_citacao.py",
+    "gerar_html_estado_da_arte_soberania.py": REPO / "gerar_html_estado_da_arte_soberania.py",
+    "rastrear_eixo_social.py": REPO / "rastrear_eixo_social.py",
+    "casar_ficha_binario.py": REPO / "casar_ficha_binario.py",
+    "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md": REPO / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md",
+    "ESCOPO_DA_PR.md": REPO / "ESCOPO_DA_PR.md",
+    "CUSTODIA_64.json": REPO / "CUSTODIA_64.json",
+    "RASTREIO_EIXO_SOCIAL.json": REPO / "RASTREIO_EIXO_SOCIAL.json",
+    "VINCULO_FICHA_BINARIO.json": REPO / "VINCULO_FICHA_BINARIO.json",
+}
+
+falhas: list[str] = []
+
+
+def sha(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+for copia, original in ESPELHOS.items():
+    c = MAT / copia
+    if not c.exists():
+        falhas.append(f"AUSENTE no pacote: {copia}")
+        continue
+    if not original.exists():
+        falhas.append(f"original nao existe no repositorio: {original.relative_to(RAIZ)}")
+        continue
+    if sha(c) != sha(original):
+        falhas.append(
+            f"DIVERGENTE: material/{copia} != {original.relative_to(RAIZ)} "
+            f"({sha(c)[:12]} vs {sha(original)[:12]})")
+
+# objeto publicado das fichas
+for pub in MAT.glob("PUBLICADO_*.md"):
+    slug = pub.name.removeprefix("PUBLICADO_")
+    original = REPO / slug
+    if not original.exists():
+        falhas.append(f"PUBLICADO_{slug} sem original em docs/analyses/soberania-social/")
+    elif sha(pub) != sha(original):
+        falhas.append(f"DIVERGENTE: material/{pub.name} != {original.relative_to(RAIZ)}")
+
+# o instrumento tem de conter a conferencia de linha (o defeito que o auditor achou)
+portao = (MAT / "portao_custodia_e_citacao.py")
+if portao.exists():
+    txt = portao.read_text(encoding="utf-8")
+    for marca in ("arquivo_extracao", "linhas_nao_custodiadas", "CIT_L"):
+        if marca not in txt:
+            falhas.append(
+                f"portao em material/ nao implementa a conferencia de linha (falta '{marca}') — "
+                "versao anterior empacotada por engano")
+
+# arquivos citados nos documentos do pacote
+for doc in ("BRIEF.md", "FOCO_CONFERENCIA.md", "ACATAMENTO.md", "EMENDA_BRIEF.md"):
+    p = AQUI / doc
+    if not p.exists():
+        continue
+    for alvo in re.findall(r"`(material/[^`\s]+|[A-Z][A-Z0-9_]+\.(?:md|json|txt|py|patch))`",
+                           p.read_text(encoding="utf-8")):
+        nome = alvo.split("/")[-1]
+        if not alvo.startswith("material/") and not re.match(
+                r"(PUBLICADO_|DIFF_|SAIDA_|CONTROLE_|HASHES|ARQUIVOS_)", nome):
+            continue
+        if not (MAT / nome).exists() and not (AQUI / nome).exists():
+            falhas.append(f"{doc} cita '{alvo}' e o arquivo nao existe no pacote")
+
+if falhas:
+    print(f"PACOTE INCOMPLETO — {len(falhas)} problema(s):")
+    for f in falhas:
+        print("  -", f)
+    sys.exit(1)
+
+print(f"PACOTE CONFERE — {len(ESPELHOS)} copias identicas ao repositorio, "
+      f"{len(list(MAT.glob('PUBLICADO_*.md')))} objetos publicados conferidos, "
+      "instrumento com a conferencia de linha presente.")
+11:fonte_primaria: "PDF integral em custódia (267 páginas, camada de texto nativa); leitura por linha do extrato. Registro da conferência: conferir_numeros.py, 783 números afirmados com forma de dado medidos contra as linhas da própria cláusula, 0 fora delas; 4 números sob citação de capítulo ficam SEM âncora de linha e estão declarados; 10 citações de capítulo idem; as divergências de digitalização estão marcadas com [sic] no ponto"
+23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+805:A demonstração quantitativa é a espinha do capítulo. A taxa de crescimento médio anual do valor em libras das exportações não excedeu 0,8% enquanto a população crescia ~1,3% ao ano [sic: o extrato traz «13 por cento»] (cf. l. 4081–4084). Mas mesmo esse 0,8% é enganoso: "todo o aumento das exportações no período referido deve-se ao café" (cf. l. 4083–4087); excluído o café, o valor das exportações de 1850 é inferior ao do começo do século (cf. l. 4088–4089). Produto a produto: açúcar +24% em valor (1,1% a.a.), algodão reduzido à metade, couros -12%, fumo estacionário (cf. l. 4092–4096). O dado decisivo é a física por trás dos valores: os exportadores de açúcar precisaram "mais que dobrar" a quantidade para receber 24% mais; os de couros mais que dobraram a quantidade para receber 12% menos; os de algodão exportando só 10% menos receberam metade do valor (cf. l. 4097–4102).
+821:- Taxa anual de crescimento do valor em libras das exportações: 0,8% (cf. l. 4083); população: ~1,3% a.a. [sic: o extrato traz «13 por cento»] (cf. l. 4084).
+1060:- Nota 144 (Wileman): preço da saca de café de 5$729 para 4$952 (ouro) entre 1861-64 e 1865-69, com câmbio de 26 7/8 para 21,31 [sic: o extrato traz «267/8» e «21,31»]; 1870-75 saca a 6$339 e câmbio 24,3; 1876-79 saca a 3$247 e câmbio 22; 1886-89 saca a 5$432 e câmbio 24½ (cf. l. 6394–6400).
+1100:A política monetária imperial agrava o quadro pela via oposta. Entre 1880 e 1889 o papel-moeda em circulação caiu de 216 para 197 mil contos, enquanto o comércio exterior crescia de 411 para 477 mil contos — num período em que a escravidão era substituída pelo trabalho assalariado e entravam cerca de 200 mil imigrantes (cf. l. 6475–6481). O sistema monetário, destituído de elasticidade, era "totalmente inadequado para uma economia baseada no trabalho assalariado" (cf. l. 6482–6488). A incapacidade imperial de resolver moeda e mão de obra reflete divergências crescentes de interesses regionais, até então inexistentes (cf. l. 6499–6509). A República, como "movimento de reivindicação da autonomia regional" (cf. l. 6521–6522), transfere aos estados o comando da política econômico-financeira; a reforma de 1888, aplicada pelo governo provisório, concede emissão a inúmeros bancos regionais e provoca uma "febril atividade econômica" (cf. l. 6525–6531). A taxa média de câmbio desce de 26 d. em 1890 para 13 15/16 em 1893 e alcança 8 7/32 ao fim do decênio [sic: o extrato traz «1315/l6» e «87/32»] (cf. l. 6534–6536).
+1113:**Números citados pelo autor.** Papel-moeda em circulação: 216 → 197 mil contos, entre 1880 e 1889 (cf. l. 6475–6476); comércio exterior: 411 → 477 mil contos, no mesmo período (cf. l. 6477–6478); cerca de 200 mil imigrantes entraram no país (cf. l. 6480); notas de bancos ≈ 20% do meio circulante nos anos oitenta (cf. l. 6486); câmbio médio: 26 d. (1890) → 13 15/16 (1893) [sic: o extrato traz «1315/l6»] → 8 7/32 (fim do decênio) [sic: «87/32»] (cf. l. 6534–6536); exportações: 26 milhões de libras em 1896-99 → 37 milhões em 1900-03 (cf. l. 6549–6550); imposto fixado a 27 d./mil-réis, reforma Belisário a 24 d. em 1886 (cf. l. 6574–6575 e l. 6581–6582); relação receita/exportações: 0,72 → 0,49 entre os decênios (cf. l. 6592–6593); receita ordinária = 80% da despesa nos anos noventa, contra 88% nos oitenta (cf. l. 6597–6599).
+1138:**Números citados pelo autor.** Produção: 3,7 milhões de sacas (1880-81) → 5,5 (1890-91) → 16,3 milhões (1901-02), sacas de 60 kg (cf. l. 6634–6637); preço médio da saca exportada: 4,09 libras (1896) e 2,91 (1896, conforme o texto) → 1,48 libra (1899) (cf. l. 6673–6678); controle de três quartas partes da oferta mundial (cf. l. 6659); PNB dos EUA: 103,6 → 152,7 bilhões de dólares (1920-1929, preços constantes), renda per capita +35% (cf. l. 6866–6870); consumo ≈ 12 libras por habitante; preço ao consumidor ≈ 47 centavos/libra (cf. l. 6870–6873); estoques 1927-29: 1,2 milhão de contos ≈ 24 bilhões de cruzeiros a preços de 1950 (cf. l. 6874–6878); estoques > 10% do produto territorial bruto em 1929 (cf. l. 6878–6879); paridade de 0,200 g de ouro fino por mil-réis = 5 115/128 d. [sic: o extrato traz «5115/128»] (cf. l. 6963–6965); notas não conversíveis de 2,543 milhões de contos e conversíveis de 848 mil contos em 1929 (cf. l. 6970–6972); reservas de ouro: 31.100.000 libras em setembro de 1919, zeradas em dezembro de 1930 (cf. l. 6973–6975).
+1289:Os números são o núcleo do argumento: operários industriais em São Paulo, 29,1% (1920) → 34,9% (1940) → 38,6% (1950); participação do Nordeste (incluída a Bahia), 27,0% (1920) → 17,7% (1940) → 17,0% (1950); força motriz instalada do Nordeste, de 15,9% para 12,9% (1940-1950) (cf. l. 8938–8945). No pós-guerra a concentração se intensifica: a participação de São Paulo no produto industrial passa de 39,6% para 45,3% entre 1948 e 1955 *[sic: o extrato traz «453», sem a vírgula — perda de digitalização, não do autor]*, enquanto a do Nordeste cai de 16,3% para 9,6% *[sic: o extrato traz «163», sem a vírgula]* (cf. l. 8940–8950). Em 1955, São Paulo, com 10.330.000 habitantes, desfrutou de um produto 2,3 vezes maior que o do Nordeste, com 20.100.000 — renda per capita 4,7 vezes mais alta (cf. l. 8951–8956).
+1307:**Números citados pelo autor.** Taxa de crescimento do produto: 4,5% (1920-29), 2,3% (1929-37), 2,9% (1937-47), 5,3% (1947-57), 3,9% (1920-57) e 1,6% per capita (cf. l. 8828–8836); per capita por período: 2,5 / 0,3 / 0,7 / 2,8 / 1,6 (cf. l. 9085–9089); produto real +≈300% («quadruplica») e quantum exportado +80% (1920-1957) (cf. l. 8845–8850); importações ≈9% do produto bruto em 1955, não inferior a 20% em 1920 (cf. l. 8850–8853); produto nacional bruto de 673 bilhões de cruzeiros e importações de 60 bilhões em 1955 (cf. l. 9110–9112); operários industriais em SP: 29,1% (1920), 34,9% (1940), 38,6% (1950); Nordeste: 27,0% → 17,7% → 17,0% (cf. l. 8938–8942); força motriz Nordeste: 15,9% → 12,9% (1940-1950) (cf. l. 8943–8945); SP no produto industrial: 39,6% → 45,3% [sic: «453» no extrato]; Nordeste: 16,3% → 9,6% [sic: «163» no extrato] (cf. l. 8947–8950); 1955: SP 10.330.000 hab., produto 2,3× o do Nordeste, que tinha 20.100.000 hab.; renda per capita 4,7× maior (cf. l. 8951–8956); renda per capita de SP 2,1× a de Minas e 33% acima da do Rio Grande do Sul (cf. l. 9137–9139); projeção: 2,0% a.a. → 620 dólares per capita ao fim do século; população de mais de 225 milhões com 2,4% a.a. (cf. l. 9073–9079); produto bruto per capita de ≈230 dólares em 1950 (cf. l. 9164–9166); nota do autor: população não deve alcançar 170 milhões no fim do século (cf. l. 9167–9170); Argentina: 5,1% a.a. (1900-1929) com per capita 1,7%, e 0,5% per capita (1929-1955) (cf. l. 9097–9103); exportações de cabotagem do Nordeste em 1954 quatro vezes maiores que as vendas ao exterior, contra duas vezes em 1938 (cf. l. 9122–9125).
+
+exec
+/bin/zsh -lc 'python3 conferir_pacote.py' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+PACOTE CONFERE — 9 copias identicas ao repositorio, 4 objetos publicados conferidos, instrumento com a conferencia de linha presente.
+
+codex
+```text
+(A) FRASE_DE_METODO = AFIRMA_MAIS — “as divergências de digitalização estão marcadas com [sic] no ponto”
+(B) VEREDITO_CONFERENCIA_10 = PARTIAL
+```
+
+A contagem **783 conferidos, 0 fora das linhas citadas** e a classe separada de **4 números sem âncora** aparecem na saída. O limite de escopo também é sustentado pelo script: ele verifica a presença de números nas linhas da citação, não a interpretação do parágrafo. A ficha declara os 10 casos de citação de capítulo; a saída, por si só, informa os 4 números, não a contagem de citações. ([SAIDA_NUMEROS.txt](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/SAIDA_NUMEROS.txt:1), [conferir_numeros.py](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/conferir_numeros.py:5), [ficha de Furtado](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:11))
+
+A ressalva é a afirmação sobre `[sic]`: a própria ficha lista casos de vírgula decimal representada por ponto — como `12.1` por `12,1` —, mas esses pontos do corpo não trazem marca `[sic]`. O script aceita variações de ponto e vírgula como equivalentes, sem gerar aviso para elas. Portanto, a contagem e os limites estão sustentados, mas a frase de que **as divergências estão marcadas no ponto** afirma mais do que o registro mostra. ([ficha de Furtado](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:23), [script](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/conferir_numeros.py:65))
+
+`python3 conferir_pacote.py` retornou `rc=0`: o pacote confere. Este parecer é sobre o registro; não decide merge nem homologa o conteúdo.
+
+Nota de escopo: os arquivos de governança central listados nas instruções não estão neste checkout; usei as regras fornecidas na solicitação e os artefatos disponíveis no pacote.
+tokens used
+41.700
+```text
+(A) FRASE_DE_METODO = AFIRMA_MAIS — “as divergências de digitalização estão marcadas com [sic] no ponto”
+(B) VEREDITO_CONFERENCIA_10 = PARTIAL
+```
+
+A contagem **783 conferidos, 0 fora das linhas citadas** e a classe separada de **4 números sem âncora** aparecem na saída. O limite de escopo também é sustentado pelo script: ele verifica a presença de números nas linhas da citação, não a interpretação do parágrafo. A ficha declara os 10 casos de citação de capítulo; a saída, por si só, informa os 4 números, não a contagem de citações. ([SAIDA_NUMEROS.txt](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/SAIDA_NUMEROS.txt:1), [conferir_numeros.py](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/conferir_numeros.py:5), [ficha de Furtado](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:11))
+
+A ressalva é a afirmação sobre `[sic]`: a própria ficha lista casos de vírgula decimal representada por ponto — como `12.1` por `12,1` —, mas esses pontos do corpo não trazem marca `[sic]`. O script aceita variações de ponto e vírgula como equivalentes, sem gerar aviso para elas. Portanto, a contagem e os limites estão sustentados, mas a frase de que **as divergências estão marcadas no ponto** afirma mais do que o registro mostra. ([ficha de Furtado](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:23), [script](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/conferir_numeros.py:65))
+
+`python3 conferir_pacote.py` retornou `rc=0`: o pacote confere. Este parecer é sobre o registro; não decide merge nem homologa o conteúdo.
+
+Nota de escopo: os arquivos de governança central listados nas instruções não estão neste checkout; usei as regras fornecidas na solicitação e os artefatos disponíveis no pacote.

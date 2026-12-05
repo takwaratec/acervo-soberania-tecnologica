@@ -1,7 +1,9 @@
 ---
 tipo_documental: estado-da-arte
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Estado da Arte — Cooperação Brasil-China e cadeia do bambu no Brasil: trajetória, capacidades institucionais e condições de possibilidade

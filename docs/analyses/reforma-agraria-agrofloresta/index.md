@@ -151,7 +151,7 @@ Fichas de registro bibliográfico derivadas do manifesto de referências citadas
 ### Mulheres, agroecologia e economia feminista
 
 - [Siliprandi (2009) — Mulheres e agroecologia: a construção de novos sujeitos políticos na agricultura familiar](siliprandi-2009-mulheres-agroecologia.md)
-- [Siliprandi (2011) — Resumo da tese na Revista Brasileira de Agroecologia](siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md)
+- [Siliprandi (2009) — Resumo da tese na Revista Brasileira de Agroecologia](siliprandi-2009-mulheres-agroecologia-resumo-rbagroecologia.md)
 - [Telles (2018) — Desvelando a economia invisível das agricultoras agroecológicas](telles-2018-economia-invisivel-agricultoras-agroecologicas.md)
 - [Pontes Pereira (2019) — Mutirão de práticas agroecológicas no Vale do Ribeira](pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.md)
 - [Revista Agriculturas, v. 4, n. 2 — Organizações locais na promoção do desenvolvimento](agriculturas-2007-organizacoes-locais-desenvolvimento.md)

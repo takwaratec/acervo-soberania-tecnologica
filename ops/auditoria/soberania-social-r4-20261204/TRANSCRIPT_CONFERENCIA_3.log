@@ -1,0 +1,1019 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a242d6-d528-73f0-bd99-b1cc9d1a6760
+--------
+user
+# CONFERÊNCIA 3 — só o FURO_8, e o critério é o seu
+
+Rodada 2: `FURO_2`, `FURO_5`, `FURO_7` = `RESOLVIDO`. `FURO_8` = `NAO_RESOLVIDO`, com três objeções que eu
+aceitei por inteiro. Esta rodada tem uma pergunta só: **o `FURO_8` fechou?**
+
+Antes: `python3 conferir_pacote.py`. Eu rodei — `rc=0`, 9 cópias idênticas ao repositório, 4 objetos
+publicados conferidos. Se der diferente aí, o resto do parecer não vale.
+
+## O que eu fiz, na letra do seu critério
+
+Seu critério: *«linhas dispensadas precisam ser validadas contra um manifesto independente e verificável; sem
+isso, qualquer citação que dependa da dispensa deve resultar em `PARTIAL`, nunca em `PASS`. A saída também
+precisa mostrar o total dispensado separadamente.»*
+
+**Não existe manifesto independente** para o texto do Furtado — o extrato é a única fonte, e é dele que a
+ficha se afasta. Então a primeira metade do seu critério não é satisfazível e eu não vou fingir que é. Apliquei
+a segunda metade por inteiro:
+
+1. **dispensa declarada impede `PASS`.** `material/portao_custodia_e_citacao.py`, fim do bloco 6: se
+   `dispensa` não está vazia, o veredito é `PARTIAL`, o processo sai com **`rc=2`** e o registro
+   (`--registro`) grava `"veredito": "PARTIAL"` com a lista de dispensas. CI que leia `rc=0` como aprovação
+   não vê mais verde onde há prova incompleta.
+2. **total dispensado identificado na saída:**
+   `DISPENSA: furtado-1959-formacao-economica-do-brasil.md: 45 citacao(oes) fora da custodia por declaracao, de 1351 citacoes no total`
+3. **a dispensa tem de fechar com uma contagem declarada.** A ficha agora traz `citacoes_fora_da_custodia: 45`
+   e o portão compara com a medição: número que não bate é **falha**, não aviso.
+4. **o buraco dentro do intervalo** que você apontou: citação de uma linha passou a ser testada contra o
+   extrato inteiro, não contra `max_linha`. Mas medi o efeito e **não é falha em todos os casos** — o extrato
+   guarda só linha com texto, então linha em branco existe no original. Classifiquei: citação de linha única
+   em branco = **aviso com contagem**; linha fora do intervalo do extrato = **falha**; faixa que cobre linha em
+   branco = normal. Se você achar que a linha em branco também tem de reprovar, diga — mas então toda ficha que
+   cita faixa de páginas longas reprova.
+
+## E a medição corrigiu o número que eu publiquei
+
+Não eram 1.150 citações: eram **45 citações cobrindo 1.150 números de linha**. As 1.150 vinham da expansão das
+faixas dentro delas — erro meu, que você não teve como ver porque eu te dei o número, não a medição. Corrigido
+na ficha, no `†` do corpo, na nota de regime e no corpo da PR.
+
+## Efeito colateral que eu corrigi de verdade
+
+Ao ligar a conferência linha a linha, `rousseau-1755` acusou 3 marcadores de seção apontando linha em branco
+(`l.4`, `l.39`, `l.105` não existem no extrato). Passaram a usar a linha do **marcador** que o próprio extrato
+traz: `l.1 PRÉFACE`, `l.23 PREMIÈRE PARTIE`, `l.102 SECONDE PARTIE`, `l.171 NOTES`. Estrutura do extrato, não
+estimativa — e a ficha declara essa regra na `nota_de_ancora`.
+
+## Controles, com o instrumento que está no pacote
+
+| id | entrada | esperado agora | arquivo |
+|---|---|---|---|
+| N1 | ficha canônica | **`rc=2` PARTIAL** (dispensa de 45) | `SAIDA_N1_CANONICA.txt` |
+| N2 | corpo de 04/12 + front matter de hoje | `rc=1` | `SAIDA_N2_CORPO_04-12.txt` |
+| N3 | canônica sem `linhas_nao_custodiadas` | `rc=1`, 45 citações sem dispensa | `SAIDA_N3_SEM_DECLARACAO.txt` |
+
+N1 deixa de ser `rc=0` — e isso é a correção, não uma regressão: o veredito honesto desta ficha é `PARTIAL`.
+
+## O limite que continua de pé, e que eu não sei fechar
+
+Um agente mal-intencionado pode declarar `linhas_nao_custodiadas: "1-99999"` e `citacoes_fora_da_custodia: 45`.
+O portão aceita, porque ele verifica aritmética e contagem, não honestidade da faixa. **O que impede isso não é
+o instrumento**: é o `†` no corpo, o regime rebaixado, o número publicado e o `PARTIAL` que impede a leitura de
+verde. Se você tiver um critério verificável que não dependa de boa-fé, este é o momento de dizer.
+
+## Resposta
+
+```
+FURO_8 = RESOLVIDO | PARCIAL | NAO_RESOLVIDO
+EVIDENCIA = <arquivo:linha>
+VEREDITO_CONFERENCIA_3 = PASS | PARTIAL | FAIL
+ACHADOS_NOVOS = <n>
+```
+
+2026-12-04T20:55:06.002518Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+codex
+Vou executar primeiro `python3 conferir_pacote.py`, como você delimitou. Se a reprodução divergir do `rc=0` e das contagens informadas, vou parar a avaliação do FURO_8 e reportar a divergência.
+exec
+/bin/zsh -lc 'python3 conferir_pacote.py' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 753ms:
+PACOTE CONFERE — 9 copias identicas ao repositorio, 4 objetos publicados conferidos, instrumento com a conferencia de linha presente.
+
+exec
+/bin/zsh -lc "pwd && rg --files -g 'AGENTS_BASE.md' -g 'AGENTS_LOCAL.md' -g 'GOVERNANCA_VERSION.yaml' -g 'REPOSITORY_PROFILE.yaml' -g 'GOVERNANCA_DOCUMENTAL.md' -g 'SAIDA_N*.txt' -g 'conferir_pacote.py' -g 'conferir*.py' -g '*furtado*' -g '*rousseau*' -g '*FURO*' -g '*.md' -g '*.py' | head -200" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+controle_negativo.py
+FOCO_CONFERENCIA_3.md
+FOCO_CONFERENCIA_2.md
+PARECER_CONFERENCIA_2.md
+EMENDA_BRIEF.md
+PARECER.md
+FOCO_CONFERENCIA.md
+BRIEF.md
+ACATAMENTO.md
+conferir_pacote.py
+PARECER_CONFERENCIA.md
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md
+material/SAIDA_N3_SEM_DECLARACAO.txt
+material/ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md
+material/portao_custodia_e_citacao.py
+material/PUBLICADO_ipea-atlas-violencia-2024.md
+material/gerar_html_estado_da_arte_soberania.py
+material/SAIDA_N1_CANONICA.txt
+material/DIFF_furtado-1959-formacao-economica-do-brasil.patch
+material/DIFF_rousseau-1762-contrato-social.patch
+material/rastrear_eixo_social.py
+material/casar_ficha_binario.py
+material/SAIDA_N2_CORPO_04-12.txt
+material/PUBLICADO_rousseau-1762-contrato-social.md
+material/CORPO_DA_PR.md
+material/ESCOPO_DA_PR.md
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md
+
+exec
+/bin/zsh -lc "ls -la && find . -maxdepth 4 \\( -name AGENTS_BASE.md -o -name AGENTS_LOCAL.md -o -name GOVERNANCA_VERSION.yaml -o -name REPOSITORY_PROFILE.yaml -o -name GOVERNANCA_DOCUMENTAL.md \\) -print" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+total 3168
+drwxr-xr-x  19 fabiotakwara  staff      608 Dec  4 17:55 .
+drwxr-xr-x   3 fabiotakwara  staff       96 Dec  4 17:31 ..
+-rw-r--r--   1 fabiotakwara  staff    12385 Dec  4 17:53 ACATAMENTO.md
+-rw-r--r--   1 fabiotakwara  staff     8654 Dec  4 17:32 BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     2444 Dec  4 17:46 EMENDA_BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     7422 Dec  4 17:42 FOCO_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     5305 Dec  4 17:47 FOCO_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff     4371 Dec  4 17:54 FOCO_CONFERENCIA_3.md
+-rw-r--r--   1 fabiotakwara  staff     2838 Dec  4 17:53 HASHES.json
+-rw-r--r--   1 fabiotakwara  staff     9776 Dec  4 17:35 PARECER.md
+-rw-r--r--   1 fabiotakwara  staff     2571 Dec  4 17:45 PARECER_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     1640 Dec  4 17:49 PARECER_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff   275027 Dec  4 17:35 TRANSCRIPT.log
+-rw-r--r--   1 fabiotakwara  staff  1166680 Dec  4 17:45 TRANSCRIPT_CONFERENCIA.log
+-rw-r--r--   1 fabiotakwara  staff    72857 Dec  4 17:49 TRANSCRIPT_CONFERENCIA_2.log
+-rw-r--r--   1 fabiotakwara  staff     7004 Dec  4 17:55 TRANSCRIPT_CONFERENCIA_3.log
+-rw-r--r--   1 fabiotakwara  staff     4137 Dec  4 17:47 conferir_pacote.py
+-rw-r--r--   1 fabiotakwara  staff      873 Dec  4 17:32 controle_negativo.py
+drwxr-xr-x  30 fabiotakwara  staff      960 Dec  4 17:53 material
+
+codex
+O pacote reproduziu: `rc=0`, nove cópias idênticas, quatro objetos publicados, instrumento com conferência de linha presente. Os cinco documentos de governança listados nas instruções não estão no pacote; sigo agora as instruções fornecidas na mensagem e os registros versionados aqui para julgar exatamente o critério do parecer anterior.
+exec
+/bin/zsh -lc 'nl -ba FOCO_CONFERENCIA_3.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+exec
+/bin/zsh -lc 'nl -ba PARECER_CONFERENCIA_2.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+exec
+/bin/zsh -lc 'nl -ba material/portao_custodia_e_citacao.py' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+     1	# CONFERÊNCIA 3 — só o FURO_8, e o critério é o seu
+     2	
+     3	Rodada 2: `FURO_2`, `FURO_5`, `FURO_7` = `RESOLVIDO`. `FURO_8` = `NAO_RESOLVIDO`, com três objeções que eu
+     4	aceitei por inteiro. Esta rodada tem uma pergunta só: **o `FURO_8` fechou?**
+     5	
+     6	Antes: `python3 conferir_pacote.py`. Eu rodei — `rc=0`, 9 cópias idênticas ao repositório, 4 objetos
+     7	publicados conferidos. Se der diferente aí, o resto do parecer não vale.
+     8	
+     9	## O que eu fiz, na letra do seu critério
+    10	
+    11	Seu critério: *«linhas dispensadas precisam ser validadas contra um manifesto independente e verificável; sem
+    12	isso, qualquer citação que dependa da dispensa deve resultar em `PARTIAL`, nunca em `PASS`. A saída também
+    13	precisa mostrar o total dispensado separadamente.»*
+    14	
+    15	**Não existe manifesto independente** para o texto do Furtado — o extrato é a única fonte, e é dele que a
+    16	ficha se afasta. Então a primeira metade do seu critério não é satisfazível e eu não vou fingir que é. Apliquei
+    17	a segunda metade por inteiro:
+    18	
+    19	1. **dispensa declarada impede `PASS`.** `material/portao_custodia_e_citacao.py`, fim do bloco 6: se
+    20	   `dispensa` não está vazia, o veredito é `PARTIAL`, o processo sai com **`rc=2`** e o registro
+    21	   (`--registro`) grava `"veredito": "PARTIAL"` com a lista de dispensas. CI que leia `rc=0` como aprovação
+    22	   não vê mais verde onde há prova incompleta.
+    23	2. **total dispensado identificado na saída:**
+    24	   `DISPENSA: furtado-1959-formacao-economica-do-brasil.md: 45 citacao(oes) fora da custodia por declaracao, de 1351 citacoes no total`
+    25	3. **a dispensa tem de fechar com uma contagem declarada.** A ficha agora traz `citacoes_fora_da_custodia: 45`
+    26	   e o portão compara com a medição: número que não bate é **falha**, não aviso.
+    27	4. **o buraco dentro do intervalo** que você apontou: citação de uma linha passou a ser testada contra o
+    28	   extrato inteiro, não contra `max_linha`. Mas medi o efeito e **não é falha em todos os casos** — o extrato
+    29	   guarda só linha com texto, então linha em branco existe no original. Classifiquei: citação de linha única
+    30	   em branco = **aviso com contagem**; linha fora do intervalo do extrato = **falha**; faixa que cobre linha em
+    31	   branco = normal. Se você achar que a linha em branco também tem de reprovar, diga — mas então toda ficha que
+    32	   cita faixa de páginas longas reprova.
+    33	
+    34	## E a medição corrigiu o número que eu publiquei
+    35	
+    36	Não eram 1.150 citações: eram **45 citações cobrindo 1.150 números de linha**. As 1.150 vinham da expansão das
+    37	faixas dentro delas — erro meu, que você não teve como ver porque eu te dei o número, não a medição. Corrigido
+    38	na ficha, no `†` do corpo, na nota de regime e no corpo da PR.
+    39	
+    40	## Efeito colateral que eu corrigi de verdade
+    41	
+    42	Ao ligar a conferência linha a linha, `rousseau-1755` acusou 3 marcadores de seção apontando linha em branco
+    43	(`l.4`, `l.39`, `l.105` não existem no extrato). Passaram a usar a linha do **marcador** que o próprio extrato
+    44	traz: `l.1 PRÉFACE`, `l.23 PREMIÈRE PARTIE`, `l.102 SECONDE PARTIE`, `l.171 NOTES`. Estrutura do extrato, não
+    45	estimativa — e a ficha declara essa regra na `nota_de_ancora`.
+    46	
+    47	## Controles, com o instrumento que está no pacote
+    48	
+    49	| id | entrada | esperado agora | arquivo |
+    50	|---|---|---|---|
+    51	| N1 | ficha canônica | **`rc=2` PARTIAL** (dispensa de 45) | `SAIDA_N1_CANONICA.txt` |
+    52	| N2 | corpo de 04/12 + front matter de hoje | `rc=1` | `SAIDA_N2_CORPO_04-12.txt` |
+    53	| N3 | canônica sem `linhas_nao_custodiadas` | `rc=1`, 45 citações sem dispensa | `SAIDA_N3_SEM_DECLARACAO.txt` |
+    54	
+    55	N1 deixa de ser `rc=0` — e isso é a correção, não uma regressão: o veredito honesto desta ficha é `PARTIAL`.
+    56	
+    57	## O limite que continua de pé, e que eu não sei fechar
+    58	
+    59	Um agente mal-intencionado pode declarar `linhas_nao_custodiadas: "1-99999"` e `citacoes_fora_da_custodia: 45`.
+    60	O portão aceita, porque ele verifica aritmética e contagem, não honestidade da faixa. **O que impede isso não é
+    61	o instrumento**: é o `†` no corpo, o regime rebaixado, o número publicado e o `PARTIAL` que impede a leitura de
+    62	verde. Se você tiver um critério verificável que não dependa de boa-fé, este é o momento de dizer.
+    63	
+    64	## Resposta
+    65	
+    66	```
+    67	FURO_8 = RESOLVIDO | PARCIAL | NAO_RESOLVIDO
+    68	EVIDENCIA = <arquivo:linha>
+    69	VEREDITO_CONFERENCIA_3 = PASS | PARTIAL | FAIL
+    70	ACHADOS_NOVOS = <n>
+    71	```
+
+exec
+/bin/zsh -lc 'nl -ba material/SAIDA_N1_CANONICA.txt' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+     1	SIM — `linhas_nao_custodiadas` ainda permite fail-open: com uma faixa arbitrária, o gate pode terminar em `PASS` sem evidência para as linhas dispensadas.
+     2	
+     3	```text
+     4	FURO_2  = RESOLVIDO
+     5	FURO_5  = RESOLVIDO
+     6	FURO_7  = RESOLVIDO
+     7	FURO_8  = NAO_RESOLVIDO
+     8	VEREDITO_CONFERENCIA_2 = FAIL
+     9	ACHADOS_NOVOS = 2
+    10	```
+    11	
+    12	- **FURO_2:** a emenda retifica explicitamente a frase falsa e preserva o BRIEF histórico. Portanto, considero a correção feita por emenda suficiente para fechar o furo, embora o BRIEF continue contendo a afirmação falsa. A troca `l.236` → `l.290` segue `NAO_VERIFICAVEL` sem o extrato.
+    13	- **FURO_5:** o código atual implementa a conferência textual, e a saída registra linhas e trechos medidos. Os trechos não localizados aparecem como avisos para conferência manual, não como falhas do gate.
+    14	- **FURO_7:** a nota publicada identifica as três âncoras como amostra de 935 citações em 792 linhas distintas.
+    15	- **FURO_8:** além da faixa arbitrária poder dispensar linhas e ainda permitir `PASS`, encontrei dois problemas verificáveis: o código só detecta linhas maiores que a linha máxima do extrato, não linhas ausentes dentro desse limite; e o total de linhas declaradas fora da custódia não aparece identificado na saída — só entra na soma agregada.
+    16	
+    17	Critério mínimo para fechar o FURO_8: linhas dispensadas precisam ser validadas contra um manifesto independente e verificável; sem isso, qualquer citação que dependa da dispensa deve resultar em `PARTIAL`, nunca em `PASS`. A saída também precisa mostrar o total dispensado separadamente. O pacote confere (`rc=0`), e o escopo da PR está presente.
+ succeeded in 0ms:
+     1	"""Portão de custódia e citação: sem binário provado e sem página de original, não se cita.
+     2	
+     3	Mede a peça contra CUSTODIA_E_CITACAO_EIXO.json e reprova quando:
+     4	
+     5	  1. a peça cita obra em regime SEM_BINARIO, SCAN_SEM_TEXTO ou PAGINACAO_DIVERGENTE;
+     6	  2. a citação de obra em PAGINA_DE_ORIGINAL não usa p. N (a regra é página de original);
+     7	  3. a citação de obra em LINHA_DE_EXTRATO não usa l. N (a exceção tem forma própria);
+     8	  4. o localizador declarado não foi provado na página impressa — compara contra
+     9	     PROVA_CITACOES.json, que é a evidência por token;
+    10	  5. contagem declarada no front matter diverge do medido.
+    11	
+    12	Uso: python3 portao_custodia_e_citacao.py <peca.md> [--registro <saida.json>]
+    13	"""
+    14	from __future__ import annotations
+    15	
+    16	import hashlib
+    17	import json
+    18	import re
+    19	import sys
+    20	import unicodedata
+    21	from pathlib import Path
+    22	
+    23	AQUI = Path(__file__).resolve().parent
+    24	CUST = json.load(open(AQUI / "CUSTODIA_E_CITACAO_EIXO.json", encoding="utf-8"))
+    25	REGIME = {o["obra"]: o["regime"] for o in CUST["obras"]}
+    26	PROVA_PATH = AQUI / "PROVA_CITACOES.json"
+    27	PROVA = json.load(open(PROVA_PATH, encoding="utf-8")) if PROVA_PATH.exists() else []
+    28	PROVADAS = {(p["obra"], str(p["token"]), p["pagina_declarada"]) for p in PROVA
+    29	            if p.get("estado") == "PROVADO"}
+    30	
+    31	TXT = Path(sys.argv[1])
+    32	txt = TXT.read_text(encoding="utf-8")
+    33	fm_raw, corpo = txt.split("---\n", 2)[1], txt.split("---\n", 2)[2]
+    34	fm: dict[str, str] = {}
+    35	for linha in fm_raw.splitlines():
+    36	    if ":" in linha and not linha.startswith(" "):
+    37	        k, v = linha.split(":", 1)
+    38	        fm[k.strip()] = v.strip().strip('"')
+    39	
+    40	CIT = re.compile(
+    41	    r"\((?P<autor>[A-ZÉÁÍÓÚÂÊÔÃÕÇ][\w\.\s e&]{2,28}?)\s+(?P<ano>\d{4}),\s*"
+    42	    r"(?P<loc>(?:p\.|l\.)\s*\d+(?:\s*[–-]\s*\d+)?(?:\s*,\s*(?:p\.|l\.)\s*\d+)?)\)")
+    43	
+    44	falhas: list[str] = []
+    45	citadas: set[str] = set()
+    46	n_p = n_l = 0
+    47	
+    48	for m in CIT.finditer(corpo):
+    49	    autor, ano, loc = m.group("autor").strip(), m.group("ano"), m.group("loc")
+    50	    obra = next((o for o in REGIME if o.startswith(autor) and ano in o), None)
+    51	    if obra is None:
+    52	        falhas.append(f"citação de obra fora do registro: {autor} {ano}")
+    53	        continue
+    54	    citadas.add(obra)
+    55	    reg = REGIME[obra]
+    56	    if reg in ("SEM_BINARIO", "SCAN_SEM_TEXTO", "PAGINACAO_DIVERGENTE"):
+    57	        falhas.append(f"{obra} citada, mas o regime é {reg}")
+    58	        continue
+    59	    if reg == "PAGINA_DE_ORIGINAL":
+    60	        if not loc.startswith("p."):
+    61	            falhas.append(f"{obra} é PAGINA_DE_ORIGINAL e a citação não usa p.: {loc}")
+    62	            continue
+    63	        n_p += 1
+    64	        for num in re.findall(r"\d+", loc):
+    65	            if str(autor) and (obra, str(int(num)), int(num)) in PROVADAS:
+    66	                continue
+    67	            if not any(p[0] == obra and p[2] == int(num) for p in PROVADAS):
+    68	                falhas.append(f"{obra} p. {num}: página não provada em PROVA_CITACOES.json")
+    69	    else:  # LINHA_DE_EXTRATO
+    70	        if not loc.startswith("l."):
+    71	            falhas.append(f"{obra} é LINHA_DE_EXTRATO e a citação não usa l.: {loc}")
+    72	            continue
+    73	        n_l += 1
+    74	
+    75	# regime de custódia declarado: frase de conferência sem arquivo é o defeito que a auditoria derruba
+    76	PAGINAS = re.compile(r"\bp{1,2}\.\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?")
+    77	REGIMES_LICITOS = {"pagina-de-original", "linha-de-extrato", "custodia-sem-ocr",
+    78	                   "citacao-por-secao-xml", "sintese-sem-ancora", "custodia-parcial",
+    79	                   "referencia-bibliografica", "citacao-encadeada-apud",
+    80	                   "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial"}
+    81	LINGUAGEM_DE_LEITURA = ("integral conferido", "conferido integralmente", "conferi",
+    82	                        "lido integralmente", "leitura integral")
+    83	# o portão mede as gavetas DESTE eixo. As demais gavetas do repositório têm as fichas
+    84	# que ainda não passaram por esta rodada; contá-las aqui produz 111 falhas de outro eixo,
+    85	# que nem este portão tem base para julgar (o casamento ficha-binário cobriu só o eixo social).
+    86	GAVETAS_DO_EIXO = {
+    87	    "politica-habitacional", "grandes-obras-amazonia", "percecao-social",
+    88	    "avaliacao-pos-ocupacao", "bioeconomia-amazonica", "fundamentos",
+    89	    "habitacao-social", "reforma-agraria-agrofloresta", "respaldo-academico",
+    90	    "cooperacao-brasil-china", "soberania-social", "arquitetura-vernacular",
+    91	}
+    92	arquivos_ficha = sorted(f for f in (AQUI.parent).glob("*/**.md") if f.parent.name in GAVETAS_DO_EIXO)
+    93	problemas_regime = []
+    94	for f in arquivos_ficha:
+    95	    try:
+    96	        txtf = f.read_text(encoding="utf-8", errors="replace")
+    97	    except OSError:
+    98	        continue
+    99	    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+   100	    if not m:
+   101	        continue
+   102	    fmf = m.group(1)
+   103	    reg = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+   104	    fp = re.search(r"^fonte_primaria:\s*(.+)$", fmf, re.M)
+   105	    # estado da arte, mapa, agenda e instrumento DESCREVEM a conferência das obras que citam;
+   106	    # não afirmam ter lido a obra. Exigir regime deles confunde documento com ficha.
+   107	    tipo = re.search(r"^tipo_documental:\s*(\S+)", fmf, re.M)
+   108	    tipo_v = tipo.group(1).strip().strip('"') if tipo else ""
+   109	    if tipo_v.startswith(("estado-da-arte", "instrumento-de-pesquisa", "indice")):
+   110	        continue
+   111	    if not fp:
+   112	        continue
+   113	    valor = fp.group(1).lower()
+   114	    declara_leitura = any(l in valor for l in LINGUAGEM_DE_LEITURA)
+   115	    if not declara_leitura:
+   116	        continue
+   117	    regime = reg.group(1).strip().strip('"') if reg else None
+   118	    if regime is None:
+   119	        problemas_regime.append(f"{f.parent.name}/{f.name}: afirma conferência integral sem regime_de_custodia")
+   120	    elif regime in ("referencia-bibliografica", "citacao-encadeada-apud",
+   121	                    "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial",
+   122	                    "sintese-sem-ancora", "custodia-parcial"):
+   123	        problemas_regime.append(f"{f.parent.name}/{f.name}: regime {regime} não autoriza afirmar leitura integral")
+   124	    elif regime not in REGIMES_LICITOS:
+   125	        problemas_regime.append(f"{f.parent.name}/{f.name}: regime desconhecido ({regime})")
+   126	
+   127	# pagina citada acima do total do PDF exige offset de paginacao declarado.
+   128	# Um recorte com paginacao propria e legitimo; citar p.180 num PDF de 6 paginas sem declarar
+   129	# o deslocamento e o mesmo defeito que citar pagina inexistente.
+   130	problemas_faixa = []
+   131	for f in arquivos_ficha:
+   132	    try:
+   133	        txtf = f.read_text(encoding="utf-8", errors="replace")
+   134	    except OSError:
+   135	        continue
+   136	    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+   137	    if not m:
+   138	        continue
+   139	    fmf = m.group(1)
+   140	    cam = re.search(r'^arquivo_caminho:\s*"?([^"\n]+)"?', fmf, re.M)
+   141	    reg_f = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+   142	    if not cam:
+   143	        # regime que afirma custodia com pagina de original tem de apontar o arquivo.
+   144	        if reg_f and reg_f.group(1) in ("pagina-de-original", "linha-de-extrato", "custodia-sem-ocr"):
+   145	            problemas_faixa.append(
+   146	                f"{f.parent.name}/{f.name}: regime {reg_f.group(1)} sem arquivo_caminho declarado")
+   147	        continue
+   148	    arq = Path(cam.group(1).strip())
+   149	    if not arq.exists():
+   150	        problemas_faixa.append(f"{f.parent.name}/{f.name}: arquivo_caminho declarado nao existe")
+   151	        continue
+   152	    pg = re.search(r"^arquivo_paginas:\s*(\d+)", fmf, re.M)
+   153	    if pg:
+   154	        total = int(pg.group(1))
+   155	    else:
+   156	        # sem arquivo_paginas declarado, medir o PDF: deixar passar faria a checagem
+   157	        # depender de a ficha declarar o campo que se quer verificar.
+   158	        try:
+   159	            import pymupdf as _fitz
+   160	            _d = _fitz.open(arq)
+   161	            total = _d.page_count
+   162	            _d.close()
+   163	        except Exception:
+   164	            problemas_faixa.append(f"{f.parent.name}/{f.name}: binario ilegivel para medir paginas")
+   165	            continue
+   166	    # medir so o CORPO: no front matter, "p. 589-610" e a faixa do periodico e
+   167	    # "p. 194" pode ser a pagina da licenca — metadado, nao citacao de conteudo.
+   168	    corpo_f = re.sub(r"^---\n.*?\n---\n", "", txtf, count=1, flags=re.S)
+   169	    citadas_faixa = sorted({int(a) for a, b in PAGINAS.findall(corpo_f)} |
+   170	                           {int(b) for a, b in PAGINAS.findall(corpo_f) if b})
+   171	    # páginas de OUTRAS obras citadas dentro da ficha não pertencem a este binário e
+   172	    # devem estar declaradas, não simplesmente ignoradas.
+   173	    terc = re.search(r'^paginas_de_terceiros:\s*"([^"]*)"', fmf, re.M)
+   174	    if terc:
+   175	        for n_t in re.findall(r"\d+", terc.group(1)):
+   176	            if int(n_t) in citadas_faixa:
+   177	                citadas_faixa.remove(int(n_t))
+   178	    # páginas declaradas como NÃO custodiadas (†) também saem da conta, mas só se o
+   179	    # regime for custodia-parcial — declarar página faltante em regime de página de
+   180	    # original seria dar nome ao atalho.
+   181	    if reg_f and reg_f.group(1) == "custodia-parcial":
+   182	        nc = re.search(r'^paginas_nao_custodiadas:\s*"([^"]*)"', fmf, re.M)
+   183	        if nc:
+   184	            for n_t in re.findall(r"\d+", nc.group(1)):
+   185	                if int(n_t) in citadas_faixa:
+   186	                    citadas_faixa.remove(int(n_t))
+   187	    if citadas_faixa and max(citadas_faixa) > total:
+   188	        off_m = re.search(r"^offset_paginacao:\s*(-?\d+)", fmf, re.M)
+   189	        if not off_m:
+   190	            problemas_faixa.append(
+   191	                f"{f.parent.name}/{f.name}: cita p.{max(citadas_faixa)} num PDF de {total} paginas sem offset_paginacao declarado")
+   192	        else:
+   193	            # o offset tem de fechar a aritmetica: a pagina impressa existe se
+   194	            # offset < impressa <= offset + total. Offset declarado que nao cobre
+   195	            # a maior pagina citada e atalho para produzir PASS.
+   196	            off = int(off_m.group(1))
+   197	            if not (total + off >= max(citadas_faixa) >= off + 1):
+   198	                problemas_faixa.append(
+   199	                    f"{f.parent.name}/{f.name}: offset {off} nao fecha com a maior pagina citada "
+   200	                    "(" + str(max(citadas_faixa)) + " num PDF de " + str(total)
+   201	                    + " paginas; faixa valida com esse offset: " + str(off + 1) + "-" + str(off + total) + ")")
+   202	
+   203	# total de citações no corpo: medir e exigir (derivar, não repetir)
+   204	if fm.get("ancoras_no_texto", "").strip() != str(n_p + n_l):
+   205	    falhas.append(f"ancoras_no_texto={fm.get('ancoras_no_texto')} x medido={n_p + n_l}")
+   206	
+   207	# divisão das citadas por regime: medir e exigir
+   208	por_regime: dict[str, set[str]] = {}
+   209	for m in CIT.finditer(corpo):
+   210	    autor, ano, loc = m.group("autor").strip(), m.group("ano"), m.group("loc")
+   211	    obra = next((o for o in REGIME if o.startswith(autor) and ano in o), None)
+   212	    if obra:
+   213	        por_regime.setdefault(REGIME[obra], set()).add(obra)
+   214	
+   215	if fm.get("citadas_pagina_de_original", "").strip() != str(len(por_regime.get("PAGINA_DE_ORIGINAL", set()))):
+   216	    falhas.append(f"citadas_pagina_de_original={fm.get('citadas_pagina_de_original')} x medido="
+   217	                  f"{len(por_regime.get('PAGINA_DE_ORIGINAL', set()))}")
+   218	if fm.get("citadas_linha_de_extrato", "").strip() != str(len(por_regime.get("LINHA_DE_EXTRATO", set()))):
+   219	    falhas.append(f"citadas_linha_de_extrato={fm.get('citadas_linha_de_extrato')} x medido="
+   220	                  f"{len(por_regime.get('LINHA_DE_EXTRATO', set()))}")
+   221	
+   222	# contagem declarada
+   223	medido_com_bin = sum(1 for r in REGIME.values()
+   224	                     if r in ("PAGINA_DE_ORIGINAL", "LINHA_DE_EXTRATO"))
+   225	for campo, esperado in [("obras_citadas", len(citadas)),
+   226	                        ("obras_sem_binario", sum(1 for r in REGIME.values() if r == "SEM_BINARIO")),
+   227	                        ("obras_scan_sem_texto", sum(1 for r in REGIME.values() if r == "SCAN_SEM_TEXTO"))]:
+   228	    if fm.get(campo, "").strip() != str(esperado):
+   229	        falhas.append(f"{campo}={fm.get(campo)} x medido={esperado}")
+   230	
+   231	# ---------------------------------------------------------------------------------------
+   232	# 6. LINHA_DE_EXTRATO: forma nao e correspondencia.
+   233	# Ate 2026-12-04 este portao so exigia que a citacao usasse "l. N" e que a contagem
+   234	# declarada batesse. Isso deixou passar ficha que aponta linha real para trecho que nao
+   235	# sustenta a afirmacao — foi o defeito da versao de 04/12 do Furtado, que reescreveu 269
+   236	# paragrafos de ancoras e recebeu PASS.
+   237	#
+   238	# A conferencia aqui e textual e usa o que e conferivel: o TRECHO LITERAL entre aspas.
+   239	# Parafrase nao se mede por n-grama (fonte em frances, ficha em portugues nao compartilha
+   240	# nenhuma palavra por construcao), e medir parafrase por semelhanca lexical acusa ficha
+   241	# honesta. Entao: paragrafo com citacao literal e obrigado a ter o trecho na linha citada.
+   242	# ---------------------------------------------------------------------------------------
+   243	problemas_linha: list[str] = []
+   244	avisos_linha: list[str] = []
+   245	dispensa: list[tuple[str, int, int]] = []
+   246	medido_linhas: dict[str, int] = {}
+   247	medido_trechos: dict[str, tuple[int, int]] = {}
+   248	
+   249	
+   250	def _norm(s: str) -> str:
+   251	    s = unicodedata.normalize("NFKD", (s or "").lower())
+   252	    s = "".join(c for c in s if not unicodedata.combining(c))
+   253	    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", s)).strip()
+   254	
+   255	
+   256	CIT_L = re.compile(r"\(?(?:cf\.\s*)?l\.\s?([\d,\s\u2013\u2014-]+)\)?")
+   257	ASPA = re.compile(r"\u201c([^\u201d]{25,400})\u201d|\u00ab([^\u00bb]{25,400})\u00bb|\"([^\"]{25,400})\"")
+   258	
+   259	
+   260	def _expandir(trecho: str) -> list[int]:
+   261	    out: list[int] = []
+   262	    m = re.search(r"l\.\s?([\d,\s\u2013\u2014-]+)", trecho)
+   263	    if not m:
+   264	        return out
+   265	    for tk in re.split(r"[,\s]+", m.group(1).strip()):
+   266	        if re.fullmatch(r"\d+", tk):
+   267	            out.append(int(tk))
+   268	        elif re.fullmatch(r"\d+\s*[\u2013\u2014-]\s*\d+", tk):
+   269	            a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+   270	            out += list(range(int(a), int(b) + 1))
+   271	    return out
+   272	
+   273	
+   274	for f in arquivos_ficha:
+   275	    try:
+   276	        txtf = f.read_text(encoding="utf-8", errors="replace")
+   277	    except OSError:
+   278	        continue
+   279	    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+   280	    if not m:
+   281	        continue
+   282	    fmf = m.group(1)
+   283	    reg_m = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+   284	    if not reg_m:
+   285	        continue
+   286	    ext_m = re.search(r'^arquivo_extracao:\s*"?([^"\n]+)"?', fmf, re.M)
+   287	    # so entra ficha que ancora por linha e declara o extrato; sem extrato a linha nao
+   288	    # pode ser medida, e isso e falha quando o regime AFIRMA ancoragem por linha.
+   289	    if reg_m.group(1) == "linha-de-extrato" and not ext_m:
+   290	        problemas_linha.append(
+   291	            f"{f.parent.name}/{f.name}: regime linha-de-extrato sem arquivo_extracao — "
+   292	            "a linha citada nao pode ser medida")
+   293	        continue
+   294	    if not ext_m:
+   295	        continue
+   296	    ext_p = Path(ext_m.group(1).strip())
+   297	    if not ext_p.exists():
+   298	        problemas_linha.append(f"{f.parent.name}/{f.name}: arquivo_extracao declarado nao existe")
+   299	        continue
+   300	    try:
+   301	        blocos = json.load(open(ext_p, encoding="utf-8"))["conteudo"]
+   302	    except Exception:
+   303	        problemas_linha.append(f"{f.parent.name}/{f.name}: arquivo_extracao ilegivel")
+   304	        continue
+   305	    por_linha = {b["linha"]: b.get("texto", "") for b in blocos if "linha" in b}
+   306	    max_linha = max(por_linha) if por_linha else 0
+   307	    norm_linha = {l: _norm(t_) for l, t_ in por_linha.items()}
+   308	
+   309	    # linhas declaradas como NAO custodiadas saem da conta, mas so em custodia-parcial:
+   310	    # declarar linha faltante em regime cheio seria dar nome ao atalho.
+   311	    declaradas_nao: set[int] = set()
+   312	    ln_m = re.search(r'^linhas_nao_custodiadas:\s*"([^"]*)"', fmf, re.M)
+   313	    if ln_m and reg_m.group(1) == "custodia-parcial":
+   314	        for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", ln_m.group(1)):
+   315	            if re.search(r"[\u2013\u2014-]", tk):
+   316	                a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+   317	                declaradas_nao |= set(range(int(a), int(b) + 1))
+   318	            else:
+   319	                declaradas_nao.add(int(tk))
+   320	
+   321	    corpo_f = re.sub(r"^---\n.*?\n---\n", "", txtf, count=1, flags=re.S)
+   322	    inexistentes: list[int] = []
+   323	    dispensadas_citadas: set[int] = set()
+   324	    linhas_em_branco: list[int] = []
+   325	    n_dispensadas = 0
+   326	    sem_trecho: list[str] = []
+   327	    n_cit = n_trechos = 0
+   328	    for par in [p for p in corpo_f.split("\n\n") if len(p.strip()) > 80]:
+   329	        achados = CIT_L.findall(par)
+   330	        if not achados:
+   331	            continue
+   332	        linhas: list[int] = []
+   333	        for trecho in achados:
+   334	            for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", trecho):
+   335	                faixa = re.search(r"[\u2013\u2014-]", tk)
+   336	                if faixa:
+   337	                    a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+   338	                    faixa_ls = list(range(int(a), int(b) + 1))
+   339	                    presentes = [x for x in faixa_ls if x in por_linha]
+   340	                    n_cit += 1
+   341	                    if presentes:
+   342	                        linhas.extend(presentes)
+   343	                        # Fronteira = fora do INTERVALO do extrato. Linha em branco DENTRO do
+   344	                        # intervalo e fato do original (o extrato guarda so linha com texto), e
+   345	                        # faixa que cobre linha em branco e citacao normal.
+   346	                        fora = [x for x in faixa_ls if x > max_linha or x < 1]
+   347	                        if fora:
+   348	                            if all(x in declaradas_nao for x in fora):
+   349	                                dispensadas_citadas.update(fora)
+   350	                                n_dispensadas += 1
+   351	                            else:
+   352	                                inexistentes.append(fora[0])
+   353	                    elif faixa_ls and all(x in declaradas_nao for x in faixa_ls):
+   354	                        # faixa inteira dentro do que a ficha declara fora da custodia
+   355	                        dispensadas_citadas.update(faixa_ls)
+   356	                        n_dispensadas += 1
+   357	                    else:
+   358	                        inexistentes.append(int(a))
+   359	                    continue
+   360	                l = int(tk)
+   361	                n_cit += 1
+   362	                # citacao de UMA linha tem de existir. Faixa nao: linha em branco no
+   363	                # original nao tem texto no extrato e isso nao e defeito da ficha.
+   364	                if l > max_linha or l < 1:
+   365	                    # fora do intervalo do extrato: so vale se declarado
+   366	                    if l in declaradas_nao:
+   367	                        dispensadas_citadas.add(l)
+   368	                        n_dispensadas += 1
+   369	                        continue
+   370	                    inexistentes.append(l)
+   371	                elif l not in por_linha:
+   372	                    # linha em branco no original: citacao sem texto para conferir. Nao e
+   373	                    # fabricacao, mas tambem nao e prova — vai para aviso, com contagem.
+   374	                    linhas_em_branco.append(l)
+   375	                else:
+   376	                    linhas.append(l)
+   377	        # o que e conferivel: trecho literal entre aspas tem de estar na linha citada
+   378	        for grupo in ASPA.findall(par):
+   379	            frase = next((g for g in grupo if g), "")
+   380	            if len(_norm(frase)) < 40 or not linhas:
+   381	                continue
+   382	            n_trechos += 1
+   383	            alvo = _norm(frase)
+   384	            achou = any(alvo in norm_linha.get(l, "") for l in linhas)
+   385	            if not achou and len(alvo) > 60:
+   386	                # tolera quebra de bloco: procura nas vizinhas (+-2)
+   387	                achou = any(alvo in " ".join(norm_linha.get(l + d, "") for d in range(-2, 3))
+   388	                            for l in linhas)
+   389	            if not achou:
+   390	                sem_trecho.append(frase[:70])
+   391	    medido_linhas[f.name] = n_cit
+   392	    medido_trechos[f.name] = (n_trechos, n_trechos - len(sem_trecho))
+   393	    if inexistentes:
+   394	        problemas_linha.append(
+   395	            f"{f.parent.name}/{f.name}: {len(set(inexistentes))} linha(s) citada(s) fora do extrato de "
+   396	            f"{max_linha} linhas e fora de linhas_nao_custodiadas (ex.: {sorted(set(inexistentes))[:5]})")
+   397	    if dispensadas_citadas:
+   398	        # A dispensa nao pode ser faixa auto-declarada. Ela e CONFERIDA contra a contagem
+   399	        # que a ficha declara: se o numero nao fechar, e falha (nao aviso).
+   400	        decl_n = re.search(r"^citacoes_fora_da_custodia:\s*(\d+)", fmf, re.M)
+   401	        if not decl_n:
+   402	            problemas_linha.append(
+   403	                f"{f.parent.name}/{f.name}: {n_dispensadas} citacao(oes) dispensada(s) por "
+   404	                "linhas_nao_custodiadas sem o campo citacoes_fora_da_custodia declarando quantas sao")
+   405	        elif int(decl_n.group(1)) != n_dispensadas:
+   406	            problemas_linha.append(
+   407	                f"{f.parent.name}/{f.name}: citacoes_fora_da_custodia declara {decl_n.group(1)} "
+   408	                f"e a medicao encontra {n_dispensadas} citacao(oes) — a faixa declarada nao "
+   409	                "fecha com o uso que a ficha faz dela")
+   410	        # e o veredito do portao nao pode ser PASS enquanto houver dispensa
+   411	        dispensa.append((f.name, n_dispensadas, n_cit))
+   412	    if linhas_em_branco:
+   413	        avisos_linha.append(
+   414	            f"{f.parent.name}/{f.name}: {len(set(linhas_em_branco))} citacao(oes) apontam linha em branco no "
+   415	            f"extrato (ex.: {sorted(set(linhas_em_branco))[:5]}) — sem texto para conferir")
+   416	    if sem_trecho:
+   417	        # NAO e falha: o comparador de trecho literal tem falso positivo conhecido —
+   418	        # captura o texto ENTRE duas aspas quando a ficha usa aspas compostas, e trecho
+   419	        # citado em outro idioma (traducao do autor) nao existe no original. Reprovar por
+   420	        # isso seria ruido que desliga o instrumento.
+   421	        avisos_linha.append(
+   422	            f"{f.parent.name}/{f.name}: {len(sem_trecho)} de {n_trechos} trechos literais nao "
+   423	            f"localizados na linha citada (ex.: \"{sem_trecho[0][:60]}...\") — conferir a mao")
+   424	    # amostra declarada tem de se declarar amostra
+   425	    av = re.search(r"^ancoras_verificadas:\s*(\d+)", fmf, re.M)
+   426	    if reg_m.group(1) == "linha-de-extrato" and not av:
+   427	        problemas_linha.append(f"{f.parent.name}/{f.name}: linha-de-extrato sem ancoras_verificadas")
+   428	    elif av and int(av.group(1)) < n_trechos and not re.search(r"^nota_de_ancora:", fmf, re.M):
+   429	        problemas_linha.append(
+   430	            f"{f.parent.name}/{f.name}: ancoras_verificadas={av.group(1)} de {n_trechos} trechos "
+   431	            "conferiveis, sem nota_de_ancora declarando amostra")
+   432	
+   433	print(f"linhas de extrato medidas: {len(medido_linhas)} ficha(s) · "
+   434	      f"{sum(medido_linhas.values())} citacoes de linha · "
+   435	      f"{sum(a for a, b in medido_trechos.values())} trechos literais conferidos contra o extrato")
+   436	for nome_f, n_disp, total_f in dispensa:
+   437	    print(f"  DISPENSA: {nome_f}: {n_disp} citacao(oes) fora da custodia por declaracao, de {total_f} "
+   438	          f"citacoes no total — o veredito deste portao nao pode ser PASS")
+   439	for al_ in avisos_linha:
+   440	    print("  LINHA-AVISO:", al_)
+   441	for pl in problemas_linha:
+   442	    print("  LINHA:", pl)
+   443	falhas.extend(f"linha: {pl}" for pl in problemas_linha)
+   444	if dispensa:
+   445	    # Regra: dispensa declarada impede PASS. O portao mede o que pode provar; o que a ficha
+   446	    # dispensa fica fora da prova, e veredito que ignora isso e o fail-open que a auditoria
+   447	    # apontou duas vezes.
+   448	    veredito_limitado = (
+   449	        f"dispensa declarada em {len(dispensa)} ficha(s) "
+   450	        f"({sum(d[1] for d in dispensa)} citacoes) — sem manifesto independente, o maximo e PARTIAL")
+   451	else:
+   452	    veredito_limitado = ""
+   453	
+   454	if "--registro" in sys.argv:
+   455	    destino = Path(sys.argv[sys.argv.index("--registro") + 1])
+   456	    destino.write_text(json.dumps({
+   457	        "schema": "TAKWARATEC/REGISTRO_CONFERENCIA/1",
+   458	        "documento": TXT.name,
+   459	        "sha256_documento": hashlib.sha256(TXT.read_bytes()).hexdigest(),
+   460	        "instrumento": "docs/analyses/soberania-social/portao_custodia_e_citacao.py",
+   461	        "fonte_de_custodia": "CUSTODIA_E_CITACAO_EIXO.json",
+   462	        "evidencia": "PROVA_CITACOES.json",
+   463	        "checagens": {
+   464	            "citacao_so_de_obra_citavel": {"falhas": sum(1 for f in falhas if "o regime é" in f)},
+   465	            "pagina_de_original_conferida": {"citacoes_p": n_p,
+   466	                                             "falhas": sum(1 for f in falhas if "não provada" in f)},
+   467	            "linha_de_extrato_declarada": {"citacoes_l": n_l},
+   468	            "obras_citadas": sorted(citadas),
+   469	        "citadas_por_regime": {k: sorted(v) for k, v in por_regime.items()},
+   470	        },
+   471	        "veredito": ("FALHA" if falhas else ("PARTIAL" if dispensa else "PASS")),
+   472	        "dispensa": [{"ficha": nome_f, "linhas_dispensadas": n_disp, "citacoes_no_total": total_f}
+   473	                     for nome_f, n_disp, total_f in dispensa],
+   474	    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+   475	    print(f"registro: {destino.name}")
+   476	
+   477	print(f"obras citadas: {len(citadas)} · p.: {n_p} · l.: {n_l}")
+   478	print(f"fichas do eixo medidas: {len(arquivos_ficha)} · sem regime declarado apesar de afirmar leitura: {len(problemas_regime)}")
+   479	for pr in problemas_regime:
+   480	    print("  REGIME:", pr)
+   481	if problemas_regime:
+   482	    falhas.extend(f"regime: {pr}" for pr in problemas_regime)
+   483	print(f"faixa de paginacao: {len(problemas_faixa)} ficha(s) citando alem do PDF sem offset declarado")
+   484	for pf in problemas_faixa:
+   485	    print("  FAIXA:", pf)
+   486	if problemas_faixa:
+   487	    falhas.extend(f"faixa: {pf}" for pf in problemas_faixa)
+   488	if falhas:
+   489	    print(f"\nFALHAS ({len(falhas)}):")
+   490	    for f in falhas:
+   491	        print("  -", f)
+   492	    sys.exit(1)
+   493	if dispensa:
+   494	    print(f"\nPARTIAL — {veredito_limitado}. O que o portao provou: pagina de original conferida e linha"
+   495	          f" existente no extrato. O que ele NAO prova: as linhas dispensadas por declaracao.")
+   496	else:
+   497	    print("\nPASS — toda obra citada é citável e toda página foi provada")
+   498	
+   499	if dispensa:
+   500	    # rc=2 e PARTIAL, nao rc=0: dispensa declarada nao e "verde". CI que leia rc=0 como
+   501	    # aprovacao veria PASS onde ha prova incompleta.
+   502	    sys.exit(2)
+
+exec
+/bin/zsh -lc 'nl -ba material/SAIDA_N2_CORPO_04-12.txt' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+     1	linhas de extrato medidas: 2 ficha(s) · 1710 citacoes de linha · 764 trechos literais conferidos contra o extrato
+     2	  DISPENSA: furtado-1959-formacao-economica-do-brasil.md: 45 citacao(oes) fora da custodia por declaracao, de 1351 citacoes no total — o veredito deste portao nao pode ser PASS
+     3	  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 588 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+     4	  LINHA-AVISO: soberania-social/rousseau-1755-discurso-desigualdade.md: 68 de 176 trechos literais nao localizados na linha citada (ex.: "Je conçois dans l'espèce humaine deux sortes d'inégalités : ...") — conferir a mao
+     5	obras citadas: 12 · p.: 20 · l.: 9
+     6	fichas do eixo medidas: 205 · sem regime declarado apesar de afirmar leitura: 0
+     7	faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+     8	
+     9	PARTIAL — dispensa declarada em 1 ficha(s) (45 citacoes) — sem manifesto independente, o maximo e PARTIAL. O que o portao provou: pagina de original conferida e linha existente no extrato. O que ele NAO prova: as linhas dispensadas por declaracao.
+
+exec
+/bin/zsh -lc 'nl -ba material/SAIDA_N3_SEM_DECLARACAO.txt' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+     1	linhas de extrato medidas: 1 ficha(s) · 1327 citacoes de linha · 538 trechos literais conferidos contra o extrato
+     2	  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 537 de 538 trechos literais nao localizados na linha citada (ex.: "fazia crescer a renda real apenas no montante
+     3	  corresponden...") — conferir a mao
+     4	  LINHA: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 115 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9200, 9215, 9311, 9319, 9329])
+     5	obras citadas: 12 · p.: 20 · l.: 9
+     6	fichas do eixo medidas: 2 · sem regime declarado apesar de afirmar leitura: 0
+     7	faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+     8	
+     9	FALHAS (1):
+    10	  - linha: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 115 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9200, 9215, 9311, 9319, 9329])
+
+ succeeded in 0ms:
+     1	linhas de extrato medidas: 1 ficha(s) · 1351 citacoes de linha · 588 trechos literais conferidos contra o extrato
+     2	  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 588 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+     3	  LINHA: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 40 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9171, 9645, 9695, 9783, 9918])
+     4	obras citadas: 12 · p.: 20 · l.: 9
+     5	fichas do eixo medidas: 2 · sem regime declarado apesar de afirmar leitura: 0
+     6	faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+     7	
+     8	FALHAS (1):
+     9	  - linha: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 40 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9171, 9645, 9695, 9783, 9918])
+
+exec
+/bin/zsh -lc "rg --files material | sort | sed -n '1,100p' && rg -n \"FURO_8|dispensad|nao custodiad|linha.*fora\" PARECER.md PARECER_CONFERENCIA.md PARECER_CONFERENCIA_2.md ACATAMENTO.md material/CORPO_DA_PR.md material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md material/portao_custodia_e_citacao.py" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+material/ARQUIVOS_DA_PR.txt
+material/CONTROLE_NEGATIVO.json
+material/CORPO_DA_PR.md
+material/CUSTODIA_64.json
+material/CUSTODIA_E_CITACAO_EIXO.json
+material/DIFF_furtado-1959-formacao-economica-do-brasil.patch
+material/DIFF_inventario.patch
+material/DIFF_ipea-atlas-violencia-2024.patch
+material/DIFF_mkdocs.patch
+material/DIFF_rousseau-1762-contrato-social.patch
+material/ESCOPO_DA_PR.md
+material/ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md
+material/FURTADO-1959.json
+material/PROVA_CITACOES.json
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md
+material/PUBLICADO_ipea-atlas-violencia-2024.md
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md
+material/PUBLICADO_rousseau-1762-contrato-social.md
+material/RASTREIO_EIXO_SOCIAL.json
+material/SAIDA_N1_CANONICA.txt
+material/SAIDA_N2_CORPO_04-12.txt
+material/SAIDA_N3_SEM_DECLARACAO.txt
+material/SAIDA_REFERENCIA_PORTAO.txt
+material/VINCULO_FICHA_BINARIO.json
+material/casar_ficha_binario.py
+material/gerar_html_estado_da_arte_soberania.py
+material/portao_custodia_e_citacao.py
+material/rastrear_eixo_social.py
+material/portao_custodia_e_citacao.py:323:    dispensadas_citadas: set[int] = set()
+material/portao_custodia_e_citacao.py:325:    n_dispensadas = 0
+material/portao_custodia_e_citacao.py:349:                                dispensadas_citadas.update(fora)
+material/portao_custodia_e_citacao.py:350:                                n_dispensadas += 1
+material/portao_custodia_e_citacao.py:355:                        dispensadas_citadas.update(faixa_ls)
+material/portao_custodia_e_citacao.py:356:                        n_dispensadas += 1
+material/portao_custodia_e_citacao.py:367:                        dispensadas_citadas.add(l)
+material/portao_custodia_e_citacao.py:368:                        n_dispensadas += 1
+material/portao_custodia_e_citacao.py:395:            f"{f.parent.name}/{f.name}: {len(set(inexistentes))} linha(s) citada(s) fora do extrato de "
+material/portao_custodia_e_citacao.py:396:            f"{max_linha} linhas e fora de linhas_nao_custodiadas (ex.: {sorted(set(inexistentes))[:5]})")
+material/portao_custodia_e_citacao.py:397:    if dispensadas_citadas:
+material/portao_custodia_e_citacao.py:403:                f"{f.parent.name}/{f.name}: {n_dispensadas} citacao(oes) dispensada(s) por "
+material/portao_custodia_e_citacao.py:404:                "linhas_nao_custodiadas sem o campo citacoes_fora_da_custodia declarando quantas sao")
+material/portao_custodia_e_citacao.py:405:        elif int(decl_n.group(1)) != n_dispensadas:
+material/portao_custodia_e_citacao.py:408:                f"e a medicao encontra {n_dispensadas} citacao(oes) — a faixa declarada nao "
+material/portao_custodia_e_citacao.py:411:        dispensa.append((f.name, n_dispensadas, n_cit))
+material/portao_custodia_e_citacao.py:472:        "dispensa": [{"ficha": nome_f, "linhas_dispensadas": n_disp, "citacoes_no_total": total_f}
+material/portao_custodia_e_citacao.py:495:          f" existente no extrato. O que ele NAO prova: as linhas dispensadas por declaracao.")
+PARECER.md:4:MEDICAO  = Recalculei os 15 SHA256 do manifesto: todos conferem. Testei os cinco controles contra o texto normalizado da linha indicada: todos foram rejeitados como citações inexistentes. O script `controle_negativo.py` apenas imprime contexto; a rejeição foi feita separadamente por comparação textual.
+PARECER_CONFERENCIA_2.md:1:SIM — `linhas_nao_custodiadas` ainda permite fail-open: com uma faixa arbitrária, o gate pode terminar em `PASS` sem evidência para as linhas dispensadas.
+PARECER_CONFERENCIA_2.md:7:FURO_8  = NAO_RESOLVIDO
+PARECER_CONFERENCIA_2.md:15:- **FURO_8:** além da faixa arbitrária poder dispensar linhas e ainda permitir `PASS`, encontrei dois problemas verificáveis: o código só detecta linhas maiores que a linha máxima do extrato, não linhas ausentes dentro desse limite; e o total de linhas declaradas fora da custódia não aparece identificado na saída — só entra na soma agregada.
+PARECER_CONFERENCIA_2.md:17:Critério mínimo para fechar o FURO_8: linhas dispensadas precisam ser validadas contra um manifesto independente e verificável; sem isso, qualquer citação que dependa da dispensa deve resultar em `PARTIAL`, nunca em `PASS`. A saída também precisa mostrar o total dispensado separadamente. O pacote confere (`rc=0`), e o escopo da PR está presente.
+material/CORPO_DA_PR.md:41:- portão agora exige que a linha exista no `arquivo_extracao` declarado; linha fora do extrato é falha, salvo
+material/CORPO_DA_PR.md:50:Controles negativos: **N1** canônica `rc=0 PASS` · **N2** corpo de 04/12 `rc=1` (809 linhas fora do extrato;
+material/CORPO_DA_PR.md:52:`linhas_nao_custodiadas` `rc=1` (1.150 linhas fora do extrato).
+PARECER_CONFERENCIA.md:22:FURO_8 = NAO_RESOLVIDO (FAIL-OPEN)
+PARECER_CONFERENCIA.md:23:EVIDENCIA = material/portao_custodia_e_citacao.py:24–28, 69–74 não carrega `arquivo_extracao`, não valida linhas no extrato nem consulta `linhas_nao_custodiadas`; aceita citações de linha pela forma e contagem. `SAIDA_N1_CANONICA.txt` registra PASS, embora `SAIDA_N3_SEM_DECLARACAO.txt` registre 1.150 linhas fora do extrato. A declaração de uma faixa pode, portanto, liberar referências sem comprovar seu conteúdo.
+ACATAMENTO.md:94:  citada existe no extrato; (b) linha fora do extrato é falha, salvo se declarada em `linhas_nao_custodiadas`
+ACATAMENTO.md:110:| N2 | corpo de 04/12 com o front matter de hoje | **rc=1** · 809 linhas fora do extrato; 537/538 trechos não localizados |
+ACATAMENTO.md:111:| N3 | `linhas_nao_custodiadas` removido da ficha canônica | **rc=1** · 1.150 números citados fora do extrato |
+ACATAMENTO.md:133:- **45 citações de linha do Furtado fora do extrato**, cobrindo 1.150 números distintos. Não reancorei: reancorar exige localizar cada
+ACATAMENTO.md:156:`FURO_8` voltou **NAO_RESOLVIDO (fail-open)** com a evidência `material/portao_custodia_e_citacao.py:24–28,
+ACATAMENTO.md:173:3. **o total dispensado não aparecia identificado.** Correção: linha `DISPENSA:` própria, e o campo
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:11:fonte_primaria: "PDF integral em custodia (267 paginas, camada de texto nativa); leitura por linha do extrato, com 13 paragrafos de 285 marcados † por apontarem linha fora do extrato"
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:46:> **Sinal † nas citações.** Onde aparece †, a citação de linha aponta para número acima de l. 9170, fora do extrato em custódia (que tem 9.170 blocos e termina na última página do volume). A afirmação fica sem prova conferível até que a linha seja reancorada; o texto foi preservado e o sinal existe para que ninguém o leia como citação provada.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:102:O percurso tem uma linha única: mostrar que o **mesmo mecanismo** — produção para fora, excedente
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:478:> **Nota de estrutura da faixa.** O extrator eliminou as linhas curtas de marcador ("Capítulo X" etc.); restaram apenas as linhas de título em caixa alta. São onze na faixa, das quais duas abrem partes e não capítulos: `l. 3331` ("Economia escravista mineira") e `l. 3929` ("Economia de transição para o trabalho assalariado"). Restam nove títulos de capítulo, um deles truncado na extração — "Regressão econômica e expansão da área de" (`l. 3832`), completado aqui como "área de subsistência". A faixa termina no título do capítulo XVIII (`l. 4674`), cujo corpo está fora do arquivo — ver nota ao final.
+
+exec
+/bin/zsh -lc "nl -ba ACATAMENTO.md | sed -n '150,185p'; nl -ba material/portao_custodia_e_citacao.py | sed -n '390,475p'; nl -ba material/SAIDA_N1_CANONICA.txt" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+   150	---
+   151	
+   152	# Adendo — segunda e terceira rodadas (o que eu ainda errei)
+   153	
+   154	## Rodada 2: 6 RESOLVIDO, 3 PARCIAL, 1 NAO_RESOLVIDO — e a causa era sempre a mesma
+   155	
+   156	`FURO_8` voltou **NAO_RESOLVIDO (fail-open)** com a evidência `material/portao_custodia_e_citacao.py:24–28,
+   157	69–74 não carrega arquivo_extracao`. **Procedia.** Eu endureci o portão no repositório e **empacotei a cópia
+   158	anterior**. O auditor auditou a cópia certa de um arquivo errado.
+   159	
+   160	Mesma raiz nos três parciais: `ESCOPO_DA_PR.md` citado e ausente; `CUSTODIA_E_CITACAO_EIXO.json` e
+   161	`PROVA_CITACOES.json`, que o instrumento exige e que nunca viajaram — foi por isso que a primeira rodada
+   162	recebeu `FileNotFoundError`; e a `nota_de_ancora` do Rousseau, que eu afirmei existir e não existia.
+   163	
+   164	Correção de classe, não de item: **`conferir_pacote.py`**, que falha quando uma cópia em `material/` diverge
+   165	do original, quando um objeto publicado diverge, e quando o instrumento não implementa a conferência de linha.
+   166	
+   167	## Rodada 3: três objeções ao portão, todas aceitas
+   168	
+   169	1. **faixaauto-declarada dispensava tudo e ainda dava PASS.** Correção: dispensa declarada **impede PASS** — o
+   170	   portão devolve `PARTIAL` com `rc=2`, e a saída identifica a ficha, quantas citações e sobre quantas;
+   171	2. **o código só via linha acima do máximo, não linha ausente dentro do limite.** Correção: a citação de uma
+   172	   linha passa a ser testada contra o extrato inteiro, não contra `max_linha`;
+   173	3. **o total dispensado não aparecia identificado.** Correção: linha `DISPENSA:` própria, e o campo
+   174	   `citacoes_fora_da_custodia` na ficha tem de bater com a medção — declarar número errado é falha.
+   175	
+   176	E a medição corrigiu o meu próprio número: **não são 1.150 citações, são 45** — as 1.150 eram a expansão das
+   177	faixas dentro delas. O número certo está publicado na ficha, no corpo (`†`) e na nota de regime.
+   178	
+   179	## O que continua aberto, e por que eu não fecho sozinho
+   180	
+   181	**45 citações de 13 parágrafos continuam sem âncora verificável no extrato.** Reancorar exige localizar cada
+   182	afirmação no texto — e fazer isso por inferência é reintroduzir exatamente o defeito que a auditoria pegou.
+   183	Ficam declaradas, com `†` no corpo, regime `custodia-parcial` e veredito `PARTIAL`. Fechar exige uma rodada
+   184	dedicada a esses 13 parágrafos, com o texto aberto lado a lado.
+   185	
+   390	                sem_trecho.append(frase[:70])
+   391	    medido_linhas[f.name] = n_cit
+   392	    medido_trechos[f.name] = (n_trechos, n_trechos - len(sem_trecho))
+   393	    if inexistentes:
+   394	        problemas_linha.append(
+   395	            f"{f.parent.name}/{f.name}: {len(set(inexistentes))} linha(s) citada(s) fora do extrato de "
+   396	            f"{max_linha} linhas e fora de linhas_nao_custodiadas (ex.: {sorted(set(inexistentes))[:5]})")
+   397	    if dispensadas_citadas:
+   398	        # A dispensa nao pode ser faixa auto-declarada. Ela e CONFERIDA contra a contagem
+   399	        # que a ficha declara: se o numero nao fechar, e falha (nao aviso).
+   400	        decl_n = re.search(r"^citacoes_fora_da_custodia:\s*(\d+)", fmf, re.M)
+   401	        if not decl_n:
+   402	            problemas_linha.append(
+   403	                f"{f.parent.name}/{f.name}: {n_dispensadas} citacao(oes) dispensada(s) por "
+   404	                "linhas_nao_custodiadas sem o campo citacoes_fora_da_custodia declarando quantas sao")
+   405	        elif int(decl_n.group(1)) != n_dispensadas:
+   406	            problemas_linha.append(
+   407	                f"{f.parent.name}/{f.name}: citacoes_fora_da_custodia declara {decl_n.group(1)} "
+   408	                f"e a medicao encontra {n_dispensadas} citacao(oes) — a faixa declarada nao "
+   409	                "fecha com o uso que a ficha faz dela")
+   410	        # e o veredito do portao nao pode ser PASS enquanto houver dispensa
+   411	        dispensa.append((f.name, n_dispensadas, n_cit))
+   412	    if linhas_em_branco:
+   413	        avisos_linha.append(
+   414	            f"{f.parent.name}/{f.name}: {len(set(linhas_em_branco))} citacao(oes) apontam linha em branco no "
+   415	            f"extrato (ex.: {sorted(set(linhas_em_branco))[:5]}) — sem texto para conferir")
+   416	    if sem_trecho:
+   417	        # NAO e falha: o comparador de trecho literal tem falso positivo conhecido —
+   418	        # captura o texto ENTRE duas aspas quando a ficha usa aspas compostas, e trecho
+   419	        # citado em outro idioma (traducao do autor) nao existe no original. Reprovar por
+   420	        # isso seria ruido que desliga o instrumento.
+   421	        avisos_linha.append(
+   422	            f"{f.parent.name}/{f.name}: {len(sem_trecho)} de {n_trechos} trechos literais nao "
+   423	            f"localizados na linha citada (ex.: \"{sem_trecho[0][:60]}...\") — conferir a mao")
+   424	    # amostra declarada tem de se declarar amostra
+   425	    av = re.search(r"^ancoras_verificadas:\s*(\d+)", fmf, re.M)
+   426	    if reg_m.group(1) == "linha-de-extrato" and not av:
+   427	        problemas_linha.append(f"{f.parent.name}/{f.name}: linha-de-extrato sem ancoras_verificadas")
+   428	    elif av and int(av.group(1)) < n_trechos and not re.search(r"^nota_de_ancora:", fmf, re.M):
+   429	        problemas_linha.append(
+   430	            f"{f.parent.name}/{f.name}: ancoras_verificadas={av.group(1)} de {n_trechos} trechos "
+   431	            "conferiveis, sem nota_de_ancora declarando amostra")
+   432	
+   433	print(f"linhas de extrato medidas: {len(medido_linhas)} ficha(s) · "
+   434	      f"{sum(medido_linhas.values())} citacoes de linha · "
+   435	      f"{sum(a for a, b in medido_trechos.values())} trechos literais conferidos contra o extrato")
+   436	for nome_f, n_disp, total_f in dispensa:
+   437	    print(f"  DISPENSA: {nome_f}: {n_disp} citacao(oes) fora da custodia por declaracao, de {total_f} "
+   438	          f"citacoes no total — o veredito deste portao nao pode ser PASS")
+   439	for al_ in avisos_linha:
+   440	    print("  LINHA-AVISO:", al_)
+   441	for pl in problemas_linha:
+   442	    print("  LINHA:", pl)
+   443	falhas.extend(f"linha: {pl}" for pl in problemas_linha)
+   444	if dispensa:
+   445	    # Regra: dispensa declarada impede PASS. O portao mede o que pode provar; o que a ficha
+   446	    # dispensa fica fora da prova, e veredito que ignora isso e o fail-open que a auditoria
+   447	    # apontou duas vezes.
+   448	    veredito_limitado = (
+   449	        f"dispensa declarada em {len(dispensa)} ficha(s) "
+   450	        f"({sum(d[1] for d in dispensa)} citacoes) — sem manifesto independente, o maximo e PARTIAL")
+   451	else:
+   452	    veredito_limitado = ""
+   453	
+   454	if "--registro" in sys.argv:
+   455	    destino = Path(sys.argv[sys.argv.index("--registro") + 1])
+   456	    destino.write_text(json.dumps({
+   457	        "schema": "TAKWARATEC/REGISTRO_CONFERENCIA/1",
+   458	        "documento": TXT.name,
+   459	        "sha256_documento": hashlib.sha256(TXT.read_bytes()).hexdigest(),
+   460	        "instrumento": "docs/analyses/soberania-social/portao_custodia_e_citacao.py",
+   461	        "fonte_de_custodia": "CUSTODIA_E_CITACAO_EIXO.json",
+   462	        "evidencia": "PROVA_CITACOES.json",
+   463	        "checagens": {
+   464	            "citacao_so_de_obra_citavel": {"falhas": sum(1 for f in falhas if "o regime é" in f)},
+   465	            "pagina_de_original_conferida": {"citacoes_p": n_p,
+   466	                                             "falhas": sum(1 for f in falhas if "não provada" in f)},
+   467	            "linha_de_extrato_declarada": {"citacoes_l": n_l},
+   468	            "obras_citadas": sorted(citadas),
+   469	        "citadas_por_regime": {k: sorted(v) for k, v in por_regime.items()},
+   470	        },
+   471	        "veredito": ("FALHA" if falhas else ("PARTIAL" if dispensa else "PASS")),
+   472	        "dispensa": [{"ficha": nome_f, "linhas_dispensadas": n_disp, "citacoes_no_total": total_f}
+   473	                     for nome_f, n_disp, total_f in dispensa],
+   474	    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+   475	    print(f"registro: {destino.name}")
+     1	linhas de extrato medidas: 2 ficha(s) · 1710 citacoes de linha · 764 trechos literais conferidos contra o extrato
+     2	  DISPENSA: furtado-1959-formacao-economica-do-brasil.md: 45 citacao(oes) fora da custodia por declaracao, de 1351 citacoes no total — o veredito deste portao nao pode ser PASS
+     3	  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 588 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+     4	  LINHA-AVISO: soberania-social/rousseau-1755-discurso-desigualdade.md: 68 de 176 trechos literais nao localizados na linha citada (ex.: "Je conçois dans l'espèce humaine deux sortes d'inégalités : ...") — conferir a mao
+     5	obras citadas: 12 · p.: 20 · l.: 9
+     6	fichas do eixo medidas: 205 · sem regime declarado apesar de afirmar leitura: 0
+     7	faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+     8	
+     9	PARTIAL — dispensa declarada em 1 ficha(s) (45 citacoes) — sem manifesto independente, o maximo e PARTIAL. O que o portao provou: pagina de original conferida e linha existente no extrato. O que ele NAO prova: as linhas dispensadas por declaracao.
+
+codex
+FURO_8 = PARCIAL | O portão agora impede `PASS` sem manifesto independente: N1 registra `PARTIAL` e a dispensa de 45 citações. A prova dessas citações continua incompleta, então o furo não está totalmente resolvido.
+
+```text
+FURO_8 = PARCIAL
+EVIDENCIA = material/portao_custodia_e_citacao.py:471; material/SAIDA_N1_CANONICA.txt:2; material/FOCO_CONFERENCIA_3.md:15
+VEREDITO_CONFERENCIA_3 = PARTIAL
+ACHADOS_NOVOS = 1
+```
+
+O achado novo é de unidade no registro: em `material/portao_custodia_e_citacao.py:472`, `linhas_dispensadas` recebe a contagem de citações dispensadas, não a de linhas. A saída legível identifica corretamente as 45 como citações.
+tokens used
+48.023
+FURO_8 = PARCIAL | O portão agora impede `PASS` sem manifesto independente: N1 registra `PARTIAL` e a dispensa de 45 citações. A prova dessas citações continua incompleta, então o furo não está totalmente resolvido.
+
+```text
+FURO_8 = PARCIAL
+EVIDENCIA = material/portao_custodia_e_citacao.py:471; material/SAIDA_N1_CANONICA.txt:2; material/FOCO_CONFERENCIA_3.md:15
+VEREDITO_CONFERENCIA_3 = PARTIAL
+ACHADOS_NOVOS = 1
+```
+
+O achado novo é de unidade no registro: em `material/portao_custodia_e_citacao.py:472`, `linhas_dispensadas` recebe a contagem de citações dispensadas, não a de linhas. A saída legível identifica corretamente as 45 como citações.

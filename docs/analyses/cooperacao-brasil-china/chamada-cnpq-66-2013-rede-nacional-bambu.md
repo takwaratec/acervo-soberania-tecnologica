@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "Chamada MCTI/Ação Transversal/CNPq nº 66/2013 — Rede Nacional de Pesquisa e Desenvolvimento do Bambu"
 document_type: ficha-documental
@@ -12,6 +12,10 @@ documentary_status: homologada-com-restricoes
 bamboo_relevance: "direta — mecanismo de fomento da Política Nacional do Bambu (Lei 12.484/2011)"
 public_provenance: "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq). Edital publicado em 16/09/2013. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "história institucional ou cooperação técnica"
+escopo_do_eixo: fora
 ---
 
 > **Restrição:** Edital não equivale a execução; dotação não equivale a desembolso; vinculação com China ocorre apenas via fonte complementar (PPA 2013, p.75).

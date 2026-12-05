@@ -5,6 +5,17 @@ estado_documental: em-revisao-documental
 identificador: https://orcid.org/0000-0002-2666-2593
 data_revisao: 2026-07-30
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 17
+ancoras_verificadas: 3
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_regime: "2026-12-04: custodia parcial conferida. O binario prova apenas a coautoria do artigo na REVISTA REGEO v.16 n.5 (p.1). NAO prova doutorado, docencia no UniCEUB, conselho do CAU/DF nem a presidencia da Associacao Pana — vem de fonte que a ficha nao tem em custodia. As duas fichas dela no acervo (este perfil e a dissertacao de 2010) cobrem partes diferentes."
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf"
+regime_de_custodia: custodia-parcial
+escopo_do_eixo: dentro
+arquivo_sha256: "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec"
+paginas_verificadas: "1"
+nota_leitura_ancorada: "2026-12-04: 1 de 15 sentenças têm trecho correspondente localizado no binário; as demais são paráfrase sem lastro literal — citação com página exige leitura humana"
 ---
 
 # Ludmila de Araújo Correia
@@ -29,7 +40,7 @@ Associação Panã Arquitetura Social.
 - Doutorado em Arquitetura e Urbanismo — UnB, 2016-2023. Tese sobre
   planejamento urbano sensível aos sons, orientada por Ricardo Trevisan.
 - Professora de Arquitetura e Urbanismo no Centro Universitário de Brasília
-  (UniCEUB) desde agosto de 2015.
+  (UniCEUB) desde agosto de 2015 — **não provado pelo binário em custódia**.
 
 ## Contribuições verificáveis
 

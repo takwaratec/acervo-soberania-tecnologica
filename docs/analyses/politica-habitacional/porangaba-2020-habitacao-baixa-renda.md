@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-cientifica
 natureza_fonte: artigo científico
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 titulo: "A habitação para a população de baixa renda no Brasil: termos e conceitos difundidos pela Política Nacional de Habitação"
 autor: "Alexsandro Tenório Porangaba"
 instituicao: "Universidade Federal de Sergipe, Departamento de Engenharia Civil, Aracaju, SE, Brasil"
@@ -13,6 +13,15 @@ licenca: "Licença Creative Commons CC BY-NC 4.0"
 data_revisao: 2026-08-27
 fonte_primaria: "PDF integral conferido"
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Alexsandro Tenório Porangaba.pdf"
+arquivo_sha256: "0e3cfbf9bb7af4efa55c1bb07ee7ddc3949a476ada55aadca4dbb46a17f25502"
+arquivo_paginas: 19
+motivo_escopo: "política habitacional para baixa renda"
+escopo_do_eixo: dentro
 ---
 # Ficha Cavichiolli — A habitação para a população de baixa renda no Brasil: termos e conceitos difundidos pela Política Nacional de Habitação
 

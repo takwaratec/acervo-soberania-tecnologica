@@ -9,6 +9,13 @@ fonte_primaria: PDF integral conferido
 pacote_fonte_privado: 2021-santos-cupula-geodesica-analise-numerica
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/chatbot-takwara-2026-07-14/2021-santos-cupula-geodesica-analise-numerica/original.pdf"
+arquivo_sha256: "a3c52f8e36c92cbf067aa0737535aa409d6d062ec2d7806e3a79b4bbcce07971"
+arquivo_paginas: 5
+motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
+escopo_do_eixo: fora
 ---
 
 # Análise numérica de uma cúpula geodésica

@@ -20,6 +20,15 @@ categoria_no_eixo: norma de procedimento — como o Estado decide
 data_revisao: 2026-11-30
 responsavel_curadoria: Fabio Takwara
 assistencia_documental: agente de IA, sujeito a revisão humana
+escopo_do_eixo: dentro
+motivo_escopo: "política pública é a tese central; é o manual do próprio eixo"
+fila_reprocessamento_r4: "sim"
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/ipea-como-construir-politicas-publicas-2ed.pdf"
+arquivo_sha256: "35119875b20400ec9443bde45813c804d6bcab129d1bbf38e44e09335b1adc41"
+nota_sha: "2026-12-04: hash publicado antes com 16 caracteres (truncado, sem declarar truncamento). Recalculado sobre o binario em custodia e agora com os 64 caracteres."
+arquivo_paginas: 242
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
 ---
 
 # Como construir políticas públicas — Antonio Lassance (Ipea, 2026)
@@ -81,7 +90,7 @@ conceitual anterior. As referências que estruturam o texto:
 - **Vedung** — instrumentos como cenouras, porretes e sermões (p.199);
 - **Etzioni** — transparência não é recurso trivial, tem custo (p.200);
 - **Kingdon** — modelo de fluxos múltiplos, criticado pelo autor (p.82);
-- **Cohen, March e Olsen** — lata de lixo organizacional (cf. p.82, p.198);
+- **Cohen, March e Olsen** — lata de lixo organizacional (p.82, p.198);
 - **Ferrarezi, Jannuzzi e Montagner** — a experiência do Sagi/MDS (p.200);
 - **Cassiolato e Gueresi** — modelo lógico (p.202).
 
@@ -98,7 +107,7 @@ impacto**. Sobre ela assentam três distinções que o texto insiste em separar:
 - **teoria da mudança**, **teoria do programa** e **teoria da ação** — níveis distintos de especificação,
   do propósito amplo ao comportamento do público (p.196);
 - **indicador**, **meta** e **linha de base** — medida, alteração pretendida em prazo, e ponto de partida
-  (cf. p.199, p.234);
+  (p.199, p.234);
 - **instrumento**, **ferramenta** e **produto** — mecanismo, aparato que o executa, e o que se entrega
   (p.199).
 
@@ -153,7 +162,7 @@ que nem Furtado nem o Atlas preenchem: como o Estado organiza a própria decisã
 - **a tese central não é testada**: a afirmação de que seguir a sequência aumenta a chance de sucesso não
   tem, em nenhum capítulo, caso, série ou comparação que a sustente;
 - **não há dado empírico próprio**: os números que aparecem são de segunda mão (16,27 milhões em p.80;
-  12% e 30% de efeito em p.210; «43 políticas e programas» (p.228), e a ficha os trata como citação de
+  12% e 30% de efeito em p.210; «43 políticas e programas» em p.228), e a ficha os trata como citação de
   terceiro, com o que falta para satisfazer a régua;
 - **generalizações institucionais sem base citada**: a ausência de unidades de monitoramento (p.201) e o
   diagnóstico sobre normativos rígidos (p.201) são assertivas do autor, não levantamento;
@@ -202,7 +211,7 @@ para o monitoramento e a avaliação*: um guia prático de análise ex ante. Bra
 
 **O que a Introdução ensina.** O livro abre com uma analogia construtiva, não com um conceito: uma casa erguida sem projeto de arquitetura e engenharia estrutural, ou um avião fabricado sem noções de aerodinâmica e sem instrumentos de navegação. "Por incrível que possa parecer, é isso o que acontece com boa parte das políticas públicas e dos programas governamentais" (p.16). O procedimento que o autor propõe é, então, instalar no ciclo da política um equivalente ao projeto de engenharia: um trabalho de concepção e modelagem feito antes da pilotagem, que define problema, público, objetivos, encadeamento causal, indicadores e metas, e que deixa a iniciativa pronta para o monitoramento e para a avaliação. A tese operacional é simples e forte: o que se constrói sem projeto não pode ser medido, porque não se sabe o que deveria ter acontecido (p.16).
 
-O diagnóstico que sustenta o livro é o de um Estado que formula por urgência e por imitação: o trajeto "da formulação ao design e à implementação ainda é marcado pelo amadorismo, pelo voluntarismo e pelo abismo entre o que é previsto e o que é realizado" (p.17). O autor trata esse diagnóstico como **lacuna de conhecimento sistematizado**, não como falta de dinheiro, de pessoal ou de vontade política — e daí a aposta do livro: converter um saber de "burocratas ou especialistas" em ferramenta de "amplo domínio público" e em "gramática" comum (cf. p.17, p.20). É uma aposta pedagógica sobre a causa do problema, e ela comanda a forma do guia.
+O diagnóstico que sustenta o livro é o de um Estado que formula por urgência e por imitação: o trajeto "da formulação ao design e à implementação ainda é marcado pelo amadorismo, pelo voluntarismo e pelo abismo entre o que é previsto e o que é realizado" (p.17). O autor trata esse diagnóstico como **lacuna de conhecimento sistematizado**, não como falta de dinheiro, de pessoal ou de vontade política — e daí a aposta do livro: converter um saber de "burocratas ou especialistas" em ferramenta de "amplo domínio público" e em "gramática" comum (p.17, p.20). É uma aposta pedagógica sobre a causa do problema, e ela comanda a forma do guia.
 
 A obra se posiciona como aprofundamento do *Guia prático de análise ex ante* federal de 2018 — o autor declara ter redigido quatro dos nove capítulos daquele guia e revisado os demais (p.17) —, e quer ser insumo de termos de referência para uma "comunidade de facilitadores" (p.20). O horizonte declarado é expansivo: abrir "um novo ciclo de aprendizado, expandido para governos e comunidades de outros continentes", na esteira da cooperação do Itamaraty com o IPC-IG (p.18). O manual é brasileiro, federal, e se oferece como modelo exportável.
 
@@ -253,7 +262,7 @@ O autor define então seu estatuto, com precisão defensiva: a análise ex ante 
 - **Análise x avaliação** — análise é ex ante por definição; avaliação, ex post (p.27).
 - **Consistência e coerência** — consistência da política, coerência dos programas a ela associados (p.28).
 - **Certificação / selo de qualidade** — metáfora do efeito da análise bem feita (p.27).
-- **Teoria da mudança e teoria do programa** — o fundamento que orienta a modelagem de cada programa (cf. p.28, p.31).
+- **Teoria da mudança e teoria do programa** — o fundamento que orienta a modelagem de cada programa (p.28, p.31).
 - **Modelo da lata de lixo** (*garbage can*) — decisão em que soluções procuram problemas (p.33).
 - **Viés de seleção** — adoção de solução por seu brilho, não por aderência ao problema (p.33).
 - **Soluções de prateleira** — pacotes vendidos por consultorias e organismos internacionais, com custo de governança embutido (p.33).
@@ -320,7 +329,7 @@ O capítulo faz ainda uma defesa epistemológica do primado da teoria, com exemp
 - Explicitar pressupostos, metodologia e fontes, de modo que a análise seja verificável e criticável por pares (p.52).
 - Compor o referencial com quatro peças: conceitos, teoria, metodologia e hipóteses mensuráveis (p.54).
 - Testar a teoria por dois critérios: consistência (poder explicativo) e coerência (acerto das expectativas) (p.54).
-- Ligar a concepção ao monitoramento e à avaliação desde o início, para que a evidência volte ao problema (cf. p.53, p.55).
+- Ligar a concepção ao monitoramento e à avaliação desde o início, para que a evidência volte ao problema (p.53, p.55).
 
 **Categorias e conceitos.**
 
@@ -329,7 +338,7 @@ O capítulo faz ainda uma defesa epistemológica do primado da teoria, com exemp
 - **Expectativa** — resultado que a teoria autoriza esperar, mensurável quantitativa ou qualitativamente (p.54).
 - **Consistência** — poder de explicar o problema (p.54).
 - **Coerência** — acerto em antecipar o status futuro do problema (p.54).
-- **Evidência** — resultado observado sob referencial teórico, não dado bruto (cf. p.52, p.55).
+- **Evidência** — resultado observado sob referencial teórico, não dado bruto (p.52, p.55).
 - **Sistema perito** — comunidade de especialistas capazes de demonstrar erro ou acerto (p.52, com Giddens).
 
 **O que o autor afirma sem demonstrar.** (i) Que análises fundadas em teoria são "mais científicas" e mais confiáveis (p.52) — é definição normativa do que conta como ciência, não comparação empírica entre análises com e sem teoria. (ii) Que a teoria precede o instrumento e que isso se repete em políticas públicas (p.53) — a inferência é analógica; o exemplo da gravitação não demonstra nada sobre política social. (iii) Que consistência e coerência, assim definidas, sejam critérios suficientes de qualidade — o capítulo as propõe sem discutir teorias que explicam muito e orientam mal, nem o caso de duas teorias igualmente consistentes com políticas opostas. (iv) A tese de que "não há nada mais prático do que uma boa teoria" (p.53) é citação de autoridade (Lewin), não achado.
@@ -562,8 +571,8 @@ O capítulo insiste na separação entre tipos e métodos: "Não confunda os tip
 - Derivar perguntas avaliativas do que foi formulado no ex ante, não de um cardápio de métodos (p.152-153).
 - Classificar cada avaliação por dois eixos: elo da cadeia insumos→processos→produtos→resultados→impactos e tipo (formativa/somativa) (p.153-159).
 - Sequenciar três avaliações de efetividade, na ordem resultados do programa, impactos do programa, impactos da política (p.158).
-- Fixar no ex ante o ciclo de monitoramento e avaliação com marcos temporais de maturidade (cf. p.154, p.162).
-- Tratar economicidade→eficácia→eficiência como crivo cumulativo antes de qualquer conclusão somativa (cf. p.160, p.163).
+- Fixar no ex ante o ciclo de monitoramento e avaliação com marcos temporais de maturidade (p.154, p.162).
+- Tratar economicidade→eficácia→eficiência como crivo cumulativo antes de qualquer conclusão somativa (p.160, p.163).
 - Converter tarefas administrativas regulares em fonte de dados, e revisar as que não alimentam nenhum indicador de economicidade, eficácia, eficiência ou efetividade (p.163).
 
 **Categorias e conceitos.** Avaliação formativa e somativa (Scriven, 1967) (p.154); conformidade (p.155); economicidade (p.156); eficácia (p.156); eficiência (p.157); efetividade de resultados, de impactos do programa e de impactos da política (p.158); equidade (p.160); teoria da ação, teoria do programa e teoria da política como três encadeamentos distintos (p.149); ciclo de monitoramento e avaliação e maturidade do programa (p.154); triangulação de métodos (p.161); valor público como critério final de julgamento (p.164).
@@ -604,7 +613,7 @@ O referencial é tratado como zoom, não panorama: "Evite um referencial que sej
 - Adotar modelo lógico como metodologia principal, com PMBOK e ágil como complemento (p.181).
 - Mapear atores e coalizões pelo ACF (p.184-185).
 
-**Categorias e conceitos.** Projeto de intervenção (p.168); valor público (p.173); pertinência, relevância e governança (p.174-176); referencial analítico e framing (p.176-177); teoria do programa e teoria da mudança (p.177); modelo lógico (cf. p.178, p.181); engenharia reversa da cadeia de resultados (p.179); trade-off e teste de estresse (p.183); advocacy coalition framework (p.184); inteligência coletiva (p.174); viés de seleção em benchmarks (p.180); pluralismo inferencial (p.180).
+**Categorias e conceitos.** Projeto de intervenção (p.168); valor público (p.173); pertinência, relevância e governança (p.174-176); referencial analítico e framing (p.176-177); teoria do programa e teoria da mudança (p.177); modelo lógico (p.178, p.181); engenharia reversa da cadeia de resultados (p.179); trade-off e teste de estresse (p.183); advocacy coalition framework (p.184); inteligência coletiva (p.174); viés de seleção em benchmarks (p.180); pluralismo inferencial (p.180).
 
 **O que o autor afirma sem demonstrar.**
 - Que inexistem guias e trabalhos com orientação teórico-metodológica para projetos de intervenção (p.169): resultado de busca declarada, não de revisão sistemática, e o próprio capítulo cita vários guias de escopo formal.
@@ -673,7 +682,7 @@ A ilustração é a mais concreta do livro e vale pelo método: um projeto de ed
 
 **1.5 — Governança e gestão (p.198).** A governança estabelece competências — «quem pode o quê? Quem decide sobre o quê – e as atribuições? Quem faz o quê e quando?» (p.198) — e deve deixar explícito quem formula alternativas, quem decide, quem planeja, quem coordena cada processo, quem monitora, quem avalia e quem revisa (p.198). É também escolha sobre o que será centralizado, descentralizado, concentrado ou regulado (p.198).
 
-A distinção com gestão é precisa e o autor a defende contra o uso corrente: coordenação é «articulação entre atores, a pactuação de regras e a solução de controvérsias» (p. 198), enquanto a gestão «diz respeito apenas ao momento em que se organizam insumos e produtos» (p.198). E registra o diagnóstico de que a coordenação virou «uma espécie de Santo Graal das políticas públicas, algo sonhado e nunca alcançado» (p.198).
+A distinção com gestão é precisa e o autor a defende contra o uso corrente: coordenação é «articulação entre atores, a pactuação de regras e a solução de controvérsias», enquanto a gestão «diz respeito apenas ao momento em que se organizam insumos e produtos» (p.198). E registra o diagnóstico de que a coordenação virou «uma espécie de Santo Graal das políticas públicas, algo sonhado e nunca alcançado» (p.198).
 
 **1.6 — Instrumentos e ferramentas (p.198–199).** Instrumentos são mecanismos de incentivo, restrição ou conscientização — tributação, subsídios, fundos, transferências, compras públicas, contratos de gestão, consórcios, PPPs, capacitação, redes de informação, audiências (p.198). Ferramentas são «os aparatos organizativos, administrativos, financeiros e tecnológicos que concretizam o uso efetivo desses instrumentos» (p.199), e a regra é dura: «nenhum instrumento pode ser empregado sem que haja alguma ferramenta disponível para executá-lo» (p.199).
 
@@ -681,7 +690,7 @@ O exemplo separa os três níveis com clareza: transferência de renda é **inst
 
 **1.7 — Indicadores e metas (p.199–201).** Indicadores devem ser estabelecidos **ex ante**, e meta é «a proposição de uma alteração a ser alcançada em um indicador a partir da implementação do projeto, em um prazo determinado» (p.199). O projeto deve prever ciclos de monitoramento e avaliação, «desde as formativas (de processo) até as somativas (conclusivas sobre resultados e impactos)» (p.200).
 
-A seção traz o argumento mais forte do capítulo contra a proliferação de indicadores, e ele vem de Etzioni: transparência não é recurso trivial, porque «coletar, processar e divulgar informações têm custos que precisam ser levados em conta» (p. 200) — daí ser «muito mais interessante se pensar em uma espécie de dieta básica de indicadores fundamentais do que em uma profusão deles» (p.200).
+A seção traz o argumento mais forte do capítulo contra a proliferação de indicadores, e ele vem de Etzioni: transparência não é recurso trivial, porque «coletar, processar e divulgar informações têm custos que precisam ser levados em conta» — daí ser «muito mais interessante se pensar em uma espécie de dieta básica de indicadores fundamentais do que em uma profusão deles» (p.200).
 
 O diagnóstico institucional que fecha a seção é o que interessa a este eixo: «a regra, na maioria dos órgãos públicos, é a ausência de unidades de monitoramento e avaliação profissionalizadas» (p.201). E os dados: «dados são muitas vezes uma terra sem lei, sem uma padronização mínima entre diferentes entes federativos e até em um mesmo órgão» (p.200).
 
@@ -706,7 +715,7 @@ FAIXA=p.196 a p.201 · SECOES=4 · PALAVRAS=912
 
 **Nota de leitura (limites do bloco).**
 - O extrato abre já dentro do Cap. 9 ("Como formular alternativas?"): as subseções 1.4 a 1.7 e as referências do capítulo são cauda de seção fichada em outro bloco e não são refichadas aqui.
-- Na Conclusão, a lista numerada perde o fim de algumas frases por corte de coluna (cf. p.218, p.219); no Quadro A.1, uma célula da Fase 2 chega truncada (p.226).
+- Na Conclusão, a lista numerada perde o fim de algumas frases por corte de coluna (p.218, p.219); no Quadro A.1, uma célula da Fase 2 chega truncada (p.226).
 - O título da seção de definições ao fim do volume não aparece no bloco; as definições correm de p.232 a p.236.
 
 ### Capítulo 10 — Caso ilustrativo: o projeto de reinserção de presidiários no estado de Nova York
@@ -763,7 +772,7 @@ A etapa preliminar é onde o método ganha corpo institucional: oficina de recon
 
 A Fase 2 traz a contribuição organizacional do apêndice: um GT para a política e vários GTs para os programas, com membros do GT original distribuídos nos GTs de programa para "zelar pela coerência da modelagem" e atuar como facilitadores (p.226). A modelagem consome cerca de dois terços do tempo dos GTs de programa e deve ser conduzida de trás para frente — dos impactos e resultados para produtos, processos e insumos —, sob a regra "Processos só fazem sentido para gerar produtos. Insumos só fazem sentido para alimentar processos" (p.226). A Fase 3 é apresentada como dependente das conclusões da Fase 2 e, na prática, subsumida a ela: a definição dos instrumentos deve ocorrer na análise dos programas e ser revisada em oficina em algum ponto de controle (p.227); a Fase 4 é ainda mais curta e também derivada (p.227). O apêndice se encerra com um modelo real: a Portaria nº 901, de 9 de setembro de 2021, da Secretaria de Atenção Especializada à Saúde, que institui GT de análise ex ante, com sete incisos de composição, dois convidados da atenção primária e um do Ipea, reuniões semanais, prazo até 30 de junho de 2022 prorrogável por 90 dias e participação não remunerada (p.228–230).
 
-**Passos e instrumentos que o autor propõe.** Quadro-semana como espinha do termo de referência (p.224); oficina de reconhecimento da demanda como filtro de escopo (p.224); ato normativo de criação do GT publicado junto com o TR (cf. p.224, p.228); repositório do conhecimento com verificação de lacunas (p.224); oficinas sequenciadas de nuvem, mapa, naipes e teoria da mudança, com mapas concorrentes consolidados (p.225); painel de especialistas posicionado antes da decisão (cf. p.225, p.227); consulta pública com relatoria e parecer de incorporação (p.225); plano de comunicação e institucionalização por manuais, FAQ e ouvidorias (p.226); GT por programa com membros do GT da política como fiadores de coerência (p.226); cota extra de oficinas para imprevistos (p.226); portaria como veículo formal do mandato analítico (p.228–230).
+**Passos e instrumentos que o autor propõe.** Quadro-semana como espinha do termo de referência (p.224); oficina de reconhecimento da demanda como filtro de escopo (p.224); ato normativo de criação do GT publicado junto com o TR (p.224, p.228); repositório do conhecimento com verificação de lacunas (p.224); oficinas sequenciadas de nuvem, mapa, naipes e teoria da mudança, com mapas concorrentes consolidados (p.225); painel de especialistas posicionado antes da decisão (p.225, p.227); consulta pública com relatoria e parecer de incorporação (p.225); plano de comunicação e institucionalização por manuais, FAQ e ouvidorias (p.226); GT por programa com membros do GT da política como fiadores de coerência (p.226); cota extra de oficinas para imprevistos (p.226); portaria como veículo formal do mandato analítico (p.228–230).
 
 **Categorias e conceitos.** Etapa preliminar e quatro fases (p.224–227); GT de política × GTs de programa (p.226); repositório do conhecimento (p.224); mapa consolidado (p.225); painel de especialistas (p.225); consulta pública e relatoria (p.225); coerência × coesão do modelo lógico (p.227); ponto de controle (p.227).
 
@@ -778,13 +787,13 @@ A Fase 2 traz a contribuição organizacional do apêndice: um GT para a políti
 
 **O que a seção ensina.** O glossário fixa as definições que o corpo usa sem discutir, e a mais importante para o eixo é a distribuição em três dimensões: políticas são da dimensão estratégica, programas da tática, projetos e ações da operacional (p.235). A mesma tríade organiza três verbetes: governabilidade — transformar poder de iniciativa em poder de agenda, "parte da dimensão estratégica" (p.234); governança — competências e atribuições, "parte da dimensão tática dos programas governamentais" (p.234), tratada como jurisdição a partir de Frederickson (2007), isto é, quem decide o quê e quem tem obrigação de fazer; e gestão — uso de insumos em processos, dimensão operacional (p.234).
 
-As definições substantivas são curtas e operacionais. Política é "uma concepção institucionalizada voltada para a solução de um problema central relevante para um determinado público" (p.235); programa é "a solução dada a problemas causais que explicam o problema central da política" (p.235); ação é conjunto de processos que entrega produtos e serviços (p.232); atividade é a menor unidade dos processos (p.232); processo é fluxo de atividades sequenciadas (p.235). Coordenação recebe tratamento mais fino e é o único verbete com estrutura interna: é atributo da governança e se decompõe em articular, pactuar e solucionar controvérsias, com a gerência aparecendo só depois, na implementação (p.232). Instrumento e ferramenta são separados com o mesmo critério do Cap. 9: instrumento é o mecanismo (incentivo, restrição, convencimento), ferramenta é o aparato que o concretiza — "Não há instrumento sem ferramenta" (cf. p.233, p.234).
+As definições substantivas são curtas e operacionais. Política é "uma concepção institucionalizada voltada para a solução de um problema central relevante para um determinado público" (p.235); programa é "a solução dada a problemas causais que explicam o problema central da política" (p.235); ação é conjunto de processos que entrega produtos e serviços (p.232); atividade é a menor unidade dos processos (p.232); processo é fluxo de atividades sequenciadas (p.235). Coordenação recebe tratamento mais fino e é o único verbete com estrutura interna: é atributo da governança e se decompõe em articular, pactuar e solucionar controvérsias, com a gerência aparecendo só depois, na implementação (p.232). Instrumento e ferramenta são separados com o mesmo critério do Cap. 9: instrumento é o mecanismo (incentivo, restrição, convencimento), ferramenta é o aparato que o concretiza — "Não há instrumento sem ferramenta" (p.233, p.234).
 
 O glossário também fixa o vocabulário de medição — indicador como sumário de dados que sinaliza mudança de status, meta como expectativa de mudança com prazo, linha de base como marco zero (p.234) — e o de modelagem: teoria da mudança explica o problema e antecipa resultados; teoria do programa traduz a intervenção em programação de insumos e processos, escalonando produtos no curto, resultados no médio e impactos no longo prazo (p.236); modelo lógico é a matriz que se lê na vertical (sequência dos componentes) e na horizontal (insumos que ao final alimentam impactos de longo prazo) (p.235). Dois verbetes de economia entram para distinguir decisões: custo-benefício compara alternativas de utilidade comparável; custo de oportunidade compara o que se deixa de fazer, inclusive entre bens de utilidades distintas, como no par manteiga ou armas (p.232–233).
 
-**Passos e instrumentos que o autor propõe.** Nenhum passo novo; o glossário opera como vocabulário de controle para leitura do resto do livro e como grade de consistência entre níveis — política, programa, ação, atividade (cf. p.235, p.232).
+**Passos e instrumentos que o autor propõe.** Nenhum passo novo; o glossário opera como vocabulário de controle para leitura do resto do livro e como grade de consistência entre níveis — política, programa, ação, atividade (p.235, p.232).
 
-**Categorias e conceitos.** Dimensão estratégica, tática e operacional (p.234–235); governança como jurisdição (p.234); coordenação como articulação, pactuação e solução de controvérsias (p.232); instrumento × ferramenta (p.233); porrete, cenoura e sermão (p.234); indicador, meta, linha de base (p.234); teoria da mudança × teoria do programa (p.236); modelo lógico como matriz de duas leituras (p.235); custo-benefício × custo de oportunidade (p.232–233); externalidade (p.233); viés de seleção e de informação (p.235); revisão sistemática e meta-análise (p.235); levantamento rápido de evidências (p.234); estratégia e tática na analogia militar (cf. p.233, p.236).
+**Categorias e conceitos.** Dimensão estratégica, tática e operacional (p.234–235); governança como jurisdição (p.234); coordenação como articulação, pactuação e solução de controvérsias (p.232); instrumento × ferramenta (p.233); porrete, cenoura e sermão (p.234); indicador, meta, linha de base (p.234); teoria da mudança × teoria do programa (p.236); modelo lógico como matriz de duas leituras (p.235); custo-benefício × custo de oportunidade (p.232–233); externalidade (p.233); viés de seleção e de informação (p.235); revisão sistemática e meta-análise (p.235); levantamento rápido de evidências (p.234); estratégia e tática na analogia militar (p.233, p.236).
 
 **O que o autor afirma sem demonstrar.** A exaustividade do repertório de instrumentos: "Há apenas três instrumentos básicos à disposição dos governos: o porrete, a cenoura e o sermão" (p.234). A formulação é atribuída a Vedung e Bemelmans-Videc, mas o "apenas" não é argumentado no verbete — nenhuma razão é dada para que o conjunto seja fechado. O verbete de custo-benefício resolve-se em exemplos de escolha de consumo (carro novo × usado, apartamento no centro × casa afastada) e a passagem para política pública é feita por adesão — "esses aspectos também precisam ser levados em consideração" (p.232) —, sem indicar como se contabiliza o imaterial. A distinção estratégia × tática é ilustrada com Fabius e Aníbal e as Termópilas (p.236), não derivada: a analogia sustenta a intuição, não a definição.
 
@@ -805,7 +814,7 @@ brasileiro funciona assim.
 que ele está ancorado em normas federais identificáveis (CMAP 2016; Decreto 9.191/2017, art. 32, depois
 Decreto 12.002/2024, art. 58; Decreto 11.558/2023; EC de 2021); que esse procedimento tem uma arquitetura
 conceitual definida — a cadeia política→programa→projeto, as três teorias, os três níveis instrumento/
-ferramenta/produto; e que o próprio autor localiza a decisão fora do corpo técnico (cf. p.21, p.41, p.44).
+ferramenta/produto; e que o próprio autor localiza a decisão fora do corpo técnico (p.21, p.41, p.44).
 
 **O que o guia permite afirmar com ressalva.** Tudo o que descreve o estado da administração: a ausência
 de unidades de monitoramento profissionalizadas (p.201), a despadronização dos dados (p.200), a rigidez
@@ -837,7 +846,7 @@ terminava em p.195, na frase que anuncia os requisitos essenciais, e o seguinte 
 lesse a ficha como estava leria quatro seções a menos e não saberia.
 
 O verificador de faixa apontou o buraco porque um dos leitores declarou honestamente que a cauda do
-capítulo 9 pertence a outro bloco e não foi refichada. O trecho foi lido e escrito à parte, e a ficha
+capítulo 9 «pertence a outro bloco e não foi refichada». O trecho foi lido e escrito à parte, e a ficha
 agora cobre p.1 a p.236.
 
 Isto fica escrito porque é o tipo de falha que não aparece: a ficha parecia completa, tinha dez capítulos

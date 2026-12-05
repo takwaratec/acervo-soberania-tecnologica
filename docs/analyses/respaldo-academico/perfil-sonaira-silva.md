@@ -5,13 +5,24 @@ estado_documental: em-revisao-documental
 identificador: http://lattes.cnpq.br/7877159779121386
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 130
+ancoras_verificadas: 4
+motivo_escopo: "pesquisadora do Acre (incêndios/bambu) — credencial do território"
+nota_de_regime: "2026-12-04: custodia parcial conferida. O binario (tese INPA 2017) prova o doutorado em Ciencias de Florestas Tropicais, o orientador Philip Fearnside e o tema dos incendios florestais no Acre (pp.1-2), e registra vinculo com a UFAC (p.6). NAO prova o LabGAMA nem a afiliacao a Academia Brasileira de Ciencias."
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/sonaira-silva/2017-tese-dinamica-incendios-acre.pdf"
+regime_de_custodia: custodia-parcial
+escopo_do_eixo: dentro
+arquivo_sha256: "629c3d5d33992ad80b6cf2c741fe9cbe7925cf3c79f64dea8025df3dde128e77"
+paginas_verificadas: "1,2,6"
+nota_leitura_ancorada: "2026-12-04: 1 de 13 sentenças têm trecho correspondente localizado no binário; as demais são paráfrase sem lastro literal — citação com página exige leitura humana"
 ---
 
 # Sonaira Souza da Silva
 
 ## Identificação
 
-Sonaira Souza da Silva é professora da Universidade Federal do Acre, Campus Floresta, e coordena o Laboratório de Geoprocessamento Aplicado ao Meio Ambiente — LabGAMA.
+Sonaira Souza da Silva é professora da Universidade Federal do Acre, Campus Floresta — vínculo registrado na tese (p. 6) — e coordena o Laboratório de Geoprocessamento Aplicado ao Meio Ambiente (LabGAMA), informação **não provada pelo binário em custódia**.
 
 ## Formação e atuação
 

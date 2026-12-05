@@ -1,0 +1,200 @@
+{
+ "schema": "TAKWARATEC/REGISTRO_CONFERENCIA/1",
+ "documento": "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md",
+ "sha256_documento": "84ae5a2b4db0d827fe128558f3d0637f861d34beb5611e634fcc1ef552f9163c",
+ "instrumento": "docs/analyses/soberania-social/portao_estado_da_arte_eixo.py",
+ "mapa": "MAPA_OBRAS_EIXO.json",
+ "checagens": {
+  "nome_resolve_no_mapa": {
+   "falhas": 0
+  },
+  "localizador_ancorado_na_ficha": {
+   "testados": 122,
+   "falhas": 0
+  },
+  "literal_conferido_contra_a_ficha": {
+   "testados": 24,
+   "falhas": 0
+  },
+  "4_obra_do_mapa_citada": {
+   "obras": 25,
+   "nao_citadas": 0
+  },
+  "5_obras_com_localizador": {
+   "com_ancora": 24,
+   "sem_localizador_declarado": [
+    "Hillenkamp 2025"
+   ]
+  }
+ },
+ "por_obra": {
+  "Abreu 2025": {
+   "localizadores": [
+    "p. 15",
+    "p. 15, p. 17"
+   ]
+  },
+  "Dela Bandera 2023": {
+   "localizadores": [
+    "l. 274",
+    "l. 593",
+    "l. 618",
+    "l. 88–90"
+   ]
+  },
+  "Furtado 1959": {
+   "localizadores": [
+    "l. 2053, l. 2169",
+    "l. 3095–3097",
+    "l. 3099–3100",
+    "l. 3115–3117",
+    "l. 3115–3117, l. 3150–3152",
+    "l. 3128–3129",
+    "l. 3130–3132",
+    "l. 3146–3148",
+    "l. 3150–3152",
+    "l. 3607",
+    "l. 6276–6295"
+   ]
+  },
+  "Garrefa 2021": {
+   "localizadores": [
+    "p. 164"
+   ]
+  },
+  "Hillenkamp 2025": {
+   "localizadores": [
+    "s/p."
+   ]
+  },
+  "Ipea e FBSP 2024": {
+   "localizadores": [
+    "p. 10",
+    "p. 13",
+    "p. 14, p. 18",
+    "p. 15",
+    "p. 19",
+    "p. 52, p. 56, p. 58",
+    "p. 56"
+   ]
+  },
+  "Lassance 2026": {
+   "localizadores": [
+    "p. 200",
+    "p. 201",
+    "p. 41",
+    "p. 42",
+    "p. 42, p. 201",
+    "p. 44"
+   ]
+  },
+  "Maricato 2000": {
+   "localizadores": [
+    "p. 21"
+   ]
+  },
+  "Maricato 2003": {
+   "localizadores": [
+    "p. 151"
+   ]
+  },
+  "Maricato 2011": {
+   "localizadores": [
+    "p. 10–12",
+    "p. 7–9"
+   ]
+  },
+  "Marini 1973": {
+   "localizadores": [
+    "p. 26",
+    "p. 27",
+    "p. 28"
+   ]
+  },
+  "Miccolis 2016": {
+   "localizadores": [
+    "p. 22–51",
+    "p. 52–63"
+   ]
+  },
+  "Monteiro 2022": {
+   "localizadores": [
+    "p. 161"
+   ]
+  },
+  "Oliveira 2020": {
+   "localizadores": [
+    "p. 252–253"
+   ]
+  },
+  "Pazos 2025": {
+   "localizadores": [
+    "p. 10–13"
+   ]
+  },
+  "Pereira 2023": {
+   "localizadores": [
+    "p. 9–10"
+   ]
+  },
+  "Pessoa 1997": {
+   "localizadores": [
+    "p. 101"
+   ]
+  },
+  "Porangaba 2020": {
+   "localizadores": [
+    "p. 7"
+   ]
+  },
+  "Rangel 2020": {
+   "localizadores": [
+    "p. 183–184"
+   ]
+  },
+  "Rolnik 1999": {
+   "localizadores": [
+    "p. 100–101"
+   ]
+  },
+  "Rousseau 1755": {
+   "localizadores": [
+    "l. 106",
+    "l. 129",
+    "l. 140",
+    "l. 32, l. 130",
+    "l. 37"
+   ]
+  },
+  "Rousseau 1762": {
+   "localizadores": [
+    "l. 276",
+    "l. 277",
+    "l. 288",
+    "l. 307",
+    "l. 335",
+    "l. 365",
+    "l. 367",
+    "l. 385"
+   ]
+  },
+  "Scott 2025": {
+   "localizadores": [
+    "p. 7–9"
+   ]
+  },
+  "Souza 2014": {
+   "localizadores": [
+    "p. 160–162"
+   ]
+  },
+  "Wood 2021": {
+   "localizadores": [
+    "p. 4",
+    "p. 5"
+   ]
+  }
+ },
+ "o_que_o_instrumento_NAO_mede": "Localizador ancorado na ficha não prova que o número esteja naquela página na fonte, nem que a afirmação do parágrafo seja a que aquela página sustenta. O literal é conferido contra o texto da ficha, que é o registro em custódia — não contra o PDF, que nas 25 fichas do recorte não foi verificado por este instrumento. Verifica-se casamento, não fidelidade argumentativa.",
+ "veredito": "PASS"
+}

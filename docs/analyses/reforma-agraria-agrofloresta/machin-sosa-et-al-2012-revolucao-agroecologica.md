@@ -34,6 +34,13 @@ palavras_chave:
   - transicao-agroecologica
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2012-machin-sosa-revolucao-agroecologica-anap-cuba/original.pdf"
+arquivo_sha256: "cf2fc80e2f0cf386e21e65ba5a25a24208dae63049e280f6eda4392393be4e16"
+arquivo_paginas: 153
+motivo_escopo: "política agrária como política de desigualdade"
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Revolução Agroecológica — o Movimento de Camponês a Camponês da ANAP em Cuba (Machín Sosa et al., 2012)

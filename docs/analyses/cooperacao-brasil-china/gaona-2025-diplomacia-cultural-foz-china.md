@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "Entre onças e pandas: a relação de Foz do Iguaçu e a China através da diplomacia cultural"
 document_type: ficha-documental
@@ -12,6 +12,10 @@ documentary_status: homologada
 bamboo_relevance: "sem relevância setorial para bambu — diplomacia cultural local"
 public_provenance: "Universidade Federal da Integração Latino-Americana (UNILA), Instituto Latino-Americano de Economia, Sociedade e Política. Trabalho de Conclusão de Curso, 2025. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "história institucional ou cooperação técnica"
+escopo_do_eixo: fora
 ---
 
 # 1. Dados gerais

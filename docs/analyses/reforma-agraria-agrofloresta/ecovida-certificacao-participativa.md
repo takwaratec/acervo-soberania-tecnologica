@@ -5,7 +5,15 @@ fonte_primaria: pagina institucional web
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
-
+regime_de_custodia: custodia-parcial
+nota_de_regime: "2026-12-04: ficha de origem WEB (pagina institucional), sem binario proprio. Em custodia ha o Caderno de Formacao de 2004 (48 p.), que documenta o sistema de certificacao participativa e o selo, mas NAO os numeros atuais de nucleos e grupos — esses vem do site e nao foram conferidos em fonte documental."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/agroecologia-ecovida-20261117/ecovida-2004-caderno-certificacao-participativa.pdf"
+arquivo_sha256: "af1111a8c8538b559dd9bd6426b9a3234ba72f82e8b3a08d7bf8a8971f5b9e51"
+arquivo_paginas: 48
+ancoras_verificadas: 3
+paginas_verificadas: "1,2,3"
+offset_paginacao: 0
+nota_de_ancora: "2026-12-04: Caderno de Formacao: certificacao participativa de produtos ecologicos. Florianopolis: Rede Ecovida, 2004, 48 p. Organizacao de Daniela de Oliveira e Luiz Carlos Rebelatto dos Santos. Capa p.1; ficha catalografica com os organizadores p.2; sumario com certificacao na Rede, selo Ecovida, monitoramento e sancoes p.3."
 ---
 
 # Rede Ecovida de Agroecologia — Certificação participativa

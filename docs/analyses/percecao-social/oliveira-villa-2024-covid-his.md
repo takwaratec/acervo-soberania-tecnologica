@@ -1,15 +1,27 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-fonte_primaria: artigo integral conferido, 26 páginas
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 26 páginas"
 identificador: https://doi.org/10.20396/parc.v15i00.8674782
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-oliveira-villa-covid-his/original.pdf"
+arquivo_sha256: "b2cea4fcfb6a78dc369c35d37f66f7990ecb1f6e9079c1f8cee1d55af0e8f040"
+arquivo_paginas: 26
+ancoras_verificadas: 7
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_ancora: "2026-12-04: leitura ancorada. Objeto (dois complexos habitacionais em Uberlandia-MG), metodo APO quali-quantitativo e os achados de insuficiencia espacial e problemas de umidade/insolacao/ventilacao estao no resumo (p.1); os tres instrumentos aplicados estao na p.3."
+escopo_do_eixo: dentro
+paginas_verificadas: "1,3"
+offset_paginacao: 0
+paginas_impressas: "e024024-1 a e024024-26 (PDF: 26 páginas)"
 ---
 
 # Impactos da COVID-19 na qualidade da habitação social brasileira
 
-> **Resumo:** APO quali-quantitativa em 2 conjuntos HIS em Uberlândia/MG. A pandemia de COVID-19 funcionou como *stress test* para a habitação social. Ambientes pequenos e insuficientes geram insatisfação; adaptações informais realizadas pelos moradores durante o isolamento levaram a problemas de umidade, má ventilação e insolação inadequada — fatores que aumentam a predisposição à contaminação. O estudo reforça a necessidade de ambientes construídos resilientes.
+> **Resumo:** APO quali-quantitativa em dois complexos de HIS em Uberlândia/MG (p. 1). A pandemia funcionou como teste de estresse para a habitação social — o resumo registra que «small and insufficient living spaces and the need for constant renovations and repairs generate dissatisfaction among residents» (p. 1). Ambientes pequenos e insuficientes geram insatisfação; adaptações informais realizadas pelos moradores durante o isolamento levaram a problemas de umidade, má ventilação e insolação inadequada — fatores que aumentam a predisposição à contaminação. O estudo reforça a necessidade de ambientes construídos resilientes.
 
 ---
 
