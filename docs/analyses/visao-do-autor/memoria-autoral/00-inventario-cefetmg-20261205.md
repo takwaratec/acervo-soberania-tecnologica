@@ -13,6 +13,10 @@ Este documento é a camada pública. O inventário completo, com nomes de arquiv
 
 767 arquivos, 2,58 GB, com sha256 calculado por arquivo.
 
+**Unidade de curadoria deste inventário: o arquivo.** Isto é um desvio declarado do critério da tarefa, que pede a **atividade** como unidade. O motivo é de método: para agrupar por atividade é preciso primeiro saber o que existe, e essa varredura só pode ser feita arquivo a arquivo. O que este documento entrega é a **condição de possibilidade** do agrupamento, não o agrupamento.
+
+Consequência, escrita para não ser descoberta depois: **o LOTE 1 não tem conjuntos por atividade**. Tem arquivos classificados, datados e hasheados. O agrupamento por oficina, obra, protótipo ou experiência é o trabalho do LOTE 2 — e ele depende de o autor reconhecer as sequências a partir de folhas de contato, não de o curador adivinhar atividade por nome de arquivo.
+
 | Natureza | Arquivos | Leitura |
 |---|---:|---|
 | Dossiê Nature Awards / Spinoff Prize | 50 | formulários, pitch e vídeos de anexo |
@@ -27,7 +31,7 @@ Este documento é a camada pública. O inventário completo, com nomes de arquiv
 
 Duas observações de método, para que o número não engane:
 
-- A pasta `INPI/` tem 327 arquivos e **não contém pedido de patente**. Contém módulos de curso do INPI, um vault de notas e imagens coladas.
+- A pasta `INPI/` tem 327 arquivos: módulos de curso do INPI, um vault de notas e imagens coladas. **Nenhum documento de pedido de patente dentro dessa pasta** — o que é medição do conteúdo dela, não afirmação sobre o que existe fora.
 - "Ensaios Destrutivos" é o nome de um arquivo, não de um ensaio executado (§2.6).
 
 ---
@@ -91,7 +95,9 @@ Nenhuma foi resolvida por decisão do curador. Todas ficam registradas com as du
 | 4 | Nature Awards: cerca de US$ 150 mil investidos em uma década | nenhum lastro contábil no corpus (financeiro da empresa ficou fora por decisão) | valor é declaração autoral, não auditada |
 | 5 | Proposta à incubadora, fev/2023 | pagamento da taxa em fev/2024, sem contrato localizado | ingresso aparente com instrumento jurídico ausente |
 
-A contradição 1 é a mais sensível: a expressão "patented" circulou em documento submetido a prêmio internacional. Se não houver depósito, ela precisa de correção pública — e essa decisão é do autor, não do curador.
+**A declaração esclarece a posição atual do autor; a contradição entre os documentos permanece aberta.** Ele afirma, em 5/12/2026, que não há patente concedida nem pedido em andamento e que a proteção foi abandonada — e isso é declaração dele, não verificação independente. A tensão entre o "patented" do formulário de 2023 e o Projeto de PI que apenas **propõe** patentes segue registrada na tabela acima, e é isso que impede que o "patented" seja citado como fato. A decisão sobre eventual correção pública do documento submetido ao prêmio é do autor, e não é matéria deste inventário.
+
+As demais seguem abertas por falta de peça, e nenhuma é cobrança ao autor: são limites do corpus, registrados para que ninguém os apresente como resolvidos.
 
 ---
 
@@ -99,7 +105,6 @@ A contradição 1 é a mais sensível: a expressão "patented" circulou em docum
 
 - **Contrato de incubação** CEFET-MG/Nascente — ausente. É o documento que separa "pagou taxa" de "está incubada sob contrato".
 - **Comprovante de submissão à FAPEMIG** — ausente. Os dois PDFs do edital são byte-idênticos entre si.
-- **Protocolo INPI**, se existir depósito — ausente.
 - **Laudo de ensaio** de qualquer material — ausente.
 - **2010–2013** — nenhuma mídia nem documento localizado.
 
@@ -121,7 +126,7 @@ A contradição 1 é a mais sensível: a expressão "patented" circulou em docum
 
 ---
 
-## 7. Rastreabilidade dos documentos citados
+## 6. Rastreabilidade dos documentos citados
 
 Para que qualquer auditor confira a identidade dos documentos sem que o conteúdo saia da custódia privada: o hash de cada um está aqui, o arquivo integral está em `00_CUSTODIA_R4/memoria-autoral-20261205/icloud-ecolaborativa-CEFETMG/`. A lista completa dos 767 hashes está em `INVENTARIO_CEFETMG_20261205.json`, na mesma pasta.
 
@@ -134,12 +139,14 @@ Para que qualquer auditor confira a identidade dos documentos sem que o conteúd
 | 2.4 | `Proposta CEFET Incubadora.docx` | 298496 | `dfe7d1e94570c37f` |
 | 2.5 | `GRU29414342402861121.pdf` | 9688 | `074ad68d1becc233` |
 | 2.6 | `2023-CEFETMG Ensaios Destrutivos – 162 _ Departamento de Engenharia de Materiais.pdf` | 575546 | `c337149369261ad2` |
-| 2.7 | `SEI_81239123_FAPEMIG___Chamada_6 (2).pdf` | 447861 | `2fb0a2b3437993a3` |
+| A.1 | `SEI_81239123_FAPEMIG___Chamada_6 (2).pdf` | 447861 | `2fb0a2b3437993a3` |
+
+A linha `A.1` identifica um **documento adicional**: o edital da FAPEMIG não é um dos seis documentos-chave das §2.1–2.6, e por isso não recebe número de subseção. Ele aparece aqui porque é citado na §3 — o edital é fonte da afirmação sobre submissão, não prova de que ela ocorreu.
 
 A correspondência entre estes hashes e os arquivos em custódia é o que um auditor de fora do computador consegue medir. O **conteúdo** dos documentos originais não está no repositório: quem auditar apenas pelo git pode confirmar identidade e leitura declarada, não a fidelidade da leitura.
 
 
-## 6. Limites deste instrumento
+## 7. Limites deste instrumento
 
 - Não leu GPS nem EXIF completo: `exiftool` não está instalado na máquina do regente.
 - Não viu o conteúdo das imagens: leu nomes, datas e hashes.
