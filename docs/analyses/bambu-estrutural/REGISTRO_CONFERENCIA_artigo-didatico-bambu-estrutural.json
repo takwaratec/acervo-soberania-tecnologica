@@ -4,7 +4,7 @@
  "o_que_nao_mede": "se aquela pagina contem exatamente a afirmacao citada. Isto exige leitura contra o PDF, e foi feito a mao, item a item, para as citacoes que nao resolviam; o resultado esta em conferencia_manual_contra_pdf",
  "regua": "regua ampla e explicita: todo numero dentro dos parenteses conta, inclusive numero de tabela, numero de tese e numero de segunda pagina. A regua anterior (so pagina) foi descartada por esconder citacao que nao resolvia",
  "alvo": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md",
- "total_fichas_citadas": 46,
+ "total_fichas_citadas": 48,
  "total_numeros_citados": 172,
  "resolvidos_no_corpo_da_ficha": 172,
  "veredito": "PASS",

@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 9.1"
+titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 9.2"
 gaveta: bambu-estrutural
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
@@ -40,7 +40,7 @@ São seis perguntas, e cada uma espera um veredito próprio.
 
 ## 3. O que a peça é e o que ela não é
 
-É um artigo didático para quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado. Deriva do estado da arte da gaveta, e cita 47 referências.
+É um artigo didático para quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado. Deriva do estado da arte da gaveta, e cita 48 referências.
 
 Não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica.
 
@@ -78,7 +78,7 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 
 **E7, corrigido nesta versão.** A v4 publicada, que é a anterior a esta, **perdeu conteúdo científico da v3 por erro de operação**: o arquivo foi restaurado de uma cópia de trabalho presa na v2, e não do commit que carregava a v3. Voltaram com isso a citação à coletânea inteira, os fólios errados (445 e 447) e a leitura de aproveitamento sem a distinção entre volume e peças. A v5 recupera o conteúdo da v3 e mantém só as duas correções editoriais legítimas da v4: a voz em primeira pessoa e o negrito nos valores com unidade. A perda foi identificada pelo auditor externo na conferência de recebimento do pacote R2, e o achado dele está aceito por inteiro.
 
-**E8, corrigido nesta versão.** As contagens de fonte do texto eram herdadas, não medidas: o artigo declarava 39 fichas citadas e 41 referências, e o texto tem 43 fichas e 47 entradas de referência. As contagens do corpo e do front matter passam a ser as medidas.
+**E8, corrigido nesta versão.** As contagens de fonte do texto eram herdadas, não medidas: o artigo declarava 39 fichas citadas e 41 referências, e o texto tem 43 fichas e 48 entradas de referência. As contagens do corpo e do front matter passam a ser as medidas.
 
 **E9, aberto e declarado.** A ficha de Siqueira (2025) declara os bytes na nota e o hash no campo do hash, sem `fonte_bytes` preenchido. É desvio de forma no front matter.
 
@@ -89,6 +89,8 @@ Se algum desses limites deveria ter sido declarado de outro jeito, isso é achad
 **E12, corrigido nesta versão.** A v7 lia como relatório técnico o que é investigação com história e finalidade. A v8 não reescreve o corpo científico: acrescenta a origem empírica da investigação na abertura (2010 autoral, 2018 em diante institucional documentado), a finalidade de alfabetização científica na régua, e cinco inserções autorais localizadas, cada uma com o limite declarado: a unidade de tratamento do IFB Planaltina, a pergunta sobre PU vegetal anterior à literatura, a formulação das conexões, a construção comunitária dos mutirões e o destino da fração residual. As lacunas passam a ser perguntas com desenho de ensaio, a contribuição autoral passa a ser dita, a condição de pesquisador independente passa a ser afirmada, e um encerramento liga o texto à série de oito estados da arte.
 
 **E13, corrigido nesta versão.** O Plano Diretor da Obra Autoral, recebido em apreciação, respondeu a duas das três pendências da v8 e criou uma terceira. A pergunta sobre PU vegetal ganhou data e fonte: o texto de 23 de agosto de 2021, em que o autor declara pesquisar o produto na colagem do bambu havia oito anos, citado como antecedente e nao como fonte cientifica, e cujas afirmacoes de biodegradabilidade e atoxicidade o artigo nao repete. Os domos passam a ser nomeados como antecedente declarado e nao documentado, porque o acervo nao tem memorial, desenho datado nem registro de montagem. A terceira: o encerramento deixa de propor serie propria e passa a seguir o programa tematico do Plano Diretor, organizado por fluxo material.
+
+**E15, corrigido nesta versão.** A PR #229 do Laboratório Editorial declara a custódia do material autoral no Drive (`memoria-autoral-20261205`, 842 entradas, manifesto com hash). Com isso, três ausências que as versões anteriores deste texto declaravam passam a ter fonte: a cronologia documental da trajetória; a declaração institucional do IFB de 27 jan. 2020, processo 23098.014691.2018-20, que reconhece dez anos de trabalho e a conclusão da unidade; e o segundo projeto do IFB, de impermeabilização de colmo com resina vegetal, registrado no plano de ação PEAC 60224 de julho de 2018, interrompido pela pandemia. O que continua ausente, e o próprio texto declara: as fotografias originais não estão entre os 846 arquivos copiados, e os 23 PDFs originais dos Anais seguem por baixar.
 
 **E14, corrigido nesta versão.** O capitulo das aparas tratava o residuo como insumo neutro. A avaliacao de ciclo de vida de Araujo et al. (2025), sobre uma unidade artesanal de Rio Branco, mede 93% do impacto potencial normalizado em toxicidade carcinogenica humana, com 91% vindo de residuos contaminados, e o texto passa a dar esses numeros, separando modelo de unidade de taxa clinica e impacto de destino de impacto de produto. Entram as duas saidas: encapsular a apara em tijolo ou painel de PU vegetal, declarada como proposicao autoral sem ensaio de lixiviacao, e trocar a carga preservativa por uma que nao inviabilize a conversao termica.
 
