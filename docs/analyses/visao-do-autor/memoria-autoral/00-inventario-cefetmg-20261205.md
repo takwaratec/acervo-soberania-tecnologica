@@ -118,6 +118,27 @@ A contradição 1 é a mais sensível: a expressão "patented" circulou em docum
 
 ---
 
+
+---
+
+## 7. Rastreabilidade dos documentos citados
+
+Para que qualquer auditor confira a identidade dos documentos sem que o conteúdo saia da custódia privada: o hash de cada um está aqui, o arquivo integral está em `00_CUSTODIA_R4/memoria-autoral-20261205/icloud-ecolaborativa-CEFETMG/`. A lista completa dos 767 hashes está em `INVENTARIO_CEFETMG_20261205.json`, na mesma pasta.
+
+| § | Documento | Bytes | sha256 (16 primeiros) |
+|---|---|---:|---|
+| 2.1 | `21-Mai22-declaração Fábio com anexos.pdf` | 351251 | `acef44a9f1ecac4f` |
+| 2.2 | `4 - Patente e Marca de Certificação.md` | 2904 | `ea0e3ded70a42d58` |
+| 2.3a | `6-12 Nature Awards form.pdf` | 150409 | `18c9ea93fdf47638` |
+| 2.3b | `12-12 Nature Awards Form Eng.pdf` | 103408 | `c56128aa7d617da0` |
+| 2.4 | `Proposta CEFET Incubadora.docx` | 298496 | `dfe7d1e94570c37f` |
+| 2.5 | `GRU29414342402861121.pdf` | 9688 | `074ad68d1becc233` |
+| 2.6 | `2023-CEFETMG Ensaios Destrutivos – 162 _ Departamento de Engenharia de Materiais.pdf` | 575546 | `c337149369261ad2` |
+| 2.7 | `SEI_81239123_FAPEMIG___Chamada_6 (2).pdf` | 447861 | `2fb0a2b3437993a3` |
+
+A correspondência entre estes hashes e os arquivos em custódia é o que um auditor de fora do computador consegue medir. O **conteúdo** dos documentos originais não está no repositório: quem auditar apenas pelo git pode confirmar identidade e leitura declarada, não a fidelidade da leitura.
+
+
 ## 6. Limites deste instrumento
 
 - Não leu GPS nem EXIF completo: `exiftool` não está instalado na máquina do regente.
