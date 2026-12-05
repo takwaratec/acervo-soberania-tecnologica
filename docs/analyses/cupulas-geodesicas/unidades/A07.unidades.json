@@ -121,10 +121,10 @@
     "periodo": null,
     "rotulo_estatistico": "menor valor de cada densidade"
    },
-   "confianca": "MEDIA",
-   "decisao": "PASS",
+   "confianca": "BAIXA",
+   "decisao": "REVISAR",
    "motivo_de_exclusao": null,
-   "nota": "RESOLVIDA (2026-11-30). O risco era citar 15,8 MPa como resistencia do EPS. A ficha de Mncwango declara explicitamente: 15,81683 MPa e 2,95991 MPa sao DIFERENCAS entre densidades, e 1,74659 MPa e o modulo de ruptura ABSOLUTO da menor densidade (15 kg/m3). A ficha tambem registra o erro aritmetico de 1 C dos autores (a media das tres corridas de 15 kg/m3 e 385,14 e o artigo imprime 384,14) e que as medias de 20 e 30 kg/m3 se SOBREPOEM - so o par 15-20 sustenta a tendencia."
+   "nota": "REABERTA em 2026-12-04 pela auditoria externa R4, e o achado procede. A transcricao continua fiel ao texto do artigo, mas a INTERPRETACAO que a unidade fazia — 1,74659 MPa como modulo de ruptura — e contradita pela Tabela 5 do proprio artigo (p. 12), que da modulo elastico 1,78/1,73/1,76/1,71 (media 1,745) e tensao de flexao sob carga maxima 0,11/0,09/0,10/0,09 (media 0,0975). O valor publicado acompanha o MODULO ELASTICO (dif 0,0016) e nao a tensao de flexao, 18x menor. Confirmacao independente: as duas 'diferencas de modulo de ruptura' que o artigo reporta (15,81683 e 2,95991 MPa) se reproduzem subtraindo os MINIMOS de modulo elastico das Tabelas 5-7 (20,49-4,67=15,82; 4,67-1,71=2,96). A serie rotulada 'modulus of rupture' e a serie de modulo elastico. Nao se corrige o artigo original: registra-se a divergencia interna e retira-se a conclusao que dela dependia (a superioridade de 47% em flexao)."
   },
   {
    "id": "A07-U05",
@@ -153,21 +153,54 @@
    "decisao": "PASS",
    "motivo_de_exclusao": null,
    "nota": "A CONCLUSAO DELES E RESTRITIVA: fabricar o domo de EPS pelo fio quente e possivel, MAS o EPS na forma padrao precisa de reforco/recobrimento. Nao e endosso do EPS cru como parede."
+  },
+  {
+   "id": "A07-U06",
+   "pagina": 12,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Tabela 5 - reduced stress vs strain, 15 kg/m3",
+   "texto_fonte": "Table 5: Reduced stress vs strain results of 15 kg/m3 samples. Modulus (E-modulus) (MPa): 1.78 / 1.73 / 1.76 / 1.71. Flexure stress at yield (zero slope) (MPa): 0.11 / 0.09 / 0.10 / 0.09. Flexure strain at maximum flexure load (mm/mm): 0.09 / 0.06 / 0.07 / 0.06. Flexure stress at maximum flexure load (MPa): 0.11 / 0.09 / 0.10 / 0.09.",
+   "papel_semantico": "RESULTADO_MECANICO",
+   "sujeito": "tensao de flexao sob carga maxima",
+   "verbo": "e",
+   "modalidade": "RESULTADO_MEDIDO",
+   "valor_tipado": {
+    "variavel": "tensao de flexao e modulo elastico por amostra de 15 kg/m3",
+    "valores": [
+     1.78,
+     1.73,
+     1.76,
+     1.71,
+     0.11,
+     0.09,
+     0.1,
+     0.09
+    ],
+    "unidade": "MPa",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "quatro amostras; medias 1,745 (E) e 0,0975 (flexao)"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Unidade criada em 2026-12-04 para ancorar a coluna de tensao de flexao que faltava. E ela que permite ver a divergencia da A07-U04: a tensao medida e 0,0975 MPa (media), e nao 1,74659 MPa. Sem esta unidade, o texto nao teria contra o que conferir o numero da discussao."
   }
  ],
  "resumo": {
-  "total": 5,
+  "total": 6,
   "por_decisao": {
-   "PASS": 3,
-   "REVISAR": 2,
+   "PASS": 5,
+   "REVISAR": 1,
    "FAIL": 0,
    "UNKNOWN": 0
   },
   "achados_criticos": [
-   "A07-U03: MEDIDO - quanto mais denso o EPS, MENOR a temperatura de degradacao (384,14 -> 345,71 C); os autores dizem que contraria o esperado",
-   "A07-U04: 15,8 MPa NAO e a resistencia do EPS - e a DIFERENCA entre dois modulos de ruptura; o valor absoluto e 1,74659 MPa",
-   "A07-U02: 'nao alterou a compostura' e julgamento visual, com 36 C e 39 km/h - nao e evento extremo",
-   "A07-U05: a conclusao dos autores recomenda REFORCO do EPS na forma padrao"
+   "A07-U03: MEDIDO - quanto mais denso o EPS, MENOR a temperatura de degradacao; os autores dizem que contraria o esperado",
+   "A07-U04: REABERTA - 1,74659 MPa NAO e modulo de ruptura: e o modulo elastico (a Tabela 5 da 0,0975 MPa de tensao de flexao). Conclusao de '+47% em flexao' RETIRADA.",
+   "A07-U06: ancoragem da tensao de flexao da Tabela 5 (0,0975 MPa media) - criada para tornar a divergencia conferivel"
   ]
  }
 }

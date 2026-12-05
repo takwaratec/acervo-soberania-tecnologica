@@ -1,13 +1,12 @@
 {
  "schema": "ACERVO_INDICE_UNIDADES/1",
  "gaveta": "cupulas-geodesicas",
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-05",
  "metodo": "fitz 1.27.2.3, pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 71,
+ "total_unidades": 104,
  "por_decisao": {
-  "REVISAR": 3,
-  "PASS": 67,
-  "FAIL": 1
+  "PASS": 97,
+  "REVISAR": 7
  },
  "fontes": [
   {
@@ -15,10 +14,10 @@
    "ficha_id": "FICHA_A01_Fuller_US2682235A",
    "unidades": 7,
    "por_decisao": {
-    "REVISAR": 1,
-    "PASS": 6
+    "PASS": 7
    },
-   "sha256": "3c3f2a75b3e901572f1ab44b60dc83e59d020668125bd01579f2907986b0a305"
+   "sha256": "f26b6364716362f15f6fc01743f9911a7ad99ae3628115d0db57d2585c9b7e6c",
+   "slug": "fuller-1954-building-construction"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A02.unidades.json",
@@ -27,17 +26,18 @@
    "por_decisao": {
     "PASS": 7
    },
-   "sha256": "eb0e806ed0b9340bba7c7184ed42a7048103d53e6b6167a828155d7aa1e54edd"
+   "sha256": "eb0e806ed0b9340bba7c7184ed42a7048103d53e6b6167a828155d7aa1e54edd",
+   "slug": "south-1979-building-structure-method"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A03-S1.unidades.json",
    "ficha_id": "FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes",
    "unidades": 12,
    "por_decisao": {
-    "PASS": 11,
-    "FAIL": 1
+    "PASS": 12
    },
-   "sha256": "46ae269eb430e5b96116ed90461ee41f0003b66a69d06b0659dd2798e706cb59"
+   "sha256": "d3f1f6e6b57994824077ac8afc750e621948fec42ad2ba4d94296e2cc888f8f0",
+   "slug": "park-et-al-2022-wind-pressure-spherical-domes"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A04-S1.unidades.json",
@@ -46,7 +46,8 @@
    "por_decisao": {
     "PASS": 7
    },
-   "sha256": "183d1dc9bb987b352e80f10bd4edda97363d7253a8b2c8dbc6886c049f8d1adb"
+   "sha256": "183d1dc9bb987b352e80f10bd4edda97363d7253a8b2c8dbc6886c049f8d1adb",
+   "slug": "faghih-bahadori-2011-thermal-performance-domed-roofs"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A05.unidades.json",
@@ -55,7 +56,8 @@
    "por_decisao": {
     "PASS": 9
    },
-   "sha256": "fbd91e6824d9e66683fc8ad5cf4f00445ac03a2740721977d6608616a5ae05da"
+   "sha256": "fbd91e6824d9e66683fc8ad5cf4f00445ac03a2740721977d6608616a5ae05da",
+   "slug": "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A06-S1.unidades.json",
@@ -64,17 +66,19 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "946eb81d13f7e6197061f2d56866b482d17e05ea6ded4d5d83f477ed38625148"
+   "sha256": "c0c0b340d73f0c2a1617f7e7df122f2b389bf0080e70c78f2053aa7682215205",
+   "slug": "velasco-vega-2023-thin-shell-concrete-dome"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A07.unidades.json",
    "ficha_id": "FICHA_A07_Mncwango_2019_EPS",
-   "unidades": 5,
+   "unidades": 6,
    "por_decisao": {
-    "PASS": 3,
-    "REVISAR": 2
+    "PASS": 5,
+    "REVISAR": 1
    },
-   "sha256": "adec93418dd3499fa4e1e6bd74828cfc474734f804d505d17cedc43ab12ba1a0"
+   "sha256": "f180c4a9ce4892e9ffbdcf84e34a0401324c0c8724ff69c05ccdc644d5047068",
+   "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A08.unidades.json",
@@ -83,7 +87,8 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "0b81273471fd6a6fd63105cea063be6f95fa557017c13aee90d3982160944218"
+   "sha256": "0b81273471fd6a6fd63105cea063be6f95fa557017c13aee90d3982160944218",
+   "slug": "fema-2021-safe-rooms-tornadoes-hurricanes"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/ICC500.unidades.json",
@@ -92,7 +97,8 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "821a8169eb7edfe57b4b714e672dddf53f39d80982700b621f56f528c7e072bd"
+   "sha256": "821a8169eb7edfe57b4b714e672dddf53f39d80982700b621f56f528c7e072bd",
+   "slug": "icc-500-2020-highlights-storm-shelters"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/KUMAMOTO.unidades.json",
@@ -101,7 +107,8 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "766711039e345972b9baa11261bec2338fc98173314e7c01bd70cfe1bf901797"
+   "sha256": "766711039e345972b9baa11261bec2338fc98173314e7c01bd70cfe1bf901797",
+   "slug": "kumamoto-2016-casas-domo-eps"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/MAY.unidades.json",
@@ -110,7 +117,53 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "39ded5a3bc578e9b72a79172e6b132dee4fed74dd38c6d20d63c043cdb0b8cdb"
+   "sha256": "39ded5a3bc578e9b72a79172e6b132dee4fed74dd38c6d20d63c043cdb0b8cdb",
+   "slug": "may-2015-shell-sellers-zeiss-dywidag-jena"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/MINKE.unidades.json",
+   "ficha_id": "FICHA_MINKE_BUILDING_WITH_BAMBOO",
+   "unidades": 8,
+   "por_decisao": {
+    "PASS": 8
+   },
+   "sha256": "ce2a625e24a34799e27bd5be17979969e14bf19c531c8f745cedd70954407730",
+   "slug": "minke-building-with-bamboo"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/FULLER_1969.unidades.json",
+   "ficha_id": "FICHA_FULLER_1969_Operating_Manual",
+   "slug": "fuller-1969-manual-nave-espacial-terra",
+   "unidades": 4,
+   "por_decisao": {
+    "PASS": 4
+   },
+   "sha256": "07945034fa86f3951eecb5205f98f8d31961a314eb1ed0c6c9c8e6c7b7b477f5"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/MELO.unidades.json",
+   "ficha_id": "FICHA_MELO_2019_Forno_Ecologico_IFB",
+   "slug": "melo-2019-forno-ecologico-ifb",
+   "unidades": 10,
+   "por_decisao": {
+    "PASS": 7,
+    "REVISAR": 3
+   },
+   "sha256": "27b8c967a6867c71239a1ef2a791526b602049d0bab766578cfc554ea5d52198"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/IMPERVEG.unidades.json",
+   "ficha_id": "FICHA_PAINEL_2018_Tecnica_Imperveg",
+   "slug": "painel-2018-tecnica-imperveg",
+   "unidades": 10,
+   "por_decisao": {
+    "PASS": 7,
+    "REVISAR": 3
+   },
+   "sha256": "6f9ed64c89b558f30404e3648e805dd0b320f56ac085ca7e475e95bd819550fb"
   }
- ]
+ ],
+ "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",
+ "derivado_por": "scripts/regerar_indice_unidades.py",
+ "nota_de_derivacao": "por_decisao e total_unidades sao derivados da leitura dos arquivos de unidade a cada execucao; nao sao digitados. Ver furo 25 do parecer externo de 2026-12-04."
 }

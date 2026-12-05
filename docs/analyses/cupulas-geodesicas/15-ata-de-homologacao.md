@@ -71,11 +71,19 @@ a antecipa, e nenhuma etapa posterior pode invocá-la por analogia.
 | May 2015 — difusão internacional do sistema Zeiss-Dywidag | integral, 8 p. | 5 PASS |
 | Kumamoto 2016 — EEFIT/IStructE | integral, **99 p.** | 4 PASS |
 | Fuller 1969 — *Operating Manual for Spaceship Earth* | integral, 44 p. | (fundamentação) |
-| Minke — *Building with Bamboo* | integral | (fonte de outra frente) |
+| Minke — *Building with Bamboo* | integral, 160 p. | (ficha do eixo) |
 
-**12 fichas homologadas para o eixo; a Minke entra na peça marcada fora do escopo** — é fonte da frente
-`bambu-estrutural`, ainda em fase curatorial, e a homologação dela não é deste ato. A Fuller 1969 é
-**fundamentação conceitual**, não evidência construtiva, e a ficha declara isso no primeiro parágrafo.
+**Esta ata homologa 12 fichas e não homologa a Minke** — não por ela ser de outra frente, e sim porque
+a ata é de 2026-11-30 e a Minke foi finalizada depois, em 2026-12-04.
+
+**Correção de escopo, determinada pelo soberano em 2026-12-04:** a ficha de Minke **é desta frente**.
+A frente `bambu-estrutural` a cita como par, e citação é uso, não coautoria. A redação anterior desta
+ata, que a punha "fora do escopo" como fonte de outra frente, está superada. A Minke entra na fila de
+homologação do eixo junto com as demais, com `estado_documental: em-revisao-documental` e sem
+homologação automática.
+
+A Fuller 1969 é **fundamentação conceitual**, não evidência construtiva, e a ficha declara isso no
+primeiro parágrafo.
 
 ## 5. O que a homologação NÃO valida
 
