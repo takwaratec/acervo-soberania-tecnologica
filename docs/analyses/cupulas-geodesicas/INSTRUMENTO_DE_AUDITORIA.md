@@ -38,7 +38,7 @@ Peço quatro coisas, e as quatro podem dar negativo:
 | Estado da arte, peça de leitura | `docs/analyses/cupulas-geodesicas/estado-da-arte.html` | derivado do `.md` por script; serve para conferir se o gerador não alterou conteúdo |
 | Gerador da peça | `scripts/gerar_html_estado_da_arte_cupulas.py` | imprime o `sha256` do fonte no rodapé — é assim que se prova que o HTML é derivado e não editado à mão |
 | As 13 fichas | `docs/analyses/cupulas-geodesicas/fichas/` | cada ficha é a ponte entre a fonte e a afirmação |
-| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 83 unidades, cada uma com a página declarada |
+| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 84 unidades (83 `PASS`, 1 `REVISAR` — A07-U04), cada uma com a página declarada |
 | Relatório de corpus | `docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md` e `09-retrato-do-corpus.md` | como as 13 obras foram selecionadas e o que ficou fora |
 | Manifesto do pacote | `docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_337cd181.json` | hashes e método por fonte |
 | Resposta de hashes | `..._HASHES_RESPONSE_R1_337cd181.json` | o selo do manifesto, relido do disco |
@@ -142,7 +142,37 @@ O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a respo
 
 **Furo 26 — perímetro bibliográfico.** Procede e permanece: 30 identificadores distintos no corpo, 13 cobertos por ficha selada. O selo cobre as fichas, não o argumento, e o texto agora declara isso explicitamente na seção de corpus.
 
-### 5.1.0 Onde está a configuração canônica do pacote
+### Rodada R4 da auditoria externa (2026-12-04) — o achado que ela trouxe
+
+O auditor externo recontou os hashes por conta própria, reconciliou fichas, manifesto, Markdown e
+índice, e confirmou o placar de âncoras em **123 / 52 / 44 / 27** — os mesmos números que este
+instrumento declara. O veredito foi `FAIL_LOCALIZADO`, com um bloqueio único: **A07-U04**.
+
+O achado, que nem o auditor nem o curador tinham visto nas rodadas anteriores:
+
+**A unidade A07-U04 tratava 1,74659 MPa como módulo de ruptura do poliestireno. É o módulo elástico.**
+A Tabela 5 do próprio artigo (p. 12) dá, para as quatro amostras de 15 kg/m³, módulo elástico
+1,78 / 1,73 / 1,76 / 1,71 (média **1,745**) e tensão de flexão sob carga máxima 0,11 / 0,09 / 0,10 / 0,09
+(média **0,0975**). O número publicado acompanha a primeira coluna, não a segunda.
+
+A confirmação não depende da coincidência: as duas "diferenças de módulo de ruptura" que o artigo
+reporta — 15,81683 e 2,95991 MPa — reproduzem-se exatamente subtraindo os **mínimos de módulo elástico**
+das Tabelas 5 a 7 (`20,49 − 4,67 = 15,82`; `4,67 − 1,71 = 2,96`). A série inteira que o artigo rotula
+de módulo de ruptura é a série de módulo elástico.
+
+**Consequência:** a afirmação de que o poliestireno tem resistência à flexão 47% superior à do tijolo
+saía de `1,74659 ÷ 1,185 = 1,474`, e portanto comparava **rigidez com resistência**. Com a tensão de
+flexão da própria tabela, o poliestireno fica em **cerca de 8% do tijolo**. A afirmação foi **retirada**
+do estado da arte, a unidade passou de `PASS` a `REVISAR`, e a unidade **A07-U06** foi criada para
+ancorar a coluna de tensão de flexão — sem ela a divergência não seria conferível.
+
+**O que este caso ensina sobre o instrumento:** o gate de modalidade conferia *se a prosa dizia
+"medido" onde a unidade dizia `RESULTADO_MEDIDO`*. Ele não conferia **se o número que a unidade declara
+é o número que a tabela da fonte contém**. Um número pode ser fielmente transcrito da discussão de um
+artigo e ainda assim estar errado, porque a discussão do artigo contradiz a própria tabela dele.
+Rastrear até a página não é rastrear até a tabela.
+
+## 5.1.0 Onde está a configuração canônica do pacote
 
 A configuração que gera este pacote vive em **`configs/pacote_cupulas.json`**, versionada na `main` desde a PR #202 (commit `1cd5833d`). Existe também uma cópia em `docs/analyses/cupulas-geodesicas/pacote_cupulas.json`, **byte-idêntica**, mantida só porque a remoção exige ato em `governanca/ELIMINACOES.json`, que é arquivo da regência e não desta frente.
 

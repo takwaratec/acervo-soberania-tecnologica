@@ -1,11 +1,12 @@
 {
  "schema": "ACERVO_INDICE_UNIDADES/1",
  "gaveta": "cupulas-geodesicas",
- "gerado_em": "2026-12-04",
+ "gerado_em": "2026-12-05",
  "metodo": "fitz 1.27.2.3, pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 83,
+ "total_unidades": 84,
  "por_decisao": {
-  "PASS": 83
+  "PASS": 83,
+  "REVISAR": 1
  },
  "fontes": [
   {
@@ -71,11 +72,12 @@
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A07.unidades.json",
    "ficha_id": "FICHA_A07_Mncwango_2019_EPS",
-   "unidades": 5,
+   "unidades": 6,
    "por_decisao": {
-    "PASS": 5
+    "PASS": 5,
+    "REVISAR": 1
    },
-   "sha256": "764e0cd43f38d93f4480c3d4563292c3a377d0d2164822fd18b68189eed7e30e",
+   "sha256": "f180c4a9ce4892e9ffbdcf84e34a0401324c0c8724ff69c05ccdc644d5047068",
    "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings"
   },
   {
@@ -136,7 +138,7 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "5d2e82421d5f061c08fd164fc1ca62eeadf665c6d915bb82398cfec01d1f7c09"
+   "sha256": "07945034fa86f3951eecb5205f98f8d31961a314eb1ed0c6c9c8e6c7b7b477f5"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",
