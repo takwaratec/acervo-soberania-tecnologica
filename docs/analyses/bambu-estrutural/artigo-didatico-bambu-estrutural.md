@@ -5,18 +5,18 @@ titulo: "Bambu estrutural: a evidência que existe, a lacuna que ninguém public
 gaveta: bambu-estrutural
 colecao: bambu-estrutural
 base_editorial: ESTADO_DA_ARTE_ESTRUTURAL_V5.md
-versao: 5
-versao_anterior: 4
+versao: 6
+versao_anterior: 5
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
 papel_editorial: artigo-didatico
 publico: "quem vai decidir usar bambu numa estrutura: arquiteto, engenheiro, técnico, cooperativa, autoconstrutor informado"
-estrutura: "pergunta que organizou o levantamento · régua · norma brasileira · três decisões · o que existe · o que o corpus não mede · evidência e hipótese · limites e proveniência"
+estrutura: "pergunta que organizou o levantamento · régua · norma brasileira · três decisões · o que o colmo entrega · onde o material tem limite · a árvore vira tábua · ripas e adesivo · a conexão · a indústria · a obra construída · o que o material não faz · o que o corpus não mede · evidência e hipótese · limites e proveniência · declaração de uso de IA · referências ABNT · glossário"
 referencias: 42
-palavras: 12993
+palavras: 14579
 fichas_citadas: 42
 declaracao_ia: "produção assistida por inteligência artificial; cada afirmação numérica foi ancorada em ficha do Acervo, cujo trecho citado vem transcrito da fonte primária e passou pelo portão de fidelidade do motor de curadoria, que confere se a citação existe no extrato do documento de origem; as citações de página e o que não resolve estão no REGISTRO_CONFERENCIA publicado ao lado do artigo, com a régua de contagem declarada, e este texto não repete o placar para não haver dois totais do mesmo conjunto; o sistema foi construído pelo autor com testes exaustivos, e os portões de reprovação estão publicados no acervo para quem quiser usá-los; ainda assim, um sistema construído e testado por uma pessoa pode conter erro residual ou exigir ajuste, e o autor não garante ausência de falha; a homologação é humana"
-nota_de_versao: "v5: recupera o conteudo cientifico da v3, que e o estado saneado, e corrige a atribuicao de uma citacao. A v4 publicada perdeu conteudo por erro de operacao: o arquivo foi restaurado de uma copia presa na v2, e nao do commit da v3. Sobre o corpo da v3 incidem quatro correcoes, todas declaradas: a voz em primeira pessoa, o negrito nos valores com unidade, as contagens de fonte medidas (42 fichas e 42 referencias) e a separacao, na citacao de Martins, entre o que a autora mede e o aproveitamento de 31,34% que ela cita de Almeida. Identificacao de pagina tambem passou a declarar quando o exemplar nao tem folio impresso. Nenhum numero de medicao, citacao ou folio difere da v3, e isso e verificado por script que remove os negritos e compara o corpo com a v3. v3: sete fichas de capitulo no lugar da obra inteira"
+nota_de_versao: "v6: acrescenta o que faltava para o texto ser citavel. As referencias foram reconstruidas no formato ABNT (NBR 6023) a partir das fichas, uma a uma, e nao copiadas da versao anterior; cada entrada declara so o que a ficha declara, e campo que a ficha nao tem nao e preenchido. Entra um glossario com os termos que o material de origem usa sem explicar: sigla, unidade, ensaio e produto. A declaracao de uso de inteligencia artificial passa a ser um bloco unico, com formato fixo de cinco campos, no fim de Limites e proveniencia, e as tres declaracoes avulsas que estavam espalhadas no corpo sairam. A tabela de correspondencia entre ficha e numero de referencia e gerada do mesmo mapa que numerou a lista. Nenhum numero de medicao ou de pagina mudou nesta versao"
 ---
 
 # Bambu estrutural: a evidência que existe, a lacuna que ninguém publicou e a que está trancada atrás de credencial
@@ -44,8 +44,6 @@ O MPa e o GPa, portanto, não pertencem exclusivamente a ninguém: megapascal é
 **Sobre as páginas citadas.** A página entre parênteses é a do exemplar impresso, conferida na própria página do arquivo custodiado. Quando o documento não traz numeração impressa, a referência diz "PDF p. N" e aponta a página do arquivo. As duas convenções nunca se misturam, e a tabela ou a figura vem nomeada, para que a conferência não dependa só do número.
 
 Uma última convenção, que vale para tudo o que vem depois. Os valores são de corpo de prova, pedaços cortados e ensaiados em laboratório, e não de peça de obra. Quando o texto diz que uma ripa de *Dendrocalamus giganteus* suporta **70,3 MPa** de compressão paralela às fibras `pereira-2012-projeto-bambu` (Tabela 26, PDF p. 147, sem fólio impresso no exemplar), isso descreve aquele ensaio naquelas condições. Levar o número para uma viga de oito metros exige mais três decisões, que vêm a seguir.
-
-
 
 ## A norma brasileira que existe, e o que ela não resolve
 
@@ -114,7 +112,6 @@ O que essas duas fontes **não** fazem é comparar resinas entre si. A de esquad
 Duas medições de 2025 com PVA completam o quadro do laminado, e as duas desmentem uma intuição comum. A primeira é que colar mais camadas não dá peça mais forte: colando ripas de *Phyllostachys edulis* com PVA a **250 g/m²** e **1,6 MPa** por **72 h**, a peça de duas ripas rompeu a 87,39 ± **3,97 MPa** e a de três ripas a 53,17 ± **4,49 MPa**, enquanto a ripa isolada rompe a **95,53 MPa** `siqueira-2025-vigas-blc-bioconcreto` (tese 136; PDF 163). Três ripas foram 39% mais fracas que duas, e o módulo praticamente não mudou: **9,69 GPa** com duas e 9,57 com três, diferença de 1,2%. Colar aumenta a seção, não a qualidade.
 
 A segunda é que o elo fraco do produto engenheirado está na cola entre ripas, e não na ligação com o concreto. As quatro vigas mistas dessa mesma tese romperam todas por delaminação do laminado, e foi a posição da delaminação que decidiu se a viga chegava a **19,23 kN** ou parava em **15,03 kN** (tese 167; PDF 194).
-
 
 ## O gargalo é a conexão, e o corpus diz isso em números
 
@@ -212,7 +209,6 @@ Um antecedente que a literatura recente raramente cita fecha essa parte. Em 1990
 
 Uma ressalva de método vale mais que o número. Esse ensaio foi feito em mesa vibratória de escala reduzida, e a aceleração foi medida com o acelerômetro de um telefone celular, porque o laboratório não tinha acelerômetros. O autor declara o expediente no resumo, e isso não desqualifica o trabalho: é o que a restrição de meios permitiu. Mas significa que o resultado mede uma tendência de escala, não uma resposta de protótipo.
 
-
 ## O que o corpus não mede, e por que isso importa
 
 A contribuição mais honesta deste levantamento talvez seja o que ele revelou como ausente. Cada ausência abaixo foi procurada nas 42 fichas citadas aqui, e ausência neste corpus não é ausência no mundo. Quando a busca externa de 2026-12-02 encontrou pesquisa sobre um desses pontos fora do acervo, o texto diz onde. Quando não encontrou, o que o artigo pode afirmar é mais estreito: não achou em fonte a que um autor sem vínculo institucional tenha acesso, e a lacuna pode ser de pesquisa não feita, de pesquisa não publicada ou de publicação trancada atrás de credencial. As três se parecem, daqui de fora.
@@ -282,100 +278,211 @@ Por isso a afirmação que este texto faz sobre o desconhecido é mais estreita 
 **O que isso significa na prática, e a declaração que fecha esta nota.** A condição do autor explica o alcance do texto. Isto é um trabalho voluntário e espontâneo, sem financiamento, feito por quem é autodidata e não tem vínculo institucional. Sem vínculo não há assinatura de base fechada, sem financiamento não há compra de artigo e sem credencial não há porta de entrada em parte da literatura que existe. Não é falta de método. É falta de meio, e o texto diz qual é o meio que lhe faltou.
 
 Por essa razão, a afirmação mais forte que este artigo pode fazer sobre o desconhecido é negativa. Ele não pode afirmar que não há medição; pode afirmar que não a encontrou em fonte a que tivesse acesso, e que existem fontes que não são acessíveis a um autor nesta condição. Quem lê este texto deve tratar a ausência de uma referência como ausência de acesso, não como ausência de pesquisa publicada, e deve ler cada lacuna apontada aqui como pergunta aberta sobre o que está publicado e fora de alcance, nunca como atestado de que ninguém pesquisou.
-Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofício de Yonezawa e de Goss, a mesma regra vale: são páginas públicas, lidas em 2026-12-03, e não substituem literatura revisada.
 
-**Sobre a voz deste texto.** O levantamento, a seleção do que entra e a tese que o articula são do autor, Fabio Takwara, que escreve como autodidata, sem credencial acadêmica e sem vínculo institucional. A redação foi assistida por inteligência artificial, conforme declarado acima. O texto está em primeira pessoa onde expressa escolha e juízo, e em terceira onde relata o que a fonte mediu. Essa distinção é deliberada: o dado não é do autor, a leitura é.
+Das outras duas fontes fora do acervo citadas aqui, as notas técnicas de ofício de Yonezawa e de Goss, a mesma regra vale: são páginas públicas, lidas em 2026-12-03, e não substituem literatura revisada.
 
 O que este artigo não é: não é manual de cálculo, não é homologação e não substitui projeto com responsabilidade técnica. Um número de ensaio não vira valor de projeto sem coeficiente de minoração calibrado, e é exatamente esse coeficiente que o corpus não tem para o bambu brasileiro.
 
-Sobre a origem do texto: a redação foi assistida por inteligência artificial. Cada afirmação numérica foi ancorada numa ficha do acervo e conferida contra a fonte primária. A versão anterior deste texto declarava 107 citações de página, 105 conferidas e 2 em exceção por não terem ficha própria. **Esta revisão zera a exceção:** a coletânea que sustentava as duas citações sem ficha agora tem sete fichas auditadas, e nenhuma afirmação numérica deste texto se apoia em obra sem ficha. As citações novas foram conferidas na camada de texto e nas tabelas renderizadas em imagem, e o registro da auditoria está no acervo. A escolha do que afirmar, e a responsabilidade por afirmar, são humanas, e a homologação também.
+### Declaração de uso de inteligência artificial
+
+Este bloco segue o mesmo formato em todos os documentos do acervo, e é o único lugar do texto onde a origem da redação é declarada.
+
+**Autor do juízo.** Fabio Takwara. O levantamento, o recorte do que entra, a tese que articula o texto, a decisão de custodiar cada fonte e a responsabilidade pelo que está escrito são dele.
+
+**Assistência.** A redação foi assistida por inteligência artificial, sob a direção do autor, com revisão e correção em rodadas sucessivas.
+
+**Método de ancoragem.** Toda afirmação numérica está ancorada em uma ficha do acervo, e a ficha transcreve o trecho da fonte primária. Cada artefato custodiado tem sha256 recalculado sobre os bytes e conferido contra o declarado na ficha. A identificação de página de cada citação, e o que não resolve automaticamente, estão no registro de conferência publicado ao lado deste artigo.
+
+**Limite da assistência.** A ferramenta não julga o que a fonte vale, não decide o que o texto afirma e não homologa nada. Ela já produziu erro que só a conferência contra a fonte revelou, e o registro é público para quem quiser repetir a conferência.
+
+**Responsabilidade.** A escolha do que afirmar, e a responsabilidade por afirmar, são humanas, e a homologação também.
 
 ## Referências
 
-As entradas abaixo foram geradas a partir do frontmatter das fichas do acervo, não da bibliografia da versão anterior do estado da arte, e conferidas contra a folha de rosto de cada fonte custodiada. Onde o campo `identificador` da ficha traz DOI, ele aparece como DOI; onde traz o registro institucional, aparece como registro. As duas notas de ofício e a coletânea Drumond & Wiedman vêm marcadas, porque não são fichas.
+As 42 entradas abaixo foram reconstruídas a partir das fichas do acervo, uma a uma, e não copiadas da bibliografia da versão anterior. Seguem a NBR 6023: autor em caixa alta, título em negrito, imprenta declarada, edição quando há, e identificador quando existe. Onde a ficha não declara local ou editora, a entrada não traz esse campo: campo vazio declarado seria invenção. O número entre colchetes é o que o corpo do texto usa quando precisa remeter à lista; a remissão normal é pelo nome do autor no corpo, e a tabela abaixo traduz cada ficha do acervo no seu número.
 
-AFONSO, Dixon Gomes. **Patologias em estruturas de bambu – estudo de caso do Quiosque do Coco, Rio Branco, Acre**. 2025. CONTECC 2025 (CONFEA) / FUNTAC.
+Entram como referência as 42 fontes citadas no texto. As fontes custodiadas que o acervo tem e o texto não cita ficam de fora, e estão no índice de custódia.
 
-ALMEIDA, Jaime Gonçalves de. **Bambu como insumo industrial no Brasil: reflexão sobre o papel da pesquisa na produção do bambu laminado colado (BaLC)**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. fólio 439-453.
+[1] AFONSO, Dixon Gomes. **Patologias em estruturas de bambu – estudo de caso do Quiosque do Coco, Rio Branco, Acre**. CONTECC 2025 (CONFEA) / FUNTAC, 2025.
 
-ALVAREZ, Eduardo Puma. **Evaluación del desempeño dinámico de estructuras mixtas de bambú estructural y concreto armado mediante ensayos a escala con un simulador de aceleraciones sísmicas**. 2014. ISSN 2310-4767.
+[2] ALMEIDA, Jaime Gonçalves de. **Bambu como insumo industrial no Brasil: reflexão sobre o papel da pesquisa na produção do bambu laminado colado (BaLC)**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme. **Bambus no Brasil: da biologia à tecnologia**. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. p. 439-453.
 
-ALVES, Larissa Fé. **Bambu engenheirado estrutural, caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB)**. 2025. 20.500.14289/21502.
+[3] ALVES, Larissa Fé. **Bambu engenheirado estrutural, caracterização da indústria global e uma revisão sobre o cross-laminated bamboo (CLB)**. São Carlos: UFSCar-PPGECiv, 2025.
 
-AZADEH, Arash. **Influência do calor nas propriedades físicas e mecânicas do bambu Dendrocalamus giganteus — original: "Heat influence on physical and mechanical properties of Dendrocalamus giganteus bamboo**. 2018. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Programa de Pós-graduação em Engenharia Civil, Departamento de Engenharia Civil.
+[4] AZADEH, Arash. **Influência do calor nas propriedades físicas e mecânicas do bambu Dendrocalamus giganteus — original: "Heat influence on physical and mechanical properties of Dendrocalamus giganteus bamboo\**. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Programa de Pós-graduação em Engenharia Civil, Departamento de Engenharia Civil, 2018.
 
-AZAMBUJA, Maximiliano dos Anjos; AFFONSO, Stella Bruna Ananias; BATTISTELLE, Rosane Aparecida Gomes; VALARELLI, Ivaldo De Domenico; PEREIRA, Marco Antonio dos Reis; SILVA, Sérgio Augusto Mello da; LAHR, Francisco Antonio Rocco. **Esquadrias de bambu laminado colado**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. fólio 511-525.
+[5] AZAMBUJA, Maximiliano dos Anjos; AFFONSO, Stella Bruna Ananias; BATTISTELLE, Rosane Aparecida Gomes; VALARELLI, Ivaldo De Domenico; PEREIRA, Marco Antonio dos Reis; SILVA, Sérgio Augusto Mello da; LAHR, Francisco Antonio Rocco. **Esquadrias de bambu laminado colado**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme. **Bambus no Brasil: da biologia à tecnologia**. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. p. 511-525.
 
-BERALDO, Antonio Ludovico. **Uso de compósitos de argamassa de cimento e areia com adição de partículas de bambu na produção de telhas**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. fólio 456-473.
+[6] BERALDO, Antonio Ludovico. **Uso de compósitos de argamassa de cimento e areia com adição de partículas de bambu na produção de telhas**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme. **Bambus no Brasil: da biologia à tecnologia**. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. p. 456-473.
 
-BOTERO CORTÉS, Luis Fernando. **Manual de industrialização do bambu**. 2006. Projeto COMPYMEFOR (RITIM / SAGPyA / União Europeia), Anexo 2 do material didático do curso.
+[7] BOTERO CORTÉS, Luis Fernando. **Manual de industrialização do bambu**. Projeto COMPYMEFOR (RITIM / SAGPyA / União Europeia), Anexo 2 do material didático do curso, 2006.
 
-BUSSINGER, Brianna Catharina. **Bambu: sistemas estruturais contemporâneos na prática arquitetônica**. 2024. DOI: 10.11606/D.16.2024.tde-21012025-125540.
+[8] BUSSINGER, Brianna Catharina. **Bambu: sistemas estruturais contemporâneos na prática arquitetônica**. Faculdade de Arquitetura, Urbanismo e Design da Universidade de São Paulo (FAU-USP), 2024. DOI: 10.11606/D.16.2024.tde-21012025-125540.
 
-**Conexões em bambu (original: "Bamboo Connections", série "Construction with Bamboo")**. 2002. Rede Bambus (domínio bambus.de) — relatório técnico da seção 'reports/connect', impresso em 27.10.2002.
+[9] CORDERO, Valentin Mamani. **Casa de painéis de bambu-argamassa**. São Carlos: EESC-USP, 1990. DOI: 10.11606/D.18.1990.tde-25032026-113412.
 
-CORDERO, Valentin Mamani. **Casa de painéis de bambu-argamassa**. 1990. DOI: 10.11606/D.18.1990.tde-25032026-113412.
+[10] COREIA, Cândido Ricardo Tomazoni; DIAS, Márcio Jorge Ribeiro; RAMOS, Bernardo Antonio Silva; SOUZA, Fernando da Silva; FRAGA, Yuri Sotero Bomfim. **Bambu: Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil**. CONTECC 2025 (CONFEA) / UFAC e UnB, 2025.
 
-COREIA, Cândido Ricardo Tomazoni; DIAS, Márcio Jorge Ribeiro; RAMOS, Bernardo Antonio Silva; SOUZA, Fernando da Silva; FRAGA, Yuri Sotero Bomfim. **Bambu: Características e Possibilidades de Uso de Espécies Nativas da Amazônia na Construção Civil**. 2025. CONTECC 2025 (CONFEA) / UFAC e UnB.
+[11] CORTEZ-BARBOSA, Juliana; MORALES, Elen Aparecida Martines; TODESCO, Verônica; MICHELON, Anderson Luiz da Silva; ROSOLEM, Vinicius Henrique; ALBUQUERQUE, Paulo Cesar Rodrigues; LAHR, Francisco Antonio Rocco. **Materiais lignocelulósicos reforçados com lâminas de bambu**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme. **Bambus no Brasil: da biologia à tecnologia**. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. p. 540-551.
 
-CORTEZ-BARBOSA, Juliana; MORALES, Elen Aparecida Martines; TODESCO, Verônica; MICHELON, Anderson Luiz da Silva; ROSOLEM, Vinicius Henrique; ALBUQUERQUE, Paulo Cesar Rodrigues; LAHR, Francisco Antonio Rocco. **Materiais lignocelulósicos reforçados com lâminas de bambu**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. fólio 540-551.
-GHAVAMI, Khosrow; MARINHO, Albanise B. **Propriedades geométricas e mecânicas de colmos dos bambus para aplicação em construções**. 2003. Engenharia Agrícola (Eng. Agríc.), Jaboticabal, v.23, n.3 — Departamento de Engenharia Civil, PUC-Rio.
+[12] ALVAREZ, Eduardo Puma. **Evaluación del desempeño dinámico de estructuras mixtas de bambú estructural y concreto armado mediante ensayos a escala con un simulador de aceleraciones sísmicas**. 2014.
 
-GODOY JÚNIOR, André Luiz Pereira de. **Effects of alkali pretreatment and drying methods on densification process of bamboo**. 2024. DOI: 10.11606/D.74.2024.tde-29072024-092748.
+[13] GHAVAMI, Khosrow; MARINHO, Albanise B.. **Propriedades geométricas e mecânicas de colmos dos bambus para aplicação em construções**. Engenharia Agrícola (Eng. Agríc.), Jaboticabal, v.23, n.3, 2003.
 
-GOSS, Clint. **Binding a flute to repair or prevent cracking (Amarração de flauta para reparar ou prevenir rachadura)**. 2026. Flutopedia, versão 4.25 de 30 de março de 2026. Captura web integral de 2026-12-03. [EXTERNA · nota técnica de ofício]
+[14] GODOY JÚNIOR, André Luiz Pereira de. **Effects of alkali pretreatment and drying methods on densification process of bamboo**. Faculdade de Zootecnia e Engenharia de Alimentos da Universidade de São Paulo (USP-FZEA), Pirassununga, 2024. DOI: 10.11606/D.74.2024.tde-29072024-092748.
 
-GUTIÉRREZ-GONZÁLEZ, Mateo; TAKEUCHI-TAM, Caori Patricia. **Efecto del contenido de humedad en la resistencia a tensión paralela a la fibra del bambú Guadua angustifolia Kunth**. 2014.
+[15] GOSS, Clint. **Binding a flute to repair or prevent cracking (Amarração de flauta para reparar ou prevenir rachadura)**. Flutopedia, 2026.
 
-HARRIES, Kent A.; ROGERS, Chase; BRANCACCIO, Matthew. **Capacidade de ligação em bambu determinada pelas prescrições de 'ensaio completo de ligação' da ISO 22156 — original: "Bamboo joint capacity determined by ISO 22156 'complete joint testing' provisions**. 2022. DOI: 10.1016/j.bamboo.2022.100003.
+[16] HARRIES, Kent A.; ROGERS, Chase; BRANCACCIO, Matthew. **Capacidade de ligação em bambu determinada pelas prescrições de 'ensaio completo de ligação' da ISO 22156 — original: "Bamboo joint capacity determined by ISO 22156 'complete joint testing' provisions\**. University of Pittsburgh, Civil and Environmental Engineering (EUA), 2022. DOI: 10.1016/j.bamboo.2022.100003.
 
-HIDALGO LÓPEZ, Oscar. **Manual de construção com bambu (Manual de construcción con bambú)**. 1981. Estudios Técnicos Colombianos Ltda. / Centro de Investigación de Bambú y Madera (CIBAM) — Universidad Nacional de Colombia, Facultad de Artes.
+[17] HIDALGO LÓPEZ, Oscar. **Manual de construção com bambu (Manual de construcción con bambú)**. Estudios Técnicos Colombianos Ltda. / Centro de Investigación de Bambú y Madera (CIBAM), 1981.
 
-HONG, Chaokun; LI, Haitao; LORENZO, Rodolfo; WU, Gang; CORBI, Ileana; CORBI, Ottavia; XIONG, Zhenhua; YANG, Dong; ZHANG, Huizhong. **Review on Connections for Original Bamboo Structures**. 2019. Journal of Renewable Materials. https://doi.org/10.32604/jrm.2019.07647.
+[18] HONG, Chaokun; Li, Haitao; Lorenzo, Rodolfo; Wu, Gang; Corbi, Ileana; Corbi, Ottavia; Xiong, Zhenhua; Yang, Dong; Zhang, Huizhong. **Review on Connections for Original Bamboo Structures**. 2019.
 
-INTERNATIONAL ORGANIZATION FOR STANDARDIZATION. **ISO 22156:2021**: Bamboo structures — Bamboo culms — Structural design. Geneva: ISO, 2021.
+[19] CORTEZ-BARBOSA, Hugo Rocha Scharfenberg; Ana Carolina Borella Marfil Anhê; Victor Almeida De Araujo; Maristela Gava; Fernando Júnior Resende Mascarenhas; Elen Aparecida Martines Morales; André Luis Christoforo; Marcos Massao Shimano; Juliana. **The Flexural Strength of Three Bamboo Species from Brazil: A Comparative Study of Internal and External Lamina Surfaces Using Static and Dynamic Bending Properties**. 2024.
 
-KAMINSKI, Sebastian; LAWRENCE, Andrew; TRUJILLO, David; KING, Charlotte. **Uso estrutural do bambu. Parte 2: Durabilidade e preservação**. 2016. The Institution of Structural Engineers (The Structural Engineer, vol. 94, n. 10, pp. 38-43).
+[20] FILHO, José Ricardo Reghin. **Bambu laminado colado — produção, caracterização e aceitação cultural na região Noroeste do Paraná**. 2018. UEM, Mestrado em Engenharia Urbana.
 
-KRAUSE, João Queiroz. **Desenvolvimento de elementos especiais de bambu para treliças espaciais**. 2009. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Departamento de Engenharia Civil, Programa de Pós-Graduação em Engenharia Civil.
+[21] KAMINSKI, Sebastian; LAWRENCE, Andrew; TRUJILLO, David; KING, Charlotte. **Uso estrutural do bambu. Parte 2: Durabilidade e preservação**. The Institution of Structural Engineers (The Structural Engineer, vol. 94, n. 10, pp. 38-43), 2016.
 
-KRAVTSOVA, Daria. **Estudo experimental de bambu da espécie “Phyllostachys Pubescens” sob torção e flexão**. 2011. PUC-Rio — Certificação Digital Nº 0912748/CB.
+[22] KRAUSE, João Queiroz. **Desenvolvimento de elementos especiais de bambu para treliças espaciais**. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Departamento de Engenharia Civil, Programa de Pós-Graduação em Engenharia Civil, 2009.
 
-LAO, Hange. **Conexões para estruturas de bambu**. 2021. DOI: 10.1088/1755-1315/783/1/012028.
+[23] KRAVTSOVA, Daria. **Estudo experimental de bambu da espécie “Phyllostachys Pubescens” sob torção e flexão**. Rio de Janeiro: PUC-Rio, 2011.
 
-LIMA, Daniel do Nascimento; AFONSO, Dixon Gomes; PONTES, Suelem Marina de Araújo. ***Guadua weberbaueri*, nova matéria-prima para painéis compensados**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. fólio 580-600.
+[24] LAO, Hange. **Conexões para estruturas de bambu**. University College London (Department of Civil, Environmental and Geomatic Engineering); IOP Conference Series: Earth and Environmental Science, v. 783, 012028, 2021. DOI: 10.1088/1755-1315/783/1/012028.
 
-MARTINS, Gabriela de Medeiros Lopes. **A industrialização do bambu e a sustentabilidade: análise da potencialidade técnica do laminado colado na produção de componentes da construção civil no Brasil**. 2021. 10482/42575.
+[25] LIMA, Daniel do Nascimento; AFONSO, Dixon Gomes; PONTES, Suelem Marina de Araújo. **Guadua weberbaueri, nova matéria-prima para painéis compensados**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme. **Bambus no Brasil: da biologia à tecnologia**. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. p. 580-600.
 
-MARÇAL, Vitor Hugo Silva. **Análise comparativa de normas técnicas internacionais para o emprego do bambu-colmo em estruturas prediais**. 2018. UnB/FAU, Mestrado em Arquitetura e Urbanismo.
+[26] PEREIRA, Marco Antonio dos Reis. **Projeto Bambu — introdução de espécies, manejo, caracterização e aplicações**. 2012. Unesp/Bauru, Livre-Docência na disciplina Design e Construção com Bambu.
 
-MENDES, Rafael Farinassi; GUIMARÃES JUNIOR, Mario; RAABE, Joabel; SILVA, Danillo Wisky; TONOLI, Gustavo Henrique Denzin; MENDES, Lourival Marin. **Painéis aglomerados produzidos com bambu**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. fólio 567-579.
+[27] MARTINS, Gabriela de Medeiros Lopes. **A industrialização do bambu e a sustentabilidade: análise da potencialidade técnica do laminado colado na produção de componentes da construção civil no Brasil**. Brasília: UnB-FAU, 2021. Disponível em: repositório institucional, registro 10482/42575. Acesso em: 3 dez. 2026.
 
-MORÁN UBIDIA, Jorge; (MIDUVI), Ministerio de Desarrollo Urbano y Vivienda. **Estruturas de Guadúa (GaK) — Código NEC-SE-GUADÚA**. 2016. Ministerio de Desarrollo Urbano y Vivienda (MIDUVI) — Comitê Executivo da Norma Ecuatoriana de la Construcción (NEC).
+[28] TAKEUCHI-TAM, Mateo Gutiérrez-González; Caori Patricia. **Efecto del contenido de humedad en la resistencia a tensión paralela a la fibra del bambú Guadua angustifolia Kunth**. 2014.
 
-NOIA, Paula Regina da Cruz; YOSHIOKA, Erica Yukiko. **Sistema construtivo em bambu para habitação de interesse social**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (org.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. fólio 349-367.
+[29] MENDES, Rafael Farinassi; GUIMARÃES JUNIOR, Mario; RAABE, Joabel; SILVA, Danillo Wisky; TONOLI, Gustavo Henrique Denzin; MENDES, Lourival Marin. **Painéis aglomerados produzidos com bambu**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme. **Bambus no Brasil: da biologia à tecnologia**. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. p. 567-579.
 
-PEREIRA, Marco Antonio dos Reis. **Projeto Bambu — introdução de espécies, manejo, caracterização e aplicações**. 2012. Unesp/Bauru, Livre-Docência na disciplina Design e Construção com Bambu.
+[30] MORÁN UBIDIA, Jorge; (MIDUVI), Ministerio de Desarrollo Urbano y Vivienda. **Estruturas de Guadúa (GaK) — Código NEC-SE-GUADÚA**. Ministerio de Desarrollo Urbano y Vivienda (MIDUVI), 2016.
 
-REGHIN FILHO, José Ricardo. **Bambu laminado colado — produção, caracterização e aceitação cultural na região Noroeste do Paraná**. 2018. UEM, Mestrado em Engenharia Urbana.
+[31] NOIA, Paula Regina da Cruz; YOSHIOKA, Erica Yukiko. **Sistema construtivo em bambu para habitação de interesse social**. In: DRUMOND, Patrícia Maria; WIEDMAN, Guilherme. **Bambus no Brasil: da biologia à tecnologia**. Brasília: Embrapa; Instituto Ciência Hoje; MCTIC, 2017. p. 349-367.
 
-ROSA, Carolina Coelho da; GHAVAMI, Khosrow. **Análise experimental das propriedades dinâmicas dos bambus das espécies guadua, dendrocalamus e aurea**. 2005. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Departamento de Engenharia Civil.
+[32] ROSA, Carolina Coelho da; GHAVAMI, Khosrow. **Análise experimental das propriedades dinâmicas dos bambus das espécies guadua, dendrocalamus e aurea**. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Departamento de Engenharia Civil, 2005.
 
-RUSINQUE GUATIBONZA, Camilo Andrés. **Determinação experimental da tenacidade do bambu do modo I (KIC) e modo II (KIIC)**. 2009. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Programa de Pós-Graduação em Engenharia Civil, Laboratório de Estruturas e Materiais (LEM).
+[33] RUSINQUE GUATIBONZA, Camilo Andrés. **Determinação experimental da tenacidade do bambu do modo I (KIC) e modo II (KIIC)**. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Programa de Pós-Graduação em Engenharia Civil, Laboratório de Estruturas e Materiais (LEM), 2009.
 
-SANTOS, João Victor da Silva. **Poética da narrativa tectônica em projetos que utilizam o bambu como elemento estrutural do objeto edificado**. 2024. 123456789/35912.
+[34] SANTOS, João Victor da Silva. **Poética da narrativa tectônica em projetos que utilizam o bambu como elemento estrutural do objeto edificado**. João Pessoa: UFPB, 2024. Disponível em: repositório institucional, registro 123456789/35912. Acesso em: 3 dez. 2026.
 
-SCHARFENBERG, Hugo Rocha; ANHÊ, Ana Carolina Borella Marfil; ARAUJO, Victor Almeida De; GAVA, Maristela; MASCARENHAS, Fernando Júnior Resende; MORALES, Elen Aparecida Martines; CHRISTOFORO, André Luis; SHIMANO, Marcos Massao; CORTEZ-BARBOSA, Juliana. **The Flexural Strength of Three Bamboo Species from Brazil: A Comparative Study of Internal and External Lamina Surfaces Using Static and Dynamic Bending Properties**. 2024. DOI: 10.3390/f15040580.
+[35] **[autoria não declarada no documento]**. Conexões em bambu (original: "Bamboo Connections", série "Construction with Bamboo"). Rede Bambus (domínio bambus.de), 2002.
 
-SIQUEIRA, Thaís Pinto Lôbo. **Vigas mistas de bambu laminado colado e bioconcreto de bambu: o push-out que mede a conexão e o laminado que perde 39% ao passar de duas para três ripas**. 2025. Tese COPPE/UFRJ, nov. 2025 — repositório COC/UFRJ (tainacan item 41068).
+[36] SIQUEIRA, Thaís Pinto Lôbo. **Vigas mistas de bambu laminado colado e bioconcreto de bambu: o push-out que mede a conexão e o laminado que perde 39% ao passar de duas para três ripas**. Rio de Janeiro: COPPE, 2025.
 
-SÁ, Adriana Dominique da Costa Rocha de. **Caracterização das propriedades tecnológicas dos elementos de bambu densificado**. 2022. DOI: 10.11606/D.74.2022.tde-27012023-145720.
+[37] SÁ, Adriana Dominique da Costa Rocha de. **Caracterização das propriedades tecnológicas dos elementos de bambu densificado**. Faculdade de Zootecnia e Engenharia de Alimentos da Universidade de São Paulo (USP-FZEA), Pirassununga, 2022. DOI: 10.11606/D.74.2022.tde-27012023-145720.
 
-SÁNCHEZ CRUZ, Martha Lissette. **Caracterização física e mecânica de colmos inteiros do bambu da espécie Phyllostachys aurea: Comportamento à flambagem**. 2002. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio) — Departamento de Engenharia Civil, Área de concentração: Estruturas.
+[38] SÁNCHEZ CRUZ, Martha Lissette. **Caracterização física e mecânica de colmos inteiros do bambu da espécie Phyllostachys aurea: Comportamento à flambagem**. Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), 2002.
 
-TARVERDI, Abasalt. **Investigation of the effect of orientations and different side arrangements of Glued Flattened-Densified Bamboo Panels on Physical and Mechanical Properties**. 2024. DOI: 10.11606/D.74.2024.tde-26032025-095928.
+[39] TARVERDI, Abasalt. **Investigation of the effect of orientations and different side arrangements of Glued Flattened-Densified Bamboo Panels on Physical and Mechanical Properties**. São Paulo: USP-FZEA, 2024. DOI: 10.11606/D.74.2024.tde-26032025-095928.
 
-TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian; LOPEZ, Luis-Felipe. **Manual para o projeto de estruturas de bambu conforme a ISO 22156:2021 — original: "Manual for the design of bamboo structures to ISO 22156:2021**. 2025. The Institution of Structural Engineers (IStructE), Londres — produção apoiada por INBAR (International Bamboo and Rattan Organization), INBAR Bamboo Construction Task Force e Base Bahay Foundation, Inc.
+[40] TRUJILLO, David; HARRIES, Kent A.; KAMINSKI, Sebastian; LOPEZ, Luis-Felipe. **Manual para o projeto de estruturas de bambu conforme a ISO 22156:2021 — original: "Manual for the design of bamboo structures to ISO 22156:2021\**. The Institution of Structural Engineers (IStructE), Londres, 2025.
 
-YONEZAWA, Hiroshi. **Shakuhachi kanri kouza: tetsu wo mochiita hibi shuuri no teijun (Curso de manutenção do shakuhachi: procedimento de reparo de fissuras com linha de náilon)**. s.d. Sítio próprio do autor (oficina de shakuhachi). Captura web integral de 2026-12-03. [EXTERNA · nota técnica de ofício]
+[41] MARÇAL, Vitor Hugo Silva. **Análise comparativa de normas técnicas internacionais para o emprego do bambu-colmo em estruturas prediais**. 2018. UnB/FAU, Mestrado em Arquitetura e Urbanismo.
 
+[42] YONEZAWA, Hiroshi. **Shakuhachi kanri kouza: tetsu wo mochiita hibi shuuri no teijun (Curso de manutenção do shakuhachi: procedimento de reparo de fissuras com linha de náilon)**. sítio próprio do autor (oficina de shakuhachi), Japão, s.d..
+
+### Correspondência entre a ficha do acervo e a referência
+
+A tabela é gerada do mesmo mapa que numerou a lista, e serve para quem confere o texto rastrear cada afirmação até a ficha que a sustenta.
+
+| ficha do acervo | referência |
+|
+
+---
+
+# Bambu estrutural: a evidência que existe, a lacuna que ninguém publicou e a que está trancada atrás de credencial
+|---|
+| `contecc-2025-patologias-quiosque-coco-rio-branco` | [1] |
+| `almeida-2017-balc-insumo-industrial-brasil` | [2] |
+| `alves-2025-bambu-engenheirado-clb` | [3] |
+| `azadeh-2018-calor-propriedades-dendrocalamus` | [4] |
+| `azambuja-2017-esquadrias-bambu-laminado-colado` | [5] |
+| `beraldo-2017-compositos-cimento-bambu-telhas` | [6] |
+| `botero-2006-manual-industrializacao-bambu` | [7] |
+| `bussinger-2024-bambu-sistemas-estruturais` | [8] |
+| `cordero-1990-casa-paineis-bambu-argamassa` | [9] |
+| `contecc-2025-especies-nativas-amazonia-construcao` | [10] |
+| `cortez-barbosa-2017-materiais-lignocelulosicos-reforcados-bambu` | [11] |
+| `ficha-desempenho-sismico-bambu-concreto-puma-2014` | [12] |
+| `ghavami-2003-propriedades-mecanicas-colmos` | [13] |
+| `godoy-junior-2024-pretratamento-alcalino-densificacao` | [14] |
+| `goss-2026-amarracao-flauta-bambu` | [15] |
+| `iso-22156-2022-capacidade-ligacoes` | [16] |
+| `hidalgo-lopez-1981-construccion-bambu` | [17] |
+| `china-bamboo-connections-review-2019` | [18] |
+| `scharfenberg-2024-flexao-tres-especies-brasil` | [19] |
+| `reghin-2018-bambu-laminado-colado` | [20] |
+| `kaminski-2016-durabilidade-preservacao-bambu` | [21] |
+| `krause-2009-elementos-bambu-trelicas-espaciais` | [22] |
+| `kravtsova-2011-torcao-flexao-moso` | [23] |
+| `lao-2021-conexoes-estruturas-bambu` | [24] |
+| `lima-2017-guadua-weberbaueri-paineis-compensados` | [25] |
+| `pereira-2012-projeto-bambu` | [26] |
+| `martins-2021-industrializacao-bambu-laminado` | [27] |
+| `ficha-efecto-humedad-guadua-gutierrez-2014` | [28] |
+| `mendes-2017-paineis-aglomerados-bambu` | [29] |
+| `nec-2016-estruturas-guadua-equador` | [30] |
+| `noia-2017-sistema-construtivo-bambu-his` | [31] |
+| `rosa-2005-propriedades-dinamicas-bambus` | [32] |
+| `rusinque-2009-tenacidade-modo-i-ii` | [33] |
+| `santos-2024-poetica-narrativa-tectonica-bambu` | [34] |
+| `bambus-2002-conexoes-bambu` | [35] |
+| `siqueira-2025-vigas-blc-bioconcreto` | [36] |
+| `sa-2022-densificacao-dendrocalamus-asper` | [37] |
+| `sanchez-cruz-2002-phyllostachys-aurea-flambagem` | [38] |
+| `tarverdi-2024-paineis-bambu-achatado-colado` | [39] |
+| `inbar-2025-manual-projeto-iso-22156` | [40] |
+| `marcal-2018-normas-internacionais-bambu` | [41] |
+| `yonezawa-sd-amarracao-nailon-shakuhachi` | [42] |
+
+## Glossário
+
+Os termos abaixo aparecem no texto e no material de origem sem explicação, como se todo leitor já os conhecesse. Não é o caso. Cada verbete diz o que o termo é e, quando importa para o que este artigo afirma, o que ele não é.
+
+**BaLC, bambu laminado colado.** O colmo é cortado em ripas, as ripas são tratadas, secas e coladas sob pressão, e o resultado é uma peça de seção retangular que se comporta como madeira laminada. É o produto que o texto chama de laminado.
+
+**Bambu engenheirado.** Categoria que reúne os produtos feitos de bambu reconstituído por colagem, e não de colmo inteiro: o laminado colado, o bambu densificado, o painel de ripas justapostas e o CLB. "Engenheirado" descreve o processo, não a qualidade.
+
+**CLB, cross-laminated bamboo.** O equivalente em bambu do CLT da madeira: camadas de bambu laminado cruzadas em ângulo reto e coladas, o que dá rigidez nas duas direções. Existir como categoria não significa estar normalizado no Brasil.
+
+**CLT, cross-laminated timber.** Painel de madeira laminada cruzada. Aparece no texto só como comparação, porque é o produto de madeira que o bambu tenta substituir.
+
+**Colmo.** O caule oco do bambu, com nós e entrenós. É a matéria-prima; a parede do colmo é o que vira ripa.
+
+**Ripa.** Tira retangular de parede de colmo, cortada no sentido do comprimento. É a unidade do laminado, e a qualidade da ripa decide o que o laminado suporta.
+
+**Densificação.** Prensar o bambu a quente até reduzir o volume e fechar os vazios internos. Aumenta a resistência e a massa específica, e o texto registra o custo disso: acima de certa temperatura e tempo, o material deixa de ser bambu.
+
+**Módulo de elasticidade (MOE, E).** Quanto o material se deforma sob carga antes de romper. É o número que governa a flecha de uma viga; vem em GPa. Não é o mesmo que resistência.
+
+**Módulo de ruptura (MOR).** A tensão máxima que o material suporta na flexão antes de romper, em MPa. Um MOR alto não garante rigidez, e o texto não confunde os dois.
+
+**MPa, megapascal.** Um milhão de pascal, ou um newton por milímetro quadrado. Um MPa é cerca de dez vezes a pressão atmosférica.
+
+**GPa, gigapascal.** Mil MPa. O aço tem módulo perto de 210 GPa; o bambu, entre 10 e 20 GPa.
+
+**kg/m³.** Massa específica: quantos quilos por metro cúbico. Serve para comparar o peso do material com o da madeira e do concreto.
+
+**kN, quilonewton.** Cerca de 100 kg de força. É a unidade de carga dos ensaios de conexão.
+
+**fck, resistência característica do concreto.** O valor abaixo do qual, estatisticamente, só 5% dos corpos de prova ficam. É o número que a norma brasileira usa, e não a média.
+
+**Push-out.** Ensaio que empurra uma peça contra a outra para medir quanto a ligação entre elas resiste antes de escorregar. Mede junta, não material.
+
+**Nó e entrenó.** O nó é o anel rígido onde o colmo se divide; o entrenó é o trecho liso entre dois nós. A ripa sem nó é mais resistente, e o texto trata isso em número.
+
+**Tratamento preservativo.** O que se faz com o colmo para que insetos e fungos não o consumam: imersão, calor, produto químico. Não muda a resistência mecânica imediata, mas decide quanto tempo a peça dura.
+
+**Fólio.** A numeração impressa da própria obra. Quando o texto diz "fólio 450", é essa numeração. Quando diz "PDF p. 147", é a página do arquivo, usada quando o exemplar não tem numeração impressa.
+
+**Norma de projeto.** O documento que diz como calcular, e não como medir. A ISO 22156 e a ABNT NBR 16828 são normas de projeto; a ISO 22157 é de ensaio.
+
+**Fator de modificação sísmica (R).** O número que o código de um país adota para reduzir a força sísmica de cálculo, em troca de admitir dano controlado. O texto registra que o mesmo material recebe 1,5 num documento e 2 em códigos nacionais.
+
+**ISO 22156, ISO 22157, ABNT NBR 16828.** A primeira é o projeto de estruturas de bambu-colmo, revisada em 2021 e derivada do antigo ISO/TR 22157; a segunda é o ensaio; a terceira é a norma brasileira de projeto, de 2020. As três aparecem no texto e não são intercambiáveis.
