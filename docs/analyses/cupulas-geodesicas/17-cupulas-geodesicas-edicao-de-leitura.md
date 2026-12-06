@@ -81,9 +81,17 @@ O livro oferece outra coisa, e ela vale. Define **sinergia** como o comportament
 
 # II. O canteiro: o que a construção ensinou antes de qualquer número
 
+## 2012, na Aldeia Maracanã: o domo que virou nome
+
+Em julho de 2012 o Rio de Janeiro recebia a Rio+20, e a poucos quilômetros do encontro acontecia outra coisa. A **Aldeia Maracanã**, ocupação indígena num casarão do bairro, resistia à demolição do prédio para dar lugar ao estacionamento do estádio. Foi ali que eu propus um **domo geodésico de bambu** como símbolo da resistência — uma bola de futebol erguida com o material que a aldeia tinha à mão.
+
+O domo não era demonstração de engenharia. Era objeto político, e funcionou como tal. Diante do conselho indígena, presidido pelo **cacique Afonso Apurinã**, um ancião me deu o veredito depois de olhar em silêncio. **"Você agora Takwara Rapuy. Casa de Bambu."** Em tupi guarani, o nome que recebi ali quer dizer exatamente isso — casa de bambu. A casa do branco foi aceita como casa de índio, e é com esse nome que assino desde então (RESCK, 2025).
+
+Pouco depois veio a política. O conselho aceitou uma indenização, a ocupação perdeu a disputa, e a estrutura que eu montava em **Jacarepaguá** começou a rachar, vara por vara. É daí que este capítulo começa, e não de um número. A fissura apareceu antes de qualquer outra coisa, e foi ela que me obrigou a olhar para a ligação.
+
 ## A primeira cúpula rachou, e foi remendada
 
-A primeira estrutura geodésica que montei tinha a geometria certa e o problema errado. A malha fechava, as barras chegavam ao nó, e ainda assim a estrutura rachou — nos colmos, no sentido da fibra, onde a pele não acompanhou a retração da madeira.
+A primeira estrutura geodésica que montei, em Jacarepaguá, tinha a geometria certa e o problema errado. A malha fechava, as barras chegavam ao nó, e ainda assim a estrutura rachou — nos colmos, no sentido da fibra, onde a pele não acompanhou a retração da madeira.
 
 Não foi colapso. Foi fissura. Remendei as peças, refiz a impermeabilização e continuei usando aquela estrutura mais algumas vezes, com os remendos no lugar. Vale marcar isso, porque a memória de quem constrói tende a guardar só o desfecho grande, e o começo foi menor e mais informativo.
 
@@ -681,6 +689,8 @@ FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed
 FEDERAL EMERGENCY MANAGEMENT AGENCY (FEMA). **Safe rooms for tornadoes and hurricanes**: guidance for community and residential safe rooms. Washington: FEMA, 2021. Publicação P-361.
 
 RESCK, Fabio Fernandes; LUCIANO, Donizeti Cúrcio; LUCIANO, Tiago Cúrcio. **Imperveg: o poliuretano vegetal de mamona e o bambu — impermeabilização, imunização e união de colmos inteiros**. Painel técnico, 2018. Confeccionado para o Congresso Mundial de Bambu de 2018, **não apresentado**. [documento próprio · registro do sistema]
+
+RESCK, Fabio Fernandes. **Takwara: uma abordagem autoral e irreverente para a sustentabilidade com bambu**. Documento de boas-vindas do repositório Takwara-Tech. Versão depositada no Zenodo, 2025. DOI: 10.5281/zenodo.17229601. [documento próprio · relato do batismo de 2012]
 
 FULLER, Richard Buckminster. **Building construction**. Patente US 2.682.235, depositada em 12 dez. 1951, concedida em 29 jun. 1954. 6 folhas de desenho, 13 reivindicações.
 

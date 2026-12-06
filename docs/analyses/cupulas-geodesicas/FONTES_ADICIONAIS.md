@@ -110,3 +110,17 @@ A de Teles sustenta a filiação declarada do LILD a Fuller e a escolha da amarr
 Na v10 este arquivo declarava Teles, Torres e Marinho como não recuperáveis, com a justificativa de que transcrever de memória seria inventar. A recusa estava certa; a conclusão, não. A busca que faltava era local, e duas das três estavam a um `find` de distância. A terceira exigiu busca externa e foi baixada da fonte oficial.
 
 O erro que eu cometi vale registro: declarei "não recuperável" sobre um acervo que eu não tinha varrido inteiro. **Ausência de busca não é ausência de fonte.**
+
+## O batismo de 2012 — a fonte estava na máquina
+
+**O que se buscava.** O relato do batismo de Fabio Resck como *Takwara Rapuy* na Aldeia Maracanã, em 2012, e o significado do nome. O autor afirmou que o relato existia; eu havia declarado que não, depois de procurar em um repositório só.
+
+**Onde está.** `/Users/fabiotakwara/Takwara/repos/Takwara-Tech/docs/bem-vindo.md` — 33.138 bytes, sha256 `d77adde6284df1f3`. Documento de boas-vindas do repositório Takwara-Tech, depositado no Zenodo com DOI `10.5281/zenodo.17229601` (registro verificado na API do Zenodo: versão da plataforma, 2025, licença CC BY 4.0). A mesma passagem está publicada em `site/bem-vindo/index.html` e em `site/bem-vindo-EN/index.html`.
+
+**O que a fonte diz, literalmente.** Título da seção: *"De Fabio Resck a Takwara Rapuy: Um Batismo Épico na Encruzilhada da Luta"*, datada *"Rio de Janeiro - Jul/ 2012"*. O texto: a Aldeia Maracanã lutava para manter o casarão histórico contra a demolição; ali o autor propôs um domo geodésico de bambu como símbolo do movimento, *"uma bola de futebol para fortalecer o movimento"*; diante do conselho indígena liderado pelo cacique **Afonso Apurinã**, *"um ancião proferiu o veredito"*, **"Você agora Takwara Rapuy. Casa de Bambu."**; e *"a estrutura que eu montava em Jacarepaguá começou a rachar, vara por vara"*.
+
+**O que a fonte não diz.** Ela não nomeia a língua do nome. "Tupi guarani" é afirmação do autor, feita em 06/12/2026, e o texto a apresenta como dele, não como citação do documento. A fonte também não data a rachadura nem a liga à indenização por outra via que não a narrativa do próprio autor.
+
+**O erro, e o que ele custou.** Declarei ao autor que a citação não existia no acervo. Existia no disco, em outro repositório, e a busca do Spotlight a devolveu na primeira consulta. O que faltou não foi fonte, foi raio de busca — e o registro de segunda mão que eu encontrei antes (`_quarentena/.../TT_ANA_001--analise-critica.md`, um áudio que descreve o documento sem reproduzi-lo) deveria ter sido lido como pista, não como fim de linha.
+
+**Como entra no texto.** Seção nova no início do capítulo II, *"2012, na Aldeia Maracanã: o domo que virou nome"*, com a citação `(RESCK, 2025)` e entrada própria na bibliografia ABNT. É documento do próprio autor: sustenta o episódio e a frase do batismo, e não sustenta desempenho estrutural, que é o que o resto do capítulo trata.

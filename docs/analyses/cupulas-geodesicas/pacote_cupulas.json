@@ -444,6 +444,11 @@
     "id": "F21",
     "status": "corrigido nesta rodada",
     "descricao": "A edicao de leitura citava por chave interna de ficha. Agora cita por autor, ano e pagina, e o mapa vive em citacoes.json. O gate foi estendido para medir as duas formas, com autoteste que verifica que sem o mapa o veredito e SEM_MEDICAO."
+   },
+   {
+    "id": "F22",
+    "status": "corrigido nesta rodada",
+    "descricao": "O texto nao tinha o episodio de 2012 na Aldeia Maracanã, e a busca inicial declarou que a fonte nao existia. A fonte primaria existe no disco (bem-vindo.md do repositorio Takwara-Tech, sha256 d77adde6284df1f3, depositado no Zenodo com DOI 10.5281/zenodo.17229601) e foi incorporada em secao propria do capitulo II, com citacao e entrada ABNT. A lingua do nome e afirmacao do autor, nao do documento."
    }
   ]
  }
