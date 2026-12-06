@@ -75,11 +75,11 @@
    "bytes": 764
   },
   "MTCC-MEMORIA-AUTORAL.json": {
-   "sha256": "d991e1fb471d40b2658f354aff20836f3b8ea1a3b28b4c2bfdf518905694d235",
-   "bytes": 3061
+   "sha256": "298a5b868cf0bf88fcd0d7ef1e17398d87ba88ada2c52cd4c167899522af5112",
+   "bytes": 3608
   }
  },
  "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03)",
  "nota_emenda_local": "2026-12-04: REGENCIA.json emendado neste repositorio em dois pontos — scripts/pacote_auditoria (ferramenta de selagem) e configs (configuracao de pacote). Esta copia derivada avanca antes do r4-claims; replicar la na proxima sincronizacao.",
- "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos de frente no diretorio, 17 no manifesto desde 05/12; o teste do espelho reprovava e mantinha a main com Governance Check vermelho em toda PR. So a cobertura foi corrigida aqui. O defeito de front matter do inventario da frente autoral (00-inventario-cefetmg-20261205.md sem front matter) NAO foi tocado: e da frente, e cabe ao executor."
+ "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente)."
 }
