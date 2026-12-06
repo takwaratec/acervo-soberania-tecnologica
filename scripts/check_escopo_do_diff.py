@@ -71,6 +71,31 @@ def _prefixo(escopo):
     return escopo.rstrip("/").removesuffix("/**").rstrip("/")
 
 
+# A9.4 — os três campos do registro que decidem o que a frente pode escrever. Mudá-los no mesmo commit
+# que usa o escopo é a autoalteração: a frente reescreve a própria cerca e passa do lado de dentro dela.
+CAMPOS_QUE_DECIDEM_ESCOPO = ("write_scope", "front", "repo")
+
+
+def registro_na_base(base_sha, caminho):
+    """O registro como ele era no commit-base. None quando não existia (criação, não alteração).
+
+    Criação é o bootstrap legítimo: a frente ainda sem arquivo precisa de um commit que o crie, e nesse
+    commit não há campo anterior a preservar. Alteração é o que se mede.
+    """
+    try:
+        texto = git("show", f"{base_sha}:{caminho}")
+    except MedicaoFalhou as e:
+        # Falhar aqui NÃO é "não existia": silêncio viraria PASS. Base sem o arquivo é a única
+        # leitura que autoriza a criação; qualquer outra falha é NÃO MEDIDO.
+        if "exists on disk, but not in" in str(e) or "does not exist" in str(e) or "unknown revision" in str(e):
+            return None
+        raise
+    try:
+        return json.loads(texto)
+    except Exception as e:
+        raise MedicaoFalhou(f"registro '{caminho}' na base não é JSON legível: {e}")
+
+
 def escopo_do_registro(registro_dir, frente):
     """Lê `write_scope` da frente no registro vivo (A9.1/A9.2).
 
@@ -259,6 +284,29 @@ def main(argv=None):
     except MedicaoFalhou as e:
         print(f"NAO_MEDIDO o instrumento não conseguiu ler o diff: {e}")
         return 2
+    # A9.4 — o commit pode tocar o próprio registro; não pode reescrever os campos que decidem o
+    # que ele mesmo pode escrever. Mede o registro da frente DECLARADA, que é o ataque real (P5):
+    # a frente ampliando o próprio write_scope e levando outro caminho no mesmo diff.
+    if a.frente and registro_proprio:
+        rel = registro_proprio.replace(os.sep, "/")
+        if any(rel in it["paths"] for it in itens):
+            try:
+                na_base = registro_na_base(base_sha, rel)
+                if na_base is not None:
+                    if a.staged:
+                        with open(rel, encoding="utf-8") as fh:
+                            atual = json.load(fh)
+                    else:
+                        atual = json.loads(git("show", f"{a.ref}:{rel}"))
+                    for campo in CAMPOS_QUE_DECIDEM_ESCOPO:
+                        if na_base.get(campo) != atual.get(campo):
+                            alteracao_do_registro.append(
+                                {"campo": campo, "na_base": na_base.get(campo),
+                                 "no_commit": atual.get(campo)})
+            except (MedicaoFalhou, OSError, ValueError) as e:
+                print(f"NAO_MEDIDO não foi possível comparar o registro com a base: {e}")
+                return 2
+
     fora, deles, total, apagados = [], [], 0, []
     for it in itens:
         for p in it["paths"]:
@@ -284,12 +332,14 @@ def main(argv=None):
     resultado = {
         "base": a.base, "base_sha": base_sha[:12], "ref": a.ref, "permitido": a.permitir,
         "frente": a.frente, "colisoes_de_escopo": colisoes,
+        "alteracao_do_registro": alteracao_do_registro,
         "total_no_diff": total, "fora_do_escopo": len(fora),
         "dentro_do_escopo": total - len(fora),
         "delecoes": deles,
         "delecoes_sem_ato": apagados,
         "fora": fora,
-        "veredito": "PASS" if not fora and not colisoes and not apagados else "FAIL",
+        "veredito": ("PASS" if not fora and not colisoes and not apagados
+                     and not alteracao_do_registro else "FAIL"),
     }
     if a.json:
         print(json.dumps(resultado, ensure_ascii=False, indent=2))
@@ -306,6 +356,12 @@ def main(argv=None):
                 print(f"  DELECAO {d['path']} — SEM ATO: recusa (A9.3)")
         for f in fora:
             print(f"  FORA {f['status']} {f['path']}")
+        for alt in alteracao_do_registro:
+            print(f"  A9.4 '{alt['campo']}' do próprio registro mudou neste commit: "
+                  f"{str(alt['na_base'])[:60]} -> {str(alt['no_commit'])[:60]}")
+        if alteracao_do_registro:
+            print("FAIL A9.4 — campo que decide escopo não muda no commit que usa o escopo. A frente "
+                  "pede emenda à REGENCIA; não reescreve a própria cerca.")
         print(f"VEREDITO={resultado['veredito']}")
     return 0 if resultado["veredito"] == "PASS" else 1
 
