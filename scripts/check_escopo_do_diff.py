@@ -303,11 +303,12 @@ def main(argv=None):
             try:
                 na_base = registro_na_base(base_sha, rel)
                 if na_base is not None:
-                    if a.staged:
-                        with open(rel, encoding="utf-8") as fh:
-                            atual = json.load(fh)
-                    else:
-                        atual = json.loads(git("show", f"{a.ref}:{rel}"))
+                    # O QUE SERÁ COMMITADO, não o que está no disco. Em --staged o índice e a árvore de
+                    # trabalho podem divergir, e ler o disco deixa passar exatamente a fuga: `git add` do
+                    # registro ampliado, disco revertido ao original, commit leva a ampliação e o gate
+                    # não vê (medido em 06/12 — o parecer do Teco achou, o teste confirmou).
+                    origem = f":{rel}" if a.staged else f"{a.ref}:{rel}"
+                    atual = json.loads(git("show", origem))
                     for campo in CAMPOS_QUE_DECIDEM_ESCOPO:
                         if na_base.get(campo) != atual.get(campo):
                             alteracao_do_registro.append(
