@@ -255,6 +255,22 @@
    "motivo": "par de selo do alvo 79270cd8, substituido pelo par regerado no alvo 2b53814f (painel nao apresentado; fonte IMPERVEG)",
    "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
    "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f.json",
+   "sha256": "601c46be89867d93fec43646081feb7eaf8a535b12591a402619d89128b53a7e",
+   "data": "2026-12-06",
+   "motivo": "par manifesto da rodada R1 sobre 2b53814f, substituido pelo par f8e6295d (rodada R2, objeto = edicao de leitura). O objeto antigo estava ancorado em 16-estado-da-arte-em-prosa.md; o objeto novo e 17-cupulas-geodesicas-edicao-de-leitura.md. Dois selos vivos apontando objetos diferentes fariam o auditor abrir a rodada errada. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de 2026-12-06: fazer o merge e o pacote para auditoria externa"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2b53814f",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2b53814f.json",
+   "sha256": "fb7640a576bae6406da15e688fda85060cca764e8cae83f14a7b454e5808f738",
+   "data": "2026-12-06",
+   "motivo": "par resposta da rodada R1 sobre 2b53814f, substituido pelo par f8e6295d (rodada R2, objeto = edicao de leitura). O objeto antigo estava ancorado em 16-estado-da-arte-em-prosa.md; o objeto novo e 17-cupulas-geodesicas-edicao-de-leitura.md. Dois selos vivos apontando objetos diferentes fariam o auditor abrir a rodada errada. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de 2026-12-06: fazer o merge e o pacote para auditoria externa"
   }
  ]
 }

@@ -1,82 +1,99 @@
 {
   "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
   "versao": "2.0.0",
-  "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
+  "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R2",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-05T12:11:36+00:00",
+  "gerado_utc": "2026-12-06T12:34:36+00:00",
   "tipo": "CONTEUDO",
   "frente": "cupulas",
-  "autoridade": "FABIO (soberano) — pedido verbal em 2026-12-04: preparar pacote para auditoria externa do GPT-Sol",
-  "alvo_branch": "hermes/cupulas-auditoria-sol-20261204",
-  "alvo_commit": "2b53814fa57848dba85e31655add3234fe237a85",
+  "autoridade": "FABIO — pedido verbal em 2026-12-06: fazer o merge e o pacote para auditoria externa do GPT-Sol",
+  "alvo_branch": "main",
+  "alvo_commit": "f8e6295d46a5febf7d6b3448e243f883e2cbd1ac",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
-  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit, se houver: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes e do indice SELOS.md.",
-  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE do estado da arte em prosa e das treze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. Nenhum numero foi conferido contra o artigo original por quem escreveu o texto alem do que as fichas transcrevem — e exatamente isso que se pede a voce.",
-  "pedido_do_soberano": "O Soberano revisou o estado da arte v7 e pediu pacote para auditoria externa do GPT-Sol, que so tem acesso ao GitHub.",
+  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
+  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE da edicao de leitura e das quinze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. O que se pede: verificar se cada afirmacao do texto e sustentada pela fonte custodiada, se o numero tem o sujeito da fonte, e se o que nao foi medido esta declarado como tal.",
+  "pedido_do_soberano": "O autor revisou a edicao de leitura capitulo a capitulo, corrigiu seis pontos que o texto afirmava errado e pediu pacote para auditoria externa do GPT-Sol, que so tem acesso ao GitHub. Esta rodada substitui a R1.",
   "objeto": {
-    "estado_da_arte_md": "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md",
-    "estado_da_arte_html": "docs/analyses/cupulas-geodesicas/estado-da-arte.html",
-    "fichas": "docs/analyses/cupulas-geodesicas/fichas/",
-    "unidades": "docs/analyses/cupulas-geodesicas/unidades/ — 83 unidades ancoradas com pagina",
-    "relatorio_de_corpus": "docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md e 09-retrato-do-corpus.md",
+    "estado_da_arte_md": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+    "estado_da_arte_html": "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
+    "base_historica": "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md (versao 11, objeto da rodada R1; preservado como referencia historica, nao e o objeto desta rodada)",
+    "fichas": "docs/analyses/cupulas-geodesicas/fichas/ — quinze fichas",
+    "unidades": "docs/analyses/cupulas-geodesicas/unidades/ — 104 unidades ancoradas com pagina (97 PASS, 7 REVISAR) em quinze arquivos",
+    "instrumento": "docs/analyses/cupulas-geodesicas/INSTRUMENTO_DE_AUDITORIA.md",
+    "trajetoria": "docs/analyses/cupulas-geodesicas/TRAJETORIA_AUTORAL_REGISTROS.md",
+    "recorte": "docs/analyses/cupulas-geodesicas/recorte-do-eixo.json — recorte do eixo, registro por registro, com caminho, sha256 e obra de origem de cada ficha",
+    "entrada_de_leitura": "docs/analyses/cupulas-geodesicas/COMO_LER_ESTA_GAVETA.md",
     "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
   },
   "estado_declarado": {
-    "fichas": "12 em homologado-documentalmente e 1 (Minke) em em-revisao-documental: homologacao interna e ato declarado do soberano, nao leitura medida por par",
-    "estado_da_arte": "v7 em prosa, tres partes (prosa, glossario A-H, bibliografia ABNT com 24 entradas), 10.640 palavras na pagina",
+    "fichas": "quinze fichas, todas em estado_documental em-revisao-documental; a homologacao e ato do autor-soberano e nao foi dada",
+    "estado_da_arte": "edicao de leitura, versao 1 do front matter, sete capitulos mais nota metodologica, glossario e bibliografia ABNT. A contagem de palavras e de ancoras e medida pelo gerador do HTML e nao e redigitada aqui.",
     "homologacao_automatica": false,
-    "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e homologacao regulatoria e nao substitui esta auditoria. Se voce apontar furo material, o estado reverte para ficha-em-revisao.",
-    "a_agenda_de_pesquisa_e_declarada_como_agenda": "A secao sobre conexao semiflexivel apresenta PROGRAMA DE PESQUISA do proprio autor, sem ensaio de laboratorio. O texto declara isso na primeira linha da secao e na nota de leitura. Nao e resultado, e nao deve ser julgado como resultado."
+    "o_que_a_homologacao_NAO_e": "Nenhuma ficha esta homologada. Esta rodada nao homologa. Se voce apontar furo material, o material volta para revisao e a correcao e feita antes de qualquer publicacao definitiva.",
+    "a_agenda_de_pesquisa_e_declarada_como_agenda": "O capitulo VI apresenta PROGRAMA DE PESQUISA do proprio autor, sem ensaio de laboratorio. O texto declara que o experimento do amortecimento foi interrompido e que a medicao que sustentaria o dispositivo ainda nao existe. Nao julgue como resultado; julgue se esta honestamente declarado como agenda.",
+    "a_peca_e_textual": "Esta edicao nao traz imagem. Onde a compreensao normalmente dependeria de uma figura, o texto descreve a cena. Julgar se a descricao de fato permite reconstruir a imagem mental e objeto legitimo desta auditoria."
   },
-  "pergunta": "As afirmacoes do estado da arte e das treze fichas sao fielmente sustentadas pelas fontes custodiadas neste pacote, e o que nao esta medido esta declarado como tal?",
+  "pergunta": "As afirmacoes da edicao de leitura e das quinze fichas sao fielmente sustentadas pelas fontes custodiadas neste pacote, o numero tem o sujeito da fonte, e o que nao esta medido esta declarado como tal?",
   "parte_1_perguntas": [
     {
       "id": "Q1",
-      "pergunta": "Cada uma das 24 referencias da bibliografia ABNT existe, e identificavel pelo que o texto declara (autor, ano, titulo, veiculo) e corresponde a uma fonte real?",
-      "arquivo": "16-estado-da-arte-em-prosa.md, secao Referencias, mais as fichas em fichas/",
+      "pergunta": "Cada referencia da bibliografia ABNT existe e e identificavel pelo que o texto declara (autor, ano, titulo, veiculo), e corresponde a uma fonte real?",
+      "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md, secao Referencias, mais as fichas em fichas/",
       "criterio": "Para cada referencia: o documento existe; autor/ano/titulo/veiculo declarados correspondem ao documento; DOI ou identificador, quando ausente, esta declarado como lacuna em vez de inventado. Referencia que nao corresponde a documento real e furo material."
     },
     {
       "id": "Q2",
       "pergunta": "Cada marca de ancora no corpo aponta para a ficha certa, e a pagina declarada contem o trecho?",
-      "arquivo": "16-estado-da-arte-em-prosa.md + fichas/ + unidades/*.unidades.json",
-      "criterio": "Abra a ficha citada, localize a pagina declarada e verifique se o numero e o sujeito sao os da fonte. Esta frente ja teve caso de ancora apontando para ficha de OUTRA gaveta (krause-2009, de bambu, citada em texto de cupulas) — ainda que corrigido, o padrao de erro existe e deve ser procurado."
+      "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md + fichas/ + unidades/*.unidades.json",
+      "criterio": "Abra a ficha citada, localize a pagina declarada e verifique se o numero e o sujeito sao os da fonte. Esta frente ja teve caso de ancora apontando para ficha de OUTRA gaveta."
     },
     {
       "id": "Q3",
-      "pergunta": "Cada numero do texto confere com o documento que o texto lhe atribui — e o SUJEITO do numero e o sujeito da fonte?",
-      "arquivo": "16-estado-da-arte-em-prosa.md + fichas/",
-      "criterio": "Numero presente na pagina nao basta. Confira o sujeito: especie, pais, escala, condicao de ensaio. Exemplo de erro desta frente: generalizar resultado de um domo para todos os domos. A secao H (unidades e conversao) declara 24 conversoes ao SI — confira a aritmetica."
+      "pergunta": "Cada numero do texto confere com o documento que o texto lhe atribui, e o SUJEITO do numero e o sujeito da fonte?",
+      "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md + fichas/",
+      "criterio": "Numero presente na pagina nao basta. Confira sujeito, especie, pais, escala e condicao de ensaio. Generalizar resultado de um caso para todos os casos e o padrao de erro desta frente."
     },
     {
       "id": "Q4",
-      "pergunta": "As treze fichas descrevem o que a fonte descreve, sem generalizar alem do medido (pais, especie, escala, condicao)?",
+      "pergunta": "As quinze fichas descrevem o que a fonte descreve, sem generalizar alem do medido?",
       "arquivo": "fichas/ + as fontes custodiadas",
-      "criterio": "Um terceiro refaz a conta com a ficha e o PDF e chega ao mesmo numero na mesma condicao. Generalizacao — resumir tabela por frase, atribuir a um pais o que vale para o mundo — e o padrao de erro desta frente."
+      "criterio": "Um terceiro refaz a conta com a ficha e o PDF e chega ao mesmo numero na mesma condicao."
     },
     {
       "id": "Q5",
-      "pergunta": "O que o texto declara NAO MEDIDO e de fato nao medido — e o que declara medido esta medido?",
-      "arquivo": "16-estado-da-arte-em-prosa.md, secao de lacunas + unidades/_indice.json",
-      "criterio": "As declaracoes de cobertura sao afirmacoes sobre o proprio trabalho. Compare com o indice de 83 unidades gravado, nao com a prosa. Nesta frente ja houve afirmacao falsa de que 'ninguem ensaiou domo de bambu' quando o acervo do proprio soberano tinha o ensaio de Ostapiv — procure esse tipo de afirmacao negativa nao sustentada."
+      "pergunta": "O que o texto declara NAO MEDIDO e de fato nao medido, e o que declara medido esta medido?",
+      "arquivo": "17-...md, secao de lacunas e agenda + unidades/_indice.json",
+      "criterio": "As declaracoes de cobertura sao afirmacoes sobre o proprio trabalho. Compare com o indice de 104 unidades gravado, nao com a prosa. Procure afirmacao negativa nao sustentada."
     },
     {
       "id": "Q6",
-      "pergunta": "O manuscrito .md e a peca .html dizem a mesma coisa?",
-      "arquivo": "16-estado-da-arte-em-prosa.md + estado-da-arte.html",
-      "criterio": "Duas pecas do mesmo corpo de fontes nao podem divergir em fato, numero ou forca da afirmacao. O HTML e gerado por script a partir do .md — verifique se o gerador nao perdeu ou alterou conteudo."
+      "pergunta": "O manuscrito .md e a peca .html dizem a mesma coisa, e o rodape do HTML carrega o sha256 do fonte que o gerou?",
+      "arquivo": "17-...md + cupulas-edicao-de-leitura.html + scripts/gerar_html_estado_da_arte_cupulas.py",
+      "criterio": "Duas pecas do mesmo corpo de fontes nao podem divergir em fato, numero ou forca da afirmacao. O HTML e gerado por script; verifique se o gerador nao perdeu ou alterou conteudo, e se o sha256 impresso bate com o do .md."
     },
     {
       "id": "Q7",
       "pergunta": "As instrucoes de leitura do pacote sao executaveis — todo caminho que elas nomeiam existe no commit alvo?",
-      "arquivo": "este manifesto (campo como_reproduzir) + o proprio commit alvo",
+      "arquivo": "este manifesto (como_reproduzir) + o proprio commit alvo",
       "criterio": "Instrucao que manda abrir caminho inexistente e furo de metodo, nao de conteudo."
     },
     {
       "id": "Q8",
-      "pergunta": "A secao de agenda de pesquisa esta declarada como agenda, e nao como resultado — e isso e suficiente para o leitor nao confundir?",
-      "arquivo": "16-estado-da-arte-em-prosa.md, secao 'Agenda de pesquisa'",
+      "pergunta": "O capitulo VI esta declarado como agenda, e nao como resultado, e isso impede que o leitor leia desempenho medido?",
+      "arquivo": "17-...md, capitulos V e VI, e a nota metodologica",
       "criterio": "Nenhuma afirmacao de desempenho do sistema do autor pode ser lida como medida. Se a declaracao de estatuto for insuficiente para impedir leitura errada, isso e achado, mesmo que o conteudo esteja correto."
+    },
+    {
+      "id": "Q9",
+      "pergunta": "A cronologia autoral (2012 observacao, 2013 confeccao, 2014 montagem) e o estatuto da anterioridade frente a literatura estao corretamente afirmados e sustentados no que o acervo permite?",
+      "arquivo": "17-...md capitulos II e V + TRAJETORIA_AUTORAL_REGISTROS.md + _privado (documentos da trajetoria)",
+      "criterio": "O texto afirma que a conexao semiflexivel foi concebida em 2012 e confeccionada a partir de 2013, e que Piza/Minke, Bangalore e Ostapiv sao posteriores. Verifique se a afirmacao esta declarada como declaracao do autor e nao como fato documentado por terceiro, e se nao ha lugar em que o texto admita antecedencia que nao admitiu."
+    },
+    {
+      "id": "Q10",
+      "pergunta": "A peca e textual e cada passagem que normalmente dependeria de figura descreve a cena de modo que o leitor a reconstrua?",
+      "arquivo": "17-...md, capitulos I a III",
+      "criterio": "Para cada comparacao geometrica ou mecanica (o corte da esfera, a carga central, a flambagem, o furo do domo, a pressao do vento, a histerese), julgue se a descricao basta sem imagem. Analogia fisicamente errada e furo material mesmo quando a conclusao esta certa."
     }
   ],
   "fontes": [
@@ -201,8 +218,8 @@
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md",
-      "sha256": "318bb23e102b582694300a55ebdd93fc72394c026095be8adc06d426d382cdd7",
-      "bytes": 15196,
+      "sha256": "9a51ac4f238a0067c41f96ccf953372b6d51b9a6d7d5ad69480ef3ec0eeadd34",
+      "bytes": 15310,
       "papel": "ficha — Building with Bamboo — Design and Technology of a Sustainable Architec",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -304,7 +321,7 @@
   ],
   "criterios": {
     "PASS": "Nenhum furo material. Furos de forma (typo, formatacao, numeracao) podem existir e sao listados sem bloquear.",
-    "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada (ex.: generalizacao alem do medido).",
+    "PASS_COM_RESSALVA": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada.",
     "FAIL": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; afirmacao contrariada por fonte que o proprio texto cita; referencia inexistente."
   },
   "severidade": {
@@ -319,35 +336,38 @@
       "COMMIT_CONFERIDO",
       "HASHES_CONFEREM",
       "FUROS (lista aberta — sem teto; um item por achado, com arquivo, trecho e gravidade)",
-      "O_QUE_ESTA_CORRETO (o que voce conferiu e passou — para a frente saber o que nao precisa refazer)",
+      "O_QUE_ESTA_CORRETO (o que voce conferiu e passou)",
       "OBSERVACOES_DE_PROTOCOLO",
       "LIMITES_DESTA_AUDITORIA"
     ],
-    "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+    "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho.",
+    "furo_que_veta_o_merge": "Se o numero de afirmacoes sem lastro na fonte for maior que zero, o veredito e FAIL e o material nao avanca para publicacao definitiva. Imprecisao de ancora declarada, limite de material e diferenca de estilo NAO vetam."
   },
   "limites": [
-    "Voce le apenas o que esta publicado no commit fixado ou no caminho_privado declarado. Nao ha runtime, ledger, claim ou codigo em execucao neste pacote — nada disso e afirmado aqui.",
+    "Voce le apenas o que esta publicado no commit fixado ou no caminho_privado declarado. Nao ha runtime, ledger, claim ou codigo em execucao neste pacote.",
     "As fontes primarias sao PDFs de terceiros e NAO estao no repositorio publico: estao em custodia privada com sha256 declarado. A ausencia do PDF deve ser lida como ausencia de acesso, nao como ausencia de pesquisa.",
-    "Doze fichas estao homologadas documentalmente e uma (Minke) em revisao. Homologacao e ato do soberano (Constituicao R4, Art. 7.4). Sua aprovacao NAO homologa — ela confirma ou refuta fidelidade a fonte.",
+    "Nenhuma das quinze fichas esta homologada. Homologacao e ato do autor desta pesquisa e da curadoria; sua aprovacao nao homologa, ela confirma ou refuta fidelidade a fonte.",
     "Esta rodada audita CONTEUDO. Ela nao autoriza merge, promocao nem mudanca de estado do sistema.",
-    "A secao de agenda de pesquisa apresenta um programa do autor sem ensaio de laboratorio. Voce NAO deve julga-la como resultado medido; deve julgar se o texto a apresenta honestamente como agenda."
+    "O capitulo VI apresenta um programa de pesquisa do autor sem ensaio de laboratorio. Voce NAO deve julga-lo como resultado medido; deve julgar se o texto o apresenta honestamente como agenda.",
+    "O capitulo II descreve trabalho empirico do proprio autor (as duas cupulas que ele montou). O que se pede ali nao e fonte de terceiro, e sim se o texto distingue o que foi observado do que foi inferido."
   ],
   "nao_homologa": [
     "a correcao cientifica das fichas",
-    "a homologacao interna, que e ato do soberano",
-    "a instalacao ou o runtime do sistema R4",
+    "a homologacao interna, que e ato de quem responde pelo acervo",
+    "a instalacao ou o runtime do sistema de registro",
     "o merito das normas citadas (ISO, FEMA, ICC)"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO 2b53814fa57848dba85e31655add3234fe237a85: faca `git checkout 2b53814fa57848dba85e31655add3234fe237a85` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f.json` e leia o mais recente. Procurar o manifesto em 2b53814f encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO f8e6295d46a5febf7d6b3448e243f883e2cbd1ac: faca `git checkout f8e6295d46a5febf7d6b3448e243f883e2cbd1ac` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json` e leia o mais recente. Procurar o manifesto em f8e6295d encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
-    "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo, nao o que aparecer dentro dele.",
-    "5. Leia docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md de ponta a ponta.",
+    "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo.",
+    "5. Leia docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md de ponta a ponta.",
     "6. Para cada marca de ancora, abra a ficha em docs/analyses/cupulas-geodesicas/fichas/ e localize a pagina declarada.",
-    "7. Confira os 83 registros de unidade em docs/analyses/cupulas-geodesicas/unidades/_indice.json contra as fichas.",
-    "8. Rode o gerador do HTML e confira que o sha256 do fonte impresso bate com o do .md: python3 scripts/gerar_html_estado_da_arte_cupulas.py",
-    "9. Compare o que o texto declara NAO MEDIDO com o indice de unidades e com a secao de lacunas da Parte III."
+    "7. Confira os 104 registros de unidade em docs/analyses/cupulas-geodesicas/unidades/_indice.json contra as fichas.",
+    "8. Rode o gerador do HTML e confira que o sha256 do fonte impresso bate com o do .md: python3 scripts/gerar_html_estado_da_arte_cupulas.py docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md <saida>.html",
+    "9. Compare o que o texto declara NAO MEDIDO com o indice de unidades e com a secao de agenda do capitulo VI.",
+    "10. Nos capitulos I a III, onde o texto descreve uma cena em vez de remeter a figura, julgue se a descricao basta para reconstruir a imagem (Q10)."
   ],
   "erro_anterior_declarado": {
     "nota": "Declarar o que ja se sabe, para o auditor nao gastar a rodada no que foi medido antes dele.",
@@ -355,32 +375,57 @@
       {
         "id": "F1",
         "status": "corrigido",
-        "descricao": "A versao v5 do estado da arte afirmava que nenhuma obra do corpus tinha ensaio de cupula geodesica de bambu com curva carga-deslocamento. Era FALSO: o acervo do proprio soberano (Acervo_Takwara_Custodia/estado-arte-geodesicas/) tinha Ostapiv 2018 e 2020, com ensaio e curva. Corrigido na v6, com as nove obras incorporadas."
+        "descricao": "A v5 do estado da arte afirmava que nenhuma obra do corpus tinha ensaio de cupula geodesica de bambu com curva carga-deslocamento. Era FALSO: o acervo do proprio autor tinha Ostapiv 2018 e 2020, com ensaio e curva. Corrigido na v6."
       },
       {
         "id": "F2",
         "status": "corrigido",
-        "descricao": "A v4 declarou lacuna de memorial dos aneis de borracha apos busca com o termo errado ('anel'); o material existia como 'arruela de borracha' e 'disco de pneu'. Lacuna falsa declarada e tao ruim quanto dado inventado. Corrigido na v5."
+        "descricao": "A v4 declarou lacuna de memorial dos aneis de borracha apos busca com o termo errado ('anel'); o material existia como 'arruela de borracha' e 'disco de pneu'. Lacuna falsa declarada e tao ruim quanto dado inventado."
       },
       {
         "id": "F3",
         "status": "corrigido",
-        "descricao": "A ancora krause-2009 (fonte da gaveta bambu) foi usada em texto de cupulas sem existir nas 13 fichas. Substituida por fonte da propria gaveta."
+        "descricao": "A ancora krause-2009 (fonte da gaveta bambu) foi usada em texto de cupulas sem existir nas fichas da gaveta. Substituida por fonte da propria gaveta."
       },
       {
         "id": "F4",
         "status": "corrigido",
-        "descricao": "A bibliografia tinha EEFIT/IStructE duplicado. Removida duplicata na v7; 24 entradas conferidas e ordenadas por sobrenome em caixa alta."
+        "descricao": "A bibliografia tinha EEFIT/IStructE duplicado. Removida a duplicata."
       },
       {
         "id": "F5",
         "status": "corrigido",
-        "descricao": "O texto dizia 'setenta anos' entre a patente Fuller de 1954 e a pesquisa de 2014; sao sessenta. Corrigido."
+        "descricao": "O texto dizia 'setenta anos' entre a patente Fuller de 1954 e a pesquisa; sao sessenta."
       },
       {
         "id": "F6",
         "status": "aberto e declarado",
-        "descricao": "O artigo ITB sobre junta radial de compressao foi localizado, mas esta RETRATADO pelo proprio periodico. Nao e citado no texto. Registrado para que a varredura seguinte nao o reencontre."
+        "descricao": "O artigo do ITB sobre junta radial de compressao foi localizado, mas esta RETRATADO pelo proprio periodico. Nao e citado no texto."
+      },
+      {
+        "id": "F7",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto afirmava que a cupula monolitica e 'uma casca continua de concreto'. Generalizacao errada: ha monoliticas de concreto, de terra, de OSB e de cobertura vegetal. O que define a linhagem e a continuidade da casca, nao o material. Corrigido."
+      },
+      {
+        "id": "F8",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto dizia que a montagem da cupula de 2014 'exigiu escada' e atribuia a rapidez a barras curtas. Nao houve nenhum artificio de subida: a cupula foi erguida a mao pelos montadores, a partir do centro, subindo conforme as varas eram acrescentadas a saia. Corrigido."
+      },
+      {
+        "id": "F9",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto afirmava 'no icosaedro, cinco arestas chegam a cada vertice; no cubo, quatro'. Falso: o numero varia dentro da mesma malha. Ha nos de seis, de cinco e de quatro; o que importa e o no do topo, que e de cinco no icosaedro e de quatro no cubo. Corrigido."
+      },
+      {
+        "id": "F10",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto datava a concepcao da conexao semiflexivel em 2014 e dizia que 'a intuicao nao e minha'. Corrigido: observacao em 2012, confeccao a partir de 2013, e as solucoes publicadas (Piza, Bangalore, Ostapiv) sao posteriores."
+      },
+      {
+        "id": "F11",
+        "status": "corrigido nesta rodada",
+        "descricao": "A nota do glossario dizia 'o principio nao e original: a patente PI 9403412-5 usa bandagem e pad para o mesmo fim'. Reescrita: aquela patente e anterior e usa bandagem e pad, nao e a origem desta proposta, e o que este sistema acrescenta e o envelopamento e a vedacao interna."
       }
     ]
   },
@@ -434,8 +479,8 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f.json",
-    "commit_do_conteudo": "2b53814fa57848dba85e31655add3234fe237a85",
+    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json",
+    "commit_do_conteudo": "f8e6295d46a5febf7d6b3448e243f883e2cbd1ac",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },
@@ -446,10 +491,12 @@
   },
   "nao_medido_declarado": {
     "aviso": "Esta secao existe para que o limite seja declarado, nao descoberto. Auditor que descobre o limite sozinho conclui reprovacao; auditor que recebe o limite escrito pode julgar o que importa.",
-    "citacoes": "O placar de unidades esta em unidades/_indice.json — 83 unidades, 83 PASS, 0 REVISAR, 0 FAIL na extracao. Nenhum numero e redigitado aqui.",
+    "citacoes": "O placar de unidades esta em unidades/_indice.json — 104 unidades: 97 PASS e 7 REVISAR. As 7 REVISAR estao nomeadas no INSTRUMENTO_DE_AUDITORIA.md, com o motivo de cada uma. Nenhum numero e redigitado aqui.",
     "o_que_o_registro_mede_e_o_que_nao_mede": "O registro de unidades mede se o bloco citado e literal na pagina declarada e onde ele esta. Ele NAO mede se a fonte sustenta a afirmacao — isso e o objeto desta auditoria.",
-    "conexao_semiflexivel": "A secao de agenda apresenta o sistema do autor SEM ensaio de laboratorio. Os cinco ensaios que faltam estao nomeados um por um no proprio texto. Nao ha numero de desempenho prometido.",
-    "obras_localizadas_e_nao_adquiridas": "Cinco obras foram localizadas na varredura e nao estao custodiadas: junta boca-de-peixe de Princeton (Archer 2016, acesso restrito a Net ID, so o resumo lido), domo do IIT Delhi, domo de Friedman, conexao radial de compressao do ITB (retratada) e artigo de 2025 sobre abrigos de bambu sob sismo. Ausencia de referencia deve ser lida como ausencia de acesso, nao como ausencia de pesquisa publicada."
+    "conexao_semiflexivel": "O capitulo VI apresenta o sistema do autor SEM ensaio de laboratorio. O experimento do amortecimento por disco de borracha foi interrompido; a cupula onde nasceu foi desmontada e nao houve ensaio de carga sobre ela. O texto declara isso. Nao ha numero de desempenho prometido.",
+    "o_detalhe_do_no_do_FEB": "O manual de Minke descreve a conexao do domo do FEB com o SOLO (apoio em balde de areia) e nao o detalhe do no entre colmos. O texto declara essa diferenca e nao afirma o que a fonte nao diz. Se voce encontrar no manual descricao do no que o texto tenha omitido, isso e furo.",
+    "identificadores_citados_sem_ficha": "Dezenove identificadores sao citados no corpo sem ficha propria na gaveta (obras de outras gavetas do acervo, ensaios do proprio autor, roteiros internos). Todos estao listados em FONTES_ADICIONAIS.md com o regime de cada um. Nenhum deles e apresentado como ficha desta gaveta, e a medicao e reproduzivel: 34 identificadores distintos no corpo, 15 com ficha, 19 sem.",
+    "obras_localizadas_e_nao_adquiridas": "Cinco obras foram localizadas na varredura e nao estao custodiadas. Ausencia de referencia deve ser lida como ausencia de acesso, nao como ausencia de pesquisa publicada."
   },
-  "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, ao lado da resposta de hashes (AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_<alvo>.json) e do indice SELOS.md."
+  "como_ler": "Este arquivo descreve o alvo_commit acima e vale apenas para ele. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, ao lado da resposta de hashes."
 }
