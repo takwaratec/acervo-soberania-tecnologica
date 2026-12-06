@@ -271,6 +271,22 @@
    "data": "2026-12-06",
    "motivo": "par resposta da rodada R1 sobre 2b53814f, substituido pelo par f8e6295d (rodada R2, objeto = edicao de leitura). O objeto antigo estava ancorado em 16-estado-da-arte-em-prosa.md; o objeto novo e 17-cupulas-geodesicas-edicao-de-leitura.md. Dois selos vivos apontando objetos diferentes fariam o auditor abrir a rodada errada. Conteudo recuperavel por git show.",
    "autorizacao": "FABIO — pedido de 2026-12-06: fazer o merge e o pacote para auditoria externa"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json",
+   "sha256": "e344f69faf63f5ab8f556ba65bcc80b1838fe36570c827c480e5580c52f1c495",
+   "data": "2026-12-06",
+   "motivo": "par da rodada R2, substituido pelo de 2ec0d828: o objeto foi reescrito apos orientacao editorial externa (nove correcoes cientificas e capitulo II reconstruido), e o selo antigo apontava para um texto que nao e mais o submetido. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — orientacao ao executor de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_f8e6295d",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_f8e6295d.json",
+   "sha256": "029ac392efb4fec45c875ea34a9a6c80c3c06cc3de318cf82d1bca05314f24c9",
+   "data": "2026-12-06",
+   "motivo": "par da rodada R2, substituido pelo de 2ec0d828: o objeto foi reescrito apos orientacao editorial externa (nove correcoes cientificas e capitulo II reconstruido), e o selo antigo apontava para um texto que nao e mais o submetido. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — orientacao ao executor de 2026-12-06"
   }
  ]
 }
