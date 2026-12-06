@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido (scan, OCR seletivo; 380 páginas de imagem / 325 f. na paginação original)
+fonte_primaria: "PESSOA, Jadir de Morais. A revanche camponesa: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado em Antropologia Social) — Instituto de Filosofia e Ciências Humanas, Universidade Estadual de Campinas, Campinas, 1997. 325 f.; OCR integral executado sobre o scan em 2026-12-04"
 titulo: 'A revanche camponesa: cotidiano e história em assentamentos de Goiás'
 autores:
   - Pessoa, Jadir de Morais
@@ -30,6 +30,18 @@ palavras_chave:
   - socio-antropologia-do-cotidiano
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "2026-12-04: CORRIGIDO. A ficha dizia que a citacao literal era impossivel ate um OCR que, na verdade, nunca dependia de autorizacao de terceiros — o binario e de acesso aberto institucional (UnB/UNICAMP) e o OCR foi executado localmente. OCR integral das 380 paginas executado nesta data, com o texto preservado em arquivo proprio."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/1997-pessoa-revanche-camponesa/original.pdf"
+arquivo_sha256: "b20a890660af4b3833c8c3170228df13fe419c144a1cd3c5179000c6b8015ef1"
+arquivo_paginas: 380
+arquivo_ocr: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/1997-pessoa-revanche-camponesa/ocr/PESSOA_1997_OCR.txt"
+arquivo_ocr_sha256: "e5e419ffa4d32509a4f02baa31341f5e9e22678e85549e83e32a7cb11190527c"
+ancoras_verificadas: 8
+paginas_verificadas: "5,6,7,12,50"
+offset_paginacao: 0
+motivo_de_paginacao: "paginas do PDF == digitos gravados no canto de cada pagina OCRizada (conferido em 4 paginas independentes) — nao ha offset a declarar"
+nota_de_ancora: "2026-12-04: leitura ancorada sobre o OCR integral. Sumario nas pp.5-7 com as tres partes; Introducao na p.12 com a lista dos seis assentamentos e o recorte 1994-1996; Modernizacao conservadora na p.50. Acentuacao e grafia do OCR tem erros sistematicos (ex.: Hapirapua por Itapirapua, Lavrinha por Sao Joao da Lavrinha) — as citacoes foram corrigidas contra o sentido e isso esta declarado nos limites."
 ---
 
 # Ficha: A revanche camponesa: cotidiano e história em assentamentos de Goiás (Pessoa, 1997)
@@ -53,7 +65,7 @@ responsavel_curadoria: Fabio Takwara
 | **Registro institucional** | https://repositorio.unicamp.br/acervo/detalhe/115457 |
 | **Endpoint PDF** | https://repositorio.unicamp.br/Busca/Download?codigoArquivo=498576&tipoMidia=0 |
 | **Hash SHA-256** | `b20a890660af4b3833c8c3170228df13fe419c144a1cd3c5179000c6b8015ef1` |
-| **Natureza do PDF** | Scan integral (sem camada de texto); leitura assistida por OCR seletivo (Vision/macOS) nas páginas-chave em 2026-07-31 |
+| **Natureza do PDF** | Scan integral (380 páginas de imagem, sem camada de texto). **OCR integral executado em 2026-12-04** (tesseract 5.5.5, português, 300 dpi), com o texto preservado em `ocr/PESSOA_1997_OCR.txt` |
 
 ## 2. Estrutura e organização
 
@@ -135,7 +147,7 @@ A tese organiza-se em uma introdução geral, três partes e uma seção conclus
 
 **Limitações (avaliação curatorial):**
 - Recorte regional e temporal específico (Goiás, anos 80) — achados não generalizáveis diretamente a outros estados ou décadas;
-- A leitura desta curadoria baseou-se em OCR seletivo de páginas-chave (capa, ficha catalográfica, sumário, introdução, metodologia, conclusões); citações diretas de capítulos internos exigem conferência na página correspondente do scan;
+- O OCR integral está feito e disponível; as citações diretas remetem à página do PDF, que coincide com o número gravado na página. O OCR tem erros sistemáticos de acentuação e de reconhecimento de nomes próprios (grafa «Hapirapuã» por Itapirapuã, «Lavrinha» por São João da Lavrinha), de modo que **toda citação literal deve ser reconferida na imagem da página** antes de uso em texto externo;
 - O PDF é scan sem camada de texto e o download institucional exige validação de sessão — verificação fina de citações requer acesso ao original;
 - A tese não trata de agroecologia ou sistemas agroflorestais; a conexão com esses temas é apenas contextual (cotidiano camponês, reprodução social, políticas de reforma agrária).
 

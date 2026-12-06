@@ -36,6 +36,13 @@ palavras_chave:
   - conservacao
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2016-miccolis-restauracao-ecologica-safs/original.pdf"
+arquivo_sha256: "27783eb4143cb7c151dea7a419df5f88111fe6630868545d540014948e390cf2"
+arquivo_paginas: 266
+motivo_escopo: "restauração ecológica com SAF — política socioambiental"
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Restauração Ecológica com Sistemas Agroflorestais (Miccolis et al., 2016)

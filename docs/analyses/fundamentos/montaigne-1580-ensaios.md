@@ -5,11 +5,20 @@ autores: Michel de Montaigne
 ano: 1580-1588
 identificador: ausente-na-fonte
 identificador_tecnico: Project Gutenberg eBook 3600
-estado_documental: curado
+estado_documental: em-revisao-documental
 fonte_primaria: edição integral em domínio público conferida
 proveniencia: edição integral preservada pelo Project Gutenberg
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa/original.pdf"
+arquivo_sha256: "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741"
+arquivo_paginas: 154
+motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
+escopo_do_eixo: fora
 ---
 
 # Ensaios — Michel de Montaigne

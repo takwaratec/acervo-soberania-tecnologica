@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "Brazilian Science and Technology Policy and the Case of Embrapa Semiarid"
 document_type: ficha-documental
@@ -12,6 +12,10 @@ documentary_status: homologada
 bamboo_relevance: "relevância indireta para bambu — política de C&T e Embrapa Semiárido"
 public_provenance: "Contexto Internacional, v.38, n.2, p.685-710, 2016. DOI https://doi.org/10.1590/S0102-8529.2016380200008"
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "história institucional ou cooperação técnica"
+escopo_do_eixo: fora
 ---
 
 # 1. Dados gerais

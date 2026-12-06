@@ -1,0 +1,934 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a24307-f872-7952-9614-2b4687853f36
+--------
+user
+# CONFERÊNCIA 8 — as três divergências da ficha e as quatro brechas do instrumento
+
+Rodada 7: `(A) = SIM`, `(C) = NÃO CONFEREM`, `VEREDITO = FAIL`. Praticamente tudo o que você apontou estava
+certo. Vou separar o que era da ficha e o que era do instrumento, porque a distinção importa.
+
+Antes: `python3 conferir_pacote.py` (esperado `rc=0`).
+
+## Da ficha — as três divergências, confirmadas e corrigidas
+
+1. **`cf. l. 6534–7502` ainda estava lá.** Você leu a linha 1111 e estava certo: meu `replace` anterior acertou
+   só a outra ocorrência. Agora é `6534–6536` nas duas.
+2. **`13 13/16` × `1315/l6`.** O extrato traz `1315/l6`, que é **13 15/16** partido pela extração — a ficha
+   dizia 13 **13**/16, ou seja, eu tinha «normalizado» errado. Corrigido para `13 15/16` com `[sic]`.
+3. **`+332%` atribuído a cálculo meu.** Você conferiu o extrato e está certo: as linhas 5500–5501 dizem
+   «se se aplica a taxa de 3 por cento ao meio século… obtém-se um crescimento de **332** por cento». É o
+   próprio Furtado quem faz a conta. Retirei a atribuição falsa e a citação agora é `l. 5496–5501`.
+
+## Do instrumento — as quatro brechas, todas fechadas
+
+- **`NUM` não via algarismo único.** Agora vê, quando vem com unidade (`5%`, `3 mil`, `2 d.`).
+- **`flat()` comparava sem pontuação em geral** — o pior dos quatro. Eu aceitava `45,3` casando com `453`, mas
+  com a mesma regra aceitava `1,3` casando com «13 mil», `16,0` com «1609» e `12,1` com o número da nota «121».
+  Era uma máquina de falso aceite. **Removido.** Sobraram só duas variantes reais de digitalização: decimal com
+  **ponto** (`12.1`, `13.9`, `0.7`, `0.200`, `16.0`, `15.0`) e milhar no padrão inglês (`11,200`). A vírgula
+  suprimida (`453` por 45,3) só passa **com `[sic]` declarado no ponto**.
+- **`CALCULO` olhava 80 caracteres adiante** e dispensava o `127%` junto com o `332%`. Agora só o número
+  **imediatamente** seguido da declaração.
+- **Intervalo sem limite** — `6534–7502` virava 969 linhas. Hoje faixa acima de 60 linhas é reportada.
+
+## O que o instrumento honesto mostrou, e o que eu não sabia
+
+Com as brechas fechadas, o número de conferidos subiu de **699 para 932** e os defeitos não foram 18: foram 3
+reais. Mas apareceu uma classe que eu não tinha declarado e que agora está no front matter:
+
+- **10 citações de capítulo** (`cf. cap. l. A–B`, spans de 228 a 1.122 linhas) — abertura e fecho de capítulo.
+  Não são âncoras de linha e agora **não se disfarçam de âncora**: classe própria, declarada, com o instrumento
+  reportando-as separadamente. Antes eu as apresentava como se fossem linha a linha. Esse era o defeito de
+  representação, e era meu.
+
+Estado final: `conferir_numeros.py` **`rc=0`, 932 números conferidos, 0 fora da linha da sua cláusula**, com 6
+AVISOS — todos «vírgula perdida no extrato, com `[sic]` declarado». Portão `PASS` · frontmatter 0 erros ·
+build strict `rc=0` · N2 `rc=1` · N3 `rc=1` · pacote `rc=0`.
+
+## O que eu peço
+
+**(A)** Confira as três correções da ficha contra o extrato — em especial `l. 5496–5501` (o 332%) e
+`13 15/16`. Se eu errei o cálculo do autor, é FAIL.
+
+**(B)** Leia o `_variantes` e o `CALCULO` do instrumento. A pergunta é a mesma: **sobrou falso aceite?** O ponto
+que eu ainda considero frouxo, e digo antes que você pergunte: as **10 citações de capítulo** são a parte da
+ficha onde um número pode estar no capítulo e não na sua cláusula. Está declarado, não medido.
+
+**(C)** Amostra independente: 10 números, escolhidos por você, conferidos direto no
+`material/FURTADO-1959.json`, priorizando os blocos «Números citados pelo autor» dos capítulos com citação de
+capítulo.
+
+```
+(A) AS_3_CORRECOES = CONFEREM | <qual não confere>
+(B) AINDA_HA_FALSO_ACEITE = NAO | SIM (qual caminho)
+(C) AMOSTRA_INDEPENDENTE = <n de 10; divergências>
+VEREDITO_CONFERENCIA_8 = PASS | PARTIAL | FAIL
+```
+
+2026-12-04T21:48:46.764686Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+codex
+Vou conferir os arquivos locais exigidos pela governança, depois validar as três correções no extrato e revisar os caminhos de aceitação do instrumento. Também vou fazer a amostra independente de 10 números; vou registrar referências e qualquer divergência antes do veredito.
+exec
+/bin/zsh -lc "pwd && rg --files -g 'AGENTS_BASE.md' -g 'AGENTS_LOCAL.md' -g 'GOVERNANCA_VERSION.yaml' -g 'REPOSITORY_PROFILE.yaml' -g 'GOVERNANCA_DOCUMENTAL.md' -g 'conferir_pacote.py' -g 'conferir_numeros.py' -g '*variantes*' -g '*FURTADO*' -g '*.py' -g '*.md' -g '*.yaml'" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+PARECER_CONFERENCIA.md
+conferir_pacote.py
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md
+material/FURTADO-1959.json
+material/ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md
+material/portao_custodia_e_citacao.py
+material/PUBLICADO_ipea-atlas-violencia-2024.md
+material/gerar_html_estado_da_arte_soberania.py
+material/rastrear_eixo_social.py
+material/casar_ficha_binario.py
+material/PUBLICADO_rousseau-1762-contrato-social.md
+material/CORPO_DA_PR.md
+material/ESCOPO_DA_PR.md
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md
+material/conferir_numeros.py
+PARECER_CONFERENCIA_4.md
+PARECER_CONFERENCIA_5.md
+FOCO_CONFERENCIA.md
+BRIEF.md
+FOCO_CONFERENCIA_5.md
+ACATAMENTO.md
+FOCO_CONFERENCIA_4.md
+controle_negativo.py
+FOCO_CONFERENCIA_7.md
+FOCO_CONFERENCIA_3.md
+FOCO_CONFERENCIA_2.md
+FOCO_CONFERENCIA_6.md
+PARECER_CONFERENCIA_6.md
+PARECER_CONFERENCIA_2.md
+FOCO_CONFERENCIA_8.md
+PARECER_CONFERENCIA_3.md
+EMENDA_BRIEF.md
+PARECER.md
+PARECER_CONFERENCIA_7.md
+
+codex
+O diretório contém o extrato, a ficha publicada e os scripts da conferência. Os arquivos de governança listados no `AGENTS.md` fornecido não apareceram nesta primeira busca; vou verificar a árvore e os arquivos de instrução próximos antes de avaliar o conteúdo.
+exec
+/bin/zsh -lc "find .. -name AGENTS_BASE.md -o -name AGENTS_LOCAL.md -o -name GOVERNANCA_VERSION.yaml -o -name REPOSITORY_PROFILE.yaml -o -name GOVERNANCA_DOCUMENTAL.md -o -name AGENTS.md; sed -n '1,240p' /Users/fabiotakwara/.codex/skills/cade-a-evidencia/SKILL.md; sed -n '1,220p' conferir_pacote.py; sed -n '1,260p' material/conferir_numeros.py" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+---
+name: cade-a-evidencia
+description: "Demonstre o que foi verificado numa entrega, quais evidências mostram que ela funciona e como podemos coletar evidências. Se a pessoa pedir primeiro a melhor forma de pedir, responda só com a formulação."
+---
+
+Como você pode demonstrar pra mim que tudo que desenvolvemos foi verificado e de fato funciona? Quais são as evidências disso? E qual seria a melhor forma de coletarmos evidências pra isso?
+"""Verificador do pacote de auditoria.
+
+Existe por um defeito medido: na rodada de conferencia o auditor recebeu uma copia do portao
+ANTERIOR ao endurecimento, concluiu FURO_8=NAO_RESOLVIDO (fail-open) e estava certo — a copia
+em material/ divergia do original em docs/analyses/soberania-social/.
+
+Este script falha quando:
+  1. uma copia em material/ diverge, byte a byte, do original no repositorio;
+  2. um objeto publicado (PUBLICADO_<slug>.md) diverge do arquivo do repositorio;
+  3. um arquivo citado no FOCO/BRIEF/ACATAMENTO nao existe no pacote.
+
+Uso: python3 conferir_pacote.py
+Saida: rc=0 tudo confere; rc=1 com a lista do que nao confere.
+"""
+from __future__ import annotations
+
+import hashlib
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+MAT = AQUI / "material"
+RAIZ = AQUI.parent.parent.parent          # raiz do worktree da PR
+REPO = RAIZ / "docs" / "analyses" / "soberania-social"
+
+# copia em material/ -> original no repositorio
+ESPELHOS = {
+    "portao_custodia_e_citacao.py": REPO / "portao_custodia_e_citacao.py",
+    "gerar_html_estado_da_arte_soberania.py": REPO / "gerar_html_estado_da_arte_soberania.py",
+    "rastrear_eixo_social.py": REPO / "rastrear_eixo_social.py",
+    "casar_ficha_binario.py": REPO / "casar_ficha_binario.py",
+    "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md": REPO / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md",
+    "ESCOPO_DA_PR.md": REPO / "ESCOPO_DA_PR.md",
+    "CUSTODIA_64.json": REPO / "CUSTODIA_64.json",
+    "RASTREIO_EIXO_SOCIAL.json": REPO / "RASTREIO_EIXO_SOCIAL.json",
+    "VINCULO_FICHA_BINARIO.json": REPO / "VINCULO_FICHA_BINARIO.json",
+}
+
+falhas: list[str] = []
+
+
+def sha(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+for copia, original in ESPELHOS.items():
+    c = MAT / copia
+    if not c.exists():
+        falhas.append(f"AUSENTE no pacote: {copia}")
+        continue
+    if not original.exists():
+        falhas.append(f"original nao existe no repositorio: {original.relative_to(RAIZ)}")
+        continue
+    if sha(c) != sha(original):
+        falhas.append(
+            f"DIVERGENTE: material/{copia} != {original.relative_to(RAIZ)} "
+            f"({sha(c)[:12]} vs {sha(original)[:12]})")
+
+# objeto publicado das fichas
+for pub in MAT.glob("PUBLICADO_*.md"):
+    slug = pub.name.removeprefix("PUBLICADO_")
+    original = REPO / slug
+    if not original.exists():
+        falhas.append(f"PUBLICADO_{slug} sem original em docs/analyses/soberania-social/")
+    elif sha(pub) != sha(original):
+        falhas.append(f"DIVERGENTE: material/{pub.name} != {original.relative_to(RAIZ)}")
+
+# o instrumento tem de conter a conferencia de linha (o defeito que o auditor achou)
+portao = (MAT / "portao_custodia_e_citacao.py")
+if portao.exists():
+    txt = portao.read_text(encoding="utf-8")
+    for marca in ("arquivo_extracao", "linhas_nao_custodiadas", "CIT_L"):
+        if marca not in txt:
+            falhas.append(
+                f"portao em material/ nao implementa a conferencia de linha (falta '{marca}') — "
+                "versao anterior empacotada por engano")
+
+# arquivos citados nos documentos do pacote
+for doc in ("BRIEF.md", "FOCO_CONFERENCIA.md", "ACATAMENTO.md", "EMENDA_BRIEF.md"):
+    p = AQUI / doc
+    if not p.exists():
+        continue
+    for alvo in re.findall(r"`(material/[^`\s]+|[A-Z][A-Z0-9_]+\.(?:md|json|txt|py|patch))`",
+                           p.read_text(encoding="utf-8")):
+        nome = alvo.split("/")[-1]
+        if not alvo.startswith("material/") and not re.match(
+                r"(PUBLICADO_|DIFF_|SAIDA_|CONTROLE_|HASHES|ARQUIVOS_)", nome):
+            continue
+        if not (MAT / nome).exists() and not (AQUI / nome).exists():
+            falhas.append(f"{doc} cita '{alvo}' e o arquivo nao existe no pacote")
+
+if falhas:
+    print(f"PACOTE INCOMPLETO — {len(falhas)} problema(s):")
+    for f in falhas:
+        print("  -", f)
+    sys.exit(1)
+
+print(f"PACOTE CONFERE — {len(ESPELHOS)} copias identicas ao repositorio, "
+      f"{len(list(MAT.glob('PUBLICADO_*.md')))} objetos publicados conferidos, "
+      "instrumento com a conferencia de linha presente.")
+"""Confere cada número afirmado pela ficha contra a linha que a ficha cita PARA AQUELA cláusula.
+
+Histórico das correções, porque o instrumento errou três vezes antes de servir:
+
+1. Primeira versão (04/12) só procurou dígitos: 60 candidatos, dos quais ~35 eram número escrito por
+   extenso no original ("cinquenta por cento", "nineteen"). Falso positivo em massa.
+2. Segunda versão aceitou numeral por extenso por SUBSTRING: "cento" casava dentro de "por cento", e
+   qualquer porcentagem satisfazia a busca. Falso ACEITE — pior que falso positivo, porque esconde
+   defeito. Auditor externo pegou.
+3. Esta versão: numeral por extenso com limite de palavra, decimal exige o decimal (nada de casar só a
+   parte inteira), e o número tem de estar nas linhas da citação QUE FECHA A SUA PRÓPRIA FRASE — não
+   em qualquer citação do parágrafo.
+
+O que ele ainda NÃO faz, e o cabeçalho diz: não prova que a afirmação interpretativa é sustentada pelo
+trecho, só que o número está na linha citada para aquela cláusula. Parágrafo com uma citação única para
+várias cláusulas é medido contra essa citação — e é onde o veredito é mais fraco.
+
+Uso: python3 conferir_numeros.py [ficha.md] [extrato.json]
+Sem argumentos, procura a ficha e o extrato ao lado do script e em material/.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+# Um parêntese pode listar VÁRIOS intervalos ("cf. l. 5623–5624 e l. 5720–5723"). Tratar cada um como
+# citação separada fazia a cláusula ser medida só contra o primeiro — falso vermelho.
+CIT = re.compile(
+    r"\((?:cf\.\s*)?(?:cap\.\s*)?l\.[^)]*\)"   # grupo: (cf. l. A e l. B) · (cf. cap. l. A–B)
+    r"|(?:cf\.\s*)?l\.\s?[\d,\s\u2013\u2014-]+")  # solto: cf. l. A
+NUM = re.compile(r"\d+\.\d{3}|\d+,\d+|\b\d{2,}\b")
+# Algarismo único também é dado quando vem com unidade ("5%", "3 mil", "2 d."). Antes passava sem
+# conferência: brecha apontada na rodada 7.
+NUM_UNITARIO = re.compile(
+    r"\b\d\b(?=\s*(?:%|por cento|mil|milh\u00e3o|milh\u00f5es|conto|contos|d\.| libras|d\u00f3lares"
+    r"|toneladas|cruzeiros|anos))", re.I)
+# Faixa de citação longa demais deixa de ser âncora e passa a ser carimbo: era o caso de l. 6534-7502
+# (968 linhas), que "provava" qualquer coisa. Acima disso o script avisa.
+FAIXA_MAXIMA = 60
+ANO = re.compile(r"(1[5-9]|20)\d\d")
+# Referência bibliográfica/metaliterária não é dado afirmado.
+REF = re.compile(
+    r"(?:^|[\s(])(?:nota|notas|p\.|pp\.|vol\.|tomo|cap\.|capitulo)\s*\d+"
+    r"|anos?\s*\d+|\d+\s*(?:ocorr[eê]ncias?|vezes)", re.I)
+
+EXTENSO = {
+    1: "um", 2: "dois", 3: "tres", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito",
+    9: "nove", 10: "dez", 11: "onze", 12: "doze", 13: "treze", 14: "quatorze", 15: "quinze",
+    16: "dezesseis", 17: "dezessete", 18: "dezoito", 19: "dezenove", 20: "vinte", 30: "trinta",
+    40: "quarenta", 50: "cinquenta", 60: "sessenta", 70: "setenta", 80: "oitenta",
+    90: "noventa", 100: "cem",
+}
+EXTENSO_EN = {
+    10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen", 15: "fifteen",
+    16: "sixteen", 17: "seventeen", 18: "eighteen", 19: "nineteen", 20: "twenty",
+    30: "thirty", 40: "forty", 50: "fifty", 60: "sixty", 70: "seventy", 80: "eighty",
+    90: "ninety", 100: "hundred",
+}
+
+
+def _sem_acento(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if not unicodedata.combining(c))
+
+
+def _por_extenso(v: str) -> list[str]:
+    """Formas escritas por extenso aceitas para o número da ficha.
+
+    Decimal NÃO tem forma por extenso aceita: exigir o decimal em dígito é mais honesto do que aceitar
+    a parte inteira ("1,6" casando com "um"). "cento" ficou fora de propósito — casava com "por cento".
+    """
+    if "," in v:
+        return []
+    inteiro = v.replace(".", "")
+    if not inteiro.isdigit():
+        return []
+    n = int(inteiro)
+    return [f for f in (EXTENSO.get(n), EXTENSO_EN.get(n)) if f]
+
+
+def _variantes(v: str) -> list[str]:
+    """Formas do MESMO número que a digitalização pode ter produzido.
+
+    O extrato de Furtado escreve decimal com ponto ("12.1 por cento", "13.9 por cento") e às vezes perde
+    a vírgula de vez ("453" para 45,3). Só essas duas variantes são aceitas, e a segunda exige [sic] na
+    ficha. Nada de comparar sem pontuação em geral: "1,3" casando com "13 mil" é outro número.
+    """
+    formas = [v]
+    if "," in v:
+        formas.append(v.replace(",", "."))                      # ponto decimal
+    if "." in v and "," not in v:
+        formas.append(v.replace(".", ""))                       # 11.200 -> 11200
+        formas.append(v.replace(".", ","))                      # 11.200 -> 11,200 (padrão inglês)
+    return formas
+
+
+def _palavra(texto: str, forma: str) -> bool:
+    """Casamento com limite de palavra: 'cem' não casa dentro de 'trezentos e cinquenta'."""
+    return re.search(r"(?<![a-z0-9])" + re.escape(_sem_acento(forma)) + r"(?![a-z0-9])",
+                     _sem_acento(texto)) is not None
+
+
+# Número que a PRÓPRIA ficha declara como cálculo seu não é citação do autor: não tem linha onde estar.
+# Só o número IMEDIATAMENTE seguido da declaração é dispensado. Olhar 80 caracteres adiante dispensava
+# também o 127% que vinha antes na mesma frase (rodada 7).
+CALCULO = re.compile(r"^\s*(?:%|por cento)?\s*(?:\u00e9|s\u00e3o|foi|foram)?\s*c[aá]lculo", re.I)
+
+
+def _calculo(txt: str, m: re.Match) -> bool:
+    return CALCULO.search(txt[m.end():m.end() + 40]) is not None
+
+
+def _referencia(txt: str, m: re.Match) -> bool:
+    """True quando o número é referência bibliográfica/metaliterária, não dado da obra."""
+    antes = txt[max(0, m.start() - 14):m.start()]
+    depois = txt[m.end():m.end() + 14]
+    if REF.search(antes + m.group(0) + depois):
+        return True
+    if len(m.group(0)) == 2 and re.match(r"[-\u2013]", depois.lstrip()):     # 1829-30
+        return True
+    if len(m.group(0)) == 2 and re.search(r"\d{3,4}\s*[-\u2013]$", antes):    # 1804-12
+        return True
+    if re.match(r"\d", depois):                                             # 1556 dentro de 15566
+        return True
+    if re.match(r"/\s*\d", depois) or re.search(r"\d\s*/$", antes):          # fração: 13 13/16
+        return True
+    return False
+
+
+def expandir(trecho: str) -> list[int]:
+    out: list[int] = []
+    # só os números que vêm depois de um "l." — senão o "(cf." e o "e" viram lixo
+    trechos = re.findall(r"l\.\s?([\d,\s\u2013\u2014-]+?)(?=\s*(?:e\s+l\.|\)|$))", trecho) or [trecho]
+    for chunk in trechos:
+        for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", chunk):
+            if re.search(r"[\u2013\u2014-]", tk):
+                a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+                out += list(range(int(a), int(b) + 1))
+            else:
+                out.append(int(tk))
+    return out
+
+
+def achar_ficha() -> Path | None:
+    for cand in (
+        AQUI / "furtado-1959-formacao-economica-do-brasil.md",
+        AQUI / "material" / "PUBLICADO_furtado-1959-formacao-economica-do-brasil.md",
+        AQUI.parent / "soberania-social" / "furtado-1959-formacao-economica-do-brasil.md",
+    ):
+        if cand.exists():
+            return cand
+    return None
+
+
+def achar_extrato() -> Path | None:
+    for cand in (
+        AQUI / "FURTADO-1959.json",
+        AQUI / "material" / "FURTADO-1959.json",
+        Path.home() / "Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/FURTADO-1959.json",
+    ):
+        if cand.exists():
+            return cand
+    return None
+
+
+def main() -> int:
+    ficha = Path(sys.argv[1]) if len(sys.argv) > 1 else achar_ficha()
+    extrato = Path(sys.argv[2]) if len(sys.argv) > 2 else achar_extrato()
+    if not ficha or not ficha.exists():
+        print("FALHA — ficha não encontrada; passe o caminho como primeiro argumento.")
+        return 1
+    if not extrato or not extrato.exists():
+        print("FALHA — extrato não encontrado; passe o caminho como segundo argumento.")
+        return 1
+
+    blocos = json.load(open(extrato, encoding="utf-8"))["conteudo"]
+    por_linha = {b["linha"]: b.get("texto", "") for b in blocos}
+    max_linha = max(por_linha)
+
+    corpo = re.sub(r"^---\n.*?\n---\n", "", ficha.read_text(encoding="utf-8"),
+                   count=1, flags=re.S)
+    flat = lambda s: re.sub(r"[.,]", "", s)
+
+    conferidos = 0
+    achados: list[tuple[str, list[int], str]] = []
+    avisos: list[str] = []
+
+    for par in [p for p in corpo.split("\n\n") if len(p.strip()) > 80]:
+        # Segmenta pelas citações: cada trecho de texto é medido contra a citação que o FECHA.
+        # Procurar o número em qualquer citação do parágrafo esconderia troca de âncora.
+        pedacos: list[tuple[str, str]] = []
+        pos = 0
+        for m in CIT.finditer(par):
+            pedacos.append((par[pos:m.start()], m.group(0)))
+            pos = m.end()
+        if not any(c for _, c in pedacos):
+            continue
+        pedacos.append((par[pos:], [c for _, c in pedacos][-1]))   # cauda usa a última citação
+
+        for texto, citacao in pedacos:
+            linhas = {l for l in expandir(citacao) if 1 <= l <= max_linha}
+            if not linhas:
+                continue
+            if len(linhas) > FAIXA_MAXIMA and "cap." not in citacao:
+                avisos.append(f"faixa larga em \"{citacao.strip()}\": {len(linhas)} linhas "
+                              f"(acima de {FAIXA_MAXIMA} a citação deixa de ser âncora)")
+            citado = " ".join(por_linha.get(l, "") for l in sorted(linhas))
+            for m in list(NUM.finditer(texto)) + list(NUM_UNITARIO.finditer(texto)):
+                v = m.group(0)
+                if ANO.fullmatch(v) or _referencia(texto, m) or _calculo(texto, m):
+                    continue
+                if re.fullmatch(r"\d{1,3}", v) and int(v) in linhas:
+                    continue
+                conferidos += 1
+                if any(x in citado for x in _variantes(v)):
+                    continue
+                # vírgula perdida na extração: aceita só com [sic] declarado no ponto
+                if "," in v and v.replace(",", "") in citado and re.search(
+                        r"\[sic", texto[m.end():m.end() + 40], re.I):
+                    avisos.append(f"{v} (linhas {sorted(linhas)[:3]}): vírgula perdida no extrato, "
+                                  f"com [sic] declarado")
+                    continue
+                # Formato de milhar (11.200 -> 11200) é tipografia, não conteúdo: só isso é aceito
+                # sem pontuação. Vírgula decimal NÃO: "1,3" casando com "13 mil" é coincidência, não
+                # prova — e era por aí que o instrumento aprovava o que não devia.
+
+                if any(_palavra(citado, f) for f in _por_extenso(v)):
+                    continue
+                achados.append((v, sorted(linhas)[:5], re.sub(r"\s+", " ", texto)[:110]))
+
+    print(f"números afirmados conferidos: {conferidos} · "
+          f"que não aparecem nas linhas da SUA citação: {len(achados)}")
+    for v, ls, ctx in achados:
+        print(f"  - {v} (linhas {ls}): {ctx}")
+    for a in avisos:
+        print(f"  AVISO: {a}")
+    if achados:
+        print("\nFALHA — número afirmado sem lastro na linha citada para aquela cláusula.")
+        return 1
+    print("\nOK — todo número com forma de dado está na linha citada da sua própria cláusula.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+exec
+/bin/zsh -lc "rg -n -C 2 '6534|7502|6536|13 1[35]/16|332|5496|5501|cf\\. cap\\. l\\.|Números citados pelo autor' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md; rg -n 'variantes|CALCULO|flat\\(|FAIXA_MAXIMA|cap\\.' material/conferir_numeros.py; python3 conferir_pacote.py; python3 material/conferir_numeros.py material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md material/FURTADO-1959.json;" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 126ms:
+21-regime_de_custodia: pagina-de-original
+22-nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia. Ligada a conferencia contra o extrato, 45 citacoes caiam fora de l.9170 (extrato de 9.170 blocos, ultimos na p.266). Todas foram reancoradas com prova: 8 paragrafos pelo trecho literal entre aspas, 5 blocos estatisticos pelo proprio numero citado, localizado no extrato (series 8828-8835, 8938-8956, 9073-9082, 9085-9089, 9097-9105, 9110-9125, 9137-9139, 9164-9170). Zero citacao de linha fora do extrato; nenhuma marcacao † restante."
+23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu fração (1315/l6 por 13 15/16) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+24-limites_de_conferencia: "2026-12-04: o instrumento confere que a linha citada existe e que o trecho literal esta nela. Ele NAO garante que cada numero de cada clausula esteja na linha daquela clausula quando o paragrafo lista varios itens e traz uma citacao so ao fim — e o caso dos blocos numericos por capitulo. conferir_numeros.py mede isso e reporta candidatos; a conferencia definitiva desses blocos e por item, com o texto aberto."
+25:convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha — são 10 casos, todos em abertura ou fecho de capítulo, e o instrumento os reporta como classe separada, nunca como âncora."
+26-
+27-arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+--
+159-- a região mineira tinha renda média **menor** que a açucareira e mercado interno **maior**, porque a
+160-  renda era menos concentrada — e ainda assim seu **desenvolvimento endógeno foi "praticamente nulo"**,
+161:  por incapacidade técnica dos imigrantes, não por falta de mercado nem por decreto (cf. cap. l. 3098–3633);
+162-- o **ouro do Brasil** sustentou o tratado de Methuen, reduziu o efeito multiplicador sobre Portugal e
+163-  transferiu a procura para a Inglaterra, contribuindo para o **atraso relativo português** e para a
+--
+241-- Sem o êxito agrícola, Portugal dificilmente teria se mantido grande potência (cf. l. 492–496).
+242-
+243:**Números citados pelo autor.** Sem dados quantitativos próprios no corpo do capítulo. Nas notas de rodapé: os venezianos passaram a comprar pimenta em Lisboa "pela metade do preço" que pagavam aos árabes em Alexandria (cf. l. 513–514); a ocupação do Egito pelos turcos ocorreu "um quarto de século" depois da viagem de Vasco da Gama (cf. l. 510–511).
+244-
+245----
+--
+268-- "Sem grandes concentrações de capital, as terras praticamente não tinham valia econômica" (cf. l. 611–612).
+269-
+270:**Números citados pelo autor.** Em 1496, restrição da produção pelo governo português: "a terça parte desta já se encaminhava para os portos flamengos" (cf. l. 564–566). Nota do autor: Dom Manuel I fixou, em 1496, a produção máxima em 120 mil arrobas, "das quais 40 mil para Flandres, 16 mil para Veneza, 13 mil para Gênova, 15 mil para Chios e 7 mil para a Inglaterra" (cf. l. 670–672). Nota: os lucros da refinação alcançavam "aproximadamente a terça parte do valor do açúcar em bruto" (cf. l. 687–688). Nota: em Antuérpia, 13 refinarias por 1550, elevadas a 19 em 1556 (cf. l. 677–678).
+271-
+272----
+--
+291-- Os holandeses detinham entre "one-half and two-thirds of the carrying-trade" entre Brasil e Europa, conforme estimativa de comerciantes holandeses de 1622 (cf. l. 928–930).
+292-
+293:**Números citados pelo autor.** Exportações médias anuais da segunda metade do século XVII: "dificilmente alcança cinquenta por cento" dos picos em torno de 1650 (cf. l. 862–864). Preços: "não superavam a metade daqueles que haviam prevalecido na etapa anterior" (cf. l. 864–866); e "no terceiro quartel do século XVII os preços do açúcar estarão reduzidos à metade" (cf. l. 857–858). Renda real açucareira: "reduzida a um quarto" (cf. l. 866–867). Carrying trade holandês: entre metade e dois terços (cf. l. 928–930).
+294-
+295----
+--
+316-- A autonomia dos grupos dominantes setentrionais é condição política do desenvolvimento posterior (cf. l. 1379–1388).
+317-
+318:**Números citados pelo autor.** Barbados tinha "em 1634, 37.200 habitantes" de população europeia (cf. l. 1070). Nota: a companhia que primeiro colonizou a Virgínia "encerrou suas contas com mais de cem mil libras de prejuízo" (cf. l. 1115–1118). Nota: emigração espanhola estimada em cerca de 150 mil pessoas entre 1509 e 1790, contra cerca de 500 mil das ilhas britânicas só no século XVII (cf. l. 1106–1109). Nota: exportações do Canadá para a França — em 1715 as exportações valiam "à peine une valeur de 300.000 livres", e no auge não passavam de "1 300 000 livres" (cf. l. 1124–1127). Nota: estima-se que, dos que emigraram para os EUA antes de 1700, "pelo menos a metade da população europeia" era de servos temporários (cf. l. 1339–1341).
+319-
+320----
+--
+324-**Argumento do capítulo.** Este capítulo mostra a destruição de um sistema econômico por outro mais rentável. À medida que a agricultura tropical — sobretudo o fumo — se tornava êxito comercial, cresciam as dificuldades de abastecimento de mão de obra europeia (cf. l. 1135–1137); para as companhias, "a solução natural do problema estava na introdução da mão de obra africana escrava" (cf. l. 1138–1140). Na Virgínia, onde as terras não estavam todas divididas entre pequenos produtores, "a formação de grandes unidades agrícolas se desenvolveu mais rapidamente" (cf. l. 1140–1143). Surge assim "uma situação completamente nova no mercado dos produtos tropicais: uma intensa concorrência entre regiões que exploram mão de obra escrava de grandes unidades produtivas, e regiões de pequena propriedade e população europeia" (cf. l. 1144–1147). A baixa de preços que se segue "vem demonstrar a fragilidade de todo o sistema de colonização ensaiado naquelas regiões tropicais" (cf. l. 1147–1150).
+325-
+326:A primeira fase da colonização antilhana operava com uma divisão de tarefas implícita: "aparentemente se dava por assentado que ao Brasil cabia o monopólio da produção açucareira", reservando-se às Antilhas os demais produtos tropicais (cf. l. 1164–1166), divisão que derivava dos objetivos políticos de concentrar população europeia (cf. l. 1167–1170). Mas "esses objetivos políticos tiveram de ser abandonados sob a forte pressão de fatores econômicos" (cf. l. 1170–1171), pois o açúcar, "mais que qualquer outro" produto tropical, era incompatível com o sistema da pequena propriedade (cf. cap. l. 1161–1388).
+327-
+328-O fator exógeno que acelera tudo é a expulsão dos holandeses do Nordeste (cf. l. 1172–1175). Senhores da técnica de produção e aparelhados para fabricar equipamentos, eles se empenharam "firmemente em criar fora do Brasil um importante núcleo produtor de açúcar" (cf. l. 1175–1179), encontrando nas Antilhas francesas e inglesas situação tão favorável que preferiram "colaborar com os colonos dessas regiões a ocupar novas terras e instalar por conta própria a indústria" (cf. l. 1180–1183). A Martinica estava fragilizada pela baixa do fumo; as Antilhas inglesas, pela guerra civil nas ilhas britânicas e pelo isolamento da Metrópole (cf. l. 1183–1189). Os holandeses "não somente deram a necessária ajuda técnica, como também propiciaram crédito fácil para comprar equipamentos, escravos e terra" (cf. l. 1190–1192). Em pouco tempo se constituíram "nas ilhas poderosos grupos financeiros que controlavam grandes quantidades de terras e possuíam engenhos açucareiros de grandes proporções" (cf. l. 1192–1195).
+--
+343-- A periodização em três etapas da ocupação econômica da América (cf. l. 1288–1298).
+344-
+345:**Números citados pelo autor.** A conversão açucareira das Antilhas operou "menos de um decênio depois da expulsão dos holandeses do Brasil" (cf. l. 1195–1196). Em Barbados: população branca reduzida à metade, negra "mais que decuplicou no correr de dois decênios", e "a riqueza da ilha tinha aumentado quarenta vezes" (cf. l. 1203–1206). Nota: entre 1645 e 1667 os proprietários caíram de 11.200 small-holders para 745 donos de grandes estates, e os negros passaram de 5.680 a 82.023 (cf. l. 1412–1421).
+346-
+347----
+--
+371-- A imutabilidade da estrutura escravista, por eliminar tensões internas, é responsável pelo "atraso relativo da industrialização" (cf. l. 1660–1665).
+372-
+373:**Números citados pelo autor.** Não há série quantitativa própria no corpo do capítulo — apenas anos e datas dos tratados (1642, 1654, 1661, 1703, 1786, 1810, 1827, 1842, 1844). O dado numérico aparece em nota, sobre o tratado de 1810: "a tarifa para as importações procedentes desse país passara a ser 15% ad valorem, contra 24% para os demais países e 16% para Portugal" (cf. l. 1725–1727). Nota: a receita do governo central "se manteve estacionária em todo o período compreendido entre 1829-30 e 1842-43, e duplicou no" período seguinte (l. 2040–2041, frase truncada na extração). Nota: no tratado de 1786 os impostos sobre vinhos franceses caíram de 8 shillings e 3/4 pence para 4 shillings e 6 pence por galão imperial, e os portugueses de 4 shillings e 2 pence para 3 shillings, com importações francesas decuplicando no ano seguinte (cf. l. 1711–1718). Nota: entre os censos de 1594 e 1694 a população espanhola diminuiu 25 por cento (cf. l. 805–807).
+374-
+375----
+--
+394-- A sequência indígena→africano é explicada pela lógica da capitalização: trabalho incerto na instalação, trabalho eficiente na expansão (cf. l. 1802–1807).
+395-
+396:**Números citados pelo autor.** Sem dados quantitativos no corpo do capítulo; as cifras de produção e capital aparecem concentradas no capítulo VIII.
+397-
+398----
+--
+423-- A habilidade comercial (holandesa) coordenou produção e mercado e evitou a superprodução — a decisão econômica central estava fora da colônia (cf. l. 1904–1908).
+424-
+425:**Números citados pelo autor.**
+426-- Produção ao fim do século XVI: "muito provavelmente superava os dois milhões de arrobas", "umas vinte vezes maior" que a quota das ilhas do Atlântico, decuplicando no último quartel do século (cf. l. 1810–1815).
+427-- 120 engenhos, valor médio de 15 mil libras cada: capital de aproximadamente 1,8 milhão de libras (cf. l. 1816–1821).
+--
+453-Furtado antecipa e refuta uma leitura corrente: "A natureza puramente contábil do fluxo de renda, no setor açucareiro, tem induzido muita gente a supor que era essa uma economia de tipo semifeudal" (cf. l. 2111–2113). O feudalismo "é um fenômeno de regressão que traduz o atrofiamento de uma estrutura econômica", atrofiamento que resulta do isolamento e engendra queda de produtividade pela impossibilidade de usar divisão do trabalho já tecnicamente disponível (cf. l. 2113–2119). "Ora, a unidade escravista (...) pode ser apresentada como um caso extremo de especialização econômica. Ao inverso da unidade feudal, ela vive totalmente voltada para o mercado externo" (cf. l. 2119–2123). A similitude aparente deriva de pagamentos in natura, mas "ainda aqui há um total equívoco, pois na unidade escravista os pagamentos a fatores são todos de natureza monetária, devendo-se ter em conta que o pagamento ao escravo é aquele que se faz no ato de compra deste" (cf. l. 2123–2128). A tese é limpa: não é feudalismo, é capitalismo de plantation maximamente especializado e maximamente dependente.
+454-
+455:O desfecho trata do crescimento e da decadência. Com mercado externo absorvendo quantidades crescentes a preços adequados e oferta externa de trabalho elástica, "o sistema poderia crescer (...) até ocupar todas as terras disponíveis" (cf. l. 2134–2137) — e, como a rentabilidade permitia autofinanciar expansão mais rápida que a ocorrida, "o aumento da capacidade produtiva foi regulado com vistas a evitar um colapso , nos preços" (cf. l. 2144–2146). Mas "esse crescimento se realizava sem que houvesse modificações sensíveis na estrutura do sistema econômico" (cf. l. 2150–2152): "o crescimento da empresa escravista tendia a ser puramente em extensão" (cf. l. 2159–2160); "crescimento significava (...) ocupação de novas terras e aumento de importações. Decadência vinha a ser redução dos gastos em bens importados e na reposição da força de trabalho (...), com diminuição progressiva, mas lenta, no ativo da empresa" (cf. cap. l. 2162–2531). Daí a tese: "Não havia (...) nenhuma possibilidade de que o crescimento com base no impulso externo originasse um processo de desenvolvimento de autopropulsão" (cf. l. 2169–2171), porque "o mecanismo da economia, que não permitia uma articulação direta entre os sistemas de produção e de consumo, anulava as vantagens desse crescimento demográfico como elemento dinâmico do desenvolvimento econômico" (cf. l. 2173–2177). Por fim, a resistência da estrutura: a economia açucareira do Nordeste "resistiu mais de três séculos às mais prolongadas depressões, logrando recuperar-se sempre que o permitiam as condições do mercado externo sem sofrer nenhuma modificação estrutural significativa" (cf. l. 2205–2210); com os preços à metade e a concorrência antilhana, os empresários "fizeram o possível para manter um nível de produção relativamente elevado" (cf. l. 2213–2215), e o avanço da mineração, elevando o preço do escravo, reduziu a rentabilidade: "O sistema entrou, em consequência, numa letargia secular. Sua estrutura preservou-se, entretanto, intacta" (cf. l. 2218–2221).
+456-
+457-**Categorias e conceitos mobilizados.** Formação de capital; inversão criadora de renda monetária versus inversão de ativo; custos fixos; trabalho escravo como capital (e como bem durável de consumo); fluxo de renda unidade-exterior; identidade renda monetária = valor das exportações; renda de não-residentes; refutação da tese "semifeudal"; especialização extrema; crescimento em extensão versus desenvolvimento com autopropulsão; articulação produção-consumo; letargia secular com preservação estrutural.
+--
+465-- A estrutura resiste mais de três séculos preservando-se intacta nas depressões (cf. l. 2205–2221).
+466-
+467:**Números citados pelo autor.** Sem dados quantitativos próprios no corpo do capítulo. Referências numéricas qualitativas: o valor dos engenhos em operação "deveria pelo menos dobrar o capital importado sob a forma de equipamentos" (cf. l. 2013–2015); a economia açucareira do Nordeste "resistiu mais de três séculos às mais prolongadas depressões" (cf. l. 2207–2208); preços reduzidos à metade na segunda metade do século XVII (cf. l. 2211–2213); nota: no Brasil prevaleceu "uma visão de curto prazo nesta matéria, como se a escravidão fora negocio apenas para uma geração", em contraste com regiões dos EUA que se especializaram na criação de escravos (cf. l. 2225–2227).
+468-
+469----
+--
+483-**Argumento do capítulo.** Furtado começa por uma proposição sobre o mercado criado pelo açúcar, e não sobre a pecuária: alta rentabilidade e especialização extrema fazem da economia açucareira "uma economia de elevadíssimo coeficiente de importações", ainda que quase inexista fluxo monetário interno — o grau de comercialização, insiste, era muito elevado (cf. l. 2274–2280). A especialização não é vício, é prova: o empresário não desvia fatores para atividades secundárias porque a rentabilidade do açúcar o impede, e "a extrema especialização [...] constitui [...] uma contraprova de sua elevada rentabilidade" (cf. l. 2281–2288).
+484-
+485:Disso decorre a hipótese dinâmica do capítulo: um mercado de dimensões relativamente grandes deveria funcionar como fator dinâmico de outras regiões (cf. l. 2297–2300). Duas causas são nomeadas: os interesses criados dos exportadores portugueses e holandeses, com fretes excepcionalmente baixos nos barcos que iam buscar açúcar, e a "preocupação política de evitar o surgimento na colônia de qualquer atividade que concorresse com a economia" açucareira (cf. cap. l. 2301–2693).
+486-
+487-A contraprova é a comparação Nova Inglaterra/São Vicente (cf. l. 2309–2329). Nos dois casos os objetivos iniciais da colonização fracassaram e os sobreviventes se voltaram para atividades de baixa rentabilidade; mas a diferença de dotação de fatores fixou trajetórias distintas. A Nova Inglaterra foi para o mar, construiu embarcações e, quando surgiu o mercado antilhano, apareceu nele com barcos próprios — êxito que Furtado não atribui ao mérito puritano, e sim ao fato de a Inglaterra estar impedida de abastecer as Antilhas (cf. l. 2319–2329). São Vicente, com escassez de mão de obra maior, dedicou-se à caça ao índio, tornou-se sertanista e desenvolveu "em grau eminente a habilidade exploratório-militar" (cf. l. 2330–2342).
+--
+508-- O recrutamento de mão de obra se fez sobre o elemento indígena, e não sobre o escravo africano (cf. l. 2414–2419).
+509-
+510:**Números citados pelo autor.**
+511-- Renda total da economia criatória do Nordeste: não excederia 5% do valor da exportação de açúcar (cf. l. 2395–2398).
+512-- Exportação de couros no século XVII: "não seria muito superior a cem mil libras" (cf. l. 2399–2401).
+--
+546-- A involução atinge até as técnicas artesanais, com retrocesso nas formas de divisão do trabalho (cf. l. 2652–2656).
+547-
+548:**Números citados pelo autor.**
+549-- Duplicação da capacidade produtiva em dois anos no auge (cf. l. 2560–2561).
+550-- Hipótese de trabalho: exportação de 2 milhões de libras, potencial de inversão líquida de talvez 600 mil libras; gastos de reposição de mão de obra e equipamentos mais bens de consumo importados absorvendo 1,4 milhão; com preços do açúcar reduzidos à metade, não seria possível sequer manter a capacidade produtiva (cf. l. 2664–2671).
+--
+581-- A desvalorização cambial alivia o exportador de açúcar e penaliza as regiões sem exportação (cf. l. 2838–2844).
+582-
+583:**Números citados pelo autor.**
+584-- Simonsen: 20 milhões de libras em mercadorias subtraídas ao comércio lusitano (cf. l. 2693–2694).
+585-- Trezentos açorianos enviados ao Maranhão no segundo decênio do século XVII (cf. l. 2724–2726).
+--
+613-- Methuen só funcionou porque o ouro chegou quando o tratado entrou em vigor; o ouro brasileiro reforçou os bancos ingleses e transferiu o centro financeiro para Londres (cf. l. 3188, 3211, 3261, 3267).
+614-
+615:**Números citados pelo autor.**
+616-- População de origem europeia "decuplicou no correr do século da mineração" (cf. l. 2930–2931); lavra grande com cem ou mais escravos, mínima com um escravo (cf. l. 2959–2964).
+617-- Dezenas de milhares de mulas por ano do Rio Grande do Sul (cf. l. 3019–3020).
+--
+648-- A inexistência de um núcleo manufatureiro em Portugal «é que valeu a Portugal transformar-se numa dependência agrícola da Inglaterra» (l. 3229–3230).
+649-
+650:**Números citados pelo autor.**
+651-- Exportação de ouro: máximo de cerca de 2,5 milhões de libras em torno de 1760; menos de 1 milhão em 1780; apogeu 1750–1760 em torno de 2 milhões de libras (cf. l. 3082–3088).
+652-- Estimativa da renda anual da economia mineira: não superior a 3,6 milhões de libras no auge, com coeficiente de importações 0,5 e quatro quintas partes do ouro como renda interna (cf. l. 3088–3093).
+--
+658-## Capítulo XV — Regressão econômica e expansão da área de subsistência
+659-
+660:**Argumento do capítulo.** O ponto de partida é a ausência de formas permanentes de atividade econômica nas regiões mineiras, à exceção de alguma agricultura de subsistência (cf. l. 3311–3313). Como a produção diminui, "as maiores empresas se iam descapitalizando e desagregando"; a reposição de mão de obra escrava torna-se impossível e empresários de lavras regridem a faiscadores (cf. l. 3314–3318). O mecanismo psicológico completa o econômico: "a ilusão de que uma nova descoberta poderia vir a qualquer momento induzia o empresário a persistir na lenta destruição de seu ativo, em vez de transferir algum saldo liquidável para outra atividade" (cf. l. 3320–3323). A expectativa de descoberta funciona como custo de oportunidade zero e impede a realocação: rigidez de expectativas, não de preços.
+661-
+662:O contrafactual é a Austrália, "três quartos de século depois": lá o desemprego causado pelo colapso da produção de ouro foi "o ponto de partida da política protecionista que tornou possível a precoce industrialização" (cf. l. 3326–3340). O contraste é de estrutura social e de técnica, não de recursos: os setores lanífero e agrícola australianos haviam introduzido técnicas poupadoras de mão de obra e, por isso, a liberação de trabalhadores criou uma consciência clara de que só a industrialização resolveria o problema estrutural.
+663-
+664-No Brasil, o cativeiro absorve o choque: "a existência do regime de trabalho escravo impediu [...] que o colapso da produção de ouro criasse fricções sociais de maior vulto" (cf. l. 3341–3345). A perda recai sobre os que imobilizaram capital em escravos e viam sua rentabilidade declinar. A diferença com o açúcar é precisa: a economia açucareira defendia até certo ponto sua rentabilidade conservando produção relativamente elevada; na mineração "a rentabilidade tendia a zero e a desagregação das empresas produtivas era total" (cf. l. 3346–3352).
+--
+668-**Categorias e conceitos mobilizados.**
+669-- Descapitalização lenta e desagregação da empresa (cf. l. 3314–3318)
+670:- Expectativa de descoberta como bloqueio à realocação de capital (cf. l. 3320–3323)
+671:- Contrafactual analítico (Austrália) como método de exposição (cf. l. 3326–3340)
+672-- Escravidão como amortecedor social do ajustamento (cf. l. 3341–3345)
+673-- Involução urbana e dispersão em economia de subsistência (cf. l. 3352–3357)
+674-- Atrofiamento da economia monetária (cf. l. 3360–3362)
+675:- Tecnologia poupadora de mão de obra como condição da reação industrializante (cf. l. 3332–3337)
+676-
+677-**Achados com âncora.**
+678-- A diferença decisiva com o açúcar é que na mineração a rentabilidade tende a zero, sem defesa possível da capacidade instalada (cf. l. 3346–3352).
+679-- O cativeiro converte um choque de desemprego em desvalorização de ativo, evitando a politização do problema (cf. l. 3341–3345).
+680:- A unidade mineira era móvel e sem capital fixo relevante, o que acelera a desagregação em vez de permitir reconversão (cf. l. 2969, 2973, 3311, 3324).
+681-- A região mineradora torna-se, depois da ruína, um dos principais núcleos demográficos do país (cf. l. 3357–3360).
+682-- Furtado classifica o caso brasileiro como o mais rápido e completo caso americano de involução de um sistema com população de origem europeia (cf. l. 3366–3369).
+683-
+684:**Números citados pelo autor.**
+685-- Austrália: população de 438 mil em 1851 para 1.168.000 em 1861 (cf. l. 3374–3376).
+686-- Rebanho ovino australiano: de 16 para 20 milhões entre 1850 e 1860 (cf. l. 3388–3389); exportação de lã de £1.995.000 para £4.025.300 (cf. l. 3390); área cultivada dobrando em oito anos (1850–58) (cf. l. 3390–3391).
+--
+712-- A euforia de 1808 é atribuída a circunstância política, não a mudança estrutural (cf. l. 3474–3478).
+713-
+714:**Números citados pelo autor.**
+715-- Exportações: cerca de 5 milhões de libras em torno de 1760; média pouco acima de 3 milhões nos últimos 25 anos do século (cf. l. 3401–3403).
+716-- Ouro: pouco mais de meio milhão de libras no período (cf. l. 3406–3407); população acima de 3 milhões (cf. l. 3407–3408); renda per capita não superior a 50 dólares atuais, com população livre de 2 milhões (cf. l. 3409–3411).
+--
+749-- O café aparece como fator de estabilização política antes de ser tema de análise econômica (cf. l. 3674–3680).
+750-
+751:**Números citados pelo autor.**
+752-- Tratados de 1810; independência em 1822; acordo de 1827; 1831 (cf. l. 3556–3567).
+753-- Tarifa uniformizada em 15% ad valorem (cf. l. 3648); imposto de 8% ad valorem sobre exportações (cf. l. 3746–3747).
+--
+785-- A divergência Hamilton/Cairu é explicada pela base social de cada um, não pela doutrina (cf. l. 3848–3859).
+786-
+787:**Números citados pelo autor.**
+788-- Tarifa americana de 1789: 5% para tecidos de algodão; média de 8,59% para todas as mercadorias (cf. l. 3834–3836); 17,5% para tecidos em 1808 (cf. l. 3837–3838).
+789-- Lei de Massachusetts de 1655 (cf. l. 3887); três quartas partes do comércio em barcos próprios antes da independência (cf. l. 3893–3895).
+--
+818-- A renda per capita da época seria "mais baixa do que em qualquer período da colônia" (cf. l. 4151–4153).
+819-
+820:**Números citados pelo autor.**
+821-- Taxa anual de crescimento do valor em libras das exportações: 0,8% (cf. l. 4083); população: ~1,3% a.a. [sic: o extrato traz «13 por cento»] (cf. l. 4084).
+822-- Açúcar: +24% em valor entre 1821-30 e 1841-50 (1,1% a.a.) (cf. l. 4092–4094); algodão: reduzido à metade (cf. l. 4094–4095); couros e peles: -12% (cf. l. 4095); fumo: estacionário (cf. l. 4096).
+--
+849-- Ao fim do terceiro quartel do século, a economia cafeeira já podia "autofinanciar sua extraordinária expansão subsequente" (cf. l. 4420–4425).
+850-
+851:**Números citados pelo autor.**
+852-- Exportações cubanas de açúcar: 20 mil toneladas em fins do século anterior → mais de 300 mil em meados do XIX, "o triplo das vendas do Brasil na mesma época" (cf. l. 4254–4257).
+853-- Queda dos preços do algodão: a "menos da terça parte", estável nesse patamar desde o terceiro decênio do século (cf. l. 4270–4273).
+--
+876-- O recrutamento interno não evoluiu apesar da gravidade do problema (cf. l. 4619–4622).
+877-
+878:**Números citados pelo autor.**
+879-- Escravos em 1850: "talvez não alcançasse 2 milhões" (cf. l. 4465–4466).
+880-- Censo de 1872: ~1,5 milhão de escravos (cf. l. 4469–4470).
+--
+906-- A imigração em massa só se tornou possível quando o Estado assumiu o transporte (1870) e o fazendeiro o primeiro ano e a terra de subsistência (cf. l. 4859–4867).
+907-
+908:**Números citados pelo autor.**
+909-- Vergueiro: 80 famílias em Limeira (1852); mais de 2 mil pessoas até 1857 (cf. l. 4802–4805).
+910-- Imigrantes europeus entrando em São Paulo: 13 mil nos anos 70, 184 mil no decênio seguinte, 609 mil no último decênio do século (cf. l. 4889–4891).
+--
+937-- Nota 122: a expansão seringueira levou à criação do Território do Acre, anexado mediante indenização à Bolívia de 2 milhões de libras e construção da ferrovia Madeira-Mamoré (cf. l. 5159–5166).
+938-
+939:**Números citados pelo autor.**
+940-- Cacau (exportação anual média): 2.900 toneladas nos anos 40; 3.500 no decênio seguinte; 3.300 nos anos 60 (cf. l. 4938–4941).
+941-- Borracha (toneladas/ano): 460 nos anos 40; 1.900 no decênio seguinte; 3.700 nos anos 60 (cf. l. 4945–4947).
+--
+968-- Nota 126: o tratado de reciprocidade Cuba–EUA concedeu redução de 20% na tarifa americana ao açúcar cubano (cf. l. 5381–5383).
+969-
+970:**Números citados pelo autor.**
+971-- Nota 125: 3 milhões de libras de garantia de juros (1875); cinquenta usinas em dez anos (cf. l. 5377–5379).
+972-- Nota 126: 20% de redução tarifária para o açúcar cubano (cf. l. 5383).
+--
+979-O capítulo então divide o país em três sistemas (açúcar/algodão + subsistência; subsistência do Sul; café) e mais duas regiões (Bahia e Amazônia), e faz o que hoje chamaríamos de contabilidade regional. No Nordeste: população dos oito estados a 1,2% a.a. = +80% no meio século, contra +54% da renda real exportadora (cf. l. 5439–5444); qualquer combinação de hipóteses (crescimento igual, transferência de população para a subsistência) leva a queda da renda per capita, pois "para que não houvesse redução na renda per capita da região, teria sido necessário que aumentasse substancialmente a produtividade no setor de subsistência, o que obviamente é uma hipótese inadmissível" (cf. l. 5448–5462). Conclusão: "cabe admitir que houve declínio na renda per capita desse sistema" (cf. l. 5463–5464).
+980-
+981:No Sul, o mecanismo é inverso e precioso: a subsistência se beneficiou *indiretamente* da exportação, porque encontrou "um mercado dentro do país capaz de absorver seus excedentes", permitindo "expandir a faixa monetária" (cf. l. 5466–5471). O caso paranaense da erva-mate é duplo: os colonos do interior dividem tempo entre subsistência e extração; os do litoral se beneficiam do mercado urbano cujo "impulso primário" vinha das exportações (cf. l. 5471–5481). No Rio Grande do Sul, o charque reintegrou a pecuária à economia nacional (cf. l. 5482–5487). O dado demográfico fecha: 127% de crescimento (3,0% a.a.) contra 1,2% do Nordeste, e aplicado ao meio século, 332% — próximo dos 396% do setor exportador, "mesmo que não se houvesse registrado nenhum aumento da renda per capita" (cf. l. 5493–5505 e l. 5520–5524).
+982-
+983-Na região cafeeira, a análise é a mais refinada: população total a 2,2% a.a., mas os estados antigos (RJ, MG) a 1,6% e os novos (ES, SP) a 3,6% — "o desenvolvimento da região cafeeira se realizou... com transferência de mão de obra das regiões de mais baixa produtividade... para outras de mais alta produtividade. Ou seja, um processo inverso ao ocorrido no Nordeste" (cf. l. 5520–5536). Com café +341% em quantidade e +91% em preços, a renda real do café cresceu 4,5% a.a. e a per capita 2,3% a.a. (cf. l. 5545–5550).
+--
+996-- A causa do atraso está no retrocesso dos três quartos de século anteriores, não no ritmo dos últimos cem anos (cf. l. 5654–5659).
+997-
+998:**Números citados pelo autor.**
+999-- Quantum das exportações: +214%; preços de exportação: +46%; preços de importação: -8%; termos de intercâmbio: +58%; renda real do setor exportador: +396% (cf. l. 5396–5407).
+1000-- Açúcar: +33% quantidade, preços -11%; algodão: +43% quantidade, preços +32%; renda real conjunta +54% (cf. l. 5414–5420).
+1001-- Nordeste (oito estados): 1,2% a.a. → +80% no meio século (cf. l. 5439–5443).
+1002:- Sul (RS, SC, PR, MT): +127% entre 1872 e 1900, ou seja, 3% ao ano; aplicada ao meio século, a taxa dá +332% — é o próprio Furtado quem faz a conta (cf. l. 5496–5501); para a taxa de 3,0% atribuída à região sul no conjunto, ver l. 5520–5524.
+1003-- Café (ES, RJ, MG, SP): 2,2% a.a.; RJ+MG 1,6%; ES+SP 3,6%; café +341% quantidade e +91% preços → renda real 4,5% a.a., per capita 2,3% a.a. (cf. l. 5520–5550).
+1004-- Bahia: 13% da população em 1872; cacau 1,5% das exportações nos anos 90; fumo +361% quantidade, +41% preços; cacau+fumo de 151 mil para 1.057.000 libras (cf. l. 5553–5570); população baiana 1,5% a.a.; Amazônia 2,6% a.a. (cf. l. 5522–5524).
+--
+1028-- Os ganhos de produtividade do café eram de preços, não físicos (cf. l. 5840–5843).
+1029-
+1030:**Números citados pelo autor.** Sem dados quantitativos neste capítulo (o capítulo é analítico; os números aparecem nos capítulos precedente e seguinte).
+1031-
+1032-## Capítulo XXVII — A tendência ao desequilíbrio externo
+--
+1055-- Nota 142: o serviço dos capitais estrangeiros subiu de 9,4% das exportações (1861-64) para 12,1% (1890-92); em 1886-89 a entrada de capitais foi 14,3% contra 14,6% de serviço; em 1876-85, 5,3% contra 12,2% (cf. l. 6103–6117).
+1056-
+1057:**Números citados pelo autor.**
+1058-- Nota 142: 9,4% (1861-64) → 12,1% (1890-92); 1886-89: entrada 14,3% vs. serviço 14,6%; 1876-85: 5,3% vs. 12,2% (cf. l. 6106–6117).
+1059-- Nota 143: paridade do mil-réis de 67 pence na independência, reduzida a 43½ pence em 1833 e 27 pence em 1846; nos anos 90, inferior a 20 em nove anos (cf. l. 6379–6389).
+--
+1082-- Paralisar a produção de café seria a maior de todas as perdas, dada a imobilização e a ausência de uso alternativo do trabalho (cf. l. 6333–6358).
+1083-
+1084:**Números citados pelo autor.**
+1085-- Exemplo cambial: saca a 25 dólares → 200 cruzeiros (câmbio de 8); queda de 40% no preço (15 dólares); dólar a 12 cruzeiros → 180 cruzeiros; perda em moeda nacional de 10% (cf. l. 6261–6275).
+1086-- Metade das importações brasileiras no fim do XIX/começo do XX era de alimentos e tecidos (cf. l. 6288–6290).
+--
+1096-**Argumento do capítulo.** Furtado abre-o invertendo a pergunta habitual: não "por que a moeda se deprecia?", mas "quem paga a depreciação?". A depreciação cambial, tal como operou no Brasil da Primeira República, é um mecanismo de transferência de renda que assume várias formas simultâneas. Há transferência entre o setor de subsistência e o exportador, porque os preços que o setor de subsistência paga pelo que importa crescem relativamente aos preços que o exportador paga pelos produtos de subsistência (cf. l. 6406–6410); há transferências internas ao próprio setor exportador, pois os assalariados rurais recebem em moeda a maior parte do salário e consomem artigos importados ou semimanufaturados com matéria-prima importada (cf. l. 6411–6416). Os núcleos mais prejudicados, contudo, são as populações urbanas: vivendo de ordenados e salários e consumindo grande quantidade de artigos importados, inclusive alimentos, têm o salário real diretamente afetado pela taxa cambial (cf. l. 6416–6420). O mecanismo é, portanto, duplamente regressivo — quem ganha são os que detêm receita em divisas, quem perde são os que vivem de renda monetária fixa.
+1097-
+1098:O segundo vetor do efeito regressivo é fiscal. O imposto de importação, base da receita do governo central, era cobrado a uma taxa de câmbio fixa (cf. l. 6423–6424). Depreciando-se a moeda, a importância ad valorem do imposto cai, e Furtado desdobra o efeito em dois: a redução real do gravame é maior justamente para os artigos que pagavam mais imposto, isto é, para os bens de consumo das classes de altas rendas (cf. l. 6425–6429); e a redução relativa das receitas obrigava o governo a emitir, e as emissões funcionavam como imposto altamente regressivo, pois incidiam particularmente sobre as classes assalariadas urbanas (cf. cap. l. 6429–7389). Ao mesmo tempo, a queda do valor em ouro da receita tornava mais pesado o serviço da dívida externa, forçando nova emissão de papel-moeda (cf. l. 6434–6440). Estabelece-se então, nas palavras do autor, uma "íntima conexão" entre empréstimos externos, déficits orçamentários, emissões e desequilíbrios da conta corrente — todos acoplados pelas flutuações do câmbio (cf. l. 6448–6452). É a primeira formulação completa, no livro, do circuito que reaparecerá em 1930 e na guerra: a depressão externa se transforma internamente em processo inflacionário (cf. cap. l. 6453–7426).
+1099-
+1100:A política monetária imperial agrava o quadro pela via oposta. Entre 1880 e 1889 o papel-moeda em circulação caiu de 216 para 197 mil contos, enquanto o comércio exterior crescia de 411 para 477 mil contos — num período em que a escravidão era substituída pelo trabalho assalariado e entravam cerca de 200 mil imigrantes (cf. l. 6475–6481). O sistema monetário, destituído de elasticidade, era "totalmente inadequado para uma economia baseada no trabalho assalariado" (cf. l. 6482–6488). A incapacidade imperial de resolver moeda e mão de obra reflete divergências crescentes de interesses regionais, até então inexistentes (cf. l. 6499–6509). A República, como "movimento de reivindicação da autonomia regional" (cf. l. 6521–6522), transfere aos estados o comando da política econômico-financeira; a reforma de 1888, aplicada pelo governo provisório, concede emissão a inúmeros bancos regionais e provoca uma "febril atividade econômica" (cf. l. 6525–6531). A taxa média de câmbio desce de 26 d. em 1890 para 13 15/16 em 1893 e alcança 8 7/32 ao fim do decênio (cf. l. 6534–6536).
+1101-
+1102-O desfecho do capítulo é político, e é o que interessa ao eixo: a depreciação criou "forte pressão sobre as classes assalariadas, particularmente nas zonas urbanas" (cf. l. 6537–6540) e essa pressão "não é alheia à intranquilidade social e política" da época, com levantes militares e intentos revolucionários (cf. l. 6540–6544). A política de Murtinho a partir de 1898 reflete "um novo equilíbrio de forças" (cf. l. 6544–6545), e os exportadores passam a enfrentar resistência organizada da classe média urbana, dos assalariados urbanos e rurais, dos produtores do mercado interno, das empresas estrangeiras de serviços públicos e dos nascentes grupos industriais, "mais interessados em aumentar a capacidade produtiva [...] que em proteção adicional" (cf. l. 6554–6561). A descentralização deu flexibilidade aos interesses agrícola-exportadores, mas a ascensão de grupos cujas rendas "não derivavam da propriedade" reduziu o controle destes sobre o governo central, inaugurando o período de tensões entre os dois níveis de governo (cf. l. 6563–6572). Aí está, em germe, a coalizão urbano-industrial que se articula em 1930.
+--
+1106-**Achados com âncora.**
+1107-- A depreciação cambial transfere renda do setor de subsistência e dos assalariados urbanos para o exportador, e os núcleos mais prejudicados são as populações urbanas (cf. l. 6406–6420).
+1108:- O imposto de importação a câmbio fixo protege as rendas altas (bens de maior gravame) e força emissão que recai sobre assalariados: regressividade dupla (cf. cap. l. 6425–7389).
+1109-- O sistema monetário imperial era incompatível com o trabalho assalariado: meio circulante caiu enquanto o comércio exterior crescia (cf. l. 6475–6483).
+1110-- A pressão sobre os assalariados urbanos liga-se diretamente à intranquilidade social e aos levantes da Primeira República (cf. l. 6537–6544).
+1111-- Os nascentes grupos industriais se sentiam prejudicados com a depreciação porque queriam baratear equipamentos importados, não proteção (cf. l. 6558–6561).
+1112-
+1113:**Números citados pelo autor.** Papel-moeda em circulação: 216 → 197 mil contos, entre 1880 e 1889 (cf. l. 6475–6476); comércio exterior: 411 → 477 mil contos, no mesmo período (cf. l. 6477–6478); cerca de 200 mil imigrantes entraram no país (cf. l. 6480); notas de bancos ≈ 20% do meio circulante nos anos oitenta (cf. l. 6486); câmbio médio: 26 d. (1890) → 13 15/16 (1893) [sic: o extrato traz «1315/l6»] → 8 7/32 (fim do decênio) (cf. l. 6534–6536); exportações: 26 milhões de libras em 1896-99 → 37 milhões em 1900-03 (cf. l. 6549–6550); imposto fixado a 27 d./mil-réis, reforma Belisário a 24 d. em 1886 (cf. l. 6574–6575 e l. 6581–6582); relação receita/exportações: 0,72 → 0,49 entre os decênios (cf. l. 6592–6593); receita ordinária = 80% da despesa nos anos noventa, contra 88% nos oitenta (cf. l. 6597–6599).
+1114-
+1115----
+--
+1136-- A conversibilidade do fim dos anos vinte foi subproduto da defesa do café e serviu à fuga de capitais em 1929 (cf. l. 6902–6908).
+1137-
+1138:**Números citados pelo autor.** Produção: 3,7 milhões de sacas (1880-81) → 5,5 (1890-91) → 16,3 milhões (1901-02), sacas de 60 kg (cf. l. 6634–6637); preço médio da saca exportada: 4,09 libras (1896) e 2,91 (1896, conforme o texto) → 1,48 libra (1899) (cf. l. 6673–6678); controle de três quartas partes da oferta mundial (cf. l. 6659); PNB dos EUA: 103,6 → 152,7 bilhões de dólares (1920-1929, preços constantes), renda per capita +35% (cf. l. 6866–6870); consumo ≈ 12 libras por habitante; preço ao consumidor ≈ 47 centavos/libra (cf. l. 6870–6873); estoques 1927-29: 1,2 milhão de contos ≈ 24 bilhões de cruzeiros a preços de 1950 (cf. l. 6874–6878); estoques > 10% do produto territorial bruto em 1929 (cf. l. 6878–6879); paridade de 0,200 g de ouro fino por mil-réis = 5 115/128 d. (cf. l. 6963–6965); notas não conversíveis de 2,543 milhões de contos e conversíveis de 848 mil contos em 1929 (cf. l. 6970–6972); reservas de ouro: 31.100.000 libras em setembro de 1919, zeradas em dezembro de 1930 (cf. l. 6973–6975).
+1139-
+1140----
+--
+1152-A segunda metade demonstra a inelasticidade da procura e o efeito macroeconômico. O preço do café atravessou os anos trinta alheio à recuperação de 1934, enquanto o açúcar subiu 140% e o cobre mais de 100% entre 1933 e 1937 (cf. l. 7096–7108). O consumo per capita norte-americano ficou praticamente imóvel — 13,1 libras em 1937, 13,9 em 1931, 12,5 em 1933 (cf. l. 7125–7129). Daí a conclusão central: "o preço do café é condicionado fundamentalmente pelos fatores que prevalecem do lado da oferta" (cf. l. 7109–7112).
+1153-
+1154:Mas o efeito maior foi involuntário. Ao garantir preços mínimos remuneradores, mantinha-se o nível de emprego na economia exportadora e, indiretamente, nos setores de mercado interno; evitando a contração da renda monetária do exportador, reduziam-se os efeitos do multiplicador de desemprego (cf. l. 7130–7139). Como a produção cresceu (colheita máxima de todos os tempos em 1933), a renda global dos produtores caiu menos que os preços (cf. l. 7139–7143). Furtado formaliza com um exemplo numérico: multiplicador 3, setor autônomo de subsistência = 40% da renda; o caso (c) — preço cortado pela metade com quantidade +20% — resulta em queda de 24% da renda global, enquanto o caso (d) — produção cortada em 50% para defender preços, com queda de preço de apenas 25% — produz contração de 37,5%, "a maior de todas" (cf. l. 7163–7188). O caso (c) reflete a experiência brasileira (cf. l. 7189–7192). A renda monetária brasileira caiu entre 25 e 30% entre 1929 e o fundo da crise, contra mais de 50% nos EUA, onde a baixa de preços acarretava enorme desemprego (cf. l. 7192–7201). "Estávamos, em verdade, construindo as famosas pirâmides que anos depois preconizaria [Keynes]" (cf. cap. l. 7201–8285).
+1155-
+1156-O fecho é a tese do capítulo em forma de balanço de inversões. Em 1929 as inversões líquidas eram de cerca de 2,3 milhões de contos; em 1931 caíram a 300 mil contos, mas acumulavam-se 1 milhão de contos de estoques — logo, a redução foi "de 2,3 para 0,3 e sim para 1,3", mais de 7% do produto líquido (cf. l. 7211–7222). Em 1933, 1 milhão de contos de inversões + 1,1 milhão de estoques = 2,1 milhões, ou 10% do produto líquido, contra 9% em 1929: "o impulso de que necessitava a economia para crescer já havia sido recuperado" (cf. l. 7224–7236). E, decisivamente, "a recuperação da economia brasileira, que se manifesta a partir de 1933, não se deve a nenhum fator externo, e sim à política de fomento seguida inconscientemente no país" (cf. l. 7237–7241). O capítulo distingue ainda estoque financiado externamente (sem inversão líquida, pois a dívida no exterior compensava a acumulação interna) do estoque financiado por crédito interno, que criava renda: injetar 1 bilhão de cruzeiros em 1931 compensou a queda de 2 bilhões nos gastos dos inversionistas (cf. l. 7242–7261).
+--
+1166-- Em 1931, com estoques, a inversão efetiva foi 1,3 milhão de contos, não 0,3 (cf. l. 7215–7222).
+1167-
+1168:**Números citados pelo autor.** Preço internacional: 22,5 → 8 centavos/libra (set/1929 a set/1931) (cf. l. 7017–7019); preço ao consumidor nos EUA: 47,9 → 32,8 centavos/libra (cf. l. 7023–7025); queda do preço internacional de 60% e depreciação cambial de 40% (cf. l. 7033–7035); volume físico exportado +25% (1929-1937) (cf. l. 7044–7046); um terço da produção não colhida entre 1931 e 1939 (cf. l. 7147–7149); açúcar +140% e cobre pouco mais de 100% (1933-1937) (cf. l. 7105–7107); consumo per capita: 13,1 libras (1937), 13,9 (1931), 12,5 (1933) (cf. l. 7128–7129); preço ao consumidor: 25,5 centavos (1937) vs. 26,4 (1933) (cf. l. 7124–7125); multiplicador = 3 (cf. l. 8211, l. 8392–8398); casos (b) −30%, (c) −24%, (d) −37,5% (cf. l. 7177–7188); renda monetária brasileira −25 a −30%, EUA > −50% (cf. l. 7192–7196); inversões líquidas: 2,3 milhões de contos (1929) → 300 mil contos (1931) → 1 milhão (1933), com estoques de 1 milhão em 1931 e 1,1 milhão em 1933 (cf. l. 7211–7230); 2,3 = 9% do produto líquido em 1929; 2,1 = 10% em 1933 (cf. l. 7232–7235); saca exportada: 4,71 libras (1929) → 1,80 (1932-34), −62%; em mil-réis 192 → 145, −25%; triênio seguinte 1,29 libra e 159 mil-réis (cf. l. 7274–7279); produção exportável média: 21,3 milhões de sacas (1925-29), 27,7 (1930-34), 22,6 milhões (1935-39) (cf. l. 7290–7292).
+1169-
+1170----
+--
+1176-Tudo muda quando a acumulação passa a ser financiada por expansão de crédito. Criando-se 1 bilhão de cruzeiros em meios de pagamento e obtendo-se 3 bilhões de renda final, com coeficiente de importações de 0,33, seria necessário importar 33 centavos por cruzeiro de renda criada — e "não haveria evidentemente nenhuma possibilidade" de cobrir isso, pois as divisas da exportação mal bastavam para as importações induzidas por elas próprias, e as partidas rígidas da balança e a fuga de capitais agravavam a situação (cf. l. 7333–7348). A correção se fazia "à custa de forte baixa no poder aquisitivo externo da moeda", que elevava o preço dos importados e comprimia o coeficiente (cf. l. 7349–7364). Entre 1929 e 1931 o poder de compra externo do cruzeiro caiu cerca de 50% mais do que o interno (cf. l. 7365–7368). A frase-chave: "ao corrigir o desequilíbrio externo não se conseguia mais que transformá-lo em desequilíbrio interno" (cf. l. 7375–7377).
+1177-
+1178:O passo seguinte é a medição do deslocamento. Entre 1929 e o fundo da depressão a renda monetária caiu 25-30%, o índice de preços dos importados subiu 33% e o quantum das importações caiu mais de 60%; o valor das importações baixou de 14% para 8% da renda territorial bruta, e a oferta interna passou a atender parte da procura antes coberta por importações (cf. l. 7382–7392). Com a procura interna mais firme que a externa, "o setor que produzia para o mercado interno passa a oferecer melhores oportunidades de inversão que o setor exportador", criando "a preponderância do setor ligado ao mercado interno no processo de formação de capital" (cf. l. 7394–7401). A cafeicultura, em regime de destruir um terço do que produzia, afugentava capitais: a capacidade produtiva dos cafezais caiu à metade nos quinze anos seguintes (cf. l. 7402–7408). Parte desses capitais foi absorvida pelo algodão, cujo preço mundial foi sustentado em benefício dos produtores norte-americanos: em 1934 o valor da produção algodoeira equivalia a 50% do valor da produção cafeeira, contra menos de 10% em 1929 (cf. cap. l. 7408–8529).
+1179-
+1180-O núcleo analítico do capítulo — e o que sustenta a tese do subdesenvolvimento — é a demonstração de que a indústria cresceu "por dentro". A produção industrial, voltada integralmente ao mercado interno, caiu menos de 10% na depressão e recuperou o nível de 1929 já em 1933 (cf. l. 7420–7424). Sem poder importar equipamentos (mais caros pela depreciação), a primeira fase da expansão veio do "aproveitamento mais intenso da capacidade já instalada" — a indústria têxtil cresceu sem expandir capacidade —, o que elevou a rentabilidade e gerou, dentro da própria indústria, os fundos para sua expansão posterior (cf. l. 7438–7450). Somou-se a compra de equipamentos de segunda mão a preços muito baixos de fábricas fechadas em países mais atingidos (cf. l. 7450–7455). E, crucialmente, a procura de bens de capital cresceu exatamente quando a importação era mais precária, quebrando o círculo em que esse tipo de indústria não se instala em economia dependente (cf. l. 7456–7475). Prova: a produção de ferro, aço e cimento já era 60% maior em 1932 que em 1929, quando as importações de bens de capital tinham caído a pouco mais da quinta parte; em 1935 as inversões líquidas superaram 1929 com apenas 50% das importações de bens de capital daquele ano (cf. l. 7476–7491).
+--
+1194-- A economia "comprometeu partes fundamentais de seu mecanismo" e perdeu o câmbio como instrumento de ajuste (cf. l. 7619–7629).
+1195-
+1196:**Números citados pelo autor.** Multiplicador 3; coeficiente de importações 0,33; 1 bilhão de cruzeiros → 3 bilhões de renda (cf. l. 7316–7341); queda do poder de compra externo 50% maior que a interna (1929-1931) (cf. l. 7365–7368); renda monetária −25 a −30%; preços de importados +33%; importações de 14% para 8% da renda (cf. l. 7385–7391); algodão: 50% do valor da produção cafeeira em 1934 contra menos de 10% em 1929 (cf. cap. l. 7415–8529); produção industrial −10% na depressão, recuperada em 1933 (cf. l. 7422–7424); ferro/aço/cimento +60% em 1932 sobre 1929; importações de bens de capital a cerca de 1/5 (cf. l. 7476–7481); 1935: inversões líquidas acima de 1929 com 50% das importações de bens de capital (cf. l. 7481–7485); importações 1937: 23% abaixo de 1929 (cf. l. 7498–7500); produção agrícola 7,5 → 7,8 bilhões de cruzeiros; exportação 5,5 → 4,5; participação 70% → 57% (cf. l. 7504–7509); indústria +50%, primária de mercado interno +40%, renda nacional +20% e per capita +7% (1929-1937) (cf. l. 7513–7519); tecidos de algodão: 448 → 689 (1933) → 915 milhões de metros (1936) (cf. l. 7637–7639).
+1197-
+1198----
+--
+1217-- A ausência de capacidade ociosa em 1939 explica a rapidez da inflação brasileira frente a outros países (cf. l. 7930–7946).
+1218-
+1219:**Números citados pelo autor.** Câmbio fixado em 20 cruzeiros por dólar, contra 15 na hipótese de valorização (cf. l. 7758–7759); preços de exportação +75% (1937-1942) e quantum −25% (cf. l. 7755–7758); importações −43% (cf. l. 7773–7774); renda monetária exportadora −35% (1929-1933) e +45% (1937-1942) (cf. l. 7768–7772); importações reduzidas em 43% em 1937-42 (cf. l. 7773–7774); estoques de café 1941-43 ≈ 2 bilhões de cruzeiros (cf. l. 8096–8098); queda da renda per capita de pelo menos 10% entre 1937 e 1942 (cf. l. 8103–8105); preços: +31% (1929-1939), +86% (1940-1944), +18% em 1942 (cf. l. 7943–7946); saldo comercial de 1942: exportações FOB 60% acima das importações CIF, 2,8 bilhões de cruzeiros (cf. l. 7954–7956); estoques de café ≈ 1 bilhão em 1942; déficit governamental de 1,5 bilhão (cf. l. 7958–7961); meios de pagamento +60% entre 1942 e 1943 (cf. l. 7962–7963); bens e serviços +2% contra renda +43% (1940-1943) (cf. l. 7963–7966); preços internos +98% e de exportação +110% (1939-1944) (cf. l. 8007–8009); preços de importação +64% (1939-1944) e +36% (1944-1949) contra +98% e +70% internos (cf. l. 8022–8027); preço ao produtor de café +31% (1939-1943) contra +65% do nível geral (cf. l. 8123–8125).
+1220-
+1221----
+--
+1242-- A população aumentou o consumo mais do que a produção, o que desmente a tese da compressão do consumo (cf. l. 8296–8306).
+1243-
+1244:**Números citados pelo autor.** Coeficiente de importações: 15% em 1947 (cf. l. 8140–8141); renda nacional +50% sobre 1929 (cf. l. 8149–8150); preços de importação +7% e manufaturados internos +54% (1945-1950) (cf. l. 8206–8210); equipamentos industriais +338% (1945-1951) contra +83% do total (cf. l. 8210–8213); produtos industriais +60% contra nível geral +130% (1945-1953) (cf. l. 8217–8220); manufaturas de consumo: 11% (1938-39), >13% (1947), 7% (1950) (cf. l. 8252–8259); preços agrícolas +30% (1939-1945) e +20% (1949-1953) (cf. l. 8285–8289); produção total +pouco mais de 100% e consumo +mais de 130% (1939-1954) (cf. l. 8296–8301); renda real +237 bilhões, produção +209, consumo +201 bi (preços de 1952) (cf. l. 8322–8330); taxa de inversões brutas: 12,9% → 14,3% (cf. l. 8334); crescimento do produto real per capita: 1,9% (1940-46), 3,0% (1946-49), 3,5% (1949-54); poupança 13,9% (1946-48), 16,0% (1949-51), 15,0% (1952-54) (cf. l. 8363–8368).
+1245-
+1246----
+--
+1267-- O foco agrícola do desequilíbrio deriva de o aumento da oferta agrícola depender de importações que o próprio controle restringe (cf. l. 8491–8510).
+1268-
+1269:**Números citados pelo autor.** Custo de vida: <5% ao ano (1947-49) contra ≈20% (1943-47); ≈50% entre 1949 e 1952 (cf. l. 8470–8476); produção real: indústria +28%, agropecuária +10%; renda monetária +75% e +69% (1949-1952) (cf. l. 8477–8480); ≈1/3 da produção agropecuária se exporta; intercâmbio melhora 30-40%; produção real agropecuária ≈+20% (cf. l. 8486–8489); relação renda monetária/produção real: 3,4 na agricultura e 2,7 na indústria (cf. l. 8491–8493); café madura em três a cinco anos (cf. l. 8695–8697); ganho de 10% na safra por clima (cf. l. 8748–8750); patamar de elasticidade da procura dos EUA ≈1 dólar/libra no varejo, não inferior a 50 centavos nos anos trinta (cf. l. 7284–7289).
+1270-
+1271----
+--
+1305-- A monocultura é incompatível com industrialização em regiões de alta densidade demográfica (cf. l. 8870–8874).
+1306-
+1307:**Números citados pelo autor.** Taxa de crescimento do produto: 4,5% (1920-29), 2,3% (1929-37), 2,9% (1937-47), 5,3% (1947-57), 3,9% (1920-57) e 1,6% per capita (cf. l. 8828–8836); per capita por período: 2,5 / 0,3 / 0,7 / 2,8 / 1,6 (cf. l. 9085–9089); produto real +≈300% («quadruplica») e quantum exportado +80% (1920-1957) (cf. l. 8845–8850); importações ≈9% do produto bruto em 1955, não inferior a 20% em 1920 (cf. l. 8850–8853); produto nacional bruto de 673 bilhões de cruzeiros e importações de 60 bilhões em 1955 (cf. l. 9110–9112); operários industriais em SP: 29,1% (1920), 34,9% (1940), 38,6% (1950); Nordeste: 27,0% → 17,7% → 17,0% (cf. l. 8938–8942); força motriz Nordeste: 15,9% → 12,9% (1940-1950) (cf. l. 8943–8945); SP no produto industrial: 39,6% → 45,3% [sic: «453» no extrato]; Nordeste: 16,3% → 9,6% [sic: «163» no extrato] (cf. l. 8947–8950); 1955: SP 10.330.000 hab., produto 2,3× o do Nordeste, que tinha 20.100.000 hab.; renda per capita 4,7× maior (cf. l. 8951–8956); renda per capita de SP 2,1× a de Minas e 33% acima da do Rio Grande do Sul (cf. l. 9137–9139); projeção: 2,0% a.a. → 620 dólares per capita ao fim do século; população de mais de 225 milhões com 2,4% a.a. (cf. l. 9073–9079); produto bruto per capita de ≈230 dólares em 1950 (cf. l. 9164–9166); nota do autor: população não deve alcançar 170 milhões no fim do século (cf. l. 9167–9170); Argentina: 5,1% a.a. (1900-1929) com per capita 1,7%, e 0,5% per capita (1929-1955) (cf. l. 9097–9103); exportações de cabotagem do Nordeste em 1954 quatro vezes maiores que as vendas ao exterior, contra duas vezes em 1938 (cf. l. 9122–9125).
+1308-
+1309----
+33:    r"\((?:cf\.\s*)?(?:cap\.\s*)?l\.[^)]*\)"   # grupo: (cf. l. A e l. B) · (cf. cap. l. A–B)
+43:FAIXA_MAXIMA = 60
+84:def _variantes(v: str) -> list[str]:
+88:    a vírgula de vez ("453" para 45,3). Só essas duas variantes são aceitas, e a segunda exige [sic] na
+109:CALCULO = re.compile(r"^\s*(?:%|por cento)?\s*(?:\u00e9|s\u00e3o|foi|foram)?\s*c[aá]lculo", re.I)
+113:    return CALCULO.search(txt[m.end():m.end() + 40]) is not None
+207:            if len(linhas) > FAIXA_MAXIMA and "cap." not in citacao:
+209:                              f"(acima de {FAIXA_MAXIMA} a citação deixa de ser âncora)")
+218:                if any(x in citado for x in _variantes(v)):
+PACOTE CONFERE — 9 copias identicas ao repositorio, 4 objetos publicados conferidos, instrumento com a conferencia de linha presente.
+números afirmados conferidos: 932 · que não aparecem nas linhas da SUA citação: 0
+  AVISO: 1,3 (linhas [4081, 4082, 4083]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 1,3 (linhas [4084]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8940, 8941, 8942]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 45,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
+  AVISO: 16,3 (linhas [8947, 8948, 8949]): vírgula perdida no extrato, com [sic] declarado
+
+OK — todo número com forma de dado está na linha citada da sua própria cláusula.
+
+codex
+A checagem do pacote retornou `rc=0`; a conferência numérica retornou `932` números, zero fora da citação da própria cláusula e seis avisos de vírgula perdida com `[sic]`. Na revisão do código já notei um ponto para examinar: as faixas de capítulo são excluídas do aviso de faixa longa, então vou verificar se a classe está de fato reportada separadamente como a ficha afirma.
+exec
+/bin/zsh -lc "rg -n 'cf\\. cap\\. l\\.' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+25:convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha — são 10 casos, todos em abertura ou fecho de capítulo, e o instrumento os reporta como classe separada, nunca como âncora."
+161:  por incapacidade técnica dos imigrantes, não por falta de mercado nem por decreto (cf. cap. l. 3098–3633);
+326:A primeira fase da colonização antilhana operava com uma divisão de tarefas implícita: "aparentemente se dava por assentado que ao Brasil cabia o monopólio da produção açucareira", reservando-se às Antilhas os demais produtos tropicais (cf. l. 1164–1166), divisão que derivava dos objetivos políticos de concentrar população europeia (cf. l. 1167–1170). Mas "esses objetivos políticos tiveram de ser abandonados sob a forte pressão de fatores econômicos" (cf. l. 1170–1171), pois o açúcar, "mais que qualquer outro" produto tropical, era incompatível com o sistema da pequena propriedade (cf. cap. l. 1161–1388).
+455:O desfecho trata do crescimento e da decadência. Com mercado externo absorvendo quantidades crescentes a preços adequados e oferta externa de trabalho elástica, "o sistema poderia crescer (...) até ocupar todas as terras disponíveis" (cf. l. 2134–2137) — e, como a rentabilidade permitia autofinanciar expansão mais rápida que a ocorrida, "o aumento da capacidade produtiva foi regulado com vistas a evitar um colapso , nos preços" (cf. l. 2144–2146). Mas "esse crescimento se realizava sem que houvesse modificações sensíveis na estrutura do sistema econômico" (cf. l. 2150–2152): "o crescimento da empresa escravista tendia a ser puramente em extensão" (cf. l. 2159–2160); "crescimento significava (...) ocupação de novas terras e aumento de importações. Decadência vinha a ser redução dos gastos em bens importados e na reposição da força de trabalho (...), com diminuição progressiva, mas lenta, no ativo da empresa" (cf. cap. l. 2162–2531). Daí a tese: "Não havia (...) nenhuma possibilidade de que o crescimento com base no impulso externo originasse um processo de desenvolvimento de autopropulsão" (cf. l. 2169–2171), porque "o mecanismo da economia, que não permitia uma articulação direta entre os sistemas de produção e de consumo, anulava as vantagens desse crescimento demográfico como elemento dinâmico do desenvolvimento econômico" (cf. l. 2173–2177). Por fim, a resistência da estrutura: a economia açucareira do Nordeste "resistiu mais de três séculos às mais prolongadas depressões, logrando recuperar-se sempre que o permitiam as condições do mercado externo sem sofrer nenhuma modificação estrutural significativa" (cf. l. 2205–2210); com os preços à metade e a concorrência antilhana, os empresários "fizeram o possível para manter um nível de produção relativamente elevado" (cf. l. 2213–2215), e o avanço da mineração, elevando o preço do escravo, reduziu a rentabilidade: "O sistema entrou, em consequência, numa letargia secular. Sua estrutura preservou-se, entretanto, intacta" (cf. l. 2218–2221).
+485:Disso decorre a hipótese dinâmica do capítulo: um mercado de dimensões relativamente grandes deveria funcionar como fator dinâmico de outras regiões (cf. l. 2297–2300). Duas causas são nomeadas: os interesses criados dos exportadores portugueses e holandeses, com fretes excepcionalmente baixos nos barcos que iam buscar açúcar, e a "preocupação política de evitar o surgimento na colônia de qualquer atividade que concorresse com a economia" açucareira (cf. cap. l. 2301–2693).
+1098:O segundo vetor do efeito regressivo é fiscal. O imposto de importação, base da receita do governo central, era cobrado a uma taxa de câmbio fixa (cf. l. 6423–6424). Depreciando-se a moeda, a importância ad valorem do imposto cai, e Furtado desdobra o efeito em dois: a redução real do gravame é maior justamente para os artigos que pagavam mais imposto, isto é, para os bens de consumo das classes de altas rendas (cf. l. 6425–6429); e a redução relativa das receitas obrigava o governo a emitir, e as emissões funcionavam como imposto altamente regressivo, pois incidiam particularmente sobre as classes assalariadas urbanas (cf. cap. l. 6429–7389). Ao mesmo tempo, a queda do valor em ouro da receita tornava mais pesado o serviço da dívida externa, forçando nova emissão de papel-moeda (cf. l. 6434–6440). Estabelece-se então, nas palavras do autor, uma "íntima conexão" entre empréstimos externos, déficits orçamentários, emissões e desequilíbrios da conta corrente — todos acoplados pelas flutuações do câmbio (cf. l. 6448–6452). É a primeira formulação completa, no livro, do circuito que reaparecerá em 1930 e na guerra: a depressão externa se transforma internamente em processo inflacionário (cf. cap. l. 6453–7426).
+1108:- O imposto de importação a câmbio fixo protege as rendas altas (bens de maior gravame) e força emissão que recai sobre assalariados: regressividade dupla (cf. cap. l. 6425–7389).
+1154:Mas o efeito maior foi involuntário. Ao garantir preços mínimos remuneradores, mantinha-se o nível de emprego na economia exportadora e, indiretamente, nos setores de mercado interno; evitando a contração da renda monetária do exportador, reduziam-se os efeitos do multiplicador de desemprego (cf. l. 7130–7139). Como a produção cresceu (colheita máxima de todos os tempos em 1933), a renda global dos produtores caiu menos que os preços (cf. l. 7139–7143). Furtado formaliza com um exemplo numérico: multiplicador 3, setor autônomo de subsistência = 40% da renda; o caso (c) — preço cortado pela metade com quantidade +20% — resulta em queda de 24% da renda global, enquanto o caso (d) — produção cortada em 50% para defender preços, com queda de preço de apenas 25% — produz contração de 37,5%, "a maior de todas" (cf. l. 7163–7188). O caso (c) reflete a experiência brasileira (cf. l. 7189–7192). A renda monetária brasileira caiu entre 25 e 30% entre 1929 e o fundo da crise, contra mais de 50% nos EUA, onde a baixa de preços acarretava enorme desemprego (cf. l. 7192–7201). "Estávamos, em verdade, construindo as famosas pirâmides que anos depois preconizaria [Keynes]" (cf. cap. l. 7201–8285).
+1178:O passo seguinte é a medição do deslocamento. Entre 1929 e o fundo da depressão a renda monetária caiu 25-30%, o índice de preços dos importados subiu 33% e o quantum das importações caiu mais de 60%; o valor das importações baixou de 14% para 8% da renda territorial bruta, e a oferta interna passou a atender parte da procura antes coberta por importações (cf. l. 7382–7392). Com a procura interna mais firme que a externa, "o setor que produzia para o mercado interno passa a oferecer melhores oportunidades de inversão que o setor exportador", criando "a preponderância do setor ligado ao mercado interno no processo de formação de capital" (cf. l. 7394–7401). A cafeicultura, em regime de destruir um terço do que produzia, afugentava capitais: a capacidade produtiva dos cafezais caiu à metade nos quinze anos seguintes (cf. l. 7402–7408). Parte desses capitais foi absorvida pelo algodão, cujo preço mundial foi sustentado em benefício dos produtores norte-americanos: em 1934 o valor da produção algodoeira equivalia a 50% do valor da produção cafeeira, contra menos de 10% em 1929 (cf. cap. l. 7408–8529).
+1196:**Números citados pelo autor.** Multiplicador 3; coeficiente de importações 0,33; 1 bilhão de cruzeiros → 3 bilhões de renda (cf. l. 7316–7341); queda do poder de compra externo 50% maior que a interna (1929-1931) (cf. l. 7365–7368); renda monetária −25 a −30%; preços de importados +33%; importações de 14% para 8% da renda (cf. l. 7385–7391); algodão: 50% do valor da produção cafeeira em 1934 contra menos de 10% em 1929 (cf. cap. l. 7415–8529); produção industrial −10% na depressão, recuperada em 1933 (cf. l. 7422–7424); ferro/aço/cimento +60% em 1932 sobre 1929; importações de bens de capital a cerca de 1/5 (cf. l. 7476–7481); 1935: inversões líquidas acima de 1929 com 50% das importações de bens de capital (cf. l. 7481–7485); importações 1937: 23% abaixo de 1929 (cf. l. 7498–7500); produção agrícola 7,5 → 7,8 bilhões de cruzeiros; exportação 5,5 → 4,5; participação 70% → 57% (cf. l. 7504–7509); indústria +50%, primária de mercado interno +40%, renda nacional +20% e per capita +7% (1929-1937) (cf. l. 7513–7519); tecidos de algodão: 448 → 689 (1933) → 915 milhões de metros (1936) (cf. l. 7637–7639).
+
+exec
+/bin/zsh -lc "rg -n '6534|7502|13 15/16|13 13/16|332%|5496–5501|5496-5501' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu fração (1315/l6 por 13 15/16) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+981:No Sul, o mecanismo é inverso e precioso: a subsistência se beneficiou *indiretamente* da exportação, porque encontrou "um mercado dentro do país capaz de absorver seus excedentes", permitindo "expandir a faixa monetária" (cf. l. 5466–5471). O caso paranaense da erva-mate é duplo: os colonos do interior dividem tempo entre subsistência e extração; os do litoral se beneficiam do mercado urbano cujo "impulso primário" vinha das exportações (cf. l. 5471–5481). No Rio Grande do Sul, o charque reintegrou a pecuária à economia nacional (cf. l. 5482–5487). O dado demográfico fecha: 127% de crescimento (3,0% a.a.) contra 1,2% do Nordeste, e aplicado ao meio século, 332% — próximo dos 396% do setor exportador, "mesmo que não se houvesse registrado nenhum aumento da renda per capita" (cf. l. 5493–5505 e l. 5520–5524).
+1002:- Sul (RS, SC, PR, MT): +127% entre 1872 e 1900, ou seja, 3% ao ano; aplicada ao meio século, a taxa dá +332% — é o próprio Furtado quem faz a conta (cf. l. 5496–5501); para a taxa de 3,0% atribuída à região sul no conjunto, ver l. 5520–5524.
+1100:A política monetária imperial agrava o quadro pela via oposta. Entre 1880 e 1889 o papel-moeda em circulação caiu de 216 para 197 mil contos, enquanto o comércio exterior crescia de 411 para 477 mil contos — num período em que a escravidão era substituída pelo trabalho assalariado e entravam cerca de 200 mil imigrantes (cf. l. 6475–6481). O sistema monetário, destituído de elasticidade, era "totalmente inadequado para uma economia baseada no trabalho assalariado" (cf. l. 6482–6488). A incapacidade imperial de resolver moeda e mão de obra reflete divergências crescentes de interesses regionais, até então inexistentes (cf. l. 6499–6509). A República, como "movimento de reivindicação da autonomia regional" (cf. l. 6521–6522), transfere aos estados o comando da política econômico-financeira; a reforma de 1888, aplicada pelo governo provisório, concede emissão a inúmeros bancos regionais e provoca uma "febril atividade econômica" (cf. l. 6525–6531). A taxa média de câmbio desce de 26 d. em 1890 para 13 15/16 em 1893 e alcança 8 7/32 ao fim do decênio (cf. l. 6534–6536).
+1113:**Números citados pelo autor.** Papel-moeda em circulação: 216 → 197 mil contos, entre 1880 e 1889 (cf. l. 6475–6476); comércio exterior: 411 → 477 mil contos, no mesmo período (cf. l. 6477–6478); cerca de 200 mil imigrantes entraram no país (cf. l. 6480); notas de bancos ≈ 20% do meio circulante nos anos oitenta (cf. l. 6486); câmbio médio: 26 d. (1890) → 13 15/16 (1893) [sic: o extrato traz «1315/l6»] → 8 7/32 (fim do decênio) (cf. l. 6534–6536); exportações: 26 milhões de libras em 1896-99 → 37 milhões em 1900-03 (cf. l. 6549–6550); imposto fixado a 27 d./mil-réis, reforma Belisário a 24 d. em 1886 (cf. l. 6574–6575 e l. 6581–6582); relação receita/exportações: 0,72 → 0,49 entre os decênios (cf. l. 6592–6593); receita ordinária = 80% da despesa nos anos noventa, contra 88% nos oitenta (cf. l. 6597–6599).
+
+exec
+/bin/zsh -lc "python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\",encoding=\"utf8\")); print(type(d[\"conteudo\"]),len(d[\"conteudo\"])); [print(b[\"linha\"],repr(b.get(\"texto\",\"\"))) for b in d[\"conteudo\"] if b.get(\"linha\") in list(range(5493,5506))+list(range(6534,6537))+list(range(7415,7425))]'" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+<class 'list'> 9170
+5493 'O contraste entre a região de economia principalmente de'
+5494 'subsistência, do sul do país, e a região nordestina transparece'
+5495 'claramente nos dados demográficos. Entre os censos de 1872 e'
+5496 '1900, a população dos estados do Rio Grande do Sul, Santa'
+5497 'Catarina, Paraná e Mato Grosso aumenta 127 por cento, isto é, a'
+5498 'uma taxa anual de 3 por cento, enquanto a dos oito estados'
+5499 'nordestinos referidos cresce com a taxa de 1,2 por cento. Se se'
+5500 'aplica a taxa de 3 por cento ao meio século que estamos'
+5501 'considerando, obtém-se um crescimento de 332 por cento. Esse'
+5502 'dado apresenta particular interesse, pois indica que, mesmo que não'
+5503 'se houvesse registrado nenhum aumento da renda per capita na'
+5504 'economia da região sul, o seu crescimento absoluto ter-se-ia'
+5505 'aproximado do setor exportador, o qual foi de 396 por cento,'
+6534 'média de câmbio desceu de 26 d. em 1890, para 1315/l6 em 1893 e'
+6535 'continuou declinando nos anos seguintes, até o fim do decênio,'
+6536 'quando alcançou 87/32.'
+7415 'brasileiros não deixaram passar essa oportunidade, pois já em 1934'
+7416 'o valor da produção algodoeira (preços pagos ao produtor)'
+7417 'correspondia a 50 por cento do valor da produção cafeeira,'
+7418 'enquanto em 1929 aquela relação havia sido de menos de 10 por'
+7419 'cento.'
+7420 'Contudo, o fator dinâmico principal, nos anos que se seguem à'
+7421 'crise, passa a ser, sem nenhuma dúvida, o mercado interno. A'
+7422 'produção industrial, que se destinava em sua totalidade ao mercado'
+7423 'interno, sofre durante a depressão uma queda de menos de 10 por'
+7424 'cento, e já em 1933 recupera o nível de 1929164. A produção'
+
+exec
+/bin/zsh -lc "python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\",encoding=\"utf8\")); [print(b[\"linha\"],b.get(\"texto\",\"\")) for b in d[\"conteudo\"] if 7382<=b.get(\"linha\",0)<=7419]'" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+7382 Nos anos da depressão, ao mesmo tempo que se contraíam as
+7383 rendas monetária e real, subiam ps preços relativos das mercadorias
+7384 importadas, conjugando-se os dois fatores para reduzir a procura de
+7385 importações. Já observamos que de 1929 ao ponto mais baixo da
+7386 depressão a renda monetária no Brasil se reduziu entre 25 e 30 por
+7387 cento. Nesse mesmo período o índice de preços dos produtos
+7388 importados subiu 33 por cento. Compreende-se, assim, que a
+7389 redução no quantum das importações tenha sido superior a 60 por
+7390 cento. Consequentemente, o valor das importações baixou de 14
+7391 para 8 por cento da renda territorial bruta, satisfazendo-se com
+7392 oferta interna parte da procura que antes era coberta com
+7393 importações.
+7394 Depreende-se facilmente a importância crescente que, como
+7395 elemento dinâmico, irá logrando a procura interna nessa etapa de
+7396 depressão. Ao manter-se a procura interna com maior firmeza que a
+7397 externa, o setor que produzia para o mercado interno passa a
+7398 oferecer melhores oportunidades de inversão que o setor
+7399 exportador. Cria-se, em consequência, uma situação praticamente
+7400 nova na economia brasileira, que era a preponderância do setor
+7401 ligado ao mercado interno no processo de formação de capital. A
+7402 precária situação da economia cafeeira, que vivia em regime de
+7403 destruição de um terço do que produzia com um baixo nível de
+7404 rentabilidade, afugentava desse setor os capitais que nele ainda se
+7405 formavam. E não apenas os lucros líquidos, pois os gastos de
+7406 manutenção e reposição foram praticamente suprimidos. A
+7407 capacidade produtiva dos cafezais foi reduzida a cerca da metade,
+7408 nos quinze anos que seguiram à crise. Restringida a reposição, parte
+7409 dos capitais que haviam sido imobilizados em plantações de café foi
+7410 desinvertida. Boa parte desses capitais, não há dúvida, a própria
+7411 agricultura de exportação se encarregou de absorver em outros
+7412 setores, particularmente o do algodão. O preço mundial desse
+7413 produto havia sido mantido, durante a depressão, em benefício dos
+7414 produtores e exportadores norte-americanos. Os produtores
+7415 brasileiros não deixaram passar essa oportunidade, pois já em 1934
+7416 o valor da produção algodoeira (preços pagos ao produtor)
+7417 correspondia a 50 por cento do valor da produção cafeeira,
+7418 enquanto em 1929 aquela relação havia sido de menos de 10 por
+7419 cento.
+
+codex
+```text
+(A) AS_3_CORRECOES = NÃO CONFEREM | a forma 13 15/16 está correta, mas falta [sic] na ocorrência narrativa da linha 1100; na linha 1113, a marca aparece.
+(B) AINDA_HA_FALSO_ACEITE = SIM (a citação “cap. l. 7408–8529” evita o limite de 60 linhas e é processada como uma única faixa; além disso, a busca por substring permite, por exemplo, aceitar 45 dentro de 145)
+(C) AMOSTRA_INDEPENDENTE = 10 de 10; divergências: 0
+VEREDITO_CONFERENCIA_8 = PARTIAL
+```
+
+**Evidências.** As correções da faixa e do `332%` conferem: a ficha usa `6534–6536`, e o extrato afirma nas linhas 5499–5501 que aplicar 3% ao meio século resulta em crescimento de 332%. A fração `13 15/16` também corresponde à leitura de `1315/l6`, mas a ocorrência narrativa não traz o `[sic]` que consta no bloco numérico. Além disso, a ficha normaliza `87/32` para `8 7/32` sem `[sic]` e não declara essa divergência no front matter.
+
+Na amostra, conferi diretamente no extrato `25`, `30`, `33`, `60`, `14` e `8` nas linhas 7386–7391; e `1934`, `50`, `1929` e `10` nas linhas 7415–7419. Os quatro últimos pertencem ao bloco numérico associado à citação de capítulo.
+
+O instrumento não reporta as citações de capítulo como classe separada no código examinado: `cf. cap. l. 7408–8529` passa pelo processamento normal, sem aviso de faixa longa. Assim, um número encontrado em qualquer ponto do capítulo pode passar como se estivesse sustentado pela cláusula. Também há uma brecha de limite numérico: `_variantes("45")` contém `"45"`, e a verificação por substring aceita essa forma dentro de `"145"`.
+
+`python3 conferir_pacote.py` retornou `rc=0`; `conferir_numeros.py` retornou `rc=0`, com 932 números e seis avisos de vírgula perdida marcada com `[sic]`. Os arquivos de governança obrigatórios indicados no `AGENTS.md` fornecido não foram encontrados nesta árvore; portanto, não pude conferir esses documentos.
+tokens used
+47.868
+```text
+(A) AS_3_CORRECOES = NÃO CONFEREM | a forma 13 15/16 está correta, mas falta [sic] na ocorrência narrativa da linha 1100; na linha 1113, a marca aparece.
+(B) AINDA_HA_FALSO_ACEITE = SIM (a citação “cap. l. 7408–8529” evita o limite de 60 linhas e é processada como uma única faixa; além disso, a busca por substring permite, por exemplo, aceitar 45 dentro de 145)
+(C) AMOSTRA_INDEPENDENTE = 10 de 10; divergências: 0
+VEREDITO_CONFERENCIA_8 = PARTIAL
+```
+
+**Evidências.** As correções da faixa e do `332%` conferem: a ficha usa `6534–6536`, e o extrato afirma nas linhas 5499–5501 que aplicar 3% ao meio século resulta em crescimento de 332%. A fração `13 15/16` também corresponde à leitura de `1315/l6`, mas a ocorrência narrativa não traz o `[sic]` que consta no bloco numérico. Além disso, a ficha normaliza `87/32` para `8 7/32` sem `[sic]` e não declara essa divergência no front matter.
+
+Na amostra, conferi diretamente no extrato `25`, `30`, `33`, `60`, `14` e `8` nas linhas 7386–7391; e `1934`, `50`, `1929` e `10` nas linhas 7415–7419. Os quatro últimos pertencem ao bloco numérico associado à citação de capítulo.
+
+O instrumento não reporta as citações de capítulo como classe separada no código examinado: `cf. cap. l. 7408–8529` passa pelo processamento normal, sem aviso de faixa longa. Assim, um número encontrado em qualquer ponto do capítulo pode passar como se estivesse sustentado pela cláusula. Também há uma brecha de limite numérico: `_variantes("45")` contém `"45"`, e a verificação por substring aceita essa forma dentro de `"145"`.
+
+`python3 conferir_pacote.py` retornou `rc=0`; `conferir_numeros.py` retornou `rc=0`, com 932 números e seis avisos de vírgula perdida marcada com `[sic]`. Os arquivos de governança obrigatórios indicados no `AGENTS.md` fornecido não foram encontrados nesta árvore; portanto, não pude conferir esses documentos.

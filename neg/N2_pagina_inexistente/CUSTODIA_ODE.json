@@ -1,0 +1,136 @@
+{
+ "schema": "TAKWARATEC/CUSTODIA_ODE/1",
+ "obra": "The Dawn of Everything: A New History of Humanity",
+ "autores": [
+  "David Graeber",
+  "David Wengrow"
+ ],
+ "ano": 2021,
+ "exemplar": "ODE-Q-B (Farrar, Straus and Giroux, 1.ª ed. americana, ISBN 9780374157357)",
+ "status_licenca": "NAO_AUTORIZADA",
+ "autorizacao": "aquisição pessoal declarada pelo soberano em 2026-11-17",
+ "regime_de_uso": "análise interna; nenhum derivado vai para docs/ público, Acervo ou PR público",
+ "transcricao": {
+  "caminho": "/Users/fabiotakwara/Takwara/worktrees/gaveta-gw-r4-r1/projetos/gaveta-graeber-wengrow/06_Processados/texto_extraido/ODE-Q-B.txt",
+  "sha256": "6d97bc843bd70bb8b52d76d1b17f306d3859d6edfd0eae6d66e8995b107399d2",
+  "chars": 1681335,
+  "bytes": 1700089,
+  "declarado_na_frente": 1681335,
+  "confere": true
+ },
+ "epub_controle": {
+  "caminho": "/Users/fabiotakwara/Takwara/worktrees/gaveta-gw-r4-r1/projetos/gaveta-graeber-wengrow/06_Processados/texto_extraido/ODE-Q-B-EBOOK.txt",
+  "sha256": "b0a05739154a1e46c7629b9cb8495c12492ba6585d91c8bd0383d2e13a4fe5a5",
+  "chars": 1655855
+ },
+ "binario_quarentena": {
+  "caminho": "/Users/fabiotakwara/Takwara/bruto/gaveta-graeber-wengrow/_quarentena_ode/ode_B.pdf",
+  "sha256": "62060f2cda6b4576cbc75eb3478c8094187c099868ed3663eef1cc735847ea8f",
+  "bytes": 38647248
+ },
+ "capitulos": [
+  {
+   "capitulo": 1,
+   "titulo": "Farewell to Humanity's Childhood",
+   "offset": 14842,
+   "pagina_pdf": 17,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Wicked Liberty",
+   "offset": 75482,
+   "pagina_pdf": 43,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Unfreezing the Ice Age",
+   "offset": 197442,
+   "pagina_pdf": 94,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Free People, the Origin of Cultures",
+   "offset": 299042,
+   "pagina_pdf": 136,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Many Seasons Ago",
+   "offset": 404317,
+   "pagina_pdf": 180,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 6,
+   "titulo": "Gardens of Adonis",
+   "offset": 512271,
+   "pagina_pdf": 226,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 4
+  },
+  {
+   "capitulo": 7,
+   "titulo": "The Ecology of Freedom",
+   "offset": 605074,
+   "pagina_pdf": 265,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 3
+  },
+  {
+   "capitulo": 8,
+   "titulo": "Imaginary Cities",
+   "offset": 665834,
+   "pagina_pdf": 292,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 9,
+   "titulo": "Hiding in Plain Sight",
+   "offset": 789331,
+   "pagina_pdf": 344,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 10,
+   "titulo": "Why the State Has No Origin",
+   "offset": 860079,
+   "pagina_pdf": 375,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 11,
+   "titulo": "Full Circle",
+   "offset": 1060074,
+   "pagina_pdf": 457,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  },
+  {
+   "capitulo": 12,
+   "titulo": "Conclusion",
+   "offset": 1183548,
+   "pagina_pdf": 509,
+   "localizado_no_corpo": true,
+   "ocorrencias_totais": 2
+  }
+ ],
+ "capitulos_localizados_no_corpo": 12,
+ "capitulos_em_ordem_crescente_de_pagina": true,
+ "divergencia_com_a_heranca": {
+  "declarado_pela_frente": "12/12 localizados",
+  "medido": "12/12 no corpo",
+  "causa": "quatro títulos (cap. 9-12) casaram no sumário, não na abertura de seção"
+ }
+}

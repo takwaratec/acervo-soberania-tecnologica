@@ -28,6 +28,19 @@ palavras_chave:
   - francisco-de-oliveira
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 5
+motivo_escopo: "clássico da desigualdade brasileira"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2003-oliveira-critica-razao-dualista-resenha/original.pdf"
+offset_paginacao: 134
+regime_de_custodia: pagina-de-original
+natureza_da_evidencia: resenha
+nota_de_natureza: "o binário é a RESENHA (5 p., Diálogos Latinoamericanos 11), não a obra de Oliveira; citação de página da obra resenhada é apud e não se usa aqui como prova por página"
+escopo_do_eixo: dentro
+paginas_impressas: "135-138 (páginação da revista Diálogos Latinoamericanos)"
+paginas_de_terceiros: "23,24"
+nota_paginas_terceiros: "citações de outras obras dentro da ficha; não são páginas deste binário"
+arquivo_sha256: "f24e82476bdbbf89d89e2563a93f8903e7248d64ea46d9b44ab7f7941dace73c"
 ---
 
 # Ficha de registro: Crítica à Razão Dualista / O Ornitorrinco (Oliveira, 2003) — a partir da resenha de Leonardo Mello e Silva
@@ -121,7 +134,7 @@ Quanto à resenha em si: trata-se de resenha acadêmica analítica (5 páginas),
 - Esta ficha é de **REGISTRO**: registra os metadados da obra (título, autor, editora, ano, ISBN), a existência e o conteúdo da resenha acadêmica de Leonardo Mello e Silva, e a conduta documental adotada (não baixar cópias não autorizadas de obra comercial protegida);
 - A resenha permite compreender a tese central da "Crítica à razão dualista" (a unidade contraditória entre moderno e atrasado), a estrutura de seus seis capítulos e a metáfora do ornitorrinco, mas **não substitui a obra original** — trata-se de síntese interpretativa de terceiro, com recorte próprio (ênfase na economia política da acumulação, no fundo público, na legislação trabalhista e na estrutura social);
 - **Potencialidades da resenha**: autoria qualificada (Professor do Departamento de Sociologia da FFLCH-USP); percurso capítulo a capítulo do ensaio de 1972, útil como guia de leitura; contextualização da edição de 2003 e da relação entre os dois ensaios (balanço de trinta anos); menção a fontes complementares (Schwarz, 1977; Estudos Cebrap, 1972; Vozes/Cebrap, 1981);
-- **Limitações para fins do Acervo**: a resenha não contém o texto integral, nem a argumentação completa e as evidências empíricas da obra; citações diretas da obra são mínimas; a paginação citada (p. 78) refere-se à edição resenhada, sem reprodução do conteúdo;
+- **Limitações para fins do Acervo**: a resenha não contém o texto integral, nem a argumentação completa e as evidências empíricas da obra; citações diretas da obra são mínimas; a paginação citada (p. 135-138 na paginação da revista — a página 78 pertence à obra resenhada, não à resenha) refere-se à edição resenhada, sem reprodução do conteúdo;
 - **Conduta documental (item 3.8 do plano)**: registrar somente metadados e resenhas acadêmicas; utilizar exemplar adquirido ou acesso bibliotecário para leitura integral; não inserir texto integral em `docs/`. Caso o Acervo necessite da obra integral para fins de estudo, deve-se adquirir o livro ou consultá-lo em biblioteca — não recorrer a cópias não autorizadas;
 - Não foram fabricados dados: todos os elementos acima provêm do texto da resenha (5 p.) e dos metadados fornecidos no plano de decoupagem (item 3.8).
 

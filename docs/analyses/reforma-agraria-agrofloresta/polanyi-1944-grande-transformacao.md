@@ -1,11 +1,13 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: obra comercial protegida por direitos autorais
+fonte_primaria: "obra protegida por direitos autorais, sem exemplar; citável apenas encadeada por terceiro em custódia (apud), com a página do intermediário"
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
 
+regime_de_custodia: citacao-encadeada-apud
+nota_de_regime: "Regime registrado: a obra só pode ser citada via intermediário em custódia."
 ---
 
 # Polanyi (1944) — A grande transformação

@@ -1,0 +1,9 @@
+(A) **AS_3_ANCORAS_DO_FURTADO = CONFEREM.** Os valores aparecem nas linhas citadas: produto e exportações em 8848–8850; importações em 8850–8853; taxas em 8830, 8831, 8835 e 8836. A taxa por habitante está no limite final da faixa, mas dentro dela.
+
+(B) **A_ABERTURA_SOBRE_O_INSTRUMENTO = AFIRMA_MAIS.** A distinção entre conferir o número na linha e julgar a fidelidade do argumento é sustentada. Já “o total de números conferidos caiu de 932 para 783” pode atribuir esses totais ao estado da arte: o registro identifica os 783 como números medidos na ficha do Furtado, enquanto o estado da arte declara 32 âncoras. A frase deveria nomear a ficha e o escopo da contagem.
+
+(C) **AS_DUAS_SECOES_DE_LACUNA = CONFEREM_COM_O_REGISTRO**, com uma inconsistência documental: a reclassificação do Furtado para `LINHA_DE_EXTRATO` e os quatro números sem âncora aparecem nos registros diretos. Porém, os totais de `CUSTODIA_E_CITACAO_EIXO.json` parecem desatualizados e divergem do N1 e do frontmatter: 12 obras/9 citações por linha/2 scans, contra 13 obras/12 por linha/1 scan.
+
+(D) **TEXTO_NOVO_AFIRMA_MAIS_QUE_O_REGISTRO = SIM.** A abertura mistura a contagem da ficha do Furtado com a do estado da arte. Além disso, a frase “O que autoriza a inferência é a taxa” não identifica claramente qual inferência; a inferência sobre a participação das importações é atribuída no texto-fonte à participação de 9% e à comparação com 1920, nas linhas 8850–8853. A afirmação sobre a projeção condicional também precisaria apontar para as linhas correspondentes, fora das três âncoras citadas.
+
+**VEREDITO_CONFERENCIA_12 = PARTIAL.** As três âncoras numéricas e as atualizações de lacuna conferem; a abertura e a ligação entre taxa e inferência precisam de ajuste.

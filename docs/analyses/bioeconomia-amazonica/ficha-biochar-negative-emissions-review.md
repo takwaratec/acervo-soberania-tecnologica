@@ -8,6 +8,13 @@ estado_documental: em-revisao-documental
 fonte_primaria: PDF integral conferido
 data_revisao: 2026-07-13
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol1/The-current-status-and-potential-research-directions-of_2022_Advances-in-Bam.pdf"
+arquivo_sha256: "67a99c4395720f801f4c0328826aa23230cd1da9d67c6751d82ee656c0e12b45"
+arquivo_paginas: 7
+motivo_escopo: "agrofloresta/floresta como técnica de produção: sem a desigualdade como objeto"
+escopo_do_eixo: fora
 ---
 
 # Tecnologias de produção de biochar como estratégia de emissões negativas

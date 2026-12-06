@@ -1,11 +1,13 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido, 161 páginas
+fonte_primaria: "referência bibliográfica; obra não consultada — nenhum binário localizado em raiz de custódia"
 identificador: ausente-na-fonte
 proveniencia: dados catalograficos conferidos no original integral
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: referencia-bibliografica
+nota_de_regime: "A ficha afirmava PDF integral conferido, 161 páginas, sem arquivo em nenhuma raiz varrida. Corrigido em 2026-12-04."
 ---
 
 # Fixação de carbono em matas ciliares na bacia do rio Mogi-Guaçu

@@ -1,0 +1,13 @@
+diff --git a/mkdocs.yml b/mkdocs.yml
+index 4cf3cb7a..4ff7c85a 100644
+--- a/mkdocs.yml
++++ b/mkdocs.yml
+@@ -349,7 +349,7 @@ nav:
+       - Agroecologia, território e economia:
+           - Agriculturas v. 4 n. 2 (2007): analyses/reforma-agraria-agrofloresta/agriculturas-2007-organizacoes-locais-desenvolvimento.md
+           - Mulheres e agroecologia (Siliprandi 2009): analyses/reforma-agraria-agrofloresta/siliprandi-2009-mulheres-agroecologia.md
+-          - Resumo da tese (Siliprandi 2011): analyses/reforma-agraria-agrofloresta/siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md
++          - Resumo da tese (Siliprandi 2009): analyses/reforma-agraria-agrofloresta/siliprandi-2009-mulheres-agroecologia-resumo-rbagroecologia.md
+           - Economia invisível das agricultoras (Telles 2018): analyses/reforma-agraria-agrofloresta/telles-2018-economia-invisivel-agricultoras-agroecologicas.md
+           - Mutirão agroecológico no Vale do Ribeira (Pontes Pereira 2019): analyses/reforma-agraria-agrofloresta/pontes-pereira-2019-mutirao-agroecologia-vale-ribeira.md
+           - A Baixada do Ribeira (Petrone 1966): analyses/reforma-agraria-agrofloresta/petrone-1966-baixada-ribeira.md

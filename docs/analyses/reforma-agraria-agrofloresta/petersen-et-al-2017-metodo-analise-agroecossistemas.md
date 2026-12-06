@@ -30,6 +30,17 @@ palavras_chave:
   - agricultura-familiar
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário correto localizado e conferido em 2026-12-04"
+correcao_de_pagina: "2026-12-04: a ficha referenciava p.163 e p.294 do PDF, que tem 250 páginas. O conteúdo está em p.100 (entrevista etapa 1, impressa 97) e p.133 (análise após a primeira etapa, impressa 130); conferido no binário."
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/12-paulo-petersen-luciano-marcal-da-silveir-metodo-de-analise-economico-ecologica-de-agroecoss.pdf"
+arquivo_sha256: "e6d9dca0fbadb0f9e41f980acaaa98596420e7393d3927aba9e3729f58bf9250"
+arquivo_paginas: 250
+motivo_escopo: "agroecossistemas camponeses"
+offset_paginacao: 4
+escopo_do_eixo: dentro
+binario_corrigido_em: "2026-12-04: o binário anterior era de outra obra; este confere com o título e o periódico da ficha"
+paginas_impressas: "5-294 (PDF: 250 páginas)"
 ---
 
 # Ficha: Método de Análise Econômico-Ecológica de Agroecossistemas (Petersen et al., 2017)
@@ -90,10 +101,10 @@ O sumário inclui ainda seções sobre análise da economia, indicadores e plani
 
 O método proposto é uma ferramenta de **construção coletiva de conhecimentos** com famílias agricultoras e organizações parceiras. Seu itinerário compreende:
 
-1. **Etapa 1 — Entrevista semiestruturada** orientada por um guia básico de questões (Quadro 5), conduzida como diálogo com liberdade para acrescentar aspectos relevantes (p. 163 ss. do PDF);
+1. **Etapa 1 — Entrevista semiestruturada** orientada por um guia básico de questões (Quadro 5), conduzida como diálogo com liberdade para acrescentar aspectos relevantes (p. 100 ss. do PDF; impressa 97);
 2. **Ordenamento e análise qualitativa das informações**: linha do tempo do agroecossistema, modelização (estrutura e funcionamento econômico-ecológico);
 3. **Análise qualitativa do agroecossistema**: dimensão subjetiva e caráter aproximativo; etapas e focos da análise (atributos sistêmicos); análise comparativa longitudinal retrospectiva e transversal;
-4. **Etapa 2 — Entrevista semiestruturada** com apresentação e debate das sistematizações previamente realizadas, refinamento de lacunas (p. 294 ss. do PDF);
+4. **Etapa 2 — Entrevista semiestruturada** com apresentação e debate das sistematizações previamente realizadas, refinamento de lacunas (p. 133 ss. do PDF; impressa 130);
 5. **Quantificação dos fluxos econômico-ecológicos** e análise da economia do agroecossistema, com lançamento de dados em planilha (abas verdes).
 
 ## 6. Principais achados

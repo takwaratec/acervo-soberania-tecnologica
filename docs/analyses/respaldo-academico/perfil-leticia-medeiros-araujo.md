@@ -5,6 +5,17 @@ estado_documental: em-revisao-documental
 identificador: https://orcid.org/0000-0003-2152-3348
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+arquivo_paginas: 16
+ancoras_verificadas: 5
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+nota_de_regime: "2026-12-04: custodia parcial conferida. O binario prova a autoria do artigo de 2025 no Brazilian Journal of Science (p.13), a afiliacao a UNESP Sorocaba (p.13) e o recorte da producao artesanal de Guadua angustifolia em Rio Branco. NAO prova a formacao de arquiteta nem o mestrado em Ciencias Ambientais — vem de fonte que a ficha nao tem em custodia."
+nota_de_ancora: "2026-12-04: nenhuma citação literal foi localizada no binário; a ficha sintetiza sem ancorar em página. Não é citável com página até a leitura ancorada ser feita."
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-araujo-acv-bambu-artesanal-amazonia/original.pdf"
+regime_de_custodia: custodia-parcial
+escopo_do_eixo: dentro
+arquivo_sha256: "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d"
+paginas_verificadas: "13,14"
+nota_leitura_ancorada: "2026-12-04: 1 de 12 sentenças têm trecho correspondente localizado no binário; as demais são paráfrase sem lastro literal — citação com página exige leitura humana"
 ---
 
 # Letícia Medeiros de Araújo
@@ -15,7 +26,7 @@ Letícia Medeiros de Araújo é arquiteta e pesquisadora em Ciências Ambientais
 
 ## Formação e atuação
 
-É arquiteta e urbanista e mestre em Ciências Ambientais pela Universidade Estadual Paulista. Sua dissertação analisou a transição de ecoeficiência na construção de habitações populares amazônicas por meio da introdução do bambu e da avaliação de ciclo de vida.
+É arquiteta e urbanista e mestre em Ciências Ambientais pela Universidade Estadual Paulista — **formação não provada pelo binário em custódia**, que só documenta a filiação institucional (p. 13). Sua dissertação analisou a transição de ecoeficiência na construção de habitações populares amazônicas por meio da introdução do bambu e da avaliação de ciclo de vida.
 
 ## Contribuições verificáveis
 
