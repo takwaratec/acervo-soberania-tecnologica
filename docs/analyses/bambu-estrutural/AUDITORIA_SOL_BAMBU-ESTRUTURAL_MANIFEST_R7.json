@@ -7,7 +7,7 @@
  "frente": "bambu-estrutural",
  "autoridade": "Fabio Takwara, autor deste acervo, que responde por ele. Pediu, em 2026-12-05, a auditoria externa da versao nova.",
  "alvo_branch": "hermes/bambu-v91-residuos-acv-20261205",
- "alvo_commit": "82403adf5f9127324ab3d451ae6c293e3916603c",
+ "alvo_commit": "ce0915c1b86765dce2add68704e47107202637fa",
  "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash.",
  "versao_do_objeto": "11",
  "entrada_do_pacote": "este manifesto, ao lado da resposta de hashes. O instrumento se le antes do objeto: docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md",
@@ -387,8 +387,8 @@
   },
   {
    "path": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md",
-   "bytes": 105944,
-   "sha256": "e00bb00e7a5e4da5a270fc8fe603d6b7c956fd4174ad34473aa4c2b963d635a5",
+   "bytes": 109260,
+   "sha256": "afcf4aa74eef591f0b79c36b14c96147a7bb99d9851fbc3366e216cc40255b06",
    "papel": "artefato do pacote",
    "no_repositorio": true,
    "metodo": "git_show_no_commit"
@@ -419,8 +419,8 @@
   },
   {
    "path": "docs/analyses/bambu-estrutural/LEITURA_estado_da_arte_bambu_estrutural.html",
-   "bytes": 114052,
-   "sha256": "2293a98f71ec7db7844df78a18f18df280e3ae8595c7b20b61dad4030834d472",
+   "bytes": 117728,
+   "sha256": "869316b2c3b9477685670ddd02df2fcaab1e286b168c3ed1e6bda027ff2a3fae",
    "papel": "artefato do pacote",
    "no_repositorio": true,
    "metodo": "git_show_no_commit"
@@ -573,6 +573,14 @@
    "path": "docs/analyses/bambu-estrutural/costa-2015-tratamento-termico-dendrocalamus.md",
    "bytes": 10769,
    "sha256": "463a5bbbb629a5b7082e311994cfaf5640230d069bcd7287513f75cd78ca8b95",
+   "papel": "ficha do acervo",
+   "no_repositorio": true,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "path": "docs/analyses/bambu-estrutural/fabiani-2023-tratamento-chama-macarico-retratado.md",
+   "bytes": 10562,
+   "sha256": "d93fdba252bcba0f49a1423b25f15eb9969ce21970fab65e9f27870261bc8ea4",
    "papel": "ficha do acervo",
    "no_repositorio": true,
    "metodo": "git_show_no_commit"
@@ -1074,17 +1082,17 @@
    "metodo": "git_show_no_commit"
   }
  ],
- "total_fontes": 123,
+ "total_fontes": 124,
  "fontes_por_metodo": {
   "registro_custodia_privada_byte_baixado_do_drive": 37,
-  "git_show_no_commit": 86
+  "git_show_no_commit": 87
  },
  "denominador": {
   "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA.",
-  "fontes_no_manifesto": 123,
+  "fontes_no_manifesto": 124,
   "artefatos_de_custodia": 37,
   "fichas_citadas_no_artigo": 43,
-  "no_repositorio": 86,
+  "no_repositorio": 87,
   "em_custodia_privada": 37,
   "o_que_conta_como_fonte": "obra cientifica ou normativa referenciada pelo texto, ficha do acervo e PDF custodiado da obra",
   "o_que_NAO_conta": [
@@ -1134,7 +1142,7 @@
  ],
  "como_reproduzir": [
   "git clone --branch hermes/bambu-v91-residuos-acv-20261205 https://github.com/takwaratec/acervo-soberania-tecnologica",
-  "git show 82403adf5f9127324ab3d451ae6c293e3916603c:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md | shasum -a 256",
+  "git show ce0915c1b86765dce2add68704e47107202637fa:docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md | shasum -a 256",
   "python3 -c \"import json;r=json.load(open('docs/analyses/bambu-estrutural/REGISTRO_CONFERENCIA_artigo-didatico-bambu-estrutural.json'));print(r.get('placar') or r.get('resumo'))\"",
   "os PDFs: gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-estrutural-auditoria-sol-20261205/pdf/"
  ],
@@ -1144,7 +1152,7 @@
  },
  "pacote": {
   "manifest_path": "docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R7_<curto>.json",
-  "commit_do_conteudo": "82403adf5f9127324ab3d451ae6c293e3916603c",
+  "commit_do_conteudo": "ce0915c1b86765dce2add68704e47107202637fa",
   "commit_do_pacote": null,
   "nota": "o commit do pacote fica nulo porque um commit nao pode nomear a si mesmo; localize o pacote pelo caminho no historico"
  },
