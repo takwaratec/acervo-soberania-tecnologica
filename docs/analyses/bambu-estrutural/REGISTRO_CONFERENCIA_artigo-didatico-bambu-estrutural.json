@@ -5,8 +5,8 @@
  "regua": "todo numero dentro dos parenteses conta, inclusive o ano, o numero de tabela e a segunda pagina; ano e pagina sao numeros como os outros e passam pela mesma prova",
  "alvo": "docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md",
  "total_fontes_citadas": 45,
- "total_numeros_citados": 250,
- "resolvidos_no_corpo_da_ficha": 250,
+ "total_numeros_citados": 244,
+ "resolvidos_no_corpo_da_ficha": 244,
  "veredito": "PASS",
  "blocos_que_nao_resolvem": [],
  "fontes_sem_ficha_declaradas": [
