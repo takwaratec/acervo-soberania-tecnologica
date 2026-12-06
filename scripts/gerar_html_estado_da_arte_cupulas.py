@@ -13,8 +13,14 @@ import subprocess
 
 RAIZ = pathlib.Path(subprocess.check_output(
     ["git", "rev-parse", "--show-toplevel"], text=True).strip())
-SRC = RAIZ / "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md"
-OUT = RAIZ / "docs/analyses/cupulas-geodesicas/estado-da-arte.html"
+import sys as _sys
+_SRC_PADRAO = "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md"
+_OUT_PADRAO = "docs/analyses/cupulas-geodesicas/estado-da-arte.html"
+_SRC_ARG = _sys.argv[1] if len(_sys.argv) > 1 else _SRC_PADRAO
+_OUT_ARG = _sys.argv[2] if len(_sys.argv) > 2 else _OUT_PADRAO
+SRC = RAIZ / _SRC_ARG
+OUT = RAIZ / _OUT_ARG
+EDICAO_DE_LEITURA = (_SRC_ARG != _SRC_PADRAO)
 
 CSS = """
 :root { --tinta:#1a1a1a; --papel:#fbfaf7; --suave:#6b6b6b; --linha:#dcd8cf; --destaque:#4a5d4e; }
@@ -180,6 +186,17 @@ n_fichas = fm.get("fontes_no_eixo_cupulas", "13")
 versao = fm.get("versao", "3")
 data_revisao = fm.get("data_revisao", "")
 
+_RODAPE_AUDITORIA = (
+    f"{n_anc} ancoras de ficha e pagina em {n_fichas} obras. Producao assistida por inteligencia artificial.\n"
+    "Cada afirmacao numerica foi ancorada em ficha e pagina. NEM TODAS foram testadas contra a extracao: das 124 ancoras de pagina, 98 encontram unidade (52 na pagina exata, 46 na mesma fonte) e 26 caem em fontes sem arquivo de unidade. A cobertura e parcial e esta declarada aqui para nao ser lida como total.\n"
+    "PASS nao e homologacao."
+)
+_RODAPE_LEITURA = (
+    f"{n_anc} referencias de obra e pagina em {n_fichas} obras. Producao assistida por inteligencia artificial.\n"
+    "Cada numero deste texto vem com a pagina de onde saiu. Onde a fonte nao foi lida na integra, o texto diz; onde a fonte se contradiz, o texto mostra a contradicao."
+)
+rodape = _RODAPE_LEITURA if EDICAO_DE_LEITURA else _RODAPE_AUDITORIA
+
 HTML = f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -201,11 +218,9 @@ HTML = f"""<!doctype html>
 <footer>
 <p><strong>Fabio Takwara</strong> · Acervo Soberania Tecnologica · gaveta cupulas-geodesicas · versao {esc(versao)} · {esc(data_revisao)}</p>
 <p><strong>{palavras}</strong> palavras (corpo sem frontmatter e sem o titulo H1, ancoras removidas) · <strong>{palavras_cru}</strong> palavras em contagem crua por espaco sobre o mesmo corpo, ancoras incluidas. Documento derivado por script de
-<code>docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md</code>.
+<code>{_SRC_ARG}</code>.
 sha256 do fonte: <code>{sha}</code></p>
-<p>{n_anc} ancoras de ficha e pagina em {n_fichas} obras. Producao assistida por inteligencia artificial.
-Cada afirmacao numerica foi ancorada em ficha e pagina. NEM TODAS foram testadas contra a extracao: das 124 ancoras de pagina, 98 encontram unidade (52 na pagina exata, 46 na mesma fonte) e 26 caem em fontes sem arquivo de unidade. A cobertura e parcial e esta declarada aqui para nao ser lida como total.
-PASS nao e homologacao.</p>
+<p>{rodape}</p>
 </footer>
 </main>
 </div>

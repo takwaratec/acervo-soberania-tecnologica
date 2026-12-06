@@ -23,13 +23,15 @@ Pasta: `docs/analyses/cupulas-geodesicas/`.
 
 | # | arquivo | por que ler |
 |---|---|---|
-| 1 | `16-estado-da-arte-em-prosa.md` | **o objeto.** Prosa em três partes: texto corrido, glossário, bibliografia. 508 linhas (`wc -l` em 2026-12-05) |
+| 0 | `17-cupulas-geodesicas-edicao-de-leitura.md` | **comece aqui, se você quer ler, e não auditar.** Edição de leitura em sete movimentos, com a nota metodológica e de autoria ao final |
+| 1 | `16-estado-da-arte-em-prosa.md` | **o objeto auditado.** Prosa em três partes: texto corrido, glossário, bibliografia. Preservado como referência histórica da versão 11 |
 | 2 | `INSTRUMENTO_DE_AUDITORIA.md` | como o material foi conferido, o que o instrumento mede, e os furos já conhecidos |
 | 3 | `TRAJETORIA_AUTORAL_REGISTROS.md` | levantamento dos registros do próprio autor (IFB, CEFET, Nature Awards, painel de 2018), com caminho de cada fonte |
 | 4 | `FONTES_ADICIONAIS.md` | as 18 fontes citadas sem ficha selada, em quatro grupos, com regime de cada uma |
 | 5 | `fichas/` | 15 fichas de fonte, com página e unidade ancorada |
 | 6 | `unidades/` | 104 unidades semânticas; `_indice.json` traz o placar derivado |
 | 7 | `estado-da-arte.html` | a peça diagramada, gerada do `.md`; o rodapé traz o `sha256` do fonte |
+| 7b | `cupulas-edicao-de-leitura.html` | a edição de leitura diagramada, gerada do mesmo molde; rodapé sem a nota de auditoria |
 | 8 | `AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f.json` | o selo: 26 objetos com bytes e `sha256` |
 
 ## 2. O que conferir, e onde está
