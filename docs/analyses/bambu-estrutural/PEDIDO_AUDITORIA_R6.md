@@ -15,7 +15,7 @@ publico: "auditor externo sem acesso ao disco do autor"
 
 - **Repositório:** `https://github.com/takwaratec/acervo-soberania-tecnologica`
 - **Branch:** `hermes/bambu-v91-residuos-acv-20261205`
-- **Entrada do pacote:** `docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R7_<alvo>.json`, ao lado da resposta de hashes. O manifesto nomeia o commit do conteúdo.
+- **Entrada do pacote:** `docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R7.json`, ao lado da resposta de hashes. O manifesto nomeia o commit do conteúdo.
 - **Leia o instrumento antes do objeto:** `docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md`
 - **Os PDFs:** pasta em leitura, `TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-estrutural-auditoria-sol-20261205/pdf/` — 37 arquivos, todos com `sha256` no manifesto.
 
