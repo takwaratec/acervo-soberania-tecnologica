@@ -1,12 +1,14 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
-  "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261204-R1",
-  "commit_alvo": "2b53814fa57848dba85e31655add3234fe237a85",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f.json",
-  "sha256_do_manifesto": "601c46be89867d93fec43646081feb7eaf8a535b12591a402619d89128b53a7e",
-  "metodo": "Para os 13 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
+  "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R2",
+  "commit_alvo": "f8e6295d46a5febf7d6b3448e243f883e2cbd1ac",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json",
+  "sha256_do_manifesto": "e344f69faf63f5ab8f556ba65bcc80b1838fe36570c827c480e5580c52f1c495",
+  "metodo": "Para os 15 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
+      "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+      "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
       "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
       "docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md",
       "docs/analyses/cupulas-geodesicas/fichas/fuller-1954-building-construction.md",
@@ -37,8 +39,10 @@
       "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md"
     ]
   },
-  "total_fontes": 26,
+  "total_fontes": 28,
   "fontes_sha256": {
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "14cfa4c2a4ab8b4e4798d6260f9cf553ba5495eab86ebe93dfc47a9dde54aa2e",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "dfbf00417c9ab3879db4004194f72f9ad7cdcf27e023ae515a1531efb52849fc",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md": "3f8ca95043b9385cf18966167475a36be438acfa428a99c3d075b6b71dac3c54",
@@ -53,7 +57,7 @@
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/kumamoto-2016-casas-domo-eps.md": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md": "36cdc62807b4fb92160dde8438e343e6d49b483d80dead5e6bfb32d7edf7f71d",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/may-2015-shell-sellers-zeiss-dywidag-jena.md": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md": "318bb23e102b582694300a55ebdd93fc72394c026095be8adc06d426d382cdd7",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md": "9a51ac4f238a0067c41f96ccf953372b6d51b9a6d7d5ad69480ef3ec0eeadd34",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/minke-building-with-bamboo.md": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md": "406da8f1795b69f893be22f90f554459b9603eb4c4dabe68c5afa1a7a87cf224",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/mncwango-allopi-2019-expanded-polystyrene-dwellings.md": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
@@ -66,5 +70,5 @@
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e"
   },
-  "bytes_do_manifesto": 28022
+  "bytes_do_manifesto": 33208
 }
