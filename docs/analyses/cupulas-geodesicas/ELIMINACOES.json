@@ -287,6 +287,22 @@
    "data": "2026-12-06",
    "motivo": "par da rodada R2, substituido pelo de 2ec0d828: o objeto foi reescrito apos orientacao editorial externa (nove correcoes cientificas e capitulo II reconstruido), e o selo antigo apontava para um texto que nao e mais o submetido. Conteudo recuperavel por git show.",
    "autorizacao": "FABIO — orientacao ao executor de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2ec0d828",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2ec0d828.json",
+   "sha256": "3a771183be7633dfe6ff3ffaef63b2c6ee432519cada3adaa565c380fe4efc4e",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 8a6f4eae: correcao de dois fatos no objeto (nome do sitio, sobrenome civil nas referencias) e entrada da nota de nome. O selo anterior apontava para bytes que nao sao mais os submetidos. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2ec0d828",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2ec0d828.json",
+   "sha256": "e359418add98a522890cd6d285c0fe8e1c87df0f879fc7f6955077bb0c1c27ba",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 8a6f4eae: correcao de dois fatos no objeto (nome do sitio, sobrenome civil nas referencias) e entrada da nota de nome. O selo anterior apontava para bytes que nao sao mais os submetidos. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
   }
  ]
 }
