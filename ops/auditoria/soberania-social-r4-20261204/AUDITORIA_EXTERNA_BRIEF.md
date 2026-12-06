@@ -14,10 +14,10 @@ Se algo aqui parecer sugerir uma conclusão, ignore: o objetivo é que você che
   `gerar_html_estado_da_arte_soberania.py`
 - Registros gerados: `REGISTRO_DE_COBERTURA_DO_EIXO.json`, `ALIAS_OBRAS_ESTADO_DA_ARTE.json`,
   `PROVA_CITACOES.json`, `CUSTODIA_PARA_AUDITORIA_EXTERNA.json`
-- Custódia publicada no Drive (leitura, com o link): https://drive.google.com/open?id=1rTni8TTWmPKmMq9badJ3bhxxMLK7mCj-
-- Índice da custódia: https://drive.google.com/open?id=1FY3JnVph4W5bvoshbgjnk_MyIEgomFVo (arquivo `INDICE_CUSTODIA.json`: obra, arquivo, bytes, sha256 e páginas citadas)
+- Custódia publicada no Drive (leitura, com o link): https://drive.google.com/open?id=1Gpfg0LEBVIkPLZSQMEBx9okj5d0huwKc
+- Índice da custódia: https://drive.google.com/open?id=1SInAhcGxpGgJB7YBn9I7gU4t5tiWvf3v (arquivo `INDICE_CUSTODIA.json`: obra, arquivo, bytes, sha256 e páginas citadas)
 
-A custódia foi consolidada numa pasta única, com 41 PDFs e 202.782.389 bytes. Cada arquivo foi **baixado de
+A custódia foi consolidada numa pasta única, com 41 PDFs e 239.730.344 bytes (todos .pdf; nenhum extrato). Cada arquivo foi **baixado de
 volta do Drive e teve o sha256 recalculado** (41 de 41 conferem); o índice publicado traz o hash de cada um.
 
 ## A regra que o documento se compromete a cumprir
