@@ -92,16 +92,17 @@ def registro_na_base(base_sha, caminho):
     Criação é o bootstrap legítimo: a frente ainda sem arquivo precisa de um commit que o crie, e nesse
     commit não há campo anterior a preservar. Alteração é o que se mede.
     """
+    # Ausência se pergunta ao git por CATÁLOGO, não por texto de erro. Antes eu casava três frases na
+    # mensagem, e o `git show` inclui o caminho pedido no próprio erro: um arquivo chamado
+    # "does not exist.md" faria uma base ilegível passar por criação (achado do parecer, 06/12).
+    # `cat-file -e <base>:<caminho>` responde 0 quando o objeto existe e falha quando não existe —
+    # e o commit-base, esse, já foi validado antes de chegar aqui.
     try:
-        texto = git("show", f"{base_sha}:{caminho}")
-    except MedicaoFalhou as e:
-        # Falhar aqui NÃO é "não existia": silêncio viraria PASS. Base sem o arquivo é a única
-        # leitura que autoriza a criação; qualquer outra falha é NÃO MEDIDO.
-        if "exists on disk, but not in" in str(e) or "does not exist" in str(e) or "unknown revision" in str(e):
-            return None
-        raise
+        git("cat-file", "-e", f"{base_sha}:{caminho}")
+    except MedicaoFalhou:
+        return None
     try:
-        return json.loads(texto)
+        return json.loads(git("show", f"{base_sha}:{caminho}"))
     except Exception as e:
         raise MedicaoFalhou(f"registro '{caminho}' na base não é JSON legível: {e}")
 
