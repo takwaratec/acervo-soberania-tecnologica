@@ -1,3 +1,12 @@
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+responsavel_curadoria: MTCC-MEMORIA-AUTORAL
+titulo: Corpus em vídeo — três canais, quatro gerações de conexão (2012–2021)
+data: 2026-12-05
+frente: MTCC-MEMORIA-AUTORAL
+---
+
 # Corpus em vídeo — três canais, quatro gerações de conexão
 
 **Frente:** MTCC-MEMORIA-AUTORAL

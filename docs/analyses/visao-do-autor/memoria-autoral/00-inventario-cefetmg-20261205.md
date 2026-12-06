@@ -1,3 +1,12 @@
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+responsavel_curadoria: MTCC-MEMORIA-AUTORAL
+titulo: Inventário CEFET-MG — reconhecimento intelectual dos 767 arquivos recuperados
+data: 2026-12-05
+frente: MTCC-MEMORIA-AUTORAL
+---
+
 # Inventário CEFET-MG — reconhecimento intelectual dos 767 arquivos recuperados
 
 **Frente:** MTCC-MEMORIA-AUTORAL · tarefa `R4-MTCC-MEMORIA-AUTORAL-ICONOGRAFIA-20261205-R1`

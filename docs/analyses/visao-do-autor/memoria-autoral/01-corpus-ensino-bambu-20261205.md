@@ -1,3 +1,12 @@
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+responsavel_curadoria: MTCC-MEMORIA-AUTORAL
+titulo: Corpus de ensino da Tecnologia Takwara — Nature Awards e conteúdo programático do bambu
+data: 2026-12-05
+frente: MTCC-MEMORIA-AUTORAL
+---
+
 # Corpus de ensino da Tecnologia Takwara — Nature Awards e conteúdo programático do bambu
 
 **Frente:** MTCC-MEMORIA-AUTORAL · tarefa `R4-MTCC-MEMORIA-AUTORAL-ICONOGRAFIA-20261205-R1`
