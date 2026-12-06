@@ -60,3 +60,9 @@ A citação passou de chave interna da ficha para autor e ano, apontando para a 
 - se a versão 10 ficou mais legível sem perder rigor, ou se perdeu rigor para ficar legível — em uma frase.
 
 `aprovado com ressalva` é resposta aceitável. `parece bom` não é.
+
+---
+
+## Nota da rodada
+
+O pacote desta rodada foi refeito depois da última alteração substancial do artigo, que é a passagem de estilo. O `alvo_commit` do manifesto, `a2fe5bf8`, é o último commit que mudou os bytes auditados. Duas correções anteriores na mesma branch foram incorporadas por merge da `main`, e a base medida é a `main` de `ac199dd0`.

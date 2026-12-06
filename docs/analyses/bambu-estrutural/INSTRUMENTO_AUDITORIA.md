@@ -104,7 +104,7 @@ A v7 passou por cinco rodadas de correção (v8, v9, v9.1, v9.2 e v10), e cada u
 
 ## 7. Tabela de custódia
 
-37 artefatos para 43 fichas de obra: 35 PDFs, 2 capturas web, e um livro que serve a 7 fichas de capítulo. Soma de 326.7 MB em disco na pasta original. Os dezesseis primeiros caracteres do `sha256` estão aqui; o hash completo está no `INDICE_CUSTODIA.json`.
+37 artefatos para 43 fichas de obra e 79 fichas na gaveta: 35 PDFs, 2 capturas web, e um livro que serve a 7 fichas de capítulo. Soma de 326.7 MB em disco na pasta original. Os dezesseis primeiros caracteres do `sha256` estão aqui; o hash completo está no `INDICE_CUSTODIA.json`.
 
 | arquivo na pasta da rodada | bytes | sha256 (16) | fichas que apontam para ele |
 |---|---|---|---|
