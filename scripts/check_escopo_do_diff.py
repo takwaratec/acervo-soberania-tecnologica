@@ -110,6 +110,12 @@ def escopo_do_registro(registro_dir, frente):
     escopos = [_prefixo(e) for e in (reg.get("write_scope") or []) if isinstance(e, str) and e.strip()]
     if not escopos:
         raise MedicaoFalhou(f"frente '{frente}' não declara write_scope: sem gaveta não há escopo")
+    # O REGISTRO NÃO É TERRITÓRIO DE FRENTE (2026-12-06). `governanca/frentes/<FRENTE>.json` é concedido pelo
+    # gate, nunca pedido pelo write_scope. Antes, a frente ainda sem arquivo de registro só tinha uma saída:
+    # declará-lo no próprio write_scope — e isso criava autoalteração, porque o arquivo passava a estar dentro
+    # do escopo que ele mesmo mede (achado P5). A concessão resolve o bootstrap; a igualdade de campos, o resto.
+    registro_proprio = os.path.join(registro_dir, os.path.basename(alvo))
+    escopo_declarado = list(escopos)
     outros = {}
     for p in glob.glob(os.path.join(registro_dir, "*.json")):
         nome = os.path.splitext(os.path.basename(p))[0]
@@ -126,7 +132,7 @@ def escopo_do_registro(registro_dir, frente):
         if str(r.get("estado", "")).upper() in NAO_DISPUTAM_ESCOPO:
             continue
         outros[nome] = [_prefixo(e) for e in (r.get("write_scope") or []) if isinstance(e, str) and e.strip()]
-    return escopos, outros
+    return escopos + [registro_proprio], outros, escopo_declarado, registro_proprio
 
 
 NAO_DISPUTAM_ESCOPO = {"CANCELADA", "ABSORVIDA", "ENCERRADA", "ABSORVIDA_INSTRUMENTO"}
@@ -190,20 +196,36 @@ def main(argv=None):
 
     outros = {}
     colisoes = []
+    escopo_declarado: list[str] = []
+    registro_proprio = ""
+    alteracao_do_registro: list[dict] = []
     if a.frente:
         if not a.registro:
             print(f"NAO_MEDIDO frente '{a.frente}' declarada sem --registro: a gaveta tem de vir do "
                   f"registro vivo, não de lista digitada (A9).")
             return 2
         try:
-            a.permitir, outros = escopo_do_registro(a.registro, a.frente)
+            a.permitir, outros, escopo_declarado, registro_proprio = escopo_do_registro(a.registro, a.frente)
         except MedicaoFalhou as e:
             print(f"NAO_MEDIDO {e}")
             return 2
         # A9.2: escopo que contém — ou repete — o de outra frente aberta é recusa, não alerta.
         for nome, escopos in sorted(outros.items()):
             for proprio in a.permitir:
+                # A9.2 não se aplica ao arquivo de registro de uma frente: a frente autoral declara o
+                # próprio arquivo no write_scope (autorreferência), e sob governanca/** da REGENCIA essa
+                # declaração seria lida como "colisão" — recusa de todo commit no espelho (medido em 06/12).
+                if proprio.rstrip("/") == registro_proprio.rstrip("/"):
+                    continue
                 for escopo in escopos:
+                    # Registro de frente que OUTRA frente declarou no próprio write_scope (autorreferência do
+                    # bootstrap) não é colisão com o diretório que o abriga: é um arquivo dentro de uma pasta.
+                    # Sem esta exceção, governanca/** da REGENCIA "contém" o registro de toda frente que se
+                    # declarou — e nenhum commit no espelho passa (medido em 06/12).
+                    if escopo.rstrip("/").endswith(".json") and not proprio.rstrip("/").endswith(".json"):
+                        continue   # arquivo de frente não é gaveta: não contém nem é contido por diretório
+                    if escopo.rstrip("/") == proprio.rstrip("/"):
+                        continue
                     if contem(escopo, proprio):
                         tipo = "idêntico a" if escopo == proprio else "contém"
                         colisoes.append({"frente": nome, "tipo": tipo, "escopo": escopo})
