@@ -39,7 +39,9 @@ Uma cúpula geodésica é, portanto, uma coleção de cordas organizadas em tri�
 
 O número de triângulos vem de dois parâmetros, e a confusão entre eles é comum. O primeiro é o **poliedro de partida**, que quase sempre é o icosaedro — vinte faces triangulares — mas não precisa ser. O segundo é a **frequência**, que é quantas vezes cada aresta daquele poliedro foi subdividida. Frequência 1 é o poliedro original, com faces grandes. Frequência 2 divide cada aresta em dois e cada triângulo em quatro. Frequência 3 divide em três e em nove. Quanto maior a frequência, mais a malha se aproxima da esfera e mais curtas ficam as barras, e é isso que decide se a peça cabe numa camionete ou precisa de guindaste.
 
-A escolha do poliedro de partida não é detalhe de desenho. No icosaedro, cinco arestas chegam a cada vértice. No cubo, quatro. Isso muda o nó do topo da cúpula: com icosaedro ele recebe cinco varas; com cubo, quatro. E muda o vão entre varas vizinhas, porque quatro varas em torno do mesmo ponto deixam um espaço maior entre elas do que cinco.
+A escolha do poliedro de partida não é detalhe de desenho, e ela não se resolve com uma regra única. Na cúpula geodésica, o número de varas que chegam a um nó **varia dentro da mesma malha**. Numa cúpula que parte do icosaedro há nós de cinco varas e nós de seis, no encontro dos triângulos, e há nós de quatro na borda, onde a malha se apoia no chão. Numa cúpula que parte do cubo há nós de seis no encontro dos triângulos, e o topo continua com **quatro**.
+
+O que importa para o que vem depois não é a contagem média, é o **nó do topo**. No icosaedro ele recebe cinco varas. No cubo, quatro. Com quatro varas em torno do mesmo ponto o vão entre elas é maior, e é esse vão maior que deixa a estrutura com folga para ceder para dentro.
 
 As duas cúpulas que construí mostram essa diferença. A primeira é de **frequência 3 sobre icosaedro**, com **10 metros de diâmetro** `painel-2018-tecnica-imperveg` (§4). A segunda é de **frequência 2 sobre cubo**, e é a montagem que está registrada em vídeo — foi nela que o nó do topo abriu.
 
@@ -101,7 +103,13 @@ A cúpula de frequência 2 sobre cubo foi montada e está registrada em vídeo. 
 
 No cubo, o topo recebe **quatro** varas, e não cinco como no icosaedro. Com quatro varas em torno do mesmo nó, o espaço entre elas é maior, e essas quatro varas **colapsaram para dentro**. Não foi uma peça que rompeu. Foi o conjunto do topo que cedeu, e cedeu na direção em que havia folga para ceder.
 
-Foi dessa observação que nasceu a ideia do amortecimento por anéis de borracha, e é bom que a origem fique clara: a arruela não foi deduzida da literatura nem adaptada de outro sistema. Foi a resposta a um colapso que aconteceu **naquele nó, com aquela geometria, naquela montagem**.
+Vale comparar as duas geometrias no mesmo ponto. No icosaedro, o nó do topo recebe cinco varas, e as cinco ficam mais próximas entre si. A distância menor entre as varas distribui melhor a carga e **amortece** o efeito do colapso. No cubo, são quatro, e mais afastadas, e o colapso acontece. Não houve, porém, ensaio de carga sobre a cúpula de cubo, e por isso não se sabe com que carga ela colapsaria. O que se sabe é o que se observou e a razão provável: as conexões são flexíveis, e sem o disco de borracha elas não seguram o nó contra o movimento.
+
+Foi dessa observação que nasceu a ideia do amortecimento por anéis de borracha, e é bom que a origem fique clara. A arruela não foi deduzida da literatura nem adaptada de outro sistema. Foi a resposta a um colapso que aconteceu **naquele nó, com aquela geometria, naquela montagem**.
+
+**O que o disco deve fazer, e é hipótese.** A ideia é que a própria pressão das pontas das arestas sobre o disco de borracha impeça o colapso, e impeça nos dois sentidos. Pense no disco apertado entre as ponteiras. Se o nó tende a fechar para dentro, as pontas comprimem o disco de um lado; se tende a abrir para fora, comprimem do outro. A borracha resiste à compressão nas duas direções ao mesmo tempo, e é essa resistência que trava o movimento. O disco não é amortecedor no sentido de absorver impacto; ele é o elemento que dá ao nó uma resistência ao deslocamento que a conexão flexível sozinha não tem.
+
+**E isso não foi medido.** A cúpula de cubo não recebeu ensaio de carga, o disco não foi submetido a ensaio de arrancamento, e o que se sabe é a observação do colapso e a razão pela qual se espera que o disco o evite.
 
 O que dá nome ao sistema é a pilha de arruelas no encontro das duas ponteiras. **Duas arruelas de aço prendem as sapatilhas, uma arruela de borracha vai por cima e por baixo, e sobre a borracha vai outra arruela de aço que faz a pressão.** A borracha vem de disco de pneu `conexao-semiflexivel-arruelas-borracha` (descrição do autor, 2026-12-03). Fixação e vedação são feitas por **injeção de PU vegetal expansivo de alta densidade**, que preenche o vazio da extremidade e engloba o cabo e a prensa interna; o acabamento externo é laminação de PU vegetal com fibra de sisal sobre cerca de **6 cm** da ponta `a1-4-conexoes-semiflexiveis-geodesicas` (memorial, seções 2 a 5).
 
