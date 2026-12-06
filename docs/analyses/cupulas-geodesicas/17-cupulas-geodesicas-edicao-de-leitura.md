@@ -39,7 +39,7 @@ Uma cúpula geodésica é, portanto, uma coleção de cordas organizadas em tri�
 
 O número de triângulos vem da **frequência**, que é quantas vezes cada aresta do poliedro de partida foi subdividida. Frequência 1 é o poliedro original, com faces grandes. Frequência 3 divide cada aresta em três e cada triângulo em nove. Quanto maior a frequência, mais a malha se aproxima da esfera e mais curtas ficam as barras — e é isso que define se a peça cabe numa camionete ou precisa de guindaste. A cúpula que construí é de frequência 3, com **10 metros de diâmetro** `painel-2018-tecnica-imperveg` (§4).
 
-A confusão mais comum da área é tratar a cúpula geodésica e a cúpula monolítica como a mesma coisa. A monolítica é uma casca contínua de concreto, sem malha e sem nó — outra linhagem estrutural, com outro comportamento e outra literatura `south-1979-building-structure-method` (p. 2). Transportar resultado de casca lisa para treliça é o erro que contamina boa parte do que se escreve sobre domos, e ele vai reaparecer neste texto mais de uma vez.
+A confusão mais comum da área é tratar a cúpula geodésica e a cúpula monolítica como a mesma coisa. A monolítica é uma casca contínua, **sem malha e sem nó** — e o material dela não é um só: há cúpulas monolíticas de concreto, de terra, de painéis de OSB e de cobertura vegetal, inclusive palha. O que define a linhagem não é o material, é a **continuidade da casca**: ela trabalha como superfície, e não como coleção de barras `south-1979-building-structure-method` (p. 2). Essa diferença é o que importa para quem lê o resto deste texto. Casca contínua e malha de barras distribuem carga por mecanismos distintos, respondem a vento de forma distinta e falham de forma distinta. Transportar resultado de casca lisa para treliça — ou o contrário — é o erro que contamina boa parte do que se escreve sobre domos, e ele vai reaparecer mais de uma vez aqui.
 
 ## O que Fuller de fato escreveu, e o que a citação repetiu
 
@@ -71,9 +71,9 @@ O livro oferece outra coisa, e ela vale. Define **sinergia** como o comportament
 
 A primeira cúpula que montei tinha a geometria certa e o problema errado. A malha fechava, as barras chegavam ao nó, e ainda assim a estrutura pedia manutenção onde ninguém esperava: no encontro entre as peças, não no meio do vão.
 
-O registro mais antigo que tenho desse período é fotográfico e audiovisual, e não é anterior a **2014** — a datação de 2013 que circulou em versões anteriores deste texto não se sustenta em documento, e foi retirada. O que está datado é isto: a cobertura foi fotografada em **agosto de 2014**, e o interior em **dezembro de 2017** `painel-2018-tecnica-imperveg` (legendas). O domo tem **10 metros de diâmetro**, geometria **3V**, e foi montado em **1 hora e 30 minutos** com equipe pequena `painel-2018-tecnica-imperveg` (§4).
+O registro mais antigo que tenho desse período é fotográfico e audiovisual, e **não é anterior a 2014**. O que está datado é isto: a cobertura foi fotografada em **agosto de 2014**, e o interior em **dezembro de 2017** `painel-2018-tecnica-imperveg` (legendas). O domo tem **10 metros de diâmetro**, geometria **3V**, e foi montado em **1 hora e 30 minutos** com equipe pequena `painel-2018-tecnica-imperveg` (§4).
 
-Uma hora e meia para 10 metros de vão não é número de catálogo. É a consequência direta de duas decisões de projeto: a malha de frequência 3, que mantém as barras curtas o bastante para serem carregadas à mão, e a conexão que se aperta no lugar, sem solda e sem ferramenta especial. Estruturas desse vão costumam exigir guindaste; esta exigiu escada.
+O número só faz sentido com o método, e o método é o oposto do convencional: **não houve nenhum artifício de subida**. Nem guindaste, nem macaco, nem torre de içamento. A cúpula foi erguida **com as mãos, pelos próprios montadores**: a montagem começou pelo centro, no alto, e a estrutura foi subindo à medida que as varas eram acrescentadas a partir da saia. Quem monta não levanta a cúpula pronta — ele constrói de cima para baixo em relação à malha e de baixo para cima em relação ao chão, fechando anéis e acrescentando altura conforme a base se completa.
 
 ## A única correção que a estrutura pediu, e por que ela importa
 
@@ -97,7 +97,7 @@ A segunda função pretendida é vedação mecânica: a arruela pressiona a pont
 
 Em 2018, reuni o estado do sistema numa peça técnica de página única — um painel, com fotografias, cortes e a memória descritiva da conexão. A peça foi confeccionada para o **Congresso Mundial de Bambu daquele ano** e **não chegou a ser apresentada**. Ela não é comunicação em evento, e este texto não a cita como tal: é um registro datado do que existia em 2018, produzido pelo próprio pesquisador `painel-2018-tecnica-imperveg`.
 
-O que o painel declara é o que vale reter. Ele registra o financiamento com a formulação do autor — *"investigação empírica e totalmente financiado pelo pesquisador"*, ao longo de oito anos — e registra a única correção de campo: os colmos rachados, preenchidos com resina expansível. Não há, em nenhuma parte, a afirmação de que a estrutura tenha sido ensaiada. Isso é raro num documento de divulgação de sistema próprio, e é o motivo pelo qual o painel pode ser usado como fonte.
+O que o painel declara é o que vale reter. Ele registra o financiamento com a formulação que eu mesmo escrevi — *"investigação empírica e totalmente financiado pelo pesquisador"*, ao longo de oito anos — e registra a única correção de campo: os colmos rachados, preenchidos com resina expansível. Não há, em nenhuma parte, a afirmação de que a estrutura tenha sido ensaiada. Isso é raro num documento de divulgação de sistema próprio, e é o motivo pelo qual o painel pode ser usado como fonte.
 
 O painel é, hoje, o registro mais antigo de campo do sistema. Ele é anterior à literatura que os capítulos seguintes citam, e essa anterioridade é o argumento central deste texto: a conclusão de que o problema está no nó foi tirada do canteiro, não da bibliografia.
 
@@ -217,9 +217,25 @@ A licença era cobrada a **0,33 Reichsmark por metro quadrado de superfície de 
 
 Existe uma obra que descreve domos geodésicos de bambu **efetivamente construídos**. Um deles tem cerca de **20 m²**, pesa **200 kg** e sustenta telhado verde de **12 toneladas** `minke-building-with-bamboo` (p. 62).
 
-O telhado pesa **sessenta vezes** mais que a estrutura que o sustenta. Se a estrutura aguenta, é porque a malha distribui a carga entre muitas barras — e nenhuma barra isolada explicaria o resultado. Mas isso descreve o que a estrutura **faz**; não demonstra uma propriedade que a geometria sozinha assegure. A sinergia do livro de 1969 fica como conceito, não como causa medida.
+O telhado pesa **sessenta vezes** mais que a estrutura que o sustenta. Se a estrutura aguenta, é porque a malha distribui a carga entre muitas barras — e nenhuma barra isolada explicaria o resultado. Mas isso descreve o que a estrutura **faz**; não demonstra uma propriedade que a geometria sozinha assegure.
 
-A leitura desta obra ainda não foi conferida página a página, e por isso ela não entra aqui como evidência numérica. Entra no texto como **registro do construível**, não como evidência numérica: prova que o sistema é construível com material vegetal e com carga de cobertura muito acima da própria. Não prova desempenho sob vento, sismo ou fogo.
+## O detalhe da conexão do FEB, e por que ele não é o que se espera
+
+Vale abrir a página 62 inteira, porque a resposta para "que conexão segurou 12 toneladas" é mais estreita e mais útil que a pergunta.
+
+O domo foi construído no **Building Research Laboratory (FEB)**, da Universidade de Kassel, sob a direção do autor do manual. Sobre os colmos há uma **membrana semitransparente de tecido de poliéster revestido de PVC**, que serve ao mesmo tempo como impermeabilização e como claraboia central, e que é **pré-tensionada por uma coluna de guadua pendurada** `minke-building-with-bamboo` (p. 62).
+
+E a conexão com o solo é esta, nas palavras do próprio manual: **as pontas dos colmos se apoiam num balde reciclado cheio de areia**. O texto explica a razão, e ela é de engenharia, não de improviso: se um colmo recebe mais carga que outro, ele **penetra mais fundo na areia** até que todos transmitam a mesma força `minke-building-with-bamboo` (p. 62).
+
+A areia funciona como **apoio articulado e autoajustável**. Três propriedades vêm juntas: ela redistribui carga sem cálculo, ela permite rotação da base — o que alivia a flexão no colmo — e ela custa o preço de um balde. Não é um detalhe de canteiro pobre; é o mesmo princípio que um apoio elastomérico persegue, resolvido por granulometria em vez de polímero.
+
+Duas precisões que o texto precisa fazer, porque a generalização fácil está à mão. **A primeira:** essa é a conexão com o **solo**, e não o nó entre colmos na malha. O manual descreve esse apoio como a solução de fundação do domo e a repete, na página 49, como a solução mais simples para junta articulada de coluna que ele conhece `minke-building-with-bamboo` (p. 49). O detalhamento do **nó entre colmos** do FEB não está descrito no capítulo: as fotografias 10.70 e 10.71 mostram a estrutura montada, e Minke não escreve o detalhe. Dizer que o domo do FEB "tem a conexão tal" seria ir além do que a fonte diz.
+
+**A segunda precisão é a mais importante para este texto.** O FEB não é precedente de tudo. O manual descreve, em outra seção, um sistema diferente: **conectores de borracha** que facilitam bom contato sobre toda a área, sem exigir os cortes em "boca de peixe" nas pontas dos colmos, desenvolvimento de Adán Piza `minke-building-with-bamboo` (p. 44). É o mesmo princípio da arruela elastomérica — interpor material deformável para distribuir tensão de contato —, descrito por um manual de referência, aplicado a bambu, e anterior a este sistema.
+
+Isso não diminui a hipótese que este texto apresenta; situa ela. A ideia de interpor elastômero entre colmo e ligação não é original, e a literatura já a tinha resolvido por borracha (Piza, no manual de Minke), por chapa de aço galvanizado (Bangalore, 2025) e por tira de câmara de pneu (Ostapiv, 2018). O que continua sem resposta em todas elas é a mesma coisa: **quanto** de carga essa interposição suporta, e **onde** o limite se desloca. A contribuição possível não é a invenção do princípio, é a curva.
+
+O capítulo de domos e o de juntas desta obra foram lidos no exemplar custodiado; o que fica fora do texto é o resto do manual, que trata de outros sistemas. O que ela prova é o **construível**: que o sistema se ergue com material vegetal e suporta carga de cobertura muito acima da própria. O que ela não prova é desempenho sob vento, sismo ou fogo.
 
 ## O que já foi ensaiado, e o que quase ninguém ensaiou
 
@@ -411,7 +427,7 @@ Este texto é uma **edição de leitura**. Ele reorganiza, em sete movimentos, o
 
 **Sobre a voz.** Os capítulos II, VI e parte do V descrevem trabalho do próprio autor: a cúpula construída, a conexão, o painel de 2018, o forno, o curso. Nessas passagens o texto fala em primeira pessoa, porque são decisões e observações de quem construiu. Nos capítulos I, III, IV e VII, onde o assunto é obra de terceiro, a voz é impessoal, e a fonte é citada por identificador e página.
 
-**Sobre os limites de datação.** Constam como datados: cobertura em **agosto de 2014**, interior em **dezembro de 2017**, conexão concebida em **2014**, painel de **2018 não apresentado**. Uma data de 2013 que circulou em versões anteriores **não se sustenta em documento** e foi retirada; o acervo tem registro fotográfico e audiovisual de domo com cerca de 10 metros, sem datação documentada anterior a 2014.
+**Sobre os limites de datação.** Constam como datados: cobertura em **agosto de 2014**, interior em **dezembro de 2017**, conexão concebida em **2014**, painel de **2018 não apresentado**. O acervo tem registro fotográfico e audiovisual de domo com cerca de 10 metros, sem datação documentada anterior a 2014.
 
 **Sobre a propriedade intelectual.** **Não há patente depositada.** Houve início de processo em 2012, que não foi adiante. O memorial descritivo existe e é citado; a proteção industrial não.
 
@@ -572,7 +588,7 @@ MELO, João Correia de; RIPPER, José Luiz; MOREIRA, Luís; RIPPER, Lucas. El LI
 
 MELO, Flávio da Rocha. **Geração de autonomia sustentável na construção de um forno ecológico para tratamento de bambu**. In: CONGRESSO BRASILEIRO DE AGROECOLOGIA, 11., 2019. **Revista ABA**, nov. 2019. [documento próprio · extensão com IFB e UnB]
 
-MINKE, Gernot. **Building with bamboo**: design and technology of a sustainable architecture. 2. ed. Basel: Birkhäuser, 2012. [ficha do eixo · em revisão documental, documentação fechada em 2026-12-04]
+MINKE, Gernot. **Building with bamboo**: design and technology of a sustainable architecture. 2. ed. Basel: Birkhäuser, 2012. Capítulo 10, "Domes", p. 62, e "Joints", p. 44, lidos no exemplar custodiado.
 
 MNCWANGO, Bonke; ALLOPI, Dhiren. A laboratory investigation and an appraisal of the viability of expanded polystyrene dwellings. **International Journal of Computational Methods and Experimental Measurements**, v. 7, n. 3, p. 212-225, 2019. DOI 10.2495/CMEM-V7-N3-212-225.
 
