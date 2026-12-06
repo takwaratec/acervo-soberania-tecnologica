@@ -75,8 +75,8 @@
    "bytes": 764
   },
   "MTCC-MEMORIA-AUTORAL.json": {
-   "sha256": "298a5b868cf0bf88fcd0d7ef1e17398d87ba88ada2c52cd4c167899522af5112",
-   "bytes": 3608
+   "sha256": "167724474346c7509d7d45479651c528a387691ac09c05c641bfd9baef84feb0",
+   "bytes": 6197
   }
  },
  "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03)",
