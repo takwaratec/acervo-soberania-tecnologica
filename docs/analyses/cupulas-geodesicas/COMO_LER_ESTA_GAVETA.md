@@ -32,7 +32,8 @@ Pasta: `docs/analyses/cupulas-geodesicas/`.
 | 6 | `unidades/` | 104 unidades semânticas; `_indice.json` traz o placar derivado |
 | 7 | `estado-da-arte.html` | a peça diagramada, gerada do `.md`; o rodapé traz o `sha256` do fonte |
 | 7b | `cupulas-edicao-de-leitura.html` | a edição de leitura diagramada, gerada do mesmo molde; rodapé sem a nota de auditoria |
-| 8 | `AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f.json` | o selo: 26 objetos com bytes e `sha256` |
+| 8 | `AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json` | o selo vigente: 28 objetos com bytes e `sha256`, sobre a edição de leitura. A resposta de hashes é `AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_f8e6295d.json`, do mesmo par. O selo anterior (`2b53814f`) foi substituído: descrevia o objeto da rodada anterior, e dois selos vivos fariam ler a rodada errada. |
+| 9 | `PEDIDO_AUDITORIA_EXTERNA_R2.md` | o pedido ao auditor externo: por onde começar, o que não está aqui e por quê, o que veta o avanço |
 
 ## 2. O que conferir, e onde está
 
@@ -41,7 +42,7 @@ Pasta: `docs/analyses/cupulas-geodesicas/`.
 | "são 104 unidades, 97 PASS e 7 REVISAR" | arquivos individuais de unidade | `unidades/*.unidades.json` — o `_indice.json` é **derivado** deles, não digitado |
 | "a citação aponta para a página tal" | unidade com `pagina` e `texto_fonte` literal | `check_modalidade_prosa.py` mede: 123 âncoras, 52 na página exata, 44 na fonte, 27 sem unidade |
 | "esta obra diz o que o texto afirma" | ficha com citação transcrita | `fichas/<slug>.md` |
-| "o material não mudou depois de selado" | `alvo_commit` e hashes | manifesto; e `git diff --stat 2b53814f..HEAD -- <objeto>` sai vazio |
+| "o material não mudou depois de selado" | `alvo_commit` e hashes | manifesto; e `git diff --stat f8e6295d..HEAD -- <objeto>` sai vazio |
 
 **A cadeia é:** fonte primária → ficha com citação transcrita → portão de âncora → afirmação no texto.
 **A automação para na âncora.** O script conta e localiza; ele **não** decide se a fonte sustenta a
@@ -114,8 +115,10 @@ python3 docs/analyses/cupulas-geodesicas/check_modalidade_prosa.py \
 python3 docs/analyses/cupulas-geodesicas/regerar_indice_unidades.py \
   --indice docs/analyses/cupulas-geodesicas/unidades/_indice.json --check
 
-# o objeto selado e o publicado são o mesmo?
-git diff --stat 2b53814f..HEAD -- docs/analyses/cupulas-geodesicas/
+# o objeto selado e o publicado são o mesmo? (f8e6295d é o alvo do selo vigente)
+git diff --stat f8e6295d..HEAD -- docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md \
+  docs/analyses/cupulas-geodesicas/fichas/ docs/analyses/cupulas-geodesicas/unidades/ \
+  docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html
 ```
 
 ## 8. Fronteira
