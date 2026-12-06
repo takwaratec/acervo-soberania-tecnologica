@@ -303,6 +303,22 @@
    "data": "2026-12-06",
    "motivo": "par substituido pelo de 8a6f4eae: correcao de dois fatos no objeto (nome do sitio, sobrenome civil nas referencias) e entrada da nota de nome. O selo anterior apontava para bytes que nao sao mais os submetidos. Conteudo recuperavel por git show.",
    "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_8a6f4eae",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_8a6f4eae.json",
+   "sha256": "9ac8b02ea8fa88cdd3ed31592c4ec0ee1cf4ddae7f245d502f8d73c65182ec19",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 143ea2d5: o objeto recebeu a secao do batismo de 2012 (Aldeia Maracanã) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de registro do batismo, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_8a6f4eae",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_8a6f4eae.json",
+   "sha256": "a16da1315f53578913b1bd06b12b92f27fcf8cdd06c4d29389758a0a2b2a4286",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 143ea2d5: o objeto recebeu a secao do batismo de 2012 (Aldeia Maracanã) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de registro do batismo, 2026-12-06"
   }
  ]
 }

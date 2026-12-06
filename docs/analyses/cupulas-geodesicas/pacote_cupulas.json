@@ -328,6 +328,11 @@
    "no_repositorio": false,
    "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/_recuperados_20261130/P01-01_ICC_500_2020_Highlights_FEMA.pdf",
    "sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e"
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md",
+   "papel": "INSTRUMENTO — proveniencia das fontes recuperadas e limites de cada uma",
+   "no_repositorio": true
   }
  ],
  "registros": [
