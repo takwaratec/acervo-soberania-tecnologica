@@ -76,6 +76,16 @@ def _prefixo(escopo):
 CAMPOS_QUE_DECIDEM_ESCOPO = ("write_scope", "front", "repo")
 
 
+def _diferenca(antes, depois):
+    """Descreve o que mudou — '+X' e '-Y' quando é lista, valor a valor quando é escalar."""
+    if isinstance(antes, list) and isinstance(depois, list):
+        ganhos = [e for e in depois if e not in antes]
+        perdas = [e for e in antes if e not in depois]
+        partes = [f" +{g}" for g in ganhos] + [f" -{l}" for l in perdas]
+        return "".join(partes) if partes else " (ordem alterada)"
+    return f" {str(antes)[:60]} -> {str(depois)[:60]}"
+
+
 def registro_na_base(base_sha, caminho):
     """O registro como ele era no commit-base. None quando não existia (criação, não alteração).
 
@@ -357,8 +367,8 @@ def main(argv=None):
         for f in fora:
             print(f"  FORA {f['status']} {f['path']}")
         for alt in alteracao_do_registro:
-            print(f"  A9.4 '{alt['campo']}' do próprio registro mudou neste commit: "
-                  f"{str(alt['na_base'])[:60]} -> {str(alt['no_commit'])[:60]}")
+            print(f"  A9.4 '{alt['campo']}' mudou no mesmo commit que usa o escopo:"
+                  f"{_diferenca(alt['na_base'], alt['no_commit'])}")
         if alteracao_do_registro:
             print("FAIL A9.4 — campo que decide escopo não muda no commit que usa o escopo. A frente "
                   "pede emenda à REGENCIA; não reescreve a própria cerca.")
