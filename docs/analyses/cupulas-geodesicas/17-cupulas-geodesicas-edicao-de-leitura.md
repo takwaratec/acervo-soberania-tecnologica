@@ -43,7 +43,7 @@ A escolha do poliedro de partida não é detalhe de desenho, e ela não se resol
 
 O que importa para o que vem depois não é a contagem média, é o **nó do topo**. No icosaedro ele recebe cinco varas. No cubo, quatro. Com quatro varas em torno do mesmo ponto o vão entre elas é maior, e é esse vão maior que deixa a estrutura com folga para ceder para dentro.
 
-As duas cúpulas que construí mostram essa diferença. A primeira é de **frequência 3 sobre icosaedro**, com **10 metros de diâmetro** (FERNANDES; LUCIANO; LUCIANO, 2018, §4). A segunda é de **frequência 2 sobre cubo**, e é a montagem que está registrada em vídeo — foi nela que o nó do topo abriu.
+As duas cúpulas que construí mostram essa diferença. A primeira é de **frequência 3 sobre icosaedro**, com **10 metros de diâmetro** (RESCK; LUCIANO; LUCIANO, 2018, §4). A segunda é de **frequência 2 sobre cubo**, e é a montagem que está registrada em vídeo — foi nela que o nó do topo abriu.
 
 A confusão mais comum da área é tratar a cúpula geodésica e a cúpula monolítica como a mesma coisa. A monolítica é uma casca contínua, **sem malha e sem nó** — e o material dela não é um só. Há cúpulas monolíticas de concreto, de terra, de painéis de OSB e de cobertura vegetal, inclusive palha. O que define a linhagem não é o material, é a **continuidade da casca**: ela trabalha como superfície, e não como coleção de barras (SOUTH; SOUTH, 1979, p. 2). Essa diferença é o que importa para quem lê o resto deste texto. Casca contínua e malha de barras distribuem carga por mecanismos distintos, respondem a vento de forma distinta e falham de forma distinta. Transportar resultado de casca lisa para treliça — ou o contrário — é o erro que contamina boa parte do que se escreve sobre domos, e ele vai reaparecer mais de uma vez aqui.
 
@@ -101,9 +101,9 @@ Aqui o texto precisa ser exato sobre o que isso foi. Observação exploratória,
 
 Em 2013 comecei a confeccionar os componentes da cúpula que seria montada no ano seguinte. Essa etapa é de oficina e não aparece em fotografia de divulgação: cortar colmo, furar nas posições certas, montar a ligação, testar o encaixe, refazer o que não deu certo. É a fase em que o desenho da conexão muda várias vezes, e é por isso que ela demora.
 
-## 2014, no Sítio Gerânio: dez metros, 165 varas
+## 2014, no Sítio Geranium: dez metros, 165 varas
 
-A cúpula foi montada em **2014**, no Sítio Gerânio, com **10 metros de diâmetro** e **165 varas** de bambu, em geometria de frequência 3 sobre icosaedro. A montagem levou **1 hora e 30 minutos** com equipe pequena (FERNANDES; LUCIANO; LUCIANO, 2018, §4).
+A cúpula foi montada em **2014**, no Sítio Geranium, com **10 metros de diâmetro** e **165 varas** de bambu, em geometria de frequência 3 sobre icosaedro. A montagem levou **1 hora e 30 minutos** com equipe pequena (RESCK; LUCIANO; LUCIANO, 2018, §4).
 
 O número só faz sentido com o método, e o método é o oposto do convencional. **Não houve nenhum artifício de subida.** Nem guindaste, nem macaco, nem torre de içamento. A cúpula foi erguida **com as mãos, pelos próprios montadores**: a montagem começou pelo centro, no alto, e a estrutura foi subindo à medida que as varas eram acrescentadas a partir da saia. Quem monta não levanta a cúpula pronta. Ele fecha anéis de cima para baixo em relação à malha, e a altura aparece conforme a base se completa.
 
@@ -195,7 +195,7 @@ Nenhuma dessas configurações herda o resultado da outra. A quarta não foi ens
 
 ## O documento que registrou tudo isso, e que nunca foi apresentado
 
-Em 2018, reuni o estado do sistema numa peça técnica de página única — um painel, com fotografias, cortes e a memória descritiva da conexão. A peça foi confeccionada para o **Congresso Mundial de Bambu daquele ano** e **não chegou a ser apresentada**. Ela não é comunicação em evento, e este texto não a cita como tal: é um registro datado do que existia em 2018, produzido pelo próprio autor (FERNANDES; LUCIANO; LUCIANO, 2018).
+Em 2018, reuni o estado do sistema numa peça técnica de página única — um painel, com fotografias, cortes e a memória descritiva da conexão. A peça foi confeccionada para o **Congresso Mundial de Bambu daquele ano** e **não chegou a ser apresentada**. Ela não é comunicação em evento, e este texto não a cita como tal: é um registro datado do que existia em 2018, produzido pelo próprio autor (RESCK; LUCIANO; LUCIANO, 2018).
 
 O que o painel declara é o que vale reter. Ele registra o financiamento com a formulação que eu mesmo escrevi — *"investigação empírica e totalmente financiado pelo pesquisador"*, ao longo de oito anos. Oito anos de investigação, e vale a distinção porque o número já foi lido errado. Não são oito anos de exposição do domo, que foi inspecionado depois de três. E registra a correção de campo que documenta, os colmos rachados preenchidos com resina expansível. Não há, em nenhuma parte, a afirmação de que a estrutura tenha sido ensaiada. Isso é raro num documento de divulgação de sistema próprio, e é o motivo pelo qual o painel pode ser usado como fonte.
 
@@ -397,7 +397,7 @@ O bambu tem duas vulnerabilidades que nenhuma geometria resolve: a água e o sol
 
 A mamona é uma planta brasileira, e o óleo extraído da semente é a matéria-prima de um poliol que, com isocianato, forma poliuretano. A vantagem não é ser "natural" — é ser **processável a frio ou a temperatura baixa, no canteiro**, sem autoclave e sem estufa. Num sistema que se monta à mão, isso decide.
 
-Na cúpula que este texto descreve, o PU aparece em duas formulações, com funções distintas. A primeira é um **impermeabilizante** de superfície, aplicado sobre o colmo, e o produto comercial é o Imperveg® UG 132A. A segunda é uma **resina expansível**, injetada no interior da extremidade para preencher o vazio, englobar o cabo e a prensa interna e fechar a trinca de sol: o MAMONEX® RD70 (FERNANDES; LUCIANO; LUCIANO, 2018, §4; memorial descritivo, seções 2 a 5).
+Na cúpula que este texto descreve, o PU aparece em duas formulações, com funções distintas. A primeira é um **impermeabilizante** de superfície, aplicado sobre o colmo, e o produto comercial é o Imperveg® UG 132A. A segunda é uma **resina expansível**, injetada no interior da extremidade para preencher o vazio, englobar o cabo e a prensa interna e fechar a trinca de sol: o MAMONEX® RD70 (RESCK; LUCIANO; LUCIANO, 2018, §4; memorial descritivo, seções 2 a 5).
 
 São dois usos com exigências mecânicas diferentes, e a literatura disponível mede coisas que **não são** essas duas.
 
@@ -534,6 +534,8 @@ A patente de 1954 teve o mesmo destino e está na bibliografia deste texto seten
 ---
 
 # Nota metodológica e de autoria
+
+**Sobre o nome.** O autor assina este texto como **Fabio Takwara**, que é nome artístico e de publicação. O nome civil é **Fabio Fernandes Resck**, e é por ele que as referências bibliográficas deste texto o citam, para que a obra seja rastreável fora do campo onde o nome artístico circula.
 
 **Como este texto foi feito.** A pesquisa de campo, as construções e as decisões de projeto são do autor. A redação foi feita com assistência de inteligência artificial, a partir de fontes citadas, e cada afirmação atribuída a terceiro foi conferida contra o documento, na página declarada. O que não foi conferido assim está dito como não conferido.
 
@@ -678,7 +680,7 @@ FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed
 
 FEDERAL EMERGENCY MANAGEMENT AGENCY (FEMA). **Safe rooms for tornadoes and hurricanes**: guidance for community and residential safe rooms. Washington: FEMA, 2021. Publicação P-361.
 
-FERNANDES, Fabio; LUCIANO, Donizeti Cúrcio; LUCIANO, Tiago Cúrcio. **Imperveg: o poliuretano vegetal de mamona e o bambu — impermeabilização, imunização e união de colmos inteiros**. Painel técnico, 2018. Confeccionado para o Congresso Mundial de Bambu de 2018, **não apresentado**. [documento próprio · registro do sistema]
+RESCK, Fabio Fernandes; LUCIANO, Donizeti Cúrcio; LUCIANO, Tiago Cúrcio. **Imperveg: o poliuretano vegetal de mamona e o bambu — impermeabilização, imunização e união de colmos inteiros**. Painel técnico, 2018. Confeccionado para o Congresso Mundial de Bambu de 2018, **não apresentado**. [documento próprio · registro do sistema]
 
 FULLER, Richard Buckminster. **Building construction**. Patente US 2.682.235, depositada em 12 dez. 1951, concedida em 29 jun. 1954. 6 folhas de desenho, 13 reivindicações.
 
