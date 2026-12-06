@@ -34,7 +34,7 @@ PROVA = json.load(open(PROVA_PATH, encoding="utf-8")) if PROVA_PATH.exists() els
 # A prova mudou de forma: antes era (obra, token, pagina) escrita à mão; agora é (obra, pagina) com o
 # método da resolução e a amostra lida da própria página, gerada por provar_citacoes_pagina.py.
 PROVADAS = {(p["obra"], int(p["pagina_declarada"])) for p in PROVA
-            if p.get("estado") == "PROVADO"}
+            if p.get("estado") == "PAGINA_LOCALIZADA_NUMERO_CONFERIDO"}
 
 TXT = Path(sys.argv[1])
 txt = TXT.read_text(encoding="utf-8")

@@ -247,7 +247,8 @@ def main() -> int:
             raise SystemExit(
                 f"registro inconsistente em {chave} p.{pagina}: {len(numeros)} extraídos, "
                 f"{len(achados)} achados, {len(faltando)} não achados")
-        estado = "PROVADO_PAGINA_NUMERO_NAO_ACHADO" if fortes else "PROVADO"
+        estado = ("PAGINA_LOCALIZADA_NUMERO_FORTE_NAO_ACHADO" if fortes
+                  else "PAGINA_LOCALIZADA_NUMERO_CONFERIDO")
         if fortes:
             falhas += 1
         provas.append({
@@ -260,10 +261,10 @@ def main() -> int:
         })
 
     SAIDA.write_text(json.dumps(provas, ensure_ascii=False, indent=1), encoding="utf-8")
-    prov = sum(1 for p in provas if p["estado"] == "PROVADO")
-    print(f"pares obra/página: {len(provas)} · provados: {prov} · falhas: {len(provas) - prov}")
+    prov = sum(1 for p in provas if p["estado"] == "PAGINA_LOCALIZADA_NUMERO_CONFERIDO")
+    print(f"pares obra/página: {len(provas)} · página localizada e número conferido: {prov} · falhas: {len(provas) - prov}")
     for p in provas:
-        if p["estado"] != "PROVADO":
+        if p["estado"] != "PAGINA_LOCALIZADA_NUMERO_CONFERIDO":
             print(f"  FALHA {p['obra']} p. {p['pagina_declarada']}: {p['estado']}")
     print(f"escrito {SAIDA}")
     return 0 if falhas == 0 else 1

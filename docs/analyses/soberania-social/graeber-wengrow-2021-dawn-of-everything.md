@@ -10,13 +10,13 @@ eixo: SOBERANIA-SOCIAL
 frente: SOBERANIA-SOCIAL
 identificador: "ISBN 9780374157357"
 doi: NOT_VERIFIED
-fonte_primaria: "transcrição integral conferida contra o binário FSG 2021 (712 p.); 12/12 capítulos localizados no corpo; 16/16 literais conferidos na página declarada"
-arquivo_caminho: "/Users/fabiotakwara/Takwara/worktrees/gaveta-gw-r4-r1/projetos/gaveta-graeber-wengrow/06_Processados/texto_extraido/ODE-Q-B.txt"
-arquivo_sha256: "6d97bc843bd70bb8b52d76d1b17f306d3859d6edfd0eae6d66e8995b107399d2"
-nota_sha: "2026-12-04: hash publicado antes com 16 caracteres (truncado, sem declarar truncamento). Recalculado sobre o binario em custodia e agora com os 64 caracteres."
+fonte_primaria: "exemplar PDF conferido (712 p.); 12/12 capítulos localizados no corpo; 16/16 literais conferidos na página declarada"
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/gaveta-graeber-wengrow/_quarentena_ode/ode_B.pdf"
+arquivo_sha256: "62060f2cda6b4576cbc75eb3478c8094187c099868ed3663eef1cc735847ea8f"
+nota_sha: "2026-12-06: o binário anterior era o EXTRATO ODE-Q-B.txt (texto UTF-8 com marcadores [PDF p.N]), não o exemplar. O PDF existe em _quarentena_ode/ode_B.pdf (712 p., paginação impressa) e passa a ser o binário em custódia. Offset conferido: marcador 292 = PDF 292 = impresso 276, portanto -16 (a ficha declarava +16, invertido)."
 status_licenca: NAO_AUTORIZADA
 regime_de_custodia: pagina-de-original
-regime_probatorio: "transcrição ODE-Q-B.txt ancorada por marcador de página; 16/16 literais conferidos no binário; offset +16"
+regime_probatorio: "exemplar PDF ode_B.pdf (712 p.) com paginação impressa; offset -16 entre o marcador do extrato e a página impressa, conferido em três capítulos"
 regime_de_uso: "análise interna; nenhum derivado em docs/ público"
 data_revisao: 2026-12-04
 responsavel_curadoria: Fabio Takwara

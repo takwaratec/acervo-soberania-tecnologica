@@ -6,11 +6,12 @@
    "gaveta": "avaliacao-pos-ocupacao",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-abreu-benchmarking-construtibilidade-his/original.pdf",
    "sha256": "50e2cc58f96bd0f29857f78037c9a04dc8aee810d3de074458226c1963ccde6b",
+   "tipo": ".pdf",
+   "bytes": 1913849,
    "paginas_citadas": [
     15,
     17
-   ],
-   "bytes": 1913849
+   ]
   },
   {
    "obra": "Agriculturas 2007",
@@ -18,13 +19,14 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/04-revista-agriculturas-v-4-n-2-jul-2007-or-revista-agriculturas-v-4-n-2-jul-2007-organizacoes.pdf",
    "sha256": "3d3ea023cdbe583d78ebecb384116a7106e3f8713ce16aafeed991f9d8f5b035",
+   "tipo": ".pdf",
+   "bytes": 2376696,
    "paginas_citadas": [
     18,
     21,
     24,
     28
-   ],
-   "bytes": 2376696
+   ]
   },
   {
    "obra": "Ferreira 2023",
@@ -32,10 +34,11 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/fila-1-7/06-ferreira-2023-his/original.pdf",
    "sha256": "1561eb2ca1fbb998e0b57ac44f965c5f3ca106c44d0270a92528f64d5e0ac796",
+   "tipo": ".pdf",
+   "bytes": 3306640,
    "paginas_citadas": [
     7
-   ],
-   "bytes": 3306640
+   ]
   },
   {
    "obra": "Furtado 1959",
@@ -43,8 +46,9 @@
    "gaveta": "soberania-social",
    "binario": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf",
    "sha256": "9b616675c8a013a5201d0151c37cbdb716b9dafdb363dbc298041e044ccbd02c",
-   "paginas_citadas": [],
-   "bytes": 2500733
+   "tipo": ".pdf",
+   "bytes": 2500733,
+   "paginas_citadas": []
   },
   {
    "obra": "Garrefa 2021",
@@ -52,23 +56,25 @@
    "gaveta": "percecao-social",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-garrefa-resiliencia-his-apo-coproducao/original.pdf",
    "sha256": "9f50c60d46e6c0c7758a3f5d91d9e5af21d667eb7c888b989d04371bfa7c2bab",
+   "tipo": ".pdf",
+   "bytes": 2687021,
    "paginas_citadas": [
     164
-   ],
-   "bytes": 2687021
+   ]
   },
   {
    "obra": "Graeber e Wengrow 2021",
    "ficha": "graeber-wengrow-2021-dawn-of-everything.md",
    "gaveta": "soberania-social",
-   "binario": "/Users/fabiotakwara/Takwara/worktrees/gaveta-gw-r4-r1/projetos/gaveta-graeber-wengrow/06_Processados/texto_extraido/ODE-Q-B.txt",
-   "sha256": "6d97bc843bd70bb8b52d76d1b17f306d3859d6edfd0eae6d66e8995b107399d2",
+   "binario": "/Users/fabiotakwara/Takwara/bruto/gaveta-graeber-wengrow/_quarentena_ode/ode_B.pdf",
+   "sha256": "62060f2cda6b4576cbc75eb3478c8094187c099868ed3663eef1cc735847ea8f",
+   "tipo": ".pdf",
+   "bytes": 38647248,
    "paginas_citadas": [
-    292,
-    344,
-    375
-   ],
-   "bytes": 1700089
+    276,
+    328,
+    369
+   ]
   },
   {
    "obra": "Hillenkamp 2025",
@@ -76,11 +82,12 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/15-raizes-da-resistencia-construindo-territ-raizes-da-resistencia-construindo-territorios-femi.pdf",
    "sha256": "288cf7533fbdb2bd8531802495005bed3bc69b9704c36774bea7a1fe48f897d0",
+   "tipo": ".pdf",
+   "bytes": 18075501,
    "paginas_citadas": [
     125,
     143
-   ],
-   "bytes": 18075501
+   ]
   },
   {
    "obra": "Ipea e FBSP 2024",
@@ -88,13 +95,14 @@
    "gaveta": "soberania-social",
    "binario": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/atlas-violencia-2024.pdf",
    "sha256": "fb858b4777eba3da49f213482001a16dedf496cb2e4c05af6cde0a168969c223",
+   "tipo": ".pdf",
+   "bytes": 2741252,
    "paginas_citadas": [
     13,
     15,
     52,
     56
-   ],
-   "bytes": 2741252
+   ]
   },
   {
    "obra": "Joyce e Santos 2009",
@@ -102,13 +110,14 @@
    "gaveta": "percecao-social",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/22009JoyceCostaSantosdiss_1781917216222.pdf",
    "sha256": "9b99f1747cfd6c07dc739f749aeebe99f4f8a613c797e4ccccf100ee31d09443",
+   "tipo": ".pdf",
+   "bytes": 3715474,
    "paginas_citadas": [
     17,
     32,
     94,
     95
-   ],
-   "bytes": 3715474
+   ]
   },
   {
    "obra": "Lassance 2026",
@@ -116,10 +125,11 @@
    "gaveta": "soberania-social",
    "binario": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/ipea/ipea-como-construir-politicas-publicas-2ed.pdf",
    "sha256": "35119875b20400ec9443bde45813c804d6bcab129d1bbf38e44e09335b1adc41",
+   "tipo": ".pdf",
+   "bytes": 9504551,
    "paginas_citadas": [
     1
-   ],
-   "bytes": 9504551
+   ]
   },
   {
    "obra": "Machin Sosa 2012",
@@ -127,12 +137,13 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2012-machin-sosa-revolucao-agroecologica-anap-cuba/original.pdf",
    "sha256": "cf2fc80e2f0cf386e21e65ba5a25a24208dae63049e280f6eda4392393be4e16",
+   "tipo": ".pdf",
+   "bytes": 6639476,
    "paginas_citadas": [
     24,
     75,
     119
-   ],
-   "bytes": 6639476
+   ]
   },
   {
    "obra": "Maia 2021",
@@ -140,11 +151,12 @@
    "gaveta": "bioeconomia-amazonica",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-maia-biochar-eucalipto/original.pdf",
    "sha256": "2551cad3d99a4a4576241d39f8aeab93d87bd5056d967eccbacb383bc23d02e5",
+   "tipo": ".pdf",
+   "bytes": 4810372,
    "paginas_citadas": [
     593,
     596
-   ],
-   "bytes": 4810372
+   ]
   },
   {
    "obra": "Maricato 2000",
@@ -152,12 +164,13 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Erminia Maricato3.pdf",
    "sha256": "0200d0273608923ea8632e1fc395627e3d709d52c8b657ca9ed2c70fab7e94ef",
+   "tipo": ".pdf",
+   "bytes": 409619,
    "paginas_citadas": [
     21,
     24,
     25
-   ],
-   "bytes": 409619
+   ]
   },
   {
    "obra": "Maricato 2003",
@@ -165,10 +178,12 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Erminia Maricato2.pdf",
    "sha256": "f0a392b25334b66daf927f91e46ed161f98e079dea5d314f4102712f9e7d2b7e",
+   "tipo": ".pdf",
+   "bytes": 152943,
    "paginas_citadas": [
+    159,
     161
-   ],
-   "bytes": 152943
+   ]
   },
   {
    "obra": "Maricato 2011",
@@ -176,10 +191,11 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/download (1).pdf",
    "sha256": "8b9ebf073dbdb0a8bb68a27482054c9dead78e9e67979567a64790dcc034305d",
+   "tipo": ".pdf",
+   "bytes": 742402,
    "paginas_citadas": [
     10
-   ],
-   "bytes": 742402
+   ]
   },
   {
    "obra": "Marini 1973",
@@ -187,10 +203,11 @@
    "gaveta": "soberania-social",
    "binario": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/marini-1973-dialetica-dependencia.pdf",
    "sha256": "62801e03439a488e1424da48ebc3ed7b51b95331e51a51af690493b08cd4b28b",
+   "tipo": ".pdf",
+   "bytes": 1590780,
    "paginas_citadas": [
     26
-   ],
-   "bytes": 1590780
+   ]
   },
   {
    "obra": "Miccolis 2016",
@@ -198,11 +215,12 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2016-miccolis-restauracao-ecologica-safs/original.pdf",
    "sha256": "27783eb4143cb7c151dea7a419df5f88111fe6630868545d540014948e390cf2",
+   "tipo": ".pdf",
+   "bytes": 26738849,
    "paginas_citadas": [
     10,
     232
-   ],
-   "bytes": 26738849
+   ]
   },
   {
    "obra": "Monteiro 2022",
@@ -210,10 +228,11 @@
    "gaveta": "percecao-social",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-monteiro-metodo-percepcao-valor-his/original.pdf",
    "sha256": "43189ded511861299cbc6a6129ed49088fccec6888d47c035182a076b6d002a4",
+   "tipo": ".pdf",
+   "bytes": 2027304,
    "paginas_citadas": [
     161
-   ],
-   "bytes": 2027304
+   ]
   },
   {
    "obra": "Nascimento 2025",
@@ -221,10 +240,11 @@
    "gaveta": "bioeconomia-amazonica",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-plataformas-digitais-bioeconomia-amazonica/original.pdf",
    "sha256": "f609df07a427f714d89a94a5adba1d624b8f50cde2845e436e9fd0c4223e102d",
+   "tipo": ".pdf",
+   "bytes": 544088,
    "paginas_citadas": [
     1
-   ],
-   "bytes": 544088
+   ]
   },
   {
    "obra": "Oliveira 2020",
@@ -232,14 +252,15 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Jane Jacobs2.pdf",
    "sha256": "0d6c242cec5e84f96eba3f00eea87de4ea5fa68ce5178f271030fd6ce770799a",
+   "tipo": ".pdf",
+   "bytes": 347398,
    "paginas_citadas": [
     259,
     260,
     261,
     262,
     263
-   ],
-   "bytes": 347398
+   ]
   },
   {
    "obra": "Oliveira e Villa 2024",
@@ -247,10 +268,11 @@
    "gaveta": "percecao-social",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-oliveira-villa-covid-his/original.pdf",
    "sha256": "b2cea4fcfb6a78dc369c35d37f66f7990ecb1f6e9079c1f8cee1d55af0e8f040",
+   "tipo": ".pdf",
+   "bytes": 1412824,
    "paginas_citadas": [
     1
-   ],
-   "bytes": 1412824
+   ]
   },
   {
    "obra": "Otoni e Villa 2024",
@@ -258,11 +280,13 @@
    "gaveta": "avaliacao-pos-ocupacao",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-otoni-villa-resiliencia-ampliabilidade/original.pdf",
    "sha256": "4a013c2a30b2d97bb61eaa28271f07d4ca099bab14eef278c201567d9ca27860",
+   "tipo": ".pdf",
+   "bytes": 1027880,
    "paginas_citadas": [
     1,
+    4,
     10
-   ],
-   "bytes": 1027880
+   ]
   },
   {
    "obra": "Pazos 2025",
@@ -270,11 +294,12 @@
    "gaveta": "percecao-social",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-pazos-aerolevantamento-sbn-sol-nascente/original.pdf",
    "sha256": "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec",
+   "tipo": ".pdf",
+   "bytes": 1076002,
    "paginas_citadas": [
     4,
     13
-   ],
-   "bytes": 1076002
+   ]
   },
   {
    "obra": "Pereira 2023",
@@ -282,11 +307,12 @@
    "gaveta": "grandes-obras-amazonia",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2023-pereira-governanca-megaprojetos-amazonia/original.pdf",
    "sha256": "a76ccbebe79d1b8071559143aea42f0b53b7e4da3189d0285b52411fd5aed2cb",
+   "tipo": ".pdf",
+   "bytes": 752975,
    "paginas_citadas": [
     9,
     10
-   ],
-   "bytes": 752975
+   ]
   },
   {
    "obra": "Pessoa 1997",
@@ -294,10 +320,11 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/1997-pessoa-revanche-camponesa/original.pdf",
    "sha256": "b20a890660af4b3833c8c3170228df13fe419c144a1cd3c5179000c6b8015ef1",
+   "tipo": ".pdf",
+   "bytes": 16210327,
    "paginas_citadas": [
     12
-   ],
-   "bytes": 16210327
+   ]
   },
   {
    "obra": "Petersen 2017",
@@ -305,11 +332,12 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/12-paulo-petersen-luciano-marcal-da-silveir-metodo-de-analise-economico-ecologica-de-agroecoss.pdf",
    "sha256": "e6d9dca0fbadb0f9e41f980acaaa98596420e7393d3927aba9e3729f58bf9250",
+   "tipo": ".pdf",
+   "bytes": 5581035,
    "paginas_citadas": [
     15,
     70
-   ],
-   "bytes": 5581035
+   ]
   },
   {
    "obra": "Petrone 1966",
@@ -317,11 +345,12 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/51-pasquale-petrone-a-baixada-do-ribeira-estudo-de-geografia-humana.pdf",
    "sha256": "30d2269a690b8682869afe54bc13a28a3b75a09b29796426b14da86fc205d6d5",
+   "tipo": ".pdf",
+   "bytes": 28790397,
    "paginas_citadas": [
     31,
     33
-   ],
-   "bytes": 28790397
+   ]
   },
   {
    "obra": "Porangaba 2020",
@@ -329,6 +358,8 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/Alexsandro Tenório Porangaba.pdf",
    "sha256": "0e3cfbf9bb7af4efa55c1bb07ee7ddc3949a476ada55aadca4dbb46a17f25502",
+   "tipo": ".pdf",
+   "bytes": 364462,
    "paginas_citadas": [
     7,
     8,
@@ -336,8 +367,7 @@
     12,
     15,
     16
-   ],
-   "bytes": 364462
+   ]
   },
   {
    "obra": "RECA 2016",
@@ -345,10 +375,11 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/28-francisco-raniere-moreira-da-silva-naila-relatorio-final-projeto-conexao-local-projeto-reca.pdf",
    "sha256": "768cb8c150cc84d3e5855d435790732c48274fc30676f24aada9ae2dd8674b54",
+   "tipo": ".pdf",
+   "bytes": 467512,
    "paginas_citadas": [
     4
-   ],
-   "bytes": 467512
+   ]
   },
   {
    "obra": "Rangel 2020",
@@ -356,10 +387,11 @@
    "gaveta": "avaliacao-pos-ocupacao",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2020-rangel-metodo-avaliacao-areas-comuns-his/original.pdf",
    "sha256": "e0cba9fe8497e849fd0072998affde8793773047aaca2f226734d298292c2fe0",
+   "tipo": ".pdf",
+   "bytes": 1446008,
    "paginas_citadas": [
     183
-   ],
-   "bytes": 1446008
+   ]
   },
   {
    "obra": "Rodrigues 2026",
@@ -367,10 +399,11 @@
    "gaveta": "bioeconomia-amazonica",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2026-dark-earths-crescimento-arvores-amazonia/original.pdf",
    "sha256": "04af62a6c3b2dee3f649b1f23d22ece1f617a1151ceb7b445d94da0e5ee6de02",
+   "tipo": ".pdf",
+   "bytes": 4826372,
    "paginas_citadas": [
     4
-   ],
-   "bytes": 4826372
+   ]
   },
   {
    "obra": "Rolnik 1999",
@@ -378,15 +411,16 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/RAQUEL ROLNIK.pdf",
    "sha256": "f33fe3d87b95fe744a8c95fa7d091be9c85e572a6550b360b3685104ee729f41",
+   "tipo": ".pdf",
+   "bytes": 231420,
    "paginas_citadas": [
     101,
-    103,
+    102,
     104,
     105,
     106,
     109
-   ],
-   "bytes": 231420
+   ]
   },
   {
    "obra": "Rousseau 1755",
@@ -394,8 +428,9 @@
    "gaveta": "soberania-social",
    "binario": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1755-discours-inegalite.pdf",
    "sha256": "ba9f8df9dd4684e2093fdd7a8b19edcca70e4ded09687e3a3736c72ca4ce1bbf",
-   "paginas_citadas": [],
-   "bytes": 12134019
+   "tipo": ".pdf",
+   "bytes": 12134019,
+   "paginas_citadas": []
   },
   {
    "obra": "Rousseau 1762",
@@ -403,8 +438,9 @@
    "gaveta": "soberania-social",
    "binario": "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1762-du-contrat-social.pdf",
    "sha256": "3ecafea343ab07ff3f963e011d1954cfb502caf1d0af5409c90e3be75564a648",
-   "paginas_citadas": [],
-   "bytes": 11373966
+   "tipo": ".pdf",
+   "bytes": 11373966,
+   "paginas_citadas": []
   },
   {
    "obra": "Scott 2025",
@@ -412,10 +448,11 @@
    "gaveta": "grandes-obras-amazonia",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2025-scott-retiradas-triunfais-deslocados/original.pdf",
    "sha256": "6d0833bb3ef287f751ea8f992641e31cef3a347d736018b341dc1bc425c78cec",
+   "tipo": ".pdf",
+   "bytes": 787541,
    "paginas_citadas": [
     7
-   ],
-   "bytes": 787541
+   ]
   },
   {
    "obra": "Silva 2024",
@@ -423,10 +460,11 @@
    "gaveta": "bioeconomia-amazonica",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-sociobioeconomia-tecnologia-social-amazonia/original.pdf",
    "sha256": "830e4924a63ddb6a5b2bad828021c2954f71d8d675173e03112dad6308b6c4ea",
+   "tipo": ".pdf",
+   "bytes": 452642,
    "paginas_citadas": [
     1
-   ],
-   "bytes": 452642
+   ]
   },
   {
    "obra": "Simões e Leder 2024",
@@ -434,10 +472,11 @@
    "gaveta": "politica-habitacional",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-simoes-leder-habitacao-seriada/original.pdf",
    "sha256": "8923a325503318291fba4d069d94ed51d6f71d598140e4ef323e0c4627c69459",
+   "tipo": ".pdf",
+   "bytes": 17110299,
    "paginas_citadas": [
     2
-   ],
-   "bytes": 17110299
+   ]
   },
   {
    "obra": "Souza 2014",
@@ -445,10 +484,11 @@
    "gaveta": "percecao-social",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2014-souza-apo-moradias-uniao-ferroviaria/original.pdf",
    "sha256": "0426a9e340e1824d4e1544007bbb9339f6ae962a5119a8fa4e34720393ee5f93",
+   "tipo": ".pdf",
+   "bytes": 3946416,
    "paginas_citadas": [
     160
-   ],
-   "bytes": 3946416
+   ]
   },
   {
    "obra": "Thielke 2021",
@@ -456,10 +496,11 @@
    "gaveta": "avaliacao-pos-ocupacao",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/fila-1-7/01-thielke-2021/original.pdf",
    "sha256": "8f0270e7dcc5493df95e6b18719edc30adf932d22bfaf98a1115194c0e85e709",
+   "tipo": ".pdf",
+   "bytes": 1856562,
    "paginas_citadas": [
     34
-   ],
-   "bytes": 1856562
+   ]
   },
   {
    "obra": "Torné Açu 2009",
@@ -467,10 +508,11 @@
    "gaveta": "reforma-agraria-agrofloresta",
    "binario": "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/23-andrea-vieira-lourenco-de-barros-alfredo-percepcao-dos-agricultores-nipo-brasileiros-do-mun.pdf",
    "sha256": "1d55ab89f9347cec0f434a33687886cfd6bc18f684d31b7dd179fb72fe9a91e6",
+   "tipo": ".pdf",
+   "bytes": 80217,
    "paginas_citadas": [
     1
-   ],
-   "bytes": 80217
+   ]
   },
   {
    "obra": "Wood 2021",
@@ -478,11 +520,13 @@
    "gaveta": "grandes-obras-amazonia",
    "binario": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2021-wood-morais-caso-ensino-grandes-obras/original.pdf",
    "sha256": "8dfce555f983c894cb98fc5b3910db55c96b72d72c637c80fe5f751f1319d098",
+   "tipo": ".pdf",
+   "bytes": 313763,
    "paginas_citadas": [
     5
-   ],
-   "bytes": 313763
+   ]
   }
  ],
- "total_bytes": 202767676
+ "total_bytes": 239714835,
+ "nota": "2026-12-06: o binário de Graeber e Wengrow passou de extrato .txt para o exemplar PDF (712 p., paginação impressa); páginas reancoradas 276/328/369."
 }

@@ -2,7 +2,7 @@
  {
   "obra": "Abreu 2025",
   "pagina_declarada": 15,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 14,
   "paginas_no_pdf": 23,
@@ -24,7 +24,7 @@
  {
   "obra": "Abreu 2025",
   "pagina_declarada": 17,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 16,
   "paginas_no_pdf": 23,
@@ -42,7 +42,7 @@
  {
   "obra": "Agriculturas 2007",
   "pagina_declarada": 18,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 17,
   "paginas_no_pdf": 36,
@@ -60,7 +60,7 @@
  {
   "obra": "Agriculturas 2007",
   "pagina_declarada": 21,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 20,
   "paginas_no_pdf": 36,
@@ -74,7 +74,7 @@
  {
   "obra": "Agriculturas 2007",
   "pagina_declarada": 24,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 23,
   "paginas_no_pdf": 36,
@@ -88,7 +88,7 @@
  {
   "obra": "Agriculturas 2007",
   "pagina_declarada": 28,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 27,
   "paginas_no_pdf": 36,
@@ -102,7 +102,7 @@
  {
   "obra": "Ferreira 2023",
   "pagina_declarada": 7,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 6,
   "paginas_no_pdf": 116,
@@ -122,50 +122,52 @@
  {
   "obra": "Garrefa 2021",
   "pagina_declarada": 164,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 13,
   "paginas_no_pdf": 25,
   "numeros_na_clausula": [
    "92,3",
    "62,5",
+   "92,3",
    "92,3"
   ],
   "numeros_achados": [
    "92,3",
    "62,5",
+   "92,3",
    "92,3"
   ],
   "numeros_nao_achados": [],
   "numeros_fortes_nao_achados": [],
-  "clausula": "satisfeitos com o tamanho da casa … ). Aqui o eixo junta o que estava separado. A ampliação sem supervisão que Otoni e Villa medem é a mesma alteração que Garrefa encontrou em 92,3 por cento dos casos",
+  "clausula": "ntrou 92,3 por cento em uma delas … ). Aqui o eixo junta o que estava separado. A ampliação sem supervisão que Otoni e Villa medem é a mesma alteração que Garrefa encontrou em 92,3 por cento dos casos",
   "texto_da_pagina": "Ambiente Construído, Porto Alegre, v. 21, n. 2, p. 151-175, abr./jun. 2021.    Garrefa, F.; Villa, S. B.;, K. C. R. de; Stevenson, F.; Vasconcellos, P. B.  164  energy needs further investigation in order to find ways to maintain this level, if and when the inhabitants  become wealthier.  Housing resilience  The main vulnerabilities and adaptation capacities regarding the housing resilience are shown in Table 5.  Figure 12 highlights the fact that more than half of the interviewed residents are dissatisfied with the size of  the houses, the quality of the construction materials used and the acoustic privacy, pointing out several  confrontations related to the housing unit that make them vulnerable to changes/impacts. The figure also  highlights the lack of sufficient space for circulation within minimally furnished rooms, favouring the  occurrence of domestic accidents as well as the low functionality of these environments.  Table 5 - Main results of physical-architectonic order  Housing vulnerabilities and adaptation  TOOLS  Questionnaire  VULNERABILITIES:  - 62.5% dissatisfied with the house size  - 42.5% dissatisfied with the layout  - 92,3% made alterations to the original home  - 45% have undertaken measures to improve privacy  - 41% had difficulty fitting their old furniture into the new house  - 82% consider being semi-detached as the main problem, added to the fact that the shared wall does not  reach the roof ridge, causing privacy problems and acoustic discomfort.  - 55% dissatisfied about acoustic privacy in the bedrooms.  - 71.8% dissatisfied with the quality of buildings in the block.  - 52.5% dissatisfied with construction materials and finishes quality.   - 27.5% made refurbishments to improve finishes in the home.   - 30,1% unsatisfied with the neighbourhood aesthetics   ADAPTIVE CAPACITIES:  - 77.5% felt well adapted after carrying out their own refurbishments.  - 15% adapted the house to provide commercial services providing subsistence and convenience for the  neighbourhood  Walkthrough  VULNERABILITIES  - Housing is of a smaller area than MCMV minimum norm (36 m ) causing severe functional problems  - Poor quality wall and floor. Finishes do not withstand conventional cleaning, resulting in staining,  porosity and detachment.  - Approved MCMV design features furniture with sub-normal dimensions.  - Arrangement of furniture obstructs circulation routes.  - New informal extensions block up existing windows and doors which provide essential lighting and  ventilation to the rest of the existing home.  - Roof failures cause dampness and flooding in the house.  - Poor thermal capacity and insulation of building materials raise internal temperature between 0.7 and  2.9 °C higher than external temperature.  Constructors did not build retaining walls where necessary, with this walling built informally by the  inhabitants themselves.   - The noise level reduction between adjacent environments (semi-detached homes) does not meet the  minimum performance level prescribed by the Brazilian Building Performance Standard, causing  acoustic discomfort.  Co-production  VULNERABILITIES:  - Difficulty of adaptation after moving into the house due to lack of acoustic privacy –resulting in  mental depression and family conflicts.  - High cost of improvements hinders access to technical assistance  - Builders did not provide external retaining walls where necessary, which had to be built by the  inhabitants, leading to partial or full collapses.  - Interventions without technical assistance lead to other construction problems and jeopardize the  structural stability of the building and the safety of the inhabitants  ADAPTIVE CAPACITIES:  - Large lot size and low density allow the development of extensions.  - Inhabitants who work in the construction industry can facilitate refurbishments.  - The popularity and ease of use of the main walling construction material (ceramic block) encourages  the informal building of extensions by the inhabitants."
  },
  {
   "obra": "Graeber e Wengrow 2021",
-  "pagina_declarada": 292,
-  "estado": "PROVADO",
-  "metodo": "pdf-comeca-na-pagina-1",
-  "indice_no_pdf": 291,
-  "paginas_no_pdf": 1307,
+  "pagina_declarada": 276,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 8,
+  "paginas_no_pdf": 712,
   "numeros_na_clausula": [
    "8"
   ],
-  "numeros_achados": [],
-  "numeros_nao_achados": [
+  "numeros_achados": [
    "8"
   ],
+  "numeros_nao_achados": [],
   "numeros_fortes_nao_achados": [],
   "clausula": "almente, por que o Estado não tem origem. O capítulo 8 sustenta o que interessa a um texto sobre cidades: urbanismo sem Estado, com cidades neolíticas que se organizaram sem aparato de coerção central",
-  "texto_da_pagina": "was obviously not the case. Everyone was a forager; overall popula-  tion densities were low. Foragers were therefore free to live in pretty  much any sort of territory they fancied. All things being equal, those  living off wild resources would tend to cleave to places where they  were abundant. You would think this is self-evident, but apparently  it isn’t.  Those who today describe people like the Calusa as ‘atypical’  because they had such a prosperous resource base want us to believe,  instead, that ancient foragers chose to avoid locations of this kind,  shunning the rivers and coasts (which also offered natural arteries for  movement and communication), because they were so keen to oblige  later researchers by resembling twentieth-century hunter-gatherers  (the sort for which detailed scientific data is available today). We are  asked to believe that it was only after they ran out of deserts and  mountains and rainforests that they reluctantly started to colonize  richer and more comfortable environments. We might call this the ‘all  the bad spots are taken!’ argument.  In fact, there was nothing atypical about the Calusa. They were just  one of many fisher-forager populations living around the Straits of  Florida — including the Tequesta, Pojoy, Jeaga, Jobe and Ais (some  apparently ruled by dynasties of their own) — with whom Calusa con-"
+  "texto_da_pagina": "H  Contents  List of Maps and Figures  Foreword and Dedication  Acknowledgements  Farewell to Humanity’s Childhood  Or, why this is not a book about the origins of inequality  Wicked Liberty  The indigenous critique and the myth of progress  Unfreezing the Ice Age  In and out of chains: the protean possibilities of  human politics  Free People, the Origin of Cultures, and the Advent  of Private Property  (Not necessarily in that order)  Many Seasons Ago  Why Canadian foragers kept slaves and their Californian  neighbours didn’t; or, the problem with ‘modes of  production’  Gardens of Adonis  The revolution that never happened: how Neolithic  peoples avoided agriculture  The Ecology of Freedom  How farming first hopped, stumbled and bluffed its  way around the world  Imaginary Cities  Eurasia’s first urbanites — in Mesopotamia, the Indus  valley, Ukraine and China - and how they built cities  without kings  27  78  I20  164  249  276"
  },
  {
   "obra": "Graeber e Wengrow 2021",
-  "pagina_declarada": 344,
-  "estado": "PROVADO",
-  "metodo": "pdf-comeca-na-pagina-1",
+  "pagina_declarada": 328,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
+  "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 343,
-  "paginas_no_pdf": 1307,
+  "paginas_no_pdf": 712,
   "numeros_na_clausula": [
    "9"
   ],
@@ -175,15 +177,15 @@
   ],
   "numeros_fortes_nao_achados": [],
   "clausula": "). E o capítulo 9 trata das origens indígenas da habitação social e da propriedade",
-  "texto_da_pagina": "The Northwest Coast group we know best are the Kwakwaka’wakw  (Kwakiutl), among whom Boas conducted fieldwork. They became  famous for the exuberant ornamentation of their art — their love of  masks within masks — and the theatrical stage effects employed in  their rituals, including fake blood, trap doors and violent clown-  police. All the surrounding societies — including the Nootka, Haida  and Tsimshian — appear to have shared the same broad ethos: simi-  larly dazzling material cultures and performances could be found all  the way from Alaska south to the area of Washington State. They also  shared the same basic social structure, with hereditary ranks of nobles,  commoners and slaves. Throughout this entire region, a 1,500-mile  strip of land from the Copper River delta to Cape Mendocino, inter-  group raiding for slaves was endemic, and had been for as long as  anyone could recall.  In all these societies of the Northwest Coast, nobles alone enjoyed  the ritual prerogative to engage with guardian spirits, who con-  ferred access to aristocratic titles, and the right to keep the slaves  captured in raids. Commoners, including brilliant artists and crafts-  people, were largely free to decide which noble house they wished  182"
+  "texto_da_pagina": "4  Hiding in Plain Sight  The indigenous origins of social housing and  democracy in the Americas  Sometime around ap 1150, a people called the Mexica migrated  south from a place called Aztlan — its location is now unknown - to  take up a new home in the heart of the Valley of Mexico, which now  bears their name.! There they were eventually to carve out an empire,  the Aztec Triple Alliance,? and build its capital at Tenochtitlan, an  island-city in Lake Texcoco — one link in a chain of great lakes and  lake-cities, and part of an urban landscape ringed by mountains.  Lacking an urban tradition of their own, the Mexica modelled the  layout of Tenochtitlan on that of another city they found, lying in  ruins and virtually abandoned, in a valley about one day’s journey  distant. They called that other city Teotihuacan, the ‘Place of Gods’.  It had been some time since anyone lived in Teotihuacan. By the  twelfth century, when the Mexica arrived, nobody even seems to have  remembered the city’s original name. Still, the new arrivals clearly  found the city — with its two colossal pyramids set against the Cerro  Gordo — both alien and alluring, and far too large simply to ignore.  Their response, aside from using it as a model for their own great city,  was to veil Teotihuacan in myth, and cage its standing remains in a  dense forest of names and symbols. As a result, we still see Teotihua-  can largely through Aztec (Culhua-Mexica) eyes.’  Written references to Teotihuacan from the time it was still inhab-  ited comprise a few tantalizing inscriptions from far to the east in the  Maya lowlands, which call it ‘the place of cattail reeds’, correspond-  ing to the Nahuatl word ‘Tollan’ and evoking a primordial, perfect  city by the water.* Otherwise all we have are sixteenth-century tran-  scriptions of chronicles, set down in Spanish and Nahuatl, which  328"
  },
  {
   "obra": "Graeber e Wengrow 2021",
-  "pagina_declarada": 375,
-  "estado": "PROVADO",
-  "metodo": "pdf-comeca-na-pagina-1",
-  "indice_no_pdf": 374,
-  "paginas_no_pdf": 1307,
+  "pagina_declarada": 369,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 384,
+  "paginas_no_pdf": 712,
   "numeros_na_clausula": [
    "10"
   ],
@@ -193,12 +195,12 @@
   ],
   "numeros_fortes_nao_achados": [],
   "clausula": " 10, uma operação de vocabulário que este eixo usa o tempo todo. A separação de três dimensões que a palavra «Estado» colapsa — soberania, burocracia e controle territorial competitivo — é o argumento",
-  "texto_da_pagina": "GULIIVALION* OFLDIFEERENCEWAN  THE PACIFIC ‘SHATTER ZONE’  Alfred Kroeber, who pioneered the ethnographic study of California’s  indigenous population, described its northwest section as a ‘shatter  zone’, an area of unusual diversity, bridging the two great culture  areas of the Pacific littoral. Here the distribution of ethnic and lan-  guage groups — Yurok, Karuk, Hupa, Tolowa, and as many as a dozen  even smaller societies —- compressed like the bellows of an accordion.  Some of these micro-nations spoke languages of the Athabascan fam-  ily; others, in their domestic arrangements and architecture, retained  traces of aristocracy that point clearly to their origins somewhere up  on the Northwest Coast. Still, with very few exceptions, none prac-  tised chattel slavery.*’  To underscore the contrast, we should note that in any true North-  west Coast settlement hereditary slaves might have constituted up to  a quarter of the population. These figures are striking. As we noted  earlier, they rival the demographic balance in the colonial South at the  height of the cotton boom and are in line with estimates for house-  hold slavery in classical Athens.® If so, these were full-blown ‘slave  societies’ where unfree labour underpinned the domestic economy  and sustained the prosperity of nobles and commoners alike. Assum-  ing that many groups came south from the Northwest"
+  "texto_da_pagina": "WHY THE STATE HAS NO ORIGIN  Administration ——+ Sovereignty ——» (eventually) Charismatic Politics  As we showed in Chapter Eight, contemporary evidence from ancient  Eurasia now points to a different pattern, where urban administrative  systems inspire a cultural counter-reaction (a further example of  schismogenesis), in the form of squabbling highland princedoms  (‘barbarians’, from the perspective of the city dwellers),° which even-  tually leads to some of those princes establishing themselves in cities  and systematizing their power:  Administration ——+» Charismatic Politics ——} Sovereignty  (by schismogenesis)  This may well have happened in some cases — Mesopotamia, for  example — but it seems unlikely to be the only way in which such  developments might culminate in something that (to us at least) resem-  bles a state. In other places and times — often in moments of crisis — the  process may begin with the elevation to pre-eminent roles of charis-  matic individuals who inspire their followers to make a radical break  with the past. Eventually, such figureheads assume a kind of absolute,  cosmic authority, which is finally translated into a system of bureau-  cratic roles and offices.’ The path then might look more like this:  Charismatic vision ——+» Sovereignty ——}» Administration  What we are challenging here is not any particular formulation, but  the underlying teleology. All these accounts seem to assume that there  is only one possible end point to this process: that these various types  of domination were somehow bound to come together, sooner or  later, in something like the particular form taken by modern nation  states in America and France at the end of the eighteenth century, a  form which was gradually imposed on the rest of the world after both  world wars.  What if this wasn’t true?  What we are going to do here is to see what happens if we approach  the history of some of the world’s first kingdoms and empires without  369"
  },
  {
   "obra": "Hillenkamp 2025",
   "pagina_declarada": 125,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 124,
   "paginas_no_pdf": 306,
@@ -212,7 +214,7 @@
  {
   "obra": "Hillenkamp 2025",
   "pagina_declarada": 143,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 142,
   "paginas_no_pdf": 306,
@@ -226,7 +228,7 @@
  {
   "obra": "Ipea e FBSP 2024",
   "pagina_declarada": 13,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 12,
   "paginas_no_pdf": 132,
@@ -248,7 +250,7 @@
  {
   "obra": "Ipea e FBSP 2024",
   "pagina_declarada": 15,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 14,
   "paginas_no_pdf": 132,
@@ -274,7 +276,7 @@
  {
   "obra": "Ipea e FBSP 2024",
   "pagina_declarada": 52,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 51,
   "paginas_no_pdf": 132,
@@ -298,7 +300,7 @@
  {
   "obra": "Ipea e FBSP 2024",
   "pagina_declarada": 56,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 55,
   "paginas_no_pdf": 132,
@@ -316,7 +318,7 @@
  {
   "obra": "Joyce e Santos 2009",
   "pagina_declarada": 17,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 21,
   "paginas_no_pdf": 111,
@@ -334,7 +336,7 @@
  {
   "obra": "Joyce e Santos 2009",
   "pagina_declarada": 32,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 36,
   "paginas_no_pdf": 111,
@@ -354,7 +356,7 @@
  {
   "obra": "Joyce e Santos 2009",
   "pagina_declarada": 94,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 98,
   "paginas_no_pdf": 111,
@@ -376,7 +378,7 @@
  {
   "obra": "Joyce e Santos 2009",
   "pagina_declarada": 95,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 99,
   "paginas_no_pdf": 111,
@@ -394,7 +396,7 @@
  {
   "obra": "Lassance 2026",
   "pagina_declarada": 1,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 25,
   "paginas_no_pdf": 242,
@@ -408,7 +410,7 @@
  {
   "obra": "Machin Sosa 2012",
   "pagina_declarada": 24,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 23,
   "paginas_no_pdf": 153,
@@ -422,7 +424,7 @@
  {
   "obra": "Machin Sosa 2012",
   "pagina_declarada": 75,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 74,
   "paginas_no_pdf": 153,
@@ -445,7 +447,7 @@
  {
   "obra": "Machin Sosa 2012",
   "pagina_declarada": 119,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 118,
   "paginas_no_pdf": 153,
@@ -463,7 +465,7 @@
  {
   "obra": "Maia 2021",
   "pagina_declarada": 593,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 4,
   "paginas_no_pdf": 22,
@@ -483,7 +485,7 @@
  {
   "obra": "Maia 2021",
   "pagina_declarada": 596,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 7,
   "paginas_no_pdf": 22,
@@ -503,7 +505,7 @@
  {
   "obra": "Maricato 2000",
   "pagina_declarada": 21,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 0,
   "paginas_no_pdf": 13,
@@ -533,7 +535,7 @@
  {
   "obra": "Maricato 2000",
   "pagina_declarada": 24,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 3,
   "paginas_no_pdf": 13,
@@ -545,7 +547,7 @@
    "100",
    "500",
    "4,8",
-   "3"
+   "1,3"
   ],
   "numeros_achados": [
    "1980",
@@ -553,20 +555,20 @@
    "100",
    "500",
    "4,8",
-   "3"
+   "1,3"
   ],
   "numeros_nao_achados": [
    "1990",
    "1990"
   ],
   "numeros_fortes_nao_achados": [],
-  "clausula": "). O padrão territorial inverte a hierarquia suposta. Em 1980–1990 e 1990–2000, cidades de 100 mil a 500 mil habitantes cresceram a taxas maiores que as metrópoles, 4,8 por cento contra 3 e pouco",
+  "clausula": "). O padrão territorial inverte a hierarquia suposta. Em 1980–1990 e 1990–2000, cidades de 100 mil a 500 mil habitantes cresceram a taxas maiores que as metrópoles, 4,8 por cento contra 1,3 por cento",
   "texto_da_pagina": "SÃO PAULO EM PERSPECTIVA, 14(4) 2000 24 na sociedade brasileira, muito após sua abolição. Não só grande parte dos trabalhadores atua hoje fora do mercado formal, como, mesmo aquela regularmente empregada na moderna indústria fordista, apela para expedientes de sub- sistência para se prover de moradia na cidade. Isso signi- fica que grande parte da população, inclusive parte da- quela regularmente empregada, constrói sua própria casa em áreas irregulares ou simplesmente invadidas. O modo de vida da maior parte da população urbana – ao evidenciar a convivência dos bens modernos e até mes- mo do automóvel particular (de segunda ou terceira mão) com o ambiente de um casebre cuja construção parece re- montar a uma era pré-moderna – leva à conclusão de que não é possível dissociar esse urbano e essa moradia dessa sociedade e desse modelo de industrialização e desenvol- vimento.2 A tragédia urbana brasileira não é produto das décadas perdidas, portanto. Tem suas raízes muito firmes em cin- co séculos de formação da sociedade brasileira, em espe- cial a partir da privatização da terra (1850) e da emergên- cia do trabalho livre (1888). Uma vasta bibliografia trata da característica espacial- mente concentradora da urbanização no Brasil bem como em toda a América Latina. O inchamento das cidades – que não desenvolveram suficientemente sua capacidade produtiva para atender com emprego à população imigran- te, que acaba relegada ao terciário informal –, a “desarti- culação da rede urbana” com a formação de megapólos desproporcionais, o “tecido urbano truncado”, entre ou- tros tópicos, são teses e conceitos que não disfarçam a matriz em relação à qual o desvio é apontado (Castells, 1973). Imperialismo, dependência, fordismo periférico, de alguma forma a “macrocefalia” deve ser explicada. Para o que interessa aqui, iremos apenas constatá-la. Dos quase 170 milhões de habitantes brasileiros em 2000, aproximadamente 30% moram em nove metrópo- les. Duas delas estão entre as maiores cidades do mundo: Rio de Janeiro (10,5 milhões de habitantes) e São Paulo (16,7 milhões). Um total de 13 cidades têm mais de um milhão de habitantes (Tabela 1). NOVIDADES NO PADRÃO DE URBANIZAÇÃO O padrão de urbanização brasileiro apresenta, a partir dos anos 80, mudanças que merecem algum destaque. Embora as metrópoles continuem crescendo proporcional- mente mais que o país, o ritmo desse crescimento dimi- nuiu. As cidades de porte médio, com população entre 100 mil e 500 mil habitantes, crescem a taxas maiores do que as metrópoles nos anos 80 e 90 (4,8% contra 1,3%). Isso significa uma mudança radical no padrão de concentra- ção metropolitana? Ainda não, pois, de um lado, as cida- des de porte médio abrigam apenas, aproximadamente, 20% da população do país e, de outro, como mostra a Tabela 1, várias metrópoles ainda crescem a taxas altas: Brasília, Curitiba e Goiânia. Outras cidades que não apa- recem nessa tabela, especialmente aquelas situadas nas regiões de recepção do fluxo migratório mais intenso – como é o caso do norte e do centro-oeste do país –, apre- sentam crescimento muito superior ao das metrópoles ci- TABELA 1 Cidades com Mais de 1 Milhão de Habitantes Brasil – 1980-1996 Metrópoles População – 1996 Taxa de Crescimento Anual Taxa de Crescimento Anual (em milhões)  1980 a 1991 (%)  1991 a 1996 (%) 1 São Paulo 16.667 1,89 1,45 2 Rio de Janeiro 10.532 1,03 0,77 3 Belo Horizonte 3.829 2,53 2,00 4 Porto Alegre 3.292 2,59 1,43 5 Recife 3.258 1,80 1,10 6 Salvador 2.776 3,09 1,59 7 Fortaleza 2.639 3,51 2,35 8 Brasília 2.354 3,55 3,69 9 Curitiba 2.349 3,04 3,43 10 Campinas 1.992 3,48 2,29 11 Belém 1.629 3,04 2,39 12 Goiânia 1.417 3,67 3,30 13 Manaus 1.157 4,58 2,73 Fonte: IPEA."
  },
  {
   "obra": "Maricato 2000",
   "pagina_declarada": 25,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 4,
   "paginas_no_pdf": 13,
@@ -588,13 +590,27 @@
   ],
   "numeros_nao_achados": [],
   "numeros_fortes_nao_achados": [],
-  "clausula": "ntra 3,1 por cento dos municípios centrais, com Belém crescendo 157,9 por cento e Curitiba 28,2 por cento no período … ), e Maricato mostra periferia crescendo mais que centro sob planejamento vigente",
+  "clausula": "municípios centrais, com as periferias de Belém crescendo 157,9 por cento e as de Curitiba 28,2 por cento no período … ), e Maricato mostra periferia crescendo mais que centro sob planejamento vigente",
   "texto_da_pagina": "25 URBANISMO NA PERIFERIA DO MUNDO GLOBALIZADO: METRÓPOLES BRASILEIRAS tadas. Apesar dessa observação, a aceleração extraordi- nária do crescimento das cidades de porte médio e das cidades litorâneas de um modo geral exige, evidentemen- te, atenção. É preciso considerar ainda que as periferias das me- trópoles cresceram mais do que os núcleos centrais, o que implica um aumento relativo das regiões pobres. Das 12 regiões metropolitanas, os municípios centrais cres- ceram em média 3,1% entre 1991 e 1996, enquanto os municípios periféricos cresceram 14,7%. Dessas metró- poles, as periferias que mais se expandiram, no perío- do, foram: Belém (157,9%), Curitiba (28,2%), Belo Ho- rizonte (20,9%), Salvador (18,1%) e São Paulo (16,3%) (Ipea, 1999). Em algumas metrópoles, a diminuição do crescimento dos centros transformou-se em crescimen- to negativo dos bairros centrais. Há estudos que eviden- ciam essa dinâmica em São Paulo e no Rio de Janeiro (Silva, 1998). Em Belém, é o município central como um todo que apresenta crescimento negativo em contra- posição ao gigantesco aumento dos municípios perifé- ricos. Outra mudança importante da dinâmica demográfica, que afeta o padrão de urbanização, diz respeito à dimi- nuição do crescimento populacional devido, principal- mente, à diminuição da taxa de natalidade, ou seja, ao decréscimo do número de filhos das mulheres em idade fértil. Poucos países apresentaram uma queda tão gran- de da taxa de natalidade em tão curto período histórico. Entre 1940 e 2000, essa taxa passa de 44,4 para 22,2. Isso significa uma variação da média de 4,4 para 2,2 fi- lhos para a mulher em idade fértil. No Gráfico 1 e na Tabela 2, é mostrada a evolução da taxa de natalidade entre 1940 e 2000 e da taxa de incremento populacional entre 1960 e 2000. O PROCESSO DE URBANIZAÇÃO E A EVOLUÇÃO DE INDICADORES SOCIAIS Entre os indicadores que evoluíram positivamente nos últimos 50 anos no Brasil estão o da mortalidade infantil e o da esperança de vida ao nascer. Em 1940 o país apre- sentava uma taxa de 149 mortes entre mil nascidos vivos, antes de atingir um ano de idade. Em 1996 essa taxa foi de 50. A significativa diminuição do índice num período relativamente curto, que pode ser verificada no gráfico 2, está relacionada, especialmente, à extensão da rede pú- blica de água, às campanhas de vacinação e ao atendimento às gestantes. Quanto à expectativa de vida ao nascer, o país apresenta- va a média nacional de 42,7 anos em 1940 e de 67 anos em 1996. É um espetacular acréscimo de anos de vida média. Essa significativa melhora de indicadores não os torna homogêneos se consideradas as diversas regiões no Bra- sil. Nas áreas mais pobres, especialmente no Nordeste, os índices evoluem positivamente, mas mantêm uma diferença negativa em relação à média nacional. Em 1940, por exem- plo, a esperança de vida ao nascer na Região Nordeste era de 38,4 anos, quando a média nacional era de 42,7. De qualquer modo, há uma notável e clara melhora de vida de toda a população brasileira nesse período se forem le- vados em conta os dados apresentados, pois tanto a queda da mortalidade infantil quanto o aumento da esperança de vida ao nascer se referem a uma melhora genérica. Trata- se da possibilidade de viver mais anos ou simplesmente de viver mais de um ano de vida (no caso da mortalidade infantil). TABELA 2 Taxa Média de Incremento Anual da População Brasil – 1960-1991 Em porcentagem Anos Taxa Média de Incremento da População Total Urbana Rural 1960/1970 2,9 5,2 0,6 1970/1980 2,5 4,4 0,6 1980/1990 1,9 3,0 -0,6 1991/2000 1,6 2,5 -1,2 Fonte: Desep; Fundação IBGE. GRÁFICO 1 Taxas de Natalidade Brasil – 1940-2000 Fonte: Fundação IBGE."
  },
  {
   "obra": "Maricato 2003",
+  "pagina_declarada": 159,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
+  "metodo": "offset-declarado-na-ficha",
+  "indice_no_pdf": 8,
+  "paginas_no_pdf": 17,
+  "numeros_na_clausula": [],
+  "numeros_achados": [],
+  "numeros_nao_achados": [],
+  "numeros_fortes_nao_achados": [],
+  "clausula": " é o das favelas: aproximadamente dois milhões de pessoas em favelas no município de São Paulo, com o próprio texto advertindo que é aproximação, porque seria necessário descontar moradores de aluguel",
+  "texto_da_pagina": "M E T R Ó P O L E, L E G I S L A Ç Ã O E D E S I G U A L D A D E ESTUDOS AVANÇADOS 17 (48), 2003 159 a ocupação ilegal de terras é parte intrínseca desse processo. Ela é, de fato, institucional. Se considerarmos que todos os moradores de favelas existentes no município de São Paulo invadiram terra para morar (a definição da favela está exatamente na relação jurídica de não propriedade) estamos nos referindo a apro- ximadamente dois milhões de pessoas. O número é aproximado, pois o rigor nos obrigaria a descontar os moradores de aluguel, nas favelas. De qualquer modo, a dimensão confirma a assertiva de que a exceção é a regra. Curitiba, tomada como cidade modelo de planejamento urbano, está cercada por uma coroa formada de numerosos núcleos de terras invadidas, muitos dos quais estão em áreas de proteção ambiental. Nenhuma grande cidade brasileira foge ao destino aqui descrito. E cada vez mais as cidades de porte médio seguem o mesmo caminho. Basta ver o aumento do número de cidades com favelas a cada ano (SNIU/Mincid). A explicação na qual se apóia a ordem dominante faz peripécias para ocultar a realidade. Esta não pode ser assumida formalmente pelo Estado (em especial pe- lo judiciário) sem colocar em risco toda a ordem jurídica vigente, em especial a que diz respeito à propriedade privada de terras e imóveis. Muitos são os fatores que determinam quando a lei é aplicada ou não. Um nos parece principal. Quando a localização de uma terra ocupada por favelas é valorizada pelo mercado imobiliário, a lei se impõe. Lei de mercado, e não nor- ma jurídica, determina o cumprimento da lei. Não é por outra razão que as áreas ambientalmente frágeis, objeto de legislação preservacionista, “sobram” para o assentamento residencial da população pobre. Nessas localizações, a lei impede a ocupação imobiliária: margens dos córregos, áreas de mangues, áreas de proteção ambiental, reservas. Mesmo quando se trata de áreas públicas, priorizadas nos assentamentos de favelas, sua proteção contra a ocupação depende de sua locali- zação em relação aos bairros onde atua o mercado imobiliário, legal, privado. As áreas públicas ocupadas estão localizadas, geralmente, nas periferias esquecidas. Durante uma reunião do Movimento Nacional de Luta pela Moradia (feve- reiro de 1995, na cidade de Goiânia), uma liderança de movimentos de moradia do Estado do Espírito Santo revelou toda a sua angústia e perplexidade porque um prefeito de uma cidade litorânea daquele estado incentivava a população po- bre a ocupar as áreas de mangues, enquanto que as lideranças do movimento bus- cavam evitar a ocupação daquela área ambientalmente frágil, exigindo outra solu- ção. Autoridades que detêm o poder de polícia e deveriam garantir a preservação do patrimônio ambiental incentivam sua deterioração. As lideranças populares que supostamente deveriam perfilar-se ao lado daqueles que desesperadamente lutam por um pedaço de terra para morar, encontram-se atônitas, em conflito com seus iguais que vêem no prefeito mais “compreensão” para seu desespero. A ocupação pela população pobre e o progressivo aterramento de man- gues nas cidades litorâneas brasileiras é praticamente uma regra. Esse caminho combina a ausência de investimentos em programas habitacionais (a precária e lenta urbanização do mangue alimentará a relação clientelista durante muitos"
+ },
+ {
+  "obra": "Maricato 2003",
   "pagina_declarada": 161,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 10,
   "paginas_no_pdf": 17,
@@ -618,13 +634,13 @@
   ],
   "numeros_nao_achados": [],
   "numeros_fortes_nao_achados": [],
-  "clausula": "ões de pessoas em favelas no município de São Paulo, com o próprio texto advertindo que é aproximação, porque seria necessário descontar moradores de aluguel … ), e a série de saneamento não acompanha",
+  "clausula": "etados, 75 por cento lançados in natura … ). Entre 1988 e 2003, 1.303 pessoas morreram por soterramento no Brasil, 53 delas nos cinco primeiros meses de 2003 … ), e a série de saneamento não acompanha",
   "texto_da_pagina": "M E T R Ó P O L E, L E G I S L A Ç Ã O E D E S I G U A L D A D E ESTUDOS AVANÇADOS 17 (48), 2003 161 A sociedade brasileira protelou longamente as providências para o enfren- tamento dos problemas urbanos, dos quais a questão fundiária/imobiliária cita- da aqui é central, mas não a única. O novo século se inicia sem que o Brasil, Es- tado e sociedade apresentem políticas sociais para as cidades minimamente efica- zes para conflitos que passaram a adquirir dimensões gigantescas. As mortes por desmoronamento, causadas pela ocupação irregular de encostas, têm crescido a cada ano. Entre 1988 e 2003 morreram 1.303 pessoas por esse motivo, destas, 53 foram mortas nos primeiros cinco meses de 2003. Dos habitantes de áreas urba- nas, 60 milhões aproximadamente não têm coleta de esgotos e do esgoto coletado 75% é jogado in natura nos córregos, rios, lagos, praias etc. (SNIS/Mincid) A população moradora de favelas cresce mais do que a população urbana. Nas me- trópoles, as periferias crescem mais do que os bairros ricos (IBGE). O transporte de massa talvez seja o setor que mais involuiu, especialmente nas grandes metró- poles. Um crescente número de transportes clandestinos (muitos dos quais se descobre, no início de 2003, que estão associados ao crime organizado e à lava- gem de dinheiro) mudou, nos últimos vinte anos, o quadro da mobilidade urba- na. Mais pessoas andam a pé e exatamente os de mais baixa renda, que freqüen- temente não saem de seus bairros periféricos (Maricato, 2001). O trânsito mata mais do que qualquer outra modalidade de violência. São perto de trezentos mil acidentes por ano, com vítimas, das quais, aproximadamente trinta mil encon- tram a morte. O Ipea estima que os custos de congestionamento e acidentes re- sultam em prejuízos sociais de R$ 4,3 ao ano. Mas é a chamada violência urbana decorrente de assaltos, roubos, seqüestros e especialmente homicídios que ater- Favela Tiquativa, na marginal Tietê, sob o viaduto General Milton Tavares de Souza, em São Paulo. Agliberto Lima/Agência Estado"
  },
  {
   "obra": "Maricato 2011",
   "pagina_declarada": 10,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 3,
   "paginas_no_pdf": 16,
@@ -654,7 +670,7 @@
  {
   "obra": "Marini 1973",
   "pagina_declarada": 26,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 32,
   "paginas_no_pdf": 80,
@@ -672,7 +688,7 @@
  {
   "obra": "Miccolis 2016",
   "pagina_declarada": 10,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 8,
   "paginas_no_pdf": 266,
@@ -692,7 +708,7 @@
  {
   "obra": "Miccolis 2016",
   "pagina_declarada": 232,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 230,
   "paginas_no_pdf": 266,
@@ -721,7 +737,7 @@
  {
   "obra": "Monteiro 2022",
   "pagina_declarada": 161,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 8,
   "paginas_no_pdf": 19,
@@ -739,7 +755,7 @@
  {
   "obra": "Nascimento 2025",
   "pagina_declarada": 1,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 0,
   "paginas_no_pdf": 22,
@@ -753,7 +769,7 @@
  {
   "obra": "Oliveira 2020",
   "pagina_declarada": 259,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 8,
   "paginas_no_pdf": 14,
@@ -767,7 +783,7 @@
  {
   "obra": "Oliveira 2020",
   "pagina_declarada": 260,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 9,
   "paginas_no_pdf": 14,
@@ -781,7 +797,7 @@
  {
   "obra": "Oliveira 2020",
   "pagina_declarada": 261,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 10,
   "paginas_no_pdf": 14,
@@ -795,7 +811,7 @@
  {
   "obra": "Oliveira 2020",
   "pagina_declarada": 262,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 11,
   "paginas_no_pdf": 14,
@@ -809,7 +825,7 @@
  {
   "obra": "Oliveira 2020",
   "pagina_declarada": 263,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 12,
   "paginas_no_pdf": 14,
@@ -823,7 +839,7 @@
  {
   "obra": "Oliveira e Villa 2024",
   "pagina_declarada": 1,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 0,
   "paginas_no_pdf": 26,
@@ -837,7 +853,7 @@
  {
   "obra": "Otoni e Villa 2024",
   "pagina_declarada": 1,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 0,
   "paginas_no_pdf": 18,
@@ -845,33 +861,56 @@
   "numeros_achados": [],
   "numeros_nao_achados": [],
   "numeros_fortes_nao_achados": [],
-  "clausula": "), em sua maioria sem supervisão técnica, ocasionando patologias e problemas de saúde",
+  "clausula": ") — a medição é de Bortoli, e a revisão a reporta. No resumo, as autoras dizem que as ampliações são feitas em sua maioria sem supervisão técnica e ocasionam patologias",
   "texto_da_pagina": "Como citar:  OTONI, M. E. F; VILLA, S. B. Resiliência, Ampliabilidade e Sistemas Construtivos em Habitações Sociais: uma  Revisão de Literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024,  Maceió. Anais... Maceió: ANTAC, 2024.    Resiliência, Ampliabilidade e Sistemas  Construtivos em Habitações Sociais:  uma Revisão de Literatura  Resilience, Expandability and Construction Systems in  Social Housing: Literature Review   Maria Eliza de Freitas Otoni    Universidade Federal de Uberlândia|Uberlândia-MG| Brasil | maria.otoni@ufu.br  Simone Barbosa Villa  Universidade Federal de Uberlândia | Uberlândia-MG | Brasil | simonevilla@ufu.br   Resumo  Este artigo deriva de pesquisa de mestrado que objetiva avaliar a relação entre a ampliabilidade  e o sistema construtivo em habitações sociais (HS), visando a promoção da resiliência no  ambiente construído. O estudo busca analisar como o sistema construtivo interfere na  realização de ampliações e reformas em HS, que, em sua maioria, são feitas sem supervisão  técnica, ocasionando diversas patologias e problemas de saúde aos moradores. A abordagem  metodológica adotada foi: (i) revisão bibliográfica, (ii) pesquisa empírica e (iii) proposição de  soluções. Este artigo foca na etapa (i), especificamente na revisão sistemática da literatura. O  estudo visa o entendimento, com bases científicas, do estado da arte dos conceitos envolvidos  no estudo, visando a identificação de lacunas do conhecimento e da consolidação de vertentes  do tema. A análise revelou que, embora a resiliência atualmente seja amplamente discutida,  há um hiato na literatura quanto à correlação entre HS e sua resiliência com o sistema  construtivo rígido no qual essas edificações são executadas. Compreender que as HS precisam  ser adaptáveis no ambiente construído é fundamental para torná-las resilientes.  Palavras-chave: Habitação Social. Ampliações e Reformas. Sistema Construtivo. Resiliência.  Patologias.  Abstract  This article derives from ongoing master's research, aiming to evaluate the relationship  between amplibility and the construction system in social housing (HS), with a view to  promoting resilience in the built environment. The study seeks to analyze how the construction  system interferes with the carrying out of extensions and renovation in HS, which are mostly  done without technical supervision, causing various pathologies and illnesses to the residents.  The methodological approach adopted was: (i) a literature review, (ii) empirical research and  (iii) proposing solutions. This article focuses on stage (i), specifically the systematic literature  review. The study aims to understand, on a scientific basis, the state of the art of the concepts  involved in the study, with a view to detecting gaps in knowledge and consolidating aspects of  the subject. The analysis revealed that, although resilience is currently widely discussed, there  is a gap in the literature on the correlation between HS and their resilience with the rigid  construction system in which these housing is built. Understanding that HS need to be adaptable  in the built environment is crucial to making them resilient."
  },
  {
   "obra": "Otoni e Villa 2024",
+  "pagina_declarada": 4,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 3,
+  "paginas_no_pdf": 18,
+  "numeros_na_clausula": [
+   "56",
+   "37"
+  ],
+  "numeros_achados": [
+   "56"
+  ],
+  "numeros_nao_achados": [
+   "37"
+  ],
+  "numeros_fortes_nao_achados": [],
+  "clausula": "). A pandemia funcionou como teste de carga sobre o que já estava apertado. Otoni e Villa revisaram 56 trabalhos sobre resiliência e ampliabilidade em habitação social, dos quais 37 brasileiros",
+  "texto_da_pagina": "XX ENTAC 2024 – A Construção Civil na Era Digital: pesquisa, inovação e capacitação profissional     4    Figura 1: Filtros de Pesquisa    Fonte: as autoras.    Com a sintetização em tabela foi inserido todos os trabalhos em um gerenciador de  referências para leitura dos trabalhos (filtro médio). Como resultado das palavras  chaves encontradas nesses artigos temos uma sistematização feita pelo software  VOSviewer como mostrado na Figura 2.     Figura 2: Palavras Chaves da Pesquisa    Fonte: Sofware VOSviewer adaptado pelas autoras.    Após a verificação de palavras chaves foram elencados os temas para agrupar os  trabalhos e separar de acordo com a proposta textual da dissertação. Sendo esses  todos dentro do filtro maior de Habitações Sociais. Foram lidos na íntegra os trabalhos  e caracterizados dentro dos temas (filtro alto). Após a leitura foram descartados 14  documentos que tratavam os temas de forma superficial, resultando em 56 trabalhos  para revisão."
+ },
+ {
+  "obra": "Otoni e Villa 2024",
   "pagina_declarada": 10,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 9,
   "paginas_no_pdf": 18,
   "numeros_na_clausula": [
-   "37",
+   "5",
+   "2018",
    "87,5"
   ],
   "numeros_achados": [
-   "37",
+   "5",
+   "2018",
    "87,5"
   ],
   "numeros_nao_achados": [],
   "numeros_fortes_nao_achados": [],
-  "clausula": "traram que 87,5 por cento dos moradores de um conjunto de Uberlândia ampliaram ou reformaram a unidade … ). A conclusão dos autores é sobre flexibilidade: sistemas construtivos precisam ser adaptáveis",
+  "clausula": "e Bortoli de 2018, que 87,5 por cento dos moradores de um conjunto de Uberlândia reformaram suas casas … ). A conclusão dos autores é sobre flexibilidade: sistemas construtivos precisam ser adaptáveis",
   "texto_da_pagina": "XX ENTAC 2024 – A Construção Civil na Era Digital: pesquisa, inovação e capacitação profissional     10    frequentemente buscam adaptar suas moradias às suas necessidades, realizando  reformas e ampliações [35].    No Brasil, os moradores também frequentemente buscam adaptar suas moradias,  como evidenciado por diversos estudos. Por exemplo, na dissertação de Bortoli em  2018 [36], a pesquisa demonstrou que 87,5% dos moradores de um conjunto  habitacional em Uberlândia-MG reformaram suas casas, evidenciando a necessidade  de adaptação das habitações. De acordo com o artigo de Logston [37], em Cuiabá –  MT, 70% das moradias analisadas haviam sido modificadas. O artigo também destaca  que 88% dos entrevistados pretendem fazer alguma alteração na moradia,  demonstrando a constante busca por melhorias.    No entanto, essas modificações muitas vezes são feitas sem assistência técnica,  resultando em baixa qualidade construtiva, desperdício de material e geração de  resíduos, afetando o conforto e a salubridade dos espaços habitacionais. Além disso,  essas mudanças nem sempre resultam em melhorias significativas na habitabilidade  das residências [5][32][37][38]. Sendo assim esses resultados destacam a importância  de repensar os programas habitacionais, promovendo uma abordagem mais  adaptativa e flexível para atender às necessidades dos moradores e garantir um  ambiente construído mais resiliente.     AVALIAÇÃO PÓS-OCUPAÇÃO EM HS:    A APO tem se destacado como uma ferramenta eficaz para compreender a qualidade  e a satisfação dos moradores em projetos de habitação social. O estudo de Malosova  e Burgess [39] enfatiza a importância de coletar feedback dos usuários ao longo do  tempo para entender a experiência de moradia dos residentes e identificar melhorias  necessárias para garantir a sustentabilidade e qualidade das habitações sociais,  abrangendo tanto a percepção técnica quanto a do usuário [40][41].    No entanto, as pesquisas revelam lacunas e desafios na área. Por exemplo, Muianga e  Kowaltowski [42] destacam que a maioria das APOs foca mais nas questões externas  do ambiente habitacional, negligenciando os impactos internos que podem afetar a  qualidade de vida dos moradores.    Villa, Bortoli e Oliveira [43] propõem uma metodologia de metrificação de resiliência,  a 'Régua da Resiliência', que utiliza métodos de APO para avaliar de forma ampla e  sistemática a capacidade das habitações sociais de serem resilientes diante de diversos  impactos.    Em resumo, a revisão da literatura destaca a importância de uma abordagem  multidisciplinar ao abordar as ferramentas e instrumentos de APO, e ressalta o quanto  essa metodologia é fundamental para alcançar resultados de pesquisas em habitações  sociais em todo o mundo [44]. Na área da APO, os estudos foram categorizados com  base nas tipologias investigadas e naqueles que enfocam métodos, ferramentas e"
  },
  {
   "obra": "Pazos 2025",
   "pagina_declarada": 4,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 3,
   "paginas_no_pdf": 17,
@@ -891,7 +930,7 @@
  {
   "obra": "Pazos 2025",
   "pagina_declarada": 13,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 12,
   "paginas_no_pdf": 17,
@@ -905,7 +944,7 @@
  {
   "obra": "Pereira 2023",
   "pagina_declarada": 9,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 8,
   "paginas_no_pdf": 27,
@@ -925,7 +964,7 @@
  {
   "obra": "Pereira 2023",
   "pagina_declarada": 10,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 9,
   "paginas_no_pdf": 27,
@@ -943,7 +982,7 @@
  {
   "obra": "Pessoa 1997",
   "pagina_declarada": 12,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 11,
   "paginas_no_pdf": 380,
@@ -961,7 +1000,7 @@
  {
   "obra": "Petersen 2017",
   "pagina_declarada": 15,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 17,
   "paginas_no_pdf": 250,
@@ -975,7 +1014,7 @@
  {
   "obra": "Petersen 2017",
   "pagina_declarada": 70,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 6,
   "paginas_no_pdf": 250,
@@ -989,7 +1028,7 @@
  {
   "obra": "Petrone 1966",
   "pagina_declarada": 31,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 28,
   "paginas_no_pdf": 432,
@@ -1009,7 +1048,7 @@
  {
   "obra": "Petrone 1966",
   "pagina_declarada": 33,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 30,
   "paginas_no_pdf": 432,
@@ -1023,7 +1062,7 @@
  {
   "obra": "Porangaba 2020",
   "pagina_declarada": 7,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 6,
   "paginas_no_pdf": 19,
@@ -1041,7 +1080,7 @@
  {
   "obra": "Porangaba 2020",
   "pagina_declarada": 8,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 7,
   "paginas_no_pdf": 19,
@@ -1061,7 +1100,7 @@
  {
   "obra": "Porangaba 2020",
   "pagina_declarada": 11,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 10,
   "paginas_no_pdf": 19,
@@ -1079,7 +1118,7 @@
  {
   "obra": "Porangaba 2020",
   "pagina_declarada": 12,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 11,
   "paginas_no_pdf": 19,
@@ -1093,7 +1132,7 @@
  {
   "obra": "Porangaba 2020",
   "pagina_declarada": 15,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 14,
   "paginas_no_pdf": 19,
@@ -1111,7 +1150,7 @@
  {
   "obra": "Porangaba 2020",
   "pagina_declarada": 16,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 15,
   "paginas_no_pdf": 19,
@@ -1131,7 +1170,7 @@
  {
   "obra": "RECA 2016",
   "pagina_declarada": 4,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 3,
   "paginas_no_pdf": 21,
@@ -1145,7 +1184,7 @@
  {
   "obra": "Rangel 2020",
   "pagina_declarada": 183,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 12,
   "paginas_no_pdf": 23,
@@ -1163,7 +1202,7 @@
  {
   "obra": "Rodrigues 2026",
   "pagina_declarada": 4,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 3,
   "paginas_no_pdf": 12,
@@ -1191,7 +1230,7 @@
  {
   "obra": "Rolnik 1999",
   "pagina_declarada": 101,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 1,
   "paginas_no_pdf": 12,
@@ -1213,38 +1252,24 @@
  },
  {
   "obra": "Rolnik 1999",
-  "pagina_declarada": 103,
-  "estado": "PROVADO",
+  "pagina_declarada": 102,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
-  "indice_no_pdf": 3,
-  "paginas_no_pdf": 12,
-  "numeros_na_clausula": [],
-  "numeros_achados": [],
-  "numeros_nao_achados": [],
-  "numeros_fortes_nao_achados": [],
-  "clausula": " exclusão … ), mas nenhuma das obras deste corpus mede política pública contra grupo de controle. Que a cidade brasileira é desigual por falta de plano: Rolnik mede o contrário do que essa frase supõe",
-  "texto_da_pagina": "103 EXCLUSÃO TERRITORIAL E VIOLÊNCIA  TABELA 1 Agrupamento dos Municípios, por Percentual de Adequações Estado de São Paulo – 1991 Morro Agudo 55,99 Itu 55,88 São José dos Campos 55,87 Sorocaba 55,76 Taubaté 55,60 Lorena 55,52 Indaiatuba 55,31 Santa Bárbara d\u0000Oeste 55,14 Santo André 54,88 Caçapava 54,11 Votuporanga 54,11 São Paulo 53,75 São Bernardo do Campo 53,51 Bragança Paulista 53,40 Conchal 52,57 Taquarituba 52,22 Pindamonhangaba 52,06 Salto 50,18 Andradina 49,90 Santa Branca 48,46 Jacareí 47,41 Votorantim 47,11 Mogi das Cruzes 46,56 São Roque 45,90 Itapeva 45,38 Ribeirão Pires 43,57 Cândido Mota 42,96 Grupo 3 Salto de Pirapora 39,46 Itupeva 38,39 Poá 37,34 Santa Isabel 37,17 Mauá 37,03 Campos do Jordão 36,65 Atibaia 36,38 Guarulhos 34,46 Iguape 34,34 Guarujá 34,11 Várzea Paulista 33,38 Diadema 31,80 Suzano 31,44 Monte Mor 31,14 Mongaguá 30,17 Cajamar 30,12 Grupo 4 Franco da Rocha 28,89 São Sebastião 28,36 Caraguatatuba 26,88 São Vicente 26,00 Santana de Parnaíba 25,92 Embu 23,06 Cotia 20,64 Praia Grande 18,14 Rio Grande da Serra 16,94 Cubatão 10,07 Francisco Morato 7,46 Juquitiba 6,45 Arujá 6,26 Embu-Guaçu 1,30 Municípios Percentual de Adequações Grupo 1 Batatais 74,00 Barra Bonita 73,39 Cerquilho 71,61 Descalvado 71,58 São José do Rio Preto 70,72 Lins 70,13 Itápolis 69,87 Penápolis 69,50 Araras 68,84 Santa Rita do Passa Quatro 68,14 Vargem Grande do Sul 67,70 Socorro 67,62 Ribeirão Preto 67,61 Jaboticabal 67,51 Rio Claro 67,50 São Carlos 67,14 Amparo 66,51 Catanduva 66,46 Araraquara 65,71 Bebedouro 65,58 Mogi-Guaçu 65,43 Bauru 65,22 Santos 65,12 Santa Rosa do Viterbo 64,61 Assis 64,42 Pereira Barreto 64,32 Marília 64,28 Botucatu 64,08 Barretos 63,96 Osvaldo Cruz 63,87 São Joaquim da Barra 63,64 Limeira 63,12 Campinas 62,67 Fernandópolis 62,07 Garça 62,06 Americana 62,02 Rio das Pedras 61,60 Guaíra 61,56 Franca 61,40 Jales 61,30 Piracicaba 61,30 Santa Cruz do Rio Pardo 61,08 Cruzeiro 61,03 Cachoeira Paulista 60,95 Matão 60,80 Leme 60,34 Paraguaçu Paulista 59,93 Itatiba 59,50 Santa Cruz da Palmeiras 58,95 Américo Brasiliense 58,88 Presidente Prudente 58,62 Grupo 2 Igaraçu do Tietê 57,93 Rancharia 57,41 Valinhos 57,11 Santo Anastácio 56,83 Jundiaí 56,66 Porto Feliz 56,42 Vinhedo 56,19 Fonte: Fundação IBGE. Censo Demográfico 1991/Tabulação Especial Aurílio Caiado.    Municípios Percentual de Adequações"
- },
- {
-  "obra": "Rolnik 1999",
-  "pagina_declarada": 104,
-  "estado": "PROVADO",
-  "metodo": "numero-impresso-na-pagina",
-  "indice_no_pdf": 4,
+  "indice_no_pdf": 2,
   "paginas_no_pdf": 12,
   "numeros_na_clausula": [],
   "numeros_achados": [],
   "numeros_nao_achados": [],
   "numeros_fortes_nao_achados": [],
   "clausula": "). Entre as dez cidades com maior valor adicionado per capita, seis estão no grupo com menor percentual de domicílios em situação adequada",
-  "texto_da_pagina": "SÃO PAULO EM PERSPECTIVA, 13(4) 1999 104 com os mais baixos valores adicionados per capita, vizi- nhas de municipalidades com os mais altos (Mapa 2). O padrão de exclusão territorial tem evidentemente a ver com a concentração de renda, pois, como vimos, as piores condições do Estado ocorrem nas áreas mais de- senvolvidas e ricas. Porém, a distribuição de renda não explica tudo, pois outras regiões do Estado de São Paulo com um nível mais baixo de exclusão territorial possuem mais ou menos a mesma estrutura de renda, ou, em algumas elas, os salá- rios dos mais pobres são ainda mais baixos.7 Para com- preendermos um modelo de desenvolvimento urbano que reproduz continuamente novas fronteiras de precarieda- de, é importante considerar como funcionam os merca- dos de terras, assim como o impacto do planejamento e regulação do uso do solo na configuração desses merca- dos. LEGISLAÇÃO URBANÍSTICA E MERCADOS INFORMAIS DE TERRAS EM CIDADES INDUSTRIAIS: AS RELAÇÕES PERVERSAS O caso de Diadema tipifica o processo da grande ex- pansão industrial na Região Metropolitana de São Paulo. Quando a indústria chega a Diadema (nos anos 60 e 70), acelera-se o crescimento demográfico, gerando uma ex- pansão horizontal de grandes proporções, que não cria exatamente um espaço urbano. Diadema era uma cidade de 12.000 habitantes em 1960. Em 1971, uma nova estrada ligando São Paulo ao Porto de Santos foi construída, cruzando o território da cidade e atraindo pequenas e médias plantas industriais, satéli- tes das grandes fábricas de São Bernardo. Por sua locali- zação na periferia sudeste da metrópole, Diadema rece- beu apenas migrantes de baixa renda. Na ausência de um grupo significativo de alta ou mesmo média renda, confi- guraram-se apenas dois segmentos no mercado de terras: um para usos industriais e outro para loteamentos resi- denciais de baixa renda. Em 1973, um Plano Diretor para a cidade foi aprova- do, definindo uma regulação do uso do solo, na qual mais de dois terços das terras do município – as áreas mais bem urbanizadas – foram destinadas para usos industriais. Além da regulação municipal, em 1976, uma lei estadual de preservação ambiental para a proteção das áreas de ma- nanciais da urbanização excluiu 724 hectares (ou 23,55% do território do município) de qualquer uso urbano, ex- ceto o de baixíssima densidade para alta renda. O efeito imediato dessa estratégia de controle do uso e ocupação do solo foi um excesso de oferta de terra para a indústria (em 1990, aproximadamente 40% das glebas destinadas para o uso industrial estavam vazios), levando a uma escassez de terra urbana destinada para uso resi- dencial e outros. Essa equação, num contexto de altos índices de crescimento demográfico (20,42% por ano nos anos 60 e 11,23% nos anos 70), provocou uma expansão periférica, ocupando áreas não urbanizadas e consumin- do vorazmente toda a terra não destinada para usos in- dustriais, inclusive as áreas de preservação ambiental. Sem outra alternativa, com uma oferta quase inexistente de zonas destinadas para os pequenos lotes residenciais de baixa renda, a expansão urbana foi, em sua maior parte, irregular, feita por mercados informais que não se ade- quavam a qualquer padrão de urbanização.8 O resultado foi que no início dos anos 80 apenas 30% das ruas exis- tentes eram pavimentadas, 50% dos domicílios estavam conectados à rede de água e a taxa de mortalidade infan- til era de 83/1.000 (Prefeitura de Diadema, 1995b). Esse padrão guarda algumas semelhanças com o caso de Guarujá, localizado na periferia de uma região de cres- cimento rápido – a Baixada Santista, onde instalaram-se indústrias (a maior parte em Cubatão) e equipamentos portuários (a maior parte em Santos).9 Trabalhadores que não tinham acesso a terra e habitação na área urbanizada de Santos assentaram-se na porção noroeste da ilha vizi- nha de Guarujá, formando o núcleo de Vicente de Carva- lho, próximo ao canal que liga à ilha de Santos. Como Diadema, nos anos 60 e 70, o município de Guarujá atraiu como população permanente quase exclusivamente migrantes de baixa renda, pois funcionários mais qualificados das in- dústrias da Baixada residiam em Santos ou São Paulo. Mas Guarujá combina a “cidade-dormitório” ao turis- mo, utilizando sua porção Sudeste como um balneário. A “Pérola do Atlântico”.10 Neste caso, a estratégia do Plano Diretor de Guarujá (de autoria de Jaime Lerner, aprova- do em 1978) e de sua legislação urbanística era preservar as áreas mais bem urbanizadas para o uso balneário e sim- plesmente “esquecer” os mercados residenciais de baixa renda, em um contexto de grande crescimento demográ- fico.11 A orla urbanizada – que sempre contou com rede de água e saneamento, pavimentação e iluminação e cons- tantes investimentos em confortos urbanos – foi minucio- samente zoneada para os diferentes segmentos de merca- do de veraneio, bloqueando seu acesso a mercados resi- denciais de baixa renda. Este objetivo foi atingido fixan- do-se padrões urbanísticos completamente estranhos às"
+  "texto_da_pagina": "SÃO PAULO EM PERSPECTIVA, 13(4) 1999 102 indústria a partir dos anos 70. A região delimita, do pon- to de vista urbanístico, o raio de um padrão de desenvol- vimento urbano baseado em grandes zonas industriais, em sistemas de transporte sobre pneus e na expansão de as- sentamentos populares precários, espraiando exclusão territorial em suas fronteiras. O cruzamento entre o valor adicionado per capita e a variável anterior reforça o argumento; entre as dez cida- des com o maior valor adicionado per capita no Estado de São Paulo, seis pertencem ao grupo de cidades com o mais baixo percentual de domicílios em situação adequa- da. Nesses casos, as indústrias localizam-se em um mu- nicípio situado na periferia de um grande centro urbano e são conectadas a este por sistemas de estradas de roda- gem (Monte Mor na periferia de Campinas; Mauá, na pe- riferia do ABC; ou Cubatão, entre São Paulo e Santos). As indústrias atraem trabalhadores, mas, diante da mais absoluta ausência de controles de impacto ambiental, in- vestimentos em expansão de infra-estrutura urbana ou provisão residencial contribuem para a degradação am- biental e a criação de mercados residenciais ilegais de baixa renda. Essas cidades economicamente vibrantes são então, cada vez mais, habitadas exclusivamente por uma população de baixa renda (já que executivos e gerentes vivem em centros próximos ou em São Paulo). Trata-se de um padrão de desenvolvimento econômico com altos ní- veis de concentração de renda e fortes desigualdades regio- nais, produzindo uma máquina voraz de exclusão territorial. Outro padrão, também fortemente ligado à presença de riquezas, emerge nos locais turísticos localizados no interior da mesma mancha macrometropolitana. Cidades costeiras (como Guarujá e Caraguatatuba) ou estâncias de montanha (como Campos do Jordão) apresentam este padrão. Tais regiões foram urbanizadas por investidores imobiliários, oferecendo segundas residências para dife- rentes segmentos de mercado (de apartamentos de classe média a condomínios luxuosos e marinas), atraindo tra- balhadores da construção civil e empregados domésticos – funcionando também como cidades-dormitório de cen- tros industriais vizinhos (como Guarujá em relação ao Porto de Santos ou Caraguatatuba em relação ao Porto de São Sebastião). Nesses casos, situam-se municipalidades MAPA 1 Porcentagem de Domicílios em Situação Adequada Estado de São Paulo – 1991 Acima de 60% 40% a 60% 10% a 40% Abaixo de 10% Fonte: Fundação IBGE. Tabulações Especiais do Censo de 1991."
  },
  {
   "obra": "Rolnik 1999",
-  "pagina_declarada": 105,
-  "estado": "PROVADO",
+  "pagina_declarada": 104,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
-  "indice_no_pdf": 5,
+  "indice_no_pdf": 4,
   "paginas_no_pdf": 12,
   "numeros_na_clausula": [
    "1960",
@@ -1252,21 +1277,36 @@
    "1971",
    "1973"
   ],
-  "numeros_achados": [],
-  "numeros_nao_achados": [
+  "numeros_achados": [
    "1960",
-   "1970",
    "1971",
    "1973"
   ],
+  "numeros_nao_achados": [
+   "1970"
+  ],
   "numeros_fortes_nao_achados": [],
-  "clausula": "iadema mostra o mecanismo por dentro: a chegada industrial nos anos 1960–1970, a estrada de 1971 e o Plano Diretor de 1973 reservaram mais de dois terços das terras bem urbanizadas para uso industrial",
+  "clausula": " dentro: a chegada industrial nos anos 1960–1970, a estrada de 1971 e o Plano Diretor de 1973 destinaram mais de dois terços das terras do município — as áreas mais bem urbanizadas — ao uso industrial",
+  "texto_da_pagina": "SÃO PAULO EM PERSPECTIVA, 13(4) 1999 104 com os mais baixos valores adicionados per capita, vizi- nhas de municipalidades com os mais altos (Mapa 2). O padrão de exclusão territorial tem evidentemente a ver com a concentração de renda, pois, como vimos, as piores condições do Estado ocorrem nas áreas mais de- senvolvidas e ricas. Porém, a distribuição de renda não explica tudo, pois outras regiões do Estado de São Paulo com um nível mais baixo de exclusão territorial possuem mais ou menos a mesma estrutura de renda, ou, em algumas elas, os salá- rios dos mais pobres são ainda mais baixos.7 Para com- preendermos um modelo de desenvolvimento urbano que reproduz continuamente novas fronteiras de precarieda- de, é importante considerar como funcionam os merca- dos de terras, assim como o impacto do planejamento e regulação do uso do solo na configuração desses merca- dos. LEGISLAÇÃO URBANÍSTICA E MERCADOS INFORMAIS DE TERRAS EM CIDADES INDUSTRIAIS: AS RELAÇÕES PERVERSAS O caso de Diadema tipifica o processo da grande ex- pansão industrial na Região Metropolitana de São Paulo. Quando a indústria chega a Diadema (nos anos 60 e 70), acelera-se o crescimento demográfico, gerando uma ex- pansão horizontal de grandes proporções, que não cria exatamente um espaço urbano. Diadema era uma cidade de 12.000 habitantes em 1960. Em 1971, uma nova estrada ligando São Paulo ao Porto de Santos foi construída, cruzando o território da cidade e atraindo pequenas e médias plantas industriais, satéli- tes das grandes fábricas de São Bernardo. Por sua locali- zação na periferia sudeste da metrópole, Diadema rece- beu apenas migrantes de baixa renda. Na ausência de um grupo significativo de alta ou mesmo média renda, confi- guraram-se apenas dois segmentos no mercado de terras: um para usos industriais e outro para loteamentos resi- denciais de baixa renda. Em 1973, um Plano Diretor para a cidade foi aprova- do, definindo uma regulação do uso do solo, na qual mais de dois terços das terras do município – as áreas mais bem urbanizadas – foram destinadas para usos industriais. Além da regulação municipal, em 1976, uma lei estadual de preservação ambiental para a proteção das áreas de ma- nanciais da urbanização excluiu 724 hectares (ou 23,55% do território do município) de qualquer uso urbano, ex- ceto o de baixíssima densidade para alta renda. O efeito imediato dessa estratégia de controle do uso e ocupação do solo foi um excesso de oferta de terra para a indústria (em 1990, aproximadamente 40% das glebas destinadas para o uso industrial estavam vazios), levando a uma escassez de terra urbana destinada para uso resi- dencial e outros. Essa equação, num contexto de altos índices de crescimento demográfico (20,42% por ano nos anos 60 e 11,23% nos anos 70), provocou uma expansão periférica, ocupando áreas não urbanizadas e consumin- do vorazmente toda a terra não destinada para usos in- dustriais, inclusive as áreas de preservação ambiental. Sem outra alternativa, com uma oferta quase inexistente de zonas destinadas para os pequenos lotes residenciais de baixa renda, a expansão urbana foi, em sua maior parte, irregular, feita por mercados informais que não se ade- quavam a qualquer padrão de urbanização.8 O resultado foi que no início dos anos 80 apenas 30% das ruas exis- tentes eram pavimentadas, 50% dos domicílios estavam conectados à rede de água e a taxa de mortalidade infan- til era de 83/1.000 (Prefeitura de Diadema, 1995b). Esse padrão guarda algumas semelhanças com o caso de Guarujá, localizado na periferia de uma região de cres- cimento rápido – a Baixada Santista, onde instalaram-se indústrias (a maior parte em Cubatão) e equipamentos portuários (a maior parte em Santos).9 Trabalhadores que não tinham acesso a terra e habitação na área urbanizada de Santos assentaram-se na porção noroeste da ilha vizi- nha de Guarujá, formando o núcleo de Vicente de Carva- lho, próximo ao canal que liga à ilha de Santos. Como Diadema, nos anos 60 e 70, o município de Guarujá atraiu como população permanente quase exclusivamente migrantes de baixa renda, pois funcionários mais qualificados das in- dústrias da Baixada residiam em Santos ou São Paulo. Mas Guarujá combina a “cidade-dormitório” ao turis- mo, utilizando sua porção Sudeste como um balneário. A “Pérola do Atlântico”.10 Neste caso, a estratégia do Plano Diretor de Guarujá (de autoria de Jaime Lerner, aprova- do em 1978) e de sua legislação urbanística era preservar as áreas mais bem urbanizadas para o uso balneário e sim- plesmente “esquecer” os mercados residenciais de baixa renda, em um contexto de grande crescimento demográ- fico.11 A orla urbanizada – que sempre contou com rede de água e saneamento, pavimentação e iluminação e cons- tantes investimentos em confortos urbanos – foi minucio- samente zoneada para os diferentes segmentos de merca- do de veraneio, bloqueando seu acesso a mercados resi- denciais de baixa renda. Este objetivo foi atingido fixan- do-se padrões urbanísticos completamente estranhos às"
+ },
+ {
+  "obra": "Rolnik 1999",
+  "pagina_declarada": 105,
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
+  "metodo": "numero-impresso-na-pagina",
+  "indice_no_pdf": 5,
+  "paginas_no_pdf": 12,
+  "numeros_na_clausula": [],
+  "numeros_achados": [],
+  "numeros_nao_achados": [],
+  "numeros_fortes_nao_achados": [],
+  "clausula": " exclusão … ), mas nenhuma das obras deste corpus mede política pública contra grupo de controle. Que a cidade brasileira é desigual por falta de plano: Rolnik mede o contrário do que essa frase supõe",
   "texto_da_pagina": "105 EXCLUSÃO TERRITORIAL E VIOLÊNCIA lógicas econômicas e espaciais dos assentamentos de baixa renda, ou seja, lotes de 500 m2 de área mínima, para resi- dências unifamiliares, prédios de apartamentos com gran- des recuos, etc. Ao mesmo tempo, assentamentos populares para a população permanente expandiram-se em Vicente de Carvalho sobre mangues, e favelas formaram-se em mor- ros voltados para o continente. Com esse padrão de urba- nização, foi possível proteger investimentos nos balneá- rios de fim de semana, afastando a “invasão”, pelos pobres, de áreas ricas e urbanizadas. O que acabamos de descrever, em ambos os casos, são mecanismos perversos que mantêm a pobreza longe das áreas mais bem urbanizadas, construindo uma muralha por meio de regulação urbanística e reservando as regiões mais qualificadas aos mercados formais – e abrindo continua- mente fronteiras de expansão urbana para o informal. O mecanismo revela-se ainda mais perverso se levarmos em conta que a “fronteira” aberta pelos mercados informais não foi ocupada pelos mercados formais, devido às difi- culdades para sua urbanização (altas declividades ou áreas inundáveis) ou a restrições ligadas à preservação ambiental (como áreas de mangue, matas, mananciais, etc.). Os exemplos de Diadema e Guarujá, dois municípios com altos índices de exclusão territorial, demonstram o fracasso do planejamento e dos paradigmas da regulação urbanística que foram aplicados em cidades do Estado de São Paulo nos anos 70 e 80. O Gráfico 1 faz o cruzamento do ranking da regulação urbanística (da mais regulada à menos regulada)12 com o ranking da exclusão territorial (da maior porcentagem de domicílios em situação adequada à menor), demonstran- do que não há conexão entre a presença do planejamento urbano e o grau de exclusão territorial das cidades. Con- trariamente ao conhecimento convencional de que o pro- blema das cidades brasileiras é a “falta de planejamen- to”, os resultados da pesquisa demonstram que o plane- jamento, como foi majoritariamente praticado até o final dos anos 80, tem um impacto muito pequeno no equilí- brio socioambiental das cidades. Em um contexto de alta pressão demográfica e competição pelo solo urbano, o planejamento – e, mais especificamente, o zoneamento – foi largamente utilizado como um instrumento para asse- gurar segregação e demarcação de segmentos de merca- do. Esta é uma das razões por que o planejamento urba- no, suas estratégias e sua relação com a gestão urbana devem ser profundamente repensados, se quisermos que este incida sobre o urbanismo de risco.13 Até esse ponto, não comentamos o outro extremo do ranking – as cidades com a melhor performance no pro- vimento de condições de vida adequadas para seus habi- tantes. Apesar de não haver cidade no Estado com 100% de domicílios que disponham de condições urbanísticas adequadas, os menos precários localizam-se na porção noroeste do Estado.14 Nessa região, conhecida como a “Califórnia Paulista”, floresceu a agroindústria, sobretu- Fonte: Censo Demográfico IBGE 1991/Tabulação Especial Aurílio Caiado e Pesquisa Impacto da Aplicação de Novos Instrumentos Urbanísticos 1998. GRÁFICO 1 Distribuição da Regularidade Urbanística X Exclusão Territorial com Legislação Urbanística Aprovada até 1991 ÿ \u0000ÿ \u0000ÿ \u0000ÿ \u0000ÿ \u0000ÿ \u0000ÿ \u0000ÿ \u0000ÿ Jaboticabal Bragança Paulista Taubaté Suzano São José do Rio Preto Mogi-Guaçu Santa Bárbara d’Oeste Penápolis Araraquara Guarujá Jundiaí Araras Campos do Jordão Cotia Lins Franca Poá Santa Isabel Limeira Matão Mogi das Cruzes Piracicaba Santa Cruz do Rio Pardo São Joaquim da Barra Jacareí Campinas Guaíra Sorocaba Salto Guarulhos São Carlos Santo André Bebedouro Cerquilho Bauru Assis São Paulo Botucatu São Bernardo do Campo Diadema Porto Feliz Mauá Marília Riberão Pires Salto de Pirapora Conchal Morro Agudo Indaiatuba São Roque Catanduva Vinhedo Descalvado Barra Bonita Pereira Barreto Itapeva Américo Brasiliense Atibaia Amparo Cachoeira Paulista Iguape Vargem Grande do Sul Andradina Batatais Rancharia Osvaldo Cruz Rio das Pedras"
  },
  {
   "obra": "Rolnik 1999",
   "pagina_declarada": 106,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 6,
   "paginas_no_pdf": 12,
@@ -1296,7 +1336,7 @@
  {
   "obra": "Rolnik 1999",
   "pagina_declarada": 109,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 9,
   "paginas_no_pdf": 12,
@@ -1320,7 +1360,7 @@
  {
   "obra": "Scott 2025",
   "pagina_declarada": 7,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 6,
   "paginas_no_pdf": 20,
@@ -1340,7 +1380,7 @@
  {
   "obra": "Silva 2024",
   "pagina_declarada": 1,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 0,
   "paginas_no_pdf": 16,
@@ -1354,7 +1394,7 @@
  {
   "obra": "Simões e Leder 2024",
   "pagina_declarada": 2,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 1,
   "paginas_no_pdf": 35,
@@ -1374,7 +1414,7 @@
  {
   "obra": "Souza 2014",
   "pagina_declarada": 160,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 5,
   "paginas_no_pdf": 10,
@@ -1392,7 +1432,7 @@
  {
   "obra": "Thielke 2021",
   "pagina_declarada": 34,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "numero-impresso-na-pagina",
   "indice_no_pdf": 35,
   "paginas_no_pdf": 76,
@@ -1416,7 +1456,7 @@
  {
   "obra": "Torné Açu 2009",
   "pagina_declarada": 1,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "offset-declarado-na-ficha",
   "indice_no_pdf": 0,
   "paginas_no_pdf": 5,
@@ -1436,7 +1476,7 @@
  {
   "obra": "Wood 2021",
   "pagina_declarada": 5,
-  "estado": "PROVADO",
+  "estado": "PAGINA_LOCALIZADA_NUMERO_CONFERIDO",
   "metodo": "pdf-comeca-na-pagina-1",
   "indice_no_pdf": 4,
   "paginas_no_pdf": 13,

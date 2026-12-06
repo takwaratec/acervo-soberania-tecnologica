@@ -1,2 +1,2 @@
-pares obra/página: 76 · provados: 76 · falhas: 0
+pares obra/página: 78 · página localizada e número conferido: 78 · falhas: 0
 escrito /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/soberania-social/PROVA_CITACOES.json

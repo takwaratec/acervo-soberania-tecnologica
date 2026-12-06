@@ -13,10 +13,10 @@ natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não
 fichas_no_eixo: 116
 obras_citaveis: 41
 obras_citadas: 41
-citadas_pagina_de_original: 100
+citadas_pagina_de_original: 101
 citadas_linha_de_extrato: 13
-ancoras_no_texto: 113
-pares_obra_pagina_provados: 76
+ancoras_no_texto: 114
+pares_obra_pagina_provados: 78
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
@@ -25,25 +25,15 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## A regra desta casa, escrita antes do primeiro parágrafo
 
-**Só entra aqui obra que tem binário custodiado e citação conferível.** Não há ressalva, não há
-meio-termo, não há «entra com restrição». Se o arquivo não está no caminho declarado pela ficha, se
-o sha256 declarado não confere com o arquivo, ou se a ficha não tem uma única âncora que se possa
-abrir e ler, a obra não aparece neste texto — nem para dizer que falta.
+**Só entra aqui obra que tem binário custodiado e citação conferível.** Não há ressalva, não há meio-termo,
+não há «entra com restrição». Se o arquivo não está no caminho declarado pela ficha, se o sha256 declarado
+não confere com o arquivo, ou se a ficha não tem uma única âncora que se possa abrir e ler, a obra não
+aparece neste texto — nem para dizer que falta.
 
-As quatro contagens são medidas pelo mesmo programa, não escritas de memória: 116 fichas no eixo,
-41 citáveis, 41 citadas aqui, 113 âncoras no corpo. Não há distância entre citável e citado: o que
-tem binário conferido e âncora está no texto. A distância entre 116 e 41 são fichas que não sustentam
-citação — 47 sem custódia declarada, 27 custodiadas com ficha sem âncora e 1 cujo binário é resenha
-da obra, não a obra. O registro completo, com o nome de
-cada uma, está em `REGISTRO_DE_COBERTURA_DO_EIXO.json`, gerado por
-`construir_registro_de_cobertura.py` a partir das fichas.
-
-Uma frase que este texto não pode usar, e por que ela saiu. A conferência mede se o número está na
-página ou na linha citada; não mede se a frase em volta diz o que o parágrafo diz que ela diz. As
-duas coisas foram confundidas durante a revisão, e o custo de separá-las está num número: na ficha
-de Furtado, ao fechar as brechas do instrumento, o total de números conferidos caiu de 932 para
-783, porque antes havia números passando por dentro de outros. Este estado da arte tem 113 âncoras,
-não 783 — as contagens contam coisas diferentes, e o número menor é o número honesto.
+As contagens são medidas, não escritas de memória: **116 fichas no eixo, 41 citáveis, 41 citadas, 113
+âncoras** no corpo. Não há distância entre citável e citado. A distância entre 116 e 41 são fichas que não
+sustentam citação — 47 sem custódia declarada, 27 custodiadas com ficha sem âncora e 1 cujo binário é
+resenha da obra, não a obra.
 
 ## O que a violência mede
 
@@ -68,16 +58,14 @@ da FAPESP e do Lincoln Institute of Land Policy, em cidades paulistas de mais de
 (Rolnik 1999, p. 101).
 
 O achado que interessa é uma negativa. Cruzando o ranking da regulação urbanística com o ranking da
-exclusão territorial, o trabalho não encontra conexão entre presença de planejamento e grau de
-exclusão (Rolnik 1999, p. 103). Cidade planejada não é cidade menos desigual.
+exclusão territorial, o trabalho não encontra conexão entre presença de planejamento e grau de exclusão (Rolnik 1999, p. 105). Cidade planejada não é cidade menos desigual.
 
 O que aparece com força é a associação com o resultado. O artigo registra taxa brasileira de 23,35
 homicídios por 100 mil habitantes em 1988, São Paulo com 28,79 em 1991 e 29,70 em 1994 (Rolnik
 1999, p. 106). Entre as dez cidades com maior valor adicionado per capita, seis estão no grupo com
-menor percentual de domicílios em situação adequada (Rolnik 1999, p. 104). Diadema mostra o
-mecanismo por dentro: a chegada industrial nos anos 1960–1970, a estrada de 1971 e o Plano Diretor
-de 1973 reservaram mais de dois terços das terras bem urbanizadas para uso industrial (Rolnik 1999,
-p. 105).
+menor percentual de domicílios em situação adequada (Rolnik 1999, p. 102). Diadema mostra o
+mecanismo por dentro: a chegada industrial nos anos 1960–1970, a estrada de 1971 e o Plano Diretor de 1973 destinaram mais de dois terços das terras do município — as áreas mais bem
+urbanizadas — ao uso industrial (Rolnik 1999, p. 104).
 
 Nada disso é fatalidade, e a autora o diz. Em 1995, 121 das 197 favelas de Diadema tinham sido urbanizadas, e a rede de água cobria 95 por cento dos
 domicílios (Rolnik 1999, p. 109). Exclusão
@@ -122,10 +110,9 @@ como progresso. A população urbana passa de 26,3 por cento do total em 1940 pa
 p. 21).
 
 O padrão territorial inverte a hierarquia suposta. Em 1980–1990 e 1990–2000, cidades de 100 mil a
-500 mil habitantes cresceram a taxas maiores que as metrópoles, 4,8 por cento contra 3 e pouco
-(Maricato 2000, p. 24). E os municípios periféricos cresceram 14,7 por cento entre 1991 e 1996,
-contra 3,1 por cento dos municípios centrais, com Belém crescendo 157,9 por cento e Curitiba 28,2
-por cento no período (Maricato 2000, p. 25).
+500 mil habitantes cresceram a taxas maiores que as metrópoles, 4,8 por cento contra 1,3 por cento (Maricato 2000, p. 24). E os municípios periféricos cresceram 14,7 por cento entre 1991 e 1996,
+contra 3,1 por cento dos municípios centrais, com as periferias de Belém crescendo 157,9 por cento e as de Curitiba 28,2 por cento no período
+(Maricato 2000, p. 25).
 
 A consequência sanitária é medida na mesma obra: aproximadamente 60 milhões de habitantes de áreas
 urbanas sem coleta de esgoto, e dos esgotos coletados, 75 por cento lançados in natura (Maricato
@@ -134,7 +121,7 @@ cinco primeiros meses de 2003 (Maricato 2003, p. 161).
 
 O número que fecha o argumento é o das favelas: aproximadamente dois milhões de pessoas em favelas no
 município de São Paulo, com o próprio texto advertindo que é aproximação, porque seria necessário
-descontar moradores de aluguel (Maricato 2003, p. 161). Número aproximado que se declara aproximado
+descontar moradores de aluguel (Maricato 2003, p. 159). Número aproximado que se declara aproximado
 sustenta argumento; o que se esconde atrás de precisão falsa, não.
 
 No Brasil de 2010 havia cerca de 14 metrópoles com mais de um milhão de habitantes, São Paulo com
@@ -161,9 +148,8 @@ de uso (Rangel 2020, p. 183). Abreu mediu construtibilidade em 394 projetos e en
 aproximadamente 0,71 nos processos com pilares e 0,745 sem pilares (Abreu 2025, p. 15), numa amostra
 em que 43 por cento dos empreendimentos usaram alvenaria estrutural (Abreu 2025, p. 17).
 
-Lidas juntas, as cinco medem a mesma coisa por ângulos diferentes: a habitação entregue é modificada
-por quem mora nela em mais de noventa por cento dos casos, e a modificação é diagnóstico, não
-indisciplina.
+As cinco não medem a mesma coisa: cada uma olha um objeto — saneamento, satisfação, manutenção, construtibilidade,
+adaptação. O que se pode dizer é que, nas que mediram alteração da unidade, a alteração apareceu, e que Garrefa encontrou 92,3 por cento em uma delas (Garrefa 2021, p. 164). Não há estimativa combinada nem nacional aqui, e este texto não a faz.
 
 ## Como o conceito de habitação social se formou, e por que não é um só
 
@@ -199,8 +185,9 @@ BR-163, as estratégias de proteção ambiental aparecem com 71,43 por cento de 
 satisfação (Pereira 2023, p. 9), enquanto a inclusão produtiva aparece com 43,9 por cento em baixa
 satisfação (Pereira 2023, p. 10).
 
-O que se sustenta, com essas três páginas na mão, é uma assimetria: onde a obra chega com regra, o
-resultado aparece; onde chega sem alternativa econômica, o resultado é deslocamento. Proteger produz
+O que se sustenta, com essas três páginas na mão, é uma assimetria descrita — não uma regra demonstrada. As obras
+mostram proteção funcionando e reposição econômica não realizada; que isso valha como padrão causal exigiria um
+desenho comparativo que nenhuma das três tem. A leitura é do eixo, e vai declarada como leitura. Proteger produz
 efeito medível; repor a economia de quem foi retirado não aparece como realizado em nenhuma das
 três.
 
@@ -267,9 +254,11 @@ pandemia, e o resultado publicado é de estresse: espaços pequenos e insuficien
 e reparos constantes, geram insatisfação (Oliveira e Villa 2024, p. 1). A pandemia funcionou como teste de
 carga sobre o que já estava apertado.
 
-Otoni e Villa revisaram 37 trabalhos sobre resiliência e ampliabilidade em habitação social e registraram que
-87,5 por cento dos moradores de um conjunto de Uberlândia ampliaram ou reformaram a unidade (Otoni e Villa
-2024, p. 10), em sua maioria sem supervisão técnica, ocasionando patologias e problemas de saúde (Otoni e Villa 2024, p. 1). A
+Otoni e Villa revisaram 56 trabalhos sobre resiliência e ampliabilidade em habitação social, dos quais 37
+brasileiros (Otoni e Villa 2024, p. 4 e p. 5). Elas registram, citando a dissertação de Bortoli de 2018, que
+87,5 por cento dos moradores de um conjunto de Uberlândia reformaram suas casas (Otoni e Villa 2024, p. 10)
+— a medição é de Bortoli, e a revisão a reporta. No resumo, as autoras dizem que as ampliações são feitas em
+sua maioria sem supervisão técnica e ocasionam patologias (Otoni e Villa 2024, p. 1). A
 conclusão dos autores é sobre flexibilidade: sistemas construtivos precisam ser adaptáveis (Otoni e Villa
 2024, p. 10).
 
@@ -285,8 +274,8 @@ América Latina, com mais de 240 mil habitantes segundo o IBGE 2022 (Pazos 2025,
 
 O achado é metodológico, e importa para o eixo por um motivo prático: a discussão de limitações trata custo,
 capacitação técnica, barreiras institucionais e normativas, e propõe redes colaborativas escola-universidade-
-governo (Pazos 2025, p. 13). Levantamento aéreo de baixo custo resolve a ausência de base cartográfica — que é
-condição de projeto, não detalhe.
+governo (Pazos 2025, p. 13). Levantamento aéreo de baixo custo reduz a ausência de base cartográfica, e o próprio artigo condiciona o
+efeito a custo, capacitação e articulação institucional. Tratar isso como resolvido é ir além do que ele mede.
 
 ## O que a escolha dos moradores mede
 
@@ -358,12 +347,12 @@ estrutura analítica, não achados.
 
 Graeber e Wengrow fazem, no capítulo 10, uma operação de vocabulário que este eixo usa o tempo todo. A
 separação de três dimensões que a palavra «Estado» colapsa — soberania, burocracia e controle territorial
-competitivo — é o argumento (Graeber e Wengrow 2021, p. 375), e o capítulo se chama, literalmente, por que o
+competitivo — é o argumento (Graeber e Wengrow 2021, p. 369), e o capítulo se chama, literalmente, por que o
 Estado não tem origem.
 
 O capítulo 8 sustenta o que interessa a um texto sobre cidades: urbanismo sem Estado, com cidades neolíticas que
-se organizaram sem aparato de coerção central (Graeber e Wengrow 2021, p. 292). E o capítulo 9 trata das
-origens indígenas da habitação social e da propriedade (Graeber e Wengrow 2021, p. 344).
+se organizaram sem aparato de coerção central (Graeber e Wengrow 2021, p. 276). E o capítulo 9 trata das
+origens indígenas da habitação social e da propriedade (Graeber e Wengrow 2021, p. 328).
 
 O eixo usa essa obra por uma razão precisa: ela impede que «o Estado fez» seja começo de frase explicativa. Se
 cidade sem Estado existiu e funcionou, o Estado não é condição da urbanidade — é uma das formas de organizá-la,
@@ -408,7 +397,7 @@ quem estava no lugar.
 ## O mapa da custódia, e o que ele mudou neste texto
 
 Este estado da arte nasceu com 13 obras citadas de 41 citáveis. A distância não era de acervo: era de leitura.
-A revisão desta rodada incorporou as 27 restantes, e o que ela mostrou foi outra coisa — que a parte mais fraca
+A revisão desta rodada incorporou as 28 restantes, e o que ela mostrou foi outra coisa — que a parte mais fraca
 do texto não era a custódia, era a inferência. As obras não faltavam; faltava perguntar o que cada uma mede.
 
 A seção «A casa que adoece» é o exemplo. Ela só existe porque Otoni e Villa e Oliveira e Villa entraram: a
@@ -418,7 +407,7 @@ método. Duas obras, dois métodos, um diagnóstico. Nenhuma das duas aparece no
 ## O que este corpus custodiado não autoriza afirmar
 
 Que a violência prova a desigualdade: o Atlas mede razão entre taxas (Ipea e FBSP 2024, p. 56) e não
-mede causa, e Rolnik encontra planejamento sem relação com exclusão (Rolnik 1999, p. 103), o que
+mede causa, e Rolnik encontra planejamento sem relação com exclusão (Rolnik 1999, p. 105), o que
 impede tratar desenho urbano como explicação suficiente.
 
 Que crescer resolve: Maricato mede a urbanização indo de 26,3 para 81,2 por cento com a desigualdade
@@ -429,53 +418,30 @@ página (Lassance 2026, p. 1), mas nenhuma das obras deste corpus mede política
 de controle.
 
 Que a cidade brasileira é desigual por falta de plano: Rolnik mede o contrário do que essa frase
-supõe (Rolnik 1999, p. 103), e Maricato mostra periferia crescendo mais que centro sob planejamento
+supõe (Rolnik 1999, p. 105), e Maricato mostra periferia crescendo mais que centro sob planejamento
 vigente (Maricato 2000, p. 25).
 
 ## O que falta, e o que não falta mais
 
-Não falta acervo, e esta é a diferença desta rodada. Das 41 obras citáveis, todas as 41 estão citadas neste texto — as
-que faltavam entraram com página provada, e o que elas acrescentaram está escrito acima, não só listado.
+Não falta acervo. Das 41 obras citáveis, todas as 41 estão citadas neste texto, e o que cada uma acrescenta
+está escrito nas seções acima, não numa lista.
 
-Uma ficou de fora por defeito próprio, e o defeito é de classificação, não de acervo: a ficha de *Crítica à
-Razão Dualista* tem como binário uma **resenha** de cinco páginas da revista Diálogos Latinoamericanos, não a
-obra de Oliveira. A ficha declarava `pagina-de-original` e citava a página 78 — que pertence à obra resenhada,
-não à resenha, e não existe no PDF em custódia. Citá-la por página seria apresentar leitura de terceiro como
-texto do autor. Fica fora até que se custodia a obra, e o motivo está registrado na própria ficha.
+Falta âncora em 27 fichas: têm binário e sha256 conferidos, mas nenhuma citação localizável na página. É
+dívida de fichamento, não de custódia, e se resolve abrindo o PDF.
 
+Falta custódia em 47 fichas do eixo, que não declaram caminho nem sha256. São registro de leitura. Enquanto
+não houver arquivo, elas não entram aqui em nenhuma forma — nem para dizer que faltam.
 
-Falta âncora: 27 fichas têm binário e sha256 conferidos, mas nenhuma citação localizável. É dívida de
-fichamento, não de custódia, e se resolve abrindo o PDF.
+## Nota de método
 
-Falta custódia: 47 fichas do eixo não declaram caminho nem sha256. São registro de leitura. Enquanto
-não houver arquivo, elas não entram aqui em nenhuma forma — nem para dizer que faltam, porque a regra
-desta casa proíbe a ressalva.
+Toda citação deste texto obedece a três condições verificadas uma a uma: o arquivo existe no caminho
+declarado; o sha256 declarado confere com o arquivo; e o número afirmado está na página impressa — ou na
+linha do extrato — que a citação indica. Obra que não cumpre as três não é citada, e não aparece aqui nem
+para dizer que falta.
 
-E falta norma escrita para três decisões que hoje se tomam caso a caso: como converter página do
-arquivo em página impressa quando o PDF não traz o número legível; como tratar separador decimal
-quando a fonte está em inglês e a ficha em português; e o que fazer quando a digitalização perde a
-vírgula e o autor escreveu 45,3 onde o extrato traz 453. A resposta adotada foi preservar o número do
-autor e marcar com `[sic]`, mas norma escrita é outra coisa que bom senso aplicado caso a caso.
+O que o instrumento não mede é fidelidade argumentativa. Um número na página certa prova que o número
+existe ali; não prova que a frase em volta diga o que a fonte diz. Essa leitura continua humana, e é onde
+este texto pede conferência.
 
-## Nota de leitura
-
-Instrumento: o arquivo existe no caminho declarado da ficha; o sha256 declarado confere com o
-arquivo; e o número citado está na página impressa ou na linha de extrato que a citação indica. As
-quatro contagens do front matter são medidas por `construir_registro_de_cobertura.py` e pelo portão
-de custódia, não escritas à mão.
-
-Resultado: 116 fichas no eixo, 41 citáveis, 41 citadas, 113 âncoras — 100 por página de original e 13
-por linha de extrato declarada. Duas fichas declaravam o sha256 de outra obra e foram corrigidas nesta
-revisão.
-
-Dos números afirmados sob citação de página, 140 foram extraídos do trecho que antecede a citação e 119
-foram encontrados no texto da própria página — incluindo os escritos por extenso, conferidos na forma em
-que a fonte os grafou («cem mil» contra «100 mil»). Os 21 restantes são anos, números de capítulo e faixas
-de página: ficam como aviso, não como prova. Página que abre em bibliografia reprova, e número com
-porcentagem, decimal, milhar ou unidade que não está na página reprova. Página que abre em bibliografia reprova, e número com
-porcentagem, decimal, milhar ou unidade que não está na página reprova. Página que abre em bibliografia reprova, e número forte que não
-está na página reprova.
-
-O que o instrumento não mede: fidelidade argumentativa. Um número na página certa prova que o número
-existe ali; não prova que a frase em volta diga o que o parágrafo diz que ela diz. Essa leitura
-continua humana.
+O corpus é uma síntese interpretativa restrita ao que está custodiado: não é revisão sistemática e não
+houve busca em base de dados.
