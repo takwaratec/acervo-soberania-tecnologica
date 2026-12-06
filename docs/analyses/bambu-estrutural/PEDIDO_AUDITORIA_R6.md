@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Pedido de auditoria externa: artigo didático de bambu estrutural, versão 10"
+titulo: "Pedido de auditoria externa: artigo didático de bambu estrutural, versão 11"
 gaveta: bambu-estrutural
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
@@ -9,13 +9,13 @@ autoridade: "Fabio Takwara, autor deste acervo, que responde por ele."
 publico: "auditor externo sem acesso ao disco do autor"
 ---
 
-# Pedido de auditoria externa — bambu estrutural, versão 10
+# Pedido de auditoria externa — bambu estrutural, versão 11
 
 ## 1. O que você recebe
 
 - **Repositório:** `https://github.com/takwaratec/acervo-soberania-tecnologica`
 - **Branch:** `hermes/bambu-v91-residuos-acv-20261205`
-- **Entrada do pacote:** `docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R6_fcf1d12e.json`, ao lado da resposta de hashes. O manifesto nomeia o commit do conteúdo.
+- **Entrada do pacote:** `docs/analyses/bambu-estrutural/AUDITORIA_SOL_BAMBU-ESTRUTURAL_MANIFEST_R7_<alvo>.json`, ao lado da resposta de hashes. O manifesto nomeia o commit do conteúdo.
 - **Leia o instrumento antes do objeto:** `docs/analyses/bambu-estrutural/INSTRUMENTO_AUDITORIA.md`
 - **Os PDFs:** pasta em leitura, `TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-estrutural-auditoria-sol-20261205/pdf/` — 37 arquivos, todos com `sha256` no manifesto.
 
@@ -27,15 +27,16 @@ Seis blocos, cada um com veredito próprio. Os critérios de aceite estão no in
 
 ## 3. O que mudou nesta versão
 
-Esta rodada audita a **versão 10**. A diferença em relação à anterior não é de conteúdo científico: é de natureza do documento. O texto passou por uma passagem editorial que separou a obra destinada ao leitor dos bastidores de sua produção.
+Esta rodada audita a **versão 11**, que corrige seis pontos científicos apontados na revisão de 2026-12-06 e troca uma negativa por um relato:
 
-Saíram do corpo: histórico de versões, contagens de fichas e de conferências, referências a commits e manifestos, relato de aquisição de documentos, repetição das advertências metodológicas e as construções que falavam sobre o próprio texto.
+1. a faixa de 5 a 220 MPa passa a declarar que junta grandezas diferentes, e qual é qual;
+2. a frase de que a tração sempre cai é substituída pela leitura que a série de Azadeh (2018) sustenta, com 256,3 e 264,4 MPa dentro da dispersão de 14,8 MPa da referência;
+3. os 4 MPa de lignina passam a 3,78 MPa de cisalhamento interlaminar, que é a propriedade ensaiada;
+4. o ensaio de Siqueira (2025) passa a declarar o conjunto de quatro conectores e a carga por conector;
+5. os percentuais de Araujo et al. (2025) ganham denominador explícito;
+6. a incorporação de resíduos em PU vegetal passa de saída a hipótese, com resíduo limpo, tratado e contaminado distintos.
 
-Ficaram: os resultados, as divergências entre pesquisas, as limitações que mudam a interpretação de um número, as hipóteses, as perguntas abertas e a experiência de campo.
-
-A citação passou de chave interna da ficha para autor e ano, apontando para a entrada da bibliografia. Cinco obras citadas no corpo não tinham entrada na lista e entraram; a lista passou de 46 para 50 entradas.
-
-**A pergunta que interessa a esta rodada, e que só você pode responder:** a passagem editorial removeu alguma coisa que o leitor precisava para não ler o número errado? Rigor e clareza podem colidir, e onde colidirem eu quero saber.
+E a negativa de que não havia documento sobre os domos foi substituída pelo relato autoral datado, com o painel de 2018 citado como documento não publicado. **É o ponto que mais precisa de auditoria, e ele é o que só você pode julgar:** o relato autoral está apresentado com o estatuto certo, ou em algum lugar ele afirma como medido o que foi observado?
 
 ## 4. O que o autor já sabe que está fraco
 
@@ -57,7 +58,7 @@ A citação passou de chave interna da ficha para autor e ano, apontando para a 
 - veredito por bloco, com o bloco nomeado;
 - achados numerados, cada um com localização — arquivo e linha, ou citação literal. Achado sem localização não conta;
 - **o que você tentou conferir e não conseguiu**, com o motivo;
-- se a versão 10 ficou mais legível sem perder rigor, ou se perdeu rigor para ficar legível — em uma frase.
+- se a versão 11 ficou mais legível sem perder rigor, ou se perdeu rigor para ficar legível — em uma frase.
 
 `aprovado com ressalva` é resposta aceitável. `parece bom` não é.
 

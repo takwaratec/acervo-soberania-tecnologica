@@ -1,7 +1,7 @@
 ---
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
-titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 10"
+titulo: "Instrumento de auditoria externa: artigo didático de bambu estrutural, versão 11"
 gaveta: bambu-estrutural
 data_redacao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
@@ -9,7 +9,7 @@ autoridade: "Fabio Takwara, autor deste acervo, que responde por ele. Em 2026-12
 publico: "auditor externo sem acesso ao disco do autor"
 ---
 
-# Instrumento de auditoria externa: bambu estrutural, versão 10
+# Instrumento de auditoria externa: bambu estrutural, versão 11
 
 ## 1. O pedido
 
