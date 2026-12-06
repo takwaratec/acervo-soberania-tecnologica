@@ -38,7 +38,7 @@ Peço quatro coisas, e as quatro podem dar negativo:
 | Estado da arte, peça de leitura | `docs/analyses/cupulas-geodesicas/estado-da-arte.html` | derivado do `.md` por script; serve para conferir se o gerador não alterou conteúdo |
 | Gerador da peça | `scripts/gerar_html_estado_da_arte_cupulas.py` | imprime o `sha256` do fonte no rodapé — é assim que se prova que o HTML é derivado e não editado à mão |
 | As 13 fichas | `docs/analyses/cupulas-geodesicas/fichas/` | cada ficha é a ponte entre a fonte e a afirmação |
-| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 104 unidades (97 `PASS`, 1 `REVISAR` — A07-U04), cada uma com a página declarada |
+| Unidades ancoradas | `docs/analyses/cupulas-geodesicas/unidades/` | 104 unidades (97 `PASS`, 7 `REVISAR`), cada uma com a página declarada |
 | Relatório de corpus | `docs/analyses/cupulas-geodesicas/00-relatorio-de-corpus.md` e `09-retrato-do-corpus.md` | como as 13 obras foram selecionadas e o que ficou fora |
 | Manifesto do pacote | `docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_337cd181.json` | hashes e método por fonte |
 | Resposta de hashes | `..._HASHES_RESPONSE_R1_337cd181.json` | o selo do manifesto, relido do disco |
@@ -144,15 +144,23 @@ O parecer do auditor externo reprovou a v7 com 28 furos. Esta versão é a respo
 
 ### Trajetória autoral e o projeto do IFB (2026-12-05)
 
-Entrou uma **décima quarta fonte**: `melo-2019-forno-ecologico-ifb`, com **10 unidades** — 7 `PASS` e
-3 `REVISAR`. O total passa de **84** para **104 unidades**, e as `REVISAR` de 1 para 4.
+Entraram duas fontes: `melo-2019-forno-ecologico-ifb`, com **10 unidades** (7 `PASS`, 3 `REVISAR`), e
+`painel-2018-tecnica-imperveg`, com **10 unidades** (7 `PASS`, 3 `REVISAR`). O total vai de **84** a
+**104 unidades**, e as `REVISAR` de 1 para **7**.
 
-As três novas `REVISAR` não são defeito de leitura. São registros que **proíbem** uso indevido da fonte:
-**MELO-U07** registra que a coleta de resultados dos 80 corpos de prova foi obstruída pela pandemia, de
-modo que o projeto do IFB **não mede durabilidade**; **MELO-U09** registra que a versão inicial do
-relatório concluía que não houve conclusão, e a final substituiu a frase — a divergência entre versões do
-mesmo documento fica declarada; **MELO-U10** registra três grafias divergentes para a espécie, que o texto
-público resolve usando apenas o gênero.
+**As 7 `REVISAR` não são defeito de leitura.** São registros que **proíbem** uso indevido da fonte, e a
+proibição é o conteúdo da unidade, não um aviso de rodapé:
+
+- **A07-U04** (Mncwango & Allopi 2019) — reaberta na auditoria R4 de 2026-12-04; a transcrição não confere
+  com o original e o achado procede. A fonte não sustenta número até a transcrição ser refeita.
+- **MELO-U07** — a coleta dos 80 corpos de prova foi obstruída pela pandemia. O projeto do IFB **não mede
+  durabilidade**, e nenhum texto pode citá-lo como se medisse.
+- **MELO-U09** — a versão inicial do relatório concluía que não houve conclusão, e a versão final substituiu
+  a frase. A divergência entre versões do mesmo documento fica declarada, e a citação deve nomear a versão.
+- **MELO-U10** — três grafias divergentes para a espécie. O texto público usa apenas o gênero.
+- **IMPERVEG-U08, U09, U10** — a peça de 2018 foi confeccionada para o Congresso Mundial de Bambu e **não
+  foi apresentada**; as três unidades vedam citá-la como comunicação em evento, como resultado de ensaio ou
+  como validação externa.
 
 O levantamento completo, com caminho de cada arquivo, está em
 [`TRAJETORIA_AUTORAL_REGISTROS.md`](TRAJETORIA_AUTORAL_REGISTROS.md).

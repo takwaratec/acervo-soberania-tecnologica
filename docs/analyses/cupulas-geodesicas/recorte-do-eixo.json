@@ -410,11 +410,28 @@
    "origem_sha256": null,
    "texto_extraido_sha256": null,
    "origem_heranca": null,
-   "sha256": "c9cea3d1e3b245cf5008a8faed8b5c00a50eea1fc391a92a27ce3b5589b6c4c2",
-   "bytes": 5960,
+   "sha256": "3aebd1b4862059976b01410ce4284e553645986b30ceb3e6bf512efb5666fdd5",
+   "bytes": 5963,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "ficha criada nesta frente em 2026-12-05; sem binario de origem versionado (documento proprio do autor e PDF em custodia local)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/fuller-1969-manual-nave-espacial-terra.md",
+   "ficha_id": "FICHA_FULLER_1969_OPERATING_MANUAL_SPACESHIP_EARTH",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": null,
+   "texto_extraido_sha256": null,
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "e42e4dd3008b8f4f7e562750b1059b243e26ef3874d2f2269a0a8e756bae3a37",
+   "bytes": 12832,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "ficha do manual de Fuller de 1969, processada na gaveta; heranca DOM-HAB-R1 permanece em fundamentos/"
   }
  ],
  "excluidas_do_recorte": [
@@ -566,5 +583,24 @@
    "consequencia_registrada": "O pacote herdado DOM-HAB-R1 permanece INTACTO e marcado superseded. Nenhum arquivo do corpus do acervo e sobrescrito por este ato. Homologar a ficha homologa o INSTRUMENTO de leitura; nao homologa a substituicao da fonte no corpus. A substituicao do corpus, quando e se vier, e ato separado."
   },
   "proximo_passo_autorizado": "escrever o estado da arte da gaveta cupulas-geodesicas a partir das 13 fichas homologadas"
+ },
+ "reconciliacao": {
+  "gerado_em": "2026-12-05",
+  "registros": 24,
+  "obras_distintas": 16,
+  "obras_em_dois_caminhos": [
+   "faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+   "fema-2021-safe-rooms-tornadoes-hurricanes.md",
+   "fuller-1954-building-construction.md",
+   "fuller-1969-manual-nave-espacial-terra.md",
+   "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+   "mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+   "park-et-al-2022-wind-pressure-spherical-domes.md",
+   "south-1979-building-structure-method.md"
+  ],
+  "leitura": "cada obra aparece no maximo duas vezes: uma no caminho de heranca (docs/analyses/fundamentos/, pacote DOM-HAB-R1) e uma como ficha processada na gaveta (docs/analyses/cupulas-geodesicas/fichas/). Os pares foram medidos e NAO sao byte-identicos: a heranca e preservada no lugar, a ficha processada e o registro canonico. Nenhum binario foi copiado.",
+  "fonte_nao_adquirida": [
+   "docs/analyses/fundamentos/santos-2021-cupula-geodesica-analise-numerica.md"
+  ]
  }
 }
