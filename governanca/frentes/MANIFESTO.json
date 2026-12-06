@@ -73,8 +73,13 @@
   "TESTE-GAVETA-BOA.json": {
    "sha256": "d25221005afb5aebaaf8b8611f450b3629fff4f2e5f6306ec32c99aad5a102c9",
    "bytes": 764
+  },
+  "MTCC-MEMORIA-AUTORAL.json": {
+   "sha256": "d991e1fb471d40b2658f354aff20836f3b8ea1a3b28b4c2bfdf518905694d235",
+   "bytes": 3061
   }
  },
  "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03)",
- "nota_emenda_local": "2026-12-04: REGENCIA.json emendado neste repositorio em dois pontos — scripts/pacote_auditoria (ferramenta de selagem) e configs (configuracao de pacote). Esta copia derivada avanca antes do r4-claims; replicar la na proxima sincronizacao."
+ "nota_emenda_local": "2026-12-04: REGENCIA.json emendado neste repositorio em dois pontos — scripts/pacote_auditoria (ferramenta de selagem) e configs (configuracao de pacote). Esta copia derivada avanca antes do r4-claims; replicar la na proxima sincronizacao.",
+ "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — o arquivo existia no diretorio e faltava no manifesto desde 05/12, o que reprovava tests/test_espelho_frentes.py e mantinha a main com Governance Check vermelho em toda PR. Medido: 18 arquivos no diretorio, 17 no manifesto. So a cobertura foi corrigida; a autorreferencia do registro da frente nao foi tocada."
 }
