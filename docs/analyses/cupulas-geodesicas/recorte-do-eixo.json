@@ -2,11 +2,11 @@
  "schema": "ACERVO_RECORTE_EIXO/8",
  "gaveta": "cupulas-geodesicas",
  "frente": "CUPULAS-GEODESICAS",
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-05",
  "ref_de_medicao": {
   "repo": "takwaratec/acervo-soberania-tecnologica",
   "branch_corpus": "hermes/cupulas-geodesicas-corpus-20261128-r1",
-  "nota": "PROPRIA: sha256 do arquivo na branch + texto_extraido_sha256 da extracao propria do PDF. STUB: sha256 do blob em origin/main"
+  "nota": "PROPRIA: sha256 do arquivo na branch + texto_extraido_sha256 da extracao propria do PDF. STUB: sha256 do blob em origin/main | 2 fichas criadas em 2026-12-05 (MELO, IMPERVEG) nao tem origem_sha256: fonte e custodia local, nao binario versionado"
  },
  "recorte": {
   "total_de_registros": 21,
@@ -72,8 +72,8 @@
    "origem_sha256": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
    "texto_extraido_sha256": "7b9940221588088360add49a6f7c5733e7339355d0a8558a06352606e42ab123",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "374f638c39b71d484da00935a1b45cdb0a4f8db5dedcf348d7e7ff1f733a1815",
-   "bytes": 4870,
+   "sha256": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
+   "bytes": 22007,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -89,8 +89,8 @@
    "origem_sha256": "4768892c9329b0fe6800e5520ce2b06ed310bb9ad19174883b4777a06235886f",
    "texto_extraido_sha256": "64b4e2ccc4218cc6fefd921fcfd528b1cff970d315a89147374a916dbd50958c",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "4d34945fa3e0401399522a635fe9cc4a22c8b4fcedda1d7904650c49e2e5e86a",
-   "bytes": 3021,
+   "sha256": "3f8ca95043b9385cf18966167475a36be438acfa428a99c3d075b6b71dac3c54",
+   "bytes": 21729,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -106,8 +106,8 @@
    "origem_sha256": "0cb85755d8761add06d661ac21e2f7a6a67d1a4bfcb3b9abd6a5bb0bd73e62db",
    "texto_extraido_sha256": "844031d70ea392ede2fec90e0922f798937352c8d38a5e16a03191fc38818d09",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "f7e544ef14e6915e86e1f2a4a7611aa160c32a142fadc4c23a8511e983f92c83",
-   "bytes": 2879,
+   "sha256": "f83d6454af64785b6e181097d9b93b796ef27cf8a1642dd7d87ecac9fd4a7059",
+   "bytes": 24269,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -123,8 +123,8 @@
    "origem_sha256": "00b2a2b2cf65de43d29ead3b0ecc302c9fdfbd27b281df8b28e9178ea6ac1163",
    "texto_extraido_sha256": "79cba51884416e24510db85b0aa0fc6973b22323a46a115415cdb6ace6adbb73",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "40349ece3aefe536b3262b33c9b916b0de359be94180ebd51f62ab2c88e881b0",
-   "bytes": 3227,
+   "sha256": "29953a6d997a041f73dd9c94ecb19d08fddd8775737e055fccd125032432448b",
+   "bytes": 28577,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -140,8 +140,8 @@
    "origem_sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
    "texto_extraido_sha256": "0b61b229c38e92627a01b18920d53000713fcc1d2485257ff61308357c9a9ae7",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "435c99ca99da4e62d5cf7d8bc494d7a3253b198e2bd95319c3db78db9e7b86ab",
-   "bytes": 6306,
+   "sha256": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
+   "bytes": 20611,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -157,8 +157,8 @@
    "origem_sha256": "6a37b058c2832b3defc92e55c6bc5493ffdaded4448417f7e4389c7e3a218c1f",
    "texto_extraido_sha256": "da2b55f9d53610e25a55e4fa7a41ad22adb216e46aaffe5d6ea13c51396e2b74",
    "origem_heranca": "AQUISICAO_20261130",
-   "sha256": "b09a009c6dc6879f0cef382f74f877187e13cde4fc479cf260e4f9f5eb49c1aa",
-   "bytes": 7592,
+   "sha256": "002492825e03028da11f12e8bc40bf0be649cbc93410368737109416548aa3c5",
+   "bytes": 17309,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -174,8 +174,8 @@
    "origem_sha256": "727e419381c965d0c48fb767b9915142f7491f6ca0189d05ede4f8f208b26ca1",
    "texto_extraido_sha256": "8fc38b53eac89f0b3bf2f5ed7e0578e7dca0568176ccc751dde5d1d4993f8bc5",
    "origem_heranca": "AQUISICAO_20261130",
-   "sha256": "16a32f8b5579978076cca5f1d543b13925cc0563d0af3b45d73fcf1d1782bca0",
-   "bytes": 6060,
+   "sha256": "36cdc62807b4fb92160dde8438e343e6d49b483d80dead5e6bfb32d7edf7f71d",
+   "bytes": 24212,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -191,8 +191,8 @@
    "origem_sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
    "texto_extraido_sha256": "fe3e6d28bb3d2e17d239a3ad8f1dfb6a117aadf4f365d39abae1d921ae1e8bbf",
    "origem_heranca": "AQUISICAO_20261130",
-   "sha256": "bcc0beee5693c4302131cfc1db579498cb2736b67dd40914dfd858dea0a38655",
-   "bytes": 9193,
+   "sha256": "9a51ac4f238a0067c41f96ccf953372b6d51b9a6d7d5ad69480ef3ec0eeadd34",
+   "bytes": 15310,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -208,8 +208,8 @@
    "origem_sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
    "texto_extraido_sha256": "3419b453a9eb462e1ba5eedd9858b39f8daed01792d6d0af3cf8666a328c6c87",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "843662d999b7272e623ee6e100dd685f717f2f4d6065c121eff1306937707d8b",
-   "bytes": 3126,
+   "sha256": "406da8f1795b69f893be22f90f554459b9603eb4c4dabe68c5afa1a7a87cf224",
+   "bytes": 23810,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -225,8 +225,8 @@
    "origem_sha256": "cb8fcd20809d9ac75ab9d4cc8226b8575e103505b049a608b5a0d5aa145fbd5b",
    "texto_extraido_sha256": "fe2920c02f3e103f37f92469bdcb28ecdaff99be7de4792c61c40766a3f6d93d",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "ff49162335802ebd14b2c6c4f9cfb3dbf7bb684d9bb974a9eebbc0aa056b0493",
-   "bytes": 4084,
+   "sha256": "c9d9873d7c72e43a3dc34dea26b0d19018c4fb0361fd0e012258b8f89004f0eb",
+   "bytes": 26886,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -242,8 +242,8 @@
    "origem_sha256": "b6f16507fb9508d5e6a0f4eecd45411ec818204aa3624ceae5f3f9971e79da8a",
    "texto_extraido_sha256": "a31127b3142a060bcc4d0f31c3208298c7d00fb54c40d7497d45964079bf29bf",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "3b1fc0fca1e4c83d0b33099eea26926776163300753472d3eaa9865552c042b8",
-   "bytes": 2857,
+   "sha256": "c22286fce46a342f8232db0bddb00d24a56c5fc9db28bd19d93ad3ca5f1fe978",
+   "bytes": 15956,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -259,8 +259,8 @@
    "origem_sha256": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
    "texto_extraido_sha256": "a9e2bcfb3a190d61a2326a89538b0acdcb06dd01659ab6f0d0f21fb6f115d489",
    "origem_heranca": "DOM-HAB-R1",
-   "sha256": "edf5e3797d6c76a5c64f378ccf1c1f8037ecd92e38b2d79f46279d6787399d63",
-   "bytes": 2934,
+   "sha256": "30c396d359846df221ee5f64cf01d39a556bbb65dfa3ecab740aecda4ca6cffc",
+   "bytes": 20602,
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
@@ -381,6 +381,57 @@
    "natureza_real": "FICHA_PROCESSADA",
    "processada_pela_r4": true,
    "motivo": "o arquivo existe na gaveta e foi reescrito no molde completo pela R4 (2026-11-30)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/melo-2019-forno-ecologico-ifb.md",
+   "ficha_id": "FICHA_MELO_2019_Forno_Ecologico_IFB",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "sem-doi-registrado",
+   "origem_sha256": null,
+   "texto_extraido_sha256": null,
+   "origem_heranca": null,
+   "sha256": "b98bf6fa266d2b038ff6a8abdfad562ed8364b9e00907865daf0f842020b7659",
+   "bytes": 6348,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "ficha criada nesta frente em 2026-12-05; sem binario de origem versionado (documento proprio do autor e PDF em custodia local)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/painel-2018-tecnica-imperveg.md",
+   "ficha_id": "FICHA_PAINEL_2018_Tecnica_Imperveg",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "sem-doi-registrado",
+   "origem_sha256": null,
+   "texto_extraido_sha256": null,
+   "origem_heranca": null,
+   "sha256": "3aebd1b4862059976b01410ce4284e553645986b30ceb3e6bf512efb5666fdd5",
+   "bytes": 5963,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "ficha criada nesta frente em 2026-12-05; sem binario de origem versionado (documento proprio do autor e PDF em custodia local)"
+  },
+  {
+   "gaveta": "cupulas-geodesicas",
+   "modo": "PROPRIA",
+   "arquivo": "docs/analyses/cupulas-geodesicas/fichas/fuller-1969-manual-nave-espacial-terra.md",
+   "ficha_id": "FICHA_FULLER_1969_OPERATING_MANUAL_SPACESHIP_EARTH",
+   "tipo_documental": "ficha-cientifica",
+   "estado_documental": "em-revisao-documental",
+   "doi": "NOT_VERIFIED",
+   "origem_sha256": null,
+   "texto_extraido_sha256": null,
+   "origem_heranca": "DOM-HAB-R1",
+   "sha256": "e42e4dd3008b8f4f7e562750b1059b243e26ef3874d2f2269a0a8e756bae3a37",
+   "bytes": 12832,
+   "natureza_real": "FICHA_PROCESSADA",
+   "processada_pela_r4": true,
+   "motivo": "ficha do manual de Fuller de 1969, processada na gaveta; heranca DOM-HAB-R1 permanece em fundamentos/"
   }
  ],
  "excluidas_do_recorte": [
@@ -397,9 +448,9 @@
  ],
  "camadas_pendentes": [
   "homologacao ficha a ficha - ato do soberano",
-  "Minke: aguardando a frente bambu-estrutural (obra em fase curatorial, sem caminho informado)",
   "Ripper/LILD (4 lacunas P0) e normas brasileiras - aquisicao de fonte inexistente na base",
-  "versao de periodico de Faghih (acesso fechado)"
+  "versao de periodico de Faghih (acesso fechado)",
+  "Minke: ficha do eixo, em-revisao-documental, documentacao fechada em 2026-12-04 (reextracao corrigida, 8 unidades); aguarda ato de homologacao do soberano"
  ],
  "unidades_semanticas": {
   "fontes_com_unidades": 11,
@@ -459,15 +510,22 @@
  "retificacao_20261130": {
   "stamm_velez": "conexoes NAO pertencem a gaveta de cupulas - eixo de conexoes/sistemas estruturais em bambu (frente bambu-estrutural)",
   "minke_divergencia": {
-   "estado": "NAO SEI",
-   "medido": {
+   "estado": "RESOLVIDO_POR_DETERMINACAO_DO_SOBERANO",
+   "data_da_determinacao": "2026-12-04",
+   "determinacao": "a frente e CUPULAS-GEODESICAS; a bambu-estrutural cita a ficha Minke como par",
+   "medido_em_20261130": {
     "git_grep_origin_main": "0 hits",
     "bambu_estrutural_82_arquivos": "nenhum Minke, nenhum cita",
     "_privado_981_pdfs": "0 por nome",
     "rclone_gdrive_custodia_e_pessoal_ro": "0"
    },
-   "acao": "ficha mantida com divergencia declarada no topo; nao se apaga por divergencia",
-   "pendente": "caminho da ficha da frente bambu"
+   "medido_em_20261204": {
+    "git_grep_todas_branches_remotas": "0 hits em bambu-estrutural/",
+    "bambu_estrutural_main": "192 arquivos, nenhum Minke",
+    "disco_local": "so a ficha desta gaveta e o PDF custodiado"
+   },
+   "acao": "ficha assumida como registro canonico desta frente; nada apagado",
+   "nota": "a busca negativa era correta com a evidencia disponivel. Nao havia ficha de Minke na bambu-estrutural porque a ficha e desta frente. Se aquela frente produzir nota ou emenda sobre Minke, entra como adendo que aponta para ca, nunca como ficha concorrente."
   }
  },
  "lacunas_estruturais_identificadas_teco_r1": {
@@ -525,5 +583,24 @@
    "consequencia_registrada": "O pacote herdado DOM-HAB-R1 permanece INTACTO e marcado superseded. Nenhum arquivo do corpus do acervo e sobrescrito por este ato. Homologar a ficha homologa o INSTRUMENTO de leitura; nao homologa a substituicao da fonte no corpus. A substituicao do corpus, quando e se vier, e ato separado."
   },
   "proximo_passo_autorizado": "escrever o estado da arte da gaveta cupulas-geodesicas a partir das 13 fichas homologadas"
+ },
+ "reconciliacao": {
+  "gerado_em": "2026-12-05",
+  "registros": 24,
+  "obras_distintas": 16,
+  "obras_em_dois_caminhos": [
+   "faghih-bahadori-2011-thermal-performance-domed-roofs.md",
+   "fema-2021-safe-rooms-tornadoes-hurricanes.md",
+   "fuller-1954-building-construction.md",
+   "fuller-1969-manual-nave-espacial-terra.md",
+   "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes.md",
+   "mncwango-allopi-2019-expanded-polystyrene-dwellings.md",
+   "park-et-al-2022-wind-pressure-spherical-domes.md",
+   "south-1979-building-structure-method.md"
+  ],
+  "leitura": "cada obra aparece no maximo duas vezes: uma no caminho de heranca (docs/analyses/fundamentos/, pacote DOM-HAB-R1) e uma como ficha processada na gaveta (docs/analyses/cupulas-geodesicas/fichas/). Os pares foram medidos e NAO sao byte-identicos: a heranca e preservada no lugar, a ficha processada e o registro canonico. Nenhum binario foi copiado.",
+  "fonte_nao_adquirida": [
+   "docs/analyses/fundamentos/santos-2021-cupula-geodesica-analise-numerica.md"
+  ]
  }
 }

@@ -1,0 +1,216 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_MINKE_BUILDING_WITH_BAMBOO",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
+  "texto_extraido_sha256": "e15df50c63c3d617237b84c66aae3203605ad9096fc4799cec370d3f50ca4030",
+  "extracao": "PyMuPDF 1.24.14 (MuPDF 1.24.11), pagina a pagina, reextracao de 2026-12-04",
+  "paginas": 160
+ },
+ "unidades": [
+  {
+   "id": "MINKE-U01",
+   "pagina": 62,
+   "regiao": "Domes",
+   "texto_fonte": "A geodesic dome that covers 20 m2 and weighs 200 kg was constructed at the Building Research Laboratory (FEB). ",
+   "papel_semantico": "CASO_CONSTRUIDO_COM_MEDIDA",
+   "sujeito": "domo geodesico de bambu do FEB",
+   "verbo": "cobria/ pesava",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_BASE_DE_OBRA_CONSTRUIDA",
+   "valor_tipado": {
+    "variavel": "area coberta e massa propria",
+    "valores": [
+     20,
+     200
+    ],
+    "unidade": "m2 e kg",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Area e massa sao do mesmo objeto (o domo do FEB). A ficha nao deve separa-las de outra obra."
+  },
+  {
+   "id": "MINKE-U02",
+   "pagina": 62,
+   "regiao": "Domes",
+   "texto_fonte": "It supports a green roof with a thick layer of earth weighing a total of 12 tonnes, i.e. 60 times more than its own weight ",
+   "papel_semantico": "CASO_CONSTRUIDO_COM_MEDIDA",
+   "sujeito": "o mesmo domo do FEB",
+   "verbo": "suportava",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_BASE_DE_OBRA_CONSTRUIDA",
+   "valor_tipado": {
+    "variavel": "carga da cobertura verde e razao carga/peso proprio",
+    "valores": [
+     12,
+     60
+    ],
+    "unidade": "t e adimensional",
+    "denominador": "peso proprio (200 kg)",
+    "periodo": null,
+    "rotulo_estatistico": "razao 60x"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "12 t / 200 kg = 60. A aritmetica fecha. E carga de cobertura verde construida, NAO ensaio destrutivo."
+  },
+  {
+   "id": "MINKE-U03",
+   "pagina": 62,
+   "regiao": "Domes",
+   "texto_fonte": "The foundation shows an extremely simple solution: the ends of the canes rest in a recycled bucket filled with sand, guaranteeing that if one cane carries more force than another, it will penetrate further into the sand until all canes carry the same force ",
+   "papel_semantico": "DETALHE_CONSTRUTIVO",
+   "sujeito": "a fundacao do domo do FEB",
+   "verbo": "funcionava por penetracao na areia",
+   "modalidade": "ASSERTIVO_DO_AUTOR",
+   "valor_tipado": {
+    "variavel": null,
+    "valores": [],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Balde reciclado com areia: equalizador de forca autoajustavel. Sem numero."
+  },
+  {
+   "id": "MINKE-U04",
+   "pagina": 44,
+   "regiao": "Joints",
+   "texto_fonte": "A simpler solution to distribute the pressure to the cane is seen in ",
+   "papel_semantico": "DETALHE_CONSTRUTIVO",
+   "sujeito": "Hamura Shoei Yoh",
+   "verbo": "desenvolveu em 1989",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_DATA",
+   "valor_tipado": {
+    "variavel": "ano e solucao construtiva",
+    "valores": [
+     1989
+    ],
+    "unidade": "ano",
+    "denominador": null,
+    "periodo": "1989",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Tubo metalico DENTRO da cana. E a ligacao que faz a cupula de bambu possivel, e a ficha de cupulas precisa dela."
+  },
+  {
+   "id": "MINKE-U05",
+   "pagina": 44,
+   "regiao": "Joints",
+   "texto_fonte": "Jörg Stamm used the MERO node for three-dimensional structures, with conical endings in the canes (",
+   "papel_semantico": "DETALHE_CONSTRUTIVO",
+   "sujeito": "Jorg Stamm",
+   "verbo": "usou o no MERO",
+   "modalidade": "ASSERTIVO_DO_AUTOR",
+   "valor_tipado": {
+    "variavel": null,
+    "valores": [],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "No tridimensional com pontas conicas. Reconcilia com Lao 2021 e com a RWTH (copo de aco)."
+  },
+  {
+   "id": "MINKE-U06",
+   "pagina": 64,
+   "regiao": "Domes",
+   "texto_fonte": "Grid domes constructed from a network of bamboo strips and covered with chickenwire mesh, which functions as formwork for a dome of stabilised clay mortar or concrete, were used in several built ex- amples: a house in Cochahaira Village, Boyacá, Colombia, see p. 88f.; a Kindergarten and Community Centre in Naiju, Japan, see p. 101f.; and a jewelry factory building in Indonesia, see p. 124f. The tw",
+   "papel_semantico": "TIPOLOGIA",
+   "sujeito": "domos de grade em bambu",
+   "verbo": "eram usados em exemplos construidos",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_EXEMPLOS",
+   "valor_tipado": {
+    "variavel": "numero de rotas construtivas de domo",
+    "valores": [
+     3
+    ],
+    "unidade": "tipologia",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Tres rotas, nao uma: grade com argamassa, tiras com membrana, e estabilizacao por peso e atrito."
+  },
+  {
+   "id": "MINKE-U07",
+   "pagina": 62,
+   "regiao": "Domes",
+   "texto_fonte": "In Japan, architect Hamura Shoei Yoh designed two geodesic bamboo domes for the mail office of the Asian Pacific ",
+   "papel_semantico": "CASO_CONSTRUIDO",
+   "sujeito": "Hamura Shoei Yoh",
+   "verbo": "projetou dois domos geodesicos de bambu",
+   "modalidade": "ASSERTIVO_DO_AUTOR",
+   "valor_tipado": {
+    "variavel": "numero de domos",
+    "valores": [
+     2
+    ],
+    "unidade": "unidades",
+    "denominador": null,
+    "periodo": "Exposicao Asia-Pacifico, Fukuoka",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Dois domos, correios da exposicao. Sem dimensao declarada."
+  },
+  {
+   "id": "MINKE-U08",
+   "pagina": 138,
+   "regiao": "Built Examples",
+   "texto_fonte": "The pavilion has a domed form, 35 m in diameter and 17 m high. The structure consists of 36 arches, each one formed with a triangular section of six bamboo ",
+   "papel_semantico": "CASO_CONSTRUIDO_COM_MEDIDA",
+   "sujeito": "pavilhao de Pradeep Sachdeva com Simon Velez",
+   "verbo": "tinha forma de domo",
+   "modalidade": "ASSERTIVO_DO_AUTOR_COM_BASE_DE_OBRA_CONSTRUIDA",
+   "valor_tipado": {
+    "variavel": "diametro, altura, area, arcos, conclusao",
+    "valores": [
+     35,
+     17,
+     980,
+     36,
+     2010
+    ],
+    "unidade": "m, m, m2, unidades, ano",
+    "denominador": null,
+    "periodo": "2010",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "36 arcos de seis canas em secao triangular. O maior domo de bambu do livro."
+  }
+ ],
+ "resumo": {
+  "total": 8,
+  "por_decisao": {
+   "PASS": 8,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
+  }
+ }
+}

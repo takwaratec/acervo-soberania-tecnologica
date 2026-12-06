@@ -1,0 +1,276 @@
+{
+ "fonte": "atos desta frente, para consolidacao em governanca/ELIMINACOES.json pela regencia",
+ "regra": "delecao so passa com ato registrado, com sha256 do conteudo eliminado e autorizacao. Sem ato, FAIL.",
+ "frente": "CUPULAS-GEODESICAS",
+ "nota": "Pares de selo que se sucederam nesta frente: e1c6f01e (v7), 33cfd717, efdd6f98 (v9 redacao), 5dc95bbc (v9 metadados) e o par final regerado com a chave metodo:path da #201. Cada par substitui o anterior; nenhum objeto se perdeu — todos recuperaveis no historico do git por `git show <commit>:<caminho>`. A copia da configuracao na gaveta NAO foi eliminada: a delecao exige ato em governanca/ELIMINACOES.json, que e da regencia, e o gate recusou por isso. Ela fica como espelho byte-identico de configs/pacote_cupulas.json, e a via canonica e configs/ (#202).",
+ "eliminacoes": [
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_33cfd717",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_33cfd717.json",
+   "sha256": "435463a6a80f25ad3dbc91755006a9cca99a8320952e966c406e4ab6cef95331",
+   "data": "2026-12-04",
+   "motivo": "selo do commit de conteudo 33cfd717, substituido ao ser regerado em 5dc95bbc",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_33cfd717",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_33cfd717.json",
+   "sha256": "becd55372e0d25912bf0d2b734d6a465622e7e7f15d544abbc850449234cad2d",
+   "data": "2026-12-04",
+   "motivo": "resposta do par 33cfd717; junto com o manifesto, forma o par substituido",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_efdd6f98",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_efdd6f98.json",
+   "sha256": "57ff1aee8fa53154c804e5ce445c3170f58aa603fda3d39245144918f8a0bc67",
+   "data": "2026-12-04",
+   "motivo": "selo do commit efdd6f98 (v9, furos de redacao); o alvo correto passou a ser 5dc95bbc, que mudou a prosa depois",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_efdd6f98",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_efdd6f98.json",
+   "sha256": "d0e47323e1e3a7231f68a2994779161eb1ac60529242db05e25d17e1b862e243",
+   "data": "2026-12-04",
+   "motivo": "resposta do par efdd6f98; trazia 13 chaves para 26 fontes, defeito corrigido pela #201",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor das cupulas (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5dc95bbc",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5dc95bbc.json",
+   "sha256": "c1cfb5916f1198eb1f46ee829559982161e27a9f4227d517d57c013ca935408d",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5dc95bbc, substituido pelo par regerado no alvo b15760d0 (v10, correcoes do R3)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5dc95bbc",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5dc95bbc.json",
+   "sha256": "d0e98df8e4517062e1217be9b16f1703e4de9091e966c6003d535a604c244bd9",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5dc95bbc, substituido pelo par regerado no alvo b15760d0 (v10, correcoes do R3)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 do bloco ao executor (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_3344cbdb",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_3344cbdb.json",
+   "sha256": "72591156b98dd3f0612e458b1c90c2aed9f93547be723ae0b6b27f2d05fd6ba3",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 3344cbdb, substituido pelo par regerado no alvo 5563b776 (fontes recuperadas)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_3344cbdb",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_3344cbdb.json",
+   "sha256": "9f34c15dfb6430758661705dfabe1df3dfcc1bfb89445b4f131a47404dce0c40",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 3344cbdb, substituido pelo par regerado no alvo 5563b776 (fontes recuperadas)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5 (substituicao de par de selo superado)",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5563b776",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_5563b776.json",
+   "sha256": "9cf36ed6a14a10b44870a76aa018b14152eab73961b9f3725f3176c0b4fac203",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5563b776, substituido pelo par regerado no alvo 1ef83bd8 (Torres ancorado na tese)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5563b776",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_5563b776.json",
+   "sha256": "d13814a6ce863f87cd12f89addb62cef6817e23b0ba4abdf221c4bb1ff7f5b34",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 5563b776, substituido pelo par regerado no alvo 1ef83bd8 (Torres ancorado na tese)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_1ef83bd8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_1ef83bd8.json",
+   "sha256": "8e44f1ae583d84111e065310bc720a175e4292c25b10a493e03d991bd44fa828",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 1ef83bd8, substituido pelo par regerado no alvo 7115c1f8",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_1ef83bd8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_1ef83bd8.json",
+   "sha256": "192e6d4910ae25f1eeb68c9e61fe4a0eaadee9dd0bb91906e89401e89a0985e3",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 1ef83bd8, substituido pelo par regerado no alvo 7115c1f8",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7115c1f8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7115c1f8.json",
+   "sha256": "bf4266176293f9657ad8d783159c48c589fb08150fe23e935e5ab9e9ea760355",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7115c1f8, substituido pelo par regerado no alvo d1d49715 (seis achados do Teco)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7115c1f8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7115c1f8.json",
+   "sha256": "7b1d873f675813d61e6fb6d5361b9c7512eb7bd65aea25f91df3490d963ee8bf",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7115c1f8, substituido pelo par regerado no alvo d1d49715 (seis achados do Teco)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_d1d49715",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_d1d49715.json",
+   "sha256": "832e3100adfba23c1ec29589efcdec8802bfb810d42de42005a6664562b18bb9",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo d1d49715, substituido pelo par regerado no alvo 7a377691 (Sasahara com autoria)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_d1d49715",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_d1d49715.json",
+   "sha256": "aebe91c3d74d57e0da7a1951b78c604fadc7abe5147691a60c45b01e8b7e924a",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo d1d49715, substituido pelo par regerado no alvo 7a377691 (Sasahara com autoria)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7a377691",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_7a377691.json",
+   "sha256": "fada28c0666ee20e3868a1d93c56ae6a5afe30ac845f0483c88fb33f37c855b7",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7a377691, substituido pelo par regerado no alvo 36b97da7 (ficha Minke fechada)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7a377691",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_7a377691.json",
+   "sha256": "99e0bec00f60be17aee872cbf7a4f89e2d10153c784cce7eb7363c217f9f5e55",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 7a377691, substituido pelo par regerado no alvo 36b97da7 (ficha Minke fechada)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_36b97da7",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_36b97da7.json",
+   "sha256": "2be92e9150d1049258b34b51d5fd6f6010d2c0dcffbf5655756952684c5498ae",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 36b97da7, substituido pelo par regerado no alvo 88933032 (correcao A07-U04 do R4)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_36b97da7",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_36b97da7.json",
+   "sha256": "a6df1d0c701e6099511f3d85bfe3a0bf955e94a0c1fe5540c40cb0c901b3b3f6",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 36b97da7, substituido pelo par regerado no alvo 88933032 (correcao A07-U04 do R4)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_88933032",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_88933032.json",
+   "sha256": "c8d68cbd13fb5cf80df890b45c399a4a1dd4dd49e541cd079a3d1d87bf40e467",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 88933032, substituido pelo par regerado no alvo 9b0b7e0b (retirada dos artificios retoricos)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_88933032",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_88933032.json",
+   "sha256": "586d8a7843f1d65d5c738ce4f0b4b4559ebcd72b9e631ebc27b5b58d897146df",
+   "data": "2026-12-04",
+   "motivo": "par de selo do alvo 88933032, substituido pelo par regerado no alvo 9b0b7e0b (retirada dos artificios retoricos)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_9b0b7e0b",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_9b0b7e0b.json",
+   "sha256": "d050ae32de9995a13cd753aa21667256df599cb871c2c502820b550b81a43fd5",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 9b0b7e0b, substituido pelo par regerado no alvo 4e3117ec (trajetoria autoral)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_9b0b7e0b",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_9b0b7e0b.json",
+   "sha256": "c60f81bc15d6431ee76264809a0636a10d9a130d5076f6420a796129f907e438",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 9b0b7e0b, substituido pelo par regerado no alvo 4e3117ec (trajetoria autoral)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4e3117ec",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4e3117ec.json",
+   "sha256": "ac0786f30b1d24981f3216174ae875474bff781f3c9c6253c502464246b4d3ef",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 4e3117ec, substituido pelo par regerado no alvo 79270cd8 (projeto IFB / fonte MELO)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4e3117ec",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4e3117ec.json",
+   "sha256": "c5ea6117a0db4bdde971c38084b259d89d5adfa648b477b838f0bca9b8242390",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 4e3117ec, substituido pelo par regerado no alvo 79270cd8 (projeto IFB / fonte MELO)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_79270cd8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_79270cd8.json",
+   "sha256": "3846fde6f8b896623e82193722e48d2cfbee1cf258d107562ae2292d0cebabb8",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 79270cd8, substituido pelo par regerado no alvo 2b53814f (painel nao apresentado; fonte IMPERVEG)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_79270cd8",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_79270cd8.json",
+   "sha256": "13549593a6272194c163d5b3b682ff9cc3fa691595c8e419f589b3d8b4ec894b",
+   "data": "2026-12-05",
+   "motivo": "par de selo do alvo 79270cd8, substituido pelo par regerado no alvo 2b53814f (painel nao apresentado; fonte IMPERVEG)",
+   "autorizacao": "instrucao de coordenacao de 04/12/2026, item 5",
+   "por": "COORDENACAO"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2b53814f.json",
+   "sha256": "601c46be89867d93fec43646081feb7eaf8a535b12591a402619d89128b53a7e",
+   "data": "2026-12-06",
+   "motivo": "par manifesto da rodada R1 sobre 2b53814f, substituido pelo par f8e6295d (rodada R2, objeto = edicao de leitura). O objeto antigo estava ancorado em 16-estado-da-arte-em-prosa.md; o objeto novo e 17-cupulas-geodesicas-edicao-de-leitura.md. Dois selos vivos apontando objetos diferentes fariam o auditor abrir a rodada errada. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de 2026-12-06: fazer o merge e o pacote para auditoria externa"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2b53814f",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2b53814f.json",
+   "sha256": "fb7640a576bae6406da15e688fda85060cca764e8cae83f14a7b454e5808f738",
+   "data": "2026-12-06",
+   "motivo": "par resposta da rodada R1 sobre 2b53814f, substituido pelo par f8e6295d (rodada R2, objeto = edicao de leitura). O objeto antigo estava ancorado em 16-estado-da-arte-em-prosa.md; o objeto novo e 17-cupulas-geodesicas-edicao-de-leitura.md. Dois selos vivos apontando objetos diferentes fariam o auditor abrir a rodada errada. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de 2026-12-06: fazer o merge e o pacote para auditoria externa"
+  }
+ ]
+}

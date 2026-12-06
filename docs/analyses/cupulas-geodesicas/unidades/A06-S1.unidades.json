@@ -115,11 +115,27 @@
    "verbo": "(tabelado)",
    "modalidade": "RESULTADO_DO_MODELO",
    "valor_tipado": {
-    "variavel": "lag time e decremento por espessura de parede",
+    "variavel": "lag time e decremento por espessura de SOLO (L)",
     "valores": {
      "0in": {
       "lag_hr": 2.05,
       "DF": 0.00196
+     },
+     "3in": {
+      "lag_hr": 2.71,
+      "DF": 0.00194
+     },
+     "6in": {
+      "lag_hr": 4.36,
+      "DF": 0.00161
+     },
+     "12in": {
+      "lag_hr": 7.96,
+      "DF": 0.00069
+     },
+     "24in": {
+      "lag_hr": 15.3,
+      "DF": 0.00012
      },
      "36in": {
       "lag_hr": 22.3,
@@ -142,7 +158,7 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "O NUMERO QUE SUSTENTA A TESE: o fator de decremento do concreto vai de 0,00196 (0 pol) a 0,00002 (36 pol), enquanto a ESTRUTURA DE MADEIRA tem 0,10082 - cinquenta vezes maior. O atraso do concreto com 36 pol e 22,3 h contra 6,61 h da madeira estrutural. E resultado de MODELO 1D."
+   "nota": "Serie completa da Tabela 3 (p. 34): 0, 3, 6, 12, 24 e 36 in de solo. A unidade anterior tipava so 0in e 36in, e por isso a prosa nao rastreava o par 15,3 h / 0,61 m. L e espessura de SOLO no modelo, nao espessura de concreto nem de laje — o concreto e a camada de 76 mm de A06-U01."
   },
   {
    "id": "A06-U05",
@@ -159,7 +175,8 @@
    "valor_tipado": {
     "variavel": "dimensionalidade e origem dos parametros radiativos",
     "valores": [
-     "1D"
+     "1D",
+     "radiacao e emissividade da literatura"
     ],
     "unidade": "limitacao",
     "denominador": null,
@@ -169,7 +186,7 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "A AUTORA DECLARA QUE EMISSIVIDADE E RADIACAO NAO FORAM MEDIDAS - vieram de literatura. Isso e o limite do resultado, escrito pela propria fonte."
+   "nota": "Duas limitacoes declaradas pela autora na p. 40: (1) o calculo e 1D e o fluxo real e 3D; (2) radiacao e emissividade NAO foram medidas na membrana do modelo, vieram de outros artigos. As duas precisam aparecer na prosa."
   }
  ],
  "resumo": {

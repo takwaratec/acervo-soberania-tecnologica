@@ -1,0 +1,78 @@
+{
+ "task_id": "CUPULAS-GEODESICAS-AUDITORIA-20261205-R1",
+ "front": "CUPULAS-GEODESICAS",
+ "state": "PRONTA",
+ "attempt": 0,
+ "submitted_at": "2026-12-05T20:00:00Z",
+ "submitted_by": "FABIO_SOBERANO",
+ "contract": {
+  "task_id": "CUPULAS-GEODESICAS-AUDITORIA-20261205-R1",
+  "front": "CUPULAS-GEODESICAS",
+  "repo": "takwaratec/acervo-soberania-tecnologica",
+  "branch": "main",
+  "colecao": "01_PESQUISA",
+  "objeto": "Gaveta CUPULAS-GEODESICAS — estado da arte em prosa sobre cúpulas geodésicas, com o corpus de fichas, unidades semânticas e o levantamento da trajetória autoral. O que se submete: a pesquisa executada, o recorte declarado e as limitações medidas. NÃO se submete a pedido de aprovação: submete-se a exame.",
+  "paths": [
+   "docs/analyses/cupulas-geodesicas/16-estado-da-arte-em-prosa.md",
+   "docs/analyses/cupulas-geodesicas/estado-da-arte.html",
+   "docs/analyses/cupulas-geodesicas/fichas/**",
+   "docs/analyses/cupulas-geodesicas/unidades/**",
+   "docs/analyses/cupulas-geodesicas/INSTRUMENTO_DE_AUDITORIA.md",
+   "docs/analyses/cupulas-geodesicas/TRAJETORIA_AUTORAL_REGISTROS.md",
+   "docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md",
+   "docs/analyses/cupulas-geodesicas/COMO_LER_ESTA_GAVETA.md",
+   "docs/analyses/cupulas-geodesicas/recorte-do-eixo.json",
+   "docs/analyses/cupulas-geodesicas/CUSTODIA_CUPULAS_DRIVE_20261204.json",
+   "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_*.json",
+   "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_*.json"
+  ],
+  "criterio_terminal": [
+   "a gaveta docs/analyses/cupulas-geodesicas/ existe na main do acervo com fichas medidas por tipo_documental",
+   "cada ficha declara fonte primaria e estado de leitura (A11), com contagem reconciliada contra a lista enumerada",
+   "o pacote herdado DOM-HAB-R1 esta referenciado por ponteiro (origem_repo/origem_ref/sha256), nunca por copia de binario",
+   "RECORTE do eixo publicado como JSON enumerado, com a lista de fichas (caminho + sha256 + gaveta), nao apenas o numero",
+   "o parecer cita, por achado, o localizador no artefato (arquivo, linha ou unidade) e a fonte que sustenta a discordancia; 'sem objecoes' sem varredura nao satisfaz",
+   "o parecer distingue o que a fonte mede do que o texto afirma: onde houver salto, o achado nomeia o salto e nao apenas a conclusao",
+   "as 7 unidades em REVISAR sao tratadas como vedacao de uso declarada, e nao como erro de leitura, salvo demonstracao em contrario"
+  ],
+  "executor": "HERMES_OPENCODE",
+  "auditor": "EXTERNO_SOL",
+  "destino": "ops/command-center/task-results/CUPULAS-GEODESICAS-AUDITORIA-20261205-R1/",
+  "origem": "EM_SEMENTE",
+  "aberta_em": "2026-11-28T17:16:11Z",
+  "aberta_por": "FABIO_SOBERANO",
+  "commits_sob_auditoria": {
+   "objeto_selado": "2b53814f",
+   "conteudo_corrigido": "35d7cdb9",
+   "registro_enxugado": "a132d4cd",
+   "criterio_terminal_fechado": "1c3d75e0"
+  },
+  "tag_do_objeto": "auditoria-2b53814f-objeto-auditado",
+  "medicao_de_entrada": {
+   "fichas": 15,
+   "unidades": 104,
+   "por_decisao": {
+    "PASS": 97,
+    "REVISAR": 7
+   },
+   "fontes_com_ficha": 15,
+   "fontes_adicionais_citadas": 18,
+   "ancoras": 123,
+   "pagina_exata": 52,
+   "por_fonte": 44,
+   "sem_unidade": 27,
+   "recorte_itens": 23,
+   "custodia_fontes": 21,
+   "custodia_bytes": 251404333
+  },
+  "limites_declarados_de_entrada": [
+   "os PDFs de obra de terceiro nao estao no repositorio (*.pdf ignorado por direito autoral); o que se publica e custodia com sha256",
+   "8 das 21 fontes custodiadas estao apenas em disco local do pesquisador, sem replica no Drive (rclone exige reconexao OAuth); o auditor sem esse disco tem identificador, ficha e sha256, mas nao o binario",
+   "nao existe ensaio de durabilidade do bambu tratado neste corpus, e o material declara isso em tres lugares",
+   "a peca tecnica de 2018 foi confeccionada para o Congresso Mundial de Bambu e NAO foi apresentada; nao e comunicacao em evento",
+   "nao ha contrato anterior nem rodada de auditoria externa concluida sobre esta gaveta"
+  ],
+  "nota_sobre_autoria": "Documentos de trajetoria autoral registram o que o autor declarou. Nao sao fonte de terceiro e nao se auditam como tal: auditam-se quanto a coerencia com o resto do corpus, nao quanto a existencia de credencial."
+ },
+ "nota_de_admissao": "Contrato proposto em 2026-12-05 por instrucao do soberano. A admissao no ledger (state CLAIMED e parecer) e ato do dono do ledger (MTCC); a regencia leva a declaracao, nao assina pelo soberano. Enquanto nao admitido, a frente permanece EM_SEMENTE e a gaveta nao pode ser homologada."
+}

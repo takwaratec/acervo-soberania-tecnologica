@@ -107,12 +107,16 @@ laboratório de material (Mncwango, EPS — que nem é cúpula). As duas térmic
 > corpus mede a cúpula geodésica em escala real" — **é falso e foi corrigido**. A ficha de **Minke**
 > (p. 62) descreve uma cúpula geodésica de bambu **construída**, com 20 m² e 200 kg, que sustenta
 > cobertura verde de **12 t = 60× o próprio peso**, no Building Research Laboratory (FEB). É um
-> objeto em escala real com **afirmação de carga**, e ele está na gaveta — ainda que fora desta
-> homologação por estar em fase curatorial na frente `bambu-estrutural`. A negativa que sobrevive é
+> objeto em escala real com **afirmação de carga**, e ele está na gaveta. A negativa que sobrevive é
 > a estreita: **não há ensaio estrutural** — a ficha de Minke não traz protocolo de ensaio nem curva
 > carga-deslocamento, e as demais fontes não medem a estrutura. A anterior era mais ampla do que o
 > corpus sustentava, e caiu porque o corpus cresceu (Minke entrou depois que este retrato foi
 > escrito).
+>
+> **Retificação de 2026-12-04, por determinação do soberano:** a Minke **não está "fora desta
+> homologação por ser de outra frente"**. A frente é esta, `CUPULAS-GEODESICAS`; a frente
+> `bambu-estrutural` cita a ficha como par. Ela está fora da ata de 30/11 apenas porque foi
+> finalizada depois, em 2026-12-04, e entra na fila de homologação do eixo junto com as demais.
 
 **A estrutura está ausente do corpus — mas não da literatura.** Não há fonte *adquirida* sobre:
 capacidade portante da treliça geodésica, falha de nó, flambagem de membro, comportamento sísmico,
