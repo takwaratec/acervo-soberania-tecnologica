@@ -3,7 +3,7 @@
   "versao": "2.0.0",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R2",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-06T12:34:36+00:00",
+  "gerado_utc": "2026-12-06T12:35:45+00:00",
   "tipo": "CONTEUDO",
   "frente": "cupulas",
   "autoridade": "FABIO — pedido verbal em 2026-12-06: fazer o merge e o pacote para auditoria externa do GPT-Sol",
@@ -97,6 +97,22 @@
     }
   ],
   "fontes": [
+    {
+      "path": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+      "sha256": "14cfa4c2a4ab8b4e4798d6260f9cf553ba5495eab86ebe93dfc47a9dde54aa2e",
+      "bytes": 107748,
+      "papel": "OBJETO — edicao de leitura (o texto auditado)",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
+      "sha256": "dfbf00417c9ab3879db4004194f72f9ad7cdcf27e023ae515a1531efb52849fc",
+      "bytes": 130162,
+      "papel": "OBJETO — peca HTML gerada do mesmo fonte",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
     {
       "path": "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
       "sha256": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
@@ -462,11 +478,11 @@
   ],
   "denominador": {
     "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA: uma obra pode ter PDF custodiado, extrato textual e ficha, e tres arquivos contam uma fonte.",
-    "fontes_no_manifesto": 26,
-    "no_repositorio": 13,
+    "fontes_no_manifesto": 28,
+    "no_repositorio": 15,
     "em_custodia_privada": 13,
     "por_metodo": {
-      "git_show_no_commit": 13,
+      "git_show_no_commit": 15,
       "registro_custodia_privada": 13
     },
     "o_que_conta_como_fonte": "obra cientifica ou normativa referenciada pelo texto do estado da arte ou pelas fichas",
@@ -484,9 +500,9 @@
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },
-  "total_fontes": 26,
+  "total_fontes": 28,
   "fontes_por_metodo": {
-    "git_show_no_commit": 13,
+    "git_show_no_commit": 15,
     "registro_custodia_privada": 13
   },
   "nao_medido_declarado": {

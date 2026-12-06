@@ -158,6 +158,16 @@
  ],
  "fontes": [
   {
+   "path": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+   "papel": "OBJETO — edicao de leitura (o texto auditado)",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
+   "papel": "OBJETO — peca HTML gerada do mesmo fonte",
+   "no_repositorio": true
+  },
+  {
    "path": "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
    "papel": "ficha — Thermal Performance Evaluation of Domed Roofs",
    "no_repositorio": true

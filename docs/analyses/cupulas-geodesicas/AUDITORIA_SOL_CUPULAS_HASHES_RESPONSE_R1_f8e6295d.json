@@ -3,10 +3,12 @@
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R2",
   "commit_alvo": "f8e6295d46a5febf7d6b3448e243f883e2cbd1ac",
   "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json",
-  "sha256_do_manifesto": "86321a77d9bc7d231468efb72ac1f2e3e99e63dfb37a61e61f491dd02b4f479f",
-  "metodo": "Para os 13 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
+  "sha256_do_manifesto": "e344f69faf63f5ab8f556ba65bcc80b1838fe36570c827c480e5580c52f1c495",
+  "metodo": "Para os 15 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
+      "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+      "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
       "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
       "docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md",
       "docs/analyses/cupulas-geodesicas/fichas/fuller-1954-building-construction.md",
@@ -37,8 +39,10 @@
       "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md"
     ]
   },
-  "total_fontes": 26,
+  "total_fontes": 28,
   "fontes_sha256": {
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "14cfa4c2a4ab8b4e4798d6260f9cf553ba5495eab86ebe93dfc47a9dde54aa2e",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "dfbf00417c9ab3879db4004194f72f9ad7cdcf27e023ae515a1531efb52849fc",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md": "3f8ca95043b9385cf18966167475a36be438acfa428a99c3d075b6b71dac3c54",
@@ -66,5 +70,5 @@
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e"
   },
-  "bytes_do_manifesto": 32533
+  "bytes_do_manifesto": 33208
 }
