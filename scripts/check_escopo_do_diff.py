@@ -107,6 +107,70 @@ def registro_na_base(base_sha, caminho):
         raise MedicaoFalhou(f"registro '{caminho}' na base não é JSON legível: {e}")
 
 
+MANIFESTO = "MANIFESTO.json"
+
+
+def _bytes_da_arvore(rel, staged):
+    """Bytes de `rel` como o commit os levará: do ÍNDICE quando staged, do disco quando não.
+
+    Mesma lição do A9.4: em --staged quem manda é o índice. Ler o disco aqui deixaria o manifesto
+    ser verificado contra uma árvore que o commit não leva.
+    """
+    if staged:
+        r = subprocess.run(["git", "show", f":{rel}"], capture_output=True)
+        if r.returncode != 0:
+            raise MedicaoFalhou(f"git show :{rel} -> exit {r.returncode}")
+        return r.stdout
+    with open(rel, "rb") as fh:
+        return fh.read()
+
+
+def conferir_manifesto(registro_dir, staged):
+    """A9.5 — o manifesto acompanha a autocorreção do registro, mas só como DERIVAÇÃO EXATA.
+
+    O espelho tem duas metades: os registros e a cópia que os resume. Sem esta porta, a frente que
+    corrige o próprio registro fica presa: mexer em MANIFESTO.json é FORA do escopo (A9.2), não mexer
+    faz o gate recusar a medição ("divergiu do manifesto") e o teste do espelho reprovar — as duas
+    saídas são vermelho, e a única saída prática é --admin, que atropela a régua que existe para medir.
+
+    A porta não é licença: o manifesto só é aceito no diff se for exatamente o que os registros
+    daquele commit produzem — mesmo conjunto de nomes, mesmo sha256, mesmos bytes. Manifesto que
+    mente sobre o conteúdo de um arquivo não é espelho, é boato, e não passa.
+
+    Devolve (ok, motivo). Nunca levanta: ausência de manifesto é medição falhada, não aprovação.
+    """
+    base = registro_dir.replace(os.sep, "/")
+    try:
+        cru = _bytes_da_arvore(f"{base}/{MANIFESTO}", staged)
+    except (MedicaoFalhou, OSError) as e:
+        return False, f"manifesto ilegível ({e})"
+    try:
+        man = json.loads(cru.decode("utf-8"))
+    except Exception as e:
+        return False, f"manifesto não é JSON legível ({e})"
+    if staged:
+        nomes = [q.rsplit("/", 1)[-1] for q in git("ls-files", "--", registro_dir).splitlines()
+                 if q.endswith(".json") and q.rsplit("/", 1)[-1] != MANIFESTO]
+    else:
+        nomes = [n for n in os.listdir(registro_dir) if n.endswith(".json") and n != MANIFESTO]
+    declarados = list((man.get("arquivos") or {}).keys())
+    if sorted(nomes) != sorted(declarados):
+        falta = sorted(set(nomes) - set(declarados))
+        sobra = sorted(set(declarados) - set(nomes))
+        return False, f"não cobre o diretório: falta {falta}, sobra {sobra}"
+    for n in sorted(nomes):
+        try:
+            b = _bytes_da_arvore(f"{base}/{n}", staged)
+        except (MedicaoFalhou, OSError) as e:
+            return False, f"registro '{n}' ilegível ({e})"
+        meta = man["arquivos"][n] or {}
+        h = hashlib.sha256(b).hexdigest()
+        if h != meta.get("sha256") or len(b) != meta.get("bytes"):
+            return False, (f"'{n}' não confere: {h[:12]}/{len(b)}B no arquivo, "
+                           f"{str(meta.get('sha256'))[:12]}/{meta.get('bytes')}B no manifesto")
+    return True, "derivação exata"
+
+
 def escopo_do_registro(registro_dir, frente):
     """Lê `write_scope` da frente no registro vivo (A9.1/A9.2).
 
@@ -320,13 +384,37 @@ def main(argv=None):
                 return 2
 
     fora, deles, total, apagados = [], [], 0, []
+    manifesto_rel = f"{a.registro.replace(os.sep, '/')}/{MANIFESTO}" if (a.frente and a.registro) else ""
+    # A9.5 só abre para quem está corrigindo o PRÓPRIO registro neste mesmo diff. Manifesto que
+    # aparece sozinho é resincronização global — trabalho da REGENCIA, não da frente.
+    toca_proprio = bool(registro_proprio) and any(
+        registro_proprio.replace(os.sep, "/") in it["paths"] for it in itens)
+    manifesto_ilegal, manifesto_concedido = [], []
+    _conferencia = None
     for it in itens:
         for p in it["paths"]:
             total += 1
             if it["status"].startswith("D"):
                 deles.append({"status": it["status"], "path": p, "origem": p})
+            item = {"status": it["status"], "path": p}
+            if manifesto_rel and p.replace(os.sep, "/") == manifesto_rel:
+                if not toca_proprio:
+                    fora.append(item)
+                    manifesto_ilegal.append({**item, "motivo":
+                        "a frente não altera o próprio registro neste diff — resincronizar o espelho "
+                        "inteiro é ato da REGENCIA"})
+                    continue
+                if _conferencia is None:
+                    _conferencia = conferir_manifesto(a.registro, a.staged)
+                ok, motivo = _conferencia
+                if ok:
+                    manifesto_concedido.append(p)
+                else:
+                    fora.append(item)
+                    manifesto_ilegal.append({**item, "motivo": motivo})
+                continue
             if not dentro(p, a.permitir):
-                fora.append({"status": it["status"], "path": p})
+                fora.append(item)
 
     # A9.3 — deleção não é aviso. Arquivo apagado só passa com ATO REGISTRADO: o caminho precisa
     # constar de um arquivo de eliminações, com sha256 e commit de autorização. Sem ato, FAIL.
@@ -350,8 +438,10 @@ def main(argv=None):
         "delecoes": deles,
         "delecoes_sem_ato": apagados,
         "fora": fora,
+        "manifesto_concedido": manifesto_concedido,
+        "manifesto_ilegal": manifesto_ilegal,
         "veredito": ("PASS" if not fora and not colisoes and not apagados
-                     and not alteracao_do_registro else "FAIL"),
+                     and not alteracao_do_registro and not manifesto_ilegal else "FAIL"),
     }
     if a.json:
         print(json.dumps(resultado, ensure_ascii=False, indent=2))
@@ -368,12 +458,19 @@ def main(argv=None):
                 print(f"  DELECAO {d['path']} — SEM ATO: recusa (A9.3)")
         for f in fora:
             print(f"  FORA {f['status']} {f['path']}")
+        for m in manifesto_concedido:
+            print(f"  CONCEDIDO {m} — derivação exata do espelho (A9.5)")
+        for m in manifesto_ilegal:
+            print(f"FAIL A9.5 — '{m['path']}' no diff de '{a.frente}' não é espelho fiel: {m['motivo']}.")
         for alt in alteracao_do_registro:
             print(f"  A9.4 '{alt['campo']}' mudou no mesmo commit que usa o escopo:"
                   f"{_diferenca(alt['na_base'], alt['no_commit'])}")
         if alteracao_do_registro:
             print("FAIL A9.4 — campo que decide escopo não muda no commit que usa o escopo. A frente "
                   "pede emenda à REGENCIA; não reescreve a própria cerca.")
+        if manifesto_ilegal:
+            print("FAIL A9.5 — o manifesto do espelho segue a autocorreção do próprio registro, e só "
+                  "como derivação exata do diretório. Sem isso não é espelho, é boato.")
         print(f"VEREDITO={resultado['veredito']}")
     return 0 if resultado["veredito"] == "PASS" else 1
 
