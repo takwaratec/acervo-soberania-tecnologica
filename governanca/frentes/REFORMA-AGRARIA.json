@@ -33,5 +33,10 @@
    "descricao": "estado da arte do nucleo escrito sobre o que tem ancora, com a lacuna declarada"
   }
  ],
- "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e BEM-VIVER. Nao e frente autonoma: e nucleo do mesmo corpus. A gaveta ja existia; o que se reativa e o comando e o recorte."
+ "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e BEM-VIVER. Nao e frente autonoma: e nucleo do mesmo corpus. A gaveta ja existia; o que se reativa e o comando e o recorte.",
+ "corpus": "1 obras custodiadas nesta rodada: cpt-2024-conflitos-no-campo.pdf",
+ "corpus_custodiado_nesta_abertura": [
+  "cpt-2024-conflitos-no-campo.pdf"
+ ],
+ "custodia_drive": "CustodiaAcervo/reforma-agraria-mtcc-20261206/pdf"
 }
