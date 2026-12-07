@@ -12,11 +12,11 @@ recorte: "o corpus inteiro do eixo lido em prosa, da crítica da civilização n
 natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não é revisão sistemática e não houve busca em base de dados"
 fichas_no_eixo: 142
 obras_citaveis: 49
-obras_citadas: 16
-ancoras_no_texto: 62
-citadas_pagina_de_original: 43
+obras_citadas: 18
+ancoras_no_texto: 74
+citadas_pagina_de_original: 55
 citadas_linha_de_extrato: 19
-pares_obra_pagina_provados: 28
+pares_obra_pagina_provados: 32
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
@@ -26,7 +26,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 A desigualdade brasileira não é um problema sem política. É um problema com muitas políticas, todas setoriais, operando sobre uma formação que nenhuma delas foi desenhada para enfrentar. Essa leitura não nasce neste eixo e não é recente. Ela começa quando a Europa encontra o outro e descobre que a comparação a desmonta, atravessa a filosofia política do século XVIII, ganha formulação econômica na crítica do subdesenvolvimento, ganha formulação geográfica no território usado e chega ao presente no dado de violência e no guia de análise de política.
 
-O corpus custodiado tem quinze obras lidas por dentro para este texto, e a amplitude do arco, que vai de 1580 a 2026, é o que sustenta a tese.
+O corpus custodiado tem dezoito obras lidas por dentro para este texto, e a amplitude do arco, que vai de 1580 a 2026, é o que sustenta a tese.
 
 O argumento se organiza em cinco movimentos. Primeiro, o espanto de Montaigne, que é o ato inaugural da crítica da desigualdade feita a partir do outro. Segundo, a operação jurídica de Rousseau, que transforma o espanto em problema de legitimidade. Terceiro, a leitura econômica do Brasil, com Furtado e Marini, que mostra o excedente não generalizado e a forma como ele é arrancado. Quarto, a leitura da formação e do território, com Darcy, Florestan e Milton. Quinto, o presente medido, com o *Atlas*, Maricato, Rolnik, o guia do Ipea e o aparato de repasse que a CPI das ONGs descreve.
 
@@ -100,9 +100,29 @@ Do outro lado do aparato, o artigo sobre o Fundo de Defesa de Direitos Difusos p
 
 As duas obras descrevem o aparato e nenhuma mede o efeito do gasto. Isso não é falha do corpus, é o que ele tem, e o texto não completa a lacuna por inferência.
 
+## A desigualdade medida em casa e em esgoto
+
+Habitação e saneamento são frentes próprias do acervo, com custódia e ficha próprias, e o detalhe fica com elas. O que cabe a este texto é o dado que prova a tese, e há quatro conjuntos de números que provam melhor que qualquer conceito.
+
+O primeiro é o da urbanização que não urbanizou. A população urbana brasileira era de 18,8 milhões de habitantes em 1940 e de aproximadamente 138 milhões em 2000, de modo que em sessenta anos os assentamentos urbanos foram ampliados para abrigar mais de 125 milhões de pessoas (Maricato 2000, p. 21). Só na última década do século XX as cidades brasileiras cresceram 22.718.968 pessoas, mais da metade da população do Canadá (Maricato 2000, p. 21). Esse crescimento não foi de cidade construída, foi de assentamento ocupado.
+
+O segundo é o do esgoto. Dos habitantes de áreas urbanas, 60 milhões aproximadamente não têm coleta de esgoto, e do esgoto que é coletado, 75 por cento é jogado in natura nos córregos, rios, lagos e praias (Maricato 2003, p. 161). O número é de fonte oficial, o SNIS do Ministério das Cidades, citado pela autora. Não é estimativa de pesquisa, é registro administrativo, e é o tipo de dado que a CPI das ONGs afirma sem a mesma disciplina.
+
+O terceiro é o do risco, e ele conecta saneamento a morte. Entre 1988 e 2003 morreram 1.303 pessoas por soterramento em áreas de ocupação irregular de encostas, e 53 delas nos primeiros cinco meses de 2003 (Maricato 2003, p. 161). E aproximadamente dois milhões de pessoas moravam em favelas no município de São Paulo, com a própria autora advertindo que o número é aproximado porque o rigor obrigaria a descontar os moradores de aluguel nas favelas (Maricato 2003, p. 159). A ressalva é dela e o texto a mantém, porque é exatamente o tipo de precisão que a CPI não faz.
+
+O quarto é o do produto da política, e é o mais duro. A resenha de Ribeiro sobre a obra de Bonduki registra, atribuindo-a ao autor resenhado, que a política habitacional posterior a 1964 é caracterizada pela concepção produtivista, com grande volume de moradia produzida, cinco milhões de unidades, mas com rebaixamento da qualidade da moradia, sobretudo no aspecto urbanístico, e que o resultado foi transformar a população urbana brasileira em proprietários imobiliários, com cerca de 70 por cento morando em casa própria (Bonduki, apud Ribeiro 1999, p. 178). O produtivismo entregou casa e não entregou cidade. A página aqui é da resenha, e a obra resenhada não está neste corpus, o que o leitor deve saber antes de citar o número.
+
+A mesma conta aparece em escala municipal, e com série. Em Ponta Grossa, entre 2003 e 2020, os esforços das gestões municipais não foram capazes de atender aos critérios de eficácia (Ferreira 2023, p. 7), o déficit habitacional municipal aproximadamente dobrou (Ferreira 2023, p. 7), e investimento e produção se aproximaram de zero no fim da série, com a companhia municipal extinta pela Lei Municipal 14.229 de 2022 (Ferreira 2023, p. 64). É uma cidade, e o autor declara que as associações estatísticas não isolam efeito de conjuntura, política federal, mercado imobiliário e demografia.
+
+O dado que fecha o argumento é o do que acontece depois da entrega. Em pesquisa de campo com 156 unidades habitacionais, 19,0 por cento dos domicílios da amostra estavam ocupados por beneficiários não originários, por venda ou aluguel, como consequência da inadaptação à formalidade (Simões e Leder 2024, p. 27). Em dois conjuntos da amostra o percentual chega a 32,1 e 31,0 por cento (Simões e Leder 2024, p. 27). As autoras registram os problemas que produzem esse resultado, tamanho reduzido da unidade e do lote, impossibilidade de ampliação, baixa qualidade dos materiais e ausência de área para geração de renda (Simões e Leder 2024, p. 2).
+
+Aqui a tese deste texto deixa de ser interpretação. A casa entregue não é habitação se o morador não pode ampliar, trabalhar nela e ficar. E o número que mede isso não é o déficit de entrada, é a fração que sai.
+
+O que não se faz aqui, e o texto registra, é citar número de habitação ou de saneamento fora das cinco obras que o eixo custodia com página conferida. Déficit nacional, Planasa, Plansab e os agregados recentes são objeto das frentes de habitação de interesse social e de saneamento, e cada um deles exige a própria custódia. Dado contundente não dispensa página.
+
 ## O que o corpus tem e não entrou neste texto
 
-Dezesseis obras citadas de quarenta e nove citáveis. A diferença não é descarte, é escolha de leitura, e o leitor tem direito de saber o que ficou de fora e por quê.
+Dezoito obras citadas de quarenta e nove citáveis. A diferença não é descarte, é escolha de leitura, e o leitor tem direito de saber o que ficou de fora e por quê.
 
 As trinta e três restantes estão custodiadas e provadas, e sustentam os argumentos das frentes vizinhas. A avaliação pós-ocupação, com Abreu, Otoni e Villa, Rangel e Thielke, mede o que a obra entregue faz depois de habitada. A percepção social, com Garrefa, Monteiro, Oliveira e Villa, Pazos e Souza, mede o que o morador avalia. A política habitacional, com Maricato 2011, Porangaba, Ferreira, Simões e Leder e Rolnik e Costa, mede o programa. Os grandes obras da Amazônia, com Pereira, Scott e Wood, medem o que o megaprojeto faz com quem está no caminho. A reforma agrária e agrofloresta, com Pôrto Pessoa, Petrone, Miccolis, Machín Sosa, Hillenkamp e os demais, mede a organização local como saída técnica. A bioeconomia amazônica mede o que a floresta em pé devolve.
 
