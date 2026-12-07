@@ -44,13 +44,18 @@ O texto auditado é `17-cupulas-geodesicas-edicao-de-leitura.md`, e a peça HTML
 
 ## O que já se sabe, e está escrito no pacote
 
-A seção `erro_anterior_declarado` do manifesto lista onze defeitos, com o estado de cada um. Cinco foram corrigidos nesta rodada, e são eles que mais interessam ao auditor:
+A seção `erro_anterior_declarado` do manifesto lista vinte e um defeitos, com o estado de cada um. Os que mais interessam ao auditor são os desta rodada, porque são os que reescreveram o texto:
 
-- o texto generalizava a cúpula monolítica como casca de concreto;
-- o texto atribuía a montagem de 2014 a um artifício de subida que não existiu;
-- o texto afirmava um número fixo de arestas por vértice, que varia dentro da mesma malha;
-- o texto datava a concepção da conexão semiflexível em 2014 e admitia antecedência que não houve;
-- a nota do glossário atribuía a origem do princípio a uma patente anterior.
+- o texto dizia que a calota rasa tem superfície maior que o hemisfério, e é o contrário;
+- o texto tratava a abertura de 50% do ensaio coreano como fração da casca, e é fração da projeção;
+- o texto usava "amortecimento" para quatro coisas diferentes e chegava a negar que fosse mensurável;
+- o valor de 4 MPa era atribuído à lignina isolada, quando a fonte mede cisalhamento interlaminar de 3,78 MPa;
+- o reparo com PU era apresentado como devolução de continuidade mecânica, sem medição;
+- o texto afirmava que o conector de Piza era anterior e, duas linhas depois, posterior;
+- a nota metodológica datava a concepção em 2014, contra o corpo do texto;
+- o capítulo II não tinha a história de campo: a primeira cúpula que rachou, os dois icosaedros, a inspeção de 2017, a cobertura que degradou e a intervenção de ferrocimento que o autor não presenciou.
+
+Também desta rodada, e é mudança de forma que o auditor vai notar de imediato: o corpo do texto passou a citar por autor, ano e página (MINKE, 2012, p. 62), e não mais por chave interna de ficha. O mapa entre as duas formas está em `citacoes.json`.
 
 Declarar o que se corrigiu não é pedir desconto. É dizer onde olhar.
 

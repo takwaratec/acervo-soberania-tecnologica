@@ -181,7 +181,12 @@ sha = hashlib.sha256(texto.encode()).hexdigest()
 # contava metodo diferente. Numero sem metodo declarado e numero que nao se pode conferir.
 palavras = len(re.sub(r"`[^`]+`", "", corpo_md).split())      # sem ancoras
 palavras_cru = len(corpo_md.split())                           # split cru, com ancoras
-n_anc = len(re.findall(r"`[a-z0-9\-]+`\s*\([^)]*p\.", texto))
+n_anc = (
+    len(re.findall(r"`[a-z0-9\-]+`\s*\([^)]*p\.", texto))
+    # a edicao de leitura cita por autor e ano, nao por chave de ficha; contar so a forma
+    # antiga fazia o rodape anunciar "0 referencias" num texto com cento e dez.
+    + len(re.findall(r"\([A-ZÁÉÍÓÚÂÊÔÃÕÇ][^()]{1,60}?,\s*\d{4},\s*(?:[^()]{0,40}?,\s*)?p+\s*\.?\s*\d", texto))
+)
 n_fichas = fm.get("fontes_no_eixo_cupulas", "13")
 versao = fm.get("versao", "3")
 data_revisao = fm.get("data_revisao", "")

@@ -1,12 +1,12 @@
 {
  "frente": "cupulas",
  "pasta": "docs/analyses/cupulas-geodesicas",
- "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R2",
+ "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R3",
  "autoridade": "FABIO — pedido verbal em 2026-12-06: fazer o merge e o pacote para auditoria externa do GPT-Sol",
  "alvo_branch": "main",
- "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
+ "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit: seria o de uma rodada anterior. A entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE da edicao de leitura e das quinze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. O que se pede: verificar se cada afirmacao do texto e sustentada pela fonte custodiada, se o numero tem o sujeito da fonte, e se o que nao foi medido esta declarado como tal.",
- "pedido_do_soberano": "O autor revisou a edicao de leitura capitulo a capitulo, corrigiu seis pontos que o texto afirmava errado e pediu pacote para auditoria externa do GPT-Sol, que so tem acesso ao GitHub. Esta rodada substitui a R1.",
+ "pedido_do_soberano": "Terceira rodada. O objeto foi reescrito apos uma orientacao editorial externa: nove correcoes cientificas, reconstrucao da narrativa de campo do capitulo II e finalizacao para o leitor (citacao convencional no lugar da chave interna, saida do bastidor de producao). Esta rodada substitui a R2 e vale para o objeto como ele esta agora.",
  "objeto": {
   "estado_da_arte_md": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
   "estado_da_arte_html": "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
@@ -17,7 +17,8 @@
   "trajetoria": "docs/analyses/cupulas-geodesicas/TRAJETORIA_AUTORAL_REGISTROS.md",
   "recorte": "docs/analyses/cupulas-geodesicas/recorte-do-eixo.json — recorte do eixo, registro por registro, com caminho, sha256 e obra de origem de cada ficha",
   "entrada_de_leitura": "docs/analyses/cupulas-geodesicas/COMO_LER_ESTA_GAVETA.md",
-  "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
+  "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so. O corpo do texto cita por autor e ano, com pagina; a chave interna vive nas fichas, nas unidades e em citacoes.json.",
+  "citacoes": "docs/analyses/cupulas-geodesicas/citacoes.json — mapa entre a citacao convencional usada no corpo (AUTOR, ano) e a chave interna da ficha. Existe para o leitor nao ver chave de sistema e para o gate continuar medindo."
  },
  "estado_declarado": {
   "fichas": "quinze fichas, todas em estado_documental em-revisao-documental; a homologacao e ato do autor-soberano e nao foi dada",
@@ -37,9 +38,9 @@
   },
   {
    "id": "Q2",
-   "pergunta": "Cada marca de ancora no corpo aponta para a ficha certa, e a pagina declarada contem o trecho?",
-   "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md + fichas/ + unidades/*.unidades.json",
-   "criterio": "Abra a ficha citada, localize a pagina declarada e verifique se o numero e o sujeito sao os da fonte. Esta frente ja teve caso de ancora apontando para ficha de OUTRA gaveta."
+   "pergunta": "Cada citacao (AUTOR, ano, p. N) do corpo aponta para a obra certa e a pagina declarada contem o trecho?",
+   "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md + citacoes.json + fichas/ + unidades/*.unidades.json",
+   "criterio": "O mapa citacoes.json liga o rotulo do corpo a chave interna; confira se o rotulo corresponde a obra certa e se o ano bate com a referencia. Abra a ficha citada, localize a pagina declarada e verifique se o numero e o sujeito sao os da fonte. Esta frente ja teve caso de ancora apontando para ficha de OUTRA gaveta."
   },
   {
    "id": "Q3",
@@ -157,6 +158,11 @@
   "relatorio interno de corpus"
  ],
  "fontes": [
+  {
+   "path": "docs/analyses/cupulas-geodesicas/citacoes.json",
+   "papel": "OBJETO — mapa de citacao convencional para chave interna",
+   "no_repositorio": true
+  },
   {
    "path": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
    "papel": "OBJETO — edicao de leitura (o texto auditado)",
@@ -322,6 +328,21 @@
    "no_repositorio": false,
    "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/_recuperados_20261130/P01-01_ICC_500_2020_Highlights_FEMA.pdf",
    "sha256": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e"
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md",
+   "papel": "INSTRUMENTO — proveniencia das fontes recuperadas e limites de cada uma",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md",
+   "papel": "INSTRUMENTO — escopo medido da régua de conferência",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+   "papel": "INSTRUMENTO — ponteiro de custódia das fontes desta rodada",
+   "no_repositorio": true
   }
  ],
  "registros": [
@@ -388,6 +409,66 @@
     "id": "F11",
     "status": "corrigido nesta rodada",
     "descricao": "A nota do glossario dizia 'o principio nao e original: a patente PI 9403412-5 usa bandagem e pad para o mesmo fim'. Reescrita: aquela patente e anterior e usa bandagem e pad, nao e a origem desta proposta, e o que este sistema acrescenta e o envelopamento e a vedacao interna."
+   },
+   {
+    "id": "F12",
+    "status": "corrigido nesta rodada",
+    "descricao": "O texto afirmava que a calota rasa tem superficie MAIOR que o hemisferio para o mesmo piso. E falso: A = pi(a^2+h^2), e com a base fixa baixar a altura baixa a area (275 m2 contra 349 m2 nesta patente). Corrigido, e saiu a conclusao que dependia do erro."
+   },
+   {
+    "id": "F13",
+    "status": "corrigido nesta rodada",
+    "descricao": "A abertura de 50% do ensaio coreano era descrita como 25% 'da cobertura'. Sao 25% da area circular PROJETADA de referencia, e nao da superficie curva da casca. Corrigido."
+   },
+   {
+    "id": "F14",
+    "status": "corrigido nesta rodada",
+    "descricao": "O texto usava 'amortecimento' para tres coisas diferentes e chegava a dizer que amortecimento nao era mensuravel, contradizendo a propria explicacao da histerese. Agora separa pressao de contato, rigidez, estabilidade do no e dissipacao de energia, e diz que o nao medido e esta conexao."
+   },
+   {
+    "id": "F15",
+    "status": "corrigido nesta rodada",
+    "descricao": "O valor de 4 MPa era atribuido a lignina isolada. A fonte mede cisalhamento interlaminar: 3,78 MPa de media em onze fatias, de 2,27 a 5,29 MPa (p. 52). Corrigido nas duas ocorrencias e no glossario, e a trinca deixou de ter causa unica."
+   },
+   {
+    "id": "F16",
+    "status": "corrigido nesta rodada",
+    "descricao": "O texto dizia que preencher a fissura devolvia continuidade mecanica, como se fosse validacao. Agora registra a operacao e a finalidade e declara que a recuperacao nao foi quantificada."
+   },
+   {
+    "id": "F17",
+    "status": "corrigido nesta rodada",
+    "descricao": "O texto afirmava que o conector de Piza era anterior a proposicao e, duas linhas depois, posterior. Reescrito separando publicacao do manual (2012), desenvolvimento do conector (desconhecido) e concepcao do autor (fim de 2012). O texto nao reivindica nem nega anterioridade."
+   },
+   {
+    "id": "F18",
+    "status": "corrigido nesta rodada",
+    "descricao": "A nota metodologica datava a concepcao em 2014, contra o corpo do texto. Agora separa o que e documentado do que e relato do autor, com a data aproximada declarada como aproximada."
+   },
+   {
+    "id": "F19",
+    "status": "corrigido nesta rodada",
+    "descricao": "A frase 'nao se patenteia o que nao tem ensaio' foi retirada. O texto distingue memorial descritivo, iniciativa de protecao, deposito e validacao."
+   },
+   {
+    "id": "F20",
+    "status": "corrigido nesta rodada",
+    "descricao": "O capitulo II foi reconstruido com a historia de campo: a primeira cupula que rachou e foi remendada, os dois icosaedros, a confeccao de 2013, a cupula de 2014 com 165 varas e cobertura de papelao, a inspecao de 2017 com oito varas rachadas, a cobertura que degradou, a intervencao de ferrocimento que o autor nao presenciou, e a separacao das quatro configuracoes. 'Oito anos de exposicao' saiu: sao oito anos de investigacao."
+   },
+   {
+    "id": "F21",
+    "status": "corrigido nesta rodada",
+    "descricao": "A edicao de leitura citava por chave interna de ficha. Agora cita por autor, ano e pagina, e o mapa vive em citacoes.json. O gate foi estendido para medir as duas formas, com autoteste que verifica que sem o mapa o veredito e SEM_MEDICAO."
+   },
+   {
+    "id": "F22",
+    "status": "corrigido nesta rodada",
+    "descricao": "O texto nao tinha o episodio de 2012 na Aldeia Maracanã, e a busca inicial declarou que a fonte nao existia. A fonte primaria existe no disco (bem-vindo.md do repositorio Takwara-Tech, sha256 d77adde6284df1f3, depositado no Zenodo com DOI 10.5281/zenodo.17229601) e foi incorporada em secao propria do capitulo II, com citacao e entrada ABNT. A lingua do nome e afirmacao do autor, nao do documento."
+   },
+   {
+    "id": "F23",
+    "status": "corrigido nesta rodada",
+    "descricao": "A conferencia de escopo mostrou que a regua media 14 das 35 obras citadas (101 de 133 citacoes). O texto passou a declarar isso na nota metodologica. Torres, citada de duas formas, foi unificada, e a citacao do levantamento de Vila Velha ganhou a pagina (p. 913) que faltava. As 19 obras sem arquivo de unidades seguem nao medidas, e o parecer as nomeia."
    }
   ]
  }

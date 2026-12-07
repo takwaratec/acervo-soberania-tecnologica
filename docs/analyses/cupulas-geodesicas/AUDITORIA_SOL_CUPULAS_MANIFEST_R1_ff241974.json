@@ -1,18 +1,18 @@
 {
   "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
   "versao": "2.0.0",
-  "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R2",
+  "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R3",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-06T12:35:45+00:00",
+  "gerado_utc": "2026-12-07T16:48:20+00:00",
   "tipo": "CONTEUDO",
   "frente": "cupulas",
   "autoridade": "FABIO — pedido verbal em 2026-12-06: fazer o merge e o pacote para auditoria externa do GPT-Sol",
   "alvo_branch": "main",
-  "alvo_commit": "f8e6295d46a5febf7d6b3448e243f883e2cbd1ac",
+  "alvo_commit": "ff2419743e158407d38993feff75583a7538f02f",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
-  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit: seria o de uma rodada anterior. NAO ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
+  "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit: seria o de uma rodada anterior. A entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
   "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE da edicao de leitura e das quinze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. O que se pede: verificar se cada afirmacao do texto e sustentada pela fonte custodiada, se o numero tem o sujeito da fonte, e se o que nao foi medido esta declarado como tal.",
-  "pedido_do_soberano": "O autor revisou a edicao de leitura capitulo a capitulo, corrigiu seis pontos que o texto afirmava errado e pediu pacote para auditoria externa do GPT-Sol, que so tem acesso ao GitHub. Esta rodada substitui a R1.",
+  "pedido_do_soberano": "Terceira rodada. O objeto foi reescrito apos uma orientacao editorial externa: nove correcoes cientificas, reconstrucao da narrativa de campo do capitulo II e finalizacao para o leitor (citacao convencional no lugar da chave interna, saida do bastidor de producao). Esta rodada substitui a R2 e vale para o objeto como ele esta agora.",
   "objeto": {
     "estado_da_arte_md": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
     "estado_da_arte_html": "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
@@ -23,7 +23,8 @@
     "trajetoria": "docs/analyses/cupulas-geodesicas/TRAJETORIA_AUTORAL_REGISTROS.md",
     "recorte": "docs/analyses/cupulas-geodesicas/recorte-do-eixo.json — recorte do eixo, registro por registro, com caminho, sha256 e obra de origem de cada ficha",
     "entrada_de_leitura": "docs/analyses/cupulas-geodesicas/COMO_LER_ESTA_GAVETA.md",
-    "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
+    "nota": "a contagem de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so. O corpo do texto cita por autor e ano, com pagina; a chave interna vive nas fichas, nas unidades e em citacoes.json.",
+    "citacoes": "docs/analyses/cupulas-geodesicas/citacoes.json — mapa entre a citacao convencional usada no corpo (AUTOR, ano) e a chave interna da ficha. Existe para o leitor nao ver chave de sistema e para o gate continuar medindo."
   },
   "estado_declarado": {
     "fichas": "quinze fichas, todas em estado_documental em-revisao-documental; a homologacao e ato do autor-soberano e nao foi dada",
@@ -43,9 +44,9 @@
     },
     {
       "id": "Q2",
-      "pergunta": "Cada marca de ancora no corpo aponta para a ficha certa, e a pagina declarada contem o trecho?",
-      "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md + fichas/ + unidades/*.unidades.json",
-      "criterio": "Abra a ficha citada, localize a pagina declarada e verifique se o numero e o sujeito sao os da fonte. Esta frente ja teve caso de ancora apontando para ficha de OUTRA gaveta."
+      "pergunta": "Cada citacao (AUTOR, ano, p. N) do corpo aponta para a obra certa e a pagina declarada contem o trecho?",
+      "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md + citacoes.json + fichas/ + unidades/*.unidades.json",
+      "criterio": "O mapa citacoes.json liga o rotulo do corpo a chave interna; confira se o rotulo corresponde a obra certa e se o ano bate com a referencia. Abra a ficha citada, localize a pagina declarada e verifique se o numero e o sujeito sao os da fonte. Esta frente ja teve caso de ancora apontando para ficha de OUTRA gaveta."
     },
     {
       "id": "Q3",
@@ -98,17 +99,25 @@
   ],
   "fontes": [
     {
+      "path": "docs/analyses/cupulas-geodesicas/citacoes.json",
+      "sha256": "f77fbe51fb9bdc21dc31485623018251ab220035de9c415daf10ab5fce1f06d8",
+      "bytes": 2889,
+      "papel": "OBJETO — mapa de citacao convencional para chave interna",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
       "path": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
-      "sha256": "14cfa4c2a4ab8b4e4798d6260f9cf553ba5495eab86ebe93dfc47a9dde54aa2e",
-      "bytes": 107748,
+      "sha256": "16464871751e39378b9b47cef8d2a813c690e68ba3b1f230b1bcd08313ecd94b",
+      "bytes": 130003,
       "papel": "OBJETO — edicao de leitura (o texto auditado)",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
-      "sha256": "dfbf00417c9ab3879db4004194f72f9ad7cdcf27e023ae515a1531efb52849fc",
-      "bytes": 130162,
+      "sha256": "c706b9903e13cff09753375da5ae602ef6939fb972a032d3e80b813eff1c3636",
+      "bytes": 154060,
       "papel": "OBJETO — peca HTML gerada do mesmo fonte",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -333,6 +342,30 @@
       "no_repositorio": false,
       "caminho_privado": "_privado/fontes-documentais/DOM-HAB-R1/_recuperados_20261130/P01-01_ICC_500_2020_Highlights_FEMA.pdf",
       "metodo": "registro_custodia_privada"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md",
+      "sha256": "9edb394516a6e4ae32d64aae4c604627d9003fe1fb5348bea307968033ce78de",
+      "bytes": 19280,
+      "papel": "INSTRUMENTO — proveniencia das fontes recuperadas e limites de cada uma",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md",
+      "sha256": "d6e9f0ab0a2db80571b0e80406c9b3d0a5b564791cb07dc1cac3a4f827b339f8",
+      "bytes": 5023,
+      "papel": "INSTRUMENTO — escopo medido da régua de conferência",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+      "sha256": "78a0ea45b386738e9a34da152c3847937e7660711727b9ffeeba2cae525b8b20",
+      "bytes": 1802,
+      "papel": "INSTRUMENTO — ponteiro de custódia das fontes desta rodada",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
     }
   ],
   "criterios": {
@@ -374,8 +407,8 @@
     "o merito das normas citadas (ISO, FEMA, ICC)"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO f8e6295d46a5febf7d6b3448e243f883e2cbd1ac: faca `git checkout f8e6295d46a5febf7d6b3448e243f883e2cbd1ac` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json` e leia o mais recente. Procurar o manifesto em f8e6295d encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO ff2419743e158407d38993feff75583a7538f02f: faca `git checkout ff2419743e158407d38993feff75583a7538f02f` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ff241974.json` e leia o mais recente. Procurar o manifesto em ff241974 encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
     "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo.",
     "5. Leia docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md de ponta a ponta.",
@@ -442,6 +475,66 @@
         "id": "F11",
         "status": "corrigido nesta rodada",
         "descricao": "A nota do glossario dizia 'o principio nao e original: a patente PI 9403412-5 usa bandagem e pad para o mesmo fim'. Reescrita: aquela patente e anterior e usa bandagem e pad, nao e a origem desta proposta, e o que este sistema acrescenta e o envelopamento e a vedacao interna."
+      },
+      {
+        "id": "F12",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto afirmava que a calota rasa tem superficie MAIOR que o hemisferio para o mesmo piso. E falso: A = pi(a^2+h^2), e com a base fixa baixar a altura baixa a area (275 m2 contra 349 m2 nesta patente). Corrigido, e saiu a conclusao que dependia do erro."
+      },
+      {
+        "id": "F13",
+        "status": "corrigido nesta rodada",
+        "descricao": "A abertura de 50% do ensaio coreano era descrita como 25% 'da cobertura'. Sao 25% da area circular PROJETADA de referencia, e nao da superficie curva da casca. Corrigido."
+      },
+      {
+        "id": "F14",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto usava 'amortecimento' para tres coisas diferentes e chegava a dizer que amortecimento nao era mensuravel, contradizendo a propria explicacao da histerese. Agora separa pressao de contato, rigidez, estabilidade do no e dissipacao de energia, e diz que o nao medido e esta conexao."
+      },
+      {
+        "id": "F15",
+        "status": "corrigido nesta rodada",
+        "descricao": "O valor de 4 MPa era atribuido a lignina isolada. A fonte mede cisalhamento interlaminar: 3,78 MPa de media em onze fatias, de 2,27 a 5,29 MPa (p. 52). Corrigido nas duas ocorrencias e no glossario, e a trinca deixou de ter causa unica."
+      },
+      {
+        "id": "F16",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto dizia que preencher a fissura devolvia continuidade mecanica, como se fosse validacao. Agora registra a operacao e a finalidade e declara que a recuperacao nao foi quantificada."
+      },
+      {
+        "id": "F17",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto afirmava que o conector de Piza era anterior a proposicao e, duas linhas depois, posterior. Reescrito separando publicacao do manual (2012), desenvolvimento do conector (desconhecido) e concepcao do autor (fim de 2012). O texto nao reivindica nem nega anterioridade."
+      },
+      {
+        "id": "F18",
+        "status": "corrigido nesta rodada",
+        "descricao": "A nota metodologica datava a concepcao em 2014, contra o corpo do texto. Agora separa o que e documentado do que e relato do autor, com a data aproximada declarada como aproximada."
+      },
+      {
+        "id": "F19",
+        "status": "corrigido nesta rodada",
+        "descricao": "A frase 'nao se patenteia o que nao tem ensaio' foi retirada. O texto distingue memorial descritivo, iniciativa de protecao, deposito e validacao."
+      },
+      {
+        "id": "F20",
+        "status": "corrigido nesta rodada",
+        "descricao": "O capitulo II foi reconstruido com a historia de campo: a primeira cupula que rachou e foi remendada, os dois icosaedros, a confeccao de 2013, a cupula de 2014 com 165 varas e cobertura de papelao, a inspecao de 2017 com oito varas rachadas, a cobertura que degradou, a intervencao de ferrocimento que o autor nao presenciou, e a separacao das quatro configuracoes. 'Oito anos de exposicao' saiu: sao oito anos de investigacao."
+      },
+      {
+        "id": "F21",
+        "status": "corrigido nesta rodada",
+        "descricao": "A edicao de leitura citava por chave interna de ficha. Agora cita por autor, ano e pagina, e o mapa vive em citacoes.json. O gate foi estendido para medir as duas formas, com autoteste que verifica que sem o mapa o veredito e SEM_MEDICAO."
+      },
+      {
+        "id": "F22",
+        "status": "corrigido nesta rodada",
+        "descricao": "O texto nao tinha o episodio de 2012 na Aldeia Maracanã, e a busca inicial declarou que a fonte nao existia. A fonte primaria existe no disco (bem-vindo.md do repositorio Takwara-Tech, sha256 d77adde6284df1f3, depositado no Zenodo com DOI 10.5281/zenodo.17229601) e foi incorporada em secao propria do capitulo II, com citacao e entrada ABNT. A lingua do nome e afirmacao do autor, nao do documento."
+      },
+      {
+        "id": "F23",
+        "status": "corrigido nesta rodada",
+        "descricao": "A conferencia de escopo mostrou que a regua media 14 das 35 obras citadas (101 de 133 citacoes). O texto passou a declarar isso na nota metodologica. Torres, citada de duas formas, foi unificada, e a citacao do levantamento de Vila Velha ganhou a pagina (p. 913) que faltava. As 19 obras sem arquivo de unidades seguem nao medidas, e o parecer as nomeia."
       }
     ]
   },
@@ -478,11 +571,11 @@
   ],
   "denominador": {
     "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA: uma obra pode ter PDF custodiado, extrato textual e ficha, e tres arquivos contam uma fonte.",
-    "fontes_no_manifesto": 28,
-    "no_repositorio": 15,
+    "fontes_no_manifesto": 32,
+    "no_repositorio": 19,
     "em_custodia_privada": 13,
     "por_metodo": {
-      "git_show_no_commit": 15,
+      "git_show_no_commit": 19,
       "registro_custodia_privada": 13
     },
     "o_que_conta_como_fonte": "obra cientifica ou normativa referenciada pelo texto do estado da arte ou pelas fichas",
@@ -495,14 +588,14 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json",
-    "commit_do_conteudo": "f8e6295d46a5febf7d6b3448e243f883e2cbd1ac",
+    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ff241974.json",
+    "commit_do_conteudo": "ff2419743e158407d38993feff75583a7538f02f",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },
-  "total_fontes": 28,
+  "total_fontes": 32,
   "fontes_por_metodo": {
-    "git_show_no_commit": 15,
+    "git_show_no_commit": 19,
     "registro_custodia_privada": 13
   },
   "nao_medido_declarado": {
