@@ -85,9 +85,11 @@ O livro oferece outra coisa, e ela vale. Define **sinergia** como o comportament
 
 Em julho de 2012 o Rio de Janeiro recebia a Rio+20, e a poucos quilômetros do encontro acontecia outra coisa. A **Aldeia Maracanã**, ocupação indígena num casarão do bairro, resistia à demolição do prédio para dar lugar ao estacionamento do estádio. Foi ali que eu propus um **domo geodésico de bambu** como símbolo da resistência — uma bola de futebol erguida com o material que a aldeia tinha à mão.
 
-O domo não era demonstração de engenharia. Era objeto político, e funcionou como tal. Diante do conselho indígena, presidido pelo **cacique Afonso Apurinã**, um ancião me deu o veredito depois de olhar em silêncio. **"Você agora Takwara Rapuy. Casa de Bambu."** Em tupi guarani, o nome que recebi ali quer dizer exatamente isso — casa de bambu. A casa do branco foi aceita como casa de índio, e é com esse nome que assino desde então (RESCK, 2025).
+O domo não era demonstração de engenharia. Era objeto político, e funcionou como tal. Diante do conselho indígena, presidido pelo **cacique Afonso Apurinã**, um ancião me deu o veredito depois de olhar em silêncio. **"Você agora Takwara Rapuy. Casa de Bambu."** O nome é tupi guarani, e quem situou o dialeto foi o próprio cacique. Naquela língua ele quer dizer exatamente o que o veredito disse — casa de bambu. A casa do branco foi aceita como casa de índio, e é com esse nome que assino desde então (RESCK, 2025).
 
 Pouco depois veio a política. O conselho aceitou uma indenização, a ocupação perdeu a disputa, e a estrutura que eu montava em **Jacarepaguá** começou a rachar, vara por vara. É daí que este capítulo começa, e não de um número. A fissura apareceu antes de qualquer outra coisa, e foi ela que me obrigou a olhar para a ligação.
+
+Vale dizer com que conexão aquela cúpula foi feita, porque a cronologia depende disso. Ela ainda era de **esticadores de cabo de aço**, ligação rígida, com **epóxi**. Não tinha poliuretano vegetal, e não tinha a semiflexível de cabo de aço, que viria depois, no fim de 2012. Foi a experiência com a ligação rígida que transferia carga — e não a distribuía — que abriu a pergunta que o resto deste capítulo persegue.
 
 ## A primeira cúpula rachou, e foi remendada
 
@@ -191,9 +193,9 @@ A segunda função pretendida é vedação mecânica: a arruela pressiona a pont
 
 O percurso descrito neste capítulo passou por quatro arranjos diferentes, e boa parte da confusão que se faz com esse tipo de sistema vem de tratá-los como um só. Vale nomeá-los.
 
-**As conexões rígidas das primeiras experiências.** É o ponto de partida, e é delas que veio a observação que abriu tudo.
+**As conexões rígidas das primeiras experiências.** O ponto de partida, e o domo da Aldeia Maracanã foi delas. Esticadores de cabo de aço e epóxi, sem poliuretano vegetal em parte alguma. É delas que veio a observação que abriu tudo.
 
-**A conexão semiflexível de cabo de aço.** Explorada nos dois icosaedros pequenos, com varas finas, sob o peso do próprio montador.
+**A conexão semiflexível de cabo de aço.** Explorada depois de 2012, nos dois icosaedros pequenos, com varas finas, sob o peso do próprio montador.
 
 **A configuração do domo de 2014.** Semiflexível, com o conjunto envolto em PU expansivo dentro de molde plástico, e **sem disco de borracha**.
 
