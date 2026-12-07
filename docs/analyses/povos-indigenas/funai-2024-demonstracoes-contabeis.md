@@ -19,7 +19,7 @@ regime_de_custodia: "documento publico de prestacao de contas; copia em custodia
 data_revisao: 2026-12-06
 responsavel_curadoria: Fabio Takwara
 ---
-# A FUNAI executou 707,8 milhões de reais em 2024, de 1,09 bilhão autorizado
+# A FUNAI pagou 707,8 milhões de reais em 2024, de 1,09 bilhão autorizado
 
 > **Síntese:** a dotação inicial da FUNAI em 2024 foi de 735.516.315,00 reais e a dotação atualizada chegou a
 > 1.085.839.595,00. As despesas empenhadas somaram 1.095.210.173,96 e as pagas, 707.781.547,63 (bloco, anexo do
@@ -64,6 +64,7 @@ trazer as prestações de contas correspondentes, que não estão neste corpus.
 
 ## 4. Por que serve ao eixo
 
-O argumento de que existe aparato caro e resultado escasso precisa de dois números, o do aparato e o do
-resultado. Este documento dá o primeiro com precisão contábil e órgão identificado. O segundo está no CIMI, com
-258 assassinatos em 2025. Os dois juntos permitem a frase que se sustenta, e sem eles a frase seria opinião.
+Este documento dá o gasto total da FUNAI em 2024 com precisão contábil e órgão identificado, e é só isso que
+ele dá. Não demonstra que o aparato é caro, porque caro exige comparação, e não demonstra resultado, porque
+resultado exige medição de entrega, que não está aqui. O que ele permite é a frase que declara o gasto e o órgão;
+qualquer juízo sobre suficiência desse gasto é do texto da peça, e precisa vir declarado como juízo.

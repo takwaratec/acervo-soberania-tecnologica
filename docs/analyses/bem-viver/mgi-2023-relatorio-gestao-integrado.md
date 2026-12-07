@@ -43,15 +43,18 @@ redução de estrutura.
   programação de aplicação no catálogo (p. 11 do relatório; índice 88 do PDF).
 - **c2** — O programa Conecta Gov.br gerou economia acumulada no período do PPA de 3,3 bilhões de reais (seção
   de transformação digital).
-- **c3** — O Processo Eletrônico Nacional alcança 126 instituições do governo federal e 14 estados (seção de resultados, índice 8 do PDF).
+- **c3** — O Processo Eletrônico Nacional alcança 126 instituições do governo federal e 14 estados (p. 9 do relatório; índice 8 do PDF).
 - **c4** — O relatório declara 90 por cento de todos os serviços digitalizáveis já digitalizados (seção de
   transformação digital).
-- **c5** — A expressão «inteligência artificial» não ocorre nenhuma vez no documento (contagem no texto extraído,
-  149 páginas).
-- **c6** — O relatório não apresenta a metodologia de cálculo da economia de 3,30 bilhões. A busca por
-  «metodologia» em páginas que também trazem «economia» não retorna nenhuma página (contagem no texto extraído).
-- **c7** — As expressões «custo de pessoal», «despesa de pessoal» e «servidores ativos» não ocorrem no documento
-  (contagem no texto extraído).
+- **c5** — A expressão «inteligência artificial» não ocorre nenhuma vez no documento. Contagem por busca literal
+  no texto extraído das 149 páginas, que tem 267.634 caracteres (registro de busca reproduzível: `fitz`, extração
+  de `get_text()` por página, `re.findall` case-insensitive; zero resultados).
+- **c6** — O relatório não apresenta a metodologia de cálculo da economia de 3,30 bilhões. Busca por
+  «metodologia» restrita às páginas que também contêm «economia» devolve conjunto vazio (mesmo método de extração;
+  zero páginas). A expressão «metodologia» aparece 14 vezes no documento, nenhuma delas na mesma página que
+  «economia».
+- **c7** — As expressões «custo de pessoal», «despesa de pessoal» e «servidores ativos» têm zero ocorrências cada
+  uma no texto extraído (mesmo método de busca; zero resultados para as três).
 
 **Denominadores.** Contagens feitas sobre o texto extraído da camada do PDF, que tem 267.634 caracteres. Termo
 que não aparece na camada pode existir em imagem, e o documento tem gráficos; por isso «zero ocorrências» vale
@@ -73,17 +76,19 @@ para o texto, não para os elementos gráficos.
 
 ## 4. Por que serve ao eixo, e o que ele traz de novo
 
-O argumento de que o avanço tecnológico não reduziu o aparato ganha aqui o seu lado mais interessante, que é o
-lado do próprio governo. **O órgão que dirige a transformação digital declara 3,3 bilhões de reais de economia
-produzida por integração de sistemas, e no mesmo documento não há uma linha sobre redução de estrutura nem sobre
-inteligência artificial.**
+O valor que o eixo procurava está aqui, e está como declaração do próprio órgão. **O MGI registra 3,3 bilhões de
+reais de economia acumulada atribuída à integração de sistemas e, no mesmo documento de 149 páginas, não há uma
+linha sobre redução de estrutura nem sobre inteligência artificial.**
 
-Isso sustenta uma formulação que a peça pode fazer sem inventar causa. A economia digital é declarada em reais, e
-o efeito dela sobre o tamanho da máquina não é declarado em lugar nenhum. O governo mede o ganho e não mede a
-contrapartida, e é essa assimetria que o artigo pode apontar.
+Isso sustenta uma formulação que a peça pode fazer sem inventar causa, e a formulação é sobre o registro, não
+sobre o resultado. O órgão registra o ganho que atribui à digitalização e não registra a contrapartida em
+estrutura. Se a economia declarada é real, é outra pergunta, e a ficha não a resolve.
+
+A assimetria é o que se pode afirmar com segurança, e ela é verificável por qualquer leitor com o PDF aberto:
+há um número de economia, e não há número de estrutura.
 
 O segundo achado é sobre a qualidade do número. A economia de 3,3 bilhões circula como fato em material de
-divulgação, e no documento que a produz não há metodologia. Cobrar a memória de cálculo do próprio órgão é mais
+divulgação, e no documento que a declara não há metodologia, nem período fechado, nem contrafactual. Cobrar a memória de cálculo do próprio órgão é mais
 forte que aceitá-la ou negá-la, porque devolve a discussão ao terreno verificável.
 
 ## 5. O que fica pendente

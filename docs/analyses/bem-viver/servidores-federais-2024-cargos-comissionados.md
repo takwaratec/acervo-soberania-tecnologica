@@ -18,6 +18,7 @@ natureza_da_evidencia: "microdado individual de servidor, com cargo, funcao comi
 regime_de_custodia: "base aberta do governo federal; copia em custodia privada do eixo, 82,3 MB"
 data_revisao: 2026-12-06
 responsavel_curadoria: Fabio Takwara
+nota_de_classificacao: "base de dado aberto, nao obra: nao tem autor nem pagina, e a contagem e recomputada e declarada na ficha. O tipo instrumento-de-pesquisa consta da taxonomia do validador (validate_frontmatter.py, TIPOS_DOCUMENTAIS) e foi escolhido por descrever o uso da base, porque a taxonomia nao tem tipo proprio para microdado. Excecao registrada aqui para nao passar por ficha de leitura."
 nota_de_arquivo: "base de dado, nao obra: nao tem autor nem pagina. A contagem e recomputada na ficha e o recibo declara o denominador"
 ---
 # 19.349 cargos comissionados e 68.741 funções comissionadas em dezembro de 2024

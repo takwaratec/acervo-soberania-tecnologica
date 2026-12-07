@@ -57,5 +57,6 @@ poder das plataformas, que ele reconhece ao descrever a tese que examina.
 
 O eixo vai tratar de aparato estatal, assessoria e desperdício tecnológico. Citar Varoufakis nesse ponto sem a
 crítica seria usar tese contestada como se fosse consenso. Com os dois, a peça pode dizer que existe uma leitura de
-que o capital se tornou renda de plataforma, e que essa leitura é disputada na literatura, o que é a posição
-honesta e a única que sobrevive a um parecer.
+que o capital se tornou renda de plataforma, e que essa leitura tem crítica publicada em revista com revisão por
+pares. O parecer não decide quem está certo, e a ficha também não: registra que a disputa existe e nomeia os dois
+lados.

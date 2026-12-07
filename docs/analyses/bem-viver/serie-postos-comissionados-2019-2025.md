@@ -18,6 +18,7 @@ natureza_da_evidencia: "microdado individual de servidor, com cargo, funcao comi
 regime_de_custodia: "cinco pacotes abertos do governo federal, 417 MB em custodia privada do eixo"
 data_revisao: 2026-12-06
 responsavel_curadoria: Fabio Takwara
+nota_de_classificacao: "base de dado aberto, nao obra: nao tem autor nem pagina, e a contagem e recomputada e declarada na ficha. O tipo instrumento-de-pesquisa consta da taxonomia do validador (validate_frontmatter.py, TIPOS_DOCUMENTAIS) e foi escolhido por descrever o uso da base, porque a taxonomia nao tem tipo proprio para microdado. Excecao registrada aqui para nao passar por ficha de leitura."
 nota_de_arquivo: "sha256 e o digest ordenado dos cinco pacotes; cada um tem o seu no MANIFESTO.json. Base de dado, nao obra. A contagem e a soma sao recomputadas na ficha; o recibo declara o denominador de cada competencia"
 ---
 # O aparato comissionado cresceu 78 por cento em seis anos e a folha cresceu em reais
@@ -63,10 +64,13 @@ tecnológico deveria aparecer nos números.
   verbas remuneratórias, com média de 15.490,92 por vínculo (Remuneração, 12/2024).
 - **c9** — Os 19.295 ocupantes de cargo comissionado somaram 416.843.587,76, média de 21.603,71 por vínculo, e os
   68.463 de função comissionada somaram 1.349.829.953,03, média de 19.716,20 (Remuneração, 12/2024).
-- **c10** — O ocupante de cargo comissionado recebe, em média, 39,4 por cento mais de verbas remuneratórias que o
+- **c10** — O ocupante de cargo comissionado recebe, em média, 39,5 por cento mais de verbas remuneratórias que o
   servidor sem posto comissionado, e o de função comissionada, 27,3 por cento mais (calculado de c8 e c9).
-- **c10b** — A soma das quatro categorias fecha exatamente em 8.218.012.447,18, o mesmo total de c7, o que
-  prova que nenhuma linha ficou fora da classificação (recomputado; fecha exato).
+- **c10b** — A quarta parcela são os 4.610 vínculos de outras gratificações, que somam 51.497.810,20
+  (Remuneração, 12/2024).
+- **c10c** — A soma das quatro categorias, 6.399.841.096,19 mais 416.843.587,76 mais 1.349.829.953,03 mais
+  51.497.810,20, fecha em 8.218.012.447,18, que é o total de c7, o que prova que nenhuma linha de remuneração
+  ficou fora da classificação (recomputado; fecha exato ao centavo).
 
 **Denominadores.** Contagem de vínculos, não de pessoas. Cinco competências de dezembro, não doze meses: os
 valores de dezembro incluem gratificação natalina e não podem ser multiplicados por doze para estimar o ano.
@@ -95,14 +99,19 @@ subestimado na exata medida em que eles não aparecem.
 
 ## 4. Por que serve ao eixo, e o que ela muda no argumento
 
-A pergunta que o artigo precisa responder é se o avanço tecnológico encolheu o aparato. Medida a série, a
-resposta é que **não encolheu**: o cargo comissionado cresceu 78,6 por cento em seis anos, contra queda de 0,4
-por cento no total de vínculos. É o dado mais forte que apareceu nesta rodada, e ele é desconfortável nos dois
-sentidos, porque não sustenta nem a tese do enxugamento automático nem a do simples desperdício.
+A série mede duas coisas ao mesmo tempo, e é isso que ela entrega. Primeiro, o estoque de postos comissionados
+cresceu 78,6 por cento em seis anos enquanto o total de vínculos caiu 0,4 por cento. Segundo, a camada de direção
+e assessoramento cresceu quatro vezes mais rápido que o corpo técnico no mesmo intervalo.
 
-Serve como base de uma pergunta melhor, que é a que o artigo pode fazer sem inventar causa. Se a máquina tinha
-ferramenta para fazer mais com menos gente, por que a camada de direção e assessoramento cresceu quatro vezes
-mais rápido que o corpo técnico. A base não responde. Ela torna a pergunta inevitável.
+A base não diz por que. Não mede produtividade, não mede substituição de trabalho por sistema, não mede se os
+postos novos fazem o trabalho dos anteriores. Ela registra que as duas coisas ocorreram juntas, e juntas não é
+causa. A atribuição à tecnologia, se a peça fizer, é tese do texto e precisa entrar como tese, não como achado
+desta ficha.
+
+O que a série autoriza é a pergunta, e a pergunta é forte o bastante para sustentar um artigo. Se havia
+ferramenta para fazer mais com menos gente, por que a camada de direção cresceu quatro vezes mais rápido que o
+corpo técnico. Quem responde é a peça, com o que tiver. A ficha só garante que os dois números são verdadeiros e
+conferíveis.
 
 ## 5. O que fica pendente
 
@@ -110,3 +119,16 @@ Extrair as competências intermediárias, de junho de cada ano, para separar efe
 a folha pelo IPCA para medir variação real. Identificar a natureza dos 9.537 postos de outras gratificações em
 2025. E, sobretudo, buscar a fonte que mede produtividade ou entregas por servidor, que não existe neste corpus
 e sem a qual a parte causal do argumento fica declarada como tese.
+
+## 6. Os cinco arquivos, com sha256 de cada um
+
+A ficha usa cinco competências. Cada pacote tem hash próprio, para que o leitor possa abrir exatamente o
+arquivo que sustenta cada linha da série.
+
+| competência | arquivo | bytes | sha256 |
+|---|---|---|---|
+| 2019-12 | `201912_Servidores_SIAPE.zip` | 85.361.679 | `1e92cffc91b31c67789e556f1acadf70…` |
+| 2021-12 | `202112_Servidores_SIAPE.zip` | 82.182.339 | `5d790b0d0a8460a67cb39a53191f9e91…` |
+| 2023-12 | `202312_Servidores_SIAPE.zip` | 81.076.976 | `d79f96fb99379e9904118f6e1d5550d0…` |
+| 2025-12 | `202512_Servidores_SIAPE.zip` | 84.410.295 | `1969b6871c162ecb11518cbf1c8b3343…` |
+| port-al | `portal-transparencia-servidores-siape-202412.zip` | 82.293.559 | `07b9504249e9140db1b6f413db3787b2…` |
