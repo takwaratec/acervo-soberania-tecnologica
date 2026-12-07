@@ -351,6 +351,22 @@
    "data": "2026-12-06",
    "motivo": "par substituido pelo de 4a5b902a: o objeto recebeu as secoes do abrigo emergencial e do bambu-dourado (Portaria IAP 125/2009) e a entrada de bibliografia correspondente. Recuperavel por git show.",
    "autorizacao": "FABIO — provocacao ao BAMBU-ESTRUTURAL incorporada, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4a5b902a",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4a5b902a.json",
+   "sha256": "341cae1b15a654c1b44f1fef17397a56347fbb393310f6535617f68b1c8d76c1",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 6ea9e548: o objeto recebeu a secao da Lei 12.484/2011 e do levantamento de Vila Velha, mais tres entradas de referencia. Recuperavel por git show.",
+   "autorizacao": "FABIO — lei do bambu e levantamentos de orgaos publicos, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4a5b902a",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4a5b902a.json",
+   "sha256": "437334c6b7036777967384b4dbcba48c6c68fec15fcbc88ee2d0fdefa12ba123",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 6ea9e548: o objeto recebeu a secao da Lei 12.484/2011 e do levantamento de Vila Velha, mais tres entradas de referencia. Recuperavel por git show.",
+   "autorizacao": "FABIO — lei do bambu e levantamentos de orgaos publicos, 2026-12-06"
   }
  ]
 }

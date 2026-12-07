@@ -32,7 +32,7 @@ Pasta: `docs/analyses/cupulas-geodesicas/`.
 | 6 | `unidades/` | 104 unidades semânticas; `_indice.json` traz o placar derivado |
 | 7 | `estado-da-arte.html` | a peça diagramada, gerada do `.md`; o rodapé traz o `sha256` do fonte |
 | 7b | `cupulas-edicao-de-leitura.html` | a edição de leitura diagramada, gerada do mesmo molde; rodapé sem a nota de auditoria |
-| 8 | `AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4a5b902a.json` | o selo vigente, sobre a edição de leitura: 29 objetos com bytes e `sha256`. A resposta de hashes é `AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4a5b902a.json`, do mesmo par. Os selos anteriores (`2b53814f` e `f8e6295d`) foram substituídos, cada um com ato de eliminação registrado; dois selos vivos fariam ler a rodada errada. |
+| 8 | `AUDITORIA_SOL_CUPULAS_MANIFEST_R1_6ea9e548.json` | o selo vigente, sobre a edição de leitura: 29 objetos com bytes e `sha256`. A resposta de hashes é `AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_6ea9e548.json`, do mesmo par. Os selos anteriores (`2b53814f` e `f8e6295d`) foram substituídos, cada um com ato de eliminação registrado; dois selos vivos fariam ler a rodada errada. |
 | 9 | `citacoes.json` | mapa entre a citação convencional do corpo (AUTOR, ano) e a chave interna da ficha; existe para o leitor não ver chave de sistema e para o gate continuar medindo |
 | 10 | `PEDIDO_AUDITORIA_EXTERNA_R2.md` | o pedido ao auditor externo: por onde começar, o que não está aqui e por quê, o que veta o avanço |
 
@@ -43,7 +43,7 @@ Pasta: `docs/analyses/cupulas-geodesicas/`.
 | "são 104 unidades, 97 PASS e 7 REVISAR" | arquivos individuais de unidade | `unidades/*.unidades.json` — o `_indice.json` é **derivado** deles, não digitado |
 | "a citação aponta para a página tal" | unidade com `pagina` e `texto_fonte` literal | `check_modalidade_prosa.py` mede: 123 âncoras, 52 na página exata, 44 na fonte, 27 sem unidade |
 | "esta obra diz o que o texto afirma" | ficha com citação transcrita | `fichas/<slug>.md` |
-| "o material não mudou depois de selado" | `alvo_commit` e hashes | manifesto; e `git diff --stat 4a5b902a..HEAD -- <objeto>` sai vazio |
+| "o material não mudou depois de selado" | `alvo_commit` e hashes | manifesto; e `git diff --stat 6ea9e548..HEAD -- <objeto>` sai vazio |
 
 **A cadeia é:** fonte primária → ficha com citação transcrita → portão de âncora → afirmação no texto.
 **A automação para na âncora.** O script conta e localiza; ele **não** decide se a fonte sustenta a
@@ -116,8 +116,8 @@ python3 docs/analyses/cupulas-geodesicas/check_modalidade_prosa.py \
 python3 docs/analyses/cupulas-geodesicas/regerar_indice_unidades.py \
   --indice docs/analyses/cupulas-geodesicas/unidades/_indice.json --check
 
-# o objeto selado e o publicado são o mesmo? (4a5b902a é o alvo do selo vigente)
-git diff --stat 4a5b902a..HEAD -- docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md \
+# o objeto selado e o publicado são o mesmo? (6ea9e548 é o alvo do selo vigente)
+git diff --stat 6ea9e548..HEAD -- docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md \
   docs/analyses/cupulas-geodesicas/fichas/ docs/analyses/cupulas-geodesicas/unidades/ \
   docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html
 ```
