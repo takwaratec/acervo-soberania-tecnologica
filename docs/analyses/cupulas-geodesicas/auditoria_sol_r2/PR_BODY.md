@@ -1,3 +1,15 @@
+---
+tipo_documental: instrumento-de-pesquisa
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+estado_documental: em-revisao-documental
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisao humana
+versao: 1
+data_revisao: 2026-12-07
+---
+
 # Cúpulas geodésicas — pacote da auditoria externa (Sol), rodada R2
 
 PR **de encaminhamento ao Sol**. Não é entrega de conteúdo novo: o conteúdo já está na `main` desde
