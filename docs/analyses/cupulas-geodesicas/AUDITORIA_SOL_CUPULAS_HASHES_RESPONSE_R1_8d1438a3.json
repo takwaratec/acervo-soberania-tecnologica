@@ -1,10 +1,10 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R3",
-  "commit_alvo": "ff2419743e158407d38993feff75583a7538f02f",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ff241974.json",
-  "sha256_do_manifesto": "52798a1c3bff193ef22c823af07315e8df45caa30b08dd693a2dc2e6e830fe8b",
-  "metodo": "Para os 19 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
+  "commit_alvo": "8d1438a3ac15f57a71d1d0fad4eb89e3035c6d82",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_8d1438a3.json",
+  "sha256_do_manifesto": "40306bfddc9a5de6d9c8428e366b882eefc8051cb0c94f6b89df0cae3a736dc2",
+  "metodo": "Para os 30 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
       "docs/analyses/cupulas-geodesicas/citacoes.json",
@@ -25,7 +25,18 @@
       "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md",
       "docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md",
       "docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md",
-      "docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json"
+      "docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+      "docs/analyses/cupulas-geodesicas/fichas/ostapiv-2018-cupulas-geodesicas-bambu.md",
+      "docs/analyses/cupulas-geodesicas/fichas/ostapiv-2020-estruturas-geodesicas-tirantes.md",
+      "docs/analyses/cupulas-geodesicas/fichas/rottke-2004-bamboo-dome-rwth.md",
+      "docs/analyses/cupulas-geodesicas/fichas/teles-2016-fuller-lild-pucrio.md",
+      "docs/analyses/cupulas-geodesicas/fichas/marinho-2013-pu-mamona-particulas-bambu.md",
+      "docs/analyses/cupulas-geodesicas/unidades/A09.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A10.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A11.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A12.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A13.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/_indice.json"
     ],
     "registro_custodia_privada": [
       "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
@@ -43,11 +54,11 @@
       "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md"
     ]
   },
-  "total_fontes": 32,
+  "total_fontes": 43,
   "fontes_sha256": {
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/citacoes.json": "f77fbe51fb9bdc21dc31485623018251ab220035de9c415daf10ab5fce1f06d8",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "16464871751e39378b9b47cef8d2a813c690e68ba3b1f230b1bcd08313ecd94b",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "c706b9903e13cff09753375da5ae602ef6939fb972a032d3e80b813eff1c3636",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "c95e90901800fc12edb376755c2437ed9aa4006edceea3888ed4dfe2e164027f",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "9a921f837e0c2a4040f07fc35b5bdf47c39445ee800e650303c7f486abd1984f",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md": "3f8ca95043b9385cf18966167475a36be438acfa428a99c3d075b6b71dac3c54",
@@ -74,9 +85,20 @@
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md": "9edb394516a6e4ae32d64aae4c604627d9003fe1fb5348bea307968033ce78de",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md": "2eefdc5e885d6f5c4ef0a3eda47f2b8082c919e2c0a4990acadb2074c9aa5d85",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md": "d6e9f0ab0a2db80571b0e80406c9b3d0a5b564791cb07dc1cac3a4f827b339f8",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json": "78a0ea45b386738e9a34da152c3847937e7660711727b9ffeeba2cae525b8b20"
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json": "5b4e5765a29597de422cf290395ac4cf1ee033c2380b35b62e0a4e773a472a68",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/ostapiv-2018-cupulas-geodesicas-bambu.md": "b1ed29d996b752b016609047be13663d910771f57beaf27dbffa59d5145e00cd",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/ostapiv-2020-estruturas-geodesicas-tirantes.md": "ea3acde87b9e3b9dc95ee00b408af31a080f3c0afce381b141a259a873b36188",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/rottke-2004-bamboo-dome-rwth.md": "89217fa686cf8d822753cc93a953d73e05898880573980d9444269749f3e593c",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/teles-2016-fuller-lild-pucrio.md": "c996762478972a6bd3068c4a922dc8fc0eaf1ba78613787b487ab3397578c2e7",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/marinho-2013-pu-mamona-particulas-bambu.md": "c2084a70a0c22a050eb14b4ece2b3e9b5d58823538f64fe9de293baa295f1f95",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A09.unidades.json": "150cb10a8f2f3a2a984157c39b1e4681cc268dfed49ba70880721c52116f1279",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A10.unidades.json": "53ad1adbc213ed57eb4fd33210c12deea9216996f9ba35df48f74fa26bf67dda",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A11.unidades.json": "b9a028d6aada801eaa18b47317df8d0cddcbe4e100429a9ab8322372ad4d8123",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A12.unidades.json": "8a2d1d3dbd196c14b4c220eae689fe2cfea6263a3ab2854eaa043bde761ebd2a",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A13.unidades.json": "f00071113401cd6fbcb503dabc936126d63957d4806aecd326e0b606cd28a3a1",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/_indice.json": "2c0ae7f254c00b544dfa88f090bb6797aa7b8bdf8c23d1e6bbd42782f2481635"
   },
-  "bytes_do_manifesto": 39598
+  "bytes_do_manifesto": 43961
 }

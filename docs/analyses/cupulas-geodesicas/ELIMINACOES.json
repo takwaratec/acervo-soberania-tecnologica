@@ -383,6 +383,22 @@
    "data": "2026-12-06",
    "motivo": "par substituido pelo de ff241974: o objeto recebeu a declaracao de alcance da conferencia, a correcao de Torres e da pagina de Vila Velha, e o pacote passou a cobrir o parecer de escopo e o ponteiro de custodia. Recuperavel por git show.",
    "autorizacao": "FABIO — conferencia de escopo e custodia, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ff241974",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ff241974.json",
+   "sha256": "52798a1c3bff193ef22c823af07315e8df45caa30b08dd693a2dc2e6e830fe8b",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de 8d1438a3: cinco obras obtidas, 26 unidades novas, dois erros corrigidos, e o pacote passou de 32 para 43 fontes (fichas e unidades entraram). Recuperavel por git show.",
+   "autorizacao": "FABIO — extracao das obras que faltavam, 2026-12-07"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_ff241974",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_ff241974.json",
+   "sha256": "d12b6292365f5ec59e1948702e145f21860f0788d5fe9d9047d62c16b02f867d",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de 8d1438a3: cinco obras obtidas, 26 unidades novas, dois erros corrigidos, e o pacote passou de 32 para 43 fontes (fichas e unidades entraram). Recuperavel por git show.",
+   "autorizacao": "FABIO — extracao das obras que faltavam, 2026-12-07"
   }
  ]
 }
