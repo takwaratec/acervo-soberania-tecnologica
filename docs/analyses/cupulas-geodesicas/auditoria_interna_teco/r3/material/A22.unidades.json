@@ -1,0 +1,82 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A22_Harries_2022_Manual_ISO22156",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "e485fc674fce7434718364711a7749df4b86563c78829bd9481efa5b9b4bd86b",
+  "texto_extraido_sha256": "1f895ca51f81be5eae93cb14d4b504e702bf14e08929e69d090f78194cb165d1",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 188,
+  "nota_de_paginacao": "a numeracao impressa do manual e a do PDF menos 11"
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "unidades": [
+  {
+   "id": "A22-U01",
+   "pagina": 100,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "7.8.3 Determining characteristic joint properties",
+   "texto_fonte": "5th percentile characteristic value expressed with 75% confidence. Characteristic stiffnesses, Kek, are defined as mean value expressed with 75% confidence. Discussion of the calculation of characteristic values is given in Appendix A3.3. Conducting joint test programmes having large sample sizes (n > 30) are typically impractical. ISO 166707.20 recommends that a minimum of six replicate specimens should be tested. W",
+   "papel_semantico": "NORMA_APLICADA",
+   "sujeito": "manual (IStructE/ISO)",
+   "verbo": "são definidas",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "capacidade característica da ligação",
+    "valores": [
+     "percentil 5",
+     "75% de confiança"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "percentil 5 / 75%"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O que o capítulo pode citar. NÃO há 48,5% nem 14% neste documento — foram retirados do capítulo."
+  },
+  {
+   "id": "A22-U02",
+   "pagina": 170,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Exemplo 10 — 20 ligações ensaiadas",
+   "texto_fonte": "115N Factuator,max,k = 693N Job No. 3 Sheet 1 of 16 Drawing No: Made by: IStructE Checked by: Date: 30.09.2025 Component: Project: Example 3: T-joint capacity using two methods Figure 10.6: Test arrangement and details of T-shaped connection",
+   "papel_semantico": "EXEMPLO_DE_PROJETO",
+   "sujeito": "manual",
+   "verbo": "(calculado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "capacidades características no escoamento e no máximo",
+    "valores": [
+     20,
+     115,
+     693
+    ],
+    "unidade": "N",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "percentil 5 / 75%"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "20 ligações: 115 N no escoamento contra 693 N no máximo. Mostra a redução que a norma impõe, com números próprios."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A22-U01: o manual NÃO contém os 48,5% e 14% citados no capítulo; saíram do texto.",
+   "A22-U02: o exemplo do manual (115 N contra 693 N) ilustra a mesma lógica de redução, com outros valores."
+  ]
+ }
+}

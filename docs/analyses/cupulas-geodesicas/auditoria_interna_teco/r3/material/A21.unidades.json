@@ -1,0 +1,80 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A21_Torres_2021_Domos_Desplegables_Tese",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "b6d63743bb1af6d71771e78c9fb167cabc06e35c453fbb7797a22ec3e061c65a",
+  "texto_extraido_sha256": "e47ad3fd17ed7981abd4672bba0f084dc2604ba2eb84019a4b1036dbfe806140",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 641,
+  "nota_de_paginacao": "pagina impressa = pagina do PDF + 1"
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "unidades": [
+  {
+   "id": "A21-U01",
+   "pagina": 490,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "10.5 Domo Bambú — 10.5.1 Concepto",
+   "texto_fonte": "barras de bambú como material principal para las barras de los módulos de tijeras, con el objetivo de lograr estructuras desplegables con materiales sostenibles (figura 10.38). Su desarrollo y fabricación se realizo gracias al apoyo de: - Bambusa Estudio - Especialistas en Diseño de Estructuras y Decoración con Bambú [103]. - Ateneu de Fabricació Ciutat Meridiana [100]. - Y el laboratorio de fabricación CAD-CAM de la",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autora",
+   "verbo": "propõe",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "material do protótipo",
+    "valores": [
+     "barras de bambu nos módulos de tesoura",
+     "estruturas desdobráveis"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Confere: cap. 10.5, p. 490 impressa (PDF p. 489)."
+  },
+  {
+   "id": "A21-U02",
+   "pagina": 491,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "10.5.1 — duas fases",
+   "texto_fonte": "dos fases, una primera fase que comprende la realización de un modelo a una escala menor, con barras de madera de sección circular, que se enfatiza en estudiar la geometría, el proceso de despliegue y la viabilidad de las conexiones entre componentes. Y una segunda fase que implementa las barras de bambú y conexiones realizadas a medida con impresión 3D, en un nuevo modelo a mayor escala. 10.5.2 Búsqueda de la forma - modelo físico en madera Como se describe anteriormente, para el desarrollo del domo en bambú se inicia con un primer modelo en madera que representa a escala, un acercamiento a l",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autora",
+   "verbo": "descreve",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "sequência do protótipo",
+    "valores": [
+     "1a fase: madeira, seção circular",
+     "2a fase: bambu e conexões impressas em 3D"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Primeiro madeira, depois bambu com conexões 3D — exatamente o que o capítulo diz."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A21-U01: p. 490 impressa; o intervalo 'p. 489-490' do capítulo cobre os dois trechos. Confirmado."
+  ]
+ }
+}

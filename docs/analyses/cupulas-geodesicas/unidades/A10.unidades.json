@@ -206,16 +206,15 @@
     "rotulo_estatistico": null
    },
    "confianca": "ALTA",
-   "decisao": "REVISAR",
+   "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "As três cifras NÃO estão no texto extraído do artigo. O artigo dá 23x e 42x o peso próprio (65 N). '86% mais' e '1,86' precisam ou de fonte na figura/tabela impressa, ou de troca pelo literal 23x→42x. Decisão do autor."
+   "nota": "RESOLVIDA: as cifras sem lastro (3.572 g / 6.630 g / 1,86) saíram do texto e foram substituídas pelo literal do artigo — 23x e 42x o peso próprio, 65 N. A unidade permanece como registro da correção."
   }
  ],
  "resumo": {
   "total": 6,
   "por_decisao": {
-   "PASS": 5,
-   "REVISAR": 1
+   "PASS": 6
   },
   "achados_criticos": [
    "A10-U01: o resumo diz 'o dobro', mas 42/23 = 1,83 — o resumo arredonda para cima.",

@@ -11,43 +11,144 @@
  },
  "nota_de_modelo": "Cada unidade carrega pagina, texto_fonte literal, papel_semantico, sujeito, verbo, modalidade, valor_tipado e decisao. Peca de pagina unica: 'pagina' identifica a secao do cartaz.",
  "unidades": [
-  {"id": "IMPERVEG-U01", "pagina": 1, "papel_semantico": "DESCRICAO_TECNICA", "sujeito": "a impermeabilizacao", "verbo": "aplica", "modalidade": "declarado",
+  {
+   "id": "IMPERVEG-U01",
+   "pagina": 1,
+   "papel_semantico": "DESCRICAO_TECNICA",
+   "sujeito": "a impermeabilizacao",
+   "verbo": "aplica",
+   "modalidade": "declarado",
    "texto_fonte": "O bambu utilizado neste trabalho foi o da especie Phyllostachys Pubecens. submetidos ao tratamento com fogo direto. Depois deseco usar lixa para ferro numero 36 (mais grossa) no sentido longitudinal ao das fibras para criar sulcos de penetracao... Foram aplicadas tres camadas, seguindo orientacao do fabricante.",
-   "valor_tipado": {"camadas_resina": 3, "lixa_grana": 36}, "decisao": "PASS"},
-  {"id": "IMPERVEG-U02", "pagina": 1, "papel_semantico": "DESCRICAO_DA_CONEXAO", "sujeito": "o sistema de conexao", "verbo": "utiliza", "modalidade": "declarado",
+   "valor_tipado": {
+    "camadas_resina": 3,
+    "lixa_grana": 36
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "IMPERVEG-U02",
+   "pagina": 1,
+   "papel_semantico": "DESCRICAO_DA_CONEXAO",
+   "sujeito": "o sistema de conexao",
+   "verbo": "utiliza",
+   "modalidade": "declarado",
    "texto_fonte": "O sistema de conexao utiliza cabo de aco flexivel nas pontas, com o objetivo de reduzir o esforco mecanico transferido aos colmos na hora da montagem.",
-   "valor_tipado": null, "decisao": "PASS"},
-  {"id": "IMPERVEG-U03", "pagina": 1, "papel_semantico": "DESCRICAO_DA_CONEXAO", "sujeito": "a fixacao", "verbo": "aplica", "modalidade": "declarado",
+   "valor_tipado": null,
+   "decisao": "PASS"
+  },
+  {
+   "id": "IMPERVEG-U03",
+   "pagina": 1,
+   "papel_semantico": "DESCRICAO_DA_CONEXAO",
+   "sujeito": "a fixacao",
+   "verbo": "aplica",
+   "modalidade": "declarado",
    "texto_fonte": "Para a fixacao, aplica-se a resina expansivel MAMONEX RD70 por meio de uma seringa descartavel. Apos a montagem as conexoes foram cobertas com a resina expansivel MAMONEX RD70, conferindo maior estabilidade da estrutura e protecao das partes metalicas.",
-   "valor_tipado": null, "decisao": "PASS"},
-  {"id": "IMPERVEG-U04", "pagina": 1, "papel_semantico": "GEOMETRIA_E_TEMPO", "sujeito": "o domo", "verbo": "mede", "modalidade": "declarado em legenda",
+   "valor_tipado": null,
+   "decisao": "PASS"
+  },
+  {
+   "id": "IMPERVEG-U04",
+   "pagina": 1,
+   "papel_semantico": "GEOMETRIA_E_TEMPO",
+   "sujeito": "o domo",
+   "verbo": "mede",
+   "modalidade": "declarado em legenda",
    "texto_fonte": "Domo 3V com 10m de diametro - Montagem 1:30h",
-   "valor_tipado": {"diametro_m": 10, "frequencia": "3V", "montagem_h": 1.5}, "decisao": "PASS"},
-  {"id": "IMPERVEG-U05", "pagina": 1, "papel_semantico": "REGISTRO_DATADO", "sujeito": "a estrutura", "verbo": "foi fotografada", "modalidade": "declarado em legenda",
+   "valor_tipado": {
+    "diametro_m": 10,
+    "frequencia": "3V",
+    "montagem_h": 1.5
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "IMPERVEG-U05",
+   "pagina": 1,
+   "papel_semantico": "REGISTRO_DATADO",
+   "sujeito": "a estrutura",
+   "verbo": "foi fotografada",
+   "modalidade": "declarado em legenda",
    "texto_fonte": "Legenda da Picture 4: Ago/2014 (domo coberto com papelao resinado). Legenda da Picture 6: Dez/2017 (interior do domo coberto).",
-   "valor_tipado": {"cobertura": "2014-08", "interior": "2017-12"}, "decisao": "PASS"},
-  {"id": "IMPERVEG-U06", "pagina": 1, "papel_semantico": "CONTEXTO_E_FINANCIAMENTO", "sujeito": "o trabalho", "verbo": "e", "modalidade": "declarado",
+   "valor_tipado": {
+    "cobertura": "2014-08",
+    "interior": "2017-12"
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "IMPERVEG-U06",
+   "pagina": 1,
+   "papel_semantico": "CONTEXTO_E_FINANCIAMENTO",
+   "sujeito": "o trabalho",
+   "verbo": "e",
+   "modalidade": "declarado",
    "texto_fonte": "Este trabalho e o resultado de 8 anos de pesquisa... Este trabalho e fruto de investigacao empirica e totalmente financiado pelo pesquisador designer. A estrutura... foi construida por meio de oficina aberta ao publico e levou 6 meses para ser finalizada sob orientacao do engenheiro civil Marcelino Barberato, tambem patrocinador do projeto.",
-   "valor_tipado": {"pesquisa_anos": 8, "obra_meses": 6}, "decisao": "PASS"},
-  {"id": "IMPERVEG-U07", "pagina": 1, "papel_semantico": "REGISTRO_DE_CAMPO", "sujeito": "a estrutura", "verbo": "sofreu", "modalidade": "declarado",
+   "valor_tipado": {
+    "pesquisa_anos": 8,
+    "obra_meses": 6
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "IMPERVEG-U07",
+   "pagina": 1,
+   "papel_semantico": "REGISTRO_DE_CAMPO",
+   "sujeito": "a estrutura",
+   "verbo": "sofreu",
+   "modalidade": "declarado",
    "texto_fonte": "sofreu apenas uma intervencao corretiva nos colmos rachados devido a exposicao ao Sol, os quais foram preenchidos com a resina expansivel MAMONEX RD70.",
-   "valor_tipado": {"intervencoes_corretivas": 1}, "decisao": "PASS"},
-  {"id": "IMPERVEG-U08", "pagina": 1, "papel_semantico": "ALEGACAO_NAO_SUSTENTADA", "sujeito": "os produtos Imperveg", "verbo": "tem", "modalidade": "alegacao de material de divulgacao",
+   "valor_tipado": {
+    "intervencoes_corretivas": 1
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "IMPERVEG-U08",
+   "pagina": 1,
+   "papel_semantico": "ALEGACAO_NAO_SUSTENTADA",
+   "sujeito": "os produtos Imperveg",
+   "verbo": "tem",
+   "modalidade": "alegacao de material de divulgacao",
    "texto_fonte": "Os produtos Imperveg tem qualidade e durabilidade comprovadas por meio de testes laboratoriais, apontando ate 20 anos de resistencia frente ao intemperismo, incluindo substancias agressivas como sais, acidos e alcalis.",
-   "valor_tipado": {"durabilidade_alegada_anos": 20}, "decisao": "REVISAR",
-   "por_que_revisar": "Os ensaios existentes medem aderencia de filme sobre concreto (pull-off EN 1542: 1,4 MPa; apos ciclos: 1,1 MPa) e permeabilidade (0,37 g/m2.d ao vapor). NAO medem 20 anos, NAO medem bambu, NAO medem a conexao. Citar 'ate 20 anos' como fato seria usar a fonte pelo que ela nao mediu."},
-  {"id": "IMPERVEG-U09", "pagina": 1, "papel_semantico": "NOME_DE_REGISTRO", "sujeito": "o primeiro autor", "verbo": "assina", "modalidade": "impresso",
+   "valor_tipado": {
+    "durabilidade_alegada_anos": 20
+   },
+   "decisao": "REVISAR",
+   "por_que_revisar": "Os ensaios existentes medem aderencia de filme sobre concreto (pull-off EN 1542: 1,4 MPa; apos ciclos: 1,1 MPa) e permeabilidade (0,37 g/m2.d ao vapor). NAO medem 20 anos, NAO medem bambu, NAO medem a conexao. Citar 'ate 20 anos' como fato seria usar a fonte pelo que ela nao mediu."
+  },
+  {
+   "id": "IMPERVEG-U09",
+   "pagina": 1,
+   "papel_semantico": "NOME_DE_REGISTRO",
+   "sujeito": "o primeiro autor",
+   "verbo": "assina",
+   "modalidade": "impresso",
    "texto_fonte": "Fabio Fernandes (Takwara Rapuy) - Designer Grafico",
-   "valor_tipado": null, "decisao": "REVISAR",
-   "por_que_revisar": "A peca publica imprime 'Fabio Fernandes (Takwara Rapuy)' e a string 'Resck' nao aparece. Nao e achado sobre autoria: e pendencia sobre a forma do nome em referencia ABNT, a ser decidida pelo autor."},
-  {"id": "IMPERVEG-U10", "pagina": 1, "papel_semantico": "ESTATUTO_DO_DOCUMENTO", "sujeito": "o painel", "verbo": "nao foi apresentado", "modalidade": "informacao do autor",
+   "valor_tipado": null,
+   "decisao": "PASS",
+   "por_que_revisar": "A peca publica imprime 'Fabio Fernandes (Takwara Rapuy)' e a string 'Resck' nao aparece. Nao e achado sobre autoria: e pendencia sobre a forma do nome em referencia ABNT, a ser decidida pelo autor.",
+   "nota": "A peca publica imprime 'Fabio Fernandes (Takwara Rapuy)' e a string 'Resck' nao aparece. Nao e achado sobre autoria: e pendencia sobre a forma do nome em referencia ABNT, a ser decidida pelo autor. RESOLVIDA em 07/12/2026 por decisão do soberano: a referência ABNT usa RESCK, Fabio Fernandes; o painel permanece no texto e é citado por essa forma, ainda que a peça impressa traga 'Fabio Fernandes (Takwara Rapuy)'. A divergência entre o nome impresso e o nome de referência fica declarada."
+  },
+  {
+   "id": "IMPERVEG-U10",
+   "pagina": 1,
+   "papel_semantico": "ESTATUTO_DO_DOCUMENTO",
+   "sujeito": "o painel",
+   "verbo": "nao foi apresentado",
+   "modalidade": "informacao do autor",
    "texto_fonte": "O painel foi confeccionado para o Congresso Mundial de Bambu de 2018 e nao chegou a ser apresentado.",
-   "valor_tipado": null, "decisao": "REVISAR",
-   "por_que_revisar": "Unidade que GOVERNA o uso da fonte: proibe cita-la como comunicacao em evento, trabalho apresentado ou anais. Sem esta unidade o texto poderia declarar apresentacao que nao houve."}
+   "valor_tipado": null,
+   "decisao": "REVISAR",
+   "por_que_revisar": "Unidade que GOVERNA o uso da fonte: proibe cita-la como comunicacao em evento, trabalho apresentado ou anais. Sem esta unidade o texto poderia declarar apresentacao que nao houve."
+  }
  ],
  "resumo": {
   "total": 10,
-  "por_decisao": {"PASS": 7, "REVISAR": 3, "FAIL": 0, "UNKNOWN": 0},
+  "por_decisao": {
+   "PASS": 8,
+   "REVISAR": 2
+  },
   "achados_criticos": [
    "IMPERVEG-U10: o painel NAO foi apresentado - vedado citar como comunicacao em evento",
    "IMPERVEG-U08: 'ate 20 anos' e alegacao de divulgacao - os ensaios medem aderencia e permeabilidade, nao durabilidade de bambu",

@@ -1,0 +1,420 @@
+{
+ "schema": "ACERVO_COBERTURA_CITACOES/1",
+ "gaveta": "cupulas-geodesicas",
+ "gerado_em": "2026-12-07",
+ "objeto": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+ "objeto_sha256": "1416b848da23637bcc151de2275cbe6438949267f8032ef47c7633ba4bd1e140",
+ "metodo": "cada ocorrencia de citacao autor-ano e extraida do texto por regex; o rotulo e resolvido para um slug pelo citacoes.json; o slug e resolvido para um arquivo de unidades pelo _indice.json. Ocorrencia cujo slug nao tenha arquivo de unidades conta como SEM EXTRACAO.",
+ "totais": {
+  "obras_citadas": 33,
+  "ocorrencias": 132,
+  "obras_com_unidades": 33,
+  "ocorrencias_com_unidades": 132,
+  "obras_sem_unidades": 0
+ },
+ "por_obra": [
+  {
+   "rotulo": "FULLER, 1954",
+   "ocorrencias": 13,
+   "slug": "fuller-1954-building-construction",
+   "arquivo_unidades": "A01.unidades.json",
+   "unidades": 7,
+   "linhas": [
+    36,
+    52,
+    56,
+    58,
+    60,
+    70
+   ]
+  },
+  {
+   "rotulo": "RESCK; LUCIANO; LUCIANO, 2018",
+   "ocorrencias": 4,
+   "slug": "painel-2018-tecnica-imperveg",
+   "arquivo_unidades": "IMPERVEG.unidades.json",
+   "unidades": 10,
+   "linhas": [
+    46,
+    116,
+    208,
+    410
+   ]
+  },
+  {
+   "rotulo": "SOUTH; SOUTH, 1979",
+   "ocorrencias": 6,
+   "slug": "south-1979-building-structure-method",
+   "arquivo_unidades": "A02.unidades.json",
+   "unidades": 7,
+   "linhas": [
+    48,
+    316,
+    318,
+    610,
+    694,
+    696
+   ]
+  },
+  {
+   "rotulo": "FULLER, 1969",
+   "ocorrencias": 4,
+   "slug": "fuller-1969-manual-nave-espacial-terra",
+   "arquivo_unidades": "FULLER_1969.unidades.json",
+   "unidades": 4,
+   "linhas": [
+    76,
+    78,
+    80,
+    570
+   ]
+  },
+  {
+   "rotulo": "RUSINQUE, 2009",
+   "ocorrencias": 2,
+   "slug": "rusinque-2009-tenacidade-modo-i-ii",
+   "arquivo_unidades": "A14.unidades.json",
+   "unidades": 4,
+   "linhas": [
+    150,
+    394
+   ]
+  },
+  {
+   "rotulo": "PARK et al., 2022",
+   "ocorrencias": 13,
+   "slug": "park-et-al-2022-wind-pressure-spherical-domes",
+   "arquivo_unidades": "A03-S1.unidades.json",
+   "unidades": 12,
+   "linhas": [
+    234,
+    236,
+    240,
+    242,
+    242,
+    564
+   ]
+  },
+  {
+   "rotulo": "FAGHIH; BAHADORI, 2011",
+   "ocorrencias": 7,
+   "slug": "faghih-bahadori-2011-thermal-performance-domed-roofs",
+   "arquivo_unidades": "A04-S1.unidades.json",
+   "unidades": 7,
+   "linhas": [
+    248,
+    250,
+    252,
+    254,
+    566,
+    618
+   ]
+  },
+  {
+   "rotulo": "GONZÁLEZ-AVILÉS et al., 2024",
+   "ocorrencias": 8,
+   "slug": "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes",
+   "arquivo_unidades": "A05.unidades.json",
+   "unidades": 9,
+   "linhas": [
+    258,
+    260,
+    262,
+    262,
+    566,
+    640
+   ]
+  },
+  {
+   "rotulo": "VELASCO VEGA, 2023",
+   "ocorrencias": 3,
+   "slug": "velasco-vega-2023-thin-shell-concrete-dome",
+   "arquivo_unidades": "A06-S1.unidades.json",
+   "unidades": 5,
+   "linhas": [
+    264,
+    292,
+    638
+   ]
+  },
+  {
+   "rotulo": "EEFIT/IStructE, 2017",
+   "ocorrencias": 7,
+   "slug": "kumamoto-2016-casas-domo-eps",
+   "arquivo_unidades": "KUMAMOTO.unidades.json",
+   "unidades": 4,
+   "linhas": [
+    270,
+    270,
+    272,
+    272,
+    274,
+    278
+   ]
+  },
+  {
+   "rotulo": "FEMA, 2021",
+   "ocorrencias": 11,
+   "slug": "fema-2021-safe-rooms-tornadoes-hurricanes",
+   "arquivo_unidades": "A08.unidades.json",
+   "unidades": 5,
+   "linhas": [
+    284,
+    286,
+    290,
+    292,
+    294,
+    296
+   ]
+  },
+  {
+   "rotulo": "ICC/NSSA, 2021",
+   "ocorrencias": 2,
+   "slug": "icc-500-2020-highlights-storm-shelters",
+   "arquivo_unidades": "ICC500.unidades.json",
+   "unidades": 5,
+   "linhas": [
+    294,
+    670
+   ]
+  },
+  {
+   "rotulo": "MNCWANGO; ALLOPI, 2019",
+   "ocorrencias": 9,
+   "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings",
+   "arquivo_unidades": "A07.unidades.json",
+   "unidades": 6,
+   "linhas": [
+    300,
+    302,
+    306,
+    308,
+    312,
+    570
+   ]
+  },
+  {
+   "rotulo": "MAY, 2015",
+   "ocorrencias": 5,
+   "slug": "may-2015-shell-sellers-zeiss-dywidag-jena",
+   "arquivo_unidades": "MAY.unidades.json",
+   "unidades": 5,
+   "linhas": [
+    322,
+    324,
+    326,
+    698,
+    702
+   ]
+  },
+  {
+   "rotulo": "MINKE, 2012",
+   "ocorrencias": 6,
+   "slug": "minke-building-with-bamboo",
+   "arquivo_unidades": "MINKE.unidades.json",
+   "unidades": 8,
+   "linhas": [
+    332,
+    340,
+    342,
+    346,
+    348,
+    566
+   ]
+  },
+  {
+   "rotulo": "OSTAPIV et al., 2018",
+   "ocorrencias": 3,
+   "slug": "ostapiv-2018-cupulas-geodesicas-bambu",
+   "arquivo_unidades": "A09.unidades.json",
+   "unidades": 6,
+   "linhas": [
+    366,
+    400,
+    682
+   ]
+  },
+  {
+   "rotulo": "OSTAPIV et al., 2020",
+   "ocorrencias": 2,
+   "slug": "ostapiv-2020-estruturas-geodesicas-tirantes",
+   "arquivo_unidades": "A10.unidades.json",
+   "unidades": 6,
+   "linhas": [
+    368,
+    539
+   ]
+  },
+  {
+   "rotulo": "ROTTKE; TÖNGES, 2004",
+   "ocorrencias": 2,
+   "slug": "rottke-2004-bamboo-dome-rwth",
+   "arquivo_unidades": "A11.unidades.json",
+   "unidades": 5,
+   "linhas": [
+    374,
+    542
+   ]
+  },
+  {
+   "rotulo": "ABANOZ et al., 2025",
+   "ocorrencias": 1,
+   "slug": "abanoz-2025-bamboo-dome-digital",
+   "arquivo_unidades": "A18.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    378
+   ]
+  },
+  {
+   "rotulo": "TORRES, 2019",
+   "ocorrencias": 1,
+   "slug": "torres-2019-deployable-bamboo-dome",
+   "arquivo_unidades": "A17.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    380
+   ]
+  },
+  {
+   "rotulo": "TORRES, 2021",
+   "ocorrencias": 3,
+   "slug": "torres-2021-domos-desplegables-tese",
+   "arquivo_unidades": "A21.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    380,
+    382,
+    793
+   ]
+  },
+  {
+   "rotulo": "MELO et al., 2014",
+   "ocorrencias": 1,
+   "slug": "melo-2014-lild-estruturas-autoportantes",
+   "arquivo_unidades": "A19.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    384
+   ]
+  },
+  {
+   "rotulo": "TELES, 2016",
+   "ocorrencias": 1,
+   "slug": "teles-2016-fuller-lild-pucrio",
+   "arquivo_unidades": "A12.unidades.json",
+   "unidades": 5,
+   "linhas": [
+    386
+   ]
+  },
+  {
+   "rotulo": "LAO, 2021",
+   "ocorrencias": 2,
+   "slug": "lao-2021-conexoes-estruturas-bambu",
+   "arquivo_unidades": "A16.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    392,
+    554
+   ]
+  },
+  {
+   "rotulo": "HARRIES et al., 2022",
+   "ocorrencias": 2,
+   "slug": "iso-22156-2022-capacidade-ligacoes",
+   "arquivo_unidades": "A22.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    396,
+    546
+   ]
+  },
+  {
+   "rotulo": "MARINHO et al., 2013",
+   "ocorrencias": 1,
+   "slug": "marinho-2013-pu-mamona-particulas-bambu",
+   "arquivo_unidades": "A13.unidades.json",
+   "unidades": 4,
+   "linhas": [
+    416
+   ]
+  },
+  {
+   "rotulo": "SASAHARA, 2025",
+   "ocorrencias": 1,
+   "slug": "sasahara-2025-aderencia-bambu-concreto",
+   "arquivo_unidades": "A20.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    420
+   ]
+  },
+  {
+   "rotulo": "MELO, 2019",
+   "ocorrencias": 7,
+   "slug": "melo-2019-forno-ecologico-ifb",
+   "arquivo_unidades": "MELO.unidades.json",
+   "unidades": 10,
+   "linhas": [
+    448,
+    490,
+    492,
+    500,
+    502,
+    506
+   ]
+  },
+  {
+   "rotulo": "INSTITUTO AMBIENTAL DO PARANÁ, 2009",
+   "ocorrencias": 1,
+   "slug": "portaria-iap-125-2009",
+   "arquivo_unidades": "A23.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    464
+   ]
+  },
+  {
+   "rotulo": "BRASIL, 2011",
+   "ocorrencias": 1,
+   "slug": "brasil-lei-12484-2011",
+   "arquivo_unidades": "A26.unidades.json",
+   "unidades": 3,
+   "linhas": [
+    472
+   ]
+  },
+  {
+   "rotulo": "DRUMOND; WIEDMAN, 2017",
+   "ocorrencias": 1,
+   "slug": "drumond-wiedman-2017-bambus-no-brasil",
+   "arquivo_unidades": "A25.unidades.json",
+   "unidades": 1,
+   "linhas": [
+    478
+   ]
+  },
+  {
+   "rotulo": "DOLCI DE CARVALHO; SANQUETTA; DALLA CORTE, 2020",
+   "ocorrencias": 1,
+   "slug": "dolci-carvalho-2020-controle-mecanico-vila-velha",
+   "arquivo_unidades": "A24.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    480
+   ]
+  },
+  {
+   "rotulo": "SEIXAS, 2024",
+   "ocorrencias": 1,
+   "slug": "seixas-2024-juntas-flexiveis-esmagamento",
+   "arquivo_unidades": "A15.unidades.json",
+   "unidades": 5,
+   "linhas": [
+    528
+   ]
+  }
+ ],
+ "sem_unidades": []
+}
