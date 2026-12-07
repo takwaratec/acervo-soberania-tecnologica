@@ -1,10 +1,10 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R3",
-  "commit_alvo": "47eb8c4a5c2b377031df31bb2584fc4dcc27857d",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_47eb8c4a.json",
-  "sha256_do_manifesto": "7b33c8b763deeb8d8d5251086e2bd9d4668f3c273477a95b42292632569bae3b",
-  "metodo": "Para os 31 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
+  "commit_alvo": "bb8c3eca6cd32cea6f309c3a62c30301a24098f4",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_bb8c3eca.json",
+  "sha256_do_manifesto": "c331d7c3a12b3ad315bda2074d2911f5d6aa3530c7370add83e3394c8034e3ea",
+  "metodo": "Para os 43 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
       "docs/analyses/cupulas-geodesicas/citacoes.json",
@@ -37,7 +37,19 @@
       "docs/analyses/cupulas-geodesicas/unidades/A12.unidades.json",
       "docs/analyses/cupulas-geodesicas/unidades/A13.unidades.json",
       "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
-      "docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json"
+      "docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A15.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A16.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A17.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A18.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A19.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A20.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A21.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A22.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A23.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A24.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A25.unidades.json",
+      "docs/analyses/cupulas-geodesicas/unidades/A26.unidades.json"
     ],
     "registro_custodia_privada": [
       "docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md",
@@ -55,11 +67,11 @@
       "docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md"
     ]
   },
-  "total_fontes": 44,
+  "total_fontes": 56,
   "fontes_sha256": {
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/citacoes.json": "f77fbe51fb9bdc21dc31485623018251ab220035de9c415daf10ab5fce1f06d8",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "49e268af09f4a149ae1c1026e9e64874bc982ea091af18818d821d941039f4ff",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "409fc7c0b9a512be651c2291d2748ec57bb4998ac9dd4bac73083cbadd8d1bc7",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "a36f338032c6f310b573e9888a5191500ad7a9bd7e7e86c59f42812921a3a878",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "0080e1485d8a4c29ca581e036f985070b48bdddc9f4860b43cc5c0acca306cb8",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md": "3f8ca95043b9385cf18966167475a36be438acfa428a99c3d075b6b71dac3c54",
@@ -88,7 +100,7 @@
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md": "42a317cfa56f18c935e40b190abb7cb4fb19040fbca5dcd05ba2a7d90af1645e",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md": "8fbc2c7c8d3de414bc4879cf00d48aabd6c68f152a637f802ea11a46c6db51f6",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json": "87246322981ef859dd217e50295dc9b2cd41d01dc2442c2bddfdbdb71acd38c6",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json": "fb9560d03afe605d21d029c65eee37e6aa4b3682d67af2a1cbf0bf498122f732",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/ostapiv-2018-cupulas-geodesicas-bambu.md": "b1ed29d996b752b016609047be13663d910771f57beaf27dbffa59d5145e00cd",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/ostapiv-2020-estruturas-geodesicas-tirantes.md": "ea3acde87b9e3b9dc95ee00b408af31a080f3c0afce381b141a259a873b36188",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/rottke-2004-bamboo-dome-rwth.md": "89217fa686cf8d822753cc93a953d73e05898880573980d9444269749f3e593c",
@@ -99,8 +111,20 @@
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A11.unidades.json": "b9a028d6aada801eaa18b47317df8d0cddcbe4e100429a9ab8322372ad4d8123",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A12.unidades.json": "8a2d1d3dbd196c14b4c220eae689fe2cfea6263a3ab2854eaa043bde761ebd2a",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A13.unidades.json": "f00071113401cd6fbcb503dabc936126d63957d4806aecd326e0b606cd28a3a1",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/_indice.json": "b48af73582ad1058962eda5d2a7c014e0b8b6196d365873fc7246925437df7ae",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json": "d13ac6cd077f0f891e5f471d51353559280d5f02c29bfc24b84bfac23adf2ed1"
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/_indice.json": "dcde4d3ede3d4626321da3b16cb7ce8524347e8469b45c3993316919992cf48f",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json": "d13ac6cd077f0f891e5f471d51353559280d5f02c29bfc24b84bfac23adf2ed1",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A15.unidades.json": "15ff1c22e8e15d395f25dd1e32656a6ab7d4264ac81d004212981368f55ef1db",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A16.unidades.json": "e212696f4946afb82229d89e59dee09be5bc2d2f977798e98a1d62029c795ab1",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A17.unidades.json": "cc00b97b59e77eee5a557362f540452f7779b7700530269b84d49e50d3c820cd",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A18.unidades.json": "7e202c92b9b8b4da76e8a6e62a8ff324c98239b84f32e12f27e1daf7855c809b",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A19.unidades.json": "3211e257d007d25c0f632a7bd1512c37deb6a3b3d34e66fc683e879b31e49398",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A20.unidades.json": "47936a98dd2c47ed3928f0e09b338ebaaa7a5eb32ba5e0e9f21af1bea97eca89",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A21.unidades.json": "11baab5b3c8a8dd59cf44636d5555ecfecc999015597be42ca983682b4416d13",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A22.unidades.json": "4039f7d3ff0a821ce1293dc6f7133c52e636c08265f05a6917e87ab352dbf1ed",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A23.unidades.json": "815f0edff3204ebe9c09a4bf8c4b8e2c4a2e219efdfe8e2663f9c12113818243",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A24.unidades.json": "aca04db58a45906c7c753e30c4aecb9d1197b824f6649fcfbaf661dcc7fa2cce",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A25.unidades.json": "65832e01f133699eeed9711c3f78b3f649b65f815cacf6f2fbf9d88f3714759d",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/unidades/A26.unidades.json": "eb8408f807fa2897b6c01f91bf12ec7b35a9d51cd7b8039de3c2dc23cfe7ecd6"
   },
-  "bytes_do_manifesto": 45414
+  "bytes_do_manifesto": 50434
 }

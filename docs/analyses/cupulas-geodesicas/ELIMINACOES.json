@@ -431,6 +431,22 @@
    "data": "2026-12-07",
    "motivo": "par substituido pelo de 47eb8c4a: FONTES_ADICIONAIS passou a declarar que o arquivo 'original' do Rusinque tem 14 paginas e nao contem a p. 52, e que a citacao de pagina vale contra o integral declarado na ficha.",
    "autorizacao": "FABIO — rastreio do 3,78 MPa, 2026-12-07"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_47eb8c4a",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_47eb8c4a.json",
+   "sha256": "7b33c8b763deeb8d8d5251086e2bd9d4668f3c273477a95b42292632569bae3b",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de bb8c3eca: treze lacunas fechadas, 12 unidades novas, quatro erros corrigidos, e o pacote passou de 44 para 56 fontes. Recuperavel por git show.",
+   "autorizacao": "FABIO — zero lacuna, 2026-12-07"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_47eb8c4a",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_47eb8c4a.json",
+   "sha256": "01a7d8e00fd1c036a84c6b538f297af4c5b9871ffda0c96899d0a1306afa3cb7",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de bb8c3eca: treze lacunas fechadas, 12 unidades novas, quatro erros corrigidos, e o pacote passou de 44 para 56 fontes. Recuperavel por git show.",
+   "autorizacao": "FABIO — zero lacuna, 2026-12-07"
   }
  ]
 }
