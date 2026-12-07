@@ -12,9 +12,9 @@
   "RESENHA_NAO_CITAVEL": "binário é resenha da obra, não a obra — não citável por página"
  },
  "totais": {
-  "fichas": 148,
-  "CITAVEL": 51,
-  "CUSTODIADO_SEM_ANCORA": 30,
+  "fichas": 151,
+  "CITAVEL": 52,
+  "CUSTODIADO_SEM_ANCORA": 32,
   "SEM_CUSTODIA_DECLARADA": 66,
   "RESENHA_NAO_CITAVEL": 1
  },
@@ -57,6 +57,18 @@
   },
   {
    "gaveta": "soberania-social",
+   "arquivo": "free-et-al-2014-mogno-idade-diametro.md",
+   "titulo": "Management implications of long-term tree growth and mortality rates: a modeling study of big-leaf mahogany (Swietenia macrophylla) in the Brazilian Amazon",
+   "ano": "2014",
+   "classe": "CITAVEL",
+   "ancoras": 10,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/madeira-bambu-politica-2026-12-06/free-et-al-2014-mogno-idade-diametro.pdf",
+   "sha256": "9595c97cddd50c2307ebbd1f65548c12a8995c418546ae0f5d2fd9c9e58d5a54",
+   "sha_confere": true,
+   "arquivo_paginas": "9"
+  },
+  {
+   "gaveta": "soberania-social",
    "arquivo": "furtado-1959-formacao-economica-do-brasil.md",
    "titulo": "Formação Econômica do Brasil",
    "ano": "1959",
@@ -93,6 +105,18 @@
   },
   {
    "gaveta": "soberania-social",
+   "arquivo": "in-ibama-07-2003-mogno.md",
+   "titulo": "Instrução Normativa IBAMA nº 7, de 22 de agosto de 2003 — PMFS com mogno",
+   "ano": "2003",
+   "classe": "CUSTODIADO_SEM_ANCORA",
+   "ancoras": 0,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/madeira-bambu-politica-2026-12-06/in-ibama-07-2003-mogno.pdf",
+   "sha256": "c7c19643fd18b4d56c0666b523f651e6638893229f548b5ff544a7cfcf2fc2e5",
+   "sha_confere": true,
+   "arquivo_paginas": "9"
+  },
+  {
+   "gaveta": "soberania-social",
    "arquivo": "in-mma-05-2006-pmfs.md",
    "titulo": "Instrução Normativa MMA nº 5, de 11 de dezembro de 2006 — PMFS na Amazônia Legal",
    "ano": "2006",
@@ -126,6 +150,18 @@
    "sha256": "35119875b20400ec9443bde45813c804d6bcab129d1bbf38e44e09335b1adc41",
    "sha_confere": true,
    "arquivo_paginas": "242"
+  },
+  {
+   "gaveta": "soberania-social",
+   "arquivo": "jordao-ac-censo-2022-esgoto.md",
+   "titulo": "Jordão (AC) no Censo 2022: esgotamento sanitário domicílio por domicílio, a partir dos agregados municipais do IBGE",
+   "ano": "2026",
+   "classe": "CUSTODIADO_SEM_ANCORA",
+   "ancoras": 0,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/madeira-bambu-politica-2026-12-06/ibge-censo2022-agregados-municipios-dom2.xlsx",
+   "sha256": "2777896ed11719ec681c0f4f95b6176b31f9d72f709477ed32fcd2adaeee0211",
+   "sha_confere": true,
+   "arquivo_paginas": "1"
   },
   {
    "gaveta": "soberania-social",
