@@ -4,6 +4,9 @@
  "nota": "Correspondencia entre a citacao convencional usada no corpo do texto e a chave interna da ficha ou do instrumento. A chave e o rotulo que o leitor ve; o valor e a chave interna. Existe para que o leitor leia (MINKE, 2012, p. 62) e o gate continue medindo a ancora contra a unidade.",
  "mapa": {
   "ABANOZ et al., 2025": "abanoz-2025-bamboo-dome-digital",
+  "BRASIL, 2011": "brasil-lei-12484-2011",
+  "DOLCI DE CARVALHO; SANQUETTA; DALLA CORTE, 2020": "dolci-carvalho-2020-controle-mecanico-vila-velha",
+  "DRUMOND; WIEDMAN, 2017": "drumond-wiedman-2017-bambus-no-brasil",
   "EEFIT/IStructE, 2017": "kumamoto-2016-casas-domo-eps",
   "FAGHIH; BAHADORI, 2011": "faghih-bahadori-2011-thermal-performance-domed-roofs",
   "FEMA, 2021": "fema-2021-safe-rooms-tornadoes-hurricanes",

@@ -389,9 +389,7 @@ O LILD merece registro próprio, porque é a linhagem brasileira que liga Fuller
 
 A literatura de conexão de bambu, fora das cúpulas, sustenta a hipótese deste texto — **e o que se transfere é o mecanismo, não o número**. Nenhum dos estudos abaixo ensaiou nó de cúpula geodésica; todos ensaiaram ligação de bambu em outra geometria.
 
-O primeiro mecanismo é a física do colmo sob aperto. A ligação rígida aperta um colmo que **incha e retrai** com a umidade, e o aperto de janeiro não é o de julho (INSTITUTO AMBIENTAL DO PARANÁ. **Portaria nº 125, de 7 de agosto de 2009**: reconhece a Lista Oficial de Espécies Exóticas Invasoras para o Estado do Paraná, estabelece normas de controle e dá outras providências. Curitiba: IAP, 2009. 15 p. Anexos 1 e 2, p. 8 (*Phyllostachys aurea*, Categoria I). [documento oficial consultado em PDF · sha256 do arquivo verificado]
-
-LAO, 2021, p. 3). É a mesma razão que explica a trinca de sol descrita no capítulo II, e ela é a favor da semiflexibilidade.
+O primeiro mecanismo é a física do colmo sob aperto. A ligação rígida aperta um colmo que **incha e retrai** com a umidade, e o aperto de janeiro não é o de julho (LAO, 2021, p. 3). É a mesma razão que explica a trinca de sol descrita no capítulo II, e ela é a favor da semiflexibilidade.
 
 O segundo é a concentração de tensão no furo. O furo vira trinca que corre ao longo das fibras, governada pelo cisalhamento interlaminar da matriz, medido em **3,78 MPa** de média e de **2,27 a 5,29 MPa** na dispersão das onze fatias (RUSINQUE, 2009, p. 52).
 
@@ -461,13 +459,29 @@ Nada disso está demonstrado. É a hipótese desta pesquisa, e a distância entr
 
 ## A invasora que é estoque: o caso do bambu-dourado
 
-O Rio Grande do Sul e Santa Catarina concentram os eventos que mais destroem casas no Brasil, e concentram também, no mesmo território e nos estados vizinhos, um estoque de material que ninguém mediu.
+O Rio Grande do Sul e Santa Catarina concentram os eventos que mais destroem casas no Brasil, e concentram também, no mesmo território e nos estados vizinhos, um estoque de material que não tem inventário em escala de território. Há medições pontuais, e elas são o começo da resposta — não o fim.
 
 O **bambu-dourado**, *Phyllostachys aurea*, é nativo da China e foi introduzido no Brasil como ornamental e como fornecedor de vara. Fora de casa, ele forma aglomerados que excluem outras espécies e ocupa o solo com rizoma de remoção difícil. No Paraná, o Instituto Ambiental do Paraná reconheceu a **Lista Oficial de Espécies Exóticas Invasoras** pela **Portaria IAP nº 125, de 7 de agosto de 2009** (INSTITUTO AMBIENTAL DO PARANÁ, 2009, p. 3, 8), e classificou a espécie na **Categoria I** — e a portaria define a Categoria I, no artigo 3º, como *"espécies que não devem ser cultivadas ou criadas ficando seu uso em qualquer uma das formas não permitido"*. O parágrafo único do mesmo artigo abre uma exceção, e ela é a chave: o IAP *poderá permitir* criação ou cultivo **para fins de pesquisa científica, mediante autorização ambiental**.
 
 A contradição precisa ser dita em voz alta, porque ela é o nó do problema e não um detalhe jurídico. Se o uso em qualquer forma é vedado, o colmo colhido num terreno invadido não pode virar vara de cúpula sem autorização. E se a erradicação é obrigatória, alguém tem de pagar por ela — o poder público, ou o proprietário. Transformar a erradicação em colheita com finalidade social e científica é o caminho que o próprio parágrafo único prevê, mas ele não se percorre por conta própria. Passa por autorização, e a autorização passa por projeto com responsável técnico.
 
 Aqui, portanto, a cadeia produtiva e a norma ambiental não se alinham sozinhas. Alinhá-las é trabalho institucional, e não retórica de sustentabilidade. Existe o material em estoque não mensurado, existe a técnica que o aproveita, existe a população que precisa de emprego e a população que precisa de abrigo. Falta a peça que transforma disponibilidade em permissão, e essa peça tem nome: autorização, protocolo de ensaio e responsabilidade técnica declarada.
+
+## O que a lei manda fazer com o estoque que já existe
+
+A **Lei nº 12.484, de 8 de setembro de 2011**, instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, e ela diz uma coisa que muda o enquadramento deste capítulo. O artigo 2º destina os incentivos ao **manejo sustentado das formações nativas** e ao cultivo voltado à produção de colmos, à extração de brotos e à **obtenção de serviços ambientais**, e valoriza o bambu como ativo ambiental de promoção do desenvolvimento socioeconômico regional (BRASIL, 2011).
+
+A diretriz do artigo 3º, inciso III, é ainda mais específica. Ela manda desenvolver polos de manejo, cultivo e beneficiamento **nas regiões de maior ocorrência de estoques naturais**, em regiões cuja produção agrícola se baseia em **unidades familiares** e no entorno de centros geradores de tecnologia. O artigo 5º completa com o que interessa aqui — incentivar a pesquisa aplicada, incentivar o cultivo e a utilização pela agricultura familiar e firmar parcerias com entidades públicas e privadas.
+
+Ou seja, a política nacional não é uma política de monocultura. É uma política de **manejo do que já existe**, com a agricultura familiar dentro, e o serviço ambiental reconhecido como produto. Um levantamento dos estoques espontâneos de bambu, feito com metodologia e publicado, é o primeiro instrumento dessa política e também o que falta para dimensionar a cadeia.
+
+Duas realidades do país precisam ser separadas. A primeira é a **floresta nativa de bambu da Amazônia Sul-Ocidental**, que engloba parte do Amazonas e a maior parte do Acre, com grandes concentrações de *Guadua*, e que a Embrapa descreve como uma das maiores florestas nativas de bambu do planeta (DRUMOND; WIEDMAN, 2017). Não é material de cúpula — é outro gênero, com outra geometria de colmo e outro comportamento —, e este texto não o trata como se fosse. É estoque, e o estoque é a razão pela qual a política existe.
+
+A segunda são as **infestações de bambu-dourado em unidades de conservação**, e aqui há medição. No **Parque Estadual de Vila Velha**, no Paraná, um experimento comparou cinco tratamentos mecânicos — corte e abandono, corte com enxadão, corte com lona plástica, grade niveladora e testemunha — em blocos casualizados com quatro repetições. Depois de 120 dias, a redução média foi de **84% no número de colmos, 92% na área basal, 91% no volume e 90% na biomassa**. E a conclusão dos autores é o dado mais importante para quem pensa em aproveitamento: os tratamentos mecânicos foram eficazes para reduzir, e **não foram suficientes para erradicar** (DOLCI DE CARVALHO; SANQUETTA; DALLA CORTE, 2020).
+
+É exatamente esse resultado que sustenta a proposta deste capítulo. Se o controle mecânico derruba 90% da biomassa e não erradica, o material cortado existe em quantidade e a erradicação exige retorno. Um programa que colha esse colmo, transforme em componente construtivo e volte ao mesmo talhão no ciclo seguinte não substitui o controle: **é o controle, com um produto no lugar do resíduo**. E transfere renda para quem faz o serviço, que é a mesma população que a lei manda incluir.
+
+O que falta é o que sempre falta. Um **inventário em escala de território**, com metodologia comparável entre unidades, para saber quanto há. Protocolo de ensaio dos componentes feitos com esse material, porque *Phyllostachys* e *Guadua* não se comportam igual e a cúpula ensaiada com um não é a cúpula do outro. E o enquadramento do serviço ambiental, para que a colheita com fim de controle seja reconhecida como tal. Nenhuma das três é descoberta científica. As três são trabalho institucional, e as três dependem de alguém com competência para assinar embaixo.
 
 ## O forno: o gargalo que ninguém filma
 
@@ -706,6 +720,12 @@ A patente de 1954 teve o mesmo destino e está na bibliografia deste texto seten
 > ABNT NBR 6023:2018. Obras citadas neste texto. As que constituem registro do próprio autor — memoriais, painéis e descrição de dispositivo — estão identificadas como tal no corpo do texto; as demais são literatura de terceiro.
 ABANOZ, Berna; GRUNWALD, Gregor; BHAT, Vasanth K.; ACHARYA, Sudhir. Bamboo dome: tradition meets digital manufacturing. **ICCAUA Proceedings Journal**, v. 8, p. 262-268, dez. 2025. DOI 10.38027/ICCAUA2025EN0383.
 
+BRASIL. **Lei nº 12.484, de 8 de setembro de 2011**. Dispõe sobre a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu e dá outras providências. Brasília: Presidência da República, 2011. Publicada no DOU de 9 set. 2011.
+
+DOLCI DE CARVALHO, Marilia do Carmo; SANQUETTA, Carlos Roberto; DALLA CORTE, Ana Paula. Efeitos do controle mecânico sobre *Phyllostachys aurea* Carr. ex A. & C. Rivière no Parque Estadual de Vila Velha – PR. **Ciência Florestal**, Santa Maria, v. 30, n. 3, 2020. DOI: 10.5902/1980509837089.
+
+DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (ed.). **Bambus no Brasil**: da biologia à tecnologia. Brasília: Embrapa, 2017.
+
 EEFIT/IStructE. **The 2016 Kumamoto earthquakes**: report of the EEFIT mission. [S.l.]: EEFIT; IStructE, 2017. 99 p. Relatório de campo, com oito pesquisadores e quatro colaboradores japoneses.
 
 FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed roofs. In: WORLD RENEWABLE ENERGY CONGRESS, 2011, Linköping. **Anais eletrônicos**. Linköping: Linköping University Electronic Press, 2011. p. 1946-1953. DOI 10.3384/ecp110571946.
@@ -725,6 +745,8 @@ GONZÁLEZ-AVILÉS, Ángel Benigno; PÉREZ-CARRAIÑANA, Carlos; GALIANO-GARRIGÓS
 HARRIES, Kent A.; ROGERS, Chase; BRANCACCIO, Matthew. Bamboo joint capacity determined by ISO 22156 'complete joint testing' provisions. **Advances in Bamboo Science**, [S.l.], v. 1, art. 100003, 2022. DOI 10.1016/j.bamboo.2022.100003.
 
 INTERNATIONAL CODE COUNCIL (ICC); NATIONAL STORM SHELTER ASSOCIATION (NSSA). **Highlights of ICC 500-2020**: ICC/NSSA standard for the design and construction of storm shelters. Washington: ICC, 2021. Resumo da norma.
+
+INSTITUTO AMBIENTAL DO PARANÁ. **Portaria nº 125, de 7 de agosto de 2009**: reconhece a Lista Oficial de Espécies Exóticas Invasoras para o Estado do Paraná, estabelece normas de controle e dá outras providências. Curitiba: IAP, 2009. 15 p. Anexos 1 e 2, p. 8 (*Phyllostachys aurea*, Categoria I). [documento oficial consultado em PDF · sha256 do arquivo verificado]
 
 LAO, Hange. Connections for bamboo structures. **IOP Conference Series: Earth and Environmental Science**, [S.l.], v. 783, art. 012028, 2021. DOI 10.1088/1755-1315/783/1/012028.
 
