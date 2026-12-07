@@ -367,6 +367,22 @@
    "data": "2026-12-06",
    "motivo": "par substituido pelo de 6ea9e548: o objeto recebeu a secao da Lei 12.484/2011 e do levantamento de Vila Velha, mais tres entradas de referencia. Recuperavel por git show.",
    "autorizacao": "FABIO — lei do bambu e levantamentos de orgaos publicos, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_6ea9e548",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_6ea9e548.json",
+   "sha256": "8e3430c37391e0e175375c315e922dfb0081af35fa79d6bd3503a6000cb9d8cf",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ff241974: o objeto recebeu a declaracao de alcance da conferencia, a correcao de Torres e da pagina de Vila Velha, e o pacote passou a cobrir o parecer de escopo e o ponteiro de custodia. Recuperavel por git show.",
+   "autorizacao": "FABIO — conferencia de escopo e custodia, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_6ea9e548",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_6ea9e548.json",
+   "sha256": "a0aa2b705d0e71add215d43528dd0d00e0d61c7c4eb5be020a4516e88518c292",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ff241974: o objeto recebeu a declaracao de alcance da conferencia, a correcao de Torres e da pagina de Vila Velha, e o pacote passou a cobrir o parecer de escopo e o ponteiro de custodia. Recuperavel por git show.",
+   "autorizacao": "FABIO — conferencia de escopo e custodia, 2026-12-06"
   }
  ]
 }
