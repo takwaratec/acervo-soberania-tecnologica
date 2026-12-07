@@ -1,0 +1,1448 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 01a25282-81b6-7850-b6e7-613e78417804
+--------
+user
+FOCO — TERCEIRA PASSADA, SO AS DUAS FICHAS QUE FICARAM EM FAIL
+
+Na segunda passada voce deu PASS em FUNAI, Gane e Servidores 12/2024, e FAIL em duas. As duas correcoes foram
+feitas. Confira apenas essas duas.
+
+BINARIOS (dentro deste checkout, legiveis)
+  _privado/fontes-documentais/bem-viver-2026-12-06/mgi-rgi-2023.pdf                       149 p.
+  _privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip
+
+FICHA 1 — docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md
+  Seu bloqueio: um registro de remuneracao sem correspondencia no Cadastro, com quatro componentes somando zero,
+  nao estava declarado, e a regra de juncao nao estava escrita.
+  Correcao feita: paragrafo "Regra de juncao, para a contagem ser reproduzivel" declarando que a juncao e por
+  Id_SERVIDOR_PORTAL, que prevalece a primeira ocorrencia quando o id aparece em mais de um orgao, que o Cadastro
+  de 12/2024 tem 608.442 ids distintos contra 746.358 linhas, e que o registro sem correspondencia e unico, tem id
+  vazio e componentes zerados, e foi classificado como sem posto sem alterar total nenhum.
+  Verifique: a regra que esta escrita reproduz o que o CSV mostra? O registro e mesmo um so? A contagem de 413.135
+  se reproduz com essa regra?
+
+FICHA 2 — docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md
+  Seu bloqueio: a secao 4 afirmava que nao havia linha nem numero sobre reducao de estrutura, quando o relatorio
+  traz 20.871 autorizacoes de ingresso, 6.640 vagas do CPNU e intencao de reduzir fragmentacao de carreiras.
+  Correcao feita: a afirmacao ampla foi removida. As claims c8 a c11 foram acrescentadas com os numeros de
+  recomposicao da forca de trabalho, a sintese foi reescrita e a secao 4 passou a dizer que o relatorio mede a
+  economia E declara recomposicao de pessoal, sem relacionar as duas coisas. A secao 3 ganhou tres limites novos:
+  nao somar 20.871 a 6.640, nao tratar fluxo de entradas como estoque, e nao afirmar intencao de reduzir quadros.
+  Verifique: os numeros de c8, c9, c10 e c11 estao impressos nas paginas declaradas? A secao 4 agora respeita a
+  secao 3? Restou alguma afirmacao ampla que a fonte nao sustenta?
+
+SAIDA: PASS ou FAIL para cada uma das duas, com o valor da fonte ao lado do valor da ficha. Se as duas passarem,
+diga PASS nas duas e encerre. Nao invente defeito novo para parecer rigoroso; se algo estiver correto, diga que
+esta correto.
+
+2026-12-07T21:56:55.755220Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+codex
+Vou conferir somente essas duas fichas, seguindo a governança do repositório e confrontando os números com os PDFs/CSV indicados. Também vou usar a skill de evidências para estruturar o resultado com valores da fonte e da ficha.
+exec
+/bin/zsh -lc 'cat /Users/fabiotakwara/.codex/skills/cade-a-evidencia/SKILL.md && cat AGENTS_BASE.md && cat AGENTS_LOCAL.md && cat GOVERNANCA_VERSION.yaml && cat REPOSITORY_PROFILE.yaml && cat GOVERNANCA_DOCUMENTAL.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 0ms:
+---
+name: cade-a-evidencia
+description: "Demonstre o que foi verificado numa entrega, quais evidências mostram que ela funciona e como podemos coletar evidências. Se a pessoa pedir primeiro a melhor forma de pedir, responda só com a formulação."
+---
+
+Como você pode demonstrar pra mim que tudo que desenvolvemos foi verificado e de fato funciona? Quais são as evidências disso? E qual seria a melhor forma de coletarmos evidências pra isso?
+<!--
+ARQUIVO GERENCIADO CENTRALMENTE
+
+Origem: takwaratec/mentoria-takwara
+Caminho de origem: governanca/base/AGENTS_BASE.md
+Versão: 1.0.0
+Commit de origem: <sha-do-commit-mestre>
+Última sincronização: 2026-07-31
+
+Não editar diretamente neste repositório.
+Proponha alterações no repositório mestre.
+-->
+
+# AGENTS_BASE.md — Governança comum do ecossistema Takwara
+
+## Leitura obrigatória
+
+Antes de executar qualquer tarefa, leia nesta ordem:
+
+1. `AGENTS.md` (índice de precedência);
+2. `AGENTS_BASE.md` (este arquivo — regras comuns);
+3. `AGENTS_LOCAL.md` (regras específicas deste repositório);
+4. `GOVERNANCA_VERSION.yaml`;
+5. `REPOSITORY_PROFILE.yaml`;
+6. documentos específicos indicados por `AGENTS_LOCAL.md`.
+
+## Precedência
+
+Em caso de conflito, aplicar:
+
+1. segurança, privacidade, direitos e integridade;
+2. governança central;
+3. governança local;
+4. instruções específicas da tarefa;
+5. convenções implícitas.
+
+Regras locais podem ampliar controles, mas não podem reduzir:
+
+- revisão humana;
+- rastreabilidade;
+- segurança;
+- proteção de dados;
+- direitos autorais;
+- exigência de pull request;
+- bloqueio de publicação automática.
+
+## Princípios gerais
+
+- Honestidade técnica: nunca inflar TRL nem apresentar como aplicado o que é laboratorial.
+- Atribuição correta: cada autor com seu crédito; nada fabricado.
+- Evidência pública: só artigos com DOI e literatura pública como evidência. Documentos internos nunca são citados como prova.
+- Linguagem clara: sem termos metafóricos internos em textos públicos.
+- Nunca fabricar citações, autoria, DOI, ISBN, ISSN ou resultados.
+- Nunca criar fichas científicas sem autor e identificadores identificados.
+- Nunca publicar fichas com seções vazias.
+- Sempre alertar o usuário sobre dados faltantes antes de prosseguir.
+
+## Autoridade dos agentes
+
+Agentes podem:
+
+- analisar;
+- sugerir;
+- criar arquivos candidatos;
+- executar testes autorizados;
+- abrir branches;
+- abrir pull requests;
+- produzir relatórios.
+
+Agentes não podem, salvo autorização explícita:
+
+- fazer merge em `main`;
+- publicar;
+- excluir fontes raras;
+- alterar segredos;
+- modificar proteção de branches;
+- homologar conteúdo;
+- assumir autoria ou licença;
+- contornar checks.
+
+## Revisão humana
+
+Nenhum script pode homologar conteúdo automaticamente. A homologação documental é decisão humana.
+
+## Fluxo Git
+
+1. Sincronizar com a branch base.
+2. Criar branch própria para cada mudança.
+3. Executar testes e validações.
+4. Abrir pull request.
+5. Aguardar revisão humana.
+6. Nunca fazer merge ou push direto em `main` sem autorização explícita.
+# AGENTS_LOCAL.md — Acervo Soberania Tecnológica
+
+## Identidade
+
+Repositório de curadoria documental idealizado por Fabio Takwara. Reúne fichas científicas, resenhas, estados da arte e textos autorais sobre materiais renováveis, construção, habitação, território e bioeconomia.
+
+## Objetivo
+
+Infraestrutura pública de curadoria e conexão do conhecimento: transformar literatura científica, documentação técnica e memória de pesquisa em referências rastreáveis, comparáveis e utilizáveis na formulação de novos estudos, projetos, experimentos e políticas.
+
+## Roteamento de modelos e execução
+
+Antes de executar qualquer GOAL, agentes devem obedecer `GOVERNANCA_ROTEAMENTO_MODELOS_TAKWARATEC_R1.md`.
+
+## Estrutura do repositório
+
+```text
+docs/
+├── index.md
+├── sobre.md
+├── metodologia.md
+├── assets/stylesheets/
+└── analyses/
+    ├── fundamentos/
+    ├── bambu-estrutural/
+    ├── pu-vegetal/
+    ├── tecnologia-takwara/
+    ├── percecao-social/
+    ├── avaliacao-pos-ocupacao/
+    ├── politica-habitacional/
+    ├── bioeconomia-amazonica/
+    ├── grandes-obras-amazonia/
+    ├── reforma-agraria-agrofloresta/
+    ├── respaldo-academico/
+    └── visao-do-autor/
+scripts/                    # inventário e validação
+INVENTARIO_ACERVO.md        # contagem reproduzível
+GOVERNANCA_DOCUMENTAL.md    # estados e taxonomia
+```
+
+## Artefatos permanentes por eixo
+
+Cada eixo consolidado deve produzir cinco artefatos permanentes (regra de governança aprovada por Fabio em 2026-08-01):
+
+1. **Fichas documentais** — a base, com fonte integral conferida;
+2. **Estado da Arte** — subtítulo "Síntese Curatorial Baseada em Evidências"; tipo documental permanece `estado-da-arte` (sem novo tipo na taxonomia);
+3. **Mapa de Evidências** — tema × nível de confiança × nº de estudos;
+4. **Agenda de Pesquisa** — lacunas → perguntas → métodos → prioridades;
+5. **Mapa de Conhecimento** — conexões com outros eixos, quando houver 3-4 eixos consolidados.
+
+Regras derivadas:
+- O Estado da Arte inclui: Resumo Executivo (✓/⚠/✗), tabela-resumo de evidências, níveis de confiança (escala curatorial inspirada no GRADE, sem adoção formal), linha do tempo e convergências + controvérsias.
+- Controvérsias internas da gaveta devem ser **resolvidas** (verificar PDF original + Crossref; distinguir falha da curadoria de divergência real de fonte) antes de serem registradas como controvérsia.
+- A rede de citações ("relaciona_se_com") pertence à camada de dados das fichas, não ao Estado da Arte; será explorada no Acervo Web.
+
+## Regras locais obrigatórias
+
+- Nunca fabricar citações, autoria, DOI, ISBN, ISSN ou resultados.
+- Ficha científica ou acadêmica só ingressa com fonte integral e identidade documental verificável. DOI, ISBN e ISSN devem ser registrados quando existirem, mas sua ausência não impede o ingresso de tese, dissertação, trabalho de evento, relatório ou outro documento cuja autoria, título, instituição, data e proveniência possam ser confirmados no original.
+- Laudos, certificados de ensaio e fichas de produto podem ingressar sem DOI/ISBN como tipos técnicos próprios, desde que tenham emissor, produto/amostra e identificador técnico verificável; nunca entram na contagem de fichas científicas.
+- Toda ficha científica publicada deve possuir as oito seções do método Cavichiolli adotado pelo Acervo.
+- Não completar lacunas por inferência. A ausência de identificador persistente deve ser declarada, nunca preenchida por aproximação. Alertar Fabio quando faltar fonte, autoria ou metadado essencial.
+- Documento interno não serve como evidência pública.
+- Não inflar TRL nem apresentar proposta laboratorial como tecnologia aplicada.
+- Visão autoral deve ser declarada e separada dos achados das fontes.
+- Textos integrais protegidos, dados pessoais, contratos, normas e materiais brutos ficam fora de `docs/`.
+- Não misturar documentos de projetos irmãos. O Acervo pode conter a referência científica, mas não atas, perfis de equipes, propostas ou operação de outras frentes.
+
+## Conferência de afirmação — quem liga o instrumento, e quando
+
+Esta seção existe porque um texto declarou no método uma conferência que não houve. A regra não é
+sobre redigir melhor: é sobre separar **afirmação de conferência**, e sobre a conferência ser
+medida, registrada e auditável.
+
+**A1. Quem abre a frente liga o instrumento.** O executor da frente roda a conferência e é quem
+responde pelo número. O regente não roda, não mede por conta própria nem entrega resultado pronto no
+lugar do executor: ele lê o que foi registrado e aponta inconsistência. Instrumento ligado pelo
+regente não ensina a frente e cria segunda direção — a regra é uma só.
+
+**A2. Texto que afirma garantia de conferência é afirmação sobre o próprio trabalho, e entra na
+conferência.** A frase de método — "toda afirmação numérica foi conferida contra a fonte primária",
+"todas as fontes foram lidas integralmente", ou equivalente — não é enfeite: é declaração de
+medição. Só pode constar se houver registro que a sustente. Na ausência do registro, a frase sai ou
+passa a relatar o que de fato ocorreu ("N de M conferidas; as demais marcadas como não conferidas").
+Documento que declara verificação não realizada não é publicável, ainda que todo o resto esteja
+correto.
+
+**A3. O denominador é fixado antes da medição, por escrito.** O que conta como "uma afirmação" é
+regra declarada **antes** de rodar o gate. Contagem escolhida depois do resultado não mede nada, e
+percentual sem denominador e sem regra não é dado. Duas contagens divergentes do mesmo texto são
+indício de regra implícita, não de erro de um dos lados.
+
+**A4. Nenhuma afirmação fica sem veredito.** Cada afirmação numérica e cada parágrafo de prosa recebe
+um veredito registrado. `NAO_MEDIDO` é veredito válido e conta no denominador — o proibido é o
+silêncio: ausência de veredito somada a uma frase de método que afirma conferência integral. Fonte
+inacessível, sem extração ou sob paywall: `NAO_MEDIDO` com o motivo declarado, nunca herança do
+veredito de rodada anterior.
+
+**A5. Corrigir é restaurar fidelidade à fonte; o gate mede e não decide.** Proibido ajustar texto
+para o gate passar. Quando o gate aponta divergência, corrige-se a afirmação contra a fonte; quando a
+fonte não sustenta a afirmação, a afirmação sai.
+
+**A6. Leitura parcial não é conferência.** Resumo, busca por trecho e leitura dirigida são triagem e
+devem ser declarados como tal. Chamar de "conferido" o que foi triado é a mesma falha que a A2
+proíbe, aplicada ao método.
+
+**A7. O escopo do diff é medido antes de abrir, e `git add -A` é proibido em branch de frente.**
+Numa branch de frente, `git add -A` e `git add .` estão proibidos: adiciona-se **caminho declarado**.
+Foi assim que uma branch atrás da `main` acumulou 300 arquivos num diff que devia ter 184 — e o PR
+teria apagado o teste de um gate e uma página publicada, além de reverter fichas de seis gavetas
+para versões antigas.
+
+Antes de abrir a PR, a frente mede e reporta, com número:
+
+- `git diff --name-only origin/main | wc -l` — o total;
+- a classificação por gaveta, separando o que é da frente do que não é;
+- **as deleções listadas uma a uma** (`git diff --name-status origin/main | grep '^D'`). Deleção é o
+  sinal mais caro do diff: quase sempre significa branch desatualizada, não remoção pretendida;
+- **as modificações fora da gaveta da frente**, que são regressão de conteúdo de outra frente.
+
+A escopo é aprovado quando o diff fora da gaveta da frente está **vazio**. Não "pequeno": vazio.
+Branch desatualizada se corrige trazendo a frente para uma branch cortada da `main` com caminhos
+declarados — nunca por `git add -A`, nunca por rebase de branch publicada.
+
+**A gaveta não é digitada: é lida do registro (A9).** A lista de caminhos permitidos de uma PR vem do
+`write_scope` da frente no registro vivo (`frentes_abertas/<FRENTE>.json` no ref `r4-claims`), e não de
+um `--permitir` escrito à mão no workflow. Lista própria é segunda direção: em 25/11/2026 o gate rodava
+com `--permitir docs/ scripts/` enquanto a gaveta do bambu era `docs/analyses/bambu-estrutural`, e foi
+assim que uma PR do bambu levou 25 arquivos do cobre e 6 scripts do cobre sem nenhum gate piscar. PR
+que não declara `FRENTE=<nome>` não é medida: sai `NAO_MEDIDO`, nunca `PASS`.
+
+**A8. O achado se classifica pelo efeito, e só dois efeitos impedem homologação.** Gravidade mede o
+tamanho do erro; efeito mede o que ele obriga a fazer. Classificar por gravidade faz divergência de
+índice ter o mesmo peso de afirmação científica contrariada pela fonte, e transforma governança em
+trabalho independente — que é o oposto do que ela serve.
+
+Três classes, e nada fora delas:
+
+- **BLOQUEIA_HOMOLOGACAO** — a fonte não sustenta a afirmação, ou a conclusão é mais ampla que o
+  corpus examinado. Corrige-se o texto e reconfere-se **o trecho afetado e as afirmações que dele
+  dependem**. Não se refaz a auditoria do pacote.
+- **SANEAMENTO_DE_CUSTODIA** — obra de terceiro exposta além da fronteira de custódia (o que inclui
+  extrato extenso, tabela e figura, não só o PDF), ou pendência de direito. Saneia-se e declara-se o
+  novo estado. Não é rodada de auditoria de conteúdo.
+- **MANUTENCAO** — registro histórico divergente, contagem, identificador, índice, caminho, forma.
+  Corrige-se como manutenção documental, **sem nova rodada** e sem consumir auditor externo.
+- **DEFEITO_DE_INSTRUMENTO** — o veredito veio de instrumento defeituoso, e veredito de instrumento
+  defeituoso **não é evidência**: a medição se refaz, o objeto não se corrige. Caso real: o selador
+  gravava o objeto sem o `\n` final e comparava contra o byte publicado — dois pacotes saíram `FAIL` por
+  um byte que não existia no conteúdo; e um verificador estourava com `'list' object has no attribute
+  'get'`, reprovando commit por defeito da prova, não do commit. Contornar o instrumento (`--no-verify`,
+  `--permitir` mais largo) **não** é a correção: corrige-se o instrumento, e a medição é refeita com ele.
+
+Duas consequências que valem como regra:
+
+1. **Veredito de pacote não é veredito de achado.** Um pacote pode ter `NÃO APROVAR AINDA` por um
+   achado bloqueante e, ao mesmo tempo, ter os demais achados resolvidos por manutenção. Escrever
+   `FAIL` para todos apaga essa diferença e esconde o que importa.
+2. **A correção se confere no ponto, não no conjunto.** Depois de corrigir, confere-se a alteração e
+   as afirmações afetadas. Exigir pacote novo inteiro é burocracia: o auditor já leu o resto.
+
+As três garantias que o acervo precisa e às quais todo o resto serve: **a fonte sustenta a
+afirmação**; **direitos e custódia são respeitados**; **a homologação é decisão humana informada**.
+Instrumento que não serve a uma dessas três é cerimônia.
+
+## A9 — Escopo de frente, registro vivo e trabalho que não se perde
+
+Esta seção existe porque a contaminação entre frentes se repetiu: PR do bambu com 25 arquivos do cobre,
+branch do cobre com 176 deleções contra a `main`, worktree de uma frente usado como raiz de outra. Nenhum
+desses casos foi má-fé de agente; todos foram **escopo declarado largo** e **endereço emprestado**. A regra
+fecha os dois.
+
+**A9.1 — Escopo é gaveta de frente, nunca a família.** `write_scope` declara o caminho da gaveta
+(`docs/analyses/bambu-estrutural/**`), não o pai (`docs/analyses`). `docs/analyses` sem subpasta é a
+coleção inteira: um escopo assim autoriza escrever na gaveta de todas as outras frentes. O mesmo vale
+para `ops/command-center/**`, que contém as gavetas de BAMBU-SCIENCE, MTCC, BAMBU-MOLDE e GAVETA.
+
+**A9.2 — O escopo de uma frente não pode conter o de outra.** O registro recusa abrir, e recusa manter
+aberta, frente cujo escopo contenha o de uma frente já aberta. Sobreposição não é alerta: é recusa. Se
+duas frentes precisam do mesmo caminho, o caminho é da frente que o abriu e a outra pede emenda — não
+herda.
+
+**A9.3 — Cada frente tem o seu worktree, e o registro aponta para ele.** `repo` nomeia a árvore da
+própria frente, criada a partir da `main` do acervo. Apontar para a árvore de outra frente, ou para o
+checkout principal, é o que produz branch misturada: a frente escreve no diretório onde outra está
+trabalhando, e o `git status` de uma passa a mostrar o trabalho da outra.
+
+**A9.4 — Ref de frente não se sobrescreve sem backup publicado.** Antes de qualquer `update-ref`, push
+com `--force` ou republicação de ref: `backup/<ref>-<data>` publicado no remoto, e fast-forward
+conferido por `git merge-base --is-ancestor <antigo> <novo>`. Ref que não é ancestral do novo não é
+avanço: é outra linhagem, e publicar por cima apaga commits que já estavam lá. Caso real: uma abertura
+gravou em ref com linhagem dividida e teria apagado dois commits de 25/11 — a executora pegou porque
+conferiu antes; a regra existe para quem não conferiria.
+
+**A9.5 — A regra morde, e morder é o resultado esperado.** Quando A9 reprova uma frente já aberta, o
+reprova é o achado, não o defeito da regra. O escopo se corrige por emenda na própria frente, com o dono
+dela — nunca alargando o gate até passar.
+
+## A10 — O ponteiro de runtime nomeia estado publicado, nunca árvore de trabalho
+
+Em 27/11/2026 o ponteiro de runtime do R4 declarava o hash correto e apontava para o **worktree de uma
+frente** (`_worktrees/r4-transicao-…`, parado em branch `hermes/r4-g2-promocao-…`). O caminho servia
+`8b0ce094`, 1.109.716 bytes; o publicado em `main` era `7e4c3ebc`, 1.110.310 bytes. A diferença era uma
+linha: a promoção dos contratos CALC. As três camadas de autoridade concordavam porque **nenhuma
+verificava o caminho** — só o hash, e o hash era de um arquivo que mudava de baixo do ponteiro.
+
+**A10.1 — Cópia de runtime é o formato, e ela é selada.** O ponteiro lê uma cópia fora de repositório,
+byte a byte igual ao blob do commit declarado, com `ledger_registry_sha256` (bytes da cópia) e
+`ledger_origem_path` (caminho no commit). Cópia fora do repo sem origem declarada é `NAO_MEDIDO`: não há
+contra o que comparar.
+
+**A10.2 — Arquivo dentro de árvore git é `FAIL`, mesmo com hash certo.** Ali o conteúdo muda por
+`git switch`, e o ponteiro passa a declarar hash de outro arquivo sem que ninguém toque no ponteiro.
+
+**A10.3 — Readback é gate, não cortesia.** `scripts/verifica_ponteiro_runtime.py --repo <governança>`
+mede: hash declarado × lido, cópia × blob do commit, `COUNTS.TOTAL` × número de entradas, ids únicos, e
+cada contrato no **seu** `contract_commit`. Exit 2 é `NAO_MEDIDO` — não é verde, e não se declara
+regularizado com exit 2.
+
+**A10.4 — Contrato sem documento não carrega caminho nem hash.** Entrada com `contrato_documento:
+AUSENTE` e `contract_path` preenchido é hash órfão ao contrário: `git show` devolve vazio, `shasum`
+devolve `e3b0c442…`, e os dois parecem sucesso.
+
+**A10.5 — Cada contrato é medido no commit em que nasceu.** Contrato R3 nasce em commit de submissão, não
+no commit de governança; medir contra a governança acusou 43 contratos "sem arquivo" que existiam.
+Entrada sem `contract_commit` é `NAO_MEDIDO` — e registro sem esse campo é dívida, não dispensa.
+
+## A11 — Custódia de binário: destino único e literal
+
+**A11.1 — O destino canônico é um, e é literal.**
+
+```
+gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/
+```
+
+Remoto `gdrive-pessoal-rw`, conta pessoal do titular, escopo `drive`. Publicar custódia em qualquer outro
+remoto ou caminho é `FAIL` — inclusive em `gdrive-custodia:CustodiaAcervo/`, que é **origem histórica**
+de lotes migrados, não destino.
+
+Motivo, medido: `gdrive-custodia` são 15 GiB dos quais 2,2 GiB em uso e 10,1 GiB na lixeira; o remoto
+canônico tem 5 TiB. Conta pequena para acervo que cresce não é custódia, é fila para a próxima limpeza.
+
+**A11.2 — `Takwaratec` (conta da PJ) está fora do circuito da custódia documental.** Decisão do soberano,
+2026-11-28. A conta da PJ pode guardar outros artefatos, mas não a triagem inicial nem a geração de fichas
+do MTCC com custódia de binário. Remoto apontando para ela em fluxo de custódia é `FAIL`.
+
+**A11.3 — Ponteiro mora no repositório, não na nuvem.** `sha256`, `bytes`, classe, `storage_key` e
+`drive_id` vivem no repositório versionado. Não se cria remoto para guardar ponteiro: ponteiro em Drive é
+ponteiro fora do alcance do CI e sem histórico.
+
+**A11.4 — O executor custodia; o regente não custodia pelo executor.** Mover byte, publicar lote e emitir
+recibo são atos da frente dona do material. O regente corrige instrumento, regra e escopo — quando ele
+migra o material de uma frente, a frente deixa de saber onde está o seu próprio lote.
+
+**A11.5 — O executor confere e declara.** Publicação só é custódia com conferência de hash **do provedor**
+nos dois sentidos (origem→destino e destino→origem) e contagem nos dois sentidos. `rclone copy
+--checksum`, nunca `sync`: `sync` apaga no destino o que a origem não tem no instante da corrida.
+
+**A11.6 — Material que muda de destino não muda de documento em silêncio.** Relatório de lote que cita
+remoto antigo é registro histórico: não se reescreve, complementa-se com recibo novo que diz o que mudou,
+quando e com que hash. Recibo de custódia vai em `_privado/custodia-backup-001/`.
+
+**A11.7 — Custódia existe ≠ amostra coberta.** Lote custodiado não cobre as fichas até que a cobertura
+seja medida por identificador (DOI). Publicar 254 PDFs de um periódico e dizer "o tema está custodiado"
+é afirmação falsa quando 0 das fichas do tema têm DOI no lote. Cobertura se mede e se declara em fração
+(`N de M`), nunca em prosa.
+
+## A12 — Remoção bloqueada: prova de origem, alvo literal, conferência depois
+
+**A12.1 — Bloqueado não se reemite, e bloqueado não se contorna.** Quando o guard recusa uma ação
+destrutiva, o agente **não** reemite o comando, não o parafraseia (`find -delete` no lugar de `rm`), não
+troca de linguagem para escapar do padrão (Python `shutil.rmtree`, `--no-verify`, `xargs rm`). Contorno
+mantém o ato e apaga a testemunha: o guard existe para que a remoção passe por um humano que vê o alvo,
+e trocar de executor decide a pergunta sem ninguém olhar.
+
+**A12.2 — Antes de pedir a remoção, prove que a origem está custodiada.** A ordem é: localizar o objeto
+no destino canônico (A11.1), declarar `bytes` e `sha256` dele, e identificar o material a remover como
+**derivado** (extração, cópia de trabalho, pacote temporário) daquele objeto. Remoção de material cuja
+origem não está custodiada não é limpeza: é perda com recibo.
+
+Prova mínima, e ela vai na mensagem, não no raciocínio:
+
+```
+origem   <remoto>:<caminho>   bytes <N>   sha256 <hex>
+alvo     <caminho local>      N arquivos  <M> MiB
+relação  derivado: re-extração | cópia de trabalho | pacote temporário
+```
+
+**A12.3 — O alvo é literal, um por linha, e o soberano executa.** O agente não propõe lote com curinga,
+glob, `for` ou `rm -rf <prefixo>*`. Cada caminho vai escrito por inteiro, em bloco separado, copiável.
+
+**A12.4 — Depois da remoção, o executor confere o que ficou.** A conferência é do que devia permanecer
+(o objeto custodiado, com o mesmo tamanho e hash), não só a ausência do alvo. `ls -d <alvo> | wc -l` = 0
+é metade da prova; a outra metade é o `.age` intacto.
+
+**A12.5 — Material sensível em claro é incidente, não pendência.** Extração de S2/S3 em `/tmp` ou em
+diretório de trabalho é exposição, e o registro diz a procedência (*"extração em claro derivada do `.age`
+de sha256 X"*), não apenas *"continua lá"*. A frase que só declara pendência esconde o que está exposto.
+
+**A12.6 — O guard vale mesmo quando a remoção é desejada.** Bloqueio não é defeito do agente nem do
+guard: é a etapa em que a decisão volta para quem responde por ela. Registrar o bloqueio como acerto —
+com o comando recusado e o motivo — não como falha superada.
+
+## A13 — Frentes simultâneas: o que impede não é o número, é a colisão
+
+**A13.1 — Paralelismo é requisito, não risco.** O sistema existe para sustentar muitas frentes ao mesmo
+tempo. Se trabalhar em paralelo quebra a governança, o defeito é da governança — e a resposta é um
+instrumento que diga *onde* duas frentes se cruzam, não a proibição de abrir a segunda.
+
+**A13.2 — A colisão é de caminho, e só conta o que está ABERTO.** Duas frentes podem coexistir desde que
+seus `write_scope` sejam disjuntos, ou que as duas declarem a sobreposição em `sobreposicao_autorizada`
+com `decidido_por`. Frente `ABSORVIDA`, `CANCELADA`, `ENCERRADA` ou `ABSORVIDA_INSTRUMENTO` não disputa
+escopo: escopo vazio é o normal delas, e o gate não as conta como colisão.
+
+**A13.3 — Quem mede colisão lê o estado, não só a lista.** A9.2 recusava pela lista de caminhos sem olhar
+`estado`. O resultado foi falso positivo em toda frente absorvida — escopo vazio contém tudo, então
+"absorvida" parecia colidir com o mundo inteiro. Colisão se mede entre frentes vivas.
+
+**A13.4 — O caminho é do dono, uma vez.** Um caminho pertence a uma frente por vez. Quando a frente A é
+absorvida pela B, os caminhos migram para B no mesmo ato (`escopo_absorvido_de`) e A fica vazia. Caminho em
+duas frentes vivas é ambíguo — e ambiguidade não se resolve por ordem de merge, resolve-se no registro.
+
+**A13.5 — A ordem de merge é indiferente quando o escopo é disjunto.** É o que permite paralelo: com gavetas
+disjuntas, PRs podem esperar na fila em qualquer ordem. Quando dois PRs válidos tocam o mesmo arquivo, o
+segundo se rebaseia — rebase não é conflito de autoridade, é ordem de chegada.
+
+**A13.6 — O que serializa não é o trabalho, é a sincronização.** Frentes podem produzir em paralelo sempre.
+O que não pode ser paralelo é *a mesma emenda no mesmo registro no mesmo instante*: dois agentes
+regenerando `governanca/frentes/` a partir de tips diferentes produzem conflito garantido. Isso se resolve
+com um passo de sincronização único (o espelho é derivado — regenera-se, não se mergeia), não com fila de
+trabalho.
+
+**A13.7 — O gate único mede as quatro cópias e devolve `NAO_SEI` onde falta contrato.** Registro, ledger,
+espelho e ponteiro precisam declarar a mesma verdade. `NAO_SEI` não abre homologação nem merge — e `NAO_SEI`
+é o veredito correto para frente cuja primeira camada (contrato) não existe, não um defeito a esconder.
+
+## A14 — O índice do repositório
+
+**A14.1 — Artefato de execução não se versiona.** `.pyc`, `__pycache__/`, cache de ferramenta e saída
+temporária ficam fora do índice. O teste `tests/test_indice_limpo.py` lê o **índice do git**, não a árvore
+de trabalho — gerar bytecode em disco é normal, rastreá-lo é defeito.
+
+**A14.2 — `git add -f` exige alvo nomeado; `-Af .` é proibido.** O `-f` existe para forçar um caminho que a
+política ignora de propósito (ex.: `_privado/`). Usado com `.`, ele passa por cima do `.gitignore` inteiro e
+leva junto o que ninguém queria versionar. Escreva o caminho:
+`git add -f _privado/custodia-backup-001/` — nunca `git add -Af .`.
+
+**A14.3 — Ordem do commit: primeiro medir, depois adicionar.** Rodar os testes e só então `git add` é a
+ordem que deixa o defeito entrar: o teste mede a árvore, o `add` muda o índice. O que se mede é o que está
+**no índice** — `git add` e então o teste, ou medir com `git diff --cached`.
+
+## Estados documentais
+
+Usar a taxonomia definida em `GOVERNANCA_DOCUMENTAL.md`. Estados canônicos: `recebido`, `identificacao-pendente`, `protegido-privado`, `duplicata-fonte-auxiliar`, `extracao-preliminar`, `em-revisao-documental`, `homologado-documentalmente`, `visao-autoral`, `historico`, `quarentena`, `retirado-da-publicacao`. Nenhum script pode homologar conteúdo automaticamente.
+
+## Publicação e integridade documental
+
+- **Paridade entre idiomas:** toda publicação com versão em inglês (`-en.md`) deve manter paridade 1:1 de seções, anexos, tabelas e referências com a versão em português.
+- **Integridade de seções e referências:** todo manual, cartilha ou ensaio técnico deve conter sua seção de referências bibliográficas e DOIs ao final absoluto do documento.
+- **Prevalência da língua portuguesa no Zenodo:** o arquivo principal em português (`01_...-pt-br.pdf` ou `.md`) deve ser o primeiro e configurado em `preview_file`.
+
+## Comandos obrigatórios
+
+```bash
+# Inventário
+python3 scripts/inventariar_acervo.py . \
+  --markdown INVENTARIO_ACERVO.md \
+  --json INVENTARIO_ACERVO.json
+
+# Validação de front matter
+python3 scripts/validate_frontmatter.py
+
+# Build
+mkdocs build --strict
+```
+
+## Testes
+
+- `mkdocs build --strict` deve terminar com exit 0 antes de qualquer commit.
+- Nenhum PDF ou binário pode ser rastreado (`git ls-files | grep -Ei '\.pdf$'` deve ser vazio).
+- Nenhum segredo pode aparecer no working tree.
+
+## Dados e privacidade
+
+- Fontes integrais, PDFs e materiais brutos ficam fora do Git, em armazenamento privado e controlado (ver `POLITICA_RETENCAO_CONVERSAO_DESCARTE_PDFS.md` — não versionada).
+- Dados pessoais, contratos e documentos sensíveis permanecem privados.
+- Documentos de governança interna (planos, políticas, controles de endpoint) não são versionados neste repositório.
+
+## Regras específicas
+
+- O repositório é público; o site é publicado via GitHub Pages por artifact (workflow `gh-pages.yml`).
+- A branch `gh-pages` é legado do fluxo antigo e não deve ser usada para publicação.
+- Mudanças de README, página inicial, navegação e deploy exigem aprovação de Fabio.
+- Commit, push e deploy são autorizações independentes; nada é commitado sem "ok" explícito.
+
+## Exceções autorizadas
+
+- Nenhuma exceção permanente até o momento. Exceções pontuais devem ser registradas.
+
+## Responsáveis
+
+- **Idealização e curadoria:** Fabio Takwara (pesquisador cidadão).
+- **Assistência documental:** agentes de IA, sempre sujeitos a revisão humana.
+governanca:
+  origem: takwaratec/mentoria-takwara
+  versao_instalada: 1.1.0
+  versao_requerida: ">=1.1.0 <2.0.0"
+  commit_origem: "0000000000000000000000000000000000000000"
+  sincronizado_em: "2026-07-31"
+  sincronizado_por: "agente-governanca"
+
+arquivos_gerenciados:
+  - AGENTS_BASE.md
+  - .github/workflows/governance-check.yml
+  - .github/pull_request_template.md
+
+perfil:
+  arquivo: REPOSITORY_PROFILE.yaml
+
+estado:
+  divergencia_local: false
+  atualizacao_disponivel: false
+repositorio:
+  nome: acervo-soberania-tecnologica
+  organizacao: takwaratec
+  responsavel: Fabio Takwara
+
+perfis:
+  - documental
+  - pesquisa
+  - site
+
+modulos_obrigatorios:
+  - base
+  - seguranca
+  - documental
+  - publicacao
+
+modulos_opcionais:
+  - automacao
+
+publicacao:
+  publica_site: true
+  usa_mkdocs: true
+  usa_zenodo: true
+
+dados:
+  contem_dados_pessoais: false
+  contem_fontes_protegidas: true
+  armazena_binarios_no_git: false
+
+autoridade:
+  merge_humano_obrigatorio: true
+  publicacao_humana_obrigatoria: true
+  agentes_podem_abrir_pr: true
+
+comandos:
+  validar:
+    - "python3 scripts/inventariar_acervo.py ."
+    - "python3 scripts/validate_frontmatter.py"
+    - "mkdocs build --strict"
+    - "git ls-files | grep -Ei '\\.pdf$'"
+# Governança e estados documentais do Acervo
+
+Este documento define os estados usados no **Acervo Soberania Tecnológica**. O estado descreve a maturidade documental; ele não é uma nota de mérito científico nem uma declaração de validação tecnológica.
+
+## Gavetas lógicas aprovadas (2026-07-31)
+
+Estrutura de organização do Acervo, aprovada por Fabio Takwara. As gavetas
+públicas correspondem à árvore `docs/analyses/` e ao `nav` do MkDocs. As
+gavetas de quarentena e privadas ficam fora da árvore pública (`docs/`).
+
+### Públicas (9)
+
+| Código | Gaveta | Diretório |
+|--------|--------|-----------|
+| FND | Fundamentos | `docs/analyses/fundamentos/` |
+| BAM | Bambu estrutural | `docs/analyses/bambu-estrutural/` |
+| POL | Polímeros vegetais | `docs/analyses/pu-vegetal/` |
+| SOC | Habitação social (percepção, APO, política) | `docs/analyses/percecao-social/`, `avaliacao-pos-ocupacao/`, `politica-habitacional/` |
+| BIO | Bioeconomia amazônica | `docs/analyses/bioeconomia-amazonica/`, `grandes-obras-amazonia/` |
+| RAA | Reforma agrária e agrofloresta | `docs/analyses/reforma-agraria-agrofloresta/` |
+| TT | Tecnologia Takwara | `docs/analyses/tecnologia-takwara/` |
+| AUT | Visão do autor | `docs/analyses/visao-do-autor/` |
+| PER | Perfis acadêmicos | `docs/analyses/respaldo-academico/` |
+
+### Quarentena (4)
+
+| Código | Gaveta | Destino |
+|--------|--------|---------|
+| QDOI | Sem DOI | `_quarentena/_sem_doi/` |
+| Q+BAM/Q+POL/Q+SOC | Fontes auxiliares por área | `_quarentena/` (por área) |
+| Q+TT | Visão autoral Takwara | `_quarentena/` |
+| DEL | Para deleção autorizada | `_quarentena/_para_delecao_autorizada/` |
+
+### Privadas (4)
+
+| Código | Gaveta | Destino |
+|--------|--------|---------|
+| PRE | Pré-curadoria autoral | `_privado/acervo-autoral-fabio-takwara/pre-curadoria/` |
+| FAP | Fontes acadêmicas protegidas | `_privado/` |
+| DUP | Duplicatas | `_privado/` |
+| STB | Stubs | `_privado/` |
+
+**Regra de fronteira:** conteúdo de quarentena e privado nunca entra em
+`docs/`; `_privado/`, `_quarentena/` e `_acervo_completo/` estão fora do
+build e da indexação.
+
+## Princípios
+
+- O PDF original é a fonte primária da ficha.
+- Artigos e trabalhos acadêmicos só ingressam como ficha quando a fonte integral e a identidade documental são verificáveis. DOI, ISBN, ISSN, Handle e outros identificadores devem ser registrados quando existirem, mas não são requisitos absolutos para teses, dissertações, trabalhos de evento, relatórios ou documentos históricos com autoria, título, instituição, data e proveniência confirmados no original.
+- Laudos, certificados de ensaio e fichas de produto não precisam possuir DOI, ISBN ou ISSN. Para ingressar como documento técnico, devem informar emissor, produto ou amostra, data ou versão quando existente e um identificador técnico verificável, como número do laudo, certificado, ordem de serviço, norma de ensaio ou código oficial do produto.
+- A ausência de DOI em documento técnico não o transforma em publicação científica e não autoriza seu uso como prova pública além do escopo efetivamente ensaiado.
+- As oito seções do método Cavichiolli devem estar preenchidas a partir da leitura integral.
+- Documento interno não é evidência pública.
+- Ficha, perfil, índice, estado da arte, visão autoral e documento histórico são tipos diferentes e entram em contagens separadas.
+- Licença do texto curatorial não altera os direitos da obra analisada.
+- A ficha pública apresenta a curadoria consolidada. Histórico de erros, versões anteriores, quarentena, correções e decisões de triagem pertence aos relatórios privados e não deve aparecer na redação destinada à publicação.
+
+## Taxonomia de estados
+
+| Estado canônico | Uso | Pode ser publicado? | Critério de saída |
+|---|---|---:|---|
+| `recebido` | Arquivo ainda não triado | Não | Identificar natureza, autoria, direitos e vínculo temático |
+| `identificacao-pendente` | Faltam autoria, fonte integral ou dados essenciais de identidade documental | Não | Confirmar os dados na fonte original ou registro oficial |
+| `protegido-privado` | Livro, norma integral, contrato, dado fiscal ou material de circulação restrita | Não | Permanece privado; só metadados e análise própria podem ser públicos |
+| `duplicata-fonte-auxiliar` | Tradução, cópia ou versão do mesmo documento | Não como ficha autônoma | Vincular à ficha principal e registrar proveniência |
+| `extracao-preliminar` | Texto extraído para leitura, ainda não convertido em ficha | Não | Conferência com o PDF e elaboração das oito seções |
+| `em-revisao-documental` | Ficha completa, aguardando conferência editorial e bibliográfica | Sim, apenas se explicitamente marcada e sem material protegido | Verificar metadados, fidelidade, links e classificação temática |
+| `homologado-documentalmente` | Fonte, identidade documental, oito seções e redação foram conferidas | Sim | Nova revisão somente quando houver correção ou atualização da fonte |
+| `visao-autoral` | Interpretação ou formulação de Fabio Takwara | Sim, quando identificada como autoral | Não deve ser apresentada como consenso científico |
+| `historico` | Registro de trajetória ou documento contextual | Conforme consentimento e sensibilidade | Remover dados pessoais desnecessários; atribuir corretamente |
+| `quarentena` | Documento inconsistente, fora de escopo ou legado ainda não auditado | Não | Corrigir, reclassificar ou descartar por decisão registrada |
+| `retirado-da-publicacao` | Conteúdo removido da árvore pública por privacidade, direito autoral ou erro | Não | Só retorna após autorização e saneamento documentado |
+
+### Valores em uso no acervo (levantamento 2026-07-31) e equivalência
+
+Alguns arquivos ainda usam valores anteriores à formalização da taxonomia.
+Eles permanecem válidos e são mapeados conforme abaixo. Na próxima revisão
+de cada ficha, o front matter deve ser atualizado para o estado canônico.
+
+| Valor encontrado | Contagem | Equivale a | Ação na próxima revisão |
+|---|---|---|---|
+| `em-revisao-documental` | 98 | `em-revisao-documental` | Manter |
+| `edicao-publica-conformada` | 16 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `publicado-no-zenodo` | 12 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `curado` | 11 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `edicao-revisada-para-acervo` | 10 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `revisado-com-fonte-integral` | 1 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `depositado-no-zenodo` | 1 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `publicado-no-acervo` | 1 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+
+Observação: a publicação no Zenodo é um evento de depósito, não um estado
+de maturidade documental. Após a atualização do estado para
+`homologado-documentalmente`, o depósito pode ser registrado em campo
+próprio do front matter (`zenodo_doi:`), preservando o rastreio sem
+duplicar o conceito de estado.
+
+## Tipos documentais
+
+Cada arquivo deve declarar também um tipo, independente do estado:
+
+- `ficha-cientifica`
+- `ficha-academica`
+- `resenha-academica`
+- `estado-da-arte`
+- `perfil`
+- `indice`
+- `documento-institucional`
+- `documento-historico`
+- `visao-autoral`
+- `fonte-primaria-privada`
+- `laudo-ou-certificado-de-ensaio`
+- `ficha-tecnica-de-produto`
+- `norma-ou-regulamento`
+- `periodico-institucional`
+- `material-didatico-institucional`
+- `documento-de-patente`
+
+Patentes documentam uma invenção, suas reivindicações e os exemplos apresentados pelo depositante. Entram como fonte tecnológica primária, separadas da contagem de fichas científicas. Concessão patentária não equivale a revisão por pares, certificação de desempenho ou replicação independente.
+
+Perfis documentam trajetórias, vínculos e campos de atuação. Devem usar fontes institucionais ou curriculares públicas, evitar dados pessoais desnecessários e distinguir vínculo atual de função histórica. A presença de uma pessoa no Acervo não significa endosso, parceria formal, autoria conjunta ou validação de tecnologia. Perfis acadêmicos, profissionais e históricos entram em contagem própria.
+
+## Metadados mínimos recomendados
+
+```yaml
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+fonte_primaria: PDF integral conferido
+identificador: https://doi.org/...
+# Quando a obra não possuir identificador persistente:
+# identificador: ausente-na-fonte
+# proveniencia: dados catalograficos conferidos no original integral
+data_revisao: AAAA-MM-DD
+responsavel_curadoria: Fabio Takwara
+---
+```
+
+## Homologação documental
+
+Uma ficha só recebe `homologado-documentalmente` quando uma revisão humana confirma:
+
+1. título e autoria na fonte original;
+2. identificador público, quando existente, e referência bibliográfica; na ausência do identificador, proveniência e dados catalográficos suficientes para individualizar a obra;
+3. leitura integral do documento;
+4. preenchimento substantivo das oito seções;
+5. distinção entre achado dos autores e interpretação curatorial;
+6. ausência de transcrição extensa ou redistribuição indevida;
+7. classificação temática e links internos válidos.
+
+Homologação documental não significa replicação experimental, revisão por pares do texto curatorial, reconhecimento institucional ou elevação de TRL.
+
+## Fluxo de solicitação de fontes
+
+Para fontes com paywall ou não localizadas, o fluxo é:
+
+1. **Solicitação legítima** ao autor/instituição/biblioteca (minutas em _privado; envio pelo titular; o agente NÃO envia mensagens em nome do autor).
+2. **Recebimento**: arquivar o PDF/HTML em `_privado/fontes-*`, calcular SHA-256, registrar URL, data e condição de acesso (licença/uso).
+3. **Leitura integral** do texto; conferir espécie, órgão, contaminante, concentração, unidade, método, tabela e página.
+4. **Matriz de alegações** atualizada com o status do valor (confirmado / divergente / não localizado / não aplicável).
+5. **Ficha candidata** (somente com fonte integral): `tipo_documental: ficha-cientifica`, `estado_documental: em-revisao-documental`, declaração de limites, DOI/URL verificável, nenhum valor sem correspondência primária.
+6. **Revisão humana cruzada** antes de qualquer PR.
+7. **Homologação** documental apenas após matriz final e decisão explícita.
+
+NUNCA contornar paywall, CAPTCHA ou autenticação. Fontes não localizadas permanecem "não confirmado" — não substituir referências por aproximação.
+
+## Classificação de fichas parciais
+
+| Classe | Definição | Ação |
+|---|---|---|
+| Pública e completa | Fonte primária lida integralmente; valores com correspondência par a par | Merge em docs/ (fluxo normal) |
+| Secundária divergente | Revisão/compilação com valores não reconciliados com a fonte primária | Privada até reconciliação (ex.: Nemenyi 2022) |
+| Texto integral pendente | Fonte primária identificada (DOI) mas paywall/sem texto | Solicitação legítima; nenhum valor fixado |
+| Fonte não localizada | Sem DOI e sem texto em bases indexadas | CNKI/revistas/bibliotecas/solicitação; status "não confirmado" |
+| Não verificada | Referência sem confirmação documental (ex.: Torres 2008) | Investigação manual; NÃO substituir por obra correlata sem prova de equivalência |
+
+## Regra de fonte primária integral
+
+- Nenhum valor numérico é fixado como fato sem leitura integral da fonte primária com correspondência exata: espécie × órgão × contaminante × concentração × unidade × método × tabela/página.
+- Revisões secundárias (ex.: Nemenyi 2022) servem apenas para rastreabilidade e localização da fonte primária — NÃO substituem a fonte primária.
+- Se a fonte primária divergir da secundária, registrar AMBOS os valores e não escolher por inferência.
+
+## Protocolo de reconciliação de valores
+
+1. Identificar o valor alegado (fonte secundária/cartilha).
+2. Localizar a fonte primária (DOI/URL ou título).
+3. Ler integralmente; extrair: espécie, órgão, metal, concentração, unidade, método, condições experimentais (hidroponia/solo, duração, níveis), tabela e página.
+4. Comparar par a par com o valor alegado.
+5. Classificar: confirmado (igual), divergente (diferente — registrar ambos), em aberto (sem fonte), não aplicável.
+6. Só então atualizar a matriz de alegações e, posteriormente, tabelas das cartilhas (com espécie+órgão+metal+método+unidade+contexto).
+
+## Critérios de promoção de estado documental (complemento)
+
+Além dos 7 critérios da seção Homologação (título/autoria, identificador, leitura integral, oito seções, distinção achado×curadoria, sem transcrição indevida, links válidos), a promoção de `em-revisao-documental` para `homologado-documentalmente` exige:
+
+1. Matriz de alegações com status final (sem valores "em aberto" fixados como fatos).
+2. Fontes primárias confirmadas para todos os valores numéricos publicados.
+3. Divergências de fontes secundárias resolvidas ou declaradas como divergentes (não escolhidas por inferência).
+4. Decisão humana explícita (revisão cruzada final + autorização verbal/escrita do titular).
+5. Nenhum paywall contornado; todas as fontes com proveniência (SHA-256, URL, data, condição de acesso).
+
+A homologação NÃO significa validação experimental, certificação de desempenho ou prova de patenteabilidade.
+
+## Identificação por natureza documental
+
+| Natureza | Identificação mínima |
+|---|---|
+| Artigo científico | Autoria, título, periódico e ano; DOI ou outro registro público quando existente; sem identificador, exige original integral e proveniência documentada |
+| Tese ou dissertação | Autoria, título, instituição, programa, natureza do grau e ano; registro institucional ou dados catalográficos do original integral quando disponíveis |
+| Laudo ou certificado de ensaio | Laboratório emissor, cliente quando publicável, amostra, número do documento ou ordem de serviço, norma/método, período e assinatura/responsável quando presentes |
+| Ficha técnica de produto | Fabricante, denominação/código do produto, versão ou data quando declarada, propriedades e condições de ensaio explicitadas |
+| Relatório autoral | Autoria declarada, data/versão, método e fontes; permanece `visao-autoral` até eventual publicação científica |
+| Perfil | Nome, categoria do perfil, vínculo ou atuação verificável e fontes públicas; relações com projetos devem ser declaradas sem presumir endosso institucional |
+
+Laudos e fichas de produto sustentam apenas as propriedades e condições que documentam. Alegações comerciais sem método, norma ou relatório associado devem ser apresentadas como declaração do fabricante.
+
+## Metadados e paridade multilíngue
+
+Regras para versões em outros idiomas (EN/ES) e metadados:
+
+1. **Tradução histórica versus tradução da versão corrente.** Uma tradução que corresponde a uma edição antiga publicada (ex.: PT 2.1) é classificada como `historico` — NÃO como `em-revisao-documental` (isso sugeriria que a tradução nunca foi publicada). A `nota_traducao` deve declarar a correspondência e que a versão PT atual está em revisão sem tradução correspondente.
+
+2. **Uso de `historico`.** Aplicável a versões antigas publicadas, preservando o fato da publicação sem promovê-las ao estado da versão corrente.
+
+3. **Distinção estado × natureza × depósito.** `estado_documental` (grau de conferência), `tipo_documental`/`natureza_documental` (tipo) e depósito Zenodo (evento, campo `zenodo_doi`/`identificador`) são atributos distintos e não devem ser confundidos no front matter.
+
+4. **Paridade obrigatória entre idiomas.** Quando a tradução corresponde à MESMA edição, `version`, `identifier` e `data_revisao` devem espelhar a versão PT. Traduções de edições diferentes declaram a própria versão via `nota_traducao`.
+
+5. **Proibição de promoção automática.** Uma tradução antiga NÃO é promovida automaticamente à versão PT atual; cada idioma/versão corresponde ao depósito correto.
+
+6. **Correção de metadados sem alterar conteúdo científico.** Identificadores duplicados, campos ausentes e formatos inconsistentes são corrigidos sem tocar no conteúdo — sempre em PRs pequenos agrupados por problema.
+
+7. **Cadernos EN podem espelhar os metadados PT** somente quando forem traduções da mesma edição (paridade verificada arquivo a arquivo).
+
+## Regra de publicação
+
+- `docs/` é a árvore pública do MkDocs.
+- `_privado/`, `_acervo_completo/`, `_quarentena/` e extrações integrais não podem ser copiados para `docs/`.
+- O build deve falhar quando houver link inválido ou arquivo protegido na árvore pública.
+- Mudanças de README, página inicial, navegação e deploy exigem aprovação de Fabio nesta etapa.
+
+exec
+/bin/zsh -lc "rg -n -C 4 'Regra de junção|413\\.135|c8|c9|c10|c11|20\\.871|6\\.640|fragmentação|redução de estrutura|reduzir' docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md && ls -lh _privado/fontes-documentais/bem-viver-2026-12-06/mgi-rgi-2023.pdf _privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip && unzip -l _privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip | head -30" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 0ms:
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-59-
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-60-- **c7** — A folha civil não sigilosa somou 8.218.012.447,18 em remuneração básica bruta, gratificação natalina,
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-61-  férias e outras remunerações eventuais. Somadas as verbas indenizatórias, 8.826.931.358,28 (Remuneração,
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-62-  12/2024).
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:63:- **c8** — Em 505.503 linhas de remuneração, 413.135 sem posto comissionado responderam por 6.399.841.096,19 em
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-64-  verbas remuneratórias, com média de 15.490,92 por vínculo (Remuneração, 12/2024).
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:65:- **c9** — Os 19.295 ocupantes de cargo comissionado somaram 416.843.587,76, média de 21.603,71 por vínculo, e os
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-66-  68.463 de função comissionada somaram 1.349.829.953,03, média de 19.716,20 (Remuneração, 12/2024).
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:67:- **c10** — O ocupante de cargo comissionado recebe, em média, 39,5 por cento mais de verbas remuneratórias que o
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:68:  servidor sem posto comissionado, e o de função comissionada, 27,3 por cento mais (calculado de c8 e c9).
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:69:- **c10b** — A quarta parcela são os 4.610 vínculos de outras gratificações, que somam 51.497.810,20
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-70-  (Remuneração, 12/2024).
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:71:- **c10c** — A soma das quatro categorias, 6.399.841.096,19 mais 416.843.587,76 mais 1.349.829.953,03 mais
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-72-  51.497.810,20, fecha em 8.218.012.447,18, que é o total de c7, o que prova que nenhuma linha de remuneração
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-73-  ficou fora da classificação (recomputado; fecha exato ao centavo).
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-74-
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:75:**Regra de junção, para a contagem ser reproduzível.** O Cadastro e a Remuneração são ligados por
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-76-`Id_SERVIDOR_PORTAL`. Quando o mesmo id aparece em mais de um órgão no Cadastro, vale a primeira ocorrência para
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-77-efeito da sigla, porque o posto é do vínculo e o objetivo é classificar a categoria, não somar órgãos. O Cadastro
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-78-de 12/2024 tem 608.442 ids distintos contra 746.358 linhas, e é essa diferença que explica os dois números.
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-79-Na Remuneração de 12/2024, 505.503 linhas, **um único registro não tem correspondência no Cadastro**: linha com
+--
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-134-arquivo que sustenta cada linha da série.
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-135-
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-136-| competência | arquivo | bytes | sha256 |
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-137-|---|---|---|---|
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:138:| 2019-12 | `201912_Servidores_SIAPE.zip` | 85.361.679 | `1e92cffc91b31c67789e556f1acadf70…` |
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-139-| 2021-12 | `202112_Servidores_SIAPE.zip` | 82.182.339 | `5d790b0d0a8460a67cb39a53191f9e91…` |
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-140-| 2023-12 | `202312_Servidores_SIAPE.zip` | 81.076.976 | `d79f96fb99379e9904118f6e1d5550d0…` |
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:141:| 2025-12 | `202512_Servidores_SIAPE.zip` | 84.410.295 | `1969b6871c162ecb11518cbf1c8b3343…` |
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md-142-| port-al | `portal-transparencia-servidores-siape-202412.zip` | 82.293.559 | `07b9504249e9140db1b6f413db3787b2…` |
+--
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-10-ano: 2024
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-11-veiculo: "Prestação de contas anual ao TCU, exercício 2023, 149 páginas"
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-12-identificador: "RGI 2023 MGI"
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-13-arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bem-viver-2026-12-06/mgi-rgi-2023.pdf"
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:14:arquivo_sha256: "7083958fbfc9ba02575112480749c3dd1bf3b81e82f7285ec386f0b2922799f4"
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-15-arquivo_paginas: 149
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-16-ancoragem: "pdf_bloco"
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-17-natureza_da_evidencia: "prestacao de contas do orgao que centraliza a politica de pessoal e de transformacao digital do Executivo Federal"
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-18-regime_de_custodia: "documento publico; copia em custodia privada do eixo, 17,2 MB"
+--
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-23-# O próprio MGI declara 3,3 bilhões de economia digital e nunca menciona inteligência artificial
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-24-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-25-> **Síntese:** o relatório de gestão de 2023 do ministério que centraliza pessoal e transformação digital
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-26-> registra 909 serviços integrados e 3,30 bilhões de reais de economia acumulada atribuída à integração de
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:27:> sistemas, e no mesmo documento registra recomposição da força de trabalho, com 20.871 autorizações de ingresso
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:28:> em 2023 e 6.640 vagas no CPNU. As duas coisas convivem em 149 páginas sem que o relatório as relacione, e a
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-29-> expressão «inteligência artificial» não aparece uma única vez.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-30-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-31-## 1. O que o documento é
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-32-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-33-Prestação de contas anual do MGI ao TCU, exercício 2023. É o órgão que responde pela política de pessoal do
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-34-Executivo Federal, pela transformação digital e pela Infraestrutura Nacional de Dados. Por isso é a fonte mais
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-35-direta para a pergunta do eixo, que é se o avanço tecnológico aparece nos documentos oficiais como causa de
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:36:redução de estrutura.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-37-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-38-## 2. As afirmações materiais
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-39-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-40-**Claims com localizador.**
+--
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-55-  zero páginas). A expressão «metodologia» aparece 14 vezes no documento, nenhuma delas na mesma página que
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-56-  «economia».
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-57-- **c7** — As expressões «custo de pessoal», «despesa de pessoal» e «servidores ativos» têm zero ocorrências cada
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-58-  uma no texto extraído (mesmo método de busca; zero resultados para as três).
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:59:- **c8** — Em 2023 o MGI registra 20.871 autorizações para ingresso de pessoas, entre cargos permanentes e
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-60-  contratações temporárias, assim distribuídas: 9.116 em novos concursos públicos, 9.009 em novas contratações
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-61-  temporárias, 1.737 em concursos já realizados e 1.009 de aumento de vagas em concursos (p. 58 do relatório;
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-62-  índice 56 do PDF).
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:63:- **c9** — O relatório declara que «o governo atuou fortemente na recomposição da força de trabalho na
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-64-  administração pública federal», e justifica a medida pelo fato de os quadros de pessoal estarem «defasados
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-65-  devido aos poucos concursos públicos realizados nos últimos anos» (p. 58 do relatório; índice 56 do PDF).
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:66:- **c10** — O Concurso Público Nacional Unificado, concebido em 2023, oferta 6.640 vagas na primeira edição e tem
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:67:  entre seus objetivos contribuir para a redução da fragmentação das carreiras (p. 58 do relatório).
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:68:- **c11** — A Lei 14.724 de 2023 e a Medida Provisória 1.203 de 2023 transformaram cargos obsoletos em outros
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-69-  cargos, e a MP reestruturou quatro carreiras (p. 59 do relatório).
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-70-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-71-**Denominadores.** Contagens feitas sobre o texto extraído da camada do PDF, que tem 267.634 caracteres. Termo
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-72-que não aparece na camada pode existir em imagem, e o documento tem gráficos; por isso «zero ocorrências» vale
+--
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-81-  início. Sem metodologia, é afirmação do órgão, não medição verificável.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-82-- Não autoriza somar essa economia a gasto evitado com pessoal. O documento não afirma que houve redução de
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-83-  postos por causa da digitalização, e essa ligação seria nossa.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-84-- Não autoriza tratar o relatório como prova de que o aparato cresceu ou encolheu em termos líquidos. Ele registra
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:85:  20.871 autorizações de ingresso, o que é fluxo de entradas, e não estoque. Estoque vem da base de servidores.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-86-- Não autoriza dizer que a recomposição foi feita para compensar a digitalização, nem que houve intenção de
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:87:  reduzir quadros. O relatório não afirma nenhuma das duas coisas.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:88:- Não autoriza somar 20.871 autorizações a 6.640 vagas do CPNU. A primeira é autorização de ingresso de 2023, a
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-89-  segunda é oferta de concurso com prova em 2024, e as duas se sobrepõem em parte.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-90-- Não autoriza usar os 90 por cento de digitalização como indicador de eficiência. Digitalizar serviço não é o
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:91:  mesmo que reduzir custo, e o documento não mede o custo antes e depois.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-92-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-93-## 4. Por que serve ao eixo, e o que ele traz de novo
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-94-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-95-O documento entrega mais do que se esperava, e entrega nos dois sentidos. O MGI registra **3,3 bilhões de reais
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-96-de economia acumulada atribuída à integração de sistemas** (p. 11) e, no mesmo relatório, registra
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:97:**recomposição da força de trabalho**: 20.871 autorizações de ingresso em 2023 (p. 58) e 6.640 vagas no CPNU
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-98-(p. 58), com a justificativa de que os quadros estavam defasados por falta de concursos.
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-99-
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-100-O que o relatório não faz é ligar uma coisa à outra. Ele mede a economia que atribui à digitalização e trata a
+docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md-101-força de trabalho como recomposição, sem em nenhum ponto dizer que a ferramenta nova permitiria quadros menores,
+-rw-r--r--  1 fabiotakwara  staff    16M Dec  7 14:34 _privado/fontes-documentais/bem-viver-2026-12-06/mgi-rgi-2023.pdf
+-rw-r--r--  1 fabiotakwara  staff    78M Dec  7 14:08 _privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip
+Archive:  _privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+  6156232  10-09-2026 11:15   202412_Afastamentos.csv
+426057923  10-09-2026 11:15   202412_Cadastro.csv
+ 11431299  10-09-2026 11:15   202412_Observacoes.csv
+166090244  10-09-2026 11:16   202412_Remuneracao.csv
+---------                     -------
+609735698                     4 files
+
+exec
+/bin/zsh -lc "sed -n '40,110p' docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md && sed -n '38,112p' docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md && pdftotext -layout _privado/fontes-documentais/bem-viver-2026-12-06/mgi-rgi-2023.pdf /tmp/mgi2023.txt && rg -n -C 5 '20\\.871|6\\.640|fragmenta|recomposição da força|9\\.116|9\\.009|1\\.737|1\\.009|14\\.724|1\\.203|carreiras' /tmp/mgi2023.txt | head -160 && unzip -p _privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip 202412_Cadastro.csv | head -c 1000" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ exited 127 in 0ms:
+
+**Série de postos, dezembro de cada ano.**
+
+- **c1** — Cargo comissionado, siglas CD, CCX, CCT e CCD: 10.991 em 2019, 11.280 em 2021, 19.019 em 2023,
+  19.349 em 2024 e 19.627 em 2025 (Cadastro de cada competência).
+- **c2** — Função comissionada, siglas iniciadas em F: 59.461 em 2019, 60.597 em 2021, 65.363 em 2023, 68.741
+  em 2024 e 70.517 em 2025 (Cadastro de cada competência).
+- **c3** — Outras gratificações, siglas como GF, RMA e CGE: 21.447 em 2019, 21.041 em 2021, 9.165 em 2023,
+  9.168 em 2024 e 9.537 em 2025 (Cadastro de cada competência).
+- **c4** — Vínculos não sigilosos com cargo identificado: 742.474 em 2019, 715.892 em 2021, 699.445 em 2023,
+  711.300 em 2024 e 739.383 em 2025 (Cadastro de cada competência).
+- **c5** — O cargo comissionado cresceu 78,6 por cento de 2019 a 2025, a função comissionada 18,6 por cento, e o
+  total de vínculos caiu 0,4 por cento no mesmo intervalo. No biênio 2021 a 2023 o cargo comissionado cresceu
+  68,6 por cento, e é o salto que explica quase toda a série (calculado das linhas acima).
+- **c6** — A queda de «outras gratificações» entre 2021 e 2023 foi de 21.041 para 9.165, e não compensa o
+  crescimento do cargo comissionado: a soma das três categorias foi de 91.899 em 2019, 92.918 em 2021, 93.547 em 2023, 97.258 em 2024 e
+  99.681 em 2025, ou seja, subiu em todo o período (calculado das linhas acima).
+
+**Custo, competência 12/2024, verbas remuneratórias em reais.**
+
+- **c7** — A folha civil não sigilosa somou 8.218.012.447,18 em remuneração básica bruta, gratificação natalina,
+  férias e outras remunerações eventuais. Somadas as verbas indenizatórias, 8.826.931.358,28 (Remuneração,
+  12/2024).
+- **c8** — Em 505.503 linhas de remuneração, 413.135 sem posto comissionado responderam por 6.399.841.096,19 em
+  verbas remuneratórias, com média de 15.490,92 por vínculo (Remuneração, 12/2024).
+- **c9** — Os 19.295 ocupantes de cargo comissionado somaram 416.843.587,76, média de 21.603,71 por vínculo, e os
+  68.463 de função comissionada somaram 1.349.829.953,03, média de 19.716,20 (Remuneração, 12/2024).
+- **c10** — O ocupante de cargo comissionado recebe, em média, 39,5 por cento mais de verbas remuneratórias que o
+  servidor sem posto comissionado, e o de função comissionada, 27,3 por cento mais (calculado de c8 e c9).
+- **c10b** — A quarta parcela são os 4.610 vínculos de outras gratificações, que somam 51.497.810,20
+  (Remuneração, 12/2024).
+- **c10c** — A soma das quatro categorias, 6.399.841.096,19 mais 416.843.587,76 mais 1.349.829.953,03 mais
+  51.497.810,20, fecha em 8.218.012.447,18, que é o total de c7, o que prova que nenhuma linha de remuneração
+  ficou fora da classificação (recomputado; fecha exato ao centavo).
+
+**Regra de junção, para a contagem ser reproduzível.** O Cadastro e a Remuneração são ligados por
+`Id_SERVIDOR_PORTAL`. Quando o mesmo id aparece em mais de um órgão no Cadastro, vale a primeira ocorrência para
+efeito da sigla, porque o posto é do vínculo e o objetivo é classificar a categoria, não somar órgãos. O Cadastro
+de 12/2024 tem 608.442 ids distintos contra 746.358 linhas, e é essa diferença que explica os dois números.
+Na Remuneração de 12/2024, 505.503 linhas, **um único registro não tem correspondência no Cadastro**: linha com
+`Id_SERVIDOR_PORTAL` vazio e os quatro componentes remuneratórios em zero. Ele é classificado como «sem posto» e
+não altera nenhum total em reais, porque vale zero. É a única ocorrência do tipo nas cinco competências.
+
+**Denominadores.** Contagem de vínculos, não de pessoas. Cinco competências de dezembro, não doze meses: os
+valores de dezembro incluem gratificação natalina e não podem ser multiplicados por doze para estimar o ano.
+Valores nominais, sem deflação. Sigilosos ficam fora e são de 28.416 a 35.608 vínculos por competência. Em
+12/2024, 4.889 servidores com posto no Cadastro não têm linha na Remuneração, e por isso o custo está
+subestimado na exata medida em que eles não aparecem.
+
+## 3. O que a base NÃO autoriza concluir
+
+- **Não autoriza dizer que a tecnologia deveria ter reduzido o aparato e não reduziu.** Isso seria inferência
+  causal a partir de duas séries simultâneas. O que a base mede é o estoque de postos e o valor da folha; ela
+  não mede produtividade, não mede substituição de trabalho por sistema e não mede se os postos criados fazem o
+  mesmo trabalho que os anteriores. Dizer que o avanço tecnológico deveria ter enxugado a máquina é tese, e a
+  base não a testa.
+- Não autoriza dizer que os cargos criados são de assessoria política. Cargo comissionado de direção e
+  assessoramento pode ser ocupado por servidor de carreira, e a base não separa origem da nomeação.
+- Não autoriza falar de «regalias» como categoria. A base mede remuneração regimental, com teto constitucional
+  aplicado e abate-teto registrado. Vantagem fora do teto, se existir, não está aqui.
+- Não autoriza comparar com o setor privado nem com outros países. Só existe aqui o setor público federal civil.
+- Não autoriza somar os 99.681 de 2025 e chamá-los de assessores. São três categorias jurídicas distintas, e a
+  terceira, outras gratificações, nem cargo nem função comissionada é em sentido estrito.
+- Não autoriza extrapolar para os três Poderes, para os estados, para os municípios, para militares ou para
+  estatais. O recorte é o Executivo Federal civil no SIAPE.
+- A queda de vínculos entre 2019 e 2023 não é prova de enxugamento por tecnologia. O período coincide com
+  congelamento de concursos e com a reforma administrativa em discussão, e a base não permite atribuir causa.
+
+## 4. Por que serve ao eixo, e o que ela muda no argumento
+
+A série mede duas coisas ao mesmo tempo, e é isso que ela entrega. Primeiro, o estoque de postos comissionados
+## 2. As afirmações materiais
+
+**Claims com localizador.**
+
+- **c1** — A Infraestrutura Nacional de Dados totaliza mais de 909 serviços integrados, com 3,30 bilhões de reais
+  de economia acumulada, 4 milhões de transações na plataforma de interoperabilidade e 72 interfaces de
+  programação de aplicação no catálogo (p. 11 do relatório; índice 88 do PDF).
+- **c2** — O programa Conecta Gov.br gerou economia acumulada no período do PPA de 3,3 bilhões de reais (seção
+  de transformação digital).
+- **c3** — O Processo Eletrônico Nacional alcança 126 instituições do governo federal e 14 estados (p. 9 do relatório; índice 8 do PDF).
+- **c4** — O relatório declara 90 por cento de todos os serviços digitalizáveis já digitalizados (seção de
+  transformação digital).
+- **c5** — A expressão «inteligência artificial» não ocorre nenhuma vez no documento. Contagem por busca literal
+  no texto extraído das 149 páginas, que tem 267.634 caracteres (registro de busca reproduzível: `fitz`, extração
+  de `get_text()` por página, `re.findall` case-insensitive; zero resultados).
+- **c6** — O relatório não apresenta a metodologia de cálculo da economia de 3,30 bilhões. Busca por
+  «metodologia» restrita às páginas que também contêm «economia» devolve conjunto vazio (mesmo método de extração;
+  zero páginas). A expressão «metodologia» aparece 14 vezes no documento, nenhuma delas na mesma página que
+  «economia».
+- **c7** — As expressões «custo de pessoal», «despesa de pessoal» e «servidores ativos» têm zero ocorrências cada
+  uma no texto extraído (mesmo método de busca; zero resultados para as três).
+- **c8** — Em 2023 o MGI registra 20.871 autorizações para ingresso de pessoas, entre cargos permanentes e
+  contratações temporárias, assim distribuídas: 9.116 em novos concursos públicos, 9.009 em novas contratações
+  temporárias, 1.737 em concursos já realizados e 1.009 de aumento de vagas em concursos (p. 58 do relatório;
+  índice 56 do PDF).
+- **c9** — O relatório declara que «o governo atuou fortemente na recomposição da força de trabalho na
+  administração pública federal», e justifica a medida pelo fato de os quadros de pessoal estarem «defasados
+  devido aos poucos concursos públicos realizados nos últimos anos» (p. 58 do relatório; índice 56 do PDF).
+- **c10** — O Concurso Público Nacional Unificado, concebido em 2023, oferta 6.640 vagas na primeira edição e tem
+  entre seus objetivos contribuir para a redução da fragmentação das carreiras (p. 58 do relatório).
+- **c11** — A Lei 14.724 de 2023 e a Medida Provisória 1.203 de 2023 transformaram cargos obsoletos em outros
+  cargos, e a MP reestruturou quatro carreiras (p. 59 do relatório).
+
+**Denominadores.** Contagens feitas sobre o texto extraído da camada do PDF, que tem 267.634 caracteres. Termo
+que não aparece na camada pode existir em imagem, e o documento tem gráficos; por isso «zero ocorrências» vale
+para o texto, não para os elementos gráficos.
+
+## 3. O que o documento NÃO autoriza concluir
+
+- Não autoriza dizer que o ministério não usa inteligência artificial. Autoriza dizer que o relatório de 2023 não
+  registra uso, o que é fato sobre o documento e não sobre a prática.
+- Não autoriza aceitar os 3,30 bilhões como economia comprovada. O valor é declarado sem memória de cálculo, sem
+  período fechado e sem fonte do contrafactual, e a expressão «acumulada no período do PPA» não fixa a data de
+  início. Sem metodologia, é afirmação do órgão, não medição verificável.
+- Não autoriza somar essa economia a gasto evitado com pessoal. O documento não afirma que houve redução de
+  postos por causa da digitalização, e essa ligação seria nossa.
+- Não autoriza tratar o relatório como prova de que o aparato cresceu ou encolheu em termos líquidos. Ele registra
+  20.871 autorizações de ingresso, o que é fluxo de entradas, e não estoque. Estoque vem da base de servidores.
+- Não autoriza dizer que a recomposição foi feita para compensar a digitalização, nem que houve intenção de
+  reduzir quadros. O relatório não afirma nenhuma das duas coisas.
+- Não autoriza somar 20.871 autorizações a 6.640 vagas do CPNU. A primeira é autorização de ingresso de 2023, a
+  segunda é oferta de concurso com prova em 2024, e as duas se sobrepõem em parte.
+- Não autoriza usar os 90 por cento de digitalização como indicador de eficiência. Digitalizar serviço não é o
+  mesmo que reduzir custo, e o documento não mede o custo antes e depois.
+
+## 4. Por que serve ao eixo, e o que ele traz de novo
+
+O documento entrega mais do que se esperava, e entrega nos dois sentidos. O MGI registra **3,3 bilhões de reais
+de economia acumulada atribuída à integração de sistemas** (p. 11) e, no mesmo relatório, registra
+**recomposição da força de trabalho**: 20.871 autorizações de ingresso em 2023 (p. 58) e 6.640 vagas no CPNU
+(p. 58), com a justificativa de que os quadros estavam defasados por falta de concursos.
+
+O que o relatório não faz é ligar uma coisa à outra. Ele mede a economia que atribui à digitalização e trata a
+força de trabalho como recomposição, sem em nenhum ponto dizer que a ferramenta nova permitiria quadros menores,
+ou que permitiu. A contrapartida em estrutura não aparece como conta, e aparece como expansão.
+
+Isso muda a formulação que a peça pode fazer, e muda para melhor. A frase defensável não é que o governo mede o
+ganho e esconde o custo. É que ele mede o ganho da digitalização em reais, declara recomposição de pessoal no
+mesmo exercício, e não relaciona os dois em lugar nenhum. A pergunta «se a ferramenta faz mais, por que o quadro
+cresce» fica sem resposta no documento, e é uma pergunta que o documento torna inevitável.
+
+O segundo achado é sobre a qualidade do número. A economia de 3,3 bilhões circula como fato em material de
+divulgação, e no documento que a declara não há metodologia, nem período fechado, nem contrafactual. Cobrar a memória de cálculo do próprio órgão é mais
+forte que aceitá-la ou negá-la, porque devolve a discussão ao terreno verificável.
+
+zsh:1: command not found: pdftotext
+
+codex
+A regra declarada para o Cadastro precisa ser testada contra a ordem real das linhas, porque “primeira ocorrência” só reproduz a classificação se essa for a deduplicação usada. Estou conferindo isso diretamente no ZIP, e vou localizar as claims do MGI nas páginas físicas do PDF (o “índice do PDF” pode diferir da paginação impressa).
+exec
+/bin/zsh -lc "python3 - <<'PY'
+import zipfile, pathlib
+p=pathlib.Path('_privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip')
+with zipfile.ZipFile(p) as z:
+ for name in ['202412_Cadastro.csv','202412_Remuneracao.csv']:
+  with z.open(name) as f:
+   print(name, f.readline()[:3000].decode('latin1'))
+try:
+ import fitz
+ print('FITZ', fitz.__doc__.splitlines()[0])
+ d=fitz.open('_privado/fontes-documentais/bem-viver-2026-12-06/mgi-rgi-2023.pdf')
+ print('pages',len(d))
+ for i in range(len(d)):
+  s=d[i].get_text()
+  if any(x in s for x in ['20.871','6.640','fragmentação das carreiras','Lei nº 14.724']):
+   print('\\nPAGE',i+1, s[:8000])
+except Exception as e: print('PDFERR',repr(e))
+PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 976ms:
+202412_Cadastro.csv "Id_SERVIDOR_PORTAL";"NOME";"CPF";"MATRICULA";"DESCRICAO_CARGO";"CLASSE_CARGO";"REFERENCIA_CARGO";"PADRAO_CARGO";"NIVEL_CARGO";"SIGLA_FUNCAO";"NIVEL_FUNCAO";"FUNCAO";"CODIGO_ATIVIDADE";"ATIVIDADE";"OPCAO_PARCIAL";"COD_UORG_LOTACAO";"UORG_LOTACAO";"COD_ORG_LOTACAO";"ORG_LOTACAO";"COD_ORGSUP_LOTACAO";"ORGSUP_LOTACAO";"COD_UORG_EXERCICIO";"UORG_EXERCICIO";"COD_ORG_EXERCICIO";"ORG_EXERCICIO";"COD_ORGSUP_EXERCICIO";"ORGSUP_EXERCICIO";"COD_TIPO_VINCULO";"TIPO_VINCULO";"SITUACAO_VINCULO";"DATA_INICIO_AFASTAMENTO";"DATA_TERMINO_AFASTAMENTO";"REGIME_JURIDICO";"JORNADA_DE_TRABALHO";"DATA_INGRESSO_CARGOFUNCAO";"DATA_NOMEACAO_CARGOFUNCAO";"DATA_INGRESSO_ORGAO";"DOCUMENTO_INGRESSO_SERVICOPUBLICO";"DATA_DIPLOMA_INGRESSO_SERVICOPUBLICO";"DIPLOMA_INGRESSO_CARGOFUNCAO";"DIPLOMA_INGRESSO_ORGAO";"DIPLOMA_INGRESSO_SERVICOPUBLICO";"UF_EXERCICIO"
+
+202412_Remuneracao.csv "ANO";"MES";"Id_SERVIDOR_PORTAL";"CPF";"NOME";"REMUNERAÇÃO BÁSICA BRUTA (R$)";"REMUNERAÇÃO BÁSICA BRUTA (U$)";"ABATE-TETO (R$)";"ABATE-TETO (U$)";"GRATIFICAÇÃO NATALINA (R$)";"GRATIFICAÇÃO NATALINA (U$)";"ABATE-TETO DA GRATIFICAÇÃO NATALINA (R$)";"ABATE-TETO DA GRATIFICAÇÃO NATALINA (U$)";"FÉRIAS (R$)";"FÉRIAS (U$)";"OUTRAS REMUNERAÇÕES EVENTUAIS (R$)";"OUTRAS REMUNERAÇÕES EVENTUAIS (U$)";"IRRF (R$)";"IRRF (U$)";"PSS/RPGS (R$)";"PSS/RPGS (U$)";"DEMAIS DEDUÇÕES (R$)";"DEMAIS DEDUÇÕES (U$)";"PENSÃO MILITAR (R$)";"PENSÃO MILITAR (U$)";"FUNDO DE SAÚDE (R$)";"FUNDO DE SAÚDE (U$)";"TAXA DE OCUPAÇÃO IMÓVEL FUNCIONAL (R$)";"TAXA DE OCUPAÇÃO IMÓVEL FUNCIONAL (U$)";"REMUNERAÇÃO APÓS DEDUÇÕES OBRIGATÓRIAS (R$)";"REMUNERAÇÃO APÓS DEDUÇÕES OBRIGATÓRIAS (U$)";"VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - CIVIL (R$)(*)";"VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - CIVIL (U$)(*)";"VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - MILITAR (R$)(*)";"VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - MILITAR (U$)(*)";"VERBAS INDENIZATÓRIAS PROGRAMA DESLIGAMENTO VOLUNTÁRIO  MP 792/2017 (R$)";"VERBAS INDENIZATÓRIAS PROGRAMA DESLIGAMENTO VOLUNTÁRIO  MP 792/2017 (U$)";"TOTAL DE VERBAS INDENIZATÓRIAS (R$)(*)";"TOTAL DE VERBAS INDENIZATÓRIAS (U$)(*)"
+
+FITZ PyMuPDF 1.26.0: Python bindings for the MuPDF 1.26.1 library (rebased implementation).
+pages 149
+
+PAGE 6 2023: MGI EM EBULIÇÃO
+Implementação de metodologias inovadoras 
+de gestão para gerar valor público, como 
+a Instrução Normativa nº 24/2023, que 
+regulamenta o Programa de Gestão e 
+Desempenho: foco na entrega e melhoria 
+dos serviços públicos, substituindo o controle 
+de ponto tradicional
+Instrução Normativa MGI nº 23/2023: Reserva de vagas para pessoas negras em concursos públicos, 
+estendendo-se a processos seletivos temporários
+Lei nº 14.724/2023: Reserva de 10-30% das vagas para indígenas nos concursos da Funai
+Concepção do Concurso Público Nacional Unificado (CPNU) em 2023, visando à diversificação e redução de 
+fragmentação nas carreiras. A primeira edição do CPNU será realizada em 2024, com a oferta de 6.640 vagas
+20.871 autorizações para ingresso de pessoas em cargos permanentes e contratações temporárias
+Aprimoramento do SouGov.br, plataforma que atende a mais de 1,3 milhão de pessoas e oferece 160 
+serviços
+Criação do Observatório de Pessoal, página na internet para divulgar informações sobre servidoras/es e 
+políticas de gestão de pessoas da administração pública federal
+Retomada do diálogo entre governo e entidades sindicais
+OBJETIVO
+RESULTADOS
+OBJETIVO
+RESULTADOS
+
+
+PAGE 57 Relatório de 
+Gestão Integrado 2023
+MGI
+57
+Visão geral organizacional 
+e ambiente externo
+Riscos, oportunidades  
+e perspectivas
+Governança, estratégia 
+e desempenho 
+Informações orçamentárias, 
+financeiras e contábeis 
+Para enfrentar o problema, o MGI publicou 
+a Instrução Normativa MGI nº 23/2023, que 
+disciplina a aplicação da reserva de vagas 
+para pessoas negras nos concursos públicos, 
+estendendo sua aplicação para processos 
+seletivos de contratações temporárias. A norma 
+também define a verificação da condição de 
+pessoa negra para garantir que apenas essas 
+pessoas ingressem nas vagas reservadas e prevê 
+o registro da condição de cotista no Sistema de 
+Gestão de Pessoas do poder executivo federal.
+Outro avanço na legislação de previsão de cotas 
+para grupos vulneráveis foi a publicação da Lei nº 
+14.724, 14 de novembro de 2023, que estabelece 
+a reserva de 10% a 30% das vagas para indígenas 
+nos concursos públicos para a Fundação Nacional 
+dos Povos Indígenas (Funai). Em 2024, haverá o 
+primeiro concurso público com 502 vagas para a 
+fundação com a aplicação dessa cota.
+Em 2023 teve início a quarta turma do programa 
+de formação de lideranças “LideraGov”, em edição 
+extraordinária para pessoas negras. A iniciativa 
+objetiva formar líderes do futuro na administração 
+pública federal e desenvolver uma rede de 
+relacionamento entre esses profissionais. A edição 
+foi lançada em articulação com o Programa de 
+Formação e Iniciativas Antirracistas (FIAR).
+Novas vagas no serviço público federal
+O governo atuou fortemente na recomposição 
+da força de trabalho na administração pública 
+federal. Como os quadros de pessoal estavam 
+defasados devido aos poucos concursos públicos 
+realizados nos últimos anos, buscou-se atender 
+inicialmente aos órgãos que atuam em áreas 
+prioritárias do governo e com maior carência de 
+pessoas, considerando o orçamento disponível e 
+as necessidades apontadas pelos órgãos. Em 2023, 
+foram dadas 20.871 autorizações para ingresso de 
+pessoas, entre cargos permanentes, que exigem 
+aprovação em concurso público, e contratações 
+temporárias. O quadro a seguir apresenta os 
+quantitativos dos tipos de vagas autorizadas:
+0
+2.000
+4.000
+6.000
+8.000
+10.000
+9.116
+9.009
+1.737
+1.009
+Novos concursos públicos
+Novas contratações temporárias
+Concursos já realizados
+Aumento de vagas em concursos já realizados
+Quantidade de vagas de ingressos autorizados em 2023
+
+
+PAGE 58 Relatório de 
+Gestão Integrado 2023
+MGI
+58
+Visão geral organizacional 
+e ambiente externo
+Riscos, oportunidades  
+e perspectivas
+Governança, estratégia 
+e desempenho 
+Informações orçamentárias, 
+financeiras e contábeis 
+Concurso Público Nacional Unificado
+Um grande avanço no processo de contratação 
+de pessoas no serviço público foi a concepção do 
+Concurso Público Nacional Unificado (CPNU) em 
+2023. A modalidade inovadora objetiva ampliar 
+o acesso da população ao concurso, diversificar 
+o perfil de futuras/os servidoras/es e contribuir 
+para a redução da fragmentação das carreiras 
+no setor público. A primeira edição do CPNU 
+será realizada em 2024, com a oferta de 6.640 
+vagas, sendo que mais de 70% delas já foram 
+autorizadas em 2023. O concurso será realizado 
+em 220 cidades, possibilitando a participação de 
+milhares de brasileiras e brasileiros que residem 
+fora das capitais e não dispõem de condições 
+para se deslocar. Os editais foram publicados em 
+2023, com inscrições até fevereiro de 2024.
+Outro destaque no CPNU é a regra para aplicação 
+das vagas reservadas às pessoas negras, com 
+deficiência ou indígenas, que foi inspirada na 
+reformulação do Sistema de Seleção Unificada 
+(Sisu). O Sisu seleciona estudantes para vagas 
+ofertadas por instituições públicas de ensino 
+superior de todo o Brasil com base na nota do 
+Exame Nacional do Ensino Médio (Enem). As 
+vagas reservadas para as pessoas cotistas só 
+entrarão em disputa após a conclusão da seleção 
+para as vagas de livre concorrência. Isso significa 
+que todas as pessoas, independentemente de 
+suas características, disputam as vagas de ampla 
+concorrência. Em seguida, ocorre a disputa por 
+vagas reservadas. Assim, amplia-se o potencial de 
+ocupação de vagas por cotistas.
+Dimensionamento da força de trabalho
+Ao longo de 2023, o MGI vem ampliando a 
+capacitação de pessoas de todos os órgãos e 
+entidades no uso de um sistema desenvolvido 
+para fornecer informação mais precisa sobre 
+quantidade de pessoas requeridas diante do 
+trabalho a ser realizado. Trata-se da metodologia 
+de dimensionamento da força de trabalho, 
+que requer treinamento especializado e um 
+acompanhamento no preenchimento das 
+informações que alimentam o sistema.
+A previsão é que em 2024 seja concluída a análise 
+das solicitações de vagas para concurso daqueles 
+órgãos que já utilizam a metodologia, com o 
+objetivo de aperfeiçoar o uso da ferramenta. O 
+MGI também vai atuar com os órgãos do Concurso 
+Público Nacional Unificado para a realização do 
+dimensionamento da força de trabalho para alocar 
+as servidoras e os servidores admitidos.
+Carreiras públicas
+A estruturação das carreiras públicas está no 
+centro das discussões para tornar o Estado cada 
+vez mais eficiente, pois é a partir das pessoas que 
+estão nas diversas organizações em que o Estado 
+atua. Em 2023, foi elaborado normativo com 
+diretrizes para orientar os órgãos e entidades do 
+Poder Executivo federal na elaboração de suas 
+propostas de aperfeiçoamento e criação de cargos 
+e carreiras. Busca-se, ao longo do tempo, reduzir 
+o atual quantitativo de carreiras, permitindo 
+que pessoas possam trabalhar em diferentes 
+organizações. A medida favorece o intercâmbio 
+de experiências, o desenvolvimento profissional 
+
+
+PAGE 59 Relatório de 
+Gestão Integrado 2023
+MGI
+59
+Visão geral organizacional 
+e ambiente externo
+Riscos, oportunidades  
+e perspectivas
+Governança, estratégia 
+e desempenho 
+Informações orçamentárias, 
+financeiras e contábeis 
+e a redução de desigualdades remuneratórias 
+hoje existentes. A previsão é que a norma sobre a 
+temática seja publicada em 2024.
+A Lei nº 14.724, de 14 de novembro de 2023, e a 
+Medida Provisória nº 1.203, 29 de dezembro de 
+2023, transformaram cargos obsoletos em outros 
+cargos que atendem necessidades atuais da 
+administração. Estão em curso estudos para dar 
+continuidade a esse trabalho em 2024.  
+A medida provisória também reestruturou quatro 
+carreiras que atuam em áreas prioritárias para 
+alcance de resultados do governo, observando 
+os acordos firmados pela Mesa Nacional de 
+Negociação Permanente com as entidades 
+sindicais representativas das categorias. Foi criada 
+ainda gratificação para que mais servidoras/es 
+venham a atuar em atividades diretas, críticas e 
+finalísticas de proteção e defesa civil.
+Resultado-chave: Processos e serviços da 
+gestão de pessoas aprimorados por meio 
+de normativos e/ou soluções digitais com 
+segurança
+Transformação digital em gestão de 
+pessoas
+Em 2023, o MGI investiu no aprimoramento 
+e ampliação dos serviços oferecidos pela 
+plataforma SouGov.br, destinada a agilizar 
+e simplificar os atendimentos de gestão de 
+pessoas por meio da transformação digital. Foi 
+aprimorada sua acessibilidade, tornando o uso 
+mais amigável e simples. Atualmente o SouGov.
+br atende a mais de 1,3 milhão de pessoas, de 
+mais de 200 órgãos e instituições, e oferece 
+mais de 160 serviços, como solicitar licenças e 
+férias; consultar contracheque e declaração de 
+rendimento anual; realizar a prova de vida para 
+aposentadas/os e pensionistas. Com serviços 
+eficientes e transparentes, o SouGov.br recebeu 
+duas premiações no ano: no 27º Concurso de 
+Inovação no Setor Público, promovido pela Escola 
+Nacional de Administração Pública (Enap); e como 
+finalistas da premiação “Defensores digitais do 
+ano” da “Future of Government Awards” (Prêmio 
+Futuro do Governo) do Programa das Nações 
+Unidas para o Desenvolvimento (PNUD). 
+Em 2023, houve automação de rotinas, integração 
+de sistemas de gestão de pessoas e reforço da 
+segurança dos dados funcionais e financeiros. 
+Com isso, houve avanços em segurança 
+tecnológica, conformidade, qualificação de dados 
+e nível de qualidade e rapidez na execução das 
+rotinas. Além disso, o MGI avançou no tratamento 
+documental e arquivístico em gestão de pessoas, 
+com a formulação da “fábrica de digitalização”, 
+iniciada em 2024, para digitalizar documentos 
+físicos da unidade responsável por centralizar 
+aposentadorias e pensões do Poder Executivo 
+federal. Para prestar esse serviço, foi contratada 
+associação de proteção dos direitos de pessoas 
+com deficiência, sem fins lucrativos e de 
+idoneidade comprovada, gerando oportunidade 
+de emprego para pessoas com deficiência e 
+reforçando o valor da diversidade.
+Política Nacional de Desenvolvimento de 
+Pessoas
+A Política Nacional de Desenvolvimento de 
+Pessoas visa a apoiar órgãos e entidades de 
+
+
+exec
+/bin/zsh -lc "sed -n '93,125p' docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md && python3 - <<'PY'
+import zipfile,csv,collections
+z=zipfile.ZipFile('_privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip')
+# Read Cadastro first occurrence by row order
+with z.open('202412_Cadastro.csv') as raw:
+ f=(b.decode('latin1') for b in raw)
+ r=csv.DictReader(f,delimiter=';',quotechar='\"')
+ first={}; ids=set(); rows=0
+ for x in r:
+  rows+=1; k=(x.get('Id_SERVIDOR_PORTAL') or '').strip()
+  ids.add(k)
+  if k and k not in first: first[k]=x
+print('cadastro lines',rows,'unique incl blank',len(ids),'unique nonblank',len(ids)-('' in ids),'blank rows',sum(1 for k in ids if not k))
+print('dup count',rows-len(ids), 'nonblank mapped',len(first))
+# Remun rows categories and sums over the four remuneratory component fields.
+cols=['REMUNERAÇÃO BÁSICA BRUTA (R"'$)'"','GRATIFICAÇÃO NATALINA (R"'$)'"','FÉRIAS (R"'$)'"','OUTRAS REMUNERAÇÕES EVENTUAIS (R"'$)'"']
+def val(s):
+ s=(s or '').strip().replace('.','').replace(',','.')
+ try:return float(s)
+ except:return 0.0
+sums=collections.defaultdict(float); counts=collections.Counter(); unmatched=[]; total=0; n=0; blankid=0
+with z.open('202412_Remuneracao.csv') as raw:
+ f=(b.decode('latin1') for b in raw)
+ r=csv.DictReader(f,delimiter=';',quotechar='\"')
+ for x in r:
+  n+=1; k=(x.get('Id_SERVIDOR_PORTAL') or '').strip()
+  vals=[val(x.get(c)) for c in cols]; amt=sum(vals); total+=amt
+  if not k: blankid+=1
+  c=first.get(k)
+  if c is None:
+   unmatched.append((k,vals,amt)); cat='sem'
+  else:
+   sig=(c.get('SIGLA_FUNCAO') or '').strip().upper()
+   if sig.startswith('F'): cat='funcao'
+   elif sig in {'CD','CCX','CCT','CCD'}: cat='cargo'
+   elif sig in {'GF','RMA','CGE'}: cat='outras'
+   else: cat='sem'
+  counts[cat]+=1; sums[cat]+=amt
+print('rem lines',n,'total',total,'blankid',blankid,'unmatched',len(unmatched),unmatched[:5])
+print('counts',counts,'sums',sums)
+print('unique remunerated ids', 'not computed')
+PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4

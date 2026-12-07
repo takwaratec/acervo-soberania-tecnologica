@@ -25358,3 +25358,156 @@ docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:66:  68.463 de f
 docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:69:- **c10b** — A quarta parcela são os 4.610 vínculos de outras gratificações, que somam 51.497.810,20
 docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:72:  51.497.810,20, fecha em 8.218.012.447,18, que é o total de c7, o que prova que nenhuma linha de remuneração
 
+ exited 1 in 31517ms:
+priority mapping ids Counter({'sem_posto': 511184, 'funcao': 68741, 'cargo': 19348, 'outras': 9168})
+Traceback (most recent call last):
+  File "/tmp/audit_rem.py", line 14, in <module>
+    amt=sum((Decimal(r[k].replace('.','').replace(',','.')) for k in amount_fields),Decimal(0)); totals[c]+=amt;lines[c]+=1
+  File "/tmp/audit_rem.py", line 14, in <genexpr>
+    amt=sum((Decimal(r[k].replace('.','').replace(',','.')) for k in amount_fields),Decimal(0)); totals[c]+=amt;lines[c]+=1
+             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+decimal.InvalidOperation: [<class 'decimal.ConversionSyntax'>]
+
+exec
+/bin/zsh -lc "sed -i '' \"s/Decimal(r\\[k\\].replace('.','').replace(',','.'))/Decimal((r[k] or '0').replace(',','.'))/\" /tmp/audit_rem.py
+python3 /tmp/audit_rem.py" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 31561ms:
+priority mapping ids Counter({'sem_posto': 511184, 'funcao': 68741, 'cargo': 19348, 'outras': 9168})
+lines Counter({'sem_posto': 413135, 'funcao': 68463, 'cargo': 19295, 'outras': 4610}) sums Counter({'sem_posto': Decimal('6399841096.19'), 'funcao': Decimal('1349829953.03'), 'cargo': Decimal('416843587.76'), 'outras': Decimal('51497810.20')}) total 8218012447.18 missing 1
+sem_posto mean 15490.91966594454597165575417
+cargo mean 21603.71017154703291008033169
+funcao mean 19716.19638388618669938506931
+outras mean 11170.89158351409978308026030
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+p='/tmp/audit_rem.py'; s=open(p).read(); s=s.replace(\"totals=collections.Counter(); lines=collections.Counter(); missing=0\", \"totals=collections.Counter(); lines=collections.Counter(); missing=0; missing_sum=Decimal(0); missing_nonzero=0\")
+s=s.replace(\"if c is None: missing+=1;c='sem_posto'\\n amt=sum\", \"if c is None: missing+=1\\n amt=sum\")
+s=s.replace(\"totals[c]+=amt;lines[c]+=1\", \"\\n if c is None:\\n  missing_sum+=amt\\n  if amt: missing_nonzero+=1\\n  c='sem_posto'\\n totals[c]+=amt;lines[c]+=1\")
+s=s.replace(\"'missing',missing)\", \"'missing',missing,'missing_sum',missing_sum,'missing_nonzero',missing_nonzero)\")
+open(p,'w').write(s)
+PY
+python3 /tmp/audit_rem.py" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 30101ms:
+priority mapping ids Counter({'sem_posto': 511184, 'funcao': 68741, 'cargo': 19348, 'outras': 9168})
+lines Counter({'sem_posto': 413135, 'funcao': 68463, 'cargo': 19295, 'outras': 4610}) sums Counter({'sem_posto': Decimal('6399841096.19'), 'funcao': Decimal('1349829953.03'), 'cargo': Decimal('416843587.76'), 'outras': Decimal('51497810.20')}) total 8218012447.18 missing 1 missing_sum 0 missing_nonzero 0
+sem_posto mean 15490.91966594454597165575417
+cargo mean 21603.71017154703291008033169
+funcao mean 19716.19638388618669938506931
+outras mean 11170.89158351409978308026030
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+import zipfile,io,csv
+z=zipfile.ZipFile('_privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip')
+with z.open('202412_Remuneracao.csv') as f:
+ r=next(csv.reader(io.TextIOWrapper(f,encoding='latin1'),delimiter=';'))
+ for i,s in enumerate(r): print(i,s)
+PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 0ms:
+0 ANO
+1 MES
+2 Id_SERVIDOR_PORTAL
+3 CPF
+4 NOME
+5 REMUNERAÇÃO BÁSICA BRUTA (R$)
+6 REMUNERAÇÃO BÁSICA BRUTA (U$)
+7 ABATE-TETO (R$)
+8 ABATE-TETO (U$)
+9 GRATIFICAÇÃO NATALINA (R$)
+10 GRATIFICAÇÃO NATALINA (U$)
+11 ABATE-TETO DA GRATIFICAÇÃO NATALINA (R$)
+12 ABATE-TETO DA GRATIFICAÇÃO NATALINA (U$)
+13 FÉRIAS (R$)
+14 FÉRIAS (U$)
+15 OUTRAS REMUNERAÇÕES EVENTUAIS (R$)
+16 OUTRAS REMUNERAÇÕES EVENTUAIS (U$)
+17 IRRF (R$)
+18 IRRF (U$)
+19 PSS/RPGS (R$)
+20 PSS/RPGS (U$)
+21 DEMAIS DEDUÇÕES (R$)
+22 DEMAIS DEDUÇÕES (U$)
+23 PENSÃO MILITAR (R$)
+24 PENSÃO MILITAR (U$)
+25 FUNDO DE SAÚDE (R$)
+26 FUNDO DE SAÚDE (U$)
+27 TAXA DE OCUPAÇÃO IMÓVEL FUNCIONAL (R$)
+28 TAXA DE OCUPAÇÃO IMÓVEL FUNCIONAL (U$)
+29 REMUNERAÇÃO APÓS DEDUÇÕES OBRIGATÓRIAS (R$)
+30 REMUNERAÇÃO APÓS DEDUÇÕES OBRIGATÓRIAS (U$)
+31 VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - CIVIL (R$)(*)
+32 VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - CIVIL (U$)(*)
+33 VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - MILITAR (R$)(*)
+34 VERBAS INDENIZATÓRIAS REGISTRADAS EM SISTEMAS DE PESSOAL - MILITAR (U$)(*)
+35 VERBAS INDENIZATÓRIAS PROGRAMA DESLIGAMENTO VOLUNTÁRIO  MP 792/2017 (R$)
+36 VERBAS INDENIZATÓRIAS PROGRAMA DESLIGAMENTO VOLUNTÁRIO  MP 792/2017 (U$)
+37 TOTAL DE VERBAS INDENIZATÓRIAS (R$)(*)
+38 TOTAL DE VERBAS INDENIZATÓRIAS (U$)(*)
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+import zipfile,csv,io
+from decimal import Decimal
+p='_privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip'
+z=zipfile.ZipFile(p)
+cols=['REMUNERAÇÃO BÁSICA BRUTA (R"'$)'"','GRATIFICAÇÃO NATALINA (R"'$)'"','FÉRIAS (R"'$)'"','OUTRAS REMUNERAÇÕES EVENTUAIS (R"'$)'"','TOTAL DE VERBAS INDENIZATÓRIAS (R"'$)(*)'"']
+t={c:Decimal(0) for c in cols}; n=0
+with z.open('202412_Remuneracao.csv') as f:
+ for r in csv.DictReader(io.TextIOWrapper(f,encoding='latin1'),delimiter=';'):
+  n+=1
+  for c in cols:t[c]+=Decimal((r[c] or '0').replace(',','.'))
+print('rows',n,'fields',t,'remuneratory total',sum(t[c] for c in cols[:4]),'combined',sum(t.values()))
+PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 10936ms:
+rows 505503 fields {'REMUNERAÇÃO BÁSICA BRUTA (R$)': Decimal('6038931222.32'), 'GRATIFICAÇÃO NATALINA (R$)': Decimal('854248708.93'), 'FÉRIAS (R$)': Decimal('1042000153.19'), 'OUTRAS REMUNERAÇÕES EVENTUAIS (R$)': Decimal('282832362.74'), 'TOTAL DE VERBAS INDENIZATÓRIAS (R$)(*)': Decimal('608918911.10')} remuneratory total 8218012447.18 combined 8826931358.28
+
+codex
+## Resultado por ficha
+
+- [FUNAI — demonstrações contábeis](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/povos-indigenas/funai-2024-demonstracoes-contabeis.md>) — **PASS**. Na p. 1.5 do PDF, a fonte imprime dotação inicial **R$ 735.516.315,00**, atualizada **R$ 1.085.839.595,00**, empenhado **R$ 1.095.210.173,96**, liquidado **R$ 754.991.457,10** e pago **R$ 707.781.547,63**; a ficha traz os mesmos valores. Correntes: dotação atualizada **R$ 1.030.183.630,00**, empenhado **R$ 1.040.691.901,68** e liquidado **R$ 740.527.231,19** — a ficha só afirma este último valor. No Anexo 2, **R$ 192.671.927,16** inscritos em exercícios anteriores e **R$ 103.854.377,14** de saldo: iguais na ficha. A variação calculada é **47,63%**, arredondada corretamente para **47,6%**. A distinção entre empenhado, liquidado e pago está preservada; a seção 3 não é contrariada.
+
+- [Gane — crítica ao tecnofeudalismo](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/povos-indigenas/gane-2024-critica-tecnofeudalismo.md>) — **PASS**. O original imprime *Journal of Classical Sociology*, 2024, pp. **1–16**, e confirma os argumentos resumidos nas pp. 1–2. A ficha não contém claim numérico material adicional. A frase removida sobre ser “a única” que sobrevive ao parecer não aparece; a seção 3 mantém a ressalva de que a crítica não é veredito.
+
+- [Servidores — competência 12/2024](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/servidores-federais-2024-cargos-comissionados.md>) — **PASS**. Recomputação de `202412_Cadastro.csv`: **746.358** linhas; **35.058** sigilosas; **711.300** não sigilosas. Cargos: CD **8.919**, CCX **7.902**, CCT **2.488**, CCD **40**, total **19.349**. Funções: FEX **28.787**, FG **26.066**, FUC **12.072**, FGR **1.492**, total **68.741**. Outras gratificações: **9.168**; as parcelas somam **97.258**. Tudo coincide com a ficha. A seção 3 não é contrariada. A `nota_de_classificacao` resolve a exceção: `instrumento-de-pesquisa` é tipo válido no validador, e a nota explica que se trata de microdado, sem tipo documental próprio.
+
+- [Série de postos e remuneração](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md>) — **FAIL**. Os números conferem: cargos **10.991 / 11.280 / 19.019 / 19.349 / 19.627**; funções **59.461 / 60.597 / 65.363 / 68.741 / 70.517**; outras gratificações **21.447 / 21.041 / 9.165 / 9.168 / 9.537**; vínculos não sigilosos **742.474 / 715.892 / 699.445 / 711.300 / 739.383**, nas cinco competências listadas. As somas são **91.899 / 92.918 / 93.547 / 97.258 / 99.681**. Crescimentos: **78,6%**, **18,6%**, queda de vínculos de **0,4%**, e **68,6%** para cargos entre 2021 e 2023 — todos corretos.
+
+  Em 12/2024, as **505.503** linhas de remuneração fecham: **413.135** sem posto, **19.295** cargo, **68.463** função e **4.610** outras gratificações. As somas, respectivamente, são **R$ 6.399.841.096,19**, **R$ 416.843.587,76**, **R$ 1.349.829.953,03** e **R$ 51.497.810,20**; total remuneratório **R$ 8.218.012.447,18**. Com **R$ 608.918.911,10** em verbas indenizatórias, o total é **R$ 8.826.931.358,28**. Médias e percentuais também fecham: **R$ 15.490,92**, **R$ 21.603,71** e **R$ 19.716,20**; **39,5%** e **27,3%** a mais.
+
+  **Bloqueio:** um registro de remuneração não encontrou correspondência no Cadastro; seus quatro componentes remuneratórios somam **R$ 0,00**. Para reproduzir a contagem de 413.135, ele precisa ser tratado como “sem posto”. Isso não altera os totais em reais, mas a ficha não explicita essa regra nem demonstra a classificação desse registro. A soma exata de c10c confirma o fechamento dos valores, mas sozinha não prova que todas as linhas foram classificadas corretamente. A seção 3 não é contrariada. Para tornar c8–c10 reproduzíveis, faltam declarar o vínculo entre os arquivos e como casos sem correspondência são classificados.
+
+- [MGI — Relatório de Gestão Integrado 2023](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md>) — **FAIL**. Os claims numéricos conferem: p. 9 e p. 89 imprimem **909 serviços**, **R$ 3,30 bilhões**, **4 milhões** de transações e **72** interfaces; pp. 9 e 27 sustentam **126 instituições e 14 estados**, **90%** e **R$ 3,3 bilhões** no período do PPA. A busca no texto das **149** páginas retorna **0** ocorrências de “inteligência artificial”; a extração com separadores entre páginas tem **267.634** caracteres. “Metodologia” aparece **14** vezes, sem página em comum com “economia”; as três expressões de c7 têm zero ocorrências. A seção 3 não é contrariada.
+
+  **Bloqueio:** a seção 4 afirma que não há linha nem número sobre redução de estrutura. O relatório, porém, informa **20.871 autorizações de ingresso** (p. 57), **6.640 vagas** no Concurso Público Nacional Unificado (p. 58) e a intenção de reduzir o quantitativo de carreiras (p. 58). A afirmação ampla precisa ser corrigida ou delimitada à ausência de uma redução de postos atribuída à digitalização.
+
+## Localizadores e observações
+
+Os localizadores de página dos PDFs são suficientes; para os claims de c2 e c4 do MGI, acrescentar a p. 27 deixaria a referência mais direta. Nos dados, os pacotes e membros CSV identificam as fontes, mas a série precisa registrar a regra de junção e o tratamento do registro sem correspondência para o leitor reproduzir a classificação.
+
+Há um erro separado no `MANIFESTO.json`: para 12/2024 diz **74.635** linhas em Cadastro; o CSV contém **746.358** linhas de dados. A ficha de 2024 traz o valor correto. É manutenção do manifesto, não divergência da ficha.
+tokens used
+154.479
+## Resultado por ficha
+
+- [FUNAI — demonstrações contábeis](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/povos-indigenas/funai-2024-demonstracoes-contabeis.md>) — **PASS**. Na p. 1.5 do PDF, a fonte imprime dotação inicial **R$ 735.516.315,00**, atualizada **R$ 1.085.839.595,00**, empenhado **R$ 1.095.210.173,96**, liquidado **R$ 754.991.457,10** e pago **R$ 707.781.547,63**; a ficha traz os mesmos valores. Correntes: dotação atualizada **R$ 1.030.183.630,00**, empenhado **R$ 1.040.691.901,68** e liquidado **R$ 740.527.231,19** — a ficha só afirma este último valor. No Anexo 2, **R$ 192.671.927,16** inscritos em exercícios anteriores e **R$ 103.854.377,14** de saldo: iguais na ficha. A variação calculada é **47,63%**, arredondada corretamente para **47,6%**. A distinção entre empenhado, liquidado e pago está preservada; a seção 3 não é contrariada.
+
+- [Gane — crítica ao tecnofeudalismo](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/povos-indigenas/gane-2024-critica-tecnofeudalismo.md>) — **PASS**. O original imprime *Journal of Classical Sociology*, 2024, pp. **1–16**, e confirma os argumentos resumidos nas pp. 1–2. A ficha não contém claim numérico material adicional. A frase removida sobre ser “a única” que sobrevive ao parecer não aparece; a seção 3 mantém a ressalva de que a crítica não é veredito.
+
+- [Servidores — competência 12/2024](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/servidores-federais-2024-cargos-comissionados.md>) — **PASS**. Recomputação de `202412_Cadastro.csv`: **746.358** linhas; **35.058** sigilosas; **711.300** não sigilosas. Cargos: CD **8.919**, CCX **7.902**, CCT **2.488**, CCD **40**, total **19.349**. Funções: FEX **28.787**, FG **26.066**, FUC **12.072**, FGR **1.492**, total **68.741**. Outras gratificações: **9.168**; as parcelas somam **97.258**. Tudo coincide com a ficha. A seção 3 não é contrariada. A `nota_de_classificacao` resolve a exceção: `instrumento-de-pesquisa` é tipo válido no validador, e a nota explica que se trata de microdado, sem tipo documental próprio.
+
+- [Série de postos e remuneração](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md>) — **FAIL**. Os números conferem: cargos **10.991 / 11.280 / 19.019 / 19.349 / 19.627**; funções **59.461 / 60.597 / 65.363 / 68.741 / 70.517**; outras gratificações **21.447 / 21.041 / 9.165 / 9.168 / 9.537**; vínculos não sigilosos **742.474 / 715.892 / 699.445 / 711.300 / 739.383**, nas cinco competências listadas. As somas são **91.899 / 92.918 / 93.547 / 97.258 / 99.681**. Crescimentos: **78,6%**, **18,6%**, queda de vínculos de **0,4%**, e **68,6%** para cargos entre 2021 e 2023 — todos corretos.
+
+  Em 12/2024, as **505.503** linhas de remuneração fecham: **413.135** sem posto, **19.295** cargo, **68.463** função e **4.610** outras gratificações. As somas, respectivamente, são **R$ 6.399.841.096,19**, **R$ 416.843.587,76**, **R$ 1.349.829.953,03** e **R$ 51.497.810,20**; total remuneratório **R$ 8.218.012.447,18**. Com **R$ 608.918.911,10** em verbas indenizatórias, o total é **R$ 8.826.931.358,28**. Médias e percentuais também fecham: **R$ 15.490,92**, **R$ 21.603,71** e **R$ 19.716,20**; **39,5%** e **27,3%** a mais.
+
+  **Bloqueio:** um registro de remuneração não encontrou correspondência no Cadastro; seus quatro componentes remuneratórios somam **R$ 0,00**. Para reproduzir a contagem de 413.135, ele precisa ser tratado como “sem posto”. Isso não altera os totais em reais, mas a ficha não explicita essa regra nem demonstra a classificação desse registro. A soma exata de c10c confirma o fechamento dos valores, mas sozinha não prova que todas as linhas foram classificadas corretamente. A seção 3 não é contrariada. Para tornar c8–c10 reproduzíveis, faltam declarar o vínculo entre os arquivos e como casos sem correspondência são classificados.
+
+- [MGI — Relatório de Gestão Integrado 2023](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md>) — **FAIL**. Os claims numéricos conferem: p. 9 e p. 89 imprimem **909 serviços**, **R$ 3,30 bilhões**, **4 milhões** de transações e **72** interfaces; pp. 9 e 27 sustentam **126 instituições e 14 estados**, **90%** e **R$ 3,3 bilhões** no período do PPA. A busca no texto das **149** páginas retorna **0** ocorrências de “inteligência artificial”; a extração com separadores entre páginas tem **267.634** caracteres. “Metodologia” aparece **14** vezes, sem página em comum com “economia”; as três expressões de c7 têm zero ocorrências. A seção 3 não é contrariada.
+
+  **Bloqueio:** a seção 4 afirma que não há linha nem número sobre redução de estrutura. O relatório, porém, informa **20.871 autorizações de ingresso** (p. 57), **6.640 vagas** no Concurso Público Nacional Unificado (p. 58) e a intenção de reduzir o quantitativo de carreiras (p. 58). A afirmação ampla precisa ser corrigida ou delimitada à ausência de uma redução de postos atribuída à digitalização.
+
+## Localizadores e observações
+
+Os localizadores de página dos PDFs são suficientes; para os claims de c2 e c4 do MGI, acrescentar a p. 27 deixaria a referência mais direta. Nos dados, os pacotes e membros CSV identificam as fontes, mas a série precisa registrar a regra de junção e o tratamento do registro sem correspondência para o leitor reproduzir a classificação.
+
+Há um erro separado no `MANIFESTO.json`: para 12/2024 diz **74.635** linhas em Cadastro; o CSV contém **746.358** linhas de dados. A ficha de 2024 traz o valor correto. É manutenção do manifesto, não divergência da ficha.

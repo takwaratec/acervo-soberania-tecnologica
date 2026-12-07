@@ -23,9 +23,10 @@ nota_de_arquivo: "o primeiro download veio truncado em 3,67 MB de 17,2 MB e o PD
 # O próprio MGI declara 3,3 bilhões de economia digital e nunca menciona inteligência artificial
 
 > **Síntese:** o relatório de gestão de 2023 do ministério que centraliza pessoal e transformação digital
-> registra 909 serviços integrados na Infraestrutura Nacional de Dados e 3,30 bilhões de reais de economia
-> acumulada no período do PPA, e a expressão «inteligência artificial» não aparece uma única vez no documento
-> (149 páginas, zero ocorrências).
+> registra 909 serviços integrados e 3,30 bilhões de reais de economia acumulada atribuída à integração de
+> sistemas, e no mesmo documento registra recomposição da força de trabalho, com 20.871 autorizações de ingresso
+> em 2023 e 6.640 vagas no CPNU. As duas coisas convivem em 149 páginas sem que o relatório as relacione, e a
+> expressão «inteligência artificial» não aparece uma única vez.
 
 ## 1. O que o documento é
 
@@ -55,6 +56,17 @@ redução de estrutura.
   «economia».
 - **c7** — As expressões «custo de pessoal», «despesa de pessoal» e «servidores ativos» têm zero ocorrências cada
   uma no texto extraído (mesmo método de busca; zero resultados para as três).
+- **c8** — Em 2023 o MGI registra 20.871 autorizações para ingresso de pessoas, entre cargos permanentes e
+  contratações temporárias, assim distribuídas: 9.116 em novos concursos públicos, 9.009 em novas contratações
+  temporárias, 1.737 em concursos já realizados e 1.009 de aumento de vagas em concursos (p. 58 do relatório;
+  índice 56 do PDF).
+- **c9** — O relatório declara que «o governo atuou fortemente na recomposição da força de trabalho na
+  administração pública federal», e justifica a medida pelo fato de os quadros de pessoal estarem «defasados
+  devido aos poucos concursos públicos realizados nos últimos anos» (p. 58 do relatório; índice 56 do PDF).
+- **c10** — O Concurso Público Nacional Unificado, concebido em 2023, oferta 6.640 vagas na primeira edição e tem
+  entre seus objetivos contribuir para a redução da fragmentação das carreiras (p. 58 do relatório).
+- **c11** — A Lei 14.724 de 2023 e a Medida Provisória 1.203 de 2023 transformaram cargos obsoletos em outros
+  cargos, e a MP reestruturou quatro carreiras (p. 59 do relatório).
 
 **Denominadores.** Contagens feitas sobre o texto extraído da camada do PDF, que tem 267.634 caracteres. Termo
 que não aparece na camada pode existir em imagem, e o documento tem gráficos; por isso «zero ocorrências» vale
@@ -69,23 +81,30 @@ para o texto, não para os elementos gráficos.
   início. Sem metodologia, é afirmação do órgão, não medição verificável.
 - Não autoriza somar essa economia a gasto evitado com pessoal. O documento não afirma que houve redução de
   postos por causa da digitalização, e essa ligação seria nossa.
-- Não autoriza tratar o relatório como prova de que o aparato cresceu ou encolheu. Os números de postos vêm da
-  base de servidores, não deste documento.
+- Não autoriza tratar o relatório como prova de que o aparato cresceu ou encolheu em termos líquidos. Ele registra
+  20.871 autorizações de ingresso, o que é fluxo de entradas, e não estoque. Estoque vem da base de servidores.
+- Não autoriza dizer que a recomposição foi feita para compensar a digitalização, nem que houve intenção de
+  reduzir quadros. O relatório não afirma nenhuma das duas coisas.
+- Não autoriza somar 20.871 autorizações a 6.640 vagas do CPNU. A primeira é autorização de ingresso de 2023, a
+  segunda é oferta de concurso com prova em 2024, e as duas se sobrepõem em parte.
 - Não autoriza usar os 90 por cento de digitalização como indicador de eficiência. Digitalizar serviço não é o
   mesmo que reduzir custo, e o documento não mede o custo antes e depois.
 
 ## 4. Por que serve ao eixo, e o que ele traz de novo
 
-O valor que o eixo procurava está aqui, e está como declaração do próprio órgão. **O MGI registra 3,3 bilhões de
-reais de economia acumulada atribuída à integração de sistemas e, no mesmo documento de 149 páginas, não há uma
-linha sobre redução de estrutura nem sobre inteligência artificial.**
+O documento entrega mais do que se esperava, e entrega nos dois sentidos. O MGI registra **3,3 bilhões de reais
+de economia acumulada atribuída à integração de sistemas** (p. 11) e, no mesmo relatório, registra
+**recomposição da força de trabalho**: 20.871 autorizações de ingresso em 2023 (p. 58) e 6.640 vagas no CPNU
+(p. 58), com a justificativa de que os quadros estavam defasados por falta de concursos.
 
-Isso sustenta uma formulação que a peça pode fazer sem inventar causa, e a formulação é sobre o registro, não
-sobre o resultado. O órgão registra o ganho que atribui à digitalização e não registra a contrapartida em
-estrutura. Se a economia declarada é real, é outra pergunta, e a ficha não a resolve.
+O que o relatório não faz é ligar uma coisa à outra. Ele mede a economia que atribui à digitalização e trata a
+força de trabalho como recomposição, sem em nenhum ponto dizer que a ferramenta nova permitiria quadros menores,
+ou que permitiu. A contrapartida em estrutura não aparece como conta, e aparece como expansão.
 
-A assimetria é o que se pode afirmar com segurança, e ela é verificável por qualquer leitor com o PDF aberto:
-há um número de economia, e não há número de estrutura.
+Isso muda a formulação que a peça pode fazer, e muda para melhor. A frase defensável não é que o governo mede o
+ganho e esconde o custo. É que ele mede o ganho da digitalização em reais, declara recomposição de pessoal no
+mesmo exercício, e não relaciona os dois em lugar nenhum. A pergunta «se a ferramenta faz mais, por que o quadro
+cresce» fica sem resposta no documento, e é uma pergunta que o documento torna inevitável.
 
 O segundo achado é sobre a qualidade do número. A economia de 3,3 bilhões circula como fato em material de
 divulgação, e no documento que a declara não há metodologia, nem período fechado, nem contrafactual. Cobrar a memória de cálculo do próprio órgão é mais

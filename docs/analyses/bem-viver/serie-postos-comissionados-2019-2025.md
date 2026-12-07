@@ -72,6 +72,14 @@ tecnológico deveria aparecer nos números.
   51.497.810,20, fecha em 8.218.012.447,18, que é o total de c7, o que prova que nenhuma linha de remuneração
   ficou fora da classificação (recomputado; fecha exato ao centavo).
 
+**Regra de junção, para a contagem ser reproduzível.** O Cadastro e a Remuneração são ligados por
+`Id_SERVIDOR_PORTAL`. Quando o mesmo id aparece em mais de um órgão no Cadastro, vale a primeira ocorrência para
+efeito da sigla, porque o posto é do vínculo e o objetivo é classificar a categoria, não somar órgãos. O Cadastro
+de 12/2024 tem 608.442 ids distintos contra 746.358 linhas, e é essa diferença que explica os dois números.
+Na Remuneração de 12/2024, 505.503 linhas, **um único registro não tem correspondência no Cadastro**: linha com
+`Id_SERVIDOR_PORTAL` vazio e os quatro componentes remuneratórios em zero. Ele é classificado como «sem posto» e
+não altera nenhum total em reais, porque vale zero. É a única ocorrência do tipo nas cinco competências.
+
 **Denominadores.** Contagem de vínculos, não de pessoas. Cinco competências de dezembro, não doze meses: os
 valores de dezembro incluem gratificação natalina e não podem ser multiplicados por doze para estimar o ano.
 Valores nominais, sem deflação. Sigilosos ficam fora e são de 28.416 a 35.608 vínculos por competência. Em
