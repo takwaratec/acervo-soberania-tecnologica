@@ -1,0 +1,104 @@
+{
+ "schema": "AUDITORIA_EXTERNA_MANIFESTO/1",
+ "frente": "CUPULAS-GEODESICAS",
+ "rodada": "SOL-R2",
+ "data": "2026-12-07",
+ "auditor": "Sol (externo)",
+ "objeto": {
+  "arquivo": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+  "copia_no_pacote": "material/PUBLICADO_prosa.md",
+  "sha256": "1315a143400afe8eea809251c4cd9c19f6040ac175a731d5dabddfbd8bf47357",
+  "bytes": 130940,
+  "e_o_objeto": true
+ },
+ "material_de_consulta": [
+  {
+   "arquivo": "material/COBERTURA_CITACOES.json",
+   "sha256": "441c80b16392996abc56f48b6c4a84dfcae385fb0bdbf2a9ae61678a1db1f852",
+   "bytes": 8504,
+   "e_o_objeto": false,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "arquivo": "material/_indice.json",
+   "sha256": "89715d5caca98ff477828788d084777f2d4f4ea9153a658aa9752b00b0eb628c",
+   "bytes": 12475,
+   "e_o_objeto": false,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "arquivo": "material/citacoes.json",
+   "sha256": "f77fbe51fb9bdc21dc31485623018251ab220035de9c415daf10ab5fce1f06d8",
+   "bytes": 2889,
+   "e_o_objeto": false,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "arquivo": "material/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+   "sha256": "fb9560d03afe605d21d029c65eee37e6aa4b3682d67af2a1cbf0bf498122f732",
+   "bytes": 11557,
+   "e_o_objeto": false,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "arquivo": "material/ACATAMENTO_TECO_R3_20261207.json",
+   "sha256": "a5fa4aa38cf4f82572f513614c94777064bb96ab0b3d98c321021593db891cc7",
+   "bytes": 1653,
+   "e_o_objeto": false,
+   "metodo": "git_show_no_commit"
+  },
+  {
+   "arquivo": "material/pacote_cupulas.json",
+   "sha256": "588d6500cd5d09ac022a7da2f1f9640f5995fb69ddd04a9cee00e99560f379a8",
+   "bytes": 37459,
+   "e_o_objeto": false,
+   "metodo": "git_show_no_commit"
+  }
+ ],
+ "contagens": {
+  "arquivos_no_pacote": 10,
+  "objetos_auditados": 1,
+  "materiais_de_consulta": 6,
+  "arquivos_de_governanca_do_pacote": 3,
+  "objetos_em_custodia_privada": 21
+ },
+ "o_que_esta_rodada_prova": [
+  "coerencia entre o texto, o mapa de cobertura e as unidades transcritas",
+  "que as quatro correcoes declaradas de hoje sao correcoes",
+  "que a retirada da fonte propria nao deixou afirmacao orfa"
+ ],
+ "o_que_esta_rodada_nao_prova": [
+  "correspondencia de citacao contra o PDF — os binarios estao no Drive, nao neste pacote",
+  "integridade do binario no provedor — hash prova que o arquivo do Drive e o do disco, nao que e a obra",
+  "que as 5 unidades em REVISAR estejam resolvidas — estao vedadas por decisao declarada"
+ ],
+ "custodia": {
+  "caminho_canonico": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206",
+  "ponteiro": "material/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+  "lotes": [
+   "raiz (3 objetos)",
+   "originais-obtidos-20261207 (5)",
+   "lacunas-fechadas-20261207 (10)",
+   "gavetas antigas (3)"
+  ]
+ },
+ "controle_negativo_ja_rodado": {
+  "o_que": "gate de modalidade prosa x unidade, que exige campo declarado no front matter e reprova quando ausente",
+  "saida_de_referencia": "ANCORAS=113 PAGINA_EXATA=68 POR_FONTE=45 SEM_UNIDADE=0 VEREDITO=PASS_PARCIAL",
+  "self_test": "SELF-TEST: PASS (11 asserções)",
+  "declaracao": "o gate mede cobertura de ancoras, NAO correspondencia de citacao. Ver a nota de limite no brief."
+ },
+ "lista_de_arquivos_do_pacote": [
+  "BRIEF_SOL_R2.md",
+  "MANIFESTO_AUDITORIA_SOL_R2.json",
+  "MANIFESTO_SHA256.txt",
+  "material/ACATAMENTO_TECO_R3_20261207.json",
+  "material/COBERTURA_CITACOES.json",
+  "material/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+  "material/PUBLICADO_prosa.md",
+  "material/_indice.json",
+  "material/citacoes.json",
+  "material/pacote_cupulas.json"
+ ],
+ "nota_de_contagem": "arquivos_no_pacote conta TODOS os arquivos do diretorio, inclusive brief e manifesto; objetos_auditados e materiais_de_consulta contam outra coisa. Os tres numeros nao se somam."
+}

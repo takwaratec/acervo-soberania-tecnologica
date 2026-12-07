@@ -1,0 +1,32 @@
+{
+ "rodada": "R3",
+ "data": "2026-12-07",
+ "parecer_lido": "auditoria_interna_teco/r3/PARECER.md",
+ "veredito_recebido": "CORRIGIR_ANTES",
+ "achados": [
+  {
+   "id": "R3-A1",
+   "tipo": "defeito meu, procedente",
+   "achado": "A cobertura de 132 citações não está demonstrada pelo índice nem pelas unidades.",
+   "medicao": "O índice tem total_unidades e por_decisao, mas nenhum mapa citação→arquivo. A afirmação do texto era verdadeira (132/132) e o artefato que a sustentava não existia.",
+   "acao": "Criado unidades/COBERTURA_CITACOES.json: 33 obras, 132 ocorrências, todas resolvidas para arquivo de unidades, com sha256 do texto medido. O parágrafo passou a apontar o mapa. Medido: obras_sem_unidades=0."
+  },
+  {
+   "id": "R3-A2",
+   "tipo": "limite do pacote, não do objeto",
+   "achado": "A07/Mncwango: as unidades não transcrevem as Tabelas 6 e 7, então a comparação inteira não é conferível pelas unidades entregues.",
+   "medicao": "Fato verdadeiro: A07.unidades.json transcreve a Tabela 5 e a p. 13, não as Tabelas 6 e 7.",
+   "acao": "Registrado como limite do pacote. A prova está no PDF custodiado (A07), páginas 12-13; acrescentar unidade de Tabela 6/7 fica para a próxima rodada de extração."
+  },
+  {
+   "id": "R3-A3",
+   "tipo": "confirmado",
+   "achado": "12 de 12 afirmações novas conferidas; nenhuma invenção; nenhuma citação trocada sobrevivente; nenhum órfão do RESCK.",
+   "medicao": "—",
+   "acao": "Nada a fazer."
+  }
+ ],
+ "o_que_o_parecer_nao_cobriu": [
+  "As 5 unidades ainda em REVISAR (A07-U04, MELO-U07, MELO-U09, IMPERVEG-U08, IMPERVEG-U10) não foram julgadas nesta rodada."
+ ]
+}
