@@ -131,5 +131,106 @@
    "o_que_prova": "que a tabela de onze fatias, a média 3,78 MPa e a faixa 2,27-5,29 MPa estão no original custodiado, p. 52",
    "o_que_nao_prova": "que a média 3,78 seja a aritmética das onze fatias (é 3,689); e não cobre o 3,46 MPa, que é de Ghavami e Marinho (2001)"
   }
- ]
+ ],
+ "lote_3_lacunas_fechadas_20261207": {
+  "caminho": "TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/lacunas-fechadas-20261207",
+  "metodo": "sha256 local; rclone hashsum SHA256 do provedor (10 de 10 batem); reabertura do seixas-2024-tese.pdf com hash igual, 174 p. e as paginas 149 e 162 conferidas",
+  "conferencia": {
+   "hash_do_provedor": "10 de 10 batem",
+   "reabertura": "1 de 1 (seixas-2024-tese.pdf)"
+  },
+  "objetos": [
+   {
+    "arquivo": "lao-2021.pdf",
+    "obra": "LAO, Hange (2021) — Connections for Bamboo Structures, IOP Conf. Ser. 783:012028",
+    "url_de_origem": "https://iopscience.iop.org/article/10.1088/1755-1315/783/1/012028/pdf",
+    "ficha": "A16",
+    "sha256": "11a7744107bbdf6b5726b8a71c1d4a8bb007e6a179b1eee595ffb33817ed7351",
+    "bytes": 2880236,
+    "drive_id": "1qzRuQ60z5n5oZCMO0k7FCXg3muq1FRWA"
+   },
+   {
+    "arquivo": "abanoz-2025.pdf",
+    "obra": "ABANOZ et al. (2025) — Bamboo Dome, ICCAUA v.8, p.262-268",
+    "url_de_origem": "https://journal.iccaua.com/jiccaua/article/download/649/561/1284",
+    "ficha": "A18",
+    "sha256": "2d50fd771d9b35bf714db2e877f73ca57677ed748bc536309b774dc7bada1727",
+    "bytes": 1067375,
+    "drive_id": "1OhMiTkyRuX0E21gURaiEVD6dddLPaHsZ"
+   },
+   {
+    "arquivo": "melo-2014.pdf",
+    "obra": "CORREIA DE MELO et al. (2014) — El LILD y las estructuras autoportantes, ARQ (PUC Chile)",
+    "url_de_origem": "https://www.redalyc.org/pdf/375/37532094014.pdf",
+    "ficha": "A19",
+    "sha256": "cca2f3b515fbb3a40747e487f0446a31cbd51e6c63939ece295d49761ee234ac",
+    "bytes": 255875,
+    "drive_id": "1g8UGe1RiXqdUeh2Ww4D2HgAqfMRW5Kk7"
+   },
+   {
+    "arquivo": "sasahara-2025.pdf",
+    "obra": "SASAHARA (2025) — aderência bambu-concreto, JRESM",
+    "url_de_origem": "https://jresm.org/wp-content/uploads/resm2025-658ma0204rs.pdf",
+    "ficha": "A20",
+    "sha256": "4d648754a5b14330a0ebec793e61cc8be92fbfd98be97027bdbd196eb5d15327",
+    "bytes": 1232090,
+    "drive_id": "1-CFSvythwTLXcMhVTZzCfb31i0f_1TkM"
+   },
+   {
+    "arquivo": "torres-2019.pdf",
+    "obra": "TORRES et al. (2019) — Deployable bamboo dome, IASS Form and Force",
+    "url_de_origem": "https://congress.cimne.com/formandforce2019/admin/files/fileabstract/a751.pdf",
+    "ficha": "A17",
+    "sha256": "f1091c592236914ae3dad87d5e119e7320c49c01aede103e52ac0f73adf83c76",
+    "bytes": 238431,
+    "drive_id": "1bkeBVsw_AxA9_SrvSFqWIa06TGZKyCrh"
+   },
+   {
+    "arquivo": "torres-2021.pdf",
+    "obra": "TORRES LONDOÑO (2021) — Domos desplegables, tese UPC/TDX",
+    "url_de_origem": "https://www.tdx.cat/bitstream/handle/10803/674741/TNPTL1de1.pdf",
+    "ficha": "A21",
+    "sha256": "b6d63743bb1af6d71771e78c9fb167cabc06e35c453fbb7797a22ec3e061c65a",
+    "bytes": 66430683,
+    "drive_id": "11pFvA4sOxe9MOCJhLPEmQ9OOICM8Tg8M"
+   },
+   {
+    "arquivo": "drumond-wiedman-2017.pdf",
+    "obra": "DRUMOND; WIEDMAN (2017) — Bambus no Brasil, Embrapa, 659 p.",
+    "url_de_origem": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1078373/1/26392.pdf",
+    "ficha": "A25",
+    "sha256": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b",
+    "bytes": 22523164,
+    "drive_id": "1vwvCRziGECiu5MKv_aYULT2V2NWH4wTb"
+   },
+   {
+    "arquivo": "harries-manual.pdf",
+    "obra": "HARRIES; ROGERS; BRANCACCIO — Manual for the design of bamboo structures to ISO 22156:2021 (IStructE/Arup/INBAR)",
+    "url_de_origem": "https://arup.com/globalassets/downloads/insights/d/designing-sustainable-and-resilient-bamboo-buildings/manual-for-the-design-of-bamboo-structures.pdf",
+    "ficha": "A22",
+    "sha256": "e485fc674fce7434718364711a7749df4b86563c78829bd9481efa5b9b4bd86b",
+    "bytes": 7856938,
+    "drive_id": "1GweNZoTq7yj8czJlJ4Td_a8Bm6x9WS-B"
+   },
+   {
+    "arquivo": "seixas-2024-tese.pdf",
+    "obra": "SEIXAS, Mario Augusto (2024) — tese PUC-Rio, Maxwell 68688",
+    "url_de_origem": "https://www.maxwell.vrac.puc-rio.br/68688/68688.PDF",
+    "ficha": "A15",
+    "sha256": "a769e3b4c5d913e3f6916f8bdb2de2dae97bbcdd81a45b2db8a0f3bfedf9de9a",
+    "bytes": 8861257,
+    "drive_id": "1G5DGxfbrV-UQDf5GEYx2pL9x05vLMNgr"
+   },
+   {
+    "arquivo": "rusinque-maxwell.pdf",
+    "obra": "RUSINQUE (2009) — versão de 14 p. depositada no Maxwell (modo I e II); NÃO é o integral de 70 p.",
+    "url_de_origem": "https://www.maxwell.vrac.puc-rio.br/16005/16005_1.PDF",
+    "ficha": "—",
+    "sha256": "5d70a715f2deb5d1f01e791e3e103f3d06ff7188b78e44fbf810c5b46bb9a1a4",
+    "bytes": 89159,
+    "drive_id": "15IGBRI036OU7B8aH88cxZQh0_aMwNGkQ"
+   }
+  ],
+  "o_que_esta_custodia_nao_prova": "que a obra seja a melhor fonte; que a norma ISO 22156 em si tenha sido lida — o custodiado é o MANUAL, não a norma"
+ }
 }

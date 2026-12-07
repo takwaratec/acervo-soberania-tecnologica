@@ -3,9 +3,9 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-07",
  "metodo": "fitz (PyMuPDF 1.24.14), pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 134,
+ "total_unidades": 161,
  "por_decisao": {
-  "PASS": 125,
+  "PASS": 152,
   "REVISAR": 9
  },
  "fontes": [
@@ -223,6 +223,126 @@
    },
    "sha256": "d13ac6cd077f0f891e5f471d51353559280d5f02c29bfc24b84bfac23adf2ed1",
    "slug": "rusinque-2009-tenacidade-modo-i-ii"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A15.unidades.json",
+   "ficha_id": "FICHA_A15_Seixas_2024_Tese_Juntas_Flexiveis",
+   "unidades": 5,
+   "por_decisao": {
+    "PASS": 5
+   },
+   "sha256": "15ff1c22e8e15d395f25dd1e32656a6ab7d4264ac81d004212981368f55ef1db",
+   "slug": "seixas-2024-juntas-flexiveis-esmagamento"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A16.unidades.json",
+   "ficha_id": "FICHA_A16_Lao_2021_Conexoes_Bambu",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "e212696f4946afb82229d89e59dee09be5bc2d2f977798e98a1d62029c795ab1",
+   "slug": "lao-2021-conexoes-estruturas-bambu"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A17.unidades.json",
+   "ficha_id": "FICHA_A17_Torres_2019_Deployable_Bamboo_Dome",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "cc00b97b59e77eee5a557362f540452f7779b7700530269b84d49e50d3c820cd",
+   "slug": "torres-2019-deployable-bamboo-dome"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A18.unidades.json",
+   "ficha_id": "FICHA_A18_Abanoz_2025_Bamboo_Dome_Digital",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "7e202c92b9b8b4da76e8a6e62a8ff324c98239b84f32e12f27e1daf7855c809b",
+   "slug": "abanoz-2025-bamboo-dome-digital"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A19.unidades.json",
+   "ficha_id": "FICHA_A19_Melo_2014_LILD_Estruturas_Autoportantes",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "3211e257d007d25c0f632a7bd1512c37deb6a3b3d34e66fc683e879b31e49398",
+   "slug": "melo-2014-lild-estruturas-autoportantes"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A20.unidades.json",
+   "ficha_id": "FICHA_A20_Sasahara_2025_Aderencia_Bambu_Concreto",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "47936a98dd2c47ed3928f0e09b338ebaaa7a5eb32ba5e0e9f21af1bea97eca89",
+   "slug": "sasahara-2025-aderencia-bambu-concreto"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A21.unidades.json",
+   "ficha_id": "FICHA_A21_Torres_2021_Domos_Desplegables_Tese",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "11baab5b3c8a8dd59cf44636d5555ecfecc999015597be42ca983682b4416d13",
+   "slug": "torres-2021-domos-desplegables-tese"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A22.unidades.json",
+   "ficha_id": "FICHA_A22_Harries_2022_Manual_ISO22156",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "4039f7d3ff0a821ce1293dc6f7133c52e636c08265f05a6917e87ab352dbf1ed",
+   "slug": "iso-22156-2022-capacidade-ligacoes"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A23.unidades.json",
+   "ficha_id": "FICHA_A23_Portaria_IAP_125_2009",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "815f0edff3204ebe9c09a4bf8c4b8e2c4a2e219efdfe8e2663f9c12113818243",
+   "slug": "portaria-iap-125-2009"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A24.unidades.json",
+   "ficha_id": "FICHA_A24_Dolci_Carvalho_2020_Vila_Velha",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "aca04db58a45906c7c753e30c4aecb9d1197b824f6649fcfbaf661dcc7fa2cce",
+   "slug": "dolci-carvalho-2020-controle-mecanico-vila-velha"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A25.unidades.json",
+   "ficha_id": "FICHA_A25_Drumond_Wiedman_2017_Bambus_no_Brasil",
+   "unidades": 1,
+   "por_decisao": {
+    "PASS": 1
+   },
+   "sha256": "65832e01f133699eeed9711c3f78b3f649b65f815cacf6f2fbf9d88f3714759d",
+   "slug": "drumond-wiedman-2017-bambus-no-brasil"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A26.unidades.json",
+   "ficha_id": "FICHA_A26_Brasil_2011_Lei_12484_PNMCB",
+   "unidades": 3,
+   "por_decisao": {
+    "PASS": 3
+   },
+   "sha256": "eb8408f807fa2897b6c01f91bf12ec7b35a9d51cd7b8039de3c2dc23cfe7ecd6",
+   "slug": "brasil-lei-12484-2011"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",

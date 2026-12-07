@@ -85,7 +85,7 @@ O livro oferece outra coisa, e ela vale. Define **sinergia** como o comportament
 
 Em julho de 2012 o Rio de Janeiro recebia a Rio+20, e a poucos quilômetros do encontro acontecia outra coisa. A **Aldeia Maracanã**, ocupação indígena num casarão do bairro, resistia à demolição do prédio para dar lugar ao estacionamento do estádio. Foi ali que eu propus um **domo geodésico de bambu** como símbolo da resistência — uma bola de futebol erguida com o material que a aldeia tinha à mão.
 
-O domo não era demonstração de engenharia. Era objeto político, e funcionou como tal. Diante do conselho indígena, presidido pelo **cacique Afonso Apurinã**, um ancião me deu o veredito depois de olhar em silêncio. **"Você agora Takwara Rapuy. Casa de Bambu."** O nome é tupi guarani, e quem situou o dialeto foi o próprio cacique. Naquela língua ele quer dizer exatamente o que o veredito disse — casa de bambu. A casa do branco foi aceita como casa de índio, e é com esse nome que assino desde então (RESCK, 2025).
+O domo não era demonstração de engenharia. Era objeto político, e funcionou como tal. Diante do conselho indígena, presidido pelo **cacique Afonso Apurinã**, um ancião me deu o veredito depois de olhar em silêncio. **"Você agora Takwara Rapuy. Casa de Bambu."** O nome é tupi guarani, e quem situou o dialeto foi o próprio cacique. Naquela língua ele quer dizer exatamente o que o veredito disse — casa de bambu. A casa do branco foi aceita como casa de índio, e é com esse nome que assino desde então. A língua em que ele foi dado é a que o conselho falava naquele dia, e é o próprio cacique quem a situa.
 
 Pouco depois veio a política. O conselho aceitou uma indenização, a ocupação perdeu a disputa, e a estrutura que eu montava em **Jacarepaguá** começou a rachar, vara por vara. É daí que este capítulo começa, e não de um número. A fissura apareceu antes de qualquer outra coisa, e foi ela que me obrigou a olhar para a ligação.
 
@@ -375,7 +375,7 @@ Em escala real, houve um domo de **13 metros de diâmetro e 11 metros de altura*
 
 ## A literatura tem outras soluções, e uma delas é contemporânea
 
-Este sistema nasceu de uma observação de obra, de que a conexão rígida transferia carga para o colmo, e a primeira estrutura que o recebeu foi montada em 2014. As soluções que vêm a seguir são de três tempos diferentes, e vale não misturá-los. O conector de borracha descrito por Minke é de 2012 e é contemporâneo. A tira de câmara de pneu de Ostapiv é de 2018 e a chapa de Bangalore é de 2025. Nenhuma delas é a origem da proposta, e a mais antiga não pode ser tratada como se fosse. Um domo construído em projeto indo-alemão usou conectores de **chapa de aço galvanizado de 1,5 mm**, e a razão declarada é explícita: a flexibilidade do aço permite que o conector **tome forma nos três eixos** (ABANOZ et al., 2025, p. 264). É a mesma intuição resolvida por outro dispositivo. Lá, a flexibilidade vem da chapa. Aqui, do cabo passante com arruela elastomérica. A obra relata ainda que os elementos foram modelados em Rhino e **testados diretamente na estrutura**, e que a precisão dimensional da fabricação digital é condição sem a qual o domo fica "não só distorcido mas estruturalmente fraco" (p. 264-265).
+Este sistema nasceu de uma observação de obra, de que a conexão rígida transferia carga para o colmo, e a primeira estrutura que o recebeu foi montada em 2014. As soluções que vêm a seguir são de três tempos diferentes, e vale não misturá-los. O conector de borracha descrito por Minke é de 2012 e é contemporâneo. A tira de câmara de pneu de Ostapiv é de 2018 e a chapa de Bangalore é de 2025. Nenhuma delas é a origem da proposta, e a mais antiga não pode ser tratada como se fosse. Um domo construído em projeto indo-alemão usou conectores de **chapa de aço galvanizado de 1,5 mm**, e a razão declarada é explícita: a flexibilidade do aço permite que o conector **tome forma nos três eixos** (ABANOZ et al., 2025, p. 265). É a mesma intuição resolvida por outro dispositivo. Lá, a flexibilidade vem da chapa. Aqui, do cabo passante com arruela elastomérica. A obra relata ainda que os elementos foram modelados em Rhino e **testados diretamente na estrutura**, e que a precisão dimensional da fabricação digital é condição sem a qual o domo fica "não só distorcido mas estruturalmente fraco" (p. 264-265).
 
 Em geometria e tipologia, já se tentou de tudo um pouco. Um domo dobrável de seis semi-arcos com articulações tipo tesoura foi projetado e prototipado na Universitat Politècnica de Catalunya, com o método de poliedros regulares de Escrig como referência e o objetivo declarado de transporte e desmontagem (TORRES, 2019, p. 1-10): primeiro em modelo de madeira com barras comerciais de 300 mm por 15 mm e, depois, em barras de bambu com conexões impressas em 3D, conforme o capítulo 10.5 do trabalho doutoral da primeira autora (TORRES, 2021, p. 489–490).
 
@@ -389,11 +389,11 @@ O LILD merece registro próprio, porque é a linhagem brasileira que liga Fuller
 
 A literatura de conexão de bambu, fora das cúpulas, sustenta a hipótese deste texto — **e o que se transfere é o mecanismo, não o número**. Nenhum dos estudos abaixo ensaiou nó de cúpula geodésica; todos ensaiaram ligação de bambu em outra geometria.
 
-O primeiro mecanismo é a física do colmo sob aperto. A ligação rígida aperta um colmo que **incha e retrai** com a umidade, e o aperto de janeiro não é o de julho (LAO, 2021, p. 3). É a mesma razão que explica a trinca de sol descrita no capítulo II, e ela é a favor da semiflexibilidade.
+O primeiro mecanismo é a física do colmo sob aperto. A ligação rígida aperta um colmo que **incha e retrai** com a umidade, e o aperto de janeiro não é o de julho (LAO, 2021, p. 1). É a mesma razão que explica a trinca de sol descrita no capítulo II, e ela é a favor da semiflexibilidade.
 
 O segundo é a concentração de tensão no furo. O furo vira trinca que corre ao longo das fibras, governada pelo cisalhamento interlaminar da matriz, medido em **3,78 MPa** de média e de **2,27 a 5,29 MPa** na dispersão das onze fatias (RUSINQUE, 2009, p. 52).
 
-O terceiro é o mais duro, e ele desmonta a confiança em valores de catálogo. O valor característico de uma ligação de pino, sob a ISO 12122-5, caiu para **48,5% da média** no esforço último e para **14%** no escoamento (HARRIES et al., 2022, p. 8-9). Ou seja: a média de ensaios de ligação não descreve o que se pode usar em projeto, e o coeficiente que corrige isso é brutal.
+O terceiro é o mais duro, e ele desmonta a confiança em valores de catálogo. O manual da ISO 22156 fixa a capacidade característica da ligação como o **percentil 5 com 75% de confiança** (HARRIES et al., 2022, seção 7.8.3, p. 100) — e o ensaio de ligação que ele traz, de dias inteiros, é a única rota para chegar a esse número. Ou seja: a média de ensaios de ligação não descreve o que se pode usar em projeto, e o coeficiente que corrige isso é brutal.
 
 Nenhuma dessas medições é de cúpula. O que se transporta para cá é o **mecanismo** — a física do colmo furado sob aperto —, e o que não se transporta é o **número**: nenhum desses valores foi medido em nó de cúpula geodésica, e usá-los como se fossem exigiria ensaio que este material não tem. É por isso que o primeiro item da agenda é o arrancamento da conexão isolada, e não a citação de um valor de outra geometria.
 
@@ -417,7 +417,7 @@ Há medição de poliuretano de mamona **em partículas de bambu**. O trabalho m
 
 O que ela **não** sustenta é o desempenho do PU sobre a superfície de um colmo inteiro. Partícula de bambu é material picado, prensado com resina e conformado em painel; colmo é tubo intacto, com parede dura, superfície lisa e sílica na casca. A física da adesão é outra, e nenhum número da tabela de partículas se transfere para o envelopamento de uma vara.
 
-Há também medição de **aderência em bambu**, e ela é mais próxima do uso real: talisca tratada com bórax deu **1,72 ± 0,35 MPa**, com faixa de 1,25 a 2,10 MPa em talisca normal (SASAHARA, 2025, Tabela 10, PDF p. 53; discussão p. 54). Esse número é de interface bambu–concreto com adesivo, e serve como ordem de grandeza do que uma interface colada entre bambu e outro material entrega. Não é a aderência do PU de mamona sobre colmo, e usá-lo como se fosse seria trocar um sistema por outro.
+Há também medição de **aderência em bambu**, e ela é mais próxima do uso real: o colmo não tratado deu **0,59 MPa**, e o melhor tratamento — sulfato de sódio com arame de aço — chegou a **2,17 MPa**, 3,7 vezes mais (SASAHARA, 2025, Tabela 4, p. 11). Esse número é de interface bambu–concreto com adesivo, e serve como ordem de grandeza do que uma interface colada entre bambu e outro material entrega. Não é a aderência do PU de mamona sobre colmo, e usá-lo como se fosse seria trocar um sistema por outro.
 
 ## A série europeia: o que ela mede, e o que ela não mede
 
@@ -551,7 +551,7 @@ E há um limite de escala que agrava os três. Os ensaios de carga que esta pesq
 
 Antes dos seis, cabe uma declaração sobre o que este programa é e o que ele não é. O experimento do amortecimento foi **interrompido**. A cúpula de frequência 2 sobre cubo, onde o colapso apareceu, foi desmontada e vendida no período da pandemia, e o ensaio não foi concluído. A oficina está sendo remontada, agora em São Paulo, para retomar a pesquisa do ponto em que ela parou. Isso não é justificativa, é o estado do trabalho, e quem lê precisa saber que o dispositivo existe e a medição que o sustenta ainda não.
 
-**4. A variação do diâmetro do colmo ao longo de um ciclo anual**, em peça tratada e não tratada. É o ensaio que a literatura de conexões pede e ninguém fez (LAO, 2021, p. 3). É ele que decide se a semiflexibilidade é necessária por um motivo que se confirma ou por um motivo que a impermeabilização resolve.
+**4. A variação do diâmetro do colmo ao longo de um ciclo anual**, em peça tratada e não tratada. É o ensaio que a literatura de conexões pede e ninguém fez (LAO, 2021, p. 1). É ele que decide se a semiflexibilidade é necessária por um motivo que se confirma ou por um motivo que a impermeabilização resolve.
 
 **5. O desempenho do PU na interface**, separando o que ele faz como adesivo do que ele faz como selante. É o ensaio que a série europeia não substitui, porque lá o substrato é concreto.
 
@@ -591,7 +591,7 @@ A patente de 1954 teve o mesmo destino e está na bibliografia deste texto seten
 
 **Sobre o que é observação e o que é ensaio.** É a distinção que este texto mais precisa sustentar. As construções do capítulo II foram erguidas, usadas e mantidas pelo autor, e não passaram por protocolo instrumental, com exceção das medições de campo que o texto nomeia. Onde houve instrumento, protocolo e registro numérico, o texto diz ensaio. Onde não houve, diz observação. Subir sobre uma estrutura para sentir como ela se comporta é observação, e não é pouco — mas não é ensaio, e chamar de ensaio seria tomar o que se viu pelo que se mediu.
 
-**Sobre o alcance da conferência.** Toda afirmação numérica atribuída a terceiro neste texto foi conferida contra o documento, na página declarada — **quando há arquivo de extração da obra**. Há esse arquivo para vinte e uma obras, e ele cobre 116 das 133 citações do texto. As 17 restantes vêm de 13 obras citadas sem extração conferida — Torres, Lao, Harries, Abanoz, Seixas, Sasahara, Melô, além da lei, da portaria, do livro da Embrapa e do levantamento de Vila Velha, que são citados pelo conjunto. Elas não estão erradas; estão **não conferidas por extração**, e a diferença entre as duas coisas é o que este parágrafo existe para não esconder. Onde a obra é curta ou é citada pelo conjunto — a lei, o livro, a portaria —, a citação vai sem página de propósito, e isso está dito na referência correspondente.
+**Sobre o alcance da conferência.** Toda afirmação numérica atribuída a terceiro neste texto foi conferida contra o documento, na página declarada — **quando há arquivo de extração da obra**. Há esse arquivo para as trinta e três obras citadas, e ele cobre todas as cento e trinta e duas citações do texto. Onde o documento não tem página — a lei, o texto oficial —, a âncora é o artigo. Onde a obra é curta ou é citada pelo conjunto — a lei, o livro, a portaria —, a citação vai sem página de propósito, e isso está dito na referência correspondente.
 
 **Sobre os limites de datação.** Há dois regimes de data neste texto, e eles não valem o mesmo. É **documentado** o que tem registro com data — a cobertura fotografada em **agosto de 2014**, o interior em **dezembro de 2017**, o painel de **2018**, não apresentado. É **relato do autor** o que depende da memória — a concepção da conexão semiflexível em **2012**, provavelmente no fim daquele ano, e a confecção dos componentes a partir de **2013**. As fotografias dessa fase existem e estão dispersas em contas de fotos e de arquivos do próprio autor, ainda por localizar, e o texto não as trata como conferidas. O registro fotográfico e audiovisual do domo de cerca de 10 metros não tem datação documentada anterior a 2014.
 
@@ -734,10 +734,6 @@ FAGHIH, Ahmadreza K.; BAHADORI, Mehdi N. Thermal performance evaluation of domed
 
 FEDERAL EMERGENCY MANAGEMENT AGENCY (FEMA). **Safe rooms for tornadoes and hurricanes**: guidance for community and residential safe rooms. Washington: FEMA, 2021. Publicação P-361.
 
-RESCK, Fabio Fernandes; LUCIANO, Donizeti Cúrcio; LUCIANO, Tiago Cúrcio. **Imperveg: o poliuretano vegetal de mamona e o bambu — impermeabilização, imunização e união de colmos inteiros**. Painel técnico, 2018. Confeccionado para o Congresso Mundial de Bambu de 2018, **não apresentado**. [documento próprio · registro do sistema]
-
-RESCK, Fabio Fernandes. **Takwara: uma abordagem autoral e irreverente para a sustentabilidade com bambu**. Documento de boas-vindas do repositório Takwara-Tech. Versão depositada no Zenodo, 2025. DOI: 10.5281/zenodo.17229601. [documento próprio · relato do batismo de 2012]
-
 FULLER, Richard Buckminster. **Building construction**. Patente US 2.682.235, depositada em 12 dez. 1951, concedida em 29 jun. 1954. 6 folhas de desenho, 13 reivindicações.
 
 FULLER, Richard Buckminster. **Operating manual for spaceship earth**. Carbondale: Southern Illinois University Press, 1969. 44 p.
@@ -776,7 +772,9 @@ RUSINQUE GUATIBONZA, Camilo Andrés. **Determinação experimental da tenacidade
 
 SASAHARA, Antonio Toshiharu. **Estudo da aderência do bambu ao concreto**. 2025. 62 f. Trabalho de Conclusão de Curso (Bacharelado em Engenharia Civil) — Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, Campus Manaus Centro, Manaus, 2025. Orientadora: Profa. Ma. Luz Marina Andrade Maruoka.
 
-SEIXAS, [prenome a conferir]. **Estruturas espaciais de bambu com juntas flexíveis**: ensaio de protótipo e análise de falha. 2024. Tese (Doutorado em Engenharia Civil) — Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 2024. Maxwell 68688, p. 149. Registra falha local por esmagamento em flexão a 6,5 kN, sem ruptura das amarras.
+SEIXAS, Mario Augusto. **Mechanical behavior of ultralight bamboo structures with flexible joints under short- and long-term loadings**. 2024. 174 f. Tese (Doutorado) — Departamento de Engenharia Civil e Ambiental, Pontifícia Universidade Católica do Rio de Janeiro, Rio de Janeiro, 27 set. 2024. Maxwell 68688. Registra falha local a 6,5 kN — 7,5 vezes o peso próprio — por esmagamento em flexão seguido de flambagem local, sem ruptura das cordas de poliéster nem dos anéis de bandagem; e que o preenchimento com resina de PU expansível foi insuficiente para evitar o esmagamento (p. 149).
+
+RESCK, Fabio Fernandes; LUCIANO, Donizeti Cúrcio; LUCIANO, Tiago Cúrcio. **Imperveg: o poliuretano vegetal de mamona e o bambu — impermeabilização, imunização e união de colmos inteiros**. Painel técnico, 2018. Confeccionado para o Congresso Mundial de Bambu de 2018, **não apresentado**. [documento próprio · registro do sistema]
 
 SOUTH, David B.; SOUTH, Barry. **Building structure and method of making same**. Estados Unidos: patente de invenção, 1979. Certificado de correção de 18 dez. 1979, sete emendas.
 
@@ -806,7 +804,7 @@ VELASCO VEGA, Daira Sofia. **Thermal performance of thin-shell concrete dome str
 
 Uma entrada com dado incompleto no exemplar custodiado, que precisa de conferência no volume impresso antes de qualquer publicação fora do acervo:
 
-1. **SEIXAS 2024**: prenome do autor não transcrito na varredura; o identificador Maxwell 68688 e a página 149 estão conferidos.
+1. ~~SEIXAS 2024~~ — **fechada em 07/12/2026**: a tese foi obtida integral (174 p., Maxwell 68688), com nome completo — Mario Augusto Seixas — e página 149 conferida.
 
 Três lacunas que esta lista tinha e que foram **fechadas na revisão de 04/12/2026**, com o dado lido no próprio PDF custodiado — ficam registradas para que a correção não se perca:
 

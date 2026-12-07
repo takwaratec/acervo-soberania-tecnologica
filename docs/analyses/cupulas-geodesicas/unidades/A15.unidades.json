@@ -1,0 +1,168 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A15_Seixas_2024_Tese_Juntas_Flexiveis",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "a769e3b4c5d913e3f6916f8bdb2de2dae97bbcdd81a45b2db8a0f3bfedf9de9a",
+  "texto_extraido_sha256": "1543caf3e4d3e551f9729ed5766c4ebba0fc047404eb2f28275dd4e31f08236e",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 174
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase.",
+ "unidades": [
+  {
+   "id": "A15-U01",
+   "pagina": 149,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.4.1 Mecanismo de falha",
+   "texto_fonte": "insufficient to prevent the failure of the loaded bamboo members due to crushing. After the failure of the upper rafters, crushing and buckling of the bipod columns were observed. It is important to highlight that local failure was observed, without the occurrence of progressive collapse. Failure of twelve bamboo members was observed, distributed as follows: two upper rafters, one lower rafter, and nine bipod columns",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "autores",
+   "verbo": "foram insuficientes",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "preenchimento com resina de PU expansível",
+    "valores": [
+     "insuficiente para evitar a falha por esmagamento"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Literal: 'the fillings performed with PU expandable resin were insufficient to prevent the failure of the loaded bamboo members due to crushing'."
+  },
+  {
+   "id": "A15-U02",
+   "pagina": 149,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.4.1 Mecanismo de falha",
+   "texto_fonte": "None of the polyester ropes or bandage rings showed rupture.",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "autores",
+   "verbo": "mostraram ruptura",
+   "modalidade": "NEGATIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "ruptura de amarras e anéis",
+    "valores": [
+     "nenhuma corda de poliéster rompeu",
+     "nenhum anel de bandagem rompeu"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Literal: 'None of the polyester ropes or bandage rings showed rupture.' O capítulo reproduz exatamente."
+  },
+  {
+   "id": "A15-U03",
+   "pagina": 162,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "6 Conclusões",
+   "texto_fonte": ": 1. The prototype carried symmetric loadings of 6 kN – 7 times its self-weight in service – and asymmetric loadings of 6.5 kN – 7.5 times its self-weight before failure. 2. The structure showed large displacements and a nonlinear load- displacement relationship. This behavior was amplified by compressed bamboo culms with small curvatures, the natural flexibility of the culms, eccentric loadings on the joints, and th",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "(concluem)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "carga de falha e razão ao peso próprio",
+    "valores": [
+     6.0,
+     7,
+     6.5,
+     7.5
+    ],
+    "unidade": "kN; vezes o peso próprio",
+    "denominador": "peso próprio",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Simétrico: 6 kN = 7x o peso próprio; assimétrico: 6,5 kN = 7,5x antes da falha."
+  },
+  {
+   "id": "A15-U04",
+   "pagina": 130,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Abstract",
+   "texto_fonte": "with two modular space frames, was tested under both symmetric and asymmetric loading conditions during 43-day static tests. A pronounced nonlinear behavior was observed for the symmetric loading of 4.8 kN and the asymmetric loading of 3.5 kN, whereas failure occurred at a total load of 6.5 kN for the asymmetric configuration, 7.5 times the prototype's self-weight. The observed failure of bamboo members was governed by crushing under bending, followed by local buckling of the upper rafters below the load application points. The experimental results were compared with numerical model",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "ocorreu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "ensaio estático de 43 dias",
+    "valores": [
+     43,
+     4.8,
+     3.5,
+     6.5,
+     7.5
+    ],
+    "unidade": "dias; kN; vezes",
+    "denominador": "peso próprio",
+    "periodo": "43 dias",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "43 dias de ensaio estático; simétrico 4,8 kN, assimétrico 3,5 kN."
+  },
+  {
+   "id": "A15-U05",
+   "pagina": 149,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.4.1 — falha local",
+   "texto_fonte": "ns were observed. It is important to highlight that local failure was observed, without the occurrence of progressive collapse. Failure of twelve bamboo members was observed, distributed as follows: two upper rafters, one lower rafter, and nine bipod columns.",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "autores",
+   "verbo": "foi observada",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "modo de falha global",
+    "valores": [
+     "falha local, sem colapso progressivo",
+     "doze colmos"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Doze colmos: dois banzos superiores, um inferior e nove colunas bipod."
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 5
+  },
+  "achados_criticos": [
+   "A15-U01: o 'original' curto de 14 p. NÃO é esta tese; a tese tem 174 p. e o nome completo é Mario Augusto Seixas.",
+   "A15-U03: a autora usa 6 kN = 7x (simétrico) e 6,5 kN = 7,5x (assimétrico) — o capítulo usa o segundo."
+  ]
+ }
+}
