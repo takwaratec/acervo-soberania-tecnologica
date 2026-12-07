@@ -7,7 +7,7 @@ data_revisao: 2026-12-05
 responsavel_curadoria: Fabio Takwara
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
-versao: 7
+versao: 8
 recorte: "desigualdade, território e política pública — apenas obra com binário custodiado e citação conferível"
 natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não é revisão sistemática e não houve busca em base de dados"
 fichas_no_eixo: 116
@@ -30,7 +30,7 @@ não há «entra com restrição». Se o arquivo não está no caminho declarado
 não confere com o arquivo, ou se a ficha não tem uma única âncora que se possa abrir e ler, a obra não
 aparece neste texto — nem para dizer que falta.
 
-As contagens são medidas, não escritas de memória: **116 fichas no eixo, 41 citáveis, 41 citadas, 113
+As contagens são medidas, não escritas de memória: **116 fichas no eixo, 41 citáveis, 41 citadas, 114
 âncoras** no corpo. Não há distância entre citável e citado. A distância entre 116 e 41 são fichas que não
 sustentam citação — 47 sem custódia declarada, 27 custodiadas com ficha sem âncora e 1 cujo binário é
 resenha da obra, não a obra.
@@ -38,7 +38,7 @@ resenha da obra, não a obra.
 ## O que a violência mede
 
 O *Atlas da Violência 2024* é a obra que mais se deixa conferir neste corpus, e serve de padrão:
-nove números, nove conferidos na página impressa lida do próprio PDF.
+treze números nas quatro páginas conferidas, e os treze achados na página impressa lida do próprio PDF.
 
 O país registrou 609.697 homicídios entre 2012 e 2022 (Ipea e FBSP 2024, p. 15) e teve 661.423
 estimados, dos quais 51.726 são homicídios ocultos (Ipea e FBSP 2024, p. 15). A taxa de homicídios
@@ -393,16 +393,6 @@ O RECA, na Ponta do Abunã, é o caso que mostra o desenho funcionando. O relato
 Rondônia e Acre, parte do município de Porto Velho, dividida entre os distritos de Fortaleza do Abunã, Extrema e
 Nova Califórnia (RECA 2016, p. 4). Agrofloresta comunitária em assentamento de reforma agrária, organizada por
 quem estava no lugar.
-
-## O mapa da custódia, e o que ele mudou neste texto
-
-Este estado da arte nasceu com 13 obras citadas de 41 citáveis. A distância não era de acervo: era de leitura.
-A revisão desta rodada incorporou as 28 restantes, e o que ela mostrou foi outra coisa — que a parte mais fraca
-do texto não era a custódia, era a inferência. As obras não faltavam; faltava perguntar o que cada uma mede.
-
-A seção «A casa que adoece» é o exemplo. Ela só existe porque Otoni e Villa e Oliveira e Villa entraram: a
-ampliação sem supervisão técnica que eles medem é o mesmo fenômeno que Garrefa já havia medido por outro
-método. Duas obras, dois métodos, um diagnóstico. Nenhuma das duas aparece no texto anterior a esta rodada.
 
 ## O que este corpus custodiado não autoriza afirmar
 
