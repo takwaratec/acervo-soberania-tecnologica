@@ -399,6 +399,22 @@
    "data": "2026-12-07",
    "motivo": "par substituido pelo de 8d1438a3: cinco obras obtidas, 26 unidades novas, dois erros corrigidos, e o pacote passou de 32 para 43 fontes (fichas e unidades entraram). Recuperavel por git show.",
    "autorizacao": "FABIO — extracao das obras que faltavam, 2026-12-07"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_8d1438a3",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_8d1438a3.json",
+   "sha256": "40306bfddc9a5de6d9c8428e366b882eefc8051cb0c94f6b89df0cae3a736dc2",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de 4754808d: entrou a extracao do Rusinque (A14), a correcao da media 3,78/3,69, o front matter do parecer e o pacote passou de 43 para 44 fontes. Recuperavel por git show.",
+   "autorizacao": "FABIO — rastreio do 3,78 MPa e front matter do parecer, 2026-12-07"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_8d1438a3",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_8d1438a3.json",
+   "sha256": "8c984ec2c2db86703a839c2c75c7d6b43ac1157854dc34e293a5917ea962db2d",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de 4754808d: entrou a extracao do Rusinque (A14), a correcao da media 3,78/3,69, o front matter do parecer e o pacote passou de 43 para 44 fontes. Recuperavel por git show.",
+   "autorizacao": "FABIO — rastreio do 3,78 MPa e front matter do parecer, 2026-12-07"
   }
  ]
 }
