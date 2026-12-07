@@ -49,10 +49,13 @@ chegar a esse diâmetro leva 70 anos, o dobro do ciclo de corte máximo do manej
 leva 74 anos.
 
 Ou seja, é tecnicamente possível que uma árvore atinja o diâmetro de corte antes da idade máxima da espécie,
-porque a espécie vive mais de 180 anos. Mas isso não salva o ciclo de 35 anos: o problema não é a árvore ser jovem
-demais em relação à sua longevidade, é o ciclo ser curto demais em relação ao tempo de recrescimento do estoque
-que se retirou. Uma árvore de 33 anos no limite inferior da amostra já tinha 60 centímetros, e é exceção
-documentada, não regra.
+porque o próprio estudo mede árvores de 60 centímetros com 33 anos no limite inferior da amostra. Mas isso é
+exceção documentada, não regra: a mediana é 74 anos e o ritmo ótimo leva 70.
+
+O que o estudo permite dizer com segurança é que o tempo para chegar ao diâmetro de corte é da ordem de sete
+décadas, e não de três. Comparar esse tempo com o ciclo de corte é passo seguinte, e o estudo não o dá: ele não
+avalia florestas manejadas em ciclo nem mede a reposição do estoque depois da exploração. A comparação é nossa, e
+se faz na peça, não nesta ficha.
 
 ## 4. O que o estudo não mede
 

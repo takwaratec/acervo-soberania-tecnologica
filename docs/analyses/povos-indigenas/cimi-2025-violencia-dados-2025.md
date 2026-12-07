@@ -73,4 +73,4 @@ declarado. Comparar com anos anteriores exige a série, e a série de 2024 está
 
 O eixo social sustenta que existe distância entre o discurso de proteção dos povos originários e a efetivação de
 política. Este relatório dá a essa afirmação a única coisa que a torna defensável, que é número com órgão, ano e
-metodologia declarada. Ele mede o resultado da omissão sem precisar afirmar a intenção.
+metodologia declarada. Ele documenta o resultado da omissão do poder público como categoria própria de violência, sem afirmar intenção de agente. A categoria é do relatório, e a atribuição causal não é dele.

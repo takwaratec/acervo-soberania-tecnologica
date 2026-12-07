@@ -46,7 +46,7 @@ noção de comunidades expandidas, que podem incluir diferentes seres vivos (blo
 
 ## 3. O que isso faz com a nossa discussão
 
-Um texto que usa «Bem Viver» sem dizer qual dos três usos está em jogo está fazendo retórica, não análise. Se a
+Um texto que usa «Bem Viver» sem dizer qual dos três usos está em jogo corre o risco de fazer retórica em lugar de análise. Se a
 peça do eixo social quiser usar o conceito, ela tem de declarar que usa o sentido substantivo, e então aceitar o
 que o sentido substantivo exige: que o bem-estar não se mede por consumo, e que o recorte entre sociedade e
 natureza é abandonado.
@@ -54,6 +54,19 @@ natureza é abandonado.
 Isso tem consequência direta no argumento do bambu e da madeira. Se o bem-estar não é consumo, a conta que compara
 hectare de bambu com hectare de tora não decide nada sozinha, porque as duas medidas pressupõem a mesma métrica que
 o Bem Viver recusa.
+
+## 3b. O que o verbete NÃO autoriza concluir
+
+Não autoriza afirmar que a maioria dos autores confunde os três usos, porque o verbete não apresenta essa
+contagem e não é um levantamento bibliográfico. A distinção é do autor, e a frequência do erro é inferência
+nossa, não achado dele.
+
+Não autoriza tratar os três usos como hierarquia, em que o substantivo seria o correto e os outros dois
+deficientes. O verbete descreve usos, e não emite juízo de valor entre eles.
+
+Não autoriza datar o surgimento do conceito na década de 1990 como consenso. O verbete diz que as primeiras
+referências com significados similares aos atuais apareceram naquela década, o que é afirmação sobre
+publicação, não sobre origem do pensamento.
 
 ## 4. Citação utilizável
 

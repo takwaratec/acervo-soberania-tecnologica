@@ -60,15 +60,18 @@
  "criterio_terminal": [
   {
    "id": "C1",
-   "descricao": "as 11 fontes listadas no percurso do Acervo Web classificadas uma a uma como custodiada, sem via aberta ou regiao de referencia declarada"
+   "descricao": "as 11 fontes listadas no percurso do Acervo Web classificadas uma a uma como custodiada, sem via aberta ou regiao de referencia declarada",
+   "satisfeito_por": "EXECUTOR"
   },
   {
    "id": "C2",
-   "descricao": "ficha por obra custodiada, com ancora conferida contra o binario"
+   "descricao": "ficha por obra custodiada, com ancora conferida contra o binario",
+   "satisfeito_por": "EXECUTOR"
   },
   {
    "id": "C3",
-   "descricao": "estado da arte da frente escrito sobre o corpus custodiado, com a distincao dos tres usos de Bem Viver declarada no corpo"
+   "descricao": "estado da arte da frente escrito sobre o corpus custodiado, com a distincao dos tres usos de Bem Viver declarada no corpo",
+   "satisfeito_por": "EXECUTOR"
   }
  ],
  "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e REFORMA-AGRARIA. Nao e frente autonoma: e nucleo do mesmo corpus."

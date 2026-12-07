@@ -22,15 +22,18 @@
  "criterio_terminal": [
   {
    "id": "C1",
-   "descricao": "as 40 fichas sem binario reconciliadas: custodiadas ou reclassificadas como sem-custodia declarada"
+   "descricao": "as 40 fichas sem binario reconciliadas: custodiadas ou reclassificadas como sem-custodia declarada",
+   "satisfeito_por": "EXECUTOR"
   },
   {
    "id": "C2",
-   "descricao": "fonte produtora de dado de acampamento e de credito custodiada, com numero datado e recorte"
+   "descricao": "fonte produtora de dado de acampamento e de credito custodiada, com numero datado e recorte",
+   "satisfeito_por": "EXECUTOR"
   },
   {
    "id": "C3",
-   "descricao": "estado da arte do nucleo escrito sobre o que tem ancora, com a lacuna declarada"
+   "descricao": "estado da arte do nucleo escrito sobre o que tem ancora, com a lacuna declarada",
+   "satisfeito_por": "EXECUTOR"
   }
  ],
  "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e BEM-VIVER. Nao e frente autonoma: e nucleo do mesmo corpus. A gaveta ja existia; o que se reativa e o comando e o recorte.",
@@ -38,5 +41,11 @@
  "corpus_custodiado_nesta_abertura": [
   "cpt-2024-conflitos-no-campo.pdf"
  ],
- "custodia_drive": "CustodiaAcervo/reforma-agraria-mtcc-20261206/pdf"
+ "custodia_drive": "CustodiaAcervo/reforma-agraria-mtcc-20261206/pdf",
+ "escopo_declarado_e_nao_medido": [
+  {
+   "caminho": "docs/analyses/reforma-agraria/**",
+   "motivo": "gaveta declarada no write_scope; o corpus efetivamente custodiado e medido roda a roda e esta listado em corpus_custodiado_nesta_abertura, nao no caminho"
+  }
+ ]
 }

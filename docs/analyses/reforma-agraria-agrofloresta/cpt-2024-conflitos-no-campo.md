@@ -22,11 +22,11 @@ responsavel_curadoria: Fabio Takwara
 # 2.185 conflitos no campo em 2024, 1,19 milhão de pessoas
 
 > **Síntese:** a CPT registrou 2.185 conflitos no campo no Brasil em 2024, envolvendo 1.190.441 pessoas, sendo
-> 1.768 conflitos por terra, com 904.532 pessoas (p. 104).
+> 1.768 conflitos por terra, com 904.532 pessoas (p. 103).
 
 ## 1. O que a obra é
 
-Caderno anual da Comissão Pastoral da Terra, 221 páginas, com texto analítico, quadros nacionais e tabelas por
+Caderno anual da Comissão Pastoral da Terra, 221 páginas (pagina 103 do folio impresso, conferida contra o binario em 2026-12-06: o cabecalho da pagina traz 103 e os totais nacionais estao nela), com texto analítico, quadros nacionais e tabelas por
 estado com município, nome do conflito, data, número de famílias e categoria. A CPT mantém esse levantamento desde
 1975, o que faz dele a série mais longa sobre conflito agrário no país.
 
@@ -34,14 +34,14 @@ estado com município, nome do conflito, data, número de famílias e categoria.
 
 **Claims com localizador.**
 
-- **c1** — Total Brasil em 2024, 2.185 conflitos no campo e 1.190.441 pessoas (p. 104).
-- **c2** — Conflitos por terra, 1.768 casos e 904.532 pessoas (p. 104).
-- **c3** — Conflitos trabalhistas, 151 casos e 1.953 pessoas (p. 104).
-- **c4** — Conflitos pela água, 266 casos e 283.956 pessoas (p. 104).
+- **c1** — Total Brasil em 2024, 2.185 conflitos no campo e 1.190.441 pessoas (p. 103).
+- **c2** — Conflitos por terra, 1.768 casos e 904.532 pessoas (p. 103).
+- **c3** — Conflitos trabalhistas, 151 casos e 1.953 pessoas (p. 103).
+- **c4** — Conflitos pela água, 266 casos e 283.956 pessoas (p. 103).
 - **c5** — A tabela distingue categoria das famílias envolvidas, entre elas sem terra, posseiro, assentado,
   seringueiro, extrativista, ribeirinho e indígenas (pp. 36 a 42).
 - **c6** — O caderno registra acampamentos como categoria própria, com número de famílias, por exemplo o Acampamento
-  Maria de Lourdes em Porto Nacional, com 50 famílias sem terra (p. 104).
+  Maria de Lourdes em Porto Nacional, com 50 famílias sem terra (p. 103).
 
 **Denominadores.** Os números são contagem de conflitos e de famílias e pessoas declaradas no registro, sem
 estimativa amostral. Não são censo e não têm margem de erro declarada.

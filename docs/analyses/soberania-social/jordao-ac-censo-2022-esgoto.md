@@ -54,9 +54,10 @@ de esgoto em 2022, e no Norte eram 22,8 por cento. Jordão está abaixo do piso 
 Não prova que a população não tem saneamento nenhum, porque 45 domicílios têm fossa séptica não ligada à rede, que
 é solução individual e não é o mesmo que fossa rudimentar.
 
-Não mede tratamento. Medir se o esgoto coletado é tratado exige registro de prestador, e o prestador de Jordão
-declarou ao SINISA 2020 tratamento de zero por cento do esgoto gerado, número que é declaração administrativa e
-não medição de campo.
+Não mede tratamento. Medir se o esgoto coletado é tratado exige registro de prestador, e esse registro não está
+custodiado nesta frente. Um painel de agregador privado informa tratamento de zero por cento do esgoto gerado em
+Jordão, com base declarada no SNIS, mas não custodianos o binário do SNIS e por isso o dado não entra em afirmação
+do eixo, nem como zero nem como qualquer outro valor.
 
 E não mede renda nem dependência de benefício social. Não há, neste corpus, fonte custodiada com o percentual de
 pessoas em programa de transferência no município.
@@ -64,12 +65,12 @@ pessoas em programa de transferência no município.
 ## 4. Por que este dado serve ao eixo
 
 Jordão é o ponto onde as três camadas do problema se encontram no mesmo lugar. A floresta pública ao redor é
-vendida em bolsa com prazo de 37 anos. O município onde ela está não tem rede de esgoto. E a maior parte dos
+vendida em bolsa com prazo de 37 anos. O município tem rede de esgoto em 3,4 por cento dos domicílios. E a maior parte dos
 domicílios resolve o esgoto com buraco no chão.
 
-Isso não autoriza afirmar causalidade, e o texto não afirma. O que se pode dizer é que o ativo que o Estado
-leiloou e o serviço que o Estado não prestou estão no mesmo território, e que o retorno do primeiro não financiou o
-segundo.
+Isso não estabelece relação causal, e o texto não estabelece. O que se pode dizer é que o ativo que o Estado
+leiloou e o serviço que o Estado não prestou estão no mesmo território, e que não há, neste corpus, registro de que
+o retorno do primeiro tenha financiado o segundo. A ausência de registro não é prova de que não financiou.
 
 ## 5. Citação utilizável
 
