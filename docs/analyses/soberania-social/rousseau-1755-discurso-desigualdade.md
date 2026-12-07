@@ -34,6 +34,9 @@ paginas_verificadas: ""
 arquivo_transcricao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/franca/rousseau-1755-discours-inegalite.transcricao.txt"
 arquivo_extracao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/ROUSSEAU-1755.json"
 arquivo_extracao_sha256: "0ac02a435080f008d213090035691578b9fda5e8bae4ba34abdfb09273206ec7"
+arquivo_extrato_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/ROUSSEAU-1755.json"
+arquivo_extrato_sha256: "0ac02a435080f008d213090035691578b9fda5e8bae4ba34abdfb09273206ec7"
+nota_ancoragem: "2026-12-06: a ancora por LINHA aponta para este extrato, que declara o binario de origem e a transcricao conferida em PROCEDENCIA-ROUSSEAU.json / fonte_da_extracao. Linha sem arquivo declarado nao era conferivel."
 ---
 
 # Discurso sobre a origem da desigualdade — Rousseau (1755)

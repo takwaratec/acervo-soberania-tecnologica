@@ -12,9 +12,9 @@
   "RESENHA_NAO_CITAVEL": "binário é resenha da obra, não a obra — não citável por página"
  },
  "totais": {
-  "fichas": 142,
-  "CITAVEL": 48,
-  "CUSTODIADO_SEM_ANCORA": 27,
+  "fichas": 144,
+  "CITAVEL": 49,
+  "CUSTODIADO_SEM_ANCORA": 28,
   "SEM_CUSTODIA_DECLARADA": 66,
   "RESENHA_NAO_CITAVEL": 1
  },
@@ -30,6 +30,18 @@
    "sha256": "d1cb7d8cc3922b1c7834d1810d29cd737820d521ecfbf5c1f0873b0506be0364",
    "sha_confere": true,
    "arquivo_paginas": "274"
+  },
+  {
+   "gaveta": "soberania-social",
+   "arquivo": "dela-bandera-2023-contra-rousseau-graeber-wengrow.md",
+   "titulo": "O contra Rousseau de Graeber e Wengrow: a filosofia à luz da arqueologia",
+   "ano": "",
+   "classe": "CITAVEL",
+   "ancoras": 9,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/soberania-social-cpi-2026-12-06/dela-bandera-2023-contra-rousseau-graeber-wengrow.pdf",
+   "sha256": "a39b760a194cc34deff26de8c105700fca2b624bc04ceca7902cd9e2b5a5668b",
+   "sha_confere": true,
+   "arquivo_paginas": "18"
   },
   {
    "gaveta": "soberania-social",
@@ -1050,6 +1062,18 @@
    "sha256": "",
    "sha_confere": false,
    "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "montaigne-1580-ensaios.md",
+   "titulo": "Ensaios",
+   "ano": "1580-1588",
+   "classe": "CUSTODIADO_SEM_ANCORA",
+   "ancoras": 0,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/montaigne-essays/original.txt",
+   "sha256": "1b4c87312f0890e04cecee48e3a5fa263de65743230b819e16cb1bd72f7aee59",
+   "sha_confere": true,
+   "arquivo_paginas": "154"
   },
   {
    "gaveta": "fundamentos",

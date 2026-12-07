@@ -32,7 +32,9 @@ arquivo_extracao_sha256: "4771687aaaee7ad063a21edadf5e187da0c4718ec63a1026356303
 ancoras_verificadas: 10
 nota_de_ancora: "2026-12-04: dez citacoes de linha conferidas por leitura contra o extrato em custodia, todas localizadas na linha apontada — Barbados 1634 com 37.200 habitantes (l.1070); ouro acumulado das velhas civilizacoes (l.394); capital da etapa produtiva (l.1829); tarifa norte-americana de 1789, 5% para tecidos e media de 8,59% (l.3834-3836); contrafactual de Portugal (l.3188); ocupacao como episodio da expansao comercial europeia (l.376); renda media mineira substancialmente inferior a acucareira (l.3095, periodo que se completa em l.3097); crescimento de 0,8% das exportacoes (l.4083). A ficha tem 1.286 citacoes de linha no total; as dez sao amostra, nao o conjunto."
 divergencia_de_versoes: "2026-12-04: existem duas versoes desta ficha. A da main (03/12) ancora corretamente — a cobertura media dos trechos citados pela ancora e 0,109 contra 0,000 da versao de 04/12, que reescreveu os numeros de linha e passou a apontar para trechos alheios (a frase sobre o nucleo manufatureiro, que esta em l.3188-3230, foi apontada em l.3697, que trata de financiamento de deficit). O corpo desta versao e o da main; o front matter de custodia e o unico acrescimo."
-
+arquivo_extrato_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/FURTADO-1959.json"
+arquivo_extrato_sha256: "4771687aaaee7ad063a21edadf5e187da0c4718ec63a10263563032bba40f94c"
+nota_ancoragem: "2026-12-06: a ancora por LINHA aponta para este extrato, que declara o binario de origem e a transcricao conferida em PROCEDENCIA-ROUSSEAU.json / fonte_da_extracao. Linha sem arquivo declarado nao era conferivel."
 ---
 
 # Formação Econômica do Brasil — Celso Furtado (1959)

@@ -127,7 +127,9 @@ def main() -> int:
         idx = None
         for i, pg in enumerate(doc):
             linhas = [l.strip() for l in pg.get_text().split("\n") if l.strip()]
-            candidatas = list(linhas[:2]) + list(linhas[-2:])
+            # Cabeçalho de revista brasileira põe o folio na 3a linha, depois do nome do autor e do
+            # expediente (medido no Sapere aude). Olhar so as duas primeiras reprovava pagina certa.
+            candidatas = list(linhas[:3]) + list(linhas[-2:])
             # "Page 4 of 12" (rodapé de periódico) e "…profissional     10" (número no fim do cabeçalho)
             candidatas += [m.group(1) for l in linhas[:2] for m in [re.search(r"\bPage\s+(\d+)\s+of\s+\d+", l)] if m]
             candidatas += [m.group(1) for l in linhas[:2] for m in [re.search(r"\s(\d{1,4})\s*$", l)] if m]

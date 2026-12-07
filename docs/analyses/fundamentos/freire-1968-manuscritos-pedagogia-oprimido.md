@@ -15,6 +15,10 @@ regime_de_custodia: referencia-bibliografica
 nota_de_regime: "A ficha afirmava manuscrito digital integral conferido sem arquivo em raiz de custódia."
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/freire-manuscritos-pedagogia-oprimido/original.pdf"
+arquivo_sha256: "94d553b14cdbbf2e492b238789c831aa47949468be5b60ec1b1a24eea392e445"
+arquivo_paginas: 220
+nota_sha: "2026-12-06: binario localizado (manuscrito digitalizado, 220 p.). O PDF NAO tem camada de texto (0 caracteres extraiveis): sem OCR nao ha ancora por pagina. Citar Freire por este binario exigiria OCR declarado, e a ficha nao o faz."
 ---
 
 # Manuscritos da Pedagogia do Oprimido — Paulo Freire

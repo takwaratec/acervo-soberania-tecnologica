@@ -1,5 +1,5 @@
 ---
-tipo_documental: resenha-academica
+tipo_documental: ficha-academica
 titulo: Ensaios
 autores: Michel de Montaigne
 ano: 1580-1588
@@ -14,11 +14,14 @@ regime_de_custodia: pagina-de-original
 nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
 estado_anterior: homologado-documentalmente
 repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
-arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/1990-cordero-casa-paineis-bambu-argamassa/original.pdf"
-arquivo_sha256: "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/montaigne-essays/original.txt"
+arquivo_sha256: "1b4c87312f0890e04cecee48e3a5fa263de65743230b819e16cb1bd72f7aee59"
 arquivo_paginas: 154
 motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
 escopo_do_eixo: fora
+nota_sha: "2026-12-06: o binario anterior apontava para o PDF de OUTRA obra (Cordero, casa de paineis de bambu). O exemplar em custodia e o texto integral em ingles (Project Gutenberg, Cotton/W. Carew Hazlitt), sem PDF original localizado. Ancoragem por LINHA, nao por pagina."
+nota_de_classificacao: "2026-12-06: reclassificada de resenha-academica para ficha-academica, com ancora de linha e trecho literal conferido."
+ancoragem: "linha do texto em custodia"
 ---
 
 # Ensaios — Michel de Montaigne
