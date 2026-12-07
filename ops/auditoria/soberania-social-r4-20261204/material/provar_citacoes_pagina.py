@@ -92,6 +92,12 @@ def main() -> int:
             quebra = clausula.rfind("\n\n")
             clausula = clausula[quebra + 2:] if quebra > 0 else clausula[-900:]
         anterior_fim = m.end()
+        # A cláusula NÃO atravessa fim de parágrafo: número de outro parágrafo pertence a outra
+        # afirmação. Sem esse corte, um valor da citação seguinte entrava na conta e reprovava a
+        # página por número que nunca esteve na frase (medido: 2,8 do Atlas em cláusula da Maricato).
+        corte = max(clausula.rfind("\n\n"), clausula.rfind(". "))
+        if corte > 0:
+            clausula = clausula[corte:]
         pares.append((chave, int(m.group("pg")), " ".join(clausula.split())))
     # dedupe por (obra, página) preservando a cláusula mais longa
     # TODAS as cláusulas da mesma página entram: guardar só a mais longa deixava números de fora

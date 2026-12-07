@@ -12,13 +12,25 @@
   "RESENHA_NAO_CITAVEL": "binário é resenha da obra, não a obra — não citável por página"
  },
  "totais": {
-  "fichas": 116,
-  "CITAVEL": 41,
+  "fichas": 142,
+  "CITAVEL": 48,
   "CUSTODIADO_SEM_ANCORA": 27,
-  "SEM_CUSTODIA_DECLARADA": 47,
+  "SEM_CUSTODIA_DECLARADA": 66,
   "RESENHA_NAO_CITAVEL": 1
  },
  "fichas": [
+  {
+   "gaveta": "soberania-social",
+   "arquivo": "cpi-ongs-relatorio-final-2023.md",
+   "titulo": "Relatório final da CPI das ONGs (Senado Federal, 2023)",
+   "ano": "",
+   "classe": "CITAVEL",
+   "ancoras": 18,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/soberania-social-cpi-2026-12-06/cpi-ongs-relatorio-final-2023.pdf",
+   "sha256": "d1cb7d8cc3922b1c7834d1810d29cd737820d521ecfbf5c1f0873b0506be0364",
+   "sha_confere": true,
+   "arquivo_paginas": "274"
+  },
   {
    "gaveta": "soberania-social",
    "arquivo": "furtado-1959-formacao-economica-do-brasil.md",
@@ -102,6 +114,18 @@
    "sha256": "3ecafea343ab07ff3f963e011d1954cfb502caf1d0af5409c90e3be75564a648",
    "sha_confere": true,
    "arquivo_paginas": "262"
+  },
+  {
+   "gaveta": "soberania-social",
+   "arquivo": "silva-et-al-2024-fundo-direitos-difusos-ec127.md",
+   "titulo": "O Fundo de Defesa de Direitos Difusos e a participação democrática na sua gestão (EC 127/2022)",
+   "ano": "",
+   "classe": "CITAVEL",
+   "ancoras": 11,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/soberania-social-cpi-2026-12-06/fundo-direitos-difusos-ec127.txt",
+   "sha256": "92ed1ff8a4aab31faeac2543586cdb2cf7d688838269dc3b008c8e0d63243cb7",
+   "sha_confere": true,
+   "arquivo_paginas": ""
   },
   {
    "gaveta": "grandes-obras-amazonia",
@@ -393,6 +417,18 @@
   },
   {
    "gaveta": "reforma-agraria-agrofloresta",
+   "arquivo": "inpe-2009-prodes-digital-monitoramento-da-floresta-amaz.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "reforma-agraria-agrofloresta",
    "arquivo": "junior-1999-biomass-dynamics-of-fallow-vegetation-enriche.md",
    "titulo": "",
    "ano": "",
@@ -570,6 +606,18 @@
    "sha256": "f24e82476bdbbf89d89e2563a93f8903e7248d64ea46d9b44ab7f7941dace73c",
    "sha_confere": true,
    "arquivo_paginas": "5"
+  },
+  {
+   "gaveta": "reforma-agraria-agrofloresta",
+   "arquivo": "oriental-2003-pesquisa-desenvolvimento-ian-ipean-cpatu-embr.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
   },
   {
    "gaveta": "reforma-agraria-agrofloresta",
@@ -909,8 +957,68 @@
   },
   {
    "gaveta": "fundamentos",
+   "arquivo": "arquitetura-curatorial-acervo-soberania-tecnologica-en.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "arquitetura-curatorial-acervo-soberania-tecnologica-es.md",
+   "titulo": "Acervo Soberania Tecnológica: arquitectura curatorial, gobernanza de la evidencia y ciencia abierta",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "arquitetura-curatorial-acervo-soberania-tecnologica.md",
+   "titulo": "Acervo Soberania Tecnológica: arquitetura curatorial, governança da evidência e ciência aberta",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "fundamentos",
    "arquivo": "faghih-bahadori-2011-thermal-performance-domed-roofs.md",
    "titulo": "Thermal Performance Evaluation of Domed Roofs",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "fernandes-1976-revolucao-burguesa-brasil.md",
+   "titulo": "A Revolução Burguesa no Brasil",
+   "ano": "1976",
+   "classe": "CITAVEL",
+   "ancoras": 9,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/florestan-revolucao-burguesa/original.pdf",
+   "sha256": "0aa1100042003928b92b14f2f60bb71b5836b9ab686a7be0ab3a83506e167273",
+   "sha_confere": true,
+   "arquivo_paginas": "430"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "fuller-1954-building-construction.md",
+   "titulo": "Building Construction",
    "ano": "",
    "classe": "SEM_CUSTODIA_DECLARADA",
    "ancoras": 0,
@@ -957,6 +1065,42 @@
   },
   {
    "gaveta": "fundamentos",
+   "arquivo": "ribeiro-1995-povo-brasileiro.md",
+   "titulo": "O povo brasileiro",
+   "ano": "1995",
+   "classe": "CITAVEL",
+   "ancoras": 16,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/darcy-povo-brasileiro/original.pdf",
+   "sha256": "18e38815105f350528dd1138967e72721e991d2abfc5de1ebe322bf117ed80cd",
+   "sha_confere": true,
+   "arquivo_paginas": "477"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "ribeiro-2014-teoria-do-brasil.md",
+   "titulo": "Teoria do Brasil",
+   "ano": "2014",
+   "classe": "CITAVEL",
+   "ancoras": 4,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/darcy-teoria-brasil/original.pdf",
+   "sha256": "c34c88f5f2f4c0d9d037dda611a87cda72f2864d859a700cf9f1eb17ad614062",
+   "sha_confere": true,
+   "arquivo_paginas": "116"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "santos-2001-outra-globalizacao.md",
+   "titulo": "Por uma outra globalização",
+   "ano": "2001",
+   "classe": "CITAVEL",
+   "ancoras": 15,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/milton-outra-globalizacao/original.pdf",
+   "sha256": "928dbc50aaf6693eb155df1a528c13db353492a927ca09b4a5cf7059bbc2cb83",
+   "sha_confere": true,
+   "arquivo_paginas": "88"
+  },
+  {
+   "gaveta": "fundamentos",
    "arquivo": "santos-2021-cupula-geodesica-analise-numerica.md",
    "titulo": "Exploração do comportamento estrutural de uma cúpula geodésica por meio de análise numérica",
    "ano": "2021",
@@ -966,6 +1110,162 @@
    "sha256": "a3c52f8e36c92cbf067aa0737535aa409d6d062ec2d7806e3a79b4bbcce07971",
    "sha_confere": true,
    "arquivo_paginas": "5"
+  },
+  {
+   "gaveta": "fundamentos",
+   "arquivo": "south-1979-building-structure-method.md",
+   "titulo": "Building Structure and Method of Making Same",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "abramovay-1985-progresso-tecnico-industria.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 1,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "becard-2008-brasil-china-politica-externa-comparada.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 22,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "cabral-2021-patrimonio-cientifico-embrapa.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "cbcin-2020-centro-brasil-china-nanotecnologia.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 35,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "chamada-cnpq-66-2013-rede-nacional-bambu.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 34,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "embrapa-relatorio-atividades-1999.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 22,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "gaona-2025-diplomacia-cultural-foz-china.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 1,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "inpe-historia-origem-corrida-espacial.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 19,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "ppa-2013-relatorio-anual-avaliacao-bambu.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 27,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "ribeiro-2016-politica-ciencia-tecnologia-embrapa-semiarido.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "sa-2016-cooperacao-antimalaricos-brasil-china.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 0,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
+  },
+  {
+   "gaveta": "cooperacao-brasil-china",
+   "arquivo": "sri-embrapa-relatorio-1992-ano-i.md",
+   "titulo": "",
+   "ano": "",
+   "classe": "SEM_CUSTODIA_DECLARADA",
+   "ancoras": 28,
+   "caminho": "",
+   "sha256": "",
+   "sha_confere": false,
+   "arquivo_paginas": ""
   },
   {
    "gaveta": "politica-habitacional",
@@ -1086,6 +1386,18 @@
    "sha256": "f33fe3d87b95fe744a8c95fa7d091be9c85e572a6550b360b3685104ee729f41",
    "sha_confere": true,
    "arquivo_paginas": "12"
+  },
+  {
+   "gaveta": "politica-habitacional",
+   "arquivo": "rolnik-costa-2007-pensar-cidade-todos.md",
+   "titulo": "Pensar a cidade como lugar para todos",
+   "ano": "",
+   "classe": "CITAVEL",
+   "ancoras": 8,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/RAQUEL ROLNIK2.pdf",
+   "sha256": "d1894a8e83ceed81b23fa6e9414dd27c7df2d5d04ee8310189c3e323ffbf6ee2",
+   "sha_confere": true,
+   "arquivo_paginas": "4"
   },
   {
    "gaveta": "politica-habitacional",

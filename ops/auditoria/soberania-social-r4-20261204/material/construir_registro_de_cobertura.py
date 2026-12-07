@@ -63,7 +63,12 @@ def main() -> int:
         for p in sorted(pasta.glob("*.md")):
             t = p.read_text(encoding="utf-8", errors="replace")
             m = re.match(r"^---\n(.*?)\n---", t, re.S)
-            if not m or not re.search(r"^tipo_documental:\s*ficha", m.group(1), re.M):
+            # O objeto do eixo é FONTE, não "ficha": documento institucional de fonte primária (relatório de CPI,
+            # acórdão) tem binário, hash e âncora como qualquer ficha e sustenta citação. Filtrar só por
+            # "ficha" escondia a CPI das ONGs do registro e o portão a leria como obra inexistente.
+            if not m or not re.search(r"^tipo_documental:\s*(ficha|documento-institucional|documento-historico|"
+                                      r"norma-ou-regulamento|fonte-primaria-privada|documento-de-patente|"
+                                      r"laudo-ou-certificado-de-ensaio)", m.group(1), re.M):
                 continue
             fm = campos(m.group(1))
             corpo = t[m.end():]

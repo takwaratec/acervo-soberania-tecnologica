@@ -1,5 +1,5 @@
 ---
-tipo_documental: resenha-academica
+tipo_documental: ficha-academica
 titulo: Teoria do Brasil
 autores: Darcy Ribeiro
 ano: 2014
@@ -24,6 +24,7 @@ escopo_do_eixo: dentro
 paginas_verificadas: "7,11,15,20,27,40,57"
 offset_paginacao: 20
 paginas_impressas: "1-96 (PDF: 116 páginas)"
+nota_de_classificacao: "reclassificada de resenha-academica para ficha-academica em 2026-12-06. O texto e estudo da obra com pagina do exemplar em custodia, nao resenha de terceiro sobre ela. Natureza da evidencia conferida abrindo o PDF."
 ---
 
 # Teoria do Brasil — Darcy Ribeiro

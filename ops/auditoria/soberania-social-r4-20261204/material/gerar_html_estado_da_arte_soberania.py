@@ -16,9 +16,9 @@ import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-FONTE = AQUI / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md"
+FONTE = Path(sys.argv[1]) if len(sys.argv) > 1 else AQUI / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md"
 CUST = AQUI / "CUSTODIA_E_CITACAO_EIXO.json"
-SAIDA = AQUI / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.html"
+SAIDA = Path(sys.argv[2]) if len(sys.argv) > 2 else AQUI / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.html"
 
 CSS = """
 :root{--tinta:#1b1b19;--suave:#5b5b55;--linha:#e3e1db;--papel:#fbfaf7;--caixa:#fff;
@@ -137,7 +137,7 @@ def main() -> int:
     painel = f"""
     <div class="contas">
       <b>A regra, antes da leitura.</b> {esc(fm['natureza_declarada'][:1].upper() + fm['natureza_declarada'][1:])}.
-      Só entra aqui obra com binário custodiado — arquivo no caminho declarado e sha256 conferido — e ao
+      Só entra aqui obra com binário custodiado, com arquivo no caminho declarado e sha256 conferido, e ao
       menos uma âncora conferível. Obra fora disso não aparece neste texto em nenhuma forma.
       <ul>
         <li><b>{esc(fm['fichas_no_eixo'])} fichas</b> no eixo · <b>{esc(fm['obras_citaveis'])} obras
