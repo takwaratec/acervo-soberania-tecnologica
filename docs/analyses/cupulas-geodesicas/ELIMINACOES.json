@@ -319,6 +319,22 @@
    "data": "2026-12-06",
    "motivo": "par substituido pelo de 143ea2d5: o objeto recebeu a secao do batismo de 2012 (Aldeia Maracanã) e a entrada de bibliografia correspondente. Recuperavel por git show.",
    "autorizacao": "FABIO — pedido de registro do batismo, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_143ea2d5",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_143ea2d5.json",
+   "sha256": "6c39d6638fdabf6d8ce80ddb480489af0162ca8576f0ddd7e75c8a135c9f0bee",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ebede697: o objeto recebeu a conexao da primeira cupula (esticadores de cabo de aco e epoxi), o dialeto situado pelo cacique e a posicao temporal das quatro configuracoes. Recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_143ea2d5",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_143ea2d5.json",
+   "sha256": "fa6e4fb2205c0939aa5be6158f0135774b0cdb99747865f91a4848417c0d59f5",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ebede697: o objeto recebeu a conexao da primeira cupula (esticadores de cabo de aco e epoxi), o dialeto situado pelo cacique e a posicao temporal das quatro configuracoes. Recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
   }
  ]
 }
