@@ -115,5 +115,21 @@
    "ABANOZ, SEIXAS": "sem PDF aberto localizado no momento da busca"
   },
   "o_que_esta_custodia_nao_prova": "que a obra seja a melhor fonte sobre o tema, nem que a página citada seja a única que trata do assunto"
- }
+ },
+ "objetos_adicionais": [
+  {
+   "arquivo": "A14_Rusinque_2009_Tenacidade_Modo_I_II.pdf",
+   "obra": "RUSINQUE GUATIBONZA, Camilo Andrés (2009). Determinação experimental da tenacidade do bambu nos modos I e II. Dissertação (Mestrado), PUC-Rio, orient. Khosrow Ghavami",
+   "sha256": "8df720ac79bae44f33e46de5c851299ef5682f569a8d88960e867b4532bb3e5e",
+   "bytes": 1174466,
+   "origem_documentada": "ficha anterior da gaveta bambu-estrutural (docs/analyses/bambu-estrutural/rusinque-2009-tenacidade-modo-i-ii.md), que declara caminho e sha256",
+   "caminho_local_de_origem": "_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf",
+   "origem_do_arquivo": "lote de orientados de Ghavami, 2026-12-02",
+   "licenca": "todos os direitos reservados; sem licença aberta declarada",
+   "paginas": 70,
+   "conferencia": "hash do provedor igual ao local; PDF REABERTO do Drive com 70 páginas e 'Media 3.78' presente na p. 52",
+   "o_que_prova": "que a tabela de onze fatias, a média 3,78 MPa e a faixa 2,27-5,29 MPa estão no original custodiado, p. 52",
+   "o_que_nao_prova": "que a média 3,78 seja a aritmética das onze fatias (é 3,689); e não cobre o 3,46 MPa, que é de Ghavami e Marinho (2001)"
+  }
+ ]
 }

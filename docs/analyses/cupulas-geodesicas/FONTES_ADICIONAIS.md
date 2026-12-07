@@ -185,3 +185,20 @@ Custódia: `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesica
 4. **Marinho — desvio declarado.** O texto dava 68,3 / 33,7 / 22,9% sem os desvios (**12,33**, **1,88**, **2,89**), e o primeiro é grande o bastante para mudar a leitura da primeira queda.
 
 **Cinco tentativas que falharam**, e ficam declaradas: Rusinque (404 no repositório; alternativa trouxe documento de outra área), Torres (a URL devolveu tese de outro autor), Lao, Harries/ISO 22156 (norma paga), Abanoz e Seixas (sem PDF aberto). Nada disso foi substituído por aproximação.
+
+## O caso Rusinque — de onde saiu o 3,78 MPa
+
+O soberano perguntou, com razão, de onde vinha um número que aparecia no texto sem que a obra tivesse extração nesta gaveta. A resposta, medida:
+
+**A obra sempre esteve no disco.** O PDF está em `_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf`, com 70 páginas, sha256 `8df720ac79bae44f…`, e tem **ficha própria na gaveta bambu-estrutural** que declara esse caminho e esse hash. O lote de origem é o de orientados de Ghavami, de 02/12/2026.
+
+**O número está na p. 52**, Tabela 2, em onze fatias: **3,35 · 4,50 · 3,42 · 3,14 · 3,08 · 3,82 · 3,55 · 3,87 · 2,27 · 5,29 · 4,29**, com média declarada **3,78 MPa**. A citação do capítulo tinha lastro — o que faltava era a extração **nesta** gaveta, e a falha é minha: eu tratei "sem arquivo de unidades aqui" como "sem documento em lugar nenhum".
+
+**Duas coisas que a leitura revelou e o texto passou a declarar:**
+
+1. **A média declarada não é a aritmética.** As onze fatias somam média **3,689 MPa**; o documento declara **3,78**. A diferença de 2,4% pode vir de média ponderada por área, que a dissertação não declara. O capítulo passou a dizer "3,78 MPa de média declarada pela autora" e a informar o valor aritmético.
+2. **O 3,46 MPa não é dela.** É de **Ghavami e Marinho (2001)**, citado dentro do Rusinque. Se for usado, exige atribuição dupla.
+
+**Custódia:** o PDF foi copiado para `cupulas-geodesicas-fontes-20261206/originais-obtidos-20261207/A14_Rusinque_2009_Tenacidade_Modo_I_II.pdf` e **reaberto do Drive** — hash idêntico, 70 páginas, "Media 3.78" na p. 52.
+
+**Regra que fica**, e que este caso ensina: antes de dizer que uma obra não tem documento, procurar em **todas** as gavetas e nas fichas que já existem. Ausência de extração numa gaveta não é ausência de fonte no acervo.

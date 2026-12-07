@@ -3,10 +3,10 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-07",
  "metodo": "fitz (PyMuPDF 1.24.14), pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 130,
+ "total_unidades": 134,
  "por_decisao": {
-  "PASS": 122,
-  "REVISAR": 8
+  "PASS": 125,
+  "REVISAR": 9
  },
  "fontes": [
   {
@@ -212,6 +212,17 @@
    },
    "sha256": "f00071113401cd6fbcb503dabc936126d63957d4806aecd326e0b606cd28a3a1",
    "slug": "marinho-2013-pu-mamona-particulas-bambu"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json",
+   "ficha_id": "FICHA_A14_Rusinque_2009_Tenacidade_Modo_I_II",
+   "unidades": 4,
+   "por_decisao": {
+    "PASS": 3,
+    "REVISAR": 1
+   },
+   "sha256": "d13ac6cd077f0f891e5f471d51353559280d5f02c29bfc24b84bfac23adf2ed1",
+   "slug": "rusinque-2009-tenacidade-modo-i-ii"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",

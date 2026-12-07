@@ -1,0 +1,146 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A14_Rusinque_2009_Tenacidade_Modo_I_II",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "8df720ac79bae44f33e46de5c851299ef5682f569a8d88960e867b4532bb3e5e",
+  "texto_extraido_sha256": "c2f8f5f412decba42d21926ce5ed46664ed35a5c7e23eefba5e7fc845e2454d2",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 70
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase: texto_fonte e o que esta no documento.",
+ "unidades": [
+  {
+   "id": "A14-U01",
+   "pagina": 52,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.2 Resistência ao cisalhamento — Tabela 2",
+   "texto_fonte": "FATIA τMax (MPa) τPro (MPa) A1 3.35 3.75 A2 4.50 A3 3.42 B1 3.14 3.35 B2 3.08 B3 3.82 C1 3.55 3.23 C2 3.87 C3 2.27 D1 5.29 4.79 D2 4.29 Media 3.78 Tabela 2-Resumo de dados obtidos nos ensaios ao corte.",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "fatias ensaiadas (autora)",
+   "verbo": "(tabelado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "tensão máxima ao corte por fatia, e média",
+    "valores": [
+     3.35,
+     4.5,
+     3.42,
+     3.14,
+     3.08,
+     3.82,
+     3.55,
+     3.87,
+     2.27,
+     5.29,
+     4.29,
+     3.78
+    ],
+    "unidade": "MPa",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "média de 11 fatias"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Onze fatias, média 3,78 MPa declarada pela autora, faixa 2,27 a 5,29 MPa. O valor que o capítulo usa está no original custodiado, p. 52."
+  },
+  {
+   "id": "A14-U02",
+   "pagina": 52,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.2 — comparação com Ghavami e Marinho (2001)",
+   "texto_fonte": "O valor obtido é muito similar ao valor médio encontrado na pesquisa de Ghavami e Marinho em 2001 que obtiveram um valor característico (ou médio) de 3,46 MPa.",
+   "papel_semantico": "COMPARACAO_COM_TERCEIRO",
+   "sujeito": "autora",
+   "verbo": "obtiveram",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "valor de referência de terceiro",
+    "valores": [
+     3.46
+    ],
+    "unidade": "MPa",
+    "denominador": null,
+    "periodo": "2001",
+    "rotulo_estatistico": "média/característico"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "3,46 MPa é de Ghavami e Marinho (2001), citado dentro do Rusinque — não é medição da autora. Deve ir ao texto com essa atribuição dupla se for usado."
+  },
+  {
+   "id": "A14-U03",
+   "pagina": 51,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "4.2 Resistência ao cisalhamento — método",
+   "texto_fonte": "O ensaio de corte interlaminar é feito com fatias de espessura de aproximadamente 3mm, ensaiada aplicando uma carga axial de tração paralela à fibra até a falha do corpo-de-prova.",
+   "papel_semantico": "METODO",
+   "sujeito": "autora",
+   "verbo": "é feito",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "espessura da fatia e modo de carregamento",
+    "valores": [
+     3
+    ],
+    "unidade": "mm",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Tração axial paralela à fibra até a falha, fatias de ~3 mm. É o método que sustenta a leitura de 'matriz contra fibra'."
+  },
+  {
+   "id": "A14-U04",
+   "pagina": 52,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Aritmética da média",
+   "texto_fonte": "Media 3.78",
+   "papel_semantico": "VERIFICACAO_ARITMETICA",
+   "sujeito": "revisão desta pesquisa",
+   "verbo": "não reproduz",
+   "modalidade": "AUSENCIA_NA_FONTE",
+   "valor_tipado": {
+    "variavel": "média aritmética das onze fatias",
+    "valores": [
+     3.689,
+     3.78
+    ],
+    "unidade": "MPa",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "REVISAR",
+   "motivo_de_exclusao": null,
+   "nota": "DEFEITO DA FONTE: a média aritmética das onze fatias é 3,689 MPa; a autora declara 3,78. A diferença é de 2,4% e pode vir de média ponderada por área, que o documento não declara. O capítulo deve dizer '3,78 MPa, média declarada pela autora' e não '3,78 MPa em média' como se fosse aritmética conferida."
+  }
+ ],
+ "resumo": {
+  "total": 4,
+  "por_decisao": {
+   "PASS": 3,
+   "REVISAR": 1
+  },
+  "achados_criticos": [
+   "A14-U01: o 3,78 MPa está no original custodiado, p. 52, em onze fatias de 2,27 a 5,29 MPa — a citação do capítulo tem lastro.",
+   "A14-U04: a média declarada (3,78) não é a aritmética das onze fatias (3,689); o texto deve atribuí-la à autora.",
+   "A14-U02: 3,46 MPa é de Ghavami e Marinho (2001), citado dentro do Rusinque — atribuição dupla se usado."
+  ]
+ }
+}

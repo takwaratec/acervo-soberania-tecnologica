@@ -398,6 +398,11 @@
    "path": "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
    "papel": "INSTRUMENTO — índice de unidades e cobertura",
    "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json",
+   "papel": "UNIDADES — Rusinque 2009, 4 unidades",
+   "no_repositorio": true
   }
  ],
  "registros": [
@@ -529,6 +534,16 @@
     "id": "F24",
     "status": "corrigido nesta rodada",
     "descricao": "A extracao das cinco obras obtidas revelou dois erros proprios: o capítulo dizia que o domo de 13 m foi 'montado na RWTH Aachen' quando a montagem foi em Luxemburgo (lâminas 3), e citava cargas de 3.572 g e 6.630 g e razão 1,86 que não constam do artigo de 2020, cujo literal é 23x e 42x o próprio peso (65 N). Ambos corrigidos. Duas completudes acrescentadas: o aço de 2018 resistiu 86% do próprio peso após troca de método, e o Marinho 2013 passa a trazer os desvios."
+   },
+   {
+    "id": "F25",
+    "status": "corrigido nesta rodada",
+    "descricao": "O 3,78 MPa foi tratado como citação sem custódia. Rastreado: o PDF do Rusinque sempre esteve no disco, com ficha própria na gaveta bambu-estrutural que declara caminho e sha256, e o valor está na p. 52 em onze fatias. Passou a ter extração nesta gaveta, custódia no Drive e reabertura conferida. A leitura revelou que a média declarada (3,78) não é a aritmética das onze fatias (3,689), e o texto passou a atribuí-la à autora. Registrado que 3,46 MPa é de Ghavami e Marinho (2001), citado dentro do Rusinque."
+   },
+   {
+    "id": "F26",
+    "status": "corrigido nesta rodada",
+    "descricao": "O PARECER_TECO_ESCOPO_DA_REGUA_20261206.md foi publicado em 90f129a0 sem front matter, e o validador varre os 632 .md da arvore, derrubando o validate de todas as branches abertas (PR 220, frente BAMBU-SCIENCE). Front matter acrescentado, corpo intacto, commit de origem 90f129a0 referenciado no campo objeto. validate_frontmatter: Erros 0."
    }
   ]
  }
