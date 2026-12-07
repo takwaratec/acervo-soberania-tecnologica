@@ -1,0 +1,160 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A12_Teles_2016_Fuller_LILD_PUCRio",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "c7fedec26597255a5953af142478be4adb7b760b30fe86f25a51d5e5e7b1c296",
+  "texto_extraido_sha256": "44266f24b13670fc88f3e723e2538dadb93640404bee72aa891fffbe6889e846",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 12
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase: texto_fonte e o que esta no documento.",
+ "unidades": [
+  {
+   "id": "A12-U01",
+   "pagina": 1,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Resumo",
+   "texto_fonte": "tendo a inovação de usar a matéria-prima bambu. O artigo mostra um pouco do desdobramento de objetos propostos por Buckminster Fuller com o bambu. Palavras-chave: Buckminster Fuller, tensegrity, domo geodésico, bambu",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "desenvolveu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "relação LILD–Fuller e inovação declarada",
+    "valores": [
+     "desenvolveu ideias de Fuller",
+     "inovação de usar bambu"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Sustenta a frase do capítulo sobre a linhagem brasileira que liga Fuller ao bambu."
+  },
+  {
+   "id": "A12-U02",
+   "pagina": 2,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Introdução",
+   "texto_fonte": "legado de Buckminster Fuller, dentre outros pensadores. Buckminster Fuller propunha uma nova abordagem sobre a matéria e as estruturas, uma abordagem mais alinhada com o funcionamento das estruturas na natureza. O LILD desenvolveu muito desse pensamento, usando, de forma inovadora, o bambu. O artigo é baseado em revisão bibliográfica do pensamento de Fuller e revisão de teses e dissertações",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "são",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "filiação declarada das técnicas",
+    "valores": [
+     "domos geodésicos e estruturas tensionadas = legado de Fuller"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "É declaração dos autores sobre o laboratório, não sobre um exemplar construído."
+  },
+  {
+   "id": "A12-U03",
+   "pagina": 7,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Técnica de união",
+   "texto_fonte": "giro’ (última foto), uma solução estruturalmente resistente e adequada ao bambu com amarrações. As propriedades mecânicas e estruturais do bambu vêm sendo pesquisadas, assim como algumas formas de se preservar o material sem a utilização de pesticidas. O bambu é um material de difícil preservação, pois possui uma seiva com amido e é facilmente atacado por fungos e insetos. Assim, se o ba",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores",
+   "verbo": "é",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "técnica de amarração adotada",
+    "valores": [
+     "amarração em 'giro'"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Literal: 'uma solução estruturalmente resistente e adequada ao bambu com amarrações'. A resistência é afirmada, não medida no artigo."
+  },
+  {
+   "id": "A12-U04",
+   "pagina": 10,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Inovação do LILD",
+   "texto_fonte": "cordas sintéticas. Verschleisser fala sobre como o bambu pôde ser usado nas estruturas tensegrity: “(...) com a associação de duas coisas, a saber: o bambu o e o sistema tensegrity, é possível construir objetos úteis. Como subproduto desta ação, temos o fato de que as construções são simples e dispensam equipamentos e mão de obra especializada. ” (VERSCHLEISSER, 2008, p. 219) Verschlei",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "gerando",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "materiais da inovação",
+    "valores": [
+     "bambu",
+     "cordas sintéticas"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Sustenta 'aliá-los ao bambu e a cordas sintéticas'. A citação de Verschleisser aparece na mesma página."
+  },
+  {
+   "id": "A12-U05",
+   "pagina": 12,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Considerações finais",
+   "texto_fonte": "legado de Buckminster Fuller não se limita aos aspectos técnicos de sua pesquisa, mas a todo um pensamento que busca ser o mais amplo possível, não-fragmentado ou reducionista. É preciso sempre pensar em um objeto de um ponto de vista sistêmico e levando em conta sua interação com as ações humanas. REFERÊNCIAS BALDWIN, J. Bucky Works: Buckminster Fuller´s ideas for today. Canada: John Wile",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "(concluem)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "alcance do legado",
+    "valores": [
+     "não se limita aos aspectos técnicos"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "MEDIA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Página de fecho. A paginação é a do PDF (12 p.): o texto não imprime número de página do anuário, e o capítulo cita 'p. 2, 12' nessa base — declarar isso na referência."
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 5
+  },
+  "achados_criticos": [
+   "A12-U05: a paginação citada é a do PDF; o artigo não imprime número de página do anuário."
+  ]
+ }
+}

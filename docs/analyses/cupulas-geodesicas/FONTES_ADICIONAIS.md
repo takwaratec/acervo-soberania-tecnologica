@@ -162,3 +162,26 @@ Conferência: `rclone hashsum SHA256` do provedor bateu nos três, e o PDF da Po
 O `bem-vindo.md` do relato do batismo **não** foi para o Drive: é texto versionado no repositório Takwara-Tech (commit `06d82dc8`, 30/09/2025, sha256 `d77adde6284df1f3`), e texto versionado não se duplica na nuvem.
 
 Ponteiro completo, com método e limites: `PONTEIRO_CUSTODIA_FONTES_20261206.json`.
+
+## Originais obtidos em 07/12/2026 — as cinco obras que faltavam
+
+Estas obras eram citadas no capítulo **sem documento no disco**: nem ficha, nem PDF, nem unidade. Foram buscadas, baixadas, conferidas contra a folha de rosto e agora têm ficha, extração e custódia.
+
+| Obra | sha256 (16) | bytes | unidade |
+|---|---|---|---|
+| Ostapiv et al. (2018), Mix Sustentável 4(1):108-116 | `b8dc580aac59b62b` | 821.422 | `A09` |
+| Ostapiv et al. (2020), Mix Sustentável 6(3):71-82 | `6dc7d8fe1c00eeac` | 1.478.601 | `A10` |
+| Rottke; Tönges (2004), RWTH Aachen, 6 lâminas | `c733fef6a90618df` | 4.241.769 | `A11` |
+| Teles da Silva; Farbiarz (2016), PED/Blucher | `c7fedec26597255a` | 1.235.852 | `A12` |
+| Marinho et al. (2013), Polímeros 23(2):201-205 | `852a5f0638407aab` | 2.659.835 | `A13` |
+
+Custódia: `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/originais-obtidos-20261207` — hash do provedor bateu nos cinco, e o Rottke foi **reaberto** do Drive com hash idêntico e as cifras conferidas na p. 2. Cópia privada em `_privado/fontes-documentais/DOM-HAB-R1/03_originais/`.
+
+**O que a extração mudou no texto**, e é a razão de o trabalho ter valido:
+
+1. **Rottke — erro de fato corrigido.** O capítulo dizia "projetado e montado na RWTH Aachen". A RWTH projetou; a montagem foi em **Luxemburgo** (Lasauvage, 19/06/2004; acampamento 4u, 16/07/2004), com bombeiros locais e dois andaimes de ~6 m.
+2. **Ostapiv 2020 — cifra sem lastro retirada.** O texto citava cargas em gramas (**3.572 g**, **6.630 g**) e razão **1,86** que **não constam** do artigo. Trocado pelo literal: **23× e 42× o próprio peso**, **65 N**. O resumo do artigo diz "o dobro"; 42/23 dá **1,83**, e é esse o número que ficou.
+3. **Ostapiv 2018 — completude.** Faltava dizer que, trocado o método de carregamento depois do colapso, o aço chegou a **86% do próprio peso**.
+4. **Marinho — desvio declarado.** O texto dava 68,3 / 33,7 / 22,9% sem os desvios (**12,33**, **1,88**, **2,89**), e o primeiro é grande o bastante para mudar a leitura da primeira queda.
+
+**Cinco tentativas que falharam**, e ficam declaradas: Rusinque (404 no repositório; alternativa trouxe documento de outra área), Torres (a URL devolveu tese de outro autor), Lao, Harries/ISO 22156 (norma paga), Abanoz e Seixas (sem PDF aberto). Nada disso foi substituído por aproximação.

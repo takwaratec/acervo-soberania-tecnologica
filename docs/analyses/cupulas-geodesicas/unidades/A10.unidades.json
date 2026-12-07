@@ -1,0 +1,226 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A10_Ostapiv_2020_Estruturas_Geodesicas_Tirantes",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "6dc7d8fe1c00eeacd34c4b74d15ef436039a2754a7456f30a93acc6611fa124e",
+  "texto_extraido_sha256": "4cb4db5882f1a5790cd013fbf216e4d5345288166b9af10cf9d4141bdf234d87",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 14
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase: texto_fonte e o que esta no documento.",
+ "unidades": [
+  {
+   "id": "A10-U01",
+   "pagina": 1,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Resumo",
+   "texto_fonte": "nto previsto pelo modelo computacional. Enquanto que a estrutura sem reforço apresentou grandes deformações e resistiu 14,8 vezes o seu próprio peso com comportamento linear e 23 vezes o seu próprio peso sem ruptura, a estrutura reforçada com cabos amarrados resistiu comparativamente o dobro de carga vertical final com apenas 40% da deflexão apresentada pela estrutura sem reforço, mostrando a efetividade do uso dos cabos de nylon como reforço amarrado. Tal comportamento havia sido previsto pela simulação numérica. Palavras-chave: Estrutu",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "estrutura sem e com reforço",
+   "verbo": "resistiu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "carga relativa ao peso próprio, com e sem reforço",
+    "valores": [
+     14.8,
+     23,
+     "o dobro",
+     "40% da deflexão"
+    ],
+    "unidade": "vezes o peso próprio; % deflexão",
+    "denominador": "peso próprio",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "ATENÇÃO: o resumo diz 'o dobro', mas os números da p. 9 dão 42/23 = 1,83. O capítulo dizia '86% mais' e 'razão 1,86' — ver A10-U06."
+  },
+  {
+   "id": "A10-U02",
+   "pagina": 9,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Tabela 2",
+   "texto_fonte": "Tabela 2: Valores médios da deflexão da estrutura geodésica reforçada com cabos de nylon. Carga (N) Deflexão média do plano superior da estrutura (mm) 17,5 1,0 22,5 2,5 27,5 4,0 34,8 5,5 46,6 8,0 54,4 10,3 64,2 13,3 Na Figura 9 são mostrad",
+   "papel_semantico": "DADO_TABELADO",
+   "sujeito": "autores (tabela)",
+   "verbo": "(tabelado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "deflexão média do plano superior sob carga",
+    "valores": [
+     [
+      17.5,
+      1.0
+     ],
+     [
+      22.5,
+      2.5
+     ],
+     [
+      27.5,
+      4.0
+     ],
+     [
+      34.8,
+      5.5
+     ],
+     [
+      46.6,
+      8.0
+     ],
+     [
+      54.4,
+      10.3
+     ],
+     [
+      64.2,
+      13.3
+     ]
+    ],
+    "unidade": "N; mm",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "valores médios"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Faixa de 1,0 a 13,3 mm que o capítulo cita, e o teto de 64,2 N."
+  },
+  {
+   "id": "A10-U03",
+   "pagina": 9,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Corpo, comparação com e sem reforço",
+   "texto_fonte": "marrados, mostrada na Figura 9b e estudada neste trabalho, resistiu 4 vezes mais carga para a mesma deflexão da estrutura (1mm) e deformou- se oito vezes menos sob a mesma carga (32,5 N). Nas condições de máximo carregamento a estrutura reforçada resistiu 65 N, ou seja, 42 vezes seu peso próprio, mantendo um comportamento linear de deformação da estrutura. 330",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "estrutura reforçada vs. sem reforço",
+   "verbo": "resistiu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "carga para 1 mm de deflexão; deflexão sob 32,5 N",
+    "valores": [
+     4,
+     8,
+     32.5,
+     23,
+     42,
+     65
+    ],
+    "unidade": "vezes; N",
+    "denominador": "estrutura sem reforço",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "23x sem reforço e 42x com reforço (65 N): razão 1,83. É o dado real por trás do 'dobro' do resumo."
+  },
+  {
+   "id": "A10-U04",
+   "pagina": 10,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Simulação da estrutura geodésica reforçada",
+   "texto_fonte": "modelo numérico, e observado posteriormente no ensaio destrutivo, o ponto de ruptura foi localizado na conexão entre os palitos de bambu. Assim, com o objetivo de reforçar a estrutura, foram utilizados fios de nylon amarrados nas conexões para atuarem como cabos tracionados e",
+   "papel_semantico": "ACHADO_ESTRUTURAL",
+   "sujeito": "ensaio destrutivo e modelo numérico",
+   "verbo": "foi localizado",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "local da ruptura",
+    "valores": [
+     "conexão entre os palitos de bambu"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "É o achado que sustenta a agenda experimental do capítulo: a ruptura mora na conexão, e é a conexão que ninguém ensaiou isolada."
+  },
+  {
+   "id": "A10-U05",
+   "pagina": 9,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Corpo, máximo carregamento",
+   "texto_fonte": "e deformou- se oito vezes menos sob a mesma carga (32,5 N). Nas condições de máximo carregamento a estrutura reforçada resistiu 65 N, ou seja, 42 vezes seu peso próprio, mantendo um comportamento linear de deformação da estrutura. 330",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "estrutura reforçada",
+   "verbo": "resistiu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "carga máxima absoluta",
+    "valores": [
+     65,
+     42
+    ],
+    "unidade": "N; vezes o peso próprio",
+    "denominador": "peso próprio",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Nenhuma massa em gramas (3.572 g / 6.630 g) aparece no texto extraído. Ver A10-U06."
+  },
+  {
+   "id": "A10-U06",
+   "pagina": 9,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Verificação de número não localizado",
+   "texto_fonte": "resistiu 65 N, ou seja, 42 vezes seu peso próprio, mantendo",
+   "papel_semantico": "AUSENCIA_DECLARADA",
+   "sujeito": "revisão",
+   "verbo": "não consta",
+   "modalidade": "AUSENCIA_NA_FONTE",
+   "valor_tipado": {
+    "variavel": "massas absolutas em gramas citadas no capítulo",
+    "valores": [
+     "3.572 g",
+     "6.630 g",
+     "1,86"
+    ],
+    "unidade": "g",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "REVISAR",
+   "motivo_de_exclusao": null,
+   "nota": "As três cifras NÃO estão no texto extraído do artigo. O artigo dá 23x e 42x o peso próprio (65 N). '86% mais' e '1,86' precisam ou de fonte na figura/tabela impressa, ou de troca pelo literal 23x→42x. Decisão do autor."
+  }
+ ],
+ "resumo": {
+  "total": 6,
+  "por_decisao": {
+   "PASS": 5,
+   "REVISAR": 1
+  },
+  "achados_criticos": [
+   "A10-U01: o resumo diz 'o dobro', mas 42/23 = 1,83 — o resumo arredonda para cima.",
+   "A10-U06: as massas 3.572 g e 6.630 g NÃO constam do texto extraído; o capítulo precisa trocar a cifra ou a fonte.",
+   "A10-U04: a ruptura foi localizada na conexão entre colmos — sustenta a agenda do nó."
+  ]
+ }
+}
