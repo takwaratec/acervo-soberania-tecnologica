@@ -22,8 +22,27 @@
  "nao_e_map": true,
  "aviso": "frente aberta em runtime no ledger r4-claims; este arquivo apenas torna a mesma frente mensuravel pelo gate de escopo do repositorio. Nao amplia escopo: write_scope reproduz o escopo declarado no ledger (docs/analyses/visao-do-autor/**) e acrescenta somente este proprio registro, sem o qual o gate nao consegue medir nada.",
  "autorreferencia_declarada": "a frente declara o proprio arquivo de registro no write_scope. Isso permite escrita do proprio escopo, e o diff mostra o que mudou: o registro reproduz o ledger, nao o altera. Registrado aqui como fragilidade conhecida, para o auditor decidir se o padrao deve mudar.",
- "autorreferencia_restricao": "a autoinclusao existe apenas para o commit de bootstrap que torna a frente mensuravel, porque sem registro o gate responde NAO_MEDIDO e nenhum commit da frente passa. ALTERAR OS CAMPOS write_scope, front ou repo deste arquivo NAO e ato desta frente: exige ato da REGENCIA. O parecer do auditor CODEX_LUNA_MEDIUM de 2026-12-05 classificou a autoinclusao como AMPLIA_ESCOPO_COM_RISCO_DE_AUTOALTERACAO; o achado fica aberto e a decisao sobre mudar o padrao e da REGENCIA, nao do regente desta frente.",
- "autorreferencia_NAO_IMPOSTA": "AVISO MEDIDO — a restricao acima e declaracao de intencao, NAO regra aplicada. O auditor leu scripts/check_escopo_do_diff.py e mostrou que o gate le write_scope do proprio arquivo (open(alvo)), de modo que um diff pode ampliar este campo e, no mesmo diff, incluir outro caminho (exemplo dado por ele: AGENTS.md). Nada bloqueia isso hoje. O achado P5 da rodada R1 permanece ABERTO e a correcao exige mudanca no gate, ato da REGENCIA. Este campo existe para que nenhum leitor suponha enforcement que nao existe.",
+ "autorreferencia_restricao": "a autoinclusao existe apenas para o commit de bootstrap que torna a frente mensuravel, porque sem registro o gate responde NAO_MEDIDO e nenhum commit da frente passa. ALTERAR OS CAMPOS write_scope, front ou repo deste arquivo NAO e ato desta frente: exige ato da REGENCIA. O parecer do auditor CODEX_LUNA_MEDIUM de 2026-12-05 classificou a autoinclusao como AMPLIA_ESCOPO_COM_RISCO_DE_AUTOALTERACAO. Esse achado (P5) foi FECHADO em ac199dd0 por ato da REGENCIA: A9.4 recusa o commit que muda write_scope, front ou repo no mesmo commit que usa o escopo. Ver o campo seguinte para o que continua aberto.",
+ "autorreferencia_NAO_IMPOSTA": "CORRIGIDO EM 06/12/2026 — este campo dizia que a restricao acima era declaracao de intencao e que NADA bloqueava a autoalteracao. Ficou falso a partir do commit ac199dd0, que fechou o achado P5. Medido pelo autor da frente na main ac199dd0: A9.4 compara os tres campos que decidem escopo (write_scope, front, repo) entre o registro na base e o registro no indice, e recusa o commit que os muda no mesmo commit que usa o escopo. Reproducoes da REGENCIA na mesma main: T2 (a REGENCIA ampliando o proprio write_scope) FAIL A9.4; T3 (indice com a ampliacao, disco igual ao HEAD) FAIL A9.4 + docs/analyses/visao-do-autor; T1 (REGENCIA so no MANIFESTO) PASS. Ou seja: agora ha enforcement, e ele vale tambem para a REGENCIA. O que NAO esta fechado, e continua aberto: a porta do bootstrap — frente sem registro na base cria um com qualquer write_scope e escreve nele no mesmo commit, porque na criacao nao ha campo anterior a preservar. Fechar isso exige ato de regencia no primeiro commit, isto e, regra nova, nao conserto. Este campo existe para que nenhum leitor suponha enforcement maior do que o medido.",
+ "correcao_20261206": {
+  "data": "2026-12-06",
+  "por": "HERMES_OPENCODE",
+  "motivo": "A REGENCIA fechou o achado P5 em ac199dd0 (A9.4). O campo autorreferencia_NAO_IMPOSTA afirmava 'Nada bloqueia isso hoje', o que passou a ser falso. Correcao de fato medido, sem apagar a versao historica.",
+  "medido_em": "ac199dd0",
+  "reproducoes_da_regencia": {
+   "T1": "REGENCIA so no MANIFESTO -> PASS",
+   "T2": "REGENCIA amplia o proprio write_scope -> FAIL A9.4",
+   "T3": "indice com a ampliacao, disco igual ao HEAD -> FAIL A9.4 + docs/analyses/visao-do-autor"
+  },
+  "texto_anterior_autorreferencia_restricao": "a autoinclusao existe apenas para o commit de bootstrap que torna a frente mensuravel, porque sem registro o gate responde NAO_MEDIDO e nenhum commit da frente passa. ALTERAR OS CAMPOS write_scope, front ou repo deste arquivo NAO e ato desta frente: exige ato da REGENCIA. O parecer do auditor CODEX_LUNA_MEDIUM de 2026-12-05 classificou a autoinclusao como AMPLIA_ESCOPO_COM_RISCO_DE_AUTOALTERACAO; o achado fica aberto e a decisao sobre mudar o padrao e da REGENCIA, nao do regente desta frente.",
+  "texto_anterior_autorreferencia_NAO_IMPOSTA": "AVISO MEDIDO — a restricao acima e declaracao de intencao, NAO regra aplicada. O auditor leu scripts/check_escopo_do_diff.py e mostrou que o gate le write_scope do proprio arquivo (open(alvo)), de modo que um diff pode ampliar este campo e, no mesmo diff, incluir outro caminho (exemplo dado por ele: AGENTS.md). Nada bloqueia isso hoje. O achado P5 da rodada R1 permanece ABERTO e a correcao exige mudanca no gate, ato da REGENCIA. Este campo existe para que nenhum leitor suponha enforcement que nao existe.",
+  "nao_alterado": [
+   "write_scope",
+   "front",
+   "repo"
+  ],
+  "verificado_por_este_executor": "validate_frontmatter Erros 0; check_escopo_do_diff PASS (1 dentro, 0 fora) medido contra origin/main ac199dd0"
+ },
  "referencias": {
   "ledger_ref": "refs/heads/r4-claims",
   "abertura_commit": "01bb1ec95440b36849a724c177359454f1e83cb1",

@@ -1,0 +1,41 @@
+{
+ "schema": "ACERVO_PONTEIRO_CUSTODIA/1",
+ "lote": "cupulas-geodesicas-fontes-20261206",
+ "remoto": "gdrive-pessoal-rw",
+ "caminho": "TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206",
+ "gerado_em": "2026-12-07",
+ "metodo": "sha256 local antes do upload; rclone hashsum SHA256 do provedor; reabertura do PDF da Portaria (hash igual e 15 páginas, Phyllostachys na p. 8)",
+ "objetos": [
+  {
+   "arquivo": "portaria-iap-125-2009.pdf",
+   "sha256": "0689cffac9119887d81af6cd4f1cda34fe889b64d5d9c7dea043f5e119119c9a",
+   "bytes": 73424,
+   "drive_id": "1vHSZ9GECTL7wJPWxQtqgGGshexOfE9Un",
+   "sha256_do_provedor": null,
+   "sha256_do_provedor_prefixo": "0689cffac9119887"
+  },
+  {
+   "arquivo": "dolci-carvalho-2020-vila-velha.pdf",
+   "sha256": "5424b8462c8c50ea5cf2b1810874835b0c5a4c2d80ccfef2710f9f4314da7d9c",
+   "bytes": 695878,
+   "drive_id": "1aRzE2dQaKhZPSgWNOY0zHzTiYnMIX8ih",
+   "sha256_do_provedor": null,
+   "sha256_do_provedor_prefixo": "5424b8462c8c50ea"
+  },
+  {
+   "arquivo": "brasil-lei-12484-2011.html",
+   "sha256": "623a404d59aaa2f9e4c76b91aabd10227a18cc5c879e386cc8514b10f9c8a26f",
+   "bytes": 9281,
+   "drive_id": "1GI3TBo-gSyFydwbaAGR5yp27B4jW7u8H",
+   "sha256_do_provedor": null,
+   "sha256_do_provedor_prefixo": "623a404d59aaa2f9"
+  }
+ ],
+ "conferencia": {
+  "hash_do_provedor": "3 de 3 batem",
+  "reabertura": "1 de 1 (portaria-iap-125-2009.pdf)",
+  "manifesto_no_drive": "MANIFESTO_SHA256.txt + MANIFESTO.json"
+ },
+ "o_que_esta_custodia_nao_prova": "integridade do byte e presença da página; não prova vigência da norma, nem que a fonte seja a melhor disponível",
+ "fonte_de_texto_nao_custodiada_no_drive": "bem-vindo.md é versionado em Takwara-Tech (commit 06d82dc8, 2025-09-30, sha256 d77adde6284df1f3) — texto fica no repositório, não no Drive"
+}

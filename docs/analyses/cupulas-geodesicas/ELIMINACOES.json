@@ -271,6 +271,118 @@
    "data": "2026-12-06",
    "motivo": "par resposta da rodada R1 sobre 2b53814f, substituido pelo par f8e6295d (rodada R2, objeto = edicao de leitura). O objeto antigo estava ancorado em 16-estado-da-arte-em-prosa.md; o objeto novo e 17-cupulas-geodesicas-edicao-de-leitura.md. Dois selos vivos apontando objetos diferentes fariam o auditor abrir a rodada errada. Conteudo recuperavel por git show.",
    "autorizacao": "FABIO — pedido de 2026-12-06: fazer o merge e o pacote para auditoria externa"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_f8e6295d.json",
+   "sha256": "e344f69faf63f5ab8f556ba65bcc80b1838fe36570c827c480e5580c52f1c495",
+   "data": "2026-12-06",
+   "motivo": "par da rodada R2, substituido pelo de 2ec0d828: o objeto foi reescrito apos orientacao editorial externa (nove correcoes cientificas e capitulo II reconstruido), e o selo antigo apontava para um texto que nao e mais o submetido. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — orientacao ao executor de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_f8e6295d",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_f8e6295d.json",
+   "sha256": "029ac392efb4fec45c875ea34a9a6c80c3c06cc3de318cf82d1bca05314f24c9",
+   "data": "2026-12-06",
+   "motivo": "par da rodada R2, substituido pelo de 2ec0d828: o objeto foi reescrito apos orientacao editorial externa (nove correcoes cientificas e capitulo II reconstruido), e o selo antigo apontava para um texto que nao e mais o submetido. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — orientacao ao executor de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2ec0d828",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_2ec0d828.json",
+   "sha256": "3a771183be7633dfe6ff3ffaef63b2c6ee432519cada3adaa565c380fe4efc4e",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 8a6f4eae: correcao de dois fatos no objeto (nome do sitio, sobrenome civil nas referencias) e entrada da nota de nome. O selo anterior apontava para bytes que nao sao mais os submetidos. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2ec0d828",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_2ec0d828.json",
+   "sha256": "e359418add98a522890cd6d285c0fe8e1c87df0f879fc7f6955077bb0c1c27ba",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 8a6f4eae: correcao de dois fatos no objeto (nome do sitio, sobrenome civil nas referencias) e entrada da nota de nome. O selo anterior apontava para bytes que nao sao mais os submetidos. Conteudo recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_8a6f4eae",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_8a6f4eae.json",
+   "sha256": "9ac8b02ea8fa88cdd3ed31592c4ec0ee1cf4ddae7f245d502f8d73c65182ec19",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 143ea2d5: o objeto recebeu a secao do batismo de 2012 (Aldeia Maracanã) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de registro do batismo, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_8a6f4eae",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_8a6f4eae.json",
+   "sha256": "a16da1315f53578913b1bd06b12b92f27fcf8cdd06c4d29389758a0a2b2a4286",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 143ea2d5: o objeto recebeu a secao do batismo de 2012 (Aldeia Maracanã) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — pedido de registro do batismo, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_143ea2d5",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_143ea2d5.json",
+   "sha256": "6c39d6638fdabf6d8ce80ddb480489af0162ca8576f0ddd7e75c8a135c9f0bee",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ebede697: o objeto recebeu a conexao da primeira cupula (esticadores de cabo de aco e epoxi), o dialeto situado pelo cacique e a posicao temporal das quatro configuracoes. Recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_143ea2d5",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_143ea2d5.json",
+   "sha256": "fa6e4fb2205c0939aa5be6158f0135774b0cdb99747865f91a4848417c0d59f5",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ebede697: o objeto recebeu a conexao da primeira cupula (esticadores de cabo de aco e epoxi), o dialeto situado pelo cacique e a posicao temporal das quatro configuracoes. Recuperavel por git show.",
+   "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ebede697",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ebede697.json",
+   "sha256": "ecf31540b4ea62352d2225d82017faa1527ee26329cd227005d9ed58ee18755c",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 4a5b902a: o objeto recebeu as secoes do abrigo emergencial e do bambu-dourado (Portaria IAP 125/2009) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — provocacao ao BAMBU-ESTRUTURAL incorporada, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_ebede697",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_ebede697.json",
+   "sha256": "03620ff4832491f2aa024b38b76df1da1cafe5f8795898a06c8a70cfcabcdc78",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 4a5b902a: o objeto recebeu as secoes do abrigo emergencial e do bambu-dourado (Portaria IAP 125/2009) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — provocacao ao BAMBU-ESTRUTURAL incorporada, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4a5b902a",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4a5b902a.json",
+   "sha256": "341cae1b15a654c1b44f1fef17397a56347fbb393310f6535617f68b1c8d76c1",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 6ea9e548: o objeto recebeu a secao da Lei 12.484/2011 e do levantamento de Vila Velha, mais tres entradas de referencia. Recuperavel por git show.",
+   "autorizacao": "FABIO — lei do bambu e levantamentos de orgaos publicos, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4a5b902a",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4a5b902a.json",
+   "sha256": "437334c6b7036777967384b4dbcba48c6c68fec15fcbc88ee2d0fdefa12ba123",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 6ea9e548: o objeto recebeu a secao da Lei 12.484/2011 e do levantamento de Vila Velha, mais tres entradas de referencia. Recuperavel por git show.",
+   "autorizacao": "FABIO — lei do bambu e levantamentos de orgaos publicos, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_6ea9e548",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_6ea9e548.json",
+   "sha256": "8e3430c37391e0e175375c315e922dfb0081af35fa79d6bd3503a6000cb9d8cf",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ff241974: o objeto recebeu a declaracao de alcance da conferencia, a correcao de Torres e da pagina de Vila Velha, e o pacote passou a cobrir o parecer de escopo e o ponteiro de custodia. Recuperavel por git show.",
+   "autorizacao": "FABIO — conferencia de escopo e custodia, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_6ea9e548",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_6ea9e548.json",
+   "sha256": "a0aa2b705d0e71add215d43528dd0d00e0d61c7c4eb5be020a4516e88518c292",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de ff241974: o objeto recebeu a declaracao de alcance da conferencia, a correcao de Torres e da pagina de Vila Velha, e o pacote passou a cobrir o parecer de escopo e o ponteiro de custodia. Recuperavel por git show.",
+   "autorizacao": "FABIO — conferencia de escopo e custodia, 2026-12-06"
   }
  ]
 }

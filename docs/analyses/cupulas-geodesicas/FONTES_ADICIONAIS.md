@@ -110,3 +110,55 @@ A de Teles sustenta a filiação declarada do LILD a Fuller e a escolha da amarr
 Na v10 este arquivo declarava Teles, Torres e Marinho como não recuperáveis, com a justificativa de que transcrever de memória seria inventar. A recusa estava certa; a conclusão, não. A busca que faltava era local, e duas das três estavam a um `find` de distância. A terceira exigiu busca externa e foi baixada da fonte oficial.
 
 O erro que eu cometi vale registro: declarei "não recuperável" sobre um acervo que eu não tinha varrido inteiro. **Ausência de busca não é ausência de fonte.**
+
+## O batismo de 2012 — a fonte estava na máquina
+
+**O que se buscava.** O relato do batismo de Fabio Resck como *Takwara Rapuy* na Aldeia Maracanã, em 2012, e o significado do nome. O autor afirmou que o relato existia; eu havia declarado que não, depois de procurar em um repositório só.
+
+**Onde está.** `/Users/fabiotakwara/Takwara/repos/Takwara-Tech/docs/bem-vindo.md` — 33.138 bytes, sha256 `d77adde6284df1f3`. Documento de boas-vindas do repositório Takwara-Tech, depositado no Zenodo com DOI `10.5281/zenodo.17229601` (registro verificado na API do Zenodo: versão da plataforma, 2025, licença CC BY 4.0). A mesma passagem está publicada em `site/bem-vindo/index.html` e em `site/bem-vindo-EN/index.html`.
+
+**O que a fonte diz, literalmente.** Título da seção: *"De Fabio Resck a Takwara Rapuy: Um Batismo Épico na Encruzilhada da Luta"*, datada *"Rio de Janeiro - Jul/ 2012"*. O texto: a Aldeia Maracanã lutava para manter o casarão histórico contra a demolição; ali o autor propôs um domo geodésico de bambu como símbolo do movimento, *"uma bola de futebol para fortalecer o movimento"*; diante do conselho indígena liderado pelo cacique **Afonso Apurinã**, *"um ancião proferiu o veredito"*, **"Você agora Takwara Rapuy. Casa de Bambu."**; e *"a estrutura que eu montava em Jacarepaguá começou a rachar, vara por vara"*.
+
+**O que a fonte não diz.** Ela não nomeia a língua do nome nem a conexão usada naquele domo. As duas informações vieram depois, do autor, em 06/12/2026 — que o nome é tupi guarani e que o dialeto foi situado pelo próprio cacique, e que aquela cúpula foi a primeira, com **esticadores de cabo de aço rígidos e epóxi**, antes da semiflexível de cabo de aço e antes de qualquer poliuretano vegetal. O texto atribui as duas ao autor, e não ao documento. A fonte também não data a rachadura, e a liga à indenização apenas pela narrativa do próprio autor.
+
+**O erro, e o que ele custou.** Declarei ao autor que a citação não existia no acervo. Existia no disco, em outro repositório, e a busca do Spotlight a devolveu na primeira consulta. O que faltou não foi fonte, foi raio de busca — e o registro de segunda mão que eu encontrei antes (`_quarentena/.../TT_ANA_001--analise-critica.md`, um áudio que descreve o documento sem reproduzi-lo) deveria ter sido lido como pista, não como fim de linha.
+
+**Como entra no texto.** Seção nova no início do capítulo II, *"2012, na Aldeia Maracanã: o domo que virou nome"*, com a citação `(RESCK, 2025)` e entrada própria na bibliografia ABNT. É documento do próprio autor: sustenta o episódio e a frase do batismo, e não sustenta desempenho estrutural, que é o que o resto do capítulo trata.
+
+## A norma paranaense sobre o bambu-dourado
+
+**O que se buscava.** A afirmação do autor de que o Paraná proíbe o cultivo do *Phyllostachys* por ser invasora.
+
+**Onde está.** Portaria IAP nº 125, de 7 de agosto de 2009, obtida em PDF no repositório do Instituto Horus (`Portaria_IAP_125_2009_Lista_Oficial.pdf`, 15 páginas, sha256 `0689cffac9119887d81af6cd4f1cda34fe889b64d5d9c7dea043f5e119119c9a`), com o texto do ato lido nas páginas 3 e 8.
+
+**O que a norma diz, literalmente.** Artigo 3º: *"Categoria I – espécies que não devem ser cultivadas ou criadas ficando seu uso em qualquer uma das formas não permitido"*; *"Categoria II - espécies utilizadas em sistema de produção e com valor comercial, que podem ser criadas ou cultivadas em condições controladas sob regulamentação específica"*. Parágrafo único do mesmo artigo: *"O IAP poderá permitir a criação ou cultivo de espécies exóticas invasoras constantes dos Anexos 1, 2 e 3 para fins de pesquisa científica, mediante autorização ambiental."* No Anexo 1, p. 8, *Phyllostachys aurea* Carr. ex A. & C. Rivière, bambu-dourado, ambientes Floresta Ombrófila Mista, Savana e Estepe, **Categoria I**.
+
+**A contradição que o texto declara.** A Categoria I veda o uso em qualquer forma, e o parágrafo único abre exceção para pesquisa científica mediante autorização ambiental. O texto não resolve a contradição a favor da conveniência: declara que o aproveitamento do colmo colhido depende de autorização, e que a autorização depende de projeto com responsável técnico.
+
+**O que não foi verificado.** Não há, neste material, levantamento do estoque de *Phyllostachys* no Rio Grande do Sul, em Santa Catarina ou no Paraná. A afirmação de que o estoque é "gigantesco e não medido" continua sendo do autor, e o texto a apresenta como tal. Também não foi verificado se há norma equivalente em SC e RS.
+
+## A Lei do Bambu e o que existe de levantamento
+
+**A lei, lida na íntegra.** Lei nº 12.484, de 8 de setembro de 2011, texto oficial da Presidência da República (planalto.gov.br), lido integralmente — são seis artigos. Dois pontos sustentam o texto: o art. 2º destina os incentivos ao **manejo sustentado das formações nativas** e à **obtenção de serviços ambientais**; o art. 3º, III, manda desenvolver polos de beneficiamento *"nas regiões de maior ocorrência de estoques naturais"*, em regiões de **agricultura familiar** e no entorno de centros de tecnologia. O texto **não** usa a palavra "monocultura", nem proíbe plantio. A afirmação de que a política é de manejo do que existe, e não de monocultura, é leitura sustentada por esses dispositivos — e o texto a apresenta como leitura, não como citação da lei.
+
+**O livro.** DRUMOND, Patrícia Maria; WIEDMAN, Guilherme (ed.). *Bambus no Brasil: da biologia à tecnologia*. Brasília: Embrapa, 2017 — registro 1078373 do repositório da Embrapa, resumo lido. Sustenta o que o texto dele usa: uma das maiores florestas nativas de bambu do planeta na Amazônia Sul-Ocidental (Amazonas e a maior parte do Acre), com grandes concentrações de *Guadua* nativo. **Não** lido integralmente, e o texto não lhe atribui mais do que isso.
+
+**O levantamento em unidade de conservação.** DOLCI DE CARVALHO, Sanquetta e Dalla Corte (2020), *Ciência Florestal* v. 30 n. 3, DOI 10.5902/1980509837089 — resumo lido no portal da revista. Parque Estadual de Vila Velha, PR: cinco tratamentos mecânicos (corte e abandono, corte com enxadão, corte com lona, grade niveladora, testemunha), blocos casualizados com quatro repetições, avaliação aos 120 dias. Redução média de **84% no número de colmos, 92% na área basal, 91% no volume e 90% na biomassa**, e os autores concluem que os tratamentos **não foram suficientes para erradicar** a espécie. É exatamente esse "reduz e não erradica" que sustenta a proposta do capítulo.
+
+**O que continua não verificado.** Não há, neste material, inventário em escala de território dos estoques de *Phyllostachys* no Sul do Brasil, nem dado agregado por órgão público. O autor afirma que existem levantamentos de infestação em parques e áreas ambientais; este texto cita o de Vila Velha, que foi verificado, e **não** generaliza a partir dele. A expressão "estoque gigantesco" segue como afirmação do autor.
+
+## Custódia das fontes desta rodada
+
+Os três binários que sustentam as seções novas estão custodiados e conferidos. Destino: `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206`, com `MANIFESTO_SHA256.txt` e `MANIFESTO.json` na própria pasta.
+
+| Arquivo | sha256 (16) | bytes | drive_id |
+|---|---|---|---|
+| `portaria-iap-125-2009.pdf` | `0689cffac9119887` | 73.424 | `1vHSZ9GECTL7wJPWxQtq…` |
+| `dolci-carvalho-2020-vila-velha.pdf` | `5424b8462c8c50ea` | 695.878 | `1aRzE2dQaKhZPSgWNOY0…` |
+| `brasil-lei-12484-2011.html` | `623a404d59aaa2f9` | 9.281 | `1GI3TBo-gSyFydwbaAGR…` |
+
+Conferência: `rclone hashsum SHA256` do provedor bateu nos três, e o PDF da Portaria foi **reaberto** do Drive — hash idêntico, 15 páginas, *Phyllostachys* presente na p. 8. A reabertura é o que separa "subiu" de "custodiado".
+
+O `bem-vindo.md` do relato do batismo **não** foi para o Drive: é texto versionado no repositório Takwara-Tech (commit `06d82dc8`, 30/09/2025, sha256 `d77adde6284df1f3`), e texto versionado não se duplica na nuvem.
+
+Ponteiro completo, com método e limites: `PONTEIRO_CUSTODIA_FONTES_20261206.json`.

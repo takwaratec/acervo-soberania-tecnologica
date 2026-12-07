@@ -1,0 +1,282 @@
+[
+ {
+  "rotulo": "FULLER, 1954",
+  "citacoes": 13,
+  "com_pagina": 13,
+  "sem_pagina": 0,
+  "slug": "fuller-1954-building-construction",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "RESCK; LUCIANO; LUCIANO, 2018",
+  "citacoes": 4,
+  "com_pagina": 0,
+  "sem_pagina": 4,
+  "slug": "painel-2018-tecnica-imperveg",
+  "classe": "SÓ_SEM_PAGINA"
+ },
+ {
+  "rotulo": "SOUTH; SOUTH, 1979",
+  "citacoes": 6,
+  "com_pagina": 6,
+  "sem_pagina": 0,
+  "slug": "south-1979-building-structure-method",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "FULLER, 1969",
+  "citacoes": 4,
+  "com_pagina": 3,
+  "sem_pagina": 1,
+  "slug": "fuller-1969-manual-nave-espacial-terra",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "RESCK, 2025",
+  "citacoes": 1,
+  "com_pagina": 0,
+  "sem_pagina": 1,
+  "slug": "boas-vindas-takwara-tech-2025",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "RUSINQUE, 2009",
+  "citacoes": 2,
+  "com_pagina": 2,
+  "sem_pagina": 0,
+  "slug": "rusinque-2009-tenacidade-modo-i-ii",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "PARK et al., 2022",
+  "citacoes": 13,
+  "com_pagina": 13,
+  "sem_pagina": 0,
+  "slug": "park-et-al-2022-wind-pressure-spherical-domes",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "FAGHIH; BAHADORI, 2011",
+  "citacoes": 7,
+  "com_pagina": 7,
+  "sem_pagina": 0,
+  "slug": "faghih-bahadori-2011-thermal-performance-domed-roofs",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "GONZÁLEZ-AVILÉS et al., 2024",
+  "citacoes": 8,
+  "com_pagina": 8,
+  "sem_pagina": 0,
+  "slug": "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "VELASCO VEGA, 2023",
+  "citacoes": 3,
+  "com_pagina": 3,
+  "sem_pagina": 0,
+  "slug": "velasco-vega-2023-thin-shell-concrete-dome",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "EEFIT/IStructE, 2017",
+  "citacoes": 7,
+  "com_pagina": 7,
+  "sem_pagina": 0,
+  "slug": "kumamoto-2016-casas-domo-eps",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "FEMA, 2021",
+  "citacoes": 11,
+  "com_pagina": 11,
+  "sem_pagina": 0,
+  "slug": "fema-2021-safe-rooms-tornadoes-hurricanes",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "ICC/NSSA, 2021",
+  "citacoes": 2,
+  "com_pagina": 2,
+  "sem_pagina": 0,
+  "slug": "icc-500-2020-highlights-storm-shelters",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "MNCWANGO; ALLOPI, 2019",
+  "citacoes": 9,
+  "com_pagina": 6,
+  "sem_pagina": 3,
+  "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "MAY, 2015",
+  "citacoes": 5,
+  "com_pagina": 5,
+  "sem_pagina": 0,
+  "slug": "may-2015-shell-sellers-zeiss-dywidag-jena",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "MINKE, 2012",
+  "citacoes": 6,
+  "com_pagina": 6,
+  "sem_pagina": 0,
+  "slug": "minke-building-with-bamboo",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "OSTAPIV et al., 2018",
+  "citacoes": 3,
+  "com_pagina": 2,
+  "sem_pagina": 1,
+  "slug": "ostapiv-2018-cupulas-geodesicas-bambu",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "OSTAPIV et al., 2020",
+  "citacoes": 2,
+  "com_pagina": 1,
+  "sem_pagina": 1,
+  "slug": "ostapiv-2020-estruturas-geodesicas-tirantes",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "ROTTKE; TÖNGES, 2004",
+  "citacoes": 2,
+  "com_pagina": 2,
+  "sem_pagina": 0,
+  "slug": "rottke-2004-bamboo-dome-rwth",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "ABANOZ et al., 2025",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "abanoz-2025-bamboo-dome-digital",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "TORRES, 2019",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "torres-2019-deployable-bamboo-dome",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "TORRES, 2021",
+  "citacoes": 2,
+  "com_pagina": 2,
+  "sem_pagina": 0,
+  "slug": "torres-2021-domos-desplegables-tese",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "MELO et al., 2014",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "melo-2014-lild-estruturas-autoportantes",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "TELES, 2016",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "teles-2016-fuller-lild-pucrio",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "LAO, 2021",
+  "citacoes": 2,
+  "com_pagina": 2,
+  "sem_pagina": 0,
+  "slug": "lao-2021-conexoes-estruturas-bambu",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "HARRIES et al., 2022",
+  "citacoes": 2,
+  "com_pagina": 2,
+  "sem_pagina": 0,
+  "slug": "iso-22156-2022-capacidade-ligacoes",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "MARINHO et al., 2013",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "marinho-2013-pu-mamona-particulas-bambu",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "SASAHARA, 2025",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "sasahara-2025-aderencia-bambu-concreto",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "MELO, 2019",
+  "citacoes": 7,
+  "com_pagina": 1,
+  "sem_pagina": 6,
+  "slug": "melo-2019-forno-ecologico-ifb",
+  "classe": "MEDIDO"
+ },
+ {
+  "rotulo": "INSTITUTO AMBIENTAL DO PARANÁ, 2009",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "portaria-iap-125-2009",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "BRASIL, 2011",
+  "citacoes": 1,
+  "com_pagina": 0,
+  "sem_pagina": 1,
+  "slug": "brasil-lei-12484-2011",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "DRUMOND; WIEDMAN, 2017",
+  "citacoes": 1,
+  "com_pagina": 0,
+  "sem_pagina": 1,
+  "slug": "drumond-wiedman-2017-bambus-no-brasil",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "DOLCI DE CARVALHO; SANQUETTA; DALLA CORTE, 2020",
+  "citacoes": 1,
+  "com_pagina": 0,
+  "sem_pagina": 1,
+  "slug": "dolci-carvalho-2020-controle-mecanico-vila-velha",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "SEIXAS, 2024",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": "seixas-2024-juntas-flexiveis-esmagamento",
+  "classe": "SEM_ARQUIVO_UNIDADES"
+ },
+ {
+  "rotulo": "TORRES LONDOÑO, 2021",
+  "citacoes": 1,
+  "com_pagina": 1,
+  "sem_pagina": 0,
+  "slug": null,
+  "classe": "FALTA_MAPA"
+ }
+]

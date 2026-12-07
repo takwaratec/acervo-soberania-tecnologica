@@ -101,6 +101,40 @@ PROMOCAO_PROIBIDA = {
 
 ANCORA = re.compile(r"`([a-z0-9][a-z0-9\-]{3,})`\s*\(\s*p+\.?\s*([0-9]{1,4}[^)]*)\)")
 
+# A citacao convencional (AUTOR, ano, p. N) e a forma que o LEITOR ve; a chave interna da ficha
+# nao deve aparecer no corpo do texto. O elo entre as duas vive em citacoes.json, ao lado do
+# manuscrito. Sem esse mapa o gate nao adivinha: devolve SEM_MEDICAO pela mesma razao de sempre,
+# porque regex que nao casa nada nao e manuscrito conforme, e sim gate cego.
+ANCORA_ABNT = re.compile(
+    r"\(\s*([A-ZÁÉÍÓÚÂÊÔÃÕÇ][^()]{1,60}?),\s*(\d{4})\s*,\s*"
+    r"(?:[^()]{0,40}?,\s*)?p+\s*\.?\s*([0-9]{1,4}[^)]*)\)"
+)
+
+
+def carregar_citacoes(prosa: Path) -> dict:
+    """rotulo ABNT normalizado -> slug da ficha (mapa explicito, nunca por semelhanca)"""
+    f = prosa.parent / "citacoes.json"
+    if not f.exists():
+        return {}
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"AVISO: citacoes.json ilegivel: {e}", file=sys.stderr)
+        return {}
+    return {(k or "").strip().upper(): v for k, v in (d.get("mapa") or {}).items()}
+
+
+def ancoras(texto: str, citacoes: dict):
+    """(slug, pagina, posicao) de cada ancora, nas duas formas aceitas"""
+    for m in ANCORA.finditer(texto):
+        yield m.group(1), m.group(2).split("-")[0].split(",")[0].strip(), m.start()
+    for m in ANCORA_ABNT.finditer(texto):
+        rotulo = f"{m.group(1).strip()}, {m.group(2)}".upper()
+        slug = citacoes.get(rotulo)
+        if slug:
+            yield slug, m.group(3).split("-")[0].split(",")[0].strip(), m.start()
+
+
 
 def carregar_unidades(pasta: Path) -> dict:
     """índice (slug, pagina) -> modalidade
@@ -192,11 +226,13 @@ def medir(prosa: Path, unidades: Path) -> dict:
         for _uid, mod in lst:
             por_fonte.setdefault(ficha, set()).add(mod)
 
+    citacoes = carregar_citacoes(prosa)
+    lista_ancoras = list(ancoras(texto, citacoes))
+
     achados, nao_classificadas, conferidas, aproximadas = [], 0, 0, 0
-    for m in ANCORA.finditer(texto):
-        slug, pag = m.group(1), m.group(2).split("-")[0].split(",")[0].strip()
-        linha = texto.count("\n", 0, m.start()) + 1
-        s = oracao(texto, m.start())
+    for slug, pag, pos in lista_ancoras:
+        linha = texto.count("\n", 0, pos) + 1
+        s = oracao(texto, pos)
         vb = verbo_de(s)
 
         mods = set()
@@ -235,7 +271,7 @@ def medir(prosa: Path, unidades: Path) -> dict:
                     "sentenca": s[:260],
                 })
 
-    total = len(ANCORA.findall(texto))
+    total = len(lista_ancoras)
     # gate cego nao pode devolver PASS. Se menos da metade das ancoras encontra unidade,
     # o elo ficha<->slug esta quebrado e o silencio nao significa conformidade.
     if total == 0:
@@ -365,8 +401,35 @@ def self_test() -> int:
         assert r6["veredito"] == "PASS", r6
         ok += 1
 
+        # caso 8: citacao convencional (AUTOR, ano, p. N) medida pelo mapa citacoes.json.
+        # A chave interna sai do corpo do texto; se o mapa nao existir, o gate NAO adivinha
+        # e devolve SEM_MEDICAO — e isso que o caso 9 verifica.
+        ud8 = Path(td) / "u8"; shutil.copytree(ud, ud8)
+        (ud8.parent / "citacoes.json").write_text(json.dumps({
+            "mapa": {"FONTE X, 2020": "fonte-x"}}), encoding="utf-8")
+        p8 = Path(td) / "p8.md"
+        p8.write_text("O atraso foi simulado (FONTE X, 2020, p. 23) em calota fina.",
+                      encoding="utf-8")
+        r8 = medir(p8, ud8)
+        assert r8["veredito"] == "PASS" and r8["ancoras_conferidas"] == 1, r8
+        assert r8["ancoras_encontradas"] == 1, r8
+        ok += 1
+
+        # caso 9: mesma prosa, sem citacoes.json -> gate cego, SEM_MEDICAO (nunca PASS)
+        # pasta propria: o caso 8 escreveu citacoes.json na raiz do temp, e o caso 9 precisa
+        # de um diretorio SEM mapa, senao mede o mapa do caso anterior e o teste mente.
+        td9 = Path(td) / "n9"; td9.mkdir()
+        ud9 = td9 / "u9"; shutil.copytree(ud, ud9)
+        p9 = td9 / "p9.md"
+        p9.write_text("O atraso foi simulado (FONTE X, 2020, p. 23) em calota fina.",
+                      encoding="utf-8")
+        r9 = medir(p9, ud9)
+        assert r9["veredito"] == "SEM_MEDICAO" and r9["ancoras_encontradas"] == 0, r9
+        ok += 1
+
     print(f"SELF-TEST: PASS ({ok} asserções)")
     return 0
+
 
 
 def main() -> int:
