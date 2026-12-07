@@ -124,3 +124,15 @@ O erro que eu cometi vale registro: declarei "não recuperável" sobre um acervo
 **O erro, e o que ele custou.** Declarei ao autor que a citação não existia no acervo. Existia no disco, em outro repositório, e a busca do Spotlight a devolveu na primeira consulta. O que faltou não foi fonte, foi raio de busca — e o registro de segunda mão que eu encontrei antes (`_quarentena/.../TT_ANA_001--analise-critica.md`, um áudio que descreve o documento sem reproduzi-lo) deveria ter sido lido como pista, não como fim de linha.
 
 **Como entra no texto.** Seção nova no início do capítulo II, *"2012, na Aldeia Maracanã: o domo que virou nome"*, com a citação `(RESCK, 2025)` e entrada própria na bibliografia ABNT. É documento do próprio autor: sustenta o episódio e a frase do batismo, e não sustenta desempenho estrutural, que é o que o resto do capítulo trata.
+
+## A norma paranaense sobre o bambu-dourado
+
+**O que se buscava.** A afirmação do autor de que o Paraná proíbe o cultivo do *Phyllostachys* por ser invasora.
+
+**Onde está.** Portaria IAP nº 125, de 7 de agosto de 2009, obtida em PDF no repositório do Instituto Horus (`Portaria_IAP_125_2009_Lista_Oficial.pdf`, 15 páginas, sha256 `0689cffac9119887d81af6cd4f1cda34fe889b64d5d9c7dea043f5e119119c9a`), com o texto do ato lido nas páginas 3 e 8.
+
+**O que a norma diz, literalmente.** Artigo 3º: *"Categoria I – espécies que não devem ser cultivadas ou criadas ficando seu uso em qualquer uma das formas não permitido"*; *"Categoria II - espécies utilizadas em sistema de produção e com valor comercial, que podem ser criadas ou cultivadas em condições controladas sob regulamentação específica"*. Parágrafo único do mesmo artigo: *"O IAP poderá permitir a criação ou cultivo de espécies exóticas invasoras constantes dos Anexos 1, 2 e 3 para fins de pesquisa científica, mediante autorização ambiental."* No Anexo 1, p. 8, *Phyllostachys aurea* Carr. ex A. & C. Rivière, bambu-dourado, ambientes Floresta Ombrófila Mista, Savana e Estepe, **Categoria I**.
+
+**A contradição que o texto declara.** A Categoria I veda o uso em qualquer forma, e o parágrafo único abre exceção para pesquisa científica mediante autorização ambiental. O texto não resolve a contradição a favor da conveniência: declara que o aproveitamento do colmo colhido depende de autorização, e que a autorização depende de projeto com responsável técnico.
+
+**O que não foi verificado.** Não há, neste material, levantamento do estoque de *Phyllostachys* no Rio Grande do Sul, em Santa Catarina ou no Paraná. A afirmação de que o estoque é "gigantesco e não medido" continua sendo do autor, e o texto a apresenta como tal. Também não foi verificado se há norma equivalente em SC e RS.

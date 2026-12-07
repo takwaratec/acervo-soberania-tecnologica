@@ -389,7 +389,9 @@ O LILD merece registro próprio, porque é a linhagem brasileira que liga Fuller
 
 A literatura de conexão de bambu, fora das cúpulas, sustenta a hipótese deste texto — **e o que se transfere é o mecanismo, não o número**. Nenhum dos estudos abaixo ensaiou nó de cúpula geodésica; todos ensaiaram ligação de bambu em outra geometria.
 
-O primeiro mecanismo é a física do colmo sob aperto. A ligação rígida aperta um colmo que **incha e retrai** com a umidade, e o aperto de janeiro não é o de julho (LAO, 2021, p. 3). É a mesma razão que explica a trinca de sol descrita no capítulo II, e ela é a favor da semiflexibilidade.
+O primeiro mecanismo é a física do colmo sob aperto. A ligação rígida aperta um colmo que **incha e retrai** com a umidade, e o aperto de janeiro não é o de julho (INSTITUTO AMBIENTAL DO PARANÁ. **Portaria nº 125, de 7 de agosto de 2009**: reconhece a Lista Oficial de Espécies Exóticas Invasoras para o Estado do Paraná, estabelece normas de controle e dá outras providências. Curitiba: IAP, 2009. 15 p. Anexos 1 e 2, p. 8 (*Phyllostachys aurea*, Categoria I). [documento oficial consultado em PDF · sha256 do arquivo verificado]
+
+LAO, 2021, p. 3). É a mesma razão que explica a trinca de sol descrita no capítulo II, e ela é a favor da semiflexibilidade.
 
 O segundo é a concentração de tensão no furo. O furo vira trinca que corre ao longo das fibras, governada pelo cisalhamento interlaminar da matriz, medido em **3,78 MPa** de média e de **2,27 a 5,29 MPa** na dispersão das onze fatias (RUSINQUE, 2009, p. 52).
 
@@ -446,6 +448,26 @@ Uma cúpula de bambu não é uma obra de engenharia de prestígio. Ela é intere
 Essa combinação tem consequência social direta. Uma estrutura que se monta em **1 hora e 30 minutos** com equipe pequena, e que se desmonta e se transporta, serve a usos que a alvenaria não serve: abrigo temporário, centro comunitário, galpão de secagem, escola provisória, cobertura de feira. E serve com um insumo que, em muitas regiões brasileiras, é **recurso invasor a ser manejado**, não material a ser comprado.
 
 O caso do Distrito Federal é exemplar nesse ponto. O projeto de extensão de que trato adiante usou *Phyllostachys* coletada na **ESECAE**, Estação Ecológica de Águas Emendadas, onde a espécie exótica ocupa cerca de **1 hectare** e sua erradicação é tratada como necessária. O projeto **converte o manejo obrigatório em matéria-prima** (MELO, 2019, p. 18-19). Poucas cadeias produtivas começam com um problema ambiental que precisa ser resolvido de qualquer maneira.
+
+## O abrigo que chega antes do socorro
+
+O caso de uso mais severo não é a casa, é o **desalento**. Quem perde a casa numa enchente não perde só o teto — perde o chão, o lugar de dormir, o lugar de guardar o que sobrou, e passa dias esperando que a água baixe para que chegue qualquer apoio. E o apoio chega de lancha, devagar, e só depois que a água permite.
+
+Aqui a cúpula tem duas propriedades que a alvenaria não tem. Ela é **leve o bastante para ser içada por helicóptero** e **pequena o bastante quando desmontada para caber numa carga externa**, o que permite pousá-la onde a estrada não chegou e a água ainda não baixou. E ela **flutua quando se quer que flutue** — montada sobre uma base de bombonas reaproveitadas, ela se torna plataforma, e não mais telhado. Numa enchente, um abrigo que precisa de terra firme não serve para as primeiras setenta e duas horas, que são justamente aquelas em que as pessoas estão ilhadas.
+
+Nada disso está demonstrado. É a hipótese desta pesquisa, e a distância entre hipótese e produto é feita de ensaio. O que existe hoje é uma estrutura que se montou uma vez em dez metros, com equipe pequena, em uma hora e trinta minutos, e que nunca foi ensaiada com carga, com vento, com água ou com içamento. O **abrigo temporário** é o uso que mais exige e o que menos tolera improviso — porque o ocupante de um abrigo emergencial não tem como avaliar o risco que corre. Quem entrega a estrutura responde por ela.
+
+É por isso que a difusão passa por ensaio e não por divulgação. A técnica pode gerar renda — na colheita, na secagem, no tratamento, no corte, na montagem — e essa renda pode ficar com a população que já mora onde o material cresce. Mas a cadeia só se sustenta se o produto tiver **desempenho declarado e verificável**, e é isso que a norma exige e que o ensaio produz.
+
+## A invasora que é estoque: o caso do bambu-dourado
+
+O Rio Grande do Sul e Santa Catarina concentram os eventos que mais destroem casas no Brasil, e concentram também, no mesmo território e nos estados vizinhos, um estoque de material que ninguém mediu.
+
+O **bambu-dourado**, *Phyllostachys aurea*, é nativo da China e foi introduzido no Brasil como ornamental e como fornecedor de vara. Fora de casa, ele forma aglomerados que excluem outras espécies e ocupa o solo com rizoma de remoção difícil. No Paraná, o Instituto Ambiental do Paraná reconheceu a **Lista Oficial de Espécies Exóticas Invasoras** pela **Portaria IAP nº 125, de 7 de agosto de 2009** (INSTITUTO AMBIENTAL DO PARANÁ, 2009, p. 3, 8), e classificou a espécie na **Categoria I** — e a portaria define a Categoria I, no artigo 3º, como *"espécies que não devem ser cultivadas ou criadas ficando seu uso em qualquer uma das formas não permitido"*. O parágrafo único do mesmo artigo abre uma exceção, e ela é a chave: o IAP *poderá permitir* criação ou cultivo **para fins de pesquisa científica, mediante autorização ambiental**.
+
+A contradição precisa ser dita em voz alta, porque ela é o nó do problema e não um detalhe jurídico. Se o uso em qualquer forma é vedado, o colmo colhido num terreno invadido não pode virar vara de cúpula sem autorização. E se a erradicação é obrigatória, alguém tem de pagar por ela — o poder público, ou o proprietário. Transformar a erradicação em colheita com finalidade social e científica é o caminho que o próprio parágrafo único prevê, mas ele não se percorre por conta própria. Passa por autorização, e a autorização passa por projeto com responsável técnico.
+
+Aqui, portanto, a cadeia produtiva e a norma ambiental não se alinham sozinhas. Alinhá-las é trabalho institucional, e não retórica de sustentabilidade. Existe o material em estoque não mensurado, existe a técnica que o aproveita, existe a população que precisa de emprego e a população que precisa de abrigo. Falta a peça que transforma disponibilidade em permissão, e essa peça tem nome: autorização, protocolo de ensaio e responsabilidade técnica declarada.
 
 ## O forno: o gargalo que ninguém filma
 
