@@ -202,3 +202,14 @@ O soberano perguntou, com razão, de onde vinha um número que aparecia no texto
 **Custódia:** o PDF foi copiado para `cupulas-geodesicas-fontes-20261206/originais-obtidos-20261207/A14_Rusinque_2009_Tenacidade_Modo_I_II.pdf` e **reaberto do Drive** — hash idêntico, 70 páginas, "Media 3.78" na p. 52.
 
 **Regra que fica**, e que este caso ensina: antes de dizer que uma obra não tem documento, procurar em **todas** as gavetas e nas fichas que já existem. Ausência de extração numa gaveta não é ausência de fonte no acervo.
+
+## Duas armadilhas do mesmo caso Rusinque, e como ficam
+
+**A obra existe em dois arquivos, e um é fragmento.** Em `_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/` há:
+
+- `integral/rusinque-2009-tenacidade-modo-i-ii.pdf` — **70 páginas**, 1.174.466 B, sha256 `8df720ac79bae44f…`. É o objeto citado, é o que a ficha da gaveta bambu-estrutural declara, e é o que foi custodiado como `A14`.
+- `original/rusinque-2009-tenacidade-modo-i-ii.pdf` — **14 páginas**, 89.159 B, sha256 `5d70a715f2deb5d1…`. Contém capa, folha de aprovação, resumo, abstract, sumário e listas de símbolos. **Não tem corpo**, e portanto **não tem a Tabela 2 da p. 52**.
+
+O nome "original" engana: ali está o início do documento, não o documento. Quem citar página a partir dele vai errar a página — e vai concluir que o valor não existe. A regra que fica: **a citação de página vale contra o arquivo declarado na ficha**, e a ficha declara o integral.
+
+**A média declarada não é a aritmética.** As onze fatias da Tabela 2 somam média **3,689 MPa**; a autora declara **3,78**. O texto passou a atribuir o valor a ela e a informar o aritmético, porque a diferença de 2,4% pode vir de ponderação por área que a dissertação não declara.
