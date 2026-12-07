@@ -146,3 +146,19 @@ O erro que eu cometi vale registro: declarei "não recuperável" sobre um acervo
 **O levantamento em unidade de conservação.** DOLCI DE CARVALHO, Sanquetta e Dalla Corte (2020), *Ciência Florestal* v. 30 n. 3, DOI 10.5902/1980509837089 — resumo lido no portal da revista. Parque Estadual de Vila Velha, PR: cinco tratamentos mecânicos (corte e abandono, corte com enxadão, corte com lona, grade niveladora, testemunha), blocos casualizados com quatro repetições, avaliação aos 120 dias. Redução média de **84% no número de colmos, 92% na área basal, 91% no volume e 90% na biomassa**, e os autores concluem que os tratamentos **não foram suficientes para erradicar** a espécie. É exatamente esse "reduz e não erradica" que sustenta a proposta do capítulo.
 
 **O que continua não verificado.** Não há, neste material, inventário em escala de território dos estoques de *Phyllostachys* no Sul do Brasil, nem dado agregado por órgão público. O autor afirma que existem levantamentos de infestação em parques e áreas ambientais; este texto cita o de Vila Velha, que foi verificado, e **não** generaliza a partir dele. A expressão "estoque gigantesco" segue como afirmação do autor.
+
+## Custódia das fontes desta rodada
+
+Os três binários que sustentam as seções novas estão custodiados e conferidos. Destino: `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206`, com `MANIFESTO_SHA256.txt` e `MANIFESTO.json` na própria pasta.
+
+| Arquivo | sha256 (16) | bytes | drive_id |
+|---|---|---|---|
+| `portaria-iap-125-2009.pdf` | `0689cffac9119887` | 73.424 | `1vHSZ9GECTL7wJPWxQtq…` |
+| `dolci-carvalho-2020-vila-velha.pdf` | `5424b8462c8c50ea` | 695.878 | `1aRzE2dQaKhZPSgWNOY0…` |
+| `brasil-lei-12484-2011.html` | `623a404d59aaa2f9` | 9.281 | `1GI3TBo-gSyFydwbaAGR…` |
+
+Conferência: `rclone hashsum SHA256` do provedor bateu nos três, e o PDF da Portaria foi **reaberto** do Drive — hash idêntico, 15 páginas, *Phyllostachys* presente na p. 8. A reabertura é o que separa "subiu" de "custodiado".
+
+O `bem-vindo.md` do relato do batismo **não** foi para o Drive: é texto versionado no repositório Takwara-Tech (commit `06d82dc8`, 30/09/2025, sha256 `d77adde6284df1f3`), e texto versionado não se duplica na nuvem.
+
+Ponteiro completo, com método e limites: `PONTEIRO_CUSTODIA_FONTES_20261206.json`.

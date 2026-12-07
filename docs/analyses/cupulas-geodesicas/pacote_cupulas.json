@@ -333,6 +333,16 @@
    "path": "docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md",
    "papel": "INSTRUMENTO — proveniencia das fontes recuperadas e limites de cada uma",
    "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md",
+   "papel": "INSTRUMENTO — escopo medido da régua de conferência",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json",
+   "papel": "INSTRUMENTO — ponteiro de custódia das fontes desta rodada",
+   "no_repositorio": true
   }
  ],
  "registros": [
@@ -454,6 +464,11 @@
     "id": "F22",
     "status": "corrigido nesta rodada",
     "descricao": "O texto nao tinha o episodio de 2012 na Aldeia Maracanã, e a busca inicial declarou que a fonte nao existia. A fonte primaria existe no disco (bem-vindo.md do repositorio Takwara-Tech, sha256 d77adde6284df1f3, depositado no Zenodo com DOI 10.5281/zenodo.17229601) e foi incorporada em secao propria do capitulo II, com citacao e entrada ABNT. A lingua do nome e afirmacao do autor, nao do documento."
+   },
+   {
+    "id": "F23",
+    "status": "corrigido nesta rodada",
+    "descricao": "A conferencia de escopo mostrou que a regua media 14 das 35 obras citadas (101 de 133 citacoes). O texto passou a declarar isso na nota metodologica. Torres, citada de duas formas, foi unificada, e a citacao do levantamento de Vila Velha ganhou a pagina (p. 913) que faltava. As 19 obras sem arquivo de unidades seguem nao medidas, e o parecer as nomeia."
    }
   ]
  }
