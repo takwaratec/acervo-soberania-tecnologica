@@ -32,6 +32,9 @@ nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF 
 ancoras_verificadas: 3
 paginas_verificadas: "60,83,236"
 nota_de_ancora: "2026-12-04: as 3 ancoras verificadas sao AMOSTRA, nao o conjunto — a ficha tem 935 citacoes de linha em 792 numeros distintos, e o conjunto foi medido contra o extrato, identico entre as duas versoes. O campo conta o que foi lido a mao; nao afirma cobertura total."
+arquivo_extrato_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/ROUSSEAU-1762.json"
+arquivo_extrato_sha256: "924f04b7e86bd438b98cd7a2d9d255239f47986e84c1fe7c9781f0732e02ec61"
+nota_ancoragem: "2026-12-06: a ancora por LINHA aponta para este extrato, que declara o binario de origem e a transcricao conferida em PROCEDENCIA-ROUSSEAU.json / fonte_da_extracao. Linha sem arquivo declarado nao era conferivel."
 ---
 
 # Du contrat social — Jean-Jacques Rousseau (1762)
