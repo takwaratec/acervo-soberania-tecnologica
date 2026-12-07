@@ -11,12 +11,12 @@ versao: 10
 recorte: "o corpus inteiro do eixo lido em prosa, da crítica da civilização no século XVI à análise de política pública de 2026; habitação e saneamento entram como remissão às frentes próprias, não como objeto medido aqui"
 natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não é revisão sistemática e não houve busca em base de dados"
 fichas_no_eixo: 142
-obras_citaveis: 49
-obras_citadas: 18
-ancoras_no_texto: 74
-citadas_pagina_de_original: 55
+obras_citaveis: 50
+obras_citadas: 19
+ancoras_no_texto: 81
+citadas_pagina_de_original: 62
 citadas_linha_de_extrato: 19
-pares_obra_pagina_provados: 32
+pares_obra_pagina_provados: 35
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
@@ -26,7 +26,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 A desigualdade brasileira não é um problema sem política. É um problema com muitas políticas, todas setoriais, operando sobre uma formação que nenhuma delas foi desenhada para enfrentar. Essa leitura não nasce neste eixo e não é recente. Ela começa quando a Europa encontra o outro e descobre que a comparação a desmonta, atravessa a filosofia política do século XVIII, ganha formulação econômica na crítica do subdesenvolvimento, ganha formulação geográfica no território usado e chega ao presente no dado de violência e no guia de análise de política.
 
-O corpus custodiado tem dezoito obras lidas por dentro para este texto, e a amplitude do arco, que vai de 1580 a 2026, é o que sustenta a tese.
+O corpus custodiado tem dezenove obras lidas por dentro para este texto, e a amplitude do arco, que vai de 1580 a 2026, é o que sustenta a tese.
 
 O argumento se organiza em cinco movimentos. Primeiro, o espanto de Montaigne, que é o ato inaugural da crítica da desigualdade feita a partir do outro. Segundo, a operação jurídica de Rousseau, que transforma o espanto em problema de legitimidade. Terceiro, a leitura econômica do Brasil, com Furtado e Marini, que mostra o excedente não generalizado e a forma como ele é arrancado. Quarto, a leitura da formação e do território, com Darcy, Florestan e Milton. Quinto, o presente medido, com o *Atlas*, Maricato, Rolnik, o guia do Ipea e o aparato de repasse que a CPI das ONGs descreve.
 
@@ -86,7 +86,7 @@ O que a obra não faz é dizer por quê. O risco relativo é razão entre taxas,
 
 Maricato mede a urbanização, e o resultado não é o que se espera de quem lê crescimento como progresso. A população urbana passa de 26,3 por cento do total em 1940 para 81,2 por cento em 2000, e os assentamentos urbanos passam a abrigar mais de 125 milhões de pessoas (Maricato 2000, p. 21). Cidades de 100 mil a 500 mil habitantes crescem a taxas maiores que as metrópoles, 4,8 por cento contra 1,3 por cento (Maricato 2000, p. 24), e os municípios periféricos crescem 14,7 por cento entre 1991 e 1996 contra 3,1 por cento dos centrais, com as periferias de Belém crescendo 157,9 por cento e as de Curitiba 28,2 por cento (Maricato 2000, p. 25).
 
-A consequência sanitária está na mesma autora. Aproximadamente 60 milhões de habitantes de áreas urbanas sem coleta de esgoto, e dos esgotos coletados, 75 por cento lançados in natura (Maricato 2003, p. 161). Entre 1988 e 2003, 1.303 pessoas morreram por soterramento no Brasil (Maricato 2003, p. 161). E aproximadamente dois milhões de pessoas em favelas no município de São Paulo, com o próprio texto advertindo que é aproximação porque seria necessário descontar moradores de aluguel (Maricato 2003, p. 159).
+A consequência sanitária medida na mesma autora, com o dado da época, está na seção sobre casa e esgoto. Entre 1988 e 2003, 1.303 pessoas morreram por soterramento no Brasil (Maricato 2003, p. 161). E aproximadamente dois milhões de pessoas em favelas no município de São Paulo, com o próprio texto advertindo que é aproximação porque seria necessário descontar moradores de aluguel (Maricato 2003, p. 159).
 
 Rolnik fecha com uma negativa que contraria o senso comum da gestão. Cruzando o ranking da regulação urbanística com o da exclusão territorial, o trabalho não encontra conexão entre presença de planejamento e grau de exclusão (Rolnik 1999, p. 105). Cidade planejada não é cidade menos desigual. Diadema mostra o mecanismo por dentro, com a chegada industrial, a estrada de 1971 e o Plano Diretor de 1973 destinando mais de dois terços das terras do município, que eram as áreas mais bem urbanizadas, ao uso industrial (Rolnik 1999, p. 104). Em 1995, 121 das 197 favelas de Diadema tinham sido urbanizadas e a rede de água cobria 95 por cento dos domicílios (Rolnik 1999, p. 109). Exclusão territorial responde a decisão pública, e a inferência aqui é leitura do eixo, não achado da fonte.
 
@@ -106,7 +106,13 @@ Habitação e saneamento são frentes próprias do acervo, com custódia e ficha
 
 O primeiro é o da urbanização que não urbanizou. A população urbana brasileira era de 18,8 milhões de habitantes em 1940 e de aproximadamente 138 milhões em 2000, de modo que em sessenta anos os assentamentos urbanos foram ampliados para abrigar mais de 125 milhões de pessoas (Maricato 2000, p. 21). Só na última década do século XX as cidades brasileiras cresceram 22.718.968 pessoas, mais da metade da população do Canadá (Maricato 2000, p. 21). Esse crescimento não foi de cidade construída, foi de assentamento ocupado.
 
-O segundo é o do esgoto. Dos habitantes de áreas urbanas, 60 milhões aproximadamente não têm coleta de esgoto, e do esgoto que é coletado, 75 por cento é jogado in natura nos córregos, rios, lagos e praias (Maricato 2003, p. 161). O número é de fonte oficial, o SNIS do Ministério das Cidades, citado pela autora. Não é estimativa de pesquisa, é registro administrativo, e é o tipo de dado que a CPI das ONGs afirma sem a mesma disciplina.
+O segundo é o do esgoto, e aqui o número é de 2022, não de 2003. Em 2022, 43,8 milhões de domicílios, nos quais moravam 117,8 milhões de pessoas, tinham esgotamento por rede geral ou pluvial, o que corresponde a 58,3 por cento da população (IBGE 2024, p. 43). Somando a fossa séptica ligada à rede, 62,5 por cento da população era atendida por coleta de esgoto (IBGE 2024, p. 43). E 19,4 por cento da população inteira tinha fossa rudimentar ou buraco como forma de esgotamento (IBGE 2024, p. 45).
+
+A série mostra que o avanço existe e é lento. Em 2000, 44,4 por cento da população residia em domicílio com esgotamento por rede; em 2010, 52,8 por cento; em 2022, 62,5 por cento (IBGE 2024, p. 45). Considerando rede coletora ou fossa séptica, os valores sobem de 59,2 para 64,5 e depois para 75,7 por cento, e os 24,3 por cento restantes estão em solução que o Plano Nacional de Saneamento Básico não considera adequada (IBGE 2024, p. 45).
+
+A desigualdade dentro do país é o dado que importa a este eixo. O Sudeste tinha 86,1 por cento da população com coleta de esgoto e o Norte, 22,8 por cento. Entre os estados, São Paulo chegava a 90,8 por cento e o Amapá a 10,9 por cento (IBGE 2024, p. 45). E em 3.505 municípios brasileiros menos da metade da população residia em domicílio com coleta de esgoto (IBGE 2024, p. 46). Não é falta de rede nacional, é rede que chegou a uma parte do território.
+
+O que o Censo mede é coleta, e o texto não transforma isso em tratamento. Se o esgoto coletado é tratado, e quanto, é pergunta que o Censo não responde, e quem responde é registro de prestador. O dado de 2003 dizia que, então, aproximadamente 60 milhões de habitantes de áreas urbanas não tinham coleta de esgoto e que 75 por cento do esgoto coletado era lançado in natura (Maricato 2003, p. 161). Ele continua verdadeiro para o seu ano e é o retrato de um país que estava pior, e citá-lo sozinho em 2026 daria ao leitor a impressão de um país parado, quando a rede cresceu de 44,4 para 62,5 por cento da população entre 2000 e 2022.
 
 O terceiro é o do risco, e ele conecta saneamento a morte. Entre 1988 e 2003 morreram 1.303 pessoas por soterramento em áreas de ocupação irregular de encostas, e 53 delas nos primeiros cinco meses de 2003 (Maricato 2003, p. 161). E aproximadamente dois milhões de pessoas moravam em favelas no município de São Paulo, com a própria autora advertindo que o número é aproximado porque o rigor obrigaria a descontar os moradores de aluguel nas favelas (Maricato 2003, p. 159). A ressalva é dela e o texto a mantém, porque é exatamente o tipo de precisão que a CPI não faz.
 
@@ -122,7 +128,7 @@ O que não se faz aqui, e o texto registra, é citar número de habitação ou d
 
 ## O que o corpus tem e não entrou neste texto
 
-Dezoito obras citadas de quarenta e nove citáveis. A diferença não é descarte, é escolha de leitura, e o leitor tem direito de saber o que ficou de fora e por quê.
+Dezenove obras citadas de cinquenta citáveis. A diferença não é descarte, é escolha de leitura, e o leitor tem direito de saber o que ficou de fora e por quê.
 
 As trinta e três restantes estão custodiadas e provadas, e sustentam os argumentos das frentes vizinhas. A avaliação pós-ocupação, com Abreu, Otoni e Villa, Rangel e Thielke, mede o que a obra entregue faz depois de habitada. A percepção social, com Garrefa, Monteiro, Oliveira e Villa, Pazos e Souza, mede o que o morador avalia. A política habitacional, com Maricato 2011, Porangaba, Ferreira, Simões e Leder e Rolnik e Costa, mede o programa. Os grandes obras da Amazônia, com Pereira, Scott e Wood, medem o que o megaprojeto faz com quem está no caminho. A reforma agrária e agrofloresta, com Pôrto Pessoa, Petrone, Miccolis, Machín Sosa, Hillenkamp e os demais, mede a organização local como saída técnica. A bioeconomia amazônica mede o que a floresta em pé devolve.
 
