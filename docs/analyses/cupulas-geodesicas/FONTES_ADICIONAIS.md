@@ -162,3 +162,54 @@ Conferência: `rclone hashsum SHA256` do provedor bateu nos três, e o PDF da Po
 O `bem-vindo.md` do relato do batismo **não** foi para o Drive: é texto versionado no repositório Takwara-Tech (commit `06d82dc8`, 30/09/2025, sha256 `d77adde6284df1f3`), e texto versionado não se duplica na nuvem.
 
 Ponteiro completo, com método e limites: `PONTEIRO_CUSTODIA_FONTES_20261206.json`.
+
+## Originais obtidos em 07/12/2026 — as cinco obras que faltavam
+
+Estas obras eram citadas no capítulo **sem documento no disco**: nem ficha, nem PDF, nem unidade. Foram buscadas, baixadas, conferidas contra a folha de rosto e agora têm ficha, extração e custódia.
+
+| Obra | sha256 (16) | bytes | unidade |
+|---|---|---|---|
+| Ostapiv et al. (2018), Mix Sustentável 4(1):108-116 | `b8dc580aac59b62b` | 821.422 | `A09` |
+| Ostapiv et al. (2020), Mix Sustentável 6(3):71-82 | `6dc7d8fe1c00eeac` | 1.478.601 | `A10` |
+| Rottke; Tönges (2004), RWTH Aachen, 6 lâminas | `c733fef6a90618df` | 4.241.769 | `A11` |
+| Teles da Silva; Farbiarz (2016), PED/Blucher | `c7fedec26597255a` | 1.235.852 | `A12` |
+| Marinho et al. (2013), Polímeros 23(2):201-205 | `852a5f0638407aab` | 2.659.835 | `A13` |
+
+Custódia: `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/originais-obtidos-20261207` — hash do provedor bateu nos cinco, e o Rottke foi **reaberto** do Drive com hash idêntico e as cifras conferidas na p. 2. Cópia privada em `_privado/fontes-documentais/DOM-HAB-R1/03_originais/`.
+
+**O que a extração mudou no texto**, e é a razão de o trabalho ter valido:
+
+1. **Rottke — erro de fato corrigido.** O capítulo dizia "projetado e montado na RWTH Aachen". A RWTH projetou; a montagem foi em **Luxemburgo** (Lasauvage, 19/06/2004; acampamento 4u, 16/07/2004), com bombeiros locais e dois andaimes de ~6 m.
+2. **Ostapiv 2020 — cifra sem lastro retirada.** O texto citava cargas em gramas (**3.572 g**, **6.630 g**) e razão **1,86** que **não constam** do artigo. Trocado pelo literal: **23× e 42× o próprio peso**, **65 N**. O resumo do artigo diz "o dobro"; 42/23 dá **1,83**, e é esse o número que ficou.
+3. **Ostapiv 2018 — completude.** Faltava dizer que, trocado o método de carregamento depois do colapso, o aço chegou a **86% do próprio peso**.
+4. **Marinho — desvio declarado.** O texto dava 68,3 / 33,7 / 22,9% sem os desvios (**12,33**, **1,88**, **2,89**), e o primeiro é grande o bastante para mudar a leitura da primeira queda.
+
+**Cinco tentativas que falharam**, e ficam declaradas: Rusinque (404 no repositório; alternativa trouxe documento de outra área), Torres (a URL devolveu tese de outro autor), Lao, Harries/ISO 22156 (norma paga), Abanoz e Seixas (sem PDF aberto). Nada disso foi substituído por aproximação.
+
+## O caso Rusinque — de onde saiu o 3,78 MPa
+
+O soberano perguntou, com razão, de onde vinha um número que aparecia no texto sem que a obra tivesse extração nesta gaveta. A resposta, medida:
+
+**A obra sempre esteve no disco.** O PDF está em `_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf`, com 70 páginas, sha256 `8df720ac79bae44f…`, e tem **ficha própria na gaveta bambu-estrutural** que declara esse caminho e esse hash. O lote de origem é o de orientados de Ghavami, de 02/12/2026.
+
+**O número está na p. 52**, Tabela 2, em onze fatias: **3,35 · 4,50 · 3,42 · 3,14 · 3,08 · 3,82 · 3,55 · 3,87 · 2,27 · 5,29 · 4,29**, com média declarada **3,78 MPa**. A citação do capítulo tinha lastro — o que faltava era a extração **nesta** gaveta, e a falha é minha: eu tratei "sem arquivo de unidades aqui" como "sem documento em lugar nenhum".
+
+**Duas coisas que a leitura revelou e o texto passou a declarar:**
+
+1. **A média declarada não é a aritmética.** As onze fatias somam média **3,689 MPa**; o documento declara **3,78**. A diferença de 2,4% pode vir de média ponderada por área, que a dissertação não declara. O capítulo passou a dizer "3,78 MPa de média declarada pela autora" e a informar o valor aritmético.
+2. **O 3,46 MPa não é dela.** É de **Ghavami e Marinho (2001)**, citado dentro do Rusinque. Se for usado, exige atribuição dupla.
+
+**Custódia:** o PDF foi copiado para `cupulas-geodesicas-fontes-20261206/originais-obtidos-20261207/A14_Rusinque_2009_Tenacidade_Modo_I_II.pdf` e **reaberto do Drive** — hash idêntico, 70 páginas, "Media 3.78" na p. 52.
+
+**Regra que fica**, e que este caso ensina: antes de dizer que uma obra não tem documento, procurar em **todas** as gavetas e nas fichas que já existem. Ausência de extração numa gaveta não é ausência de fonte no acervo.
+
+## Duas armadilhas do mesmo caso Rusinque, e como ficam
+
+**A obra existe em dois arquivos, e um é fragmento.** Em `_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/` há:
+
+- `integral/rusinque-2009-tenacidade-modo-i-ii.pdf` — **70 páginas**, 1.174.466 B, sha256 `8df720ac79bae44f…`. É o objeto citado, é o que a ficha da gaveta bambu-estrutural declara, e é o que foi custodiado como `A14`.
+- `original/rusinque-2009-tenacidade-modo-i-ii.pdf` — **14 páginas**, 89.159 B, sha256 `5d70a715f2deb5d1…`. Contém capa, folha de aprovação, resumo, abstract, sumário e listas de símbolos. **Não tem corpo**, e portanto **não tem a Tabela 2 da p. 52**.
+
+O nome "original" engana: ali está o início do documento, não o documento. Quem citar página a partir dele vai errar a página — e vai concluir que o valor não existe. A regra que fica: **a citação de página vale contra o arquivo declarado na ficha**, e a ficha declara o integral.
+
+**A média declarada não é a aritmética.** As onze fatias da Tabela 2 somam média **3,689 MPa**; a autora declara **3,78**. O texto passou a atribuir o valor a ela e a informar o aritmético, porque a diferença de 2,4% pode vir de ponderação por área que a dissertação não declara.

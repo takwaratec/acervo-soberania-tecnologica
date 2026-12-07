@@ -3,12 +3,12 @@
   "versao": "2.0.0",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R3",
   "status": "ABERTO",
-  "gerado_utc": "2026-12-07T16:48:20+00:00",
+  "gerado_utc": "2026-12-07T17:39:12+00:00",
   "tipo": "CONTEUDO",
   "frente": "cupulas",
   "autoridade": "FABIO — pedido verbal em 2026-12-06: fazer o merge e o pacote para auditoria externa do GPT-Sol",
   "alvo_branch": "main",
-  "alvo_commit": "ff2419743e158407d38993feff75583a7538f02f",
+  "alvo_commit": "47eb8c4a5c2b377031df31bb2584fc4dcc27857d",
   "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
   "aviso_de_leitura": "Este arquivo descreve o alvo_commit e vale apenas para ele; o nome do arquivo carrega o alvo por isso. NAO leia o manifesto que aparece dentro do proprio alvo_commit: seria o de uma rodada anterior. A entrada do pacote e este arquivo, AUDITORIA_SOL_CUPULAS_MANIFEST_R1_<alvo>.json, ao lado da resposta de hashes.",
   "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE da edicao de leitura e das quinze fichas. Nao e auditoria de runtime, de codigo, de governanca ou de autoridade. O que se pede: verificar se cada afirmacao do texto e sustentada pela fonte custodiada, se o numero tem o sujeito da fonte, e se o que nao foi medido esta declarado como tal.",
@@ -108,16 +108,16 @@
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
-      "sha256": "16464871751e39378b9b47cef8d2a813c690e68ba3b1f230b1bcd08313ecd94b",
-      "bytes": 130003,
+      "sha256": "49e268af09f4a149ae1c1026e9e64874bc982ea091af18818d821d941039f4ff",
+      "bytes": 130695,
       "papel": "OBJETO — edicao de leitura (o texto auditado)",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html",
-      "sha256": "c706b9903e13cff09753375da5ae602ef6939fb972a032d3e80b813eff1c3636",
-      "bytes": 154060,
+      "sha256": "409fc7c0b9a512be651c2291d2748ec57bb4998ac9dd4bac73083cbadd8d1bc7",
+      "bytes": 154843,
       "papel": "OBJETO — peca HTML gerada do mesmo fonte",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
@@ -345,25 +345,121 @@
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md",
-      "sha256": "9edb394516a6e4ae32d64aae4c604627d9003fe1fb5348bea307968033ce78de",
-      "bytes": 19280,
+      "sha256": "42a317cfa56f18c935e40b190abb7cb4fb19040fbca5dcd05ba2a7d90af1645e",
+      "bytes": 24866,
       "papel": "INSTRUMENTO — proveniencia das fontes recuperadas e limites de cada uma",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md",
-      "sha256": "d6e9f0ab0a2db80571b0e80406c9b3d0a5b564791cb07dc1cac3a4f827b339f8",
-      "bytes": 5023,
+      "sha256": "8fbc2c7c8d3de414bc4879cf00d48aabd6c68f152a637f802ea11a46c6db51f6",
+      "bytes": 5672,
       "papel": "INSTRUMENTO — escopo medido da régua de conferência",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     },
     {
       "path": "docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json",
-      "sha256": "78a0ea45b386738e9a34da152c3847937e7660711727b9ffeeba2cae525b8b20",
-      "bytes": 1802,
+      "sha256": "87246322981ef859dd217e50295dc9b2cd41d01dc2442c2bddfdbdb71acd38c6",
+      "bytes": 6843,
       "papel": "INSTRUMENTO — ponteiro de custódia das fontes desta rodada",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/ostapiv-2018-cupulas-geodesicas-bambu.md",
+      "sha256": "b1ed29d996b752b016609047be13663d910771f57beaf27dbffa59d5145e00cd",
+      "bytes": 3639,
+      "papel": "FICHA — Ostapiv 2018",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/ostapiv-2020-estruturas-geodesicas-tirantes.md",
+      "sha256": "ea3acde87b9e3b9dc95ee00b408af31a080f3c0afce381b141a259a873b36188",
+      "bytes": 3719,
+      "papel": "FICHA — Ostapiv 2020",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/rottke-2004-bamboo-dome-rwth.md",
+      "sha256": "89217fa686cf8d822753cc93a953d73e05898880573980d9444269749f3e593c",
+      "bytes": 3639,
+      "papel": "FICHA — Rottke; Tönges 2004",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/teles-2016-fuller-lild-pucrio.md",
+      "sha256": "c996762478972a6bd3068c4a922dc8fc0eaf1ba78613787b487ab3397578c2e7",
+      "bytes": 3408,
+      "papel": "FICHA — Teles; Farbiarz 2016",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/fichas/marinho-2013-pu-mamona-particulas-bambu.md",
+      "sha256": "c2084a70a0c22a050eb14b4ece2b3e9b5d58823538f64fe9de293baa295f1f95",
+      "bytes": 3553,
+      "papel": "FICHA — Marinho 2013",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/A09.unidades.json",
+      "sha256": "150cb10a8f2f3a2a984157c39b1e4681cc268dfed49ba70880721c52116f1279",
+      "bytes": 7587,
+      "papel": "UNIDADES — 6 unidades",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/A10.unidades.json",
+      "sha256": "53ad1adbc213ed57eb4fd33210c12deea9216996f9ba35df48f74fa26bf67dda",
+      "bytes": 7760,
+      "papel": "UNIDADES — 6 unidades",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/A11.unidades.json",
+      "sha256": "b9a028d6aada801eaa18b47317df8d0cddcbe4e100429a9ab8322372ad4d8123",
+      "bytes": 6408,
+      "papel": "UNIDADES — 5 unidades",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/A12.unidades.json",
+      "sha256": "8a2d1d3dbd196c14b4c220eae689fe2cfea6263a3ab2854eaa043bde761ebd2a",
+      "bytes": 6316,
+      "papel": "UNIDADES — 5 unidades",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/A13.unidades.json",
+      "sha256": "f00071113401cd6fbcb503dabc936126d63957d4806aecd326e0b606cd28a3a1",
+      "bytes": 5617,
+      "papel": "UNIDADES — 4 unidades",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
+      "sha256": "b48af73582ad1058962eda5d2a7c014e0b8b6196d365873fc7246925437df7ae",
+      "bytes": 7833,
+      "papel": "INSTRUMENTO — índice de unidades e cobertura",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json",
+      "sha256": "d13ac6cd077f0f891e5f471d51353559280d5f02c29bfc24b84bfac23adf2ed1",
+      "bytes": 5050,
+      "papel": "UNIDADES — Rusinque 2009, 4 unidades",
       "no_repositorio": true,
       "metodo": "git_show_no_commit"
     }
@@ -407,8 +503,8 @@
     "o merito das normas citadas (ISO, FEMA, ICC)"
   ],
   "como_reproduzir": [
-    "1. Os objetos auditados estao no commit de CONTEUDO ff2419743e158407d38993feff75583a7538f02f: faca `git checkout ff2419743e158407d38993feff75583a7538f02f` para ler o texto, as fichas e os registros.",
-    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ff241974.json` e leia o mais recente. Procurar o manifesto em ff241974 encontra a rodada anterior, ou nada.",
+    "1. Os objetos auditados estao no commit de CONTEUDO 47eb8c4a5c2b377031df31bb2584fc4dcc27857d: faca `git checkout 47eb8c4a5c2b377031df31bb2584fc4dcc27857d` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_47eb8c4a.json` e leia o mais recente. Procurar o manifesto em 47eb8c4a encontra a rodada anterior, ou nada.",
     "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
     "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo.",
     "5. Leia docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md de ponta a ponta.",
@@ -535,6 +631,21 @@
         "id": "F23",
         "status": "corrigido nesta rodada",
         "descricao": "A conferencia de escopo mostrou que a regua media 14 das 35 obras citadas (101 de 133 citacoes). O texto passou a declarar isso na nota metodologica. Torres, citada de duas formas, foi unificada, e a citacao do levantamento de Vila Velha ganhou a pagina (p. 913) que faltava. As 19 obras sem arquivo de unidades seguem nao medidas, e o parecer as nomeia."
+      },
+      {
+        "id": "F24",
+        "status": "corrigido nesta rodada",
+        "descricao": "A extracao das cinco obras obtidas revelou dois erros proprios: o capítulo dizia que o domo de 13 m foi 'montado na RWTH Aachen' quando a montagem foi em Luxemburgo (lâminas 3), e citava cargas de 3.572 g e 6.630 g e razão 1,86 que não constam do artigo de 2020, cujo literal é 23x e 42x o próprio peso (65 N). Ambos corrigidos. Duas completudes acrescentadas: o aço de 2018 resistiu 86% do próprio peso após troca de método, e o Marinho 2013 passa a trazer os desvios."
+      },
+      {
+        "id": "F25",
+        "status": "corrigido nesta rodada",
+        "descricao": "O 3,78 MPa foi tratado como citação sem custódia. Rastreado: o PDF do Rusinque sempre esteve no disco, com ficha própria na gaveta bambu-estrutural que declara caminho e sha256, e o valor está na p. 52 em onze fatias. Passou a ter extração nesta gaveta, custódia no Drive e reabertura conferida. A leitura revelou que a média declarada (3,78) não é a aritmética das onze fatias (3,689), e o texto passou a atribuí-la à autora. Registrado que 3,46 MPa é de Ghavami e Marinho (2001), citado dentro do Rusinque."
+      },
+      {
+        "id": "F26",
+        "status": "corrigido nesta rodada",
+        "descricao": "O PARECER_TECO_ESCOPO_DA_REGUA_20261206.md foi publicado em 90f129a0 sem front matter, e o validador varre os 632 .md da arvore, derrubando o validate de todas as branches abertas (PR 220, frente BAMBU-SCIENCE). Front matter acrescentado, corpo intacto, commit de origem 90f129a0 referenciado no campo objeto. validate_frontmatter: Erros 0."
       }
     ]
   },
@@ -545,10 +656,10 @@
   "registros_de_conferencia": [
     {
       "path": "docs/analyses/cupulas-geodesicas/unidades/_indice.json",
-      "sha256": "56f1998322347cc52ccf080d5840c87a4e167fe4ed2fa06d4ab7248fceb286a5",
-      "bytes": 5753,
+      "sha256": "b48af73582ad1058962eda5d2a7c014e0b8b6196d365873fc7246925437df7ae",
+      "bytes": 7833,
       "campo_de_veredito": "ficha_id",
-      "total": 15,
+      "total": 21,
       "por_veredito": {
         "FICHA_A01_Fuller_US2682235A": 1,
         "FICHA_A02_South_US4155967A": 1,
@@ -564,18 +675,24 @@
         "FICHA_MINKE_BUILDING_WITH_BAMBOO": 1,
         "FICHA_FULLER_1969_Operating_Manual": 1,
         "FICHA_MELO_2019_Forno_Ecologico_IFB": 1,
-        "FICHA_PAINEL_2018_Tecnica_Imperveg": 1
+        "FICHA_PAINEL_2018_Tecnica_Imperveg": 1,
+        "FICHA_A09_Ostapiv_2018_Cupulas_Geodesicas_Bambu": 1,
+        "FICHA_A10_Ostapiv_2020_Estruturas_Geodesicas_Tirantes": 1,
+        "FICHA_A11_Rottke_Tonges_2004_Bamboo_Dome_RWTH": 1,
+        "FICHA_A12_Teles_2016_Fuller_LILD_PUCRio": 1,
+        "FICHA_A13_Marinho_2013_PU_Mamona_Particulas_Bambu": 1,
+        "FICHA_A14_Rusinque_2009_Tenacidade_Modo_I_II": 1
       },
       "nota": "contagem derivada do registro neste commit; nenhum numero deste bloco foi escrito a mao"
     }
   ],
   "denominador": {
     "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA: uma obra pode ter PDF custodiado, extrato textual e ficha, e tres arquivos contam uma fonte.",
-    "fontes_no_manifesto": 32,
-    "no_repositorio": 19,
+    "fontes_no_manifesto": 44,
+    "no_repositorio": 31,
     "em_custodia_privada": 13,
     "por_metodo": {
-      "git_show_no_commit": 19,
+      "git_show_no_commit": 31,
       "registro_custodia_privada": 13
     },
     "o_que_conta_como_fonte": "obra cientifica ou normativa referenciada pelo texto do estado da arte ou pelas fichas",
@@ -588,14 +705,14 @@
     ]
   },
   "pacote": {
-    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ff241974.json",
-    "commit_do_conteudo": "ff2419743e158407d38993feff75583a7538f02f",
+    "manifest_path": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_47eb8c4a.json",
+    "commit_do_conteudo": "47eb8c4a5c2b377031df31bb2584fc4dcc27857d",
     "commit_do_pacote": null,
     "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
   },
-  "total_fontes": 32,
+  "total_fontes": 44,
   "fontes_por_metodo": {
-    "git_show_no_commit": 19,
+    "git_show_no_commit": 31,
     "registro_custodia_privada": 13
   },
   "nao_medido_declarado": {

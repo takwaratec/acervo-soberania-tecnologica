@@ -1,0 +1,150 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A13_Marinho_2013_PU_Mamona_Particulas_Bambu",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "852a5f0638407aabd13b1bd6a39773cd6fe26422138d48a07bc2a81e0bb4a543",
+  "texto_extraido_sha256": "e09038106561adc361627e98b348f6967d68213d902ad713aec2b508f666478f",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 5
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase: texto_fonte e o que esta no documento.",
+ "unidades": [
+  {
+   "id": "A13-U01",
+   "pagina": 202,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Tabela 1",
+   "texto_fonte": "°C durante um período de 24 horas. Para determinação do inchamento em água a 23 °C, de acordo com a norma ASTM D570-E[16] foram medidos, em 5 amostras, 3 pontos (meio e extremidades) com paquímetro digital marca Tabela 1. Propriedades físicas do compósito formado por PU e partículas de bambu. PU (%) Densidade (g.cm–3) Teor de umidade (%) Índice máx. absorção de água (%) Inchamento (%) 10 0.85 ± 0.10 9.9% ± 0.57 68.3 ± 12.33 16.3 ± 0.58 15 0.96 ± 0.03 9.2% ± 0.33 33.7 ± 1.88 15.6 ± 2.70 20 0.90 ± 0.05 8.8% ± 0.15 22.9 ± 2.89 12.3 ± 1.69 202",
+   "papel_semantico": "DADO_TABELADO",
+   "sujeito": "autores (tabela)",
+   "verbo": "(tabelado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "índice máximo de absorção de água por teor de PU",
+    "valores": [
+     [
+      10,
+      68.3,
+      12.33
+     ],
+     [
+      15,
+      33.7,
+      1.88
+     ],
+     [
+      20,
+      22.9,
+      2.89
+     ]
+    ],
+    "unidade": "%; % PU",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": "média ± desvio, n=5"
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Confere: 68,3 → 33,7 → 22,9. O capítulo OMITE o desvio — 68,3 ± 12,33 é dispersão grande."
+  },
+  {
+   "id": "A13-U02",
+   "pagina": 203,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Resultados e discussão",
+   "texto_fonte": "elevada temperatura (90 °C) no momento da prensagem. Avaliando o índice de absorção de água no compósito PU/Bambu, a variação foi bem evidente com 68.3, 33.7 e 22.9% Figura 1. Micrografias por MEV × 400 de uma microfissura superficial decorrente da retração das pa",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "foi",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "variação do índice de absorção",
+    "valores": [
+     68.3,
+     33.7,
+     22.9
+    ],
+    "unidade": "%",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Os três valores reaparecem no corpo, o que permite conferir a tabela pelo texto."
+  },
+  {
+   "id": "A13-U03",
+   "pagina": 202,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Métodos",
+   "texto_fonte": "ra e umidade controlados. O índice máximo de absorção de água, em percentuais, foi avaliado por diferença de massa e imersão em água destilada a 23 °C, conforme as determinações descritas na norma ASTM‑D570-E[16]. As amostras foram pesadas em balança de precisão modelo Ohaus Analytical Plus em intervalos de tempo em ambiente com temperatura e umidade controladas até o ponto de saturação. Dureza Shore “D” O equipamento utilizado pa",
+   "papel_semantico": "METODO",
+   "sujeito": "autores",
+   "verbo": "foi avaliado",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "norma e condição do ensaio de absorção",
+    "valores": [
+     "ASTM D570",
+     "23 °C",
+     "5 amostras por teor"
+    ],
+    "unidade": "°C",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Imersão em água destilada a 23 °C, 5 amostras por percentual, até saturação."
+  },
+  {
+   "id": "A13-U04",
+   "pagina": 201,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Objeto do artigo",
+   "texto_fonte": "Florestas, Embrapa Salvador C. Neto Instituto de Química de São Carlos, USP Elaine C. Azevedo Departamento de Física, UTFPR Resumo: Compósitos de resina Poliuretana (PU) derivada de óleo de mamona e partículas de bambu (Dendrocalamus giganteus) foram preparados com 10, 15 e 20% em peso de PU pelo processo de prensagem. O objetivo do presente estudo foi criar uma solução para aproveitar resíduos",
+   "papel_semantico": "LIMITE_DECLARADO",
+   "sujeito": "autores",
+   "verbo": "(compósito)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "forma do bambu no compósito",
+    "valores": [
+     "partículas"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "LIMITE que o capítulo declara: partícula prensada não é superfície de colmo inteiro. O artigo não mede aderência de PU a colmo."
+  }
+ ],
+ "resumo": {
+  "total": 4,
+  "por_decisao": {
+   "PASS": 4
+  },
+  "achados_criticos": [
+   "A13-U01: o capítulo omitia o desvio-padrão — 68,3 ± 12,33 tem dispersão grande.",
+   "A13-U04: o artigo mede partículas prensadas, não aderência de PU a colmo inteiro — limite que o texto declara."
+  ]
+ }
+}

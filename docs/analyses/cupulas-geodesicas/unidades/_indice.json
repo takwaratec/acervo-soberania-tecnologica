@@ -1,12 +1,12 @@
 {
  "schema": "ACERVO_INDICE_UNIDADES/1",
  "gaveta": "cupulas-geodesicas",
- "gerado_em": "2026-12-05",
- "metodo": "fitz 1.27.2.3, pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 104,
+ "gerado_em": "2026-12-07",
+ "metodo": "fitz (PyMuPDF 1.24.14), pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
+ "total_unidades": 134,
  "por_decisao": {
-  "PASS": 97,
-  "REVISAR": 7
+  "PASS": 125,
+  "REVISAR": 9
  },
  "fontes": [
   {
@@ -161,6 +161,68 @@
     "REVISAR": 3
    },
    "sha256": "6f9ed64c89b558f30404e3648e805dd0b320f56ac085ca7e475e95bd819550fb"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A09.unidades.json",
+   "ficha_id": "FICHA_A09_Ostapiv_2018_Cupulas_Geodesicas_Bambu",
+   "unidades": 6,
+   "por_decisao": {
+    "PASS": 6
+   },
+   "sha256": "150cb10a8f2f3a2a984157c39b1e4681cc268dfed49ba70880721c52116f1279",
+   "slug": "ostapiv-2018-cupulas-geodesicas-bambu"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A10.unidades.json",
+   "ficha_id": "FICHA_A10_Ostapiv_2020_Estruturas_Geodesicas_Tirantes",
+   "unidades": 6,
+   "por_decisao": {
+    "PASS": 5,
+    "REVISAR": 1
+   },
+   "sha256": "53ad1adbc213ed57eb4fd33210c12deea9216996f9ba35df48f74fa26bf67dda",
+   "slug": "ostapiv-2020-estruturas-geodesicas-tirantes"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A11.unidades.json",
+   "ficha_id": "FICHA_A11_Rottke_Tonges_2004_Bamboo_Dome_RWTH",
+   "unidades": 5,
+   "por_decisao": {
+    "PASS": 5
+   },
+   "sha256": "b9a028d6aada801eaa18b47317df8d0cddcbe4e100429a9ab8322372ad4d8123",
+   "slug": "rottke-2004-bamboo-dome-rwth"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A12.unidades.json",
+   "ficha_id": "FICHA_A12_Teles_2016_Fuller_LILD_PUCRio",
+   "unidades": 5,
+   "por_decisao": {
+    "PASS": 5
+   },
+   "sha256": "8a2d1d3dbd196c14b4c220eae689fe2cfea6263a3ab2854eaa043bde761ebd2a",
+   "slug": "teles-2016-fuller-lild-pucrio"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A13.unidades.json",
+   "ficha_id": "FICHA_A13_Marinho_2013_PU_Mamona_Particulas_Bambu",
+   "unidades": 4,
+   "por_decisao": {
+    "PASS": 4
+   },
+   "sha256": "f00071113401cd6fbcb503dabc936126d63957d4806aecd326e0b606cd28a3a1",
+   "slug": "marinho-2013-pu-mamona-particulas-bambu"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json",
+   "ficha_id": "FICHA_A14_Rusinque_2009_Tenacidade_Modo_I_II",
+   "unidades": 4,
+   "por_decisao": {
+    "PASS": 3,
+    "REVISAR": 1
+   },
+   "sha256": "d13ac6cd077f0f891e5f471d51353559280d5f02c29bfc24b84bfac23adf2ed1",
+   "slug": "rusinque-2009-tenacidade-modo-i-ii"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",

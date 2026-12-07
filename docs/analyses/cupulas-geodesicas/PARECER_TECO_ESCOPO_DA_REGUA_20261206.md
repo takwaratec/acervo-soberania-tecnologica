@@ -1,13 +1,13 @@
 ---
 tipo_documental: sintese-critica
-titulo: "Parecer do Teco: a régua pegou todas as ocorrências relevantes para o debate das cúpulas"
+titulo: "Parecer do Teco: a regua pegou todas as ocorrencias relevantes para o debate das cupulas"
 autores: "Auditoria Teco (agente externo), frente CUPULAS-GEODESICAS"
 ano: 2026
 estado_documental: em-revisao-documental
 data_revisao: 2026-12-06
 responsavel_curadoria: Fabio Takwara
-objeto: "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md, commit 6ea9e548"
-procedencia: "entregue pela frente CUPULAS-GEODESICAS em 6 dez. 2026; bloco de front matter acrescentado em 7 dez. 2026 para satisfazer o gate de front matter, sem alteracao do conteudo do parecer"
+objeto: "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md, commit 6ea9e548 (publicado no commit 90f129a0)"
+procedencia: "entregue pela frente CUPULAS-GEODESICAS em 6 dez. 2026, publicada no commit 90f129a0"
 declaracao_ia: "parecer produzido por agente de IA; conferencia e homologacao sao humanas"
 ---
 

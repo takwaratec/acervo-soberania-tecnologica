@@ -1,0 +1,168 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A11_Rottke_Tonges_2004_Bamboo_Dome_RWTH",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "c733fef6a90618dfb6f5ae20533a622ec7ae8464cf4d8a0e416ad4fd5e03756c",
+  "texto_extraido_sha256": "abe82491557349e7f26683b8de162aa7c0c392f76321cb09c618a1306b94e0d9",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 6
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase: texto_fonte e o que esta no documento.",
+ "unidades": [
+  {
+   "id": "A11-U01",
+   "pagina": 2,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Design — effort compared to a geodetic dome",
+   "texto_fonte": "beams: 50 (95) steel nodes: 26 (36) dimensions: height: 11 m diameter: 13 m",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores (lâmina)",
+   "verbo": "(tabelado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "vigas e nós de aço, domo de bambu e geodésica equivalente; dimensões",
+    "valores": [
+     50,
+     95,
+     26,
+     36,
+     11,
+     13
+    ],
+    "unidade": "peças; m",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "50 vigas e 26 nós contra 95 e 36 da geodésica equivalente; 13 m de diâmetro por 11 m de altura. Confere com o capítulo."
+  },
+  {
+   "id": "A11-U02",
+   "pagina": 2,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Design — basic concept e details",
+   "texto_fonte": "ikosahedron: stiff triangular structure, beams of 8 m dodekahedron: superposition, reinforcement of the ikosahedron beams against buckling details: - nodal points with conical beam connection and steel cup node - superposition points with binding effort (compared to a geodetic dome): beams: 50 (95) steel nodes: 26 (36) dimensions: height: 11 m diameter: 13 m",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores",
+   "verbo": "(descrito)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "sistema estrutural e nós",
+    "valores": [
+     "icosaedro + dodecaedro sobreposto",
+     "vigas de 8 m",
+     "nó de copo de aço com conexão cônica"
+    ],
+    "unidade": "m",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A malha é icosaedro com dodecaedro sobreposto, não icosaedro puro — o capítulo diz 'malha de icosaedro mais dodecaedro', que é literal."
+  },
+  {
+   "id": "A11-U03",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Assembly strategy and auxiliary means",
+   "texto_fonte": "Lasauvage: - fi re engine: whole roof construction is lifted by means of the turntable ladder > assembly „from the ground“ is rejected assembly, July 16, 2004 at the scout camp 4u: - local fi re brigade - 2 scaffoldings, of approx. 6 m height - climbing equipment - „Manitu“ in order to place the foundations - leveling device in order to level the foundations Assembly Strategy and Auxiliary Mea",
+   "papel_semantico": "DADO_DE_PROCESSO",
+   "sujeito": "autores",
+   "verbo": "(registrado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "local e data da montagem",
+    "valores": [
+     "Lasauvage, 19/06/2004 (teste)",
+     "scout camp 4u, 16/07/2004 (montagem)"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": "2004",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "DEFEITO ENCONTRADO NO CAPÍTULO: eu escrevi 'montado na Universidade RWTH Aachen'. A RWTH projeta; a montagem foi em Luxemburgo, no acampamento 4u, com bombeiros locais e dois andaimes de ~6 m."
+  },
+  {
+   "id": "A11-U04",
+   "pagina": 6,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Cooperation",
+   "texto_fonte": "Cooperation - Dipl.-Ing. Georges Schutz > scouts of Luxemburg and Aachen - Jörg Stamm > supply of bamboo culms - grammar school Emile Metz > production of the connection elements - Université du Luxembourg > development and test of the fi lling material - municipality Differdingen, Luxemburg > production of the foundations - Prof. Wilfried Führer, Dipl.-Ing. Felix Weber > static c",
+   "papel_semantico": "DADO_DE_PROCESSO",
+   "sujeito": "autores",
+   "verbo": "(registrado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "parceiros",
+    "valores": [
+     "escoteiros de Luxemburgo e Aachen",
+     "Jörg Stamm (colmos)",
+     "escola Emile Metz (conectores)",
+     "Universidade de Luxemburgo"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": "2004",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Corrobora que o canteiro foi luxemburguês: os colmos vieram de Jörg Stamm e os conectores de uma escola técnica local."
+  },
+  {
+   "id": "A11-U05",
+   "pagina": 2,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Documento inteiro — ausência de ensaio",
+   "texto_fonte": "dimensions: height: 11 m diameter: 13 m",
+   "papel_semantico": "AUSENCIA_DECLARADA",
+   "sujeito": "documento",
+   "verbo": "não registra",
+   "modalidade": "AUSENCIA_NA_FONTE",
+   "valor_tipado": {
+    "variavel": "ensaio de carga",
+    "valores": [],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Seis lâminas: conceito, montagem, detalhes, obra pronta, cooperação. Nenhuma curva, nenhuma carga, nenhuma ruptura. É o que sustenta a frase 'o maior domo documentado não foi ensaiado' — como ausência declarada, não como prova de que não houve ensaio fora do documento."
+  }
+ ],
+ "resumo": {
+  "total": 5,
+  "por_decisao": {
+   "PASS": 5
+  },
+  "achados_criticos": [
+   "A11-U03: DEFEITO NO CAPÍTULO — o domo foi montado em Luxemburgo (Lasauvage e acampamento 4u), não na RWTH Aachen, que apenas projetou.",
+   "A11-U05: o documento não traz ensaio de carga; a ausência é declarada, não provada contra o mundo."
+  ]
+ }
+}
