@@ -335,6 +335,22 @@
    "data": "2026-12-06",
    "motivo": "par substituido pelo de ebede697: o objeto recebeu a conexao da primeira cupula (esticadores de cabo de aco e epoxi), o dialeto situado pelo cacique e a posicao temporal das quatro configuracoes. Recuperavel por git show.",
    "autorizacao": "FABIO — correcao de 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ebede697",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ebede697.json",
+   "sha256": "ecf31540b4ea62352d2225d82017faa1527ee26329cd227005d9ed58ee18755c",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 4a5b902a: o objeto recebeu as secoes do abrigo emergencial e do bambu-dourado (Portaria IAP 125/2009) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — provocacao ao BAMBU-ESTRUTURAL incorporada, 2026-12-06"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_ebede697",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_ebede697.json",
+   "sha256": "03620ff4832491f2aa024b38b76df1da1cafe5f8795898a06c8a70cfcabcdc78",
+   "data": "2026-12-06",
+   "motivo": "par substituido pelo de 4a5b902a: o objeto recebeu as secoes do abrigo emergencial e do bambu-dourado (Portaria IAP 125/2009) e a entrada de bibliografia correspondente. Recuperavel por git show.",
+   "autorizacao": "FABIO — provocacao ao BAMBU-ESTRUTURAL incorporada, 2026-12-06"
   }
  ]
 }

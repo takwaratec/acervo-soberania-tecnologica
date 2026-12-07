@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R3",
-  "commit_alvo": "ebede6976545cc53fe25bc23a91cdad33d935482",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_ebede697.json",
-  "sha256_do_manifesto": "ecf31540b4ea62352d2225d82017faa1527ee26329cd227005d9ed58ee18755c",
+  "commit_alvo": "4a5b902af36233ea75d284d9fcf0715fa735d027",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4a5b902a.json",
+  "sha256_do_manifesto": "341cae1b15a654c1b44f1fef17397a56347fbb393310f6535617f68b1c8d76c1",
   "metodo": "Para os 17 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -43,9 +43,9 @@
   },
   "total_fontes": 30,
   "fontes_sha256": {
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/citacoes.json": "f49626e0795d9b465af412e73f3e9128dc5f4baaae460ae733552213ac46d5c0",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "fd4918918110ae352bea80a1bd9a26e364f9047f17e4d1e6e1cb2ce91842c13b",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "e305784ad7a355e1bc4a33dabe82c6a664420b90d68cfcdb95acbaf94004dd75",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/citacoes.json": "b602fe2e4ad606ec9aa593470895e38a64e0e3e083262f1d2179f5fd75b9c59f",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md": "c285ed7c7cf6096a82f47c72ffde40f6ccf548fec5c46675163c456e705886bf",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/cupulas-edicao-de-leitura.html": "8b4318a80d59b5a15db8b3a289830fb79905d3416e8eb123674c105db0d74d5c",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "34e47ec4049cade30ea4b8e61cd6599852f43ded88c1a08a8e902877af0454b9",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/faghih-bahadori-2011-thermal-performance-domed-roofs.md": "61b27a7550aaae51d2ce3b4b363c13e74dad27bee2074ec10c3d2fcefab87285",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/fema-2021-safe-rooms-tornadoes-hurricanes.md": "3f8ca95043b9385cf18966167475a36be438acfa428a99c3d075b6b71dac3c54",
@@ -72,7 +72,7 @@
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md": "7f8969a592c2c128a910d3028b22ab6ed4e4fff513ddf6588b08f4c4e1a62093"
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md": "c5ea5881f04b20d39d45e81721176e014fea75566682a642a4e3104469527dea"
   },
   "bytes_do_manifesto": 38434
 }
