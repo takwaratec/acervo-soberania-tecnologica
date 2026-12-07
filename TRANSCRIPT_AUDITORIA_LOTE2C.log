@@ -1446,3 +1446,264 @@ print('rem lines',n,'total',total,'blankid',blankid,'unmatched',len(unmatched),u
 print('counts',counts,'sums',sums)
 print('unique remunerated ids', 'not computed')
 PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 38837ms:
+## 4. Por que serve ao eixo, e o que ele traz de novo
+
+O documento entrega mais do que se esperava, e entrega nos dois sentidos. O MGI registra **3,3 bilhões de reais
+de economia acumulada atribuída à integração de sistemas** (p. 11) e, no mesmo relatório, registra
+**recomposição da força de trabalho**: 20.871 autorizações de ingresso em 2023 (p. 58) e 6.640 vagas no CPNU
+(p. 58), com a justificativa de que os quadros estavam defasados por falta de concursos.
+
+O que o relatório não faz é ligar uma coisa à outra. Ele mede a economia que atribui à digitalização e trata a
+força de trabalho como recomposição, sem em nenhum ponto dizer que a ferramenta nova permitiria quadros menores,
+ou que permitiu. A contrapartida em estrutura não aparece como conta, e aparece como expansão.
+
+Isso muda a formulação que a peça pode fazer, e muda para melhor. A frase defensável não é que o governo mede o
+ganho e esconde o custo. É que ele mede o ganho da digitalização em reais, declara recomposição de pessoal no
+mesmo exercício, e não relaciona os dois em lugar nenhum. A pergunta «se a ferramenta faz mais, por que o quadro
+cresce» fica sem resposta no documento, e é uma pergunta que o documento torna inevitável.
+
+O segundo achado é sobre a qualidade do número. A economia de 3,3 bilhões circula como fato em material de
+divulgação, e no documento que a declara não há metodologia, nem período fechado, nem contrafactual. Cobrar a memória de cálculo do próprio órgão é mais
+forte que aceitá-la ou negá-la, porque devolve a discussão ao terreno verificável.
+
+## 5. O que fica pendente
+
+O RGI de 2024 não está publicado no caminho do de 2023, que devolve 404. Buscá-lo exige outro caminho, e sem ele
+a série fica com um ponto. A memória de cálculo da economia de 3,3 bilhões não está no relatório e exigiria pedido
+de acesso à informação ao próprio ministério. Nenhum dos dois impede o uso do que está medido.
+cadastro lines 746358 unique incl blank 608442 unique nonblank 608442 blank rows 0
+dup count 137916 nonblank mapped 608442
+rem lines 505503 total 8218012447.175854 blankid 1 unmatched 1 [('', [0.0, 0.0, 0.0, 0.0], 0.0)]
+counts Counter({'sem': 456292, 'funcao': 34741, 'cargo': 12079, 'outras': 2391}) sums defaultdict(<class 'float'>, {'sem': 7283535905.826886, 'cargo': 219067194.39999947, 'funcao': 694379071.6699973, 'outras': 21030275.28000024})
+unique remunerated ids not computed
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+import zipfile,csv,collections,time
+z=zipfile.ZipFile('_privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip')
+def rows(name):
+ with z.open(name) as f:
+  import io
+  yield from csv.DictReader(io.TextIOWrapper(f,encoding='latin1',newline=''),delimiter=';')
+first={}; totalcad=0
+for x in rows('202412_Cadastro.csv'):
+ totalcad+=1;k=x['Id_SERVIDOR_PORTAL'].strip()
+ if k and k not in first:first[k]=x
+print('cad',totalcad,len(first))
+cols=['REMUNERAÇÃO BÁSICA BRUTA (R"'$)'"','GRATIFICAÇÃO NATALINA (R"'$)'"','FÉRIAS (R"'$)'"','OUTRAS REMUNERAÇÕES EVENTUAIS (R"'$)'"']
+def val(s):
+ s=s.strip().replace('.','').replace(',','.')
+ return float(s) if s else 0.0
+co=collections.Counter(); sums=collections.defaultdict(float); total=0.; unmatched=[];n=0
+for x in rows('202412_Remuneracao.csv'):
+ n+=1;k=x['Id_SERVIDOR_PORTAL'].strip(); amount=sum(val(x[c]) for c in cols);total+=amount
+ c=first.get(k)
+ if c is None:
+  unmatched.append((k,[x[a] for a in cols],amount)); cat='sem'
+ else:
+  sig=c['SIGLA_FUNCAO'].strip().upper()
+  cat='cargo' if sig in {'CD','CCX','CCT','CCD'} else 'funcao' if sig.startswith('F') else 'outras' if sig in {'GF','RMA','CGE'} else 'sem'
+ co[cat]+=1;sums[cat]+=amount
+print('rem',n,'total',round(total,2),'unmatched',len(unmatched),unmatched[:3]);print(co, {k:round(v,2) for k,v in sums.items()})
+print('means', {k:round(sums[k]/co[k],2) for k in co})
+PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 31895ms:
+cad 746358 608442
+rem 505503 total 8218012447.18 unmatched 1 [('', ['', '', '', ''], 0.0)]
+Counter({'sem': 456292, 'funcao': 34741, 'cargo': 12079, 'outras': 2391}) {'sem': 7283535905.83, 'cargo': 219067194.4, 'funcao': 694379071.67, 'outras': 21030275.28}
+means {'sem': 15962.44, 'cargo': 18136.2, 'funcao': 19987.31, 'outras': 8795.6}
+
+exec
+/bin/zsh -lc "rg -n 'Id_SERVIDOR_PORTAL|413135|413\\.135|19\\.295|68\\.463|other.*remuner' _privado docs scripts -g '*.py' -g '*.md' --glob '"'!_privado/fontes-documentais/**'"' | head -100 && python3 - <<'PY'
+import zipfile,csv,io,collections
+z=zipfile.ZipFile('_privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip')
+with z.open('202412_Cadastro.csv') as f:
+ r=csv.DictReader(io.TextIOWrapper(f,encoding='latin1',newline=''),delimiter=';')
+ cnt=collections.Counter()
+ for x in r:
+  for c in ['SIGLA_FUNCAO','FUNCAO','DESCRICAO_CARGO','CLASSE_CARGO','NIVEL_CARGO','TIPO_VINCULO']:
+   v=x[c].strip()
+   if v:cnt[(c,v)]+=1
+ for (c,v),n in cnt.most_common(50):print(c,repr(v),n)
+PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 21123ms:
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:63:- **c8** — Em 505.503 linhas de remuneração, 413.135 sem posto comissionado responderam por 6.399.841.096,19 em
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:65:- **c9** — Os 19.295 ocupantes de cargo comissionado somaram 416.843.587,76, média de 21.603,71 por vínculo, e os
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:66:  68.463 de função comissionada somaram 1.349.829.953,03, média de 19.716,20 (Remuneração, 12/2024).
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:76:`Id_SERVIDOR_PORTAL`. Quando o mesmo id aparece em mais de um órgão no Cadastro, vale a primeira ocorrência para
+docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:80:`Id_SERVIDOR_PORTAL` vazio e os quatro componentes remuneratórios em zero. Ele é classificado como «sem posto» e
+TIPO_VINCULO 'Cargo' 619871
+SIGLA_FUNCAO '-1' 614042
+FUNCAO 'Sem informação' 614042
+NIVEL_CARGO '000' 384980
+CLASSE_CARGO 'D' 124685
+CLASSE_CARGO 'S' 123604
+TIPO_VINCULO 'Função' 101053
+DESCRICAO_CARGO 'Sem informaç' 97258
+NIVEL_CARGO '-1' 97258
+DESCRICAO_CARGO 'PROFESSOR DO MAGISTERIO SUPERIOR' 87637
+CLASSE_CARGO 'C' 59108
+DESCRICAO_CARGO 'PROFESSOR ENS BASICO TECN TECNOLOGICO' 49488
+CLASSE_CARGO 'E' 47689
+CLASSE_CARGO '1' 40243
+SIGLA_FUNCAO '-11' 35058
+FUNCAO 'Sigiloso' 35058
+DESCRICAO_CARGO 'Sigiloso' 35058
+DESCRICAO_CARGO 'ASSISTENTE EM ADMINISTRACAO' 34054
+CLASSE_CARGO '6' 33502
+CLASSE_CARGO '7' 31537
+SIGLA_FUNCAO 'FEX' 28787
+FUNCAO 'FUNCÃO COMISSIONADA EXECUTIVA' 28787
+SIGLA_FUNCAO 'FG' 26066
+FUNCAO 'FUNCAO GRATIFICADA - IFES' 26066
+CLASSE_CARGO 'A' 25952
+TIPO_VINCULO 'Outros' 25434
+DESCRICAO_CARGO 'Inválido' 25009
+DESCRICAO_CARGO 'MEDICO PROGRAMA MAIS MEDICO' 22828
+CLASSE_CARGO 'B' 18668
+CLASSE_CARGO 'T' 18409
+CLASSE_CARGO '4' 17220
+NIVEL_CARGO '101' 16328
+DESCRICAO_CARGO 'TECNICO EM ENFERMAGEM - 36H' 14943
+DESCRICAO_CARGO 'TECNICO DO SEGURO SOCIAL' 14322
+DESCRICAO_CARGO 'AGENTE ADMINISTRATIVO' 13888
+NIVEL_CARGO '601' 12839
+NIVEL_CARGO '501' 12690
+SIGLA_FUNCAO 'FUC' 12072
+FUNCAO 'FUNCAO COMISSIONADA DE COORD. CURSO' 12072
+NIVEL_CARGO '704' 11408
+NIVEL_CARGO '001' 11264
+CLASSE_CARGO '8' 11039
+NIVEL_CARGO '801' 11039
+DESCRICAO_CARGO 'AUXILIAR DE ENFERMAGEM' 10748
+NIVEL_CARGO '602' 10561
+NIVEL_CARGO '401' 10559
+DESCRICAO_CARGO 'MEDICO - 24H' 10434
+DESCRICAO_CARGO 'TECNICO DE LABORATORIO AREA' 10386
+NIVEL_CARGO '604' 9745
+NIVEL_CARGO '404' 9732
+
+codex
+A conferência encontrou um ponto objetivo na primeira ficha: o único registro sem correspondência existe, mas a junção pela primeira linha do Cadastro não reproduz as contagens de postos comissionados usadas para chegar a 413.135. Na ficha do MGI, os quatro claims numéricos estão nas páginas indicadas; vou fechar o veredito considerando também a coerência entre as seções 3 e 4.
+exec
+/bin/zsh -lc "nl -ba docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md | sed -n '60,83p'; nl -ba docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md | sed -n '58,105p'; python3 - <<'PY'
+import zipfile,csv,io
+z=zipfile.ZipFile('_privado/fontes-documentais/dados-abertos-servidores-2026-12-06/portal-transparencia-servidores-siape-202412.zip')
+with z.open('202412_Remuneracao.csv') as f:
+ r=csv.DictReader(io.TextIOWrapper(f,encoding='latin1',newline=''),delimiter=';')
+ for x in r:
+  if not x['Id_SERVIDOR_PORTAL'].strip():
+   cols=['REMUNERAÇÃO BÁSICA BRUTA (R"'$)'"','GRATIFICAÇÃO NATALINA (R"'$)'"','FÉRIAS (R"'$)'"','OUTRAS REMUNERAÇÕES EVENTUAIS (R"'$)'"']
+   print('unmatched Id repr:',repr(x['Id_SERVIDOR_PORTAL']),'components:',[repr(x[c]) for c in cols]);break
+PY" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4
+ succeeded in 7294ms:
+    60	- **c7** — A folha civil não sigilosa somou 8.218.012.447,18 em remuneração básica bruta, gratificação natalina,
+    61	  férias e outras remunerações eventuais. Somadas as verbas indenizatórias, 8.826.931.358,28 (Remuneração,
+    62	  12/2024).
+    63	- **c8** — Em 505.503 linhas de remuneração, 413.135 sem posto comissionado responderam por 6.399.841.096,19 em
+    64	  verbas remuneratórias, com média de 15.490,92 por vínculo (Remuneração, 12/2024).
+    65	- **c9** — Os 19.295 ocupantes de cargo comissionado somaram 416.843.587,76, média de 21.603,71 por vínculo, e os
+    66	  68.463 de função comissionada somaram 1.349.829.953,03, média de 19.716,20 (Remuneração, 12/2024).
+    67	- **c10** — O ocupante de cargo comissionado recebe, em média, 39,5 por cento mais de verbas remuneratórias que o
+    68	  servidor sem posto comissionado, e o de função comissionada, 27,3 por cento mais (calculado de c8 e c9).
+    69	- **c10b** — A quarta parcela são os 4.610 vínculos de outras gratificações, que somam 51.497.810,20
+    70	  (Remuneração, 12/2024).
+    71	- **c10c** — A soma das quatro categorias, 6.399.841.096,19 mais 416.843.587,76 mais 1.349.829.953,03 mais
+    72	  51.497.810,20, fecha em 8.218.012.447,18, que é o total de c7, o que prova que nenhuma linha de remuneração
+    73	  ficou fora da classificação (recomputado; fecha exato ao centavo).
+    74	
+    75	**Regra de junção, para a contagem ser reproduzível.** O Cadastro e a Remuneração são ligados por
+    76	`Id_SERVIDOR_PORTAL`. Quando o mesmo id aparece em mais de um órgão no Cadastro, vale a primeira ocorrência para
+    77	efeito da sigla, porque o posto é do vínculo e o objetivo é classificar a categoria, não somar órgãos. O Cadastro
+    78	de 12/2024 tem 608.442 ids distintos contra 746.358 linhas, e é essa diferença que explica os dois números.
+    79	Na Remuneração de 12/2024, 505.503 linhas, **um único registro não tem correspondência no Cadastro**: linha com
+    80	`Id_SERVIDOR_PORTAL` vazio e os quatro componentes remuneratórios em zero. Ele é classificado como «sem posto» e
+    81	não altera nenhum total em reais, porque vale zero. É a única ocorrência do tipo nas cinco competências.
+    82	
+    83	**Denominadores.** Contagem de vínculos, não de pessoas. Cinco competências de dezembro, não doze meses: os
+    58	  uma no texto extraído (mesmo método de busca; zero resultados para as três).
+    59	- **c8** — Em 2023 o MGI registra 20.871 autorizações para ingresso de pessoas, entre cargos permanentes e
+    60	  contratações temporárias, assim distribuídas: 9.116 em novos concursos públicos, 9.009 em novas contratações
+    61	  temporárias, 1.737 em concursos já realizados e 1.009 de aumento de vagas em concursos (p. 58 do relatório;
+    62	  índice 56 do PDF).
+    63	- **c9** — O relatório declara que «o governo atuou fortemente na recomposição da força de trabalho na
+    64	  administração pública federal», e justifica a medida pelo fato de os quadros de pessoal estarem «defasados
+    65	  devido aos poucos concursos públicos realizados nos últimos anos» (p. 58 do relatório; índice 56 do PDF).
+    66	- **c10** — O Concurso Público Nacional Unificado, concebido em 2023, oferta 6.640 vagas na primeira edição e tem
+    67	  entre seus objetivos contribuir para a redução da fragmentação das carreiras (p. 58 do relatório).
+    68	- **c11** — A Lei 14.724 de 2023 e a Medida Provisória 1.203 de 2023 transformaram cargos obsoletos em outros
+    69	  cargos, e a MP reestruturou quatro carreiras (p. 59 do relatório).
+    70	
+    71	**Denominadores.** Contagens feitas sobre o texto extraído da camada do PDF, que tem 267.634 caracteres. Termo
+    72	que não aparece na camada pode existir em imagem, e o documento tem gráficos; por isso «zero ocorrências» vale
+    73	para o texto, não para os elementos gráficos.
+    74	
+    75	## 3. O que o documento NÃO autoriza concluir
+    76	
+    77	- Não autoriza dizer que o ministério não usa inteligência artificial. Autoriza dizer que o relatório de 2023 não
+    78	  registra uso, o que é fato sobre o documento e não sobre a prática.
+    79	- Não autoriza aceitar os 3,30 bilhões como economia comprovada. O valor é declarado sem memória de cálculo, sem
+    80	  período fechado e sem fonte do contrafactual, e a expressão «acumulada no período do PPA» não fixa a data de
+    81	  início. Sem metodologia, é afirmação do órgão, não medição verificável.
+    82	- Não autoriza somar essa economia a gasto evitado com pessoal. O documento não afirma que houve redução de
+    83	  postos por causa da digitalização, e essa ligação seria nossa.
+    84	- Não autoriza tratar o relatório como prova de que o aparato cresceu ou encolheu em termos líquidos. Ele registra
+    85	  20.871 autorizações de ingresso, o que é fluxo de entradas, e não estoque. Estoque vem da base de servidores.
+    86	- Não autoriza dizer que a recomposição foi feita para compensar a digitalização, nem que houve intenção de
+    87	  reduzir quadros. O relatório não afirma nenhuma das duas coisas.
+    88	- Não autoriza somar 20.871 autorizações a 6.640 vagas do CPNU. A primeira é autorização de ingresso de 2023, a
+    89	  segunda é oferta de concurso com prova em 2024, e as duas se sobrepõem em parte.
+    90	- Não autoriza usar os 90 por cento de digitalização como indicador de eficiência. Digitalizar serviço não é o
+    91	  mesmo que reduzir custo, e o documento não mede o custo antes e depois.
+    92	
+    93	## 4. Por que serve ao eixo, e o que ele traz de novo
+    94	
+    95	O documento entrega mais do que se esperava, e entrega nos dois sentidos. O MGI registra **3,3 bilhões de reais
+    96	de economia acumulada atribuída à integração de sistemas** (p. 11) e, no mesmo relatório, registra
+    97	**recomposição da força de trabalho**: 20.871 autorizações de ingresso em 2023 (p. 58) e 6.640 vagas no CPNU
+    98	(p. 58), com a justificativa de que os quadros estavam defasados por falta de concursos.
+    99	
+   100	O que o relatório não faz é ligar uma coisa à outra. Ele mede a economia que atribui à digitalização e trata a
+   101	força de trabalho como recomposição, sem em nenhum ponto dizer que a ferramenta nova permitiria quadros menores,
+   102	ou que permitiu. A contrapartida em estrutura não aparece como conta, e aparece como expansão.
+   103	
+   104	Isso muda a formulação que a peça pode fazer, e muda para melhor. A frase defensável não é que o governo mede o
+   105	ganho e esconde o custo. É que ele mede o ganho da digitalização em reais, declara recomposição de pessoal no
+unmatched Id repr: '' components: ["''", "''", "''", "''"]
+
+codex
+## Ficha 1 — **FAIL**
+
+O Cadastro tem **746.358 linhas e 608.442 IDs distintos**, como diz a ficha. Há **um único registro sem correspondência** na Remuneração de 12/2024: o ID e os quatro campos remuneratórios estão vazios; tratados como zero na soma, não alteram o total. Nesse ponto, a correção está correta.
+
+A regra de usar a primeira ocorrência, porém, **não reproduz a contagem**. Aplicando essa regra e as siglas de cargo e função descritas na ficha, a junção resulta em **456.292 sem posto, 12.079 cargos comissionados e 34.741 funções comissionadas**; a ficha declara **413.135, 19.295 e 68.463**, respectivamente. Portanto, os **413.135** e os valores associados não se reproduzem com a regra escrita. [Ficha](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:63>)
+
+## Ficha 2 — **FAIL**
+
+Os valores de **c8 a c11** conferem com o relatório:
+
+- **c8:** fonte e ficha: **20.871** autorizações, distribuídas em **9.116 + 9.009 + 1.737 + 1.009** (p. 58).
+- **c9:** a recomposição da força de trabalho e a justificativa de quadros defasados constam na p. 58.
+- **c10:** fonte e ficha: **6.640** vagas; o objetivo de contribuir para reduzir a fragmentação das carreiras também consta na p. 58.
+- **c11:** a transformação de cargos e a reestruturação de **quatro carreiras** constam na p. 59.
+
+A seção 3 corretamente diz que autorizações são fluxo, não prova de crescimento líquido do quadro. Mas a seção 4 afirma que a estrutura “aparece como expansão” e pergunta “por que o quadro cresce”. Isso vai além da fonte e contradiz o limite da seção 3: **20.871 autorizações e 6.640 vagas não demonstram aumento do estoque de servidores**. [Ficha](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:84>)
+tokens used
+62.472
+## Ficha 1 — **FAIL**
+
+O Cadastro tem **746.358 linhas e 608.442 IDs distintos**, como diz a ficha. Há **um único registro sem correspondência** na Remuneração de 12/2024: o ID e os quatro campos remuneratórios estão vazios; tratados como zero na soma, não alteram o total. Nesse ponto, a correção está correta.
+
+A regra de usar a primeira ocorrência, porém, **não reproduz a contagem**. Aplicando essa regra e as siglas de cargo e função descritas na ficha, a junção resulta em **456.292 sem posto, 12.079 cargos comissionados e 34.741 funções comissionadas**; a ficha declara **413.135, 19.295 e 68.463**, respectivamente. Portanto, os **413.135** e os valores associados não se reproduzem com a regra escrita. [Ficha](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/serie-postos-comissionados-2019-2025.md:63>)
+
+## Ficha 2 — **FAIL**
+
+Os valores de **c8 a c11** conferem com o relatório:
+
+- **c8:** fonte e ficha: **20.871** autorizações, distribuídas em **9.116 + 9.009 + 1.737 + 1.009** (p. 58).
+- **c9:** a recomposição da força de trabalho e a justificativa de quadros defasados constam na p. 58.
+- **c10:** fonte e ficha: **6.640** vagas; o objetivo de contribuir para reduzir a fragmentação das carreiras também consta na p. 58.
+- **c11:** a transformação de cargos e a reestruturação de **quatro carreiras** constam na p. 59.
+
+A seção 3 corretamente diz que autorizações são fluxo, não prova de crescimento líquido do quadro. Mas a seção 4 afirma que a estrutura “aparece como expansão” e pergunta “por que o quadro cresce”. Isso vai além da fonte e contradiz o limite da seção 3: **20.871 autorizações e 6.640 vagas não demonstram aumento do estoque de servidores**. [Ficha](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/bem-viver/mgi-2023-relatorio-gestao-integrado.md:84>)

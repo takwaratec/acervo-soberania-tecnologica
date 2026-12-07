@@ -97,14 +97,19 @@ de economia acumulada atribuída à integração de sistemas** (p. 11) e, no mes
 **recomposição da força de trabalho**: 20.871 autorizações de ingresso em 2023 (p. 58) e 6.640 vagas no CPNU
 (p. 58), com a justificativa de que os quadros estavam defasados por falta de concursos.
 
-O que o relatório não faz é ligar uma coisa à outra. Ele mede a economia que atribui à digitalização e trata a
-força de trabalho como recomposição, sem em nenhum ponto dizer que a ferramenta nova permitiria quadros menores,
-ou que permitiu. A contrapartida em estrutura não aparece como conta, e aparece como expansão.
+O que o relatório não faz é ligar uma coisa à outra. Ele mede a economia que atribui à digitalização e, num
+capítulo separado, declara política de recomposição da força de trabalho, sem em nenhum ponto dizer que a
+ferramenta nova permitiria quadros menores, nem que permitiu. As duas coisas estão no mesmo documento e não se
+encontram em nenhuma frase.
 
 Isso muda a formulação que a peça pode fazer, e muda para melhor. A frase defensável não é que o governo mede o
-ganho e esconde o custo. É que ele mede o ganho da digitalização em reais, declara recomposição de pessoal no
-mesmo exercício, e não relaciona os dois em lugar nenhum. A pergunta «se a ferramenta faz mais, por que o quadro
-cresce» fica sem resposta no documento, e é uma pergunta que o documento torna inevitável.
+ganho e esconde o custo. É que ele mede o ganho da digitalização em reais, declara no mesmo exercício uma política
+de recomposição de pessoal, e não relaciona as duas em lugar nenhum.
+
+Note o que essa frase não diz: as 20.871 autorizações são fluxo de entradas autorizadas em 2023, e não provam
+aumento do estoque de servidores, que a série da folha mede em outra ficha. O que se afirma aqui é a ausência de
+nexo declarado entre digitalização e dimensionamento de pessoal, e essa ausência é verificável no documento. Se o
+estoque subiu ou caiu é pergunta da ficha da série, não desta.
 
 O segundo achado é sobre a qualidade do número. A economia de 3,3 bilhões circula como fato em material de
 divulgação, e no documento que a declara não há metodologia, nem período fechado, nem contrafactual. Cobrar a memória de cálculo do próprio órgão é mais

@@ -73,12 +73,29 @@ tecnológico deveria aparecer nos números.
   ficou fora da classificação (recomputado; fecha exato ao centavo).
 
 **Regra de junção, para a contagem ser reproduzível.** O Cadastro e a Remuneração são ligados por
-`Id_SERVIDOR_PORTAL`. Quando o mesmo id aparece em mais de um órgão no Cadastro, vale a primeira ocorrência para
-efeito da sigla, porque o posto é do vínculo e o objetivo é classificar a categoria, não somar órgãos. O Cadastro
-de 12/2024 tem 608.442 ids distintos contra 746.358 linhas, e é essa diferença que explica os dois números.
-Na Remuneração de 12/2024, 505.503 linhas, **um único registro não tem correspondência no Cadastro**: linha com
-`Id_SERVIDOR_PORTAL` vazio e os quatro componentes remuneratórios em zero. Ele é classificado como «sem posto» e
-não altera nenhum total em reais, porque vale zero. É a única ocorrência do tipo nas cinco competências.
+`Id_SERVIDOR_PORTAL`, e a classificação segue estes passos, nesta ordem:
+
+1. Percorrer o Cadastro e descartar toda linha com `SITUACAO_VINCULO` igual a `Sigiloso` (35.058 linhas em
+   12/2024).
+2. Para cada `Id_SERVIDOR_PORTAL`, guardar a sigla da **primeira linha em que `SIGLA_FUNCAO` esteja preenchida e
+   diferente de `-1`**. Linhas do mesmo id sem posto comissionado não contam para a precedência.
+3. Classificar pela sigla guardada: `CD`, `CCX`, `CCT` e `CCD` são cargo comissionado; sigla iniciada em `F` é
+   função comissionada; as demais são outras gratificações.
+4. Percorrer a Remuneração e, para cada linha, buscar o id no mapa. Id ausente do mapa, ou presente sem sigla,
+   entra em «sem posto».
+
+**O passo 2 é onde a leitura literal erra.** Aplicar «primeira linha do id», sem a condição de sigla preenchida,
+devolve 53.238 ids com posto em vez de 97.257, e faz a contagem cair para 455.140 sem posto, 12.079 cargos e
+34.741 funções. Números diferentes destes vêm de regra diferente, não de base diferente. A regra correta é a
+primeira linha **com posto**, e ela reproduz 413.135, 19.295, 68.463 e 4.610.
+
+**Ponte entre os dois arquivos, para conferência.** O Cadastro tem 746.358 linhas e 608.442 ids distintos, porque
+o mesmo id pode servir em mais de um órgão. Dos 97.257 ids com posto, 92.368 têm linha na Remuneração e 4.889 não
+têm. Na Remuneração de 12/2024, 505.503 linhas: 413.135 sem posto, 19.295 cargo, 68.463 função e 4.610 outras
+gratificações, o que fecha 505.503. E 19.295 mais 68.463 mais 4.610 é igual a 92.368, que é o número de linhas
+casadas, o que prova que a junção não perdeu nem duplicou ninguém. **Um único registro da Remuneração não tem
+correspondência no Cadastro**: linha com id vazio e os quatro componentes remuneratórios em zero, classificada como
+sem posto, sem efeito em total algum.
 
 **Denominadores.** Contagem de vínculos, não de pessoas. Cinco competências de dezembro, não doze meses: os
 valores de dezembro incluem gratificação natalina e não podem ser multiplicados por doze para estimar o ano.

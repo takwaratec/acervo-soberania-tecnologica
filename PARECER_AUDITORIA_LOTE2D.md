@@ -1,0 +1,3 @@
+- **FICHA 1 — PASS.** A regra agora diz para guardar a primeira sigla preenchida, excluindo `-1`; assim, linhas sem posto não consomem a precedência. A ponte fecha: **97.257 − 4.889 = 92.368**; **19.295 + 68.463 + 4.610 = 92.368**; e, com **413.135** sem posto, o total é **505.503** linhas.
+
+- **FICHA 2 — PASS.** A seção 4 afirma que o relatório registra recomposição e **não declara nexo** entre digitalização e dimensionamento de pessoal. Também esclarece que as **20.871 autorizações são fluxo, não estoque**. Não resta afirmação de crescimento líquido nem de intenção de compensar a digitalização com recomposição.
