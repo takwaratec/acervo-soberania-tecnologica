@@ -2,9 +2,8 @@
  "front": "REFORMA-AGRARIA",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/reforma-agraria-agrofloresta/**",
-  "_privado/governanca-operacional/extracoes/reforma-agraria/**",
-  "_privado/fontes-documentais/reforma-agraria/**"
+  "docs/analyses/reforma-agraria-agrofloresta",
+  "_privado/governanca-operacional/extracoes/reforma-agraria"
  ],
  "nome_humano": "Reforma agrária, acampamentos e a parcela sem crédito",
  "aberta_por": "FABIO_SOBERANO",
@@ -47,5 +46,10 @@
    "caminho": "docs/analyses/reforma-agraria/**",
    "motivo": "gaveta declarada no write_scope; o corpus efetivamente custodiado e medido roda a roda e esta listado em corpus_custodiado_nesta_abertura, nao no caminho"
   }
- ]
+ ],
+ "espelho_de": "Laboratorio-Editorial@r4-claims:frentes_abertas",
+ "custodia_fora_do_escopo": {
+  "caminho": "_privado/fontes-documentais/reforma-agraria**",
+  "motivo": "custodia de binario nao concede escrita no registro vivo; o binario mora em _privado/fontes-documentais e no Drive, e a ficha em docs/analyses declara o sha256 dele"
+ }
 }

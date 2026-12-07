@@ -2,9 +2,8 @@
  "front": "POVOS-INDIGENAS",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/povos-indigenas/**",
-  "_privado/governanca-operacional/extracoes/povos-indigenas/**",
-  "_privado/fontes-documentais/povos-indigenas/**"
+  "docs/analyses/povos-indigenas",
+  "_privado/governanca-operacional/extracoes/povos-indigenas"
  ],
  "nome_humano": "Povos indígenas: demarcação, violência e o indígena urbano",
  "aberta_por": "FABIO_SOBERANO",
@@ -56,5 +55,10 @@
   "violencia": "COBERTO",
   "fundiario": "PARCIAL",
   "indigena_urbano": "LACUNA"
+ },
+ "espelho_de": "Laboratorio-Editorial@r4-claims:frentes_abertas",
+ "custodia_fora_do_escopo": {
+  "caminho": "_privado/fontes-documentais/povos-indigenas**",
+  "motivo": "custodia de binario nao concede escrita no registro vivo; o binario mora em _privado/fontes-documentais e no Drive, e a ficha em docs/analyses declara o sha256 dele"
  }
 }

@@ -2,9 +2,8 @@
  "front": "BEM-VIVER",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/bem-viver/**",
-  "_privado/governanca-operacional/extracoes/bem-viver/**",
-  "_privado/fontes-documentais/bem-viver/**"
+  "docs/analyses/bem-viver",
+  "_privado/governanca-operacional/extracoes/bem-viver"
  ],
  "escopo_declarado_e_nao_medido": [
   {
@@ -74,5 +73,10 @@
    "satisfeito_por": "EXECUTOR"
   }
  ],
- "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e REFORMA-AGRARIA. Nao e frente autonoma: e nucleo do mesmo corpus."
+ "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e REFORMA-AGRARIA. Nao e frente autonoma: e nucleo do mesmo corpus.",
+ "espelho_de": "Laboratorio-Editorial@r4-claims:frentes_abertas",
+ "custodia_fora_do_escopo": {
+  "caminho": "_privado/fontes-documentais/bem-viver**",
+  "motivo": "custodia de binario nao concede escrita no registro vivo; o binario mora em _privado/fontes-documentais e no Drive, e a ficha em docs/analyses declara o sha256 dele"
+ }
 }

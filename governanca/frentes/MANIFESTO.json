@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "b2de5e68afc52fa9edd73bf20eda496a8ea15168",
- "sincronizado_em": "2026-12-03",
+ "origem_commit": "e19e8aae4aa191b5364b251e3fab8fd779df71d9",
+ "sincronizado_em": "2026-12-06",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -73,6 +73,18 @@
   "TESTE-GAVETA-BOA.json": {
    "sha256": "d25221005afb5aebaaf8b8611f450b3629fff4f2e5f6306ec32c99aad5a102c9",
    "bytes": 764
+  },
+  "BEM-VIVER.json": {
+   "sha256": "a98216db44845f4ad7ad96188fc292f013a061118460d6b5064ed3fde3dab51f",
+   "bytes": 4487
+  },
+  "POVOS-INDIGENAS.json": {
+   "sha256": "ed3d01dee05064ddbb1e6fad673e9567def5a63ec42cadbb0489b54b9302385d",
+   "bytes": 3831
+  },
+  "REFORMA-AGRARIA.json": {
+   "sha256": "5f5d75eb9df844ee7699d7d89b40ae427e876bd349c3b0fe2da5362c817014da",
+   "bytes": 3478
   }
  },
  "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03)"
