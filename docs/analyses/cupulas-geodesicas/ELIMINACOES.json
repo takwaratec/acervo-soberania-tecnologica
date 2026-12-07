@@ -415,6 +415,22 @@
    "data": "2026-12-07",
    "motivo": "par substituido pelo de 4754808d: entrou a extracao do Rusinque (A14), a correcao da media 3,78/3,69, o front matter do parecer e o pacote passou de 43 para 44 fontes. Recuperavel por git show.",
    "autorizacao": "FABIO — rastreio do 3,78 MPa e front matter do parecer, 2026-12-07"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4754808d",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4754808d.json",
+   "sha256": "4eac1808923908dd78b401b84e5b94e2b4f130cca47db3dc6221d28e60b434bd",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de 47eb8c4a: FONTES_ADICIONAIS passou a declarar que o arquivo 'original' do Rusinque tem 14 paginas e nao contem a p. 52, e que a citacao de pagina vale contra o integral declarado na ficha.",
+   "autorizacao": "FABIO — rastreio do 3,78 MPa, 2026-12-07"
+  },
+  {
+   "slug": "AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4754808d",
+   "caminho": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_HASHES_RESPONSE_R1_4754808d.json",
+   "sha256": "5f2ed557397bb196e582222ccc84e4accdde6d6e195e15c0448dbf73c952d99a",
+   "data": "2026-12-07",
+   "motivo": "par substituido pelo de 47eb8c4a: FONTES_ADICIONAIS passou a declarar que o arquivo 'original' do Rusinque tem 14 paginas e nao contem a p. 52, e que a citacao de pagina vale contra o integral declarado na ficha.",
+   "autorizacao": "FABIO — rastreio do 3,78 MPa, 2026-12-07"
   }
  ]
 }

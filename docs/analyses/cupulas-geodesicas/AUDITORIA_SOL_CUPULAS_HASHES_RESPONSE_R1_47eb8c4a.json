@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
   "manifest_id": "CUPULAS-AUDITORIA-EXTERNA-20261206-R3",
-  "commit_alvo": "4754808d325352788e394fbcf81d6423ccc65b60",
-  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_4754808d.json",
-  "sha256_do_manifesto": "4eac1808923908dd78b401b84e5b94e2b4f130cca47db3dc6221d28e60b434bd",
+  "commit_alvo": "47eb8c4a5c2b377031df31bb2584fc4dcc27857d",
+  "manifest_path_lido": "docs/analyses/cupulas-geodesicas/AUDITORIA_SOL_CUPULAS_MANIFEST_R1_47eb8c4a.json",
+  "sha256_do_manifesto": "7b33c8b763deeb8d8d5251086e2bd9d4668f3c273477a95b42292632569bae3b",
   "metodo": "Para os 31 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 13 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -86,7 +86,7 @@
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/velasco-vega-2023-thin-shell-concrete-dome.md": "b8ad278c5fdc4d079b82d99912fceda807b9f14ac13bf9d79edf99dc008692c6",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "8bff87ae2620cd2717afa7f07c072fc4c377a30f4039f605fdcc63ece67aef8c",
     "registro_custodia_privada:docs/analyses/cupulas-geodesicas/fichas/icc-500-2020-highlights-storm-shelters.md": "429291787a51f6265f00f34f0eaf9b7b59a7518e487424846858278b9c4a632e",
-    "git_show_no_commit:docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md": "80754c6b5410da394079d2ccb3629f2e7a55cc1665980053140ce739f275fe27",
+    "git_show_no_commit:docs/analyses/cupulas-geodesicas/FONTES_ADICIONAIS.md": "42a317cfa56f18c935e40b190abb7cb4fb19040fbca5dcd05ba2a7d90af1645e",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/PARECER_TECO_ESCOPO_DA_REGUA_20261206.md": "8fbc2c7c8d3de414bc4879cf00d48aabd6c68f152a637f802ea11a46c6db51f6",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/PONTEIRO_CUSTODIA_FONTES_20261206.json": "87246322981ef859dd217e50295dc9b2cd41d01dc2442c2bddfdbdb71acd38c6",
     "git_show_no_commit:docs/analyses/cupulas-geodesicas/fichas/ostapiv-2018-cupulas-geodesicas-bambu.md": "b1ed29d996b752b016609047be13663d910771f57beaf27dbffa59d5145e00cd",
