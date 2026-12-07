@@ -60,10 +60,13 @@ o defeito exato que este pacote existe para não ter.
 ## Onde estão as fontes
 
 Custódia declarada: `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/`
-— 21 objetos, com sha256, `drive_id` e URL de origem em
-`material/PONTEIRO_CUSTODIA_FONTES_20261206.json`. Lotes: raiz (3), `originais-obtidos-20261207` (5),
-`lacunas-fechadas-20261207` (10), gavetas antigas (3). Verificado por hash do provedor e por reabertura de
-arquivo.
+— **21 objetos, e o ponteiro declara os 21**. Lotes: raiz (5, incluindo os dois manifestos), `originais-obtidos-20261207`
+(6, incluindo o Rusinque integral de 70 p.), `lacunas-fechadas-20261207` (10), gavetas antigas (3).
+
+O ponteiro foi fechado contra a medição do provedor (`rclone lsjson -R` + `hashsum`) nesta rodada: antes dele,
+declarava 15 de 21 — e o manifesto deste pacote afirmava 21. Os três objetos verificáveis por hash local batem
+com o provedor. A conferência de reabertura foi feita antes sobre o `seixas-2024-tese.pdf` (174 p., páginas 149
+e 162 conferidas).
 
 ## Gates
 
