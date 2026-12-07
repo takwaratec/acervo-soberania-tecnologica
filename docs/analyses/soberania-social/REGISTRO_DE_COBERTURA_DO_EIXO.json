@@ -12,9 +12,9 @@
   "RESENHA_NAO_CITAVEL": "binário é resenha da obra, não a obra — não citável por página"
  },
  "totais": {
-  "fichas": 145,
-  "CITAVEL": 50,
-  "CUSTODIADO_SEM_ANCORA": 28,
+  "fichas": 148,
+  "CITAVEL": 51,
+  "CUSTODIADO_SEM_ANCORA": 30,
   "SEM_CUSTODIA_DECLARADA": 66,
   "RESENHA_NAO_CITAVEL": 1
  },
@@ -42,6 +42,18 @@
    "sha256": "a39b760a194cc34deff26de8c105700fca2b624bc04ceca7902cd9e2b5a5668b",
    "sha_confere": true,
    "arquivo_paginas": "18"
+  },
+  {
+   "gaveta": "soberania-social",
+   "arquivo": "edital-jatuarana-2025-concessao-florestal.md",
+   "titulo": "Edital de Licitação para Concessão Florestal, Concorrência nº 01/2025 — Floresta Nacional do Jatuarana",
+   "ano": "2025",
+   "classe": "CUSTODIADO_SEM_ANCORA",
+   "ancoras": 0,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/madeira-bambu-politica-2026-12-06/edital-jatuarana-2025-concorrencia-01.pdf",
+   "sha256": "1fa9752940258d1b5f46bc9e8acc29b4b2ff5e04b89446a56ce848aea5bba775",
+   "sha_confere": true,
+   "arquivo_paginas": "48"
   },
   {
    "gaveta": "soberania-social",
@@ -78,6 +90,18 @@
    "sha256": "23f9dd27670f365b7d4fbd7af0c4899062f39c820a5962704e824ff7c88f36ce",
    "sha_confere": true,
    "arquivo_paginas": "54"
+  },
+  {
+   "gaveta": "soberania-social",
+   "arquivo": "in-mma-05-2006-pmfs.md",
+   "titulo": "Instrução Normativa MMA nº 5, de 11 de dezembro de 2006 — PMFS na Amazônia Legal",
+   "ano": "2006",
+   "classe": "CUSTODIADO_SEM_ANCORA",
+   "ancoras": 0,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/madeira-bambu-politica-2026-12-06/in-mma-05-2006-pmfs.pdf",
+   "sha256": "f143dc9d2c6c07738f059fd44d6919636ac79b0f7c2200028379c32cf6ea3a1e",
+   "sha_confere": true,
+   "arquivo_paginas": "41"
   },
   {
    "gaveta": "soberania-social",
@@ -138,6 +162,18 @@
    "sha256": "3ecafea343ab07ff3f963e011d1954cfb502caf1d0af5409c90e3be75564a648",
    "sha_confere": true,
    "arquivo_paginas": "262"
+  },
+  {
+   "gaveta": "soberania-social",
+   "arquivo": "silva-et-al-2017-incendios-dominancia-bambu.md",
+   "titulo": "Incêndios florestais como fator de mudança na dominância do bambu em florestas abertas no leste do Acre",
+   "ano": "2017",
+   "classe": "CITAVEL",
+   "ancoras": 10,
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/sonaira-silva/2017-sbsr-incendios-dominancia-bambu.pdf",
+   "sha256": "a53970f5b1bcdc2920662f54163bb22c2d9714b9ce47790cdad9ccc9dd762a39",
+   "sha_confere": true,
+   "arquivo_paginas": "8"
   },
   {
    "gaveta": "soberania-social",
