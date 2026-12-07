@@ -63,4 +63,4 @@ escopo do diff: TOTAL_NO_DIFF=11  DENTRO=11  FORA=0  →  PASS
 `PASS_PARCIAL` e não `PASS`: o gate mede cobertura de âncoras, não correspondência de citação. Está declarado
 no brief e no manifesto.
 
-Frente: `CUPULAS-GEODESICAS`.
+FRENTE=CUPULAS-GEODESICAS
