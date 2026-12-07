@@ -11,43 +11,140 @@
  },
  "nota_de_modelo": "Cada unidade carrega pagina, texto_fonte literal, papel_semantico, sujeito, verbo, modalidade, valor_tipado e decisao.",
  "unidades": [
-  {"id": "MELO-U01", "pagina": 16, "papel_semantico": "DESCRICAO_TECNICA", "sujeito": "o forno", "verbo": "possui", "modalidade": "declarado",
+  {
+   "id": "MELO-U01",
+   "pagina": 16,
+   "papel_semantico": "DESCRICAO_TECNICA",
+   "sujeito": "o forno",
+   "verbo": "possui",
+   "modalidade": "declarado",
    "texto_fonte": "duas camaras de tratamento, uma de vapor e outra de calor, onde as varas de bambu com 6m de comprimento sao tratadas inteiras na posicao horizontal. O conjunto foi revestido com reboco de terra crua, fibra de cana de acucar e cinzas",
-   "valor_tipado": {"comprimento_varas_m": 6, "camaras": 2}, "decisao": "PASS"},
-  {"id": "MELO-U02", "pagina": 17, "papel_semantico": "INOVACAO_DECLARADA", "sujeito": "o projeto", "verbo": "adapta", "modalidade": "declarado como inovacao",
+   "valor_tipado": {
+    "comprimento_varas_m": 6,
+    "camaras": 2
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "MELO-U02",
+   "pagina": 17,
+   "papel_semantico": "INOVACAO_DECLARADA",
+   "sujeito": "o projeto",
+   "verbo": "adapta",
+   "modalidade": "declarado como inovacao",
    "texto_fonte": "A principal inovacao do projeto e que na camara de combustao, baseada em um modelo economico de fogoes portateis (Queimador Rocket), foi adaptado um sistema de separacao da fumaca, isolando-a do nucleo de combustao e o calor filtrado e conduzido por meio de exaustao para outra camara de tambores",
-   "valor_tipado": null, "decisao": "PASS"},
-  {"id": "MELO-U03", "pagina": 16, "papel_semantico": "PARAMETRO_OPERACIONAL", "sujeito": "a camara de cozimento", "verbo": "opera", "modalidade": "declarado com ressalva",
+   "valor_tipado": null,
+   "decisao": "PASS"
+  },
+  {
+   "id": "MELO-U03",
+   "pagina": 16,
+   "papel_semantico": "PARAMETRO_OPERACIONAL",
+   "sujeito": "a camara de cozimento",
+   "verbo": "opera",
+   "modalidade": "declarado com ressalva",
    "texto_fonte": "a uma temperatura controlada entre 60 e 70 graus Celsius, por um periodo nao inferior a 60min... Este tempo pode variar em funcao da especie, diametro e a idade do bambu a ser tratado",
-   "valor_tipado": {"temperatura_C": [60, 70], "tempo_min": 60}, "decisao": "PASS"},
-  {"id": "MELO-U04", "pagina": 17, "papel_semantico": "SUBPRODUTO", "sujeito": "o sistema", "verbo": "capta", "modalidade": "declarado",
+   "valor_tipado": {
+    "temperatura_C": [
+     60,
+     70
+    ],
+    "tempo_min": 60
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "MELO-U04",
+   "pagina": 17,
+   "papel_semantico": "SUBPRODUTO",
+   "sujeito": "o sistema",
+   "verbo": "capta",
+   "modalidade": "declarado",
    "texto_fonte": "O sistema permite ainda a captacao do Acido Pirolenhoso... que apos um periodo de seis meses de decantacao resulta na separacao de tres produtos distintos, um oleo essencial, o acido pirolenhoso e o alcatrao",
-   "valor_tipado": {"decantacao_meses": 6}, "decisao": "PASS"},
-  {"id": "MELO-U05", "pagina": 18, "papel_semantico": "DESCRICAO_TECNICA", "sujeito": "a fumaca residual", "verbo": "passa", "modalidade": "declarado",
+   "valor_tipado": {
+    "decantacao_meses": 6
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "MELO-U05",
+   "pagina": 18,
+   "papel_semantico": "DESCRICAO_TECNICA",
+   "sujeito": "a fumaca residual",
+   "verbo": "passa",
+   "modalidade": "declarado",
    "texto_fonte": "A fumaca residual e conduzida por exaustao para um filtro vivo composto de plantas epifitas e trepadeiras reduzindo as emissoes a quase zero",
-   "valor_tipado": null, "decisao": "PASS"},
-  {"id": "MELO-U06", "pagina": 19, "papel_semantico": "ORIGEM_DO_MATERIAL", "sujeito": "o bambu", "verbo": "foi coletado", "modalidade": "declarado",
+   "valor_tipado": null,
+   "decisao": "PASS"
+  },
+  {
+   "id": "MELO-U06",
+   "pagina": 19,
+   "papel_semantico": "ORIGEM_DO_MATERIAL",
+   "sujeito": "o bambu",
+   "verbo": "foi coletado",
+   "modalidade": "declarado",
    "texto_fonte": "O bambu utilizado foi coletado na Estacao Ecologica de Aguas Emendadas - ESECAE... se alastra sem controle em um setor da reserva ocupando uma area aproximada de 1ha, necessitando de erradicacao total",
-   "valor_tipado": {"area_infestacao_ha": 1}, "decisao": "PASS"},
-  {"id": "MELO-U07", "pagina": 22, "papel_semantico": "RESULTADO_NAO_OBTIDO", "sujeito": "a coleta de resultados", "verbo": "foi obstruida", "modalidade": "declarado pelo autor",
+   "valor_tipado": {
+    "area_infestacao_ha": 1
+   },
+   "decisao": "PASS"
+  },
+  {
+   "id": "MELO-U07",
+   "pagina": 22,
+   "papel_semantico": "RESULTADO_NAO_OBTIDO",
+   "sujeito": "a coleta de resultados",
+   "verbo": "foi obstruida",
+   "modalidade": "declarado pelo autor",
    "texto_fonte": "Os efeitos da COVID-19 foram cruciais na obstrucao da coleta de resultados, no entanto, pelo que foi aqui demonstrado, existe ainda um universo a ser explorado.",
-   "valor_tipado": null, "decisao": "REVISAR",
-   "por_que_revisar": "Nao e achado cientifico: e declaracao de que a medicao NAO FOI CONCLUIDA. A unidade existe para VEDAR o uso da fonte como evidencia de durabilidade do bambu tratado."},
-  {"id": "MELO-U08", "pagina": 23, "papel_semantico": "RESULTADO_INSTITUCIONAL", "sujeito": "o projeto", "verbo": "e", "modalidade": "declarado",
+   "valor_tipado": null,
+   "decisao": "REVISAR",
+   "por_que_revisar": "Nao e achado cientifico: e declaracao de que a medicao NAO FOI CONCLUIDA. A unidade existe para VEDAR o uso da fonte como evidencia de durabilidade do bambu tratado."
+  },
+  {
+   "id": "MELO-U08",
+   "pagina": 23,
+   "papel_semantico": "RESULTADO_INSTITUCIONAL",
+   "sujeito": "o projeto",
+   "verbo": "e",
+   "modalidade": "declarado",
    "texto_fonte": "O Projeto de Geracao de Autonomia com Bambu e uma realidade dentro do campus de Planaltina, no entanto, ele foi desenhado para atender demandas especificas de inclusao social, geracao de renda e habitacao.",
-   "valor_tipado": null, "decisao": "PASS"},
-  {"id": "MELO-U09", "pagina": 1, "papel_semantico": "DIVERGENCIA_INTERNA", "sujeito": "a versao inicial do relatorio", "verbo": "conclui", "modalidade": "negacao explicita",
+   "valor_tipado": null,
+   "decisao": "PASS"
+  },
+  {
+   "id": "MELO-U09",
+   "pagina": 1,
+   "papel_semantico": "DIVERGENCIA_INTERNA",
+   "sujeito": "a versao inicial do relatorio",
+   "verbo": "conclui",
+   "modalidade": "negacao explicita",
    "texto_fonte": "Conclusao: Nao foi possivel chegar a qualquer tipo de conclusao.",
-   "valor_tipado": null, "decisao": "REVISAR",
-   "por_que_revisar": "A versao inicial (Relatorio Final Dinailza-Fabio (1).docx) conclui que nao houve conclusao; a versao final (Relatorio Final PRO GRUPOS, PDF 29 p.) substitui a frase por resultado institucional. As duas estao no mesmo acervo. Registrar a divergencia impede apresentar a versao final como se nao houvesse obstrucao."},
-  {"id": "MELO-U10", "pagina": 19, "papel_semantico": "DIVERGENCIA_INTERNA", "sujeito": "a identificacao da especie", "verbo": "oscila", "modalidade": "tres grafias",
+   "valor_tipado": null,
+   "decisao": "REVISAR",
+   "por_que_revisar": "A versao inicial (Relatorio Final Dinailza-Fabio (1).docx) conclui que nao houve conclusao; a versao final (Relatorio Final PRO GRUPOS, PDF 29 p.) substitui a frase por resultado institucional. As duas estao no mesmo acervo. Registrar a divergencia impede apresentar a versao final como se nao houvesse obstrucao."
+  },
+  {
+   "id": "MELO-U10",
+   "pagina": 19,
+   "papel_semantico": "DIVERGENCIA_INTERNA",
+   "sujeito": "a identificacao da especie",
+   "verbo": "oscila",
+   "modalidade": "tres grafias",
    "texto_fonte": "Trata-se de uma especie asiatica Phyllostachys Edullis, tambem catalogado como P. Bambusoides ou ainda P. Pubencens",
-   "valor_tipado": null, "decisao": "REVISAR",
-   "por_que_revisar": "Tres grafias no projeto (Edullis / Bambusoides / Pubencens no relatorio; Pubencens no painel da unidade; Pubecens no painel de 2018), tratadas como sinonimas. A taxonomia nao autoriza. Texto publico deve dizer 'especie do genero Phyllostachys'."}
+   "valor_tipado": null,
+   "decisao": "PASS",
+   "por_que_revisar": "Tres grafias no projeto (Edullis / Bambusoides / Pubencens no relatorio; Pubencens no painel da unidade; Pubecens no painel de 2018), tratadas como sinonimas. A taxonomia nao autoriza. Texto publico deve dizer 'especie do genero Phyllostachys'.",
+   "nota": "Tres grafias no projeto (Edullis / Bambusoides / Pubencens no relatorio; Pubencens no painel da unidade; Pubecens no painel de 2018), tratadas como sinonimas. A taxonomia nao autoriza. Texto publico deve dizer 'especie do genero Phyllostachys'. RESOLVIDA em 07/12/2026: o texto passou a escrever 'uma espécie do gênero Phyllostachys' e declara que o relatório grafia o nome específico de três maneiras. A taxonomia não é fixada onde a fonte não a fixa."
+  }
  ],
  "resumo": {
   "total": 10,
-  "por_decisao": {"PASS": 7, "REVISAR": 3, "FAIL": 0, "UNKNOWN": 0},
+  "por_decisao": {
+   "PASS": 8,
+   "REVISAR": 2
+  },
   "achados_criticos": [
    "MELO-U07: a coleta de resultados foi obstruida pela COVID-19 - a fonte NAO mede durabilidade",
    "MELO-U09: a versao inicial do relatorio conclui que nao houve conclusao - registrar, nao apagar",

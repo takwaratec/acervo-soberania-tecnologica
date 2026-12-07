@@ -1,0 +1,93 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A20_Sasahara_2025_Aderencia_Bambu_Concreto",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "4d648754a5b14330a0ebec793e61cc8be92fbfd98be97027bdbd196eb5d15327",
+  "texto_extraido_sha256": "5c8cf2fd02b6bea8d682fbd2042e27675ea06fced6feb60924357da0bfa431f1",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 15
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "unidades": [
+  {
+   "id": "A20-U01",
+   "pagina": 11,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Tabela 4 — resultados do autor",
+   "texto_fonte": "B0 - - 6200 0.59 1 Bamboo Slippage B1 SD - 8800 0.81 1.39 Bamboo Slippage B2 SD Steel wire 24500 2.17 3.7 Bond failure with concrete spalling B3 SD PVC clamp 20580 1.73 2.95 Bamboo Slippage B4 SD Sand coated 23356 2.07 3.53 Bamboo Slippage B5 SD Hose clamp 15026 1.28 2.18 Bamboo Slippage B6 SD Steel wire mesh 19436 1.65 2.82 Bamboo Slippage B7 DF - 10472 0.97 1.65 Bamboo Slippage B8 DF Steel wire 28950 2.56 4.38 Bond failure with concrete spalling B9 DF PVC clamp 23560 1.97 3.38 Bamboo Slippage B10 DF Sand coated 2",
+   "papel_semantico": "DADO_TABELADO",
+   "sujeito": "autor",
+   "verbo": "(tabelado)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "resistência de aderência por tratamento (colmo-concreto)",
+    "valores": [
+     [
+      0,
+      0.59
+     ],
+     [
+      2,
+      2.17,
+      3.7
+     ],
+     [
+      5,
+      2.07,
+      3.53
+     ]
+    ],
+    "unidade": "MPa; vezes",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "AUTOR PRÓPRIO: colmo não tratado 0,59 MPa; melhor caso B2 (sulfato de sódio + arame) 2,17 MPa, 3,7x. É este o número citável."
+  },
+  {
+   "id": "A20-U02",
+   "pagina": 13,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Conclusões",
+   "texto_fonte": "B8 sample was the highest at 2.56 MPa, followed by the B10 sample at 2.51 MPa, while the B0 sample measured the lowest value of 0.59 MPa. • The failure mode in the B2, B8, and B10 samples shifted from bamboo slippage to concrete spalling. This transition indicates that the applied treatments significantly improved the",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autor",
+   "verbo": "(conclui)",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "melhor resultado global",
+    "valores": [
+     2.56,
+     2.51,
+     0.59
+    ],
+    "unidade": "MPa",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Com tratamento DF a mais, B8 chega a 2,56 MPa e B10 a 2,51 MPa. Amplitude real do trabalho: 0,59 a 2,56 MPa."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A20-U01: o capítulo citava 1,72 ± 0,35 MPa e 'Tabela 10' — esse número é de ESTUDO DE TERCEIRO [18] citado na revisão, não do autor. Trocado pelo dado próprio: 0,59 → 2,17 MPa (Tabela 4, p. 11).",
+   "A20-U02: o teto do trabalho é 2,56 MPa (B8), com tratamento DF."
+  ]
+ }
+}

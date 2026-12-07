@@ -1,0 +1,191 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A09_Ostapiv_2018_Cupulas_Geodesicas_Bambu",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "b8dc580aac59b62b7f333277030aa20f21801ac350790012a09430324f6a8380",
+  "texto_extraido_sha256": "130de3f5cb2ee6aa04c64b1b978620046c4a56f87523e6509bf5e32eab1e39fd",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 9
+ },
+ "nota_de_modelo": "Cada unidade carrega pagina, regiao, texto_fonte (literal), papel_semantico, modalidade, valor_tipado e decisao. Nenhuma unidade aqui e parafrase: texto_fonte e o que esta no documento.",
+ "unidades": [
+  {
+   "id": "A09-U01",
+   "pagina": 108,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Resumo",
+   "texto_fonte": "resistiu a 38 vezes o seu peso próprio, apresentando um deslocamento pontual de 3,2cm, o domo de aço resistiu apenas 0,86 do seu peso próprio apresentando a mesma deformação. ABSTRACT The work shows the procedure for the construction of a geodesic dome of 4m in diameter and 1.8m in height using segments of 1.2m of culms of ba",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "domo de bambu e domo de aço (maquete dos autores)",
+   "verbo": "resistiu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "carga última relativa ao peso próprio e deslocamento",
+    "valores": [
+     38,
+     3.2,
+     "0,86 do peso próprio (aço)"
+    ],
+    "unidade": "vezes o peso próprio; cm",
+    "denominador": "peso próprio da estrutura",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "É o número que o texto usa: 38x com 3,2 cm; o aço resistiu 0,86 do próprio peso com a MESMA deformação."
+  },
+  {
+   "id": "A09-U02",
+   "pagina": 109,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "3.1 As tiras de borracha",
+   "texto_fonte": "3.1 As tiras de borracha As tiras de borracha utilizadas na amarração dos bam- bus, foram provenientes de câmaras de pneus de cami- nhão descartadas. Este material é obtido em borracharias e foi usado na produção das tiras para amarração, obtidas com o uso de tesouras comuns como mostrado na Figur",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores",
+   "verbo": "foram provenientes",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "origem do elastômero usado nas amarrações",
+    "valores": [
+     "câmaras de pneu de caminhão descartadas"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Antecedente conceitual que o texto cita: borracha de câmara entre colmo e ligação, em 2018 — antes do disco proposto aqui."
+  },
+  {
+   "id": "A09-U03",
+   "pagina": 114,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5. Ensaios das maquetes",
+   "texto_fonte": "suportou uma carga de 38 vezes o seu peso, sem romper. Na Figura 12 é mostrada a sequ- ência de carregamento no ensaio da estrutura de bambu. Figura 12: Carregamento da estrutura geodésica de palitos de bambu mossô com água Fonte: Ostapiv Neste ensaio dos domos, um ponto do topo da es- tr",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "estrutura de bambu",
+   "verbo": "suportou",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "carga suportada sem romper; volume final de água",
+    "valores": [
+     38,
+     "1,6 L"
+    ],
+    "unidade": "vezes o peso próprio; litros",
+    "denominador": "peso próprio",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O carregamento foi hidráulico, com água — o texto do capítulo diz 'carregou hidraulicamente', que é literal."
+  },
+  {
+   "id": "A09-U04",
+   "pagina": 115,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5. Ensaios / Figura 14",
+   "texto_fonte": "Na Figura 14 é mostrado que a estrutura em aço de 1mm de diâmetro entrou em colapso e deformou muito, sem que sequer fosse colocado água no recipiente de 250 ml, pois a estrutura não resistiu ao peso do recipiente, sendo necessário adotar outro método de carregamento. Os resultados são mostrado",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "estrutura de aço",
+   "verbo": "entrou em colapso",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "colapso sob o peso do recipiente vazio",
+    "valores": [
+     250
+    ],
+    "unidade": "ml (recipiente)",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Sustenta a frase do capítulo sobre colapso antes de receber carga: colapsou 'sem que sequer fosse colocado água' no recipiente de 250 ml."
+  },
+  {
+   "id": "A09-U05",
+   "pagina": 115,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5. Ensaios / Gráfico 02",
+   "texto_fonte": "a em aço ficou muito esbelta e com pouca rigidez apresentando grandes deformações com pequenas cargas. A estrutu- ra resistiu apenas 86% do seu peso próprio e já atingiu a mesma deformação final da estrutura de bambu, mos- trando um comportamento mecânico muito inferior. Figura 13: Recipiente contendo 1600 ml de água sobre a estrutura",
+   "papel_semantico": "RESULTADO_DO_ENSAIO",
+   "sujeito": "estrutura de aço",
+   "verbo": "resistiu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "carga resistida pela estrutura de aço após troca de método",
+    "valores": [
+     86
+    ],
+    "unidade": "% do peso próprio",
+    "denominador": "peso próprio",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Detalhe que o capítulo OMITIA: depois do colapso, trocaram o método e o aço ainda resistiu 86% do próprio peso. Não muda a conclusão; muda a completude."
+  },
+  {
+   "id": "A09-U06",
+   "pagina": 116,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "6. Conclusões",
+   "texto_fonte": "apresentando uma deformação de 3,2 cm, ao passo que a estrutura de mesma dimensão e mas- sa, feita de aço, resistiu apenas 0,86 de seu peso para a mesma deformação da estrutura. Ou seja, nestes termos de comparação, a estrutura geodésica em bambu resistiu 44 vezes mais que a estrutura em aço. REFERÊNCIAS BICALHO, J. B. S.; Um estudo sobre poliedros e ativi- dades para o ensino da Matemática: G",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "resistiu",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "razão bambu/aço",
+    "valores": [
+     44,
+     "38",
+     "0,86"
+    ],
+    "unidade": "vezes",
+    "denominador": "carga do domo de aço",
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "38/0,86 = 44,2 — a razão dos autores é aritmética correta sobre os próprios números."
+  }
+ ],
+ "resumo": {
+  "total": 6,
+  "por_decisao": {
+   "PASS": 6
+  },
+  "achados_criticos": [
+   "A09-U05: o capítulo omitia que, após o colapso, o aço ainda resistiu 86% do próprio peso com outro método de carregamento.",
+   "A09-U06: a razão de 44x declarada pelos autores é aritmética correta sobre 38 e 0,86."
+  ]
+ }
+}

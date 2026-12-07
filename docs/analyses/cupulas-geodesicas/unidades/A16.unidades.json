@@ -1,0 +1,81 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A16_Lao_2021_Conexoes_Bambu",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "11a7744107bbdf6b5726b8a71c1d4a8bb007e6a179b1eee595ffb33817ed7351",
+  "texto_extraido_sha256": "fd228ad2c72e702c0991a6def15a392e38ad94f42fb4a68f61c3a6e349f94511",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 9,
+  "nota_de_paginacao": "o PDF do IOP traz duas folhas de capa; pagina impressa = pagina do PDF - 2"
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA. O deslocamento ao PDF esta declarado na fonte.",
+ "unidades": [
+  {
+   "id": "A16-U01",
+   "pagina": 1,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Introdução — higroscopicidade",
+   "texto_fonte": "The attribute of hygroscopicity contributes to the absorb and desorb moistures frequency of the original bamboo pole to achieve the equilibrium moisture content and when the surrounding humidity and temperatures change, which results in the rapid swelling and shrinkage of bamboo poles [21]. Meanwhile, the natural fibres can be loosened due to the expansion and contract of bamboo poles under the various surrounding and cause the slackening at the joints. Further, with the extensive exposure of the bamboo ropes under",
+   "papel_semantico": "DADO_DE_LITERATURA",
+   "sujeito": "autora (citando [21])",
+   "verbo": "resulta",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "efeito da umidade no colmo",
+    "valores": [
+     "absorve e dessorve umidade",
+     "inchaço e retração rápidos",
+     "afrouxamento da ligação"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Está na p. 1 IMPRESSA (PDF p. 3 — o IOP põe duas folhas de capa). O capítulo citava p. 3: estava certo pela impressa, errado pelo PDF. Fixada a base: página impressa."
+  },
+  {
+   "id": "A16-U02",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "2.1 Friction-tight lashing",
+   "texto_fonte": "mortise-tenon joints manufacture 2.3. Other traditional bamboo joints Plenty of literature has incorporated other popular connection joints, including a mixture of lashing and mortise-tenon techniques. (figure 8). The mortise-tenon joints have some limitations as mention, so the ancients would use a",
+   "papel_semantico": "DADO_DE_LITERATURA",
+   "sujeito": "revisão (autora)",
+   "verbo": "divide",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "tipos de ligação tradicional",
+    "valores": [
+     "amarração por atrito",
+     "mortaise-tenon"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Revisão, não ensaio: o capítulo usa o mecanismo, e essa é a leitura correta."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A16-U01: higroscopicidade esta na p. 1 impressa (PDF p. 3). Citar pela impressa, nunca pelo PDF."
+  ]
+ }
+}

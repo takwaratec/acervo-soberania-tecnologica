@@ -1,0 +1,80 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A24_Dolci_Carvalho_2020_Vila_Velha",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "5424b8462c8c50ea5cf2b1810874835b0c5a4c2d80ccfef2710f9f4314da7d9c",
+  "texto_extraido_sha256": "1c87718e053d60efb4e296de494eb6781bfbc6373935380ed5a7689921c3506c",
+  "extracao": "fitz/PyMuPDF, pagina a pagina, 2026-12-07",
+  "paginas": 9
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "unidades": [
+  {
+   "id": "A24-U01",
+   "pagina": 913,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Resultados",
+   "texto_fonte": "84% para o número de colmos, 92% em área basal, 91% em volume e 90% em biomassa. Nas áreas onde não foram realizadas quaisquer intervenções houve um aumento em todos os parâmetros utilizados para avaliar a qualidade dos tratamentos aplicados, totalizando um acréscimo de 10% no número de colmos distribuídos na área, 35% em área basal, 43%",
+   "papel_semantico": "RESULTADO_DO_EXPERIMENTO",
+   "sujeito": "autores",
+   "verbo": "comprovam",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "redução média por variável",
+    "valores": [
+     84,
+     92,
+     91,
+     90
+    ],
+    "unidade": "%",
+    "denominador": null,
+    "periodo": "120 dias",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Os quatro percentuais, p. 913 impressa (PDF p. 7)."
+  },
+  {
+   "id": "A24-U02",
+   "pagina": 907,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Resumo",
+   "texto_fonte": "não foram suficientes para erradicar a espécie. Palavras-chave: Bambu dourado; Unidade de conservação; Espécie exótica invasora Abstract The objective was to evaluate the effects of the different trea",
+   "papel_semantico": "SINTESE_DOS_AUTORES",
+   "sujeito": "autores",
+   "verbo": "concluiu-se",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "conclusão sobre erradicação",
+    "valores": [
+     "não foram suficientes para erradicar a espécie"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A frase que sustenta o argumento: reduz 90% e NÃO erradica. Resumo, p. 907."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A24-U02: 'não foram suficientes para erradicar' está no resumo, p. 907."
+  ]
+ }
+}

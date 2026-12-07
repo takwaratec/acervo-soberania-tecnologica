@@ -1,0 +1,111 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A26_Brasil_2011_Lei_12484_PNMCB",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": null,
+  "html_sha256": "623a404d59aaa2f9e4c76b91aabd10227a18cc5c879e386cc8514b10f9c8a26f",
+  "texto_extraido_sha256": "deb9654b8e51b9426d4de5bcc889dae3ae2e93f3200b90cbed991464877759c6",
+  "extracao": "HTML oficial (planalto.gov.br), decodificado em latin-1, tags removidas, 2026-12-07",
+  "paginas": null,
+  "nota_de_paginacao": "documento HTML, sem paginação: a citação entra pelo ARTIGO, nunca pela página."
+ },
+ "nota_de_modelo": "Unidade de documento legal: ancora pelo artigo. texto_fonte e literal do texto oficial.",
+ "unidades": [
+  {
+   "id": "A26-U01",
+   "pagina": null,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Art. 2º — incentivos",
+   "texto_fonte": "Art. 2º Os incentivos a que se refere o art. 1º desta Lei destinam-se ao manejo sustentado das formações nativas e ao cultivo de bambu voltado para a produção de colmos, para a extração de brotos e obtenção de serviços ambientais, bem como à valorização desse ativo ambiental como instrumento de promoção de desenvolvimento socioeconômico regional. Art. 3º São diretrizes da PNMCB: I - a valorização do bambu como produto agro-silvo-cultural capaz de suprir necessidades ecológicas, econômicas, sociais e culturais; II -",
+   "papel_semantico": "NORMA",
+   "sujeito": "União",
+   "verbo": "destinam-se",
+   "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
+   "valor_tipado": {
+    "variavel": "destinação dos incentivos",
+    "valores": [
+     "manejo sustentado das formações nativas",
+     "cultivo de bambu",
+     "obtenção de serviços ambientais"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Literal do art. 2º. Destina incentivo ao manejo das formações NATIVAS e a serviços ambientais — é o que o capítulo usa."
+  },
+  {
+   "id": "A26-U02",
+   "pagina": null,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Art. 3º, III — diretrizes",
+   "texto_fonte": "III - o desenvolvimento de polos de manejo sustentado, cultivo e de beneficiamento de bambu, em especial nas regiões de maior ocorrência de estoques naturais do vegetal, em regiões cuja produção agrícola baseia-se em unidades familiares de produção e no entorno de centros geradores de tecnologias aplicáveis ao produto. Art. 4º São instrumentos da PNMCB: I - crédito rural sob condições favorecidas, em especial no que se refere a taxas de juros e prazos de pagamento; II - assis",
+   "papel_semantico": "NORMA",
+   "sujeito": "União",
+   "verbo": "(diretriz)",
+   "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
+   "valor_tipado": {
+    "variavel": "critério de localização dos polos",
+    "valores": [
+     "regiões de maior ocorrência de estoques naturais",
+     "unidades familiares de produção",
+     "entorno de centros geradores de tecnologia"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Diretriz literal: polos onde o ESTOQUE NATURAL existe, em regiões de agricultura familiar. Sustenta a tese do estoque existente."
+  },
+  {
+   "id": "A26-U03",
+   "pagina": null,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Conferência de ausência",
+   "texto_fonte": "Art. 2º Os incentivos a que se refere o art. 1º desta Lei destinam-se ao manejo sustentado das formações nativas e ao cultivo de bambu voltado para a produção de colmos, para a extração de brotos e obtenção de serviços ambientais, bem como à valorização desse ativo ambiental como instrumento de promoção de desenvolvimento socioeconômico regional. Art. 3º São diretrizes da PNMCB: I - a valorização do bambu como produto agro-silvo-cultural capaz de suprir necessidades ecológicas, econômicas, sociais e culturais; II -",
+   "papel_semantico": "AUSENCIA_DECLARADA",
+   "sujeito": "texto legal",
+   "verbo": "não consta",
+   "modalidade": "AUSENCIA_NA_FONTE",
+   "valor_tipado": {
+    "variavel": "palavra 'monocultura'",
+    "valores": [
+     "ausente do texto da lei"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Verificado: a lei não usa 'monocultura' em nenhum artigo. O capítulo declara isso explicitamente, e a declaração é fiel."
+  }
+ ],
+ "resumo": {
+  "total": 3,
+  "por_decisao": {
+   "PASS": 3
+  },
+  "achados_criticos": [
+   "A26-U03: a palavra 'monocultura' NÃO aparece na lei — a declaração do capítulo é fiel.",
+   "A26-U01: incentivo ao manejo de formações NATIVAS e a serviços ambientais, literal."
+  ]
+ }
+}

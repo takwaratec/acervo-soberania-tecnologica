@@ -403,6 +403,66 @@
    "path": "docs/analyses/cupulas-geodesicas/unidades/A14.unidades.json",
    "papel": "UNIDADES — Rusinque 2009, 4 unidades",
    "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A15.unidades.json",
+   "papel": "UNIDADES — Seixas 2024",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A16.unidades.json",
+   "papel": "UNIDADES — Lao 2021",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A17.unidades.json",
+   "papel": "UNIDADES — Torres 2019",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A18.unidades.json",
+   "papel": "UNIDADES — Abanoz 2025",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A19.unidades.json",
+   "papel": "UNIDADES — Melo 2014",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A20.unidades.json",
+   "papel": "UNIDADES — Sasahara 2025",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A21.unidades.json",
+   "papel": "UNIDADES — Torres 2021",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A22.unidades.json",
+   "papel": "UNIDADES — Harries/ISO 22156",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A23.unidades.json",
+   "papel": "UNIDADES — Portaria IAP",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A24.unidades.json",
+   "papel": "UNIDADES — Vila Velha",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A25.unidades.json",
+   "papel": "UNIDADES — Embrapa 2017",
+   "no_repositorio": true
+  },
+  {
+   "path": "docs/analyses/cupulas-geodesicas/unidades/A26.unidades.json",
+   "papel": "UNIDADES — Lei 12.484",
+   "no_repositorio": true
   }
  ],
  "registros": [
@@ -544,6 +604,11 @@
     "id": "F26",
     "status": "corrigido nesta rodada",
     "descricao": "O PARECER_TECO_ESCOPO_DA_REGUA_20261206.md foi publicado em 90f129a0 sem front matter, e o validador varre os 632 .md da arvore, derrubando o validate de todas as branches abertas (PR 220, frente BAMBU-SCIENCE). Front matter acrescentado, corpo intacto, commit de origem 90f129a0 referenciado no campo objeto. validate_frontmatter: Erros 0."
+   },
+   {
+    "id": "F25",
+    "status": "corrigido nesta rodada",
+    "descricao": "A extracao das treze obras restantes derrubou quatro erros proprios: (1) Sasahara citava 1,72 ± 0,35 MPa, número de estudo de terceiro citado na revisão e não do autor, cujo dado próprio é 0,59 → 2,17 MPa (Tabela 4, p. 11); (2) Harries citava 48,5% e 14% sob ISO 12122-5, e nenhum dos dois consta do manual, que fixa percentil 5 com 75% de confiança; (3) Abanoz estava citado p. 264 e o trecho é p. 265; (4) Lao foi 'corrigido' para p. 2 e a higroscopicidade está na p. 1 impressa. Todos corrigidos. A ancoragem RESCK 2025 foi retirada por decisão do soberano."
    }
   ]
  }

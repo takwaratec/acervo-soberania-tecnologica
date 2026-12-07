@@ -1,0 +1,80 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A19_Melo_2014_LILD_Estruturas_Autoportantes",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "cca2f3b515fbb3a40747e487f0446a31cbd51e6c63939ece295d49761ee234ac",
+  "texto_extraido_sha256": "a3db74bceedfcbdff9810da691e857ea2b3623fabff62794963e137e9e7c3baf",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 5
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "unidades": [
+  {
+   "id": "A19-U01",
+   "pagina": 86,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Stand de exposición — domo tensado",
+   "texto_fonte": "8 metros de diámetro por 3,8 metros de altura. El objetivo fue crear una sala totalmente oscura que se debía montar en diversas localidades de la ciudad de Río de Janeiro para realizar determina- dos experimentos públicos (fig. 5). Gracias a esta oportunidad se pueden conocer las posibilidades prácticas de este tipo de estructura: rapidez y facili- dad de montaje, desmontaje y almace- namiento; posibilidad de transpo",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores",
+   "verbo": "realizó",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "geometria do domo de 2000",
+    "valores": [
+     8,
+     3.8
+    ],
+    "unidade": "m",
+    "denominador": null,
+    "periodo": "~2000",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Confere: 8 m de diâmetro por 3,8 m de altura, em Phyllostachys aurea, por volta de 2000."
+  },
+  {
+   "id": "A19-U02",
+   "pagina": 88,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "OBJETOS EN MEDIO SITUACIONAL",
+   "texto_fonte": "36 piezas iguales (Ripper, Campos y Correia de Melo, 2012). OBJETOS EN MEDIO SITUACIONAL En este punto se presentan algunos objetos que están en fase de experimen- tación en el medio situacional, es decir, en el laboratorio. Se están desarrollando los aspectos técnicos, matemáticos y mecánicos de acuerdo a necesidades pre- establecidas que, posteriormente cuando sean accionadas por el medio cultural, volverán con inf",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores",
+   "verbo": "redujo",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "contagem de peças antes e depois",
+    "valores": [
+     96,
+     6,
+     36
+    ],
+    "unidade": "peças; m",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Confere: 96 peças de seis tamanhos foram substituídas por 36 peças iguais, usando os bambus de 6 m inteiros. Página impressa 88 (PDF p. 4)."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A19-U02: 96 peças de seis tamanhos → 36 peças iguais, com colmos de 6 m inteiros. A decisão de não cortar está na p. 88."
+  ]
+ }
+}

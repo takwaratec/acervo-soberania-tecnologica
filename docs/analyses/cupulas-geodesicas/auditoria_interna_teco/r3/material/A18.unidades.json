@@ -1,0 +1,80 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A18_Abanoz_2025_Bamboo_Dome_Digital",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "2d50fd771d9b35bf714db2e877f73ca57677ed748bc536309b774dc7bada1727",
+  "texto_extraido_sha256": "81847da2547d304e07220834a4f532e8f214f72646ae65f1eafe266d12ebdba8",
+  "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
+  "paginas": 7
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "unidades": [
+  {
+   "id": "A18-U01",
+   "pagina": 265,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "2.2 Material choice and design process",
+   "texto_fonte": "galvanise sheets (t=1.5 mm). the flexible structure of the steel allows the connector to take shape in the x,y,z plane. It was also considered how digital fabrication could be integrated into the design of a sustainable building; in this context, several alternative connection details were modelled using Rhino, a parametric design tool. T",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores",
+   "verbo": "são feitos",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "conectores e espessura da chapa",
+    "valores": [
+     "chapa de aço galvanizado",
+     "t = 1,5 mm",
+     "toma forma nos eixos x, y, z"
+    ],
+    "unidade": "mm",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Confere o mecanismo: a flexibilidade vem da chapa, e ela se conforma nos três eixos. Página impressa 265 (PDF p. 4); o capítulo citava 264 e foi corrigido."
+  },
+  {
+   "id": "A18-U02",
+   "pagina": 265,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "2.2 Material choice",
+   "texto_fonte": "diameter of approximately 5-6 cm were preferred as the main construction material for the project. This choice was preferred both for the sustainable nature of the material and for its lightweight yet durable structure to meet the structural requirements. The",
+   "papel_semantico": "DADO_DE_PROJETO",
+   "sujeito": "autores",
+   "verbo": "foram preferidos",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "diâmetro dos colmos usados",
+    "valores": [
+     5,
+     6
+    ],
+    "unidade": "cm",
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Colmos de 5 a 6 cm — escala de vara inteira, não de modelo reduzido."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A18-U01: página impressa 265, não 264. Corrigido no capítulo."
+  ]
+ }
+}

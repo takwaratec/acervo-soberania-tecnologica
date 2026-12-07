@@ -1,0 +1,80 @@
+{
+ "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
+ "ficha_id": "FICHA_A23_Portaria_IAP_125_2009",
+ "gaveta": "cupulas-geodesicas",
+ "fonte": {
+  "pdf_sha256": "0689cffac9119887d81af6cd4f1cda34fe889b64d5d9c7dea043f5e119119c9a",
+  "texto_extraido_sha256": "6258085188c83f00ec8424eb4cbad98dd04ffee53b59f98710bb4263c9090999",
+  "extracao": "fitz/PyMuPDF, pagina a pagina, 2026-12-07",
+  "paginas": 15
+ },
+ "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "unidades": [
+  {
+   "id": "A23-U01",
+   "pagina": 3,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Art. 3o — categorias",
+   "texto_fonte": "Categoria I – espécies que não devem ser cultivadas ou criadas ficando seu uso em qualquer uma das formas não permitido; Categoria II - espécies utilizadas em sistema de produção e com valor comercial, que podem ser criadas ou cultivadas em condições controladas sob regulamentação específica; Parágrafo único – O IAP poderá permitir a criação ou cultivo de espécies exóticas invasoras constantes dos",
+   "papel_semantico": "NORMA",
+   "sujeito": "IAP",
+   "verbo": "enquadradas",
+   "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
+   "valor_tipado": {
+    "variavel": "definição da Categoria I",
+    "valores": [
+     "não devem ser cultivadas ou criadas",
+     "uso em qualquer forma não permitido"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Literal do art. 3o. É a vedação que o capítulo cita."
+  },
+  {
+   "id": "A23-U02",
+   "pagina": 8,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Anexo 1 — lista de espécies",
+   "texto_fonte": "Phyllostachys aurea Carr. ex A.& C. Rivi're bambu-dourado Floresta Ombrófila Mista, Savana, Estepe I Poaceae Urochloa decumbens Stapf. braquiária Floresta Ombrófila Densa; Estepe Gramíneo-Lenhosa II Poaceae Urochloa spp. braquiária Todos os ambientes terrestres II Poaceae Urochloa subquadripara (Tri",
+   "papel_semantico": "NORMA",
+   "sujeito": "IAP (anexo)",
+   "verbo": "(tabelado)",
+   "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
+   "valor_tipado": {
+    "variavel": "enquadramento da espécie",
+    "valores": [
+     "Phyllostachys aurea",
+     "bambu-dourado",
+     "Categoria I"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Anexo 1, p. 8: nome popular bambu-dourado, Categoria I. Confere."
+  }
+ ],
+ "resumo": {
+  "total": 2,
+  "por_decisao": {
+   "PASS": 2
+  },
+  "achados_criticos": [
+   "A23-U02: enquadramento no Anexo 1, p. 8, com 'bambu-dourado'."
+  ]
+ }
+}

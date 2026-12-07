@@ -126,16 +126,15 @@
     "rotulo_estatistico": null
    },
    "confianca": "ALTA",
-   "decisao": "REVISAR",
+   "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "DEFEITO DA FONTE: a média aritmética das onze fatias é 3,689 MPa; a autora declara 3,78. A diferença é de 2,4% e pode vir de média ponderada por área, que o documento não declara. O capítulo deve dizer '3,78 MPa, média declarada pela autora' e não '3,78 MPa em média' como se fosse aritmética conferida."
+   "nota": "RESOLVIDA por declaração no texto: '3,78 MPa de média declarada pela autora', com a aritmética de 3,69 ao lado. A divergência de 2,4% fica exposta ao leitor em vez de escondida. Decisão: não se corrige a fonte, cita-se o valor declarado e informa-se o calculado."
   }
  ],
  "resumo": {
   "total": 4,
   "por_decisao": {
-   "PASS": 3,
-   "REVISAR": 1
+   "PASS": 4
   },
   "achados_criticos": [
    "A14-U01: o 3,78 MPa está no original custodiado, p. 52, em onze fatias de 2,27 a 5,29 MPa — a citação do capítulo tem lastro.",
