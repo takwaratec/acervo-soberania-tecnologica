@@ -1,0 +1,13 @@
+diff --git a/INVENTARIO_ACERVO.json b/INVENTARIO_ACERVO.json
+index a816f55b..3805869f 100644
+--- a/INVENTARIO_ACERVO.json
++++ b/INVENTARIO_ACERVO.json
+@@ -4862,7 +4862,7 @@
+       "declared_type": "ficha-academica"
+     },
+     {
+-      "path": "docs/analyses/reforma-agraria-agrofloresta/siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.md",
++      "path": "docs/analyses/reforma-agraria-agrofloresta/siliprandi-2009-mulheres-agroecologia-resumo-rbagroecologia.md",
+       "group": "analyses",
+       "bytes": 2927,
+       "sections": [

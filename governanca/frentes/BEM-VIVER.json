@@ -1,0 +1,78 @@
+{
+ "front": "BEM-VIVER",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/bem-viver/**",
+  "_privado/governanca-operacional/extracoes/bem-viver/**",
+  "_privado/fontes-documentais/bem-viver/**"
+ ],
+ "escopo_declarado_e_nao_medido": [
+  {
+   "caminho": "TakwaraTec-Acervo-Web/src/pages/bem-viver.astro",
+   "motivo": "a frente herdada vive em outro repositorio (Acervo Web), com 39.696 caracteres de percurso editorial e 11 fontes listadas; o repo desta frente e o acervo e o runner exige que todo caminho do write_scope seja gaveta ou custodia privada. O percurso do site nao migra para o acervo: ele e a origem da lista de fontes, e o que migra e o corpus custodiado e as fichas."
+  }
+ ],
+ "nome_humano": "Bem Viver — Sumak Kawsay, Suma Qamaña, Buen Vivir e Vivir Bien",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-06T00:00:00Z",
+ "reativada_por": "HERMES",
+ "topico": "telegram-14682",
+ "nota": "Reativacao de frente herdada por ordem do soberano em 2026-12-06: 'reativar a Frente Bem Viver no lider da R4 e assumir a autoria, assumir o comando dela com o registro no Klein'. A frente nao existia em governanca/frentes: foi localizada em TakwaraTec-Acervo-Web/src/pages/bem-viver.astro, percurso transversal do site com 12 secoes e 11 fontes identificadas, nunca migrado para o acervo de fichas. Objeto: a familia de conceitos andino-amazonica (Sumak Kawsay kichwa, Suma Qamana aimara) e suas traducoes constitucionais (Buen Vivir equatoriano, Vivir Bien boliviano), com a genealogia de Hidalgo-Capitan e Cubillo-Guevara, o Plan Amazanga da OPIP de 1992 e a primeira aparicao editorial com Viteri Gualinga em 1994. ETAPA VIGENTE: custodia e fichamento do nucleo, que ja ocorreu para quatro obras. LIMITE DECLARADO: a frente se abre como parte do corpus analitico da soberania social, por decisao do soberano de que os tres nucleos (povos indigenas, bem viver e reforma agraria) forma um corpus so.",
+ "autoridade": "Hermes assume o comando da frente por decisao do soberano; o registro e a declaracao de autoria",
+ "estado": "ABERTA",
+ "corpus_custodiado_nesta_abertura": [
+  {
+   "arquivo": "equador-constitucion-2008-arts71-74.pdf",
+   "bytes": 68807,
+   "sha256": "92c3e7458bb1ee",
+   "nota": "Constituicao do Equador 2008, arts. 71-74, Direitos da Natureza, bilingue",
+   "ficha": "docs/analyses/bem-viver/equador-2008-direitos-da-natureza.md"
+  },
+  {
+   "arquivo": "bolivia-constitucion-2009-oea.pdf",
+   "bytes": 625500,
+   "sha256": "1f28d9e8c46eff",
+   "nota": "Constituicao Politica do Estado boliviano 2009, integral, OEA",
+   "ficha": "docs/analyses/bem-viver/bolivia-2009-vivir-bien.md"
+  },
+  {
+   "arquivo": "gudynas-buen-vivir-vocabulario.pdf",
+   "bytes": 201521,
+   "sha256": "743e0b9172e647",
+   "nota": "Gudynas 2015, verbete Buen Vivir, Dicionario do Decrescimento",
+   "ficha": "docs/analyses/bem-viver/gudynas-2015-buen-vivir-verbete.md"
+  },
+  {
+   "arquivo": "gudynas-entrevista-extractivismo-pleyade16.pdf",
+   "bytes": 767883,
+   "sha256": "f176e2e8b13df7",
+   "nota": "Gudynas 2016, entrevista Ple yade 18, pp. 269-288",
+   "ficha": null
+  }
+ ],
+ "fontes_pendentes": [
+  "Constituicao do Equador integral (a custodia atual e extrato bilingue dos arts. 71-74)",
+  "Acosta, Buen Vivir e pos-extrativismo",
+  "Hidalgo-Capitan e Cubillo-Guevara, genealogia do Sumak Kawsay",
+  "Macas, formulacao politica na CONAIE",
+  "Viteri Gualinga 1994, primeira aparicao editorial"
+ ],
+ "criterio_terminal": [
+  {
+   "id": "C1",
+   "descricao": "as 11 fontes listadas no percurso do Acervo Web classificadas uma a uma como custodiada, sem via aberta ou regiao de referencia declarada",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C2",
+   "descricao": "ficha por obra custodiada, com ancora conferida contra o binario",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C3",
+   "descricao": "estado da arte da frente escrito sobre o corpus custodiado, com a distincao dos tres usos de Bem Viver declarada no corpo",
+   "satisfeito_por": "EXECUTOR"
+  }
+ ],
+ "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e REFORMA-AGRARIA. Nao e frente autonoma: e nucleo do mesmo corpus."
+}

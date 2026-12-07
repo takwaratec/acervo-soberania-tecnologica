@@ -1,0 +1,51 @@
+{
+ "front": "REFORMA-AGRARIA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/reforma-agraria-agrofloresta/**",
+  "_privado/governanca-operacional/extracoes/reforma-agraria/**",
+  "_privado/fontes-documentais/reforma-agraria/**"
+ ],
+ "nome_humano": "Reforma agrária, acampamentos e a parcela sem crédito",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-06T00:00:00Z",
+ "reativada_por": "HERMES",
+ "topico": "telegram-14682",
+ "nota": "Reativacao de frente herdada por ordem do soberano em 2026-12-06. A gaveta reforma-agraria-agrofloresta existe com 71 arquivos, sendo 64 fichas: 53 ficha-academica, 11 ficha-cientifica, 2 documento-institucional, 1 estado-da-arte, 3 estado-da-arte-com-agenda, 1 indice. Objeto declarado pelo soberano: a situacao dos sem-terra, os acampamentos em habitação precária sob lona, e a parcela que recebeu o lote e nao tem fonte de financiamento nem para a habitação nem para o negocio. RECORTE: o eixo social trata da desigualdade e da politica publica, e nao da tecnica agroecologica; ficha sobre SAF, agroecologia ou manejo entra como componente e nao como objeto principal. LIMITE MEDIDO, e e o limite central desta reativacao: das 64 fichas, apenas 24 declaram arquivo_caminho apontando para PDF. As outras 40 sao ficha sem binario no caminho declarado e nao sustentam citacao com ancora ate serem reconciliadas. Antes de qualquer afirmacao sobre numero de familias acampadas ou sobre credito, e preciso custodiar a fonte produtora (INCRA, CPT, IBGE Censo Agropecuario, PNRA), que nao esta no corpus.",
+ "estado": "ABERTA",
+ "lacunas_declaradas": [
+  "numero de familias acampadas no Brasil nao esta no corpus; exige INCRA ou CPT custodiado",
+  "dados de credito (Pronaf, PNCF, credito instalacao) nao estao no corpus",
+  "a situacao do lote sem financiamento nao tem fonte primaria fichada",
+  "40 das 64 fichas nao tem binario no caminho declarado"
+ ],
+ "criterio_terminal": [
+  {
+   "id": "C1",
+   "descricao": "as 40 fichas sem binario reconciliadas: custodiadas ou reclassificadas como sem-custodia declarada",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C2",
+   "descricao": "fonte produtora de dado de acampamento e de credito custodiada, com numero datado e recorte",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C3",
+   "descricao": "estado da arte do nucleo escrito sobre o que tem ancora, com a lacuna declarada",
+   "satisfeito_por": "EXECUTOR"
+  }
+ ],
+ "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com POVOS-INDIGENAS e BEM-VIVER. Nao e frente autonoma: e nucleo do mesmo corpus. A gaveta ja existia; o que se reativa e o comando e o recorte.",
+ "corpus": "1 obras custodiadas nesta rodada: cpt-2024-conflitos-no-campo.pdf",
+ "corpus_custodiado_nesta_abertura": [
+  "cpt-2024-conflitos-no-campo.pdf"
+ ],
+ "custodia_drive": "CustodiaAcervo/reforma-agraria-mtcc-20261206/pdf",
+ "escopo_declarado_e_nao_medido": [
+  {
+   "caminho": "docs/analyses/reforma-agraria/**",
+   "motivo": "gaveta declarada no write_scope; o corpus efetivamente custodiado e medido roda a roda e esta listado em corpus_custodiado_nesta_abertura, nao no caminho"
+  }
+ ]
+}

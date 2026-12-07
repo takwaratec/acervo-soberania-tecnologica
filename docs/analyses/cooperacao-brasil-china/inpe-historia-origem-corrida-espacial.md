@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-institucional
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
 title: "História — A origem do INPE na corrida espacial"
 document_type: ficha-documental
@@ -12,6 +12,10 @@ documentary_status: homologada-com-restricoes
 bamboo_relevance: "sem relevância setorial para bambu — contexto institucional de C&T espacial"
 public_provenance: "Instituto Nacional de Pesquisas Espaciais. Página institucional gov.br/inpe. Publicação 29/07/2021, atualização 16/09/2021. Fonte institucional pública a confirmar."
 last_reviewed: 2026-09-11
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+motivo_escopo: "história institucional ou cooperação técnica"
+escopo_do_eixo: fora
 ---
 
 > **Restrição:** Contexto institucional apenas; sem relação com bambu ou cooperação Brasil-China em bambu.

@@ -30,6 +30,15 @@ palavras_chave:
   - extremo-sul-da-bahia
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-quintais-produtivos-assentamentos-agroecologicos/original.pdf"
+arquivo_sha256: "ec1a359e1a2faa997e828942523fc4bbc5c3151d49b96f464ff07d828a2b513e"
+arquivo_paginas: 6
+motivo_escopo: "assentamento e política pública"
+offset_paginacao: 673
+escopo_do_eixo: dentro
+paginas_impressas: "674-674 (PDF: 6 páginas)"
 ---
 
 # Ficha: Os quintais produtivos como ferramenta de fortalecimento do Projeto dos Assentamentos Agroecológicos do Extremo Sul da Bahia (Silva e Lopes, 2024)

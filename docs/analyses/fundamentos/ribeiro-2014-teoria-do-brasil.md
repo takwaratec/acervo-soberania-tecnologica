@@ -1,15 +1,30 @@
 ---
-tipo_documental: resenha-academica
+tipo_documental: ficha-academica
 titulo: Teoria do Brasil
 autores: Darcy Ribeiro
 ano: 2014
 identificador: ausente-na-fonte
 identificador_tecnico: edição institucional Biblioteca Básica Brasileira
-estado_documental: curado
-fonte_primaria: PDF integral institucional conferido
+estado_documental: em-revisao-documental
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 proveniencia: edição integral disponibilizada pela Fundação Darcy Ribeiro
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-22/darcy-teoria-brasil/original.pdf"
+arquivo_sha256: "c34c88f5f2f4c0d9d037dda611a87cda72f2864d859a700cf9f1eb17ad614062"
+arquivo_paginas: 116
+ancoras_verificadas: 7
+motivo_escopo: "interpretação da formação social brasileira"
+nota_de_ancora: "2026-12-04: leitura ancorada pelo sumario. Offset constante de 20 conferido em duas âncoras independentes (p.27 do PDF imprime 7; p.40 imprime 20). Partes conferidas: I Configuracoes historico-culturais p.7; II Formacoes socioeconomicas p.27; III Ordenacao sociopolitica p.40; IV Cultura e alienacao p.57. Subsecoes: Povos-Transplantados 11, Testemunho 15, Novos 20, Colonialismo 36, processo historico 44, cultura brasileira 65, reconstrucao cultural 73, consciencia 82."
+escopo_do_eixo: dentro
+paginas_verificadas: "7,11,15,20,27,40,57"
+offset_paginacao: 20
+paginas_impressas: "1-96 (PDF: 116 páginas)"
+nota_de_classificacao: "reclassificada de resenha-academica para ficha-academica em 2026-12-06. O texto e estudo da obra com pagina do exemplar em custodia, nao resenha de terceiro sobre ela. Natureza da evidencia conferida abrindo o PDF."
 ---
 
 # Teoria do Brasil — Darcy Ribeiro
@@ -24,7 +39,7 @@ O texto integral é disponibilizado pela [Fundação Darcy Ribeiro](https://fund
 
 ## 2. Estrutura e organização
 
-Após apresentação, prefácio e introdução, o livro organiza-se em quatro partes: configurações histórico-culturais; formações socioeconômicas; ordenação sociopolítica; e cultura e alienação. A última parte avança da distinção entre formas culturais para a reconstrução cultural e a passagem da consciência ingênua à crítica.
+Após apresentação, prefácio (de Mércio Pereira Gomes) e introdução, o livro organiza-se em quatro partes, conforme o sumário: «I – Configurações histórico-culturais» (p. 7); «II – Formações socioeconômicas» (p. 27); «III – Ordenação sociopolítica» (p. 40); «IV – Cultura e alienação» (p. 57). A última parte avança da distinção entre formas culturais para a reconstrução cultural e a passagem da consciência ingênua à crítica.
 
 ## 3. Problema e perguntas de pesquisa
 

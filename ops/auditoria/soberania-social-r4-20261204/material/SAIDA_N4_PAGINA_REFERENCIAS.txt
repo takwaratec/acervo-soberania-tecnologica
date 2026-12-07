@@ -1,0 +1,4 @@
+pares obra/página: 76 · provados: 75 · falhas: 1
+  FALHA Joyce e Santos 2009 p. 99: PAGINA_DE_REFERENCIAS
+escrito /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/docs/analyses/soberania-social/PROVA_CITACOES.json
+rc=1

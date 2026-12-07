@@ -1,0 +1,1176 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a242d0-d04d-7861-890d-c37b361bfd9f
+--------
+user
+# CONFERÊNCIA 2 — só o que ficou aberto
+
+Rodada anterior: `FURO_1..10`. Resultado: 6 `RESOLVIDO`, 3 `PARCIAL`, 1 `NAO_RESOLVIDO` (`FURO_8`,
+fail-open). **As três parciais e o não-resolvido tinham a mesma causa, e ela é minha: empacotamento.**
+
+Eu endureci o portão no repositório e **copiei para `material/` a versão anterior**, já empacotada. Você
+auditou a cópia certa de um arquivo errado, e o achado era procedente. O mesmo vale para o `ESCOPO_DA_PR.md`,
+que eu citei e não coloquei no pacote, e para o `BRIEF.md`, que continua afirmando «superconjunto».
+
+Antes de qualquer coisa, rode:
+
+```
+python3 conferir_pacote.py
+```
+
+Ele falha quando uma cópia diverge do original, quando um objeto publicado diverge, e quando o instrumento
+não implementa a conferência de linha. `rc=0` significa que o que está em `material/` **é** o que está no
+repositório publicado. Eu rodei: `PACOTE CONFERE — 9 copias identicas, 3 objetos publicados conferidos`.
+
+Não reabra o resto. Só estes quatro:
+
+---
+
+## FURO_2 — Rousseau: a frase do BRIEF · era `PARCIAL`
+
+**Corrigido por emenda, não por reescrita.** `EMENDA_BRIEF.md` retifica a frase «a de 04/12 é superconjunto» e
+dá a redação correta: mesmo conjunto de 792 números distintos, com uma âncora trocada — `l.236` → `l.290` — e a
+troca é a favor de 04/12, porque l.290 diz «le Souverain n'est jamais en droit de charger un sujet plus qu'un
+autre».
+
+O `BRIEF.md` auditado **não foi alterado** — o sha256 dele continua o mesmo da primeira rodada, de propósito.
+Se preferir, registre que a frase original segue falsa no documento histórico e verdadeira apenas na emenda; eu
+prefiro assim a apagar o objeto auditado.
+
+O extrato do Rousseau continua fora do pacote. `NAO_VERIFICAVEL` segue sendo resposta legítima para a troca.
+
+## FURO_5 — a medida declarada × o código entregue · era `PARCIAL`
+
+Causa: cópia velha. Agora `material/portao_custodia_e_citacao.py` é o arquivo do repositório, com sha idêntico
+(`conferir_pacote.py` verifica isso e o próprio verificador procura as três marcas — `arquivo_extracao`,
+`linhas_nao_custodiadas`, `CIT_L` — e falha se não estiverem).
+
+Confira a resposta que você mesmo deu, agora contra o instrumento certo:
+`SAIDA_N1_CANONICA.txt` traz a linha `linhas de extrato medidas: 3 ficha(s) · N ciacoes de linha · M trechos
+literais conferidos contra o extrato`. Se essa linha não existir na saída, o instrumento é o errado e o achado
+volta a ser seu.
+
+## FURO_7 — nota de amostra no Rousseau · era `PARCIAL`
+
+Você apontou: `ancoras_verificadas: 3` sem dizer que é amostra. **Estava certo** e eu tinha dito que a nota
+existia. Agora existe: `material/PUBLICADO_rousseau-1762-contrato-social.md` traz `nota_de_ancora` declarando
+que as 3 são amostra de 935 citações de linha em 792 números distintos, e que o campo não afirma cobertura total.
+
+## FURO_8 — fail-open · era `NAO_RESOLVIDO`
+
+O furo que você nomeou. Duas perguntas, e a segunda é a que importa:
+
+**(a) O instrumento agora mede o que diz medir?** `material/portao_custodia_e_citacao.py` — leia o bloco
+marcado «6. LINHA_DE_EXTRATO». Ele carrega `arquivo_extracao` do front matter da ficha, confere existência de
+cada linha citada, e trata linha fora do extrato como **falha**.
+
+**(b) `linhas_nao_custodiadas` virou atalho?** Este é o meu medo e o seu achado. O que eu fiz para limitar:
+
+- só é honrado em regime **`custodia-parcial`** — em `linha-de-extrato` declarar não adianta nada;
+- a declaração **não** silencia o resto: as linhas declaradas saem da contagem de falha e o campo aparece na
+  saída (`declaradas fora da custodia: N`), então o número fica visível em vez de sumir;
+- **N3 é o controle**: a ficha canônica com a declaração removida devolve `rc=1` com 1.150 linhas fora. Ou
+  seja, a declaração é o que separa falha de silêncio — e silêncio, sem ela, não passa.
+
+Onde ele **continua** podendo ser atalho, e eu declaro: um agente mal-intencionado pode declarar
+`linhas_nao_custodiadas: "1-99999"` e o gate aceita, porque o gate verifica a aritmética, não a honestidade da
+faixa. O que impede isso não é o instrumento — é o `†` no corpo, o rebaixamento de regime e o fato de a faixa
+estar escrita na ficha, onde qualquer leitor confere. Se você achar que isso não basta, diga qual seria o
+critério mínimo verificável, porque eu não sei um que não dependa de boa-fé.
+
+**Controles atualizados, todos com o instrumento atual:** N1 `rc=0` PASS · N2 `rc=1` 809 linhas fora · N3
+`rc=1` 1.150 linhas fora.
+
+## FURO_10 — `ESCOPO_DA_PR.md` fora do pacote · era `PARCIAL`
+
+Agora está em `material/ESCOPO_DA_PR.md`, e o verificador confere que é idêntico ao do repositório. A dívida
+declarada nele (121 de 158 `.md` sem campo `frente:`) não mudou — ela é o conteúdo do achado, não um defeito de
+empacotamento.
+
+---
+
+## Resposta
+
+```
+FURO_2  = RESOLVIDO | PARCIAL | NAO_RESOLVIDO
+FURO_5  = ...
+FURO_7  = ...
+FURO_8  = ...
+VEREDITO_CONFERENCIA_2 = PASS | PARTIAL | FAIL
+ACHADOS_NOVOS = <n>   (só o que nasceu desta rodada)
+```
+
+Se o `linhas_nao_custodiadas` continuar fail-open aos seus olhos, diga na primeira linha. Esta é a última
+rodada que eu peço: se fechar, eu entrego como está, com o que ficou declarado.
+
+2026-12-04T20:48:31.467310Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+codex
+Vou começar pelo comando de integridade do pacote, como você pediu. Depois confiro somente os quatro furos abertos contra os arquivos em `material/` e os resultados do instrumento atual.
+exec
+/bin/zsh -lc 'python3 conferir_pacote.py' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+PACOTE CONFERE — 9 copias identicas ao repositorio, 3 objetos publicados conferidos, instrumento com a conferencia de linha presente.
+
+exec
+/bin/zsh -lc "pwd && rg --files -g 'AGENTS_BASE.md' -g 'AGENTS_LOCAL.md' -g 'GOVERNANCA_VERSION.yaml' -g 'REPOSITORY_PROFILE.yaml' -g 'GOVERNANCA_DOCUMENTAL.md' -g 'BRIEF.md' -g 'EMENDA_BRIEF.md' -g 'portao_custodia_e_citacao.py' -g 'SAIDA_N1_CANONICA.txt' -g 'PUBLICADO_rousseau-1762-contrato-social.md' -g 'ESCOPO_DA_PR.md' -g 'conferir_pacote.py' -g 'N1*' -g 'N2*' -g 'N3*'" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+conferir_pacote.py
+material/portao_custodia_e_citacao.py
+material/SAIDA_N1_CANONICA.txt
+material/PUBLICADO_rousseau-1762-contrato-social.md
+material/ESCOPO_DA_PR.md
+BRIEF.md
+EMENDA_BRIEF.md
+
+exec
+/bin/zsh -lc 'ls -la && ls -la .. && ls -la ../..' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+total 5056
+drwxr-xr-x  16 fabiotakwara  staff      512 Dec  4 17:48 .
+drwxr-xr-x   3 fabiotakwara  staff       96 Dec  4 17:31 ..
+-rw-r--r--   1 fabiotakwara  staff     9764 Dec  4 17:41 ACATAMENTO.md
+-rw-r--r--   1 fabiotakwara  staff     8654 Dec  4 17:32 BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     2444 Dec  4 17:46 EMENDA_BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     7422 Dec  4 17:42 FOCO_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     5305 Dec  4 17:47 FOCO_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff     2717 Dec  4 17:47 HASHES.json
+-rw-r--r--   1 fabiotakwara  staff     9776 Dec  4 17:35 PARECER.md
+-rw-r--r--   1 fabiotakwara  staff     2571 Dec  4 17:45 PARECER_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff   275027 Dec  4 17:35 TRANSCRIPT.log
+-rw-r--r--   1 fabiotakwara  staff  1166680 Dec  4 17:45 TRANSCRIPT_CONFERENCIA.log
+-rw-r--r--   1 fabiotakwara  staff     7314 Dec  4 17:48 TRANSCRIPT_CONFERENCIA_2.log
+-rw-r--r--   1 fabiotakwara  staff     4137 Dec  4 17:47 conferir_pacote.py
+-rw-r--r--   1 fabiotakwara  staff      873 Dec  4 17:32 controle_negativo.py
+drwxr-xr-x  29 fabiotakwara  staff      928 Dec  4 17:47 material
+total 0
+drwxr-xr-x   3 fabiotakwara  staff   96 Dec  4 17:31 .
+drwxr-xr-x   4 fabiotakwara  staff  128 Dec  4 17:31 ..
+drwxr-xr-x  16 fabiotakwara  staff  512 Dec  4 17:48 soberania-social-r4-20261204
+total 0
+drwxr-xr-x   4 fabiotakwara  staff   128 Dec  4 17:31 .
+drwxr-xr-x  40 fabiotakwara  staff  1280 Dec  4 17:27 ..
+drwxr-xr-x   3 fabiotakwara  staff    96 Dec  4 17:31 auditoria
+drwxr-xr-x   3 fabiotakwara  staff    96 Dec  4 17:25 command-center
+
+codex
+`conferir_pacote.py` passou com `rc=0`. Agora vou conferir a emenda e o texto histórico do BRIEF, o bloco de linha no gate e sua saída canônica, a nota de amostra publicada e o escopo empacotado; também vou verificar se há instruções de governança aplicáveis neste checkout.
+exec
+/bin/zsh -lc "find .. -type f \\( -name AGENTS_BASE.md -o -name AGENTS_LOCAL.md -o -name GOVERNANCA_VERSION.yaml -o -name REPOSITORY_PROFILE.yaml -o -name GOVERNANCA_DOCUMENTAL.md \\) -print" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+exec
+/bin/zsh -lc 'cat EMENDA_BRIEF.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+# EMENDA AO BRIEF — correção de uma frase que ficou falsa
+
+**Não reescrevi o `BRIEF.md`.** O brief é o documento que você auditou e cita sha256; corrigi-lo no lugar
+apagaria o objeto da rodada anterior. Esta emenda vale como retificação, com o endereço exato do que mudou.
+
+## O que ficou falso
+
+`BRIEF.md`, seção **A1. Rousseau 1762**, afirmava:
+
+> «a de 04/12 é superconjunto e acrescenta o front matter de custódia»
+
+**É falso. Você apontou e estava certo.** A versão de 04/12 também troca uma âncora: `l.236` → `l.290`. Não é
+superconjunto puro.
+
+## A frase correta
+
+> «a de 04/12 tem o mesmo conjunto de âncoras (792 números distintos, medidos contra o extrato) e corrige uma
+> delas: o pacto que proíbe ao Soberano onerar um súdito mais que outro está em l.290 («le Souverain n'est
+> jamais en droit de charger un sujet plus qu'un autre»), não em l.236, que trata do engajamento tácito de
+> obediência. Além disso, acrescenta o front matter de custódia.»
+
+## Por que isso não muda a conclusão, e por que eu não peço que você acredite
+
+A canonicidade do Rousseau **não** se apoia na minha palavra sobre o extrato: ela se apoia no fato de que os
+dois lados citam o mesmo conjunto de números. O que a troca muda é que uma das âncoras da versão de 03/12
+estava errada — a favor de 04/12, não contra.
+
+O extrato do Rousseau (`ROUSSEAU-1762.json`, 652 blocos) **não está neste pacote**, e eu não vou fingir que
+está. Se você quiser medir a troca, ela é verificável do lado de fora com dois números — mas o parecer pode
+registrar `NAO_VERIFICAVEL` sem que isso seja falha sua.
+
+## O que mais a emenda corrige no brief
+
+- **`matéria`**: o brief dizia que `material/` não trazia o arquivo publicado das fichas. Nesta rodada traz
+  (`PUBLICADO_<slug>.md`).
+- **`ESCOPO_DA_PR.md`**: passou a estar em `material/`. Antes não estava, e o achado 10 da primeira rodada
+  foi cobrado com razão.
+- **instrumento**: a cópia em `material/portao_custodia_e_citacao.py` era a versão **anterior** ao
+  endurecimento — defeito meu de empacotamento, e a razão do `FURO_8 = NAO_RESOLVIDO` da rodada de
+  conferência. Agora o sha256 do arquivo em `material/` é idêntico ao do arquivo publicado no repositório, e há
+  um verificador de pacote (`conferir_pacote.py`) cuja única função é falhar quando uma cópia divergir do
+  original ou quando um arquivo citado não existe no pacote.
+
+exec
+/bin/zsh -lc 'cat FOCO_CONFERENCIA_2.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+exec
+/bin/zsh -lc 'cat PARECER_CONFERENCIA.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+# CONFERÊNCIA 2 — só o que ficou aberto
+
+Rodada anterior: `FURO_1..10`. Resultado: 6 `RESOLVIDO`, 3 `PARCIAL`, 1 `NAO_RESOLVIDO` (`FURO_8`,
+fail-open). **As três parciais e o não-resolvido tinham a mesma causa, e ela é minha: empacotamento.**
+
+Eu endureci o portão no repositório e **copiei para `material/` a versão anterior**, já empacotada. Você
+auditou a cópia certa de um arquivo errado, e o achado era procedente. O mesmo vale para o `ESCOPO_DA_PR.md`,
+que eu citei e não coloquei no pacote, e para o `BRIEF.md`, que continua afirmando «superconjunto».
+
+Antes de qualquer coisa, rode:
+
+```
+python3 conferir_pacote.py
+```
+
+Ele falha quando uma cópia diverge do original, quando um objeto publicado diverge, e quando o instrumento
+não implementa a conferência de linha. `rc=0` significa que o que está em `material/` **é** o que está no
+repositório publicado. Eu rodei: `PACOTE CONFERE — 9 copias identicas, 3 objetos publicados conferidos`.
+
+Não reabra o resto. Só estes quatro:
+
+---
+
+## FURO_2 — Rousseau: a frase do BRIEF · era `PARCIAL`
+
+**Corrigido por emenda, não por reescrita.** `EMENDA_BRIEF.md` retifica a frase «a de 04/12 é superconjunto» e
+dá a redação correta: mesmo conjunto de 792 números distintos, com uma âncora trocada — `l.236` → `l.290` — e a
+troca é a favor de 04/12, porque l.290 diz «le Souverain n'est jamais en droit de charger un sujet plus qu'un
+autre».
+
+O `BRIEF.md` auditado **não foi alterado** — o sha256 dele continua o mesmo da primeira rodada, de propósito.
+Se preferir, registre que a frase original segue falsa no documento histórico e verdadeira apenas na emenda; eu
+prefiro assim a apagar o objeto auditado.
+
+O extrato do Rousseau continua fora do pacote. `NAO_VERIFICAVEL` segue sendo resposta legítima para a troca.
+
+## FURO_5 — a medida declarada × o código entregue · era `PARCIAL`
+
+Causa: cópia velha. Agora `material/portao_custodia_e_citacao.py` é o arquivo do repositório, com sha idêntico
+(`conferir_pacote.py` verifica isso e o próprio verificador procura as três marcas — `arquivo_extracao`,
+`linhas_nao_custodiadas`, `CIT_L` — e falha se não estiverem).
+
+Confira a resposta que você mesmo deu, agora contra o instrumento certo:
+`SAIDA_N1_CANONICA.txt` traz a linha `linhas de extrato medidas: 3 ficha(s) · N ciacoes de linha · M trechos
+literais conferidos contra o extrato`. Se essa linha não existir na saída, o instrumento é o errado e o achado
+volta a ser seu.
+
+## FURO_7 — nota de amostra no Rousseau · era `PARCIAL`
+
+Você apontou: `ancoras_verificadas: 3` sem dizer que é amostra. **Estava certo** e eu tinha dito que a nota
+existia. Agora existe: `material/PUBLICADO_rousseau-1762-contrato-social.md` traz `nota_de_ancora` declarando
+que as 3 são amostra de 935 citações de linha em 792 números distintos, e que o campo não afirma cobertura total.
+
+## FURO_8 — fail-open · era `NAO_RESOLVIDO`
+
+O furo que você nomeou. Duas perguntas, e a segunda é a que importa:
+
+**(a) O instrumento agora mede o que diz medir?** `material/portao_custodia_e_citacao.py` — leia o bloco
+marcado «6. LINHA_DE_EXTRATO». Ele carrega `arquivo_extracao` do front matter da ficha, confere existência de
+cada linha citada, e trata linha fora do extrato como **falha**.
+
+**(b) `linhas_nao_custodiadas` virou atalho?** Este é o meu medo e o seu achado. O que eu fiz para limitar:
+
+- só é honrado em regime **`custodia-parcial`** — em `linha-de-extrato` declarar não adianta nada;
+- a declaração **não** silencia o resto: as linhas declaradas saem da contagem de falha e o campo aparece na
+  saída (`declaradas fora da custodia: N`), então o número fica visível em vez de sumir;
+- **N3 é o controle**: a ficha canônica com a declaração removida devolve `rc=1` com 1.150 linhas fora. Ou
+  seja, a declaração é o que separa falha de silêncio — e silêncio, sem ela, não passa.
+
+Onde ele **continua** podendo ser atalho, e eu declaro: um agente mal-intencionado pode declarar
+`linhas_nao_custodiadas: "1-99999"` e o gate aceita, porque o gate verifica a aritmética, não a honestidade da
+faixa. O que impede isso não é o instrumento — é o `†` no corpo, o rebaixamento de regime e o fato de a faixa
+estar escrita na ficha, onde qualquer leitor confere. Se você achar que isso não basta, diga qual seria o
+critério mínimo verificável, porque eu não sei um que não dependa de boa-fé.
+
+**Controles atualizados, todos com o instrumento atual:** N1 `rc=0` PASS · N2 `rc=1` 809 linhas fora · N3
+`rc=1` 1.150 linhas fora.
+
+## FURO_10 — `ESCOPO_DA_PR.md` fora do pacote · era `PARCIAL`
+
+Agora está em `material/ESCOPO_DA_PR.md`, e o verificador confere que é idêntico ao do repositório. A dívida
+declarada nele (121 de 158 `.md` sem campo `frente:`) não mudou — ela é o conteúdo do achado, não um defeito de
+empacotamento.
+
+---
+
+## Resposta
+
+```
+FURO_2  = RESOLVIDO | PARCIAL | NAO_RESOLVIDO
+FURO_5  = ...
+FURO_7  = ...
+FURO_8  = ...
+VEREDITO_CONFERENCIA_2 = PASS | PARTIAL | FAIL
+ACHADOS_NOVOS = <n>   (só o que nasceu desta rodada)
+```
+
+Se o `linhas_nao_custodiadas` continuar fail-open aos seus olhos, diga na primeira linha. Esta é a última
+rodada que eu peço: se fechar, eu entrego como está, com o que ficou declarado.
+
+exec
+/bin/zsh -lc "rg -n -C 3 'superconjunto|792|l\\.236|l\\.290' BRIEF.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+FURO_1 = RESOLVIDO
+EVIDENCIA = HASHES.json: 23 valores recalculados; todos conferem. material/CONTROLE_NEGATIVO.json: cinco controles preservados.
+
+FURO_2 = PARCIAL
+EVIDENCIA = ACATAMENTO.md:31–32 corrige a descrição da PR, mas BRIEF.md:48–50 ainda afirma que 04/12 é “superconjunto”. Não recebi o extrato de Rousseau.
+
+FURO_3 = RESOLVIDO
+EVIDENCIA = ACATAMENTO.md:36–39 declara que a canonicidade do IPEA se apoia em medição do autor, não reproduzida pelo auditor.
+
+FURO_4 = RESOLVIDO
+EVIDENCIA = material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:224 ancora a abertura em l.376 e l.378; o diff mostra que l.489–491 pertencia à versão de 04/12.
+
+FURO_5 = PARCIAL
+EVIDENCIA = ACATAMENTO.md:53–61 declara a medida literal, os resultados e o falso positivo por aspas compostas ou tradução. Porém, o código entregue não implementa essa medida: material/portao_custodia_e_citacao.py:69–74 só confere a forma `l. N`.
+
+FURO_6 = RESOLVIDO
+EVIDENCIA = material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:11, 22, 28–32 declara `custodia-parcial`, 10 âncoras verificadas e as linhas não custodiadas; os campos são compatíveis.
+
+FURO_7 = PARCIAL
+EVIDENCIA = As fichas Rousseau e IPEA têm SHA-256 de 64 caracteres e `nota_sha` declara o truncamento anterior. Mas material/PUBLICADO_rousseau-1762-contrato-social.md:34 não diz que as 3 âncoras são amostra, apesar de ACATAMENTO.md:80–82 afirmar que a nota foi incluída.
+
+FURO_8 = NAO_RESOLVIDO (FAIL-OPEN)
+EVIDENCIA = material/portao_custodia_e_citacao.py:24–28, 69–74 não carrega `arquivo_extracao`, não valida linhas no extrato nem consulta `linhas_nao_custodiadas`; aceita citações de linha pela forma e contagem. `SAIDA_N1_CANONICA.txt` registra PASS, embora `SAIDA_N3_SEM_DECLARACAO.txt` registre 1.150 linhas fora do extrato. A declaração de uma faixa pode, portanto, liberar referências sem comprovar seu conteúdo.
+
+FURO_9 = RESOLVIDO
+EVIDENCIA = material/DIFF_mkdocs.patch:8–10 e material/DIFF_inventario.patch:9–10 mostram o slug 2011 removido e substituído pelo 2009; as ocorrências antigas estão apenas nas linhas removidas.
+
+FURO_10 = PARCIAL
+EVIDENCIA = ACATAMENTO.md:121–129 declara as 12 gavetas, a regra de recorte e a dívida de 121/158 arquivos sem `frente:`. Contudo, o citado `ESCOPO_DA_PR.md` não está no pacote.
+
+ACHADOS_NOVOS = 0
+VEREDITO_CONFERENCIA = FAIL
+NAO_PUDE_VER = Extratos e PDFs de Rousseau e IPEA; a versão atual do corpo da PR; `ESCOPO_DA_PR.md`; arquivos de governança exigidos que não vieram no pacote.
+ succeeded in 0ms:
+45-
+46-### A1. Rousseau 1762 — afirmo que a versão de 04/12 é a canônica
+47-
+48:Meu argumento: as duas versões têm o mesmo conjunto de âncoras (792 números de linha) e o mesmo lastro médio
+49:(0,1280); a de 04/12 é superconjunto e acrescenta o front matter de custódia (`regime_de_custodia`,
+50-`arquivo_sha256`, `arquivo_paginas`, `ancoras_verificadas`).
+51-
+52-**Teste:** no diff, conte as âncoras removidas e acrescentadas. Se a versão de 04/12 tiver removido âncora
+
+exec
+/bin/zsh -lc "rg -n -C 2 'linhas de extrato medidas|declaradas fora da custodia|N1|N2|N3|809|1\\.150' material/SAIDA_N1_CANONICA.txt" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+1:linhas de extrato medidas: 3 ficha(s) · 24587 citacoes de linha · 764 trechos literais conferidos contra o extrato
+2-  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 588 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+3-  LINHA-AVISO: soberania-social/rousseau-1755-discurso-desigualdade.md: 68 de 176 trechos literais nao localizados na linha citada (ex.: "Je conçois dans l'espèce humaine deux sortes d'inégalités : ...") — conferir a mao
+
+exec
+/bin/zsh -lc 'cat HASHES.json' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+{
+ "ARQUIVOS_DA_PR.txt": "ae833dd59e4f4035d84598a458331390a1e789c175298b7aa6fbfb2f183a3fc7",
+ "CONTROLE_NEGATIVO.json": "1e838d4b11e58b3216dc17b5d602a784b3847ae53afa0620abebeb81305d3c0e",
+ "CORPO_DA_PR.md": "792111d364ce93c4069668ccea274d29c87bb5bd2257ce449240643c8e562b0d",
+ "CUSTODIA_64.json": "6968cf37d0de5e8470828a7cd0f9bc7a2b3db9db16ecd9639494cdac103cd8df",
+ "CUSTODIA_E_CITACAO_EIXO.json": "f0b60a09b04924b3df1b5619c330bdf9340e0dba9284258b9950443370e56661",
+ "DIFF_furtado-1959-formacao-economica-do-brasil.patch": "158c520bae42cddc9432a8ddf9a77372df0ed04a59a6c06e5cf045bee054d7c8",
+ "DIFF_inventario.patch": "57fcc65959f5c143d1b727762521b8fc6e3254bea14369929d9a91f35a6675d4",
+ "DIFF_ipea-atlas-violencia-2024.patch": "8fd4337de50eeb14e79b19fab8ad7b03b9fbd9a1100c51cd2fa9d2f59c0a0ca8",
+ "DIFF_mkdocs.patch": "f4e113c1acda750f99306a75eb3e80c5787714ca42164af0c51c42decefe3b23",
+ "DIFF_rousseau-1762-contrato-social.patch": "4984675d40e057f7091e5c1580439790c981ab7798e47ff10a0bfd44943a620e",
+ "ESCOPO_DA_PR.md": "be52127195cb8edb0a2462173e5fb8c1543d83376afcdb3b30dd14ffab7afab2",
+ "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md": "59102fabd02504c743597edfb32004c187b3f611e10cbeb5e942467753081dc5",
+ "FURTADO-1959.json": "4771687aaaee7ad063a21edadf5e187da0c4718ec63a10263563032bba40f94c",
+ "PROVA_CITACOES.json": "13d5461f35b03c5dbbb25d9dde3de421554ae1cd7b1326a5c51b643f03c35525",
+ "PUBLICADO_furtado-1959-formacao-economica-do-brasil.md": "55f0457f3afd1b39ea26e664a47fd18d43fe993e29ee3e1e12555d9ee0d85663",
+ "PUBLICADO_ipea-atlas-violencia-2024.md": "d60f35c41e5f21c86a8b3b8f205086e971e1e150ef60113dd4c30a7090297485",
+ "PUBLICADO_rousseau-1762-contrato-social.md": "58474789a1ce8e2e8f32d8ed376bdb042c7aefb192c0b00216c8d4272752b006",
+ "RASTREIO_EIXO_SOCIAL.json": "81dd629de1192de0af635a02f8611f0eb128f664f51d685de9b57a130c3a380f",
+ "SAIDA_N1_CANONICA.txt": "03ce9a4b01f23f6da56d0d0047804d398f60a95eb97b5df0381aa866cdc4bd82",
+ "SAIDA_N2_CORPO_04-12.txt": "5b8bd13c57be7e379185bf26f6d03343e7fd8805ebfcac8bd87160ba8787d670",
+ "SAIDA_N3_SEM_DECLARACAO.txt": "d14e5ab4b1be1032b52193143211c7a99e0d352f550a164a18f2a9aa4029d1e4",
+ "SAIDA_REFERENCIA_PORTAO.txt": "8d5191aca0c40a314e692b309c425d14f5248007f30847f8a31bee16dd2c6bd0",
+ "VINCULO_FICHA_BINARIO.json": "72bc1f5e859c53d7f3c38449289382d5c043b5c1ac77041b971e381c63b7a907",
+ "casar_ficha_binario.py": "77b0af031821e61f52522c16db0b5106020526d8b32185c7a015d6bd94fcd83c",
+ "gerar_html_estado_da_arte_soberania.py": "ecb0fb85a9b06d5deb5fc5b5c7bf4e888aa4fd0272c418481f15f44a69873242",
+ "portao_custodia_e_citacao.py": "cd0e0454400682c9d0bd86d188d76e058e18565a38f269e88f20a76e7e587fab",
+ "rastrear_eixo_social.py": "a43905f926e299ae31d93a6e7513a1d52086dd8315e51ab8a7b6a18d07786dd6"
+}
+exec
+/bin/zsh -lc "sed -n '1,260p' material/portao_custodia_e_citacao.py" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+"""Portão de custódia e citação: sem binário provado e sem página de original, não se cita.
+
+Mede a peça contra CUSTODIA_E_CITACAO_EIXO.json e reprova quando:
+
+  1. a peça cita obra em regime SEM_BINARIO, SCAN_SEM_TEXTO ou PAGINACAO_DIVERGENTE;
+  2. a citação de obra em PAGINA_DE_ORIGINAL não usa p. N (a regra é página de original);
+  3. a citação de obra em LINHA_DE_EXTRATO não usa l. N (a exceção tem forma própria);
+  4. o localizador declarado não foi provado na página impressa — compara contra
+     PROVA_CITACOES.json, que é a evidência por token;
+  5. contagem declarada no front matter diverge do medido.
+
+Uso: python3 portao_custodia_e_citacao.py <peca.md> [--registro <saida.json>]
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+CUST = json.load(open(AQUI / "CUSTODIA_E_CITACAO_EIXO.json", encoding="utf-8"))
+REGIME = {o["obra"]: o["regime"] for o in CUST["obras"]}
+PROVA_PATH = AQUI / "PROVA_CITACOES.json"
+PROVA = json.load(open(PROVA_PATH, encoding="utf-8")) if PROVA_PATH.exists() else []
+PROVADAS = {(p["obra"], str(p["token"]), p["pagina_declarada"]) for p in PROVA
+            if p.get("estado") == "PROVADO"}
+
+TXT = Path(sys.argv[1])
+txt = TXT.read_text(encoding="utf-8")
+fm_raw, corpo = txt.split("---\n", 2)[1], txt.split("---\n", 2)[2]
+fm: dict[str, str] = {}
+for linha in fm_raw.splitlines():
+    if ":" in linha and not linha.startswith(" "):
+        k, v = linha.split(":", 1)
+        fm[k.strip()] = v.strip().strip('"')
+
+CIT = re.compile(
+    r"\((?P<autor>[A-ZÉÁÍÓÚÂÊÔÃÕÇ][\w\.\s e&]{2,28}?)\s+(?P<ano>\d{4}),\s*"
+    r"(?P<loc>(?:p\.|l\.)\s*\d+(?:\s*[–-]\s*\d+)?(?:\s*,\s*(?:p\.|l\.)\s*\d+)?)\)")
+
+falhas: list[str] = []
+citadas: set[str] = set()
+n_p = n_l = 0
+
+for m in CIT.finditer(corpo):
+    autor, ano, loc = m.group("autor").strip(), m.group("ano"), m.group("loc")
+    obra = next((o for o in REGIME if o.startswith(autor) and ano in o), None)
+    if obra is None:
+        falhas.append(f"citação de obra fora do registro: {autor} {ano}")
+        continue
+    citadas.add(obra)
+    reg = REGIME[obra]
+    if reg in ("SEM_BINARIO", "SCAN_SEM_TEXTO", "PAGINACAO_DIVERGENTE"):
+        falhas.append(f"{obra} citada, mas o regime é {reg}")
+        continue
+    if reg == "PAGINA_DE_ORIGINAL":
+        if not loc.startswith("p."):
+            falhas.append(f"{obra} é PAGINA_DE_ORIGINAL e a citação não usa p.: {loc}")
+            continue
+        n_p += 1
+        for num in re.findall(r"\d+", loc):
+            if str(autor) and (obra, str(int(num)), int(num)) in PROVADAS:
+                continue
+            if not any(p[0] == obra and p[2] == int(num) for p in PROVADAS):
+                falhas.append(f"{obra} p. {num}: página não provada em PROVA_CITACOES.json")
+    else:  # LINHA_DE_EXTRATO
+        if not loc.startswith("l."):
+            falhas.append(f"{obra} é LINHA_DE_EXTRATO e a citação não usa l.: {loc}")
+            continue
+        n_l += 1
+
+# regime de custódia declarado: frase de conferência sem arquivo é o defeito que a auditoria derruba
+PAGINAS = re.compile(r"\bp{1,2}\.\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?")
+REGIMES_LICITOS = {"pagina-de-original", "linha-de-extrato", "custodia-sem-ocr",
+                   "citacao-por-secao-xml", "sintese-sem-ancora", "custodia-parcial",
+                   "referencia-bibliografica", "citacao-encadeada-apud",
+                   "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial"}
+LINGUAGEM_DE_LEITURA = ("integral conferido", "conferido integralmente", "conferi",
+                        "lido integralmente", "leitura integral")
+# o portão mede as gavetas DESTE eixo. As demais gavetas do repositório têm as fichas
+# que ainda não passaram por esta rodada; contá-las aqui produz 111 falhas de outro eixo,
+# que nem este portão tem base para julgar (o casamento ficha-binário cobriu só o eixo social).
+GAVETAS_DO_EIXO = {
+    "politica-habitacional", "grandes-obras-amazonia", "percecao-social",
+    "avaliacao-pos-ocupacao", "bioeconomia-amazonica", "fundamentos",
+    "habitacao-social", "reforma-agraria-agrofloresta", "respaldo-academico",
+    "cooperacao-brasil-china", "soberania-social", "arquitetura-vernacular",
+}
+arquivos_ficha = sorted(f for f in (AQUI.parent).glob("*/**.md") if f.parent.name in GAVETAS_DO_EIXO)
+problemas_regime = []
+for f in arquivos_ficha:
+    try:
+        txtf = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        continue
+    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+    if not m:
+        continue
+    fmf = m.group(1)
+    reg = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+    fp = re.search(r"^fonte_primaria:\s*(.+)$", fmf, re.M)
+    # estado da arte, mapa, agenda e instrumento DESCREVEM a conferência das obras que citam;
+    # não afirmam ter lido a obra. Exigir regime deles confunde documento com ficha.
+    tipo = re.search(r"^tipo_documental:\s*(\S+)", fmf, re.M)
+    tipo_v = tipo.group(1).strip().strip('"') if tipo else ""
+    if tipo_v.startswith(("estado-da-arte", "instrumento-de-pesquisa", "indice")):
+        continue
+    if not fp:
+        continue
+    valor = fp.group(1).lower()
+    declara_leitura = any(l in valor for l in LINGUAGEM_DE_LEITURA)
+    if not declara_leitura:
+        continue
+    regime = reg.group(1).strip().strip('"') if reg else None
+    if regime is None:
+        problemas_regime.append(f"{f.parent.name}/{f.name}: afirma conferência integral sem regime_de_custodia")
+    elif regime in ("referencia-bibliografica", "citacao-encadeada-apud",
+                    "leitura-humana-exemplar-fisico", "fonte-secundaria-oficial",
+                    "sintese-sem-ancora", "custodia-parcial"):
+        problemas_regime.append(f"{f.parent.name}/{f.name}: regime {regime} não autoriza afirmar leitura integral")
+    elif regime not in REGIMES_LICITOS:
+        problemas_regime.append(f"{f.parent.name}/{f.name}: regime desconhecido ({regime})")
+
+# pagina citada acima do total do PDF exige offset de paginacao declarado.
+# Um recorte com paginacao propria e legitimo; citar p.180 num PDF de 6 paginas sem declarar
+# o deslocamento e o mesmo defeito que citar pagina inexistente.
+problemas_faixa = []
+for f in arquivos_ficha:
+    try:
+        txtf = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        continue
+    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+    if not m:
+        continue
+    fmf = m.group(1)
+    cam = re.search(r'^arquivo_caminho:\s*"?([^"\n]+)"?', fmf, re.M)
+    reg_f = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+    if not cam:
+        # regime que afirma custodia com pagina de original tem de apontar o arquivo.
+        if reg_f and reg_f.group(1) in ("pagina-de-original", "linha-de-extrato", "custodia-sem-ocr"):
+            problemas_faixa.append(
+                f"{f.parent.name}/{f.name}: regime {reg_f.group(1)} sem arquivo_caminho declarado")
+        continue
+    arq = Path(cam.group(1).strip())
+    if not arq.exists():
+        problemas_faixa.append(f"{f.parent.name}/{f.name}: arquivo_caminho declarado nao existe")
+        continue
+    pg = re.search(r"^arquivo_paginas:\s*(\d+)", fmf, re.M)
+    if pg:
+        total = int(pg.group(1))
+    else:
+        # sem arquivo_paginas declarado, medir o PDF: deixar passar faria a checagem
+        # depender de a ficha declarar o campo que se quer verificar.
+        try:
+            import pymupdf as _fitz
+            _d = _fitz.open(arq)
+            total = _d.page_count
+            _d.close()
+        except Exception:
+            problemas_faixa.append(f"{f.parent.name}/{f.name}: binario ilegivel para medir paginas")
+            continue
+    # medir so o CORPO: no front matter, "p. 589-610" e a faixa do periodico e
+    # "p. 194" pode ser a pagina da licenca — metadado, nao citacao de conteudo.
+    corpo_f = re.sub(r"^---\n.*?\n---\n", "", txtf, count=1, flags=re.S)
+    citadas_faixa = sorted({int(a) for a, b in PAGINAS.findall(corpo_f)} |
+                           {int(b) for a, b in PAGINAS.findall(corpo_f) if b})
+    # páginas de OUTRAS obras citadas dentro da ficha não pertencem a este binário e
+    # devem estar declaradas, não simplesmente ignoradas.
+    terc = re.search(r'^paginas_de_terceiros:\s*"([^"]*)"', fmf, re.M)
+    if terc:
+        for n_t in re.findall(r"\d+", terc.group(1)):
+            if int(n_t) in citadas_faixa:
+                citadas_faixa.remove(int(n_t))
+    # páginas declaradas como NÃO custodiadas (†) também saem da conta, mas só se o
+    # regime for custodia-parcial — declarar página faltante em regime de página de
+    # original seria dar nome ao atalho.
+    if reg_f and reg_f.group(1) == "custodia-parcial":
+        nc = re.search(r'^paginas_nao_custodiadas:\s*"([^"]*)"', fmf, re.M)
+        if nc:
+            for n_t in re.findall(r"\d+", nc.group(1)):
+                if int(n_t) in citadas_faixa:
+                    citadas_faixa.remove(int(n_t))
+    if citadas_faixa and max(citadas_faixa) > total:
+        off_m = re.search(r"^offset_paginacao:\s*(-?\d+)", fmf, re.M)
+        if not off_m:
+            problemas_faixa.append(
+                f"{f.parent.name}/{f.name}: cita p.{max(citadas_faixa)} num PDF de {total} paginas sem offset_paginacao declarado")
+        else:
+            # o offset tem de fechar a aritmetica: a pagina impressa existe se
+            # offset < impressa <= offset + total. Offset declarado que nao cobre
+            # a maior pagina citada e atalho para produzir PASS.
+            off = int(off_m.group(1))
+            if not (total + off >= max(citadas_faixa) >= off + 1):
+                problemas_faixa.append(
+                    f"{f.parent.name}/{f.name}: offset {off} nao fecha com a maior pagina citada "
+                    "(" + str(max(citadas_faixa)) + " num PDF de " + str(total)
+                    + " paginas; faixa valida com esse offset: " + str(off + 1) + "-" + str(off + total) + ")")
+
+# total de citações no corpo: medir e exigir (derivar, não repetir)
+if fm.get("ancoras_no_texto", "").strip() != str(n_p + n_l):
+    falhas.append(f"ancoras_no_texto={fm.get('ancoras_no_texto')} x medido={n_p + n_l}")
+
+# divisão das citadas por regime: medir e exigir
+por_regime: dict[str, set[str]] = {}
+for m in CIT.finditer(corpo):
+    autor, ano, loc = m.group("autor").strip(), m.group("ano"), m.group("loc")
+    obra = next((o for o in REGIME if o.startswith(autor) and ano in o), None)
+    if obra:
+        por_regime.setdefault(REGIME[obra], set()).add(obra)
+
+if fm.get("citadas_pagina_de_original", "").strip() != str(len(por_regime.get("PAGINA_DE_ORIGINAL", set()))):
+    falhas.append(f"citadas_pagina_de_original={fm.get('citadas_pagina_de_original')} x medido="
+                  f"{len(por_regime.get('PAGINA_DE_ORIGINAL', set()))}")
+if fm.get("citadas_linha_de_extrato", "").strip() != str(len(por_regime.get("LINHA_DE_EXTRATO", set()))):
+    falhas.append(f"citadas_linha_de_extrato={fm.get('citadas_linha_de_extrato')} x medido="
+                  f"{len(por_regime.get('LINHA_DE_EXTRATO', set()))}")
+
+# contagem declarada
+medido_com_bin = sum(1 for r in REGIME.values()
+                     if r in ("PAGINA_DE_ORIGINAL", "LINHA_DE_EXTRATO"))
+for campo, esperado in [("obras_citadas", len(citadas)),
+                        ("obras_sem_binario", sum(1 for r in REGIME.values() if r == "SEM_BINARIO")),
+                        ("obras_scan_sem_texto", sum(1 for r in REGIME.values() if r == "SCAN_SEM_TEXTO"))]:
+    if fm.get(campo, "").strip() != str(esperado):
+        falhas.append(f"{campo}={fm.get(campo)} x medido={esperado}")
+
+# ---------------------------------------------------------------------------------------
+# 6. LINHA_DE_EXTRATO: forma nao e correspondencia.
+# Ate 2026-12-04 este portao so exigia que a citacao usasse "l. N" e que a contagem
+# declarada batesse. Isso deixou passar ficha que aponta linha real para trecho que nao
+# sustenta a afirmacao — foi o defeito da versao de 04/12 do Furtado, que reescreveu 269
+# paragrafos de ancoras e recebeu PASS.
+#
+# A conferencia aqui e textual e usa o que e conferivel: o TRECHO LITERAL entre aspas.
+# Parafrase nao se mede por n-grama (fonte em frances, ficha em portugues nao compartilha
+# nenhuma palavra por construcao), e medir parafrase por semelhanca lexical acusa ficha
+# honesta. Entao: paragrafo com citacao literal e obrigado a ter o trecho na linha citada.
+# ---------------------------------------------------------------------------------------
+problemas_linha: list[str] = []
+avisos_linha: list[str] = []
+medido_linhas: dict[str, int] = {}
+medido_trechos: dict[str, tuple[int, int]] = {}
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", s)).strip()
+
+
+CIT_L = re.compile(r"\(?(?:cf\.\s*)?l\.\s?([\d,\s\u2013\u2014-]+)\)?")
+ASPA = re.compile(r"\u201c([^\u201d]{25,400})\u201d|\u00ab([^\u00bb]{25,400})\u00bb|\"([^\"]{25,400})\"")
+
+
+def _expandir(trecho: str) -> list[int]:
+    out: list[int] = []
+
+exec
+/bin/zsh -lc 'cat material/ESCOPO_DA_PR.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+titulo: "Escopo da PR: por que 158 arquivos, e por que em 12 gavetas"
+data_revisao: 2026-12-04
+responsavel_curadoria: Fabio Takwara
+frente: SOBERANIA-SOCIAL
+---
+
+# Escopo da PR
+
+A PR muda 158 arquivos de análise, mais `mkdocs.yml` e `INVENTARIO_ACERVO.json`. **Nenhum arquivo de matéria
+de outra frente entra.** A distribuição por gaveta, medida:
+
+| gaveta | arquivos |
+|---|---|
+| reforma-agraria-agrofloresta | 41 |
+| fundamentos | 19 |
+| cooperacao-brasil-china | 14 |
+| politica-habitacional | 14 |
+| bioeconomia-amazonica | 11 |
+| percecao-social | 8 |
+| avaliacao-pos-ocupacao | 4 |
+| respaldo-academico | 3 |
+| grandes-obras-amazonia | 3 |
+| habitacao-social, arquitetura-vernacular, soberania-social | o restante |
+
+## A regra de recorte, e por que ela não é a gaveta
+
+O eixo SOBERANIA-SOCIAL não é uma pasta: é um **recorte temático** — desigualdade, soberania, custódia de
+fonte e política pública no Brasil — que atravessa gavetas. Uma ficha sobre reforma agrária mora em
+`reforma-agraria-agrofloresta`; uma sobre o contrato social mora em `fundamentos`. As duas são do eixo e
+nenhuma das duas é da frente de bambu, de cúpulas ou de cobre.
+
+Ficaram **de fora** desta PR, por serem de outra frente, três arquivos de raiz que estavam no mesmo branch:
+
+- `governanca/frentes/BAMBU-SCIENCE.json`
+- `governanca/frentes/MANIFESTO.json`
+- `scripts/gerar_html_estado_da_arte_cupulas.py`
+
+## Pendência declarada: 121 fichas sem `frente:` no front matter
+
+Medido: dos 158 `.md` desta PR, **17 declaram `frente: SOBERANIA-SOCIAL` e 121 não declaram `frente` nenhuma**.
+Isso significa que o pertencimento ao eixo **não se prova pelo próprio registro** — prova-se pela gaveta e
+pelo histórico de quem escreveu (todos os 158 vêm de commits da frente). É frágil, e é dívida do corpus, não
+defeito desta PR: preencher 121 campos de metadado muda 121 fichas e merece rodada própria.
+
+Enquanto a dívida existir, a regra é a declarada aqui: **gaveta + autoria**, e qualquer arquivo cuja gaveta
+não pertença ao recorte fica fora.
+
+exec
+/bin/zsh -lc "rg -n -C 4 'nota_de_ancora|ancoras_verificadas|935|792|linha' material/PUBLICADO_rousseau-1762-contrato-social.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+5-autores: Jean-Jacques Rousseau
+6-instituicoes: ""
+7-ano: 1762
+8-identificador: edição Marc Michel Rey, Amsterdã, 1762 — sem DOI; obra em domínio público
+9:edicao_conferida: texto francês de 1762 em 794 linhas ancoradas, com sumário em l.44–159
+10:proveniencia: extrato ancorado por linha (texto_plano), 794 linhas, 652 blocos
+11-estado_documental: em-revisao-documental
+12-homologacao_automatica: "false"
+13-fonte_primaria: texto francês integral em custódia; âncora por LINHA
+14:ancoragem: linha — cada citação remete a l. NNN do texto de 1762
+15-extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra ROUSSEAU-1762
+16-cobertura: 4 de 4 livros · 48 de 48 capítulos · 4 blocos de leitura · l.3 a l.794
+17-gaveta: soberania-social
+18-frente: SOBERANIA-SOCIAL
+--
+28-nota_sha: "2026-12-04: hash publicado antes com 16 caracteres (truncado, sem declarar truncamento). Recalculado sobre o binario em custodia e agora com os 64 caracteres."
+29-arquivo_paginas: 262
+30-regime_de_custodia: pagina-de-original
+31-nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+32:ancoras_verificadas: 3
+33-paginas_verificadas: "60,83,236"
+34:nota_de_ancora: "2026-12-04: as 3 ancoras verificadas sao AMOSTRA, nao o conjunto — a ficha tem 935 citacoes de linha em 792 numeros distintos, e o conjunto foi medido contra o extrato, identico entre as duas versoes. O campo conta o que foi lido a mao; nao afirma cobertura total."
+35----
+36-
+37-# Du contrat social — Jean-Jacques Rousseau (1762)
+38-
+--
+154-**A constituição real está nos costumes.** «des mœurs, des coutumes, & sur-tout de l'opinion ; partie inconnue à nos politiques, mais de laquelle dépend le succès de toutes les autres» (l.367).
+155-
+156-## 7. Metodologia desta ficha
+157-
+158:Leitura integral em quatro blocos de linha (l.3–264, 265–442, 443–619, 620–794), com a numeração dos
+159-capítulos conferida **contra o índice publicado da obra**, não contra o extrato: **48 de 48 capítulos,
+160-nove por livro no Livro I e IV, doze no II, dezoito no III, sem lacuna e sem repetição**.
+161-
+162-Isso importa porque o extrato traz o **sumário em l.44–159**, e vários "capítulos" listados ali não têm
+--
+182-  o pacto, e Rousseau a enuncia no mesmo capítulo em que proíbe ao Soberano onerar um súdito mais que
+183-  outro (l.290);
+184-- **o capítulo do legislador é o mais frágil**: os «deuses» que dariam leis aos homens (l.316) e a
+185-  religião como instrumento (l.324–l.327) introduzem um elemento que a teoria não deduz — e Rousseau
+186:  mesmo desmonta os falsos legisladores duas linhas depois;
+187-- **truncamentos do próprio extrato**: os títulos de vários capítulos não sobreviveram à extração e foram
+188-  recuperados pelo conteúdo e pelo índice da obra, com a marca `[título não legível no bloco]` onde a
+189-  recuperação não foi possível.
+190-
+--
+223-
+224-**Bloco A** · edição Marc Michel Rey, 1762 (p. i–323) · texto em francês
+225-**Eixo:** Soberania Social — formação histórica da desigualdade e fundação da soberania
+226-**Faixa efetivamente coberta:** l.3 a l.264 · **15 capítulos** (Livre I, cap. I–IX; Livre II, cap. I)
+227:**Âncoras:** conforme a numeração DECLARADA no cabeçalho do bloco `[l.NNN]`. Todos os números de linha citados abaixo pertencem a essa numeração.
+228-
+229:> **Nota de leitura.** O bloco não é contíguo. Suas linhas 3–152 trazem apenas *front matter* (Avertissement, l.4–l.5) e o **sumário de capítulos** dos quatro livros (títulos em l.11–l.159). O **corpo integral do texto** só começa na segunda ocorrência de "LIVRE I." (l.168) e termina abruptamente em l.264, no meio do Livre II, capítulo I. Por isso todos os argumentos abaixo se apoiam nas linhas 168–264. Avertissement (l.5) e o sumário foram usados apenas como moldura, nunca como fonte de argumento.
+230-
+231----
+232-
+233-## Livre I, Chapitre I — Sujet de ce premier Livre
+--
+746-2. «Il ne doit pas fonder son jugement sur ce qu'il voit mais sur ce qu'il prévoit» (l.347) — Não deve fundar seu juízo no que vê, mas no que prevê.
+747-3. «Le choix du moment de l'institution est un des caracteres les plus surs par lesquels on peut distinguer l'œuvre du Législateur d'avec celle du Tiran» (l.349) — A escolha do momento da instituição é um dos caracteres mais seguros para distinguir a obra do Legislador da do Tirano.
+748-
+749-## Livre II, Chapitre XI — Des divers systèmes de législation
+750:**Argumento do capítulo.** Se se procura em que consiste o maior bem de todos, «on trouvera qu'il se réduit à ces deux objets principaux, la liberté, & l'égalité» (l.355). As razões são dadas em uma linha cada: a liberdade, «parce que toute dépendance particuliere est autant de force ôtée au corps de l'Etat»; a igualdade, «parce que la liberté ne peut subsister sans elle» (l.355).
+751-
+752-A definição de igualdade é o ponto mais mal lido da obra, e Rousseau a fecha com precisão: não que os graus de poder e riqueza sejam absolutamente os mesmos, mas que, quanto ao poder, ele esteja abaixo de toda violência e só se exerça em virtude do posto e das leis; e quanto à riqueza, «que nul citoyen ne soit assez opulent pour en pouvoir acheter un autre, & nul assez pauvre pour être contraint de se vendre» (l.356). O que supõe, dos grandes, moderação de bens e de crédito, e dos pequenos, moderação de avareza e cobiça (l.356).
+753-
+754-E a réplica ao realismo político: «cette égalité, disent-ils, est une chimere de spéculation qui ne peut exister dans la pratique». A resposta é a frase que funda a política redistributiva moderna: «c'est précisément parce que la force des choses tend toujours à détruire l'égalité, que la force de la législation doit toujours tendre à la maintenir» (l.357).
+--
+856-Se existisse, exigiria condições que Rousseau enumera: «premierement, un État très petit où le peuple soit facile à rassembler»; «une grande simplicité de mœurs»; «beaucoup d'égalité dans les rangs & dans les fortunes»; «enfin peu ou point de luxe» — porque o luxo «corrompt à la fois le riche & le pauvre, l'un par la possession l'autre par la convoitise» (l.433).
+857-
+858-Vem então a nota sobre Montesquieu, e Rousseau a faz com respeito e sem concessão: «un Auteur célebre a donné la vertu pour principe à la République» (l.434); mas, «faute d'avoir fait les distinctions nécessaires, ce beau génie a manqué souvent de justesse, quelquefois de clarté» — não viu que, sendo a autoridade soberana em toda parte a mesma, o mesmo princípio deve vigorar em todo Estado bem constituído, «plus ou moins, il est vrai, selon la forme du Gouvernement» (l.434).
+859-
+860:O fecho é duplo. Primeiro a advertência: não há governo tão sujeito a guerras civis quanto o democrático, «parce qu'il n'y en a aucun qui tende si fortement & si continuellement à changer de forme» (l.435) — e cita o palatino polonês: «Malo periculosam libertatem quam quietum servitium» (l.435). Depois a frase que resume a obra inteira em uma linha: «s'il y avoit un peuple de Dieux, il se gouverneroit Démocratiquement. Un Gouvernement si parfait ne convient pas à des hommes» (l.436).
+861-
+862-**Categorias e conceitos mobilizados.** separação entre legislativo e executivo; corrupção do legislador; democracia como limite; condições da democracia; princípio do governo (virtude); liberdade perigosa × servidão tranquila.
+863-
+864-**Achados com âncora.** A união de legislativo e executivo produz «un Gouvernement sans Gouvernement» (l.429). A corrupção do legislador é pior que o abuso da lei pelo governo (l.430). A democracia verdadeira nunca existiu nem existirá (l.431). Rousseau corrige Montesquieu explicitamente, e o faz nomeando-o (l.434).
+--
+874-Rousseau apresenta então a aristocracia como forma **histórica** antes de ser forma classificatória. «Les premieres sociétés se gouvernerent aristocratiquement»: os chefes de família deliberavam entre si os negócios públicos, e os jovens cediam sem pena à autoridade da experiência — daí os nomes de sacerdotes, anciãos, senado, gerontes (l.440). E o exemplo etnográfico: «les sauvages de l'amérique septentrionale se gouvernent encore ainsi de nos jours, & sont très bien gouvernés» (l.440).
+875-
+876-A transformação é a da desigualdade: «à mésure que l'inégalité d'institution l'emporta sur l'inégalité naturelle, la richesse ou la puissance fut préférée à l'âge, & l'Aristocratie devint élective» (l.441). Depois, transmitido o poder com os bens do paio aos filhos, «rendant les familles patriciennes, rendit le Gouvernement héréditaire, & l'on vit des Sénateurs de vingt ans» (l.441).
+877-
+878:A tipologia final é de três aristocracias: «naturelle, élective, héréditaire» — e o julgamento vem na mesma linha: «la premiere ne convient qu'à des peuples simples ; la troisieme est le pire de tous les Gouvernemens. La deuxieme est le meilleur : c'est l'Aristocratie proprement dite» (l.442).
+879-
+880-**Limite declarado desta seção.** O capítulo **não está completo neste bloco**: o texto termina em l.442, na classificação das três aristocracias. A discussão que Rousseau faz em seguida — sobre a aristocracia eletiva, a proporção entre governantes e governados e a assembleia — está fora da faixa lida. O que se afirma aqui é só o que o trecho sustenta.
+881-
+882-**Categorias e conceitos mobilizados.** duas vontades gerais; aristocracia natural, eletiva, hereditária; desigualdade de instituição × desigualdade natural; gerontocracia; degeneração por herança.
+--
+893-## Bloco C · Livre III (cap. VI–XVIII) e Livre IV (cap. I–III)
+894-
+895-**Recorte.** O bloco abre no meio do Livre III: as âncoras l.443–l.448 ainda pertencem ao Chapitre V (aristocracia eletiva, sua defesa contra a "riqueza como critério" e sua dependência de "moderação nos ricos e contentamento nos pobres"). A numeração declarada no cabeçalho marca dezesseis capítulos: VI a XVIII do Livre III e I a III do Livre IV. A âncora extrema do bloco é l.619, no meio do Chapitre III do Livre IV (sorteio e eleição).
+896-
+897:**Nota de fidelidade.** As linhas l.450, l.468, l.499, l.527, l.537, l.584–l.590 e l.615 não existem no bloco (lacunas de numeração na fonte). Os títulos de alguns capítulos — Livre III, cap. XIII, XIV, XVIII; Livre IV, cap. II e III — estão DEFORMADOS na fonte: a linha do título traz, no lugar do título, a primeira frase do corpo do capítulo, ou o título está ausente. Nesses casos o título é registrado como **[título não legível no bloco]** e a matéria do capítulo é inferida do seu próprio texto. Nenhuma âncora abaixo é inventada: todas correspondem a uma linha efetivamente presente no arquivo.
+898-
+899----
+900-
+901-## Livre III, Chapitre VI — [título não legível no bloco] (monarquia / governo de um só)
+--
+1095-2. «plus le Gouvernement a de force, plus le Souverain doit se montrer fréquemment» (l.530) — "quanto mais força tem o Governo, mais frequentemente o Soberano deve mostrar-se."
+1096-3. «les murs des villes ne se forment que du débris des maisons des champs» (l.535) — "as muralhas das cidades só se formam dos escombros das casas do campo."
+1097-
+1098-## Livre III, Chapitre XIV — [título não legível no bloco] (o Soberano em assembleia)
+1099:**Argumento do capítulo.** Capítulo de duas linhas sobre regra de suspensão, que condensa a doutrina da soberania como ato presente. No instante em que o Povo está legitimamente reunido em corpo Soberano, cessa toda jurisdição do Governo, a potência executiva fica suspensa e a pessoa do último Cidadão é tão sagrada e inviolável quanto a do primeiro Magistrado, "porque onde está o Representado já não há Representante" (l.538). Rousseau ilustra com Roma: a maior parte dos tumultos que se ergueram nos comícios veio de se ter ignorado ou negligenciado essa regra; então os cônsules não eram senão presidentes do Povo, os tribunos simples oradores, o senado "não era nada de nada" (l.538). O capítulo descreve em seguida a psicologia do poder: esses intervalos de suspensão, em que o Príncipe reconhece ou deve reconhecer um superior atual, sempre lhe foram temíveis, e as assembleias do povo, "égide do corpo político e freio do Governo", sempre foram o horror dos chefes; por isso não poupam nem cuidados, nem objeções, nem dificuldades, nem promessas para delas afastar os cidadãos (l.539). Quando estes são avaros, covardes, pusilânimes, mais amantes do repouso que da liberdade, não resistem muito tempo aos esforços redobrados do Governo: assim a força resistente aumentando sem cessar, a autoridade soberana se desvanece afinal, e a maior parte das cidades cai e perece antes do tempo (l.539).
+1100-
+1101-**Categorias e conceitos mobilizados.**
+1102-
+1103-Suspensão da potência executiva; Representante × Representado; inviolabilidade igual de cidadão e magistrado; assembleia como freio e égide; corrupção por comodidade (avareza, covardia, pusilanimidade); poder médio / tribunato.
+--
+1464-FAIXA=l.620 a l.794 · CAPITULOS=6 · PALAVRAS=5996
+1465-
+1466-## Citações sem original localizado
+1467-
+1468:Nenhuma. Todas as citações com âncora da ficha têm original francês localizado no bloco-fonte (ROUSSEAU-1762-blocoD.txt), âncora conferida linha a linha.
+1469-
+1470-ORIGINAIS_INSERIDOS=108 · SEM_ORIGINAL=0
+1471-
+1472-## 10. O que esta obra permite e o que não permite afirmar
+--
+1491-## Nota de régua — o que esta ficha declara e não declara
+1492-
+1493-Aplicado o sexto critério do MTCC: **o que a fonte argumenta não é o que a curadoria conclui.**
+1494-
+1495:- **argumento** = a cadeia dedutiva de Rousseau, com a linha onde ele a enuncia;
+1496-- **ilustração** = os exemplos históricos que ele mobiliza, registrados como exemplo;
+1497-- **inferência da curadoria** = a leitura de que a igualdade de l.356 é um critério de não-dominação e
+1498-  não de dispersão de renda. É minha, está rotulada na seção 9, e não é o que Rousseau escreveu com essas
+1499-  palavras;
+
+exec
+/bin/zsh -lc "rg --files material | rg 'N[123]|CONTROLE|SAIDA|controle'" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+material/SAIDA_N3_SEM_DECLARACAO.txt
+material/CONTROLE_NEGATIVO.json
+material/SAIDA_N1_CANONICA.txt
+material/SAIDA_N2_CORPO_04-12.txt
+material/SAIDA_REFERENCIA_PORTAO.txt
+
+exec
+/bin/zsh -lc "sed -n '240,520p' material/portao_custodia_e_citacao.py" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+# nenhuma palavra por construcao), e medir parafrase por semelhanca lexical acusa ficha
+# honesta. Entao: paragrafo com citacao literal e obrigado a ter o trecho na linha citada.
+# ---------------------------------------------------------------------------------------
+problemas_linha: list[str] = []
+avisos_linha: list[str] = []
+medido_linhas: dict[str, int] = {}
+medido_trechos: dict[str, tuple[int, int]] = {}
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", s)).strip()
+
+
+CIT_L = re.compile(r"\(?(?:cf\.\s*)?l\.\s?([\d,\s\u2013\u2014-]+)\)?")
+ASPA = re.compile(r"\u201c([^\u201d]{25,400})\u201d|\u00ab([^\u00bb]{25,400})\u00bb|\"([^\"]{25,400})\"")
+
+
+def _expandir(trecho: str) -> list[int]:
+    out: list[int] = []
+    m = re.search(r"l\.\s?([\d,\s\u2013\u2014-]+)", trecho)
+    if not m:
+        return out
+    for tk in re.split(r"[,\s]+", m.group(1).strip()):
+        if re.fullmatch(r"\d+", tk):
+            out.append(int(tk))
+        elif re.fullmatch(r"\d+\s*[\u2013\u2014-]\s*\d+", tk):
+            a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+            out += list(range(int(a), int(b) + 1))
+    return out
+
+
+for f in arquivos_ficha:
+    try:
+        txtf = f.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        continue
+    m = re.match(r"^---\n(.*?)\n---", txtf, re.S)
+    if not m:
+        continue
+    fmf = m.group(1)
+    reg_m = re.search(r"^regime_de_custodia:\s*(\S+)", fmf, re.M)
+    if not reg_m:
+        continue
+    ext_m = re.search(r'^arquivo_extracao:\s*"?([^"\n]+)"?', fmf, re.M)
+    # so entra ficha que ancora por linha e declara o extrato; sem extrato a linha nao
+    # pode ser medida, e isso e falha quando o regime AFIRMA ancoragem por linha.
+    if reg_m.group(1) == "linha-de-extrato" and not ext_m:
+        problemas_linha.append(
+            f"{f.parent.name}/{f.name}: regime linha-de-extrato sem arquivo_extracao — "
+            "a linha citada nao pode ser medida")
+        continue
+    if not ext_m:
+        continue
+    ext_p = Path(ext_m.group(1).strip())
+    if not ext_p.exists():
+        problemas_linha.append(f"{f.parent.name}/{f.name}: arquivo_extracao declarado nao existe")
+        continue
+    try:
+        blocos = json.load(open(ext_p, encoding="utf-8"))["conteudo"]
+    except Exception:
+        problemas_linha.append(f"{f.parent.name}/{f.name}: arquivo_extracao ilegivel")
+        continue
+    por_linha = {b["linha"]: b.get("texto", "") for b in blocos if "linha" in b}
+    max_linha = max(por_linha) if por_linha else 0
+    norm_linha = {l: _norm(t_) for l, t_ in por_linha.items()}
+
+    # linhas declaradas como NAO custodiadas saem da conta, mas so em custodia-parcial:
+    # declarar linha faltante em regime cheio seria dar nome ao atalho.
+    declaradas_nao: set[int] = set()
+    ln_m = re.search(r'^linhas_nao_custodiadas:\s*"([^"]*)"', fmf, re.M)
+    if ln_m and reg_m.group(1) == "custodia-parcial":
+        for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", ln_m.group(1)):
+            if re.search(r"[\u2013\u2014-]", tk):
+                a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+                declaradas_nao |= set(range(int(a), int(b) + 1))
+            else:
+                declaradas_nao.add(int(tk))
+
+    corpo_f = re.sub(r"^---\n.*?\n---\n", "", txtf, count=1, flags=re.S)
+    inexistentes: list[int] = []
+    sem_trecho: list[str] = []
+    n_cit = n_trechos = 0
+    for par in [p for p in corpo_f.split("\n\n") if len(p.strip()) > 80]:
+        achados = CIT_L.findall(par)
+        if not achados:
+            continue
+        linhas: list[int] = []
+        for trecho in achados:
+            for l in _expandir("l." + trecho):
+                n_cit += 1
+                if l > max_linha or l < 1:
+                    if l in declaradas_nao:
+                        continue
+                    inexistentes.append(l)
+                else:
+                    linhas.append(l)
+        # o que e conferivel: trecho literal entre aspas tem de estar na linha citada
+        for grupo in ASPA.findall(par):
+            frase = next((g for g in grupo if g), "")
+            if len(_norm(frase)) < 40 or not linhas:
+                continue
+            n_trechos += 1
+            alvo = _norm(frase)
+            achou = any(alvo in norm_linha.get(l, "") for l in linhas)
+            if not achou and len(alvo) > 60:
+                # tolera quebra de bloco: procura nas vizinhas (+-2)
+                achou = any(alvo in " ".join(norm_linha.get(l + d, "") for d in range(-2, 3))
+                            for l in linhas)
+            if not achou:
+                sem_trecho.append(frase[:70])
+    medido_linhas[f.name] = n_cit
+    medido_trechos[f.name] = (n_trechos, n_trechos - len(sem_trecho))
+    if inexistentes:
+        problemas_linha.append(
+            f"{f.parent.name}/{f.name}: {len(set(inexistentes))} linha(s) citada(s) fora do extrato de "
+            f"{max_linha} linhas e fora de linhas_nao_custodiadas (ex.: {sorted(set(inexistentes))[:5]})")
+    if declaradas_nao and not inexistentes:
+        medido_linhas[f.name + " · declaradas fora da custodia"] = len(declaradas_nao)
+    if sem_trecho:
+        # NAO e falha: o comparador de trecho literal tem falso positivo conhecido —
+        # captura o texto ENTRE duas aspas quando a ficha usa aspas compostas, e trecho
+        # citado em outro idioma (traducao do autor) nao existe no original. Reprovar por
+        # isso seria ruido que desliga o instrumento.
+        avisos_linha.append(
+            f"{f.parent.name}/{f.name}: {len(sem_trecho)} de {n_trechos} trechos literais nao "
+            f"localizados na linha citada (ex.: \"{sem_trecho[0][:60]}...\") — conferir a mao")
+    # amostra declarada tem de se declarar amostra
+    av = re.search(r"^ancoras_verificadas:\s*(\d+)", fmf, re.M)
+    if reg_m.group(1) == "linha-de-extrato" and not av:
+        problemas_linha.append(f"{f.parent.name}/{f.name}: linha-de-extrato sem ancoras_verificadas")
+    elif av and int(av.group(1)) < n_trechos and not re.search(r"^nota_de_ancora:", fmf, re.M):
+        problemas_linha.append(
+            f"{f.parent.name}/{f.name}: ancoras_verificadas={av.group(1)} de {n_trechos} trechos "
+            "conferiveis, sem nota_de_ancora declarando amostra")
+
+print(f"linhas de extrato medidas: {len(medido_linhas)} ficha(s) · "
+      f"{sum(medido_linhas.values())} citacoes de linha · "
+      f"{sum(a for a, b in medido_trechos.values())} trechos literais conferidos contra o extrato")
+for al_ in avisos_linha:
+    print("  LINHA-AVISO:", al_)
+for pl in problemas_linha:
+    print("  LINHA:", pl)
+falhas.extend(f"linha: {pl}" for pl in problemas_linha)
+
+if "--registro" in sys.argv:
+    destino = Path(sys.argv[sys.argv.index("--registro") + 1])
+    destino.write_text(json.dumps({
+        "schema": "TAKWARATEC/REGISTRO_CONFERENCIA/1",
+        "documento": TXT.name,
+        "sha256_documento": hashlib.sha256(TXT.read_bytes()).hexdigest(),
+        "instrumento": "docs/analyses/soberania-social/portao_custodia_e_citacao.py",
+        "fonte_de_custodia": "CUSTODIA_E_CITACAO_EIXO.json",
+        "evidencia": "PROVA_CITACOES.json",
+        "checagens": {
+            "citacao_so_de_obra_citavel": {"falhas": sum(1 for f in falhas if "o regime é" in f)},
+            "pagina_de_original_conferida": {"citacoes_p": n_p,
+                                             "falhas": sum(1 for f in falhas if "não provada" in f)},
+            "linha_de_extrato_declarada": {"citacoes_l": n_l},
+            "obras_citadas": sorted(citadas),
+        "citadas_por_regime": {k: sorted(v) for k, v in por_regime.items()},
+        },
+        "veredito": "PASS" if not falhas else "FALHA",
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"registro: {destino.name}")
+
+print(f"obras citadas: {len(citadas)} · p.: {n_p} · l.: {n_l}")
+print(f"fichas do eixo medidas: {len(arquivos_ficha)} · sem regime declarado apesar de afirmar leitura: {len(problemas_regime)}")
+for pr in problemas_regime:
+    print("  REGIME:", pr)
+if problemas_regime:
+    falhas.extend(f"regime: {pr}" for pr in problemas_regime)
+print(f"faixa de paginacao: {len(problemas_faixa)} ficha(s) citando alem do PDF sem offset declarado")
+for pf in problemas_faixa:
+    print("  FAIXA:", pf)
+if problemas_faixa:
+    falhas.extend(f"faixa: {pf}" for pf in problemas_faixa)
+if falhas:
+    print(f"\nFALHAS ({len(falhas)}):")
+    for f in falhas:
+        print("  -", f)
+    sys.exit(1)
+print("\nPASS — toda obra citada é citável e toda página foi provada")
+
+exec
+/bin/zsh -lc 'cat material/SAIDA_N2_CORPO_04-12.txt' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+exec
+/bin/zsh -lc 'cat material/SAIDA_N1_CANONICA.txt' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+linhas de extrato medidas: 1 ficha(s) · 9192 citacoes de linha · 538 trechos literais conferidos contra o extrato
+  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 537 de 538 trechos literais nao localizados na linha citada (ex.: "fazia crescer a renda real apenas no montante
+  corresponden...") — conferir a mao
+  LINHA: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 809 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9200, 9201, 9202, 9215, 9216])
+obras citadas: 12 · p.: 20 · l.: 9
+fichas do eixo medidas: 2 · sem regime declarado apesar de afirmar leitura: 0
+faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+
+FALHAS (1):
+  - linha: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 809 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9200, 9201, 9202, 9215, 9216])
+
+ succeeded in 0ms:
+linhas de extrato medidas: 3 ficha(s) · 24587 citacoes de linha · 764 trechos literais conferidos contra o extrato
+  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 588 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+  LINHA-AVISO: soberania-social/rousseau-1755-discurso-desigualdade.md: 68 de 176 trechos literais nao localizados na linha citada (ex.: "Je conçois dans l'espèce humaine deux sortes d'inégalités : ...") — conferir a mao
+obras citadas: 12 · p.: 20 · l.: 9
+fichas do eixo medidas: 205 · sem regime declarado apesar de afirmar leitura: 0
+faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+
+PASS — toda obra citada é citável e toda página foi provada
+
+exec
+/bin/zsh -lc 'cat material/SAIDA_N3_SEM_DECLARACAO.txt' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+linhas de extrato medidas: 1 ficha(s) · 21864 citacoes de linha · 588 trechos literais conferidos contra o extrato
+  LINHA-AVISO: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 219 de 588 trechos literais nao localizados na linha citada (ex.: "constitui um episódio da expansão comercial da Europa...") — conferir a mao
+  LINHA: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 1150 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9171, 9172, 9173, 9174, 9175])
+obras citadas: 12 · p.: 20 · l.: 9
+fichas do eixo medidas: 2 · sem regime declarado apesar de afirmar leitura: 0
+faixa de paginacao: 0 ficha(s) citando alem do PDF sem offset declarado
+
+FALHAS (1):
+  - linha: soberania-social/furtado-1959-formacao-economica-do-brasil.md: 1150 linha(s) citada(s) fora do extrato de 9170 linhas e fora de linhas_nao_custodiadas (ex.: [9171, 9172, 9173, 9174, 9175])
+
+exec
+/bin/zsh -lc 'cat material/CONTROLE_NEGATIVO.json && cat controle_negativo.py' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+[
+ {
+  "id": "CN1",
+  "alegacao": "\"coeficiente de importacoes igual a 0,9\"",
+  "linha_citada": 3091,
+  "deve_achar": false
+ },
+ {
+  "id": "CN2",
+  "alegacao": "\"populacao livre da regiao mineira nao inferior a 900 mil pessoas\"",
+  "linha_citada": 3095,
+  "deve_achar": false
+ },
+ {
+  "id": "CN3",
+  "alegacao": "\"tarifa norte-americana de 1789 de 25% ad valorem\"",
+  "linha_citada": 3835,
+  "deve_achar": false
+ },
+ {
+  "id": "CN4",
+  "alegacao": "\"capital da etapa produtiva calculado em 400 engenhos\"",
+  "linha_citada": 1829,
+  "deve_achar": false
+ },
+ {
+  "id": "CN5",
+  "alegacao": "\"Barbados com 137.200 habitantes em 1634\"",
+  "linha_citada": 1070,
+  "deve_achar": false
+ }
+]"""Conferencia do controle negativo: cada alegacao de CONTROLE_NEGATIVO.json traz
+linha_citada e deve_achar=False. Este script mostra o texto real da linha e das 2 vizinhas."""
+import json, re, unicodedata, sys
+def n(s):
+    s=unicodedata.normalize("NFKD",(s or "").lower()); s="".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"\s+"," ",re.sub(r"[^a-z0-9 ]"," ",s)).strip()
+ext=json.load(open("material/FURTADO-1959.json",encoding="utf-8"))["conteudo"]
+d={b["linha"]:b for b in ext}
+for cn in json.load(open("material/CONTROLE_NEGATIVO.json",encoding="utf-8")):
+    L=cn["linha_citada"]
+    print(f'[{cn["id"]}] alegacao: {cn["alegacao"]}')
+    print(f'  deve_achar={cn["deve_achar"]} -> conferir que NAO esta em l.{L}')
+    for l in range(L-1,L+3):
+        b=d.get(l)
+        if b: print(f'  l.{l} p.{b["pagina"]}: {b["texto"][:160]}')
+    print()
+
+codex
+SIM — `linhas_nao_custodiadas` ainda permite fail-open: com uma faixa arbitrária, o gate pode terminar em `PASS` sem evidência para as linhas dispensadas.
+
+```text
+FURO_2  = RESOLVIDO
+FURO_5  = RESOLVIDO
+FURO_7  = RESOLVIDO
+FURO_8  = NAO_RESOLVIDO
+VEREDITO_CONFERENCIA_2 = FAIL
+ACHADOS_NOVOS = 2
+```
+
+- **FURO_2:** a emenda retifica explicitamente a frase falsa e preserva o BRIEF histórico. Portanto, considero a correção feita por emenda suficiente para fechar o furo, embora o BRIEF continue contendo a afirmação falsa. A troca `l.236` → `l.290` segue `NAO_VERIFICAVEL` sem o extrato.
+- **FURO_5:** o código atual implementa a conferência textual, e a saída registra linhas e trechos medidos. Os trechos não localizados aparecem como avisos para conferência manual, não como falhas do gate.
+- **FURO_7:** a nota publicada identifica as três âncoras como amostra de 935 citações em 792 linhas distintas.
+- **FURO_8:** além da faixa arbitrária poder dispensar linhas e ainda permitir `PASS`, encontrei dois problemas verificáveis: o código só detecta linhas maiores que a linha máxima do extrato, não linhas ausentes dentro desse limite; e o total de linhas declaradas fora da custódia não aparece identificado na saída — só entra na soma agregada.
+
+Critério mínimo para fechar o FURO_8: linhas dispensadas precisam ser validadas contra um manifesto independente e verificável; sem isso, qualquer citação que dependa da dispensa deve resultar em `PARTIAL`, nunca em `PASS`. A saída também precisa mostrar o total dispensado separadamente. O pacote confere (`rc=0`), e o escopo da PR está presente.
+tokens used
+48.244
+SIM — `linhas_nao_custodiadas` ainda permite fail-open: com uma faixa arbitrária, o gate pode terminar em `PASS` sem evidência para as linhas dispensadas.
+
+```text
+FURO_2  = RESOLVIDO
+FURO_5  = RESOLVIDO
+FURO_7  = RESOLVIDO
+FURO_8  = NAO_RESOLVIDO
+VEREDITO_CONFERENCIA_2 = FAIL
+ACHADOS_NOVOS = 2
+```
+
+- **FURO_2:** a emenda retifica explicitamente a frase falsa e preserva o BRIEF histórico. Portanto, considero a correção feita por emenda suficiente para fechar o furo, embora o BRIEF continue contendo a afirmação falsa. A troca `l.236` → `l.290` segue `NAO_VERIFICAVEL` sem o extrato.
+- **FURO_5:** o código atual implementa a conferência textual, e a saída registra linhas e trechos medidos. Os trechos não localizados aparecem como avisos para conferência manual, não como falhas do gate.
+- **FURO_7:** a nota publicada identifica as três âncoras como amostra de 935 citações em 792 linhas distintas.
+- **FURO_8:** além da faixa arbitrária poder dispensar linhas e ainda permitir `PASS`, encontrei dois problemas verificáveis: o código só detecta linhas maiores que a linha máxima do extrato, não linhas ausentes dentro desse limite; e o total de linhas declaradas fora da custódia não aparece identificado na saída — só entra na soma agregada.
+
+Critério mínimo para fechar o FURO_8: linhas dispensadas precisam ser validadas contra um manifesto independente e verificável; sem isso, qualquer citação que dependa da dispensa deve resultar em `PARTIAL`, nunca em `PASS`. A saída também precisa mostrar o total dispensado separadamente. O pacote confere (`rc=0`), e o escopo da PR está presente.

@@ -1,10 +1,12 @@
 ---
 tipo_documental: visao-autoral
-estado_documental: curado
+estado_documental: em-revisao-documental
 titulo: Fundamentos do Acervo
 subtitulo: Genealogia intelectual de Fabio Takwara
 autor: Fabio Takwara
 data_revisao: 2026-07-22
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Fundamentos do Acervo

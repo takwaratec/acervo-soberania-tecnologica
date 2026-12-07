@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido (6 páginas)
+fonte_primaria: "NASCIMENTO, Marcos Vinicius do et al. Produção agroecológica em assentamentos - soberania e segurança alimentar. Cadernos de Agroecologia, v. 13, n. 1, jul. 2018. ISSN 2236-7934; baixado e lido em 2026-12-04"
 titulo: 'Produção agroecológica em assentamentos - soberania e segurança alimentar'
 autores:
   - Nascimento, Marcos Vinicius do
@@ -40,6 +40,18 @@ palavras_chave:
   - monitoramento
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário baixado do repositório da ABA-Agroecologia em 2026-12-04 (HTTP 200, 6 páginas, PDF 1.4) e lido integralmente"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2018-nascimento-producao-agroecologica/original.pdf"
+arquivo_sha256: "9725de2fcce1c1433e57480e5a4065a1fc80eb54edb2391c073678eade4b1dc6"
+arquivo_paginas: 6
+ancoras_verificadas: 6
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: leitura ancorada dos seis paginas. Referencia completa com os onze autores e a nota de anais (VI CLAA, X CBA, V SEMDF) na p.1; Contexto com os 16 assentamentos do Projeto no Extremo Sul da Bahia na p.2; metodo com os Nucleos de Base na p.3; Tabela 1 com aipim, feijao, mandioca e milho na p.4; Tabela 2 com criacao animal na p.6."
+escopo_do_eixo: dentro
+paginas_verificadas: "1,2,3,4,6"
+offset_paginacao: 0
+paginas_impressas: "1-6 (PDF: 6 páginas)"
 ---
 
 # Ficha: Produção agroecológica em assentamentos - soberania e segurança alimentar (Nascimento et al., 2018)

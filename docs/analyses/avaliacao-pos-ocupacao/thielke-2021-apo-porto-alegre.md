@@ -1,10 +1,21 @@
 ---
 tipo_documental: ficha-academica
 estado_documental: em-revisao-documental
-fonte_primaria: PDF integral conferido, 76 páginas
+fonte_primaria: "binário em custódia; leitura sem anotação de página, 76 páginas"
 identificador: https://hdl.handle.net/10183/235722
 data_revisao: 2026-07-14
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/fila-1-7/01-thielke-2021/original.pdf"
+arquivo_sha256: "8f0270e7dcc5493df95e6b18719edc30adf932d22bfaf98a1115194c0e85e709"
+arquivo_paginas: 76
+ancoras_verificadas: 6
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: leitura ancorada. Populacao-alvo, as 48 familias de 2009 e os 15 moradores sorteados estao na p.34; a tipologia das unidades (sobrados de 38 m2) na p.34 e a estrutura do questionario (35 + 41 perguntas) tambem na p.34."
+escopo_do_eixo: dentro
+paginas_verificadas: "34,36"
+offset_paginacao: 0
 ---
 
 # Avaliação pós-ocupação do Conjunto Habitacional Porto Novo
@@ -27,7 +38,7 @@ A autora mobiliza avaliação pós-ocupação, habitação de interesse social e
 
 ## 5. Metodologia
 
-Foi realizado estudo de caso com entrevistas a 15 moradores escolhidos aleatoriamente entre as primeiras 48 famílias removidas da Vila Dique em 2009. O instrumento reúne avaliações sobre a unidade, revestimentos, pátio e mudanças no modo de vida. A amostra é pequena e localizada; os percentuais descrevem os entrevistados, não todo o conjunto.
+Foi realizado estudo de caso com entrevistas a 15 moradores escolhidos aleatoriamente entre as primeiras 48 famílias removidas da Vila Dique em 2009 (p. 34). O questionário tinha duas partes: «a primeira, com 35 perguntas, relacionadas ao antigo assentamento e a segunda, com 41 perguntas, referentes ao novo conjunto habitacional» (p. 34). As entrevistas ocorreram em 2020, durante a pandemia. O instrumento reúne avaliações sobre a unidade, revestimentos, pátio e mudanças no modo de vida. A amostra é pequena e localizada; os percentuais descrevem os entrevistados, não todo o conjunto.
 
 ## 6. Principais resultados
 

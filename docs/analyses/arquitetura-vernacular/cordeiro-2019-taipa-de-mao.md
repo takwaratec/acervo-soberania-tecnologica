@@ -21,6 +21,13 @@ natureza: revisao-de-literatura
 traducao_adaptacao: adaptação/tradução seletiva em português sob CC BY 4.0, com atribuição e indicação de alterações
 data_revisao: 2026-08-20
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/Arquitetura-vernacular/brasil/paulaphc,+e019006-v10REV-8651212-45219-2-CE+novo+formato+rev+autores+e+editores+OK.pdf"
+arquivo_sha256: "d10f486f132535bb2b45168f2103e902381a486413c816715111ee17ad845fb9"
+arquivo_paginas: 19
+motivo_escopo: "método, desempenho ou técnica construtiva"
+escopo_do_eixo: fora
 ---
 
 # Construções vernáculas em terra: a taipa de mão

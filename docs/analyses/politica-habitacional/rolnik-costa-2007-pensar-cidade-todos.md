@@ -1,6 +1,6 @@
 ---
 tipo_documental: documento-historico
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 titulo: "Pensar a cidade como lugar para todos"
 entrevistada: "Raquel Rolnik"
 entrevistador: "Carlos Costa"
@@ -15,12 +15,28 @@ doi: "não declarado na fonte"
 orcid: "não declarado na fonte"
 licenca: "não declarada na fonte"
 nota_direitos: "não declarada na fonte"
-fonte_primaria: "PDF integral conferido"
+fonte_primaria: "binário em custódia; leitura sem anotação de página"
 data_revisao: 2026-08-30
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: custodia-parcial
+nota_de_regime: "binário tem 4 das 8 páginas da entrevista (24-27 de 24-31); as páginas 28-31 não estão em custódia"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/RAQUEL ROLNIK2.pdf"
+arquivo_sha256: "d1894a8e83ceed81b23fa6e9414dd27c7df2d5d04ee8310189c3e323ffbf6ee2"
+arquivo_paginas: 4
+motivo_escopo: "incluída por decisão de escopo: política/bioeconomia/gênero como objeto"
+escopo_do_eixo: dentro
+offset_paginacao: 23
+paginas_impressas: "24-31 (PDF: 4 páginas)"
+paginas_nao_custodiadas: "28,29,30,31"
+nota_custodia_parcial: "o binário tem as páginas 24-27; as afirmações marcadas com † dependem de 28-31, que não estão em custódia"
 ---
 
 # Ficha — Pensar a cidade como lugar para todos
+
+
+> **Nota de custódia parcial.** O binário em custódia traz as páginas **24 a 27** da entrevista; as páginas **28 a 31** não estão nele. Toda afirmação marcada com **†** depende dessas páginas e **não foi conferida no original** — está registrada como leitura da obra, não como paridade de citação. Para citá-las com página, é preciso obter o exemplar completo.
 
 ## 1. Dados gerais
 
@@ -65,13 +81,13 @@ A questão analítica reconstruída é: como decisões de planejamento, legisla�
 
 ## 4. Referencial teórico-conceitual
 
-A entrevistada mobiliza o Estatuto da Cidade, a função social da propriedade e o plano diretor como instrumentos de pactuação territorial. Para ela, cada município deve definir sua função social conforme peculiaridades sociais, culturais, geográficas e históricas, com participação dos cidadãos; o governo federal deve apoiar municípios institucional, administrativa e financeiramente frágeis (pp. 29–30).
+A entrevistada mobiliza o Estatuto da Cidade, a função social da propriedade e o plano diretor como instrumentos de pactuação territorial. Para ela, cada município deve definir sua função social conforme peculiaridades sociais, culturais, geográficas e históricas, com participação dos cidadãos; o governo federal deve apoiar municípios institucional, administrativa e financeiramente frágeis (pp. 29–30†).
 
 A cidade é compreendida como produto coletivo, e não como obra de uma única pessoa. Essa concepção sustenta a importância de planejamento de longo prazo, regras estáveis, participação cidadã e continuidade entre governos. Rolnik contrapõe a cidade como espaço coletivo à arquitetura fragmentada, aos condomínios fechados e aos projetos isolados para grupos ricos (pp. 27–29).
 
 Os conceitos de segregação, apartheid urbano, periferia, centro qualificado, cordão sanitário, produção popular do habitat, informalidade e clientelismo organizam a interpretação da forma urbana. A legislação é apresentada como uma “cartografia” dos mercados de classe média e alta quando não reconhece a construção popular de várias casas no mesmo lote e transforma o puxadinho em irregularidade (pp. 27–28).
 
-Mobilidade e uso do solo aparecem articulados. A entrevistada relaciona a expansão periférica à combinação entre uma política de uso e ocupação que excluiu os pobres da terra urbanizada e bem localizada e uma política de circulação que privilegiou o sistema viário sobre pneus em detrimento de trilhos (p. 26). Crédito imobiliário, valorização da terra e regulação estatal formam o núcleo econômico da parte final da entrevista (pp. 30–31).
+Mobilidade e uso do solo aparecem articulados. A entrevistada relaciona a expansão periférica à combinação entre uma política de uso e ocupação que excluiu os pobres da terra urbanizada e bem localizada e uma política de circulação que privilegiou o sistema viário sobre pneus em detrimento de trilhos (p. 26). Crédito imobiliário, valorização da terra e regulação estatal formam o núcleo econômico da parte final da entrevista (pp. 30–31†).
 
 ## 5. Metodologia e corpus
 
@@ -93,15 +109,15 @@ Ela afirma que ônibus e automóvel permitem ocupação dispersa, enquanto bonde
 
 **Lei, plano e produção popular.** A entrevistada afirma que cidades não são autoria de uma única pessoa e cita Curitiba e Bogotá para defender continuidade entre planejamento prévio, planos diretores e gestões sucessivas. Critica a dissociação entre planejamento de longo prazo e obras orientadas por lógicas políticas imediatas (p. 27). Ao discutir “A Cidade e a Lei”, afirma que regras de uso e ocupação foram historicamente feitas por poucos e não reconheceram práticas populares, como construir duas ou três casas no mesmo lote (pp. 27–28).
 
-**Participação e Ministério das Cidades.** Rolnik estima que cerca de 30% dos planos diretores mencionados foram de fato elaborados com participação popular, destacando experiências em cidades menores, de 50 a 60 mil habitantes. Relata que deixou o Ministério das Cidades por razões ligadas à cultura política e à distribuição de investimentos urbanos por emendas parlamentares (p. 28).
+**Participação e Ministério das Cidades.** Rolnik estima que cerca de 30% dos planos diretores mencionados foram de fato elaborados com participação popular, destacando experiências em cidades menores, de 50 a 60 mil habitantes. Relata que deixou o Ministério das Cidades por razões ligadas à cultura política e à distribuição de investimentos urbanos por emendas parlamentares (p. 28†).
 
-Ela descreve a criação do Ministério, a Secretaria Nacional de Programas Urbanos, a implementação do Estatuto da Cidade, oficinas, capacitação de atores locais e resoluções do Conselho Nacional das Cidades. Afirma que quase 90% dos municípios fizeram plano diretor, mas a entrevista não fornece denominador, lista de municípios ou procedimento de verificação desse percentual (pp. 28–29).
+Ela descreve a criação do Ministério, a Secretaria Nacional de Programas Urbanos, a implementação do Estatuto da Cidade, oficinas, capacitação de atores locais e resoluções do Conselho Nacional das Cidades. Afirma que quase 90% dos municípios fizeram plano diretor, mas a entrevista não fornece denominador, lista de municípios ou procedimento de verificação desse percentual (pp. 28–29†).
 
-**Espaço público e arquitetura.** A entrevistada defende cidade coesa, menos segregada, repovoamento de áreas centrais, valorização do pedestre e participação. Afirma que o espaço coletivo precisa funcionar e ser belo, e critica a arquitetura fragmentada e excludente e a redução da cidade, nas escolas de arquitetura dos anos 1990, a edifícios e projetos isolados (pp. 28–29).
+**Espaço público e arquitetura.** A entrevistada defende cidade coesa, menos segregada, repovoamento de áreas centrais, valorização do pedestre e participação. Afirma que o espaço coletivo precisa funcionar e ser belo, e critica a arquitetura fragmentada e excludente e a redução da cidade, nas escolas de arquitetura dos anos 1990, a edifícios e projetos isolados (pp. 28–29†).
 
-**Regulação, capital e crédito.** Rolnik afirma que o setor de planejamento e regulação está submetido ao capital imobiliário e que alterações de zoneamento ou perímetro urbano podem valer bilhões. Defende que o Estado não sirva apenas ao setor privado e que o planejamento tenha papel regulador (p. 30). Na discussão do crédito, reconhece expansão de crédito subsidiado para baixa renda e capitalização de construtoras, mas alerta que a localização dos empreendimentos é decisiva: construir conjuntos distantes pode reproduzir segregação, enquanto vazios urbanos e mistura social podem produzir outra intervenção (pp. 30–31).
+**Regulação, capital e crédito.** Rolnik afirma que o setor de planejamento e regulação está submetido ao capital imobiliário e que alterações de zoneamento ou perímetro urbano podem valer bilhões. Defende que o Estado não sirva apenas ao setor privado e que o planejamento tenha papel regulador (p. 30†). Na discussão do crédito, reconhece expansão de crédito subsidiado para baixa renda e capitalização de construtoras, mas alerta que a localização dos empreendimentos é decisiva: construir conjuntos distantes pode reproduzir segregação, enquanto vazios urbanos e mistura social podem produzir outra intervenção (pp. 30–31†).
 
-**Violência, periferia e agenda.** A síntese política da entrevista é que violência não será superada sem eliminar a separação entre pobres em guetos e ricos em fortalezas. Rolnik associa crescimento econômico sem distribuição de renda, crédito sem regulação forte e valorização fundiária à expulsão renovada dos pobres. Propõe revalorizar áreas centrais, reutilizar antigas áreas industriais e formar urbanistas capazes de desenhar artefatos belos integrados ao espaço coletivo (p. 31).
+**Violência, periferia e agenda.** A síntese política da entrevista é que violência não será superada sem eliminar a separação entre pobres em guetos e ricos em fortalezas. Rolnik associa crescimento econômico sem distribuição de renda, crédito sem regulação forte e valorização fundiária à expulsão renovada dos pobres. Propõe revalorizar áreas centrais, reutilizar antigas áreas industriais e formar urbanistas capazes de desenhar artefatos belos integrados ao espaço coletivo (p. 31†).
 
 ## 7. Contribuições para HIS/ATHIS
 

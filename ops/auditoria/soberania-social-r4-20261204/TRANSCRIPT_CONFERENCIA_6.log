@@ -1,0 +1,766 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a242fd-c806-7641-924e-16118f2864ef
+--------
+user
+# CONFERÊNCIA 6 — os 60, dos quais 6 sobreviveram, dos quais 1 era real
+
+Rodada 5: `(B3) = SAO_DEFEITOS`, `VEREDITO = FAIL`. Você apontou um caso concreto — as taxas e o
+quadruplicou/80% citados em `l. 8852, 8864` — e ele era real. Esta rodada é sobre o conjunto, e o resultado
+exige de você uma distinção que eu não quero fazer sozinho.
+
+Antes: `python3 conferir_pacote.py` → esperado `rc=0`.
+
+## Primeiro, o caso que você nomeou — corrigido
+
+Aquele parágrafo citava `l. 8852, 8864` e afirmava 4,5 / 2,3 / 2,9 / 5,3 / 3,9 / 1,6 / +300 / +80 / 9% / 20%.
+Agora:
+
+- abertura do tipo intermediário e os dois períodos de crescimento intenso → `l. 8818–8827`
+- as taxas → `l. 8828–8836` (é onde estão «4,5 por cento», «5,3», «3,9» e «1,6 por habitante»)
+- produto real «quadruplica», quantum +80%, importações 9% e 20% → `l. 8845–8853`
+
+## Segundo: os 60 → 6 → 0, e por que você tem de desconfiar do zero
+
+Eu tratei os 60 um por um. **Dos 60, apenas 6 resistiram à análise, e 5 deles eram defeito do meu instrumento,
+não da ficha:**
+
+| classe | quantos | veredito |
+|---|---|---|
+| número escrito **por extenso** no original («cinquenta por cento», «nineteen») | ~35 | falso positivo — o instrumento só procurava dígitos |
+| faixa de **anos** com hífen («1829-30», «1842-43», «1804-12») | ~15 | falso positivo — número de ano lido como dado |
+| referência bibliográfica («Nota 142», «p. 30», «vol. VI») | ~4 | falso positivo — referência lida como dado |
+| **número real fora da linha citada** | **6 → 1** | defeito |
+
+**Os defeitos reais que sobraram desses 60, e que eu corrigi:**
+
+- `≥90% da renda` citava `l. 1864, 1865, 1913, 1921` — os «90 por cento» estão em **1866**; virou `1864–1866`
+- `tarifa de 50% em 1810` citava `l. 3811` — «geral de 50% ad valorem» está em **3812**
+- `uniformização de 15% ad valorem` citava `3647, 3650...` — está em **3648**
+- o bloco das projeções citava `9080, 9081` para 1,6 / 2,0 / 620 / 2,4 / 225 — tudo em **9073–9086**
+
+**E é aqui que eu peço que você não confie em mim:** o zero final saiu **depois** de eu ensinar o instrumento a
+reconhecer numeral por extenso (português e inglês), faixa de ano e referência bibliográfica. Cada melhoria
+removeu falso positivo — mas cada melhoria também **pode** esconder um defeito real: se o capítulo contém
+«cinquenta por cento» falando de outra coisa, o `50%` da ficha passa sem estar na linha certa. Eu não sei medir
+isso automaticamente, e não vou declarar que sei.
+
+## O que eu peço
+
+**(A)** Rode `material/conferir_numeros.py`. Ele devolve `rc=0` com 707 números conferidos. **Confira se o
+instrumento, como está, ainda mede o que diz medir** — em especial o mapa de numerais por extenso. Se você achar
+que ele ficou permissivo demais, isso é `FAIL`, e o conserto é meu.
+
+**(B)** Escolha você mesmo 10 números da ficha — de preferência dos blocos «Números citados pelo autor» — e
+verifique contra `material/FURTADO-1959.json`. **Esta é a única medida que não depende do meu instrumento.**
+
+**(C)** O `limites_de_conferencia` no front matter da ficha declara que a conferência item a item dos blocos por
+capítulo não foi feita linha a linha. Ele continua lá. É suficiente como declaração, ou você quer que a ficha
+diga mais?
+
+```
+(A) INSTRUMENTO_MEDE_O_QUE_DIZ = SIM | NAO (por quê)
+(B) AMOSTRA_INDEPENDENTE = <n de 10 conferem; liste as divergências>
+(C) LIMITES_DECLARADOS = SUFICIENTE | INSUFICIENTE
+VEREDITO_CONFERENCIA_6 = PASS | PARTIAL | FAIL
+```
+
+Se `(A)` = NAO ou `(B)` tiver divergência, o veredito é `FAIL` e eu corrijo — não peço merge.
+
+2026-12-04T21:37:38.640482Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+codex
+Vou ler os cinco documentos de governança na ordem indicada, depois executar os dois comandos de conferência solicitados e fazer a amostra de dez números diretamente contra o JSON da fonte. Também vou inspecionar como o mapa de numerais por extenso é usado, para avaliar se ele pode aceitar correspondências fora do trecho citado.
+exec
+/bin/zsh -lc "pwd && rg --files -g 'AGENTS_BASE.md' -g 'AGENTS_LOCAL.md' -g 'GOVERNANCA_VERSION.yaml' -g 'REPOSITORY_PROFILE.yaml' -g 'GOVERNANCA_DOCUMENTAL.md' -g 'conferir_pacote.py' -g 'conferir_numeros.py' -g '*.md' -g '*.json' | head -120" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+PARECER_CONFERENCIA.md
+conferir_pacote.py
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md
+material/VINCULO_FICHA_BINARIO.json
+material/FURTADO-1959.json
+material/ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md
+material/PUBLICADO_ipea-atlas-violencia-2024.md
+material/CONTROLE_NEGATIVO.json
+material/RASTREIO_EIXO_SOCIAL.json
+material/PROVA_CITACOES.json
+material/CUSTODIA_E_CITACAO_EIXO.json
+material/PUBLICADO_rousseau-1762-contrato-social.md
+material/CORPO_DA_PR.md
+material/ESCOPO_DA_PR.md
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md
+material/conferir_numeros.py
+material/CUSTODIA_64.json
+PARECER_CONFERENCIA_4.md
+PARECER_CONFERENCIA_5.md
+FOCO_CONFERENCIA.md
+BRIEF.md
+FOCO_CONFERENCIA_5.md
+ACATAMENTO.md
+FOCO_CONFERENCIA_4.md
+HASHES.json
+FOCO_CONFERENCIA_3.md
+FOCO_CONFERENCIA_2.md
+FOCO_CONFERENCIA_6.md
+PARECER_CONFERENCIA_2.md
+PARECER_CONFERENCIA_3.md
+EMENDA_BRIEF.md
+PARECER.md
+
+exec
+/bin/zsh -lc 'ls -la && find .. -name AGENTS_BASE.md -o -name AGENTS_LOCAL.md -o -name GOVERNANCA_VERSION.yaml -o -name REPOSITORY_PROFILE.yaml -o -name GOVERNANCA_DOCUMENTAL.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+total 4560
+drwxr-xr-x  28 fabiotakwara  staff      896 Dec  4 18:37 .
+drwxr-xr-x   3 fabiotakwara  staff       96 Dec  4 17:31 ..
+-rw-r--r--   1 fabiotakwara  staff    14515 Dec  4 18:20 ACATAMENTO.md
+-rw-r--r--   1 fabiotakwara  staff     8654 Dec  4 17:32 BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     2444 Dec  4 17:46 EMENDA_BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     7422 Dec  4 17:42 FOCO_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     5305 Dec  4 17:47 FOCO_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff     4371 Dec  4 17:54 FOCO_CONFERENCIA_3.md
+-rw-r--r--   1 fabiotakwara  staff     4556 Dec  4 18:25 FOCO_CONFERENCIA_4.md
+-rw-r--r--   1 fabiotakwara  staff     3892 Dec  4 18:30 FOCO_CONFERENCIA_5.md
+-rw-r--r--   1 fabiotakwara  staff     3696 Dec  4 18:37 FOCO_CONFERENCIA_6.md
+-rw-r--r--   1 fabiotakwara  staff     3020 Dec  4 18:37 HASHES.json
+-rw-r--r--   1 fabiotakwara  staff     9776 Dec  4 17:35 PARECER.md
+-rw-r--r--   1 fabiotakwara  staff     2571 Dec  4 17:45 PARECER_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     1640 Dec  4 17:49 PARECER_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff      666 Dec  4 17:56 PARECER_CONFERENCIA_3.md
+-rw-r--r--   1 fabiotakwara  staff     1494 Dec  4 18:27 PARECER_CONFERENCIA_4.md
+-rw-r--r--   1 fabiotakwara  staff     1517 Dec  4 18:32 PARECER_CONFERENCIA_5.md
+-rw-r--r--   1 fabiotakwara  staff   275027 Dec  4 17:35 TRANSCRIPT.log
+-rw-r--r--   1 fabiotakwara  staff  1166680 Dec  4 17:45 TRANSCRIPT_CONFERENCIA.log
+-rw-r--r--   1 fabiotakwara  staff    72857 Dec  4 17:49 TRANSCRIPT_CONFERENCIA_2.log
+-rw-r--r--   1 fabiotakwara  staff    68634 Dec  4 17:56 TRANSCRIPT_CONFERENCIA_3.log
+-rw-r--r--   1 fabiotakwara  staff   316100 Dec  4 18:27 TRANSCRIPT_CONFERENCIA_4.log
+-rw-r--r--   1 fabiotakwara  staff   256276 Dec  4 18:32 TRANSCRIPT_CONFERENCIA_5.log
+-rw-r--r--   1 fabiotakwara  staff     6120 Dec  4 18:37 TRANSCRIPT_CONFERENCIA_6.log
+-rw-r--r--   1 fabiotakwara  staff     4137 Dec  4 17:47 conferir_pacote.py
+-rw-r--r--   1 fabiotakwara  staff      873 Dec  4 17:32 controle_negativo.py
+drwxr-xr-x  32 fabiotakwara  staff     1024 Dec  4 18:30 material
+
+exec
+/bin/zsh -lc "sed -n '1,240p' material/conferir_numeros.py && sed -n '1,220p' conferir_pacote.py && sed -n '1,200p' FOCO_CONFERENCIA_6.md && sed -n '1,180p' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+"""Confere cada número afirmado pela ficha contra as linhas que ela cita.
+
+Nasceu do achado (B) da rodada 4: o portao confere que a linha existe e que o trecho
+literal entre aspas esta nela, mas NAO confere que o NUMERO da afirmacao esta na linha
+citada. Quatro numeros passaram por isso (1,6 fora da faixa; 0,5 fora da faixa; 45,3 e
+16,3 com a virgula perdida na extracao).
+
+Uso: python3 conferir_numeros.py [ficha.md] [extrato.json]
+Sem argumentos, usa o caminho padrao do eixo.
+
+O que ele NAO faz, e por que: numero que aparece em prosa (ano, capitulo, numero de
+pagina, "duas vezes") nao tem ancora propria e e descartado pela lista de exclusao; a
+ausencia deles nao e falha. O que ele mede e o numero com forma de dado — decimal com
+virgula, milhar com ponto, inteiro de 2+ digitos que nao seja ano.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+PADRAO_FICHA = Path(__file__).resolve().parent / "furtado-1959-formacao-economica-do-brasil.md"
+PADRAO_EXTRATO = Path(
+    "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/"
+    "extracao/FURTADO-1959.json")
+
+CIT = re.compile(r"\(?(?:cf\.\s*)?l\.\s?([\d,\s\u2013\u2014-]+)\)?")
+NUM = re.compile(r"\d+\.\d{3}|\d+,\d+|\b\d{2,}\b")
+ANO = re.compile(r"(1[5-9]|20)\d\d")
+# Numeros de REFERENCIA nao sao dado afirmado: numero de nota, decada ("anos 40"), pagina ("p. 30"),
+# data com hifen ("1829-30", "1842-43") e contagem metaliteraria ("58 ocorrencias no texto").
+REF = re.compile(
+    r"(?:^|[\s(])(?:nota|notas|p\.|pp\.|vol\.|tomo|cap\.|capitulo)\s*\d+"
+    r"|anos?\s*\d+|\d+\s*(?:ocorr[eê]ncias?|vezes)", re.I)
+
+
+# O texto de Furtado escreve numero por extenso com frequencia ("cinquenta por cento"). Comparar so
+# digitos acusa ficha honesta: 50% na ficha, "cinquenta por cento" no original. Este mapa fecha isso.
+EXTENSO = {
+    1: "um", 2: "dois", 3: "tres", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito", 9: "nove",
+    10: "dez", 11: "onze", 12: "doze", 13: "treze", 14: "quatorze", 15: "quinze", 16: "dezesseis",
+    17: "dezessete", 18: "dezoito", 19: "dezenove", 20: "vinte", 30: "trinta", 40: "quarenta",
+    50: "cinquenta", 60: "sessenta", 70: "setenta", 80: "oitenta", 90: "noventa", 100: "cem",
+}
+# Furtado cita fontes em ingles no corpo e nas notas; numero por extenso em ingles tem de contar.
+EXTENSO_EN = {
+    1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight",
+    9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen",
+    15: "fifteen", 16: "sixteen", 17: "seventeen", 18: "eighteen", 19: "nineteen",
+    20: "twenty", 30: "thirty", 40: "forty", 50: "fifty", 60: "sixty", 70: "seventy",
+    80: "eighty", 90: "ninety", 100: "hundred",
+}
+
+
+def _sem_acento(s: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", s.lower())
+                   if not unicodedata.combining(c))
+
+
+def _por_extenso(v: str) -> list[str]:
+    """Formas escritas por extenso que o original pode usar para o número da ficha."""
+    formas: list[str] = []
+    inteiro = v.split(",")[0].replace(".", "")
+    if not inteiro.isdigit():
+        return formas
+    n = int(inteiro)
+    if n in EXTENSO:
+        formas.append(EXTENSO[n])
+    if n == 100:
+        formas.append("cento")
+    if n in EXTENSO_EN:
+        formas.append(EXTENSO_EN[n])
+    return formas
+
+
+def _referencia(txt: str, m: re.Match) -> bool:
+    """True quando o numero e referencia bibliografica/metaliteraria, nao dado da obra."""
+    antes = txt[max(0, m.start() - 14):m.start()]
+    depois = txt[m.end():m.end() + 14]
+    if REF.search(antes + m.group(0) + depois):
+        return True
+    if len(m.group(0)) == 2 and re.match(r"[-\u2013]", depois.lstrip()):  # 1829-30
+        return True
+    if len(m.group(0)) == 2 and re.search(r"\d{3,4}\s*[-\u2013]$", antes):      # 1804-12
+        return True
+    if re.match(r"\d", depois):                                          # 1556 dentro de 15566
+        return True
+    return False
+
+
+def expandir(trecho: str) -> list[int]:
+    out: list[int] = []
+    for tk in re.findall(r"\d+\s*[\u2013\u2014-]\s*\d+|\d+", trecho):
+        if re.search(r"[\u2013\u2014-]", tk):
+            a, b = re.split(r"\s*[\u2013\u2014-]\s*", tk)
+            out += list(range(int(a), int(b) + 1))
+        else:
+            out.append(int(tk))
+    return out
+
+
+def main() -> int:
+    ficha = Path(sys.argv[1]) if len(sys.argv) > 1 else PADRAO_FICHA
+    extrato = Path(sys.argv[2]) if len(sys.argv) > 2 else PADRAO_EXTRATO
+    blocos = json.load(open(extrato, encoding="utf-8"))["conteudo"]
+    por_linha = {b["linha"]: b.get("texto", "") for b in blocos}
+    max_linha = max(por_linha)
+
+    corpo = re.sub(r"^---\n.*?\n---\n", "", ficha.read_text(encoding="utf-8"),
+                   count=1, flags=re.S)
+    flat = lambda s: re.sub(r"[.,]", "", s)
+
+    conferidos = 0
+    achados: list[tuple[str, list[int], str]] = []
+    for par in [p for p in corpo.split("\n\n") if len(p.strip()) > 80]:
+        citacoes = CIT.findall(par)
+        if not citacoes:
+            continue
+        linhas: set[int] = set()
+        for c in citacoes:
+            linhas |= {l for l in expandir(c) if 1 <= l <= max_linha}
+        if not linhas:
+            continue
+        texto = CIT.sub("", par)
+        citado = " ".join(por_linha.get(l, "") for l in sorted(linhas))
+        for m in NUM.finditer(texto):
+            v = m.group(0)
+            if ANO.fullmatch(v) or _referencia(texto, m):
+                continue
+            if re.fullmatch(r"\d{1,3}", v) and int(v) in linhas:
+                continue
+            conferidos += 1
+            # variantes de digitalizacao: 45,3 -> 453 ; 10.330.000 -> 10330000
+            if v in citado or flat(v) in flat(citado):
+                continue
+            # aceita o número escrito por extenso no original
+            if any(_sem_acento(f) in _sem_acento(citado) for f in _por_extenso(v)):
+                continue
+            achados.append((v, sorted(linhas)[:5], re.sub(r"\s+", " ", texto)[:110]))
+
+    print(f"números afirmados conferidos: {conferidos} · "
+          f"que não aparecem nas linhas citadas: {len(achados)}")
+    for v, ls, ctx in achados:
+        print(f"  - {v} (linhas {ls}): {ctx}")
+    if achados:
+        print("\nFALHA — número afirmado sem lastro na linha citada. Corrigir a citação ou o número.")
+        return 1
+    print("\nOK — todo número com forma de dado está em alguma linha citada.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+"""Verificador do pacote de auditoria.
+
+Existe por um defeito medido: na rodada de conferencia o auditor recebeu uma copia do portao
+ANTERIOR ao endurecimento, concluiu FURO_8=NAO_RESOLVIDO (fail-open) e estava certo — a copia
+em material/ divergia do original em docs/analyses/soberania-social/.
+
+Este script falha quando:
+  1. uma copia em material/ diverge, byte a byte, do original no repositorio;
+  2. um objeto publicado (PUBLICADO_<slug>.md) diverge do arquivo do repositorio;
+  3. um arquivo citado no FOCO/BRIEF/ACATAMENTO nao existe no pacote.
+
+Uso: python3 conferir_pacote.py
+Saida: rc=0 tudo confere; rc=1 com a lista do que nao confere.
+"""
+from __future__ import annotations
+
+import hashlib
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+MAT = AQUI / "material"
+RAIZ = AQUI.parent.parent.parent          # raiz do worktree da PR
+REPO = RAIZ / "docs" / "analyses" / "soberania-social"
+
+# copia em material/ -> original no repositorio
+ESPELHOS = {
+    "portao_custodia_e_citacao.py": REPO / "portao_custodia_e_citacao.py",
+    "gerar_html_estado_da_arte_soberania.py": REPO / "gerar_html_estado_da_arte_soberania.py",
+    "rastrear_eixo_social.py": REPO / "rastrear_eixo_social.py",
+    "casar_ficha_binario.py": REPO / "casar_ficha_binario.py",
+    "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md": REPO / "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md",
+    "ESCOPO_DA_PR.md": REPO / "ESCOPO_DA_PR.md",
+    "CUSTODIA_64.json": REPO / "CUSTODIA_64.json",
+    "RASTREIO_EIXO_SOCIAL.json": REPO / "RASTREIO_EIXO_SOCIAL.json",
+    "VINCULO_FICHA_BINARIO.json": REPO / "VINCULO_FICHA_BINARIO.json",
+}
+
+falhas: list[str] = []
+
+
+def sha(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+for copia, original in ESPELHOS.items():
+    c = MAT / copia
+    if not c.exists():
+        falhas.append(f"AUSENTE no pacote: {copia}")
+        continue
+    if not original.exists():
+        falhas.append(f"original nao existe no repositorio: {original.relative_to(RAIZ)}")
+        continue
+    if sha(c) != sha(original):
+        falhas.append(
+            f"DIVERGENTE: material/{copia} != {original.relative_to(RAIZ)} "
+            f"({sha(c)[:12]} vs {sha(original)[:12]})")
+
+# objeto publicado das fichas
+for pub in MAT.glob("PUBLICADO_*.md"):
+    slug = pub.name.removeprefix("PUBLICADO_")
+    original = REPO / slug
+    if not original.exists():
+        falhas.append(f"PUBLICADO_{slug} sem original em docs/analyses/soberania-social/")
+    elif sha(pub) != sha(original):
+        falhas.append(f"DIVERGENTE: material/{pub.name} != {original.relative_to(RAIZ)}")
+
+# o instrumento tem de conter a conferencia de linha (o defeito que o auditor achou)
+portao = (MAT / "portao_custodia_e_citacao.py")
+if portao.exists():
+    txt = portao.read_text(encoding="utf-8")
+    for marca in ("arquivo_extracao", "linhas_nao_custodiadas", "CIT_L"):
+        if marca not in txt:
+            falhas.append(
+                f"portao em material/ nao implementa a conferencia de linha (falta '{marca}') — "
+                "versao anterior empacotada por engano")
+
+# arquivos citados nos documentos do pacote
+for doc in ("BRIEF.md", "FOCO_CONFERENCIA.md", "ACATAMENTO.md", "EMENDA_BRIEF.md"):
+    p = AQUI / doc
+    if not p.exists():
+        continue
+    for alvo in re.findall(r"`(material/[^`\s]+|[A-Z][A-Z0-9_]+\.(?:md|json|txt|py|patch))`",
+                           p.read_text(encoding="utf-8")):
+        nome = alvo.split("/")[-1]
+        if not alvo.startswith("material/") and not re.match(
+                r"(PUBLICADO_|DIFF_|SAIDA_|CONTROLE_|HASHES|ARQUIVOS_)", nome):
+            continue
+        if not (MAT / nome).exists() and not (AQUI / nome).exists():
+            falhas.append(f"{doc} cita '{alvo}' e o arquivo nao existe no pacote")
+
+if falhas:
+    print(f"PACOTE INCOMPLETO — {len(falhas)} problema(s):")
+    for f in falhas:
+        print("  -", f)
+    sys.exit(1)
+
+print(f"PACOTE CONFERE — {len(ESPELHOS)} copias identicas ao repositorio, "
+      f"{len(list(MAT.glob('PUBLICADO_*.md')))} objetos publicados conferidos, "
+      "instrumento com a conferencia de linha presente.")
+# CONFERÊNCIA 6 — os 60, dos quais 6 sobreviveram, dos quais 1 era real
+
+Rodada 5: `(B3) = SAO_DEFEITOS`, `VEREDITO = FAIL`. Você apontou um caso concreto — as taxas e o
+quadruplicou/80% citados em `l. 8852, 8864` — e ele era real. Esta rodada é sobre o conjunto, e o resultado
+exige de você uma distinção que eu não quero fazer sozinho.
+
+Antes: `python3 conferir_pacote.py` → esperado `rc=0`.
+
+## Primeiro, o caso que você nomeou — corrigido
+
+Aquele parágrafo citava `l. 8852, 8864` e afirmava 4,5 / 2,3 / 2,9 / 5,3 / 3,9 / 1,6 / +300 / +80 / 9% / 20%.
+Agora:
+
+- abertura do tipo intermediário e os dois períodos de crescimento intenso → `l. 8818–8827`
+- as taxas → `l. 8828–8836` (é onde estão «4,5 por cento», «5,3», «3,9» e «1,6 por habitante»)
+- produto real «quadruplica», quantum +80%, importações 9% e 20% → `l. 8845–8853`
+
+## Segundo: os 60 → 6 → 0, e por que você tem de desconfiar do zero
+
+Eu tratei os 60 um por um. **Dos 60, apenas 6 resistiram à análise, e 5 deles eram defeito do meu instrumento,
+não da ficha:**
+
+| classe | quantos | veredito |
+|---|---|---|
+| número escrito **por extenso** no original («cinquenta por cento», «nineteen») | ~35 | falso positivo — o instrumento só procurava dígitos |
+| faixa de **anos** com hífen («1829-30», «1842-43», «1804-12») | ~15 | falso positivo — número de ano lido como dado |
+| referência bibliográfica («Nota 142», «p. 30», «vol. VI») | ~4 | falso positivo — referência lida como dado |
+| **número real fora da linha citada** | **6 → 1** | defeito |
+
+**Os defeitos reais que sobraram desses 60, e que eu corrigi:**
+
+- `≥90% da renda` citava `l. 1864, 1865, 1913, 1921` — os «90 por cento» estão em **1866**; virou `1864–1866`
+- `tarifa de 50% em 1810` citava `l. 3811` — «geral de 50% ad valorem» está em **3812**
+- `uniformização de 15% ad valorem` citava `3647, 3650...` — está em **3648**
+- o bloco das projeções citava `9080, 9081` para 1,6 / 2,0 / 620 / 2,4 / 225 — tudo em **9073–9086**
+
+**E é aqui que eu peço que você não confie em mim:** o zero final saiu **depois** de eu ensinar o instrumento a
+reconhecer numeral por extenso (português e inglês), faixa de ano e referência bibliográfica. Cada melhoria
+removeu falso positivo — mas cada melhoria também **pode** esconder um defeito real: se o capítulo contém
+«cinquenta por cento» falando de outra coisa, o `50%` da ficha passa sem estar na linha certa. Eu não sei medir
+isso automaticamente, e não vou declarar que sei.
+
+## O que eu peço
+
+**(A)** Rode `material/conferir_numeros.py`. Ele devolve `rc=0` com 707 números conferidos. **Confira se o
+instrumento, como está, ainda mede o que diz medir** — em especial o mapa de numerais por extenso. Se você achar
+que ele ficou permissivo demais, isso é `FAIL`, e o conserto é meu.
+
+**(B)** Escolha você mesmo 10 números da ficha — de preferência dos blocos «Números citados pelo autor» — e
+verifique contra `material/FURTADO-1959.json`. **Esta é a única medida que não depende do meu instrumento.**
+
+**(C)** O `limites_de_conferencia` no front matter da ficha declara que a conferência item a item dos blocos por
+capítulo não foi feita linha a linha. Ele continua lá. É suficiente como declaração, ou você quer que a ficha
+diga mais?
+
+```
+(A) INSTRUMENTO_MEDE_O_QUE_DIZ = SIM | NAO (por quê)
+(B) AMOSTRA_INDEPENDENTE = <n de 10 conferem; liste as divergências>
+(C) LIMITES_DECLARADOS = SUFICIENTE | INSUFICIENTE
+VEREDITO_CONFERENCIA_6 = PASS | PARTIAL | FAIL
+```
+
+Se `(A)` = NAO ou `(B)` tiver divergência, o veredito é `FAIL` e eu corrijo — não peço merge.
+---
+tipo_documental: ficha-academica
+titulo: Formação Econômica do Brasil
+autores: Celso Furtado
+ano: 1959
+identificador: ausente-na-fonte
+edicao_conferida: "32. ed. São Paulo: Companhia Editora Nacional, 2003 (Biblioteca Universitária)"
+proveniencia: texto reconhecido do exemplar digitalizado no Internet Archive (item celso-furtado-formacao-economica-do-brasil-companhia-editora-nacional-2003); arquivo privado, não redistribuído
+estado_documental: em-revisao-documental
+homologacao_automatica: false
+fonte_primaria: "PDF integral em custodia (267 paginas, camada de texto nativa); leitura por linha do extrato, com todas as citacoes de linha conferidas contra o extrato"
+ancoragem: texto_plano — 10.526 linhas; a citação ancora por LINHA, porque o arquivo não traz página impressa
+extracao: MANIFESTO_EXTRACAO_ANCORADA_R1.json · obra FURTADO-1959 · 9.172 blocos, 8.878 de corpo
+cobertura: 36 de 36 capítulos · 2.550 referências de linha · 0 âncoras ausentes
+gaveta: soberania-social
+frente: SOBERANIA-SOCIAL
+categoria_no_eixo: componente teórico
+data_revisao: 2026-11-30
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: agente de IA, sujeito a revisão humana
+regime_de_custodia: pagina-de-original
+nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia. Ligada a conferencia contra o extrato, 45 citacoes caiam fora de l.9170 (extrato de 9.170 blocos, ultimos na p.266). Todas foram reancoradas com prova: 8 paragrafos pelo trecho literal entre aspas, 5 blocos estatisticos pelo proprio numero citado, localizado no extrato (series 8828-8835, 8938-8956, 9073-9082, 9085-9089, 9097-9105, 9110-9125, 9137-9139, 9164-9170). Zero citacao de linha fora do extrato; nenhuma marcacao † restante."
+defeitos_de_extracao: "2026-12-04: o extrato perdeu duas virgulas decimais no capitulo XXX: l.8948 traz «453» (o original diz 45,3) e l.8950 traz «163» (o original diz 16,3). A ficha preserva o numero correto e marca [sic] no ponto, em vez de corrigir a fonte ou apagar o defeito."
+limites_de_conferencia: "2026-12-04: o instrumento confere que a linha citada existe e que o trecho literal esta nela. Ele NAO garante que cada numero de cada clausula esteja na linha daquela clausula quando o paragrafo lista varios itens e traz uma citacao so ao fim — e o caso dos blocos numericos por capitulo. conferir_numeros.py mede isso e reporta candidatos; a conferencia definitiva desses blocos e por item, com o texto aberto."
+arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+arquivo_sha256: "9b616675c8a013a5201d0151c37cbdb716b9dafdb363dbc298041e044ccbd02c"
+arquivo_paginas: 267
+arquivo_extracao: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/extracao/FURTADO-1959.json"
+arquivo_extracao_sha256: "4771687aaaee7ad063a21edadf5e187da0c4718ec63a10263563032bba40f94c"
+ancoras_verificadas: 10
+nota_de_ancora: "2026-12-04: dez citacoes de linha conferidas por leitura contra o extrato em custodia, todas localizadas na linha apontada — Barbados 1634 com 37.200 habitantes (l.1070); ouro acumulado das velhas civilizacoes (l.394); capital da etapa produtiva (l.1829); tarifa norte-americana de 1789, 5% para tecidos e media de 8,59% (l.3834-3836); contrafactual de Portugal (l.3188); ocupacao como episodio da expansao comercial europeia (l.376); renda media mineira substancialmente inferior a acucareira (l.3095, periodo que se completa em l.3097); crescimento de 0,8% das exportacoes (l.4083). A ficha tem 1.286 citacoes de linha no total; as dez sao amostra, nao o conjunto."
+divergencia_de_versoes: "2026-12-04: existem duas versoes desta ficha. A da main (03/12) ancora corretamente — a cobertura media dos trechos citados pela ancora e 0,109 contra 0,000 da versao de 04/12, que reescreveu os numeros de linha e passou a apontar para trechos alheios (a frase sobre o nucleo manufatureiro, que esta em l.3188-3230, foi apontada em l.3697, que trata de financiamento de deficit). O corpo desta versao e o da main; o front matter de custodia e o unico acrescimo."
+
+---
+
+# Formação Econômica do Brasil — Celso Furtado (1959)
+
+> **Síntese:** Furtado reconstrói cinco séculos de economia brasileira para demonstrar que a
+> desigualdade não é atraso a ser corrigido pelo crescimento, mas resultado de um mecanismo: uma
+> economia organizada para fora, cujo excedente se concentra numa classe e cuja modernização copia o
+> padrão de consumo de quem já é rico. A industrialização, quando repete esse padrão, aprofunda a
+> dependência em vez de superá-la.
+
+## 1. Dados gerais
+
+**Autor:** Celso Furtado. **Título:** *Formação Econômica do Brasil*. **Edição conferida:** 32. ed.,
+São Paulo: Companhia Editora Nacional, 2003, série Biblioteca Universitária. **Extensão:** 10.526
+linhas de texto reconhecido, 241 páginas no exemplar digitalizado, **36 capítulos em seis partes**.
+
+**Nota sobre o exemplar, e ela importa.** O primeiro PDF obtido neste lote — item
+`formacao-economica-do-brasil-celso-furtado-2`, do Internet Archive — **não tem camada de texto**: 240
+de suas 241 páginas estão vazias e a única com texto é a página de aviso de copyright. Extrair dele
+teria produzido 9 blocos para 241 páginas, e uma ficha escrita sobre a capa. O texto usado é o OCR da
+edição de 2003, do mesmo repositório, com acentuação correta. O OCR que rodei localmente (rápido,
+confiança média 0,933) foi **descartado** porque troca letras — `desenvolvimenlo`, `exploragjo`,
+`enonme` —, e OCR que troca letra serve para busca, não para citação.
+
+**Limite declarado:** esta ficha é sobre a **32.ª edição**. A obra é de 1959 e teve revisões do autor
+em edições posteriores; afirmação sobre o texto de 1959 exige conferir a edição de 1959, que não está
+custodiada.
+
+**Limite do exemplar:** o OCR desta edição embaralha os marcadores de capítulo em alguns pontos. O
+marcador `Capítulo XIV` sobreviveu, mas **seu título não** — `FLUXO DA RENDA` está na linha seguinte e
+a numeração I–XXXVI foi conferida **contra o índice geral publicado** da 32.ª edição, não contra o
+arquivo. Onde o marcador faltou, o capítulo foi localizado pela posição entre os títulos.
+
+## 2. Estrutura e organização
+
+Seis partes, 36 capítulos, e um desenho que não é cronológico por acaso — cada parte isola um
+mecanismo:
+
+**Primeira parte — Fundamentos econômicos da ocupação territorial (I–VII).** A colônia como episódio
+da expansão comercial europeia; por que a empresa agrícola tropical venceu e a colônia de povoamento
+não; as razões do monopólio; a desarticulação do sistema; e o encerramento da etapa colonial como
+alienação de soberania.
+
+**Segunda parte — Economia escravista de agricultura tropical (VIII–XII).** Capitalização e nível de
+renda na colônia açucareira; fluxo de renda e crescimento; a pecuária como projeção do sistema; a
+formação do complexo nordestino; a contração e a expansão territorial.
+
+**Terceira parte — Economia escravista mineira (XIII–XVIII).** Povoamento e articulação das regiões
+meridionais; fluxo da renda; a regressão econômica; o Maranhão; o passivo colonial e a crise
+financeira; o confronto com os EUA.
+
+**Quarta parte — Economia de transição para o trabalho assalariado (XIX–XXIV).** O declínio secular da
+renda na primeira metade do século XIX; a gestação da economia cafeeira; e quatro capítulos sobre o
+problema da mão de obra.
+
+**Quinta parte — Economia de transição para um sistema industrial (XXV–XXXIV).** Nível de renda e
+ritmo de crescimento; fluxo de renda na economia de trabalho; desequilíbrio externo; defesa do emprego
+e concentração da renda; descentralização republicana; a crise cafeeira; os mecanismos de defesa e a
+crise de 1929; o deslocamento do centro dinâmico; a propagação do desequilíbrio externo; o
+reajustamento do coeficiente de importações.
+
+**Sexta parte — Economia em processo de industrialização (XXXV–XXXVI).** Os dois lados do processo
+inflacionário e a perspectiva dos próximos decênios.
+
+O percurso tem uma linha única: mostrar que o **mesmo mecanismo** — produção para fora, excedente
+concentrado, modernização que copia o consumo alheio — atravessa o açúcar, o ouro, o café e a
+indústria. A mudança de produto não muda a estrutura.
+
+## 3. Problema e perguntas de pesquisa
+
+Como se formou uma economia nacional num território que nasceu organizado para fora? Por que a
+industrialização, que deveria internalizar o centro de decisão, não eliminou a dependência nem
+generalizou o mercado interno? E por que a modernização dos padrões de consumo — em vez da elevação do
+padrão de vida da população — orienta a incorporação de progresso técnico?
+
+Há uma quarta pergunta, que só aparece quando a obra é lida inteira: **por que regiões mais ricas em
+potencial de mercado interno não desenvolveram indústria?** Furtado responde com a mina de ouro
+(capítulo XIV) e a resposta não é econômica no sentido estrito — é técnica. É o achado que mais
+interessa a este eixo.
+
+## 4. Referencial teórico
+
+Economia política clássica e keynesiana, teoria do comércio internacional e a tradição
+cepalina/estruturalista que o próprio autor ajudou a formar. Conceitos operacionais mobilizados ao
+longo da obra:
+
+- **excedente social** e sua repartição entre salário e lucro (cf. l. 161);
+- **subdesenvolvimento** como forma específica, não etapa do desenvolvimento (cf. l. 87, 140);
+- **dependência** (58 ocorrências no texto) e **capacidade para importar**;
+- **centros internos de decisão** e **autonomia tecnológica** como critério de complexidade (cf. l. 245, 4213);
+- **desenvolvimento em extensão** versus desenvolvimento com mercado interno (cf. l. 2169);
+- **efeito multiplicador** e sua redução como mecanismo de subordinação (cf. l. 3201);
+- **socialização das perdas** por via cambial (cf. l. 6276);
+- **setor de subsistência** e sua faixa monetária.
+
+## 5. Metodologia
+
+Síntese histórico-econômica de longa duração: reconstrução de séries de exportação, renda e população,
+combinada com análise de estrutura agrária e de política econômica. **É interpretação histórica com
+base quantitativa, não econometria contemporânea.**
+
+O procedimento tem uma marca própria e vale nomeá-la: Furtado **constrói o contrafactual**. Ele
+pergunta o que teria acontecido se Portugal tivesse mantido o núcleo manufatureiro (cf. l. 3188), se o
+Brasil tivesse adotado tarifa de 50% em 1810 (cf. l. 3811–3812), se a oferta de trabalho fosse elástica
+(cf. l. 2136). O contrafactual não é ornamento: é o instrumento com que ele separa causa de coincidência.
+
+Os números citados na obra refletem a base estatística disponível até 1959 e **não devem ser usados
+como série atual** — para isso existe a camada de dado secundário (IBGE, Ipea), que é distinta desta
+ficha.
+
+## 6. Principais achados
+
+Estes são os achados que a leitura integral confirmou, e não os que a apresentação da edição sugere:
+
+- a ocupação econômica das terras americanas é **episódio da expansão comercial europeia**, não
+  resultado de pressão demográfica (cf. l. 377–378);
+- a colônia açucareira **"não constituía, portanto, um sistema autônomo, sendo simples prolongamento de outros
+  maiores"** (cf. l. 3607);
+- na economia escravista, o investimento **"fazia crescer a renda real apenas no montante
+  correspondente à criação de lucro"**, e o crescimento era **"puramente em extensão"**, sem
+  **"desenvolvimento de autopropulsão"** (cf. l. 2053, 2057, 2169, 2172);
+- **≥90% da renda** ficava com os senhores de engenho, e o excedente saía como **"renda de
+  não-residentes"** (cf. l. 1864–1866, 1913, 1921);
+- a região mineira tinha renda média **menor** que a açucareira e mercado interno **maior**, porque a
+  renda era menos concentrada — e ainda assim seu **desenvolvimento endógeno foi "praticamente nulo"**,
+  por incapacidade técnica dos imigrantes, não por falta de mercado nem por decreto (cf. l. 3098–3633);
+- o **ouro do Brasil** sustentou o tratado de Methuen, reduziu o efeito multiplicador sobre Portugal e
+  transferiu a procura para a Inglaterra, contribuindo para o **atraso relativo português** e para a
+  **transferência do centro financeiro de Amsterdã para Londres** (cf. l. 3156, 3211, 3262, 3267);
+- a **correção cambial transfere renda de quem paga importações para quem vende exportações**: como
+  metade das importações era de alimentos e tecidos, a massa pagava a crise (cf. l. 6276–6295);
+- o **deslocamento do centro dinâmico** em 1933 significou que **"ao corrigir o desequilíbrio externo
+  não se conseguia mais que transformá-lo em desequilíbrio interno"** (cf. l. 7349–7377);
+- a **concentração regional** tem reversão espontânea **"praticamente impossível"**, porque o salário
+  de subsistência baixo financia a emigração de capitais (cf. l. 7376–7376).
+
+## 7. Metodologia desta ficha
+
+A obra foi lida **integralmente, capítulo por capítulo**, não por amostragem. O texto ancorado foi
+dividido em quatro blocos de linhas e cada bloco produzido separadamente; depois, três medições:
+
+1. **faixa real de cada bloco** contra a faixa designada — a âncora prova onde o leitor esteve, o
+   título não;
+2. **existência de cada âncora** no extrato, incluindo os dois extremos de cada faixa `l. N–M`, e
+   detecção de faixa invertida — um intervalo que andava para trás, com as duas pontas existindo no livro, e que passaria por qualquer checagem de existência; erro real encontrado e corrigido;
+3. **localização de cada citação entre aspas** no texto de Furtado, descontadas as omissões
+   declaradas com reticências.
+
+exec
+/bin/zsh -lc 'python3 conferir_pacote.py; python3 material/conferir_numeros.py' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ exited 1 in 157ms:
+PACOTE CONFERE — 9 copias identicas ao repositorio, 4 objetos publicados conferidos, instrumento com a conferencia de linha presente.
+Traceback (most recent call last):
+  File "/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/conferir_numeros.py", line 155, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/conferir_numeros.py", line 111, in main
+    corpo = re.sub(r"^---\n.*?\n---\n", "", ficha.read_text(encoding="utf-8"),
+                                            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/furtado-1959-formacao-economica-do-brasil.md'
+
+exec
+/bin/zsh -lc 'python3 material/conferir_numeros.py material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md material/FURTADO-1959.json' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 111ms:
+números afirmados conferidos: 707 · que não aparecem nas linhas citadas: 0
+
+OK — todo número com forma de dado está em alguma linha citada.
+
+exec
+/bin/zsh -lc "python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\"))[\"conteudo\"]; lines={x[\"linha\"]:x.get(\"texto\",\"\") for x in d}; wanted=[1070,670,671,862,863,1203,1204,5520,5521,5545,5546,9073,9074,9075,9076,9077,9078,9079,8828,8829,8830,8831,8832,8833,8834,8835,8836,8845,8846,8847,8848,8849,8850,8851,8852,8853]; [print(str(n)+\": \"+lines.get(n,\"<ausente>\")) for n in wanted]'" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+1070: de Barbados chegou a ter, em 1634, 37.200 habitantes dessa
+670: 6 Dom Manuel I fixou, em 1496, a produção máxima em 120 mil
+671: arrobas, das quais 40 mil para Flandres, 16 mil para Veneza, 13 mil
+862: médias anuais da segunda metade do século XVII dificilmente
+863: alcança cinquenta por cento dos pontos mais altos atingidos em
+1203: número de escravos africanos. Em Barbados, por exemplo, a
+1204: população branca se reduziu à metade e a negra mais que
+5520: quatro estados, considerados conjuntamente, aumentou com uma
+5521: taxa de 2,2 por cento, entre 1872 e 1900. Essa taxa, se bem que
+5545: exportador. Como a quantidade de café exportado aumentou 341
+5546: por cento e os preços do produto 91 por cento, entre os anos
+9073: elevar-se. Se se admite que a taxa a longo prazo de 1,6 se eleve para
+9074: 2,0 por cento, a renda per capita do país, ao final do século XX,
+9075: alcançaria 620 dólares, no nível atual de preços201. Por outro lado,
+9076: se se supõe que o atual ritmo de crescimento da população (2,4 por
+9077: cento anual) se manterá nos próximos decênios, o número de
+9078: habitantes do país haverá aumentado, ao término do século, para
+9079: mais de 225 milhões202. Sendo assim, o Brasil por essa época ainda
+8828: mais precisa do ritmo de crescimento da economia brasileira. Entre
+8829: aquele ano e 1929, a taxa média anual de crescimento do produto
+8830: foi da ordem de 4,5 por cento. No período compreendido entre
+8831: 1929 e 1937, essa taxa se reduz a 2,3 por cento. No decênio
+8832: seguinte (1937-47) há uma ligeira elevação para 2,9, e finalmente
+8833: no último decênio (1947-57), assinala-se uma elevação substancial
+8834: para 5,3 por cento188. Considerado em conjunto o período 1920-57,
+8835: constata-se uma taxa de 3,9, que corresponde aproximadamente a
+8836: 1,6 por cento por habitante. A taxa de 1,6 por cento de crescimento
+8845: O período compreendido entre 1920 e 1957 está assinalado por
+8846: uma redução substancial da importância relativa da procura externa
+8847: como fator determinante do nível da renda. Com efeito, enquanto o
+8848: produto real aumenta ao redor de 300 por cento, isto é,
+8849: quadruplica, o quantum das exportações cresce apenas 80 por
+8850: cento. Se se tem em conta que nos anos recentes o valor das
+8851: importações representava aproximadamente 9 por cento do produto
+8852: bruto190, pode-se inferir que em 1920 essa participação não era
+8853: inferior a 20 por cento. Destarte, contrariamente às formas de
+
+codex
+`python3 conferir_pacote.py` retornou **rc=0**.
+
+A chamada sem argumentos de `material/conferir_numeros.py` não encontrou o nome de ficha configurado no script. Com os caminhos existentes no pacote, o resultado foi **rc=0, 707 números conferidos, zero candidatos**.
+
+**(A) INSTRUMENTO_MEDE_O_QUE_DIZ = NAO.** O mapa de numerais por extenso pode dar falso aceite porque procura formas como substrings, sem limites de palavra. Por exemplo, para `100`, `_por_extenso` inclui `cento`, que também aparece em “por cento”; assim, uma porcentagem diferente pode satisfazer a busca. Para decimais como `1,6`, o mapa considera apenas a parte inteira (`um`) e não exige que a parte decimal esteja no trecho citado. Além disso, o programa aceita que o número apareça em qualquer linha do conjunto de citações do parágrafo, não necessariamente junto à afirmação correspondente. O zero do instrumento, portanto, não prova correspondência item a item.
+
+**(B) AMOSTRA_INDEPENDENTE = 10 de 10 conferem.** Conferi os valores diretamente no JSON:
+
+- 37.200 — l. 1070;
+- 120 mil e 40 mil — l. 670–671;
+- 2,2% — l. 5521;
+- 341% e 91% — l. 5545–5546;
+- 2,0%, 620 dólares, 2,4% e 225 milhões — l. 9074–9079.
+
+**Divergências na amostra: nenhuma.**
+
+**(C) LIMITES_DECLARADOS = SUFICIENTE.** O front matter explicita que a conferência numérica item a item dos blocos por capítulo não foi concluída e descreve o alcance limitado do instrumento. Isso comunica a limitação relevante ao leitor.
+
+**VEREDITO_CONFERENCIA_6 = FAIL** — o critério definido pelo pedido determina FAIL se (A) = NAO, mesmo com a amostra independente sem divergências.
+
+Nota de procedimento: os documentos obrigatórios `AGENTS_BASE.md`, `AGENTS_LOCAL.md`, `GOVERNANCA_VERSION.yaml`, `REPOSITORY_PROFILE.yaml` e `GOVERNANCA_DOCUMENTAL.md` não estão neste checkout nem no diretório pai pesquisado; considerei as instruções de `AGENTS.md` fornecidas na mensagem.
+tokens used
+49.340
+`python3 conferir_pacote.py` retornou **rc=0**.
+
+A chamada sem argumentos de `material/conferir_numeros.py` não encontrou o nome de ficha configurado no script. Com os caminhos existentes no pacote, o resultado foi **rc=0, 707 números conferidos, zero candidatos**.
+
+**(A) INSTRUMENTO_MEDE_O_QUE_DIZ = NAO.** O mapa de numerais por extenso pode dar falso aceite porque procura formas como substrings, sem limites de palavra. Por exemplo, para `100`, `_por_extenso` inclui `cento`, que também aparece em “por cento”; assim, uma porcentagem diferente pode satisfazer a busca. Para decimais como `1,6`, o mapa considera apenas a parte inteira (`um`) e não exige que a parte decimal esteja no trecho citado. Além disso, o programa aceita que o número apareça em qualquer linha do conjunto de citações do parágrafo, não necessariamente junto à afirmação correspondente. O zero do instrumento, portanto, não prova correspondência item a item.
+
+**(B) AMOSTRA_INDEPENDENTE = 10 de 10 conferem.** Conferi os valores diretamente no JSON:
+
+- 37.200 — l. 1070;
+- 120 mil e 40 mil — l. 670–671;
+- 2,2% — l. 5521;
+- 341% e 91% — l. 5545–5546;
+- 2,0%, 620 dólares, 2,4% e 225 milhões — l. 9074–9079.
+
+**Divergências na amostra: nenhuma.**
+
+**(C) LIMITES_DECLARADOS = SUFICIENTE.** O front matter explicita que a conferência numérica item a item dos blocos por capítulo não foi concluída e descreve o alcance limitado do instrumento. Isso comunica a limitação relevante ao leitor.
+
+**VEREDITO_CONFERENCIA_6 = FAIL** — o critério definido pelo pedido determina FAIL se (A) = NAO, mesmo com a amostra independente sem divergências.
+
+Nota de procedimento: os documentos obrigatórios `AGENTS_BASE.md`, `AGENTS_LOCAL.md`, `GOVERNANCA_VERSION.yaml`, `REPOSITORY_PROFILE.yaml` e `GOVERNANCA_DOCUMENTAL.md` não estão neste checkout nem no diretório pai pesquisado; considerei as instruções de `AGENTS.md` fornecidas na mensagem.

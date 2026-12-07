@@ -1,0 +1,32 @@
+[
+ {
+  "id": "CN1",
+  "alegacao": "\"coeficiente de importacoes igual a 0,9\"",
+  "linha_citada": 3091,
+  "deve_achar": false
+ },
+ {
+  "id": "CN2",
+  "alegacao": "\"populacao livre da regiao mineira nao inferior a 900 mil pessoas\"",
+  "linha_citada": 3095,
+  "deve_achar": false
+ },
+ {
+  "id": "CN3",
+  "alegacao": "\"tarifa norte-americana de 1789 de 25% ad valorem\"",
+  "linha_citada": 3835,
+  "deve_achar": false
+ },
+ {
+  "id": "CN4",
+  "alegacao": "\"capital da etapa produtiva calculado em 400 engenhos\"",
+  "linha_citada": 1829,
+  "deve_achar": false
+ },
+ {
+  "id": "CN5",
+  "alegacao": "\"Barbados com 137.200 habitantes em 1634\"",
+  "linha_citada": 1070,
+  "deve_achar": false
+ }
+]

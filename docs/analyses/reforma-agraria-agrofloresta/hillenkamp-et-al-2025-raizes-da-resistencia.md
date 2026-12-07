@@ -35,6 +35,13 @@ palavras_chave:
   - mulheres
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/15-raizes-da-resistencia-construindo-territ-raizes-da-resistencia-construindo-territorios-femi.pdf"
+arquivo_sha256: "288cf7533fbdb2bd8531802495005bed3bc69b9704c36774bea7a1fe48f897d0"
+arquivo_paginas: 306
+motivo_escopo: "gênero e território"
+escopo_do_eixo: dentro
 ---
 
 # Ficha: Raízes da Resistência — construindo territórios feministas e agroecológicos no Brasil (Hillenkamp et al., orgs., 2025)

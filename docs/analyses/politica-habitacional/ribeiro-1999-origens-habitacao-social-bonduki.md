@@ -1,6 +1,6 @@
 ---
 tipo_documental: resenha-academica
-estado_documental: homologado-documentalmente
+estado_documental: em-revisao-documental
 titulo_resenhado: "Origens da habitação social no Brasil: arquitetura moderna, lei do inquilinato e difusão da casa própria"
 autor_da_obra: "Nabil Bonduki"
 edicao_da_obra: "São Paulo: Estação Liberdade, 1998"
@@ -17,9 +17,23 @@ issn: "não declarado na fonte"
 orcid: "não declarado na fonte"
 licenca: "não declarada na fonte"
 nota_direitos: "não declarada na fonte"
-fonte_primaria: "PDF integral conferido"
+fonte_primaria: "RIBEIRO, Luiz César de Queiroz. Resenha de BONDUKI, Nabil. Origens da habitação social no Brasil. R. B. Estudos Urbanos e Regionais, n. 1, p. 177-179, maio 1999. DOI 10.22296/2317-1529.1999n1p177; lida página a página em 2026-12-04"
 data_revisao: 2026-08-30
 responsavel_curadoria: "Fabio Takwara"
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário em custódia conferido por leitura integral das três páginas; paginação editorial 177-179, offset +176 sobre o PDF"
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/HIS_ATHIS/crisleme,+16-ribeiro.pdf"
+arquivo_sha256: "a0feb7bbf02ce82eca0fe6d3db75b2a42617df3482e5f0f4fd73cc1cd13840ba"
+arquivo_paginas: 3
+ancoras_verificadas: 11
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_ancora: "2026-12-04: leitura ancorada integral. Todas as citacoes localizadas nos originais: perguntas e padrao periferico na p.177; cinco milhoes, 70%, IAPs, esfera publica nao-estatal, Maricato e cidadania regulada na p.178; tolerancia seletiva e cidade competitiva na p.179."
+escopo_do_eixo: dentro
+paginas_verificadas: "177,178,179"
+offset_paginacao: 176
+paginas_impressas: "177-179 (PDF: 3 páginas)"
 ---
 
 # Ficha — *Origens da habitação social no Brasil*
@@ -57,7 +71,7 @@ A organização da obra é resumida em três momentos diferenciados pela lógica
 
 ## 3. Problema e perguntas de pesquisa
 
-A resenha abre com duas perguntas atribuídas ao problema histórico e político discutido pela obra: é possível alcançar a função social da moradia pelo mercado ou ela deve ser produzida e distribuída como bem de interesse social pela intervenção do Estado? É possível ampliar o acesso à moradia sem sacrificar as qualidades arquitetônica e urbanística dos espaços populares?
+A resenha abre com duas perguntas (p. 177): «É possível alcançar a função social da moradia pelo mercado ou ela deve ser produzida e distribuída como um bem de interesse social, pela intervenção do Estado? É possível promover o amplo acesso à moradia sem sacrificar as qualidades arquitetônica e urbanística dos espaços populares?»
 
 Essas perguntas são apresentadas como implicitamente formuladas na tese de doutoramento de Nabil Bonduki, posteriormente transformada em livro. A resenha as conecta ao duplo engajamento do autor como pesquisador e militante e aos desafios contemporâneos de pensar e agir sobre as grandes cidades quando a lógica de mercado é apresentada como solução universal para a questão social.
 
@@ -65,11 +79,11 @@ A questão analítica da presente ficha é reconstruída da resenha: como difere
 
 ## 4. Referencial teórico-conceitual
 
-O conceito de “padrão periférico” é destacado como contribuição de Bonduki para compreender o tripé casa própria, loteamento e autoconstrução na expansão urbana brasileira. A resenha o apresenta como padrão contraditório: espoliou o trabalhador ao permitir baixos salários urbanos pela ausência do custo da moradia, mas também lhe propiciou integração à sociedade urbana por meio do acesso a serviços coletivos, estabilidade de laços sociais e familiares e proteção econômica oferecida pelo patrimônio imobiliário.
+O conceito de «padrão perférico» [sic, p. 177] é atribuído a Bonduki como termo proposto «para a compreensão do tripé da expansão urbana brasileira – casa-própria/loteamento/autoconstrução» (p. 177). O erro de grafia é da fonte e se preserva. A resenha o apresenta como padrão contraditório: espoliou o trabalhador ao permitir baixos salários urbanos pela ausência do custo da moradia, mas também lhe propiciou integração à sociedade urbana por meio do acesso a serviços coletivos, estabilidade de laços sociais e familiares e proteção econômica oferecida pelo patrimônio imobiliário.
 
 A “habitação social” aparece como conceito mais amplo que a produção estatal direta. A resenha enfatiza intervenção pública na produção e financiamento da moradia, regulamentação dos aluguéis e complementação urbana das periferias geradas por loteamentos. Também registra a necessidade de incluir permissividade e tolerância com práticas populares de edificação e de enfrentar códigos e legislações que tratam a produção popular como ilegalidade.
 
-A “esfera pública não estatal” é apresentada como alternativa à dicotomia entre Estado e mercado: organizações não governamentais poderiam gerenciar programas sociais com melhores resultados, enquanto o poder público é descrito como ineficiente e sujeito ao clientelismo e o setor privado como orientado pelo lucro. A cidadania regulada e o modo de regulação do conflito social aparecem como chaves para interpretar a legalidade urbana.
+A «esfera pública não-estatal» é apresentada como alternativa à dicotomia entre Estado e mercado (p. 178): «as organizações não-governamentais podem gerenciar programas sociais com melhores resultados que o poder público, muitas vezes ineficiente e sujeito ao clientelismo, ou o setor privado, que se orienta basicamente em função do lucro». A cidadania regulada e o modo de regulação do conflito social aparecem como chaves para interpretar a legalidade urbana.
 
 A resenha ainda mobiliza os conceitos de sanitarismo, habitação como serviço público, produtivismo, mercado imobiliário, ilegalidade urbana, tolerância seletiva, estigmatização, exclusão e cidade competitiva. Esses conceitos são sistematizados a partir da argumentação de Ribeiro e dos argumentos que ele atribui à obra de Bonduki; não devem ser lidos como resultados de uma pesquisa produzida pela resenha.
 
@@ -93,13 +107,13 @@ Nesta resenha, “resultados” significa conteúdo da obra discutida e avaliaç
 
 **Era Vargas e IAPs.** Na “Era Vargas”, a intervenção pública é descrita em três frentes: produção e financiamento da moradia, regulamentação dos aluguéis e complementação urbana da periferia produzida por loteamentos. A moradia como serviço público teria permitido acesso sem minimizar qualidade em determinado momento, com desenhos urbanísticos voltados à socialização do operário. A resenha também registra a referência de Bonduki à qualidade dos conjuntos habitacionais dos IAPs.
 
-**Pós-1964 e produtivismo.** A política habitacional posterior a 1964 é caracterizada pelo produtivismo: grande volume de moradias, indicado na resenha como cinco milhões, acompanhado de rebaixamento da qualidade, sobretudo urbanística. A expansão das periferias autoconstruídas é relacionada à incapacidade de atender ao contingente populacional que chegou às grandes cidades depois da Segunda Guerra Mundial e à falta de recursos dos moradores.
+**Pós-1964 e produtivismo.** A política habitacional posterior a 1964 é caracterizada pela «concepção produtivista» (p. 178): «um grande volume de moradia produzida (cinco milhões), mas com o rebaixamento da qualidade da moradia, sobretudo no seu aspecto urbanístico» (p. 178). A expansão das periferias autoconstruídas é relacionada à incapacidade de atender ao contingente populacional que chegou às grandes cidades depois da Segunda Guerra Mundial e à falta de recursos dos moradores.
 
-**Propriedade e financiamento.** A resenha afirma que cerca de 70% da população urbana moraria em casa própria, invertendo a situação do início da história narrada. Ao mesmo tempo, a crise sanitário-ambiental das cidades indicaria a persistência de problemas dos “primórdios”. Ribeiro contrapõe a essa trajetória a proposta contemporânea de organizar o financiamento imobiliário integralmente sob condições de mercado e discute a necessidade de retomar política habitacional com qualidade.
+**Propriedade e financiamento.** A resenha afirma que «cerca de 70% mora hoje em casa própria, invertendo literalmente a situação vigente no início desta história» (p. 178). Ao mesmo tempo, a crise sanitário-ambiental das cidades indicaria a persistência de problemas dos “primórdios”. Ribeiro contrapõe a essa trajetória a proposta contemporânea de organizar o financiamento imobiliário integralmente sob condições de mercado e discute a necessidade de retomar política habitacional com qualidade.
 
 **Esfera pública e política habitacional.** Bonduki é apresentado como propondo intervenção baseada na noção de esfera pública não estatal. A resenha destaca informações sobre debates públicos que contribuíram para políticas habitacionais e para a elaboração das ilustrações históricas. A avaliação não idealiza automaticamente o Estado: registra sua ineficiência e sujeição ao clientelismo, bem como a orientação lucrativa do setor privado.
 
-**Ilegalidade urbana e periferia.** A resenha sustenta que práticas populares de construção, inclusive a permissividade com códigos e edificações irregulares ou clandestinas, integram a história da política habitacional. A análise de Ermínia Maricato é citada para discutir periferia do capitalismo, ilegalidade, desigualdade e violência, e a manutenção da dualidade entre cidade legal e cidade ilegal como parte do modo de regulação do conflito social.
+**Ilegalidade urbana e periferia.** A resenha sustenta que práticas populares de construção, inclusive a permissividade com códigos e edificações irregulares ou clandestinas, integram a história da política habitacional. A obra de Ermínia Maricato é citada nominalmente (p. 178), com referência completa a *Metrópole na periferia do capitalismo: ilegalidade, desigualdade e violência* (São Paulo: Hucitec, 1996) e os dados de que «existem cerca de 30 mil ruas ilegais e 24 milhões de pessoas moram em loteamentos irregulares e clandestinos» (p. 178). A dualidade cidade legal *versus* cidade ilegal integra «o modo de regulação do conflito social» que Ribeiro associa à «cidadania regulada» de Wanderley Guilherme dos Santos (p. 178).
 
 **Tolerância seletiva e cidadania.** Ribeiro interpreta a administração seletiva da ordem legal como pilar de uma sustentação política que combina concentração de renda, pobreza, clientelismo e autoritarismo. A tolerância concedida a margens da cidade e aos capitais especulativos é contraposta à delimitação, estigmatização e exclusão dos espaços populares, cada vez mais identificados como ameaça à ordem do mercado e da cidade competitiva.
 

@@ -1,8 +1,10 @@
 ---
 tipo_documental: indice
-estado_documental: curado
+estado_documental: em-revisao-documental
 data_revisao: 2026-07-22
 responsavel_curadoria: Fabio Takwara
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
 ---
 
 # Perfis acadêmicos e técnicos

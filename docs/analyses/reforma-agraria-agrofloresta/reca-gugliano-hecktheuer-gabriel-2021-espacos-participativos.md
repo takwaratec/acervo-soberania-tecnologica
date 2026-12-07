@@ -1,11 +1,22 @@
 ---
 tipo_documental: ficha-academica
-estado_documental: edicao-publica-conformada
+estado_documental: em-revisao-documental
 fonte_primaria: artigo integral
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
 identificador: ausente-na-fonte
 
+estado_anterior: homologado-documentalmente
+repasse_r4: "Release 1 -> revisao documental, decisao do soberano em 2026-12-04; custodia obrigatoria de tudo que for citado"
+arquivo_paginas: 19
+motivo_escopo: "tese central de desigualdade/política"
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Takwara/bruto/soberania-social/fontes-2026-11-26/originais/40-alfredo-alejandro-gugliano-fabio-rycheck-espacos-participativos-em-projetos-cooperativos-su.pdf"
+offset_paginacao: 255
+regime_de_custodia: pagina-de-original
+escopo_do_eixo: dentro
+paginas_impressas: "256-273 (PDF: 19 páginas)"
+arquivo_sha256: "08fc63b32708cc97318a237cbad71dc43bae9831a3daad7807e63d12cebf212a"
 ---
 
 # Gugliano, Hecktheuer & Gabriel (2021) — Espaços participativos no Projeto RECA

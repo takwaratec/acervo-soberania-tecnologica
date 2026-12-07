@@ -23,6 +23,15 @@ palavras_chave:
   - reassentamento
 data_revisao: 2026-07-31
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário verificado por texto e paginação em 2026-12-04; PDF com camada de texto"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2014-souza-apo-moradias-uniao-ferroviaria/original.pdf"
+arquivo_sha256: "0426a9e340e1824d4e1544007bbb9339f6ae962a5119a8fa4e34720393ee5f93"
+arquivo_paginas: 10
+motivo_escopo: "tese central de desigualdade/política"
+offset_paginacao: 154
+escopo_do_eixo: dentro
+paginas_impressas: "155-164 (PDF: 10 páginas)"
 ---
 
 # Avaliação Pós-Ocupação do conjunto habitacional Moradias União Ferroviária Bolsão Audi/União, Curitiba (PR)

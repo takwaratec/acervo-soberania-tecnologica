@@ -1,0 +1,9 @@
+(A) **O_REGISTRO_DE_NUMEROS_FECHA = SIM — 140 = 119 + 21.** A soma também bate nos registros da prova: 140 extraídos, 119 achados e 21 não achados.
+
+(B) **"CEM_MIL"_ENTRA_COMO_EXTRAIDO_E_CONFERIDO = SIM.** Na prova de Ipea e FBSP, p. 13, `cem mil` está em `numeros_na_clausula` e `numeros_achados`, com lista de não achados vazia. O código inclui extensos na extração e compara “cem mil” também com “100 mil” na página. [Registro](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PROVA_CITACOES.json:230>) · [instrumento](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/provar_citacoes_pagina.py:189>)
+
+(C) **O_TEXTO_DECLARA_SO_O_QUE_O_REGISTRO_MEDE = SIM.** Não encontrei excesso nas afirmações da Conferência 19 sobre o fechamento ou “cem mil”: ambas correspondem ao registro e ao código. [FOCO_CONFERENCIA_19.md](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/FOCO_CONFERENCIA_19.md:1>)
+
+(D) **VEREDITO_CONFERENCIA_19 = PASS** para o foco auditado: o fechamento está correto, “cem mil” consta como extraído e achado, e há guarda contra registro inconsistente. [Guarda no instrumento](</Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/provar_citacoes_pagina.py:246>)
+
+**Limite da conferência:** usei os artefatos salvos; não reexecutei os gates. Os cinco documentos de governança indicados nas instruções não estavam presentes neste checkout.

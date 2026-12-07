@@ -1,0 +1,1264 @@
+OpenAI Codex v0.160.0
+--------
+workdir: /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2430b-de17-7693-9dcd-daafed547e17
+--------
+user
+# CONFERÊNCIA 9 — o `[sic]` que faltava, a fração que eu normalizei e o número que casava dentro de outro
+
+Rodada 8: `PARTIAL`. Você aceitou as três correções da ficha e apontou quatro coisas. Todas procedem.
+
+Antes: `python3 conferir_pacote.py` (esperado `rc=0`).
+
+## Da ficha
+
+1. **`[sic]` só numa das ocorrências.** Você notou que a marca estava no bloco numérico e faltava na
+   narrativa da linha 1100. As duas agora trazem, e o campo `defeitos_de_extracao` declara as duas frações.
+2. **`87/32` → `8 7/32` sem `[sic]`.** Eu tinha normalizado sem declarar — exatamente o que o soberano proíbe.
+   Corrigido: `8 7/32 [sic: o extrato traz «87/32»]`, e a divergência entrou no front matter.
+3. **`26⅞` e `21,3`** (nota de Wileman): o extrato traz `267/8` e **`21,31`**. A ficha arredondava para 21,3 sem
+   dizer. Agora é `26 7/8` e `21,31`, com `[sic]`.
+4. **`×5,4`** — aqui você me pegou num erro sério de fidelidade: o trecho que a ficha põe **entre aspas** dizia
+   «se teria multiplicado por **5,4**», e Furtado escreveu **5,4134** (l. 5619). Citação entre aspas que
+   arredonda não é citação. Corrigido para `5,4134`, no texto e no bloco.
+
+## Do instrumento
+
+- **`cf. cap. l. 7408–8529` passava como âncora.** Você está certo: um número achado em 1.122 linhas é
+  coincidência garantida, não prova. Agora **todo número sob citação de capítulo vai para a classe «sem âncora
+  de linha»**, mesmo quando «achado» — e o resultado tem de estar declarado no front matter. São **4 números**
+  (dois «10» e dois «50»), e é a parte da ficha onde eu não tenho prova por cláusula. Declarado como tal.
+- **`_variantes("45")` casando dentro de `"145"`.** Verdade. O casamento agora é com limite numérico
+  (`(?<!\d)…(?!\d)`), não por substring. Isso derrubou o total de conferidos de 932 para **783** — porque antes
+  havia números «passando» por dentro de outros. O número menor é o número honesto.
+
+## Estado
+
+`conferir_numeros.py`: **`rc=0` · 783 conferidos · 0 fora da linha da cláusula · 4 sem âncora de linha
+(declarados) · 7 avisos**, todos de vírgula ou fração perdida **com `[sic]` no ponto**.
+Portão `PASS` · frontmatter 0 erros · build strict `rc=0` · N2 `rc=1` · N3 `rc=1` · pacote `rc=0`.
+
+## O que eu peço
+
+**(A)** Confira as quatro correções contra o extrato: `5619` (5,4134), `6396` (267/8 e 21,31), `6534`
+(1315/l6 e 87/32), `6965` (5115/128).
+
+**(B)** Julgue a regra nova das citações de capítulo: **4 números sem âncora de linha**, declarados. É
+suficiente continuar assim, ou você entende que esses quatro precisam de âncora — e então eu os reancoro ou os
+tiro da ficha?
+
+**(C)** Amostra independente, 10 números, direto no `material/FURTADO-1959.json`.
+
+```
+(A) AS_4_CORRECOES = CONFEREM | <qual não confere>
+(B) OS_4_SEM_ANCORA = ACEITO_DECLARADO | PRECISAM_DE_ANCORA
+(C) AMOSTRA_INDEPENDENTE = <n de 10; divergências>
+VEREDITO_CONFERENCIA_9 = PASS | PARTIAL | FAIL
+```
+
+Se o veredito vier `PASS`, o merge deixa de ser decisão técnica e passa a ser do soberano: eu não peço merge
+sem a sua assinatura, e não assino por você.
+
+2026-12-04T21:53:01.481395Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+codex
+Vou conferir a governança na ordem indicada, depois comparar as quatro correções com o JSON-fonte e selecionar dez números para uma checagem independente. Também vou avaliar se os quatro números sem âncora têm suporte suficiente no contexto citado.
+exec
+/bin/zsh -lc "pwd && rg --files -g 'AGENTS_BASE.md' -g 'AGENTS_LOCAL.md' -g 'GOVERNANCA_VERSION.yaml' -g 'REPOSITORY_PROFILE.yaml' -g 'GOVERNANCA_DOCUMENTAL.md' -g '*FURTADO*' -g '*conferir*' -g '*ficha*' | head -100" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+conferir_pacote.py
+material/FURTADO-1959.json
+material/casar_ficha_binario.py
+material/conferir_numeros.py
+
+exec
+/bin/zsh -lc 'ls -la && find .. -name AGENTS_BASE.md -o -name AGENTS_LOCAL.md -o -name GOVERNANCA_VERSION.yaml -o -name REPOSITORY_PROFILE.yaml -o -name GOVERNANCA_DOCUMENTAL.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+total 5816
+drwxr-xr-x  37 fabiotakwara  staff     1184 Dec  4 18:53 .
+drwxr-xr-x   3 fabiotakwara  staff       96 Dec  4 17:31 ..
+-rw-r--r--   1 fabiotakwara  staff    14515 Dec  4 18:20 ACATAMENTO.md
+-rw-r--r--   1 fabiotakwara  staff     8654 Dec  4 17:32 BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     2444 Dec  4 17:46 EMENDA_BRIEF.md
+-rw-r--r--   1 fabiotakwara  staff     7422 Dec  4 17:42 FOCO_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     5305 Dec  4 17:47 FOCO_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff     4371 Dec  4 17:54 FOCO_CONFERENCIA_3.md
+-rw-r--r--   1 fabiotakwara  staff     4556 Dec  4 18:25 FOCO_CONFERENCIA_4.md
+-rw-r--r--   1 fabiotakwara  staff     3892 Dec  4 18:30 FOCO_CONFERENCIA_5.md
+-rw-r--r--   1 fabiotakwara  staff     3696 Dec  4 18:37 FOCO_CONFERENCIA_6.md
+-rw-r--r--   1 fabiotakwara  staff     3802 Dec  4 18:42 FOCO_CONFERENCIA_7.md
+-rw-r--r--   1 fabiotakwara  staff     3973 Dec  4 18:48 FOCO_CONFERENCIA_8.md
+-rw-r--r--   1 fabiotakwara  staff     3164 Dec  4 18:52 FOCO_CONFERENCIA_9.md
+-rw-r--r--   1 fabiotakwara  staff     3020 Dec  4 18:52 HASHES.json
+-rw-r--r--   1 fabiotakwara  staff     9776 Dec  4 17:35 PARECER.md
+-rw-r--r--   1 fabiotakwara  staff     2571 Dec  4 17:45 PARECER_CONFERENCIA.md
+-rw-r--r--   1 fabiotakwara  staff     1640 Dec  4 17:49 PARECER_CONFERENCIA_2.md
+-rw-r--r--   1 fabiotakwara  staff      666 Dec  4 17:56 PARECER_CONFERENCIA_3.md
+-rw-r--r--   1 fabiotakwara  staff     1494 Dec  4 18:27 PARECER_CONFERENCIA_4.md
+-rw-r--r--   1 fabiotakwara  staff     1517 Dec  4 18:32 PARECER_CONFERENCIA_5.md
+-rw-r--r--   1 fabiotakwara  staff     1960 Dec  4 18:38 PARECER_CONFERENCIA_6.md
+-rw-r--r--   1 fabiotakwara  staff     2212 Dec  4 18:44 PARECER_CONFERENCIA_7.md
+-rw-r--r--   1 fabiotakwara  staff     1942 Dec  4 18:50 PARECER_CONFERENCIA_8.md
+-rw-r--r--   1 fabiotakwara  staff   275027 Dec  4 17:35 TRANSCRIPT.log
+-rw-r--r--   1 fabiotakwara  staff  1166680 Dec  4 17:45 TRANSCRIPT_CONFERENCIA.log
+-rw-r--r--   1 fabiotakwara  staff    72857 Dec  4 17:49 TRANSCRIPT_CONFERENCIA_2.log
+-rw-r--r--   1 fabiotakwara  staff    68634 Dec  4 17:56 TRANSCRIPT_CONFERENCIA_3.log
+-rw-r--r--   1 fabiotakwara  staff   316100 Dec  4 18:27 TRANSCRIPT_CONFERENCIA_4.log
+-rw-r--r--   1 fabiotakwara  staff   256276 Dec  4 18:32 TRANSCRIPT_CONFERENCIA_5.log
+-rw-r--r--   1 fabiotakwara  staff    46654 Dec  4 18:38 TRANSCRIPT_CONFERENCIA_6.log
+-rw-r--r--   1 fabiotakwara  staff   382892 Dec  4 18:44 TRANSCRIPT_CONFERENCIA_7.log
+-rw-r--r--   1 fabiotakwara  staff   103709 Dec  4 18:50 TRANSCRIPT_CONFERENCIA_8.log
+-rw-r--r--   1 fabiotakwara  staff     4687 Dec  4 18:53 TRANSCRIPT_CONFERENCIA_9.log
+-rw-r--r--   1 fabiotakwara  staff     4137 Dec  4 17:47 conferir_pacote.py
+-rw-r--r--   1 fabiotakwara  staff      873 Dec  4 17:32 controle_negativo.py
+drwxr-xr-x  32 fabiotakwara  staff     1024 Dec  4 18:30 material
+
+exec
+/bin/zsh -lc "rg --files material && python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\")); print(type(d).__name__, list(d) if isinstance(d,dict) else len(d))' && find /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4 -name AGENTS_BASE.md -o -name AGENTS_LOCAL.md -o -name GOVERNANCA_VERSION.yaml -o -name REPOSITORY_PROFILE.yaml -o -name GOVERNANCA_DOCUMENTAL.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 12ms:
+material/PUBLICADO_rousseau-1755-discurso-desigualdade.md
+material/VINCULO_FICHA_BINARIO.json
+material/FURTADO-1959.json
+material/SAIDA_N3_SEM_DECLARACAO.txt
+material/ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md
+material/portao_custodia_e_citacao.py
+material/PUBLICADO_ipea-atlas-violencia-2024.md
+material/gerar_html_estado_da_arte_soberania.py
+material/CONTROLE_NEGATIVO.json
+material/SAIDA_N1_CANONICA.txt
+material/RASTREIO_EIXO_SOCIAL.json
+material/PROVA_CITACOES.json
+material/DIFF_furtado-1959-formacao-economica-do-brasil.patch
+material/DIFF_rousseau-1762-contrato-social.patch
+material/rastrear_eixo_social.py
+material/CUSTODIA_E_CITACAO_EIXO.json
+material/DIFF_mkdocs.patch
+material/casar_ficha_binario.py
+material/SAIDA_N2_CORPO_04-12.txt
+material/PUBLICADO_rousseau-1762-contrato-social.md
+material/CORPO_DA_PR.md
+material/SAIDA_NUMEROS.txt
+material/ESCOPO_DA_PR.md
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md
+material/DIFF_inventario.patch
+material/conferir_numeros.py
+material/CUSTODIA_64.json
+material/SAIDA_REFERENCIA_PORTAO.txt
+material/ARQUIVOS_DA_PR.txt
+material/DIFF_ipea-atlas-violencia-2024.patch
+dict ['obra', 'edicao_conferida', 'ancoragem', 'fonte_da_extracao', 'conteudo']
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_BASE.md
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/GOVERNANCA_VERSION.yaml
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/GOVERNANCA_DOCUMENTAL.md
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/REPOSITORY_PROFILE.yaml
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md
+
+exec
+/bin/zsh -lc 'cat ../AGENTS_BASE.md && cat ../AGENTS_LOCAL.md && cat ../GOVERNANCA_VERSION.yaml && cat ../REPOSITORY_PROFILE.yaml && cat ../GOVERNANCA_DOCUMENTAL.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ exited 1 in 0ms:
+cat: ../AGENTS_BASE.md: No such file or directory
+
+exec
+/bin/zsh -lc 'cat /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_BASE.md && cat /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md && cat /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/GOVERNANCA_VERSION.yaml && cat /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/REPOSITORY_PROFILE.yaml && cat /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/GOVERNANCA_DOCUMENTAL.md' in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+<!--
+ARQUIVO GERENCIADO CENTRALMENTE
+
+Origem: takwaratec/mentoria-takwara
+Caminho de origem: governanca/base/AGENTS_BASE.md
+Versão: 1.0.0
+Commit de origem: <sha-do-commit-mestre>
+Última sincronização: 2026-07-31
+
+Não editar diretamente neste repositório.
+Proponha alterações no repositório mestre.
+-->
+
+# AGENTS_BASE.md — Governança comum do ecossistema Takwara
+
+## Leitura obrigatória
+
+Antes de executar qualquer tarefa, leia nesta ordem:
+
+1. `AGENTS.md` (índice de precedência);
+2. `AGENTS_BASE.md` (este arquivo — regras comuns);
+3. `AGENTS_LOCAL.md` (regras específicas deste repositório);
+4. `GOVERNANCA_VERSION.yaml`;
+5. `REPOSITORY_PROFILE.yaml`;
+6. documentos específicos indicados por `AGENTS_LOCAL.md`.
+
+## Precedência
+
+Em caso de conflito, aplicar:
+
+1. segurança, privacidade, direitos e integridade;
+2. governança central;
+3. governança local;
+4. instruções específicas da tarefa;
+5. convenções implícitas.
+
+Regras locais podem ampliar controles, mas não podem reduzir:
+
+- revisão humana;
+- rastreabilidade;
+- segurança;
+- proteção de dados;
+- direitos autorais;
+- exigência de pull request;
+- bloqueio de publicação automática.
+
+## Princípios gerais
+
+- Honestidade técnica: nunca inflar TRL nem apresentar como aplicado o que é laboratorial.
+- Atribuição correta: cada autor com seu crédito; nada fabricado.
+- Evidência pública: só artigos com DOI e literatura pública como evidência. Documentos internos nunca são citados como prova.
+- Linguagem clara: sem termos metafóricos internos em textos públicos.
+- Nunca fabricar citações, autoria, DOI, ISBN, ISSN ou resultados.
+- Nunca criar fichas científicas sem autor e identificadores identificados.
+- Nunca publicar fichas com seções vazias.
+- Sempre alertar o usuário sobre dados faltantes antes de prosseguir.
+
+## Autoridade dos agentes
+
+Agentes podem:
+
+- analisar;
+- sugerir;
+- criar arquivos candidatos;
+- executar testes autorizados;
+- abrir branches;
+- abrir pull requests;
+- produzir relatórios.
+
+Agentes não podem, salvo autorização explícita:
+
+- fazer merge em `main`;
+- publicar;
+- excluir fontes raras;
+- alterar segredos;
+- modificar proteção de branches;
+- homologar conteúdo;
+- assumir autoria ou licença;
+- contornar checks.
+
+## Revisão humana
+
+Nenhum script pode homologar conteúdo automaticamente. A homologação documental é decisão humana.
+
+## Fluxo Git
+
+1. Sincronizar com a branch base.
+2. Criar branch própria para cada mudança.
+3. Executar testes e validações.
+4. Abrir pull request.
+5. Aguardar revisão humana.
+6. Nunca fazer merge ou push direto em `main` sem autorização explícita.
+# AGENTS_LOCAL.md — Acervo Soberania Tecnológica
+
+## Identidade
+
+Repositório de curadoria documental idealizado por Fabio Takwara. Reúne fichas científicas, resenhas, estados da arte e textos autorais sobre materiais renováveis, construção, habitação, território e bioeconomia.
+
+## Objetivo
+
+Infraestrutura pública de curadoria e conexão do conhecimento: transformar literatura científica, documentação técnica e memória de pesquisa em referências rastreáveis, comparáveis e utilizáveis na formulação de novos estudos, projetos, experimentos e políticas.
+
+## Roteamento de modelos e execução
+
+Antes de executar qualquer GOAL, agentes devem obedecer `GOVERNANCA_ROTEAMENTO_MODELOS_TAKWARATEC_R1.md`.
+
+## Estrutura do repositório
+
+```text
+docs/
+├── index.md
+├── sobre.md
+├── metodologia.md
+├── assets/stylesheets/
+└── analyses/
+    ├── fundamentos/
+    ├── bambu-estrutural/
+    ├── pu-vegetal/
+    ├── tecnologia-takwara/
+    ├── percecao-social/
+    ├── avaliacao-pos-ocupacao/
+    ├── politica-habitacional/
+    ├── bioeconomia-amazonica/
+    ├── grandes-obras-amazonia/
+    ├── reforma-agraria-agrofloresta/
+    ├── respaldo-academico/
+    └── visao-do-autor/
+scripts/                    # inventário e validação
+INVENTARIO_ACERVO.md        # contagem reproduzível
+GOVERNANCA_DOCUMENTAL.md    # estados e taxonomia
+```
+
+## Artefatos permanentes por eixo
+
+Cada eixo consolidado deve produzir cinco artefatos permanentes (regra de governança aprovada por Fabio em 2026-08-01):
+
+1. **Fichas documentais** — a base, com fonte integral conferida;
+2. **Estado da Arte** — subtítulo "Síntese Curatorial Baseada em Evidências"; tipo documental permanece `estado-da-arte` (sem novo tipo na taxonomia);
+3. **Mapa de Evidências** — tema × nível de confiança × nº de estudos;
+4. **Agenda de Pesquisa** — lacunas → perguntas → métodos → prioridades;
+5. **Mapa de Conhecimento** — conexões com outros eixos, quando houver 3-4 eixos consolidados.
+
+Regras derivadas:
+- O Estado da Arte inclui: Resumo Executivo (✓/⚠/✗), tabela-resumo de evidências, níveis de confiança (escala curatorial inspirada no GRADE, sem adoção formal), linha do tempo e convergências + controvérsias.
+- Controvérsias internas da gaveta devem ser **resolvidas** (verificar PDF original + Crossref; distinguir falha da curadoria de divergência real de fonte) antes de serem registradas como controvérsia.
+- A rede de citações ("relaciona_se_com") pertence à camada de dados das fichas, não ao Estado da Arte; será explorada no Acervo Web.
+
+## Regras locais obrigatórias
+
+- Nunca fabricar citações, autoria, DOI, ISBN, ISSN ou resultados.
+- Ficha científica ou acadêmica só ingressa com fonte integral e identidade documental verificável. DOI, ISBN e ISSN devem ser registrados quando existirem, mas sua ausência não impede o ingresso de tese, dissertação, trabalho de evento, relatório ou outro documento cuja autoria, título, instituição, data e proveniência possam ser confirmados no original.
+- Laudos, certificados de ensaio e fichas de produto podem ingressar sem DOI/ISBN como tipos técnicos próprios, desde que tenham emissor, produto/amostra e identificador técnico verificável; nunca entram na contagem de fichas científicas.
+- Toda ficha científica publicada deve possuir as oito seções do método Cavichiolli adotado pelo Acervo.
+- Não completar lacunas por inferência. A ausência de identificador persistente deve ser declarada, nunca preenchida por aproximação. Alertar Fabio quando faltar fonte, autoria ou metadado essencial.
+- Documento interno não serve como evidência pública.
+- Não inflar TRL nem apresentar proposta laboratorial como tecnologia aplicada.
+- Visão autoral deve ser declarada e separada dos achados das fontes.
+- Textos integrais protegidos, dados pessoais, contratos, normas e materiais brutos ficam fora de `docs/`.
+- Não misturar documentos de projetos irmãos. O Acervo pode conter a referência científica, mas não atas, perfis de equipes, propostas ou operação de outras frentes.
+
+## Conferência de afirmação — quem liga o instrumento, e quando
+
+Esta seção existe porque um texto declarou no método uma conferência que não houve. A regra não é
+sobre redigir melhor: é sobre separar **afirmação de conferência**, e sobre a conferência ser
+medida, registrada e auditável.
+
+**A1. Quem abre a frente liga o instrumento.** O executor da frente roda a conferência e é quem
+responde pelo número. O regente não roda, não mede por conta própria nem entrega resultado pronto no
+lugar do executor: ele lê o que foi registrado e aponta inconsistência. Instrumento ligado pelo
+regente não ensina a frente e cria segunda direção — a regra é uma só.
+
+**A2. Texto que afirma garantia de conferência é afirmação sobre o próprio trabalho, e entra na
+conferência.** A frase de método — "toda afirmação numérica foi conferida contra a fonte primária",
+"todas as fontes foram lidas integralmente", ou equivalente — não é enfeite: é declaração de
+medição. Só pode constar se houver registro que a sustente. Na ausência do registro, a frase sai ou
+passa a relatar o que de fato ocorreu ("N de M conferidas; as demais marcadas como não conferidas").
+Documento que declara verificação não realizada não é publicável, ainda que todo o resto esteja
+correto.
+
+**A3. O denominador é fixado antes da medição, por escrito.** O que conta como "uma afirmação" é
+regra declarada **antes** de rodar o gate. Contagem escolhida depois do resultado não mede nada, e
+percentual sem denominador e sem regra não é dado. Duas contagens divergentes do mesmo texto são
+indício de regra implícita, não de erro de um dos lados.
+
+**A4. Nenhuma afirmação fica sem veredito.** Cada afirmação numérica e cada parágrafo de prosa recebe
+um veredito registrado. `NAO_MEDIDO` é veredito válido e conta no denominador — o proibido é o
+silêncio: ausência de veredito somada a uma frase de método que afirma conferência integral. Fonte
+inacessível, sem extração ou sob paywall: `NAO_MEDIDO` com o motivo declarado, nunca herança do
+veredito de rodada anterior.
+
+**A5. Corrigir é restaurar fidelidade à fonte; o gate mede e não decide.** Proibido ajustar texto
+para o gate passar. Quando o gate aponta divergência, corrige-se a afirmação contra a fonte; quando a
+fonte não sustenta a afirmação, a afirmação sai.
+
+**A6. Leitura parcial não é conferência.** Resumo, busca por trecho e leitura dirigida são triagem e
+devem ser declarados como tal. Chamar de "conferido" o que foi triado é a mesma falha que a A2
+proíbe, aplicada ao método.
+
+**A7. O escopo do diff é medido antes de abrir, e `git add -A` é proibido em branch de frente.**
+Numa branch de frente, `git add -A` e `git add .` estão proibidos: adiciona-se **caminho declarado**.
+Foi assim que uma branch atrás da `main` acumulou 300 arquivos num diff que devia ter 184 — e o PR
+teria apagado o teste de um gate e uma página publicada, além de reverter fichas de seis gavetas
+para versões antigas.
+
+Antes de abrir a PR, a frente mede e reporta, com número:
+
+- `git diff --name-only origin/main | wc -l` — o total;
+- a classificação por gaveta, separando o que é da frente do que não é;
+- **as deleções listadas uma a uma** (`git diff --name-status origin/main | grep '^D'`). Deleção é o
+  sinal mais caro do diff: quase sempre significa branch desatualizada, não remoção pretendida;
+- **as modificações fora da gaveta da frente**, que são regressão de conteúdo de outra frente.
+
+A escopo é aprovado quando o diff fora da gaveta da frente está **vazio**. Não "pequeno": vazio.
+Branch desatualizada se corrige trazendo a frente para uma branch cortada da `main` com caminhos
+declarados — nunca por `git add -A`, nunca por rebase de branch publicada.
+
+**A gaveta não é digitada: é lida do registro (A9).** A lista de caminhos permitidos de uma PR vem do
+`write_scope` da frente no registro vivo (`frentes_abertas/<FRENTE>.json` no ref `r4-claims`), e não de
+um `--permitir` escrito à mão no workflow. Lista própria é segunda direção: em 25/11/2026 o gate rodava
+com `--permitir docs/ scripts/` enquanto a gaveta do bambu era `docs/analyses/bambu-estrutural`, e foi
+assim que uma PR do bambu levou 25 arquivos do cobre e 6 scripts do cobre sem nenhum gate piscar. PR
+que não declara `FRENTE=<nome>` não é medida: sai `NAO_MEDIDO`, nunca `PASS`.
+
+**A8. O achado se classifica pelo efeito, e só dois efeitos impedem homologação.** Gravidade mede o
+tamanho do erro; efeito mede o que ele obriga a fazer. Classificar por gravidade faz divergência de
+índice ter o mesmo peso de afirmação científica contrariada pela fonte, e transforma governança em
+trabalho independente — que é o oposto do que ela serve.
+
+Três classes, e nada fora delas:
+
+- **BLOQUEIA_HOMOLOGACAO** — a fonte não sustenta a afirmação, ou a conclusão é mais ampla que o
+  corpus examinado. Corrige-se o texto e reconfere-se **o trecho afetado e as afirmações que dele
+  dependem**. Não se refaz a auditoria do pacote.
+- **SANEAMENTO_DE_CUSTODIA** — obra de terceiro exposta além da fronteira de custódia (o que inclui
+  extrato extenso, tabela e figura, não só o PDF), ou pendência de direito. Saneia-se e declara-se o
+  novo estado. Não é rodada de auditoria de conteúdo.
+- **MANUTENCAO** — registro histórico divergente, contagem, identificador, índice, caminho, forma.
+  Corrige-se como manutenção documental, **sem nova rodada** e sem consumir auditor externo.
+- **DEFEITO_DE_INSTRUMENTO** — o veredito veio de instrumento defeituoso, e veredito de instrumento
+  defeituoso **não é evidência**: a medição se refaz, o objeto não se corrige. Caso real: o selador
+  gravava o objeto sem o `\n` final e comparava contra o byte publicado — dois pacotes saíram `FAIL` por
+  um byte que não existia no conteúdo; e um verificador estourava com `'list' object has no attribute
+  'get'`, reprovando commit por defeito da prova, não do commit. Contornar o instrumento (`--no-verify`,
+  `--permitir` mais largo) **não** é a correção: corrige-se o instrumento, e a medição é refeita com ele.
+
+Duas consequências que valem como regra:
+
+1. **Veredito de pacote não é veredito de achado.** Um pacote pode ter `NÃO APROVAR AINDA` por um
+   achado bloqueante e, ao mesmo tempo, ter os demais achados resolvidos por manutenção. Escrever
+   `FAIL` para todos apaga essa diferença e esconde o que importa.
+2. **A correção se confere no ponto, não no conjunto.** Depois de corrigir, confere-se a alteração e
+   as afirmações afetadas. Exigir pacote novo inteiro é burocracia: o auditor já leu o resto.
+
+As três garantias que o acervo precisa e às quais todo o resto serve: **a fonte sustenta a
+afirmação**; **direitos e custódia são respeitados**; **a homologação é decisão humana informada**.
+Instrumento que não serve a uma dessas três é cerimônia.
+
+## A9 — Escopo de frente, registro vivo e trabalho que não se perde
+
+Esta seção existe porque a contaminação entre frentes se repetiu: PR do bambu com 25 arquivos do cobre,
+branch do cobre com 176 deleções contra a `main`, worktree de uma frente usado como raiz de outra. Nenhum
+desses casos foi má-fé de agente; todos foram **escopo declarado largo** e **endereço emprestado**. A regra
+fecha os dois.
+
+**A9.1 — Escopo é gaveta de frente, nunca a família.** `write_scope` declara o caminho da gaveta
+(`docs/analyses/bambu-estrutural/**`), não o pai (`docs/analyses`). `docs/analyses` sem subpasta é a
+coleção inteira: um escopo assim autoriza escrever na gaveta de todas as outras frentes. O mesmo vale
+para `ops/command-center/**`, que contém as gavetas de BAMBU-SCIENCE, MTCC, BAMBU-MOLDE e GAVETA.
+
+**A9.2 — O escopo de uma frente não pode conter o de outra.** O registro recusa abrir, e recusa manter
+aberta, frente cujo escopo contenha o de uma frente já aberta. Sobreposição não é alerta: é recusa. Se
+duas frentes precisam do mesmo caminho, o caminho é da frente que o abriu e a outra pede emenda — não
+herda.
+
+**A9.3 — Cada frente tem o seu worktree, e o registro aponta para ele.** `repo` nomeia a árvore da
+própria frente, criada a partir da `main` do acervo. Apontar para a árvore de outra frente, ou para o
+checkout principal, é o que produz branch misturada: a frente escreve no diretório onde outra está
+trabalhando, e o `git status` de uma passa a mostrar o trabalho da outra.
+
+**A9.4 — Ref de frente não se sobrescreve sem backup publicado.** Antes de qualquer `update-ref`, push
+com `--force` ou republicação de ref: `backup/<ref>-<data>` publicado no remoto, e fast-forward
+conferido por `git merge-base --is-ancestor <antigo> <novo>`. Ref que não é ancestral do novo não é
+avanço: é outra linhagem, e publicar por cima apaga commits que já estavam lá. Caso real: uma abertura
+gravou em ref com linhagem dividida e teria apagado dois commits de 25/11 — a executora pegou porque
+conferiu antes; a regra existe para quem não conferiria.
+
+**A9.5 — A regra morde, e morder é o resultado esperado.** Quando A9 reprova uma frente já aberta, o
+reprova é o achado, não o defeito da regra. O escopo se corrige por emenda na própria frente, com o dono
+dela — nunca alargando o gate até passar.
+
+## A10 — O ponteiro de runtime nomeia estado publicado, nunca árvore de trabalho
+
+Em 27/11/2026 o ponteiro de runtime do R4 declarava o hash correto e apontava para o **worktree de uma
+frente** (`_worktrees/r4-transicao-…`, parado em branch `hermes/r4-g2-promocao-…`). O caminho servia
+`8b0ce094`, 1.109.716 bytes; o publicado em `main` era `7e4c3ebc`, 1.110.310 bytes. A diferença era uma
+linha: a promoção dos contratos CALC. As três camadas de autoridade concordavam porque **nenhuma
+verificava o caminho** — só o hash, e o hash era de um arquivo que mudava de baixo do ponteiro.
+
+**A10.1 — Cópia de runtime é o formato, e ela é selada.** O ponteiro lê uma cópia fora de repositório,
+byte a byte igual ao blob do commit declarado, com `ledger_registry_sha256` (bytes da cópia) e
+`ledger_origem_path` (caminho no commit). Cópia fora do repo sem origem declarada é `NAO_MEDIDO`: não há
+contra o que comparar.
+
+**A10.2 — Arquivo dentro de árvore git é `FAIL`, mesmo com hash certo.** Ali o conteúdo muda por
+`git switch`, e o ponteiro passa a declarar hash de outro arquivo sem que ninguém toque no ponteiro.
+
+**A10.3 — Readback é gate, não cortesia.** `scripts/verifica_ponteiro_runtime.py --repo <governança>`
+mede: hash declarado × lido, cópia × blob do commit, `COUNTS.TOTAL` × número de entradas, ids únicos, e
+cada contrato no **seu** `contract_commit`. Exit 2 é `NAO_MEDIDO` — não é verde, e não se declara
+regularizado com exit 2.
+
+**A10.4 — Contrato sem documento não carrega caminho nem hash.** Entrada com `contrato_documento:
+AUSENTE` e `contract_path` preenchido é hash órfão ao contrário: `git show` devolve vazio, `shasum`
+devolve `e3b0c442…`, e os dois parecem sucesso.
+
+**A10.5 — Cada contrato é medido no commit em que nasceu.** Contrato R3 nasce em commit de submissão, não
+no commit de governança; medir contra a governança acusou 43 contratos "sem arquivo" que existiam.
+Entrada sem `contract_commit` é `NAO_MEDIDO` — e registro sem esse campo é dívida, não dispensa.
+
+## A11 — Custódia de binário: destino único e literal
+
+**A11.1 — O destino canônico é um, e é literal.**
+
+```
+gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/
+```
+
+Remoto `gdrive-pessoal-rw`, conta pessoal do titular, escopo `drive`. Publicar custódia em qualquer outro
+remoto ou caminho é `FAIL` — inclusive em `gdrive-custodia:CustodiaAcervo/`, que é **origem histórica**
+de lotes migrados, não destino.
+
+Motivo, medido: `gdrive-custodia` são 15 GiB dos quais 2,2 GiB em uso e 10,1 GiB na lixeira; o remoto
+canônico tem 5 TiB. Conta pequena para acervo que cresce não é custódia, é fila para a próxima limpeza.
+
+**A11.2 — `Takwaratec` (conta da PJ) está fora do circuito da custódia documental.** Decisão do soberano,
+2026-11-28. A conta da PJ pode guardar outros artefatos, mas não a triagem inicial nem a geração de fichas
+do MTCC com custódia de binário. Remoto apontando para ela em fluxo de custódia é `FAIL`.
+
+**A11.3 — Ponteiro mora no repositório, não na nuvem.** `sha256`, `bytes`, classe, `storage_key` e
+`drive_id` vivem no repositório versionado. Não se cria remoto para guardar ponteiro: ponteiro em Drive é
+ponteiro fora do alcance do CI e sem histórico.
+
+**A11.4 — O executor custodia; o regente não custodia pelo executor.** Mover byte, publicar lote e emitir
+recibo são atos da frente dona do material. O regente corrige instrumento, regra e escopo — quando ele
+migra o material de uma frente, a frente deixa de saber onde está o seu próprio lote.
+
+**A11.5 — O executor confere e declara.** Publicação só é custódia com conferência de hash **do provedor**
+nos dois sentidos (origem→destino e destino→origem) e contagem nos dois sentidos. `rclone copy
+--checksum`, nunca `sync`: `sync` apaga no destino o que a origem não tem no instante da corrida.
+
+**A11.6 — Material que muda de destino não muda de documento em silêncio.** Relatório de lote que cita
+remoto antigo é registro histórico: não se reescreve, complementa-se com recibo novo que diz o que mudou,
+quando e com que hash. Recibo de custódia vai em `_privado/custodia-backup-001/`.
+
+**A11.7 — Custódia existe ≠ amostra coberta.** Lote custodiado não cobre as fichas até que a cobertura
+seja medida por identificador (DOI). Publicar 254 PDFs de um periódico e dizer "o tema está custodiado"
+é afirmação falsa quando 0 das fichas do tema têm DOI no lote. Cobertura se mede e se declara em fração
+(`N de M`), nunca em prosa.
+
+## A12 — Remoção bloqueada: prova de origem, alvo literal, conferência depois
+
+**A12.1 — Bloqueado não se reemite, e bloqueado não se contorna.** Quando o guard recusa uma ação
+destrutiva, o agente **não** reemite o comando, não o parafraseia (`find -delete` no lugar de `rm`), não
+troca de linguagem para escapar do padrão (Python `shutil.rmtree`, `--no-verify`, `xargs rm`). Contorno
+mantém o ato e apaga a testemunha: o guard existe para que a remoção passe por um humano que vê o alvo,
+e trocar de executor decide a pergunta sem ninguém olhar.
+
+**A12.2 — Antes de pedir a remoção, prove que a origem está custodiada.** A ordem é: localizar o objeto
+no destino canônico (A11.1), declarar `bytes` e `sha256` dele, e identificar o material a remover como
+**derivado** (extração, cópia de trabalho, pacote temporário) daquele objeto. Remoção de material cuja
+origem não está custodiada não é limpeza: é perda com recibo.
+
+Prova mínima, e ela vai na mensagem, não no raciocínio:
+
+```
+origem   <remoto>:<caminho>   bytes <N>   sha256 <hex>
+alvo     <caminho local>      N arquivos  <M> MiB
+relação  derivado: re-extração | cópia de trabalho | pacote temporário
+```
+
+**A12.3 — O alvo é literal, um por linha, e o soberano executa.** O agente não propõe lote com curinga,
+glob, `for` ou `rm -rf <prefixo>*`. Cada caminho vai escrito por inteiro, em bloco separado, copiável.
+
+**A12.4 — Depois da remoção, o executor confere o que ficou.** A conferência é do que devia permanecer
+(o objeto custodiado, com o mesmo tamanho e hash), não só a ausência do alvo. `ls -d <alvo> | wc -l` = 0
+é metade da prova; a outra metade é o `.age` intacto.
+
+**A12.5 — Material sensível em claro é incidente, não pendência.** Extração de S2/S3 em `/tmp` ou em
+diretório de trabalho é exposição, e o registro diz a procedência (*"extração em claro derivada do `.age`
+de sha256 X"*), não apenas *"continua lá"*. A frase que só declara pendência esconde o que está exposto.
+
+**A12.6 — O guard vale mesmo quando a remoção é desejada.** Bloqueio não é defeito do agente nem do
+guard: é a etapa em que a decisão volta para quem responde por ela. Registrar o bloqueio como acerto —
+com o comando recusado e o motivo — não como falha superada.
+
+## A13 — Frentes simultâneas: o que impede não é o número, é a colisão
+
+**A13.1 — Paralelismo é requisito, não risco.** O sistema existe para sustentar muitas frentes ao mesmo
+tempo. Se trabalhar em paralelo quebra a governança, o defeito é da governança — e a resposta é um
+instrumento que diga *onde* duas frentes se cruzam, não a proibição de abrir a segunda.
+
+**A13.2 — A colisão é de caminho, e só conta o que está ABERTO.** Duas frentes podem coexistir desde que
+seus `write_scope` sejam disjuntos, ou que as duas declarem a sobreposição em `sobreposicao_autorizada`
+com `decidido_por`. Frente `ABSORVIDA`, `CANCELADA`, `ENCERRADA` ou `ABSORVIDA_INSTRUMENTO` não disputa
+escopo: escopo vazio é o normal delas, e o gate não as conta como colisão.
+
+**A13.3 — Quem mede colisão lê o estado, não só a lista.** A9.2 recusava pela lista de caminhos sem olhar
+`estado`. O resultado foi falso positivo em toda frente absorvida — escopo vazio contém tudo, então
+"absorvida" parecia colidir com o mundo inteiro. Colisão se mede entre frentes vivas.
+
+**A13.4 — O caminho é do dono, uma vez.** Um caminho pertence a uma frente por vez. Quando a frente A é
+absorvida pela B, os caminhos migram para B no mesmo ato (`escopo_absorvido_de`) e A fica vazia. Caminho em
+duas frentes vivas é ambíguo — e ambiguidade não se resolve por ordem de merge, resolve-se no registro.
+
+**A13.5 — A ordem de merge é indiferente quando o escopo é disjunto.** É o que permite paralelo: com gavetas
+disjuntas, PRs podem esperar na fila em qualquer ordem. Quando dois PRs válidos tocam o mesmo arquivo, o
+segundo se rebaseia — rebase não é conflito de autoridade, é ordem de chegada.
+
+**A13.6 — O que serializa não é o trabalho, é a sincronização.** Frentes podem produzir em paralelo sempre.
+O que não pode ser paralelo é *a mesma emenda no mesmo registro no mesmo instante*: dois agentes
+regenerando `governanca/frentes/` a partir de tips diferentes produzem conflito garantido. Isso se resolve
+com um passo de sincronização único (o espelho é derivado — regenera-se, não se mergeia), não com fila de
+trabalho.
+
+**A13.7 — O gate único mede as quatro cópias e devolve `NAO_SEI` onde falta contrato.** Registro, ledger,
+espelho e ponteiro precisam declarar a mesma verdade. `NAO_SEI` não abre homologação nem merge — e `NAO_SEI`
+é o veredito correto para frente cuja primeira camada (contrato) não existe, não um defeito a esconder.
+
+## A14 — O índice do repositório
+
+**A14.1 — Artefato de execução não se versiona.** `.pyc`, `__pycache__/`, cache de ferramenta e saída
+temporária ficam fora do índice. O teste `tests/test_indice_limpo.py` lê o **índice do git**, não a árvore
+de trabalho — gerar bytecode em disco é normal, rastreá-lo é defeito.
+
+**A14.2 — `git add -f` exige alvo nomeado; `-Af .` é proibido.** O `-f` existe para forçar um caminho que a
+política ignora de propósito (ex.: `_privado/`). Usado com `.`, ele passa por cima do `.gitignore` inteiro e
+leva junto o que ninguém queria versionar. Escreva o caminho:
+`git add -f _privado/custodia-backup-001/` — nunca `git add -Af .`.
+
+**A14.3 — Ordem do commit: primeiro medir, depois adicionar.** Rodar os testes e só então `git add` é a
+ordem que deixa o defeito entrar: o teste mede a árvore, o `add` muda o índice. O que se mede é o que está
+**no índice** — `git add` e então o teste, ou medir com `git diff --cached`.
+
+## Estados documentais
+
+Usar a taxonomia definida em `GOVERNANCA_DOCUMENTAL.md`. Estados canônicos: `recebido`, `identificacao-pendente`, `protegido-privado`, `duplicata-fonte-auxiliar`, `extracao-preliminar`, `em-revisao-documental`, `homologado-documentalmente`, `visao-autoral`, `historico`, `quarentena`, `retirado-da-publicacao`. Nenhum script pode homologar conteúdo automaticamente.
+
+## Publicação e integridade documental
+
+- **Paridade entre idiomas:** toda publicação com versão em inglês (`-en.md`) deve manter paridade 1:1 de seções, anexos, tabelas e referências com a versão em português.
+- **Integridade de seções e referências:** todo manual, cartilha ou ensaio técnico deve conter sua seção de referências bibliográficas e DOIs ao final absoluto do documento.
+- **Prevalência da língua portuguesa no Zenodo:** o arquivo principal em português (`01_...-pt-br.pdf` ou `.md`) deve ser o primeiro e configurado em `preview_file`.
+
+## Comandos obrigatórios
+
+```bash
+# Inventário
+python3 scripts/inventariar_acervo.py . \
+  --markdown INVENTARIO_ACERVO.md \
+  --json INVENTARIO_ACERVO.json
+
+# Validação de front matter
+python3 scripts/validate_frontmatter.py
+
+# Build
+mkdocs build --strict
+```
+
+## Testes
+
+- `mkdocs build --strict` deve terminar com exit 0 antes de qualquer commit.
+- Nenhum PDF ou binário pode ser rastreado (`git ls-files | grep -Ei '\.pdf$'` deve ser vazio).
+- Nenhum segredo pode aparecer no working tree.
+
+## Dados e privacidade
+
+- Fontes integrais, PDFs e materiais brutos ficam fora do Git, em armazenamento privado e controlado (ver `POLITICA_RETENCAO_CONVERSAO_DESCARTE_PDFS.md` — não versionada).
+- Dados pessoais, contratos e documentos sensíveis permanecem privados.
+- Documentos de governança interna (planos, políticas, controles de endpoint) não são versionados neste repositório.
+
+## Regras específicas
+
+- O repositório é público; o site é publicado via GitHub Pages por artifact (workflow `gh-pages.yml`).
+- A branch `gh-pages` é legado do fluxo antigo e não deve ser usada para publicação.
+- Mudanças de README, página inicial, navegação e deploy exigem aprovação de Fabio.
+- Commit, push e deploy são autorizações independentes; nada é commitado sem "ok" explícito.
+
+## Exceções autorizadas
+
+- Nenhuma exceção permanente até o momento. Exceções pontuais devem ser registradas.
+
+## Responsáveis
+
+- **Idealização e curadoria:** Fabio Takwara (pesquisador cidadão).
+- **Assistência documental:** agentes de IA, sempre sujeitos a revisão humana.
+governanca:
+  origem: takwaratec/mentoria-takwara
+  versao_instalada: 1.1.0
+  versao_requerida: ">=1.1.0 <2.0.0"
+  commit_origem: "0000000000000000000000000000000000000000"
+  sincronizado_em: "2026-07-31"
+  sincronizado_por: "agente-governanca"
+
+arquivos_gerenciados:
+  - AGENTS_BASE.md
+  - .github/workflows/governance-check.yml
+  - .github/pull_request_template.md
+
+perfil:
+  arquivo: REPOSITORY_PROFILE.yaml
+
+estado:
+  divergencia_local: false
+  atualizacao_disponivel: false
+repositorio:
+  nome: acervo-soberania-tecnologica
+  organizacao: takwaratec
+  responsavel: Fabio Takwara
+
+perfis:
+  - documental
+  - pesquisa
+  - site
+
+modulos_obrigatorios:
+  - base
+  - seguranca
+  - documental
+  - publicacao
+
+modulos_opcionais:
+  - automacao
+
+publicacao:
+  publica_site: true
+  usa_mkdocs: true
+  usa_zenodo: true
+
+dados:
+  contem_dados_pessoais: false
+  contem_fontes_protegidas: true
+  armazena_binarios_no_git: false
+
+autoridade:
+  merge_humano_obrigatorio: true
+  publicacao_humana_obrigatoria: true
+  agentes_podem_abrir_pr: true
+
+comandos:
+  validar:
+    - "python3 scripts/inventariar_acervo.py ."
+    - "python3 scripts/validate_frontmatter.py"
+    - "mkdocs build --strict"
+    - "git ls-files | grep -Ei '\\.pdf$'"
+# Governança e estados documentais do Acervo
+
+Este documento define os estados usados no **Acervo Soberania Tecnológica**. O estado descreve a maturidade documental; ele não é uma nota de mérito científico nem uma declaração de validação tecnológica.
+
+## Gavetas lógicas aprovadas (2026-07-31)
+
+Estrutura de organização do Acervo, aprovada por Fabio Takwara. As gavetas
+públicas correspondem à árvore `docs/analyses/` e ao `nav` do MkDocs. As
+gavetas de quarentena e privadas ficam fora da árvore pública (`docs/`).
+
+### Públicas (9)
+
+| Código | Gaveta | Diretório |
+|--------|--------|-----------|
+| FND | Fundamentos | `docs/analyses/fundamentos/` |
+| BAM | Bambu estrutural | `docs/analyses/bambu-estrutural/` |
+| POL | Polímeros vegetais | `docs/analyses/pu-vegetal/` |
+| SOC | Habitação social (percepção, APO, política) | `docs/analyses/percecao-social/`, `avaliacao-pos-ocupacao/`, `politica-habitacional/` |
+| BIO | Bioeconomia amazônica | `docs/analyses/bioeconomia-amazonica/`, `grandes-obras-amazonia/` |
+| RAA | Reforma agrária e agrofloresta | `docs/analyses/reforma-agraria-agrofloresta/` |
+| TT | Tecnologia Takwara | `docs/analyses/tecnologia-takwara/` |
+| AUT | Visão do autor | `docs/analyses/visao-do-autor/` |
+| PER | Perfis acadêmicos | `docs/analyses/respaldo-academico/` |
+
+### Quarentena (4)
+
+| Código | Gaveta | Destino |
+|--------|--------|---------|
+| QDOI | Sem DOI | `_quarentena/_sem_doi/` |
+| Q+BAM/Q+POL/Q+SOC | Fontes auxiliares por área | `_quarentena/` (por área) |
+| Q+TT | Visão autoral Takwara | `_quarentena/` |
+| DEL | Para deleção autorizada | `_quarentena/_para_delecao_autorizada/` |
+
+### Privadas (4)
+
+| Código | Gaveta | Destino |
+|--------|--------|---------|
+| PRE | Pré-curadoria autoral | `_privado/acervo-autoral-fabio-takwara/pre-curadoria/` |
+| FAP | Fontes acadêmicas protegidas | `_privado/` |
+| DUP | Duplicatas | `_privado/` |
+| STB | Stubs | `_privado/` |
+
+**Regra de fronteira:** conteúdo de quarentena e privado nunca entra em
+`docs/`; `_privado/`, `_quarentena/` e `_acervo_completo/` estão fora do
+build e da indexação.
+
+## Princípios
+
+- O PDF original é a fonte primária da ficha.
+- Artigos e trabalhos acadêmicos só ingressam como ficha quando a fonte integral e a identidade documental são verificáveis. DOI, ISBN, ISSN, Handle e outros identificadores devem ser registrados quando existirem, mas não são requisitos absolutos para teses, dissertações, trabalhos de evento, relatórios ou documentos históricos com autoria, título, instituição, data e proveniência confirmados no original.
+- Laudos, certificados de ensaio e fichas de produto não precisam possuir DOI, ISBN ou ISSN. Para ingressar como documento técnico, devem informar emissor, produto ou amostra, data ou versão quando existente e um identificador técnico verificável, como número do laudo, certificado, ordem de serviço, norma de ensaio ou código oficial do produto.
+- A ausência de DOI em documento técnico não o transforma em publicação científica e não autoriza seu uso como prova pública além do escopo efetivamente ensaiado.
+- As oito seções do método Cavichiolli devem estar preenchidas a partir da leitura integral.
+- Documento interno não é evidência pública.
+- Ficha, perfil, índice, estado da arte, visão autoral e documento histórico são tipos diferentes e entram em contagens separadas.
+- Licença do texto curatorial não altera os direitos da obra analisada.
+- A ficha pública apresenta a curadoria consolidada. Histórico de erros, versões anteriores, quarentena, correções e decisões de triagem pertence aos relatórios privados e não deve aparecer na redação destinada à publicação.
+
+## Taxonomia de estados
+
+| Estado canônico | Uso | Pode ser publicado? | Critério de saída |
+|---|---|---:|---|
+| `recebido` | Arquivo ainda não triado | Não | Identificar natureza, autoria, direitos e vínculo temático |
+| `identificacao-pendente` | Faltam autoria, fonte integral ou dados essenciais de identidade documental | Não | Confirmar os dados na fonte original ou registro oficial |
+| `protegido-privado` | Livro, norma integral, contrato, dado fiscal ou material de circulação restrita | Não | Permanece privado; só metadados e análise própria podem ser públicos |
+| `duplicata-fonte-auxiliar` | Tradução, cópia ou versão do mesmo documento | Não como ficha autônoma | Vincular à ficha principal e registrar proveniência |
+| `extracao-preliminar` | Texto extraído para leitura, ainda não convertido em ficha | Não | Conferência com o PDF e elaboração das oito seções |
+| `em-revisao-documental` | Ficha completa, aguardando conferência editorial e bibliográfica | Sim, apenas se explicitamente marcada e sem material protegido | Verificar metadados, fidelidade, links e classificação temática |
+| `homologado-documentalmente` | Fonte, identidade documental, oito seções e redação foram conferidas | Sim | Nova revisão somente quando houver correção ou atualização da fonte |
+| `visao-autoral` | Interpretação ou formulação de Fabio Takwara | Sim, quando identificada como autoral | Não deve ser apresentada como consenso científico |
+| `historico` | Registro de trajetória ou documento contextual | Conforme consentimento e sensibilidade | Remover dados pessoais desnecessários; atribuir corretamente |
+| `quarentena` | Documento inconsistente, fora de escopo ou legado ainda não auditado | Não | Corrigir, reclassificar ou descartar por decisão registrada |
+| `retirado-da-publicacao` | Conteúdo removido da árvore pública por privacidade, direito autoral ou erro | Não | Só retorna após autorização e saneamento documentado |
+
+### Valores em uso no acervo (levantamento 2026-07-31) e equivalência
+
+Alguns arquivos ainda usam valores anteriores à formalização da taxonomia.
+Eles permanecem válidos e são mapeados conforme abaixo. Na próxima revisão
+de cada ficha, o front matter deve ser atualizado para o estado canônico.
+
+| Valor encontrado | Contagem | Equivale a | Ação na próxima revisão |
+|---|---|---|---|
+| `em-revisao-documental` | 98 | `em-revisao-documental` | Manter |
+| `edicao-publica-conformada` | 16 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `publicado-no-zenodo` | 12 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `curado` | 11 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `edicao-revisada-para-acervo` | 10 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `revisado-com-fonte-integral` | 1 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `depositado-no-zenodo` | 1 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+| `publicado-no-acervo` | 1 | `homologado-documentalmente` | Atualizar para `homologado-documentalmente` |
+
+Observação: a publicação no Zenodo é um evento de depósito, não um estado
+de maturidade documental. Após a atualização do estado para
+`homologado-documentalmente`, o depósito pode ser registrado em campo
+próprio do front matter (`zenodo_doi:`), preservando o rastreio sem
+duplicar o conceito de estado.
+
+## Tipos documentais
+
+Cada arquivo deve declarar também um tipo, independente do estado:
+
+- `ficha-cientifica`
+- `ficha-academica`
+- `resenha-academica`
+- `estado-da-arte`
+- `perfil`
+- `indice`
+- `documento-institucional`
+- `documento-historico`
+- `visao-autoral`
+- `fonte-primaria-privada`
+- `laudo-ou-certificado-de-ensaio`
+- `ficha-tecnica-de-produto`
+- `norma-ou-regulamento`
+- `periodico-institucional`
+- `material-didatico-institucional`
+- `documento-de-patente`
+
+Patentes documentam uma invenção, suas reivindicações e os exemplos apresentados pelo depositante. Entram como fonte tecnológica primária, separadas da contagem de fichas científicas. Concessão patentária não equivale a revisão por pares, certificação de desempenho ou replicação independente.
+
+Perfis documentam trajetórias, vínculos e campos de atuação. Devem usar fontes institucionais ou curriculares públicas, evitar dados pessoais desnecessários e distinguir vínculo atual de função histórica. A presença de uma pessoa no Acervo não significa endosso, parceria formal, autoria conjunta ou validação de tecnologia. Perfis acadêmicos, profissionais e históricos entram em contagem própria.
+
+## Metadados mínimos recomendados
+
+```yaml
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+fonte_primaria: PDF integral conferido
+identificador: https://doi.org/...
+# Quando a obra não possuir identificador persistente:
+# identificador: ausente-na-fonte
+# proveniencia: dados catalograficos conferidos no original integral
+data_revisao: AAAA-MM-DD
+responsavel_curadoria: Fabio Takwara
+---
+```
+
+## Homologação documental
+
+Uma ficha só recebe `homologado-documentalmente` quando uma revisão humana confirma:
+
+1. título e autoria na fonte original;
+2. identificador público, quando existente, e referência bibliográfica; na ausência do identificador, proveniência e dados catalográficos suficientes para individualizar a obra;
+3. leitura integral do documento;
+4. preenchimento substantivo das oito seções;
+5. distinção entre achado dos autores e interpretação curatorial;
+6. ausência de transcrição extensa ou redistribuição indevida;
+7. classificação temática e links internos válidos.
+
+Homologação documental não significa replicação experimental, revisão por pares do texto curatorial, reconhecimento institucional ou elevação de TRL.
+
+## Fluxo de solicitação de fontes
+
+Para fontes com paywall ou não localizadas, o fluxo é:
+
+1. **Solicitação legítima** ao autor/instituição/biblioteca (minutas em _privado; envio pelo titular; o agente NÃO envia mensagens em nome do autor).
+2. **Recebimento**: arquivar o PDF/HTML em `_privado/fontes-*`, calcular SHA-256, registrar URL, data e condição de acesso (licença/uso).
+3. **Leitura integral** do texto; conferir espécie, órgão, contaminante, concentração, unidade, método, tabela e página.
+4. **Matriz de alegações** atualizada com o status do valor (confirmado / divergente / não localizado / não aplicável).
+5. **Ficha candidata** (somente com fonte integral): `tipo_documental: ficha-cientifica`, `estado_documental: em-revisao-documental`, declaração de limites, DOI/URL verificável, nenhum valor sem correspondência primária.
+6. **Revisão humana cruzada** antes de qualquer PR.
+7. **Homologação** documental apenas após matriz final e decisão explícita.
+
+NUNCA contornar paywall, CAPTCHA ou autenticação. Fontes não localizadas permanecem "não confirmado" — não substituir referências por aproximação.
+
+## Classificação de fichas parciais
+
+| Classe | Definição | Ação |
+|---|---|---|
+| Pública e completa | Fonte primária lida integralmente; valores com correspondência par a par | Merge em docs/ (fluxo normal) |
+| Secundária divergente | Revisão/compilação com valores não reconciliados com a fonte primária | Privada até reconciliação (ex.: Nemenyi 2022) |
+| Texto integral pendente | Fonte primária identificada (DOI) mas paywall/sem texto | Solicitação legítima; nenhum valor fixado |
+| Fonte não localizada | Sem DOI e sem texto em bases indexadas | CNKI/revistas/bibliotecas/solicitação; status "não confirmado" |
+| Não verificada | Referência sem confirmação documental (ex.: Torres 2008) | Investigação manual; NÃO substituir por obra correlata sem prova de equivalência |
+
+## Regra de fonte primária integral
+
+- Nenhum valor numérico é fixado como fato sem leitura integral da fonte primária com correspondência exata: espécie × órgão × contaminante × concentração × unidade × método × tabela/página.
+- Revisões secundárias (ex.: Nemenyi 2022) servem apenas para rastreabilidade e localização da fonte primária — NÃO substituem a fonte primária.
+- Se a fonte primária divergir da secundária, registrar AMBOS os valores e não escolher por inferência.
+
+## Protocolo de reconciliação de valores
+
+1. Identificar o valor alegado (fonte secundária/cartilha).
+2. Localizar a fonte primária (DOI/URL ou título).
+3. Ler integralmente; extrair: espécie, órgão, metal, concentração, unidade, método, condições experimentais (hidroponia/solo, duração, níveis), tabela e página.
+4. Comparar par a par com o valor alegado.
+5. Classificar: confirmado (igual), divergente (diferente — registrar ambos), em aberto (sem fonte), não aplicável.
+6. Só então atualizar a matriz de alegações e, posteriormente, tabelas das cartilhas (com espécie+órgão+metal+método+unidade+contexto).
+
+## Critérios de promoção de estado documental (complemento)
+
+Além dos 7 critérios da seção Homologação (título/autoria, identificador, leitura integral, oito seções, distinção achado×curadoria, sem transcrição indevida, links válidos), a promoção de `em-revisao-documental` para `homologado-documentalmente` exige:
+
+1. Matriz de alegações com status final (sem valores "em aberto" fixados como fatos).
+2. Fontes primárias confirmadas para todos os valores numéricos publicados.
+3. Divergências de fontes secundárias resolvidas ou declaradas como divergentes (não escolhidas por inferência).
+4. Decisão humana explícita (revisão cruzada final + autorização verbal/escrita do titular).
+5. Nenhum paywall contornado; todas as fontes com proveniência (SHA-256, URL, data, condição de acesso).
+
+A homologação NÃO significa validação experimental, certificação de desempenho ou prova de patenteabilidade.
+
+## Identificação por natureza documental
+
+| Natureza | Identificação mínima |
+|---|---|
+| Artigo científico | Autoria, título, periódico e ano; DOI ou outro registro público quando existente; sem identificador, exige original integral e proveniência documentada |
+| Tese ou dissertação | Autoria, título, instituição, programa, natureza do grau e ano; registro institucional ou dados catalográficos do original integral quando disponíveis |
+| Laudo ou certificado de ensaio | Laboratório emissor, cliente quando publicável, amostra, número do documento ou ordem de serviço, norma/método, período e assinatura/responsável quando presentes |
+| Ficha técnica de produto | Fabricante, denominação/código do produto, versão ou data quando declarada, propriedades e condições de ensaio explicitadas |
+| Relatório autoral | Autoria declarada, data/versão, método e fontes; permanece `visao-autoral` até eventual publicação científica |
+| Perfil | Nome, categoria do perfil, vínculo ou atuação verificável e fontes públicas; relações com projetos devem ser declaradas sem presumir endosso institucional |
+
+Laudos e fichas de produto sustentam apenas as propriedades e condições que documentam. Alegações comerciais sem método, norma ou relatório associado devem ser apresentadas como declaração do fabricante.
+
+## Metadados e paridade multilíngue
+
+Regras para versões em outros idiomas (EN/ES) e metadados:
+
+1. **Tradução histórica versus tradução da versão corrente.** Uma tradução que corresponde a uma edição antiga publicada (ex.: PT 2.1) é classificada como `historico` — NÃO como `em-revisao-documental` (isso sugeriria que a tradução nunca foi publicada). A `nota_traducao` deve declarar a correspondência e que a versão PT atual está em revisão sem tradução correspondente.
+
+2. **Uso de `historico`.** Aplicável a versões antigas publicadas, preservando o fato da publicação sem promovê-las ao estado da versão corrente.
+
+3. **Distinção estado × natureza × depósito.** `estado_documental` (grau de conferência), `tipo_documental`/`natureza_documental` (tipo) e depósito Zenodo (evento, campo `zenodo_doi`/`identificador`) são atributos distintos e não devem ser confundidos no front matter.
+
+4. **Paridade obrigatória entre idiomas.** Quando a tradução corresponde à MESMA edição, `version`, `identifier` e `data_revisao` devem espelhar a versão PT. Traduções de edições diferentes declaram a própria versão via `nota_traducao`.
+
+5. **Proibição de promoção automática.** Uma tradução antiga NÃO é promovida automaticamente à versão PT atual; cada idioma/versão corresponde ao depósito correto.
+
+6. **Correção de metadados sem alterar conteúdo científico.** Identificadores duplicados, campos ausentes e formatos inconsistentes são corrigidos sem tocar no conteúdo — sempre em PRs pequenos agrupados por problema.
+
+7. **Cadernos EN podem espelhar os metadados PT** somente quando forem traduções da mesma edição (paridade verificada arquivo a arquivo).
+
+## Regra de publicação
+
+- `docs/` é a árvore pública do MkDocs.
+- `_privado/`, `_acervo_completo/`, `_quarentena/` e extrações integrais não podem ser copiados para `docs/`.
+- O build deve falhar quando houver link inválido ou arquivo protegido na árvore pública.
+- Mudanças de README, página inicial, navegação e deploy exigem aprovação de Fabio nesta etapa.
+
+codex
+A governança local traz uma regra específica: quem executa a frente registra a conferência; o regente lê esse registro e aponta inconsistências, sem refazer a medição. Vou usar esse papel para revisar o registro da rodada e verificar os quatro pontos de correção pedidos. A amostra independente de dez números é uma medição nova; não vou apresentá-la como auditoria válida sob essa regra.
+exec
+/bin/zsh -lc "python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\")); blocks=d[\"conteudo\"]; wanted={5619,6396,6534,6965}; print(\"\\n\".join(f\"{b[\\\"linha\\\"]}: {b.get(\\\"texto\\\",\\\"\\\")}\" for b in blocks if b[\"linha\"] in wanted))' && rg -n -C 2 '5,4134|267/8|21,31|1315/l6|87/32|5115/128|sem âncora|sem ancora|cap\\. l\\. 7408' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md material/SAIDA_NUMEROS.txt TRANSCRIPT_CONFERENCIA_9.log" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ exited 1 in 0ms:
+  File "<string>", line 1
+    import json; d=json.load(open("material/FURTADO-1959.json")); blocks=d["conteudo"]; wanted={5619,6396,6534,6965}; print("\n".join(f"{b[\"linha\"]}: {b.get(\"texto\",\"\")}" for b in blocks if b["linha"] in wanted))
+                                                                                                                                            ^
+SyntaxError: unexpected character after line continuation character
+
+exec
+/bin/zsh -lc "python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\")); blocks=d[\"conteudo\"]; wanted={5619,6396,6534,6965}; print(\"\\n\".join(\"{}: {}\".format(b[\"linha\"],b.get(\"texto\",\"\")) for b in blocks if b[\"linha\"] in wanted))' && rg -n -C 2 '5,4134|267/8|21,31|1315/l6|87/32|5115/128|sem âncora|sem ancora|cap\\. l\\. 7408' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md material/SAIDA_NUMEROS.txt TRANSCRIPT_CONFERENCIA_9.log" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+5619: referido, a renda real do Brasil se teria multiplicado por 5,4134 o
+6396: de cambio média desce de 267/8 para 21,31; no período 1870-75 a
+6534: média de câmbio desceu de 26 d. em 1890, para 1315/l6 em 1893 e
+6965: 5115/128 d. e criou uma Caixa de Estabilização, à qual caberia
+material/SAIDA_NUMEROS.txt-1-números afirmados conferidos: 783 · que não aparecem nas linhas da SUA citação: 0
+material/SAIDA_NUMEROS.txt:2:números sob citação de CAPÍTULO (sem âncora de linha): 4 — ['10', '50']
+material/SAIDA_NUMEROS.txt-3-  AVISO: 1,3 (linhas [4081, 4082, 4083]): vírgula perdida no extrato, com [sic] declarado
+material/SAIDA_NUMEROS.txt-4-  AVISO: 1,3 (linhas [4084]): vírgula perdida no extrato, com [sic] declarado
+--
+TRANSCRIPT_CONFERENCIA_9.log-21-1. **`[sic]` só numa das ocorrências.** Você notou que a marca estava no bloco numérico e faltava na
+TRANSCRIPT_CONFERENCIA_9.log-22-   narrativa da linha 1100. As duas agora trazem, e o campo `defeitos_de_extracao` declara as duas frações.
+TRANSCRIPT_CONFERENCIA_9.log:23:2. **`87/32` → `8 7/32` sem `[sic]`.** Eu tinha normalizado sem declarar — exatamente o que o soberano proíbe.
+TRANSCRIPT_CONFERENCIA_9.log:24:   Corrigido: `8 7/32 [sic: o extrato traz «87/32»]`, e a divergência entrou no front matter.
+TRANSCRIPT_CONFERENCIA_9.log:25:3. **`26⅞` e `21,3`** (nota de Wileman): o extrato traz `267/8` e **`21,31`**. A ficha arredondava para 21,3 sem
+TRANSCRIPT_CONFERENCIA_9.log:26:   dizer. Agora é `26 7/8` e `21,31`, com `[sic]`.
+TRANSCRIPT_CONFERENCIA_9.log-27-4. **`×5,4`** — aqui você me pegou num erro sério de fidelidade: o trecho que a ficha põe **entre aspas** dizia
+TRANSCRIPT_CONFERENCIA_9.log:28:   «se teria multiplicado por **5,4**», e Furtado escreveu **5,4134** (l. 5619). Citação entre aspas que
+TRANSCRIPT_CONFERENCIA_9.log:29:   arredonda não é citação. Corrigido para `5,4134`, no texto e no bloco.
+TRANSCRIPT_CONFERENCIA_9.log-30-
+TRANSCRIPT_CONFERENCIA_9.log-31-## Do instrumento
+TRANSCRIPT_CONFERENCIA_9.log-32-
+TRANSCRIPT_CONFERENCIA_9.log:33:- **`cf. cap. l. 7408–8529` passava como âncora.** Você está certo: um número achado em 1.122 linhas é
+TRANSCRIPT_CONFERENCIA_9.log:34:  coincidência garantida, não prova. Agora **todo número sob citação de capítulo vai para a classe «sem âncora
+TRANSCRIPT_CONFERENCIA_9.log-35-  de linha»**, mesmo quando «achado» — e o resultado tem de estar declarado no front matter. São **4 números**
+TRANSCRIPT_CONFERENCIA_9.log-36-  (dois «10» e dois «50»), e é a parte da ficha onde eu não tenho prova por cláusula. Declarado como tal.
+--
+TRANSCRIPT_CONFERENCIA_9.log-41-## Estado
+TRANSCRIPT_CONFERENCIA_9.log-42-
+TRANSCRIPT_CONFERENCIA_9.log:43:`conferir_numeros.py`: **`rc=0` · 783 conferidos · 0 fora da linha da cláusula · 4 sem âncora de linha
+TRANSCRIPT_CONFERENCIA_9.log-44-(declarados) · 7 avisos**, todos de vírgula ou fração perdida **com `[sic]` no ponto**.
+TRANSCRIPT_CONFERENCIA_9.log-45-Portão `PASS` · frontmatter 0 erros · build strict `rc=0` · N2 `rc=1` · N3 `rc=1` · pacote `rc=0`.
+--
+TRANSCRIPT_CONFERENCIA_9.log-47-## O que eu peço
+TRANSCRIPT_CONFERENCIA_9.log-48-
+TRANSCRIPT_CONFERENCIA_9.log:49:**(A)** Confira as quatro correções contra o extrato: `5619` (5,4134), `6396` (267/8 e 21,31), `6534`
+TRANSCRIPT_CONFERENCIA_9.log:50:(1315/l6 e 87/32), `6965` (5115/128).
+TRANSCRIPT_CONFERENCIA_9.log-51-
+TRANSCRIPT_CONFERENCIA_9.log:52:**(B)** Julgue a regra nova das citações de capítulo: **4 números sem âncora de linha**, declarados. É
+TRANSCRIPT_CONFERENCIA_9.log-53-suficiente continuar assim, ou você entende que esses quatro precisam de âncora — e então eu os reancoro ou os
+TRANSCRIPT_CONFERENCIA_9.log-54-tiro da ficha?
+--
+TRANSCRIPT_CONFERENCIA_9.log-68-2026-12-04T21:53:01.481395Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+TRANSCRIPT_CONFERENCIA_9.log-69-codex
+TRANSCRIPT_CONFERENCIA_9.log:70:Vou conferir a governança na ordem indicada, depois comparar as quatro correções com o JSON-fonte e selecionar dez números para uma checagem independente. Também vou avaliar se os quatro números sem âncora têm suporte suficiente no contexto citado.
+TRANSCRIPT_CONFERENCIA_9.log-71-exec
+TRANSCRIPT_CONFERENCIA_9.log-72-/bin/zsh -lc "pwd && rg --files -g 'AGENTS_BASE.md' -g 'AGENTS_LOCAL.md' -g 'GOVERNANCA_VERSION.yaml' -g 'REPOSITORY_PROFILE.yaml' -g 'GOVERNANCA_DOCUMENTAL.md' -g '*FURTADO*' -g '*conferir*' -g '*ficha*' | head -100" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+--
+TRANSCRIPT_CONFERENCIA_9.log-966-A governança local traz uma regra específica: quem executa a frente registra a conferência; o regente lê esse registro e aponta inconsistências, sem refazer a medição. Vou usar esse papel para revisar o registro da rodada e verificar os quatro pontos de correção pedidos. A amostra independente de dez números é uma medição nova; não vou apresentá-la como auditoria válida sob essa regra.
+TRANSCRIPT_CONFERENCIA_9.log-967-exec
+TRANSCRIPT_CONFERENCIA_9.log:968:/bin/zsh -lc "python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\")); blocks=d[\"conteudo\"]; wanted={5619,6396,6534,6965}; print(\"\\n\".join(f\"{b[\\\"linha\\\"]}: {b.get(\\\"texto\\\",\\\"\\\")}\" for b in blocks if b[\"linha\"] in wanted))' && rg -n -C 2 '5,4134|267/8|21,31|1315/l6|87/32|5115/128|sem âncora|sem ancora|cap\\. l\\. 7408' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md material/SAIDA_NUMEROS.txt TRANSCRIPT_CONFERENCIA_9.log" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+TRANSCRIPT_CONFERENCIA_9.log-969- exited 1 in 0ms:
+TRANSCRIPT_CONFERENCIA_9.log-970-  File "<string>", line 1
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-21-regime_de_custodia: pagina-de-original
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-22-nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia. Ligada a conferencia contra o extrato, 45 citacoes caiam fora de l.9170 (extrato de 9.170 blocos, ultimos na p.266). Todas foram reancoradas com prova: 8 paragrafos pelo trecho literal entre aspas, 5 blocos estatisticos pelo proprio numero citado, localizado no extrato (series 8828-8835, 8938-8956, 9073-9082, 9085-9089, 9097-9105, 9110-9125, 9137-9139, 9164-9170). Zero citacao de linha fora do extrato; nenhuma marcacao † restante."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-24-limites_de_conferencia: "2026-12-04: o instrumento confere que a linha citada existe e que o trecho literal esta nela. Ele NAO garante que cada numero de cada clausula esteja na linha daquela clausula quando o paragrafo lista varios itens e traz uma citacao so ao fim — e o caso dos blocos numericos por capitulo. conferir_numeros.py mede isso e reporta candidatos; a conferencia definitiva desses blocos e por item, com o texto aberto."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:25:convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha. São 10 casos, todos em abertura ou fecho de capítulo, e eles sustentam 4 números (dois «10» e dois «50») que NÃO têm âncora de linha — conferidos no texto do capítulo, não na cláusula. O instrumento os conta como classe separada e nunca como âncora."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-26-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-27-arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-985-Bahia e Amazônia completam o quadro: o cacau representava só 1,5% das exportações nos anos 90 (cf. l. 5559–5561), e o fumo recuperou-se (+361% quantidade, +41% preços); mas a exportação per capita baiana "não seria superior à nordestina" (cf. l. 5566–5576). Na Amazônia, a borracha sobe de 0,4% (anos 40) para 15% (anos 90) das exportações e a exportação per capita dobra a da região cafeeira (cf. l. 5593–5600).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-986-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:987:A síntese é explicitamente conjectural e o autor o declara. Com as taxas regionais (Nordeste -0,6% a.a.; Bahia 0; Sul +1%; café +2,3%; Amazônia ao dobro do absoluto do café), "a renda real do Brasil se teria multiplicado por 5,4134", 3,5% a.a. e 1,5% per capita (cf. l. 5601–5621). Comparação com os EUA: renda real multiplicada por 5,7, mas taxa per capita "algo menor"; a diferença é que os EUA mantinham ritmo desde o século XVIII, enquanto o Brasil "iniciou uma etapa de crescimento após três quartos de século de estagnação e provavelmente de retrocesso" (cf. l. 5622–5630). O fecho é a tese: partindo de 50 dólares em 1800, chega-se a 106 dólares em 1900 e 224 em 1950 — próximo das estimativas existentes; "se a economia brasileira houvesse alcançado, na primeira metade do século XIX, uma taxa de crescimento idêntica à da segunda metade", em 1950 teria ~500 dólares, "comparável à média dos países da Europa Ocidental" (cf. l. 5631–5653). E: "Esse atraso tem sua causa não no ritmo de desenvolvimento dos últimos cem anos... mas no retrocesso ocorrido nos três quartos de século anteriores" (cf. l. 5654–5659), que criou "profundas dessemelhanças" estruturais (cf. l. 5660–5665). É a formulação canônica do argumento de subdesenvolvimento como dessemelhança estrutural, e não como atraso de velocidade.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-988-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-989-**Categorias e conceitos mobilizados.** Quantum e índices de preços; termos de intercâmbio; renda real gerada pelo setor exportador; sistemas econômicos regionais; economia de subsistência com "faixa monetária"; transferência intersetorial de mão de obra como fonte de produtividade; contabilidade regional conjectural; renda per capita em dólares de poder aquisitivo; dessemelhança estrutural / subdesenvolvimento.
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1004-- Bahia: 13% da população em 1872; cacau 1,5% das exportações nos anos 90; fumo +361% quantidade, +41% preços; cacau+fumo de 151 mil para 1.057.000 libras (cf. l. 5553–5570); população baiana 1,5% a.a.; Amazônia 2,6% a.a. (cf. l. 5522–5524).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1005-- Amazônia: borracha de 0,4% (anos 40) para 15% (anos 90) das exportações (cf. l. 5593–5595); exportação per capita o dobro da região cafeeira (cf. l. 5596–5597).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1006:- Síntese: renda real ×5,4134 (o autor calcula 5,4134); 3,5% a.a.; per capita 1,5% a.a.; Nordeste -0,6% a.a.; Sul +1% a.a. (cf. l. 5607–5621).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1007-- Renda per capita: 50 dólares (~1800) → 106 (1900) → 224 (1950); cenário contrafactual: 500 dólares em 1950 (cf. l. 5631–5653).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1008-- Notas: produtos incluídos no índice representavam 88,2% do valor exportado em 1841-50 e 95,6% nos anos 90 (cf. l. 5671–5673); erva-mate de 48 mil libras (anos 40) para 393 mil (cf. l. 5691–5693); EUA ×5,7; taxa secular dos EUA 1,9% a.a. (cf. l. 5623–5624 e l. 5720–5723).
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1058-- Nota 142: 9,4% (1861-64) → 12,1% (1890-92); 1886-89: entrada 14,3% vs. serviço 14,6%; 1876-85: 5,3% vs. 12,2% (cf. l. 6106–6117).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1059-- Nota 143: paridade do mil-réis de 67 pence na independência, reduzida a 43½ pence em 1833 e 27 pence em 1846; nos anos 90, inferior a 20 em nove anos (cf. l. 6379–6389).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1060:- Nota 144 (Wileman): preço da saca de café de 5$729 para 4$952 (ouro) entre 1861-64 e 1865-69, com câmbio de 26 7/8 para 21,31 [sic: o extrato traz «267/8» e «21,31»]; 1870-75 saca a 6$339 e câmbio 24,3; 1876-79 saca a 3$247 e câmbio 22; 1886-89 saca a 5$432 e câmbio 24½ (cf. l. 6394–6400).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1061-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1062-## Capítulo XXVIII — A defesa do nível de emprego e a concentração da renda
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1098-O segundo vetor do efeito regressivo é fiscal. O imposto de importação, base da receita do governo central, era cobrado a uma taxa de câmbio fixa (cf. l. 6423–6424). Depreciando-se a moeda, a importância ad valorem do imposto cai, e Furtado desdobra o efeito em dois: a redução real do gravame é maior justamente para os artigos que pagavam mais imposto, isto é, para os bens de consumo das classes de altas rendas (cf. l. 6425–6429); e a redução relativa das receitas obrigava o governo a emitir, e as emissões funcionavam como imposto altamente regressivo, pois incidiam particularmente sobre as classes assalariadas urbanas (cf. cap. l. 6429–7389). Ao mesmo tempo, a queda do valor em ouro da receita tornava mais pesado o serviço da dívida externa, forçando nova emissão de papel-moeda (cf. l. 6434–6440). Estabelece-se então, nas palavras do autor, uma "íntima conexão" entre empréstimos externos, déficits orçamentários, emissões e desequilíbrios da conta corrente — todos acoplados pelas flutuações do câmbio (cf. l. 6448–6452). É a primeira formulação completa, no livro, do circuito que reaparecerá em 1930 e na guerra: a depressão externa se transforma internamente em processo inflacionário (cf. cap. l. 6453–7426).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1099-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1100:A política monetária imperial agrava o quadro pela via oposta. Entre 1880 e 1889 o papel-moeda em circulação caiu de 216 para 197 mil contos, enquanto o comércio exterior crescia de 411 para 477 mil contos — num período em que a escravidão era substituída pelo trabalho assalariado e entravam cerca de 200 mil imigrantes (cf. l. 6475–6481). O sistema monetário, destituído de elasticidade, era "totalmente inadequado para uma economia baseada no trabalho assalariado" (cf. l. 6482–6488). A incapacidade imperial de resolver moeda e mão de obra reflete divergências crescentes de interesses regionais, até então inexistentes (cf. l. 6499–6509). A República, como "movimento de reivindicação da autonomia regional" (cf. l. 6521–6522), transfere aos estados o comando da política econômico-financeira; a reforma de 1888, aplicada pelo governo provisório, concede emissão a inúmeros bancos regionais e provoca uma "febril atividade econômica" (cf. l. 6525–6531). A taxa média de câmbio desce de 26 d. em 1890 para 13 15/16 em 1893 e alcança 8 7/32 ao fim do decênio [sic: o extrato traz «1315/l6» e «87/32»] (cf. l. 6534–6536).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1101-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1102-O desfecho do capítulo é político, e é o que interessa ao eixo: a depreciação criou "forte pressão sobre as classes assalariadas, particularmente nas zonas urbanas" (cf. l. 6537–6540) e essa pressão "não é alheia à intranquilidade social e política" da época, com levantes militares e intentos revolucionários (cf. l. 6540–6544). A política de Murtinho a partir de 1898 reflete "um novo equilíbrio de forças" (cf. l. 6544–6545), e os exportadores passam a enfrentar resistência organizada da classe média urbana, dos assalariados urbanos e rurais, dos produtores do mercado interno, das empresas estrangeiras de serviços públicos e dos nascentes grupos industriais, "mais interessados em aumentar a capacidade produtiva [...] que em proteção adicional" (cf. l. 6554–6561). A descentralização deu flexibilidade aos interesses agrícola-exportadores, mas a ascensão de grupos cujas rendas "não derivavam da propriedade" reduziu o controle destes sobre o governo central, inaugurando o período de tensões entre os dois níveis de governo (cf. l. 6563–6572). Aí está, em germe, a coalizão urbano-industrial que se articula em 1930.
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1111-- Os nascentes grupos industriais se sentiam prejudicados com a depreciação porque queriam baratear equipamentos importados, não proteção (cf. l. 6558–6561).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1112-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1113:**Números citados pelo autor.** Papel-moeda em circulação: 216 → 197 mil contos, entre 1880 e 1889 (cf. l. 6475–6476); comércio exterior: 411 → 477 mil contos, no mesmo período (cf. l. 6477–6478); cerca de 200 mil imigrantes entraram no país (cf. l. 6480); notas de bancos ≈ 20% do meio circulante nos anos oitenta (cf. l. 6486); câmbio médio: 26 d. (1890) → 13 15/16 (1893) [sic: o extrato traz «1315/l6»] → 8 7/32 (fim do decênio) [sic: «87/32»] (cf. l. 6534–6536); exportações: 26 milhões de libras em 1896-99 → 37 milhões em 1900-03 (cf. l. 6549–6550); imposto fixado a 27 d./mil-réis, reforma Belisário a 24 d. em 1886 (cf. l. 6574–6575 e l. 6581–6582); relação receita/exportações: 0,72 → 0,49 entre os decênios (cf. l. 6592–6593); receita ordinária = 80% da despesa nos anos noventa, contra 88% nos oitenta (cf. l. 6597–6599).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1114-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1115----
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1136-- A conversibilidade do fim dos anos vinte foi subproduto da defesa do café e serviu à fuga de capitais em 1929 (cf. l. 6902–6908).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1137-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1138:**Números citados pelo autor.** Produção: 3,7 milhões de sacas (1880-81) → 5,5 (1890-91) → 16,3 milhões (1901-02), sacas de 60 kg (cf. l. 6634–6637); preço médio da saca exportada: 4,09 libras (1896) e 2,91 (1896, conforme o texto) → 1,48 libra (1899) (cf. l. 6673–6678); controle de três quartas partes da oferta mundial (cf. l. 6659); PNB dos EUA: 103,6 → 152,7 bilhões de dólares (1920-1929, preços constantes), renda per capita +35% (cf. l. 6866–6870); consumo ≈ 12 libras por habitante; preço ao consumidor ≈ 47 centavos/libra (cf. l. 6870–6873); estoques 1927-29: 1,2 milhão de contos ≈ 24 bilhões de cruzeiros a preços de 1950 (cf. l. 6874–6878); estoques > 10% do produto territorial bruto em 1929 (cf. l. 6878–6879); paridade de 0,200 g de ouro fino por mil-réis = 5 115/128 d. [sic: o extrato traz «5115/128»] (cf. l. 6963–6965); notas não conversíveis de 2,543 milhões de contos e conversíveis de 848 mil contos em 1929 (cf. l. 6970–6972); reservas de ouro: 31.100.000 libras em setembro de 1919, zeradas em dezembro de 1930 (cf. l. 6973–6975).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1139-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1140----
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1176-Tudo muda quando a acumulação passa a ser financiada por expansão de crédito. Criando-se 1 bilhão de cruzeiros em meios de pagamento e obtendo-se 3 bilhões de renda final, com coeficiente de importações de 0,33, seria necessário importar 33 centavos por cruzeiro de renda criada — e "não haveria evidentemente nenhuma possibilidade" de cobrir isso, pois as divisas da exportação mal bastavam para as importações induzidas por elas próprias, e as partidas rígidas da balança e a fuga de capitais agravavam a situação (cf. l. 7333–7348). A correção se fazia "à custa de forte baixa no poder aquisitivo externo da moeda", que elevava o preço dos importados e comprimia o coeficiente (cf. l. 7349–7364). Entre 1929 e 1931 o poder de compra externo do cruzeiro caiu cerca de 50% mais do que o interno (cf. l. 7365–7368). A frase-chave: "ao corrigir o desequilíbrio externo não se conseguia mais que transformá-lo em desequilíbrio interno" (cf. l. 7375–7377).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1177-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1178:O passo seguinte é a medição do deslocamento. Entre 1929 e o fundo da depressão a renda monetária caiu 25-30%, o índice de preços dos importados subiu 33% e o quantum das importações caiu mais de 60%; o valor das importações baixou de 14% para 8% da renda territorial bruta, e a oferta interna passou a atender parte da procura antes coberta por importações (cf. l. 7382–7392). Com a procura interna mais firme que a externa, "o setor que produzia para o mercado interno passa a oferecer melhores oportunidades de inversão que o setor exportador", criando "a preponderância do setor ligado ao mercado interno no processo de formação de capital" (cf. l. 7394–7401). A cafeicultura, em regime de destruir um terço do que produzia, afugentava capitais: a capacidade produtiva dos cafezais caiu à metade nos quinze anos seguintes (cf. l. 7402–7408). Parte desses capitais foi absorvida pelo algodão, cujo preço mundial foi sustentado em benefício dos produtores norte-americanos: em 1934 o valor da produção algodoeira equivalia a 50% do valor da produção cafeeira, contra menos de 10% em 1929 (cf. cap. l. 7408–8529).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1179-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1180-O núcleo analítico do capítulo — e o que sustenta a tese do subdesenvolvimento — é a demonstração de que a indústria cresceu "por dentro". A produção industrial, voltada integralmente ao mercado interno, caiu menos de 10% na depressão e recuperou o nível de 1929 já em 1933 (cf. l. 7420–7424). Sem poder importar equipamentos (mais caros pela depreciação), a primeira fase da expansão veio do "aproveitamento mais intenso da capacidade já instalada" — a indústria têxtil cresceu sem expandir capacidade —, o que elevou a rentabilidade e gerou, dentro da própria indústria, os fundos para sua expansão posterior (cf. l. 7438–7450). Somou-se a compra de equipamentos de segunda mão a preços muito baixos de fábricas fechadas em países mais atingidos (cf. l. 7450–7455). E, crucialmente, a procura de bens de capital cresceu exatamente quando a importação era mais precária, quebrando o círculo em que esse tipo de indústria não se instala em economia dependente (cf. l. 7456–7475). Prova: a produção de ferro, aço e cimento já era 60% maior em 1932 que em 1929, quando as importações de bens de capital tinham caído a pouco mais da quinta parte; em 1935 as inversões líquidas superaram 1929 com apenas 50% das importações de bens de capital daquele ano (cf. l. 7476–7491).
+
+exec
+/bin/zsh -lc "rg -n -C 1 'Wileman|26 7/8|21,31|5,4134|8 7/32|5115/128|25%|50%' material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md | head -100 && python3 -c 'import json; d=json.load(open(\"material/FURTADO-1959.json\")); wanted=set(range(6534,6537))|set(range(6963,6966)); print(\"\\n\".join(\"{}: {}\".format(b[\"linha\"],b.get(\"texto\",\"\")) for b in d[\"conteudo\"] if b[\"linha\"] in wanted))' && rg -n '4 sem|4 números|783 conferidos|PASS|N2|N3' TRANSCRIPT_CONFERENCIA_9.log | tail -20" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+22-nota_de_regime: "2026-12-04: auditoria externa achou que o portao conferia FORMA e nao correspondencia. Ligada a conferencia contra o extrato, 45 citacoes caiam fora de l.9170 (extrato de 9.170 blocos, ultimos na p.266). Todas foram reancoradas com prova: 8 paragrafos pelo trecho literal entre aspas, 5 blocos estatisticos pelo proprio numero citado, localizado no extrato (series 8828-8835, 8938-8956, 9073-9082, 9085-9089, 9097-9105, 9110-9125, 9137-9139, 9164-9170). Zero citacao de linha fora do extrato; nenhuma marcacao † restante."
+23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+24-limites_de_conferencia: "2026-12-04: o instrumento confere que a linha citada existe e que o trecho literal esta nela. Ele NAO garante que cada numero de cada clausula esteja na linha daquela clausula quando o paragrafo lista varios itens e traz uma citacao so ao fim — e o caso dos blocos numericos por capitulo. conferir_numeros.py mede isso e reporta candidatos; a conferencia definitiva desses blocos e por item, com o texto aberto."
+--
+138-pergunta o que teria acontecido se Portugal tivesse mantido o núcleo manufatureiro (cf. l. 3188), se o
+139:Brasil tivesse adotado tarifa de 50% em 1810 (cf. l. 3811–3812), se a oferta de trabalho fosse elástica
+140-(cf. l. 2136). O contrafactual não é ornamento: é o instrumento com que ele separa causa de coincidência.
+--
+763-
+764:O ponto central é contrafactual: "se se houvesse adotado, desde o começo, uma tarifa geral de 50% ad valorem, possivelmente o efeito protecionista não tivesse sido tão grande como resultou ser com a desvalorização da moeda" (cf. l. 3811–3815). Nota de rodapé: um aumento de 100% no preço dos importados com 33% de elevação do nível geral de preços equivale a uma tarifa de 50% ad valorem (cf. l. 3977–3980).
+765-
+--
+782-**Achados com âncora.**
+783:- A tarifa de 50% seria menos protecionista que a depreciação cambial efetivamente ocorrida (cf. l. 3811–3815).
+784-- O protecionismo americano é posterior à consolidação da indústria: 17,5% em 1808 para um setor já consolidado (cf. l. 3834–3839).
+--
+986-
+987:A síntese é explicitamente conjectural e o autor o declara. Com as taxas regionais (Nordeste -0,6% a.a.; Bahia 0; Sul +1%; café +2,3%; Amazônia ao dobro do absoluto do café), "a renda real do Brasil se teria multiplicado por 5,4134", 3,5% a.a. e 1,5% per capita (cf. l. 5601–5621). Comparação com os EUA: renda real multiplicada por 5,7, mas taxa per capita "algo menor"; a diferença é que os EUA mantinham ritmo desde o século XVIII, enquanto o Brasil "iniciou uma etapa de crescimento após três quartos de século de estagnação e provavelmente de retrocesso" (cf. l. 5622–5630). O fecho é a tese: partindo de 50 dólares em 1800, chega-se a 106 dólares em 1900 e 224 em 1950 — próximo das estimativas existentes; "se a economia brasileira houvesse alcançado, na primeira metade do século XIX, uma taxa de crescimento idêntica à da segunda metade", em 1950 teria ~500 dólares, "comparável à média dos países da Europa Ocidental" (cf. l. 5631–5653). E: "Esse atraso tem sua causa não no ritmo de desenvolvimento dos últimos cem anos... mas no retrocesso ocorrido nos três quartos de século anteriores" (cf. l. 5654–5659), que criou "profundas dessemelhanças" estruturais (cf. l. 5660–5665). É a formulação canônica do argumento de subdesenvolvimento como dessemelhança estrutural, e não como atraso de velocidade.
+988-
+--
+1005-- Amazônia: borracha de 0,4% (anos 40) para 15% (anos 90) das exportações (cf. l. 5593–5595); exportação per capita o dobro da região cafeeira (cf. l. 5596–5597).
+1006:- Síntese: renda real ×5,4134 (o autor calcula 5,4134); 3,5% a.a.; per capita 1,5% a.a.; Nordeste -0,6% a.a.; Sul +1% a.a. (cf. l. 5607–5621).
+1007-- Renda per capita: 50 dólares (~1800) → 106 (1900) → 224 (1950); cenário contrafactual: 500 dólares em 1950 (cf. l. 5631–5653).
+--
+1059-- Nota 143: paridade do mil-réis de 67 pence na independência, reduzida a 43½ pence em 1833 e 27 pence em 1846; nos anos 90, inferior a 20 em nove anos (cf. l. 6379–6389).
+1060:- Nota 144 (Wileman): preço da saca de café de 5$729 para 4$952 (ouro) entre 1861-64 e 1865-69, com câmbio de 26 7/8 para 21,31 [sic: o extrato traz «267/8» e «21,31»]; 1870-75 saca a 6$339 e câmbio 24,3; 1876-79 saca a 3$247 e câmbio 22; 1886-89 saca a 5$432 e câmbio 24½ (cf. l. 6394–6400).
+1061-
+--
+1086-- Metade das importações brasileiras no fim do XIX/começo do XX era de alimentos e tecidos (cf. l. 6288–6290).
+1087:- Notas 143 e 144 já listadas no capítulo XXVII (paridades do mil-réis e série café-câmbio de Wileman) fecham o bloco (cf. l. 6379–6400).
+1088-
+--
+1099-
+1100:A política monetária imperial agrava o quadro pela via oposta. Entre 1880 e 1889 o papel-moeda em circulação caiu de 216 para 197 mil contos, enquanto o comércio exterior crescia de 411 para 477 mil contos — num período em que a escravidão era substituída pelo trabalho assalariado e entravam cerca de 200 mil imigrantes (cf. l. 6475–6481). O sistema monetário, destituído de elasticidade, era "totalmente inadequado para uma economia baseada no trabalho assalariado" (cf. l. 6482–6488). A incapacidade imperial de resolver moeda e mão de obra reflete divergências crescentes de interesses regionais, até então inexistentes (cf. l. 6499–6509). A República, como "movimento de reivindicação da autonomia regional" (cf. l. 6521–6522), transfere aos estados o comando da política econômico-financeira; a reforma de 1888, aplicada pelo governo provisório, concede emissão a inúmeros bancos regionais e provoca uma "febril atividade econômica" (cf. l. 6525–6531). A taxa média de câmbio desce de 26 d. em 1890 para 13 15/16 em 1893 e alcança 8 7/32 ao fim do decênio [sic: o extrato traz «1315/l6» e «87/32»] (cf. l. 6534–6536).
+1101-
+--
+1112-
+1113:**Números citados pelo autor.** Papel-moeda em circulação: 216 → 197 mil contos, entre 1880 e 1889 (cf. l. 6475–6476); comércio exterior: 411 → 477 mil contos, no mesmo período (cf. l. 6477–6478); cerca de 200 mil imigrantes entraram no país (cf. l. 6480); notas de bancos ≈ 20% do meio circulante nos anos oitenta (cf. l. 6486); câmbio médio: 26 d. (1890) → 13 15/16 (1893) [sic: o extrato traz «1315/l6»] → 8 7/32 (fim do decênio) [sic: «87/32»] (cf. l. 6534–6536); exportações: 26 milhões de libras em 1896-99 → 37 milhões em 1900-03 (cf. l. 6549–6550); imposto fixado a 27 d./mil-réis, reforma Belisário a 24 d. em 1886 (cf. l. 6574–6575 e l. 6581–6582); relação receita/exportações: 0,72 → 0,49 entre os decênios (cf. l. 6592–6593); receita ordinária = 80% da despesa nos anos noventa, contra 88% nos oitenta (cf. l. 6597–6599).
+1114-
+--
+1137-
+1138:**Números citados pelo autor.** Produção: 3,7 milhões de sacas (1880-81) → 5,5 (1890-91) → 16,3 milhões (1901-02), sacas de 60 kg (cf. l. 6634–6637); preço médio da saca exportada: 4,09 libras (1896) e 2,91 (1896, conforme o texto) → 1,48 libra (1899) (cf. l. 6673–6678); controle de três quartas partes da oferta mundial (cf. l. 6659); PNB dos EUA: 103,6 → 152,7 bilhões de dólares (1920-1929, preços constantes), renda per capita +35% (cf. l. 6866–6870); consumo ≈ 12 libras por habitante; preço ao consumidor ≈ 47 centavos/libra (cf. l. 6870–6873); estoques 1927-29: 1,2 milhão de contos ≈ 24 bilhões de cruzeiros a preços de 1950 (cf. l. 6874–6878); estoques > 10% do produto territorial bruto em 1929 (cf. l. 6878–6879); paridade de 0,200 g de ouro fino por mil-réis = 5 115/128 d. [sic: o extrato traz «5115/128»] (cf. l. 6963–6965); notas não conversíveis de 2,543 milhões de contos e conversíveis de 848 mil contos em 1929 (cf. l. 6970–6972); reservas de ouro: 31.100.000 libras em setembro de 1919, zeradas em dezembro de 1930 (cf. l. 6973–6975).
+1139-
+--
+1147-
+1148:Furtado examina então o mecanismo clássico — o câmbio — e mostra por que ele se esgotou. A queda do preço internacional foi catastrófica: de 22,5 centavos por libra em setembro de 1929 para 8 centavos em setembro de 1931 (cf. l. 7016–7019), enquanto o preço pago ao consumidor norte-americano caía apenas de 47,9 para 32,8 centavos (cf. l. 7022–7025). Acumulavam-se "duas crises: uma do lado da procura e outra do lado da oferta" (cf. l. 7025–7027), e as organizações intermediárias do comércio transferiram grande parte de suas perdas aos produtores brasileiros (cf. l. 7027–7030). A depreciação cambial de cerca de 40% aliviou o setor diante de uma queda de preços de 60% (cf. l. 7033–7035), mas o mercado não absorvia a produção, porque a procura era pouco elástica aos preços (cf. l. 7039–7042). O esforço de forçar o mercado rendeu aumento do volume físico exportado de 25% entre 1929 e 1937 (cf. l. 7042–7045) — insuficiente. Pior: a depreciação induzia o produtor a continuar colhendo e pressionando o mercado, gerando nova baixa e nova depreciação, num círculo que só terminaria quando o prejuízo fosse grande o bastante para o abandono das plantações (cf. l. 7049–7062). "O mecanismo do câmbio não podia constituir um instrumento de defesa efetivo" (cf. l. 7059–7062).
+1149-
+--
+1153-
+1154:Mas o efeito maior foi involuntário. Ao garantir preços mínimos remuneradores, mantinha-se o nível de emprego na economia exportadora e, indiretamente, nos setores de mercado interno; evitando a contração da renda monetária do exportador, reduziam-se os efeitos do multiplicador de desemprego (cf. l. 7130–7139). Como a produção cresceu (colheita máxima de todos os tempos em 1933), a renda global dos produtores caiu menos que os preços (cf. l. 7139–7143). Furtado formaliza com um exemplo numérico: multiplicador 3, setor autônomo de subsistência = 40% da renda; o caso (c) — preço cortado pela metade com quantidade +20% — resulta em queda de 24% da renda global, enquanto o caso (d) — produção cortada em 50% para defender preços, com queda de preço de apenas 25% — produz contração de 37,5%, "a maior de todas" (cf. l. 7163–7188). O caso (c) reflete a experiência brasileira (cf. l. 7189–7192). A renda monetária brasileira caiu entre 25 e 30% entre 1929 e o fundo da crise, contra mais de 50% nos EUA, onde a baixa de preços acarretava enorme desemprego (cf. l. 7192–7201). "Estávamos, em verdade, construindo as famosas pirâmides que anos depois preconizaria [Keynes]" (cf. cap. l. 7201–8285).
+1155-
+--
+1167-
+1168:**Números citados pelo autor.** Preço internacional: 22,5 → 8 centavos/libra (set/1929 a set/1931) (cf. l. 7017–7019); preço ao consumidor nos EUA: 47,9 → 32,8 centavos/libra (cf. l. 7023–7025); queda do preço internacional de 60% e depreciação cambial de 40% (cf. l. 7033–7035); volume físico exportado +25% (1929-1937) (cf. l. 7044–7046); um terço da produção não colhida entre 1931 e 1939 (cf. l. 7147–7149); açúcar +140% e cobre pouco mais de 100% (1933-1937) (cf. l. 7105–7107); consumo per capita: 13,1 libras (1937), 13,9 (1931), 12,5 (1933) (cf. l. 7128–7129); preço ao consumidor: 25,5 centavos (1937) vs. 26,4 (1933) (cf. l. 7124–7125); multiplicador = 3 (cf. l. 8211, l. 8392–8398); casos (b) −30%, (c) −24%, (d) −37,5% (cf. l. 7177–7188); renda monetária brasileira −25 a −30%, EUA > −50% (cf. l. 7192–7196); inversões líquidas: 2,3 milhões de contos (1929) → 300 mil contos (1931) → 1 milhão (1933), com estoques de 1 milhão em 1931 e 1,1 milhão em 1933 (cf. l. 7211–7230); 2,3 = 9% do produto líquido em 1929; 2,1 = 10% em 1933 (cf. l. 7232–7235); saca exportada: 4,71 libras (1929) → 1,80 (1932-34), −62%; em mil-réis 192 → 145, −25%; triênio seguinte 1,29 libra e 159 mil-réis (cf. l. 7274–7279); produção exportável média: 21,3 milhões de sacas (1925-29), 27,7 (1930-34), 22,6 milhões (1935-39) (cf. l. 7290–7292).
+1169-
+--
+1175-
+1176:Tudo muda quando a acumulação passa a ser financiada por expansão de crédito. Criando-se 1 bilhão de cruzeiros em meios de pagamento e obtendo-se 3 bilhões de renda final, com coeficiente de importações de 0,33, seria necessário importar 33 centavos por cruzeiro de renda criada — e "não haveria evidentemente nenhuma possibilidade" de cobrir isso, pois as divisas da exportação mal bastavam para as importações induzidas por elas próprias, e as partidas rígidas da balança e a fuga de capitais agravavam a situação (cf. l. 7333–7348). A correção se fazia "à custa de forte baixa no poder aquisitivo externo da moeda", que elevava o preço dos importados e comprimia o coeficiente (cf. l. 7349–7364). Entre 1929 e 1931 o poder de compra externo do cruzeiro caiu cerca de 50% mais do que o interno (cf. l. 7365–7368). A frase-chave: "ao corrigir o desequilíbrio externo não se conseguia mais que transformá-lo em desequilíbrio interno" (cf. l. 7375–7377).
+1177-
+1178:O passo seguinte é a medição do deslocamento. Entre 1929 e o fundo da depressão a renda monetária caiu 25-30%, o índice de preços dos importados subiu 33% e o quantum das importações caiu mais de 60%; o valor das importações baixou de 14% para 8% da renda territorial bruta, e a oferta interna passou a atender parte da procura antes coberta por importações (cf. l. 7382–7392). Com a procura interna mais firme que a externa, "o setor que produzia para o mercado interno passa a oferecer melhores oportunidades de inversão que o setor exportador", criando "a preponderância do setor ligado ao mercado interno no processo de formação de capital" (cf. l. 7394–7401). A cafeicultura, em regime de destruir um terço do que produzia, afugentava capitais: a capacidade produtiva dos cafezais caiu à metade nos quinze anos seguintes (cf. l. 7402–7408). Parte desses capitais foi absorvida pelo algodão, cujo preço mundial foi sustentado em benefício dos produtores norte-americanos: em 1934 o valor da produção algodoeira equivalia a 50% do valor da produção cafeeira, contra menos de 10% em 1929 (cf. cap. l. 7408–8529).
+1179-
+1180:O núcleo analítico do capítulo — e o que sustenta a tese do subdesenvolvimento — é a demonstração de que a indústria cresceu "por dentro". A produção industrial, voltada integralmente ao mercado interno, caiu menos de 10% na depressão e recuperou o nível de 1929 já em 1933 (cf. l. 7420–7424). Sem poder importar equipamentos (mais caros pela depreciação), a primeira fase da expansão veio do "aproveitamento mais intenso da capacidade já instalada" — a indústria têxtil cresceu sem expandir capacidade —, o que elevou a rentabilidade e gerou, dentro da própria indústria, os fundos para sua expansão posterior (cf. l. 7438–7450). Somou-se a compra de equipamentos de segunda mão a preços muito baixos de fábricas fechadas em países mais atingidos (cf. l. 7450–7455). E, crucialmente, a procura de bens de capital cresceu exatamente quando a importação era mais precária, quebrando o círculo em que esse tipo de indústria não se instala em economia dependente (cf. l. 7456–7475). Prova: a produção de ferro, aço e cimento já era 60% maior em 1932 que em 1929, quando as importações de bens de capital tinham caído a pouco mais da quinta parte; em 1935 as inversões líquidas superaram 1929 com apenas 50% das importações de bens de capital daquele ano (cf. l. 7476–7491).
+1181-
+1182:O balanço final é a matriz da tese. A capacidade para importar não se recuperou: em 1937 o quantum importado estava 23% abaixo de 1929, e o poder de compra da unidade de exportação em relação à de importação havia caído à metade (cf. l. 7493–7504). A produção agrícola a preços correntes subiu de 7,5 para 7,8 bilhões de cruzeiros, mas a de exportação baixou de 5,5 para 4,5 bilhões, e a participação das exportações na renda do agricultor caiu de 70 para 57% (cf. l. 7505–7509). Não obstante, a produção industrial cresceu cerca de 50% entre 1929 e 1937, a primária para o mercado interno mais de 40%, e a renda nacional subiu 20%, com incremento per capita de 7%, enquanto nos EUA a renda per capita caía sensivelmente (cf. l. 7512–7522). Países de estrutura similar que seguiram política ortodoxa "chegaram a 1937 com suas economias ainda em [depressão]" (cf. l. 7522–7525).
+1183-
+--
+1195-
+1196:**Números citados pelo autor.** Multiplicador 3; coeficiente de importações 0,33; 1 bilhão de cruzeiros → 3 bilhões de renda (cf. l. 7316–7341); queda do poder de compra externo 50% maior que a interna (1929-1931) (cf. l. 7365–7368); renda monetária −25 a −30%; preços de importados +33%; importações de 14% para 8% da renda (cf. l. 7385–7391); algodão: 50% do valor da produção cafeeira em 1934 contra menos de 10% em 1929 (cf. cap. l. 7415–8529); produção industrial −10% na depressão, recuperada em 1933 (cf. l. 7422–7424); ferro/aço/cimento +60% em 1932 sobre 1929; importações de bens de capital a cerca de 1/5 (cf. l. 7476–7481); 1935: inversões líquidas acima de 1929 com 50% das importações de bens de capital (cf. l. 7481–7485); importações 1937: 23% abaixo de 1929 (cf. l. 7498–7500); produção agrícola 7,5 → 7,8 bilhões de cruzeiros; exportação 5,5 → 4,5; participação 70% → 57% (cf. l. 7504–7509); indústria +50%, primária de mercado interno +40%, renda nacional +20% e per capita +7% (1929-1937) (cf. l. 7513–7519); tecidos de algodão: 448 → 689 (1933) → 915 milhões de metros (1936) (cf. l. 7637–7639).
+1197-
+--
+1205-
+1206:O cerne analítico é a comparação entre 1930 e 1940, e ele é de uma elegância notável. A política foi "na essência, idêntica"; as consequências, opostas. Em 1930, o poder de compra criado pela compra do café "tomava o lugar automaticamente de outro que minguava" — a procura externa em queda (cf. l. 7734–7752). Na guerra, esse poder de compra se somava a uma capacidade produtiva já intensamente utilizada: criava-se procura sem contrapartida de oferta (cf. l. 7752–7762). A aritmética: preços de exportação +75% entre 1937 e 1942, quantum exportado −25%, câmbio fixo em 20 cruzeiros por dólar (compare com os 15 que teria se houvesse valorizado), importações −43% (cf. l. 7755–7774). Entre 1929 e 1933 a renda monetária exportadora caíra cerca de 35%; entre 1937 e 1942 subiu cerca de 45% (cf. l. 7765–7774).
+1207-
+--
+1218-
+1219:**Números citados pelo autor.** Câmbio fixado em 20 cruzeiros por dólar, contra 15 na hipótese de valorização (cf. l. 7758–7759); preços de exportação +75% (1937-1942) e quantum −25% (cf. l. 7755–7758); importações −43% (cf. l. 7773–7774); renda monetária exportadora −35% (1929-1933) e +45% (1937-1942) (cf. l. 7768–7772); importações reduzidas em 43% em 1937-42 (cf. l. 7773–7774); estoques de café 1941-43 ≈ 2 bilhões de cruzeiros (cf. l. 8096–8098); queda da renda per capita de pelo menos 10% entre 1937 e 1942 (cf. l. 8103–8105); preços: +31% (1929-1939), +86% (1940-1944), +18% em 1942 (cf. l. 7943–7946); saldo comercial de 1942: exportações FOB 60% acima das importações CIF, 2,8 bilhões de cruzeiros (cf. l. 7954–7956); estoques de café ≈ 1 bilhão em 1942; déficit governamental de 1,5 bilhão (cf. l. 7958–7961); meios de pagamento +60% entre 1942 e 1943 (cf. l. 7962–7963); bens e serviços +2% contra renda +43% (1940-1943) (cf. l. 7963–7966); preços internos +98% e de exportação +110% (1939-1944) (cf. l. 8007–8009); preços de importação +64% (1939-1944) e +36% (1944-1949) contra +98% e +70% internos (cf. l. 8022–8027); preço ao produtor de café +31% (1939-1943) contra +65% do nível geral (cf. l. 8123–8125).
+1220-
+--
+1224-
+1225:**Argumento do capítulo.** O capítulo responde a uma questão precisa: por que o coeficiente de importações, que caíra nos anos trinta, subiu a 15% em 1947 e por que a resposta a esse salto — o controle seletivo — foi, "com aparente desconhecimento de seu verdadeiro alcance", uma decisão de "importância básica na intensificação do processo de industrialização" (cf. l. 8139–8160). Aos observadores do momento, o salto pareceu mera compressão da procura nos anos anteriores; Furtado sustenta que era fenômeno mais profundo: restabelecido o nível de preços relativos de 1929, a população pretendeu voltar ao nível relativo de gastos em importados daquela época (cf. l. 8141–8147). Como a capacidade para importar em 1947 era praticamente a de 1929 e a renda nacional crescera cerca de 50%, os desejos de importação superavam as possibilidades de pagamento (cf. l. 8147–8153).
+1226-
+--
+1237-**Achados com âncora.**
+1238:- O coeficiente subiu a 15% em 1947 porque a renda crescera 50% com capacidade para importar igual à de 1929 (cf. l. 8139–8153).
+1239-- A escolha do controle foi feita sobretudo por temor à inflação, não por projeto industrial — mas industrializou (cf. l. 8167–8171).
+--
+1243-
+1244:**Números citados pelo autor.** Coeficiente de importações: 15% em 1947 (cf. l. 8140–8141); renda nacional +50% sobre 1929 (cf. l. 8149–8150); preços de importação +7% e manufaturados internos +54% (1945-1950) (cf. l. 8206–8210); equipamentos industriais +338% (1945-1951) contra +83% do total (cf. l. 8210–8213); produtos industriais +60% contra nível geral +130% (1945-1953) (cf. l. 8217–8220); manufaturas de consumo: 11% (1938-39), >13% (1947), 7% (1950) (cf. l. 8252–8259); preços agrícolas +30% (1939-1945) e +20% (1949-1953) (cf. l. 8285–8289); produção total +pouco mais de 100% e consumo +mais de 130% (1939-1954) (cf. l. 8296–8301); renda real +237 bilhões, produção +209, consumo +201 bi (preços de 1952) (cf. l. 8322–8330); taxa de inversões brutas: 12,9% → 14,3% (cf. l. 8334); crescimento do produto real per capita: 1,9% (1940-46), 3,0% (1946-49), 3,5% (1949-54); poupança 13,9% (1946-48), 16,0% (1949-51), 15,0% (1952-54) (cf. l. 8363–8368).
+1245-
+--
+1253-
+1254:A segunda metade é uma teoria da inflação como conflito distributivo, e é aqui que Furtado é mais original. Ele retoma a tendência histórica brasileira à elevação de preços como mecanismo pelo qual o setor exportador transferia perdas ao conjunto da coletividade (cf. l. 8455–8463). Depois de 1947-49 a taxa anual do custo de vida caiu a menos de 5%, contra cerca de 20% em 1943-47, mas a partir de 1949 irrompe nova alta: cerca de 50% entre 1949 e 1952 (cf. l. 8470–8476). Os dados pareciam apontar a agricultura como foco do desequilíbrio — produção real +28% na indústria e +10% na agropecuária, com renda monetária +75% e +69% —, mas Furtado corrige: considerando a elevação dos preços de exportação e o fato de que cerca de um terço da produção agropecuária se exporta, a produção real agropecuária teria crescido cerca de 20% (cf. l. 8477–8489). E a razão estrutural do foco agrícola: enquanto a indústria produz sua própria oferta, o incremento da oferta agrícola depende de importações, que estavam sendo dificultadas justamente para proteger a indústria (cf. l. 8491–8510).
+1255-
+--
+1268-
+1269:**Números citados pelo autor.** Custo de vida: <5% ao ano (1947-49) contra ≈20% (1943-47); ≈50% entre 1949 e 1952 (cf. l. 8470–8476); produção real: indústria +28%, agropecuária +10%; renda monetária +75% e +69% (1949-1952) (cf. l. 8477–8480); ≈1/3 da produção agropecuária se exporta; intercâmbio melhora 30-40%; produção real agropecuária ≈+20% (cf. l. 8486–8489); relação renda monetária/produção real: 3,4 na agricultura e 2,7 na indústria (cf. l. 8491–8493); café madura em três a cinco anos (cf. l. 8695–8697); ganho de 10% na safra por clima (cf. l. 8748–8750); patamar de elasticidade da procura dos EUA ≈1 dólar/libra no varejo, não inferior a 50 centavos nos anos trinta (cf. l. 7284–7289).
+1270-
+6534: média de câmbio desceu de 26 d. em 1890, para 1315/l6 em 1893 e
+6535: continuou declinando nos anos seguintes, até o fim do decênio,
+6536: quando alcançou 87/32.
+6963: 157 Em 1926 o governo Washington Luís estabeleceu a paridade
+6964: do mil-réis em 0.200 grama de ouro fino, correspondente a
+6965: 5115/128 d. e criou uma Caixa de Estabilização, à qual caberia
+35:  de linha»**, mesmo quando «achado» — e o resultado tem de estar declarado no front matter. São **4 números**
+43:`conferir_numeros.py`: **`rc=0` · 783 conferidos · 0 fora da linha da cláusula · 4 sem âncora de linha
+45:Portão `PASS` · frontmatter 0 erros · build strict `rc=0` · N2 `rc=1` · N3 `rc=1` · pacote `rc=0`.
+52:**(B)** Julgue a regra nova das citações de capítulo: **4 números sem âncora de linha**, declarados. É
+62:VEREDITO_CONFERENCIA_9 = PASS | PARTIAL | FAIL
+65:Se o veredito vier `PASS`, o merge deixa de ser decisão técnica e passa a ser do soberano: eu não peço merge
+128:material/SAIDA_N3_SEM_DECLARACAO.txt
+143:material/SAIDA_N2_CORPO_04-12.txt
+391:que não declara `FRENTE=<nome>` não é medida: sai `NAO_MEDIDO`, nunca `PASS`.
+1001:TRANSCRIPT_CONFERENCIA_9.log-35-  de linha»**, mesmo quando «achado» — e o resultado tem de estar declarado no front matter. São **4 números**
+1006:TRANSCRIPT_CONFERENCIA_9.log:43:`conferir_numeros.py`: **`rc=0` · 783 conferidos · 0 fora da linha da cláusula · 4 sem âncora de linha
+1008:TRANSCRIPT_CONFERENCIA_9.log-45-Portão `PASS` · frontmatter 0 erros · build strict `rc=0` · N2 `rc=1` · N3 `rc=1` · pacote `rc=0`.
+1015:TRANSCRIPT_CONFERENCIA_9.log:52:**(B)** Julgue a regra nova das citações de capítulo: **4 números sem âncora de linha**, declarados. É
+1035:material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:25:convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha. São 10 casos, todos em abertura ou fecho de capítulo, e eles sustentam 4 números (dois «10» e dois «50») que NÃO têm âncora de linha — conferidos no texto do capítulo, não na cláusula. O instrumento os conta como classe separada e nunca como âncora."
+
+exec
+/bin/zsh -lc "rg -n -A 3 'A1\\. Quem abre a frente liga o instrumento|defeitos_de_extracao:|convecao_de_citacao|convencao_de_citacao:|Nota 144 \\(Wileman\\)|5,4134|13 15/16 em 1893|paridade do mil-réis de 67' /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md" in /Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204
+ succeeded in 0ms:
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md:75:**A1. Quem abre a frente liga o instrumento.** O executor da frente roda a conferência e é quem
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md-76-responde pelo número. O regente não roda, não mede por conta própria nem entrega resultado pronto no
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md-77-lugar do executor: ele lê o que foi registrado e aponta inconsistência. Instrumento ligado pelo
+/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md-78-regente não ensina a frente e cria segunda direção — a regra é uma só.
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:23:defeitos_de_extracao: "2026-12-04: o extrator (9.170 blocos) perdeu a vírgula decimal de duas formas — escreveu ponto por vírgula (12.1, 13.9, 0.7, 0.200, 16.0, 15.0) e, em 5 passagens, suprimiu o separador («453» por 45,3; «163» por 16,3; «13» por 1,3, no capítulo XXX e no capítulo V). Também partiu frações («1315/l6» por 13 15/16 e «87/32» por 8 7/32) e grafou 11,200 no padrão inglês. Nada disso foi corrigido no texto do autor: o número correto fica e a divergência é marcada com [sic] no ponto."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-24-limites_de_conferencia: "2026-12-04: o instrumento confere que a linha citada existe e que o trecho literal esta nela. Ele NAO garante que cada numero de cada clausula esteja na linha daquela clausula quando o paragrafo lista varios itens e traz uma citacao so ao fim — e o caso dos blocos numericos por capitulo. conferir_numeros.py mede isso e reporta candidatos; a conferencia definitiva desses blocos e por item, com o texto aberto."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:25:convencao_de_citacao: "cf. l. A–B = âncora de linha, o trecho está nessas linhas. cf. cap. l. A–B = citação de capítulo: o dado está no capítulo, sem âncora de linha. São 10 casos, todos em abertura ou fecho de capítulo, e eles sustentam 4 números (dois «10» e dois «50») que NÃO têm âncora de linha — conferidos no texto do capítulo, não na cláusula. O instrumento os conta como classe separada e nunca como âncora."
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-26-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-27-arquivo_caminho: "/Users/fabiotakwara/Backups/acervo-soberania-tecnologica/trabalho-soberania-social/pdf/brasil/furtado-ia-2003.pdf"
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-28-arquivo_sha256: "9b616675c8a013a5201d0151c37cbdb716b9dafdb363dbc298041e044ccbd02c"
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:987:A síntese é explicitamente conjectural e o autor o declara. Com as taxas regionais (Nordeste -0,6% a.a.; Bahia 0; Sul +1%; café +2,3%; Amazônia ao dobro do absoluto do café), "a renda real do Brasil se teria multiplicado por 5,4134", 3,5% a.a. e 1,5% per capita (cf. l. 5601–5621). Comparação com os EUA: renda real multiplicada por 5,7, mas taxa per capita "algo menor"; a diferença é que os EUA mantinham ritmo desde o século XVIII, enquanto o Brasil "iniciou uma etapa de crescimento após três quartos de século de estagnação e provavelmente de retrocesso" (cf. l. 5622–5630). O fecho é a tese: partindo de 50 dólares em 1800, chega-se a 106 dólares em 1900 e 224 em 1950 — próximo das estimativas existentes; "se a economia brasileira houvesse alcançado, na primeira metade do século XIX, uma taxa de crescimento idêntica à da segunda metade", em 1950 teria ~500 dólares, "comparável à média dos países da Europa Ocidental" (cf. l. 5631–5653). E: "Esse atraso tem sua causa não no ritmo de desenvolvimento dos últimos cem anos... mas no retrocesso ocorrido nos três quartos de século anteriores" (cf. l. 5654–5659), que criou "profundas dessemelhanças" estruturais (cf. l. 5660–5665). É a formulação canônica do argumento de subdesenvolvimento como dessemelhança estrutural, e não como atraso de velocidade.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-988-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-989-**Categorias e conceitos mobilizados.** Quantum e índices de preços; termos de intercâmbio; renda real gerada pelo setor exportador; sistemas econômicos regionais; economia de subsistência com "faixa monetária"; transferência intersetorial de mão de obra como fonte de produtividade; contabilidade regional conjectural; renda per capita em dólares de poder aquisitivo; dessemelhança estrutural / subdesenvolvimento.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-990-
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1006:- Síntese: renda real ×5,4134 (o autor calcula 5,4134); 3,5% a.a.; per capita 1,5% a.a.; Nordeste -0,6% a.a.; Sul +1% a.a. (cf. l. 5607–5621).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1007-- Renda per capita: 50 dólares (~1800) → 106 (1900) → 224 (1950); cenário contrafactual: 500 dólares em 1950 (cf. l. 5631–5653).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1008-- Notas: produtos incluídos no índice representavam 88,2% do valor exportado em 1841-50 e 95,6% nos anos 90 (cf. l. 5671–5673); erva-mate de 48 mil libras (anos 40) para 393 mil (cf. l. 5691–5693); EUA ×5,7; taxa secular dos EUA 1,9% a.a. (cf. l. 5623–5624 e l. 5720–5723).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1009-
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1059:- Nota 143: paridade do mil-réis de 67 pence na independência, reduzida a 43½ pence em 1833 e 27 pence em 1846; nos anos 90, inferior a 20 em nove anos (cf. l. 6379–6389).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1060:- Nota 144 (Wileman): preço da saca de café de 5$729 para 4$952 (ouro) entre 1861-64 e 1865-69, com câmbio de 26 7/8 para 21,31 [sic: o extrato traz «267/8» e «21,31»]; 1870-75 saca a 6$339 e câmbio 24,3; 1876-79 saca a 3$247 e câmbio 22; 1886-89 saca a 5$432 e câmbio 24½ (cf. l. 6394–6400).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1061-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1062-## Capítulo XXVIII — A defesa do nível de emprego e a concentração da renda
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1063-
+--
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:1100:A política monetária imperial agrava o quadro pela via oposta. Entre 1880 e 1889 o papel-moeda em circulação caiu de 216 para 197 mil contos, enquanto o comércio exterior crescia de 411 para 477 mil contos — num período em que a escravidão era substituída pelo trabalho assalariado e entravam cerca de 200 mil imigrantes (cf. l. 6475–6481). O sistema monetário, destituído de elasticidade, era "totalmente inadequado para uma economia baseada no trabalho assalariado" (cf. l. 6482–6488). A incapacidade imperial de resolver moeda e mão de obra reflete divergências crescentes de interesses regionais, até então inexistentes (cf. l. 6499–6509). A República, como "movimento de reivindicação da autonomia regional" (cf. l. 6521–6522), transfere aos estados o comando da política econômico-financeira; a reforma de 1888, aplicada pelo governo provisório, concede emissão a inúmeros bancos regionais e provoca uma "febril atividade econômica" (cf. l. 6525–6531). A taxa média de câmbio desce de 26 d. em 1890 para 13 15/16 em 1893 e alcança 8 7/32 ao fim do decênio [sic: o extrato traz «1315/l6» e «87/32»] (cf. l. 6534–6536).
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1101-
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1102-O desfecho do capítulo é político, e é o que interessa ao eixo: a depreciação criou "forte pressão sobre as classes assalariadas, particularmente nas zonas urbanas" (cf. l. 6537–6540) e essa pressão "não é alheia à intranquilidade social e política" da época, com levantes militares e intentos revolucionários (cf. l. 6540–6544). A política de Murtinho a partir de 1898 reflete "um novo equilíbrio de forças" (cf. l. 6544–6545), e os exportadores passam a enfrentar resistência organizada da classe média urbana, dos assalariados urbanos e rurais, dos produtores do mercado interno, das empresas estrangeiras de serviços públicos e dos nascentes grupos industriais, "mais interessados em aumentar a capacidade produtiva [...] que em proteção adicional" (cf. l. 6554–6561). A descentralização deu flexibilidade aos interesses agrícola-exportadores, mas a ascensão de grupos cujas rendas "não derivavam da propriedade" reduziu o controle destes sobre o governo central, inaugurando o período de tensões entre os dois níveis de governo (cf. l. 6563–6572). Aí está, em germe, a coalizão urbano-industrial que se articula em 1930.
+material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md-1103-
+
+codex
+```text
+(A) AS_4_CORRECOES = CONFEREM
+(B) OS_4_SEM_ANCORA = ACEITO_DECLARADO
+(C) AMOSTRA_INDEPENDENTE = NAO_MEDIDO; não selecionei os 10 números
+VEREDITO_CONFERENCIA_9 = PARTIAL
+```
+
+As quatro correções numéricas conferem com o JSON: 5,4134 na linha 5619; 267/8 e 21,31 na 6396; 1315/l6 e 87/32 nas 6534–6536; e 5115/128 na 6965. A ficha preserva os valores corrigidos e marca as frações normalizadas com `[sic]` em [PUBLICADO_furtado-1959-formacao-economica-do-brasil.md](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:987).
+
+Aceito a classe dos quatro números sem âncora **como limitação declarada**, desde que continuem identificados como conferidos no capítulo, sem alegar comprovação por cláusula. A ficha explicita essa distinção no front matter; o relatório registra quatro números nessa classe. Isso não substitui âncoras de linha caso se queira demonstrar o suporte de cada cláusula individualmente.
+
+Não fiz a amostra independente: a regra A1 de [AGENTS_LOCAL.md](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md:75) determina que o regente leia o registro e aponte inconsistências, sem rodar a própria medição. Por isso o resultado geral fica **PARTIAL**, sem assinatura para merge nesta rodada.
+tokens used
+50.077
+```text
+(A) AS_4_CORRECOES = CONFEREM
+(B) OS_4_SEM_ANCORA = ACEITO_DECLARADO
+(C) AMOSTRA_INDEPENDENTE = NAO_MEDIDO; não selecionei os 10 números
+VEREDITO_CONFERENCIA_9 = PARTIAL
+```
+
+As quatro correções numéricas conferem com o JSON: 5,4134 na linha 5619; 267/8 e 21,31 na 6396; 1315/l6 e 87/32 nas 6534–6536; e 5115/128 na 6965. A ficha preserva os valores corrigidos e marca as frações normalizadas com `[sic]` em [PUBLICADO_furtado-1959-formacao-economica-do-brasil.md](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/ops/auditoria/soberania-social-r4-20261204/material/PUBLICADO_furtado-1959-formacao-economica-do-brasil.md:987).
+
+Aceito a classe dos quatro números sem âncora **como limitação declarada**, desde que continuem identificados como conferidos no capítulo, sem alegar comprovação por cláusula. A ficha explicita essa distinção no front matter; o relatório registra quatro números nessa classe. Isso não substitui âncoras de linha caso se queira demonstrar o suporte de cada cláusula individualmente.
+
+Não fiz a amostra independente: a regra A1 de [AGENTS_LOCAL.md](/Users/fabiotakwara/.hermes/cache/scratch/soberania-social-r4/AGENTS_LOCAL.md:75) determina que o regente leia o registro e aponte inconsistências, sem rodar a própria medição. Por isso o resultado geral fica **PARTIAL**, sem assinatura para merge nesta rodada.

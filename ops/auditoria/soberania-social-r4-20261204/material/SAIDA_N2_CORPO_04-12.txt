@@ -1,0 +1,1 @@
+(controle negativo da rodada 4; o portão foi reescrito na versão 6 — ver SAIDA_PORTAO.txt)
