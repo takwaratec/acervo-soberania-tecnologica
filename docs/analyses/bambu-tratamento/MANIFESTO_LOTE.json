@@ -1,0 +1,102 @@
+{
+ "schema": "MANIFESTO_FICHAS_TRATAMENTO_V1",
+ "gerado_em": "2026-12-08",
+ "frente": "BAMBU-TRATAMENTO",
+ "gaveta": "bambu-tratamento",
+ "metodo": "sha256 calculado sobre os bytes de cada ficha e de cada extracao, no diretorio do lote, depois da escrita final",
+ "totais": {
+  "fichas": 3,
+  "citacoes_conferidas": 20,
+  "paginas_de_extracao": 186
+ },
+ "gates": {
+  "fidelidade_citacoes": "20/20 OK, 0 falhas (gate_v4.py, comparacao sem espaco nem hifen)",
+  "pagina_de_cada_citacao": "20/20 OK (checa_paginas.py, pagina da extracao == pagina declarada)"
+ },
+ "entradas": [
+  {
+   "chave": "kumar-1994-preservation-techniques",
+   "arquivo_ficha": "ficha-kumar-1994-preservation-techniques.md",
+   "ficha_sha256": "eaf79eaaebee80b8a6f8baecfee2bd6267d6b91694d325eef7147ba57e2c7694",
+   "ficha_bytes": 7917,
+   "obra": "Bamboo Preservation Techniques: A Review",
+   "autores": [
+    "Kumar, Satish",
+    "Shukla, K. S.",
+    "Dev, Indra",
+    "Dobriyal, P. B."
+   ],
+   "ano": 1994,
+   "estado_documental": "em-revisao-documental",
+   "tipo_documental": "ficha-academica",
+   "fonte_pdf_sha256": "f7d073e77a746f19c0ee970154777409277129aadae9fb6a49ce806d30e05ad5",
+   "fonte_url": "http://bamboo-cane.kfri.res.in/ebooks/Ebook-04.pdf",
+   "pacote_fonte": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207/02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf",
+   "extracao": "kumar-1994-preservation-techniques.md",
+   "extracao_sha256": "97db4be1a2d372e4a9c495e589aaa6157011d850c75388e7aca36fb4db432b42",
+   "extracao_bytes": 81226,
+   "extracao_paginas": 64,
+   "citacoes_conferidas": 6,
+   "paginas_citadas": [
+    26,
+    38,
+    40
+   ]
+  },
+  {
+   "chave": "inbar-bamboo-building-material",
+   "arquivo_ficha": "ficha-inbar-bamboo-building-material.md",
+   "ficha_sha256": "27e88b8ae715011eac1ea60373aa26a150fa13123eb88cae8fd03b7bc2d896a5",
+   "ficha_bytes": 7562,
+   "obra": "Bamboo as a Building Material",
+   "autores": [
+    "Nao declarado no objeto; atribuicao a Jules J. A. Janssen e Lionel Jayanetti vem de catalogo externo"
+   ],
+   "ano": "Nao declarado no PDF, que circula sem pagina de rosto",
+   "estado_documental": "em-revisao-documental",
+   "tipo_documental": "ficha-academica",
+   "fonte_pdf_sha256": "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f",
+   "fonte_url": "http://bamboo-cane.kfri.res.in/ebooks/Ebook-03.pdf",
+   "pacote_fonte": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf",
+   "extracao": "inbar-building-material.md",
+   "extracao_sha256": "35e54b055974beb03f6aa69fdda2dc80fb2972d8476c16f35640026d581ea591",
+   "extracao_bytes": 149169,
+   "extracao_paginas": 117,
+   "citacoes_conferidas": 6,
+   "paginas_citadas": [
+    11,
+    12,
+    14,
+    23,
+    24
+   ]
+  },
+  {
+   "chave": "liese-1986-preservation-bamboo-service",
+   "arquivo_ficha": "ficha-liese-1986-preservation-bamboo-service.md",
+   "ficha_sha256": "e9a43cc0649fc997d79064c9f7fe2157fd13965a563fec4442e8bfa10106ac60",
+   "ficha_bytes": 8315,
+   "obra": "Preservation of Bamboo in Service",
+   "autores": [
+    "Liese, Walter"
+   ],
+   "ano": 1986,
+   "estado_documental": "em-revisao-documental",
+   "tipo_documental": "ficha-academica",
+   "fonte_pdf_sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
+   "fonte_url": "http://bambooweb.info/pdf/liese-null.pdf",
+   "pacote_fonte": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207/01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf",
+   "extracao": "liese-1986-service.md",
+   "extracao_sha256": "6ab2eca1d66ba4336e46ec4f83d101d6cd50a9ae8212196997599127f0d2e030",
+   "extracao_bytes": 17357,
+   "extracao_paginas": 5,
+   "citacoes_conferidas": 8,
+   "paginas_citadas": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ]
+}

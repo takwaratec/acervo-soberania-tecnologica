@@ -1,0 +1,178 @@
+{
+ "schema": "PROGRESSO_LOTE_TRATAMENTO_V1",
+ "gerado_em": "2026-12-08",
+ "frente": "BAMBU-TRATAMENTO",
+ "fila_total_pdfs_unicos": 553,
+ "candidatos_por_nome": 23,
+ "concluidas": [
+  "ficha-liese-1986-preservation-bamboo-service.md",
+  "ficha-kumar-1994-preservation-techniques.md",
+  "ficha-inbar-bamboo-building-material.md"
+ ],
+ "concluidas_count": 3,
+ "pendentes": [
+  "04_LIESE_1994_folia_forestalia_polonica_polymer_impregnation_scan",
+  "ATSDR_tp26_BORON",
+  "Ferrarini_2012_CCA_Boro_Fluor",
+  "Hermosilla_2019_SalarAscotan_lithium_boron_water",
+  "Ibama_2024_Tanalith_CCA_C",
+  "RETRACTED--Thermal-treatment-of-bamboo-with-flame--infl_2023_Advances-in-Bam",
+  "Rusch_2023_CCB_Bambu",
+  "Scussel_2020_CCA_Cinzas_Lixiviado",
+  "Souza_Demenighi_Preservantes_Naturais",
+  "T02-E08-Acosta-UTP-tratamento-termico-guadua",
+  "USDA_AMS_soluble_boron_products_TR2022",
+  "caderno-01-preservacao-socioecologica-bambu-v1.0-rc1",
+  "ficha-embrapa-cot110-tratamento-madeira-propriedade-rural",
+  "ficha-iema-es-nt01-2023-preservacao-madeira",
+  "ficha-pi292-89-registro-preservativos-madeira",
+  "scharfenberg-2020",
+  "ufsm-2025",
+  "inbar-bamboo-treatment",
+  "liese-koehl-2015-bamboo-plant-its-uses-COPIA-NAO-AUTORIZADA",
+  "scharfenberg-2024-flexao-tres-especies",
+  "ufes-tcc-tratamento-bambu",
+  "wbc-2009-vol11-liese-prefacio-sessao-inbar"
+ ],
+ "registro_de_estado": {
+  "01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana": {
+   "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
+   "custodiado": true,
+   "estado": "ficha-escrita-gates-ok",
+   "bytes": 85659
+  },
+  "04_LIESE_1994_folia_forestalia_polonica_polymer_impregnation_scan": {
+   "sha256": "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868",
+   "custodiado": true,
+   "estado": "pendente",
+   "bytes": 4105971
+  },
+  "ATSDR_tp26_BORON": {
+   "sha256": "73fe514940090d688cf9c5cb7a0c1928e3afa4eecd97fb24312674fa990f4244",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 10520081
+  },
+  "Ferrarini_2012_CCA_Boro_Fluor": {
+   "sha256": "a01db1821495a5d48795a57b9de8aa46b895f974c2c159e149cff797e57aeb47",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 233144
+  },
+  "Hermosilla_2019_SalarAscotan_lithium_boron_water": {
+   "sha256": "918498f0301841d5b63c7332c2657edfc25fb6eb82457f0b16ebbaf39a474ea3",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 606545
+  },
+  "Ibama_2024_Tanalith_CCA_C": {
+   "sha256": "6a001a466477781056561ee02e944cc90860d332e9cdc50d71ba4c7b69e88b22",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 640911
+  },
+  "RETRACTED--Thermal-treatment-of-bamboo-with-flame--infl_2023_Advances-in-Bam": {
+   "sha256": "4a864e17877b619381f5d3f9143fb488b9bf1519c6c9dd1085803c7b7043f510",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 8194636
+  },
+  "Rusch_2023_CCB_Bambu": {
+   "sha256": "c394489567bc801af4bb1fa983e397322324f63478aacb035266da8a77264db1",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 2251942
+  },
+  "Scussel_2020_CCA_Cinzas_Lixiviado": {
+   "sha256": "4fb6507e2a964a0a7fa908bc4b3b1876c25bdc7e5dc06542ebf6bff7516f13ec",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 3750735
+  },
+  "Souza_Demenighi_Preservantes_Naturais": {
+   "sha256": "b0217246d683531e12030c5bf95ff3c39123a06ad1a8a50a40931757a1287df6",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 981853
+  },
+  "T02-E08-Acosta-UTP-tratamento-termico-guadua": {
+   "sha256": "5cdff8f03b52541d9afa7fa031d06cfded7e6aee5eaa2efc831a31691085b13a",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 2617353
+  },
+  "USDA_AMS_soluble_boron_products_TR2022": {
+   "sha256": "997faa1483bb175e4cad04234c7a6116ed130ab8c6ca9d33460048b0e656605f",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 658425
+  },
+  "caderno-01-preservacao-socioecologica-bambu-v1.0-rc1": {
+   "sha256": "86d6aa7ce360d75995e67a27d06cedd4be4a25450d95b663966a43b5af470bfd",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 104662
+  },
+  "ficha-embrapa-cot110-tratamento-madeira-propriedade-rural": {
+   "sha256": "86de88b29be0fef34554121dc7a670f71975cf91ddf3664a422525d6b0fd1485",
+   "custodiado": true,
+   "estado": "pendente",
+   "bytes": 5087230
+  },
+  "ficha-iema-es-nt01-2023-preservacao-madeira": {
+   "sha256": "57576709749df7d43d5293080aa8ea160ef5a66df922abbf46dd0770151f4c22",
+   "custodiado": true,
+   "estado": "pendente",
+   "bytes": 1258007
+  },
+  "ficha-pi292-89-registro-preservativos-madeira": {
+   "sha256": "a7d085cd9bd0bdd85d17a72ccc4c2bf17bdf18c7858b4b1ffb8bfc1c2cbd23cb",
+   "custodiado": true,
+   "estado": "pendente",
+   "bytes": 103925
+  },
+  "scharfenberg-2020": {
+   "sha256": "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8",
+   "custodiado": true,
+   "estado": "pendente",
+   "bytes": 2356041
+  },
+  "ufsm-2025": {
+   "sha256": "e8a6467d6f1b286da71ffc0d91b75211b1efa9df0879793047a291764cae9f7a",
+   "custodiado": true,
+   "estado": "pendente",
+   "bytes": 1116265
+  },
+  "inbar-bamboo-treatment": {
+   "sha256": "ebe50ccc46358101b7db7cc8a175c2216fb32c4a70065f0784d22eec756b428e",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 96443
+  },
+  "liese-koehl-2015-bamboo-plant-its-uses-COPIA-NAO-AUTORIZADA": {
+   "sha256": "814a0951ef6b991b75117942715e6c7e951e414b3acfa715be05f15ec0d1ccfa",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 14320132
+  },
+  "scharfenberg-2024-flexao-tres-especies": {
+   "sha256": "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 3398702
+  },
+  "ufes-tcc-tratamento-bambu": {
+   "sha256": "cad731f98300d50a0233da49efb08247f9115e57e6bf31b4400e9903a1c1f292",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 703401
+  },
+  "wbc-2009-vol11-liese-prefacio-sessao-inbar": {
+   "sha256": "bd5d8a41e46abcd75bb7cc5c485c8fa88ed7a094109264f055d7468a558d09cb",
+   "custodiado": false,
+   "estado": "pendente",
+   "bytes": 2319050
+  }
+ },
+ "nota": "concluida = ficha escrita com extracao propria, 100% das citacoes conferidas e pagina conferida. pendente = obra identificada no corpus, sem ficha neste lote."
+}
