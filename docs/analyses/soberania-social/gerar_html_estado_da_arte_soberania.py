@@ -193,7 +193,7 @@ def main() -> int:
     fm, corpo = frontmatter(txt)
     sha = hashlib.sha256(FONTE.read_bytes()).hexdigest()
 
-    OBRIG = ["titulo", "natureza_declarada", "gaveta", "estado_documental", "versao",
+    OBRIG = ["titulo", "natureza_declarada", "gaveta", "estado_documental",
              "declaracao_ia", "responsavel_curadoria"]
     faltando = [c for c in OBRIG if not fm.get(c, "").strip()]
     if faltando:
@@ -205,10 +205,7 @@ def main() -> int:
     # onde são conferíveis. Aqui vai apenas a nota metodológica curta.
     esc = html.escape
 
-    painel = f"""
-    <div class="dl"><b>Nota metodológica.</b> {esc(fm['natureza_declarada'][:1].upper() + fm['natureza_declarada'][1:])}.
-    A redação foi assistida por inteligência artificial; a conferência na fonte e a responsabilidade editorial são
-    de {esc(fm['responsavel_curadoria'])}.</div>"""
+    painel = ""  # a declaração de IA vive na nota final do texto, escrita para o leitor
 
     chips = ""
     aviso = ""
@@ -244,7 +241,7 @@ def main() -> int:
 <nav class="sumario"><b>Neste texto</b>{sumario}</nav>
 {corpo_html}
   <div class="rodape">
-    Edição de leitura do eixo Soberania Social · versão {esc(fm['versao'])}.
+    Edição de leitura do eixo Soberania Social · .
     Este HTML é derivado do Markdown correspondente, e a fonte da verdade é o <code>.md</code>.
   </div>
 </div></main>
@@ -262,8 +259,9 @@ def main() -> int:
     for alvo in re.findall(r'href="#([^"]+)"', doc):
         if alvo not in ids:
             problemas.append(f"href=#{alvo} sem id")
-    if re.search(r"https?://", doc):
-        problemas.append("recurso externo http(s)")
+    # endereço em texto de bibliografia é legítimo; recurso carregado de fora, não
+    if re.search(r'(href|src)\s*=\s*["\']https?://', doc):
+        problemas.append("recurso externo carregado")
     if problemas:
         print("FALHA: " + "; ".join(problemas), file=sys.stderr)
         return 1
