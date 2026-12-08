@@ -73,6 +73,29 @@ DENY_PARTS = [
     "/TRIAGEM-BRUTA/", "/transcripts/", "/WhatsApp Chat - ", "Conversa do WhatsApp",
 ]
 
+# EVIDÊNCIA DE INSTRUMENTO (2026-12-07) — o que o instrumento escreve não é documento.
+#
+# BRIEF, PARECER e TRANSCRIPT de auditoria interna são a saída bruta de uma ferramenta, regravada a cada
+# rodada, com forma fixa e autoria do instrumento — não do autor. Exigir YAML neles é cerimônia que se
+# perde no primeiro `codex exec`: o gerador reescreve o arquivo e o cabeçalho some. O custo medido foi
+# três PRs vermelhas seguidas e horas de discussão por um arquivo que ninguém leu como documento.
+#
+# A regra é estreita de propósito: só sob `auditoria_interna_teco/`, e só os três nomes que o instrumento
+# produz. Qualquer outro .md no mesmo diretório continua sujeito ao esquema — `LIMITE_DO_INSTRUMENTO.md`,
+# `material/PUBLICADO_prosa.md` e o que escrevermos à mão seguem medidos.
+DIRETORIOS_DE_INSTRUMENTO = ("/auditoria_interna_teco/",)
+NOMES_DE_INSTRUMENTO = ("BRIEF", "PARECER", "TRANSCRIPT")
+
+
+def e_evidencia_de_instrumento(path):
+    """True quando o arquivo é saída de instrumento de auditoria, não documento do acervo."""
+    posix = "/" + path.replace(os.sep, "/").lstrip("/")
+    if not any(d in posix for d in DIRETORIOS_DE_INSTRUMENTO):
+        return False
+    raiz = os.path.splitext(os.path.basename(path))[0].upper()
+    return raiz.startswith(NOMES_DE_INSTRUMENTO)
+
+
 FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.DOTALL)
 
 
@@ -159,6 +182,7 @@ def main():
 
     erros_totais = []
     avisos_totais = []
+    evidencias = []
     arquivos = 0
     for root, dirs, files in os.walk(args.docs):
         # Podar diretórios proibidos durante o walk
@@ -166,8 +190,11 @@ def main():
         for fname in files:
             if not fname.endswith(".md"):
                 continue
-            arquivos += 1
             path = os.path.join(root, fname)
+            if e_evidencia_de_instrumento(path):
+                evidencias.append(os.path.relpath(path, args.docs))
+                continue
+            arquivos += 1
             erros, avisos = validar_arquivo(path, args.strict)
             erros_totais.extend(erros)
             avisos_totais.extend(avisos)
@@ -191,6 +218,11 @@ def main():
 
     print(f"\nArquivos .md verificados: {arquivos}")
     print(f"Erros: {len(erros_totais)} | Avisos: {len(avisos_totais)} | Privados em docs/: {len(privados)}")
+    if evidencias:
+        print(f"Evidência de instrumento (fora do esquema, declarada): {len(evidencias)}")
+        if not args.quiet:
+            for e in evidencias:
+                print(f"  · {e}")
 
     return 1 if (erros_totais or privados) else 0
 
