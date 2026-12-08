@@ -227,12 +227,12 @@ def main() -> int:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(fm['titulo'])}</title>
-<meta name="description" content="{esc(fm['natureza_declarada'], quote=True)}">
+
 <style>{CSS}</style>
 </head>
 <body>
 <header><div class="miolo">
-  <p class="kicker">Acervo Soberania Tecnológica · Eixo Soberania Social</p>
+  <p class="kicker">Soberania social · leitura de conjunto</p>
   <h1>{esc(fm['titulo'])}</h1>
   <p class="sub">{esc(fm.get('subtitulo',''))}</p>
 </div></header>
@@ -240,10 +240,7 @@ def main() -> int:
 {painel}
 <nav class="sumario"><b>Neste texto</b>{sumario}</nav>
 {corpo_html}
-  <div class="rodape">
-    Edição de leitura do eixo Soberania Social · .
-    Este HTML é derivado do Markdown correspondente, e a fonte da verdade é o <code>.md</code>.
-  </div>
+  <div class="rodape">Edição de leitura do eixo Soberania Social.</div>
 </div></main>
 </body>
 </html>
