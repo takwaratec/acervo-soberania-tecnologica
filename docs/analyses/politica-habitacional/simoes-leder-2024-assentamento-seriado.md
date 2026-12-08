@@ -127,9 +127,11 @@ O processo de adaptação à moradia formal e seriada envolve **conflitos de viz
 
 ### 5.3 Venda e Aluguel como Indicador de Inadaptação
 
-> **19,0%** (p. 2) dos domicílios da amostra estavam ocupados por **beneficiários não originários**.
+> **19,0%** (p. 27; conferido no binário em 2026-12-07, rodapé «26 35» do PDF confirma o fólio 27) dos domicílios da amostra estavam ocupados por **beneficiários não originários**.
 
-A incapacidade de adaptação à moradia formal leva à venda ou aluguel da unidade, transformando o benefício habitacional em mercadoria. O dado sugere que o modelo fracassa para uma parcela significativa da população-alvo, gerando um mercado secundário de habitação social.
+A incapacidade de adaptação à moradia formal leva à venda ou aluguel da unidade, Os percentuais mais altos estão em dois conjuntos da amostra, 32,1% em TNV1 e 31,0% em TNV2, e os motivos declarados são cinco (p. 27, original em inglês: insatisfação com o tipo arquitetônico, troca por comunidade mais próxima de parentes, aluguel para aumentar renda, dificuldade de adaptação e venda para voltar à fila). A ficha evita a leitura de taxa de abandono, porque unidade alugada continua do beneficiário.
+
+transformando o benefício habitacional em mercadoria. O dado sugere que o modelo fracassa para uma parcela significativa da população-alvo, gerando um mercado secundário de habitação social.
 
 ---
 

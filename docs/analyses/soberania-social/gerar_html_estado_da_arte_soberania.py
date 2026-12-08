@@ -54,6 +54,13 @@ padding:7px 11px;color:#fff;background:var(--ok);letter-spacing:.02em}
 .regua.alerta{background:var(--alerta)}
 .legenda{font:.79rem/1.5 ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--suave);
 margin:-14px 0 22px}
+nav.sumario{background:var(--caixa);border:1px solid var(--linha);border-radius:5px;padding:18px 22px;margin:0 0 34px}
+nav.sumario b{display:block;margin-bottom:10px;font:600 11px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+nav.sumario a{display:block;color:var(--acento);text-decoration:none;padding:3px 0;line-height:1.45;font:14.5px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+nav.sumario a.lvl3{padding-left:16px;color:#55554e;font-size:13.5px}
+nav.sumario a:hover{text-decoration:underline}
+.bib p{text-align:left;font-size:15px}
+.bib p.ref{padding-left:2.4em;text-indent:-2.4em}
 .rodape{border-top:1px solid var(--linha);margin-top:42px;padding-top:18px;
 font:.79rem/1.6 ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--suave)}
 .rodape code{font-size:.75rem;word-break:break-all;background:var(--destaque);
@@ -82,33 +89,101 @@ def frontmatter(txt: str) -> tuple[dict[str, str], str]:
 def inline(s: str) -> str:
     s = html.escape(s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
-    s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
-    s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
+    s = re.sub(r"(?<!\*)\*([^*\n]+?)\*(?!\*)", r"<em>\1</em>", s)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     return s
 
 
-def converter(corpo: str) -> str:
+def slug(s: str, usados: set) -> str:
+    import unicodedata
+    n = unicodedata.normalize("NFKD", s.lower())
+    n = "".join(c for c in n if not unicodedata.combining(c))
+    base = re.sub(r"[^a-z0-9]+", "-", n).strip("-")[:60] or "s"
+    n, fim = base, 2
+    while n in usados:
+        n = f"{base}-{fim}"
+        fim += 1
+    usados.add(n)
+    return n
+
+
+def tabela(linhas: list[str], i: int) -> tuple[str, int]:
+    cab = [c.strip() for c in linhas[i].strip().strip("|").split("|")]
+    i += 2
+    t = ["<table><thead><tr>"] + [f"<th>{inline(c)}</th>" for c in cab] + ["</tr></thead><tbody>"]
+    while i < len(linhas) and linhas[i].strip().startswith("|"):
+        cels = [c.strip() for c in linhas[i].strip().strip("|").split("|")]
+        t.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in cels) + "</tr>")
+        i += 1
+    t.append("</tbody></table>")
+    return "".join(t), i
+
+
+def converter(corpo: str, toc: list) -> str:
+    """Converte o corpo Markdown em HTML; preenche `toc` com (nivel, titulo, id)."""
     out: list[str] = []
     bloco: list[str] = []
+    usados: set = set()
+    linhas = corpo.splitlines()
 
     def fecha() -> None:
         if bloco:
             out.append("<p>" + inline(" ".join(bloco)) + "</p>")
             bloco.clear()
 
-    for linha in corpo.splitlines():
-        s = linha.strip()
+    i = 0
+    while i < len(linhas):
+        s = linhas[i].strip()
         if not s:
             fecha()
+            i += 1
             continue
-        if s.startswith("# "):
+        if s.startswith("|") and i + 1 < len(linhas) and re.match(r"^\|[\s\-:|]+\|$", linhas[i + 1].strip()):
             fecha()
+            h, i = tabela(linhas, i)
+            out.append(h)
+            continue
+        if s.startswith("### "):
+            fecha()
+            sid = slug(s[4:], usados)
+            toc.append((3, s[4:], sid))
+            out.append(f'<h3 id="{sid}">{inline(s[4:])}</h3>')
+            i += 1
             continue
         if s.startswith("## "):
             fecha()
-            out.append(f"<h2>{inline(s[3:])}</h2>")
+            sid = slug(s[3:], usados)
+            toc.append((2, s[3:], sid))
+            out.append(f'<h2 id="{sid}">{inline(s[3:])}</h2>')
+            i += 1
+            continue
+        if s.startswith("# "):
+            fecha()
+            i += 1
+            continue
+        if s.startswith(">"):
+            fecha()
+            cita = []
+            while i < len(linhas) and linhas[i].strip().startswith(">"):
+                cita.append(linhas[i].strip().lstrip(">").strip())
+                i += 1
+            out.append("<blockquote><p>" + inline(" ".join(cita)) + "</p></blockquote>")
+            continue
+        if re.match(r"^[-*]\s+", s):
+            fecha()
+            it = []
+            while i < len(linhas) and re.match(r"^[-*]\s+", linhas[i].strip()):
+                it.append(linhas[i].strip()[2:].strip())
+                i += 1
+            out.append("<ul>" + "".join(f"<li>{inline(x)}</li>" for x in it) + "</ul>")
+            continue
+        if s == "---":
+            fecha()
+            out.append("<hr>")
+            i += 1
             continue
         bloco.append(s)
+        i += 1
     fecha()
     return "\n".join(out)
 
@@ -138,6 +213,17 @@ def main() -> int:
     chips = ""
     aviso = ""
 
+    toc: list = []
+    corpo_html = converter(corpo, toc)
+    # a bibliografia vira lista com recuo pendente
+    if '<h2 id="bibliografia">' in corpo_html:
+        corpo_html = corpo_html.replace('<h2 id="bibliografia">Bibliografia</h2>',
+                                        '<div class="bib"><h2 id="bibliografia">Bibliografia</h2>')
+        corpo_html = re.sub(r'<p>(\[\d+\])', r'<p class="ref">\1', corpo_html)
+        corpo_html = corpo_html.rstrip() + "\n</div>"
+    sumario = "".join(
+        f'<a class="lvl{n}" href="#{sid}">{esc(t)}</a>' for n, t, sid in toc if n in (2, 3))
+
     doc = f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -155,8 +241,10 @@ def main() -> int:
 </div></header>
 <main><div class="miolo">
 {painel}
-{converter(corpo)}
+<nav class="sumario"><b>Neste texto</b>{sumario}</nav>
+{corpo_html}
   <div class="rodape">
+    Edição de leitura do eixo Soberania Social · versão {esc(fm['versao'])}.
     Este HTML é derivado do Markdown correspondente, e a fonte da verdade é o <code>.md</code>.
   </div>
 </div></main>
