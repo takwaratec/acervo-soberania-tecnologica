@@ -286,5 +286,54 @@
     "sha256_do_provedor_16": "8df720ac79bae44f"
    }
   ]
+ },
+ "lote_5_correcoes_sol_r2_20261207": {
+  "caminho": "TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/correcoes-sol-r2-20261207",
+  "motivo": "A reauditoria externa de 07/12/2026 mostrou que o objeto custodiado como 'sasahara-2025.pdf' era o artigo de PAHUJA, GHOSH e KUMAR, e que a Portaria IAP 125/2009 estava revogada. Os dois objetos corretos entram aqui, com nome que corresponde ao conteúdo.",
+  "metodo": "sha256 medido no provedor apos rclone copy --checksum; hash do provedor identico ao local nos quatro",
+  "objetos": [
+   {
+    "arquivo": "pahuja-2025-aderencia-bambu-tratamentos.pdf",
+    "obra": "PAHUJA; GHOSH; KUMAR (2025) — aderência bambu-concreto com tratamentos, JRESM, DOI 10.17515/resm2025-658ma0204rs",
+    "url_de_origem": "https://jresm.org/wp-content/uploads/resm2025-658ma0204rs.pdf",
+    "ficha": "A20",
+    "sha256_16": "4d648754a5b14330",
+    "sha256": "4d648754a5b14330a0ebec793e61cc8be92fbfd98be97027bdbd196eb5d15327",
+    "bytes": 1232090
+   },
+   {
+    "arquivo": "sasahara-2025-aderencia-bambu-concreto.pdf",
+    "obra": "SASAHARA, Antonio Toshiharu (2025) — Estudo da aderência do bambu ao concreto, TCC, IFAM, 64 p.",
+    "url_de_origem": "custódia privada da frente BAMBU-ESTRUTURAL (_privado/fontes-academicas/2025-sasahara-aderencia-bambu-concreto/original.pdf)",
+    "ficha": "A27",
+    "sha256_16": "23cff388330d58da",
+    "sha256": "23cff388330d58da6669f0a8ae13f5a6eab3886e7c05c8125808c8cdf83b04da",
+    "bytes": 2637631
+   },
+   {
+    "arquivo": "portaria-iap-59-2015.html",
+    "obra": "IAP (2015) — Portaria nº 59, de 15 abr. 2015: Lista Oficial de Espécies Exóticas Invasoras do Paraná; revoga a 125/2009",
+    "url_de_origem": "https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=2921",
+    "ficha": "A23",
+    "sha256_16": "92c67f58a2b20030",
+    "sha256": "92c67f58a2b20030bc866bb7f9aaee768d1b0f2ec46fb8d2b949fdaa40cc026c",
+    "bytes": 13124
+   },
+   {
+    "arquivo": "iat-guia-especies-exoticas-invasoras-2024.pdf",
+    "obra": "IAT (2024) — Guia para a gestão de espécies exóticas invasoras por prefeituras municipais do PR, 82 p., com o Anexo 1 da 59/2015",
+    "url_de_origem": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2024-01/guia_de_gestao_de_especies_exoticas_invasoras_por_prefeituras_municipais_vf.pdf",
+    "ficha": "A23",
+    "sha256_16": "f6aa1dbdca4d5e6f",
+    "sha256": "f6aa1dbdca4d5e6ff4f8875dfcdc21131f66d9ea7efa0516764c90f959294f55",
+    "bytes": 24698554
+   }
+  ],
+  "objeto_mal_rotulado_no_lote_anterior": {
+   "arquivo": "lacunas-fechadas-20261207/sasahara-2025.pdf",
+   "o_que_e": "na verdade, PAHUJA; GHOSH; KUMAR (2025) — mesmo sha256 4d648754a5b14330 do objeto corrigido nesta lote. Nao e Sasahara. Fica declarado aqui; a remocao do nome errado exige decisao do soberano, porque remover objeto de custodia e ato destrutivo.",
+   "nome_correto": "correcoes-sol-r2-20261207/pahuja-2025-aderencia-bambu-tratamentos.pdf"
+  },
+  "o_que_esta_custodia_nao_prova": "que a obra seja a melhor fonte; que a Portaria 59/2015 nao tenha sido alterada depois de 2024 (o Anexo 1 consultado e o reproduzido no Guia do IAT)"
  }
 }

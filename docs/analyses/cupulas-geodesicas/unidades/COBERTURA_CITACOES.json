@@ -2,15 +2,14 @@
  "schema": "ACERVO_COBERTURA_CITACOES/1",
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-07",
- "objeto": "PUBLICADO_prosa.md (auditoria_sol_r2/material) = docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
- "objeto_sha256": "1315a143400afe8eea809251c4cd9c19f6040ac175a731d5dabddfbd8bf47357",
- "objeto_bytes": 130940,
- "metodo": "cada ocorrencia de citacao autor-ano e extraida do texto por regex; o rotulo e resolvido para um slug pelo citacoes.json; o slug e resolvido para um arquivo de unidades pelo _indice.json. Ocorrencia cujo slug nao tenha arquivo conta como SEM EXTRACAO. O regex casa parenteses que comecem por maiuscula e contenham ', <ano de 4 digitos>'.",
+ "objeto": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
+ "objeto_sha256": "2bfeb94db6a50ef77b787dc28779f8fc71c72afe9424d01a272fea9fe03e9242",
+ "metodo": "cada ocorrencia de citacao autor-ano e extraida do texto por regex; o rotulo e resolvido para um slug pelo citacoes.json; o slug e resolvido para um arquivo de unidades pelo _indice.json. Ocorrencia cujo slug nao tenha arquivo conta como SEM EXTRACAO.",
  "totais": {
-  "obras_citadas": 33,
-  "ocorrencias": 132,
-  "obras_com_unidades": 33,
-  "ocorrencias_com_unidades": 132,
+  "obras_citadas": 34,
+  "ocorrencias": 134,
+  "obras_com_unidades": 34,
+  "ocorrencias_com_unidades": 134,
   "obras_sem_unidades": 0
  },
  "por_obra": [
@@ -31,7 +30,7 @@
    "arquivo_unidades": "A26.unidades.json",
    "unidades": 3,
    "linhas": [
-    472
+    476
    ]
   },
   {
@@ -41,7 +40,7 @@
    "arquivo_unidades": "A24.unidades.json",
    "unidades": 2,
    "linhas": [
-    480
+    484
    ]
   },
   {
@@ -51,7 +50,7 @@
    "arquivo_unidades": "A25.unidades.json",
    "unidades": 1,
    "linhas": [
-    478
+    482
    ]
   },
   {
@@ -67,7 +66,7 @@
     272,
     274,
     278,
-    678
+    684
    ]
   },
   {
@@ -81,9 +80,9 @@
     250,
     252,
     254,
-    566,
-    618,
-    646
+    570,
+    624,
+    652
    ]
   },
   {
@@ -99,8 +98,8 @@
     292,
     294,
     296,
-    664,
-    666
+    670,
+    672
    ]
   },
   {
@@ -130,7 +129,7 @@
     76,
     78,
     80,
-    570
+    574
    ]
   },
   {
@@ -144,10 +143,10 @@
     260,
     262,
     262,
-    566,
-    640,
-    642,
-    644
+    570,
+    646,
+    648,
+    650
    ]
   },
   {
@@ -158,7 +157,7 @@
    "unidades": 2,
    "linhas": [
     396,
-    546
+    550
    ]
   },
   {
@@ -169,17 +168,18 @@
    "unidades": 5,
    "linhas": [
     294,
-    670
+    676
    ]
   },
   {
-   "rotulo": "INSTITUTO AMBIENTAL DO PARANÁ, 2009",
-   "ocorrencias": 1,
-   "slug": "portaria-iap-125-2009",
+   "rotulo": "INSTITUTO AMBIENTAL DO PARANÁ, 2015",
+   "ocorrencias": 2,
+   "slug": "portaria-iap-59-2015",
    "arquivo_unidades": "A23.unidades.json",
-   "unidades": 2,
+   "unidades": 4,
    "linhas": [
-    464
+    464,
+    466
    ]
   },
   {
@@ -190,7 +190,7 @@
    "unidades": 2,
    "linhas": [
     392,
-    554
+    558
    ]
   },
   {
@@ -213,8 +213,8 @@
     322,
     324,
     326,
-    698,
-    702
+    704,
+    708
    ]
   },
   {
@@ -235,12 +235,12 @@
    "unidades": 10,
    "linhas": [
     448,
-    490,
-    492,
-    500,
-    502,
+    494,
+    496,
+    504,
     506,
-    510
+    510,
+    514
    ]
   },
   {
@@ -255,7 +255,7 @@
     342,
     346,
     348,
-    566
+    570
    ]
   },
   {
@@ -270,9 +270,9 @@
     306,
     308,
     312,
-    570,
-    654,
-    656
+    574,
+    660,
+    662
    ]
   },
   {
@@ -284,7 +284,7 @@
    "linhas": [
     366,
     400,
-    682
+    688
    ]
   },
   {
@@ -295,7 +295,17 @@
    "unidades": 6,
    "linhas": [
     368,
-    539
+    543
+   ]
+  },
+  {
+   "rotulo": "PAHUJA; GHOSH; KUMAR, 2025",
+   "ocorrencias": 1,
+   "slug": "pahuja-2025-aderencia-bambu-tratamentos",
+   "arquivo_unidades": "A20.unidades.json",
+   "unidades": 2,
+   "linhas": [
+    420
    ]
   },
   {
@@ -310,9 +320,9 @@
     240,
     242,
     242,
-    564,
-    614,
-    616
+    568,
+    620,
+    622
    ]
   },
   {
@@ -336,7 +346,7 @@
    "unidades": 5,
    "linhas": [
     374,
-    542
+    546
    ]
   },
   {
@@ -354,8 +364,8 @@
    "rotulo": "SASAHARA, 2025",
    "ocorrencias": 1,
    "slug": "sasahara-2025-aderencia-bambu-concreto",
-   "arquivo_unidades": "A20.unidades.json",
-   "unidades": 2,
+   "arquivo_unidades": "A27.unidades.json",
+   "unidades": 3,
    "linhas": [
     420
    ]
@@ -367,7 +377,7 @@
    "arquivo_unidades": "A15.unidades.json",
    "unidades": 5,
    "linhas": [
-    528
+    532
    ]
   },
   {
@@ -380,9 +390,9 @@
     48,
     316,
     318,
-    610,
-    694,
-    696
+    616,
+    700,
+    702
    ]
   },
   {
@@ -414,7 +424,7 @@
    "linhas": [
     380,
     382,
-    793
+    803
    ]
   },
   {
@@ -426,7 +436,7 @@
    "linhas": [
     264,
     292,
-    638
+    644
    ]
   }
  ],

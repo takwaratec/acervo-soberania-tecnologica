@@ -1,6 +1,6 @@
 {
  "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
- "ficha_id": "FICHA_A20_Sasahara_2025_Aderencia_Bambu_Concreto",
+ "ficha_id": "FICHA_A20_Pahuja_2025_Aderencia_Bambu_Concreto_Tratamentos",
  "gaveta": "cupulas-geodesicas",
  "fonte": {
   "pdf_sha256": "4d648754a5b14330a0ebec793e61cc8be92fbfd98be97027bdbd196eb5d15327",
@@ -48,7 +48,7 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "AUTOR PRÓPRIO: colmo não tratado 0,59 MPa; melhor caso B2 (sulfato de sódio + arame) 2,17 MPa, 3,7x. É este o número citável."
+   "nota": "AUTOR PRÓPRIO DO ARTIGO: colmo não tratado 0,59 MPa; com Sikadur-32 LP (SD) + arame de aço, 2,17 MPa (3,7×). Tabela 4, p. 11. Os rótulos SD e DF são epóxis — Sikadur-32 LP e Dr. Fixit —, e não sulfato de sódio."
   },
   {
    "id": "A20-U02",
@@ -77,7 +77,7 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "Com tratamento DF a mais, B8 chega a 2,56 MPa e B10 a 2,51 MPa. Amplitude real do trabalho: 0,59 a 2,56 MPa."
+   "nota": "Melhor caso do artigo: B8 (Dr. Fixit + arame de aço) 2,56 MPa, 4,38×; B10 2,51 MPa. p. 13."
   }
  ],
  "resumo": {
@@ -86,8 +86,8 @@
    "PASS": 2
   },
   "achados_criticos": [
-   "A20-U01: o capítulo citava 1,72 ± 0,35 MPa e 'Tabela 10' — esse número é de ESTUDO DE TERCEIRO [18] citado na revisão, não do autor. Trocado pelo dado próprio: 0,59 → 2,17 MPa (Tabela 4, p. 11).",
-   "A20-U02: o teto do trabalho é 2,56 MPa (B8), com tratamento DF."
+   "A20-U01: o arquivo que circulou como 'sasahara-2025.pdf' e de PAHUJA, GHOSH e KUMAR (2025). Os numeros estao corretos, a atribuicao estava errada. Corrigido em 2026-12-07.",
+   "A20-U01: SD = Sikadur-32 LP (Sika); DF = Dr. Fixit Epoxy (Pidilite). Sao epoxis, nao 'sulfato de sodio'."
   ]
  }
 }

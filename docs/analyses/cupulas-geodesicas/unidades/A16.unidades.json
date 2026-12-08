@@ -7,13 +7,13 @@
   "texto_extraido_sha256": "fd228ad2c72e702c0991a6def15a392e38ad94f42fb4a68f61c3a6e349f94511",
   "extracao": "fitz (PyMuPDF 1.24.14), pagina a pagina, 2026-12-07",
   "paginas": 9,
-  "nota_de_paginacao": "o PDF do IOP traz duas folhas de capa; pagina impressa = pagina do PDF - 2"
+  "nota_de_paginacao": "o PDF do IOP traz uma folha de capa baixada: pagina impressa = pagina do PDF - 1"
  },
  "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA. O deslocamento ao PDF esta declarado na fonte.",
  "unidades": [
   {
    "id": "A16-U01",
-   "pagina": 1,
+   "pagina": 2,
    "span_de_blocos": [
     1
    ],
@@ -38,11 +38,11 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "Está na p. 1 IMPRESSA (PDF p. 3 — o IOP põe duas folhas de capa). O capítulo citava p. 3: estava certo pela impressa, errado pelo PDF. Fixada a base: página impressa."
+   "nota": "Está na p. 2 IMPRESSA (PDF p. 3 — o IOP põe duas folhas de capa). O capítulo citava p. 3: estava certo pela impressa, errado pelo PDF. Fixada a base: página impressa."
   },
   {
    "id": "A16-U02",
-   "pagina": 3,
+   "pagina": 2,
    "span_de_blocos": [
     1
    ],
