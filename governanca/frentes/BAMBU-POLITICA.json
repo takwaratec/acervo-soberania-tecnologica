@@ -1,0 +1,23 @@
+{
+ "front": "BAMBU-POLITICA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "nome_humano": "Bambu Politica Publica",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-01",
+ "topico": "Eixo politico-institucional do bambu no Brasil: Frente Parlamentar Mista em Apoio ao Bambu, Camara Setorial de Fibras Naturais do MAPA, regulamentacao da Lei 12.484/2011 (PNMCB) e cooperacao Brasil-China. Papel declarado pelo soberano: articulacao politica, nao ciencia.",
+ "write_scope": [
+  "docs/analyses/regulamentacao-lei-bambu/**"
+ ],
+ "nao_escreve": [
+  "docs/analyses/bambu-estrutural/**",
+  "docs/analyses/cupulas-geodesicas/**",
+  "docs/analyses/bambusc-catalogo-20261119/**",
+  "docs/analyses/cooperacao-brasil-china/**",
+  "docs/analyses/bambu-tratamento/**",
+  "docs/analyses/boro/**",
+  "docs/analyses/cobre/**",
+  "docs/analyses/pu-vegetal/**"
+ ],
+ "nota_de_ordem": "Frente separada por OBJETO, nao por tema. Leitura cruzada de fonte primaria custodiada e permitida e desejada; escrita no diretorio de outra frente e do executor daquela frente. O estado da arte de cooperacao-brasil-china entra aqui como fonte de segunda mao declarada, nunca como material proprio.",
+ "registro_no_editorial": "TakwaraTec-Laboratorio-Editorial, contrato BAMBU-POLITICA-PUBLICA-20261201-R1, admitido e homologado em 2026-12-07"
+}

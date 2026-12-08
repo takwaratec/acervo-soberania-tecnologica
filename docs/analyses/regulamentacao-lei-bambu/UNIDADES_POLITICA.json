@@ -1,0 +1,504 @@
+{
+ "schema": "BAMBU-POLITICA-UNIDADES-R1",
+ "metodo": "literal extraido do PDF custodiado e conferido na pagina declarada; nenhuma unidade herdada de ficha de terceiro",
+ "fontes": {
+  "2023__36a-1-11-2023__memoria-36deg-ro-csfn_01nov2023.pdf": {
+   "paginas": 7,
+   "sha256": "60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4"
+  },
+  "2024__38a-ro-04-07-2024__memoria-38a-ro-csfn_04jul2024_revisada3.pdf": {
+   "paginas": 5,
+   "sha256": "1311754d98c1d1dd97892a859c80f9c6780d343c21e86bf1776c2d0f5415733b"
+  },
+  "2025__42a-ro-17-09__memoria-da-42a-reuniao-ordinaria-csfn.pdf": {
+   "paginas": 4,
+   "sha256": "566ecba78eacf05a8d0a672fb1545b2f6a09b289809ed18b802451c9f246fc89"
+  },
+  "2025__43a-ro__memoria.pdf": {
+   "paginas": 5,
+   "sha256": "5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373"
+  },
+  "china2017.pdf": {
+   "paginas": 25,
+   "sha256": "350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8"
+  },
+  "pl4248_inteiro.pdf": {
+   "paginas": 3,
+   "sha256": "ca8715c7d2410a36dce18e631b11a2e76a177ad999a262a1fa597efb1c23fa78"
+  },
+  "apro2020.pdf": {
+   "paginas": 16,
+   "sha256": "5baa692a2ea9ae66c59771141fb8ae2d32be6488fd51e73e6ab14e71a4220a94"
+  },
+  "audi_80452_limpo.txt": {
+   "paginas": 0,
+   "sha256": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d"
+  },
+  "2025__40a-ro-1__memoria-da-40a-reuniao-ordinaria-csfn-1.pdf": {
+   "paginas": 5,
+   "sha256": "d004941fd74947dfbe20d4de5d867656932c2606287e3967dca3741b83a7e2e3"
+  },
+  "2026__45a-ro-03-06-2026__memoria-da-45a-reuniao-ordinaria-csfn-ok.pdf": {
+   "paginas": 7,
+   "sha256": "46e0969ba7c7ff3b36414a2dfac48870e11d235bf9bd447ba4cb7681379e2101"
+  }
+ },
+ "unidades": [
+  {
+   "id": "POL-U01",
+   "obra": "CSFN 36a RO (01/11/2023)",
+   "arquivo": "2023__36a-1-11-2023__memoria-36deg-ro-csfn_01nov2023.pdf",
+   "sha256_fonte": "60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4",
+   "paginas_no_pdf": 7,
+   "pagina_pdf": 2,
+   "literal": "Retomada do projeto de Regulamentação da Lei 12.484/2011",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "chamada de pauta",
+   "valor": "retomada do projeto de regulamentação"
+  },
+  {
+   "id": "POL-U02",
+   "obra": "CSFN 36a RO (01/11/2023)",
+   "arquivo": "2023__36a-1-11-2023__memoria-36deg-ro-csfn_01nov2023.pdf",
+   "sha256_fonte": "60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4",
+   "paginas_no_pdf": 7,
+   "pagina_pdf": 3,
+   "literal": "para que se retome, em caráter de urgência, o processo de elaboração do DECRETO que regulamentará a LEI No 12.484",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "pedido de retomada",
+   "valor": "caráter de urgência"
+  },
+  {
+   "id": "POL-U03",
+   "obra": "CSFN 36a RO (01/11/2023)",
+   "arquivo": "2023__36a-1-11-2023__memoria-36deg-ro-csfn_01nov2023.pdf",
+   "sha256_fonte": "60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4",
+   "paginas_no_pdf": 7,
+   "pagina_pdf": 3,
+   "literal": "o relançamento da Frente Parlamentar do Bambu e das Fibras Naturais, que ocorreu em 30/08/2023",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "data de relançamento da frente",
+   "valor": "30/08/2023"
+  },
+  {
+   "id": "POL-U04",
+   "obra": "CSFN 36a RO (01/11/2023)",
+   "arquivo": "2023__36a-1-11-2023__memoria-36deg-ro-csfn_01nov2023.pdf",
+   "sha256_fonte": "60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4",
+   "paginas_no_pdf": 7,
+   "pagina_pdf": 3,
+   "literal": "não haver conseguido patrocínio para participar do evento Internacional realizado pelo INBAR em Beijing",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "alcance de participação",
+   "valor": "delegação sem patrocínio; presidente da CSFN representou o Brasil"
+  },
+  {
+   "id": "POL-U05",
+   "obra": "CSFN 36a RO (01/11/2023)",
+   "arquivo": "2023__36a-1-11-2023__memoria-36deg-ro-csfn_01nov2023.pdf",
+   "sha256_fonte": "60655a61addcfda9de2feb933454f4f0c36db4e13a540d0b6254d3ff377112d4",
+   "paginas_no_pdf": 7,
+   "pagina_pdf": 6,
+   "literal": "Ofício enviado dia 24/10/2023 - Processo No 21000.059286/2020- 61",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "ofício ao MAPA e número de processo",
+   "valor": "24/10/2023 / 21000.059286/2020-61"
+  },
+  {
+   "id": "POL-U06",
+   "obra": "CSFN 38a RO (04/07/2024)",
+   "arquivo": "2024__38a-ro-04-07-2024__memoria-38a-ro-csfn_04jul2024_revisada3.pdf",
+   "sha256_fonte": "1311754d98c1d1dd97892a859c80f9c6780d343c21e86bf1776c2d0f5415733b",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 1,
+   "literal": "Decreto que regulamenta a Lei nº 12.484 que institui a “Política nacional de incentivo ao manejo sustentado e ao cultivo do bambu – PNMCB”",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "chamada de pauta",
+   "valor": "item 9 da pauta"
+  },
+  {
+   "id": "POL-U07",
+   "obra": "CSFN 38a RO (04/07/2024)",
+   "arquivo": "2024__38a-ro-04-07-2024__memoria-38a-ro-csfn_04jul2024_revisada3.pdf",
+   "sha256_fonte": "1311754d98c1d1dd97892a859c80f9c6780d343c21e86bf1776c2d0f5415733b",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "no Setor Florestal do MAPA, a Sra Jaine Cubas fez uma Nota Técnica aprovando a redação do Decreto",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "etapa do trâmite",
+   "valor": "Nota Técnica de aprovação da redação"
+  },
+  {
+   "id": "POL-U08",
+   "obra": "CSFN 38a RO (04/07/2024)",
+   "arquivo": "2024__38a-ro-04-07-2024__memoria-38a-ro-csfn_04jul2024_revisada3.pdf",
+   "sha256_fonte": "1311754d98c1d1dd97892a859c80f9c6780d343c21e86bf1776c2d0f5415733b",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "ele é transversal a alguns ministérios, como por exemplo, o SFB/MMA",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "motivo declarado da demora",
+   "valor": "transversalidade entre ministérios"
+  },
+  {
+   "id": "POL-U09",
+   "obra": "CSFN 38a RO (04/07/2024)",
+   "arquivo": "2024__38a-ro-04-07-2024__memoria-38a-ro-csfn_04jul2024_revisada3.pdf",
+   "sha256_fonte": "1311754d98c1d1dd97892a859c80f9c6780d343c21e86bf1776c2d0f5415733b",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "se compromete que até o dia 30/07/24 essa demanda será despachada para uma conclusão",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "prazo prometido ao setor",
+   "valor": "30/07/2024"
+  },
+  {
+   "id": "POL-U10",
+   "obra": "CSFN 42a RO (17/09/2025)",
+   "arquivo": "2025__42a-ro-17-09__memoria-da-42a-reuniao-ordinaria-csfn.pdf",
+   "sha256_fonte": "566ecba78eacf05a8d0a672fb1545b2f6a09b289809ed18b802451c9f246fc89",
+   "paginas_no_pdf": 4,
+   "pagina_pdf": 1,
+   "literal": "Relações potenciais Brasil e China no setor das Fibras Naturais",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "chamada de pauta",
+   "valor": "item 3"
+  },
+  {
+   "id": "POL-U11",
+   "obra": "CSFN 42a RO (17/09/2025)",
+   "arquivo": "2025__42a-ro-17-09__memoria-da-42a-reuniao-ordinaria-csfn.pdf",
+   "sha256_fonte": "566ecba78eacf05a8d0a672fb1545b2f6a09b289809ed18b802451c9f246fc89",
+   "paginas_no_pdf": 4,
+   "pagina_pdf": 2,
+   "literal": "propôs que a Câmara encaminhe um ofício solicitando uma missão técnica à China para conhecer tecnologias de uso do bambu e ratan",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "proposição de missão",
+   "valor": "ofício via INBAR"
+  },
+  {
+   "id": "POL-U12",
+   "obra": "CSFN 42a RO (17/09/2025)",
+   "arquivo": "2025__42a-ro-17-09__memoria-da-42a-reuniao-ordinaria-csfn.pdf",
+   "sha256_fonte": "566ecba78eacf05a8d0a672fb1545b2f6a09b289809ed18b802451c9f246fc89",
+   "paginas_no_pdf": 4,
+   "pagina_pdf": 2,
+   "literal": "a iniciativa poderia envolver 10 a 15 lideranças do setor",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "tamanho previsto da delegação",
+   "valor": "10 a 15 pessoas"
+  },
+  {
+   "id": "POL-U13",
+   "obra": "CSFN 42a RO (17/09/2025)",
+   "arquivo": "2025__42a-ro-17-09__memoria-da-42a-reuniao-ordinaria-csfn.pdf",
+   "sha256_fonte": "566ecba78eacf05a8d0a672fb1545b2f6a09b289809ed18b802451c9f246fc89",
+   "paginas_no_pdf": 4,
+   "pagina_pdf": 2,
+   "literal": "defendeu a regulamentação da lei por decreto",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "posição sobre o instrumento",
+   "valor": "decreto, não lei nova"
+  },
+  {
+   "id": "POL-U14",
+   "obra": "CSFN 43a RO (05/11/2025)",
+   "arquivo": "2025__43a-ro__memoria.pdf",
+   "sha256_fonte": "5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "apresentou o relatório da missão brasileira à China, realizada com o apoio do governo chinês e da Frente Parlamentar do Bambu",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "autoria e apoio da missão",
+   "valor": "governo chinês + Frente Parlamentar"
+  },
+  {
+   "id": "POL-U15",
+   "obra": "CSFN 43a RO (05/11/2025)",
+   "arquivo": "2025__43a-ro__memoria.pdf",
+   "sha256_fonte": "5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "a delegação foi composta por 25 brasileiros ligados à cadeia produtiva do bambu",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "tamanho efetivo da delegação",
+   "valor": "25 pessoas"
+  },
+  {
+   "id": "POL-U16",
+   "obra": "CSFN 43a RO (05/11/2025)",
+   "arquivo": "2025__43a-ro__memoria.pdf",
+   "sha256_fonte": "5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "a missão incluiu 11 visitas técnicas, 16 aulas teóricas",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "composição da missão",
+   "valor": "11 visitas técnicas + 16 aulas teóricas"
+  },
+  {
+   "id": "POL-U17",
+   "obra": "CSFN 43a RO (05/11/2025)",
+   "arquivo": "2025__43a-ro__memoria.pdf",
+   "sha256_fonte": "5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "entre elas a proposição de criação de um Programa Binacional Brasil– China de Inovação em Bambu",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "recomendação do relatório",
+   "valor": "programa binacional articulado com INBAR, Embrapa e MDA"
+  },
+  {
+   "id": "POL-U18",
+   "obra": "CSFN 43a RO (05/11/2025)",
+   "arquivo": "2025__43a-ro__memoria.pdf",
+   "sha256_fonte": "5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "Seminário Internacional de Inovação Tecnológica “Substituir o Plástico por Bambu”",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "evento central da missão",
+   "valor": "seminário de substituição do plástico"
+  },
+  {
+   "id": "POL-U19",
+   "obra": "CSFN 43a RO (05/11/2025)",
+   "arquivo": "2025__43a-ro__memoria.pdf",
+   "sha256_fonte": "5fcefc70e7b648c959e11787b42e31e46b49807de187c02a8f7b47537bbef373",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 3,
+   "literal": "a China demonstrou seu avançado nível tecnológico e industrial no uso do bambu, desde produtos de consumo até materiais engenheirados",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "leitura do nível tecnológico chinês",
+   "valor": "de produto de consumo a material engenheirado"
+  },
+  {
+   "id": "POL-U20",
+   "obra": "APROBAMBU, Fibra do Bambu, maio de 2017",
+   "arquivo": "china2017.pdf",
+   "sha256_fonte": "350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8",
+   "paginas_no_pdf": 25,
+   "pagina_pdf": 1,
+   "literal": "Fibra do Bambu  Maio de 2017 na China APROBAMBU Guilherme Korte",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "autoria e data da viagem",
+   "valor": "maio de 2017"
+  },
+  {
+   "id": "POL-U21",
+   "obra": "APROBAMBU, Fibra do Bambu, maio de 2017",
+   "arquivo": "china2017.pdf",
+   "sha256_fonte": "350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8",
+   "paginas_no_pdf": 25,
+   "pagina_pdf": 10,
+   "literal": "Mão de obra na colheita – R$ 50,00 a R$ 200,00/dia",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "custo de mão de obra na colheita",
+   "valor": "R$ 50 a R$ 200 por dia"
+  },
+  {
+   "id": "POL-U22",
+   "obra": "APROBAMBU, Fibra do Bambu, maio de 2017",
+   "arquivo": "china2017.pdf",
+   "sha256_fonte": "350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8",
+   "paginas_no_pdf": 25,
+   "pagina_pdf": 10,
+   "literal": "Produtividade – 150 colmos/dia = 5 ton/dia",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "produtividade da colheita",
+   "valor": "150 colmos = 5 t por dia"
+  },
+  {
+   "id": "POL-U23",
+   "obra": "APROBAMBU, Fibra do Bambu, maio de 2017",
+   "arquivo": "china2017.pdf",
+   "sha256_fonte": "350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8",
+   "paginas_no_pdf": 25,
+   "pagina_pdf": 10,
+   "literal": "Colheita, Transporte dos colmos até a estrada, Carregamento no caminhão - MANUAL",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "regime da colheita",
+   "valor": "manual (colheita, transporte e carregamento)"
+  },
+  {
+   "id": "POL-U24",
+   "obra": "APROBAMBU, Fibra do Bambu, maio de 2017",
+   "arquivo": "china2017.pdf",
+   "sha256_fonte": "350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8",
+   "paginas_no_pdf": 25,
+   "pagina_pdf": 21,
+   "literal": "Fábrica de tubos em fibra de bambu China 2017",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "processamento industrial observado",
+   "valor": "fábrica de tubos de fibra"
+  },
+  {
+   "id": "POL-U25",
+   "obra": "PL 4248/2023 (Cherini)",
+   "arquivo": "pl4248_inteiro.pdf",
+   "sha256_fonte": "ca8715c7d2410a36dce18e631b11a2e76a177ad999a262a1fa597efb1c23fa78",
+   "paginas_no_pdf": 3,
+   "pagina_pdf": 1,
+   "literal": "Institui o Dia Nacional do Bambu e das Fibras Naturais, e ser comemorado no dia 18 de setembro",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "objeto da proposição",
+   "valor": "dia nacional, 18 de setembro"
+  },
+  {
+   "id": "POL-U26",
+   "obra": "PL 4248/2023 (Cherini)",
+   "arquivo": "pl4248_inteiro.pdf",
+   "sha256_fonte": "ca8715c7d2410a36dce18e631b11a2e76a177ad999a262a1fa597efb1c23fa78",
+   "paginas_no_pdf": 3,
+   "pagina_pdf": 2,
+   "literal": "mais de 200 mil famílias da agricultura familiar cultivam fibras naturais",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "base social declarada na justificação",
+   "valor": "200 mil famílias"
+  },
+  {
+   "id": "POL-U27",
+   "obra": "APROBAMBU 2020 (04/03/2020)",
+   "arquivo": "apro2020.pdf",
+   "sha256_fonte": "5baa692a2ea9ae66c59771141fb8ae2d32be6488fd51e73e6ab14e71a4220a94",
+   "paginas_no_pdf": 16,
+   "pagina_pdf": 1,
+   "literal": "Proposta de criação do grupo de trabalho para regulamentação da política nacional do bambu, conforme Lei 12.484 de 2011",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "primeira proposta de GT de regulamentação",
+   "valor": "04/03/2020"
+  },
+  {
+   "id": "POL-U28",
+   "obra": "APROBAMBU 2020 (04/03/2020)",
+   "arquivo": "apro2020.pdf",
+   "sha256_fonte": "5baa692a2ea9ae66c59771141fb8ae2d32be6488fd51e73e6ab14e71a4220a94",
+   "paginas_no_pdf": 16,
+   "pagina_pdf": 9,
+   "literal": "Memorando de Entendimento assinado em 2011 entre o Ministério de Ciência, Tecnologia e Inovação do Brasil e o Ministério de Ciência e Tecnologia da Republica Popular da China",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "base formal da cooperação Brasil-China em bambu",
+   "valor": "MdE de 2011, executado por Embrapa e CAF"
+  },
+  {
+   "id": "POL-U29",
+   "obra": "APROBAMBU 2020 (04/03/2020)",
+   "arquivo": "apro2020.pdf",
+   "sha256_fonte": "5baa692a2ea9ae66c59771141fb8ae2d32be6488fd51e73e6ab14e71a4220a94",
+   "paginas_no_pdf": 16,
+   "pagina_pdf": 9,
+   "literal": "que tem como instituições executoras a Embrapa e a CAF (Chinese Academy of Forestry)",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "instituições executoras",
+   "valor": "Embrapa (Brasil) e CAF (China)"
+  },
+  {
+   "id": "POL-U30",
+   "obra": "Audiencia publica 80452 (Camara)",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "literal": "A regulamentação do Mapa busca, de forma equilibrada, três grandes objetivos",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "objetivos declarados da regulamentacao",
+   "valor": "seguranca juridica; integracao as politicas agricolas; evitar instrumentos isolados"
+  },
+  {
+   "id": "POL-U31",
+   "obra": "Audiencia publica 80452 (Camara)",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "literal": "a necessidade de manifestação conjunta dos quatro Ministérios",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "entrave declarado 1",
+   "valor": "manifestacao conjunta de quatro ministerios"
+  },
+  {
+   "id": "POL-U32",
+   "obra": "Audiencia publica 80452 (Camara)",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "literal": "a transferência recente da competência do SFB gerando reorganização interna",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "entrave declarado 2",
+   "valor": "transferencia de competencia do SFB"
+  },
+  {
+   "id": "POL-U33",
+   "obra": "Audiencia publica 80452 (Camara)",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "literal": "o barramento administrativo no fluxo do Mapa e dos Ministérios em geral",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "entrave declarado 3",
+   "valor": "barramento administrativo no fluxo"
+  },
+  {
+   "id": "POL-U34",
+   "obra": "Audiencia publica 80452 (Camara)",
+   "arquivo": "audi_80452_limpo.txt",
+   "sha256_fonte": "fd44ccb4c98425b3700c8343b0ff55a3ef9ed27310a3f2928303b865cf3abf6d",
+   "paginas_no_pdf": 0,
+   "pagina_pdf": null,
+   "literal": "assume a competência após o Decreto nº 10.827, de 2021",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "norma que moveu a competencia",
+   "valor": "Decreto 10.827/2021"
+  },
+  {
+   "id": "POL-U35",
+   "obra": "CSFN 40a RO (2025)",
+   "arquivo": "2025__40a-ro-1__memoria-da-40a-reuniao-ordinaria-csfn-1.pdf",
+   "sha256_fonte": "d004941fd74947dfbe20d4de5d867656932c2606287e3967dca3741b83a7e2e3",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 2,
+   "literal": "a China demonstrou interesse em colaboração, tendo em vista seu vasto acervo de estudos e patentes na área",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "interesse chinês declarado",
+   "valor": "colaboração; acervo de estudos e patentes"
+  },
+  {
+   "id": "POL-U36",
+   "obra": "CSFN 40a RO (2025)",
+   "arquivo": "2025__40a-ro-1__memoria-da-40a-reuniao-ordinaria-csfn-1.pdf",
+   "sha256_fonte": "d004941fd74947dfbe20d4de5d867656932c2606287e3967dca3741b83a7e2e3",
+   "paginas_no_pdf": 5,
+   "pagina_pdf": 2,
+   "literal": "a China já concorda com a quebra de patentes e o compartilhamento de pesquisas na área",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "condição declarada da cooperação",
+   "valor": "quebra de patentes e compartilhamento de pesquisa"
+  },
+  {
+   "id": "POL-U37",
+   "obra": "CSFN 45a RO (03/06/2026)",
+   "arquivo": "2026__45a-ro-03-06-2026__memoria-da-45a-reuniao-ordinaria-csfn-ok.pdf",
+   "sha256_fonte": "46e0969ba7c7ff3b36414a2dfac48870e11d235bf9bd447ba4cb7681379e2101",
+   "paginas_no_pdf": 7,
+   "pagina_pdf": 6,
+   "literal": "avanço das articulações institucionais voltadas à regulamentação da Política Nacional do Bambu",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "estado do tema em 2026",
+   "valor": "articulacoes institucionais em andamento"
+  },
+  {
+   "id": "POL-U38",
+   "obra": "CSFN 45a RO (03/06/2026)",
+   "arquivo": "2026__45a-ro-03-06-2026__memoria-da-45a-reuniao-ordinaria-csfn-ok.pdf",
+   "sha256_fonte": "46e0969ba7c7ff3b36414a2dfac48870e11d235bf9bd447ba4cb7681379e2101",
+   "paginas_no_pdf": 7,
+   "pagina_pdf": 7,
+   "literal": "Manter o Grupo Temático do Bambu",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "encaminhamento aprovado",
+   "valor": "manutencao do GT ate junho de 2027"
+  }
+ ]
+}
