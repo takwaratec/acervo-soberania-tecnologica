@@ -18,6 +18,10 @@
    "sha256": "30d936308d820d63b2ca748da7f5ca747525f9b61f5cde1d2d491d8808fd4d3f",
    "bytes": 869
   },
+  "BAMBU-POLITICA.json": {
+   "sha256": "b4f8164aabcad4ae9382ed0d7c7568ab46ad6e9382fb87a9b86c948c9d24a401",
+   "bytes": 1354
+  },
   "BAMBU-SCIENCE.json": {
    "sha256": "354248d689376234b0ec3f858ed1b378136e2b20b78c20153a66ce51671e29c1",
    "bytes": 13711
@@ -83,6 +87,6 @@
    "bytes": 764
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a)",
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho",
  "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente)."
 }
