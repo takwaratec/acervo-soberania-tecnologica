@@ -59,8 +59,8 @@ nav.sumario b{display:block;margin-bottom:10px;font:600 11px/1 ui-monospace,mono
 nav.sumario a{display:block;color:var(--acento);text-decoration:none;padding:3px 0;line-height:1.45;font:14.5px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 nav.sumario a.lvl3{padding-left:16px;color:#55554e;font-size:13.5px}
 nav.sumario a:hover{text-decoration:underline}
-.bib p{text-align:left;font-size:15px}
-.bib p.ref{padding-left:2.4em;text-indent:-2.4em}
+.bib p{text-align:left;font-size:15px;overflow-wrap:anywhere}
+.bib p.ref{padding-left:2.4em;text-indent:-2.4em;overflow-wrap:anywhere;word-break:break-word}
 .rodape{border-top:1px solid var(--linha);margin-top:42px;padding-top:18px;
 font:.79rem/1.6 ui-sans-serif,system-ui,-apple-system,sans-serif;color:var(--suave)}
 .rodape code{font-size:.75rem;word-break:break-all;background:var(--destaque);

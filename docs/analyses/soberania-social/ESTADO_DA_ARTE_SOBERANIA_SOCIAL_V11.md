@@ -5,6 +5,7 @@ titulo: "Soberania social: a desigualdade como problema de formação, de territ
 subtitulo: "estado da arte do eixo, com autores, bibliografia e o que o corpus mede"
 data_revisao: 2026-12-07
 responsavel_curadoria: Fabio Takwara
+parecer: "APTO_PARA_LEITURA — auditoria do texto de leitura em três rodadas, 2026-12-08"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 recorte: "o corpus citável do eixo lido em prosa, das origens da crítica da desigualdade ao enfrentamento socioambiental contemporâneo"
