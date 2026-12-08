@@ -1,0 +1,3609 @@
+{
+ "schema": "TRIAGEM_FECHAMENTO_V1",
+ "gerado_em": "2026-12-08",
+ "frente": "BAMBU-TRATAMENTO",
+ "metodo": "leitura das paginas 1 e 2; eixos norma, limite ambiental, toxicologia, agente biologico, insumo de conservante, contexto Brasil; assunto alheio derruba",
+ "universo": 159,
+ "contagem": {
+  "FORA-ASSUNTO": 44,
+  "FORA-SEM-EIXO": 46,
+  "MARGEM": 34,
+  "JA-FICHADA": 17,
+  "ENTRA": 18
+ },
+ "itens": [
+  {
+   "nome": "2020-vigas-bambucreto.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2020-vigas-bambucreto.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "BR 102018015711-6 A2",
+   "medida": {
+    "M": 69,
+    "P": 4,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 13,
+   "sha256": "fa7b8d73724efb18b61ccf3bcd77a216551f7a5783c219bfb1d12a7664bc5cb3",
+   "bytes": 1929135,
+   "paginas_pdf": 13,
+   "eixos": {
+    "insumo_conservante": 1,
+    "contexto_brasil": 1
+   },
+   "alheio": 7,
+   "cabeca": "(22) Data do Depósito: 31/07/2018 (43) Data da Publicação Nacional: 11/02/2020 (21) BR 102018015711-6 A2 Ministério da Economia República Federativa do Brasil I",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "Assessment-of-physical--mechanical--and-chemical-properties_2023_Advances-in.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Assessment-of-physical--mechanical--and-chemical-properties_2023_Advances-in.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Advances in Bamboo Science Assessment of physical, mechanical, and chemical properties of Dendrocalamus asper bamboo after application of wetting and drying cycles",
+   "medida": {
+    "M": 147,
+    "P": 6,
+    "R": 45,
+    "D": 2
+   },
+   "paginas": 11,
+   "sha256": "961ca378570f655926938d46b6a6c8041ee2d53326f237f66e1b8c46284928a1",
+   "bytes": 7589219,
+   "paginas_pdf": 11,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 2 (2023) 100014 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BR_CONAMA_357_2005_Qualidade_Aguas.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/BR_CONAMA_357_2005_Qualidade_Aguas.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "RESOLUÇÃO N 357, DE 17 DE MARÇO DE 2005 Publicada no DOU nº 053, de 18/03/2005, págs. 58-63 Alterada pela Resolução 410/2009 e pela 430/2011 Dispõe sobre a classificação dos corpos de água e diretrizes ambientais para ",
+   "medida": {
+    "M": 0,
+    "P": 9,
+    "R": 119,
+    "D": 0
+   },
+   "paginas": 27,
+   "sha256": "7ec713c45154ba60ee9e43535580548b98c0bcce4abddef1a9543c46db29e21f",
+   "bytes": 205937,
+   "paginas_pdf": 27,
+   "eixos": {
+    "norma": 6
+   },
+   "alheio": 0,
+   "cabeca": "RESOLUÇÃO No 357, DE 17 DE MARÇO DE 2005 Publicada no DOU nº 053, de 18/03/2005, págs. 58-63 • Alterada pela Resolução 410/2009 e pela 430/2011 Dispõe sobre a c",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: norma"
+  },
+  {
+   "nome": "EPA_2008_Copper-Facts.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/EPA_2008_Copper-Facts.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": null,
+   "medida": {
+    "M": 1,
+    "P": 69,
+    "R": 1,
+    "D": 3
+   },
+   "paginas": 7,
+   "sha256": "4fcece6fe39539c96116701c4606ec3eef283086cedd747aedbee08688935211",
+   "bytes": 163015,
+   "paginas_pdf": 7,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": " US Environmental Protection Agency Office of Pesticide Programs Copper Facts June 2008 ",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "EPA_2009_RED_Coppers.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/EPA_2009_RED_Coppers.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Reregistration Eligibility Decision (RED) for Coppers",
+   "medida": {
+    "M": 1,
+    "P": 72,
+    "R": 1,
+    "D": 5
+   },
+   "paginas": 176,
+   "sha256": "2b643fdb2b54b60f7379957862f0d68915e572b9fa2352fdb6460e4540530771",
+   "bytes": 1287921,
+   "paginas_pdf": 176,
+   "eixos": {
+    "toxicologia": 1
+   },
+   "alheio": 0,
+   "cabeca": "United States Prevention, Pesticides EPA 738-R-09-304 Environmental Protection and Toxic Substances May 2009 Agency (7508P) Reregistration Eligibility Decision ",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: toxicologia"
+  },
+  {
+   "nome": "Gao_2020_Goldschmidt_Da_Qaidam_borate_isotopes.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/Gao_2020_Goldschmidt_Da_Qaidam_borate_isotopes.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "The formation of borate deposits in Da Qaidam Salt Lake of Qaidam Basin, Tibetan Plateau: boron isotopic and hydroclimatic constraints",
+   "medida": {
+    "M": 0,
+    "P": 4,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 1,
+   "sha256": "ed1e7c8b5e5a72d73fc610ed592c38de07bd1773b51a52aa62c10aca7d24e082",
+   "bytes": 97765,
+   "paginas_pdf": 1,
+   "eixos": {
+    "insumo_conservante": 2
+   },
+   "alheio": 0,
+   "cabeca": "Goldschmidt2020 Abstract The formation of borate deposits in Da Qaidam Salt Lake of Qaidam Basin, Tibetan Plateau: boron isotopic and hydroclimatic constraints ",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "Hermosilla_2019_SalarAscotan_lithium_boron_water.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/andes_mineracao/original/Hermosilla_2019_SalarAscotan_lithium_boron_water.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "VALERIA HERMOSILLA , IRMA VILA AND SYLVIA V. COPAJA",
+   "medida": {
+    "M": 0,
+    "P": 32,
+    "R": 8,
+    "D": 2
+   },
+   "paginas": 4,
+   "sha256": "918498f0301841d5b63c7332c2657edfc25fb6eb82457f0b16ebbaf39a474ea3",
+   "bytes": 606545,
+   "paginas_pdf": 4,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "J. Chil. Chem. Soc., 64, N°3 (2019) email: scopaja@uchile.cl 4538 LITHIUM AND BORON OF SPRING WATER AND SALT CRUST FROM SALAR DE ASCOTÁN, SOUTHWESTERN ALTIPLANO",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "Manual-for-the-design-of-bamboo-structures-to-ISO22156.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/manual-for-the-design-of-bamboo-structures-to-iso22156.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "ISO 22156",
+   "medida": {
+    "M": 169,
+    "P": 6,
+    "R": 1,
+    "D": 0
+   },
+   "paginas": 188,
+   "sha256": "f5c278d80eb3bf4ad7a94895d36a60ebc4ccf6c6430954a62ddbbe694d39079c",
+   "bytes": 41316253,
+   "paginas_pdf": 188,
+   "eixos": {
+    "norma": 3
+   },
+   "alheio": 0,
+   "cabeca": "Production supported by: Manual for the design of bamboo structures to ISO 22156:2021 Manual to ISO 22156 Manual for the design of bamboo structures to ISO 2215",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: norma"
+  },
+  {
+   "nome": "Nomenclature for engineered bamboo.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/normas/artigos-contexto/Nomenclature for engineered bamboo.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "bioresources.",
+   "medida": {
+    "M": 239,
+    "P": 4,
+    "R": 4,
+    "D": 4
+   },
+   "paginas": 21,
+   "sha256": "7f115109b7d0178b9ecdd5d4369c50d4ff3526ffce3b904e1856af93b47812d5",
+   "bytes": 1058767,
+   "paginas_pdf": 21,
+   "eixos": {
+    "limite_ambiental": 1
+   },
+   "alheio": 0,
+   "cabeca": " PEER-REVIEWED ARTICLE bioresources.com Liu et al. (2016). “Engineered bamboo nomenclature,” BioResources 11(1), 1141-1161. 1141 Nomenclature for Engineered Bam",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: limite_ambiental"
+  },
+  {
+   "nome": "P03-01_Castor_Oil_PU_Bamboo_Charcoal_Polymers_2018.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/DOM-HAB-R1/03_originais/P03-01_Castor_Oil_PU_Bamboo_Charcoal_Polymers_2018.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Castor Oil-Based Polyurethane Resin for Low-Density Composites with Bamboo Charcoal",
+   "medida": {
+    "M": 218,
+    "P": 0,
+    "R": 91,
+    "D": 6
+   },
+   "paginas": 12,
+   "sha256": "818ab95ff7248086645ccb7a68924e50e866080832c973004deaee59ef79a0ac",
+   "bytes": 2975828,
+   "paginas_pdf": 12,
+   "eixos": {},
+   "alheio": 2,
+   "cabeca": "polymers Article Castor Oil-Based Polyurethane Resin for Low-Density Composites with Bamboo Charcoal Yi-Chun Chen * and Wei Tai Department of Forestry, National",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "Potential-application-and-regeneration-of-bamboo-biocha_2023_Advances-in-Bam.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/ScienceDirect_articles_19Aug2026_23-07-45.724/Vol14/Potential-application-and-regeneration-of-bamboo-biocha_2023_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Advances in Bamboo Science Potential application and regeneration of bamboo biochar for wastewater treatment:",
+   "medida": {
+    "M": 147,
+    "P": 15,
+    "R": 1,
+    "D": 3
+   },
+   "paginas": 8,
+   "sha256": "34ff13f121b57661047e5ad233359739038156a67efe8b4abe8df2edec80891a",
+   "bytes": 1440343,
+   "paginas_pdf": 8,
+   "eixos": {},
+   "alheio": 11,
+   "cabeca": "Advances in Bamboo Science 2 (2023) 100012 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "Sistema epóxi-poliuretano modificado com polifosfato de amônio para compósitos de bambu.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/ago_27_VOCs/Sistema epóxi-poliuretano modificado com polifosfato de amônio para compósitos de bambu.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Ammonium polyphosphate modified epoxy polyurethane system for high-performance bamboo composites with improved fire safety Materials Today Communications",
+   "medida": {
+    "M": 124,
+    "P": 13,
+    "R": 12,
+    "D": 2
+   },
+   "paginas": 13,
+   "sha256": "393874cf1321fe61e6a1e7072ba4fe99fb5269429196fc71f05aeba820aa50ce",
+   "bytes": 12321916,
+   "paginas_pdf": 13,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Ammonium polyphosphate modified epoxy–polyurethane system for high-performance bamboo composites with improved fire safety Yanchao Liu 1, Ze Yu 1, Rumin Li *, X",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "T02-E02-Unchaisri-2025-drum-pyrolyzer.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/frente-t02/espelho/T02-E02-Unchaisri-2025-drum-pyrolyzer.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Characteristics of Biochar Production Derived from Bamboo in a Drum Pyrolyzer",
+   "medida": {
+    "M": 87,
+    "P": 0,
+    "R": 2,
+    "D": 2
+   },
+   "paginas": 15,
+   "sha256": "73d51be4954d1ec644437728b559defbbe63a7b5d7dfaa9fbe4154ebe3076176",
+   "bytes": 544570,
+   "paginas_pdf": 15,
+   "eixos": {
+    "norma": 1,
+    "insumo_conservante": 1
+   },
+   "alheio": 3,
+   "cabeca": " วารสารวิชาการเทคโนโลยีอุตสาหกรรม (The Journal of Industrial Technology) ISSN (online): 2697-5548 DOI: 10.14416/j.ind.tech.2025.04.011 บทความวิจัย The Journal o",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "T02-E06-Arsyad-2020-woodj.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/frente-t02/espelho/T02-E06-Arsyad-2020-woodj.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Termiticidal Activity and Chemical Components of Bamboo Vinegar against Subterranean Termites under Different Pyrolysis Temperatures",
+   "medida": {
+    "M": 182,
+    "P": 17,
+    "R": 15,
+    "D": 0
+   },
+   "paginas": 10,
+   "sha256": "a07799da5994f07ce244f1ec7a9feba900643a24fa9ef844bb192f9ee93c67db",
+   "bytes": 285751,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "T02-E12-Fang-2018-bamboo-activated-carbon.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/frente-t02/espelho/T02-E12-Fang-2018-bamboo-activated-carbon.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Preparation of bamboo activated carbon by microwave radiation with water vapour activation and investigation of its adsorption properties",
+   "medida": {
+    "M": 43,
+    "P": 1,
+    "R": 9,
+    "D": 2
+   },
+   "paginas": 11,
+   "sha256": "6d76a0d445a3eb2da81debf0c5ff988f56fe69d290a7c82d07135364afab2fa6",
+   "bytes": 1242027,
+   "paginas_pdf": 11,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 3,
+   "cabeca": "Presented at the 10th International Conference on Challenges in Environmental Science & Engineering (CESE-2017), 11–15 November 2017, Kunming, China *Correspond",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "Um novo bambu transparente retardante de chamas.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/ago_27_VOCs/Um novo bambu transparente retardante de chamas.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "A Novel Flame-Retardant, Smoke-Suppressing, and Superhydrophobic Transparent Bamboo",
+   "medida": {
+    "M": 198,
+    "P": 8,
+    "R": 10,
+    "D": 7
+   },
+   "paginas": 14,
+   "sha256": "ed515865a10ec781322bfcd5218e99fae95a8b8d1805bdc4a34f909223ff5b20",
+   "bytes": 5758650,
+   "paginas_pdf": 14,
+   "eixos": {
+    "limite_ambiental": 2,
+    "toxicologia": 1
+   },
+   "alheio": 1,
+   "cabeca": "Su et al. 2024 | https://doi.org/10.34133/research.0317 1 RESEARCH ARTICLE A Novel Flame-Retardant, Smoke-Suppressing, and Superhydrophobic Transparent Bamboo J",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: limite_ambiental, toxicologia"
+  },
+  {
+   "nome": "WHO_2004_Copper-in-Drinking-Water_Background.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2004_Copper-in-Drinking-Water_Background.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Copper in Drinking-water",
+   "medida": {
+    "M": 1,
+    "P": 124,
+    "R": 34,
+    "D": 0
+   },
+   "paginas": 31,
+   "sha256": "ea53cf69135516258e79fc3c705fa344106f3dca05c7bce4fee16e6515c14fc6",
+   "bytes": 278146,
+   "paginas_pdf": 31,
+   "eixos": {
+    "limite_ambiental": 3
+   },
+   "alheio": 0,
+   "cabeca": " WHO/SDE/WSH/03.04/88 English only Copper in Drinking-water Background document for development of WHO Guidelines for Drinking-water Quality © World Health Orga",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: limite_ambiental"
+  },
+  {
+   "nome": "WHO_2022_Copper_Chemical-Fact-Sheet.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Copper_Chemical-Fact-Sheet.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "of magnitude below the lowest concentrations tested in the rodent cancer bioassays; therefore, it was determined that the existing guideline value continues to be ade- quately health-protective. Copper is both an essenti",
+   "medida": {
+    "M": 0,
+    "P": 30,
+    "R": 7,
+    "D": 0
+   },
+   "paginas": 2,
+   "sha256": "583df9ac1be9908eda6b2c47af71aaada3a544fe81c8abc56223c89c8b14df9f",
+   "bytes": 59807,
+   "paginas_pdf": 2,
+   "eixos": {
+    "limite_ambiental": 8,
+    "toxicologia": 1
+   },
+   "alheio": 0,
+   "cabeca": "369 12. CHEMICAL FACT SHEETS of magnitude below the lowest concentrations tested in the rodent cancer bioassays; therefore, it was determined that the existing ",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: limite_ambiental, toxicologia"
+  },
+  {
+   "nome": "cabos-de-bambu-fundamentac-a-o-e-memorial.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/cabos-de-bambu-fundamentac-a-o-e-memorial.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Analise os documentos anexados e desenvolva um memorial descritivo para ato de encabar ferramentas com o uso do bambu tratado com PU",
+   "medida": {
+    "M": 76,
+    "P": 28,
+    "R": 7,
+    "D": 3
+   },
+   "paginas": 48,
+   "sha256": "97050a985502096aac99d22e45c495178e9340224d18c24a89e28f8b863bbbf9",
+   "bytes": 3655925,
+   "paginas_pdf": 48,
+   "eixos": {
+    "insumo_conservante": 4
+   },
+   "alheio": 1,
+   "cabeca": "Segue um memorial descritivo detalhado para o processo de encabar ferramentas agrícolas utilizando colmos de bambu tratados e reforçados internamente com espuma",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "drury-2023-sustainability-15-6472.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/comparativo-mecanica-2026-11/drury-2023-sustainability-15-6472.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Assessment of the Compression Properties of Different Giant Bamboo Species for Sustainable Construction",
+   "medida": {
+    "M": 157,
+    "P": 4,
+    "R": 3,
+    "D": 1
+   },
+   "paginas": 17,
+   "sha256": "3d6ebef3a0b7380e59eb4d1169061fa73072ca4443fdd4cb0a95bff4d66b40e5",
+   "bytes": 3235587,
+   "paginas_pdf": 17,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Citation: Drury, B.; Padﬁeld, C.; Russo, M.; Swygart, L.; Spalton, O.; Froggatt, S.; Moﬁdi, A. Assessment of the Compression Properties of Different Giant Bambo",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "ensaio-bambu-sem-manejo-riscos-regulacao-en.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/publicacoes-zenodo/ensaio-bambu-sem-manejo-riscos-regulacao-en.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Unmanaged Bamboo and Toxicity Risks: Regulatory Alert and Carbon Integrity O Escândalo Silencioso do Bambu Brasileiro: Quando a Sustentabil- idade Esconde Toxicidade…",
+   "medida": {
+    "M": 61,
+    "P": 14,
+    "R": 3,
+    "D": 4
+   },
+   "paginas": 8,
+   "sha256": "aa9681544304fb34792416e8a64dbb1f914ded5da259c35cfe7732c2a38be3e0",
+   "bytes": 96623,
+   "paginas_pdf": 8,
+   "eixos": {
+    "norma": 1,
+    "toxicologia": 5,
+    "contexto_brasil": 3
+   },
+   "alheio": 0,
+   "cabeca": "Unmanaged Bamboo and Toxicity Risks: Regulatory Alert and Carbon Integrity Life Cycle Assessment (UNESP/IFSP 2025), Regulated Market (SBCE Law 15.042/2024), and",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: contexto_brasil, norma, toxicologia"
+  },
+  {
+   "nome": "ensaio-bambu-sem-manejo-riscos-regulacao.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/publicacoes-zenodo/ensaio-bambu-sem-manejo-riscos-regulacao.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Bambu Sem Manejo e Riscos de Toxicidade: Alerta Regulatório e In- tegridade de Carbono O Escândalo Silencioso do Bambu Brasileiro: Quando a Sustentabil- idade Esconde Toxicidade…",
+   "medida": {
+    "M": 61,
+    "P": 14,
+    "R": 3,
+    "D": 4
+   },
+   "paginas": 8,
+   "sha256": "0dc0bae30efd9b6309f10a1c0d584a94a1633e142fdde0a34a474aaef362f13e",
+   "bytes": 96577,
+   "paginas_pdf": 8,
+   "eixos": {
+    "norma": 2,
+    "toxicologia": 4,
+    "contexto_brasil": 4
+   },
+   "alheio": 0,
+   "cabeca": "Bambu Sem Manejo e Riscos de Toxicidade: Alerta Regulatório e In- tegridade de Carbono Avaliação do Ciclo de Vida (UNESP/IFSP 2025), Mercado Regulado (SBCE Lei ",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: contexto_brasil, norma, toxicologia"
+  },
+  {
+   "nome": "adier-2023.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/cefetmg-2026-07-16/adier-2023-bamboo-sustainable-materials/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "buildings",
+   "medida": {
+    "M": 293,
+    "P": 12,
+    "R": 28,
+    "D": 3
+   },
+   "paginas": 38,
+   "sha256": "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127",
+   "bytes": 9738973,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "araujo-2025.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2025-araujo-et-al-acv-bambu-amazonia/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Life cycle assessment of the artisanal bamboo pole ( angustifolia ) production in the Brazilian Amazon",
+   "medida": {
+    "M": 196,
+    "P": 6,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 16,
+   "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "bytes": 427717,
+   "paginas_pdf": 16,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 0,
+   "cabeca": "Brazilian Journal of Science, 4(4), 13-28, 2025. ISSN: 2764-3417 13 Life cycle assessment of the artisanal bamboo pole (Guadua angustifolia) production in the B",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "beraldo-2014.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2014-beraldo-matsuoka-pirolenhoso/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "AVALIAÇÃO DO TRATAMENTO PRESERVATIVO DE TALISCAS DE BAMBU COM ÁCIDO PIROLENHOSO",
+   "medida": {
+    "M": 61,
+    "P": 15,
+    "R": 13,
+    "D": 7
+   },
+   "paginas": 10,
+   "sha256": "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9",
+   "bytes": 305177,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "bjb-2023-coleobrocas-bambusa.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2023-bjb-coleobrocas-bambusa-amazonia-meridional/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Coleoborers in Bambusa sp. in the Southern Amazon",
+   "medida": {
+    "M": 77,
+    "P": 1,
+    "R": 0,
+    "D": 2
+   },
+   "paginas": 5,
+   "sha256": "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6",
+   "bytes": 395210,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "brioche-2026.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/USGS_MCS2026_Boron.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Prepared by Amanda S. Brioche [(703) 648–7747, abrioche@usgs.gov] (Data in thousand metric tons unless otherwise specified) Domestic Production and Use: Three companies in southern California produced borates in 2025, an",
+   "medida": {
+    "M": 0,
+    "P": 27,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 2,
+   "sha256": "a7606ad4a3c2b0b24d3fd7f3092fdd71f6256b196875137d9b9dfb1c591d2ec9",
+   "bytes": 115584,
+   "paginas_pdf": 2,
+   "eixos": {
+    "insumo_conservante": 2
+   },
+   "alheio": 0,
+   "cabeca": "Prepared by Amanda S. Brioche [(703) 648–7747, abrioche@usgs.gov] BORON (Data in thousand metric tons unless otherwise specified) Domestic Production and Use: T",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "campos-2007.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/chatbot-takwara-2026-07-14/2007-embrapa-extrato-pirolenhoso/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "TTTTTécnicas para P écnicas para P écnicas para P écnicas para P écnicas para Produção de Extrato rodução de Extrato rodução de Extrato rodução de Extrato rodução de Extrato Pirolenhoso para Uso Pirolenhoso para Uso",
+   "medida": {
+    "M": 32,
+    "P": 0,
+    "R": 1,
+    "D": 3
+   },
+   "paginas": 8,
+   "sha256": "0c65ad4508ffa69f0e9b3359605bb2c352f3c545f42c9ef61dd99fe94e512e75",
+   "bytes": 148240,
+   "paginas_pdf": 8,
+   "eixos": {
+    "contexto_brasil": 1
+   },
+   "alheio": 1,
+   "cabeca": "Pelotas, RS Pelotas, RS Pelotas, RS Pelotas, RS Pelotas, RS Dezembro, 2007 Dezembro, 2007 Dezembro, 2007 Dezembro, 2007 Dezembro, 2007 65 65 65 65 65 ISSN 1981-",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: contexto_brasil"
+  },
+  {
+   "nome": "chmp-2021.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/EMA_BoricAcid_Borates_Excipients.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Boric acid and borate used as excipients",
+   "medida": {
+    "M": 0,
+    "P": 40,
+    "R": 11,
+    "D": 1
+   },
+   "paginas": 19,
+   "sha256": "0bdd9aaa3fb35df2effaadc98f9dfeac76f5a51b70d14c856f746faa67e26982",
+   "bytes": 1376513,
+   "paginas_pdf": 19,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "30 Churchill Place ● Canary Wharf ● London E14 5EU ● United Kingdom An agency of the European Union Telephone +44 (0)20 3660 6000 Facsimile +44 (0)20 3660 5555 ",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "ferrarini-2012.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/QuimNova_2012_ResiduoMadeiraTratada_CCA_BoroFluor.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Quim. Nova, Vol. 35, No. 9, 1767-1771, 2012 CLASSIFICAÇÃO DE RESÍDUOS DE MADEIRA TRATADA COM PRESERVATIVOS À BASE DE ARSENIATO DE COBRE CROMATADO E DE BORO/FLÚOR Suzana Frighetto Ferrarini*, Heldiane Souza dos Santos, Lu",
+   "medida": {
+    "M": 55,
+    "P": 70,
+    "R": 34,
+    "D": 5
+   },
+   "paginas": 5,
+   "sha256": "5b9e9042871d1cfe27044650ac60e36bd75274533540abb065fe214ded58058a",
+   "bytes": 253785,
+   "paginas_pdf": 5,
+   "eixos": {
+    "norma": 5,
+    "limite_ambiental": 3,
+    "toxicologia": 2,
+    "insumo_conservante": 7,
+    "contexto_brasil": 6
+   },
+   "alheio": 0,
+   "cabeca": "Quim. Nova, Vol. 35, No. 9, 1767-1771, 2012 Artigo *e-mail: suzana.ferrarini@gmail.com CLASSIFICAÇÃO DE RESÍDUOS DE MADEIRA TRATADA COM PRESERVATIVOS À BASE DE ",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: contexto_brasil, insumo_conservante, limite_ambiental, norma, toxicologia"
+  },
+  {
+   "nome": "filho-2018.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/2018-bambu-laminado-jose-ricardo.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "JOSÉ RICARDO REGHIN FILHO BAMBU LAMINADO COLADO: PRODUÇÃO, CARACTERIZAÇÃO E ACEITAÇÃO CULTURAL NA REGIÃO NOROESTE DO PARANÁ",
+   "medida": {
+    "M": 61,
+    "P": 4,
+    "R": 1,
+    "D": 3
+   },
+   "paginas": 110,
+   "sha256": "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a",
+   "bytes": 5553319,
+   "paginas_pdf": 110,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": " UNIVERSIDADE ESTADUAL DE MARINGÁ CENTRO DE TECNOLOGIA DEPARTAMENTO DE ENGENHARIA CIVIL PROGRAMA DE PÓS-GRADUAÇÃO EM ENGENHARIA URBANA JOSÉ RICARDO REGHIN FILHO",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "gauss-2020.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2020-gauss-tratamento-preservativo-modificacao-quimica/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "UNIVERSIDADE DE SÃO PAULO FACULDADE DE ZOOTECNIA E ENGENHARIA DE ALIMENTOS CHRISTIAN GAUSS Tratamento preservativo e modificação química do bambu para fins estruturais Preservative treatment and chemical modification of ",
+   "medida": {
+    "M": 63,
+    "P": 35,
+    "R": 14,
+    "D": 5
+   },
+   "paginas": 333,
+   "sha256": "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a",
+   "bytes": 15291496,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "gauss-2023.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/chatbot-takwara-2026-07-14/2023-gauss-tratamentos-bambu-palestra/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Tratamentos Christian Gauss Tratamentos para bambu com Christian Gauss",
+   "medida": {
+    "M": 156,
+    "P": 36,
+    "R": 0,
+    "D": 18
+   },
+   "paginas": 12,
+   "sha256": "e00f8cb9c5fb6aae8349b2521047b0fdae9dd2cc1e81efb8f0b66e25a107f84e",
+   "bytes": 136685,
+   "paginas_pdf": 12,
+   "eixos": {
+    "insumo_conservante": 2,
+    "contexto_brasil": 1
+   },
+   "alheio": 0,
+   "cabeca": "Tratamentos Christian Gauss Tratamentos para bambu com Christian Gauss A BambuBR e o PET Madeira, tem a honra de convidá-los para a palestra Tratamento do Bambu",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: contexto_brasil, insumo_conservante"
+  },
+  {
+   "nome": "kaminski-2016.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/Kaminski_2016_Structural_use_of_bamboo_Part2_durability.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Structural use of bamboo. Part 2: Durability and preservation",
+   "medida": {
+    "M": 98,
+    "P": 66,
+    "R": 7,
+    "D": 11
+   },
+   "paginas": 13,
+   "sha256": "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d",
+   "bytes": 1350245,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "liu-2015.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-cientificas/2015-chen-fitorremediacao-cu-moso/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Copper induced oxidative stresses, antioxidant responses and phytoremediation potential of Moso bamboo ( Phyllostachys pubescens",
+   "medida": {
+    "M": 65,
+    "P": 53,
+    "R": 3,
+    "D": 9
+   },
+   "paginas": 9,
+   "sha256": "7fb48631cee95391acc31f2b0f2c6673cbf2a33b4ea3901c3b2a1ff4f44e0d1a",
+   "bytes": 1349915,
+   "paginas_pdf": 9,
+   "eixos": {
+    "toxicologia": 3
+   },
+   "alheio": 2,
+   "cabeca": "1 Scientific Reports | 5:13554 | DOI: 10.1038/srep13554 www.nature.com/scientificreports Copper induced oxidative stresses, antioxidant responses and phytoremed",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: toxicologia"
+  },
+  {
+   "nome": "liu-2023.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/Liu_2023_Bamboo_Boric-Acid_Borax.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "bioresources.",
+   "medida": {
+    "M": 154,
+    "P": 47,
+    "R": 10,
+    "D": 4
+   },
+   "paginas": 11,
+   "sha256": "c26f8912697d117a34f3c7de011162a2f68c5a5c4ae8135076472d1805115eaf",
+   "bytes": 450061,
+   "paginas_pdf": 11,
+   "eixos": {
+    "limite_ambiental": 1,
+    "toxicologia": 1,
+    "insumo_conservante": 3
+   },
+   "alheio": 0,
+   "cabeca": " PEER-REVIEWED ARTICLE bioresources.com Liu et al. (2023). “Bamboo modification: boric acid,” BioResources 18(1), 100-110. 100 Improvements in the Physical Prop",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: insumo_conservante, limite_ambiental, toxicologia"
+  },
+  {
+   "nome": "lu-2015.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-cientificas/2015-liu-fitorremediacao-pb-moso/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Lead accumulation and tolerance of Moso bamboo ( Phyllostachys pubescens ) seedlings: applications of phytoremediation",
+   "medida": {
+    "M": 48,
+    "P": 2,
+    "R": 4,
+    "D": 5
+   },
+   "paginas": 8,
+   "sha256": "27c9f7fff035966ba597ef250f7b7c13152cf54b5b07388a71bd97939eb0a77d",
+   "bytes": 1197591,
+   "paginas_pdf": 8,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 0,
+   "cabeca": "Liu et al. / J Zhejiang Univ-Sci B (Biomed & Biotechnol) 2015 16(2):123-130 123 Lead accumulation and tolerance of Moso bamboo (Phyllostachys pubescens) seedlin",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "mendonca-2018.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2018-mendonca-substituicao-cimento-cinzas-bambu/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Universidade Federal",
+   "medida": {
+    "M": 48,
+    "P": 11,
+    "R": 2,
+    "D": 1
+   },
+   "paginas": 96,
+   "sha256": "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6",
+   "bytes": 4365332,
+   "paginas_pdf": 96,
+   "eixos": {
+    "contexto_brasil": 1
+   },
+   "alheio": 0,
+   "cabeca": "- 1 - UFPA PPGEC Universidade Federal do Pará Marcelly de Figueiredo Mendonça Substituição parcial do cimento Portland por cinzas de bambu (Bambusa Vulgaris) DI",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: contexto_brasil"
+  },
+  {
+   "nome": "neotropical-bamboo-review-2024.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/revisao-89/2024-hernandez-mena-et-al-bambu-neotropical/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Neotropical woody bamboo for sustainable biobased products and bioenergy: a review",
+   "medida": {
+    "M": 265,
+    "P": 5,
+    "R": 4,
+    "D": 0
+   },
+   "paginas": 21,
+   "sha256": "986b98d4bcff6c91079f04f04c0549839dc1de05ef21415e6879ab659972581d",
+   "bytes": 3508114,
+   "paginas_pdf": 21,
+   "eixos": {
+    "limite_ambiental": 1
+   },
+   "alheio": 4,
+   "cabeca": "International Journal of Sustainable Engineering ISSN: 1939-7038 (Print) 1939-7046 (Online) Journal homepage: www.tandfonline.com/journals/tsue20 Neotropical wo",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "nmba-2006.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/nmba-2006-preservation-bamboo-manual.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Preservation of Bamboo",
+   "medida": {
+    "M": 74,
+    "P": 10,
+    "R": 2,
+    "D": 7
+   },
+   "paginas": 60,
+   "sha256": "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41",
+   "bytes": 744646,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "pimentel-s.d..pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-pimentel-tratamento-bi-oleo-bambu/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "MÉTODO DE TRATAMENTO TÉRMICO BI-ÓLEO APLICADO",
+   "medida": {
+    "M": 81,
+    "P": 1,
+    "R": 1,
+    "D": 4
+   },
+   "paginas": 7,
+   "sha256": "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35",
+   "bytes": 327793,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "rmat-2024.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-rmat-bioconcreto-particulas-bambu/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Análise das propriedades físico-mecânicas de bioconcretos de bambu produzidos com partículas finas em substituição parcial aos bio-agregados Analysis of the physical and mechanical properties of bamboo bio-concretes prod",
+   "medida": {
+    "M": 82,
+    "P": 6,
+    "R": 64,
+    "D": 2
+   },
+   "paginas": 17,
+   "sha256": "4941e9c79b2ec99cdc5763c56fa6bf2a27536595cd16951d31cf0be6ecb7aa3b",
+   "bytes": 7443160,
+   "paginas_pdf": 17,
+   "eixos": {
+    "contexto_brasil": 2
+   },
+   "alheio": 0,
+   "cabeca": "Autor Responsável: Bruno Menezes da Cunha Gomes Data de envio 19/06/2024 Data de aceite 03/10/2024 DOI: https://doi.org/10.1590/1517-7076-RMAT-2024-0364 Análise",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: contexto_brasil"
+  },
+  {
+   "nome": "santos-2020.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2020-santos-composito-bambu-residuos-industriais/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "CARACTERIZAÇÃO DE MATERIAL COMPÓSITO INCORPORADO COM FIBRAS DE BAMBU (B ambusa Vulgaris) E RESÍDUOS SÓLIDOS INDUSTRIAIS PARA UTILIZAÇÃO COMO COMPONENTE ESTRUTURAL PARA A CONSTRUÇÃO CIVIL Alessandro José Gomes dos Santos ",
+   "medida": {
+    "M": 53,
+    "P": 17,
+    "R": 2,
+    "D": 0
+   },
+   "paginas": 178,
+   "sha256": "b5481780d7bb77652a9a98aa1fba47282105864c086d3953972e63d492dd9665",
+   "bytes": 3881142,
+   "paginas_pdf": 178,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "1 CARACTERIZAÇÃO DE MATERIAL COMPÓSITO INCORPORADO COM FIBRAS DE BAMBU (Bambusa Vulgaris) E RESÍDUOS SÓLIDOS INDUSTRIAIS PARA UTILIZAÇÃO COMO COMPONENTE ESTRUTU",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "shim-2010.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/fontes_novas/r5_residuos/AgaKhan_2010_GreenSchool_alt.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "*UHHQ\u00036FKRRO",
+   "medida": {
+    "M": 104,
+    "P": 3,
+    "R": 2,
+    "D": 1
+   },
+   "paginas": 83,
+   "sha256": "840fb6d0e3362bd489a9e56bf7e9a7b508b8ffdf25052edb44c21277042e1511",
+   "bytes": 9147035,
+   "paginas_pdf": 83,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "\u0015\u0013\u0014\u0013\u00032Q\u00036LWH\u00035HYLHZ\u00035HSRUW \u0016\u0019\u0019\u0016\u0011,'$ $UFKLWHFW\u0003 37\u0003%DPEX\u0003\u0012\u0003$OGR\u0003/DQGZHKU\u000f\u0003-RKQ\u0003+DUG\\ &OLHQW <D\\DVDQ\u0003.XO\u0003.XO 'HVLJQ \u0015\u0013\u0013\u0019 &RPSOHWHG \u0015\u0013\u0013\u001a E\\\u0003%ULJLWWH\u00036KLP *UHHQ\u00036FK",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "silva-2011.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2011-silva-tratamento-pirolenhoso-bambu/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "TRATAMENTO DE BAMBU COM ÁCIDO PIROLENHOSO CONTRA A DETERIORAÇÃO POR BROCAS",
+   "medida": {
+    "M": 40,
+    "P": 1,
+    "R": 1,
+    "D": 9
+   },
+   "paginas": 157,
+   "sha256": "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c",
+   "bytes": 6103773,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "who-2009.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2009_Boron-in-Drinking-Water_Background.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Boron in drinking-water",
+   "medida": {
+    "M": 0,
+    "P": 102,
+    "R": 31,
+    "D": 0
+   },
+   "paginas": 28,
+   "sha256": "67228568b04741638cf5c5c31ecb2515d4237a35c013969392cc038c42b72b51",
+   "bytes": 220976,
+   "paginas_pdf": 28,
+   "eixos": {
+    "limite_ambiental": 6
+   },
+   "alheio": 0,
+   "cabeca": "WHO/HSE/WSH/09.01/2 English only Boron in drinking-water Background document for development of WHO Guidelines for Drinking-water Quality Boron in Drinking-wate",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: limite_ambiental"
+  },
+  {
+   "nome": "who-2022.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Boron_Chemical-Fact-Sheet.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "oil. Benzene has not been found to be mutagenic in bacterial assays, but it has been shown to cause chromosomal aberrations in vivo in a number of species, including humans, and to be positive in the mouse micronucleus t",
+   "medida": {
+    "M": 0,
+    "P": 16,
+    "R": 6,
+    "D": 0
+   },
+   "paginas": 2,
+   "sha256": "b068328cc2aa7b2dc0b94bf8f62a47784f28eec7c9f0105c7ccc2412dd933ad3",
+   "bytes": 59665,
+   "paginas_pdf": 2,
+   "eixos": {
+    "limite_ambiental": 8,
+    "toxicologia": 6,
+    "insumo_conservante": 5
+   },
+   "alheio": 1,
+   "cabeca": "350 GUIDELINES FOR DRINKING-WATER QUALITY: FOURTH EDITION INCORPORATING THE FIRST AND SECOND ADDENDA oil. Benzene has not been found to be mutagenic in bacteria",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: insumo_conservante, limite_ambiental, toxicologia"
+  },
+  {
+   "nome": "manual-bioeconomia-comunitaria-bambu-en.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/publicacoes-zenodo/manual-bioeconomia-comunitaria-bambu-en.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Community Bamboo Bioeconomy: From Forest to Cooperative PART I — THE BAMBOO YOU ALREADY HAVE",
+   "medida": {
+    "M": 89,
+    "P": 5,
+    "R": 1,
+    "D": 0
+   },
+   "paginas": 18,
+   "sha256": "229b6bdeb9f6e41393f08024d0a438c5f86cab17702e894f043f53f7dcb2c0e2",
+   "bytes": 161768,
+   "paginas_pdf": 18,
+   "eixos": {},
+   "alheio": 1,
+   "cabeca": "Community Bamboo Bioeconomy: From Forest to Cooperative -blue) “The bamboo taught us that growing fast is possible without destroying, that being flexible is st",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "manual-conexoes-estruturais-bambu.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/publicacoes-zenodo/manual-conexoes-estruturais-bambu.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Solda Vegetal: Conexões Estruturais e Biocompósitos em Bambu",
+   "medida": {
+    "M": 46,
+    "P": 0,
+    "R": 2,
+    "D": 2
+   },
+   "paginas": 5,
+   "sha256": "362e43563d49337170adb7cb4242134c3bafc422fba43f43c9841615e60a52b6",
+   "bytes": 90064,
+   "paginas_pdf": 5,
+   "eixos": {
+    "agente_biologico": 1,
+    "contexto_brasil": 2
+   },
+   "alheio": 1,
+   "cabeca": "Solda Vegetal: Conexões Estruturais e Biocompósitos em Bambu -blue) Resumo Este boletim detalha o desenvolvimento e a validação técnica da “Solda Vegetal” — a c",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: agente_biologico, contexto_brasil"
+  },
+  {
+   "nome": "manual-fitorremediacao-solos-degradados-bambu-en.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/publicacoes-zenodo/manual-fitorremediacao-solos-degradados-bambu-en.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Phytoremediation and Carbon Markets: Bamboo as an Ecological En-",
+   "medida": {
+    "M": 71,
+    "P": 11,
+    "R": 5,
+    "D": 0
+   },
+   "paginas": 12,
+   "sha256": "f3212d98ecfea16e39ce657659653f160d882f0e74d194deeda9629d67c58104",
+   "bytes": 129071,
+   "paginas_pdf": 12,
+   "eixos": {
+    "limite_ambiental": 1,
+    "toxicologia": 1
+   },
+   "alheio": 0,
+   "cabeca": "Phytoremediation and Carbon Markets: Bamboo as an Ecological En- gineer -blue) Bamboo as an Ecological Engineer: From Contaminated Soil to Certified Credit “The",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: limite_ambiental, toxicologia"
+  },
+  {
+   "nome": "manual-irrigacao-bambu-conbea97.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/ago_28_Sulfato_S11/pdf/manual-irrigacao-bambu-conbea97.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "O USO DO BAMBU NA IRRIGAÇÃO MONTAGEM DE UM SISTEMA DE IRRIGAÇÃO POR ASPERSÃO DE PEQUENO PORTE, UTILIZANDO TUBULAÇÃO DE BAMBU",
+   "medida": {
+    "M": 95,
+    "P": 18,
+    "R": 11,
+    "D": 8
+   },
+   "paginas": 22,
+   "sha256": "c6cbdd49b1e0d42409374cc254b81b748313e879e194c51cce0e8da43a0d3d6e",
+   "bytes": 104681,
+   "paginas_pdf": 22,
+   "eixos": {
+    "insumo_conservante": 1,
+    "contexto_brasil": 2
+   },
+   "alheio": 0,
+   "cabeca": " 1 O USO DO BAMBU NA IRRIGAÇÃO MONTAGEM DE UM SISTEMA DE IRRIGAÇÃO POR ASPERSÃO DE PEQUENO PORTE, UTILIZANDO TUBULAÇÃO DE BAMBU MARCO ANTONIO DOS REIS PEREIRA1 ",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: contexto_brasil, insumo_conservante"
+  },
+  {
+   "nome": "nemenyi_2022_acta_agraria.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-cientificas/fitorremediacao-tabela-1-3-20260809/nemenyi_2022_acta_agraria.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Potential use of bamboo in the phytoremediation of heavy metals: A review",
+   "medida": {
+    "M": 140,
+    "P": 15,
+    "R": 7,
+    "D": 1
+   },
+   "paginas": 8,
+   "sha256": "c0b77e65757ff4e6738d1c14a0a63f8fec15a69cf4d81ee4ef5a353354d64ff6",
+   "bytes": 481971,
+   "paginas_pdf": 8,
+   "eixos": {},
+   "alheio": 1,
+   "cabeca": "ACTA AGRARIA DEBRECENIENSIS 2022-1 DOI: 10.34101/ACTAAGRAR/1/10311 91 Potential use of bamboo in the phytoremediation of heavy metals: A review Zhiwei Liang1 – ",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "nomenclature-PT-traducao-dup.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/normas/_auxiliares/nomenclature-PT-traducao-dup.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "BioRecursos",
+   "medida": {
+    "M": 345,
+    "P": 5,
+    "R": 2,
+    "D": 4
+   },
+   "paginas": 17,
+   "sha256": "eb9fcb9d70168911e4b2ca32c85d96ab39135c4abfe5e1dcc4c87cd797e357c6",
+   "bytes": 1812240,
+   "paginas_pdf": 17,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "MENU BioRecursos (https://bioresources.cnr.ncsu.edu) D Sobre a revista Autores e Revisores Artigos Características Como se cadastrar (https://bioresources.cnr.n",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambusc-20261119/2012-pereira-carrara-barata-valarelli-azambuja-prefabricacao-bambu/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 50,
+    "P": 4,
+    "R": 0,
+    "D": 1
+   },
+   "paginas": 10,
+   "sha256": "2f041fa9f1b65e306112cda92bb8697a9a49191ecc232cada52896aca8acdf81",
+   "bytes": 12726601,
+   "paginas_pdf": 10,
+   "eixos": {},
+   "alheio": 3,
+   "cabeca": "Artigo de Pesquisa Floresta e Ambiente 2012 abr./jun.; 19(2):200-209 http://dx.doi.org/10.4322/floram.2012.024 ISSN 1415-0980 (impresso) ISSN 2179-8087 (online)",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/catalogacao-p0/hidalgo-1981/original/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 13,
+    "P": 23,
+    "R": 1,
+    "D": 8
+   },
+   "paginas": 87,
+   "sha256": "bc01ce5f1e136dde8840bd7f5ae631a246f79bbc1ee816a982badf2e550bbc6b",
+   "bytes": 9015891,
+   "paginas_pdf": 87,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 0,
+   "cabeca": "manual de construcción con bambú Oscar Hidalgo López Estudios Técnicos Colombianos Ltda. - Editores construcción rural -1 Universidad Nacional de Colombia Centr",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2019-carbonari-tesouras-bambu-duas-aguas/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 139,
+    "P": 8,
+    "R": 2,
+    "D": 2
+   },
+   "paginas": 15,
+   "sha256": "9914d2058f397242cfcef044b1ec7e106340db3cb06285741bbfedc77460dc64",
+   "bytes": 3944153,
+   "paginas_pdf": 15,
+   "eixos": {
+    "contexto_brasil": 2
+   },
+   "alheio": 0,
+   "cabeca": "Mix Sustentável | Florianópolis | v.5 | n.1 | p.19-33 | mar-jun. | 2019 19 ARTIGOS http://dx.doi.org/10.29183/2447-3073.MIX2019.v5.n1.19-33 ISSN: 2447-0899 (IMP",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: contexto_brasil"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambusc-20261119/2020-jaramillo-lisboa-goularte-librelotto-pergola-bicicletario/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 25,
+    "P": 3,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 10,
+   "sha256": "9cd6c99c98f4bd67b9e4718b4d8ca9049992a5847226318e605b97ee25a400e8",
+   "bytes": 3353308,
+   "paginas_pdf": 10,
+   "eixos": {
+    "contexto_brasil": 1
+   },
+   "alheio": 1,
+   "cabeca": "75 Revista CIENCIA • ISSN: 1390-1117 RESUMEN Este artículo es uno de los resultados del proyecto de extensión: “Uso sostenible del bambú en la construcción: cub",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: contexto_brasil"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fila-1-7/03-pandoli-ghavami-sa-patente/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 40,
+    "P": 3,
+    "R": 0,
+    "D": 5
+   },
+   "paginas": 35,
+   "sha256": "e93a34befb43a11fcf156389717501ca9040dda2a65199dd5e25b5a9de3f66ac",
+   "bytes": 2449222,
+   "paginas_pdf": 35,
+   "eixos": {
+    "insumo_conservante": 1,
+    "contexto_brasil": 1
+   },
+   "alheio": 2,
+   "cabeca": "(22) Data do Depósito: 18/02/2019 (45) Data de Concessão: 06/06/2023 (11) BR 102019003286-3 B1 *BR102019003286B1* INPI Ministério do Desenvolvimento, Indústria,",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: contexto_brasil, insumo_conservante"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/cefetmg-2026-07-16/vahanvati-bamboo-trust-wbc/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 116,
+    "P": 4,
+    "R": 0,
+    "D": 1
+   },
+   "paginas": 14,
+   "sha256": "502e20cb08e20b93b749b5e33ca222fa1952a051b983d5a6859eda95ca7b6e8a",
+   "bytes": 1401746,
+   "paginas_pdf": 14,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": " 10th World Bamboo Congress Theme: Community and Economic Development Reviving people’s trust in Bamboo technology: A case-study of Orlaha settlement reconstruc",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/cefetmg-2026-07-16/kumar-et-al-1994-bamboo-preservation/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 109,
+    "P": 9,
+    "R": 5,
+    "D": 0
+   },
+   "paginas": 64,
+   "sha256": "66a86abb764a2a2950f0767423e7ad750c30e3b42fa5307d3c4f3189f40bd54a",
+   "bytes": 1120077,
+   "paginas_pdf": 64,
+   "eixos": {
+    "insumo_conservante": 3
+   },
+   "alheio": 0,
+   "cabeca": "BAMBOO PRESERVATlON TECHNlQUES : A REVIEW Satish Kumar KS Shukla Tndra Dev PB Dobriyal International Network for Bamboo and Rattan a n d Indian Council of Fores",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2022-teixeira-piso-bambu-mdf/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 158,
+    "P": 2,
+    "R": 13,
+    "D": 2
+   },
+   "paginas": 9,
+   "sha256": "be9fad3cae9912314f6458b30c2ddfcb0ef741ac4dd9e99eaa79853ae1013c37",
+   "bytes": 961081,
+   "paginas_pdf": 9,
+   "eixos": {
+    "contexto_brasil": 5
+   },
+   "alheio": 0,
+   "cabeca": "Pesquisa Florestal Brasileira Brazilian Journal of Forestry Research http://pfb.cnpf.embrapa.br/pfb/ *Autor correspondente: divinot@gmail.com Termos para indexa",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: contexto_brasil"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/cefetmg-2026-07-16/nmba-2006-preservation-manual/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 74,
+    "P": 10,
+    "R": 2,
+    "D": 7
+   },
+   "paginas": 60,
+   "sha256": "78893119d0bc159dd1b7907ffdb066a58887289dd92c634e3128186892d8cca3",
+   "bytes": 867806,
+   "paginas_pdf": 60,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 0,
+   "cabeca": "Preservation of Bamboo TRAINING MANUAL TM 05 07/06 NATIONAL MISSION ON BAMBOO APPLICATIONS Technology Information, Forecasting, and Assessment Council (TIFAC) D",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2024-naccache-tratamentos-bambu-concreto/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 64,
+    "P": 16,
+    "R": 9,
+    "D": 8
+   },
+   "paginas": 13,
+   "sha256": "cba05d20ee494e5ee2e9b8774c6cffb5b85fc6f4dab02eb9a935f91cb4ab36d7",
+   "bytes": 678469,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambusc-20261119/2018-geiss-damo-viabilidade-economica-estrutura-geodesica/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 48,
+    "P": 2,
+    "R": 1,
+    "D": 5
+   },
+   "paginas": 9,
+   "sha256": "cdcb4db8133e5e15940c32a5842aad844f735f603c7ca95e0e10f51f3345b0bf",
+   "bytes": 485321,
+   "paginas_pdf": 9,
+   "eixos": {
+    "contexto_brasil": 1
+   },
+   "alheio": 0,
+   "cabeca": "57 ARTIGOS Mix Sustentável | Florianópolis | v.4 | n.1 | p.57-65 | mar. | 2018 ANÁLISE DE VIABILIDADE ECONÔMICA PERANTE TÉCNICAS CONSTRUTIVAS PARA UMA ESTRUTURA",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: contexto_brasil"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambusc-20261119/2016-sanchez-quintero-silveira-ligacao-estrutural-guadua/original.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 94,
+    "P": 1,
+    "R": 0,
+    "D": 3
+   },
+   "paginas": 9,
+   "sha256": "928a362f5201e4a1116c6e84e93d7f87e3cd02ca8ad4ac0c69e5673a79622797",
+   "bytes": 282338,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "98 Edição 03- 2016 DESENVOLVIMENTO DE UMA LIGAÇÃO ESTRUTURAL PARA CONSTRUÇÃO COM BAMBU GUADUA Carlos Andrés Sánchez Quintero, Me. (UFSC); Wilson Jesus da Cunha ",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "original.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/cefetmg-2026-07-16/gnanaharan-2000-preservative-treatment/original.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "PRESERVATIVE TREATMENT METHODS FOR BAMBOO : A REVEIW",
+   "medida": {
+    "M": 101,
+    "P": 104,
+    "R": 33,
+    "D": 13
+   },
+   "paginas": 20,
+   "sha256": "dd3fdb4adcc56e552fca9885c2512c11834d1470ba29ebfb6dfa0017535598c3",
+   "bytes": 131290,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "BAM-003.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol1/Biological-activity-of-Kuma-bamboo-grass--Sasa-veitchii--ex_2022_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Advances in Bamboo Science Biological activity of Kuma bamboo grass ( Sasa veitchii ) extract against the fungal causal agent ( Pyricularia oryzae ) of blast disease",
+   "medida": {
+    "M": 67,
+    "P": 3,
+    "R": 0,
+    "D": 1
+   },
+   "paginas": 6,
+   "sha256": "ffa37a22c6d2212520589a9313484d6679a20db162afa5a85700e40afdd2196c",
+   "bytes": 2614165,
+   "paginas_pdf": 6,
+   "eixos": {
+    "agente_biologico": 4,
+    "insumo_conservante": 1
+   },
+   "alheio": 1,
+   "cabeca": "Advances in Bamboo Science 1 (2022) 100004 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: agente_biologico, insumo_conservante"
+  },
+  {
+   "nome": "BAM-004.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol1/Comparative-assessment-of-the-antioxidant-potential-of-bamb_2022_Advances-in.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Advances in Bamboo Science Comparative assessment of the antioxidant potential of bamboo leaves, along with some locally and commercially consumed beverages in India",
+   "medida": {
+    "M": 122,
+    "P": 31,
+    "R": 10,
+    "D": 2
+   },
+   "paginas": 10,
+   "sha256": "72bf3a9493f50771aa3e9c87240fbabfca867ebeb74d54d73a3a0e83fa84b6f8",
+   "bytes": 3022932,
+   "paginas_pdf": 10,
+   "eixos": {
+    "toxicologia": 1
+   },
+   "alheio": 11,
+   "cabeca": "Advances in Bamboo Science 1 (2022) 100007 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-016.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol10/Impact-of-individual-and-amalgamating-natural-dyes-on-cellu_2025_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Impact of individual and amalgamating natural dyes on cellulosic fabrics and comparison of their properties and antimicrobial activity Advances in Bamboo Science",
+   "medida": {
+    "M": 44,
+    "P": 2,
+    "R": 6,
+    "D": 4
+   },
+   "paginas": 7,
+   "sha256": "671579eff922c3bf15ec4fdd206290aa12cb433a1e3da51030725b27a337a744",
+   "bytes": 7474575,
+   "paginas_pdf": 7,
+   "eixos": {},
+   "alheio": 12,
+   "cabeca": "Impact of individual and amalgamating natural dyes on cellulosic fabrics and comparison of their properties and antimicrobial activity T. Kanimozhi , R. Divya *",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-018.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol10/Optimisation-of-yield--flavonoids--and-antioxidant-activity-vi_2025_Advances.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Optimisation of yield, flavonoids, and antioxidant activity via ultrasound-assisted extraction of bamboo leaves from Dinochloa sublaevigata S. Dransf. (Wadan) in Sabah, Malaysia Advances in Bamboo Science",
+   "medida": {
+    "M": 24,
+    "P": 0,
+    "R": 5,
+    "D": 3
+   },
+   "paginas": 12,
+   "sha256": "621d09c55e415e37f26785d2939b2b0fd8f7157e175010b4a36fdbb1f419c1f9",
+   "bytes": 4646946,
+   "paginas_pdf": 12,
+   "eixos": {
+    "limite_ambiental": 1,
+    "toxicologia": 1,
+    "insumo_conservante": 2
+   },
+   "alheio": 9,
+   "cabeca": "Optimisation of yield, flavonoids, and antioxidant activity via ultrasound-assisted extraction of bamboo leaves from Dinochloa sublaevigata S. Dransf. (Wadan) i",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-020.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/comparativo-mecanica-2026-11/abs-v10-reconstituido-2025.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Physical and mechanical properties of bamboo reconstituted destructured boards/scrimbers prepared from Bambusa nutans Wall. ex Munro using phenol formaldehyde (PF) adhesive Advances in Bamboo Science",
+   "medida": {
+    "M": 199,
+    "P": 1,
+    "R": 9,
+    "D": 2
+   },
+   "paginas": 7,
+   "sha256": "9e375e03bd4f652be6fef238a395ede9297352ed3ffad57353df81224944c6ac",
+   "bytes": 1689830,
+   "paginas_pdf": 7,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Physical and mechanical properties of bamboo reconstituted destructured boards/scrimbers prepared from Bambusa nutans Wall. ex Munro using phenol formaldehyde (",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-021.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol10/Sustainable-bamboo--Technological-innovations-and-pate_2025_Advances-in-Bamb.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Sustainable bamboo: Technological innovations and patent insights for a greener future Advances in Bamboo Science",
+   "medida": {
+    "M": 427,
+    "P": 4,
+    "R": 3,
+    "D": 9
+   },
+   "paginas": 20,
+   "sha256": "bdce62aae8a6474a42ee8524e623b1069f26ec4377521c4faebd83bae73962c9",
+   "bytes": 12775071,
+   "paginas_pdf": 20,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 0,
+   "cabeca": "Review Sustainable bamboo: Technological innovations and patent insights for a greener future Himalay R. Patel a,1,2 , Rahil Mathakia b,1,3, Urvashi C. Mangroli",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "BAM-024.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/A-comparative-study-of-the-shear-strength-of-a-poorly-grad_2025_Advances-in-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "A comparative study of the shear strength of a poorly graded soil using Bacillus subtilis , vetiver fibre and bamboo fibre Advances in Bamboo Science",
+   "medida": {
+    "M": 71,
+    "P": 3,
+    "R": 3,
+    "D": 0
+   },
+   "paginas": 9,
+   "sha256": "2fe8d1d7d70394ecab667486f7454a8549025139d8500eddff2b61314d49ffc1",
+   "bytes": 5879374,
+   "paginas_pdf": 9,
+   "eixos": {
+    "limite_ambiental": 1,
+    "toxicologia": 2
+   },
+   "alheio": 0,
+   "cabeca": "A comparative study of the shear strength of a poorly graded soil using Bacillus subtilis, vetiver fibre and bamboo fibre Radha Palpi Boruah *, Berlin Mohanadha",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: limite_ambiental, toxicologia"
+  },
+  {
+   "nome": "BAM-025.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/A-knowledge-management-and-innovation-diffusion-framework-f_2025_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "A knowledge management and innovation diffusion framework for bamboo building design and construction: A systematic literature review Advances in Bamboo Science",
+   "medida": {
+    "M": 254,
+    "P": 0,
+    "R": 1,
+    "D": 18
+   },
+   "paginas": 16,
+   "sha256": "404913e379b61267c2161353ae2ed3745bb154022530fbbc6f90d86c3e0c8a95",
+   "bytes": 11479655,
+   "paginas_pdf": 16,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Review A knowledge management and innovation diffusion framework for bamboo building design and construction: A systematic literature review Jiaxing Liu a , Ach",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-027.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Activation-process-optimization-and-MnO2-Ag-modification-_2025_Advances-in-B.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Activation process optimization and MnO /Ag modification results of bamboo-based columnar-shaped activated carbon Advances in Bamboo Science",
+   "medida": {
+    "M": 55,
+    "P": 4,
+    "R": 4,
+    "D": 1
+   },
+   "paginas": 10,
+   "sha256": "1342b9b396c7681b517f8d71535ea829fbfb4530d40aeabd36558ab7ece6cec0",
+   "bytes": 8713795,
+   "paginas_pdf": 10,
+   "eixos": {
+    "toxicologia": 2
+   },
+   "alheio": 6,
+   "cabeca": "Activation process optimization and MnO2/Ag modification results of bamboo-based columnar-shaped activated carbon Suzhen Zhang 1, Huan Liu 1, Yipeng Liang , Zho",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-028.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Advances-in-technology-for-seed-germination-of-bam_2025_Advances-in-Bamboo-S.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Advances in technology for seed germination of bamboo species Advances in Bamboo Science",
+   "medida": {
+    "M": 380,
+    "P": 0,
+    "R": 6,
+    "D": 10
+   },
+   "paginas": 13,
+   "sha256": "c0d79dc6377092dbc1939d1735ee6acbe984602fae2c77b6afb999204899a05f",
+   "bytes": 1300015,
+   "paginas_pdf": 13,
+   "eixos": {
+    "limite_ambiental": 2
+   },
+   "alheio": 0,
+   "cabeca": "Review Advances in technology for seed germination of bamboo species Anca Awal Sembada a,b,* , Ristag Hamida Hanisia c, Yuliar Yuliar d, Yayat Hidayat a, Ihak S",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: limite_ambiental"
+  },
+  {
+   "nome": "BAM-032.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Bamboo-derived-biochar-as-an-efficient-adsorbent-for-o_2025_Advances-in-Bamb.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Bamboo-derived biochar as an efficient adsorbent for oxytetracycline removal from water Advances in Bamboo Science",
+   "medida": {
+    "M": 83,
+    "P": 0,
+    "R": 6,
+    "D": 12
+   },
+   "paginas": 11,
+   "sha256": "a24b2c22235360633a12f62f1a3103911c96aa275c5f0f1af6563c69d92976ff",
+   "bytes": 2654460,
+   "paginas_pdf": 11,
+   "eixos": {
+    "toxicologia": 1
+   },
+   "alheio": 6,
+   "cabeca": "Bamboo-derived biochar as an efficient adsorbent for oxytetracycline removal from water Hong Nam Nguyen a, Thanh Phong Bui b , Thi Thu Huong Tran c,d, Thi Hong ",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-033.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Buckling-behaviour-of-cold-formed-steel-beam-C-lipped-secti_2025_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Buckling behaviour of cold-formed steel beam C-lipped sections using Bambusa spinosa Roxb. (Thorny Bamboo) strips as stiffening elements Advances in Bamboo Science",
+   "medida": {
+    "M": 99,
+    "P": 3,
+    "R": 0,
+    "D": 1
+   },
+   "paginas": 10,
+   "sha256": "73465582f8edb040284b33adbf4356efa12eb3cda679902fab9e60d0abd733e9",
+   "bytes": 15581490,
+   "paginas_pdf": 10,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Buckling behaviour of cold-formed steel beam C-lipped sections using Bambusa spinosa Roxb. (Thorny Bamboo) strips as stiffening elements Jhun M. Jacinto School ",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-035.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Development-and-evaluation-of-bamboo-nanocellulose-PVDF-_2025_Advances-in-Ba.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Development and evaluation of bamboo nanocellulose PVDF mixed matrix membrane for water purification Advances in Bamboo Science",
+   "medida": {
+    "M": 63,
+    "P": 2,
+    "R": 4,
+    "D": 2
+   },
+   "paginas": 11,
+   "sha256": "7ef66d74f7c2ace0b4ab8adbb6e8f483b417fe550e5aad2b61cbcedd93e0d428",
+   "bytes": 7746713,
+   "paginas_pdf": 11,
+   "eixos": {},
+   "alheio": 12,
+   "cabeca": "Development and evaluation of bamboo nanocellulose PVDF mixed matrix membrane for water purification Kuok King Kuok a,* , Mohd. Elfy Mersal a, Md. Rezaur Rahman",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-038.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Effect-of-tung-oil-and-zirconia-powder-surface-treatmen_2025_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Effect of tung oil and zirconia powder surface treatment on the heat resistance of bamboo Advances in Bamboo Science",
+   "medida": {
+    "M": 131,
+    "P": 5,
+    "R": 9,
+    "D": 1
+   },
+   "paginas": 10,
+   "sha256": "55fffa74b0bc226867d9ce50e9b251c4607bdd936b1f89f670844a54f402c4c0",
+   "bytes": 10096211,
+   "paginas_pdf": 10,
+   "eixos": {
+    "norma": 1
+   },
+   "alheio": 0,
+   "cabeca": "Effect of tung oil and zirconia powder surface treatment on the heat resistance of bamboo Charles K.S. Moy a,b,* , Y. Wang a a Department of Civil Engineering, ",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: norma"
+  },
+  {
+   "nome": "BAM-039.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Effects-of-spectral-quality-on-the-micropropagation-of-Dendr_2025_Advances-i.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Effects of spectral quality on the micropropagation of Dendrocalamus asper Schult.f.) Backer and genetic fidelity analysis by ISSR Advances in Bamboo Science",
+   "medida": {
+    "M": 91,
+    "P": 1,
+    "R": 4,
+    "D": 3
+   },
+   "paginas": 12,
+   "sha256": "78c06d1d0642c82f72492bd2b80d6c27e06b46776f11f979ad4be27eb1f68f97",
+   "bytes": 10723238,
+   "paginas_pdf": 12,
+   "eixos": {
+    "agente_biologico": 1
+   },
+   "alheio": 7,
+   "cabeca": "Effects of spectral quality on the micropropagation of Dendrocalamus asper (Schult. & Schult.f.) Backer and genetic fidelity analysis by ISSR S´ergio Bruno Fern",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-043.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Flexural-behaviour-of-bamboo-reinforced-concrete-beams-soaked_2025_Advances-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Flexural behaviour of bamboo-reinforced concrete beams soaked in salt solution and molasse treatments and wrapped in fibreglass tape: An experimental and numerical study Advances in Bamboo Science",
+   "medida": {
+    "M": 177,
+    "P": 0,
+    "R": 3,
+    "D": 6
+   },
+   "paginas": 19,
+   "sha256": "b9f8afe7ca10bb8c74aaded407df58cf79332ff6a82240de769ba5cc38c91a68",
+   "bytes": 13825060,
+   "paginas_pdf": 19,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Flexural behaviour of bamboo-reinforced concrete beams soaked in salt solution and molasse treatments and wrapped in fibreglass tape: An experimental and numeri",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-048.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Influence-of-lacquer-sanding-sealer-treatment-on-the-prope_2025_Advances-in-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Influence of lacquer sanding sealer treatment on the properties of bamboo waste particleboards for sustainable handicrafts Advances in Bamboo Science",
+   "medida": {
+    "M": 150,
+    "P": 0,
+    "R": 25,
+    "D": 37
+   },
+   "paginas": 12,
+   "sha256": "5ed409293e81c1f7cb727293f7e04daf6d9962e7e8fa9f60554766a41d64ce42",
+   "bytes": 11701078,
+   "paginas_pdf": 12,
+   "eixos": {
+    "norma": 1
+   },
+   "alheio": 4,
+   "cabeca": "Influence of lacquer sanding sealer treatment on the properties of bamboo waste particleboards for sustainable handicrafts Chris Johnniel France Rana * , Aralyn",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-050.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Litter-to-liquor--An-overview-of-bamboo-tea--a-cup-fu_2025_Advances-in-Bambo.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Litter to liquor: An overview of bamboo tea, a cup full of natural antioxidants Advances in Bamboo Science",
+   "medida": {
+    "M": 143,
+    "P": 21,
+    "R": 1,
+    "D": 0
+   },
+   "paginas": 9,
+   "sha256": "6d4066f54503d1e76be09525b8ec13e25f3d61a42504677de9ba715ced708c54",
+   "bytes": 1374000,
+   "paginas_pdf": 9,
+   "eixos": {
+    "norma": 1,
+    "limite_ambiental": 1
+   },
+   "alheio": 7,
+   "cabeca": "Litter to liquor: An overview of bamboo tea, a cup full of natural antioxidants Illora Narzary a,b , Rosy Narzary a, Jangila Basumatary c, Sushil Kumar Middha d",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-054.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Preparation-and-characterization-of-activated-carbon-from-_2025_Advances-in-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Preparation and characterization of activated carbon from commercially important bamboo species in north eastern India Advances in Bamboo Science",
+   "medida": {
+    "M": 119,
+    "P": 4,
+    "R": 2,
+    "D": 1
+   },
+   "paginas": 9,
+   "sha256": "3366a08df7f9bc76939cfe5c1266de679374dffe49702c4e224e7d6454c76369",
+   "bytes": 2751678,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 13,
+   "cabeca": "Preparation and characterization of activated carbon from commercially important bamboo species in north eastern India M.P. Divya a, S. Krishnamoorthi b,*, R. R",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-055.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Preservative-treatment-of-the-bamboos-Dendrocalamus-gigan_2025_Advances-in-B.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Preservative treatment of the bamboos Dendrocalamus giganteus Gigantochloa nigrociliata Advances in Bamboo Science",
+   "medida": {
+    "M": 176,
+    "P": 78,
+    "R": 73,
+    "D": 7
+   },
+   "paginas": 8,
+   "sha256": "242901c66785200b165dc0c04f0307d4df796879a855de6b8a6e32fc304276d5",
+   "bytes": 4191869,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "BAM-056.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Production-and-properties-of-natural-bamboo-cotton_2025_Advances-in-Bamboo-S.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Production and properties of natural bamboo-cotton blended yarns Advances in Bamboo Science",
+   "medida": {
+    "M": 240,
+    "P": 2,
+    "R": 3,
+    "D": 2
+   },
+   "paginas": 10,
+   "sha256": "809cd443804af7a07c659fbdffb8a0d9d7fe33cdefaf92becb395103d76823a2",
+   "bytes": 1411469,
+   "paginas_pdf": 10,
+   "eixos": {
+    "limite_ambiental": 1
+   },
+   "alheio": 5,
+   "cabeca": "Production and properties of natural bamboo-cotton blended yarns Fisseha Wubneh Asmare a,c,*, Xiaodong Liu a, Guanfang Qiao d, Ruixia Li a,b, K. Murugesh Babu c",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-059.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol11/Valorising-bamboo-leaves-for-climate-smart-livestock-product_2025_Advances-i.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Valorising bamboo leaves for climate-smart livestock production: Nutritional profile, emission reduction, and farmer adoption in Ghana transitional zones Advances in Bamboo Science",
+   "medida": {
+    "M": 255,
+    "P": 23,
+    "R": 26,
+    "D": 2
+   },
+   "paginas": 15,
+   "sha256": "3d2e8f0e8c944c8a4c5add8b6d38b473e1b05518d10bdc5b9ab20808b25a8258",
+   "bytes": 6349363,
+   "paginas_pdf": 15,
+   "eixos": {},
+   "alheio": 15,
+   "cabeca": "Valorising bamboo leaves for climate-smart livestock production: Nutritional profile, emission reduction, and farmer adoption in Ghana’s transitional zones Prin",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-061.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Assessment-of-nutritional-enhancement-through-food-to-food-fo_2025_Advances-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Assessment of nutritional enhancement through food-to-food fortification: Freeze-dried bamboo shoot powder as a natural mineral fortifier in functional foods Advances in Bamboo Science",
+   "medida": {
+    "M": 139,
+    "P": 6,
+    "R": 11,
+    "D": 0
+   },
+   "paginas": 9,
+   "sha256": "a92d79aa05b601d7da2c9038c931105875e0275af82b93eac017e74863169a25",
+   "bytes": 2059279,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 12,
+   "cabeca": "Assessment of nutritional enhancement through food-to-food fortification: Freeze-dried bamboo shoot powder as a natural mineral fortifier in functional foods Oi",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-069.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Harnessing-the-potentials-of-bamboo-as-a-sustainable-f_2025_Advances-in-Bamb.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Harnessing the potentials of bamboo as a sustainable feedstock for bioenergy production Advances in Bamboo Science",
+   "medida": {
+    "M": 420,
+    "P": 0,
+    "R": 13,
+    "D": 5
+   },
+   "paginas": 15,
+   "sha256": "209c161edfcfb5ae64ca2843fbc6b2ae74064a878ac7df088c450d101a513300",
+   "bytes": 3000128,
+   "paginas_pdf": 15,
+   "eixos": {},
+   "alheio": 10,
+   "cabeca": "Review Harnessing the potentials of bamboo as a sustainable feedstock for bioenergy production Omojola Awogbemi *,1 , Dawood A. Desai 2 Department of Mechanical",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-070.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Industrial-transfer-and-total-factor-productivity-impro_2025_Advances-in-Bam.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Industrial transfer and total factor productivity improvement of the bamboo industry in China Advances in Bamboo Science",
+   "medida": {
+    "M": 281,
+    "P": 0,
+    "R": 1,
+    "D": 2
+   },
+   "paginas": 11,
+   "sha256": "95f5d378e43b05eafab30c5c7d912b8b1db80550f22877647b810441082ea3bf",
+   "bytes": 1443092,
+   "paginas_pdf": 11,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Industrial transfer and total factor productivity improvement of the bamboo industry in China Qiang Liu a,b,* , Shijia Ying b , Tingting Xia b, Weiguang Wu a,b,",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-071.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Influence-of-dry-etching-plasma-treatment-energy-on-the-Y_2025_Advances-in-B.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Influence of dry etching plasma treatment energy on the Young s modulus and surface appearance of bamboo fibres Advances in Bamboo Science",
+   "medida": {
+    "M": 29,
+    "P": 0,
+    "R": 3,
+    "D": 2
+   },
+   "paginas": 5,
+   "sha256": "81a763946e9cb05e0402a46ebbb4ea47f36b4f884ac4162fab78720abbdd1e47",
+   "bytes": 5296480,
+   "paginas_pdf": 5,
+   "eixos": {},
+   "alheio": 1,
+   "cabeca": "Influence of dry etching plasma treatment energy on the Young’s modulus and surface appearance of bamboo fibres S. Mosquera G a,*, A. Mari˜no C b, P. Luna T c a",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-075.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Nutritional-evaluation-of-bamboo-leaf-based-pellets-fo_2025_Advances-in-Bamb.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Nutritional evaluation of bamboo leaf-based pellets for livestock in northeastern India Advances in Bamboo Science",
+   "medida": {
+    "M": 82,
+    "P": 21,
+    "R": 3,
+    "D": 0
+   },
+   "paginas": 8,
+   "sha256": "378c5610c41a891bd7bbd4664b30d605a203156cd89aed4cd90955ed82dfabf2",
+   "bytes": 1655699,
+   "paginas_pdf": 8,
+   "eixos": {
+    "limite_ambiental": 1
+   },
+   "alheio": 11,
+   "cabeca": "Nutritional evaluation of bamboo leaf-based pellets for livestock in northeastern India S. Krishnamoorthi a, M.P. Divya b,*, R. Ravi c, V. George Jenner d, M. R",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-078.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Phytic-acid-based-superhydrophobic-coating-endows-bamboo-_2025_Advances-in-B.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Phytic acid-based superhydrophobic coating endows bamboo with excellent water and mildew repellent properties Advances in Bamboo Science",
+   "medida": {
+    "M": 260,
+    "P": 3,
+    "R": 10,
+    "D": 7
+   },
+   "paginas": 11,
+   "sha256": "90271a5dabef7aafa4670edcaaab8608362d792acd12330ec0c7906244defb63",
+   "bytes": 14488184,
+   "paginas_pdf": 11,
+   "eixos": {},
+   "alheio": 3,
+   "cabeca": "Phytic acid-based superhydrophobic coating endows bamboo with excellent water and mildew repellent properties Haonan Ding a, Xiaolong Li a, Tiancheng Yuan a,b,c",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-081.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol12/Preparation-and-characterization-of-fluff-from-bamboo-as-_2025_Advances-in-B.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Preparation and characterization of fluff from bamboo as source of fibre for the production of hygiene products Advances in Bamboo Science",
+   "medida": {
+    "M": 141,
+    "P": 4,
+    "R": 90,
+    "D": 0
+   },
+   "paginas": 7,
+   "sha256": "70334ecebe882430edb6b74c5409a3ec802cb45dc60c196869c9d661edc28b2f",
+   "bytes": 4748803,
+   "paginas_pdf": 7,
+   "eixos": {
+    "limite_ambiental": 7
+   },
+   "alheio": 0,
+   "cabeca": "Preparation and characterization of fluff from bamboo as source of fibre for the production of hygiene products Gunjan Dhiman , Arvind Sharma * , Deepak Sharma ",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: limite_ambiental"
+  },
+  {
+   "nome": "BAM-083.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Study-on-the-properties-of-activated-carbon-based-on-ac_2025_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Study on the properties of activated carbon based on activation process and NaOH modification Advances in Bamboo Science",
+   "medida": {
+    "M": 123,
+    "P": 52,
+    "R": 3,
+    "D": 1
+   },
+   "paginas": 9,
+   "sha256": "27377a630454c9a49850d5282d10be7ebad526fde18cbb07c9e65ebc7a2c172c",
+   "bytes": 4361213,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 12,
+   "cabeca": "Study on the properties of activated carbon based on activation process and NaOH modification Yishan Chen a,1, Huayu Tian a,1, Tao Lin a, Yipeng Liang a, Enfu W",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-091.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol13/Ecological-restoration-of-fragile-Eastern-Himalayan-lan_2025_Advances-in-Bam.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Ecological restoration of fragile Eastern Himalayan landscapes through bamboo bioengineering Advances in Bamboo Science",
+   "medida": {
+    "M": 276,
+    "P": 0,
+    "R": 4,
+    "D": 2
+   },
+   "paginas": 15,
+   "sha256": "41b5c91bdca6581eb2abe472937008cbab2172d45508b96e37e628bef2bebd3d",
+   "bytes": 4622315,
+   "paginas_pdf": 15,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Review Ecological restoration of fragile Eastern Himalayan landscapes through bamboo bioengineering Lumgailu Panmei a,1 , Thiru Selvan a,*,2 , Jayaraman Durai b",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-093.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Genome-wide-identification-and-expression-analysis-of-ZIP-gene_2025_Advances.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Genome-wide identification and expression analysis of ZIP gene family reveal its potential functions in rapid shoot growth in Moso bamboo Phyllostachys edulis ere) J.Houz.) Advances in Bamboo Science",
+   "medida": {
+    "M": 105,
+    "P": 0,
+    "R": 6,
+    "D": 6
+   },
+   "paginas": 14,
+   "sha256": "b1cc8b41cec905e1530371ccc6c0e7d618316f2c48d57f81a2c8d11ffd085b90",
+   "bytes": 6146292,
+   "paginas_pdf": 14,
+   "eixos": {
+    "limite_ambiental": 1,
+    "insumo_conservante": 1
+   },
+   "alheio": 6,
+   "cabeca": "Genome-wide identification and expression analysis of ZIP gene family reveal its potential functions in rapid shoot growth in Moso bamboo (Phyllostachys edulis ",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-095.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol13/Micropropagation-of-Bambusa-balcooa-Roxb---Insights--chall_2025_Advances-in-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Micropropagation of Bambusa balcooa Roxb.: Insights, challenges and sustainable approaches in cultivating this green gold Advances in Bamboo Science",
+   "medida": {
+    "M": 200,
+    "P": 3,
+    "R": 216,
+    "D": 0
+   },
+   "paginas": 13,
+   "sha256": "5bdcd095b915b95676b7e6dbc6f8545aa9cbe2a253b032121092d2139b67d777",
+   "bytes": 5589111,
+   "paginas_pdf": 13,
+   "eixos": {},
+   "alheio": 3,
+   "cabeca": "Review Micropropagation of Bambusa balcooa Roxb.: Insights, challenges and sustainable approaches in cultivating this green gold SP Jeyachitra , Srijita Ganguly",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-098.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol13/Synthesis-and-characterization-of-magnetic-molecularly-impri_2025_Advances-i.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Synthesis and characterization of magnetic molecularly imprinted polymers and application to the direct extraction of flavonoids from bamboo leaves Advances in Bamboo Science",
+   "medida": {
+    "M": 70,
+    "P": 2,
+    "R": 5,
+    "D": 6
+   },
+   "paginas": 11,
+   "sha256": "5b6323de6df9c08f5a03ea2b50e95134f255edcfabe38718d3cde9cbea726392",
+   "bytes": 4880632,
+   "paginas_pdf": 11,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 6,
+   "cabeca": "Synthesis and characterization of magnetic molecularly imprinted polymers and application to the direct extraction of flavonoids from bamboo leaves Danyang Liu ",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-100.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Bamboo-as-a-sustainable-alternative-construction-ma_2026_Advances-in-Bamboo-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Bamboo as a sustainable alternative construction material: A review Advances in Bamboo Science",
+   "medida": {
+    "M": 409,
+    "P": 10,
+    "R": 6,
+    "D": 5
+   },
+   "paginas": 12,
+   "sha256": "72e75ceb5ca722287b9e2f3b20ce9f09975f795c81038c4e5fd0f9a6c95d9655",
+   "bytes": 8054088,
+   "paginas_pdf": 12,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Review Bamboo as a sustainable alternative construction material: A review Wonder Salami Davor a,b,1,* , Lucas Nana Wiredu Damoah a , Benjamin Agyei-Tuffour a a",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-101.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Bamboo-biomass-derived-biochar-for-advanced-water-treatment--_2026_Advances-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Bamboo biomass-derived biochar for advanced water treatment: A comprehensive review of synthesis routes and perspectives on the removal of emerging contaminants Advances in Bamboo Science",
+   "medida": {
+    "M": 246,
+    "P": 21,
+    "R": 8,
+    "D": 20
+   },
+   "paginas": 15,
+   "sha256": "5bf12edb0a6f86303c1437754b88ef89441d297d2d5f0bd2505154009f2c9d36",
+   "bytes": 4469776,
+   "paginas_pdf": 15,
+   "eixos": {},
+   "alheio": 8,
+   "cabeca": "Review Bamboo biomass-derived biochar for advanced water treatment: A comprehensive review of synthesis routes and perspectives on the removal of emerging conta",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-102.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Bamboo-leaves-as-alternative-feed-resource-for-livestoc_2026_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Bamboo leaves as alternative feed resource for livestock and poultry: A systematic review Advances in Bamboo Science",
+   "medida": {
+    "M": 434,
+    "P": 16,
+    "R": 5,
+    "D": 3
+   },
+   "paginas": 14,
+   "sha256": "8fa296afa7df1d19e766b4ca045b001fed766c9a5e3304bd2f4ed5eb97e11c18",
+   "bytes": 2762121,
+   "paginas_pdf": 14,
+   "eixos": {},
+   "alheio": 18,
+   "cabeca": "Review Bamboo leaves as alternative feed resource for livestock and poultry: A systematic review Prince Sasu a,* , Felicia Emmanuella Ellison a , Benjamin Adjei",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-105.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Comparative-iso-conversional-kinetics-of-raw-and-carbonized-_2026_Advances-i.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Comparative iso-conversional kinetics of raw and carbonized Dendrocalamus asper Schult.f.) Backer under inert and oxidative atmospheres Advances in Bamboo Science",
+   "medida": {
+    "M": 75,
+    "P": 0,
+    "R": 11,
+    "D": 4
+   },
+   "paginas": 22,
+   "sha256": "592787ee228904116341a82213b4910d860382bd1e662dd4bc5bc9d1f7805366",
+   "bytes": 6293186,
+   "paginas_pdf": 22,
+   "eixos": {},
+   "alheio": 1,
+   "cabeca": "Comparative iso-conversional kinetics of raw and carbonized Dendrocalamus asper (Schult. & Schult.f.) Backer under inert and oxidative atmospheres Celine Rose S",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-106.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Destructive-sampling-based-generalized-additive-model--GAM--_2026_Advances-i.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Destructive sampling-based generalized additive model (GAM) prediction Dendrocalamus asper Schult.f.) Backer root shoot ratios Advances in Bamboo Science",
+   "medida": {
+    "M": 78,
+    "P": 3,
+    "R": 0,
+    "D": 1
+   },
+   "paginas": 11,
+   "sha256": "414291bbf4ad02ca16d58d77cc9bbc4b199cd68915363a7e417cc114e8af9f01",
+   "bytes": 4898860,
+   "paginas_pdf": 11,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Destructive sampling-based generalized additive model (GAM) prediction of Dendrocalamus asper (Schult. & Schult.f.) Backer root–shoot ratios Edgar Allan C. Po C",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-109.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Effect-of-pyrolysis-temperature-on-the-properties-of-bamb_2026_Advances-in-B.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Effect of pyrolysis temperature on the properties of bamboo charcoal and its potential use in soil amendments Advances in Bamboo Science",
+   "medida": {
+    "M": 82,
+    "P": 0,
+    "R": 3,
+    "D": 2
+   },
+   "paginas": 9,
+   "sha256": "3e31fda11876889716e89d85d2ad0bfe6bfac985c4cb839a7e67faf54e0b03ed",
+   "bytes": 2966384,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Effect of pyrolysis temperature on the properties of bamboo charcoal and its potential use in soil amendments Doan Thi Thao a,b, Dang Duc Viet a,b, Masae Iwamot",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-110.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Efficient-extraction-of-polyphenols-from-bamboo-shoot-shell_2026_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Efficient extraction of polyphenols from bamboo shoot shells using deep eutectic solvents under optimized ultrasound-assisted conditions Advances in Bamboo Science",
+   "medida": {
+    "M": 59,
+    "P": 1,
+    "R": 6,
+    "D": 5
+   },
+   "paginas": 12,
+   "sha256": "5b430e204f5c2c03be51ed7e138ad20a538e7abf2c8b7ff118d9f2c313d6b515",
+   "bytes": 4342075,
+   "paginas_pdf": 12,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 10,
+   "cabeca": "Efficient extraction of polyphenols from bamboo shoot shells using deep eutectic solvents under optimized ultrasound-assisted conditions Xinyuan Dong a,b, Hengz",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-113.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Impacts-of-multiple-recycling-on-bamboo-flour-thermoplasti_2026_Advances-in-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Impacts of multiple recycling on bamboo flour thermoplastic polyurethane composite filaments used in 3D printing applications Advances in Bamboo Science",
+   "medida": {
+    "M": 68,
+    "P": 0,
+    "R": 12,
+    "D": 3
+   },
+   "paginas": 9,
+   "sha256": "53a96463feae478700b867bc9daa7966c5242d0b8c7b12bbaa0dae2ef614d048",
+   "bytes": 4301522,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 3,
+   "cabeca": "Impacts of multiple recycling on bamboo flour–thermoplastic polyurethane composite filaments used in 3D printing applications Yu-Chen Chien , Jyh-Horng Wu , Chi",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-115.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Mechanical-behaviour-of-bamboo-slat-structural-_2026_Advances-in-Bamboo-Scie.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Mechanical behaviour of bamboo slat structural beams Advances in Bamboo Science",
+   "medida": {
+    "M": 172,
+    "P": 4,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 14,
+   "sha256": "15b501b99a0dd333c56d3d04fc23c227fb54f1b5466c51e5379d4eaee045d787",
+   "bytes": 30187838,
+   "paginas_pdf": 14,
+   "eixos": {},
+   "alheio": 2,
+   "cabeca": "Mechanical behaviour of bamboo slat structural beams Pedro Queiroz de Freitas Vasconcelos a, Sidnei Paciornik b , Fl´avio de Andrade Silva a,* a Department of C",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-117.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol15/Sustainable-bamboo-plastic-composites-from-upcycled-chopstick_2026_Advances-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Sustainable bamboo plastic composites from upcycled chopsticks and post-consumer polypropylene: Effect of feedstock origin on interfacial adhesion and properties Advances in Bamboo Science",
+   "medida": {
+    "M": 186,
+    "P": 1,
+    "R": 19,
+    "D": 2
+   },
+   "paginas": 13,
+   "sha256": "9d0b45383a930b7166b9d0765785e2d68fed9ae5427e8df06ac86006f934b34d",
+   "bytes": 10492510,
+   "paginas_pdf": 13,
+   "eixos": {},
+   "alheio": 1,
+   "cabeca": "Sustainable bamboo–plastic composites from upcycled chopsticks and post-consumer polypropylene: Effect of feedstock origin on interfacial adhesion and propertie",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-126.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Genome-wide-identification-and-expression-analysis-reveal-pot_2026_Advances-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Genome-wide identification and expression analysis reveal potential functions of the MTP gene family in Moso bamboo ( Phyllostachys edulis ere) J.Houz.) Advances in Bamboo Science",
+   "medida": {
+    "M": 109,
+    "P": 0,
+    "R": 0,
+    "D": 16
+   },
+   "paginas": 15,
+   "sha256": "4f319ec96026f04c2ac3200c9d281fdc96597d03c14dedf93043a05bb29deebe",
+   "bytes": 13555230,
+   "paginas_pdf": 15,
+   "eixos": {
+    "toxicologia": 1,
+    "insumo_conservante": 1
+   },
+   "alheio": 2,
+   "cabeca": "Genome-wide identification and expression analysis reveal potential functions of the MTP gene family in Moso bamboo (Phyllostachys edulis (Carri`ere) J.Houz.) S",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: insumo_conservante, toxicologia"
+  },
+  {
+   "nome": "BAM-127.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol16/Harnessing-the-potential-of-bamboo-for-sustainable-livel_2026_Advances-in-Ba.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Harnessing the potential of bamboo for sustainable livelihoods in Sub-Saharan Africa: A meta-synthesis Advances in Bamboo Science",
+   "medida": {
+    "M": 362,
+    "P": 1,
+    "R": 0,
+    "D": 2
+   },
+   "paginas": 14,
+   "sha256": "dfe2276eb8a454b430e014d15c22d4bc86e8a21b001167b9cc1a0b4bf978efa3",
+   "bytes": 1320011,
+   "paginas_pdf": 14,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Review Harnessing the potential of bamboo for sustainable livelihoods in Sub-Saharan Africa: A meta-synthesis Rusha Begna Wakweya Ethiopian Forestry Development",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-131.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol16/Recent-advances-in-the-synthesis-and-application-of-bamboo-_2026_Advances-in.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Recent advances in the synthesis and application of bamboo-based carbonaceous materials for environmental remediation: A review Advances in Bamboo Science",
+   "medida": {
+    "M": 240,
+    "P": 9,
+    "R": 6,
+    "D": 8
+   },
+   "paginas": 16,
+   "sha256": "787c1a7e54d6f977d97941f0c23b912cf2059f667a4aa2d5ec1e08866ec6da00",
+   "bytes": 7211502,
+   "paginas_pdf": 16,
+   "eixos": {},
+   "alheio": 4,
+   "cabeca": "Review Recent advances in the synthesis and application of bamboo-based carbonaceous materials for environmental remediation: A review Kevin Nzyoki a , Deffler ",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-133.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol2/Assessment-of-physical--mechanical--and-chemical-properties_2023_Advances-in.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Advances in Bamboo Science Assessment of physical, mechanical, and chemical properties of Dendrocalamus asper bamboo after application of wetting and drying cycles",
+   "medida": {
+    "M": 147,
+    "P": 6,
+    "R": 45,
+    "D": 2
+   },
+   "paginas": 11,
+   "sha256": "6dac21a808fa66f7553d058df8e47a9aaa14607f5636127bfedf8fd5395b8964",
+   "bytes": 7588968,
+   "paginas_pdf": 11,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 2 (2023) 100014 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-136.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol2/Potential-application-and-regeneration-of-bamboo-biocha_2023_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Advances in Bamboo Science Potential application and regeneration of bamboo biochar for wastewater treatment:",
+   "medida": {
+    "M": 147,
+    "P": 15,
+    "R": 1,
+    "D": 3
+   },
+   "paginas": 8,
+   "sha256": "dd1d64ee33f212f90f0fe7388cac7fb428adba9de103706950e45a43c800c9a9",
+   "bytes": 1423280,
+   "paginas_pdf": 8,
+   "eixos": {},
+   "alheio": 11,
+   "cabeca": "Advances in Bamboo Science 2 (2023) 100012 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-137.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol2/RETRACTED--Thermal-treatment-of-bamboo-with-flame--infl_2023_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "RETRACTED",
+   "medida": {
+    "M": 93,
+    "P": 5,
+    "R": 3,
+    "D": 1
+   },
+   "paginas": 11,
+   "sha256": "f56c3e955cb42d691543abe92f1fb75a1cc3b1add0fbf8a3c80c21c09164c8fa",
+   "bytes": 8194277,
+   "paginas_pdf": 11,
+   "eixos": {
+    "norma": 1
+   },
+   "alheio": 1,
+   "cabeca": "Advances in Bamboo Science 2 (2023) 100015 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: norma"
+  },
+  {
+   "nome": "BAM-142.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol3/In-vitro-cloning-of-Bambusa-vulgaris-Schrad--ex-J--C--Wendl_2023_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Advances in Bamboo Science cloning of Bambusa vulgaris Schrad. ex J. C. Wendl.: Effect of culture systems, sucrose and activated charcoal supplementation",
+   "medida": {
+    "M": 96,
+    "P": 0,
+    "R": 1,
+    "D": 3
+   },
+   "paginas": 9,
+   "sha256": "bf57254ff2be45fc942562f6014d6201ddf7ae591a65ccfec45289c0d115b3ff",
+   "bytes": 4659012,
+   "paginas_pdf": 9,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 3,
+   "cabeca": "Advances in Bamboo Science 3 (2023) 100024 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-143.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Investigating-the-tensile-and-flexural-strength-of-sunflowe_2023_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Advances in Bamboo Science Investigating the tensile and flexural strength of sunflower oil treated Ethiopian Highland bamboo fibre reinforced polyester composites",
+   "medida": {
+    "M": 180,
+    "P": 2,
+    "R": 51,
+    "D": 5
+   },
+   "paginas": 13,
+   "sha256": "5b8c9a1d8d750a6ba2adbb4b5e90ddec36132822298a35bfb97ffc5738831eb9",
+   "bytes": 10074708,
+   "paginas_pdf": 13,
+   "eixos": {},
+   "alheio": 3,
+   "cabeca": "Advances in Bamboo Science 3 (2023) 100021 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-146.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Perception-of-artisans-towards-bamboo-preservation-for-_2023_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Advances in Bamboo Science Perception of artisans towards bamboo preservation for improved product durability in Uganda",
+   "medida": {
+    "M": 207,
+    "P": 34,
+    "R": 8,
+    "D": 12
+   },
+   "paginas": 7,
+   "sha256": "067c191047d7a12f3d81e109f83f7dd0573b58488d0b45b86fbea333ccb50ce1",
+   "bytes": 2965945,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "BAM-147.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Structural-bamboo-composites--A-review-of-processing--fa_2023_Advances-in-Ba.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Advances in Bamboo Science Structural bamboo composites: A review of processing, factors affecting properties and recent advances",
+   "medida": {
+    "M": 475,
+    "P": 28,
+    "R": 26,
+    "D": 6
+   },
+   "paginas": 16,
+   "sha256": "7adf72aced35e14311741285dc3847e7a783e3cc24d651aaa686327309323dd0",
+   "bytes": 4744290,
+   "paginas_pdf": 16,
+   "eixos": {},
+   "alheio": 5,
+   "cabeca": "Advances in Bamboo Science 3 (2023) 100026 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-149.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol4/Allelopathic-effects-of-Oldeania-alpina--K--Schum---Stapleto_2023_Advances-i.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Allelopathic effects of Oldeania alpina (K. Schum.) Stapleton leaf aqueous extract on seed germination and initial seedling growth of two selected crops Advances in Bamboo Science",
+   "medida": {
+    "M": 42,
+    "P": 9,
+    "R": 5,
+    "D": 3
+   },
+   "paginas": 6,
+   "sha256": "63e1ea84716c8508453fa7bcae7c68c1352bf6bdb79e1eb689f9673b318eac13",
+   "bytes": 704467,
+   "paginas_pdf": 6,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 4 (2023) 100034 Available online 1 July 2023 2773-1391/© 2023 The Authors. Published by Elsevier B.V. This is an open access article ",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "BAM-150.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol4/Bamboo-forests-in-Nepal--Status--distribution--research-_2023_Advances-in-Ba.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Advances in Bamboo Science Bamboo forests in Nepal: Status, distribution, research trends and contribution to local livelihoods",
+   "medida": {
+    "M": 443,
+    "P": 5,
+    "R": 3,
+    "D": 2
+   },
+   "paginas": 11,
+   "sha256": "9e0e840f5f0e0e3267fdc5d87b576f873c760eb74628d4f91ba78652fbc7676c",
+   "bytes": 4035989,
+   "paginas_pdf": 11,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 4 (2023) 100027 Contents lists available at ScienceDirect Advances in Bamboo Science journal homepage: www.journals.elsevier.com/adva",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-161.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Advances-in-engineered-bamboo-processing--Material-c_2023_Advances-in-Bamboo.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Advances in engineered bamboo processing: Material conversion and structure Advances in Bamboo Science",
+   "medida": {
+    "M": 577,
+    "P": 3,
+    "R": 21,
+    "D": 0
+   },
+   "paginas": 15,
+   "sha256": "e38adf88fd1f62708148ee298faaac127bb86bfd5ee23f688d4c05faa02c351e",
+   "bytes": 9743636,
+   "paginas_pdf": 15,
+   "eixos": {},
+   "alheio": 2,
+   "cabeca": "Advances in Bamboo Science 5 (2023) 100045 Available online 26 September 2023 2773-1391/© 2023 The Authors. Published by Elsevier B.V. This is an open access ar",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-168.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Influence-of-the-outer-skin-on-the-flexural-properties-and_2023_Advances-in-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Influence of the outer skin on the flexural properties and thermal conductivity of densified Dendrocalamus asper Advances in Bamboo Science",
+   "medida": {
+    "M": 134,
+    "P": 0,
+    "R": 2,
+    "D": 2
+   },
+   "paginas": 9,
+   "sha256": "741eaffad718b56550c91c8b347efc4a2699305828d801e4b92dc57b438d71c4",
+   "bytes": 11528235,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 5 (2023) 100041 Available online 9 August 2023 2773-1391/© 2023 The Authors. Published by Elsevier B.V. This is an open access articl",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-169.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Physical--mechanical--chemical--and-durability-assessme_2023_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Physical, mechanical, chemical, and durability assessment of water leaching treatment of bamboo Advances in Bamboo Science",
+   "medida": {
+    "M": 208,
+    "P": 7,
+    "R": 39,
+    "D": 2
+   },
+   "paginas": 10,
+   "sha256": "bbbcf6b5c60d63cf5d2defe72601698fc4a1690eb9f7e6e97908b838cf3fbaa0",
+   "bytes": 8565987,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "BAM-177.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol6/Bamboo-mediated-green-synthesis-of-silver-nanoparticles-A-_2024_Advances-in-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Bamboo mediated green synthesis of silver nanoparticles-A new approach towards utilization of an underutilized plant Advances in Bamboo Science",
+   "medida": {
+    "M": 182,
+    "P": 5,
+    "R": 1,
+    "D": 0
+   },
+   "paginas": 8,
+   "sha256": "0a286997162f14f7457f1d1afa7ae5715df2f238c7a9015900c406f710ba209a",
+   "bytes": 2846330,
+   "paginas_pdf": 8,
+   "eixos": {},
+   "alheio": 9,
+   "cabeca": "Advances in Bamboo Science 6 (2024) 100061 Available online 12 February 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access a",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-178.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol6/Chemical-composition-and-solubility-properties-of-Bambus_2024_Advances-in-Ba.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Chemical composition and solubility properties of Bambusa bambos different ages and height positions Advances in Bamboo Science",
+   "medida": {
+    "M": 120,
+    "P": 3,
+    "R": 1,
+    "D": 1
+   },
+   "paginas": 5,
+   "sha256": "7534aca6783e67d24b6099c8566787aff7517b657f29883b4c248729cfb54f5a",
+   "bytes": 793981,
+   "paginas_pdf": 5,
+   "eixos": {
+    "norma": 1
+   },
+   "alheio": 1,
+   "cabeca": "Advances in Bamboo Science 6 (2024) 100062 Available online 12 February 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access a",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: norma"
+  },
+  {
+   "nome": "BAM-182.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Studies-on-microwave-vacuum-drying-of-round-Bambu_2024_Advances-in-Bamboo-Sc.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Studies on microwave vacuum drying of round Bambusa tulda Advances in Bamboo Science",
+   "medida": {
+    "M": 111,
+    "P": 2,
+    "R": 0,
+    "D": 16
+   },
+   "paginas": 9,
+   "sha256": "815d52b6148c47f7caf47a0bb43c7f2c1114ee5c73d374928a8e10ce4697f968",
+   "bytes": 5865284,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 6 (2024) 100053 Available online 9 December 2023 2773-1391/© 2023 The Author(s). Published by Elsevier B.V. This is an open access ar",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-183.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol6/The-chemical-composition-of-Savannah-bamboo--Oxytenanthera-ab_2024_Advances-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "The chemical composition of Savannah bamboo ( Oxytenanthera abyssinica vinegar at varying pyrolysis temperatures and its termiticidal activity against wood-feeding termites Advances in Bamboo Science",
+   "medida": {
+    "M": 115,
+    "P": 13,
+    "R": 18,
+    "D": 2
+   },
+   "paginas": 7,
+   "sha256": "9418b87b31b1d275608b39d321770101daf42c9e06cab7ff794809f4cad66a32",
+   "bytes": 3827083,
+   "paginas_pdf": 7,
+   "eixos": {
+    "limite_ambiental": 1,
+    "agente_biologico": 3,
+    "insumo_conservante": 3
+   },
+   "alheio": 1,
+   "cabeca": "Advances in Bamboo Science 6 (2024) 100063 Available online 15 February 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access a",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: agente_biologico, insumo_conservante, limite_ambiental"
+  },
+  {
+   "nome": "BAM-184.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/The-use-of-a-bamboo-reinforced-concrete-foundation-for-a-_2024_Advances-in-B.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "The use of a bamboo reinforced concrete foundation for a simple environmentally friendly house in Indonesia Advances in Bamboo Science",
+   "medida": {
+    "M": 121,
+    "P": 0,
+    "R": 0,
+    "D": 2
+   },
+   "paginas": 7,
+   "sha256": "84bfba940684b31eceab9521b059b397296bf2160c0da1f77aacdded57780949",
+   "bytes": 6544991,
+   "paginas_pdf": 7,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 6 (2024) 100056 Available online 12 January 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access ar",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-187.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol7/Bamboo-fibre--A-sustainable-solution-for-textile-m_2024_Advances-in-Bamboo-S.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Bamboo fibre: A sustainable solution for textile manufacturing Advances in Bamboo Science",
+   "medida": {
+    "M": 348,
+    "P": 3,
+    "R": 10,
+    "D": 1
+   },
+   "paginas": 9,
+   "sha256": "8cf4fddafa45013ddc3d273f926a1136a602a62bbfeae0a4caf1d1ed3565882a",
+   "bytes": 2563586,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 2,
+   "cabeca": "Advances in Bamboo Science 7 (2024) 100088 Available online 14 May 2024 2773-1391/© 2024 The Author. Published by Elsevier B.V. This is an open access article u",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-190.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol7/Bambusicolous-endophytic-fungi--A-systematic-review-wi_2024_Advances-in-Bamb.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Bambusicolous endophytic fungi: A systematic review with an emphasis related on India Advances in Bamboo Science",
+   "medida": {
+    "M": 134,
+    "P": 0,
+    "R": 0,
+    "D": 2
+   },
+   "paginas": 6,
+   "sha256": "b2f1df13a795e66cbdbb22a991f5cfdd982752c67d00dc9491956f0d75690249",
+   "bytes": 729871,
+   "paginas_pdf": 6,
+   "eixos": {
+    "agente_biologico": 2
+   },
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 7 (2024) 100065 Available online 20 February 2024 2773-1391/© 2024 The Authors. Published by Elsevier B.V. This is an open access art",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: agente_biologico"
+  },
+  {
+   "nome": "BAM-195.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Dimensional-stability-and-mechanical-strength-of-thermally-_2024_Advances-in.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Dimensional stability and mechanical strength of thermally modified giant Dendrocalamus asper (Schult.) Backer] using steam and oil Advances in Bamboo Science",
+   "medida": {
+    "M": 170,
+    "P": 1,
+    "R": 6,
+    "D": 3
+   },
+   "paginas": 11,
+   "sha256": "0104660477134d3ed744eee994801cb05ca2cd8e28084b3caa5a8e661483195d",
+   "bytes": 7005484,
+   "paginas_pdf": 11,
+   "eixos": {
+    "norma": 1
+   },
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 7 (2024) 100081 Available online 21 April 2024 2773-1391/© 2024 The Authors. Published by Elsevier B.V. This is an open access articl",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: norma"
+  },
+  {
+   "nome": "BAM-196.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol7/Efficacy-of-Pongamia-pinnata-seed-oil-as-a-fumigant-in-red_2024_Advances-in-.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Efficacy of Pongamia pinnata seed oil as a fumigant in reducing surface infestation by sapstain and mould fungi in bamboo Advances in Bamboo Science",
+   "medida": {
+    "M": 95,
+    "P": 17,
+    "R": 0,
+    "D": 14
+   },
+   "paginas": 8,
+   "sha256": "99ee85815de6febb04fe65fcb8e297eefcaa1de9fdc1bca1a99ae3da3da21dd7",
+   "bytes": 5303010,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "BAM-197.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol7/Evaluating-maternal-toxicity-induced-by-aqueous-extract-of-Ba_2024_Advances-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Evaluating maternal toxicity induced by aqueous extract of shoot through biochemical, hematological, and histopathological assessment in pregnant Wistar rats Advances in Bamboo Science",
+   "medida": {
+    "M": 43,
+    "P": 0,
+    "R": 2,
+    "D": 8
+   },
+   "paginas": 10,
+   "sha256": "b18744396e0b754dc8a9757a37a6ba13d96ed3fcca94f06226d858bd9fb3beca",
+   "bytes": 8134552,
+   "paginas_pdf": 10,
+   "eixos": {
+    "toxicologia": 8,
+    "insumo_conservante": 1
+   },
+   "alheio": 1,
+   "cabeca": "Advances in Bamboo Science 7 (2024) 100074 Available online 19 March 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access arti",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: insumo_conservante, toxicologia"
+  },
+  {
+   "nome": "BAM-203.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol7/Investigation-and-application-of-different-extraction-tec_2024_Advances-in-B.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Investigation and application of different extraction techniques for the production of finer bamboo fibres Advances in Bamboo Science",
+   "medida": {
+    "M": 277,
+    "P": 1,
+    "R": 7,
+    "D": 4
+   },
+   "paginas": 14,
+   "sha256": "e8e6e9024bb638c86968b1c6b129b7f4c1e52c53ae2dcde30b7ebe9ec87ac0b7",
+   "bytes": 2631051,
+   "paginas_pdf": 14,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 7 (2024) 100070 Available online 12 March 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access arti",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-204.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Microwave-vacuum-and-conventional-drying-characteristi_2024_Advances-in-Bamb.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Microwave vacuum and conventional drying characteristics of round Dendrocalamus asper Advances in Bamboo Science",
+   "medida": {
+    "M": 148,
+    "P": 0,
+    "R": 0,
+    "D": 26
+   },
+   "paginas": 8,
+   "sha256": "bba70b6d159bb35e84f9189f4dddd9385a8d510c489c9cc8d6caf53e1e921063",
+   "bytes": 3879833,
+   "paginas_pdf": 8,
+   "eixos": {
+    "limite_ambiental": 1
+   },
+   "alheio": 0,
+   "cabeca": "Advances in Bamboo Science 7 (2024) 100064 Available online 20 February 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access a",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: limite_ambiental"
+  },
+  {
+   "nome": "BAM-209.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol7/Valorization-of-bamboo-charcoal-as-a-low-cost-adsorbent-_2024_Advances-in-Ba.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Valorization of bamboo charcoal as a low-cost adsorbent for waste water treatment: A mini review Advances in Bamboo Science",
+   "medida": {
+    "M": 72,
+    "P": 4,
+    "R": 7,
+    "D": 3
+   },
+   "paginas": 7,
+   "sha256": "ad73670ce9402603d11a31faef3704607d39000317c4abec1544f667059c18bc",
+   "bytes": 1502628,
+   "paginas_pdf": 7,
+   "eixos": {},
+   "alheio": 3,
+   "cabeca": "Advances in Bamboo Science 7 (2024) 100067 Available online 1 March 2024 2773-1391/© 2024 The Authors. Published by Elsevier B.V. This is an open access article",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-214.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Development-of-bamboo-reinforced-cement-bonded-par_2024_Advances-in-Bamboo-S.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Development of bamboo reinforced cement bonded particle board Advances in Bamboo Science",
+   "medida": {
+    "M": 118,
+    "P": 6,
+    "R": 15,
+    "D": 0
+   },
+   "paginas": 6,
+   "sha256": "b72a480cd43c203079ea2ea6f3be87fa0d7c892546cea0e5da905494d2064aeb",
+   "bytes": 2876127,
+   "paginas_pdf": 6,
+   "eixos": {},
+   "alheio": 4,
+   "cabeca": "Review Development of bamboo reinforced cement bonded particle board Manish Ranjan *, Pradeep Kr. Kushwaha, Anand Nandanwar, Vinod Kr. Upadhyay Institute of Woo",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-216.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol8/Fortification-of-noodles-with-processed-bamboo-shoots--Evalu_2024_Advances-i.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Fortification of noodles with processed bamboo shoots: Evaluating the impact on nutritional composition, antioxidant activity and sensory characteristics Advances in Bamboo Science",
+   "medida": {
+    "M": 141,
+    "P": 0,
+    "R": 5,
+    "D": 9
+   },
+   "paginas": 9,
+   "sha256": "99e491b41f0f35f5ebd88c8dc12748b85f7286d64ccf3f3b8d0bc4094aff0ebc",
+   "bytes": 5480800,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 18,
+   "cabeca": "Advances in Bamboo Science 8 (2024) 100089 Available online 27 May 2024 2773-1391/© 2024 The Author(s). Published by Elsevier B.V. This is an open access articl",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-217.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Fungal-degradation-of-bamboo-treated-with-crude-lake-sa_2024_Advances-in-Bam.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Fungal degradation of bamboo treated with crude lake salt and a mixture of borax and boric acid Advances in Bamboo Science",
+   "medida": {
+    "M": 164,
+    "P": 83,
+    "R": 27,
+    "D": 20
+   },
+   "paginas": 8,
+   "sha256": "bcd65cb638348bb88016154735dc435f035a789df466e81f1aa4b359ef2d898e",
+   "bytes": 3791301,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "BAM-225.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol8/Solid-residues-after-gasification-of-agricultural-residue_2024_Advances-in-B.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Solid residues after gasification of agricultural residues as scalable and economical CO adsorption materials Advances in Bamboo Science",
+   "medida": {
+    "M": 51,
+    "P": 0,
+    "R": 2,
+    "D": 2
+   },
+   "paginas": 9,
+   "sha256": "4accc45c1e85ca645649916329ca574f11a7e1dd675041f173b327961d866572",
+   "bytes": 7423660,
+   "paginas_pdf": 9,
+   "eixos": {
+    "limite_ambiental": 1
+   },
+   "alheio": 0,
+   "cabeca": "Solid residues after gasification of agricultural residues as scalable and economical CO2 adsorption materials Hong Nam Nguyen * University of Science and Techn",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: limite_ambiental"
+  },
+  {
+   "nome": "BAM-227.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/A-novel-dataset-for-green-bamboo-compressive-stren_2024_Advances-in-Bamboo-S.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "A novel dataset for green bamboo compressive strength analysis Advances in Bamboo Science",
+   "medida": {
+    "M": 177,
+    "P": 5,
+    "R": 4,
+    "D": 0
+   },
+   "paginas": 12,
+   "sha256": "43980c08bc73478c160312309871894868f267df8210e7973ba5757d21f0c9ce",
+   "bytes": 10061024,
+   "paginas_pdf": 12,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 0,
+   "cabeca": "A novel dataset for green bamboo compressive strength analysis Nitesh Thakur , Pudi Ramyasree , Mainak Mallik , Saurabh Dubey * National Institute of Technology",
+   "veredito": "MARGEM",
+   "motivo": "eixo unico: insumo_conservante"
+  },
+  {
+   "nome": "BAM-228.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol9/An-assessment-of-bamboo-charcoal-briquettes-derived-from_2024_Advances-in-Ba.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "An assessment of bamboo charcoal briquettes derived from the two main bamboo species in Ethiopia Advances in Bamboo Science",
+   "medida": {
+    "M": 177,
+    "P": 0,
+    "R": 2,
+    "D": 2
+   },
+   "paginas": 9,
+   "sha256": "8ccddc9463e2e82c59bc52904fa1b334c4a44813bca8b38748605a348c814ffd",
+   "bytes": 4905534,
+   "paginas_pdf": 9,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "An assessment of bamboo charcoal briquettes derived from the two main bamboo species in Ethiopia Tarun Kumar Lohani a,*, Yisehak Seboka b, Wondimagegn Bekele Bi",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-231.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol9/Exploring-the-mineral-content--nutritional--and-phytochemical-c_2024_Advance.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Exploring the mineral content, nutritional, and phytochemical composition of aqueous shoot extracts of bamboo for ethnopharmacological significance from the Niyamgiri hill range, Kalahandi, Odisha, India Advances in Bamb",
+   "medida": {
+    "M": 367,
+    "P": 7,
+    "R": 4,
+    "D": 2
+   },
+   "paginas": 15,
+   "sha256": "f02d645c3b94ab98650183e57c4afacd5ef66f1d5eb5ba35e85f31e1272bf2fd",
+   "bytes": 7594890,
+   "paginas_pdf": 15,
+   "eixos": {
+    "insumo_conservante": 1
+   },
+   "alheio": 11,
+   "cabeca": "Exploring the mineral content, nutritional, and phytochemical composition of aqueous shoot extracts of bamboo for ethnopharmacological significance from the Niy",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-236.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Moisture-ageing-effects-on-the-mechanical-performance-of-eco_2024_Advances-i.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Moisture ageing effects on the mechanical performance of eco-friendly sandwich panels made of aluminium skins, bamboo ring core and bio-based adhesives Advances in Bamboo Science",
+   "medida": {
+    "M": 127,
+    "P": 3,
+    "R": 3,
+    "D": 3
+   },
+   "paginas": 12,
+   "sha256": "b5e99303a6a20d0a70de5507f7d27ed721cc93b0fa8deeade34aa43f7abdf1aa",
+   "bytes": 8099236,
+   "paginas_pdf": 12,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "Moisture ageing effects on the mechanical performance of eco-friendly sandwich panels made of aluminium skins, bamboo ring core and bio-based adhesives Fl´avio ",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-239.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advances-bamboo-science-estrutural-20261202/original/Physico-mechanical-properties-and-decay-fungi-resistance-of-_2024_Advances-i.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FICHAR",
+   "titulo": "Physico-mechanical properties and decay fungi resistance of Dendrocalamus Bambusa spinosa thermally modified in spent engine oil medium Advances in Bamboo Science",
+   "medida": {
+    "M": 189,
+    "P": 14,
+    "R": 18,
+    "D": 1
+   },
+   "paginas": 10,
+   "sha256": "ae614fd058e6541d1190431fb019764d21fcbb5fc67116b1a63c9773ebb6e4ec",
+   "bytes": 4659937,
+   "veredito": "JA-FICHADA"
+  },
+  {
+   "nome": "BAM-240.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/Vol9/Variability-of-the-chemical-composition-of-Dendrocalamu_2024_Advances-in-Bam.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Variability of the chemical composition of Dendrocalamus giganteus relation to growth stage Advances in Bamboo Science",
+   "medida": {
+    "M": 129,
+    "P": 1,
+    "R": 0,
+    "D": 4
+   },
+   "paginas": 7,
+   "sha256": "3e2c99585c8d640be716fd70e40e89a8071e653111acc97c42b23632fb4d951d",
+   "bytes": 2767638,
+   "paginas_pdf": 7,
+   "eixos": {},
+   "alheio": 1,
+   "cabeca": "Variability of the chemical composition of Dendrocalamus giganteus in relation to growth stage Mohammad Jakir Hossain a,*, Rupak Kumar Ghosh a,*, Atanu Kumar Da",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-249.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Optimization-of-dyeing-conditions-for-bamboo-cotton-blended-f_2026_Advances-.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Optimization of dyeing conditions for bamboo-cotton blended fabrics: A study on temperature sensitivity, chemical and mechanical properties, and environmental performance Advances in Bamboo Science",
+   "medida": {
+    "M": 133,
+    "P": 0,
+    "R": 34,
+    "D": 2
+   },
+   "paginas": 10,
+   "sha256": "9d03297ddbf5ad37d2f871b8d98d10993238a68cb848e8e458a7d796c91b2561",
+   "bytes": 4554526,
+   "paginas_pdf": 10,
+   "eixos": {},
+   "alheio": 17,
+   "cabeca": "Optimization of dyeing conditions for bamboo-cotton blended fabrics: A study on temperature sensitivity, chemical and mechanical properties, and environmental p",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-250.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Preparation-of-bamboo-lignocellulose-based-hydrogels_2026_Advances-in-Bamboo.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Preparation of bamboo lignocellulose-based hydrogels dissolved in NaOH Advances in Bamboo Science",
+   "medida": {
+    "M": 38,
+    "P": 3,
+    "R": 22,
+    "D": 2
+   },
+   "paginas": 8,
+   "sha256": "dee3ab56a0de29b048a7c790d0681461c587df70d32d0bbcfb98bc809fbc3d10",
+   "bytes": 6035788,
+   "paginas_pdf": 8,
+   "eixos": {
+    "limite_ambiental": 1,
+    "toxicologia": 2
+   },
+   "alheio": 16,
+   "cabeca": "Preparation of bamboo lignocellulose-based hydrogels dissolved in NaOH Sa Rang Choi , Jung Myoung Lee * Department of Wood and Paper Science, Kyungpook National",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "BAM-251.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/advance-bamboo-science-collection/vol14/Reclamation-of-mature-Bambusa-bambos--L---Voss-culms-into_2026_Advances-in-B.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Reclamation of mature Bambusa bambos (L.) Voss culms into activated carbon for adsorptive removal of Bisphenol A Advances in Bamboo Science",
+   "medida": {
+    "M": 55,
+    "P": 0,
+    "R": 22,
+    "D": 8
+   },
+   "paginas": 10,
+   "sha256": "666e4afca8dcc7fbe3f1b6f632f036ec9479e32c819b062774b5373062058076",
+   "bytes": 7069741,
+   "paginas_pdf": 10,
+   "eixos": {},
+   "alheio": 2,
+   "cabeca": "Reclamation of mature Bambusa bambos (L.) Voss culms into activated carbon for adsorptive removal of Bisphenol A K. Deeksha , Louella Concepta Goveas * Nitte (D",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "plataforma-amazonia-regenerativa-v5.1-en.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/publicacoes-zenodo/plataforma-amazonia-regenerativa-v5.1-en.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Regenerative Amazon Platform v5.1: Architectural Model, Modular Biorefineries, and MRV Plataforma Amazônia Regenerativa v5.1 Plataforma Amazônia Regenerativa v5.1",
+   "medida": {
+    "M": 103,
+    "P": 16,
+    "R": 4,
+    "D": 0
+   },
+   "paginas": 29,
+   "sha256": "0636f3b147f175ee1e361a06765e322c4e3ca87caac517bdf41ec411c7c02170",
+   "bytes": 190944,
+   "paginas_pdf": 29,
+   "eixos": {
+    "contexto_brasil": 4
+   },
+   "alheio": 6,
+   "cabeca": "Regenerative Amazon Platform v5.1: Architectural Model, Modular Biorefineries, and MRV Fabio Takwara ORCID 0000-0001-8815-3885 Technical Memorial — Version 5.1,",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "plataforma-amazonia-regenerativa-v5.1.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/publicacoes-zenodo/plataforma-amazonia-regenerativa-v5.1.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "CONFLITO",
+   "titulo": "Plataforma Amazônia Regenerativa v5.1: Modelo Arquitetural, Biorre- finarias Modulares e MRV Plataforma Amazônia Regenerativa v5.1 Plataforma Amazônia Regenerativa v5.1",
+   "medida": {
+    "M": 103,
+    "P": 16,
+    "R": 4,
+    "D": 0
+   },
+   "paginas": 29,
+   "sha256": "6f439967f7738adca5e26f9e5ada14b9d11126f905076f2aba9751249afcf42e",
+   "bytes": 190595,
+   "paginas_pdf": 29,
+   "eixos": {
+    "contexto_brasil": 6
+   },
+   "alheio": 6,
+   "cabeca": "Plataforma Amazônia Regenerativa v5.1: Modelo Arquitetural, Biorre- finarias Modulares e MRV Fabio Takwara ORCID 0000-0001-8815-3885 Memorial Técnico-Autoral — ",
+   "veredito": "FORA-ASSUNTO",
+   "motivo": "assunto alheio predomina na pagina 1 e 2"
+  },
+  {
+   "nome": "rocha-2024-caderno-pedagogico-21-5.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/comparativo-mecanica-2026-11/rocha-2024-caderno-pedagogico-21-5.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Caracterização física e mecânica do bambu Guadua chacoensis segundo a ABNT NBR 16.828/2020 Physical and mechanical characterization of Guadua chacoensis bamboo according to ABNT NBR 16.828/2020 Caracterización chacoensis",
+   "medida": {
+    "M": 50,
+    "P": 0,
+    "R": 4,
+    "D": 2
+   },
+   "paginas": 27,
+   "sha256": "ae4bca2d97e149e5c383b762c70959c786b9d8186fa5493b7ef196b4148b4c62",
+   "bytes": 999036,
+   "paginas_pdf": 27,
+   "eixos": {
+    "norma": 10,
+    "insumo_conservante": 1,
+    "contexto_brasil": 3
+   },
+   "alheio": 0,
+   "cabeca": " REVISTA CADERNO PEDAGÓGICO – Studies Publicações Ltda. ISSN: 1983-0882 Page 1 REVISTA CADERNO PEDAGÓGICO – Studies Publicações e Editora Ltda., Curitiba, v.21,",
+   "veredito": "ENTRA",
+   "motivo": "serve a frente por: contexto_brasil, insumo_conservante, norma"
+  },
+  {
+   "nome": "rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Conrado de Souza Rodrigues Efeito da adição de cinza de casca de arroz no comportamento de compósitos cimentícios reforçados por polpa de bambu",
+   "medida": {
+    "M": 18,
+    "P": 27,
+    "R": 0,
+    "D": 8
+   },
+   "paginas": 265,
+   "sha256": "c60acbac46f5dcea339bb16edaee5504ac105b37def7edc2b972aa0d752a04c6",
+   "bytes": 7309548,
+   "paginas_pdf": 265,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": " Conrado de Souza Rodrigues Efeito da adição de cinza de casca de arroz no comportamento de compósitos cimentícios reforçados por polpa de bambu Tese de Doutora",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/original/rodrigues-2004-cinza-casca-arroz-polpa-bambu.pdf",
+   "classe2": "NUCLEO",
+   "veredito_selecao": "FORA-DO-TEMA",
+   "titulo": "Conrado de Souza Rodrigues Efeito da adição de cinza de casca de arroz no comportamento de compósitos cimentícios reforçados por polpa de bambu",
+   "medida": {
+    "M": 18,
+    "P": 27,
+    "R": 0,
+    "D": 8
+   },
+   "paginas": 20,
+   "sha256": "988f22cecd59a46a0cd4e682e53fbed11ed64eae38c02c919e36debf3f7533c1",
+   "bytes": 233177,
+   "paginas_pdf": 20,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": " Conrado de Souza Rodrigues Efeito da adição de cinza de casca de arroz no comportamento de compósitos cimentícios reforçados por polpa de bambu Tese de Doutora",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Martha Lissette Sánchez Cruz Caracterização física e mecânica de colmos inteiros do bambu da espécie Phyllostachys aurea Comportamento à flambagem",
+   "medida": {
+    "M": 39,
+    "P": 3,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 134,
+   "sha256": "f92ac3732beeb7ac999a2b18162f2eb424ee9055a168692681d47ff1c182546c",
+   "bytes": 3881808,
+   "paginas_pdf": 134,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": " Martha Lissette Sánchez Cruz Caracterização física e mecânica de colmos inteiros do bambu da espécie Phyllostachys aurea: Comportamento à flambagem Dissertação",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/original/sanchez-cruz-2002-phyllostachys-aurea-flambagem.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Martha Lissette Sánchez Cruz Caracterização física e mecânica de colmos inteiros do bambu da espécie Phyllostachys aurea Comportamento à flambagem",
+   "medida": {
+    "M": 39,
+    "P": 3,
+    "R": 0,
+    "D": 0
+   },
+   "paginas": 20,
+   "sha256": "9af9e840898d2f781bcee3c5a2c69730b0b747b2986e7d88ef5030e773bf1fea",
+   "bytes": 390035,
+   "paginas_pdf": 20,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": " Martha Lissette Sánchez Cruz Caracterização física e mecânica de colmos inteiros do bambu da espécie Phyllostachys aurea: Comportamento à flambagem Dissertação",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  },
+  {
+   "nome": "sanchez-vivas-mechanical-properties-of-bamboo.pdf",
+   "caminho": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/bambu-estrutural-lote2-20261201/original/sanchez-vivas-mechanical-properties-of-bamboo.pdf",
+   "classe2": "PERIFERIA",
+   "veredito_selecao": null,
+   "titulo": "Mechanical properties of bamboo: a research synthesis of strength values and the factors inﬂuencing them",
+   "medida": {
+    "M": 178,
+    "P": 5,
+    "R": 1,
+    "D": 0
+   },
+   "paginas": 22,
+   "sha256": "a7f2edd06fdc5cc0030bfd7d39773434899a66d576208971a6638bb70e56503c",
+   "bytes": 727243,
+   "paginas_pdf": 22,
+   "eixos": {},
+   "alheio": 0,
+   "cabeca": "See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/353358357 Mechanical properties of bamboo: a resea",
+   "veredito": "FORA-SEM-EIXO",
+   "motivo": "nenhum eixo da frente na pagina 1 e 2"
+  }
+ ]
+}
