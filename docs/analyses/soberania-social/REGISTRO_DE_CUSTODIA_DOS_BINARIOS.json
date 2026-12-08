@@ -1,199 +1,229 @@
 {
- "frente": "SOBERANIA-SOCIAL",
- "gerado_em": "2026-12-06",
- "nota": "todo binario custodiado da frente, com sha256 lido do disco neste momento. motivo_sem_ficha vazio significa que a ficha cita o arquivo",
- "binarios": [
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "bem-viver-2026-12-06",
-   "arquivo": "bolivia-constitucion-2009-oea.pdf",
-   "bytes": 625500,
-   "sha256": "1f28d9e8c46eff2b15f14b4b3a67acdcfacc44ce683a78ffa0705776e16ae92d",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "bem-viver-2026-12-06",
-   "arquivo": "equador-constitucion-2008-arts71-74.pdf",
-   "bytes": 68807,
-   "sha256": "92c3e7458bb1eeeeffc735aa97f573193ed56664941da7a88dc755eda3087b2c",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "bem-viver-2026-12-06",
-   "arquivo": "gudynas-buen-vivir-vocabulario.pdf",
-   "bytes": 201521,
-   "sha256": "743e0b9172e64771f1a3392616e9387b1256bc0b8c71e670f86094db1adb73c5",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "bem-viver-2026-12-06",
-   "arquivo": "gudynas-entrevista-extractivismo-pleyade16.pdf",
-   "bytes": 767883,
-   "sha256": "f176e2e8b13df7ac10a4dcb8557f6bdc38d84d736d87c1f79ae1cbce5fd10568",
-   "motivo_sem_ficha": "obra de Gudynas custodiada para a frente; nao fichada nesta rodada porque o verbete e o artigo de 2016 cobriram o argumento"
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "bem-viver-2026-12-06",
-   "arquivo": "mgi-rgi-2023.pdf",
-   "bytes": 17215889,
-   "sha256": "7083958fbfc9ba02575112480749c3dd1bf3b81e82f7285ec386f0b2922799f4",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "POVOS-INDIGENAS",
-   "pasta": "povos-indigenas-2026-12-06",
-   "arquivo": "bgu-2024.pdf",
-   "bytes": 4741076,
-   "sha256": "9c946e323b130161f2e8f4338d4d5a25d1f070f579a9f5dbd241180db792703a",
-   "motivo_sem_ficha": "Balanco Geral da Uniao custodiado para o gasto consolidado; nao usado nesta rodada e declarado como nao extraido"
-  },
-  {
-   "frente": "POVOS-INDIGENAS",
-   "pasta": "povos-indigenas-2026-12-06",
-   "arquivo": "cimi-2024.pdf",
-   "bytes": 14598916,
-   "sha256": "8aecb76edd5edee138d9a245cf08828ee667143f8d700953e52b540b5e458ff3",
-   "motivo_sem_ficha": "serie do CIMI custodiada para comparacao entre anos; a ficha usa o volume de 2025 e a de 2024 fica como base de comparacao, sem ficha propria"
-  },
-  {
-   "frente": "POVOS-INDIGENAS",
-   "pasta": "povos-indigenas-2026-12-06",
-   "arquivo": "cimi-2025.pdf",
-   "bytes": 12911273,
-   "sha256": "2ac70272052e0b7fcd1dd870bc435cd2410f49ee6292584386dda5c8abc22c1d",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "POVOS-INDIGENAS",
-   "pasta": "povos-indigenas-2026-12-06",
-   "arquivo": "critica-warwick.pdf",
-   "bytes": 169042,
-   "sha256": "ac8b6589c4ba4fc711e5dce13edf04c22e495a7cc65bcef29d60ed224d951840",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "POVOS-INDIGENAS",
-   "pasta": "povos-indigenas-2026-12-06",
-   "arquivo": "funai-demonstracoes-2024.pdf",
-   "bytes": 1242978,
-   "sha256": "bddd6e9c4eb1f936a826bf05e2f8928a66431fae50c9656343fe491ca92611b1",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "POVOS-INDIGENAS",
-   "pasta": "povos-indigenas-2026-12-06",
-   "arquivo": "isa-ti-mapa-2024.pdf",
-   "bytes": 29277040,
-   "sha256": "c12641c1f5c264d3f1409335fd4940af2138a02588a9c8a5e7792da47faad431",
-   "motivo_sem_ficha": "mapa A0 de uma pagina, sem tabela de situacao juridica; serve como imagem, nao como serie, e por isso nao gera ficha de leitura"
-  },
-  {
-   "frente": "POVOS-INDIGENAS",
-   "pasta": "povos-indigenas-2026-12-06",
-   "arquivo": "varoufakis-sample.pdf",
-   "bytes": 530175,
-   "sha256": "86a89d2e35d6ecddc354992f5a77d9638123fd5bc9563e6325fea98f5449bcd2",
-   "motivo_sem_ficha": "amostra do editor com prefacio e indice, nao a obra integral; sustenta a existencia da tese, e a ficha de Gane registra a critica"
-  },
-  {
-   "frente": "REFORMA-AGRARIA",
-   "pasta": "reforma-agraria-2026-12-06",
-   "arquivo": "cpt-2024-conflitos-no-campo.pdf",
-   "bytes": 17695902,
-   "sha256": "5c3a39aba138c59b0ced17021b8087a03d0d61648907a248df4695f5c2a13f7c",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "SOBERANIA-SOCIAL",
-   "pasta": "madeira-bambu-politica-2026-12-06",
-   "arquivo": "edital-jatuarana-2025-concorrencia-01.pdf",
-   "bytes": 568015,
-   "sha256": "1fa9752940258d1b5f46bc9e8acc29b4b2ff5e04b89446a56ce848aea5bba775",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "SOBERANIA-SOCIAL",
-   "pasta": "madeira-bambu-politica-2026-12-06",
-   "arquivo": "free-et-al-2014-mogno-idade-diametro.pdf",
-   "bytes": 887296,
-   "sha256": "9595c97cddd50c2307ebbd1f65548c12a8995c418546ae0f5d2fd9c9e58d5a54",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "SOBERANIA-SOCIAL",
-   "pasta": "madeira-bambu-politica-2026-12-06",
-   "arquivo": "ibge-censo2022-agregados-municipios-dom2.xlsx",
-   "bytes": 10428087,
-   "sha256": "2777896ed11719ec681c0f4f95b6176b31f9d72f709477ed32fcd2adaeee0211",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "SOBERANIA-SOCIAL",
-   "pasta": "madeira-bambu-politica-2026-12-06",
-   "arquivo": "in-ibama-07-2003-mogno.pdf",
-   "bytes": 207033,
-   "sha256": "c7c19643fd18b4d56c0666b523f651e6638893229f548b5ff544a7cfcf2fc2e5",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "SOBERANIA-SOCIAL",
-   "pasta": "madeira-bambu-politica-2026-12-06",
-   "arquivo": "in-mma-05-2006-pmfs.pdf",
-   "bytes": 876138,
-   "sha256": "f143dc9d2c6c07738f059fd44d6919636ac79b0f7c2200028379c32cf6ea3a1e",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "SANEAMENTO",
-   "pasta": "saneamento-censo2022-2026-12-06",
-   "arquivo": "ibge-censo2022-caracteristicas-domicilios.pdf",
-   "bytes": 958933,
-   "sha256": "23f9dd27670f365b7d4fbd7af0c4899062f39c820a5962704e824ff7c88f36ce",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "dados-abertos-servidores-2026-12-06",
-   "arquivo": "201912_Servidores_SIAPE.zip",
-   "bytes": 85361679,
-   "sha256": "1e92cffc91b31c67789e556f1acadf70e0b0cc580ccb754fd69e2ed52cbf1d8b",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "dados-abertos-servidores-2026-12-06",
-   "arquivo": "202112_Servidores_SIAPE.zip",
-   "bytes": 82182339,
-   "sha256": "5d790b0d0a8460a67cb39a53191f9e91550d8673aee9e2e6f884f1b0ff0375f3",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "dados-abertos-servidores-2026-12-06",
-   "arquivo": "202312_Servidores_SIAPE.zip",
-   "bytes": 81076976,
-   "sha256": "d79f96fb99379e9904118f6e1d5550d01759641cae1e32b0743c9ca82facaee5",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "dados-abertos-servidores-2026-12-06",
-   "arquivo": "202512_Servidores_SIAPE.zip",
-   "bytes": 84410295,
-   "sha256": "1969b6871c162ecb11518cbf1c8b3343c134c06e5750c4e49b57d3698a01bfb7",
-   "motivo_sem_ficha": ""
-  },
-  {
-   "frente": "BEM-VIVER",
-   "pasta": "dados-abertos-servidores-2026-12-06",
-   "arquivo": "portal-transparencia-servidores-siape-202412.zip",
-   "bytes": 82293559,
-   "sha256": "07b9504249e9140db1b6f413db3787b2ba03bb02ae277950391a95d68ae0bccc",
-   "motivo_sem_ficha": ""
-  }
- ]
+  "frente": "SOBERANIA-SOCIAL",
+  "gerado_em": "2026-12-06",
+  "nota": "todo binario custodiado da frente, com sha256 lido do disco neste momento. motivo_sem_ficha vazio significa que a ficha cita o arquivo",
+  "binarios": [
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "bem-viver-2026-12-06",
+      "arquivo": "bolivia-constitucion-2009-oea.pdf",
+      "bytes": 625500,
+      "sha256": "1f28d9e8c46eff2b15f14b4b3a67acdcfacc44ce683a78ffa0705776e16ae92d",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "bem-viver-2026-12-06",
+      "arquivo": "equador-constitucion-2008-arts71-74.pdf",
+      "bytes": 68807,
+      "sha256": "92c3e7458bb1eeeeffc735aa97f573193ed56664941da7a88dc755eda3087b2c",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "bem-viver-2026-12-06",
+      "arquivo": "gudynas-buen-vivir-vocabulario.pdf",
+      "bytes": 201521,
+      "sha256": "743e0b9172e64771f1a3392616e9387b1256bc0b8c71e670f86094db1adb73c5",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "bem-viver-2026-12-06",
+      "arquivo": "gudynas-entrevista-extractivismo-pleyade16.pdf",
+      "bytes": 767883,
+      "sha256": "f176e2e8b13df7ac10a4dcb8557f6bdc38d84d736d87c1f79ae1cbce5fd10568",
+      "motivo_sem_ficha": "obra de Gudynas custodiada para a frente; nao fichada nesta rodada porque o verbete e o artigo de 2016 cobriram o argumento"
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "bem-viver-2026-12-06",
+      "arquivo": "mgi-rgi-2023.pdf",
+      "bytes": 17215889,
+      "sha256": "7083958fbfc9ba02575112480749c3dd1bf3b81e82f7285ec386f0b2922799f4",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "POVOS-INDIGENAS",
+      "pasta": "povos-indigenas-2026-12-06",
+      "arquivo": "bgu-2024.pdf",
+      "bytes": 4741076,
+      "sha256": "9c946e323b130161f2e8f4338d4d5a25d1f070f579a9f5dbd241180db792703a",
+      "motivo_sem_ficha": "Balanco Geral da Uniao custodiado para o gasto consolidado; nao usado nesta rodada e declarado como nao extraido"
+    },
+    {
+      "frente": "POVOS-INDIGENAS",
+      "pasta": "povos-indigenas-2026-12-06",
+      "arquivo": "cimi-2024.pdf",
+      "bytes": 14598916,
+      "sha256": "8aecb76edd5edee138d9a245cf08828ee667143f8d700953e52b540b5e458ff3",
+      "motivo_sem_ficha": "serie do CIMI custodiada para comparacao entre anos; a ficha usa o volume de 2025 e a de 2024 fica como base de comparacao, sem ficha propria"
+    },
+    {
+      "frente": "POVOS-INDIGENAS",
+      "pasta": "povos-indigenas-2026-12-06",
+      "arquivo": "cimi-2025.pdf",
+      "bytes": 12911273,
+      "sha256": "2ac70272052e0b7fcd1dd870bc435cd2410f49ee6292584386dda5c8abc22c1d",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "POVOS-INDIGENAS",
+      "pasta": "povos-indigenas-2026-12-06",
+      "arquivo": "critica-warwick.pdf",
+      "bytes": 169042,
+      "sha256": "ac8b6589c4ba4fc711e5dce13edf04c22e495a7cc65bcef29d60ed224d951840",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "POVOS-INDIGENAS",
+      "pasta": "povos-indigenas-2026-12-06",
+      "arquivo": "funai-demonstracoes-2024.pdf",
+      "bytes": 1242978,
+      "sha256": "bddd6e9c4eb1f936a826bf05e2f8928a66431fae50c9656343fe491ca92611b1",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "POVOS-INDIGENAS",
+      "pasta": "povos-indigenas-2026-12-06",
+      "arquivo": "isa-ti-mapa-2024.pdf",
+      "bytes": 29277040,
+      "sha256": "c12641c1f5c264d3f1409335fd4940af2138a02588a9c8a5e7792da47faad431",
+      "motivo_sem_ficha": "mapa A0 de uma pagina, sem tabela de situacao juridica; serve como imagem, nao como serie, e por isso nao gera ficha de leitura"
+    },
+    {
+      "frente": "POVOS-INDIGENAS",
+      "pasta": "povos-indigenas-2026-12-06",
+      "arquivo": "varoufakis-sample.pdf",
+      "bytes": 530175,
+      "sha256": "86a89d2e35d6ecddc354992f5a77d9638123fd5bc9563e6325fea98f5449bcd2",
+      "motivo_sem_ficha": "amostra do editor com prefacio e indice, nao a obra integral; sustenta a existencia da tese, e a ficha de Gane registra a critica"
+    },
+    {
+      "frente": "REFORMA-AGRARIA",
+      "pasta": "reforma-agraria-2026-12-06",
+      "arquivo": "cpt-2024-conflitos-no-campo.pdf",
+      "bytes": 17695902,
+      "sha256": "5c3a39aba138c59b0ced17021b8087a03d0d61648907a248df4695f5c2a13f7c",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "madeira-bambu-politica-2026-12-06",
+      "arquivo": "edital-jatuarana-2025-concorrencia-01.pdf",
+      "bytes": 568015,
+      "sha256": "1fa9752940258d1b5f46bc9e8acc29b4b2ff5e04b89446a56ce848aea5bba775",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "madeira-bambu-politica-2026-12-06",
+      "arquivo": "free-et-al-2014-mogno-idade-diametro.pdf",
+      "bytes": 887296,
+      "sha256": "9595c97cddd50c2307ebbd1f65548c12a8995c418546ae0f5d2fd9c9e58d5a54",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "madeira-bambu-politica-2026-12-06",
+      "arquivo": "ibge-censo2022-agregados-municipios-dom2.xlsx",
+      "bytes": 10428087,
+      "sha256": "2777896ed11719ec681c0f4f95b6176b31f9d72f709477ed32fcd2adaeee0211",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "madeira-bambu-politica-2026-12-06",
+      "arquivo": "in-ibama-07-2003-mogno.pdf",
+      "bytes": 207033,
+      "sha256": "c7c19643fd18b4d56c0666b523f651e6638893229f548b5ff544a7cfcf2fc2e5",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "madeira-bambu-politica-2026-12-06",
+      "arquivo": "in-mma-05-2006-pmfs.pdf",
+      "bytes": 876138,
+      "sha256": "f143dc9d2c6c07738f059fd44d6919636ac79b0f7c2200028379c32cf6ea3a1e",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "SANEAMENTO",
+      "pasta": "saneamento-censo2022-2026-12-06",
+      "arquivo": "ibge-censo2022-caracteristicas-domicilios.pdf",
+      "bytes": 958933,
+      "sha256": "23f9dd27670f365b7d4fbd7af0c4899062f39c820a5962704e824ff7c88f36ce",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "dados-abertos-servidores-2026-12-06",
+      "arquivo": "201912_Servidores_SIAPE.zip",
+      "bytes": 85361679,
+      "sha256": "1e92cffc91b31c67789e556f1acadf70e0b0cc580ccb754fd69e2ed52cbf1d8b",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "dados-abertos-servidores-2026-12-06",
+      "arquivo": "202112_Servidores_SIAPE.zip",
+      "bytes": 82182339,
+      "sha256": "5d790b0d0a8460a67cb39a53191f9e91550d8673aee9e2e6f884f1b0ff0375f3",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "dados-abertos-servidores-2026-12-06",
+      "arquivo": "202312_Servidores_SIAPE.zip",
+      "bytes": 81076976,
+      "sha256": "d79f96fb99379e9904118f6e1d5550d01759641cae1e32b0743c9ca82facaee5",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "dados-abertos-servidores-2026-12-06",
+      "arquivo": "202512_Servidores_SIAPE.zip",
+      "bytes": 84410295,
+      "sha256": "1969b6871c162ecb11518cbf1c8b3343c134c06e5750c4e49b57d3698a01bfb7",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "BEM-VIVER",
+      "pasta": "dados-abertos-servidores-2026-12-06",
+      "arquivo": "portal-transparencia-servidores-siape-202412.zip",
+      "bytes": 82293559,
+      "sha256": "07b9504249e9140db1b6f413db3787b2ba03bb02ae277950391a95d68ae0bccc",
+      "motivo_sem_ficha": ""
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "soberania-social-auditoria-20261206",
+      "arquivo": "dela-bandera-2025-tupinamba-wendat.pdf",
+      "bytes": 317823,
+      "sha256": "8c94eb7bb236380906b01a976d204c225e53eb9feaf9a629dbd771c6733c58d9",
+      "motivo_sem_ficha": "",
+      "ficha": "dela-bandera-2025-tupinamba-wendat.md",
+      "nota": "Dela Bandera 2025, artigo que sustenta a existência, a origem e o conteúdo do discurso de Kondiaronk"
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "soberania-social-auditoria-20261206",
+      "arquivo": "oswald-1928-manifesto-antropofago.pdf",
+      "bytes": 75684,
+      "sha256": "951c09fd85b8369149df7bfa6da0b1714891084f3b38fcd6d7d45ac2397cbdc0",
+      "motivo_sem_ficha": "",
+      "ficha": "oswald-1928-manifesto-antropofago.md",
+      "nota": "Oswald de Andrade 1928, Manifesto Antropófago em transcrição de 4 páginas; sustenta a linhagem brasileira da apropriação crítica"
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "soberania-social-auditoria-20261206",
+      "arquivo": "arinos-1937-indio-brasileiro-revolucao-francesa.pdf",
+      "bytes": 56100814,
+      "sha256": "dbf38bacdd48f9b2e6a3ba3222f629c74b0dafa5716aa3b7b24683f84c26eb96",
+      "motivo_sem_ficha": "",
+      "ficha": "arinos-1937-indio-brasileiro-revolucao-francesa.md",
+      "nota": "Afonso Arinos 1937, 2ª ed. de 1976; sustenta a filiação brasileira da teoria da bondade natural"
+    }
+  ]
 }
