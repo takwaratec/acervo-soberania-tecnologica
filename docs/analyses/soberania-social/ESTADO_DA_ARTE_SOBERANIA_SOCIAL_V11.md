@@ -58,9 +58,19 @@ A cena que sustenta o olhar não é a das fogueiras, é a do canto. Um velho se 
 
 A obra que fecha o arco e é a mais controvertida do corpus é *O despertar de tudo*, de **David Graeber** (1961-2020), antropólogo americano que foi uma das vozes do movimento Occupy Wall Street, e **David Wengrow** (n. 1972), arqueólogo britânico. Os dois leem a crítica indígena americana ao pensamento europeu, que circulou no século XVIII e que a filosofia iluminista teria absorvido sem creditar a quem formulou (GRAEBER; WENGROW, 2021, p. 17), e sustentam, contra a narrativa do progresso, que a escolha entre arranjos igualitários e hierárquicos foi histórica e política, não determinada pela tecnologia (GRAEBER; WENGROW, 2021, p. 43).
 
-O nome da figura que argumenta de igual para igual com o europeu vem pela via de um comentador. **Mauro Dela Bandera**, filósofo brasileiro, registra que as reflexões de Kondiaronk, interlocutor ameríndio do barão de Lahontan, circularam nos *Diálogos* publicados em 1703, e o situa ao lado dos tupinambás entre os que deslocaram a régua europeia (DELA BANDERA, 2023, p. 287). O que o artigo acrescenta é a razão do deslocamento, e ela é econômica antes de ser moral: os ameríndios que observaram de perto a sociedade francesa perceberam que não havia entre eles forma evidente de converter riqueza em poder sobre outrem, enquanto na França o poder sobre as posses se traduzia diretamente em poder sobre pessoas (DELA BANDERA, 2023, p. 287).
+### Kondiaronk, o chefe wendat que discutiu com a Europa
 
-A linhagem que este texto propõe é interpretação discutível, não genealogia documentada. Montaigne abre com o espanto, Lahontan publica o diálogo em 1703, Kondiaronk aparece como interlocutor na ficção de Lahontan, Rousseau transforma o espanto em problema de legitimidade, e Graeber e Wengrow devolvem o crédito a quem formulou. A fala de Kondiaronk chega ao leitor pela mediação literária de Lahontan, e isso é condição da fonte, não detalhe. Os *Diálogos* de 1703 não estão neste corpus, e citá-los aqui seria citar pela segunda mão sem declarar.
+Vale parar nesse personagem, porque ele não é figura decorativa e a existência dele é documentada fora da ficção em que aparece.
+
+**Quem foi.** Kondiaronk (c. 1649 - 2 de agosto de 1701), também chamado Gaspar Soiaga, Souoias, Sastaretsi e, pelos franceses, «Le Rat», o rato-almiscarado, foi chefe hereditário do povo wendat, que o século XVII chamava huron, em Michilimackinac, na região dos Grandes Lagos. Segundo o Dictionary of Canadian Biography, emergiu na década de 1680 como liderança influente diante da ameaça iroquesa, manobrou entre alianças, chefiou a facção pró-francesa dos wendat na vitória de 1697 no lago Erie e foi quem persuadiu as delegações indígenas a comparecer ao congresso final em Montreal, que produziu a Grande Paz de 1701. Morreu durante as negociações, de uma epidemia que atingiu o encontro, e por isso não assinou o tratado que ajudou a construir (DCB, verbete Kondiaronk).
+
+**O que ele disse.** O que dele se sabe como pensamento chega pela mediação literária do barão de Lahontan, aristocrata francês que viveu dez anos no Canadá, entre 1683 e 1693, aprendeu as línguas algonquina e wendat e publicou em 1703 os *Diálogos do barão de Lahontan e de um selvagem na América*. Nos cinco diálogos, Kondiaronk aparece como o interlocutor que sustenta a posição forte e vence o europeu na conversa. As teses que o texto lhe atribui são reconhecíveis e não são ornamento. A propriedade privada, o dinheiro e a busca do interesse material levariam necessariamente à desigualdade social e à emergência de um aparato político-jurídico coercitivo para obrigar pessoas já corrompidas a se comportarem bem (DELA BANDERA, 2025, p. 63). A lei obrigaria apenas os pobres, porque os ricos zombam dela (DELA BANDERA, 2025, p. 63). E sobre o dinheiro: «isso que vocês chamam de dinheiro é o demônio dos demônios, o tirano dos franceses, a fonte de todos os males, a desgraça das almas e o matadouro dos vivos» (DELA BANDERA, 2025, p. 63). A crítica recai sobre a servidão política, e a pergunta que a resume é como alguém poderia se reduzir a fazer reverências a perfeitos tolos sem outro mérito que o nascimento e a fortuna (DELA BANDERA, 2025, p. 64).
+
+**O que a fonte sustenta, e o que não sustenta.** Aqui a distinção precisa ficar clara, porque é o ponto em que a honestidade do acervo se decide. Não se pode afirmar que temos as palavras de Kondiaronk: quem as leu em primeira mão leu Lahontan, e Lahontan escreve um diálogo filosófico à maneira de Luciano, não uma transcrição. Mas também não se pode afirmar o contrário, que Kondiaronk é invenção europeia, e é esse o argumento que a literatura recente desmonta. Dela Bandera registra que a suspeita sobre a incapacidade intelectual dos povos indígenas é desmentida por fontes diretas e indiretas, que vão do jesuíta Lejeune na década de 1630 ao padre Lallemant em 1644, este último afirmando que nunca teria acreditado que, sem instrução, a natureza pudesse dar eloquência tão ágil e vigorosa como a que admirava em muitos huronianos (DELA BANDERA, 2025, p. 59). O padre Charlevoix diria que Kondiaronk era tão naturalmente eloquente que talvez ninguém o tenha superado em capacidade mental (DELA BANDERA, 2025, p. 59). A conclusão do artigo é a que se pode assinar: os diálogos dizem respeito a argumentos e a agentes reais, o que não exclui doses de fabulação, e é absurdo tanto tratá-los como acesso direto às conversas originais quanto negar que essas conversas existiram (DELA BANDERA, 2025, p. 66).
+
+**Por que isso importa hoje.** A literatura levantou a importância do discurso de Kondiaronk em duas frentes. A primeira é a história da filosofia: se ele é agente intelectual e não ventríloquo, a filosofia política moderna não pode ser contada só como linhagem europeia, e o artigo propõe explicitamente a inversão, menos narrativa francesa e mais debate de filiação ameríndia, que vai dos tupinambá do Brasil ao chefe wendat do Canadá (DELA BANDERA, 2025, p. 57). A segunda é a leitura do presente: Dela Bandera aproxima a posição de Kondiaronk da noção de processos cismogênicos de Graeber e Wengrow, isto é, da ideia de que os povos ditos selvagens escolheram ser como são, recusando conscientemente a conversão em sociedade policiada à maneira ocidental (DELA BANDERA, 2025, p. 65). Nesse enquadramento, a crítica de Kondiaronk não é lamento nostálgico, é escolha política deliberada, e é isso que a torna utilizável: o argumento de que a organização igualitária é possível porque foi escolhida, e não porque era primitiva, é o mesmo argumento de que a desigualdade atual é escolha e não destino. E o próprio Dela Bandera situa Kondiaronk ao lado de Oswald de Andrade, no *Manifesto antropofágico* de 1928, e de Afonso Arinos em *O índio brasileiro e a revolução francesa*, de 1937 (DELA BANDERA, 2023, p. 287), o que mostra que essa leitura já tem linhagem brasileira.
+
+O limite permanece, e é de fonte e não de interpretação. Os *Diálogos* de 1703 não estão neste corpus; o que está custodiado é o comentário de Dela Bandera, em duas versões, a de 2023 e a de 2025. Quem precisar da fala de Kondiaronk no texto de Lahontan terá de custodiar Lahontan, e este texto registra a lacuna em vez de disfarçá-la.
 
 ## Rousseau, o problema da legitimidade
 
@@ -235,105 +245,107 @@ Entradas em ABNT, numeradas, em ordem alfabética pelo sobrenome do primeiro aut
 
 [6] COSTA, Carlos; ROLNIK, Raquel. **Pensar a cidade como lugar para todos**: entrevista com Raquel Rolnik. Getulio, 2007.
 
-[7] DELA BANDERA, Mauro. O contra Rousseau de Graeber e Wengrow: a filosofia à luz da arqueologia. **Sapere Aude**, Belo Horizonte, edição especial, p. 284-301, nov. 2023. ISSN 2177-6342.
+[7] DELA BANDERA, Mauro. Dos tupinambá aos wendat: uma filosofia política indígena na modernidade. **Cadernos de Ética e Filosofia Política**, São Paulo, v. 44, n. 2, p. 49-67, 2. sem. 2025. DOI: 10.11606/issn.1517-0128.v44i2p49-67.
 
-[8] FERNANDES, Florestan. **A Revolução Burguesa no Brasil**: ensaio de interpretação sociológica. 2. ed. Rio de Janeiro: Zahar Editores, 1976.
+[8] DELA BANDERA, Mauro. O contra Rousseau de Graeber e Wengrow: a filosofia à luz da arqueologia. **Sapere Aude**, Belo Horizonte, edição especial, p. 284-301, nov. 2023. ISSN 2177-6342.
 
-[9] FERREIRA, Lincon Mioduski. **Avaliação de desempenho da política pública de habitação de interesse social no município de Ponta Grossa - PR**: perspectiva histórica e indicadores. 2023. Dissertação (Mestrado) - Universidade Estadual de Ponta Grossa, Ponta Grossa, 2023.
+[9] FERNANDES, Florestan. **A Revolução Burguesa no Brasil**: ensaio de interpretação sociológica. 2. ed. Rio de Janeiro: Zahar Editores, 1976.
 
-[10] FREITAS, Anderson Santos de et al. Boosting tree growth in the Amazon rainforest using Amazonian Dark Earth. **BMC Ecology and Evolution**, 2026.
+[10] FERREIRA, Lincon Mioduski. **Avaliação de desempenho da política pública de habitação de interesse social no município de Ponta Grossa - PR**: perspectiva histórica e indicadores. 2023. Dissertação (Mestrado) - Universidade Estadual de Ponta Grossa, Ponta Grossa, 2023.
 
 [11] FREE, Christopher M.; LANDIS, R. Matthew; GROGAN, James; SCHULZE, Mark D.; LENTINI, Marco; DÜNISCH, Oliver. Management implications of long-term tree growth and mortality rates: a modeling study of big-leaf mahogany (Swietenia macrophylla) in the Brazilian Amazon. **Forest Ecology and Management**, v. 330, p. 46-54, 2014. DOI: 10.1016/j.foreco.2014.05.050.
 
-[12] FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003 [1959].
+[12] FREITAS, Anderson Santos de et al. Boosting tree growth in the Amazon rainforest using Amazonian Dark Earth. **BMC Ecology and Evolution**, 2026.
 
-[13] GARREFA, Fernando; VILLA, Simone Barbosa; KOWALTOWSKI, Doris Catharine Cornelie Knatz. Resilience in social housing developments through post-occupancy evaluation and co-production. **Ambiente Construído**, Porto Alegre, v. 21, n. 2, p. 151-175, 2021. DOI: 10.1590/s1678-86212021000200519.
+[13] FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003 [1959].
 
-[14] GRAEBER, David; WENGROW, David. **O despertar de tudo**: uma nova história da humanidade. São Paulo: Companhia das Letras, 2022 [2021].
+[14] GARREFA, Fernando; VILLA, Simone Barbosa; KOWALTOWSKI, Doris Catharine Cornelie Knatz. Resilience in social housing developments through post-occupancy evaluation and co-production. **Ambiente Construído**, Porto Alegre, v. 21, n. 2, p. 151-175, 2021. DOI: 10.1590/s1678-86212021000200519.
 
-[15] HILLENKAMP, Isabelle (org.). **Raízes da Resistência**: construindo territórios feministas e agroecológicos. São Paulo: Expressão Popular; IRD Éditions, 2025.
+[15] GRAEBER, David; WENGROW, David. **O despertar de tudo**: uma nova história da humanidade. São Paulo: Companhia das Letras, 2022 [2021].
 
-[16] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024.
+[16] HILLENKAMP, Isabelle (org.). **Raízes da Resistência**: construindo territórios feministas e agroecológicos. São Paulo: Expressão Popular; IRD Éditions, 2025.
 
-[17] INSTITUTO DE PESQUISA ECONÔMICA APLICADA. **Como construir políticas públicas, programas e projetos pronunciais**. Brasília, DF: Ipea, 2026. (Autoria: Antonio Lassance).
+[17] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024.
 
-[18] JOYCE, Rosana Pereira; SANTOS, Rubens Fernando de Souza. Percepção social em reassentamento habitacional: o caso do Conjunto Habitacional Vargem Grande. 2009. Trabalho de Conclusão de Curso - Universidade Estadual de Montes Claros, Montes Claros, 2009.
+[18] INSTITUTO DE PESQUISA ECONÔMICA APLICADA. **Como construir políticas públicas, programas e projetos pronunciais**. Brasília, DF: Ipea, 2026. (Autoria: Antonio Lassance).
 
-[19] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026.
+[19] JOYCE, Rosana Pereira; SANTOS, Rubens Fernando de Souza. Percepção social em reassentamento habitacional: o caso do Conjunto Habitacional Vargem Grande. 2009. Trabalho de Conclusão de Curso - Universidade Estadual de Montes Claros, Montes Claros, 2009.
 
-[20] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
+[20] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026.
 
-[21] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
+[21] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
 
-[22] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
+[22] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
 
-[23] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
+[23] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
 
-[24] MARICATO, Ermínia. Metrópoles desgovernadas. **Estudos Avançados**, São Paulo, v. 25, n. 71, p. 7-22, 2011.
+[24] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
 
-[25] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973.
+[25] MARICATO, Ermínia. Metrópoles desgovernadas. **Estudos Avançados**, São Paulo, v. 25, n. 71, p. 7-22, 2011.
 
-[26] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
+[26] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973.
 
-[27] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. 1580. (Texto em domínio público, ancorado por linha.)
+[27] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
 
-[28] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
+[28] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. 1580. (Texto em domínio público, ancorado por linha.)
 
-[29] OLIVEIRA, Edilson Luis de. O meio construído e as cidades na obra de Jane Jacobs. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 22, 2020.
+[29] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
 
-[30] OLIVEIRA, Thaís Cristina Ferreira de; VILLA, Simone Barbosa. Impactos da COVID-19 na qualidade da habitação social brasileira. **PARC Pesquisa em Arquitetura e Construção**, Campinas, v. 15, e024001, 2024. DOI: 10.20396/parc.v15i00.8674782.
+[30] OLIVEIRA, Edilson Luis de. O meio construído e as cidades na obra de Jane Jacobs. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 22, 2020.
 
-[31] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
+[31] OLIVEIRA, Thaís Cristina Ferreira de; VILLA, Simone Barbosa. Impactos da COVID-19 na qualidade da habitação social brasileira. **PARC Pesquisa em Arquitetura e Construção**, Campinas, v. 15, e024001, 2024. DOI: 10.20396/parc.v15i00.8674782.
 
-[32] PAZOS, Valmor Cerqueira et al. O aerolevantamento como ferramenta para a implementação de soluções baseadas na natureza: o caso do Sol Nascente, Distrito Federal. **Revista de Geopolítica (REGEO)**, São José dos Pinhais, v. 16, n. 5, p. 1-17, 2025.
+[32] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
 
-[33] PEREIRA, Ana Karine. Arranjos de governança para a sustentabilidade socioambiental de megaprojetos na Amazônia. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 2, 2023. DOI: 10.1590/1679-395120210073.
+[33] PAZOS, Valmor Cerqueira et al. O aerolevantamento como ferramenta para a implementação de soluções baseadas na natureza: o caso do Sol Nascente, Distrito Federal. **Revista de Geopolítica (REGEO)**, São José dos Pinhais, v. 16, n. 5, p. 1-17, 2025.
 
-[34] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
+[34] PEREIRA, Ana Karine. Arranjos de governança para a sustentabilidade socioambiental de megaprojetos na Amazônia. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 2, 2023. DOI: 10.1590/1679-395120210073.
 
-[35] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
+[35] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
 
-[36] PETRONE, Pasquale. **A Baixada do Ribeira**: estudo de geografia humana. São Paulo: FFCL-USP, 1966. (Boletim nº 283, Geografia nº 14).
+[36] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
 
-[37] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
+[37] PETRONE, Pasquale. **A Baixada do Ribeira**: estudo de geografia humana. São Paulo: FFCL-USP, 1966. (Boletim nº 283, Geografia nº 14).
 
-[38] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
+[38] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
 
-[39] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
+[39] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
 
-[40] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
+[40] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
 
-[41] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
+[41] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
 
-[42] RODRIGUES, Diana Cruz. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework. **Revista de Administração Contemporânea**, v. 28, 2024.
+[42] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
 
-[43] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
+[43] RODRIGUES, Diana Cruz. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework. **Revista de Administração Contemporânea**, v. 28, 2024.
 
-[44] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Genebra, 1755. (Ancorado por linha.)
+[44] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
 
-[45] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdam: Marc Michel Rey, 1762. (Ancorado por linha.)
+[45] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Genebra, 1755. (Ancorado por linha.)
 
-[46] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
+[46] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdam: Marc Michel Rey, 1762. (Ancorado por linha.)
 
-[47] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
+[47] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
 
-[48] SCHÄFER, Eduardo Francisco; GOMIDE, Fabiana de Almeida; SILVA, Rafael Bueno da. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária. **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-165, 2014.
+[48] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
 
-[49] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
+[49] SCHÄFER, Eduardo Francisco; GOMIDE, Fabiana de Almeida; SILVA, Rafael Bueno da. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária. **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-165, 2014.
 
-[50] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023.
+[50] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
 
-[51] SILVA, Júlio César Klipel; PEDROSO, Bruno; SILVA, Fabiana Cristina da. Can a digital platform framework advance the bioeconomy and the livelihoods of smallholders in the Amazon? **Gestão & Produção**, São Carlos, v. 32, 2025.
+[51] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023.
 
-[52] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024.
+[52] SILVA, Júlio César Klipel; PEDROSO, Bruno; SILVA, Fabiana Cristina da. Can a digital platform framework advance the bioeconomy and the livelihoods of smallholders in the Amazon? **Gestão & Produção**, São Carlos, v. 32, 2025.
 
-[53] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
+[53] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024.
 
-[54] SOUZA, Dalva Aparecida de. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
+[54] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
 
-[55] THIELKE, Caroline. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
+[55] SOUZA, Dalva Aparecida de. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
 
-[56] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
+[56] THIELKE, Caroline. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
+
+[57] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
 
 ## Tabela de correspondência: ficha do acervo e número da referência
 
@@ -342,49 +354,57 @@ Entradas em ABNT, numeradas, em ordem alfabética pelo sobrenome do primeiro aut
 | `abreu-2025-benchmarking-construtibilidade-his` | [1] |
 | `agriculturas-2007-organizacoes-locais-desenvolvimento` | [2] |
 | `tome-acu-barros-homma-2009-percepcao` | [3] |
-| `silva-et-al-2024-fundo-direitos-difusos-ec127` | [52] — ver também [4] |
+| `emenda-constitucional-127-2022 (ato normativo citado no corpo)` | [4] |
 | `ipea-atlas-violencia-2024` | [5] |
 | `rolnik-costa-2007-pensar-cidade-todos` | [6] |
-| `dela-bandera-2023-contra-rousseau-graeber-wengrow` | [7] |
-| `fernandes-1976-revolucao-burguesa-brasil` | [8] |
-| `ferreira-2023-politica-his-ponta-grossa` | [9] |
-| `dark-earths-crescimento-arvores-2026` | [10] |
+| `dela-bandera-2025-tupinamba-wendat` | [7] |
+| `dela-bandera-2023-contra-rousseau-graeber-wengrow` | [8] |
+| `fernandes-1976-revolucao-burguesa-brasil` | [9] |
+| `ferreira-2023-politica-his-ponta-grossa` | [10] |
 | `free-et-al-2014-mogno-idade-diametro` | [11] |
-| `furtado-1959-formacao-economica-do-brasil` | [12] — ver também [46] |
-| `garrefa-2021-resiliencia-his-apo-coproducao` | [13] |
-| `graeber-wengrow-2021-dawn-of-everything` | [14] |
-| `hillenkamp-et-al-2025-raizes-da-resistencia` | [15] |
-| `ibge-censo-2022-caracteristicas-domicilios` | [16] |
-| `ipea-como-construir-politicas-publicas` | [19] |
-| `joyce-santos-2009` | [18] |
-| `machin-sosa-et-al-2012-revolucao-agroecologica` | [20] |
-| `maia-biochar-eucalipto-2021` | [21] |
-| `maricato-2000-urbanismo-periferia-globalizada` | [22] |
-| `maricato-2003-metropole-legislacao-desigualdade` | [23] |
-| `maricato-2011-metropoles-desgovernadas` | [24] |
-| `marini-1973-dialectica-da-dependencia` | [25] |
-| `miccolis-et-al-2016-restauracao-ecologica-safs` | [26] |
-| `monteiro-2022-metodo-percepcao-valor-his` | [28] |
-| `oliveira-2020-meio-construido-jane-jacobs` | [29] |
-| `oliveira-villa-2024-covid-his` | [30] |
-| `otoni-villa-2024-resiliencia-ampliabilidade` | [31] |
-| `pazos-et-al-2025-aerolevantamento-sbn-sol-nascente` | [32] |
-| `pereira-2023-governanca-megaprojetos-amazonia` | [33] |
-| `pessoa-1997-revanche-camponesa` | [34] |
-| `petersen-et-al-2017-metodo-analise-agroecossistemas` | [35] |
-| `petrone-1966-baixada-ribeira` | [36] |
-| `porangaba-2020-habitacao-baixa-renda` | [37] |
-| `rangel-2020-metodo-avaliacao-areas-comuns-his` | [38] |
-| `reca-fgv-2016-conexao-local` | [39] |
-| `ribeiro-1995-povo-brasileiro` | [40] |
-| `ribeiro-2014-teoria-do-brasil` | [41] |
-| `sociobioeconomia-tecnologia-social-amazonia-2024` | [42] |
-| `rolnik-1999-exclusao-territorial-violencia` | [43] |
-| `santos-2001-outra-globalizacao` | [47] |
-| `souza-2014-apo-moradias-uniao-ferroviaria` | [48] |
-| `scott-2025-retiradas-triunfais-deslocados` | [49] |
-| `cpi-ongs-relatorio-final-2023` | [50] |
-| `plataformas-digitais-bioeconomia-amazonica-2025` | [51] |
-| `simoes-leder-2024-assentamento-seriado` | [53] |
-| `thielke-2021-apo-porto-alegre` | [55] |
-| `wood-2021-caso-ensino-grandes-obras` | [56] |
+| `dark-earths-crescimento-arvores-2026` | [12] |
+| `furtado-1959-formacao-economica-do-brasil` | [13] — ver também [47] |
+| `garrefa-2021-resiliencia-his-apo-coproducao` | [14] |
+| `graeber-wengrow-2021-dawn-of-everything` | [15] |
+| `hillenkamp-et-al-2025-raizes-da-resistencia` | [16] |
+| `ibge-censo-2022-caracteristicas-domicilios` | [17] |
+| `ipea-como-construir-politicas-publicas` | [18] |
+| `joyce-santos-2009` | [19] |
+| `ipea-como-construir-politicas-publicas` | [20] — mesma obra da entrada [18], edição citada no corpo |
+| `machin-sosa-et-al-2012-revolucao-agroecologica` | [21] |
+| `maia-biochar-eucalipto-2021` | [22] |
+| `maricato-2000-urbanismo-periferia-globalizada` | [23] |
+| `maricato-2003-metropole-legislacao-desigualdade` | [24] |
+| `maricato-2011-metropoles-desgovernadas` | [25] |
+| `marini-1973-dialectica-da-dependencia` | [26] |
+| `miccolis-et-al-2016-restauracao-ecologica-safs` | [27] |
+| `montaigne-1580-ensaios` | [28] |
+| `monteiro-2022-metodo-percepcao-valor-his` | [29] |
+| `oliveira-2020-meio-construido-jane-jacobs` | [30] |
+| `oliveira-villa-2024-covid-his` | [31] |
+| `otoni-villa-2024-resiliencia-ampliabilidade` | [32] |
+| `pazos-et-al-2025-aerolevantamento-sbn-sol-nascente` | [33] |
+| `pereira-2023-governanca-megaprojetos-amazonia` | [34] |
+| `pessoa-1997-revanche-camponesa` | [35] |
+| `petersen-et-al-2017-metodo-analise-agroecossistemas` | [36] |
+| `petrone-1966-baixada-ribeira` | [37] |
+| `porangaba-2020-habitacao-baixa-renda` | [38] |
+| `rangel-2020-metodo-avaliacao-areas-comuns-his` | [39] |
+| `reca-fgv-2016-conexao-local` | [40] |
+| `ribeiro-1995-povo-brasileiro` | [41] |
+| `ribeiro-2014-teoria-do-brasil` | [42] |
+| `sociobioeconomia-tecnologia-social-amazonia-2024` | [43] |
+| `rolnik-1999-exclusao-territorial-violencia` | [44] |
+| `rousseau-1755-discurso-desigualdade` | [45] |
+| `rousseau-1762-contrato-social` | [46] |
+| `furtado-1959-formacao-economica-do-brasil` | [47] — ver também [13] (prefácio de Sampaio Jr.) |
+| `santos-2001-outra-globalizacao` | [48] |
+| `souza-2014-apo-moradias-uniao-ferroviaria` | [49] |
+| `scott-2025-retiradas-triunfais-deslocados` | [50] |
+| `cpi-ongs-relatorio-final-2023` | [51] |
+| `plataformas-digitais-bioeconomia-amazonica-2025` | [52] |
+| `silva-et-al-2024-fundo-direitos-difusos-ec127` | [53] — ver também [4] |
+| `simoes-leder-2024-assentamento-seriado` | [54] |
+| `souza-2014-apo-moradias-uniao-ferroviaria` | [55] |
+| `thielke-2021-apo-porto-alegre` | [56] |
+| `wood-2021-caso-ensino-grandes-obras` | [57] |
