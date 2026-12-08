@@ -16,9 +16,16 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 ## 1. A resposta curta
 
 **Creosoto existe no corpus, e existe no tratamento do bambu — mas como recomendacao de manual,
-nao como achado de ensaio.** Onze das 75 obras custodiadas mencionam a palavra, e a mencao mais
-densa e a mais operacional: 16 ocorrencias no manual do NMBA (2006), incluindo tabela de
-retencao recomendada por categoria de uso.
+nao como achado de ensaio.** Das 75 obras custodiadas, **dez** usam a palavra creosoto ou o
+equivalente coal tar, e **uma** trata o assunto sob o nome alcatrao, que e o mesmo produto. A
+menção mais densa e a mais operacional e a do manual do NMBA (2006): 16 ocorrencias, incluindo
+tabela de retencao recomendada por categoria de uso.
+
+A contagem exige cuidado que a palavra sozinha nao da. Outras **quatro** obras do corpus usam
+"alcatrao" dezesseis, dez, dois e uma vez, e nenhuma delas fala de preservacao: falam de
+alcatrao vegetal de pirolise, subproduto de forno de carvao, em texto sobre extrato pirolenhoso
+e producao de carvao vegetal. Contar a palavra sem ler a frase transformaria quatro obras de
+pirolise em quatro fontes de preservante.
 
 **Eucalipto aparece em tres das dezenove fichas, sempre como material comparativo ou de
 contexto, nunca como objeto de tratamento.** Nao ha, no corpus custodiado, obra sobre
@@ -72,9 +79,11 @@ Ou seja: cinco por cento do volume de preservante usado pelas empresas de preser
 madeira do Brasil, contra 80 por cento de CCA. E a nota tecnica classifica o creosoto como
 extremamente toxico, classe I, e diz que nao e recomendado o uso em residencias.
 
-**Cordero 1990** traz o dado experimental mais antigo do corpus: ensaio biologico com
-*Bambusa vulgaris* e *B. vulgaris* var. *Vittata* comparando CCA, pentox neutro e alcatrao
-(equivalente ao creosoto), com indice de ataque por especie (PDF p. 41).
+**Cordero 1990** traz o dado experimental mais antigo do corpus, e o unico com ensaio: comparou
+CCA, pentox neutro e alcatrao (o mesmo produto sob outro nome) em *Bambusa vulgaris* e
+*B. vulgaris* var. *Vittata*, com indice de ataque por especie e por tratamento (PDF p. 41).
+E a unica obra do corpus em que o creosoto entra como braco de ensaio, e nao como recomendacao
+ou classificacao.
 
 ## 4. O buraco, e ele e o ponto desta nota
 
