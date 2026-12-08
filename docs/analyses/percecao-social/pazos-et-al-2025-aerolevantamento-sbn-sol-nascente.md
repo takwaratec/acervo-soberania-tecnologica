@@ -72,7 +72,7 @@ escopo_do_eixo: dentro
 
 O artigo (17 páginas) organiza-se em:
 
-1. **Introdução** (p. 4-5): urbanização periférica no DF, vulnerabilidade do Sol Nascente (maior favela urbanizada da América Latina, >240 mil habitantes — IBGE, 2022), SbN como abordagem estratégica, papel do aerolevantamento para corrigir defasagens de bases oficiais;
+1. **Introdução** (p. 4-5): urbanização periférica no DF, vulnerabilidade do Sol Nascente (descrita pelo artigo como a maior favela urbanizada da América Latina, com mais de 240 mil habitantes segundo o IBGE 2022 — ver correção de dado demográfico ao fim da ficha), SbN como abordagem estratégica, papel do aerolevantamento para corrigir defasagens de bases oficiais;
 2. **Referencial teórico** (p. 5-6): SbN (IUCN — Cohen-Shacham et al., 2016; Kabisch et al., 2017), benefícios de áreas verdes em escolas (Dadvand et al., 2015; Chawla, 2015; Bowler et al., 2010), SbN como instrumento de justiça socioambiental em periferias latino-americanas (Sarmiento e Páramo, 2020; Santos e Araújo, 2021);
 3. **Metodologia** (p. 6-8): aerolevantamento com VANT multirrotor (58,9 m, 802 imagens, sobreposição frontal 80% / lateral 70%, câmera RGB 20 MP, resolução 2 cm/pixel), processamento em Agisoft Metashape (alinhamento, nuvem densa >231 milhões de pontos, MDS/MDE, ortomosaico, curvas de nível 0,5 m), GCPs com GNSS L1/L2 (IBGE), precisão horizontal < 5 cm e vertical < 10 cm; análise orientada por critérios de SbN (drenagem, vegetação, áreas de reflorestamento/hortas, convivência escolar); processo participativo com gestores, professores e comunidade;
 4. **Resultados e discussões** (p. 10-13): MDE identificou áreas críticas de escoamento e acúmulo de água pluvial; ortomosaico revelou heterogeneidade do território e divergências frente à base oficial; propostas de jardins de chuva, corredores verdes drenantes, hortas pedagógicas e espaços sombreados; oficinas pedagógicas com professores;
@@ -159,3 +159,5 @@ Não constitui evidência técnica para bambu estrutural, PU vegetal, pirólise 
 ---
 
 > Ficha criada em 2026-07-31 por Hermes Agent a partir do PDF integral (17 p.). Estado: em-revisao-documental — aguarda revisão humana antes de homologação.
+
+**Correção de dado demográfico (auditoria de 2026-12-07).** O artigo atribui ao IBGE 2022 «mais de 240 mil habitantes» para o Sol Nascente (Pazos 2025, p. 4). O Censo 2022 não sustenta esse número: registra a Rocinha como a favela mais populosa do país, com 72.021 moradores, e o Sol Nascente em segundo lugar, portanto abaixo desse valor. A discrepância é da fonte, e este acervo não a reproduz. O recorte também precisa ser declarado: comunidade censitária, região administrativa e setor habitacional não são a mesma unidade territorial, e comparar o dado do artigo com o do Censo exige fixar qual recorte cada um usa.

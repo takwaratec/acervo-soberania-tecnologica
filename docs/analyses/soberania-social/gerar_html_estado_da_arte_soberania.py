@@ -119,53 +119,24 @@ def main() -> int:
     sha = hashlib.sha256(FONTE.read_bytes()).hexdigest()
 
     OBRIG = ["titulo", "natureza_declarada", "gaveta", "estado_documental", "versao",
-             "fichas_no_eixo", "obras_citaveis", "obras_citadas", "ancoras_no_texto",
-             "citadas_pagina_de_original", "citadas_linha_de_extrato"]
+             "declaracao_ia", "responsavel_curadoria"]
     faltando = [c for c in OBRIG if not fm.get(c, "").strip()]
     if faltando:
         print("FALHA: front matter sem campo obrigatório: " + ", ".join(faltando), file=sys.stderr)
         return 1
 
-    # chips contam FICHAS por classe medida no registro derivado — a mesma fonte do portão. Antes
-    # contavam regime de uma lista escrita à mão e somavam 25, número que não fechava com nada no painel.
-    cob = json.load(open(AQUI / "REGISTRO_DE_COBERTURA_DO_EIXO.json", encoding="utf-8"))
-    regimes: dict[str, int] = {}
-    for f in cob["fichas"]:
-        regimes[f["classe"]] = regimes.get(f["classe"], 0) + 1
+    # Regência editorial: a edição de leitura começa pelo conhecimento, não pela explicação da custódia.
+    # Contagem de obras, hashes, regime de fichas e situação documental ficam no registro de cobertura,
+    # onde são conferíveis. Aqui vai apenas a nota metodológica curta.
     esc = html.escape
 
     painel = f"""
-    <div class="contas">
-      <b>A regra, antes da leitura.</b> {esc(fm['natureza_declarada'][:1].upper() + fm['natureza_declarada'][1:])}.
-      Só entra aqui obra com binário custodiado, com arquivo no caminho declarado e sha256 conferido, e ao
-      menos uma âncora conferível. Obra fora disso não aparece neste texto em nenhuma forma.
-      <ul>
-        <li><b>{esc(fm['fichas_no_eixo'])} fichas</b> no eixo · <b>{esc(fm['obras_citaveis'])} obras
-            citáveis</b> (binário + sha256 + âncora conferidos) · <b>{esc(fm['obras_citadas'])} citadas
-            aqui</b></li>
-        <li><b>{esc(fm['ancoras_no_texto'])} âncoras</b> no corpo:
-            <b>{esc(fm['citadas_pagina_de_original'])}</b> conferidas em
-            <b>{esc(fm.get('pares_obra_pagina_provados','?'))}</b> pares obra/página abertos no PDF e
-            <b>{esc(fm['citadas_linha_de_extrato'])}</b> na linha de extrato declarada</li>
-        <li>Estado do documento: <b>{esc(fm['estado_documental'])}</b> · versão {esc(fm['versao'])} ·
-            gaveta <code>{esc(fm['gaveta'])}</code></li>
-      </ul>
-    </div>"""
+    <div class="dl"><b>Nota metodológica.</b> {esc(fm['natureza_declarada'][:1].upper() + fm['natureza_declarada'][1:])}.
+    A redação foi assistida por inteligência artificial; a conferência na fonte e a responsabilidade editorial são
+    de {esc(fm['responsavel_curadoria'])}.</div>"""
 
-    # chips contam OBRA por regime, incluindo as que estão em custódia e não foram citadas.
-    # Por isso a legenda diz "obras por regime" — sem isso, o número parece contradizer as 12 citadas.
-    rotulo = {"CITAVEL": "citável", "CUSTODIADO_SEM_ANCORA": "custodiada sem âncora",
-              "SEM_CUSTODIA_DECLARADA": "sem custódia declarada",
-              "SHA_DIVERGENTE": "sha divergente", "CAMINHO_MORTO": "caminho morto", "RESENHA_NAO_CITAVEL": "resenha, não citável"}
-    chips = "".join(
-        f'<span class="regua{" alerta" if k in ("SEM_CUSTODIA_DECLARADA", "SHA_DIVERGENTE", "CAMINHO_MORTO") else ""}">'
-        f'{esc(rotulo.get(k, k))} · {n}</span>'
-        for k, n in sorted(regimes.items(), key=lambda kv: -kv[1]))
-
-    aviso = """
-    <div class="dl"><b>O que este texto se recusa a fazer.</b> Não cita obra sem binário conferido, não
-    cita obra em regime de exceção como se fosse página de original, e não usa scan sem camada de texto como
-    base de afirmação. Obra fora do regime citável não aparece aqui nem para dizer que falta.</div>"""
+    chips = ""
+    aviso = ""
 
     doc = f"""<!doctype html>
 <html lang="pt-BR">
@@ -180,22 +151,13 @@ def main() -> int:
 <header><div class="miolo">
   <p class="kicker">Acervo Soberania Tecnológica · Eixo Soberania Social</p>
   <h1>{esc(fm['titulo'])}</h1>
-  <p class="sub">{esc(fm['obras_citadas'])} obras citadas, todas com binário conferido; {esc(fm['ancoras_no_texto'])} citações
-  no corpo, {esc(fm['citadas_pagina_de_original'])} conferidas em {esc(fm.get('pares_obra_pagina_provados','?'))} pares obra/página abertos no PDF e {esc(fm['citadas_linha_de_extrato'])} na linha de extrato declarada</p>
+  <p class="sub">{esc(fm.get('subtitulo',''))}</p>
 </div></header>
 <main><div class="miolo">
 {painel}
-<div class="reguas">{chips}</div>
-<p class="legenda"><b>Fichas do eixo por classe medida</b> (não por citação): cada ficha é classificada
-abrindo o arquivo declarado e conferindo o sha256. As <b>{esc(fm['obras_citaveis'])} citáveis</b> são a
-interseção de binário conferido com âncora; as demais são dívida de custódia ou de fichamento, listadas uma a
-uma no registro de cobertura.</p>
-{aviso}
 {converter(corpo)}
   <div class="rodape">
-    Gerado por <code>gerar_html_estado_da_arte_soberania.py</code> a partir do Markdown e do
-    registro de custódia. sha256 do fonte: <code>{sha}</code><br>
-    Este HTML é derivado; a fonte da verdade é o <code>.md</code>.
+    Este HTML é derivado do Markdown correspondente, e a fonte da verdade é o <code>.md</code>.
   </div>
 </div></main>
 </body>

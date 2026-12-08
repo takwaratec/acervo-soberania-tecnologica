@@ -270,7 +270,7 @@ diagnóstico: a casa entregue não serve ao uso que se faz dela, e a família re
 
 Pazos e colaboradores documentaram o uso de aerolevantamento para implantar soluções baseadas na natureza em
 uma escola do Sol Nascente, no Distrito Federal, área que o artigo descreve como a maior favela urbanizada da
-América Latina, com mais de 240 mil habitantes segundo o IBGE 2022 (Pazos 2025, p. 4).
+América Latina, com mais de 240 mil habitantes segundo o IBGE 2022 (Pazos 2025, p. 4). O Censo 2022 não sustenta o número: registra a Rocinha em primeiro lugar, com 72.021 moradores, e o Sol Nascente em segundo, abaixo desse valor. A discrepância é da fonte e fica registrada.
 
 O achado é metodológico, e importa para o eixo por um motivo prático: a discussão de limitações trata custo,
 capacitação técnica, barreiras institucionais e normativas, e propõe redes colaborativas escola-universidade-

@@ -68,7 +68,10 @@ plugins:
         'sobre-o-autor/POL_neotropical-bamboo-review-2024.md': 'analyses/bambu-estrutural/neotropical-bamboo-review-2024.md'
         'analyses/pu-vegetal/SCI_014_POLYMERS_ALKALI_TREATMENT.md': 'analyses/pu-vegetal/kamaruddin-et-al-2022-tratamento-alcalino-capim-limao.md'
 
-exclude_docs: ""
+exclude_docs: |
+  analyses/neg_citacao_sem_custodia/
+  analyses/soberania-social/HOMOLOGACAO-soberania-social.html
+  neg/
 
 nav:
   - Início: index.md

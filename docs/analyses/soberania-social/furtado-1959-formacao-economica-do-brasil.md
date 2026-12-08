@@ -145,6 +145,8 @@ Os números citados na obra refletem a base estatística disponível até 1959 e
 como série atual** — para isso existe a camada de dado secundário (IBGE, Ipea), que é distinta desta
 ficha.
 
+**Limite de escopo do extrato (auditoria de 2026-12-07).** O texto lido nesta ficha é o corpo de 1959, em 10.526 linhas, e **não inclui os paratextos** da 32ª edição de 2003. O prefácio «Celso Furtado: um economista a serviço da nação», de Plínio de Arruda Sampaio Jr., está no PDF custodiado (índice 6) e não no extrato. Citação ao prefácio precisa ancorar no PDF e não em linha do extrato, e trecho do prefácio não é palavra de Furtado. O caso está registrado porque uma atribuição errada saiu daqui para o estado da arte.
+
 ## 6. Principais achados
 
 Estes são os achados que a leitura integral confirmou, e não os que a apresentação da edição sugere:
