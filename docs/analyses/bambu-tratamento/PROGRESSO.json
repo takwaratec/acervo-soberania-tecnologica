@@ -1,178 +1,2612 @@
 {
- "schema": "PROGRESSO_LOTE_TRATAMENTO_V1",
+ "schema": "PROGRESSO_LOTE_TRATAMENTO_V2",
  "gerado_em": "2026-12-08",
  "frente": "BAMBU-TRATAMENTO",
+ "gaveta": "bambu-tratamento",
  "fila_total_pdfs_unicos": 553,
- "candidatos_por_nome": 23,
- "concluidas": [
-  "ficha-liese-1986-preservation-bamboo-service.md",
-  "ficha-kumar-1994-preservation-techniques.md",
-  "ficha-inbar-bamboo-building-material.md"
- ],
- "concluidas_count": 3,
- "pendentes": [
-  "04_LIESE_1994_folia_forestalia_polonica_polymer_impregnation_scan",
-  "ATSDR_tp26_BORON",
-  "Ferrarini_2012_CCA_Boro_Fluor",
-  "Hermosilla_2019_SalarAscotan_lithium_boron_water",
-  "Ibama_2024_Tanalith_CCA_C",
-  "RETRACTED--Thermal-treatment-of-bamboo-with-flame--infl_2023_Advances-in-Bam",
-  "Rusch_2023_CCB_Bambu",
-  "Scussel_2020_CCA_Cinzas_Lixiviado",
-  "Souza_Demenighi_Preservantes_Naturais",
-  "T02-E08-Acosta-UTP-tratamento-termico-guadua",
-  "USDA_AMS_soluble_boron_products_TR2022",
-  "caderno-01-preservacao-socioecologica-bambu-v1.0-rc1",
-  "ficha-embrapa-cot110-tratamento-madeira-propriedade-rural",
-  "ficha-iema-es-nt01-2023-preservacao-madeira",
-  "ficha-pi292-89-registro-preservativos-madeira",
-  "scharfenberg-2020",
-  "ufsm-2025",
-  "inbar-bamboo-treatment",
-  "liese-koehl-2015-bamboo-plant-its-uses-COPIA-NAO-AUTORIZADA",
-  "scharfenberg-2024-flexao-tres-especies",
-  "ufes-tcc-tratamento-bambu",
-  "wbc-2009-vol11-liese-prefacio-sessao-inbar"
- ],
- "registro_de_estado": {
+ "totais": {
+  "fichas_na_gaveta": 19,
+  "obras_com_ficha_identificada": 13,
+  "triadas_e_excluidas": 4,
+  "na_fila": 498
+ },
+ "nota": "ficha-escrita-gates-ok = extracao propria, 100% das citacoes conferidas contra a fonte e pagina confirmada por gate executavel. triada-e-excluida = obra aberta e lida na folha de rosto, descartada com motivo declarado. na-fila = identificada no corpus, sem ficha.",
+ "registro": {
   "01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana": {
    "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
-   "custodiado": true,
+   "bytes": 85659,
    "estado": "ficha-escrita-gates-ok",
-   "bytes": 85659
+   "ficha": "ficha-liese-1986-preservation-bamboo-service.md"
+  },
+  "02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3": {
+   "sha256": "f7d073e77a746f19c0ee970154777409277129aadae9fb6a49ce806d30e05ad5",
+   "bytes": 801960,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-kumar-1994-preservation-techniques.md"
+  },
+  "03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto": {
+   "sha256": "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f",
+   "bytes": 1872909,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-inbar-bamboo-building-material.md"
   },
   "04_LIESE_1994_folia_forestalia_polonica_polymer_impregnation_scan": {
    "sha256": "5eda503ce56df93a6cda64d22bfdd0229b561f760d74b2c3ffa09261f4878868",
-   "custodiado": true,
-   "estado": "pendente",
-   "bytes": 4105971
+   "bytes": 4105971,
+   "estado": "na-fila"
+  },
+  "04_LIESE_1994_ocr": {
+   "sha256": "cb05e875c46a5366e272a2f21f8ed262f8022c738fc45275cfaee5f9fd97e03e",
+   "bytes": 12154,
+   "estado": "na-fila"
+  },
+  "07_CADERNO_02_VERSAO_ICT_TRL": {
+   "sha256": "30d92d3008aa0d51d6ac597797a7e272f5c3c9ce3a7a880400b3b7f0d228069a",
+   "bytes": 137898,
+   "estado": "na-fila"
+  },
+  "07_CADERNO_02_VERSAO_ICT_TRL_ABERTO": {
+   "sha256": "7fef31d7c043977e501f6f61a566814fd7c300b5e3491a9731b8661bc99276ac",
+   "bytes": 132221,
+   "estado": "na-fila"
+  },
+  "1-caderno-01-zenodo-v1.1": {
+   "sha256": "018685f8c4b8141a9c9e5f55fc484332b0b4a995dc5f2800869cc577c80cdccb",
+   "bytes": 113323,
+   "estado": "na-fila"
+  },
+  "1-caderno-01-zenodo-v1.2": {
+   "sha256": "782bc3937ff270ba3c2596acc20580c68d3db3c26cfb4aeb5e83810c16294458",
+   "bytes": 113427,
+   "estado": "na-fila"
+  },
+  "1-caderno-03-zenodo-v1.1": {
+   "sha256": "c5c1eab26734303c0486dbf42936257b427d6335f5998f05a7ee95824ed00d7c",
+   "bytes": 92171,
+   "estado": "na-fila"
+  },
+  "1-caderno-04-zenodo-v1.2": {
+   "sha256": "767dc8941e4fbfe92a653e0e6a803c2d8fe270c043389c1762fa1d7656b35c3b",
+   "bytes": 90422,
+   "estado": "na-fila"
+  },
+  "1-caderno-04-zenodo-v1.3": {
+   "sha256": "edbb8d38f3f13afc4fbe7deef0840a24b58b44f665eaec28f8a26b119af33747",
+   "bytes": 90771,
+   "estado": "na-fila"
+  },
+  "1-caderno-04-zenodo-v1.4": {
+   "sha256": "c9b81f5c68a213a841c3225de34136f5e11e94278300f1ef401f8f89911cd557",
+   "bytes": 90545,
+   "estado": "na-fila"
+  },
+  "10_Soares_2024_Turismo_Cachoeira_Buracao": {
+   "sha256": "8dc5ed7f93866876d48334ffe7d579aeac11540576f91639f0710274a5dcbd16",
+   "bytes": 585239,
+   "estado": "na-fila"
+  },
+  "1981-colombia-construccion-con-bambu-hidalgo-lopez": {
+   "sha256": "3e527b60769ef646c61e7c39eeeced58f9905e0612f47d668801e3fc41be0039",
+   "bytes": 7318254,
+   "estado": "na-fila"
+  },
+  "2-caderno-01-zenodo-v1.1-en": {
+   "sha256": "8a4f38411ba23105d184d76a4cab5d2a4aa72b73ce4bc2b19645a11a0cce312b",
+   "bytes": 108064,
+   "estado": "na-fila"
+  },
+  "2-caderno-01-zenodo-v1.2-en": {
+   "sha256": "11eb22b6a5eb6ff83310e5ddf776b27c0ffda5afcd59605de31a6935bca84b77",
+   "bytes": 114827,
+   "estado": "na-fila"
+  },
+  "2-caderno-03-zenodo-v1.1-en": {
+   "sha256": "e17013b95e39b2653181db699b7a195c63ed466768abc8876eb2121393a087a5",
+   "bytes": 91501,
+   "estado": "na-fila"
+  },
+  "2-caderno-04-zenodo-v1.2-en": {
+   "sha256": "b9b881f717d008f352c47386c93784bbb662e22de23c68cb91671fada244221f",
+   "bytes": 90376,
+   "estado": "na-fila"
+  },
+  "2-caderno-04-zenodo-v1.3-en": {
+   "sha256": "baf440f3c13d72662b1d1ee6ca25e504fac70414804787e947aaf7100e04c407",
+   "bytes": 43758,
+   "estado": "na-fila"
+  },
+  "2-caderno-04-zenodo-v1.4-en": {
+   "sha256": "d2aa8df0ed6565d32615463d0f3d56db8e70916e226107b0d928a308268e8a54",
+   "bytes": 94534,
+   "estado": "na-fila"
+  },
+  "2002-bamboo-connections": {
+   "sha256": "e5ced461b192887272c8e6b9ac9dce5e5b04b784b3f61ea6e9c4899b2c7b8fe9",
+   "bytes": 1155972,
+   "estado": "na-fila"
+  },
+  "2003-propriedades-bambu-khosrow-ghavami": {
+   "sha256": "e80ce921f05f1c029e72508a4b125356417cb3b82cd05b7226fc50dc86f1c151",
+   "bytes": 583931,
+   "estado": "na-fila"
+  },
+  "2004-botero-manual-bambu-indus": {
+   "sha256": "223e1e035d6d05beb851694cb555b1d228fda0ccf05306e7a6f07ebd846010aa",
+   "bytes": 5518069,
+   "estado": "na-fila"
+  },
+  "2017-resistencia-mecanica-dos-bambus-com-suma-rio": {
+   "sha256": "c8a6ab6cc915c7289853fb61ca763716b85765d65832c9eb3f15359a30362f66",
+   "bytes": 2591044,
+   "estado": "na-fila"
+  },
+  "2017-sbsr-incendios-dominancia-bambu": {
+   "sha256": "a53970f5b1bcdc2920662f54163bb22c2d9714b9ce47790cdad9ccc9dd762a39",
+   "bytes": 627529,
+   "estado": "na-fila"
+  },
+  "2020-estudo-das-propriedades-meca-nicas-do-bambu1": {
+   "sha256": "131e0a6994bdcb2a46723b0a7b29cbacd518baef7d5995e5fd6ad72097ba6714",
+   "bytes": 177071,
+   "estado": "na-fila"
+  },
+  "2020-vigas-bambucreto": {
+   "sha256": "fa7b8d73724efb18b61ccf3bcd77a216551f7a5783c219bfb1d12a7664bc5cb3",
+   "bytes": 1929135,
+   "estado": "na-fila"
+  },
+  "2021-connections-for-bamboo-structures": {
+   "sha256": "9090b08f140b03df6e9dfd591c0116a46b01f0536be0458ef2609b37afdad084",
+   "bytes": 2195322,
+   "estado": "na-fila"
+  },
+  "21778046-1-caderno-01-zenodo-v1.2": {
+   "sha256": "c77115d2d984af295cbf945cb9b04751998c8cae379927c226d8f5e319218d15",
+   "bytes": 113437,
+   "estado": "na-fila"
+  },
+  "21778046-2-caderno-01-zenodo-v1.2-en": {
+   "sha256": "03b495522214b6d359edc545358e55417b6034d4994bb9dd703afbef1899ddef",
+   "bytes": 114847,
+   "estado": "na-fila"
+  },
+  "21778047-1-caderno-04-zenodo-v1.3": {
+   "sha256": "7620c42b332cfc351c02b6065b9e1b74ab892b5c0a20eb91bfb48e4d4f86477e",
+   "bytes": 90541,
+   "estado": "na-fila"
+  },
+  "A07_Mncwango_2019_Laboratory_Investigation_Appraisal": {
+   "sha256": "a3deeb8589bafe2a05b5d36ea3b91d792cbcdfe52702327d5c5222fff86dbc23",
+   "bytes": 3626507,
+   "estado": "na-fila"
+  },
+  "A09_Ostapiv_2018_Cupulas_Geodesicas_Bambu": {
+   "sha256": "b8dc580aac59b62b7f333277030aa20f21801ac350790012a09430324f6a8380",
+   "bytes": 821422,
+   "estado": "na-fila"
+  },
+  "A11_Rottke_Tonges_2004_Bamboo_Dome_RWTH": {
+   "sha256": "c733fef6a90618dfb6f5ae20533a622ec7ae8464cf4d8a0e416ad4fd5e03756c",
+   "bytes": 4241769,
+   "estado": "na-fila"
+  },
+  "A12_Teles_2016_Fuller_LILD_PUCRio": {
+   "sha256": "c7fedec26597255a5953af142478be4adb7b760b30fe86f25a51d5e5e7b1c296",
+   "bytes": 1235852,
+   "estado": "na-fila"
+  },
+  "A13_Marinho_2013_PU_Mamona_Particulas_Bambu": {
+   "sha256": "852a5f0638407aabd13b1bd6a39773cd6fe26422138d48a07bc2a81e0bb4a543",
+   "bytes": 2659835,
+   "estado": "na-fila"
+  },
+  "AKAA_2010_OnSiteReview_GreenSchool_Bali": {
+   "sha256": "322f6a46d57249a02d43e8822fb03f51c01a104f7ee5816978d80494207aef68",
+   "bytes": 5855869,
+   "estado": "na-fila"
   },
   "ATSDR_tp26_BORON": {
    "sha256": "73fe514940090d688cf9c5cb7a0c1928e3afa4eecd97fb24312674fa990f4244",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 10520081
+   "bytes": 10520081,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-atsdr-2010-perfil-toxicologico-boro.md"
+  },
+  "Allometric-models-for-estimating-biomass-storage-and-carbon-_2023_Advances-i": {
+   "sha256": "63051fb6650162f64207fea311e9759db71a25fef661ed4a06e0ca07f9b1600f",
+   "bytes": 1586444,
+   "estado": "na-fila"
+  },
+  "Assessment-of-physical--mechanical--and-chemical-properties_2023_Advances-in": {
+   "sha256": "961ca378570f655926938d46b6a6c8041ee2d53326f237f66e1b8c46284928a1",
+   "bytes": 7589219,
+   "estado": "na-fila"
+  },
+  "BR_CONAMA_357_2005_Qualidade_Aguas": {
+   "sha256": "7ec713c45154ba60ee9e43535580548b98c0bcce4abddef1a9543c46db29e21f",
+   "bytes": 205937,
+   "estado": "na-fila"
+  },
+  "BR_CONAMA_430_2011_Efluentes": {
+   "sha256": "cd077d102b9427dcd20dcb8b2a812f0b54945965663c4a21d1667d80b9340da6",
+   "bytes": 158284,
+   "estado": "na-fila"
+  },
+  "Bamboo-Construction-Manual-for-Single-story-Housing": {
+   "sha256": "8cc9a51c5c85c14c09beae76fb2fb9860a7c465f0513a411f68612a5e17afe95",
+   "bytes": 61048717,
+   "estado": "na-fila"
+  },
+  "BambooandSustainableConstruction-frontpagechapter2": {
+   "sha256": "922ed28cf5ad04c83a92682be0c382423c395f06c6f8ecddf68276331a9ef914",
+   "bytes": 276415,
+   "estado": "na-fila"
+  },
+  "BioRes_21_2_5576_Wang_QXSPWNSYS_Review_Status_Round_Bamboo_Building_25239": {
+   "sha256": "a18c94aa0aa89757b2af645b5699e19d0ac1be08a87420b073e2e1e924c3a77c",
+   "bytes": 1718310,
+   "estado": "na-fila"
+  },
+  "Boat‑shaped houses_Article_818": {
+   "sha256": "085caf37bb7760167a326e63b8c0ea00a47ab791412190c6212aa69d4e4790b0",
+   "bytes": 4911070,
+   "estado": "na-fila"
+  },
+  "CD-9208-Comportamiento-sismo-resistente-en-una-estructura-espacial-de-cana-guadua": {
+   "sha256": "b861e2f5f32c0c3d8da501bb2f529b5398ad68da9395afc4bba5f7bd99e87476",
+   "bytes": 11873475,
+   "estado": "na-fila"
+  },
+  "CQ Chen -SJ Zhang-degradacao do bambu-fungo": {
+   "sha256": "a9eb0f5e0eefe1faad11092541d9467064c3c00ced21f4f3f81a9371eed3c84c",
+   "bytes": 7710850,
+   "estado": "na-fila"
+  },
+  "Chamada+66-2013": {
+   "sha256": "656424ff1d2343175197cc1a4d2a68b8c386b9567b2111e124efa9e2becb8bff",
+   "bytes": 190973,
+   "estado": "na-fila"
+  },
+  "Continuity_through_change_community-led_adaptation": {
+   "sha256": "78c9589c63f9eb39ae96affa9957f5e1ff631acb9d01fca5549312ce40c131c3",
+   "bytes": 3591291,
+   "estado": "na-fila"
+  },
+  "Culm-dynamics-of-dwarf-bamboo--Sasa-kurilensis-Makino--amp_2023_Advances-in-": {
+   "sha256": "9bd44a0b0e4a190657be29994bac0b7207a5bfa7ceeb32115cdf899cf18f1fd3",
+   "bytes": 1789310,
+   "estado": "na-fila"
+  },
+  "Dossiê de Governança e Compliance - Prova Jurídica FINEP": {
+   "sha256": "ee549af77d85c94c1d8ed596d781bbb974402343060457a35f56dad47e0874d1",
+   "bytes": 74202,
+   "estado": "na-fila"
+  },
+  "EPA_2008_Copper-Facts": {
+   "sha256": "4fcece6fe39539c96116701c4606ec3eef283086cedd747aedbee08688935211",
+   "bytes": 163015,
+   "estado": "na-fila"
+  },
+  "EPA_2009_RED_Coppers": {
+   "sha256": "2b643fdb2b54b60f7379957862f0d68915e572b9fa2352fdb6460e4540530771",
+   "bytes": 1287921,
+   "estado": "na-fila"
+  },
+  "Effect-of-nodal-cutting-position-and-plant-growth-regulator_2023_Advances-in": {
+   "sha256": "fec1c36e8ef3524d3e3a315ddc1ccd0cc9c8cca956d2c324d240b066be99f838",
+   "bytes": 790772,
+   "estado": "na-fila"
   },
   "Ferrarini_2012_CCA_Boro_Fluor": {
    "sha256": "a01db1821495a5d48795a57b9de8aa46b895f974c2c159e149cff797e57aeb47",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 233144
+   "bytes": 233144,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-ferrarini-2012-cca-boro-fluor.md"
+  },
+  "Gao_2020_Goldschmidt_Da_Qaidam_borate_isotopes": {
+   "sha256": "ed1e7c8b5e5a72d73fc610ed592c38de07bd1773b51a52aa62c10aca7d24e082",
+   "bytes": 97765,
+   "estado": "na-fila"
+  },
+  "HK_Labour_Dept_Bamboo_Scaffolding_Safety": {
+   "sha256": "c6374979f4b67b2672c3a2c6fbffc321ccdd550258401624d9316cd84c2bbb8f",
+   "bytes": 7408618,
+   "estado": "na-fila"
   },
   "Hermosilla_2019_SalarAscotan_lithium_boron_water": {
    "sha256": "918498f0301841d5b63c7332c2657edfc25fb6eb82457f0b16ebbaf39a474ea3",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 606545
+   "bytes": 606545,
+   "estado": "triada-e-excluida",
+   "motivo": "exclui-tema",
+   "justificativa": "tema diferente: litio e boro em agua salina / resistencia mecanica de laminas, sem tratamento"
+  },
+  "INBAR-WWF-2002-CIB4715": {
+   "sha256": "1ad1983cda846ffeba8cfd158b4d4a37dc89a349510c3e9df833c1955a2b7490",
+   "bytes": 1523104,
+   "estado": "na-fila"
+  },
+  "IS15912_2018": {
+   "sha256": "9d2df537bad12309a528933641a7e8494febe2699358ad66843cf62cb9af32b0",
+   "bytes": 1740633,
+   "estado": "na-fila"
+  },
+  "ISO 22157_2019(en), Bamboo structures — Determination of physical and mechanical properties of bamboo culms — Test methods": {
+   "sha256": "e66efe1b6a8514882ea75e7519017a58eafafd9081b0dc107995efab34cf0873",
+   "bytes": 121843,
+   "estado": "na-fila"
   },
   "Ibama_2024_Tanalith_CCA_C": {
    "sha256": "6a001a466477781056561ee02e944cc90860d332e9cdc50d71ba4c7b69e88b22",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 640911
+   "bytes": 640911,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-ibama-2024-tanalith-cca-c.md"
+  },
+  "MANIFESTO": {
+   "sha256": "84a0677862db6e0ca8a7e256eb5c0f87dbdb5b6d3cb0b9bcba900a58eba97935",
+   "bytes": 2240,
+   "estado": "na-fila"
+  },
+  "MANIFESTO_CUSTODIA": {
+   "sha256": "c4bb097b86076ac7113a7205441c33beba4912d16fe9f384f33a9bff5fedcba8",
+   "bytes": 45612,
+   "estado": "na-fila"
+  },
+  "MANIFESTO_SHA256": {
+   "sha256": "4e1eab3bd9e526258fa20f273834edff21f13263010468a31722be40d857c3a7",
+   "bytes": 600,
+   "estado": "na-fila"
+  },
+  "MINKE_Building_with_Bamboo_Birkhauser": {
+   "sha256": "0baee664435b009d74b28ae2f57ba18a86d6ae3320e451a3e6a0cb2fc24b0216",
+   "bytes": 69653538,
+   "estado": "na-fila"
+  },
+  "Manual-for-the-design-of-bamboo-structures-to-ISO22156": {
+   "sha256": "f5c278d80eb3bf4ad7a94895d36a60ebc4ccf6c6430954a62ddbbe694d39079c",
+   "bytes": 41316253,
+   "estado": "na-fila"
+  },
+  "Nomenclature for engineered bamboo": {
+   "sha256": "7f115109b7d0178b9ecdd5d4369c50d4ff3526ffce3b904e1856af93b47812d5",
+   "bytes": 1058767,
+   "estado": "na-fila"
+  },
+  "Norma E.100 Bambú": {
+   "sha256": "e1fb16f76ce30a268b568bb6a829cbedff8c83fa6b797205e9fd0c5935825a45",
+   "bytes": 5568005,
+   "estado": "na-fila"
+  },
+  "P03-01_Castor_Oil_PU_Bamboo_Charcoal_Polymers_2018": {
+   "sha256": "818ab95ff7248086645ccb7a68924e50e866080832c973004deaee59ef79a0ac",
+   "bytes": 2975828,
+   "estado": "na-fila"
+  },
+  "P03-02_Bamboo_Fibre_PU_Foam_BioResources_2026": {
+   "sha256": "7198c8c8386fd5417f6d47dfe69cad0a4517f94a1e41bca30a9116aca78578cd",
+   "bytes": 899512,
+   "estado": "na-fila"
+  },
+  "Plano de Trabalho FINEP - Formato Oficial de Submissão": {
+   "sha256": "4c16e0486b419ece5ad5cfefa3762a48230da44e1fd17b43d2e606ac0b12d14d",
+   "bytes": 103213,
+   "estado": "na-fila"
+  },
+  "Potential-application-and-regeneration-of-bamboo-biocha_2023_Advances-in-Bam": {
+   "sha256": "34ff13f121b57661047e5ad233359739038156a67efe8b4abe8df2edec80891a",
+   "bytes": 1440343,
+   "estado": "na-fila"
   },
   "RETRACTED--Thermal-treatment-of-bamboo-with-flame--infl_2023_Advances-in-Bam": {
    "sha256": "4a864e17877b619381f5d3f9143fb488b9bf1519c6c9dd1085803c7b7043f510",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 8194636
+   "bytes": 8194636,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-advances-2023-chama-bambu-retratado.md"
   },
   "Rusch_2023_CCB_Bambu": {
    "sha256": "c394489567bc801af4bb1fa983e397322324f63478aacb035266da8a77264db1",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 2251942
+   "bytes": 2251942,
+   "estado": "na-fila"
   },
   "Scussel_2020_CCA_Cinzas_Lixiviado": {
    "sha256": "4fb6507e2a964a0a7fa908bc4b3b1876c25bdc7e5dc06542ebf6bff7516f13ec",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 3750735
+   "bytes": 3750735,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-scussel-2020-cca-cinzas-lixiviado.md"
+  },
+  "Seismic-performance-assessment-of-a-multi-story-bamb_2023_Advances-in-Bamboo": {
+   "sha256": "5f1719f947eeb5be25d437c7a59d02fb2a5137d0432cf1cdba2c55cfc77770da",
+   "bytes": 1207764,
+   "estado": "na-fila"
+  },
+  "Sistema epóxi-poliuretano modificado com polifosfato de amônio para compósitos de bambu": {
+   "sha256": "393874cf1321fe61e6a1e7072ba4fe99fb5269429196fc71f05aeba820aa50ce",
+   "bytes": 12321916,
+   "estado": "na-fila"
+  },
+  "Slenderness-coefficient-and-growth-characteristics-of-Afr_2023_Advances-in-B": {
+   "sha256": "4e5d80d84125afec7d51cee8d61a0e5962e0529d1d79ed45709c5bedef0890fa",
+   "bytes": 3693420,
+   "estado": "na-fila"
+  },
+  "Small-scale-spatial-patterns-of-bamboos-Bashania-fargesii-_2023_Advances-in-": {
+   "sha256": "1f35007992ae8004a17ac9973af4565d1a152121a48db2871d1b67999d60609b",
+   "bytes": 3385171,
+   "estado": "na-fila"
   },
   "Souza_Demenighi_Preservantes_Naturais": {
    "sha256": "b0217246d683531e12030c5bf95ff3c39123a06ad1a8a50a40931757a1287df6",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 981853
+   "bytes": 981853,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-souza-2016-preservantes-naturais.md"
+  },
+  "Sustentabilidade e arquitetura uma reflexão sobre o uso do bambu na construção civil": {
+   "sha256": "bf7b23216fa414a76070df573235bcd43d8cf05f63915a2bf2dfea395973e934",
+   "bytes": 7496446,
+   "estado": "na-fila"
+  },
+  "T02-E02-Unchaisri-2025-drum-pyrolyzer": {
+   "sha256": "73d51be4954d1ec644437728b559defbbe63a7b5d7dfaa9fbe4154ebe3076176",
+   "bytes": 544570,
+   "estado": "na-fila"
+  },
+  "T02-E06-Arsyad-2020-woodj": {
+   "sha256": "a07799da5994f07ce244f1ec7a9feba900643a24fa9ef844bb192f9ee93c67db",
+   "bytes": 285751,
+   "estado": "na-fila"
   },
   "T02-E08-Acosta-UTP-tratamento-termico-guadua": {
    "sha256": "5cdff8f03b52541d9afa7fa031d06cfded7e6aee5eaa2efc831a31691085b13a",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 2617353
+   "bytes": 2617353,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-acosta-2021-tratamento-termico-guadua.md"
+  },
+  "T02-E12-Fang-2018-bamboo-activated-carbon": {
+   "sha256": "6d76a0d445a3eb2da81debf0c5ff988f56fe69d290a7c82d07135364afab2fa6",
+   "bytes": 1242027,
+   "estado": "na-fila"
+  },
+  "Trujillo Jangra and Gibson (2016) unformatted": {
+   "sha256": "cac1e6d049d4106981070a1e53f11d4a1b82e30d07295f2afbda0623a0ea9a22",
+   "bytes": 1169090,
+   "estado": "na-fila"
   },
   "USDA_AMS_soluble_boron_products_TR2022": {
    "sha256": "997faa1483bb175e4cad04234c7a6116ed130ab8c6ca9d33460048b0e656605f",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 658425
+   "bytes": 658425,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-usda-2022-boron-products.md"
+  },
+  "Um novo bambu transparente retardante de chamas": {
+   "sha256": "ed515865a10ec781322bfcd5218e99fae95a8b8d1805bdc4a34f909223ff5b20",
+   "bytes": 5758650,
+   "estado": "na-fila"
+  },
+  "VernacularArchitectureofMajuliAssamMeaningModelandMetaphor": {
+   "sha256": "83ad77e81f9877cc272a6e3600082c5c887f347fa4c9bc0f935796fffa2fbd79",
+   "bytes": 1155635,
+   "estado": "na-fila"
+  },
+  "WHO_2004_Copper-in-Drinking-Water_Background": {
+   "sha256": "ea53cf69135516258e79fc3c705fa344106f3dca05c7bce4fee16e6515c14fc6",
+   "bytes": 278146,
+   "estado": "na-fila"
+  },
+  "WHO_2022_Copper_Chemical-Fact-Sheet": {
+   "sha256": "583df9ac1be9908eda6b2c47af71aaada3a544fe81c8abc56223c89c8b14df9f",
+   "bytes": 59807,
+   "estado": "na-fila"
+  },
+  "anexo-01-zenodo-en": {
+   "sha256": "75fea9d295d2609326d2fdfd6786d2e51832155c1f6977a9aa708b25e79d183d",
+   "bytes": 71037,
+   "estado": "na-fila"
+  },
+  "azadeh-2018-calor-propriedades-dendrocalamus": {
+   "sha256": "d6d1b50ef1a93089786ca6740d1a8827dd153919283336c36eb369aea1a00d39",
+   "bytes": 15136792,
+   "estado": "na-fila"
+  },
+  "bambu-engenheirado-sharma-2015": {
+   "sha256": "c87f7e7b4533132e96324074cf99fee934b7cc8e8166c63738ddc1c1df3bede5",
+   "bytes": 2451997,
+   "estado": "na-fila"
+  },
+  "cabos-de-bambu-fundamentac-a-o-e-memorial": {
+   "sha256": "97050a985502096aac99d22e45c495178e9340224d18c24a89e28f8b863bbbf9",
+   "bytes": 3655925,
+   "estado": "na-fila"
   },
   "caderno-01-preservacao-socioecologica-bambu-v1.0-rc1": {
    "sha256": "86d6aa7ce360d75995e67a27d06cedd4be4a25450d95b663966a43b5af470bfd",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 104662
+   "bytes": 104662,
+   "estado": "triada-e-excluida",
+   "motivo": "exclui-proprio",
+   "justificativa": "obra do proprio acervo (caderno do autor), nao fonte externa a fichar"
+  },
+  "caderno-01-zenodo-en": {
+   "sha256": "b56cb02f894a415b77b819356749c5dc35184bdcb56a37ea31aff23ddab74b48",
+   "bytes": 146968,
+   "estado": "na-fila"
+  },
+  "caderno-01-zenodo": {
+   "sha256": "837709aa6cbf628eda11fd5bc27d889473f016821cb99352df97b6b16334ba5b",
+   "bytes": 152288,
+   "estado": "na-fila"
+  },
+  "caderno-02-colmo-condicionado-componente-protegido-v1.2-rc1": {
+   "sha256": "b5ebf7fd27d7401b08d6a15a7d505a8ea466f11566a4dfa5c2646fb47308f4f7",
+   "bytes": 74134,
+   "estado": "na-fila"
+  },
+  "caderno-02-edicao-publica-defensiva-v1.1": {
+   "sha256": "a3d0b95c96a57a1291c00d971a283ed626745d83deecab3360eda0a9909470cd",
+   "bytes": 86536,
+   "estado": "na-fila"
+  },
+  "caderno-02-zenodo-en": {
+   "sha256": "f1998f79b327c6ba16ac851b32485f94376f8c2dd6bcb3ae7a79008cc8b61ab9",
+   "bytes": 81650,
+   "estado": "na-fila"
+  },
+  "caderno-02-zenodo": {
+   "sha256": "6c3f3eb543814177a2b2c07ea32038565e41d2cee6cc1f9fc97507f14f71b201",
+   "bytes": 99182,
+   "estado": "na-fila"
+  },
+  "caderno-03-capacidade-produtiva-territorial-v1.0-rc1": {
+   "sha256": "db923068fe17f23b8b0d7b16bfacf2914841774e885469e139221d9ee3522153",
+   "bytes": 90396,
+   "estado": "na-fila"
+  },
+  "caderno-03-zenodo-en": {
+   "sha256": "b1ce4c213ad5bc3cabeeef0ed943e76484aab6aadb3cf2d9b062228596389c80",
+   "bytes": 80498,
+   "estado": "na-fila"
+  },
+  "caderno-03-zenodo": {
+   "sha256": "d8e8b905a6f452af88c12b0a733d05f3e87d5ff9a12ddf69c87312a2118c421d",
+   "bytes": 121096,
+   "estado": "na-fila"
+  },
+  "caderno-04-prototipo-conformidade-normas-ensaios-v1.0-rc1": {
+   "sha256": "68acc7e122506d3e4df7a97d5979c56f359bffd349313ba74b4caa5eaf54492a",
+   "bytes": 92368,
+   "estado": "na-fila"
+  },
+  "caderno-04-zenodo-en": {
+   "sha256": "0f3d146627dc5e6ed9fcede8c6cb68d04e8dda6026e3dbf06ea31ace412ffe9a",
+   "bytes": 72868,
+   "estado": "na-fila"
+  },
+  "caderno-04-zenodo": {
+   "sha256": "cf06a6f611a18fcb3094df2cb3d875dad64d8aeb497d06e04b6f5d49f2b085ca",
+   "bytes": 119359,
+   "estado": "na-fila"
+  },
+  "caderno-05-do-componente-ao-habitar-v1.0-rc1": {
+   "sha256": "5576c9a9337ce1577bbabc147c1ad44950c7e949c863aa8ac38ee8bc2e7b0ea9",
+   "bytes": 86516,
+   "estado": "na-fila"
+  },
+  "caderno-05-zenodo-en": {
+   "sha256": "fad8154903d9548a7f98268d9f07dde392038144b3c7b2e936e82ec15a544768",
+   "bytes": 75339,
+   "estado": "na-fila"
+  },
+  "caderno-05-zenodo": {
+   "sha256": "62445de6a4620c355e15c8671dc37353cfeda79606ae60d8b315c246df6c486a",
+   "bytes": 113952,
+   "estado": "na-fila"
+  },
+  "caderno-06-biochar-pirolise-uso-cascata-v1.0-rc1": {
+   "sha256": "953545b762b23bed999e3b7b5ba88456d1b59a99ffb4b293c6cfcc035b566b43",
+   "bytes": 75675,
+   "estado": "na-fila"
+  },
+  "caderno-06-zenodo-en": {
+   "sha256": "e84fb2bc663938ca7f3e81466f4316644063e8eb499588aef91baf24ba16e9f2",
+   "bytes": 73301,
+   "estado": "na-fila"
+  },
+  "caderno-06-zenodo": {
+   "sha256": "e640e19180c828a80391909f7aab4dd19dd3f29efe40abce64b6a9942b2d9a6e",
+   "bytes": 105777,
+   "estado": "na-fila"
+  },
+  "caderno-07-ciclo-fechado-crise-planetaria-v1.0-rc1": {
+   "sha256": "02a76bd6a4c98e5b9c5b320c1817363c31b394c14f212fce865433bd30b4038d",
+   "bytes": 86770,
+   "estado": "na-fila"
+  },
+  "caderno-07-zenodo-en": {
+   "sha256": "37b92ef5d17990211d19a99b63248f68ea7baf22e5b3ecdaa852d57a7d25037f",
+   "bytes": 73993,
+   "estado": "na-fila"
+  },
+  "caderno-07-zenodo": {
+   "sha256": "683bc32f84d268599deb17cbf43b916443e5552014e26443b6ace60e2ed4f362",
+   "bytes": 113240,
+   "estado": "na-fila"
+  },
+  "drumond-wiedman-2017-bambus-no-brasil": {
+   "sha256": "73165684aeaf03640405641e5aa1327de514afa29fa455dd830e5d4f77ddf40b",
+   "bytes": 22523164,
+   "estado": "na-fila"
+  },
+  "drury-2023-sustainability-15-6472": {
+   "sha256": "3d6ebef3a0b7380e59eb4d1169061fa73072ca4443fdd4cb0a95bff4d66b40e5",
+   "bytes": 3235587,
+   "estado": "na-fila"
+  },
+  "ensaio-bambu-sem-manejo-riscos-regulacao-en": {
+   "sha256": "aa9681544304fb34792416e8a64dbb1f914ded5da259c35cfe7732c2a38be3e0",
+   "bytes": 96623,
+   "estado": "na-fila"
+  },
+  "ensaio-bambu-sem-manejo-riscos-regulacao": {
+   "sha256": "0dc0bae30efd9b6309f10a1c0d584a94a1633e142fdde0a34a474aaef362f13e",
+   "bytes": 96577,
+   "estado": "na-fila"
+  },
+  "equador-nec-se-guadua-2017": {
+   "sha256": "b5a4ae2d3feeb3fab776e4c73b6bf5c08413a654dedb6ebff7307f15b30ebb42",
+   "bytes": 5309663,
+   "estado": "na-fila"
+  },
+  "adier-2023": {
+   "sha256": "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127",
+   "bytes": 9738973,
+   "estado": "na-fila"
+  },
+  "alvarez-2014": {
+   "sha256": "9880327684178b9d215cfdcfef2ebe64b14b30713034e8456ead0436e0ed1c39",
+   "bytes": 709880,
+   "estado": "na-fila"
+  },
+  "alves-2025": {
+   "sha256": "60c32dab738b2b542645761924cbf27907b7c61ae4d080be2265581ae9e1d3c6",
+   "bytes": 15716462,
+   "estado": "na-fila"
+  },
+  "anvisa-2006": {
+   "sha256": "da15f9033ae2de418237467bd0a33b69e732f80dcf94b6f7014a406ba899adfb",
+   "bytes": 75987,
+   "estado": "na-fila"
+  },
+  "araujo-2025": {
+   "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "bytes": 427717,
+   "estado": "na-fila"
+  },
+  "atsdr-2010": {
+   "sha256": "610471bd837eeb2c99f5ed2ea1cec94b56ef9696efaf19fbaa1023e6f646800a",
+   "bytes": 548453,
+   "estado": "na-fila"
+  },
+  "beraldo-2014": {
+   "sha256": "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9",
+   "bytes": 305177,
+   "estado": "na-fila"
+  },
+  "bjb-2023-antimicrobiano-guadua": {
+   "sha256": "527685dbdff8ec3489effc87cb00c92d96b34e1ffef15dd6649aedebf2fe674f",
+   "bytes": 628586,
+   "estado": "na-fila"
+  },
+  "bjb-2023-coleobrocas-bambusa": {
+   "sha256": "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6",
+   "bytes": 395210,
+   "estado": "na-fila"
+  },
+  "brioche-2026": {
+   "sha256": "a7606ad4a3c2b0b24d3fd7f3092fdd71f6256b196875137d9b9dfb1c591d2ec9",
+   "bytes": 115584,
+   "estado": "na-fila"
+  },
+  "bussinger-2024": {
+   "sha256": "bb08fb125ca6febc29f6e7ddf0d62ec6130b25a1a6808381f632634ebc60cd32",
+   "bytes": 70142566,
+   "estado": "na-fila"
+  },
+  "california-1983": {
+   "sha256": "0c4144968e22db0f0a8a8f9f02361d0aebe94aa8c32922e88afc351843ef2c22",
+   "bytes": 1116270,
+   "estado": "na-fila"
+  },
+  "campos-2007": {
+   "sha256": "0c65ad4508ffa69f0e9b3359605bb2c352f3c545f42c9ef61dd99fe94e512e75",
+   "bytes": 148240,
+   "estado": "na-fila"
+  },
+  "carvalho-2013": {
+   "sha256": "7ecbd7342bc91beb29c7158dd02fb658235c665e785baf59fa48b9e3493403bd",
+   "bytes": 5055304,
+   "estado": "na-fila"
+  },
+  "cerne-2021": {
+   "sha256": "20638f9029eada0e8f650eb972311d5dbdde3160e32219a629f0f888cbc8cbde",
+   "bytes": 1804897,
+   "estado": "na-fila"
+  },
+  "china-bamboo-connections-review-2019": {
+   "sha256": "4d911c50ea39292d82c721324c39affe4e0f3ddab3b01609880fd2f8c4437ca8",
+   "bytes": 2440404,
+   "estado": "na-fila"
+  },
+  "chmp-2021": {
+   "sha256": "0bdd9aaa3fb35df2effaadc98f9dfeac76f5a51b70d14c856f746faa67e26982",
+   "bytes": 1376513,
+   "estado": "na-fila"
+  },
+  "coelho-2007-tratamento-com-borax": {
+   "sha256": "da530b55b9a21947111379e8bf3a74e4e2f472aa3c4ed670d65834a952c71a8e",
+   "bytes": 682,
+   "estado": "na-fila"
+  },
+  "cordero-1990": {
+   "sha256": "41baaf2bb3831644d5bc7eb786ec401a56130cc663828640124a21f82fc4d741",
+   "bytes": 6623238,
+   "estado": "na-fila"
+  },
+  "costa-2015": {
+   "sha256": "c8e4519e1838066f06f45a2081bbec27909e7847c7fd37451ab903a2c3c53f2a",
+   "bytes": 1302062,
+   "estado": "na-fila"
+  },
+  "doninck-2020": {
+   "sha256": "f3b4a012da7d6a78ebda7da870b988f397289ddadca02b05f2e24bdc14df3b1c",
+   "bytes": 9964969,
+   "estado": "na-fila"
+  },
+  "europeia-2023": {
+   "sha256": "0dfd512002943e5f8c575b91922caebbc96f5d0afc31f19a095ffadc23772943",
+   "bytes": 33953,
+   "estado": "na-fila"
+  },
+  "fadrique-2021": {
+   "sha256": "a5c4fd7e91f7adf14492b674e83b9e1a2a46408fe8d38ec3b272c31c4b4c52c9",
+   "bytes": 10929702,
+   "estado": "na-fila"
+  },
+  "ferrarini-2012": {
+   "sha256": "5b9e9042871d1cfe27044650ac60e36bd75274533540abb065fe214ded58058a",
+   "bytes": 253785,
+   "estado": "na-fila"
+  },
+  "ferreira-2020": {
+   "sha256": "e4855ac42ad459e77f8bccf00a91478a53ea09f78b71863dad4d12cb88bfbd0c",
+   "bytes": 1389720,
+   "estado": "na-fila"
+  },
+  "ficha-abpm-fg4mad-destinacao-residuo-madeira-tratada": {
+   "sha256": "ec643f7b088711aa4a815d7a4efd78df8a2a57ab01f7e9d6470dbcec97b9de2e",
+   "bytes": 1922145,
+   "estado": "na-fila"
+  },
+  "ficha-blog-tsc-como-tratar-bambu": {
+   "sha256": "44052758f84aae4bcbf504e48cbb64aef8690c0f1b5f1a8b44bdb06bb685ab2d",
+   "bytes": 20529,
+   "estado": "na-fila"
   },
   "ficha-embrapa-cot110-tratamento-madeira-propriedade-rural": {
    "sha256": "86de88b29be0fef34554121dc7a670f71975cf91ddf3664a422525d6b0fd1485",
-   "custodiado": true,
-   "estado": "pendente",
-   "bytes": 5087230
+   "bytes": 5087230,
+   "estado": "na-fila"
+  },
+  "ficha-espaconaturalmente-bambu": {
+   "sha256": "c69661b808259826f23fb3d678797b7db8732b5f3d56786977d704ad9272c11f",
+   "bytes": 11062,
+   "estado": "na-fila"
   },
   "ficha-iema-es-nt01-2023-preservacao-madeira": {
    "sha256": "57576709749df7d43d5293080aa8ea160ef5a66df922abbf46dd0770151f4c22",
-   "custodiado": true,
-   "estado": "pendente",
-   "bytes": 1258007
+   "bytes": 1258007,
+   "estado": "na-fila"
+  },
+  "ficha-in05-92-ibama-destinacao-final-residuos": {
+   "sha256": "69f340be735b31b557d554896b8995a8d8adae6f7daafd3e389081c5f5df5265",
+   "bytes": 130080,
+   "estado": "na-fila"
   },
   "ficha-pi292-89-registro-preservativos-madeira": {
    "sha256": "a7d085cd9bd0bdd85d17a72ccc4c2bf17bdf18c7858b4b1ffb8bfc1c2cbd23cb",
-   "custodiado": true,
-   "estado": "pendente",
-   "bytes": 103925
+   "bytes": 103925,
+   "estado": "na-fila"
+  },
+  "ficha-pn151-97-ibama-risco-ambiental": {
+   "sha256": "372e9324d178cb9442ced3d5b9f5cc0f04b799d0362810035d9c616d56bea20a",
+   "bytes": 229412,
+   "estado": "na-fila"
+  },
+  "filho-2018": {
+   "sha256": "5cb89ef3ab1f467d493ebf00b40f2e1cc91a8feb6e1b180c4894b43d8fe0699a",
+   "bytes": 5553319,
+   "estado": "na-fila"
+  },
+  "gauss-2020": {
+   "sha256": "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a",
+   "bytes": 15291496,
+   "estado": "na-fila"
+  },
+  "gauss-2023": {
+   "sha256": "e00f8cb9c5fb6aae8349b2521047b0fdae9dd2cc1e81efb8f0b66e25a107f84e",
+   "bytes": 136685,
+   "estado": "na-fila"
+  },
+  "godoy-junior-2024": {
+   "sha256": "4be269ac7976acafdf9cfe286f570de5db2e5a2c009c0597fb9f1d6c5dfa234f",
+   "bytes": 2255086,
+   "estado": "na-fila"
+  },
+  "hksar-2025": {
+   "sha256": "55a0b1d10d810705147baa026d28917f9122b9dfd4a390a35c4745744e32fe9b",
+   "bytes": 851269,
+   "estado": "na-fila"
+  },
+  "inbar-bru-v6n2-2025": {
+   "sha256": "1d5294cb838eff68787db7f4adac509441ca2ce6649b27148dd273456a28bd6a",
+   "bytes": 16587975,
+   "estado": "na-fila"
+  },
+  "kaminski-2016": {
+   "sha256": "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d",
+   "bytes": 1350245,
+   "estado": "na-fila"
+  },
+  "laroque-2022": {
+   "sha256": "bdcb7a683fb486e193553748d7ac36366fe894ea639e6da45a326e2f9e254a90",
+   "bytes": 938791,
+   "estado": "na-fila"
+  },
+  "lei-12305-2010-pnrs-residuo-bambu": {
+   "sha256": "e2b7bff3b974f746caddd9544f8eac2c8287c0804eb0752484c434ffca51b378",
+   "bytes": 148676,
+   "estado": "na-fila"
+  },
+  "lei-12484-2011-pnmcb-bambu-sem-residuo": {
+   "sha256": "68dddf6c6a83348ca1d1a26a3a450d7c6e1767ab5168eb784a82dc49471cccba",
+   "bytes": 9281,
+   "estado": "na-fila"
+  },
+  "lima-2019": {
+   "sha256": "a58ab235a126547e29a3ca498df5f8ac4b1a9717b891ddeb5682ee7098d0a809",
+   "bytes": 9276845,
+   "estado": "na-fila"
+  },
+  "liu-2015": {
+   "sha256": "7fb48631cee95391acc31f2b0f2c6673cbf2a33b4ea3901c3b2a1ff4f44e0d1a",
+   "bytes": 1349915,
+   "estado": "na-fila"
+  },
+  "liu-2023": {
+   "sha256": "c26f8912697d117a34f3c7de011162a2f68c5a5c4ae8135076472d1805115eaf",
+   "bytes": 450061,
+   "estado": "na-fila"
+  },
+  "lu-2015": {
+   "sha256": "27c9f7fff035966ba597ef250f7b7c13152cf54b5b07388a71bd97939eb0a77d",
+   "bytes": 1197591,
+   "estado": "na-fila"
+  },
+  "marcal-2018": {
+   "sha256": "73f688958de3220b77e9e6b739ffbb6bc06cc920fb13aea04c6875e3437dd020",
+   "bytes": 8787444,
+   "estado": "na-fila"
+  },
+  "martins-2017": {
+   "sha256": "e853524f80dbdb9f40c3ebc31b7874d7c74b592212b2427fcb396503ce00936c",
+   "bytes": 1890013,
+   "estado": "na-fila"
+  },
+  "martins-2021": {
+   "sha256": "7f90970f427f48b308fbd5afbd070ace85b34f84a10b653545622e8cf6e53d96",
+   "bytes": 3239000,
+   "estado": "na-fila"
+  },
+  "mendonca-2018": {
+   "sha256": "65858cdc04b819f7637683cf90263c5dd179c9bfa922fdc4ee3d67f32cb8b6c6",
+   "bytes": 4365332,
+   "estado": "na-fila"
+  },
+  "ministerio-de-ecologia-e-meio-ambiente-da-china-mee-2023": {
+   "sha256": "29f9038e2d7f837ed12276f1b9dd3784a65a9871149f4161a3c30188d4976945",
+   "bytes": 52396,
+   "estado": "na-fila"
+  },
+  "miranda-2020": {
+   "sha256": "1157fdd70cd513071eb377530412ee2b3d1a34e9e43e81653c0d135b9131d6df",
+   "bytes": 798799,
+   "estado": "na-fila"
+  },
+  "mustefaga-2019": {
+   "sha256": "7c7ce6885af8d7b6604c992eedaec7dc33b548387693cd774afef9ff2607abbd",
+   "bytes": 469387,
+   "estado": "na-fila"
+  },
+  "neotropical-bamboo-review-2024": {
+   "sha256": "986b98d4bcff6c91079f04f04c0549839dc1de05ef21415e6879ab659972581d",
+   "bytes": 3508114,
+   "estado": "na-fila"
+  },
+  "niosh-2026": {
+   "sha256": "e861992b228b2fd66e0ccd675232d8fdb8fb7c3ab006dd9272f9901c2059d970",
+   "bytes": 287775,
+   "estado": "na-fila"
+  },
+  "nmba-2006": {
+   "sha256": "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41",
+   "bytes": 744646,
+   "estado": "na-fila"
+  },
+  "nsr10-titulo-g-guadua": {
+   "sha256": "c7e7aaf731e9d71569449ae854708fa6daa1b0f39da84c8838b5b3caa4bcf774",
+   "bytes": 1671399,
+   "estado": "na-fila"
+  },
+  "oliveira-2025": {
+   "sha256": "fcf4d56db8d74da25d5010ab9adcaa0831caf0e853ef47f4d394d5b97814e8c5",
+   "bytes": 959437,
+   "estado": "na-fila"
+  },
+  "pena-2013": {
+   "sha256": "77456c5fb06fd95bc64fda80f59b4936bc28e22fb6feea5803d0f41041bfdc37",
+   "bytes": 4366223,
+   "estado": "na-fila"
+  },
+  "pereira-2012": {
+   "sha256": "79fca736489fd7f14a863436063f1c0cdd8c23ea004accee258b3385044b921c",
+   "bytes": 2391412,
+   "estado": "na-fila"
+  },
+  "pimentel-s.d.": {
+   "sha256": "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35",
+   "bytes": 327793,
+   "estado": "na-fila"
+  },
+  "prabandono-2023": {
+   "sha256": "3160d068bd398431ca2c32b8723f0c5e812a9e3cf4c7b9e716e6bf8155abef12",
+   "bytes": 536506,
+   "estado": "na-fila"
+  },
+  "prc-2021": {
+   "sha256": "a8def07d12bd8bfa027d0309144d12952b3815dd6d37141aba678635984b499d",
+   "bytes": 106603,
+   "estado": "na-fila"
+  },
+  "ren-2016": {
+   "sha256": "299a392b83a551c05307b4c2d4850150aabdab6a280a03d859c4d6471ce044d4",
+   "bytes": 1671282,
+   "estado": "na-fila"
+  },
+  "revista-bambu-rbb-2022": {
+   "sha256": "5c752c5be85d2f7ff1d7966ba5337c8ca6e71d8eab275dd5c40b758848856ddb",
+   "bytes": 3408646,
+   "estado": "na-fila"
+  },
+  "rmat-2024": {
+   "sha256": "4941e9c79b2ec99cdc5763c56fa6bf2a27536595cd16951d31cf0be6ecb7aa3b",
+   "bytes": 7443160,
+   "estado": "na-fila"
+  },
+  "ruggiero-2021": {
+   "sha256": "0b9a526c62bb3c9f3740f4bbb50f580b4812e752b5e5038910854d23007589e7",
+   "bytes": 20320896,
+   "estado": "na-fila"
+  },
+  "rusch-2023": {
+   "sha256": "6fa0f1177b96b39873274c693c0a894c366da31ae2dc43bc0014ebde84fa6942",
+   "bytes": 28925,
+   "estado": "na-fila"
+  },
+  "sa-2022": {
+   "sha256": "a308eee0fdd4ec77adfa0b27685534c26de2125428e99c7f36a248c2112bebc7",
+   "bytes": 2349479,
+   "estado": "na-fila"
+  },
+  "santos-2020": {
+   "sha256": "b5481780d7bb77652a9a98aa1fba47282105864c086d3953972e63d492dd9665",
+   "bytes": 3881142,
+   "estado": "na-fila"
+  },
+  "santos-2023": {
+   "sha256": "3a87aaee388cb5b45cc9060bc608bbd1a8139a6b44d5a6009055b664afec77ae",
+   "bytes": 2638740,
+   "estado": "na-fila"
+  },
+  "santos-2024": {
+   "sha256": "a4b4575e0645c030d5e9a58fd9257a35fcb8a15f9e8adaedeb339ea9074ca761",
+   "bytes": 28014463,
+   "estado": "na-fila"
   },
   "scharfenberg-2020": {
    "sha256": "f18d888a0db47449e0d20abef91688f19c90adc3a473987f696f0d5d73f982d8",
-   "custodiado": true,
-   "estado": "pendente",
-   "bytes": 2356041
+   "bytes": 2356041,
+   "estado": "na-fila"
+  },
+  "shim-2010": {
+   "sha256": "840fb6d0e3362bd489a9e56bf7e9a7b508b8ffdf25052edb44c21277042e1511",
+   "bytes": 9147035,
+   "estado": "na-fila"
+  },
+  "silva-2011": {
+   "sha256": "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c",
+   "bytes": 6103773,
+   "estado": "na-fila"
+  },
+  "silveira-2015": {
+   "sha256": "6faa2da25ae58de94183a3bc7749961454f9f20cd8f5ce6fe347d21a57bb975d",
+   "bytes": 1849716,
+   "estado": "na-fila"
+  },
+  "supplements-2026": {
+   "sha256": "7fba521b49df48b5b32119e333dcd7f3ffd22bc03e23e2c37fd37178056552cd",
+   "bytes": 9051,
+   "estado": "na-fila"
+  },
+  "takeuchi-tam-2014": {
+   "sha256": "d9bdbef0bb2a08a9b6bdcba632748e21a87d4dffc9a599c95b0301521266561b",
+   "bytes": 215670,
+   "estado": "na-fila"
+  },
+  "tarverdi-2024": {
+   "sha256": "16ce059893b8205c4925b1267aee054feb88c9315c67d539aab68c6a069910d9",
+   "bytes": 3705951,
+   "estado": "na-fila"
+  },
+  "turker-2016": {
+   "sha256": "51c9c93e6e253402dc1a755732f0f4e2837a473c5a5c2f337a9560bb08489350",
+   "bytes": 1101660,
+   "estado": "na-fila"
   },
   "ufsm-2025": {
    "sha256": "e8a6467d6f1b286da71ffc0d91b75211b1efa9df0879793047a291764cae9f7a",
-   "custodiado": true,
-   "estado": "pendente",
-   "bytes": 1116265
+   "bytes": 1116265,
+   "estado": "na-fila"
+  },
+  "van-der-lugt-2019": {
+   "sha256": "45d21f85d75ac352d1ad5e2c2c3f263beb1196b34247e88b64e494c1f6d9a3bc",
+   "bytes": 2808075,
+   "estado": "na-fila"
+  },
+  "victoria-2026": {
+   "sha256": "839f3f198b8d72ab453c4fba7daff97f453cbdaf379c46a941d081700bfb48b8",
+   "bytes": 255003,
+   "estado": "na-fila"
+  },
+  "wang-2017": {
+   "sha256": "44dc6bd0ad57fb3c8dac59478bfb2b15451c0821fb49bcf6b47aab4d9093edeb",
+   "bytes": 1323013,
+   "estado": "na-fila"
+  },
+  "who-2009": {
+   "sha256": "67228568b04741638cf5c5c31ecb2515d4237a35c013969392cc038c42b72b51",
+   "bytes": 220976,
+   "estado": "na-fila"
+  },
+  "who-2022": {
+   "sha256": "b068328cc2aa7b2dc0b94bf8f62a47784f28eec7c9f0105c7ccc2412dd933ad3",
+   "bytes": 59665,
+   "estado": "na-fila"
+  },
+  "xu-2020": {
+   "sha256": "e73f4b50cd0faf10b4d268ce867fcef9ddabb17ce7a313196464e8013731a623",
+   "bytes": 2360308,
+   "estado": "na-fila"
+  },
+  "zhang-2020": {
+   "sha256": "25502e660897334f7475099aeecf0e30cc69ebd91c1e1d40a43b5957860ce777",
+   "bytes": 943056,
+   "estado": "na-fila"
+  },
+  "franck-2026-discover-appl-sci-8-1048": {
+   "sha256": "7e7921e1f1ec3b710c13f457f41307dad4e5b6aa101a59fda2e23029aab66336",
+   "bytes": 5406548,
+   "estado": "na-fila"
+  },
+  "guiotoku-2024-adv-bamboo-sci-7-100075": {
+   "sha256": "7a85988834b04ed5a3ba7e571f06eb74d9d107a18385cdc4029518e9a6a33be0",
+   "bytes": 7975919,
+   "estado": "na-fila"
   },
   "inbar-bamboo-treatment": {
    "sha256": "ebe50ccc46358101b7db7cc8a175c2216fb32c4a70065f0784d22eec756b428e",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 96443
+   "bytes": 96443,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-inbar-bamboo-treatment.md"
+  },
+  "krause-2009-elementos-bambu-trelicas-espaciais": {
+   "sha256": "a83d4d8fa8421d92bcd8082b29021b4518c2279d73ddd03f6f1d07e337899ffa",
+   "bytes": 255992,
+   "estado": "na-fila"
+  },
+  "krause-2015-micromecanica-laminas-dendrocalamus": {
+   "sha256": "7fbc9803360fd2060e46afa562197c633d33cd8ee55529eb40de950a8d93db72",
+   "bytes": 16179853,
+   "estado": "na-fila"
   },
   "liese-koehl-2015-bamboo-plant-its-uses-COPIA-NAO-AUTORIZADA": {
    "sha256": "814a0951ef6b991b75117942715e6c7e951e414b3acfa715be05f15ec0d1ccfa",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 14320132
+   "bytes": 14320132,
+   "estado": "triada-e-excluida",
+   "motivo": "exclui-licenca",
+   "justificativa": "copia marcada NAO AUTORIZADA pela propria custodia; nao se ficha obra sem direito de leitura registrado"
+  },
+  "lorenzo-2020-jwood-sci-66-20": {
+   "sha256": "65a9b3dd894ff954c1abbdb69984ea3ea05007ee647d4fa6f7f30f14755d8c37",
+   "bytes": 2475130,
+   "estado": "na-fila"
+  },
+  "manual-bioeconomia-comunitaria-bambu-en": {
+   "sha256": "229b6bdeb9f6e41393f08024d0a438c5f86cab17702e894f043f53f7dcb2c0e2",
+   "bytes": 161768,
+   "estado": "na-fila"
+  },
+  "manual-bioeconomia-comunitaria-bambu": {
+   "sha256": "4f3fb65f9162a6ead87797043bcda3c7bb8f4a4afb457cfba29198b620982f9a",
+   "bytes": 95351,
+   "estado": "na-fila"
+  },
+  "manual-conexoes-estruturais-bambu-en": {
+   "sha256": "e20f5ef790b606895772fd68aa7a449bf54eb50cba59e6318d9509ab0a63e215",
+   "bytes": 63163,
+   "estado": "na-fila"
+  },
+  "manual-conexoes-estruturais-bambu": {
+   "sha256": "362e43563d49337170adb7cb4242134c3bafc422fba43f43c9841615e60a52b6",
+   "bytes": 90064,
+   "estado": "na-fila"
+  },
+  "manual-fitorremediacao-solos-degradados-bambu-en": {
+   "sha256": "f3212d98ecfea16e39ce657659653f160d882f0e74d194deeda9629d67c58104",
+   "bytes": 129071,
+   "estado": "na-fila"
+  },
+  "manual-fitorremediacao-solos-degradados-bambu": {
+   "sha256": "64ad8e60798806219908a819a22ce4927bbc4e60cdf08135a0ed33e978e763c0",
+   "bytes": 84275,
+   "estado": "na-fila"
+  },
+  "manual-irrigacao-bambu-conbea97": {
+   "sha256": "c6cbdd49b1e0d42409374cc254b81b748313e879e194c51cce0e8da43a0d3d6e",
+   "bytes": 104681,
+   "estado": "na-fila"
+  },
+  "manual-tijolos-ecologicos-biochar-en": {
+   "sha256": "5f3618c23c700877c5e8339d16e3cc577befc92746c40e37834bb83a0a59e560",
+   "bytes": 93149,
+   "estado": "na-fila"
+  },
+  "manual-tijolos-ecologicos-biochar": {
+   "sha256": "871dce063e27155be831976762cc120f8c3f000c66dbc814d1e8fe73effd7282",
+   "bytes": 92926,
+   "estado": "na-fila"
+  },
+  "matecconf_ifcae-iot2018_04013": {
+   "sha256": "5e14ae552b92152b9d62259790c654c5280c9c944d330d293fc9db9dea4cd188",
+   "bytes": 857439,
+   "estado": "na-fila"
+  },
+  "memorial-equipamentos-pirolise-bambu-en": {
+   "sha256": "22ec1050c125a24380862ff809a2f2efdf925ddaf551969faa00c6a1fa65e744",
+   "bytes": 93582,
+   "estado": "na-fila"
+  },
+  "memorial-equipamentos-pirolise-bambu": {
+   "sha256": "22e59cd4086855ecbb148c96adfb403f7e26d01449e78f423d56a7abe4b14438",
+   "bytes": 93496,
+   "estado": "na-fila"
+  },
+  "murad-2011-guadua-acre-propriedades-estruturais": {
+   "sha256": "c9459840b806e28d94816485af9ff62df04459626a533d498bf10536f07e4cd6",
+   "bytes": 10037739,
+   "estado": "na-fila"
+  },
+  "nemenyi_2022_acta_agraria": {
+   "sha256": "c0b77e65757ff4e6738d1c14a0a63f8fec15a69cf4d81ee4ef5a353354d64ff6",
+   "bytes": 481971,
+   "estado": "na-fila"
+  },
+  "nomenclature-PT-traducao-dup": {
+   "sha256": "eb9fcb9d70168911e4b2ca32c85d96ab39135c4abfe5e1dcc4c87cd797e357c6",
+   "bytes": 1812240,
+   "estado": "na-fila"
+  },
+  "nunes-2011-bamboo-high-tech-concrete-reinforcement": {
+   "sha256": "0204af3f183cf04792e369f10e869589b31670dd4825c362797e583b5d965ab4",
+   "bytes": 211155,
+   "estado": "na-fila"
+  },
+  "original": {
+   "sha256": "dd3fdb4adcc56e552fca9885c2512c11834d1470ba29ebfb6dfa0017535598c3",
+   "bytes": 131290,
+   "estado": "na-fila"
+  },
+  "BAM-001": {
+   "sha256": "76fb66e7c7d6f17c0b1248f28123462c64b8343f842c5ec408423a68302834b0",
+   "bytes": 1895264,
+   "estado": "na-fila"
+  },
+  "BAM-002": {
+   "sha256": "c6ff68a54fea4456732e7a43de610e6f675e0c20c1ec3ab274a47459dba2c8bf",
+   "bytes": 6005336,
+   "estado": "na-fila"
+  },
+  "BAM-003": {
+   "sha256": "ffa37a22c6d2212520589a9313484d6679a20db162afa5a85700e40afdd2196c",
+   "bytes": 2614165,
+   "estado": "na-fila"
+  },
+  "BAM-004": {
+   "sha256": "72bf3a9493f50771aa3e9c87240fbabfca867ebeb74d54d73a3a0e83fa84b6f8",
+   "bytes": 3022932,
+   "estado": "na-fila"
+  },
+  "BAM-005": {
+   "sha256": "07988370afec5c89e3a771a81370404fba6392170a8b23fc0ce4f9b0104a0cf0",
+   "bytes": 6398127,
+   "estado": "na-fila"
+  },
+  "BAM-006": {
+   "sha256": "27b7621475d52712b5b5640949c9ff59930886d674db79173805af92f7aab165",
+   "bytes": 3787262,
+   "estado": "na-fila"
+  },
+  "BAM-007": {
+   "sha256": "821c6b8a57f1d275aed25d48649caeeecb5ce998550dddcba81c133548cdf73f",
+   "bytes": 3865791,
+   "estado": "na-fila"
+  },
+  "BAM-008": {
+   "sha256": "67a99c4395720f801f4c0328826aa23230cd1da9d67c6751d82ee656c0e12b45",
+   "bytes": 1925008,
+   "estado": "na-fila"
+  },
+  "BAM-009": {
+   "sha256": "24106254869323b2f7cb1840a0c96395551e12c749d9978af9463068bacb0dd1",
+   "bytes": 447069,
+   "estado": "na-fila"
+  },
+  "BAM-010": {
+   "sha256": "73323a908fd6a7a15afc1b1b45d887d122beee4650361b0bf2e54709dfe22518",
+   "bytes": 7448229,
+   "estado": "na-fila"
+  },
+  "BAM-011": {
+   "sha256": "c13dc07cf4a5503ff812e44a63444b479b7017f37a726d684dae3a0289197c40",
+   "bytes": 2672070,
+   "estado": "na-fila"
+  },
+  "BAM-012": {
+   "sha256": "2924ef55a4478a9731e7246ba8a612b18cb70d25bbd7e8981491b01cb75cc744",
+   "bytes": 7849589,
+   "estado": "na-fila"
+  },
+  "BAM-013": {
+   "sha256": "824d36c1d3e24b341a07d7e59684178eaf5bea1400a9f77f5bbfca4e804dbaac",
+   "bytes": 5402419,
+   "estado": "na-fila"
+  },
+  "BAM-014": {
+   "sha256": "db37bc894a8b78435ecb0510b816ac222b1a627371c95bcd26140f85c27b3a03",
+   "bytes": 4514359,
+   "estado": "na-fila"
+  },
+  "BAM-015": {
+   "sha256": "e62956f703ae94e04d06488c3144f15a48d24c646f6461b597920fb7f63ea2f3",
+   "bytes": 1330091,
+   "estado": "na-fila"
+  },
+  "BAM-016": {
+   "sha256": "671579eff922c3bf15ec4fdd206290aa12cb433a1e3da51030725b27a337a744",
+   "bytes": 7474575,
+   "estado": "na-fila"
+  },
+  "BAM-017": {
+   "sha256": "e456c6ab48d7dc3fe3e66e5f529c73de91ff601ea01498e11a334c6b6d512d7d",
+   "bytes": 4015970,
+   "estado": "na-fila"
+  },
+  "BAM-018": {
+   "sha256": "621d09c55e415e37f26785d2939b2b0fd8f7157e175010b4a36fdbb1f419c1f9",
+   "bytes": 4646946,
+   "estado": "na-fila"
+  },
+  "BAM-019": {
+   "sha256": "02269dbe407265f570f10fbcb6cae50837fbbb97d4669bb86b8366a6b6e887b9",
+   "bytes": 12016672,
+   "estado": "na-fila"
+  },
+  "BAM-020": {
+   "sha256": "9e375e03bd4f652be6fef238a395ede9297352ed3ffad57353df81224944c6ac",
+   "bytes": 1689830,
+   "estado": "na-fila"
+  },
+  "BAM-021": {
+   "sha256": "bdce62aae8a6474a42ee8524e623b1069f26ec4377521c4faebd83bae73962c9",
+   "bytes": 12775071,
+   "estado": "na-fila"
+  },
+  "BAM-022": {
+   "sha256": "9807c45f3e1521253a3a93f00b4b1889b3fd0615e3a53362c286ffe35f1ca508",
+   "bytes": 11314960,
+   "estado": "na-fila"
+  },
+  "BAM-023": {
+   "sha256": "94db4a17e90f479d9d397ed0383e53cce2619b6a12fb0fbdfd85fab8747e85be",
+   "bytes": 5159477,
+   "estado": "na-fila"
+  },
+  "BAM-024": {
+   "sha256": "2fe8d1d7d70394ecab667486f7454a8549025139d8500eddff2b61314d49ffc1",
+   "bytes": 5879374,
+   "estado": "na-fila"
+  },
+  "BAM-025": {
+   "sha256": "404913e379b61267c2161353ae2ed3745bb154022530fbbc6f90d86c3e0c8a95",
+   "bytes": 11479655,
+   "estado": "na-fila"
+  },
+  "BAM-026": {
+   "sha256": "686de0caa3ec1133fc0081c563845cde06dea018af2ac323ffb9f1bdf2af6ef1",
+   "bytes": 3311434,
+   "estado": "na-fila"
+  },
+  "BAM-027": {
+   "sha256": "1342b9b396c7681b517f8d71535ea829fbfb4530d40aeabd36558ab7ece6cec0",
+   "bytes": 8713795,
+   "estado": "na-fila"
+  },
+  "BAM-028": {
+   "sha256": "c0d79dc6377092dbc1939d1735ee6acbe984602fae2c77b6afb999204899a05f",
+   "bytes": 1300015,
+   "estado": "na-fila"
+  },
+  "BAM-029": {
+   "sha256": "429aab00a7fecfaaa054e138db09cbae1c75790fbd7fff83a731f9bfdc5ca271",
+   "bytes": 2555833,
+   "estado": "na-fila"
+  },
+  "BAM-030": {
+   "sha256": "35142d3d24570e160444435e65415ec9715aa5fa1f51f75f900c969950b27559",
+   "bytes": 4622463,
+   "estado": "na-fila"
+  },
+  "BAM-031": {
+   "sha256": "dfcb7a7fba758456328dd9b30fb7d28b7a434262db99919bbdae4c11d6d8ee16",
+   "bytes": 21902325,
+   "estado": "na-fila"
+  },
+  "BAM-032": {
+   "sha256": "a24b2c22235360633a12f62f1a3103911c96aa275c5f0f1af6563c69d92976ff",
+   "bytes": 2654460,
+   "estado": "na-fila"
+  },
+  "BAM-033": {
+   "sha256": "73465582f8edb040284b33adbf4356efa12eb3cda679902fab9e60d0abd733e9",
+   "bytes": 15581490,
+   "estado": "na-fila"
+  },
+  "BAM-034": {
+   "sha256": "9b347b76ca7e07f540d4835aba2117d6ebd6dca4725c154d2e20904a8a86ddf5",
+   "bytes": 4401286,
+   "estado": "na-fila"
+  },
+  "BAM-035": {
+   "sha256": "7ef66d74f7c2ace0b4ab8adbb6e8f483b417fe550e5aad2b61cbcedd93e0d428",
+   "bytes": 7746713,
+   "estado": "na-fila"
+  },
+  "BAM-036": {
+   "sha256": "b7085f052437bfc4faf494abb37efb710e6ab6561c673266af8901674c3c06b2",
+   "bytes": 755338,
+   "estado": "na-fila"
+  },
+  "BAM-037": {
+   "sha256": "815e7ca35ddb5944ffc1a18fb9e1d83907385e8153464f678f7e8ea101efa1cb",
+   "bytes": 3150956,
+   "estado": "na-fila"
+  },
+  "BAM-038": {
+   "sha256": "55fffa74b0bc226867d9ce50e9b251c4607bdd936b1f89f670844a54f402c4c0",
+   "bytes": 10096211,
+   "estado": "na-fila"
+  },
+  "BAM-039": {
+   "sha256": "78c06d1d0642c82f72492bd2b80d6c27e06b46776f11f979ad4be27eb1f68f97",
+   "bytes": 10723238,
+   "estado": "na-fila"
+  },
+  "BAM-040": {
+   "sha256": "b320ea6971d6c4a8acffd4321c9e6912ec36c5cc5ab587b4868e10db87a95cf1",
+   "bytes": 3359217,
+   "estado": "na-fila"
+  },
+  "BAM-041": {
+   "sha256": "68c3de54731197b953a22adba7977ce9be4984a32256ac4ac63722c5c004a54e",
+   "bytes": 5570815,
+   "estado": "na-fila"
+  },
+  "BAM-042": {
+   "sha256": "3fadc7f58d9494dd80b3a1276de66d5010335fab45154d8d79048622379305fa",
+   "bytes": 8466765,
+   "estado": "na-fila"
+  },
+  "BAM-043": {
+   "sha256": "b9f8afe7ca10bb8c74aaded407df58cf79332ff6a82240de769ba5cc38c91a68",
+   "bytes": 13825060,
+   "estado": "na-fila"
+  },
+  "BAM-044": {
+   "sha256": "45c0d7b5d85ef35d367527f65ec8a5f76608c70acdc026a9d15e0fd5e5d5f977",
+   "bytes": 12636645,
+   "estado": "na-fila"
+  },
+  "BAM-045": {
+   "sha256": "786060cfa36dfc772871c685b69c9003f0aee95a3106c3895f90d5e1a080bfe1",
+   "bytes": 14209374,
+   "estado": "na-fila"
+  },
+  "BAM-046": {
+   "sha256": "39b0798758acf7ba317e39932f6f2128d731940d7fa634cb22038a87a549b8b4",
+   "bytes": 10232909,
+   "estado": "na-fila"
+  },
+  "BAM-047": {
+   "sha256": "17313110564fef74d3ba86cdda13951f87e9031306a4a74aa5564839b4fb22f4",
+   "bytes": 6800887,
+   "estado": "na-fila"
+  },
+  "BAM-048": {
+   "sha256": "5ed409293e81c1f7cb727293f7e04daf6d9962e7e8fa9f60554766a41d64ce42",
+   "bytes": 11701078,
+   "estado": "na-fila"
+  },
+  "BAM-049": {
+   "sha256": "1fc47f6dc6b37bd516febf02f12bb4c7b3d716e13501fdeaa85fb44473b4c7dd",
+   "bytes": 6786820,
+   "estado": "na-fila"
+  },
+  "BAM-050": {
+   "sha256": "6d4066f54503d1e76be09525b8ec13e25f3d61a42504677de9ba715ced708c54",
+   "bytes": 1374000,
+   "estado": "na-fila"
+  },
+  "BAM-051": {
+   "sha256": "50f40f6e294f3670df082503ce603fd59486834aa63170d2c45b1b0b94e83ef7",
+   "bytes": 3295597,
+   "estado": "na-fila"
+  },
+  "BAM-052": {
+   "sha256": "a955821d4c7264479d61f06dbd792d067f2e2e140c1b43c0b476bba54582c66f",
+   "bytes": 2291707,
+   "estado": "na-fila"
+  },
+  "BAM-053": {
+   "sha256": "11f691a56c7d8fb2d7c817102965233502d5e23eabebbad13f1ba4e1f5de6136",
+   "bytes": 884106,
+   "estado": "na-fila"
+  },
+  "BAM-054": {
+   "sha256": "3366a08df7f9bc76939cfe5c1266de679374dffe49702c4e224e7d6454c76369",
+   "bytes": 2751678,
+   "estado": "na-fila"
+  },
+  "BAM-055": {
+   "sha256": "242901c66785200b165dc0c04f0307d4df796879a855de6b8a6e32fc304276d5",
+   "bytes": 4191869,
+   "estado": "na-fila"
+  },
+  "BAM-056": {
+   "sha256": "809cd443804af7a07c659fbdffb8a0d9d7fe33cdefaf92becb395103d76823a2",
+   "bytes": 1411469,
+   "estado": "na-fila"
+  },
+  "BAM-057": {
+   "sha256": "21521e3b1fd6e159b74a7d4b9bc30702f6263ab118be01eb03c14d0fb9bbf2da",
+   "bytes": 6288139,
+   "estado": "na-fila"
+  },
+  "BAM-058": {
+   "sha256": "dfbce484dfe36f49c5d89f263338afbad1c20d1af06dabbfc509f091c73ef5b7",
+   "bytes": 8257241,
+   "estado": "na-fila"
+  },
+  "BAM-059": {
+   "sha256": "3d2e8f0e8c944c8a4c5add8b6d38b473e1b05518d10bdc5b9ab20808b25a8258",
+   "bytes": 6349363,
+   "estado": "na-fila"
+  },
+  "BAM-060": {
+   "sha256": "e018f22a6636f8c0b9ce757701539f87b4d170aac1dfc9359d329471fa3246bc",
+   "bytes": 4172213,
+   "estado": "na-fila"
+  },
+  "BAM-061": {
+   "sha256": "a92d79aa05b601d7da2c9038c931105875e0275af82b93eac017e74863169a25",
+   "bytes": 2059279,
+   "estado": "na-fila"
+  },
+  "BAM-062": {
+   "sha256": "c2f7d181b63efd8c069a1176be3c9731a287dd5b6ec51b4fc3af8796172ee4ee",
+   "bytes": 9076395,
+   "estado": "na-fila"
+  },
+  "BAM-063": {
+   "sha256": "720d1ca426a99e8ff5d69665991cac32176e5a1e7950179163ebb9a90735e24b",
+   "bytes": 2517699,
+   "estado": "na-fila"
+  },
+  "BAM-064": {
+   "sha256": "b6fb7c2d1b49ef974d30a7ddba8f975c503559d54a0f26aeb3f6fbe13fca773e",
+   "bytes": 966566,
+   "estado": "na-fila"
+  },
+  "BAM-065": {
+   "sha256": "27419ab3b1f924585d60f2de8006b5f821f6310a8c656cf6992336839a492983",
+   "bytes": 5701719,
+   "estado": "na-fila"
+  },
+  "BAM-066": {
+   "sha256": "2047d37fe61a391e5234b0e40d91edce7c5adc8bd06e2a2213a9505a0c9c56d4",
+   "bytes": 1992515,
+   "estado": "na-fila"
+  },
+  "BAM-067": {
+   "sha256": "d913447751b0e8c18ab1d1942f01d0ece9f2fdaace5fb16e8be6fac2c2ee48da",
+   "bytes": 1048995,
+   "estado": "na-fila"
+  },
+  "BAM-068": {
+   "sha256": "3ca4f3d122896b9526eff57f96dc3466baa2d163b2b4763bf653fc7caed4b228",
+   "bytes": 9261203,
+   "estado": "na-fila"
+  },
+  "BAM-069": {
+   "sha256": "209c161edfcfb5ae64ca2843fbc6b2ae74064a878ac7df088c450d101a513300",
+   "bytes": 3000128,
+   "estado": "na-fila"
+  },
+  "BAM-070": {
+   "sha256": "95f5d378e43b05eafab30c5c7d912b8b1db80550f22877647b810441082ea3bf",
+   "bytes": 1443092,
+   "estado": "na-fila"
+  },
+  "BAM-071": {
+   "sha256": "81a763946e9cb05e0402a46ebbb4ea47f36b4f884ac4162fab78720abbdd1e47",
+   "bytes": 5296480,
+   "estado": "na-fila"
+  },
+  "BAM-072": {
+   "sha256": "280c6954c8f47594af30e4c1916ddcd6591513c831b4f6528643e919531333c1",
+   "bytes": 6845441,
+   "estado": "na-fila"
+  },
+  "BAM-073": {
+   "sha256": "c38ff7c967e009fa0123a0ffb9fb79753b53b7482348532600bf439709c8861d",
+   "bytes": 8509377,
+   "estado": "na-fila"
+  },
+  "BAM-074": {
+   "sha256": "855475c200d279e7c60dfc9c82923c5d48d346f25c0a8ff30f8e3b9eb3c6b594",
+   "bytes": 7485397,
+   "estado": "na-fila"
+  },
+  "BAM-075": {
+   "sha256": "378c5610c41a891bd7bbd4664b30d605a203156cd89aed4cd90955ed82dfabf2",
+   "bytes": 1655699,
+   "estado": "na-fila"
+  },
+  "BAM-076": {
+   "sha256": "05088ad0bb6ac96db8b9efb9917fd084f7591474c65fd303cf2a2fb77635c812",
+   "bytes": 5048362,
+   "estado": "na-fila"
+  },
+  "BAM-077": {
+   "sha256": "eebfd99c9af551f591db38b7125766544a662dfa45cc081ada341f305629c63c",
+   "bytes": 5339506,
+   "estado": "na-fila"
+  },
+  "BAM-078": {
+   "sha256": "90271a5dabef7aafa4670edcaaab8608362d792acd12330ec0c7906244defb63",
+   "bytes": 14488184,
+   "estado": "na-fila"
+  },
+  "BAM-079": {
+   "sha256": "a2e21274f460df3c72f7dddc733d54a96e4756d6e40e7771c22f43f681805d12",
+   "bytes": 5319251,
+   "estado": "na-fila"
+  },
+  "BAM-080": {
+   "sha256": "5105added1c6d91df7a711264f8319e250249e10e3a2a3594ee4b6db4ab9e2c8",
+   "bytes": 5860970,
+   "estado": "na-fila"
+  },
+  "BAM-081": {
+   "sha256": "70334ecebe882430edb6b74c5409a3ec802cb45dc60c196869c9d661edc28b2f",
+   "bytes": 4748803,
+   "estado": "na-fila"
+  },
+  "BAM-082": {
+   "sha256": "c5d1ad2d4a32adc45fe4f2396464b94c295c5b5cf4e369262eb32d3b2364a830",
+   "bytes": 11799593,
+   "estado": "na-fila"
+  },
+  "BAM-083": {
+   "sha256": "27377a630454c9a49850d5282d10be7ebad526fde18cbb07c9e65ebc7a2c172c",
+   "bytes": 4361213,
+   "estado": "na-fila"
+  },
+  "BAM-084": {
+   "sha256": "4b9bfd9abdf2447f34677f8eae8497c0a65c9cf0820909657aed3154d5fe2de8",
+   "bytes": 12509745,
+   "estado": "na-fila"
+  },
+  "BAM-085": {
+   "sha256": "68d04f42453bfb943b2db854c71f8bd9de85029945722b54b1cc07d37e926a85",
+   "bytes": 1996193,
+   "estado": "na-fila"
+  },
+  "BAM-086": {
+   "sha256": "5c31bf38d01aaa2dda73cf41fa9b31e4f8bc63d34cc502285ee5f894b40f9e84",
+   "bytes": 5562174,
+   "estado": "na-fila"
+  },
+  "BAM-087": {
+   "sha256": "6c1ae8c03735e54f07598bac7ba8fa68eb4e8f7a18d129b40abd835ad317f137",
+   "bytes": 3894366,
+   "estado": "na-fila"
+  },
+  "BAM-088": {
+   "sha256": "9f43e7230e706d806b3c41508f0d30612271670b34eb80f8848d6eba8f7ae6c3",
+   "bytes": 1140322,
+   "estado": "na-fila"
+  },
+  "BAM-089": {
+   "sha256": "f305506d7485a002e8ed812749c1c38813e569166e8792175eb5d5e9757c1326",
+   "bytes": 5998774,
+   "estado": "na-fila"
+  },
+  "BAM-090": {
+   "sha256": "f85618e3fa80b22a34345cd51e77a4e933985995435e147e22d6f705c5d71ef7",
+   "bytes": 6729493,
+   "estado": "na-fila"
+  },
+  "BAM-091": {
+   "sha256": "41b5c91bdca6581eb2abe472937008cbab2172d45508b96e37e628bef2bebd3d",
+   "bytes": 4622315,
+   "estado": "na-fila"
+  },
+  "BAM-092": {
+   "sha256": "e40b073b8b66dc27731a107b570665a143a0305451d9c719d5f3e42c27b999c7",
+   "bytes": 7998884,
+   "estado": "na-fila"
+  },
+  "BAM-093": {
+   "sha256": "b1cc8b41cec905e1530371ccc6c0e7d618316f2c48d57f81a2c8d11ffd085b90",
+   "bytes": 6146292,
+   "estado": "na-fila"
+  },
+  "BAM-094": {
+   "sha256": "98396537cf138fab877dc27f48715b0a6c35f02af105dce5587b567bb1196369",
+   "bytes": 19128352,
+   "estado": "na-fila"
+  },
+  "BAM-095": {
+   "sha256": "5bdcd095b915b95676b7e6dbc6f8545aa9cbe2a253b032121092d2139b67d777",
+   "bytes": 5589111,
+   "estado": "na-fila"
+  },
+  "BAM-096": {
+   "sha256": "a66c7ef2a444806ac729880c0c3c887b525f1f975e9690a019c104178ce59ff3",
+   "bytes": 266969,
+   "estado": "na-fila"
+  },
+  "BAM-097": {
+   "sha256": "2fbbe7b94742fdb97d0c95a1a36fc5edb5a254852eb61b8d5532282ebc820666",
+   "bytes": 8349282,
+   "estado": "na-fila"
+  },
+  "BAM-098": {
+   "sha256": "5b6323de6df9c08f5a03ea2b50e95134f255edcfabe38718d3cde9cbea726392",
+   "bytes": 4880632,
+   "estado": "na-fila"
+  },
+  "BAM-099": {
+   "sha256": "ea4c9873025c0690152477e95bc2f1d17fd7f72fd417e39cc45d4b276b51282b",
+   "bytes": 6104465,
+   "estado": "na-fila"
+  },
+  "BAM-100": {
+   "sha256": "72e75ceb5ca722287b9e2f3b20ce9f09975f795c81038c4e5fd0f9a6c95d9655",
+   "bytes": 8054088,
+   "estado": "na-fila"
+  },
+  "BAM-101": {
+   "sha256": "5bf12edb0a6f86303c1437754b88ef89441d297d2d5f0bd2505154009f2c9d36",
+   "bytes": 4469776,
+   "estado": "na-fila"
+  },
+  "BAM-102": {
+   "sha256": "8fa296afa7df1d19e766b4ca045b001fed766c9a5e3304bd2f4ed5eb97e11c18",
+   "bytes": 2762121,
+   "estado": "na-fila"
+  },
+  "BAM-103": {
+   "sha256": "ec1a820bc5dde66fc2b32a446dd05ccb8c36e4d7305ba66c99472c3c0282d2ad",
+   "bytes": 333504,
+   "estado": "na-fila"
+  },
+  "BAM-104": {
+   "sha256": "201898401097c5348fdf4d60a5dd1b34454a80945e0c856736c3f95ed9608583",
+   "bytes": 4037877,
+   "estado": "na-fila"
+  },
+  "BAM-105": {
+   "sha256": "592787ee228904116341a82213b4910d860382bd1e662dd4bc5bc9d1f7805366",
+   "bytes": 6293186,
+   "estado": "na-fila"
+  },
+  "BAM-106": {
+   "sha256": "414291bbf4ad02ca16d58d77cc9bbc4b199cd68915363a7e417cc114e8af9f01",
+   "bytes": 4898860,
+   "estado": "na-fila"
+  },
+  "BAM-107": {
+   "sha256": "853ed050b0da8b424bce41af09c57097f0ca77214bf5ea7e43dda2d0d9f1c91d",
+   "bytes": 343013,
+   "estado": "na-fila"
+  },
+  "BAM-108": {
+   "sha256": "809705a177e7845f1ca5dd13c43dd979c352f22fda797e472ef73dcc47475c40",
+   "bytes": 1352708,
+   "estado": "na-fila"
+  },
+  "BAM-109": {
+   "sha256": "3e31fda11876889716e89d85d2ad0bfe6bfac985c4cb839a7e67faf54e0b03ed",
+   "bytes": 2966384,
+   "estado": "na-fila"
+  },
+  "BAM-110": {
+   "sha256": "5b430e204f5c2c03be51ed7e138ad20a538e7abf2c8b7ff118d9f2c313d6b515",
+   "bytes": 4342075,
+   "estado": "na-fila"
+  },
+  "BAM-111": {
+   "sha256": "58ca7c261f4d86abf1f42b09f61082e7c03164d7fa9ab6e12d039b5ed1adaaa9",
+   "bytes": 4434453,
+   "estado": "na-fila"
+  },
+  "BAM-112": {
+   "sha256": "f8b625693c17b6a85b062a93dacaea53934e200488f6332acd51428061878fde",
+   "bytes": 888379,
+   "estado": "na-fila"
+  },
+  "BAM-113": {
+   "sha256": "53a96463feae478700b867bc9daa7966c5242d0b8c7b12bbaa0dae2ef614d048",
+   "bytes": 4301522,
+   "estado": "na-fila"
+  },
+  "BAM-114": {
+   "sha256": "61d2c71ca462d793a447494070aadda56040753758a8128b53eb6212747fe89a",
+   "bytes": 4882288,
+   "estado": "na-fila"
+  },
+  "BAM-115": {
+   "sha256": "15b501b99a0dd333c56d3d04fc23c227fb54f1b5466c51e5379d4eaee045d787",
+   "bytes": 30187838,
+   "estado": "na-fila"
+  },
+  "BAM-116": {
+   "sha256": "2952c739d0c6c037bc647f4eec582facef81b74a2a2961f17df8a682b15d5a86",
+   "bytes": 13643825,
+   "estado": "na-fila"
+  },
+  "BAM-117": {
+   "sha256": "9d0b45383a930b7166b9d0765785e2d68fed9ae5427e8df06ac86006f934b34d",
+   "bytes": 10492510,
+   "estado": "na-fila"
+  },
+  "BAM-118": {
+   "sha256": "85d45bfc584ed3e2f2898291c44cce23e0c5c642b6085c413728f85d6c483cea",
+   "bytes": 9272326,
+   "estado": "na-fila"
+  },
+  "BAM-119": {
+   "sha256": "a5aef8725dd810d3590afcd82868302f18f6101ee13d5670b6d76ffb2b64515b",
+   "bytes": 1961898,
+   "estado": "na-fila"
+  },
+  "BAM-120": {
+   "sha256": "1616b9629630dce708c8dbe4c55585473bdca5f41d6cf0e2f5fcbc415f8e20cc",
+   "bytes": 733077,
+   "estado": "na-fila"
+  },
+  "BAM-121": {
+   "sha256": "3b6c9d5a884438c29aa09df04c7f836f6cd63f338daf978914a1e9099bdf0dbf",
+   "bytes": 3523245,
+   "estado": "na-fila"
+  },
+  "BAM-122": {
+   "sha256": "d54058c410cac50526639acfda9421d1b04755f536b4537708e331092a58ffdd",
+   "bytes": 5036118,
+   "estado": "na-fila"
+  },
+  "BAM-123": {
+   "sha256": "a88fbfe1853f835df3fc82b192343c1716681efd6622c96ea105a8f337f7154e",
+   "bytes": 910373,
+   "estado": "na-fila"
+  },
+  "BAM-124": {
+   "sha256": "d9bccc94f27a67858232554aaf43f714c3dba9bfd87253920d98bd2c09536770",
+   "bytes": 8385521,
+   "estado": "na-fila"
+  },
+  "BAM-125": {
+   "sha256": "ce1fb8f852cd07a2114bf13de750a143e45109580150c7c780850a9284547623",
+   "bytes": 11175069,
+   "estado": "na-fila"
+  },
+  "BAM-126": {
+   "sha256": "4f319ec96026f04c2ac3200c9d281fdc96597d03c14dedf93043a05bb29deebe",
+   "bytes": 13555230,
+   "estado": "na-fila"
+  },
+  "BAM-127": {
+   "sha256": "dfe2276eb8a454b430e014d15c22d4bc86e8a21b001167b9cc1a0b4bf978efa3",
+   "bytes": 1320011,
+   "estado": "na-fila"
+  },
+  "BAM-128": {
+   "sha256": "199d072546cf7c95a6aa798733eb59c3156d1950c6b347a973be5a66b740b13b",
+   "bytes": 1908575,
+   "estado": "na-fila"
+  },
+  "BAM-129": {
+   "sha256": "cf6f51ec90e13026515e136731580d1afd5955f751ed82084c75237f59d2d75d",
+   "bytes": 15811471,
+   "estado": "na-fila"
+  },
+  "BAM-130": {
+   "sha256": "3619a7e61fc919f05e7bdf466d85fb13b30f63bd7d20aa0fc6d4e7ad46fb1060",
+   "bytes": 1834779,
+   "estado": "na-fila"
+  },
+  "BAM-131": {
+   "sha256": "787c1a7e54d6f977d97941f0c23b912cf2059f667a4aa2d5ec1e08866ec6da00",
+   "bytes": 7211502,
+   "estado": "na-fila"
+  },
+  "BAM-132": {
+   "sha256": "652bc48245286033b74d1c77d515b62d6dbf945199c2b288f58a79d63da1b316",
+   "bytes": 1586393,
+   "estado": "na-fila"
+  },
+  "BAM-133": {
+   "sha256": "6dac21a808fa66f7553d058df8e47a9aaa14607f5636127bfedf8fd5395b8964",
+   "bytes": 7588968,
+   "estado": "na-fila"
+  },
+  "BAM-134": {
+   "sha256": "058549e57f303425d69ae33a7262de7c73fa74f9766110d259b104a766b16011",
+   "bytes": 1788862,
+   "estado": "na-fila"
+  },
+  "BAM-135": {
+   "sha256": "cb9a46ad96a1ab38e32c4bf0ff4613d6aeee0b11decc9c0e08fd788ee8223afd",
+   "bytes": 790061,
+   "estado": "na-fila"
+  },
+  "BAM-136": {
+   "sha256": "dd1d64ee33f212f90f0fe7388cac7fb428adba9de103706950e45a43c800c9a9",
+   "bytes": 1423280,
+   "estado": "na-fila"
+  },
+  "BAM-137": {
+   "sha256": "f56c3e955cb42d691543abe92f1fb75a1cc3b1add0fbf8a3c80c21c09164c8fa",
+   "bytes": 8194277,
+   "estado": "na-fila"
+  },
+  "BAM-138": {
+   "sha256": "ba5854cef9995c356bbcfce921f84c3a865b3f9d6122741021bc9349daeaef1d",
+   "bytes": 1223190,
+   "estado": "na-fila"
+  },
+  "BAM-139": {
+   "sha256": "047e98ea905005658946f1e2bd285a084c8d8bc844a0f91d04e1c8e6da1e5547",
+   "bytes": 3692613,
+   "estado": "na-fila"
+  },
+  "BAM-140": {
+   "sha256": "c882f6721ec83b23f47bfd1f37894f01c695e3f70d941c87ea2a3c8e955d9306",
+   "bytes": 3384260,
+   "estado": "na-fila"
+  },
+  "BAM-141": {
+   "sha256": "4b98b599ee5e410f6b53a0d9e9bee3c2174593aa546fe141fb15ada18e0c4ed4",
+   "bytes": 7154084,
+   "estado": "na-fila"
+  },
+  "BAM-142": {
+   "sha256": "bf57254ff2be45fc942562f6014d6201ddf7ae591a65ccfec45289c0d115b3ff",
+   "bytes": 4659012,
+   "estado": "na-fila"
+  },
+  "BAM-143": {
+   "sha256": "5b8c9a1d8d750a6ba2adbb4b5e90ddec36132822298a35bfb97ffc5738831eb9",
+   "bytes": 10074708,
+   "estado": "na-fila"
+  },
+  "BAM-144": {
+   "sha256": "ce46f63f6999cb2fbc30b1bc6ec30f776a666a496f998e9dd990b60c8479c5cb",
+   "bytes": 7386890,
+   "estado": "na-fila"
+  },
+  "BAM-145": {
+   "sha256": "fbb0b465236001aada58495225f8d66f5bafc009b071101c4d6252035568d1df",
+   "bytes": 2466223,
+   "estado": "na-fila"
+  },
+  "BAM-146": {
+   "sha256": "067c191047d7a12f3d81e109f83f7dd0573b58488d0b45b86fbea333ccb50ce1",
+   "bytes": 2965945,
+   "estado": "na-fila"
+  },
+  "BAM-147": {
+   "sha256": "7adf72aced35e14311741285dc3847e7a783e3cc24d651aaa686327309323dd0",
+   "bytes": 4744290,
+   "estado": "na-fila"
+  },
+  "BAM-148": {
+   "sha256": "fedeedb552c6ad6848a155e17dbceec915aeb8865168a55e49af181a477c49ef",
+   "bytes": 8490306,
+   "estado": "na-fila"
+  },
+  "BAM-149": {
+   "sha256": "63e1ea84716c8508453fa7bcae7c68c1352bf6bdb79e1eb689f9673b318eac13",
+   "bytes": 704467,
+   "estado": "na-fila"
+  },
+  "BAM-150": {
+   "sha256": "9e0e840f5f0e0e3267fdc5d87b576f873c760eb74628d4f91ba78652fbc7676c",
+   "bytes": 4035989,
+   "estado": "na-fila"
+  },
+  "BAM-151": {
+   "sha256": "43188a46a267f3fec64b89bbe535f7057680bb8e13cd246033f1398663191f03",
+   "bytes": 4699001,
+   "estado": "na-fila"
+  },
+  "BAM-152": {
+   "sha256": "1eb25614263ab211f8a65bad8285cb2e8afdd7b23c65c9412b9ac6a61144acfc",
+   "bytes": 366858,
+   "estado": "na-fila"
+  },
+  "BAM-153": {
+   "sha256": "e080f5833e9df04af1d4bf5b9c1cb82cddfe1e36e137870861b57e8c6706b731",
+   "bytes": 4594698,
+   "estado": "na-fila"
+  },
+  "BAM-154": {
+   "sha256": "da95bc1a911622bed2435f517b639212e367885d4e3e8c620101e5cbff96e6fe",
+   "bytes": 4425946,
+   "estado": "na-fila"
+  },
+  "BAM-155": {
+   "sha256": "c1de9f63930c2c0c34f80aee80d72c0d81a64d24be0232c28e326ed2870dc3a1",
+   "bytes": 1940449,
+   "estado": "na-fila"
+  },
+  "BAM-156": {
+   "sha256": "20462bd2e328971ffa31a9ad8183974d4ebae5f5bd2cd3e5f1ed0182f6b36903",
+   "bytes": 1574596,
+   "estado": "na-fila"
+  },
+  "BAM-157": {
+   "sha256": "e4df9bd52df75049330d8bab9d4862e1cbff6aae7a73cd40f41a2df3584f2233",
+   "bytes": 3741594,
+   "estado": "na-fila"
+  },
+  "BAM-158": {
+   "sha256": "1bf628b1baf27793f21394905dc77e40a63bb760a31550eb7784a600f86fe3fb",
+   "bytes": 12898234,
+   "estado": "na-fila"
+  },
+  "BAM-159": {
+   "sha256": "47413bd6f198a85a22e5ce65063e5035a724e62d31dc029483fab4b8f200fc5c",
+   "bytes": 1241717,
+   "estado": "na-fila"
+  },
+  "BAM-160": {
+   "sha256": "a140b4a9301a90def6535009cfc00a97491b3420482f77d7202c2651024294ab",
+   "bytes": 8027574,
+   "estado": "na-fila"
+  },
+  "BAM-161": {
+   "sha256": "e38adf88fd1f62708148ee298faaac127bb86bfd5ee23f688d4c05faa02c351e",
+   "bytes": 9743636,
+   "estado": "na-fila"
+  },
+  "BAM-162": {
+   "sha256": "3d4e6bbb5504f759db2f4bee014e3afd9bea6f7c5bc9aa128bd6beec2989addf",
+   "bytes": 3154323,
+   "estado": "na-fila"
+  },
+  "BAM-163": {
+   "sha256": "aa9b227d552e24df4613b968c9af82e6af145ffdaee8a94e8cabbf49fc8e5fc2",
+   "bytes": 12186470,
+   "estado": "na-fila"
+  },
+  "BAM-164": {
+   "sha256": "949656f885776b7edb310b466bfc520ed87990b74bf2669ebb68a97aeb69b9aa",
+   "bytes": 739906,
+   "estado": "na-fila"
+  },
+  "BAM-165": {
+   "sha256": "e1f8e4904d7c2f309def0ee4bca920cd3f212ba6b36231a026a648b23d952551",
+   "bytes": 1490369,
+   "estado": "na-fila"
+  },
+  "BAM-166": {
+   "sha256": "8083abf7d781a73ffebdf4c8bc73d2d19340bdee1b86e7905d48862ca16f90bd",
+   "bytes": 4235693,
+   "estado": "na-fila"
+  },
+  "BAM-167": {
+   "sha256": "33f78ceee62212c20f8d3cb41d318d6e81cd1845b30de67bda0d56b2d136b9ef",
+   "bytes": 23890374,
+   "estado": "na-fila"
+  },
+  "BAM-168": {
+   "sha256": "741eaffad718b56550c91c8b347efc4a2699305828d801e4b92dc57b438d71c4",
+   "bytes": 11528235,
+   "estado": "na-fila"
+  },
+  "BAM-169": {
+   "sha256": "bbbcf6b5c60d63cf5d2defe72601698fc4a1690eb9f7e6e97908b838cf3fbaa0",
+   "bytes": 8565987,
+   "estado": "na-fila"
+  },
+  "BAM-170": {
+   "sha256": "ee100887fad4a2a981d5c2145fc6df271b99a6f9f925d3caee6c723fb043980b",
+   "bytes": 697404,
+   "estado": "na-fila"
+  },
+  "BAM-171": {
+   "sha256": "11f8e66d9d3e290997732da2211d238dfea3c9d3ec1394a4d3e37fa42befd537",
+   "bytes": 27084910,
+   "estado": "na-fila"
+  },
+  "BAM-172": {
+   "sha256": "2f7fdab8be06154fb4266c95d1e45336ebde622d4737255072d576de2316a461",
+   "bytes": 3928534,
+   "estado": "na-fila"
+  },
+  "BAM-173": {
+   "sha256": "b1d823c789fabd71c9f83268ca485313a8069dc15099de0e424d67bcf126c8a8",
+   "bytes": 4099590,
+   "estado": "na-fila"
+  },
+  "BAM-174": {
+   "sha256": "aa8798c1639312dc428dc498e9cd2a4146448017c6ed06078de95a77e778d744",
+   "bytes": 2751175,
+   "estado": "na-fila"
+  },
+  "BAM-175": {
+   "sha256": "9ee83700aa77edfd5aa4b043a3cd0c0f965dea06e89fab0e01d19e7042b21db4",
+   "bytes": 860938,
+   "estado": "na-fila"
+  },
+  "BAM-176": {
+   "sha256": "b16f4e3af4fd96221c882107b4b981e5157fdf05dfb176703dfb93e9436a9106",
+   "bytes": 4329814,
+   "estado": "na-fila"
+  },
+  "BAM-177": {
+   "sha256": "0a286997162f14f7457f1d1afa7ae5715df2f238c7a9015900c406f710ba209a",
+   "bytes": 2846330,
+   "estado": "na-fila"
+  },
+  "BAM-178": {
+   "sha256": "7534aca6783e67d24b6099c8566787aff7517b657f29883b4c248729cfb54f5a",
+   "bytes": 793981,
+   "estado": "na-fila"
+  },
+  "BAM-179": {
+   "sha256": "be01be79fdbf82ec3220c94f29db96f5d548d67a0bc03143dff051643c9ab4b8",
+   "bytes": 1401447,
+   "estado": "na-fila"
+  },
+  "BAM-180": {
+   "sha256": "d32dfe79fcbba95bd3b141225cd3399b53cf2c56e5ebb4626409a6e82662e0f0",
+   "bytes": 3285778,
+   "estado": "na-fila"
+  },
+  "BAM-181": {
+   "sha256": "6fbc6316b5e4e9eb86190b7c05094a82eae9a68a813ee9f58cfeb5ed3754def6",
+   "bytes": 5630442,
+   "estado": "na-fila"
+  },
+  "BAM-182": {
+   "sha256": "815d52b6148c47f7caf47a0bb43c7f2c1114ee5c73d374928a8e10ce4697f968",
+   "bytes": 5865284,
+   "estado": "na-fila"
+  },
+  "BAM-183": {
+   "sha256": "9418b87b31b1d275608b39d321770101daf42c9e06cab7ff794809f4cad66a32",
+   "bytes": 3827083,
+   "estado": "na-fila"
+  },
+  "BAM-184": {
+   "sha256": "84bfba940684b31eceab9521b059b397296bf2160c0da1f77aacdded57780949",
+   "bytes": 6544991,
+   "estado": "na-fila"
+  },
+  "BAM-185": {
+   "sha256": "8042b82880ad15c53426aac98cdc0da466a7f85ca068fbd6f706b408271d34c4",
+   "bytes": 6569230,
+   "estado": "na-fila"
+  },
+  "BAM-186": {
+   "sha256": "555548bc16fc4f55264ff22f5d24ced63657a755007b0c66df18ec8e36bb5cbc",
+   "bytes": 3330184,
+   "estado": "na-fila"
+  },
+  "BAM-187": {
+   "sha256": "8cf4fddafa45013ddc3d273f926a1136a602a62bbfeae0a4caf1d1ed3565882a",
+   "bytes": 2563586,
+   "estado": "na-fila"
+  },
+  "BAM-188": {
+   "sha256": "181b7bbb667dba262787d11662a0640deb00ae6ddda946ed8e8c16e129500445",
+   "bytes": 2993881,
+   "estado": "na-fila"
+  },
+  "BAM-189": {
+   "sha256": "dcd022bf5ea84c01d1c444f515282ac1fe67f89f63c6c3b7d007800b42e1cdac",
+   "bytes": 4432634,
+   "estado": "na-fila"
+  },
+  "BAM-190": {
+   "sha256": "b2f1df13a795e66cbdbb22a991f5cfdd982752c67d00dc9491956f0d75690249",
+   "bytes": 729871,
+   "estado": "na-fila"
+  },
+  "BAM-191": {
+   "sha256": "4752b3ca29d97ec0aae995b8684ece9cd3357eb6e584c6cee4285f39b6aa0ead",
+   "bytes": 7944382,
+   "estado": "na-fila"
+  },
+  "BAM-192": {
+   "sha256": "908238ad9f1378b1ad0e7e7faaddd269ac48cef16200b331978129b7f2e98f6f",
+   "bytes": 1768381,
+   "estado": "na-fila"
+  },
+  "BAM-193": {
+   "sha256": "65410a7e4147f8915b26da88b5f98c41c83c56b537e7381e855e6c83b7f52e50",
+   "bytes": 1735876,
+   "estado": "na-fila"
+  },
+  "BAM-194": {
+   "sha256": "8471c7c4a34df66c448091e345e8ca0d55eb32cbcecde162c216aa5a5c42fd04",
+   "bytes": 8370875,
+   "estado": "na-fila"
+  },
+  "BAM-195": {
+   "sha256": "0104660477134d3ed744eee994801cb05ca2cd8e28084b3caa5a8e661483195d",
+   "bytes": 7005484,
+   "estado": "na-fila"
+  },
+  "BAM-196": {
+   "sha256": "99ee85815de6febb04fe65fcb8e297eefcaa1de9fdc1bca1a99ae3da3da21dd7",
+   "bytes": 5303010,
+   "estado": "na-fila"
+  },
+  "BAM-197": {
+   "sha256": "b18744396e0b754dc8a9757a37a6ba13d96ed3fcca94f06226d858bd9fb3beca",
+   "bytes": 8134552,
+   "estado": "na-fila"
+  },
+  "BAM-198": {
+   "sha256": "b7fb5d452bcf7c31e7a689e04ef2368d5e3f963256e8f332d9ac4a70b1553ae5",
+   "bytes": 7224956,
+   "estado": "na-fila"
+  },
+  "BAM-199": {
+   "sha256": "65730d4b94ea8ca9026e53764e9ff9fae6c3172954cd946ef854b4657e4d690b",
+   "bytes": 6965022,
+   "estado": "na-fila"
+  },
+  "BAM-200": {
+   "sha256": "3b6bdcd80b8e75e52bf0cda788ded7c91156b659a1134525e94c2633007f5226",
+   "bytes": 14083479,
+   "estado": "na-fila"
+  },
+  "BAM-201": {
+   "sha256": "10f30a86dc4eb212b61a6902dee7000123bd0a6ec12a7eb2ccc501e87f391c18",
+   "bytes": 1182707,
+   "estado": "na-fila"
+  },
+  "BAM-202": {
+   "sha256": "4e27fb36e49cbe9ee73a9be49dd049178eeef1cfddf9ed47c250ac17b4401c2b",
+   "bytes": 4288808,
+   "estado": "na-fila"
+  },
+  "BAM-203": {
+   "sha256": "e8e6e9024bb638c86968b1c6b129b7f4c1e52c53ae2dcde30b7ebe9ec87ac0b7",
+   "bytes": 2631051,
+   "estado": "na-fila"
+  },
+  "BAM-204": {
+   "sha256": "bba70b6d159bb35e84f9189f4dddd9385a8d510c489c9cc8d6caf53e1e921063",
+   "bytes": 3879833,
+   "estado": "na-fila"
+  },
+  "BAM-205": {
+   "sha256": "57f183dbcb6b62d2f1d4ea085fe957b60e38091e86d00125f60a2c25208417a4",
+   "bytes": 7959883,
+   "estado": "na-fila"
+  },
+  "BAM-206": {
+   "sha256": "bf786323946fb73a77c2f7b6c3b8b5f5b12a71b6162473579060c3472835d021",
+   "bytes": 1445033,
+   "estado": "na-fila"
+  },
+  "BAM-207": {
+   "sha256": "935dc8210243e9abd401ce566ae0c08f642283a6a31f4faab578f81dcb3d28c1",
+   "bytes": 8902535,
+   "estado": "na-fila"
+  },
+  "BAM-208": {
+   "sha256": "97848cac2c68b46604bb95ec060243c1dda5935e697da902cf798709a6988175",
+   "bytes": 3030582,
+   "estado": "na-fila"
+  },
+  "BAM-209": {
+   "sha256": "ad73670ce9402603d11a31faef3704607d39000317c4abec1544f667059c18bc",
+   "bytes": 1502628,
+   "estado": "na-fila"
+  },
+  "BAM-210": {
+   "sha256": "590ffc3492671e6caa5b29e21b10613fa242949e090ec3135e30e9e1255887cd",
+   "bytes": 4726197,
+   "estado": "na-fila"
+  },
+  "BAM-211": {
+   "sha256": "8dbe11224f05f457edbcc431426b8f7efdb4f6b22d80011a55578672da2c728b",
+   "bytes": 4219012,
+   "estado": "na-fila"
+  },
+  "BAM-212": {
+   "sha256": "27a2d9858758f17cb7e424df1847264cb2bd1090b23298b74b24b55928d56d5a",
+   "bytes": 1986339,
+   "estado": "na-fila"
+  },
+  "BAM-213": {
+   "sha256": "e81961055b4b5e139a3115199f21862b3339817d773f2442596b9b896c74a9aa",
+   "bytes": 3963524,
+   "estado": "na-fila"
+  },
+  "BAM-214": {
+   "sha256": "b72a480cd43c203079ea2ea6f3be87fa0d7c892546cea0e5da905494d2064aeb",
+   "bytes": 2876127,
+   "estado": "na-fila"
+  },
+  "BAM-215": {
+   "sha256": "6d5fbf64f3eb933165d7f2bdff0091160973a9ba4005462529331d14ea133734",
+   "bytes": 3329243,
+   "estado": "na-fila"
+  },
+  "BAM-216": {
+   "sha256": "99e491b41f0f35f5ebd88c8dc12748b85f7286d64ccf3f3b8d0bc4094aff0ebc",
+   "bytes": 5480800,
+   "estado": "na-fila"
+  },
+  "BAM-217": {
+   "sha256": "bcd65cb638348bb88016154735dc435f035a789df466e81f1aa4b359ef2d898e",
+   "bytes": 3791301,
+   "estado": "na-fila"
+  },
+  "BAM-218": {
+   "sha256": "062a82579a444d87bae392dc3e6985dab47eb5c4343d29073e06b2b0d2f0c3fd",
+   "bytes": 330422,
+   "estado": "na-fila"
+  },
+  "BAM-219": {
+   "sha256": "b3eb5512c7211bf242a000b68d1bef612d694f7cfe237cbca4516ac52a04f102",
+   "bytes": 4344810,
+   "estado": "na-fila"
+  },
+  "BAM-220": {
+   "sha256": "d4817d369965cddedefbe27f66786676cd6346942f61f4bbaea8cb0cc1250b49",
+   "bytes": 4568940,
+   "estado": "na-fila"
+  },
+  "BAM-221": {
+   "sha256": "dafecb4b854a62681a5a0f07d915ed8110e9226b854f46f536a33ce8a66c9f95",
+   "bytes": 5141410,
+   "estado": "na-fila"
+  },
+  "BAM-222": {
+   "sha256": "370da4342bf5921984c1ce93264782fb7130b01d946ce31ea67dc43ae95e0b0d",
+   "bytes": 9288862,
+   "estado": "na-fila"
+  },
+  "BAM-223": {
+   "sha256": "0d55a6fcfd9bdf47126bcfe31b3e163cf3f82b38248aded1a79810b4871d1e2c",
+   "bytes": 10009563,
+   "estado": "na-fila"
+  },
+  "BAM-224": {
+   "sha256": "2d0f3349a6e240c9e1bcc00eb4df7739df09f49a51c0a8c421b20e6bfcf37ad9",
+   "bytes": 2358975,
+   "estado": "na-fila"
+  },
+  "BAM-225": {
+   "sha256": "4accc45c1e85ca645649916329ca574f11a7e1dd675041f173b327961d866572",
+   "bytes": 7423660,
+   "estado": "na-fila"
+  },
+  "BAM-226": {
+   "sha256": "4d0e189c1392a0d6d97bcc7e096ae70641bad1fc18f21c995fceea8800ef4925",
+   "bytes": 273493,
+   "estado": "na-fila"
+  },
+  "BAM-227": {
+   "sha256": "43980c08bc73478c160312309871894868f267df8210e7973ba5757d21f0c9ce",
+   "bytes": 10061024,
+   "estado": "na-fila"
+  },
+  "BAM-228": {
+   "sha256": "8ccddc9463e2e82c59bc52904fa1b334c4a44813bca8b38748605a348c814ffd",
+   "bytes": 4905534,
+   "estado": "na-fila"
+  },
+  "BAM-229": {
+   "sha256": "7f617454bec89f349f150ea195032e91ad7f1fe9fbc4a09513224453637493f7",
+   "bytes": 22329925,
+   "estado": "na-fila"
+  },
+  "BAM-230": {
+   "sha256": "17cff492eeec7416bd00558d4eeaa751c40ac1aeda583a75c921a6c574c1e36a",
+   "bytes": 5074512,
+   "estado": "na-fila"
+  },
+  "BAM-231": {
+   "sha256": "f02d645c3b94ab98650183e57c4afacd5ef66f1d5eb5ba35e85f31e1272bf2fd",
+   "bytes": 7594890,
+   "estado": "na-fila"
+  },
+  "BAM-232": {
+   "sha256": "9a042a2b1f7ce582a83303a20ff5777f134a507a7d8e6b974cb1e992cecfd208",
+   "bytes": 1434861,
+   "estado": "na-fila"
+  },
+  "BAM-233": {
+   "sha256": "6d450b1a894b49cc71e4891f22636d450f6891358267717fa4e01fe387c589e7",
+   "bytes": 13556176,
+   "estado": "na-fila"
+  },
+  "BAM-234": {
+   "sha256": "394c8ba87e0fa03ef31bf095102dafafdd7cea89e70766798567cb7d81b4db32",
+   "bytes": 7043211,
+   "estado": "na-fila"
+  },
+  "BAM-235": {
+   "sha256": "346b32c4f148d00b8270d94af06e57607838011663db51236a9b6bec94efed98",
+   "bytes": 14393815,
+   "estado": "na-fila"
+  },
+  "BAM-236": {
+   "sha256": "b5e99303a6a20d0a70de5507f7d27ed721cc93b0fa8deeade34aa43f7abdf1aa",
+   "bytes": 8099236,
+   "estado": "na-fila"
+  },
+  "BAM-237": {
+   "sha256": "5e347b0d3ee2211c66ff6877ec3a2d0ddc68422e40efea65fe0ec051c4199c76",
+   "bytes": 8271662,
+   "estado": "na-fila"
+  },
+  "BAM-238": {
+   "sha256": "63ee9b96f0fc9f8b39bc6f2ccbcfbb78f834ef30f938c0bacefb90198f43d0db",
+   "bytes": 4581255,
+   "estado": "na-fila"
+  },
+  "BAM-239": {
+   "sha256": "ae614fd058e6541d1190431fb019764d21fcbb5fc67116b1a63c9773ebb6e4ec",
+   "bytes": 4659937,
+   "estado": "na-fila"
+  },
+  "BAM-240": {
+   "sha256": "3e2c99585c8d640be716fd70e40e89a8071e653111acc97c42b23632fb4d951d",
+   "bytes": 2767638,
+   "estado": "na-fila"
+  },
+  "BAM-241": {
+   "sha256": "2aa0ef5645054ea68a99875b49c2e86905b185abec6df41b0ffeffb4e4bde089",
+   "bytes": 3164334,
+   "estado": "na-fila"
+  },
+  "BAM-242": {
+   "sha256": "40618c674a0a3cd20bd0e9cabb8de20c77f746068ad98c37494737ae78514597",
+   "bytes": 6629863,
+   "estado": "na-fila"
+  },
+  "BAM-243": {
+   "sha256": "80d83efaaf2227d370dd74bfeaf9d3e939b48247034cf3dfca49aa3fea4fb2f5",
+   "bytes": 6488455,
+   "estado": "na-fila"
+  },
+  "BAM-244": {
+   "sha256": "458802361cc1f67e037a640baf8f850a62b77166aa6b5e1a17ca216d12be1532",
+   "bytes": 5381721,
+   "estado": "na-fila"
+  },
+  "BAM-245": {
+   "sha256": "00f69fd03ef8a211ac6a89b04b4eb530084273bb1843b8a47da0dd24c37d35b1",
+   "bytes": 842448,
+   "estado": "na-fila"
+  },
+  "BAM-246": {
+   "sha256": "05dbdae03224b54515c797d2b21c7f6750cca6c60819874be8592131d6f3e238",
+   "bytes": 9474297,
+   "estado": "na-fila"
+  },
+  "BAM-247": {
+   "sha256": "e15a461a4d0176374d726fbb7e9f82abd00d426bbe6f3850c4890ac33bea7960",
+   "bytes": 2438707,
+   "estado": "na-fila"
+  },
+  "BAM-248": {
+   "sha256": "673a59ab9f943a33915f4ae65c095402d9a67bcd047535b46a7d011b04bf2c74",
+   "bytes": 2855404,
+   "estado": "na-fila"
+  },
+  "BAM-249": {
+   "sha256": "9d03297ddbf5ad37d2f871b8d98d10993238a68cb848e8e458a7d796c91b2561",
+   "bytes": 4554526,
+   "estado": "na-fila"
+  },
+  "BAM-250": {
+   "sha256": "dee3ab56a0de29b048a7c790d0681461c587df70d32d0bbcfb98bc809fbc3d10",
+   "bytes": 6035788,
+   "estado": "na-fila"
+  },
+  "BAM-251": {
+   "sha256": "666e4afca8dcc7fbe3f1b6f632f036ec9479e32c819b062774b5373062058076",
+   "bytes": 7069741,
+   "estado": "na-fila"
+  },
+  "BAM-252": {
+   "sha256": "af060797d001b01f615127b587786458c61cedd7cf428492c2d26f6cf1a634f4",
+   "bytes": 2650512,
+   "estado": "na-fila"
+  },
+  "BAM-253": {
+   "sha256": "fb4ed046779e94da5653862258c5aeabaad0d0ad4ac988797151181d15ccedbd",
+   "bytes": 6791368,
+   "estado": "na-fila"
+  },
+  "BAM-254": {
+   "sha256": "d0ef30a0c6326bc386124e2ce1db852e2ce342c995924fcf017a143d4669313d",
+   "bytes": 1826356,
+   "estado": "na-fila"
+  },
+  "edital-jatuarana-2025-concorrencia-01": {
+   "sha256": "1fa9752940258d1b5f46bc9e8acc29b4b2ff5e04b89446a56ce848aea5bba775",
+   "bytes": 568015,
+   "estado": "na-fila"
+  },
+  "free-et-al-2014-mogno-idade-diametro": {
+   "sha256": "9595c97cddd50c2307ebbd1f65548c12a8995c418546ae0f5d2fd9c9e58d5a54",
+   "bytes": 887296,
+   "estado": "na-fila"
+  },
+  "ibge-censo2022-agregados-municipios-dom2": {
+   "sha256": "2777896ed11719ec681c0f4f95b6176b31f9d72f709477ed32fcd2adaeee0211",
+   "bytes": 10428087,
+   "estado": "na-fila"
+  },
+  "in-ibama-07-2003-mogno": {
+   "sha256": "c7c19643fd18b4d56c0666b523f651e6638893229f548b5ff544a7cfcf2fc2e5",
+   "bytes": 207033,
+   "estado": "na-fila"
+  },
+  "in-mma-05-2006-pmfs": {
+   "sha256": "f143dc9d2c6c07738f059fd44d6919636ac79b0f7c2200028379c32cf6ea3a1e",
+   "bytes": 876138,
+   "estado": "na-fila"
+  },
+  "plataforma-amazonia-regenerativa-v5.1-en": {
+   "sha256": "0636f3b147f175ee1e361a06765e322c4e3ca87caac517bdf41ec411c7c02170",
+   "bytes": 190944,
+   "estado": "na-fila"
+  },
+  "plataforma-amazonia-regenerativa-v5.1": {
+   "sha256": "6f439967f7738adca5e26f9e5ada14b9d11126f905076f2aba9751249afcf42e",
+   "bytes": 190595,
+   "estado": "na-fila"
+  },
+  "relatorio-final-pro-grupos-ifb": {
+   "sha256": "a1577457a9b912d312bf113891c0124ad3f0452661885aa8cc75f1710fb21421",
+   "bytes": 2395279,
+   "estado": "na-fila"
+  },
+  "rocha-2024-caderno-pedagogico-21-5": {
+   "sha256": "ae4bca2d97e149e5c383b762c70959c786b9d8186fa5493b7ef196b4148b4c62",
+   "bytes": 999036,
+   "estado": "na-fila"
+  },
+  "rodrigues-2004-cinza-casca-arroz-polpa-bambu": {
+   "sha256": "988f22cecd59a46a0cd4e682e53fbed11ed64eae38c02c919e36debf3f7533c1",
+   "bytes": 233177,
+   "estado": "na-fila"
+  },
+  "rodriguez-sotelo-2023-ci-fl-33-e68029": {
+   "sha256": "648216872f99879106e8120dcc5d11542c6057350aed60959f002553c6dd98fe",
+   "bytes": 342328,
+   "estado": "na-fila"
+  },
+  "rosa-2005-propriedades-dinamicas-bambus": {
+   "sha256": "8c19e453ccc332bdeb4f28d8aa02ca173c8ef0094156c0cc7da873036fdabb9f",
+   "bytes": 534714,
+   "estado": "na-fila"
+  },
+  "rusinque-2009-tenacidade-modo-i-ii": {
+   "sha256": "5d70a715f2deb5d1f01e791e3e103f3d06ff7188b78e44fbf810c5b46bb9a1a4",
+   "bytes": 89159,
+   "estado": "na-fila"
+  },
+  "s11527-018-1228-6": {
+   "sha256": "686a4c5ab1d1698345c9fe27595340afc541a52bfa585f46175601d94beac3d3",
+   "bytes": 700680,
+   "estado": "na-fila"
+  },
+  "sanchez-cruz-2002-phyllostachys-aurea-flambagem": {
+   "sha256": "9af9e840898d2f781bcee3c5a2c69730b0b747b2986e7d88ef5030e773bf1fea",
+   "bytes": 390035,
+   "estado": "na-fila"
+  },
+  "sanchez-vivas-mechanical-properties-of-bamboo": {
+   "sha256": "a7f2edd06fdc5cc0030bfd7d39773434899a66d576208971a6638bb70e56503c",
+   "bytes": 727243,
+   "estado": "na-fila"
   },
   "scharfenberg-2024-flexao-tres-especies": {
    "sha256": "de277d88abd3356de5ec3cbe8da4433e1622f2f2a2732afbb04211d86f0cd2b5",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 3398702
+   "bytes": 3398702,
+   "estado": "na-fila"
+  },
+  "sustainability-11-05333-with-cover": {
+   "sha256": "c82b15694ecc673261e8b9f2e6c3b9e7f4a2ad13e7c2bc545092181beb0f9347",
+   "bytes": 1814982,
+   "estado": "na-fila"
+  },
+  "sustainability-16-02347-with-cover": {
+   "sha256": "5302c799286c1588995a63251cedf4444b0647d5ca9e4e587b07252f91bce5c0",
+   "bytes": 3337559,
+   "estado": "na-fila"
+  },
+  "t02-e07-montoya-2006-secagem-guadua": {
+   "sha256": "76d009c567b7159600064e8724461a2c007e52883bd003cd4bf038f5fcfd0bf7",
+   "bytes": 3949895,
+   "estado": "na-fila"
+  },
+  "ufal_guadua_fitorremediacao_zinco_cadmio": {
+   "sha256": "482e8f0f5162c403af1d094e91e427f7fa33cca4a3866759d25919f9cde777e1",
+   "bytes": 550330,
+   "estado": "na-fila"
   },
   "ufes-tcc-tratamento-bambu": {
    "sha256": "cad731f98300d50a0233da49efb08247f9115e57e6bf31b4400e9903a1c1f292",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 703401
+   "bytes": 703401,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-ufes-tcc-tratamento-bambu.md"
   },
   "wbc-2009-vol11-liese-prefacio-sessao-inbar": {
    "sha256": "bd5d8a41e46abcd75bb7cc5c485c8fa88ed7a094109264f055d7468a558d09cb",
-   "custodiado": false,
-   "estado": "pendente",
-   "bytes": 2319050
+   "bytes": 2319050,
+   "estado": "triada-e-excluida",
+   "motivo": "exclui-parcial",
+   "justificativa": "anais inteiros de congresso; so o prefacio da sessao e pertinente, e ele ja fornece o que a gaveta precisa do Liese"
   }
- },
- "nota": "concluida = ficha escrita com extracao propria, 100% das citacoes conferidas e pagina conferida. pendente = obra identificada no corpus, sem ficha neste lote."
+ }
 }
