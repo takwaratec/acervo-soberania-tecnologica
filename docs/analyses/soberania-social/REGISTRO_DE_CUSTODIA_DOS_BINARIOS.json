@@ -224,6 +224,16 @@
       "motivo_sem_ficha": "",
       "ficha": "arinos-1937-indio-brasileiro-revolucao-francesa.md",
       "nota": "Afonso Arinos 1937, 2ª ed. de 1976; sustenta a filiação brasileira da teoria da bondade natural"
+    },
+    {
+      "frente": "SOBERANIA-SOCIAL",
+      "pasta": "soberania-social-auditoria-20261206",
+      "arquivo": "lahontan-1704-dialogues-avec-un-sauvage.pdf",
+      "bytes": 112156098,
+      "sha256": "904f2b6a1c8d7b09aaf15f0b8ca5ec525ff6f99dbbeea0a20d2049e72c2c2fae",
+      "motivo_sem_ficha": "",
+      "ficha": "lahontan-1704-dialogues-avec-un-sauvage.md",
+      "nota": "fonte primaria da fala de Kondiaronk (Adario); fecha a cadeia de citacao"
     }
   ]
 }
