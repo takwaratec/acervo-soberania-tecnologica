@@ -5,12 +5,13 @@
  "gaveta": "bambu-tratamento",
  "fila_total_pdfs_unicos": 553,
  "totais": {
-  "fichas_na_gaveta": 19,
-  "obras_com_ficha_identificada": 13,
-  "triadas_e_excluidas": 4,
-  "na_fila": 498
+  "fichas_na_gaveta": 36,
+  "obras_com_ficha_identificada": 36,
+  "triadas_e_excluidas": 387,
+  "sem_arquivo_no_disco": 44,
+  "na_fila": 86
  },
- "nota": "ficha-escrita-gates-ok = extracao propria, 100% das citacoes conferidas contra a fonte e pagina confirmada por gate executavel. triada-e-excluida = obra aberta e lida na folha de rosto, descartada com motivo declarado. na-fila = identificada no corpus, sem ficha.",
+ "nota": "ficha-escrita-gates-ok = extracao propria, 100% das citacoes conferidas contra a fonte e pagina confirmada por gate executavel. triada-e-excluida = obra aberta e lida na folha de rosto, descartada com motivo declarado. na-fila = identificada no corpus, sem ficha. Lot 3: 553 = 36 fichas + 387 excluidas com motivo declarado (61 nao obra, 18 duplicata por sha da fonte, 308 fora do tema de tratamento) + 44 sem arquivo no disco + 86 ainda nao lidas por inteiro. A triagem por conteudo leu pagina 1 e 2 de cada candidata; a classificacao por titulo e resumo derrubou 37 obras que o filtro de palavra-chave tinha aprovado.",
  "registro": {
   "01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana": {
    "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
@@ -2607,6 +2608,159 @@
    "estado": "triada-e-excluida",
    "motivo": "exclui-parcial",
    "justificativa": "anais inteiros de congresso; so o prefacio da sessao e pertinente, e ele ja fornece o que a gaveta precisa do Liese"
+  },
+  "BAM-055-tratamento-preservativo": {
+   "sha256": "242901c66785200b165dc0c04f0307d4df796879a855de6b8a6e32fc304276d5",
+   "bytes": 4191869,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-055-tratamento-preservativo.md",
+   "lote": 3,
+   "citacoes": 12,
+   "paginas": 8
+  },
+  "BAM-146-percepcao-artesaos": {
+   "sha256": "067c191047d7a12f3d81e109f83f7dd0573b58488d0b45b86fbea333ccb50ce1",
+   "bytes": 2965945,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-146-percepcao-artesaos.md",
+   "lote": 3,
+   "citacoes": 15,
+   "paginas": 7
+  },
+  "BAM-169-lixiviacao-durabilidade": {
+   "sha256": "bbbcf6b5c60d63cf5d2defe72601698fc4a1690eb9f7e6e97908b838cf3fbaa0",
+   "bytes": 8565987,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-169-lixiviacao-durabilidade.md",
+   "lote": 3,
+   "citacoes": 11,
+   "paginas": 10
+  },
+  "BAM-196-oleo-pongamia": {
+   "sha256": "99ee85815de6febb04fe65fcb8e297eefcaa1de9fdc1bca1a99ae3da3da21dd7",
+   "bytes": 5303010,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-196-oleo-pongamia.md",
+   "lote": 3,
+   "citacoes": 10,
+   "paginas": 8
+  },
+  "BAM-217-sal-borax-fungos": {
+   "sha256": "bcd65cb638348bb88016154735dc435f035a789df466e81f1aa4b359ef2d898e",
+   "bytes": 3791301,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-217-sal-borax-fungos.md",
+   "lote": 3,
+   "citacoes": 19,
+   "paginas": 8
+  },
+  "BAM-239-fungos-termico": {
+   "sha256": "ae614fd058e6541d1190431fb019764d21fcbb5fc67116b1a63c9773ebb6e4ec",
+   "bytes": 4659937,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-239-fungos-termico.md",
+   "lote": 3,
+   "citacoes": 8,
+   "paginas": 10
+  },
+  "adier-2023-revisao-tratamentos": {
+   "sha256": "eb4d6d2c9d9a847a6d8ecbc998b7ebe6122e95012f625b39b58d05e9ae2e1127",
+   "bytes": 9738973,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-adier-2023-revisao-tratamentos.md",
+   "lote": 3,
+   "citacoes": 22,
+   "paginas": 38
+  },
+  "arsyad-2020-vinagre-cupim": {
+   "sha256": "a07799da5994f07ce244f1ec7a9feba900643a24fa9ef844bb192f9ee93c67db",
+   "bytes": 285751,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-arsyad-2020-vinagre-cupim.md",
+   "lote": 3,
+   "citacoes": 19,
+   "paginas": 10
+  },
+  "beraldo-2014-pirolenhoso": {
+   "sha256": "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9",
+   "bytes": 305177,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-beraldo-2014-pirolenhoso.md",
+   "lote": 3,
+   "citacoes": 15,
+   "paginas": 10
+  },
+  "coleobrocas-2023-bjb": {
+   "sha256": "c93bd69bf0496fbdc30a451c23752c5252d927813a11c73122faad91900814b6",
+   "bytes": 395210,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-coleobrocas-2023-bjb.md",
+   "lote": 3,
+   "citacoes": 11,
+   "paginas": 5
+  },
+  "gauss-2020-tese-tratamentos": {
+   "sha256": "dfc13c3cfcb9662f75f0704d722258f8e78e07435f0ad70d71e8331ab9d89a1a",
+   "bytes": 15291496,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-gauss-2020-tese-tratamentos.md",
+   "lote": 3,
+   "citacoes": 13,
+   "paginas": 333
+  },
+  "gnanaharan-2000-kfri-177": {
+   "sha256": "dd3fdb4adcc56e552fca9885c2512c11834d1470ba29ebfb6dfa0017535598c3",
+   "bytes": 131290,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-gnanaharan-2000-kfri-177.md",
+   "lote": 3,
+   "citacoes": 14,
+   "paginas": 20
+  },
+  "kaminski-2016-durabilidade": {
+   "sha256": "bebddb3c37705a43783c52584cd3342ad7b01a36e4b159120a55246c1e8df76d",
+   "bytes": 1350245,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-kaminski-2016-durabilidade.md",
+   "lote": 3,
+   "citacoes": 24,
+   "paginas": 13
+  },
+  "naccache-2024-tratamentos-concreto": {
+   "sha256": "cba05d20ee494e5ee2e9b8774c6cffb5b85fc6f4dab02eb9a935f91cb4ab36d7",
+   "bytes": 678469,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-naccache-2024-tratamentos-concreto.md",
+   "lote": 3,
+   "citacoes": 16,
+   "paginas": 13
+  },
+  "nmba-2006-manual-preservacao": {
+   "sha256": "1015b54bd0053f365efa4281d9f8c8fde35f80d12e6a9e05d3327892a486fd41",
+   "bytes": 744646,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-nmba-2006-manual-preservacao.md",
+   "lote": 3,
+   "citacoes": 11,
+   "paginas": 60
+  },
+  "pimentel-bio-oleo": {
+   "sha256": "fbcda1e6be2e29c6e2b216a331ff1f6585442cc75c8b83408ab90c6f35a5ed35",
+   "bytes": 327793,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-pimentel-bio-oleo.md",
+   "lote": 3,
+   "citacoes": 11,
+   "paginas": 7
+  },
+  "silva-2011-pirolenhoso-brocas": {
+   "sha256": "df576d0b619397a709edafd7b28af3effadf298dbac2329dace0f0ba68f8486c",
+   "bytes": 6103773,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-silva-2011-pirolenhoso-brocas.md",
+   "lote": 3,
+   "citacoes": 18,
+   "paginas": 157
   }
  }
 }
