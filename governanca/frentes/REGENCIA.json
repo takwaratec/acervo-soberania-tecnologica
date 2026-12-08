@@ -155,5 +155,13 @@
    ],
    "motivo": "configs/ nao tinha dono: as configuracoes de pacote de auditoria (cobre, boro) nao pertencem a nenhuma frente declarada. Sem elas o pacote nao e reproduzivel — a frente das cupulas gerou o dela sem cfg versionada, e a regeracao se torna impossivel. Configuracao de instrumento, nao conteudo."
   }
+ ],
+ "sincronizacoes": [
+  {
+   "em": "2026-12-08",
+   "o_que": "copia derivada sincronizada: BAMBU-TRATAMENTO entra, BAMBU-SCIENCE perde 13 caminhos, CUPULAS-GEODESICAS sobe contrato admitido e REGENCIA incorpora a emenda local de 2026-12-04",
+   "origem": "atos de 2026-12-06 a 2026-12-08",
+   "por": "BAMBU-SCIENCE a pedido do soberano (ato de 2026-12-08: assumir a frente de tratamento)"
+  }
  ]
 }

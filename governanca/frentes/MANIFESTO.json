@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "b2de5e68afc52fa9edd73bf20eda496a8ea15168",
- "sincronizado_em": "2026-12-03",
+ "origem_commit": "f9ecc65ab8213bf955166c5c07ae2c9686cc09a6",
+ "sincronizado_em": "2026-12-08",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -19,8 +19,12 @@
    "bytes": 869
   },
   "BAMBU-SCIENCE.json": {
-   "sha256": "6af9ce052e05bf39550ff4a16b0e899bf4bb6d5737f2392f19d48990e3a35917",
-   "bytes": 10780
+   "sha256": "354248d689376234b0ec3f858ed1b378136e2b20b78c20153a66ce51671e29c1",
+   "bytes": 13711
+  },
+  "BAMBU-TRATAMENTO.json": {
+   "sha256": "92d1800cfac49c5d91f1db1a35b258b12468457b4f992239eee0cc48c0f3e48e",
+   "bytes": 3797
   },
   "BORO.json": {
    "sha256": "d648ea25ea03364c3117dc8fb93ded7cc2d9717401d1c85d3106c8a955836a2b",
@@ -35,8 +39,8 @@
    "bytes": 3299
   },
   "CUPULAS-GEODESICAS.json": {
-   "sha256": "898558afa6d10132c9de599d51adde9f74294d7958c9999fcc4bd343cd8bd5a7",
-   "bytes": 7652
+   "sha256": "6e454677f172f39fea1d182aa6507e91e235076a77d2e3eb828b5540069d910f",
+   "bytes": 8533
   },
   "EDITORIAL.json": {
    "sha256": "7973dda262b0b953cbb3dd795c803c7970f8c0f4200105e298d20a8e257b9527",
@@ -50,6 +54,10 @@
    "sha256": "d011c874dc8d9e0531326c88fb430f497269cddfc6916e19f9d37b3f77e43e36",
    "bytes": 2365
   },
+  "MTCC-MEMORIA-AUTORAL.json": {
+   "sha256": "167724474346c7509d7d45479651c528a387691ac09c05c641bfd9baef84feb0",
+   "bytes": 6197
+  },
   "MTCC-MOBILE.json": {
    "sha256": "28035bfd7a38b10f948d3e664df9cfc34fd7852a2cff6b431b75b3ee9ec792d2",
    "bytes": 2415
@@ -59,8 +67,8 @@
    "bytes": 1812
   },
   "REGENCIA.json": {
-   "sha256": "560f2ec56d5a973a4329504e7bd8b9999a83aee4d63ca0c92ec9e6504131d9c8",
-   "bytes": 5809
+   "sha256": "661ee3f3bd43344c0d29e7730170c7ddfd36655fa3ef68af6592c2f210a71bed",
+   "bytes": 6205
   },
   "SANEAMENTO.json": {
    "sha256": "a1ad13312a6aa6eadd0ed0ae88463c4c8129c514e828a9575b939aec5e2fb972",
@@ -73,13 +81,8 @@
   "TESTE-GAVETA-BOA.json": {
    "sha256": "d25221005afb5aebaaf8b8611f450b3629fff4f2e5f6306ec32c99aad5a102c9",
    "bytes": 764
-  },
-  "MTCC-MEMORIA-AUTORAL.json": {
-   "sha256": "167724474346c7509d7d45479651c528a387691ac09c05c641bfd9baef84feb0",
-   "bytes": 6197
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03)",
- "nota_emenda_local": "2026-12-04: REGENCIA.json emendado neste repositorio em dois pontos — scripts/pacote_auditoria (ferramenta de selagem) e configs (configuracao de pacote). Esta copia derivada avanca antes do r4-claims; replicar la na proxima sincronizacao.",
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a)",
  "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente)."
 }

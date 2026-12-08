@@ -55,6 +55,8 @@ O texto que amarra as três, literal:
 
 Os arquivos estão em `~/Documents/IFB Relatorio Final/` e em `~/Documents/Documentos/++++Docs Defesa Qualificação Técnica/`; a carta Barone Lab, em `~/Documents/`.
 
+**Distinção que a tabela precisa deixar clara:** as peças **A–I** são o corpus efetivamente pesquisado — é nelas que as buscas literais deste documento rodaram. A peça **J** não foi lida em profundidade, não teve bytes nem hash calculados aqui e **não entra em nenhuma contagem ou busca** deste texto; está listada por existir e por ser citada no §7, onde se explica por que não serve de evidência.
+
 ---
 
 ## 3. O que os relatórios mensais dão que o relatório final não dá
@@ -66,7 +68,9 @@ O relatório final de 2021 é narrativo. Os relatórios mensais de 2018 são **d
 
 **O que isso estabelece:** o sistema de tratamento por vapor foi **construído** em outubro–novembro de 2018, no LaPeCFaS, com material descrito e datado. É a peça que sustenta a existência física do equipamento — não a sua eficácia.
 
-**O que isso não estabelece:** nenhum parâmetro de tratamento. Não há temperatura, pressão, tempo de exposição, nem ensaio de durabilidade do bambu tratado. Quem escrever "tratamento por vapor pressurizado" precisa saber que **"pressurizado" não aparece em nenhuma das nove peças deste corpus** — medido por busca literal: zero ocorrências de `pressuriz` em A–I. O que os relatórios descrevem é câmara de vapor e estufa a lenha. A expressão "pressurized vapor infusion system" do formulário Nature Awards de 2023 (ver `01-corpus-ensino`, §8) **não tem apoio neste corpus institucional tampouco** — o que reforça que ela é formulação do formulário, não descrição do equipamento construído.
+**O que isso não estabelece:** nenhum parâmetro de tratamento. Não há temperatura, pressão, tempo de exposição, nem ensaio de durabilidade do bambu tratado. Quem escrever "tratamento por vapor pressurizado" precisa saber que **"pressurizado" não aparece em nenhuma das nove peças deste corpus** — medido por busca literal: zero ocorrências de `pressuriz` em A–I. O que os relatórios descrevem é câmara de vapor e estufa a lenha.
+
+**O limite exato dessa ausência**, porque é fácil exagerá-la: zero ocorrência prova que **o corpus não dá apoio documental à palavra**; não prova que o equipamento não fosse pressurizado — o corpus não descreve o equipamento por dentro, e ausência de termo não é medição de pressão. O que se pode afirmar é que a expressão "pressurized vapor infusion system" do formulário Nature Awards de 2023 (ver `01-corpus-ensino`, §8) **não é sustentada por nenhuma peça deste corpus**; chamá-la de "formulação do formulário" é leitura do formulário, e continua sendo a mais provável — não é conclusão sobre o equipamento.
 
 ### 3.1 Data de início — três enunciados que não fecham
 
@@ -76,7 +80,7 @@ O relatório final de 2021 é narrativo. Os relatórios mensais de 2018 são **d
 | "PROJETO SUBMETIDO AO EDITAL Nº 41/RIFB, DE 16 DE NOVEMBRO DE 2018" | projeto (A) | submissão em novembro de 2018 |
 | "Do dia 1° ao dia 11° houve a confecção inicial do forno" | relatório mensal de outubro/2018 (B) | obra em outubro de 2018 |
 
-E o próprio relatório declara que o IFB só se agregou à proposta em **fevereiro de 2019**. Ou seja: a construção de outubro–novembro de 2018 é anterior à entrada do IFB no projeto, e "iniciado em junho/19" não pode ser o início do projeto — é, no máximo, o início de uma segunda etapa. **Não resolvo:** registro os três enunciados e a incompatibilidade. Citar "o projeto começou em 2019" é falso para a obra do forno.
+**Não resolvo a incompatibilidade:** o início do projeto, a data de submissão e a data da obra continuam sem se reconciliar, e o próprio relatório agrava o problema ao declarar que o IFB só se agregou à proposta em **fevereiro de 2019** — depois da obra de outubro–novembro de 2018. O único ponto que afirmo é estreito — **"junho/19" não data a obra do forno**, porque os relatórios mensais a datam em outubro de 2018. Dizer "o projeto começou em 2019" é, portanto, falso para a construção do equipamento, e pode ser verdadeiro para uma segunda etapa que este corpus não documenta.
 
 ---
 
@@ -91,13 +95,13 @@ O relatório de 2021 circula em duas versões com **capas institucionalmente inc
 | Autoria declarada | coordenação do "Mestre popular Fabio Takwara" | "Bolsista: Dinailza de Sousa Lima" / "Orientador: Vicente de Paulo Borges Virgolino da Silva" |
 | Data | Brasília, 11 de maio de 2021 | Brasília-DF, 2020 |
 
-Medido, não estimado: comparação dos dois textos normalizados dá **13 blocos idênticos com mais de 400 caracteres**, somando 9.581 caracteres, e similaridade de **0,82** nos primeiros 20 mil caracteres. As seções "Resultados e Discussão" e "Conclusão" são textualmente as mesmas.
+Medido, não estimado: comparação dos dois textos normalizados, **limitada aos primeiros 20 mil caracteres de cada um**, dá similaridade de **0,82** e **13 blocos idênticos com mais de 400 caracteres**, somando 9.581 caracteres. As seções "Resultados e Discussão" e "Conclusão" são textualmente as mesmas. Isso estabelece **sobreposição textual extensa** entre as duas versões — não estabelece, por si, que sejam "o mesmo corpo": o DOCX tem 45.594 caracteres normalizados contra 51.081 do PDF, e a diferença não foi mapeada bloco a bloco.
 
-**O que isso estabelece:** o mesmo conteúdo foi submetido em dois enquadramentos — um como relatório de projeto de extensão coordenado pelo autor, outro como relatório de bolsa de iniciação tecnológica de outra pessoa, com outro orientador.
+**O que isso estabelece:** o mesmo conteúdo aparece em dois enquadramentos — um como relatório de projeto de extensão coordenado pelo autor, outro como relatório de bolsa de iniciação tecnológica de outra pessoa, com outro orientador.
 
 **O que isso não estabelece:** qual das duas capas é a correta, se houve dupla submissão consentida, ou quem redigiu o corpo. **Não decido isso.** É matéria do autor e, se for o caso, das instituições.
 
-**Consequência editorial, e é imediata:** nenhum texto pode dizer "a pesquisa PIBITI de Fábio Takwara" nem "o relatório de Dinailza de Sousa Lima". As duas formulações são falsas em uma das capas. A formulação segura cita **o documento e a capa**: "o relatório técnico final do PRO-GRUPOS (ANEXO VII, 11/05/2021)".
+**Consequência editorial, e é imediata:** cada uma das duas formulações é verdadeira **só na capa a que pertence**. Citar "o relatório de Dinailza de Sousa Lima" para o texto que circula como ANEXO VII do PRO-GRUPOS, ou "o relatório técnico coordenado por Fábio Takwara" para a capa PIBITI, é atribuir a uma capa o que a outra assina. A formulação segura nomeia **documento e capa**: "o relatório técnico final do PRO-GRUPOS (ANEXO VII, 11/05/2021)" ou "o relatório PIBITI (IFB/PRPI, 2020, bolsista Dinailza de Sousa Lima)". Não é proibido nomear por capa — é proibido citar sem dizer qual capa.
 
 ---
 
@@ -128,8 +132,13 @@ Três formulações, todas de documentos institucionais, todas datadas:
 1. **"sob a coordenação do Mestre popular Fabio Takwara, pesquisador e desenvolvedor das técnicas e estudos aplicados"** — relatório final de 2021, e idem no DOCX de 2020.
 2. **"Este estudo já vinha sendo conduzido desde julho/18 pelo grupo de pesquisa da UnB, sob a coordenação do Mestre Takwara"** — relatório final de 2021.
 3. **"Fabio Takwara: designer gráfico, editor e fotógrafo, atua como educador ambiental desde 1985, pesquisa há mais de dez anos sobre o uso do bambu na construção civil."** — ementa do curso PEAC 60224, dezembro de 2018, na lista de facilitadores.
+4. **"As reuniões se iniciaram em julho de 2018 com Fábio Takwara (pesquisador associado ao LaPeCFaS – FUP/UnB) e Gesisleu Darc (Gestor ESECAE – IBRAM), em setembro a Profa. Dra. Tânia Cristina Cruz referendou a participação da UnB/FUP"** — relatório final de 2021.
 
-**Uma consequência para a questão de datação que a frente mantém aberta.** A ementa de dezembro de 2018 diz "pesquisa há mais de dez anos"; o relatório de 2021 diz "iniciada pelo pesquisador popular há dez anos em Minas Gerais". Os dois enunciados, lidos ao pé da letra, apontam para **antes de 2008** e para **cerca de 2011**, respectivamente. Somados ao par 2010 × 2011 já registrado no `02`, são **quatro** enunciados que não fecham entre si. Continuo sem resolver: a origem datada é decisão do autor, e o corpus não a decide.
+A quarta é a única peça do corpus que nomeia **quem, do lado da UnB, referendou a participação**: a Profa. Dra. Tânia Cristina Cruz, em setembro de 2018. É um dado que o `02` não tem — mas o `02` nunca declarou essa lacuna, e é importante não dizer que este documento "preencheu" algo que o anterior não pedia. O que existe é um dado novo, achado aqui, e que fica nomeado para quem escrever sobre a parceria.
+
+**Uma consequência para a questão de datação que a frente mantém aberta.** São **duas comparações, com quatro enunciados no total**. A primeira, dentro deste corpus: a ementa de dezembro de 2018 diz "pesquisa há mais de dez anos" — o que, lido ao pé da letra, aponta para **antes de dezembro de 2008** —, e o relatório de 2021 diz "iniciada pelo pesquisador popular há dez anos em Minas Gerais", o que aponta para **cerca de 2011**. A segunda, já registrada no `02`: a proposta de 2023 diz 2011 e a linha do tempo diz 2010.
+
+Não é, portanto, um conjunto de quatro enunciados mutuamente incompatíveis: é o par 2008 × 2011 dentro deste corpus, mais o par 2010 × 2011 do `02`. Continuo sem resolver: a origem datada é decisão do autor, e o corpus não a decide.
 
 ---
 
