@@ -41,12 +41,12 @@
     "unidade": "MPa",
     "denominador": null,
     "periodo": null,
-    "rotulo_estatistico": "média de 11 fatias"
+    "rotulo_estatistico": "média impressa pela autora (3,78 MPa), que é a média das 4 leituras de τPro; a média das 11 de τMax é 3,69 MPa"
    },
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "Onze fatias, média 3,78 MPa declarada pela autora, faixa 2,27 a 5,29 MPa. O valor que o capítulo usa está no original custodiado, p. 52."
+   "nota": "Onze fatias em τMax (2,27 a 5,29 MPa), cuja média aritmética é 3,69 MPa, e quatro em τPro. A linha 'Media 3.78' impressa na tabela reproduz exatamente a média das quatro de τPro (3,78) e não a das onze de τMax (3,69); a tabela não declara a que coluna a média se refere, e a aritmética a atribui à coluna menor. Conferido sobre os valores da tabela, p. 52. Leitura reconciliada com a frente BAMBU-SCIENCE, que adotou 3,69 MPa no artigo v11."
   },
   {
    "id": "A14-U02",
