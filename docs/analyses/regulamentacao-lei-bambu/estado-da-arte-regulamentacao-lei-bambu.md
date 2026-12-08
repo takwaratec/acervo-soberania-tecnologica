@@ -8,10 +8,11 @@ versao: 1
 data_revisao: 2026-12-07
 estado_documental: em-revisao-documental
 responsavel_curadoria: Fabio Takwara
-escopo: "regulamentação da Lei nº 12.484/2011 (PNMCB) — trâmite registrado em atas da Câmara Setorial de Fibras Naturais do MAPA, proposições legislativas e documentos de entidade setorial"
+escopo: "regulamentação da Lei nº 12.484/2011 (PNMCB) — trâmite em atas da Câmara Setorial de Fibras Naturais do MAPA, proposições legislativas, documentos de entidade setorial e a base industrial do bambu na China (proceedings INBAR 1996 e revisão Dlamini 2022)"
 fontes_no_eixo_politica: 10
-afirmacoes_ancoradas: 38
-fontes_ancoradas: 10
+fontes_no_eixo_brasil_china: 5
+afirmacoes_ancoradas: 66
+fontes_ancoradas: 14
 escopo_head_auditado: "v1 — primeira versão; 36 unidades conferidas por script contra o binário custodiado"
 publico_alvo: leitor brasileiro; parlamentares eleitos em 2026, suas assessorias e órgãos de controle
 politica_de_unidades: "valor original com a conversão brasileira ao lado quando há taxa; valores monetários como a fonte os declara"
@@ -23,7 +24,7 @@ declaracao_ia: "produção assistida por inteligência artificial; cada afirmaç
 
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido sobre uma única pergunta: por que a Lei nº 12.484/2011, que instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, está até hoje sem o decreto que a regulamenta. A **Parte II** é um glossário de termos que o leitor vai encontrar nos documentos. A **Parte III** é a bibliografia em ABNT, com a marca de custódia de cada entrada.
 >
-> Todo número e toda citação vêm de documento que está custodiado, com o resumo criptográfico do arquivo (o *sha256*) declarado na Parte III, e a página onde o trecho foi lido. Onde o documento não diz, o texto diz que não diz. Isso vale especialmente para uma pergunta que qualquer leitor fará: **onde estão as fontes que descrevem a organização chinesa do bambu**. Elas não estão neste acervo, e isso é dito onde importa.
+> Todo número e toda citação vêm de documento que está custodiado, com o resumo criptográfico do arquivo (o *sha256*) declarado na Parte III, e a página onde o trecho foi lido. Onde o documento não diz, o texto diz que não diz. Isso vale especialmente para uma pergunta que qualquer leitor fará: **onde estão as fontes que descrevem a organização chinesa do bambu**. Parte delas entrou neste acervo durante a redação, e o texto registra o que passou a ser demonstrável e o que continuou fora de alcance.
 >
 > Uma seção tem estatuto diferente das demais e o declara em voz alta: a **provocação** sobre a distância entre a organização setorial chinesa e a brasileira. Ela é **hipótese declarada**, não resultado de medição.
 
@@ -130,11 +131,61 @@ Aqui começa a seção de estatuto diferente, e ela declara isso na primeira lin
 
 O fato é que a missão de 2025 voltou com a recomendação de um programa binacional `CSFN-43RO` (p. 3), e que o instrumento doméstico que daria lastro a esse programa, o decreto, está pendente desde 2011, com entraves administrativos nomeados em 2024 `CSFN-38RO` (p. 3) e em audiência `AUD-80452`. O fato seguinte é que a colheita documentada na China em 2017 era manual `APROBAMBU-2017` (p. 10), com produtividade de 5 toneladas por trabalhador-dia, enquanto a indústria que a China exibiu em 2025 produz material engenheirado.
 
-A inferência, e eu a declaro como inferência: **o que a visita mostra é o topo da cadeia chinesa; o que ela não mostra é o que sustenta esse topo.** Cooperativa, província produtora, setorização do trabalho entre colheita, tratamento e processamento, aproveitamento de biomassa residual: nenhuma dessas camadas está descrita nos documentos custodiados que examinei para este texto, e o resultado é negativo **sobre estas fontes**, não sobre o mundo. A transcrição da audiência, aliás, registra de passagem que "na China, eles têm máquinas para uma só espécie", uma frase sobre máquinas, sem dizer organização, escala nem resíduo, e por isso não sustenta nenhuma das camadas acima. Um acervo irmão, o da frente de cooperação Brasil-China, mediu a cooperação institucional entre os dois países em doze fichas e concluiu que o corpus não sustenta declarar transferência tecnológica concluída nem captura de agenda. Ele mede acordo, missão e projeto; não mede organização produtiva chinesa.
+A inferência, e eu a declaro como inferência: **o que a visita mostra é o topo da cadeia chinesa; o que ela não mostra é o que sustenta esse topo.**
+
+Aqui a aquisição de fontes mudou o que eu podia escrever, e o texto registra a mudança em vez de escondê-la. Quando escrevi a primeira versão desta seção, eu havia dito que nenhuma obra custodiada descrevia a organização produtiva chinesa. Isso deixou de ser verdade no dia em que os proceedings do congresso internacional de 1995 entraram na custódia. Três das camadas passam a estar documentadas: a distribuição provincial `DLAMINI-2022` (p. 2), a divisão do trabalho em etapas com máquina dedicada a cada uma `INBAR-V3` (p. 155) e o aproveitamento do resíduo de processamento `INBAR-V3` (p. 152). Duas continuam sem fonte: a cooperativa chinesa, e o volume colhido por província.
+
+A transcrição da audiência, aliás, registra de passagem que "na China, eles têm máquinas para uma só espécie", uma frase sobre máquinas, sem dizer organização nem escala. Um acervo irmão, o da frente de cooperação Brasil-China, mediu a cooperação institucional entre os dois países em doze fichas e concluiu que o corpus não sustenta declarar transferência tecnológica concluída nem captura de agenda. Ele mede acordo, missão e projeto; não mede organização produtiva chinesa.
 
 Então a provocação tem de ser feita com o que falta à vista, e não com o que eu gostaria de afirmar. Ela é esta: **se o decreto for escrito para uma cadeia que nenhum documento custodiado aqui descreve — sem base de pesquisa e desenvolvimento distribuída, sem infraestrutura de colheita e tratamento, sem organização associativa que dê escala —, ele regula o vazio.** E o indício de que a cadeia brasileira é frágil nesses pontos está nos próprios documentos oficiais: o MAPA declara como objetivo da regulamentação justamente **integrar o bambu ao crédito rural, à assistência técnica e extensão rural, ao seguro agrícola e à agroindustrialização** `AUD-80452`. A existência desse objetivo não prova que as pontes faltem; prova que o próprio Executivo as trata como algo a construir.
 
-O que este acervo **não** permite afirmar, e por isso fica fora do texto: que a China tenha automatizado colheita e manejo; que a organização cooperativa chinesa seja a causa do desempenho industrial; que o Brasil não tenha vento, sismo ou qualquer condição natural que dispense norma; e que o decreto esteja parado especificamente na Casa Civil. Nenhuma dessas quatro frases tem documento custodiado que a sustente, e três delas seriam negações sobre o mundo em vez de afirmações sobre este corpus.
+O que este acervo **não** permite afirmar, e por isso fica fora do texto: que a China tenha automatizado colheita e manejo; que a organização cooperativa chinesa seja a causa do desempenho industrial, já que a cooperativa chinesa não está documentada; que o Brasil não tenha vento, sismo ou qualquer condição natural que dispense norma; e que o decreto esteja parado especificamente na Casa Civil. Nenhuma dessas quatro frases tem documento custodiado que a sustente, e três delas seriam negações sobre o mundo em vez de afirmações sobre este corpus.
+
+## O que é, afinal, o plástico de bambu
+
+A pergunta tem resposta documentada, e a resposta reorganiza o argumento. Em 1996, o pesquisador Zhu Huan-Ming, do Instituto de Pesquisa em Madeira da Academia Chinesa de Florestas, descreveu para a rede internacional o estado da indústria de painéis de bambu do seu país `INBAR-V3` (p. 150). O texto é de dentro do sistema de pesquisa chinês, e é técnico até o osso.
+
+Naquele estágio, o que se chamaria depois de plástico de bambu é um compósito de resina. Lâminas, esteiras e partículas de bambu são secas, encoladas com adesivo e prensadas a quente. Os adesivos que o autor nomeia são **ureia-formaldeído e fenol-formaldeído** `INBAR-V3` (p. 153). A parte polimérica do produto é a resina, não o bambu.
+
+Isso não desqualifica a substituição. Coloca a conta no lugar certo: o painel resolve o plástico de uso único e introduz a questão do formaldeído, que é problema próprio e tem norma própria. Política que trate a troca como ganho ambiental automático está comprando um passivo junto com o benefício.
+
+A matéria-prima também tem resposta. O painel sai de colmos de *Phyllostachys pubescens* cortados, fendidos, com nós removidos, amaciados e aplainados `INBAR-V3` (p. 156). E sai do que sobra: o painel de gesso-madeira é feito com **resíduos obtidos do processamento** dessa mesma espécie `INBAR-V3` (p. 152). A indústria usa as duas coisas, a floresta que existe e a apara do beneficiamento. Nenhum documento custodiado descreve plantação constituída para fim industrial, e essa ausência é do corpus, não do mundo.
+
+## A cronologia que a fonte corrige
+
+A fabricação de painel de bambu na China começou em **meados dos anos 1970**, com o compensado de esteira `INBAR-V3` (p. 155). Em 1988 havia mais de cem fábricas, com capacidade instalada de cerca de 100 mil metros cúbicos por ano `INBAR-V3` (p. 159). Em 1996 eram 200 fábricas, capacidade de 300 mil e produção anual de 150 a 200 mil metros cúbicos `INBAR-V3` (p. 159). O crescimento acelerado é dos anos 1980 e 1990; o marco inicial é anterior a 1980.
+
+Isso desloca a ideia de que a industrialização chinesa nasceu pronta nos anos 1990. Ela nasceu nos anos 1970 como linha de painel, e passou quase vinte anos sendo ajustada antes de virar escala.
+
+O tamanho da base, no mesmo período, está medido no primeiro volume dos proceedings. Em 1996 estimava-se a área mundial de bambu em mais de 14 milhões de hectares, com mais de setenta gêneros e cerca de 1.200 espécies `INBAR-V1` (p. 26). Desse total, a China respondia por 4,0 milhões de hectares, numa tabela em que Índia, Mianmar, Tailândia e Bangladesh somavam com ela 80% dos recursos globais `INBAR-V1` (p. 27).
+
+E a produtividade do manejo intensivo, também no mesmo volume, era de 7 a 10 toneladas por hectare ao ano em madeira de colmo `INBAR-V1` (p. 30). É o número com que qualquer política brasileira precisa se comparar antes de prometer escala.
+
+E o autor, escrevendo para a rede internacional do próprio setor, classifica o conjunto: a indústria de painéis de bambu da China era considerada **"em sua infância"** quando comparada às indústrias de outros produtos florestais `INBAR-V3` (p. 159). Em 1996, com duzentas fábricas.
+
+Os gargalos que ele nomeia são de engenharia. O bambu tem densidade maior e molhabilidade menor que a madeira, de modo que a produção consome **mais resina**, mais energia e rende menos por metro cúbico; e o maquinário empregado era o de madeira, adaptado `INBAR-V3` (p. 161).
+
+## O número que decide o desenho da política
+
+Há um dado de emprego que serve diretamente ao debate brasileiro. Uma fábrica de particulado com produção anual de 150 mil metros cúbicos empregava até 120 pessoas. Uma fábrica de compensado com 200 mil metros cúbicos, 150 pessoas `INBAR-V3` (p. 160).
+
+Leia isso ao lado da colheita de 2017 `APROBAMBU-2017` (p. 10). A prensa emprega pouco e exige capital. A colheita emprega muito e exige gente. Para um país cuja vantagem declarada é a agricultura familiar, o emprego que interessa não está na linha de prensa: está na colheita, no tratamento e na organização da oferta.
+
+O retrato mundial de então fecha o quadro: a produção global de bambu era estimada em 16 milhões de toneladas, das quais cerca de **70% iam para usos não industriais** e apenas 30% para uso industrial, sobretudo celulose `INBAR-V3` (p. 151). O comércio industrial do bambu era, em 1996, um terço da produção.
+
+## A cooperativa que o corpus tem não é chinesa
+
+Vale uma nota, porque é o ponto em que a comparação costuma escorregar. O caso de cooperativa mais detalhado nos quatro volumes é filipino: a Davao Bamboo Development Cooperative, fundada em 1989 com 231 membros, organizada em 12 capítulos cuja diretoria é formada pelos presidentes dos capítulos `INBAR-V4` (p. 95 e p. 96). O mesmo volume trata cooperativa como **objeto de pesquisa**, e não como receita pronta `INBAR-V4` (p. 34). E registra, sobre a Indonésia, que a legislação e os regulamentos existiam e não eram aplicados de fato `INBAR-V4` (p. 76).
+
+Isso torna a hipótese mais precisa, e não mais fraca. O que falta ao Brasil não é copiar uma cooperativa chinesa que este acervo não consegue citar. É construir a camada que o corpus trata como problema aberto em toda a Ásia, e que a experiência indonésia mostra falhando por aplicação da norma, não por desenho dela.
+
+## O Sistema S e os institutos federais como resposta de desenho
+
+Esta parte é proposta, e o texto a marca como proposta desde a primeira palavra. Nenhum documento custodiado recomenda o Sistema S ou os institutos federais para o bambu brasileiro. O que os documentos fazem é descrever um gargalo de engenharia e um gargalo de oferta, e esses dois têm endereço institucional no Brasil.
+
+O gargalo de engenharia é o do maquinário adaptado `INBAR-V3` (p. 161). Quem forma técnico para operar e adaptar máquina, no Brasil, são os institutos federais e o SENAI. O gargalo de oferta é o da colheita manual com produtividade baixa `APROBAMBU-2017` (p. 10). Quem capacita produtor rural e organiza cooperativa são o SENAR e o sistema de extensão.
+
+A inferência, declarada como inferência: se o decreto criar instrumento sem acoplar esses dois sistemas, ele cria demanda que ninguém está formado para atender. A consequência prática é medível e é simples. Um polo de formação por região de maior incidência custa menos que uma linha de prensa, e é pré-condição dela.
 
 ## O que fazer com isso
 
@@ -170,6 +221,10 @@ Isso desloca o problema de lugar e muda quem pode resolvê-lo. Não é falta de 
 
 **SFB — Serviço Florestal Brasileiro.** Órgão cuja competência foi transferida pelo Decreto nº 10.827, de 2021, gerando, segundo o MAPA, reorganização interna que afeta o trâmite `AUD-80452`.
 
+**UF / PF.** Resinas de ureia-formaldeído e fenol-formaldeído, os adesivos com que lâminas e partículas de bambu são prensadas em painel `INBAR-V3` (p. 153).
+
+**P. pubescens.** *Phyllostachys pubescens*, o moso, espécie que domina a indústria de painel chinesa `INBAR-V3` (p. 161).
+
 **Termo de Referência do acervo.** Documento em que cada obra entra com caminho do arquivo, resumo criptográfico (sha256) e páginas efetivamente lidas.
 
 # PARTE III. Bibliografia (ABNT NBR 6023:2018)
@@ -202,9 +257,27 @@ ASSOCIAÇÃO BRASILEIRA DE PRODUTORES DE BAMBU. **Assuntos da pauta**: proposta 
 
 KORTE, Guilherme. **Fibra do bambu: maio de 2017 na China**. APROBAMBU, 8 jun. 2017. 25 p. Apresentação à Câmara Setorial de Fibras Naturais. `[PASS · custodiada · PDF p. 1, 10, 21 · sha256 350582cbe2a84be87116c9a6e7450599823cf7800681e4a89d0f588a8412c3d8]`
 
+## Proceedings do congresso internacional de 1995 (custódia Brasil-China)
+
+INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: proceedings of the Vth International Bamboo Workshop and the IV International Bamboo Congress, Ubud, Bali, 19-22 June 1995. Volume 1: Propagation and Management. New Delhi: INBAR; Ottawa: IDRC, 1996. 164 p. (INBAR Technical Report, n. 8). ISBN 81-86247-15-7. `[PASS · custodiada · PDF p. 26, 27, 30 · handle 10625/35931 · sha256 2d1a5ee5b1539e49991d5bc0be6cfec5f28295d659d7aa8aad332114aae6e53a]`
+
+INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 2: Biodiversity and Genetic Conservation. New Delhi: INBAR; Ottawa: IDRC, 1996. 128 p. ISBN 81-86247-15-7. `[PASS · custodiada ao acervo, volume consultado e não citado · handle 10625/35932 · sha256 a01696937698ad0b10906e96f99c049bc7ad7c799dd8e62c43e58fb5453259d7]`
+
+INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 3: Engineering and Utilization. New Delhi: INBAR; Ottawa: IDRC, 1996. 338 p. ISBN 81-86247-15-7. `[PASS · custodiada · PDF p. 150-161 (a página de identificação é a p. 2 deste PDF: a capa não foi digitalizada) · handle 10625/35933 · sha256 4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9]`
+
+INTERNATIONAL NETWORK FOR BAMBOO AND RATTAN. **Bamboo, people and the environment**: [...]. Volume 4: Socio-economics and Culture. New Delhi: INBAR; Ottawa: IDRC, 1996. 158 p. ISBN 81-86247-15-7. `[PASS · custodiada · PDF p. 34, 76, 95, 96 · handle 10625/35934 · sha256 c60f604057d25e845e59a1435b6778e8ee7fbd9e2ce1ac8f51d4875f06e76207]`
+
+Nota de licença, e ela vale para os quatro volumes: o próprio repositório do IDRC declara que **o IDRC é titular do direito autoral**, e a obra traz "all rights reserved". Acesso aberto para leitura não é licença de republicação, e nenhum trecho destes volumes pode ser reproduzido em edição sem autorização.
+
+## Revisão acadêmica sobre recursos e utilização na China
+
+DLAMINI, Lindeka C.; FAKUDZE, Sandile; MAKOMBE, Gerly G.; MUSE, Saad; ZHU, Jiangang. Bamboo as a valuable resource and its utilization in historical and modern-day China. **BioResources**, v. 17, n. 1, p. 1926-1938, 2022. DOI 10.15376/biores.17.1.Dlamini. `[PASS · custodiada · PDF p. 1, 2, 3 · DOI resolvido no Crossref · sha256 a716b9539c1378d759af3d6843f7e5af732dc8bc853f9733d67d8da5d25d3336]`
+
 ## Lacunas de referência declaradas
 
-- **Organização setorial chinesa** (cooperativas, províncias, setorização do trabalho, biomassa residual): nenhuma obra no acervo custodiado documenta. O tema entra no texto como hipótese declarada, não como citação.
+- **Cooperativa chinesa e volume colhido por província**: continuam sem fonte. A distribuição provincial, a divisão do trabalho e o aproveitamento de resíduo passaram a estar documentados nesta versão (ver Parte III, proceedings de 1996).
+- **Números oficiais de 2021 da Administração Nacional de Florestas e Pastagens da China** (7,5627 milhões de ha; 20 províncias; 8 províncias com 89,72%): vistos apenas em resumos de terceiros. O portal do órgão exige cadastro e o PDF original não foi obtido. Por isso a peça não cita essa série, e trabalha com o inventário 2014-2018 que está custodiado.
+- **Organização da produção em províncias específicas** (qual província se destaca, sistema de parques industriais, cooperativas locais): há indício em fonte jornalística, sem documento custodiado. Fica fora do texto.
 - **43ª Reunião Ordinária, PDF nº 2** (`2025__43a-ro-05-11-2025__43a-reuniao-ordinaria-cs-fibras.pdf`): arquivo de **0 byte** no lote custodiado. O relato da missão foi lido em `2025__43a-ro__memoria.pdf`; a segunda via permanece pendente.
 - **Memórias 37ª, 39ª e 41ª**: custodiadas, consultadas por varredura, mas sem achado que altere este texto. Não são citadas, e isso é escolha, não omissão de leitura.
 - **Proposições da frente parlamentar**: não localizei, no acervo custodiado, proposição da frente que crie instrumento, verba ou programa. A ausência é desta busca.
