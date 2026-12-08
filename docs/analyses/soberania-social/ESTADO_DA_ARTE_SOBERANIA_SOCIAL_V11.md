@@ -286,153 +286,84 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [18] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024.
 
-[19] INSTITUTO DE PESQUISA ECONÔMICA APLICADA. **Como construir políticas públicas, programas e projetos pronunciais**. Brasília, DF: Ipea, 2026. (Autoria: Antonio Lassance).
+[19] JOYCE, Rosana Pereira; SANTOS, Rubens Fernando de Souza. Percepção social em reassentamento habitacional: o caso do Conjunto Habitacional Vargem Grande. 2009. Trabalho de Conclusão de Curso - Universidade Estadual de Montes Claros, Montes Claros, 2009.
 
-[20] JOYCE, Rosana Pereira; SANTOS, Rubens Fernando de Souza. Percepção social em reassentamento habitacional: o caso do Conjunto Habitacional Vargem Grande. 2009. Trabalho de Conclusão de Curso - Universidade Estadual de Montes Claros, Montes Claros, 2009.
+[20] LAHONTAN, Louis-Armand de Lom d'Arce, baron de. **Dialogues de Monsieur le baron de Lahontan et d'un sauvage, dans l'Amérique**. Chez la Veuve de Boeteman; Londres: David Mortier, 1704.
 
-[21] LAHONTAN, Louis-Armand de Lom d'Arce, baron de. **Dialogues de Monsieur le baron de Lahontan et d'un sauvage, dans l'Amérique**. Chez la Veuve de Boeteman; Londres: David Mortier, 1704.
+[21] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026.
 
-[22] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026.
+[22] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
 
-[23] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
+[23] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
 
-[24] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
+[24] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
 
-[25] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
+[25] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
 
-[26] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
+[26] MARICATO, Ermínia. Metrópoles desgovernadas. **Estudos Avançados**, São Paulo, v. 25, n. 71, p. 7-22, 2011.
 
-[27] MARICATO, Ermínia. Metrópoles desgovernadas. **Estudos Avançados**, São Paulo, v. 25, n. 71, p. 7-22, 2011.
+[27] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973.
 
-[28] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973.
+[28] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
 
-[29] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
+[29] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. 1580. (Texto em domínio público, ancorado por linha.)
 
-[30] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. 1580. (Texto em domínio público, ancorado por linha.)
+[30] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
 
-[31] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
+[31] OLIVEIRA, Edilson Luis de. O meio construído e as cidades na obra de Jane Jacobs. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 22, 2020.
 
-[32] OLIVEIRA, Edilson Luis de. O meio construído e as cidades na obra de Jane Jacobs. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 22, 2020.
+[32] OLIVEIRA, Thaís Cristina Ferreira de; VILLA, Simone Barbosa. Impactos da COVID-19 na qualidade da habitação social brasileira. **PARC Pesquisa em Arquitetura e Construção**, Campinas, v. 15, e024001, 2024. DOI: 10.20396/parc.v15i00.8674782.
 
-[33] OLIVEIRA, Thaís Cristina Ferreira de; VILLA, Simone Barbosa. Impactos da COVID-19 na qualidade da habitação social brasileira. **PARC Pesquisa em Arquitetura e Construção**, Campinas, v. 15, e024001, 2024. DOI: 10.20396/parc.v15i00.8674782.
+[33] OSWALD DE ANDRADE, José. **Manifesto Antropófago**. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928.
 
-[34] OSWALD DE ANDRADE, José. **Manifesto Antropófago**. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928.
+[34] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
 
-[35] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
+[35] PAZOS, Valmor Cerqueira et al. O aerolevantamento como ferramenta para a implementação de soluções baseadas na natureza: o caso do Sol Nascente, Distrito Federal. **Revista de Geopolítica (REGEO)**, São José dos Pinhais, v. 16, n. 5, p. 1-17, 2025.
 
-[36] PAZOS, Valmor Cerqueira et al. O aerolevantamento como ferramenta para a implementação de soluções baseadas na natureza: o caso do Sol Nascente, Distrito Federal. **Revista de Geopolítica (REGEO)**, São José dos Pinhais, v. 16, n. 5, p. 1-17, 2025.
+[36] PEREIRA, Ana Karine. Arranjos de governança para a sustentabilidade socioambiental de megaprojetos na Amazônia. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 2, 2023. DOI: 10.1590/1679-395120210073.
 
-[37] PEREIRA, Ana Karine. Arranjos de governança para a sustentabilidade socioambiental de megaprojetos na Amazônia. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 2, 2023. DOI: 10.1590/1679-395120210073.
+[37] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
 
-[38] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
+[38] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
 
-[39] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
+[39] PETRONE, Pasquale. **A Baixada do Ribeira**: estudo de geografia humana. São Paulo: FFCL-USP, 1966. (Boletim nº 283, Geografia nº 14).
 
-[40] PETRONE, Pasquale. **A Baixada do Ribeira**: estudo de geografia humana. São Paulo: FFCL-USP, 1966. (Boletim nº 283, Geografia nº 14).
+[40] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
 
-[41] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
+[41] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
 
-[42] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
+[42] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
 
-[43] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
+[43] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
 
-[44] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
+[44] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
 
-[45] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
+[45] RODRIGUES, Diana Cruz. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework. **Revista de Administração Contemporânea**, v. 28, 2024.
 
-[46] RODRIGUES, Diana Cruz. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework. **Revista de Administração Contemporânea**, v. 28, 2024.
+[46] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
 
-[47] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
+[47] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Genebra, 1755. (Ancorado por linha.)
 
-[48] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Genebra, 1755. (Ancorado por linha.)
+[48] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdam: Marc Michel Rey, 1762. (Ancorado por linha.)
 
-[49] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdam: Marc Michel Rey, 1762. (Ancorado por linha.)
+[49] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
 
-[50] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
+[50] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
 
-[51] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
+[51] SCHÄFER, Eduardo Francisco; GOMIDE, Fabiana de Almeida; SILVA, Rafael Bueno da. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária. **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-165, 2014.
 
-[52] SCHÄFER, Eduardo Francisco; GOMIDE, Fabiana de Almeida; SILVA, Rafael Bueno da. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária. **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-165, 2014.
+[52] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
 
-[53] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
+[53] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023.
 
-[54] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023.
+[54] SILVA, Júlio César Klipel; PEDROSO, Bruno; SILVA, Fabiana Cristina da. Can a digital platform framework advance the bioeconomy and the livelihoods of smallholders in the Amazon? **Gestão & Produção**, São Carlos, v. 32, 2025.
 
-[55] SILVA, Júlio César Klipel; PEDROSO, Bruno; SILVA, Fabiana Cristina da. Can a digital platform framework advance the bioeconomy and the livelihoods of smallholders in the Amazon? **Gestão & Produção**, São Carlos, v. 32, 2025.
+[55] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024.
 
-[56] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024.
+[56] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
 
-[57] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
+[57] SOUZA, Dalva Aparecida de. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
 
-[58] SOUZA, Dalva Aparecida de. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
+[58] THIELKE, Caroline. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
 
-[59] THIELKE, Caroline. **Avaliação pós-ocupação em habitação de interesse social**: estudo de caso do Conjunto Habitacional Porto Novo. 2021. Trabalho de Conclusão de Curso - Universidade Federal do Rio Grande do Sul, Porto Alegre, 2021.
-
-[60] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
-
-## Índice de obras e número da referência
-
-| Ficha no acervo | Referência |
-|---|---|
-| `abreu-2025-benchmarking-construtibilidade-his` | [1] |
-| `agriculturas-2007-organizacoes-locais-desenvolvimento` | [2] |
-| `arinos-1937-indio-brasileiro-revolucao-francesa` | [3] |
-| `tome-acu-barros-homma-2009-percepcao` | [4] |
-| `emenda-constitucional-127-2022 (ato normativo citado no corpo)` | [5] |
-| `ipea-atlas-violencia-2024` | [6] |
-| `ipea-como-construir-politicas-publicas` | [6] |
-| `rolnik-costa-2007-pensar-cidade-todos` | [7] |
-| `dela-bandera-2025-tupinamba-wendat` | [8] |
-| `dela-bandera-2023-contra-rousseau-graeber-wengrow` | [9] |
-| `fernandes-1976-revolucao-burguesa-brasil` | [10] |
-| `ferreira-2023-politica-his-ponta-grossa` | [11] |
-| `free-et-al-2014-mogno-idade-diametro` | [12] |
-| `dark-earths-crescimento-arvores-2026` | [13] |
-| `furtado-1959-formacao-economica-do-brasil` | [14] |
-| `garrefa-2021-resiliencia-his-apo-coproducao` | [15] |
-| `graeber-wengrow-2021-dawn-of-everything` | [16] |
-| `hillenkamp-et-al-2025-raizes-da-resistencia` | [17] |
-| `ibge-censo-2022-caracteristicas-domicilios` | [18] |
-| `ipea-2026-guia-politicas-publicas-edicao-citada` | [19] |
-| `joyce-santos-2009` | [20] |
-| `souza-2014-apo-moradias-uniao-ferroviaria` | [20] |
-| `lahontan-1704-dialogues-avec-un-sauvage` | [21] |
-| `lassance-2026-guia-politicas-publicas-edicao-citada` | [22] |
-| `machin-sosa-et-al-2012-revolucao-agroecologica` | [23] |
-| `maia-biochar-eucalipto-2021` | [24] |
-| `maricato-2000-urbanismo-periferia-globalizada` | [25] |
-| `maricato-2003-metropole-legislacao-desigualdade` | [26] |
-| `maricato-2011-metropoles-desgovernadas` | [27] |
-| `marini-1973-dialectica-da-dependencia` | [28] |
-| `miccolis-et-al-2016-restauracao-ecologica-safs` | [29] |
-| `montaigne-1580-ensaios` | [30] |
-| `monteiro-2022-metodo-percepcao-valor-his` | [31] |
-| `oliveira-2020-meio-construido-jane-jacobs` | [32] |
-| `oliveira-villa-2024-covid-his` | [33] |
-| `oswald-1928-manifesto-antropofago` | [34] |
-| `otoni-villa-2024-resiliencia-ampliabilidade` | [35] |
-| `pazos-et-al-2025-aerolevantamento-sbn-sol-nascente` | [36] |
-| `pereira-2023-governanca-megaprojetos-amazonia` | [37] |
-| `pessoa-1997-revanche-camponesa` | [38] |
-| `petersen-et-al-2017-metodo-analise-agroecossistemas` | [39] |
-| `petrone-1966-baixada-ribeira` | [40] |
-| `porangaba-2020-habitacao-baixa-renda` | [41] |
-| `rangel-2020-metodo-avaliacao-areas-comuns-his` | [42] |
-| `reca-fgv-2016-conexao-local` | [43] |
-| `ribeiro-1995-povo-brasileiro` | [44] |
-| `ribeiro-2014-teoria-do-brasil` | [45] |
-| `sociobioeconomia-tecnologia-social-amazonia-2024` | [46] |
-| `rolnik-1999-exclusao-territorial-violencia` | [47] |
-| `rousseau-1755-discurso-desigualdade` | [48] |
-| `rousseau-1762-contrato-social` | [49] |
-| `sampaio-jr-2003-prefacio-furtado` | [50] |
-| `santos-2001-outra-globalizacao` | [51] |
-| `schafer-et-al-2014-apo-uniao-ferroviaria` | [52] |
-| `scott-2025-retiradas-triunfais-deslocados` | [53] |
-| `cpi-ongs-relatorio-final-2023` | [54] |
-| `plataformas-digitais-bioeconomia-amazonica-2025` | [55] |
-| `silva-et-al-2024-fundo-direitos-difusos-ec127` | [56] — ver também [7] |
-| `simoes-leder-2024-assentamento-seriado` | [57] |
-| `souza-2014-apo-moradia-uniao-ferroviaria` | [58] |
-| `thielke-2021-apo-porto-alegre` | [59] |
-| `wood-2021-caso-ensino-grandes-obras` | [60] |
+[59] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
