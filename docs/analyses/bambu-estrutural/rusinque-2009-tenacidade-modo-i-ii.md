@@ -23,7 +23,7 @@ palavras_chave:
   - ensaio-4-ENF
   - dendrocalamus-giganteus
   - zona-de-lignina
-data_revisao: 2026-12-02
+data_revisao: 2026-12-07
 responsavel_curadoria: Fabio Takwara
 fonte_lida: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/puc-rio-orientados-ghavami-20261202/integral/rusinque-2009-tenacidade-modo-i-ii.pdf"
 hash_sha256: "8df720ac79bae44f33e46de5c851299ef5682f569a8d88960e867b4532bb3e5e"
@@ -242,12 +242,14 @@ Três camadas, todas declaradas no corpo:
   condições de umidade e presença de fungos nas amostras utilizadas." (p. 51). **Presença de fungos em
   amostras de um trabalho de fratura é uma fragilidade de lote declarada pela própria fonte.**
 
-- **A resistência ao cisalhamento interlaminar é 3,78 MPa (média de 11 fatias), mas a coluna "τPro" da tabela
-  contém 4 valores com média 3,78 e a coluna τ_Max tem 11** — cabeçalho "FATIA τMax (MPa) τPro (MPa)"
-  (p. 52), com τ_Max de 2,27 a 5,29 MPa e média "3.78". O texto compara com "um valor característico (ou
-  médio) de 3,46 MPa" de Ghavami & Marinho (2001) e o chama "muito similar" (p. 52) — a diferença é de 9%, o que
-  é compatível com dispersão, mas a fonte chama de característico um valor médio, prática que esta ficha não
-  pode repetir (§8).
+- **O cisalhamento interlaminar da série completa é 3,69 MPa, e o 3,78 MPa que a tabela imprime pertence à
+  outra coluna** — cabeçalho "FATIA τMax (MPa) τPro (MPa)", com 11 valores em τMax (2,27 a 5,29 MPa) e 4 em
+  τPro (p. 52). A média aritmética dos 11 de τMax é **3,69 MPa**; a linha "Media 3.78" não reproduz essa média:
+  reproduz exatamente a média dos 4 de τPro, que dá 3,78. Conferido por conta própria sobre os valores da
+  tabela, e a aritmética não deixa ambiguidade — o número impresso como média é da coluna menor. O texto
+  compara com "um valor característico (ou médio) de 3,46 MPa" de Ghavami & Marinho (2001) e o chama "muito
+  similar" (p. 52) — a diferença é de 6,6% contra 3,69 e de 9,2% contra 3,78, o que é compatível com dispersão,
+  mas a fonte chama de característico um valor médio, prática que esta ficha não pode repetir (§8).
 
 - **K_IC por tração: a fonte publica 13,81 MPa·m^0,5 e, na mesma página, exclui os corpos de prova de entalhe
   de 1 mm** — literal: "O valor médio de IC K corresponde a 13.81 MPa-m1/2" (p. 53) e "Assim, para a análise
@@ -380,7 +382,7 @@ existem no arquivo**, de modo que várias atribuições — "Tanaka et. All, 199
 | **Idade dos colmos** | Não informada (só o mês de corte, março de 2008) |
 | **Diâmetro interno medido** | Declarado que foram "calculados os diâmetros externo e interno do topo e da base a partir da medição do perímetro" (p. 36), sem que os valores internos sejam publicados |
 | **Módulo de cisalhamento G12 e Poisson ν12 medidos** | Não. Símbolos definidos (p. 13–14) e usados em E* (Eq. 2.40), sem valor medido |
-| **Propriedades de tração/compressão do material dos CP de fratura** | Não. Só E (11,31 GPa) e τ interlaminar (3,78 MPa) |
+| **Propriedades de tração/compressão do material dos CP de fratura** | Não. Só E (11,31 GPa) e τ interlaminar (3,69 MPa, média das 11 fatias; o 3,78 impresso é a média da coluna de limite proporcional) |
 | **Relação entre tenacidade e fração volumétrica de fibras medida nos CP** | Não medida CP a CP; usa a função V_f(x) de Ghavami (2003) (Eq. 2.6) |
 | **Ensaio de bambu com norma de bambu (ISO 22157 para K; ISO 22156 para ligação)** | Não. A tenacidade usa critérios de compósitos (Amada & Untao; Yoshihara) |
 | **Modo misto I/II** | Não. Declarado como trabalho futuro (p. 62) |
@@ -439,9 +441,10 @@ pela fibra; não autoriza nenhum coeficiente de capacidade de ligação.**
 
 6. **A expressão valor característico é usada como sinônimo de média em duas passagens** — na p. 52, ao citar Ghavami & Marinho: "que obtiveram um valor característico (ou médio) de 3,46 MPa" (p. 52); e na p. 36: "procurando os valores característicos dos fatores de intensidade de tensões KC" (p. 36). Não há definição de característico no trabalho.
 
-7. **Tabela 2 (cisalhamento) tem N diferente nas duas colunas:** 11 valores em τMax e 4 em τPro, com única
-   "Media 3.78" (p. 52); a média de 3,78 é reproduzível com os 11 de τMax, e não há como saber o que a coluna
-   τPro representa amostralmente.
+7. **Tabela 2 (cisalhamento) tem N diferente nas duas colunas, e a "Media" impressa é da coluna menor:** 11
+   valores em τMax, cuja média aritmética é 3,69 MPa, e 4 em τPro, cuja média é exatamente o 3,78 impresso
+   (p. 52). A tabela não declara a que coluna a média se refere; a aritmética resolve — ela é da τPro. O que a
+   coluna τPro representa amostralmente continua sem definição no trabalho.
 
 8. **Referências internas quebradas e numeração de figuras duplicada.** O texto tem, várias vezes, o campo
    "¡Error! No se encuentra el origen de la referencia." (p. 51, 52, 55, 57) — controle de campo do editor

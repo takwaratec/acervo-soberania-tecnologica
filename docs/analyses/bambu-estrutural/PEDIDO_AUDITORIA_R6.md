@@ -31,7 +31,7 @@ Esta rodada audita a **versão 11**, que corrige seis pontos científicos aponta
 
 1. a faixa de 5 a 220 MPa passa a declarar que junta grandezas diferentes, e qual é qual;
 2. a frase de que a tração sempre cai é substituída pela leitura que a série de Azadeh (2018) sustenta, com 256,3 e 264,4 MPa dentro da dispersão de 14,8 MPa da referência;
-3. os 4 MPa de lignina passam a 3,78 MPa de cisalhamento interlaminar, que é a propriedade ensaiada;
+3. os 4 MPa de lignina passam a 3,69 MPa de cisalhamento interlaminar, média aritmética das onze fatias de tensão máxima da Tabela 2, que é a propriedade ensaiada, com o 3,78 MPa impresso na mesma tabela identificado como média da outra coluna, a de quatro leituras no limite proporcional;
 4. o ensaio de Siqueira (2025) passa a declarar o conjunto de quatro conectores e a carga por conector;
 5. os percentuais de Araujo et al. (2025) ganham denominador explícito;
 6. a incorporação de resíduos em PU vegetal passa de saída a hipótese, com resíduo limpo, tratado e contaminado distintos.
