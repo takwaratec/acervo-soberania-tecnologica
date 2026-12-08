@@ -1,0 +1,100 @@
+{
+ "front": "BAMBU-TRATAMENTO",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "_privado/governanca-operacional/extracoes/boro/**",
+  "_privado/governanca-operacional/extracoes/cobre/**",
+  "docs/analyses/bambu-tratamento-sustentavel/**",
+  "docs/analyses/bambu-tratamento/**",
+  "docs/analyses/boro/**",
+  "docs/analyses/cobre/**",
+  "scripts/99-gerar-html-cobre-v1-superado.py",
+  "scripts/conteudo_cobre.py",
+  "scripts/gate_boro/**",
+  "scripts/gerar_artigo_cobre.py",
+  "scripts/gerar_corrido_cobre.py",
+  "scripts/gerar_manuscrito_cobre.py",
+  "scripts/publicar_fichas_cobre.py",
+  "scripts/publicar_fontes_cobre.py",
+  "scripts/reselar_auditoria_cobre.py"
+ ],
+ "nome_humano": "Bambu Tratamento",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-08",
+ "topico": "Tratamento e preservacao de bambu — boro, cobre, arsenio, cromo, creosoto — com residuo, contaminacao e descarte",
+ "origem": "CISAO_DA_GAVETA_BAMBU-TRATAMENTO_AUTORIZADA_PELO_SOBERANO",
+ "nao_e_map": true,
+ "aviso": "frente nascida de cisao: herda o escopo e o corpus de BORO e COBRE (absorvidas em 2026-11-28) e a gaveta bambu-tratamento que estava no escopo da BAMBU-SCIENCE",
+ "estado": "ABERTA",
+ "herdado_de": {
+  "BORO": {
+   "estado": "ABSORVIDA",
+   "absorbida_em": "2026-11-28",
+   "gaveta_no_acervo": "docs/analyses/boro/**"
+  },
+  "COBRE": {
+   "estado": "ABSORVIDA",
+   "absorbida_em": "2026-11-28",
+   "gaveta_no_acervo": "docs/analyses/cobre/**"
+  },
+  "gaveta_bambu-tratamento": {
+   "estado_da_gaveta": "tinha um unico arquivo: a ficha do Liese 1986"
+  }
+ },
+ "medicao_20261208": {
+  "comando": "python3 - <<'PY' ... rglob('*.md') + tipo_documental ... PY",
+  "arquivos_md": {
+   "boro": 35,
+   "cobre": 71,
+   "bambu-tratamento": 1,
+   "total": 107
+  },
+  "por_tipo_documental": {
+   "instrumento-de-pesquisa": 27,
+   "fonte-primaria-privada": 20,
+   "norma-ou-regulamento": 16,
+   "sintese-critica": 11,
+   "ficha-academica": 9,
+   "ficha-tecnica-de-produto": 6,
+   "manual-tecnico": 6,
+   "indice": 2,
+   "indice-tematico": 1,
+   "material-didatico-institucional": 2,
+   "estado-da-arte-com-agenda-experimental": 2,
+   "ficha-cientifica": 2,
+   "ensaio-tecnico": 1,
+   "SEM_FRONT_MATTER": 2
+  },
+  "nota": "os dois SEM_FRONT_MATTER sao index.md de boro e cobre, isentos pelo validador. Ficha, contada por tipo_documental e nao por pasta, da 17 (9 academica + 6 tecnica de produto + 2 cientifica).",
+  "fichas_por_tipo_no_diretorio_fichas": {
+   "boro": 22,
+   "cobre": 12
+  }
+ },
+ "custodia_herdada": {
+  "no_acervo_privado": [
+   "_privado/governanca-operacional/extracoes/boro/**",
+   "_privado/governanca-operacional/extracoes/cobre/**"
+  ],
+  "no_drive": {
+   "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207",
+   "objetos": 7,
+   "sha_conferido_por": "BAMBU-SCIENCE_20261208",
+   "nota": "4 PDFs + OCR + 2 manifestos; sha de cada um confere com o MANIFESTO do proprio lote"
+  },
+  "duplicata_declarada": {
+   "objeto": "Liese 1986",
+   "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
+   "ocorrencias": [
+    "tratamentos-liese-20261207/01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf",
+    "corpus-bambu-20261130/fontes/liese-null.pdf"
+   ],
+   "decisao": "nao remover: o nome liese-null.pdf vem do scrape de bambooweb.info e e a proveniencia do objeto"
+  }
+ },
+ "pendencia_declarada": {
+  "em": "2026-12-08",
+  "o_que": "o lote do Drive tem 92 objetos, 75 lidos na primeira pagina; 63 nao se classificaram por elemento na pagina 1 e 0 objetos apresentaram creosoto. Falta varredura de corpo inteiro e falta fonte de creosoto.",
+  "o_que_nao_foi_feito": "nenhuma ficha nova foi escrita, nenhuma fonte nova foi adquirida, nenhum contrato foi admitido. Frente aberta nao e frente em execucao."
+ }
+}
