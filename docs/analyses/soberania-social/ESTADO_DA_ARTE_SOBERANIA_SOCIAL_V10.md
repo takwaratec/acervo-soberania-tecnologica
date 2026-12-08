@@ -150,7 +150,13 @@ A diferença importa para o resto da obra e vale para além desta gaveta. Um mat
 
 Este texto explica melhor as estruturas que produzem desigualdade do que a formação das capacidades necessárias para enfrentá-las. Essa assimetria é uma lacuna declarada, e não um efeito de estilo. A capacidade de ação dos sujeitos sociais, a organização do trabalho, a produção local e a aprendizagem coletiva apareceram com mais força em versões anteriores e voltam aqui como agenda, não como achado.
 
-Uma definição de trabalho foi proposta em auditoria externa e **não está incorporada**, porque a decisão é do autor. A proposta diz que soberania social é a capacidade coletiva de participar das decisões que organizam as condições materiais da vida, apropriar-se criticamente do conhecimento, produzir e manter os meios necessários à existência e transformar o território sem subordinação compulsória e sem transferência dos riscos para outras populações ou gerações. A definição não pressupõe autossuficiência nem dispensa o poder público. Fica registrada como pendente.
+**A definição de trabalho deste eixo, adotada pelo autor em 7 de dezembro de 2026, é esta.** Soberania social é a capacidade coletiva de participar das decisões que organizam as condições materiais da vida, apropriar-se criticamente do conhecimento, produzir e manter os meios necessários à existência e transformar o território sem subordinação compulsória nem transferência dos riscos para outras populações ou gerações.
+
+A definição veio de auditoria externa e passou a ser a do eixo por decisão do autor, e o texto declara a origem porque conceito adotado sem procedência é conceito sem rastro. Ela tem quatro elementos, e cada um corta um atalho. Participar das decisões exclui a autonomia concedida de fora. Apropriar-se criticamente do conhecimento exclui a transferência de técnica que não se compreende. Produzir e manter os meios exclui o acesso que depende de quem produza por outro. Transformar o território sem subordinação e sem transferir risco exclui a solução que resolve para um lado e cobra do outro.
+
+O que ela não afirma, e aqui a precisão importa porque a palavra soberania convida ao exagero. Não pressupõe autossuficiência absoluta, não propõe isolamento econômico e não dispensa as responsabilidades do poder público. Soberania social, nesta definição, é capacidade de decidir, e não ausência de Estado. É por isso que formação científica e tecnológica entra como questão social, e não apenas educacional, e é por isso que a obra pode tratar matéria, técnica e território como um argumento só.
+
+A definição também organiza o que este texto não faz. Ele mede desigualdade, e desigualdade é condição, não capacidade. Onde o corpus permite ver a capacidade de ação dos sujeitos, ele mostra; onde não permite, a lacuna fica declarada, como ficou acima.
 
 ## Limites de método, e as correções desta versão
 
@@ -170,7 +176,7 @@ Duas regras de leitura valem para o resto do documento e vêm desses quatro caso
 
 O que este texto entrega é um arco e um limite.
 
-O arco mostra que a pergunta sobre a desigualdade é mais velha que a política pública e mais ampla que a economia. Montaigne desloca a régua, Rousseau institui o critério de legitimidade, Furtado e Marini explicam o excedente que não se generaliza, Darcy, Florestan e Milton explicam a formação, o território e a política, e o *Atlas*, Maricato, Rolnik, o Ipea e a CPI medem o presente.
+A definição adotada deu nome ao que o arco procura, e o arco mostra por que ele não podia ser mais estreito: a pergunta sobre a desigualdade é mais velha que a política pública e mais ampla que a economia. Montaigne desloca a régua, Rousseau institui o critério de legitimidade, Furtado e Marini explicam o excedente que não se generaliza, Darcy, Florestan e Milton explicam a formação, o território e a política, e o *Atlas*, Maricato, Rolnik, o Ipea e a CPI medem o presente.
 
 O limite é que quase todo o corpus mede o que aconteceu, e não o que funcionou. As avaliações que existem medem eficácia declarada contra norma, e nenhuma compara política com grupo de controle. Isso não significa que não se possa avaliar se uma política funcionou: significa que este corpus não permite separar execução, eficácia, efetividade e impacto causal. São quatro perguntas distintas, e a ausência de grupo de controle fecha apenas a última.
 
