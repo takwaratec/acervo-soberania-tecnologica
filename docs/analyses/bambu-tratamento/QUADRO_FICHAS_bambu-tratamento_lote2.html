@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaveta bambu-tratamento: quadro de fichas, citações e conferência de página</title>
+<style>
+  :root { --tinta:#1d1d1d; --papel:#fbfaf7; --linha:#d8d3c8; --destaque:#5a6b4f; --alerta:#8a4b2a; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:2.5rem 1.5rem 5rem; background:var(--papel); color:var(--tinta);
+         font:16px/1.62 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif; }
+  main { max-width:66rem; margin:0 auto; }
+  h1 { font-size:1.8rem; line-height:1.22; margin:0 0 .45rem; letter-spacing:-.01em; }
+  .sub { color:#6b6459; margin:0 0 2.2rem; font-size:.95rem; }
+  h2 { font-size:1.15rem; margin:2.6rem 0 .8rem; padding-bottom:.35rem; border-bottom:1px solid var(--linha); }
+  .aviso { border-left:3px solid var(--destaque); padding:.8rem 0 .8rem 1.05rem; margin:1.6rem 0;
+            background:#f3f1ea; font-size:.94rem; }
+  .aviso.alerta { border-left-color:var(--alerta); background:#f7efe9; }
+  .placar { display:flex; flex-wrap:wrap; gap:1.8rem; margin:1.5rem 0 2rem; }
+  .placar b { display:block; font-size:1.7rem; line-height:1.1; }
+  .placar span { font-size:.78rem; color:#6b6459; text-transform:uppercase; letter-spacing:.05em; }
+  table { width:100%; border-collapse:collapse; font-size:.82rem; margin:.6rem 0 1.2rem; }
+  th,td { text-align:left; padding:.5rem .45rem; border-bottom:1px solid var(--linha); vertical-align:top; }
+  th { font-weight:600; background:#f3f1ea; font-size:.74rem; text-transform:uppercase; letter-spacing:.04em; }
+  td.num { text-align:right; white-space:nowrap; }
+  code { font:.8em/1.4 ui-monospace,"SF Mono",Menlo,monospace; background:#efece4; padding:.1em .3em; border-radius:3px; }
+  ul { padding-left:1.15rem; } li { margin:.4rem 0; }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--linha); font-size:.8rem; color:#6b6459; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gaveta bambu-tratamento: quadro de fichas, citações e conferência de página</h1>
+  <p class="sub">Frente BAMBU-TRATAMENTO · 19 fichas · 194 citações conferidas · lotes 1 e 2 · 8 de dezembro de 2026</p>
+
+  <div class="aviso">
+    <b>Este é o documento técnico, não o estado da arte.</b> Ele traz o quadro de fichas, as citações e a
+    conferência de página — o que um revisor precisa para checar uma afirmação contra a fonte. O texto em prosa
+    da gaveta é outro arquivo. Nenhuma ficha desta página está homologada: todas estão em revisão documental.
+  </div>
+
+  <div class="placar">
+    <div><b>19</b><span>fichas</span></div>
+    <div><b>194</b><span>citações</span></div>
+    <div><b>194/194</b><span>fidelidade</span></div>
+    <div><b>0</b><span>falhas</span></div>
+    <div><b>22</b><span>obras triadas no corpus</span></div>
+  </div>
+
+  <h2>O que os gates medem, e o que eles não medem</h2>
+  <ul>
+    <li><b>Fidelidade:</b> todo trecho entre aspas é procurado no texto extraído da obra que a ficha declara. A
+        comparação remove espaço, hífen de quebra de coluna e aspas de qualquer tipo — dos dois lados, para que a
+        transcrição literal do original não seja lida como erro.</li>
+    <li><b>Página:</b> cada citação declara a página do PDF e, quando existe, o fólio impresso. O gate confere se a
+        página declarada é onde o trecho está, aceita trecho que atravessa a virada de página com cabeçalho no meio
+        e aceita texto que o original repete em mais de uma página.</li>
+    <li><b>Piso:</b> ficha sem citação verificável reprova. Aprovar por não ter medido nada é o defeito que o gate
+        existe para impedir.</li>
+    <li><b>O gate foi testado ao contrário:</b> um dígito alterado dentro de uma citação produz <code>FAIL</code>;
+        restaurado o texto, volta a <code>PASS</code>.</li>
+  </ul>
+  <p>O que os gates <b>não</b> medem: se a interpretação do autor está correta, se a obra é boa, e se a conclusão
+     que a prosa tira da ficha se sustenta. Isso é leitura humana, e é a razão de nenhuma ficha estar homologada.</p>
+
+  <h2>Quadro de fichas</h2>
+  <table>
+    <thead><tr><th>Ano</th><th>Obra</th><th>Autoria</th><th>Págs.</th><th>Cit.</th><th>Estado</th><th>PDF sha</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>1986</td>
+        <td>Preservation of Bamboo in Service</td>
+        <td>Liese, Walter</td>
+        <td class="num">5 no PDF</td>
+        <td class="num">8</td>
+        <td>em-revisao-documental</td>
+        <td><code>46bc421878d69ab4</code></td>
+      </tr>
+      <tr>
+        <td>1994</td>
+        <td>BIOLOGICAL ASPECTS OF BAMBOO AND RATTAN FOR QUALITY IMPROVEMENT BY POLYMER IMPREGNATION</td>
+        <td>Walter Liese</td>
+        <td class="num">14 no PDF</td>
+        <td class="num">20</td>
+        <td>em-revisao-documental</td>
+        <td><code>5eda503ce56df93a</code></td>
+      </tr>
+      <tr>
+        <td>1994</td>
+        <td>Bamboo Preservation Techniques: A Review</td>
+        <td>Kumar, Satish; Shukla, K. S.; Dev, Indra; Dobriyal, P. B.</td>
+        <td class="num">64 no PDF</td>
+        <td class="num">6</td>
+        <td>em-revisao-documental</td>
+        <td><code>f7d073e77a746f19</code></td>
+      </tr>
+      <tr>
+        <td>2001</td>
+        <td>TRANSFER OF TECHNOLOGY MODEL (TOTEM): BAMBOO PRESERVATION BY SAP DISPLACEMENT</td>
+        <td>Dr. K. Satyanarayana Rao</td>
+        <td class="num">16 no PDF</td>
+        <td class="num">6</td>
+        <td>em-revisao-documental</td>
+        <td><code>ebe50ccc46358101</code></td>
+      </tr>
+      <tr>
+        <td>2010</td>
+        <td>QUALIDADE DO TRATAMENTO PRESERVATIVO DE BAMBU (Bambusa vulgaris Schrad.)</td>
+        <td>Lucas Guilherme Reis Ferreira</td>
+        <td class="num">31 no PDF</td>
+        <td class="num">7</td>
+        <td>em-revisao-documental</td>
+        <td><code>cad731f98300d50a</code></td>
+      </tr>
+      <tr>
+        <td>2010</td>
+        <td>Toxicological Profile for Boron</td>
+        <td>Agency for Toxic Substances and Disease Registry (ATSDR), U.S. Department of Health and Human Services — obra institucional; a folha de rosto não nomeia autor individual (contribuidores nomeados na p. ix)</td>
+        <td class="num">248 no PDF</td>
+        <td class="num">6</td>
+        <td>em-revisao-documental</td>
+        <td><code>73fe514940090d68</code></td>
+      </tr>
+      <tr>
+        <td>2012</td>
+        <td>CLASSIFICAÇÃO DE RESÍDUOS DE MADEIRA TRATADA COM PRESERVATIVOS À BASE DE ARSENIATO DE COBRE CROMATADO E DE BORO/FLÚOR</td>
+        <td>Suzana Frighetto Ferrarini; Heldiane Souza dos Santos; Luciana Gampert Miranda; Carla M. N. Azevedo; Marçal J. R. Pires; Sandra Maria Maia</td>
+        <td class="num">5 no PDF</td>
+        <td class="num">6</td>
+        <td>em-revisao-documental</td>
+        <td><code>a01db1821495a5d4</code></td>
+      </tr>
+      <tr>
+        <td>2016</td>
+        <td>TRATAMENTOS PRESERVANTES NATURAIS DE MADEIRAS DE FLORESTA PLANTADA PARA A CONSTRUÇÃO CIVIL</td>
+        <td>Rodrigo Vargas Souza; Alexandra Lima Demenighi</td>
+        <td class="num">12 no PDF</td>
+        <td class="num">12</td>
+        <td>em-revisao-documental</td>
+        <td><code>b0217246d683531e</code></td>
+      </tr>
+      <tr>
+        <td>2020</td>
+        <td>Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro</td>
+        <td>Hugo Rocha Scharfenberg</td>
+        <td class="num">101 no PDF (99 f. impressos, declarado na ficha catalográfica)</td>
+        <td class="num">9</td>
+        <td>em-revisao-documental</td>
+        <td><code>f18d888a0db47449</code></td>
+      </tr>
+      <tr>
+        <td>2020</td>
+        <td>Avaliação físico-química e toxicológica de lixiviado de cinzas pesadas provenientes da combustão de madeira tratada com arseniato de cobre cromatado tipo C</td>
+        <td>Rahisa Scussel</td>
+        <td class="num">73 no PDF (69 com corpo; páginas 1–67 numeradas, referências sem fólio impresso)</td>
+        <td class="num">5</td>
+        <td>em-revisao-documental</td>
+        <td><code>4fb6507e2a964a0a</code></td>
+      </tr>
+      <tr>
+        <td>2021</td>
+        <td>INFLUENCIA DE UN TRATAMIENTO TÉRMICO EN LA HIGROSCOPICIDAD Y EN LA RESISTENCIA MECÁNICA DE LA Guadua angustifolia Kunth</td>
+        <td>Ricardo Acosta Acosta</td>
+        <td class="num">117 no PDF</td>
+        <td class="num">17</td>
+        <td>em-revisao-documental</td>
+        <td><code>5cdff8f03b52541d</code></td>
+      </tr>
+      <tr>
+        <td>2023</td>
+        <td>NOTA TÉCNICA ORIENTATIVA GGE-COED N.º 01/2023 PRINCIPAIS ASPECTOS ACERCA DOS ESTUDOS E DAS ANÁLISES REFERENTES AO LICENCIAMENTO AMBIENTAL DA ATIVIDADE DE PRESERVAÇÃO DE MADEIRA POR MEIO DE TRATAMENTO QUÍMICO E/OU ORGÂNICO</td>
+        <td>Cristiane Martinelli Erler; Fábio Trintim Costa; Ítalo de Souza Santos; Jessyca de Azevedo Barreto Modenese; Wudson Lozer Giacomin</td>
+        <td class="num">36 no PDF</td>
+        <td class="num">22</td>
+        <td>em-revisao-documental</td>
+        <td><code>57576709749df7d4</code></td>
+      </tr>
+      <tr>
+        <td>2023</td>
+        <td>Thermal treatment of bamboo with flame: influence on the mechanical characteristics</td>
+        <td>Marco Fabiani; Silvia Greco; Lando Mentrasti; Luisa Molari; Giovanni Valdrè</td>
+        <td class="num">11 no PDF</td>
+        <td class="num">9</td>
+        <td>em-revisao-documental</td>
+        <td><code>4a864e17877b6193</code></td>
+      </tr>
+      <tr>
+        <td>2023</td>
+        <td>Tratamento químico, durabilidade e lixiviação de bambu tratado e submetido a ensaio em campo de apodrecimento</td>
+        <td>Fernando Rusch; Luana Candaten; Eduarda Bandera; Tauana de Souza Mangini; Laura da Silva Zanchetta; Rômulo Trevisan; Arci Dirceu Wastowski</td>
+        <td class="num">8 no PDF</td>
+        <td class="num">4</td>
+        <td>em-revisao-documental</td>
+        <td><code>c394489567bc801a</code></td>
+      </tr>
+      <tr>
+        <td>2024</td>
+        <td>TANALITH 60% CCA-C — Nº DO REGISTRO: 7205/04 (documento do Ibama, Processo nº 02001.000944/1999-51)</td>
+        <td>{'Ibama — Diretoria de Qualidade Ambiental; Coordenação-Geral de Avaliação e Controle de Substâncias Químicas; Coordenação de Controle Ambiental de Substâncias e Produtos Perigosos (assinatura': 'ROSANGELA MARIA RIBEIRO MUNIZ'}; Diretora)</td>
+        <td class="num">11 no PDF</td>
+        <td class="num">10</td>
+        <td>em-revisao-documental</td>
+        <td><code>6a001a4664777810</code></td>
+      </tr>
+      <tr>
+        <td>2024</td>
+        <td>Tratamento da madeira na propriedade rural, procedimentos para a sua aplicação, licenciamento e gestão ﬁ nanceira</td>
+        <td>Helio Tonini; Leonardo da Silva Oliveira</td>
+        <td class="num">13 no PDF</td>
+        <td class="num">17</td>
+        <td>em-revisao-documental</td>
+        <td><code>86de88b29be0fef3</code></td>
+      </tr>
+      <tr>
+        <td>2025</td>
+        <td>Soil contamination by the use of fence posts treated with chromated copper arsenate</td>
+        <td>Elder Eloy; Édina Regina Dal Molin; Tauana de Souza Mangini; Luana Candaten; Rômulo Trevisan</td>
+        <td class="num">16 no PDF</td>
+        <td class="num">10</td>
+        <td>em-revisao-documental</td>
+        <td><code>e8a6467d6f1b286d</code></td>
+      </tr>
+      <tr>
+        <td>Nao declarado no PDF, que circula sem pagina de rosto</td>
+        <td>Bamboo as a Building Material</td>
+        <td>Nao declarado no objeto; atribuicao a Jules J. A. Janssen e Lionel Jayanetti vem de catalogo externo</td>
+        <td class="num">117 no PDF</td>
+        <td class="num">6</td>
+        <td>em-revisao-documental</td>
+        <td><code>86adc39a06516a7e</code></td>
+      </tr>
+      <tr>
+        <td>nao declarado no objeto</td>
+        <td>Soluble Boron Products</td>
+        <td>Jarod T Rhoades; Peter O. Bungum; Amy Bradsher; Doug Currier; Peggy Miars</td>
+        <td class="num">25 no PDF</td>
+        <td class="num">14</td>
+        <td>em-revisao-documental</td>
+        <td><code>997faa1483bb175e</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Tensões que o corpus já sustenta</h2>
+  <p>Cada item abaixo tem o número que o sustenta dentro de um bloco de citação conferido pelo gate contra a
+     fonte. Nenhum é conclusão da curadoria: são o que as obras medem, inclusive quando medem contra a própria
+     utilidade.</p>
+  <ul>
+    <li>As duas obras do INBAR repetem a mesma frase sobre descarte de bambu tratado. Quem citar as duas como fontes independentes conta uma só.</li>
+    <li>O número de vasos condutores não é o mesmo entre as fontes: 6 a 8 por cento numa, 5 a 10 por cento na outra. A divergência fica registrada, não harmonizada.</li>
+    <li>Cinzas de madeira tratada com CCA liberam arsênio e cromo no lixiviado em concentração três ordens de grandeza acima da madeira não tratada, e a obra não compara com nenhum limite brasileiro.</li>
+    <li>Mourão de CCA enterrado contamina o solo: aos 880 dias o arsênio medido no solo passou do valor de investigação agrícola da CONAMA 420.</li>
+    <li>O tratamento térmico da guadua não tem janela gratuita: o ponto que de fato reduz a higroscopicidade é o mesmo em que a tração cai quase pela metade.</li>
+    <li>O artigo sobre tratamento com chama está retratado, e a densidade que ele imprime é aritmeticamente impossível para o próprio desvio que declara.</li>
+    <li>Substituição de seiva não tratou o bambu: a penetração medida ficou abaixo do que a própria obra considera adequado.</li>
+    <li>Subir a dose de CCB não comprou nada em ensaio biológico, e o cobre-boro não superou o octaborato em todos os fungos.</li>
+  </ul>
+
+  <h2>O que foi triado e não virou ficha</h2>
+  <div class="aviso alerta">
+    Vinte e duas obras foram abertas e lidas na folha de rosto antes de qualquer ficha. Sete ficaram de fora, cada
+    uma com motivo declarado: dois documentos de tema diferente que só tinham a palavra-chave no nome; um caderno
+    do próprio acervo, que não é fonte externa; uma duplicata exata de obra já fichada; anais inteiros dos quais só
+    o prefácio é pertinente; uma cópia marcada como não autorizada pela própria custódia; e um PDF sem camada de
+    texto, que passou por OCR antes de ser lido e declara isso na ficha.
+  </div>
+
+  <h2>Pendências declaradas</h2>
+  <ul>
+    <li>Nenhuma ficha passou por revisão adversarial nem por chancela humana. Todas estão em
+        <code>em-revisao-documental</code>.</li>
+    <li>A obra do INBAR de construção circula sem página de rosto: autoria e ano não constam do objeto.</li>
+    <li>A ficha do ATSDR declara leitura por blocos: capítulo de estudos, referências e glossário não foram lidos
+        linha a linha.</li>
+    <li>A ficha do USDA declara que o relatório não recomenda inclusão — ele sustenta a decisão de outro órgão.</li>
+    <li>O artigo sobre chama está retratado e a ficha diz isso em destaque; o documento não declara o motivo da
+        retratação.</li>
+    <li>A ficha do Liese 1994 declara que o texto lido veio de OCR, não da camada do PDF.</li>
+  </ul>
+
+  <h2>O que falta na fila</h2>
+  <p>O corpus inventariado tem 553 PDFs únicos. Este lote entrega as 19 obras que sustentam o vocabulário,
+     os números e o regime jurídico da gaveta — não a fila inteira. As próximas entradas naturais são as obras de
+     creosoto, que hoje aparecem apenas como abandono nas fontes de 1986 e 1994, e as normas de retenção por
+     categoria de uso, ausentes nas fichas deste lote.</p>
+
+  <footer>
+    Manifestos: <code>MANIFESTO_LOTE.json</code> (lote 1, sha 9083801481bb46c9) ·
+    <code>MANIFESTO_LOTE2.json</code> (lote 2, sha ad63cb7e87f25d08) ·
+    hashes individuais nos arquivos <code>MANIFESTO_SHA256*.txt</code> · gerado em 2026-12-08 pela frente BAMBU-TRATAMENTO.
+  </footer>
+</main>
+</body>
+</html>
