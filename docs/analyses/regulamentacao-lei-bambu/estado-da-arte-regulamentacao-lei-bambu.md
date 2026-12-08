@@ -11,7 +11,7 @@ responsavel_curadoria: Fabio Takwara
 escopo: "regulamentação da Lei nº 12.484/2011 (PNMCB) — trâmite em atas da Câmara Setorial de Fibras Naturais do MAPA, proposições legislativas, documentos de entidade setorial e a base industrial do bambu na China (proceedings INBAR 1996 e revisão Dlamini 2022)"
 fontes_no_eixo_politica: 10
 fontes_no_eixo_brasil_china: 5
-afirmacoes_ancoradas: 66
+afirmacoes_ancoradas: 72
 fontes_ancoradas: 14
 escopo_head_auditado: "v1 — primeira versão; 36 unidades conferidas por script contra o binário custodiado"
 publico_alvo: leitor brasileiro; parlamentares eleitos em 2026, suas assessorias e órgãos de controle
@@ -23,6 +23,8 @@ declaracao_ia: "produção assistida por inteligência artificial; cada afirmaç
 # A odisseia da regulamentação da Lei do Bambu: o que os documentos oficiais registram, e o que não registram
 
 > **Nota de leitura.** Este documento tem três partes. A **Parte I** é um texto corrido sobre uma única pergunta: por que a Lei nº 12.484/2011, que instituiu a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu, está até hoje sem o decreto que a regulamenta. A **Parte II** é um glossário de termos que o leitor vai encontrar nos documentos. A **Parte III** é a bibliografia em ABNT, com a marca de custódia de cada entrada.
+>
+> **Convenção de página.** Toda referência `(p. N)` aponta a **página do arquivo PDF** custodiado, não a página impressa no documento. Onde as duas divergem, a do PDF prevalece, porque é a que qualquer leitor consegue conferir no arquivo. No volume 3 dos proceedings, por exemplo, a página impressa 140 fica na página 150 do PDF, e a diferença é constante de dez páginas.
 >
 > Todo número e toda citação vêm de documento que está custodiado, com o resumo criptográfico do arquivo (o *sha256*) declarado na Parte III, e a página onde o trecho foi lido. Onde o documento não diz, o texto diz que não diz. Isso vale especialmente para uma pergunta que qualquer leitor fará: **onde estão as fontes que descrevem a organização chinesa do bambu**. Parte delas entrou neste acervo durante a redação, e o texto registra o que passou a ser demonstrável e o que continuou fora de alcance.
 >
@@ -133,7 +135,7 @@ O fato é que a missão de 2025 voltou com a recomendação de um programa binac
 
 A inferência, e eu a declaro como inferência: **o que a visita mostra é o topo da cadeia chinesa; o que ela não mostra é o que sustenta esse topo.**
 
-Aqui a aquisição de fontes mudou o que eu podia escrever, e o texto registra a mudança em vez de escondê-la. Quando escrevi a primeira versão desta seção, eu havia dito que nenhuma obra custodiada descrevia a organização produtiva chinesa. Isso deixou de ser verdade no dia em que os proceedings do congresso internacional de 1995 entraram na custódia. Três das camadas passam a estar documentadas: a distribuição provincial `DLAMINI-2022` (p. 2), a divisão do trabalho em etapas com máquina dedicada a cada uma `INBAR-V3` (p. 155) e o aproveitamento do resíduo de processamento `INBAR-V3` (p. 152). Duas continuam sem fonte: a cooperativa chinesa, e o volume colhido por província.
+Aqui a aquisição de fontes mudou o que eu podia escrever, e o texto registra a mudança em vez de escondê-la. Quando escrevi a primeira versão desta seção, eu havia dito que nenhuma obra custodiada descrevia a organização produtiva chinesa. Isso deixou de ser verdade no dia em que os proceedings do congresso internacional de 1995 entraram na custódia. Três das camadas passam a estar documentadas: a distribuição provincial, que a revisão descreve como concentrada em 18 províncias, com ocorrência natural registrada em 21 `DLAMINI-2022` (p. 2), um conjunto de operações com equipamento específico nomeado pelo autor, do cortador de colmo à tecelagem de cortina `INBAR-V3` (p. 155), e o aproveitamento do resíduo de processamento `INBAR-V3` (p. 152). O que a fonte não diz é que cada etapa da indústria tenha máquina dedicada em escala, e o texto não afirma isso. Duas camadas continuam sem fonte: a cooperativa chinesa, e o volume colhido por província.
 
 A transcrição da audiência, aliás, registra de passagem que "na China, eles têm máquinas para uma só espécie", uma frase sobre máquinas, sem dizer organização nem escala. Um acervo irmão, o da frente de cooperação Brasil-China, mediu a cooperação institucional entre os dois países em doze fichas e concluiu que o corpus não sustenta declarar transferência tecnológica concluída nem captura de agenda. Ele mede acordo, missão e projeto; não mede organização produtiva chinesa.
 
@@ -145,21 +147,27 @@ O que este acervo **não** permite afirmar, e por isso fica fora do texto: que a
 
 A pergunta tem resposta documentada, e a resposta reorganiza o argumento. Em 1996, o pesquisador Zhu Huan-Ming, do Instituto de Pesquisa em Madeira da Academia Chinesa de Florestas, descreveu para a rede internacional o estado da indústria de painéis de bambu do seu país `INBAR-V3` (p. 150). O texto é de dentro do sistema de pesquisa chinês, e é técnico até o osso.
 
-Naquele estágio, o que se chamaria depois de plástico de bambu é um compósito de resina. Lâminas, esteiras e partículas de bambu são secas, encoladas com adesivo e prensadas a quente. Os adesivos que o autor nomeia são **ureia-formaldeído e fenol-formaldeído** `INBAR-V3` (p. 153). A parte polimérica do produto é a resina, não o bambu.
+Naquele estágio, o que se chamaria depois de plástico de bambu é um compósito de resina. Lâminas, esteiras e partículas de bambu são secas, encoladas com adesivo e prensadas a quente. Os adesivos que o autor nomeia são **ureia-formaldeído e fenol-formaldeído** `INBAR-V3` (p. 153). O adesivo polimérico que une lâminas e partículas é a resina, e não uma substância do bambu. O autor registra ainda uma formulação em que extrato de tanino substitui **60% do fenol** na resina fenólica `INBAR-V3` (p. 153), o que indica que a química do adesivo era objeto de pesquisa ativa, não de receita fechada.
 
 Isso não desqualifica a substituição. Coloca a conta no lugar certo: o painel resolve o plástico de uso único e introduz a questão do formaldeído, que é problema próprio e tem norma própria. Política que trate a troca como ganho ambiental automático está comprando um passivo junto com o benefício.
 
-A matéria-prima também tem resposta. O painel sai de colmos de *Phyllostachys pubescens* cortados, fendidos, com nós removidos, amaciados e aplainados `INBAR-V3` (p. 156). E sai do que sobra: o painel de gesso-madeira é feito com **resíduos obtidos do processamento** dessa mesma espécie `INBAR-V3` (p. 152). A indústria usa as duas coisas, a floresta que existe e a apara do beneficiamento. Nenhum documento custodiado descreve plantação constituída para fim industrial, e essa ausência é do corpus, não do mundo.
+A matéria-prima também tem resposta. O painel sai de colmos de *Phyllostachys pubescens* cortados, fendidos, com nós removidos, amaciados e aplainados `INBAR-V3` (p. 156). E sai do que sobra: o painel de gesso-madeira é feito com **resíduos obtidos do processamento** dessa mesma espécie `INBAR-V3` (p. 152). A indústria usa as duas coisas: o colmo da floresta que existe e a apara do beneficiamento.
+
+E aqui a fonte corrige uma leitura minha, que eu havia escrito na direção oposta. Não é verdade que a demanda industrial não tenha produzido plantio. O mesmo capítulo registra que os agricultores, **vendo oportunidade na necessidade constante das fábricas**, passaram a plantar e manejar bambu "com mais entusiasmo" `INBAR-V3` (p. 160). Mais: entre as medidas que o autor recomenda ao fim do capítulo está **estabelecer plantações de bambu em escala comercial** `INBAR-V3` (p. 162). A ausência que sobra no corpus é mais estreita e mais honesta: nenhuma fonte custodiada dimensiona área, produção ou produtividade dessas plantações industriais.
 
 ## A cronologia que a fonte corrige
 
-A fabricação de painel de bambu na China começou em **meados dos anos 1970**, com o compensado de esteira `INBAR-V3` (p. 155). Em 1988 havia mais de cem fábricas, com capacidade instalada de cerca de 100 mil metros cúbicos por ano `INBAR-V3` (p. 159). Em 1996 eram 200 fábricas, capacidade de 300 mil e produção anual de 150 a 200 mil metros cúbicos `INBAR-V3` (p. 159). O crescimento acelerado é dos anos 1980 e 1990; o marco inicial é anterior a 1980.
+A fabricação de painel de bambu na China começou em **meados dos anos 1970**, com o compensado de esteira `INBAR-V3` (p. 155). Em 1988 havia mais de cem fábricas, com capacidade instalada de cerca de 100 mil metros cúbicos por ano `INBAR-V3` (p. 159). A estatística seguinte o autor chama de "mais recente, ainda que incompleta", sem datar o levantamento: 200 fábricas, capacidade de 300 mil metros cúbicos por ano e produção anual de 150 a 200 mil `INBAR-V3` (p. 159). O ano de publicação do volume não data a coleta, e o texto não finge que data. O crescimento acelerado é dos anos 1980 e 1990; o marco inicial é anterior a 1980.
 
 Isso desloca a ideia de que a industrialização chinesa nasceu pronta nos anos 1990. Ela nasceu nos anos 1970 como linha de painel, e passou quase vinte anos sendo ajustada antes de virar escala.
 
 O tamanho da base, no mesmo período, está medido no primeiro volume dos proceedings. Em 1996 estimava-se a área mundial de bambu em mais de 14 milhões de hectares, com mais de setenta gêneros e cerca de 1.200 espécies `INBAR-V1` (p. 26). Desse total, a China respondia por 4,0 milhões de hectares, numa tabela em que Índia, Mianmar, Tailândia e Bangladesh somavam com ela 80% dos recursos globais `INBAR-V1` (p. 27).
 
 E a produtividade do manejo intensivo, também no mesmo volume, era de 7 a 10 toneladas por hectare ao ano em madeira de colmo `INBAR-V1` (p. 30). É o número com que qualquer política brasileira precisa se comparar antes de prometer escala.
+
+A trajetória da área, medida em série, está na revisão acadêmica custodiada. No primeiro inventário florestal nacional, entre 1973 e 1976, a China tinha cerca de **3,2 milhões de hectares** de bambu `DLAMINI-2022` (p. 2). No nono inventário, de 2014 a 2018, eram **6,73 milhões**, o que os autores estimam em cerca de um terço do bambu florestal do mundo `DLAMINI-2022` (p. 1). O mesmo trecho registra que esse total equivale ao dobro do primeiro inventário `DLAMINI-2022` (p. 3).
+
+Metade do século em que a área dobrou é também o período em que a indústria de painel saiu de zero e chegou a duzentas fábricas. Os dois movimentos são simultâneos, e o corpus não arbitra qual causou qual. Mas ele permite uma leitura conservadora e suficiente para o debate: **a base florestal industrial chinesa não é herança antiga, é construção do último meio século.**
 
 E o autor, escrevendo para a rede internacional do próprio setor, classifica o conjunto: a indústria de painéis de bambu da China era considerada **"em sua infância"** quando comparada às indústrias de outros produtos florestais `INBAR-V3` (p. 159). Em 1996, com duzentas fábricas.
 
@@ -169,7 +177,9 @@ Os gargalos que ele nomeia são de engenharia. O bambu tem densidade maior e mol
 
 Há um dado de emprego que serve diretamente ao debate brasileiro. Uma fábrica de particulado com produção anual de 150 mil metros cúbicos empregava até 120 pessoas. Uma fábrica de compensado com 200 mil metros cúbicos, 150 pessoas `INBAR-V3` (p. 160).
 
-Leia isso ao lado da colheita de 2017 `APROBAMBU-2017` (p. 10). A prensa emprega pouco e exige capital. A colheita emprega muito e exige gente. Para um país cuja vantagem declarada é a agricultura familiar, o emprego que interessa não está na linha de prensa: está na colheita, no tratamento e na organização da oferta.
+São cerca de 1.250 e 1.333 metros cúbicos por empregado ao ano. A fonte não informa investimento, custo de equipamento nem relação capital-trabalho, de modo que o dado mede produção por trabalhador e não intensidade de capital; dizer que a prensa "exige capital" seria acrescentar o que ela não diz. O que ela permite é o contraste: a fábrica produz muito com pouca gente.
+
+Compare com a colheita de 2017 `APROBAMBU-2017` (p. 10), manual, a 150 colmos por dia. A fábrica concentra valor em pouco trabalho. A colheita distribui trabalho por muito valor. Para um país cuja vantagem declarada é a agricultura familiar, o emprego que interessa está na colheita e no tratamento, não na linha de prensa. Para um país cuja vantagem declarada é a agricultura familiar, o emprego que interessa não está na linha de prensa: está na colheita, no tratamento e na organização da oferta.
 
 O retrato mundial de então fecha o quadro: a produção global de bambu era estimada em 16 milhões de toneladas, das quais cerca de **70% iam para usos não industriais** e apenas 30% para uso industrial, sobretudo celulose `INBAR-V3` (p. 151). O comércio industrial do bambu era, em 1996, um terço da produção.
 
@@ -179,9 +189,19 @@ Vale uma nota, porque é o ponto em que a comparação costuma escorregar. O cas
 
 Isso torna a hipótese mais precisa, e não mais fraca. O que falta ao Brasil não é copiar uma cooperativa chinesa que este acervo não consegue citar. É construir a camada que o corpus trata como problema aberto em toda a Ásia, e que a experiência indonésia mostra falhando por aplicação da norma, não por desenho dela.
 
+## O que o próprio autor recomenda, e que é exatamente o que falta aqui
+
+Antes de propor qualquer coisa, vale ler o que o autor chinês propôs em 1996. Ele fecha o capítulo com uma lista de medidas, e a lista é o avesso do atalho.
+
+A primeira é proteger a floresta existente cortando a colheita insustentável. A segunda é aumentar a produtividade do povoamento, e ele afirma que **manejo correto pode triplicar** essa produtividade. A terceira é estabelecer **plantações de bambu em escala comercial**. A quarta é **criar órgãos especializados** para intensificar o manejo da produção `INBAR-V3` (p. 162).
+
+Leia a lista devagar, porque ela é de quem já tinha duzentas fábricas. Proteger a base, triplicar a produtividade, plantar em escala, criar instituição especializada. Nenhum item é sobre o produto industrial. Todos são sobre a retaguarda que o produto industrial exige.
+
+E há um dado de organização do campo que fecha o argumento. No mesmo capítulo, o autor registra que os agricultores chineses **deixaram de vender colmo cru** e passaram a fazer lâminas, cortinas e esteiras para vender às fábricas `INBAR-V3` (p. 160). Isso é agregação de valor no próprio território, feita por quem colhe.
+
 ## O Sistema S e os institutos federais como resposta de desenho
 
-Esta parte é proposta, e o texto a marca como proposta desde a primeira palavra. Nenhum documento custodiado recomenda o Sistema S ou os institutos federais para o bambu brasileiro. O que os documentos fazem é descrever um gargalo de engenharia e um gargalo de oferta, e esses dois têm endereço institucional no Brasil.
+Esta parte é proposta, e o texto a marca como proposta desde a primeira palavra. Nenhum documento custodiado recomenda o Sistema S ou os institutos federais para o bambu brasileiro: o que os volumes recomendam é pesquisa por centros, universidades e instituições especializadas `INBAR-V3` (pp. 151-155), e a criação de órgãos especializados para intensificar o manejo `INBAR-V3` (p. 162). A recomendação de acoplar as instituições brasileiras é minha, e é ela que o texto propõe. O que os documentos fazem é descrever um gargalo de engenharia e um gargalo de oferta, e esses dois têm endereço institucional no Brasil.
 
 O gargalo de engenharia é o do maquinário adaptado `INBAR-V3` (p. 161). Quem forma técnico para operar e adaptar máquina, no Brasil, são os institutos federais e o SENAI. O gargalo de oferta é o da colheita manual com produtividade baixa `APROBAMBU-2017` (p. 10). Quem capacita produtor rural e organiza cooperativa são o SENAR e o sistema de extensão.
 

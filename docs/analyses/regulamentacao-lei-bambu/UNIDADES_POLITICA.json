@@ -1,7 +1,7 @@
 {
- "schema": "BAMBU-POLITICA-UNIDADES-R2",
+ "schema": "BAMBU-POLITICA-UNIDADES-R3",
  "o_que_e": "registro de unidades da peca: eixo politico (CSFN/Frente) e eixo Brasil-China (INBAR 1996, Dlamini 2022)",
- "metodo": "literal extraido do PDF custodiado e conferido na pagina declarada, por script",
+ "metodo": "literal extraido do PDF custodiado e conferido na pagina declarada, por script; pagina = pagina do arquivo PDF",
  "fontes": {
   "2023__36a-1-11-2023__memoria-36deg-ro-csfn_01nov2023.pdf": {
    "paginas": 7,
@@ -946,6 +946,90 @@
    "literal_conferido_na_pagina": true,
    "grandeza": "parque industrial do compensado de tira",
    "valor": "mais de 20 fabricas, 50 mil m3/ano",
+   "eixo": "brasil-china"
+  },
+  {
+   "id": "BRC-U29",
+   "obra": "INBAR, Bamboo People and the Environment v.3 (Engineering and Utilization), 1996 — Zhu Huan-Ming, Bamboo-based Boards in China",
+   "classe": "FONTE_PRIMARIA",
+   "arquivo": "BRCN-03_INBAR_v3_engineering_and_utilization_1996.pdf",
+   "sha256_fonte": "4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9",
+   "paginas_no_pdf": 338,
+   "pagina_pdf": 160,
+   "literal": "seeing an opportunity in the factories’ steady requirement for bamboo, they have also started bamboo planting and management more enthusiastically",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "plantio estimulado pela demanda industrial",
+   "valor": "agricultores passaram a plantar e manejar por causa da fabrica",
+   "eixo": "brasil-china"
+  },
+  {
+   "id": "BRC-U30",
+   "obra": "INBAR, Bamboo People and the Environment v.3 (Engineering and Utilization), 1996 — Zhu Huan-Ming, Bamboo-based Boards in China",
+   "classe": "FONTE_PRIMARIA",
+   "arquivo": "BRCN-03_INBAR_v3_engineering_and_utilization_1996.pdf",
+   "sha256_fonte": "4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9",
+   "paginas_no_pdf": 338,
+   "pagina_pdf": 160,
+   "literal": "who used to sell raw bamboo earlier, have now started making bamboo slivers, curtains and mats",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "verticalizacao no campo",
+   "valor": "agricultor deixa de vender colmo cru e passa a vender lamina, cortina e esteira",
+   "eixo": "brasil-china"
+  },
+  {
+   "id": "BRC-U31",
+   "obra": "INBAR, Bamboo People and the Environment v.3 (Engineering and Utilization), 1996 — Zhu Huan-Ming, Bamboo-based Boards in China",
+   "classe": "FONTE_PRIMARIA",
+   "arquivo": "BRCN-03_INBAR_v3_engineering_and_utilization_1996.pdf",
+   "sha256_fonte": "4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9",
+   "paginas_no_pdf": 338,
+   "pagina_pdf": 162,
+   "literal": "it would be an effective measure to establish bamboo plantations on a com- mercial scale",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "recomendacao do proprio autor",
+   "valor": "estabelecer plantacoes de bambu em escala comercial",
+   "eixo": "brasil-china"
+  },
+  {
+   "id": "BRC-U32",
+   "obra": "INBAR, Bamboo People and the Environment v.3 (Engineering and Utilization), 1996 — Zhu Huan-Ming, Bamboo-based Boards in China",
+   "classe": "FONTE_PRIMARIA",
+   "arquivo": "BRCN-03_INBAR_v3_engineering_and_utilization_1996.pdf",
+   "sha256_fonte": "4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9",
+   "paginas_no_pdf": 338,
+   "pagina_pdf": 162,
+   "literal": "sound management can triple the productivity of bamboo stands",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "potencial do manejo declarado",
+   "valor": "manejo correto pode triplicar a produtividade do povoamento",
+   "eixo": "brasil-china"
+  },
+  {
+   "id": "BRC-U33",
+   "obra": "INBAR, Bamboo People and the Environment v.3 (Engineering and Utilization), 1996 — Zhu Huan-Ming, Bamboo-based Boards in China",
+   "classe": "FONTE_PRIMARIA",
+   "arquivo": "BRCN-03_INBAR_v3_engineering_and_utilization_1996.pdf",
+   "sha256_fonte": "4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9",
+   "paginas_no_pdf": 338,
+   "pagina_pdf": 162,
+   "literal": "specialized agencies need to be created for intensifying bamboo production management",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "recomendacao institucional do autor",
+   "valor": "criar orgaos especializados para intensificar o manejo",
+   "eixo": "brasil-china"
+  },
+  {
+   "id": "BRC-U34",
+   "obra": "INBAR, Bamboo People and the Environment v.3 (Engineering and Utilization), 1996 — Zhu Huan-Ming, Bamboo-based Boards in China",
+   "classe": "FONTE_PRIMARIA",
+   "arquivo": "BRCN-03_INBAR_v3_engineering_and_utilization_1996.pdf",
+   "sha256_fonte": "4478892730cc169c0d79494ee0d644edf450734bde8606e36fb138c6ba683af9",
+   "paginas_no_pdf": 338,
+   "pagina_pdf": 153,
+   "literal": "tannin extract to substitute 60% of phenol in PF resin",
+   "literal_conferido_na_pagina": true,
+   "grandeza": "formulacao alternativa da resina",
+   "valor": "extrato de tanino substitui 60% do fenol na resina PF",
    "eixo": "brasil-china"
   }
  ]
