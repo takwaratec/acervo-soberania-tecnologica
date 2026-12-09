@@ -141,8 +141,8 @@ Tudo em `em-revisao-documental`, `homologacao_automatica: false`. **Nenhuma fich
 
 | Referência | Valor |
 |---|---|
-| Commit que selou este pacote | `7a1f3d3a` (PR #245) |
-| Main na data da selagem | `f950fdd7` |
+| Commit que selou este pacote | `74aa7466` (PR #245) |
+| Main na data da selagem | `52696b3b` (merge da PR #245) |
 | sha256 da peça v5, primeiros 16 | `22aadf0c7a6ec4d0` |
 | sha256 da prévia, primeiros 16 | `615eda0b303d4910` |
 
