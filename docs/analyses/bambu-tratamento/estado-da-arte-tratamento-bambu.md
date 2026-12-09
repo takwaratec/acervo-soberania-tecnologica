@@ -10,8 +10,8 @@ responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
-fontes_custodiadas: 51
-obras_citadas: 30
+fontes_custodiadas: 62
+obras_citadas: 33
 quadro_tecnico: "QUADRO_FICHAS_bambu-tratamento_lote4.html"
 tese: "a escolha do tratamento quimico se faz pelo uso: exposicao, retencao efetiva, perda de eficacia por lixiviacao e destino do residuo, medidos em conjunto, e nao pela preferencia por produto"
 pergunta_de_ligacao: "quanto tempo essa peca dura na minha obra: a mesma pergunta que a frente estrutural faz, respondida em parametros de exposicao"
@@ -98,9 +98,9 @@ O que existe hoje, do lado da medição, é uma estimativa de impacto ambiental 
 
 Quem ensaia bambu para estrutura mede uma peça cuja história raramente está declarada. Cinco variáveis decidem se aquele número vale para a obra, e todas as cinco estão neste conjunto com página.
 
-**Se a peça estava protegida da umidade.** O conjunto separa uso sob cobertura de uso com contato com solo, e a diferença é de ordem de grandeza no resultado. Liese registra que o boro é o mais usado para colmo e produtos sob cobertura justamente porque contato com água ou solo induz lixiviação dos componentes tóxicos {{[7], p. 3}}. O manual do NMBA prescreve retenção de 50 a 100 kg/m³ para creosoto em peça exposta e em contato com solo {{{[10], p. 57}}, e a revisão do KFRI cita o ensaio de cemitério com menos de 2 anos de vida para bambu sem tratamento, contra 5 anos ou mais para peça sob cobertura e fora do solo {{{[11], p. 3}}.
+**Se a peça estava protegida da umidade.** O conjunto separa uso sob cobertura de uso com contato com solo, e a diferença é de ordem de grandeza no resultado. Liese registra que o boro é o mais usado para colmo e produtos sob cobertura justamente porque contato com água ou solo induz lixiviação dos componentes tóxicos {{[7], p. 3}}. O manual do NMBA prescreve retenção de 50 a 100 kg/m³ para creosoto em peça exposta e em contato com solo {{[10], p. 57}}, e a revisão do KFRI cita o ensaio de cemitério com menos de 2 anos de vida para bambu sem tratamento, contra 5 anos ou mais para peça sob cobertura e fora do solo {{[11], p. 3}}.
 
-**A que temperatura e por quanto tempo foi exposta.** O tratamento térmico tem faixa medida, e a faixa é estreita. Em *Dendrocalamus asper*, 175 °C por 30 min é o ótimo, e 200 °C reduz a resistência à flexão {{{[12], p. 10}}. No ensaio com dois fungos, o limiar de 10% de perda de massa só é atingido a partir de 160 °C por 90 min em *Bambusa spinosa*, e em 180 °C a podridão parda avança em *D. asper* {{{[2], p. 4}}. Entre 175 e 200 °C estão, ao mesmo tempo, o tratamento que funciona e o que degrada a peça.
+**A que temperatura e por quanto tempo foi exposta.** O tratamento térmico tem faixa medida, e a faixa é estreita. Em *Dendrocalamus asper*, 175 °C por 30 min é o ótimo, e 200 °C reduz a resistência à flexão {{[12], p. 10}}. No ensaio com dois fungos, o limiar de 10% de perda de massa só é atingido a partir de 160 °C por 90 min em *Bambusa spinosa*, e em 180 °C a podridão parda avança em *D. asper* {{[2], p. 4}}. Entre 175 e 200 °C estão, ao mesmo tempo, o tratamento que funciona e o que degrada a peça.
 
 **Se sofreu tratamento, e qual.** Penetração e retenção são medidas separadamente, e no mesmo ensaio a primeira ficou em 92,9% enquanto a segunda ficou em 19,3% da meta {{[5], pp. 2 e 7}}. Declarar "tratado" sem dizer retenção equivale a não declarar nada.
 
@@ -118,7 +118,7 @@ O conjunto permite montar uma matriz de três situações de exposição. O que 
 
 **Uso abrigado com umidade, sob cobertura mas exposto a condensação e a respingo.** A exigência sobe porque o boro lixivia. O conjunto não tem ensaio de campo para essa situação. O que existe é a recomendação da revisão estrutural de Kaminski de boro e de cobre azol, com a declaração de que o percentual de retenção ainda precisa ser determinado {{[14], p. 1}}. Aqui se pode dizer o que se costuma usar e não se pode dizer o que funciona.
 
-**Uso externo ou em contato com solo.** É a situação em que o conjunto é mais honesto e menos útil. O manual prescreve creosoto com 50 a 100 kg/m³ {{{[10], p. 57}}. Camadas com CCA e CCB são a prática majoritária no Brasil, com 80% e 15,0% do volume na indústria de madeira {{[15], p. 5}}. E o ensaio de campo citado pela revisão do KFRI dá menos de 2 anos para bambu sem tratamento enterrado, sem dar o número para o bambu tratado pela mesma via {{{[11], p. 3}}.
+**Uso externo ou em contato com solo.** É a situação em que o conjunto é mais honesto e menos útil. O manual prescreve creosoto com 50 a 100 kg/m³ {{[10], p. 57}}. Camadas com CCA e CCB são a prática majoritária no Brasil, com 80% e 15,0% do volume na indústria de madeira {{[15], p. 5}}. E o ensaio de campo citado pela revisão do KFRI dá menos de 2 anos para bambu sem tratamento enterrado, sem dar o número para o bambu tratado pela mesma via {{[11], p. 3}}.
 
 A consequência para a escolha é direta. O tratamento mais caro e ambientalmente mais pesado não se justifica em peça de vida curta, e o tratamento mais barato não serve em peça enterrada. O critério é a vida útil exigida pela obra, e nenhuma obra do conjunto converte classe de ensaio em vida útil.
 
@@ -126,7 +126,7 @@ A consequência para a escolha é direta. O tratamento mais caro e ambientalment
 
 O dado de escala está na nota técnica do IEMA-ES de 2023 {{[15], p. 5}}. Nas empresas de preservação de madeira do Brasil, o CCA respondeu por 80% do volume utilizado, e o conjunto CCB, lindane e tribromofenato de sódio por 15,0%. O óleo creosoto ficou em 5,0%. A mesma nota classifica CCB e creosoto como extremamente tóxicos, classe I, e desaconselha creosoto em residência.
 
-O regime jurídico acompanha. O Ibama mantém o Tanalith CCA-C sob a Portaria 240/2019 e a Lei 10.357/2001, com autorização de 120 dias, taxa de R$ 84,45 a R$ 1.688,97, guarda de arquivo por 5 anos, comunicação de acidente em 48 h e vedação de contato com alimentos {{{[16], p. 2}}.
+O regime jurídico acompanha. O Ibama mantém o Tanalith CCA-C sob a Portaria 240/2019 e a Lei 10.357/2001, com autorização de 120 dias, taxa de R$ 84,45 a R$ 1.688,97, guarda de arquivo por 5 anos, comunicação de acidente em 48 h e vedação de contato com alimentos {{[16], p. 2}}.
 
 Do lado do custo, a Embrapa COT 110 dá 6,5 kg/m³ de retenção para atender à NBR 16143, com custo de R$ 62,81 por metro cúbico ou R$ 2,44 por moirão {{[17], p. 2}}. É a única obra do conjunto que fecha a conta do tratamento em reais, e ela é de madeira, não de bambu.
 
@@ -134,9 +134,9 @@ A assimetria entre as duas contas merece registro. Existe preço por metro cúbi
 
 ### 3.4 Métodos, e o gargalo de escala
 
-A revisão do KFRI compara seis métodos, três de deslocamento de seiva e três de difusão, mais imersão de bambu seco, banho quente-frio com creosoto e vácuo-pressão. A retenção de CCA varia com o método, com 5 kg/m³ na imersão de bambu verde, cerca de 10 na imersão de bambu seco por 6 dias e 18 na vaporização de 2,5 h seguida de 48 h de difusão {{{[11], p. 3}}. A aplicação a pincel, que é o que a oficina faz quando não tem nada, não aparece na obra.
+A revisão do KFRI compara seis métodos, três de deslocamento de seiva e três de difusão, mais imersão de bambu seco, banho quente-frio com creosoto e vácuo-pressão. A retenção de CCA varia com o método, com 5 kg/m³ na imersão de bambu verde, cerca de 10 na imersão de bambu seco por 6 dias e 18 na vaporização de 2,5 h seguida de 48 h de difusão {{[11], p. 3}}. A aplicação a pincel, que é o que a oficina faz quando não tem nada, não aparece na obra.
 
-O manual do NMBA traz o deslocamento de seiva com números de campo: cinco a seis colmos por vez, 3 h e 6 h de fluxo, 1 a 1,5 kg/cm² de pressão, 30 min de complemento, concentrações de 6 a 12%, 3 a 5% e 4% conforme o sal, e 6 a 7 dias sem pressão {{{[10], p. 2}}. O manual do INBAR sobre deslocamento por gravidade dá USD 500 para 50 bambus por dia, com gotejamento de 21, 19 e 20 h em demonstração de campo {{{[18], p. 2}}.
+O manual do NMBA traz o deslocamento de seiva com números de campo: cinco a seis colmos por vez, 3 h e 6 h de fluxo, 1 a 1,5 kg/cm² de pressão, 30 min de complemento, concentrações de 6 a 12%, 3 a 5% e 4% conforme o sal, e 6 a 7 dias sem pressão {{[10], p. 2}}. O manual do INBAR sobre deslocamento por gravidade dá USD 500 para 50 bambus por dia, com gotejamento de 21, 19 e 20 h em demonstração de campo {{[18], p. 2}}.
 
 A revisão de Kaminski, escrita para engenheiros estruturais, é a mais cética do conjunto. Diz que muitos preservantes têm eficácia limitada ou são inadequados por risco à saúde, cita CCA, ACA, creosoto e clorpirifós, recomenda boro e cobre azol, e não dá número de retenção, porque declara que o percentual ainda precisa ser determinado {{[14], p. 1}}.
 
@@ -146,9 +146,9 @@ A revisão de Kaminski, escrita para engenheiros estruturais, é a mais cética 
 
 O creosoto aparece em dez obras deste conjunto e numa décima primeira sob o nome alcatrão. Ele entra aqui como advertência, e não como linha de investigação. Este texto não propõe medir retenção nem penetração de creosoto em bambu, e a razão é de mérito. A prescrição que existe já mostra por que o produto não serve ao uso difuso.
 
-O manual do NMBA de 2006 é o documento mais operacional do conjunto, e por isso mesmo o mais instrutivo. Prescreve creosoto com retenção de 50 a 100 kg/m³ para peça exposta e em contato com solo, processo a quente a 90 °C por 2 a 3 h {{{[10], pp. 40 e 57}}, e indica o produto para bambu usado como armadura em pau a pique ou cimento. É o maior valor de retenção que o manual admite em qualquer situação. O segundo maior é 10 a 15 kg/m³, do CCB em contato com solo.
+O manual do NMBA de 2006 é o documento mais operacional do conjunto, e por isso mesmo o mais instrutivo. Prescreve creosoto com retenção de 50 a 100 kg/m³ para peça exposta e em contato com solo, processo a quente a 90 °C por 2 a 3 h {{[10], pp. 40 e 57}}, e indica o produto para bambu usado como armadura em pau a pique ou cimento. É o maior valor de retenção que o manual admite em qualquer situação. O segundo maior é 10 a 15 kg/m³, do CCB em contato com solo.
 
-A conferência é o ponto. O manual descreve o creosoto como líquido escuro e viscoso e restringe o uso dele por acabamento, cor e odor {{{[10], p. 30}}. Para os sais hidrossolúveis, e não para o creosoto, ele prescreve conferência de penetração por corte transversal e reagente de cor {{[10], pp. 48 e 53 a 55}}. Ou seja, no produto de retenção mais alta do manual, a verificação associada é a aparência, e um produto que não admite conferência de dose em campo não permite controle de dose em campo. Não é preciso medir penetração de creosoto para chegar a essa conclusão; a prescrição do próprio manual a entrega.
+A conferência é o ponto. O manual descreve o creosoto como líquido escuro e viscoso e restringe o uso dele por acabamento, cor e odor {{[10], p. 30}}. Para os sais hidrossolúveis, e não para o creosoto, ele prescreve conferência de penetração por corte transversal e reagente de cor {{[10], pp. 48 e 53 a 55}}. Ou seja, no produto de retenção mais alta do manual, a verificação associada é a aparência, e um produto que não admite conferência de dose em campo não permite controle de dose em campo. Não é preciso medir penetração de creosoto para chegar a essa conclusão; a prescrição do próprio manual a entrega.
 
 Liese registra o motivo do abandono do produto, com o manuseio desagradável e os efeitos ambientais {{[7], p. 3}}. E a nota técnica do IEMA-ES classifica o óleo creosoto como extremamente tóxico, classe I, e desaconselha o uso em residência {{[15], p. 5}}.
 
@@ -158,7 +158,7 @@ O CCA é o preservante que domina o volume da indústria brasileira de madeira, 
 
 Mourão de CCA enterrado elevou o arsênio do solo em 129,2% e ficou 32,3% acima do valor máximo de investigação agrícola da CONAMA 420/2009, com perda de 55,0% do arsênio na madeira em 880 dias de campo {{[19], pp. 7 e 8}}.
 
-Cinza de madeira tratada com CCA, lixiviada com água ultrapura, entregou 59,45 mg/L de arsênio e 54,28 mg/L de cromo, contra 0,70 e 0,30 mg/L da mesma queima com madeira não tratada {{{[20], p. 43}}. A obra não compara esses valores com a NBR 10004 nem com a CONAMA, e a ficha registra que dizer "excede o limite" é acréscimo de quem lê. O que ela mede é o que sai da cinza em contato com água, e é o suficiente para o alerta.
+Cinza de madeira tratada com CCA, lixiviada com água ultrapura, entregou 59,45 mg/L de arsênio e 54,28 mg/L de cromo, contra 0,70 e 0,30 mg/L da mesma queima com madeira não tratada {{[20], p. 43}}. A obra não compara esses valores com a NBR 10004 nem com a CONAMA, e a ficha registra que dizer "excede o limite" é acréscimo de quem lê. O que ela mede é o que sai da cinza em contato com água, e é o suficiente para o alerta.
 
 Resíduo de madeira tratada com CCA e CCB, classificado pela NBR 10004, liberou fluoreto entre 24 e 27 mg/L contra limite de 1,5 mg/L {{[21], p. 2}}. Aqui a comparação com limite existe, e é feita pela própria obra.
 
@@ -174,11 +174,11 @@ A literatura de madeira já respondeu a parte ambiental, e a resposta é negativ
 
 Contra o que comparar, o conjunto oferece três ordens de número que não são a mesma coisa, e é aí que a maior parte da confusão acontece.
 
-A água de consumo tem valor de referência. A OMS fixa 2,4 mg/L para boro {{{[22], p. 22}} e 2 mg/L para cobre {{{[23], p. 2}}, o segundo condicionado à homeostase normal do cobre, e a ficha de 2022 não imprime NOAEL nem fator de incerteza. A CONAMA 357 fixa, para classe 1, boro total em 0,5 mg/L e cobre dissolvido em 0,009 mg/L {{{[24], p. 1}}.
+A água de consumo tem valor de referência. A OMS fixa 2,4 mg/L para boro {{[22], p. 22}} e 2 mg/L para cobre {{[23], p. 2}}, o segundo condicionado à homeostase normal do cobre, e a ficha de 2022 não imprime NOAEL nem fator de incerteza. A CONAMA 357 fixa, para classe 1, boro total em 0,5 mg/L e cobre dissolvido em 0,009 mg/L {{[24], p. 1}}.
 
-O lançamento em corpo receptor tem outro valor, e a distância entre os dois é o que mais surpreende quem lê a norma. A mesma resolução admite 5,0 mg/L de boro e 1,0 mg/L de cobre no lançamento, contra 0,5 e 0,009 mg/L na classe 1 {{{[24], p. 1}}. O capítulo de lançamento do exemplar custodiado está revogado pela Resolução 430/2011, e o texto registra isso porque muda a leitura da tabela.
+O lançamento em corpo receptor tem outro valor, e a distância entre os dois é o que mais surpreende quem lê a norma. A mesma resolução admite 5,0 mg/L de boro e 1,0 mg/L de cobre no lançamento, contra 0,5 e 0,009 mg/L na classe 1 {{[24], p. 1}}. O capítulo de lançamento do exemplar custodiado está revogado pela Resolução 430/2011, e o texto registra isso porque muda a leitura da tabela.
 
-O lixiviado de madeira tratada não tem limite próprio no conjunto. A reavaliação do cobre pela EPA, em 2009, reconhece tratamento de madeira como categoria de uso e não avalia retenção nem eficácia, adiando a análise {{{[25], p. 2}}. E o perfil toxicológico do boro do ATSDR traz três valores de referência derivados e três explicitamente não derivados por falta de dado {{{[26], p. 5}}.
+O lixiviado de madeira tratada não tem limite próprio no conjunto. A reavaliação do cobre pela EPA, em 2009, reconhece tratamento de madeira como categoria de uso e não avalia retenção nem eficácia, adiando a análise {{[25], p. 2}}. E o perfil toxicológico do boro do ATSDR traz três valores de referência derivados e três explicitamente não derivados por falta de dado {{[26], p. 5}}.
 
 A consequência é metodológica e vale para todo o texto. Valor de água de consumo não vira limite de lixiviado, e limite de lançamento não mede o que sai de uma pilha de apara. Quem quiser afirmar que um lixiviado de tratamento de bambu está acima do permitido não encontra, no conjunto, a norma que fixe esse permitido.
 
@@ -188,13 +188,13 @@ A consequência é metodológica e vale para todo o texto. Valor de água de con
 
 Se o preço ambiental do tratamento químico é o problema, a pergunta seguinte é o que existe no lugar. O conjunto tem quatro respostas, e nenhuma delas é gratuita.
 
-O tratamento térmico em *Dendrocalamus asper* a 175 e 200 °C por 30 e 60 min, em vapor e em óleo de fritura usado, encontrou ótimo em 175 °C por 30 min {{{[12], p. 10}}. A retração caiu de 4,03% para cerca de 2,2% e o inchamento de 8,54% para algo entre 4,68% e 5,80%. A resistência à flexão foi de 125,20 MPa para 85,81 MPa no vapor e 136,26 MPa no óleo. A perda de massa do tratamento não está no artigo, e não há ensaio biológico.
+O tratamento térmico em *Dendrocalamus asper* a 175 e 200 °C por 30 e 60 min, em vapor e em óleo de fritura usado, encontrou ótimo em 175 °C por 30 min {{[12], p. 10}}. A retração caiu de 4,03% para cerca de 2,2% e o inchamento de 8,54% para algo entre 4,68% e 5,80%. A resistência à flexão foi de 125,20 MPa para 85,81 MPa no vapor e 136,26 MPa no óleo. A perda de massa do tratamento não está no artigo, e não há ensaio biológico.
 
-O segundo artigo térmico mede o que o primeiro não mediu. Com dois fungos e 16 semanas, o limiar de 10% de perda de massa é atingido a partir de 160 °C por 90 min em *Bambusa spinosa*, e em 180 °C a podridão parda avança em *D. asper* {{{[2], p. 4}}. O custo aparece no mesmo trabalho, com queda de 56% na resistência à flexão no tratamento mais severo.
+O segundo artigo térmico mede o que o primeiro não mediu. Com dois fungos e 16 semanas, o limiar de 10% de perda de massa é atingido a partir de 160 °C por 90 min em *Bambusa spinosa*, e em 180 °C a podridão parda avança em *D. asper* {{[2], p. 4}}. O custo aparece no mesmo trabalho, com queda de 56% na resistência à flexão no tratamento mais severo.
 
 O revestimento de óleo de tungue com zircônia protege superfície e não trata colmo {{[27], p. 2}}. A massa residual a 300 °C vai de 72,6% para 26,7% na amostra nua e de 43,1% para 79,7% com a formulação de 0,6 g/ml, e a obra não mede absorção de água, fungo nem resistência após exposição.
 
-A secagem por micro-ondas a vácuo levou 12 h para ir de 67,1% a 14,5% de umidade, contra 288 h da estufa convencional, com 4,4%/h contra 0,18%/h {{{[28], p. 2}}. Os defeitos aparecem como escore e porcentagem, e a base do colmo se comporta pior que o topo. A própria obra considera a rota combinada antieconômica.
+A secagem por micro-ondas a vácuo levou 12 h para ir de 67,1% a 14,5% de umidade, contra 288 h da estufa convencional, com 4,4%/h contra 0,18%/h {{[28], p. 2}}. Os defeitos aparecem como escore e porcentagem, e a base do colmo se comporta pior que o topo. A própria obra considera a rota combinada antieconômica.
 
 Nenhuma dessas rotas é tratamento de preservação no sentido do restante do texto, e o registro é necessário para que não se leiam como substitutas equivalentes. Elas respondem a outro problema, estabilidade dimensional, secagem, superfície.
 
@@ -202,7 +202,7 @@ Nenhuma dessas rotas é tratamento de preservação no sentido do restante do te
 
 O conjunto tem instrumento consolidado para laboratório. O EN 113 com *Coniophora puteana*, *Gloeophyllum trabeum* e *Trametes versicolor* por 16 semanas, classificado em classes de resistência, aparece em duas obras {{[1], p. 7}}; {{[2], p. 4}}.
 
-Durabilidade em serviço de bambu tratado não existe no conjunto, e as obras dizem isso com essas palavras. A tese de Gauss registra o campo como atividade futura, com exposição prevista de 18 a 24 meses {{[3], p. 254}}. A dissertação de Silva conclui que 20 semanas de ensaio não permitem inferir durabilidade do tratamento com ácido pirolenhoso {{[4], p. 95}}. A revisão do KFRI declara que a literatura é de bancada e recorre a valores de retenção de madeira {{{[11], p. 3}}.
+Durabilidade em serviço de bambu tratado não existe no conjunto, e as obras dizem isso com essas palavras. A tese de Gauss registra o campo como atividade futura, com exposição prevista de 18 a 24 meses {{[3], p. 254}}. A dissertação de Silva conclui que 20 semanas de ensaio não permitem inferir durabilidade do tratamento com ácido pirolenhoso {{[4], p. 95}}. A revisão do KFRI declara que a literatura é de bancada e recorre a valores de retenção de madeira {{[11], p. 3}}.
 
 Também não existe norma de tratamento de bambu no conjunto. A revisão sistemática de Adier lista 25 normas, separadas em bambu, madeira, compósito, fibra e código nacional, e nenhuma delas é norma de tratamento ou preservação {{[29], p. 4}}. A lista de tratamentos que ela reúne é bibliográfica. A obra cita as fontes de cada método e não as submete a verificação própria.
 
@@ -212,7 +212,7 @@ O que isso significa para a tese é direto. Um produto químico cujo efeito não
 
 O argumento seria mais fraco se não houvesse como testá-lo, e há. O conjunto mostra os instrumentos, cada um em uma obra diferente.
 
-O ensaio de lixiviação com prazo e com medição de perda de ação fungicida, como a tese de Gauss fez {{[3], p. 202}}. O ensaio de cemitério com prazo, como a revisão do KFRI cita {{{[11], p. 3}}. A medição de retenção com penetração declarada lado a lado, como o ensaio de Khatun e colaboradores fez {{[5], pp. 2, 3 e 7}}. E a análise de ciclo de vida com fronteira declarada, como a do Acre fez {{[6], p. 4}}.
+O ensaio de lixiviação com prazo e com medição de perda de ação fungicida, como a tese de Gauss fez {{[3], p. 202}}. O ensaio de cemitério com prazo, como a revisão do KFRI cita {{[11], p. 3}}. A medição de retenção com penetração declarada lado a lado, como o ensaio de Khatun e colaboradores fez {{[5], pp. 2, 3 e 7}}. E a análise de ciclo de vida com fronteira declarada, como a do Acre fez {{[6], p. 4}}.
 
 O que falta é juntar as quatro coisas num mesmo sistema. Nenhuma obra do conjunto mede, para a mesma peça, retenção efetiva, lixiviação em campo, durabilidade em serviço e carga ambiental do resíduo gerado. Cada uma mede um pedaço, e é por isso que a conta pode ser montada por soma de documentos, mas não pode ser fechada por um único ensaio.
 
@@ -243,6 +243,164 @@ Quinta, comparação entre tratamentos na mesma unidade funcional, que permita e
 Sexta, relação entre composição do colmo e tratabilidade ao longo da vida da planta. O artigo sobre *Bambusa bambos* mede holocelulose de 61,6% a 70,5%, lignina de 22,5% a 27,6% e aumento de 228% nos extrativos da primeira para a terceira idade, com idade significativa e altura não significativa {{[30], p. 1}}. A ligação disso com ataque biológico é sugerida e não medida.
 
 Sétima, e é a que mais custa a quem trabalha com bambu, a conversão de classe de ensaio em vida útil por situação de uso. Nenhuma obra do conjunto diz quantos anos dura, sob cobertura, uma peça que atingiu classe I no EN 113.
+
+## Parte 7 — Glossário
+
+Esta parte existe para quem chega sem química, sem direito e sem tempo. Ela explica, em ordem, os elementos e os produtos que o texto nomeia, cada número de concentração traduzido em algo visível, as normas que aparecem no corpo do documento, e as siglas que o leitor vai encontrar em qualquer laudo. Quem já conhece a matéria pode usar a parte como conferência: cada item diz de onde vem e o que não resolve.
+
+Antes do conteúdo, dois avisos de método, porque eles valem para todas as contas desta parte.
+
+O primeiro é que **norma não é a mesma coisa que medição**. Uma norma fixa um limite; um estudo mede uma concentração. Comparar as duas exige que as duas estejam na mesma matriz, isto é, no mesmo material: água com água, solo com solo, resíduo com resíduo. Quase toda confusão que este glossário tenta desfazer nasce de uma comparação entre matrizes diferentes.
+
+O segundo é que **o texto inteiro desta parte tem fonte**. Os elementos vêm das fichas da frente, as normas vêm da rodada A, B e C, que custodiou o texto integral de nove instrumentos, e as contas foram refeitas em máquina antes de entrar. O que não tem fonte aparece marcado como não disponível, e não aparece inventado.
+
+### 7.1 Os elementos e os produtos químicos
+
+#### Boro
+
+O boro é um elemento químico que nunca aparece sozinho na natureza. Ele se combina com oxigênio e forma ácido bórico ou sais chamados boratos, e é com esses compostos que a indústria trabalha. Por isso o mercado cota o produto por teor de **óxido bórico (B₂O₃)** e não por boro puro, e por isso uma mesma dose pode ter números diferentes conforme a unidade usada.
+
+Quatro minerais respondem por cerca de 90% de todo o boro usado pela indústria, segundo o levantamento anual do serviço geológico dos Estados Unidos: colemanita, kernita, tincal e ulexita {{[31], p. 1}}. O mesmo levantamento registra que mais de três quartos do consumo mundial vai para cerâmica, detergente, fertilizante e vidro, e não para preservar madeira.
+
+De onde vem, com número. A **Turquia** produziu 1.500 mil toneladas de boratos refinados em 2025 e detém 950.000 mil toneladas de reservas, o maior bloco do mundo. O **Chile** produziu 300 mil toneladas de ulexita e a **Bolívia**, 380 mil toneladas da mesma forma mineral. Rússia aparece com datolita, China com equivalente de óxido bórico, Peru com borato bruto, e Argentina com minério bruto {{[31], p. 1}}.
+
+O detalhe que importa para a leitura correta: **o próprio serviço geológico não calcula o total mundial**, porque cada país reporta uma forma diferente de boro, e os números não se somam. Quem apresenta um total mundial de boro está somando minério bruto com ulexita e com equivalente de óxido, e erra por construção.
+
+E o detalhe que interessa à frente parlamentar: o boro aparece nas **mesmas salmouras** de onde se extrai o lítio nos salares andinos, mas a produção dominante de boro do mundo é mineral, não salmoura de lítio. Uma inspeção oficial em 33 salares da bacia de Qaidam, na China, tratou o problema como água e salmoura e citou lítio uma vez; a palavra boro não aparece no corpo do documento {{[32], p. 1}}. A fiscalização segue o produto licenciado, e o boro não é sujeito ali.
+
+Para que serve no tratamento: o boro é o preservante mais usado em peça sob cobertura, pela razão que Liese deu em 1986, porque ele se move bem pela umidade dentro do colmo. O problema é a mesma propriedade: o que entra pela água sai pela água.
+
+O que ele causa no ambiente, com o número que traduz. O boro tem valor de referência em água de consumo de 2,4 mg/L {{[22], p. 22}} e de 0,5 mg/L em água doce de classe 1 {{[12], p. 7}}. Para lançamento em corpo receptor, o padrão é 5,0 mg/L, com a condição escrita de que **não se aplica ao lançamento em águas salinas** {{[33], p. 4}}. Em solo, a norma que fixa valores orientadores não dá valor de boro: só água subterrânea, 500 µg/L {{[34], Anexo II, p. 14}}.
+
+#### Cobre
+
+O cobre é um metal e um nutriente: o organismo humano precisa dele em quantidade mínima. Isso muda a leitura do risco, porque o problema do cobre não é o mesmo do arsênio. O que a norma brasileira regula é a concentração acima da qual o nutriente se torna tóxico para o ambiente e para organismos aquáticos.
+
+De onde vem, com a conta que o texto exige. A produção mundial de cobre de mina em 2025 ficou na casa das **23 milhões de toneladas**. O **Chile** responde por cerca de 23% e o **Peru** por algo próximo de 19%, e o Brasil é produtor relevante com exportação de concentrado. Esse último número **não está confirmado nesta pesquisa**: a fonte consultada é um consolidado de dados de comércio, e o percentual brasileiro precisa ser conferido contra a publicação original do serviço geológico antes de aparecer em qualquer peça. A ficha registra a pendência em vez de assumir o número.
+
+Para que serve no tratamento: o cobre entra como sal ou como composto de azol, e é o segundo grande grupo de preservante depois do boro, porque ataca fungo e inseto com eficácia maior. A revisão escrita para engenheiro estrutural recomenda cobre azol e declara que o percentual de retenção ainda precisa ser determinado {{[14], p. 1}}.
+
+O que ele causa no ambiente, com a distância entre as duas réguas. O cobre tem 2 mg/L de referência em água de consumo {{[23], p. 2}}, 0,009 mg/L em água doce de classe 1 {{[12], p. 7}} e 1,0 mg/L no padrão de lançamento {{[33], p. 4}}. Em solo, o valor de prevenção é 60 mg/kg e o de investigação agrícola, 200 mg/kg {{[34], Anexo II, p. 14}}.
+
+A distância entre 1,0 mg/L no cano e 0,009 mg/L no rio é de mais de cem vezes, e é o dado que mais desmente a intuição. A norma admite na descarga cem vezes o que admite na água, e o que fecha essa diferença é a diluição no corpo receptor, não a norma.
+
+#### Arsênio
+
+O arsênio é o elemento que este texto trata como alerta, e não como alternativa. Ele não é preservante: ele é componente do arseniato de cobre cromatado, o CCA, que foi o preservante de madeira mais usado no mundo e ainda responde por 80% do volume da indústria brasileira de madeira {{[15], p. 5}}.
+
+O que ele causa no ambiente está medido em três estudos, todos de madeira. Mourão de CCA enterrado elevou o arsênio do solo em 129,2% e ficou 32,3% acima do valor máximo de investigação agrícola da CONAMA 420/2009, com perda de 55,0% do arsênio da madeira em 880 dias de campo {{[19], pp. 7 e 8}}. Cinza de madeira tratada com CCA, lixiviada com água ultrapura, entregou 59,45 mg/L de arsênio {{[20], p. 43}}. E resíduo de madeira tratada com CCA e CCB liberou fluoreto entre 24 e 27 mg/L contra limite de 1,5 mg/L {{[21], p. 2}}.
+
+Os valores de referência, para que a comparação seja possível. Em água de consumo, 0,01 mg/L {{[24], p. 7}}. Em água doce de classe 1, 0,01 mg/L. Em lançamento, 0,5 mg/L {{[33], p. 4}}. Em solo, 15 mg/kg de referência, 35 de prevenção, 55 de investigação agrícola e 150 de investigação industrial {{[34], Anexo II, p. 14}}.
+
+Uma precisão de honestidade, e ela vale para toda a parte 4 do documento. Aqueles três estudos medem **madeira**, não bambu. A transposição é analogia declarada, e o que os números autorizam é o alerta sobre o resíduo, não a sentença sobre o bambu.
+
+#### Cromo
+
+O cromo é o terceiro componente do CCA, e ele tem duas caras que a norma separa e a leitura apressada junta. O **cromo trivalente** é nutriente e aparece em suplemento; o **cromo hexavalente** é cancerígeno por inalação. A literatura técnica mede cromo total, e o total soma as duas formas.
+
+Aqui está o erro de leitura mais comum desta frente. A CONAMA 357 fixa **cromo total** em 0,05 mg/L para água doce de classe 1 {{[12], p. 7}}. A CONAMA 430 fixa **cromo hexavalente** em 0,1 mg/L e **trivalente** em 1,0 mg/L no lançamento {{[33], p. 4}}. Comparar o cromo total de um estudo com o valor de hexavalente da 430 mistura duas grandezas, e o resultado pode errar por uma ordem de grandeza para qualquer lado.
+
+Em solo, o valor de prevenção é 75 mg/kg e o de investigação agrícola, 300 mg/kg {{[34], Anexo II, p. 14}}. O lixiviado de cinza de CCA medido por Scussel entregou 54,28 mg/L de cromo {{[20], p. 43}}.
+
+#### Fluoreto
+
+O fluoreto é o quarto elemento que aparece nos estudos de resíduo de madeira tratada, e o único que tem comparação com limite feita pela própria obra que o mediu. Resíduo de madeira tratada com CCA e CCB, classificado pela NBR 10004, liberou entre 24 e 27 mg/L contra limite de 1,5 mg/L {{[21], p. 2}}. O padrão de lançamento da CONAMA 430 admite 10,0 mg/L de fluoreto total {{[33], p. 5}}.
+
+Isso significa que o mesmo resíduo, comparado ao padrão de lançamento, estaria acima do limite, e comparado ao limite de classificação de resíduo, também. É o único caso do conjunto em que a comparação com limite não é acréscimo de quem lê.
+
+#### Creosoto
+
+O creosoto é um destilado de alcatrão de hulha, líquido escuro e viscoso, e é o preservante de maior retenção que o manual indiano admite: 50 a 100 kg/m³ para peça exposta e em contato com solo, com banho a 90 °C por 2 a 3 horas {{[10], pp. 40 e 57}}.
+
+O ponto que decide o uso é a conferência. O mesmo manual restringe o creosoto por acabamento, cor e odor {{[10], p. 30}}, e prescreve conferência de penetração por corte transversal e reagente de cor **para os sais hidrossolúveis**, não para o creosoto {{[10], pp. 48 e 53 a 55}}. Ou seja: no produto de retenção mais alta do manual, a verificação associada é a aparência. Um produto que não admite conferência de dose em campo não permite controle de dose em campo, e não é preciso medir penetração de creosoto para chegar a essa conclusão.
+
+Liese registrou o motivo do abandono, com o manuseio desagradável e os efeitos ambientais {{[7], p. 3}}, e a nota técnica do IEMA-ES classifica o óleo creosoto como extremamente tóxico, classe I, e desaconselha o uso em residência {{[15], p. 5}}.
+
+#### CCA, CCB e os demais sais
+
+**CCA** é arseniato de cobre cromatado: cobre, cromo e arsênio na mesma formulação. Responde por 80% do volume de preservante usado na indústria brasileira de madeira {{[15], p. 5}}. No Brasil, o produto é registrado no Ibama sob a Portaria 240/2019 e a Lei 10.357/2001, com autorização de 120 dias e vedação de contato com alimentos.
+
+**CCB** é borato de cobre cromatado, sem arsênio, e responde por parte dos 15,0% que a nota técnica soma com lindane e tribromofenato de sódio {{[15], p. 5}}. A tese de Gauss mediu CCB em autoclave full-cell em varas roliças, com 7,2 kg/m³ de retenção {{[3], pp. 111 e 120}}.
+
+**Lindane** é inseticida organoclorado, **tribromofenato de sódio** é fungicida, e **clorpirifós** é inseticida organofosforado citado na revisão de Kaminski entre os preservantes de eficácia limitada ou inadequada por risco à saúde {{[14], p. 1}}.
+
+**DOT** é o octaborato dissódico tetrahidratado, a forma de boro mais usada em tratamento por imersão. A tese de Gauss mediu 2,2 kg/m³ em varas roliças por imersão {{[3], pp. 111 e 120}} e cerca de 15 a 22 kg/m³ em tiras por vácuo-pressão {{[3], p. 89}}.
+
+### 7.2 A conta que traduz concentração em coisa visível
+
+Uma piscina olímpica tem 50 metros de comprimento, 25 de largura e 2 de profundidade, o que dá 2.500 metros cúbicos, ou **2.500.000 litros**. Um balde comum de construção tem 20 litros, então a piscina inteira equivale a **125.000 baldes**.
+
+A conta que interessa é **quanto de um lixiviado bastaria para levar a piscina inteira ao limite da norma**, e não quantos baldes cabem nela. A regra é simples: divida o limite pela concentração medida, e multiplique pelo volume da piscina.
+
+**Arsênio, 59,45 mg/L, contra o limite de água de consumo de 0,01 mg/L.** A concentração medida é 5.945 vezes o limite. Isso significa que **0,42 litro**, menos de meio litro do lixiviado de cinza, levaria 2,5 milhões de litros de água ao limite de arsênio. Lido ao contrário, e é a leitura que o artesão entende de imediato: um único balde de 20 litros exigiria 118.900 litros para ser diluído até o limite, e 118.900 litros são **quase 48 piscinas olímpicas** de água limpa para diluir um balde.
+
+**Cromo, 54,28 mg/L, contra 0,05 mg/L de cromo total em água doce de classe 1.** A concentração é 1.086 vezes o limite. **2.303 litros**, pouco mais de dois mil litros, levariam a piscina inteira ao limite, e um balde de 20 litros exigiria 21.712 litros, ou **quase 9 piscinas**.
+
+**Fluoreto, 27 mg/L, contra 1,5 mg/L de limite de classificação de resíduo.** A concentração é 18 vezes o limite. **139 mil litros** levariam a piscina ao limite, e um balde exigiria 360 litros, o equivalente a **18 baldes de água limpa para cada balde de resíduo**.
+
+**Cobre, 1,0 mg/L de padrão de lançamento, contra 0,009 mg/L de água doce de classe 1.** A distância entre as duas réguas é de 111 vezes. **22.500 litros** de água de classe 1 diluiriam um litro de efluente no limite de lançamento até o limite de classe, e um balde de 20 litros exigiria 2.222 litros, ou **111 baldes**.
+
+**Boro, 5,0 mg/L de lançamento, contra 0,5 mg/L de água doce de classe 1.** A distância é de 10 vezes, e o padrão **não vale em água salina**. Aqui a leitura inverte a intuição: o limite de água de consumo para boro, 2,4 mg/L, é **maior** que o limite de água doce de classe 1, 0,5 mg/L. Quem compara lixiviado com água de consumo usa uma régua quase cinco vezes mais frouxa que a régua do rio.
+
+**Arsênio no solo, 46,3 mg/kg sob mourão tratado, contra 30 mg/kg do valor de investigação agrícola.** O solo ficou 54% acima do limite, e foi o próprio estudo que comparou {{[19], p. 8}}.
+
+**O que essas contas provam, e o que elas não provam.** Elas provam uma condição: que aquele lixiviado, naquela concentração, não é compatível com o limite se for diluído num volume de água doce de determinada ordem. Elas **não provam** que o descarte real acontece assim, nem que exista corpo de água de 2.500 metros cúbicos recebendo o lixiviado de uma oficina. Diluir não é estratégia de descarte, e a conta existe para mostrar a ordem de grandeza, não para simular o descarte real.
+
+### 7.3 As normas que aparecem no documento
+
+Cada item diz o que a norma é, quem editou, quando, o que mede, para que serve e o que não resolve.
+
+**CONAMA 357/2005.** Resolução do Conselho Nacional do Meio Ambiente, de 17 de março de 2005, publicada no Diário Oficial de 18/03/2005. Classifica os corpos de água superficiais por classe de uso e fixa, para cada classe, o valor máximo de cada substância. Para água doce de classe 1, boro total 0,5 mg/L, cobre dissolvido 0,009 mg/L, arsênio total 0,01 mg/L e cromo total 0,05 mg/L {{[12], p. 7}}. Foi alterada pela 410/2009 e pela 430/2011, e é a 430 que hoje rege o lançamento. **Serve** para dizer qual água é de que qualidade. **Não resolve** lixiviado de produto, resíduo sólido nem solo.
+
+**CONAMA 430/2011.** Resolução do Conama de 13 de maio de 2011, que altera e complementa a 357 e passa a reger o lançamento de efluente em corpo receptor. Fixa arsênio total 0,5 mg/L, boro total 5,0 mg/L (com a ressalva de não se aplicar a águas salinas), cobre dissolvido 1,0 mg/L, cromo hexavalente 0,1 mg/L, cromo trivalente 1,0 mg/L e fluoreto total 10,0 mg/L {{[33], pp. 4 e 5}}. **Serve** para dizer o que pode sair pelo cano. **Não resolve** descarte em solo, em pátio ou em compostagem.
+
+**CONAMA 420/2009.** Resolução do Conama de 28 de dezembro de 2009, publicada no Diário Oficial de 30/12/2009. Fixa os valores orientadores de qualidade do solo em três degraus: referência de qualidade, prevenção e investigação, este último separado por cenário de uso, agrícola, residencial e industrial {{[34], Anexo II, p. 14}}. **Serve** para dizer se um solo está contaminado. **Não resolve** lixiviado líquido, e não dá valor de solo para boro.
+
+**NBR 10004:2004.** Norma brasileira da ABNT que classifica resíduo sólido em classe I perigoso, classe II A não inerte e classe II B inerte, por dois caminhos: a listagem de origem e processo, nos anexos, ou o ensaio de lixiviação e solubilização {{[35], p. 3}}. **Serve** para dizer se a apara tratada pode ir para o lixo comum. **Não resolve** destinação, que é da Política Nacional de Resíduos Sólidos.
+
+**NBR 16143:2024.** Norma brasileira da ABNT, edição de outubro de 2024, que estabelece um sistema de categorias de uso para madeira tratada. **O texto é pago e não foi adquirido nesta pesquisa**, por decisão de trabalhar apenas com material público. O que se sabe dela vem do resumo público do catálogo, que declara o objetivo e o histórico de edições, e **não publica a tabela de categorias**. **Serve** como referência de que existe sistema de categorias no Brasil. **Não resolve** o número de retenção por categoria, que permanece inacessível sem compra.
+
+**Portaria Interministerial 292/1989.** Portaria dos Ministérios da Fazenda, da Saúde e do Interior, de 28 de abril de 1989. Cria o registro obrigatório de indústria, produto e usina de preservação de madeira no Ibama, e obriga a usina a relatório semestral com volume tratado, produto e concentração {{[36], pp. 2 e 3}}. Exige, para registrar o produto, comprovação de eficiência preservativa. **E tem uma brecha escrita no artigo 4º:** não estão sujeitos a registro os preservativos destinados à experimentação e ao uso domissanitário. **Não resolve** dose, retenção nem limite ambiental.
+
+**IN Ibama 5/1992.** Instrução Normativa publicada no Diário Oficial de 21/10/1992, página 60, que disciplina como se cumpre a Portaria 292. Define indústria, usina (em três formas) e **usuário como empresa** {{[37], p. 60}}. **Serve** para responder quem é obrigado a registrar. **Não resolve** o caso da pessoa física e da oficina familiar, que a definição não alcança.
+
+**Lei 10.357/2001 e Decreto 4.262/2002.** A lei de 27 de dezembro de 2001 sujeita a controle os produtos químicos que possam servir de insumo à elaboração de entorpecentes, e o decreto de 2002 dá à Polícia Federal a execução desse controle {{[21], p. 1; [22], art. 1º}}. **Serve** para o controle de produto químico. **Não é** o regime de preservante de madeira, que é ambiental, e essa distinção é o erro de atribuição mais comum nesta matéria.
+
+**Lista de produtos químicos controlados.** Anexo I publicado pela Polícia Federal, com base na Lei 10.357 e no Decreto 4.262. Entre os quatro elementos do tratamento de madeira, arsênio, cobre, cromo e creosoto não figuram, e as duas ocorrências de boro são borohidreto e cianoborohidreto de sódio, reagentes de síntese {{[38], Lista I, p. 1}}. **Serve** para dizer o que exige cadastro na PF. **Não resolve** segurança: ausência numa lista de precursores não é atestado de segurança.
+
+**EN 113.** Norma europeia de ensaio de resistência de madeira a fungo de podridão, com classificação por perda de massa, usada em duas obras do conjunto. **Serve** para comparar desempenho em bancada. **Não resolve** durabilidade em serviço.
+
+**ISO 14040 e 14044.** Normas da Organização Internacional de Normalização que estruturam a avaliação de ciclo de vida. **Servem** para declarar método. **Não resolvem** a qualidade do inventário.
+
+**Diretrizes da OMS para água de consumo.** Documentos de referência da Organização Mundial da Saúde, que fixam valores de água potável, como 2,4 mg/L para boro e 2 mg/L para cobre. **Serve** para água de consumo. **Não resolve** lixiviado de madeira tratada, que é matriz diferente.
+
+### 7.4 Siglas e ofícios
+
+**ACV** é avaliação de ciclo de vida, método que estima impacto ambiental de um produto somando as etapas da cadeia. Quando o texto diz que 93% do impacto estimado é toxicidade carcinogênica, está falando de um indicador de modelo, não de medição de contaminação.
+
+**BAE** é equivalente de ácido bórico, forma de expressar retenção de boro. **B₂O₃** é óxido bórico, a unidade em que o mercado cota boro.
+
+**CTF** é Cadastro Técnico Federal, registro obrigatório de atividade potencialmente poluidora no Ibama. **Siscomex** é o sistema de comércio exterior. **TTPA** é a taxa de manutenção desse registro.
+
+**IEMA-ES** é o Instituto Estadual de Meio Ambiente e Recursos Hídricos do Espírito Santo. **Embrapa** é a Empresa Brasileira de Pesquisa Agropecuária. **INBAR** é a organização internacional do bambu e do rattan. **KFRI** é o Instituto de Pesquisa Florestal do Querala, na Índia. **NMBA** é a Missão Nacional do Bambu, programa indiano. **IUFRO** é a união internacional de organizações de pesquisa florestal.
+
+**NOAEL** é o maior nível de dose sem efeito adverso observado, e **TDI** é a ingestão diária tolerável. Os dois são medidas de toxicologia, e nenhum dos dois é limite de efluente.
+
+**MEV** é microscopia eletrônica de varredura, e **FTIR** é espectroscopia de infravermelho por transformada de Fourier, duas técnicas de caracterização de material. **TAPPI** é a associação técnica da indústria de celulose e papel.
+
+**ReCiPe 2016**, **SimaPro** e **Ecoinvent** são, respectivamente, um método de avaliação de impacto, um software e uma base de dados de inventário, todos usados em análise de ciclo de vida.
+
+### 7.5 O que o glossário não explica, e por que
+
+Três coisas ficaram fora, e o leitor merece saber.
+
+A primeira é a **tabela de categorias de uso da NBR 16143**, que o resumo público não publica, e sem compra não há o que explicar.
+
+A segunda é o **percentual brasileiro da produção mundial de cobre**, que a fonte consultada não confirma e que a pesquisa não vai assumir.
+
+A terceira é o **valor de solo para boro**, que a norma brasileira não fixa para nenhum cenário, e a ausência é a informação.
+
+O glossário explica o que está custodiado. O que não está, ele nomeia.
 
 ## Referências
 
@@ -308,6 +466,22 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [30] HOSSAIN, M. J.; GHOSH, R. K.; DAS, A. K.; MARYANA, R.; SUDIYANI, Y.; NATHA, S. C. et al. *Chemical composition and solubility properties of *Bambusa bambos* at different ages and height positions*. Advances in Bamboo Science, v. 6, art. 100062, 2024. DOI 10.1016/j.bamboo.2024.100062. **Limite da fonte:** Não mede amido nem açúcar como teor, e não separa celulose de hemicelulose. A ligação com ataque biológico é sugerida e não medida. Ficha: `ficha-hossain-2024-composicao-idade.md`.
 
+[31] BRIOCHE, A. S. *Mineral Commodity Summaries 2026 — Boron*. U.S. Geological Survey, 2026. 2 p. **Limite da fonte:** Resumo anual de commodity. Não calcula total mundial de boro, e não é avaliação toxicológica. Fonte custodiada: `USGS_MCS2026_Boron.pdf`.
+
+[32] MINISTRY OF ECOLOGY AND ENVIRONMENT (China). *Inspeção dos salares da bacia de Qaidam*. 2023. Documento oficial de fiscalização em HTML. **Limite da fonte:** Inspeção de água e salmoura por produto licenciado. A ausência da palavra boro no corpo é ausência de enquadramento, não atestado de ausência de impacto. Fonte custodiada: `MEE_2023_12_01_Qaidam_salares_inspecao.html`.
+
+[33] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 430, de 13 de maio de 2011*. Dispõe sobre condições e padrões de lançamento de efluentes e altera a Resolução 357/2005. **Limite da fonte:** Padrão de lançamento em corpo receptor. Não fixa lixiviado de produto, e o valor de boro não se aplica a água salina. Fonte custodiada: `BR_CONAMA_430_2011_Efluentes.pdf`.
+
+[34] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 420, de 28 de dezembro de 2009*. DOU nº 249, de 30/12/2009, p. 81-84. Valores orientadores de qualidade do solo; Anexo II com arsênio, cobre e cromo por cenário, e boro apenas em água subterrânea. **Limite da fonte:** fixa valor de solo e de água subterrânea. Não fixa lixiviado líquido nem classifica resíduo. Fonte custodiada: `BR_CONAMA_420_2009_Solo.pdf`; Anexo II lido por OCR a 300 dpi.')
+
+[35] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS., '*ABNT NBR 10004:2004 — Resíduos sólidos — Classificação*. 71 p. **Limite da fonte:** classifica em classe I, II A e II B por listagem ou por ensaio. Não fixa destinação nem limite de água. Fonte custodiada: `ABNT_NBR_10004_2004_suape.pdf`.')
+
+[36] BRASIL. Ministérios da Fazenda, da Saúde e do Interior., '*Portaria Interministerial nº 292, de 28 de abril de 1989*. **Limite da fonte:** cria o registro de indústria, produto e usina; dispensa de registro a experimentação e o uso domissanitário (art. 4º). Não fixa dose nem retenção. Fonte custodiada: `PI_292_1989_socioambiental.pdf`.')
+
+[37] INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS., '*Instrução Normativa nº 5, de 20 de outubro de 1992*. DOU seção I, 21/10/1992, p. 60. **Limite da fonte:** define indústria, usina e usuário (como empresa) e o procedimento de registro. Não alcança pessoa física. Fonte custodiada: `DOU_1992_p60.pdf`.')
+
+[38] POLÍCIA FEDERAL. *Anexo I — Lista de Produtos Químicos Controlados* (Lei 10.357/2001; Decreto 4.262/2002), com *IN DG/PF 338/2026*. **Limite da fonte:** define o que exige cadastro na PF. Ausência na lista não é atestado de segurança. Arsenio, cobre, cromo e creosoto não figuram. Fonte custodiada: `PF_listas_produtos_quimicos.pdf`.')
+
 ## Nota de autoria, assistência e responsabilidade
 
-Texto de Fabio F. Resck, com assistência de agente de IA na leitura das obras, na conferência de cada número e de cada página contra a fonte custodiada e na composição do quadro técnico que acompanha este documento. A tese, a seleção do que entra e a decisão sobre o que se afirma são do autor. A responsabilidade pela versão publicada permanece com o autor. Estado documental: em revisão, sem homologação. Nenhuma ficha do conjunto está homologada.
+Texto de Fabio F. Resck, com assistência de agente de IA na leitura das obras, na conferência de cada número e de cada página contra a fonte custodiada e na composição do quadro técnico que acompanha este documento. A tese, a seleção do que entra e a decisão sobre o que se afirma são do autor. A responsabilidade pela versão publicada permanece com o autor. Estado documental: em revisão, sem homologação. Nenhuma ficha do conjunto está homologada. Esta pesquisa trabalha apenas com material de acesso público; aquisição por via monetária está suspensa, e o que só existe atrás de paywall é citado pelo resumo, com a natureza da fonte declarada no lugar.

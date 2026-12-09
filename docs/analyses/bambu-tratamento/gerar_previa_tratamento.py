@@ -64,7 +64,7 @@ def junta(linhas):
     return out
 
 
-CIT = re.compile(r"\{\{\[(\d+)\](\s*,\s*((?:pp?\.\s*[\d,\se–\-\.]+?)(?:\s*a\s*\d+)?))?\s*\}\}")
+CIT = re.compile(r"\{\{\[(\d+)\](\s*,\s*([^{}]+?))?\s*\}\}")
 REF = {}
 
 
@@ -79,7 +79,12 @@ def md(md_txt, refs):
             num = int(m.group(1))
             pag = re.sub(r"\s+", " ", (m.group(3) or "").strip())
             autor, ano = refs.get(num, ("?", "?"))
-            return f' <span class="cit">({autor}, {ano}{(", " + pag) if pag else ""})</span>'
+            pag = re.sub(r"^\s*,\s*", "", pag)
+            if re.search(r"pp?\.\s*\d", pag):
+                return f' <span class="cit">({autor}, {ano}, {pag})</span>'
+            if pag:
+                return f' <span class="cit">({autor}, {ano}, ao que se refere {pag})</span>'
+            return f' <span class="cit">({autor}, {ano})</span>'
 
         return CIT.sub(rep, t).replace('<span class="cit"> ', '<span class="cit">')
 
@@ -158,15 +163,32 @@ def frontmatter(t):
     return d, t[fim + 4:].lstrip("\n")
 
 
+# Nome curto de instituição: o modo como o corpo do texto cita a obra.
+SIGLAS = {
+    "CONSELHO NACIONAL DO MEIO AMBIENTE": "Conama",
+    "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS": "Ibama",
+    "AGENCY FOR TOXIC SUBSTANCES AND DISEASE REGISTRY": "ATSDR",
+    "UNITED STATES ENVIRONMENTAL PROTECTION AGENCY": "EPA",
+    "WORLD HEALTH ORGANIZATION": "OMS",
+    "POLÍCIA FEDERAL": "PF",
+    "MINISTRY OF ECOLOGY AND ENVIRONMENT (CHINA)": "MEE",
+    "ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS": "ABNT",
+    "BRASIL": "Brasil",
+}
+
+
 def autores(bloco):
     partes = [b.strip() for b in bloco.split(";") if b.strip()]
     if not partes:
         return bloco.strip()
-    prim = partes[0]
+    prim = partes[0].strip()
+    chave = re.sub(r"\s+", " ", prim.split("*")[0]).strip(" .").upper()
+    chave = re.sub(r"\.\s*Minist[ée]rios.*$", "", chave)
+    for k, v in SIGLAS.items():
+        if chave.startswith(k):
+            return v
     nome = prim.split(",")[0].strip() if "," in prim else prim.split()[0]
-    nome = nome.strip(".").capitalize()
-    if len(nome.split()) > 4:
-        nome = nome.split()[0]
+    nome = nome.strip(".").capitalize() if "," not in prim else nome.split()[0].strip().capitalize()
     return nome + (" et al." if len(partes) > 1 else "")
 
 
