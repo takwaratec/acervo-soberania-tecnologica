@@ -4,7 +4,7 @@ tipo_documental: estado-da-arte
 titulo: "Tratamento químico do bambu: durabilidade, exposição e custo ambiental"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 4
+versao: 5
 data_revisao: 2026-12-09
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
@@ -254,6 +254,8 @@ O primeiro é que **norma não é a mesma coisa que medição**. Uma norma fixa 
 
 O segundo é que **o texto inteiro desta parte tem fonte**. Os elementos vêm das fichas da frente, as normas vêm da rodada A, B e C, que custodiou o texto integral de nove instrumentos, e as contas foram refeitas em máquina antes de entrar. O que não tem fonte aparece marcado como não disponível, e não aparece inventado.
 
+O terceiro aviso é sobre o que é pago. Esta pesquisa trabalha apenas com material de acesso público, e a aquisição por via monetária está suspensa. Um instrumento que só existe atrás de paywall entra por resumo, com a natureza da fonte declarada na ficha e repetida aqui. É o caso da NBR 16143:2024, cujo texto integral não foi adquirido. A citação pelo resumo é uma escolha de método, e a escolha fica escrita para que o leitor saiba o que está lendo.
+
 ### 7.1 Os elementos e os produtos químicos
 
 #### Boro
@@ -466,21 +468,21 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [30] HOSSAIN, M. J.; GHOSH, R. K.; DAS, A. K.; MARYANA, R.; SUDIYANI, Y.; NATHA, S. C. et al. *Chemical composition and solubility properties of *Bambusa bambos* at different ages and height positions*. Advances in Bamboo Science, v. 6, art. 100062, 2024. DOI 10.1016/j.bamboo.2024.100062. **Limite da fonte:** Não mede amido nem açúcar como teor, e não separa celulose de hemicelulose. A ligação com ataque biológico é sugerida e não medida. Ficha: `ficha-hossain-2024-composicao-idade.md`.
 
-[31] BRIOCHE, A. S. *Mineral Commodity Summaries 2026 — Boron*. U.S. Geological Survey, 2026. 2 p. **Limite da fonte:** Resumo anual de commodity. Não calcula total mundial de boro, e não é avaliação toxicológica. Fonte custodiada: `USGS_MCS2026_Boron.pdf`.
+[31] BRIOCHE, A. S. *Mineral Commodity Summaries 2026 — Boron*. U.S. Geological Survey, 2026. 2 p. **Limite da fonte:** Resumo anual de commodity. Não calcula total mundial de boro, e não é avaliação toxicológica. Fonte custodiada: `USGS_MCS2026_Boron.pdf`. Ficha: `fichas-normas/ficha-usgs-2026-boron-commodity-summary.md`.
 
-[32] MINISTRY OF ECOLOGY AND ENVIRONMENT (China). *Inspeção dos salares da bacia de Qaidam*. 2023. Documento oficial de fiscalização em HTML. **Limite da fonte:** Inspeção de água e salmoura por produto licenciado. A ausência da palavra boro no corpo é ausência de enquadramento, não atestado de ausência de impacto. Fonte custodiada: `MEE_2023_12_01_Qaidam_salares_inspecao.html`.
+[32] MINISTRY OF ECOLOGY AND ENVIRONMENT (China). *Inspeção dos salares da bacia de Qaidam*. 2023. Documento oficial de fiscalização em HTML. **Limite da fonte:** Inspeção de água e salmoura por produto licenciado. A ausência da palavra boro no corpo é ausência de enquadramento, não atestado de ausência de impacto. Fonte custodiada: `MEE_2023_12_01_Qaidam_salares_inspecao.html`. Ficha: `fichas-normas/ficha-mee-2023-qaidam-salares-inspecao.md`.
 
-[33] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 430, de 13 de maio de 2011*. Dispõe sobre condições e padrões de lançamento de efluentes e altera a Resolução 357/2005. **Limite da fonte:** Padrão de lançamento em corpo receptor. Não fixa lixiviado de produto, e o valor de boro não se aplica a água salina. Fonte custodiada: `BR_CONAMA_430_2011_Efluentes.pdf`.
+[33] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 430, de 13 de maio de 2011*. Dispõe sobre condições e padrões de lançamento de efluentes e altera a Resolução 357/2005. **Limite da fonte:** Padrão de lançamento em corpo receptor. Não fixa lixiviado de produto, e o valor de boro não se aplica a água salina. Fonte custodiada: `BR_CONAMA_430_2011_Efluentes.pdf`. Ficha: `fichas-normas/ficha-conama-430-2011-lancamento-efluentes.md`.
 
-[34] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 420, de 28 de dezembro de 2009*. DOU nº 249, de 30/12/2009, p. 81-84. Valores orientadores de qualidade do solo; Anexo II com arsênio, cobre e cromo por cenário, e boro apenas em água subterrânea. **Limite da fonte:** fixa valor de solo e de água subterrânea. Não fixa lixiviado líquido nem classifica resíduo. Fonte custodiada: `BR_CONAMA_420_2009_Solo.pdf`; Anexo II lido por OCR a 300 dpi.')
+[34] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 420, de 28 de dezembro de 2009*. DOU nº 249, de 30/12/2009, p. 81-84. Valores orientadores de qualidade do solo; Anexo II com arsênio, cobre e cromo por cenário, e boro apenas em água subterrânea. **Limite da fonte:** fixa valor de solo e de água subterrânea. Não fixa lixiviado líquido nem classifica resíduo. Fonte custodiada: `BR_CONAMA_420_2009_Solo.pdf`; Anexo II lido por OCR a 300 dpi.') Ficha: `fichas-normas/ficha-conama-420-2009-valores-solo.md`.
 
-[35] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS., '*ABNT NBR 10004:2004 — Resíduos sólidos — Classificação*. 71 p. **Limite da fonte:** classifica em classe I, II A e II B por listagem ou por ensaio. Não fixa destinação nem limite de água. Fonte custodiada: `ABNT_NBR_10004_2004_suape.pdf`.')
+[35] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS., '*ABNT NBR 10004:2004 — Resíduos sólidos — Classificação*. 71 p. **Limite da fonte:** classifica em classe I, II A e II B por listagem ou por ensaio. Não fixa destinação nem limite de água. Fonte custodiada: `ABNT_NBR_10004_2004_suape.pdf`.') Ficha: `fichas-normas/ficha-nbr-10004-2004-classificacao-residuos.md`.
 
-[36] BRASIL. Ministérios da Fazenda, da Saúde e do Interior., '*Portaria Interministerial nº 292, de 28 de abril de 1989*. **Limite da fonte:** cria o registro de indústria, produto e usina; dispensa de registro a experimentação e o uso domissanitário (art. 4º). Não fixa dose nem retenção. Fonte custodiada: `PI_292_1989_socioambiental.pdf`.')
+[36] BRASIL. Ministérios da Fazenda, da Saúde e do Interior., '*Portaria Interministerial nº 292, de 28 de abril de 1989*. **Limite da fonte:** cria o registro de indústria, produto e usina; dispensa de registro a experimentação e o uso domissanitário (art. 4º). Não fixa dose nem retenção. Fonte custodiada: `PI_292_1989_socioambiental.pdf`.') Ficha: `fichas-normas/ficha-pi-292-1989-registro-preservativos.md`.
 
-[37] INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS., '*Instrução Normativa nº 5, de 20 de outubro de 1992*. DOU seção I, 21/10/1992, p. 60. **Limite da fonte:** define indústria, usina e usuário (como empresa) e o procedimento de registro. Não alcança pessoa física. Fonte custodiada: `DOU_1992_p60.pdf`.')
+[37] INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS., '*Instrução Normativa nº 5, de 20 de outubro de 1992*. DOU seção I, 21/10/1992, p. 60. **Limite da fonte:** define indústria, usina e usuário (como empresa) e o procedimento de registro. Não alcança pessoa física. Fonte custodiada: `DOU_1992_p60.pdf`.') Ficha: `fichas-normas/ficha-in-ibama-5-1992-procedimentos-registro.md`.
 
-[38] POLÍCIA FEDERAL. *Anexo I — Lista de Produtos Químicos Controlados* (Lei 10.357/2001; Decreto 4.262/2002), com *IN DG/PF 338/2026*. **Limite da fonte:** define o que exige cadastro na PF. Ausência na lista não é atestado de segurança. Arsenio, cobre, cromo e creosoto não figuram. Fonte custodiada: `PF_listas_produtos_quimicos.pdf`.')
+[38] POLÍCIA FEDERAL. *Anexo I — Lista de Produtos Químicos Controlados* (Lei 10.357/2001; Decreto 4.262/2002), com *IN DG/PF 338/2026*. **Limite da fonte:** define o que exige cadastro na PF. Ausência na lista não é atestado de segurança. Arsenio, cobre, cromo e creosoto não figuram. Fonte custodiada: `PF_listas_produtos_quimicos.pdf`.') Ficha: `fichas-normas/ficha-mjsp-204-2022-lista-produtos-controlados.md`.
 
 ## Nota de autoria, assistência e responsabilidade
 
