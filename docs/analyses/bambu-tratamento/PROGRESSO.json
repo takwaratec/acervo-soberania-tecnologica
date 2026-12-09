@@ -5,13 +5,13 @@
  "gaveta": "bambu-tratamento",
  "fila_total_pdfs_unicos": 553,
  "totais": {
-  "fichas_na_gaveta": 50,
-  "obras_com_ficha_identificada": 50,
+  "fichas_na_gaveta": 51,
+  "obras_com_ficha_identificada": 51,
   "triadas_e_excluidas": 403,
   "sem_arquivo_no_disco": 44,
   "na_fila": 56
  },
- "nota": "ficha-escrita-gates-ok = extracao propria, 100% das citacoes conferidas contra a fonte e pagina confirmada por gate executavel. triada-e-excluida = obra aberta e lida na folha de rosto, descartada com motivo declarado. na-fila = identificada no corpus, sem ficha. Lot 3: 553 = 36 fichas + 387 excluidas com motivo declarado (61 nao obra, 18 duplicata por sha da fonte, 308 fora do tema de tratamento) + 44 sem arquivo no disco + 86 ainda nao lidas por inteiro. A triagem por conteudo leu pagina 1 e 2 de cada candidata; a classificacao por titulo e resumo derrubou 37 obras que o filtro de palavra-chave tinha aprovado. Lote 4: 14 fichas de norma, limite, toxicologia e tratamento. A triagem de fechamento mediu 159 obras do nucleo e da periferia: 44 de outro assunto, 46 sem eixo da frente, 34 de margem, 17 ja fichadas, 18 com eixo real. Nenhuma das 18 era de tratamento quimico: sao norma (OMS, CONAMA, EPA), toxicologia, agente biologico e quatro artigos de tratamento fisico ou de base quimica.",
+ "nota": "ficha-escrita-gates-ok = extracao propria, 100% das citacoes conferidas contra a fonte e pagina confirmada por gate executavel. triada-e-excluida = obra aberta e lida na folha de rosto, descartada com motivo declarado. na-fila = identificada no corpus, sem ficha. Lot 3: 553 = 36 fichas + 387 excluidas com motivo declarado (61 nao obra, 18 duplicata por sha da fonte, 308 fora do tema de tratamento) + 44 sem arquivo no disco + 86 ainda nao lidas por inteiro. A triagem por conteudo leu pagina 1 e 2 de cada candidata; a classificacao por titulo e resumo derrubou 37 obras que o filtro de palavra-chave tinha aprovado. Lote 4: 14 fichas de norma, limite, toxicologia e tratamento. A triagem de fechamento mediu 159 obras do nucleo e da periferia: 44 de outro assunto, 46 sem eixo da frente, 34 de margem, 17 ja fichadas, 18 com eixo real. Nenhuma das 18 era de tratamento quimico: sao norma (OMS, CONAMA, EPA), toxicologia, agente biologico e quatro artigos de tratamento fisico ou de base quimica. Acrescentada a ACV do Acre (Araujo et al. 2025): toxicidade carcinogenica humana com 93% do impacto total e residuo contaminado (aparas mais varas descartadas) com 91%, 25% de perda de materia-prima no tratamento, efluente em 10% da agua lancado direto no solo. A obra nao mede lixiviacao nem durabilidade: mede potencial de impacto por modelo.",
  "registro": {
   "01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana": {
    "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
@@ -2887,6 +2887,15 @@
    "lote": 4,
    "citacoes": 18,
    "paginas": 2
+  },
+  "araujo-2025-acv-acre": {
+   "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "bytes": 427717,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-araujo-2025-acv-acre.md",
+   "lote": 4,
+   "citacoes": 19,
+   "paginas": 16
   }
  }
 }
