@@ -60,8 +60,8 @@ Seis, em `docs/analyses/bambu-tratamento/fichas-normas/`. Cada uma declara **o q
 
 ## 5. O que a rodada NÃO entregou, nomeado
 
-1. **NBR 10004** (classificação de resíduo sólido) — não custodiada. Norma ABNT paga, sem exemplar no disco. Fica pendente de aquisição.
-2. **NBR 16143** (preservação de madeiras, sistema de categorias de uso) — não custodiada. Também ABNT paga. Existe a edição de 2024 em catálogo, e a versão de 2013 é a que a Embrapa COT 110 usa.
+1. **NBR 10004** (classificação de resíduo sólido) — **RESOLVIDO na rodada B**: exemplar integral localizado em repositório público institucional, custodiado em `rodada_b_normas/` e fichado (`ficha-nbr-10004-2004-classificacao-residuos.md`). A pendência de aquisição está cancelada.
+2. **NBR 16143** (preservação de madeiras, sistema de categorias de uso) — **TRATADA na rodada B por resumo público**, com natureza da fonte declarada: `ficha-nbr-16143-2024-categorias-de-uso.md`. A tabela de categorias permanece inacessível sem compra, e a ficha registra o limite.
 3. **Portaria Interministerial 292/1989, IN Ibama 5/1992, Portaria Normativa Ibama 151/1997** — o conteúdo foi lido **por intermédio da página oficial do Ibama**, não do texto integral. Fichar o que elas fixam exige rodada própria.
 4. **Lista de produtos químicos controlados do Ministério da Justiça** — não localizada nesta rodada.
 5. **CONAMA 420, VRQ por estado** — a norma delega ao estado; nenhum VRQ estadual foi custodiado.
