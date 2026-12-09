@@ -5,13 +5,13 @@
  "gaveta": "bambu-tratamento",
  "fila_total_pdfs_unicos": 553,
  "totais": {
-  "fichas_na_gaveta": 36,
-  "obras_com_ficha_identificada": 36,
-  "triadas_e_excluidas": 387,
+  "fichas_na_gaveta": 51,
+  "obras_com_ficha_identificada": 51,
+  "triadas_e_excluidas": 403,
   "sem_arquivo_no_disco": 44,
-  "na_fila": 86
+  "na_fila": 56
  },
- "nota": "ficha-escrita-gates-ok = extracao propria, 100% das citacoes conferidas contra a fonte e pagina confirmada por gate executavel. triada-e-excluida = obra aberta e lida na folha de rosto, descartada com motivo declarado. na-fila = identificada no corpus, sem ficha. Lot 3: 553 = 36 fichas + 387 excluidas com motivo declarado (61 nao obra, 18 duplicata por sha da fonte, 308 fora do tema de tratamento) + 44 sem arquivo no disco + 86 ainda nao lidas por inteiro. A triagem por conteudo leu pagina 1 e 2 de cada candidata; a classificacao por titulo e resumo derrubou 37 obras que o filtro de palavra-chave tinha aprovado.",
+ "nota": "ficha-escrita-gates-ok = extracao propria, 100% das citacoes conferidas contra a fonte e pagina confirmada por gate executavel. triada-e-excluida = obra aberta e lida na folha de rosto, descartada com motivo declarado. na-fila = identificada no corpus, sem ficha. Lot 3: 553 = 36 fichas + 387 excluidas com motivo declarado (61 nao obra, 18 duplicata por sha da fonte, 308 fora do tema de tratamento) + 44 sem arquivo no disco + 86 ainda nao lidas por inteiro. A triagem por conteudo leu pagina 1 e 2 de cada candidata; a classificacao por titulo e resumo derrubou 37 obras que o filtro de palavra-chave tinha aprovado. Lote 4: 14 fichas de norma, limite, toxicologia e tratamento. A triagem de fechamento mediu 159 obras do nucleo e da periferia: 44 de outro assunto, 46 sem eixo da frente, 34 de margem, 17 ja fichadas, 18 com eixo real. Nenhuma das 18 era de tratamento quimico: sao norma (OMS, CONAMA, EPA), toxicologia, agente biologico e quatro artigos de tratamento fisico ou de base quimica. Acrescentada a ACV do Acre (Araujo et al. 2025): toxicidade carcinogenica humana com 93% do impacto total e residuo contaminado (aparas mais varas descartadas) com 91%, 25% de perda de materia-prima no tratamento, efluente em 10% da agua lancado direto no solo. A obra nao mede lixiviacao nem durabilidade: mede potencial de impacto por modelo.",
  "registro": {
   "01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana": {
    "sha256": "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c",
@@ -2761,6 +2761,141 @@
    "lote": 3,
    "citacoes": 18,
    "paginas": 157
+  },
+  "BAM-021-revisao-inovacao": {
+   "sha256": "bdce62aae8a6474a42ee8524e623b1069f26ec4377521c4faebd83bae73962c9",
+   "bytes": 12775071,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-021-revisao-inovacao.md",
+   "lote": 4,
+   "citacoes": 21,
+   "paginas": 20
+  },
+  "BAM-038-tungue-zirconia": {
+   "sha256": "55fffa74b0bc226867d9ce50e9b251c4607bdd936b1f89f670844a54f402c4c0",
+   "bytes": 10096211,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-038-tungue-zirconia.md",
+   "lote": 4,
+   "citacoes": 15,
+   "paginas": 10
+  },
+  "BAM-178-composicao-idade": {
+   "sha256": "7534aca6783e67d24b6099c8566787aff7517b657f29883b4c248729cfb54f5a",
+   "bytes": 793981,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-178-composicao-idade.md",
+   "lote": 4,
+   "citacoes": 26,
+   "paginas": 5
+  },
+  "BAM-190-fungos-endofiticos": {
+   "sha256": "b2f1df13a795e66cbdbb22a991f5cfdd982752c67d00dc9491956f0d75690249",
+   "bytes": 729871,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-190-fungos-endofiticos.md",
+   "lote": 4,
+   "citacoes": 18,
+   "paginas": 6
+  },
+  "BAM-195-termico-dendrocalamus": {
+   "sha256": "0104660477134d3ed744eee994801cb05ca2cd8e28084b3caa5a8e661483195d",
+   "bytes": 7005484,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-195-termico-dendrocalamus.md",
+   "lote": 4,
+   "citacoes": 20,
+   "paginas": 11
+  },
+  "BAM-197-toxicologia-extrato": {
+   "sha256": "b18744396e0b754dc8a9757a37a6ba13d96ed3fcca94f06226d858bd9fb3beca",
+   "bytes": 8134552,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-197-toxicologia-extrato.md",
+   "lote": 4,
+   "citacoes": 10,
+   "paginas": 10
+  },
+  "BAM-204-secagem-microondas": {
+   "sha256": "bba70b6d159bb35e84f9189f4dddd9385a8d510c489c9cc8d6caf53e1e921063",
+   "bytes": 3879833,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-BAM-204-secagem-microondas.md",
+   "lote": 4,
+   "citacoes": 20,
+   "paginas": 8
+  },
+  "conama-357-2005-aguas": {
+   "sha256": "7ec713c45154ba60ee9e43535580548b98c0bcce4abddef1a9543c46db29e21f",
+   "bytes": 205937,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-conama-357-2005-aguas.md",
+   "lote": 4,
+   "citacoes": 13,
+   "paginas": 27
+  },
+  "epa-2009-red-cobre": {
+   "sha256": "2b643fdb2b54b60f7379957862f0d68915e572b9fa2352fdb6460e4540530771",
+   "bytes": 1287921,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-epa-2009-red-cobre.md",
+   "lote": 4,
+   "citacoes": 16,
+   "paginas": 176
+  },
+  "liu-2015-cobre-fitotoxicidade": {
+   "sha256": "7fb48631cee95391acc31f2b0f2c6673cbf2a33b4ea3901c3b2a1ff4f44e0d1a",
+   "bytes": 1349915,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-liu-2015-cobre-fitotoxicidade.md",
+   "lote": 4,
+   "citacoes": 12,
+   "paginas": 9
+  },
+  "oms-2004-cobre-agua": {
+   "sha256": "ea53cf69135516258e79fc3c705fa344106f3dca05c7bce4fee16e6515c14fc6",
+   "bytes": 278146,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-oms-2004-cobre-agua.md",
+   "lote": 4,
+   "citacoes": 18,
+   "paginas": 31
+  },
+  "oms-2009-boro-agua": {
+   "sha256": "67228568b04741638cf5c5c31ecb2515d4237a35c013969392cc038c42b72b51",
+   "bytes": 220976,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-oms-2009-boro-agua.md",
+   "lote": 4,
+   "citacoes": 17,
+   "paginas": 28
+  },
+  "oms-2022-diretrizes-agua": {
+   "sha256": "b068328cc2aa7b2dc0b94bf8f62a47784f28eec7c9f0105c7ccc2412dd933ad3",
+   "bytes": 59665,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-oms-2022-diretrizes-agua.md",
+   "lote": 4,
+   "citacoes": 16,
+   "paginas": 2
+  },
+  "oms-2022-ficha-cobre": {
+   "sha256": "583df9ac1be9908eda6b2c47af71aaada3a544fe81c8abc56223c89c8b14df9f",
+   "bytes": 59807,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-oms-2022-ficha-cobre.md",
+   "lote": 4,
+   "citacoes": 18,
+   "paginas": 2
+  },
+  "araujo-2025-acv-acre": {
+   "sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "bytes": 427717,
+   "estado": "ficha-escrita-gates-ok",
+   "ficha": "ficha-araujo-2025-acv-acre.md",
+   "lote": 4,
+   "citacoes": 19,
+   "paginas": 16
   }
  }
 }
