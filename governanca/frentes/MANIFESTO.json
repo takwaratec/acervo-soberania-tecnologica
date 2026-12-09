@@ -4,7 +4,7 @@
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
  "origem_commit": "f9ecc65ab8213bf955166c5c07ae2c9686cc09a6",
- "sincronizado_em": "2026-12-08",
+ "sincronizado_em": "2026-12-09",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -27,8 +27,8 @@
    "bytes": 13711
   },
   "BAMBU-TRATAMENTO.json": {
-   "sha256": "92d1800cfac49c5d91f1db1a35b258b12468457b4f992239eee0cc48c0f3e48e",
-   "bytes": 3797
+   "sha256": "837b1f4c51ecb46ceb7bd894511252fbc4ad8a73632c0be1c7e681094cd9aaca",
+   "bytes": 5354
   },
   "BORO.json": {
    "sha256": "d648ea25ea03364c3117dc8fb93ded7cc2d9717401d1c85d3106c8a955836a2b",
