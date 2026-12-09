@@ -2,337 +2,250 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qual tratamento, para qual uso — prévia — Acervo Soberania Tecnológica</title>
-<meta name="description" content="Prévia do estado da arte do tratamento do bambu, em prosa corrida, composta a partir das 51 fichas da gaveta.">
-<meta property="og:title" content="Qual tratamento, para qual uso">
-<meta property="og:type" content="article">
+<meta name="description" content="Prévia de leitura do estado da arte do tratamento do bambu, composta a partir das 51 fichas da gaveta.">
 <style>
-:root{
-  --bg:#f7f6f2; --bg2:#efeee8; --card:#fff; --ink:#1d1c1a; --ink2:#57544d;
-  --line:#d9d6cc; --accent:#1f5f4e; --accent-l:#2b7f68; --accent-d:#14453a;
-  --warn:#8a4b12; --warn-bg:#fdf3e6; --danger:#8c2b1e; --danger-bg:#fceeec;
-  --ok:#1f5f4e; --ok-bg:#eaf4ef;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans",Arial,sans-serif;
-  font-feature-settings:"kern" 1}
-header.top{background:var(--accent-d);color:#f2f0ea;padding:26px 22px 20px;border-bottom:4px solid var(--accent-l)}
-header.top .kicker{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;
-  text-transform:uppercase;color:#9fc9bb;margin-bottom:10px}
-header.top h1{margin:0 0 8px;font-size:29px;line-height:1.2;font-weight:650;letter-spacing:-.01em}
-header.top .sub{margin:0;color:#cfd8d3;font-size:16px;max-width:62ch}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;align-items:flex-start}
-.chip{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.22);color:#e8efe9;
-  padding:4px 10px;border-radius:999px;font:600 12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;
-  white-space:nowrap}
-.chip--gold{background:#e8d7a8;border-color:#c9b478;color:#3d2f0d}
-nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg2);border-bottom:1px solid var(--line);
-  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:10px 12px}
-nav.tabs button{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink2);
-  font:600 12.5px/1.25 inherit;padding:8px 6px;border-radius:8px;cursor:pointer;text-align:center;
-  overflow-wrap:anywhere;hyphens:auto}
-nav.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
-main{max-width:1080px;margin:0 auto;padding:0 20px 80px}
-/* A folga acima da barra NAO e numero: e a altura medida por molde.js em --barra-h,
-   mais 20px de respiro. Numero fixo funciona ate a peca passar de N abas — a proxima sempre passa. */
-section[role="tabpanel"]{display:none;scroll-margin-top:calc(var(--barra-h,168px) + 20px)}
-section[role="tabpanel"].active{display:block;animation:fade .18s ease}
-@keyframes fade{from{opacity:.4}to{opacity:1}}
-h2{font-size:25px;line-height:1.25;margin:32px 0 6px;letter-spacing:-.01em}
-h2 .num{display:inline-block;background:var(--accent);color:#fff;font:700 13px/1 ui-monospace,Menlo,monospace;
-  padding:5px 8px;border-radius:6px;margin-right:10px;vertical-align:3px}
-h3{font-size:19.5px;margin:30px 0 8px;color:var(--accent-d);letter-spacing:-.005em}
-h4{font-size:16.5px;margin:22px 0 6px;color:var(--ink)}
-p{margin:11px 0}
-ul,ol{margin:11px 0 11px 22px;padding:0}
-li{margin:5px 0}
-hr.sep{border:0;border-top:1px solid var(--line);margin:30px 0}
-em{font-style:italic}
-code{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg2);
-  padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
-a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
-blockquote{margin:16px 0;padding:13px 17px;background:var(--bg2);border-left:3px solid var(--accent-l);
-  border-radius:0 8px 8px 0;color:var(--ink2);font-size:16px}
-.tabwrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:9px;background:var(--card)}
-table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
-th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--bg2);font-weight:650;font-size:13px;letter-spacing:.02em;
-  position:sticky;top:0}
-tbody tr:last-child td{border-bottom:0}
-tbody tr:nth-child(even){background:#fbfaf7}
-.note,.okbox,.danger{margin:18px 0;padding:14px 17px;border-radius:9px;font-size:15.5px;line-height:1.55}
-.note{background:var(--warn-bg);border:1px solid #e6c9a4;border-left:4px solid var(--warn)}
-.note>strong:first-child{display:block;color:var(--warn);margin-bottom:4px}
-.okbox{background:var(--ok-bg);border:1px solid #bcdccd;border-left:4px solid var(--ok)}
-.okbox>strong:first-child{display:block;color:var(--accent-d);margin-bottom:4px}
-.danger{background:var(--danger-bg);border:1px solid #e8bdb6;border-left:4px solid var(--danger)}
-.danger>strong:first-child{display:block;color:var(--danger);margin-bottom:4px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 16px}
-.kpi .n{font:700 27px/1.05 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent-d);
-  letter-spacing:-.02em;overflow-wrap:anywhere}
-.kpi .l{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--ink2);margin-top:7px;
-  line-height:1.35}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
-.card h4{margin-top:0}
-.card .tag{font:600 11.5px/1 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.1em;
-  color:var(--accent-l)}
-.page-nav{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:20px;
-  border-top:1px solid var(--line)}
-.page-nav a,.page-nav span{font:600 14px/1.3 inherit;padding:11px 15px;border-radius:9px;
-  border:1px solid var(--line);background:var(--card);color:var(--accent);text-decoration:none}
-.page-nav span{color:#a9a59b;background:transparent;border-color:transparent}
-footer.rodape{margin:40px 0 0;padding:18px 0 0;border-top:1px solid var(--line);
-  font-size:13px;color:var(--ink2);line-height:1.6}
-.meta{font:600 12.5px/1.4 ui-monospace,Menlo,monospace;color:var(--ink2);letter-spacing:.01em;
-  margin:0 0 14px}
-@media(max-width:1000px){nav.tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:760px){
-  body{font-size:16px;line-height:1.6}
-  header.top{padding:20px 16px 16px}
-  header.top h1{font-size:22px;line-height:1.32}
-  header.top .sub{font-size:14.5px}
-  /* Uma linha que rola de lado. Empilhar em 3 colunas fazia a barra crescer com o numero de
-     abas: 12 abas = 131px, 19 = 223px (26% da tela), e o titulo ficava atras dela.
-     Linha unica mantem a altura constante e devolve a tela ao texto. */
-  nav.tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
-    padding:6px;gap:6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-  nav.tabs button{flex:0 0 auto;white-space:nowrap;font-size:12px;padding:8px 11px;
-    line-height:1.2;letter-spacing:-.01em;overflow-wrap:normal;hyphens:none}
-  main{padding:0 15px 70px}
-  h2{font-size:21px;margin-top:24px}
-  h3{font-size:17.5px}
-  .tabwrap{overflow-x:visible;border:0;background:transparent}
-  table{min-width:0;display:block;font-size:14.5px}
-  thead{display:none}
-  tbody,tr,td{display:block;width:100%}
-  tr{background:var(--card);border:1px solid var(--line);border-radius:9px;margin-bottom:10px;padding:4px 0}
-  tbody tr:nth-child(even){background:var(--card)}
-  td{border:0;padding:7px 13px;display:block}
-  td>*{display:inline}
-  td::before{content:attr(data-l);display:block;font:600 11.5px/1.45 ui-monospace,Menlo,monospace;
-    color:var(--ink2);text-transform:uppercase;letter-spacing:.05em;overflow-wrap:anywhere;margin-bottom:3px}
-  td code{overflow-wrap:anywhere;word-break:break-word}
-  th{position:static}
-  .page-nav{flex-direction:column}
-}
-@media(max-width:420px){
-  header.top h1{font-size:19.5px}
-  .kpi .n{font-size:23px}
-}
-@media print{
-  nav.tabs,.page-nav{display:none}
-  section[role="tabpanel"]{display:block !important;page-break-after:always}
-  section[role="tabpanel"]:last-child{page-break-after:auto}
-  header.top{background:#fff;color:#000;border-bottom:2px solid #000}
-  header.top h1,header.top .sub{color:#000}
-  .chip{background:#eee;color:#000;border-color:#999}
-  a{color:#000}
-  .tabwrap{overflow:visible}
-  table{min-width:0}
-}
-body{max-width:900px;margin:0 auto;padding:0 1.2rem 4rem}
-.toc{border:1px solid #d8d2c4;border-radius:10px;padding:1rem 1.5rem;margin:2.2rem 0;background:#faf8f3}
-.toc h2{margin-top:0;font-size:.95rem;letter-spacing:.1em;text-transform:uppercase}
-.toc ol{margin:0;padding-left:1.4rem;line-height:1.8}
-.toc a{text-decoration:none;border-bottom:1px dotted}
-a.cite{font-size:.8em;text-decoration:none;font-weight:700;color:#8a6d3b}
-p.ref{padding-left:2.6rem;text-indent:-2.6rem}
-p.ref:target{background:#fff6d8;outline:2px solid #d4b862;border-radius:4px}
-.ficha{border-top:3px double #d8d2c4;margin-top:3.8rem;padding-top:1.8rem}
-.ficha-num{display:inline-block;font-size:.7rem;letter-spacing:.14em;font-weight:700;background:#1f1b16;color:#f7f3e8;padding:.2rem .55rem;border-radius:3px}
-.ficha-head h3{font-size:1.24rem;line-height:1.4;margin:.6rem 0 .4rem}
-.ficha-meta{font-size:.78rem;opacity:.72;margin:0}
-.anexo-intro{border-left:4px solid #8a6d3b;padding:.9rem 1.2rem;background:#faf8f3;margin:2.5rem 0;line-height:1.65}
-h1.art-title{font-size:1.6rem;margin-top:2rem}
-@media print{.toc{page-break-after:always}.ficha{page-break-before:always}}
+:root { --tinta:#1a1a1a; --papel:#fbfaf7; --suave:#6b6b6b; --linha:#dcd8cf; --destaque:#4a5d4e; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--papel); color:var(--tinta);
+  font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  font-size:18px; line-height:1.68; }
+.wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:0; max-width:1240px; margin:0 auto; }
+nav { position:sticky; top:0; align-self:start; max-height:100vh; overflow:auto;
+  padding:32px 20px 40px 24px; border-right:1px solid var(--linha);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; }
+nav h4 { margin:0 0 10px; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--suave); }
+nav a { display:block; color:var(--tinta); text-decoration:none; padding:3px 0 3px 8px;
+  border-left:2px solid transparent; }
+nav a:hover { border-left-color:var(--destaque); color:var(--destaque); }
+nav a.lvl1 { font-weight:600; margin-top:14px; }
+nav a.lvl2 { color:var(--suave); font-size:12.5px; }
+main { padding:56px 64px 120px; max-width:760px; }
+h1 { font-size:2.05rem; line-height:1.2; margin:0 0 .5rem; letter-spacing:-.01em; }
+h1 + h1 { margin-top:3.4rem; padding-top:2.2rem; border-top:2px solid var(--linha); }
+h2 { font-size:1.32rem; margin:2.6rem 0 .7rem; line-height:1.3; }
+h3 { font-size:1.08rem; margin:1.9rem 0 .5rem; color:#333; }
+p { margin:0 0 1.05rem; text-align:justify; hyphens:auto; }
+blockquote { margin:1.4rem 0; padding:14px 18px; background:#f3efe6; border-left:3px solid var(--destaque);
+  font-size:.95rem; }
+blockquote p:last-child { margin-bottom:0; }
+table { width:100%; border-collapse:collapse; margin:1.4rem 0; font-size:.87rem;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--linha); vertical-align:top; }
+th { background:#f2eee5; font-weight:600; }
+strong { color:#000; }
+code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.86em;
+  background:#f0ece2; padding:1px 5px; border-radius:3px; }
+ol, ul { margin:0 0 1.05rem; padding-left:1.4rem; }
+li { margin-bottom:.45rem; }
+hr { border:0; border-top:1px solid var(--linha); margin:3rem 0; }
+a { color:var(--destaque); }
+footer { margin-top:4rem; padding-top:1.4rem; border-top:1px solid var(--linha);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11.5px; color:var(--suave); }
+footer code { font-size:11px; }
+@media (max-width:900px) { .wrap { grid-template-columns:1fr; } nav { display:none; } main { padding:32px 22px 80px; } }
+@media print { nav { display:none; } .wrap { display:block; } main { max-width:none; padding:0; }
+  body { font-size:11pt; background:#fff; } h1 + h1 { page-break-before:always; } }
 
-.toc-artigo ol{list-style:none;padding-left:.2rem}
-.toc-artigo li{margin-left:0}
-.toc-artigo li::before{content:none}
-
-/* paleta do tratamento — única diferença em relação ao molde da casa */
-:root{ --accent:#2f6b4f; --accent-l:#4a8c68; --accent-d:#1f4634; }
-header.top{background:var(--accent-d);color:#eef4f0;border-bottom:4px solid var(--accent-l)}
-header.top .kicker{color:#a9d3bb}
-header.top .sub{color:#d7e7dd}
-header.top .status-linha{color:#a9d3bb}
-h3{color:var(--accent-d)}
-blockquote{border-left-color:var(--accent-l)}
-a.cite{color:#2f6b4f}
-header.top code{background:rgba(255,255,255,.12);color:#d7e7dd;border-color:rgba(255,255,255,.18)}
-
+/* barra de progresso de leitura, fixa no topo */
+#barra { position:fixed; top:0; left:0; height:3px; background:var(--destaque); width:0; z-index:9; }
+nav .grupo { display:block; margin:16px 0 4px; font-size:10.5px; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--suave); }
+.cit { color:var(--suave); }
+.lead { font-size:1.04rem; color:#333; }
+.chips { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11px;
+  letter-spacing:.06em; text-transform:uppercase; color:var(--suave); margin:0 0 2.2rem;
+  padding-bottom:1rem; border-bottom:1px solid var(--linha); }
+.chips span { display:inline; margin-right:14px; }
+.chips .alerta { color:#8a3d1e; font-weight:700; }
+.rodape-nota { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; }
+@media (max-width:900px) { #barra { height:2px; } }
+@media print { #barra { display:none; } }
 </style></head><body>
-<header class="top">
-<div class="kicker">Acervo Soberania Tecnológica · Gaveta Bambu-Tratamento · Prévia para leitura</div>
-<h1>Qual tratamento, para qual uso</h1>
-<p class="sub">O tratamento químico do bambu cobra um preço que ainda não provou valer, e o que decide a escolha é a exposição a que a peça vai ser submetida.</p>
-<div class="chips"><span class="chip chip--gold">EM REVISÃO DOCUMENTAL</span><span class="chip chip--gold">NÃO HOMOLOGADO</span><span class="chip">texto corrido · sem abas</span><span class="chip">51 fichas na gaveta</span><span class="chip">5,511 palavras</span><span class="chip">32 obras referenciadas</span></div>
-<p class="status-linha">Prévia de leitura do manuscrito <code>estado-da-arte-tratamento-bambu.md</code>, versão 3. Nada aqui está homologado.</p>
-</header>
+<div id="barra"></div>
+<div class="wrap">
+<nav aria-label="Índice do documento">
+<h4>Neste documento</h4>
+<a class="lvl1" href="#abertura">Abertura</a>
+<span class="grupo">Parte I. A conta do custo ambiental</span>
+<a class="lvl2" href="#1-a-pergunta-e-a-tese">1. A pergunta, e a tese</a>
+<a class="lvl2" href="#2-o-que-se-esta-combatendo">2. O que se está combatendo</a>
+<a class="lvl2" href="#3-o-que-a-acv-do-acre-mede">3. O que a ACV do Acre mede</a>
+<a class="lvl2" href="#4-a-apara-e-onde-a-conta-fecha">4. A apara é onde a conta fecha</a>
+<a class="lvl2" href="#5-o-que-nao-fica-no-colmo">5. O que não fica no colmo</a>
+<span class="grupo">Parte II. A escolha pelo uso</span>
+<a class="lvl2" href="#6-a-pergunta-que-liga-esta-gaveta-a-estrutural">6. A pergunta que liga esta gaveta à estrutural</a>
+<a class="lvl2" href="#7-qual-tratamento-para-qual-uso">7. Qual tratamento, para qual uso</a>
+<span class="grupo">Parte III. O que o corpus mostra</span>
+<a class="lvl2" href="#8-o-que-a-industria-brasileira-usa">8. O que a indústria brasileira usa</a>
+<a class="lvl2" href="#9-o-creosoto-e-a-armadilha-da-cor">9. O creosoto, e a armadilha da cor</a>
+<a class="lvl2" href="#10-metodos-e-o-gargalo-de-escala">10. Métodos, e o gargalo de escala</a>
+<a class="lvl2" href="#11-o-caminho-sem-quimica-e-o-que-ele-custa">11. O caminho sem química, e o que ele custa</a>
+<span class="grupo">Parte IV. O que se sabe, e o que não</span>
+<a class="lvl2" href="#12-como-se-mede-e-como-nao-se-mede">12. Como se mede, e como não se mede</a>
+<a class="lvl2" href="#13-o-risco-com-numero">13. O risco com número</a>
+<a class="lvl2" href="#14-um-caminho-de-prova-que-existe-e-nao-foi-usado">14. Um caminho de prova que existe e não foi usado</a>
+<a class="lvl2" href="#15-o-que-a-frente-pode-afirmar-e-o-que-nao-pode">15. O que a frente pode afirmar, e o que não pode</a>
+<a class="lvl2" href="#16-as-lacunas-nomeadas">16. As lacunas, nomeadas</a>
+<a class="lvl1" href="#bibliografia">Bibliografia consultada</a>
+</nav>
 <main>
-<div class="art-title">Qual tratamento, para qual uso: o que 51 obras medem sobre durabilidade, exposição e custo</div>
+<h1 id="abertura">Qual tratamento, para qual uso</h1>
+<p class="lead">O que 51 obras medem sobre durabilidade, exposição e custo do tratamento químico do bambu, e por que a escolha se faz pelo uso, não pelo produto.</p>
+<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>51 fichas na gaveta</span><span>32 obras referenciadas</span><span>60 citações no texto</span><span>5,511 palavras</span><span>manuscrito v3</span></div>
 
-<nav class="toc toc-artigo" aria-label="Sumário do artigo"><h2>Sumário</h2><ol>
-    <li><a href="#a-pergunta-e-a">1. A pergunta, e a tese</a></li>
-    <li><a href="#o-que-se-esta">2. O que se está combatendo</a></li>
-    <li><a href="#o-que-a-acv-do-acre">3. O que a ACV do Acre mede</a></li>
-    <li><a href="#a-apara-e-onde-a-conta">4. A apara é onde a conta fecha</a></li>
-    <li><a href="#o-que-nao-fica-no">5. O que não fica no colmo</a></li>
-    <li><a href="#a-pergunta-que-liga-esta-gaveta-a">6. A pergunta que liga esta gaveta à estrutural</a></li>
-    <li><a href="#qual-tratamento-para-qual">7. Qual tratamento, para qual uso</a></li>
-    <li><a href="#o-que-a-industria-brasileira">8. O que a indústria brasileira usa</a></li>
-    <li><a href="#o-creosoto-e-a-armadilha-da">9. O creosoto, e a armadilha da cor</a></li>
-    <li><a href="#metodos-e-o-gargalo-de">10. Métodos, e o gargalo de escala</a></li>
-    <li><a href="#o-caminho-sem-quimica-e-o-que-ele">11. O caminho sem química, e o que ele custa</a></li>
-    <li><a href="#como-se-mede-e-como-nao-se">12. Como se mede, e como não se mede</a></li>
-    <li><a href="#o-risco-com">13. O risco com número</a></li>
-    <li><a href="#um-caminho-de-prova-que-existe-e-nao-foi">14. Um caminho de prova que existe e não foi usado</a></li>
-    <li><a href="#o-que-a-frente-pode-afirmar-e-o-que-nao">15. O que a frente pode afirmar, e o que não pode</a></li>
-    <li><a href="#as-lacunas">16. As lacunas, nomeadas</a></li>
-    <li><a href="#bibliografia">Bibliografia consultada</a></li>
-    <li><a href="#autoria-assistencia-e">Autoria, assistência e responsabilidade</a></li>
-</ol></nav>
-<h2 id="a-pergunta-e-a">1. A pergunta, e a tese</h2>
+<h2 id="1-a-pergunta-e-a-tese">1. A pergunta, e a tese</h2>
 <p>A pergunta desta gaveta é a mesma que a frente estrutural faz, só que aplicada a outra ponta do problema. Lá a pergunta é qual bambu aguenta a minha casa. Aqui é o que acontece com essa peça ao longo do tempo, e o que precisa ser feito nela para que ela dure o que a obra exige.</p>
 <p>As duas perguntas se encontram num ponto único. Um ensaio estrutural mede resistência de um colmo cuja história ninguém declarou. Se a peça estava protegida da umidade, a que temperatura foi exposta, se recebeu tratamento e qual, e qual foi o teor de umidade no momento do ensaio, decide o número que o ensaio produz. Sem essas quatro variáveis declaradas, o resultado estrutural não se transporta para a obra. Esta gaveta é a fonte dessas variáveis.</p>
 <p>A tese que organiza o texto é, portanto, esta. Em vez de perguntar qual tratamento é o melhor, o texto pergunta qual tratamento serve ao uso. Existe o tratamento compatível com a exposição a que a peça vai ser submetida, e essa exposição é o que define a exigência de durabilidade. O corpus traz a classificação de exposição em algumas obras, traz o desempenho medido por classe em outras, e traz o custo ambiental medido numa delas. Somadas, as três coisas permitem escolher tratamento por uso em vez de escolher por preferência.</p>
 <p>O que o corpus também sustenta, e é a parte incômoda, aparece em quatro parcelas, cada uma de fonte independente.</p>
-<p><strong>O que entra.</strong> A avaliação de ciclo de vida da produção artesanal de varas em Rio Branco encontrou toxicidade carcinogênica humana em cerca de 93% do impacto ambiental total do sistema, do plantio ao tratamento, e atribuiu esse resultado ao ácido bórico e ao bórax usados na preservação <a class="cite" href="#ref-1">[1, p. 7]</a>.</p>
+<p><strong>O que entra.</strong> A avaliação de ciclo de vida da produção artesanal de varas em Rio Branco encontrou toxicidade carcinogênica humana em cerca de 93% do impacto ambiental total do sistema, do plantio ao tratamento, e atribuiu esse resultado ao ácido bórico e ao bórax usados na preservação <span class="cit">(Araújo et al., 2025, p. 7)</span>.</p>
 <p><strong>O que fica.</strong> No ensaio mais completo do corpus, a penetração chegou a 92,9%, 91,0% e 93,9% e a retenção ficou entre 19,3% e 22,4% da meta de 8 kg/m³, no mesmo experimento. A parede foi atravessada quase inteira e menos de um quarto do produto permaneceu.</p>
-<p><strong>O que não fica.</strong> A lixiviação severa anula a ação fungicida de um tratamento com boro que havia passado nos ensaios anteriores <a class="cite" href="#ref-2">[2, p. 202]</a>. E o próprio Liese registrava 1986 que os compostos de boro são os mais usados justamente para peça sob cobertura, porque o contato com água ou solo induz a lixiviação dos componentes tóxicos <a class="cite" href="#ref-3">[3, p. 3]</a>.</p>
-<p><strong>O que sobra como resíduo.</strong> No mesmo sistema do Acre, 25% da matéria-prima se perde na etapa de tratamento e 13% das varas são descartadas por trinca ou defeito. O efluente equivale a 10% da água usada e é lançado direto no solo. E o resíduo contaminado, ou seja as aparas e as varas descartadas, responde por 91% do impacto total do sistema <a class="cite" href="#ref-1">[1, p. 7]</a>.</p>
+<p><strong>O que não fica.</strong> A lixiviação severa anula a ação fungicida de um tratamento com boro que havia passado nos ensaios anteriores <span class="cit">(Gauss, 2020, p. 202)</span>. E o próprio Liese registrava 1986 que os compostos de boro são os mais usados justamente para peça sob cobertura, porque o contato com água ou solo induz a lixiviação dos componentes tóxicos <span class="cit">(Liese, 1986, p. 3)</span>.</p>
+<p><strong>O que sobra como resíduo.</strong> No mesmo sistema do Acre, 25% da matéria-prima se perde na etapa de tratamento e 13% das varas são descartadas por trinca ou defeito. O efluente equivale a 10% da água usada e é lançado direto no solo. E o resíduo contaminado, ou seja as aparas e as varas descartadas, responde por 91% do impacto total do sistema <span class="cit">(Araújo et al., 2025, p. 7)</span>.</p>
 <p>O que este documento <strong>não</strong> afirma, e é preciso ser explícito porque a diferença decide a validade do argumento. Ele não afirma que a ACV do Acre mediu lixiviação, contaminação de solo ou durabilidade. Ela não mediu nenhuma das três. Ela mediu potencial de impacto ambiental por modelo de caracterização, e essa é uma natureza de dado diferente de medição direta. O argumento se sustenta somando documentos que medem coisas diferentes, e não pedindo a um deles o que ele não fez.</p>
-<h2 id="o-que-se-esta">2. O que se está combatendo</h2>
+<h2 id="2-o-que-se-esta-combatendo">2. O que se está combatendo</h2>
 <p>Três agentes e um elemento. Fungos de podridão e de mancha, cupins de madeira seca e subterrâneos, besouros broca, e a água que entra e sai do colmo carregando o que estiver dentro.</p>
-<p>O levantamento de coleobrocas na Amazônia Meridional mostra o tamanho da pressão biológica, com 2.144 indivíduos em 19 espécies capturados em 16 touceiras e uma única espécie respondendo por 1.177 deles <a class="cite" href="#ref-4">[4]</a>. A obra mede voo de inseto em armadilha etanólica e não mede infestação de colmo, e a ficha diz isso na primeira seção.</p>
-<p>Do lado dos fungos, a revisão sobre endófitos traz 24 estudos incluídos <a class="cite" href="#ref-5">[5]</a> e uma distinção que a gaveta usa. Sapróbio decompõe matéria morta, endófito e patógeno vivem tecido vivo, e o endófito se converte em sapróbio quando o hospedeiro morre. Quem quer proteger o colmo está tentando evitar que o colmo morto vire alimento.</p>
-<p>E há a umidade, que comanda o resto. A dissertação de Silva mediu 105 corpos de prova de <em>Dendrocalamus giganteus</em> expostos a 900 adultos de <em>Dinoderus minutus</em> por 20 semanas e encontrou variação de massa de +0,99% e de velocidade de propagação ultrassônica de -1,70%, ambas governadas pela umidade relativa, com correlação de 0,79 <a class="cite" href="#ref-6">[6]</a>. A mesma obra registra que 10 das 11 peças penetradas tiveram a entrada no nó.</p>
-<h2 id="o-que-a-acv-do-acre">3. O que a ACV do Acre mede</h2>
-<p>A obra é de Araújo, Gianelli, Mancini e Medeiros, publicada no Brazilian Journal of Science em 2025, com DOI 10.14295/bjs.v4i4.719. O sistema avaliado é a produção artesanal de varas de <em>Guadua angustifolia</em> numa unidade a 13 km do centro de Rio Branco, com 3 hectares, cerca de 30 espécies cultivadas e três trabalhadores com renda diária de US$ 16,00 <a class="cite" href="#ref-1">[1, p. 4]</a>.</p>
-<p>O método está declarado. ACV atribucional do berço ao portão, ISO 14040 e 14044, SimaPro versão 9.1, base Ecoinvent 3, caracterização pelo ReCiPe 2016 Midpoint hierarquista. A coleta foi feita entre setembro de 2021 e janeiro de 2022, com medições de resíduo e efluente em outubro de 2021 e outubro de 2022 <a class="cite" href="#ref-1">[1, p. 4]</a>.</p>
-<p>O inventário é por 1 kg de vara tratada, e ele é pequeno o suficiente para ser lido inteiro. Entram 0,0003 kg de NPK, 0,002 kg de calcário, 0,67 L de água, 0,0003 kg de ácido bórico e 0,0003 kg de bórax. Saem 0,20 kg de resíduo de madeira, 0,13 kg de vara descartada e 0,07 L de efluente <a class="cite" href="#ref-1">[1, p. 7]</a>.</p>
-<p>A receita observada e pesada na unidade foi de 100 litros de solução com 5 kg de bórax e 5 kg de ácido bórico, aplicada por imersão e seguida de secagem ao ar <a class="cite" href="#ref-1">[1, p. 4]</a>.</p>
-<p>Do inventário sai o resultado central. A toxicidade carcinogênica humana respondeu por aproximadamente 93% do impacto total estimado, e a obra atribui esse resultado ao uso de ácido bórico e bórax no processo <a class="cite" href="#ref-1">[1, p. 7]</a>.</p>
-<h2 id="a-apara-e-onde-a-conta">4. A apara é onde a conta fecha</h2>
+<p>O levantamento de coleobrocas na Amazônia Meridional mostra o tamanho da pressão biológica, com 2.144 indivíduos em 19 espécies capturados em 16 touceiras e uma única espécie respondendo por 1.177 deles <span class="cit">(Oliveira et al., 2023, p. 2)</span>. A obra mede voo de inseto em armadilha etanólica e não mede infestação de colmo, e a ficha diz isso na primeira seção.</p>
+<p>Do lado dos fungos, a revisão sobre endófitos traz 24 estudos incluídos <span class="cit">(Thapa et al., 2024, p. 4)</span> e uma distinção que a gaveta usa. Sapróbio decompõe matéria morta, endófito e patógeno vivem tecido vivo, e o endófito se converte em sapróbio quando o hospedeiro morre. Quem quer proteger o colmo está tentando evitar que o colmo morto vire alimento.</p>
+<p>E há a umidade, que comanda o resto. A dissertação de Silva mediu 105 corpos de prova de <em>Dendrocalamus giganteus</em> expostos a 900 adultos de <em>Dinoderus minutus</em> por 20 semanas e encontrou variação de massa de +0,99% e de velocidade de propagação ultrassônica de -1,70%, ambas governadas pela umidade relativa, com correlação de 0,79 <span class="cit">(Silva, 2011, p. 3)</span>. A mesma obra registra que 10 das 11 peças penetradas tiveram a entrada no nó.</p>
+<h2 id="3-o-que-a-acv-do-acre-mede">3. O que a ACV do Acre mede</h2>
+<p>A obra é de Araújo, Gianelli, Mancini e Medeiros, publicada no Brazilian Journal of Science em 2025, com DOI 10.14295/bjs.v4i4.719. O sistema avaliado é a produção artesanal de varas de <em>Guadua angustifolia</em> numa unidade a 13 km do centro de Rio Branco, com 3 hectares, cerca de 30 espécies cultivadas e três trabalhadores com renda diária de US$ 16,00 <span class="cit">(Araújo et al., 2025, p. 4)</span>.</p>
+<p>O método está declarado. ACV atribucional do berço ao portão, ISO 14040 e 14044, SimaPro versão 9.1, base Ecoinvent 3, caracterização pelo ReCiPe 2016 Midpoint hierarquista. A coleta foi feita entre setembro de 2021 e janeiro de 2022, com medições de resíduo e efluente em outubro de 2021 e outubro de 2022 <span class="cit">(Araújo et al., 2025, p. 4)</span>.</p>
+<p>O inventário é por 1 kg de vara tratada, e ele é pequeno o suficiente para ser lido inteiro. Entram 0,0003 kg de NPK, 0,002 kg de calcário, 0,67 L de água, 0,0003 kg de ácido bórico e 0,0003 kg de bórax. Saem 0,20 kg de resíduo de madeira, 0,13 kg de vara descartada e 0,07 L de efluente <span class="cit">(Araújo et al., 2025, p. 7)</span>.</p>
+<p>A receita observada e pesada na unidade foi de 100 litros de solução com 5 kg de bórax e 5 kg de ácido bórico, aplicada por imersão e seguida de secagem ao ar <span class="cit">(Araújo et al., 2025, p. 4)</span>.</p>
+<p>Do inventário sai o resultado central. A toxicidade carcinogênica humana respondeu por aproximadamente 93% do impacto total estimado, e a obra atribui esse resultado ao uso de ácido bórico e bórax no processo <span class="cit">(Araújo et al., 2025, p. 7)</span>.</p>
+<h2 id="4-a-apara-e-onde-a-conta-fecha">4. A apara é onde a conta fecha</h2>
 <p>Este é o ponto que mais interessa à tese, e ele exige leitura cuidadosa porque a obra tem uma inconsistência interna que a ficha registra em vez de esconder.</p>
-<p>A Tabela 2 distribui o impacto por item. O resíduo de madeira responde por 7,42×10⁻² mPt de toxicidade carcinogênica e a vara descartada por 7,31×10⁻² mPt. O ácido bórico responde por 5,54×10⁻³ e o bórax por 4,21×10⁻³, duas ordens de grandeza abaixo. E o texto afirma que o resíduo contaminado, somando aparas e varas descartadas, foi responsável por 91% do impacto total do sistema <a class="cite" href="#ref-1">[1, p. 7]</a>.</p>
+<p>A Tabela 2 distribui o impacto por item. O resíduo de madeira responde por 7,42×10⁻² mPt de toxicidade carcinogênica e a vara descartada por 7,31×10⁻² mPt. O ácido bórico responde por 5,54×10⁻³ e o bórax por 4,21×10⁻³, duas ordens de grandeza abaixo. E o texto afirma que o resíduo contaminado, somando aparas e varas descartadas, foi responsável por 91% do impacto total do sistema <span class="cit">(Araújo et al., 2025, p. 7)</span>.</p>
 <p>A maior parte do dano não está no produto que se aplica ao colmo que vai ser vendido. Está no que o tratamento transforma em rejeito. A apara de bambu, que é resíduo de beneficiamento, sai do processo embebida de boro e é contabilizada como madeira contaminada. A vara descartada, 13% da produção, sai pelo mesmo caminho.</p>
 <p>Isso muda o lugar da crítica. Discutir qual preservante é menos tóxico por litro de calda deixa de ser o eixo principal quando 91% do impacto vem da destinação do que sobra do processo. E o resíduo cresce com o insucesso do tratamento, porque 25% da matéria-prima se perde e 13% das varas são descartadas.</p>
 <p>A inconsistência vai declarada. O texto atribui o resultado global ao ácido bórico e ao bórax, e a tabela mostra os dois insumos duas ordens de grandeza abaixo do resíduo. As duas coisas são impressas pela obra e a ficha não as concilia. Para a tese o efeito é o mesmo nos dois caminhos, seja o insumo o vilão, seja o resíduo contaminado por ele. O que não se sustenta é a leitura de que o tratamento químico artesanal do bambu seja ambientalmente neutro.</p>
 <p>Há ainda uma divergência de escala. A produção anual aparece como 500 varas por hectare por ano na página 4 e como 1.500 varas em 3 hectares na página 11. As duas formas são impressas, e a diferença importa para quem for replicar o inventário.</p>
-<h2 id="o-que-nao-fica-no">5. O que não fica no colmo</h2>
+<h2 id="5-o-que-nao-fica-no-colmo">5. O que não fica no colmo</h2>
 <p>A crítica ambiental ganha força quando encontra a segunda metade da conta, e ela está medida em três obras independentes.</p>
-<p><strong>Penetração alta com retenção baixa.</strong> O artigo de 2023 tratou <em>Dendrocalamus giganteus</em>, <em>Bambusa vulgaris</em> e <em>Gigantochloa nigrociliata</em> com CCA a 4% em ciclo full-cell, com metade das amostras seca a 40 °C até cerca de 7% de umidade. A penetração média em colmo seco ficou em 92,9%, 91,0% e 93,9%, e a retenção ficou em 1,67, 1,53 e 1,77 kg/m³, ou 20,6%, 19,3% e 22,4% da meta de 8 kg/m³ que os próprios autores declaram <a class="cite" href="#ref-7">[7]</a>. E a conclusão da obra sobre tratabilidade é favorável.</p>
-<p><strong>Processo ativo contra processo passivo.</strong> A tese de Gauss mediu 14,79 e 21,79 kg/m³ em vácuo-pressão, 7,2 kg/m³ em CCB com autoclave full-cell e 2,2 kg/m³ por imersão <a class="cite" href="#ref-2">[2]</a>. A diferença entre os dois mundos é de uma ordem de grandeza, e ela aparece dentro da mesma espécie e do mesmo produto.</p>
-<p><strong>A chuva leva o que entrou.</strong> O ensaio com DOT entregou retenções que passam da meta e, depois de lixiviação severa, perdeu a ação fungicida. A formulação de tanino com hexamina segurou o boro antes da lixiviação e não segurou depois <a class="cite" href="#ref-2">[2, p. 202]</a>. O artigo com sal de lago e mistura de borato mostra o mesmo por outro lado, com o BBA alcançando classe I no EN 113 e o sal de lago bruto ficando em classe II e III, com retenção entre 4,6 e 20,6 kg/m³ e com o método de aplicação sem significância nos três fungos testados <a class="cite" href="#ref-8">[8]</a>.</p>
-<p><strong>Quem é Liese, e por que ele pesa.</strong> Walter Liese foi catedrático de Biologia da Madeira na Universidade de Hamburgo e é o autor que estrutura a preservação de bambu como campo técnico. A conferência de academia que ele proferiu no Congresso Mundial da IUFRO, em Ljubljana, em 1986, é a obra mais citada deste corpus em qualquer assunto de tratamento, e é a fonte da explicação anatômica de por que o colmo aceita mal o preservante <a class="cite" href="#ref-3">[3]</a>.</p>
-<p>Vale ler o que ele previu, e o que aconteceu com a previsão. Na página 4 daquela conferência, Liese descreve a destinação do resíduo com as palavras que a literatura levaria mais de três décadas para retomar: os perigos vêm do preservante perdido na preparação, no tratamento, na limpeza de equipamento e no descarte de sobras, e os aterros comuns só suportam quantidade limitada de bambu envenenado, enquanto aterros aprovados são raros ou desconhecidos <a class="cite" href="#ref-3">[3, p. 4]</a>.</p>
-<p>A observação ficou sem consequência por muito tempo. Ela aparece na conferência de 1986, é uma frase de um autor que todo mundo cita, e a conta que ela descreve não voltou à literatura como objeto de medição até a última década, quando a análise de ciclo de vida passou a quantificar o resíduo contaminado como impacto ambiental. A ACV do Acre <a class="cite" href="#ref-1">[1]</a> mede em 2025 o que Liese havia enunciado em 1986 sem instrumento para medir.</p>
+<p><strong>Penetração alta com retenção baixa.</strong> O artigo de 2023 tratou <em>Dendrocalamus giganteus</em>, <em>Bambusa vulgaris</em> e <em>Gigantochloa nigrociliata</em> com CCA a 4% em ciclo full-cell, com metade das amostras seca a 40 °C até cerca de 7% de umidade. A penetração média em colmo seco ficou em 92,9%, 91,0% e 93,9%, e a retenção ficou em 1,67, 1,53 e 1,77 kg/m³, ou 20,6%, 19,3% e 22,4% da meta de 8 kg/m³ que os próprios autores declaram <span class="cit">(Khatun et al., 2025, p. 7)</span>. E a conclusão da obra sobre tratabilidade é favorável.</p>
+<p><strong>Processo ativo contra processo passivo.</strong> A tese de Gauss mediu 14,79 e 21,79 kg/m³ em vácuo-pressão, 7,2 kg/m³ em CCB com autoclave full-cell e 2,2 kg/m³ por imersão <span class="cit">(Gauss, 2020, p. 3)</span>. A diferença entre os dois mundos é de uma ordem de grandeza, e ela aparece dentro da mesma espécie e do mesmo produto.</p>
+<p><strong>A chuva leva o que entrou.</strong> O ensaio com DOT entregou retenções que passam da meta e, depois de lixiviação severa, perdeu a ação fungicida. A formulação de tanino com hexamina segurou o boro antes da lixiviação e não segurou depois <span class="cit">(Gauss, 2020, p. 202)</span>. O artigo com sal de lago e mistura de borato mostra o mesmo por outro lado, com o BBA alcançando classe I no EN 113 e o sal de lago bruto ficando em classe II e III, com retenção entre 4,6 e 20,6 kg/m³ e com o método de aplicação sem significância nos três fungos testados <span class="cit">(Mwanja et al., 2024, p. 7)</span>.</p>
+<p><strong>Quem é Liese, e por que ele pesa.</strong> Walter Liese foi catedrático de Biologia da Madeira na Universidade de Hamburgo e é o autor que estrutura a preservação de bambu como campo técnico. A conferência de academia que ele proferiu no Congresso Mundial da IUFRO, em Ljubljana, em 1986, é a obra mais citada deste corpus em qualquer assunto de tratamento, e é a fonte da explicação anatômica de por que o colmo aceita mal o preservante<span class="cit">(Liese, 1986, p. 3)</span>.</p>
+<p>Vale ler o que ele previu, e o que aconteceu com a previsão. Na página 4 daquela conferência, Liese descreve a destinação do resíduo com as palavras que a literatura levaria mais de três décadas para retomar: os perigos vêm do preservante perdido na preparação, no tratamento, na limpeza de equipamento e no descarte de sobras, e os aterros comuns só suportam quantidade limitada de bambu envenenado, enquanto aterros aprovados são raros ou desconhecidos<span class="cit">(Liese, 1986, p. 4)</span>.</p>
+<p>A observação ficou sem consequência por muito tempo. Ela aparece na conferência de 1986, é uma frase de um autor que todo mundo cita, e a conta que ela descreve não voltou à literatura como objeto de medição até a última década, quando a análise de ciclo de vida passou a quantificar o resíduo contaminado como impacto ambiental. A ACV do Acre <span class="cit">(Araújo et al., 2025, p. 6)</span> mede em 2025 o que Liese havia enunciado em 1986 sem instrumento para medir.</p>
 <p>Isso não é acusação aos discípulos dele, e a formulação importa. A linha de pesquisa que seguiu o Liese desenvolveu método de impregnação, controle de retenção, ensaio biológico de bancada e anatomia do colmo, e é essa linha que sustenta tudo o que este documento afirma sobre penetração e retenção. O que faltou foi a parte que ele mesmo havia nomeado: o que acontece com o que sobra. A ausência é de pauta, e não de competência. O corpus é a prova dela, e a prova é indireta: as obras fichadas antes da ACV do Acre tratam de penetração, retenção, ensaio biológico e produto, e o resíduo tratado não aparece como objeto de medição em nenhuma delas.</p>
-<p>Liese havia formulado a regra em 1986, no texto que abre esta linha <a class="cite" href="#ref-3">[3, p. 3]</a>. E a frase que fecha o argumento ambiental está na página 5 da mesma obra <a class="cite" href="#ref-3">[3, p. 5]</a>. Como o bambu é tratado sobretudo em área rural, em instalações simples e por trabalhadores sem a qualificação técnica exigida, o perigo de dano ambiental é considerável.</p>
-<h2 id="a-pergunta-que-liga-esta-gaveta-a">6. A pergunta que liga esta gaveta à estrutural</h2>
+<p>Liese havia formulado a regra em 1986, no texto que abre esta linha <span class="cit">(Liese, 1986, p. 3)</span>. E a frase que fecha o argumento ambiental está na página 5 da mesma obra Como o bambu é tratado sobretudo em área rural, em instalações simples e por trabalhadores sem a qualificação técnica exigida, o perigo de dano ambiental é considerável<span class="cit">(Liese, 1986, p. 5)</span>.</p>
+<h2 id="6-a-pergunta-que-liga-esta-gaveta-a-estrutural">6. A pergunta que liga esta gaveta à estrutural</h2>
 <p>Quem ensaia bambu para estrutura mede uma peça cuja história raramente está declarada. Cinco variáveis decidem se aquele número vale para a obra, e todas as cinco estão nesta gaveta com página.</p>
-<p><strong>Se a peça estava protegida da umidade.</strong> O corpus separa uso sob cobertura de uso com contato com solo, e a diferença é de ordem de grandeza no resultado. Liese registra que o boro é o mais usado para colmo e produtos sob cobertura justamente porque contato com água ou solo induz lixiviação dos componentes tóxicos <a class="cite" href="#ref-3">[3, p. 3]</a>. O manual do NMBA prescreve retenção de 50 a 100 kg/m³ para creosoto em peça exposta e em contato com solo <a class="cite" href="#ref-9">[9, p. 57]</a>, e a revisão do KFRI cita o ensaio de cemitério com menos de 2 anos de vida para bambu sem tratamento contra 5 anos ou mais para peça sob cobertura e fora do solo.</p>
-<p><strong>A que temperatura e por quanto tempo foi exposta.</strong> O tratamento térmico tem faixa medida, e a faixa é estreita. Em <em>Dendrocalamus asper</em>, 175 °C por 30 min é o ótimo, e 200 °C reduz a resistência à flexão <a class="cite" href="#ref-10">[10]</a>. No ensaio com dois fungos, o limiar de 10% de perda de massa só é atingido a partir de 160 °C por 90 min, e em 180 °C a podridão parda avança <a class="cite" href="#ref-11">[11]</a>. Entre 175 e 200 °C estão, ao mesmo tempo, o tratamento que funciona e o que degrada a peça.</p>
-<p><strong>Se sofreu tratamento, e qual.</strong> Penetração e retenção são medidas separadamente, e no mesmo ensaio a primeira ficou em 92,9% enquanto a segunda ficou em 19,3% da meta <a class="cite" href="#ref-7">[7]</a>. Declarar "tratado" sem dizer retenção equivale a não declarar nada.</p>
-<p><strong>Teor de umidade no ensaio.</strong> A dissertação de Silva mediu variação de massa de +0,99% e de velocidade de ultrassom de -1,70% sob ataque de broca, ambas governadas pela umidade relativa, com correlação de 0,79 <a class="cite" href="#ref-6">[6]</a>. Um ensaio mecânico feito com colmo verde e outro feito com colmo a 12% não são o mesmo ensaio.</p>
-<p><strong>Densidade e retração antes e depois.</strong> A lixiviação em água corrente por 30 dias reduziu a densidade de 0,738 para 0,566 g/cm³ e elevou o inchamento em 24 h de 7,6% para 16% <a class="cite" href="#ref-12">[12]</a>. Medir resistência antes de entender a estabilidade dimensional mede menos do que aparenta.</p>
+<p><strong>Se a peça estava protegida da umidade.</strong> O corpus separa uso sob cobertura de uso com contato com solo, e a diferença é de ordem de grandeza no resultado. Liese registra que o boro é o mais usado para colmo e produtos sob cobertura justamente porque contato com água ou solo induz lixiviação dos componentes tóxicos <span class="cit">(Liese, 1986, p. 3)</span>. O manual do NMBA prescreve retenção de 50 a 100 kg/m³ para creosoto em peça exposta e em contato com solo <span class="cit">(National et al., 2006, p. 57)</span>, e a revisão do KFRI cita o ensaio de cemitério com menos de 2 anos de vida para bambu sem tratamento contra 5 anos ou mais para peça sob cobertura e fora do solo.</p>
+<p><strong>A que temperatura e por quanto tempo foi exposta.</strong> O tratamento térmico tem faixa medida, e a faixa é estreita. Em <em>Dendrocalamus asper</em>, 175 °C por 30 min é o ótimo, e 200 °C reduz a resistência à flexão <span class="cit">(Jimenez jr et al., 2024, p. 10)</span>. No ensaio com dois fungos, o limiar de 10% de perda de massa só é atingido a partir de 160 °C por 90 min, e em 180 °C a podridão parda avança <span class="cit">(Jimenez jr et al., 2024, p. 4)</span>. Entre 175 e 200 °C estão, ao mesmo tempo, o tratamento que funciona e o que degrada a peça.</p>
+<p><strong>Se sofreu tratamento, e qual.</strong> Penetração e retenção são medidas separadamente, e no mesmo ensaio a primeira ficou em 92,9% enquanto a segunda ficou em 19,3% da meta <span class="cit">(Khatun et al., 2025, p. 7)</span>. Declarar "tratado" sem dizer retenção equivale a não declarar nada.</p>
+<p><strong>Teor de umidade no ensaio.</strong> A dissertação de Silva mediu variação de massa de +0,99% e de velocidade de ultrassom de -1,70% sob ataque de broca, ambas governadas pela umidade relativa, com correlação de 0,79 <span class="cit">(Silva, 2011, p. 3)</span>. Um ensaio mecânico feito com colmo verde e outro feito com colmo a 12% não são o mesmo ensaio.</p>
+<p><strong>Densidade e retração antes e depois.</strong> A lixiviação em água corrente por 30 dias reduziu a densidade de 0,738 para 0,566 g/cm³ e elevou o inchamento em 24 h de 7,6% para 16% <span class="cit">(Amaral et al., 2023, p. 4)</span>. Medir resistência antes de entender a estabilidade dimensional mede menos do que aparenta.</p>
 <p>É essa a ligação que o texto faz com a frente estrutural. Esta gaveta não decide se a casa fica de pé. Ela diz em que condição a peça que sustenta a casa foi medida.</p>
-<h2 id="qual-tratamento-para-qual">7. Qual tratamento, para qual uso</h2>
+<h2 id="7-qual-tratamento-para-qual-uso">7. Qual tratamento, para qual uso</h2>
 <p>O corpus permite montar uma matriz de três situações de exposição, e a matriz é o que a pergunta pede. O que falta nela, e fica escrito, é a coluna que transforma desempenho em anos.</p>
-<p><strong>Uso interior, protegido de chuva e de solo, peça seca.</strong> A exigência de produto é a menor do conjunto. O boro é o preservante mais usado para essa situação, pela razão que Liese dá. O ensaio com EN 113, três fungos e 16 semanas colocou o octaborato dissódico a 2% e a 6% em classe I, com perda de massa abaixo de 5%, nos dois métodos de aplicação. O sal de lago bruto, nas mesmas concentrações, ficou em classe II e III <a class="cite" href="#ref-8">[8]</a>. Para essa exposição, o produto com evidência convergente é o borato de sódio, e a formulação importa mais do que o método de banho.</p>
+<p><strong>Uso interior, protegido de chuva e de solo, peça seca.</strong> A exigência de produto é a menor do conjunto. O boro é o preservante mais usado para essa situação, pela razão que Liese dá. O ensaio com EN 113, três fungos e 16 semanas colocou o octaborato dissódico a 2% e a 6% em classe I, com perda de massa abaixo de 5%, nos dois métodos de aplicação. O sal de lago bruto, nas mesmas concentrações, ficou em classe II e III <span class="cit">(Mwanja et al., 2024, p. 7)</span>. Para essa exposição, o produto com evidência convergente é o borato de sódio, e a formulação importa mais do que o método de banho.</p>
 <p><strong>Uso abrigado com umidade, sob cobertura mas exposto a condensação e a respingo.</strong> A exigência sobe porque o boro lixivia. O corpus não tem ensaio de campo para essa situação, e o que existe é a recomendação da revisão estrutural de Kaminski de boro e de cobre azol, com a declaração de que o percentual de retenção ainda precisa ser determinado. Aqui a frente pode dizer o que se costuma usar e não pode dizer o que funciona.</p>
 <p><strong>Uso externo ou em contato com solo.</strong> É a situação em que o corpus é mais honesto e menos útil. O manual prescreve creosoto com 50 a 100 kg/m³ para essa condição, e manda verificar a presença pela cor e pelo odor. Camadas com CCA e CCB são a prática majoritária no Brasil, com 80% e 15,0% do volume na indústria de madeira. E o ensaio de campo citado pela revisão do KFRI dá menos de 2 anos para bambu sem tratamento enterrado, sem dar o número para o bambu tratado pela mesma via.</p>
-<p><strong>Estrutura efêmera, desmontável, de vida curta.</strong> A lição da frente de cúpulas entra aqui e merece precisão, porque é fácil dizer mais do que se mediu. A cúpula de 2014 foi montada com 165 varas e cobertura leve de papelão resinado unida por velcro. Na inspeção de 2017, três anos depois, foram identificadas oito varas rachadas entre as 165, e o reparo foi feito no local por injeção de poliuretano expansivo, lixamento e nova impermeabilização <a class="cite" href="#ref-13">[13]</a>. A estrutura foi desmontada depois, e não há medição de carga nem diagnóstico pericial que atribua causa à falha. O que esse episódio sustenta é estreito e vale: numa estrutura efêmera, o que falhou primeiro foi a ligação e a cobertura, antes de qualquer questão de preservação do colmo. Preservar melhor não teria salvado a peça rachada na conexão.</p>
+<p><strong>Estrutura efêmera, desmontável, de vida curta.</strong> A lição da frente de cúpulas entra aqui e merece precisão, porque é fácil dizer mais do que se mediu. A cúpula de 2014 foi montada com 165 varas e cobertura leve de papelão resinado unida por velcro. Na inspeção de 2017, três anos depois, foram identificadas oito varas rachadas entre as 165, e o reparo foi feito no local por injeção de poliuretano expansivo, lixamento e nova impermeabilização <span class="cit">(Takwara, 2012, p. 1)</span>. A estrutura foi desmontada depois, e não há medição de carga nem diagnóstico pericial que atribua causa à falha. O que esse episódio sustenta é estreito e vale: numa estrutura efêmera, o que falhou primeiro foi a ligação e a cobertura, antes de qualquer questão de preservação do colmo. Preservar melhor não teria salvado a peça rachada na conexão.</p>
 <p>Essa conclusão tem consequência direta para a escolha de tratamento, e ela responde à pergunta do melhor modelo de indústria. O tratamento mais caro e ambientalmente mais pesado não se justifica em peça que vai ser desmontada em três anos, e o tratamento mais barato não serve em peça que vai ficar enterrada. O critério de escolha é a vida útil exigida pela obra, e o corpus não tem uma única obra que converta classe de ensaio em vida útil.</p>
-<h2 id="o-que-a-industria-brasileira">8. O que a indústria brasileira usa</h2>
-<p>O dado de escala está na nota técnica do IEMA-ES de 2023 <a class="cite" href="#ref-14">[14]</a>. Nas empresas de preservação de madeira do Brasil, o CCA respondeu por 80% do volume utilizado, e o conjunto CCB, lindane e tribromofenato de sódio por 15,0%. O óleo creosoto ficou em 5,0%. A mesma nota classifica CCB e creosoto como extremamente tóxicos, classe I, e desaconselha creosoto em residência.</p>
-<p>O regime jurídico acompanha. O Ibama mantém o Tanalith CCA-C sob a Portaria 240/2019 e a Lei 10.357/2001, com autorização de 120 dias, taxa de R$ 84,45 a R$ 1.688,97, guarda de arquivo por 5 anos, comunicação de acidente em 48 h e vedação de contato com alimentos <a class="cite" href="#ref-15">[15]</a>.</p>
-<p>Do lado do custo, a Embrapa COT 110 dá 6,5 kg/m³ de retenção para atender a NBR 16143, com custo de R$ 62,81 por metro cúbico ou R$ 2,44 por moirão <a class="cite" href="#ref-16">[16]</a>. É a única obra do corpus que fecha a conta do tratamento em reais, e ela é de madeira, não de bambu.</p>
+<h2 id="8-o-que-a-industria-brasileira-usa">8. O que a indústria brasileira usa</h2>
+<p>O dado de escala está na nota técnica do IEMA-ES de 2023 <span class="cit">(Erler, 2023, p. 2)</span>. Nas empresas de preservação de madeira do Brasil, o CCA respondeu por 80% do volume utilizado, e o conjunto CCB, lindane e tribromofenato de sódio por 15,0%. O óleo creosoto ficou em 5,0%. A mesma nota classifica CCB e creosoto como extremamente tóxicos, classe I, e desaconselha creosoto em residência.</p>
+<p>O regime jurídico acompanha. O Ibama mantém o Tanalith CCA-C sob a Portaria 240/2019 e a Lei 10.357/2001, com autorização de 120 dias, taxa de R$ 84,45 a R$ 1.688,97, guarda de arquivo por 5 anos, comunicação de acidente em 48 h e vedação de contato com alimentos <span class="cit">(Ibama, 2024, p. 2)</span>.</p>
+<p>Do lado do custo, a Embrapa COT 110 dá 6,5 kg/m³ de retenção para atender a NBR 16143, com custo de R$ 62,81 por metro cúbico ou R$ 2,44 por moirão <span class="cit">(Tonini et al., 2024, p. 2)</span>. É a única obra do corpus que fecha a conta do tratamento em reais, e ela é de madeira, não de bambu.</p>
 <p>A assimetria entre as duas contas merece registro. Existe preço por metro cúbico de tratamento de madeira e existe percentual de uso por produto no Brasil. Não existe custo de tratamento de bambu por metro cúbico nem custo do passivo que o resíduo gera.</p>
-<h2 id="o-creosoto-e-a-armadilha-da">9. O creosoto, e a armadilha da cor</h2>
-<p>O creosoto aparece em 10 obras do corpus e numa décima primeira sob o nome alcatrão. A única que o trata como braço de ensaio é a de Cordero, que comparou CCA, pentox neutro e alcatrão em duas variedades de <em>Bambusa vulgaris</em> <a class="cite" href="#ref-17">[17]</a>.</p>
-<p>O manual do NMBA de 2006 é o documento mais operacional. Prescreve creosoto com retenção de 50 a 100 kg/m³ para peça exposta e em contato com solo, processo a quente a 90 °C por 2 a 3 h, e indica o produto para bambu usado como armadura em pau a pique ou cimento <a class="cite" href="#ref-9">[9, p. 57]</a>. E diz como se verifica se o produto está no colmo, pela cor castanho-escura e pelo odor característico <a class="cite" href="#ref-9">[9, p. 53]</a>.</p>
-<p>Esse trecho é o que limita qualquer defesa do creosoto. Presença não é dose. Um preservante cuja verificação é a cor e o cheiro não passa pelo controle que as outras fichas usam, onde retenção e penetração são medidas. Liese registra o motivo do abandono <a class="cite" href="#ref-3">[3, p. 3]</a>, com o manuseio desagradável do colmo e os efeitos ambientais colaterais.</p>
-<h2 id="metodos-e-o-gargalo-de">10. Métodos, e o gargalo de escala</h2>
-<p>A revisão do KFRI compara seis métodos, três de deslocamento de seiva e três de difusão, mais imersão de bambu seco, banho quente-frio com creosoto e vácuo-pressão. A retenção de CCA varia com o método, com 5 kg/m³ na imersão de bambu verde, cerca de 10 na imersão de bambu seco por 6 dias e 18 na vaporização de 2,5 h seguida de 48 h de difusão <a class="cite" href="#ref-18">[18]</a>. A aplicação a pincel, que é o que a oficina faz quando não tem nada, não aparece na obra.</p>
-<p>O manual do NMBA traz o deslocamento de seiva com números de campo, cinco a seis colmos por vez, 3 h e 6 h de fluxo, 1 a 1,5 kg/cm² de pressão, 30 min de complemento, concentrações de 6 a 12%, 3 a 5% e 4% conforme o sal, e 6 a 7 dias sem pressão <a class="cite" href="#ref-9">[9]</a>. O manual do INBAR sobre deslocamento por gravidade dá USD 500 para 50 bambus por dia, com gotejamento de 21, 19 e 20 h em demonstração de campo <a class="cite" href="#ref-19">[19]</a>.</p>
-<p>A revisão de Kaminski, escrita para engenheiros estruturais, é a mais cética do conjunto. Diz que muitos preservantes têm eficácia limitada ou são inadequados por risco à saúde, cita CCA, ACA, creosoto e clorpirifós, recomenda boro e cobre azol, e não dá número de retenção, porque declara que o percentual ainda precisa ser determinado <a class="cite" href="#ref-20">[20]</a>.</p>
-<h2 id="o-caminho-sem-quimica-e-o-que-ele">11. O caminho sem química, e o que ele custa</h2>
+<h2 id="9-o-creosoto-e-a-armadilha-da-cor">9. O creosoto, e a armadilha da cor</h2>
+<p>O creosoto aparece em 10 obras do corpus e numa décima primeira sob o nome alcatrão. A única que o trata como braço de ensaio é a de Cordero, que comparou CCA, pentox neutro e alcatrão em duas variedades de <em>Bambusa vulgaris</em> <span class="cit">(Cordero, 1990, p. 1)</span>.</p>
+<p>O manual do NMBA de 2006 é o documento mais operacional. Prescreve creosoto com retenção de 50 a 100 kg/m³ para peça exposta e em contato com solo, processo a quente a 90 °C por 2 a 3 h, e indica o produto para bambu usado como armadura em pau a pique ou cimento <span class="cit">(National et al., 2006, p. 57)</span>. E diz como se verifica se o produto está no colmo, pela cor castanho-escura e pelo odor característico <span class="cit">(National et al., 2006, p. 53)</span>.</p>
+<p>Esse trecho é o que limita qualquer defesa do creosoto. Presença não é dose. Um preservante cuja verificação é a cor e o cheiro não passa pelo controle que as outras fichas usam, onde retenção e penetração são medidas. Liese registra o motivo do abandono <span class="cit">(Liese, 1986, p. 3)</span>, com o manuseio desagradável do colmo e os efeitos ambientais colaterais.</p>
+<h2 id="10-metodos-e-o-gargalo-de-escala">10. Métodos, e o gargalo de escala</h2>
+<p>A revisão do KFRI compara seis métodos, três de deslocamento de seiva e três de difusão, mais imersão de bambu seco, banho quente-frio com creosoto e vácuo-pressão. A retenção de CCA varia com o método, com 5 kg/m³ na imersão de bambu verde, cerca de 10 na imersão de bambu seco por 6 dias e 18 na vaporização de 2,5 h seguida de 48 h de difusão <span class="cit">(Gnanaharan, 2000, p. 3)</span>. A aplicação a pincel, que é o que a oficina faz quando não tem nada, não aparece na obra.</p>
+<p>O manual do NMBA traz o deslocamento de seiva com números de campo, cinco a seis colmos por vez, 3 h e 6 h de fluxo, 1 a 1,5 kg/cm² de pressão, 30 min de complemento, concentrações de 6 a 12%, 3 a 5% e 4% conforme o sal, e 6 a 7 dias sem pressão <span class="cit">(National et al., 2006, p. 2)</span>. O manual do INBAR sobre deslocamento por gravidade dá USD 500 para 50 bambus por dia, com gotejamento de 21, 19 e 20 h em demonstração de campo <span class="cit">(Rao, 2001, p. 2)</span>.</p>
+<p>A revisão de Kaminski, escrita para engenheiros estruturais, é a mais cética do conjunto. Diz que muitos preservantes têm eficácia limitada ou são inadequados por risco à saúde, cita CCA, ACA, creosoto e clorpirifós, recomenda boro e cobre azol, e não dá número de retenção, porque declara que o percentual ainda precisa ser determinado <span class="cit">(Kaminski et al., 2016, p. 1)</span>.</p>
+<h2 id="11-o-caminho-sem-quimica-e-o-que-ele-custa">11. O caminho sem química, e o que ele custa</h2>
 <p>Se a tese é que o preço ambiental do tratamento químico não se justifica, a pergunta seguinte é o que existe no lugar. O corpus tem quatro respostas, e nenhuma delas é gratuita.</p>
-<p>O tratamento térmico em <em>Dendrocalamus asper</em> a 175 e 200 °C por 30 e 60 min, em vapor e em óleo de fritura usado, encontrou ótimo em 175 °C por 30 min <a class="cite" href="#ref-10">[10]</a>. A retração caiu de 4,03% para cerca de 2,2% e o inchamento de 8,54% para algo entre 4,68% e 5,80%. A resistência à flexão foi de 125,20 MPa para 85,81 MPa no vapor e 136,26 MPa no óleo. A perda de massa do tratamento não está no artigo, e não há ensaio biológico.</p>
-<p>O segundo artigo térmico mede o que o primeiro não mediu. Com dois fungos e 16 semanas, o limiar de 10% de perda de massa é atingido a partir de 160 °C por 90 min em <em>Bambusa spinosa</em>, e em 180 °C a podridão parda avança em <em>D. asper</em> <a class="cite" href="#ref-11">[11]</a>. O custo aparece no mesmo trabalho, com queda de 56% na resistência à flexão no tratamento mais severo.</p>
-<p>O revestimento de óleo de tungue com zircônia protege superfície e não trata colmo <a class="cite" href="#ref-21">[21]</a>. A massa residual a 300 °C vai de 72,6% para 26,7% na amostra nua e de 43,1% para 79,7% com a formulação de 0,6 g/ml, e a obra não mede absorção de água, fungo nem resistência após exposição.</p>
-<p>A secagem por micro-ondas a vácuo levou 12 h para ir de 67,1% a 14,5% de umidade, contra 288 h da estufa convencional, com 4,4%/h contra 0,18%/h <a class="cite" href="#ref-22">[22]</a>. Os defeitos aparecem como escore e porcentagem, e a base do colmo se comporta pior que o topo. A própria obra considera a rota combinada antieconômica.</p>
-<h2 id="como-se-mede-e-como-nao-se">12. Como se mede, e como não se mede</h2>
-<p>O corpus tem instrumento consolidado para laboratório. O EN 113 com <em>Coniophora puteana</em>, <em>Gloeophyllum trabeum</em> e <em>Trametes versicolor</em> por 16 semanas, classificado em classes de resistência, aparece em duas obras <a class="cite" href="#ref-8">[8, 11]</a>. O ensaio de cemitério aparece uma vez, citado pela revisão do KFRI, com menos de 2 anos de vida para bambu sem tratamento e até 5 anos ou mais para peça sob cobertura e fora do solo <a class="cite" href="#ref-18">[18]</a>.</p>
-<p>Durabilidade em serviço de bambu tratado não existe no corpus, e as obras dizem isso com essas palavras. A tese de Gauss registra o campo como atividade futura <a class="cite" href="#ref-2">[2, p. 254]</a>. A dissertação de Silva conclui que 20 semanas de ensaio não permitem inferir durabilidade do tratamento com ácido pirolenhoso <a class="cite" href="#ref-6">[6, p. 95]</a>. A revisão do KFRI declara que a literatura é de bancada e recorre a valores de retenção de madeira.</p>
-<p>Também não existe norma de tratamento de bambu. A revisão sistemática de Adier lista 25 normas, separadas em bambu, madeira, compósito, fibra e código nacional, e nenhuma delas é norma de tratamento ou preservação <a class="cite" href="#ref-23">[23]</a>. A coluna de tratamento da tabela saiu corrompida na extração, e a ficha não a atribui a norma nenhuma.</p>
+<p>O tratamento térmico em <em>Dendrocalamus asper</em> a 175 e 200 °C por 30 e 60 min, em vapor e em óleo de fritura usado, encontrou ótimo em 175 °C por 30 min <span class="cit">(Jimenez jr et al., 2024, p. 10)</span>. A retração caiu de 4,03% para cerca de 2,2% e o inchamento de 8,54% para algo entre 4,68% e 5,80%. A resistência à flexão foi de 125,20 MPa para 85,81 MPa no vapor e 136,26 MPa no óleo. A perda de massa do tratamento não está no artigo, e não há ensaio biológico.</p>
+<p>O segundo artigo térmico mede o que o primeiro não mediu. Com dois fungos e 16 semanas, o limiar de 10% de perda de massa é atingido a partir de 160 °C por 90 min em <em>Bambusa spinosa</em>, e em 180 °C a podridão parda avança em <em>D. asper</em> <span class="cit">(Jimenez jr et al., 2024, p. 4)</span>. O custo aparece no mesmo trabalho, com queda de 56% na resistência à flexão no tratamento mais severo.</p>
+<p>O revestimento de óleo de tungue com zircônia protege superfície e não trata colmo <span class="cit">(Moy et al., 2025, p. 2)</span>. A massa residual a 300 °C vai de 72,6% para 26,7% na amostra nua e de 43,1% para 79,7% com a formulação de 0,6 g/ml, e a obra não mede absorção de água, fungo nem resistência após exposição.</p>
+<p>A secagem por micro-ondas a vácuo levou 12 h para ir de 67,1% a 14,5% de umidade, contra 288 h da estufa convencional, com 4,4%/h contra 0,18%/h <span class="cit">(Kumar, 2024, p. 2)</span>. Os defeitos aparecem como escore e porcentagem, e a base do colmo se comporta pior que o topo. A própria obra considera a rota combinada antieconômica.</p>
+<h2 id="12-como-se-mede-e-como-nao-se-mede">12. Como se mede, e como não se mede</h2>
+<p>O corpus tem instrumento consolidado para laboratório. O EN 113 com <em>Coniophora puteana</em>, <em>Gloeophyllum trabeum</em> e <em>Trametes versicolor</em> por 16 semanas, classificado em classes de resistência, aparece em duas obras <span class="cit">(Mwanja et al., 2024, p. 7)</span>. O ensaio de cemitério aparece uma vez, citado pela revisão do KFRI, com menos de 2 anos de vida para bambu sem tratamento e até 5 anos ou mais para peça sob cobertura e fora do solo <span class="cit">(Gnanaharan, 2000, p. 3)</span>.</p>
+<p>Durabilidade em serviço de bambu tratado não existe no corpus, e as obras dizem isso com essas palavras. A tese de Gauss registra o campo como atividade futura <span class="cit">(Gauss, 2020, p. 254)</span>. A dissertação de Silva conclui que 20 semanas de ensaio não permitem inferir durabilidade do tratamento com ácido pirolenhoso <span class="cit">(Silva, 2011, p. 95)</span>. A revisão do KFRI declara que a literatura é de bancada e recorre a valores de retenção de madeira.</p>
+<p>Também não existe norma de tratamento de bambu. A revisão sistemática de Adier lista 25 normas, separadas em bambu, madeira, compósito, fibra e código nacional, e nenhuma delas é norma de tratamento ou preservação <span class="cit">(Adier et al., 2023, p. 4)</span>. A coluna de tratamento da tabela saiu corrompida na extração, e a ficha não a atribui a norma nenhuma.</p>
 <p>O que isso significa para a tese é direto. Um produto químico cujo efeito não se mede em serviço, cuja norma de aplicação não existe e cujo resíduo responde por 91% do impacto ambiental do sistema tem, hoje, custo medido e benefício não medido.</p>
-<h2 id="o-risco-com">13. O risco com número</h2>
+<h2 id="13-o-risco-com-numero">13. O risco com número</h2>
 <p>Quatro obras medem o que sai do material tratado quando ele é exposto a água, solo, fogo ou lixiviação.</p>
-<p>Mourão de CCA enterrado elevou o arsênio do solo em 129,2% e ficou 32,3% acima do valor máximo de investigação agrícola da CONAMA 420/2009, com perda de 55,0% nos moirões <a class="cite" href="#ref-24">[24]</a>.</p>
-<p>Cinza de madeira tratada com CCA, lixiviada com água ultrapura, entregou 59,45 mg/L de arsênio e 54,28 mg/L de cromo, contra 0,70 e 0,30 mg/L da mesma queima com madeira não tratada <a class="cite" href="#ref-25">[25]</a>. A obra não compara com a NBR 10004 nem com a CONAMA, e a ficha diz que afirmar "excede o limite" é acréscimo de quem lê.</p>
-<p>Resíduo de madeira tratada com CCA e CCB, classificado pela NBR 10004, liberou fluoreto entre 24 e 27 mg/L contra limite de 1,5 mg/L <a class="cite" href="#ref-26">[26]</a>. E produtos de preservação com boro têm, no perfil toxicológico do ATSDR, três valores de referência derivados, com três outros explicitamente não derivados por falta de dado <a class="cite" href="#ref-27">[27]</a>.</p>
-<p>Contra o que comparar, o corpus agora tem. A OMS fixa 2,4 mg/L para boro <a class="cite" href="#ref-28">[28]</a> e 2 mg/L para cobre na água de consumo <a class="cite" href="#ref-29">[29]</a>, a segunda condicionada a homeostase normal do cobre, sem NOAEL impresso na ficha de 2022. A CONAMA 357 fixa, para classe 1, boro total em 0,5 mg/L e cobre dissolvido em 0,009 mg/L, enquanto a tabela de lançamento admite 5,0 mg/L de boro e 1,0 mg/L de cobre <a class="cite" href="#ref-30">[30]</a>.</p>
-<p>Esses números não são o mesmo número, e é aí que a maior parte da confusão acontece. Limite de água de consumo, limite de lançamento em corpo receptor e limite de lixiviado de madeira tratada medem coisas diferentes. A EPA, na reavaliação do cobre de 2009, reconhece tratamento de madeira como categoria de uso e não avalia retenção nem eficácia, adiando a análise <a class="cite" href="#ref-31">[31]</a>. Quem quiser citar limite de lixiviado de madeira tratada não encontra esse limite em norma federal no corpus.</p>
-<h2 id="um-caminho-de-prova-que-existe-e-nao-foi">14. Um caminho de prova que existe e não foi usado</h2>
+<p>Mourão de CCA enterrado elevou o arsênio do solo em 129,2% e ficou 32,3% acima do valor máximo de investigação agrícola da CONAMA 420/2009, com perda de 55,0% nos moirões <span class="cit">(Eloy et al., 2025, p. 4)</span>.</p>
+<p>Cinza de madeira tratada com CCA, lixiviada com água ultrapura, entregou 59,45 mg/L de arsênio e 54,28 mg/L de cromo, contra 0,70 e 0,30 mg/L da mesma queima com madeira não tratada <span class="cit">(Scussel, 2020, p. 4)</span>. A obra não compara com a NBR 10004 nem com a CONAMA, e a ficha diz que afirmar "excede o limite" é acréscimo de quem lê.</p>
+<p>Resíduo de madeira tratada com CCA e CCB, classificado pela NBR 10004, liberou fluoreto entre 24 e 27 mg/L contra limite de 1,5 mg/L <span class="cit">(Ferrarini et al., 2012, p. 2)</span>. E produtos de preservação com boro têm, no perfil toxicológico do ATSDR, três valores de referência derivados, com três outros explicitamente não derivados por falta de dado <span class="cit">(Agency, 2010, p. 5)</span>.</p>
+<p>Contra o que comparar, o corpus agora tem. A OMS fixa 2,4 mg/L para boro <span class="cit">(World, 2009, p. 22)</span> e 2 mg/L para cobre na água de consumo <span class="cit">(World, 2004, p. 2)</span>, a segunda condicionada a homeostase normal do cobre, sem NOAEL impresso na ficha de 2022. A CONAMA 357 fixa, para classe 1, boro total em 0,5 mg/L e cobre dissolvido em 0,009 mg/L, enquanto a tabela de lançamento admite 5,0 mg/L de boro e 1,0 mg/L de cobre <span class="cit">(Conselho, 2005, p. 1)</span>.</p>
+<p>Esses números não são o mesmo número, e é aí que a maior parte da confusão acontece. Limite de água de consumo, limite de lançamento em corpo receptor e limite de lixiviado de madeira tratada medem coisas diferentes. A EPA, na reavaliação do cobre de 2009, reconhece tratamento de madeira como categoria de uso e não avalia retenção nem eficácia, adiando a análise <span class="cit">(United, 2009, p. 2)</span>. Quem quiser citar limite de lixiviado de madeira tratada não encontra esse limite em norma federal no corpus.</p>
+<h2 id="14-um-caminho-de-prova-que-existe-e-nao-foi-usado">14. Um caminho de prova que existe e não foi usado</h2>
 <p>A provocação seria mais fraca se não houvesse como testá-la, e há. O corpus mostra os instrumentos.</p>
 <p>O ensaio de lixiviação com prazo e com medição de perda de ação fungicida, como a tese de Gauss fez. O ensaio de cemitério com prazo, como o FRI cita. A medição de retenção com penetração declarada lado a lado, como o BAM-055 fez. E a análise de ciclo de vida com fronteira declarada, como a do Acre fez.</p>
 <p>O que falta é juntar as quatro coisas num mesmo sistema. Nenhuma obra do corpus mede, para a mesma peça, retenção efetiva, lixiviação em campo, durabilidade em serviço e carga ambiental do resíduo gerado. Cada uma mede um pedaço, e é por isso que a conta da insustentabilidade pode ser montada por soma de documentos, mas não pode ser fechada por um único ensaio.</p>
-<h2 id="o-que-a-frente-pode-afirmar-e-o-que-nao">15. O que a frente pode afirmar, e o que não pode</h2>
+<h2 id="15-o-que-a-frente-pode-afirmar-e-o-que-nao-pode">15. O que a frente pode afirmar, e o que não pode</h2>
 <p><strong>Pode afirmar, com fonte e página.</strong> Que a escolha de tratamento se faz por exposição, e que o corpus tem classificação de exposição, desempenho por classe e custo ambiental medido, cada um em obra diferente. Que a penetração do preservante no bambu é alta e a retenção é baixa, no mesmo ensaio. Que o boro lixivia e que a lixiviação anula a ação fungicida. Que cerca de 93% do impacto ambiental da produção artesanal no Acre é toxicidade carcinogênica humana e que o resíduo contaminado responde por 91% desse impacto. Que 25% da matéria-prima se perde no tratamento. Que nenhuma obra mede durabilidade em serviço de bambu tratado. Que não existe norma de tratamento de bambu.</p>
 <p><strong>Não pode afirmar.</strong> Que existe o melhor tratamento, porque nenhuma obra do corpus converte classe de ensaio em vida útil por situação de uso. Que a ACV do Acre provou contaminação de solo ou de água, porque ela mediu potencial de impacto por modelo. Que o tratamento químico nunca se justifica, porque o corpus não tem ensaio de campo que permita dizer isso de qualquer produto. Que o creosoto é adequado, porque a verificação prescrita para ele é a cor. Que existe limite normativo de lixiviado de madeira tratada no Brasil, porque no corpus não existe.</p>
 <p><strong>E pode afirmar uma coisa sobre o próprio corpus.</strong> A literatura de tratamento de bambu mede penetração com muito mais frequência do que retenção, e mede eficácia de laboratório com muito mais frequência do que durabilidade em serviço. Um estado da arte que declarasse o tratamento do bambu resolvido estaria inventando fechamento sobre um conjunto em que a pergunta central do usuário, quanto tempo essa peça dura na minha obra, permanece sem resposta medida.</p>
-<h2 id="as-lacunas">16. As lacunas, nomeadas</h2>
+<h2 id="16-as-lacunas-nomeadas">16. As lacunas, nomeadas</h2>
 <p>Primeira, durabilidade em serviço de bambu tratado, em qualquer produto. Nenhuma obra do corpus mede com prazo.</p>
 <p>Segunda, retenção de creosoto em bambu com instrumento. O manual prescreve 50 a 100 kg/m³ e manda conferir pela cor.</p>
 <p>Terceira, ensaio de cupim para os tratamentos testados só com fungo. A tese de Gauss não tem, o artigo térmico de 2024 não tem, o BAM-055 não tem ensaio biológico nenhum.</p>
 <p>Quarta, norma de tratamento de bambu que fixe retenção por classe de uso. A revisão de Adier encontrou 25 normas e nenhuma de tratamento.</p>
 <p>Quinta, ensaio integrado, na mesma peça, de retenção, lixiviação, durabilidade e carga ambiental do resíduo.</p>
-<p>Sexta, relação entre composição do colmo e tratabilidade ao longo da vida da planta. O artigo sobre <em>Bambusa bambos</em> mede holocelulose de 61,6% a 70,5%, lignina de 22,5% a 27,6% e aumento de 228% nos extrativos da primeira para a terceira idade, com idade significativa e altura não significativa <a class="cite" href="#ref-32">[32]</a>. A ligação disso com ataque biológico é sugerida e não medida.</p>
+<p>Sexta, relação entre composição do colmo e tratabilidade ao longo da vida da planta. O artigo sobre <em>Bambusa bambos</em> mede holocelulose de 61,6% a 70,5%, lignina de 22,5% a 27,6% e aumento de 228% nos extrativos da primeira para a terceira idade, com idade significativa e altura não significativa <span class="cit">(Hossain et al., 2024, p. 1)</span>. A ligação disso com ataque biológico é sugerida e não medida.</p>
 <p>Sétima, e é a que mais custa à frente, a conversão de classe de ensaio em vida útil por situação de uso. Nenhuma obra do corpus diz quantos anos dura, sob cobertura, uma peça que atingiu classe I no EN 113.</p>
-<h2 id="bibliografia">Bibliografia consultada</h2>
+<h1 id="bibliografia">Bibliografia consultada</h1>
 <p>Numeração pela ordem da primeira citação. Cada entrada diz o que a obra sustenta <strong>e o que ela não autoriza concluir</strong>, porque é no limite de cada fonte que este texto declara onde para. As fichas completas, com citação literal conferida página a página, estão no quadro técnico e nos arquivos <code>.md</code> do diretório da gaveta.</p>
-<p class="ref" id="ref-1"><strong>[1]</strong> ARAÚJO, L. M. de; GIANELLI, B. F.; MANCINI, S. D.; MEDEIROS, G. A. de. <em>Life cycle assessment of the artisanal bamboo pole (Guadua angustifolia) production in the Brazilian Amazon</em>. Brazilian Journal of Science, v. 4, n. 4, p. 13-28, 2025. DOI 10.14295/bjs.v4i4.719. <strong>Limite da fonte:</strong> Mede potencial de impacto ambiental por modelo de caracterização, numa única unidade de produção. Não autoriza concluir contaminação de solo ou de água medida, durabilidade, nem comparação entre produtos. Ficha: <code>ficha-araujo-2025-acv-acre.md</code>.</p>
-<p class="ref" id="ref-2"><strong>[2]</strong> GAUSS, C. <em>Tratamento preservativo e modificação química do bambu para fins estruturais</em>. Tese (doutorado em Engenharia e Ciência dos Materiais), 2020. Sem DOI registrado. <strong>Limite da fonte:</strong> Compara processos na mesma espécie e produto. Não converte classe de ensaio em vida útil; a própria tese registra o ensaio de campo como atividade futura. Ficha: <code>ficha-gauss-2020-tese-tratamentos.md</code>.</p>
-<p class="ref" id="ref-3"><strong>[3]</strong> LIESE, W. <em>Preservation of Bamboo in Service</em>. Academy Lecture, IUFRO World Congress, Ljubljana, 1986. 5 p. Sem DOI registrado. <strong>Limite da fonte:</strong> Síntese de autoridade, sem dados próprios nem tabela de resultados. Sustenta diagnóstico e estado da arte; não sustenta número de desempenho. Ficha: <code>ficha-liese-1986-preservation-bamboo-service.md</code>.</p>
-<p class="ref" id="ref-4"><strong>[4]</strong> OLIVEIRA, A. G.; SILVA, M. H. M.; GARLET, J. *Coleoborers in <em>Bambusa</em> sp. in the Southern Amazon*. Brazilian Journal of Biology, v. 83, e237813, 2023. DOI 10.1590/1519-6984.237813. <strong>Limite da fonte:</strong> Mede voo de inseto em armadilha etanólica, não infestação de colmo em serviço. Dimensiona a ameaça, não prova dano em peça. Ficha: <code>ficha-coleobrocas-2023-bjb.md</code>.</p>
-<p class="ref" id="ref-5"><strong>[5]</strong> THAPA, M.; PARKASH, V.; PANDEY, A.; KAUNDAL, R.; PAUL, S. <em>Bambusicolous endophytic fungi: a systematic review with an emphasis related on India</em>. Advances in Bamboo Science, v. 7, art. 100065, 2024. DOI 10.1016/j.bamboo.2024.100065. <strong>Limite da fonte:</strong> Revisão taxonômica com 24 estudos incluídos. A distinção endófito, sapróbio e patógeno é conceitual; não mede eficácia de tratamento. Ficha: <code>ficha-BAM-190-fungos-endofiticos.md</code>.</p>
-<p class="ref" id="ref-6"><strong>[6]</strong> SILVA, R. G. da. <em>Tratamento de bambu com ácido pirolenhoso contra a deterioração por brocas</em>. Dissertação (mestrado em Engenharia Agrícola), 2011. Sem DOI registrado. <strong>Limite da fonte:</strong> Conclui que 20 semanas não permitem inferir durabilidade. Mede broca e umidade, não fungo de podridão. Ficha: <code>ficha-silva-2011-pirolenhoso-brocas.md</code>.</p>
-<p class="ref" id="ref-7"><strong>[7]</strong> KHATUN, R.; AHMMED, E.; FERDOUSI, S.; KHAN, M. A. R.; HANNAN, M. O.; ASHADUZZAMAN, M.; SIKDER, A.; DAS, A. K. <em>Preservative treatment of the bamboos Dendrocalamus giganteus, Bambusa vulgaris and Gigantochloa nigrociliata</em>. Advances in Bamboo Science, v. 11, art. 100163, 2025. DOI 10.1016/j.bamboo.2025.100163. <strong>Limite da fonte:</strong> A conclusão de tratabilidade favorável coexiste com retenção de 19,3% a 22,4% da meta declarada pelos autores. Não mede durabilidade em serviço. Ficha: <code>ficha-BAM-055-tratamento-preservativo.md</code>.</p>
-<p class="ref" id="ref-8"><strong>[8]</strong> MWANJA, C. K.; TERZIEV, N.; ISHENGOMA, R.; BANANA, A.; KALANZI, F. <em>Fungal degradation of bamboo treated with crude lake salt and a mixture of borax and boric acid</em>. Advances in Bamboo Science, v. 8, art. 100092, 2024. DOI 10.1016/j.bamboo.2024.100092. <strong>Limite da fonte:</strong> EN 113 com três fungos em 16 semanas. Classe de ensaio não é vida útil: não há campo nem intemperismo. Ficha: <code>ficha-BAM-217-sal-borax-fungos.md</code>.</p>
-<p class="ref" id="ref-9"><strong>[9]</strong> NATIONAL MISSION ON BAMBOO APPLICATIONS; TIFAC. <em>Preservation of Bamboo, Training Manual TM 05 07/06</em>. Government of India, 2006. 60 p. <strong>Limite da fonte:</strong> Manual de treinamento: prescreve procedimento e não mede resultado. A verificação de presença de creosoto que ele propõe é cor e odor. Ficha: <code>ficha-nmba-2006-manual-preservacao.md</code>.</p>
-<p class="ref" id="ref-10"><strong>[10]</strong> JIMENEZ JR., J. P.; RAMOS, J. E. C. *Dimensional stability and mechanical strength of thermally modified giant bamboo [<em>Dendrocalamus asper</em> (Schult.) Backer] using steam and oil*. Advances in Bamboo Science, v. 7, art. 100081, 2024. DOI 10.1016/j.bamboo.2024.100081. <strong>Limite da fonte:</strong> Não mede a perda de massa causada pelo tratamento nem faz ensaio biológico; o termo "durable" na conclusão se apoia em literatura citada. Ficha: <code>ficha-BAM-195-termico-dendrocalamus.md</code>.</p>
-<p class="ref" id="ref-11"><strong>[11]</strong> JIMENEZ JR., J. P.; RIZARE, M. D. *Physico-mechanical properties and decay fungi resistance of <em>Dendrocalamus asper</em> and <em>Bambusa spinosa</em> thermally modified in spent engine oil medium*. Advances in Bamboo Science, v. 9, art. 100117, 2024. DOI 10.1016/j.bamboo.2024.100117. <strong>Limite da fonte:</strong> Mede fungo em bancada, com queda de 56% na resistência à flexão no tratamento mais severo. Não mede cupim. Ficha: <code>ficha-BAM-239-fungos-termico.md</code>.</p>
-<p class="ref" id="ref-12"><strong>[12]</strong> AMARAL, L. M. do; KADIVAR, M.; PAES, J. B.; BATISTA, D. C.; REIS, M. de S. et al. <em>Physical, mechanical, chemical, and durability assessment of water leaching treatment of bamboo</em>. Advances in Bamboo Science, v. 5, art. 100040, 2023. DOI 10.1016/j.bamboo.2023.100040. <strong>Limite da fonte:</strong> Não imprime o percentual de perda de massa, e mede cupim de madeira seca e subterrâneo, não fungo de podridão. Ficha: <code>ficha-BAM-169-lixiviacao-durabilidade.md</code>.</p>
-<p class="ref" id="ref-13"><strong>[13]</strong> TAKWARA, F. <em>Artigo didático do bambu estrutural: as cúpulas geodésicas de 2012 e 2014</em>. Corpus autoral da gaveta estrutural. <strong>Limite da fonte:</strong> Relato do autor, sem medição de carga nem diagnóstico pericial. Não é ensaio. Ficha: <code>docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md</code>.</p>
-<h2 id="autoria-assistencia-e">Autoria, assistência e responsabilidade</h2>
+<p>[1] ARAÚJO, L. M. de; GIANELLI, B. F.; MANCINI, S. D.; MEDEIROS, G. A. de. <em>Life cycle assessment of the artisanal bamboo pole (Guadua angustifolia) production in the Brazilian Amazon</em>. Brazilian Journal of Science, v. 4, n. 4, p. 13-28, 2025. DOI 10.14295/bjs.v4i4.719. <strong>Limite da fonte:</strong> Mede potencial de impacto ambiental por modelo de caracterização, numa única unidade de produção. Não autoriza concluir contaminação de solo ou de água medida, durabilidade, nem comparação entre produtos. Ficha: <code>ficha-araujo-2025-acv-acre.md</code>.</p>
+<p>[2] GAUSS, C. <em>Tratamento preservativo e modificação química do bambu para fins estruturais</em>. Tese (doutorado em Engenharia e Ciência dos Materiais), 2020. Sem DOI registrado. <strong>Limite da fonte:</strong> Compara processos na mesma espécie e produto. Não converte classe de ensaio em vida útil; a própria tese registra o ensaio de campo como atividade futura. Ficha: <code>ficha-gauss-2020-tese-tratamentos.md</code>.</p>
+<p>[3] LIESE, W. <em>Preservation of Bamboo in Service</em>. Academy Lecture, IUFRO World Congress, Ljubljana, 1986. 5 p. Sem DOI registrado. <strong>Limite da fonte:</strong> Síntese de autoridade, sem dados próprios nem tabela de resultados. Sustenta diagnóstico e estado da arte; não sustenta número de desempenho. Ficha: <code>ficha-liese-1986-preservation-bamboo-service.md</code>.</p>
+<p>[4] OLIVEIRA, A. G.; SILVA, M. H. M.; GARLET, J. *Coleoborers in <em>Bambusa</em> sp. in the Southern Amazon*. Brazilian Journal of Biology, v. 83, e237813, 2023. DOI 10.1590/1519-6984.237813. <strong>Limite da fonte:</strong> Mede voo de inseto em armadilha etanólica, não infestação de colmo em serviço. Dimensiona a ameaça, não prova dano em peça. Ficha: <code>ficha-coleobrocas-2023-bjb.md</code>.</p>
+<p>[5] THAPA, M.; PARKASH, V.; PANDEY, A.; KAUNDAL, R.; PAUL, S. <em>Bambusicolous endophytic fungi: a systematic review with an emphasis related on India</em>. Advances in Bamboo Science, v. 7, art. 100065, 2024. DOI 10.1016/j.bamboo.2024.100065. <strong>Limite da fonte:</strong> Revisão taxonômica com 24 estudos incluídos. A distinção endófito, sapróbio e patógeno é conceitual; não mede eficácia de tratamento. Ficha: <code>ficha-BAM-190-fungos-endofiticos.md</code>.</p>
+<p>[6] SILVA, R. G. da. <em>Tratamento de bambu com ácido pirolenhoso contra a deterioração por brocas</em>. Dissertação (mestrado em Engenharia Agrícola), 2011. Sem DOI registrado. <strong>Limite da fonte:</strong> Conclui que 20 semanas não permitem inferir durabilidade. Mede broca e umidade, não fungo de podridão. Ficha: <code>ficha-silva-2011-pirolenhoso-brocas.md</code>.</p>
+<p>[7] KHATUN, R.; AHMMED, E.; FERDOUSI, S.; KHAN, M. A. R.; HANNAN, M. O.; ASHADUZZAMAN, M.; SIKDER, A.; DAS, A. K. <em>Preservative treatment of the bamboos Dendrocalamus giganteus, Bambusa vulgaris and Gigantochloa nigrociliata</em>. Advances in Bamboo Science, v. 11, art. 100163, 2025. DOI 10.1016/j.bamboo.2025.100163. <strong>Limite da fonte:</strong> A conclusão de tratabilidade favorável coexiste com retenção de 19,3% a 22,4% da meta declarada pelos autores. Não mede durabilidade em serviço. Ficha: <code>ficha-BAM-055-tratamento-preservativo.md</code>.</p>
+<p>[8] MWANJA, C. K.; TERZIEV, N.; ISHENGOMA, R.; BANANA, A.; KALANZI, F. <em>Fungal degradation of bamboo treated with crude lake salt and a mixture of borax and boric acid</em>. Advances in Bamboo Science, v. 8, art. 100092, 2024. DOI 10.1016/j.bamboo.2024.100092. <strong>Limite da fonte:</strong> EN 113 com três fungos em 16 semanas. Classe de ensaio não é vida útil: não há campo nem intemperismo. Ficha: <code>ficha-BAM-217-sal-borax-fungos.md</code>.</p>
+<p>[9] NATIONAL MISSION ON BAMBOO APPLICATIONS; TIFAC. <em>Preservation of Bamboo, Training Manual TM 05 07/06</em>. Government of India, 2006. 60 p. <strong>Limite da fonte:</strong> Manual de treinamento: prescreve procedimento e não mede resultado. A verificação de presença de creosoto que ele propõe é cor e odor. Ficha: <code>ficha-nmba-2006-manual-preservacao.md</code>.</p>
+<p>[10] JIMENEZ JR., J. P.; RAMOS, J. E. C. *Dimensional stability and mechanical strength of thermally modified giant bamboo [<em>Dendrocalamus asper</em> (Schult.) Backer] using steam and oil*. Advances in Bamboo Science, v. 7, art. 100081, 2024. DOI 10.1016/j.bamboo.2024.100081. <strong>Limite da fonte:</strong> Não mede a perda de massa causada pelo tratamento nem faz ensaio biológico; o termo "durable" na conclusão se apoia em literatura citada. Ficha: <code>ficha-BAM-195-termico-dendrocalamus.md</code>.</p>
+<p>[11] JIMENEZ JR., J. P.; RIZARE, M. D. *Physico-mechanical properties and decay fungi resistance of <em>Dendrocalamus asper</em> and <em>Bambusa spinosa</em> thermally modified in spent engine oil medium*. Advances in Bamboo Science, v. 9, art. 100117, 2024. DOI 10.1016/j.bamboo.2024.100117. <strong>Limite da fonte:</strong> Mede fungo em bancada, com queda de 56% na resistência à flexão no tratamento mais severo. Não mede cupim. Ficha: <code>ficha-BAM-239-fungos-termico.md</code>.</p>
+<p>[12] AMARAL, L. M. do; KADIVAR, M.; PAES, J. B.; BATISTA, D. C.; REIS, M. de S. et al. <em>Physical, mechanical, chemical, and durability assessment of water leaching treatment of bamboo</em>. Advances in Bamboo Science, v. 5, art. 100040, 2023. DOI 10.1016/j.bamboo.2023.100040. <strong>Limite da fonte:</strong> Não imprime o percentual de perda de massa, e mede cupim de madeira seca e subterrâneo, não fungo de podridão. Ficha: <code>ficha-BAM-169-lixiviacao-durabilidade.md</code>.</p>
+<p>[13] TAKWARA, F. <em>Artigo didático do bambu estrutural: as cúpulas geodésicas de 2012 e 2014</em>. Corpus autoral da gaveta estrutural. <strong>Limite da fonte:</strong> Relato do autor, sem medição de carga nem diagnóstico pericial. Não é ensaio. Ficha: <code>docs/analyses/bambu-estrutural/artigo-didatico-bambu-estrutural.md</code>.</p>
+<h1 id="autoria-assistencia-e-responsabilidade">Autoria, assistência e responsabilidade</h1>
 <p>Texto escrito por Fabio F. Resck com assistência de agente de IA, que leu as 51 fichas, conferiu cada número contra a extração da obra citada e montou o quadro técnico separado. A tese, a seleção do que entra e a decisão sobre o que a frente afirma são do autor. A responsabilidade pela versão publicada permanece com o autor.</p>
-<p class="ref" id="ref-14"><strong>[14]</strong> ERLER, C. M. et al. <em>Nota Técnica Orientativa GGE-COED nº 01/2023: principais aspectos acerca dos estudos e das empresas de preservação de madeira</em>. IEMA-ES, 2023. Sem DOI registrado. <strong>Limite da fonte:</strong> Dado de escala da indústria de madeira, não de bambu. Percentual de uso por produto não é avaliação de eficácia. Ficha: <code>ficha-iema-es-2023-nt01-preservacao-madeira.md</code>.</p>
-<p class="ref" id="ref-15"><strong>[15]</strong> IBAMA. <em>Tanalith 60% CCA-C, registro nº 7205/04</em>. Certificado de registro de preservante de madeira, 2024 (Portaria 240/2019; Lei 10.357/2001). Sem DOI registrado. <strong>Limite da fonte:</strong> Regime de registro de produto para madeira. Não fixa retenção por classe de uso de bambu. Ficha: <code>ficha-ibama-2024-tanalith-cca-c.md</code>.</p>
-<p class="ref" id="ref-16"><strong>[16]</strong> TONINI, H.; OLIVEIRA, L. da S. <em>Tratamento da madeira na propriedade rural: procedimentos, licenciamento e custos</em>. Embrapa Pecuária Sul, Comunicado Técnico 110, 2024. Sem DOI registrado. <strong>Limite da fonte:</strong> Receita e custo de madeira rural. A transposição para bambu é inferência declarada, e a obra não mede eficácia. Ficha: <code>ficha-embrapa-cot110-tratamento-madeira-rural.md</code>.</p>
-<p class="ref" id="ref-17"><strong>[17]</strong> CORDERO, autor do ensaio de 1990 (registro em custódia). <em>Comparação de CCA, pentox neutro e alcatrão em duas variedades de Bambusa vulgaris</em>. 1990. 1990. <strong>Limite da fonte:</strong> Único ensaio do corpus com creosoto como braço de tratamento. Não mede retenção nem lixiviação do creosoto, e não está fichada na gaveta, apenas custodiada. Sem ficha na gaveta; registro de custódia.</p>
-<p class="ref" id="ref-18"><strong>[18]</strong> GNANAHARAN, R. <em>Preservative treatment methods for bamboo: a review (KFRI Research Report 177(ii))</em>. Kerala Forest Research Institute, 2000. Sem DOI registrado. <strong>Limite da fonte:</strong> Revisão de bancada que declara a ausência de dado de campo. Registra resultados opostos do mesmo ensaio de 48 h em duas páginas. Ficha: <code>ficha-gnanaharan-2000-kfri-177.md</code>.</p>
-<p class="ref" id="ref-19"><strong>[19]</strong> RAO, K. S. <em>Transfer of Technology Model (TOTEM): bamboo preservation by sap displacement</em>. INBAR, 2001. Sem DOI registrado. <strong>Limite da fonte:</strong> Custo e tempos de demonstração de campo. Não acompanha a durabilidade da peça tratada. Ficha: <code>ficha-inbar-bamboo-treatment.md</code>.</p>
-<p class="ref" id="ref-20"><strong>[20]</strong> KAMINSKI, S.; LAWRENCE, A.; TRUJILLO, D.; KING, C. <em>Structural use of bamboo. Part 2: durability and preservation</em>. The Structural Engineer, v. 94, n. 10, p. 38-43, 2016. Sem DOI registrado. <strong>Limite da fonte:</strong> Escrita para engenheiro estrutural. Recomenda boro e cobre azol sem dar número de retenção, e declara que o percentual ainda precisa ser determinado. Ficha: <code>ficha-kaminski-2016-durabilidade.md</code>.</p>
-<p class="ref" id="ref-21"><strong>[21]</strong> MOY, C. K. S.; WANG, Y. <em>Effect of tung oil and zirconia powder surface treatment on the heat resistance of bamboo</em>. Advances in Bamboo Science, v. 11, art. 100142, 2025. DOI 10.1016/j.bamboo.2025.100142. <strong>Limite da fonte:</strong> Revestimento de superfície. Não mede absorção de água, fungo nem resistência após exposição, e não há etapa de cura descrita. Ficha: <code>ficha-BAM-038-tungue-zirconia.md</code>.</p>
-<p class="ref" id="ref-22"><strong>[22]</strong> KUMAR, S. <em>Microwave vacuum and conventional drying characteristics of round Dendrocalamus asper</em>. Advances in Bamboo Science, v. 7, art. 100064, 2024. DOI 10.1016/j.bamboo.2024.100064. <strong>Limite da fonte:</strong> Mede secagem, não tratamento preservativo. Não mede retração, densidade, resistência nem cor. Ficha: <code>ficha-BAM-204-secagem-microondas.md</code>.</p>
-<p class="ref" id="ref-23"><strong>[23]</strong> ADIER, M. F. V.; SEVILLA, M. E. P.; VALERIO, D. N. R.; ONGPENG, J. M. C. <em>Bamboo as sustainable building materials: a systematic review of properties, treatment methods, and standards</em>. Buildings, v. 13, art. 2449, 2023. DOI 10.3390/buildings13102449. <strong>Limite da fonte:</strong> Levanta 25 normas e nenhuma de tratamento. A coluna de tratamento da tabela saiu corrompida na extração e a ficha não a atribui a norma nenhuma. Ficha: <code>ficha-adier-2023-revisao-tratamentos.md</code>.</p>
-<p class="ref" id="ref-24"><strong>[24]</strong> ELOY, E.; DAL MOLIN, É. R.; MANGINI, T. de S.; CANDATEN, L.; TREVISAN, R. <em>Soil contamination by the use of fence posts treated with chromated copper arsenate</em>. Ciência Florestal, v. 35, e86024, 2025. DOI 10.5902/1980509886024. <strong>Limite da fonte:</strong> Campo com 880 dias. Mede mobilidade de arsênio de moirão de madeira; não mede bambu tratado. Ficha: <code>ficha-eloy-2025-cca-moiroes-solo.md</code>.</p>
-<p class="ref" id="ref-25"><strong>[25]</strong> SCUSSEL, R. <em>Avaliação físico-química e toxicológica de lixiviado de cinzas pesadas provenientes da combustão de madeira tratada com arseniato de cobre cromatado tipo C</em>. Dissertação (mestrado), 2020. Sem DOI registrado. <strong>Limite da fonte:</strong> Não compara os valores com a NBR 10004 nem com a CONAMA. Dizer que excede o limite é acréscimo de quem lê. Ficha: <code>ficha-scussel-2020-cca-cinzas-lixiviado.md</code>.</p>
-<p class="ref" id="ref-26"><strong>[26]</strong> FERRARINI, S. F.; SANTOS, H. S. dos; MIRANDA, L. G.; AZEVEDO, C. M. N. et al. <em>Classificação de resíduos de madeira tratada com preservativos à base de arseniato de cobre cromatado e de boro/flúor</em>. Química Nova, v. 35, n. 9, p. 1767-1771, 2012. Sem DOI registrado. <strong>Limite da fonte:</strong> Mede resíduo de madeira. O limite de 1,5 mg/L é da norma de classificação de resíduo, não de efluente de tratamento de bambu. Ficha: <code>ficha-ferrarini-2012-cca-boro-fluor.md</code>.</p>
-<p class="ref" id="ref-27"><strong>[27]</strong> AGENCY FOR TOXIC SUBSTANCES AND DISEASE REGISTRY. <em>Toxicological Profile for Boron</em>. U.S. Department of Health and Human Services, 2010. Sem DOI registrado. <strong>Limite da fonte:</strong> Três valores de referência derivados e três não derivados por falta de dado. Perfil toxicológico não é limite de efluente. Ficha: <code>ficha-atsdr-2010-perfil-toxicologico-boro.md</code>.</p>
-<p class="ref" id="ref-28"><strong>[28]</strong> WORLD HEALTH ORGANIZATION. <em>Boron in drinking-water: background document for development of WHO Guidelines for Drinking-water Quality</em>. WHO/HSE/WSH/09.01/2, 2009. <strong>Limite da fonte:</strong> Água de consumo. Não é limite de lixiviado de madeira tratada. Ficha: <code>ficha-oms-2009-boro-agua.md</code>.</p>
-<p class="ref" id="ref-29"><strong>[29]</strong> WORLD HEALTH ORGANIZATION. <em>Copper in drinking-water e ficha química de cobre, cap. 12</em>. Guidelines for Drinking-water Quality, 2004 e 2022. <strong>Limite da fonte:</strong> Água de consumo. A ficha de 2022 não imprime TDI, NOAEL nem fator de incerteza. Ficha: <code>ficha-oms-2022-ficha-cobre.md</code>.</p>
-<p class="ref" id="ref-30"><strong>[30]</strong> CONSELHO NACIONAL DO MEIO AMBIENTE. <em>Resolução nº 357, de 17 de março de 2005</em>. Publicada no DOU nº 053, de 18/03/2005; versão consolidada no PDF custodiado. Sem DOI registrado. <strong>Limite da fonte:</strong> Fixada para corpo receptor. O capítulo de lançamento do PDF custodiado está revogado pela 430/2011, e não há padrão de lixiviado de madeira. Ficha: <code>ficha-conama-357-2005-aguas.md</code>.</p>
-<p class="ref" id="ref-31"><strong>[31]</strong> UNITED STATES ENVIRONMENTAL PROTECTION AGENCY. <em>Reregistration Eligibility Decision (RED) for Coppers</em>. EPA 738-R-09-304, 2009. <strong>Limite da fonte:</strong> Reconhece tratamento de madeira como categoria de uso e adia a avaliação. Não serve como fonte de retenção nem de eficácia. Ficha: <code>ficha-epa-2009-red-cobre.md</code>.</p>
-<p class="ref" id="ref-32"><strong>[32]</strong> HOSSAIN, M. J.; GHOSH, R. K.; DAS, A. K.; MARYANA, R.; SUDIYANI, Y.; NATHA, S. C. et al. *Chemical composition and solubility properties of <em>Bambusa bambos</em> at different ages and height positions*. Advances in Bamboo Science, v. 6, art. 100062, 2024. DOI 10.1016/j.bamboo.2024.100062. <strong>Limite da fonte:</strong> Não mede amido nem açúcar como teor, e não separa celulose de hemicelulose. A ligação com ataque biológico é sugerida e não medida. Ficha: <code>ficha-BAM-178-composicao-idade.md</code>.</p>
-</main>
-<footer class="rodape">
-<p><strong>Sobre este documento.</strong> Prévia de leitura, em coluna contínua, do manuscrito <code>docs/analyses/bambu-tratamento/estado-da-arte-tratamento-bambu.md</code>. O quadro técnico com as fichas, as citações conferidas e a página de cada número é outro arquivo, <code>QUADRO_FICHAS_bambu-tratamento_lote4.html</code>. Aqui está a prosa, sem aparato.</p>
+<p>[14] ERLER, C. M. et al. <em>Nota Técnica Orientativa GGE-COED nº 01/2023: principais aspectos acerca dos estudos e das empresas de preservação de madeira</em>. IEMA-ES, 2023. Sem DOI registrado. <strong>Limite da fonte:</strong> Dado de escala da indústria de madeira, não de bambu. Percentual de uso por produto não é avaliação de eficácia. Ficha: <code>ficha-iema-es-2023-nt01-preservacao-madeira.md</code>.</p>
+<p>[15] IBAMA. <em>Tanalith 60% CCA-C, registro nº 7205/04</em>. Certificado de registro de preservante de madeira, 2024 (Portaria 240/2019; Lei 10.357/2001). Sem DOI registrado. <strong>Limite da fonte:</strong> Regime de registro de produto para madeira. Não fixa retenção por classe de uso de bambu. Ficha: <code>ficha-ibama-2024-tanalith-cca-c.md</code>.</p>
+<p>[16] TONINI, H.; OLIVEIRA, L. da S. <em>Tratamento da madeira na propriedade rural: procedimentos, licenciamento e custos</em>. Embrapa Pecuária Sul, Comunicado Técnico 110, 2024. Sem DOI registrado. <strong>Limite da fonte:</strong> Receita e custo de madeira rural. A transposição para bambu é inferência declarada, e a obra não mede eficácia. Ficha: <code>ficha-embrapa-cot110-tratamento-madeira-rural.md</code>.</p>
+<p>[17] CORDERO, autor do ensaio de 1990 (registro em custódia). <em>Comparação de CCA, pentox neutro e alcatrão em duas variedades de Bambusa vulgaris</em>. 1990. 1990. <strong>Limite da fonte:</strong> Único ensaio do corpus com creosoto como braço de tratamento. Não mede retenção nem lixiviação do creosoto, e não está fichada na gaveta, apenas custodiada. Sem ficha na gaveta; registro de custódia.</p>
+<p>[18] GNANAHARAN, R. <em>Preservative treatment methods for bamboo: a review (KFRI Research Report 177(ii))</em>. Kerala Forest Research Institute, 2000. Sem DOI registrado. <strong>Limite da fonte:</strong> Revisão de bancada que declara a ausência de dado de campo. Registra resultados opostos do mesmo ensaio de 48 h em duas páginas. Ficha: <code>ficha-gnanaharan-2000-kfri-177.md</code>.</p>
+<p>[19] RAO, K. S. <em>Transfer of Technology Model (TOTEM): bamboo preservation by sap displacement</em>. INBAR, 2001. Sem DOI registrado. <strong>Limite da fonte:</strong> Custo e tempos de demonstração de campo. Não acompanha a durabilidade da peça tratada. Ficha: <code>ficha-inbar-bamboo-treatment.md</code>.</p>
+<p>[20] KAMINSKI, S.; LAWRENCE, A.; TRUJILLO, D.; KING, C. <em>Structural use of bamboo. Part 2: durability and preservation</em>. The Structural Engineer, v. 94, n. 10, p. 38-43, 2016. Sem DOI registrado. <strong>Limite da fonte:</strong> Escrita para engenheiro estrutural. Recomenda boro e cobre azol sem dar número de retenção, e declara que o percentual ainda precisa ser determinado. Ficha: <code>ficha-kaminski-2016-durabilidade.md</code>.</p>
+<p>[21] MOY, C. K. S.; WANG, Y. <em>Effect of tung oil and zirconia powder surface treatment on the heat resistance of bamboo</em>. Advances in Bamboo Science, v. 11, art. 100142, 2025. DOI 10.1016/j.bamboo.2025.100142. <strong>Limite da fonte:</strong> Revestimento de superfície. Não mede absorção de água, fungo nem resistência após exposição, e não há etapa de cura descrita. Ficha: <code>ficha-BAM-038-tungue-zirconia.md</code>.</p>
+<p>[22] KUMAR, S. <em>Microwave vacuum and conventional drying characteristics of round Dendrocalamus asper</em>. Advances in Bamboo Science, v. 7, art. 100064, 2024. DOI 10.1016/j.bamboo.2024.100064. <strong>Limite da fonte:</strong> Mede secagem, não tratamento preservativo. Não mede retração, densidade, resistência nem cor. Ficha: <code>ficha-BAM-204-secagem-microondas.md</code>.</p>
+<p>[23] ADIER, M. F. V.; SEVILLA, M. E. P.; VALERIO, D. N. R.; ONGPENG, J. M. C. <em>Bamboo as sustainable building materials: a systematic review of properties, treatment methods, and standards</em>. Buildings, v. 13, art. 2449, 2023. DOI 10.3390/buildings13102449. <strong>Limite da fonte:</strong> Levanta 25 normas e nenhuma de tratamento. A coluna de tratamento da tabela saiu corrompida na extração e a ficha não a atribui a norma nenhuma. Ficha: <code>ficha-adier-2023-revisao-tratamentos.md</code>.</p>
+<p>[24] ELOY, E.; DAL MOLIN, É. R.; MANGINI, T. de S.; CANDATEN, L.; TREVISAN, R. <em>Soil contamination by the use of fence posts treated with chromated copper arsenate</em>. Ciência Florestal, v. 35, e86024, 2025. DOI 10.5902/1980509886024. <strong>Limite da fonte:</strong> Campo com 880 dias. Mede mobilidade de arsênio de moirão de madeira; não mede bambu tratado. Ficha: <code>ficha-eloy-2025-cca-moiroes-solo.md</code>.</p>
+<p>[25] SCUSSEL, R. <em>Avaliação físico-química e toxicológica de lixiviado de cinzas pesadas provenientes da combustão de madeira tratada com arseniato de cobre cromatado tipo C</em>. Dissertação (mestrado), 2020. Sem DOI registrado. <strong>Limite da fonte:</strong> Não compara os valores com a NBR 10004 nem com a CONAMA. Dizer que excede o limite é acréscimo de quem lê. Ficha: <code>ficha-scussel-2020-cca-cinzas-lixiviado.md</code>.</p>
+<p>[26] FERRARINI, S. F.; SANTOS, H. S. dos; MIRANDA, L. G.; AZEVEDO, C. M. N. et al. <em>Classificação de resíduos de madeira tratada com preservativos à base de arseniato de cobre cromatado e de boro/flúor</em>. Química Nova, v. 35, n. 9, p. 1767-1771, 2012. Sem DOI registrado. <strong>Limite da fonte:</strong> Mede resíduo de madeira. O limite de 1,5 mg/L é da norma de classificação de resíduo, não de efluente de tratamento de bambu. Ficha: <code>ficha-ferrarini-2012-cca-boro-fluor.md</code>.</p>
+<p>[27] AGENCY FOR TOXIC SUBSTANCES AND DISEASE REGISTRY. <em>Toxicological Profile for Boron</em>. U.S. Department of Health and Human Services, 2010. Sem DOI registrado. <strong>Limite da fonte:</strong> Três valores de referência derivados e três não derivados por falta de dado. Perfil toxicológico não é limite de efluente. Ficha: <code>ficha-atsdr-2010-perfil-toxicologico-boro.md</code>.</p>
+<p>[28] WORLD HEALTH ORGANIZATION. <em>Boron in drinking-water: background document for development of WHO Guidelines for Drinking-water Quality</em>. WHO/HSE/WSH/09.01/2, 2009. <strong>Limite da fonte:</strong> Água de consumo. Não é limite de lixiviado de madeira tratada. Ficha: <code>ficha-oms-2009-boro-agua.md</code>.</p>
+<p>[29] WORLD HEALTH ORGANIZATION. <em>Copper in drinking-water e ficha química de cobre, cap. 12</em>. Guidelines for Drinking-water Quality, 2004 e 2022. <strong>Limite da fonte:</strong> Água de consumo. A ficha de 2022 não imprime TDI, NOAEL nem fator de incerteza. Ficha: <code>ficha-oms-2022-ficha-cobre.md</code>.</p>
+<p>[30] CONSELHO NACIONAL DO MEIO AMBIENTE. <em>Resolução nº 357, de 17 de março de 2005</em>. Publicada no DOU nº 053, de 18/03/2005; versão consolidada no PDF custodiado. Sem DOI registrado. <strong>Limite da fonte:</strong> Fixada para corpo receptor. O capítulo de lançamento do PDF custodiado está revogado pela 430/2011, e não há padrão de lixiviado de madeira. Ficha: <code>ficha-conama-357-2005-aguas.md</code>.</p>
+<p>[31] UNITED STATES ENVIRONMENTAL PROTECTION AGENCY. <em>Reregistration Eligibility Decision (RED) for Coppers</em>. EPA 738-R-09-304, 2009. <strong>Limite da fonte:</strong> Reconhece tratamento de madeira como categoria de uso e adia a avaliação. Não serve como fonte de retenção nem de eficácia. Ficha: <code>ficha-epa-2009-red-cobre.md</code>.</p>
+<p>[32] HOSSAIN, M. J.; GHOSH, R. K.; DAS, A. K.; MARYANA, R.; SUDIYANI, Y.; NATHA, S. C. et al. *Chemical composition and solubility properties of <em>Bambusa bambos</em> at different ages and height positions*. Advances in Bamboo Science, v. 6, art. 100062, 2024. DOI 10.1016/j.bamboo.2024.100062. <strong>Limite da fonte:</strong> Não mede amido nem açúcar como teor, e não separa celulose de hemicelulose. A ligação com ataque biológico é sugerida e não medida. Ficha: <code>ficha-BAM-178-composicao-idade.md</code>.</p>
+<footer class="rodape-nota">
+<p><strong>Sobre este documento.</strong> Prévia de leitura, em coluna contínua, do manuscrito <code>docs/analyses/bambu-tratamento/estado-da-arte-tratamento-bambu.md</code>. A citação no corpo traz autor, ano e página da obra; a página remete ao PDF da obra custodiada, e a ficha com a citação literal conferida está em <code>docs/analyses/bambu-tratamento/</code>.</p>
 <p>Estado <code>em-revisao-documental</code>, homologação automática desativada. Nenhuma ficha da gaveta está homologada. Redação com assistência de agente de IA sob curadoria humana declarada; a leitura interpretativa e a responsabilidade pela versão publicada são do autor.</p>
-</footer></body></html>
+</footer>
+</main></div>
+<script>
+(function () {
+  var b = document.getElementById('barra');
+  function passo() {
+    var h = document.documentElement;
+    var p = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    b.style.width = (p * 100) + '%';
+  }
+  addEventListener('scroll', passo, {passive:true});
+  addEventListener('resize', passo);
+  passo();
+})();
+</script>
+</body></html>
