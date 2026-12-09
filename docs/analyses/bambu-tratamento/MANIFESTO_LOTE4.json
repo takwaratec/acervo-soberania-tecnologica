@@ -245,6 +245,19 @@
    "caminho_pdf": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/governanca-operacional/extracoes/boro/herdado/ago_28_Boratos_Cobre/pdf/WHO_2022_Copper_Chemical-Fact-Sheet.pdf",
    "citacoes": 18,
    "citacoes_ok": 18
+  },
+  {
+   "id": "araujo-2025-acv-acre",
+   "obra": "Araújo, Gianelli, Mancini & Medeiros, 'Life cycle assessment of the artisanal bamboo pole (Guadua angustifolia) production in the Brazilian Amazon', Brazilian Journal of Science 4(4), 2025, DOI 10.14295/bjs.v4i4.719",
+   "papel": "analise-ambiental",
+   "ficha": "/tmp/wtsync/docs/analyses/bambu-tratamento/ficha-araujo-2025-acv-acre.md",
+   "ficha_sha256": "922619bb1f2aa3acc569d311a2521d6b6447213a8ce7a373201678f51fd0f65c",
+   "pdf_sha256": "0c0037760870a02e465492b2a9ba142b58adf61aaef80b99662735a2cf28c68d",
+   "pdf_bytes": 427717,
+   "paginas": 16,
+   "extracao_sha256": "15771f7adb9a5a07a83c3a52cab7e7e43a1fe52baa553c3383dc391a5afdb49d",
+   "citacoes": 19,
+   "lote": 4
   }
  ],
  "estilo": [
@@ -346,5 +359,9 @@
    "nao_e_x_e_y": 0,
    "superior": 2
   }
- ]
+ ],
+ "totais": {
+  "fichas": 15,
+  "citacoes": 259
+ }
 }
