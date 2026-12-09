@@ -10,6 +10,22 @@ Antes de executar qualquer tarefa, leia nesta ordem:
 4. `REPOSITORY_PROFILE.yaml` (perfil e módulos aplicáveis);
 5. `GOVERNANCA_DOCUMENTAL.md` (taxonomia de estados documentais).
 
+## Abrir uma frente
+
+Quando o pedido for **"abrir a frente <NOME>"** (ou "registrar a frente"), o procedimento completo está
+em `governanca/ABRIR_UMA_FRENTE.md`. Leia antes de tocar em qualquer arquivo.
+
+Resumo, para você não abrir no lugar errado:
+
+- o catálogo que decide se a frente existe é o ref **`r4-claims`**
+  (`frentes_abertas/<NOME>.json`), não a pasta `governanca/frentes/`;
+- você **não** cria o registro da frente por conta própria — `A9.6` recusa;
+- antes do primeiro commit: `git config frente.ativa <NOME>`, e o hook
+  `governanca/hooks/pre-commit` vira recusa (confira `core.hooksPath`);
+- branch e worktree são da frente, nunca compartilhados (`A9.3`, `AGENTS_LOCAL.md` A7);
+- a PR leva `FRENTE=<NOME>` **no corpo**, não em comentário;
+- merge é do soberano; `--admin` nunca é caminho.
+
 ## Texto que declara conferência
 
 Todo texto entregue por agente — ficha, artigo, resenha, blog, relatório — que afirme no método,
