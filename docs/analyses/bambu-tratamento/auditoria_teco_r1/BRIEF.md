@@ -1,3 +1,12 @@
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+responsavel_curadoria: Fabio F. Resck
+titulo: "Pedido de auditoria Teco R1 — eixo do tratamento químico do bambu"
+data_revisao: 2026-12-09
+gaveta: bambu-tratamento
+---
+
 # PEDIDO DE AUDITORIA — Teco (Codex/Luna) — BAMBU-TRATAMENTO
 
 Você audita **um documento de leitura**: o estado da arte do tratamento do bambu, um

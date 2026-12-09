@@ -1,3 +1,12 @@
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+responsavel_curadoria: Fabio F. Resck
+titulo: "Parecer Teco R1 — premissas e redação do estado da arte do tratamento"
+data_revisao: 2026-12-09
+gaveta: bambu-tratamento
+---
+
 VEREDITO: **NÃO SUSTENTA** — a premissa mais frágil é **P4**: as fontes mostram impactos e lacunas de desempenho, mas não permitem concluir que o dano “não se justifica” em todos os usos.
 
 A régua adequada é a de um estado da arte de leitura para o público final. O texto não precisa ter formato de artigo científico, laudo ou quadro de fichas. Deve, porém, apresentar sua tese com clareza, distinguir medição de inferência e apoiar os fatos em autor, ano e página.
