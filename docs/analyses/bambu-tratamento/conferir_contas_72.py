@@ -143,17 +143,22 @@ def main():
         if not ok:
             falhas.append(nome)
 
-    # arsênio no solo: mg/kg
+    # arsênio no solo: mg/kg — o percentual também é recalculado e comparado ao texto
     p = paragrafo("**Arsênio no solo")
     if p:
         vals = re.findall(r"([\d.,]+)\s*mg/kg", p)
         if len(vals) >= 2:
             medido, limite = numero(vals[0]), numero(vals[1])
-            pct = (medido - limite) / limite * 100
-            ok = "54%" in p
-            print(f" {'Arsênio no solo':<18} {'OK ' if ok else 'FALHA'} lido: {medido} e {limite} mg/kg -> {pct:.1f}%")
-            if not ok:
+            if limite == 0:
+                print(f" {'Arsênio no solo':<18} FALHA limite zero no texto")
                 falhas.append("solo")
+            else:
+                pct = (medido - limite) / limite * 100
+                no_texto = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:,\d+)?)\s*%", p)]
+                ok = any(abs(v - pct) <= max(abs(pct) * 0.011, 0.6) for v in no_texto)
+                print(f" {'Arsênio no solo':<18} {'OK ' if ok else 'FALHA'} lido: {medido} e {limite} mg/kg -> {pct:.1f}% | no texto: {no_texto}")
+                if not ok:
+                    falhas.append("solo")
         else:
             print(f" {'Arsênio no solo':<18} FALHA premissas mg/kg não encontradas")
             falhas.append("solo")
