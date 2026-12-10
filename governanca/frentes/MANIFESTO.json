@@ -3,7 +3,7 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "2199b17a8d4c861e53548fe68ba350fa7d68202a",
+ "origem_commit": "47ed9882f01a8bddc75f1203dd6ead99cf8fbb7e",
  "sincronizado_em": "2026-12-10",
  "arquivos": {
   "ALMANAKE.json": {
@@ -17,6 +17,10 @@
   "BAMBU-MOLDE-CURADORIA.json": {
    "sha256": "30d936308d820d63b2ca748da7f5ca747525f9b61f5cde1d2d491d8808fd4d3f",
    "bytes": 869
+  },
+  "BAMBU-POLITICA.json": {
+   "sha256": "93a91b8008de28e50e90cd24c58def25f715e8b933530d6a5d8fae8ce1db4f70",
+   "bytes": 2513
   },
   "BAMBU-SCIENCE.json": {
    "sha256": "354248d689376234b0ec3f858ed1b378136e2b20b78c20153a66ce51671e29c1",
@@ -110,12 +114,5 @@
    "arquivo": "BAMBU-POLITICA.json",
    "motivo": "nao existe em r4-claims/frentes_abertas: frente declarada no repositorio sem registro no ledger. Sai do espelho, que e derivacao exata. Se o soberano abrir a frente no ledger, ela volta na proxima sincronizacao."
   }
- ],
- "entraram_nesta_sincronizacao": [
-  "BEM-VIVER.json",
-  "COCKPIT.json",
-  "POVOS-INDIGENAS.json",
-  "REFORMA-AGRARIA.json",
-  "SENTINELA-EDITAIS.json"
  ]
 }

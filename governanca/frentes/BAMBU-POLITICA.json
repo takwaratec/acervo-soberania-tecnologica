@@ -1,0 +1,35 @@
+{
+ "front": "BAMBU-POLITICA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/regulamentacao-lei-bambu/**"
+ ],
+ "nome_humano": "Bambu Politica Publica",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-01T00:00:00Z",
+ "topico": "Eixo politico-institucional do bambu no Brasil: Frente Parlamentar Mista em Apoio ao Bambu, Camara Setorial de Fibras Naturais do MAPA, regulamentacao da Lei 12.484/2011 (PNMCB) e base industrial Brasil-China. Papel declarado pelo soberano: articulacao politica, nao ciencia.",
+ "nao_escreve": [
+  "docs/analyses/bambu-estrutural/**",
+  "docs/analyses/cupulas-geodesicas/**",
+  "docs/analyses/bambusc-catalogo-20261119/**",
+  "docs/analyses/cooperacao-brasil-china/**",
+  "docs/analyses/bambu-tratamento/**",
+  "docs/analyses/boro/**",
+  "docs/analyses/cobre/**",
+  "docs/analyses/pu-vegetal/**"
+ ],
+ "nota_de_ordem": "Frente separada por OBJETO, nao por tema. Leitura cruzada de fonte primaria custodiada e permitida e desejada; escrita no diretorio de outra frente e do executor daquela frente. O estado da arte de cooperacao-brasil-china e os proceedings INBAR entram aqui como fonte de segunda mao declarada, nunca como material proprio.",
+ "registro_no_editorial": "TakwaraTec-Laboratorio-Editorial, contrato BAMBU-POLITICA-PUBLICA-20261201-R1, admitido e homologado em 2026-12-07",
+ "origem": "ATO_DO_SOBERANO_20261201_FRENTE_SEPARADA",
+ "aderencia_ao_contrato": {
+  "contrato": "ops/command-center/contracts/tasks/BAMBU-POLITICA-PUBLICA-20261201-R1.json",
+  "onde_vive": "TakwaraTec-Laboratorio-Editorial, branch hermes/r4-bambu-politica-publica-pr-r1 (NAO esta na main do laboratorio)",
+  "homologacao_do_registro": "ATO_DO_SOBERANO_20261207_HOMOLOGACAO_DO_REGISTRO",
+  "o_que_a_homologacao_nao_alcanca": "o material politico (4 entregaveis, 37 objetos no Drive) nao e homologado por este ato; o estado documental das fichas permanece o que era"
+ },
+ "pendencia_declarada": {
+  "pendencias": 3,
+  "motivo": "a frente tem tres fontes de verdade e nenhuma delas basta sozinha: o espelho do acervo (abertura 2026-12-01 pelo soberano), o contrato no laboratorio (homologado em 2026-12-07) e a producao no Drive. O registro vivo e derivado do ESPELHO, que e copia; o contrato que da lastro a homologacao esta em branch sem merge no laboratorio. Reconciliar: mergear o contrato na main do laboratorio e emendar o espelho para citar o caminho real do contrato.",
+  "reconciliar_com": "REGENCIA, na proxima sincronizacao do espelho"
+ }
+}

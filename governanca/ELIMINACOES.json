@@ -10,15 +10,6 @@
    "motivo": "a fonte (Design of Rocket Stove with CFD Simulation, Stefanditya 2023) nao trata de bambu: zero ocorrencia de bamboo/bambu em 14.142 caracteres extraidos; objeto e fogao a lenha.",
    "autorizacao": "auditoria TECO de 2026-12-02, FAIL por comprovacao (0,17) e por objeto; autorizado pelo soberano em 2026-12-02",
    "por": "FABIO_SOBERANO"
-  },
-  {
-   "slug": "frente-bambu-politica",
-   "caminho": "governanca/frentes/BAMBU-POLITICA.json",
-   "sha256": "b4f8164aabcad4ae9382ed0d7c7568ab46ad6e9382fb87a9b86c948c9d24a401",
-   "data": "2026-12-10",
-   "motivo": "frente declarada no espelho do repositorio e ausente de r4-claims/frentes_abertas: nunca foi aberta no registro vivo. O espelho e derivacao exata; a frente que so existe na copia nao e frente registrada. Conteudo preservado no historico do acervo — eliminar do espelho nao elimina o registro do que foi declarado.",
-   "autorizacao": "sincronizacao do espelho autorizada pelo soberano em 2026-12-10 (merge da #257); remocao declarada no corpo da PR. Se o soberano abrir BAMBU-POLITICA no ledger, ela volta na proxima sincronizacao.",
-   "por": "FABIO_SOBERANO"
   }
  ]
 }
