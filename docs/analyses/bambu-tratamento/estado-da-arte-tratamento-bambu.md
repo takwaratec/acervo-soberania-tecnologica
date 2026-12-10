@@ -395,7 +395,7 @@ Que existe o melhor tratamento, porque nenhuma obra do conjunto converte classe 
 
 ### 7.3 As lacunas, nomeadas
 
-Primeira, durabilidade em serviço de bambu tratado fora do ensaio de Rusch e colaboradores. O campo de cinco anos com CCB em *D. asper* existe, e o que falta é o mesmo prazo e o mesmo desenho para os outros preservantes e para as outras espécies: nenhuma outra obra do conjunto mede com prazo. O estudo da UFES mede o meio desse caminho — distribuição e penetração de CCB ao longo do colmo, em concentrações diferentes —, e mede penetração, não retenção {{[44], p. 1}}, com queda da base para o topo: 2,27 na base e 0,33 a 2,10 m de altura {{[44], p. 18}}.
+Primeira, durabilidade em serviço de bambu tratado fora do ensaio de Rusch e colaboradores. O campo de cinco anos com CCB em *D. asper* existe, e o que falta é o mesmo prazo e o mesmo desenho para os outros preservantes e para as outras espécies: nenhuma outra obra do conjunto mede com prazo. O estudo da UFES mede o meio desse caminho: avaliou as características físicas e a qualidade do tratamento preservativo em *Bambusa vulgaris*, em oito hastes, quatro novas e quatro maduras, e mede penetração, não retenção {{[44], p. 1}}, com queda da base para o topo: 2,27 na base e 0,33 a 2,10 m de altura {{[44], p. 18}}.
 
 Segunda, ensaio de cupim para os tratamentos testados só com fungo. A tese de Gauss não tem, o artigo térmico de 2024 não tem, e o ensaio de Khatun e colaboradores não tem ensaio biológico nenhum.
 
