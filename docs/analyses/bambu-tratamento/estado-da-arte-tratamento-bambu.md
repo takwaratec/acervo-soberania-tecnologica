@@ -11,7 +11,9 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
 fontes_custodiadas: 63
-obras_citadas: 43
+obras_citadas: 53
+obras_academicas_e_tecnicas: 43
+fontes_legais_normativas_e_administrativas: 10
 quadro_tecnico: "QUADRO_FICHAS_bambu-tratamento_lote4.html"
 tese: "a escolha do tratamento quimico se faz pelo uso: exposicao, retencao efetiva, perda de eficacia por lixiviacao e destino do residuo, medidos em conjunto, e nao pela preferencia por produto"
 pergunta_de_ligacao: "quanto tempo essa peca dura na minha obra: a mesma pergunta que a frente estrutural faz, respondida em parametros de exposicao"
@@ -268,27 +270,28 @@ Duas coisas ficam declaradas, para não repetir o erro da negativa anterior: **a
 
 Enquanto o bambu tem norma técnica e não tem decreto, o **preservante** tem o caminho oposto: é registrado e listado federalmente, com nome, ingrediente ativo, classe, empresa e validade. A lista oficial do Ibama de **21 de agosto de 2024** traz **42 produtos** com registro de preservativo de madeira {{[53], p. 1}}, e a leitura dela é a radiografia do mercado legal brasileiro de preservação.
 
-**Critério da contagem, declarado antes do número:** contei **ocorrências de cada ingrediente ativo na coluna "Ingrediente Ativo", nas 42 linhas de produto**. Produto com dois ativos conta nos dois, e por isso a soma da coluna passa de 42. **Não é participação de mercado**, não é volume produzido, não é tonelagem e não é número de marcas. A contagem foi refeita de forma independente pela revisão adversarial interna e **as duas contagens divergiram na primeira versão desta tabela** — o que está abaixo é o resultado recalculado, com a lista completa de ativos, sem agrupamento.
+**Critério da contagem, declarado antes do número:** contei **ocorrências de cada ingrediente ativo na coluna "Ingrediente Ativo", nas 42 linhas de produto**, separando toda célula por vírgula, barra e conjunção — inclusive as células com três ativos, como "Cobre, Tebuconazol e Propiconazol". O resultado são **16 ativos distintos e 54 ocorrências** em 42 produtos: produto com dois ou três ativos conta em cada um, e por isso a soma da coluna passa de 42. **Não é participação de mercado**, não é volume produzido, não é tonelagem e não é número de marcas.
 
-| Ingrediente ativo | Produtos | Classe declarada |
+A contagem foi refeita duas vezes de forma independente pela revisão adversarial interna, e **as duas primeiras versões desta tabela estavam erradas**: a primeira somava 42 porque eu tratava ocorrências como produtos e agrupava os compostos de cobre; a segunda ainda mantinha uma categoria composta ("cobre + tebuconazol") que a planilha não tem, e por isso dava 17 categorias e 53 ocorrências. A tabela abaixo é a terceira, com ativos individuais e sem agrupamento.
+
+| Ingrediente ativo | Ocorrências | Classe declarada |
 |---|---|---|
 | Cipermetrina | 9 | inseticida |
-| Tribromofenol | 8 | fungicida |
 | **CCA** (arseniato de cobre cromatado) | 8 | fungicida e inseticida |
+| Tribromofenol | 8 | fungicida |
 | IPBC | 7 | fungicida |
 | Deltametrina | 3 | inseticida |
-| CCB | 2 | fungicida e inseticida |
-| Ciflutrina | 2 | inseticida |
-| Carbendazim | 2 | fungicida |
-| Cobre-8-quinolato | 2 | fungicida |
 | **Boro** | 2 | fungicida e inseticida |
+| CCB | 2 | fungicida e inseticida |
+| Carbendazim | 2 | fungicida |
+| Ciflutrina | 2 | inseticida |
+| Cobre | 2 | fungicida |
+| Cobre-8-quinolato | 2 | fungicida |
 | Fluoreto | 2 | fungicida e inseticida |
-| Tebuconazol | 1 | fungicida |
-| Cobre | 1 | fungicida |
-| Cobre, tebuconazol (mistura) | 1 | fungicida |
+| Tebuconazol | 2 | fungicida |
 | Propiconazol | 1 | fungicida |
-| **Óleo creosoto** | 1 | fungicida e inseticida |
 | **Tanino** | 1 | fungicida |
+| **Óleo creosoto** | 1 | fungicida e inseticida |
 
 {{[53], p. 1}}
 
@@ -312,7 +315,9 @@ Antes desta rodada o texto dizia, em substância, que faltava norma. O que a bus
 
 **O que a peça pode afirmar, e o que não pode.** Pode afirmar que a lei existe e não foi regulamentada; que a norma técnica existe e nenhuma obra do corpus mede conformidade com ela; que o registro existe e é concentrado. **Não pode afirmar** — e a versão anterior desta seção afirmava, o que a revisão interna derrubou — que "a norma técnica pressupõe preservante registrado", nem que "o registro não cobre a calda de boro". Nenhuma das duas coisas foi demonstrada: o texto integral da NBR 17043 não foi lido, e a ficha do Ibama declara que **ainda falta verificar se preservativo registrado para madeira pode ser aplicado em bambu**. A pergunta existe e está aberta; a resposta não está neste corpus.
 
-A crítica que sobra, e é a que os documentos sustentam, é mais modesta e mais difícil de contestar que a anterior: **o Brasil tem norma, tem lei e tem registro, e nenhum dos três foi articulado com os outros** — a lei que financiaria e certificaria a cadeia não foi regulamentada; a norma técnica de tratamento não tem verificação de conformidade associada; e o registro do preservante não foi examinado para a aplicação em bambu. Quem paga a desarticulação é quem trata em escala artesanal. É uma tese sobre **articulação institucional**, não sobre inexistência de arcabouço, e é a que os documentos sustentam.
+A crítica que sobra, e é a que os documentos sustentam, é mais modesta e mais difícil de contestar que a anterior: **o Brasil tem norma, tem lei e tem registro, e as fontes consultadas não demonstram articulação entre os três.** A lei que financiaria e certificaria a cadeia não foi regulamentada — isto está demonstrado, e o setor o disse em audiência pública; a norma técnica de tratamento não tem, no corpus, nenhuma obra que meça conformidade com ela; e o registro do preservante não foi examinado, nas fontes consultadas, para a aplicação em bambu. Quem paga o que hoje é desarticulação é quem trata em escala artesanal.
+
+A diferença entre as duas redações é a diferença entre uma tese e uma afirmação sem lastro, e ela fica escrita porque é o defeito que esta seção já cometeu duas vezes. **"Não há articulação" é afirmação sobre o mundo, e exigiria ter lido os atos que poderiam articular — a NBR em texto integral, a legislação de registro de preservativo, o decreto de regulamentação que pode existir.** **"As fontes consultadas não demonstram articulação" é afirmação sobre o que se leu**, e é a que este corpus sustenta. A primeira é mais forte e não é honesta; a segunda é mais fraca e sustenta a mesma agenda de trabalho, porque aponta exatamente onde procurar: no texto integral da norma, no ato de registro e no decreto.
 
 
 ## Parte 6 — O que o conjunto permite concluir
@@ -611,7 +616,7 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [48] BRASIL. *Lei nº 12.484, de 8 de setembro de 2011 — Dispõe sobre a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu e dá outras providências*. Presidência da República, Casa Civil. **Limite da fonte:** a lei define diretrizes, instrumentos e competências; **não fixa requisito técnico de tratamento** e não está regulamentada por decreto. Instrumentos do art. 4º: crédito rural favorecido, assistência técnica e certificação de origem e de qualidade. Fonte custodiada: `Lei_12484_2011_politica_bambu.htm`. Ficha: `fichas-normas/ficha-lei-12484-2011-politica-nacional-bambu.md`.
 
-[49] CÂMARA DOS DEPUTADOS. AGÊNCIA CÂMARA. *Comissão de Agricultura da Câmara cobra regulamentação de lei sobre cultivo sustentável de bambu*. Brasília, 18 dez. 2025. **Limite da fonte:** reportagem oficial sobre audiência pública de 16/12/2025 (Requerimento 243/2025, dep. Giovani Cherini); resume falas e não as transcreve. **Localização por seção da reportagem**, que não tem paginação: *Crédito rural* e *Pesquisa e inovação*. Fonte custodiada: `camara_1234751_cobra_regulamentacao.html`. Ficha: `fichas-normas/ficha-audiencia-camara-2025-regulamentacao-bambu.md`.
+[49] CÂMARA DOS DEPUTADOS. AGÊNCIA CÂMARA. *Comissão de Agricultura da Câmara cobra regulamentação de lei sobre cultivo sustentável de bambu*. Brasília, 18 dez. 2025. **Limite da fonte:** reportagem oficial sobre audiência pública de 16/12/2025 (Requerimento 243/2025, dep. Giovani Cherini); resume falas e não as transcreve. **Localização por seção da reportagem**, que não tem paginação: *Crédito rural* e *Pesquisa e inovação*. Fonte custodiada: `camara_1234751_cobra_regulamentacao.html`. **Divergência com [50]:** esta reportagem registra cerca de R$ 44 milhões nos editais do MCTI em 2024–2025; as notas taquigráficas [50] registram 42 projetos e R$ 304 milhões para os mesmos editais. As duas fontes são oficiais e não batem; a peça registra a divergência e não usa nenhum dos dois números como base de argumento. Ficha: `fichas-normas/ficha-audiencia-camara-2025-regulamentacao-bambu.md`.
 
 [50] CÂMARA DOS DEPUTADOS. *Notas taquigráficas — Audiência pública sobre a regulamentação da Lei 12.484/2011*, Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, 16 dez. 2025, 23 p., registro oficial sem redação final. **Limite da fonte:** transcrição não revisada de falas; atribuições de fala sujeitas a correção da redação final. **Divergência registrada entre fontes oficiais:** as notas (p. 17) registram 42 projetos e R$ 304 milhões nos editais do MCTI em 2024–2025; a reportagem [49] registra cerca de R$ 44 milhões para os mesmos editais. A peça não escolhe entre os dois números nem os usa como base de argumento. A transcrição grafa «Resolução do Conama nº 237, de 2017»; a resolução é de 1997, e o ato não foi custodiado. Fonte custodiada: `camara_escriba_audiencia_20251216.pdf`.
 

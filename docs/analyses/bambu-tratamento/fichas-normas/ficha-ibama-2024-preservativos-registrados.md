@@ -28,29 +28,28 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## 1. A contagem, com o critério declarado
 
-Critério: **ocorrências de cada ingrediente ativo na coluna "Ingrediente Ativo", nas 42 linhas de produto** (aba `Planilha3`, linhas 3–44). Produto com dois ativos conta nos dois. Não é participação de mercado, volume, tonelagem nem número de marcas.
+Critério: **ocorrências de cada ingrediente ativo na coluna "Ingrediente Ativo", nas 42 linhas de produto** (aba `Planilha3`, linhas 3–44), separando toda célula por vírgula, barra e conjunção, inclusive as de três ativos. Resultado: **16 ativos distintos e 54 ocorrências** em 42 produtos.
 
-| Ingrediente ativo | Produtos |
+| Ingrediente ativo | Ocorrências |
 |---|---|
 | Cipermetrina | 9 |
-| Tribromofenol | 8 |
 | CCA (arseniato de cobre cromatado) | 8 |
+| Tribromofenol | 8 |
 | IPBC | 7 |
 | Deltametrina | 3 |
-| CCB | 2 |
-| Ciflutrina | 2 |
-| Carbendazim | 2 |
-| Cobre-8-quinolato | 2 |
 | Boro | 2 |
+| CCB | 2 |
+| Carbendazim | 2 |
+| Ciflutrina | 2 |
+| Cobre | 2 |
+| Cobre-8-quinolato | 2 |
 | Fluoreto | 2 |
-| Tebuconazol | 1 |
-| Cobre | 1 |
-| Cobre + tebuconazol | 1 |
+| Tebuconazol | 2 |
 | Propiconazol | 1 |
-| Óleo creosoto | 1 |
 | Tanino | 1 |
+| Óleo creosoto | 1 |
 
-**Histórico de correção:** a primeira versão desta ficha informava CCA 9 e tribromofenol 9, agrupava os compostos de cobre em uma linha de 4 e omitia CCB, ciflutrina, deltametrina e carbendazim. A revisão adversarial interna recontou a planilha e derrubou a tabela. O número de produtos (42) estava certo; a contagem por ingrediente não estava, e a soma 42 não a validava.
+**Histórico de correção, e são três versões.** A primeira informava CCA 9 e tribromofenol 9, agrupava os compostos de cobre em uma linha de 4 e omitia CCB, ciflutrina, deltametrina e carbendazim. A segunda corrigiu os dois primeiros mas manteve uma categoria composta («cobre + tebuconazol») que a planilha não tem, e dava 17 categorias e 53 ocorrências. A terceira é a de cima, com ativos individuais. **A soma bater com 42 não validava nenhuma das duas primeiras**: a tabela soma ocorrências de ativos, não produtos, e a coincidência numérica foi lida como conferência.
 
 ## 2. O que a lista permite concluir, e o que não permite
 

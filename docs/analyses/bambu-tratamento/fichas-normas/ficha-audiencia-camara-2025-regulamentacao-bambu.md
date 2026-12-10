@@ -24,7 +24,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 # Audiência da Câmara de 16/12/2025 — a regulamentação cobrada
 
-> **Síntese.** Audiência pública da Comissão de Agricultura (Requerimento 243/2025, dep. Giovani Cherini) sobre a regulamentação da Lei 12.484/2011. **Catorze anos depois da sanção, a política segue sem decreto.** O que a audiência registra, com fala atribuída: a ausência trava crédito e assistência técnica; há dúvida jurídica sobre o bambu ser espécie invasora, o que impede reconhecimento de crédito de carbono; o MDA diz que linhas existem (Pronaf Floresta, 3% ao ano) e que falta esclarecer os agentes financeiros; o MCTI informa cerca de R$ 44 milhões em editais 2024–2025; a Embrapa defende tecnologia nacional contra dependência de importados.
+> **Síntese.** Audiência pública da Comissão de Agricultura (Requerimento 243/2025, dep. Giovani Cherini) sobre a regulamentação da Lei 12.484/2011. **Catorze anos depois da sanção, a política segue sem decreto.** O que a audiência registra, com fala atribuída: a ausência trava crédito e assistência técnica; há dúvida jurídica sobre o bambu ser espécie invasora, o que impede reconhecimento de crédito de carbono; o MDA diz que linhas existem (Pronaf Floresta, 3% ao ano) e que falta esclarecer os agentes financeiros; o MCTI relata editais de 2024–2025 — **as duas fontes oficiais divergem no valor: as notas registram 42 projetos e R$ 304 milhões, a reportagem cerca de R$ 44 milhões**; a Embrapa defende tecnologia nacional contra dependência de importados.
 
 ## 1. Natureza do documento
 
