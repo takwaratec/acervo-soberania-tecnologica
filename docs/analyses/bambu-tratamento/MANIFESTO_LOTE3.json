@@ -311,7 +311,9 @@
    "travessao": 0,
    "meia_risca": 5,
    "nao_e_x_e_y": 0,
-   "superior": 1
+   "superior": 1,
+   "ficha_nome_em_2026_12_10": "mwanja-2023-percepcao-artesaos-preservacao-bambu.md",
+   "nota_nome": "a ficha foi renomeada por protocolo (autor e ano); o campo 'ficha' preserva o nome historico do lote"
   },
   {
    "ficha": "ficha-BAM-169-lixiviacao-durabilidade.md",

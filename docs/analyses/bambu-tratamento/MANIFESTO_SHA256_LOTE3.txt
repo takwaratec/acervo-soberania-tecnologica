@@ -1,6 +1,6 @@
 bd5d22c6be04f1afe81b61cb1de029e9901801ac7eb8498f8e5494638dc0165d  docs/analyses/bambu-tratamento/ficha-BAM-055-tratamento-preservativo.md
 30a8a591e8f59f8a08d93a0ba67b0cc55f3a2de11f72817fe9d9fe7e4c1b8a25  _privado/governanca-operacional/extracoes/tratamento/BAM-055-tratamento-preservativo.md
-7976ef1a0bbe1a64e869b087efb09f7e13ba61f94d553e83fe79e7a989d3fe05  docs/analyses/bambu-tratamento/ficha-BAM-146-percepcao-artesaos.md
+a807003b53f73a273948fe1898958429140da6b3d703d01ed19a78e619b084ba  docs/analyses/bambu-tratamento/mwanja-2023-percepcao-artesaos-preservacao-bambu.md
 824574aba61bfcd0f0fe772ddd5093c7924791fc95ce12cf38f356f1a97bd4a3  _privado/governanca-operacional/extracoes/tratamento/BAM-146-percepcao-artesaos.md
 dce95fac89c08a41600762fa67ed249e8d88022d7ec013aaac0d4f57de41eb22  docs/analyses/bambu-tratamento/ficha-BAM-169-lixiviacao-durabilidade.md
 a2fd47319510c782d39fd02cb35d180420339ab6b4538bc75b0935a2668db53e  _privado/governanca-operacional/extracoes/tratamento/BAM-169-lixiviacao-durabilidade.md
@@ -32,3 +32,7 @@ fc055dd9bdec179d0e2e29f33e44583ff32a28aad9a39933cd37732c5cf17ab9  docs/analyses/
 9c1f025ed59604ee4f3ea5666542f3b17e166a115c6479c61b70c4c511b6382f  _privado/governanca-operacional/extracoes/tratamento/pimentel-bio-oleo.md
 f3cdefd6954b44319d2d8c58e89a9dc878425912b046db19aa598604da867107  docs/analyses/bambu-tratamento/ficha-silva-2011-pirolenhoso-brocas.md
 f185d910dfadef68d984318b8cef6b31a7a922cf517c9a7af3dd5eb7dfa8cbfc  _privado/governanca-operacional/extracoes/tratamento/silva-2011-pirolenhoso-brocas.md
+
+# NOTA 2026-12-10: a linha da ficha BAM-146 foi atualizada apos renomeacao por protocolo.
+# Hash anterior do arquivo: 7976ef1a0bbe1a64e869b087efb09f7e13ba61f94d553e83fe79e7a989d3fe05 (nome ficha-BAM-146-percepcao-artesaos.md).
+# O hash mudou porque o conteudo mudou (revisao R4 + renomeacao), nao porque o arquivo de origem mudou.

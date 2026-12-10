@@ -2897,5 +2897,10 @@
    "citacoes": 19,
    "paginas": 16
   }
+ },
+ "BAM-146-percepcao-artesaos": {
+  "ficha": "mwanja-2023-percepcao-artesaos-preservacao-bambu.md",
+  "nome_ficha_anterior": "ficha-BAM-146-percepcao-artesaos.md",
+  "nota": "ficha renomeada por protocolo em 2026-12-10: codigo de lote e proveniencia, nao nome"
  }
 }
