@@ -48,12 +48,12 @@ para serem atacados primeiro.
 Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **98 arquivos** versionados nesta gaveta: 64 fichas (51 de obra na raiz e 13 em `fichas-normas/`), a peça,
+- **99 arquivos** versionados nesta gaveta, este índice incluído: 64 fichas (51 de obra na raiz e 13 em `fichas-normas/`), a peça,
   a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
 - **64 fichas** contadas por `tipo_documental`, que é o critério correto: 51 `ficha-academica`,
   11 `norma-ou-regulamento` e 2 `ficha-tecnica-de-produto`. Das 13 que estão em `fichas-normas/`,
   11 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **179 arquivos `.md`**, com 60 fichas
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **180 arquivos `.md`**, com 60 fichas
   acadêmicas, 33 instrumentos de pesquisa, 27 normas ou regulamentos, 20 fontes primárias privadas e
   12 sínteses críticas. Dois `index.md` sem front matter, isentos pelo validador.
 
