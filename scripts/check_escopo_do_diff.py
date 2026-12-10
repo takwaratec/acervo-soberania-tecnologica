@@ -389,6 +389,22 @@ def main(argv=None):
     # aparece sozinho é resincronização global — trabalho da REGENCIA, não da frente.
     toca_proprio = bool(registro_proprio) and any(
         registro_proprio.replace(os.sep, "/") in it["paths"] for it in itens)
+    # A9.7 — quem MANTÉM o espelho resincroniza o espelho, e só ele.
+    # O A9.5 exige, para abrir o manifesto, que a frente altere o próprio registro naquele diff. Isso
+    # serve à frente que se corrige; não serve a quem deriva o espelho inteiro de um commit novo do
+    # registro vivo — ali o próprio JSON do mantenedor pode não mudar, e o ato ficaria sem porta.
+    # A porta é a declaração que já existe no arquivo: `mantido_por`. Derivar o espelho é do mantenedor
+    # e de mais ninguém, e a conferência continua sendo a mesma — derivação exata ou nada.
+    mantenedor = ""
+    if a.registro:
+        try:
+            mantenedor = str(json.loads(_bytes_da_arvore(
+                f"{a.registro.replace(os.sep, '/')}/{MANIFESTO}", a.staged).decode("utf-8")
+            ).get("mantido_por") or "").strip().upper()
+        except (MedicaoFalhou, OSError, ValueError, AttributeError):
+            mantenedor = ""
+    if mantenedor and a.frente and mantenedor == a.frente.upper():
+        toca_proprio = True
     manifesto_ilegal, manifesto_concedido = [], []
     _conferencia = None
     for it in itens:
