@@ -298,7 +298,7 @@ main p.ref {{ text-indent:-1.4em; padding-left:1.4em; margin-bottom:.7rem; font-
 <main>
 <h1 id="abertura">{H.escape(titulo)}</h1>
 <p class="lead">{H.escape(subtitulo)}</p>
-<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>{len(refs)} obras referenciadas</span><span>{n_cit} citações no texto</span><span>{palavras:,} palavras</span><span>versão {fm.get('versao','?')} do manuscrito</span></div>
+<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>{len(refs)} obras referenciadas</span><span>{n_cit} citações no texto</span><span>{f'{palavras:,}'.replace(',', '.')} palavras</span><span>versão {fm.get('versao','?')} do manuscrito</span></div>
 {chr(10).join(html_corpo)}
 </main></div>
 <script>
