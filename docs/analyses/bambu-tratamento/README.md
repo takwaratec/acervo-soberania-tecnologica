@@ -51,22 +51,22 @@ para serem atacados primeiro.
 Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **109 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 66 fichas, a peça,
+- **114 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 70 fichas, a peça,
   a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
-- **66 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
-  11 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 14 que estão em `fichas-normas/`,
-  11 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
+- **70 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
+  15 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 18 que estão em `fichas-normas/`,
+  15 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **188 arquivos `.md`**, com 60 fichas
-  acadêmicas, 33 instrumentos de pesquisa, 27 normas ou regulamentos, 20 fontes primárias privadas e
-  12 sínteses críticas. Dois `index.md` sem front matter, isentos pelo validador.
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **193 arquivos `.md`**, com 60 fichas
+  acadêmicas, 40 instrumentos de pesquisa, 31 normas ou regulamentos, 20 fontes primárias privadas e
+  12 sínteses críticas. Três `index.md` sem front matter, isentos pelo validador.
 
 Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documental`. Os números desta seção não são digitados à mão: [`conferir_numeros_readme.py`](conferir_numeros_readme.py) mede a árvore e compara com o texto, e sai vermelho quando divergem. Rode `python3 docs/analyses/bambu-tratamento/conferir_numeros_readme.py` antes de confiar em qualquer contagem deste índice. As contas da seção 7.2 da peça têm verificador próprio, [`conferir_contas_72.py`](conferir_contas_72.py), que recalcula as seis contas a partir das premissas impressas e recusa qualquer número que não saia delas. O diretório
 `boro/fichas` tem 22 arquivos `.md`, e apenas 7 são ficha acadêmica; o resto é norma, manual,
 instrumento ou fonte primária.
 
-## As catorze fontes normativas e oficiais fichadas
+## As dezoito fontes normativas e oficiais fichadas
 
 Cada uma declara o que a norma mede, quando foi criada, para que serve e o que não resolve. Oito têm
 o texto integral custodiado e lido; a NBR 16143 está pelo resumo público, porque a aquisição por via
@@ -95,18 +95,18 @@ a Qaidam entram pela página oficial de serviço.
 Contagem de fichas desta gaveta em que o elemento aparece no texto. É medida de menção, não de
 profundidade, e serve para o leitor saber onde procurar.
 
-**Cobre.** 38 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
+**Cobre.** 40 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
 massa de pesquisa brasileira, inclusive a série S11 de custódia e leitura.
 
-**Boro.** 36 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
+**Boro.** 37 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
 1986 por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
 elemento com a correção de enquadramento mais importante desta rodada: a produção mundial dominante é
 mineral, e quem apresenta total mundial de boro soma minério com óxido.
 
-**Cromo.** 18 fichas, quase sempre acompanhando o cobre no CCB. Não há ficha dedicada ao cromo como
+**Cromo.** 19 fichas, quase sempre acompanhando o cobre no CCB. Não há ficha dedicada ao cromo como
 objeto próprio, e isso continua verdade.
 
-**Arsênio.** 14 fichas. O CCA é o preservante mais regulado do mundo, e o resíduo de CCA é passivo
+**Arsênio.** 15 fichas. O CCA é o preservante mais regulado do mundo, e o resíduo de CCA é passivo
 ambiental. O acervo trata o elemento dentro do composto, sem separar o arseniato do arsênio de origem
 natural.
 
