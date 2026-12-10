@@ -1,0 +1,132 @@
+---
+schema: ACERVO_GAVETA_R1
+tipo_documental: indice
+titulo: "Bambu tratamento: preservação, resíduo e contaminação"
+gaveta: bambu-tratamento
+frente: BAMBU-TRATAMENTO
+estado_documental: em-revisao-documental
+versao: 2
+data_revisao: 2026-12-09
+responsavel_curadoria: Fabio F. Resck
+assistencia_documental: "agente de IA, sujeito a revisao humana"
+objeto: "tratamento e preservacao de bambu por elemento quimico ativo, com o residuo pos-tratamento como problema proprio"
+herda: ["BORO (absorvida em 2026-11-28)", "COBRE (absorvida em 2026-11-28)", "gaveta bambu-tratamento (cisao de 2026-12-08)"]
+declaracao_ia: "indice escrito com assistencia de IA a partir de medicao do proprio acervo; conferencia humana pendente"
+---
+
+# Bambu tratamento
+
+Esta gaveta reúne o que se sabe sobre preservar bambu e sobre o que sobra depois. O recorte é por
+elemento químico ativo do preservante, e não por produto comercial, porque o mesmo sal aparece em
+três marcas e o mesmo resíduo aparece em quatro rotas de descarte.
+
+Ela nasceu em duas etapas. Em 28 de novembro de 2026 o soberano absorveu as frentes BORO e COBRE
+nesta gaveta. Em 8 de dezembro de 2026 a gaveta foi retirada do escopo da BAMBU-SCIENCE e passou a
+ser frente própria, com escopo próprio. Nenhum arquivo foi apagado em nenhuma das duas etapas.
+
+## O estado da arte, e é aqui que se começa
+
+[`estado-da-arte-tratamento-bambu.md`](estado-da-arte-tratamento-bambu.md) é a peça da gaveta: nove
+mil palavras em sete partes, 127 citações com autor, ano e página, e 38 obras na bibliografia. A tese
+é que o tratamento químico do bambu é insustentável como prática difundida, e a peça sustenta a tese
+com o que os ensaios medem, não com o que os manuais recomendam. A Parte 7 é glossário para leitor
+leigo: elementos e produtos, a conta que traduz concentração em consequência, as normas, as siglas e
+o que ficou fora por falta de fonte.
+
+[`PREVIA_estado-da-arte-tratamento.html`](PREVIA_estado-da-arte-tratamento.html) é a mesma peça em
+leitura editorial, gerada por [`gerar_previa_tratamento.py`](gerar_previa_tratamento.py), que roda
+catorze verificações e recusa dez defeitos injetados no auto-teste. A prévia é reproduzível: o
+arquivo versionado é byte a byte o que o gerador produz a partir da peça.
+
+[`PACOTE_AUDITORIA_SOL_v5.md`](PACOTE_AUDITORIA_SOL_v5.md) é o instrumento de auditoria externa. Traz
+a que perguntas o auditor responde, os hashes do objeto, os quatro comandos de reprodução, a tabela
+de custódia e — o que interessa mais — a lista dos quatro pontos frágeis que a própria frente declara
+para serem atacados primeiro.
+
+## O que existe hoje, medido
+
+Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
+gaveta, e não devem ser usados.
+
+- **98 arquivos** versionados nesta gaveta: 64 fichas (51 de obra na raiz e 13 em `fichas-normas/`), a peça,
+  a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
+- **64 fichas** contadas por `tipo_documental`, que é o critério correto: 51 `ficha-academica`,
+  11 `norma-ou-regulamento` e 2 `ficha-tecnica-de-produto`. Das 13 que estão em `fichas-normas/`,
+  11 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **179 arquivos `.md`**, com 60 fichas
+  acadêmicas, 33 instrumentos de pesquisa, 27 normas ou regulamentos, 20 fontes primárias privadas e
+  12 sínteses críticas. Dois `index.md` sem front matter, isentos pelo validador.
+
+Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documental`. O diretório
+`boro/fichas` tem 22 arquivos `.md`, e apenas 7 são ficha acadêmica; o resto é norma, manual,
+instrumento ou fonte primária.
+
+## As treze normas fichadas
+
+Cada uma declara o que a norma mede, quando foi criada, para que serve e o que não resolve. Oito têm
+o texto integral custodiado e lido; a NBR 16143 está pelo resumo público, porque a aquisição por via
+monetária está suspensa nesta pesquisa, e isso está escrito na ficha; o registro do Ibama e a inspeção
+a Qaidam entram pela página oficial de serviço.
+
+- **Água:** [Conama 357/2005](fichas-normas/ficha-conama-357-2005-classificacao-aguas.md), com a
+  advertência de que a coluna de lançamento dela foi revogada; [Conama 430/2011](fichas-normas/ficha-conama-430-2011-lancamento-efluentes.md),
+  que é a régua vigente de descarga.
+- **Solo e resíduo:** [Conama 420/2009](fichas-normas/ficha-conama-420-2009-valores-solo.md) e
+  [NBR 10004:2004](fichas-normas/ficha-nbr-10004-2004-classificacao-residuos.md), esta última com a
+  proveniência declarada: as cópias são de repositórios institucionais, não da ABNT.
+- **Produto químico:** [Lei 10.357/2001](fichas-normas/ficha-lei-10357-2001-controle-produtos-quimicos.md),
+  [Decreto 4.262/2002](fichas-normas/ficha-decreto-4262-2002-regulamento-produtos-quimicos.md) e a
+  [Portaria MJSP 204/2022](fichas-normas/ficha-mjsp-204-2022-lista-produtos-controlados.md).
+- **Preservante de madeira:** [PI 292/1989](fichas-normas/ficha-pi-292-1989-registro-preservativos.md),
+  [IN Ibama 5/1992](fichas-normas/ficha-in-ibama-5-1992-procedimentos-registro.md) e o
+  [registro de preservativo no Ibama](fichas-normas/ficha-ibama-registro-preservativo-madeira.md).
+- **Normas técnicas e categorias de uso:** [NBR 16143:2024](fichas-normas/ficha-nbr-16143-2024-categorias-de-uso.md).
+- **Cadeia mineral:** [USGS MCS 2026, boro](fichas-normas/ficha-usgs-2026-boron-commodity-summary.md)
+  e a [inspeção aos salares de Qaidam](fichas-normas/ficha-mee-2023-qaidam-salares-inspecao.md).
+
+## Os cinco elementos, e o que cada um já tem
+
+Contagem de fichas desta gaveta em que o elemento aparece no texto. É medida de menção, não de
+profundidade, e serve para o leitor saber onde procurar.
+
+**Cobre.** 36 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
+massa de pesquisa brasileira, inclusive a série S11 de custódia e leitura.
+
+**Boro.** 35 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
+1986 por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
+elemento com a correção de enquadramento mais importante desta rodada: a produção mundial dominante é
+mineral, e quem apresenta total mundial de boro soma minério com óxido.
+
+**Cromo.** 18 fichas, quase sempre acompanhando o cobre no CCB. Não há ficha dedicada ao cromo como
+objeto próprio, e isso continua verdade.
+
+**Arsênio.** 14 fichas. O CCA é o preservante mais regulado do mundo, e o resíduo de CCA é passivo
+ambiental. O acervo trata o elemento dentro do composto, sem separar o arseniato do arsênio de origem
+natural.
+
+**Creosoto.** 10 fichas citam o produto, e a resposta curta está em
+[`NOTA_CREOSOTO_E_EUCALIPTO.md`](NOTA_CREOSOTO_E_EUCALIPTO.md): existe no corpus como recomendação de
+manual, não como achado de ensaio. A menção mais concreta é a do manual do NMBA (2006), com tabela de
+retenção por categoria de uso. Contar a palavra sem ler a frase transformaria quatro obras de pirólise
+em quatro fontes de preservante, e a nota mostra o cálculo.
+
+## O que esta gaveta não sabe
+
+Nomeado, porque gaveta que esconde lacuna não é mais confiável, é menos.
+
+- **Portaria Normativa Ibama 151/1997** em texto integral: o domínio responde 403 a acesso
+  automatizado. É bloqueio técnico, não paywall. Ver [`RODADA_C_ATOS.md`](RODADA_C_ATOS.md).
+- **NBR 16143:2024** pelo resumo público, por decisão de método, e a ficha diz isso no corpo.
+- **Percentual brasileiro na produção mundial de cobre**: declarado não confirmado na peça, e não
+  usado como se fosse medido.
+- **Varredura de corpo inteiro dos 92 objetos do lote do Drive**: não foi feita. O que existe é a
+  leitura das 75 obras custodiadas e a nota de creosoto.
+- **Fonte de ensaio sobre creosoto em bambu**: não existe no corpus custodiado. A ausência de fonte
+  continua sendo ausência, e a nota não a disfarça.
+
+## O limite deste índice
+
+Ele descreve o que está catalogado, não o que foi lido. Ficha em `em-revisao-documental` não é ficha
+homologada, e **nenhuma das fichas desta gaveta passou por homologação**. Hash não é homologação, e
+parecer de auditor não é homologação. Nenhuma conclusão sobre eficácia de preservante, segurança de
+aplicação ou legalidade de descarte pode ser tirada deste índice.
