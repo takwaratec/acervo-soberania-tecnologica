@@ -20,8 +20,7 @@ Esta gaveta reúne o que se sabe sobre preservar bambu e sobre o que sobra depoi
 elemento químico ativo do preservante, e não por produto comercial, porque o mesmo sal aparece em
 três marcas e o mesmo resíduo aparece em quatro rotas de descarte.
 
-Ela nasceu em duas etapas. Em 28 de novembro de 2026 o soberano absorveu as frentes BORO e COBRE
-nesta gaveta. Em 8 de dezembro de 2026 a gaveta foi retirada do escopo da BAMBU-SCIENCE e passou a
+Ela nasceu em duas etapas. Em 28 de novembro de 2026 a gaveta absorveu as frentes BORO e COBRE. Em 8 de dezembro de 2026 a gaveta foi retirada do escopo da BAMBU-SCIENCE e passou a
 ser frente própria, com escopo próprio. Nenhum arquivo foi apagado em nenhuma das duas etapas.
 
 ## O estado da arte, e é aqui que se começa
