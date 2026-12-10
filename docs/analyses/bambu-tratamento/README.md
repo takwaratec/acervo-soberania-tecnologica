@@ -51,18 +51,18 @@ para serem atacados primeiro.
 Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **102 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 66 fichas, a peça,
+- **104 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 66 fichas, a peça,
   a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
 - **66 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
   11 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 14 que estão em `fichas-normas/`,
   11 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **182 arquivos `.md`**, com 60 fichas
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **183 arquivos `.md`**, com 60 fichas
   acadêmicas, 33 instrumentos de pesquisa, 27 normas ou regulamentos, 20 fontes primárias privadas e
   12 sínteses críticas. Dois `index.md` sem front matter, isentos pelo validador.
 
-Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documental`. Os números desta seção não são digitados à mão: [`conferir_numeros_readme.py`](conferir_numeros_readme.py) mede a árvore e compara com o texto, e sai vermelho quando divergem. Rode `python3 docs/analyses/bambu-tratamento/conferir_numeros_readme.py` antes de confiar em qualquer contagem deste índice. O diretório
+Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documental`. Os números desta seção não são digitados à mão: [`conferir_numeros_readme.py`](conferir_numeros_readme.py) mede a árvore e compara com o texto, e sai vermelho quando divergem. Rode `python3 docs/analyses/bambu-tratamento/conferir_numeros_readme.py` antes de confiar em qualquer contagem deste índice. As contas da seção 7.2 da peça têm verificador próprio, [`conferir_contas_72.py`](conferir_contas_72.py), que recalcula as seis contas a partir das premissas impressas e recusa qualquer número que não saia delas. O diretório
 `boro/fichas` tem 22 arquivos `.md`, e apenas 7 são ficha acadêmica; o resto é norma, manual,
 instrumento ou fonte primária.
 

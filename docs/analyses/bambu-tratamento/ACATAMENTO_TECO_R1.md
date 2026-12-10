@@ -101,6 +101,7 @@ Duas consequências: o **Peru a 19% era erro factual**, e o **percentual brasile
 
 - **Os 92 objetos do lote do Drive não foram varridos por inteiro.** Continua verdade, e nenhuma correção desta rodada mudou isso.
 - **Não há ensaio de creosoto em bambu no corpus**, e a nota de creosoto continua dizendo isso.
+- **A NBR 16143:2024 continua pelo resumo público**, por decisão de método, com aquisição monetária suspensa. Ela faltava nesta lista e o auditor da R2 cobrou, com razão.
 - **A PN 151/1997 não foi obtida em texto integral por acesso automatizado.** O endereço oficial responde 403 e a cópia do SNIF responde 503; a redação agora distingue bloqueio no caminho automatizado de indisponibilidade do ato, que é o ponto correto do auditor, mas **não afirma que a cópia do MMA existe**, porque a medição deu 503 e não confirma.
 - **Nenhuma ficha foi homologada.**
 
