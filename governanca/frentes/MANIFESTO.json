@@ -3,7 +3,7 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "9ed03143aff77c862791994ef076496fa7b66639",
+ "origem_commit": "2199b17a8d4c861e53548fe68ba350fa7d68202a",
  "sincronizado_em": "2026-12-10",
  "arquivos": {
   "ALMANAKE.json": {
@@ -17,10 +17,6 @@
   "BAMBU-MOLDE-CURADORIA.json": {
    "sha256": "30d936308d820d63b2ca748da7f5ca747525f9b61f5cde1d2d491d8808fd4d3f",
    "bytes": 869
-  },
-  "BAMBU-POLITICA.json": {
-   "sha256": "b4f8164aabcad4ae9382ed0d7c7568ab46ad6e9382fb87a9b86c948c9d24a401",
-   "bytes": 1354
   },
   "BAMBU-SCIENCE.json": {
    "sha256": "354248d689376234b0ec3f858ed1b378136e2b20b78c20153a66ce51671e29c1",
@@ -94,6 +90,10 @@
    "sha256": "a1ad13312a6aa6eadd0ed0ae88463c4c8129c514e828a9575b939aec5e2fb972",
    "bytes": 3269
   },
+  "SENTINELA-EDITAIS.json": {
+   "sha256": "698a7cb0f7f81759a0fc5b86848c938f3d04fefd88f32e0a346cf412969c48c4",
+   "bytes": 1129
+  },
   "SOBERANIA-SOCIAL.json": {
    "sha256": "ebe51a75db19d00678bc8863ccbf2958b3cd4f0ec3fe586cd55621bd12ce6bbf",
    "bytes": 2739
@@ -115,9 +115,7 @@
   "BEM-VIVER.json",
   "COCKPIT.json",
   "POVOS-INDIGENAS.json",
-  "REFORMA-AGRARIA.json"
- ],
- "fora_do_registro_vivo": {
-  "BAMBU-POLITICA.json": "aberta por FABIO_SOBERANO em 2026-12-01 no espelho e ausente de r4-claims/frentes_abertas. Fica no espelho porque e frente real, com escopo declarado (docs/analyses/regulamentacao-lei-bambu/**); removê-la sem ato a esconderia. Derivacao desta sincronizacao: 23 do registro + esta."
- }
+  "REFORMA-AGRARIA.json",
+  "SENTINELA-EDITAIS.json"
+ ]
 }
