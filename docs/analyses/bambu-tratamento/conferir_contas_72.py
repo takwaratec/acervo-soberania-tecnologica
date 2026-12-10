@@ -10,6 +10,13 @@ exigindo que o valor calculado apareça no parágrafo daquele elemento.
 Não é auditoria de fonte: as premissas vêm do texto e são as mesmas que a peça declara.
 O que ele prova é que a aritmética, dado o que a peça afirma, fecha.
 
+LIMITE CONHECIDO, e ele não é sanável por este método: a lista de números permitidos é um
+vocabulário, e vocabulário não distingue um número legítimo repetido de um número inventado com
+o mesmo valor. Inserir "20 dias" no parágrafo do cobre passa, porque "20" é o volume do balde e
+já está no vocabulário. O que este verificador garante é (a) que os valores calculados aparecem
+e (b) que nenhum número fora do vocabulário aparece — o que pegou "22.500 litros" e "0,42 litro".
+Ele não substitui conferência de fonte nem auditoria de tese.
+
 Uso:  python3 docs/analyses/bambu-tratamento/conferir_contas_72.py
 Saída: uma linha por conta, OK/FALHA, e código 1 se qualquer conta divergir.
 """
@@ -84,8 +91,10 @@ def main():
     razao = 1.0 / 0.009
     casos.append(("Cobre", "**Cobre, 1,0", [
         "111 vezes",
-        fmt_br(1 * razao),                              # 111 litros para 1 L de efluente
-        fmt_br(BALDE_L * razao),                        # 2.222 litros para o balde
+        "111 litros de volume final",                   # volume final por litro
+        "110 litros de água limpa",                     # água acrescentada = final - 1 L
+        fmt_br(BALDE_L * razao),                        # 2.222 litros de volume final
+        "2.202 litros de água limpa",                   # água acrescentada ao balde
     ], {"razao": razao, "um_litro": razao, "balde": BALDE_L * razao}))
 
     # Boro: 5,0 contra 0,5 e 2,4 contra 0,5
@@ -99,10 +108,10 @@ def main():
     # "22.500 litros" é pego, e não apenas pela ausência do valor certo.
     PERMITIDOS = {
         "Arsênio": {"59,45", "0,01", "5.945", "420", "2.500.000", "2,5", "20", "118.900", "119", "2.500",
-                    "cinquenta", "48", "21", "1/21", "meio", "vinte", "1"},
+                    "cinquenta", "48", "21", "1"},
         "Cromo": {"54,28", "0,05", "1.086", "2.303", "2.500", "20", "21.712", "nove", "1", "9"},
         "Fluoreto": {"27", "1,5", "18", "139", "mil", "360", "2.500", "20", "18"},
-        "Cobre": {"1,0", "0,009", "111", "2.222", "20", "1"},
+        "Cobre": {"1,0", "0,009", "111", "110", "2.222", "2.202", "20", "1"},
         "Boro": {"5,0", "0,5", "10", "2,4", "4,8", "quase cinco", "1"},
         "Arsênio no solo": {"46,3", "30", "54"},
     }
@@ -135,7 +144,7 @@ def main():
         print(f" {'Piscina':<18} FALHA volume declarado não confere com 50x25x2 m")
         falhas.append("piscina")
 
-    print(f"\nRESULTADO: {'TODAS AS CONTAS FECHAM' if not falhas else 'DIVERGE EM ' + ', '.join(falhas)}")
+    print(f"\nRESULTADO: {'CONSISTÊNCIA ARITMÉTICA OK (verificação parcial, não gate de verdade)' if not falhas else 'DIVERGE EM ' + ', '.join(falhas)}")
     return 1 if falhas else 0
 
 
