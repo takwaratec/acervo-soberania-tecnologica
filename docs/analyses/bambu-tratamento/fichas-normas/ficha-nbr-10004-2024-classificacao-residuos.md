@@ -64,6 +64,6 @@ O que o documento **não** faz, e não deve fazer sem leitura: dizer o que muda 
 
 ## 5. Fontes desta ficha
 
-- Registros de catálogo: `bn_nbr-10004-1-…html` (sha256 `87d9799a…`) e `bn_nbr-10004-2-…html` (sha256 `fdb40e5f…`).
+- Registros de catálogo: `bn_nbr-10004-1-…html` (sha256 `87d9799a…`) e `bn_nbr-10004-2-…html` (sha256 `87d9799a…`).
 - Ficha da edição de 2004, que continua sendo a régua dos estudos citados: `ficha-nbr-10004-2004-classificacao-residuos.md`.
 - Achado que motivou: parecer externo de 2026-12-10, item F07.

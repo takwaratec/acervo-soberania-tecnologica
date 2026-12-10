@@ -220,6 +220,80 @@ O ensaio de lixiviação com prazo e com medição de perda de ação fungicida,
 
 O que falta é juntar as quatro coisas num mesmo sistema. Rusch e colaboradores chegam perto, e o que eles medem precisa ser dito com precisão. Medem **deterioração em campo por cinco anos, por índice visual**, a **concentração de cobre e cromo no material ao fim do experimento** e a **presença desses metais no solo do sítio**. O que a obra não faz é balanço de massa: a retenção que declara é **expectativa de projeto**, não determinação inicial medida, e sem medida inicial equivalente não há como fechar a conta de quanto se perdeu. Os próprios autores registram que os metais encontrados no solo não podem ser atribuídos conclusivamente ao tratamento, porque havia concentração preexistente no local {{[29], p. 8}}. A obra mede durabilidade e mede destino, e não fecha a ponte entre os dois — dizer que ela mede retenção, lixiviação e durabilidade como um balanço seria mais do que ela faz. Nenhuma obra do conjunto mede as quatro, para a mesma peça. Cada uma mede um pedaço, e é por isso que a conta pode ser montada por soma de documentos, mas não pode ser fechada por um único ensaio.
 
+## 5.4 O quadro legal do bambu existe, e o que falta é a regulamentação
+
+A pergunta desta seção não é o que os ensaios medem, e sim **o que a lei brasileira já determina sobre bambu, o que ela ainda não determinou, e o que isso muda para quem trata**. A resposta encontrada nesta rodada corrige uma impressão que o texto anterior dava: não é que falte arcabouço — é que o arcabouço existe, é extenso, e está parado num ponto específico.
+
+### 5.4.1 A política nacional de 2011 e o decreto que nunca veio
+
+A **Lei 12.484, de 8 de setembro de 2011**, institui a **Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu (PNMCB)** {{[48], art. 4º, inciso III}}. Ela é curta e não é vaga: no art. 4º lista três instrumentos — **crédito rural sob condições favorecidas**, **assistência técnica** durante o ciclo produtivo, e **certificação de origem e de qualidade dos produtos destinados à comercialização** —, e no art. 5º distribui competências entre os órgãos.
+
+É o inciso III do art. 4º que toca o tema desta gaveta: **certificação de origem e de qualidade** é exatamente o instrumento que transformaria "bambu tratado" em categoria verificável, e é o que a peça vinha tratando como inexistente no Brasil.
+
+**E a política não está regulamentada.** Em **16 de dezembro de 2025**, a Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara dos Deputados realizou audiência pública sobre a regulamentação da Lei 12.484, convocada pelo Requerimento 243/2025 {{[50], p. 1}}. As notas taquigráficas registram treze anos de espera e um diagnóstico convergente entre governo, setor e academia {{[50], p. 1}}.
+
+O que a audiência registra, com nome e função de quem falou:
+
+- **O setor diz que a lei sancionada em 2011 nunca foi regulamentada por decreto**, e que a ausência impede a criação de linhas de crédito específicas e de programas de assistência técnica {{[50], p. 1}}.
+- **O representante da Abafibras aponta duas dúvidas jurídicas concretas**: se o bambu é ou não espécie invasora para fins de legislação ambiental, inclusive em APP e unidade de conservação, e se por isso florestas de bambu ficam sem reconhecimento de **crédito de carbono** {{[50], p. 1}}.
+- **O Ministério do Desenvolvimento Agrário informa que existem linhas que podem atender o setor**, como o Pronaf Floresta a 3% ao ano, e que o problema é esclarecer os agentes financeiros de que bambu pode ser financiado {{[50], p. 1}}.
+- **O Ministério da Ciência, Tecnologia e Inovação informa cerca de R$ 44 milhões investidos entre 2024 e 2025** em editais de cadeias da sociobiodiversidade, incluindo bambu {{[50], p. 1}}.
+- **A Embrapa defende investimento em tecnologia nacional** para reduzir dependência de importados, e a reserva nativa no Acre é estimada em **18 milhões de hectares** {{[50], p. 1}}.
+
+**A dúvida sobre invasora é o achado jurídico mais importante desta seção para a tese**, e ela merece ser dita com precisão. As notas registram que a **Resolução CONAMA 237/1997** deixa em aberto se o bambu é invasor em área de conservação e em APP, que a resposta fica com conselhos estaduais e municipais de meio ambiente, e que o **ICMBio** também a coloca. E registram a qualificação que o próprio setor fez: **o bambu nativo não é invasor, e o exótico sem manejo pode ser uma entre 1.642 espécies listadas** {{[50], p. 4}}. A conclusão do documento não é que a dúvida é infundada; é que **a categoria jurídica do bambu está indefinida, e dela dependem crédito, carbono e autorização** — e que uma indefinição que se resolve caso a caso por conselho estadual é exatamente o tipo de vazio que trava cadeia produtiva.
+
+### 5.4.2 O que a rede normativa de estruturas já exige
+
+A NBR 17043:2023 não nasceu isolada. Ela pertence a uma família publicada dentro do **Comitê Brasileiro da Construção Civil (ABNT/CB-002)**:
+
+| Norma | Objeto declarado | Status | Edição | Páginas |
+|---|---|---|---|---|
+| **NBR 17043:2023** | Colheita, tratamento preservativo e classificação por diâmetro de varas | Vigente | 03/2023 | 10 |
+| **NBR 16828-1:2020** | Requisitos básicos para projeto de estruturas de bambu, **abordando durabilidade** | Vigente, confirmada em 01/2025 | 12/2020 | 31 |
+| **NBR 16828-2:2020** | Métodos de ensaio de propriedades físicas e mecânicas do colmo | Vigente, confirmada em 01/2025 | 12/2020 | 17 |
+
+{{[51], registro}} {{[52], registro}}
+
+**Por que a NBR 16828-1 importa para quem trata, e não só para quem projeta:** o objeto declarado dela inclui **durabilidade**, e a NBR 17043 é a norma que diz como a vara é colhida e tratada antes de entrar na estrutura. Lidas juntas, elas fecham o caminho entre "tratar" e "projetar" — e o que nenhuma obra do corpus faz é medir se o que se executa no campo atende às duas. A lacuna deixa de ser normativa e passa a ser de **verificação**.
+
+Duas coisas ficam declaradas, para não repetir o erro da negativa anterior: **as duas NBR 16828 foram confirmadas em status, edição, páginas e objeto, e nenhuma foi lida em texto integral**; portanto não se afirma aqui qual exigência de tratamento ou de retenção a Parte 1 fixa.
+
+### 5.4.3 O lado do preservante: registro federal, e o retrato de 2024
+
+Enquanto o bambu tem norma técnica e não tem decreto, o **preservante** tem o caminho oposto: é registrado e listado federalmente, com nome, ingrediente ativo, classe e validade. A lista oficial do Ibama de **21 de agosto de 2024** traz **42 produtos** com registro de preservativo de madeira {{[53], p. 1}}, e a leitura dela é a radiografia do mercado legal brasileiro de preservação.
+
+Contagem feita sobre a planilha, com o critério declarado — **número de produtos registrados em que o ingrediente ativo aparece, não volume de mercado**:
+
+| Ingrediente ativo | Produtos registrados | O que é |
+|---|---|---|
+| **CCA** | 9 | arseniato de cobre cromatado, o preservante de maior volume na indústria |
+| **Cipermetrina** | 9 | inseticida sintético, sozinho ou em mistura |
+| **Tribromofenol** | 9 | fungicida do grupo dos fenóis halogenados |
+| **IPBC** | 7 | fungicida de ação contra mancha |
+| **Cobre** (como tebuconazol + cobre, cobre-8-quinolato) | 4 | misturas de nova geração, sem arsênio nem cromo |
+| **Boro** | 2 | sais hidrossolúveis, dois produtos «Polesaver» |
+| **Óleo creosoto** | 1 | destilado de alcatrão de hulha |
+| **Tanino** | 1 | fungicida de origem vegetal |
+
+{{[53], p. 1}}
+
+Três leituras que a tabela autoriza, e uma que não autoriza.
+
+**A que autoriza:** o **creosoto tem um único produto registrado**, o que confirma pela via administrativa o que o texto já dizia pela via do manual indiano — é produto de nicho, não de uso difuso. O **boro**, que é o preservante mais recomendado para colmo sob cobertura, aparece em **dois** produtos, ambos do tipo bastão ou faixa de implantação, e não de calda para imersão. E existe **um produto à base de tanino**, que é a formulação vegetal que a tese de Gauss mediu em laboratório {{[2], p. 202}} — ou seja, o que está na bancada já tem correlato registrado no mercado.
+
+**A que não autoriza:** dizer, a partir desta contagem, qual produto domina o mercado brasileiro, porque a lista é de registro e não de volume produzido, e porque alguns registros estão cancelados ou vencidos — a planilha traz, por exemplo, um produto de CCA com registro cancelado em 2020 e outros cuja validade já passou.
+
+**A que muda a tese:** o arsenal legal brasileiro **não é pobre em boro por acidente** — é pobre em boro porque o registro federal pende para inseticidas e fungicidas industriais, não para sais hidrossolúveis de aplicação artesanal. Isso reforça o argumento do custo de acesso: quem quer tratar por difusão de sais precisa encontrar produto registrado, e há dois.
+
+### 5.4.4 O que esta seção muda no argumento
+
+Antes desta rodada o texto dizia, em substância, que faltava norma. O que a busca encontrou foi outra coisa, e é mais forte para a tese:
+
+**O arcabouço brasileiro do bambu existe em três camadas, e cada uma está parada num ponto diferente.** A **lei** existe desde 2011 e espera decreto. A **norma técnica** existe desde 2020 e 2023, com comitê ativo e confirmações recentes, e espera que alguém meça conformidade no campo. O **registro do preservante** existe e é atual, e exclui do mercado legal justamente as formulações de baixa tecnologia que a oficina usaria.
+
+A crítica que sobra não é "o Brasil não tem norma". É **"o Brasil tem norma, tem lei e tem registro, e os três não se conversam"** — e quem paga a desarticulação é quem trata bambu em escala artesanal, porque a norma técnica pressupõe preservante registrado, o registro não cobre a calda de boro que o manual prescreve, e a lei que financiaria a cadeia não foi regulamentada. É uma tese mais difícil de contestar que a anterior, e é a que os documentos sustentam.
+
+
 ## Parte 6 — O que o conjunto permite concluir
 
 ### 6.1 O que se pode afirmar
@@ -508,6 +582,19 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 [46] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 10004-1:2024 — Resíduos sólidos: classificação. Parte 1: requisitos de classificação* (29 p.) e *ABNT NBR 10004-2:2024 — Parte 2: Sistema Geral de Classificação de Resíduos (SGCR)* (746 p.). Rio de Janeiro: ABNT, nov. 2024. **Limite da fonte:** vigência e escopo confirmados no catálogo público; texto integral não lido. **Transição:** a CETESB fixou por decisão de diretoria de novembro de 2025 o uso da edição de 2004 até 31/12/2026 e a adoção da edição de 2024 a partir de 01/01/2027, salvo procedimentos específicos — ato confirmado por fonte secundária, **não custodiado** nesta frente, porque o sítio da companhia responde 403 a acesso automatizado. Ficha: `fichas-normas/ficha-nbr-10004-2024-classificacao-residuos.md`.
 
 [47] BRASIL. MINISTÉRIO DA SAÚDE. *Portaria GM/MS nº 888, de 4 de maio de 2021 — Procedimentos de controle e de vigilância da qualidade da água para consumo humano e seu padrão de potabilidade*. Anexo 9. **Limite da fonte:** é o padrão brasileiro de potabilidade, e não de lançamento nem de classificação de resíduo; usado aqui para dar régua nacional onde o texto antes só citava a OMS. Ficha: `fichas-normas/ficha-portaria-888-2021-potabilidade.md`.
+
+
+[48] BRASIL. *Lei nº 12.484, de 8 de setembro de 2011 — Dispõe sobre a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu e dá outras providências*. Presidência da República, Casa Civil. **Limite da fonte:** a lei define diretrizes, instrumentos e competências; **não fixa requisito técnico de tratamento** e não está regulamentada por decreto. Instrumentos do art. 4º: crédito rural favorecido, assistência técnica e certificação de origem e de qualidade. Fonte custodiada: `Lei_12484_2011_politica_bambu.htm`. Ficha: `fichas-normas/ficha-lei-12484-2011-politica-nacional-bambu.md`.
+
+[49] CÂMARA DOS DEPUTADOS. AGÊNCIA CÂMARA. *Comissão de Agricultura da Câmara cobra regulamentação de lei sobre cultivo sustentável de bambu*. Brasília, 18 dez. 2025. **Limite da fonte:** reportagem oficial sobre audiência pública de 16/12/2025 (Requerimento 243/2025, dep. Giovani Cherini); resume falas e não as transcreve. Fonte custodiada: `camara_1234751_cobra_regulamentacao.html`. Ficha: `fichas-normas/ficha-audiencia-camara-2025-regulamentacao-bambu.md`.
+
+[50] CÂMARA DOS DEPUTADOS. *Notas taquigráficas — Audiência pública sobre a regulamentação da Lei 12.484/2011*, Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, 16 dez. 2025, 23 p., registro oficial sem redação final. **Limite da fonte:** transcrição não revisada de falas; atribuições de fala sujeitas a correção da redação final. Fonte custodiada: `camara_escriba_audiencia_20251216.pdf`.
+
+[51] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 16828-1:2020 — Estruturas de bambu. Parte 1: Projeto*. Rio de Janeiro: ABNT, dez. 2020 (confirmada em jan. 2025). 31 p. **Limite da fonte:** status, edição, páginas e objeto confirmados em catálogo público; **texto integral não lido nesta frente**, e nenhuma exigência de tratamento é atribuída a ela aqui. Objeto declarado inclui durabilidade. Fonte custodiada: `buscanormas_NBR16828-1.html`.
+
+[52] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 16828-2:2020 — Estruturas de bambu. Parte 2: Determinação das propriedades físicas e mecânicas do bambu*. Rio de Janeiro: ABNT, dez. 2020 (confirmada em jan. 2025). 17 p. **Limite da fonte:** idem — catálogo apenas, texto integral não lido. Fonte custodiada: `buscanormas_NBR16828-2.html`.
+
+[53] INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS. *Lista de produtos preservativos de madeira registrados no Ibama*, atualizada em 21 ago. 2024, 42 produtos. **Limite da fonte:** é lista de **registro**, não de volume produzido; inclui registros cancelados e vencidos. A contagem por ingrediente ativo nesta peça é feita sobre a planilha e medida em número de produtos, não em tonelagem nem em participação de mercado. Fonte custodiada: `ibama_preservativos_registrados_20240821.xlsx`. Ficha: `fichas-normas/ficha-ibama-2024-preservativos-registrados.md`.
 
 
 ## Nota de autoria, assistência e responsabilidade

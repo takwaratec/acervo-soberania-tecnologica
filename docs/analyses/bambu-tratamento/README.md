@@ -51,14 +51,14 @@ para serem atacados primeiro.
 Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **114 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 70 fichas, a peça,
+- **117 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 73 fichas, a peça,
   a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
-- **70 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
-  15 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 18 que estão em `fichas-normas/`,
-  15 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
+- **73 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
+  18 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 21 que estão em `fichas-normas/`,
+  18 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **193 arquivos `.md`**, com 60 fichas
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **196 arquivos `.md`**, com 60 fichas
   acadêmicas, 40 instrumentos de pesquisa, 31 normas ou regulamentos, 20 fontes primárias privadas e
   12 sínteses críticas. Três `index.md` sem front matter, isentos pelo validador.
 
@@ -66,7 +66,7 @@ Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documenta
 `boro/fichas` tem 22 arquivos `.md`, e apenas 7 são ficha acadêmica; o resto é norma, manual,
 instrumento ou fonte primária.
 
-## As dezoito fontes normativas e oficiais fichadas
+## As vinte e uma fontes normativas e oficiais fichadas
 
 Cada uma declara o que a norma mede, quando foi criada, para que serve e o que não resolve. Oito têm
 o texto integral custodiado e lido; a NBR 16143 está pelo resumo público, porque a aquisição por via
@@ -95,10 +95,10 @@ a Qaidam entram pela página oficial de serviço.
 Contagem de fichas desta gaveta em que o elemento aparece no texto. É medida de menção, não de
 profundidade, e serve para o leitor saber onde procurar.
 
-**Cobre.** 40 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
+**Cobre.** 41 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
 massa de pesquisa brasileira, inclusive a série S11 de custódia e leitura.
 
-**Boro.** 37 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
+**Boro.** 38 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
 1986 por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
 elemento com a correção de enquadramento mais importante desta rodada: a produção mundial dominante é
 mineral, e quem apresenta total mundial de boro soma minério com óxido.
@@ -110,7 +110,7 @@ objeto próprio, e isso continua verdade.
 ambiental. O acervo trata o elemento dentro do composto, sem separar o arseniato do arsênio de origem
 natural.
 
-**Creosoto.** 10 fichas citam o produto, e a resposta curta está em
+**Creosoto.** 11 fichas citam o produto, e a resposta curta está em
 [`NOTA_CREOSOTO_E_EUCALIPTO.md`](NOTA_CREOSOTO_E_EUCALIPTO.md): existe no corpus como recomendação de
 manual, não como achado de ensaio. A menção mais concreta é a do manual do NMBA (2006), com tabela de
 retenção por categoria de uso. Contar a palavra sem ler a frase transformaria quatro obras de pirólise
