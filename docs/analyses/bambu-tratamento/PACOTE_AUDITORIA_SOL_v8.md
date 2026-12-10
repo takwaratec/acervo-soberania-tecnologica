@@ -115,6 +115,10 @@ Escritos com o mesmo peso das qualidades, porque auditor que descobre sozinho re
 gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-tratamento-sol-r1-20261210/sources
 ```
 
+E, para quem abre no navegador sem conta configurada, a pasta responde em leitura por este endereço (verificado nesta rodada):
+
+https://drive.google.com/open?id=1YYaVh1ZnHJWIetLxe2pKEMK4L6QYsrsi
+
 Método declarado: cada PDF foi enviado ao Drive, **baixado de volta** e o `sha256` recalculado sobre o byte baixado — 7 de 7 conferem com o valor da tabela. Isso prova que o arquivo que você abre é o que a tabela descreve; **não** prova que ele coincide com o artigo publicado na editora.
 
 | Arquivo | Bytes | SHA-256 (16 primeiros) | Obra (posição na v9) |
