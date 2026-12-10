@@ -6,9 +6,9 @@
 
 ## O que você recebe
 
-1. O texto, em `docs/analyses/athis/estado-da-arte.md`, e o PDF em `docs/analyses/athis/estado-da-arte.pdf`, na branch desta PR.
-2. O manifesto de custódia em `docs/analyses/athis/MANIFESTO_CUSTODIA.json`, que lista as 116 obras com `sha256` e `bytes`.
-3. Os binários, no Drive, em `TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/pdf`, um arquivo por obra, nomeado pelo prefixo do `sha256`.
+1. O texto, em `docs/analyses/athis/estado-da-arte.md`, e o PDF em `docs/analyses/athis/estado-da-arte.pdf`, na PR 259, `https://github.com/takwaratec/acervo-soberania-tecnologica/pull/259`, branch `hermes/athis-estado-da-arte-publico-20261210`.
+2. O manifesto de custódia em `governanca/athis/MANIFESTO_CUSTODIA.json`, que lista as 116 obras com `sha256`, `bytes` e `drive_id`.
+3. Os binários, no Drive, em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/pdf`, um arquivo por obra, nomeado pelo prefixo do `sha256`. O `sha256` local foi conferido contra o do provedor em 116 de 116 objetos.
 
 O texto é público. Ele não traz página, não traz marcação de revisão, não traz nota de método e não traz nenhuma referência a auditoria. Isso é deliberado, e é o primeiro ponto que você deve testar, porque a ausência de aparato é o que permite a um texto afirmar mais do que a fonte sustenta sem que ninguém perceba.
 
