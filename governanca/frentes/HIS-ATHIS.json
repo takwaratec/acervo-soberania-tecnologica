@@ -4,7 +4,7 @@
  "write_scope": [
   "docs/analyses/athis",
   "governanca/athis",
-  "governanca/frentes/HIS-ATHIS.json",
+  "governanca/frentes",
   "mkdocs.yml"
  ],
  "nome_humano": "HIS/ATHIS — habitação de interesse social e assessoria técnica",

@@ -62,6 +62,10 @@
    "sha256": "6b28b26f43c82bda95ed7d011de10411c0c8919ca282b2ec9536e5f4b3b2981f",
    "bytes": 1160
   },
+  "HIS-ATHIS.json": {
+   "sha256": "71917e8c8cb43b8217ab945b6b92d5e0ded58d131160b8fc644cb0d74392bd56",
+   "bytes": 1207
+  },
   "INTEGRACAO_MIDIAS_SOCIAIS.json": {
    "sha256": "d011c874dc8d9e0531326c88fb430f497269cddfc6916e19f9d37b3f77e43e36",
    "bytes": 2365
@@ -114,5 +118,6 @@
    "arquivo": "BAMBU-POLITICA.json",
    "motivo": "nao existe em r4-claims/frentes_abertas: frente declarada no repositorio sem registro no ledger. Sai do espelho, que e derivacao exata. Se o soberano abrir a frente no ledger, ela volta na proxima sincronizacao."
   }
- ]
+ ],
+ "nota_da_abertura": "HIS-ATHIS.json nao vem do ref r4-claims: e frente aberta em runtime nesta PR, com hash calculado no arquivo desta arvore. As 25 demais continuam derivadas de origem_commit."
 }

@@ -21,9 +21,12 @@
    "bytes": 42542
   },
   "pdf": {
-   "arquivo": "docs/analyses/athis/estado-da-arte.pdf",
+   "arquivo": "estado-da-arte.pdf",
    "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97",
-   "bytes": 79370
+   "bytes": 79370,
+   "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
+   "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
+   "nota": "PDF nao entra no repositorio porque o check de governanca recusa PDF rastreado. Ele mora na custodia, ao lado dos 116 binarios, e o texto-fonte fica versionado em markdown."
   }
  },
  "fora_da_custodia_por_decisao": [
