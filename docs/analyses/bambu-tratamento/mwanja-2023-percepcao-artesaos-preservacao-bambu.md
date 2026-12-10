@@ -22,6 +22,7 @@ pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tec
 hash_sha256: "067c191047d7a12f3d81e109f83f7dd0573b58488d0b45b86fbea333ccb50ce1"
 hash_verificado_em: "2026-12-08"
 extracao: "/tmp/lote_tratamento/lote3/pacotes/BAM-146-percepcao-artesaos/FONTE.md"
+codigo_de_lote: "BAM-146 — proveniencia do lote de fichas; nao e nome da obra nem autor"
 revisao_R4: "N1 e N2 em 2026-12-10 — números reconferidos contra PDF custodiado, tabela e página 3 lidas na imagem renderizada; ver seção Revisão R4"
 extracao_sha256: "824574aba61bfcd0f0fe772ddd5093c7924791fc95ce12cf38f356f1a97bd4a3"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
@@ -94,9 +95,9 @@ Antes do tratamento, parte dos artesãos executa preparo: 30% secam ao ar por tr
 O acesso a produto entra no modelo como parte do controle comportamental percebido, e esse construto não foi significativo (coeficiente 0,331; Wald 1,843; p = 0,175, Tabela 1, PDF p. 6). O artigo interpreta o resultado como ausência de crença dos artesãos na própria capacidade de executar a preservação, coerente com a queixa de falta de produto e equipamento.
 
 
-## O que a obra oferece sobre penetração — e o que a ficha citava no lugar disso
+## O que a obra oferece sobre penetração
 
-A ficha, na primeira redação, atribuía a este artigo duas frases sobre anatomia e penetração que **não são dele**. O que o artigo de fato diz sobre o assunto está em uma passagem, e é outra coisa: descreve a anatomia em termos gerais e liga a perfuração dos nós à passagem do preservativo.
+O artigo trata de anatomia e de penetração em uma passagem só, e em termos gerais: descreve a estrutura do colmo e liga a perfuração dos nós à passagem do preservativo.
 
 > "Generally, the anatomy of bamboo is divided into nodes and internodes, with internodes having hollow tubes with axially oriented cells, which later converge at the node with a diaphragm. Such a structure limits the flow of fluids in the radial direction (Trujillo and Lopez, 2020). Punching the nodes enables the preservative to fill the internode sections and penetrate uniformly into the bamboo cells ensuring proper preservation." (PDF p. 3–4)
 

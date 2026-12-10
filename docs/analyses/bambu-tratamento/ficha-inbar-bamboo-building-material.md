@@ -135,7 +135,7 @@ A ficha apontava para um caminho de custódia que **não existia no disco**, e a
 | Autoria | **Não declarada no objeto.** Os dois nomes aparecem no corpo como referência citada, não como autoria: "Janssen" em 28 passagens, "Jayanetti" em uma (p. 87). |
 | Natureza documental | **Manual técnico institucional.** O INBAR aparece impresso nas páginas 3, 80, 87 e 96. |
 | Fonte integral e hash | **Conferida na custódia**, depois da movimentação, e registrada em manifesto. |
-| Páginas citadas | **Conferidas, e a correspondência PDF → fólio está fechada em duas âncoras:** PDF p. 14 = fólio 11; PDF p. 24 = fólio 22. O deslocamento é constante de **3 páginas** na faixa verificada. |
+| Páginas citadas | **Conferidas.** A correspondência PDF → fólio **não tem deslocamento constante** e foi medida página a página de 7 a 34: 4 nas pp. 7–11; 3 na p. 12 e nas pp. 14–17 e 19–22; 2 nas pp. 23–34. As pp. 13 e 18 não têm fólio, e os fólios 8, 15 e 20 não aparecem. As cinco citações da ficha conferem com esse mapa. |
 | Método ou base documental | **Manual, não estudo.** Não há método próprio; o que existe são descrições de prática e referências a terceiros. |
 | Resultado / proposta / interpretação | **Separados**, e a ficha já era explícita nisso: o texto da fumaça diz "é possível que" e "poderia", e a ficha registra que isso não é eficácia medida. |
 | Limitações | **Declaradas.** |
@@ -151,7 +151,7 @@ A ficha apontava para um caminho de custódia que **não existia no disco**, e a
 
 ### O deslocamento PDF → fólio, medido página a página
 
-A revisão anterior tinha **duas âncoras** e concluiu que o deslocamento era "constante de 3 páginas". **Não é constante.** Lendo o número impresso no pé de cada página:
+A primeira passagem desta revisão usou **duas âncoras** e concluiu que o deslocamento era fixo. **Não é fixo.** Lendo o número impresso no pé de cada página, ele varia:
 
 - **deslocamento 4** nas PDF p. 7 a 11 (fólios 3 a 7);
 - **deslocamento 3** nas PDF p. 12 e 14 a 17 e 19 a 22 (fólios 9, 11 a 14, 16 a 19);

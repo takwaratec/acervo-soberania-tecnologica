@@ -35,7 +35,7 @@ A parte é declarada como **relato, não ensaio**, e diz o que a experiência de
 
 ## O que a edição deixou aberto, e é de propósito
 
-Quatro fichas fortes do corpus não estão na lista de referências — o ensaio da UFES de 2010 sobre concentração de CCB, a ficha BAM-146 sobre barreira de custo e acesso com 186 artesãos, o trabalho de Beraldo de 2014 sobre pirolenhoso e o material do INBAR sobre bambu como material de construção. Elas sustentariam parágrafos, e entram numa rodada própria, porque incluir uma referência desloca a numeração de todas as seguintes e obriga a reconferir as 170 citações. **A edição não é o lugar de mexer na bibliografia.**
+Quatro fichas fortes do corpus não estão na lista de referências — o ensaio da UFES de 2010 sobre concentração de CCB, o artigo de Mwanja et al. (2023) sobre barreira de custo e acesso com 186 artesãos, o trabalho de Beraldo de 2014 sobre pirolenhoso e o material do INBAR sobre bambu como material de construção. Elas sustentariam parágrafos, e entram numa rodada própria, porque incluir uma referência desloca a numeração de todas as seguintes e obriga a reconferir as 170 citações. **A edição não é o lugar de mexer na bibliografia.**
 
 ## Medições da v8
 
