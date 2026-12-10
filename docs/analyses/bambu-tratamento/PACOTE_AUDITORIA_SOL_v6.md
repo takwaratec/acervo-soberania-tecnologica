@@ -142,7 +142,8 @@ Por ordem de fragilidade, escolhida por quem produziu:
 - Documento: `estado-da-arte-tratamento-bambu.md`, **79.799 bytes**, sha256 `dfd5f1290d4d9e61779cf214611559f4086a8a261efa385ba0d6f22f4eb43c7a`
 - Prévia: `PREVIA_estado-da-arte-tratamento.html`, **98.049 bytes**, sha256 `e4652b20ed69c6a0fd690f1362fd1345fe06000d4d841e7e6f8dfbcfde5d7be5`
 - Commit do conteúdo: `92d2f87dbc0eb589a2ea6dded3e96882f10a3f7c`
-- **Main na data da selagem:** preenchido em commit de uma linha após o merge deste pacote, porque um commit não pode nomear o próprio hash. Enquanto este campo estiver vazio, **o pacote não está selado** e não deve ser enviado ao auditor.
+- **Main na data da selagem:** `8903a2848c62976535d953ba210dd38dbe3b3bfc` — merge commit do PR #251, verificado com `git merge-base --is-ancestor 8903a284 origin/main`. O commit deste selo é o filho dele, e é a árvore a clonar.
+- **O que fazer se o hash não bater:** nomeie a divergência antes de emitir parecer. Hash diferente significa objeto diferente, e parecer sobre outro objeto não vale para este.
 
 ## 11. Fronteira
 
