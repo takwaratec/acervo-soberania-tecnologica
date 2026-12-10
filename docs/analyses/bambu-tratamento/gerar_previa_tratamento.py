@@ -345,6 +345,11 @@ def validar_falhas(doc, med):
         "pagina": re.compile(r"pp?\.\s*\d"),
         "artigo": re.compile(r"art\.\s*\d"),
         "anexo": re.compile(r"\b(?:Anexo|Lista)\b"),
+        # Norma cujo texto integral não foi adquirido se localiza pelo registro público de onde a
+        # afirmação foi lida (status, edição, objetivo). Sem esta forma, a saída seria inventar
+        # número de página de texto não lido, que é pior. O que continua reprovado é citação sem
+        # localização nenhuma — e o auto-teste cobre exatamente esse caso.
+        "registro": re.compile(r"\bregistro\b|\bse[çc][ãa]o\s+\w+", re.I),
     }
     def forma(c):
         for nome, rgx in FORMA.items():
