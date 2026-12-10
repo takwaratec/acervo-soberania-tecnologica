@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "f9ecc65ab8213bf955166c5c07ae2c9686cc09a6",
- "sincronizado_em": "2026-12-09",
+ "origem_commit": "9ed03143aff77c862791994ef076496fa7b66639",
+ "sincronizado_em": "2026-12-10",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -27,8 +27,12 @@
    "bytes": 13711
   },
   "BAMBU-TRATAMENTO.json": {
-   "sha256": "eddba47f5fff0e9582543668114cf0fc1f6c791d91f4d7b3ef044fc48db83f41",
-   "bytes": 6165
+   "sha256": "92d1800cfac49c5d91f1db1a35b258b12468457b4f992239eee0cc48c0f3e48e",
+   "bytes": 3797
+  },
+  "BEM-VIVER.json": {
+   "sha256": "cd6364f35b9e6be74aba9b0e8e405c1cf422a06c0bb279d6c39ad80d684b0da2",
+   "bytes": 4278
   },
   "BORO.json": {
    "sha256": "d648ea25ea03364c3117dc8fb93ded7cc2d9717401d1c85d3106c8a955836a2b",
@@ -41,6 +45,10 @@
   "COBRE.json": {
    "sha256": "bfb1021ac1218b707bf2857df0df48efb9fdf133f36b1e0214297984ca33e921",
    "bytes": 3299
+  },
+  "COCKPIT.json": {
+   "sha256": "d102c464b80c57d269696362fa17553042d7015f07803959c35b25c990306c5f",
+   "bytes": 1770
   },
   "CUPULAS-GEODESICAS.json": {
    "sha256": "6e454677f172f39fea1d182aa6507e91e235076a77d2e3eb828b5540069d910f",
@@ -59,8 +67,8 @@
    "bytes": 2365
   },
   "MTCC-MEMORIA-AUTORAL.json": {
-   "sha256": "167724474346c7509d7d45479651c528a387691ac09c05c641bfd9baef84feb0",
-   "bytes": 6197
+   "sha256": "dd002db0073b72a0e68f3507a82a42a2a637753fd23829fd9a4cc3786a675fd6",
+   "bytes": 4787
   },
   "MTCC-MOBILE.json": {
    "sha256": "28035bfd7a38b10f948d3e664df9cfc34fd7852a2cff6b431b75b3ee9ec792d2",
@@ -69,6 +77,14 @@
   "MTCC.json": {
    "sha256": "274620d9b06677e891f5c2b0d82c37981b0fcbd27f614e5f721f9001603209a0",
    "bytes": 1812
+  },
+  "POVOS-INDIGENAS.json": {
+   "sha256": "e0c6fc848fa36559414c113505ba6a1d3b7a3500b4a5d30dbf9df4d49c427179",
+   "bytes": 3616
+  },
+  "REFORMA-AGRARIA.json": {
+   "sha256": "939e6588d488f8081a968a803c701af5309fba77624ececf00c4b301c0909500",
+   "bytes": 3263
   },
   "REGENCIA.json": {
    "sha256": "661ee3f3bd43344c0d29e7730170c7ddfd36655fa3ef68af6592c2f210a71bed",
@@ -88,5 +104,20 @@
   }
  },
  "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho",
- "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente)."
+ "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente).",
+ "removidos_nesta_sincronizacao": [
+  {
+   "arquivo": "BAMBU-POLITICA.json",
+   "motivo": "nao existe em r4-claims/frentes_abertas: frente declarada no repositorio sem registro no ledger. Sai do espelho, que e derivacao exata. Se o soberano abrir a frente no ledger, ela volta na proxima sincronizacao."
+  }
+ ],
+ "entraram_nesta_sincronizacao": [
+  "BEM-VIVER.json",
+  "COCKPIT.json",
+  "POVOS-INDIGENAS.json",
+  "REFORMA-AGRARIA.json"
+ ],
+ "fora_do_registro_vivo": {
+  "BAMBU-POLITICA.json": "aberta por FABIO_SOBERANO em 2026-12-01 no espelho e ausente de r4-claims/frentes_abertas. Fica no espelho porque e frente real, com escopo declarado (docs/analyses/regulamentacao-lei-bambu/**); removê-la sem ato a esconderia. Derivacao desta sincronizacao: 23 do registro + esta."
+ }
 }

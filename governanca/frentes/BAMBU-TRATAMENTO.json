@@ -95,61 +95,6 @@
  "pendencia_declarada": {
   "em": "2026-12-08",
   "o_que": "o lote do Drive tem 92 objetos, 75 lidos na primeira pagina; 63 nao se classificaram por elemento na pagina 1 e 0 objetos apresentaram creosoto. Falta varredura de corpo inteiro e falta fonte de creosoto.",
-  "o_que_nao_foi_feito": "nenhuma ficha nova foi escrita, nenhuma fonte nova foi adquirida, nenhum contrato foi admitido. Frente aberta nao e frente em execucao.",
-  "estado_em_20261209": "SUPERADA",
-  "superada_por": {
-   "fichas": "51 fichas de obra e 13 de norma escritas e na main; 38 obras da bibliografia com ficha propria",
-   "creosoto": "NOTA_CREOSOTO_E_EUCALIPTO.md responde a pergunta: creosoto existe no corpus como recomendacao de manual (NMBA 2006, 16 ocorrencias), e a contagem por palavra sozinha transformaria 4 obras de pirolise em fonte de preservante",
-   "eucalipto": "tres fichas citam eucalipto como comparativo; nenhuma obra de preservacao de eucalipto existe no corpus, e isso continua verdade"
-  },
-  "o_que_continua_valendo": "a varredura de corpo inteiro dos 92 objetos do Drive nao foi feita; o que existe e a leitura das 75 obras custodiadas e a nota de creosoto. A ausencia de fonte de ensaio sobre creosoto em bambu continua sendo ausencia."
- },
- "execucao_20261209": {
-  "comando_base": "main c59c9b4a",
-  "peca": {
-   "arquivo": "docs/analyses/bambu-tratamento/estado-da-arte-tratamento-bambu.md",
-   "versao": 5,
-   "palavras": 9084,
-   "secoes": 34,
-   "citacoes_com_pagina": 127,
-   "obras": 38,
-   "sha256_16": "22aadf0c7a6ec4d0"
-  },
-  "previa": {
-   "arquivo": "docs/analyses/bambu-tratamento/PREVIA_estado-da-arte-tratamento.html",
-   "bytes": 91752,
-   "sha256_16": "615eda0b303d4910",
-   "reproduzivel": "regenerada a partir da main sem um byte de diferenca",
-   "gate_checks": 14,
-   "autoteste_defeitos_recusados": 10
-  },
-  "fichas": {
-   "de_obra": 51,
-   "de_norma": 13,
-   "nota": "todas as 38 obras da bibliografia com campo Ficha apontando para ficha existente"
-  },
-  "custodia": {
-   "rodadas": [
-    "rodada_a_normas",
-    "rodada_b_normas",
-    "rodada_c_atos",
-    "rodada_d_glossario"
-   ],
-   "objetos": 21,
-   "sha256_conferidos": 21,
-   "divergencias": 0
-  },
-  "pacote_auditoria": {
-   "arquivo": "docs/analyses/bambu-tratamento/PACOTE_AUDITORIA_SOL_v5.md",
-   "merge": "52696b3b",
-   "selo_corrigido_em": "c59c9b4a"
-  },
-  "pende_nomeado": [
-   "PN Ibama 151/1997 em texto integral (403 no dominio do Ibama: bloqueio tecnico, nao paywall)",
-   "NBR 16143:2024 so por resumo publico (aquisicao monetaria suspensa por decisao do autor)",
-   "percentual brasileiro na producao mundial de cobre declarado nao confirmado"
-  ],
-  "homologado": false,
-  "nota": "nenhuma ficha e nenhuma peca deste conjunto esta homologada; hash nao e homologacao, parecer nao e homologacao."
+  "o_que_nao_foi_feito": "nenhuma ficha nova foi escrita, nenhuma fonte nova foi adquirida, nenhum contrato foi admitido. Frente aberta nao e frente em execucao."
  }
 }
