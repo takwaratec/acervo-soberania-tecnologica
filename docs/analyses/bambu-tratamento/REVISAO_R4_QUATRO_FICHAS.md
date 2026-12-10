@@ -62,7 +62,9 @@ O parecer `VERDICT=NAO_APTO, PONTOS_ABERTOS=3` reprovou três coisas, e **duas d
 2. **A descrição do deslocamento estava com números trocados.** Eu escrevi "2 nas páginas 7 a 11" quando o deslocamento ali é **4**; e "19 a 21" quando o intervalo correto é 19 a 22. Corrigido com a tabela medida página a página.
 3. **As datas eram futuras.** Fichas e registro diziam 2026-12-11, e o dia é **2026-12-10**. O manifesto do lote misturava as duas datas. Tudo unificado em 2026-12-10.
 
-**O que a auditoria NÃO derrubou:** os hashes, os números das quatro fichas, o achado das duas citações cruzadas entre Mwanja e o manual do INBAR, o deslocamento constante da UFES (8) e da Beraldo (10), a licença CC BY-NC-ND de Mwanja et al. e o efeito de solo no MOR da Beraldo.
+**O que a auditoria NÃO derrubou:** os hashes, os números das quatro fichas, o deslocamento constante da UFES (8) e da Beraldo (10), a licença CC BY-NC-ND de Mwanja et al. e o efeito de solo no MOR da Beraldo.
+
+**E o que a auditoria fez cair, além da minha correção:** o *achado* das duas citações cruzadas. Ele **nunca existiu** — a ficha de Mwanja não atribuía ao artigo nenhuma frase do manual do INBAR, e não há duplicação entre as duas fichas. Quem lê este registro precisa ler assim: não houve duplicação a corrigir; houve um erro meu de leitura, registrado na ficha.
 
 **A lição, e é a mesma de sempre nesta frente:** eu conferi a extração e não abri a imagem da página citada, e foi por isso que errei — e a "correção" que fiz quebrou uma citação que estava certa. **Corrigir sem olhar a fonte é tão perigoso quanto não corrigir.**
 
