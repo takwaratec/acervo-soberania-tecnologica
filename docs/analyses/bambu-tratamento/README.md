@@ -26,10 +26,13 @@ ser frente própria, com escopo próprio. Nenhum arquivo foi apagado em nenhuma 
 
 ## O estado da arte, e é aqui que se começa
 
-[`estado-da-arte-tratamento-bambu.md`](estado-da-arte-tratamento-bambu.md) é a peça da gaveta: nove
-mil palavras em sete partes, 127 citações com autor, ano e página, e 38 obras na bibliografia. A tese
-é que o tratamento químico do bambu é insustentável como prática difundida, e a peça sustenta a tese
-com o que os ensaios medem, não com o que os manuais recomendam. A Parte 7 é glossário para leitor
+[`estado-da-arte-tratamento-bambu.md`](estado-da-arte-tratamento-bambu.md) é a peça da gaveta: quase
+dez mil palavras em sete partes, 130 citações com autor, ano e localização declarada, e 43 obras na
+bibliografia. A tese é que a escolha do tratamento se faz pelo uso — exposição, retenção efetiva,
+perda de eficácia por lixiviação e destino do resíduo, medidos em conjunto — e não pela preferência
+por produto. A peça sustenta isso com o que os ensaios medem, não com o que os manuais recomendam,
+e **não** conclui que tratamento químico nunca se justifica: conclui que hoje se decide sem o número
+que fecharia a conta. A Parte 7 é glossário para leitor
 leigo: elementos e produtos, a conta que traduz concentração em consequência, as normas, as siglas e
 o que ficou fora por falta de fonte.
 
@@ -48,20 +51,22 @@ para serem atacados primeiro.
 Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **99 arquivos** versionados nesta gaveta, este índice incluído: 64 fichas (51 de obra na raiz e 13 em `fichas-normas/`), a peça,
+- **102 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 66 fichas, a peça,
   a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
-- **64 fichas** contadas por `tipo_documental`, que é o critério correto: 51 `ficha-academica`,
-  11 `norma-ou-regulamento` e 2 `ficha-tecnica-de-produto`. Das 13 que estão em `fichas-normas/`,
+- **66 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
+  11 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 14 que estão em `fichas-normas/`,
   11 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **180 arquivos `.md`**, com 60 fichas
+  O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
+  `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **182 arquivos `.md`**, com 60 fichas
   acadêmicas, 33 instrumentos de pesquisa, 27 normas ou regulamentos, 20 fontes primárias privadas e
   12 sínteses críticas. Dois `index.md` sem front matter, isentos pelo validador.
 
-Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documental`. O diretório
+Contar ficha por pasta superestima, e por isso a contagem é por `tipo_documental`. Os números desta seção não são digitados à mão: [`conferir_numeros_readme.py`](conferir_numeros_readme.py) mede a árvore e compara com o texto, e sai vermelho quando divergem. Rode `python3 docs/analyses/bambu-tratamento/conferir_numeros_readme.py` antes de confiar em qualquer contagem deste índice. O diretório
 `boro/fichas` tem 22 arquivos `.md`, e apenas 7 são ficha acadêmica; o resto é norma, manual,
 instrumento ou fonte primária.
 
-## As treze normas fichadas
+## As catorze fontes normativas e oficiais fichadas
 
 Cada uma declara o que a norma mede, quando foi criada, para que serve e o que não resolve. Oito têm
 o texto integral custodiado e lido; a NBR 16143 está pelo resumo público, porque a aquisição por via
@@ -81,18 +86,19 @@ a Qaidam entram pela página oficial de serviço.
   [IN Ibama 5/1992](fichas-normas/ficha-in-ibama-5-1992-procedimentos-registro.md) e o
   [registro de preservativo no Ibama](fichas-normas/ficha-ibama-registro-preservativo-madeira.md).
 - **Normas técnicas e categorias de uso:** [NBR 16143:2024](fichas-normas/ficha-nbr-16143-2024-categorias-de-uso.md).
-- **Cadeia mineral:** [USGS MCS 2026, boro](fichas-normas/ficha-usgs-2026-boron-commodity-summary.md)
-  e a [inspeção aos salares de Qaidam](fichas-normas/ficha-mee-2023-qaidam-salares-inspecao.md).
+- **Cadeia mineral e estatística oficial:** [USGS MCS 2026, boro](fichas-normas/ficha-usgs-2026-boron-commodity-summary.md),
+  a [inspeção aos salares de Qaidam](fichas-normas/ficha-mee-2023-qaidam-salares-inspecao.md) e o
+  [Sumário Mineral 2026 da ANM, cobre](fichas-normas/ficha-anm-2026-sumario-mineral-cobre.md).
 
 ## Os cinco elementos, e o que cada um já tem
 
 Contagem de fichas desta gaveta em que o elemento aparece no texto. É medida de menção, não de
 profundidade, e serve para o leitor saber onde procurar.
 
-**Cobre.** 36 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
+**Cobre.** 38 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
 massa de pesquisa brasileira, inclusive a série S11 de custódia e leitura.
 
-**Boro.** 35 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
+**Boro.** 36 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em
 1986 por quê: contato com água ou solo induz lixiviação. Tem a base mais densa da gaveta, e é o
 elemento com a correção de enquadramento mais importante desta rodada: a produção mundial dominante é
 mineral, e quem apresenta total mundial de boro soma minério com óxido.
@@ -114,11 +120,15 @@ em quatro fontes de preservante, e a nota mostra o cálculo.
 
 Nomeado, porque gaveta que esconde lacuna não é mais confiável, é menos.
 
-- **Portaria Normativa Ibama 151/1997** em texto integral: o domínio responde 403 a acesso
-  automatizado. É bloqueio técnico, não paywall. Ver [`RODADA_C_ATOS.md`](RODADA_C_ATOS.md).
+- **Portaria Normativa Ibama 151/1997** em texto integral: o endereço oficial responde **403** a
+  acesso automatizado, e a cópia do SNIF responde 503. Isso descreve o obstáculo no caminho
+  automatizado, e **não** que o ato esteja indisponível — a distinção importa e está registrada em
+  [`RODADA_C_ATOS.md`](RODADA_C_ATOS.md). Existem cópias de terceiros em circulação, não oficiais e
+  de fidelidade não conferida.
 - **NBR 16143:2024** pelo resumo público, por decisão de método, e a ficha diz isso no corpo.
-- **Percentual brasileiro na produção mundial de cobre**: declarado não confirmado na peça, e não
-  usado como se fosse medido.
+- **Percentual brasileiro na produção mundial de cobre**: resolvido nesta rodada pelo Sumário
+  Mineral 2026 da ANM, com 2,0% do total mundial em 2025 e 454 mil toneladas contidas. A pendência
+  que existia caiu, e a mesma fonte corrigiu o percentual do Peru.
 - **Varredura de corpo inteiro dos 92 objetos do lote do Drive**: não foi feita. O que existe é a
   leitura das 75 obras custodiadas e a nota de creosoto.
 - **Fonte de ensaio sobre creosoto em bambu**: não existe no corpus custodiado. A ausência de fonte
