@@ -134,7 +134,7 @@ O regime jurídico acompanha. O Ibama mantém o Tanalith CCA-C sob a Portaria 24
 
 Do lado do custo, a Embrapa COT 110 dá 6,5 kg/m³ de retenção para atender à NBR 16143, com custo de R$ 62,81 por metro cúbico ou R$ 2,44 por moirão {{[17], p. 2}}. É a única obra do conjunto que fecha a conta do tratamento em reais, e ela é de madeira, não de bambu.
 
-A assimetria entre as duas contas merece registro. Existe preço por metro cúbico de tratamento de madeira e existe percentual de uso por produto no Brasil. Não existe custo de tratamento de bambu por metro cúbico nem custo do passivo que o resíduo gera.
+A assimetria entre as duas contas merece registro. Existe preço por metro cúbico de tratamento de madeira e existe percentual de uso por produto no Brasil. Não foi localizado, nas fontes consultadas, custo de tratamento de bambu por metro cúbico nem custo do passivo que o resíduo gera.
 
 **Uma nota de vigência, que muda o que se pode afirmar sobre classificação.** O texto trabalha com a NBR 10004:2004 porque é a edição que os estudos citados usaram, e essa é a razão correta para mantê-la. Mas ela não é mais a única: a ABNT publicou a revisão em duas partes em novembro de 2024 — a NBR 10004-1:2024, com os requisitos de classificação, e a NBR 10004-2:2024, com o Sistema Geral de Classificação de Resíduos —, e as duas estão vigentes {{[46], registro}}. Em São Paulo, a CETESB fixou por decisão de diretoria de novembro de 2025 o uso da edição de 2004 até 31/12/2026 e a adoção da de 2024 a partir de 01/01/2027, salvo procedimentos específicos. O ato foi confirmado por fonte secundária e **não está custodiado** nesta frente; o sítio da companhia responde 403 a acesso automatizado. O que fica dito sem exagero: quem classificar resíduo de tratamento de bambu hoje, em São Paulo, está num regime de transição, e citar 2004 como se fosse o regime atual seria erro de vigência.
 
@@ -228,7 +228,7 @@ O que falta é juntar as quatro coisas num mesmo sistema. Rusch e colaboradores 
 
 A pergunta desta seção não é o que os ensaios medem, e sim **o que a lei brasileira já determina sobre bambu, o que ela ainda não determinou, e o que isso muda para quem trata**. A resposta encontrada nesta rodada corrige uma impressão que o texto anterior dava: não é que falte arcabouço — é que o arcabouço existe, é extenso, e está parado num ponto específico.
 
-### 5.4.1 A política nacional de 2011 e o decreto que nunca veio
+### 5.4.1 A política nacional de 2011 e o decreto que ainda não veio
 
 A **Lei 12.484, de 8 de setembro de 2011**, institui a **Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu (PNMCB)** {{[48], art. 4º, inciso III}}. Ela é curta e não é vaga: no art. 4º lista três instrumentos — **crédito rural sob condições favorecidas**, **assistência técnica** durante o ciclo produtivo, e **certificação de origem e de qualidade dos produtos destinados à comercialização** —, e no art. 5º distribui competências entre os órgãos.
 
