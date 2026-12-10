@@ -53,15 +53,19 @@ Critério: **ocorrências de cada ingrediente ativo na coluna "Ingrediente Ativo
 
 ## 2. O que a lista permite concluir, e o que não permite
 
-**Permite concluir:** o creosoto tem um único produto registrado (linha 21), o que confirma pela via administrativa o que o manual indiano mostrava pela via técnica — é produto de nicho. O boro tem dois produtos, ambos registrados com fluoreto sob o nome «Polesaver». O CCB tem dois produtos, e é o preservante do único estudo de durabilidade em campo do corpus. Existe um produto à base de tanino (linha 11, «Jimo Ecomofo»).
+**Antes de qualquer contagem: a lista não é um retrato do mercado ativo.** Das 42 linhas, **22 têm validade anterior a 11/12/2026** e 20 seguem vigentes, e a planilha não informa se as vencidas foram renovadas depois de agosto de 2024. O que ela mede é **frequência de ingrediente ativo nos registros daquele mês** — não oferta disponível hoje.
 
-**Não permite concluir:** qual preservante domina o mercado brasileiro — é lista de registro, não de volume, e inclui registros cancelados e vencidos (há um produto de CCA com registro cancelado em 2020, linha 14, e vários com validade anterior a 2026). **E não permite concluir forma de aplicação:** a planilha não traz método, veículo nem apresentação de nenhum produto, e a ficha não atribui a ela bastão, faixa, gel ou calda para imersão — o que a primeira versão fazia.
+**O que ela permite concluir:** que em agosto de 2024 havia 42 registros, com 16 ativos distintos e 54 ocorrências; que o creosoto ocupava **uma linha** (validade 04/02/2026, hoje vencida) e o tanino **uma linha** (04/09/2025, vencida); que o boro ocupava **duas linhas, ambas vigentes até 2029**, as duas registradas com fluoreto sob o nome «Polesaver»; que o CCB ocupava duas linhas, uma vencida e uma vigente, e é o preservante do único estudo de durabilidade em campo do corpus; e que o CCA ocupava oito linhas, quatro vencidas e quatro vigentes.
+
+**O que ela não permite concluir:** que hoje exista um único produto autorizado de creosoto, ou que o creosoto seja «mercado de nicho» — a lista não informa renovação, e registro vencido em agosto de 2024 não prova ausência de registro novo. Nem qual preservante domina o mercado, porque a lista é de registro e não de volume. **E não permite concluir forma de aplicação:** a planilha não traz método, veículo nem apresentação de nenhum produto — o que a primeira versão desta ficha indevidamente afirmava.
+
+**Sobre a classe declarada:** a coluna «Classe» qualifica o **produto** (fungicida, inseticida ou ambos), não necessariamente cada ingrediente isoladamente. Produtos com dois ativos trazem a classe do conjunto, e a ficha não a decompõe.
 
 **Pergunta aberta, e é a que mais importa:** a planilha não diz se preservativo registrado para madeira pode ser aplicado em bambu. Verificar isso exige a legislação de registro, não a lista.
 
 ## 3. Por que isso importa para a tese
 
-O argumento da peça sobre acesso deixa de ser inferência e passa a ter base administrativa: o mercado legal de preservante é dominado por inseticidas e fungicidas industriais, com o creosoto reduzido a um produto e o boro a dois. **O que isso não prova** é que a oficina use CCA, nem que o registro exclua a calda de boro: a peça afirma apenas que o arsenal registrado e o caminho técnico recomendado não coincidem, e que a pergunta sobre aplicação em bambu está aberta.
+O argumento da peça sobre acesso deixa de ser inferência e passa a ter base administrativa: **em agosto de 2024, entre 42 registros, o creosoto ocupava uma linha e o boro duas**, num conjunto concentrado em inseticidas e fungicidas industriais. **O que isso não prova** é que a oficina use CCA, nem que exista hoje um único produto de creosoto, nem que o registro exclua a calda de boro: a peça afirma apenas que o arsenal registrado e o caminho técnico recomendado não coincidem, e que a pergunta sobre aplicação em bambu está aberta.
 
 ## 4. O que falta
 

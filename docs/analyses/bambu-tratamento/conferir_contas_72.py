@@ -33,7 +33,11 @@ PERMITIDOS = {
     "Arsênio": {"59,45", "0,01", "5.945", "420", "2.500.000", "2,5", "20", "118.900", "119", "2.500",
                 "cinquenta", "48", "21", "1", "118.880"},
     "Cromo": {"54,28", "0,05", "1.086", "2.303", "2.500", "20", "21.712", "21.692", "nove", "1", "9"},
-    "Fluoreto": {"27", "1,5", "18", "139", "mil", "360", "340", "17", "2.500", "20"},
+    # O fluoreto mede outRa régua: solubilização (NBR 10006, 1,5 mg/L) classifica resíduo
+    # NÃO INERTE; a lixiviação (NBR 10005) usa 150 mg/L e ficou abaixo. Por isso o parágrafo
+    # não simula diluição em piscina, e os números 10005/10006/150 são identificadores de
+    # norma, não resultados calculados.
+    "Fluoreto": {"27", "24", "1,5", "18", "150", "10005", "10006", "dezoito"},
     "Cobre": {"1,0", "0,009", "111", "110", "2.222", "2.202", "20", "1", "0,9"},
     "Boro": {"5,0", "0,5", "10", "2,4", "4,8", "quase cinco", "1"},
 }
@@ -42,7 +46,7 @@ PERMITIDOS = {
 REDACAO = {
     "Arsênio": ["420 litros", "cinquenta caixas"],
     "Cromo": ["1.086", "quase nove caixas"],
-    "Fluoreto": ["18 vezes", "139 mil litros"],
+    "Fluoreto": ["18 vezes", "dezoito vezes"],
     "Cobre": ["111 vezes", "111 litros de volume final", "110 litros de água limpa", "2.202 litros de água limpa"],
     "Boro": ["10 vezes", "quase cinco vezes"],
 }
@@ -129,6 +133,10 @@ def main():
                      "volume final do balde": balde_l * razao, "água do balde": balde_l * razao - balde_l}
         elif nome == "Boro":
             alvos = {"razão de lançamento": razao}
+        elif nome == "Fluoreto":
+            # Só a razão: 27/1,5 = 18. Não há simulação de diluição porque a régua é a de
+            # solubilização (classificação de resíduo), não a de água de corpo receptor.
+            alvos = {"razão": razao}
         else:
             alvos = {"razão": razao, "piscina": piscina_l * lim / conc, "balde": balde_l * razao}
         ausentes = [k for k, v in alvos.items() if not tem(p, v)]
