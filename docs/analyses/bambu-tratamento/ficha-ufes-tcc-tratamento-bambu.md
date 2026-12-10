@@ -1,5 +1,5 @@
 ---
-schema: ACERVO_FICHA_R1
+schema: ACERVO_FICHA_R4
 tipo_documental: ficha-academica
 titulo: "Ferreira 2010: avalia experimentalmente se o tratamento por substituição de seiva trata Bambusa vulgaris com CCB, e conclui que não"
 titulo_original: "QUALIDADE DO TRATAMENTO PRESERVATIVO DE BAMBU (Bambusa vulgaris Schrad.)"
@@ -11,8 +11,8 @@ identificador: "sem-doi-registrado"
 paginas: "31 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
+versao: 2
+data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -23,6 +23,7 @@ hash_sha256: "cad731f98300d50a0233da49efb08247f9115e57e6bf31b4400e9903a1c1f292"
 hash_verificado_em: "2026-12-08"
 extracao: "/tmp/lote_tratamento/lote2/pacotes/ufes-tcc-tratamento-bambu/FONTE.md"
 extracao_sha256: "b7512358ba0c5a60b63bc8be49baa469c394ae49646fad3ebb261b8f89b1f62b"
+revisao_R4: "N1 e N2 em 2026-12-10 — números reconferidos contra o PDF custodiado; tabelas 5 e 6 e a receita da solução lidas na imagem renderizada; ver seção Revisão R4"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
 ---
 
@@ -152,6 +153,45 @@ Vale também como **advertência de método**: a obra mostra que a literatura br
 - **Folha de rosto sem orientador nem banca, e sem ficha catalográfica.** A extração não traz folha de aprovação, folha de banca nem ficha catalográfica. O nome do professor Juarez Benigno Paes aparece em agradecimentos ("pelos ensinamentos, dedicação e auxilio na coleta de dados"), mas a obra não declara formalmente quem orientou; a ficha não assume orientador.
 - **Camada de texto nativa, sem OCR aparente.** Não há sinal de erro de OCR na extração; onde o original quebra linha no meio de uma frase, a citação reproduz a quebra com `\n> `.
 - **Notas de penetração sem correspondência numérica clara.** A Tabela 6 dá médias em "Notas" (0,33 a 2,27), mas a extração não traz a escala completa dos padrões de Sales-Campos (a Figura 5 só é referida, não descrita). A ficha registra como "nota", sem converter para porcentagem nem para profundidade em mm.
+
+## Revisão R4 — N1 e N2 (2026-12-10)
+
+Revisão feita contra o **PDF custodiado** (`cad731f9…`, 703.401 bytes, 31 páginas), não contra a extração. Todos os números da ficha foram procurados página a página no texto nativo; as duas páginas que sustentam o argumento — a da receita e a das tabelas — foram lidas na **imagem renderizada**.
+
+### N1 — os dez itens obrigatórios
+
+| Item | Situação |
+|---|---|
+| Identidade bibliográfica | **Confirmada.** Lucas Guilherme Reis Ferreira, *Qualidade do tratamento preservativo de bambu (Bambusa vulgaris Schrad.)*, UFES/CCA/Departamento de Engenharia Florestal, Jerônimo Monteiro, 2010, 31 páginas. Sem DOI. |
+| Autoria | **Confirmada**, com a ressalva já registrada: a folha de rosto **não declara orientador nem banca**, e não há ficha catalográfica nem folha de aprovação. A ficha não assume orientador. |
+| Natureza documental | **Monografia de conclusão de curso, com experimento próprio.** Não é revisão nem manual. |
+| Fonte integral e hash | **Conferida.** Hash e tamanho iguais ao declarado. |
+| Páginas citadas | **Conferidas uma a uma contra o PDF, e o deslocamento PDF → fólio foi medido em todas as 31 páginas:** fólio romano da PDF p. 3 à p. 8 (i a vi), e **deslocamento constante de 8** da p. 9 em diante (PDF 9 = fólio 1 … PDF 31 = fólio 23). As 15 citações com fólio da ficha conferem com essa regra. Nenhuma página errada. |
+| Método ou base documental | **Confirmado.** Substituição de seiva com CCB a 1%, 3/6/9 dias, sem inversão das peças, DIC fatorial idade × tempo × posição, cinco repetições, Tukey a 5%. |
+| Resultado / proposta / interpretação | **Separados.** O que é ensaio (penetração medida) e o que é sugestão do autor (inverter peças, romper diafragmas) estão ditos em seções distintas. |
+| Limitações | **Declaradas** na seção Limite desta ficha. |
+| Direitos de uso | **Não declarados no objeto.** A capa não traz licença, termo de cessão nem ficha catalográfica — conferido na imagem. Uso restrito a **citação curta com referência**, sem reprodução de trechos longos. |
+| Números não conferidos | **Zero.** |
+
+### N2 visual — o que a imagem confirmou
+
+**Página 18 (fólio 10) — a receita.** O impresso é: *"Para o tratamento das peças foram diluídos 502g de ácido bórico (H₃BO₃), 846g de sulfato de cobre (CuSO₄.5H₂O) e 655g de dicromato de potássio (K₂Cr₂O₇) em 200 litros de água (valores utilizados no LCM do CCA-UFES), dando origem a uma solução de 1% de ingredientes ativos de borato de cobre cromatado (CCB)"*. Confere com a ficha, inclusive o sal de **potássio** no ensaio contra o de **sódio** que a revisão de literatura da mesma obra repete (PDF p. 13) — a inconsistência é da obra e fica registrada.
+
+**Página 25 (fólio 17) — as tabelas.**
+
+- **Tabela 5:** posição F = 41,86\*\*; tempo F = 26,31\*\*; **idade F = 0,10 ns**; interações todas não significativas (posição × tempo 0,89; posição × idade 0,25; tempo × idade 0,29; tripla 1,28 ns); resíduo 120 g.l., total 149. Confere com a ficha.
+- **Tabela 6:** tempo 9 dias **1,50 a**, 6 dias **0,98 b**, 3 dias **0,54 c**; posições **2,27 a** (10 cm), **1,37 b** (55 cm), **0,57 c**, **0,50 c**, **0,33 c**. Confere valor a valor.
+
+### Duas coisas que a leitura visual acrescentou
+
+1. **Erro tipográfico do original, que a ficha agora registra.** Na Tabela 6 o impresso escreve as posições 3, 4 e 5 como "1,10**cm**", "1,65**cm**" e "2,10**cm**" da base — são metros, e é o próprio texto do método que diz metros. Quem reproduzir o ensaio deve ler metros. A ficha mantém metros e anota o impresso.
+2. **A escala das notas veio da obra, e não de conversão.** A Tabela 6 dá médias em "Notas" de 0,33 a 2,27, e a Figura 5 remete aos padrões de Sales-Campos et al. (2003), que vão de **0 a 4**. A ficha continua sem converter nota em porcentagem nem em milímetros, porque a obra não o faz — mas agora diz de onde vem a escala.
+
+### O que a revisão R4 NÃO fechou
+
+- **Direitos de uso.** A obra não declara licença em nenhuma página; a capa, conferida na imagem, é só cabeçalho institucional, autor, título e local. O uso fica em citação curta, e a verificação institucional (se houver termo no repositório da UFES) fica pendente.
+- **A origem do arquivo.** A cópia custodiada vem de um lote de sulfato (`ago_28_Sulfato_S11`) e não traz registro de download, o que impede declarar proveniência institucional verificável — só o hash.
+- **O intervalo entre o PDF e o fólio impresso.** A correspondência foi conferida nas páginas 18, 19, 20, 25 e 26 (fólios 10, 11, 12, 17, 18). Nas páginas sem corpo — capa, folha de rosto, sumário, referências — não há fólio impresso, e a citação usa só a página do PDF.
 
 ## Autoria, assistência e responsabilidade
 

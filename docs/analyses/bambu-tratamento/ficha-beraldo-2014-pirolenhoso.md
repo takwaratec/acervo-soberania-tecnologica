@@ -1,5 +1,5 @@
 ---
-schema: ACERVO_FICHA_R1
+schema: ACERVO_FICHA_R4
 tipo_documental: ficha-academica
 titulo: "Matsuoka e Beraldo 2014: ensaio de bancada sobre ácido pirolenhoso em taliscas de bambu-gigante contra fungos"
 titulo_original: "AVALIAÇÃO DO TRATAMENTO PRESERVATIVO DE TALISCAS DE BAMBU COM ÁCIDO PIROLENHOSO"
@@ -11,8 +11,8 @@ identificador: "sem-doi-registrado"
 paginas: "10 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
+versao: 2
+data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -23,6 +23,7 @@ hash_sha256: "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9"
 hash_verificado_em: "2026-12-08"
 extracao: "/tmp/lote_tratamento/lote3/pacotes/beraldo-2014-pirolenhoso/FONTE.md"
 extracao_sha256: "e0be22d60242d9a57c629c792510c3a56bbf106da874a0cc7db3bbb3369f48cd"
+revisao_R4: "N1 e N2 em 2026-12-10 — números reconferidos contra o PDF custodiado; tabelas 1 a 4 e a curva de Em0 lidas no texto nativo e conferidas valor a valor; ver seção Revisão R4"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
 ---
 
@@ -160,6 +161,46 @@ A curva de concentração existe apenas para propriedades mecânicas. Para perda
 - Inconsistências do original, registradas e não corrigidas: o resumo diz diluição em "água fervente" e o método diz "água destilada" em "temperatura de ebulição"; a concentração de 0% vem rotulada como "(puro)"; a extração traz "Após16 semanas" sem espaço e "ácido pirolenhosos" no plural indevido; o resumo afirma que solo e concentração não influenciaram Em0 e MOR, enquanto a conclusão afirma influência da concentração sobre Em0 até 20%.
 - O texto afirma no resumo que os resultados não destrutivos não evidenciaram efeito dos fatores, e na discussão que houve diminuição significativa do módulo dinâmico atribuída à umidade. Não há tabela com valores de Ed, VPU ou perda de massa, o que impede qualquer verificação numérica dessas duas afirmações.
 - Ficou pendente confirmar, no PDF, se a Tabela 3 traz casas decimais com vírgula como na extração e se a coluna de 30% tem letras iguais em todas as durações por desenho ou por erro de composição.
+
+## Revisão R4 — N1 e N2 (2026-12-10)
+
+Revisão contra o **PDF custodiado** (`104c8030…`, 305.177 bytes, 10 páginas). Os números da ficha foram procurados página a página; as quatro tabelas e a curva de Em0 foram conferidas valor a valor no texto nativo.
+
+### N1 — os dez itens obrigatórios
+
+| Item | Situação |
+|---|---|
+| Identidade bibliográfica | **Confirmada.** Matsuoka e Beraldo, *Floresta* (Curitiba) v. 44, n. 1, p. 11–20, jan./mar. 2014; recebido 14/12/2012, aceito 04/10/2013. A paginação do PDF (1–10) corresponde aos fólios 11–20. |
+| Autoria | **Confirmada.** Jéssica Harue Matsuoka (Bióloga, M.Sc., Depto. de Construções Rurais, UNICAMP) e Antonio Ludovico Beraldo (Eng. Agrícola, Dr., FEAGRI/UNICAMP), com e-mails impressos. |
+| Natureza documental | **Artigo de pesquisa, ensaio de bancada.** Apodrecimento acelerado em laboratório, dois tempos de retirada (6 e 16 semanas). Não é campo. |
+| Fonte integral e hash | **Conferida.** Hash e tamanho iguais ao declarado. |
+| Páginas citadas | **Conferidas uma a uma.** Nenhuma corrigida. |
+| Método ou base documental | **Confirmado.** Fatorial concentração (0, 5, 10, 20, 30%) × tempo (15, 45, 90, 180 min) × tipo de solo (estéril e natural), com taliscas usinadas de 15 × 2,0 × 0,6 cm. |
+| Resultado / proposta / interpretação | **Separados.** O que foi medido (Em0, MOR, perda de massa, ultrassom, inspeção visual) e o que os autores recomendam (10% por 90 min, por compromisso econômico) estão ditos como coisas distintas. |
+| Limitações | **Declaradas** — e a obra é explícita sobre a principal: a testemunha também não perdeu massa. |
+| Direitos de uso | **Nenhuma declaração de licença impressa no artigo** — a revisão procurou o termo no PDF inteiro e conferiu o rodapé da p. 1 na imagem, que traz só a referência bibliográfica, os autores e o número da página. A política da revista está fora do artigo. Uso restrito a **citação curta com referência**. |
+| Números não conferidos | **Zero.** |
+
+### N2 visual — o que a conferência valor a valor achou
+
+**Tabela 1 (ANOVA para Em0), página 7:** solo F = 0,20, p = 0,6540 (não significativo); **concentração F = 5,37, p = 0,0004**; tempo F = 4,05, p = 0,0083; interação concentração × tempo F = 2,90, p = 0,0012; resíduo 159 g.l. Confere com a ficha.
+
+**Tabela 2 (ANOVA para MOR), página 7:** **concentração F = 2,05, p = 0,0894** — não significativa, como a ficha diz —, e solo F = 42,54, p = 0,0000, que é o efeito mais forte do ensaio e que a ficha não registrava. A obra explica: o MOR foi mais sensível ao solo que ao tratamento.
+
+**Tabela 3 (Em0 em GPa), página 8:** a curva de 90 min é **14,86 / 15,77 / 16,65 / 17,66 / 16,69** para 0, 5, 10, 20 e 30%, e a de 180 min é **14,85 / 16,13 / 18,10 / 13,55 / 17,73**. Confere dígito a dígito com o que a ficha traz.
+
+**Tabela 4 (MOR em MPa), página 8:** solo estéril 133,22 / 125,02 / 141,75 / 140,55 e solo natural 120,54 / 116,20 / 110,12 / 123,77 nos quatro tempos. A ficha não citava esta tabela; agora cita, porque ela é a que sustenta o efeito do solo.
+
+### O que a revisão R4 acrescentou e o que não fechou
+
+**Acrescentado:** o efeito de solo no MOR (F = 42,54; p = 0,0000), que é maior que qualquer efeito de tratamento no ensaio, e a Tabela 4 com os valores. Isso reforça a leitura que a ficha já fazia — a de que o ensaio mede sobretudo o ambiente —, e agora com o número na mão.
+
+**Não fechado:**
+
+- **A licença.** Não está no artigo. Precisa ser lida na política da revista, fora deste PDF, e enquanto isso o uso fica em citação curta.
+- **A espécie das taliscas.** A obra **não declara** a espécie ensaiada: "bambu-gigante" é designação popular, e *Dendrocalamus giganteus* aparece só na introdução, a propósito de mobiliário. Quem citar este ensaio como "pirolenhoso em *D. giganteus*" estará atribuindo à obra algo que ela não diz, e a ficha registra isso.
+- **A caracterização química do pirolenhoso.** Não há análise de composição do ácido usado, o que impede comparar este ensaio com qualquer outro que use "pirolenhoso".
+- **Retenção.** Não medida, como a ficha já declarava.
 
 ## Autoria, assistência e responsabilidade
 

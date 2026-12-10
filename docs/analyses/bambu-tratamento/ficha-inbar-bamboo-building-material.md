@@ -1,5 +1,5 @@
 ---
-schema: ACERVO_FICHA_R1
+schema: ACERVO_FICHA_R4
 tipo_documental: ficha-academica
 titulo: "Bamboo as a building material: o manual do INBAR que trata o resíduo como problema de país"
 titulo_original: "Bamboo as a Building Material"
@@ -12,8 +12,8 @@ identificador: "sem-doi-registrado"
 paginas: "117 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
+versao: 2
+data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -21,7 +21,8 @@ frente: BAMBU-TRATAMENTO
 fonte_primaria: "PDF integral custodiado, 117 paginas com camada de texto, SEM pagina de rosto"
 fonte_url: "http://bamboo-cane.kfri.res.in/ebooks/Ebook-03.pdf"
 fonte_espelho: "http://naturalhomes.org/img/bamboo-in-construction.pdf"
-pacote_fonte_privado: "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf"
+pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/tratamentos-liese-20261207/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf"
+localizacao_verificada_em: "2026-12-10 — copiada do staging para a custódia (byte a byte), hash reconferido no destino, e registrada no MANIFESTO.json do lote"
 hash_sha256: "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f"
 hash_verificado_em: "2026-12-08"
 extracao: "_privado/governanca-operacional/extracoes/tratamento/inbar-building-material.md"
@@ -119,6 +120,57 @@ A obra é manual de referência, e não experimento. Nenhum número desta ficha 
 descrições de processo e de risco. A identificação de autoria e ano segue pendente, e a ficha não será
 promovida enquanto isso não se resolver com fonte que declare, dentro do objeto ou em registro editorial
 verificável.
+
+## Revisão R4 — N1 e N2 (2026-12-10)
+
+### A fonte: localizada, movida e registrada
+
+A ficha apontava para um caminho de custódia que **não existia no disco**, e a cópia estava só no diretório de estágio do lote. Em 2026-12-10 a cópia foi **movida do staging para a custódia** em `_privado/fontes-documentais/tratamentos-liese-20261207/`, byte a byte, e o hash foi reconferido no destino: **`86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f`**, 1.872.909 bytes, **117 páginas**. O lote passou a ter `MANIFESTO.json` com os quatro arquivos, hash, bytes e o registro de que três deles ainda não têm ficha. O front matter agora aponta para o caminho que existe.
+
+### N1 — os dez itens obrigatórios
+
+| Item | Situação |
+|---|---|
+| Identidade bibliográfica | **Parcial, e o limite é do objeto.** O PDF circula **sem página de rosto**: não há folha de título, autor, ano nem editora. A atribuição a Janssen e Jayanetti vem de catálogo externo e **não está confirmada dentro do objeto**. A ficha mantém o campo pendente. |
+| Autoria | **Não declarada no objeto.** Os dois nomes aparecem no corpo como referência citada, não como autoria: "Janssen" em 28 passagens, "Jayanetti" em uma (p. 87). |
+| Natureza documental | **Manual técnico institucional.** O INBAR aparece impresso nas páginas 3, 80, 87 e 96. |
+| Fonte integral e hash | **Conferida na custódia**, depois da movimentação, e registrada em manifesto. |
+| Páginas citadas | **Conferidas.** A correspondência PDF → fólio **não tem deslocamento constante** e foi medida página a página de 7 a 34: 4 nas pp. 7–11; 3 na p. 12 e nas pp. 14–17 e 19–22; 2 nas pp. 23–34. As pp. 13 e 18 não têm fólio, e os fólios 8, 15 e 20 não aparecem. As cinco citações da ficha conferem com esse mapa. |
+| Método ou base documental | **Manual, não estudo.** Não há método próprio; o que existe são descrições de prática e referências a terceiros. |
+| Resultado / proposta / interpretação | **Separados**, e a ficha já era explícita nisso: o texto da fumaça diz "é possível que" e "poderia", e a ficha registra que isso não é eficácia medida. |
+| Limitações | **Declaradas.** |
+| Direitos de uso | **Não declarados no objeto.** Circula em espelhos institucionais e privados sem licença impressa. Uso restrito a citação curta com referência. **Não homologa sem leitura da política do INBAR.** |
+| Números não conferidos | **Zero** — os três números da ficha foram conferidos na imagem. |
+
+### N2 visual — o que a imagem confirmou
+
+**Página 14 (fólio 11) — anatomia.** As duas citações conferem palavra por palavra, **inclusive os artefatos de OCR do próprio arquivo**: o impresso traz `"5-1 0%"` e `"barn boo"`, exatamente como a ficha transcreve. Não é erro de extração — é o arquivo que está assim. A ficha acerta em manter a grafia e anotar o original em vez de "corrigir" dentro das aspas.
+
+**Página 24 (fólio 22) — resíduo.** O parágrafo conferiu: *"Disposal of preservative treated bamboo after prolonged service can present a problem. In some countries, it is not considered a hazardous waste, but in others it has to be brought to special dumping sites."* A mesma página traz, antes, a frase que a ficha não citava e que qualifica toda a seção: *"Pollution hazards exist at formulation as well as impregnation sites… Treatment effluents, if generated on a large scale, should be adequately treated before disposal."* Acrescentada ao corpo da ficha.
+
+
+### O deslocamento PDF → fólio, medido página a página
+
+A primeira passagem desta revisão usou **duas âncoras** e concluiu que o deslocamento era fixo. **Não é fixo.** Lendo o número impresso no pé de cada página, ele varia:
+
+- **deslocamento 4** nas PDF p. 7 a 11 (fólios 3 a 7);
+- **deslocamento 3** nas PDF p. 12 e 14 a 17 e 19 a 22 (fólios 9, 11 a 14, 16 a 19);
+- **deslocamento 2** nas PDF p. 23 a 34 (fólios 21 a 32).
+
+As PDF p. 13 e 18 não têm fólio impresso; os fólios **8, 15 e 20 não aparecem** na sequência extraída, e correspondem a páginas sem número no pé.
+
+**A consequência para as citações da ficha: nenhuma estava errada.** A PDF p. 14 é fólio 11, a p. 23 é fólio 21, a p. 24 é fólio 22 e a **p. 12 é fólio 9** — esta última é a que abre o capítulo 3, com o parágrafo da fumaça. As cinco âncoras da ficha conferem com a tabela acima, e a página 12 foi confirmada na imagem renderizada.
+
+**Uma correção que esta revisão fez e desfez.** Numa primeira passagem eu concluí que o trecho da fumaça estaria na PDF p. 13 e alterei a citação. Estava errado: a p. 12 é fólio 9 e tem o trecho, e a p. 13 não tem fólio. A citação original estava certa e foi restaurada. O erro nasceu de ler a extração por regex de fim de linha sem olhar a imagem da página citada — o que é exatamente o atalho que esta régua existe para impedir.
+
+A lição, que fica registrada: **duas âncoras iguais não provam deslocamento constante** — provam duas âncoras. E o inverso também vale: um deslocamento variável não prova que a citação esteja errada.
+
+### O que a revisão R4 não fechou
+
+- **Autoria e ano.** O objeto não os traz. Confirmar exige a edição com página de rosto, que esta pesquisa não tem.
+- **Direitos.** Não declarados no PDF.
+- **Os outros três arquivos do lote.** Foram movidos junto e estão custodiados com hash, mas **não têm ficha**: o artigo de Liese de 1986, o de Kumar/Shukla/Dev/Dobriyal de 1994 e a digitalização de Liese de 1994. Custódia feita não é curadoria feita.
+- **A cópia de estágio continua no disco.** A movimentação foi cópia verificada, não remoção — o staging será limpo pelo próprio cache.
 
 ## Autoria, assistência e responsabilidade
 

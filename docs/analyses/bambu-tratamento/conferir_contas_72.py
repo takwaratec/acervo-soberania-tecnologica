@@ -66,11 +66,14 @@ def main():
     texto = PECA.read_text()
     falhas = []
 
-    i = texto.find("## 7.2")
-    j = texto.find("### 7.3")
+    # Ancorado por TÍTULO, não por número: a edição autoral renumerou as partes e a
+    # seção deixou de ser 7.2. Número de seção muda; o título da conta não.
+    i = texto.find("A conta que traduz concentração em coisa visível")
+    j = texto.find("As normas que aparecem no documento")
     if i < 0 or j < 0:
-        print("FALHA: seção 7.2 ou 7.3 não encontrada")
+        print("FALHA: seção da conta de concentração ou a seguinte não encontrada")
         return 1
+    i = texto.rfind("\n", 0, i)
     sec = texto[i:j]
 
     def paragrafo(marcador):
