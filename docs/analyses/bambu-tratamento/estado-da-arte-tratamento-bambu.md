@@ -4,8 +4,8 @@ tipo_documental: estado-da-arte
 titulo: "Tratamento químico do bambu: durabilidade, exposição e custo ambiental"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 7
-data_revisao: 2026-12-10
+versao: 8
+data_revisao: 2026-12-11
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -17,12 +17,15 @@ fontes_legais_normativas_e_administrativas: 10
 quadro_tecnico: "QUADRO_FICHAS_bambu-tratamento_lote4.html"
 tese: "a escolha do tratamento quimico se faz pelo uso: exposicao, retencao efetiva, perda de eficacia por lixiviacao e destino do residuo, medidos em conjunto, e nao pela preferencia por produto"
 pergunta_de_ligacao: "quanto tempo essa peca dura na minha obra: a mesma pergunta que a frente estrutural faz, respondida em parametros de exposicao"
-declaracao_ia: "texto composto a partir das obras custodiadas, com cada numero e cada pagina conferidos contra a obra; a leitura interpretativa e humana e pendente"
+declaracao_ia: "texto composto pelo autor a partir das obras custodiadas, com cada numero e cada pagina conferidos contra a obra; a assistencia de IA e declarada na nota final"
+natureza: "edicao autoral sobre corpus auditado — a trajetoria empirica entra pela Parte 2, e o historico de verificacao fica nos documentos de acatamento, nao no corpo"
 ---
 
 # Tratamento químico do bambu: durabilidade, exposição e custo ambiental
 
 ## Parte 1 — Resumo executivo
+
+Este texto responde a uma pergunta que apareceu numa sala de aula, diante de quarenta pessoas: por que tão poucas investiriam suas economias numa casa de bambu? A resposta curta é desconfiança na durabilidade, e a resposta longa é o que ocupa as páginas seguintes — porque a desconfiança tem fundamento, e o fundamento está medido em parte e não medido em outra.
 
 O tratamento químico é o que separa o bambu de uma vida curta. Fungo de podridão e de mancha, cupim de madeira seca e subterrâneo, besouro broca e a água que entra e sai do colmo atacam a peça em serviço, e o preservante existe para retardar esse processo. A promessa é durar. Este texto examina o que as obras disponíveis medem sobre essa promessa, e o que elas medem sobre o preço dela.
 
@@ -34,13 +37,67 @@ A terceira coisa é ambiental e vem de outra natureza de estudo. A avaliação d
 
 **Por que o tema importa.** O bambu é tratado em escalas muito diferentes, e a maior parte do tratamento no Brasil acontece em unidades rurais e artesanais, com instalação simples e trabalhador sem qualificação técnica específica. Liese registrou em 1986 que, nessa condição, o perigo de dano ambiental é considerável {{[4], p. 5}}, e a razão é simples. O preservante que não fica no colmo vai para o chão, para a água ou para a queima. Quem trata precisa saber o que está comprando com o produto, e quem recomenda precisa saber o que está recomendando.
 
-**O que a lei já diz, e o que ela não diz.** O leitor que espera encontrar aqui um país sem arcabouço vai encontrar o contrário. O Brasil tem lei de bambu desde 2011, norma técnica de tratamento preservativo desde 2023 e registro federal de preservante atualizado em 2024 — e as fontes consultadas não demonstram articulação entre os três. A política nacional criou no art. 4º o instrumento que converteria "bambu tratado" em categoria verificável, **certificação de origem e de qualidade**, e seguia sem decreto de regulamentação catorze anos depois, na data da audiência de dezembro de 2025 {{[48], art. 4º, inciso III}}; {{[49], seção Crédito}} — esta frente não localizou decreto posterior. A norma técnica prescreve colheita e tratamento, e nenhuma obra mede conformidade com ela no campo {{[44], registro}}. O registro de preservantes de agosto de 2024 tem 42 produtos em 16 ativos distintos — concentrados em inseticidas e fungicidas industriais, com o creosoto em uma linha e o boro em duas, e **22 das 42 validades já vencidas** na data desta leitura {{[53], p. 1}}. E paira sobre a cadeia uma disputa interpretativa sobre o bambu como espécie invasora, que o setor liga ao não reconhecimento de crédito de carbono em floresta de bambu {{[50], p. 4}}.
+**O que a lei já diz, e o que ela não diz.** O leitor que espera encontrar aqui um país sem arcabouço vai encontrar o contrário. O Brasil tem lei de bambu desde 2011, norma técnica de tratamento preservativo desde 2023 e registro federal de preservante atualizado em 2024 — e as fontes consultadas não demonstram articulação entre os três. A política nacional criou no art. 4º o instrumento que converteria "bambu tratado" em categoria verificável, **certificação de origem e de qualidade**, e seguia sem decreto de regulamentação catorze anos depois, na data da audiência de dezembro de 2025 {{[48], art. 4º, inciso III}}; {{[49], seção Crédito}} — esta pesquisa não localizou decreto posterior. A norma técnica prescreve colheita e tratamento, e nenhuma obra mede conformidade com ela no campo {{[44], registro}}. O registro de preservantes de agosto de 2024 tem 42 produtos em 16 ativos distintos — concentrados em inseticidas e fungicidas industriais, com o creosoto em uma linha e o boro em duas, e **22 das 42 validades já vencidas** na data desta leitura {{[53], p. 1}}. E paira sobre a cadeia uma disputa interpretativa sobre o bambu como espécie invasora, que o setor liga ao não reconhecimento de crédito de carbono em floresta de bambu {{[50], p. 4}}.
 
 **O que as obras reunidas mostram.** Três naturezas de evidência, que não se substituem. Ensaios de bancada medem penetração, retenção e resistência a fungo, em semanas. Uma avaliação de ciclo de vida estima impacto ambiental e contabiliza resíduo de uma unidade artesanal. Documentos técnicos e normativos prescrevem procedimento e registram escala de uso industrial. Durabilidade em campo de bambu tratado só uma obra mede, e mede um caso: Rusch e colaboradores, CCB em *Dendrocalamus asper* no Rio Grande do Sul, cinco anos. É a lacuna em torno desse caso — e não a ausência total — que organiza o texto.
 
-## Parte 2 — O que o tratamento mede, e o que ele deixa
+## Parte 2 — De onde vem esta pergunta
 
-### 2.1 Os agentes e a umidade
+Este texto não nasceu de uma revisão de literatura. Nasceu de uma oficina, de um domo que rachou e de um forno construído com tambores de óleo. A literatura veio depois, para conferir o que a prática já tinha decidido e para medir o que ela não sabia. Esta parte conta essa origem, porque ela decide quais perguntas o texto faz — e porque uma peça sobre tratamento de bambu escrita por quem nunca tratou um colmo corre o risco de responder à pergunta errada.
+
+O registro é de experiência, não de ensaio. Vale a mesma regra que o restante do texto aplica às obras de terceiros: **a experiência demonstra que a atividade foi realizada, nas condições documentadas; não demonstra, por si só, desempenho generalizável.** Onde a prática ensinou algo que a literatura confirma, o texto diz. Onde ensinou algo que a literatura não mede, o texto diz isso também, e não transforma a lição de obra em resultado experimental.
+
+### 2.1 A pergunta dos quarenta
+
+Num curso de extensão sobre tratamento e uso do bambu, em 2019, a foto de um casebre de bambu foi projetada para a turma e a pergunta foi feita ao grupo: **quantos ali investiriam suas economias numa casa de bambu como aquela?** Dos quarenta presentes, três levantaram a mão, timidamente.
+
+A cena não é anedota de abertura. Ela é o problema. Não era falta de interesse pelo material, nem falta de técnica de construção: era falta de confiança na durabilidade, e a desconfiança tinha fundamento. Quem constrói com bambu no Brasil aprendeu, em geral, na própria obra que a peça sem tratamento apodrece rápido e que a peça tratada com o que havia à mão podia ser pior para quem aplicava do que para o cupim. O curso existia para responder a isso, e a resposta exigia três coisas que não estavam disponíveis juntas: um tratamento que funcionasse, um processo que a comunidade pudesse operar e um destino para o resíduo que não fosse o quintal do vizinho.
+
+### 2.2 2012, Rio de Janeiro: a conexão que não era flexível
+
+A primeira cúpula foi construída em 2012, no Rio de Janeiro, e falhou de modo documentado. A conexão entre os colmos **não era flexível**, e a estrutura não tinha folga para acomodar a movimentação do bambu. A conexão colapsou e rachou os colmos. A correção tentada na época foi encher as pontas de cimento, e depois experimentar resina epóxi.
+
+Duas lições saíram dali, e as duas são de projeto, não de tratamento químico. A primeira é que **o bambu trabalha**: a peça muda de dimensão com a umidade, e uma ligação rígida transfere essa variação para o colmo, que racha. A segunda é que **reparo em ponta de colmo é ponto fraco**: preencher a ponta com material rígido resolve a entrada de água e cria outra concentração de esforço. A conexão semiflexível que este autor usa desde então nasceu dessa falha, e não de uma preferência de desenho.
+
+### 2.3 2013, Sítio Geranium: a conexão que funciona e o que ela custa
+
+Em 2013, no Sítio Geranium, em Brasília, foi construído um domo geodésico de frequência 3V, com **10 metros de diâmetro**, cerca de **78 m² de área** e **157 m² de superfície**, coberto com papelão resinado, montado em oficina aberta ao público ao longo de seis meses. A conexão já era semiflexível, com alma de bambu e espuma expansível de mamona dentro dos colmos — inclusive com os nós quebrados internamente para permitir a passagem da alma.
+
+A estrutura funcionou. E o consumo de poliuretano foi **muito alto**, o que virou a métrica grosseira de aprendizado da série: reduzir o volume de resina por ligação passou a ser medida de domínio da técnica, não de economia de material.
+
+### 2.4 2014 a 2017: três anos e meio expostos, um reparo
+
+O mesmo domo foi vistoriado em **agosto de 2014** e novamente em **dezembro de 2017** — três anos e meio de exposição. Nesse período houve **uma única intervenção corretiva**: colmos rachados pela exposição ao sol, preenchidos com RD70, um poliuretano de mamona. A estrutura foi declarada íntegra nas duas vistorias.
+
+Esse é o dado mais forte que a experiência própria oferece, e é preciso dizer exatamente o que ele é. É **observação de uma estrutura em serviço, com data de vistoria**, sobre a integridade da ligação e do colmo exposto — não é medição de retenção, não é ensaio biológico e não é perda de massa. Ele não prova que o tratamento preservou o colmo por três anos e meio; prova que a estrutura, com o detalhamento que tinha, permaneceu íntegra sob inspeção visual, com um reparo localizado. É mais do que a literatura de bancada oferece e menos do que uma curva de degradação.
+
+### 2.5 2018: o forno, ou aprender a colher a própria fumaça
+
+O problema que o forno veio resolver é o do resíduo. Tratar bambu por imersão em calda preservante resolve a durabilidade e cria dois passivos: a calda que sobra e o efluente do processo. A pergunta era se era possível tratar por vapor, sem calda, e recuperar o condensado em vez de descartá-lo.
+
+Em 2018, no Instituto Federal de Brasília, *Campus* Planaltina, foi construído o sistema integrado para tratamento de bambu por vaporização: **seis tambores de 200 litros** formando a câmara de vapor, um **queimador Rocket** como câmara de combustão, uma caldeira de pressão, uma carenagem e a linha de vapor quente, com câmara de seis metros. O sistema tem condensador e filtro vivo, para recolher o que a fumaça carrega em vez de liberá-lo.
+
+O que o forno demonstra é que o processo é construível com material barato e operável por quem não é químico. O que ele não demonstra é eficácia preservativa medida: o vapor de tanino e a recuperação de condensado foram executados, e não há, nesta pesquisa, ensaio de durabilidade do colmo tratado no forno. O artigo que descreve o sistema é de **Flavio da Rocha Melo**, bolsista do IFB, e registra que a proposição da pesquisa foi sugerida pelo autor deste texto; ele é, portanto, fonte externa sobre um equipamento cujo projeto é autoral, e é assim que aparece aqui.
+
+### 2.6 A formação, e o que ela mediu de fato
+
+O programa de formação cresceu em torno do forno e das obras. A oficina de 2018 na Universidade de Brasília, com o Instituto Federal, ofereceu **40 vagas** para um curso de **40 horas** certificadas e teve **47 inscritos**, majoritariamente da comunidade local. O grupo diretamente envolvido chegou a **60 pessoas**, **55% de mulheres**, entre 19 e 66 anos. Em 2019 vieram o certificado de competência técnica do IFB e o primeiro Mutirão Agro Tecnológico Social, em 18 de setembro, Dia Mundial do Bambu. Em janeiro de 2019, o mutirão no território indígena em Sobradinho documentou seis estruturas construídas, incluindo um chalé icosaédrico de 25 varas, e registrou uma decisão de pesquisa que interessa a este texto: parte das estruturas foi montada com **bambu verde e não tratado**, para observação de duração.
+
+Esse último ponto é o mais importante desta parte para o argumento do texto. **A comparação que a literatura faz em bancada — tratado contra não tratado — foi montada em obra, e o resultado dessa observação não foi sistematizado.** Não há diário de inspeção periódica, não há medição de degradação e não há registro de vida útil por situação de uso. A prática gerou a pergunta e não gerou o dado.
+
+### 2.7 O que esta série é, e o que ela não é
+
+**A série não é uma sequência de êxito**: é uma sequência de tentativas em que a primeira falhou de modo documentado, a segunda custou caro em resina, a terceira resistiu três anos e meio com um reparo, e a quarta foi vendida antes que o mecanismo pudesse ser aprofundado. O que se acumulou foi conhecimento de detalhamento — onde a ligação cede, onde a água entra, onde o sol racha —, e não conhecimento de preservação medida.
+
+Isso delimita o que este texto pode fazer com a própria experiência, e a delimitação é o que permite usá-la sem inflá-la:
+
+- **A experiência decide as perguntas.** Exposição, retenção, lixiviação e resíduo não são quatro variáveis escolhidas por conveniência teórica: são as quatro coisas que apareceram, nesta ordem, em obra.
+- **A experiência não substitui a medição.** Não há, nesta pesquisa, corpo de prova, ensaio biológico nem medição de retenção de peça autoral. Toda a evidência experimental deste texto é de terceiros, e está citada como tal.
+- **A experiência sustenta uma afirmação modesta e verdadeira:** é possível construir, tratar e formar com tecnologia acessível; o que não está demonstrado é por quanto tempo o resultado dura, e é essa a pergunta que o restante do texto vai fazer à literatura.
+
+## Parte 3 — O que o tratamento mede, e o que ele deixa
+
+### 3.1 Os agentes e a umidade
 
 Três agentes e um elemento. Fungos de podridão e de mancha, cupins de madeira seca e subterrâneos, besouros broca, e a água que entra e sai do colmo carregando o que estiver dentro.
 
@@ -50,7 +107,7 @@ Do lado dos fungos, a revisão sobre endófitos traz 24 estudos incluídos {{[6]
 
 E há a umidade, que comanda o resto. A dissertação de Silva mediu 105 corpos de prova de *Dendrocalamus giganteus* expostos a 900 adultos de *Dinoderus minutus* por 20 semanas e encontrou variação de massa de +0,99% e de velocidade de propagação ultrassônica de −1,70%, ambas governadas pela umidade relativa, com correlação de 0,79 {{[7], p. 3}}. A mesma obra registra que 10 das 11 peças penetradas tiveram a entrada no nó. É a primeira indicação de que o caminho do ataque passa pela porta que o tratamento também usa.
 
-### 2.2 A avaliação de ciclo de vida do Acre
+### 3.2 A avaliação de ciclo de vida do Acre
 
 A obra é de Araújo, Gianelli, Mancini e Medeiros, publicada no Brazilian Journal of Science em 2025. O sistema avaliado é a produção artesanal de varas de *Guadua angustifolia* numa unidade a 13 km do centro de Rio Branco, com 3 hectares, cerca de 30 espécies cultivadas e três trabalhadores com renda diária de US$ 16,00 {{[3], p. 4}}.
 
@@ -60,7 +117,7 @@ O inventário é por 1 kg de vara tratada, e ele é pequeno o suficiente para se
 
 Do inventário sai o resultado central. A toxicidade carcinogênica humana respondeu por aproximadamente 93% do impacto total estimado, e a obra atribui esse resultado ao uso de ácido bórico e de bórax no processo {{[3], p. 7}}.
 
-### 2.3 O resíduo é onde a conta se concentra
+### 3.3 O resíduo é onde a conta se concentra
 
 Este é o ponto que mais interessa ao argumento, e ele exige leitura cuidadosa, porque a obra tem uma inconsistência interna que a ficha registra em vez de esconder.
 
@@ -70,11 +127,11 @@ A leitura que o conjunto sustenta é esta. A maior parte do impacto estimado nã
 
 Isso desloca o lugar da crítica. Discutir qual preservante é menos tóxico por litro de calda deixa de ser o eixo principal quando 91% do impacto estimado vem da destinação do que sobra do processo. E o resíduo cresce com o insucesso do tratamento: 25% da matéria-prima se perde na etapa, e a vara descartada entra no inventário a 0,13 kg por kg de produto tratado. As duas coisas têm bases diferentes — perda sobre o insumo, descarte sobre o produto — e somá-las como percentual seria erro de unidade, do mesmo tipo que esta seção denuncia.
 
-A inconsistência vai declarada, e não conciliada. O texto da obra atribui o resultado global ao ácido bórico e ao bórax, e a tabela mostra os dois insumos entre treze e dezoito vezes abaixo do resíduo — diferença de mais de uma ordem de grandeza, e não das duas que uma versão anterior deste texto afirmava. As duas coisas são impressas pela obra e a ficha não as harmoniza. Para o argumento deste documento o efeito é o mesmo nos dois caminhos, seja o insumo o responsável, seja o resíduo contaminado por ele, o passivo nasce do tratamento químico e recai sobre quem descarta. O que não se sustenta é a leitura de que o tratamento químico artesanal do bambu seja ambientalmente neutro.
+A inconsistência vai declarada, e não conciliada. O texto da obra atribui o resultado global ao ácido bórico e ao bórax, e a tabela mostra os dois insumos entre treze e dezoito vezes abaixo do resíduo — diferença de mais de uma ordem de grandeza, e não das duas que a leitura descuidada supõe. As duas coisas são impressas pela obra e a ficha não as harmoniza. Para o argumento deste documento o efeito é o mesmo nos dois caminhos, seja o insumo o responsável, seja o resíduo contaminado por ele, o passivo nasce do tratamento químico e recai sobre quem descarta. O que não se sustenta é a leitura de que o tratamento químico artesanal do bambu seja ambientalmente neutro.
 
-Uma nota de escala, para quem for replicar o inventário: a produção aparece como 500 varas por hectare por ano numa página e como 1.500 varas em 3 hectares em outra {{[3], pp. 4 e 11}}. As duas formas dizem a mesma coisa — 1.500 em 3 hectares é 500 por hectare —, e a segunda apenas informa o total colhido. Não há divergência a resolver aqui, e a versão anterior deste texto a apresentava como se houvesse.
+Uma nota de escala, para quem for replicar o inventário: a produção aparece como 500 varas por hectare por ano numa página e como 1.500 varas em 3 hectares em outra {{[3], pp. 4 e 11}}. As duas formas dizem a mesma coisa — 1.500 em 3 hectares é 500 por hectare —, e a segunda apenas informa o total colhido. Não há divergência a resolver aqui: a segunda apenas informa o total colhido.
 
-### 2.4 Penetração alta, retenção baixa
+### 3.4 Penetração alta, retenção baixa
 
 A segunda metade da conta está medida em três obras independentes, e a primeira delas é a mais direta.
 
@@ -82,13 +139,13 @@ O artigo de 2025 tratou *Dendrocalamus giganteus*, *Bambusa vulgaris* e *Giganto
 
 A tese de Gauss mediu os dois lados do processo. Em tiras de *D. asper*, o vácuo-pressão entregou 14,79 e 21,79 kg/m³ {{[2], p. 89}}. Em varas roliças de *Phyllostachys edulis*, o CCB em autoclave full-cell entregou 7,2 kg/m³ e a imersão com DOT entregou 2,2 kg/m³ {{[2], p. 110}}. A diferença entre processo ativo e processo passivo é de uma ordem de grandeza, e aparece dentro da mesma espécie e do mesmo produto.
 
-### 2.5 A lixiviação leva o que entrou
+### 3.5 A lixiviação leva o que entrou
 
 O ensaio com DOT entregou retenções que passam da meta e, depois de lixiviação severa, perdeu a ação fungicida. A formulação de tanino com hexamina segurou o boro antes da lixiviação e não segurou depois {{[2], p. 202}}. A tese registra a perda de óxido de boro com número: 82,4% no tratamento apenas com boro e 81,7% na formulação com tanino {{[2], p. 193}}.
 
 O artigo com sal de lago e mistura de borato mostra o mesmo por outro lado, com o borato dissódico alcançando classe I no EN 113 e o sal de lago bruto ficando em classe II e III, com retenção entre 4,6 e 20,6 kg/m³ e com o método de aplicação sem significância nos três fungos testados {{[8], p. 7}}. Classe de ensaio não é vida útil, e nenhuma das duas obras acompanha a peça em serviço.
 
-### 2.6 A advertência de Liese, e o que veio depois
+### 3.6 A advertência de Liese, e o que veio depois
 
 Walter Liese foi catedrático de Biologia da Madeira na Universidade de Hamburgo e é o autor que estrutura a preservação de bambu como campo técnico. A conferência de academia que ele proferiu no Congresso Mundial da IUFRO, em Ljubljana, em 1986, é a obra mais citada deste conjunto em qualquer assunto de tratamento, e é a fonte da explicação anatômica de por que o colmo aceita mal o preservante {{[4], p. 3}}.
 
@@ -96,9 +153,9 @@ Na página 4 daquela conferência, Liese descreve a destinação do resíduo com
 
 O que existe hoje, do lado da medição, é uma estimativa de impacto ambiental de um sistema produtivo específico, feita por análise de ciclo de vida {{[3], p. 7}}. São duas contribuições de naturezas distintas. Um alerta sobre descarte, formulado sem instrumento para quantificar, e uma estimativa posterior de impacto para uma unidade artesanal. O conjunto não permite afirmar que a preocupação tenha estado ausente de toda a literatura entre 1986 e a última década. Permite afirmar que a conta que Liese descreveu só passou a ser estimada com método próprio recentemente, e que o alerta dele continua sem resposta medida para o bambu.
 
-## Parte 3 — Exposição, método e uso
+## Parte 4 — Exposição, método e uso
 
-### 3.1 As cinco variáveis que decidem se um ensaio vale para a obra
+### 4.1 As cinco variáveis que decidem se um ensaio vale para a obra
 
 Quem ensaia bambu para estrutura mede uma peça cuja história raramente está declarada. Cinco variáveis decidem se aquele número vale para a obra, e todas as cinco estão neste conjunto com página.
 
@@ -114,7 +171,7 @@ Quem ensaia bambu para estrutura mede uma peça cuja história raramente está d
 
 Essa é a ligação com o trabalho estrutural. Este texto não decide se a casa fica de pé. Ele diz em que condição a peça que sustenta a casa foi medida.
 
-### 3.2 Qual tratamento, para qual uso
+### 4.2 Qual tratamento, para qual uso
 
 O conjunto permite montar uma matriz de três situações de exposição. O que falta nela, e fica escrito, é a coluna que transforma desempenho em anos.
 
@@ -126,7 +183,7 @@ O conjunto permite montar uma matriz de três situações de exposição. O que 
 
 A consequência para a escolha é direta. O tratamento mais caro e ambientalmente mais pesado não se justifica em peça de vida curta, e o tratamento mais barato não serve em peça enterrada. O critério é a vida útil exigida pela obra, e nenhuma obra do conjunto converte classe de ensaio em vida útil.
 
-### 3.3 O que a indústria brasileira usa
+### 4.3 O que a indústria brasileira usa
 
 O dado de escala está na nota técnica do IEMA-ES de 2023 {{[15], p. 5}}. Nas empresas de preservação de madeira do Brasil, o CCA respondeu por 80% do volume utilizado, e o conjunto CCB, lindane e tribromofenato de sódio por 15,0%. O óleo creosoto ficou em 5,0%. A mesma nota classifica CCB e creosoto como extremamente tóxicos, classe I, e desaconselha creosoto em residência.
 
@@ -136,9 +193,9 @@ Do lado do custo, a Embrapa COT 110 dá 6,5 kg/m³ de retenção para atender à
 
 A assimetria entre as duas contas merece registro. Existe preço por metro cúbico de tratamento de madeira e existe percentual de uso por produto no Brasil. Não foi localizado, nas fontes consultadas, custo de tratamento de bambu por metro cúbico nem custo do passivo que o resíduo gera.
 
-**Uma nota de vigência, que muda o que se pode afirmar sobre classificação.** O texto trabalha com a NBR 10004:2004 porque é a edição que os estudos citados usaram, e essa é a razão correta para mantê-la. Mas ela não é mais a única: a ABNT publicou a revisão em duas partes em novembro de 2024 — a NBR 10004-1:2024, com os requisitos de classificação, e a NBR 10004-2:2024, com o Sistema Geral de Classificação de Resíduos —, e as duas estão vigentes {{[46], registro}}. Em São Paulo, a CETESB fixou por decisão de diretoria de novembro de 2025 o uso da edição de 2004 até 31/12/2026 e a adoção da de 2024 a partir de 01/01/2027, salvo procedimentos específicos. O ato foi confirmado por fonte secundária e **não está custodiado** nesta frente; o sítio da companhia responde 403 a acesso automatizado. O que fica dito sem exagero: quem classificar resíduo de tratamento de bambu hoje, em São Paulo, está num regime de transição, e citar 2004 como se fosse o regime atual seria erro de vigência.
+**Uma nota de vigência, que muda o que se pode afirmar sobre classificação.** O texto trabalha com a NBR 10004:2004 porque é a edição que os estudos citados usaram, e essa é a razão correta para mantê-la. Mas ela não é mais a única: a ABNT publicou a revisão em duas partes em novembro de 2024 — a NBR 10004-1:2024, com os requisitos de classificação, e a NBR 10004-2:2024, com o Sistema Geral de Classificação de Resíduos —, e as duas estão vigentes {{[46], registro}}. Em São Paulo, a CETESB fixou por decisão de diretoria de novembro de 2025 o uso da edição de 2004 até 31/12/2026 e a adoção da de 2024 a partir de 01/01/2027, salvo procedimentos específicos. O ato foi confirmado por fonte secundária e **não está custodiado** nesta pesquisa; o sítio da companhia responde 403 a acesso automatizado. O que fica dito sem exagero: quem classificar resíduo de tratamento de bambu hoje, em São Paulo, está num regime de transição, e citar 2004 como se fosse o regime atual seria erro de vigência.
 
-### 3.4 Métodos, e o gargalo de escala
+### 4.4 Métodos, e o gargalo de escala
 
 A revisão do KFRI compara seis métodos, três de deslocamento de seiva e três de difusão, mais imersão de bambu seco, banho quente-frio com creosoto e vácuo-pressão. A retenção de CCA varia com o método, com 5 kg/m³ na imersão de bambu verde, cerca de 10 na imersão de bambu seco por 6 dias e 18 na vaporização de 2,5 h seguida de 48 h de difusão {{[10], p. 3}}. A aplicação a pincel, que é o que a oficina faz quando não tem nada, não aparece na obra.
 
@@ -146,19 +203,19 @@ O manual do NMBA traz o deslocamento de seiva com números de campo: cinco a sei
 
 A revisão de Kaminski, escrita para engenheiros estruturais, é a mais cética do conjunto. Diz que muitos preservantes têm eficácia limitada ou são inadequados por risco à saúde, cita CCA, ACA, creosoto e clorpirifós, recomenda boro e cobre azol, e não dá número de retenção, porque declara que o percentual ainda precisa ser determinado {{[14], p. 1}}.
 
-## Parte 4 — Riscos e limites de aplicação
+## Parte 5 — Riscos e limites de aplicação
 
-### 4.1 O creosoto
+### 5.1 O creosoto
 
 O creosoto aparece em dez obras deste conjunto e numa décima primeira sob o nome alcatrão. Ele entra aqui como advertência, e não como linha de investigação. Este texto não propõe medir retenção nem penetração de creosoto em bambu, e a razão é de mérito. A prescrição que existe já mostra por que o produto não serve ao uso difuso.
 
 O manual do NMBA de 2006 é o documento mais operacional do conjunto, e por isso mesmo o mais instrutivo. Prescreve creosoto com retenção de 50 a 100 kg/m³ para peça exposta e em contato com solo, processo a quente a 90 °C por 2 a 3 h {{[9], pp. 40 e 57}}, e indica o produto para bambu usado como armadura em pau a pique ou cimento. É o maior valor de retenção que o manual admite em qualquer situação. O segundo maior é 10 a 15 kg/m³, do CCB em contato com solo.
 
-A conferência é o ponto. O manual descreve o creosoto como líquido escuro e viscoso e restringe o uso dele por acabamento, cor e odor {{[9], p. 30}}. Para os sais hidrossolúveis, e não para o creosoto, ele prescreve conferência de penetração por corte transversal e reagente de cor {{[9], pp. 48 e 53 a 55}}. Ou seja, no produto de retenção mais alta do manual, a verificação associada é a aparência. O que isso prova é preciso, e é menos do que a versão anterior deste texto dizia: **o manual não oferece método de campo para conferir a dose do creosoto**. Não prova que a medição seja impossível — prova que a prática prescrita não inclui o controle, e que a retenção de 50 a 100 kg/m³ fica como número de projeto sem verificação associada.
+A conferência é o ponto. O manual descreve o creosoto como líquido escuro e viscoso e restringe o uso dele por acabamento, cor e odor {{[9], p. 30}}. Para os sais hidrossolúveis, e não para o creosoto, ele prescreve conferência de penetração por corte transversal e reagente de cor {{[9], pp. 48 e 53 a 55}}. Ou seja, no produto de retenção mais alta do manual, a verificação associada é a aparência. O que isso prova é preciso, e é menos do que a formulação ampla sugere: **o manual não oferece método de campo para conferir a dose do creosoto**. Não prova que a medição seja impossível — prova que a prática prescrita não inclui o controle, e que a retenção de 50 a 100 kg/m³ fica como número de projeto sem verificação associada.
 
 Liese registra o motivo do abandono do produto, com o manuseio desagradável e os efeitos ambientais {{[4], p. 3}}. E a nota técnica do IEMA-ES classifica o óleo creosoto como extremamente tóxico, classe I, e desaconselha o uso em residência {{[15], p. 5}}.
 
-### 4.2 O arseniato de cobre cromatado
+### 5.2 O arseniato de cobre cromatado
 
 O CCA é o preservante que domina o volume da indústria brasileira de madeira, com 80% do total {{[15], p. 5}}, e os estudos que existem medem o que ele deixa no ambiente. Os números são de outra ordem de grandeza, e o limite de transposição é declarado. São estudos de madeira, não de bambu.
 
@@ -166,17 +223,17 @@ Mourão de CCA enterrado elevou o arsênio do solo em 129,2% e ficou 32,3% acima
 
 Cinza de madeira tratada com CCA, lixiviada com água ultrapura, entregou 59,45 mg/L de arsênio e 54,28 mg/L de cromo, contra 0,70 e 0,30 mg/L da mesma queima com madeira não tratada {{[20], p. 43}}. A obra não compara esses valores com a NBR 10004 nem com a CONAMA, e a ficha registra que dizer "excede o limite" é acréscimo de quem lê. O que ela mede é o que sai da cinza em contato com água, e é o suficiente para o alerta.
 
-Resíduo de madeira tratada com CCA e **submetida a retratamento com produto à base de boro e flúor** liberou fluoreto entre 24 e 27 mg/L no ensaio de **solubilização** (NBR 10006), contra a referência de 1,5 mg/L desse ensaio {{[21], p. 2}}. A comparação existe, e é feita pela própria obra — mas ela **classifica o resíduo como não inerte, não como perigoso**, e a distinção fica escrita porque a versão anterior deste texto a apagou. No mesmo estudo, a classificação de periculosidade decorre dos resultados de **arsênio**, e o fluoreto, no ensaio de **lixiviação** (NBR 10005), ficou **abaixo** da referência de 150 mg/L.
+Resíduo de madeira tratada com CCA e **submetida a retratamento com produto à base de boro e flúor** liberou fluoreto entre 24 e 27 mg/L no ensaio de **solubilização** (NBR 10006), contra a referência de 1,5 mg/L desse ensaio {{[21], p. 2}}. A comparação existe, e é feita pela própria obra — mas ela **classifica o resíduo como não inerte, não como perigoso**, e a distinção fica escrita porque é exatamente onde a leitura fácil erra. No mesmo estudo, a classificação de periculosidade decorre dos resultados de **arsênio**, e o fluoreto, no ensaio de **lixiviação** (NBR 10005), ficou **abaixo** da referência de 150 mg/L.
 
 **O que esses números autorizam dizer.** Que o CCA e o creosoto deixam passivo cuja destinação ambientalmente adequada **não está demonstrada** para a escala em que seriam aplicados, e que o alerta vale com força máxima para quem trata em área rural, sem controle de efluente e sem aterro apropriado. A distinção importa e fica escrita: **não existir solução de destinação** e **não haver condição econômica, técnica e institucional de garantir essa destinação numa operação rural** são coisas diferentes, e o conjunto documenta a segunda. É a segunda que sustenta a tese de soberania tecnológica, porque ela trata de viabilidade concreta de controlar o processo, proteger o trabalhador e administrar o resíduo — não de impossibilidade física. **O que eles não autorizam dizer.** Que o dano do tratamento de bambu como um todo está medido nessa magnitude, e que todo pequeno produtor aplica sem controle. O conjunto mede o comportamento do resíduo em ensaio e em campo de madeira, e descreve o risco da operação rural, não a prática de cada grupo. A diferença entre risco documentado e comportamento comprovado é a diferença entre alerta e acusação, e o texto fica com o alerta.
 
-### 4.3 O que fica fora desta agenda
+### 5.3 O que fica fora desta agenda
 
 A tentação, ao encontrar um produto com histórico de uso, é abrir linha de investigação sobre retenção e penetração dele no bambu. Este texto não abre essa linha, e a razão é a mesma para os dois produtos. Se a destinação do resíduo não está demonstrada nem garantida na escala em que o produto seria aplicado — que é a situação que o conjunto documenta —, a medida que importa passa a ser por que se recomendaria o produto, e não quanta dose cabe no colmo.
 
 A literatura de madeira já respondeu a parte ambiental para os preservantes que ela estudou, em condições de exposição comparáveis, e a resposta é negativa para uso sem controle. Ela não responde por todo tratamento nem por todo uso difuso: os estudos medem madeira, em sítios determinados, e a transposição para bambu é analogia declarada, não resultado. O que resta fazer com creosoto e com CCA é registrá-los pelo que os estudos mostram que eles são, produto de risco conhecido, inadequado à aplicação sem controle. O que fica em pé como agenda é outra pergunta, e é a que interessa a quem trabalha com bambu. Qual tratamento compatível com a exposição da peça entrega a vida útil exigida, e a que custo ambiental.
 
-### 4.4 Limites de comparação: água de consumo, lançamento e lixiviado
+### 5.4 Limites de comparação: água de consumo, lançamento e lixiviado
 
 Contra o que comparar, o conjunto oferece três ordens de número que não são a mesma coisa, e é aí que a maior parte da confusão acontece.
 
@@ -188,9 +245,9 @@ O lixiviado de madeira tratada não tem limite próprio no conjunto. A reavalia�
 
 A consequência é metodológica e vale para todo o texto. Valor de água de consumo não vira limite de lixiviado, e limite de lançamento não mede o que sai de uma pilha de apara. Quem quiser afirmar que um lixiviado de tratamento de bambu está acima do permitido não encontra, no conjunto, a norma que fixe esse permitido.
 
-## Parte 5 — Alternativas e o que os ensaios medem
+## Parte 6 — Alternativas e o que os ensaios medem
 
-### 5.1 O caminho sem química, e o que ele custa
+### 6.1 O caminho sem química, e o que ele custa
 
 Se o preço ambiental do tratamento químico é o problema, a pergunta seguinte é o que existe no lugar. O conjunto tem quatro respostas, e as fontes consultadas não apresentam nenhuma delas como isenta de custo.
 
@@ -204,19 +261,19 @@ A secagem por micro-ondas a vácuo levou 12 h para ir de 67,1% a 14,5% de umidad
 
 Nenhuma dessas rotas é tratamento de preservação no sentido do restante do texto, e o registro é necessário para que não se leiam como substitutas equivalentes. Elas respondem a outro problema, estabilidade dimensional, secagem, superfície.
 
-### 5.2 Como se mede, e como não se mede
+### 6.2 Como se mede, e como não se mede
 
 O conjunto tem instrumento consolidado para laboratório. O EN 113 com *Coniophora puteana*, *Gloeophyllum trabeum* e *Trametes versicolor* por 16 semanas, classificado em classes de resistência, aparece em duas obras {{[8], p. 7}}; {{[12], p. 4}}.
 
-Durabilidade em serviço quase não existe no conjunto, e o conjunto tem uma exceção que precisa ser dita antes de qualquer negativa. Rusch e colaboradores mediram, em campo de apodrecimento por cinco anos, colmos de *Dendrocalamus asper* tratados com CCB por substituição de seiva: o controle sem tratamento chegou a índice de deterioração de 80% a 100%, o tratamento a 1% de CCB caiu para 40% e o de 3% ficou em zero {{[29], p. 5}}. É a única medição de campo com prazo que esta gaveta tem, e o que ela mede é **deterioração por índice visual** e **concentração final de cobre e cromo** no material e no solo do sítio — sem determinação inicial equivalente, o que impede fechar balanço de perda, e com a ressalva dos próprios autores de que os metais do solo não são atribuíveis só ao tratamento {{[29], p. 8}}. Fora dela, as obras dizem o que segue, com essas palavras. A tese de Gauss registra o campo como atividade futura, com exposição prevista de 18 a 24 meses {{[2], p. 254}}. A dissertação de Silva conclui que 20 semanas de ensaio não permitem inferir durabilidade do tratamento com ácido pirolenhoso {{[7], p. 95}}. A revisão do KFRI declara que a literatura é de bancada e recorre a valores de retenção de madeira {{[10], p. 3}}.
+Durabilidade em serviço quase não existe no conjunto, e o conjunto tem uma exceção que precisa ser dita antes de qualquer negativa. Rusch e colaboradores mediram, em campo de apodrecimento por cinco anos, colmos de *Dendrocalamus asper* tratados com CCB por substituição de seiva: o controle sem tratamento chegou a índice de deterioração de 80% a 100%, o tratamento a 1% de CCB caiu para 40% e o de 3% ficou em zero {{[29], p. 5}}. É a única medição de campo com prazo que este conjunto tem, e o que ela mede é **deterioração por índice visual** e **concentração final de cobre e cromo** no material e no solo do sítio — sem determinação inicial equivalente, o que impede fechar balanço de perda, e com a ressalva dos próprios autores de que os metais do solo não são atribuíveis só ao tratamento {{[29], p. 8}}. Fora dela, as obras dizem o que segue, com essas palavras. A tese de Gauss registra o campo como atividade futura, com exposição prevista de 18 a 24 meses {{[2], p. 254}}. A dissertação de Silva conclui que 20 semanas de ensaio não permitem inferir durabilidade do tratamento com ácido pirolenhoso {{[7], p. 95}}. A revisão do KFRI declara que a literatura é de bancada e recorre a valores de retenção de madeira {{[10], p. 3}}.
 
-E aqui a versão anterior deste texto errou, numa negativa que precisa ser corrigida em vez de suavizada. Ela afirmava que **não existe norma de tratamento de bambu**. A revisão sistemática de Adier lista 25 normas, separadas em bambu, madeira, compósito, fibra e código nacional, e nenhuma delas é norma de tratamento ou preservação {{[30], p. 4}} — isso é verdade sobre o corpus dela, e não sobre o universo. **Existem pelo menos duas normas de tratamento de bambu.** A brasileira **ABNT NBR 17043:2023**, *Varas de bambu para uso estrutural — Colheita, tratamento preservativo e classificação pelo diâmetro*, vigente, 10 páginas, edição de março de 2023, cujo objetivo declarado é estabelecer requisitos de colheita, tratamento preservativo e classificação por diâmetro de varas estruturais, e que remete às partes 1 e 2 da NBR 16828 {{[44], registro, seção Objetivo}}. E a indiana **IS 9096:2006**, *Preservation of Bamboo for Structural Purposes — Code of Practice*, reafirmada pelo Bureau of Indian Standards {{[45], registro}}.
+A revisão sistemática de Adier lista 25 normas, separadas em bambu, madeira, compósito, fibra e código nacional, e nenhuma delas é norma de tratamento ou preservação {{[30], p. 4}} — o que é verdade sobre o corpus daquela revisão, e não sobre o universo. **Existem pelo menos duas normas de tratamento de bambu.** A brasileira **ABNT NBR 17043:2023**, *Varas de bambu para uso estrutural — Colheita, tratamento preservativo e classificação pelo diâmetro*, vigente, 10 páginas, edição de março de 2023, cujo objetivo declarado é estabelecer requisitos de colheita, tratamento preservativo e classificação por diâmetro de varas estruturais, e que remete às partes 1 e 2 da NBR 16828 {{[44], registro, seção Objetivo}}. E a indiana **IS 9096:2006**, *Preservation of Bamboo for Structural Purposes — Code of Practice*, reafirmada pelo Bureau of Indian Standards {{[45], registro}}.
 
-**O que não foi feito, e fica dito:** as duas foram confirmadas em existência, objeto e vigência, e nenhuma das duas foi lida em texto integral nesta frente. Não se afirma aqui qual retenção elas exigem, nem por qual método, porque isso seria descrever conteúdo não consultado. A lacuna não é mais "não existe norma": é que **nenhuma obra do conjunto mede conformidade com a NBR 17043**, e é essa a pergunta que a próxima rodada tem de responder.
+**O limite da leitura, e fica dito:** as duas foram confirmadas em existência, objeto e vigência, e nenhuma foi lida em texto integral. Não se afirma aqui qual retenção elas exigem, nem por qual método, porque isso seria descrever conteúdo não consultado. A lacuna não é mais "não existe norma": é que **nenhuma obra do conjunto mede conformidade com a NBR 17043**, e é essa a pergunta que falta responder.
 
 O que isso significa para a tese é direto, e precisa ser dito sem exagero. A norma de aplicação existe no papel desde 2023 e nenhuma obra do conjunto mede conformidade com ela; o resíduo responde pela maior parte do impacto estimado do sistema, e o benefício está medido em **um** caso: Rusch e colaboradores mostram que o CCB a 3% levou a deterioração a zero em cinco anos de campo, contra 80% a 100% no controle. O que não existe é a generalização desse resultado — outra espécie, outro preservante, outro sítio, outro prazo — e é isso que falta para converter a medição em vida útil. O custo está medido para o sistema acreano; o benefício está medido para um preservante, em um lugar, por cinco anos. A conta está aberta no meio, e não no começo.
 
-### 5.3 Um caminho de prova que existe e não foi usado
+### 6.3 Um caminho de prova que existe e não foi usado
 
 O argumento seria mais fraco se não houvesse como testá-lo, e há. O conjunto mostra os instrumentos, cada um em uma obra diferente.
 
@@ -224,15 +281,15 @@ O ensaio de lixiviação com prazo e com medição de perda de ação fungicida,
 
 O que falta é juntar as quatro coisas num mesmo sistema. Rusch e colaboradores chegam perto, e o que eles medem precisa ser dito com precisão. Medem **deterioração em campo por cinco anos, por índice visual**, a **concentração de cobre e cromo no material ao fim do experimento** e a **presença desses metais no solo do sítio**. O que a obra não faz é balanço de massa: a retenção que declara é **expectativa de projeto**, não determinação inicial medida, e sem medida inicial equivalente não há como fechar a conta de quanto se perdeu. Os próprios autores registram que os metais encontrados no solo não podem ser atribuídos conclusivamente ao tratamento, porque havia concentração preexistente no local {{[29], p. 8}}. A obra mede durabilidade e mede destino, e não fecha a ponte entre os dois — dizer que ela mede retenção, lixiviação e durabilidade como um balanço seria mais do que ela faz. Nenhuma obra do conjunto mede as quatro, para a mesma peça. Cada uma mede um pedaço, e é por isso que a conta pode ser montada por soma de documentos, mas não pode ser fechada por um único ensaio.
 
-## 5.4 O quadro legal do bambu existe, e o que falta é a regulamentação
+## 6.4 O quadro legal do bambu existe, e o que falta é a regulamentação
 
-A pergunta desta seção não é o que os ensaios medem, e sim **o que a lei brasileira já determina sobre bambu, o que ela ainda não determinou, e o que isso muda para quem trata**. A resposta encontrada nesta rodada corrige uma impressão que o texto anterior dava: não é que falte arcabouço — é que o arcabouço existe, é extenso, e está parado num ponto específico.
+A pergunta desta seção não é o que os ensaios medem, e sim **o que a lei brasileira já determina sobre bambu, o que ela ainda não determinou, e o que isso muda para quem trata**. A resposta contraria a impressão que a ausência de debate sugere: não é que falte arcabouço — é que o arcabouço existe, é extenso, e está parado num ponto específico.
 
-### 5.4.1 A política nacional de 2011 e o decreto que ainda não veio
+### 6.4.1 A política nacional de 2011 e o decreto que ainda não veio
 
 A **Lei 12.484, de 8 de setembro de 2011**, institui a **Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu (PNMCB)** {{[48], art. 4º, inciso III}}. Ela é curta e não é vaga: no art. 4º lista três instrumentos — **crédito rural sob condições favorecidas**, **assistência técnica** durante o ciclo produtivo, e **certificação de origem e de qualidade dos produtos destinados à comercialização** —, e no art. 5º distribui competências entre os órgãos.
 
-É o inciso III do art. 4º que toca o tema desta gaveta: **certificação de origem e de qualidade** é o instrumento legal que converteria "bambu tratado" em categoria verificável. A lei o cria; o texto verifica, adiante, se ele foi usado.
+É o inciso III do art. 4º que toca o tema deste texto: **certificação de origem e de qualidade** é o instrumento legal que converteria "bambu tratado" em categoria verificável. A lei o cria; o texto verifica, adiante, se ele foi usado.
 
 **E a política não estava regulamentada em dezembro de 2025.** O que as duas fontes oficiais documentam é a situação **naquela data**, e não a de hoje: a peça não localizou decreto posterior, o que é limite da busca, não prova de que não exista. Em **16 de dezembro de 2025**, a Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara dos Deputados realizou audiência pública sobre a regulamentação da Lei 12.484, convocada pelo Requerimento 243/2025 {{[50], p. 1}}. As notas taquigráficas registram a espera e um diagnóstico convergente entre governo, setor e academia; a reportagem oficial da Agência Câmara resume o mesmo quadro como **lacuna normativa** {{[49], seção Crédito}}.
 
@@ -246,11 +303,11 @@ O que a audiência registra, com a fonte de cada afirmação e a página em que 
 
 **A dúvida sobre invasora é o achado jurídico mais importante desta seção para a tese**, e ela merece ser dita com precisão, inclusive no que o registro tem de impreciso. O que a nota taquigráfica põe na fala do representante da Abafibras é isto: *a legislação ambiental brasileira, principalmente a Resolução do Conama nº 237, de 2017, deixa uma dúvida com relação ao bambu, se ele é invasor ou não em área de conservação ambiental, se ele é invasor em área de APP*, e essa dúvida *cabe interpretação do Conselho Estadual dos devidos Estados e dos Conselhos Municipais do Meio Ambiente*, e *impede o crédito de carbono às florestas de bambu no Brasil* {{[50], p. 4}}.
 
-Duas ressalvas sobre esse registro, e as duas ficam escritas. **Primeira:** a transcrição diz "nº 237, de 2017", e a Resolução CONAMA 237 é de **1997** — é erro de transcrição, provável troca de dígito, e o ato não está custodiado nesta frente; a peça corrige a data e **não atribui à resolução nenhum conteúdo além do que a fala lhe atribui**. **Segunda:** o que existe é o **relato de um participante sobre uma dúvida**, não a leitura do ato normativo. O texto não afirma que a CONAMA 237/1997 "deixa em aberto" — afirma que o setor relata essa dúvida, e que a dúvida, se procedente, resolve-se caso a caso.
+Duas ressalvas sobre esse registro, e as duas ficam escritas. **Primeira:** a transcrição diz "nº 237, de 2017", e a Resolução CONAMA 237 é de **1997** — é erro de transcrição, provável troca de dígito, e o ato não está custodiado nesta pesquisa; a peça corrige a data e **não atribui à resolução nenhum conteúdo além do que a fala lhe atribui**. **Segunda:** o que existe é o **relato de um participante sobre uma dúvida**, não a leitura do ato normativo. O texto não afirma que a CONAMA 237/1997 "deixa em aberto" — afirma que o setor relata essa dúvida, e que a dúvida, se procedente, resolve-se caso a caso.
 
 O mesmo registro traz a qualificação que o próprio setor fez: **o bambu nativo não é invasor, e o exótico sem manejo pode ser uma entre 1.642 espécies listadas** {{[50], p. 4}}. A conclusão do documento não é que a dúvida é infundada nem que ela procede; é que **a categoria jurídica do bambu é objeto de disputa interpretativa, e dela dependem crédito, carbono e autorização** — e que uma indefinição resolvida caso a caso por conselho estadual é o tipo de vazio que trava cadeia produtiva.
 
-### 5.4.2 O que a rede normativa de estruturas já exige
+### 6.4.2 O que a rede normativa de estruturas já exige
 
 A NBR 17043:2023 não nasceu isolada. Ela pertence a uma família publicada dentro do **Comitê Brasileiro da Construção Civil (ABNT/CB-002)**:
 
@@ -264,15 +321,15 @@ A NBR 17043:2023 não nasceu isolada. Ela pertence a uma família publicada dent
 
 **Por que a NBR 16828-1 importa para quem trata, e não só para quem projeta:** o objeto declarado dela inclui **durabilidade**, e a NBR 17043 é a norma que diz como a vara é colhida e tratada antes de entrar na estrutura. Pelo objeto declarado, as duas cobrem o caminho entre colher e tratar a vara e projetar a estrutura — e o que nenhuma obra do corpus faz é medir se o que se executa no campo atende às duas. A lacuna deixa de ser normativa e passa a ser de **verificação**.
 
-Duas coisas ficam declaradas, para não repetir o erro da negativa anterior: **as duas NBR 16828 foram confirmadas em status, edição, páginas e objeto, e nenhuma foi lida em texto integral**; portanto não se afirma aqui qual exigência de tratamento ou de retenção a Parte 1 fixa.
+Duas coisas ficam declaradas, para não repetir o erro da negativa anterior: **as duas NBR 16828 foram confirmadas em status, edição, páginas e objeto, e nenhuma foi lida em texto integral**; portanto não se afirma aqui qual exigência de tratamento ou de retenção a parte 1 daquela norma fixa.
 
-### 5.4.3 O lado do preservante: registro federal, e o retrato de 2024
+### 6.4.3 O lado do preservante: registro federal, e o retrato de 2024
 
 Enquanto o bambu tem norma técnica e não tem decreto, o **preservante** tem o caminho oposto: é registrado e listado federalmente, com nome, ingrediente ativo, classe, empresa e validade. A lista oficial do Ibama de **21 de agosto de 2024** traz **42 produtos** com registro de preservativo de madeira {{[53], p. 1}}, e a leitura dela é um retrato dos registros administrativos daquele mês — não do mercado de hoje.
 
 **Critério da contagem, declarado antes do número:** contei **ocorrências de cada ingrediente ativo na coluna "Ingrediente Ativo", nas 42 linhas de produto**, separando toda célula por vírgula, barra e conjunção — inclusive as células com três ativos, como "Cobre, Tebuconazol e Propiconazol". O resultado são **16 ativos distintos e 54 ocorrências** em 42 produtos: produto com dois ou três ativos conta em cada um, e por isso a soma da coluna passa de 42. **Não é participação de mercado**, não é volume produzido, não é tonelagem e não é número de marcas.
 
-A contagem foi refeita duas vezes de forma independente pela revisão adversarial interna, e **as duas primeiras versões desta tabela estavam erradas**: a primeira somava 42 porque eu tratava ocorrências como produtos e agrupava os compostos de cobre; a segunda ainda mantinha uma categoria composta ("cobre + tebuconazol") que a planilha não tem, e por isso dava 17 categorias e 53 ocorrências. A tabela abaixo é a terceira, com ativos individuais e sem agrupamento.
+A tabela abaixo conta **ativos individuais**, um por linha, sem agrupar misturas: é o critério mais conservador, e é o único que não atribui à planilha uma categoria que ela não tem.
 
 | Ingrediente ativo | Ocorrências | Classe declarada |
 |---|---|---|
@@ -301,30 +358,30 @@ Com essa ressalva na frente, o que a tabela autoriza dizer:
 
 **O creosoto aparece em um único produto — e esse produto está com validade vencida** (04/02/2026). O mesmo vale para o **tanino**, um produto, validade 04/09/2025. O que se pode afirmar é que **em agosto de 2024 havia um registro de creosoto e um de tanino**; não se pode afirmar que hoje exista um único produto autorizado nem que o creosoto seja "mercado de nicho", porque a lista não informa renovação. O que a via administrativa confirma é mais modesto e ainda útil: **entre 42 registros, o creosoto ocupava uma linha**, e o manual indiano que já dizia isso pela via técnica não é contrariado por ela.
 
-**O boro aparece em dois produtos, ambos com fluoreto e ambos com validade até 2029** — os dois únicos do recorte que interessam a esta gaveta e que seguem vigentes na data. São os "Polesaver". O que a planilha demonstra é isso e apenas isso. **Ela não informa forma de aplicação** — não diz se é bastão de implantação, faixa, gel ou calda para imersão. A ficha da fonte declara essa ausência, e o texto não a preenche.
+**O boro aparece em dois produtos, ambos com fluoreto e ambos com validade até 2029** — os dois únicos do recorte que interessam a este texto e que seguem vigentes na data. São os "Polesaver". O que a planilha demonstra é isso e apenas isso. **Ela não informa forma de aplicação** — não diz se é bastão de implantação, faixa, gel ou calda para imersão. A planilha não traz essa informação, e o texto não a preenche.
 
-**O CCB aparece em dois produtos, um vencido e um vigente** — o que importa para a leitura desta gaveta, porque o CCB é o preservante do único estudo de durabilidade em campo do corpus (Rusch, *Dendrocalamus asper*, cinco anos). O que o conjunto documenta é uma coisa em bancada e outra no registro; a ponte entre as duas não foi medida.
+**O CCB aparece em dois produtos, um vencido e um vigente** — o que importa para a leitura deste texto, porque o CCB é o preservante do único estudo de durabilidade em campo do corpus (Rusch, *Dendrocalamus asper*, cinco anos). O que o conjunto documenta é uma coisa em bancada e outra no registro; a ponte entre as duas não foi medida.
 
 **O CCA aparece em oito produtos, quatro com validade vencida e quatro vigentes** — e é o preservante com maior presença no recorte, o que dá base administrativa ao que o resto do texto já dizia por outra via: é o produto de maior volume na indústria, e é o de maior risco documentado.
 
-**O que a tabela não autoriza, e a versão anterior desta seção autorizava:** dizer qual preservante domina o mercado brasileiro hoje. A lista é de **registro**, não de volume; é de **agosto de 2024**, não de agora; e inclui cancelamentos e vencimentos sem informar renovação. Uma contagem de registros históricos não é um retrato de mercado — e chamá-la de "radiografia do mercado legal brasileiro", como esta seção fazia, era exatamente o tipo de conclusão maior que a fonte.
+**O que a tabela não autoriza:** dizer qual preservante domina o mercado brasileiro hoje. A lista é de **registro**, não de volume; é de **agosto de 2024**, não de agora; e inclui cancelamentos e vencimentos sem informar renovação. Uma contagem de registros históricos não é um retrato de mercado, e a diferença entre as duas coisas é o que separa uma leitura da fonte de uma conclusão maior do que ela.
 
-### 5.4.4 O que esta seção muda no argumento
+### 6.4.4 O que esta seção muda no argumento
 
-Antes desta rodada o texto dizia, em substância, que faltava norma. O que a busca encontrou foi outra coisa, e é mais forte para a tese:
+A busca mudou a tese num ponto, e para melhor:
 
 **O arcabouço brasileiro do bambu existe em três camadas, e cada uma está parada num ponto diferente.** A **lei** existe desde 2011, criou o instrumento de certificação no art. 4º, III, e espera decreto de regulamentação. A **norma técnica** existe desde 2020 e 2023, com comitê ativo e confirmações recentes, e o que falta é verificação de conformidade no campo. O **registro do preservante** existe e é de 2024, e o que ele mostra é uma lista administrativa com 42 produtos, 16 ativos distintos e **22 validades já vencidas** — concentrada em inseticidas e fungicidas industriais, com o creosoto em uma linha e o boro em duas.
 
-**O que a peça pode afirmar, e o que não pode.** Pode afirmar que a lei existe e não foi regulamentada; que a norma técnica existe e nenhuma obra do corpus mede conformidade com ela; que o registro existe e é concentrado. **Não pode afirmar** — e a versão anterior desta seção afirmava, o que a revisão interna derrubou — que "a norma técnica pressupõe preservante registrado", nem que "o registro não cobre a calda de boro". Nenhuma das duas coisas foi demonstrada: o texto integral da NBR 17043 não foi lido, e a ficha do Ibama declara que **ainda falta verificar se preservativo registrado para madeira pode ser aplicado em bambu**. A pergunta existe e está aberta; a resposta não está neste corpus.
+**O que a peça pode afirmar, e o que não pode.** Pode afirmar que a lei existe e não foi regulamentada; que a norma técnica existe e nenhuma obra do corpus mede conformidade com ela; que o registro existe e é concentrado. **Não pode afirmar** que "a norma técnica pressupõe preservante registrado", nem que "o registro não cobre a calda de boro". Nenhuma das duas coisas foi demonstrada: o texto integral da NBR 17043 não foi lido, e a ficha do Ibama declara que **ainda falta verificar se preservativo registrado para madeira pode ser aplicado em bambu**. A pergunta existe e está aberta; a resposta não está neste corpus.
 
 A crítica que sobra, e é a que os documentos sustentam, é mais modesta e mais difícil de contestar que a anterior: **o Brasil tem norma, tem lei e tem registro, e as fontes consultadas não demonstram articulação entre os três.** A lei que financiaria e certificaria a cadeia não foi regulamentada — isto está demonstrado, e o setor o disse em audiência pública; a norma técnica de tratamento não tem, no corpus, nenhuma obra que meça conformidade com ela; e o registro do preservante não foi examinado, nas fontes consultadas, para a aplicação em bambu. Quem paga o que as fontes consultadas mostram como desarticulação é quem trata em escala artesanal.
 
-A diferença entre as duas redações é a diferença entre uma tese e uma afirmação sem lastro, e ela fica escrita porque é o defeito que esta seção já cometeu duas vezes. **"Não há articulação" é afirmação sobre o mundo, e exigiria ter lido os atos que poderiam articular — a NBR em texto integral, a legislação de registro de preservativo, o decreto de regulamentação que pode existir.** **"As fontes consultadas não demonstram articulação" é afirmação sobre o que se leu**, e é a que este corpus sustenta. A primeira é mais forte e não é honesta; a segunda é mais fraca e sustenta a mesma agenda de trabalho, porque aponta exatamente onde procurar: no texto integral da norma, no ato de registro e no decreto.
+A diferença entre as duas redações é a diferença entre uma tese e uma afirmação sem lastro, e ela fica escrita porque decide o que o texto pode sustentar diante de quem o contestar. **"Não há articulação" é afirmação sobre o mundo, e exigiria ter lido os atos que poderiam articular — a NBR em texto integral, a legislação de registro de preservativo, o decreto de regulamentação que pode existir.** **"As fontes consultadas não demonstram articulação" é afirmação sobre o que se leu**, e é a que este corpus sustenta. A primeira é mais forte e não é honesta; a segunda é mais fraca e sustenta a mesma agenda de trabalho, porque aponta exatamente onde procurar: no texto integral da norma, no ato de registro e no decreto.
 
 
-## Parte 6 — O que o conjunto permite concluir
+## Parte 7 — O que o conjunto permite concluir
 
-### 6.1 O que se pode afirmar
+### 7.1 O que se pode afirmar
 
 Com fonte e página. Que a escolha de tratamento se faz por exposição, e que o conjunto tem classificação de exposição, desempenho por classe e custo ambiental estimado, cada um em obra diferente. Que a penetração do preservante no bambu é alta e a retenção é baixa, no mesmo ensaio {{[1], pp. 2, 3 e 7}}. Que o boro lixivia e que a lixiviação anula a ação fungicida {{[2], pp. 193 e 202}}. Que cerca de 93% do impacto estimado da produção artesanal no Acre é toxicidade carcinogênica humana, e que o resíduo contaminado responde por 91% do mesmo impacto total, não por 91% daquele percentual {{[3], pp. 6 e 7}}. Que 25% da matéria-prima se perde no tratamento e que a vara descartada entra a 0,13 kg por kg de produto tratado {{[3], p. 7}}. Que a única medição de durabilidade em campo com prazo é a de Rusch e colaboradores, com CCB em *D. asper* no Rio Grande do Sul, e que o restante do conjunto não mede durabilidade em serviço {{[2], p. 254}}; {{[7], p. 95}}. Que existem norma brasileira e norma indiana de tratamento de bambu — ABNT NBR 17043:2023 e IS 9096:2006 —, que a revisão do conjunto não as cobria {{[30], p. 4}}, e que nenhuma foi lida em texto integral aqui {{[44], registro, seção Objetivo}}; {{[45], registro}}.
 
@@ -332,11 +389,11 @@ E que o custo ambiental do tratamento está estimado para um sistema produtivo, 
 
 E que o arcabouço legal do bambu existe em três camadas, e que as fontes consultadas não demonstram articulação entre elas. A **lei** existe — a Lei 12.484/2011 criou, no art. 4º, III, o instrumento de certificação de origem e qualidade — e não constava regulamentada em dezembro de 2025, data das fontes {{[48], art. 4º, inciso III}}; a **norma técnica** existe e não tem verificação de conformidade no campo {{[44], registro}}; o **registro federal do preservante** existe, é de 2024 e está concentrado em inseticidas e fungicidas industriais {{[53], p. 1}}. E que paira sobre a cadeia uma disputa interpretativa sobre o enquadramento do bambu como espécie invasora, que o setor associa ao não reconhecimento de crédito de carbono para floresta de bambu — relatada em audiência pública, não resolvida {{[50], p. 4}}.
 
-### 6.2 O que não se pode afirmar
+### 7.2 O que não se pode afirmar
 
 Que existe o melhor tratamento, porque nenhuma obra do conjunto converte classe de ensaio em vida útil por situação de uso. Que a avaliação de ciclo de vida do Acre provou contaminação de solo ou de água, porque ela estimou potencial de impacto por modelo de caracterização. Que o tratamento químico nunca se justifica, porque o conjunto não tem ensaio de campo que permita dizer isso de qualquer produto, e a própria estimativa disponível é de um sistema, não de uma classe de produtos. Que o creosoto é adequado, porque a verificação associada a ele é a aparência. Que existe limite normativo brasileiro de lixiviado de madeira tratada, porque no conjunto não existe. E que todo pequeno produtor aplica sem controle, porque o conjunto documenta o risco da operação rural e não a prática de cada grupo.
 
-### 6.3 As lacunas, nomeadas
+### 7.3 As lacunas, nomeadas
 
 Primeira, durabilidade em serviço de bambu tratado fora do ensaio de Rusch e colaboradores. O campo de cinco anos com CCB em *D. asper* existe, e o que falta é o mesmo prazo e o mesmo desenho para os outros preservantes e para as outras espécies: nenhuma outra obra do conjunto mede com prazo.
 
@@ -354,7 +411,7 @@ Sétima, relação entre composição do colmo e tratabilidade ao longo da vida 
 
 Oitava, e é a que mais custa a quem trabalha com bambu, a conversão de classe de ensaio em vida útil por situação de uso. Nenhuma obra do conjunto diz quantos anos dura, sob cobertura, uma peça que atingiu classe I no EN 113. Nem o ensaio de Rusch converte: ele mede cinco anos de deterioração sob uma condição de exposição declarada, e não estima vida útil para outra.
 
-## Parte 7 — Glossário
+## Parte 8 — Glossário
 
 Esta parte existe para quem chega sem química, sem direito e sem tempo. Ela explica, em ordem, os elementos e os produtos que o texto nomeia, cada número de concentração traduzido em algo visível, as normas que aparecem no corpo do documento, e as siglas que o leitor vai encontrar em qualquer laudo. Quem já conhece a matéria pode usar a parte como conferência: cada item diz de onde vem e o que não resolve.
 
@@ -362,11 +419,11 @@ Antes do conteúdo, dois avisos de método, porque eles valem para todas as cont
 
 O primeiro é que **norma não é a mesma coisa que medição**. Uma norma fixa um limite; um estudo mede uma concentração. Comparar as duas exige que as duas estejam na mesma matriz, isto é, no mesmo material: água com água, solo com solo, resíduo com resíduo. Quase toda confusão que este glossário tenta desfazer nasce de uma comparação entre matrizes diferentes.
 
-O segundo é que **o texto inteiro desta parte tem fonte**. Os elementos vêm das fichas da frente, as normas vêm da rodada A, B e C, que custodiou o texto integral de nove instrumentos, e as contas foram refeitas em máquina antes de entrar. O que não tem fonte aparece marcado como não disponível, e não aparece inventado.
+O segundo é que **o texto inteiro desta parte tem fonte**. Os elementos vêm das fichas da frente, as normas vêm do texto integral de nove instrumentos custodiados, e as contas foram refeitas em máquina antes de entrar no texto. O que não tem fonte aparece marcado como não disponível, e não aparece inventado.
 
 O terceiro aviso é sobre o que é pago. Esta pesquisa trabalha apenas com material de acesso público, e a aquisição por via monetária está suspensa. Um instrumento que só existe atrás de paywall entra por resumo, com a natureza da fonte declarada na ficha e repetida aqui. É o caso da NBR 16143:2024, cujo texto integral não foi adquirido. A citação pelo resumo é uma escolha de método, e a escolha fica escrita para que o leitor saiba o que está lendo.
 
-### 7.1 Os elementos e os produtos químicos
+### 8.1 Os elementos e os produtos químicos
 
 #### Boro
 
@@ -402,7 +459,7 @@ O arsênio é o elemento que este texto trata como alerta, e não como alternati
 
 O que ele causa no ambiente está medido em três estudos, todos de madeira. Mourão de CCA enterrado elevou o arsênio do solo em 129,2% e ficou 32,3% acima do valor máximo de investigação agrícola da CONAMA 420/2009, com perda de 55,0% do arsênio da madeira em 880 dias de campo {{[19], pp. 7 e 8}}. Cinza de madeira tratada com CCA, lixiviada com água ultrapura, entregou 59,45 mg/L de arsênio {{[20], p. 43}}. E resíduo de madeira tratada com CCA e retratada com boro e flúor liberou fluoreto entre 24 e 27 mg/L no ensaio de solubilização, contra a referência de 1,5 mg/L desse ensaio {{[21], p. 2}}.
 
-Os valores de referência, para que a comparação seja possível. Em **água doce de classe 1**, 0,01 mg/L de arsênio total {{[24], p. 7}} — e essa é a régua que esta peça usa, porque é a única de água que o conjunto custodia para o arsênio. Em lançamento, 0,5 mg/L {{[34], p. 4}}. **Água de consumo não é usada como régua aqui**, e a distinção importa: o padrão de potabilidade é de outra norma, que esta frente não custodiou, e citar a CONAMA 357 como se fosse padrão de água de consumo seria trocar a régua pelo número. Em solo, 15 mg/kg de referência, 35 de prevenção, 55 de investigação agrícola e 150 de investigação industrial {{[35], Anexo II, p. 14}}.
+Os valores de referência, para que a comparação seja possível. Em **água doce de classe 1**, 0,01 mg/L de arsênio total {{[24], p. 7}} — e essa é a régua que esta peça usa, porque é a única de água que o conjunto custodia para o arsênio. Em lançamento, 0,5 mg/L {{[34], p. 4}}. **Água de consumo não é usada como régua aqui**, e a distinção importa: o padrão de potabilidade é de outra norma, que esta pesquisa não custodiou, e citar a CONAMA 357 como se fosse padrão de água de consumo seria trocar a régua pelo número. Em solo, 15 mg/kg de referência, 35 de prevenção, 55 de investigação agrícola e 150 de investigação industrial {{[35], Anexo II, p. 14}}.
 
 Uma precisão de honestidade, e ela vale para toda a parte 4 do documento. Aqueles três estudos medem **madeira**, não bambu. A transposição é analogia declarada, e o que os números autorizam é o alerta sobre o resíduo, não a sentença sobre o bambu.
 
@@ -410,7 +467,7 @@ Uma precisão de honestidade, e ela vale para toda a parte 4 do documento. Aquel
 
 O cromo é o terceiro componente do CCA, e ele tem duas caras que a norma separa e a leitura apressada junta. O **cromo trivalente** é nutriente e aparece em suplemento; o **cromo hexavalente** é cancerígeno por inalação. A literatura técnica mede cromo total, e o total soma as duas formas.
 
-Aqui está o erro de leitura mais comum desta frente. A CONAMA 357 fixa **cromo total** em 0,05 mg/L para água doce de classe 1 {{[24], p. 7}}. A CONAMA 430 fixa **cromo hexavalente** em 0,1 mg/L e **trivalente** em 1,0 mg/L no lançamento {{[34], p. 4}}. Comparar o cromo total de um estudo com o valor de hexavalente da 430 mistura duas grandezas, e o resultado pode errar por uma ordem de grandeza para qualquer lado.
+Aqui está o erro de leitura mais comum neste assunto. A CONAMA 357 fixa **cromo total** em 0,05 mg/L para água doce de classe 1 {{[24], p. 7}}. A CONAMA 430 fixa **cromo hexavalente** em 0,1 mg/L e **trivalente** em 1,0 mg/L no lançamento {{[34], p. 4}}. Comparar o cromo total de um estudo com o valor de hexavalente da 430 mistura duas grandezas, e o resultado pode errar por uma ordem de grandeza para qualquer lado.
 
 Em solo, o valor de prevenção é 75 mg/kg e o de investigação agrícola, 300 mg/kg {{[35], Anexo II, p. 14}}. O lixiviado de cinza de CCA medido por Scussel entregou 54,28 mg/L de cromo {{[20], p. 43}}.
 
@@ -438,7 +495,7 @@ Liese registrou o motivo do abandono, com o manuseio desagradável e os efeitos 
 
 **DOT** é o octaborato dissódico tetrahidratado, a forma de boro mais usada em tratamento por imersão. A tese de Gauss mediu 2,2 kg/m³ em varas roliças por imersão {{[2], pp. 111 e 120}} e cerca de 15 a 22 kg/m³ em tiras por vácuo-pressão {{[2], p. 89}}.
 
-### 7.2 A conta que traduz concentração em coisa visível
+### 8.2 A conta que traduz concentração em coisa visível
 
 Uma piscina olímpica tem 50 metros de comprimento, 25 de largura e 2 de profundidade, o que dá 2.500 metros cúbicos, ou **2.500.000 litros**. Um balde comum de construção tem 20 litros, então a piscina inteira equivale a **125.000 baldes**.
 
@@ -448,7 +505,7 @@ A conta que interessa é **quanto de um lixiviado bastaria para levar a piscina 
 
 **Cromo, 54,28 mg/L, contra 0,05 mg/L de cromo total em água doce de classe 1.** A concentração é 1.086 vezes o limite. **2.303 litros**, pouco mais de dois mil litros, levariam a piscina inteira ao limite, e um balde de 20 litros exigiria **21.712 litros de volume final**, ou **21.692 litros de água limpa** — quase nove caixas d'água de 2.500 litros, e menos de 1% do volume da piscina.
 
-**Fluoreto, 27 mg/L, contra 1,5 mg/L — e são duas réguas diferentes, o que a leitura importa distinguir.** O valor de 1,5 mg/L é a referência do ensaio de **solubilização** (NBR 10006), e ultrapassá-la classifica o resíduo como **não inerte** (classe II A), não como perigoso. No mesmo estudo, o fluoreto no ensaio de **lixiviação** (NBR 10005), cuja referência é 150 mg/L, ficou abaixo dela, e a classificação de periculosidade do resíduo decorreu dos resultados de **arsênio** {{[21], p. 2}}. Dizer "perigoso" a partir desse número seria trocar a norma de ensaio e a classe de resíduo — e é o que esta seção já fez em versão anterior. O que o número sustenta, e basta para o argumento, é que **o extrato de solubilização de resíduo de madeira preservada carrega fluoreto 18 vezes acima da referência que define resíduo não inerte**, e que essa é a régua que a própria obra aplicou.
+**Fluoreto, 27 mg/L, contra 1,5 mg/L — e são duas réguas diferentes, o que a leitura importa distinguir.** O valor de 1,5 mg/L é a referência do ensaio de **solubilização** (NBR 10006), e ultrapassá-la classifica o resíduo como **não inerte** (classe II A), não como perigoso. No mesmo estudo, o fluoreto no ensaio de **lixiviação** (NBR 10005), cuja referência é 150 mg/L, ficou abaixo dela, e a classificação de periculosidade do resíduo decorreu dos resultados de **arsênio** {{[21], p. 2}}. Dizer "perigoso" a partir desse número seria trocar a norma de ensaio e a classe de resíduo — e é o erro que a leitura apressada do número produz. O que o número sustenta, e basta para o argumento, é que **o extrato de solubilização de resíduo de madeira preservada carrega fluoreto 18 vezes acima da referência que define resíduo não inerte**, e que essa é a régua que a própria obra aplicou.
 
 **Cobre, 1,0 mg/L de padrão de lançamento, contra 0,009 mg/L de água doce de classe 1.** A distância entre as duas réguas é de 111 vezes. Um litro de efluente no limite de lançamento precisa chegar a **111 litros de volume final** para atingir o limite de classe — ou seja, **110 litros de água limpa** acrescentados a ele. Um balde de 20 litros precisa chegar a **2.222 litros**, o que exige **2.202 litros de água limpa**, ou 110 baldes de água para cada balde de efluente. A diferença entre volume final e água acrescentada é de menos de 1%, e fica escrita porque somar as duas coisas é o erro mais fácil de cometer nesta conta.
 
@@ -460,7 +517,7 @@ A conta que interessa é **quanto de um lixiviado bastaria para levar a piscina 
 
 E há uma razão normativa, além da física, para que a conta fique onde está. **Diluir não é procedimento de descarte nem de desclassificação de resíduo.** O art. 9º da Resolução CONAMA 430/2011 veda a diluição de efluente com água de melhor qualidade como forma de adequá-lo ao lançamento, e a classificação de resíduo se faz por ensaio de lixiviação e solubilização, não por cálculo de diluição. As contas desta seção são **instrumento pedagógico de compreensão de concentração** — servem para mostrar quanta água seria preciso para que aquele extrato deixasse de ser o que é —, e não procedimento autorizado para descartar ou descontaminar nada. Quem ler 420 litros como receita de descarte leu o contrário do que a seção diz.
 
-### 7.3 As normas que aparecem no documento
+### 8.3 As normas que aparecem no documento
 
 Cada item diz o que a norma é, quem editou, quando, o que mede, para que serve e o que não resolve.
 
@@ -468,7 +525,7 @@ Cada item diz o que a norma é, quem editou, quando, o que mede, para que serve 
 
 **CONAMA 430/2011.** Resolução do Conama de 13 de maio de 2011, que altera e complementa a 357 e passa a reger o lançamento de efluente em corpo receptor. Fixa arsênio total 0,5 mg/L, boro total 5,0 mg/L (com a ressalva de não se aplicar a águas salinas), cobre dissolvido 1,0 mg/L, cromo hexavalente 0,1 mg/L, cromo trivalente 1,0 mg/L e fluoreto total 10,0 mg/L {{[34], pp. 4 e 5}}. **Serve** para dizer o que pode sair pelo cano. **Não resolve** descarte em solo, em pátio ou em compostagem.
 
-**Nota de vigência.** Em setembro de 2026 o CONAMA aprovou uma resolução destinada a **substituir a 430/2011**, segundo notícia do Ministério do Meio Ambiente de 11/09/2026, atualizada em 26/10/2026. A publicação definitiva no Diário Oficial e a entrada em vigor **não foram confirmadas** nesta frente, e por isso o texto continua aplicando a 430/2011 e **não atribui à resolução nova nenhum requisito** — nem limite, nem prazo. O que fica registrado é o fato da aprovação e a pendência de confirmação.
+**Nota de vigência.** Em setembro de 2026 o CONAMA aprovou uma resolução destinada a **substituir a 430/2011**, segundo notícia do Ministério do Meio Ambiente de 11/09/2026, atualizada em 26/10/2026. A publicação definitiva no Diário Oficial e a entrada em vigor **não foram confirmadas** nesta pesquisa, e por isso o texto continua aplicando a 430/2011 e **não atribui à resolução nova nenhum requisito** — nem limite, nem prazo. O que fica registrado é o fato da aprovação e a pendência de confirmação.
 
 **CONAMA 420/2009.** Resolução do Conama de 28 de dezembro de 2009, publicada no Diário Oficial de 30/12/2009. Fixa os valores orientadores de qualidade do solo em três degraus: referência de qualidade, prevenção e investigação, este último separado por cenário de uso, agrícola, residencial e industrial {{[35], Anexo II, p. 14}}. **Serve** para dizer se um solo está contaminado. **Não resolve** lixiviado líquido, e não dá valor de solo para boro.
 
@@ -492,7 +549,7 @@ Cada item diz o que a norma é, quem editou, quando, o que mede, para que serve 
 
 **Diretrizes da OMS para água de consumo.** Documentos de referência da Organização Mundial da Saúde, que fixam valores de água potável, como 2,4 mg/L para boro e 2 mg/L para cobre. **Serve** para água de consumo. **Não resolve** lixiviado de madeira tratada, que é matriz diferente.
 
-### 7.4 Siglas e ofícios
+### 8.4 Siglas e ofícios
 
 **ACV** é avaliação de ciclo de vida, método que estima impacto ambiental de um produto somando as etapas da cadeia. Quando o texto diz que 93% do impacto estimado é toxicidade carcinogênica, está falando de um indicador de modelo, não de medição de contaminação.
 
@@ -508,7 +565,7 @@ Cada item diz o que a norma é, quem editou, quando, o que mede, para que serve 
 
 **ReCiPe 2016**, **SimaPro** e **Ecoinvent** são, respectivamente, um método de avaliação de impacto, um software e uma base de dados de inventário, todos usados em análise de ciclo de vida.
 
-### 7.5 O que o glossário não explica, e por que
+### 8.5 O que o glossário não explica, e por que
 
 Três coisas ficaram fora, e o leitor merece saber.
 
@@ -589,13 +646,13 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [33] MINISTRY OF ECOLOGY AND ENVIRONMENT (China). *Inspeção dos salares da bacia de Qaidam*. 2023. Documento oficial de fiscalização em HTML. **Limite da fonte:** Inspeção de água e salmoura por produto licenciado. A ausência da palavra boro no corpo é ausência de enquadramento, não atestado de ausência de impacto. Fonte custodiada: `MEE_2023_12_01_Qaidam_salares_inspecao.html`. Ficha: `fichas-normas/ficha-mee-2023-qaidam-salares-inspecao.md`.
 
-[34] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 430, de 13 de maio de 2011*. Dispõe sobre condições e padrões de lançamento de efluentes e altera a Resolução 357/2005. **Limite da fonte:** Padrão de lançamento em corpo receptor. Não fixa lixiviado de produto, e o valor de boro não se aplica a água salina. **Vigência:** em setembro de 2026 o CONAMA aprovou resolução destinada a substituí-la (notícia do MMA de 11/09/2026, atualizada em 26/10/2026); a publicação definitiva não foi confirmada nesta frente, e o texto continua aplicando esta resolução sem atribuir requisitos à nova. Fonte custodiada: `BR_CONAMA_430_2011_Efluentes.pdf`. Ficha: `fichas-normas/ficha-conama-430-2011-lancamento-efluentes.md`.
+[34] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 430, de 13 de maio de 2011*. Dispõe sobre condições e padrões de lançamento de efluentes e altera a Resolução 357/2005. **Limite da fonte:** Padrão de lançamento em corpo receptor. Não fixa lixiviado de produto, e o valor de boro não se aplica a água salina. **Vigência:** em setembro de 2026 o CONAMA aprovou resolução destinada a substituí-la (notícia do MMA de 11/09/2026, atualizada em 26/10/2026); a publicação definitiva não foi confirmada nesta pesquisa, e o texto continua aplicando esta resolução sem atribuir requisitos à nova. Fonte custodiada: `BR_CONAMA_430_2011_Efluentes.pdf`. Ficha: `fichas-normas/ficha-conama-430-2011-lancamento-efluentes.md`.
 
 [35] CONSELHO NACIONAL DO MEIO AMBIENTE. *Resolução nº 420, de 28 de dezembro de 2009*. DOU nº 249, de 30/12/2009, p. 81-84. Valores orientadores de qualidade do solo; Anexo II com arsênio, cobre e cromo por cenário, e boro apenas em água subterrânea. **Limite da fonte:** fixa valor de solo e de água subterrânea. Não fixa lixiviado líquido nem classifica resíduo. Fonte custodiada: `BR_CONAMA_420_2009_Solo.pdf`; Anexo II lido por OCR a 300 dpi.') Ficha: `fichas-normas/ficha-conama-420-2009-valores-solo.md`.
 
 [36] AGÊNCIA NACIONAL DE MINERAÇÃO. *Sumário Mineral Brasileiro 2026 — Cobre*. Brasília: ANM, 2026. 11 p. Dados de 2025, com base em ANM e no USGS Mineral Commodity Summaries 2026; a produção brasileira foi corrigida em relação ao valor do USGS. **Limite da fonte:** produção de mina contida em concentrado; não mede reserva, capacidade nem comércio.
 
-[37] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS., '*ABNT NBR 10004:2004 — Resíduos sólidos — Classificação*. 71 p. **Limite da fonte:** classifica em classe I, II A e II B por listagem ou por ensaio. Não fixa destinação nem limite de água. **Vigência:** é a edição que os estudos citados usaram. A ABNT publicou a revisão em duas partes em novembro de 2024 — NBR 10004-1:2024, *Requisitos de classificação*, 29 p., e NBR 10004-2:2024, *Sistema Geral de Classificação de Resíduos (SGCR)*, 746 p. —, ambas vigentes {{[46], registro}}; ver a nota de transição na seção 3.3. Fonte custodiada: `ABNT_NBR_10004_2004_suape.pdf`.') Ficha: `fichas-normas/ficha-nbr-10004-2004-classificacao-residuos.md`.
+[37] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS., '*ABNT NBR 10004:2004 — Resíduos sólidos — Classificação*. 71 p. **Limite da fonte:** classifica em classe I, II A e II B por listagem ou por ensaio. Não fixa destinação nem limite de água. **Vigência:** é a edição que os estudos citados usaram. A ABNT publicou a revisão em duas partes em novembro de 2024 — NBR 10004-1:2024, *Requisitos de classificação*, 29 p., e NBR 10004-2:2024, *Sistema Geral de Classificação de Resíduos (SGCR)*, 746 p. —, ambas vigentes {{[46], registro}}; ver a nota de transição na seção 4.3. Fonte custodiada: `ABNT_NBR_10004_2004_suape.pdf`.') Ficha: `fichas-normas/ficha-nbr-10004-2004-classificacao-residuos.md`.
 
 [38] BRASIL. Ministérios da Fazenda, da Saúde e do Interior., '*Portaria Interministerial nº 292, de 28 de abril de 1989*. **Limite da fonte:** cria o registro de indústria, produto e usina; dispensa de registro a experimentação e o uso domissanitário (art. 4º). Não fixa dose nem retenção. Fonte custodiada: `PI_292_1989_socioambiental.pdf`.') Ficha: `fichas-normas/ficha-pi-292-1989-registro-preservativos.md`.
 
@@ -609,22 +666,22 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [43] POLÍCIA FEDERAL. *Anexo I — Lista de Produtos Químicos Controlados* (Lei 10.357/2001; Decreto 4.262/2002), com *IN DG/PF 338/2026*. **Limite da fonte:** define o que exige cadastro na PF. Ausência na lista não é atestado de segurança. Arsenio, cobre, cromo e creosoto não figuram. Fonte custodiada: `PF_listas_produtos_quimicos.pdf`. Ficha: `fichas-normas/ficha-mjsp-204-2022-lista-produtos-controlados.md`.
 
-[44] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 17043:2023 — Varas de bambu para uso estrutural: colheita, tratamento preservativo e classificação pelo diâmetro*. Rio de Janeiro: ABNT, mar. 2023. 10 p. **Limite da fonte:** existência, objeto, vigência e referências normativas confirmados no catálogo público; **o texto integral não foi lido nesta frente**, e nenhum requisito de retenção é atribuído a ela aqui. Ficha: `fichas-normas/ficha-nbr-17043-2023-tratamento-varas-bambu.md`.
+[44] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 17043:2023 — Varas de bambu para uso estrutural: colheita, tratamento preservativo e classificação pelo diâmetro*. Rio de Janeiro: ABNT, mar. 2023. 10 p. **Limite da fonte:** existência, objeto, vigência e referências normativas confirmados no catálogo público; **o texto integral não foi lido nesta pesquisa**, e nenhum requisito de retenção é atribuído a ela aqui. Ficha: `fichas-normas/ficha-nbr-17043-2023-tratamento-varas-bambu.md`.
 
 [45] BUREAU OF INDIAN STANDARDS. *IS 9096:2006 — Preservation of Bamboo for Structural Purposes: Code of Practice*. New Delhi: BIS, 2006 (reafirmada). **Limite da fonte:** texto custodiado; é norma indiana, e não se aplica ao Brasil. Fonte custodiada: `IS_9096_2006_preservation_bamboo.pdf`. Ficha: `fichas-normas/ficha-is-9096-2006-preservacao-bambu.md`.
 
-[46] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 10004-1:2024 — Resíduos sólidos: classificação. Parte 1: requisitos de classificação* (29 p.) e *ABNT NBR 10004-2:2024 — Parte 2: Sistema Geral de Classificação de Resíduos (SGCR)* (746 p.). Rio de Janeiro: ABNT, nov. 2024. **Limite da fonte:** vigência e escopo confirmados no catálogo público; texto integral não lido. **Transição:** a CETESB fixou por decisão de diretoria de novembro de 2025 o uso da edição de 2004 até 31/12/2026 e a adoção da edição de 2024 a partir de 01/01/2027, salvo procedimentos específicos — ato confirmado por fonte secundária, **não custodiado** nesta frente, porque o sítio da companhia responde 403 a acesso automatizado. Ficha: `fichas-normas/ficha-nbr-10004-2024-classificacao-residuos.md`.
+[46] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 10004-1:2024 — Resíduos sólidos: classificação. Parte 1: requisitos de classificação* (29 p.) e *ABNT NBR 10004-2:2024 — Parte 2: Sistema Geral de Classificação de Resíduos (SGCR)* (746 p.). Rio de Janeiro: ABNT, nov. 2024. **Limite da fonte:** vigência e escopo confirmados no catálogo público; texto integral não lido. **Transição:** a CETESB fixou por decisão de diretoria de novembro de 2025 o uso da edição de 2004 até 31/12/2026 e a adoção da edição de 2024 a partir de 01/01/2027, salvo procedimentos específicos — ato confirmado por fonte secundária, **não custodiado** nesta pesquisa, porque o sítio da companhia responde 403 a acesso automatizado. Ficha: `fichas-normas/ficha-nbr-10004-2024-classificacao-residuos.md`.
 
 [47] BRASIL. MINISTÉRIO DA SAÚDE. *Portaria GM/MS nº 888, de 4 de maio de 2021 — Procedimentos de controle e de vigilância da qualidade da água para consumo humano e seu padrão de potabilidade*. Anexo 9. **Limite da fonte:** é o padrão brasileiro de potabilidade, e não de lançamento nem de classificação de resíduo; usado aqui para dar régua nacional onde o texto antes só citava a OMS. Ficha: `fichas-normas/ficha-portaria-888-2021-potabilidade.md`.
 
 
-[48] BRASIL. *Lei nº 12.484, de 8 de setembro de 2011 — Dispõe sobre a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu e dá outras providências*. Presidência da República, Casa Civil. **Limite da fonte:** a lei define diretrizes, instrumentos e competências; **não fixa requisito técnico de tratamento**, e não constava regulamentada por decreto até dezembro de 2025, data das fontes consultadas; esta frente não localizou decreto posterior. Instrumentos do art. 4º: crédito rural favorecido, assistência técnica e certificação de origem e de qualidade. Fonte custodiada: `Lei_12484_2011_politica_bambu.htm`. Ficha: `fichas-normas/ficha-lei-12484-2011-politica-nacional-bambu.md`.
+[48] BRASIL. *Lei nº 12.484, de 8 de setembro de 2011 — Dispõe sobre a Política Nacional de Incentivo ao Manejo Sustentado e ao Cultivo do Bambu e dá outras providências*. Presidência da República, Casa Civil. **Limite da fonte:** a lei define diretrizes, instrumentos e competências; **não fixa requisito técnico de tratamento**, e não constava regulamentada por decreto até dezembro de 2025, data das fontes consultadas; esta pesquisa não localizou decreto posterior. Instrumentos do art. 4º: crédito rural favorecido, assistência técnica e certificação de origem e de qualidade. Fonte custodiada: `Lei_12484_2011_politica_bambu.htm`. Ficha: `fichas-normas/ficha-lei-12484-2011-politica-nacional-bambu.md`.
 
 [49] CÂMARA DOS DEPUTADOS. AGÊNCIA CÂMARA. *Comissão de Agricultura da Câmara cobra regulamentação de lei sobre cultivo sustentável de bambu*. Brasília, 18 dez. 2025. **Limite da fonte:** reportagem oficial sobre audiência pública de 16/12/2025 (Requerimento 243/2025, dep. Giovani Cherini); resume falas e não as transcreve. **Localização por seção da reportagem**, que não tem paginação: *Crédito rural* e *Pesquisa e inovação*. Fonte custodiada: `camara_1234751_cobra_regulamentacao.html`. **Divergência com [50]:** esta reportagem registra cerca de R$ 44 milhões nos editais do MCTI em 2024–2025; as notas taquigráficas [50] registram 42 projetos e R$ 304 milhões para os mesmos editais. As duas fontes são oficiais e não batem; a peça registra a divergência e não usa nenhum dos dois números como base de argumento. Ficha: `fichas-normas/ficha-audiencia-camara-2025-regulamentacao-bambu.md`.
 
 [50] CÂMARA DOS DEPUTADOS. *Notas taquigráficas — Audiência pública sobre a regulamentação da Lei 12.484/2011*, Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, 16 dez. 2025, 23 p., registro oficial sem redação final. **Limite da fonte:** transcrição não revisada de falas; atribuições de fala sujeitas a correção da redação final. **Divergência registrada entre fontes oficiais:** as notas (p. 17) registram 42 projetos e R$ 304 milhões nos editais do MCTI em 2024–2025; a reportagem [49] registra cerca de R$ 44 milhões para os mesmos editais. A peça não escolhe entre os dois números nem os usa como base de argumento. A transcrição grafa «Resolução do Conama nº 237, de 2017»; a resolução é de 1997, e o ato não foi custodiado. Fonte custodiada: `camara_escriba_audiencia_20251216.pdf`.
 
-[51] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 16828-1:2020 — Estruturas de bambu. Parte 1: Projeto*. Rio de Janeiro: ABNT, dez. 2020 (confirmada em jan. 2025). 31 p. **Limite da fonte:** status, edição, páginas e objeto confirmados em catálogo público; **texto integral não lido nesta frente**, e nenhuma exigência de tratamento é atribuída a ela aqui. Objeto declarado inclui durabilidade. Fonte custodiada: `buscanormas_NBR16828-1.html`.
+[51] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 16828-1:2020 — Estruturas de bambu. Parte 1: Projeto*. Rio de Janeiro: ABNT, dez. 2020 (confirmada em jan. 2025). 31 p. **Limite da fonte:** status, edição, páginas e objeto confirmados em catálogo público; **texto integral não lido nesta pesquisa**, e nenhuma exigência de tratamento é atribuída a ela aqui. Objeto declarado inclui durabilidade. Fonte custodiada: `buscanormas_NBR16828-1.html`.
 
 [52] ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. *ABNT NBR 16828-2:2020 — Estruturas de bambu. Parte 2: Determinação das propriedades físicas e mecânicas do bambu*. Rio de Janeiro: ABNT, dez. 2020 (confirmada em jan. 2025). 17 p. **Limite da fonte:** idem — catálogo apenas, texto integral não lido. Fonte custodiada: `buscanormas_NBR16828-2.html`.
 
@@ -633,4 +690,12 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 ## Nota de autoria, assistência e responsabilidade
 
-Texto de Fabio F. Resck, com assistência de agente de IA na leitura das obras, na conferência de cada número e de cada página contra a fonte custodiada e na composição do quadro técnico que acompanha este documento. A tese, a seleção do que entra e a decisão sobre o que se afirma são do autor. A responsabilidade pela versão publicada permanece com o autor. Estado documental: em revisão, sem homologação. Nenhuma ficha do conjunto está homologada. Esta pesquisa trabalha apenas com material de acesso público; aquisição por via monetária está suspensa, e o que só existe atrás de paywall é citado pelo resumo, com a natureza da fonte declarada no lugar.
+Texto de Fabio F. Resck. A pergunta, a trajetória relatada na Parte 2, a tese, a seleção do que entra e a decisão sobre o que se afirma são do autor. A assistência de agente de IA se deu na leitura das obras, na conferência de cada número e de cada página contra a fonte custodiada e na composição do quadro técnico que acompanha o documento; o texto foi composto pelo autor, que responde pela versão publicada.
+
+**Sobre a Parte 2.** O relato de obra é do autor e está declarado como relato, não como ensaio: não há, nesta pesquisa, corpo de prova, medição de retenção nem ensaio biológico de peça autoral. O que a experiência demonstra é que a atividade foi realizada nas condições descritas; não demonstra desempenho generalizável. Onde a prática e a literatura divergem, o texto diz qual das duas sustenta o quê.
+
+**Sobre as fontes.** Cada número citado foi conferido contra a obra, com página ou localização por seção, artigo ou registro. O que não pôde ser lido em texto integral aparece declarado como tal, e não é usado para atribuir requisito, prazo ou método a nenhuma norma. Onde duas fontes oficiais divergem, a divergência está registrada e nenhuma das duas é usada como base de argumento.
+
+**Sobre o estado documental.** Este texto está em revisão documental e não homologado. Nenhuma de suas fichas de apoio está homologada, e a leitura final de coerência é do autor.
+
+**O que o texto não é.** Não é parecer jurídico, minuta de regulamentação, revisão sistemática com protocolo nem pedido de homologação. É estado da arte com tese autoral, dirigido a leitor instruído não especialista, e a Parte 8 existe para que ele possa ler sem formação em química.
