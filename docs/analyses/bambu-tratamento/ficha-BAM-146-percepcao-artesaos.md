@@ -1,5 +1,5 @@
 ---
-schema: ACERVO_FICHA_R1
+schema: ACERVO_FICHA_R4
 tipo_documental: ficha-academica
 titulo: "Mwanja et al. 2023: inquérito de percepção com 186 artesãos de Uganda sobre métodos de preservação do bambu"
 titulo_original: "Perception of artisans towards bamboo preservation for improved product durability in Uganda"
@@ -11,8 +11,8 @@ identificador: "10.1016/j.bamboo.2023.100020"
 paginas: "7 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
+versao: 2
+data_revisao: 2026-12-11
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -22,6 +22,7 @@ pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tec
 hash_sha256: "067c191047d7a12f3d81e109f83f7dd0573b58488d0b45b86fbea333ccb50ce1"
 hash_verificado_em: "2026-12-08"
 extracao: "/tmp/lote_tratamento/lote3/pacotes/BAM-146-percepcao-artesaos/FONTE.md"
+revisao_R4: "N1 e N2 em 2026-12-11 — números reconferidos contra PDF custodiado, tabela e página 3 lidas na imagem renderizada; ver seção Revisão R4"
 extracao_sha256: "824574aba61bfcd0f0fe772ddd5093c7924791fc95ce12cf38f356f1a97bd4a3"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
 ---
@@ -131,7 +132,7 @@ O que o modelo sustenta é outra coisa: atitude e norma subjetiva explicam a int
 - **59%**: artesãos que coletam bambu em reservas florestais do governo; **17%** produzem na própria fazenda; **24%** compram (PDF p. 3)
 - **86%**: artesãos cientes da necessidade de preservar o bambu (PDF p. 1, p. 3)
 - **67,4%**: artesãos que preservavam os colmos de bambu (PDF p. 1, p. 3)
-- **30%**: artesãos que secavam ao ar por três dias antes de preservar (PDF p. 3)
+- **30%**: artesãos que secavam ao ar por três dias antes de preservar (PDF p. 3) — conferido na imagem
 - **7,4%**: artesãos que usavam cura do touceiro (PDF p. 3)
 - **63%**: artesãos que furam o diafragma dos nós, entre os que preservam (PDF p. 3)
 - **17%**: lixiviação em água; **14%**: defumação; **31%**: imersão em sal bruto de lago; **20%**: soluções de ácido bórico e bórax; **16%**: aplicação superficial; **1%**: tratamento por pressão com CCA (PDF p. 1, p. 4)
@@ -182,6 +183,46 @@ As figuras 1 a 5 não têm valores legíveis na extração, apenas legendas; os 
 A extração imprime "Oldenia alpina" como nome do bambu de altitude. O nome não corresponde ao gênero comumente aceito para essa espécie, e fica registrado como está impresso, sem correção. Dois trechos do corpo repetem palavras com hifenização de quebra de linha, "dinatriumte-traborat" e "pres-sure", mantidos assim nas citações por regra de transcrição.
 
 O artigo não quantifica nenhuma barreira relatada. A ficha pediria percentual de custo, odor, tempo ou treinamento como problema e não pode entregar, porque a obra não mede isso. Odor não é mencionado no texto. Assistência técnica não é mencionada no texto.
+
+## Revisão R4 — N1 e N2 (2026-12-11)
+
+Esta seção registra a revisão de nível 1 e o nível 2 visual, feitos contra o **PDF custodiado**, e não contra a extração. Os números foram procurados página a página no texto nativo; as tabelas e a página de perfil foram lidas na **imagem renderizada** da página.
+
+### N1 — os dez itens obrigatórios
+
+| Item | Situação |
+|---|---|
+| Identidade bibliográfica | **Confirmada no PDF.** *Advances in Bamboo Science* 3 (2023) 100020; recebido 18/11/2022, revisado 28/03/2023, aceito 28/03/2023; DOI `10.1016/j.bamboo.2023.100020` impresso na p. 1. |
+| Autoria | **Confirmada.** Mwanja, Ishengoma, Terziev, Banana, Kalanzi, com quatro instituições impressas: Sokoine (Tanzânia), NFRRI (Uganda), SLU (Suécia), Makerere (Uganda). |
+| Natureza documental | **Artigo de revista, estudo de percepção.** Não é ensaio de eficácia, e a ficha diz isso na primeira seção. |
+| Fonte integral e hash | **Conferida.** `067c191047d7a12f…`, 2.965.945 bytes, 7 páginas — igual ao declarado. |
+| Páginas citadas | **Conferidas uma a uma no texto nativo**; as das páginas 3 e 5 também na imagem. Nenhuma página errada encontrada. |
+| Método ou base documental | **Confirmado.** 186 respondentes, seleção por Krejcie e Morgan (1970), três zonas agroecológicas, questionário semiestruturado, Likert de 5 pontos, dois grupos focais, SPSS 16, regressão logística ordinal. |
+| Resultado / proposta / interpretação | **Separados.** O que a obra mede é percepção declarada e intenção; o que ela recomenda fica dito como recomendação dos autores, não como achado. |
+| Limitações | **Declaradas pelos autores na p. 6** e repetidas na ficha: desenho transversal, intenção em vez de prática observada, construtos não medidos. |
+| Direitos de uso | **Confirmados no rodapé impresso da p. 1:** `2773-1391/© 2023 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/)`. É **CC BY-NC-ND 4.0** — citação, cópia literal e redistribuição sem adaptação, com atribuição, vedado uso comercial e vedada obra derivada. |
+| Números não conferidos | **Zero.** Cada linha da seção 4 foi procurada no PDF e nenhuma divergiu do declarado. |
+
+### N2 visual — o que foi olhado na imagem
+
+- **Página 5:** Figura 5 completa — a legenda com os seis métodos e a tabela de categorias de duração (`<1 year`, `>1–<2`, `>2–<4`, `>4 years`) — e as duas frases de receita. As duas conferem palavra por palavra.
+- **Página 3:** perfil da amostra, origem do bambu e pré-tratamento. Todos os números conferem.
+- **Página 6:** Tabela 1 (atitude 2,265 / Wald 20,644 / p 0,000; norma subjetiva 1,207 / 7,166 / 0,007; controle 0,331 / 1,843 / 0,175) e a nota de rodapé `* Significant at 5% p ≤ .005`.
+- **Não revisado visualmente:** Figuras 1 a 4 (mapa, gráficos de origem e de métodos). A ficha não depende delas, e isso fica declarado.
+
+### Correções e acréscimos que a revisão trouxe
+
+1. **Nenhum número da ficha mudou.** Os quatro blocos conferidos contra o PDF — perfil da amostra, origem do bambu, pré-tratamento e as duas receitas — batem valor a valor. O que a revisão acrescenta é **o caminho**: os números da p. 3 e da p. 5 passam a estar declarados como lidos na **imagem renderizada**, não só no texto extraído, e a Tabela 1 da p. 6 entra na ficha com os três coeficientes, os três Wald e os três p-valores explícitos. Antes ela era citada de passagem.
+2. **O nome de espécie.** O impresso é **`Oldenia alpina` (K.Schum)**. O gênero correto para o bambu de altitude de Uganda é *Yushania alpina*; a ficha **não corrige** e registra o impresso, agora com o autor entre parênteses e a menção de que a segunda aparição sai como `O.alpina`, sem espaço. Quem citar a espécie deve usar o nome botânico aceito, não o impresso.
+3. **A nota de rodapé da Tabela 1.** O impresso é `p ≤ .005`, incoerente com o "5%" da mesma linha. A ficha registra **como impresso** e **não** usa esse valor para nenhuma afirmação estatística.
+4. **O intervalo dos coeficientes.** Nenhum valor da Tabela 1 se alterou. O que a leitura visual acrescenta é a confirmação de que os três p-valores impressos são 0,000, 0,007 e 0,175 — e portanto que **só o controle comportamental percebido é não significativo**, que é a única leitura que a ficha faz do modelo.
+
+### O que a revisão R4 NÃO fechou
+
+- **Direitos — resolvido.** CC BY-NC-ND 4.0, lido no rodapé da p. 1. A restrição que sobra é de conteúdo, não de licença: **ND impede obra derivada**, e a peça não reproduz texto desta obra.
+- **O questionário aplicado.** Não é reproduzido no artigo; os itens de Likert que sustentam o modelo não podem ser conferidos.
+- **Os dados brutos.** Declarados confidenciais pelos autores. Nenhuma reanálise é possível.
+- **As Figuras 1 a 4.** Só as legendas foram lidas.
 
 ## Autoria, assistência e responsabilidade
 

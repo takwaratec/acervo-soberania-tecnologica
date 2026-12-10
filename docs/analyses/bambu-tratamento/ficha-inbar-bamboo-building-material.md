@@ -1,5 +1,5 @@
 ---
-schema: ACERVO_FICHA_R1
+schema: ACERVO_FICHA_R4
 tipo_documental: ficha-academica
 titulo: "Bamboo as a building material: o manual do INBAR que trata o resíduo como problema de país"
 titulo_original: "Bamboo as a Building Material"
@@ -12,8 +12,8 @@ identificador: "sem-doi-registrado"
 paginas: "117 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 1
-data_revisao: 2026-12-08
+versao: 2
+data_revisao: 2026-12-11
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -22,6 +22,7 @@ fonte_primaria: "PDF integral custodiado, 117 paginas com camada de texto, SEM p
 fonte_url: "http://bamboo-cane.kfri.res.in/ebooks/Ebook-03.pdf"
 fonte_espelho: "http://naturalhomes.org/img/bamboo-in-construction.pdf"
 pacote_fonte_privado: "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207/03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf"
+localizacao_verificada_em: "2026-12-11 — a cópia existe, com o hash declarado, em /Users/fabiotakwara/.hermes/cache/scratch/tratamentos_stage/tratamentos-liese-20261207/; o caminho de custódia acima não resolve no disco e precisa ser corrigido no manifesto"
 hash_sha256: "86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f"
 hash_verificado_em: "2026-12-08"
 extracao: "_privado/governanca-operacional/extracoes/tratamento/inbar-building-material.md"
@@ -119,6 +120,39 @@ A obra é manual de referência, e não experimento. Nenhum número desta ficha 
 descrições de processo e de risco. A identificação de autoria e ano segue pendente, e a ficha não será
 promovida enquanto isso não se resolver com fonte que declare, dentro do objeto ou em registro editorial
 verificável.
+
+## Revisão R4 — N1 e N2 (2026-12-11)
+
+### A fonte, que estava dada como perdida
+
+A ficha apontava para um caminho de custódia que **não existe no disco**. A cópia foi localizada no diretório de estágio do lote, e o hash confere: **`86adc39a06516a7e77ee3c02685437e046f01def12e56db484e5760a2056423f`**, 1.872.909 bytes, **117 páginas** — idêntico ao declarado na ficha e no `MANIFESTO_SHA256.txt` do lote. O que falta é mover a cópia de estágio para a custódia definitiva e corrigir o caminho no front matter.
+
+### N1 — os dez itens obrigatórios
+
+| Item | Situação |
+|---|---|
+| Identidade bibliográfica | **Parcial, e o limite é do objeto.** O PDF circula **sem página de rosto**: não há folha de título, autor, ano nem editora. A atribuição a Janssen e Jayanetti vem de catálogo externo e **não está confirmada dentro do objeto**. A ficha mantém o campo pendente. |
+| Autoria | **Não declarada no objeto.** Os dois nomes aparecem no corpo como referência citada, não como autoria: "Janssen" em 28 passagens, "Jayanetti" em uma (p. 87). |
+| Natureza documental | **Manual técnico institucional.** O INBAR aparece impresso nas páginas 3, 80, 87 e 96. |
+| Fonte integral e hash | **Conferida**, com a ressalva do caminho acima. |
+| Páginas citadas | **Conferidas, e a correspondência PDF → fólio está fechada em duas âncoras:** PDF p. 14 = fólio 11; PDF p. 24 = fólio 22. O deslocamento é constante de **3 páginas** na faixa verificada. |
+| Método ou base documental | **Manual, não estudo.** Não há método próprio; o que existe são descrições de prática e referências a terceiros. |
+| Resultado / proposta / interpretação | **Separados**, e a ficha já era explícita nisso: o texto da fumaça diz "é possível que" e "poderia", e a ficha registra que isso não é eficácia medida. |
+| Limitações | **Declaradas.** |
+| Direitos de uso | **Não declarados no objeto.** Circula em espelhos institucionais e privados sem licença impressa. Uso restrito a citação curta com referência. **Não homologa sem leitura da política do INBAR.** |
+| Números não conferidos | **Zero** — os três números da ficha foram conferidos na imagem. |
+
+### N2 visual — o que a imagem confirmou
+
+**Página 14 (fólio 11) — anatomia.** As duas citações conferem palavra por palavra, **inclusive os artefatos de OCR do próprio arquivo**: o impresso traz `"5-1 0%"` e `"barn boo"`, exatamente como a ficha transcreve. Não é erro de extração — é o arquivo que está assim. A ficha acerta em manter a grafia e anotar o original em vez de "corrigir" dentro das aspas.
+
+**Página 24 (fólio 22) — resíduo.** O parágrafo conferiu: *"Disposal of preservative treated bamboo after prolonged service can present a problem. In some countries, it is not considered a hazardous waste, but in others it has to be brought to special dumping sites."* A mesma página traz, antes, a frase que a ficha não citava e que qualifica toda a seção: *"Pollution hazards exist at formulation as well as impregnation sites… Treatment effluents, if generated on a large scale, should be adequately treated before disposal."* Acrescentada ao corpo da ficha.
+
+### O que a revisão R4 não fechou
+
+- **Autoria e ano.** O objeto não os traz. Confirmar exige a edição com página de rosto, que esta pesquisa não tem.
+- **Direitos.** Não declarados no PDF.
+- **A cópia de estágio.** Enquanto não for movida para a custódia definitiva, a ficha depende de um diretório de cache, que é volátil por definição.
 
 ## Autoria, assistência e responsabilidade
 
