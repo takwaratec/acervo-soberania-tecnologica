@@ -1,0 +1,854 @@
+{
+ "schema": "ACERVO_PONTEIRO_CUSTODIA/1",
+ "frente": "HIS-ATHIS",
+ "lote": "his-athis-gaveta-r4-20261210",
+ "remoto": "gdrive-pessoal-rw",
+ "caminho": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/pdf",
+ "gerado_em": "2026-12-10",
+ "mede": "quantas obras distintas do eixo estao custodiadas no destino canonico, com sha256 conferido contra o binario local e contra o hash que o provedor devolve. Nao mede se a edicao e a melhor disponivel nem se o texto a interpreta bem.",
+ "metodo": "sha256 calculado no arquivo local; rclone lsjson --hash do provedor; comparacao byte a byte dos dois; nome do objeto e o prefixo de 12 caracteres do sha256 seguido do nome original",
+ "total_objetos": 116,
+ "total_bytes": 1513864907,
+ "conferencia": {
+  "sha256_local_igual_provedor": "116 de 116",
+  "divergencias": 0,
+  "objetos_no_destino": 116
+ },
+ "peca": {
+  "markdown": {
+   "arquivo": "docs/analyses/athis/estado-da-arte.md",
+   "sha256": "fa23c73fb504d79c975f8b582ebdd16ca5bd0a2e7b0cc6c4fad93771a2194d83",
+   "bytes": 42542
+  },
+  "pdf": {
+   "arquivo": "docs/analyses/athis/estado-da-arte.pdf",
+   "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97",
+   "bytes": 79370
+  }
+ },
+ "fora_da_custodia_por_decisao": [
+  {
+   "arquivo": "scotton-2020-assistencia-tecnica.pdf",
+   "motivo": "em quarentena no lote anterior; nao e citada no texto"
+  },
+  {
+   "arquivo": "schallenberger-2023-assistencia-tecnica.pdf",
+   "motivo": "em quarentena no lote anterior; nao e citada no texto"
+  }
+ ],
+ "o_que_esta_custodia_nao_prova": "integridade do byte e presenca do arquivo. Nao prova que a edicao seja a melhor disponivel, nao prova vigencia de norma, e nao cobre as duas obras declaradas fora do conjunto.",
+ "objetos": [
+  {
+   "arquivo": "0200d0273608__maricato-2000-urbanismo-periferia-globalizada.pdf",
+   "sha256": "0200d0273608923ea8632e1fc395627e3d709d52c8b657ca9ed2c70fab7e94ef",
+   "bytes": 409619,
+   "drive_id": "1RPkSLfMKWHdtUNnSRJS8YW5ZF0k8Ctb9",
+   "sha256_do_provedor_prefixo": "0200d0273608923e"
+  },
+  {
+   "arquivo": "0426a9e340e1__souza-2014-apo-moradorias-uniao-ferroviaria.pdf",
+   "sha256": "0426a9e340e1824d4e1544007bbb9339f6ae962a5119a8fa4e34720393ee5f93",
+   "bytes": 3946416,
+   "drive_id": "112NM19wwud6Jv3nQVFQ4MkBqC9ksM5GE",
+   "sha256_do_provedor_prefixo": "0426a9e340e1824d"
+  },
+  {
+   "arquivo": "0894cca9c58b__barroso-2025-assessoria-tecnica.pdf",
+   "sha256": "0894cca9c58bead62d8b99559d27b42d364b2603e0e5735c01291465775d9acf",
+   "bytes": 1708802,
+   "drive_id": "1bG3ImjrWff9cBX3H_rBhfBqAwRXFoMQl",
+   "sha256_do_provedor_prefixo": "0894cca9c58bead6"
+  },
+  {
+   "arquivo": "0979b5b51299__03_Alvarenga_Reschilian2018_Financeirizacao_urbe_SciELO.pdf",
+   "sha256": "0979b5b512999ac85aeac56405ad1b55662532d289df8c36550d7ab058428462",
+   "bytes": 2431379,
+   "drive_id": "1MpvoB_MWqBu2O-xTBNZJpgv8hRfZ8e_Z",
+   "sha256_do_provedor_prefixo": "0979b5b512999ac8"
+  },
+  {
+   "arquivo": "0c029eca003c__bastos-2023-athis.pdf",
+   "sha256": "0c029eca003cbc1aa598acb74d1486f96c9b6c4f47582b11917bb1738723b424",
+   "bytes": 25650812,
+   "drive_id": "1_n2i158J83dMZ_AQwYJ7aL8dNPEm-Wl7",
+   "sha256_do_provedor_prefixo": "0c029eca003cbc1a"
+  },
+  {
+   "arquivo": "0e3cfbf9bb7a__porangaba-2020-habitacao-baixa-renda.pdf",
+   "sha256": "0e3cfbf9bb7af4efa55c1bb07ee7ddc3949a476ada55aadca4dbb46a17f25502",
+   "bytes": 364462,
+   "drive_id": "1J-5o0irEjSwkN4fjTgDnpewG6Ect0LIy",
+   "sha256_do_provedor_prefixo": "0e3cfbf9bb7af4ef"
+  },
+  {
+   "arquivo": "0f164d4d4394__poletto-2023-assistencia-tecnica.pdf",
+   "sha256": "0f164d4d43942bf259a202dabf3bc3b481552528d4004ea4cb507edb36e85810",
+   "bytes": 10193907,
+   "drive_id": "1CIone3-diHF55gt6hxEzvIfk2m2ao_V_",
+   "sha256_do_provedor_prefixo": "0f164d4d43942bf2"
+  },
+  {
+   "arquivo": "101c7ceda040__02_Shimbo2020_O_concreto_do_capital_LivreDoc_USP.pdf",
+   "sha256": "101c7ceda040892951570e138c64c86803764526896326e1e92d887bde4fe483",
+   "bytes": 3678451,
+   "drive_id": "1s5g8lS9o0lknP3YwMEZ8__iJwszywwgg",
+   "sha256_do_provedor_prefixo": "101c7ceda0408929"
+  },
+  {
+   "arquivo": "118eefbdea45__04_SGB_Mapa_Hidrogeologico_Brasil_Nota.pdf",
+   "sha256": "118eefbdea45b64d940921a4b0c2b1cdea48ca9bc8b1b22f98c74bca65919611",
+   "bytes": 11644777,
+   "drive_id": "1A0Z6hvexcJZP7zYL6K5CSB93c37OUxj2",
+   "sha256_do_provedor_prefixo": "118eefbdea45b64d"
+  },
+  {
+   "arquivo": "121d6cf4d6f7__tavares-2023-assistencia-tecnica.pdf",
+   "sha256": "121d6cf4d6f7263b89dd74528401f39409a17d7483371fe5ed929e133cf9a0cb",
+   "bytes": 3085689,
+   "drive_id": "1YEDmDW7cVZhLZaxFM0M7UVfUQrDG35oK",
+   "sha256_do_provedor_prefixo": "121d6cf4d6f7263b"
+  },
+  {
+   "arquivo": "151ee13dc3b0__araujo-2019-assessoria-tecnica.pdf",
+   "sha256": "151ee13dc3b0002b13028148d331cd6fcf20d9648e91bcf7b54ce4711937834e",
+   "bytes": 2653274,
+   "drive_id": "1Yq-gWTOflvBX80q2G8VnErKIy_1YWFPF",
+   "sha256_do_provedor_prefixo": "151ee13dc3b0002b"
+  },
+  {
+   "arquivo": "1561eb2ca1fb__ferreira-2023-politica-his-ponta-grossa.pdf",
+   "sha256": "1561eb2ca1fbb998e0b57ac44f965c5f3ca106c44d0270a92528f64d5e0ac796",
+   "bytes": 3306640,
+   "drive_id": "1lBfPNvUkckfKL6Mta4lomf1VF-JSO8Nr",
+   "sha256_do_provedor_prefixo": "1561eb2ca1fbb998"
+  },
+  {
+   "arquivo": "17b3f7135904__09_IBGE_Atlas_Espaco_Rural_Agua.pdf",
+   "sha256": "17b3f71359045469a32a0c1283ff53b671abfdfdfb35752742e3f3d38bf7bdd6",
+   "bytes": 632682,
+   "drive_id": "10qqbRVq9Uytb_laEExJnCQAE4-j1rO98",
+   "sha256_do_provedor_prefixo": "17b3f71359045469"
+  },
+  {
+   "arquivo": "201bccb7e58c__05_Camargo2020_MCMV_Entidades_RBCS_SciELO.pdf",
+   "sha256": "201bccb7e58cea950d64d829139b16823adde8298b0e765692703fb0d788d32e",
+   "bytes": 235550,
+   "drive_id": "1grVuLS5mkEuD9HAT7e4eaycM2Rf0D6kc",
+   "sha256_do_provedor_prefixo": "201bccb7e58cea95"
+  },
+  {
+   "arquivo": "230c2797218b__scotton-2021-athis-habitat-saudavel.pdf",
+   "sha256": "230c2797218b16db55b91165d0677fdc56ddfb9ae1ab90d3fb7ef91e59a32d4e",
+   "bytes": 1170439,
+   "drive_id": "1oxOsgo3xC3G2CZQxNRo9J7QXJjsIBvkx",
+   "sha256_do_provedor_prefixo": "230c2797218b16db"
+  },
+  {
+   "arquivo": "29ac89f016da__magalhaes-neto-2025-athis.pdf",
+   "sha256": "29ac89f016daa5a04a64e2715c73f26940e50441bafdc09efe1c1ecd415c9e4e",
+   "bytes": 17433912,
+   "drive_id": "1iSm5QlH5EdrswJ64O60S8HLkWxrES31h",
+   "sha256_do_provedor_prefixo": "29ac89f016daa5a0"
+  },
+  {
+   "arquivo": "29d45484a76e__carvalho-2025-distrito-federal.pdf",
+   "sha256": "29d45484a76e812ea8fed320ca56cca20d63e6dd724901661b70982050ffe440",
+   "bytes": 1405441,
+   "drive_id": "15JmqfoUj1eUzXVJay9PZHl53pIWCU4eo",
+   "sha256_do_provedor_prefixo": "29d45484a76e812e"
+  },
+  {
+   "arquivo": "2f8634739548__10_IBGE_DeOlhoNaTerra_Energia_Territorio.pdf",
+   "sha256": "2f86347395488c1383fd249bba614abf07465ecb3a78724b69ce718b4dd89681",
+   "bytes": 5329535,
+   "drive_id": "1GcjU5mT1USV-TUyd35kyo3glslChZUtZ",
+   "sha256_do_provedor_prefixo": "2f86347395488c13"
+  },
+  {
+   "arquivo": "312157d53eb9__ludmila-correia-2010-conforto-ambiental-his.pdf",
+   "sha256": "312157d53eb931805c9edc342d3ff17078987ce8e9244ee080ba8450b3163b0f",
+   "bytes": 21873460,
+   "drive_id": "13PEjG1EMCQbYYBZMgrUvnwqXK7CTe6UK",
+   "sha256_do_provedor_prefixo": "312157d53eb93180"
+  },
+  {
+   "arquivo": "3ce96fca443b__06_SciELO_Ambiente_Construido_Conforto.pdf",
+   "sha256": "3ce96fca443b6d63452b1401931d8e6f6587d3e812e3f8a990c96d5b7122a658",
+   "bytes": 1390373,
+   "drive_id": "1T0e6RCuFe-HEbnLblrI3-adYCin869k6",
+   "sha256_do_provedor_prefixo": "3ce96fca443b6d63"
+  },
+  {
+   "arquivo": "3dc4a5bb5805__oliveira-2020-meio-construido-jane-jacobs.pdf",
+   "sha256": "3dc4a5bb5805beeb68de7249f3d2a9155719743955e2b316a4e45be096129bc7",
+   "bytes": 274569,
+   "drive_id": "10WucBIi_ah97-pO0eaivYNeYnGQlsDJr",
+   "sha256_do_provedor_prefixo": "3dc4a5bb5805beeb"
+  },
+  {
+   "arquivo": "3f19a1f609d4__05_IBGE_PNAD2019_Condicoes_Moradia.pdf",
+   "sha256": "3f19a1f609d4ad966809605a48c1b20fcc30ef3be1ebe4cfdc025a2586e4464f",
+   "bytes": 2490319,
+   "drive_id": "1ikNRl4r9TNjmV6XVzLPYmaaYLz54RnDf",
+   "sha256_do_provedor_prefixo": "3f19a1f609d4ad96"
+  },
+  {
+   "arquivo": "3fb4e78df30c__05_Embrapa_Agricultura_Irrigada.pdf",
+   "sha256": "3fb4e78df30c93fc1ce44c47e85a899b30830c437f9f11d465530c73e216c1a3",
+   "bytes": 3626544,
+   "drive_id": "1eVOdJOXbRi_71clBFrUKo5ZfRWTmO147",
+   "sha256_do_provedor_prefixo": "3fb4e78df30c93fc"
+  },
+  {
+   "arquivo": "4269d291c780__lima-2018-sol-nascente.pdf",
+   "sha256": "4269d291c7804a6c095b0602f2ccfd9da5aaac175314da9c4362eba37354ecbc",
+   "bytes": 2835769,
+   "drive_id": "1YyDsZ7YGrkchPrD_lyabPaUoUFFPtIyU",
+   "sha256_do_provedor_prefixo": "4269d291c7804a6c"
+  },
+  {
+   "arquivo": "42ce3d5545f9__sombrio-2025-melhoria-habitacional.pdf",
+   "sha256": "42ce3d5545f9afd41268c93a164e022db6a4d3af17e26c450ffd3e19823d0903",
+   "bytes": 6249765,
+   "drive_id": "1qF9H17SyQ2MVIbvfa9FyTEfMbBQBsL3a",
+   "sha256_do_provedor_prefixo": "42ce3d5545f9afd4"
+  },
+  {
+   "arquivo": "43189ded5118__monteiro-2022-metodo-percepcao-valor-his.pdf",
+   "sha256": "43189ded511861299cbc6a6129ed49088fccec6888d47c035182a076b6d002a4",
+   "bytes": 2027304,
+   "drive_id": "1zKQcGnGusXBg0R_hbX8pff3Ybuauh6Hl",
+   "sha256_do_provedor_prefixo": "43189ded51186129"
+  },
+  {
+   "arquivo": "4522b01a1a8b__paim-2019-sol-nascente.pdf",
+   "sha256": "4522b01a1a8b916c6b2a405eb51397e8a2daee88bb1750907ca3eb3860eab45e",
+   "bytes": 5258548,
+   "drive_id": "1WKxzF08SOfyjXpHJkezeSFH5F0Ejtf4K",
+   "sha256_do_provedor_prefixo": "4522b01a1a8b916c"
+  },
+  {
+   "arquivo": "49534ecde9dc__joyce-santos-2009.pdf",
+   "sha256": "49534ecde9dcfe40d39a42c2e4c898e478af9c06004e6701797b2e6e84eeeb84",
+   "bytes": 500708,
+   "drive_id": "1v3-nZGvSH6yF4tjPaqsMyR1uYdeAwLVW",
+   "sha256_do_provedor_prefixo": "49534ecde9dcfe40"
+  },
+  {
+   "arquivo": "4a013c2a30b2__otoni-villa-2024-resiliencia-ampliabilidade.pdf",
+   "sha256": "4a013c2a30b2d97bb61eaa28271f07d4ca099bab14eef278c201567d9ca27860",
+   "bytes": 1027880,
+   "drive_id": "12cTPBW39wxPlpfunCoWhclONH4aLfuzE",
+   "sha256_do_provedor_prefixo": "4a013c2a30b2d97b"
+  },
+  {
+   "arquivo": "4be9d2f17cc3__04_SciELO_Estatuto_Cidade_20anos_SPP.pdf",
+   "sha256": "4be9d2f17cc310a93f3694aa06e7ca007293605581358a4b59f2a2403351d3fb",
+   "bytes": 110512,
+   "drive_id": "12phMbGJ_rM2PoiEQe3JcO6r_jwtPffm9",
+   "sha256_do_provedor_prefixo": "4be9d2f17cc310a9"
+  },
+  {
+   "arquivo": "4f44fa200f94__vieira-2010-assistencia-tecnica.pdf",
+   "sha256": "4f44fa200f948bb9c3dc216da39805265a5c251b0910b19915033da5090dd1ba",
+   "bytes": 13978346,
+   "drive_id": "1RTssrWPSWa4YUJRrce5hGzj0z87CiC67",
+   "sha256_do_provedor_prefixo": "4f44fa200f948bb9"
+  },
+  {
+   "arquivo": "50b8b91608b0__03_ANA_PNSH_2019_Plano_Seguranca_Hidrica.pdf",
+   "sha256": "50b8b91608b0dafe32ab194d64f71d7c665cb3c284b803ee0f2388362453d118",
+   "bytes": 21478498,
+   "drive_id": "1LBclBhj5E0Bgu1nnq-TtG0QXsvtsIlDH",
+   "sha256_do_provedor_prefixo": "50b8b91608b0dafe"
+  },
+  {
+   "arquivo": "50e2cc58f96b__abreu-2025-habitacao-interesse-social.pdf",
+   "sha256": "50e2cc58f96bd0f29857f78037c9a04dc8aee810d3de074458226c1963ccde6b",
+   "bytes": 1913849,
+   "drive_id": "18-tKNYeHYhLUgkr0PvBOgOJJrGkd7RGK",
+   "sha256_do_provedor_prefixo": "50e2cc58f96bd0f2"
+  },
+  {
+   "arquivo": "53ca6685a893__chaves-2019-belo-monte.pdf",
+   "sha256": "53ca6685a893704d05f5c4a4b023809c64088aa5c66874ea00153d94b8a24c8e",
+   "bytes": 346342,
+   "drive_id": "1gBCSoTyTBdS4X0mwL5USnhvB-pZiZlIl",
+   "sha256_do_provedor_prefixo": "53ca6685a893704d"
+  },
+  {
+   "arquivo": "5589c48164e3__neres-2025-assistencia-tecnica.pdf",
+   "sha256": "5589c48164e30309a62d393f2d208edbe96c6bd3b11355d6fa5934ec0aed0365",
+   "bytes": 35170257,
+   "drive_id": "1jXznnVc5MDPtTN2epX2Tn2Veyo-EB0OS",
+   "sha256_do_provedor_prefixo": "5589c48164e30309"
+  },
+  {
+   "arquivo": "593c011200a0__06_MDR_Informe_PNRH_2024_Governanca.pdf",
+   "sha256": "593c011200a0cf5f101da40a6f85c6b82b215c8d913394ea454a50eac5dcdb3c",
+   "bytes": 13178243,
+   "drive_id": "15MzEQmUCKeZTHYjcPo8YhX-Pb23oKw6J",
+   "sha256_do_provedor_prefixo": "593c011200a0cf5f"
+  },
+  {
+   "arquivo": "5a649399104e__andrade-2025-encruzilhadas-athis.pdf",
+   "sha256": "5a649399104e68847b590118331519cf7db1ceecd9ebd6c4ab4797ff3a872278",
+   "bytes": 625155,
+   "drive_id": "1HDCexULhcKeumXmBpoTWy7Be7-wqpm1X",
+   "sha256_do_provedor_prefixo": "5a649399104e6884"
+  },
+  {
+   "arquivo": "5a81394aad7a__costa-2026-assistencia-tecnica.pdf",
+   "sha256": "5a81394aad7a73ea34938df5d983b604de187303a716fda3999600ac144a764a",
+   "bytes": 3104323,
+   "drive_id": "1UGihwgGtgxBmuEOSHSDrJLvk3m-EK5Am",
+   "sha256_do_provedor_prefixo": "5a81394aad7a73ea"
+  },
+  {
+   "arquivo": "613db9878c51__22_CGU_Auditoria_FAR_2014.pdf",
+   "sha256": "613db9878c51705b5c7fdf304207c18e377c8a27d6dac160beafa4beda4167ba",
+   "bytes": 1219165,
+   "drive_id": "1opyZEGDiB7TL-4OqBN_iYIVJWHDFpt54",
+   "sha256_do_provedor_prefixo": "613db9878c51705b"
+  },
+  {
+   "arquivo": "617536880997__07_Florianopolis_Peri_Segreg_Mobilidade_CadMetropole_SciELO.pdf",
+   "sha256": "617536880997c2b99455214e61900251419ae491cb34b22246e537bebb681177",
+   "bytes": 5999718,
+   "drive_id": "1FTuDTARifUB5DE0Oi7-AGJlEo0Lq8t3E",
+   "sha256_do_provedor_prefixo": "617536880997c2b9"
+  },
+  {
+   "arquivo": "61b09ad15477__pereira-2021-reassentamento-belo-monte.pdf",
+   "sha256": "61b09ad1547730ea85a10380c3e91751caecefa18bf87671e15c403aa159191d",
+   "bytes": 6006399,
+   "drive_id": "1izgOLV6zCcHeQ5bAAZbIzFwfaIWCh81M",
+   "sha256_do_provedor_prefixo": "61b09ad1547730ea"
+  },
+  {
+   "arquivo": "64c46a360881__macedo-2025-assistencia-tecnica.pdf",
+   "sha256": "64c46a36088101e758c5d85fc820aa11f82fde4924b517c2569af8a8e6b0d8a8",
+   "bytes": 5202898,
+   "drive_id": "1bz9AkO56yntb_KmlhoSkXLh008FKpp3U",
+   "sha256_do_provedor_prefixo": "64c46a36088101e7"
+  },
+  {
+   "arquivo": "651f5350135b__11_Carvalho_Medeiros2017_MCMV_configuracional_UnB.pdf",
+   "sha256": "651f5350135b44e04776cd362d0bbc156ff6ed0bb46378c79d0d9ec11b894e20",
+   "bytes": 2410318,
+   "drive_id": "1j3Jv4ZWdwXHyXVH8BFsH8_gUt9tt32YU",
+   "sha256_do_provedor_prefixo": "651f5350135b44e0"
+  },
+  {
+   "arquivo": "66e567f55a97__campos-2023-assistencia-tecnica-rural.pdf",
+   "sha256": "66e567f55a97577c9bd61e1db7241cbef4a5808305c5d5e84de220255b594731",
+   "bytes": 1725129,
+   "drive_id": "1bOCkd_emp_wflQkrRlmVMPasZ4JVWSNe",
+   "sha256_do_provedor_prefixo": "66e567f55a97577c"
+  },
+  {
+   "arquivo": "67b685a9a7b9__tavares-2026-athis-planejado-possivel.pdf",
+   "sha256": "67b685a9a7b939e1c35df279af8c527176249377fe958c9536e9fb162665ea51",
+   "bytes": 1378001,
+   "drive_id": "1AFXxx4D2gL93ZV91nZ_yrU2ZdYMXP1I7",
+   "sha256_do_provedor_prefixo": "67b685a9a7b939e1"
+  },
+  {
+   "arquivo": "680391f2f550__ipea-nt48-melhorias-athis.pdf",
+   "sha256": "680391f2f5505f5b7b6916f88579cf7098c2baabaeaf11fb4c07c5ded32fe52b",
+   "bytes": 3851404,
+   "drive_id": "1ArCz2K-i-wIbo20GJKXXQshX0VIQUtwg",
+   "sha256_do_provedor_prefixo": "680391f2f5505f5b"
+  },
+  {
+   "arquivo": "687db8df7846__04_Pequeno_Rosa2016_MCMV_Fortaleza_CadMetropole_SciELO.pdf",
+   "sha256": "687db8df7846cec1bb437c6cc55cf8b1e0cef13179215fe68545dd9af13be6ec",
+   "bytes": 301840,
+   "drive_id": "1SHR-pTN7SS0Lw72Xgvmp4AHR2XsfGetT",
+   "sha256_do_provedor_prefixo": "687db8df7846cec1"
+  },
+  {
+   "arquivo": "688082dc5e95__soares-2022-reassentamento-belo-monte.pdf",
+   "sha256": "688082dc5e95fbb119fbdc64fb696c7b40af2099e85ae881b4b1921348d3b7a8",
+   "bytes": 8362276,
+   "drive_id": "1fyvSNtEr_Qjv_nOZYIxLVXG1JHEoSiui",
+   "sha256_do_provedor_prefixo": "688082dc5e95fbb1"
+  },
+  {
+   "arquivo": "6a36a03cb4c2__ipea-modelagem-logica-cau.pdf",
+   "sha256": "6a36a03cb4c2505e265009960592d6eb35034759883dcd852fb67b6b1f57b814",
+   "bytes": 44592341,
+   "drive_id": "1vgloGT2j_H47OAggTZEButpONSv3WQAP",
+   "sha256_do_provedor_prefixo": "6a36a03cb4c2505e"
+  },
+  {
+   "arquivo": "734d48297c8f__01_Shimbo2010_Habitacao_social_mercado_Tese_USP.pdf",
+   "sha256": "734d48297c8f3ee8ea392f20f801399026befbbc5f3fe08e87c7859c232c4ca7",
+   "bytes": 4165183,
+   "drive_id": "1fZ8AhFWXF551IQtHYl7wFqDvG2pTejJZ",
+   "sha256_do_provedor_prefixo": "734d48297c8f3ee8"
+  },
+  {
+   "arquivo": "74f118ace175__oliveira-villa-2024-covid-his.pdf",
+   "sha256": "74f118ace1751405b39892758bd8fca839c3c49d6f44109fa33eeb361021a6a1",
+   "bytes": 9818816,
+   "drive_id": "1O7Fl1W4Q3yC4RzJ6_XbBmpjRN8knOq14",
+   "sha256_do_provedor_prefixo": "74f118ace1751405"
+  },
+  {
+   "arquivo": "77da74ba5d44__simoes-leder-2024-assentamento-seriado.pdf",
+   "sha256": "77da74ba5d4452201757a01ae6e4f528f975947ba0186a019062018d3db2b071",
+   "bytes": 2592123,
+   "drive_id": "1zmlbtfSfbWXsJ2M4XJprQaFtouQKtjPz",
+   "sha256_do_provedor_prefixo": "77da74ba5d445220"
+  },
+  {
+   "arquivo": "784043db97c5__06_Rolnik_etal2015_MCMV_RMSP_Campinas_CadMetropole_SciELO.pdf",
+   "sha256": "784043db97c54353d6cf17e646bcc3f7d366901d65134c7e99e5f4ef3ac81902",
+   "bytes": 6882422,
+   "drive_id": "1QEup0q1TPa9qO8f9J3Atlx9LwZjFM2-b",
+   "sha256_do_provedor_prefixo": "784043db97c54353"
+  },
+  {
+   "arquivo": "797eea9c4ba1__rocha-2022-assistencia-tecnica.pdf",
+   "sha256": "797eea9c4ba10b53d03a4267c5bbabda224e467b462db257ccbbce21fa60d34d",
+   "bytes": 2942438,
+   "drive_id": "14RG5OQ1r4EoYNTS_ZEdZAAr1wfl3T1Z0",
+   "sha256_do_provedor_prefixo": "797eea9c4ba10b53"
+  },
+  {
+   "arquivo": "7a3af5aaee99__05_IBGE_PNAD2019_Condicoes_Moradia.ARQUIVO-ERRADO-CEMPRE-2016.pdf",
+   "sha256": "7a3af5aaee99a2fb43d82b13d135ea18c691fbc6d23cd8fd3c11303ae1146f88",
+   "bytes": 1058080,
+   "drive_id": "1eA79tXdSIMAJQhWfFfwLLAd7Jv1fBpnv",
+   "sha256_do_provedor_prefixo": "7a3af5aaee99a2fb"
+  },
+  {
+   "arquivo": "7fcde78cffd6__21_CGU_SECAMP_2020_Relatorio_Avaliacao_PMCMV.pdf",
+   "sha256": "7fcde78cffd6438947298528ea47c50b24e43f46cdc47c3307570445f2abf959",
+   "bytes": 1418475,
+   "drive_id": "1CsZzTCNYrN-WCQh63Fp00aJBFjcWM0tj",
+   "sha256_do_provedor_prefixo": "7fcde78cffd64389"
+  },
+  {
+   "arquivo": "7fdf89561f3c__23_FAR_Relatorio_Gestao_2015_MCidades_Caixa.pdf",
+   "sha256": "7fdf89561f3c83cea187c134bc9fa7e8cbd00338c2aff2057c8ad05697a60dae",
+   "bytes": 4580543,
+   "drive_id": "1rwL8yuFeAi2_V6xOfuW0kYmXOfLIumH1",
+   "sha256_do_provedor_prefixo": "7fdf89561f3c83ce"
+  },
+  {
+   "arquivo": "8191426de7ce__cardoso-2022-athis-assessoria-assistencia.pdf",
+   "sha256": "8191426de7ce506a61c7fb890c3bbb5e087b9ddbd42c3cf916f7c3ad6b44eb74",
+   "bytes": 1718796,
+   "drive_id": "1sUMGArwNfbVOh3csvJe2AHsxRdIYXz7D",
+   "sha256_do_provedor_prefixo": "8191426de7ce506a"
+  },
+  {
+   "arquivo": "831ffe816483__souza-2020-athis-instrumento-politica-urbana.pdf",
+   "sha256": "831ffe8164835a7c7b971c4c837829c3fc1ffd5031bcf9103f008c9303623d49",
+   "bytes": 366365,
+   "drive_id": "1MzdYDpvJgw0pb2q1dNN-KmPBQHep-sen",
+   "sha256_do_provedor_prefixo": "831ffe8164835a7c"
+  },
+  {
+   "arquivo": "842173f21a36__sousa-2023-sol-nascente.pdf",
+   "sha256": "842173f21a36f2d3d7ee76337e6af705ea5ebd553e9a254160e948d47da7fbfe",
+   "bytes": 4126608,
+   "drive_id": "189cQzxQco6hG7oeEkqmdr6Z4IgCcl03F",
+   "sha256_do_provedor_prefixo": "842173f21a36f2d3"
+  },
+  {
+   "arquivo": "875fbb54f995__10_EPE_BEN2024_Agua_Energia.pdf",
+   "sha256": "875fbb54f9955e684000d5803c05a935dc84c7750e8e910bf4e52c97e8d74925",
+   "bytes": 10229329,
+   "drive_id": "1YJ5UF7ZgSOZhyyUfP7_ffNr0cTEWTiMW",
+   "sha256_do_provedor_prefixo": "875fbb54f9955e68"
+  },
+  {
+   "arquivo": "882dfc9b56bb__suassuna-fernandes-2010-habitacao-interesse-social.pdf",
+   "sha256": "882dfc9b56bb3dde3eb62aa823f7d44ad49996e28f924d3b00f05a9eb8294c90",
+   "bytes": 10814058,
+   "drive_id": "1wi2bswnOk1cObypS89r0UOrPzvz8lstU",
+   "sha256_do_provedor_prefixo": "882dfc9b56bb3dde"
+  },
+  {
+   "arquivo": "8b9ebf073dbd__maricato-2011-metropoles-desgovernadas.pdf",
+   "sha256": "8b9ebf073dbdb0a8bb68a27482054c9dead78e9e67979567a64790dcc034305d",
+   "bytes": 742402,
+   "drive_id": "1mSLu3c57078SgBWDE-63TyjnchHKNxZa",
+   "sha256_do_provedor_prefixo": "8b9ebf073dbdb0a8"
+  },
+  {
+   "arquivo": "8f0270e7dcc5__thielke-2021-apo-porto-alegre.pdf",
+   "sha256": "8f0270e7dcc5493df95e6b18719edc30adf932d22bfaf98a1115194c0e85e709",
+   "bytes": 1856562,
+   "drive_id": "11TY_OhOzkVSQ_x2OJC1gKd9AjqK-IGPC",
+   "sha256_do_provedor_prefixo": "8f0270e7dcc5493d"
+  },
+  {
+   "arquivo": "949f60dc935c__moura-2023-assistencia-tecnica.pdf",
+   "sha256": "949f60dc935c6433184747ad5ceb58f73ebb15bd1b3e21c0dadca649753d6d39",
+   "bytes": 6621043,
+   "drive_id": "1EAULVRpILOyWWwQCmIlcwBg0Lb8t5zet",
+   "sha256_do_provedor_prefixo": "949f60dc935c6433"
+  },
+  {
+   "arquivo": "98944ab2facf__friedrich-2022-assistencia-tecnica.pdf",
+   "sha256": "98944ab2facfb94f300372a680d0ab7833e2f3b0202f92ec9a8be9d3a7f34493",
+   "bytes": 16364404,
+   "drive_id": "15SsEewFMgCcpR5ILk_2DwYjZuMyagyDR",
+   "sha256_do_provedor_prefixo": "98944ab2facfb94f"
+  },
+  {
+   "arquivo": "98c30f9b8259__lenoir-2025-regularizacao-fundiaria.pdf",
+   "sha256": "98c30f9b8259241cf1170670dc856dd06dfbd2576bc830fb45bd0b8442555a1b",
+   "bytes": 368892142,
+   "drive_id": "1ToKiC7xjRjxlEyjQoFRsSKxDNdoNzWTO",
+   "sha256_do_provedor_prefixo": "98c30f9b8259241c"
+  },
+  {
+   "arquivo": "98dc824ea47d__leal-2019-assistencia-tecnica.pdf",
+   "sha256": "98dc824ea47d40613a1baef60e414a80726fd124f6f09e838d22fb182bb37cee",
+   "bytes": 3739838,
+   "drive_id": "1xVzCgQIUeNy9mVhDus8glVyniIZi61rF",
+   "sha256_do_provedor_prefixo": "98dc824ea47d4061"
+  },
+  {
+   "arquivo": "9a23e2c58ced__11_Camara_Estatuto_Cidade_Agua_Urbana.pdf",
+   "sha256": "9a23e2c58cedb48d102ce4933a5e4f67b8ad1c75f4185015745c0cab3cbe9fa2",
+   "bytes": 153926,
+   "drive_id": "152xfjLILp13XwUSGoJkMt7Lyg8GEZB_9",
+   "sha256_do_provedor_prefixo": "9a23e2c58cedb48d"
+  },
+  {
+   "arquivo": "9b99f1747cfd__joyce-santos-2009.pdf",
+   "sha256": "9b99f1747cfd6c07dc739f749aeebe99f4f8a613c797e4ccccf100ee31d09443",
+   "bytes": 3715474,
+   "drive_id": "1uaPzkZKpkFfbSRruK1w7zJyZAAPCEaKP",
+   "sha256_do_provedor_prefixo": "9b99f1747cfd6c07"
+  },
+  {
+   "arquivo": "9cfa50bc3d5d__goncalves-2022-assistencia-tecnica.pdf",
+   "sha256": "9cfa50bc3d5dbcc7a08f1a53de9468fb2433715383a27e96726613430c568f93",
+   "bytes": 14839908,
+   "drive_id": "1PvSoVhpUz4fucVgG2D6kFyLDJOUkI9QS",
+   "sha256_do_provedor_prefixo": "9cfa50bc3d5dbcc7"
+  },
+  {
+   "arquivo": "9d25145d6dcb__pinheiro-2024-regularizacao-fundiaria.pdf",
+   "sha256": "9d25145d6dcbf374759149770fd838b14b657338198c4f6cc6faa71398218b9e",
+   "bytes": 13157816,
+   "drive_id": "1j1nrKwmZROeW2vQEZ_xIJiaXNovVPbGf",
+   "sha256_do_provedor_prefixo": "9d25145d6dcbf374"
+  },
+  {
+   "arquivo": "9f50c60d46e6__garrefa-2021-habitacao-interesse-social.pdf",
+   "sha256": "9f50c60d46e6c0c7758a3f5d91d9e5af21d667eb7c888b989d04371bfa7c2bab",
+   "bytes": 2687021,
+   "drive_id": "1GrdsZQytPf1KQ38dJq0qRS7z538e41-k",
+   "sha256_do_provedor_prefixo": "9f50c60d46e6c0c7"
+  },
+  {
+   "arquivo": "a0feb7bbf02c__ribeiro-1999-origens-habitacao-social-bonduki.pdf",
+   "sha256": "a0feb7bbf02ce82eca0fe6d3db75b2a42617df3482e5f0f4fd73cc1cd13840ba",
+   "bytes": 52408,
+   "drive_id": "10Sl32izTUkyddQnEzWU88pOMOlhNx-8J",
+   "sha256_do_provedor_prefixo": "a0feb7bbf02ce82e"
+  },
+  {
+   "arquivo": "a1ed5178646b__barros-monteiro-2022-jane-jacobs.pdf",
+   "sha256": "a1ed5178646bc105ca2d621417062650dbe5a5186c94bea51c294fb8c50eb105",
+   "bytes": 248770,
+   "drive_id": "1Cf3TP0E6P9qj2OCM0B9Dxj71NRXlSfBK",
+   "sha256_do_provedor_prefixo": "a1ed5178646bc105"
+  },
+  {
+   "arquivo": "a39b1ab0cc9f__barretto-2024-assessoria-tecnica.pdf",
+   "sha256": "a39b1ab0cc9f51500f6ab6f5a314fe5fb0271c7ec324a49519ee5f842849ce97",
+   "bytes": 89467130,
+   "drive_id": "1XNBRcbmApi-QSt2HY9G1FCmvXELpWCCu",
+   "sha256_do_provedor_prefixo": "a39b1ab0cc9f5150"
+  },
+  {
+   "arquivo": "aba99a6783da__gomes-2019-assistencia-tecnica.pdf",
+   "sha256": "aba99a6783da3ae5cdb7ba718a433e4be0a60d096b9040cbad28cf4a9e69efe5",
+   "bytes": 4911848,
+   "drive_id": "1z54GPsStlM6JgeHbINN2bom1-Cay56SV",
+   "sha256_do_provedor_prefixo": "aba99a6783da3ae5"
+  },
+  {
+   "arquivo": "ad9cfde2ad6f__petean-2012-deficit-habitacional.pdf",
+   "sha256": "ad9cfde2ad6f94072dc0c12b1bdc633c8abe7f7ac596487c33c212b4cf86d02f",
+   "bytes": 2094380,
+   "drive_id": "1pAGeOw3jSFhDBwKUNYFb4gvsx8E0jLVQ",
+   "sha256_do_provedor_prefixo": "ad9cfde2ad6f9407"
+  },
+  {
+   "arquivo": "b068223c727f__melo-2019-assistencia-tecnica.pdf",
+   "sha256": "b068223c727f71c97ca13fbe1b6a7dcddd6c04151d4fb60ad63f58877245b8d0",
+   "bytes": 13016312,
+   "drive_id": "1J2ixb98mqV_sQgZAgpqkcCB5XhKn0d30",
+   "sha256_do_provedor_prefixo": "b068223c727f71c9"
+  },
+  {
+   "arquivo": "b2cea4fcfb6a__oliveira-villa-2024-covid-his.pdf",
+   "sha256": "b2cea4fcfb6a78dc369c35d37f66f7990ecb1f6e9079c1f8cee1d55af0e8f040",
+   "bytes": 1412824,
+   "drive_id": "1P9uehzE8gONK5A_NLPIP9u2R1GT1q8at",
+   "sha256_do_provedor_prefixo": "b2cea4fcfb6a78dc"
+  },
+  {
+   "arquivo": "b311dc0ee404__barros-2012-formacao-profissional-construcao.pdf",
+   "sha256": "b311dc0ee404384216fbfbceff7fb0be8a7c91290b6777564942f6ae07a8d7a6",
+   "bytes": 52498939,
+   "drive_id": "10dBg4OBprmBgoMlPzXVyeqhaPTzJJtCN",
+   "sha256_do_provedor_prefixo": "b311dc0ee4043842"
+  },
+  {
+   "arquivo": "bb3e0cb7d36c__nascimento-2022-assistencia-tecnica.pdf",
+   "sha256": "bb3e0cb7d36c69e798209ea9f020ca8cca4be72d476683c81c98cc177ad0e1c6",
+   "bytes": 4887920,
+   "drive_id": "11kGDmsdU9K8efuYQ8xFCSKukhmX4lMWZ",
+   "sha256_do_provedor_prefixo": "bb3e0cb7d36c69e7"
+  },
+  {
+   "arquivo": "bbd77d29be31__pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf",
+   "sha256": "bbd77d29be31f2716de4047428be82d1775aead188528d53af102c2ba0c5a76b",
+   "bytes": 11016169,
+   "drive_id": "10yFn8sWRpNjLjuML37ml9X7Z29FtddN9",
+   "sha256_do_provedor_prefixo": "bbd77d29be31f271"
+  },
+  {
+   "arquivo": "bc5b8db0ecc4__05_SciELO_Funcao_Social_Propriedade_HIS.pdf",
+   "sha256": "bc5b8db0ecc4b26597dea9f6d1e05f956ecfba95269c1e9323efd18efe5c9204",
+   "bytes": 142051,
+   "drive_id": "1I6ptQc7nUvIgR4ufuZ5rtOso2scB684D",
+   "sha256_do_provedor_prefixo": "bc5b8db0ecc4b265"
+  },
+  {
+   "arquivo": "bd68d1da8c51__borel-2020-assessoria-tecnica.pdf",
+   "sha256": "bd68d1da8c51069b0a83a1ec8adaca17eb3ca88a64e5b2831543a5efb356d425",
+   "bytes": 6536466,
+   "drive_id": "10ELJYhaYO7As0UE0xGFJrPcNbPwGoAPT",
+   "sha256_do_provedor_prefixo": "bd68d1da8c51069b"
+  },
+  {
+   "arquivo": "be385ef1ecdf__santos-2025-emau-joao-pessoa.pdf",
+   "sha256": "be385ef1ecdffc1ef83d101efdf0e2e0650fa95ece4bc33c6bd3b4cd4fc97390",
+   "bytes": 785832,
+   "drive_id": "1KDJ6YHYQ2ZUR964Cvjvip-WrQPjkp1jG",
+   "sha256_do_provedor_prefixo": "be385ef1ecdffc1e"
+  },
+  {
+   "arquivo": "be97b8593c47__martins-2024-athis.pdf",
+   "sha256": "be97b8593c472ad6a90ec20ce624a54c3868cbbc232f51af9f8980df8ee4e87a",
+   "bytes": 3752712,
+   "drive_id": "15rMtoxHsc1j5O56HZoWfaNoaPT9QgpK-",
+   "sha256_do_provedor_prefixo": "be97b8593c472ad6"
+  },
+  {
+   "arquivo": "beaf6061d293__freitas-2022-assistencia-tecnica.pdf",
+   "sha256": "beaf6061d2930d7a2de4ee7efa2eb573c983d4814f56350af693e62b3ba93c57",
+   "bytes": 17279834,
+   "drive_id": "1X9fCiJYR1a8yl4N_7K02s4z-h-nX-4kQ",
+   "sha256_do_provedor_prefixo": "beaf6061d2930d7a"
+  },
+  {
+   "arquivo": "bef6538bfef5__mendonca-2014-assessoria-tecnica.pdf",
+   "sha256": "bef6538bfef578d22200ef6ccd6a13177311b99e79e8661bad17233b26f28ff8",
+   "bytes": 20242261,
+   "drive_id": "1n77cqoFDLXjNFxRz-g6RYDdTQu26a8px",
+   "sha256_do_provedor_prefixo": "bef6538bfef578d2"
+  },
+  {
+   "arquivo": "c30cf69ceed2__02_EPE_BEN_Sintese_2025.pdf",
+   "sha256": "c30cf69ceed277e7a79bacbf8b0eb82cb57a93a10764aaf5018d638c80569e15",
+   "bytes": 2192511,
+   "drive_id": "1DQgJHOtgcwHT-q7zh3FdS8daEVUpkDQy",
+   "sha256_do_provedor_prefixo": "c30cf69ceed277e7"
+  },
+  {
+   "arquivo": "c4d2a23e92e8__01_ANA_Conjuntura_2023_Informe.pdf",
+   "sha256": "c4d2a23e92e8b3017fa18c4ef5c980fb23882fead1b7b449efa405da14db0e48",
+   "bytes": 103697507,
+   "drive_id": "1w5npAyp7H4o3exFJT7c8jYIOja4S3UuK",
+   "sha256_do_provedor_prefixo": "c4d2a23e92e8b301"
+  },
+  {
+   "arquivo": "c9012759fd2f__12_SciELO_Sao_Francisco_Transposicao_Geousp.pdf",
+   "sha256": "c9012759fd2f7f27688f6063b776759d2085bf4b9d991ab33224b9b933f2abc4",
+   "bytes": 3307059,
+   "drive_id": "1ucaTJv3F5ieubsN7vltp3fBm6RcJiwtk",
+   "sha256_do_provedor_prefixo": "c9012759fd2f7f27"
+  },
+  {
+   "arquivo": "cb33e0a96404__santos-2024-reassentamento-belo-monte.pdf",
+   "sha256": "cb33e0a96404d1d418387d4cd7e1b99882ac0c57a4d3744df551f57235ef74cd",
+   "bytes": 4343970,
+   "drive_id": "1QXFB8796SeZcgtrPf03Iagvqcmk9o9SL",
+   "sha256_do_provedor_prefixo": "cb33e0a96404d1d4"
+  },
+  {
+   "arquivo": "d1569822abf5__10_Pequeno_Freitas2012_MCMV_Fortaleza_UFC.pdf",
+   "sha256": "d1569822abf539d2005bd7e9fa6f7854f6fbfd765b8bac168224d29b42aaabf9",
+   "bytes": 765340,
+   "drive_id": "1w_Zh8eiSPjJEUOnXvLxzl6rgO4vkYIb1",
+   "sha256_do_provedor_prefixo": "d1569822abf539d2"
+  },
+  {
+   "arquivo": "d1894a8e83ce__rolnik-costa-2007-pensar-cidade-todos.pdf",
+   "sha256": "d1894a8e83ceed81b23fa6e9414dd27c7df2d5d04ee8310189c3e323ffbf6ee2",
+   "bytes": 213202,
+   "drive_id": "1oMst6ORGAvDDTQWbOM5FTQrkdlSe1jOw",
+   "sha256_do_provedor_prefixo": "d1894a8e83ceed81"
+  },
+  {
+   "arquivo": "d4adedaeb14c__07_SciELO_Crise_Hidrica_Cantareira_ASOC.pdf",
+   "sha256": "d4adedaeb14c0cdbbd5bd122c24240a6b7f999c8a44b04accd1723192c960160",
+   "bytes": 555817,
+   "drive_id": "1R6GAjjxOrCViiKK5g07yA5Lp2EKkaMzM",
+   "sha256_do_provedor_prefixo": "d4adedaeb14c0cdb"
+  },
+  {
+   "arquivo": "de35753af84e__santos-2024-assistencia-tecnica.pdf",
+   "sha256": "de35753af84e762f7cf11190587b61ccc0156eea063673f16036c4e769a5bafb",
+   "bytes": 3582378,
+   "drive_id": "1icp04eLT05SvKcBpHO1lbkHB637i5D47",
+   "sha256_do_provedor_prefixo": "de35753af84e762f"
+  },
+  {
+   "arquivo": "df38fc8b0216__09_LabCidade_ITDP_Ferramenta_Insercao_Urbana_MCMV_Faixa1.pdf",
+   "sha256": "df38fc8b02164b7018de66cb3fb1a8f9541d0f8f50f04ea5914ba51e375f02b8",
+   "bytes": 21109791,
+   "drive_id": "1ooUyvtbTLfZq0Ru3UCByyXMRc4SNR2hx",
+   "sha256_do_provedor_prefixo": "df38fc8b02164b70"
+  },
+  {
+   "arquivo": "df40bd0f731c__piana-2020-distrito-federal.pdf",
+   "sha256": "df40bd0f731cf5cd208a35d64667c67afa1ba55edb8d9c7f4e801b12a14da56c",
+   "bytes": 165227958,
+   "drive_id": "18ylDYXm_LYF-Cs-mgvofN1KojqZ-Mrfs",
+   "sha256_do_provedor_prefixo": "df40bd0f731cf5cd"
+  },
+  {
+   "arquivo": "e094a02ea869__santos-2014-assistencia-tecnica.pdf",
+   "sha256": "e094a02ea869defe0ad2fa545dfc4bcbb7c956c1ac4570a9c49015afc23f8ddd",
+   "bytes": 3160425,
+   "drive_id": "1jGLBDBtcfw1YDrleby584d5RzfnfXJka",
+   "sha256_do_provedor_prefixo": "e094a02ea869defe"
+  },
+  {
+   "arquivo": "e0cba9fe8497__rangel-2020-habitacao-interesse-social.pdf",
+   "sha256": "e0cba9fe8497e849fd0072998affde8793773047aaca2f226734d298292c2fe0",
+   "bytes": 1446008,
+   "drive_id": "12P1ICR_mtTpVgq9A2p-Vkf_5ROymNKAL",
+   "sha256_do_provedor_prefixo": "e0cba9fe8497e849"
+  },
+  {
+   "arquivo": "e14880dd395c__pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf",
+   "sha256": "e14880dd395cd510728bbd4b4ade74d9fb1618c985b667e0fc98f4039d83a7ec",
+   "bytes": 1076002,
+   "drive_id": "1BPNFEVl2YGkQYBE-ZuNzMLcp3oLQYXEk",
+   "sha256_do_provedor_prefixo": "e14880dd395cd510"
+  },
+  {
+   "arquivo": "e253f7c77479__camacho-2016-assistencia-tecnica.pdf",
+   "sha256": "e253f7c774796fbf09da4c1e4a9b95040a1401ce600c06eb566d6eae4bb442f5",
+   "bytes": 6523902,
+   "drive_id": "1P2amSscFHhtl3lTJyb9Z2Y50hYVDt3eP",
+   "sha256_do_provedor_prefixo": "e253f7c774796fbf"
+  },
+  {
+   "arquivo": "f0a392b25334__maricato-2003-metropole-legislacao-desigualdade.pdf",
+   "sha256": "f0a392b25334b66daf927f91e46ed161f98e079dea5d314f4102712f9e7d2b7e",
+   "bytes": 152943,
+   "drive_id": "1Ww2VKJUuG7Y58mFKrJVJdqeF7OLg6quy",
+   "sha256_do_provedor_prefixo": "f0a392b25334b66d"
+  },
+  {
+   "arquivo": "f2393483c660__nunes-2017-assessoria-tecnica.pdf",
+   "sha256": "f2393483c660c55471e67e1dc5767ba9711d50f11f9eb90d8ff9a3e37664239b",
+   "bytes": 7768209,
+   "drive_id": "1tLm2b8EAla3iEKw1_LVkiNBojWMTwSOp",
+   "sha256_do_provedor_prefixo": "f2393483c660c554"
+  },
+  {
+   "arquivo": "f33fe3d87b95__rolnik-1999-exclusao-territorial-violencia.pdf",
+   "sha256": "f33fe3d87b95fe744a8c95fa7d091be9c85e572a6550b360b3685104ee729f41",
+   "bytes": 231420,
+   "drive_id": "1n6NzI7163QU6I8Fqvq8FMIcsNb_f9Sd4",
+   "sha256_do_provedor_prefixo": "f33fe3d87b95fe74"
+  },
+  {
+   "arquivo": "f3b394c21644__08_IBGE_Censo2022_Indigenas_liv102018.pdf",
+   "sha256": "f3b394c21644e03a2e53895ec442cd606f65ed80615f9686dcb33c4eaac42672",
+   "bytes": 6011876,
+   "drive_id": "1I7DdhK_UJxLSrU9-ymcvBAPAWPIbPCmJ",
+   "sha256_do_provedor_prefixo": "f3b394c21644e03a"
+  },
+  {
+   "arquivo": "f44fe049e307__castro-2026-athis.pdf",
+   "sha256": "f44fe049e3072ad61d45393cb6c1aa69862d323f9cef94c46de9e9a6d298d8b4",
+   "bytes": 5892256,
+   "drive_id": "1SuECZPUrMbQmgv1smUZ9QcxWE5iqE81y",
+   "sha256_do_provedor_prefixo": "f44fe049e3072ad6"
+  },
+  {
+   "arquivo": "f46b2f53069c__03_IBGE_Sintese_Indicadores_Sociais_2023.pdf",
+   "sha256": "f46b2f53069cc8c41ba143b69cc7aaf1bc06e74634e96dfeef7532acdee29f57",
+   "bytes": 27441560,
+   "drive_id": "1YZ_UA7csns7PGHepnfIXbVM9p_Fzc4w7",
+   "sha256_do_provedor_prefixo": "f46b2f53069cc8c4"
+  },
+  {
+   "arquivo": "f4b6e55e0d24__ludmila-correia-2023-brasilia-sensivel-sons.pdf",
+   "sha256": "f4b6e55e0d2489d6e4e30c1374fc41dbad71951f2e5c31b1ee50ea0a9b9ce180",
+   "bytes": 85051965,
+   "drive_id": "1mNCU8OVrXejK6h--K1BviUlgX_DK9DJr",
+   "sha256_do_provedor_prefixo": "f4b6e55e0d2489d6"
+  },
+  {
+   "arquivo": "f53ca5b19751__viana-2024-autoconstrucao-aracaju.pdf",
+   "sha256": "f53ca5b19751a4ffb340c76c7a2782150985fea533e22c404c1ec8a10ed30c79",
+   "bytes": 320631,
+   "drive_id": "1JqgEN1JMUV4qyuvTaU4XU3ZjDfNMxmOk",
+   "sha256_do_provedor_prefixo": "f53ca5b19751a4ff"
+  },
+  {
+   "arquivo": "f7498e714e1e__12_EPE_BEN_Sintese_2024.pdf",
+   "sha256": "f7498e714e1e91469122fdc6717ed78c1e5edc04ffe499e5d131bab6f1356525",
+   "bytes": 2133661,
+   "drive_id": "1SiooRDQ91pR9fNf1J97QggwnQ9UcDeHa",
+   "sha256_do_provedor_prefixo": "f7498e714e1e9146"
+  },
+  {
+   "arquivo": "f99f7cf5d5f1__barros-monteiro-2022-jane-jacobs.pdf",
+   "sha256": "f99f7cf5d5f1de4311891b561785629aa6628368ae26072c4da5451a86f0e1b7",
+   "bytes": 2214465,
+   "drive_id": "19ofjXvWfwjG5inUS8iht7bgnX1deYdCt",
+   "sha256_do_provedor_prefixo": "f99f7cf5d5f1de43"
+  },
+  {
+   "arquivo": "f9ab56cd5d0e__falcao-2020-assistencia-tecnica.pdf",
+   "sha256": "f9ab56cd5d0e63aa80ed1de670b9213f9a6240600773e68312be0de29e7ec11f",
+   "bytes": 2573374,
+   "drive_id": "18sAEszkKgvUy4gNJyusV4L67SGxMFtXS",
+   "sha256_do_provedor_prefixo": "f9ab56cd5d0e63aa"
+  },
+  {
+   "arquivo": "facde25ecf35__simoes-leder-2024-assentamento-seriado.pdf",
+   "sha256": "facde25ecf35f83071e5af943273a0db0b7c56a487960efdb1b206a82da0eda3",
+   "bytes": 17234268,
+   "drive_id": "1IJdg9pJGtdz_qmIJaphwwLCWDy0lnix2",
+   "sha256_do_provedor_prefixo": "facde25ecf35f830"
+  },
+  {
+   "arquivo": "ff49f7863380__12_Flexibilidade_arquitetonica_HIS_UFC.pdf",
+   "sha256": "ff49f7863380bbc4df6dfc06e317191bed24272a9ece94e865397d1198330943",
+   "bytes": 4014741,
+   "drive_id": "1sbXnHxpWd3fhDVAZJIW4NkFRaWazJv-n",
+   "sha256_do_provedor_prefixo": "ff49f7863380bbc4"
+  }
+ ]
+}
