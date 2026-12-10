@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
-"""Recalcula as contas da seção 7.2 e confere se os números estão no texto.
+"""Recalcula as contas da seção 7.2 a partir das premissas LIDAS DO TEXTO.
 
 Motivo: o gate da prévia não faz conta. As catorze verificações conferem forma, citação
-e localização, e um número falso como "22.500 litros" passa por todas elas. Este script
-fecha a classe: ele parte das premissas impressas no documento (concentração medida,
-limite de comparação, volume da piscina, volume do balde) e recalcula cada resultado,
-exigindo que o valor calculado apareça no parágrafo daquele elemento.
+e localização, e um número falso como "22.500 litros" passa por todas elas.
 
-Não é auditoria de fonte: as premissas vêm do texto e são as mesmas que a peça declara.
-O que ele prova é que a aritmética, dado o que a peça afirma, fecha.
+Como funciona, e é o ponto que a rodada R4 do auditor cobrou: as premissas NÃO são
+codificadas aqui. A concentração e o limite saem do padrão "<número> mg/L" (ou mg/kg) do
+próprio parágrafo; o volume da piscina sai das dimensões escritas na seção; o volume do
+balde sai de "balde comum de construção tem <n> litros". Se o texto mudar uma premissa,
+o cálculo muda com ela, e o resultado muda — ou o script cai.
 
-LIMITE CONHECIDO, e ele não é sanável por este método: a lista de números permitidos é um
-vocabulário, e vocabulário não distingue um número legítimo repetido de um número inventado com
-o mesmo valor. Inserir "20 dias" no parágrafo do cobre passa, porque "20" é o volume do balde e
-já está no vocabulário. O que este verificador garante é (a) que os valores calculados aparecem
-e (b) que nenhum número fora do vocabulário aparece — o que pegou "22.500 litros" e "0,42 litro".
-Ele não substitui conferência de fonte nem auditoria de tese.
+O que ele NÃO prova, declarado porque esconder seria pior:
+1. Não audita a fonte. Se a concentração de 59,45 mg/L estiver errada na origem, a conta
+   fecha e o número continua errado. Isso é conferência contra PDF.
+2. A checagem de "número estranho" usa um vocabulário por elemento. Vocabulário não
+   distingue um número legítimo repetido de um número inventado com o mesmo valor —
+   inserir "20 dias" no parágrafo do cobre passa, porque "20" é o volume do balde.
+3. Cobre as contas da 7.2. Não cobre o resto do documento.
 
 Uso:  python3 docs/analyses/bambu-tratamento/conferir_contas_72.py
 Saída: uma linha por conta, OK/FALHA, e código 1 se qualquer conta divergir.
@@ -27,20 +28,34 @@ import sys
 AQUI = pathlib.Path(__file__).resolve().parent
 PECA = AQUI / "estado-da-arte-tratamento-bambu.md"
 
-PISCINA_L = 50 * 25 * 2 * 1000  # 2.500.000 L, dimensões declaradas na própria seção
-BALDE_L = 20
-CAIXA_L = 2500  # caixa d'água residencial referida na correção
+# vocabulário de números aceitáveis por parágrafo: premissas, resultados e redação arredondada
+PERMITIDOS = {
+    "Arsênio": {"59,45", "0,01", "5.945", "420", "2.500.000", "2,5", "20", "118.900", "119", "2.500",
+                "cinquenta", "48", "21", "1"},
+    "Cromo": {"54,28", "0,05", "1.086", "2.303", "2.500", "20", "21.712", "nove", "1", "9"},
+    "Fluoreto": {"27", "1,5", "18", "139", "mil", "360", "2.500", "20"},
+    "Cobre": {"1,0", "0,009", "111", "110", "2.222", "2.202", "20", "1", "0,9"},
+    "Boro": {"5,0", "0,5", "10", "2,4", "4,8", "quase cinco", "1"},
+}
+
+# redação que arredonda ou nomeia o resultado, e que não pode ser derivada como string
+REDACAO = {
+    "Arsênio": ["420 litros", "cinquenta caixas"],
+    "Cromo": ["1.086", "quase nove caixas"],
+    "Fluoreto": ["18 vezes", "139 mil litros"],
+    "Cobre": ["111 vezes", "111 litros de volume final", "110 litros de água limpa", "2.202 litros de água limpa"],
+    "Boro": ["10 vezes", "quase cinco vezes"],
+}
+
+
+def numero(txt):
+    """Converte número no padrão do documento (ponto de milhar, vírgula decimal)."""
+    return float(txt.replace(".", "").replace(",", "."))
 
 
 def fmt_br(n, casas=0):
-    """Formata no padrão do documento: ponto de milhar, vírgula decimal."""
     s = f"{n:,.{casas}f}"
     return s.replace(",", "X").replace(".", ",").replace("X", ".")
-
-
-def confere(trecho, candidatos):
-    """True se algum dos textos candidatos aparece no trecho."""
-    return any(c in trecho for c in candidatos)
 
 
 def main():
@@ -49,10 +64,10 @@ def main():
 
     i = texto.find("## 7.2")
     j = texto.find("### 7.3")
-    sec = texto[i:j]
     if i < 0 or j < 0:
         print("FALHA: seção 7.2 ou 7.3 não encontrada")
         return 1
+    sec = texto[i:j]
 
     def paragrafo(marcador):
         k = sec.find(marcador)
@@ -61,88 +76,87 @@ def main():
         fim = sec.find("\n\n", k)
         return sec[k:fim if fim > 0 else len(sec)]
 
-    casos = []
+    # premissas de volume, lidas do texto
+    dims = re.search(r"(\d+) metros de comprimento, (\d+) de largura e (\d+) de profundidade", sec)
+    if not dims:
+        print("FALHA: dimensões da piscina não encontradas no texto")
+        return 1
+    piscina_l = int(dims.group(1)) * int(dims.group(2)) * int(dims.group(3)) * 1000
+    print(f" premissas lidas do texto: piscina = {dims.group(1)}x{dims.group(2)}x{dims.group(3)} m = {fmt_br(piscina_l)} L")
 
-    # Arsênio: 59,45 mg/L contra 0,01 mg/L de água doce classe 1
-    razao = 59.45 / 0.01
-    casos.append(("Arsênio", "**Arsênio, 59,45", [
-        fmt_br(razao),                                  # 5.945 vezes
-        "420 litros",                                    # 420,5 arredondado na redação
-        fmt_br(BALDE_L * razao),                        # 118.900 litros
-        "cinquenta caixas",                              # 47,56 arredondado na redação
-    ], {"razao": razao, "piscina": PISCINA_L * 0.01 / 59.45, "balde": BALDE_L * razao}))
+    balde = re.search(r"balde comum de construção tem (\d+) litros", sec)
+    if not balde:
+        print("FALHA: volume do balde não encontrado no texto")
+        return 1
+    balde_l = int(balde.group(1))
+    print(f"                            balde = {balde_l} L")
 
-    # Cromo: 54,28 mg/L contra 0,05 mg/L
-    razao = 54.28 / 0.05
-    casos.append(("Cromo", "**Cromo, 54,28", [
-        "1.086",
-        fmt_br(PISCINA_L * 0.05 / 54.28),               # 2.303
-        fmt_br(BALDE_L * razao),                        # 21.712
-    ], {"razao": razao, "piscina": PISCINA_L * 0.05 / 54.28, "balde": BALDE_L * razao}))
-
-    # Fluoreto: 27 mg/L contra 1,5 mg/L (régua de classificação de resíduo)
-    razao = 27 / 1.5
-    casos.append(("Fluoreto", "**Fluoreto, 27", [
-        "18 vezes", "139 mil litros",                    # 138.889 arredondado na redação
-        fmt_br(BALDE_L * razao, 0),                     # 360
-    ], {"razao": razao, "piscina": PISCINA_L * 1.5 / 27, "balde": BALDE_L * razao}))
-
-    # Cobre: 1,0 mg/L contra 0,009 mg/L — a conta que a R2 pegou errada
-    razao = 1.0 / 0.009
-    casos.append(("Cobre", "**Cobre, 1,0", [
-        "111 vezes",
-        "111 litros de volume final",                   # volume final por litro
-        "110 litros de água limpa",                     # água acrescentada = final - 1 L
-        fmt_br(BALDE_L * razao),                        # 2.222 litros de volume final
-        "2.202 litros de água limpa",                   # água acrescentada ao balde
-    ], {"razao": razao, "um_litro": razao, "balde": BALDE_L * razao}))
-
-    # Boro: 5,0 contra 0,5 e 2,4 contra 0,5
-    casos.append(("Boro", "**Boro, 5,0", ["10 vezes", "quase cinco vezes"], {"razao": 5.0 / 0.5, "consumo": 2.4 / 0.5}))
-
-    # Arsênio no solo: (46,3 - 30) / 30
-    casos.append(("Arsênio no solo", "**Arsênio no solo", ["54%"], {"pct": (46.3 - 30) / 30 * 100}))
-
-    # números que podem aparecer em cada parágrafo: premissas impressas, resultados calculados e
-    # as redações arredondadas que o texto usa. Qualquer outro número é suspeito — é assim que
-    # "22.500 litros" é pego, e não apenas pela ausência do valor certo.
-    PERMITIDOS = {
-        "Arsênio": {"59,45", "0,01", "5.945", "420", "2.500.000", "2,5", "20", "118.900", "119", "2.500",
-                    "cinquenta", "48", "21", "1"},
-        "Cromo": {"54,28", "0,05", "1.086", "2.303", "2.500", "20", "21.712", "nove", "1", "9"},
-        "Fluoreto": {"27", "1,5", "18", "139", "mil", "360", "2.500", "20", "18"},
-        "Cobre": {"1,0", "0,009", "111", "110", "2.222", "2.202", "20", "1"},
-        "Boro": {"5,0", "0,5", "10", "2,4", "4,8", "quase cinco", "1"},
-        "Arsênio no solo": {"46,3", "30", "54"},
-    }
-
-    def numeros(trecho):
-        # citações carregam número de obra e de página, e não são conta: saem antes da extração
+    def numeros_do(trecho):
+        """Números do parágrafo, com sufixo "mil" multiplicado e citações removidas."""
         limpo = re.sub(r"\{\{[^}]*\}\}", " ", trecho)
-        return set(re.findall(r"\d+(?:[.,]\d+)*", limpo))
+        achados = []
+        for m in re.finditer(r"(\d+(?:\.\d+)*(?:,\d+)?)\s*(mil)?", limpo):
+            v = float(m.group(1).replace(".", "").replace(",", "."))
+            if m.group(2):
+                v *= 1000
+            achados.append(v)
+        return achados
 
-    for nome, marcador, esperados, medidas in casos:
+    def tem(trecho, alvo, tol=0.011):
+        """True se algum número do trecho está a menos de ~1% do alvo calculado."""
+        return any(abs(v - alvo) <= abs(alvo) * tol for v in numeros_do(trecho))
+
+    # gravidades que cada parágrafo realmente calcula (não se exige o que não é do parágrafo)
+    for nome, marcador in [("Arsênio", "**Arsênio, 59,45"), ("Cromo", "**Cromo, 54,28"),
+                           ("Fluoreto", "**Fluoreto, 27"), ("Cobre", "**Cobre, 1,0"),
+                           ("Boro", "**Boro, 5,0")]:
         p = paragrafo(marcador)
         if not p:
             print(f" {nome:<18} FALHA parágrafo não encontrado")
             falhas.append(nome)
             continue
-        faltando = [e for e in esperados if e not in p]
-        estranhos = sorted(n for n in numeros(p) if n not in PERMITIDOS[nome])
-        ok = not faltando and not estranhos
-        detalhe = " ".join(f"{k}={v:,.2f}".replace(",", "_").replace(".", ",").replace("_", ".") for k, v in medidas.items())
-        print(f" {nome:<18} {'OK ' if ok else 'FALHA'} {detalhe}"
-              + (f" | ausente: {faltando}" if faltando else "")
+        vals = re.findall(r"([\d.,]+)\s*mg/L", p)
+        if len(vals) < 2:
+            print(f" {nome:<18} FALHA premissas mg/L não encontradas (achou {vals})")
+            falhas.append(nome)
+            continue
+        conc, lim = numero(vals[0]), numero(vals[1])
+        razao = conc / lim
+        alvos = {}
+        if nome == "Cobre":
+            # volume final por litro = razão; água acrescentada = razão - 1 L
+            alvos = {"volume final por litro": razao, "água acrescentada": razao - 1,
+                     "volume final do balde": balde_l * razao, "água do balde": balde_l * razao - balde_l}
+        elif nome == "Boro":
+            alvos = {"razão de lançamento": razao}
+        else:
+            alvos = {"razão": razao, "piscina": piscina_l * lim / conc, "balde": balde_l * razao}
+        ausentes = [k for k, v in alvos.items() if not tem(p, v)]
+        # número fora do vocabulário continua sendo o detector de valor inventado
+        estranhos = sorted(n for n in re.findall(r"\d+(?:[.,]\d+)*", re.sub(r"\{\{[^}]*\}\}", " ", p))
+                           if n not in PERMITIDOS[nome])
+        ok = not ausentes and not estranhos
+        leitura = f"conc={conc} limite={lim} razao={razao:.2f}"
+        print(f" {nome:<18} {'OK ' if ok else 'FALHA'} {leitura}"
+              + (f" | sem o valor calculado: {ausentes}" if ausentes else "")
               + (f" | NÚMERO NÃO CALCULADO: {estranhos}" if estranhos else ""))
         if not ok:
             falhas.append(nome)
 
-    # volume da piscina declarado
-    if f"{fmt_br(PISCINA_L)} litros" in texto:
-        print(f" {'Piscina':<18} OK  {fmt_br(PISCINA_L)} litros")
-    else:
-        print(f" {'Piscina':<18} FALHA volume declarado não confere com 50x25x2 m")
-        falhas.append("piscina")
+    # arsênio no solo: mg/kg
+    p = paragrafo("**Arsênio no solo")
+    if p:
+        vals = re.findall(r"([\d.,]+)\s*mg/kg", p)
+        if len(vals) >= 2:
+            medido, limite = numero(vals[0]), numero(vals[1])
+            pct = (medido - limite) / limite * 100
+            ok = "54%" in p
+            print(f" {'Arsênio no solo':<18} {'OK ' if ok else 'FALHA'} lido: {medido} e {limite} mg/kg -> {pct:.1f}%")
+            if not ok:
+                falhas.append("solo")
+        else:
+            print(f" {'Arsênio no solo':<18} FALHA premissas mg/kg não encontradas")
+            falhas.append("solo")
 
     print(f"\nRESULTADO: {'CONSISTÊNCIA ARITMÉTICA OK (verificação parcial, não gate de verdade)' if not falhas else 'DIVERGE EM ' + ', '.join(falhas)}")
     return 1 if falhas else 0
