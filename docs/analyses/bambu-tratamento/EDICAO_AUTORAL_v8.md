@@ -8,7 +8,7 @@ frente: BAMBU-TRATAMENTO
 gaveta: bambu-tratamento
 responsavel_curadoria: Fabio F. Resck
 versao_resultante: 8
-data: 2026-12-11
+data: 2026-12-10
 ---
 
 # Edição autoral — v7 auditada → v8

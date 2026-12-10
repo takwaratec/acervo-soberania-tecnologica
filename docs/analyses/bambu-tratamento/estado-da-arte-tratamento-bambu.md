@@ -5,7 +5,7 @@ titulo: "Tratamento químico do bambu: durabilidade, exposição e custo ambient
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 8
-data_revisao: 2026-12-11
+data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento

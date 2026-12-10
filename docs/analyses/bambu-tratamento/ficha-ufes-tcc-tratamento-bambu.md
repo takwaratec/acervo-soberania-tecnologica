@@ -12,7 +12,7 @@ paginas: "31 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-11
+data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -23,7 +23,7 @@ hash_sha256: "cad731f98300d50a0233da49efb08247f9115e57e6bf31b4400e9903a1c1f292"
 hash_verificado_em: "2026-12-08"
 extracao: "/tmp/lote_tratamento/lote2/pacotes/ufes-tcc-tratamento-bambu/FONTE.md"
 extracao_sha256: "b7512358ba0c5a60b63bc8be49baa469c394ae49646fad3ebb261b8f89b1f62b"
-revisao_R4: "N1 e N2 em 2026-12-11 — números reconferidos contra o PDF custodiado; tabelas 5 e 6 e a receita da solução lidas na imagem renderizada; ver seção Revisão R4"
+revisao_R4: "N1 e N2 em 2026-12-10 — números reconferidos contra o PDF custodiado; tabelas 5 e 6 e a receita da solução lidas na imagem renderizada; ver seção Revisão R4"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
 ---
 
@@ -154,7 +154,7 @@ Vale também como **advertência de método**: a obra mostra que a literatura br
 - **Camada de texto nativa, sem OCR aparente.** Não há sinal de erro de OCR na extração; onde o original quebra linha no meio de uma frase, a citação reproduz a quebra com `\n> `.
 - **Notas de penetração sem correspondência numérica clara.** A Tabela 6 dá médias em "Notas" (0,33 a 2,27), mas a extração não traz a escala completa dos padrões de Sales-Campos (a Figura 5 só é referida, não descrita). A ficha registra como "nota", sem converter para porcentagem nem para profundidade em mm.
 
-## Revisão R4 — N1 e N2 (2026-12-11)
+## Revisão R4 — N1 e N2 (2026-12-10)
 
 Revisão feita contra o **PDF custodiado** (`cad731f9…`, 703.401 bytes, 31 páginas), não contra a extração. Todos os números da ficha foram procurados página a página no texto nativo; as duas páginas que sustentam o argumento — a da receita e a das tabelas — foram lidas na **imagem renderizada**.
 
@@ -166,7 +166,7 @@ Revisão feita contra o **PDF custodiado** (`cad731f9…`, 703.401 bytes, 31 pá
 | Autoria | **Confirmada**, com a ressalva já registrada: a folha de rosto **não declara orientador nem banca**, e não há ficha catalográfica nem folha de aprovação. A ficha não assume orientador. |
 | Natureza documental | **Monografia de conclusão de curso, com experimento próprio.** Não é revisão nem manual. |
 | Fonte integral e hash | **Conferida.** Hash e tamanho iguais ao declarado. |
-| Páginas citadas | **Conferidas uma a uma.** Nenhuma corrigida; duas passam a estar declaradas como lidas na imagem. |
+| Páginas citadas | **Conferidas uma a uma contra o PDF, e o deslocamento PDF → fólio foi medido em todas as 31 páginas:** fólio romano da PDF p. 3 à p. 8 (i a vi), e **deslocamento constante de 8** da p. 9 em diante (PDF 9 = fólio 1 … PDF 31 = fólio 23). As 15 citações com fólio da ficha conferem com essa regra. Nenhuma página errada. |
 | Método ou base documental | **Confirmado.** Substituição de seiva com CCB a 1%, 3/6/9 dias, sem inversão das peças, DIC fatorial idade × tempo × posição, cinco repetições, Tukey a 5%. |
 | Resultado / proposta / interpretação | **Separados.** O que é ensaio (penetração medida) e o que é sugestão do autor (inverter peças, romper diafragmas) estão ditos em seções distintas. |
 | Limitações | **Declaradas** na seção Limite desta ficha. |

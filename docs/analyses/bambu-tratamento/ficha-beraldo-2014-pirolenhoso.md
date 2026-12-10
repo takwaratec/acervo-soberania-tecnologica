@@ -12,7 +12,7 @@ paginas: "10 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-11
+data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -23,7 +23,7 @@ hash_sha256: "104c80306b380b155630b45bc96428a02b3493a32c9e3feaa939cabac2772cb9"
 hash_verificado_em: "2026-12-08"
 extracao: "/tmp/lote_tratamento/lote3/pacotes/beraldo-2014-pirolenhoso/FONTE.md"
 extracao_sha256: "e0be22d60242d9a57c629c792510c3a56bbf106da874a0cc7db3bbb3369f48cd"
-revisao_R4: "N1 e N2 em 2026-12-11 — números reconferidos contra o PDF custodiado; tabelas 1 a 4 e a curva de Em0 lidas no texto nativo e conferidas valor a valor; ver seção Revisão R4"
+revisao_R4: "N1 e N2 em 2026-12-10 — números reconferidos contra o PDF custodiado; tabelas 1 a 4 e a curva de Em0 lidas no texto nativo e conferidas valor a valor; ver seção Revisão R4"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
 ---
 
@@ -162,7 +162,7 @@ A curva de concentração existe apenas para propriedades mecânicas. Para perda
 - O texto afirma no resumo que os resultados não destrutivos não evidenciaram efeito dos fatores, e na discussão que houve diminuição significativa do módulo dinâmico atribuída à umidade. Não há tabela com valores de Ed, VPU ou perda de massa, o que impede qualquer verificação numérica dessas duas afirmações.
 - Ficou pendente confirmar, no PDF, se a Tabela 3 traz casas decimais com vírgula como na extração e se a coluna de 30% tem letras iguais em todas as durações por desenho ou por erro de composição.
 
-## Revisão R4 — N1 e N2 (2026-12-11)
+## Revisão R4 — N1 e N2 (2026-12-10)
 
 Revisão contra o **PDF custodiado** (`104c8030…`, 305.177 bytes, 10 páginas). Os números da ficha foram procurados página a página; as quatro tabelas e a curva de Em0 foram conferidas valor a valor no texto nativo.
 

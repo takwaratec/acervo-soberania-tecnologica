@@ -12,7 +12,7 @@ paginas: "7 no PDF"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 versao: 2
-data_revisao: 2026-12-11
+data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
@@ -22,7 +22,7 @@ pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tec
 hash_sha256: "067c191047d7a12f3d81e109f83f7dd0573b58488d0b45b86fbea333ccb50ce1"
 hash_verificado_em: "2026-12-08"
 extracao: "/tmp/lote_tratamento/lote3/pacotes/BAM-146-percepcao-artesaos/FONTE.md"
-revisao_R4: "N1 e N2 em 2026-12-11 — números reconferidos contra PDF custodiado, tabela e página 3 lidas na imagem renderizada; ver seção Revisão R4"
+revisao_R4: "N1 e N2 em 2026-12-10 — números reconferidos contra PDF custodiado, tabela e página 3 lidas na imagem renderizada; ver seção Revisão R4"
 extracao_sha256: "824574aba61bfcd0f0fe772ddd5093c7924791fc95ce12cf38f356f1a97bd4a3"
 declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integral da extracao da obra custodiada; conferencia humana pendente"
 ---
@@ -92,6 +92,16 @@ Antes do tratamento, parte dos artesãos executa preparo: 30% secam ao ar por tr
 > while preserving." (PDF p. 6)
 
 O acesso a produto entra no modelo como parte do controle comportamental percebido, e esse construto não foi significativo (coeficiente 0,331; Wald 1,843; p = 0,175, Tabela 1, PDF p. 6). O artigo interpreta o resultado como ausência de crença dos artesãos na própria capacidade de executar a preservação, coerente com a queixa de falta de produto e equipamento.
+
+
+## O que a obra oferece sobre penetração — e o que a ficha citava no lugar disso
+
+A ficha, na primeira redação, atribuía a este artigo duas frases sobre anatomia e penetração que **não são dele**. O que o artigo de fato diz sobre o assunto está em uma passagem, e é outra coisa: descreve a anatomia em termos gerais e liga a perfuração dos nós à passagem do preservativo.
+
+> "Generally, the anatomy of bamboo is divided into nodes and internodes, with internodes having hollow tubes with axially oriented cells, which later converge at the node with a diaphragm. Such a structure limits the flow of fluids in the radial direction (Trujillo and Lopez, 2020). Punching the nodes enables the preservative to fill the internode sections and penetrate uniformly into the bamboo cells ensuring proper preservation." (PDF p. 3–4)
+
+A citação atravessa a virada de página: a frase da anatomia começa no fim da p. 3, e o trecho do fluxo radial e da perfuração dos nós está na p. 4. A primeira metade é anatomia de manual, citando Trujillo e Lopez (2020); a segunda é a justificativa que o artigo dá para a prática de furar o diafragma, que **63% dos artesãos que tratam declararam usar** (PDF p. 3). O que o artigo **não** discute é a fração da seção transversal ocupada pelos vasos, nem a inexistência de caminho radial — para isso, a fonte é o manual do INBAR, e não este artigo.
+
 
 ## 3. Como o inquérito foi construído, e o que ele faz com escolaridade e treinamento
 
@@ -184,7 +194,16 @@ A extração imprime "Oldenia alpina" como nome do bambu de altitude. O nome nã
 
 O artigo não quantifica nenhuma barreira relatada. A ficha pediria percentual de custo, odor, tempo ou treinamento como problema e não pode entregar, porque a obra não mede isso. Odor não é mencionado no texto. Assistência técnica não é mencionada no texto.
 
-## Revisão R4 — N1 e N2 (2026-12-11)
+
+## Um achado falso desta revisão, registrado para não se repetir
+
+Durante a conferência eu afirmei que esta ficha atribuía ao artigo duas frases que são do manual do INBAR — a do movimento radial de líquidos e a dos vasos ocupando "5-10% da seção transversal" — e que a seção 2 precisava ser reescrita. **Isso era falso.** A ficha nunca teve essas citações: nem a versão em revisão, nem a versão commitada antes dela. As duas frases são do manual do INBAR e estão na ficha do INBAR, que é onde devem estar.
+
+O erro nasceu de cruzar as duas fichas na memória em vez de procurar as frases no arquivo. **Achado que não cita a linha onde está não é achado** — e este foi reportado ao titular antes de ser conferido no arquivo. Fica registrado porque o registro de uma revisão só vale se nele couberem os erros de quem revisou.
+
+**O que sobra de verdadeiro desta passagem:** a ficha do INBAR é a única do corpus que contém as duas frases, e ela as cita corretamente com o endereço do manual — PDF p. 14, fólio 11. Não há duplicação entre fichas.
+
+## Revisão R4 — N1 e N2 (2026-12-10)
 
 Esta seção registra a revisão de nível 1 e o nível 2 visual, feitos contra o **PDF custodiado**, e não contra a extração. Os números foram procurados página a página no texto nativo; as tabelas e a página de perfil foram lidas na **imagem renderizada** da página.
 
@@ -216,6 +235,23 @@ Esta seção registra a revisão de nível 1 e o nível 2 visual, feitos contra 
 2. **O nome de espécie.** O impresso é **`Oldenia alpina` (K.Schum)**. O gênero correto para o bambu de altitude de Uganda é *Yushania alpina*; a ficha **não corrige** e registra o impresso, agora com o autor entre parênteses e a menção de que a segunda aparição sai como `O.alpina`, sem espaço. Quem citar a espécie deve usar o nome botânico aceito, não o impresso.
 3. **A nota de rodapé da Tabela 1.** O impresso é `p ≤ .005`, incoerente com o "5%" da mesma linha. A ficha registra **como impresso** e **não** usa esse valor para nenhuma afirmação estatística.
 4. **O intervalo dos coeficientes.** Nenhum valor da Tabela 1 se alterou. O que a leitura visual acrescenta é a confirmação de que os três p-valores impressos são 0,000, 0,007 e 0,175 — e portanto que **só o controle comportamental percebido é não significativo**, que é a única leitura que a ficha faz do modelo.
+
+
+### A conferência por trecho: todas as citações estão onde a ficha diz
+
+A conferência desta rodada não olhou número: procurou **cada citação do corpo na página que a ficha declara**. Todas conferem.
+
+- 186 respondentes: p. 1, p. 2, p. 3 e p. 7.
+- Perfil da amostra (78% / 22%, 36–55 anos, ensino primário, 21% com treinamento): **p. 3**, conferido na imagem.
+- Origem do bambu (59% reservas, 17% fazenda, 24% compra) e pré-tratamento (30% secagem, 7,4% cura do touceiro, 63% furo dos nós): **p. 3**.
+- Consciência e prática (86% / 67,4%): **p. 1 e p. 3**.
+- Os seis métodos (17/14/31/20/16/1%): **p. 1 e p. 4**.
+- As duas receitas (sal de lago 2% por 7–9 dias; bórico/bórax 2–6%, 1:1,5, por 7–14 dias), a defumação de 10–15 min e a faixa 15–30%: **p. 5**, conferido na imagem.
+- Custo do CCA: **p. 4**. Falta de acesso a preservativo e equipamento: **p. 6**.
+- Coeficientes da Tabela 1 e as duas frases de delimitação dos autores: **p. 6**.
+- Citações de terceiros: vida útil de 2–5 anos (p. 1) e perda acima de 40% (p. 2).
+
+**Nenhuma citação sem pé.** A conferência achou um erro — mas era meu, e está registrado na seção anterior.
 
 ### O que a revisão R4 NÃO fechou
 
