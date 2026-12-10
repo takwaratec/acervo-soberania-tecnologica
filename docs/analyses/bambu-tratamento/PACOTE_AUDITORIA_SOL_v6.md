@@ -20,8 +20,8 @@ objeto_documento: "estado-da-arte-tratamento-bambu.md"
 
 Quatro perguntas, e o parecer não é regra de aceite deste acervo — é insumo de decisão do soberano.
 
-1. **A conta que traduz concentração em consequência está correta?** A seção 7.2 faz seis contas de diluição. Elas foram refeitas seis vezes nesta frente, por auditoria interna, e cada rodada achou algo. Quero uma sétima leitura, de fora.
-2. **As citações sustentam o que lhes é atribuído?** São 130 chamadas a 43 obras. A auditoria interna corrigiu seis que apontavam para obra errada. Quero saber se sobraram outras, conferindo contra os PDFs da custódia — o que o auditor interno não pôde fazer.
+1. **A conta que traduz concentração em consequência está correta?** A seção 7.2 faz seis contas de diluição. Elas foram refeitas seis vezes nesta frente, por revisão adversarial interna, e cada passagem achou algo. Quero uma leitura de fora.
+2. **As citações sustentam o que lhes é atribuído?** São 130 chamadas a 43 obras. Seis foram corrigidas por apontarem para obra errada. Quero saber se sobraram outras, conferindo contra os PDFs da custódia — conferência que a revisão interna não pôde fazer sem os originais.
 3. **O que a peça afirma não saber está honesto?** A seção 6.2 e a "o que esta gaveta não sabe" do índice listam pendências. A pergunta é se alguma delas foi transformada em conclusão em outro lugar do texto.
 4. **O que falta citar e mudaria o argumento?** O tema tem norma brasileira vigente e literatura que a peça pode ter ignorado. Achado aqui vale mais que estilo.
 
@@ -35,7 +35,7 @@ Quatro perguntas, e o parecer não é regra de aceite deste acervo — é insumo
 | Verificador de contas | `docs/analyses/bambu-tratamento/conferir_contas_72.py` | verificação parcial |
 | Verificador do índice | `docs/analyses/bambu-tratamento/conferir_numeros_readme.py` | mede a árvore |
 | Índice da gaveta | `docs/analyses/bambu-tratamento/README.md` | 66 fichas |
-| Acatamentos do ciclo interno | `ACATAMENTO_TECO_R1..R6.md` | 6 documentos |
+| Registro de acatamento da revisão interna | `ACATAMENTO_TECO_R1..R6.md` | 6 documentos (registro do sistema, não material de leitura) |
 
 Contagem medida na data da selagem: **9.817 palavras**, 34 seções, **130 citações**, **43 obras**, 66 fichas na gaveta, 22 objetos em custódia privada.
 
@@ -127,7 +127,7 @@ Escrito sem enfeite, porque é a primeira coisa que um auditor adversarial abre:
 
 Por ordem de fragilidade, escolhida por quem produziu:
 
-1. **A seção 7.2.** Seis contas, três rodadas de erro de unidade na auditoria interna. É o lugar mais provável de ainda haver defeito.
+1. **A seção 7.2.** Seis contas, e três erros de unidade encontrados na revisão interna. É o lugar mais provável de ainda haver defeito.
 2. **A analogia madeira → bambu** na Parte 4. O texto declara a transposição, mas o argumento depende dela mais do que a declaração admite.
 3. **O ensaio de Rusch.** É a única medição de campo do corpus, e a peça agora a usa para sustentar que o benefício está medido em um caso. Se a leitura da ficha estiver errada, o argumento cai com ela.
 4. **O gate flexibilizado.** O check 3 aceita localização por página, artigo ou anexo. Essa flexibilização foi feita nesta frente para acomodar fonte legal — e gate flexibilizado é candidato a vácuo. O auto-teste cobre o caso "sem localização", mas quem lê deve conferir por si.
@@ -146,4 +146,4 @@ Por ordem de fragilidade, escolhida por quem produziu:
 
 ## 11. Fronteira
 
-Esta frente entrega a gaveta `bambu-tratamento`: peça, prévia, fichas, custódia, índice e o registro de auditoria interna. **Não** entrega: homologação, decisão sobre qual tratamento usar, nem conclusão sobre as gavetas vizinhas BORO e COBRE, que foram herdadas e têm registro próprio.
+Esta frente entrega a gaveta `bambu-tratamento`: peça, prévia, fichas, custódia, índice e o registro de acatamento da revisão interna. **Não** entrega: homologação, decisão sobre qual tratamento usar, nem conclusão sobre as gavetas vizinhas BORO e COBRE, que foram herdadas e têm registro próprio.
