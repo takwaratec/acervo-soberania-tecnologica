@@ -28,28 +28,41 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## 1. A contagem, com o critério declarado
 
-| Ingrediente ativo | Produtos | Classe declarada |
-|---|---|---|
-| CCA (arseniato de cobre cromatado) | 9 | fungicida e inseticida |
-| Cipermetrina | 9 | inseticida (2 em mistura com tribromofenol) |
-| Tribromofenol | 9 | fungicida |
-| IPBC | 7 | fungicida (1 em mistura com cipermetrina) |
-| Cobre (tebuconazol + cobre, cobre-8-quinolato) | 4 | fungicida / inseticida |
-| Boro | 2 | fungicida e inseticida |
-| Óleo creosoto | 1 | fungicida e inseticida |
-| Tanino | 1 | fungicida |
+Critério: **ocorrências de cada ingrediente ativo na coluna "Ingrediente Ativo", nas 42 linhas de produto** (aba `Planilha3`, linhas 3–44). Produto com dois ativos conta nos dois. Não é participação de mercado, volume, tonelagem nem número de marcas.
 
-**Critério:** número de produtos em que o ingrediente ativo aparece. Produto com dois ativos conta nos dois. **Não é participação de mercado**, não é volume produzido e não é tonelagem: é registro, e registro não mede uso.
+| Ingrediente ativo | Produtos |
+|---|---|
+| Cipermetrina | 9 |
+| Tribromofenol | 8 |
+| CCA (arseniato de cobre cromatado) | 8 |
+| IPBC | 7 |
+| Deltametrina | 3 |
+| CCB | 2 |
+| Ciflutrina | 2 |
+| Carbendazim | 2 |
+| Cobre-8-quinolato | 2 |
+| Boro | 2 |
+| Fluoreto | 2 |
+| Tebuconazol | 1 |
+| Cobre | 1 |
+| Cobre + tebuconazol | 1 |
+| Propiconazol | 1 |
+| Óleo creosoto | 1 |
+| Tanino | 1 |
+
+**Histórico de correção:** a primeira versão desta ficha informava CCA 9 e tribromofenol 9, agrupava os compostos de cobre em uma linha de 4 e omitia CCB, ciflutrina, deltametrina e carbendazim. A revisão adversarial interna recontou a planilha e derrubou a tabela. O número de produtos (42) estava certo; a contagem por ingrediente não estava, e a soma 42 não a validava.
 
 ## 2. O que a lista permite concluir, e o que não permite
 
-**Permite concluir:** o creosoto tem um único produto registrado, o que confirma pela via administrativa o que o manual indiano já mostrava pela via técnica — é produto de nicho. O boro tem dois produtos, ambos do tipo bastão ou faixa de implantação ("Polesaver"), e não de calda para imersão, que é a forma que a oficina usaria. Existe **um** produto à base de tanino — o correlato registrado da formulação vegetal que a tese de Gauss mediu em laboratório.
+**Permite concluir:** o creosoto tem um único produto registrado (linha 21), o que confirma pela via administrativa o que o manual indiano mostrava pela via técnica — é produto de nicho. O boro tem dois produtos, ambos registrados com fluoreto sob o nome «Polesaver». O CCB tem dois produtos, e é o preservante do único estudo de durabilidade em campo do corpus. Existe um produto à base de tanino (linha 11, «Jimo Ecomofo»).
 
-**Não permite concluir:** qual preservante domina o mercado brasileiro. A lista é de registro, alguns registros estão cancelados ou vencidos (há um produto de CCA com registro cancelado em 2020 e vários com validade anterior a 2026), e produto registrado pode estar fora de produção.
+**Não permite concluir:** qual preservante domina o mercado brasileiro — é lista de registro, não de volume, e inclui registros cancelados e vencidos (há um produto de CCA com registro cancelado em 2020, linha 14, e vários com validade anterior a 2026). **E não permite concluir forma de aplicação:** a planilha não traz método, veículo nem apresentação de nenhum produto, e a ficha não atribui a ela bastão, faixa, gel ou calda para imersão — o que a primeira versão fazia.
+
+**Pergunta aberta, e é a que mais importa:** a planilha não diz se preservativo registrado para madeira pode ser aplicado em bambu. Verificar isso exige a legislação de registro, não a lista.
 
 ## 3. Por que isso importa para a tese
 
-O argumento da peça sobre acesso deixa de ser inferência e passa a ter base administrativa: **quem quer tratar com sal hidrossolúvel por difusão encontra dois produtos registrados no país**, e quem quer CCA encontra nove. Isso não prova que a oficina usa CCA; mostra que o caminho regulatório e o caminho técnico recomendado apontam para lados diferentes.
+O argumento da peça sobre acesso deixa de ser inferência e passa a ter base administrativa: o mercado legal de preservante é dominado por inseticidas e fungicidas industriais, com o creosoto reduzido a um produto e o boro a dois. **O que isso não prova** é que a oficina use CCA, nem que o registro exclua a calda de boro: a peça afirma apenas que o arsenal registrado e o caminho técnico recomendado não coincidem, e que a pergunta sobre aplicação em bambu está aberta.
 
 ## 4. O que falta
 

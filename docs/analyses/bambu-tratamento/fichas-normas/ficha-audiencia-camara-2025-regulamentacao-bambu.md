@@ -32,25 +32,30 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento **corroborado** por reportagem da Agência Câmara de 18/12/2025, que resume as mesmas falas e informações.
 
-## 2. O que a audiência acrescenta à tese
+## 2. Divergência entre as duas fontes oficiais
+
+As notas taquigráficas (p. 17) registram **42 projetos aprovados e R$ 304 milhões investidos entre 2024 e 2025** nos editais do MCTI das cadeias da sociobiodiversidade. A reportagem da Agência Câmara registra **cerca de R$ 44 milhões** para os mesmos editais. As duas são oficiais e não batem. A ficha não escolhe: registra a divergência, e a peça não usa nenhum dos números como base de argumento.
+
+## 3. O que a audiência acrescenta à tese
 
 Esta ficha sustenta **um achado que o corpus técnico não tinha**, e ele é jurídico, não experimental: **a indefinição da categoria do bambu é obstáculo econômico verificável**, não conjectura de pesquisador. A fala da Abafibras liga três coisas que a peça tratava separadas — dúvida de enquadramento ambiental, ausência de crédito de carbono, e dificuldade de financiamento.
 
 Registra-se também a **qualificação que o próprio setor fez**: o bambu nativo não é invasor, e o exótico sem manejo pode ser uma entre 1.642 espécies da lista do ICMBio. O documento não adota a qualificação como conclusão — registra que ela foi feita por quem defende o setor.
 
-## 3. O que NÃO se afirma
+## 4. O que NÃO se afirma
 
 - Nenhuma fala é atribuída a pessoa alguma sem que o registro a nomeie; onde o registro diz "(Não identificado)", a peça não atribui.
 - Não se afirma que a dúvida sobre invasora seja infundada, nem que a resposta correta seja uma das duas.
+- Não se afirma que a Resolução CONAMA 237/1997 «deixa em aberto» o enquadramento: a nota grafa «nº 237, de 2017» (erro de transcrição; a resolução é de 1997), e o que existe é **relato de um participante sobre uma dúvida**, não leitura do ato. O ato não está custodiado.
 - Não se afirma que exista decreto em elaboração, porque a audiência registra disposição de avançar, não minuta publicada.
 
-## 4. O que falta
+## 5. O que falta
 
 - Conferir a íntegra publicada da reunião (evento 80452) contra as notas.
 - Verificar se houve encaminhamento formal após a audiência — requerimento de informações, indicação, minuta de decreto.
 - Rastrear o Grupo Temático do Bambu na Câmara Setorial de Fibras Naturais do MAPA, citado em memória de reunião.
 
-## 5. Fontes desta ficha
+## 6. Fontes desta ficha
 
 - Notas taquigráficas: `camara_escriba_audiencia_20251216.pdf`, 448.332 bytes, sha256 `ec74caf3…`.
 - Reportagem oficial: `camara_1234751_cobra_regulamentacao.html`, 64.909 bytes.
