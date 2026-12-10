@@ -192,7 +192,7 @@ A consequência é metodológica e vale para todo o texto. Valor de água de con
 
 ### 5.1 O caminho sem química, e o que ele custa
 
-Se o preço ambiental do tratamento químico é o problema, a pergunta seguinte é o que existe no lugar. O conjunto tem quatro respostas, e nenhuma delas é gratuita.
+Se o preço ambiental do tratamento químico é o problema, a pergunta seguinte é o que existe no lugar. O conjunto tem quatro respostas, e as fontes consultadas não apresentam nenhuma delas como isenta de custo.
 
 O tratamento térmico em *Dendrocalamus asper* a 175 e 200 °C por 30 e 60 min, em vapor e em óleo de fritura usado, encontrou ótimo em 175 °C por 30 min {{[11], p. 10}}. A retração caiu de 4,03% para cerca de 2,2% e o inchamento de 8,54% para algo entre 4,68% e 5,80%. A resistência à flexão foi de 125,20 MPa para 85,81 MPa no vapor e 136,26 MPa no óleo. A perda de massa do tratamento não está no artigo, e não há ensaio biológico.
 
