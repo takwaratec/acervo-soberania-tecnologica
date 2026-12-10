@@ -51,14 +51,14 @@ para serem atacados primeiro.
 Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **120 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 73 fichas, a peça,
+- **121 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 73 fichas, a peça,
   a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
 - **73 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
   18 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 21 que estão em `fichas-normas/`,
   18 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **199 arquivos `.md`**, com 60 fichas
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **200 arquivos `.md`**, com 60 fichas
   acadêmicas, 40 instrumentos de pesquisa, 31 normas ou regulamentos, 20 fontes primárias privadas e
   12 sínteses críticas. Três `index.md` sem front matter, isentos pelo validador.
 
