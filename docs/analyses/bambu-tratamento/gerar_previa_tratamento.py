@@ -320,7 +320,7 @@ main p.ref {{ text-indent:-1.4em; padding-left:1.4em; margin-bottom:.7rem; font-
     return doc, {"palavras": palavras, "citacoes": n_cit, "secoes": len(blocos), "refs": len(refs)}
 
 
-def validar(doc, med):
+def validar_falhas(doc, med):
     print("=" * 68)
     print("VALIDAÇÃO — prévia do estado da arte")
     print("=" * 68)
@@ -338,11 +338,26 @@ def validar(doc, med):
     chk("2. seções da fonte", med["secoes"] == blocos, f"{med['secoes']}/{blocos}")
 
     cits = re.findall(r'<span class="cit">\(([^<]+)\)</span>', doc)
-    sem_pag = [c for c in cits if not re.search(r",\s*pp?\.\s*\d", c)]
+    # Localização válida: página (p./pp.), artigo (art.) ou anexo/lista. Fonte legal se cita por
+    # artigo, e exigir página ali inventaria número. As três formas são contadas e impressas, para
+    # que o auditor veja quantas citações usam cada uma em vez de confiar na etiqueta do check.
+    FORMA = {
+        "pagina": re.compile(r"pp?\.\s*\d"),
+        "artigo": re.compile(r"art\.\s*\d"),
+        "anexo": re.compile(r"\b(?:Anexo|Lista)\b"),
+    }
+    def forma(c):
+        for nome, rgx in FORMA.items():
+            if rgx.search(c):
+                return nome
+        return None
+    sem_pag = [c for c in cits if forma(c) is None]
     sem_ano = [c for c in cits if not re.search(r"(19|20)\d\d", c)]
     sem_autor = [c for c in cits if not re.match(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]", c)]
-    chk("3. citação autor, ano e página", bool(cits) and not sem_pag and not sem_ano and not sem_autor,
-        f"{len(cits)} citações" + (f" sem página={len(sem_pag)}" if sem_pag else ""))
+    conta = {k: sum(1 for c in cits if forma(c) == k) for k in FORMA}
+    chk("3. citação autor, ano e localização", bool(cits) and not sem_pag and not sem_ano and not sem_autor,
+        f"{len(cits)} citações " + " ".join(f"{k}={v}" for k, v in conta.items())
+        + (f" SEM LOCALIZAÇÃO={len(sem_pag)}: {sem_pag[:2]}" if sem_pag else ""))
 
     chk("4. piso de citações", len(cits) >= PISO_CITACOES, f"{len(cits)} (piso {PISO_CITACOES})")
 
@@ -397,34 +412,55 @@ def validar(doc, med):
           f"palavras: {med['palavras']:,} | {os.path.getsize(SAIDA):,} bytes")
     print(f"  saída: {SAIDA}")
     print(f"\nRESULTADO: {'TODOS OS CHECKS VERDES' if not falhas else 'VERMELHO em ' + ', '.join(falhas)}")
-    return not falhas
+    return falhas
+
+
+def validar(doc, med):
+    """True quando não há falha."""
+    return not validar_falhas(doc, med)
 
 
 def self_test():
+    """Cada caso injeta UM defeito e exige que a validação caia NO CHECK DAQUELE defeito.
+
+    Antes, qualquer vermelho contava como aprovação, e um check já vermelho na base fazia os dez
+    casos passarem sem provar nada. Agora cada caso declara o número do check que deve acusá-lo, e
+    o relatório imprime o que veio. Caso em que a falha esperada não aparece é reprovação, mesmo
+    que a validação tenha ficado vermelha por outro motivo.
+    """
     doc, med = montar()
     casos = [
-        ("citação sem página", re.sub(r'<span class="cit">\(([^)]*?)\)</span>',
+        ("citação sem localização", "3.", re.sub(r'<span class="cit">\(([^)]*?)\)</span>',
                                       lambda m: f'<span class="cit">({m.group(1).split(",")[0]}, 2025)</span>', doc, count=1), med),
-        ("marca crua", doc.replace("</main>", "<p>{{[1]}}</p></main>", 1), med),
-        ("âncora quebrada", doc.replace('href="#', 'href="#nao-', 1), med),
-        ("tarja de cabeçalho", doc.replace("<main>", '<header class="top"></header><main>', 1), med),
-        ("markdown cru", doc.replace("</main>", "<p>**cru**</p></main>", 1), med),
-        ("caminho de máquina", doc.replace("</main>", "<p>/Users/x</p></main>", 1), med),
-        ("tag órfã", doc.replace("</main>", "<p><section></main>", 1), med),
-        ("estado homologado", doc.replace("não homologado", "homologado"), med),
-        ("código de ficha herdada", doc.replace("</main>", "<p>BAM-055</p></main>", 1), med),
-        ("andaime de bastidor", doc.replace("</main>", "<p>a tabela saiu truncada na extração</p></main>", 1), med),
+        ("marca crua", "5.", doc.replace("</main>", "<p>{{[1]}}</p></main>", 1), med),
+        ("âncora quebrada", "7.", doc.replace('href="#', 'href="#nao-', 1), med),
+        ("tarja de cabeçalho", "8.", doc.replace("<main>", '<header class="top"></header><main>', 1), med),
+        ("markdown cru", "9.", doc.replace("</main>", "<p>**cru**</p></main>", 1), med),
+        ("caminho de máquina", "10.", doc.replace("</main>", "<p>/Users/x</p></main>", 1), med),
+        ("tag órfã", "13.", doc.replace("</main>", "<p><section></main>", 1), med),
+        ("estado homologado", "14.", doc.replace("não homologado", "homologado"), med),
+        ("código de ficha herdada", "11.", doc.replace("</main>", "<p>BAM-055</p></main>", 1), med),
+        ("andaime de bastidor", "12.", doc.replace("</main>", "<p>a tabela saiu truncada na extração</p></main>", 1), med),
     ]
+    base = validar_falhas(doc, med)
+    print(f"\n  base: {len(base)} falha(s)" + (f" — {base}" if base else " (nenhuma)"))
     ok = True
-    for nome, alt, m in casos:
+    for nome, esperado, alt, m in casos:
         if alt == doc:
-            print(f"  AUTO-TESTE INCONCLUSIVO: {nome}")
+            print(f"  AUTO-TESTE INCONCLUSIVO: {nome} (a injeção não alterou o documento)")
             ok = False
             continue
-        if validar(alt, m):
-            print(f"  AUTO-TESTE FALHOU: check não pegou '{nome}'")
+        novas = [f for f in validar_falhas(alt, m) if f not in base]
+        if not novas:
+            print(f"  AUTO-TESTE FALHOU: '{nome}' não produziu falha nova")
             ok = False
-    print(f"\nAUTO-TESTE: {'todo defeito foi recusado' if ok else 'HÁ CHECK CEGO'}")
+        elif not any(f.startswith(esperado) for f in novas):
+            print(f"  AUTO-TESTE FALHOU: '{nome}' caiu em {novas}, esperado check {esperado}")
+            ok = False
+        else:
+            acusado = [f for f in novas if f.startswith(esperado)][0]
+            print(f"  ok  {nome:<26} → {acusado}")
+    print(f"\nAUTO-TESTE: {'todo defeito caiu no check que devia acusá-lo' if ok else 'HÁ CHECK CEGO OU CASO MAL ATRIBUÍDO'}")
     return ok
 
 
