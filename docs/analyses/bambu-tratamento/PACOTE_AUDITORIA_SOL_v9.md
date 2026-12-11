@@ -26,7 +26,7 @@ O que mudou desde a v7, em uma página:
 
 - **A peça passou de 53 para 57 obras referenciadas** e de 169 para 176 citações. Quatro obras que estavam fichadas e fora da bibliografia entraram na redação, a pedido do autor, com citação, página e fonte. O remanejamento de numeração foi uniforme e conferido: nenhuma citação aponta para entrada inexistente, e a numeração segue a ordem da primeira citação.
 - **A numeração mudou em relação à v8 da peça e a todos os pareceres anteriores.** Quem citar esta peça por número de referência tem de usar a v9. O registro dessa inclusão é o arquivo indicado na seção 2.
-- **As quatro fontes novas foram consolidadas numa pasta única e pública de leitura no Drive**, com hash conferido do byte baixado. Na v7 havia fonte que só existia na máquina do autor; isso acabou.
+- **As quatro fontes novas foram consolidadas numa pasta única no Drive, de acesso restrito**, com hash conferido do byte baixado. Na v7 havia fonte que só existia na máquina do autor; isso acabou, e o acesso é concedido por conta (seção 6).
 ### 1.1 O que o parecer prévio pediu, e o que foi feito
 
 | Ajuste pedido | Situação | Onde se confere |
