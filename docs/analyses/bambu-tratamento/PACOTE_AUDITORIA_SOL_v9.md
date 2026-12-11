@@ -40,7 +40,7 @@ A reconciliação da Parte 2 não foi reconstrução independente: a fonte é o 
 
 ## 2. Onde está o material
 
-Commit de conteúdo desta rodada: **`81b40aa2`** (squash da PR #256 na `main`). Sobre ele entrou `c9375425` (correção de uma contagem do índice, sem efeito no texto da peça). Os números de linha citados abaixo valem para o `main` no commit `c9375425`.
+Commit de conteúdo desta rodada: **`98425611`**, na branch `sol-v8-pacote` desta PR. Ele é o commit que leva a peça à edição v10. O commit anterior na mesma branch (`07946840`) levava a v9 e **não deve ser usado para conferência**: os hashes da seção 8 são os do `98425611`. Os números de linha citados abaixo valem para esse commit.
 
 https://github.com/takwaratec/acervo-soberania-tecnologica
 
