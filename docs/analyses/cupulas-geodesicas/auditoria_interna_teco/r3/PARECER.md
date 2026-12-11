@@ -1,3 +1,15 @@
+---
+tipo_documental: sintese-critica
+gaveta: cupulas-geodesicas
+frente: CUPULAS-GEODESICAS
+estado_documental: em-revisao-documental
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: parecer produzido por agente de IA; conferencia e homologacao sao humanas
+versao: 1
+data_revisao: 2026-12-07
+---
+
 VOCÊ INTRODUZIU UM DEFEITO NOVO: A COBERTURA DE 132 CITAÇÕES NÃO ESTÁ DEMONSTRADA PELO ÍNDICE E PELAS UNIDADES CONSULTADAS.
 
 VEREDITO: **CORRIGIR_ANTES**

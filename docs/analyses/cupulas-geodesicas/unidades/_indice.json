@@ -3,9 +3,9 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-07",
  "metodo": "fitz (PyMuPDF 1.24.14), pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 161,
+ "total_unidades": 166,
  "por_decisao": {
-  "PASS": 156,
+  "PASS": 161,
   "REVISAR": 5,
   "FAIL": 0,
   "UNKNOWN": 0
@@ -313,16 +313,6 @@
    "slug": "melo-2014-lild-estruturas-autoportantes"
   },
   {
-   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A20.unidades.json",
-   "ficha_id": "FICHA_A20_Sasahara_2025_Aderencia_Bambu_Concreto",
-   "unidades": 2,
-   "por_decisao": {
-    "PASS": 2
-   },
-   "sha256": "47936a98dd2c47ed3928f0e09b338ebaaa7a5eb32ba5e0e9f21af1bea97eca89",
-   "slug": "sasahara-2025-aderencia-bambu-concreto"
-  },
-  {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A21.unidades.json",
    "ficha_id": "FICHA_A21_Torres_2021_Domos_Desplegables_Tese",
    "unidades": 2,
@@ -341,16 +331,6 @@
    },
    "sha256": "4039f7d3ff0a821ce1293dc6f7133c52e636c08265f05a6917e87ab352dbf1ed",
    "slug": "iso-22156-2022-capacidade-ligacoes"
-  },
-  {
-   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A23.unidades.json",
-   "ficha_id": "FICHA_A23_Portaria_IAP_125_2009",
-   "unidades": 2,
-   "por_decisao": {
-    "PASS": 2
-   },
-   "sha256": "815f0edff3204ebe9c09a4bf8c4b8e2c4a2e219efdfe8e2663f9c12113818243",
-   "slug": "portaria-iap-125-2009"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A24.unidades.json",
@@ -381,6 +361,36 @@
    },
    "sha256": "eb8408f807fa2897b6c01f91bf12ec7b35a9d51cd7b8039de3c2dc23cfe7ecd6",
    "slug": "brasil-lei-12484-2011"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A27.unidades.json",
+   "ficha_id": "FICHA_A27_Sasahara_2025_Aderencia_Bambu_Concreto",
+   "unidades": 3,
+   "por_decisao": {
+    "PASS": 3
+   },
+   "sha256": "7c36395025e2b5f8e64c0e3f9ea1a2a3b73933dfc0cb1d34a97e32549a644423",
+   "slug": "sasahara-2025-aderencia-bambu-concreto"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A20.unidades.json",
+   "ficha_id": "FICHA_A20_Pahuja_2025_Aderencia_Bambu_Concreto_Tratamentos",
+   "unidades": 2,
+   "por_decisao": {
+    "PASS": 2
+   },
+   "sha256": "c9995189d133bb5ca80d46fe9393e6461c324284a34012e8bb3c096cd1e39843",
+   "slug": "pahuja-2025-aderencia-bambu-tratamentos"
+  },
+  {
+   "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A23.unidades.json",
+   "ficha_id": "FICHA_A23_Portaria_IAP_59_2015",
+   "unidades": 4,
+   "por_decisao": {
+    "PASS": 4
+   },
+   "sha256": "b9ea7985c5418727c2a803513fd5947a2da2cc0d76a507dfa6a55e389d1ad0cc",
+   "slug": "portaria-iap-59-2015"
   }
  ],
  "metodo_do_elo": "slug = stem do arquivo .md da ficha; elo explicito, verificado contra o diretorio fichas/ (o gate de modalidade depende dele)",
