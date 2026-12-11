@@ -26,12 +26,12 @@ O que mudou desde a v7, em uma página:
 
 - **A peça passou de 53 para 57 obras referenciadas** e de 169 para 176 citações. Quatro obras que estavam fichadas e fora da bibliografia entraram na redação, a pedido do autor, com citação, página e fonte. O remanejamento de numeração foi uniforme e conferido: nenhuma citação aponta para entrada inexistente, e a numeração segue a ordem da primeira citação.
 - **A numeração mudou em relação à v8 da peça e a todos os pareceres anteriores.** Quem citar esta peça por número de referência tem de usar a v9. O registro dessa inclusão é o arquivo indicado na seção 2.
-- **As quatro fontes novas foram consolidadas numa pasta única no Drive, de acesso restrito**, com hash conferido do byte baixado. Na v7 havia fonte que só existia na máquina do autor; isso acabou, e o acesso é concedido por conta (seção 6).
+- **As sete fontes desta rodada estão numa pasta única de custódia, no Drive, com hash conferido do byte baixado.** Na v7 havia fonte que só existia na máquina do autor; isso acabou. A pasta é privada, e a seção 6 diz por quê.
 ### 1.1 O que o parecer prévio pediu, e o que foi feito
 
 | Ajuste pedido | Situação | Onde se confere |
 |---|---|---|
-| Confirmar as condições de redistribuição das sete fontes e preservar a fronteira entre custódia privada e acesso autorizado | **feito.** O link público foi revogado — acesso anônimo agora cai em tela de login, medido — e a pasta passou a acesso por conta. A tabela da seção 6 traz, por arquivo, o que o objeto declara sobre licença | seção 6 |
+| Confirmar as condições de redistribuição das sete fontes e preservar a fronteira entre custódia privada e acesso autorizado | **feito.** Custódia consolidada numa pasta única privada (a da frente), sem link público; a tabela da seção 6 traz, por arquivo, o que o objeto declara sobre licença — de sete, uma declara | seção 6 |
 | Corrigir a contagem residual de 53 obras no front matter | **feito.** `obras_citadas: 57`, com a divisão refeita por critério declarado: 37 acadêmicas e técnicas, 20 legais, normativas e administrativas | front matter da peça e seção 3 do registro de revisão |
 | Manter a homologação como atribuição do autor | **feito.** A frase do instrumento que atribuía a homologação ao auditor foi corrigida | seção 11 |
 | Incluir a narrativa autoral da Parte 2 no escopo da auditoria, cruzando com o relato do autor e com a documentação da frente CÚPULAS-GEODÉSICAS, sem reconstruir a história | **feito duas vezes.** A Parte 2 foi reconciliada com o registro (cinco divergências corrigidas e uma omissão preenchida) **e** virou bloco de auditoria com critério de aceite próprio | bloco 5, seção 4 |
@@ -135,37 +135,35 @@ Escritos com o mesmo peso das qualidades, porque auditor que descobre sozinho re
 5. **A peça trata de madeira onde não há dado de bambu, e diz que trata.** O custo em reais vem de uma obra de madeira, e o parágrafo nomeia isso na primeira frase.
 6. **A numeração foi remanejada nesta rodada.** Se algum parecer anterior citar "a entrada [38]" ou "a [39]", ele se refere à numeração antiga. Isto não é defeito da peça; é motivo para não cruzar pareceres velhos com a v9.
 
-## 6. Custódia — as sete fontes, com acesso restrito e licença declarada por arquivo
+## 6. Custódia — as sete fontes numa pasta única do Drive
 
-**A pasta não é pública.** O endereço público que a versão anterior deste instrumento oferecia foi **revogado**: o acesso anônimo cai hoje em tela de login do Google, medido. A razão é a que o parecer prévio apontou e eu acato: disponibilizar para leitura pública é distribuição, e acesso gratuito não é autorização para redistribuir.
-
-A pasta continua existindo, privada, em:
+**A pasta é a de custódia da frente, na conta do autor:**
 
 ```
-gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/bambu-tratamento-sol-r1-20261210/sources
+TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207
 ```
 
-**Para receber acesso**, diga qual conta do Google deve ser autorizada e ela é incluída como leitora da pasta. O acesso é por conta, nominal, e pode ser revogado ao fim da rodada.
+Ali estão as **sete** fontes desta rodada, o `MANIFESTO.json` (sete objetos, com bytes e sha256) e o `MANIFESTO_SHA256.txt`. Não há pasta paralela: a que esta rodada chegou a abrir foi descartada por ser cópia, e a custódia da frente é uma só.
 
-Método declarado: cada PDF foi enviado ao Drive, **baixado de volta** e o `sha256` recalculado sobre o byte baixado — 7 de 7 conferem com a tabela. Isso prova que o arquivo que você abre é o que a tabela descreve; **não** prova que ele coincide com o artigo publicado na editora.
+**Não há link público, e a razão é declarada:** de sete obras, **uma** declara licença no objeto (CC BY-NC-ND 4.0, no rodapé impresso da p. 1 do artigo de 2023). As outras seis não trazem termo no exemplar, e acesso gratuito não é autorização de redistribuição. A pasta é privada, e o acesso é dado a quem já tem acesso à conta do acervo. O que a peça faz com essas obras é o que se pode fazer: **autor, ano, página e referência completa**.
 
-| Arquivo | Bytes | SHA-256 (16 primeiros) | Obra (posição na v10) | O que o objeto declara sobre licença |
+Método declarado: cada PDF foi conferido baixando de volta, com o `sha256` recalculado sobre o byte baixado — **7 de 7** conferem com o manifesto, e o manifesto conferido no Drive é o mesmo do disco. Isso prova que o arquivo que você abre é o que a tabela descreve; **não** prova que ele coincide com o artigo publicado na editora.
+
+| Arquivo | Bytes | SHA-256 (16 primeiros) | Obra (posição na v10) | Licença declarada no objeto |
 |---|---|---|---|---|
-| `01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf` | 85.659 | `46bc421878d69ab4` | Liese, 1986 | **nada.** Sem termo de licença no exemplar |
-| `02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf` | 801.960 | `f7d073e77a746f19` | Kumar et al., 1994 — custodiada, **sem ficha** | **nada.** Sem termo no exemplar |
-| `03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf` | 1.872.909 | `86adc39a06516a7e` | INBAR, 1994 — **[26]** | **nada.** Sem termo no exemplar, e sem página de rosto |
-| `04_LIESE_1994_folia_forestalia_polonica_polymer_impregnation_scan.pdf` | 4.105.971 | `5eda503ce56df93a` | Liese, 1994 — custodiada, **sem ficha** | **nada.** Sem termo no exemplar |
-| `Perception-of-artisans-towards-bamboo-preservation-for-_2023_Advances-in-Bam.pdf` | 2.965.945 | `067c191047d7a12f` | Mwanja et al., 2023 — **[23]** | **CC BY-NC-ND 4.0**, impresso no rodapé da p. 1 |
-| `matsuoka-beraldo-2014-original.pdf` | 305.177 | `104c80306b380b15` | Matsuoka e Beraldo, 2014 — **[38]** | **nada.** Sem termo no exemplar |
-| `ufes-tcc-tratamento-bambu.pdf` | 703.401 | `cad731f98300d50a` | Ferreira, 2010 — **[44]** | **nada.** Sem termo no exemplar |
-
-**Consequência prática, e ela vale para a peça também:** de sete, **uma** declara licença. As outras seis não trazem termo no objeto, e por isso não se presume direito de redistribuir. O que a peça faz com elas é o que se pode fazer: **citar, com autor, ano, página e referência completa**. Onde a obra tem endereço público de origem, o leitor deve ir por ele.
+| `01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf` | 85.659 | `46bc421878d69ab4` | Liese, 1986 | **nada** |
+| `02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf` | 801.960 | `f7d073e77a746f19` | Kumar et al., 1994 — custodiada, **sem ficha** | **nada** |
+| `03_BAMBOO_AS_A_BUILDING_MATERIAL_INBAR_sem_pagina_de_rosto.pdf` | 1.872.909 | `86adc39a06516a7e` | INBAR, 1994 — **[26]** | **nada**, e sem página de rosto |
+| `04_LIESE_1994_folia_forestalia_polonica_polymer_impregnation_scan.pdf` | 4.105.971 | `5eda503ce56df93a` | Liese, 1994 — custodiada, **sem ficha** | **nada** |
+| `Perception-of-artisans-towards-bamboo-preservation-for-_2023_Advances-in-Bam.pdf` | 2.965.945 | `067c191047d7a12f` | Mwanja et al., 2023 — **[23]** | **CC BY-NC-ND 4.0**, no rodapé da p. 1 |
+| `matsuoka-beraldo-2014-original.pdf` | 305.177 | `104c80306b380b15` | Matsuoka e Beraldo, 2014 — **[38]** | **nada** |
+| `ufes-tcc-tratamento-bambu.pdf` | 703.401 | `cad731f98300d50a` | Ferreira, 2010 — **[44]** | **nada** |
 
 Duas das sete **não têm ficha**: são custódia de série de comparação, mantidas porque a peça as cita e porque servem de contraste. Estar custodiada e não ter ficha é limite declarado, não material faltando.
 
 **O que não vai no repositório público, e por que não pode estar lá:** os PDFs são obra de terceiros. O que se publica é a referência e o resultado da leitura, não o arquivo.
 
-**O que você não vai receber:** o acervo local completo, os lotes cifrados, as obras de editora fora deste pacote. O que não está nesta pasta não é objeto desta rodada.
+**O que não é objeto desta rodada:** o acervo local completo, os lotes cifrados, as obras de editora fora desta pasta. O que não está nas sete linhas acima não está em disputa aqui.
 
 ## 7. Como reproduzir
 
