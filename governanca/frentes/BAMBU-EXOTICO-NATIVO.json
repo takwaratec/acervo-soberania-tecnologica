@@ -1,0 +1,24 @@
+{
+ "front": "BAMBU-EXOTICO-NATIVO",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "eixo": "bambu",
+ "write_scope": [
+  "docs/analyses/bambu-exotico-e-nativo/**"
+ ],
+ "nome_humano": "Bambu Exotico e Nativo",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-10T00:00:00Z",
+ "estado": "ABERTA",
+ "ato_de_origem": "ORDEM=R4/SEPARAR-EIXO-GAVETA-FRENTE · FRENTE=BAMBU-EXOTICO-NATIVO · de FABIO",
+ "topico": "Eixo 06 do roteiro: presenca e enquadramento de bambu exotico e nativo no Brasil — lista federal de EEI em UC federais (Portaria ICMBio 510/2025), norma estadual do Parana (Portaria IAP 59/2015), medicao de expansao em UC, e area e volume do bambu nativo (Guadua) no Acre. Separada da frente politica por OBJETO: esta frente escreve a gaveta documental, nao a articulacao politica.",
+ "nao_escreve": [
+  "docs/analyses/regulamentacao-lei-bambu/**",
+  "docs/analyses/bambu-estrutural/**",
+  "docs/analyses/cupulas-geodesicas/**",
+  "docs/analyses/cooperacao-brasil-china/**",
+  "docs/analyses/bambu-tratamento/**",
+  "docs/analyses/pu-vegetal/**"
+ ],
+ "nota_de_ordem": "Gaveta do eixo entra no write_scope da frente do EIXO, nunca no de frente politica (ordem R4 de 2026-12-10). Frente politica cita gaveta alheia em cita_gavetas e nao a edita.",
+ "relacao_com_BAMBU-POLITICA": "BAMBU-POLITICA teve a emenda de write_scope NEGADA pelo soberano no mesmo ato. A leitura cruzada de fonte custodiada continua permitida; escrita no diretorio desta frente nao."
+}
