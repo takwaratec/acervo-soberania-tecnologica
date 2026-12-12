@@ -34,14 +34,14 @@
    "papel": "OBJETO AUDITADO"
   },
   {
-   "caminho_no_repositorio": "governanca/athis/MANIFESTO_CUSTODIA.json",
+   "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
    "bytes": 36084,
    "sha256": "77bf21cb6a1d7044e0ceff8b4c4d29669c8f58ac219258ea3dd3b0281d6641fb",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
   {
-   "caminho_no_repositorio": "governanca/athis/NOTA_DE_CUSTODIA.md",
+   "caminho_no_repositorio": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
    "bytes": 1718,
    "sha256": "cb508fba2294a5cd45394c2cba14b2fa0dda1695b2f72d69ed38460ee4f43587",
    "metodo": "git_show_no_commit",
@@ -83,7 +83,8 @@
    "bytes": 79370,
    "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97"
   },
-  "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo"
+  "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo",
+  "nota_de_localizacao": "a custódia declarada acompanha a obra e mora em docs/analyses/athis/, não em governanca/athis/"
  },
  "controle_negativo": {
   "rodado": "sim",
