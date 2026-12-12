@@ -77,10 +77,11 @@
    "_privado/governanca-operacional/extracoes/cobre/**"
   ],
   "no_drive": {
-   "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207",
-   "objetos": 7,
-   "sha_conferido_por": "BAMBU-SCIENCE_20261208",
-   "nota": "4 PDFs + OCR + 2 manifestos; sha de cada um confere com o MANIFESTO do proprio lote"
+   "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
+   "objetos": 52,
+   "bytes": 159554584,
+   "sha_conferido_por": "BAMBU-TRATAMENTO_20261212",
+   "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
   },
   "duplicata_declarada": {
    "objeto": "Liese 1986",
@@ -96,5 +97,35 @@
   "em": "2026-12-08",
   "o_que": "o lote do Drive tem 92 objetos, 75 lidos na primeira pagina; 63 nao se classificaram por elemento na pagina 1 e 0 objetos apresentaram creosoto. Falta varredura de corpo inteiro e falta fonte de creosoto.",
   "o_que_nao_foi_feito": "nenhuma ficha nova foi escrita, nenhuma fonte nova foi adquirida, nenhum contrato foi admitido. Frente aberta nao e frente em execucao."
+ },
+ "correcoes": [
+  {
+   "em": "2026-12-12",
+   "campo": "custodia_herdada.no_drive",
+   "valor_anterior": {
+    "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207",
+    "objetos": 7,
+    "sha_conferido_por": "BAMBU-SCIENCE_20261208",
+    "nota": "4 PDFs + OCR + 2 manifestos; sha de cada um confere com o MANIFESTO do proprio lote"
+   },
+   "valor_novo": {
+    "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
+    "objetos": 52,
+    "bytes": 159554584,
+    "sha_conferido_por": "BAMBU-TRATAMENTO_20261212",
+    "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
+   },
+   "motivo": "o lote anterior era parcial (7 objetos) e a divisao era por data de coleta, nao por assunto; o soberano determinou pasta unica da frente, e a custodia consolidada tem 52 objetos"
+  }
+ ],
+ "particao_em_gavetas": {
+  "data": "2026-12-12",
+  "ato": "Onda 4 do PLANO_FRENTES_GAVETAS_BAMBU_20261126, decisao do soberano de 2026-11-26",
+  "criterio": "origem do agente (sintetico/quimico x sustentavel), nao temperatura",
+  "gavetas": {
+   "bambu-tratamento": 48,
+   "bambu-tratamento-sustentavel": 4
+  },
+  "registro": "docs/analyses/bambu-tratamento-sustentavel/RENOMEACAO_2026-12-12.json"
  }
 }

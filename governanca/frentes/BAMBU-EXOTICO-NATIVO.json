@@ -1,32 +1,17 @@
 {
  "front": "BAMBU-EXOTICO-NATIVO",
  "repo": "takwaratec/acervo-soberania-tecnologica",
- "eixo": "bambu",
  "write_scope": [
-  "docs/analyses/bambu-exotico-e-nativo/**"
+  "docs/analyses/bambu-exotico-e-nativo"
  ],
- "nome_humano": "Bambu Exotico e Nativo",
+ "nome_humano": "Bambu exotico e nativo — o que a especie muda no desempenho e na politica",
  "aberta_por": "FABIO_SOBERANO",
- "aberta_em": "2026-12-10T00:00:00Z",
+ "aberta_em": "2026-12-12T14:30:00Z",
+ "topico": "Topico Bambu exotico/nativo. A gaveta do eixo 06 existe como trabalho pronto (23 arquivos, PR 261) e nao tinha frente. Frente propria, e nao emenda no BAMBU-POLITICA: emendar acoplaria a gaveta do eixo ao dono errado, e desfazer exigiria revogar escopo.",
+ "nota": "Frente aberta por decisao do soberano registrada em 2026-12-12 (grade de destinos: 6 gavetas, 3 frentes). O conteudo esta na PR 261 do acervo (hermes/bambu-exotico-nativo-20261210, 23 arquivos) e a pasta nasce com o merge dela. Nao reivindica bem-estar animal nem perfumaria — ambas ficam com BAMBU-POLITICA como citacao.",
+ "origem": "ATO_DA_REGENCIA_2026-12-12_GRADE_DE_DESTINOS",
  "estado": "ABERTA",
- "ato_de_origem": "ORDEM=R4/SEPARAR-EIXO-GAVETA-FRENTE · FRENTE=BAMBU-EXOTICO-NATIVO · de FABIO",
- "topico": "Eixo 06 do roteiro: presenca e enquadramento de bambu exotico e nativo no Brasil — lista federal de EEI em UC federais (Portaria ICMBio 510/2025), norma estadual do Parana (Portaria IAP 59/2015), medicao de expansao em UC, e area e volume do bambu nativo (Guadua) no Acre. Separada da frente politica por OBJETO: esta frente escreve a gaveta documental, nao a articulacao politica.",
- "nao_escreve": [
-  "docs/analyses/regulamentacao-lei-bambu/**",
-  "docs/analyses/bambu-estrutural/**",
-  "docs/analyses/cupulas-geodesicas/**",
-  "docs/analyses/cooperacao-brasil-china/**",
-  "docs/analyses/bambu-tratamento/**",
-  "docs/analyses/pu-vegetal/**"
- ],
- "nota_de_ordem": "Gaveta do eixo entra no write_scope da frente do EIXO, nunca no de frente politica (ordem R4 de 2026-12-10). Frente politica cita gaveta alheia em cita_gavetas e nao a edita.",
- "relacao_com_BAMBU-POLITICA": "BAMBU-POLITICA teve a emenda de write_scope NEGADA pelo soberano no mesmo ato. A leitura cruzada de fonte custodiada continua permitida; escrita no diretorio desta frente nao.",
- "correcao_de_regime_2026_12_12": {
-  "o_que_estava_errado": "este registro foi criado em governanca/frentes/ (espelho) e commitado, quando o catalogo que decide se a frente existe e o ref r4-claims, frentes_abertas/<NOME>.json. O espelho e copia derivada; JSON criado nele e autodeclaracao (A9.6).",
-  "ato_do_soberano": "ORDEM=R4/SEPARAR-EIXO-GAVETA-FRENTE · FRENTE=BAMBU-EXOTICO-NATIVO · de FABIO",
-  "o_que_falta": "o soberano ou a REGENCIA criar frentes_abertas/BAMBU-EXOTICO-NATIVO.json no ref r4-claims com este write_scope, e entao o espelho ser regerado a partir dele (derivacao exata). Enquanto isso, esta entrada e copia declarada, nao fonte.",
-  "medido_em": "2026-12-12",
-  "evidencia_de_inacessibilidade": "git ls-remote origin | grep r4-claims = vazio; git fetch origin +refs/heads/r4-claims = couldn't find remote ref",
-  "nao_contornar": "nao ampliar write_scope aqui; nao usar --admin"
- }
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "pendencia_declarada": "docs/analyses/bambu-exotico-e-nativo nasce com a PR 261."
 }

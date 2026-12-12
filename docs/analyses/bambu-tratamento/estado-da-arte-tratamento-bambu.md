@@ -4,16 +4,17 @@ tipo_documental: estado-da-arte
 titulo: "Tratamento químico do bambu: durabilidade, exposição e custo ambiental"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 9
+versao: 10
 data_revisao: 2026-12-10
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
 fontes_custodiadas: 63
-obras_citadas: 53
-obras_academicas_e_tecnicas: 43
-fontes_legais_normativas_e_administrativas: 10
+obras_citadas: 57
+obras_academicas_e_tecnicas: 37
+fontes_legais_normativas_e_administrativas: 20
+criterio_da_classificacao: "autor institucional (Brasil, conselhos, agencias, ABNT, camaras, policia) conta como legal, normativo ou administrativo; as demais contam como academicas e tecnicas"
 quadro_tecnico: "QUADRO_FICHAS_bambu-tratamento_lote4.html"
 tese: "a escolha do tratamento quimico se faz pelo uso: exposicao, retencao efetiva, perda de eficacia por lixiviacao e destino do residuo, medidos em conjunto, e nao pela preferencia por produto"
 pergunta_de_ligacao: "quanto tempo essa peca dura na minha obra: a mesma pergunta que a frente estrutural faz, respondida em parametros de exposicao"
@@ -59,17 +60,27 @@ A primeira cúpula foi construída em 2012, no Rio de Janeiro, e falhou de modo 
 
 Duas lições saíram dali, e as duas são de projeto, não de tratamento químico. A primeira é que **o bambu trabalha**: a peça muda de dimensão com a umidade, e uma ligação rígida transfere essa variação para o colmo, que racha. A segunda é que **reparo em ponta de colmo é ponto fraco**: preencher a ponta com material rígido resolve a entrada de água e cria outra concentração de esforço. A conexão semiflexível que este autor usa desde então nasceu dessa falha, e não de uma preferência de desenho.
 
-### 2.3 2013, Sítio Geranium: a conexão que funciona e o que ela custa
+### 2.3 2013–2014, Sítio Geranium: a conexão que funciona e o que ela custa
 
-Em 2013, no Sítio Geranium, em Brasília, foi construído um domo geodésico de frequência 3V, com **10 metros de diâmetro**, cerca de **78 m² de área** e **157 m² de superfície**, coberto com papelão resinado, montado em oficina aberta ao público ao longo de seis meses. A conexão já era semiflexível, com alma de bambu e espuma expansível de mamona dentro dos colmos — inclusive com os nós quebrados internamente para permitir a passagem da alma.
+Em 2013 comecei a confeccionar os componentes da cúpula que seria montada no ano seguinte: cortar colmo, furar nas posições certas, montar a ligação, testar o encaixe, refazer o que não deu certo. É a fase de oficina, e é nela que o desenho da conexão muda várias vezes — e é por isso que ela demora.
+
+A montagem foi em **2014**, no Sítio Geranium, em Brasília: domo geodésico de frequência 3 sobre icosaedro, **10 metros de diâmetro**, **165 varas**, coberto com papelão resinado em peças unidas por velcro. Levou **uma hora e trinta minutos**, com equipe pequena, e **sem nenhum artifício de içamento** — nem guindaste, nem macaco, nem torre. A estrutura foi erguida com as mãos pelos próprios montadores, fechando anéis a partir do centro, no alto, com a altura aparecendo conforme a base se completava.
+
+A conexão era **semiflexível de cabo de aço**, com o conjunto envolvido em poliuretano expansivo despejado em moldes feitos de embalagens plásticas recortadas e encaixadas sob o nó. Não havia disco de borracha. O molde de embalagem não era improviso de quem não tinha recurso: era o que se faz quando o desenho do molde ainda depende da geometria do nó e muda a cada protótipo.
 
 A estrutura funcionou. E o consumo de poliuretano foi **muito alto**, o que virou a métrica grosseira de aprendizado da série: reduzir o volume de resina por ligação passou a ser medida de domínio da técnica, não de economia de material.
 
-### 2.4 2014 a 2017: três anos e meio expostos, um reparo
+### 2.4 2014 a 2017: três anos expostos, oito varas rachadas e uma cobertura que não era para ficar
 
-O mesmo domo foi vistoriado em **agosto de 2014** e novamente em **dezembro de 2017** — três anos e meio de exposição. Nesse período houve **uma única intervenção corretiva**: colmos rachados pela exposição ao sol, preenchidos com RD70, um poliuretano de mamona. A estrutura foi declarada íntegra nas duas vistorias.
+Em **2017**, depois de três anos de exposição, fiz uma inspeção e encontrei **oito varas rachadas** entre as 165. Oito em 165 dá **4,85%**, e o número vale apenas pelo que é: a proporção de varas com rachadura naquela inspeção. Não é taxa anual de falha, não é medida de durabilidade, e não diz nada sobre as outras 157.
 
-Esse é o dado mais forte que a experiência própria oferece, e é preciso dizer exatamente o que ele é. É **observação de uma estrutura em serviço, com data de vistoria**, sobre a integridade da ligação e do colmo exposto — não é medição de retenção, não é ensaio biológico e não é perda de massa. Ele não prova que o tratamento preservou o colmo por três anos e meio; prova que a estrutura, com o detalhamento que tinha, permaneceu íntegra sob inspeção visual, com um reparo localizado. É mais do que a literatura de bancada oferece e menos do que uma curva de degradação.
+O reparo foi feito no local, com a estrutura em pé: poliuretano expansivo injetado nas fissuras, superfícies lixadas, impermeabilização refeita. É o único registro de manutenção desses anos, e o que ele mostra de mais útil é a possibilidade de manter a estrutura montada e tratar a peça doente no lugar. O que não foi medido, e faço questão de dizer, é quanto da capacidade a peça reparada recuperou: não houve ensaio antes nem depois, e sem isso a recuperação é expectativa.
+
+O que falhou naquela estrutura não foi a malha, foi a cobertura. O velcro foi soltando, as peças de papelão resinado se deformaram e por ali entrou água. Uma cobertura desenhada para montar e desmontar passou a enfrentar as exigências de instalação permanente, e não foi feita para isso. Falha de envelope, em componente concebido para outra condição de uso, não é falha do sistema de conexão, e o texto não usa uma para julgar a outra.
+
+Depois disso, o responsável local decidiu aplicar uma cobertura de **ferrocimento** sobre a malha de bambu. Fui consultado por telefone com a intervenção já em andamento, e adverti que aquela estrutura havia sido concebida para cobertura leve de papelão, não para receber cimento. Pelo que soube depois, algumas conexões cederam durante a intervenção e a estrutura acabou desmontada. Não acompanhei a falha nem a desmontagem; quando voltei ao local, encontrei os entulhos, e não os fotografei. Isso fica no texto com esse estatuto e não com outro: é **relato sobre evento que não presenciei**, sem data precisa, sem carga aplicada medida e sem mecanismo de falha observado. Quem quiser periciar a falha não vai encontrar aqui o material para isso.
+
+Esse é o dado mais forte que a experiência própria oferece, e é preciso dizer exatamente o que ele é. É **observação de uma estrutura em serviço, com data de inspeção**, sobre a integridade da ligação e do colmo exposto — não é medição de retenção, não é ensaio biológico e não é perda de massa. Ele não prova que o tratamento preservou o colmo por três anos; prova que a estrutura, com o detalhamento que tinha, permaneceu de pé sob inspeção visual, com um reparo localizado e com a cobertura falhando por conta própria. É mais do que a literatura de bancada oferece e menos do que uma curva de degradação.
 
 ### 2.5 2018: o forno, ou aprender a colher a própria fumaça
 
@@ -602,7 +613,7 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [11] THAPA, M.; PARKASH, V.; PANDEY, A.; KAUNDAL, R.; PAUL, S. *Bambusicolous endophytic fungi: a systematic review with an emphasis related on India*. Advances in Bamboo Science, v. 7, art. 100065, 2024. DOI 10.1016/j.bamboo.2024.100065. **Limite da fonte:** Revisão taxonômica com 24 estudos incluídos. A distinção endófito, sapróbio e patógeno é conceitual; não mede eficácia de tratamento. Ficha: `ficha-thapa-2024-fungos-endofiticos.md`.
 
-[12] SILVA, R. G. da. *Tratamento de bambu com ácido pirolenhoso contra a deterioração por brocas*. Dissertação (mestrado em Engenharia Agrícola), 2011. Sem DOI registrado. **Limite da fonte:** Conclui que 20 semanas não permitem inferir durabilidade. Mede broca e umidade, não fungo de podridão. Ficha: `ficha-silva-2011-pirolenhoso-brocas.md`.
+[12] SILVA, R. G. da. *Tratamento de bambu com ácido pirolenhoso contra a deterioração por brocas*. Dissertação (mestrado em Engenharia Agrícola), 2011. Sem DOI registrado. **Limite da fonte:** Conclui que 20 semanas não permitem inferir durabilidade. Mede broca e umidade, não fungo de podridão. Ficha: `../bambu-tratamento-sustentavel/ficha-silva-2011-pirolenhoso-brocas.md`.
 
 [13] MWANJA, C. K.; TERZIEV, N.; ISHENGOMA, R.; BANANA, A.; KALANZI, F. *Fungal degradation of bamboo treated with crude lake salt and a mixture of borax and boric acid*. Advances in Bamboo Science, v. 8, art. 100092, 2024. DOI 10.1016/j.bamboo.2024.100092. **Limite da fonte:** EN 113 com três fungos em 16 semanas. Classe de ensaio não é vida útil: não há campo nem intemperismo. Ficha: `ficha-mwanja-2024-sal-lago-borato-fungos.md`.
 
@@ -654,7 +665,7 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [37] KUMAR, S. *Microwave vacuum and conventional drying characteristics of round Dendrocalamus asper*. Advances in Bamboo Science, v. 7, art. 100064, 2024. DOI 10.1016/j.bamboo.2024.100064. **Limite da fonte:** Mede secagem, não tratamento preservativo. Não mede retração, densidade, resistência nem cor. Ficha: `ficha-kumar-2024-secagem-microondas.md`.
 
-[38] MATSUOKA, J. V.; BERALDO, A. L. *Efeito do tratamento com líquido pirolenhoso na resistência ao ataque de fungos em bambu*. Floresta, v. 44, n. 1, p. 11–20, 2014. Sem DOI registrado. **Limite da fonte:** o efeito que separa os grupos no ensaio é o solo (F = 42,54; p = 0,0000), e não a concentração do produto (F = 2,05; p = 0,0894). Não mede durabilidade em serviço nem em campo. Ficha: `ficha-beraldo-2014-pirolenhoso.md`.
+[38] MATSUOKA, J. V.; BERALDO, A. L. *Efeito do tratamento com líquido pirolenhoso na resistência ao ataque de fungos em bambu*. Floresta, v. 44, n. 1, p. 11–20, 2014. Sem DOI registrado. **Limite da fonte:** o efeito que separa os grupos no ensaio é o solo (F = 42,54; p = 0,0000), e não a concentração do produto (F = 2,05; p = 0,0894). Não mede durabilidade em serviço nem em campo. Ficha: `../bambu-tratamento-sustentavel/ficha-beraldo-2014-pirolenhoso.md`.
 
 [39] RUSCH, F.; CANDATEN, L.; BANDERA, E.; MANGINI, T. de S.; ZANCHETTA, L. da S.; TREVISAN, R.; WASTOWSKI, A. D. *Tratamento químico, durabilidade e lixiviação de bambu tratado e submetido a ensaio em campo de apodrecimento*. Pesquisa Florestal Brasileira (Embrapa/CNPF), v. 43, e202102187, p. 1-8, 2023. DOI 10.4336/2023.pfb.43e202102187. **Limite da fonte:** uma espécie (*Dendrocalamus asper*), um preservante (CCB por substituição de seiva), um sítio no Rio Grande do Sul e cinco anos de campo; mede índice de deterioração por avaliação visual, não perda de massa, e não converte o resultado em vida útil. Ficha: `ficha-pfb-2023-rusch-ccb-dendrocalamus.md`.
 

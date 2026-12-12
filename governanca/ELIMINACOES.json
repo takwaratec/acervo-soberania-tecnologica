@@ -10,6 +10,19 @@
    "motivo": "a fonte (Design of Rocket Stove with CFD Simulation, Stefanditya 2023) nao trata de bambu: zero ocorrencia de bamboo/bambu em 14.142 caracteres extraidos; objeto e fogao a lenha.",
    "autorizacao": "auditoria TECO de 2026-12-02, FAIL por comprovacao (0,17) e por objeto; autorizado pelo soberano em 2026-12-02",
    "por": "FABIO_SOBERANO"
+  },
+  {
+   "slug": "manifesto-custodia-his-athis-governanca-para-gaveta",
+   "caminho": "governanca/athis/MANIFESTO_CUSTODIA.json",
+   "sha256": "d1849c43e8f521f66c3388357f0457f80e8d7972a5a484e98ceb9f0e65ed2f4b",
+   "bytes": 35327,
+   "data": "2026-12-12",
+   "motivo": "governanca/athis saiu do escopo de HIS-ATHIS por colisao A9.2 com REGENCIA (que declara 'governanca'). O dossie de custodia pertence a gaveta: foi movido para docs/analyses/athis/MANIFESTO_CUSTODIA.json, com os caminhos e sha256 internos recalculados. O caminho antigo fica eliminado — mante-lo deixaria dois manifestos para o auditor.",
+   "autorizacao": "ato da REGENCIA de 2026-12-12, na mesma serie que retirou governanca/athis e governanca/frentes do write_scope de HIS-ATHIS (r4-claims 77d2f1c45, emenda autorizada pelo soberano)",
+   "por": "FABIO_SOBERANO",
+   "destino": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
+   "sha256_destino": "77bf21cb6a1d7044",
+   "nota": "sha256_destino abreviado; o manifesto da gaveta carrega o valor integral no commit da frente"
   }
  ]
 }

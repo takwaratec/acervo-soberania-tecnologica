@@ -1,0 +1,17 @@
+{
+ "front": "EDUCACAO-CATEDRA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/educacao-catedra"
+ ],
+ "nome_humano": "Educação e cátedra do bambu — formação técnica e cadeira universitária",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-12T14:30:00Z",
+ "topico": "Topico Educacao/Catedra. Se o bambu nao entra na formacao tecnica nem na universidade, o conhecimento morre com quem o pratica. Separar capacitacao (existe) de formacao tecnica (falta) e medir por que.",
+ "nota": "Frente aberta por decisao do soberano registrada em 2026-12-12 (grade de destinos: 6 gavetas, 3 frentes). Lastro medido pela frente antes da abertura: 60 arquivos em _aquisicao_frentes/educacao-catedra-bambu, 5 fichas conferidas (validate_frontmatter --strict: 5, 0 erros), custodia de 65 arquivos com 53 integros. Achado que define o escopo: art. 53 da LDB — catedra nao nasce de decreto federal, nasce de decisao interna de universidade; por isso a gaveta e propria e nao subpasta de regulamentacao-lei-bambu. O ESCOPO.json antigo apontava docs/analyses/regulamentacao-lei-bambu/educacao/**, caminho que nao existe — corrigido nesta abertura.",
+ "origem": "ATO_DA_REGENCIA_2026-12-12_GRADE_DE_DESTINOS",
+ "estado": "ABERTA",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "pendencia_declarada": "docs/analyses/educacao-catedra nasce com as 5 fichas ja conferidas."
+}

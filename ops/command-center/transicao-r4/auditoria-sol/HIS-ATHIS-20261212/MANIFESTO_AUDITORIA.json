@@ -1,0 +1,134 @@
+{
+ "SCHEMA": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+ "VERSAO": "1",
+ "GERACAO": "R4",
+ "DATA": "2026-12-12",
+ "AUTORIDADE": "FABIO (pedido de auditoria externa, 2026-12-12)",
+ "STATUS": "ABERTO",
+ "SUBSTITUI": "nenhum",
+ "manifest_id": "HIS-ATHIS-AUDIT-20261212-R1",
+ "status": "ABERTO",
+ "tipo": "CONTEUDO",
+ "frente": "HIS-ATHIS",
+ "alvo": {
+  "repository": "takwaratec/acervo-soberania-tecnologica",
+  "branch": "main",
+  "caminho_do_objeto": "docs/analyses/athis/estado-da-arte.md",
+  "ancora": "O manifesto NÃO nomeia o próprio commit: campo que nomeia o próprio commit não consegue ser verdadeiro, porque escrevê-lo muda o hash. A âncora é o sha256 do manifesto, publicado no ponteiro ops/command-center/auditoria-atual/HIS-ATHIS.json, e o auditor confere esse hash contra o arquivo que abriu. Os objetos se autenticam pelo sha256 de cada fonte e pela custódia.",
+  "como_o_auditor_confere": "1) abre o ponteiro na main; 2) confere o sha256 do manifesto contra o campo manifest_sha256; 3) para cada fonte, o sha256 do arquivo aberto tem de bater; 4) para cada obra citada, o binário da custódia tem de bater com o sha256 do MANIFESTO_CUSTODIA",
+  "aviso": "main != alvo para quem lê por branch solto: o objeto se autentica pelo sha256, não pelo branch"
+ },
+ "pergunta": "O texto publicado sustenta, nas 23 obras que cita e nas 15 seções que tem, cada afirmação que faz sobre o conteúdo dessas obras, e as lacunas que ele declara são de fato lacunas da literatura e não da leitura do autor?",
+ "fora_de_escopo": [
+  "estilo, extensão, estrutura e gênero do texto (é texto de leitura para público geral, não peça de apreciação, não minuta de política, não parecer técnico)",
+  "as 116 obras custodiadas como corpus: só se audita o que o texto afirma, não a gaveta inteira",
+  "as 8 fichas da frente como objeto de ficha: os aparatos viajam para permitir refazer a conta, não para serem aprovados",
+  "homologação: auditor aponta, não homologa"
+ ],
+ "fontes": [
+  {
+   "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
+   "bytes": 42541,
+   "sha256": "db8ae957fd290be6fc13ebfe4a9d1ae0f4366294e499be0d49ee791ffffcb6e0",
+   "metodo": "git_show_no_commit",
+   "papel": "OBJETO AUDITADO"
+  },
+  {
+   "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
+   "bytes": 36084,
+   "sha256": "c15e4716c98306c38dc5fb47158651eaed8b10e42cd6ddc175fb5c72533021df",
+   "metodo": "git_show_no_commit",
+   "papel": "custódia declarada das obras"
+  },
+  {
+   "caminho_no_repositorio": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
+   "bytes": 2062,
+   "sha256": "f0c6536ea75c021b5c8d68bb6d8f9cdb545996edd287968c29f9c621f1733aaa",
+   "metodo": "git_show_no_commit",
+   "papel": "aritmética 53/116/111"
+  },
+  {
+   "caminho_no_repositorio": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/aparatos/GATE_FICHAS.json",
+   "bytes": 53154,
+   "sha256": "0879bcf792cd4f7730b37208c38f8fa318b7a7bfb24bfd98248164d40b3a4f33",
+   "metodo": "publicado_neste_pacote",
+   "papel": "aparato: 611 valores medidos nas 8 fichas, 202 divergentes"
+  },
+  {
+   "caminho_no_repositorio": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/aparatos/GATE_VALOR_POR_PAGINA.json",
+   "bytes": 57751,
+   "sha256": "764aa4fb35ff8245ff9c51c7c69c1c30d7229d1039514e4691926348ef662157",
+   "metodo": "publicado_neste_pacote",
+   "papel": "aparato: 146 valores do manuscrito e a triagem"
+  },
+  {
+   "caminho_no_repositorio": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/aparatos/CITACOES_ESTADO_DA_ARTE.json",
+   "bytes": 21559,
+   "sha256": "146f329ec7ae7e0232800c3058e1670f3ed7ff1b4dd321d19c40b398fa01d789",
+   "metodo": "publicado_neste_pacote",
+   "papel": "aparato: 129 citações e o deslocamento de página por obra"
+  }
+ ],
+ "custodia_privada": {
+  "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/pdf",
+  "objetos": 116,
+  "bytes": 1513864907,
+  "regra": "um arquivo por obra, nomeado pelo prefixo de 12 caracteres do sha256 seguido do nome original. O auditor resolve o binário pelo prefixo do sha256 que o manifesto lista, e confere o sha256 do arquivo baixado contra o declarado antes de ler.",
+  "conferencia": {
+   "sha256_local_igual_provedor": "116 de 116",
+   "nome_do_objeto_bate_com_sha": "116 de 116"
+  },
+  "pdf_da_peca": {
+   "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
+   "bytes": 79370,
+   "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97"
+  },
+  "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo",
+  "nota_de_localizacao": "a custódia declarada acompanha a obra e mora em docs/analyses/athis/, não em governanca/athis/"
+ },
+ "controle_negativo": {
+  "rodado": "sim",
+  "o_que_testa": "que o inventário não autentica o que não é destas obras",
+  "caso": "sha256 de zeros contra o arquivo '0200d0273608__maricato-2000-urbanismo-periferia-globalizada.pdf'",
+  "sha_declarado_falso": "0000000000000000000000000000000000000000000000000000000000000000",
+  "saida_esperada": "NAO_BATE",
+  "instrucao": "rode este par. Se ele devolver BATE, seu conferidor está aceitando qualquer hash e nenhum achado de integridade da rodada vale"
+ },
+ "criterios": [
+  "C1 VERDADE_DE_FONTE — cada afirmação sobre conteúdo de obra: a obra custodiada diz o que o texto diz? CONFIRMA quando o texto não diz mais que a fonte; CONTRADIZ quando diz mais, diz diferente, ou atribui a quem não disse; NAO_VERIFICAVEL quando a afirmação é juízo do autor declarado e não afirmação sobre fonte.",
+  "C2 LACUNA_É_DA_LITERATURA — as seis ausências da seção 'Aquilo que nenhum dos estudos mede' são ausências da literatura ou da leitura do autor? Para cada uma: procure no corpus a obra que a preenche. Achar uma derruba o item inteiro.",
+  "C3 ATRIBUICAO — cada autor-ano do texto corresponde à obra citada: mesmo autor, mesmo ano, mesma obra, mesmo objeto. Nome trocado é CONTRADIZ mesmo quando o conteúdo confere.",
+  "C4 ARITMETICA — os números declarados no texto fecham entre si e com os aparatos publicados: '15 seções', as contagens por seção, o 0,636/0,685/0,823/0,914 do estudo de construtibilidade, os 23 e 18 por cento, os 978 contratos, os 116/111 objetos da custódia. Divergência aqui é CONTRADIZ.",
+  "C5 AUSÊNCIA_DE_APARATO É INTENCIONAL — o texto não traz página, revisão nem nota de método. Não trate a ausência como defeito: julgue se, sem aparato, o leitor externo consegue conferir a afirmação pelo corpus. Se não conseguir, diga qual afirmação ficou irrastreável, e isso é achado."
+ ],
+ "formato_resposta": {
+  "campos_obrigatorios": [
+   "VEREDITO_GERAL",
+   "ITENS",
+   "FUROS",
+   "O_QUE_ESTA_RODADA_NAO_PROVA",
+   "CONFIRMADOS"
+  ],
+  "VEREDITO_GERAL": "APROVADO | APROVADO_COM_RESSALVAS | REPROVADO, em uma linha, com a razão",
+  "ITENS": "um por critério C1..C5, com veredito por critério e a evidência (obra, trecho, página do binário)",
+  "FUROS": "lista ABERTA, sem teto. Cada furo com: afirmação do texto (citação literal), o que a fonte diz (citação literal e página), e o conserto que você propõe. Furo que não tem conserto proposto é opinião, e não entra",
+  "CONFIRMADOS": "o que você testou para derrubar e não conseguiu, listado. Serve para o autor saber onde não precisa voltar",
+  "O_QUE_ESTA_RODADA_NAO_PROVA": "limites do seu acesso e da sua leitura"
+ },
+ "severidade": {
+  "DERRUBA": "afirmação falsa sobre a fonte, atribuição trocada, número que não fecha",
+  "RESSALVA": "afirmação verdadeira que a fonte não sustenta sozinha, ou que exige contexto que o texto omite",
+  "OBSERVACAO": "não é erro, é sugestão"
+ },
+ "limites": [
+  "o auditor lê o publicado e o Drive; não vê runtime, nem as 8 fichas em estado de trabalho, nem a extração de texto de onde os valores foram lidos",
+  "hash prova integridade do arquivo, não prova que o arquivo é a obra citada nem que a citação corresponde à página: isso se lê na página 1 e na página citada",
+  "o aparato publicado não é objeto de aprovação: ele existe para você refazer a conta e para você ver onde o autor já sabe que o instrumento falha",
+  "esta rodada não homologa nada. Homologação é ato do soberano"
+ ],
+ "esteira_local": {
+  "status": "NAO_RODADA",
+  "por_que": "declarado em voz alta, não escondido. A auditoria local Codex/Luna mede o publicado e o que não está publicado, e o autor sabe que ela não rodou. Este manifesto não a apresenta como feita",
+  "aviso": "Art. 5.2 da Constituição R4 manda a esteira local preceder a externa, e ela NÃO rodou. Este manifesto declara isso em vez de omitir. O soberano pediu o despacho externo agora e essa é a decisão dele, registrada aqui para que nenhum leitor futuro leia o pacote como se a esteira tivesse passado."
+ }
+}
