@@ -324,8 +324,11 @@ def main(argv=None):
                     # declarou — e nenhum commit no espelho passa (medido em 06/12).
                     if escopo.rstrip("/").endswith(".json") and not proprio.rstrip("/").endswith(".json"):
                         continue   # arquivo de frente não é gaveta: não contém nem é contido por diretório
-                    if escopo.rstrip("/") == proprio.rstrip("/"):
-                        continue
+                    # Aqui NÃO se pula igualdade. `escopo == proprio` é justamente o caso mais grave do
+                    # A9.2 — duas frentes com o mesmo dono — e o `continue` que existia nesta linha
+                    # deixava passar exatamente ele, enquanto o teste `test_a9_2_escopo_identico...`
+                    # seguia vermelho desde antes. Medido em 2026-12-12: X e Y ambos com
+                    # docs/analyses/x/** davam VEREDITO=PASS.
                     if contem(escopo, proprio):
                         tipo = "idêntico a" if escopo == proprio else "contém"
                         colisoes.append({"frente": nome, "tipo": tipo, "escopo": escopo})
@@ -408,6 +411,20 @@ def main(argv=None):
     manifesto_ilegal, manifesto_concedido = [], []
     _conferencia = None
     for it in itens:
+        # RENOMEAR NÃO É UM STATUS: SÃO DOIS. `git diff --name-status` emite `R097\t<antigo>\t<novo>`
+        # numa linha só, com status "R097" — que não começa com "D". Sem separar, o caminho ANTIGO
+        # nunca entra em `deles` (logo, nenhum ato de eliminação o alcança) e cai direto em `fora`.
+        # Consequência medida em 2026-12-12, PR 264: mover um arquivo de um diretório que saiu do
+        # escopo produzia `FORA R097 <caminho antigo>` impossível de autorizar — nem com ato, nem sem
+        # ato. O rename era recusado por construção, e a única saída era copiar em vez de mover,
+        # deixando duas cópias (uma delas fora do escopo de quem copiou).
+        # Regra: mover DENTRO do escopo continua livre; mover PARA FORA dele é deleção do caminho
+        # antigo e exige ato (A9.3), mais a inclusão do caminho novo.
+        if it["status"].startswith("R") and len(it["paths"]) >= 2:
+            antigo, novo = it["paths"][0], it["paths"][1]
+            if not dentro(antigo, a.permitir):
+                deles.append({"status": "D", "path": antigo, "origem": f"rename->{novo}"})
+            it = {"status": "A", "paths": [novo]}
         for p in it["paths"]:
             total += 1
             if it["status"].startswith("D"):
