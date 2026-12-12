@@ -1,0 +1,33 @@
+{
+ "data": "2026-12-12",
+ "motivo": "Onda 4 Fase 2 do PLANO_FRENTES_GAVETAS_BAMBU_20261126: partição decidida em 26/11/2026 pelo soberano — a gaveta de tratamento se divide por ORIGEM DO AGENTE (sintético/químico x sustentável), não por temperatura nem por função",
+ "criterio": "sustentável = agente de origem biológica ou renovável e processo de baixa agressão (pirolenhoso, vinagre pirolisado, bi-óleo). Térmico com aditivo sintético e todo preservante industrial (CCA, CCB, boro, DOT, sal de lago, tungue+zircônia, PDMS) fica em bambu-tratamento (sintético/químico)",
+ "movidos": [
+  {
+   "de": "docs/analyses/bambu-tratamento/ficha-beraldo-2014-pirolenhoso.md",
+   "para": "docs/analyses/bambu-tratamento-sustentavel/ficha-beraldo-2014-pirolenhoso.md",
+   "bytes": 21979,
+   "sha256": "7751478fd76dfb261069fa034441faeaed84fb10fed1b8a5e610a4e3d9fcbe62"
+  },
+  {
+   "de": "docs/analyses/bambu-tratamento/ficha-silva-2011-pirolenhoso-brocas.md",
+   "para": "docs/analyses/bambu-tratamento-sustentavel/ficha-silva-2011-pirolenhoso-brocas.md",
+   "bytes": 18240,
+   "sha256": "f3cdefd6954b44319d2d8c58e89a9dc878425912b046db19aa598604da867107"
+  },
+  {
+   "de": "docs/analyses/bambu-tratamento/ficha-pimentel-bio-oleo.md",
+   "para": "docs/analyses/bambu-tratamento-sustentavel/ficha-pimentel-bio-oleo.md",
+   "bytes": 17090,
+   "sha256": "fc055dd9bdec179d0e2e29f33e44583ff32a28aad9a39933cd37732c5cf17ab9"
+  },
+  {
+   "de": "docs/analyses/bambu-tratamento/ficha-arsyad-2020-vinagre-cupim.md",
+   "para": "docs/analyses/bambu-tratamento-sustentavel/ficha-arsyad-2020-vinagre-cupim.md",
+   "bytes": 18750,
+   "sha256": "f476c4f2ab1ba4cd18bb9a7d8e43162800bd9d19d79dabe264b852a95b67f583"
+  }
+ ],
+ "ficam_em_bambu-tratamento": 48,
+ "total_fichas_da_frente": 52
+}
