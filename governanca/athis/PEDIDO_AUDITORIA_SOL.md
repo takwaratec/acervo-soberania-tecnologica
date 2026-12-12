@@ -7,7 +7,7 @@
 ## O que você recebe
 
 1. O texto-fonte, em `docs/analyses/athis/estado-da-arte.md`, na PR 259, `https://github.com/takwaratec/acervo-soberania-tecnologica/pull/259`, branch `hermes/athis-estado-da-arte-publico-20261210`. O PDF não entra no repositório, porque o check de governança recusa PDF rastreado. Ele está na custódia, em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf`, 79.370 bytes, sha256 `f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97`.
-2. O manifesto de custódia em `governanca/athis/MANIFESTO_CUSTODIA.json`, que lista as 116 obras com `sha256`, `bytes` e `drive_id`.
+2. O manifesto de custódia em `docs/analyses/athis/MANIFESTO_CUSTODIA.json`, que lista as 116 obras com `sha256`, `bytes` e `drive_id`.
 3. Os binários, no Drive, em `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/pdf`, um arquivo por obra, nomeado pelo prefixo do `sha256`. O `sha256` local foi conferido contra o do provedor em 116 de 116 objetos.
 
 O texto é público. Ele não traz página, não traz marcação de revisão, não traz nota de método e não traz nenhuma referência a auditoria. Isso é deliberado, e é o primeiro ponto que você deve testar, porque a ausência de aparato é o que permite a um texto afirmar mais do que a fonte sustenta sem que ninguém perceba.
