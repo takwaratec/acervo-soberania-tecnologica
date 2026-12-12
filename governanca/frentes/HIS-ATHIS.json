@@ -3,7 +3,6 @@
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
   "docs/analyses/athis",
-  "mkdocs.yml",
   "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212"
  ],
  "nome_humano": "HIS/ATHIS — habitação de interesse social e assessoria técnica",
@@ -36,5 +35,6 @@
    "nao_autoriza": "nada alem deste caminho. ops/command-center/** segue fora do escopo da frente.",
    "tambem_removeu": "governanca/athis e governanca/frentes — o A9.2 recusa sobreposicao com REGENCIA, que declara 'governanca'. A frente pede emenda a regencia para reaver governanca/athis; ate la, o dossie de custodia mora na propria gaveta, docs/analyses/athis/"
   }
- ]
+ ],
+ "motivo_da_emenda": "mkdocs.yml sai: o indice do site nao e da gaveta athis. Ficou com HIS-ATHIS desde a abertura e por isso as tres gavetas novas (educacao, bioeconomia, exotico) nao tem entrada de menu — nenhuma delas pode editar o arquivo que HIS-ATHIS detem, e a A9.2 prohibe dois donos. Passa a EDITORIAL, dono unico."
 }
