@@ -37,3 +37,13 @@ Os documentos legados deste eixo foram preservados em quarentena até que fonte,
 - [Plataformas digitais e bioeconomia amazônica — Silva et al. (2025)](plataformas-digitais-bioeconomia-amazonica-2025.md)
 - [Crescimento de árvores com terra preta amazônica — de Freitas et al. (2026)](dark-earths-crescimento-arvores-2026.md)
 - [Biochar e o eucalipto — Maia et al. (2021, cap. 13)](maia-biochar-eucalipto-2021.md)
+
+## Herdadas da coleção `bioeconomia/` (2026-12-12)
+
+Duas fichas que estavam na coleção de aquisição `bioeconomia/` passam a esta gaveta por decisão da regência de 2026-12-12 (*"BIOECONOMIA-AMAZONICA
+herda as 2 fichas de bioeconomia/"*). **O nome designa um objeto só a partir daquela data.** Ambas têm o PDF custodiado com sha256 e **zero
+menção a bambu**.
+
+- [Bioeconomia para a Amazônia Legal: estratégia inovadora ou "lugar comum"? — Jaeger (2022)](jaeger-2022-bioeconomia-amazonia-lugar-comum.md)
+- [Evolução das disparidades da extração vegetal e da silvicultura na Amazônia Legal — Santos e Braga (2012)](santos-braga-2012-disparidades-extracao-silvicultura.md)
+
