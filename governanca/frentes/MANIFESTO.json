@@ -111,8 +111,8 @@
    "bytes": 764
   },
   "BAMBU-EXOTICO-NATIVO.json": {
-   "sha256": "7c8025160517bc0beb513da8d3f8d7b76bc7cb82b768a235ac4f0f158af8be47",
-   "bytes": 1477
+   "sha256": "cff19c63d8f8c3d5b7ac17d27d020864be6d4bd3d28d120335891848626bf0a1",
+   "bytes": 2387
   }
  },
  "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho",

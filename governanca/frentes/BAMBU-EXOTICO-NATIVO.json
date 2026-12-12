@@ -20,5 +20,13 @@
   "docs/analyses/pu-vegetal/**"
  ],
  "nota_de_ordem": "Gaveta do eixo entra no write_scope da frente do EIXO, nunca no de frente politica (ordem R4 de 2026-12-10). Frente politica cita gaveta alheia em cita_gavetas e nao a edita.",
- "relacao_com_BAMBU-POLITICA": "BAMBU-POLITICA teve a emenda de write_scope NEGADA pelo soberano no mesmo ato. A leitura cruzada de fonte custodiada continua permitida; escrita no diretorio desta frente nao."
+ "relacao_com_BAMBU-POLITICA": "BAMBU-POLITICA teve a emenda de write_scope NEGADA pelo soberano no mesmo ato. A leitura cruzada de fonte custodiada continua permitida; escrita no diretorio desta frente nao.",
+ "correcao_de_regime_2026_12_12": {
+  "o_que_estava_errado": "este registro foi criado em governanca/frentes/ (espelho) e commitado, quando o catalogo que decide se a frente existe e o ref r4-claims, frentes_abertas/<NOME>.json. O espelho e copia derivada; JSON criado nele e autodeclaracao (A9.6).",
+  "ato_do_soberano": "ORDEM=R4/SEPARAR-EIXO-GAVETA-FRENTE · FRENTE=BAMBU-EXOTICO-NATIVO · de FABIO",
+  "o_que_falta": "o soberano ou a REGENCIA criar frentes_abertas/BAMBU-EXOTICO-NATIVO.json no ref r4-claims com este write_scope, e entao o espelho ser regerado a partir dele (derivacao exata). Enquanto isso, esta entrada e copia declarada, nao fonte.",
+  "medido_em": "2026-12-12",
+  "evidencia_de_inacessibilidade": "git ls-remote origin | grep r4-claims = vazio; git fetch origin +refs/heads/r4-claims = couldn't find remote ref",
+  "nao_contornar": "nao ampliar write_scope aqui; nao usar --admin"
+ }
 }
