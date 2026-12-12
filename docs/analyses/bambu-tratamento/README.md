@@ -1,12 +1,12 @@
 ---
 schema: ACERVO_GAVETA_R1
 tipo_documental: indice
-titulo: "Bambu tratamento: preservação, resíduo e contaminação"
+titulo: "Bambu tratamento sintético/químico: preservação, resíduo e contaminação"
 gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
 estado_documental: em-revisao-documental
-versao: 2
-data_revisao: 2026-12-09
+versao: 3
+data_revisao: 2026-12-12
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 objeto: "tratamento e preservacao de bambu por elemento quimico ativo, com o residuo pos-tratamento como problema proprio"
@@ -20,9 +20,16 @@ Esta gaveta reúne o que se sabe sobre preservar bambu e sobre o que sobra depoi
 elemento químico ativo do preservante, e não por produto comercial, porque o mesmo sal aparece em
 três marcas e o mesmo resíduo aparece em quatro rotas de descarte.
 
-Ela nasceu em duas etapas. Em 28 de novembro de 2026 o soberano absorveu as frentes BORO e COBRE
-nesta gaveta. Em 8 de dezembro de 2026 a gaveta foi retirada do escopo da BAMBU-SCIENCE e passou a
+Ela nasceu em duas etapas. Em 28 de novembro de 2026 a gaveta absorveu as frentes BORO e COBRE. Em 8 de dezembro de 2026 a gaveta foi retirada do escopo da BAMBU-SCIENCE e passou a
 ser frente própria, com escopo próprio. Nenhum arquivo foi apagado em nenhuma das duas etapas.
+
+Em 12 de dezembro de 2026 ela deixou de ser a única gaveta de tratamento: a decisão de 26/11/2026 (Onda 4 do
+plano da frente) partiu o tratamento em duas, por **origem do agente**. As quatro fichas de pirolenhoso, vinagre
+pirolisado e bi-óleo foram para [`bambu-tratamento-sustentavel`](../bambu-tratamento-sustentavel/README.md), com
+hash conferido; esta gaveta fica com o tratamento **sintético/químico** — preservante industrial, boro, cobre,
+termorretificação com aditivo — e com as normas, os limites regulatórios e o resíduo. A partição não homologa
+nada e não apagou arquivo: o registro do movimento está em
+[`RENOMEACAO_2026-12-12.json`](../bambu-tratamento-sustentavel/RENOMEACAO_2026-12-12.json).
 
 ## O estado da arte, e é aqui que se começa
 
@@ -51,14 +58,14 @@ para serem atacados primeiro.
 Medição de 9 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **128 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 73 fichas, a peça,
+- **126 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 69 fichas, a peça,
   a prévia, o gerador, o pacote, os três relatórios de rodada, a nota de creosoto e os manifestos de lote.
-- **73 fichas** contadas por `tipo_documental`, que é o critério correto: 52 `ficha-academica`,
+- **69 fichas** contadas por `tipo_documental`, que é o critério correto: 48 `ficha-academica`,
   18 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 21 que estão em `fichas-normas/`,
   18 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **206 arquivos `.md`**, com 60 fichas
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **204 arquivos `.md`**, com 60 fichas
   acadêmicas, 40 instrumentos de pesquisa, 31 normas ou regulamentos, 20 fontes primárias privadas e
   12 sínteses críticas. Três `index.md` sem front matter, isentos pelo validador.
 
