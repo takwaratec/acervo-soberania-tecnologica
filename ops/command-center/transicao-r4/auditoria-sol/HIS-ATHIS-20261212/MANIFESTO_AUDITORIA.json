@@ -42,8 +42,8 @@
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
-   "bytes": 2058,
-   "sha256": "9d6fe00e6b6867bd6e2f742c3058444d59765421a8aa99d61cf85a74932edc88",
+   "bytes": 2062,
+   "sha256": "f0c6536ea75c021b5c8d68bb6d8f9cdb545996edd287968c29f9c621f1733aaa",
    "metodo": "git_show_no_commit",
    "papel": "aritmética 53/116/111"
   },

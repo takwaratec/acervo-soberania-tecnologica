@@ -1,10 +1,10 @@
 ---
-tipo_documental: sintese-critica
+tipo_documental: documento-institucional
 estado_documental: em-revisao-documental
 titulo: "Nota de custódia — os três números do lote"
 gaveta: his-athis
 data_revisao: 2026-12-12
-responsavel_curadoria: Fabio Takwara
+responsavel_curadoria: HIS-ATHIS
 declaracao_ia: texto produzido com assistência de inteligência artificial, sob curadoria e responsabilidade do autor
 ---
 
