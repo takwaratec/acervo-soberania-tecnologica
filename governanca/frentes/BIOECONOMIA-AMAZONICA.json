@@ -1,0 +1,17 @@
+{
+ "front": "BIOECONOMIA-AMAZONICA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/bioeconomia-amazonica"
+ ],
+ "nome_humano": "Bioeconomia amazonica — o que a floresta em pe vale, e para quem",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-12T14:30:00Z",
+ "topico": "Topico Bioeconomia. A gaveta existe com 7 fichas; a frente nao. Nome designava dois objetos (a gaveta e uma pasta de aquisicao com 2 fichas): a partir desta abertura designa um so, e a pasta menor e absorvida.",
+ "nota": "Frente aberta por decisao do soberano registrada em 2026-12-12 (grade de destinos: 6 gavetas, 3 frentes). A gaveta docs/analyses/bioeconomia-amazonica JA EXISTE com 7 fichas com front matter; o que faltava era frente responsavel. Nao colide: SOBERANIA-SOCIAL declara apenas docs/analyses/soberania-social (o plano de 2026-12-12 previa bioeconomia como sub-eixo dela; a decisao posterior deu-lhe gaveta e frente proprias, e por isso SOBERANIA-SOCIAL nao a reivindica).",
+ "origem": "ATO_DA_REGENCIA_2026-12-12_GRADE_DE_DESTINOS",
+ "estado": "ABERTA",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "absorve": "_aquisicao_frentes/bioeconomia/ (2 fichas) — pasta menor, mesmo objeto"
+}
