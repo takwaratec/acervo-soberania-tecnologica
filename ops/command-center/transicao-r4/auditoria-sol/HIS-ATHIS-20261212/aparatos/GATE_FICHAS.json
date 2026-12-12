@@ -1,0 +1,2429 @@
+{
+ "balbim": {
+  "ficha": "fichas-r4/balbim-2023-melhorias-habitacionais-athis.md",
+  "extracao": "extracao-rodada2/ipea-nt48-melhorias-athis.txt",
+  "valores": 61,
+  "divergentes": [
+   {
+    "p_citada": 2,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     6,
+     8,
+     10,
+     11,
+     12
+    ],
+    "frase": "efe de gabinete da Presidência do Conselho de Arquitetura e Urbanismo do Brasil, Nunes é assessor especial da mesma Presidência e Marinho é consultora do CAU/BR"
+   },
+   {
+    "p_citada": 4,
+    "valor": "139",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     23
+    ],
+    "frase": "4) e sintetiza, para público ampliado, os resultados do relatório de pesquisa de 139 páginas publicado em 2023"
+   },
+   {
+    "p_citada": 11,
+    "valor": "17",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     17
+    ],
+    "frase": " seção, que ocupa da página 11 à 17 e concentra a modelagem: problema, causas críticas, consequências, objetivos, público-alvo, fatores de contexto e resultados"
+   },
+   {
+    "p_citada": 17,
+    "valor": "21",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     21,
+     24
+    ],
+    "frase": "A quinta seção, de apontamentos estratégicos, vai da página 17 à 21"
+   },
+   {
+    "p_citada": 7,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     5,
+     9,
+     10,
+     12,
+     17
+    ],
+    "frase": "5), apoiada em Balbim e Krause de 2014 e em Santos de 1999"
+   },
+   {
+    "p_citada": 16,
+    "valor": "15",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     15
+    ],
+    "frase": "15) e sete de desfavoráveis"
+   },
+   {
+    "p_citada": 15,
+    "valor": "16",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     16,
+     23
+    ],
+    "frase": "16)"
+   },
+   {
+    "p_citada": 6,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     5,
+     10,
+     13,
+     14
+    ],
+    "frase": "urbanos duráveis tinham ao menos um componente de precariedade de infraestrutura, edilícia ou fundiária, o que o texto cifra em mais de 24 milhões de domicílios"
+   },
+   {
+    "p_citada": 8,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     5,
+     10,
+     13,
+     14
+    ],
+    "frase": "ra de apenas duas seleções, foram escolhidos 61 projetos no valor total de R$ 115 milhões, diante de demanda de quase R$ 1,7 bilhão apresentada para pré-seleção"
+   },
+   {
+    "p_citada": 12,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     5,
+     10,
+     13,
+     14
+    ],
+    "frase": " a incompatibilidade das normas técnicas, ambas de nível 4 e ambas lidas como efeito de uma política voltada quase exclusivamente à construção de novas unidades"
+   },
+   {
+    "p_citada": 22,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     7,
+     8,
+     9,
+     10
+    ],
+    "frase": "ficação do problema, o dimensionamento das capacidades estatais, a modelagem da gestão e do modelo de conformidade e a difusão do direito entre os beneficiários"
+   },
+   {
+    "p_citada": 5,
+    "valor": "24",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     6,
+     7,
+     23,
+     24
+    ],
+    "frase": "39,8% é da Fundação João Pinheiro, citado de segunda mão, e a própria Nota registra que a dimensão das inadequações é escassamente medida por pesquisas públicas"
+   },
+   {
+    "p_citada": 12,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     5,
+     10,
+     13,
+     14
+    ],
+    "frase": "Ao menos duas das oito causas dizem respeito diretamente à formação e à informação dos arquitetos e urbanistas"
+   },
+   {
+    "p_citada": 16,
+    "valor": "12",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     12,
+     19
+    ],
+    "frase": "12), e o texto liga a baixa remuneração à dificuldade de manter profissionais no campo"
+   }
+  ]
+ },
+ "ipea2024": {
+  "ficha": "fichas-r4/ipea-2024-modelagem-logica-cau.md",
+  "extracao": "extracao-rodada2/ipea-modelagem-logica-cau.txt",
+  "valores": 112,
+  "divergentes": [
+   {
+    "p_citada": 6,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     8,
+     11,
+     12,
+     13,
+     14
+    ],
+    "frase": "| Vínculo institucional | Ipea/Dirur para os três primeiros; CAU/BR para os sete restantes"
+   },
+   {
+    "p_citada": 6,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     12,
+     22,
+     25,
+     27,
+     37
+    ],
+    "frase": "| Vínculo institucional | Ipea/Dirur para os três primeiros; CAU/BR para os sete restantes"
+   },
+   {
+    "p_citada": 8,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     9,
+     12,
+     22,
+     25,
+     32
+    ],
+    "frase": "6); os trabalhos relatados vão de outubro de 2022 a abril de 2023"
+   },
+   {
+    "p_citada": 26,
+    "valor": "18",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     20,
+     22,
+     28,
+     32,
+     67
+    ],
+    "frase": "m organizada em oito subitens: problema, causas e consequências, árvore do problema, objetivos, público-alvo, fatores de contexto, resultados e ações e produtos"
+   },
+   {
+    "p_citada": 26,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     10,
+     15,
+     16,
+     22,
+     32
+    ],
+    "frase": "m organizada em oito subitens: problema, causas e consequências, árvore do problema, objetivos, público-alvo, fatores de contexto, resultados e ações e produtos"
+   },
+   {
+    "p_citada": 11,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     9,
+     12,
+     22,
+     25,
+     32
+    ],
+    "frase": "dos à ONU-Habitat de 2014 e ao CAU/BR de 2018: segurança da posse; serviços básicos; acessibilidade econômica; habitabilidade; localização; e adequação cultural"
+   },
+   {
+    "p_citada": 19,
+    "valor": "19",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     21,
+     22,
+     69
+    ],
+    "frase": "19), e tem antecedentes declarados no estudo do Complexo do Alemão em 2010 e 2011 e na meta-avaliação do Habitar Brasil-BID"
+   },
+   {
+    "p_citada": 25,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     8,
+     19,
+     22,
+     23,
+     24
+    ],
+    "frase": "acional das CPUAs; 28 de fevereiro em reunião conjunta das duas comissões; 14 de abril no Fórum de Presidentes do CAU; e 20 de abril no Fórum de Athis do CAU/PR"
+   },
+   {
+    "p_citada": 25,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     9,
+     12,
+     15,
+     16,
+     20
+    ],
+    "frase": "acional das CPUAs; 28 de fevereiro em reunião conjunta das duas comissões; 14 de abril no Fórum de Presidentes do CAU; e 20 de abril no Fórum de Athis do CAU/PR"
+   },
+   {
+    "p_citada": 25,
+    "valor": "14",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     16,
+     22,
+     26,
+     44,
+     49,
+     51
+    ],
+    "frase": "acional das CPUAs; 28 de fevereiro em reunião conjunta das duas comissões; 14 de abril no Fórum de Presidentes do CAU; e 20 de abril no Fórum de Athis do CAU/PR"
+   },
+   {
+    "p_citada": 25,
+    "valor": "20",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     15,
+     16,
+     22,
+     26,
+     47,
+     48
+    ],
+    "frase": "acional das CPUAs; 28 de fevereiro em reunião conjunta das duas comissões; 14 de abril no Fórum de Presidentes do CAU; e 20 de abril no Fórum de Athis do CAU/PR"
+   },
+   {
+    "p_citada": 28,
+    "valor": "28",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     15,
+     25,
+     30,
+     73
+    ],
+    "frase": "28), com uma causa acrescentada depois das apresentações às comissões"
+   },
+   {
+    "p_citada": 14,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     9,
+     12,
+     22,
+     25,
+     32
+    ],
+    "frase": "lação e pelos três poderes; desinteresse ou desconhecimento dos profissionais de arquitetura e urbanismo; e cursos elitizados com grade curricular desatualizada"
+   },
+   {
+    "p_citada": 31,
+    "valor": "12",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     14,
+     15,
+     22,
+     49
+    ],
+    "frase": "ficuldade de compreensão sobre o tema; falta de responsabilidade social; falta de informação; e fragilidade jurídica da atuação em áreas precárias e irregulares"
+   },
+   {
+    "p_citada": 32,
+    "valor": "12",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     14,
+     15,
+     22,
+     49
+    ],
+    "frase": "sequências se concentram no eixo socioterritorial.** Doze das dezoito estão nesse eixo, três no de política pública e três no de formação e atuação profissional"
+   },
+   {
+    "p_citada": 32,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     15,
+     18,
+     21,
+     22,
+     23
+    ],
+    "frase": "nsalubridade das moradias, degradação do habitat e aprofundamento da segregação —, todas as três do eixo de política pública e todas as três do eixo de formação"
+   },
+   {
+    "p_citada": 36,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     8,
+     11,
+     12,
+     13,
+     14
+    ],
+    "frase": "idades em assentamentos precários, para além dos beneficiários da lei; poder público nos três poderes e três esferas; comunidade acadêmica; e movimentos sociais"
+   },
+   {
+    "p_citada": 37,
+    "valor": "15",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     14,
+     15,
+     17,
+     22,
+     52
+    ],
+    "frase": "Foram agrupados em oito e sete categorias respectivamente"
+   },
+   {
+    "p_citada": 43,
+    "valor": "14",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     16,
+     22,
+     26,
+     44,
+     49,
+     51
+    ],
+    "frase": " eventos de divulgação, vinte; eventos de sensibilização, catorze; interno, 25; materiais de comunicação, dezessete; obra, onze; e formação universitária, treze"
+   },
+   {
+    "p_citada": 43,
+    "valor": "13",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     15,
+     18,
+     22,
+     46,
+     50,
+     53
+    ],
+    "frase": " eventos de divulgação, vinte; eventos de sensibilização, catorze; interno, 25; materiais de comunicação, dezessete; obra, onze; e formação universitária, treze"
+   },
+   {
+    "p_citada": 43,
+    "valor": "20",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     15,
+     16,
+     22,
+     26,
+     47,
+     48
+    ],
+    "frase": " eventos de divulgação, vinte; eventos de sensibilização, catorze; interno, 25; materiais de comunicação, dezessete; obra, onze; e formação universitária, treze"
+   },
+   {
+    "p_citada": 43,
+    "valor": "25",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     9,
+     27,
+     50,
+     73,
+     74
+    ],
+    "frase": " eventos de divulgação, vinte; eventos de sensibilização, catorze; interno, 25; materiais de comunicação, dezessete; obra, onze; e formação universitária, treze"
+   },
+   {
+    "p_citada": 43,
+    "valor": "17",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     19,
+     22,
+     51,
+     65,
+     73
+    ],
+    "frase": " eventos de divulgação, vinte; eventos de sensibilização, catorze; interno, 25; materiais de comunicação, dezessete; obra, onze; e formação universitária, treze"
+   },
+   {
+    "p_citada": 43,
+    "valor": "11",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     11,
+     12,
+     13,
+     17,
+     22,
+     25
+    ],
+    "frase": " eventos de divulgação, vinte; eventos de sensibilização, catorze; interno, 25; materiais de comunicação, dezessete; obra, onze; e formação universitária, treze"
+   },
+   {
+    "p_citada": 64,
+    "valor": "63",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     65
+    ],
+    "frase": "63) e que três áreas relevantes ainda não foram objeto de ação enfática do CAU: regulação, formação universitária e viabilização da atividade profissional"
+   },
+   {
+    "p_citada": 43,
+    "valor": "700",
+    "estado": "NAO_ACHADO",
+    "candidatas": [],
+    "frase": "artir das três fontes de informação utilizadas para elaboração do modelo lógico, foram elencadas setecentas ações desenvolvidas pelos CAU/UFs no campo da Athis\""
+   },
+   {
+    "p_citada": 31,
+    "valor": "53",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     55
+    ],
+    "frase": "53), e as causas críticas são doze aqui"
+   },
+   {
+    "p_citada": 31,
+    "valor": "12",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     14,
+     15,
+     22,
+     49
+    ],
+    "frase": "53), e as causas críticas são doze aqui"
+   },
+   {
+    "p_citada": 8,
+    "valor": "64",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     66,
+     74
+    ],
+    "frase": "64) e como participantes das discussões do protocolo"
+   },
+   {
+    "p_citada": 15,
+    "valor": "48",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     50
+    ],
+    "frase": "ento real do fomento: R$ 23 milhões em oito anos, R$ 150 mil no primeiro edital, 2% de arrecadação carimbados a partir de 2017 e execução desigual entre estados"
+   },
+   {
+    "p_citada": 64,
+    "valor": "31",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     33
+    ],
+    "frase": "31) e aponta que três áreas não receberam ação enfática do conselho: regulação, formação universitária e viabilização da atividade profissional"
+   },
+   {
+    "p_citada": 59,
+    "valor": "53",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     55
+    ],
+    "frase": "53), que parte delas extrapola o mandato do conselho"
+   },
+   {
+    "p_citada": 62,
+    "valor": "59",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     61
+    ],
+    "frase": "59) e que a elaboração de projeto, que deveria ser central, não é"
+   }
+  ]
+ },
+ "scotton": {
+  "ficha": "fichas-r4/scotton-2021-athis-habitat-saudavel.md",
+  "extracao": "extracao-rodada2/scotton-2021-athis-habitat-saudavel.txt",
+  "valores": 77,
+  "divergentes": [
+   {
+    "p_citada": 1,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     14
+    ],
+    "frase": "omes Miron e Inês Martina Lersch, as três vinculadas ao Programa de Pós-Graduação em Planejamento Urbano e Regional da Universidade Federal do Rio Grande do Sul"
+   },
+   {
+    "p_citada": 1,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     14
+    ],
+    "frase": "| Vínculo institucional | PROPUR/UFRGS para as três autoras"
+   },
+   {
+    "p_citada": 2,
+    "valor": "16",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1
+    ],
+    "frase": "O artigo tem dezesseis páginas e seis blocos: introdução sobre habitação, ATHIS e pandemia"
+   },
+   {
+    "p_citada": 2,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     6,
+     12,
+     13,
+     14
+    ],
+    "frase": "O artigo tem dezesseis páginas e seis blocos: introdução sobre habitação, ATHIS e pandemia"
+   },
+   {
+    "p_citada": 10,
+    "valor": "10",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     3,
+     6,
+     15,
+     16
+    ],
+    "frase": "10); resultados, divididos em percepção dos moradores, percepção dos técnicos e contribuições do processo"
+   },
+   {
+    "p_citada": 14,
+    "valor": "14",
+    "estado": "NAO_ACHADO",
+    "candidatas": [],
+    "frase": "14); e considerações finais"
+   },
+   {
+    "p_citada": 16,
+    "valor": "16",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1
+    ],
+    "frase": "16), com os endereços eletrônicos das três autoras ao final"
+   },
+   {
+    "p_citada": 16,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     14
+    ],
+    "frase": "16), com os endereços eletrônicos das três autoras ao final"
+   },
+   {
+    "p_citada": 8,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     5,
+     6,
+     11,
+     13,
+     16
+    ],
+    "frase": "7), o desenho de um morador e a oficina de maquetes"
+   },
+   {
+    "p_citada": 10,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     12
+    ],
+    "frase": "8), a oficina de locação de obra"
+   },
+   {
+    "p_citada": 12,
+    "valor": "10",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     3,
+     6,
+     15,
+     16
+    ],
+    "frase": "10), os croquis das habitações anteriores"
+   },
+   {
+    "p_citada": 13,
+    "valor": "12",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     15
+    ],
+    "frase": "12), o perfil dessas habitações"
+   },
+   {
+    "p_citada": 13,
+    "valor": "13",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     7,
+     15,
+     16
+    ],
+    "frase": "13) e o resultado projetual desenvolvido pelos arquitetos"
+   },
+   {
+    "p_citada": 4,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     14
+    ],
+    "frase": "de ser privilégio de quem pode pagar, e a especificidade das soluções por lugar e por família, em oposição às soluções genéricas repetidas para todas as regiões"
+   },
+   {
+    "p_citada": 1,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     14
+    ],
+    "frase": "As três técnicas de coleta são análise de documentos, observação assistemática não-participante e entrevistas semiestruturadas"
+   },
+   {
+    "p_citada": 12,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     14
+    ],
+    "frase": "que se somam: transfere conhecimento construtivo ao morador que vai autoconstruir, e induz o poder público a investir em infraestrutura e a acelerar a titulação"
+   },
+   {
+    "p_citada": 7,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     5,
+     6,
+     11,
+     13,
+     16
+    ],
+    "frase": "7); em 2018 os moradores obtiveram a desafetação da área ocupada"
+   },
+   {
+    "p_citada": 7,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     5,
+     6,
+     11,
+     13,
+     16
+    ],
+    "frase": "7); e o local foi instituído como Área Especial de Interesse Social I pelo decreto nº 9.173, de 4 de dezembro de 2018, com 8.583,42 m²"
+   },
+   {
+    "p_citada": 7,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     3,
+     6,
+     9,
+     10,
+     14
+    ],
+    "frase": "7); e o local foi instituído como Área Especial de Interesse Social I pelo decreto nº 9.173, de 4 de dezembro de 2018, com 8.583,42 m²"
+   },
+   {
+    "p_citada": 8,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     12
+    ],
+    "frase": "8); a fase 2 fez a assistência técnica dos projetos das 68 habitações"
+   },
+   {
+    "p_citada": 8,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     12
+    ],
+    "frase": "8); a fase 3 fez oficinas prático-construtivas, porque a construção seria por autoconstrução"
+   },
+   {
+    "p_citada": 9,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     14
+    ],
+    "frase": "imentos individuais, com plantões na comunidade por turnos inteiros durante aproximadamente duas semanas, e a fase de projeto durou aproximadamente quatro meses"
+   },
+   {
+    "p_citada": 9,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     14
+    ],
+    "frase": " primeiras trataram de instalações hidráulicas e elétricas, e a pauta elétrica veio da preocupação dos moradores com incêndios causados por redes mal executadas"
+   },
+   {
+    "p_citada": 11,
+    "valor": "11",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     12
+    ],
+    "frase": "11), e as questões urbanas foram as que receberam o maior número de comentários positivos"
+   },
+   {
+    "p_citada": 13,
+    "valor": "10",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     3,
+     6,
+     15,
+     16
+    ],
+    "frase": "10) e de metragem coerente com o número de habitantes"
+   },
+   {
+    "p_citada": 8,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     5,
+     6,
+     9,
+     12,
+     14
+    ],
+    "frase": "po: regularização fundiária, projeto urbanístico de 68 lotes, 68 projetos habitacionais participativos, cinco oficinas construtivas e autoconstrução acompanhada"
+   },
+   {
+    "p_citada": 11,
+    "valor": "10",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     3,
+     6,
+     15,
+     16
+    ],
+    "frase": "10), enquanto água, energia e esgoto dependem da municipalidade"
+   }
+  ]
+ },
+ "santos2025": {
+  "ficha": "fichas-r4/santos-2025-emau-joao-pessoa.md",
+  "extracao": "extracao-rodada2/santos-2025-emau-joao-pessoa.txt",
+  "valores": 71,
+  "divergentes": [
+   {
+    "p_citada": 1,
+    "valor": "8",
+    "estado": "NAO_ACHADO",
+    "candidatas": [],
+    "frase": "Não há DOI, ISSN, licença nem fólio impresso em nenhuma das oito páginas"
+   },
+   {
+    "p_citada": 1,
+    "valor": "8",
+    "estado": "NAO_ACHADO",
+    "candidatas": [],
+    "frase": "O texto tem oito páginas e cinco blocos: resumo e abstract com palavras-chave"
+   },
+   {
+    "p_citada": 1,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "frase": "O texto tem oito páginas e cinco blocos: resumo e abstract com palavras-chave"
+   },
+   {
+    "p_citada": 7,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     6
+    ],
+    "frase": "6); e considerações finais"
+   },
+   {
+    "p_citada": 5,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     6,
+     7
+    ],
+    "frase": "4); três fotografias do levantamento técnico, com frente do lote, entorno imediato e medições"
+   },
+   {
+    "p_citada": 4,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     6,
+     7
+    ],
+    "frase": "4); a 3.2 trata do atendimento inicial e da análise documental"
+   },
+   {
+    "p_citada": 5,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "frase": "5); a 3.3 do levantamento técnico"
+   },
+   {
+    "p_citada": 5,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "frase": "5); a 3.4 da elaboração das peças técnicas"
+   },
+   {
+    "p_citada": 2,
+    "valor": "250",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4
+    ],
+    "frase": "ou edificação de até duzentos e cinquenta metros quadrados, cinco anos ininterruptos e sem oposição, uso para moradia e ausência de outro imóvel urbano ou rural"
+   },
+   {
+    "p_citada": 4,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     3,
+     6,
+     7
+    ],
+    "frase": "4); atendimento inicial e análise documental"
+   },
+   {
+    "p_citada": 5,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "frase": "5); levantamento técnico"
+   },
+   {
+    "p_citada": 5,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "frase": "5); elaboração das peças técnicas"
+   },
+   {
+    "p_citada": 7,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5
+    ],
+    "frase": "7); a necessidade de equipe maior e de continuidade dos integrantes é atribuída à escassez de bolsas"
+   },
+   {
+    "p_citada": 7,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5
+    ],
+    "frase": "7); e a demanda por trabalhos técnicos em HIS é descrita como acentuada rapidamente"
+   },
+   {
+    "p_citada": 1,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5
+    ],
+    "frase": "7), data que não existe; no corpo, a lei é citada apenas pelo número e pelo ano"
+   }
+  ]
+ },
+ "souza": {
+  "ficha": "fichas-r4/souza-2020-athis-instrumento-politica-urbana.md",
+  "extracao": "extracao-rodada2/souza-2020-athis-instrumento-politica-urbana.txt",
+  "valores": 72,
+  "divergentes": [
+   {
+    "p_citada": 1,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "| Contato | dois endereços eletrônicos impressos sob a filiação"
+   },
+   {
+    "p_citada": 9,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     10
+    ],
+    "frase": "7), seguida de Bibliografia"
+   },
+   {
+    "p_citada": 9,
+    "valor": "9",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5
+    ],
+    "frase": "9) e Fontes eletrônicas"
+   },
+   {
+    "p_citada": 9,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     10
+    ],
+    "frase": "10, o que deixa cerca de sete páginas e meia de corpo"
+   },
+   {
+    "p_citada": 7,
+    "valor": "19",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     8,
+     9
+    ],
+    "frase": "Terceiro, a discussão que generaliza a imprecisão conceitual encontrada e a relaciona a pandemia de COVID-19"
+   },
+   {
+    "p_citada": 6,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     10
+    ],
+    "frase": "7) e ação efetiva anterior à diretriz"
+   },
+   {
+    "p_citada": 2,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": " de 2001, e o artigo 4º, alínea \"r\", que inclui a assistência técnica e jurídica gratuita entre os instrumentos da política urbana, lido com Carvalho e Rossbach"
+   },
+   {
+    "p_citada": 2,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "te de renda em três salários mínimos e prevê transferência de recursos do FNHIS a estados, Distrito Federal, municípios e entidades privadas sem fins lucrativos"
+   },
+   {
+    "p_citada": 3,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "frase": "e Stephan e colaboradores (2008), que o tratam como espaço de debate dos cidadãos e de definição de estratégias de intervenção, com centralidade da participação"
+   },
+   {
+    "p_citada": 3,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     4,
+     7
+    ],
+    "frase": "— política, planos, programas e projetos, ações concretas e efeitos — e classificam as ações concretas em produção de processos, de fatos e de objetos materiais"
+   },
+   {
+    "p_citada": 6,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "Dois apoios pontuais completam o repertório: Santos e Gonçalves (2015) para a história do Escritório Público de Salvador"
+   },
+   {
+    "p_citada": 4,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     7
+    ],
+    "frase": "4); Curitiba, Lei 14.771/2015"
+   },
+   {
+    "p_citada": 5,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     7
+    ],
+    "frase": "4); Salvador, Lei 9.069/2016"
+   },
+   {
+    "p_citada": 5,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     4,
+     7
+    ],
+    "frase": "5); Ribeirão Preto, Lei 68/2017"
+   },
+   {
+    "p_citada": 6,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     4,
+     7
+    ],
+    "frase": "5); Campinas, Lei Complementar 189/2018"
+   },
+   {
+    "p_citada": 7,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     8
+    ],
+    "frase": "6), e o texto conclui que \"cada plano diretor a direciona as ações de maneira distinta\""
+   },
+   {
+    "p_citada": 5,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     7
+    ],
+    "frase": "4), Salvador"
+   },
+   {
+    "p_citada": 5,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     4,
+     7
+    ],
+    "frase": "5), Ribeirão Preto"
+   },
+   {
+    "p_citada": 6,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     4,
+     7
+    ],
+    "frase": "5) e Campinas"
+   },
+   {
+    "p_citada": 4,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     8
+    ],
+    "frase": "6) imprimem \"técnica e jurídica\" ou \"técnica, jurídica e social\"; só Uberlândia trata apenas de assistência técnica gratuita"
+   },
+   {
+    "p_citada": 8,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     10
+    ],
+    "frase": "7), e a Discussão liga essa indefinição à falta de clareza sobre serviços e atribuições profissionais"
+   },
+   {
+    "p_citada": 4,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "sse social, autoconstrução e regularização\", e o artigo 42, inciso VIII, previa \"estudar alternativas de assistência técnica para programas de interesse social\""
+   },
+   {
+    "p_citada": 6,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     8
+    ],
+    "frase": "6); o último é o Projeto de Lei Ordinária 005.00223.2017"
+   },
+   {
+    "p_citada": 6,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "rando-se como invasão de atribuições privativas ao Executivo\"; o segundo é que o texto não apresentava impactos orçamentários nem indicação de fontes de custeio"
+   },
+   {
+    "p_citada": 6,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     4,
+     7
+    ],
+    "frase": "5), e o texto afirma que \"a ATHIS não estava mesmo presente como instrumento da política urbana no Plano Diretor\""
+   },
+   {
+    "p_citada": 8,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5
+    ],
+    "frase": "8), e que as demandas vão além das atividades de projeto e execução previstas na lei"
+   },
+   {
+    "p_citada": 5,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     8
+    ],
+    "frase": "6), e Salvador operava ATHIS antes da lei federal"
+   },
+   {
+    "p_citada": 9,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5
+    ],
+    "frase": "8), e a resposta proposta é que, sem propostas que demandem os recursos, \"estes não serão utilizados\""
+   },
+   {
+    "p_citada": 8,
+    "valor": "9",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5
+    ],
+    "frase": "9: \"Se não houverem propostas, projetos e programas que demandem os recursos, estes não serão utilizados\""
+   },
+   {
+    "p_citada": 8,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     7
+    ],
+    "frase": "4), e a única atualização posterior é a menção a editais de 2020 do CAU e ao estudo sobre COVID-19"
+   },
+   {
+    "p_citada": 3,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     4,
+     7
+    ],
+    "frase": "iz quantos planos diretores foram localizados, lidos ou descartados antes da seleção dos cinco; o que se declara é o critério de exclusão de arquivos escaneados"
+   },
+   {
+    "p_citada": 3,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     10
+    ],
+    "frase": "7), o que o artigo tem sobre execução são notícias e sítios institucionais"
+   },
+   {
+    "p_citada": 4,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     10
+    ],
+    "frase": "ão) e não distingue dispositivo autoaplicável de dispositivo dependente de regulamentação, embora registre que Curitiba exige \"lei específica\" para regulamentar"
+   },
+   {
+    "p_citada": 4,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     7
+    ],
+    "frase": "1), e o corpo examina cinco municípios de quatro estados, dois deles no estado de São Paulo"
+   },
+   {
+    "p_citada": 4,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "1), e o corpo examina cinco municípios de quatro estados, dois deles no estado de São Paulo"
+   },
+   {
+    "p_citada": 4,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "**Limite de escopo: o artigo não trata de autoconstrução como prática.** A palavra aparece duas vezes, ambas dentro da transcrição do plano de Uberlândia"
+   },
+   {
+    "p_citada": 6,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9
+    ],
+    "frase": "2) e que a efetivação depende de norma local, programa e orçamento"
+   },
+   {
+    "p_citada": 6,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     8
+    ],
+    "frase": "6), e a declaração da assessoria de que a lei, sozinha, não faz a ATHIS funcionar"
+   }
+  ]
+ },
+ "viana": {
+  "ficha": "fichas-r4/viana-2024-autoconstrucao-aracaju.md",
+  "extracao": "extracao-rodada2/viana-2024-autoconstrucao-aracaju.txt",
+  "valores": 94,
+  "divergentes": [
+   {
+    "p_citada": 12,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "Tem 14 páginas, das quais as três últimas são de referências"
+   },
+   {
+    "p_citada": 1,
+    "valor": "14",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     9,
+     12,
+     13,
+     14
+    ],
+    "frase": "| Páginas | 14"
+   },
+   {
+    "p_citada": 3,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     6,
+     7,
+     9,
+     11
+    ],
+    "frase": "2), Método"
+   },
+   {
+    "p_citada": 4,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "3), Resultados e Discussões"
+   },
+   {
+    "p_citada": 10,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     11,
+     12
+    ],
+    "frase": "4) e Considerações finais"
+   },
+   {
+    "p_citada": 11,
+    "valor": "34",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     14
+    ],
+    "frase": "11) e 34 referências numeradas"
+   },
+   {
+    "p_citada": 4,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "Os Resultados e Discussões se abrem em três subtítulos, impressos em caixa alta: \"ADMINISTRAÇÃO PÚBLICA E A QUESTÃO HABITACIONAL\""
+   },
+   {
+    "p_citada": 6,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     11,
+     12
+    ],
+    "frase": "4), \"POLÍTICAS PÚBLICAS HABITACIONAIS E PROGRAMAS DE HABITAÇÃO\""
+   },
+   {
+    "p_citada": 8,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     6,
+     7,
+     11,
+     13
+    ],
+    "frase": "6) e \"AUTOCONSTRUÇÃO HABITACIONAL E ASSISTÊNCIA TÉCNICA DE HABITAÇÃO DE INTERESSE SOCIAL\""
+   },
+   {
+    "p_citada": 6,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     5,
+     11,
+     13
+    ],
+    "frase": "5), depois os programas federais e seus números"
+   },
+   {
+    "p_citada": 8,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     12,
+     13
+    ],
+    "frase": "7), depois a autoconstrução e a ATHIS"
+   },
+   {
+    "p_citada": 1,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     6,
+     7,
+     9,
+     11
+    ],
+    "frase": "onsideram a autoconstrução habitacional em suas diretrizes e qual a atuação do poder público frente aos desafios da autoconstrução na produção do espaço urbano\""
+   },
+   {
+    "p_citada": 10,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "3) e retomado, com outros verbos, nas Considerações finais"
+   },
+   {
+    "p_citada": 3,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     6,
+     7,
+     9,
+     11
+    ],
+    "frase": "e funciona como pergunta implícita são duas questões embutidas no objetivo: se as diretrizes consideram a autoconstrução e o que o poder público faz diante dela"
+   },
+   {
+    "p_citada": 11,
+    "valor": "34",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     14
+    ],
+    "frase": "O referencial é curto e operacional: 34 referências, a maioria legislação e documentos técnicos"
+   },
+   {
+    "p_citada": 3,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     5,
+     11,
+     13
+    ],
+    "frase": "s da CAPES a partir de cinco palavras-chave: autoconstrução, assistência técnica, assessoria técnica, políticas públicas habitacionais e programas habitacionais"
+   },
+   {
+    "p_citada": 3,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     11,
+     12
+    ],
+    "frase": "A análise dos documentos é declarada como comparativa entre a administração dos quatro municípios da região e a do estado"
+   },
+   {
+    "p_citada": 3,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     11,
+     12
+    ],
+    "frase": "tarias e órgãos competentes dos quatro municípios e do governo estadual, complementada por amostragem bola de neve a partir da indicação de outros profissionais"
+   },
+   {
+    "p_citada": 6,
+    "valor": "28",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     7,
+     8,
+     12,
+     13
+    ],
+    "frase": "Para os programas, a fonte é o Sistema de Gerenciamento da Habitação (SISHAB), com acesso em 28 de maio de 2024"
+   },
+   {
+    "p_citada": 7,
+    "valor": "12",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9,
+     12,
+     13
+    ],
+    "frase": "12), e a Portaria MCID 1.482, de 21 de novembro de 2023, para as propostas enquadradas"
+   },
+   {
+    "p_citada": 4,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "e Obras e Urbanização, pela Diretoria de Habitação, projeta empreendimentos, pleiteia financiamento federal, elabora projetos executivos e licencia a construção"
+   },
+   {
+    "p_citada": 9,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "tas de autoconstrução apoiada pelo poder público na região.** O projeto Moradia Cidadã, nos anos 1990, pela Fundação para o Desenvolvimento do Estado de Sergipe"
+   },
+   {
+    "p_citada": 9,
+    "valor": "302",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     8
+    ],
+    "frase": "9); 302 moradias em regime de autoprodução no conjunto Padre Pedro, subsidiadas pela Companhia Estadual de Habitação e Obras Públicas"
+   },
+   {
+    "p_citada": 11,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     8,
+     10,
+     12
+    ],
+    "frase": "e em fiscalização, mapeamento e cadastro para viabilizar participação em programas futuros, com política baseada na realocação para empreendimentos padronizados"
+   },
+   {
+    "p_citada": 9,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     4,
+     8,
+     10,
+     12
+    ],
+    "frase": "8); a adesão só se efetivou em Socorro em 2018 e o programa foi revogado pela Lei 14.118, que instituiu o Casa Verde e Amarela"
+   },
+   {
+    "p_citada": 14,
+    "valor": "10",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     7,
+     9,
+     10,
+     11,
+     12
+    ],
+    "frase": "10), instituídas pela Lei estadual 8.759/2020"
+   },
+   {
+    "p_citada": 8,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     12,
+     13
+    ],
+    "frase": "7), e nenhum entrevistado propôs alternativa à unidade nova"
+   },
+   {
+    "p_citada": 9,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "10), além de três experiências pretéritas de autoconstrução apoiada"
+   },
+   {
+    "p_citada": 10,
+    "valor": "9",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     9,
+     11,
+     12
+    ],
+    "frase": "9) e é onde a representante manifesta oposição ao modelo de autoconstrução assistida"
+   },
+   {
+    "p_citada": 9,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     12,
+     13
+    ],
+    "frase": "7), lei municipal de 2022"
+   },
+   {
+    "p_citada": 7,
+    "valor": "9",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     9,
+     11,
+     12
+    ],
+    "frase": "9), plano local finalizado em 2024"
+   },
+   {
+    "p_citada": 4,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     6,
+     7,
+     11,
+     13
+    ],
+    "frase": "**Limite de voz: só falam gestores.** Todos os seis entrevistados são dirigentes ou coordenadores de setor de habitação"
+   },
+   {
+    "p_citada": 9,
+    "valor": "11",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     10,
+     11,
+     12,
+     13
+    ],
+    "frase": "ão apresenta nenhum caso medido em que essa estratégia tenha reduzido déficit; as três experiências citadas terminam paralisadas, pretéritas ou sem continuidade"
+   },
+   {
+    "p_citada": 9,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "ão apresenta nenhum caso medido em que essa estratégia tenha reduzido déficit; as três experiências citadas terminam paralisadas, pretéritas ou sem continuidade"
+   },
+   {
+    "p_citada": 10,
+    "valor": "14",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     9,
+     12,
+     13,
+     14
+    ],
+    "frase": "14); o corpo usa sempre \"assistência técnica\" e \"autoconstrução assistida\""
+   },
+   {
+    "p_citada": 3,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     11,
+     12
+    ],
+    "frase": "**Limite de generalização: um caso metropolitano não descreve o Brasil.** O artigo trata de quatro municípios de um estado do Nordeste"
+   },
+   {
+    "p_citada": 6,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     3,
+     7,
+     11,
+     14
+    ],
+    "frase": "3), com dados de programa federal"
+   },
+   {
+    "p_citada": 8,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     2,
+     4,
+     7,
+     12,
+     13
+    ],
+    "frase": "7) e controle da autoconstrução do outro"
+   },
+   {
+    "p_citada": 10,
+    "valor": "14",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     9,
+     12,
+     13,
+     14
+    ],
+    "frase": "14) declara que o modelo de autoconstrução assistida tem menor eficácia e fomenta assistencialismo"
+   }
+  ]
+ },
+ "tavares": {
+  "ficha": "fichas-r4/quesada-tavares-2025-athis-planejado-possivel.md",
+  "extracao": "extracao-rodada2/tavares-2026-athis-planejado-possivel.txt",
+  "valores": 73,
+  "divergentes": [
+   {
+    "p_citada": 1,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     8,
+     10,
+     11,
+     12
+    ],
+    "frase": "res Quesada Tavares, Giane de Campos Grigoletti e Edson Luiz Bortoluzzi da Silva, os três vinculados à Universidade Federal de Santa Maria, no Rio Grande do Sul"
+   },
+   {
+    "p_citada": 1,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     8,
+     10,
+     11,
+     12
+    ],
+    "frase": "| Identificadores de autoria | Lattes e ORCID dos três autores"
+   },
+   {
+    "p_citada": 7,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8,
+     9,
+     10,
+     19
+    ],
+    "frase": "7) e chega à seção sobre a Lei da ATHIS"
+   },
+   {
+    "p_citada": 19,
+    "valor": "19",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     18
+    ],
+    "frase": "19) e dos três âmbitos de exercício: escritório"
+   },
+   {
+    "p_citada": 19,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     4,
+     8,
+     10,
+     11,
+     12
+    ],
+    "frase": "19) e dos três âmbitos de exercício: escritório"
+   },
+   {
+    "p_citada": 20,
+    "valor": "20",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     28,
+     30
+    ],
+    "frase": "20), instituições de ensino superior"
+   },
+   {
+    "p_citada": 22,
+    "valor": "21",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3
+    ],
+    "frase": "21) e órgãos públicos"
+   },
+   {
+    "p_citada": 25,
+    "valor": "25",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     28,
+     30
+    ],
+    "frase": "25) e conclusões em lista de nove itens"
+   },
+   {
+    "p_citada": 25,
+    "valor": "9",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     22,
+     29
+    ],
+    "frase": "25) e conclusões em lista de nove itens"
+   },
+   {
+    "p_citada": 26,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     20,
+     27
+    ],
+    "frase": "As referências ocupam oito páginas"
+   },
+   {
+    "p_citada": 6,
+    "valor": "5",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     8,
+     10,
+     11,
+     13,
+     21
+    ],
+    "frase": "5), a linha do tempo posterior a 2000"
+   },
+   {
+    "p_citada": 16,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     9,
+     10,
+     13,
+     18,
+     23
+    ],
+    "frase": "6), a relação entre problemas e soluções"
+   },
+   {
+    "p_citada": 9,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     4,
+     6,
+     8,
+     10,
+     11,
+     14
+    ],
+    "frase": " em órgãos públicos, levantando experiências, dificuldades e percepção de potencialidades e fraquezas, para então apontar possíveis melhorias na lei e nas ações"
+   },
+   {
+    "p_citada": 4,
+    "valor": "26",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     27
+    ],
+    "frase": "za o Pacto Internacional dos Direitos Econômicos, Sociais e Culturais, e na Emenda Constitucional 26 de 2000, que inseriu a moradia no artigo 6º da Constituição"
+   },
+   {
+    "p_citada": 8,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     20,
+     27
+    ],
+    "frase": "8); Medvedovski, Santos e Santiago (2020), sobre o ciclo CAAT, eventos e editais"
+   },
+   {
+    "p_citada": 15,
+    "valor": "8",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     10,
+     20,
+     27
+    ],
+    "frase": "8); e o relatório técnico do Ipea organizado por Balbin (2023), que lista os fatores associados ao baixo resultado da lei"
+   },
+   {
+    "p_citada": 15,
+    "valor": "15",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     8
+    ],
+    "frase": "15), e usa Ribeiro e colaboradores (2022) para os community land trusts"
+   },
+   {
+    "p_citada": 12,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     1,
+     2,
+     7,
+     10,
+     13,
+     14
+    ],
+    "frase": "O artigo registra que nenhuma das quatro entrevistadas se apoiava em literatura sobre ATHIS"
+   },
+   {
+    "p_citada": 17,
+    "valor": "12",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     29
+    ],
+    "frase": "12), que as ações estão em fase de sobrevivência"
+   }
+  ]
+ },
+ "andrade": {
+  "ficha": "fichas-r4/andrade-2025-encruzilhadas-athis.md",
+  "extracao": "extracao-rodada2/andrade-2025-encruzilhadas-athis.txt",
+  "valores": 51,
+  "divergentes": [
+   {
+    "p_citada": 12,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     11
+    ],
+    "frase": "A referência mais recente das notas de acesso é de 7 de julho de 2023"
+   },
+   {
+    "p_citada": 2,
+    "valor": "4",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     6,
+     7,
+     9,
+     12
+    ],
+    "frase": "O trabalho tem quatro blocos: introdução, que monta o direito à moradia e o histórico das políticas"
+   },
+   {
+    "p_citada": 6,
+    "valor": "6",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     7,
+     8,
+     11
+    ],
+    "frase": "6); metodologia, que descreve a revisão bibliográfica em cinco repositórios"
+   },
+   {
+    "p_citada": 7,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     11
+    ],
+    "frase": "7); a seção \"Encruzilhadas da ATHIS\", que é o corpo analítico e ocupa três páginas"
+   },
+   {
+    "p_citada": 9,
+    "valor": "9",
+    "estado": "NAO_ACHADO",
+    "candidatas": [],
+    "frase": "9); e considerações finais, que propõem um Sistema Único de Habitação"
+   },
+   {
+    "p_citada": 10,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     7,
+     9,
+     11
+    ],
+    "frase": "As referências ocupam três páginas"
+   },
+   {
+    "p_citada": 2,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     8,
+     11,
+     12
+    ],
+    "frase": "bicioso, contribuir para a estruturação e institucionalização de um sistema único de habitação como forma de integração de políticas públicas, incluindo a ATHIS"
+   },
+   {
+    "p_citada": 6,
+    "valor": "10",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     11
+    ],
+    "frase": "r subárea, resultando em 88 publicações agrupadas em dez abordagens, a maioria de origem europeia e descartada por tratar de realidades diferentes da brasileira"
+   },
+   {
+    "p_citada": 6,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     8,
+     11,
+     12
+    ],
+    "frase": "No Portal de Busca Integrada da USP a palavra-chave ATHIS deu uma centena de textos, dos quais cinco brasileiros, dois aproveitados"
+   },
+   {
+    "p_citada": 7,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     8,
+     11,
+     12
+    ],
+    "frase": "Na Biblioteca Digital de Teses e Dissertações da USP, dois resultados, um aproveitado"
+   },
+   {
+    "p_citada": 7,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     8,
+     11,
+     12
+    ],
+    "frase": "Na Biblioteca Digital Brasileira de Teses e Dissertações, 48 resultados, com cinco dissertações e duas teses sobre o tema"
+   },
+   {
+    "p_citada": 2,
+    "valor": "2",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     8,
+     11,
+     12
+    ],
+    "frase": "ante para democratizar o direito à moradia e à cidade e, no mesmo movimento, como política de capacidade limitada, com ações reduzidas, isoladas e desconectadas"
+   },
+   {
+    "p_citada": 4,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     7,
+     9,
+     11
+    ],
+    "frase": "vas moradias necessárias, com 88% das famílias de baixa renda; 24,8 milhões de domicílios urbanos inadequados; e 11,2 milhões desses com problemas na construção"
+   },
+   {
+    "p_citada": 10,
+    "valor": "3",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     5,
+     7,
+     9,
+     11
+    ],
+    "frase": "organizado em redes integradas e descentralizadas, integrado ao SUS, ao SUAS e às instituições de ensino, e fundamentado nos sete princípios da moradia adequada"
+   },
+   {
+    "p_citada": 10,
+    "valor": "7",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     3,
+     11
+    ],
+    "frase": "organizado em redes integradas e descentralizadas, integrado ao SUS, ao SUAS e às instituições de ensino, e fundamentado nos sete princípios da moradia adequada"
+   },
+   {
+    "p_citada": 11,
+    "valor": "9",
+    "estado": "NAO_ACHADO",
+    "candidatas": [],
+    "frase": "9), e a referência que sustenta o dado tem por título \"Levantamento revela que mais de (ou apenas…) 20 cidades brasileiras têm leis ATHIS\""
+   },
+   {
+    "p_citada": 9,
+    "valor": "20",
+    "estado": "EM_OUTRA_PAGINA",
+    "candidatas": [
+     6,
+     11,
+     12
+    ],
+    "frase": "O artigo publica 24 e a fonte citada anuncia 20"
+   }
+  ]
+ }
+}

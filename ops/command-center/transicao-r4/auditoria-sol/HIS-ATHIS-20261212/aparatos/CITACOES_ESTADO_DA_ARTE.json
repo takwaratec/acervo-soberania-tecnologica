@@ -1,0 +1,1183 @@
+{
+ "resumo": {
+  "citações_no_texto": 129,
+  "obras_distintas": 23,
+  "confere": 129,
+  "pagina_ausente": 0,
+  "sem_marca_no_ponteiro": [],
+  "falhas": []
+ },
+ "linhas": [
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Oliveira e Villa, 2024",
+   "slug": "oliveira-villa-2024-covid-his",
+   "paginas": [
+    "17"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Monteiro e Miron, 2018",
+   "slug": "monteiro-2022-metodo-percepcao-valor-his",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Garrefa et al., 2021",
+   "slug": "garrefa-2021-resiliencia-his-apo-coproducao",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Monteiro e Miron, 2018",
+   "slug": "monteiro-2022-metodo-percepcao-valor-his",
+   "paginas": [
+    "10"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Simões e Leder, 2024",
+   "slug": "simoes-leder-2024-assentamento-seriado",
+   "paginas": [
+    "14"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Simões e Leder, 2024",
+   "slug": "simoes-leder-2024-assentamento-seriado",
+   "paginas": [
+    "14"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Garrefa et al., 2021",
+   "slug": "garrefa-2021-resiliencia-his-apo-coproducao",
+   "paginas": [
+    "14"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Otoni e Villa, 2024",
+   "slug": "otoni-villa-2024-resiliencia-ampliabilidade",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Garrefa et al., 2021",
+   "slug": "garrefa-2021-resiliencia-his-apo-coproducao",
+   "paginas": [
+    "14"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "104"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "109"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "105"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "131"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "71"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Otoni e Villa, 2024",
+   "slug": "otoni-villa-2024-resiliencia-ampliabilidade",
+   "paginas": [
+    "2"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Oliveira e Villa, 2024",
+   "slug": "oliveira-villa-2024-covid-his",
+   "paginas": [
+    "3"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "100"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "101"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Garrefa et al., 2021",
+   "slug": "garrefa-2021-resiliencia-his-apo-coproducao",
+   "paginas": [
+    "14"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Simões e Leder, 2024",
+   "slug": "simoes-leder-2024-assentamento-seriado",
+   "paginas": [
+    "18",
+    "20"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Thielke, 2021",
+   "slug": "thielke-2021-apo-porto-alegre",
+   "paginas": [
+    "40"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Thielke, 2021",
+   "slug": "thielke-2021-apo-porto-alegre",
+   "paginas": [
+    "42"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Thielke, 2021",
+   "slug": "thielke-2021-apo-porto-alegre",
+   "paginas": [
+    "42"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Thielke, 2021",
+   "slug": "thielke-2021-apo-porto-alegre",
+   "paginas": [
+    "42"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rangel et al., 2020",
+   "slug": "rangel-2020-metodo-avaliacao-areas-comuns-his",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rangel et al., 2020",
+   "slug": "rangel-2020-metodo-avaliacao-areas-comuns-his",
+   "paginas": [
+    "7",
+    "10"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rangel et al., 2020",
+   "slug": "rangel-2020-metodo-avaliacao-areas-comuns-his",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rangel et al., 2020",
+   "slug": "rangel-2020-metodo-avaliacao-areas-comuns-his",
+   "paginas": [
+    "20"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Abreu et al., 2025",
+   "slug": "abreu-2025-benchmarking-construtibilidade-his",
+   "paginas": [
+    "6"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Abreu et al., 2025",
+   "slug": "abreu-2025-benchmarking-construtibilidade-his",
+   "paginas": [
+    "14"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Abreu et al., 2025",
+   "slug": "abreu-2025-benchmarking-construtibilidade-his",
+   "paginas": [
+    "15"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Abreu et al., 2025",
+   "slug": "abreu-2025-benchmarking-construtibilidade-his",
+   "paginas": [
+    "7"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Abreu et al., 2025",
+   "slug": "abreu-2025-benchmarking-construtibilidade-his",
+   "paginas": [
+    "15"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "10"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "5"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "7"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "7",
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "5",
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "30"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "3",
+    "19"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "18"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "11"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "12"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "11"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "29"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "29"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "6"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Andrade e Meyer, 2025",
+   "slug": "andrade-2025-encruzilhadas-athis",
+   "paginas": [
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "30"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "38"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "39"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "59"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Souza, 2020",
+   "slug": "souza-2020-athis-instrumento-politica-urbana",
+   "paginas": [
+    "5"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Souza, 2020",
+   "slug": "souza-2020-athis-instrumento-politica-urbana",
+   "paginas": [
+    "6"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Souza, 2020",
+   "slug": "souza-2020-athis-instrumento-politica-urbana",
+   "paginas": [
+    "7"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "50"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "62"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "12"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Scotton et al., 2021",
+   "slug": "scotton-2021-athis-habitat-saudavel",
+   "paginas": [
+    "87"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Scotton et al., 2021",
+   "slug": "scotton-2021-athis-habitat-saudavel",
+   "paginas": [
+    "92"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Scotton et al., 2021",
+   "slug": "scotton-2021-athis-habitat-saudavel",
+   "paginas": [
+    "95"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Scotton et al., 2021",
+   "slug": "scotton-2021-athis-habitat-saudavel",
+   "paginas": [
+    "94"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos et al., 2025",
+   "slug": "santos-2025-emau-joao-pessoa",
+   "paginas": [
+    "2",
+    "4"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos et al., 2025",
+   "slug": "santos-2025-emau-joao-pessoa",
+   "paginas": [
+    "5",
+    "6"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos et al., 2025",
+   "slug": "santos-2025-emau-joao-pessoa",
+   "paginas": [
+    "7"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Viana et al., 2024",
+   "slug": "viana-2024-autoconstrucao-aracaju",
+   "paginas": [
+    "10"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Viana et al., 2024",
+   "slug": "viana-2024-autoconstrucao-aracaju",
+   "paginas": [
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Viana et al., 2024",
+   "slug": "viana-2024-autoconstrucao-aracaju",
+   "paginas": [
+    "8",
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Viana et al., 2024",
+   "slug": "viana-2024-autoconstrucao-aracaju",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "39"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "34"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "39"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "39"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Barros, 2012",
+   "slug": "barros-2012-formacao-profissional-construcao",
+   "paginas": [
+    "37"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Barros, 2012",
+   "slug": "barros-2012-formacao-profissional-construcao",
+   "paginas": [
+    "335"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Barros, 2012",
+   "slug": "barros-2012-formacao-profissional-construcao",
+   "paginas": [
+    "52"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Barros, 2012",
+   "slug": "barros-2012-formacao-profissional-construcao",
+   "paginas": [
+    "233"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Barros, 2012",
+   "slug": "barros-2012-formacao-profissional-construcao",
+   "paginas": [
+    "383"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "12"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "38",
+    "41"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "41"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "70"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos et al., 2025",
+   "slug": "santos-2025-emau-joao-pessoa",
+   "paginas": [
+    "5",
+    "6"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Maricato, 2000",
+   "slug": "maricato-2000-urbanismo-periferia-globalizada",
+   "paginas": [
+    "24"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Maricato, 2011",
+   "slug": "maricato-2011-metropoles-desgovernadas",
+   "paginas": [
+    "10"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos, 2009",
+   "slug": "joyce-santos-2009",
+   "paginas": [
+    "43"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos, 2009",
+   "slug": "joyce-santos-2009",
+   "paginas": [
+    "91"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos, 2009",
+   "slug": "joyce-santos-2009",
+   "paginas": [
+    "99"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rolnik, 1999",
+   "slug": "rolnik-1999-exclusao-territorial-violencia",
+   "paginas": [
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rolnik, 1999",
+   "slug": "rolnik-1999-exclusao-territorial-violencia",
+   "paginas": [
+    "3"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rolnik, 1999",
+   "slug": "rolnik-1999-exclusao-territorial-violencia",
+   "paginas": [
+    "5"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Rolnik, 1999",
+   "slug": "rolnik-1999-exclusao-territorial-violencia",
+   "paginas": [
+    "5"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "6"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "7"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "19"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "19"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "19"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "20"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "15"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "20"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "22"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Andrade e Meyer, 2025",
+   "slug": "andrade-2025-encruzilhadas-athis",
+   "paginas": [
+    "10"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Santos et al., 2025",
+   "slug": "santos-2025-emau-joao-pessoa",
+   "paginas": [
+    "5"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Scotton et al., 2021",
+   "slug": "scotton-2021-athis-habitat-saudavel",
+   "paginas": [
+    "98"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "14"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "13"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Abreu et al., 2025",
+   "slug": "abreu-2025-benchmarking-construtibilidade-his",
+   "paginas": [
+    "15"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "71"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Correia, 2010",
+   "slug": "ludmila-correia-2010-conforto-ambiental-his",
+   "paginas": [
+    "131"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Cardoso e Lopes, 2022",
+   "slug": "cardoso-2022-athis-assessoria-assistencia",
+   "paginas": [
+    "9"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "11"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Ipea, 2024",
+   "slug": "ipea-modelagem-logica-cau",
+   "paginas": [
+    "11"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Scotton et al., 2021",
+   "slug": "scotton-2021-athis-habitat-saudavel",
+   "paginas": [
+    "87"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Quesada Tavares et al., 2025",
+   "slug": "tavares-2026-athis-planejado-possivel",
+   "paginas": [
+    "39"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  },
+  {
+   "marca": "Balbim et al., 2023",
+   "slug": "ipea-nt48-melhorias-athis",
+   "paginas": [
+    "8"
+   ],
+   "estado": "CONFERE",
+   "faltando": []
+  }
+ ]
+}

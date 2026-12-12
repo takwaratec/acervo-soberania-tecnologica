@@ -1,0 +1,1583 @@
+{
+ "manuscrito": "/Users/fabiotakwara/.hermes/cache/scratch/his-athis-heranca-r1/estado-da-arte-athis.md",
+ "sha256_manuscrito": "3e3c57d12b3d4c3a08f150fa7002329386c604e5286d27df3a8164d70c6af948",
+ "obras": [
+  {
+   "obra": "abreu 2025",
+   "extracao": "extracao/abreu-2025-benchmarking-construtibilidade-his.txt",
+   "paginas_no_arquivo": 23,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "394",
+     "p_citada": 6,
+     "marca": "(Abreu et al., 2025, p. 6)",
+     "frase": "nstrutibilidade de Abreu, Marchiori e Signor foi construído sobre trezentos e noventa e quatro projetos entregues por oitenta e três empresas, o que os autores apresentam como trinta e um por cento do mercado do programa",
+     "p_arquivo": 6,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "83",
+     "p_citada": 6,
+     "marca": "(Abreu et al., 2025, p. 6)",
+     "frase": "nstrutibilidade de Abreu, Marchiori e Signor foi construído sobre trezentos e noventa e quatro projetos entregues por oitenta e três empresas, o que os autores apresentam como trinta e um por cento do mercado do programa",
+     "p_arquivo": 6,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "31",
+     "p_citada": 6,
+     "marca": "(Abreu et al., 2025, p. 6)",
+     "frase": "nstrutibilidade de Abreu, Marchiori e Signor foi construído sobre trezentos e noventa e quatro projetos entregues por oitenta e três empresas, o que os autores apresentam como trinta e um por cento do mercado do programa",
+     "p_arquivo": 6,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,7",
+     "p_citada": 14,
+     "marca": "(Abreu et al., 2025, p. 14)",
+     "frase": "O índice global ficou em torno de zero vírgula sete numa escala de zero a um",
+     "p_arquivo": 14,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,636",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "de projeto ficou em zero vírgula seis três seis com pilares e zero vírgula seis oito cinco sem pilares, enquanto o planejamento do canteiro ficou em zero vírgula oito dois três e a execução em zero vírgula nove um quatro",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,685",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "de projeto ficou em zero vírgula seis três seis com pilares e zero vírgula seis oito cinco sem pilares, enquanto o planejamento do canteiro ficou em zero vírgula oito dois três e a execução em zero vírgula nove um quatro",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,823",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "de projeto ficou em zero vírgula seis três seis com pilares e zero vírgula seis oito cinco sem pilares, enquanto o planejamento do canteiro ficou em zero vírgula oito dois três e a execução em zero vírgula nove um quatro",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,914",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "de projeto ficou em zero vírgula seis três seis com pilares e zero vírgula seis oito cinco sem pilares, enquanto o planejamento do canteiro ficou em zero vírgula oito dois três e a execução em zero vírgula nove um quatro",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "4,68",
+     "p_citada": 7,
+     "marca": "(Abreu et al., 2025, p. 7)",
+     "frase": "A coordenação de projeto é o indicador de maior peso entre os de projeto, com peso quatro vírgula seis oito",
+     "p_arquivo": 7,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "7",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "7), e ainda assim o índice médio encontrado para ele ficou em zero vírgula sete nove um",
+     "p_arquivo": 15,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      7,
+      14,
+      17,
+      21
+     ]
+    },
+    {
+     "valor": "0,791",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "7), e ainda assim o índice médio encontrado para ele ficou em zero vírgula sete nove um",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,636",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "A régua de construtibilidade põe o projeto em zero vírgula seis três seis e a execução em zero vírgula nove um quatro",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,914",
+     "p_citada": 15,
+     "marca": "(Abreu et al., 2025, p. 15)",
+     "frase": "A régua de construtibilidade põe o projeto em zero vírgula seis três seis e a execução em zero vírgula nove um quatro",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 13,
+    "achados": 12
+   }
+  },
+  {
+   "obra": "andrade 2025",
+   "extracao": "extracao-rodada2/andrade-2025-encruzilhadas-athis.txt",
+   "paginas_no_arquivo": 12,
+   "deslocamento_folio_para_arquivo": -1,
+   "convencao": "fólio + -1",
+   "valores": [
+    {
+     "valor": "3",
+     "p_citada": 10,
+     "marca": "(Andrade e Meyer, 2025, p. 10)",
+     "frase": "põe a estruturação e institucionalização de um sistema único de habitação, seguindo o modelo do sistema único de saúde, gerido pelas três esferas e integrado às políticas de assistência social e às instituições de ensino",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 1,
+    "achados": 1
+   }
+  },
+  {
+   "obra": "balbim 2023",
+   "extracao": "extracao-rodada2/ipea-nt48-melhorias-athis.txt",
+   "paginas_no_arquivo": 26,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "3",
+     "p_citada": 8,
+     "marca": "(Balbim et al., 2023, p. 8)",
+     "frase": "Ela define quem pode prestar, e são três figuras, o servidor público, o membro de equipe de entidade sem fins lucrativos e o inscrito em residência acadêmica ou grupo de extensão",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "1 bilhao",
+     "p_citada": 8,
+     "marca": "(Balbim et al., 2023, p. 8)",
+     "frase": "ia recebeu um bilhão de reais do Orçamento Geral da União em 2008 e selecionou sessenta e um projetos no valor total de cento e quinze milhões, entre mais de mil propostas que somavam quase um bilhão e setecentos milhões",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "61",
+     "p_citada": 8,
+     "marca": "(Balbim et al., 2023, p. 8)",
+     "frase": "ia recebeu um bilhão de reais do Orçamento Geral da União em 2008 e selecionou sessenta e um projetos no valor total de cento e quinze milhões, entre mais de mil propostas que somavam quase um bilhão e setecentos milhões",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "115",
+     "p_citada": 8,
+     "marca": "(Balbim et al., 2023, p. 8)",
+     "frase": "ia recebeu um bilhão de reais do Orçamento Geral da União em 2008 e selecionou sessenta e um projetos no valor total de cento e quinze milhões, entre mais de mil propostas que somavam quase um bilhão e setecentos milhões",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "1000",
+     "p_citada": 8,
+     "marca": "(Balbim et al., 2023, p. 8)",
+     "frase": "ia recebeu um bilhão de reais do Orçamento Geral da União em 2008 e selecionou sessenta e um projetos no valor total de cento e quinze milhões, entre mais de mil propostas que somavam quase um bilhão e setecentos milhões",
+     "p_arquivo": 8,
+     "estado": "NAO_ACHADO",
+     "candidatas": []
+    },
+    {
+     "valor": "700 milhoes",
+     "p_citada": 8,
+     "marca": "(Balbim et al., 2023, p. 8)",
+     "frase": "ia recebeu um bilhão de reais do Orçamento Geral da União em 2008 e selecionou sessenta e um projetos no valor total de cento e quinze milhões, entre mais de mil propostas que somavam quase um bilhão e setecentos milhões",
+     "p_arquivo": 8,
+     "estado": "NAO_ACHADO",
+     "candidatas": []
+    },
+    {
+     "valor": "23 milhoes",
+     "p_citada": 6,
+     "marca": "(Balbim et al., 2023, p. 6)",
+     "frase": "m mais de vinte e quatro milhões de domicílios urbanos com ao menos um componente de precariedade, o que corresponde a trinta e nove vírgula oito por cento do total de domicílios particulares permanentes urbanos duráveis",
+     "p_arquivo": 6,
+     "estado": "NAO_ACHADO",
+     "candidatas": []
+    },
+    {
+     "valor": "8",
+     "p_citada": 6,
+     "marca": "(Balbim et al., 2023, p. 6)",
+     "frase": "m mais de vinte e quatro milhões de domicílios urbanos com ao menos um componente de precariedade, o que corresponde a trinta e nove vírgula oito por cento do total de domicílios particulares permanentes urbanos duráveis",
+     "p_arquivo": 6,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      8,
+      12,
+      15,
+      25
+     ]
+    },
+    {
+     "valor": "24 milhoes",
+     "p_citada": 6,
+     "marca": "(Balbim et al., 2023, p. 6)",
+     "frase": "m mais de vinte e quatro milhões de domicílios urbanos com ao menos um componente de precariedade, o que corresponde a trinta e nove vírgula oito por cento do total de domicílios particulares permanentes urbanos duráveis",
+     "p_arquivo": 6,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "39,8",
+     "p_citada": 6,
+     "marca": "(Balbim et al., 2023, p. 6)",
+     "frase": "m mais de vinte e quatro milhões de domicílios urbanos com ao menos um componente de precariedade, o que corresponde a trinta e nove vírgula oito por cento do total de domicílios particulares permanentes urbanos duráveis",
+     "p_arquivo": 6,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "6",
+     "p_citada": 7,
+     "marca": "(Balbim et al., 2023, p. 7)",
+     "frase": " entre 1995 e 1997 os programas federais aplicaram setenta e cinco vírgula cinco por cento dos recursos em urbanização, melhoria e infraestrutura contra vinte e quatro vírgula dois por cento em produção de moradias novas",
+     "p_arquivo": 7,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "75,5",
+     "p_citada": 7,
+     "marca": "(Balbim et al., 2023, p. 7)",
+     "frase": " entre 1995 e 1997 os programas federais aplicaram setenta e cinco vírgula cinco por cento dos recursos em urbanização, melhoria e infraestrutura contra vinte e quatro vírgula dois por cento em produção de moradias novas",
+     "p_arquivo": 7,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "24,2",
+     "p_citada": 7,
+     "marca": "(Balbim et al., 2023, p. 7)",
+     "frase": " entre 1995 e 1997 os programas federais aplicaram setenta e cinco vírgula cinco por cento dos recursos em urbanização, melhoria e infraestrutura contra vinte e quatro vírgula dois por cento em produção de moradias novas",
+     "p_arquivo": 7,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "15",
+     "p_citada": 20,
+     "marca": "(Balbim et al., 2023, p. 20)",
+     "frase": "15), e a adaptação do modelo de microempreendedor individual para os profissionais do campo",
+     "p_arquivo": 20,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      15
+     ]
+    },
+    {
+     "valor": "9",
+     "p_citada": 11,
+     "marca": "(Balbim et al., 2023, p. 11)",
+     "frase": "9), e que parte da razão dessa escala é de desenho institucional, porque a lei não vincula orçamento",
+     "p_arquivo": 11,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      9,
+      15,
+      22
+     ]
+    },
+    {
+     "valor": "3",
+     "p_citada": 8,
+     "marca": "(Balbim et al., 2023, p. 8)",
+     "frase": "É o nome de um serviço gratuito que a lei instituiu em 2008 para famílias de até três salários mínimos",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 16,
+    "achados": 10
+   }
+  },
+  {
+   "obra": "barros 2012",
+   "extracao": "extracao/barros-2012-formacao-profissional-construcao.txt",
+   "paginas_no_arquivo": 788,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "6630",
+     "p_citada": 37,
+     "marca": "(Barros, 2012, p. 37)",
+     "frase": "A graduação em arquitetura da FAU USP tem seis mil seiscentas e trinta horas",
+     "p_arquivo": 37,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "37",
+     "p_citada": 335,
+     "marca": "(Barros, 2012, p. 335)",
+     "frase": "37), e entre trinta e um egressos da disciplina de canteiro apenas quatro, doze vírgula noventa por cento, realizaram também atividades de operação",
+     "p_arquivo": 335,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      38,
+      45,
+      570
+     ]
+    },
+    {
+     "valor": "31",
+     "p_citada": 335,
+     "marca": "(Barros, 2012, p. 335)",
+     "frase": "37), e entre trinta e um egressos da disciplina de canteiro apenas quatro, doze vírgula noventa por cento, realizaram também atividades de operação",
+     "p_arquivo": 335,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "12,90",
+     "p_citada": 335,
+     "marca": "(Barros, 2012, p. 335)",
+     "frase": "37), e entre trinta e um egressos da disciplina de canteiro apenas quatro, doze vírgula noventa por cento, realizaram também atividades de operação",
+     "p_arquivo": 335,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "11",
+     "p_citada": 52,
+     "marca": "(Barros, 2012, p. 52)",
+     "frase": "O autor localizou onze cursos com espaço de experimentação construtiva entre cento e trinta cursos de arquitetura no país, dado de dois mil e um",
+     "p_arquivo": 52,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "130",
+     "p_citada": 52,
+     "marca": "(Barros, 2012, p. 52)",
+     "frase": "O autor localizou onze cursos com espaço de experimentação construtiva entre cento e trinta cursos de arquitetura no país, dado de dois mil e um",
+     "p_arquivo": 52,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "2001",
+     "p_citada": 52,
+     "marca": "(Barros, 2012, p. 52)",
+     "frase": "O autor localizou onze cursos com espaço de experimentação construtiva entre cento e trinta cursos de arquitetura no país, dado de dois mil e um",
+     "p_arquivo": 52,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      245,
+      285,
+      287,
+      288,
+      289,
+      290,
+      297,
+      324
+     ]
+    },
+    {
+     "valor": "52",
+     "p_citada": 233,
+     "marca": "(Barros, 2012, p. 233)",
+     "frase": "52), e onze faculdades com canteiro experimental entre cento e trinta e duas, em dois mil e dois",
+     "p_arquivo": 233,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      53,
+      54,
+      99,
+      585
+     ]
+    },
+    {
+     "valor": "11",
+     "p_citada": 233,
+     "marca": "(Barros, 2012, p. 233)",
+     "frase": "52), e onze faculdades com canteiro experimental entre cento e trinta e duas, em dois mil e dois",
+     "p_arquivo": 233,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "130",
+     "p_citada": 233,
+     "marca": "(Barros, 2012, p. 233)",
+     "frase": "52), e onze faculdades com canteiro experimental entre cento e trinta e duas, em dois mil e dois",
+     "p_arquivo": 233,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      52,
+      115,
+      131,
+      663
+     ]
+    },
+    {
+     "valor": "2002",
+     "p_citada": 233,
+     "marca": "(Barros, 2012, p. 233)",
+     "frase": "52), e onze faculdades com canteiro experimental entre cento e trinta e duas, em dois mil e dois",
+     "p_arquivo": 233,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 11,
+    "achados": 7
+   }
+  },
+  {
+   "obra": "cardoso 2022",
+   "extracao": "extracao/cardoso-2022-athis-assessoria-assistencia.txt",
+   "paginas_no_arquivo": 24,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "978",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": "Uma obra mede a execução federal e o resultado é 978 propostas contratadas, 89,33 milhões de reais investidos e dezoito por cento concluídas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "89,33",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": "Uma obra mede a execução federal e o resultado é 978 propostas contratadas, 89,33 milhões de reais investidos e dezoito por cento concluídas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "18",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": "Uma obra mede a execução federal e o resultado é 978 propostas contratadas, 89,33 milhões de reais investidos e dezoito por cento concluídas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "70",
+     "p_citada": 10,
+     "marca": "(Cardoso e Lopes, 2022, p. 10)",
+     "frase": "u pelo engajamento de arquitetos em práticas sem sedimentação crítica, enquanto a assessoria nasceu em São Paulo no fim dos anos setenta articulada aos movimentos de luta por moradia e fundada em autogestão e ajuda mútua",
+     "p_arquivo": 10,
+     "estado": "NAO_ACHADO",
+     "candidatas": []
+    },
+    {
+     "valor": "978",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": " dados do Ministério do Desenvolvimento Regional obtidos em 2019 por pedido de acesso à informação foram contratadas 978 propostas, com investimento de 89,33 milhões de reais, das quais dezoito por cento foram concluídas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "89,33",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": " dados do Ministério do Desenvolvimento Regional obtidos em 2019 por pedido de acesso à informação foram contratadas 978 propostas, com investimento de 89,33 milhões de reais, das quais dezoito por cento foram concluídas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "18",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": " dados do Ministério do Desenvolvimento Regional obtidos em 2019 por pedido de acesso à informação foram contratadas 978 propostas, com investimento de 89,33 milhões de reais, das quais dezoito por cento foram concluídas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "15",
+     "p_citada": 18,
+     "marca": "(Cardoso e Lopes, 2022, p. 18)",
+     "frase": "nto dos brasileiros que já construíram ou reformaram contrataram arquiteto ou engenheiro, e oitenta e cinco por cento nunca usaram esses serviços, sobretudo por razão financeira, recorrendo a pedreiros e mestres de obras",
+     "p_arquivo": 18,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "85",
+     "p_citada": 18,
+     "marca": "(Cardoso e Lopes, 2022, p. 18)",
+     "frase": "nto dos brasileiros que já construíram ou reformaram contrataram arquiteto ou engenheiro, e oitenta e cinco por cento nunca usaram esses serviços, sobretudo por razão financeira, recorrendo a pedreiros e mestres de obras",
+     "p_arquivo": 18,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "18",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": "Autoriza afirmar que o instrumento legal existe, é pequeno e foi executado em escala que não corresponde ao problema, com dezoito por cento de conclusão sobre 978 propostas contratadas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "978",
+     "p_citada": 9,
+     "marca": "(Cardoso e Lopes, 2022, p. 9)",
+     "frase": "Autoriza afirmar que o instrumento legal existe, é pequeno e foi executado em escala que não corresponde ao problema, com dezoito por cento de conclusão sobre 978 propostas contratadas",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 11,
+    "achados": 10
+   }
+  },
+  {
+   "obra": "correia 2010",
+   "extracao": "extracao/ludmila-correia-2010-conforto-ambiental-his.txt",
+   "paginas_no_arquivo": 203,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "10",
+     "p_citada": 104,
+     "marca": "(Correia, 2010, p. 104)",
+     "frase": "No Varjão, a medição foi mais dura, com casas chegando a quase dez graus acima da externa e umidade interna até quarenta por cento acima",
+     "p_arquivo": 104,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "40",
+     "p_citada": 104,
+     "marca": "(Correia, 2010, p. 104)",
+     "frase": "No Varjão, a medição foi mais dura, com casas chegando a quase dez graus acima da externa e umidade interna até quarenta por cento acima",
+     "p_arquivo": 104,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "104",
+     "p_citada": 109,
+     "marca": "(Correia, 2010, p. 109)",
+     "frase": "104), e com sessenta e três por cento das famílias tendo morador com problema alérgico ou respiratório",
+     "p_arquivo": 109,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      13,
+      106
+     ]
+    },
+    {
+     "valor": "63",
+     "p_citada": 109,
+     "marca": "(Correia, 2010, p. 109)",
+     "frase": "104), e com sessenta e três por cento das famílias tendo morador com problema alérgico ou respiratório",
+     "p_arquivo": 109,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "4",
+     "p_citada": 105,
+     "marca": "(Correia, 2010, p. 105)",
+     "frase": "A variação térmica do mutirão ficou entre zero e quatro graus acima da estação de referência, enquanto a autoconstrução variou de zero vírgula trinta e oito abaixo a cinco vírgula quarenta e sete acima",
+     "p_arquivo": 105,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,38",
+     "p_citada": 105,
+     "marca": "(Correia, 2010, p. 105)",
+     "frase": "A variação térmica do mutirão ficou entre zero e quatro graus acima da estação de referência, enquanto a autoconstrução variou de zero vírgula trinta e oito abaixo a cinco vírgula quarenta e sete acima",
+     "p_arquivo": 105,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "5,47",
+     "p_citada": 105,
+     "marca": "(Correia, 2010, p. 105)",
+     "frase": "A variação térmica do mutirão ficou entre zero e quatro graus acima da estação de referência, enquanto a autoconstrução variou de zero vírgula trinta e oito abaixo a cinco vírgula quarenta e sete acima",
+     "p_arquivo": 105,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "2,54",
+     "p_citada": 100,
+     "marca": "(Correia, 2010, p. 100)",
+     "frase": "ram por projeto, tinham média de duas vírgula cinquenta e quatro pessoas por dormitório, acima da média geral de duas vírgula vinte e seis das casas pesquisadas e acima também do mutirão, com duas vírgula quarenta e três",
+     "p_arquivo": 100,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "2,26",
+     "p_citada": 100,
+     "marca": "(Correia, 2010, p. 100)",
+     "frase": "ram por projeto, tinham média de duas vírgula cinquenta e quatro pessoas por dormitório, acima da média geral de duas vírgula vinte e seis das casas pesquisadas e acima também do mutirão, com duas vírgula quarenta e três",
+     "p_arquivo": 100,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "2,43",
+     "p_citada": 100,
+     "marca": "(Correia, 2010, p. 100)",
+     "frase": "ram por projeto, tinham média de duas vírgula cinquenta e quatro pessoas por dormitório, acima da média geral de duas vírgula vinte e seis das casas pesquisadas e acima também do mutirão, com duas vírgula quarenta e três",
+     "p_arquivo": 100,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "65",
+     "p_citada": 101,
+     "marca": "(Correia, 2010, p. 101)",
+     "frase": "Sessenta e cinco por cento dos moradores do conjunto ampliaram a casa para ganhar mais um quarto",
+     "p_arquivo": 101,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "15",
+     "p_citada": 71,
+     "marca": "(Correia, 2010, p. 71)",
+     "frase": "15), e o mutirão que ela mediu, acompanhado por professores universitários",
+     "p_arquivo": 71,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      10,
+      12,
+      15,
+      17,
+      25,
+      51,
+      64,
+      77
+     ]
+    },
+    {
+     "valor": "71",
+     "p_citada": 131,
+     "marca": "(Correia, 2010, p. 131)",
+     "frase": "71), teve desempenho térmico mais estável que a autoconstrução isolada",
+     "p_arquivo": 131,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      15,
+      51,
+      73,
+      183
+     ]
+    }
+   ],
+   "resumo": {
+    "valores": 13,
+    "achados": 10
+   }
+  },
+  {
+   "obra": "garrefa 2021",
+   "extracao": "extracao/garrefa-2021-resiliencia-his-apo-coproducao.txt",
+   "paginas_no_arquivo": 25,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "93",
+     "p_citada": 13,
+     "marca": "(Garrefa et al., 2021, p. 13)",
+     "frase": "Em outro conjunto de Uberlândia, noventa e três por cento das casas passaram por reforma sem orientação técnica adequada",
+     "p_arquivo": 13,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "0,9",
+     "p_citada": 14,
+     "marca": "(Garrefa et al., 2021, p. 14)",
+     "frase": "No conjunto de Uberlândia, a temperatura interna ficou entre zero vírgula sete e dois vírgula nove graus Celsius acima da externa",
+     "p_arquivo": 14,
+     "estado": "NAO_ACHADO",
+     "candidatas": []
+    },
+    {
+     "valor": "9",
+     "p_citada": 14,
+     "marca": "(Garrefa et al., 2021, p. 14)",
+     "frase": "No conjunto de Uberlândia, a temperatura interna ficou entre zero vírgula sete e dois vírgula nove graus Celsius acima da externa",
+     "p_arquivo": 14,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      8,
+      11
+     ]
+    },
+    {
+     "valor": "82",
+     "p_citada": 14,
+     "marca": "(Garrefa et al., 2021, p. 14)",
+     "frase": "Oitenta e dois por cento dos moradores de Uberlândia apontaram a geminação como o principal problema, porque a parede compartilhada não alcança a cumeeira e isso produz falta de privacidade e desconforto acústico",
+     "p_arquivo": 14,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 4,
+    "achados": 2
+   }
+  },
+  {
+   "obra": "ipea 2024",
+   "extracao": "extracao-rodada2/ipea-modelagem-logica-cau.txt",
+   "paginas_no_arquivo": 145,
+   "deslocamento_folio_para_arquivo": 2,
+   "convencao": "fólio + 2",
+   "valores": [
+    {
+     "valor": "8",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": " que o conselho profissional conseguiu fazer com a fração de receita que destinou ao tema, e o total de oito anos de fomento chegou a vinte e três milhões de reais, dos quais cerca de quatro milhões pelo conselho federal",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "23 milhoes",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": " que o conselho profissional conseguiu fazer com a fração de receita que destinou ao tema, e o total de oito anos de fomento chegou a vinte e três milhões de reais, dos quais cerca de quatro milhões pelo conselho federal",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "4 milhoes",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": " que o conselho profissional conseguiu fazer com a fração de receita que destinou ao tema, e o total de oito anos de fomento chegou a vinte e três milhões de reais, dos quais cerca de quatro milhões pelo conselho federal",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "3",
+     "p_citada": 12,
+     "marca": "(Ipea, 2024, p. 12)",
+     "frase": "O relatório de modelagem do mesmo instituto repete a formulação e acrescenta a consequência, que é a dependência de dotações específicas dos três níveis de governo",
+     "p_arquivo": 12,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "28",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "Em 2015 o CAU abriu chamada pública de apoio institucional, recebeu vinte e oito propostas, destinou cento e cinquenta mil reais e selecionou quatro projetos",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "150000",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "Em 2015 o CAU abriu chamada pública de apoio institucional, recebeu vinte e oito propostas, destinou cento e cinquenta mil reais e selecionou quatro projetos",
+     "p_arquivo": 15,
+     "estado": "NAO_ACHADO",
+     "candidatas": []
+    },
+    {
+     "valor": "4",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "Em 2015 o CAU abriu chamada pública de apoio institucional, recebeu vinte e oito propostas, destinou cento e cinquenta mil reais e selecionou quatro projetos",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "2",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "çamentário de 2016, para o exercício seguinte, o conselho determinou que no mínimo dois por cento do total dos recursos oriundos das receitas de arrecadação fossem alocados em projetos estratégicos de assistência técnica",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "8",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "o anos depois do início desse movimento, o sistema havia atingido vinte e três milhões de reais de investimento entre 2015 e 2022, distribuídos em todos os estados, dos quais cerca de quatro milhões pelo conselho federal",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "23 milhoes",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "o anos depois do início desse movimento, o sistema havia atingido vinte e três milhões de reais de investimento entre 2015 e 2022, distribuídos em todos os estados, dos quais cerca de quatro milhões pelo conselho federal",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "4 milhoes",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "o anos depois do início desse movimento, o sistema havia atingido vinte e três milhões de reais de investimento entre 2015 e 2022, distribuídos em todos os estados, dos quais cerca de quatro milhões pelo conselho federal",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "11",
+     "p_citada": 50,
+     "marca": "(Ipea, 2024, p. 50)",
+     "frase": "O relatório do Ipea diz expressamente que o conselho não é ator executor de obras e que onze ações de execução são apoiadas apenas indiretamente",
+     "p_arquivo": 52,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "23 milhoes",
+     "p_citada": 13,
+     "marca": "(Ipea, 2024, p. 13)",
+     "frase": "O relatório mais extenso sobre o tema declara o investimento de vinte e três milhões e não informa quantas famílias foram atendidas com ele",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "11",
+     "p_citada": 11,
+     "marca": "(Ipea, 2024, p. 11)",
+     "frase": "11) e o fundo que a sustenta opera sob disponibilidade anual",
+     "p_arquivo": 11,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 14,
+    "achados": 13
+   }
+  },
+  {
+   "obra": "maricato 2000",
+   "extracao": "extracao/maricato-2000-urbanismo-periferia-globalizada.txt",
+   "paginas_no_arquivo": 13,
+   "deslocamento_folio_para_arquivo": -20,
+   "convencao": "fólio + -20",
+   "valores": [
+    {
+     "valor": "170 milhoes",
+     "p_citada": 24,
+     "marca": "(Maricato, 2000, p. 24)",
+     "frase": "Em 2000, dos quase cento e setenta milhões de habitantes do país, aproximadamente trinta por cento moravam em nove metrópoles",
+     "p_arquivo": 4,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "30",
+     "p_citada": 24,
+     "marca": "(Maricato, 2000, p. 24)",
+     "frase": "Em 2000, dos quase cento e setenta milhões de habitantes do país, aproximadamente trinta por cento moravam em nove metrópoles",
+     "p_arquivo": 4,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "9",
+     "p_citada": 24,
+     "marca": "(Maricato, 2000, p. 24)",
+     "frase": "Em 2000, dos quase cento e setenta milhões de habitantes do país, aproximadamente trinta por cento moravam em nove metrópoles",
+     "p_arquivo": 4,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 3,
+    "achados": 3
+   }
+  },
+  {
+   "obra": "maricato 2011",
+   "extracao": "extracao/maricato-2011-metropoles-desgovernadas.txt",
+   "paginas_no_arquivo": 16,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "24",
+     "p_citada": 10,
+     "marca": "(Maricato, 2011, p. 10)",
+     "frase": "24), e as metrópoles concentravam cinquenta vírgula três por cento do PIB brasileiro em 2010",
+     "p_arquivo": 10,
+     "estado": "NAO_ACHADO",
+     "candidatas": []
+    },
+    {
+     "valor": "50,3",
+     "p_citada": 10,
+     "marca": "(Maricato, 2011, p. 10)",
+     "frase": "24), e as metrópoles concentravam cinquenta vírgula três por cento do PIB brasileiro em 2010",
+     "p_arquivo": 10,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 2,
+    "achados": 1
+   }
+  },
+  {
+   "obra": "monteiro 2018",
+   "extracao": "extracao/monteiro-2022-metodo-percepcao-valor-his.txt",
+   "paginas_no_arquivo": 19,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "84",
+     "p_citada": 9,
+     "marca": "(Monteiro e Miron, 2018, p. 9)",
+     "frase": "gre, com outro instrumento e outra equipe, os imóveis modificados pelos moradores somaram oitenta e quatro por cento no primeiro empreendimento, noventa e oito por cento no segundo e noventa e cinco por cento no terceiro",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "98",
+     "p_citada": 9,
+     "marca": "(Monteiro e Miron, 2018, p. 9)",
+     "frase": "gre, com outro instrumento e outra equipe, os imóveis modificados pelos moradores somaram oitenta e quatro por cento no primeiro empreendimento, noventa e oito por cento no segundo e noventa e cinco por cento no terceiro",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "95",
+     "p_citada": 9,
+     "marca": "(Monteiro e Miron, 2018, p. 9)",
+     "frase": "gre, com outro instrumento e outra equipe, os imóveis modificados pelos moradores somaram oitenta e quatro por cento no primeiro empreendimento, noventa e oito por cento no segundo e noventa e cinco por cento no terceiro",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "3",
+     "p_citada": 10,
+     "marca": "(Monteiro e Miron, 2018, p. 10)",
+     "frase": "Na avaliação comparada entre três empreendimentos de Porto Alegre, os principais motivos alegados para a saída da família originalmente reassentada foram os problemas de adaptação à unidade habitacional",
+     "p_arquivo": 10,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 4,
+    "achados": 4
+   }
+  },
+  {
+   "obra": "oliveira 2024",
+   "extracao": "extracao/oliveira-villa-2024-covid-his.txt",
+   "paginas_no_arquivo": 26,
+   "deslocamento_folio_para_arquivo": -2,
+   "convencao": "fólio + -2",
+   "valores": [
+    {
+     "valor": "2",
+     "p_citada": 17,
+     "marca": "(Oliveira e Villa, 2024, p. 17)",
+     "frase": "Em Uberlândia, a avaliação de dois residenciais do programa encontrou reformas feitas sem assistência técnica, no planejamento e na execução, em vinte de vinte casas de um conjunto e em dezenove de vinte do outro",
+     "p_arquivo": 17,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "40",
+     "p_citada": 17,
+     "marca": "(Oliveira e Villa, 2024, p. 17)",
+     "frase": "Em Uberlândia, a avaliação de dois residenciais do programa encontrou reformas feitas sem assistência técnica, no planejamento e na execução, em vinte de vinte casas de um conjunto e em dezenove de vinte do outro",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "39",
+     "p_citada": 17,
+     "marca": "(Oliveira e Villa, 2024, p. 17)",
+     "frase": "Em Uberlândia, a avaliação de dois residenciais do programa encontrou reformas feitas sem assistência técnica, no planejamento e na execução, em vinte de vinte casas de um conjunto e em dezenove de vinte do outro",
+     "p_arquivo": 15,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      9
+     ]
+    },
+    {
+     "valor": "2",
+     "p_citada": 3,
+     "marca": "(Oliveira e Villa, 2024, p. 3)",
+     "frase": "2), e no estudo de Uberlândia aparece com trinta e cinco metros quadrados em média",
+     "p_arquivo": 1,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "35",
+     "p_citada": 3,
+     "marca": "(Oliveira e Villa, 2024, p. 3)",
+     "frase": "2), e no estudo de Uberlândia aparece com trinta e cinco metros quadrados em média",
+     "p_arquivo": 3,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 5,
+    "achados": 4
+   }
+  },
+  {
+   "obra": "otoni 2024",
+   "extracao": "extracao/otoni-villa-2024-resiliencia-ampliabilidade.txt",
+   "paginas_no_arquivo": 18,
+   "deslocamento_folio_para_arquivo": 13,
+   "convencao": "fólio + 13",
+   "valores": [
+    {
+     "valor": "69",
+     "p_citada": 2,
+     "marca": "(Otoni e Villa, 2024, p. 2)",
+     "frase": "A unidade padrão do programa tem entre trinta e dois e trinta e sete metros quadrados",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 1,
+    "achados": 1
+   }
+  },
+  {
+   "obra": "quesada 2025",
+   "extracao": "extracao-rodada2/tavares-2026-athis-planejado-possivel.txt",
+   "paginas_no_arquivo": 31,
+   "deslocamento_folio_para_arquivo": -21,
+   "convencao": "fólio + -21",
+   "valores": [
+    {
+     "valor": "2",
+     "p_citada": 29,
+     "marca": "(Quesada Tavares et al., 2025, p. 29)",
+     "frase": " destinados foi aplicado e em outras o valor aplicado ficou abaixo de setenta por cento, e considerando apenas a aplicação efetiva em ações de assistência técnica foram cinco ações executadas no período entre 2017 e 2019",
+     "p_arquivo": 29,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "10 milhoes",
+     "p_citada": 29,
+     "marca": "(Quesada Tavares et al., 2025, p. 29)",
+     "frase": " destinados foi aplicado e em outras o valor aplicado ficou abaixo de setenta por cento, e considerando apenas a aplicação efetiva em ações de assistência técnica foram cinco ações executadas no período entre 2017 e 2019",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "70",
+     "p_citada": 29,
+     "marca": "(Quesada Tavares et al., 2025, p. 29)",
+     "frase": " destinados foi aplicado e em outras o valor aplicado ficou abaixo de setenta por cento, e considerando apenas a aplicação efetiva em ações de assistência técnica foram cinco ações executadas no período entre 2017 e 2019",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "5",
+     "p_citada": 29,
+     "marca": "(Quesada Tavares et al., 2025, p. 29)",
+     "frase": " destinados foi aplicado e em outras o valor aplicado ficou abaixo de setenta por cento, e considerando apenas a aplicação efetiva em ações de assistência técnica foram cinco ações executadas no período entre 2017 e 2019",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "10",
+     "p_citada": 29,
+     "marca": "(Quesada Tavares et al., 2025, p. 29)",
+     "frase": "Até 2019, dez estados ainda não haviam apresentado editais",
+     "p_arquivo": 29,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 5,
+    "achados": 5
+   }
+  },
+  {
+   "obra": "rangel 2020",
+   "extracao": "extracao/rangel-2020-metodo-avaliacao-areas-comuns-his.txt",
+   "paginas_no_arquivo": 23,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "10",
+     "p_citada": 9,
+     "marca": "(Rangel et al., 2020, p. 9)",
+     "frase": "O método de avaliação de áreas de uso comum de Rangel e colaboradores foi aplicado a dez empreendimentos e noventa e seis blocos de um universo de cento e quatro, na região metropolitana de Porto Alegre",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "96",
+     "p_citada": 9,
+     "marca": "(Rangel et al., 2020, p. 9)",
+     "frase": "O método de avaliação de áreas de uso comum de Rangel e colaboradores foi aplicado a dez empreendimentos e noventa e seis blocos de um universo de cento e quatro, na região metropolitana de Porto Alegre",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "100",
+     "p_citada": 9,
+     "marca": "(Rangel et al., 2020, p. 9)",
+     "frase": "O método de avaliação de áreas de uso comum de Rangel e colaboradores foi aplicado a dez empreendimentos e noventa e seis blocos de um universo de cento e quatro, na região metropolitana de Porto Alegre",
+     "p_arquivo": 9,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      8
+     ]
+    },
+    {
+     "valor": "80",
+     "p_citada": 13,
+     "marca": "(Rangel et al., 2020, p. 13)",
+     "frase": "or cento das fachadas avaliadas não havia recebido manutenção até a inspeção, e oitenta por cento das calçadas tinham a interseção de acesso ao rebaixamento de guia sem a sinalização tátil exigida há cerca de quinze anos",
+     "p_arquivo": 13,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "15",
+     "p_citada": 13,
+     "marca": "(Rangel et al., 2020, p. 13)",
+     "frase": "or cento das fachadas avaliadas não havia recebido manutenção até a inspeção, e oitenta por cento das calçadas tinham a interseção de acesso ao rebaixamento de guia sem a sinalização tátil exigida há cerca de quinze anos",
+     "p_arquivo": 13,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "3",
+     "p_citada": 20,
+     "marca": "(Rangel et al., 2020, p. 20)",
+     "frase": "O instrumento construído pelos pesquisadores pode ser aplicado em três horas e trinta minutos por empreendimento",
+     "p_arquivo": 20,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "30",
+     "p_citada": 20,
+     "marca": "(Rangel et al., 2020, p. 20)",
+     "frase": "O instrumento construído pelos pesquisadores pode ser aplicado em três horas e trinta minutos por empreendimento",
+     "p_arquivo": 20,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 7,
+    "achados": 6
+   }
+  },
+  {
+   "obra": "rolnik 1999",
+   "extracao": "extracao/rolnik-1999-exclusao-territorial-violencia.txt",
+   "paginas_no_arquivo": 12,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "25",
+     "p_citada": 8,
+     "marca": "(Rolnik, 1999, p. 8)",
+     "frase": "olnik mediu a exclusão no Estado de São Paulo e encontrou vinte e cinco dos vinte e oito municípios mais excluídos com os piores indicadores de violência, e quatorze dos vinte e um mais adequados entre os menos violentos",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "28",
+     "p_citada": 8,
+     "marca": "(Rolnik, 1999, p. 8)",
+     "frase": "olnik mediu a exclusão no Estado de São Paulo e encontrou vinte e cinco dos vinte e oito municípios mais excluídos com os piores indicadores de violência, e quatorze dos vinte e um mais adequados entre os menos violentos",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "14",
+     "p_citada": 8,
+     "marca": "(Rolnik, 1999, p. 8)",
+     "frase": "olnik mediu a exclusão no Estado de São Paulo e encontrou vinte e cinco dos vinte e oito municípios mais excluídos com os piores indicadores de violência, e quatorze dos vinte e um mais adequados entre os menos violentos",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "21",
+     "p_citada": 8,
+     "marca": "(Rolnik, 1999, p. 8)",
+     "frase": "olnik mediu a exclusão no Estado de São Paulo e encontrou vinte e cinco dos vinte e oito municípios mais excluídos com os piores indicadores de violência, e quatorze dos vinte e um mais adequados entre os menos violentos",
+     "p_arquivo": 8,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "6",
+     "p_citada": 3,
+     "marca": "(Rolnik, 1999, p. 3)",
+     "frase": "Encontrou também que seis das dez cidades com maior valor adicionado per capita no estado estão entre as de mais baixo percentual de domicílios em situação adequada",
+     "p_arquivo": 3,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "10",
+     "p_citada": 3,
+     "marca": "(Rolnik, 1999, p. 3)",
+     "frase": "Encontrou também que seis das dez cidades com maior valor adicionado per capita no estado estão entre as de mais baixo percentual de domicílios em situação adequada",
+     "p_arquivo": 3,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "3",
+     "p_citada": 5,
+     "marca": "(Rolnik, 1999, p. 5)",
+     "frase": "3), e registrou que a explicação está no funcionamento do mercado de terras e na regulação do uso do solo",
+     "p_arquivo": 5,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      2,
+      4,
+      7,
+      8,
+      9,
+      11
+     ]
+    },
+    {
+     "valor": "2",
+     "p_citada": 5,
+     "marca": "(Rolnik, 1999, p. 5)",
+     "frase": "Em Diadema, o Plano Diretor de 1973 destinou mais de dois terços das terras mais bem urbanizadas a uso industrial",
+     "p_arquivo": 5,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 8,
+    "achados": 7
+   }
+  },
+  {
+   "obra": "santos 2009",
+   "extracao": "extracao/joyce-santos-2009.txt",
+   "paginas_no_arquivo": 111,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "316",
+     "p_citada": 43,
+     "marca": "(Santos, 2009, p. 43)",
+     "frase": "Em Montes Claros, os domicílios em assentamentos passaram de trezentos e dezesseis em mil novecentos e setenta e sete para três mil e vinte e oito em dois mil e seis",
+     "p_arquivo": 43,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "1977",
+     "p_citada": 43,
+     "marca": "(Santos, 2009, p. 43)",
+     "frase": "Em Montes Claros, os domicílios em assentamentos passaram de trezentos e dezesseis em mil novecentos e setenta e sete para três mil e vinte e oito em dois mil e seis",
+     "p_arquivo": 43,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "3028",
+     "p_citada": 43,
+     "marca": "(Santos, 2009, p. 43)",
+     "frase": "Em Montes Claros, os domicílios em assentamentos passaram de trezentos e dezesseis em mil novecentos e setenta e sete para três mil e vinte e oito em dois mil e seis",
+     "p_arquivo": 43,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "2006",
+     "p_citada": 43,
+     "marca": "(Santos, 2009, p. 43)",
+     "frase": "Em Montes Claros, os domicílios em assentamentos passaram de trezentos e dezesseis em mil novecentos e setenta e sete para três mil e vinte e oito em dois mil e seis",
+     "p_arquivo": 43,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "43",
+     "p_citada": 91,
+     "marca": "(Santos, 2009, p. 91)",
+     "frase": "43), e cinquenta e cinco por cento dos entrevistados apontaram a ausência de infraestrutura como o maior problema do conjunto",
+     "p_arquivo": 91,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      48,
+      52,
+      88,
+      89,
+      100,
+      108
+     ]
+    },
+    {
+     "valor": "55",
+     "p_citada": 91,
+     "marca": "(Santos, 2009, p. 91)",
+     "frase": "43), e cinquenta e cinco por cento dos entrevistados apontaram a ausência de infraestrutura como o maior problema do conjunto",
+     "p_arquivo": 91,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "3",
+     "p_citada": 99,
+     "marca": "(Santos, 2009, p. 99)",
+     "frase": "O adensamento excessivo, com três ou mais pessoas por dormitório, atingia outros cinquenta e cinco por cento das residências",
+     "p_arquivo": 99,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "55",
+     "p_citada": 99,
+     "marca": "(Santos, 2009, p. 99)",
+     "frase": "O adensamento excessivo, com três ou mais pessoas por dormitório, atingia outros cinquenta e cinco por cento das residências",
+     "p_arquivo": 99,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 8,
+    "achados": 7
+   }
+  },
+  {
+   "obra": "scotton 2021",
+   "extracao": "extracao-rodada2/scotton-2021-athis-habitat-saudavel.txt",
+   "paginas_no_arquivo": 16,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "4",
+     "p_citada": 92,
+     "marca": "(Scotton et al., 2021, p. 92)",
+     "frase": "Houve cooperação técnica entre a prefeitura, a universidade por meio do seu escritório modelo e o instituto de arquitetos, com quatro arquitetos conduzindo o processo de projeto para sessenta e oito famílias",
+     "p_arquivo": 92,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "valor": "68",
+     "p_citada": 92,
+     "marca": "(Scotton et al., 2021, p. 92)",
+     "frase": "Houve cooperação técnica entre a prefeitura, a universidade por meio do seu escritório modelo e o instituto de arquitetos, com quatro arquitetos conduzindo o processo de projeto para sessenta e oito famílias",
+     "p_arquivo": 92,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      1,
+      3,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "valor": "92",
+     "p_citada": 95,
+     "marca": "(Scotton et al., 2021, p. 95)",
+     "frase": "92), e a execução da infraestrutura urbana, das vias e das redes ficou com a municipalidade e com recursos públicos, que é o que sobrou fora do escopo do projeto",
+     "p_arquivo": 95,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      8
+     ]
+    },
+    {
+     "valor": "5",
+     "p_citada": 98,
+     "marca": "(Scotton et al., 2021, p. 98)",
+     "frase": "5), e uma das obras declara que os resultados não devem ser generalizados",
+     "p_arquivo": 98,
+     "estado": "EM_OUTRA_PAGINA",
+     "candidatas": [
+      4,
+      5,
+      6,
+      9,
+      12,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "resumo": {
+    "valores": 4,
+    "achados": 0
+   }
+  },
+  {
+   "obra": "simoes 2024",
+   "extracao": "extracao/simoes-leder-2024-assentamento-seriado.txt",
+   "paginas_no_arquivo": 35,
+   "deslocamento_folio_para_arquivo": 1,
+   "convencao": "fólio + 1",
+   "valores": [
+    {
+     "valor": "26,9",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "squadrias, com vinte e seis vírgula três, proteger da chuva e do sol, com vinte e quatro vírgula quatro, e melhorar materiais, com dezenove vírgula nove, enquanto estética e privacidade aparecem com dez vírgula nove cada",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "26",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "squadrias, com vinte e seis vírgula três, proteger da chuva e do sol, com vinte e quatro vírgula quatro, e melhorar materiais, com dezenove vírgula nove, enquanto estética e privacidade aparecem com dez vírgula nove cada",
+     "p_arquivo": 14,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "24",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "squadrias, com vinte e seis vírgula três, proteger da chuva e do sol, com vinte e quatro vírgula quatro, e melhorar materiais, com dezenove vírgula nove, enquanto estética e privacidade aparecem com dez vírgula nove cada",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "19",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "squadrias, com vinte e seis vírgula três, proteger da chuva e do sol, com vinte e quatro vírgula quatro, e melhorar materiais, com dezenove vírgula nove, enquanto estética e privacidade aparecem com dez vírgula nove cada",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "10,9",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "squadrias, com vinte e seis vírgula três, proteger da chuva e do sol, com vinte e quatro vírgula quatro, e melhorar materiais, com dezenove vírgula nove, enquanto estética e privacidade aparecem com dez vírgula nove cada",
+     "p_arquivo": 15,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "15",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "eis que adicionou mais de quinze metros quadrados chegou a sessenta por cento numa das tipologias e a vinte e cinco por cento em outra, e o acréscimo equivale a aproximadamente quarenta e cinco por cento da área original",
+     "p_arquivo": 14,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "60",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "eis que adicionou mais de quinze metros quadrados chegou a sessenta por cento numa das tipologias e a vinte e cinco por cento em outra, e o acréscimo equivale a aproximadamente quarenta e cinco por cento da área original",
+     "p_arquivo": 14,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "25",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "eis que adicionou mais de quinze metros quadrados chegou a sessenta por cento numa das tipologias e a vinte e cinco por cento em outra, e o acréscimo equivale a aproximadamente quarenta e cinco por cento da área original",
+     "p_arquivo": 14,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "45",
+     "p_citada": 14,
+     "marca": "(Simões e Leder, 2024, p. 14)",
+     "frase": "eis que adicionou mais de quinze metros quadrados chegou a sessenta por cento numa das tipologias e a vinte e cinco por cento em outra, e o acréscimo equivale a aproximadamente quarenta e cinco por cento da área original",
+     "p_arquivo": 14,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 9,
+    "achados": 9
+   }
+  },
+  {
+   "obra": "thielke 2021",
+   "extracao": "extracao/thielke-2021-apo-porto-alegre.txt",
+   "paginas_no_arquivo": 76,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "53",
+     "p_citada": 42,
+     "marca": "(Thielke, 2021, p. 42)",
+     "frase": "a e três por cento dos moradores da Vila Dique consideraram o pátio ótimo e quarenta por cento bom, enquanto sessenta e sete por cento dos moradores do Porto Novo se declararam insatisfeitos, somando ruim e mais ou menos",
+     "p_arquivo": 42,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "40",
+     "p_citada": 42,
+     "marca": "(Thielke, 2021, p. 42)",
+     "frase": "a e três por cento dos moradores da Vila Dique consideraram o pátio ótimo e quarenta por cento bom, enquanto sessenta e sete por cento dos moradores do Porto Novo se declararam insatisfeitos, somando ruim e mais ou menos",
+     "p_arquivo": 42,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "67",
+     "p_citada": 42,
+     "marca": "(Thielke, 2021, p. 42)",
+     "frase": "a e três por cento dos moradores da Vila Dique consideraram o pátio ótimo e quarenta por cento bom, enquanto sessenta e sete por cento dos moradores do Porto Novo se declararam insatisfeitos, somando ruim e mais ou menos",
+     "p_arquivo": 42,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 3,
+    "achados": 3
+   }
+  },
+  {
+   "obra": "viana 2024",
+   "extracao": "extracao-rodada2/viana-2024-autoconstrucao-aracaju.txt",
+   "paginas_no_arquivo": 14,
+   "deslocamento_folio_para_arquivo": 0,
+   "convencao": "página do arquivo",
+   "valores": [
+    {
+     "valor": "9",
+     "p_citada": 9,
+     "marca": "(Viana et al., 2024, p. 9)",
+     "frase": "m número é de doação de materiais até dez mil reais por família, com laudo técnico e vinte por cento do valor para pagamento de mão de obra, que beneficiou cinquenta e três famílias em reparos de instalações e esquadrias",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "10000",
+     "p_citada": 9,
+     "marca": "(Viana et al., 2024, p. 9)",
+     "frase": "m número é de doação de materiais até dez mil reais por família, com laudo técnico e vinte por cento do valor para pagamento de mão de obra, que beneficiou cinquenta e três famílias em reparos de instalações e esquadrias",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "20",
+     "p_citada": 9,
+     "marca": "(Viana et al., 2024, p. 9)",
+     "frase": "m número é de doação de materiais até dez mil reais por família, com laudo técnico e vinte por cento do valor para pagamento de mão de obra, que beneficiou cinquenta e três famílias em reparos de instalações e esquadrias",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    },
+    {
+     "valor": "53",
+     "p_citada": 9,
+     "marca": "(Viana et al., 2024, p. 9)",
+     "frase": "m número é de doação de materiais até dez mil reais por família, com laudo técnico e vinte por cento do valor para pagamento de mão de obra, que beneficiou cinquenta e três famílias em reparos de instalações e esquadrias",
+     "p_arquivo": 9,
+     "estado": "ACHADO"
+    }
+   ],
+   "resumo": {
+    "valores": 4,
+    "achados": 4
+   }
+  }
+ ],
+ "pendentes": [],
+ "total": {
+  "obras": 21,
+  "valores": 146,
+  "achados": 119
+ }
+}

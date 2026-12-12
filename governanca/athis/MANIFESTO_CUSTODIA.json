@@ -853,5 +853,19 @@
    "drive_id": "1sbXnHxpWd3fhDVAZJIW4NkFRaWazJv-n",
    "sha256_do_provedor_prefixo": "ff49f7863380bbc4"
   }
- ]
+ ],
+ "reconciliacao": {
+  "texto_cita": 53,
+  "objetos_custodiados": 116,
+  "nomes_distintos": 111,
+  "mesmo_trabalho_em_arquivos_diferentes": {
+   "barros-monteiro-2022-jane-jacobs.pdf": 2,
+   "joyce-santos-2009.pdf": 2,
+   "oliveira-villa-2024-covid-his.pdf": 2,
+   "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf": 2,
+   "simoes-leder-2024-assentamento-seriado.pdf": 2
+  },
+  "leitura": "53 e o que o texto usa. 116 e o lote conferido inteiro, um objeto por sha256. 111 e quantos nomes de trabalho o lote cobre, porque cinco trabalhos estao custodiados em duas edicoes. Conferir a gaveta inteira e citar parte e o procedimento, nao erro de contagem.",
+  "nota": "governanca/athis/NOTA_DE_CUSTODIA.md explica os tres numeros para leitor externo."
+ }
 }
