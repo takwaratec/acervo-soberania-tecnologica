@@ -1,3 +1,13 @@
+---
+tipo_documental: sintese-critica
+estado_documental: em-revisao-documental
+titulo: "Nota de custódia — os três números do lote"
+gaveta: his-athis
+data_revisao: 2026-12-12
+responsavel_curadoria: Fabio Takwara
+declaracao_ia: texto produzido com assistência de inteligência artificial, sob curadoria e responsabilidade do autor
+---
+
 # NOTA_DE_CUSTODIA — os três números do lote
 
 Esta nota existe para fechar uma pendência que o merge da PR 259 deixou declarada em commit, e ela responde a uma pergunta só. O texto diz 53, a PR diz 116, o manifesto lista 116. O que é cada um.

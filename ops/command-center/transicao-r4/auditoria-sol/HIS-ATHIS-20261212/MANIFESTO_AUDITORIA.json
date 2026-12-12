@@ -28,22 +28,22 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 42542,
-   "sha256": "fa23c73fb504d79c975f8b582ebdd16ca5bd0a2e7b0cc6c4fad93771a2194d83",
+   "bytes": 42541,
+   "sha256": "db8ae957fd290be6fc13ebfe4a9d1ae0f4366294e499be0d49ee791ffffcb6e0",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
    "bytes": 36084,
-   "sha256": "77bf21cb6a1d7044e0ceff8b4c4d29669c8f58ac219258ea3dd3b0281d6641fb",
+   "sha256": "c15e4716c98306c38dc5fb47158651eaed8b10e42cd6ddc175fb5c72533021df",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
-   "bytes": 1718,
-   "sha256": "cb508fba2294a5cd45394c2cba14b2fa0dda1695b2f72d69ed38460ee4f43587",
+   "bytes": 2058,
+   "sha256": "9d6fe00e6b6867bd6e2f742c3058444d59765421a8aa99d61cf85a74932edc88",
    "metodo": "git_show_no_commit",
    "papel": "aritmética 53/116/111"
   },

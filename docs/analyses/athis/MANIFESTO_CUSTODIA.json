@@ -17,8 +17,8 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "sha256": "fa23c73fb504d79c975f8b582ebdd16ca5bd0a2e7b0cc6c4fad93771a2194d83",
-   "bytes": 42542
+   "bytes": 42541,
+   "sha256": "db8ae957fd290be6fc13ebfe4a9d1ae0f4366294e499be0d49ee791ffffcb6e0"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
