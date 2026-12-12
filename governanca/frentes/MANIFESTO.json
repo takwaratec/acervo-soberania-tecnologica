@@ -3,7 +3,7 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "0ff01b753faaf9be37e6198ed70f12361947f1e8",
+ "origem_commit": "f813824aa0ba67da050240cb50e1efafdc6b1727",
  "sincronizado_em": "2026-12-12",
  "arquivos": {
   "ALMANAKE.json": {
@@ -55,16 +55,16 @@
    "bytes": 8533
   },
   "EDITORIAL.json": {
-   "sha256": "7973dda262b0b953cbb3dd795c803c7970f8c0f4200105e298d20a8e257b9527",
-   "bytes": 4056
+   "sha256": "1d3fc294676552abda636d592f6f0eb6f2e5c60b23b405c09fcd26842d7b6340",
+   "bytes": 4712
   },
   "GAVETA-GRAEBER-WENGROW.json": {
    "sha256": "6b28b26f43c82bda95ed7d011de10411c0c8919ca282b2ec9536e5f4b3b2981f",
    "bytes": 1160
   },
   "HIS-ATHIS.json": {
-   "sha256": "39f442f61f4b09e8d04b00f688e4fd3bd708f5d249a85afb16a68c808bddb752",
-   "bytes": 2425
+   "sha256": "b9d6c2b7191e089a092abb82d49ed9cc4e25724112f3d02804fd5ed51fcec89f",
+   "bytes": 2737
   },
   "INTEGRACAO_MIDIAS_SOCIAIS.json": {
    "sha256": "d011c874dc8d9e0531326c88fb430f497269cddfc6916e19f9d37b3f77e43e36",
@@ -123,7 +123,7 @@
    "bytes": 1478
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho · 2026-12-12: HIS-ATHIS ganha ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212 e larga governanca/athis e governanca/frentes (A9.2: sobreposicao com REGENCIA e recusa; r4-claims 77d2f1c45, emenda autorizada pelo soberano) · 2026-12-12: tres frentes abertas por ato da regencia sob a grade de destinos (6 gavetas): EDUCACAO-CATEDRA, BIOECONOMIA-AMAZONICA, BAMBU-EXOTICO-NATIVO (r4-claims 0ff01b75)",
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho · 2026-12-12: HIS-ATHIS ganha ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212 e larga governanca/athis e governanca/frentes (A9.2: sobreposicao com REGENCIA e recusa; r4-claims 77d2f1c45, emenda autorizada pelo soberano) · 2026-12-12: tres frentes abertas por ato da regencia sob a grade de destinos (6 gavetas): EDUCACAO-CATEDRA, BIOECONOMIA-AMAZONICA, BAMBU-EXOTICO-NATIVO (r4-claims 0ff01b75) · 2026-12-12: mkdocs.yml sai de HIS-ATHIS e passa a EDITORIAL, que larga ops/command-center/** (ledger estava atras do contrato de 512726e9) (r4-claims f813824a)",
  "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente).",
  "removidos_nesta_sincronizacao": []
 }
