@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "7602aacad652db3a9431d4ee109b84ff253f3c29",
- "sincronizado_em": "2026-12-10",
+ "origem_commit": "77d2f1c4591fa4b428b02fe494bfab3d69924715",
+ "sincronizado_em": "2026-12-12",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -63,8 +63,8 @@
    "bytes": 1160
   },
   "HIS-ATHIS.json": {
-   "sha256": "58d2d9b6fd539b5fb2fc9f96c20520cad25f1226b2ef32b0cbe31e088e052a3b",
-   "bytes": 1283
+   "sha256": "39f442f61f4b09e8d04b00f688e4fd3bd708f5d249a85afb16a68c808bddb752",
+   "bytes": 2425
   },
   "INTEGRACAO_MIDIAS_SOCIAIS.json": {
    "sha256": "d011c874dc8d9e0531326c88fb430f497269cddfc6916e19f9d37b3f77e43e36",
@@ -111,7 +111,7 @@
    "bytes": 764
   }
  },
- "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho",
+ "emendas": "ALMANAKE migra do registro antigo para o vivo (1d91d0de) · BAMBU-SCIENCE recupera 27 caminhos e 4 chaves que só existiam no espelho (bc601118) · REGENCIA declara 12 caminhos por nome no lugar de scripts/** e tests/** (5d869243) · saneamento das duas frentes sem estado · sincronizacao 2026-12-02: CUPULAS-GEODESICAS (estado medido de 0 para 49 arquivos + 2 scripts no escopo) e SANEAMENTO (frente aberta pelo soberano) · BAMBU-SCIENCE declara 2 scripts do HTML/guarda no write_scope (r4-claims 15073b1b, autorizado pelo soberano 2026-12-03) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (frente nova por cisao, autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela (r4-claims 9a02c871) · 2026-12-08: BAMBU-TRATAMENTO entra no espelho (cisao autorizada pelo soberano em 2026-12-08) e BAMBU-SCIENCE perde 13 caminhos que migram para ela; CUPULAS-GEODESICAS recebe o contrato admitido que so existia na ref; REGENCIA incorpora a emenda local de 2026-12-04 (r4-claims f9ecc65a) · 2026-12-08: BAMBU-POLITICA entra no espelho por derivacao exata (A9.5) — a frente esta admitida e homologada no ledger do Editorial (contrato BAMBU-POLITICA-PUBLICA-20261201-R1, commit 1cf29e6b) e ainda nao foi declarada em frentes_abertas/r4-claims, que nesta data carrega 22 frentes contra 19 neste espelho · 2026-12-12: HIS-ATHIS ganha ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212 e larga governanca/athis e governanca/frentes (A9.2: sobreposicao com REGENCIA e recusa; r4-claims 77d2f1c45, emenda autorizada pelo soberano)",
  "nota_emenda_manifesto": "2026-12-06: MTCC-MEMORIA-AUTORAL.json entrou no MANIFESTO — 18 arquivos no diretorio, 17 no manifesto desde 05/12, o teste do espelho reprovava e a main ficava com Governance Check vermelho em toda PR. Hash resincronizado apos #224 (campo autorreferencia_NAO_IMPOSTA acrescentado pela frente).",
  "removidos_nesta_sincronizacao": []
 }

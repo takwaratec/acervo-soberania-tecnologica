@@ -3,9 +3,8 @@
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
   "docs/analyses/athis",
-  "governanca/athis",
-  "governanca/frentes",
-  "mkdocs.yml"
+  "mkdocs.yml",
+  "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212"
  ],
  "nome_humano": "HIS/ATHIS — habitação de interesse social e assessoria técnica",
  "aberta_por": "FABIO_SOBERANO",
@@ -15,5 +14,27 @@
  "nota": "Frente aberta no ledger por ato do soberano em 2026-12-10 (topico Telegram: HIS/ATHIS preste a mergear). A PR #259 do acervo trazia a frente com aberta_por HERMES, o que o A9.6 recusa: frente nao se abre sozinha. O escopo e o que a propria PR 259 declarou — docs/analyses/athis, governanca/athis, governanca/frentes e mkdocs.yml. A abertura NAO homologa nada: o estado da arte segue em-revisao-documental e o pacote segue para auditoria externa.",
  "estado": "ABERTA",
  "nao_e_map": true,
- "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas"
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "emendas": [
+  {
+   "emenda": "acrescenta o caminho do pacote de auditoria externa ao write_scope",
+   "antes": [
+    "docs/analyses/athis",
+    "governanca/athis",
+    "governanca/frentes",
+    "mkdocs.yml"
+   ],
+   "depois": [
+    "docs/analyses/athis",
+    "mkdocs.yml",
+    "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212"
+   ],
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-12",
+   "ato": "o soberano encaminhou a regencia o pedido de emenda da propria frente (A9.4: a frente nao emenda o proprio escopo no commit em que o usa)",
+   "motivo": "o pacote de auditoria externa (manifesto + 3 aparatos) precisa de endereco declarado; o write_scope de 2026-12-10 nao cobria ops/command-center/transicao-r4/",
+   "nao_autoriza": "nada alem deste caminho. ops/command-center/** segue fora do escopo da frente.",
+   "tambem_removeu": "governanca/athis e governanca/frentes — o A9.2 recusa sobreposicao com REGENCIA, que declara 'governanca'. A frente pede emenda a regencia para reaver governanca/athis; ate la, o dossie de custodia mora na propria gaveta, docs/analyses/athis/"
+  }
+ ]
 }
