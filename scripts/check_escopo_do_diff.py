@@ -278,6 +278,37 @@ def contem(outro, proprio):
     return outro == proprio or outro.startswith(proprio + "/")
 
 
+ADMISSAO_PENDENTE = "ADMISSAO_PENDENTE.json"
+
+
+def admissao_pendente(registro_dir):
+    """A admissão que NÃO veio do ledger: sem isso a frente nunca chega a medir escopo.
+
+    O registro vivo é do MTCC. Quando a frente é aberta sem passar por ele — caso real: o autor escreve
+    `governanca/frentes/<FRENTE>.json` à mão no primeiro commit — a governança ainda pode admitir, mas por
+    um ato datado, com quem pediu, quem autorizou e qual limite foi concedido. Esse ato vira a lista de
+    caminhos que a frente pode tocar até o ledger alcançá-la.
+
+    Sem o arquivo, devolve None e a medição segue a regra normal (o write_scope do registro). A
+    admissão não relaxa o A9.4: uma frente que já declara `write_scope` não pode ganhar escopo por A9.6.
+    """
+    caminho = os.path.join(registro_dir, ADMISSAO_PENDENTE)
+    if not os.path.isfile(caminho):
+        return None
+    try:
+        with open(caminho, encoding="utf-8") as fh:
+            ato = json.load(fh)
+    except Exception as e:
+        raise MedicaoFalhou(f"{ADMISSAO_PENDENTE} ilegível: {e}")
+    for campo in ("autorizado_por", "autorizado_em", "concede_escopo"):
+        if campo not in ato:
+            raise MedicaoFalhou(f"{ADMISSAO_PENDENTE} sem '{campo}': admissão sem recibo não é admissão")
+    escopo = [_prefixo(e) for e in (ato.get("concede_escopo") or []) if isinstance(e, str) and e.strip()]
+    if not escopo:
+        raise MedicaoFalhou(f"{ADMISSAO_PENDENTE} com 'concede_escopo' vazio")
+    return ato, escopo
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="origin/main")
@@ -286,6 +317,9 @@ def main(argv=None):
                     help="caminho ou prefixo permitido (repetível)")
     ap.add_argument("--frente", help="nome da frente no registro vivo; a gaveta vem do write_scope dela")
     ap.add_argument("--registro", help="diretório com frentes_abertas/<FRENTE>.json (ref r4-claims)")
+    ap.add_argument("--frentes-abertas",
+                    help="catálogo VIVO das frentes (ref r4-claims): sem a frente ali e sem ato de "
+                         "admissão, a medição recusa (A9.6)")
     ap.add_argument("--eliminacoes",
                     help="JSON com os atos de eliminação autorizados (A9.3): deleção sem ato é FAIL")
     ap.add_argument("--staged", action="store_true",
@@ -305,7 +339,39 @@ def main(argv=None):
                   f"registro vivo, não de lista digitada (A9).")
             return 2
         try:
-            a.permitir, outros, escopo_declarado, registro_proprio = escopo_do_registro(a.registro, a.frente)
+            # O catálogo que decide se a frente EXISTE é o ledger (r4-claims), não a pasta do repo.
+            if a.frentes_abertas:
+                existe = os.path.isfile(os.path.join(a.frentes_abertas, f"{a.frente}.json"))
+                admissao = admissao_pendente(a.frentes_abertas) if not existe else None
+                if not existe and not admissao:
+                    print(f"FAIL A9.6 — a frente '{a.frente}' não consta do registro vivo "
+                          f"({a.frentes_abertas}) e não há ato de admissão "
+                          f"({ADMISSAO_PENDENTE}). Frente não se abre sozinha: o soberano abre no ledger, "
+                          f"ou a governança admite por ato datado. Criar o JSON no primeiro commit é "
+                          f"autodeclaração — e autodeclaração não é registro.")
+                    return 1
+                if admissao:
+                    _ato, permitido_pela_admissao = admissao
+                    a.permitir = permitido_pela_admissao
+                    escopo_declarado = permitido_pela_admissao
+                    # O próprio registro novo também é ato declarado, não pedido: se a admissão não o
+                    # concede, ele não entra (sem isso a frente escreve o JSON num commit e o usa no
+                    # seguinte — a autodeclaração que o A9.6 existe para impedir).
+                    registro_proprio = os.path.join(
+                        a.registro, os.path.basename(f"{a.frente}.json"))
+                    rel_proprio = registro_proprio.replace(os.sep, "/")
+                    if not any(dentro(rel_proprio, e) for e in a.permitir):
+                        a.permitir = list(a.permitir) + [rel_proprio]
+                    print(f"ADMISSAO_PENDENTE '{a.frente}' — autorizada por "
+                          f"{(admissao[0].get('autorizado_por') or '?')} em "
+                          f"{(admissao[0].get('autorizado_em') or '?')}; escopo concedido "
+                          f"({len(a.permitir)} caminho(s)). O ledger ainda não tem a frente.")
+                else:
+                    a.permitir, outros, escopo_declarado, registro_proprio = escopo_do_registro(
+                        a.registro, a.frente)
+            else:
+                a.permitir, outros, escopo_declarado, registro_proprio = escopo_do_registro(
+                    a.registro, a.frente)
         except MedicaoFalhou as e:
             print(f"NAO_MEDIDO {e}")
             return 2
