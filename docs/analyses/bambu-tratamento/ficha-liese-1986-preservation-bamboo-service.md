@@ -20,8 +20,10 @@ gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
 fonte_primaria: "PDF integral custodiado, 5 paginas com camada de texto, sem OCR"
 fonte_url: "http://bambooweb.info/pdf/liese-null.pdf"
-pacote_fonte_privado: "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207/01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf"
+pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/tratamentos-liese-20261207/01_LIESE_1986_preservation_of_bamboo_in_service_IUFRO_Ljubljana.pdf"
 hash_sha256: "46bc421878d69ab468224c01335cf431446e292b040d2a5b2d9f375d4709841c"
+caminho_da_fonte_corrigido_em: "2026-12-12"
+caminho_da_fonte_corrigido_porque: "o caminho de custodia do Drive foi substituido pelo caminho local; sha256 46bc4218 conferido no arquivo do disco"
 hash_verificado_em: "2026-12-08"
 extracao: "_privado/governanca-operacional/extracoes/tratamento/liese-1986-service.md"
 extracao_sha256: "6ab2eca1d66ba4336e46ec4f83d101d6cd50a9ae8212196997599127f0d2e030"
