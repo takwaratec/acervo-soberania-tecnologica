@@ -3,7 +3,7 @@ tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
 titulo: "O técnico que a lei criou e o dinheiro que ninguém vinculou"
 subtitulo: "Assessoria técnica em habitação de interesse social, o que cinquenta e três estudos medem e o que nenhum mediu"
-gaveta: atthis-his
+gaveta: his-athis
 data_revisao: 2026-12-10
 responsavel_curadoria: Fabio Takwara
 obras_analisadas: 53
