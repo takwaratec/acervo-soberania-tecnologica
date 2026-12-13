@@ -41,5 +41,30 @@
   "nao custodia",
   "nao ficha",
   "nao autoriza citacao"
- ]
+ ],
+ "segunda_varredura": {
+  "em": "2026-12-08",
+  "gatilho": "o autor indicou uma pasta de livros no HD, com o Sagan em portugues",
+  "universo": {
+   "pdfs": 3563,
+   "raizes": [
+    "Documents",
+    "Downloads",
+    "Desktop",
+    "Takwara"
+   ],
+   "metodo": "texto das 4 primeiras paginas, nao nome de arquivo"
+  },
+  "achados": {
+   "SAGAN": "1 ocorrencia, e e artigo do proprio autor citando Sagan; nenhum exemplar da obra",
+   "OPRIMIDO": "0 ocorrencias",
+   "pastas_de_livros": [
+    "Documents/Livros (3 itens, ecologia industrial e Zizek)",
+    "Documents/Documentos/Livros (3 itens, os mesmos)",
+    "EMERGENCY_DRIVE_UPLOAD/.../03_LIVROS_E_ARTIGOS (1 item, publicacoes-zenodo)"
+   ]
+  },
+  "conclusao": "nem O mundo assombrado pelos demonios nem Pedagogia do oprimido estao neste Mac. A base nao tem os dois exemplares."
+ },
+ "estado_do_estado": "O estado LOCALIZADO_SEM_CUSTODIA_EXTERNA segue valido para o Capra. Para Sagan e Freire publicado o estado e NAO_LOCALIZADO_NESTE_MAC, com a ressalva de que o autor baixou a obra e pode estar em drive externo ou na nuvem."
 }
