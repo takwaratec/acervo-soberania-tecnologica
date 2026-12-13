@@ -121,16 +121,16 @@ exotérmica com água**, e o calor libera vapor de isocianato; a reação é rel
 torna-se violenta acima disso. Em Bhopal, água entrou no tanque. *Estado:* a ficha de segurança química que descreve
 essa reação é **pista de busca, não página custodiada** (ver seção 8).
 
-O limiar é o ponto em que a norma se justifica, e é também o ponto em que este levantamento é mais frágil. Os três
-números que costumam ser citados — **IDLH de 3 ppm**, **detecção olfativa entre 2 e 5 ppm** e **limite ocupacional
-de 0,02 ppm** em média de 8 horas, com notação de pele — vêm, nesta peça, de **trecho de resultado de busca**, com
-as páginas do NIOSH e do ATSDR fechadas no acesso de 13/12/2026. Eles são coerentes com o que a literatura de
-higiene ocupacional repete há décadas, e é justamente por isso que precisam de custódia antes de publicação: número
-que todo mundo repete é o que ninguém confere.
+O limiar é o ponto em que a norma se justifica, e os três números que o definem estão agora **custodiados em página
+oficial**, não em trecho de busca: o **IDLH de 3 ppm** e o **limite ocupacional de 0,02 ppm** (média de 8 horas,
+com notação de pele) vêm da ficha do NIOSH, revisão de maio de 1994, lida no arquivo oficial do CDC porque a URL
+original passou a redirecionar; a **detecção olfativa entre 2 e 5 ppm** vem da ficha de exposição do ATSDR, lida
+na via `wwwn.cdc.gov`. As duas estão na custódia da frente e o `sha256` de cada uma está no manifesto.
 
-**O que se pode afirmar sem os três números:** o limiar de detecção olfativa é da mesma ordem de grandeza do
-limiar de proteção, o que significa que o cheiro não serve como alarme. Essa é a afirmação que sustenta a norma, e
-ela não depende do valor exato.
+**A frase que o ATSDR acrescenta, e que é a que vale mais do que os três números:** o limiar de odor é cerca de
+**100 a 250 vezes** o limite ocupacional — ou seja, o cheiro aparece quando a exposição já está uma a duas ordens de
+grandeza acima do tolerado, e **o nariz não serve de alarme**. É essa proporção, e não o valor exato em ppm, que
+sustenta a norma.
 
 **Institute, 2008 — o contraexemplo.** Em 28/08/2008, uma reação descontrolada num vaso de 4.500 galões da Bayer
 CropScience, em Institute, West Virginia, matou **dois trabalhadores** e feriu oito. O CSB publicou relatório final
@@ -219,24 +219,37 @@ vazamento, porque a própria autuante diz que depende de análise.
 
 ## 8. Custódia e lacunas, com o estado real de cada uma
 
-O que foi custodiado, com `sha256`, em `_privado/governanca-operacional/custodia-web/20261213-cadeia-e-risco/`.
-**Atenção ao ler:** `_privado/` está no `.gitignore`, então essa custódia é **local e não viaja no clone**. Quem
-auditar de fora não a vê, e isso fica declarado aqui em vez de suposto: o destino correto é a pasta da frente no
-Drive, junto dos 52 PDFs, e o manifesto abaixo é o que permite conferir a cópia quando ela subir.
+O que foi custodiado está na **pasta da frente no Drive**, `TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu`,
+junto das 52 fontes que a frente já custodiava — **não** em `_privado/`, que está no `.gitignore` e não viajaria no
+clone.
+
+A pasta ficou com **59 objetos: os 53 PDFs anteriores, os 4 objetos desta custódia e os 2 manifestos**, e o
+`MANIFESTO_EMENDA_20261213.json` descreve só o que é novo, byte por byte. O *round-trip* foi feito: os 4 objetos
+foram baixados de volta do Drive e o `sha256` de cada um confere com o manifesto. A nomenclatura segue o padrão da
+pasta — prefixo numérico, `2024_` a `2027_` —, para a lista não misturar fonte antiga com fonte nova.
+
+**Resíduo de contagem, declarado:** o registro da frente descreve a custódia da frente como **52 objetos**, e a
+pasta tem **53 PDFs**. A diferença é de um objeto e **não foi reconciliada nesta rodada** — pode ser PDF novo, pode
+ser correção de contagem. Fica como pendência nomeada, não como número redondo.
 
 | Objeto | O que prova | Estado |
 |---|---|---|
-| `g1-20261124-tucuma-ero-brasil.txt` | os dois valores das multas, a estrutura "elevatória 3", a pilha com PAG, o prazo de 48 h, a comunidade P7 e a interdição | **custodiado**, 10.728 B, `32bb9e5c…` — os seis dados conferem no texto |
-| `smi-chile-2025-el-soldado-60-anos.txt` | "+300 mortos" e o soterramento de El Cobre em 1965 | **custodiado**, 11.084 B, `9a83467a…` — ambos conferem |
-| `csb-2011-final-report-2008-08-I-WV.pdf` | o relatório oficial do acidente de Institute, 169 páginas | **custodiado**, 2.744.968 B, `dcf96652…` — a página do dado ainda não foi extraída, porque o arquivo exige OCR |
-| `REGISTRO_DE_BUSCA_20261213.json` | os cinco trechos que sustentam os números não custodiados, com a URL de origem e o motivo da falha | **custodiado** como registro de busca, não como fonte |
+| `2026_g1-20261124-tucuma-ero-brasil.txt` | os dois valores das multas, a estrutura "elevatória 3", a pilha com PAG, o prazo de 48 h, a comunidade P7 e a interdição | **custodiado**, 10.728 B, `32bb9e5c…` — os seis dados conferem no texto |
+| `2027_smi-chile-2025-el-soldado-60-anos.txt` | "+300 mortos" e o soterramento de El Cobre em 1965 | **custodiado**, 11.084 B, `9a83467a…` — ambos conferem |
+| `2025_csb-2011-final-report-2008-08-I-WV.pdf` | o relatório oficial do acidente de Institute, 169 páginas | **custodiado**, 2.744.968 B, `dcf96652…` — a página do dado ainda não foi extraída, porque o arquivo exige OCR |
+| `2024_REGISTRO_DE_BUSCA_20261213.json` | os cinco trechos que sustentam os números não custodiados, com a URL de origem e o motivo da falha | **custodiado** como registro de busca, não como fonte |
 
-**O que não foi custodiado, e por quê:** o IDLH de 3 ppm, a faixa de detecção olfativa de 2 a 5 ppm, o limite de
-0,02 ppm e a frase sobre reação exotérmica com água vêm de **trecho de resultado de busca**, não da página. As
-páginas oficiais do NIOSH, do ATSDR, do CSB e da National Academies responderam **404 ou bloqueio de privacidade**
-no acesso de 13/12/2026. O registro de busca guarda o que o buscador devolveu, com a URL de origem — o que é pista,
-e está marcado como pista. **Nenhum desses quatro números deve ser publicado sem que a página seja aberta e
-custodiada.**
+**O que foi resolvido na mesma data, e como.** As páginas do NIOSH e do ATSDR fecharam na URL original em
+13/12/2026, e foram abertas por outra via oficial: o NIOSH no **arquivo do CDC** (`archive.cdc.gov`, arquivado em
+03/12/2026, com o texto da revisão de 1994 íntegro) e o ATSDR na via **`wwwn.cdc.gov`**. As duas ficaram
+custodiadas como `2028_niosh-idlh-1994-mic-cdc-archive.txt` e `2029_atsdr-mmg-mic-wwwn.txt`, com o `sha256` em
+`MANIFESTO_EMENDA_2_20261213.json`. **Foi o próprio redirecionamento do CDC que abriu o caminho** — a página não
+tinha sumido, tinha mudado de endereço.
+
+**O que continua pista, e não fonte:** a frase sobre **reação exotérmica com água** e o limite de violência acima
+de 20 °C vêm de ficha de segurança química consultada por buscador, e a página da National Academies que cita a
+fonte original (EPA 1986) respondeu com bloqueio de privacidade. Esse ponto continua como está no
+`REGISTRO_DE_BUSCA_20261213.json` — **pista marcada como pista**, e é o único número desta peça nesse estado.
 
 **As lacunas de conteúdo:**
 
@@ -278,9 +291,12 @@ isso que se corrigiu.
 
 ## 9. O que falta para esta peça deixar de ser levantamento e virar prova
 
-1. **Subir a custódia local para a pasta da frente no Drive** e acrescentá-la ao manifesto de 52 objetos que a
-   seção 6 do instrumento do Sol descreve. Hoje ela existe no disco e não viaja no clone.
-2. **Montar o par de normas** para as duas famílias em que ele existe (isocianato e chumbo), com o ato nomeado
+1. **~~Subir a custódia para o Drive~~ — feito em 13/12/2026**, com *round-trip* conferido e manifesto de emenda
+   próprio. Resta **reconciliar 52 × 53** no registro da frente.
+2. **~~Abrir a página do dado nas fontes que eram pista~~ — feito para NIOSH e ATSDR em 13/12/2026**, ambas
+   custodiadas na pasta da frente com `sha256` conferido no *round-trip*. Resta **CAMEO e National Academies**
+   (a frase sobre reação com água e o limite térmico), que seguem como pista declarada.
+3. **Montar o par de normas** para as duas famílias em que ele existe (isocianato e chumbo), com o ato nomeado
    dos dois lados.
-3. **Fechar** o inquérito de Tucumã, quando houver conclusão publicada, e substituir a linha por ato.
-4. **Nomear** o ato brasileiro que rege acabamento de superfície, ou declarar formalmente que ele não existe.
+4. **Fechar** o inquérito de Tucumã, quando houver conclusão publicada, e substituir a linha por ato.
+5. **Nomear** o ato brasileiro que rege acabamento de superfície, ou declarar formalmente que ele não existe.
