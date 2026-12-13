@@ -1,0 +1,45 @@
+{
+ "gerado_em": "2026-12-08",
+ "frente": "SOBERANIA-SOCIAL",
+ "metodo": "varredura por texto do PDF e do EPUB, nao por nome de arquivo",
+ "universo": {
+  "pdfs_privado_repo": 1340,
+  "pdfs_documents_e_downloads": 2928,
+  "epubs_calibre": 8
+ },
+ "obras": [
+  {
+   "autor": "Fritjof Capra",
+   "obra": "O ponto de mutação",
+   "estado": "LOCALIZADO_SEM_CUSTODIA_EXTERNA",
+   "exemplar_local": "/Users/fabiotakwara/Documents/Calibre Library/Fritjof Capra/O Ponto de Mutacao.doc (882)/O Ponto de Mutacao.doc - Fritjof Capra.pdf",
+   "bytes": 1830186,
+   "paginas": 432,
+   "camada_de_texto": 1103335,
+   "ressalva": "conversao de .doc feita em 2021; pagina do PDF nao e o folio impresso da edicao Cultrix",
+   "pendencia": "decidir entre usar como leitura com ancora provada no impresso, ou trocar por exemplar com folio"
+  },
+  {
+   "autor": "Carl Sagan",
+   "obra": "O mundo assombrado pelos demônios",
+   "estado": "NAO_LOCALIZADO",
+   "varredura": "zero ocorrencias em PDF e EPUB nas tres raizes"
+  },
+  {
+   "autor": "Paulo Freire",
+   "obra": "Pedagogia do oprimido (edicao publicada)",
+   "estado": "NAO_LOCALIZADO",
+   "varredura": "zero ocorrencias; o que existe com o nome dele e artigo de terceiros, Marques e Marques UFJF, 14 p. e os manuscritos de 1968 sem camada de texto"
+  }
+ ],
+ "pendencia_drive": {
+  "estado": "PODE_ESTAR_INACESSIVEL",
+  "motivo": "o autor esta fora da base e nao pode reautorizar o OAuth",
+  "regra": "obra localizada e nao custodiada entra como LOCALIZADO_SEM_CUSTODIA_EXTERNA, nunca como pendencia silenciosa"
+ },
+ "o_que_este_registro_nao_faz": [
+  "nao custodia",
+  "nao ficha",
+  "nao autoriza citacao"
+ ]
+}

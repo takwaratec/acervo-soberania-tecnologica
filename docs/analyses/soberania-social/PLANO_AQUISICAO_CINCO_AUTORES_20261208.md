@@ -193,6 +193,37 @@ o que o método do acervo precisa poder defender depois.** Entram nessa classe:
 social. Ela entra na gaveta certa, com ficha própria e função declarada, e a peça social só a cita se o argumento
 social precisar dela. Custodiar para o acervo e citar na peça são decisões separadas.
 
+### 6.2 Varredura do acervo local, feita antes de comprar qualquer coisa
+
+O autor do eixo determinou que se verifique o acervo privado antes de qualquer aquisição, porque muita coisa já
+está no disco e não foi fichada. Varredura feita em 2026-12-08, por **texto do PDF** e não por nome de arquivo:
+1.340 PDFs em `_privado/` do repositório, mais 2.928 em `Documents` e `Downloads` fora do repositório, mais os 8
+EPUBs da biblioteca Calibre.
+
+**Capra — ENCONTRADO NO DISCO, e não no acervo.**
+`/Users/fabiotakwara/Documents/Calibre Library/Fritjof Capra/O Ponto de Mutacao.doc (882)/O Ponto de Mutacao.doc - Fritjof Capra.pdf`,
+1.830.186 bytes, **432 páginas, 1.103.335 caracteres extraíveis**, com camada de texto real e legível. Há também
+o EPUB de *The Systems View of Life*, de 2019. A ressalva é séria e se declara: o arquivo é **conversão de `.doc`**
+feita em 2021, e a página do PDF não é o fólio impresso da edição Cultrix. Se ele for usado para citar, a âncora
+tem de ser provada contra o impresso, e não contra o índice deste PDF.
+
+**Sagan — NÃO ENCONTRADO.** Zero ocorrências de *The Demon-Haunted World* em PDF ou EPUB, em qualquer raiz. O único
+acerto do nome foi um artigo do próprio autor do eixo citando Sagan de passagem, que não é a obra.
+
+**Paulo Freire, *Pedagogia do oprimido* — NÃO ENCONTRADO.** Zero ocorrências. O que existe com o nome dele é
+`/Users/fabiotakwara/Documents/Paulo Freire e Vigostsky.pdf`, 14 páginas, que é **artigo de terceiros** — Marques e
+Marques, UFJF, «Dialogando com Paulo Freire e Vygotsky sobre educação» —, não obra de Freire. E os manuscritos de
+1968 sem camada de texto, já registrados em 5.1.
+
+**Consequência para a fila de aquisição:** Freire publicado e Sagan continuam a adquirir, e a falta de ambos é
+declarada como **localizado sem custódia** quando houver exemplar localizado e não custodiado, e como **não
+localizado** enquanto não houver. Capra deixa de ser aquisição nova e passa a ser **triagem de exemplar**: decidir
+se o PDF de Calibre serve como leitura com âncora provada no impresso, ou se é preciso exemplar melhor.
+
+**Pendência de custódia externa, sinalizada por determinação do autor.** O Drive pode estar inacessível e o autor
+não está na base para reautorizar. Toda obra que estiver localizada e não custodiada entra no registro com o
+estado `LOCALIZADO_SEM_CUSTODIA_EXTERNA`, e a pendência fica nomeada em vez de convertida em pendência silenciosa.
+
 ## 7. Ordem de aquisição, e a regra de cada degrau
 
 0. **Paulo Freire**, a edição publicada de *Pedagogia do oprimido*, porque é o mentor do acervo e o único citado
@@ -200,7 +231,7 @@ social precisar dela. Custodiar para o acervo e citar na peça são decisões se
 1. **Nicolelis**, pela produção pública que sustenta a tese. É a aquisição que muda o fecho.
 2. **Castells**, e em duas frentes: **primeiro o de 1973**, *A questão urbana*, porque o acervo já o cita em
    segunda mão com página e a regra manda custodiar o citado; depois a trilogia, volume II e volume I.
-3. **Capra**, *O ponto de mutação*.
+3. **Capra**, *O ponto de mutação* — **já localizado no disco**, entra por triagem de exemplar e não por compra.
 4. **Chomsky**, depois de medir a sobreposição com Brasil-China.
 5. **Bauman**, depois de decidir a função.
 6. **Sagan**, *O mundo assombrado pelos demônios*, para a gaveta de fundamentos, com a função de sustentar o método
