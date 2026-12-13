@@ -131,6 +131,34 @@ motivo do descarte, se houver, fica registrado.
 chama de plataforma. Os três descrevem o mesmo mecanismo em vocabulários diferentes, e a peça pode mostrar isso sem
 fundir os autores num só.
 
+## 5.1 Paulo Freire — o pilar já elencado, e o que falta dele
+
+O autor do eixo lembrou, com razão, que Freire já é um dos mentores do acervo. A posição dele na arquitetura é
+anterior a todos os cinco desta lista: enquanto Nicolelis ancora a competência, Castells a forma, Capra o
+paradigma, Bauman a condição e Chomsky o mecanismo, **Freire ancora o sujeito** — quem aprende é quem participa da
+leitura do próprio mundo, e não quem recebe o conhecimento pronto.
+
+**O que existe: uma ficha, e ela não sustenta citação.** `docs/analyses/fundamentos/freire-1968-manuscritos-pedagogia-oprimido.md`,
+os manuscritos de 1968 preservados pelo Instituto Paulo Freire, 220 páginas, sha256 `94d553b1…`, regime
+`referencia-bibliografica`. E o defeito está declarado na própria ficha: **o PDF não tem camada de texto, zero
+caracteres extraíveis**. Sem OCR não há âncora por página, e citar Freire por esse binário exigiria OCR declarado,
+que a ficha não faz.
+
+**Consequência prática, e ela é o oposto do que parece.** Freire é o mentor mais citado do eixo e é o que tem menos
+lastro citável: o que existe é manuscrito sem texto e nenhuma edição publicada em custódia. Antes de escrever
+qualquer parágrafo com Freire, falta:
+
+1. **a edição publicada de *Pedagogia do oprimido*** — Paz e Terra, 1974, primeira edição brasileira —, em
+   exemplar que sustente âncora. É a obra que o eixo cita, não o manuscrito;
+2. **OCR declarado e conferido** do manuscrito, se ele for usado como fonte sobre a elaboração da obra, e não como
+   prova do argumento. As duas coisas são diferentes e a ficha já as separa;
+3. **a *Pedagogia da autonomia***, de 1996, se o eixo quiser o Freire tardio, que é o que fala de autonomia do
+   educando — conceito que este eixo usa o tempo inteiro e cita sem fonte.
+
+**Conexão a destacar.** A tese do Freire é a mesma que este acervo demonstra por artefato: o sujeito que não tem
+formação acadêmica pode ler o próprio mundo com método, e o que ele precisa não é o conhecimento entregue, é o
+método para produzi-lo. O fecho do eixo tem duas vozes nessa frase, e a segunda é a do autor que assina.
+
 ## 6. As pistas que se seguem pelas próprias citações
 
 O autor do eixo deu a regra: seguir as citações dos próprios autores. Pistas já visíveis do que se leu até aqui, e
@@ -145,14 +173,38 @@ nenhuma delas adquirida ainda:
 - **Bauman** e **Chomsky** se cruzam na noção de consentimento e de vida administrada; o cruzamento é hipótese de
   leitura, não fonte.
 
+## 6.1 O que se custodia fora desta peça, e por quê
+
+O autor do eixo foi explícito em 2026-12-08: **ele cita o autor, não a obra**, e nem todos os autores desta lista
+entram nesta peça. Parte deles serve a outras peças, de política ou de concepção do trabalho, e o que este eixo
+ganha ao custodiar agora é a base para dizer como o trabalho foi feito, e não mais uma citação.
+
+Isso muda o critério de aquisição de um modo que vale registrar: **não se adquire só o que a peça cita, adquire-se
+o que o método do acervo precisa poder defender depois.** Entram nessa classe:
+
+- **Carl Sagan, *O mundo assombrado pelos demônios*** (1995; no Brasil, Companhia das Letras, 1996) — o texto
+  canônico sobre método, cepticismo e o que separa ciência de crendice. **Não existe no acervo**, nem ficha nem
+  binário. É a obra que sustenta a parte do fecho sobre por que conferir importa, e ela não é sobre desigualdade
+  social, o que significa que a ficha dela pertence a `fundamentos` e não a este eixo;
+- **Paulo Freire**, conforme 5.1, com prioridade sobre Sagan porque já está elencado como mentor;
+- qualquer obra que os cinco autores citem e que sirva ao método, sem entrar nesta peça.
+
+**Regra de escopo que acompanha:** obra de método adquirida para o acervo não é automaticamente citável no eixo
+social. Ela entra na gaveta certa, com ficha própria e função declarada, e a peça social só a cita se o argumento
+social precisar dela. Custodiar para o acervo e citar na peça são decisões separadas.
+
 ## 7. Ordem de aquisição, e a regra de cada degrau
 
+0. **Paulo Freire**, a edição publicada de *Pedagogia do oprimido*, porque é o mentor do acervo e o único citado
+   sem nenhuma fonte citável. Passa na frente de todos por débito, não por novidade.
 1. **Nicolelis**, pela produção pública que sustenta a tese. É a aquisição que muda o fecho.
 2. **Castells**, e em duas frentes: **primeiro o de 1973**, *A questão urbana*, porque o acervo já o cita em
    segunda mão com página e a regra manda custodiar o citado; depois a trilogia, volume II e volume I.
 3. **Capra**, *O ponto de mutação*.
 4. **Chomsky**, depois de medir a sobreposição com Brasil-China.
 5. **Bauman**, depois de decidir a função.
+6. **Sagan**, *O mundo assombrado pelos demônios*, para a gaveta de fundamentos, com a função de sustentar o método
+   e não o argumento social.
 
 **Regra comum aos cinco, sem exceção:** obra sob direitos em vigor e sem via aberta entra pelo regime de leitura
 humana do impresso e se declara assim, sem simular custódia de arquivo que não existe. Obra com edição aberta
