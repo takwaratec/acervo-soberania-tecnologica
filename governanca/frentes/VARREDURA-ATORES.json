@@ -1,0 +1,21 @@
+{
+ "front": "VARREDURA-ATORES",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/mercado-e-atores"
+ ],
+ "nome_humano": "Varredura de atores do bambu — empreendimentos, instituições e alcance por estado",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-13T00:00:00Z",
+ "topico": "Topico Varredura/Atores. Complementar o mapa de atores com dado obtido fora da literatura: varredura de redes sociais e de sites, caracterizacao por estado e por tipo (empreendimento, instituicao, associacao), medindo alcance onde for publico.",
+ "nota": "Frente aberta por decisao do soberano em 2026-12-13 (audio: 'abrir frente para a varredura'). Objeto: o mapa de instituicoes e empresas estava limitado a 16 nomes extraidos da tese de Lima (2019), que nao publica a lista das 87 instituicoes de PD&I. Decisao do soberano: NAO pedir a autora (dados sigilosos de entrevista) e fazer busca externa propria. Lastro medido antes da abertura: 8 documentos na gaveta (validate_frontmatter --strict: 8, 0 erros); 15 arquivos de origem custodiados com sha256; raio-x das 3 entidades feito; alcance medido em Facebook e YouTube (Instagram e LinkedIn exigem login e nao foram medidos).",
+ "divisao_de_escopo": {
+  "MERCADO-E-ATORES": "mede o mercado (comercio exterior em valor, panorama de 2019, fabricas de celulose, raio-x das entidades)",
+  "VARREDURA-ATORES": "levanta e conta atores concretos em 2026, por estado, a partir de fonte aberta (redes, sites, CNPJ por nome)"
+ },
+ "origem": "ATO_DA_REGENCIA_2026-12-13_VARREDURA",
+ "estado": "ABERTA",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "pendencia_declarada": "docs/analyses/mercado-e-atores ainda NAO existe na main: a frente MERCADO-E-ATORES esta proposta e a gaveta tem 8 documentos prontos fora do acervo. VARREDURA-ATORES escreve no mesmo endereco e so pode publicar depois dela."
+}
