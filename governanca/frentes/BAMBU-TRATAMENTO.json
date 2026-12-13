@@ -78,10 +78,37 @@
   ],
   "no_drive": {
    "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
-   "objetos": 52,
-   "bytes": 159554584,
-   "sha_conferido_por": "BAMBU-TRATAMENTO_20261212",
-   "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
+   "objetos": 55,
+   "bytes": 162402529,
+   "sha_conferido_por": "BAMBU-TRATAMENTO_20261213",
+   "nota": "53 PDFs + 4 objetos de fonte aberta (apendice de cadeia e risco) + 2 manifestos = 59 objetos na pasta. Round-trip de 13/12/2026: os 4 objetos novos baixados de volta e o sha256 de cada um confere com MANIFESTO_EMENDA_20261213.json. O que a emenda descreve e so o que e novo.",
+   "emenda_20261213": {
+    "o_que": "custodia das fontes abertas citadas no APENDICE_CADEIA_E_RISCO_20261213",
+    "objetos_novos": 6,
+    "nomes": [
+     "2024_REGISTRO_DE_BUSCA_20261213.json",
+     "2025_csb-2011-final-report-2008-08-I-WV.pdf",
+     "2026_g1-20261124-tucuma-ero-brasil.txt",
+     "2027_smi-chile-2025-el-soldado-60-anos.txt",
+     "2028_niosh-idlh-1994-mic-cdc-archive.txt",
+     "2029_atsdr-mmg-mic-wwwn.txt"
+    ],
+    "manifesto_de_emenda": [
+     "MANIFESTO_EMENDA_20261213.json",
+     "MANIFESTO_EMENDA_2_20261213.json"
+    ],
+    "round_trip": "6/6 sha256 conferidos apos baixar de volta (2 rodadas)",
+    "divergencia_aberta": "o valor anterior declarava 52 objetos e a pasta tinha 53 PDFs antes desta emenda; a diferenca de um objeto nao foi reconciliada",
+    "nota_de_via": "NIOSH aberto por archive.cdc.gov (URL original redireciona) e ATSDR por wwwn.cdc.gov; ambas sao via oficial, nao espelho de terceiro"
+   },
+   "valores_anteriores": [
+    {
+     "objetos": 52,
+     "bytes": 159554584,
+     "sha_conferido_por": "BAMBU-TRATAMENTO_20261212",
+     "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
+    }
+   ]
   },
   "duplicata_declarada": {
    "objeto": "Liese 1986",
