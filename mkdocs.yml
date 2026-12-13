@@ -377,6 +377,36 @@ nav:
       - Balizamento técnico — o que a LDB sustenta: analyses/educacao-catedra/balizamento-tecnico.md
       - Base de prospecção (capacidade instalada): analyses/educacao-catedra/capacidade-instalada.md
       - Plano da frente: analyses/educacao-catedra/plano-de-pesquisa.md
+  - Bambu exótico e nativo:
+      - Visão geral: analyses/bambu-exotico-e-nativo/index.md
+      - Estado da arte: analyses/bambu-exotico-e-nativo/estado-da-arte.md
+      - Mapa de lacunas: analyses/bambu-exotico-e-nativo/mapa-de-lacunas.md
+      - Política de alcance: analyses/bambu-exotico-e-nativo/politica-de-alcance.md
+      - Regras federais de manejo:
+          - Portaria ICMBio nº 510/2025: analyses/bambu-exotico-e-nativo/icmbio-portaria-510-2025.md
+          - Lista de EEI em UC federais (2025): analyses/bambu-exotico-e-nativo/icmbio-lista-eei-uc-federais-2025-xlsx.md
+          - Perguntas frequentes — lista nacional: analyses/bambu-exotico-e-nativo/icmbio-faq-lista-nacional-eei.md
+          - Página institucional de manejo de EEI: analyses/bambu-exotico-e-nativo/icmbio-pagina-manejo-eei-2026.md
+          - Manejo da flora exótica no Parque Nacional de Brasília: analyses/bambu-exotico-e-nativo/manejo-exoticas-pnb-icmbio.md
+      - Norma estadual do Paraná:
+          - Portaria IAP nº 59/2015 — Lista Oficial: analyses/bambu-exotico-e-nativo/iap-pr-portaria-59-2015-lista-eei.md
+          - Portaria IAP nº 59/2015 — texto integral: analyses/bambu-exotico-e-nativo/iap-pr-portaria-59-2015-execucao.md
+      - Evidência empírica de invasão e controle:
+          - Expansão de bambu no Parque Estadual de Ilhabela (Unesp 2025): analyses/bambu-exotico-e-nativo/unesp-2025-ilhabela-bambu-invasor.md
+          - Controle mecânico de Phyllostachys aurea (Ciência Florestal 2020): analyses/bambu-exotico-e-nativo/scielo-2020-vila-velha-controle-mecanico-p-aurea.md
+          - I Workshop de EEI do Distrito Federal (IBRAM): analyses/bambu-exotico-e-nativo/semina-rio-exoticas-ibram.md
+          - Manual Exóticas P2 — invasão por Poaceae: analyses/bambu-exotico-e-nativo/manual-exoticas-p2.md
+      - Espécies e revisões:
+          - Phyllostachys aurea — ficha do ISC: analyses/bambu-exotico-e-nativo/phyllostachys-aurea-bambu-dourado.md
+          - Are bamboos invasive? (Hans Friederich): analyses/bambu-exotico-e-nativo/are-bamboos-invasive-hansfriederich.md
+          - Revisão neotropical de cadeias de valor (2024): analyses/bambu-exotico-e-nativo/neotropical-bamboo-review-2024.md
+      - Bambu nativo:
+          - Volume de Guadua spp. no Acre (Embrapa 2023): analyses/bambu-exotico-e-nativo/embrapa-2023-estimativa-volume-guadua-acre.md
+          - Bambu nativo e bioplásticos (Embrapa/ARACÊ 2025): analyses/bambu-exotico-e-nativo/embrapa-2025-arace-bambu-nativo-bioplasticos.md
+          - Expansão de Guadua spp. após exploração madeireira (Dutra Pereira): analyses/bambu-exotico-e-nativo/elaine-de-fa-tima-dutra-pereira.md
+      - Textos autorais e propostas:
+          - Espécies exóticas invasoras — texto do acervo: analyses/bambu-exotico-e-nativo/exoticas-invasoras.md
+          - Proposta de manejo em Holambra-SP: analyses/bambu-exotico-e-nativo/holambra.md
   - Perfis acadêmicos e técnicos:
       - Visão geral: analyses/respaldo-academico/index.md
       - Tânia Cristina da Silva Cruz (Perfil): analyses/respaldo-academico/perfil-tania-cruz.md
