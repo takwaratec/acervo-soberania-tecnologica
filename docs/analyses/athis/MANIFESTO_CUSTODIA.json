@@ -17,13 +17,13 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 52090,
-   "sha256": "fd636a104d46f20d1e4416d1a6f950be2f3c1ea42f71ba03784f0f230862f2c7"
+   "bytes": 52127,
+   "sha256": "bff7e29ac1114ad9fc3347bece774ed6a796308c72a7ad8552ef8a4b42360c71"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "7b8fa9bed0ad6328bf45dea171b732f6bb53a074ccfd023dfb9d9d259493a7f6",
-   "bytes": 86060,
+   "sha256": "219107b9a752c7cf49126a6773dfe057fba51d8f680842766bd3c0fd7d7dc2db",
+   "bytes": 86106,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
    "nota": "edicao revisada, com as correcoes de atribuicao, de enumeracao legal, de orcamento e de lacunas",

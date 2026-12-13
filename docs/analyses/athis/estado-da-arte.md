@@ -117,9 +117,9 @@ Desse arranjo sai a primeira ordem de grandeza de custo do serviço, e ela preci
 
 O que o caso demonstra é estreito e é decisivo. Um ente público consegue contratar projeto de assistência técnica com prazo, escopo, valor e equipe definidos. O que a experiência expõe são os limites do desenho, e não a impossibilidade do instrumento.
 
-## O trabalho que existe não é política
+## O trabalho que existe não virou serviço
 
-O terceiro achado é o que responde à pergunta do mutirão, e ele começa com uma frase de rodapé.
+O terceiro achado é o que responde à pergunta sobre o que sustenta o trabalho que já existe, e ele começa com uma frase de rodapé.
 
 Ao descrever as iniciativas de assessoria que estudou, um dos trabalhos registra que essas iniciativas são independentes e pontuais, que apesar de terem como base a Lei 11.888 na maioria das vezes não contam com recursos públicos, e que não se trata, portanto, de uma política pública (Scotton et al., 2021). O caso que o trabalho examina mostra o que isso significa em concreto. Houve cooperação técnica entre a prefeitura de São Leopoldo, a universidade por meio do seu escritório modelo e o instituto de arquitetos, com quatro arquitetos conduzindo o processo de projeto para sessenta e oito famílias (Scotton et al., 2021), e a execução da infraestrutura urbana, das vias e das redes ficou com a municipalidade e com recursos públicos, que é o que sobrou fora do escopo do projeto (Scotton et al., 2021). O que não houve foi financiamento para as casas, e o texto registra que não foi viabilizado nenhum tipo de financiamento para a construção dos projetos das habitações, de modo que os moradores usaram os exíguos recursos próprios (Scotton et al., 2021).
 

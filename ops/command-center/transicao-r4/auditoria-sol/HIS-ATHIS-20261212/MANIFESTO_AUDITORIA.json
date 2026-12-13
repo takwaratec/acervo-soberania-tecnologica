@@ -28,15 +28,15 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 52090,
-   "sha256": "fd636a104d46f20d1e4416d1a6f950be2f3c1ea42f71ba03784f0f230862f2c7",
+   "bytes": 52127,
+   "sha256": "bff7e29ac1114ad9fc3347bece774ed6a796308c72a7ad8552ef8a4b42360c71",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
    "bytes": 38586,
-   "sha256": "09032b8c578c7e76022b61b1e446f7902a03d53129a21383cc77a5d38ea752bf",
+   "sha256": "f166d5dd4f0bed59ff3a45360186e98444dbc6119b517225bb9b78aa6a70ef7d",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
