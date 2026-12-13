@@ -169,7 +169,7 @@ A quinta é a mais ambiciosa e a menos sustentada. Um artigo apresentado no Enco
 
 ## O que o conjunto mede e o que ele deixou de medir
 
-A seção anterior organizou o que existe. Esta faz o contrário. A literatura do campo não é vazia sobre a assistência técnica, e dizer que é seria falso. Ela tem custo de contrato, número de famílias atendidas, descrição de processo de projeto e orçamento de intervenção. O que ela não tem é série, e a diferença entre ter casos e ter série é o que separa experiência de política.
+A seção anterior organizou o que existe. Esta faz o contrário. A literatura do campo não é vazia sobre a assistência técnica, e dizer que é seria falso. Neste conjunto de obras há custo de contrato, número de famílias atendidas, descrição de processo de projeto e orçamento de intervenção. O que não há, dentro dele, é série, e a diferença entre ter casos e ter série é o que separa experiência de política. A afirmação vale para estas obras e não para tudo que se publica no país.
 
 Ninguém mede o contrafactual. Não existe, no conjunto, o estudo que compare a mesma família, no mesmo lote, com e sem assessoria. A comparação mais próxima é a de Correia, entre tipologias distintas, e ela é observacional e sujeita a confundimento por renda, localização e capacidade de organização da comunidade.
 
@@ -179,7 +179,7 @@ O atendimento está medido em pontos isolados, e não em série. O programa muni
 
 A contratação e a remuneração têm um caso documentado do começo ao fim, e ele é o da Vila Brandina, com valor de contrato, prazo, carga horária, remuneração por profissional e número de famílias atendidas (Bastos, 2023). O que não existe é a comparação entre contratos, e sem ela não se sabe se duzentos e dois mil reais para cinquenta e oito famílias é caro ou barato em relação ao que o país já paga.
 
-O custo da intervenção construtiva existe por solução, e não por família. O catálogo de soluções do programa federal registra vinte e um mil novecentos e cinquenta e dois reais e cinquenta e quatro centavos para o kit de banheiro isolado e vinte e sete mil oitocentos e vinte e oito reais e quarenta e cinco centavos para o kit de cômodo isolado, no Distrito Federal (Sombrio, 2025). Esses são orçamentos de obra, e não custos de assessoria, e a literatura do campo costuma tratar as duas coisas como uma só.
+O custo da intervenção construtiva existe por solução, e não por família. O catálogo de soluções do programa federal traz dois kits fechados para o Distrito Federal, com projeto, orçamento discriminado e figura própria para cada um. O banheiro isolado, que a autora reproduz na figura 64, tem orçamento total de vinte e um mil novecentos e cinquenta e dois reais e cinquenta e quatro centavos. O cômodo isolado, na figura 65, fica em vinte e sete mil oitocentos e vinte e oito reais e quarenta e cinco centavos (Sombrio, 2025). Esses são orçamentos de obra, e não custos de assessoria. As duas grandezas aparecem separadas nas fontes que as produzem, e é o texto que as aproxima quando soma tudo sob a palavra melhoria.
 
 O serviço prestado em rotina está descrito, e não avaliado. A dissertação sobre o projeto ATHOS acompanhou a operação em Sobradinho por observação participante, com classificação dos atendimentos por tipo de intervenção, caderno executivo, projeto complementar, orçamento e oficina de capacitação ao final (Costa, 2026). O que não existe é a avaliação longitudinal, que diga o que acontece com a moradia três anos depois e qual a diferença entre o serviço contínuo e o projeto pontual.
 

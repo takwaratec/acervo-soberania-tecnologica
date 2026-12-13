@@ -28,15 +28,15 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 52127,
-   "sha256": "bff7e29ac1114ad9fc3347bece774ed6a796308c72a7ad8552ef8a4b42360c71",
+   "bytes": 52449,
+   "sha256": "13021a41359a8dbd010e44056773b73898221b8e5d258dc241c48de35e0408bc",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 38586,
-   "sha256": "f166d5dd4f0bed59ff3a45360186e98444dbc6119b517225bb9b78aa6a70ef7d",
+   "bytes": 38988,
+   "sha256": "bc36ce3260124338d57a1dede8648dd0171ae6309f7160eacd3c763ed20f8750",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
@@ -265,7 +265,32 @@
    }
   ],
   "contagem": "24 furos do parecer, 24 tratados. Nenhum recusado",
-  "o_que_nao_muda": "a tese central, o recorte do eixo e a edicao de leitura, que segue sem aparato, sem pagina e sem bastidor"
+  "o_que_nao_muda": "a tese central, o recorte do eixo e a edicao de leitura, que segue sem aparato, sem pagina e sem bastidor",
+  "acatamento_do_parecer_do_teco": {
+   "rodada": "TECO R1, read-only, 13/12/2026, veredito REPROVADO com 4 furos",
+   "acatados": [
+    {
+     "furo": "identidade de bbd77d29be31",
+     "era": "descrito como tese sobre geoprocessamento e Sol Nascente",
+     "e": "dissertacao de 2012 sobre geoprocessamento para gestao de bens patrimoniais e prediais. A expressao Sol Nascente vinha do nome errado do arquivo, e foi corrigida no objeto, no manifesto e no staging local"
+    },
+    {
+     "furo": "generalizacao sobre ausencia de serie",
+     "conserto": "a afirmacao passa a valer para o conjunto de obras examinado, com a frase que delimita o escopo"
+    },
+    {
+     "furo": "generalizacao sobre custo de obra e custo de assessoria",
+     "conserto": "a frase generalizante sai. O texto passa a dizer que as fontes separam as grandezas e que o erro e de quem soma tudo sob a palavra melhoria"
+    }
+   ],
+   "nao_acatado": [
+    {
+     "furo": "valores dos kits sem associacao inequivoca",
+     "razao": "a pagina 174 nomeia a figura 64 antes de 21.952,54 e a figura 65 antes de 27.828,45, e o texto passa a citar as figuras para tornar a associacao verificavel. Nao e defeito do texto, e limite da extracao usada na rodada"
+    }
+   ],
+   "o_que_a_rodada_nao_prova": "a leitura do Teco nao substitui a conferencia de todas as chamadas, e ele proprio declara isso. O parecer ficou em 7.712 bytes e nao foi recusa"
+  }
  },
  "versao_dos_aparatos": {
   "GATE_VALOR_POR_PAGINA.json": "mede a edicao anterior do texto, sha256 3e3c57d12b3d. Nao foi refeito para a edicao revisada, e a diferenca entre os dois hashes e o que o furo F03 apontou",

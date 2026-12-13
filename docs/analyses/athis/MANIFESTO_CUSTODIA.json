@@ -17,13 +17,13 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 52127,
-   "sha256": "bff7e29ac1114ad9fc3347bece774ed6a796308c72a7ad8552ef8a4b42360c71"
+   "bytes": 52449,
+   "sha256": "13021a41359a8dbd010e44056773b73898221b8e5d258dc241c48de35e0408bc"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "219107b9a752c7cf49126a6773dfe057fba51d8f680842766bd3c0fd7d7dc2db",
-   "bytes": 86106,
+   "sha256": "8b8cb9664698ae0af7da8efb432a61a964af16e4eba6908a2098c5e9b4ae6a29",
+   "bytes": 86378,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
    "nota": "edicao revisada, com as correcoes de atribuicao, de enumeracao legal, de orcamento e de lacunas",
@@ -629,12 +629,12 @@
    "sha256_do_provedor_prefixo": "bb3e0cb7d36c69e7"
   },
   {
-   "arquivo": "bbd77d29be31__couto-geoprocessamento-sol-nascente.pdf",
+   "arquivo": "bbd77d29be31__couto-2012-geoprocessamento-bens-patrimoniais.pdf",
    "sha256": "bbd77d29be31f2716de4047428be82d1775aead188528d53af102c2ba0c5a76b",
    "bytes": 11016169,
    "drive_id": "10yFn8sWRpNjLjuML37ml9X7Z29FtddN9",
    "sha256_do_provedor_prefixo": "bbd77d29be31f271",
-   "nome_anterior": "bbd77d29be31__pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf"
+   "nome_anterior": "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf"
   },
   {
    "arquivo": "bc5b8db0ecc4__05_SciELO_Funcao_Social_Propriedade_HIS.pdf",
@@ -915,11 +915,12 @@
    {
     "sha256_prefixo": "bbd77d29be31",
     "nome_anterior": "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf",
-    "nome_atual": "couto-geoprocessamento-sol-nascente.pdf",
-    "identidade": "Ricardo Arendt Stiebler Couto, tese sobre geoprocessamento e Sol Nascente, USP"
+    "nome_atual": "couto-2012-geoprocessamento-bens-patrimoniais.pdf",
+    "identidade": "Ricardo Arendt Stiebler Couto, O uso de ferramentas de geoprocessamento para o gerenciamento de bens patrimoniais e prediais, dissertacao de mestrado, FAU USP, 2012"
    }
   ],
   "o_que_nao_muda": "os bytes e o sha256 de cada objeto. Renomear nao altera conteudo, e a custodia segue conferindo pelo hash",
-  "obra_correta_de_cada_par": "em cada um dos cinco nomes havia dois arquivos e apenas um era o trabalho anunciado. O outro e fonte distinta, preservada e agora identificada"
+  "obra_correta_de_cada_par": "em cada um dos cinco nomes havia dois arquivos e apenas um era o trabalho anunciado. O outro e fonte distinta, preservada e agora identificada",
+  "nota_de_erro_da_propria_correcao": "A primeira versao desta correcao manteve a expressao sol nascente, que vinha do nome errado do arquivo. O parecer do Teco pegou. A folha de rosto nao menciona Sol Nascente, e o nome foi refeito. Corrigir um nome herdando o erro do nome anterior foi o erro desta rodada"
  }
 }
