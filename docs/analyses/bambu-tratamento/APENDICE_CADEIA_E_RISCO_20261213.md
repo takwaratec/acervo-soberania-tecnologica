@@ -51,12 +51,18 @@ gravidade — é que o segundo tem relatório do CSB com o vaso de 4.500 galões
 | **isocianato** | adesivo de PU | reação descontrolada em vaso de 4.500 galões (residue treater), 28/08/2008 | Institute (WV), EUA | **2 mortos, 8 feridos** | relatório final do CSB (2011) com causa-raiz e recomendações |
 | **boro** | preservante do colmo | não é acidente: concentração produtiva | Turquia | **2,5 milhões t** vendidas em 2024, das quais **2,4 milhões t** exportadas, por uma estatal | não se aplica; é dependência de oferta, não dano |
 | **chumbo** | pigmento de tinta e verniz | saturnismo dos pintores, epidemia documentada desde o séc. XIX | Europa e EUA | não há contagem única; a norma existe por causa dela | Convenção 13 da OIT (1921), pintura com chumbo branco; Recomendação 4 (1919) |
-| **cádmio** | pigmento de tinta | restrição de mercado, não acidente | União Europeia | — | REACH, Anexo XVII (Reg. UE 2016/217); a Comissão **recusou** restringir cádmio em tinta de artista (2015) |
+| **cádmio** | pigmento de tinta | restrição de mercado, não acidente | União Europeia | — | dois atos distintos: a Comissão **encerrou** em 2015 o processo de restrição para tinta de artista, e o Reg. UE 2016/217 alterou a **entrada 23** do Anexo XVII, que já regulava cádmio em tintas e artigos pintados — um não é consequência do outro |
 
 **Leitura da tabela:** as duas linhas de cobre e as duas de isocianato têm a mesma estrutura — um evento grande e
 antigo que fundou a norma, e um evento recente que mostra a norma sendo aplicada. As linhas de boro e pigmento não
 têm evento: têm concentração e restrição. São quatro regimes de risco diferentes, e tratá-los com o mesmo adjetivo
 seria o erro.
+
+**O que cada linha tem, e o que não tem** — a coluna de norma não é coluna de toxicologia. Para **cobre e
+isocianato** existe mecanismo descrito e, no caso do isocianato, limite de exposição numérico; para **boro** existe
+concentração de oferta e toxicologia em ficha própria, fora desta peça; para **chumbo e cádmio** existe o registro
+histórico e o ato de restrição, **não** o mecanismo nem o limite. Nenhuma linha desta tabela autoriza a leitura
+"toda família tem tudo documentado".
 
 ## 3. O cobre, que é o insumo desta frente
 
@@ -76,10 +82,15 @@ data, conclusão publicada.
 
 **Por que isso é o achado central, e não um exemplo.** O cobre é o ativo da frente: a peça defende tratamento com
 cobre-boro e a gaveta tem ficha de fitotoxicidade do efluente desse mesmo tratamento (germinação zero até diluição
-1/10). O que Tucumã acrescenta é que a cadeia do cobre **não começa no tambor de preservante**: começa na pilha de
-estéril que gera acidez, e essa etapa está sendo objeto de autuação estadual, com interdição, a algumas centenas
-de quilômetros de onde se pretende usar o produto. O argumento "o preservante de cobre é seguro porque é sal" não
-alcança a etapa anterior.
+1/10). O que Tucumã acrescenta é uma etapa que a discussão do preservante não costuma olhar: **a montante do sal
+está a mina, e a mina gera rejeito com potencial ácido que já foi objeto de autuação estadual com interdição.** O
+argumento "o preservante de cobre é seguro porque é sal" responde sobre a toxicidade do sal, e não responde sobre
+essa etapa anterior.
+
+**O limite, na letra:** o material custodiado **não** estabelece que o cobre usado em preservante brasileiro venha
+dessa mina, nem que exista uma única cadeia. O que ele estabelece é que a etapa de minério tem regime de risco
+próprio, documentado e recentemente autuado. A frase correta é "a cadeia se estende para trás até a pilha de
+estéril", e não "a cadeia começa naquela pilha".
 
 **Limite declarado.** A peça não afirma que o cobre usado em preservante venha dessa mina, nem que o efluente do
 tratamento tenha a mesma composição do efluente de mina. São cadeias ligadas pelo mesmo elemento, não pelo mesmo
@@ -105,11 +116,21 @@ Institute vêm do título e do sumário do relatório do CSB — cujo PDF está 
 ainda não extraída por exigir OCR. O IDLH e o limite de exposição vêm de trecho de busca, com a página oficial
 fechada no acesso: são **pista marcada como pista**, e não se publicam sem custódia da página.
 
-**O mecanismo, que é a razão da norma.** O MIC sofre **reação exotérmica com água**, e o calor libera vapor de
-isocianato; a reação é relativamente lenta abaixo de 20 °C e torna-se violenta acima disso. Em Bhopal, água entrou
-no tanque. O limite de exposição é brutal: **IDLH de 3 ppm**, com detecção olfativa humana só entre **2 e 5 ppm** —
-ou seja, o cheiro não avisa antes do perigo. O limite de exposição ocupacional é de **0,02 ppm** em média de 8
-horas, com notação de pele.
+**O mecanismo, que é a razão da norma — e o estado probatório de cada parte dele.** O MIC sofre **reação
+exotérmica com água**, e o calor libera vapor de isocianato; a reação é relativamente lenta abaixo de 20 °C e
+torna-se violenta acima disso. Em Bhopal, água entrou no tanque. *Estado:* a ficha de segurança química que descreve
+essa reação é **pista de busca, não página custodiada** (ver seção 8).
+
+O limiar é o ponto em que a norma se justifica, e é também o ponto em que este levantamento é mais frágil. Os três
+números que costumam ser citados — **IDLH de 3 ppm**, **detecção olfativa entre 2 e 5 ppm** e **limite ocupacional
+de 0,02 ppm** em média de 8 horas, com notação de pele — vêm, nesta peça, de **trecho de resultado de busca**, com
+as páginas do NIOSH e do ATSDR fechadas no acesso de 13/12/2026. Eles são coerentes com o que a literatura de
+higiene ocupacional repete há décadas, e é justamente por isso que precisam de custódia antes de publicação: número
+que todo mundo repete é o que ninguém confere.
+
+**O que se pode afirmar sem os três números:** o limiar de detecção olfativa é da mesma ordem de grandeza do
+limiar de proteção, o que significa que o cheiro não serve como alarme. Essa é a afirmação que sustenta a norma, e
+ela não depende do valor exato.
 
 **Institute, 2008 — o contraexemplo.** Em 28/08/2008, uma reação descontrolada num vaso de 4.500 galões da Bayer
 CropScience, em Institute, West Virginia, matou **dois trabalhadores** e feriu oito. O CSB publicou relatório final
@@ -134,20 +155,62 @@ A toxicologia do boro tem fichas próprias na gaveta (OMS, ATSDR, USGS) e não s
 internacionais de segurança no trabalho trata de tinta: a **Recomendação 4 da OIT (1919)**, sobre intoxicação por
 chumbo em mulheres e crianças, e a **Convenção 13 da OIT (1921)**, sobre o uso de chumbo branco em pintura. O
 registro do NIOSH descreve os pintores como o grupo que absorveu o dano, em boa parte por trabalharem por conta
-própria, sem proteção. Não há contagem única de mortos, e a peça não inventa uma.
+própria, sem proteção.
 
-**Cádmio.** Aqui o dado é o inverso do que se espera: a Suécia propôs à ECHA restringir cádmio em tinta de artista,
-e a **Comissão Europeia recusou** a restrição em 2015. O Anexo XVII do REACH foi alterado depois (Reg. UE
-2016/217), mas a recusa é o dado que interessa — mostra que a norma de origem também tem limite político, e que
-"proibido na Europa" não é afirmação que se faça em bloco.
+**Sobre a magnitude, e por que ela não está aqui:** não há contagem consolidada de adoecimento por chumbo em
+pintores, e há razão estrutural para não haver — o saturnismo crônico foi diagnosticado por sintoma, em população
+sem registro nominal, durante um século em que a notificação era exceção. O que existe é a **norma**, que é o
+resíduo institucional do dano: a Convenção 13 da OIT proíbe chumbo branco em pintura de interiores desde 1921, e a
+proibição é a medida indireta do tamanho do problema. Escrever "milhares de pintores morreram" sem fonte seria
+repetir o erro que esta peça condena na linha de Bhopal.
+
+**Cádmio.** Aqui o dado é o inverso do que se espera, e ele são **dois atos sem relação de causa**. Em 2015, a
+Suécia propôs à ECHA restringir cádmio em tinta de artista, e a Comissão **encerrou o processo sem restringir**. Em
+2016, o Reg. UE 2016/217 alterou a **entrada 23** do Anexo XVII do REACH, que já regulava cádmio em tintas e
+artigos pintados. Lidos fora de ordem, os dois parecem "recusou e depois proibiu"; não é isso. O dado que interessa
+ao argumento é o primeiro: a norma de origem também tem limite político, e "proibido na Europa" não é afirmação que
+se faça em bloco.
+
+## 6.1. Onde a fronteira com o adesivo foi tensionada, e por quê
+
+O plano desta frente decide que o **adesivo** — e com ele o catalisador e o isocianato — pertence à gaveta do PU
+vegetal, e que este apêndice trata do acabamento. A seção 4, no entanto, dedica páginas ao isocianato. Isso não é
+esquecimento nem invasão: é **o insumo que a seção 2 da tabela nomeia**, e omiti-lo deixaria a linha do adesivo com
+evento-âncora e sem corpo.
+
+A separação correta, declarada de uma vez: **a química do adesivo** — relação NCO/OH, catalisador, tempo de cura,
+formulação — é do PU e não aparece aqui. **O regime de risco do insumo** é deste apêndice, porque a pergunta desta
+frente é o que entra no bambu e com que histórico. Se a gaveta do PU escrever a mesma coisa, a citação se faz de
+lá para cá; o que não se faz é deixar a linha da tabela sem lastro por causa de fronteira de gaveta.
+
+## 6.2. Os cinco ângulos que este levantamento não cobriu
+
+Registrados aqui porque são eles que transformam "origem medida" em "dependência demonstrada" — e essa passagem é
+da frente de política, não desta. Ficam nomeados para que ninguém a faça supondo que este apêndice a fez.
+
+1. **Fluxo comercial por insumo.** Volumes importados, fornecedores e participação da importação. Sem isso, evento
+   de risco não demonstra dependência de oferta — demonstra que a família tem histórico.
+2. **Concentração e substituibilidade de fornecedores.** Mede vulnerabilidade a interrupção, poder de mercado e
+   existência de alternativa. É a diferença entre "um país domina" e "não há com quem comprar".
+3. **Origem efetiva do insumo no produto vendido no Brasil.** Rastreabilidade da matéria-prima. Sem ela, ligar mina
+   a tambor de verniz é hipótese, e o texto diz isso em três lugares.
+4. **Capacidade nacional de produção e formulação.** Distingue dependência de molécula, de tecnologia, de marca e de
+   produto acabado — que são quatro problemas com quatro soluções diferentes.
+5. **Custo e desempenho das alternativas locais.** Sem comparação, não se sabe se a dependência vem de falta de
+   capacidade, de preço, de qualidade ou de escolha técnica. É o ângulo que decide se há política possível.
 
 ## 7. O que esta peça autoriza afirmar, e o que não
 
-**Autoriza afirmar que:** cada família química do tratamento e do acabamento do bambu tem regime de risco
-documentado no país de origem, com mecanismo identificado e limite de exposição fixado; que o cobre em particular
-tem, no Brasil, autuação estadual recente com interdição e multa, na etapa de mina; que o isocianato tem dois
-eventos com número oficial, um dos quais com relatório público de agência; e que o boro tem concentração produtiva
-demonstrável.
+**Autoriza afirmar que:** o cobre, o isocianato e os pigmentos de chumbo têm regime de risco documentado no país
+de origem **com mecanismo identificado**, sendo que **somente o isocianato** tem, neste levantamento, limite de
+exposição numérico trazido para o texto; que o cobre tem, no Brasil, autuação estadual recente com interdição e
+multa, na etapa de mina; que o isocianato tem dois eventos com número oficial, um dos quais com relatório público
+de agência; e que o boro tem concentração produtiva demonstrável.
+
+**O que esta seção NÃO autoriza, e a distinção é do tamanho do levantamento, não do rigor:** não há, aqui,
+mecanismo nem limite de exposição demonstrados para **boro, chumbo e cádmio** — para esses três, o que existe é a
+norma que restringe mercado e o registro histórico da epidemia, não a toxicologia. Escrever "cada família tem
+mecanismo e limite" seria generalizar o que só duas linhas mediram.
 
 **Não autoriza afirmar que:** o produto vendido no Brasil produza o dano do evento-âncora; que a matriz proíba em
 casa e produza fora — essa frase exige o par de normas nomeado dos dois lados, e nesta peça ele não está; que o
@@ -189,6 +252,29 @@ custodiada.**
 - **Norma brasileira de tinta e verniz:** não localizada no acervo. Não há ficha de Anvisa, de Inmetro nem de
   ABNT para acabamento de superfície — é a lacuna mais grave para o apêndice, porque é a coluna que a tabela de
   produtos vai precisar.
+
+## 9.1. Auditoria adversarial interna: o que ela achou, e o que se acatou
+
+Rodada R1 do Teco sobre os bytes desta peça (veredito `REPROVADO`, 3 achados, 6 PROCEDE / 3 NAO_PROCEDE / 1
+INCONCLUSIVO). Os três achados foram **acatados**, e cada um deixou marca no texto:
+
+| Achado | O que era | Tratamento |
+|---|---|---|
+| A7 — autorização excessiva | a seção 7 afirmava "cada família" com mecanismo e limite de exposição; só duas linhas tinham isso | seção 7 reescrita: mecanismo para três, limite numérico **só para o isocianato**; boro, chumbo e cádmio declarados sem toxicologia aqui. Nota nova sob a tabela da seção 2 |
+| A9 — origem do cobre extrapolada | "a cadeia do cobre começa na pilha de estéril" não decorre do relato de transbordamento | frase corrigida para "a cadeia se estende para trás até a pilha", com o limite na letra: o material não estabelece que o cobre do preservante brasileiro venha dali |
+| A3 — pista usada como fato | IDLH, faixa olfativa e limite de 0,02 ppm apareciam categóricos no corpo, ainda que marcados na seção 8 | seção 4 reescrita: os três números declarados como trecho de busca, com a frase que se pode sustentar sem eles — o cheiro não serve de alarme |
+
+**Achados de forma acatados sem mudança de conteúdo:** a linha do cádmio separa agora os dois atos e diz que um não
+é consequência do outro; a linha do chumbo ganhou o parágrafo que explica por que não há contagem — e por que a norma
+é a medida indireta do dano. **Achado de escopo (A3 da lista dele):** a seção 6.1 nova declara por que o isocianato
+aparece aqui e o que fica na gaveta do PU.
+
+**Os cinco ângulos ausentes que ele apontou** viraram a seção 6.2, nomeados um a um.
+
+**O que ficou aberto e é honesto deixar aberto:** os números de Bhopal continuam sem custódia; os quatro números de
+MIC continuam sendo pista; e a magnitude do adoecimento por chumbo não existe como número consolidado. A rodada não
+provou que algum deles esteja errado — provou que a peça os usava com mais força do que o lastro permitia, e foi
+isso que se corrigiu.
 
 ## 9. O que falta para esta peça deixar de ser levantamento e virar prova
 
