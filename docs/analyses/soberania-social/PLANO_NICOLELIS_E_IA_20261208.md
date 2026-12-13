@@ -38,11 +38,12 @@ de adquirir, decidir três coisas e escrevê-las no pedido de aquisição:
 
 1. **qual veículo sustenta a tese** — livro tem ficha e âncora; entrevista tem ficha e data; post não sustenta
    citação acadêmica;
-2. **quais são as formulações dele, na letra**, e não a paráfrase que circula. O autor do eixo citou duas ideias
-   que precisam de conferência literal: a de que a inteligência artificial **não é artificial nem é burra**, e a
-   de que o gesto cotidiano do usuário amador — o cumprimento, o pedido trivial — **consome energia
-   desnecessária**. A primeira é uma tese sobre a origem do material de treino, a segunda é uma tese sobre custo
-   marginal por consulta. São duas afirmações diferentes, e atribuir uma à outra é defeito provável;
+2. **quais são as formulações dele, na letra**, e não a paráfrase que circula. A formulação central, conferida
+   com o autor do eixo em 2026-12-08, é que a inteligência artificial **não é artificial nem é inteligente**: o
+   que ela produz depende de ação humana qualificada por critério, método e ética, e sem isso o resultado é
+   inconsistente. É uma tese sobre a origem da competência, não sobre consumo de energia, e a aquisição deve
+   confirmar a letra antes de citar. A segunda formulação que circulou, sobre o gasto de energia no gesto trivial
+   do usuário, **não foi confirmada** como dele e não entra até haver fonte;
 3. **o que a fonte mede e o que a fonte argumenta.** Nicolelis é neurocientista e escreve sobre IA como
    argumento público, não como artigo experimental. A obra dele no corpus entra com essa classificação declarada,
    e o texto não a apresenta como se fosse medição de consumo energético — para consumo por consulta existe
@@ -74,6 +75,29 @@ número. Este é o ponto do pedido em que a tentação de estimar é maior, e é
 
 ## 4. O fecho é do autor, e o acervo é a prova — não o corpus
 
+**O que o autor acrescentou em 2026-12-08, e que precisa entrar com a letra dele.** Três coisas que a peça não
+diz hoje e que são o núcleo do fecho:
+
+- **a conferência é por amostragem, e isso se declara.** Conferir o corpus inteiro é impossível no tempo de uma
+  iniciativa como esta. O que se faz é amostragem com critério, e é por isso que o método tem apontamento de
+  leitura por motor e conferência humana por cima, e não confiança no texto gerado;
+- **o custo de conferir caiu, e é essa a condição de possibilidade.** Localizar, catalogar, extrair e apontar a
+  página por motor torna a conferência humana viável onde antes era inviável, porque a alternativa era procurar,
+  abrir cada site, baixar e ler cada PDF;
+- **o que se pede não é entregar a tese ao modelo.** O pedido trivial de projeto a uma plataforma devolve
+  embasamento sem profundidade, sem rastreio e sem condição de ser medido. A distinção é essa, e ela é a mesma que
+  a auditoria desta peça já provou: onze defeitos encontrados e corrigidos não apareceram por gerar texto, e sim
+  por conferir contra a fonte.
+
+**A seção sobre plataformas entra com número, não com impressão.** O autor pediu pesquisa rápida sobre quantas
+ferramentas de IA foram criadas nos últimos anos, quanto o mercado movimenta e quanto disso vira resultado
+auditável. As duas primeiras grandezas são mensuráveis por relatório de mercado e por censo de modelos publicados,
+com data; a terceira não é uma grandeza de mercado, e a peça deve dizer isso em vez de comparar o incomparável. As
+duas primeiras entram com fonte; a terceira se argumenta por caso, e o caso é esta peça.
+
+**A credibilidade do eixo é autoral, e o texto não finge neutralidade.** O argumento reúne vários cientistas,
+pensadores e filósofos, e a síntese é de quem assina. O fecho diz isso na primeira linha, como já faz.
+
 A parte mais forte do pedido não é bibliográfica, e por isso ela tem de ser escrita de outro jeito.
 
 O acervo demonstra, com artefato e não com tese, que curadoria científica de nível publicável se faz com
@@ -92,16 +116,29 @@ Isso tem consequência sobre a forma do fecho, e ela é o oposto do que o pedido
   dada; a direção, a seleção, a tese e o erro corrigido são humanos. A formulação de Nicolelis sobre o que a IA
   faz com as fontes serve aqui como apoio, não como prova — e o fecho diz isso.
 
-## 5. O que fazer com os três nomes, em ordem
+## 5. O que fazer com os nomes, em ordem
 
-1. **Adquirir Nicolelis**, e só o veículo que sustenta a tese, com ficha e âncora. É a única aquisição nova que o
-   fecho realmente pede.
-2. **Verificar sobreposição de Chomsky** com o material de Brasil-China antes de qualquer aquisição. Se a
-   sobreposição for alta, ele não entra e o motivo fica registrado.
-3. **Bauman depois**, e com a função declarada — componente teórico ou inspirador. Sem essa decisão, ele entra
-   como selo e o parecerista cobra.
-4. **Medir os três indicadores educacionais**, ou declarar a lacuna. Não estimar.
-5. **Escrever o fecho** com as quatro regras da seção 4.
+O autor do eixo corrigiu a função de cada nome em 2026-12-08, e a correção muda a arquitetura. **Nenhum dos três
+é descartado e nenhum é usado como obra magna fora do objeto dele.**
+
+1. **Nicolelis**, autoridade principal e única voz que pode fazer a afirmação sobre a IA. O autor do eixo é
+   explícito no motivo: Nicolelis trabalha com inteligência artificial desde antes de ela ser o que é. É a
+   aquisição prioritária, com ficha e âncora, e o que se adquire é a obra que sustenta a tese, não a mais
+   vendida.
+2. **Chomsky**, pela leitura documentada e pela atuação pública como liderança nos eventos internacionais. Entra
+   como componente teórico sobre mídia e poder, com a sobreposição contra o material de Brasil-China medida antes.
+   Não é descartado.
+3. **Bauman**, como filósofo, e o que se pesca é a visão dele do mundo moderno, escrita já na idade avançada
+   sobre o que via acontecer. Entra como componente teórico se um conceito dele for usado de forma operacional;
+   caso contrário, como inspirador declarado.
+4. **Contraponto com Capra**, *O ponto de mutação*, pela crítica ao paradigma cartesiano e pela leitura sistêmica.
+   Nada de Capra existe no acervo, e a aquisição é nova.
+5. **Verificar a identificação de um segundo autor Miguel**, que trataria da entrada da informática no mundo
+   moderno. A identificação não foi confirmada em 2026-12-08 e **não se adivinha sobrenome**: o nome entra na
+   lista de aquisição só depois de identificado com obra e ano. Candidato a conferir, sem afirmar: o
+   neurocientista e escritor chileno radicado no Brasil Miguel Nicolelis é outro Miguel e não é este.
+6. **Medir os três indicadores educacionais**, ou declarar a lacuna. Não estimar.
+7. **Escrever o fecho** com as quatro regras da seção 4.
 
 ## 6. O que este plano não faz
 
