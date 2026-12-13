@@ -26,12 +26,12 @@ O que mudou desde a v7, em uma página:
 
 - **A peça passou de 53 para 57 obras referenciadas** e de 169 para 176 citações. Quatro obras que estavam fichadas e fora da bibliografia entraram na redação, a pedido do autor, com citação, página e fonte. O remanejamento de numeração foi uniforme e conferido: nenhuma citação aponta para entrada inexistente, e a numeração segue a ordem da primeira citação.
 - **A numeração mudou em relação à v8 da peça e a todos os pareceres anteriores.** Quem citar esta peça por número de referência tem de usar a v10. O registro dessa inclusão é o arquivo indicado na seção 2.
-- **A custódia da frente foi consolidada numa pasta única no Drive, com 52 PDFs e hash conferido do byte baixado (52/52 no round-trip).** Na v7 havia fonte que só existia na máquina do autor; isso acabou. A pasta é privada, e a seção 6 diz por quê.
+- **A custódia da frente foi consolidada numa pasta única no Drive, com 53 PDFs e 6 objetos de fonte aberta, hash conferido do byte baixado (52/52 em 12/12; 6/6 nas emendas de 13/12).** Na v7 havia fonte que só existia na máquina do autor; isso acabou. A pasta é privada, e a seção 6 diz por quê.
 ### 1.1 O que o parecer prévio pediu, e o que foi feito
 
 | Ajuste pedido | Situação | Onde se confere |
 |---|---|---|
-| Confirmar as condições de redistribuição das fontes e preservar a fronteira entre custódia privada e acesso autorizado | **feito.** Custódia consolidada numa pasta única privada, com 52 PDFs e manifesto, sem link público; de 52 obras, uma declara licença no objeto | seção 6 |
+| Confirmar as condições de redistribuição das fontes e preservar a fronteira entre custódia privada e acesso autorizado | **feito.** Custódia consolidada numa pasta única privada, com 53 PDFs, 6 objetos de fonte aberta e manifesto, sem link público; de 52 obras, uma declara licença no objeto | seção 6 |
 | Corrigir a contagem residual de 53 obras no front matter | **feito.** `obras_citadas: 57`, com a divisão refeita por critério declarado: 37 acadêmicas e técnicas, 20 legais, normativas e administrativas | front matter da peça e seção 3 do registro de revisão |
 | Manter a homologação como atribuição do autor | **feito.** A frase do instrumento que atribuía a homologação ao auditor foi corrigida | seção 11 |
 | Incluir a narrativa autoral da Parte 2 no escopo da auditoria, cruzando com o relato do autor e com a documentação da frente CÚPULAS-GEODÉSICAS, sem reconstruir a história | **feito duas vezes.** A Parte 2 foi reconciliada com o registro (cinco divergências corrigidas e uma omissão preenchida) **e** virou bloco de auditoria com critério de aceite próprio | bloco 5, seção 4 |
@@ -149,7 +149,7 @@ Escritos com o mesmo peso das qualidades, porque auditor que descobre sozinho re
 5. **A peça trata de madeira onde não há dado de bambu, e diz que trata.** O custo em reais vem de uma obra de madeira, e o parágrafo nomeia isso na primeira frase.
 6. **A numeração foi remanejada nesta rodada.** Se algum parecer anterior citar "a entrada [38]" ou "a [39]", ele se refere à numeração antiga. Isto não é defeito da peça; é motivo para não cruzar pareceres velhos com a v9.
 
-## 6. Custódia — a pasta da frente, com 52 PDFs e manifesto
+## 6. Custódia — a pasta da frente, com 53 PDFs, 6 objetos de fonte aberta e manifesto
 
 **A custódia da frente é uma pasta só, na conta do autor:**
 
@@ -157,9 +157,28 @@ Escritos com o mesmo peso das qualidades, porque auditor que descobre sozinho re
 TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu
 ```
 
-Ela tem **52 PDFs** — um por ficha da frente que declara `pacote_fonte_privado`. Em 12/12 a gaveta de tratamento foi partida em duas, e **quatro dessas fichas passaram a morar em `docs/analyses/bambu-tratamento-sustentavel/`** (pirolenhoso, vinagre pirolisado, bi-óleo): os PDFs continuam os mesmos, na mesma pasta; só o endereço da ficha mudou —, mais `MANIFESTO.json` e `MANIFESTO_SHA256.txt`. Cada PDF é o arquivo que a ficha aponta, copiado byte a byte e conferido por `sha256` contra o hash declarado na ficha **antes** de subir; depois de subir, cada um foi baixado de volta e recalculado: **52 de 52 conferem**.
+Ela tem **53 PDFs** — um por ficha da frente que declara `pacote_fonte_privado`, mais um. Em 12/12 a gaveta de
+tratamento foi partida em duas, e **quatro dessas fichas passaram a morar em
+`docs/analyses/bambu-tratamento-sustentavel/`** (pirolenhoso, vinagre pirolisado, bi-óleo): os PDFs continuam os
+mesmos, na mesma pasta; só o endereço da ficha mudou —, mais `MANIFESTO.json` e `MANIFESTO_SHA256.txt`. Cada PDF é
+o arquivo que a ficha aponta, copiado byte a byte e conferido por `sha256` contra o hash declarado na ficha
+**antes** de subir; depois de subir, cada um foi baixado de volta e recalculado: **52 de 52 conferem** em 12/12.
 
-**O que ela não contém, e por quê:** as obras que a peça cita **sem ficha** — normas, leis, resoluções e artigos referenciados por citação — não estão aqui. Custódia é do que foi lido e fichado; o que se cita sem fichar está endereçado pela referência, não pelo arquivo. As versões anteriores deste instrumento declaravam **sete** objetos nesta pasta. Era erro de escopo meu, não uma custódia menor: a frente tem 52 fichas com PDF, e é este o conjunto que a peça lê. Corrigido em 12/12, com o valor anterior preservado no registro da frente.
+**O 53º PDF, declarado e não reconciliado.** Em 13/12, ao medir a pasta para a emenda desta rodada, ela tinha
+**53 PDFs** e o registro da frente declarava **52**. A diferença de um objeto **não foi reconciliada** — pode ser
+fonte nova que não passou pelo registro, pode ser contagem errada desde antes. Fica escrito como divergência aberta,
+e a pasta não foi alterada para caber no número.
+
+**Além dos PDFs, 6 objetos de fonte aberta entraram em 13/12**, em duas emendas com manifesto próprio e *round-trip*
+conferido (`MANIFESTO_EMENDA_20261213.json` e `MANIFESTO_EMENDA_2_20261213.json`): o texto do g1 sobre a autuação de
+Tucumã, o material dos 60 anos de El Soldado, o relatório final do CSB (169 páginas), o registro dos trechos que
+seguem sendo pista, e as fichas do **NIOSH** (IDLH e limite ocupacional) e do **ATSDR** (limiar de odor). Esses seis
+servem ao apêndice de cadeia e risco, não à peça — e estão na mesma pasta porque a custódia da frente é uma só.
+
+**A pasta totaliza 62 objetos** (53 PDFs + 6 de fonte aberta + 3 manifestos) e **162.402.529 bytes**. O registro da
+frente declara 55 objetos, que é o número que ele conta (PDFs e fontes abertas, sem os manifestos).
+
+**O que ela não contém, e por quê:** as obras que a peça cita **sem ficha** — normas, leis, resoluções e artigos referenciados por citação — não estão aqui. Custódia é do que foi lido e fichado; o que se cita sem fichar está endereçado pela referência, não pelo arquivo. As versões anteriores deste instrumento declaravam **sete** objetos nesta pasta. Era erro de escopo meu, não uma custódia menor: a frente tem 52 fichas com PDF, e é este o conjunto que a peça lê. Corrigido em 12/12, com o valor anterior preservado no registro da frente. Em 13/12 a contagem mudou de novo — 53 PDFs e 6 objetos de fonte aberta —, pelos motivos acima; esta seção descreve o que existe, e não o que existia.
 
 **Não há link público, e a razão é declarada:** de 52 obras, **uma** declara licença no objeto (CC BY-NC-ND 4.0, no rodapé impresso da p. 1 do artigo de 2023). As demais não trazem termo no exemplar, e acesso gratuito não é autorização de redistribuição. A pasta é privada; o acesso é de quem já tem acesso à conta do acervo.
 
