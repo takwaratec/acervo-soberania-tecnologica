@@ -62,6 +62,19 @@ em Paris, professor em Berkeley e depois em Oxford.
 formulação do conceito. **Citar Castells só pelo volume I é citar a metade que não interessa a este eixo**, e isso
 se declara como recorte.
 
+**Achado da triagem, e ele muda a ordem.** O acervo **já cita Castells de segunda mão, em duas obras diferentes
+dele**, e nenhuma é a trilogia. `docs/analyses/politica-habitacional/maricato-2000-urbanismo-periferia-globalizada.md`
+usa **Castells 1973** — *A questão urbana* — para «desarticulação da rede urbana», «megalópoles» e «tecido urbano
+truncado» (p. 24). `maricato-2011-metropoles-desgovernadas.md` usa a **coletânea organizada** por Castells. E
+`docs/analyses/percecao-social/joyce-santos-2009.md` lista Castells no referencial teórico.
+
+Isso cria **duas portas**, e elas não são a mesma:
+
+- **Castells 1973, o urbano.** É o que o eixo social e o de habitação já usam e já citam com página, por
+  intermédio da Maricato. Pela regra da casa, citação em segunda mão exige custodiar o citado: esta é a obra que
+  fecha uma citação que já existe no corpus, e por isso entra **primeiro que a trilogia**;
+- **Castells 1996-1998, o da rede.** É o que o autor do eixo pediu, e serve à seção de plataformas.
+
 **Conexão a destacar, e ela é recente.** Nos trinta anos do livro, Castells formulou a tese de que a maior ameaça
 contemporânea é a **concentração de poder num grupo de tecnooligarcas**, com poder financeiro, tecnológico e
 político ao mesmo tempo. Isso é a mesma coisa que o fecho deste eixo quer dizer sobre plataformas, dita por quem
@@ -135,7 +148,8 @@ nenhuma delas adquirida ainda:
 ## 7. Ordem de aquisição, e a regra de cada degrau
 
 1. **Nicolelis**, pela produção pública que sustenta a tese. É a aquisição que muda o fecho.
-2. **Castells**, volume II primeiro e volume I em seguida.
+2. **Castells**, e em duas frentes: **primeiro o de 1973**, *A questão urbana*, porque o acervo já o cita em
+   segunda mão com página e a regra manda custodiar o citado; depois a trilogia, volume II e volume I.
 3. **Capra**, *O ponto de mutação*.
 4. **Chomsky**, depois de medir a sobreposição com Brasil-China.
 5. **Bauman**, depois de decidir a função.
