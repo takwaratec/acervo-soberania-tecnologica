@@ -1,0 +1,64 @@
+---
+tipo_documental: indice
+estado_documental: em-revisao-documental
+data_revisao: 2026-12-10
+responsavel_curadoria: Fabio Takwara
+gaveta: bambu-exotico-e-nativo
+---
+
+# Bambu exótico e nativo
+
+Esta gaveta reúne o que o Brasil tem de **documento oficial e técnico** sobre a presença e o enquadramento do **bambu exótico** e do
+**bambu nativo**, com **âncora, página e trecho**. Permanecem em **Nível 1** somente as fichas cuja licença foi **lida na fonte** — hoje quatro: Manual Exóticas P2 (CC BY 4.0), Ciência
+Florestal 2020 (CC by-nc 4.0) e as duas páginas institucionais do ICMBio (CC BY-ND 3.0). **As demais quinze são metadado**: a licença não
+está declarada no documento, e não se presume.
+
+## O que esta gaveta mede, e o que ela não mede
+
+**Mede:** quem está na lista federal, em que categoria, com qual consequência jurídica, o que a norma estadual proíbe e o que ela permite,
+quanta área e quanto volume o bambu **nativo** tem no Acre, e qual expansão foi **medida** em UC.
+
+**Não mede:** **hectare de área invadida por bambu exótico.** Nenhum documento obtido traz esse número. A gaveta diz isso na cara em vez
+de arredondar por analogia.
+
+## Ponto de partida
+
+- [Estado da Arte — Bambu Exótico e Nativo](estado-da-arte.md) — síntese com âncora e página
+- [Mapa de Lacunas — Bambu Exótico e Nativo](mapa-de-lacunas.md) — o que falta, item por item
+- [Política de alcance desta gaveta](politica-de-alcance.md) — o que é e o que não é esta frente
+
+## Fichas — federal
+
+- [Portaria ICMBio nº 510, de 11 de fevereiro de 2025](icmbio-portaria-510-2025.md) — a lista e a consequência jurídica
+- [Lista de Espécies Exóticas Invasoras em UCs Federais — planilha 2025](icmbio-lista-eei-uc-federais-2025-xlsx.md) — 28 registros de bambu em 24 UCs
+- [Perguntas frequentes do ICMBio sobre a lista nacional](icmbio-faq-lista-nacional-eei.md)
+- [Página institucional de manejo de EEI do ICMBio (dez/2026)](icmbio-pagina-manejo-eei-2026.md) — 75% das UCs com registro; IN 19/2025
+- [Manejo da flora exótica no Parque Nacional de Brasília (2013)](manejo-exoticas-pnb-icmbio.md)
+
+## Fichas — estadual e territorial
+
+- [Portaria IAP nº 59/2015 — texto integral](iap-pr-portaria-59-2015-execucao.md) — **revoga a 125/2009**; uso de espécime morto permitido
+- [Portaria IAP nº 59/2015 — Anexo 1, lista de plantas](iap-pr-portaria-59-2015-lista-eei.md)
+- [Controle mecânico de *Phyllostachys aurea* em Vila Velha-PR (2020)](scielo-2020-vila-velha-controle-mecanico-p-aurea.md)
+- [Expansão de bambu invasor no Parque Estadual de Ilhabela (2024)](unesp-2025-ilhabela-bambu-invasor.md)
+- [I Workshop de Espécies Exóticas Invasoras do DF (IBRAM, 2018)](semina-rio-exoticas-ibram.md)
+
+## Fichas — bambu nativo
+
+- [Estimativa de volume de *Guadua* no Acre (2023)](embrapa-2023-estimativa-volume-guadua-acre.md) — **4.563.688 ha; 800,1 milhões de m³**
+- [Bambu nativo do Acre para bioplásticos, biochar e carvão (2025)](embrapa-2025-arace-bambu-nativo-bioplasticos.md)
+- [Expansão de *Guadua* após exploração madeireira no Acre (2019)](elaine-de-fa-tima-dutra-pereira.md)
+- [Revisão neotropical de bambu — nativo e exótico para bioprodutos (2024)](neotropical-bamboo-review-2024.md)
+
+## Fichas — acervo autoral e referência internacional (metadado)
+
+- [Manual Exóticas P2 (v2.1)](manual-exoticas-p2.md)
+- [Texto sobre espécies exóticas invasoras](exoticas-invasoras.md)
+- [Proposta de manejo de bambu em Holambra-SP](holambra.md)
+- [CABI/ISC — *Phyllostachys aurea*](phyllostachys-aurea-bambu-dourado.md)
+- [Are bamboos invasive? (Friederich)](are-bamboos-invasive-hansfriederich.md)
+
+## Nota de custódia
+
+Os documentos integrais ficam em área privada, com SHA-256 e data de acesso declarados em cada ficha. **O corpus não é publicado
+enquanto a licença não for lida na fonte** — e nas fontes em que ela não existe, a ficha é de metadado.

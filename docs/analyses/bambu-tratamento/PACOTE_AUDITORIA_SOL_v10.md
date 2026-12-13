@@ -3,29 +3,29 @@ schema: ACERVO_PACOTE_AUDITORIA
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-titulo: "Pacote de auditoria externa — v9: a edição v10 da peça, as quatro obras que entraram na redação e a narrativa da Parte 2"
+titulo: "Pacote de auditoria externa — v10: a edição v10 da peça, as quatro obras que entraram na redação e a narrativa da Parte 2"
 frente: BAMBU-TRATAMENTO
 gaveta: bambu-tratamento
 responsavel_curadoria: Fabio F. Resck
 auditor_convidado: "Sol (auditoria externa)"
-versao_pacote: 9
-data: 2026-12-10
+versao_pacote: 10
+data: 2026-12-13
 ---
 
-# Pacote de auditoria externa — v9
+# Pacote de auditoria externa — v10
 
 ## 1. O pedido, em uma frase por bloco
 
-Peço parecer sobre a **edição v9** da peça "Tratamento químico do bambu: durabilidade, exposição e custo ambiental" e sobre as quatro obras que entraram nela nesta rodada. Não peço elogio; elogio não será usado como prova de nada. "Aprovado com ressalvas" é resposta aceitável. "Parece bom" não é.
+Peço parecer sobre a **edição v10** da peça "Tratamento químico do bambu: durabilidade, exposição e custo ambiental" e sobre as quatro obras que entraram nela nesta rodada. Não peço elogio; elogio não será usado como prova de nada. "Aprovado com ressalvas" é resposta aceitável. "Parece bom" não é.
 
 Quatro blocos, e o critério de aceite de cada um vem na seção 4. A pergunta que interessa não é "a citação existe?", é **"o número e a afirmação estão na página citada, com aquele sujeito, naquela condição?"**.
 
-O que mudou desde a v8, em uma página — **esta versão responde ao parecer prévio, e o objeto mudou**: a peça passou de v9 para **v10**, porque a Parte 2 foi corrigida contra o registro autoral da frente CÚPULAS-GEODÉSICAS. Os quatro ajustes estão na seção 1.1.
+O que mudou desde a v8, em uma página — **esta versão responde ao parecer prévio, e o objeto é a edição que ele produziu**: a peça passou de v9 para **v10**, porque a Parte 2 foi corrigida contra o registro autoral da frente CÚPULAS-GEODÉSICAS. Os quatro ajustes estão na seção 1.1.
 
 O que mudou desde a v7, em uma página:
 
 - **A peça passou de 53 para 57 obras referenciadas** e de 169 para 176 citações. Quatro obras que estavam fichadas e fora da bibliografia entraram na redação, a pedido do autor, com citação, página e fonte. O remanejamento de numeração foi uniforme e conferido: nenhuma citação aponta para entrada inexistente, e a numeração segue a ordem da primeira citação.
-- **A numeração mudou em relação à v8 da peça e a todos os pareceres anteriores.** Quem citar esta peça por número de referência tem de usar a v9. O registro dessa inclusão é o arquivo indicado na seção 2.
+- **A numeração mudou em relação à v8 da peça e a todos os pareceres anteriores.** Quem citar esta peça por número de referência tem de usar a v10. O registro dessa inclusão é o arquivo indicado na seção 2.
 - **A custódia da frente foi consolidada numa pasta única no Drive, com 52 PDFs e hash conferido do byte baixado (52/52 no round-trip).** Na v7 havia fonte que só existia na máquina do autor; isso acabou. A pasta é privada, e a seção 6 diz por quê.
 ### 1.1 O que o parecer prévio pediu, e o que foi feito
 
@@ -38,9 +38,23 @@ O que mudou desde a v7, em uma página:
 
 A reconciliação da Parte 2 não foi reconstrução independente: a fonte é o que a frente CÚPULAS-GEODÉSICAS já havia fixado a partir do relato do autor e do painel técnico de 2018. O registro diz, frase por frase, o que a v9 dizia, o que o registro diz e o que a v10 passou a dizer: `docs/analyses/bambu-tratamento/REVISAO_v10_PARTE2.md`.
 
+### 1.2 O que mudou entre o pacote que você leu (v9) e este (v10)
+
+Três coisas, e nenhuma toca o mérito do texto além da seção [12] e [38] da bibliografia:
+
+1. **O commit de conteúdo mudou**, de `98425611` para `9e58aab5`, e com ele o byte da peça (seção 8). A causa são duas linhas de referência, não prosa.
+2. **A gaveta de tratamento foi partida em duas** em 12/12, por decisão registrada de 26/11: as quatro fichas de pirolenhoso, vinagre pirolisado e bi-óleo moram hoje em `docs/analyses/bambu-tratamento-sustentavel/`. Quem procurar `ficha-beraldo-2014-pirolenhoso.md` na gaveta antiga não acha.
+3. **A custódia deixou de declarar sete objetos** e declara 52, com o valor anterior preservado em `correcoes[]` no registro da frente.
+
+O que **não** mudou: as 57 obras, as 176 citações, as 47 seções, a Parte 2 reconciliada e o escopo dos cinco blocos.
+
 ## 2. Onde está o material
 
-Commit de conteúdo desta rodada: **`98425611`**, na branch `sol-v8-pacote` desta PR. Ele é o commit que leva a peça à edição v10. O commit anterior na mesma branch (`07946840`) levava a v9 e **não deve ser usado para conferência**: os hashes da seção 8 são os do `98425611`. Os números de linha citados abaixo valem para esse commit.
+Commit de conteúdo desta rodada: **`9e58aab5`**, na `main`. Ele é o commit que o auditor lê: a peça está nele
+no byte que a seção 8 sela. O commit que levou a peça à edição v10 foi `7a28e6bb`, e a partir dele a frente mudou
+objetos que **não** são a peça — as duas gavetas de tratamento nasceram, e quatro fichas mudaram de endereço. A
+instrução é esta: **audite a peça no `9e58aab5` e leia as fichas onde elas estão**, porque duas delas já não moram
+na gaveta `bambu-tratamento`.
 
 https://github.com/takwaratec/acervo-soberania-tecnologica
 
@@ -50,15 +64,15 @@ https://github.com/takwaratec/acervo-soberania-tecnologica
 | `docs/analyses/bambu-tratamento/PREVIA_estado-da-arte-tratamento.html` | o documento como o leitor o vê; gerado, não editado |
 | `docs/analyses/bambu-tratamento/INCLUSAO_QUATRO_FICHAS_v9.md` | o que entrou, em que posição, e o que o remanejamento obrigou a refazer |
 | `docs/analyses/bambu-tratamento/REVISAO_v10_PARTE2.md` | o que mudou na Parte 2 nesta edição, frase por frase, com a fonte da correção |
-| `docs/analyses/bambu-tratamento/ficha-ufes-tcc-tratamento-bambu.md` | ficha da obra de 2010 (posição **[44]** na v9) |
-| `docs/analyses/bambu-tratamento/ficha-beraldo-2014-pirolenhoso.md` | ficha da obra de 2014 (posição **[38]** na v9) |
-| `docs/analyses/bambu-tratamento/mwanja-2023-percepcao-artesaos-preservacao-bambu.md` | ficha da obra de 2023 (posição **[23]** na v9) |
-| `docs/analyses/bambu-tratamento/ficha-inbar-bamboo-building-material.md` | ficha do manual do INBAR (posição **[26]** na v9) |
+| `docs/analyses/bambu-tratamento/ficha-ufes-tcc-tratamento-bambu.md` | ficha da obra de 2010 (posição **[44]** na v10) |
+| `docs/analyses/bambu-tratamento-sustentavel/ficha-beraldo-2014-pirolenhoso.md` | ficha da obra de 2014 (posição **[38]** na v10) — **na gaveta sustentável desde 12/12** |
+| `docs/analyses/bambu-tratamento/mwanja-2023-percepcao-artesaos-preservacao-bambu.md` | ficha da obra de 2023 (posição **[23]** na v10) |
+| `docs/analyses/bambu-tratamento/ficha-inbar-bamboo-building-material.md` | ficha do manual do INBAR (posição **[26]** na v10) |
 | `docs/analyses/bambu-tratamento/REVISAO_R4_QUATRO_FICHAS.md` | a revisão que fechou o corpus da gaveta, com o que foi medido e o que não foi |
 | `docs/analyses/bambu-tratamento/gerar_previa_tratamento.py` | o gerador que produz o HTML da peça |
 | `docs/analyses/bambu-tratamento/conferir_contas_72.py` | o instrumento das contas da seção 7.2 |
 
-**As posições na v9, para não haver ambiguidade** — a numeração segue a ordem da primeira citação, e não a ordem em que as fichas foram revisadas: **[23] Mwanja et al., 2023; [26] INBAR, 1994; [38] Matsuoka e Beraldo, 2014; [44] Ferreira, 2010**. As posições 1, 3 e 5 são de outras obras (Khatun et al.; Araújo et al.; Lei 12.484/2011). Conferir a posição antes de acusar troca de número.
+**As posições na v10, para não haver ambiguidade** — a numeração segue a ordem da primeira citação, e não a ordem em que as fichas foram revisadas: **[23] Mwanja et al., 2023; [26] INBAR, 1994; [38] Matsuoka e Beraldo, 2014; [44] Ferreira, 2010**. As posições 1, 3 e 5 são de outras obras (Khatun et al.; Araújo et al.; Lei 12.484/2011). Conferir a posição antes de acusar troca de número.
 
 ## 3. O que a peça é, e o que ela não é
 
@@ -101,7 +115,7 @@ Um aviso de método que me pouparia um parecer errado: **os PDFs têm folio impr
 
 **Critério de aceite:** informa sem enganar; declara o que não sabe com a mesma clareza com que afirma o que sabe; é legível para o público que declara.
 
-Aqui o alvo são a conclusão (Parte 7) e a seção 6.4, o quadro legal em três camadas. A tese da v9 é mais fraca e mais difícil de contestar do que a das versões anteriores: **o Brasil tem lei, tem norma e tem registro de preservante, e as fontes consultadas não demonstram articulação entre os três**. Se você conseguir demonstrar o contrário com as fontes citadas, é o achado mais útil que este pacote pode receber.
+Aqui o alvo são a conclusão (Parte 7) e a seção 6.4, o quadro legal em três camadas. A tese da v10 é mais fraca e mais difícil de contestar do que a das versões anteriores: **o Brasil tem lei, tem norma e tem registro de preservante, e as fontes consultadas não demonstram articulação entre os três**. Se você conseguir demonstrar o contrário com as fontes citadas, é o achado mais útil que este pacote pode receber.
 
 ### Bloco 4 — próximo passo
 
@@ -117,11 +131,11 @@ Aqui o alvo são a conclusão (Parte 7) e a seção 6.4, o quadro legal em três
 
 **Como conferir, e como não conferir.** A fonte para esta conferência é dupla e está no repositório: o relato do autor registrado na frente CÚPULAS-GEODÉSICAS (`docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md`) e o painel técnico de 2018 que ele cita. **Não reconstrua a história a partir de fontes de terceiros**: a experiência é do autor, e o que se audita é a coerência entre o que ele registrou e o que ele publica aqui.
 
-Os quatro pontos em que a v9 divergia, e que a v10 corrigiu — se algum sobreviveu, é achado:
+Os quatro pontos em que a versão anterior divergia, e que a v10 corrigiu — se algum sobreviveu, é achado:
 
-- **cronologia:** componentes confeccionados em 2013, domo montado em **2014** (a v9 dizia construído em 2013);
+- **cronologia:** componentes confeccionados em 2013, domo montado em **2014** (a versão anterior dizia construído em 2013);
 - **configuração da conexão:** cabo de aço semiflexível com o conjunto envolvido em poliuretano expansivo, em molde de embalagem plástica (a v9 dizia alma de bambu e espuma dentro do colmo);
-- **inspeção de 2017:** **oito varas rachadas entre 165**, 4,85% (a v9 dizia "colmos rachados", sem número);
+- **inspeção de 2017:** **oito varas rachadas entre 165**, 4,85% (a versão anterior dizia "colmos rachados", sem número);
 - **desfecho:** depois do ferrocimento aplicado por terceiro, conexões cederam e a estrutura foi desmontada — relato de evento não presenciado pelo autor (a v9 dizia que a estrutura foi "declarada íntegra").
 
 ## 5. Os defeitos que eu já conheço
@@ -143,9 +157,9 @@ Escritos com o mesmo peso das qualidades, porque auditor que descobre sozinho re
 TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu
 ```
 
-Ela tem **52 PDFs** — um por ficha da gaveta que declara `pacote_fonte_privado` —, mais `MANIFESTO.json` e `MANIFESTO_SHA256.txt`. Cada PDF é o arquivo que a ficha aponta, copiado byte a byte e conferido por `sha256` contra o hash declarado na ficha **antes** de subir; depois de subir, cada um foi baixado de volta e recalculado: **52 de 52 conferem**.
+Ela tem **52 PDFs** — um por ficha da frente que declara `pacote_fonte_privado`. Em 12/12 a gaveta de tratamento foi partida em duas, e **quatro dessas fichas passaram a morar em `docs/analyses/bambu-tratamento-sustentavel/`** (pirolenhoso, vinagre pirolisado, bi-óleo): os PDFs continuam os mesmos, na mesma pasta; só o endereço da ficha mudou —, mais `MANIFESTO.json` e `MANIFESTO_SHA256.txt`. Cada PDF é o arquivo que a ficha aponta, copiado byte a byte e conferido por `sha256` contra o hash declarado na ficha **antes** de subir; depois de subir, cada um foi baixado de volta e recalculado: **52 de 52 conferem**.
 
-**O que ela não contém, e por quê:** as obras que a peça cita **sem ficha** — normas, leis, resoluções e artigos referenciados por citação — não estão aqui. Custódia é do que foi lido e fichado; o que se cita sem fichar está endereçado pela referência, não pelo arquivo. A conta das sete fontes desta rodada, declarada nas versões anteriores do instrumento, cobria só o pacote mínimo para auditar as quatro obras que entraram na peça na v9; a custódia da frente é maior, e é esta.
+**O que ela não contém, e por quê:** as obras que a peça cita **sem ficha** — normas, leis, resoluções e artigos referenciados por citação — não estão aqui. Custódia é do que foi lido e fichado; o que se cita sem fichar está endereçado pela referência, não pelo arquivo. As versões anteriores deste instrumento declaravam **sete** objetos nesta pasta. Era erro de escopo meu, não uma custódia menor: a frente tem 52 fichas com PDF, e é este o conjunto que a peça lê. Corrigido em 12/12, com o valor anterior preservado no registro da frente.
 
 **Não há link público, e a razão é declarada:** de 52 obras, **uma** declara licença no objeto (CC BY-NC-ND 4.0, no rodapé impresso da p. 1 do artigo de 2023). As demais não trazem termo no exemplar, e acesso gratuito não é autorização de redistribuição. A pasta é privada; o acesso é de quem já tem acesso à conta do acervo.
 
@@ -168,7 +182,7 @@ Os nomes dos arquivos nesta pasta são os que as fichas e o histórico da frente
 - **duplicata de Liese 1986** (duas cópias do mesmo texto, nomes diferentes), que a deduplicação vai resolver;
 - **duas fichas** apontavam para o Drive em vez do disco (`ficha-liese-1986-…` e `ficha-kumar-1994-…`); o PDF entrou aqui pelo nome do lote antigo, e as fichas ainda precisam de caminho local;
 - **`ficha-liese-1986-preservation-bamboo-service.md`** aponta para um local que não existe mais no disco (`extracoes/boro/fontes_novas/…`) — o texto foi encontrado com outro nome, e o caminho precisa de correção;
-- **`PACOTE_AUDITORIA_SOL_v9.md`** e o `PREVIA_estado-da-arte-tratamento.html` não são fonte: ficam na árvore do repositório, e não nesta pasta.
+- **`PACOTE_AUDITORIA_SOL_v10.md`** e o `PREVIA_estado-da-arte-tratamento.html` não são fonte: ficam na árvore do repositório, e não nesta pasta.
 
 ## 7. Como reproduzir
 
@@ -190,8 +204,10 @@ O gerador imprime, no rodapé do HTML, o `sha256` do markdown que o produziu —
 
 | Objeto | Bytes | SHA-256 |
 |---|---|---|
-| `estado-da-arte-tratamento-bambu.md` | 129.330 | `3e64a454 df629c36 46739a40 f5b8ac50 f43dd1c2 43aef77d 602e2fa2 8a467301` |
-| `PREVIA_estado-da-arte-tratamento.html` | 155.568 | `b88432d4 b69a313c 891a9cd8 cd8ad7be e1613b59 38418b00 b9c9e9db a3806293` |
+| `estado-da-arte-tratamento-bambu.md` | 129.394 | `411f9029 7faca89f 5ad95a03 07b1b260 f2805048 31aa654f 974b827d 55da1585` |
+| `PREVIA_estado-da-arte-tratamento.html` | 155.632 | `ecce0d6a 894cb545 7dfb1783 58ebcd5b 5db361dd f1a9d27e c5c5e71c f5a4d2b0` |
+
+**Este é o byte da `main` em `9e58aab5`, não o byte do pacote anterior.** A diferença em relação a `3e64a454…` / `b88432d4…` (129.330 e 155.568 bytes) são **duas linhas de referência** da seção [12] e [38]: as fichas de Silva 2011 e de Beraldo e Matsuoka 2014 mudaram de gaveta em 12/12 e os dois links passaram a apontar para `../bambu-tratamento-sustentavel/`. Medido: fora dessas duas linhas, o diff da peça entre o commit do pacote anterior e a `main` é vazio. Se o seu parecer encontrar qualquer outra diferença, é achado.
 
 Medições do gate, no commit: **47 seções, 176 citações, 57 obras referenciadas, 15.882 palavras** (critério: tokens alfabéticos de 2+ letras, exclui código e citações curtas).
 

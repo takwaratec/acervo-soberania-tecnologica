@@ -23,8 +23,10 @@ gaveta: bambu-tratamento
 frente: BAMBU-TRATAMENTO
 fonte_primaria: "PDF integral custodiado, 64 paginas com camada de texto, sem OCR"
 fonte_url: "http://bamboo-cane.kfri.res.in/ebooks/Ebook-04.pdf"
-pacote_fonte_privado: "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-liese-20261207/02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf"
+pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/tratamentos-liese-20261207/02_KUMAR_SHUKLA_DEV_DOBRIYAL_1994_INBAR_ICFRE_TR3.pdf"
 hash_sha256: "f7d073e77a746f19c0ee970154777409277129aadae9fb6a49ce806d30e05ad5"
+caminho_da_fonte_corrigido_em: "2026-12-12"
+caminho_da_fonte_corrigido_porque: "o caminho de custodia do Drive foi substituido pelo caminho local; sha256 f7d073e7 conferido no arquivo do disco"
 hash_verificado_em: "2026-12-08"
 extracao: "_privado/governanca-operacional/extracoes/tratamento/kumar-1994-preservation-techniques.md"
 extracao_sha256: "97db4be1a2d372e4a9c495e589aaa6157011d850c75388e7aca36fb4db432b42"
