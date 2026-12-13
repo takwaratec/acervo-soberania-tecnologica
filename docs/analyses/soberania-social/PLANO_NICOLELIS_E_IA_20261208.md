@@ -44,7 +44,19 @@ de adquirir, decidir três coisas e escrevê-las no pedido de aquisição:
    inconsistente. É uma tese sobre a origem da competência, não sobre consumo de energia, e a aquisição deve
    confirmar a letra antes de citar. A segunda formulação que circulou, sobre o gasto de energia no gesto trivial
    do usuário, **não foi confirmada** como dele e não entra até haver fonte;
-3. **o que a fonte mede e o que a fonte argumenta.** Nicolelis é neurocientista e escreve sobre IA como
+3. **o estatuto das fontes de Nicolelis, decidido com o autor do eixo.** A obra científica dele é extensa e de
+   difícil recorte, e a decisão é não entrar por ela. O que entra é a produção pública, onde ele tem atuado muito
+   mais do que publicando artigo, e ela se divide em três estatutos que a ficha precisa separar: **ensaio de
+   crítica** (livros de argumento), **entrevista e podcast** (com data, veículo e quem entrevista, porque a fala
+   é mediada) e **ficção**. A ficção é o caso do romance *Nada Mais Será Como Antes* (Planeta, 2024), primeiro do
+   autor, ambientado no colapso de uma civilização eletrônico-digital, com o banco fictício BARI — Banco para
+   Acordos e Rapina Internacional — e a figura dos *overlords*, bilionários de tecnologia, armas e petróleo.
+   **Tese em ficção não é tese do autor em nome próprio.** Um romance satírico não sustenta afirmação sobre
+   sistema financeiro; o que ele sustenta é que o autor escolheu dizer aquilo naquele gênero. Se o fecho quiser a
+   crítica de Nicolelis ao poder econômico, ela se cita da entrevista e do ensaio, com data, e o romance entra
+   como obra do autor, identificada como ficção, não como fonte de fato.
+
+4. **o que a fonte mede e o que a fonte argumenta.** Nicolelis é neurocientista e escreve sobre IA como
    argumento público, não como artigo experimental. A obra dele no corpus entra com essa classificação declarada,
    e o texto não a apresenta como se fosse medição de consumo energético — para consumo por consulta existe
    literatura de outra natureza, e ela é que mede.
@@ -118,7 +130,7 @@ Isso tem consequência sobre a forma do fecho, e ela é o oposto do que o pedido
 
 ## 5. O que fazer com os nomes, em ordem
 
-O autor do eixo corrigiu a função de cada nome em 2026-12-08, e a correção muda a arquitetura. **Nenhum dos três
+O autor do eixo corrigiu a função de cada nome em 2026-12-08, e a correção muda a arquitetura. **Nenhum dos nomes
 é descartado e nenhum é usado como obra magna fora do objeto dele.**
 
 1. **Nicolelis**, autoridade principal e única voz que pode fazer a afirmação sobre a IA. O autor do eixo é
@@ -133,10 +145,16 @@ O autor do eixo corrigiu a função de cada nome em 2026-12-08, e a correção m
    caso contrário, como inspirador declarado.
 4. **Contraponto com Capra**, *O ponto de mutação*, pela crítica ao paradigma cartesiano e pela leitura sistêmica.
    Nada de Capra existe no acervo, e a aquisição é nova.
-5. **Verificar a identificação de um segundo autor Miguel**, que trataria da entrada da informática no mundo
-   moderno. A identificação não foi confirmada em 2026-12-08 e **não se adivinha sobrenome**: o nome entra na
-   lista de aquisição só depois de identificado com obra e ano. Candidato a conferir, sem afirmar: o
-   neurocientista e escritor chileno radicado no Brasil Miguel Nicolelis é outro Miguel e não é este.
+5. **Manuel Castells — identificado em 2026-12-08.** Não era Miguel; o autor do eixo lembrou o nome. A obra é a
+   trilogia *A Era da Informação: Economia, Sociedade e Cultura*, cujo primeiro volume, *A sociedade em rede*, saiu
+   em 1996 pela Blackwell e no Brasil pela Paz e Terra em 1999, seguido de *O poder da identidade* (1997) e *Fim de
+   milênio* (1998). Sociólogo espanhol, formado em Paris, professor em Berkeley e depois em Oxford, e o conceito
+   que o eixo usa é o de **capitalismo informacional**. O que Castells mede serve aqui de dois modos: a rede como
+   forma social que produz exclusão de quem fica fora dela, e a leitura dele de 2026 sobre **tecnooligarcas** como
+   a maior ameaça contemporânea, pela concentração simultânea de poder financeiro, tecnológico e político.
+   **Atenção de obra:** são três volumes, o argumento se distribui pelos três, e o segundo trata justamente da
+   identidade e dos movimentos sociais, que é onde o eixo social tem mais a colher. Não se cita Castells pelo
+   volume 1 apenas sem declarar que o recorte é dele.
 6. **Medir os três indicadores educacionais**, ou declarar a lacuna. Não estimar.
 7. **Escrever o fecho** com as quatro regras da seção 4.
 
