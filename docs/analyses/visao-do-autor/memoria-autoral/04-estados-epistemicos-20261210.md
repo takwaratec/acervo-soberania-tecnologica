@@ -13,7 +13,7 @@ frente: MTCC-MEMORIA-AUTORAL
 **Medido em:** `4f8515cef823bc5e44b24b6e86998d02e8c46029`
 **Critérios da frente que este instrumento atende:** 5 (limites de acesso nomeados, com o comando tentado) e 7 (classificação epistêmica por unidade, com o que permite e o que não permite em campos distintos).
 
-**Fonte dos dados desta página:** `ESTADOS_EPISTEMICOS.json`, na mesma pasta. A tabela abaixo é **gerada do JSON**, não digitada — se as duas divergirem, o defeito é do gerador.
+**Fonte dos dados desta página:** `ESTADOS_EPISTEMICOS.json`, na mesma pasta. A tabela do §3 e todos os números dos §§2 e 5 são **gerados do JSON**, não digitados.
 
 ---
 
@@ -27,7 +27,7 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **14 de 36 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 42 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
@@ -39,16 +39,16 @@ frente: MTCC-MEMORIA-AUTORAL
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
 | `pesquisa_academica_colaborativa` | 1 |
-| `sintese_curatorial` | 0 |
+| `sintese_curatorial` | 6 |
 | `hipotese_autoral` | 1 |
 | `memorial_tecnologico` | 1 |
 | `advocacy` | 0 |
 
-**Três tipos não têm nenhuma unidade, e isso é informação, não falha de preenchimento:** `prototipo`, `sintese_curatorial`, `advocacy`.
+**Tipos sem nenhuma unidade, e isso é informação:** `prototipo`, `advocacy`.
 
 - `prototipo` — o equipamento **existe como objeto físico**, mas não como documento. O que o corpus tem são os relatórios mensais que o descrevem em construção (U23, U24). Classificar um relatório como protótipo seria dar ao documento o estatuto do objeto.
-- `sintese_curatorial` — as quatro fichas 00–03 são síntese curatorial, mas **não são unidades do corpus**: são o instrumento que o lê. Misturar as duas coisas inflaria a contagem.
 - `advocacy` — nenhuma peça do corpus é peça de advocacy. O formulário de prêmio (U04) é candidatura, e candidatura não é advocacy.
+- `sintese_curatorial` **tem 6 unidades**, e a distinção importa: são as sínteses **pré-existentes no repositório** (anais, cadernos, matrizes de outros eixos), que são corpus porque foram escritas antes desta frente e dizem coisas que as fichas precisam respeitar. As fichas 00–05 desta frente **não** entram como unidades — são o instrumento que lê, e misturar as duas coisas inflaria a contagem e apagaria a diferença entre fonte e leitura.
 
 ## 3. Panorama das unidades
 
@@ -90,8 +90,14 @@ frente: MTCC-MEMORIA-AUTORAL
 | U34 | Termo de vínculo, bolsa ou designação do autor na UnB | `documento_institucional` | **NAO_OBTIDO** | 03 §6, §7 |
 | U35 | Trabalhos de terceiros orientados sem coautoria — Melo (XI … | `pesquisa_academica_colaborativa` | **NAO_LIDO** | 03 §7 |
 | U36 | 'Roteiro de Ensaios Validação TTR' — plano de validação lab… | `hipotese_autoral` | **LIDO_PARCIAL** | NENHUMA das fichas 00–03 |
+| U37 | Anais da pesquisa 2018–2024 — 'anais-da-pesquisa-2018-2024.md' | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
+| U38 | Caderno 04 — protótipo, conformidade, normas e ensaios | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
+| U39 | '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — m… | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
+| U40 | '03_MATRIZ_POR_EIXO.md' — catálogo BAMBUSC | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
+| U41 | 'matriz-entidades-relacoes-r1.md' — governança | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
+| U42 | 'index.md' — índice de visao-do-autor | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
 
-Totais por estado: LIDO_INTEGRAL **14** · LIDO_PARCIAL **8** · NAO_LIDO **2** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **36**.
+Totais por estado: LIDO_INTEGRAL **14** · LIDO_PARCIAL **11** · NAO_LIDO **5** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **42**.
 
 ## 4. Ficha por unidade
 
@@ -426,32 +432,95 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Comando registrado:** `find ~/Documents -maxdepth 4 \( -iname "*laudo*" -o -iname "*ensaio*" \)`
 - **Nota:** ACHADO DESTA RODADA: 11.842 caracteres em ~/Documents/Obsidian Vault/Roteiro de Ensaios Validação TTR.md, não registrado em nenhuma das quatro fichas. Refina a contradição 2 do 00: a validação não executada tinha plano datado
 
+### U37 — Anais da pesquisa 2018–2024 — 'anais-da-pesquisa-2018-2024.md'
+
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** que a cadeia institucional (PEAC 60224, IFB Planaltina, IBRAM/ESECAE) já estava registrada no repositório antes das fichas 00–04
+- **Permite afirmar:** que o PEAC 60224 foi financiado por acordo UnB / Ministério Público do Trabalho, com número de PAJ, e que o vínculo de extensão encerrou-se formalmente em 2022
+- **Permite afirmar:** que o projeto PROGRUPOS tem identificador de processo administrativo
+- **Permite afirmar:** o nome completo de quem referendou a UnB em setembro de 2018 — Profª. Dra. Tânia Cristina da Silva Cruz
+- **Permite afirmar:** que a coordenação institucional do projeto no IFB é atribuída ao docente Prof. Dr. Vicente Virgolino de Souza Neto
+- **Não permite:** substituir a peça primária: é síntese curatorial, não documento institucional
+- **Não permite:** descrever a divisão entre coordenação institucional e coordenação de campo — nenhuma peça do repositório o faz; essa divisão é declaração do autor (10/12/2026)
+- **Nota:** 13.987 bytes; lido nas seções institucionais e não integralmente. ESTA unidade já continha, antes da ficha 03, o nome completo da professora da UnB, o acordo de financiamento e a coordenação institucional do IFB
+
+### U38 — Caderno 04 — protótipo, conformidade, normas e ensaios
+
+**Tipo:** `sintese_curatorial` · **Estado:** `NAO_LIDO` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** nada, enquanto não lido: 48.108 bytes que tratam de normas e ensaios, exatamente o assunto de U07/U09
+- **Tentativa:** localizado por listagem do repositório; não aberto nesta rodada
+- **Comando registrado:** `git ls-tree -r --name-only origin/main docs/analyses/visao-do-autor/`
+- **Nota:** é a lacuna mais grave do reaproveitamento: o caderno que trata de ensaios não foi lido antes de o 00 afirmar que não há laudo
+
+### U39 — '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — matriz do eixo bambu
+
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** que existia matriz de rastreabilidade do eixo bambu antes desta frente — é a estrutura que a nota do registro manda reaproveitar
+- **Não permite:** que a matriz transversal do critério 2 já esteja feita: os eixos não são os cinco do contrato
+- **Nota:** 69.156 bytes; verificado por busca de âncoras, não lido integralmente
+
+### U40 — '03_MATRIZ_POR_EIXO.md' — catálogo BAMBUSC
+
+**Tipo:** `sintese_curatorial` · **Estado:** `NAO_LIDO` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** nada, enquanto não lido
+- **Tentativa:** localizado por listagem do repositório
+- **Comando registrado:** `git ls-tree -r --name-only origin/main`
+- **Nota:** 6.212 bytes
+
+### U41 — 'matriz-entidades-relacoes-r1.md' — governança
+
+**Tipo:** `sintese_curatorial` · **Estado:** `NAO_LIDO` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** nada, enquanto não lido
+- **Tentativa:** localizado por listagem do repositório
+- **Comando registrado:** `git ls-tree -r --name-only origin/main`
+- **Nota:** 8.133 bytes; trata de entidades e relações, que é matéria do 03
+
+### U42 — 'index.md' — índice de visao-do-autor
+
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** que existe índice da pasta e quais cadernos ela declara
+- **Não permite:** conteúdo dos cadernos
+- **Nota:** 4.166 bytes
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 14 de 36 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 17 de 42 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U38, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 
 Isso é lacuna **do registro, não da busca** — as buscas foram feitas e o comando não foi preservado; e uma delas (`U14`) foi resolvida por leitura integral, onde comando não se aplica. A partir desta rodada o comando passa a ser gravado junto da tentativa; as anteriores ficam como `NAO_REGISTRADO`, que é o estado honesto.
 
-**5.3 — unidade encontrada nesta rodada e registrada em nenhuma das quatro fichas:** U36.
+**5.3 — unidade encontrada em 10/12/2026 e registrada em nenhuma das quatro fichas:** `U36`.
 
-É o `Roteiro de Ensaios Validação TTR`, de 20/10/2023, 11.842 caracteres, com autoria declarada no próprio arquivo. Ele **refina a contradição 2 do `00`**: a validação científica declarada em dezembro de 2023 não era só frase de formulário — havia um plano escrito em outubro daquele ano. O que continua ausente é o **resultado**: nenhum laudo, nenhuma medição (U09).
+É o `Roteiro de Ensaios Validação TTR`, de 20/10/2023, 11.842 caracteres, com autoria declarada no próprio arquivo. Ele **refina a contradição 2 do `00`**: a validação científica declarada em dezembro de 2023 não era só frase de formulário — havia um plano escrito em outubro daquele ano. O que continua ausente é o **resultado**: nenhum laudo, nenhuma medição (`U09`).
 
-E há um defeito de curadoria aqui, meu: um documento relevante estava acessível em disco e as quatro fichas não o registraram. Fica registrado como achado, não corrigido nas fichas — as fichas não são reescritas por este instrumento.
+**5.4 — 7 unidades são sínteses que já estavam no repositório e entraram neste registro só agora,** porque o critério 6 obrigou a olhar para o que já existia antes de extrair: U36, U37, U38, U39, U40, U41, U42.
 
-**5.4 — a unidade mais forte do conjunto é a U02**, a declaração do IFB de maio de 2022: a única peça institucional assinada, com código de autenticação, que nomeia o projeto e atesta coordenação com prestação de contas aprovada. As unidades de maior peso narrativo (U04, o formulário de prêmio; U20, o depoimento) são as de menor força probatória, e é exatamente onde o defeito de atribuição costuma nascer.
+Elas não são detalhe de inventário — são o achado mais desconfortável do ciclo. A `U37`, os anais de 2018–2024, já trazia **mais** sobre a cadeia institucional do que a ficha `03` escreveu: o nome completo da professora da UnB, o acordo de financiamento com número de PAJ, o número do processo do PROGRUPOS, e a atribuição da coordenação no IFB a um docente nomeado. A ficha `03` apresentou parte disso como dado novo. O instrumento de reaproveitamento mede esse desencontro item por item.
+
+E há um efeito sobre a auditoria: treze rodadas leram as fichas e não encontraram contradição transversal. Encontraram porque o universo auditado eram as fichas — e a contradição está **entre uma ficha e uma síntese que já estava no repositório**. Auditoria que não inclui o corpus pré-existente não vê esse tipo de conflito.
+
+**5.5 — a unidade mais forte do conjunto é a U02**, a declaração do IFB de maio de 2022: a única peça institucional assinada, com código de autenticação, que nomeia o projeto e atesta coordenação com prestação de contas aprovada. As unidades de maior peso narrativo (U04, o formulário de prêmio; U20, o depoimento) são as de menor força probatória, e é exatamente onde o defeito de atribuição costuma nascer.
 
 ## 6. Limites deste instrumento
 
 - Classifica **acesso e estatuto**, não veracidade. Uma unidade `LIDO_INTEGRAL` pode estar lida e o documento pode estar errado — isso é matéria da auditoria, não desta tabela.
 - `LIDO_INTEGRAL` refere-se ao **texto**; quando o documento tem imagem, o que está na imagem não foi lido (declarado em U27).
 - A classificação das unidades de vídeo (U15–U19) recai sobre **descrições**, não sobre o conteúdo visual dos arquivos.
-- Não substitui as fichas 00–03: cada `registrado_em` aponta onde o conteúdo está descrito. Este instrumento é o índice de estatuto, não o texto.
+- Não substitui as fichas 00–05: cada `registrado_em` aponta onde o conteúdo está descrito. Este instrumento é o índice de estatuto, não o texto.
 - A taxonomia de tipos é a do contrato da frente. Unidade que não caiba em nenhum dos dez tipos não deve ser forçada — deve virar tipo novo, por emenda ao contrato.
 
 ## 7. Estado deste documento
 
-Primeira versão, 10/12/2026. **Não auditado.** Gerado por script a partir de `ESTADOS_EPISTEMICOS.json`; a tabela do §3 e todos os números dos §§2 e 5 são derivados, não digitados.
+Segunda versão, 10/12/2026: as unidades U37–U42 entraram depois que o critério 6 expôs a ausência delas. **Não auditado.** Gerado por script a partir de `ESTADOS_EPISTEMICOS.json`.
 
 O que este documento **não** faz: não conclui sobre mérito técnico, não resolve contradição, não arbitra datação, não trata unidade não lida como se fosse lida.
