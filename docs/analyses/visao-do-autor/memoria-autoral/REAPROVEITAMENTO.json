@@ -1,0 +1,279 @@
+{
+ "instrumento": "reaproveitamento-declarado-antes-de-extracao-nova",
+ "frente": "MTCC-MEMORIA-AUTORAL",
+ "data": "2026-12-10",
+ "medido_em": "b14f12a0a28eda96e46afaa1465c210e612174f2",
+ "criterio": 6,
+ "regra": "cada ficha, transcricao, inventario e matriz pre-existentes aparece citado com caminho; reaproveitado sem refazer e distinguido de recuperado agora; NAO_OBTIDO e NAO_VERIFICAVEL nunca sao PASS",
+ "ancoras": {
+  "767": "00 §1 — contagem de arquivos",
+  "SUAP": "00 §2.1 — declaração do IFB",
+  "Nascente": "00 §2.4/§2.5 — incubadora",
+  "162": "00 §2.6 — ensaios destrutivos",
+  "patented": "00 §3 / 01 §8 — contradição de PI",
+  "pressurized": "01 §8 — formulação do formulário",
+  "LaPeCFaS": "03 §1 — cadeia institucional",
+  "PEAC": "03 §1 — curso PEAC 60224",
+  "PROGRUPOS": "03 §1 — edital do IFB",
+  "IBRAM": "03 §1 — parceiro ambiental",
+  "ESECAE": "03 §1 — unidade de conservação",
+  "Tânia": "03 §6 — quem referendou a UnB",
+  "7UWw7zRl5mw": "02 §2 — vídeo de 2012",
+  "Roteiro de Ensaios": "04 U36 — plano de validação",
+  "Spinoff": "01 §2 — prêmio",
+  "Takwara Green": "00 §2.2 — marca",
+  "arruela": "02 §4 — proposição não executada"
+ },
+ "artefatos": [
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/anais-da-pesquisa-2018-2024.md",
+   "rotulo": "anais da pesquisa 2018–2024",
+   "existe": true,
+   "bytes": 13987,
+   "sha256_16": "7c953dca0c344a89",
+   "ancoras_presentes": [
+    "LaPeCFaS",
+    "PEAC",
+    "PROGRUPOS",
+    "IBRAM",
+    "ESECAE",
+    "Tânia"
+   ],
+   "cobertura_ancoras": "6/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "CONFLITO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/index.md",
+   "rotulo": "índice da pasta visao-do-autor",
+   "existe": true,
+   "bytes": 4166,
+   "sha256_16": "c1e994bfd0156a6c",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/caderno-01-preservacao-socioecologica-bambu.md",
+   "rotulo": "caderno 01 — preservação socioecológica",
+   "existe": true,
+   "bytes": 56578,
+   "sha256_16": "8e9bc1b88910ad66",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/caderno-02-colmo-condicionado-componente-protegido.md",
+   "rotulo": "caderno 02 — colmo condicionado",
+   "existe": true,
+   "bytes": 26775,
+   "sha256_16": "70df9833edfb09f9",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/caderno-03-capacidade-produtiva-territorial.md",
+   "rotulo": "caderno 03 — capacidade produtiva territorial",
+   "existe": true,
+   "bytes": 46103,
+   "sha256_16": "9a7ca84df1bc82a4",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/caderno-04-prototipo-conformidade-normas-ensaios.md",
+   "rotulo": "caderno 04 — protótipo, normas e ensaios",
+   "existe": true,
+   "bytes": 48108,
+   "sha256_16": "ed4360b0627273e2",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "REDUNDANCIA_POSSIVEL"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/caderno-05-do-componente-ao-habitar.md",
+   "rotulo": "caderno 05 — do componente ao habitar",
+   "existe": true,
+   "bytes": 41364,
+   "sha256_16": "943b47a169cc9c27",
+   "ancoras_presentes": [
+    "Nascente"
+   ],
+   "cobertura_ancoras": "1/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/caderno-06-biochar-pirolise-uso-cascata.md",
+   "rotulo": "caderno 06 — biochar e pirólise",
+   "existe": true,
+   "bytes": 32655,
+   "sha256_16": "2d4528b14b6da945",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/visao-do-autor/caderno-07-ciclo-fechado-crise-planetaria.md",
+   "rotulo": "caderno 07 — ciclo fechado",
+   "existe": true,
+   "bytes": 34718,
+   "sha256_16": "428b5751ba579cb6",
+   "ancoras_presentes": [
+    "Tânia"
+   ],
+   "cobertura_ancoras": "1/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/bambu-estrutural/00-matriz-rastreabilidade-evidencia-agenda-autoral.md",
+   "rotulo": "matriz de rastreabilidade — eixo bambu",
+   "existe": true,
+   "bytes": 69156,
+   "sha256_16": "3ac2e5fa66a1f5d3",
+   "ancoras_presentes": [
+    "LaPeCFaS",
+    "PEAC",
+    "PROGRUPOS",
+    "IBRAM",
+    "ESECAE",
+    "Tânia"
+   ],
+   "cobertura_ancoras": "6/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "REDUNDANCIA_MEDIDA"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/analyses/bambusc-catalogo-20261119/03_MATRIZ_POR_EIXO.md",
+   "rotulo": "matriz por eixo — catálogo BAMBUSC",
+   "existe": true,
+   "bytes": 6212,
+   "sha256_16": "3ac8678efb2a0915",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "acervo",
+   "caminho": "docs/governanca/matriz-entidades-relacoes-r1.md",
+   "rotulo": "matriz de entidades e relações",
+   "existe": true,
+   "bytes": 8133,
+   "sha256_16": "c4620968ca0d7323",
+   "ancoras_presentes": [],
+   "cobertura_ancoras": "0/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  },
+  {
+   "repo": "lab",
+   "caminho": "ops/command-center/task-results/BAMBU-SCIENCE/INVENTARIO_CUSTODIA_BAMBU_SCIENCE_20261126.json",
+   "rotulo": "inventário de custódia BAMBU-SCIENCE",
+   "existe": true,
+   "bytes": 88497,
+   "sha256_16": "dec50f80818ea7eb",
+   "ancoras_presentes": [
+    "767",
+    "162"
+   ],
+   "cobertura_ancoras": "2/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "REDUNDANCIA_MEDIDA"
+  },
+  {
+   "repo": "lab",
+   "caminho": "ops/command-center/task-results/MTCC-BAMBOO-SCIENCE-R4-STATE-20261108-R1/MTCC_BAMBOO_R4_CORPUS_INVENTORY.json",
+   "rotulo": "inventário de corpus MTCC Bamboo R4",
+   "existe": true,
+   "bytes": 111644,
+   "sha256_16": "632c79342ab6d646",
+   "ancoras_presentes": [
+    "767",
+    "162"
+   ],
+   "cobertura_ancoras": "2/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "REDUNDANCIA_MEDIDA"
+  },
+  {
+   "repo": "lab",
+   "caminho": "ops/command-center/transicao-r4/auditoria-local/R2_CORPUS_INVENTARIO.json",
+   "rotulo": "inventário de corpus R2 (auditoria local)",
+   "existe": true,
+   "bytes": 4789,
+   "sha256_16": "289a268213d3ad50",
+   "ancoras_presentes": [
+    "767",
+    "162"
+   ],
+   "cobertura_ancoras": "2/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "REDUNDANCIA_MEDIDA"
+  },
+  {
+   "repo": "lab",
+   "caminho": "projetos/pu-vegetal/01_MATRIZ_PROVENIENCIA_CORPUS_R3.csv",
+   "rotulo": "matriz de proveniência do corpus PU vegetal",
+   "existe": true,
+   "bytes": 7105,
+   "sha256_16": "a6a3924a6559aa57",
+   "ancoras_presentes": [
+    "767"
+   ],
+   "cobertura_ancoras": "1/17",
+   "estado_antes": "NAO_CONSULTADO",
+   "estado_agora": "MEDIDO_POR_ANCORA",
+   "veredito": "SEM_SOBREPOSICAO"
+  }
+ ],
+ "fichas_desta_frente": [
+  "00",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05"
+ ],
+ "declaracao_de_reaproveitamento": {
+  "antes_desta_rodada": "NENHUM dos 16 artefatos pre-existentes foi consultado antes da extracao das fichas 00-04. A extracao partiu das fontes primarias em disco e do repositorio apenas como destino.",
+  "nesta_rodada": "os 16 foram medidos por ancora (16/16 abertos para busca; nenhum lido integralmente)",
+  "o_que_isso_custa": "quatro conflitos e uma redundancia so apareceram agora, depois de 13 rodadas de auditoria que leram as fichas e nao o corpus pre-existente"
+ }
+}

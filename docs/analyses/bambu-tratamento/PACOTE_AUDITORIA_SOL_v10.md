@@ -12,7 +12,11 @@ versao_pacote: 10
 data: 2026-12-13
 ---
 
-# Pacote de auditoria externa — v10
+# Pacote de auditoria externa — v10 → v11
+
+> **Nota de estado, 14/12/2026.** Este arquivo nasceu como pacote da edição v10 e agora descreve a **v11**, que é a v10
+> com as correções F01–F08 do seu parecer aplicadas. O nome do arquivo não mudou para não quebrar citação, e a seção 8
+> sela o byte atual. O que mudou está na seção 10, um item por achado, com a linha do texto antes e depois.
 
 ## 1. O pedido, em uma frase por bloco
 
@@ -223,12 +227,16 @@ O gerador imprime, no rodapé do HTML, o `sha256` do markdown que o produziu —
 
 | Objeto | Bytes | SHA-256 |
 |---|---|---|
-| `estado-da-arte-tratamento-bambu.md` | 129.394 | `411f9029 7faca89f 5ad95a03 07b1b260 f2805048 31aa654f 974b827d 55da1585` |
-| `PREVIA_estado-da-arte-tratamento.html` | 155.632 | `ecce0d6a 894cb545 7dfb1783 58ebcd5b 5db361dd f1a9d27e c5c5e71c f5a4d2b0` |
+| `estado-da-arte-tratamento-bambu.md` (**v11**) | 132.812 | `7ce7db9c b9e85425 eaca861a 17387f35 aecbaa4a 5a355873 e374c717 8e48b2fd` |
+| `PREVIA_estado-da-arte-tratamento.html` (**v11**) | 159.414 | `250ac61f 7657b830 2399e56d fe7b48db 7ff77d9b 9f0413af 8ec19b5d 3cfc1c1d` |
+
+**Os hashes da v10, que você auditou, e que ficam aqui para conferência do que mudou:** peça `411f9029 7faca89f
+5ad95a03 07b1b260 f2805048 31aa654f 974b827d 55da1585` (129.394 B) e prévia `ecce0d6a 894cb545 7dfb1783 58ebcd5b
+5db361dd f1a9d27e c5c5e71c f5a4d2b0` (155.632 B). A v11 tem **+3.418 bytes** na peça e **+3.782** na prévia. A prévia foi regerada do markdown no mesmo commit, e a contagem de citações na §8 foi remedida.
 
 **Este é o byte da `main` em `9e58aab5`, não o byte do pacote anterior.** A diferença em relação a `3e64a454…` / `b88432d4…` (129.330 e 155.568 bytes) são **duas linhas de referência** da seção [12] e [38]: as fichas de Silva 2011 e de Beraldo e Matsuoka 2014 mudaram de gaveta em 12/12 e os dois links passaram a apontar para `../bambu-tratamento-sustentavel/`. Medido: fora dessas duas linhas, o diff da peça entre o commit do pacote anterior e a `main` é vazio. Se o seu parecer encontrar qualquer outra diferença, é achado.
 
-Medições do gate, no commit: **47 seções, 176 citações, 57 obras referenciadas, 15.882 palavras** (critério: tokens alfabéticos de 2+ letras, exclui código e citações curtas).
+Medições do gate na v11: **47 seções, 177 citações, 57 obras referenciadas, 16.180 palavras** (critério: tokens alfabéticos de 2+ letras, exclui código e citações curtas). Na v10 eram 176 citações e 15.882 palavras; a citação a mais é a página 7 de Matsuoka e Beraldo, que entrou separada da página 8 quando a ANOVA foi desdobrada por propriedade (F02).
 
 **Atenção ao comparar com o parecer prévio:** aqueles hashes (`2b25f147…` e `47db34d6…`) são da **v9**, que existiu por algumas horas e foi substituída. Se o seu parecer citar esses valores, ele leu a edição anterior — e a diferença entre as duas está inteira no registro `REVISAO_v10_PARTE2.md`.
 
@@ -280,3 +288,28 @@ O que **não** está no objeto desta rodada: as 53 obras anteriores a esta rodad
 3. **O que você tentou conferir e não conseguiu, com o motivo.** Este item mede o limite do material e não a sua diligência. Se a pasta do Drive não abriu, ou se um PDF não tinha a página citada, diga: isso vira a próxima ação concreta de minha parte.
 4. **Classificação por efeito** de cada achado, na régua da seção 12.
 5. **"Não encontrei defeito neste bloco" é resposta válida**, desde que diga o que examinou e como escolheu.
+
+## 10. O que mudou entre a v10 que você auditou e esta v11
+
+Oito dos nove achados foram acatados e aplicados no byte. O nono depende de confirmação do autor, e não foi
+reescrito por conta própria.
+
+| Achado | O que estava | O que ficou |
+|---|---|---|
+| **F01** espécie | "taliscas de *Bambusa vulgaris*" | "taliscas de **bambu-gigante**, designação comercial, sem identificação taxonômica declarada pelos autores" |
+| **F02** ANOVA | "separaram-se pelo solo e não pela concentração" | desdobrado por propriedade: solo separa o **MOR** (F = 42,54; p = 0,0000) e não o **Em0** (p = 0,6540); concentração separa o **Em0** (p = 0,0004) e não o **MOR** (p = 0,0894); tempo influencia as duas. Citação corrigida para **p. 7** |
+| **F03** economia | "a opção economicamente viável" | "sugestão dos autores para otimização do processo, condicionada a uma análise econômica que eles declaram necessária e não realizaram" |
+| **F04** Ferreira | "2,27 na base e 0,33 a 2,10 m", com página 18 | **notas de padrão visual** (escala 0–4), cinco posições a partir de **10 cm** da base, **30 peças de 2,20 m de oito hastes**, citação corrigida para **p. 25, fólio 17** |
+| **F05** Mwanja | "63% furam o diafragma"; "custo e acesso, e não a falta de informação" | denominador preservado: 30% e 7,4% **dos 186**; 63% **dos que preservam** (67,4%). Barreiras: custo e acesso **documentados, sem excluir outras** |
+| **F06** referências | [23] iniciais e título divergentes; [26] "Bamboo as a building material, 1994"; [38] "J. V." e título divergente; [44] "R. de S." e título divergente | [23] **C. K.** e "…in Uganda"; [26] **Jayanetti e Follett, *Bamboo in construction: an introduction*, TRADA/INBAR/DFID, 1998, ISBN 1-900510-03-0**, com a identificação declarada **externa ao objeto** e a razão de a edição de 1994 não se sustentar; [38] **J. H.** e o título do artigo; [44] **L. G. R.** e *Qualidade do tratamento preservativo de bambu (Bambusa vulgaris Schrad.)* |
+| **F07** vigência | "seguem vigentes na data"; decreto sem corte temporal | "validade até 2029 **na lista de agosto de 2024**", com a frase de que validade futura em lista histórica não comprova registro ativo; decreto delimitado a **dezembro de 2025** |
+| **F08** fluoreto | "classifica como não inerte, não como perigoso" junto da ressalva do arsênio | separado: **o resultado de fluoreto, isoladamente, não estabelece periculosidade** (solubilização, NBR 10006); a classificação **global** decorre do **arsênio**; o fluoreto no ensaio de lixiviação ficou abaixo de 150 mg/L |
+| **F09** resíduos autorais | três formulações da Parte 2 | **os três, confirmados pelo autor em 14/12**: duração total × intervalo até a inspeção (aos três anos); resina do reparo = **PU expansivo MAMONEX® RD70**, com a mesma resina na fixação e no reparo (Painel Imperveg §3.2 e §4); e a falha de 2012 = **rachadura das pontas por esforço de conexão, sem colapso** — a conexão não falhou, transferiu esforço |
+
+**O que não foi feito, e por quê:** não reabri o levantamento fotográfico, não refiz a tabela do Ibama, não ampliei o
+corpus, não criei gate novo e não toquei nas 53 referências anteriores além dos quatro itens que o parecer nomeou.
+
+**E uma correção que o parecer não pediu, mas que o próprio parecer tornou necessária:** a ficha do INBAR declara a
+identidade como pendente desde a redação. O que mudou não é o objeto — é o registro: agora a peça diz **qual** é a
+obra provável, com a fonte externa nomeada, e diz que a folha de rosto continua ausente. Pendência declarada deixou
+de ser omissão.
