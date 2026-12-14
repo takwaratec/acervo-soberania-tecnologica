@@ -103,6 +103,10 @@ Medido, não estimado: comparação dos dois textos normalizados, **limitada aos
 
 **O que isso não estabelece:** qual das duas capas é a correta, se houve dupla submissão consentida, ou quem redigiu o corpo. **Não decido isso.** É matéria do autor e, se for o caso, das instituições.
 
+**O que a leitura do `caderno-04` acrescentou (10/12/2026), e reduz o enigma sem o resolver.** O front matter daquele caderno registra uma decisão do autor de 01/08/2026: "o docente do IFB Campus Planaltina citado nos Anais como Prof. Dr. Vicente Virgolino de Souza Neto é a mesma pessoa do perfil do Acervo Vicente de Paulo Borges Virgolino da Silva", com forma canônica adotada **Vicente de Paulo Borges Virgolino da Silva**. É exatamente o nome que assina como **orientador** na capa PIBITI.
+
+Com isso, e com a divisão de coordenações declarada em 10/12/2026 (§6), as duas capas deixam de ser um enigma de autoria e passam a ser **dois enquadramentos institucionais coerentes**: a capa PIBITI traz o orientador da coordenação **institucional** do IFB; a capa ANEXO VII do PRO-GRUPOS é a via de extensão, onde a coordenação **de campo** é a do autor. Isso é coerência, não prova — e continua sem se saber quem redigiu o corpo.
+
 **Consequência editorial, e é imediata:** cada uma das duas formulações é verdadeira **só na capa a que pertence**. Citar "o relatório de Dinailza de Sousa Lima" para o texto que circula como ANEXO VII do PRO-GRUPOS, ou "o relatório técnico coordenado por Fábio Takwara" para a capa PIBITI, é atribuir a uma capa o que a outra assina. A formulação segura nomeia **documento e capa**: "o relatório técnico final do PRO-GRUPOS (ANEXO VII, 11/05/2021)" ou "o relatório PIBITI (IFB/PRPI, 2020, bolsista Dinailza de Sousa Lima)". Não é proibido nomear por capa — é proibido citar sem dizer qual capa.
 
 ---

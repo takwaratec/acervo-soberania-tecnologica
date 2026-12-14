@@ -570,15 +570,20 @@
    "id": "U38",
    "unidade": "Caderno 04 — protótipo, conformidade, normas e ensaios",
    "tipo": "sintese_curatorial",
-   "estado_acesso": "NAO_LIDO",
+   "estado_acesso": "LIDO_INTEGRAL",
    "registrado_em": "NENHUMA das fichas 00–04",
-   "permite": [],
-   "nao_permite": [
-    "nada, enquanto não lido: 48.108 bytes que tratam de normas e ensaios, exatamente o assunto de U07/U09"
+   "permite": [
+    "que a casa já publicou, em 03/08/2026, revisão normativa sobre o caminho do protótipo à conformidade, com DOI 10.5281/zenodo.21780878 (v1.4)",
+    "que não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral — declaração do próprio caderno, §14",
+    "que o repositório já praticava a distinção entre o que a evidência sustenta e o que não sustenta (§13.1 e §13.2) antes do instrumento 04 desta frente",
+    "que a forma canônica de nome do docente do IFB é Vicente de Paulo Borges Virgolino da Silva, a mesma pessoa citada nos anais como Vicente Virgolino de Souza Neto — decisão do autor de 01/08/2026"
    ],
-   "tentativa": "localizado por listagem do repositório; não aberto nesta rodada",
-   "comando_registrado": "git ls-tree -r --name-only origin/main docs/analyses/visao-do-autor/",
-   "nota": "é a lacuna mais grave do reaproveitamento: o caderno que trata de ensaios não foi lido antes de o 00 afirmar que não há laudo"
+   "nao_permite": [
+    "fornecer a evidência que falta: é revisão normativa, não relatório de ensaio; não há laudo no caderno",
+    "que o sistema híbrido esteja coberto por alguma norma — o caderno conclui o contrário",
+    "que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor"
+   ],
+   "nota": "543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. Substitui o estado NAO_LIDO anterior; a leitura não abalou nenhuma conclusão das fichas 00–05"
   },
   {
    "id": "U39",

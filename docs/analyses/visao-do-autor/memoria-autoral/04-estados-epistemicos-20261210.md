@@ -27,7 +27,7 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 42 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **16 de 42 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
@@ -91,13 +91,13 @@ frente: MTCC-MEMORIA-AUTORAL
 | U35 | Trabalhos de terceiros orientados sem coautoria — Melo (XI … | `pesquisa_academica_colaborativa` | **NAO_LIDO** | 03 §7 |
 | U36 | 'Roteiro de Ensaios Validação TTR' — plano de validação lab… | `hipotese_autoral` | **LIDO_PARCIAL** | NENHUMA das fichas 00–03 |
 | U37 | Anais da pesquisa 2018–2024 — 'anais-da-pesquisa-2018-2024.md' | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
-| U38 | Caderno 04 — protótipo, conformidade, normas e ensaios | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
+| U38 | Caderno 04 — protótipo, conformidade, normas e ensaios | `sintese_curatorial` | **LIDO_INTEGRAL** | NENHUMA das fichas 00–04 |
 | U39 | '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — m… | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
 | U40 | '03_MATRIZ_POR_EIXO.md' — catálogo BAMBUSC | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
 | U41 | 'matriz-entidades-relacoes-r1.md' — governança | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
 | U42 | 'index.md' — índice de visao-do-autor | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
 
-Totais por estado: LIDO_INTEGRAL **14** · LIDO_PARCIAL **11** · NAO_LIDO **5** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **42**.
+Totais por estado: LIDO_INTEGRAL **15** · LIDO_PARCIAL **11** · NAO_LIDO **4** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **42**.
 
 ## 4. Ficha por unidade
 
@@ -447,13 +447,16 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 
 ### U38 — Caderno 04 — protótipo, conformidade, normas e ensaios
 
-**Tipo:** `sintese_curatorial` · **Estado:** `NAO_LIDO` · **Registrado em:** NENHUMA das fichas 00–04
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** NENHUMA das fichas 00–04
 
-- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
-- **Não permite:** nada, enquanto não lido: 48.108 bytes que tratam de normas e ensaios, exatamente o assunto de U07/U09
-- **Tentativa:** localizado por listagem do repositório; não aberto nesta rodada
-- **Comando registrado:** `git ls-tree -r --name-only origin/main docs/analyses/visao-do-autor/`
-- **Nota:** é a lacuna mais grave do reaproveitamento: o caderno que trata de ensaios não foi lido antes de o 00 afirmar que não há laudo
+- **Permite afirmar:** que a casa já publicou, em 03/08/2026, revisão normativa sobre o caminho do protótipo à conformidade, com DOI 10.5281/zenodo.21780878 (v1.4)
+- **Permite afirmar:** que não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral — declaração do próprio caderno, §14
+- **Permite afirmar:** que o repositório já praticava a distinção entre o que a evidência sustenta e o que não sustenta (§13.1 e §13.2) antes do instrumento 04 desta frente
+- **Permite afirmar:** que a forma canônica de nome do docente do IFB é Vicente de Paulo Borges Virgolino da Silva, a mesma pessoa citada nos anais como Vicente Virgolino de Souza Neto — decisão do autor de 01/08/2026
+- **Não permite:** fornecer a evidência que falta: é revisão normativa, não relatório de ensaio; não há laudo no caderno
+- **Não permite:** que o sistema híbrido esteja coberto por alguma norma — o caderno conclui o contrário
+- **Não permite:** que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor
+- **Nota:** 543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. Substitui o estado NAO_LIDO anterior; a leitura não abalou nenhuma conclusão das fichas 00–05
 
 ### U39 — '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — matriz do eixo bambu
 
@@ -493,7 +496,7 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 17 de 42 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U38, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 16 de 42 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 
