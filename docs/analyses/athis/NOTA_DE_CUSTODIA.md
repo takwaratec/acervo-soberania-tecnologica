@@ -14,7 +14,7 @@ Esta nota responde a uma pergunta só, e ela já apareceu em três versões erra
 
 ## O que o texto cita
 
-O texto publicado faz vinte e sete referências distintas, sendo vinte e seis trabalhos e uma fonte legal, a Lei 11.888 de 2008. Elas aparecem em cento e cinquenta grupos de citação entre parênteses e em cento e cinquenta e uma ocorrências autor-ano, porque uma das chamadas reúne dois trabalhos no mesmo parêntese. O texto tem dezesseis seções de segundo nível.
+O texto publicado faz vinte e sete referências distintas, sendo vinte e seis trabalhos e uma fonte legal, a Lei 11.888 de 2008. Elas aparecem em cento e cinquenta grupos de citação entre parênteses e em cento e cinquenta e duas ocorrências autor-ano, porque duas das chamadas reúnem dois trabalhos no mesmo parêntese. O texto tem dezesseis seções de segundo nível.
 
 ## O que a gaveta guarda
 
@@ -30,7 +30,7 @@ Cinco desses pares não eram duas edições do mesmo trabalho. Em cada um, um do
 
 Os objetos corrigidos são a dissertação de Kurt Bergan sobre o Conjunto Pedro I, de 2005, o texto de Rute Imanishi Rodrigues sobre cidadania e habitação social, a pesquisa de satisfação dos beneficiários do programa federal, a monografia de João Batista Mendes da Silva Júnior sobre os Cariris Velhos, de 2023, e a dissertação de Ricardo Arendt Stiebler Couto sobre ferramentas de geoprocessamento para o gerenciamento de bens patrimoniais e prediais, de 2012.
 
-Nome distinto não é obra distinta. Que os cento e dezesseis objetos tenham agora cento e dezesseis nomes prova que nenhum arquivo carrega o nome de outro. Não prova que sejam cento e dezesseis trabalhos bibliográficos diferentes, porque dois arquivos podem ter nomes distintos para a mesma obra, e essa conferência não foi feita objeto por objeto.
+Nome distinto não é obra distinta. Que os cento e dezesseis objetos tenham agora cento e dezesseis nomes confirma que os nomes de arquivo deixaram de se repetir, e nada além disso. Não prova que sejam cento e dezesseis trabalhos bibliográficos diferentes, porque dois arquivos podem ter nomes distintos para a mesma obra, e essa conferência não foi feita objeto por objeto.
 
 ## O que esta nota não faz
 

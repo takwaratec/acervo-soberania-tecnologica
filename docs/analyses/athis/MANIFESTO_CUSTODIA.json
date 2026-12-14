@@ -17,13 +17,13 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 53791,
-   "sha256": "0b18e1dcdb89d1863e754540bf117ddc990fa990b3ac759227cb728c2369b2d8"
+   "bytes": 53896,
+   "sha256": "d7a0b646076cbb61947bb5fdce2c3a15995625bbc1ff587e694976deb450851d"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "e89c996d2839d5c5023d624a7069a8c774fc37389cb78b616d42e76234d12d0b",
-   "bytes": 87403,
+   "sha256": "a5582f8ed0414e7c8cc733e4c78a7a18395cc7d3d322715637e9ddf0f88b1beb",
+   "bytes": 87483,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
    "nota": "edicao de fechamento da segunda leitura, com os dez itens acatados",
@@ -47,6 +47,12 @@
     "data": "2026-12-14",
     "bytes": 87354,
     "sha256": "7893bda91554e19f",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 87403,
+    "sha256": "e89c996d2839d5c5023d624a7069a8c774fc37389cb78b616d42e76234d12d0b",
     "estado": "substituida"
    }
   ]

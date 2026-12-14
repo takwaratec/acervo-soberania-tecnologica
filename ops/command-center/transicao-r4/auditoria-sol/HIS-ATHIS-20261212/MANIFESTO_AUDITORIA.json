@@ -28,22 +28,22 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 53791,
-   "sha256": "0b18e1dcdb89d1863e754540bf117ddc990fa990b3ac759227cb728c2369b2d8",
+   "bytes": 53896,
+   "sha256": "d7a0b646076cbb61947bb5fdce2c3a15995625bbc1ff587e694976deb450851d",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 39356,
-   "sha256": "11c4cbff643f6b237d934295158b1e40340cc4b7395c5c1d0cec1d2ceae94ce7",
+   "bytes": 39523,
+   "sha256": "d8344815adc4bde82f12f7e84e0a35323b633e012c861bee919c97e395ddb692",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
-   "bytes": 3352,
-   "sha256": "7524cce728ffbef2bf79d54ebc59dfad23fd03cc337760ea1dba1322484d3003",
+   "bytes": 3382,
+   "sha256": "b843c6ceabe113945e8cde38fc0f890751b81daef8363b5531c09bae6d8d7337",
    "metodo": "git_show_no_commit",
    "papel": "aritmética 53/116/111"
   },
@@ -87,8 +87,8 @@
   },
   "pdf_da_peca": {
    "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
-   "bytes": 87403,
-   "sha256": "e89c996d2839d5c5023d624a7069a8c774fc37389cb78b616d42e76234d12d0b",
+   "bytes": 87483,
+   "sha256": "a5582f8ed0414e7c8cc733e4c78a7a18395cc7d3d322715637e9ddf0f88b1beb",
    "paginas": 15,
    "nota": "edicao revisada. A edicao anterior, de 79370 bytes e sha 7fa6, fica no bloco edicoes_anteriores do manifesto de custodia"
   },
@@ -349,6 +349,17 @@
    ],
    "recusados": [],
    "o_que_ele_confirmou": "contagem direta confere. 16 secoes, 150 grupos, 151 ocorrencias, 27 referencias"
+  },
+  "terceira_leitura": {
+   "parecer": "SOL, encerramento de 14/12/2026, APROVADO_COM_RESSALVAS, zero bloqueantes",
+   "o_que_esta_edicao_faz": "aplica as tres ressalvas residuais em manutencao editorial, como o proprio parecer autorizou",
+   "itens": [
+    "a remuneracao de Bastos passa a carga horaria contratada, nao pagamento por hora",
+    "a conclusao deixa de ligar a atuacao da assistencia a etapa de menor pontuacao e passa a citar a abrangencia da lei",
+    "a nota de custodia deixa de afirmar que a unicidade dos nomes prova identidade bibliografica",
+    "as referencias administrativas foram realinhadas ao PDF desta edicao"
+   ],
+   "o_que_nao_muda": "a tese, o recorte, a edicao de leitura e nenhuma das 24 mais 10 correcoes anteriores"
   }
  },
  "versao_dos_aparatos": {
@@ -360,13 +371,14 @@
  "contagens_da_edicao_revisada": {
   "secoes": 16,
   "grupos_de_citacao": 150,
-  "ocorrencias_autor_ano": 151,
+  "ocorrencias_autor_ano": 152,
   "referencias_distintas": 27,
   "trabalhos": 26,
   "fontes_normativas": 1,
   "objetos_custodiados": 116,
   "nomes_distintos": 116,
   "medido_em": "2026-12-14, por contagem direta no texto publicado",
-  "nota": "a edicao lida pela auditoria em 13/12 tinha 147 grupos e 148 ocorrencias. Esta tem 150 e 151 porque o fechamento de 14/12 acrescentou tres chamadas, uma em cada conserto dos furos R2-03, R2-06 e R2-07"
+  "nota": "a edicao lida pela auditoria em 13/12 tinha 147 grupos e 148 ocorrencias. Esta tem 150 e 151 porque o fechamento de 14/12 acrescentou tres chamadas, uma em cada conserto dos furos R2-03, R2-06 e R2-07",
+  "duas_chamadas_com_dois_trabalhos": true
  }
 }
