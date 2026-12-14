@@ -27,8 +27,9 @@ Química, Akzo Nobel — ambos brasileiros) e **princípio ativo** (IPBC, 0,25% 
 vem a molécula" não aparecia em nenhum dos documentos do formulador: a FISPQ da Montana a esconde em quatro
 compartimentos sem CAS, e a FDS da Akzo nomeia o IPBC mas não diz quem o produz.
 
-**A pergunta tem resposta, e ela não está no Brasil.** Está em três documentos de outra jurisdição, e é aí que a
-cadeia fecha.
+**A pergunta tem resposta documentada — e ela se refere ao ativo dos dossiês regulatórios, não ao lote que está na
+embalagem.** Ela aparece em documentos de outra jurisdição, e é aí que a cadeia do **dossiê** fecha. A pergunta pelo
+**lote brasileiro** continua sem resposta, e este texto não a preenche por analogia.
 
 ## 2. Camada 3 — o fabricante do ativo, com nome, endereço e planta
 
@@ -43,18 +44,20 @@ O documento é um **Resumo das Características do Produto (SPC)** de um biocida
 | **Endereço do fabricante** | **Uiverlaan 12E, 3145 XN Maassluis, Países Baixos** |
 | **Local dos sítios de fabricação** | **One Avenue L, Newark, NJ 07105 — Estados Unidos** |
 
-**A camada 3 fecha com planta nomeada:** a molécula que protege o verniz comprado em São Paulo é fabricada em
-**Newark, New Jersey**. Não é inferência por nome parecido; é o campo 1.5 de um SPC que a autoridade belga publica
-como parte da autorização do produto.
+**A camada 3 fecha com planta nomeada — para o ativo do dossiê europeu.** O IPBC que aquele biocida usa é
+fabricado em **Newark, New Jersey**. É o campo 1.5 de um SPC, não inferência por nome parecido.
 
-**Confirmação cruzada, em outra jurisdição:** a **Decisão de Execução (UE) 2023/1041**, de 24/05/2023, concede
-autorização de união a **TROY CHEMICAL COMPANY BV** para um produto biocida (TWP 094), com número EU-0028968-0000. A
-mesma entidade, agora como titular de autorização — não só como fabricante do ativo.
+**O que esse documento NÃO prova, e a distinção é a mais importante deste texto:** ele identifica o fabricante do
+IPBC **naquele dossiê**. Ele **não** identifica a origem dos lotes de IPBC usados nos produtos brasileiros — nem a
+FISPQ da Montana, nem a FDS da Akzo Nobel declaram quem fornece o ativo que entra na fórmula vendida aqui. A cadeia
+do produto brasileiro, portanto, fecha até o formulador; **acima dele, o fornecedor do lote não está documentado**, e
+o que se pode afirmar é que existe um fabricante identificado em dossiê regulatório, não que seja o desta embalagem.
 
-**E o estado atual da empresa:** a página de produto da Troy declara "Copyright © 2026 **Arxada**" e vende o IPBC
-como **TroyGuard™ IP99**, "high concentration solid form of IPBC", com **EPA Registration Number 5383-50**. Troy
-passou a ser "Troy, an Arxada Company" — a fusão anunciada em novembro de 2021 e concluída em janeiro de 2022. **A
-cadeia não muda de dono da molécula; muda de razão social no topo.**
+**Estado atual da empresa, no que a página dela declara:** o IPBC é vendido como **TroyGuard™ IP99**, "high
+concentration solid form of IPBC", com **EPA Registration Number 5383-50**, e o rodapé traz "Copyright © 2026
+**Arxada**". **Não afirmo data nem efeito de fusão ou incorporação** — a relação entre Troy e Arxada está declarada no
+próprio rodapé da página, e é só isso que este texto usa. Quem assina o dossiê europeu é a Troy Chemical Company BV;
+quem opera a marca hoje, segundo a página, é Arxada. A distinção entre as duas coisas fica escrita, não resolvida.
 
 ## 3. Camada 4 — a patente, e o que ela já não protege
 
@@ -67,25 +70,30 @@ cadeia não muda de dono da molécula; muda de razão social no topo.**
 | **Concessão** | **02/12/1975** |
 | **Situação registrada** | **Expired – Lifetime** |
 
-**A molécula está fora de patente há mais de três décadas.** Com o prazo então vigente — dezessete anos da
-concessão —, a proteção terminaria em **dezembro de 1992**. O que a Troy detém hoje não é monopólio de patente:
-é **dossiê regulatório** — o pacote de estudos que sustenta a aprovação do IPBC como substância ativa biocida, e a
-autorização de produto que dele depende.
+**A patente está expirada**, e isso é o que o registro do Google Patents declara — status **"Expired – Lifetime"**,
+sem informar a data em que expirou. **Não calculo essa data aqui:** o prazo aplicável depende da legislação
+americana vigente à época e não foi verificado nesta rodada. O que se pode afirmar sem cálculo é que a patente de
+1975 não está em vigor, e que a posição atual da empresa, se existe, não se apoia nela.
 
 ## 4. O que isso muda na tese de dependência — e é o ponto do documento
 
 A hipótese que motivou esta rodada era: *"muitos desses componentes têm proibição no país que desenvolveu a patente
-ou o processo"*. **Para o IPBC, a hipótese não se confirma — e o contrário é que é verdadeiro.** Não há proibição no
-país de origem: há **aprovação**, renovada e em vigor, para uso em proteção da madeira. O que existe é outra coisa, e
-é mais interessante:
+ou o processo"*. **Para o IPBC, a hipótese não se confirma** — ao menos não pelo que os documentos mostram. Não localizei proibição
+do IPBC para proteção da madeira na União Europeia; o que existe é **aprovação em vigor, com prazo prorrogado até
+31/12/2027, e renovação pendente** — que é coisa diferente de "renovada". O que aparece no lugar da proibição é
+outra coisa, e é mais interessante:
 
-1. **O formulador é brasileiro; o ativo não é.** Montana e Akzo Nobel formulam em São Paulo, Mauá e Recife; a molécula
-   vem de Newark. **O valor agregado brasileiro está na mistura, não na química.**
-2. **A patente caiu, o dossiê não.** Qualquer um pode, em tese, sintetizar IPBC; poucos podem sustentar o dossiê de
-   aprovação. **A barreira é regulatória, não jurídica** — e é isso que se deve medir, não "royalty de patente".
-3. **As duas marcas líderes dependem do mesmo fornecedor.** Não porque combinaram, mas porque o ativo é um só e o
-   fabricante registrado é um só. **A concorrência entre Osmocolor e Cetol é de formulação; a montante, não há
-   concorrência documentada.**
+1. **O formulador está documentado no Brasil; a síntese, não.** Montana e Akzo Nobel declaram planta e endereço em
+   São Paulo, Mauá e Recife, e o produto é formulado ali. **Nenhum dos dois documentos declara onde o princípio ativo é
+   sintetizado**, e é por isso que a camada 3 do lote brasileiro fica aberta. **O que se pode afirmar é que a mistura
+   está documentada no Brasil; a síntese não está documentada em lugar nenhum do material do formulador.**
+2. **A patente expirou; o que resta é processo regulatório — e isso é hipótese de trabalho, não conclusão.** Os
+   documentos mostram uma aprovação europeia em vigor, uma renovação pendente e um pedido formulado por uma empresa
+   específica. **Não medem quantos atores poderiam sustentar dossiê equivalente nem quanto isso custaria** — e sem
+   essa medida não se pode chamar a barreira de regulatória. Fica como pergunta a investigar, não como achado.
+3. **As duas marcas declaram o mesmo ativo.** Se o fornecedor do lote é o mesmo, **não está documentado** — e é
+   exatamente o elo que falta. O que se pode dizer é que a concorrência entre Osmocolor e Cetol, no que os documentos
+   mostram, se dá em veículo e conservante, não em princípio ativo.
 
 **O que este documento NÃO autoriza dizer:** que a Troy seja a **única** produtora mundial de IPBC. Não é o que os
 documentos mostram — eles mostram **quem é o fabricante registrado da substância ativa** nos dossiês europeus. Há
@@ -127,15 +135,15 @@ Duas fontes oficiais brasileiras descrevem o mesmo ativo com escopos que **não 
 
 | Documento | Escopo que declara |
 |---|---|
-| **Monografia Anvisa I23** | uso **exclusivo** em dormentes, postes, cruzetas, mourões, esteios e vigas — madeira estrutural, tipicamente em contato com solo |
+| **Monografia Anvisa I23** | uso **exclusivo** em "dormentes, postes, cruzetas, mourões para cercas rurais, esteios e vigas" — a lista é a do texto, e **não a qualifico** como estrutural nem como de contato com solo, porque o documento não o faz |
 | **Certificado IBAMA 0186** (produto Osmocolor Stain) | "controle preventivo de fungos em estruturas de madeira que ficarão **fora do contato com o solo** e alimentos" |
 | **FISPQ / rótulo do produto** | "stain preservativo […] para aplicação em madeira **uso externo e interno**", com versões para *deck* |
 
 **Não afirmo irregularidade, e a diferença pode ter explicação administrativa legítima** — inclusive o fato de a
 monografia ser de 2023 e o registro de 2021, anterior a ela. O que afirmo é o que está escrito: **o escopo do ativo e
 o escopo do produto registrado não são o mesmo texto**, e nenhum dos dois documentos explica o outro. Quem aplica
-verniz com IPBC em deck de bambu está usando uma molécula cujo uso autorizado no Brasil é descrito como exclusivo
-para madeira estrutural pesada.
+verniz com IPBC em deck de bambu está usando uma molécula cujo uso autorizado no Brasil está descrito por uma lista
+de peças — dormentes, postes, cruzetas, mourões, esteios e vigas — que não inclui acabamento de superfície.
 
 **É a pergunta que fica, e ela é de quem regula, não de quem escreve este apêndice.**
 

@@ -23,7 +23,7 @@ declaracao_ia: "ficha redigida com assistência de IA a partir do certificado do
 
 | Campo | Dado |
 |---|---|
-| **Produto** | OSMOCOLOR STAIN (família Osmocolor Base Solvente; 14 versões de cor na FISPQ) |
+| **Produto** | OSMOCOLOR STAIN (família Osmocolor Base Solvente; 13 versões de cor listadas na FISPQ) |
 | **Registrante / formulador / importador** | **MONTANA QUÍMICA LTDA** — CNPJ 60.884.459/0001-27 |
 | **Endereço** | Rua Ptolomeu, 674 — São Paulo/SP, CEP 04.762-040 |
 | **País de formulação** | **Brasil** |
@@ -53,10 +53,11 @@ carrega as duas.
 | **FISPQ**, §3 | Aguarrás 30–50% (CAS 64742-47-8); resina alquídica 30–45%; óleo de linhaça polimerizado 1–10% (CAS 67746-08-1); pastas de óxido de ferro; e **"Ingrediente 1", "Ingrediente 2", "Ingrediente 3", "Ingrediente 4"**, todos com **CAS "ND"** e concentrações entre ≤2,0% e ≤4,0% |
 | **Certificado do IBAMA** | **IPBC — 3-iodo-2-propinil-butil-carbamato**, grupo químico **carbamato**, classe **fungicida**, **0,25%** |
 
-**A FISPQ esconde o biocida em quatro compartimentos sem identificação; o registro federal o nomeia.** Não é
-irregularidade — é a regra de confidencialidade de formulação. Mas é o achado de método desta frente: **a cadeia de
-prova do princípio ativo não passa pelo rótulo nem pela ficha de segurança; passa pelo registro.** Quem quiser saber
-o que há dentro do produto que aplica precisa do ato administrativo, não da embalagem.
+**A FISPQ esconde o biocida em quatro compartimentos sem identificação; o registro federal o nomeia.** O
+documento da FISPQ traz quatro "Ingrediente N" com CAS "ND" — **o que isso significa é o que se pode afirmar**; que a
+razão seja "confidencialidade de formulação" é a explicação usual, e este texto a registra **como explicação usual,
+não como fato lido em documento**. O achado de método não depende dela: **a cadeia de prova do princípio ativo não
+passa pelo rótulo nem pela ficha de segurança; passa pelo registro.**
 
 ## 4. Classificação declarada
 
