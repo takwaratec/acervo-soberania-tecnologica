@@ -28,15 +28,15 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 53719,
-   "sha256": "3f585a8ad98e7c7622d1a0d2c930dce019a668d5f6b1e43d8ce14f0b6ebf3c7d",
+   "bytes": 53791,
+   "sha256": "0b18e1dcdb89d1863e754540bf117ddc990fa990b3ac759227cb728c2369b2d8",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 39090,
-   "sha256": "38b01e143a09b1cfa18c9704f833f1b97944620ce046db999aab15660f465d78",
+   "bytes": 39356,
+   "sha256": "11c4cbff643f6b237d934295158b1e40340cc4b7395c5c1d0cec1d2ceae94ce7",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
@@ -87,8 +87,8 @@
   },
   "pdf_da_peca": {
    "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
-   "bytes": 87354,
-   "sha256": "7893bda91554e19f85ed2371fdfb75b7515d4073afb89b0a279212caa20aa532",
+   "bytes": 87403,
+   "sha256": "e89c996d2839d5c5023d624a7069a8c774fc37389cb78b616d42e76234d12d0b",
    "paginas": 15,
    "nota": "edicao revisada. A edicao anterior, de 79370 bytes e sha 7fa6, fica no bloco edicoes_anteriores do manifesto de custodia"
   },
@@ -335,10 +335,20 @@
     },
     {
      "item": "R2-10",
-     "tratamento": "a referencia ativa ao PDF no manifesto passa a 86378 bytes e sha 8b8cb966, com a edicao anterior preservada como historica na custodia"
+     "tratamento": "a referencia ativa ao PDF passa a 87403 bytes e sha e89c996d2839d5c5, com as edicoes de 86378 e 87354 bytes preservadas como anteriores na custodia"
     }
    ],
    "divergencia_de_contagem": "o parecer mediu 147 grupos e 148 ocorrencias no commit que leu. Esta edicao mede 150 e 151, porque os consertos R2-03, R2-06 e R2-07 acrescentaram uma chamada cada. O numero do parecer nao estava errado, e estava certo para o commit dele"
+  },
+  "parecer_do_teco_r2": {
+   "veredito": "REPROVADO com tres apontamentos de propagacao",
+   "acatados": [
+    "R2-06 passa a nomear a acao federal de 2007 a 2011 tambem na conclusao",
+    "o mapa do item R2-10 foi alinhado ao campo ativo do manifesto",
+    "o campo legado texto_cita: 23 foi removido do manifesto de custodia"
+   ],
+   "recusados": [],
+   "o_que_ele_confirmou": "contagem direta confere. 16 secoes, 150 grupos, 151 ocorrencias, 27 referencias"
   }
  },
  "versao_dos_aparatos": {

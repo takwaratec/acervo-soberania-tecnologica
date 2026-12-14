@@ -17,13 +17,13 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 53719,
-   "sha256": "3f585a8ad98e7c7622d1a0d2c930dce019a668d5f6b1e43d8ce14f0b6ebf3c7d"
+   "bytes": 53791,
+   "sha256": "0b18e1dcdb89d1863e754540bf117ddc990fa990b3ac759227cb728c2369b2d8"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "7893bda91554e19f85ed2371fdfb75b7515d4073afb89b0a279212caa20aa532",
-   "bytes": 87354,
+   "sha256": "e89c996d2839d5c5023d624a7069a8c774fc37389cb78b616d42e76234d12d0b",
+   "bytes": 87403,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
    "nota": "edicao de fechamento da segunda leitura, com os dez itens acatados",
@@ -41,6 +41,12 @@
     "data": "2026-12-13",
     "bytes": 86378,
     "sha256": "8b8cb9664698ae0af7da8efb432a61a964af16e4eba6908a2098c5e9b4ae6a29",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 87354,
+    "sha256": "7893bda91554e19f",
     "estado": "substituida"
    }
   ]
@@ -876,7 +882,6 @@
   }
  ],
  "reconciliacao": {
-  "texto_cita": 23,
   "objetos_custodiados": 116,
   "nomes_distintos": 116,
   "mesmo_trabalho_em_arquivos_diferentes": {},
@@ -884,7 +889,8 @@
   "nota": "governanca/athis/NOTA_DE_CUSTODIA.md explica os tres numeros para leitor externo.",
   "referencias_no_texto": 27,
   "trabalhos_citados": 26,
-  "fontes_normativas_citadas": 1
+  "fontes_normativas_citadas": 1,
+  "nota_de_campo_legado": "o campo texto_cita, que declarava 23, foi removido em 2026-12-14. Ele media a versao anterior do texto e contradizia referencias_no_texto"
  },
  "identidades_corrigidas": {
   "quando": "2026-12-13",
