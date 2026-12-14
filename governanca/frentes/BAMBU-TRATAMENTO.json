@@ -78,10 +78,10 @@
   ],
   "no_drive": {
    "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
-   "objetos": 72,
-   "bytes": 164894930,
-   "sha_conferido_por": "BAMBU-TRATAMENTO_20261214",
-   "nota": "62 objetos (53 PDFs) + 10 objetos da emenda de acabamentos = 72 objetos e 59 PDFs fisicos, 164.894.930 bytes. A composicao da pasta, depois da conferencia independente do parecer do Sol: 52 PDFs do inventario original + 6 objetos da emenda de cadeia e risco + 4 arquivos de controle + 10 objetos da emenda de acabamentos. O 53o PDF fisico e o relatorio do CSB, que pertence a emenda e nao deve ser somado duas vezes.",
+   "objetos": 77,
+   "bytes": 165385478,
+   "sha_conferido_por": "BAMBU-TRATAMENTO_20261214_B",
+   "nota": "77 objetos e 62 PDFs fisicos, 165.385.478 bytes. Composicao: 52 PDFs do inventario original + 6 objetos da emenda de cadeia e risco + 4 arquivos de controle + 10 objetos da emenda de acabamentos + 5 objetos da emenda de camada 3/4. O 53o PDF fisico e o relatorio do CSB, que pertence a emenda e nao se soma duas vezes.",
    "emenda_20261213": {
     "o_que": "custodia das fontes abertas citadas no APENDICE_CADEIA_E_RISCO_20261213",
     "objetos_novos": 6,
@@ -130,6 +130,22 @@
      "EUR-Lex 2004/42/CE": "site nao respondeu a extracao nesta rodada"
     },
     "registro_de_busca": "REGISTRO_DE_BUSCA_20261214.json (local, na pasta de custodia)"
+   },
+   "emenda_20261214_camada3": {
+    "o_que": "quem fabrica o IPBC e quem detem a patente, para o CAMADA3_CAMADA4_IPBC_20261214",
+    "objetos_novos": 5,
+    "nomes": [
+     "2038_anvisa-monografia-i23-ipbc.pdf",
+     "2039_be-spc-tp08-ipbc-20231003.pdf",
+     "2040_boe-doue-l-2026-80747.html",
+     "2041_us3923870-patente-ipbc.html",
+     "2042_troy-ipbc-troyguard-ip99.html"
+    ],
+    "round_trip": "5/5 sha256 conferidos apos baixar de volta",
+    "nao_custodiados": {
+     "SPC ECHA PT8": "bloqueio anti-bot no binario; a mesma informacao esta no SPC belga custodiado",
+     "parecer ECHA/BPC/459/2025": "nao obtido"
+    }
    }
   },
   "duplicata_declarada": {
