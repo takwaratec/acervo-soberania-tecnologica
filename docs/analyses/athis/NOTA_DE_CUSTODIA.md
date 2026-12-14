@@ -14,7 +14,7 @@ Esta nota responde a uma pergunta só, e ela já apareceu em três versões erra
 
 ## O que o texto cita
 
-O texto publicado faz vinte e sete referências distintas, sendo vinte e seis trabalhos e uma fonte legal, a Lei 11.888 de 2008. Elas aparecem em cento e cinquenta grupos de citação entre parênteses e em cento e cinquenta e duas ocorrências autor-ano, porque duas das chamadas reúnem dois trabalhos no mesmo parêntese. O texto tem dezesseis seções de segundo nível.
+O texto publicado faz vinte e sete referências distintas, sendo vinte e seis trabalhos e uma fonte legal, a Lei 11.888 de 2008. Elas aparecem em cento e cinquenta grupos de citação entre parênteses e em cento e cinquenta e uma ocorrências autor-ano, porque uma das chamadas reúne dois trabalhos no mesmo parêntese. O texto tem dezesseis seções de segundo nível.
 
 ## O que a gaveta guarda
 
