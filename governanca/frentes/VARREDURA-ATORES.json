@@ -1,9 +1,7 @@
 {
  "front": "VARREDURA-ATORES",
  "repo": "takwaratec/acervo-soberania-tecnologica",
- "write_scope": [
-  "docs/analyses/mercado-e-atores"
- ],
+ "write_scope": [],
  "nome_humano": "Varredura de atores do bambu — empreendimentos, instituições e alcance por estado",
  "aberta_por": "FABIO_SOBERANO",
  "aberta_em": "2026-12-13T00:00:00Z",
@@ -14,8 +12,23 @@
   "VARREDURA-ATORES": "levanta e conta atores concretos em 2026, por estado, a partir de fonte aberta (redes, sites, CNPJ por nome)"
  },
  "origem": "ATO_DA_REGENCIA_2026-12-13_VARREDURA",
- "estado": "ABERTA",
+ "estado": "ABSORVIDA",
  "nao_e_map": true,
  "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
- "pendencia_declarada": "docs/analyses/mercado-e-atores ainda NAO existe na main: a frente MERCADO-E-ATORES esta proposta e a gaveta tem 8 documentos prontos fora do acervo. VARREDURA-ATORES escreve no mesmo endereco e so pode publicar depois dela."
+ "pendencia_declarada": "docs/analyses/mercado-e-atores ainda NAO existe na main: a frente MERCADO-E-ATORES esta proposta e a gaveta tem 8 documentos prontos fora do acervo. VARREDURA-ATORES escreve no mesmo endereco e so pode publicar depois dela.",
+ "absorvida_por": "MERCADO-E-ATORES",
+ "absorvida_em": "2026-12-14",
+ "motivo": "A gaveta docs/analyses/mercado-e-atores tem um dono so: a varredura de atores e a segunda etapa da mesma gaveta, sob o escopo da frente MERCADO-E-ATORES. Escopo zerado: frente absorvida nao escreve.",
+ "nota_de_absorcao": "Ato do soberano de 2026-12-14 ('prossiga com a emenda dos atores'), em resposta ao FAIL A9.2 do CI da PR #290: as duas frentes declaravam write_scope identico (docs/analyses/mercado-e-atores) e o gate de 2026-12-12 passou a tratar escopo igual como recusa. A divisao de trabalho registrada na abertura das duas continua valendo como ETAPA, nao como dois donos: MERCADO-E-ATORES mede o mercado (comercio exterior em valor, panorama de 2019, fabricas de celulose, raio-x das entidades) e publica a gaveta; a varredura levanta e conta atores concretos de 2026 por estado, em fonte aberta, e escreve na mesma gaveta sob o escopo de MERCADO-E-ATORES. Este arquivo NAO e apagado: registro historico permanece, e a auditoria seguinte precisa ver que ja existiram duas frentes sobre a mesma gaveta.",
+ "historico_write_scope": [
+  {
+   "em": "2026-12-14T00:00:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "docs/analyses/mercado-e-atores"
+   ],
+   "escopo_novo": [],
+   "motivo": "frente ABSORVIDA por MERCADO-E-ATORES (emenda de 2026-12-14, ato do soberano em resposta ao FAIL A9.2 da PR #290). Escopo zerado: frente absorvida nao escreve, e a gaveta fica com um dono so — o gate le o registro, nao o historico."
+  }
+ ]
 }
