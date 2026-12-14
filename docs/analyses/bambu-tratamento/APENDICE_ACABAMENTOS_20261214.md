@@ -40,10 +40,17 @@ Quatro camadas, e cada uma responde a uma pergunta diferente:
 | **3. Fabricante do princípio ativo** | quem sintetiza a molécula | **não identificado** | **não identificado** | **não se aplica na ficha técnica** (composição não declarada) |
 | **4. Titular da patente** | quem detém o direito sobre a molécula | **não identificado** | **não identificado** | **não identificado** |
 
-**Três de quatro fechadas para Osmocolor e Cetol; duas de quatro para Sayermar.** A camada 3 é a que interessa à
+**Três de quatro fechadas para Osmocolor e Cetol; duas de quatro para Sayermar.** As camadas 3 e 4 do IPBC estão abertas em documento próprio — `CAMADA3_CAMADA4_IPBC_20261214.md` —, e o resultado delas está na seção 2.1 abaixo. A camada 3 é a que interessa à
 pergunta de dependência, e é exatamente a que nenhum dos documentos desta rodada responde. Não a preencho por
 analogia: IPBC é molécula antiga, com produtores em vários países, e escolher um deles sem documento seria inventar a
 cadeia que o apêndice existe para medir.
+
+### 2.1 O que a camada 3 achou, em uma linha
+
+O IPBC é fabricado pela **Troy Chemical Company BV** (Maassluis, Países Baixos), com sítio de produção em **Newark,
+New Jersey**, e a patente da molécula — **US 3.923.870**, de 1975, titular Troy Chemical Corp — **expirou em 1992**.
+Ou seja: o formulador é brasileiro, o ativo é americano, e o que ainda segura a posição não é patente — é **dossiê
+regulatório**. O detalhamento, com os atos europeus e a monografia da Anvisa, está no documento próprio.
 
 **Onde a camada 3 aparece parcialmente — e por que isso importa.** O certificado do IBAMA nomeia o **princípio
 ativo** (IPBC) e o **formulador** (Montana), mas não o sintetizador. A FISPQ do Osmocolor esconde o biocida atrás de
