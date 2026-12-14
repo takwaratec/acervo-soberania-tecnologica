@@ -49,8 +49,9 @@ só. **Não existe número oficial de empresas de bambu no Brasil, e essa é a r
 **Três divergências medidas de uma vez:**
 
 1. **O CNAE da BambuSC e o da BambuBR não são o mesmo**, e **nenhum dos dois é de bambu** — uma é *defesa de direitos*, a outra é *pesquisa*.
-2. **O e-mail de contato registrado no IPEA para a BambuSC é pessoal** (`HJKLEINE@PEDRAROSETTA.COM.BR`), não institucional — embora o site publique
-   `associacaobambusc@gmail.com`. **A entidade se cadastrou com dado de pessoa.**
+2. **O e-mail de contato registrado no IPEA para a BambuSC não é institucional** — o endereço está em domínio de empresa privada e fica fora desta peça,
+   enquanto o site da associação publica `associacaobambusc@gmail.com`. **A entidade se cadastrou com endereço de terceiro, não com canal próprio.**
+   Qual seja o vínculo entre esse endereço e a diretoria, a base pública não diz, e a peça não afirma.
 3. **A RBB não aparece no Mapa das OSC.** Declara-se "organização acadêmica" — **e instituição acadêmica não é OSC para o IPEA**. Ou não tem CNPJ de
    associação, ou não se declarou. **Não consegui provar qual dos dois.**
 
