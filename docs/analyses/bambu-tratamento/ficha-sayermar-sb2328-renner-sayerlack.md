@@ -23,8 +23,8 @@ declaracao_ia: "ficha redigida com assistência de IA a partir da ficha técnica
 | Campo | Dado |
 |---|---|
 | **Produto** | SAYERMAR — Verniz Marítimo Extra Exterior e Interior, código **SB.2328.00**, acabamento brilhante |
-| **Fabricante declarado** | **Renner Sayerlack S/A** (rodapé: "Renner Sayerlack S/A — todos os direitos reservados"; central 0800 702 66 66) |
-| **País de fabricação** | **Brasil** — a ficha é brasileira, em português, com central de atendimento nacional; a planta não é nomeada no documento |
+| **Responsável declarado** | **Renner Sayerlack S/A** (rodapé: "Renner Sayerlack S/A — todos os direitos Reservados"; central 0800 702 66 66) — é o que o documento declara, sem qualificar se é fabricante, formulador ou licenciado |
+| **País de fabricação** | **não declarado na ficha.** O documento é brasileiro, em português, com central 0800, e o rodapé atribui os direitos a "Renner Sayerlack S/A"; **planta e país de fabricação não são informados**, e não se inferem do idioma |
 | **Documento** | ficha técnica, 4 páginas, revisão 00, FEV/23 |
 | **Identificador** | código comercial SB.2328.00; não se aplica DOI |
 
@@ -46,8 +46,10 @@ declaracao_ia: "ficha redigida com assistência de IA a partir da ficha técnica
 Todo o resto é propriedade de tinta. **A durabilidade é a única afirmação do fabricante sobre tempo de serviço**, e
 ela vale para madeira, não para bambu. Duas coisas ficam ditas por ela:
 
-1. **O intervalo de manutenção que a prateleira não declara, o fabricante declara** — e são dois anos, no melhor caso
-   de um verniz marítimo de primeira linha. Não é o consumidor que escolhe esse número; é a formulação.
+1. **O fabricante declara uma durabilidade, e ela é o único número do conjunto** — dois anos, no melhor caso de um
+   verniz marítimo de primeira linha. **Não é intervalo de manutenção**: é durabilidade declarada, sem método e sem
+   critério de término, e a ficha não diz quando reaplicar. A ressalva fica escrita porque a diferença é justamente o
+   que um comprador precisa saber.
 2. **O mesmo número não foi medido em bambu.** O bambu tem sílica na epiderme, extrativos hidrossolúveis e
    movimentação dimensional maior que a da madeira densa; nenhuma dessas variáveis entra na ficha.
 
@@ -66,7 +68,9 @@ fabricante — ele não foi perguntado sobre bambu.
 ## 5. O que não existe neste documento
 
 - **Nenhuma menção a bambu**, nem como substrato indicado, nem como substrato excluído.
-- **Nenhum dado de composição**: a ficha técnica não é FISPQ e não declara solvente, resina ou biocida.
+- **Nenhum dado de composição**: a ficha técnica não é FISPQ e não declara solvente, resina ou biocida — ela
+  **remete à FISPQ por telefone**: "Solicite em nossa central de relacionamento 0800 702 6666 a Ficha de Informações
+  de Segurança de Produtos Químicos (FISPQ)".
 - **Nenhum ensaio de intemperismo** citado — a durabilidade de dois anos é afirmação comercial, sem método, norma ou
   corpo de prova declarados.
 - **Nenhum limite de exposição do aplicador**; a ficha remete a "equipamentos de segurança adequados, como óculos,

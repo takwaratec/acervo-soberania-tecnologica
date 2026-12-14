@@ -37,20 +37,25 @@ Quatro camadas, e cada uma responde a uma pergunta diferente:
 |---|---|---|---|---|
 | **1. Marca** | o que o consumidor compra | Osmocolor | Cetol | Sayermar |
 | **2. Formulador / fabricante** | quem responde pela fórmula e pela planta | **Montana Química Ltda**, São Paulo/SP | **Akzo Nobel Ltda**, Mauá/SP e Recife/PE | **Renner Sayerlack S/A**, Brasil (planta não nomeada na ficha) |
-| **3. Fabricante do princípio ativo** | quem sintetiza a molécula | **não identificado** | **não identificado** | **não se aplica na ficha técnica** (composição não declarada) |
-| **4. Titular da patente** | quem detém o direito sobre a molécula | **não identificado** | **não identificado** | **não identificado** |
+| **3. Fabricante do princípio ativo** | quem sintetiza a molécula | **Troy Chemical Company BV** (planta Newark/NJ) **no dossiê europeu** — a origem do lote brasileiro **não está documentada** | idem | **não se aplica na ficha técnica** (composição não declarada) |
+| **4. Titular da patente** | quem detém o direito sobre a molécula | **Troy Chemical Corp** — US 3.923.870, **expirada** | idem (mesma molécula) | não se aplica |
 
-**Três de quatro fechadas para Osmocolor e Cetol; duas de quatro para Sayermar.** As camadas 3 e 4 do IPBC estão abertas em documento próprio — `CAMADA3_CAMADA4_IPBC_20261214.md` —, e o resultado delas está na seção 2.1 abaixo. A camada 3 é a que interessa à
+**Leitura correta da tabela, e ela não é "três de quatro fechadas".** Para **o produto na prateleira**, o que fecha é
+marca e formulador. Para **a molécula**, fecha o que os dossiês regulatórios declaram — fabricante e patente —, e isso
+está em documento próprio, `CAMADA3_CAMADA4_IPBC_20261214.md`, resumido na seção 2.1. **O que continua aberto é o elo
+entre os dois:** nenhum documento do formulador declara de quem compra o ativo. São duas cadeias medidas em separado,
+e o apêndice não as cola. A camada 3 é a que interessa à
 pergunta de dependência, e é exatamente a que nenhum dos documentos desta rodada responde. Não a preencho por
 analogia: IPBC é molécula antiga, com produtores em vários países, e escolher um deles sem documento seria inventar a
 cadeia que o apêndice existe para medir.
 
 ### 2.1 O que a camada 3 achou, em uma linha
 
-O IPBC é fabricado pela **Troy Chemical Company BV** (Maassluis, Países Baixos), com sítio de produção em **Newark,
-New Jersey**, e a patente da molécula — **US 3.923.870**, de 1975, titular Troy Chemical Corp — **expirou em 1992**.
-Ou seja: o formulador é brasileiro, o ativo é americano, e o que ainda segura a posição não é patente — é **dossiê
-regulatório**. O detalhamento, com os atos europeus e a monografia da Anvisa, está no documento próprio.
+O SPC de um biocida autorizado na Bélgica nomeia, no campo 1.5, **Troy Chemical Company BV** (Maassluis, Países
+Baixos) como fabricante da substância ativa, com sítio de produção em **Newark, New Jersey**. A patente da molécula —
+**US 3.923.870**, concedida em 1975 a **Troy Chemical Corp** — está **expirada**, e o texto não calcula a data em que
+expirou. **Isso não diz de onde vem o IPBC da embalagem brasileira:** a origem do lote não está em nenhum documento
+dos formuladores. O detalhamento, com os atos europeus e a monografia da Anvisa, está no documento próprio.
 
 **Onde a camada 3 aparece parcialmente — e por que isso importa.** O certificado do IBAMA nomeia o **princípio
 ativo** (IPBC) e o **formulador** (Montana), mas não o sintetizador. A FISPQ do Osmocolor esconde o biocida atrás de
@@ -116,9 +121,14 @@ seção**. O único número do conjunto é o do Sayermar: **até 2 anos**. É af
 
 ## 5. O ciclo de manutenção que nenhum rótulo declara
 
-Dos cinco documentos, **um** declara prazo — e o declara como durabilidade, não como intervalo de manutenção. A
-diferença não é semântica: "até 2 anos" diz quando o filme deixa de proteger; não diz se a intervenção correta é
-lixar e reaplicar, ou remover e refazer.
+Dos cinco documentos, **um** declara prazo e **um** menciona manutenção — e não são a mesma frase. O prazo é
+"**durabilidade de até 2 anos**", do Sayermar: durabilidade comercial, sem método, sem corpo de prova e sem critério
+de término. A menção está na mesma ficha, nas advertências: *"Em madeiras resinosas podem ocorrer manchas e
+dificuldade na secagem, bem como afetar a durabilidade do acabamento. Consequentemente **a manutenção será necessária
+em menor tempo**."* **Frequência não é dada** — nem "menor tempo" é número. **Não se afirma aqui que esse número marque o fim da
+proteção nem o momento de reaplicar**, porque o documento não diz nem uma coisa nem outra. O que se afirma é mais
+simples e mais duro: **o único prazo do conjunto é uma alegação de marketing, e ela não serve de intervalo de
+manutenção.**
 
 A consequência prática é a que interessa a quem constrói: **o custo de manter não está no preço do galão, está no
 ciclo** — e o ciclo não é declarado por ninguém. Quem aplica verniz marítimo em bambu não tem, hoje, documento
@@ -128,7 +138,7 @@ brasileiro que diga de quanto em quanto tempo intervir.
 
 | Bancada | Quem | O que os documentos declaram |
 |---|---|---|
-| **aplicador** | quem pincela | Osmocolor: H304 (fatal se ingerido e penetrar nas vias aéreas), H336 (sonolência/vertigem), H315 (irritação cutânea), STOT SE 3, perigo por aspiração 1. Cetol: **H317, sensibilização cutânea categoria 1** (CMIT/MIT). Sayermar: só "use EPI". |
+| **aplicador** | quem pincela | Osmocolor: H304 (fatal se ingerido e penetrar nas vias aéreas), H336 (sonolência/vertigem), H315 (irritação cutânea), STOT SE 3, perigo por aspiração 1. Cetol: **H317, sensibilização cutânea categoria 1**, e a FDS lista a mistura **CMIT/MIT** entre os componentes — **a atribuição causal é inferência, não declaração da FDS**. Sayermar: só "use EPI", sem especificação. |
 | **morador** | quem habita | nenhum dos documentos declara emissão pós-cura, tempo de cura seguro para ocupação, ou liberação de COV em ambiente interno. O Cetol declara uso interior e exterior e não declara prazo de reocupação. |
 | **ambiente** | água, solo, organismo | Osmocolor (certificado): **altamente móvel**, pode atingir águas subterrâneas; **muito tóxico** para organismos aquáticos, microrganismos do solo e mamíferos; pouco bioconcentrável; medianamente persistente. Cetol (FDS): H401 e H412. |
 
@@ -166,8 +176,10 @@ conjunto de atos nomeados, um só que diga "bambu"**.
 | **EUA** | 16 CFR 1303.1 | **0,009% = 90 ppm** | desde **14/08/2009** (CPSIA 2008, §101(f)) |
 
 O Brasil vai, em 2027, ao número que os EUA adotaram em 2009. Não é transposição nem inferência: são dois atos
-nomeados, com datas e números, e a comparação é legítima porque o objeto é o mesmo — **revestimento de superfície de
-uso doméstico**.
+nomeados, com datas e números. **O escopo não é idêntico** — a lei brasileira cita tintas imobiliárias, infantis e
+escolares, vernizes e materiais similares; a regra americana fala de "paint and similar surface-coating materials for
+consumer use". São **objetos comparáveis**, e a comparação vale como paralelo de limite, não como equivalência de
+escopo. A diferença fica escrita porque quem citar este parágrafo precisa dela.
 
 **COV, onde o par não existe:** não localizei, nesta rodada, ato federal brasileiro que fixe limite de **compostos
 orgânicos voláteis** para tintas e vernizes de uso arquitetônico. O que existe no acervo é a **CONAMA 430/2011**,
@@ -180,7 +192,8 @@ prova de inexistência** — e a diferença entre as duas coisas é o que separa
 - **Nenhum declara o fabricante do princípio ativo** — a camada que responde à pergunta de origem da patente.
 - **Nenhum dá limite de exposição ocupacional** para a mistura; as FISPQ classificam, não limitam.
 - **Nenhum declara emissão pós-cura** nem prazo de reocupação de ambiente interno.
-- **Nenhum declara o ciclo de manutenção** — exceto o Sayermar, com "até 2 anos", sem método.
+- **Nenhum declara o ciclo de manutenção** — e o Sayermar, que é a exceção, dá "até 2 anos" de durabilidade e uma
+  frase de advertência ("em madeiras resinosas […] a manutenção será necessária em menor tempo"), sem frequência.
 - **Nenhum mede o efeito do acabamento na movimentação dimensional do colmo**, que é a variável que mais distingue
   bambu de madeira densa.
 

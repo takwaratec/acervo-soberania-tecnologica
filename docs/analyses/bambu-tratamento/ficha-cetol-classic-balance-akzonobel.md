@@ -46,10 +46,11 @@ a cadeia precisa registrar, porque a marca é o que o consumidor vê e a planta 
 
 ## 3. O achado que interessa à tabela
 
-**O mesmo fungicida — IPBC — é o princípio ativo dos dois vernizes/stains concorrentes desta rodada.** Muda o
-veículo (Osmocolor é alquídico em aguarrás; Cetol Balance é base d'água), muda o conservante de filme
-(isotiazolinonas só no Cetol), muda o teor (0,25% no certificado do Osmocolor, ≤0,3% na FDS do Cetol) — **mas a
-molécula que faz o trabalho contra fungo é a mesma**.
+**As duas fichas declaram a mesma molécula: IPBC.** No Osmocolor, o **certificado do IBAMA** a classifica como
+**fungicida** e informa 0,25%. No Cetol, a **FDS apenas a lista na composição**, a ≤0,3%, sem declarar função na
+fórmula nem eficácia — **atribuir a esta fórmula o mesmo papel fungicida exigiria fonte que a FDS não é**. Muda o
+veículo (alquídico em aguarrás × base d'água), muda o conservante de filme (isotiazolinonas só no Cetol), muda o
+teor. **O que os dois documentos dizem, sem inferência, é que o mesmo ingrediente está nos dois produtos.**
 
 Três consequências, e nenhuma delas é opinião:
 
@@ -62,8 +63,10 @@ Três consequências, e nenhuma delas é opinião:
 
 ## 4. Perigo declarado
 
-- **Sensibilização à pele, categoria 1** — frase **H317**: "Pode provocar reações alérgicas na pele". O
-  classificador é a mistura CMIT/MIT, e não o IPBC.
+- **Sensibilização à pele, categoria 1** — frase **H317**: "Pode provocar reações alérgicas na pele". A FDS lista
+  a mistura **CMIT/MIT** entre os componentes e classifica o produto como sensibilizante; **dizer que "o
+  classificador é a CMIT/MIT" é inferência minha**, e fica marcada como tal — a atribuição causal exigiria o estudo
+  que a FDS não cita.
 - **Perigoso ao ambiente aquático** — agudo categoria 2 (**H401**) e crônico categoria 3 (**H412**).
 - Palavra de advertência: **Atenção**; pictograma de exclamação.
 - Precauções principais: P280 (luvas), P261 (evitar inalar vapor), P273 (evitar liberação ao ambiente).
