@@ -66,5 +66,49 @@
   },
   "conclusao": "nem O mundo assombrado pelos demonios nem Pedagogia do oprimido estao neste Mac. A base nao tem os dois exemplares."
  },
- "estado_do_estado": "O estado LOCALIZADO_SEM_CUSTODIA_EXTERNA segue valido para o Capra. Para Sagan e Freire publicado o estado e NAO_LOCALIZADO_NESTE_MAC, com a ressalva de que o autor baixou a obra e pode estar em drive externo ou na nuvem."
+ "estado_do_estado": "O estado LOCALIZADO_SEM_CUSTODIA_EXTERNA segue valido para o Capra. Para Sagan e Freire publicado o estado e NAO_LOCALIZADO_NESTE_MAC, com a ressalva de que o autor baixou a obra e pode estar em drive externo ou na nuvem.",
+ "busca_externa": {
+  "em": "2026-12-08",
+  "regime_fixado_pelo_autor": {
+   "nao_sintetizar": true,
+   "citar_pelo_divulgado": true,
+   "exemplar_sob_direitos_para_leitura_e_consulta": true,
+   "sem_vazar_dado_sensivel": true
+  },
+  "identificacao_verificada": {
+   "SAGAN": {
+    "obra": "O mundo assombrado pelos demônios",
+    "subtitulo": "A ciência como uma vela no escuro",
+    "edicoes": [
+     {
+      "editora": "Companhia das Letras",
+      "ano": 1996,
+      "isbn": "978-85-7164-606-3",
+      "paginas": "446-448"
+     },
+     {
+      "editora": "Companhia de Bolso",
+      "ano": 2006,
+      "lancamento": "2006-05-15",
+      "isbn": "978-85-359-0834-3",
+      "paginas": 512
+     }
+    ],
+    "traducao": "Rosaura Eichenberg (a mesma nas duas)",
+    "armadilha": "paginas diferentes entre as duas edicoes"
+   },
+   "FREIRE": {
+    "obra": "Pedagogia do oprimido",
+    "edicao_brasileira": {
+     "editora": "Paz e Terra",
+     "ano": 1974,
+     "paginas": 218,
+     "prefacio": "Ernani Maria Fiori, Aprenda a dizer sua palavra"
+    },
+    "achado_material": "a edicao brasileira e mutilada: faltam dois diagramas do capitulo IV, Teoria da acao revolucionaria e Teoria da acao opressora, e as supressoes se mantiveram por mais de 60 edicoes",
+    "divergencia_de_data": "a edicao de 1974 traz Santiago, outono de 1968, e a literatura registra que a data nao e segura"
+   }
+  },
+  "o_que_a_busca_nao_trouxe": "nenhum exemplar das duas obras em dominio aberto legitimo. Sagan e Freire continuam NAO_LOCALIZADO_NESTE_MAC e a aquisicao passa a ser de exemplar impresso ou legal"
+ }
 }
