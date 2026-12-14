@@ -108,7 +108,7 @@
    "cobertura_ancoras": "0/17",
    "estado_antes": "NAO_CONSULTADO",
    "estado_agora": "MEDIDO_POR_ANCORA",
-   "veredito": "REDUNDANCIA_POSSIVEL"
+   "veredito": "COMPLEMENTAR_LIDO"
   },
   {
    "repo": "acervo",

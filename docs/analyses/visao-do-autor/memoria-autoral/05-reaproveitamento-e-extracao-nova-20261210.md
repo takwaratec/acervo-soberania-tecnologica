@@ -34,7 +34,7 @@ O critério 6 existe justamente para impedir isso, e ele funcionou: ao medir o q
 | `acervo` | caderno 01 — preservação socioecológica | 56,578 | `8e9bc1b88910ad66` | 0/17 | `SEM_SOBREPOSICAO` |
 | `acervo` | caderno 02 — colmo condicionado | 26,775 | `70df9833edfb09f9` | 0/17 | `SEM_SOBREPOSICAO` |
 | `acervo` | caderno 03 — capacidade produtiva territorial | 46,103 | `9a7ca84df1bc82a4` | 0/17 | `SEM_SOBREPOSICAO` |
-| `acervo` | caderno 04 — protótipo, normas e ensaios | 48,108 | `ed4360b0627273e2` | 0/17 | `REDUNDANCIA_POSSIVEL` |
+| `acervo` | caderno 04 — protótipo, normas e ensaios | 48,108 | `ed4360b0627273e2` | 0/17 | `COMPLEMENTAR_LIDO` |
 | `acervo` | caderno 05 — do componente ao habitar | 41,364 | `943b47a169cc9c27` | 1/17 | `SEM_SOBREPOSICAO` |
 | `acervo` | caderno 06 — biochar e pirólise | 32,655 | `2d4528b14b6da945` | 0/17 | `SEM_SOBREPOSICAO` |
 | `acervo` | caderno 07 — ciclo fechado | 34,718 | `428b5751ba579cb6` | 1/17 | `SEM_SOBREPOSICAO` |
@@ -46,7 +46,7 @@ O critério 6 existe justamente para impedir isso, e ele funcionou: ao medir o q
 | `lab` | inventário de corpus R2 (auditoria local) | 4,789 | `289a268213d3ad50` | 2/17 | `REDUNDANCIA_MEDIDA` |
 | `lab` | matriz de proveniência do corpus PU vegetal | 7,105 | `a6a3924a6559aa57` | 1/17 | `SEM_SOBREPOSICAO` |
 
-Resumo: **1 conflito**, **4 redundância medida**, **1 redundância possível** (não verificada por leitura), **10 sem sobreposição** de âncoras.
+Resumo: **1 conflito**, **4 redundância medida**, **0 redundância possível** (não verificada por leitura), **10 sem sobreposição** de âncoras.
 
 `SEM_SOBREPOSICAO` não significa que o artefato é inútil — significa que ele não contém nenhuma das dezoito âncoras factuais usadas nas fichas. Um caderno pode tratar do mesmo tema com outras palavras e ainda assim não ser redundante.
 
@@ -86,6 +86,27 @@ A ficha `03` §7 declara: *"Contrato ou termo de cooperação UnB × IFB — nã
 
 Não é o mesmo instrumento (o acordo é UnB × MPT, não UnB × IFB), mas a ficha declarou ausência **sem ter olhado** o documento que nomeia acordo, número de PAJ e número de processo. A ausência continua verdadeira para o instrumento UnB × IFB; o que estava errado era declarar ausência sem ter procurado no próprio repositório.
 
+### 3.5 O caderno 04, lido depois — e não mudou nenhuma conclusão
+
+O `caderno-04-prototipo-conformidade-normas-ensaios.md` estava `NAO_LIDO` quando este instrumento foi escrito pela primeira vez, e era a lacuna mais grave registrada: a ficha `00` afirma que não há laudo, e o caderno da casa trata de ensaios. Foi lido por inteiro em 10/12/2026 — 543 linhas, versão 1.4, publicada no Zenodo com DOI `10.5281/zenodo.21780878`.
+
+**Resultado: não há laudo lá, e o caderno diz isso.** Ele é revisão normativa, não relatório de ensaio. As duas afirmações que importam:
+
+> "Não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral." — §14, Limitações
+
+> "O protótipo demonstra que uma configuração pode ser construída. A conformidade exige demonstrar que uma versão identificada cumpre requisitos definidos, sob processo controlado, para aplicação e exposição delimitadas." — §15, Conclusão
+
+Ou seja: o caderno **não fornece a evidência que falta** e **não contradiz** a ficha — ele descreve o caminho que produziria a evidência. A afirmação de que não há laudo sai reforçada, não abalada, porque a peça mais próxima do assunto na casa declara explicitamente que não localizou enquadramento normativo para a configuração autoral.
+
+**Duas coisas que a leitura acrescentou, e nenhuma é conclusão nova sobre a técnica:**
+
+1. O caderno já pratica a disciplina do critério 7 — §13.1 lista "afirmações sustentadas" e §13.2 tabela "alegação → evidência → bloqueio enquanto ausente". O `04` desta frente não inventou a régua: ela tem precedente publicado na casa, e o instrumento agora o cita.
+2. O front matter do caderno registra uma **decisão de identidade de 01/08/2026** — que o docente do IFB "Vicente Virgolino de Souza Neto" seria a mesma pessoa de "Vicente de Paulo Borges Virgolino da Silva". **O autor revogou essa decisão em 10/12/2026:** "o orientador Vicente Virgolino de Souza Neto não é a mesma pessoa de Vicente Paulo Borges Virgolino da Silva. O Vicente Virgolino da Silva é o coordenador encarregado. Este outro de Souza Neto eu não conheço." São duas pessoas distintas.
+
+**O que isso custa a este instrumento:** a versão anterior deste parágrafo usava a identidade revogada para explicar as duas capas do relatório de 2020/2021. Retirado. Quem assina como orientador na capa PIBITI continua não identificado no corpus, e a ficha `03` §4 registra isso como enigma aberto. Fica também registrado que o `caderno-04` mantém no front matter a decisão revogada — é ato do autor, não deste curador, corrigir.
+
+A consequência do item 2 é direta e está aplicada na ficha `03`: as duas capas do mesmo corpo de texto deixam de ser um enigma de autoria e passam a ser **dois enquadramentos institucionais coerentes** — a capa PIBITI traz o orientador da coordenação institucional do IFB; a capa ANEXO VII do PRO-GRUPOS é a via de extensão, onde a coordenação de campo é a do autor. Continua sem se saber quem redigiu o corpo, e isso segue não decidido.
+
 ## 4. O que foi extraído de novo, e se justifica
 
 O que as fichas trazem e as dezesseis sínteses **não** tinham — medido por âncora zero:
@@ -101,7 +122,7 @@ O que as fichas trazem e as dezesseis sínteses **não** tinham — medido por �
 - `Nascente` (00 §2.4/§2.5 — incubadora) — ausente em 15 de 16 artefatos pré-existentes
 - `SUAP` (00 §2.1 — declaração do IFB) — ausente em 16 de 16 artefatos pré-existentes
 
-Isso sustenta que a extração nova **não foi desnecessária em bloco**: a contagem de 767 arquivos, o documento "162", a proposição das arruelas, o id do vídeo de 2012 e o plano de ensaios de 2023 não estavam em nenhuma síntese anterior. O defeito não é ter extraído — é ter extraído **sem antes declarar o que já havia**, e com isso ter perdido quatro achados.
+Isso sustenta que a extração nova **não foi desnecessária em bloco**: a contagem de 767 arquivos, o documento "162", a proposição das arruelas, o id do vídeo de 2012 e o plano de ensaios de 2023 não estavam em nenhuma síntese anterior. O defeito não é ter extraído — é ter extraído **sem antes declarar o que já havia**, e com isso ter perdido quatro conflitos.
 
 ## 5. O que muda daqui para frente
 
@@ -112,7 +133,7 @@ Isso sustenta que a extração nova **não foi desnecessária em bloco**: a cont
 ## 6. Limites
 
 - A medição foi **por âncora**, não por leitura integral. Artefato `SEM_SOBREPOSICAO` pode conter redundância conceitual que âncora não pega.
-- O `caderno 04`, que trata de normas e ensaios, ficou `NAO_LIDO`: é a lacuna mais grave aqui, porque a ficha `00` afirmou ausência de laudo sem ter aberto o caderno que discute ensaios.
+- O `caderno 04` estava `NAO_LIDO` na primeira versão deste instrumento e foi lido por inteiro em 10/12/2026 (§3.5); segue `NAO_LIDO` o `caderno 05` não aberto nesta rodada, e os cadernos 01, 02, 03, 06 e 07 foram medidos só por âncora.
 - Este instrumento não corrige as fichas 00–04 nesta rodada, exceto a `03`, onde a correção é de fato e não de redação: nome, atribuição de coordenação e declaração de ausência.
 
 ## 7. Estado

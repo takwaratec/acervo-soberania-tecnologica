@@ -27,7 +27,7 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 42 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **16 de 44 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
@@ -35,10 +35,10 @@ frente: MTCC-MEMORIA-AUTORAL
 |---|---|
 | `registro_historico` | 14 |
 | `documento_institucional` | 16 |
-| `experiencia_empirica_autoral` | 2 |
+| `experiencia_empirica_autoral` | 3 |
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
-| `pesquisa_academica_colaborativa` | 1 |
+| `pesquisa_academica_colaborativa` | 2 |
 | `sintese_curatorial` | 6 |
 | `hipotese_autoral` | 1 |
 | `memorial_tecnologico` | 1 |
@@ -91,13 +91,15 @@ frente: MTCC-MEMORIA-AUTORAL
 | U35 | Trabalhos de terceiros orientados sem coautoria — Melo (XI … | `pesquisa_academica_colaborativa` | **NAO_LIDO** | 03 §7 |
 | U36 | 'Roteiro de Ensaios Validação TTR' — plano de validação lab… | `hipotese_autoral` | **LIDO_PARCIAL** | NENHUMA das fichas 00–03 |
 | U37 | Anais da pesquisa 2018–2024 — 'anais-da-pesquisa-2018-2024.md' | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
-| U38 | Caderno 04 — protótipo, conformidade, normas e ensaios | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
+| U38 | Caderno 04 — protótipo, conformidade, normas e ensaios | `sintese_curatorial` | **LIDO_INTEGRAL** | NENHUMA das fichas 00–04 |
 | U39 | '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — m… | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
 | U40 | '03_MATRIZ_POR_EIXO.md' — catálogo BAMBUSC | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
 | U41 | 'matriz-entidades-relacoes-r1.md' — governança | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
 | U42 | 'index.md' — índice de visao-do-autor | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
+| U43 | Declaração do autor de 10/12/2026 — correção das identidades | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | NENHUMA das fichas 00–05 (esta unidade nasce com a declaração) |
+| U44 | PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo … | `pesquisa_academica_colaborativa` | **LIDO_PARCIAL** | 00 §?; 03 §7 (citado sem nome da orientadora) |
 
-Totais por estado: LIDO_INTEGRAL **14** · LIDO_PARCIAL **11** · NAO_LIDO **5** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **42**.
+Totais por estado: LIDO_INTEGRAL **16** · LIDO_PARCIAL **12** · NAO_LIDO **4** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **44**.
 
 ## 4. Ficha por unidade
 
@@ -447,13 +449,19 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 
 ### U38 — Caderno 04 — protótipo, conformidade, normas e ensaios
 
-**Tipo:** `sintese_curatorial` · **Estado:** `NAO_LIDO` · **Registrado em:** NENHUMA das fichas 00–04
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** NENHUMA das fichas 00–04
 
-- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
-- **Não permite:** nada, enquanto não lido: 48.108 bytes que tratam de normas e ensaios, exatamente o assunto de U07/U09
-- **Tentativa:** localizado por listagem do repositório; não aberto nesta rodada
-- **Comando registrado:** `git ls-tree -r --name-only origin/main docs/analyses/visao-do-autor/`
-- **Nota:** é a lacuna mais grave do reaproveitamento: o caderno que trata de ensaios não foi lido antes de o 00 afirmar que não há laudo
+- **Permite afirmar:** que a casa já publicou, em 03/08/2026, revisão normativa sobre o caminho do protótipo à conformidade, com DOI 10.5281/zenodo.21780878 (v1.4)
+- **Permite afirmar:** que não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral — declaração do próprio caderno, §14
+- **Permite afirmar:** que o repositório já praticava a distinção entre o que a evidência sustenta e o que não sustenta (§13.1 e §13.2) antes do instrumento 04 desta frente
+- **Permite afirmar:** que o próprio front matter do caderno registra uma decisão do autor de 01/08/2026 sobre a identidade do docente do IFB — decisão que o autor REVOGOU em 10/12/2026 (ver U43)
+- **Permite afirmar:** que o caderno foi fichado pela frente em 10/12/2026 — ver 06-fichamento-caderno-04-20261210.md, com os pontos em que ele antecede a régua R4 e os que exigem atualização
+- **Não permite:** fornecer a evidência que falta: é revisão normativa, não relatório de ensaio; não há laudo no caderno
+- **Não permite:** que o sistema híbrido esteja coberto por alguma norma — o caderno conclui o contrário
+- **Não permite:** que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor
+- **Não permite:** sustentar a identidade entre 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' — o autor nega; são pessoas distintas (10/12/2026)
+- **Não permite:** ser tomado como conforme à régua R4: foi escrito antes de ela existir, e seu front matter ainda registra a identidade P-01 revogada em 10/12/2026
+- **Nota:** 543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. O front matter contém uma decisão de identidade de 01/08/2026 que o autor revogou em 10/12/2026 — registrada em U43, não apagada
 
 ### U39 — '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — matriz do eixo bambu
 
@@ -491,9 +499,31 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** conteúdo dos cadernos
 - **Nota:** 4.166 bytes
 
+### U43 — Declaração do autor de 10/12/2026 — correção das identidades
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** NENHUMA das fichas 00–05 (esta unidade nasce com a declaração)
+
+- **Permite afirmar:** que 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' são PESSOAS DIFERENTES, conforme declaração do autor em 10/12/2026
+- **Permite afirmar:** que o autor reconhece como coordenador encarregado perante o IFB o Vicente Virgolino (da Silva)
+- **Permite afirmar:** que o autor não reconhece a existência de nenhum 'Souza Neto' nessa cadeia — a grafia dos anais é erro a corrigir
+- **Não permite:** identificar qual pessoa corresponde ao nome do PN1 que assina a capa PIBITI — a capa traz 'Vicente de Paulo Borges Virgolino da Silva' e a declaração é sobre outro nome
+- **Não permite:** que a decisão de 01/08/2026 esteja correta: foi revogada
+- **Nota:** declaração em áudio, 10/12/2026. Revoga a nota_editorial P-01 do caderno 04 (decisão de 01/08/2026), que este instrumento NÃO altera — o front matter é do caderno, e mudá-lo é ato do autor
+
+### U44 — PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo e Impacto Ambiental
+
+**Tipo:** `pesquisa_academica_colaborativa` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 00 §?; 03 §7 (citado sem nome da orientadora)
+
+- **Permite afirmar:** que houve pesquisa de iniciação tecnológica no UniCEUB entre 2020 e 2021 sobre painel acústico de baixo custo, com prototipagem e apoio técnico da Takwara/Ecolaborativa
+- **Permite afirmar:** que o pesquisador bolsista foi Lucas Aciole Vanderlei Pereira e a orientação foi da Profª. Dra. Ludmila de Araújo Correia (UniCEUB)
+- **Permite afirmar:** que o painel usou colmos de bambu com resina de PU vegetal (de mamona) e foi ensaiado em tubo de impedância acústica
+- **Não permite:** que seja produção própria do autor — é pesquisa de terceiro com apoio técnico
+- **Não permite:** resultado ou desempenho acústico: o relatório final PIBIT está em disco e não foi lido nesta rodada
+- **Nota:** o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. Grafia conferida na fonte do repositório: Profª. Dra. Ludmila de Araújo Correia (uma única forma em toda a peça; a variante 'Ludmilla' veio de transcrição de áudio e é descartada). A ficha 03 §7 citou este trabalho sem nomear a orientadora.
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 17 de 42 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U38, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 16 de 44 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 
@@ -503,7 +533,7 @@ Isso é lacuna **do registro, não da busca** — as buscas foram feitas e o com
 
 É o `Roteiro de Ensaios Validação TTR`, de 20/10/2023, 11.842 caracteres, com autoria declarada no próprio arquivo. Ele **refina a contradição 2 do `00`**: a validação científica declarada em dezembro de 2023 não era só frase de formulário — havia um plano escrito em outubro daquele ano. O que continua ausente é o **resultado**: nenhum laudo, nenhuma medição (`U09`).
 
-**5.4 — 7 unidades são sínteses que já estavam no repositório e entraram neste registro só agora,** porque o critério 6 obrigou a olhar para o que já existia antes de extrair: U36, U37, U38, U39, U40, U41, U42.
+**5.4 — 8 unidades são sínteses que já estavam no repositório e entraram neste registro só agora,** porque o critério 6 obrigou a olhar para o que já existia antes de extrair: U36, U37, U38, U39, U40, U41, U42, U43.
 
 Elas não são detalhe de inventário — são o achado mais desconfortável do ciclo. A `U37`, os anais de 2018–2024, já trazia **mais** sobre a cadeia institucional do que a ficha `03` escreveu: o nome completo da professora da UnB, o acordo de financiamento com número de PAJ, o número do processo do PROGRUPOS, e a atribuição da coordenação no IFB a um docente nomeado. A ficha `03` apresentou parte disso como dado novo. O instrumento de reaproveitamento mede esse desencontro item por item.
 
