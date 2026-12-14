@@ -236,7 +236,7 @@ O gerador imprime, no rodapé do HTML, o `sha256` do markdown que o produziu —
 
 **Este é o byte da `main` em `9e58aab5`, não o byte do pacote anterior.** A diferença em relação a `3e64a454…` / `b88432d4…` (129.330 e 155.568 bytes) são **duas linhas de referência** da seção [12] e [38]: as fichas de Silva 2011 e de Beraldo e Matsuoka 2014 mudaram de gaveta em 12/12 e os dois links passaram a apontar para `../bambu-tratamento-sustentavel/`. Medido: fora dessas duas linhas, o diff da peça entre o commit do pacote anterior e a `main` é vazio. Se o seu parecer encontrar qualquer outra diferença, é achado.
 
-Medições do gate na v11: **47 seções, 177 citações, 57 obras referenciadas, 16.180 palavras** (critério: tokens alfabéticos de 2+ letras, exclui código e citações curtas). Na v10 eram 176 citações e 15.882 palavras; a citação a mais é a página 7 de Matsuoka e Beraldo, que entrou separada da página 8 quando a ANOVA foi desdobrada por propriedade (F02).
+Medições do gate na v11: **47 seções, 177 citações, 57 obras referenciadas, 16.180 palavras** (critério: tokens alfabéticos de 2+ letras, exclui código e citações curtas). Na v10 eram 176 citações e 15.882 palavras (a medição de 15.882 é da v10; a v11 com as correções de F09 mede 16.283, e é esse o número do pacote v12); a citação a mais é a página 7 de Matsuoka e Beraldo, que entrou separada da página 8 quando a ANOVA foi desdobrada por propriedade (F02).
 
 **Atenção ao comparar com o parecer prévio:** aqueles hashes (`2b25f147…` e `47db34d6…`) são da **v9**, que existiu por algumas horas e foi substituída. Se o seu parecer citar esses valores, ele leu a edição anterior — e a diferença entre as duas está inteira no registro `REVISAO_v10_PARTE2.md`.
 
