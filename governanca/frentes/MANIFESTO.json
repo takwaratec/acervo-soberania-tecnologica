@@ -4,7 +4,7 @@
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
  "origem_commit": "f813824aa0ba67da050240cb50e1efafdc6b1727",
- "sincronizado_em": "2026-12-12",
+ "sincronizado_em": "2026-12-10",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -87,8 +87,8 @@
    "bytes": 1979
   },
   "MTCC-MEMORIA-AUTORAL.json": {
-   "sha256": "dd002db0073b72a0e68f3507a82a42a2a637753fd23829fd9a4cc3786a675fd6",
-   "bytes": 4787
+   "sha256": "94c9822205ca3f59175bae62b8b523417849ee9d68be33e3274f0ad0ecd11b75",
+   "bytes": 6377
   },
   "MTCC-MOBILE.json": {
    "sha256": "28035bfd7a38b10f948d3e664df9cfc34fd7852a2cff6b431b75b3ee9ec792d2",
