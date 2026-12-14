@@ -8,7 +8,7 @@ frente: BAMBU-TRATAMENTO
 gaveta: bambu-tratamento
 parecer_acatado: "SOL, parecer de 2026-12-14 sobre a v10 (PR #283, merge 063b4445); veredito CORRECOES_LOCALIZADAS_ANTES_DA_PUBLICACAO"
 objeto_da_v10: "estado-da-arte-tratamento-bambu.md, sha256 411f9029…, 129.394 B"
-objeto_da_v11: "estado-da-arte-tratamento-bambu.md, sha256 0f6d12dc…, 132.038 B"
+objeto_da_v11: "estado-da-arte-tratamento-bambu.md — hashes na §8 do instrumento, remedidos no commit"
 versao: 1
 data_revisao: 2026-12-14
 responsavel_curadoria: Fabio F. Resck
@@ -139,18 +139,34 @@ estudo faz a periculosidade decorrer do **arsênio**.
 **Depois:** "o resultado de fluoreto, **isoladamente**, não estabelece periculosidade"; a classificação **global**
 decorre do arsênio; e o fluoreto, no ensaio de lixiviação, ficou abaixo de 150 mg/L.
 
-### F09 — três resíduos autorais · **um acatado, dois pendentes do autor**
+### F09 — três resíduos autorais · **os três foram confirmados pelo autor e estão aplicados**
 
-1. **Duração total × intervalo até a inspeção — acatado.** A seção 2.4 registra inspeção **aos três anos**; a seção
-   2.7 dizia "três anos e meio" sem distinguir. Agora diz: "resistiu três anos e meio com um reparo, e a inspeção que
-   o texto registra na seção 2.4 ocorreu aos três anos de exposição". **Pendente de confirmação do autor** se a
-   estrutura durou três anos e meio no total.
-2. **Resina de reparo: PU injetado ou expansivo — não tocado.** O relato do autor associa a característica expansiva
-   à moldagem dos nós; o reparo das fissuras foi descrito como PU injetado. As duas obras do corpus descrevem
-   "PU expansivo" no reparo. **Não reescrevo a experiência do autor por inferência**: a pergunta vai para ele.
-3. **Primeira cúpula de 2012 — não tocada.** O texto precisa distinguir três coisas que hoje se confundem: rachadura
-   dos colmos, falha da conexão e colapso integral. O autor relatou que a primeira estrutura foi reparada e
-   reutilizada. **Pergunta ao autor**, não decisão do executor.
+A confirmação veio por áudio do autor em 14/12/2026, e cada item caiu com produto, mecanismo e consequência
+nomeados.
+
+1. **Duração total × intervalo até a inspeção — confirmado e aplicado.** A seção 2.4 registra inspeção **aos três
+   anos**; a seção 2.7 dizia "três anos e meio" sem distinguir. Agora diz: "resistiu três anos e meio com um reparo,
+   e a inspeção que o texto registra na seção 2.4 ocorreu aos três anos de exposição".
+2. **Resina do reparo — confirmado: PU expansivo, MAMONEX® RD70.** O autor é explícito: a resina foi a **RD70 da
+   Mamonex**, e disso há registro no anúncio técnico da obra. Conferido no acervo: o Painel Técnico Imperveg®
+   registra a mesma resina em dois usos — a fixação dos colmos com seringa descartável (§3.2) e a **única
+   intervenção corretiva registrada**: "colmos rachados devido a exposição ao Sol, os quais foram preenchidos com a
+   resina expansível MAMONEX® RD70" (§4). O que antes era "PU injetado" e uma característica mal atribuída passa a
+   ser **produto nomeado, com a fonte nomeada**. A distinção que a peça fazia — expansivo na moldagem dos nós,
+   injetado nas fissuras — era uma inferência minha a partir do verbo, e o autor a corrige: é a mesma resina
+   expansiva, aplicada por seringa nas duas coisas.
+3. **Primeira cúpula de 2012 — confirmado: rachadura de ponta, sem colapso.** O autor descreve o mecanismo por
+   inteiro: a conexão era rígida, o esforço mecânico transferido concentrou-se nas **pontas** dos colmos, e elas
+   racharam — **a vara inteira estourou nas pontas**. A estrutura **não colapsou**; foi reparada e seguiu em uso, e
+   as pontas rachadas a deixavam suscetível ao colapso, que não ocorreu. O texto agora diz isso e separa as três
+   coisas que a versão anterior confundia: **rachadura dos colmos por esforço de conexão**, **falha da conexão** (que
+   não houve — a conexão funcionou como estava projetada) e **colapso integral** (que não houve).
+
+**O que a nota anterior deste documento errava, e fica registrado:** eu havia escrito que a conexão "colapsou e
+rachou os colmos", o que atribui o dano à conexão. O autor corrige a atribuição: **a conexão não falhou; ela
+transferiu esforço**, e o que falhou foi a ponta do colmo sob esse esforço. É uma diferença de causa que muda a
+lição de projeto — de "a conexão era ruim" para "a conexão rígida concentra esforço onde o colmo é mais fraco", que
+é justamente a razão da conexão semiflexível que veio depois.
 
 ## 3. O que o parecer pediu e não foi feito, com a razão
 

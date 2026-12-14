@@ -227,12 +227,12 @@ O gerador imprime, no rodapé do HTML, o `sha256` do markdown que o produziu —
 
 | Objeto | Bytes | SHA-256 |
 |---|---|---|
-| `estado-da-arte-tratamento-bambu.md` (**v11**) | 132.038 | `0f6d12dc c29eb82f f2f8f9a2 533aa324 cfabea77 284b52d2 d90ee5f1 59bc733c` |
-| `PREVIA_estado-da-arte-tratamento.html` (**v11**) | 158.601 | `68da609a 388f57c3 f3c1a9e3 b50d1a6d a47c1de2 faeb35e8 7f41d4ed a0630c60` |
+| `estado-da-arte-tratamento-bambu.md` (**v11**) | 132.812 | `7ce7db9c b9e85425 eaca861a 17387f35 aecbaa4a 5a355873 e374c717 8e48b2fd` |
+| `PREVIA_estado-da-arte-tratamento.html` (**v11**) | 159.414 | `250ac61f 7657b830 2399e56d fe7b48db 7ff77d9b 9f0413af 8ec19b5d 3cfc1c1d` |
 
 **Os hashes da v10, que você auditou, e que ficam aqui para conferência do que mudou:** peça `411f9029 7faca89f
 5ad95a03 07b1b260 f2805048 31aa654f 974b827d 55da1585` (129.394 B) e prévia `ecce0d6a 894cb545 7dfb1783 58ebcd5b
-5db361dd f1a9d27e c5c5e71c f5a4d2b0` (155.632 B). A v11 tem **+2.644 bytes** na peça e **+2.969** na prévia.
+5db361dd f1a9d27e c5c5e71c f5a4d2b0` (155.632 B). A v11 tem **+3.418 bytes** na peça e **+3.782** na prévia. A prévia foi regerada do markdown no mesmo commit, e a contagem de citações na §8 foi remedida.
 
 **Este é o byte da `main` em `9e58aab5`, não o byte do pacote anterior.** A diferença em relação a `3e64a454…` / `b88432d4…` (129.330 e 155.568 bytes) são **duas linhas de referência** da seção [12] e [38]: as fichas de Silva 2011 e de Beraldo e Matsuoka 2014 mudaram de gaveta em 12/12 e os dois links passaram a apontar para `../bambu-tratamento-sustentavel/`. Medido: fora dessas duas linhas, o diff da peça entre o commit do pacote anterior e a `main` é vazio. Se o seu parecer encontrar qualquer outra diferença, é achado.
 
@@ -304,7 +304,7 @@ reescrito por conta própria.
 | **F06** referências | [23] iniciais e título divergentes; [26] "Bamboo as a building material, 1994"; [38] "J. V." e título divergente; [44] "R. de S." e título divergente | [23] **C. K.** e "…in Uganda"; [26] **Jayanetti e Follett, *Bamboo in construction: an introduction*, TRADA/INBAR/DFID, 1998, ISBN 1-900510-03-0**, com a identificação declarada **externa ao objeto** e a razão de a edição de 1994 não se sustentar; [38] **J. H.** e o título do artigo; [44] **L. G. R.** e *Qualidade do tratamento preservativo de bambu (Bambusa vulgaris Schrad.)* |
 | **F07** vigência | "seguem vigentes na data"; decreto sem corte temporal | "validade até 2029 **na lista de agosto de 2024**", com a frase de que validade futura em lista histórica não comprova registro ativo; decreto delimitado a **dezembro de 2025** |
 | **F08** fluoreto | "classifica como não inerte, não como perigoso" junto da ressalva do arsênio | separado: **o resultado de fluoreto, isoladamente, não estabelece periculosidade** (solubilização, NBR 10006); a classificação **global** decorre do **arsênio**; o fluoreto no ensaio de lixiviação ficou abaixo de 150 mg/L |
-| **F09** resíduos autorais | três formulações da Parte 2 | **um** foi corrigido por coerência interna (duração total × intervalo até a inspeção); **dois** dependem de confirmação do autor e **não foram tocados** — resina de reparo: PU injetado ou expansivo; e a natureza da falha da primeira cúpula de 2012 |
+| **F09** resíduos autorais | três formulações da Parte 2 | **os três, confirmados pelo autor em 14/12**: duração total × intervalo até a inspeção (aos três anos); resina do reparo = **PU expansivo MAMONEX® RD70**, com a mesma resina na fixação e no reparo (Painel Imperveg §3.2 e §4); e a falha de 2012 = **rachadura das pontas por esforço de conexão, sem colapso** — a conexão não falhou, transferiu esforço |
 
 **O que não foi feito, e por quê:** não reabri o levantamento fotográfico, não refiz a tabela do Ibama, não ampliei o
 corpus, não criei gate novo e não toquei nas 53 referências anteriores além dos quatro itens que o parecer nomeou.

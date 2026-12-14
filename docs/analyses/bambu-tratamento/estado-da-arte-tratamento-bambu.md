@@ -56,7 +56,7 @@ A cena não é anedota de abertura. Ela é o problema. Não era falta de interes
 
 ### 2.2 2012, Rio de Janeiro: a conexão que não era flexível
 
-A primeira cúpula foi construída em 2012, no Rio de Janeiro, e falhou de modo documentado. A conexão entre os colmos **não era flexível**, e a estrutura não tinha folga para acomodar a movimentação do bambu. A conexão colapsou e rachou os colmos. A correção tentada na época foi encher as pontas de cimento, e depois experimentar resina epóxi.
+A primeira cúpula foi construída em 2012, no Rio de Janeiro, e falhou de modo documentado — mas não colapsou. A conexão entre os colmos **não era flexível**, e a estrutura não tinha folga para acomodar a movimentação do bambu. O esforço mecânico transferido pela ligação rígida concentrou-se nas **pontas dos colmos, que racharam**; a vara inteira estourou nas pontas. A estrutura foi reparada e seguiu em uso, e o que ficou registrado é o estado que a tornava suscetível ao colapso, não o colapso. O que não aconteceu importa tanto quanto o que aconteceu: o dano foi de **rachadura de ponta por esforço de conexão**, e não de falha da conexão nem de queda da estrutura. A correção tentada na época foi encher as pontas de cimento, e depois experimentar resina epóxi.
 
 Duas lições saíram dali, e as duas são de projeto, não de tratamento químico. A primeira é que **o bambu trabalha**: a peça muda de dimensão com a umidade, e uma ligação rígida transfere essa variação para o colmo, que racha. A segunda é que **reparo em ponta de colmo é ponto fraco**: preencher a ponta com material rígido resolve a entrada de água e cria outra concentração de esforço. A conexão semiflexível que este autor usa desde então nasceu dessa falha, e não de uma preferência de desenho.
 
@@ -74,7 +74,7 @@ A estrutura funcionou. E o consumo de poliuretano foi **muito alto**, o que viro
 
 Em **2017**, depois de três anos de exposição, fiz uma inspeção e encontrei **oito varas rachadas** entre as 165. Oito em 165 dá **4,85%**, e o número vale apenas pelo que é: a proporção de varas com rachadura naquela inspeção. Não é taxa anual de falha, não é medida de durabilidade, e não diz nada sobre as outras 157.
 
-O reparo foi feito no local, com a estrutura em pé: poliuretano expansivo injetado nas fissuras, superfícies lixadas, impermeabilização refeita. É o único registro de manutenção desses anos, e o que ele mostra de mais útil é a possibilidade de manter a estrutura montada e tratar a peça doente no lugar. O que não foi medido, e faço questão de dizer, é quanto da capacidade a peça reparada recuperou: não houve ensaio antes nem depois, e sem isso a recuperação é expectativa.
+O reparo foi feito no local, com a estrutura em pé, e a resina usada está identificada no anúncio técnico da própria obra: **poliuretano expansivo MAMONEX® RD70, aplicado com seringa descartável** nas fissuras — a mesma resina com que a montagem de 2014 fixou os colmos e cobriu as conexões (Painel Técnico Imperveg®, §3.2 e §4, custodiado na frente CÚPULAS-GEODÉSICAS). Depois do preenchimento, superfícies lixadas e impermeabilização refeita. É o único registro de manutenção desses anos, e o que ele mostra de mais útil é a possibilidade de manter a estrutura montada e tratar a peça doente no lugar. O que não foi medido, e faço questão de dizer, é quanto da capacidade a peça reparada recuperou: não houve ensaio antes nem depois, e sem isso a recuperação é expectativa.
 
 O que falhou naquela estrutura não foi a malha, foi a cobertura. O velcro foi soltando, as peças de papelão resinado se deformaram e por ali entrou água. Uma cobertura desenhada para montar e desmontar passou a enfrentar as exigências de instalação permanente, e não foi feita para isso. Falha de envelope, em componente concebido para outra condição de uso, não é falha do sistema de conexão, e o texto não usa uma para julgar a outra.
 
@@ -98,7 +98,7 @@ Esse último ponto é o mais importante desta parte para o argumento do texto. *
 
 ### 2.7 O que esta série é, e o que ela não é
 
-**A série não é uma sequência de êxito**: é uma sequência de tentativas em que a primeira falhou de modo documentado, a segunda custou caro em resina, a terceira resistiu três anos e meio com um reparo, e a inspeção que o texto registra na seção 2.4 ocorreu aos três anos de exposição, e a quarta foi vendida antes que o mecanismo pudesse ser aprofundado. O que se acumulou foi conhecimento de detalhamento — onde a ligação cede, onde a água entra, onde o sol racha —, e não conhecimento de preservação medida.
+**A série não é uma sequência de êxito**: é uma sequência de tentativas em que a primeira rachou nas pontas e foi reparada, sem colapsar, a segunda custou caro em resina, a terceira resistiu três anos e meio com um reparo, e a inspeção que o texto registra na seção 2.4 ocorreu aos três anos de exposição, e a quarta foi vendida antes que o mecanismo pudesse ser aprofundado. O que se acumulou foi conhecimento de detalhamento — onde a ligação cede, onde a água entra, onde o sol racha —, e não conhecimento de preservação medida.
 
 Isso delimita o que este texto pode fazer com a própria experiência, e a delimitação é o que permite usá-la sem inflá-la:
 
