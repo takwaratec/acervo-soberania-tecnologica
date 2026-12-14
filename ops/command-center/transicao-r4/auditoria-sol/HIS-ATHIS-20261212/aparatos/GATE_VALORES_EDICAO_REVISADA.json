@@ -1,0 +1,158 @@
+{
+ "schema": "GATE_VALORES_EDICAO_REVISADA",
+ "gerado_em": "2026-12-13",
+ "frente": "HIS-ATHIS",
+ "o_que_mede": "para cada afirmacao numerica introduzida ou alterada nesta edicao, a pagina do binario custodiado em que o numero aparece",
+ "metodo": "busca literal do valor no texto extraido do PDF custodiado, sem heuristica de deslocamento",
+ "resultado": {
+  "testadas": 24,
+  "achadas": 24
+ },
+ "itens": [
+  {
+   "afirmacao": "202 mil reais / 202.000",
+   "fonte": "bastos-2023-athis.pdf",
+   "pagina": 107,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "5 mil por arquiteto",
+   "fonte": "bastos-2023-athis.pdf",
+   "pagina": 107,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "5 meses de cronograma",
+   "fonte": "bastos-2023-athis.pdf",
+   "pagina": 166,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "30 arquitetos",
+   "fonte": "bastos-2023-athis.pdf",
+   "pagina": 26,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "58 famílias atendidas",
+   "fonte": "bastos-2023-athis.pdf",
+   "pagina": 26,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "5,84 por cento",
+   "fonte": "bastos-2023-athis.pdf",
+   "pagina": 173,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "144 horas",
+   "fonte": "bastos-2023-athis.pdf",
+   "pagina": 107,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "151 famílias Codhab",
+   "fonte": "sombrio-2025-melhoria-habitacional.pdf",
+   "pagina": 23,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "kit banheiro 21.952,54",
+   "fonte": "sombrio-2025-melhoria-habitacional.pdf",
+   "pagina": 174,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "kit cômodo 27.828,45",
+   "fonte": "sombrio-2025-melhoria-habitacional.pdf",
+   "pagina": 174,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "9 atendimentos 6+3",
+   "fonte": "costa-2026-assistencia-tecnica.pdf",
+   "pagina": 76,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "10 e 57 m2",
+   "fonte": "simoes-leder-2024-assentamento-seriado.pdf",
+   "pagina": 20,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "1 bilhão OGU / 115 milhões / 1,7 bilhão",
+   "fonte": "ipea-nt48-melhorias-athis.pdf",
+   "pagina": 8,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "84/98/95 modificadas",
+   "fonte": "monteiro-2022-metodo-percepcao-valor-his.pdf",
+   "pagina": 9,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "valorização 26,3 e 54,5",
+   "fonte": "monteiro-2022-metodo-percepcao-valor-his.pdf",
+   "pagina": 9,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "15 a 20 por cento operação",
+   "fonte": "barros-2012-formacao-profissional-construcao.pdf",
+   "pagina": 335,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "12,90 elevação de alvenaria",
+   "fonte": "barros-2012-formacao-profissional-construcao.pdf",
+   "pagina": 333,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "96,77 por cento",
+   "fonte": "barros-2012-formacao-profissional-construcao.pdf",
+   "pagina": 281,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "0,636 e 0,914",
+   "fonte": "abreu-2025-habitacao-interesse-social.pdf",
+   "pagina": 15,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "67 observações do coordenador",
+   "fonte": "abreu-2025-habitacao-interesse-social.pdf",
+   "pagina": 7,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "2% deduzidos Fundo de Apoio e CSC",
+   "fonte": "ipea-modelagem-logica-cau.pdf",
+   "pagina": 15,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "PET, madeira, telhas",
+   "fonte": "scotton-2021-athis-habitat-saudavel.pdf",
+   "pagina": 9,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "pós-ocupação Rangel",
+   "fonte": "rangel-2020-habitacao-interesse-social.pdf",
+   "pagina": 1,
+   "estado": "ACHADO"
+  },
+  {
+   "afirmacao": "matutino de outubro",
+   "fonte": "ludmila-correia-2010-conforto-ambiental-his.pdf",
+   "pagina": 105,
+   "estado": "ACHADO"
+  }
+ ],
+ "limite": "achar o numero na pagina nao prova que ele significa ali o que o texto afirma. Prova que o numero existe na fonte. A leitura semantica segue sendo trabalho de auditor"
+}

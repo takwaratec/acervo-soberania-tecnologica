@@ -28,22 +28,22 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 42541,
-   "sha256": "db8ae957fd290be6fc13ebfe4a9d1ae0f4366294e499be0d49ee791ffffcb6e0",
+   "bytes": 52449,
+   "sha256": "13021a41359a8dbd010e44056773b73898221b8e5d258dc241c48de35e0408bc",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 36084,
-   "sha256": "c15e4716c98306c38dc5fb47158651eaed8b10e42cd6ddc175fb5c72533021df",
+   "bytes": 38988,
+   "sha256": "bc36ce3260124338d57a1dede8648dd0171ae6309f7160eacd3c763ed20f8750",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
-   "bytes": 2062,
-   "sha256": "f0c6536ea75c021b5c8d68bb6d8f9cdb545996edd287968c29f9c621f1733aaa",
+   "bytes": 2726,
+   "sha256": "3aa763abdef6c0758cb01fa38dd41fb30142db818a459f11db2dca86baa2f430",
    "metodo": "git_show_no_commit",
    "papel": "aritmética 53/116/111"
   },
@@ -67,6 +67,13 @@
    "sha256": "146f329ec7ae7e0232800c3058e1670f3ed7ff1b4dd321d19c40b398fa01d789",
    "metodo": "publicado_neste_pacote",
    "papel": "aparato: 129 citações e o deslocamento de página por obra"
+  },
+  {
+   "caminho_no_repositorio": "ops/command-center/transicao-r4/auditoria-sol/HIS-ATHIS-20261212/aparatos/GATE_VALORES_EDICAO_REVISADA.json",
+   "bytes": 3960,
+   "sha256": "9fa8cbe681f5d4473ca631389f002339455c8949513e6e6ba965bff039ccc0a2",
+   "metodo": "publicado_neste_pacote",
+   "papel": "aparato: 24 afirmacoes numericas desta edicao conferidas contra a pagina do binario, 24 achadas"
   }
  ],
  "custodia_privada": {
@@ -130,5 +137,165 @@
   "status": "NAO_RODADA",
   "por_que": "declarado em voz alta, não escondido. A auditoria local Codex/Luna mede o publicado e o que não está publicado, e o autor sabe que ela não rodou. Este manifesto não a apresenta como feita",
   "aviso": "Art. 5.2 da Constituição R4 manda a esteira local preceder a externa, e ela NÃO rodou. Este manifesto declara isso em vez de omitir. O soberano pediu o despacho externo agora e essa é a decisão dele, registrada aqui para que nenhum leitor futuro leia o pacote como se a esteira tivesse passado."
+ },
+ "resposta_ao_parecer": {
+  "parecer": "SOL, 13/12/2026, veredito REPROVADO com correcoes localizadas, 24 furos",
+  "o_que_esta_edicao_faz": "acata todos os furos DERRUBA e RESSALVA, corrige o texto publicado e a custodia, e incorpora Bastos (2023), Sombrio (2025) e Costa (2026)",
+  "o_que_esta_edicao_recusa": "nada. Nao ha furo recusado nesta resposta",
+  "mapa": [
+   {
+    "furo": "F01",
+    "tratamento": "subtitulo e front matter deixam de afirmar 53. O texto passa a declarar 23 obras citadas, 116 objetos custodiados e 111 nomes no bloco de custodia",
+    "onde": "docs/analyses/athis/estado-da-arte.md e NOTA_DE_CUSTODIA.md"
+   },
+   {
+    "furo": "F02",
+    "tratamento": "cinco objetos renomeados na custodia a partir da folha de rosto, com bytes e sha256 preservados, e registro no bloco identidades_corrigidas. Os dois pares que o parecer mandou verificar tambem estavam trocados",
+    "onde": "docs/analyses/athis/MANIFESTO_CUSTODIA.json"
+   },
+   {
+    "furo": "F03",
+    "tratamento": "a edicao de leitura tem paginacao propria e o hash do manuscrito com paginacao explicita difere dela por construcao. Esta edicao declara o hash do texto publicado, que e o objeto auditado",
+    "onde": "manifesto de custodia, bloco peca"
+   },
+   {
+    "furo": "F04",
+    "tratamento": "a secao separa as tres variaveis. Modificadas 84, 98 e 95 por cento em Porto Alegre nao e o mesmo dado que reforma sem assistencia em Uberlandia, e o texto passa a dizer que sao duas cidades",
+    "onde": "A reforma que ninguem projetou"
+   },
+   {
+    "furo": "F05",
+    "tratamento": "saida da familia original separada da intencao de saida da familia atual, com valorizacao imobiliaria em 26,3 e 54,5 por cento",
+    "onde": "A reforma que ninguem projetou"
+   },
+   {
+    "furo": "F06",
+    "tratamento": "areas invertidas corrigidas, 10 m2 para o pavimento superior e 57 para o terreo, e a grandeza e area privativa no lote",
+    "onde": "O metro quadrado que o programa orcou"
+   },
+   {
+    "furo": "F07",
+    "tratamento": "a regua passa a ser descrita como medida de construtibilidade e nao de qualidade habitacional, a conclusao sobre a execucao sai, e o indicador de coordenador de projeto fica com 67 observacoes",
+    "onde": "O que a regua mede quando o projeto entra na conta e conclusao"
+   },
+   {
+    "furo": "F08",
+    "tratamento": "entrega substituida por inspecao, com a natureza pos-ocupacao declarada",
+    "onde": "A casa nao e o unico produto"
+   },
+   {
+    "furo": "F09",
+    "tratamento": "recorte do periodo matutino de outubro acrescentado, e os 63 por cento passam a ser declaracao de entrevista",
+    "onde": "A conta que o morador paga"
+   },
+   {
+    "furo": "F10",
+    "tratamento": "tese substituida por dissertacao, e os 12,90 por cento passam a nomear elevacao de alvenaria, com 15 a 20 por cento para o conjunto das atividades de operacao",
+    "onde": "Quem foi formado para assessorar"
+   },
+   {
+    "furo": "F11",
+    "tratamento": "Santos et al. substituido por Azevedo et al., primeira autora Luisa dos Santos Azevedo, em cinco chamadas",
+    "onde": "texto inteiro"
+   },
+   {
+    "furo": "F12",
+    "tratamento": "o caso do escritorio modelo passa a ser apresentado como extensao universitaria, nao como demonstracao do modelo de residencia",
+    "onde": "Quem foi formado para assessorar"
+   },
+   {
+    "furo": "F13",
+    "tratamento": "quarta modalidade incorporada, com citacao direta do art. 4o da Lei 11.888, e registrada a omissao da nota tecnica que enumerou tres",
+    "onde": "A lei que existe e a pratica que nao se consolidou"
+   },
+   {
+    "furo": "F14",
+    "tratamento": "lei deixa de criar cargo e passa a instituir servico permanente e gratuito com apoio financeiro da Uniao",
+    "onde": "abertura"
+   },
+   {
+    "furo": "F15",
+    "tratamento": "o bilhao passa a ser do FNHIS, e a modalidade fica com 61 projetos e 115 milhoes diante de 1,7 bilhao de demanda",
+    "onde": "O dinheiro que a lei nao vinculou"
+   },
+   {
+    "furo": "F16",
+    "tratamento": "base de calculo dos 2 por cento apresentada como liquida, com deducao do fundo de apoio e do centro de servicos compartilhados",
+    "onde": "O dinheiro que a lei nao vinculou"
+   },
+   {
+    "furo": "F17",
+    "tratamento": "a negativa absoluta sai. O texto afirma fragmentacao e ausencia de continuidade, nao inexistencia de politica",
+    "onde": "conclusao"
+   },
+   {
+    "furo": "F18",
+    "tratamento": "a fragilidade passa a ser o mutirao sem acompanhamento definido, nao o mutirao como modalidade",
+    "onde": "conclusao"
+   },
+   {
+    "furo": "F19",
+    "tratamento": "quatro medidas de atendimento entram no texto e a lacuna fica delimitada a serie comparavel de cobertura, custo, continuidade e resultado",
+    "onde": "O que o conjunto mede e o que ele deixou de medir"
+   },
+   {
+    "furo": "F20",
+    "tratamento": "secao nova com o contrato do Edital 006/2020, 202 mil reais, 5 meses, 30 arquitetos, 58 familias e a ordem de grandeza de 3.483 reais por familia, com o limite de que nao e custo de obra",
+    "onde": "O contrato que existiu, com prazo, valor e equipe"
+   },
+   {
+    "furo": "F21",
+    "tratamento": "quatro grandezas economicas separadas, com os kits de 21.952,54 e 27.828,45 reais apresentados como orcamento de intervencao e nao de assessoria",
+    "onde": "O que o conjunto mede e nao mede"
+   },
+   {
+    "furo": "F22",
+    "tratamento": "o servico em rotina deixa de ser negado. O projeto ATHOS entra com observacao participante, caderno executivo, orcamento e oficina, e a lacuna fica na avaliacao longitudinal",
+    "onde": "O que o conjunto mede e nao mede"
+   },
+   {
+    "furo": "F23",
+    "tratamento": "a negativa tematica cai. Scotton entra com garrafas plasticas, madeira e telhas metalicas, e a lacuna fica no desempenho, na durabilidade e na viabilidade",
+    "onde": "O que o conjunto mede e nao mede"
+   },
+   {
+    "furo": "F24",
+    "tratamento": "clima deixa de ser so motivacao. Garrefa, Correia e Costa entram como diagnostico e requisito, e a lacuna fica na avaliacao comparada de desempenho e custo",
+    "onde": "O que o conjunto mede e nao mede"
+   }
+  ],
+  "contagem": "24 furos do parecer, 24 tratados. Nenhum recusado",
+  "o_que_nao_muda": "a tese central, o recorte do eixo e a edicao de leitura, que segue sem aparato, sem pagina e sem bastidor",
+  "acatamento_do_parecer_do_teco": {
+   "rodada": "TECO R1, read-only, 13/12/2026, veredito REPROVADO com 4 furos",
+   "acatados": [
+    {
+     "furo": "identidade de bbd77d29be31",
+     "era": "descrito como tese sobre geoprocessamento e Sol Nascente",
+     "e": "dissertacao de 2012 sobre geoprocessamento para gestao de bens patrimoniais e prediais. A expressao Sol Nascente vinha do nome errado do arquivo, e foi corrigida no objeto, no manifesto e no staging local"
+    },
+    {
+     "furo": "generalizacao sobre ausencia de serie",
+     "conserto": "a afirmacao passa a valer para o conjunto de obras examinado, com a frase que delimita o escopo"
+    },
+    {
+     "furo": "generalizacao sobre custo de obra e custo de assessoria",
+     "conserto": "a frase generalizante sai. O texto passa a dizer que as fontes separam as grandezas e que o erro e de quem soma tudo sob a palavra melhoria"
+    }
+   ],
+   "nao_acatado": [
+    {
+     "furo": "valores dos kits sem associacao inequivoca",
+     "razao": "a pagina 174 nomeia a figura 64 antes de 21.952,54 e a figura 65 antes de 27.828,45, e o texto passa a citar as figuras para tornar a associacao verificavel. Nao e defeito do texto, e limite da extracao usada na rodada"
+    }
+   ],
+   "o_que_a_rodada_nao_prova": "a leitura do Teco nao substitui a conferencia de todas as chamadas, e ele proprio declara isso. O parecer ficou em 7.712 bytes e nao foi recusa"
+  }
+ },
+ "versao_dos_aparatos": {
+  "GATE_VALOR_POR_PAGINA.json": "mede a edicao anterior do texto, sha256 3e3c57d12b3d. Nao foi refeito para a edicao revisada, e a diferenca entre os dois hashes e o que o furo F03 apontou",
+  "GATE_FICHAS.json": "mede as fichas da gaveta, nao o texto, e segue valido",
+  "CITACOES_ESTADO_DA_ARTE.json": "mede a edicao anterior. A edicao revisada tem 27 chamadas autor-ano e uma secao a mais",
+  "GATE_VALORES_EDICAO_REVISADA.json": "mede esta edicao, e e o aparato que responde ao furo F03"
  }
 }
