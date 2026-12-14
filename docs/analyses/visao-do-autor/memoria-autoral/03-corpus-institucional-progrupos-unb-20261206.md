@@ -160,7 +160,7 @@ Não é contradição: são **duas coordenações de naturezas distintas**, conf
 
 É uma **parceria com duas coordenações**, uma de campo e uma institucional — e é isso que os textos editoriais devem dizer, sem hierarquizar as duas em coordenação e subordinação.
 
-**Um problema de nome fica aberto, e não é pequeno.** Os anais grafam o docente do IFB como "**Vicente Virgolino de Souza Neto**". O autor declara (10/12/2026) que **não conhece** esse "de Souza Neto" e que o coordenador encarregado é **Vicente Virgolino da Silva** — e que são pessoas diferentes. Ou os anais erraram o nome do coordenador, ou "de Souza Neto" é um terceiro de quem o autor não tem notícia. **O corpus não decide**: o nome que os anais trazem não confere com o nome que o autor reconhece. Fica registrado como divergência de nome a resolver na fonte, e contra o front matter do `caderno-04`, que ainda sustenta a identidade revogada.
+**A grafia "de Souza Neto" é erro e não tem referente.** Os anais escrevem "**Vicente Virgolino de Souza Neto**"; o autor declara (10/12/2026) que **não existe esse Souza Neto em lugar nenhum** e que o coordenador encarregado é **Vicente Virgolino (da Silva)** — outra pessoa. Não é divergência entre duas fontes que o corpus não resolve: é **nome a eliminar**. O nome correto é o que o autor reconhece, e os anais, que são registro histórico, mantêm a grafia errada sem que ela seja usada como identidade.
 
 **Situação desta distinção, declarada:** a divisão das duas coordenações é do autor (10/12/2026) e **não estava nos documentos**. A coordenação de campo repousa em declaração; a institucional repousa em declaração **acrescida** de um vestígio documental — o documento primário atribui a coordenação a quem o assinou.
 

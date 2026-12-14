@@ -455,10 +455,12 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Permite afirmar:** que não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral — declaração do próprio caderno, §14
 - **Permite afirmar:** que o repositório já praticava a distinção entre o que a evidência sustenta e o que não sustenta (§13.1 e §13.2) antes do instrumento 04 desta frente
 - **Permite afirmar:** que o próprio front matter do caderno registra uma decisão do autor de 01/08/2026 sobre a identidade do docente do IFB — decisão que o autor REVOGOU em 10/12/2026 (ver U43)
+- **Permite afirmar:** que o caderno foi fichado pela frente em 10/12/2026 — ver 06-fichamento-caderno-04-20261210.md, com os pontos em que ele antecede a régua R4 e os que exigem atualização
 - **Não permite:** fornecer a evidência que falta: é revisão normativa, não relatório de ensaio; não há laudo no caderno
 - **Não permite:** que o sistema híbrido esteja coberto por alguma norma — o caderno conclui o contrário
 - **Não permite:** que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor
 - **Não permite:** sustentar a identidade entre 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' — o autor nega; são pessoas distintas (10/12/2026)
+- **Não permite:** ser tomado como conforme à régua R4: foi escrito antes de ela existir, e seu front matter ainda registra a identidade P-01 revogada em 10/12/2026
 - **Nota:** 543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. O front matter contém uma decisão de identidade de 01/08/2026 que o autor revogou em 10/12/2026 — registrada em U43, não apagada
 
 ### U39 — '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — matriz do eixo bambu
@@ -501,9 +503,9 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 
 **Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** NENHUMA das fichas 00–05 (esta unidade nasce com a declaração)
 
-- **Permite afirmar:** que 'Vicente Virgolino de Souza Neto' (anais) e 'Vicente de Paulo Borges Virgolino da Silva' (capa PIBITI) são PESSOAS DIFERENTES, conforme declaração do autor em 10/12/2026
-- **Permite afirmar:** que o docente do IFB que o autor reconhece como coordenador encarregado é Vicente Virgolino da Silva
-- **Permite afirmar:** que o autor não conhece o 'Vicente de Souza Neto' atribuído pelos anais
+- **Permite afirmar:** que 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' são PESSOAS DIFERENTES, conforme declaração do autor em 10/12/2026
+- **Permite afirmar:** que o autor reconhece como coordenador encarregado perante o IFB o Vicente Virgolino (da Silva)
+- **Permite afirmar:** que o autor não reconhece a existência de nenhum 'Souza Neto' nessa cadeia — a grafia dos anais é erro a corrigir
 - **Não permite:** identificar qual pessoa corresponde ao nome do PN1 que assina a capa PIBITI — a capa traz 'Vicente de Paulo Borges Virgolino da Silva' e a declaração é sobre outro nome
 - **Não permite:** que a decisão de 01/08/2026 esteja correta: foi revogada
 - **Nota:** declaração em áudio, 10/12/2026. Revoga a nota_editorial P-01 do caderno 04 (decisão de 01/08/2026), que este instrumento NÃO altera — o front matter é do caderno, e mudá-lo é ato do autor
@@ -517,7 +519,7 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Permite afirmar:** que o painel usou colmos de bambu com resina de PU vegetal (de mamona) e foi ensaiado em tubo de impedância acústica
 - **Não permite:** que seja produção própria do autor — é pesquisa de terceiro com apoio técnico
 - **Não permite:** resultado ou desempenho acústico: o relatório final PIBIT está em disco e não foi lido nesta rodada
-- **Nota:** o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. A ficha 03 §7 citou este trabalho sem nomear a orientadora, e o 04 o classificava como NAO_LIDO. Divergência de grafia a conferir: anais escrevem 'Ludmila', o autor disse 'Ludmilla'; o sobrenome do bolsista aparece como 'Aciole' nos anais
+- **Nota:** o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. Grafia conferida na fonte do repositório: Profª. Dra. Ludmila de Araújo Correia (uma única forma em toda a peça; a variante 'Ludmilla' veio de transcrição de áudio e é descartada). A ficha 03 §7 citou este trabalho sem nomear a orientadora.
 
 ## 5. O que a classificação revela, e não estava declarado antes
 

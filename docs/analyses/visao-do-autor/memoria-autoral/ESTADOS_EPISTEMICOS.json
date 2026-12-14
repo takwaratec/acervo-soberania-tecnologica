@@ -576,13 +576,15 @@
     "que a casa já publicou, em 03/08/2026, revisão normativa sobre o caminho do protótipo à conformidade, com DOI 10.5281/zenodo.21780878 (v1.4)",
     "que não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral — declaração do próprio caderno, §14",
     "que o repositório já praticava a distinção entre o que a evidência sustenta e o que não sustenta (§13.1 e §13.2) antes do instrumento 04 desta frente",
-    "que o próprio front matter do caderno registra uma decisão do autor de 01/08/2026 sobre a identidade do docente do IFB — decisão que o autor REVOGOU em 10/12/2026 (ver U43)"
+    "que o próprio front matter do caderno registra uma decisão do autor de 01/08/2026 sobre a identidade do docente do IFB — decisão que o autor REVOGOU em 10/12/2026 (ver U43)",
+    "que o caderno foi fichado pela frente em 10/12/2026 — ver 06-fichamento-caderno-04-20261210.md, com os pontos em que ele antecede a régua R4 e os que exigem atualização"
    ],
    "nao_permite": [
     "fornecer a evidência que falta: é revisão normativa, não relatório de ensaio; não há laudo no caderno",
     "que o sistema híbrido esteja coberto por alguma norma — o caderno conclui o contrário",
     "que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor",
-    "sustentar a identidade entre 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' — o autor nega; são pessoas distintas (10/12/2026)"
+    "sustentar a identidade entre 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' — o autor nega; são pessoas distintas (10/12/2026)",
+    "ser tomado como conforme à régua R4: foi escrito antes de ela existir, e seu front matter ainda registra a identidade P-01 revogada em 10/12/2026"
    ],
    "nota": "543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. O front matter contém uma decisão de identidade de 01/08/2026 que o autor revogou em 10/12/2026 — registrada em U43, não apagada"
   },
@@ -649,9 +651,9 @@
    "estado_acesso": "LIDO_INTEGRAL",
    "registrado_em": "NENHUMA das fichas 00–05 (esta unidade nasce com a declaração)",
    "permite": [
-    "que 'Vicente Virgolino de Souza Neto' (anais) e 'Vicente de Paulo Borges Virgolino da Silva' (capa PIBITI) são PESSOAS DIFERENTES, conforme declaração do autor em 10/12/2026",
-    "que o docente do IFB que o autor reconhece como coordenador encarregado é Vicente Virgolino da Silva",
-    "que o autor não conhece o 'Vicente de Souza Neto' atribuído pelos anais"
+    "que 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' são PESSOAS DIFERENTES, conforme declaração do autor em 10/12/2026",
+    "que o autor reconhece como coordenador encarregado perante o IFB o Vicente Virgolino (da Silva)",
+    "que o autor não reconhece a existência de nenhum 'Souza Neto' nessa cadeia — a grafia dos anais é erro a corrigir"
    ],
    "nao_permite": [
     "identificar qual pessoa corresponde ao nome do PN1 que assina a capa PIBITI — a capa traz 'Vicente de Paulo Borges Virgolino da Silva' e a declaração é sobre outro nome",
@@ -674,7 +676,7 @@
     "que seja produção própria do autor — é pesquisa de terceiro com apoio técnico",
     "resultado ou desempenho acústico: o relatório final PIBIT está em disco e não foi lido nesta rodada"
    ],
-   "nota": "o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. A ficha 03 §7 citou este trabalho sem nomear a orientadora, e o 04 o classificava como NAO_LIDO. Divergência de grafia a conferir: anais escrevem 'Ludmila', o autor disse 'Ludmilla'; o sobrenome do bolsista aparece como 'Aciole' nos anais"
+   "nota": "o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. Grafia conferida na fonte do repositório: Profª. Dra. Ludmila de Araújo Correia (uma única forma em toda a peça; a variante 'Ludmilla' veio de transcrição de áudio e é descartada). A ficha 03 §7 citou este trabalho sem nomear a orientadora."
   }
  ]
 }
