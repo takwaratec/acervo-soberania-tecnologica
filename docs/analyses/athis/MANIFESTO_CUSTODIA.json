@@ -17,24 +17,36 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 52449,
-   "sha256": "13021a41359a8dbd010e44056773b73898221b8e5d258dc241c48de35e0408bc"
+   "bytes": 53791,
+   "sha256": "0b18e1dcdb89d1863e754540bf117ddc990fa990b3ac759227cb728c2369b2d8"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "8b8cb9664698ae0af7da8efb432a61a964af16e4eba6908a2098c5e9b4ae6a29",
-   "bytes": 86378,
+   "sha256": "e89c996d2839d5c5023d624a7069a8c774fc37389cb78b616d42e76234d12d0b",
+   "bytes": 87403,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
-   "nota": "edicao revisada, com as correcoes de atribuicao, de enumeracao legal, de orcamento e de lacunas",
+   "nota": "edicao de fechamento da segunda leitura, com os dez itens acatados",
    "paginas": 15,
-   "data": "2026-12-13"
+   "data": "2026-12-14"
   },
   "edicoes_anteriores": [
    {
     "data": "2026-12-10",
     "bytes": 79370,
     "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-13",
+    "bytes": 86378,
+    "sha256": "8b8cb9664698ae0af7da8efb432a61a964af16e4eba6908a2098c5e9b4ae6a29",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 87354,
+    "sha256": "7893bda91554e19f",
     "estado": "substituida"
    }
   ]
@@ -870,18 +882,15 @@
   }
  ],
  "reconciliacao": {
-  "texto_cita": 23,
   "objetos_custodiados": 116,
-  "nomes_distintos": 111,
-  "mesmo_trabalho_em_arquivos_diferentes": {
-   "barros-monteiro-2022-jane-jacobs.pdf": 2,
-   "joyce-santos-2009.pdf": 2,
-   "oliveira-villa-2024-covid-his.pdf": 2,
-   "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf": 2,
-   "simoes-leder-2024-assentamento-seriado.pdf": 2
-  },
-  "leitura": "23 e o numero de trabalhos que o texto publicado cita, contados por autor e ano. 116 e o lote conferido inteiro, um objeto por sha256. 111 sao os nomes distintos, porque cinco titulos aparecem em dois arquivos. Conferir a gaveta inteira e citar parte dela e o procedimento.",
-  "nota": "governanca/athis/NOTA_DE_CUSTODIA.md explica os tres numeros para leitor externo."
+  "nomes_distintos": 116,
+  "mesmo_trabalho_em_arquivos_diferentes": {},
+  "leitura": "27 e o numero de referencias distintas do texto, sendo 26 trabalhos e a Lei 11.888 de 2008. 116 e o lote conferido inteiro. Depois do saneamento de 13/12/2026 os 116 objetos tem 116 nomes distintos, porque os cinco pares de nome repetido eram arquivos mal nomeados e nao edicoes da mesma obra. Nome distinto nao prova obra distinta, e essa conferencia nao foi feita objeto por objeto.",
+  "nota": "governanca/athis/NOTA_DE_CUSTODIA.md explica os tres numeros para leitor externo.",
+  "referencias_no_texto": 27,
+  "trabalhos_citados": 26,
+  "fontes_normativas_citadas": 1,
+  "nota_de_campo_legado": "o campo texto_cita, que declarava 23, foi removido em 2026-12-14. Ele media a versao anterior do texto e contradizia referencias_no_texto"
  },
  "identidades_corrigidas": {
   "quando": "2026-12-13",
