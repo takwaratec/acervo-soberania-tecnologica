@@ -1,0 +1,320 @@
+{
+  "schema": "TAKWARATEC_R4_AUDIT_MANIFEST_R1",
+  "versao": "2.0.0",
+  "manifest_id": "MERCADO-E-ATORES-AUDITORIA-EXTERNA-20261214-R1",
+  "status": "ABERTO",
+  "gerado_utc": "2026-12-14T20:39:53+00:00",
+  "tipo": "CONTEUDO",
+  "frente": "mercado-e-atores",
+  "autoridade": "Fabio F. Resck — pedido de auditoria externa do conjunto, 2026-12-14",
+  "alvo_branch": "main",
+  "alvo_commit": "117c84a51e323b9a52a1a0745bc47bbdbb930d55",
+  "alvo_nota": "alvo_commit e o ultimo commit que mudou os bytes auditados. O manifesto nao nomeia o proprio commit: um objeto nao pode conter o proprio hash. Quem audita compara alvo_commit ao ultimo commit de CONTEUDO, nunca ao HEAD.",
+  "aviso_de_leitura": "Este arquivo descreve o alvo_commit acima e vale apenas para ele; o nome do arquivo carrega o alvo. O objeto auditado e o dossie HTML unico, que visivelmente traz o sumario, a abertura executiva e as pecas; os arquivos .md da mesma pasta sao o fonte conferivel. Nao ha ponteiro em ops/command-center/auditoria-atual/: a entrada do pacote e este manifesto, ao lado da resposta de hashes.",
+  "o_que_esta_auditoria_e": "CONTEUDO e FIDELIDADE A FONTE, do conjunto. Nao e auditoria de runtime, de codigo ou de autoridade. Mede se o dossie, lido como peca unica, sustenta o que afirma; se as partes se contradizem; e se a peca serve ao decisor de politica publica.",
+  "pedido_do_soberano": "Parecer do conjunto da obra — documento HTML completo, com todas as abas — e, separadamente, apontamento de complementacao de pesquisa, conferencia de dados e adequacao da peca para orientar tomada de decisao em politica publica.",
+  "objeto": {
+    "dossie_html": "docs/analyses/mercado-e-atores/DOSSIE_MERCADO_E_ATORES_20261214.html — objeto principal; arquivo unico, sumario em cinco grupos, abertura executiva na primeira posicao",
+    "pecas_md": "docs/analyses/mercado-e-atores/*.md — fonte conferivel de cada peca do dossie",
+    "gerador_do_dossie": "gerador/gerar_dossie.py em _privado do eixo, nao publicado neste repositorio; o HTML declara o sha256 do fonte no rodape",
+    "nota": "a contagem de pecas, de codigos de comeX con e de fontes NAO e escrita aqui: e calculada no bloco denominador, num lugar so"
+  },
+  "estado_declarado": {
+    "homologacao_automatica": false,
+    "o_que_a_homologacao_interna_NAO_e": "Nao e homologacao cientifica por par, nao e parecer juridico, nao substitui esta auditoria. Se voce apontar furo material, o estado reverte para em-revisao-documental.",
+    "rodadas_internas": "a auditoria interna do conjunto (rodada de conselho) ja apontou sete inconsistencias, todas corrigidas nesta versao; os pareceres internos estao declarados no BRIEF anexo",
+    "tese_declarada_fora_da_pergunta": "A peca NAO afirma que o gargalo do bambu brasileiro e a industria, nem que o pais nao fabrica o que consome: essas formulas causais foram rebaixadas a hipotese declarada. Afirmar que o texto as afirma, se as encontrar, e achado."
+  },
+  "pergunta": "O dossie de mercado e atores do bambu, lido como peca unica, sustenta com fonte identificada cada afirmacao que faz, e as partes do conjunto se sustentam sem se contradizer?",
+  "parte_1_perguntas": [
+    {
+      "id": "Q1",
+      "pergunta": "Cada numero do dossie (valor de comercio, deficit, razao, participacao por unidade da federacao, area de obra, valor de edital, valor gasto) confere com a fonte que o dossie lhe atribui?",
+      "arquivo": "dossie HTML, pecas comex, editais, verbas e obras em .md",
+      "criterio": "Numero presente na fonte nao basta: o sujeito do numero tem de ser o sujeito da fonte. Arredondamento nao e erro; atribuir valor de teto a valor contratado, ou media aritmetica a contrato, e erro."
+    },
+    {
+      "id": "Q2",
+      "pergunta": "As partes do conjunto se contradizem entre si — abertura executiva, estado da arte, sintese, pecas de dinheiro e de base medida?",
+      "arquivo": "dossie HTML inteiro e os .md",
+      "criterio": "Contagem que evoluiu e sobreviveu no indice, causalidade que a propria peca nega em outro ponto, escopo que a peca reivindica e nao mediu, degrau de dinheiro publico confundido (teto, solicitado, concedido, contrato, desembolso)."
+    },
+    {
+      "id": "Q3",
+      "pergunta": "O que o dossie declara NAO MEDIDO e de fato nao medido, e cada ressalva declarada cobre o que promete cobrir?",
+      "arquivo": "abertura executiva + mapa de lacunas + o dossie HTML",
+      "criterio": "Declaracao de cobertura e afirmacao sobre o proprio trabalho: compare com a fonte custodiada, nao com a prosa."
+    },
+    {
+      "id": "Q4",
+      "pergunta": "As fontes primarias do pacote sustentam as pecas, e o HTML diz o mesmo que os .md?",
+      "arquivo": "fontes primarias do pacote + .md + dossie HTML",
+      "criterio": "Duas apresentacoes do mesmo corpo nao podem divergir em fato, numero ou forca da afirmacao."
+    },
+    {
+      "id": "Q5",
+      "pergunta": "A peca serve para orientar tomada de decisao em politica publica, e nao atrapalha?",
+      "arquivo": "dossie HTML como um todo",
+      "criterio": "Onde a peca entrega e onde falha para o decisor, inclusive se volume, repeticao e densidade atrapalham; o que nao e decisao de politica publica nao deve ser confundido com ela."
+    }
+  ],
+  "fontes": [
+    {
+      "path": "docs/analyses/mercado-e-atores/DOSSIE_MERCADO_E_ATORES_20261214.html",
+      "sha256": "7aadd3650e2ffc51fbfe153aa808200995a9c2bf21f3d7e5c0c6c192d6c1102b",
+      "bytes": 210083,
+      "papel": "OBJETO AUDITADO — dossie unico, com sumario, abertura executiva e as pecas",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/abertura-executiva.md",
+      "sha256": "dbd197b4d5958bf71cdf8d63737050a64c260d64747864c86a0d33c78c6cbb8a",
+      "bytes": 8110,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/celulose-e-papel-de-bambu-nordeste.md",
+      "sha256": "023645e1e77b08213ae27394540162cc11e05c4f6278a72af3acd536b15e2395",
+      "bytes": 9025,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/ciprandi-e-credito-rural.md",
+      "sha256": "f7883d28a89bbdfb515acae9d5f34a10dc00c8b587e15bca3d6b631186a31daa",
+      "bytes": 5884,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/comex-2020-2025-bambu-por-ncm.md",
+      "sha256": "9c85296924a36c3c49187f8e62efd54a863b1d7f4f3584b78d9232027712b80e",
+      "bytes": 6664,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/dano-comercial-e-ambiental.md",
+      "sha256": "2642a9d57e32fa13e572507c47fdf61fb6450ce6aebc8916e8ecdfe3e69bb10e",
+      "bytes": 9127,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/ecossistema-do-bambu-relatorio-takwara-2025.md",
+      "sha256": "44bd83ec8fe16e02cc2a5c2698f3cd84f16da28396382c82255b8f05bc77b0f7",
+      "bytes": 8793,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/editais-federais-do-bambu.md",
+      "sha256": "a2ce2a013c1ee1dd653eadbdb924719a666b0a60a0c3b681fbdcfc59d0cdde00",
+      "bytes": 11079,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/escopo-do-eixo.md",
+      "sha256": "af29d5b7b7163e19f4e0399934bcd4a30d096163f8d830b5071a644ffb19f6b4",
+      "bytes": 5959,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/estado-da-arte-mercado-e-atores.md",
+      "sha256": "2eefc2dec3f048455c62bf0b1e0bf21b252aeaee9ec476a6630ccbef4bb62477",
+      "bytes": 19123,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/index.md",
+      "sha256": "ed69c0d7d0b5627cd3193bb59769e08134dbdd766156aab2dbdb7dd0e074c9c4",
+      "bytes": 6823,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/instituicoes-e-empresas-com-bambu.md",
+      "sha256": "86c43bb92f61aeb78712ea2a5fc26cd0daf00f0d80e30a217b4a288f58c738b6",
+      "bytes": 8251,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/lima-2019-panorama-iniciativas-bambu.md",
+      "sha256": "d65cff3a649409e3a16c7a48d8fb27694612dcd59f82ebcb3360eff1b597e9e0",
+      "bytes": 7824,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/mapa-de-lacunas.md",
+      "sha256": "b7c03c53e59fc478cfd17df5571675dfa3a01cc1dcbd10928b2b4eefe13e8698",
+      "bytes": 3618,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/obras-em-bambu-area-divulgada.md",
+      "sha256": "41263d50d443f612656ce575f86e52924315f1acde5a51936e088bec01ece51d",
+      "bytes": 8479,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/plano-da-varredura.md",
+      "sha256": "e1e734f45336c376ec4ee1d816bd783c29c167af701a07298aa98d5e79a04262",
+      "bytes": 7173,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/raio-x-entidades-bambusc-bambubr-rbb.md",
+      "sha256": "a206ab94f95f4e2d1e242e5fb6b1bead5979ab42ef08a867343ac107f0c65571",
+      "bytes": 11686,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/registro-publico-entidades-cnpj-cnae.md",
+      "sha256": "a8bca5e1c2545172f86ded1bd1966867ac5fdbac402828bea6bde963e10120da",
+      "bytes": 11196,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/sintese-achados-mercado-e-atores.md",
+      "sha256": "2036aecb578a0930dc8bd6aff2f6b31790d36c37daccdc8a33b95f5bc0cea33b",
+      "bytes": 7683,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    },
+    {
+      "path": "docs/analyses/mercado-e-atores/verbas-progrupos-ifb-unb.md",
+      "sha256": "e9106b37a66c61a3e8f9d7573e55c8700f1f5ef51bf888868b16ea0e1477d280",
+      "bytes": 10977,
+      "papel": "peca fonte, conferivel trecho a trecho",
+      "no_repositorio": true,
+      "metodo": "git_show_no_commit"
+    }
+  ],
+  "criterios": {
+    "APROVADO": "Nenhum furo material. Furos de forma podem existir e sao listados sem bloquear.",
+    "APROVADO_COM_RESSALVAS": "Nenhum furo material, mas ha afirmacao que o texto faz e a fonte nao sustenta com a forca usada.",
+    "REPROVADO": "Ao menos um furo material: citacao que aponta para fonte que nao contem a afirmacao; numero que nao fecha; afirmacao contrariada pela propria fonte; contagem que o indice manteve errada."
+  },
+  "severidade": {
+    "DERRUBA": "Afirmacao falsa sobre a fonte, atribuicao trocada, numero que nao fecha, contradicao entre partes que muda a conclusao.",
+    "RESSALVA": "Afirmacao verdadeira que a fonte nao sustenta sozinha, ou exige contexto que o texto omite.",
+    "OBSERVACAO": "Nao e erro, e sugestao de adequacao ao decidor."
+  },
+  "formato_resposta": {
+    "campos_obrigatorios": [
+      "VEREDITO",
+      "MANIFEST_ID",
+      "COMMIT_CONFERIDO",
+      "HASHES_CONFEREM",
+      "PARECER_DO_CONJUNTO",
+      "CONTRADICOES_INTERNAS",
+      "ADERENCIA_AO_DECISOR",
+      "COMPLEMENTACAO_DE_PESQUISA",
+      "CONFERENCIA_DE_DADOS",
+      "FUROS (lista aberta)",
+      "O_QUE_ESTA_CORRETO",
+      "O_QUE_NAO_CONSEGUI_CONFERIR"
+    ],
+    "sem_teto": "Nao ha limite de furos. Relate tudo o que sustentar com arquivo e trecho."
+  },
+  "limites": [
+    "Voce le apenas o que esta publicado no commit fixado: o dossie HTML e as pecas. Nao ha runtime, ledger, claim nem codigo em execucao neste pacote.",
+    "Nao houve visita de campo, medicao de obra, consulta a produtor, importador ou beneficiario de financiamento.",
+    "Recorte de comercio por dezoito codigos, sem posicao propria de bambu na nomenclatura; a base nao identifica importador.",
+    "A metragem das obras e divulgada pelos projetistas, nao medida em campo.",
+    "O dano ambiental nao tem valor: faltam taxa de aplicacao de preservante, vida util e destino do residuo.",
+    "O portal do MDIC apresentou certificado expirado na coleta; a baixa foi feita com verificacao desativada e a ressalva esta registrada.",
+    "Homologacao e ato de quem encomendou. Sua aprovacao NAO homologa — confirma ou refuta fidelidade a fonte."
+  ],
+  "nao_homologa": [
+    "a correcao cientifica das pecas",
+    "a homologacao interna, que e ato de quem encomendou",
+    "o merito das normas e editais citados",
+    "a instalacao ou o runtime do sistema R4"
+  ],
+  "como_reproduzir": [
+    "1. Os objetos auditados estao no commit de CONTEUDO 117c84a51e323b9a52a1a0745bc47bbdbb930d55: faca `git checkout 117c84a51e323b9a52a1a0745bc47bbdbb930d55` para ler o texto, as fichas e os registros.",
+    "2. Este manifesto NAO existe dentro do commit de conteudo — ele foi publicado depois, no commit de EMPACOTAMENTO. Localize-o assim: `git log --all --format=%h -- docs/analyses/mercado-e-atores/AUDITORIA_SOL_MERCADO-E-ATORES_MANIFEST_R1_117c84a5.json` e leia o mais recente. Procurar o manifesto em 117c84a5 encontra a rodada anterior, ou nada.",
+    "3. git clone https://github.com/takwaratec/acervo-soberania-tecnologica",
+    "4. git checkout <alvo_commit> — leia o manifesto nomeado por esse alvo.",
+    "5. Abra docs/analyses/mercado-e-atores/DOSSIE_MERCADO_E_ATORES_20261214.html no navegador e leia de ponta a ponta, com o sumario.",
+    "6. Para cada afirmacao, abra o .md correspondente em docs/analyses/mercado-e-atores/ e a fonte primaria do pacote.",
+    "7. Recalcule as contas do comercio a partir das fontes do pacote e confira contra o texto.",
+    "8. Compare o que o dossie declara NAO MEDIDO com o mapa de lacunas.",
+    "9. Confira a frente e o tipo documental de cada peca no front matter."
+  ],
+  "erro_anterior_declarado": {
+    "nota": "Nenhuma auditoria externa anterior deste conjunto. A rodada interna de conselho ja apontou sete inconsistencias, aplicadas antes deste envio.",
+    "itens": []
+  },
+  "metodos_de_hash": {
+    "git_show_no_commit": "bytes servidos por `git show <alvo>:<path>`, nunca copia local",
+    "registro_custodia_privada": "bytes do arquivo em disco no caminho privado declarado, hash conferido contra o registro de custodia; `git show` NAO se aplica"
+  },
+  "registros_de_conferencia": [],
+  "denominador": {
+    "aviso": "Estas sao as unicas contagens do pacote. Quantidade de ARQUIVO nao e quantidade de OBRA: uma obra pode ter PDF custodiado, extrato textual e ficha, e tres arquivos contam uma fonte.",
+    "fontes_no_manifesto": 20,
+    "no_repositorio": 20,
+    "em_custodia_privada": 0,
+    "por_metodo": {
+      "git_show_no_commit": 20
+    },
+    "o_que_conta_como_fonte": "obra, edital, base de dados oficial ou documento de prestacao de contas citado pelo dossie",
+    "o_que_NAO_conta": [
+      "peca do proprio dossie (documento proprio)",
+      "parecer interno (documento proprio)",
+      "instrumento de medicao"
+    ]
+  },
+  "pacote": {
+    "manifest_path": "docs/analyses/mercado-e-atores/AUDITORIA_SOL_MERCADO-E-ATORES_MANIFEST_R1_117c84a5.json",
+    "commit_do_conteudo": "117c84a51e323b9a52a1a0745bc47bbdbb930d55",
+    "commit_do_pacote": null,
+    "nota": "commit_do_pacote fica nulo porque o commit nao pode nomear a si mesmo. Quem audita localiza o pacote pelo caminho do manifesto no historico, nunca dentro do commit de conteudo."
+  },
+  "total_fontes": 20,
+  "fontes_por_metodo": {
+    "git_show_no_commit": 20
+  },
+  "nao_medido_declarado": [
+    "consulta a produtor, importador e beneficiario de financiamento",
+    "medicao de obra em campo",
+    "valores contratados e desembolsados dos editais de 2008 e 2017 e do anuncio de 2020",
+    "lista de contemplados da chamada de 2013 (pagina indisponivel)",
+    "CNPJ por empresa privada na contagem por unidade da federacao (apenas contagem agregada)",
+    "dano ambiental quantificado",
+    "dados pessoais (redigidos antes da publicacao)"
+  ],
+  "como_ler": "Leia primeiro a abertura executiva, que separa o medido, o que e leitura e o que e desconhecido, e lista as decisoes que a peca sustenta e as que nao sustenta. Depois siga o sumario em cinco grupos."
+}
