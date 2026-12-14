@@ -42,5 +42,32 @@
   "achado_de_motor_relacionado": "ops/command-center/transicao-r4/ACHADO_DE_MOTOR_OVERLAP_E_LISTAGEM_20261205.md"
  },
  "promovida_em": "2026-12-05T14:13:44Z",
- "promovida_por_task": "R4-MTCC-MEMORIA-AUTORAL-DIAGNOSTICO-20261205-R1"
+ "promovida_por_task": "R4-MTCC-MEMORIA-AUTORAL-DIAGNOSTICO-20261205-R1",
+ "andamento": [
+  {
+   "id": "R13",
+   "data": "2026-12-10",
+   "por": "HERMES_OPENCODE",
+   "ato": "auditoria do CONJUNTO (nao de documento) despachada a CODEX_LUNA_MEDIUM",
+   "parecer": "NAO_APTO",
+   "cobertura_criterios": "1/5",
+   "pontos_abertos": 6,
+   "medido_em": "b79874fd825e05bb02a95c4364099a1397560ea8",
+   "cumprido": [
+    "criterio 4 (contradicoes com as duas fontes lado a lado, versao historica preservada)",
+    "J1: o 03 aplica a regua epistêmica fixada nas rodadas finais",
+    "J3: nenhuma contradicao transversal silenciosa entre os quatro documentos"
+   ],
+   "aberto": [
+    "criterio 1: inventario reconciliado — o 00 conta 767 arquivos mas o agrupamento por atividade ficou pendente do Lote 2",
+    "criterio 2: matriz transversal documento x experiencia x fonte x hipotese x gaveta — nao existe; insumos dispersos, exige leitura nova (J7)",
+    "criterio 3: sintese transversal com PENDENTE_DO_AUTOR — ha sinteses locais, nao a sintese da trajetoria",
+    "criterio 5: NAO_OBTIDO e NAO_VERIFICAVEL descritos em prosa, nao aplicados como estados",
+    "criterio 6: reaproveitamento declarado antes de extracao nova — nao aplicado",
+    "criterio 7: classificacao epistemica por unidade documental em campos separados — nao aplicada"
+   ],
+   "defeito_do_executor": "apresentei a cobertura ao soberano como quase completa (3 a 4 de 5) antes de medir o registro; a medicao da 1/5. Cobertura declarada sem leitura do contrato.",
+   "defeito_do_conjunto": "J5: contexto de patente duplicado no 00 (§3) e no 01 (§8) — repeticao, nao simetria"
+  }
+ ]
 }
