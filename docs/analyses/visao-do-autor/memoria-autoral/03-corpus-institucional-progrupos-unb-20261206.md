@@ -138,14 +138,21 @@ Três formulações, todas de documentos institucionais, todas datadas:
 
 A quarta é a única das nove peças deste corpus que nomeia **quem, do lado da UnB, referendou a participação**, em setembro de 2018. Mas **não é dado novo no repositório**, e a versão anterior desta ficha errou ao dizer que era: os `anais-da-pesquisa-2018-2024.md`, que já estavam versionados, trazem o nome **completo** e em posição mais forte — "a coordenação geral da **Profª. Dra. Tânia Cristina da Silva Cruz** (Faculdade UnB Planaltina — FUP)". O que esta ficha acrescenta é o documento primário (o relatório de 2021), não a informação. Ver `05-reaproveitamento-e-extracao-nova-20261210.md` §3.1.
 
-**E a atribuição da coordenação é contraditória entre as duas peças, o que esta ficha não registrava antes:**
+**E a atribuição da coordenação é dupla, e essa é a explicação que o corpus não dava sozinho.**
 
 | Fonte | Atribui a coordenação a |
 |---|---|
 | relatório técnico final, 11/05/2021 | "o Mestre popular Fabio Takwara, pesquisador e desenvolvedor das técnicas e estudos aplicados" |
 | `anais-da-pesquisa-2018-2024.md` | "sob a coordenação/orientação do docente **Prof. Dr. Vicente Virgolino de Souza Neto**" |
 
-As duas usam a palavra *coordenação* e estão as duas no repositório. Pode haver coordenação geral e coordenação de execução — mas isso é leitura, e a contradição fica registrada lado a lado, não resolvida.
+As duas usam a palavra *coordenação* e não se contradizem: são **duas coordenações de naturezas distintas**, conforme declarado pelo autor em 10/12/2026.
+
+- **Coordenação institucional** — a do docente **Prof. Dr. Vicente Virgolino de Souza Neto**, perante o IFB, **quem assinava os relatórios**.
+- **Coordenação de campo e de aplicação do conteúdo** — a de **Fábio Takwara**, na execução e no desenvolvimento das técnicas.
+
+É uma **parceria com duas coordenações**, uma de campo e uma institucional — e é isso que os textos editoriais devem dizer, sem hierarquizar as duas em coordenação e subordinação.
+
+**Situação desta distinção, declarada:** a formulação é do autor (10/12/2026) e **não estava nos documentos** — o corpus nomeia ambos, mas não diz que são naturezas distintas. A assinatura dos relatórios pelo docente é o lastro documental da coordenação institucional; a coordenação de campo repousa em declaração, como as demais posições declaradas desta frente. Registro as duas como a divisão declarada, não como fato apurado por terceiro, e a atribuição anterior desta ficha — que mostrava o conflito como se fosse incompatibilidade — fica corrigida.
 
 **Uma consequência para a questão de datação que a frente mantém aberta.** São **duas comparações, com quatro enunciados no total**. A primeira, dentro deste corpus: a ementa de dezembro de 2018 diz "pesquisa há mais de dez anos" — o que, lido ao pé da letra, aponta para **antes de dezembro de 2008** —, e o relatório de 2021 diz "iniciada pelo pesquisador popular há dez anos em Minas Gerais", o que aponta para **cerca de 2011**. A segunda, já registrada no `02`: a proposta de 2023 diz 2011 e a linha do tempo diz 2010.
 

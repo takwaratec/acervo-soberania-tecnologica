@@ -23,7 +23,7 @@ frente: MTCC-MEMORIA-AUTORAL
 
 Isso está escrito assim porque é o que aconteceu. As fichas 00 a 04 foram escritas lendo **fontes primárias em disco** — PDFs, DOCX, vídeos, documentos institucionais — e usando o repositório apenas como destino. Nenhuma das dezesseis sínteses que já estavam versionadas foi consultada antes.
 
-O critério 6 existe justamente para impedir isso, e ele funcionou: ao medir o que já existia, **apareceram quatro conflitos e uma redundância que treze rodadas de auditoria não viram** — porque todas as treze leram as fichas, e não o corpus que já estava no repositório antes delas.
+O critério 6 existe justamente para impedir isso, e ele funcionou: ao medir o que já existia, **apareceram quatro achados que treze rodadas de auditoria não viram** — três conflitos e uma redundância medida — porque todas as treze leram as fichas, e não o corpus que já estava no repositório antes delas.
 
 ## 2. Os dezesseis artefatos pré-existentes, medidos
 
@@ -50,7 +50,7 @@ Resumo: **1 conflito**, **4 redundância medida**, **1 redundância possível** 
 
 `SEM_SOBREPOSICAO` não significa que o artefato é inútil — significa que ele não contém nenhuma das dezoito âncoras factuais usadas nas fichas. Um caderno pode tratar do mesmo tema com outras palavras e ainda assim não ser redundante.
 
-## 3. Os quatro conflitos
+## 3. Os quatro achados
 
 ### 3.1 O nome da professora, e a ficha que se apresentou como origem
 
@@ -70,7 +70,7 @@ O relatório técnico final de 2021 diz outra coisa:
 
 > "sob a coordenação do Mestre popular Fabio Takwara, pesquisador e desenvolvedor das técnicas e estudos aplicados"
 
-As duas peças estão no repositório e as duas usam a palavra *coordenação*. A ficha `03` citou a segunda e **não registrou a primeira**. Não é contradição de fato — pode haver coordenação geral e coordenação de execução — mas é contradição de atribuição **silenciosa**, que é exatamente o defeito que o contrato manda preservar lado a lado.
+As duas peças estão no repositório e as duas usam a palavra *coordenação*. A ficha `03` citou a segunda e **não registrou a primeira** — contradição de atribuição silenciosa, que é exatamente o defeito que o contrato manda preservar lado a lado. Ela foi resolvida em 10/12/2026 por declaração do autor: são duas coordenações de naturezas distintas — a institucional, perante o IFB, do docente que assinava os relatórios; a de campo e de aplicação do conteúdo, do autor.
 
 ### 3.3 O nome do tratamento: vapor alcalino ou vaporização de tanino
 
@@ -101,7 +101,7 @@ O que as fichas trazem e as dezesseis sínteses **não** tinham — medido por �
 - `Nascente` (00 §2.4/§2.5 — incubadora) — ausente em 15 de 16 artefatos pré-existentes
 - `SUAP` (00 §2.1 — declaração do IFB) — ausente em 16 de 16 artefatos pré-existentes
 
-Isso sustenta que a extração nova **não foi desnecessária em bloco**: a contagem de 767 arquivos, o documento "162", a proposição das arruelas, o id do vídeo de 2012 e o plano de ensaios de 2023 não estavam em nenhuma síntese anterior. O defeito não é ter extraído — é ter extraído **sem antes declarar o que já havia**, e com isso ter perdido quatro conflitos.
+Isso sustenta que a extração nova **não foi desnecessária em bloco**: a contagem de 767 arquivos, o documento "162", a proposição das arruelas, o id do vídeo de 2012 e o plano de ensaios de 2023 não estavam em nenhuma síntese anterior. O defeito não é ter extraído — é ter extraído **sem antes declarar o que já havia**, e com isso ter perdido quatro achados.
 
 ## 5. O que muda daqui para frente
 

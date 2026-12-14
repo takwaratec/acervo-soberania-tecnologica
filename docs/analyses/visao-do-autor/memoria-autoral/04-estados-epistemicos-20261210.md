@@ -439,9 +439,11 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Permite afirmar:** que a cadeia institucional (PEAC 60224, IFB Planaltina, IBRAM/ESECAE) já estava registrada no repositório antes das fichas 00–04
 - **Permite afirmar:** que o PEAC 60224 foi financiado por acordo UnB / Ministério Público do Trabalho, com número de PAJ, e que o vínculo de extensão encerrou-se formalmente em 2022
 - **Permite afirmar:** que o projeto PROGRUPOS tem identificador de processo administrativo
+- **Permite afirmar:** o nome completo de quem referendou a UnB em setembro de 2018 — Profª. Dra. Tânia Cristina da Silva Cruz
+- **Permite afirmar:** que a coordenação institucional do projeto no IFB é atribuída ao docente Prof. Dr. Vicente Virgolino de Souza Neto
 - **Não permite:** substituir a peça primária: é síntese curatorial, não documento institucional
-- **Não permite:** confirmar qual pessoa coordenava o quê — ver contradição registrada no instrumento de reaproveitamento
-- **Nota:** 13.987 bytes; lido nas seções institucionais e não integralmente. ESTA unidade já continha, antes da ficha 03, o nome completo da professora da UnB e o acordo de financiamento
+- **Não permite:** descrever a divisão entre coordenação institucional e coordenação de campo — nenhuma peça do repositório o faz; essa divisão é declaração do autor (10/12/2026)
+- **Nota:** 13.987 bytes; lido nas seções institucionais e não integralmente. ESTA unidade já continha, antes da ficha 03, o nome completo da professora da UnB, o acordo de financiamento e a coordenação institucional do IFB
 
 ### U38 — Caderno 04 — protótipo, conformidade, normas e ensaios
 
