@@ -58,17 +58,18 @@ para serem atacados primeiro.
 Medição de 14 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **131 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 69 fichas, a peça,
-  a prévia, o gerador, o pacote de auditoria, o apêndice de cadeia e risco, o plano do apêndice, o parecer do
-  Teco, o acatamento do Sol, a nota de creosoto e os manifestos de lote.
-- **69 fichas** contadas por `tipo_documental`, que é o critério correto: 48 `ficha-academica`,
-  18 `norma-ou-regulamento` e 3 `ficha-tecnica-de-produto`. Das 21 que estão em `fichas-normas/`,
+- **135 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 72 fichas, a peça,
+  a prévia, o gerador, o pacote de auditoria, os dois apêndices (cadeia e risco; acabamentos), o plano, o
+  parecer do Teco, o acatamento do Sol, a nota de creosoto e os manifestos de lote.
+- **72 fichas** contadas por `tipo_documental`, que é o critério correto: 48 `ficha-academica`,
+  18 `norma-ou-regulamento` e 6 `ficha-tecnica-de-produto` (as três de acabamento — Osmocolor, Cetol e
+  Sayermar — entraram em 14/12/2026). Das 21 que estão em `fichas-normas/`,
   18 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **209 arquivos `.md`**, medidos por
-  `tipo_documental` em 14/12/2026 — 56 `ficha-academica`, 52 `instrumento-de-pesquisa`,
-  34 `norma-ou-regulamento`, 20 `fonte-primaria-privada`, 17 `sintese-critica`, 9 `ficha-tecnica-de-produto`,
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **213 arquivos `.md`**, medidos por
+  `tipo_documental` em 14/12/2026 — 56 `ficha-academica`, 53 `instrumento-de-pesquisa`,
+  34 `norma-ou-regulamento`, 20 `fonte-primaria-privada`, 17 `sintese-critica`, 12 `ficha-tecnica-de-produto`,
   6 `manual-tecnico`, 3 `indice`, e os demais distribuídos em sete tipos com uma ou duas ocorrências cada
   (2 sem front matter). A medição de 09/12 declarava 204 arquivos e uma quebra por categoria que **não
   conferia** com a contagem por campo: fica substituída por esta, que é a que o verificador mede.
@@ -106,7 +107,7 @@ a Qaidam entram pela página oficial de serviço.
 Contagem de fichas desta gaveta em que o elemento aparece no texto. É medida de menção, não de
 profundidade, e serve para o leitor saber onde procurar.
 
-**Cobre.** 41 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
+**Cobre.** 43 fichas. Entra como sulfato, como cobre-arsênio e como cobre-cromo. É onde está a maior
 massa de pesquisa brasileira, inclusive a série S11 de custódia e leitura.
 
 **Boro.** 38 fichas. É o preservante mais usado em colmo sob cobertura, e o próprio Liese escreveu em

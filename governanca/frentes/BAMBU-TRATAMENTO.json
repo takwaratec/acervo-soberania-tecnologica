@@ -78,10 +78,10 @@
   ],
   "no_drive": {
    "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
-   "objetos": 55,
-   "bytes": 162402529,
-   "sha_conferido_por": "BAMBU-TRATAMENTO_20261213",
-   "nota": "53 PDFs + 4 objetos de fonte aberta (apendice de cadeia e risco) + 2 manifestos = 59 objetos na pasta. Round-trip de 13/12/2026: os 4 objetos novos baixados de volta e o sha256 de cada um confere com MANIFESTO_EMENDA_20261213.json. O que a emenda descreve e so o que e novo.",
+   "objetos": 72,
+   "bytes": 164894930,
+   "sha_conferido_por": "BAMBU-TRATAMENTO_20261214",
+   "nota": "62 objetos (53 PDFs) + 10 objetos da emenda de acabamentos = 72 objetos e 59 PDFs fisicos, 164.894.930 bytes. A composicao da pasta, depois da conferencia independente do parecer do Sol: 52 PDFs do inventario original + 6 objetos da emenda de cadeia e risco + 4 arquivos de controle + 10 objetos da emenda de acabamentos. O 53o PDF fisico e o relatorio do CSB, que pertence a emenda e nao deve ser somado duas vezes.",
    "emenda_20261213": {
     "o_que": "custodia das fontes abertas citadas no APENDICE_CADEIA_E_RISCO_20261213",
     "objetos_novos": 6,
@@ -108,7 +108,29 @@
      "sha_conferido_por": "BAMBU-TRATAMENTO_20261212",
      "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
     }
-   ]
+   ],
+   "emenda_20261214": {
+    "o_que": "escopo regulatorio do acabamento e cadeia de tres produtos concorrentes, para o APENDICE_ACABAMENTOS_20261214",
+    "objetos_novos": 10,
+    "nomes": [
+     "2028_leil5441-2026-planalto.html",
+     "2029_lei11762-2008-planalto.html",
+     "2030_dec9315-2018-planalto.html",
+     "2031_cfr16-1303-1-ecfr-govinfo.html",
+     "2032_osmocolor-ibama-0186-20210201.pdf",
+     "2033_osmocolor-fispq-rev02-20221207.pdf",
+     "2034_cetol-classic-balance-fds-br-20240712.pdf",
+     "2035_cetol-classic-fds-ar-akzonobel-argentina.pdf",
+     "2036_sayermar-sb2328-ficha-tecnica-2023.pdf",
+     "2037_sikaflex-221-ficha-tecnica-br.pdf"
+    ],
+    "round_trip": "10/10 sha256 conferidos apos baixar de volta",
+    "nao_custodiados": {
+     "NBR-11702": "catalogo ABNT pago",
+     "EUR-Lex 2004/42/CE": "site nao respondeu a extracao nesta rodada"
+    },
+    "registro_de_busca": "REGISTRO_DE_BUSCA_20261214.json (local, na pasta de custodia)"
+   }
   },
   "duplicata_declarada": {
    "objeto": "Liese 1986",
@@ -143,6 +165,11 @@
     "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
    },
    "motivo": "o lote anterior era parcial (7 objetos) e a divisao era por data de coleta, nao por assunto; o soberano determinou pasta unica da frente, e a custodia consolidada tem 52 objetos"
+  },
+  {
+   "data": "2026-12-14",
+   "o_que": "composicao da pasta no Drive reconciliada como 52 + 6 + 4 + 10 = 72, com o 53o PDF fisico declarado como o relatorio do CSB da emenda de 13/12",
+   "fonte": "parecer do Sol de 14/12, secao 1, e listagem independente refeita aqui"
   }
  ],
  "particao_em_gavetas": {
