@@ -103,9 +103,13 @@ Medido, não estimado: comparação dos dois textos normalizados, **limitada aos
 
 **O que isso não estabelece:** qual das duas capas é a correta, se houve dupla submissão consentida, ou quem redigiu o corpo. **Não decido isso.** É matéria do autor e, se for o caso, das instituições.
 
-**O que a leitura do `caderno-04` acrescentou (10/12/2026), e reduz o enigma sem o resolver.** O front matter daquele caderno registra uma decisão do autor de 01/08/2026: "o docente do IFB Campus Planaltina citado nos Anais como Prof. Dr. Vicente Virgolino de Souza Neto é a mesma pessoa do perfil do Acervo Vicente de Paulo Borges Virgolino da Silva", com forma canônica adotada **Vicente de Paulo Borges Virgolino da Silva**. É exatamente o nome que assina como **orientador** na capa PIBITI.
+**O que a leitura do `caderno-04` acrescentou (10/12/2026), e o que ela NÃO autoriza.** O front matter daquele caderno registra uma decisão do autor de **01/08/2026**: "o docente do IFB Campus Planaltina citado nos Anais como Prof. Dr. Vicente Virgolino de Souza Neto é a mesma pessoa do perfil do Acervo Vicente de Paulo Borges Virgolino da Silva".
 
-Com isso, e com a divisão de coordenações declarada em 10/12/2026 (§6), as duas capas deixam de ser um enigma de autoria e passam a ser **dois enquadramentos institucionais coerentes**: a capa PIBITI traz o orientador da coordenação **institucional** do IFB; a capa ANEXO VII do PRO-GRUPOS é a via de extensão, onde a coordenação **de campo** é a do autor. Isso é coerência, não prova — e continua sem se saber quem redigiu o corpo.
+**Essa decisão foi revogada pelo próprio autor em 10/12/2026.** Declaração literal: "o orientador Vicente Virgolino de Souza Neto não é a mesma pessoa de Vicente Paulo Borges Virgolino da Silva. O Vicente Virgolino da Silva é o coordenador encarregado. Este outro de Souza Neto eu não conheço." São **duas pessoas distintas**.
+
+A consequência é que esta ficha **não** pode usar a identidade para explicar as duas capas. A versão anterior deste parágrafo fazia isso, e estava errada por apoiar-se numa decisão revogada: não se sabe quem é o "Vicente de Paulo Borges Virgolino da Silva" que assina como orientador na capa PIBITI, e não se pode dizer que seja a mesma pessoa do coordenador do IFB. **As duas capas voltam a ser um enigma de atribuição não resolvido** — o que se tem é o que os documentos dizem, e eles nomeiam pessoas diferentes em papéis diferentes.
+
+**O que fica registrado, sem apagar nada:** a declaração de 01/08/2026 continua no front matter do `caderno-04` (é ato do autor e não é meu para editar), e a revogação de 10/12/2026 fica registrada aqui e em `04`/`U43`. Quando o autor quiser, a correção do front matter é ato dele.
 
 **Consequência editorial, e é imediata:** cada uma das duas formulações é verdadeira **só na capa a que pertence**. Citar "o relatório de Dinailza de Sousa Lima" para o texto que circula como ANEXO VII do PRO-GRUPOS, ou "o relatório técnico coordenado por Fábio Takwara" para a capa PIBITI, é atribuir a uma capa o que a outra assina. A formulação segura nomeia **documento e capa**: "o relatório técnico final do PRO-GRUPOS (ANEXO VII, 11/05/2021)" ou "o relatório PIBITI (IFB/PRPI, 2020, bolsista Dinailza de Sousa Lima)". Não é proibido nomear por capa — é proibido citar sem dizer qual capa.
 
@@ -144,19 +148,23 @@ A quarta é a única das nove peças deste corpus que nomeia **quem, do lado da 
 
 **E a atribuição da coordenação é dupla, e essa é a explicação que o corpus não dava sozinho.**
 
-| Fonte | Atribui a coordenação a |
+| Fonte | Nomeia |
 |---|---|
-| relatório técnico final, 11/05/2021 | "o Mestre popular Fabio Takwara, pesquisador e desenvolvedor das técnicas e estudos aplicados" |
+| relatório técnico final, 11/05/2021 | "sob a coordenação do Mestre popular Fabio Takwara, pesquisador e desenvolvedor das técnicas e estudos aplicados" |
 | `anais-da-pesquisa-2018-2024.md` | "sob a coordenação/orientação do docente **Prof. Dr. Vicente Virgolino de Souza Neto**" |
 
-As duas usam a palavra *coordenação* e não se contradizem: são **duas coordenações de naturezas distintas**, conforme declarado pelo autor em 10/12/2026.
+Não é contradição: são **duas coordenações de naturezas distintas**, conforme declarado pelo autor em 10/12/2026.
 
-- **Coordenação institucional** — a do docente **Prof. Dr. Vicente Virgolino de Souza Neto**, perante o IFB, **quem assinava os relatórios**.
+- **Coordenação institucional** — perante o IFB, **quem assinava os relatórios**. O autor a atribui a **Vicente Virgolino da Silva**, o coordenador encarregado.
 - **Coordenação de campo e de aplicação do conteúdo** — a de **Fábio Takwara**, na execução e no desenvolvimento das técnicas.
 
 É uma **parceria com duas coordenações**, uma de campo e uma institucional — e é isso que os textos editoriais devem dizer, sem hierarquizar as duas em coordenação e subordinação.
 
-**Situação desta distinção, declarada:** a formulação é do autor (10/12/2026) e **não estava nos documentos** — o corpus nomeia ambos, mas não diz que são naturezas distintas. A assinatura dos relatórios pelo docente é o lastro documental da coordenação institucional; a coordenação de campo repousa em declaração, como as demais posições declaradas desta frente. Registro as duas como a divisão declarada, não como fato apurado por terceiro, e a atribuição anterior desta ficha — que mostrava o conflito como se fosse incompatibilidade — fica corrigida.
+**Um problema de nome fica aberto, e não é pequeno.** Os anais grafam o docente do IFB como "**Vicente Virgolino de Souza Neto**". O autor declara (10/12/2026) que **não conhece** esse "de Souza Neto" e que o coordenador encarregado é **Vicente Virgolino da Silva** — e que são pessoas diferentes. Ou os anais erraram o nome do coordenador, ou "de Souza Neto" é um terceiro de quem o autor não tem notícia. **O corpus não decide**: o nome que os anais trazem não confere com o nome que o autor reconhece. Fica registrado como divergência de nome a resolver na fonte, e contra o front matter do `caderno-04`, que ainda sustenta a identidade revogada.
+
+**Situação desta distinção, declarada:** a divisão das duas coordenações é do autor (10/12/2026) e **não estava nos documentos**. A coordenação de campo repousa em declaração; a institucional repousa em declaração **acrescida** de um vestígio documental — o documento primário atribui a coordenação a quem o assinou.
+
+**Um caso separado, que não é do PRO-GRUPOS e não deve ser confundido com ele:** o **PIBIT UniCEUB de 2020–2021**, *Painel Acústico de Baixo Custo e Impacto Ambiental*, foi pesquisa do bolsista **Lucas Aciole Vanderlei Pereira** sob orientação formal da **Profª. Dra. Ludmila de Araújo Correia** (UniCEUB), com prototipagem e apoio técnico da Takwara/Ecolaborativa — painel de colmos de bambu com resina de PU vegetal de mamona, ensaiado em tubo de impedância acústica. É trabalho de terceiro com apoio técnico, **não produção própria**, e a ficha `03` §7 já o listava sem nomear a orientadora. Ver `04`/`U44`.
 
 **Uma consequência para a questão de datação que a frente mantém aberta.** São **duas comparações, com quatro enunciados no total**. A primeira, dentro deste corpus: a ementa de dezembro de 2018 diz "pesquisa há mais de dez anos" — o que, lido ao pé da letra, aponta para **antes de dezembro de 2008** —, e o relatório de 2021 diz "iniciada pelo pesquisador popular há dez anos em Minas Gerais", o que aponta para **cerca de 2011**. A segunda, já registrada no `02`: a proposta de 2023 diz 2011 e a linha do tempo diz 2010.
 

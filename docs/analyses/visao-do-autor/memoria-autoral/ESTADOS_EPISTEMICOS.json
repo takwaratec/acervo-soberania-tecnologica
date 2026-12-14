@@ -576,14 +576,15 @@
     "que a casa já publicou, em 03/08/2026, revisão normativa sobre o caminho do protótipo à conformidade, com DOI 10.5281/zenodo.21780878 (v1.4)",
     "que não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral — declaração do próprio caderno, §14",
     "que o repositório já praticava a distinção entre o que a evidência sustenta e o que não sustenta (§13.1 e §13.2) antes do instrumento 04 desta frente",
-    "que a forma canônica de nome do docente do IFB é Vicente de Paulo Borges Virgolino da Silva, a mesma pessoa citada nos anais como Vicente Virgolino de Souza Neto — decisão do autor de 01/08/2026"
+    "que o próprio front matter do caderno registra uma decisão do autor de 01/08/2026 sobre a identidade do docente do IFB — decisão que o autor REVOGOU em 10/12/2026 (ver U43)"
    ],
    "nao_permite": [
     "fornecer a evidência que falta: é revisão normativa, não relatório de ensaio; não há laudo no caderno",
     "que o sistema híbrido esteja coberto por alguma norma — o caderno conclui o contrário",
-    "que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor"
+    "que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor",
+    "sustentar a identidade entre 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' — o autor nega; são pessoas distintas (10/12/2026)"
    ],
-   "nota": "543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. Substitui o estado NAO_LIDO anterior; a leitura não abalou nenhuma conclusão das fichas 00–05"
+   "nota": "543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. O front matter contém uma decisão de identidade de 01/08/2026 que o autor revogou em 10/12/2026 — registrada em U43, não apagada"
   },
   {
    "id": "U39",
@@ -640,6 +641,40 @@
     "conteúdo dos cadernos"
    ],
    "nota": "4.166 bytes"
+  },
+  {
+   "id": "U43",
+   "unidade": "Declaração do autor de 10/12/2026 — correção das identidades",
+   "tipo": "experiencia_empirica_autoral",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "NENHUMA das fichas 00–05 (esta unidade nasce com a declaração)",
+   "permite": [
+    "que 'Vicente Virgolino de Souza Neto' (anais) e 'Vicente de Paulo Borges Virgolino da Silva' (capa PIBITI) são PESSOAS DIFERENTES, conforme declaração do autor em 10/12/2026",
+    "que o docente do IFB que o autor reconhece como coordenador encarregado é Vicente Virgolino da Silva",
+    "que o autor não conhece o 'Vicente de Souza Neto' atribuído pelos anais"
+   ],
+   "nao_permite": [
+    "identificar qual pessoa corresponde ao nome do PN1 que assina a capa PIBITI — a capa traz 'Vicente de Paulo Borges Virgolino da Silva' e a declaração é sobre outro nome",
+    "que a decisão de 01/08/2026 esteja correta: foi revogada"
+   ],
+   "nota": "declaração em áudio, 10/12/2026. Revoga a nota_editorial P-01 do caderno 04 (decisão de 01/08/2026), que este instrumento NÃO altera — o front matter é do caderno, e mudá-lo é ato do autor"
+  },
+  {
+   "id": "U44",
+   "unidade": "PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo e Impacto Ambiental",
+   "tipo": "pesquisa_academica_colaborativa",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "00 §?; 03 §7 (citado sem nome da orientadora)",
+   "permite": [
+    "que houve pesquisa de iniciação tecnológica no UniCEUB entre 2020 e 2021 sobre painel acústico de baixo custo, com prototipagem e apoio técnico da Takwara/Ecolaborativa",
+    "que o pesquisador bolsista foi Lucas Aciole Vanderlei Pereira e a orientação foi da Profª. Dra. Ludmila de Araújo Correia (UniCEUB)",
+    "que o painel usou colmos de bambu com resina de PU vegetal (de mamona) e foi ensaiado em tubo de impedância acústica"
+   ],
+   "nao_permite": [
+    "que seja produção própria do autor — é pesquisa de terceiro com apoio técnico",
+    "resultado ou desempenho acústico: o relatório final PIBIT está em disco e não foi lido nesta rodada"
+   ],
+   "nota": "o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. A ficha 03 §7 citou este trabalho sem nomear a orientadora, e o 04 o classificava como NAO_LIDO. Divergência de grafia a conferir: anais escrevem 'Ludmila', o autor disse 'Ludmilla'; o sobrenome do bolsista aparece como 'Aciole' nos anais"
   }
  ]
 }
