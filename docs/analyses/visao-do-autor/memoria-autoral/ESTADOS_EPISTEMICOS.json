@@ -546,6 +546,93 @@
    "tentativa": "busca por nome de arquivo em ~/Documents até profundidade 4",
    "comando_registrado": "find ~/Documents -maxdepth 4 \\( -iname \"*laudo*\" -o -iname \"*ensaio*\" \\)",
    "nota": "ACHADO DESTA RODADA: 11.842 caracteres em ~/Documents/Obsidian Vault/Roteiro de Ensaios Validação TTR.md, não registrado em nenhuma das quatro fichas. Refina a contradição 2 do 00: a validação não executada tinha plano datado"
+  },
+  {
+   "id": "U37",
+   "unidade": "Anais da pesquisa 2018–2024 — 'anais-da-pesquisa-2018-2024.md'",
+   "tipo": "sintese_curatorial",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "NENHUMA das fichas 00–04",
+   "permite": [
+    "que a cadeia institucional (PEAC 60224, IFB Planaltina, IBRAM/ESECAE) já estava registrada no repositório antes das fichas 00–04",
+    "que o PEAC 60224 foi financiado por acordo UnB / Ministério Público do Trabalho, com número de PAJ, e que o vínculo de extensão encerrou-se formalmente em 2022",
+    "que o projeto PROGRUPOS tem identificador de processo administrativo"
+   ],
+   "nao_permite": [
+    "substituir a peça primária: é síntese curatorial, não documento institucional",
+    "confirmar qual pessoa coordenava o quê — ver contradição registrada no instrumento de reaproveitamento"
+   ],
+   "nota": "13.987 bytes; lido nas seções institucionais e não integralmente. ESTA unidade já continha, antes da ficha 03, o nome completo da professora da UnB e o acordo de financiamento"
+  },
+  {
+   "id": "U38",
+   "unidade": "Caderno 04 — protótipo, conformidade, normas e ensaios",
+   "tipo": "sintese_curatorial",
+   "estado_acesso": "NAO_LIDO",
+   "registrado_em": "NENHUMA das fichas 00–04",
+   "permite": [],
+   "nao_permite": [
+    "nada, enquanto não lido: 48.108 bytes que tratam de normas e ensaios, exatamente o assunto de U07/U09"
+   ],
+   "tentativa": "localizado por listagem do repositório; não aberto nesta rodada",
+   "comando_registrado": "git ls-tree -r --name-only origin/main docs/analyses/visao-do-autor/",
+   "nota": "é a lacuna mais grave do reaproveitamento: o caderno que trata de ensaios não foi lido antes de o 00 afirmar que não há laudo"
+  },
+  {
+   "id": "U39",
+   "unidade": "'00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — matriz do eixo bambu",
+   "tipo": "sintese_curatorial",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "NENHUMA das fichas 00–04",
+   "permite": [
+    "que existia matriz de rastreabilidade do eixo bambu antes desta frente — é a estrutura que a nota do registro manda reaproveitar"
+   ],
+   "nao_permite": [
+    "que a matriz transversal do critério 2 já esteja feita: os eixos não são os cinco do contrato"
+   ],
+   "nota": "69.156 bytes; verificado por busca de âncoras, não lido integralmente"
+  },
+  {
+   "id": "U40",
+   "unidade": "'03_MATRIZ_POR_EIXO.md' — catálogo BAMBUSC",
+   "tipo": "sintese_curatorial",
+   "estado_acesso": "NAO_LIDO",
+   "registrado_em": "NENHUMA das fichas 00–04",
+   "permite": [],
+   "nao_permite": [
+    "nada, enquanto não lido"
+   ],
+   "tentativa": "localizado por listagem do repositório",
+   "comando_registrado": "git ls-tree -r --name-only origin/main",
+   "nota": "6.212 bytes"
+  },
+  {
+   "id": "U41",
+   "unidade": "'matriz-entidades-relacoes-r1.md' — governança",
+   "tipo": "sintese_curatorial",
+   "estado_acesso": "NAO_LIDO",
+   "registrado_em": "NENHUMA das fichas 00–04",
+   "permite": [],
+   "nao_permite": [
+    "nada, enquanto não lido"
+   ],
+   "tentativa": "localizado por listagem do repositório",
+   "comando_registrado": "git ls-tree -r --name-only origin/main",
+   "nota": "8.133 bytes; trata de entidades e relações, que é matéria do 03"
+  },
+  {
+   "id": "U42",
+   "unidade": "'index.md' — índice de visao-do-autor",
+   "tipo": "sintese_curatorial",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "NENHUMA das fichas 00–04",
+   "permite": [
+    "que existe índice da pasta e quais cadernos ela declara"
+   ],
+   "nao_permite": [
+    "conteúdo dos cadernos"
+   ],
+   "nota": "4.166 bytes"
   }
  ]
 }
