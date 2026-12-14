@@ -1,0 +1,92 @@
+---
+tipo_documental: indice
+estado_documental: em-revisao-documental
+titulo: "Mercado e atores — bambu no Brasil"
+data_revisao: 2026-12-13
+responsavel_curadoria: Fabio Takwara
+gaveta: mercado-e-atores
+frente: MERCADO-E-ATORES
+---
+
+# Mercado e atores
+
+Esta gaveta mede **quem produz bambu no Brasil, quem compra, quem financia e quanto vale**. Não mede conservação — isso é o eixo exótico e
+nativo — e não mede regulamentação — isso é o eixo da política.
+
+## O que a gaveta mede
+
+- **o número de atores**, pelo único levantamento nacional que existe (Lima 2019, campo de 2014-2016);
+- **o dinheiro do comércio exterior**, pela base oficial do MDIC, ano a ano, de 2020 a 2025;
+- **a composição da importação** por código de produto, e o preço por quilo de cada uma.
+
+## As duas fontes
+
+| fonte | mede | janela | limitação central |
+|---|---|---|---|
+| Lima (2019) | atores, escala, financiamento, efeito da lei | **2014-2016** | sete anos de defasagem; nenhum levantamento posterior |
+| Comex Stat (MDIC) | valor e peso de exportação e importação | **2020-2025** | bambu não tem NCM próprio; o recorte por 18 códigos é **piso, não total** |
+
+## O que esta gaveta NÃO mede
+
+- **faturamento agregado do setor** — não existe levantamento público;
+- **número de empregos diretos** — quase tudo é informal e familiar, e a RAIS não separa bambu;
+- **quantas iniciativas são formalizadas com CNPJ** — não há CNAE de bambu;
+- **produção nacional**, interna ou em pé;
+- **quem importa** — a base pública não traz importador.
+
+**Lacuna declarada é lacuna, não zero.** Onde esta gaveta não tem número, ela diz que não tem — e aponta quem poderia responder no mapa de lacunas.
+
+## Os documentos
+
+- [Escopo do eixo — o que mede, com que corpus e com que lacuna](escopo-do-eixo.md) · `instrumento-de-pesquisa`
+- [Bambus nativos do Brasil: panorama das iniciativas — Lima (2019)](lima-2019-panorama-iniciativas-bambu.md) · `ficha-cientifica`
+- [Comércio exterior de bambu por NCM — Comex Stat (2020-2025)](comex-2020-2025-bambu-por-ncm.md) · `ficha-cientifica`
+- [As duas fábricas de celulose e papel de bambu do Nordeste](celulose-e-papel-de-bambu-nordeste.md) · `ficha-cientifica`
+- [Instituições e empresas com bambu como elemento principal](instituicoes-e-empresas-com-bambu.md) · `instrumento-de-pesquisa`
+- [Raio-x das entidades: BambuSC, BambuBR, RBB e AproBambu/ABRAFIBRAS](raio-x-entidades-bambusc-bambubr-rbb.md) · `instrumento-de-pesquisa`
+- [Plano da varredura — entidade por formação, não pessoa por perfil](plano-da-varredura.md) · `instrumento-de-pesquisa`
+- [Registro público das entidades: CNPJ, CNAE e onde o estatuto está](registro-publico-entidades-cnpj-cnae.md) · `instrumento-de-pesquisa`
+- [O Ecossistema do Bambu no Brasil — relatório de eventos, redes e articuladores (2025)](ecossistema-do-bambu-relatorio-takwara-2025.md) · `ficha-cientifica`
+- [**Mercado e atores do bambu no Brasil, o que a evidência sustenta, o que não foi medido e o que a lacuna esconde**](estado-da-arte-mercado-e-atores.md) · `estado-da-arte`
+- [O que o decisor pode afirmar com este dossiê](abertura-executiva.md) · `sintese-critica`
+- [O dinheiro que já foi posto no bambu, dois editais federais](editais-federais-do-bambu.md) · `instrumento-de-pesquisa`
+- [O bambuzeiro e o crédito, o caso de Planalto no RS](ciprandi-e-credito-rural.md) · `instrumento-de-pesquisa`
+- [A verba que o titular pode provar, PRÓ-GRUPOS do IFB em bambu](verbas-progrupos-ifb-unb.md) · `instrumento-de-pesquisa`
+- [O dano que se acumula sem regulamentação](dano-comercial-e-ambiental.md) · `sintese-critica`
+- [O que se constrói em bambu sem regulamentação, as obras divulgadas](obras-em-bambu-area-divulgada.md) · `instrumento-de-pesquisa`
+- [Os achados do eixo, em uma leitura](sintese-achados-mercado-e-atores.md) · `sintese-critica`
+
+## O número que resume a gaveta
+
+O Brasil **importou US$ 42,4 milhões** em produto de bambu em 2025 e **exportou US$ 483 mil**. O déficit **mais que dobrou em cinco anos**. E o país
+**importa a US$ 1,56/kg e exporta a US$ 3,80/kg** — compra volume manufaturado e vende pouco, de maior valor agregado.
+
+Do lado dos atores, o retrato é o inverso em escala: **222 iniciativas confirmadas**, **menos de cem produtivas**, **6 pessoas em média**, **38% de
+base comunitária**, e **18 de 22 sem nenhum financiamento**.
+
+**O que os dois lados sustentam juntos, e é menos do que uma tese de causa:** a importação de produto acabado é alta e a produção nacional medida é baixa, **sem que a base permita afirmar o tamanho do consumo interno nem a capacidade produtiva existente**. A leitura de que faltaria indústria e não mercado é hipótese coerente com o recorte, e não resultado dele.
+
+## A escala industrial que já existiu
+
+**Duas fábricas de celulose e papel de bambu operaram no Nordeste**, com **12,5 mil toneladas por mês** somadas, clientes multinacionais e **25 a
+30 mil hectares** de *Bambusa vulgaris* plantados. **As duas fecharam** — a do Maranhão em dezembro de 2005, a de Pernambuco em 2017 — e as duas
+empresas estão em recuperação judicial.
+
+**O motivo declarado pela empresa não foi tecnologia nem mercado: foi logística.** É o contraponto mais duro do eixo, e está na ficha própria.
+
+## As entidades, medidas, e são quatro
+
+**BambuSC (2005)**: publica **estatuto de 8 páginas e regimento interno**, categorias de associado, forma de adesão, calendário e publicações — é a única
+com estrutura organizacional conferível. **Facebook: 1.700 seguidores. YouTube: 214 inscritos, 15 vídeos, parados há seis anos.**
+
+**BambuBR (2018)**: pauta nacional e o *"Mapa de Bambuzeiros do Brasil"* — **declarado em construção na própria página**. Facebook: **1.200
+seguidores**. Endereço divergente entre site (Lucélia-SP) e Facebook (Adamantina-SP).
+
+**RBB (2006)**: a mais acadêmica — anais, revista própria, teses, diretoria nomeada com titulação. **Não declara rede social no site.**
+
+**AproBambu / ABRAFIBRAS (2013)**: **3.700 seguidores — o maior alcance do corpus** — razão social *Associação Brasileira da Indústria e dos Produtores de
+Bambu e de Fibras Naturais*, CNPJ ativo em São Paulo, CNAE **patronal**.
+
+**E o dado que as quatro têm em comum: nenhuma publica número de associados, atas de assembleia ou prestação de contas.** O dado se registra como
+**NÃO DIVULGADO** — não se pede. A BambuBR, aliás, **é obrigada pelo art. 14 do próprio estatuto** a aprovar balanço e contas todo ano em novembro, e **nenhum dos dois aparece nos materiais consultados desta gaveta**. Apresentam-se como
+representantes da cadeia e **nenhuma prova quantos representa** — a mesma lacuna que a tese de 2019 mediu por outro caminho.
