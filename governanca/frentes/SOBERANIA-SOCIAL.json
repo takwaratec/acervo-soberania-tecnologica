@@ -3,7 +3,9 @@
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
   "docs/analyses/soberania-social",
-  "_privado/governanca-operacional/extracoes/soberania-social"
+  "_privado/governanca-operacional/extracoes/soberania-social",
+  "docs/analyses/fundamentos/**",
+  "registros/auditoria_teco/**"
  ],
  "nome_humano": "Soberania Social — desigualdade, território e política pública",
  "aberta_por": "FABIO_SOBERANO",
@@ -44,5 +46,24 @@
   "docs/analyses/bambu-estrutural",
   "docs/analyses/pu-vegetal",
   "docs/analyses/boro"
+ ],
+ "historico_write_scope": [
+  {
+   "em": "2026-12-08T00:00:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "docs/analyses/soberania-social",
+    "_privado/governanca-operacional/extracoes/soberania-social"
+   ],
+   "escopo_novo": [
+    "docs/analyses/soberania-social",
+    "_privado/governanca-operacional/extracoes/soberania-social",
+    "docs/analyses/fundamentos/**",
+    "registros/auditoria_teco/**"
+   ],
+   "motivo": "A ficha do Freire publicado (Pedagogia do oprimido) pertence a gaveta fundamentos, e os pareceres da auditoria da peca de leitura sao registro do ato, nao conteudo do eixo. Ambos foram escritos por esta frente.",
+   "autorizacao": "ordem do soberano de 2026-12-08 para custodiar Freire publicado e registrar a auditoria",
+   "medicao": "pendente de rodar check_escopo_do_diff depois da emenda"
+  }
  ]
 }
