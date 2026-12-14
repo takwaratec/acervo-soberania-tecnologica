@@ -18,7 +18,7 @@
   "como_o_auditor_confere": "1) abre o ponteiro na main; 2) confere o sha256 do manifesto contra o campo manifest_sha256; 3) para cada fonte, o sha256 do arquivo aberto tem de bater; 4) para cada obra citada, o binário da custódia tem de bater com o sha256 do MANIFESTO_CUSTODIA",
   "aviso": "main != alvo para quem lê por branch solto: o objeto se autentica pelo sha256, não pelo branch"
  },
- "pergunta": "O texto publicado sustenta, nas 23 obras que cita e nas 15 seções que tem, cada afirmação que faz sobre o conteúdo dessas obras, e as lacunas que ele declara são de fato lacunas da literatura e não da leitura do autor?",
+ "pergunta": "O texto publicado sustenta, nas 27 referencias que cita e nas 16 secoes que tem, cada afirmacao que faz sobre o conteudo dessas obras, e as lacunas que ele declara sao de fato lacunas da literatura e nao da leitura do autor?",
  "fora_de_escopo": [
   "estilo, extensão, estrutura e gênero do texto (é texto de leitura para público geral, não peça de apreciação, não minuta de política, não parecer técnico)",
   "as 116 obras custodiadas como corpus: só se audita o que o texto afirma, não a gaveta inteira",
@@ -28,22 +28,22 @@
  "fontes": [
   {
    "caminho_no_repositorio": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 52449,
-   "sha256": "13021a41359a8dbd010e44056773b73898221b8e5d258dc241c48de35e0408bc",
+   "bytes": 53719,
+   "sha256": "3f585a8ad98e7c7622d1a0d2c930dce019a668d5f6b1e43d8ce14f0b6ebf3c7d",
    "metodo": "git_show_no_commit",
    "papel": "OBJETO AUDITADO"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/MANIFESTO_CUSTODIA.json",
-   "bytes": 38988,
-   "sha256": "bc36ce3260124338d57a1dede8648dd0171ae6309f7160eacd3c763ed20f8750",
+   "bytes": 39090,
+   "sha256": "38b01e143a09b1cfa18c9704f833f1b97944620ce046db999aab15660f465d78",
    "metodo": "git_show_no_commit",
    "papel": "custódia declarada das obras"
   },
   {
    "caminho_no_repositorio": "docs/analyses/athis/NOTA_DE_CUSTODIA.md",
-   "bytes": 2726,
-   "sha256": "3aa763abdef6c0758cb01fa38dd41fb30142db818a459f11db2dca86baa2f430",
+   "bytes": 3352,
+   "sha256": "7524cce728ffbef2bf79d54ebc59dfad23fd03cc337760ea1dba1322484d3003",
    "metodo": "git_show_no_commit",
    "papel": "aritmética 53/116/111"
   },
@@ -87,8 +87,10 @@
   },
   "pdf_da_peca": {
    "caminho": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
-   "bytes": 79370,
-   "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97"
+   "bytes": 87354,
+   "sha256": "7893bda91554e19f85ed2371fdfb75b7515d4073afb89b0a279212caa20aa532",
+   "paginas": 15,
+   "nota": "edicao revisada. A edicao anterior, de 79370 bytes e sha 7fa6, fica no bloco edicoes_anteriores do manifesto de custodia"
   },
   "nao_esta_no_repositorio": "o PDF não entra no repositório por regra de governança que recusa binário rastreado; o texto-fonte versionado é o mesmo conteúdo",
   "nota_de_localizacao": "a custódia declarada acompanha a obra e mora em docs/analyses/athis/, não em governanca/athis/"
@@ -290,12 +292,71 @@
     }
    ],
    "o_que_a_rodada_nao_prova": "a leitura do Teco nao substitui a conferencia de todas as chamadas, e ele proprio declara isso. O parecer ficou em 7.712 bytes e nao foi recusa"
+  },
+  "segunda_leitura": {
+   "parecer": "SOL, segunda leitura, commit 80d38a0d, REPROVADO com fechamento localizado de 10 itens",
+   "o_que_esta_edicao_faz": "acata os 10 itens. Nenhum recusado",
+   "mapa": [
+    {
+     "item": "R2-01",
+     "tratamento": "a negativa sobre contratacao documentada sai da secao Como se contrata e vira transicao para o capitulo que a demonstra"
+    },
+    {
+     "item": "R2-02",
+     "tratamento": "o capitulo separa financiamento pelo conselho, contratacao pela organizacao proponente e remuneracao profissional, e declara que 3.483 e quociente do valor aproximado do contrato pelo atendimento"
+    },
+    {
+     "item": "R2-03",
+     "tratamento": "a equivalencia entre a posicao da assistencia e o pior desempenho da regua sai do desenvolvimento e da conclusao"
+    },
+    {
+     "item": "R2-04",
+     "tratamento": "a interpretacao de que o inciso IV so admite edital sai. As quatro modalidades ficam como estao na lei"
+    },
+    {
+     "item": "R2-05",
+     "tratamento": "politica no papel passa a implementacao concreta, fragmentada e insuficiente"
+    },
+    {
+     "item": "R2-06",
+     "tratamento": "os 18 por cento ficam presos a acao federal de 2007 a 2011 descrita por Cardoso e Lopes"
+    },
+    {
+     "item": "R2-07",
+     "tratamento": "as lacunas cientificas deixam de ser negadas, e a tese da insuficiencia institucional se soma a elas"
+    },
+    {
+     "item": "R2-08",
+     "tratamento": "contagens atualizadas e medidas nesta edicao. 16 secoes, 150 grupos, 151 ocorrencias, 27 referencias, sendo 26 trabalhos e a Lei 11.888"
+    },
+    {
+     "item": "R2-09",
+     "tratamento": "a nota de custodia passa a declarar 116 binarios e 116 nomes distintos, e a dissertacao de Couto perde a referencia ao Sol Nascente"
+    },
+    {
+     "item": "R2-10",
+     "tratamento": "a referencia ativa ao PDF no manifesto passa a 86378 bytes e sha 8b8cb966, com a edicao anterior preservada como historica na custodia"
+    }
+   ],
+   "divergencia_de_contagem": "o parecer mediu 147 grupos e 148 ocorrencias no commit que leu. Esta edicao mede 150 e 151, porque os consertos R2-03, R2-06 e R2-07 acrescentaram uma chamada cada. O numero do parecer nao estava errado, e estava certo para o commit dele"
   }
  },
  "versao_dos_aparatos": {
   "GATE_VALOR_POR_PAGINA.json": "mede a edicao anterior do texto, sha256 3e3c57d12b3d. Nao foi refeito para a edicao revisada, e a diferenca entre os dois hashes e o que o furo F03 apontou",
   "GATE_FICHAS.json": "mede as fichas da gaveta, nao o texto, e segue valido",
-  "CITACOES_ESTADO_DA_ARTE.json": "mede a edicao anterior. A edicao revisada tem 27 chamadas autor-ano e uma secao a mais",
+  "CITACOES_ESTADO_DA_ARTE.json": "mede a primeira edicao. A edicao revisada tem 16 secoes, 150 grupos de citacao, 151 ocorrencias autor-ano e 27 referencias distintas",
   "GATE_VALORES_EDICAO_REVISADA.json": "mede esta edicao, e e o aparato que responde ao furo F03"
+ },
+ "contagens_da_edicao_revisada": {
+  "secoes": 16,
+  "grupos_de_citacao": 150,
+  "ocorrencias_autor_ano": 151,
+  "referencias_distintas": 27,
+  "trabalhos": 26,
+  "fontes_normativas": 1,
+  "objetos_custodiados": 116,
+  "nomes_distintos": 116,
+  "medido_em": "2026-12-14, por contagem direta no texto publicado",
+  "nota": "a edicao lida pela auditoria em 13/12 tinha 147 grupos e 148 ocorrencias. Esta tem 150 e 151 porque o fechamento de 14/12 acrescentou tres chamadas, uma em cada conserto dos furos R2-03, R2-06 e R2-07"
  }
 }
