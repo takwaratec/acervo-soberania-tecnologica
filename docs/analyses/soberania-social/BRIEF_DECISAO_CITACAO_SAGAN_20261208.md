@@ -35,8 +35,10 @@ nomeada:
 
 - a tese geral — ceticismo como método, ciência como vela no escuro — está no que a editora divulga e no subtítulo
   brasileiro, e isso é verificável;
-- a estrutura temática — pseudociência, abdução, cura pela fé, bruxaria — está no resumo de catálogo, e o próprio
-  resumo é a fonte;
+- **a estrutura temática não se afirma sem exemplar.** A auditoria conferiu o catálogo da editora e o da rede
+  municipal de São Paulo em 2026-12-08 e **não confirmou** a lista de temas — abdução, cura pela fé, bruxaria — que
+  este brief trazia como se fosse de catálogo. O que as duas fontes sustentam é o enquadramento geral, ceticismo e
+  admiração como modelos do método científico, e o subtítulo «a ciência vista como uma vela no escuro»;
 - **qualquer formulação interna do livro não é verificável**, e por isso não se atribui.
 
 **Pergunta 3. Ele acrescenta algo que os outros autores do eixo não dão?** Nicolelis dá a competência, Castells a
@@ -59,6 +61,22 @@ sem virar citação disfarçada:
 
 **Desfecho C — entra no aparato, e não no corpo.** Vai para a nota, junto da declaração de método, e o corpo do
 texto não a menciona. É o desfecho para quando ele informa mas não move o argumento.
+
+## 3.1 O desfecho, decidido em 2026-12-08
+
+A auditoria respondeu as três perguntas e fechou em **desfecho A — não entra**. As respostas, no resumo: o texto já
+sustenta a função de método (pergunta 1, não); a evidência pública permite descrever a tese em termos gerais, mas não
+confirma formulações internas (pergunta 2, sim com limite); e o critério de demarcação já está coberto pelo
+vocabulário do acervo (pergunta 3, não). O parecer está em `registros/auditoria_teco/PARECER_SAGAN_20261208.md`.
+
+**Consequência prática:** a peça de leitura não menciona Sagan. Nada de nota, nada de menção decorativa, nada de
+atribuição de tese no corpo. A ausência não se declara no texto do leitor, porque explicar por que uma obra que o
+leitor nunca viu não foi citada é bastidor e ele não tem o que fazer com essa informação — a declaração fica aqui, no
+registro da frente.
+
+**Um defeito deste brief, achado pela própria auditoria:** a seção 2 afirmava que a lista temática estava no resumo
+de catálogo. Não estava. Era memória minha apresentada como fonte, e é exatamente o quinto sinal de citação
+disfarçada da seção 4, dentro do instrumento que manda vigiá-lo. Corrigido acima.
 
 ## 4. Os cinco sinais de citação disfarçada, que a auditoria deve procurar
 

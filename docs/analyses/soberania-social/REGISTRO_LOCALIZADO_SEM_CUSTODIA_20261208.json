@@ -116,7 +116,18 @@
    "aquisicao": "NAO_ADQUIRIR",
    "criterio": "entra so se essencial ao contexto, decidido por auditoria",
    "formato_se_entrar": "citacao publica por evidencia divulgada, SEM aspas e SEM pagina",
-   "instrumento": "BRIEF_DECISAO_CITACAO_SAGAN_20261208.md"
+   "instrumento": "BRIEF_DECISAO_CITACAO_SAGAN_20261208.md",
+   "desfecho_da_auditoria": {
+    "em": "2026-12-08",
+    "veredito": "A — NAO ENTRA",
+    "respostas": {
+     "pergunta_1_argumento_perde": "NAO",
+     "pergunta_2_verificavel": "SIM com limite",
+     "pergunta_3_acrescenta": "NAO"
+    },
+    "parecer": "registros/auditoria_teco/PARECER_SAGAN_20261208.md",
+    "efeito": "a peca de leitura nao menciona Sagan, nem no corpo nem em nota"
+   }
   },
   "FREIRE": {
    "aquisicao": "AUTORIZADA a busca de artigos em periodico",
