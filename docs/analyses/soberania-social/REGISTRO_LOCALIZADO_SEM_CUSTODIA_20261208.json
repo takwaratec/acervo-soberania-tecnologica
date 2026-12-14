@@ -133,5 +133,20 @@
    "aquisicao": "AUTORIZADA a busca de artigos em periodico",
    "regra": "campo direitos preenchido com a politica do periodico antes de entrar"
   }
+ },
+ "artigos_de_freire": {
+  "buscados_em": "2026-12-08",
+  "achados_custodiados": [
+   {
+    "obra": "Escola primária para o Brasil",
+    "veiculo": "RBEP v.86 n.212 p.95-107 (2005), reimpressao do artigo de 1961",
+    "doi": "10.24109/2176-6681.rbep.86i212.851",
+    "sha256": "724093fe172e8ca57763977659ff98e064b08c20b69841c44258bb7d9fdc7821",
+    "direitos": "CC BY 4.0 declarado pela revista; ressalva de data, pois a licenca foi adotada em 2016",
+    "ficha": "docs/analyses/fundamentos/freire-2005-escola-primaria-rbep.md"
+   }
+  ],
+  "o_que_existe_alem": "dezenas de artigos SOBRE Freire em acesso aberto, que nao contam como artigo de autoria dele",
+  "o_que_falta": "artigos de Freire em periodico com licenca aberta: o acervo tem um. A acao cultural para a liberdade saiu na Harvard Educational Review em 1970, que e fechada, e nao ha versao aberta localizada"
  }
 }
