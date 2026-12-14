@@ -9,7 +9,7 @@ frente: MERCADO-E-ATORES
 ---
 # MAPA DE CUSTÓDIA — MERCADO-E-ATORES
 
-**PR:** ver o número no despacho · **Branch:** `hermes/mercado-e-atores-pacote-sol-20261214` · **Base:** `main` · **HEAD auditado:** `117c84a5` (commit de conteúdo) · **Estado da PR:** draft.
+**PR:** #301 · **Branch:** `hermes/mercado-e-atores-pacote-sol-20261214` · **Base:** `main` · **HEAD auditado:** `117c84a5` (commit de conteúdo) · **Estado da PR:** draft.
 
 ## Onde está cada coisa
 
