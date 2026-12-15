@@ -1,9 +1,7 @@
 {
  "front": "MERCADO-E-ATORES",
  "repo": "takwaratec/acervo-soberania-tecnologica",
- "write_scope": [
-  "docs/analyses/mercado-e-atores"
- ],
+ "write_scope": [],
  "nome_humano": "Mercado e atores do bambu — quem produz, quem compra, quanto vale e de que porte",
  "aberta_por": "FABIO_SOBERANO",
  "aberta_em": "2026-12-13T12:00:00Z",
@@ -14,8 +12,23 @@
   "VARREDURA-ATORES": "levanta e conta atores concretos em 2026, por estado, a partir de fonte aberta (redes, sites, CNPJ por nome)"
  },
  "origem": "ATO_DA_REGENCIA_2026-12-13_MERCADO",
- "estado": "ABERTA",
+ "estado": "ABSORVIDA",
  "nao_e_map": true,
  "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
- "pendencia_declarada": "docs/analyses/mercado-e-atores nasce com os 8 documentos ja conferidos. A varredura (frente VARREDURA-ATORES) escreve no mesmo endereco depois desta abertura. Instagram e LinkedIn NAO foram medidos (exigem login) e o plano de acesso via credencial do soberano esta em avaliacao, nao executado."
+ "pendencia_declarada": "docs/analyses/mercado-e-atores nasce com os 8 documentos ja conferidos. A varredura (frente VARREDURA-ATORES) escreve no mesmo endereco depois desta abertura. Instagram e LinkedIn NAO foram medidos (exigem login) e o plano de acesso via credencial do soberano esta em avaliacao, nao executado.",
+ "absorvida_por": "BAMBU-POLITICA",
+ "absorvida_em": "2026-12-15",
+ "motivo": "A gaveta docs/analyses/mercado-e-atores tem um dono so, e a frente de pesquisa que a encomendou e a BAMBU-POLITICA — o eixo politico-institucional do bambu. Escopo zerado: frente absorvida nao escreve, e a gaveta fica com BAMBU-POLITICA.",
+ "nota_de_absorcao": "Ato do soberano declarado em audio (2026-12-14): 'a nossa frente e de bambu politica' — a frente de pesquisa e a BAMBU-POLITICA, cujas frentes complementares alimentam a formulacao dos decretos que regulamentam a Lei do Bambu. Em resposta ao FAIL A9.2 do CI da PR #301: BAMBU-POLITICA recebeu docs/analyses/mercado-e-atores/** no write_scope (PR #303, commit dca385c6) e o gate de 2026-12-12 trata escopo identico entre duas frentes como recusa. A divisao tecnica registrada na abertura desta frente continua valendo como ETAPA (medir o mercado, a varredura de atores e o dinheiro publico), nao como um segundo dono. Este arquivo NAO e apagado: registro historico permanece, e a auditoria seguinte precisa ver que ja existiram tres frentes (VARREDURA-ATORES, MERCADO-E-ATORES e BAMBU-POLITICA) sobre a mesma gaveta.",
+ "historico_write_scope": [
+  {
+   "em": "2026-12-15T00:00:00Z",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "docs/analyses/mercado-e-atores"
+   ],
+   "escopo_novo": [],
+   "motivo": "frente ABSORVIDA por BAMBU-POLITICA (ato do soberano de 2026-12-14 declarado em audio; emenda de 2026-12-15 em resposta ao FAIL A9.2 da PR #301). Escopo zerado: frente absorvida nao escreve, e a gaveta fica com um dono so — o gate le o registro, nao o historico."
+  }
+ ]
 }
