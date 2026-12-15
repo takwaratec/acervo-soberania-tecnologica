@@ -49,10 +49,13 @@ catorze verificações e recusa dez defeitos injetados no auto-teste. A prévia 
 arquivo versionado é byte a byte o que o gerador produz a partir da peça.
 
 [`LEITURA_tratamento-bambu-peca-e-apendices.html`](LEITURA_tratamento-bambu-peca-e-apendices.html) é a
-leitura conjunta: a peça (v12) e os três apêndices — cadeia de risco, acabamentos e camadas 3 e 4 do
-IPBC — num único arquivo navegável, 82 seções. Gerada por
+leitura pública: a peça e os três apêndices, em edição de leitura para leitor não especialista, num único
+arquivo navegável, 81 seções. O texto vem dos quatro `LEITURA_*.md` derivados — sem nota de governança,
+sem bastidor de produção, sem declaração de auditoria; sem travessão e sem o léxico interno. Gerada por
 [`gerar_leitura_com_apendices.py`](gerar_leitura_com_apendices.py), que reusa o casco e o conversor da
-prévia e roda nove verificações; nenhum conteúdo é reescrito, os apêndices entram como estão.
+prévia e roda onze verificações, entre elas a varredura do léxico proibido no texto publicado.
+O registro auditado continua nos arquivos originais (`estado-da-arte-tratamento-bambu.md` v12 e os três
+apêndices); a edição de leitura é derivada deles, e não os substitui.
 
 [`PACOTE_AUDITORIA_SOL_v5.md`](PACOTE_AUDITORIA_SOL_v5.md) é o instrumento de auditoria externa. Traz
 a que perguntas o auditor responde, os hashes do objeto, os quatro comandos de reprodução, a tabela
@@ -64,7 +67,7 @@ para serem atacados primeiro.
 Medição de 14 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **145 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 72 fichas, a peça,
+- **149 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 72 fichas, a peça,
   a prévia, o gerador, o pacote de auditoria, os apêndices (cadeia e risco; acabamentos) e o documento das
   camadas 3 e 4 do IPBC, o plano, o parecer do Teco, o acatamento do Sol, a nota de creosoto e os manifestos.
 - **72 fichas** contadas por `tipo_documental`, que é o critério correto: 48 `ficha-academica`,
@@ -73,9 +76,9 @@ gaveta, e não devem ser usados.
   18 são fichas de norma e 2 são as fontes de cadeia mineral (o resumo do USGS e a inspeção de Qaidam).
   O critério é o campo, não o nome do arquivo: a ficha de Liese 1986 se chama
   `liese-1986-preservation-bamboo-service.md`, não começa com `ficha-`, e é ficha acadêmica.
-- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **220 arquivos `.md`**, medidos por
-  `tipo_documental` em 14/12/2026 — 56 `ficha-academica`, 56 `instrumento-de-pesquisa`,
-  34 `norma-ou-regulamento`, 20 `fonte-primaria-privada`, 21 `sintese-critica`, 12 `ficha-tecnica-de-produto`,
+- Somando as gavetas `bambu-tratamento`, `boro` e `cobre`: **224 arquivos `.md`**, medidos por
+  `tipo_documental` em 15/12/2026 — 56 `ficha-academica`, 58 `instrumento-de-pesquisa`,
+  34 `norma-ou-regulamento`, 20 `fonte-primaria-privada`, 22 `sintese-critica`, 12 `ficha-tecnica-de-produto`,
   6 `manual-tecnico`, 3 `indice`, e os demais distribuídos em sete tipos com uma ou duas ocorrências cada
   (2 sem front matter). A medição de 09/12 declarava 204 arquivos e uma quebra por categoria que **não
   conferia** com a contagem por campo: fica substituída por esta, que é a que o verificador mede.

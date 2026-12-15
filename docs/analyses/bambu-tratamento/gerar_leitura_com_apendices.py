@@ -1,18 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-LEITURA — a peça do estado da arte do tratamento do bambu (v12) com os três apêndices,
-num único HTML navegável. Casca, CSS e conversor vêm do gerador da prévia: não se reescreve o casco.
+LEITURA PÚBLICA — a peça do estado da arte do tratamento do bambu e os três apêndices, na edição de
+leitura: sem nota de governança, sem bastidor de produção e sem declaração de auditoria.
 
-Fontes: docs/analyses/bambu-tratamento/
-  estado-da-arte-tratamento-bambu.md      (peça v12)
-  APENDICE_CADEIA_E_RISCO_20261213.md
-  APENDICE_ACABAMENTOS_20261214.md
-  CAMADA3_CAMADA4_IPBC_20261214.md
+Textos-fonte: os arquivos LEITURA_*.md desta gaveta (derivados, em linguagem de leitor; o registro
+auditado fica nos arquivos originais, que este gerador não lê).
+Casco, CSS e conversor vêm do gerador da prévia: o casco não se reescreve.
+
 Saída: LEITURA_tratamento-bambu-peca-e-apendices.html
-
-Uso:
-  python3 docs/analyses/bambu-tratamento/gerar_leitura_com_apendices.py
+Uso:   python3 docs/analyses/bambu-tratamento/gerar_leitura_com_apendices.py
 """
 import html as H
 import os
@@ -26,16 +23,20 @@ import gerar_previa_tratamento as P  # noqa: E402
 GAVETA = P.GAVETA
 SAIDA = os.path.join(GAVETA, "LEITURA_tratamento-bambu-peca-e-apendices.html")
 
-PECA = "estado-da-arte-tratamento-bambu.md"
+PECA = "LEITURA_estado-da-arte-tratamento-bambu.md"
 APENDICES = [
-    ("A", "ap-cadeia", "Apêndice A — Cadeia de risco dos insumos", "APENDICE_CADEIA_E_RISCO_20261213.md"),
-    ("B", "ap-acabamentos", "Apêndice B — Acabamentos e preservativos externos", "APENDICE_ACABAMENTOS_20261214.md"),
-    ("C", "ap-ipbc", "Apêndice C — Camadas 3 e 4 do IPBC", "CAMADA3_CAMADA4_IPBC_20261214.md"),
+    ("A", "ap-cadeia", "Apêndice A · Cadeia de risco dos insumos", "LEITURA_apendice-cadeia-e-risco.md"),
+    ("B", "ap-acabamentos", "Apêndice B · Acabamentos e preservativos externos", "LEITURA_apendice-acabamentos.md"),
+    ("C", "ap-ipbc", "Apêndice C · Quem fabrica o IPBC e quem detém a patente", "LEITURA_apendice-camada3-camada4-ipbc.md"),
 ]
+
+# termos que não podem aparecer no texto do leitor
+PROIBIDOS = ["não homologado", "nao homologado", "homologação", "homologacao", "gaveta", "acervo",
+             "custódia", "custodia", "sha-256", "sha256", "auditor", "revisão documental",
+             "revisao documental", "edição de leitura", "backstage", "bastidor"]
 
 
 def secoes(corpo):
-    """Divide em blocos (nível, título, corpo) nas fronteiras de '## ' e '### '."""
     blocos, atual, buf = [], None, []
     for ln in corpo.split("\n"):
         m = re.match(r"^(#{2,3})\s+(.*)$", ln)
@@ -51,8 +52,8 @@ def secoes(corpo):
     return blocos
 
 
-def preambulo(corpo):
-    """Texto entre o título do arquivo e a primeira seção: o '> **O que esta peça é**' dos apêndices."""
+def abertura(corpo):
+    """O texto entre o título do arquivo e a primeira seção (nota de fronteira, em citação)."""
     corte = corpo.find("\n## ")
     if corte < 0:
         return ""
@@ -62,7 +63,6 @@ def preambulo(corpo):
 
 
 def com_tabela_rolavel(html):
-    """Toda tabela entra em div com rolagem horizontal: tabela larga vira barra na página inteira."""
     return re.sub(r"<table>.*?</table>",
                   lambda m: '<div class="tw" style="overflow-x:auto">' + m.group(0) + "</div>",
                   html, flags=re.S)
@@ -79,85 +79,58 @@ def montar():
         raise SystemExit("ABORTADO: molde sem bloco <style>")
     css = m_css.group(1)
 
-    html_corpo = []
+    html_corpo, nav = [], []
     for nivel, titulo, texto in secoes(corpo_peca):
         sid = P.slug(titulo)
-        if nivel == 2:
-            html_corpo.append(f'<h1 id="{sid}">{H.escape(titulo)}</h1>\n{com_tabela_rolavel(P.md(texto, refs))}')
-        else:
-            html_corpo.append(f'<h2 id="{sid}">{H.escape(titulo)}</h2>\n{com_tabela_rolavel(P.md(texto, refs))}')
-
-    n_peca = len(secoes(corpo_peca))
+        tag = "h1" if nivel == 2 else "h2"
+        html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(P.md(texto, refs))}')
+        nav.append(f'<a class="lvl{1 if nivel == 2 else 2}" href="#{sid}">{H.escape(titulo)}</a>')
 
     for letra, prefixo, rotulo, arquivo in APENDICES:
         raw = open(os.path.join(GAVETA, arquivo), encoding="utf-8").read()
-        fma, corpo = P.frontmatter(raw)
+        _, corpo = P.frontmatter(raw)
         blocos = secoes(corpo)
-        pre = preambulo(corpo)
-        html_corpo.append(f'<div class="fronteira"></div>')
+        pre = abertura(corpo)
+        html_corpo.append('<div class="fronteira"></div>')
         html_corpo.append(f'<p class="parte">{H.escape(rotulo)}</p>')
         if pre:
             html_corpo.append(com_tabela_rolavel(P.md(pre, refs)))
         for nivel, titulo, texto in blocos:
             sid = prefixo + "--" + P.slug(titulo)
-            if nivel == 2:
-                html_corpo.append(f'<h1 id="{sid}">{H.escape(titulo)}</h1>\n{com_tabela_rolavel(P.md(texto, refs))}')
-            else:
-                html_corpo.append(f'<h2 id="{sid}">{H.escape(titulo)}</h2>\n{com_tabela_rolavel(P.md(texto, refs))}')
-
-    n_total = n_peca + sum(len(secoes(P.frontmatter(open(os.path.join(GAVETA, a), encoding="utf-8").read())[1]))
-                           for _, _, _, a in APENDICES)
-
-    # ---- índice
-    nav = []
-    for nivel, titulo, _ in secoes(corpo_peca):
-        sid = P.slug(titulo)
-        if nivel == 2:
-            nav.append(f'<a class="lvl1" href="#{sid}">{H.escape(titulo)}</a>')
-        else:
-            nav.append(f'<a class="lvl2" href="#{sid}">{H.escape(titulo)}</a>')
-    nav.append('<a class="lvl1 grupo" href="#abertura">Apêndices</a>')
-    for letra, prefixo, rotulo, arquivo in APENDICES:
-        raw = open(os.path.join(GAVETA, arquivo), encoding="utf-8").read()
-        _, corpo = P.frontmatter(raw)
-        prim = True
-        for nivel, titulo, _ in secoes(corpo):
+            tag = "h1" if nivel == 2 else "h2"
+            html_corpo.append(f'<{tag} id="{sid}">{H.escape(titulo)}</{tag}>\n{com_tabela_rolavel(P.md(texto, refs))}')
+        achou = False
+        for nivel, titulo, _ in blocos:
             if nivel != 2:
                 continue
             sid = prefixo + "--" + P.slug(titulo)
-            if prim:
-                nav.append(f'<a class="lvl2 forte" href="#{sid}">{H.escape(rotulo)}</a>')
-                prim = False
-            nav.append(f'<a class="lvl3" href="#{sid}">{H.escape(titulo)}</a>')
+            if not achou:
+                nav.append(f'<a class="lvl1" href="#{sid}">{H.escape(rotulo)}</a>')
+                achou = True
+            nav.append(f'<a class="lvl2" href="#{sid}">{H.escape(titulo)}</a>')
+
+    n_peca = len(secoes(corpo_peca))
+    n_total = n_peca + sum(len(secoes(P.frontmatter(open(os.path.join(GAVETA, a), encoding="utf-8").read())[1]))
+                           for _, _, _, a in APENDICES)
 
     titulo = fm.get("titulo", "Estado da arte")
     subtitulo = ("O que as obras reunidas medem sobre durabilidade, exposição, perdas por lixiviação e destino do "
-                 "resíduo no tratamento químico do bambu — com os apêndices de cadeia de risco, de acabamentos "
-                 "e de cadeia do IPBC.")
+                 "resíduo no tratamento químico do bambu.")
 
     doc = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{H.escape(titulo)} — peça e apêndices — Acervo Soberania Tecnológica</title>
-<meta name="description" content="Peça de leitura do estado da arte do tratamento químico do bambu, com os três apêndices.">
+<title>{H.escape(titulo)}</title>
+<meta name="description" content="{H.escape(subtitulo)}">
 <style>{css}
 #barra {{ position:fixed; top:0; left:0; height:3px; background:var(--destaque); width:0; z-index:9; }}
 .cit {{ color:var(--suave); }}
 .lead {{ font-size:1.04rem; color:#333; }}
-.chips {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11px;
-  letter-spacing:.06em; text-transform:uppercase; color:var(--suave); margin:0 0 2.2rem;
-  padding-bottom:1rem; border-bottom:1px solid var(--linha); }}
-.chips span {{ display:inline; margin-right:14px; }}
-.chips .alerta {{ color:#8a3d1e; font-weight:700; }}
 footer {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; }}
 main p.ref {{ text-indent:-1.4em; padding-left:1.4em; margin-bottom:.7rem; font-size:.94rem; }}
 .fronteira {{ margin:3.4rem 0 1.2rem; border-top:2px solid var(--destaque); }}
 p.parte {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:.78rem;
   letter-spacing:.14em; text-transform:uppercase; color:var(--destaque); margin:.2rem 0 1.4rem; font-weight:700; }}
-nav a.lvl3 {{ padding-left:1.9rem; font-size:.84em; opacity:.82; }}
-nav a.lvl2.forte {{ font-weight:600; }}
-nav a.grupo {{ margin-top:.8rem; font-weight:700; }}
-#grupo-apendices {{ scroll-margin-top:1rem; }}
 main {{ min-width:0; }}
 .tw {{ max-width:100%; }}
 @media (max-width:900px) {{ #barra {{ height:2px; }} }}
@@ -172,11 +145,7 @@ main {{ min-width:0; }}
 <main>
 <h1 id="abertura">{H.escape(titulo)}</h1>
 <p class="lead">{H.escape(subtitulo)}</p>
-<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>{n_total} seções</span><span>{len(APENDICES)} apêndices</span><span>versão {fm.get('versao','?')} da peça</span></div>
-<span id="grupo-apendices"></span>
 {chr(10).join(html_corpo)}
-<footer>Acervo Soberania Tecnológica — peça de leitura do estado da arte do tratamento químico do bambu.
-Reúne o manuscrito e os três apêndices; não substitui o registro da gaveta.</footer>
 </main></div>
 <script>
 (function () {{
@@ -199,7 +168,7 @@ Reúne o manuscrito e os três apêndices; não substitui o registro da gaveta.<
 
 def validar(doc, med):
     print("=" * 68)
-    print("VALIDAÇÃO — leitura com apêndices")
+    print("VALIDAÇÃO — leitura pública, peça e apêndices")
     print("=" * 68)
     falhas = []
 
@@ -209,14 +178,23 @@ def validar(doc, med):
             falhas.append(nome)
 
     chk("1. arquivo único", not re.findall(r'(?:src|href)\s*=\s*["\'](?:https?:)?//', doc))
-    ids = re.findall(r'<a class="lvl[123][^"]*" href="#([^"]+)">', doc)
+    ids = re.findall(r'<a class="lvl[12]" href="#([^"]+)">', doc)
     quebrados = [i for i in ids if f'id="{i}"' not in doc]
     chk("2. índice -> âncoras", bool(ids) and not quebrados, f"{len(ids)} entradas {quebrados[:3]}")
     chk("3. sem tarja de cabeçalho", "<header" not in doc)
     chk("4. markdown cru", "**" not in doc and "<p>#" not in doc, str(doc.count("**")))
-    chk("5. caminho de máquina", "/Users/" not in doc)
+    chk("5. caminho de máquina", "/Users/" not in doc and "_privado" not in doc)
     crus = re.findall(r"\{\{?\[\d+\]|\{\{\[", doc)
     chk("6. marca crua convertida", not crus, str(len(crus)))
+
+    texto = re.sub(r"<style.*?</style>", " ", doc, flags=re.S)
+    texto = re.sub(r"<script.*?</script>", " ", texto, flags=re.S)
+    texto = re.sub(r"<[^>]+>", " ", texto)
+    texto = re.sub(r"\s+", " ", texto).lower()
+    achados = [t for t in PROIBIDOS if t in texto]
+    chk("7. sem bastidor nem governança", not achados, str(achados[:4]))
+    chk("8. sem hash no texto", not re.search(r"\b[0-9a-f]{16,}\b", texto), "")
+    chk("9. sem travessão", "—" not in texto and "–" not in texto, "")
 
     from html.parser import HTMLParser
     VOID = {"meta", "br", "hr", "img", "link", "input", "source", "col", "area", "base", "embed", "param", "track", "wbr"}
@@ -240,13 +218,10 @@ def validar(doc, med):
 
     v = V()
     v.feed(doc)
-    chk("7. estrutura HTML", not (v.e or v.p), f"fecha-errado={len(v.e)} abertas={len(v.p)}")
-    chk("8. estado não homologado", "não homologado" in doc)
+    chk("10. estrutura HTML", not (v.e or v.p), f"fecha-errado={len(v.e)} abertas={len(v.p)}")
 
-    # contagem: toda seção-fonte (## e ###) vira âncora própria
-    n_ids = len(set(re.findall(r'<h[12] id="([^"]+)"', doc)))
-    n_ids -= 1 if 'id="abertura"' in doc else 0
-    chk("9. uma âncora por seção", n_ids == med["secoes"], f"{n_ids}/{med['secoes']}")
+    n_ids = len(set(re.findall(r'<h[12] id="([^"]+)"', doc))) - 1
+    chk("11. uma âncora por seção", n_ids == med["secoes"], f"{n_ids}/{med['secoes']}")
 
     print(f"\n  seções: {med['secoes']} (peça {med['peca']}) | {os.path.getsize(SAIDA):,} bytes")
     print(f"  saída: {SAIDA}")
