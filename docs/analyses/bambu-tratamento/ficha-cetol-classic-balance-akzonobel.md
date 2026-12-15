@@ -79,6 +79,8 @@ inflamável. **São perfis de dano diferentes, e a escolha entre eles troca um r
 
 - **Nenhuma menção a bambu**, nem como substrato indicado nem excluído.
 - **Nenhum prazo de manutenção**, nem vida útil em serviço: a FDS é sobre segurança, não sobre desempenho.
+- **A seção 8 declara limites ocupacionais**: (metil-2-metoxietoxi)propanol — ACGIH TLV STEL 909 mg/m³ (150 ppm),
+  TWA 606 mg/m³ (100 ppm), absorvido pela pele; amônia — MTE Brasil TWA 20 ppm (14 mg/m³).
 - **Nenhum ensaio de intemperismo** citado.
 - **Nenhum dado sobre eficácia fungicida**: a presença do IPBC é declarada como composição, não como desempenho
   comprovado em campo.

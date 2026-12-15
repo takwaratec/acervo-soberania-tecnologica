@@ -100,8 +100,10 @@ efluente.
 
 **Bhopal, 1984.** Vazamento de isocianato de metila do tanque 610 da Union Carbide India Limited. A planta não era
 da matriz americana operando no exterior: a UCIL era **50,9% da Union Carbide Corporation e 49,1% de acionistas
-indianos**. É um arranjo de controle minoritário com responsabilidade jurídica diluída, e é esse arranjo — não a
-nacionalidade da fábrica — que a literatura de governança cita. A indenização de **US$ 470 milhões**, fixada em
+indianos**. A participação de **50,9% é majoritária** — a versão anterior deste texto a chamava de "controle
+minoritário", e era erro: 50,9% é maioria do capital. O que a literatura de governança discute é o desenho jurídico
+da responsabilidade (a planta operar por subsidiária controlada, o que exige evidência própria e **não está provada
+aqui**), não a nacionalidade da fábrica. A indenização de **US$ 470 milhões**, fixada em
 1989, foi contestada pelo próprio governo indiano em petição de 2010.
 
 **Os números, sem inflar.** A contagem oficial de mortes imediatas é **2.259**; a certificação de 1991 chegou a
@@ -139,14 +141,25 @@ agência transformou o acidente em documento público, com o equipamento identif
 Para o argumento de dependência, isso importa nos dois sentidos: prova que a norma de origem é exigente, e prova que
 a exigência só se converte em aprendizado onde há instituição que investiga.
 
+**Uma distinção que este apêndice não pode deixar de escrever: MIC não é o isocianato do adesivo.** O **isocianato de
+metila** (MIC) do acidente de Bhopal é um **monoisocianato volátil**; as formulações de poliuretano estudadas na
+gaveta irmã usam **diisocianatos** — MDI, pMDI, TDI. São compostos diferentes, com processos industriais e perfis de
+exposição diferentes. **A presença de risco na família química não demonstra identidade de substância, de processo nem
+de exposição.** O que os documentos sobre Bhopal sustentam é: (i) a inadequação do odor como indicador de exposição;
+(ii) que o risco de isocianato é de origem industrial e documentada; **não** sustentam vínculo com a cadeia dos
+adesivos autorais — e o texto não afirma vínculo.
+
 ## 5. O boro, que é insumo do preservante e não tem acidente
 
 Não há evento-âncora. Há concentração de oferta: a **Turquia é o maior produtor mundial de boro**, e a produção é
 da estatal **Eti Maden**, que em 2024 vendeu **2,5 milhões de toneladas**, das quais **2,4 milhões** foram
-exportadas. O boro do preservante brasileiro sai, em regra, de uma cadeia de oferta concentrada em um país.
+exportadas. **A concentração internacional é elemento de vulnerabilidade potencial — não prova de origem.** Os
+fluxos comerciais, os fornecedores efetivos, as alternativas e a capacidade produtiva nacional **não foram medidos**
+(seção 6.2), e por isso o texto **não afirma** que o boro do preservante brasileiro venha da Turquia: retirada a
+frase anterior, que dizia que ele sai "em regra" daquela cadeia.
 
-**Por que isso vai na seção, e não na de dano:** porque é o único insumo da frente em que a dependência é
-demonstrável sem nenhuma inferência sobre dano. É dado de comércio, e entra como dado — não como risco sanitário.
+**Por que isso vai na seção, e não na de dano:** porque é o único insumo da frente em que a concentração de oferta é
+demonstrável sem nenhuma inferência sobre dano — e a origem efetiva, insiste-se, continua não medida. É dado de comércio, e entra como dado — não como risco sanitário.
 A toxicologia do boro tem fichas próprias na gaveta (OMS, ATSDR, USGS) e não se repete aqui.
 
 ## 6. Os pigmentos, que estão no acabamento

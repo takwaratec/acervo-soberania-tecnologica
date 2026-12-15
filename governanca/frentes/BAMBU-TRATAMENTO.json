@@ -80,8 +80,8 @@
    "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
    "objetos": 77,
    "bytes": 165385478,
-   "sha_conferido_por": "BAMBU-TRATAMENTO_20261214_B",
-   "nota": "77 objetos e 62 PDFs fisicos, 165.385.478 bytes. Composicao: 52 PDFs do inventario original + 6 objetos da emenda de cadeia e risco + 4 arquivos de controle + 10 objetos da emenda de acabamentos + 5 objetos da emenda de camada 3/4. O 53o PDF fisico e o relatorio do CSB, que pertence a emenda e nao se soma duas vezes.",
+   "sha_conferido_por": "SOL_20261214 (medicao independente; 77/61/16 aceitos no acatamento v13)",
+   "nota": "77 objetos, 61 PDFs e 16 arquivos de outros formatos, 165.385.478 bytes — contagem medida pelo auditor em 14/12/2026 e aceita no acatamento (o instrumento v12 dizia 62/15, corrigido no v13). Dois objetos novos desta rodada (Diretiva 2004/42/CE, 143.716 B, sha b1710937; Diretiva 2008/79/CE, 24.340 B, sha fedd80a1) estao custodiados LOCALMENTE em _privado/governanca-operacional/custodia-web/20261214-sol-v12-correcoes/ com upload ao Drive: credencial OAuth expirada (invalid_grant).",
    "emenda_20261213": {
     "o_que": "custodia das fontes abertas citadas no APENDICE_CADEIA_E_RISCO_20261213",
     "objetos_novos": 6,
@@ -146,6 +146,16 @@
      "SPC ECHA PT8": "bloqueio anti-bot no binario; a mesma informacao esta no SPC belga custodiado",
      "parecer ECHA/BPC/459/2025": "nao obtido"
     }
+   },
+   "pdfs": 61,
+   "outros_formatos": 16,
+   "emenda_20261214_sol_v12": {
+    "o_que": "correcoes do parecer SOL (R2-01 a R2-08, residuo F08, contagem de custodia, Diretiva 2004/42/CE)",
+    "objetos_locais": [
+     "diretiva-2004-42-ce-doue-l143-2004.pdf",
+     "diretiva-2008-79-ce-boe.html"
+    ],
+    "upload_drive": "PENDENTE — invalid_grant na credencial rclone do Drive"
    }
   },
   "duplicata_declarada": {

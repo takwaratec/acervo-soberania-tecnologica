@@ -4,7 +4,7 @@ tipo_documental: estado-da-arte
 titulo: "Tratamento químico do bambu: durabilidade, exposição e custo ambiental"
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-versao: 11
+versao: 12
 data_revisao: 2026-12-14
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
@@ -484,7 +484,7 @@ Em solo, o valor de prevenção é 75 mg/kg e o de investigação agrícola, 300
 
 #### Fluoreto
 
-O fluoreto é o quarto elemento que aparece nos estudos de resíduo de madeira tratada, e o único que tem comparação com limite feita pela própria obra que o mediu. Resíduo de madeira tratada com CCA e retratada com boro e flúor liberou entre 24 e 27 mg/L **no ensaio de solubilização**, contra a referência de 1,5 mg/L desse ensaio {{[29], p. 2}} — o que o classifica como **não inerte**, não como perigoso; no ensaio de lixiviação, cuja referência é 150 mg/L, o fluoreto ficou abaixo. O padrão de lançamento da CONAMA 430 admite 10,0 mg/L de fluoreto total {{[48], p. 5}}, e ele é outra régua: mede efluente, não extrato de resíduo.
+O fluoreto é o quarto elemento que aparece nos estudos de resíduo de madeira tratada, e o único que tem comparação com limite feita pela própria obra que o mediu. Resíduo de madeira tratada com CCA e retratada com boro e flúor liberou entre 24 e 27 mg/L **no ensaio de solubilização**, contra a referência de 1,5 mg/L desse ensaio {{[29], p. 2}} — o que, **nesse parâmetro isolado**, é o que separa inerte de não inerte, e **não** o que define periculosidade; a classificação **global** do resíduo, no estudo, decorreu dos resultados de **arsênio**; no ensaio de lixiviação, cuja referência é 150 mg/L, o fluoreto ficou abaixo. O padrão de lançamento da CONAMA 430 admite 10,0 mg/L de fluoreto total {{[48], p. 5}}, e ele é outra régua: mede efluente, não extrato de resíduo.
 
 Isso significa que o mesmo resíduo, comparado ao padrão de lançamento, estaria acima do limite, e comparado ao limite de classificação de resíduo, também. É o único caso do conjunto em que a comparação com limite não é acréscimo de quem lê.
 
@@ -516,7 +516,7 @@ A conta que interessa é **quanto de um lixiviado bastaria para levar a piscina 
 
 **Cromo, 54,28 mg/L, contra 0,05 mg/L de cromo total em água doce de classe 1.** A concentração é 1.086 vezes o limite. **2.303 litros**, pouco mais de dois mil litros, levariam a piscina inteira ao limite, e um balde de 20 litros exigiria **21.712 litros de volume final**, ou **21.692 litros de água limpa** — quase nove caixas d'água de 2.500 litros, e menos de 1% do volume da piscina.
 
-**Fluoreto, 27 mg/L, contra 1,5 mg/L — e são duas réguas diferentes, o que a leitura importa distinguir.** O valor de 1,5 mg/L é a referência do ensaio de **solubilização** (NBR 10006), e ultrapassá-la classifica o resíduo como **não inerte** (classe II A), não como perigoso. No mesmo estudo, o fluoreto no ensaio de **lixiviação** (NBR 10005), cuja referência é 150 mg/L, ficou abaixo dela, e a classificação de periculosidade do resíduo decorreu dos resultados de **arsênio** {{[29], p. 2}}. Dizer "perigoso" a partir desse número seria trocar a norma de ensaio e a classe de resíduo — e é o erro que a leitura apressada do número produz. O que o número sustenta, e basta para o argumento, é que **o extrato de solubilização de resíduo de madeira preservada carrega fluoreto 18 vezes acima da referência que define resíduo não inerte**, e que essa é a régua que a própria obra aplicou.
+**Fluoreto, 27 mg/L, contra 1,5 mg/L — e são duas réguas diferentes, o que a leitura importa distinguir.** O valor de 1,5 mg/L é a referência do ensaio de **solubilização** (NBR 10006), e ultrapassá-la é o que, **nesse ensaio específico**, separa o resíduo inerte do **não inerte** (classe II A) — por esse parâmetro; a classificação **global** do resíduo, no estudo, decorreu do **arsênio**. No mesmo estudo, o fluoreto no ensaio de **lixiviação** (NBR 10005), cuja referência é 150 mg/L, ficou abaixo dela, e a classificação de periculosidade do resíduo decorreu dos resultados de **arsênio** {{[29], p. 2}}. Dizer "perigoso" a partir desse número seria trocar a norma de ensaio e a classe de resíduo — e é o erro que a leitura apressada do número produz. O que o número sustenta, e basta para o argumento, é que **o extrato de solubilização de resíduo de madeira preservada carrega fluoreto 18 vezes acima da referência que define resíduo não inerte**, e que essa é a régua que a própria obra aplicou.
 
 **Cobre, 1,0 mg/L de padrão de lançamento, contra 0,009 mg/L de água doce de classe 1.** A distância entre as duas réguas é de 111 vezes. Um litro de efluente no limite de lançamento precisa chegar a **111 litros de volume final** para atingir o limite de classe — ou seja, **110 litros de água limpa** acrescentados a ele. Um balde de 20 litros precisa chegar a **2.222 litros**, o que exige **2.202 litros de água limpa**, ou 110 baldes de água para cada balde de efluente. A diferença entre volume final e água acrescentada é de menos de 1%, e fica escrita porque somar as duas coisas é o erro mais fácil de cometer nesta conta.
 
