@@ -56,18 +56,24 @@ bancário que vivesse a superação «já não seria bancário. Já não faria d
 isto é, da propaganda, dos slogans, dos "depósitos"», e recusa a compreensão dos homens como «seres "vazios" a quem
 o mundo "encha" de conteúdos».
 
-## 3. O achado material — a edição brasileira é mutilada
+## 3. O achado material — a edição brasileira não é o manuscrito
 
-A edição brasileira não reproduz o manuscrito. A literatura acadêmica de referência registra que **faltam dois
-diagramas do capítulo IV**, «Teoria da ação revolucionária» e «Teoria da ação opressora», e que as supressões se
-mantiveram por mais de sessenta edições depois da redemocratização. A comparação entre manuscrito e impresso está
-publicada em Arriada, Nogueira e Zasso, «Pedagogia do oprimido: do manuscrito ao texto escrito», *Revista
-Brasileira de Alfabetização*, v. 1, n. 6, p. 17-39, 2017. Há também divergência de datação: a edição de 1974 traz
-«Santiago, outono de 1968», e a conclusão do texto não é segura.
+O texto impresso é um estado do texto. Moacir Gadotti, diretor do Instituto Paulo Freire, registra em balanço sem
+data declarada (p. 6) que as primeiras edições «não eram inteiramente fiéis aos originais», e que Freire, numa
+dedicatória da 17. edição, de 1987 — a custodiada aqui —, a chamou de «primeira edição decente». Ainda assim, «algumas
+omissões continuam até hoje». A maior delas: no capítulo quarto, à página 158, havia mais de meia página em branco,
+e o manuscrito mostra, à página 15 do mesmo capítulo, um **quadro que opunha a «Teoria da Ação Revolucionária» à
+«Teoria da Ação Opressora»** — a relação horizontal de uma e a vertical da outra. O quadro foi omitido.
+
+Eduardo Arriada, Gabriela Medeiros Nogueira e Silvana Maria Bellé Zasso, na comparação entre manuscrito e impresso
+(*Revista Brasileira de Alfabetização*, v. 1, n. 6, p. 17-39, 2017), mostram outra coisa: o autor mudou o
+interlocutor conforme a língua e o editor. No manuscrito, «homens radicais. Marxistas ou não»; no impresso de 1974,
+«cristãos ou marxistas»; na edição espanhola de 1970, só «Estos». E a data divergência é declarada por eles como
+não resolvida: manuscrito, «inverno de 67»; impresso de 1974, «outono de 1968»; edição espanhola, «otoño de 1969».
 
 **Consequência para qualquer citação da obra neste acervo:** citar a edição brasileira é citar um texto com
-supressões, e a ficha e o texto que a usarem têm de dizer isso. O manuscrito de 1968, custodiado em ficha própria,
-é mais completo que o livro impresso no Brasil.
+omissões, e a ficha e o texto que a usarem têm de dizer isso. A paginação não se transporta entre edições, e o
+exemplar custodiado não tem fólio impresso legível na digitalização: a âncora por página deste arquivo é a do PDF.
 
 ## 4. O que esta ficha não faz
 

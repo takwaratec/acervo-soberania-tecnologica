@@ -36,10 +36,10 @@ palavra». O manuscrito foi redigido no Chile, entre 1967 e 1968; as primeiras e
 Herder & Herder e em espanhol pela Tierra Nueva; a edição brasileira só saiu em 1974, com o diretor da Paz e Terra,
 Fernando Gasparian, publicando sob censura.
 
-**Achado que muda a natureza da fonte, e é material.** A edição brasileira **é mutilada**, e isso está documentado
-em literatura acadêmica de referência: dois diagramas do capítulo IV — «Teoria da ação revolucionária» e «Teoria da
-ação opressora» — **não constam da edição brasileira**, e as supressões se mantiveram por mais de sessenta edições
-depois da redemocratização. O manuscrito é mais completo do que o livro impresso no Brasil.
+**Achado que muda a natureza da fonte, e é material.** A edição brasileira **não é o manuscrito**, e isso está documentado por Moacir Gadotti: um **quadro do capítulo
+quarto que opõe a «Teoria da Ação Revolucionária» à «Teoria da Ação Opressora» não consta da edição brasileira**, e
+nesses primeiros quartos havia mais de meia página em branco. Freire chamou a 17. edição, de 1987, de «primeira
+edição decente», e registrou que algumas omissões continuaram.
 
 **Consequência para a citação, e ela é séria:** citar a edição brasileira é citar um texto censurado, e o leitor
 não sabe disso se a ficha não disser. Há ainda uma divergência de datação — a edição de 1974 traz «Santiago,
