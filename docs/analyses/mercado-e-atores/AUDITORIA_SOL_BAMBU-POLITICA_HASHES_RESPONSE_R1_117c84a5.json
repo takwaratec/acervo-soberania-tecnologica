@@ -1,9 +1,9 @@
 {
   "schema": "TAKWARATEC_R4_HASHES_RESPONSE_R1",
-  "manifest_id": "MERCADO-E-ATORES-AUDITORIA-EXTERNA-20261214-R1",
+  "manifest_id": "BAMBU-POLITICA-AUDITORIA-EXTERNA-20261214-R1",
   "commit_alvo": "117c84a51e323b9a52a1a0745bc47bbdbb930d55",
-  "manifest_path_lido": "docs/analyses/mercado-e-atores/AUDITORIA_SOL_MERCADO-E-ATORES_MANIFEST_R1_117c84a5.json",
-  "sha256_do_manifesto": "5561025adfd0798a1f728e1b2b7356ddf63fb6d1c4fd6cd0cdbb956a0a8674f3",
+  "manifest_path_lido": "docs/analyses/mercado-e-atores/AUDITORIA_SOL_BAMBU-POLITICA_MANIFEST_R1_117c84a5.json",
+  "sha256_do_manifesto": "5eacd0c3b442d6b54c60a659e74071dde1950f736d48ec492c01187fcb043525",
   "metodo": "Para os 20 itens presentes no repositorio, o sha256 foi calculado sobre os bytes servidos por `git show <commit>:<path>`. Para os 0 itens fora do rastreio, o sha256 vem do arquivo em disco no caminho privado declarado, conferido contra o registro de custodia; `git show` NAO se aplica a eles.",
   "sha256_por_metodo": {
     "git_show_no_commit": [
@@ -52,5 +52,5 @@
     "git_show_no_commit:docs/analyses/mercado-e-atores/sintese-achados-mercado-e-atores.md": "2036aecb578a0930dc8bd6aff2f6b31790d36c37daccdc8a33b95f5bc0cea33b",
     "git_show_no_commit:docs/analyses/mercado-e-atores/verbas-progrupos-ifb-unb.md": "e9106b37a66c61a3e8f9d7573e55c8700f1f5ef51bf888868b16ea0e1477d280"
   },
-  "bytes_do_manifesto": 17744
+  "bytes_do_manifesto": 18069
 }

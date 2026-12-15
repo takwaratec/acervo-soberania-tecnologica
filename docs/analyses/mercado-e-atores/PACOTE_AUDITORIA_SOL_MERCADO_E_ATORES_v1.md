@@ -4,7 +4,7 @@ tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 titulo: "Pacote de auditoria externa — eixo mercado e atores: o conjunto, em uma leitura"
-frente: MERCADO-E-ATORES
+frente: BAMBU-POLITICA
 gaveta: mercado-e-atores
 versao: 1
 data_revisao: 2026-12-14
@@ -13,7 +13,9 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 declaracao_ia: "instrumento escrito com assistencia de IA; hashes medidos por script no mesmo commit dos objetos"
 ---
 
-# Pacote de auditoria externa — mercado e atores do bambu
+# Pacote de auditoria externa — eixo mercado e atores do bambu, frente BAMBU-POLITICA
+
+**Finalidade declarada da gaveta:** orientar tomadores de decisao na formulacao dos decretos que regulamentam a Lei do Bambu (Lei 12.484/2011, PNMCB), em politicas publicas de ministerios distintos. O eixo politico-institucional e a frente **BAMBU-POLITICA**. A gaveta cobre, no ponto de partida, a formacao: as culturas de producao so se abrem quando ha norma de formacao, e a lei regulamentada depende de norma de curso e de orientacao de planejamento.
 
 ## 1. O pedido, em tres saidas distintas
 
