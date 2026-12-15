@@ -48,6 +48,12 @@ leitura editorial, gerada por [`gerar_previa_tratamento.py`](gerar_previa_tratam
 catorze verificações e recusa dez defeitos injetados no auto-teste. A prévia é reproduzível: o
 arquivo versionado é byte a byte o que o gerador produz a partir da peça.
 
+[`LEITURA_tratamento-bambu-peca-e-apendices.html`](LEITURA_tratamento-bambu-peca-e-apendices.html) é a
+leitura conjunta: a peça (v12) e os três apêndices — cadeia de risco, acabamentos e camadas 3 e 4 do
+IPBC — num único arquivo navegável, 82 seções. Gerada por
+[`gerar_leitura_com_apendices.py`](gerar_leitura_com_apendices.py), que reusa o casco e o conversor da
+prévia e roda nove verificações; nenhum conteúdo é reescrito, os apêndices entram como estão.
+
 [`PACOTE_AUDITORIA_SOL_v5.md`](PACOTE_AUDITORIA_SOL_v5.md) é o instrumento de auditoria externa. Traz
 a que perguntas o auditor responde, os hashes do objeto, os quatro comandos de reprodução, a tabela
 de custódia e — o que interessa mais — a lista dos quatro pontos frágeis que a própria frente declara
@@ -58,7 +64,7 @@ para serem atacados primeiro.
 Medição de 14 de dezembro de 2026, sobre esta gaveta. Números anteriores a esta data descrevem outra
 gaveta, e não devem ser usados.
 
-- **142 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 72 fichas, a peça,
+- **145 arquivos** versionados nesta gaveta, este índice e o verificador incluídos: 72 fichas, a peça,
   a prévia, o gerador, o pacote de auditoria, os apêndices (cadeia e risco; acabamentos) e o documento das
   camadas 3 e 4 do IPBC, o plano, o parecer do Teco, o acatamento do Sol, a nota de creosoto e os manifestos.
 - **72 fichas** contadas por `tipo_documental`, que é o critério correto: 48 `ficha-academica`,
