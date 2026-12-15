@@ -49,8 +49,8 @@ Nao se pede elogio, e elogio nao sera usado como prova. Aprovado com ressalvas e
 | Panorama de Lima 2019 | `docs/analyses/mercado-e-atores/lima-2019-panorama-iniciativas-bambu.md` |
 | Ecossistema do bambu (eventos, 2025) | `docs/analyses/mercado-e-atores/ecossistema-do-bambu-relatorio-takwara-2025.md` |
 | Plano, escopo, lacunas e indice | `docs/analyses/mercado-e-atores/plano-da-varredura.md`, `escopo-do-eixo.md`, `mapa-de-lacunas.md`, `index.md` |
-| Selo (manifesto) | `docs/analyses/mercado-e-atores/AUDITORIA_SOL_MERCADO-E-ATORES_MANIFEST_R1_117c84a5.json` |
-| Par do selo (resposta de hashes) | `docs/analyses/mercado-e-atores/AUDITORIA_SOL_MERCADO-E-ATORES_HASHES_RESPONSE_R1_117c84a5.json` |
+| Selo (manifesto) | `docs/analyses/mercado-e-atores/AUDITORIA_SOL_BAMBU-POLITICA_MANIFEST_R1_117c84a5.json` |
+| Par do selo (resposta de hashes) | `docs/analyses/mercado-e-atores/AUDITORIA_SOL_BAMBU-POLITICA_HASHES_RESPONSE_R1_117c84a5.json` |
 | Mapa de custodia | `docs/analyses/mercado-e-atores/MAPA_DE_CUSTODIA_PARA_O_SOL.md` |
 
 ## 3. O que a peca e, e o que ela nao e
