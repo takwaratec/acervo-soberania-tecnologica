@@ -53,8 +53,9 @@ carrega as duas.
 | **FISPQ**, §3 | Aguarrás 30–50% (CAS 64742-47-8); resina alquídica 30–45%; óleo de linhaça polimerizado 1–10% (CAS 67746-08-1); pastas de óxido de ferro; e **"Ingrediente 1", "Ingrediente 2", "Ingrediente 3", "Ingrediente 4"**, todos com **CAS "ND"** e concentrações entre ≤2,0% e ≤4,0% |
 | **Certificado do IBAMA** | **IPBC — 3-iodo-2-propinil-butil-carbamato**, grupo químico **carbamato**, classe **fungicida**, **0,25%** |
 
-**A FISPQ esconde o biocida em quatro compartimentos sem identificação; o registro federal o nomeia.** O
-documento da FISPQ traz quatro "Ingrediente N" com CAS "ND" — **o que isso significa é o que se pode afirmar**; que a
+**A FISPQ não identifica o biocida; o registro federal o nomeia.** O documento da FISPQ traz **sete** entradas
+genéricas ("Ingrediente 1" a "Ingrediente 7") com CAS "ND", e **não permite dizer em qual delas estaria o IPBC** —
+**o que isso significa é o que se pode afirmar**; que a
 razão seja "confidencialidade de formulação" é a explicação usual, e este texto a registra **como explicação usual,
 não como fato lido em documento**. O achado de método não depende dela: **a cadeia de prova do princípio ativo não
 passa pelo rótulo nem pela ficha de segurança; passa pelo registro.**
@@ -75,6 +76,9 @@ MÓVEL** apresentando potencial de deslocamento no solo, podendo atingir princip
 
 - **Não há ensaio em bambu.** Nem no certificado, nem na FISPQ, nem em qualquer objeto custodiado desta frente.
 - **Não há prazo de manutenção declarado** na FISPQ — nem intervalo de reaplicação, nem vida útil em serviço.
+- **Há limites de exposição ocupacional na seção 8** para **butilglicol** (TLV-TWA 20 ppm; REL-TWA 5 ppm / 24 mg/m³,
+  pele; PEL-TWA 20 ppm / 240 mg/m³) e "não estabelecido" para os demais; o certificado do IBAMA exige **máscara para
+  vapores orgânicos** e filtro químico se pulverizado.
 - **Não há identificação do fabricante do IPBC.** O certificado nomeia o ativo e o registrante; a terceira camada da
   cadeia (quem sintetiza a molécula) fica fora dos dois documentos.
 - **Não há renovação publicada.** O certificado custodiado vence em **18/12/2025**; a página do IBAMA que o hospeda

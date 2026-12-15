@@ -2,7 +2,8 @@
  "front": "BAMBU-POLITICA",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/regulamentacao-lei-bambu/**"
+  "docs/analyses/regulamentacao-lei-bambu/**",
+  "docs/analyses/mercado-e-atores/**"
  ],
  "nome_humano": "Bambu Politica Publica",
  "aberta_por": "FABIO_SOBERANO",
@@ -31,5 +32,19 @@
   "pendencias": 3,
   "motivo": "a frente tem tres fontes de verdade e nenhuma delas basta sozinha: o espelho do acervo (abertura 2026-12-01 pelo soberano), o contrato no laboratorio (homologado em 2026-12-07) e a producao no Drive. O registro vivo e derivado do ESPELHO, que e copia; o contrato que da lastro a homologacao esta em branch sem merge no laboratorio. Reconciliar: mergear o contrato na main do laboratorio e emendar o espelho para citar o caminho real do contrato.",
   "reconciliar_com": "REGENCIA, na proxima sincronizacao do espelho"
- }
+ },
+ "historico_write_scope": [
+  {
+   "em": "2026-12-14",
+   "por": "FABIO_SOBERANO",
+   "escopo_anterior": [
+    "docs/analyses/regulamentacao-lei-bambu/**"
+   ],
+   "escopo_novo": [
+    "docs/analyses/regulamentacao-lei-bambu/**",
+    "docs/analyses/mercado-e-atores/**"
+   ],
+   "motivo": "A gaveta mercado-e-atores foi produzida sob a frente MERCADO-E-ATORES, mas a frente de pesquisa que encomendou o conteudo e a BAMBU-POLITICA — o eixo politico-institucional do bambu. O soberano declarou em audio: 'a nossa frente e de bambu politica', e a finalidade da gaveta e orientar tomadores de decisao na formulacao dos decretos que regulamentam a lei do bambu. O escopo e ampliado para que BAMBU-POLITICA escreva na gaveta; MERCADO-E-ATORES permanece declarada ate a frente ser encerrada por ato do soberano."
+  }
+ ]
 }

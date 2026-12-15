@@ -73,6 +73,9 @@ fabricante — ele não foi perguntado sobre bambu.
   de Segurança de Produtos Químicos (FISPQ)".
 - **Nenhum ensaio de intemperismo** citado — a durabilidade de dois anos é afirmação comercial, sem método, norma ou
   corpo de prova declarados.
+- **A ficha declara condições e tempos**: **10–40 °C**, UR **40–80%**, **3 demãos**, mínimo **75 µm**, **8–12 h** entre
+  demãos, **24 h** de secagem completa, durabilidade **"até 2 anos para a integridade do filme"** (condicionada a
+  ≥ 75 µm e às instruções; garantia limitada à reposição do produto).
 - **Nenhum limite de exposição do aplicador**; a ficha remete a "equipamentos de segurança adequados, como óculos,
   máscaras e luvas", sem indicar qual respirador para qual solvente.
 

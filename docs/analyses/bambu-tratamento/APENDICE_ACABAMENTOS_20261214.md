@@ -58,9 +58,14 @@ expirou. **Isso não diz de onde vem o IPBC da embalagem brasileira:** a origem 
 dos formuladores. O detalhamento, com os atos europeus e a monografia da Anvisa, está no documento próprio.
 
 **Onde a camada 3 aparece parcialmente — e por que isso importa.** O certificado do IBAMA nomeia o **princípio
-ativo** (IPBC) e o **formulador** (Montana), mas não o sintetizador. A FISPQ do Osmocolor esconde o biocida atrás de
-quatro linhas "Ingrediente 1–4" com CAS "ND"; a FDS do Cetol nomeia o IPBC com CAS. **O mesmo dado está em um
-documento e não está no outro** — e quem só lê o rótulo não chega a ele.
+ativo** (IPBC) e o **formulador** (Montana), mas não o sintetizador. A FISPQ do Osmocolor traz **sete entradas
+genéricas** ("Ingrediente 1" a "Ingrediente 7") com CAS "ND" — e **não permite saber em qual delas estaria o IPBC**;
+a FDS do Cetol nomeia o IPBC com CAS. **O mesmo dado está em um documento e não está no outro** — e quem só lê o
+rótulo não chega a ele.
+
+**E não se atribui intenção ao fabricante.** "Esconder" descreveria propósito que a FISPQ não declara; o que ela
+mostra é uma lista de ingredientes parcialmente identificada. A consequência prática dispensa a intenção: quem lê a
+FISPQ não aprende que o produto leva IPBC.
 
 ## 3. A tabela — cinco produtos, cinco funções
 
@@ -68,7 +73,7 @@ documento e não está no outro** — e quem só lê o rótulo não chega a ele.
 |---|---|---|---|---|---|---|
 | **OSMOCOLOR STAIN** (registro IBAMA 0186) | "stain preservativo" / "controle preventivo de fungos em estruturas de madeira fora do contato com solo e alimentos" | Montana Química Ltda — **Brasil** | **IPBC 0,25%** (certificado) | **IBAMA** (Lei 6.938/81; PI 292/89; IN 05/92) + **limite de chumbo** | **nenhum** | **não declarada** |
 | **CETOL CLASSIC BALANCE** | "tinta base d'água para uso interior e exterior" / "recubrimiento protector para maderas" | Akzo Nobel Ltda — **Brasil** (Mauá, Recife) | **IPBC ≤ 0,3%** + CMIT/MIT ≤ 0,015% | limite de chumbo; sem registro de preservativo localizado | **nenhum** | **não declarada** |
-| **SAYERMAR SB.2328.00** | verniz marítimo "para portas, janelas, lambris e madeiras decorativas" | Renner Sayerlack S/A — **Brasil** | não declarado (ficha técnica) | limite de chumbo | **nenhum** | **"até 2 anos"** |
+| **SAYERMAR SB.2328.00** | verniz marítimo "para portas, janelas, lambris e madeiras decorativas" | Renner Sayerlack S/A — **Brasil** | não declarado (ficha técnica) | limite de chumbo | **nenhum** | **menção qualitativa** ("manutenção necessária em menor tempo" em madeira resinosa) — sem frequência; "até 2 anos" é durabilidade, não intervalo |
 | **IMPERVEG UG 132 A** | resina impermeabilizante de PU vegetal, membrana *in loco* | Imperveg Polímeros — **Brasil** | não declarado | limite de chumbo | **nenhum** | não declarada |
 | **SIKAFLEX-221** | **adesivo/selante** de PU monocomponente | Sika — ficha brasileira | não declarado na ficha técnica | limite de chumbo; fronteira com adesivo | **nenhum** | não declarada |
 
@@ -92,16 +97,19 @@ que a literatura de acabamento de bambu não faz — e a tradução é o achado,
 | **umidade da peça** | aplicar sobre madeira seca; a ficha do Sayermar exige "superfície limpa, seca" | o bambu tem higroscopicidade maior e gradiente interno; a umidade de equilíbrio da parede do colmo não é a do cerne | literatura da gaveta (secagem, §6) |
 | **estabilização** | a madeira já vem estabilizada da serraria | o colmo é anisotrópico e oval; a peça pode trabajar depois de acabada | autor, Partes 2 e 3 |
 | **limpeza e lixamento** | lixa 180 → 240 → 280, no sentido do veio (Sayermar) | a **sílica da epiderme** é abrasiva e cria camada lisa que reduz ancoragem; a grana que remove a epiderme pode expor tecido mais absorvente | **não medido em nenhum documento desta rodada** |
-| **proteção do aplicador** | luvas, óculos, máscara (genérico) | solvente em ambiente fechado; respirador por classe de solvente não é indicado pelo fabricante | FISPQ/FDS |
+| **proteção do aplicador** | versão anterior dizia "genérico"; **corrigido**: o certificado do Osmocolor exige máscara para vapores orgânicos, óculos, luvas, botas, macacão hidrorrepelente e máscara com filtro químico se a pistola; a FDS do Cetol traz limites numéricos §8 e P280/P261 | FISPQ/FDS + certificado |
 
 ### 4.2 Durante a aplicação
 
-- **Condições ambientais**: temperatura e umidade de aplicação não são declaradas na ficha do Sayermar; a FDS do
-  Sikaflex declara 5–40 °C e tempo de formação de película de 60 min.
-- **Demãos e intervalo**: o Imperveg declara 20 min de tempo de trabalho e intervalo máximo de 6 h entre demãos; o
-  Sayermar não declara intervalo.
-- **Ventilação e EPI**: declarados em linguagem genérica em todos os documentos — "equipamentos de segurança
-  adequados", sem especificação por solvente.
+- **Condições ambientais**: o Sayermar declara **10 a 40 °C** de temperatura ambiente e **40 a 80%** de umidade
+  relativa; a FDS do Sikaflex declara 5–40 °C e tempo de formação de película de 60 min. (A redação anterior desta
+  linha dizia que a ficha do Sayermar não declarava temperatura nem umidade: era erro de leitura, corrigido aqui.)
+- **Demãos e intervalo**: o Sayermar exige **3 demãos** e **mínimo de 75 µm** de filme, com **8 a 12 h entre
+  demãos** e **24 h para secagem completa**; o Imperveg declara 20 min de tempo de trabalho e intervalo máximo de
+  6 h entre demãos.
+- **Ventilação e EPI**: declarados com **especificidade desigual**. O certificado do Osmocolor é o mais explícito
+  (máscara para vapores orgânicos; filtro químico se pistola); a FDS do Cetol exige P280/P261 e remete à seção 8;
+  o Sayermar diz apenas "equipamentos de segurança adequados, como óculos, máscaras e luvas", sem classe de filtro.
 
 ### 4.3 Depois de aplicar
 
@@ -117,13 +125,16 @@ O que se mede em madeira e não se mediu em bambu, em nenhum dos cinco documento
 ### 4.4 Manutenção
 
 O ciclo que ninguém mede: **quando lixar, com que grana, quando reaplicar, e quantas vezes antes de a peça perder
-seção**. O único número do conjunto é o do Sayermar: **até 2 anos**. É afirmação comercial, sem método, para madeira.
+seção**. O único número do conjunto é o do Sayermar — **"até 2 anos para a integridade do filme"**, condicionado a
+**espessura igual ou superior a 75 µm** (três demãos) e ao cumprimento das instruções, com garantia limitada à
+**reposição do produto** após avaliação técnica e apresentação de nota fiscal e lote. É **critério**, mas critério de
+fabricante: sem método publicado, sem ensaio independente e sem nada medido em bambu.
 
 ## 5. O ciclo de manutenção que nenhum rótulo declara
 
 Dos cinco documentos, **um** declara prazo e **um** menciona manutenção — e não são a mesma frase. O prazo é
-"**durabilidade de até 2 anos**", do Sayermar: durabilidade comercial, sem método, sem corpo de prova e sem critério
-de término. A menção está na mesma ficha, nas advertências: *"Em madeiras resinosas podem ocorrer manchas e
+"**durabilidade de até 2 anos para a integridade do filme**", do Sayermar: tem **critério** (filme ≥ 75 µm, três
+demãos, instruções cumpridas), mas é **critério de fabricante**, sem método publicado nem ensaio independente. A menção está na mesma ficha, nas advertências: *"Em madeiras resinosas podem ocorrer manchas e
 dificuldade na secagem, bem como afetar a durabilidade do acabamento. Consequentemente **a manutenção será necessária
 em menor tempo**."* **Frequência não é dada** — nem "menor tempo" é número. **Não se afirma aqui que esse número marque o fim da
 proteção nem o momento de reaplicar**, porque o documento não diz nem uma coisa nem outra. O que se afirma é mais
@@ -142,9 +153,19 @@ brasileiro que diga de quanto em quanto tempo intervir.
 | **morador** | quem habita | nenhum dos documentos declara emissão pós-cura, tempo de cura seguro para ocupação, ou liberação de COV em ambiente interno. O Cetol declara uso interior e exterior e não declara prazo de reocupação. |
 | **ambiente** | água, solo, organismo | Osmocolor (certificado): **altamente móvel**, pode atingir águas subterrâneas; **muito tóxico** para organismos aquáticos, microrganismos do solo e mamíferos; pouco bioconcentrável; medianamente persistente. Cetol (FDS): H401 e H412. |
 
-**O que falta nas três bancadas, e é sempre o mesmo:** nenhum documento dá **limite numérico de exposição ocupacional**
-para os ingredientes da mistura; nenhum dá **limite de emissão interna**; e nenhum trata da situação real de
-aplicação — peça montada, em altura, em espaço semiaberto.
+**O que os documentos dão, e o que continua faltando — a distinção importa e a redação anterior a apagava.** Eles
+**dão limites numéricos de exposição ocupacional para alguns ingredientes**: a FDS do Cetol traz, na seção 8,
+**ACGIH TLV** para o *(metil-2-metoxietoxi)propanol* (STEL 909 mg/m³ / 150 ppm; TWA 606 mg/m³ / 100 ppm, absorvido
+pela pele) e **TWA de 20 ppm (14 mg/m³)** para a amônia, pelo Ministério do Trabalho e Emprego; a FISPQ do Osmocolor
+traz **butilglicol** (20 ppm TLV-TWA; 5 ppm / 24 mg/m³ REL-TWA, pele; 20 ppm / 240 mg/m³ PEL-TWA) e registra "não
+estabelecido" para os demais. **E dão medida de proteção específica**, não genérica: o certificado do IBAMA exige
+**máscara para vapores orgânicos**, óculos, luvas e botas de borracha, macacão hidrorrepelente e, para aplicação a
+pistola, **máscara com filtro químico**.
+
+**O que continua faltando é outra coisa:** nenhum documento dá **limite de emissão interna**; nenhum mede **a
+exposição que de fato ocorre** na aplicação artesanal — peça montada, em altura, em espaço semiaberto, pincel ou
+pistola —, de modo que o limite do ingrediente não se converte em garantia de segurança para quem aplica; e nenhum
+prevê EPI para essa situação real.
 
 ## 7. O que a legislação brasileira alcança, e onde o bambu não está
 
@@ -152,7 +173,7 @@ Os atos nomeados, com o sujeito de cada um declarado:
 
 | Ato | O que alcança | O que não alcança |
 |---|---|---|
-| **Lei 11.762/2008** (§ 2º: ≥ **0,06% = 600 ppm** de chumbo) | fabricação, comercialização, distribuição e importação de tintas imobiliárias, de uso infantil e escolar, **vernizes e materiais similares de revestimento de superfícies** | não fixa limite de COV, de biocida nem de desempenho |
+| **Lei 11.762/2008** (art. 2º: ≥ **0,06% = 600 ppm** de chumbo) | fabricação, comercialização, distribuição e importação de tintas imobiliárias, de uso infantil e escolar, **vernizes e materiais similares de revestimento de superfícies** | não fixa limite de COV, de biocida nem de desempenho |
 | **Decreto 9.315/2018** (regulamenta a 11.762) | define **verniz** (art. 2º, IV) e **material similar** — incluindo **hidrofugantes, impregnantes (stain), resinas impermeabilizantes, fundos, massas** (art. 2º, V) | é definição para fins de chumbo, e só |
 | **Lei 15.441/2026** (26/06/2026; DOU 29/06/2026; **vigência após 12 meses → 29/06/2027**) | **90 ppm** de chumbo; define "tinta" incluindo **vernizes, lacas, selantes, esmaltes e revestimentos**, "para qualquer propósito"; exceções de 600 ppm para anti-incrustante com óxido de cobre e anticorrosiva com zinco em pó; **revoga a Lei 11.762/2008** | regulamento ainda pendente (art. 6º); não trata de COV |
 | **Lei 6.938/1981 + Portaria Interministerial 292/89 + IN IBAMA 05/92** | **preservativos de madeira**: registro obrigatório, indicação de uso, forma de aplicação, classe de risco | alcança o **preservativo**; o verniz sem alegação biocida fica fora |
@@ -175,22 +196,47 @@ conjunto de atos nomeados, um só que diga "bambu"**.
 | **Brasil** | Lei 15.441/2026 | **90 ppm** | **29/06/2027** |
 | **EUA** | 16 CFR 1303.1 | **0,009% = 90 ppm** | desde **14/08/2009** (CPSIA 2008, §101(f)) |
 
+**Duas ressalvas que a leitura do ato obriga a escrever.** (i) O art. 3º, § 3º, da Lei 15.441/2026 **exclui da
+restrição** os produtos fabricados, importados ou **em processo de importação iniciado** antes da entrada em vigor —
+de modo que **não se pode concluir que toda embalagem no mercado em junho de 2027 estará abaixo de 90 ppm**: o
+estoque anterior pode continuar em circulação. (ii) A lei brasileira proíbe concentração **igual ou maior que 90
+ppm**; a regra americana alcança concentração **superior a** 0,009%. No limiar exato, os dois textos não dizem a
+mesma coisa.
+
 O Brasil vai, em 2027, ao número que os EUA adotaram em 2009. Não é transposição nem inferência: são dois atos
 nomeados, com datas e números. **O escopo não é idêntico** — a lei brasileira cita tintas imobiliárias, infantis e
 escolares, vernizes e materiais similares; a regra americana fala de "paint and similar surface-coating materials for
 consumer use". São **objetos comparáveis**, e a comparação vale como paralelo de limite, não como equivalência de
 escopo. A diferença fica escrita porque quem citar este parágrafo precisa dela.
 
-**COV, onde o par não existe:** não localizei, nesta rodada, ato federal brasileiro que fixe limite de **compostos
-orgânicos voláteis** para tintas e vernizes de uso arquitetônico. O que existe no acervo é a **CONAMA 430/2011**,
-que trata de lançamento de efluentes, e não de formulação. **A ausência é declarada como resultado de busca, não como
-prova de inexistência** — e a diferença entre as duas coisas é o que separa este apêndice de um panfleto.
+**COV — o lado europeu, que faltava.** O auditor externo localizou a **Diretiva 2004/42/CE** (texto de 2004 e
+consolidado), e o binário **oficial** foi custodiado nesta rodada (DOUE L 143, de 30/04/2004, p. 87–96, versão
+espanhola). O Anexo II fixa conteúdo máximo de COV em g/L de produto pronto para uso, com fase II a partir de
+**01/01/2010**:
+
+| Categoria (Anexo II) | Base aquosa | Base solvente |
+|---|---|---|
+| **e** — vernizes e *lasures* interiores/exteriores para carpintaria, incluídos os opacos | **130 g/L** | **400 g/L** |
+| **f** — *lasures* interiores/exteriores de **espessura mínima** | **130 g/L** | **700 g/L** |
+
+**E não se aplica categoria a produto nenhum daqui.** O anexo classifica por uso declarado (carpintaria, esmalte,
+esmalte de espessura mínima); os cinco documentos não dizem em que categoria os produtos brasileiros cairiam, e
+atribuir uma seria adivinhar. O que a diretiva dá é a **régua** europeia contra a qual o limite ainda inexistente no
+Brasil se pode medir.
+
+**COV, e o lado brasileiro continua vazio:** não localizei, nesta rodada, ato federal brasileiro que fixe limite de
+**compostos orgânicos voláteis** para tintas e vernizes de uso arquitetônico. O que existe no acervo é a **CONAMA
+430/2011**, que trata de lançamento de efluentes, e não de formulação. **A ausência é declarada como resultado de
+busca, não como prova de inexistência** — e a diferença entre as duas coisas é o que separa este apêndice de um
+panfleto.
 
 ## 9. O que nenhuma das fontes mede
 
 - **Nenhum dos cinco documentos mede nada em bambu.** Nem aderência, nem intemperismo, nem fungo, nem manutenção.
 - **Nenhum declara o fabricante do princípio ativo** — a camada que responde à pergunta de origem da patente.
-- **Nenhum dá limite de exposição ocupacional** para a mistura; as FISPQ classificam, não limitam.
+- **Os limites de exposição ocupacional existem para parte dos ingredientes, não para a mistura nem para a exposição
+  real** — Cetol §8 e Osmocolor §8 os declaram; o que não existe é a medição do que a pessoa inala ao aplicar em
+  obra.
 - **Nenhum declara emissão pós-cura** nem prazo de reocupação de ambiente interno.
 - **Nenhum declara o ciclo de manutenção** — e o Sayermar, que é a exceção, dá "até 2 anos" de durabilidade e uma
   frase de advertência ("em madeiras resinosas […] a manutenção será necessária em menor tempo"), sem frequência.
@@ -199,15 +245,15 @@ prova de inexistência** — e a diferença entre as duas coisas é o que separa
 
 ## 10. Custódia, e o estado real de cada lacuna
 
-Nove objetos custodiados nesta rodada: dois do Osmocolor (certificado do IBAMA e FISPQ), três do Cetol (FDS
-brasileira, FDS argentina e — por comparação de entidade — nenhum boletim técnico), um do Sayermar (ficha técnica),
-um do Sikaflex (ficha técnica), e três textos legais em HTML como servidos (Lei 15.441/2026, Lei 11.762/2008,
-Decreto 9.315/2018), mais o 16 CFR 1303.1 do eCFR.
+**Dez** objetos custodiados nesta rodada: dois do Osmocolor (certificado do IBAMA e FISPQ), dois do Cetol (FDS
+brasileira e FDS argentina), um do Sayermar (ficha técnica), um do Sikaflex (ficha técnica), quatro textos legais
+(Lei 15.441/2026, Lei 11.762/2008, Decreto 9.315/2018 em HTML como servidos, e o 16 CFR 1303.1 do eCFR), mais a
+**Diretiva 2004/42/CE** (DOUE L 143, 2004, versão espanhola, incorporada nesta rodada).
 
 | Lacuna | Estado |
 |---|---|
-| IPBC — quem sintetiza | **aberta**: nenhum dos documentos nomeia |
-| IPBC — titular da patente | **aberta**: não pesquisada nesta rodada |
+| IPBC — quem sintetiza | **identificado nos dossiês europeus** (Troy Chemical Company BV, planta Newark/NJ); **aberta para o lote brasileiro** — nenhum documento do formulador declara o fornecedor do insumo |
+| IPBC — titular da patente | **identificado**: US 3.923.870, 1975, Troy Chemical Corp, **expirada** — ver `CAMADA3_CAMADA4_IPBC_20261214.md` |
 | registro 0186 após 18/12/2025 | **aberta**: certificado custodiado venceu; página do IBAMA (atualizada 11/09/2024) não exibe renovação |
 | norma ABNT de acabamento em bambu | **aberta**: não localizada |
 | limite brasileiro de COV | **aberta**: não localizado ato federal |

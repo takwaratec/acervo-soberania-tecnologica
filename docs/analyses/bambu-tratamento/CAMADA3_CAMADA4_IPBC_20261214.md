@@ -24,8 +24,9 @@ declaracao_ia: "texto composto a partir de documentos regulatórios primários c
 
 O apêndice mediu três camadas de um produto de prateleira: **marca** (Osmocolor, Cetol), **formulador** (Montana
 Química, Akzo Nobel — ambos brasileiros) e **princípio ativo** (IPBC, 0,25% e ≤0,3%). A camada que responde "de onde
-vem a molécula" não aparecia em nenhum dos documentos do formulador: a FISPQ da Montana a esconde em quatro
-compartimentos sem CAS, e a FDS da Akzo nomeia o IPBC mas não diz quem o produz.
+vem a molécula" não aparecia em nenhum dos documentos do formulador: a FISPQ da Montana traz **sete entradas
+genéricas** ("Ingrediente 1" a "Ingrediente 7") com CAS "ND", sem permitir dizer em qual delas estaria o IPBC, e a
+FDS da Akzo nomeia o IPBC mas não diz quem o produz.
 
 **A pergunta tem resposta documentada — e ela se refere ao ativo dos dossiês regulatórios, não ao lote que está na
 embalagem.** Ela aparece em documentos de outra jurisdição, e é aí que a cadeia do **dossiê** fecha. A pergunta pelo
@@ -92,8 +93,8 @@ outra coisa, e é mais interessante:
    específica. **Não medem quantos atores poderiam sustentar dossiê equivalente nem quanto isso custaria** — e sem
    essa medida não se pode chamar a barreira de regulatória. Fica como pergunta a investigar, não como achado.
 3. **As duas marcas declaram o mesmo ativo.** Se o fornecedor do lote é o mesmo, **não está documentado** — e é
-   exatamente o elo que falta. O que se pode dizer é que a concorrência entre Osmocolor e Cetol, no que os documentos
-   mostram, se dá em veículo e conservante, não em princípio ativo.
+   exatamente o elo que falta. O que os documentos mostram é que os dois declaram **um ingrediente comum**; **não permitem determinar**
+   todos os fatores de diferenciação comercial ou tecnológica entre as marcas, e este texto não os determina.
 
 **O que este documento NÃO autoriza dizer:** que a Troy seja a **única** produtora mundial de IPBC. Não é o que os
 documentos mostram — eles mostram **quem é o fabricante registrado da substância ativa** nos dossiês europeus. Há
@@ -106,7 +107,7 @@ afirmada, como o handoff determina.
 
 | Ato | O que fez | Data |
 |---|---|---|
-| **Diretiva 98/8/CE, Anexo I** | incluiu o IPBC como substância ativa para TP 8 | 1998 |
+| **Diretiva 2008/79/CE** | incluiu o IPBC no **Anexo I** da Diretiva 98/8/CE (entrada nº 11), para **TP 8** — preservativos de madeira; aplicação pelos Estados-Membros a partir de **01/07/2010** | 28/07/2008 |
 | **Reg. (UE) 528/2012, art. 86** | considerou a aprovação vigente até **30/06/2020** | 2012 |
 | Pedido de renovação | apresentado à ECHA; **avaliação completa pela Dinamarca** | **20/12/2018** |
 | **Decisão (UE) 2019/1969** | prorrogou a expiração para **31/12/2022** | 26/11/2019 |
@@ -114,6 +115,13 @@ afirmada, como o handoff determina.
 | **ECHA/BPC/459/2025** | parecer do Comitê de Biocidas sobre a renovação | **25/02/2025** |
 | **Decisão (UE) 2025/970** | nova prorrogação | 22/05/2025 |
 | **Decisão (UE) 2026/1129** | prorroga a expiração para **31/12/2027** | **22/05/2026** |
+
+**Duas notas sobre a primeira linha.** A Diretiva 98/8/CE **não** continha IPBC em 1998 — a inclusão no Anexo I é a
+**Diretiva 2008/79/CE**, de 28/07/2008 (DOUE L 200, de 29/07/2008, p. 12–14), que a custódia registra hoje como
+**derrogada**, porque o regime migrou para o Regulamento (UE) 528/2012. **As condições inscritas na entrada do Anexo
+não foram transcritas nesta rodada** — o anexo não veio no HTML custodiado —, e por isso este documento não as
+enuncia: o que se pode dizer é o que a decisão de 2026 diz, que a aprovação é para TP 8 e que sua renovação está em
+exame, inclusive quanto a propriedades de desregulação endócrina.
 
 **Brasil — o ativo no regime de agrotóxico/preservativo:**
 
