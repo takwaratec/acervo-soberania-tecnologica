@@ -27,7 +27,7 @@ migrava para o alimento. Três das vinte **(15%)** excederam o limite de formald
 Quatro das vinte **(20%)** excederam o limite de melamina de **2,5 mg/kg**. E o rótulo "100% bambu e
 milho" foi julgado enganoso, porque a peça é de plástico.
 
-O sistema europeu inteiro foi obrigado a agir. O que a Comissão europeia registra na ação coordenada
+A Comissão europeia coordenou uma ação com 21 países. O que a Comissão europeia registra na ação coordenada
 "Bamboozling", de um ano, terminada em abril de 2022, com **21 países**: **748 casos** notificados de
 material plástico em contato com alimento com pó de bambu não autorizado, sendo o caso definido na fonte como
 rejeição de fronteira, controle de mercado ou de comércio eletrónico; **644** são produtos achados no
@@ -88,8 +88,9 @@ códigos citados.
 
 - **O tratamento químico efetivo na ponta chinesa**: a base brasileira não o registra; a nota chinesa
   de 2025 fixa limite, não descreve processo.
-- **O destino do resíduo de laminação**: a literatura acessível descreve reaproveitamento em painel
-  de partícula e pellets, mas para o caso brasileiro não há dado.
+- **O destino do resíduo de laminação**: nenhuma fonte custodiada aqui mede esse destino, nem no caso
+  brasileiro nem no da ponta chinesa; o que existe em literatura acessível é sobre reaproveitamento,
+  e não foi lido com a régua desta peça.
 - **Quais produtos entram pelos códigos de artigos de mesa e louça descartável e com que tratamento
   cada um**: isso exigiria cruzar o Comex Stat com **ficha técnica de cada importado**, que não é
   pública.
@@ -104,12 +105,14 @@ corpo. Quem quiser o texto compra e confere.
 ## 6. Como isto se liga ao decreto
 
 A lei prevê o bambu como material. O regulamento vai precisar dizer **o que chega como bambu e não
-é**, e hoje o Brasil não diz. Um produto de resina com pó de bambu entra por NCM de artefato de
-bambu, é anunciado como natural e escapa da régua do plástico; a ANVISA só trata da melamina, e a
-norma chinesa mudou em junho de 2026. Dois atos bem modestos respondem a isso: dizer, em ato da
-Anvisa ou do MAPA, que **carga vegetal em plástico de contato com alimento** segue a lista positiva
-da RDC 56/2012; e propor, no Comex, **desdobramento de NCM** para separar "bambu natural" de "resina
-com pó de bambu".
+é**. O que as fontes mostram é que o utensílio de resina com pó de bambu é anunciado como natural e
+que a ANVISA trata dele pelas substâncias da resina (melamina e formaldeído, com os limites da RDC
+56/2012), sem nomear a carga vegetal; e que a norma chinesa de 2025 mudou o limite de **emissão de
+painel**, não o de migração de utensílio. Nenhuma das fontes diz como esse produto é classificado na
+alfândega brasileira, e isso é dado que falta. Dois atos bem modestos respondem ao resto: dizer, em
+ato da Anvisa ou do MAPA, que **carga vegetal em plástico de contato com alimento** segue a lista
+positiva da RDC 56/2012; e propor, no Comex, **desdobramento de NCM** para separar "bambu natural" de
+"resina com pó de bambu".
 
 ---
 
