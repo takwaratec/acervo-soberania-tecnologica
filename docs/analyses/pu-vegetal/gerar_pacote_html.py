@@ -71,6 +71,23 @@ def _links_md(h, docs_slugs):
     return re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", rep, h)
 
 
+_MATH = {
+    r"\mu": "µ", r"\alpha": "α", r"\beta": "β", r"\gamma": "γ", r"\Delta": "Δ",
+}
+
+
+def _matematica(h):
+    """$...$ simples das fichas herdadas: converte para texto legível (µ, subscrito, negrito)."""
+    def conv(m):
+        s = m.group(1)
+        s = s.replace("\\mu", "µ").replace("\\", "")
+        s = re.sub(r"CaCO_3", "CaCO₃", s)
+        s = re.sub(r"\bm\^2\b", "m²", s)
+        s = re.sub(r"\b([A-Za-z])\\?_(\d)", r"\1<sub>\2</sub>", s)
+        return s
+    return re.sub(r"\$([^$\n]{1,120})\$", conv, h)
+
+
 def slug_texto(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()[:70] or "doc"
@@ -92,6 +109,7 @@ def render(nome, bruto):
         titulo = m.group(1).strip() if m else nome
     corpo = re.sub(r"^#\s+.*\n", "", corpo, count=1, flags=re.M)
     h = _md_seguro(corpo, refs)
+    h = _matematica(h)
     # links relativos para .md -> âncora do bloco correspondente no próprio pacote
     def relink(m):
         alvo = m.group(2)
