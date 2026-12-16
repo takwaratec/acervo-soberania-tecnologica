@@ -26,7 +26,7 @@ Depois disso, uma seção sobre o que é soberania social, e um encerramento que
 
 ## Quem são os autores deste texto
 
-O leitor deste texto não é especialista em ciências sociais, e o autor não deve supor que seja. Antes de entrar no argumento, ficam identificados os autores centrais, o que cada um fez e o que deles se aproveita aqui.
+O leitor deste texto não é especialista em ciências sociais. O autor também não é, e não pressupõe que o leitor seja; é por isso que as obras são identificadas antes de entrarem no argumento, com o que cada uma fez e o que delas se aproveita aqui.
 
 **Michel de Montaigne** (1533-1592), noble francês e ensaísta, escreveu os *Ensaios* recolhido na torre do seu castelo em Périgord. Inventou um gênero, o ensaio, em que o pensamento se expõe em movimento, sem sistema fechado. O capítulo «Dos Canibais» descreve os tupinambás do Brasil a partir de relatos de viajantes e vira a régua europeia contra a própria Europa: chama de bárbaro o que não é costume daqui. É dele que este texto tira o método da comparação.
 
