@@ -44,15 +44,33 @@ def diff_status(base, ref="HEAD"):
     return itens
 
 
+def _base_do_estagio():
+    """Contra o que o índice é medido em --staged: MERGE_HEAD em merge, HEAD fora dele.
+
+    `git diff --cached HEAD` compara o índice com o NOSSO pai. Num merge, esse pai é a ponta do
+    nosso ramo: todo arquivo que a base trouxe aparece como alteração que o commit faz, e o
+    merge é recusado por contaminação que não existe (medido em 2026-12-14: a frente
+    REVISAO-CADERNOS levou 16 arquivos da main acusados FORA num merge commit e só passou com
+    --no-verify — o oposto do que o hook existe para fazer).
+    Em merge em curso (MERGE_HEAD existe), o que o commit acrescenta é o índice contra
+    MERGE_HEAD: o trabalho do ramo, que é o que a régua mede.
+    """
+    try:
+        git("rev-parse", "--verify", "-q", "MERGE_HEAD")
+    except MedicaoFalhou:
+        return "HEAD"
+    return "MERGE_HEAD"
+
+
 def diff_status_staged():
-    """O que o PRÓXIMO commit MUDA: o índice contra HEAD.
+    """O que o PRÓXIMO commit MUDA: o índice contra HEAD (ou contra MERGE_HEAD, em merge).
 
     Não é a base, é o HEAD. Arquivo modificado no disco e não adicionado não entra (o commit não o
     leva). E medir contra `origin/main` em vez de HEAD repete o defeito de dois pontos dentro do
     hook: todo arquivo que a main ganhou depois do checkout aparece como alteração que o commit não
     faz — e o commit é recusado por contaminação que não existe.
     """
-    saida = git("diff", "--name-status", "--cached", "HEAD", "--")
+    saida = git("diff", "--name-status", "--cached", _base_do_estagio(), "--")
     itens = []
     for linha in saida.splitlines():
         if not linha.strip():
@@ -479,7 +497,11 @@ def main(argv=None):
     if a.json:
         print(json.dumps(resultado, ensure_ascii=False, indent=2))
     else:
-        print(f"BASE={a.base} BASE_SHA={base_sha[:12]} REF={'INDICE' if a.staged else a.ref}")
+        if a.staged:
+            _ref = "INDICE em merge (base=MERGE_HEAD)" if _base_do_estagio() == "MERGE_HEAD" else "INDICE"
+        else:
+            _ref = a.ref
+        print(f"BASE={a.base} BASE_SHA={base_sha[:12]} REF={_ref}")
         print("Nota: o escopo medido vale para esta base. Se a base andar, remeça antes de mergear — "
               "PR medida contra uma main antiga acusa deleção de trabalho que já entrou.")
         print(f"TOTAL_NO_DIFF={total} DENTRO={resultado['dentro_do_escopo']} FORA={len(fora)}")
