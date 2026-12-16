@@ -195,7 +195,7 @@ def montar():
 </nav>
 <main>
 <h1>Poliuretano vegetal</h1>
-<p class="sub">O conjunto documental da frente: síntese, mapas, agenda, o capítulo da mamona e as {sum(1 for d in docs if d["tipo"].startswith("ficha"))} fichas. Trinta e {0}</p>
+<p class="sub">O conjunto documental da frente: síntese, mapas, agenda, o capítulo da mamona e as fichas de cada fonte. {len(docs)} documentos, transcritos na íntegra.</p>
 {blocos}
 <footer><p>Fabio F. Resck · 16 de dezembro de 2026</p></footer>
 </main></div>
