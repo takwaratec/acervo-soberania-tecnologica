@@ -1,0 +1,17 @@
+{
+ "front": "TRATAMENTOS-NATURAIS",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/tratamentos-naturais/**"
+ ],
+ "nome_humano": "Tratamentos naturais do bambu — catalisadores, tanino, vapor e eco-friendly",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-16T12:00:00Z",
+ "topico": "Tratamentos naturais e eco-friendly do bambu: pesquisa indiana, Fermit, tanino (acacia negra, barbatimao, caule de banana), forno com vapor saturado, pirolenhoso, catalisadores vegetais e adesivo de poliol 100% vegetal.",
+ "nota": "Aberta a pedido do soberano (audio de 16/12/2026) ao dizer 'abrir frente e rodar' apos pedir a abertura da gaveta dos tratamentos naturais. A gaveta existente bambu-tratamento-sustentavel (4 fichas: pirolenhoso, vinagre pirolisado, bi-oleo) tem criterio de origem do agente e nao cobre os ramos pedidos; esta frente absorve a gaveta existente para que a ampliacao nao separe o corpus.",
+ "origem": "ATO_DO_SOBERANO_20261216_FRENTE_TRATAMENTOS-NATURAIS",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "pendencia_declarada": "docs/analyses/tratamentos-naturais/ nasce na primeira PR da frente; o espelho em governanca/frentes/ se atualiza em seguida."
+}
