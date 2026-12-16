@@ -128,28 +128,28 @@ A tese que este conjunto sustenta é mais estreita do que parece: **o bambu é u
 1\. AFONSO, E. A. L.; CLARK, L. G.; MANSANO, V. F. et al. *Guadua londonoae* (Poaceae, Bambusoideae), a new bamboo species from the Amazon Basin with remarkably large foliage leaf auricles. **Kew Bulletin**, v. 81, n. 4, 2026. DOI 10.1007/s12225-026-10376-2.
 2\. BAHRU, T.; MULATU, Y.; KIDANE, B. A review on bamboo resource in the African region: a call for special focus and action. **International Journal of Forestry Research**, v. 2021, art. 8835673, 2021. DOI 10.1155/2021/8835673.
 3\. BAMBOO PHYLOGENY GROUP. An updated tribal and subtribal classification of the bamboos (Poaceae: Bambusoideae). IX World Bamboo Congress, 2012. Apresentado por Lynn Clark.
-4\. BHATIA, H.; KUMARI, P.; SINGH, N. H.; SRIVASTAVA, G. Earliest thorny bamboo from Pleistocene of Asia characterizing spinescence and paleoclimatic adaptations in bamboos. **Review of Palaeobotany and Palynology**, v. 338, art. 105347, 2025b. DOI 10.1016/j.revpalbo.2025.105347.
-5\. BHATIA, H.; SRIVASTAVA, G.; MEHROTRA, R. C. From fossil floras to modern diversity: deep-time history of familiar plants in India. **Geophytology**, v. 56, especial, p. 109–128, 2026.
-6\. BHATIA, H.; ADHIKARI, P.; VERMA, P. et al. Early Miocene ventricose bamboo from south Asia with implications for evolutionary ecology and biogeography. **iScience**, v. 28, art. 112455, 2025a. DOI 10.1016/j.isci.2025.112455.
+4\. BHATIA, H.; ADHIKARI, P.; VERMA, P. et al. Early Miocene ventricose bamboo from south Asia with implications for evolutionary ecology and biogeography. **iScience**, v. 28, art. 112455, 2025a. DOI 10.1016/j.isci.2025.112455.
+5\. BHATIA, H.; KUMARI, P.; SINGH, N. H.; SRIVASTAVA, G. Earliest thorny bamboo from Pleistocene of Asia characterizing spinescence and paleoclimatic adaptations in bamboos. **Review of Palaeobotany and Palynology**, v. 338, art. 105347, 2025b. DOI 10.1016/j.revpalbo.2025.105347.
+6\. BHATIA, H.; SRIVASTAVA, G.; MEHROTRA, R. C. From fossil floras to modern diversity: deep-time history of familiar plants in India. **Geophytology**, v. 56, especial, p. 109–128, 2026.
 7\. BUARQUE DE HOLANDA, A. **Dicionário tupi-guarani-português**. São Paulo: Companhia Editora Nacional, 1987.
 8\. CANAVAN, S.; RICHARDSON, D. M.; VISSER, V. et al. The global distribution of bamboos: assessing correlates of introduction and invasion. **AoB Plants**, art. plw078, 2016. DOI 10.1093/aobpla/plw078.
 9\. CHIA, L. C.; SUN, J. L. *Dendrocalamus sinicus* L.C.Chia & J.L.Sun. **Journal of Bamboo Research**, v. 1, n. 1, p. 10, 1982.
 10\. CHONGTHAM, N.; BISHT, M. S. Bamboo as food and medicine. In: **Bamboo Shoot**. 2020. DOI 10.1201/9781003032939-2.
-11\. CLARK, L. G. Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. **Plant Diversity**, v. 45, p. 123–124, 2023. DOI 10.1016/j.pld.2023.02.002.
-12\. CLARK, L. G.; LONDOÑO, X.; RUIZ-SANCHEZ, E. Bamboo taxonomy and habitat. In: **Bamboo**. Tropical Forestry. Springer, 2015. p. 1–30. DOI 10.1007/978-3-319-14133-6_1.
+11\. CLARK, L. G.; LONDOÑO, X.; RUIZ-SANCHEZ, E. Bamboo taxonomy and habitat. In: **Bamboo**. Tropical Forestry. Springer, 2015. p. 1–30. DOI 10.1007/978-3-319-14133-6_1.
+12\. CLARK, L. G. Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. **Plant Diversity**, v. 45, p. 123–124, 2023. DOI 10.1016/j.pld.2023.02.002.
 13\. FILGUEIRAS, T. S.; SANTOS-GONÇALVES, A. P. Tupi-guarani: fonte de informações sobre bambus nativos do Brasil. **Heringeriana**, v. 1, p. 35–41, 2015. DOI 10.17648/heringeriana.v1i1.115.
 14\. GALLAHER, T. J.; PETERSON, P. M.; SORENG, R. J. et al. Grasses through space and time: an overview of the biogeographical and macroevolutionary history of Poaceae. **Journal of Systematics and Evolution**, v. 60, n. 3, p. 522–569, 2022. DOI 10.1111/jse.12857.
 15\. GRIN-GLOBAL, USDA. Poaceae, subfamília Bambusoideae, 139 gêneros aceitos. Base atualizada em 27 abr. 2023.
-16\. HUMBOLDT, A. von. **Personal narrative of travels to the equinoctial regions of the New Continent, during the years 1799–1804**. Transl. Helen Maria Williams. London: Longman et al., 1814–1829. v. 1, cap. 1.6.
-17\. HUMBOLDT, A. von; BONPLAND, A. **Plantae Aequinoctiales**, t. 1, p. 68, pl. 20, 1806.
+16\. HUMBOLDT, A. von; BONPLAND, A. **Plantae Aequinoctiales**, t. 1, p. 68, pl. 20, 1806.
+17\. HUMBOLDT, A. von. **Personal narrative of travels to the equinoctial regions of the New Continent, during the years 1799–1804**. Transl. Helen Maria Williams. London: Longman et al., 1814–1829. v. 1, cap. 1.6.
 18\. INNES, J.; DAI, Y. Future uses of bamboo. **Advances in Bamboo Science**, v. 6, art. 100103, 2024. DOI 10.1016/j.bamboo.2024.100103.
 19\. JUDZIEWICZ, E. J.; SEPSENWOL, S. The world's smallest bamboo: *Raddiella vanessiae* (Poaceae: Bambusoideae: Olyreae), a new species from French Guiana. **Journal of the Botanical Research Institute of Texas**, v. 1, n. 1, p. 1–7, 2007.
 20\. KELLOGG, E. A. Flowering plants, monocots: Poaceae. In: **The Families and Genera of Vascular Plants**. Springer, 2015.
 21\. KUNTH, C. S. **Synopsis Plantarum Aequinoctialium**, t. 1, p. 253, 1822.
-22\. LONDOÑO, X.; CLARK, L. G. Eight new taxa and two new reports of Bambuseae (Poaceae: Bambusoideae) from Colombia. **Novon**, v. 8, p. 408–424, 1998. DOI 10.2307/3391866.
-23\. LONDOÑO, X. Una nueva variedad de *Guadua angustifolia* Kunth de Colombia. **Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales**, v. 17, n. 65, p. 379–381, 1989. DOI 10.18257/raccefyn.17(65).1989.3741.
-24\. MA, T.; MO, W.; LV, B. et al. A review of the nutritional composition, storage challenges, processing technology and widespread use of bamboo shoots. **Foods**, v. 13, n. 22, art. 3539, 2024. DOI 10.3390/foods13223539.
-25\. MA, P.-F. et al. Chloroplast phylogenomic analyses resolve deep-level relationships of an intractable bamboo tribe. **Systematic Biology**, v. 63, p. 933–950, 2014. DOI 10.1093/sysbio/syu054.
+22\. LONDOÑO, X. Una nueva variedad de *Guadua angustifolia* Kunth de Colombia. **Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales**, v. 17, n. 65, p. 379–381, 1989. DOI 10.18257/raccefyn.17(65).1989.3741.
+23\. LONDOÑO, X.; CLARK, L. G. Eight new taxa and two new reports of Bambuseae (Poaceae: Bambusoideae) from Colombia. **Novon**, v. 8, p. 408–424, 1998. DOI 10.2307/3391866.
+24\. MA, P.-F. et al. Chloroplast phylogenomic analyses resolve deep-level relationships of an intractable bamboo tribe. **Systematic Biology**, v. 63, p. 933–950, 2014. DOI 10.1093/sysbio/syu054.
+25\. MA, T.; MO, W.; LV, B. et al. A review of the nutritional composition, storage challenges, processing technology and widespread use of bamboo shoots. **Foods**, v. 13, n. 22, art. 3539, 2024. DOI 10.3390/foods13223539.
 26\. MADHUSHAN; BUDDIKA; BANDARA et al. Uses of bamboo for sustainable construction: a structural and durability perspective. **Sustainability**, v. 15, n. 14, art. 11137, 2023. DOI 10.3390/su15141137.
 27\. NEES VON ESENBECK, C. G. **Agrostologia Brasiliensis**, 1829. DOI 10.5962/bhl.title.15660.
 28\. OHRNBERGER, D. **The bamboos of the world**. Elsevier, 1999. DOI 10.1016/b978-044450020-5/50001-0.
