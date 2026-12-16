@@ -1,6 +1,6 @@
 ---
-schema: ACERVO_APROFUNDAMENTO
-tipo_documental: instrumento-de-resposta-a-auditoria
+schema: ACERVO_ACATAMENTO
+tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 titulo: "Acatamento — auditoria interna N1 da gaveta tratamentos-naturais (Teco, sete achados N1-N7, todos acatados)"
