@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-populacao-indigena-belem.pdf`: **15 páginas**, 275595 bytes, sha256 `1484d5598b11b3be09220d8244a85ea82df1314fc7f98244d922813a20f77c42`, sem DOI registrado. É um artigo de periódico (Bol. Mus. Para. Emílio Goeldi, 4(2), 2009). eixo indígena urbano: sociabilidade e presença indígena em Belém.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-populacao-indigena-belem.pdf`: **15 páginas**, 275595 bytes, sha256 `1484d5598b11b3be09220d8244a85ea82df1314fc7f98244d922813a20f77c42`, sem DOI registrado. É artigo de periódico (Bol. Mus. Para. Emílio Goeldi, 4(2), 2009). eixo indígena urbano: sociabilidade e presença indígena em Belém.
 
 ## O que a fonte sustenta
 

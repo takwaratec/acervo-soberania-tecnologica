@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-20-terras-homologadas-2025.pdf`: **5 páginas**, 508064 bytes, sha256 `b7b36a736a12c316430a9b95f8ab1531657a410986a5a0d0ec278366592043ae`, sem DOI registrado. É um notícia institucional da FUNAI (18/11/2025). eixo demarcação: o marco de 20 TI homologadas até novembro de 2025.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-20-terras-homologadas-2025.pdf`: **5 páginas**, 508064 bytes, sha256 `b7b36a736a12c316430a9b95f8ab1531657a410986a5a0d0ec278366592043ae`, sem DOI registrado. É notícia institucional da FUNAI (18/11/2025). eixo demarcação: o marco de 20 TI homologadas até novembro de 2025.
 
 ## O que a fonte sustenta
 

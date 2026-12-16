@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-desacostumar-olhar-presenca-indigena-urbano.pdf`: **6 páginas**, 312370 bytes, sha256 `9554bac8cf67aa0437ffc634e70040240c58d2db5beeb62af3f4c1d43d60fb5f`, sem DOI registrado. É um artigo de periódico (Psicologia & Sociedade, 2013). eixo indígena urbano: leitura sobre a presença indígena nas cidades.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-desacostumar-olhar-presenca-indigena-urbano.pdf`: **6 páginas**, 312370 bytes, sha256 `9554bac8cf67aa0437ffc634e70040240c58d2db5beeb62af3f4c1d43d60fb5f`, sem DOI registrado. É artigo de periódico (Psicologia & Sociedade, 2013). eixo indígena urbano: leitura sobre a presença indígena nas cidades.
 
 ## O que a fonte sustenta
 

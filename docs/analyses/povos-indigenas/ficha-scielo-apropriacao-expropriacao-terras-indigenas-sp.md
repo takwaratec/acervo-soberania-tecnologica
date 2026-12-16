@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-apropriacao-expropriacao-terras-indigenas-sp.pdf`: **21 páginas**, 908296 bytes, sha256 `742cd1174eee390cd6d4ba0b216dfd987536eb5ca33c5055f1372165ca460069`, sem DOI registrado. É um artigo de periódico (Cad. Metrop., 24(55), 2022). eixo indígena urbano: terras indígenas na cidade de São Paulo.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-apropriacao-expropriacao-terras-indigenas-sp.pdf`: **21 páginas**, 908296 bytes, sha256 `742cd1174eee390cd6d4ba0b216dfd987536eb5ca33c5055f1372165ca460069`, sem DOI registrado. É artigo de periódico (Cad. Metrop., 24(55), 2022). eixo indígena urbano: terras indígenas na cidade de São Paulo.
 
 ## O que a fonte sustenta
 

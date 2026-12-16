@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-aqui-nao-e-igual-aldeia-xingu.pdf`: **22 páginas**, 508955 bytes, sha256 `20232c0ab85072f1266a76b41bf420e3eb6b78ec3b7af92cd6e62b46a622ec71`, sem DOI registrado. É um artigo de periódico (Bol. Mus. Para. Emílio Goeldi, 18(1), 2023). eixo indígena urbano: a experiência de indígenas do Xingu em cidade de Mato Grosso.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-aqui-nao-e-igual-aldeia-xingu.pdf`: **22 páginas**, 508955 bytes, sha256 `20232c0ab85072f1266a76b41bf420e3eb6b78ec3b7af92cd6e62b46a622ec71`, sem DOI registrado. É artigo de periódico (Bol. Mus. Para. Emílio Goeldi, 18(1), 2023). eixo indígena urbano: a experiência de indígenas do Xingu em cidade de Mato Grosso.
 
 ## O que a fonte sustenta
 

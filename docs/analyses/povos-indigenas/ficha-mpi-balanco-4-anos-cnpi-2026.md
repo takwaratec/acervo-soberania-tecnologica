@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `mpi-balanco-4-anos-cnpi-2026.pdf`: **5 páginas**, 444520 bytes, sha256 `2ef5cf16d0bd2cbd84f007bc8014eb3c2cdbd181525018b5b5b79c38d38b76e5`, sem DOI registrado. É um notícia institucional da Secom/PR (2026). eixo demarcação: o balanço de quatro anos da gestão (2023-2026).
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `mpi-balanco-4-anos-cnpi-2026.pdf`: **5 páginas**, 444520 bytes, sha256 `2ef5cf16d0bd2cbd84f007bc8014eb3c2cdbd181525018b5b5b79c38d38b76e5`, sem DOI registrado. É notícia institucional da Secom/PR (2026). eixo demarcação: o balanço de quatro anos da gestão (2023-2026).
 
 ## O que a fonte sustenta
 

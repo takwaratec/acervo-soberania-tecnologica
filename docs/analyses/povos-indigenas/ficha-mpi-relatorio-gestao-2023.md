@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `mpi-relatorio-gestao-2023.pdf`: **134 páginas**, 17195978 bytes, sha256 `2e1463c1dd09b376f0da521da31495d35f2f6248ba26eaf0a882a074ab2dfb26`, sem DOI registrado. É um documento oficial de prestação de contas do MPI (2023). eixo demarcação/fundiário: o que a gestão executou em 2023.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `mpi-relatorio-gestao-2023.pdf`: **134 páginas**, 17195978 bytes, sha256 `2e1463c1dd09b376f0da521da31495d35f2f6248ba26eaf0a882a074ab2dfb26`, sem DOI registrado. É documento oficial de prestação de contas do MPI (2023). eixo demarcação/fundiário: o que a gestão executou em 2023.
 
 ## O que a fonte sustenta
 

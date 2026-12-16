@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `jaragua-cotidiano-cultura-resistencia.pdf`: **16 páginas**, 578807 bytes, sha256 `243224c69ce40748f259f75c8cb8d993286a06368e7c705b782520deccb63336`, sem DOI registrado. É um artigo de periódico (Revista RCC, Unochapecó). eixo indígena urbano: a TI Guarani do Jaraguá, em São Paulo.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `jaragua-cotidiano-cultura-resistencia.pdf`: **16 páginas**, 578807 bytes, sha256 `243224c69ce40748f259f75c8cb8d993286a06368e7c705b782520deccb63336`, sem DOI registrado. É artigo de periódico (Revista RCC, Unochapecó). eixo indígena urbano: a TI Guarani do Jaraguá, em São Paulo.
 
 ## O que a fonte sustenta
 

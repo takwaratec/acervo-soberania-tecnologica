@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-indigenas-urbanos-brasil-desafios.pdf`: **23 páginas**, 552306 bytes, sha256 `fef1ad66ddae0302f91ae883c4975a55cbdbf115b2b7f85837b7d0da59ac8e91`, sem DOI registrado. É um artigo de periódico (Rev. Direito e Práx., 17(2), 2026). eixo indígena urbano: panorama e políticas públicas para indígenas urbanos.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-indigenas-urbanos-brasil-desafios.pdf`: **23 páginas**, 552306 bytes, sha256 `fef1ad66ddae0302f91ae883c4975a55cbdbf115b2b7f85837b7d0da59ac8e91`, sem DOI registrado. É artigo de periódico (Rev. Direito e Práx., 17(2), 2026). eixo indígena urbano: panorama e políticas públicas para indígenas urbanos.
 
 ## O que a fonte sustenta
 

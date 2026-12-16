@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-sonhos-infancia-guarani-jaragua.pdf`: **16 páginas**, 1459253 bytes, sha256 `5faaba396549721a9179431fafc489e0e5b98ee8e6153a9bf011849eae88d5dc`, sem DOI registrado. É um artigo de periódico (Inter, 2016). eixo indígena urbano: infância Guarani na TI do Jaraguá.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-sonhos-infancia-guarani-jaragua.pdf`: **16 páginas**, 1459253 bytes, sha256 `5faaba396549721a9179431fafc489e0e5b98ee8e6153a9bf011849eae88d5dc`, sem DOI registrado. É artigo de periódico (Inter, 2016). eixo indígena urbano: infância Guarani na TI do Jaraguá.
 
 ## O que a fonte sustenta
 

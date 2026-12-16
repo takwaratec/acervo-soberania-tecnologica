@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-149-estudos-em-andamento-2024.pdf`: **3 páginas**, 617024 bytes, sha256 `6e57f5c80ad8599c170a09b12c827a80e3fab240b937523942848dd9d365879f`, sem DOI registrado. É um notícia institucional da FUNAI (04/12/2024). eixo demarcação: o estoque de procedimentos em curso.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-149-estudos-em-andamento-2024.pdf`: **3 páginas**, 617024 bytes, sha256 `6e57f5c80ad8599c170a09b12c827a80e3fab240b937523942848dd9d365879f`, sem DOI registrado. É notícia institucional da FUNAI (04/12/2024). eixo demarcação: o estoque de procedimentos em curso.
 
 ## O que a fonte sustenta
 

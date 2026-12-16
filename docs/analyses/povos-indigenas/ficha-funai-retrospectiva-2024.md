@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-retrospectiva-2024.pdf`: **6 páginas**, 1046581 bytes, sha256 `1a41b8422f47a8b7a558c69603f30992aa3d5a7c29bfdabdd5fb606c3eab430a`, sem DOI registrado. É um notícia institucional da FUNAI (16/12/2024). eixo demarcação: o balanço oficial de 2024 (5 homologações, 11 declarações de limites).
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-retrospectiva-2024.pdf`: **6 páginas**, 1046581 bytes, sha256 `1a41b8422f47a8b7a558c69603f30992aa3d5a7c29bfdabdd5fb606c3eab430a`, sem DOI registrado. É notícia institucional da FUNAI (16/12/2024). eixo demarcação: o balanço oficial de 2024 (5 homologações, 11 declarações de limites).
 
 ## O que a fonte sustenta
 

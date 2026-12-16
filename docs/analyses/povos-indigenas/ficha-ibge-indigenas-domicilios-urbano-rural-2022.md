@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `ibge-indigenas-domicilios-urbano-rural-2022.pdf`: **94 páginas**, 10560621 bytes, sha256 `643914168535f04c1815cfd8fb9c49b5561b22efb39ef23ccef3845e3b7e1c81`, sem DOI registrado. É um dado oficial do IBGE sobre domicílios indígenas, urbano × rural. eixo indígena urbano: o dado oficial que mede a população indígena em situação urbana.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `ibge-indigenas-domicilios-urbano-rural-2022.pdf`: **94 páginas**, 10560621 bytes, sha256 `643914168535f04c1815cfd8fb9c49b5561b22efb39ef23ccef3845e3b7e1c81`, sem DOI registrado. É dado oficial do IBGE sobre domicílios indígenas, urbano × rural. eixo indígena urbano: o dado oficial que mede a população indígena em situação urbana.
 
 ## O que a fonte sustenta
 

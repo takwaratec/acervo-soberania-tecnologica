@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-fases-processo-administrativo.pdf`: **2 páginas**, 273009 bytes, sha256 `b6c31560017df47dc3f778f4f207a9d3427736891cc2441817e5ca0fd3e54111`, sem DOI registrado. É um página institucional da FUNAI sobre as fases do processo administrativo. eixo demarcação: as fases administrativas que uma TI percorre até a regularização.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-fases-processo-administrativo.pdf`: **2 páginas**, 273009 bytes, sha256 `b6c31560017df47dc3f778f4f207a9d3427736891cc2441817e5ca0fd3e54111`, sem DOI registrado. É página institucional da FUNAI sobre as fases do processo administrativo. eixo demarcação: as fases administrativas que uma TI percorre até a regularização.
 
 ## O que a fonte sustenta
 

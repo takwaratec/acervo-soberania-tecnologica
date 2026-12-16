@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `unb-tcc-santuario-sagrado-dos-pajes-2025.pdf`: **73 páginas**, 1560996 bytes, sha256 `18364fd144776f8783565e1018dfddca06b8933595c12337b7b614a2abf21be9`, sem DOI registrado. É um monografia de graduação em Sociologia, UnB (dez. 2025). eixo indígena urbano: o caso dos Pajés lido na chave das disputas territoriais urbanas.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `unb-tcc-santuario-sagrado-dos-pajes-2025.pdf`: **73 páginas**, 1560996 bytes, sha256 `18364fd144776f8783565e1018dfddca06b8933595c12337b7b614a2abf21be9`, sem DOI registrado. É monografia de graduação em Sociologia, UnB (dez. 2025). eixo indígena urbano: o caso dos Pajés lido na chave das disputas territoriais urbanas.
 
 ## O que a fonte sustenta
 

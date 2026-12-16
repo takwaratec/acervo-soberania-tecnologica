@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `codeplan-td78-santuario-dos-pajes-2021.pdf`: **59 páginas**, 5569972 bytes, sha256 `2400fafb4c1a62f1fe7dfad873e5297086692de52fa0e4888903a9d4a7a5c7a2`, sem DOI registrado. É um texto para discussão do IPE-DF/Codeplan sobre o Santuário dos Pajés. eixo indígena urbano: o caso do Santuário dos Pajés, no Setor Noroeste de Brasília.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `codeplan-td78-santuario-dos-pajes-2021.pdf`: **59 páginas**, 5569972 bytes, sha256 `2400fafb4c1a62f1fe7dfad873e5297086692de52fa0e4888903a9d4a7a5c7a2`, sem DOI registrado. É texto para discussão do IPE-DF/Codeplan sobre o Santuário dos Pajés. eixo indígena urbano: o caso do Santuário dos Pajés, no Setor Noroeste de Brasília.
 
 ## O que a fonte sustenta
 

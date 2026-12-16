@@ -21,7 +21,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## O que a fonte é
 
-Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-migracao-satere-mawe.pdf`: **16 páginas**, 193732 bytes, sha256 `7ed1e257ade537ffd5a40d79461d7384d7c92095db19db711e0c5a8bd9fc5ba4`, sem DOI registrado. É um artigo de periódico (Caderno CRH, 22(57), 2009). eixo indígena urbano: migração indígena para contextos urbanos no Amazonas.
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `scielo-migracao-satere-mawe.pdf`: **16 páginas**, 193732 bytes, sha256 `7ed1e257ade537ffd5a40d79461d7384d7c92095db19db711e0c5a8bd9fc5ba4`, sem DOI registrado. É artigo de periódico (Caderno CRH, 22(57), 2009). eixo indígena urbano: migração indígena para contextos urbanos no Amazonas.
 
 ## O que a fonte sustenta
 
