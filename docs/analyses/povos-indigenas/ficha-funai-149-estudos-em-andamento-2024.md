@@ -30,9 +30,9 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 1 — “estão em andamento 149 estudos multidisciplinares para identificação e delimitação de terras.”
+- p. 1 — “estão em andamento 149 estudos multidisciplinares para identificação e delimitação de terras.” (recorte)
 - p. 1 — “No momento, há 39 terras indígenas delimitadas, das quais 12 encontram-se em fase de contraditório administrativo.”
-- p. 1 — “101 procedimentos impactados por decisões judiciais que objetivam a abertura e/ou conclusão dos estudos de identificação e delimitação”
+- p. 1 — “101 procedimentos impactados por decisões judiciais que objetivam a abertura e/ou conclusão dos estudos de identificação e delimitação” (recorte)
 
 ## Limites declarados
 

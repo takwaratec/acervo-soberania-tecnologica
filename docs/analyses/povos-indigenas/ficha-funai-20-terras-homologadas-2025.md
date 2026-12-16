@@ -30,8 +30,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 2 — “quatro terras indígenas: Kaxuyana-Tunayana, localizada nos estados do Pará e Amazonas; e Manoki, Uirapuru e Estação Parecis, localizadas no estado de Mato Grosso. Com isso, chega a 20 o número de territórios homologados desde 2023, início da atual gestão do Governo Federal, somando cerca de 2,5 milhões de hectares de terras protegidas em 11 estados de diferentes biomas.”
-- p. 3 — “as terras indígenas no Brasil abrangem cerca de 105 milhões de hectares — 13,8% do território nacional — e registram índice de desmatamento inferior a 3% do total detectado.”
+- p. 2 — “quatro terras indígenas: Kaxuyana-Tunayana, localizada nos estados do Pará e Amazonas; e Manoki, Uirapuru e Estação Parecis, localizadas no estado de Mato Grosso. Com isso, chega a 20 o número de territórios homologados desde 2023, início da atual gestão do Governo Federal, somando cerca de 2,5 milhões de hectares de terras protegidas em 11 estados de diferentes biomas.” (recorte)
+- p. 3 — “as terras indígenas no Brasil abrangem cerca de 105 milhões de hectares — 13,8% do território nacional — e registram índice de desmatamento inferior a 3% do total detectado.” (recorte)
 
 ## Limites declarados
 

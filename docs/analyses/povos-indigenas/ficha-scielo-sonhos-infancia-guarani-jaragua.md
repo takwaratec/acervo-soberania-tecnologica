@@ -31,7 +31,7 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 ## Trechos conferidos (página do PDF)
 
 - p. 2 — “Tekoa Ytu é outra aldeia Guarani que fica ao lado da Tekoa Pyau – as duas juntas não somam 3 hectares.”
-- p. 2 — “As crianças, de até seis anos de idade, que vivem no Tekoa Pyau estudam no Centro de Educação e Cultura Indígena (CECI)”
+- p. 2 — “As crianças, de até seis anos de idade, que vivem no Tekoa Pyau estudam no Centro de Educação e Cultura Indígena (CECI)” (recorte)
 
 ## Limites declarados
 

@@ -30,7 +30,7 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 12 — “Inserido no interior da malha urbana de Brasília, especificamente na área correspondente ao Setor Noroeste, o território tornou-se um marco simbólico e político das lutas indígenas”
+- p. 12 — “Inserido no interior da malha urbana de Brasília, especificamente na área correspondente ao Setor Noroeste, o território tornou-se um marco simbólico e político das lutas indígenas” (recorte)
 - p. 14 — “A antropóloga Thais Brayner (2013) esclareceu que, inicialmente, os indígenas usavam o Santuário dos Pajés para realizar cerimônias, mas, posteriormente, passaram a se fixar no local.”
 
 ## Limites declarados

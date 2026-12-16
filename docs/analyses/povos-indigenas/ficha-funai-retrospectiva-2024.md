@@ -31,8 +31,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 ## Trechos conferidos (página do PDF)
 
 - p. 2 — “No dia 18 de abril, véspera do Dia dos Povos Indígenas, o presidente da República, Luiz Inácio Lula da Silva, decretou a homologação das Terras Indígena (TIs) Aldeia Velha (BA) e Cacique Fontoura (MT).”
-- p. 2 — “totalizando 13 terras homologadas entre 14 encaminhadas para assinatura de decreto”
-- p. 3 — “As outras oito terras foram homologadas pelo Governo Federal em 2023, após seis anos de paralisação”
+- p. 2 — “totalizando 13 terras homologadas entre 14 encaminhadas para assinatura de decreto” (recorte)
+- p. 3 — “As outras oito terras foram homologadas pelo Governo Federal em 2023, após seis anos de paralisação” (recorte)
 
 ## Limites declarados
 

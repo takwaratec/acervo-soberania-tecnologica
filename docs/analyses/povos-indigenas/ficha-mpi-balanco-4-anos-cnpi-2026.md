@@ -30,8 +30,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 2 — “Governo Federal avançou na regularização fundiária de cerca de 15 milhões de hectares, alcançando 20 terras indígenas”
-- p. 3 — “Quando nós assumimos em 2023, há mais de sete anos não tinha uma demarcação de Terras Indígenas”
+- p. 2 — “Governo Federal avançou na regularização fundiária de cerca de 15 milhões de hectares, alcançando 20 terras indígenas” (recorte)
+- p. 3 — “Quando nós assumimos em 2023, há mais de sete anos não tinha uma demarcação de Terras Indígenas” (recorte)
 
 ## Limites declarados
 

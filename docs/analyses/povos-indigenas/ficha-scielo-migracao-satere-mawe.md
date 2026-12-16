@@ -30,8 +30,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 6 — “foram recenseados 998 Sateré-Mawé (478 homens e 525 mulheres), dos quais 678 com 10 anos ou mais de idade”
-- p. 3 — “deslocamentos no interior da Terra Indígena Andirá-Maraú e para as cidades interioranas próximas”
+- p. 6 — “foram recenseados 998 Sateré-Mawé (478 homens e 525 mulheres), dos quais 678 com 10 anos ou mais de idade” (recorte)
+- p. 3 — “deslocamentos no interior da Terra Indígena Andirá-Maraú e para as cidades interioranas próximas” (recorte)
 
 ## Limites declarados
 

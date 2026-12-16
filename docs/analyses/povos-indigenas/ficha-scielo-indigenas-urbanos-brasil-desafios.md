@@ -31,7 +31,7 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 ## Trechos conferidos (página do PDF)
 
 - p. 2 — “O Censo Demográfico de 2022 revelou que mais de 60% da população indígena no Brasil vive fora das terras oficialmente reconhecidas, estando grande parte concentrada em áreas urbanas.”
-- p. 3 — “Segundo o Censo de 2022, 63,27% da população indígena reside fora de terras oficialmente reconhecidas”
+- p. 3 — “Segundo o Censo de 2022, 63,27% da população indígena reside fora de terras oficialmente reconhecidas” (recorte)
 
 ## Limites declarados
 

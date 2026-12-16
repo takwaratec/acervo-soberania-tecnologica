@@ -31,7 +31,7 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 ## Trechos conferidos (página do PDF)
 
 - p. 2 — “A população indígena do Brasil, conforme estudo mais recente de Baines (2001), chega a 400.000 mil pessoas, e os índios que moram em cidades somam 40.000 mil pessoas, o que equivale a 10% da população indígena total do Brasil.”
-- p. 3 — “não se pode comprovar em qual bairro há maior ou menor presença indígena, pois não há uma seleção por bairro dessa população”
+- p. 3 — “não se pode comprovar em qual bairro há maior ou menor presença indígena, pois não há uma seleção por bairro dessa população” (recorte)
 
 ## Limites declarados
 

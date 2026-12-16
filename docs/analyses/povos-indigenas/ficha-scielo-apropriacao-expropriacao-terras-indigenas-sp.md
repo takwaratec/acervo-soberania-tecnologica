@@ -30,8 +30,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 14 — “A expropriação das terras indígenas, desde os primórdios da fundação da cidade de São Paulo, permite-nos entender as raízes da periferização dessa população, jogada para fora dos limites impostos pelo crescimento da cidade”
-- p. 15 — “Todo esse processo resulta no cercamento e no confinamento dessa população, que convive diariamente com a expulsão direta e indireta de suas terras, muitas ainda não demarcadas”
+- p. 14 — “A expropriação das terras indígenas, desde os primórdios da fundação da cidade de São Paulo, permite-nos entender as raízes da periferização dessa população, jogada para fora dos limites impostos pelo crescimento da cidade” (recorte)
+- p. 15 — “Todo esse processo resulta no cercamento e no confinamento dessa população, que convive diariamente com a expulsão direta e indireta de suas terras, muitas ainda não demarcadas” (recorte)
 
 ## Limites declarados
 

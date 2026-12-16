@@ -31,7 +31,7 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 ## Trechos conferidos (página do PDF)
 
 - p. 4 — “Na cidade de São Paulo, também segundo o Censo Demográfico de 2010, temos mais de 12,9 mil indígenas de mais de 52 etnias habitando a Grande São Paulo, tornando a cidade o 4° município em população autodeclarada indígena.”
-- p. 4 — “estão fora de suas Terras Indígenas de origem, totalizando 298,8 mil”
+- p. 4 — “estão fora de suas Terras Indígenas de origem, totalizando 298,8 mil” (recorte)
 
 ## Limites declarados
 

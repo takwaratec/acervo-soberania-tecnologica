@@ -31,7 +31,7 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 ## Trechos conferidos (página do PDF)
 
 - p. 1 — “As fases do procedimento demarcatório das terras tradicionalmente ocupadas são definidas por Decreto da Presidência da República (Decreto 1775/1996) os quais se complementam em um processo que só é finalizado com a homologação e registro da área em nome da União com usufruto dos povos indígena.”
-- p. 2 — “pode haver, em alguns casos, o estabelecimento de restrições de uso e ingresso de terceiros para a proteção de indígenas isolados”
+- p. 2 — “pode haver, em alguns casos, o estabelecimento de restrições de uso e ingresso de terceiros para a proteção de indígenas isolados” (recorte)
 
 ## Limites declarados
 

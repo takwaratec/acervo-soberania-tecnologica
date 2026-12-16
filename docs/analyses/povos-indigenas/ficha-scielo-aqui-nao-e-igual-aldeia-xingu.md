@@ -30,8 +30,8 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 2 — “A maior parte da população indígena presente nesta cidade provém das aldeias do Alto Xingu, mas há ali, constantemente, indígenas de todas as regiões do TIX”
-- p. 10 — “Os indígenas do TIX usam a palavra ‘cargo’ como referência aos postos de trabalho remunerado nas instituições voltadas para o atendimento indígena”
+- p. 2 — “A maior parte da população indígena presente nesta cidade provém das aldeias do Alto Xingu, mas há ali, constantemente, indígenas de todas as regiões do TIX” (recorte)
+- p. 10 — “Os indígenas do TIX usam a palavra ‘cargo’ como referência aos postos de trabalho remunerado nas instituições voltadas para o atendimento indígena” (recorte)
 
 ## Limites declarados
 

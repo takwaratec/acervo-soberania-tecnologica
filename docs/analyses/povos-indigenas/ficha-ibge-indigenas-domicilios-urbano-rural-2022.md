@@ -30,9 +30,9 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 6 — “Situação urbana • Aumento de 589.912 pessoas indígenas em relação a 2010 (181,6%)”
-- p. 7 — “Situação urbana • Sudeste maior percentual de população indígena em situação urbana, com 77,25%”
-- p. 8 — “13 UFs acima da média Brasil (53,97%)”
+- p. 6 — “Situação urbana • Aumento de 589.912 pessoas indígenas em relação a 2010 (181,6%)” (recorte)
+- p. 7 — “Situação urbana • Sudeste maior percentual de população indígena em situação urbana, com 77,25%” (recorte)
+- p. 8 — “13 UFs acima da média Brasil (53,97%)” (recorte)
 
 ## Limites declarados
 

@@ -30,9 +30,9 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 
 ## Trechos conferidos (página do PDF)
 
-- p. 6 — “De acordo com o Censo Demográfico 2022, o Brasil tem 391 etnias e 295 línguas indígenas. Ao total, a população indígena é de aproximadamente 1,7 milhão de pessoas”
-- p. 11 — “QUEDA DE DESMATAMENTO EM ÁREAS CRTITICAS (99,5% EM APYTEREWA, 95% EM TRINCHEIRA BACAJÁ E 99,6% EM KARIPUNA)”
-- p. 26 — “em dezembro de 2025, foram retiradas aproximadamente 1.660 cabeças de gado remanescentes”
+- p. 6 — “De acordo com o Censo Demográfico 2022, o Brasil tem 391 etnias e 295 línguas indígenas. Ao total, a população indígena é de aproximadamente 1,7 milhão de pessoas” (recorte)
+- p. 11 — “QUEDA DE DESMATAMENTO EM ÁREAS CRTITICAS (99,5% EM APYTEREWA, 95% EM TRINCHEIRA BACAJÁ E 99,6% EM KARIPUNA)” (recorte)
+- p. 26 — “em dezembro de 2025, foram retiradas aproximadamente 1.660 cabeças de gado remanescentes” (recorte)
 
 ## Limites declarados
 
