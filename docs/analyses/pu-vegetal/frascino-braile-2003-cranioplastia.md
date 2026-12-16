@@ -9,7 +9,7 @@ periodico: "Revista da Sociedade Brasileira de Cirurgia Plástica"
 volume: 18
 numero: 2
 paginas: "41-50"
-volume_referencia: "PU-COMP-BIO-R1"
+volume_referencia: "PU-VEGETAL"
 identificador_lote: "A06"
 arquivo_fonte: "A06_Frascino_Braile_2003_cranioplastia.pdf"
 sha256_fonte: "cbb347382370a2b13676e9ad1b23ec9cddf84795ac34a39884c3ae98f91147c1"
@@ -188,7 +188,7 @@ O artigo de Frascino e Braile (2003) ocupa posição de relevo na trajetória do
 
 - **Fundamento Químico na Linha:** [araujo-1992-pu-oleoquimicos.md](araujo-1992-pu-oleoquimicos.md) (Dissertação de mestrado de Luis Carlos Ribeiro de Araujo, 1992 — síntese pioneira de polióis de mamona e prepolímeros de MDI no LQATP/IQSC-USP, citada como Ref. 22 em A06).
 - **Paralelo Temático Craniofacial:** [dontos-2005-fio-lifting-biologico.md](dontos-2005-fio-lifting-biologico.md) (Dissertação de mestrado de Athanase Christos Dontos, 2005 — aplicação de monofilamentos de poliuretana de mamona para rejuvenescimento facial).
-- **Volume Documental Integrante:** `PU-COMP-BIO-R1` (Chierice / Biomateriais — Acervo Soberania Tecnológica).
+- **Volume Documental Integrante:** `PU-VEGETAL` (Chierice / Biomateriais — Acervo Soberania Tecnológica).
 - **Lote Temático:** `03_craniofacial-humanos` (Subconjunto temático de evidências cirúrgicas e reconstrutivas craniofaciais).
 
 

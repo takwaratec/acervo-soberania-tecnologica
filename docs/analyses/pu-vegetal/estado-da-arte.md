@@ -3,7 +3,7 @@ tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
 data_revisao: 2026-09-05
 responsavel_curadoria: Fabio Takwara
-frente_referencia: PU-COMP-BIO-R1
+frente_referencia: PU-VEGETAL
 ---
 
 # Estado da Arte: Poliuretano Vegetal
@@ -16,7 +16,7 @@ frente_referencia: PU-COMP-BIO-R1
 
 Esta síntese organiza o conjunto documental da gaveta `pu-vegetal` em duas vertentes complementares de pesquisa e desenvolvimento:
 
-1. **Vertente Biomédica e Soberania Tecnológica (Frente PU-COMP-BIO-R1):** abrange 12 fichas analíticas primárias (A01, A05, A06, A07, A08, A09, A10, A12, B06, B07, B08, C01) e 2 documentos de corroboração institucional (B04-X01 e B04-X02), investigando a síntese de prepolímeros oleoquímicos, ensaios in vitro, testes pré-clínicos em pequenos e grandes animais, intervenções clínicas humanas, registros regulatórios no FDA e patentes internacionais.
+1. **Vertente Biomédica e Soberania Tecnológica (Frente PU-VEGETAL):** abrange 12 fichas analíticas primárias (A01, A05, A06, A07, A08, A09, A10, A12, B06, B07, B08, C01) e 2 documentos de corroboração institucional (B04-X01 e B04-X02), investigando a síntese de prepolímeros oleoquímicos, ensaios in vitro, testes pré-clínicos em pequenos e grandes animais, intervenções clínicas humanas, registros regulatórios no FDA e patentes internacionais.
 2. **Vertente Lignocelulósica e Construção Civil:** abrange compósitos com fibras e resíduos vegetais (bambu, bagaço de cana, casca de mamona, madeira, couro e PET), painéis aglomerados/OSB, propriedades elétricas/dielétricas de matriz, documentação técnica comercial e laudos laboratoriais.
 
 O tratamento do corpus segue rigorosamente a governança documental do Acervo: **não fabricar dados nem construir narrativas de sucesso linear**. Resultados contrastantes entre estudos não são ocultados nem convertidos sumariamente em contradição absoluta; são examinados segundo as condições materiais, anatômicas e metodológicas de cada investigação.
@@ -42,7 +42,7 @@ BRAZIL_TO_KRYPTONITE_TECH_TRANSFER=NOT_DEMONSTRATED
 
 ---
 
-# PARTE I — Vertente Biomédica e Soberania Tecnológica (Frente PU-COMP-BIO-R1)
+# PARTE I — Vertente Biomédica e Soberania Tecnológica (Frente PU-VEGETAL)
 
 ## 1. Origem Histórica e Tensão Cronológica (1983 vs. 1984)
 
@@ -243,7 +243,7 @@ A literatura de engenharia de materiais da gaveta reúne investigações sobre a
 
 ## 9. Referências das Fichas e Documentos Analisados
 
-### Frente PU-COMP-BIO-R1
+### Frente PU-VEGETAL
 - [A01 — Araujo (1992): Matrizes oleoquímicas puras](araujo-1992-pu-oleoquimicos.md)
 - [A05 — Dontos (2005): Fio de sustentação facial em animais e humanos](dontos-2005-fio-lifting-biologico.md)
 - [A06 — Frascino & Braile (2003): Cranioplastia experimental em coelhos](frascino-braile-2003-cranioplastia.md)

@@ -1,7 +1,7 @@
 ---
 ficha_id: FICHA_P03-02_Bamboo_Fibre_PU_Foam
 titulo: Improving Polyurethane Foam Composites through Bamboo Fibre Reinforcement
-eixo: PU-COMP-BIO-R1
+eixo: PU-VEGETAL
 tipo_documental: ficha-cientifica
 estado_documental: homologado-documentalmente
 fonte_primaria: 10.15376/biores.21.3.5768-5784

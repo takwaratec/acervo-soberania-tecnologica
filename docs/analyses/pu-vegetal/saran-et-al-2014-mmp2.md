@@ -14,7 +14,7 @@ volume: "102A"
 numero: 2
 paginas: "324-331"
 doi: "10.1002/jbm.a.34696"
-volume_referencia: "PU-COMP-BIO-R1"
+volume_referencia: "PU-VEGETAL"
 identificador_lote: "A08"
 arquivo_fonte: "A08_Saran_etal_2014_MMP2.pdf"
 sha256_fonte: "f0737dba9a86ca3c75897f3e0d9e67ece173399aa74b7b8a27786be815876cfe"

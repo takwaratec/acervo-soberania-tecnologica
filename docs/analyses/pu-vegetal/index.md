@@ -1,22 +1,26 @@
 ---
 tipo_documental: indice
 estado_documental: em-revisao-documental
-data_revisao: 2026-09-05
+data_revisao: 2026-12-16
 responsavel_curadoria: Fabio Takwara
 ---
 
 # Poliuretano vegetal
 
-Esta gaveta reúne literatura acadêmica e documentação técnica sobre poliuretanos derivados de óleo de mamona, articulando duas frentes complementares de custódia e governança documental:
+Gaveta da frente `PU-VEGETAL` (aberta por ato do soberano de 16/12/2026), que reivindica o poliuretano vegetal de mamona e diz que a frente anterior, PU-COMP-BIO-R1, "é passado": o corpus é reprocessado pela R4 e a frente é renomeada.
 
-1. **Frente PU-COMP-BIO-R1 (Biomateriais e Soberania Tecnológica):** corpus de pesquisa biomédica, histórico-científica, patentária e regulatória centrada nas investigações iniciadas na USP São Carlos sob liderança do Prof. Dr. Gilberto Orivaldo Chierice e suas ramificações em odontologia, ortopedia, cardiologia, cirurgia plástica e tecnologia internacional.
-2. **Frente de Materiais Lignocelulósicos e Construção Civil:** estudos de matrizes, compósitos com fibras vegetais (bambu, bagaço, madeira, casca de mamona), adesivos para painéis particulados/OSB, impermeabilização, documentação técnica de produtos e laudos laboratoriais.
+Esta gaveta reúne literatura acadêmica e documentação técnica sobre poliuretanos derivados de óleo de mamona, em duas vertentes de custódia e governança documental:
+
+1. **Estudo de caso nacional — Chierice, IQSC-USP São Carlos e a linha Kryptonite:** corpus de pesquisa biomédica, histórico-científica, patentária e regulatória centrada nas investigações iniciadas na USP São Carlos sob liderança do Prof. Dr. Gilberto Orivaldo Chierice e suas ramificações em odontologia, ortopedia, cardiologia, cirurgia plástica e tecnologia internacional. O estudo de caso é cabível (ato de 16/12/2026).
+2. **Materiais lignocelulósicos e construção civil:** estudos de matrizes, compósitos com fibras vegetais (bambu, bagaço, madeira, casca de mamona), adesivos para painéis particulados/OSB, impermeabilização, documentação técnica de produtos e laudos laboratoriais.
+
+**Herança e reprocessamento.** O corpus desta gaveta foi produzido pela R1 (PU-COMP-BIO-R1 e a vertente lignocelulósica) e é herdado pela R4, que o reprocessa e incrementa: a custódia no Drive ainda não foi feita; as referências dos artigos já fichados que não estão custodiadas serão buscadas (inclusive na pesquisa externa); re-extração, OCR quando necessário, fichas com citação literal e página, tabelas transcritas, curadoria pelo motor e auditoria interna. Nada homologado.
 
 Os tipos documentais são mantidos rigorosamente separados: teses, dissertações e artigos formam o núcleo de análise científica; relatórios clínicos e séries cirúrgicas representam evidência pré-clínica/clínica proporcional; fichas de produto registram apenas declarações do fabricante; e laudos ou certificados sustentam exclusivamente a amostra ensaiada. A presença ou ausência de DOI não substitui essa classificação.
 
 ---
 
-## 1. Frente PU-COMP-BIO-R1 — Biomateriais e Soberania Tecnológica
+## 1. Frente PU-VEGETAL — Biomateriais e Soberania Tecnológica
 
 ### 1.1. Contabilidade Documental do Corpus Fechado
 
@@ -100,7 +104,17 @@ O artigo de Kamaruddin et al. não estuda poliuretano nem bambu. Permanece nesta
 
 ---
 
-## 3. Limites Documentais e Diretrizes de Leitura
+## 3. Tese autoral — a agenda da espuma expansiva no colmo natural de bambu
+
+Documento da agenda de pesquisa do autor, agora dentro desta gaveta (ato do soberano de 16/12/2026: "a agenda do PU espuma, ela entraria na gaveta do PU vegetal. Isso entraria como uma tese autoral"):
+
+- [Tese autoral — espuma expansiva de PU vegetal dentro do colmo natural de bambu, com feixe de ripas ou taliscas (16/12/2026)](TESE_AUTORAL_ESPUMA_NO_COLMO_20261216.md)
+
+A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a referência mais próxima é [Wei et al. (2022)](wei-et-al-2022-tubos-bambu-espuma-pu.md), que usou tubo reconstituído com epóxi e espuma petroquímica — não colmo natural, não espuma vegetal. É hipótese, não resultado.
+
+---
+
+## 4. Limites Documentais e Diretrizes de Leitura
 
 - **Valores de Fichas Comerciais:** constituem declarações do fabricante enquanto desprovidos de laudo pericial ou ensaio normatizado identificado;
 - **Certificado UL 94:** refere-se exclusivamente à amostra isolada LCP100267 e não se estende a compósitos ou derivados estruturais;

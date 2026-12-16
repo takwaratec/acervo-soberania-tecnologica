@@ -11,7 +11,7 @@ periodico: "Revista Brasileira de Ortopedia"
 volume: 37
 numero: 5
 paginas: "187-194"
-volume_referencia: "PU-COMP-BIO-R1"
+volume_referencia: "PU-VEGETAL"
 identificador_lote: "B08"
 arquivo_fonte: "B08_Ignacio_Mazzer_Barbieri_Chierice_2002_caes.pdf"
 sha256_fonte: "0fa131035317c963903660a75c26e5b2e4c05eb38efe3b235520fefc1db2ec23"

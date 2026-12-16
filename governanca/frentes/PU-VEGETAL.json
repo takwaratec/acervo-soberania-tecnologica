@@ -1,0 +1,25 @@
+{
+ "front": "PU-VEGETAL",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/pu-vegetal/**",
+  "_privado/governanca-operacional/extracoes/pu-vegetal/**"
+ ],
+ "nome_humano": "PU-VEGETAL — poliuretano vegetal de mamona: o estudo de caso nacional (Chierice, IQSC-USP Sao Carlos, Kryptonite) e a agenda da espuma expansiva no bambu",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-16T20:00:00Z",
+ "topico": "Poliuretano vegetal de mamona (oleo de mamona, Chierice, IQSC-USP Sao Carlos; linha Kryptonite — FDA 510(k) K091382, patente US 8,338,498 B2; uso medico; mercado; toxicidade). A gaveta docs/analyses/pu-vegetal (41 arquivos) passa a ser desta frente: o estudo de caso nacional e a AGENDA DE TESE AUTORAL da espuma expansiva de PU vegetal no colmo natural de bambu (com taliscas ou ripas ao longo do comprimento — feixe de ripas com a espuma).",
+ "nota": "Ato do soberano de 16/12/2026: 'Sim, voce vai reivindicar a PU vegetal. Esse PU com bio R1 e passado. Nos vamos reprocessar pela R4 e renomea-la. Acho que o estudo de caso do Chierice e cabivel. E a agenda do PU espuma, ela entraria na gaveta do PU vegetal. Isso entraria como uma tese autoral.' A frente reivindica a gaveta pu-vegetal (que nao tinha dono no ledger: PU-COMP-BIO-R1 nunca foi registrada em frentes_abertas/); a frente PU-COMP-BIO-R1 e declarada passada deixa de nomear a gaveta. HERANCA: o corpus de 41 arquivos e da R1 (PU-COMP-BIO-R1 + frente de materiais lignoceluloses e construcao civil); a R4 reprocessa e incrementa (referencias ainda nao custodiadas, custodia no Drive nao feita, re-extracao, fichas com pagina, OCR quando necessario). Nada homologado.",
+ "origem": "ATO_DO_SOBERANO_20261216_FRENTE_PU-VEGETAL",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "herda_de": [
+  "PU-COMP-BIO-R1"
+ ],
+ "absorve": [
+  "PU-ESPUMA-COLMO",
+  "PU-CHIERICE"
+ ],
+ "pendencia_declarada": "Custodia no Drive, coleta das referencias nao custodiadas e re-extracao pendentes; reprocessamento do corpus da R1 pelo protocolo R4 pendente; a decidir o lugar da agenda da espuma no indice (tese autoral) e do estudo de caso Chierice."
+}
