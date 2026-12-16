@@ -21,6 +21,6 @@ data_revisao: 2026-12-16
 - Resposta à R1: `docs/analyses/soberania-social/auditoria_sol_r1/RESPOSTA_SOL_R1.md`.
 - Estado congelado da R1: `docs/analyses/soberania-social/auditoria_sol_r1/material/`
   (`PUBLICADO_prosa.md` 72.085 B, `97eb4c04…`).
-- Custódia dos 46 PDFs: `gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/`
-  (origem histórica; canônico `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4`),
+- Custódia dos 46 PDFs: `<remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/`
+  (remoto `gdrive-custodia` é origem histórica, não é destino; canônico `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4`),
   sha256 em `auditoria_sol_r1/MANIFESTO_FONTES_SOL.json`.
