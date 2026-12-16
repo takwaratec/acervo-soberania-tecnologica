@@ -18,25 +18,27 @@ Este é o fechamento da porta P2 do roteiro, com o que a fonte aberta alcança e
 
 ## 1. O que o nome "bambu" esconde no produto de mesa
 
-O produto que o comércio vende como bambu em contato com alimento, e que aqui se mede, não é bambu.
-É **resina melamina-formaldeído com pó de bambu**, e o pó entra como carga, não como o conteúdo principal.
+O utensílio que se vende como bambu em contato com alimento tem uma descrição oficial: resina melamina-formaldeído
+com pó de bambu, e o pó entra como carga. É o que a Comissão europeia registra ("bamboo-melamine") e o que a
+ficha do BfR descreve como resina com bambu **como carga**.
 
 O laboratório oficial da Baviera comprou vinte amostras de utensílio anunciado como bambu e mediu o que
-migrava para o alimento. Três das vinte **(15%)** excederam o limite de formaldeído em múltiplo (**333 mg/kg, 266 mg/kg e 191 mg/kg**, contra o limite de **15 mg/kg**), e os três produtos sofreram recall.
+migrava para o alimento. Três das vinte **(15%)** excederam o limite de formaldeído em múltiplo (**333 mg/kg, 266 mg/kg e 191 mg/kg**, contra o limite de **15 mg/kg**), e os três produtos sofreram recall. O ensaio mede a migração, não determina a composição de cada amostra.
 Quatro das vinte **(20%)** excederam o limite de melamina de **2,5 mg/kg**. E o rótulo "100% bambu e
 milho" foi julgado enganoso, porque a peça é de plástico.
 
 O sistema europeu inteiro foi obrigado a agir. O que a Comissão europeia registra na ação coordenada
 "Bamboozling", de um ano, terminada em abril de 2022, com **21 países**: **748 casos** notificados de
-material plástico em contato com alimento com pó de bambu não autorizado, sendo **644** produtos
-achados no mercado e **104** mercadoria rejeitada na fronteira, e **580** dos 644 vendidos pela
-internet. Na amostra que a Comissão cita, café com fibras de bambu feito
+material plástico em contato com alimento com pó de bambu não autorizado, sendo o caso definido na fonte como
+rejeição de fronteira, controle de mercado ou de comércio eletrónico; **644** são produtos achados no
+mercado e **104** mercadoria rejeitada na fronteira, e **580** dos 644 foram vendidos pela internet. Na amostra que a Comissão cita, café com fibras de bambu feito
 na China **migrou melamina 3,5 vezes e formaldeído 25 vezes** acima do limite.
 
 O órgão alemão de avaliação de risco (BfR), em FAQ de julho de 2026, dá o quadro mais fino. Em
 aplicação a quente, **cerca de um terço** dos artigos "bamboo ware" excedeu o limite de liberação de
 melamina e formaldeído, contra **15%** dos utensílios de melamina convencionais, e o maior formaldeído
-do "bamboo ware" foi **60 vezes** o limite.
+do "bamboo ware" foi **60 vezes** o limite. A ficha do BfR diz que os artigos são em geral feitos de resina
+melamina-formaldeído, com o bambu como carga.
 
 ## 2. A base regulatória que se aplica e a que falta
 
@@ -48,18 +50,18 @@ legal para o uso de farinha de bambu como aditivo". O mesmo grupo registra **mai
 de alerta alimentar europeu com formaldeído acima do limite, das quais **mais de 10% acima de dez vezes**
 o limite.
 
-No Brasil, o caminho é outro e está congelado. A ANVISA, em perguntas e respostas de 2020, p. 40 e 41,
+No Brasil, o caminho é outro. A ANVISA, em perguntas e respostas de 2020, p. 40 e 41,
 diz que a **melamina** está na lista positiva da **RDC 56/2012** e que os parâmetros são **limite de
 migração específica de formaldeído de 15 mg/kg** e **de melamina de 2,5 mg/kg**. A RDC 589/2021 mantém
 os limites de migração total e específica e traz 1,4-butanodiolformal com limite expresso como
-formaldeído. Nada disso nomeia o pó de bambu. **O Brasil não tem norma que trate de carga vegetal em plástico de
-contato com alimento, e é essa a lacuna que o produto importado explora, porque ele entra como
-"bambu" e escapa da régua do plástico.**
+formaldeído. A pesquisa aberta **não achou norma brasileira que nomeie a carga vegetal em plástico de contato com alimento**,
+e nada disso nomeia o pó de bambu. Essa ausência é conclusão da pesquisa, não determinação jurídica: o que a
+fonte mostra é que o produto entra classificado como artefato de bambu e que a régua aplicada é a da melamina.
 
-E a China, na ponta, mudou a régua. A norma **GB 18580-2025**, "Materiais de decoração de interiores: limite de emissão de formaldeído de painéis à base de madeira e seus produtos", está **vigente desde
-1º de junho de 2026**, com **E1 (≤ 0,124 mg/m³)** para o painel e **E0 (≤ 0,050 mg/m³)** para o
-produto acabado. Essa foi lida apenas na ficha catalográfica oficial; o texto é pago e **não foi
-adquirido**.
+E a China, na ponta, mudou a régua. A norma chinesa **GB 18580-2025**, "Materiais de decoração de interiores: limite de emissão de formaldeído de
+painéis à base de madeira e seus produtos", está **vigente desde 1º de junho de 2026** (publicada em 30 de maio de
+2025). Dessa norma foi lida somente a ficha catalográfica oficial; os valores de limite **não foram conferidos**,
+porque o texto é pago e **não foi adquirido**. E ela trata de **emissão de painel**, não de migração de utensílio.
 
 ## 3. A ponta chinesa: o que o artigo mediu
 
@@ -68,18 +70,19 @@ Um estudo de fevereiro de 2024, publicado em *Toxics*, comprou em Xangai, entre 
 de trigo. Resultado: **35,90%** do utensílio de bambu excedeu o limite de migração específica de
 melamina da China (**0,2 mg/dm²**); só **2,33%** do de melamina pura excedeu, e **0%** do de palha de
 trigo. A média corrigida de melamina foi **0,17 mg/dm²** no bambu, contra **0,07 mg/dm²** na melamina
-pura. O estudo conclui que o utensílio de bambu é o que mais migra.
+pura. O estudo conclui, para aquela amostra de Xangai e para o analito medido, que o utensílio com bambu foi o que mais migrou de melamina.
 
 ## 4. O que o número do comércio brasileiro faz com isso
 
 O recorte de comércio exterior desta gaveta tem quatro códigos de artigos de mesa e cozinha e de
-louça descartável. Em 2025, o país **importou US$ 18,24 milhões** só nos quatro (louça descartável
+louça descartável. Em 2025, o país **importou US$ 18,24 milhões** nos quatro (louça descartável
 US$ 317.752; outros artigos de mesa e cozinha US$ 10.634.865; tábua de cortar US$ 4.169.571; hashi
 US$ 3.121.510) e **exportou US$ 156.833**. A louça descartável de bambu, o código mais próximo do
 "plástico disfarçado", somou **US$ 317.752** importados e **US$ 11.758** exportados em 2025, e a
 série de 2020 a 2025 multiplicou a importação por cinco, de US$ 60.139 para US$ 317.752, sem que a
 exportação passasse de US$ 12 mil. A base não diz qual importador, nem se o produto é resina com pó de
-bambu ou bambu prensado.
+bambu ou bambu prensado. O recorte é a série de 2020 a 2025 do Comex Stat, filtrada pelo fluxo e pelos quatro
+códigos citados.
 
 ## 5. O que fica como não medido, e por que
 
