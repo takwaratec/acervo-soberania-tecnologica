@@ -103,7 +103,7 @@ Nenhum manifesto de custódia de `PU-VEGETAL` no Drive foi localizado em
 `BAMBU-SCIENCE`, outro corpus). Medido agora:
 
 ```
-rclone lsd gdrive-pessoal-rw:  →  invalid_grant: maybe token expired?
+rclone lsd <remoto-do-drive-pessoal>  →  invalid_grant: maybe token expired?
 ```
 
 `rclone` não alcança o Drive sem reconexão OAuth do soberano (é ato dele, não meu). Até lá,

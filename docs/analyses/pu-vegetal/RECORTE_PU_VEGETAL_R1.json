@@ -790,7 +790,7 @@
   "medeiros-2023 e silvaneto-2026 declaram sha256 de 12 hexadecimais — prefixo, nao chave inteira; conferem com o prefixo do arquivo custodiado",
   "nenhum PDF dos 36 e digitalizado sem camada de texto (minimo mediano 211 chars/pagina, patente US 8,338,498); as 28 paginas sem texto (araujo 5/125, vianna 7/71, silva 2/175, etc.) sao paginas isoladas, provavelmente figuras — OCR so se a figura tiver texto citavel",
   "'paginas_sem_texto' e 'chars_mediana' vieram de get_text() do PyMuPDF sem OCR",
-  "a custodia no Drive nao foi medida: rclone gdrive-pessoal-rw devolve invalid_grant (token expirado) — exige reconexao OAuth do soberano; nenhum manifesto de custodia de PU-VEGETAL no Drive foi localizado",
+  "a custodia no Drive nao foi medida: rclone (remoto do Drive pessoal) devolve invalid_grant (token expirado) — exige reconexao OAuth do soberano; nenhum manifesto de custodia de PU-VEGETAL no Drive foi localizado",
   "as referencias dos artigos que ainda nao estao custodiadas nao foram levantadas nesta medicao"
  ]
 }
