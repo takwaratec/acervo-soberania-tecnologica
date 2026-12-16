@@ -20,7 +20,7 @@ Gaveta da frente POVOS-INDIGENAS. Objeto declarado: a distância entre o discurs
 
 ## Corpus custodiado e fichas do lote MTCC R38
 
-Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`: 25 documentos custodiados em `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/`, 25 selos conferidos.
+Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`: 25 documentos custodiados em `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/`, 25 selos conferidos. SELO_LOTE: 376 ACEITA, 30.420 REVISAR, 11.629 EXCLUÍDA.
 
 - `ficha-01-ibge-censo2022-indigenas-liv102018.md` — 01-ibge-censo2022-indigenas-liv102018.pdf, 197 p., 7525 blocos, 2758 âncoras
 - `ficha-02-ibge-etnias-linguas-2025-liv102252.md` — 02-ibge-etnias-linguas-2025-liv102252.pdf, 18 p., 1035 blocos, 86 âncoras
