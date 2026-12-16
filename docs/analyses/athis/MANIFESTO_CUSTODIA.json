@@ -17,17 +17,51 @@
  "peca": {
   "markdown": {
    "arquivo": "docs/analyses/athis/estado-da-arte.md",
-   "bytes": 42541,
-   "sha256": "db8ae957fd290be6fc13ebfe4a9d1ae0f4366294e499be0d49ee791ffffcb6e0"
+   "bytes": 53829,
+   "sha256": "863f6c61cce29aab9920c741f74a425b101ade75d6c3f3b16c65ebe988474a2c"
   },
   "pdf": {
    "arquivo": "estado-da-arte.pdf",
-   "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97",
-   "bytes": 79370,
+   "sha256": "ec8280b3a664936376da4191fdb036f355bcb3bf2a64c86b7de3527d6ff33aae",
+   "bytes": 87395,
    "caminho_no_drive": "TakwaraTec_Acervo/00_CUSTODIA_R4/his-athis-gaveta-r4-20261210/peca/estado-da-arte.pdf",
    "drive_id": "1BJzkWvM_2gYA8eB9llHCGUq7qF3Aj6Fk",
-   "nota": "PDF nao entra no repositorio porque o check de governanca recusa PDF rastreado. Ele mora na custodia, ao lado dos 116 binarios, e o texto-fonte fica versionado em markdown."
-  }
+   "nota": "edicao de fechamento da segunda leitura, com os dez itens acatados",
+   "paginas": 15,
+   "data": "2026-12-14"
+  },
+  "edicoes_anteriores": [
+   {
+    "data": "2026-12-10",
+    "bytes": 79370,
+    "sha256": "f7fa663796e60edc555b5e578815bda036c94212e18c0b8abe169433d164fa97",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-13",
+    "bytes": 86378,
+    "sha256": "8b8cb9664698ae0af7da8efb432a61a964af16e4eba6908a2098c5e9b4ae6a29",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 87354,
+    "sha256": "7893bda91554e19f",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 87403,
+    "sha256": "e89c996d2839d5c5023d624a7069a8c774fc37389cb78b616d42e76234d12d0b",
+    "estado": "substituida"
+   },
+   {
+    "data": "2026-12-14",
+    "bytes": 87483,
+    "sha256": "a5582f8ed0414e7c",
+    "estado": "substituida"
+   }
+  ]
  },
  "fora_da_custodia_por_decisao": [
   {
@@ -231,11 +265,12 @@
    "sha256_do_provedor_prefixo": "4522b01a1a8b916c"
   },
   {
-   "arquivo": "49534ecde9dc__joyce-santos-2009.pdf",
+   "arquivo": "49534ecde9dc__rodrigues-cidadania-habitacao-social.pdf",
    "sha256": "49534ecde9dcfe40d39a42c2e4c898e478af9c06004e6701797b2e6e84eeeb84",
    "bytes": 500708,
    "drive_id": "1v3-nZGvSH6yF4tjPaqsMyR1uYdeAwLVW",
-   "sha256_do_provedor_prefixo": "49534ecde9dcfe40"
+   "sha256_do_provedor_prefixo": "49534ecde9dcfe40",
+   "nome_anterior": "49534ecde9dc__joyce-santos-2009.pdf"
   },
   {
    "arquivo": "4a013c2a30b2__otoni-villa-2024-resiliencia-ampliabilidade.pdf",
@@ -392,18 +427,20 @@
    "sha256_do_provedor_prefixo": "734d48297c8f3ee8"
   },
   {
-   "arquivo": "74f118ace175__oliveira-villa-2024-covid-his.pdf",
+   "arquivo": "74f118ace175__pesquisa-satisfacao-mcmv.pdf",
    "sha256": "74f118ace1751405b39892758bd8fca839c3c49d6f44109fa33eeb361021a6a1",
    "bytes": 9818816,
    "drive_id": "1O7Fl1W4Q3yC4RzJ6_XbBmpjRN8knOq14",
-   "sha256_do_provedor_prefixo": "74f118ace1751405"
+   "sha256_do_provedor_prefixo": "74f118ace1751405",
+   "nome_anterior": "74f118ace175__oliveira-villa-2024-covid-his.pdf"
   },
   {
-   "arquivo": "77da74ba5d44__simoes-leder-2024-assentamento-seriado.pdf",
+   "arquivo": "77da74ba5d44__bergan-2005-casa-saudavel.pdf",
    "sha256": "77da74ba5d4452201757a01ae6e4f528f975947ba0186a019062018d3db2b071",
    "bytes": 2592123,
    "drive_id": "1zmlbtfSfbWXsJ2M4XJprQaFtouQKtjPz",
-   "sha256_do_provedor_prefixo": "77da74ba5d445220"
+   "sha256_do_provedor_prefixo": "77da74ba5d445220",
+   "nome_anterior": "77da74ba5d44__simoes-leder-2024-assentamento-seriado.pdf"
   },
   {
    "arquivo": "784043db97c5__06_Rolnik_etal2015_MCMV_RMSP_Campinas_CadMetropole_SciELO.pdf",
@@ -616,11 +653,12 @@
    "sha256_do_provedor_prefixo": "bb3e0cb7d36c69e7"
   },
   {
-   "arquivo": "bbd77d29be31__pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf",
+   "arquivo": "bbd77d29be31__couto-2012-geoprocessamento-bens-patrimoniais.pdf",
    "sha256": "bbd77d29be31f2716de4047428be82d1775aead188528d53af102c2ba0c5a76b",
    "bytes": 11016169,
    "drive_id": "10yFn8sWRpNjLjuML37ml9X7Z29FtddN9",
-   "sha256_do_provedor_prefixo": "bbd77d29be31f271"
+   "sha256_do_provedor_prefixo": "bbd77d29be31f271",
+   "nome_anterior": "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf"
   },
   {
    "arquivo": "bc5b8db0ecc4__05_SciELO_Funcao_Social_Propriedade_HIS.pdf",
@@ -826,11 +864,12 @@
    "sha256_do_provedor_prefixo": "f7498e714e1e9146"
   },
   {
-   "arquivo": "f99f7cf5d5f1__barros-monteiro-2022-jane-jacobs.pdf",
+   "arquivo": "f99f7cf5d5f1__silva-junior-2023-novos-cariris-velhos.pdf",
    "sha256": "f99f7cf5d5f1de4311891b561785629aa6628368ae26072c4da5451a86f0e1b7",
    "bytes": 2214465,
    "drive_id": "19ofjXvWfwjG5inUS8iht7bgnX1deYdCt",
-   "sha256_do_provedor_prefixo": "f99f7cf5d5f1de43"
+   "sha256_do_provedor_prefixo": "f99f7cf5d5f1de43",
+   "nome_anterior": "f99f7cf5d5f1__barros-monteiro-2022-jane-jacobs.pdf"
   },
   {
    "arquivo": "f9ab56cd5d0e__falcao-2020-assistencia-tecnica.pdf",
@@ -855,17 +894,54 @@
   }
  ],
  "reconciliacao": {
-  "texto_cita": 53,
   "objetos_custodiados": 116,
-  "nomes_distintos": 111,
-  "mesmo_trabalho_em_arquivos_diferentes": {
-   "barros-monteiro-2022-jane-jacobs.pdf": 2,
-   "joyce-santos-2009.pdf": 2,
-   "oliveira-villa-2024-covid-his.pdf": 2,
-   "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf": 2,
-   "simoes-leder-2024-assentamento-seriado.pdf": 2
-  },
-  "leitura": "53 e o que o texto usa. 116 e o lote conferido inteiro, um objeto por sha256. 111 e quantos nomes de trabalho o lote cobre, porque cinco trabalhos estao custodiados em duas edicoes. Conferir a gaveta inteira e citar parte e o procedimento, nao erro de contagem.",
-  "nota": "governanca/athis/NOTA_DE_CUSTODIA.md explica os tres numeros para leitor externo."
+  "nomes_distintos": 116,
+  "mesmo_trabalho_em_arquivos_diferentes": {},
+  "leitura": "27 e o numero de referencias distintas do texto, sendo 26 trabalhos e a Lei 11.888 de 2008. 116 e o lote conferido inteiro. Depois do saneamento de 13/12/2026 os 116 objetos tem 116 nomes distintos, porque os cinco pares de nome repetido eram arquivos mal nomeados e nao edicoes da mesma obra. Nome distinto nao prova obra distinta, e essa conferencia nao foi feita objeto por objeto.",
+  "nota": "governanca/athis/NOTA_DE_CUSTODIA.md explica os tres numeros para leitor externo.",
+  "referencias_no_texto": 27,
+  "trabalhos_citados": 26,
+  "fontes_normativas_citadas": 1,
+  "nota_de_campo_legado": "o campo texto_cita, que declarava 23, foi removido em 2026-12-14. Ele media a versao anterior do texto e contradizia referencias_no_texto"
+ },
+ "identidades_corrigidas": {
+  "quando": "2026-12-13",
+  "o_que_era": "cinco objetos da gaveta carregavam, no nome do arquivo, titulo que nao era o do documento, por copia de nome entre arquivos do mesmo lote",
+  "como_foi_conferido": "folha de rosto de cada arquivo, lida no binario",
+  "correcoes": [
+   {
+    "sha256_prefixo": "77da74ba5d44",
+    "nome_anterior": "simoes-leder-2024-assentamento-seriado.pdf",
+    "nome_atual": "bergan-2005-casa-saudavel.pdf",
+    "identidade": "Kurt Bergan, Casa saudavel: um estudo sobre os sentidos da moradia, dissertacao de mestrado, UFRJ, 2005"
+   },
+   {
+    "sha256_prefixo": "49534ecde9dc",
+    "nome_anterior": "joyce-santos-2009.pdf",
+    "nome_atual": "rodrigues-cidadania-habitacao-social.pdf",
+    "identidade": "Rute Imanishi Rodrigues, Cidadania e a habitacao social"
+   },
+   {
+    "sha256_prefixo": "74f118ace175",
+    "nome_anterior": "oliveira-villa-2024-covid-his.pdf",
+    "nome_atual": "pesquisa-satisfacao-mcmv.pdf",
+    "identidade": "Pesquisa de satisfacao dos beneficiarios do Programa Minha Casa Minha Vida"
+   },
+   {
+    "sha256_prefixo": "f99f7cf5d5f1",
+    "nome_anterior": "barros-monteiro-2022-jane-jacobs.pdf",
+    "nome_atual": "silva-junior-2023-novos-cariris-velhos.pdf",
+    "identidade": "Joao Batista Mendes da Silva Junior, Novos Cariris Velhos, especializacao, IFPB, 2023"
+   },
+   {
+    "sha256_prefixo": "bbd77d29be31",
+    "nome_anterior": "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.pdf",
+    "nome_atual": "couto-2012-geoprocessamento-bens-patrimoniais.pdf",
+    "identidade": "Ricardo Arendt Stiebler Couto, O uso de ferramentas de geoprocessamento para o gerenciamento de bens patrimoniais e prediais, dissertacao de mestrado, FAU USP, 2012"
+   }
+  ],
+  "o_que_nao_muda": "os bytes e o sha256 de cada objeto. Renomear nao altera conteudo, e a custodia segue conferindo pelo hash",
+  "obra_correta_de_cada_par": "em cada um dos cinco nomes havia dois arquivos e apenas um era o trabalho anunciado. O outro e fonte distinta, preservada e agora identificada",
+  "nota_de_erro_da_propria_correcao": "A primeira versao desta correcao manteve a expressao sol nascente, que vinha do nome errado do arquivo. O parecer do Teco pegou. A folha de rosto nao menciona Sol Nascente, e o nome foi refeito. Corrigir um nome herdando o erro do nome anterior foi o erro desta rodada"
  }
 }

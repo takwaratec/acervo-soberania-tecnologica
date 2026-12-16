@@ -1,29 +1,37 @@
 ---
 tipo_documental: documento-institucional
 estado_documental: em-revisao-documental
-titulo: "Nota de custódia — os três números do lote"
+titulo: "Nota de custódia — os números do lote"
 gaveta: his-athis
-data_revisao: 2026-12-12
+data_revisao: 2026-12-14
 responsavel_curadoria: HIS-ATHIS
 declaracao_ia: texto produzido com assistência de inteligência artificial, sob curadoria e responsabilidade do autor
 ---
 
-# NOTA_DE_CUSTODIA — os três números do lote
+# NOTA_DE_CUSTODIA — os números do lote
 
-Esta nota existe para fechar uma pendência que o merge da PR 259 deixou declarada em commit, e ela responde a uma pergunta só. O texto diz 53, a PR diz 116, o manifesto lista 116. O que é cada um.
+Esta nota responde a uma pergunta só, e ela já apareceu em três versões erradas. Quantas obras o texto cita, quantos objetos a gaveta guarda e quantos nomes a custódia entrega. Os números abaixo foram medidos nesta edição, depois do saneamento dos nomes, e substituem os anteriores. A edição lida pela auditoria em 13 de dezembro tinha cento e quarenta e sete grupos e cento e quarenta e oito ocorrências. Esta tem cento e cinquenta e cento e cinquenta e uma, porque três chamadas foram acrescentadas nas correções.
 
-## Os três números, com o que cada um mede
+## O que o texto cita
 
-**53 é o que o texto cita.** São as obras que o estado da arte usa como fonte de afirmação. O número é do autor do texto e não descreve o lote.
+O texto publicado faz vinte e sete referências distintas, sendo vinte e seis trabalhos e uma fonte legal, a Lei 11.888 de 2008. Elas aparecem em cento e cinquenta grupos de citação entre parênteses e em cento e cinquenta e uma ocorrências autor-ano, porque uma das chamadas reúne dois trabalhos no mesmo parêntese. O texto tem dezesseis seções de segundo nível.
 
-**116 é o que está custodiado.** São os binários distintos do eixo que estavam na árvore de trabalho e subiram para o destino canônico, um por `sha256`. Esse número é maior que 53 porque a gaveta foi conferida inteira e o texto usa parte dela. Conferir inteiro e citar parte é o procedimento, não um erro de contagem.
+## O que a gaveta guarda
 
-**111 é o que a custódia entrega em nome de obra.** Dos 116 objetos, 111 nomes de arquivo são distintos. Cinco estão custodiados duas vezes, com `sha256` diferentes, porque são edições ou digitalizações diferentes do mesmo trabalho, e o nome repetido é o nome do trabalho e não do arquivo. A duplicação está preservada de propósito, porque descartar uma edição é decisão de curadoria, não efeito colateral de sincronização.
+Cento e dezesseis objetos binários, um por `sha256`, no destino canônico. O número é maior que as referências porque a gaveta foi conferida inteira e o texto usa parte dela. Conferir inteiro e citar parte é o procedimento, não erro de contagem.
 
-## A relação entre eles, em uma frase
+## O que a custódia entrega em nome
 
-O texto cita 53 das 116 obras custodiadas, e as 116 incluem cinco pares que são o mesmo trabalho em arquivos diferentes, o que dá 111 nomes distintos.
+Cento e dezesseis nomes distintos, um por objeto. Até o saneamento de 13 de dezembro de 2026 havia cento e onze, porque cinco nomes apareciam em dois arquivos cada.
+
+## O saneamento, e o que ele não prova
+
+Cinco desses pares não eram duas edições do mesmo trabalho. Em cada um, um dos arquivos carregava o nome do outro, e a folha de rosto dizia outra obra. Os binários foram preservados, com os mesmos bytes e o mesmo `sha256`, e receberam o nome que a folha de rosto sustenta. O registro de cada correção, com nome anterior e nome atual, está no bloco `identidades_corrigidas` do manifesto de custódia.
+
+Os objetos corrigidos são a dissertação de Kurt Bergan sobre o Conjunto Pedro I, de 2005, o texto de Rute Imanishi Rodrigues sobre cidadania e habitação social, a pesquisa de satisfação dos beneficiários do programa federal, a monografia de João Batista Mendes da Silva Júnior sobre os Cariris Velhos, de 2023, e a dissertação de Ricardo Arendt Stiebler Couto sobre ferramentas de geoprocessamento para o gerenciamento de bens patrimoniais e prediais, de 2012.
+
+Nome distinto não é obra distinta. Que os cento e dezesseis objetos tenham agora cento e dezesseis nomes confirma que os nomes de arquivo deixaram de se repetir, e nada além disso. Não prova que sejam cento e dezesseis trabalhos bibliográficos diferentes, porque dois arquivos podem ter nomes distintos para a mesma obra, e essa conferência não foi feita objeto por objeto.
 
 ## O que esta nota não faz
 
-Ela não diz que as 116 foram lidas. Não foram. Ela não diz que as 53 citadas têm ficha pronta no repositório, porque sete não têm, e isso está declarado no pedido de auditoria. Ela apenas declara a aritmética, para que nenhum leitor externo precise deduzi-la.
+Ela não diz que os 116 foram lidos. Não foram. Ela não diz que as obras citadas têm ficha pronta no repositório, porque parte tem ficha em outra gaveta e parte não tem. Ela declara a aritmética, para que nenhum leitor externo precise deduzi-la.

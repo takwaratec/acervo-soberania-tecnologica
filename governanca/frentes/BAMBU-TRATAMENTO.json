@@ -78,10 +78,85 @@
   ],
   "no_drive": {
    "lote": "TakwaraTec_Acervo/00_CUSTODIA_R4/tratamentos-bambu",
-   "objetos": 52,
-   "bytes": 159554584,
-   "sha_conferido_por": "BAMBU-TRATAMENTO_20261212",
-   "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
+   "objetos": 77,
+   "bytes": 165385478,
+   "sha_conferido_por": "SOL_20261214 (medicao independente; 77/61/16 aceitos no acatamento v13)",
+   "nota": "77 objetos, 61 PDFs e 16 arquivos de outros formatos, 165.385.478 bytes — contagem medida pelo auditor em 14/12/2026 e aceita no acatamento (o instrumento v12 dizia 62/15, corrigido no v13). Dois objetos novos desta rodada (Diretiva 2004/42/CE, 143.716 B, sha b1710937; Diretiva 2008/79/CE, 24.340 B, sha fedd80a1) estao custodiados LOCALMENTE em _privado/governanca-operacional/custodia-web/20261214-sol-v12-correcoes/ com upload ao Drive: credencial OAuth expirada (invalid_grant).",
+   "emenda_20261213": {
+    "o_que": "custodia das fontes abertas citadas no APENDICE_CADEIA_E_RISCO_20261213",
+    "objetos_novos": 6,
+    "nomes": [
+     "2024_REGISTRO_DE_BUSCA_20261213.json",
+     "2025_csb-2011-final-report-2008-08-I-WV.pdf",
+     "2026_g1-20261124-tucuma-ero-brasil.txt",
+     "2027_smi-chile-2025-el-soldado-60-anos.txt",
+     "2028_niosh-idlh-1994-mic-cdc-archive.txt",
+     "2029_atsdr-mmg-mic-wwwn.txt"
+    ],
+    "manifesto_de_emenda": [
+     "MANIFESTO_EMENDA_20261213.json",
+     "MANIFESTO_EMENDA_2_20261213.json"
+    ],
+    "round_trip": "6/6 sha256 conferidos apos baixar de volta (2 rodadas)",
+    "divergencia_aberta": "o valor anterior declarava 52 objetos e a pasta tinha 53 PDFs antes desta emenda; a diferenca de um objeto nao foi reconciliada",
+    "nota_de_via": "NIOSH aberto por archive.cdc.gov (URL original redireciona) e ATSDR por wwwn.cdc.gov; ambas sao via oficial, nao espelho de terceiro"
+   },
+   "valores_anteriores": [
+    {
+     "objetos": 52,
+     "bytes": 159554584,
+     "sha_conferido_por": "BAMBU-TRATAMENTO_20261212",
+     "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
+    }
+   ],
+   "emenda_20261214": {
+    "o_que": "escopo regulatorio do acabamento e cadeia de tres produtos concorrentes, para o APENDICE_ACABAMENTOS_20261214",
+    "objetos_novos": 10,
+    "nomes": [
+     "2028_leil5441-2026-planalto.html",
+     "2029_lei11762-2008-planalto.html",
+     "2030_dec9315-2018-planalto.html",
+     "2031_cfr16-1303-1-ecfr-govinfo.html",
+     "2032_osmocolor-ibama-0186-20210201.pdf",
+     "2033_osmocolor-fispq-rev02-20221207.pdf",
+     "2034_cetol-classic-balance-fds-br-20240712.pdf",
+     "2035_cetol-classic-fds-ar-akzonobel-argentina.pdf",
+     "2036_sayermar-sb2328-ficha-tecnica-2023.pdf",
+     "2037_sikaflex-221-ficha-tecnica-br.pdf"
+    ],
+    "round_trip": "10/10 sha256 conferidos apos baixar de volta",
+    "nao_custodiados": {
+     "NBR-11702": "catalogo ABNT pago",
+     "EUR-Lex 2004/42/CE": "site nao respondeu a extracao nesta rodada"
+    },
+    "registro_de_busca": "REGISTRO_DE_BUSCA_20261214.json (local, na pasta de custodia)"
+   },
+   "emenda_20261214_camada3": {
+    "o_que": "quem fabrica o IPBC e quem detem a patente, para o CAMADA3_CAMADA4_IPBC_20261214",
+    "objetos_novos": 5,
+    "nomes": [
+     "2038_anvisa-monografia-i23-ipbc.pdf",
+     "2039_be-spc-tp08-ipbc-20231003.pdf",
+     "2040_boe-doue-l-2026-80747.html",
+     "2041_us3923870-patente-ipbc.html",
+     "2042_troy-ipbc-troyguard-ip99.html"
+    ],
+    "round_trip": "5/5 sha256 conferidos apos baixar de volta",
+    "nao_custodiados": {
+     "SPC ECHA PT8": "bloqueio anti-bot no binario; a mesma informacao esta no SPC belga custodiado",
+     "parecer ECHA/BPC/459/2025": "nao obtido"
+    }
+   },
+   "pdfs": 61,
+   "outros_formatos": 16,
+   "emenda_20261214_sol_v12": {
+    "o_que": "correcoes do parecer SOL (R2-01 a R2-08, residuo F08, contagem de custodia, Diretiva 2004/42/CE)",
+    "objetos_locais": [
+     "diretiva-2004-42-ce-doue-l143-2004.pdf",
+     "diretiva-2008-79-ce-boe.html"
+    ],
+    "upload_drive": "PENDENTE — invalid_grant na credencial rclone do Drive"
+   }
   },
   "duplicata_declarada": {
    "objeto": "Liese 1986",
@@ -116,6 +191,11 @@
     "nota": "52 PDFs, um por ficha que declara pacote_fonte_privado; sha conferido contra a ficha antes de subir e baixado de volta depois (52/52). Manifesto e MANIFESTO_SHA256.txt na propria pasta."
    },
    "motivo": "o lote anterior era parcial (7 objetos) e a divisao era por data de coleta, nao por assunto; o soberano determinou pasta unica da frente, e a custodia consolidada tem 52 objetos"
+  },
+  {
+   "data": "2026-12-14",
+   "o_que": "composicao da pasta no Drive reconciliada como 52 + 6 + 4 + 10 = 72, com o 53o PDF fisico declarado como o relatorio do CSB da emenda de 13/12",
+   "fonte": "parecer do Sol de 14/12, secao 1, e listagem independente refeita aqui"
   }
  ],
  "particao_em_gavetas": {
