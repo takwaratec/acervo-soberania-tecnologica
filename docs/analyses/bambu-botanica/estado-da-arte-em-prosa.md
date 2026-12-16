@@ -19,11 +19,11 @@ declaracao_ia: "produção assistida por inteligência artificial; referências 
 > está começando a ler sobre a planta e precisa saber o que é o bambu antes de discuti-lo. A **Parte II** é um
 > glossário, para consulta. A **Parte III** é a bibliografia em ABNT.
 >
-> Sobre as citações, uma declaração que vale para todo o texto. Uma parte das fontes foi lida por inteiro, e
-> a frase leva autor, ano e página. Outra parte é conhecida pelo resumo e pelos metadados registrados em
-> Crossref ou no IPNI, sem o texto integral, e a frase diz isso em voz alta, porque inventar página é o modo
-> de errar mais fácil nesta gaveta. O leitor que quiser escolher entre as duas camadas de prova tem, em cada
-> afirmação, a marca de qual delas está sussurrando.
+> Sobre as citações, uma declaração que vale para todo o texto. **Nenhum** dos 23 itens da bibliografia teve o
+> texto integral lido nesta rodada, e a página não é afirmada em nenhuma citação: a frase leva autor e ano. O
+> registro que cada obra tem é o metadado do Crossref, do IPNI ou de outra base, e o texto diz isso em voz alta,
+> porque inventar página é o modo de errar mais fácil nesta gaveta. A distinção entre uma coisa e outra está
+> marcada em cada entrada da Parte III.
 
 # PARTE I. O que a literatura diz sobre a planta e o nome
 
@@ -55,7 +55,7 @@ filogenia do clado resolvida por Ma et al. (2014). **Olyreae** são os bambus he
 espécies (Clark et al. 2015), quase todos nas Américas, que vivem no sub-bosque de florestas tropicais, não
 têm colmo lignificado e quebram a ideia de que bambu é sempre cana dura.
 
-Aqui vem o cuidado que a leitura apressada perde. As contagens por tribo são as de Clark et al. (2015), e
+Há um cuidado que a conta rápida perde. As contagens por tribo são as de Clark et al. (2015), e
 somam 1.482 espécies, não as 1.698 de Soreng et al. (2022). A diferença de 216 é de fonte e de ano, e as
 duas bases não se somam nem se corrigem uma pela outra. O leitor que fizer a conta e estranhar já viu o erro.
 
@@ -91,7 +91,8 @@ do sul do país, com nós ventricosos, e leem o achado como apoio à hipótese d
 asiáticos. Srivastava et al. (2013), da *Rev. Palaeobot. Palynol.* 197: 253–265, descrevem os bambus
 fósseis mais antigos da China, do Mioceno médio de Yunnan. E o *Chimonobambusa manipurensis* de 2025, na
 *Rev. Palaeobot. Palynol.* 338: 105347, é o primeiro fóssil de bambu espinhoso da Ásia, do Pleistoceno
-tardio de Manipur.
+tardio de Manipur; a autoria do nome não estava declarada na fonte consultada, e a gaveta a registra como
+anônima, sem inventar autor.
 
 Essas quatro obras são, nesta gaveta, citação por referência, e não por página. O integral de Srivastava
 (2019) e o de Bhatia (2025) estão atrás de verificação anti-bot e não foram lidos; o que se registrou dos
@@ -161,7 +162,7 @@ Esenbeck (1835) e Otto Kuntze (1891) fizeram combinações no gênero *Guadua*, 
 
 A flora neotropical tem Ximena Londoño de la Pava, que descreveu as variedades *Guadua angustifolia* var.
 *bicolor* (1989, *Rev. Acad. Colomb. Cienc.* 17(65): 379-381) e var. *nigra* (1998, com Clark, *Novon* 8:
-408-424); é referência mundial em *Guadua*, e o epíteto de uma espécie nova publicada em 2026, *Guadua
+408-424); é estudiosa de *Guadua* e o epíteto de uma espécie nova publicada em 2026, *Guadua
 londonoae*, de Afonso et al., no *Kew Bulletin*, a homenageia. O campo tem Lynn G. Clark, da Iowa State
 University, com a classificação filogenética dos bambus e o capítulo *Bamboo Taxonomy and Habitat* de 2015,
 como síntese de referência; tem Tarciso S. Filgueiras, com a flora dos bambus nativos do Brasil e o rastreio
@@ -175,8 +176,8 @@ Kellogg, de 2015, na sistemática das gramíneas.
 
 ## O que este corpus fecha, e o que ele não fecha
 
-Chega o momento em que a contribuição do texto deixa de ser o que ele reúne e passa a ser o que ele revela
-como ausente, e aqui a ausência é grande e precisa ser dita com precisão. As obras que esta gaveta registra
+A contribuição de um estado da arte está tanto no que ele reúne quanto no que ele revela como ausente, e a
+ausência aqui é grande. As obras que esta gaveta registra
 são, na maioria, citação por referência, e o texto é conhecido pelo resumo, pelos metadados ou pela cifra de
 página que outra fonte publicou, e não pelo integral lido nesta rodada. Isso vale para Kunth (1822),
 Humboldt e Bonpland (1806), Londoño (1989), Srivastava et al. (2019), Bhatia et al. (2025) e Filgueiras e
@@ -209,13 +210,13 @@ e os metadados. Bhatia et al. (2025), na *iScience* 28, art. 112455, traz o colm
 Índia. E Filgueiras e Santos-Gonçalves (2015), na *Heringeriana* 1: 35–41, traz os 34 nomes tupi.
 
 O leitor que quiser uma página exata dessas seis obras não a encontrará aqui, e isso é uma declaração, não uma
-falha escondida. O que a gaveta oferece é a identificação exata de cada obra, o volume, o fascículo, a página
-onde a obra começa, o DOI quando existe, e o que cada uma sustenta. Quem for conferir a página terá o endereço
+falha escondida. O que a gaveta oferece é a identificação exata de cada obra, o volume, o fascículo, a faixa de páginas que a
+outra fonte registra, o DOI quando existe, e o que cada uma sustenta; não é a página consultada, que não houve. Quem for conferir a página terá o endereço
 para procurá-la; quem não for, terá a segurança de que uma página foi pedida e não inventada.
 
 ## O que se pode afirmar, e o que não se pode
 
-Chega o fecho, e ele se escreve do mesmo modo que o resto, separando o que a evidência autoriza do que não.
+O fecho se escreve do mesmo modo que o resto, separando o que a evidência autoriza do que não.
 
 Autoriza afirmar que o bambu é uma gramínea, e não uma árvore, e que é a terceira maior subfamília de
 Poaceae, com 1.698 espécies em 136 gêneros na classificação de Soreng et al. (2022). Autoriza afirmar que a
@@ -269,7 +270,9 @@ genéticos. A filogenia da tribo Bambuseae foi resolvida por Ma et al. (2014).
 classificação, porque cada base aceita e sinonimiza gêneros em momentos diferentes.
 
 **Basiônimo.** O nome original de uma espécie, no gênero em que foi descrita antes de ir para outro gênero.
-*Bambusa guadua* é nome substituído de *Guadua angustifolia*.
+Quando o gênero muda, o epíteto se mantém e o autor da descrição original passa a ser citado entre parênteses.
+Nesta gaveta, *Bambusa guadua* é nome substituído de *Guadua angustifolia*, e não basiônimo, porque foi o nome
+que a espécie tinha antes de a combinação em *Guadua* ser feita.
 
 **Syn. Pl. Aequin.** Abreviatura de *Synopsis Plantarum Aequinoctialium*, a obra de Kunth de 1822 em que
 *Guadua angustifolia* foi descrita pela primeira vez.
@@ -354,7 +357,11 @@ WILF, P. Eocene "Chusquea" fossil from Patagonia is a conifer, not a bamboo. **P
 
 ## Lacunas de referência declaradas
 
-As obras abaixo estão citadas no corpo e não foram lidas por inteiro nesta rodada. A entrada existe para que o leitor saiba onde procurar; a página não é afirmada aqui.
+**Nenhum** dos 23 itens da bibliografia desta gaveta teve o texto integral lido nesta rodada, e o leitor que
+precisa de página tem de buscá-la na obra. A entrada existe para que ele saiba onde procurar. Toda entrada
+que traz [metadado de Crossref] (ou simplesmente [metadado]) foi citada pelo registro bibliográfico, sem o
+corpo do texto; as que dizem "integral não lido" até suprir o que a entrada nomeia. As seis obras abaixo são
+as que a peça do nome sustenta, e por isso recebem linha própria.
 
 - **Kunth (1822)**, *Syn. Pl. Aequin.* 1: 253: obra antiga digitalizada na Biodiversity Heritage Library, não custodiada; a referência veio de IPNI e POWO.
 - **Humboldt e Bonpland (1806)**, *Pl. Aequinoct.* 1: 68: mesma condição.
