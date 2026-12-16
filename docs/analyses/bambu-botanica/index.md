@@ -49,7 +49,7 @@ Abertura de 16 de dezembro de 2026, conferida em IPNI e em Plants of the World O
 2. Humboldt e Bonpland (1806) — *Plantae Aequinoctiales*, a base de *Bambusa guadua*.
 3. Londoño (1989, 1998) — as variedades de *Guadua angustifolia*.
 4. Os estudiosos do bambu — quem descreveu os gêneros americanos e asiáticos, e a biografia curta de cada um.
-5. Floração e ciclo: a literatura já custodiada (Carvalho et al. 2013) e a que falta (Daly e Smith e Nelson, citados nas notas do MQTF sem metadados completos; a identificação bibliográfica deles está pendente).
+5. Floração e ciclo: a literatura já custodiada (Carvalho et al. 2013, PLoS ONE 8(1): e54852) e a que falta: Smith e Nelson (2011, *J. Trop. Ecol.* 27: 59-64, DOI 10.1017/S026646741000057X), McMichael et al. (2013, *J. Biogeogr.* 40: 299-309, DOI 10.1111/jbi.12002) e Griscom, Daly e Ashton (2007, *J. Torrey Bot. Soc.* 134: 108-125, DOI 10.3159/1095-5674(2007)134[108:FORSIL]2.0.CO;2). O Daly de 2007 que as notas do MQTF citam não se deixou identificar em Crossref; fica em aberto.
 6. As fichas de Sonaira Silva e a do Quiosque do Coco entram por link, não como cópia.
 
 ## Pendências declaradas
