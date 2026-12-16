@@ -63,6 +63,11 @@ O espelho **`governanca/frentes/CUPULAS-GEODESICAS.json`** está defasado e é c
 
 **Isso não é corrigido aqui**: é escrito pelo dono do espelho. Fica registrado para a REGENCIA.
 
+**Resolvido no mesmo dia:** a REGENCIA sincronizou o espelho com `r4-claims@067802127` (acervo#337, merge
+em 16/12/2026) e criou o bloco `medicao_20261216` no registro vivo — 20 fichas (17 homologadas,
+3 em revisão), 167 unidades (162 PASS, 5 REVISAR), 25 objetos de custódia. As frases de 02/12 e 06/12
+ficaram no arquivo, datadas, como registro do que era então.
+
 ## Firmes, e verificados à parte
 
 - **O nome é Geranium.** Texto (`17-…edicao-de-leitura.md`) tem duas ocorrências "Sítio Geranium"; o HTML
