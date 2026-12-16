@@ -19,4 +19,4 @@ no texto) e, um nível acima, `BRIEF_SOL_R1.md`, `MANIFESTO_AUDITORIA_SOL_R1.jso
 `MANIFESTO_FONTES_SOL.json` e `MANIFESTO_SHA256.txt`.
 
 Os 46 PDFs das fontes vivem em custódia privada no Drive, referenciados pelos manifestos:
-`gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/`.
+`<remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/` (remoto `gdrive-custodia` — origem histórica, não é destino; o destino canônico é `gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4`).

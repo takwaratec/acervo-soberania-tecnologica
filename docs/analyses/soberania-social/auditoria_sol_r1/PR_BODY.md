@@ -46,7 +46,7 @@ As seis frases da tese, no `BRIEF_SOL_R1.md`:
 
 ## O que esta rodada não prova — declarado no manifesto
 
-- os 46 PDFs das fontes vivem em custódia privada (`gdrive-custodia:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/`),
+- os 46 PDFs das fontes vivem em custódia privada (`<remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/`),
   com sha256 no `MANIFESTO_FONTES_SOL.json`; não viajam no repositório;
 - as fichas têm âncora, trecho e página, não o PDF integral;
 - cinco dos 46 PDFs do Drive não estão no índice de 41 obras (Arinos 1937, Oswald 1928, Lahontan 1704,
