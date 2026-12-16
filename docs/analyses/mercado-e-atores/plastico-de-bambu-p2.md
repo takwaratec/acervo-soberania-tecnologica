@@ -55,8 +55,9 @@ diz que a **melamina** está na lista positiva da **RDC 56/2012** e que os parâ
 migração específica de formaldeído de 15 mg/kg** e **de melamina de 2,5 mg/kg**. A RDC 589/2021 mantém
 os limites de migração total e específica e traz 1,4-butanodiolformal com limite expresso como
 formaldeído. A pesquisa aberta **não achou norma brasileira que nomeie a carga vegetal em plástico de contato com alimento**,
-e nada disso nomeia o pó de bambu. Essa ausência é conclusão da pesquisa, não determinação jurídica: o que a
-fonte mostra é que o produto entra classificado como artefato de bambu e que a régua aplicada é a da melamina.
+e nada disso nomeia o pó de bambu. Essa ausência é conclusão da pesquisa aberta, não determinação jurídica: nenhuma das fontes
+custodiadas nomeia a carga vegetal, e a Anvisa responde por substâncias da resina, formaldeído e
+melamina, que são as duas coisas medidas neste material.
 
 E a China, na ponta, mudou a régua. A norma chinesa **GB 18580-2025**, "Materiais de decoração de interiores: limite de emissão de formaldeído de
 painéis à base de madeira e seus produtos", está **vigente desde 1º de junho de 2026** (publicada em 30 de maio de
@@ -79,7 +80,7 @@ louça descartável. Em 2025, o país **importou US$ 18,24 milhões** nos quatro
 US$ 317.752; outros artigos de mesa e cozinha US$ 10.634.865; tábua de cortar US$ 4.169.571; hashi
 US$ 3.121.510) e **exportou US$ 156.833**. A louça descartável de bambu, o código mais próximo do
 "plástico disfarçado", somou **US$ 317.752** importados e **US$ 11.758** exportados em 2025, e a
-série de 2020 a 2025 multiplicou a importação por cinco, de US$ 60.139 para US$ 317.752, sem que a
+série de 2020 a 2025 multiplicou a importação por cerca de 5,3 vezes, de US$ 60.139 para US$ 317.752, sem que a
 exportação passasse de US$ 12 mil. A base não diz qual importador, nem se o produto é resina com pó de
 bambu ou bambu prensado. O recorte é a série de 2020 a 2025 do Comex Stat, filtrada pelo fluxo e pelos quatro
 códigos citados.
@@ -95,7 +96,7 @@ códigos citados.
   cada um**: isso exigiria cruzar o Comex Stat com **ficha técnica de cada importado**, que não é
   pública.
 - **Norma brasileira para carga vegetal em plástico de contato com alimento**: a pesquisa aberta não
-  achou norma, e isso é achado, porque o Brasil aplica a régua da melamina, não a do bambu.
+  achou norma, e isso é achado, porque a Anvisa, nas fontes custodiadas, responde por formaldeído e melamina, não por carga vegetal.
 - **Exposição ocupacional**: nenhuma medição brasileira em laminação de bambu foi encontrada.
 
 **Nada foi comprado.** As normas ABNT pagas (NBR 16828-1, NBR 17043, NBR 10004-1 e -2) e a norma
