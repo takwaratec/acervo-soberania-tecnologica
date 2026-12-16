@@ -9,7 +9,7 @@ responsavel_curadoria: Fabio Takwara
 
 Gaveta da frente `TRATAMENTOS-NATURAIS` (aberta por ato do soberano de 16/12/2026). Reúne a pesquisa de
 preservação **sem biocida de risco** e a agenda que dela sai. Complementar à gaveta
-[bambu-tratamento](../bambu-tratamento/index.md) (que mede o que o mercado usa e o risco) e à
+[bambu-tratamento](../bambu-tratamento/README.md) (que mede o que o mercado usa e o risco) e à
 [bambu-tratamento-sustentavel](../bambu-tratamento-sustentavel/README.md) (pirolenhoso, vinagre pirolisado, bi-óleo).
 
 ## Documentos
