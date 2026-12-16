@@ -1,0 +1,18 @@
+{
+ "front": "PU-ESPUMA-COLMO",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/pu-espuma-colmo/**",
+  "_privado/governanca-operacional/extracoes/pu-espuma-colmo/**"
+ ],
+ "nome_humano": "PU-ESPUMA-COLMO — espuma expansiva de PU vegetal no colmo natural de bambu, com ripas ou taliscas ao longo do comprimento",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-16T18:00:00Z",
+ "topico": "Preenchimento interno do colmo natural de bambu com espuma expansiva de PU vegetal (linha MAMONEX/IMPERVEG), incluindo taliscas ou ripas inteiras ao longo do comprimento (feixe de ripas com espuma). Hipotese de agendamento de pesquisa: aumenta a resistencia do colmo.",
+ "nota": "Aberta por ato do soberano de 16/12/2026 (audio): 'essas que precisam estar registradas, nao so como semente, elas precisam ja constar do Klein e figurar como frentes abertas com material em curadoria pela R4'. A hipotese e a lacuna L5 do mapa-de-lacunas da gaveta pu-vegetal; referencia mais proxima: Wei et al. (2022), tubos de laminas de bambu com epoxi e espuma petroquimica (nao colmo natural, nao espuma vegetal). Gaveta nova docs/analyses/pu-espuma-colmo/**; a gaveta pu-vegetal nao e emendada (PU-COMP-BIO-R1).",
+ "origem": "ATO_DO_SOBERANO_20261216_FRENTE_PU-ESPUMA-COLMO",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "pendencia_declarada": "Custodia (Drive) e busca externa nao feitas; semente da frente na gaveta."
+}
