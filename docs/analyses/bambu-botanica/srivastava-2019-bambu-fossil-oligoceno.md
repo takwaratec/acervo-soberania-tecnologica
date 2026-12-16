@@ -24,7 +24,7 @@ Duas novas espécies de colmos fossilizados, *Bambusiculmus tirapensis* e *Bambu
 
 ## A idade e o que confunde
 
-O título diz "Oligo–Plioceno" porque cobre o intervalo inteiro das quatro espécies juntas. Os colmos são do **Oligoceno tardio**, que a imprensa situa entre cerca de 25 e 28 milhões de anos. Folhas são mais novas, do Mioceno tardio ao Plioceno. Quando se cita a idade, é preciso dizer de qual órgão se fala.
+O título diz "Oligo–Plioceno" porque cobre o intervalo inteiro das quatro espécies juntas. Os colmos são do **Oligoceno tardio**. O intervalo de 25 a 28 milhões de anos vem da cobertura de imprensa (The Hindu, 2019), não do texto do artigo, e esta ficha não o confirma página por página; portanto fica como número de imprensa, não como dado do artigo. Folhas são mais novas, do Mioceno tardio ao Plioceno. Quando se cita a idade, é preciso dizer de qual órgão se fala.
 
 ## Correção de leitura comum
 
