@@ -3,7 +3,9 @@
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
   "docs/analyses/soberania-social",
-  "_privado/governanca-operacional/extracoes/soberania-social"
+  "_privado/governanca-operacional/extracoes/soberania-social",
+  "docs/analyses/fundamentos/**",
+  "registros/auditoria_teco/**"
  ],
  "nome_humano": "Soberania Social — desigualdade, território e política pública",
  "aberta_por": "FABIO_SOBERANO",
@@ -44,5 +46,25 @@
   "docs/analyses/bambu-estrutural",
   "docs/analyses/pu-vegetal",
   "docs/analyses/boro"
+ ],
+ "emendas": [
+  {
+   "emenda": "SOBERANIA-SOCIAL absorve docs/analyses/fundamentos/** e registros/auditoria_teco/** (ato do soberano, 2026-12-17)",
+   "antes": [
+    "docs/analyses/soberania-social",
+    "_privado/governanca-operacional/extracoes/soberania-social"
+   ],
+   "depois": [
+    "docs/analyses/soberania-social",
+    "_privado/governanca-operacional/extracoes/soberania-social",
+    "docs/analyses/fundamentos/**",
+    "registros/auditoria_teco/**"
+   ],
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-17",
+   "motivo": "A frente SOBERANIA-SOCIAL custodia o Freire publicado (ficha em docs/analyses/fundamentos) e mantem os pareceres da auditoria em registros/auditoria_teco; sem a emenda o gate A9 dava NAO_MEDIDO porque o espelho era ampliado sem emenda no ledger.",
+   "ato": "Sim, vamos fazer a emenda e a soberania social absorve fundamentos. Prossiga.",
+   "nao_autoriza": "nada alem dos caminhos declarados; docs/analyses/fundamentos/* pertence a gaveta fundamentos que passa a ser absorvida por esta frente; mkdocs.yml segue de EDITORIAL."
+  }
  ]
 }
