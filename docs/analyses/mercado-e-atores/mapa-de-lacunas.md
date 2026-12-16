@@ -26,6 +26,7 @@ frente: MERCADO-E-ATORES
 | se a Bambucelulose (Limoeiro-PE) opera | nome de CNPJ sem fonte de operação | Junta Comercial de PE | consulta cadastral |
 | importador de bambu identificado | a base pública do Comex **não traz importador** | Receita Federal (dados protegidos) | não obtenível por via pública |
 | quanto do bambu entra sob NCM de madeira ou plástico | **bambu não tem código próprio** | MDIC, por revisão de NCM | proposição de desdobramento de NCM — ato de política |
+| carga vegetal em plástico de contato com alimento (pó de bambu em resina melamina-formaldeído) | `plastico-de-bambu-p2.md` fecha a P2 pelo que a fonte aberta alcança; o tratamento na ponta chinesa e o destino do resíduo seguem sem fonte brasileira | Anvisa e MAPA | ato que leve a carga vegetal à lista positiva da RDC 56/2012 |
 
 ## As duas lacunas que mais pesam na decisão
 
