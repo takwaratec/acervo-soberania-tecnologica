@@ -28,7 +28,7 @@ O título diz "Oligo–Plioceno" porque cobre o intervalo inteiro das quatro esp
 
 ## Correção de leitura comum
 
-O artigo **não é publicado na Índia**. O fóssil é indiano (assamense), a equipe é indiana e chinesa (Birbal Sahni Institute e instituto parceiro), e o periódico é holandês, da Elsevier. Quem lê "artigo indiano" pode estar pensando no periódico, não no material.
+O artigo **não é publicado na Índia**. O fóssil é indiano (assamense), a equipe é indiana e chinesa (Birbal Sahni Institute e instituto parceiro), e o periódico é da Elsevier (editora neerlandesa; a nacionalidade do periódico é inferência minha, não afirmação do artigo). Quem lê "artigo indiano" pode estar pensando no periódico, não no material.
 
 ## Limites da ficha
 
