@@ -1,0 +1,41 @@
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+titulo: "Decodificando a judicialização das terras indígenas (QCA, 2026)"
+data_revisao: 2026-12-16
+responsavel_curadoria: Fabio F. Resck
+gaveta: povos-indigenas
+frente: POVOS-INDIGENAS
+publico_alvo: "quem pesquisa demarcação, violência e condições de vida dos povos indígenas no Brasil"
+escopo: "artigo de periódico (SciELO) sobre judicialização das terras indígenas"
+licenca: "CC BY 4.0"
+doi: sem-doi-registrado
+fonte_primaria: "Decodificando a judicialização das terras indígenas (QCA, 2026) — 27 p., PDF custodiado no lote LOTE-MTCC-POVOS-INDIGENAS-20261216-R1"
+pacote_privado: "mtcc-povos-indigenas-20261216"
+motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-20261216-R1)"
+selo_documento: "SELO_25-judicializacao-qca-2026-scielo.pdf.json"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
+---
+
+# Decodificando a judicialização das terras indígenas (QCA, 2026)
+
+## O que a fonte é
+
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1` como `25-judicializacao-qca-2026-scielo.pdf`: **27 páginas**, 507643 bytes, sha256 `8655f9c2de2cf12cdfc06f307a7c5d78c563f3d7cede7e472a4f304a6c516534`, sem DOI registrado. É um artigo de periódico (SciELO) sobre judicialização das terras indígenas.
+
+## O que a fonte sustenta
+
+- O medido no lote: **387 blocos** no crivo, **217 âncoras de corpo** (corpo 217, fragmento 130, legenda 8, nao_analisavel 30, numeracao 2).
+- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
+
+## Limites declarados
+
+- A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
+- Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
+- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem.
+
+## Registro do motor (MTCC R38)
+
+Lote `LOTE-MTCC-POVOS-INDIGENAS-20261216-R1`, documento `25-judicializacao-qca-2026-scielo.pdf`, 27 páginas, 387 blocos, 217 âncoras de corpo. Unidades: **16 ACEITA**, 133 REVISAR, 68 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_25-judicializacao-qca-2026-scielo.pdf.json` (delivery_id `f14ab6ae032dbd240774c5cd60d9da53b5431e3691f62fbd76d41508f4465cfb`).
+
+Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-20261216/fontes/25-judicializacao-qca-2026-scielo/original.pdf`; sha256 do PDF `8655f9c2de2cf12cdfc06f307a7c5d78c563f3d7cede7e472a4f304a6c516534`.
