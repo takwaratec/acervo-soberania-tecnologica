@@ -10,7 +10,7 @@ responsavel_curadoria: Fabio F. Resck
 publico_alvo: "quem quer saber o que é a planta, de onde veio, como se chama e para que serve"
 escopo: "botânica e história do bambu: lugar em Poaceae, número de espécies, a menor e a maior, origem e fósseis, os usos, os nomes nas línguas e os estudiosos"
 declaracao_ia: "produção assistida por inteligência artificial; referências conferidas em Crossref, IPNI e POWO em 16 de dezembro de 2026"
-referencias: 34
+referencias: 39
 ---
 
 # O bambu, a gramínea que virou metal
@@ -39,9 +39,9 @@ O fóssil mudou a pergunta sobre onde o bambu nasceu. Antes se dizia que ele vei
 
 As idades não coincidem. O relógio molecular estima o início da linhagem do bambu no Eoceno, com a coroa de Bambusoideae por volta de 54 milhões de anos e estimativas anteriores de 38 a 43 milhões (Gallaher et al., 2022; Zhou et al., 2026); a separação entre bambus asiáticos e sul-americanos, pela quebra de Gondwana, foi colocada entre 125 e 100 milhões de anos por Stapleton et al. (2009). O fóssil mais antigo já confirmado, o do Assam, é do Oligoceno tardio: Srivastava et al. (2019) o datam nos sedimentos da Tikak Parbat e Bhatia et al. (2026) situam a idade em 24 a 23 milhões de anos, o fim do período. Não é de hoje que a data de origem do bambu se discute; é de hoje que ela se discute com o fóssil indiano na mão.
 
-O aviso de método vale para quem procurar fóssil: em 2020 a *PhytoKeys* mostrou que o "fóssil de *Chusquea*" do Eoceno da Patagônia, tido como o mais antigo bambu, é uma conífera (Wilf, 2020). Fóssil de bambu não se aceita pelo título; precisa do argumento anatômico.
+Um aviso para quem procurar fóssil: em 2020 a *PhytoKeys* mostrou que o "fóssil de *Chusquea*" do Eoceno da Patagônia, tido como o mais antigo bambu, é uma conífera (Wilf, 2020). Fóssil de bambu não se aceita pelo título; precisa do argumento anatômico.
 
-## Para que serve: primeiro a Ásia, depois o resto
+## Para que serve: primeiro na Ásia, depois no resto do mundo
 
 O bambu foi usado primeiro onde é abundante: na Ásia. Na China, o entrelaçado de bambu é atestado no sítio de Hemudu, com material de cerca de 7.000 anos, e a construção com bambu vem da mesma profundidade histórica (UNESCO, 2024). Da Ásia saíram também os três grandes usos que a literatura registra hoje: construção, alimentação e celulose.
 
@@ -61,7 +61,7 @@ A palavra que o português usa é de raiz indiana. A mesma raiz aparece no malai
 
 Cada língua diz sua relação com a planta.
 
-Em vietnamita, o bambu é **tre**. A planta é tão presente que o termo virou imagem de **amigo**: o escritor Thép Mới, no ensaio *Cây tre Việt Nam*, de 1955, chamou o bambu de "irmão do povo vietnamita", e desde então o *tre* é o modelo de fidelidade e de resistência da cultura do país. Em tailandês, o bambu é **phai** (ไม้ไผ่); fora dos dicionários, *phai* é também apelido masculino e nome comum de gente, e a planta aparece em provérbios e canções com o sentido de coisa que se curva sem quebrar. Em chinês é **zhú**; em japonês, **take**; em malaio e indonésio, **buluh**; em filipino, **kawayan**; em birmanês, **mong**.
+Em vietnamita, o bambu é **tre**. A planta é tão presente que o termo virou imagem de **amigo**: o escritor Thép Mới, no ensaio *Cây tre Việt Nam*, de 1955, chamou o bambu de "irmão do povo vietnamita" (Thép Mới, 1955), e desde então o *tre* é o modelo de fidelidade e de resistência da cultura do país. Em tailandês, o bambu é **phai** (ไม้ไผ่), palavra que serve também de apelido masculino no país (thai-language.com, 2026). Em chinês é **zhú**; em japonês, **take**; em malaio e indonésio, **buluh**; em filipino, **kawayan**; em birmanês, **mong**.
 
 Em tupi-guarani há dois nomes para o bambu nativo. **Taquara** (grafia Tupi-Guarani *takwahra*, dos dicionários antigos *takûara*) quer dizer **pau oco**, a haste furada. **Taboca** é a haste furada o tronco oco, e é o nome que a língua consultada aplica à cana brava, ao bambu nativo; a versão coletada por Buarque de Holanda (1987, p. 657) registra *taboca* como "haste furada, o tronco oco". A distinção é fina: *taquara* é a planta viva com o colmo oco; *taboca* é a haste, e é o nome que segue em uso em sertão e em topônimo. Filgueiras e Santos-Gonçalves (2015) rastreiam 34 nomes populares de origem tupi-guarani dados aos bambus nativos do Brasil.
 
@@ -71,11 +71,11 @@ Em português do Brasil, o nome importado é *bambu*; os nomes indígenas são *
 
 O começo é europeu. Humboldt e Bonpland, na viagem às Américas de 1799 a 1804, descreveram em 1806 a *Bambusa guadua*, no *Plantae Aequinoctiales* 1: 68, pl. 20, e Humboldt a registrou em prosa na *Narrativa pessoal*: "Nada iguala a elegância desta gramínea arborescente" (Humboldt e Bonpland, 1806; Humboldt, 1814–1829, cap. 1.6). Em 1822, Carl Sigismund Kunth (1788–1850), no *Synopsis Plantarum Aequinoctialium* 1: 253, separou o gênero *Guadua* do gênero asiático *Bambusa* e descreveu **Guadua angustifolia**. É o nome que a literatura agronômica usa; no Brasil, onde a espécie foi introduzida, é o bambu gigante do Sudeste e do Sul.
 
-A **Ximena Londoño de la Pava**, agrônoma colombiana, é a pesquisadora que descreveu as variedades da planta — *Guadua angustifolia* var. *bicolor*, em 1989, e var. *nigra*, com Lynn Clark, em 1998 — e é coautora sistemática do gênero. Em 2026, uma espécie nova do Amazonas, **Guadua londonoae** Afonso, P.L.Viana & L.G.Clark, no *Kew Bulletin*, foi nomeada em homenagem a ela (Afonso et al., 2026). A Colômbia tem uma das escolas de bambu mais antigas da América: o curso de *Guadua angustifolia* da Universidade Tecnológica de Pereira, um dos raros diplomados do gênero em cátedra universitária, e o México, o outro polo, tem o seu trabalho de bambu consolidado na *Sociedad Mexicana del Bambú* e na coleção nacional de bambus nativos do Instituto de Ecología (INECOL). O campo se completa com Lynn G. Clark, da Iowa State University, que assinou a classificação filogenética dos bambus; Tarciso S. Filgueiras, com a flora dos bambus nativos do Brasil e o rastreio dos nomes tupi; e Gaurav Srivastava, do Birbal Sahni Institute, em Lucknow, no lado dos fósseis da Índia.
+A **Ximena Londoño de la Pava**, agrônoma colombiana, é a pesquisadora que descreveu as variedades da planta — *Guadua angustifolia* var. *bicolor*, em 1989, e var. *nigra*, com Lynn Clark, em 1998 — e é coautora sistemática do gênero. Em 2026, uma espécie nova da Bacia Amazônica, **Guadua londonoae** Afonso, P.L.Viana & L.G.Clark, no *Kew Bulletin*, foi nomeada em homenagem a ela (Afonso et al., 2026). A Colômbia tem uma das escolas de bambu mais antigas da América: o curso de *Guadua angustifolia* da Universidade Tecnológica de Pereira, um dos raros diplomados do gênero em cátedra universitária, e o México, o outro polo, tem o seu trabalho de bambu consolidado na *Sociedad Mexicana del Bambú* e na coleção nacional de bambus nativos do Instituto de Ecología (INECOL). O campo se completa com Lynn G. Clark, da Iowa State University, que assinou a classificação filogenética dos bambus; Tarciso S. Filgueiras, com a flora dos bambus nativos do Brasil e o rastreio dos nomes tupi; e Gaurav Srivastava, do Birbal Sahni Institute, em Lucknow, no lado dos fósseis da Índia.
 
-A classificação que organiza este texto é a de Robert J. Soreng e coautores, de 2022; a de Triplett e Clark (2009, 2010), sobre a monofilia dos bambus lenhosos; o *The Bamboos of the World*, de D. Ohrnberger, de 1999, como catálogo; e E. A. Kellogg, de 2015, na sistemática das gramíneas.
+A classificação que organiza este texto é a de Robert J. Soreng e coautores, de 2022; a de Triplett e Clark (2010), sobre a filogenia dos bambus temperados; o *The Bamboos of the World*, de D. Ohrnberger, de 1999, como catálogo; e E. A. Kellogg, de 2015, na sistemática das gramíneas.
 
-## O que se pode afirmar, e o que não
+## O que a evidência sustenta, e o que não
 
 Autoriza afirmar que o bambu é uma gramínea e não uma árvore; que é a terceira maior subfamília de Poaceae, com 1.698 espécies em 136 gêneros na classificação de Soreng et al. (2022); que vai do menor bambu conhecido, *Raddiella vanessiae*, com 1 a 2 centímetros, ao maior, *Dendrocalamus sinicus*, com dezenas de metros; que é nativo de todos os continentes menos a Antártida e a Europa; que o registro fóssil da Ásia começa no Oligoceno tardio do Assam, pelos autores do artigo; e que os nomes *taquara* e *taboca*, em tupi, dizem *pau oco*.
 
@@ -83,7 +83,7 @@ Não autoriza afirmar que o bambu nasceu na Ásia. O fóssil indiano aponta a or
 
 A tese que este conjunto sustenta é mais estreita do que parece: **o bambu é uma gramínea de classificação conhecida, de nome mapeado e de história fóssil em revisão.** Classificação e distribuição estão fechadas; a etimologia está indicada; a origem geográfica ainda se discute.
 
-# PARTE II. Glossário
+# Glossário
 
 **Poaceae.** A família das gramíneas, à qual pertencem o arroz, o milho, a cana e o bambu. Nome antigo Gramineae. Tem 11.783 espécies em 789 gêneros na classificação de Soreng et al. (2022).
 
@@ -123,39 +123,44 @@ A tese que este conjunto sustenta é mais estreita do que parece: **o bambu é u
 
 **ABNT NBR 6023.** Norma brasileira de referência bibliográfica.
 
-# PARTE III. Bibliografia
+# Bibliografia
 
 1\. AFONSO, E. A. L.; CLARK, L. G.; MANSANO, V. F. et al. *Guadua londonoae* (Poaceae, Bambusoideae), a new bamboo species from the Amazon Basin with remarkably large foliage leaf auricles. **Kew Bulletin**, v. 81, n. 4, 2026. DOI 10.1007/s12225-026-10376-2.
 2\. BAHRU, T.; MULATU, Y.; KIDANE, B. A review on bamboo resource in the African region: a call for special focus and action. **International Journal of Forestry Research**, v. 2021, art. 8835673, 2021. DOI 10.1155/2021/8835673.
-3\. BHATIA, H.; ADHIKARI, P.; VERMA, P. et al. Early Miocene ventricose bamboo from south Asia with implications for evolutionary ecology and biogeography. **iScience**, v. 28, art. 112455, 2025a. DOI 10.1016/j.isci.2025.112455.
+3\. BAMBOO PHYLOGENY GROUP. An updated tribal and subtribal classification of the bamboos (Poaceae: Bambusoideae). IX World Bamboo Congress, 2012. Apresentado por Lynn Clark.
 4\. BHATIA, H.; KUMARI, P.; SINGH, N. H.; SRIVASTAVA, G. Earliest thorny bamboo from Pleistocene of Asia characterizing spinescence and paleoclimatic adaptations in bamboos. **Review of Palaeobotany and Palynology**, v. 338, art. 105347, 2025b. DOI 10.1016/j.revpalbo.2025.105347.
 5\. BHATIA, H.; SRIVASTAVA, G.; MEHROTRA, R. C. From fossil floras to modern diversity: deep-time history of familiar plants in India. **Geophytology**, v. 56, especial, p. 109–128, 2026.
-6\. BUARQUE DE HOLANDA, A. **Dicionário tupi-guarani-português**. São Paulo: Companhia Editora Nacional, 1987.
-7\. CANAVAN, S.; RICHARDSON, D. M.; VISSER, V. et al. The global distribution of bamboos: assessing correlates of introduction and invasion. **AoB Plants**, art. plw078, 2016. DOI 10.1093/aobpla/plw078.
-8\. CHIA, L. C.; SUN, J. L. *Dendrocalamus sinicus* L.C.Chia & J.L.Sun. **Journal of Bamboo Research**, v. 1, n. 1, p. 10, 1982.
-9\. CHONGTHAM, N.; BISHT, M. S. Bamboo as food and medicine. In: **Bamboo Shoot**. 2020. DOI 10.1201/9781003032939-2.
-10\. CLARK, L. G. Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. **Plant Diversity**, v. 45, p. 123–124, 2023. DOI 10.1016/j.pld.2023.02.002.
-11\. CLARK, L. G.; LONDOÑO, X.; RUIZ-SANCHEZ, E. Bamboo taxonomy and habitat. In: **Bamboo**. Tropical Forestry. Springer, 2015. p. 1–30. DOI 10.1007/978-3-319-14133-6_1.
-12\. FILGUEIRAS, T. S.; SANTOS-GONÇALVES, A. P. Tupi-guarani: fonte de informações sobre bambus nativos do Brasil. **Heringeriana**, v. 1, p. 35–41, 2015. DOI 10.17648/heringeriana.v1i1.115.
-13\. GALLAHER, T. J.; PETERSON, P. M.; SORENG, R. J. et al. Grasses through space and time: an overview of the biogeographical and macroevolutionary history of Poaceae. **Journal of Systematics and Evolution**, v. 60, n. 3, p. 522–569, 2022. DOI 10.1111/jse.12857.
-14\. GRIN-GLOBAL, USDA. Poaceae, subfamília Bambusoideae, 139 gêneros aceitos. Base atualizada em 27 abr. 2023.
-15\. HUMBOLDT, A. von; BONPLAND, A. **Plantae Aequinoctiales**, t. 1, p. 68, pl. 20, 1806.
+6\. BHATIA, H.; ADHIKARI, P.; VERMA, P. et al. Early Miocene ventricose bamboo from south Asia with implications for evolutionary ecology and biogeography. **iScience**, v. 28, art. 112455, 2025a. DOI 10.1016/j.isci.2025.112455.
+7\. BUARQUE DE HOLANDA, A. **Dicionário tupi-guarani-português**. São Paulo: Companhia Editora Nacional, 1987.
+8\. CANAVAN, S.; RICHARDSON, D. M.; VISSER, V. et al. The global distribution of bamboos: assessing correlates of introduction and invasion. **AoB Plants**, art. plw078, 2016. DOI 10.1093/aobpla/plw078.
+9\. CHIA, L. C.; SUN, J. L. *Dendrocalamus sinicus* L.C.Chia & J.L.Sun. **Journal of Bamboo Research**, v. 1, n. 1, p. 10, 1982.
+10\. CHONGTHAM, N.; BISHT, M. S. Bamboo as food and medicine. In: **Bamboo Shoot**. 2020. DOI 10.1201/9781003032939-2.
+11\. CLARK, L. G. Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. **Plant Diversity**, v. 45, p. 123–124, 2023. DOI 10.1016/j.pld.2023.02.002.
+12\. CLARK, L. G.; LONDOÑO, X.; RUIZ-SANCHEZ, E. Bamboo taxonomy and habitat. In: **Bamboo**. Tropical Forestry. Springer, 2015. p. 1–30. DOI 10.1007/978-3-319-14133-6_1.
+13\. FILGUEIRAS, T. S.; SANTOS-GONÇALVES, A. P. Tupi-guarani: fonte de informações sobre bambus nativos do Brasil. **Heringeriana**, v. 1, p. 35–41, 2015. DOI 10.17648/heringeriana.v1i1.115.
+14\. GALLAHER, T. J.; PETERSON, P. M.; SORENG, R. J. et al. Grasses through space and time: an overview of the biogeographical and macroevolutionary history of Poaceae. **Journal of Systematics and Evolution**, v. 60, n. 3, p. 522–569, 2022. DOI 10.1111/jse.12857.
+15\. GRIN-GLOBAL, USDA. Poaceae, subfamília Bambusoideae, 139 gêneros aceitos. Base atualizada em 27 abr. 2023.
 16\. HUMBOLDT, A. von. **Personal narrative of travels to the equinoctial regions of the New Continent, during the years 1799–1804**. Transl. Helen Maria Williams. London: Longman et al., 1814–1829. v. 1, cap. 1.6.
-17\. INNES, J.; DAI, Y. Future uses of bamboo. **Advances in Bamboo Science**, v. 6, art. 100103, 2024. DOI 10.1016/j.bamboo.2024.100103.
-18\. JUDZIEWICZ, E. J.; SEPSENWOL, S. The world's smallest bamboo: *Raddiella vanessiae* (Poaceae: Bambusoideae: Olyreae), a new species from French Guiana. **Journal of the Botanical Research Institute of Texas**, v. 1, n. 1, p. 1–7, 2007.
-19\. KUNTH, C. S. **Synopsis Plantarum Aequinoctialium**, t. 1, p. 253, 1822.
-20\. LONDOÑO, X. Una nueva variedad de *Guadua angustifolia* Kunth de Colombia. **Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales**, v. 17, n. 65, p. 379–381, 1989. DOI 10.18257/raccefyn.17(65).1989.3741.
-21\. LONDOÑO, X.; CLARK, L. G. Eight new taxa and two new reports of Bambuseae (Poaceae: Bambusoideae) from Colombia. **Novon**, v. 8, p. 408–424, 1998. DOI 10.2307/3391866.
-22\. MA, P.-F. et al. Chloroplast phylogenomic analyses resolve deep-level relationships of an intractable bamboo tribe. **Systematic Biology**, v. 63, p. 933–950, 2014. DOI 10.1093/sysbio/syu054.
-23\. MA, T.; MO, W.; LV, B. et al. A review of the nutritional composition, storage challenges, processing technology and widespread use of bamboo shoots. **Foods**, v. 13, n. 22, art. 3539, 2024. DOI 10.3390/foods13223539.
-24\. MADHUSHAN; BUDDIKA; BANDARA et al. Uses of bamboo for sustainable construction: a structural and durability perspective. **Sustainability**, v. 15, n. 14, art. 11137, 2023. DOI 10.3390/su15141137.
-25\. NEES VON ESENBECK, C. G. **Agrostologia Brasiliensis**, 1829. DOI 10.5962/bhl.title.15660.
-26\. OHRNBERGER, D. **The bamboos of the world**. Elsevier, 1999. DOI 10.1016/b978-044450020-5/50001-0.
-27\. SORENG, R. J.; PETERSON, P. M.; ZULOAGA, F. O. et al. A worldwide phylogenetic classification of the Poaceae (Gramineae) III: an update. **Journal of Systematics and Evolution**, v. 60, n. 3, p. 476–521, 2022. DOI 10.1111/jse.12847.
-28\. SRIVASTAVA, G.; SU, T.; MEHROTRA, R. C. et al. Bamboo fossils from Oligo–Pliocene sediments of northeast India with implications on their evolutionary ecology and biogeography in Asia. **Review of Palaeobotany and Palynology**, v. 262, p. 17–27, 2019. DOI 10.1016/j.revpalbo.2018.12.002.
-29\. SRIVASTAVA, G. et al. The earliest fossil bamboos of China (middle Miocene, Yunnan). **Review of Palaeobotany and Palynology**, v. 197, p. 253–265, 2013. DOI 10.1016/j.revpalbo.2013.06.004.
-30\. STAPLETON, C. M. A.; NÍ CHONGHAILE, G.; HODKINSON, T. R. Molecular phylogeny of Asian woody bamboos: review for the Flora of China. **Bamboo Science and Culture**, v. 22, n. 1, p. 5–25, 2009.
-31\. UNESCO. China's bamboo-related intangible cultural heritage and innovation in bamboo weaving. Paris: UNESCO, 2024.
-32\. WILF, P. Eocene "Chusquea" fossil from Patagonia is a conifer, not a bamboo. **PhytoKeys**, v. 139, p. 77–89, 2020. DOI 10.3897/phytokeys.139.48717.
-33\. ZHANG, Y.; WU, L.; LI, Y. et al. Bamboo shoot and its food applications in last decade: an undervalued edible resource from forest to feed future people. **Trends in Food Science & Technology**, v. 146, art. 104399, 2024. DOI 10.1016/j.tifs.2024.104399.
-34\. ZHOU, M.-Y.; LIU, J.-X.; GUO, C. et al. Bamboo: a key lineage to our understanding of phylogenetics and evolution of the grass family. **Plant Diversity**, v. 48, n. 6, p. 1097–1115, 2026. DOI 10.1016/j.pld.2026.08.001.
+17\. HUMBOLDT, A. von; BONPLAND, A. **Plantae Aequinoctiales**, t. 1, p. 68, pl. 20, 1806.
+18\. INNES, J.; DAI, Y. Future uses of bamboo. **Advances in Bamboo Science**, v. 6, art. 100103, 2024. DOI 10.1016/j.bamboo.2024.100103.
+19\. JUDZIEWICZ, E. J.; SEPSENWOL, S. The world's smallest bamboo: *Raddiella vanessiae* (Poaceae: Bambusoideae: Olyreae), a new species from French Guiana. **Journal of the Botanical Research Institute of Texas**, v. 1, n. 1, p. 1–7, 2007.
+20\. KELLOGG, E. A. Flowering plants, monocots: Poaceae. In: **The Families and Genera of Vascular Plants**. Springer, 2015.
+21\. KUNTH, C. S. **Synopsis Plantarum Aequinoctialium**, t. 1, p. 253, 1822.
+22\. LONDOÑO, X.; CLARK, L. G. Eight new taxa and two new reports of Bambuseae (Poaceae: Bambusoideae) from Colombia. **Novon**, v. 8, p. 408–424, 1998. DOI 10.2307/3391866.
+23\. LONDOÑO, X. Una nueva variedad de *Guadua angustifolia* Kunth de Colombia. **Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales**, v. 17, n. 65, p. 379–381, 1989. DOI 10.18257/raccefyn.17(65).1989.3741.
+24\. MA, T.; MO, W.; LV, B. et al. A review of the nutritional composition, storage challenges, processing technology and widespread use of bamboo shoots. **Foods**, v. 13, n. 22, art. 3539, 2024. DOI 10.3390/foods13223539.
+25\. MA, P.-F. et al. Chloroplast phylogenomic analyses resolve deep-level relationships of an intractable bamboo tribe. **Systematic Biology**, v. 63, p. 933–950, 2014. DOI 10.1093/sysbio/syu054.
+26\. MADHUSHAN; BUDDIKA; BANDARA et al. Uses of bamboo for sustainable construction: a structural and durability perspective. **Sustainability**, v. 15, n. 14, art. 11137, 2023. DOI 10.3390/su15141137.
+27\. NEES VON ESENBECK, C. G. **Agrostologia Brasiliensis**, 1829. DOI 10.5962/bhl.title.15660.
+28\. OHRNBERGER, D. **The bamboos of the world**. Elsevier, 1999. DOI 10.1016/b978-044450020-5/50001-0.
+29\. SORENG, R. J.; PETERSON, P. M.; ZULOAGA, F. O. et al. A worldwide phylogenetic classification of the Poaceae (Gramineae) III: an update. **Journal of Systematics and Evolution**, v. 60, n. 3, p. 476–521, 2022. DOI 10.1111/jse.12847.
+30\. SRIVASTAVA, G. et al. The earliest fossil bamboos of China (middle Miocene, Yunnan). **Review of Palaeobotany and Palynology**, v. 197, p. 253–265, 2013. DOI 10.1016/j.revpalbo.2013.06.004.
+31\. SRIVASTAVA, G.; SU, T.; MEHROTRA, R. C. et al. Bamboo fossils from Oligo–Pliocene sediments of northeast India with implications on their evolutionary ecology and biogeography in Asia. **Review of Palaeobotany and Palynology**, v. 262, p. 17–27, 2019. DOI 10.1016/j.revpalbo.2018.12.002.
+32\. STAPLETON, C. M. A.; NÍ CHONGHAILE, G.; HODKINSON, T. R. Molecular phylogeny of Asian woody bamboos: review for the Flora of China. **Bamboo Science and Culture**, v. 22, n. 1, p. 5–25, 2009.
+33\. THAI-LANGUAGE.COM. ไผ่ (phai): bamboo; Phai [male Thai nickname]. Bangkok: thai-language.com, 2026. Consulta direta à base.
+34\. THÉP MỚI. Cây tre Việt Nam. Hà Nội: [s.n.], 1955.
+35\. TRIPLETT, J. K.; CLARK, L. G. Phylogeny of the temperate bamboos (Poaceae: Bambusoideae: Bambuseae) with an emphasis on *Arundinaria* and allies. **Systematic Botany**, v. 35, n. 1, p. 102–120, 2010. DOI 10.1600/036364410790862678.
+36\. UNESCO. China's bamboo-related intangible cultural heritage and innovation in bamboo weaving. Paris: UNESCO, 2024.
+37\. WILF, P. Eocene "Chusquea" fossil from Patagonia is a conifer, not a bamboo. **PhytoKeys**, v. 139, p. 77–89, 2020. DOI 10.3897/phytokeys.139.48717.
+38\. ZHANG, Y.; WU, L.; LI, Y. et al. Bamboo shoot and its food applications in last decade: an undervalued edible resource from forest to feed future people. **Trends in Food Science & Technology**, v. 146, art. 104399, 2024. DOI 10.1016/j.tifs.2024.104399.
+39\. ZHOU, M.-Y.; LIU, J.-X.; GUO, C. et al. Bamboo: a key lineage to our understanding of phylogenetics and evolution of the grass family. **Plant Diversity**, v. 48, n. 6, p. 1097–1115, 2026. DOI 10.1016/j.pld.2026.08.001.
