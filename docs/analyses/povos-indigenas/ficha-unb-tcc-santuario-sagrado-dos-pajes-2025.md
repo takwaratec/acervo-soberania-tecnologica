@@ -1,0 +1,41 @@
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+titulo: "Veríssimo, F. T. G. (2025), Monografia (UnB): Onde as retas se curvam — o Santuário Sagrado dos Pajés e as disputas territoriais no Setor Noroeste"
+data_revisao: 2026-12-16
+responsavel_curadoria: Fabio F. Resck
+gaveta: povos-indigenas
+frente: POVOS-INDIGENAS
+publico_alvo: "quem pesquisa demarcação, violência e condições de vida dos povos indígenas no Brasil"
+escopo: "monografia de graduação em Sociologia, UnB (dez. 2025)"
+licenca: "UnB — uso com citação"
+doi: sem-doi-registrado
+fonte_primaria: "Veríssimo, F. T. G. (2025), Monografia (UnB): Onde as retas se curvam — o Santuário Sagrado dos Pajés e as disputas territoriais no Setor Noroeste — 73 p., PDF custodiado no lote LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1"
+pacote_privado: "mtcc-povos-indigenas-atualizacao-20261216"
+motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1)"
+selo_documento: "SELO_unb-tcc-santuario-sagrado-dos-pajes-2025.pdf.json"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
+---
+
+# Veríssimo, F. T. G. (2025), Monografia (UnB): Onde as retas se curvam — o Santuário Sagrado dos Pajés e as disputas territoriais no Setor Noroeste
+
+## O que a fonte é
+
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `unb-tcc-santuario-sagrado-dos-pajes-2025.pdf`: **73 páginas**, 1560996 bytes, sha256 `18364fd144776f8783565e1018dfddca06b8933595c12337b7b614a2abf21be9`, sem DOI registrado. É um monografia de graduação em Sociologia, UnB (dez. 2025). eixo indígena urbano: o caso dos Pajés lido na chave das disputas territoriais urbanas.
+
+## O que a fonte sustenta
+
+- O medido no lote: **1903 blocos** no crivo, **1555 âncoras de corpo** (agradecimento 2, corpo 1555, fragmento 321, legenda 5, nao_analisavel 11, numeracao 7, referencia 2).
+- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
+
+## Limites declarados
+
+- A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
+- Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
+- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem. Nos PDFs das páginas gov.br a paginação é a da impressão do navegador, não a da página publicada.
+
+## Registro do motor (MTCC R38)
+
+Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `unb-tcc-santuario-sagrado-dos-pajes-2025.pdf`, 73 páginas, 1903 blocos, 1555 âncoras de corpo. Unidades: **6 ACEITA**, 1468 REVISAR, 81 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_unb-tcc-santuario-sagrado-dos-pajes-2025.pdf.json` (delivery_id `e6e187bf3195ee2e77c76c6b74bb308ad03a2082b749dca3148ea11757e28746`).
+
+Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/unb-tcc-santuario-sagrado-dos-pajes-2025/original.pdf`; sha256 do PDF `18364fd144776f8783565e1018dfddca06b8933595c12337b7b614a2abf21be9`.

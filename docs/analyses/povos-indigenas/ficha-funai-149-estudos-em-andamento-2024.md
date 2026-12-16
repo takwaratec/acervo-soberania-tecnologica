@@ -1,0 +1,41 @@
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+titulo: "FUNAI, Demarcação: Funai tem 149 estudos de identificação e delimitação em andamento"
+data_revisao: 2026-12-16
+responsavel_curadoria: Fabio F. Resck
+gaveta: povos-indigenas
+frente: POVOS-INDIGENAS
+publico_alvo: "quem pesquisa demarcação, violência e condições de vida dos povos indígenas no Brasil"
+escopo: "notícia institucional da FUNAI (04/12/2024)"
+licenca: "FUNAI — público"
+doi: sem-doi-registrado
+fonte_primaria: "FUNAI, Demarcação: Funai tem 149 estudos de identificação e delimitação em andamento — 3 p., PDF custodiado no lote LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1"
+pacote_privado: "mtcc-povos-indigenas-atualizacao-20261216"
+motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1)"
+selo_documento: "SELO_funai-149-estudos-em-andamento-2024.pdf.json"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
+---
+
+# FUNAI, Demarcação: Funai tem 149 estudos de identificação e delimitação em andamento
+
+## O que a fonte é
+
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `funai-149-estudos-em-andamento-2024.pdf`: **3 páginas**, 617024 bytes, sha256 `6e57f5c80ad8599c170a09b12c827a80e3fab240b937523942848dd9d365879f`, sem DOI registrado. É um notícia institucional da FUNAI (04/12/2024). eixo demarcação: o estoque de procedimentos em curso.
+
+## O que a fonte sustenta
+
+- O medido no lote: **56 blocos** no crivo, **21 âncoras de corpo** (corpo 21, fragmento 31, numeracao 4).
+- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
+
+## Limites declarados
+
+- A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
+- Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
+- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem. Nos PDFs das páginas gov.br a paginação é a da impressão do navegador, não a da página publicada.
+
+## Registro do motor (MTCC R38)
+
+Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `funai-149-estudos-em-andamento-2024.pdf`, 3 páginas, 56 blocos, 21 âncoras de corpo. Unidades: **0 ACEITA**, 19 REVISAR, 2 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_funai-149-estudos-em-andamento-2024.pdf.json` (delivery_id `2804e52548fad1204e86321d3571a24b3eddfe91c72912622270156c34dc840c`).
+
+Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/funai-149-estudos-em-andamento-2024/original.pdf`; sha256 do PDF `6e57f5c80ad8599c170a09b12c827a80e3fab240b937523942848dd9d365879f`.

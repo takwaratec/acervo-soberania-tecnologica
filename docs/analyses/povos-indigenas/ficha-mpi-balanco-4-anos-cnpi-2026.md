@@ -1,0 +1,41 @@
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+titulo: "Governo Federal, Balanço de quatro anos da gestão na 8ª Reunião do CNPI (2026)"
+data_revisao: 2026-12-16
+responsavel_curadoria: Fabio F. Resck
+gaveta: povos-indigenas
+frente: POVOS-INDIGENAS
+publico_alvo: "quem pesquisa demarcação, violência e condições de vida dos povos indígenas no Brasil"
+escopo: "notícia institucional da Secom/PR (2026)"
+licenca: "Governo Federal — público"
+doi: sem-doi-registrado
+fonte_primaria: "Governo Federal, Balanço de quatro anos da gestão na 8ª Reunião do CNPI (2026) — 5 p., PDF custodiado no lote LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1"
+pacote_privado: "mtcc-povos-indigenas-atualizacao-20261216"
+motores: "emissor_r38.py + motor_r38.py + selo_r38.py (LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1)"
+selo_documento: "SELO_mpi-balanco-4-anos-cnpi-2026.pdf.json"
+declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
+---
+
+# Governo Federal, Balanço de quatro anos da gestão na 8ª Reunião do CNPI (2026)
+
+## O que a fonte é
+
+Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1` como `mpi-balanco-4-anos-cnpi-2026.pdf`: **5 páginas**, 444520 bytes, sha256 `2ef5cf16d0bd2cbd84f007bc8014eb3c2cdbd181525018b5b5b79c38d38b76e5`, sem DOI registrado. É um notícia institucional da Secom/PR (2026). eixo demarcação: o balanço de quatro anos da gestão (2023-2026).
+
+## O que a fonte sustenta
+
+- O medido no lote: **126 blocos** no crivo, **78 âncoras de corpo** (corpo 78, fragmento 38, nao_analisavel 4, numeracao 6).
+- As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
+
+## Limites declarados
+
+- A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
+- Contagem de ocorrências não substitui a análise de seção; a peça que cita esta fonte registra o que foi efetivamente lido.
+- A página citada nas peças é a página do PDF, não a impressa quando as duas divergirem. Nos PDFs das páginas gov.br a paginação é a da impressão do navegador, não a da página publicada.
+
+## Registro do motor (MTCC R38)
+
+Lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`, documento `mpi-balanco-4-anos-cnpi-2026.pdf`, 5 páginas, 126 blocos, 78 âncoras de corpo. Unidades: **0 ACEITA**, 72 REVISAR, 6 EXCLUÍDA. O emissor não derivou papel semântico para os blocos de corpo (papel UNKNOWN). Selo: `SELO_mpi-balanco-4-anos-cnpi-2026.pdf.json` (delivery_id `af212d0fb21ba3f6f8ec7980ebd12afcd0a13ff86d38c586fe5f18473583476c`).
+
+Fonte do binário: custódia local da frente, `_privado/governanca-operacional/mtcc-povos-indigenas-atualizacao-20261216/fontes/mpi-balanco-4-anos-cnpi-2026/original.pdf`; sha256 do PDF `2ef5cf16d0bd2cbd84f007bc8014eb3c2cdbd181525018b5b5b79c38d38b76e5`.
