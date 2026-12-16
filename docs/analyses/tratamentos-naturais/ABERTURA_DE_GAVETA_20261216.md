@@ -4,7 +4,7 @@ tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 homologacao_automatica: false
 titulo: "Abertura da gaveta tratamentos-naturais: agenda de pesquisa para preservação de bambu sem biocida de risco, tanino em forno a vapor saturado, Índia/Fermit e catalisadores de poliol para adesivo 100% vegetal"
-frente: BAMBU-TRATAMENTO-NATURAIS
+frente: TRATAMENTOS-NATURAIS
 gaveta: tratamentos-naturais
 data: 2026-12-16
 responsavel_curadoria: Fabio F. Resck
