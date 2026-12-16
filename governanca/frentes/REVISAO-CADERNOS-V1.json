@@ -2,7 +2,7 @@
  "front": "REVISAO-CADERNOS",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/visao-do-autor/**",
+  "docs/analyses/revisao-cadernos/**",
   "docs/governanca/**",
   "_privado/governanca-operacional/revisao-cadernos/**"
  ],
@@ -42,5 +42,6 @@
   "as sete pecas estao publicadas no Zenodo com DOI; qualquer correcao exige nova versao e novo DOI, e o DOI antigo continua verdadeiro para o texto antigo",
   "o caderno-04 carrega no front matter a decisao P-01 de 01/08/2026, revogada pelo autor em 10/12/2026 — unico erro factual causado pelo tempo ja identificado",
   "o fichamento do caderno-04 e o prototipo; os outros seis ainda nao foram fichados, e nao se sabe quais carregam o mesmo tipo de problema"
- ]
+ ],
+ "nota_escopo": "Escopo em dir de irmao, nao sob visao-do-autor: A9.2 recusa qualquer caminho contido no escopo de MTCC-MEMORIA-AUTORAL (docs/analyses/visao-do-autor/**), mesmo subdiretorio proprio. A frente esta em AGUARDANDO_PRE_CONDICAO; o escopo definitivo vai por emenda quando ativar."
 }
