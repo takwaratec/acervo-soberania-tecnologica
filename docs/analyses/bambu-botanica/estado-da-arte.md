@@ -44,7 +44,7 @@ A diferença entre 1.439 e 1.698 em dez anos decorre, segundo a leitura das font
 
 ## Onde o bambu nasceu e de quando é o registro fóssil
 
-O bambu é nativo de todos os continentes, menos a Antártida e a Europa, e ocorre de 47°S a 50°30'N, do nível do mar até 4.300 m (Clark et al. 2015). A distribuição global, incluindo as espécies introduzidas e as invasoras, está inventariada por Canavan et al. (2016, *AoB Plants*, DOI 10.1093/aobpla/plw078); para a África, o levantamento é de Bahru et al. (2021, DOI 10.1155/2021/8835673). Que não seja nativo da Europa é um dado que pesa contra a intuição europeia, e explica por que a Europa conheceu o bambu por importação.
+O bambu é nativo de todos os continentes, menos a Antártida e a Europa, e ocorre de 47°S a 50°30'N, do nível do mar até 4.300 m (Clark et al. 2015). A distribuição global, incluindo as espécies introduzidas e as invasoras, está inventariada por Canavan et al. (2016, *AoB Plants*, DOI 10.1093/aobpla/plw078); para a África, o levantamento é de Bahru et al. (2021, DOI 10.1155/2021/8835673). As duas citações vêm de título e metadados conferidos em Crossref; o conteúdo integral desses dois artigos não foi lido. Que não seja nativo da Europa é o dado de distribuição; que a Europa tenha conhecido o bambu por importação é leitura direta desse dado, não afirmação de fonte citada.
 
 O registro fóssil, que antes era lido como "o bambu nasceu na Ásia", mudou nos últimos anos. O estado:
 
@@ -70,9 +70,9 @@ O que tem fonte conferida nesta seção é a construção (Madhushan et al. 2023
 
 ## Os nomes que o bambu tem nas línguas
 
-O nome é, ele mesmo, um mapa de rotas comerciais. O percurso documentado:
+O nome é, ele mesmo, um mapa de rotas comerciais. O percurso abaixo não tem fonte linguística específica conferida nesta rodada: o que existe é o verbete do Wikcionário ("bamboo", "bambu") e a literatura de dicionário, e fica dito que é indicação de direção, não etimologia fechada:
 
-- **As línguas do português e do espanhol**: *bambu* (português), *bambú* (espanhol), *bambou* (francês), *bamboe* (holandês), *bambus* (alemão), *bambúk* (russo): todos da mesma raiz que passa pelo malaio *bambu*, aparentado do canarês *bambu* (*ಬಂಬು*) e do tâmil *vēmpu* (derivado do dravidiano proto-*wēmpu*). O inglês *bamboo* entra pelo holandês *bamboe*, do malaio *bambu*, do português *bambu*. A ordem da rota, que a literatura repete sem fixar em documento único, é Índia, Malásia, Portugal e Europa: o nome que roda o mundo é o nome que os portugueses trouxeram da Ásia por volta de 1500.
+- **As línguas do português e do espanhol**: *bambu* (português), *bambú* (espanhol), *bambou* (francês), *bamboe* (holandês), *bambus* (alemão), *bambúk* (russo): todos da mesma raiz que passa pelo malaio *bambu*, aparentado do canarês *bambu* (*ಬಂಬು*) e do tâmil *vēmpu* (derivado do dravidiano proto-*wēmpu*). O inglês *bamboo* entra pelo holandês *bamboe*, do malaio *bambu*, do português *bambu*. A ordem da rota, que a literatura repete sem fixar em documento único, é Índia, Malásia, Portugal e Europa; a data de fins do século XV é a da presença portuguesa na Ásia, e a ligação com a palavra fica como leitura, não como registro documentado.
 - **Português do Brasil**: *bambu* é o genérico; *taquara* e *taboca* são os nomes indígenas, tupi-guarani, e designam o bambu nativo (as taquaras e tabocas do Brasil). Filgueiras e Santos-Gonçalves (2015), *Heringeriana* 1: 35–41, rastreiam **34 nomes populares** de origem tupi-guarani dados aos bambus nativos, o que faz de "taquara" e "taboca" um capítulo de linguística, não só de botânica. O inventário é de lá.
 - **As línguas da Ásia** (registros de dicionários e wikcionários, não conferidos em fonte acadêmica nesta rodada; a consulta a fonte acadêmica fica como pendência declarada): *zhú* (chinês, 竹), *take* (japonês, 竹), *buluh*, *aur*, *pring*, *deling* (malaio-indonésio e javanês), *kawayan* (filipino), *mai pai* (tai), *trúc* e *nứa* (vietnamita), *mong* (birmes); *ka'ai* (havaiano, ʻohe).
 - **As línguas africanas e ameríndias**: existem registros, mas nenhum deles fecha em fonte conferida nesta rodada. Fica declarado como lacuna, e não se inventa inventário de nomes.
@@ -85,7 +85,7 @@ A botânica do bambu tem um punhado de nomes que assentam o campo, e a gaveta os
 
 **Autores de espécie e gênero, o começo europeu**
 
-- **Carl Sigismund Kunth** (1788–1850) descreveu *Guadua angustifolia* Kunth, *Syn. Pl.* 1: 253 (1822), sobre o material das Américas coletado por Humboldt e Bonpland. É o nome que a peça cita.
+- **Carl Sigismund Kunth** (1788–1850) descreveu *Guadua angustifolia* Kunth, *Syn. Pl. Aequin.* 1: 253 (1822), sobre o material das Américas coletado por Humboldt e Bonpland. É o nome que a peça cita.
 - **Alexander von Humboldt** e **Aimé Bonpland** coletaram, e Bonpland descreveu *Bambusa guadua* Bonpl. (*Pl. Aequinoct.* 1: 68, 1806), hoje nome substituído de *Guadua angustifolia*.
 - **Christian Gottfried Nees von Esenbeck** (1835) e **Otto Kuntze** (1891): combinações no gênero *Guadua*; não são autores de *angustifolia*, e isso não se confunde com Kunth.
 
@@ -107,9 +107,9 @@ A botânica do bambu tem um punhado de nomes que assentam o campo, e a gaveta os
 
 Seis fontes estão em pauta nesta gaveta (as referências completas, com DOI, vão no fim); em cada uma se diz se o que se tem é o texto integral ou só a referência:
 
-1. **Kunth (1822)**, *Synopsis Plantarum* 1: 253, descrição original de *Guadua angustifolia*; texto integral não custodiado aqui, e a citação veio do IPNI e do POWO (o POWO registra *Syn. Pl. Aequin.* 1: 253).
-2. **Humboldt e Bonpland (1806)**, *Plantae Aequinoctiales* 1: 68 (*Bambusa guadua*).
-3. **Londoño (1989)**, *Rev. Acad. Colomb. Cienc.* 17(65): 379–381, *Guadua angustifolia* var. *bicolor*.
+1. **Kunth (1822)**, *Synopsis Plantarum Aequinoctialium* 1: 253, descrição original de *Guadua angustifolia*; texto integral não custodiado aqui, e a citação veio do IPNI e do POWO (o POWO registra *Syn. Pl. Aequin.* 1: 253).
+2. **Humboldt e Bonpland (1806)**, *Plantae Aequinoctiales* 1: 68 (*Bambusa guadua*); só referência (IPNI e POWO), texto integral não lido.
+3. **Londoño (1989)**, *Rev. Acad. Colomb. Cienc.* 17(65): 379–381, *Guadua angustifolia* var. *bicolor*; só referência (Crossref), texto integral não lido.
 4. **Srivastava et al. (2019)**, fóssil do Oligoceno, *Rev. Palaeobot. Palynol.* 262: 17–27 (o PDF integral está atrás de verificação; o que se registrou é o resumo e os metadados do Crossref).
 5. **Bhatia et al. (2025)**: *Ventriculmus neyvelinensis*, *iScience* 28: 112455.
 6. **Filgueiras e Santos-Gonçalves (2015)**, os 34 nomes tupi, *Heringeriana* 1: 35–41.
@@ -122,7 +122,7 @@ O que **não** fecha nesta rodada e fica declarado como ENCOMENDA DE DADO: o PDF
 - Clark, L. G.; Londoño, X.; Ruiz-Sanchez, E. (2015). Bamboo Taxonomy and Habitat. In: *Bamboo*. Tropical Forestry. DOI 10.1007/978-3-319-14133-6_1.
 - Filgueiras, T. S.; Santos-Gonçalves, A. P. (2015). Tupi-Guarani: fonte de informações sobre bambus nativos do Brasil. *Heringeriana* 1: 35–41. DOI 10.17648/heringeriana.v1i1.115.
 - Humboldt, A. von; Bonpland, A. (1806). *Plantae Aequinoctiales* 1: 68.
-- Kunth, C. S. (1822). *Synopsis Plantarum* 1: 253. (Conferido em IPNI e POWO.)
+- Kunth, C. S. (1822). *Synopsis Plantarum Aequinoctialium* 1: 253. (Conferido em IPNI e POWO.)
 - Londoño, X. (1989). Una nueva variedad de *Guadua angustifolia* Kunth de Colombia. *Rev. Acad. Colomb. Cienc.* 17(65): 379–381. DOI 10.18257/raccefyn.17(65).1989.3741.
 - Ma, P.-F. et al. (2014). Chloroplast Phylogenomic Analyses Resolve Deep-Level Relationships of an Intractable Bamboo Tribe. *Syst. Biol.* 63: 933–950. DOI 10.1093/sysbio/syu054.
 - Madhushan; Buddika; Bandara, et al. (2023). Uses of Bamboo for Sustainable Construction: A Structural and Durability Perspective. *Sustainability* 15(14): 11137. DOI 10.3390/su15141137.
