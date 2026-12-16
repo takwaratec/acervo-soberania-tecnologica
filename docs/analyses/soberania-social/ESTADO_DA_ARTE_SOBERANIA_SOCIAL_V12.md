@@ -3,13 +3,13 @@ tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
 titulo: "Soberania social: a desigualdade como problema de formação, de território e de política"
 subtitulo: "estado da arte do eixo, com autores, bibliografia e o que o corpus mede"
-data_revisao: 2026-12-08
+data_revisao: 2026-12-16
 responsavel_curadoria: Fabio Takwara
-parecer: "auditoria Teco/Luna da v12 em quatro rodadas (R1 CORRIGIR_ANTES; R4 APTO_PARA_LEITURA, 2026-12-16); pareceres e briefs em registros/auditoria_teco/"
+parecer: "auditoria Teco/Luna da v12 em quatro rodadas (R1 CORRIGIR_ANTES; R4 APTO_PARA_LEITURA, 2026-12-16); auditoria externa Sol R1 (2026-12-16) CORRIGIR_ANTES, corrigida em 2026-12-16; pareceres e briefs em registros/auditoria_teco/ e auditoria_sol_r1/"
 gaveta: soberania-social
 frente: SOBERANIA-SOCIAL
 recorte: "o corpus citável do eixo lido em prosa, das origens da crítica da desigualdade ao enfrentamento socioambiental contemporâneo"
-natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; não é revisão sistemática e não houve busca em base de dados"
+natureza_declarada: "síntese interpretativa restrita ao corpus custodiado; a seleção do corpus não decorreu de busca sistemática, embora questões específicas tenham tido consulta bibliométrica dirigida em bases de citação abertas"
 tecnologia_propria: "nenhuma: este texto não propõe sistema, componente nem agenda de pesquisa"
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e responsabilidade de homologação são humanas"
 ---
@@ -18,7 +18,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 ## A tese
 
-A desigualdade brasileira não é um problema sem política. É um problema com muitas políticas, predominantemente setoriais, operando sobre uma formação que nenhuma delas foi desenhada para enfrentar. A generalização é interpretação deste texto, não conclusão demonstrada sobre a totalidade das políticas públicas, e o corpus que a sustenta é de obras, não de inventário de programas.
+A desigualdade brasileira não é um problema sem política. É um problema com muitas políticas, predominantemente setoriais. O que este texto sustenta, como interpretação autoral e não como conclusão demonstrada sobre a totalidade das políticas públicas, é que as políticas examinadas aqui não foram desenhadas para enfrentar a formação histórica que produziu a desigualdade brasileira, e que a articulação entre elas é insuficiente. O corpus que sustenta a leitura é de obras, não de inventário de programas: são interpretações históricas e estudos de políticas determinadas.
 
 O argumento atravessa seis movimentos. Primeiro, o espanto do ensaísta francês Michel de Montaigne diante do outro, que é o ato inaugural da crítica da desigualdade feita de fora para dentro. Segundo, a operação do genebrino Jean-Jacques Rousseau, que transforma o espanto em problema de legitimidade. Terceiro, a leitura econômica do Brasil, com o economista Celso Furtado e o sociólogo Ruy Mauro Marini, que mostra o excedente que não se generaliza e a forma como ele é arrancado. Quarto, a leitura da formação e do território, com o antropólogo Darcy Ribeiro, o sociólogo Florestan Fernandes e o geógrafo Milton Santos, que dá à desigualdade uma história, uma política e uma geografia. Quinto, a escola, com o educador Paulo Freire, que faz da aprendizagem uma leitura do próprio mundo e recusa a educação que deposita conteúdo em quem escuta. Sexto, o presente medido, em que habitação, saneamento, avaliação pós-ocupação, grandes obras, reforma agrária, bioeconomia e a matéria de que se faz a casa entram com os seus próprios números.
 
@@ -34,7 +34,7 @@ O leitor deste texto não é especialista em ciências sociais. O autor também 
 
 **Celso Furtado** (1920-2004), economista paraibano, foi ministro do Planejamento no governo João Goulart (1962-1963) e um dos criadores da Sudene, que dirigiu de 1959 a 1964. *Formação Econômica do Brasil* (1959) explica como a economia brasileira se constituiu como fornecedora de matéria-prima e depois como industrializadora dependente. Sua tese de fundo, que este texto usa, é que o subdesenvolvimento não é atraso a ser recuperado: é uma forma específica de economia, produzida pela forma como o progresso técnico foi incorporado.
 
-**Ruy Mauro Marini** (1932-1997), economista e sociólogo maranhense exilado no México depois de 1964, é um dos formuladores da teoria da dependência em sua vertente marxista. *Dialéctica de la dependencia* (1973) argumenta que a dependência latino-americana não é atraso nem etapa, e que o excedente é extraído pela superexploração do trabalho, isto é, pelo pagamento abaixo do valor da força de trabalho, e não apenas pela troca desigual de mercadorias. Onde Furtado mostra o excedente que não se generaliza, Marini mostra o corpo sobre o qual ele é retomado.
+**Ruy Mauro Marini** (1932-1997), cientista social mineiro, nascido em Barbacena e formado em Administração Pública pela Escola Brasileira de Administração Pública da Fundação Getulio Vargas, exilado no México depois de 1964, é um dos formuladores da teoria da dependência em sua vertente marxista. *Dialéctica de la dependencia* (1973) argumenta que a dependência latino-americana não é atraso nem etapa, e que o excedente é extraído pela superexploração do trabalho, isto é, pelo pagamento abaixo do valor da força de trabalho, e não apenas pela troca desigual de mercadorias. Onde Furtado mostra o excedente que não se generaliza, Marini mostra o corpo sobre o qual ele é retomado.
 
 **Darcy Ribeiro** (1922-1997), antropólogo mineiro, foi indigenista, ministro da Educação no governo João Goulart (1962-1963), vice-governador do Rio de Janeiro (1983-1986, no governo Leonel Brizola) e senador (1991-1997). *O povo brasileiro* (1995) reconstrói a formação do povo a partir do encontro violento entre matrizes indígenas, africanas e europeias, e é a obra que sustenta a ideia de que a desigualdade brasileira é resultado de um processo de formação, não falha de gestão. *Teoria do Brasil* (RIBEIRO, 2014) dá a escala histórica que impede reduzir problema territorial a escolha técnica.
 
@@ -146,11 +146,11 @@ O *Atlas da Violência 2024*, organizado por **Daniel Cerqueira** e **Samira Bue
 
 O que a obra não faz é dizer por quê. O risco relativo é razão entre taxas, e razão não é causa. Os 2,8 do *Atlas* não contradizem a gradação de Darcy e não a demonstram: o *Atlas* trabalha com categorias estatísticas contemporâneas de cor, e Darcy trabalha com uma interpretação histórica da formação racial brasileira. As duas fontes dialogam e não são equivalentes em método.
 
-Maricato mede a urbanização, e o resultado não é o que se espera de quem lê crescimento como progresso. Em 2000, 81,2 por cento da população era urbana, e os assentamentos urbanos abrigavam mais de 125 milhões de pessoas (MARICATO, 2000, p. 21). Cidades de 100 mil a 500 mil habitantes crescem a taxas maiores que as metrópoles, 4,8 por cento contra 1,3 por cento (MARICATO, 2000, p. 24), e os municípios periféricos crescem 14,7 por cento entre 1991 e 1996 contra 3,1 por cento dos centrais (MARICATO, 2000, p. 25).
+Maricato mede a urbanização, e o resultado não é o que se espera de quem lê crescimento como progresso. Em 2000, 81,2 por cento da população era urbana, cerca de 138 milhões de habitantes (MARICATO, 2000, p. 21). Cidades de 100 mil a 500 mil habitantes crescem a taxas maiores que as metrópoles, 4,8 por cento contra 1,3 por cento (MARICATO, 2000, p. 24), e os municípios periféricos crescem 14,7 por cento entre 1991 e 1996 contra 3,1 por cento dos centrais (MARICATO, 2000, p. 25).
 
-O ano inicial da série dela está errado na fonte, e a divergência fica registrada. O número que Maricato atribui a 1940 não corresponde à população urbana daquele ano, O que se usa aqui é a ordem de grandeza, que a série primária confirma, e não o dado de partida.
+O ano inicial da série dela está errado na fonte, e a divergência fica registrada. O número que Maricato atribui a 1940 não corresponde à população urbana daquele ano. O que se usa aqui é a ordem de grandeza, que a série primária confirma, e não o dado de partida.
 
-Rolnik fecha com a negativa que contraria o senso comum da gestão. Cruzando o ranking da regulação urbanística com o da exclusão territorial, o trabalho não encontra conexão entre presença de planejamento e grau de exclusão (ROLNIK, 1999, p. 105). Cidade planejada não é cidade menos desigual. O achado vale para o universo que ela investiga, 118 municípios paulistas com mais de 20 mil habitantes que responderam ao questionário de 1997 e 1998, e o texto o apresenta como resultado desse cruzamento, não como lei geral.
+Rolnik fecha com a negativa que contraria o senso comum da gestão. Cruzando o ranking da regulação urbanística com o da exclusão territorial, o trabalho não encontra conexão entre presença de planejamento e grau de exclusão (ROLNIK, 1999, p. 105). No universo que ela investiga, presença de planejamento não aparece associada a menor exclusão territorial. O achado vale para os 118 municípios paulistas com mais de 20 mil habitantes que responderam ao questionário de 1997 e 1998, e o texto o apresenta como resultado desse cruzamento, não como lei geral.
 
 ### A água que falta e o esgoto que não existe
 
@@ -164,7 +164,7 @@ A habitação é a frente em que este texto tem mais medição, e a medição é
 
 **Alexsandro Tenório Porangaba**, em artigo sobre a terminologia da habitação para baixa renda, mostra que o vocabulário da política mudou três vezes sem que o problema mudasse: Habitação Popular em 1946, Habitação de Interesse Social em 1964 e Habitação de Baixo Custo em 1993 (PORANGABA, 2020, p. 17). A Fundação da Casa Popular produziu 18.127 unidades em dezoito anos de existência, e poucas chegaram aos trabalhadores que a justificavam (PORANGABA, 2020, p. 7). O número é pequeno, e é o primeiro aviso: a política habitacional brasileira nasce pequena e nominal.
 
-**Fernando Garrefa** e **Simone Barbosa Villa**, em estudo de avaliação pós-ocupação, medem o que aconteceu nos conjuntos do Minha Casa Minha Vida. O programa entregou 4,44 milhões de unidades mal localizadas (GARREFA; VILLA, 2021, p. 154), e a auditoria do TCU que eles citam registra 73,4 por cento dos residentes sem escolas ou creches próximas, 70,2 por cento sem unidade básica de saúde e 68,1 por cento sem transporte (GARREFA; VILLA, 2021, p. 154). O achado que mais interessa ao eixo é o que eles chamam de capacidade adaptativa: a densificação incremental, com ampliações e conversões comerciais, pode transformar o conjunto em bairro, e é a própria comunidade que produz isso. As adaptações informais, porém, geram entulho em áreas públicas, impermeabilização do solo que agrava enchentes e perda de ventilação, iluminação e privacidade (GARREFA; VILLA, 2021, pp. 170-171).
+**Fernando Garrefa**, **Simone Barbosa Villa** e colegas, em estudo de avaliação pós-ocupação de um conjunto do Minha Casa Minha Vida, o Shopping Park, em Uberlândia, situam o caso no quadro do programa. O número de 4,44 milhões de unidades entregues e mal localizadas é recuperado de outra publicação que eles citam, e a auditoria do TCU de 2018, também citada por eles, registra 73,4 por cento dos residentes sem escolas ou creches próximas, 70,2 por cento sem unidade básica de saúde, 68,1 por cento sem comércio próximo e 46,8 por cento considerando o transporte público insuficiente (GARREFA et al., 2021, p. 154). Esses dados são secundários e não foram produzidos pela avaliação pós-ocupação deles, cujo universo examinado é o conjunto de Uberlândia. O achado que mais interessa ao eixo é o que eles chamam de capacidade adaptativa: a densificação incremental, com ampliações e conversões comerciais, pode transformar o conjunto em bairro, e é a própria comunidade que produz isso. As adaptações informais, porém, geram entulho em áreas públicas, impermeabilização do solo que agrava enchentes e perda de ventilação, iluminação e privacidade (GARREFA et al., 2021, pp. 170-171).
 
 **Maria Eduarda Otoni** e **Simone Barbosa Villa**, em revisão sistemática, mostram que a habitação social brasileira é predominantemente construída em sistema rígido, com paredes de concreto moldadas no local, e que as ampliações e reformas, em sua maioria, são feitas sem supervisão técnica (OTONI; VILLA, 2024, p. 1). Confirmam a necessidade de sistemas construtivos adaptáveis (OTONI; VILLA, 2024, p. 15), e o dado que dá a dimensão do problema é que 66 por cento dos textos analisados são estudos brasileiros, 37 trabalhos (OTONI; VILLA, 2024, p. 5).
 
@@ -190,7 +190,7 @@ A revista *Agriculturas* registra, no número temático de 2007, o defeito simé
 
 A Amazônia entra por três obras que medem o mesmo objeto por ângulos diferentes.
 
-**Ana Karine Pereira**, em estudo comparado de governança de megaprojetos, comparou dois planos territoriais, o Plano BR-163 Sustentável e o Plano de Desenvolvimento Regional Sustentável do Xingu, e achou a condição que aparece em todos os casos de sucesso: a efetividade da participação social (PEREIRA, 2023, p. 19). Das demandas atendidas no caso do Xingu, 81,82 por cento das menções ficaram em alta satisfação, com recursos que financiaram miniusinas, cantinas, 21 escolas, unidades de saúde e hospitais (PEREIRA, 2023, pp. 15-16). No caso da BR-163, 43,9 por cento das menções ficaram em baixa satisfação, e nada de novo foi criado em crédito e incentivos (PEREIRA, 2023, p. 15).
+**Ana Karine Pereira** e colegas, em estudo comparado de governança de megaprojetos, compararam dois planos territoriais, o Plano BR-163 Sustentável e o Plano de Desenvolvimento Regional Sustentável do Xingu, e concluíram que, entre os casos que examinam, a única condição suficiente compartilhada pelos dois planos é a efetividade da participação social (PEREIRA et al., 2023, p. 19). O percentual que eles registram não é uma avaliação global do plano. No caso do Xingu, na demanda de infraestrutura de saúde, 81,82 por cento das menções foram classificadas como satisfação alta, e os recursos financiaram miniusinas, cantinas, 21 escolas, unidades de saúde e hospitais (PEREIRA et al., 2023, pp. 15-16). No caso da BR-163, na demanda de crédito e incentivos, 43,9 por cento das menções foram classificadas como satisfação baixa, e nada de novo foi criado (PEREIRA et al., 2023, p. 10). Cada percentual vale para a sua demanda e para a sua classificação; a comparação que os autores fazem é entre os casos que estudaram.
 
 **Parry Scott**, em etnografia de três casos pernambucanos, mostra o que acontece quando o projeto termina. Ele cunha a noção de retirada triunfal, contraposta à tomada triunfal: o empreendedor anuncia o sucesso e se retira, deixando a população atingida com o custo. Em Itaparica, os atingidos foram dispersos em agrovilas distantes depois da inauguração de 1988, e a CHESF declarou que sabia produzir energia e não organizar assentamento (SCOTT, 2025, pp. 7-9). Em Suape, o complexo sem desfecho definido não permite retirada triunfal, e o confronto se mantém (SCOTT, 2025, pp. 9-12). Na Arena Pernambuco, a Cidade da Copa foi abandonada e o ramal de acesso nunca foi concluído (SCOTT, 2025, pp. 12-15).
 
@@ -200,9 +200,9 @@ A Amazônia entra por três obras que medem o mesmo objeto por ângulos diferent
 
 A bioeconomia entra com quatro obras, e o que elas têm em comum é deslocar a pergunta do produto para quem controla a cadeia.
 
-**Diana Cruz Rodrigues**, em artigo sobre sociobioeconomia, mostra que a bioeconomia é polissêmica e disputada, e que a sociobioeconomia defendida por movimentos como a Coordenação das Organizações Indígenas da Amazônia Brasileira e a Confederação Nacional dos Trabalhadores na Agricultura propõe o protagonismo das comunidades locais em lugar do protagonismo da biotecnologia (RODRIGUES, 2024).
+**Diana Cruz Rodrigues** e colegas, em artigo sobre sociobioeconomia, mostram que a bioeconomia é polissêmica e disputada, e que a sociobioeconomia defendida por movimentos como a Coordenação das Organizações Indígenas da Amazônia Brasileira e a Confederação Nacional dos Trabalhadores na Agricultura propõe o protagonismo das comunidades locais em lugar do protagonismo da biotecnologia (RODRIGUES et al., 2024).
 
-**Júlio Klipel Silva** e colegas, em artigo sobre plataformas digitais, mapeiam as plataformas digitais da bioeconomia amazônica e registram que blockchain e internet das coisas aprimoram rastreabilidade e conformidade, e que plataformas como Origens Brasil conectam pequenos produtores a mercados globais reduzindo intermediários (SILVA et al., 2025).
+**Júlio César Klipel Silva** e colegas, em revisão sistemática de 56 artigos (Scopus, Web of Science e SciELO, 2018-2024), propõem um framework de quatro pilares para plataformas digitais da bioeconomia amazônica e registram que blockchain e internet das coisas podem aprimorar rastreabilidade e conformidade (SILVA et al., 2025). O trabalho cita Origens Brasil como plataforma que conecta pequenos produtores a mercados globais e menciona impactos relatados em estudos que cita; a redução de intermediários, por sua vez, é resultado que a revisão recupera de trabalhos sobre comércio eletrônico, inclusive na China. A revisão de Silva et al. não mede o desempenho de nenhuma das duas iniciativas.
 
 **Anderson Santos de Freitas** e colegas, em estudo experimental sobre terras pretas, medem o efeito das terras pretas amazônicas no crescimento de mudas, e o resultado é forte: todas as plantas sobreviveram aos 180 dias, e o crescimento foi cerca de 20 por cento maior em altura e 15 por cento maior em caule para uma das espécies, e cerca de 55 por cento maior em altura e 88 por cento maior em caule para a outra (FREITAS et al., 2026). **Claudia Maia** e colegas, em capítulo da Embrapa sobre biochar, mostram que a temperatura de pirólise define o produto, com carbono elementar de 78,14 e 81,94 por cento a 550 graus contra 70,61 e 67,52 por cento a 350 graus (MAIA et al., 2021).
 
@@ -212,19 +212,19 @@ O que essas quatro obras dão ao eixo não é um produto, é um critério: orige
 
 Soberania social inclui produzir e manter os meios de existência, e isso passa pela matéria de que se faz a casa. Um dos caminhos que este texto persegue é usar bambu onde hoje se usa madeira, com tratamento e componentes que permitam durabilidade. A pergunta que esse caminho não responde sozinho é esta: o que se faz com a química que protege o material.
 
-A resposta mais antiga está documentada e ninguém a retomou. Walter Liese, biólogo da madeira em Hamburgo e a referência que sistematizou a preservação de bambu, formulou em 1986, numa palestra na União Internacional de Institutos de Pesquisa Florestal, o limite do descarte:
+A resposta mais antiga está documentada num texto de Walter Liese, biólogo da madeira em Hamburgo e a referência que sistematizou a preservação de bambu. O texto não traz data de publicação e distingue a conferência de 1986 da União Internacional de Institutos de Pesquisa Florestal, sobre pesquisa em bambu, da ocasião em que apresenta a preservação do bambu em serviço; menciona a Expo 2000. Nele está o limite do descarte:
 
-> «Dangers arise from preservatives lost during preparations, during treatment, cleaning of equipment and disposal of residues in form of treatment solutions, cut-offs from treated material, sludge from the treatment plant and the disposal of remaining treatment solution. General dumping sites can only bear a limited amount of poisoned bamboo. Approved waste disposal sites are hardly available or unknown» (LIESE, 1986, p. 4).
+> «Dangers arise from preservatives lost during preparations, during treatment, cleaning of equipment and disposal of residues in form of treatment solutions, cut-offs from treated material, sludge from the treatment plant and the disposal of remaining treatment solution. General dumping sites can only bear a limited amount of poisoned bamboo. Approved waste disposal sites are hardly available or unknown» (LIESE, s. d., p. 4).
 
 Tradução: os perigos vêm do preservante perdido na preparação, no tratamento, na limpeza do equipamento e no descarte de resíduos, soluções, sobras de material tratado, lodo da planta e solução restante. Aterros comuns suportam apenas quantidade limitada de bambu envenenado, e aterros aprovados são raros ou desconhecidos.
 
-A recepção da advertência foi medida, e o resultado é o argumento. Num levantamento feito para este texto em bases de citação aberta, das 46 citações ao compêndio de Liese e Kumar de 2003 uma única trata de descarte, resíduo ou lixiviação; das 68 citações ao capítulo de Liese e Tang de 2015, seis. O autor passou à literatura pelo método, não pela advertência.
+A recepção da advertência foi medida, e o resultado é o argumento. Num levantamento feito para este texto em bases de citação aberta, das 46 citações ao compêndio de Liese e Kumar de 2003 uma única trata de descarte, resíduo ou lixiviação; das 68 citações ao capítulo de Liese e Tang de 2015, seis. O levantamento é por palavras em títulos e resumos, e não permite saber tudo o que os artigos discutem no corpo. O que ele sustenta é que a literatura entrou pelo método, não pela advertência, e que a atenção ao ciclo de vida do material, ainda que existam trabalhos sobre resíduos, descarte e lixiviação, é pouca diante do que o próprio Liese já registrava.
 
 O resíduo não é hipótese, e há medida brasileira. Na dissertação que fez na Universidade Federal do Triângulo Mineiro, Hugo Rocha Scharfenberg testou a fitotoxicidade do efluente de tratamento com cobre e boro sobre sementes de alface, em diluições, e concluiu que todos os grupos testados se mostraram muito fitotóxicos, «sendo necessárias altas diluições ou mesmo um pós-tratamento do efluente para minimizar o impacto ambiental do descarte» (SCHARFENBERG, 2020, resumo).
 
-Falta norma para o que sobra. O Brasil tem norma de classificação de resíduo e de preservação de madeira tratada, entre outras a NBR 10004 e a IN 05/92 do Ibama, e nenhuma delas tem o bambu como sujeito; não localizei ato que declare a extensão por analogia. Bambu tratado não é, formalmente, madeira tratada, e a aplicação por analogia não está escrita em lugar nenhum.
+A norma geral existe e não é dedicada ao bambu tratado. O Brasil tem normas de classificação e destinação de resíduos e de preservação de madeira tratada, entre outras a NBR 10004 e a IN 05/92 do Ibama, mas não localizei norma especificamente dedicada ao resíduo de bambu tratado; a extensão das normas gerais por analogia ao bambu não está declarada em lugar nenhum. Bambu tratado não é, formalmente, madeira tratada. O que falta é regulamentação dedicada, não norma geral.
 
-O que isso diz ao eixo é o que a definição de soberania social já prometia. Substituir matéria sem governar a química que a protege troca a dependência: o solvente, o preservante e o acabamento vêm de uma cadeia que não é local, e o resíduo e o risco ficam aqui. A conferência da cadeia de acabamentos, dos fabricantes e dos países de origem não foi feita neste texto, e fica como lacuna declarada.
+O que isso diz ao eixo é o que a definição de soberania social já prometia. Substituir matéria sem governar a química que a protege transfere o problema para outro lugar, se a cadeia que fornece essa química for externa: o solvente, o preservante e o acabamento podem vir de uma cadeia que não é local, e o resíduo e o risco ficam aqui. Mas isso é hipótese. Identificar um fabricante num dossiê europeu não prova que ele seja o fornecedor do ingrediente usado no produto brasileiro, e a conferência da cadeia de acabamentos, dos fabricantes e dos países de origem não foi feita neste texto. A dependência química da cadeia, portanto, fica como hipótese declarada, não como medição.
 
 ### O aparato, o dinheiro e o controle
 
@@ -256,11 +256,15 @@ Que seguir o procedimento produz política melhor. O guia do Ipea prescreve mét
 
 Que o dinheiro dirigido à Amazônia fracassou por desvio. A CPI descreve fluxo e controle, não desvio apurado em série (SENADO FEDERAL, 2023, p. 97).
 
-Que planejamento produz cidade menos desigual. Rolnik encontra o contrário no universo que estudou (ROLNIK, 1999, p. 105).
+Que planejamento produz cidade menos desigual. O cruzamento de Rolnik não encontrou, no universo que estudou, a conexão esperada entre presença de planejamento e menor exclusão territorial (ROLNIK, 1999, p. 105).
 
-Que a casa entregue é habitação pronta. A avaliação pós-ocupação mede o que a unidade faz com quem mora nela, e o resultado é adaptação, muita dela informal e sem assistência técnica (GARREFA; VILLA, 2021, pp. 170-171). E a revisão da habitação social brasileira confirma que a ampliação sem supervisão técnica é a regra (OTONI; VILLA, 2024, p. 1).
+Que a casa entregue é habitação pronta. A avaliação pós-ocupação mede o que a unidade faz com quem mora nela, e o resultado é adaptação, muita dela informal e sem assistência técnica (GARREFA et al., 2021, pp. 170-171). E a revisão da habitação social brasileira confirma que a ampliação sem supervisão técnica é a regra (OTONI; VILLA, 2024, p. 1).
 
-Que matéria-prima renovável é autonomia produtiva. A bioeconomia amazônica é disputada entre visões, e o protagonismo comunitário é uma delas, não a consolidada (RODRIGUES, 2024).
+Que matéria-prima renovável é autonomia produtiva. A bioeconomia amazônica é disputada entre visões, e o protagonismo comunitário é uma delas, não a consolidada (RODRIGUES et al., 2024).
+
+Que a participação social, isolada, basta para o êxito de qualquer política territorial. Pereira et al. (2023, p. 19) encontram a efetividade da participação como condição suficiente compartilhada pelos dois planos que compararam; é conclusão de dois casos, não lei geral.
+
+Que a cadeia química do tratamento do bambu é externa. A origem dos solventes, preservantes e acabamentos não foi conferida neste texto, e identificar um fabricante em dossiê europeu não prova que ele forneça o ingrediente do produto brasileiro.
 
 Que Montaigne, Rousseau ou Graeber e Wengrow medem o Brasil. Eles dão critério e crítica, não dado.
 
@@ -272,13 +276,13 @@ Depois de percorrer cinquenta e três obras, o que se pode dizer sobre o estado 
 
 O que falta é outra coisa, e é mais grave. Falta capacidade de decidir com esse conhecimento, e falta quem possa mantê-la depois que o projeto acaba.
 
-As obras deste corpus dizem isso em três registros que se repetem. No registro da política, Florestan mostra que a modernização brasileira não precisou universalizar direitos para se consolidar, e Rolnik mostra que a regra urbanística bem-feita convive com exclusão intacta. No registro da obra, Scott mostra que o empreendedor anuncia o sucesso e se retira, deixando a população com o custo, e Garrefa e Villa mostram que quem produz resiliência no conjunto entregue é a própria comunidade, com ampliação informal e sem assistência técnica. No registro da cadeia produtiva, Rodrigues mostra que a bioeconomia amazônica tem uma visão comunitária que disputa espaço com a visão biotecnológica, e a disputa não está resolvida.
+As obras deste corpus dizem isso em três registros que se repetem. No registro da política, Florestan mostra que a modernização brasileira não precisou universalizar direitos para se consolidar, e Rolnik mostra que a presença de boa regulação urbanística não aparece associada a menor exclusão territorial no universo que estudou. No registro da obra, Scott mostra que o empreendedor anuncia o sucesso e se retira, deixando a população com o custo, e Garrefa e colegas mostram que quem produz resiliência no conjunto entregue é a própria comunidade, com ampliação informal e sem assistência técnica. No registro da cadeia produtiva, Rodrigues e colegas mostram que a bioeconomia amazônica tem uma visão comunitária que disputa espaço com a visão biotecnológica, e a disputa não está resolvida.
 
-Lidos juntos, esses três registros dizem a mesma coisa. O Estado brasileiro entrega obra, entrega programa e entrega lei, e raramente entrega capacidade. O que ele transfere ao morador, na maioria dos casos, é o risco: a casa que ele não pode ampliar sem virar risco estrutural, o conjunto que ele tem de transformar em bairro com as próprias mãos, o território que ele tem de defender quando o empreendedor se retira.
+Lidos juntos, esses três registros sustentam a tese deste autor, que é interpretação política e não frequência medida: o Estado brasileiro entrega obra, entrega programa e entrega lei e, nos casos examinados neste corpus, raramente entrega capacidade. O que ele transfere ao morador, nesses casos, é o risco: a casa que ele não pode ampliar sem virar risco estrutural, o conjunto que ele tem de transformar em bairro com as próprias mãos, o território que ele tem de defender quando o empreendedor se retira.
 
-E é aqui que o viés ambiental desta leitura deixa de ser um tema entre outros. A crise climática não é um capítulo a mais no problema da desigualdade, é o que transforma o risco individual em risco coletivo, e no Brasil ele recai primeiro sobre quem já está no lugar errado. O conjunto habitacional impermeabilizado agrava a enchente do bairro inteiro (GARREFA; VILLA, 2021, pp. 170-171). A ocupação em encosta sem drenagem produz a morte por soterramento que Maricato mediu (MARICATO, 2003, p. 161). A restauração que não considera a renda da família não se sustenta, e a floresta que não dá retorno vira pasto (MICCOLIS et al., 2016, pp. 12-13; 26). E aqui o texto passa da medição para a previsão, e diz que é previsão. A transição energética e a economia de baixo carbono tendem a pressionar as áreas em que a população pobre está, e a leitura deste texto é que, sem capacidade local de decisão, essa pressão se resolve por remoção e não por adaptação. Nenhuma obra do corpus mediu esse efeito futuro; o que as obras medem é o padrão que permite esperá-lo.
+E é aqui que o viés ambiental desta leitura deixa de ser um tema entre outros. A crise climática não é um capítulo a mais no problema da desigualdade, é o que transforma o risco individual em risco coletivo, e no Brasil ele recai primeiro sobre quem já está no lugar errado. O conjunto habitacional impermeabilizado agrava a enchente do bairro inteiro (GARREFA et al., 2021, pp. 170-171). A ocupação em encosta sem drenagem produz a morte por soterramento que Maricato mediu (MARICATO, 2003, p. 161). A restauração que não considera a renda da família não se sustenta, e a floresta que não dá retorno vira pasto (MICCOLIS et al., 2016, pp. 12-13; 26). E aqui o texto passa da medição para a previsão, e diz que é previsão. A transição energética e a economia de baixo carbono tendem a pressionar as áreas em que a população pobre está, e a leitura deste texto é que, sem capacidade local de decisão, essa pressão se resolve por remoção e não por adaptação. Nenhuma obra do corpus mediu esse efeito futuro; o que as obras medem é o padrão que permite esperá-lo.
 
-A tese deste texto, então, não é que a desigualdade brasileira é grave. É que o enfrentamento da crise climática no Brasil vai ser decidido, na prática, por quem consegue manter um território produtivo e habitável depois que o projeto estatal termina. Onde há organização local, o programa vira capacidade: o camponês a camponês cubano incorporou mais de cem mil famílias, o plano territorial do Xingu só funcionou onde a participação social era efetiva, e a comunidade do conjunto entregue transforma a unidade em lugar de morar. Onde não há, o programa vira abandono com nome técnico.
+A tese deste texto, então, não é que a desigualdade brasileira é grave. É que o enfrentamento da crise climática no Brasil vai ser decidido, na prática, por quem consegue manter um território produtivo e habitável depois que o projeto estatal termina. Onde há organização local, o programa vira capacidade, nos casos que este texto examinou: o camponês a camponês cubano incorporou mais de cem mil famílias, o plano territorial do Xingu teve a efetividade da participação social entre as condições de sucesso dos casos estudados, e a comunidade do conjunto entregue transforma a unidade em lugar de morar. Onde não há, o programa vira abandono com nome técnico. Essas são as três trajetórias que o corpus deixa ver; a frequência com que cada uma se repete no país não foi medida aqui.
 
 Soberania social, na definição que este eixo adotou, é exatamente essa capacidade: participar da decisão, entender a técnica, produzir e manter o meio, e não herdar o risco. O que aqui se mediu sustenta a leitura de que a desigualdade é estrutural, e isso é uma interpretação que os números permitem, não uma demonstração que eles encerram. O que ele ainda não mede, e é a agenda que sobra, é quanta capacidade de decisão existe hoje onde a próxima crise vai chegar primeiro.
 
@@ -298,13 +302,13 @@ O limite dessa assistência aparece na natureza da ferramenta. Um sistema de lin
 
 Quatro obras exigem um aviso de edição, e ele fica aqui. Afonso Arinos é citado pela segunda edição, de 1976, com paginação própria, e não pela de 1937; quem citar pelo original não pode transportar estas páginas. O manifesto de Oswald de Andrade é citado por transcrição do texto de 1928, e não pela reprodução tipográfica da revista. Freire é citado pela 17ª edição brasileira, de 1987, que não reproduz o manuscrito em tudo (GADOTTI, s. d.), e por capítulo, porque o exemplar disponível não tem fólio legível; a conferência de 1960 é citada pela reimpressão da revista, com página. As obras anteriores ao século XIX, Montaigne e Rousseau, são citadas por ensaio, livro ou capítulo, e não por página, porque a paginação muda a cada edição.
 
-O que este texto não é. Não é revisão sistemática, não houve busca em bases de dados e não há amostra. É uma leitura das obras reunidas para esta pergunta, e o critério de entrada foi a pertinência ao eixo, não a exaustão. Onde o texto arrisca uma interpretação, diz que é interpretação. Onde passa da medição para a previsão, diz que é previsão. Onde não pode afirmar, a lacuna fica nomeada.
+O que este texto não é. A seleção do corpus não decorreu de busca sistemática em bases de dados e não há amostra; algumas questões receberam consulta bibliométrica dirigida em bases de citação abertas, declarada no corpo. É uma leitura das obras reunidas para esta pergunta, e o critério de entrada foi a pertinência ao eixo, não a exaustão. Onde o texto arrisca uma interpretação, diz que é interpretação. Onde passa da medição para a previsão, diz que é previsão. Onde não pode afirmar, a lacuna fica nomeada.
 
 A responsabilidade editorial é de Fabio Takwara.
 
 ## Bibliografia
 
-[1] ABREU, João Paulo Maciel de; MARCHIORI, Fernanda Fernandes; BRANDSTETTER, Maria Carolina Gomes de Oliveira. Constructability assessment of social housing projects in Brazil: a benchmarking system proposal. **Ambiente Construído**, Porto Alegre, v. 25, e146203, 2025. DOI: 10.1590/s1678-86212025000100935.
+[1] ABREU, João Paulo Maciel de; MARCHIORI, Fernanda Fernandes; SIGNOR, Regis. Constructability assessment of social housing projects in Brazil: a quantitative benchmarking system. **Ambiente Construído**, Porto Alegre, v. 25, e146203, 2025. DOI: 10.1590/s1678-86212025000100935.
 
 [2] AGRICULTURAS. **Organizações locais na promoção do desenvolvimento**. Rio de Janeiro: AS-PTA, v. 4, n. 2, jul. 2007.
 
@@ -334,7 +338,7 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [15] GADOTTI, Moacir. **Pedagogia do oprimido: leitura de seus leitores e intérpretes**. São Paulo: Acervo Moacir Gadotti, Instituto Paulo Freire, s. d.
 
-[16] GARREFA, Fernando; VILLA, Simone Barbosa; KOWALTOWSKI, Doris Catharine Cornelie Knatz. Resilience in social housing developments through post-occupancy evaluation and co-production. **Ambiente Construído**, Porto Alegre, v. 21, n. 2, p. 151-175, 2021. DOI: 10.1590/s1678-86212021000200519.
+[16] GARREFA, Fernando; VILLA, Simone Barbosa; BORTOLI, Karen Carrer Ruman de; STEVENSON, Fionn; VASCONCELLOS, Paula Barcelos. Resilience in social housing developments through post-occupancy evaluation and co-production. **Ambiente Construído**, Porto Alegre, v. 21, n. 2, p. 151-175, 2021. DOI: 10.1590/s1678-86212021000200519.
 
 [17] GRAEBER, David; WENGROW, David. **O despertar de tudo**: uma nova história da humanidade. São Paulo: Companhia das Letras, 2022 [2021].
 
@@ -344,7 +348,7 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [20] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026.
 
-[21] LIESE, Walter. **Preservation of bamboo in service**. Ljubljana: IUFRO World Congress, 1986. Academy Lecture.
+[21] LIESE, Walter. **Preservation of bamboo in service**. [S. l.: s. n.], s. d. 5 p.
 
 [22] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
 
@@ -366,7 +370,7 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [31] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
 
-[32] PEREIRA, Ana Karine. Arranjos de governança para a sustentabilidade socioambiental de megaprojetos na Amazônia. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 2, 2023. DOI: 10.1590/1679-395120210073.
+[32] PEREIRA, Ana Karine; GOMIDE, Alexandre de Ávila; MACHADO, Raphael; IBIAPINO, Marcela. Arranjos de governança para a sustentabilidade socioambiental na implementação de grandes projetos de infraestrutura na Amazônia brasileira. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 5, e2021-0073, 2023. DOI: 10.1590/1679-395120210073.
 
 [33] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
 
@@ -382,7 +386,7 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [39] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
 
-[40] RODRIGUES, Diana Cruz. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework. **Revista de Administração Contemporânea**, v. 28, 2024.
+[40] RODRIGUES, Diana Cruz; RIBEIRO, Artur da Silva; SILVA, João Paulo dos Santos da; PASSADOR, Cláudia Souza. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework integrado. **Revista de Administração Contemporânea**, v. 28, n. 6, e240223, 2024. DOI: 10.1590/1982-7849rac2024240223.por.
 
 [41] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
 
@@ -402,7 +406,7 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [49] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023.
 
-[50] SILVA, Júlio César Klipel; PEDROSO, Bruno; SILVA, Fabiana Cristina da. Can a digital platform framework advance the bioeconomy and the livelihoods of smallholders in the Amazon? **Gestão & Produção**, São Carlos, v. 32, 2025.
+[50] SILVA, Júlio César Klipel; SOLIANI, Rodrigo Duarte; FERREIRA-JÚNIOR, Genildo Cavalcante; LOVRIĆ, Nataša; LOBÃO, Mario Sérgio Pedroza. Can a digital platform framework advance the bioeconomy and the sustainabilty [sic] in the Amazon?: literature review. **Gestão & Produção**, São Carlos, v. 32, e14724, 2025. DOI: 10.1590/1806-9649-2025v32e14724.
 
 [51] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024.
 
