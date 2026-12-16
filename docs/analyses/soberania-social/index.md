@@ -19,6 +19,7 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 ## Estado da arte
 
 - [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — a versão corrente, em prosa (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
+- Versões anteriores, com o HTML ao lado: [v11](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V11.md), [v10](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V10.md), [v9](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V9.md) e [a primeira versão](ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md).
 
 ## Fichas de leitura integral
 
@@ -28,10 +29,50 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 - [Ipea — Como construir políticas públicas](ipea-como-construir-politicas-publicas.md)
 - [Rousseau 1755 — Discursos sobre a origem da desigualdade](rousseau-1755-discurso-desigualdade.md)
 - [Rousseau 1762 — Do contrato social](rousseau-1762-contrato-social.md)
+- [Lahontan 1704 — Dialogues avec un sauvage](lahontan-1704-dialogues-avec-un-sauvage.md)
+- [Oswald 1928 — Manifesto Antropófago](oswald-1928-manifesto-antropofago.md)
+- [Arinos 1937 — O índio brasileiro e a Revolução Francesa](arinos-1937-indio-brasileiro-revolucao-francesa.md)
+- [Graeber e Wengrow 2021 — The Dawn of Everything](graeber-wengrow-2021-dawn-of-everything.md)
+- [Dela Bandera 2023 — O contra Rousseau de Graeber e Wengrow](dela-bandera-2023-contra-rousseau-graeber-wengrow.md)
+- [Dela Bandera 2025 — Dos tupinambá aos wendat](dela-bandera-2025-tupinamba-wendat.md)
+- [Free et al. 2014 — Mogno: idade e diâmetro](free-et-al-2014-mogno-idade-diametro.md)
+- [Silva et al. 2017 — Incêndios e dominância do bambu](silva-et-al-2017-incendios-dominancia-bambu.md)
+- [Silva et al. 2024 — O Fundo de Direitos Difusos e a EC 127](silva-et-al-2024-fundo-direitos-difusos-ec127.md)
+- [Jordão (AC) no Censo 2022 — esgotamento sanitário](jordao-ac-censo-2022-esgoto.md)
+- [Verbetes biográficos oficiais dos autores](biografias-dos-autores-fontes.md)
 
-## Recorte do eixo
+## Documentos institucionais e normas
+
+- [Censo Demográfico 2022 — características dos domicílios (IBGE)](ibge-censo-2022-caracteristicas-domicilios.md)
+- [Relatório final da CPI das ONGs (Senado Federal, 2023)](cpi-ongs-relatorio-final-2023.md)
+- [Edital Jatuarana 2025 — concessão florestal](edital-jatuarana-2025-concessao-florestal.md)
+- [Instrução Normativa IBAMA nº 7/2003 — PMFS com mogno](in-ibama-07-2003-mogno.md)
+- [Instrução Normativa MMA nº 5/2006 — PMFS na Amazônia Legal](in-mma-05-2006-pmfs.md)
+
+## Documentos do eixo
 
 - [Recorte do eixo social (R1)](RECORTE_EIXO_SOCIAL_R1.json)
+- [Mapa de obras do eixo](MAPA_OBRAS_EIXO.json)
+- [Como citar obra sem custódia](COMO_CITAR_SEM_CUSTODIA.md)
+- [Registro de conferência do estado da arte](REGISTRO_CONFERENCIA_ESTADO_DA_ARTE_SOBERANIA_SOCIAL.json)
+
+## Instrumentos de pesquisa e registros
+
+- [Rastreio do eixo — relatório](RASTREIO_EIXO_RELATORIO.md)
+- [Triagem de escopo — 106 fichas com binário, 64 do eixo](TRIAGEM_ESCOPO_106.md)
+- [Reprocessamento das 64](REPROCESSAMENTO_64.md)
+- [Leitura ancorada das 22](LEITURA_ANCORADA_22.md)
+- [Repasse do Release 1 à revisão documental](REPASSE_RELEASE1_REVISAO.md)
+- [Correção do corpus Graeber e Wengrow](CORRECAO_CORPUS_GRAEBER_WENGROW.md)
+- [Plano de expansão — material e técnica](PLANO_EXPANSAO_MATERIAL_E_TECNICA_20261208.md)
+- [Plano de aquisição de cinco autores](PLANO_AQUISICAO_CINCO_AUTORES_20261208.md)
+- [Plano — Nicolelis, IA e o usuário](PLANO_NICOLELIS_E_IA_20261208.md)
+- [Brief de decisão — a citação de Sagan](BRIEF_DECISAO_CITACAO_SAGAN_20261208.md)
+- [Fichas de situação — Sagan e Freire](FICHAS_DE_SITUACAO_SAGAN_E_FREIRE_20261208.md)
+- [Handoff — voláteis e preservativos externos de bambu](HANDOFF_VOLATEIS_E_PRESERVATIVOS_EXTERNOS_20261208.md)
+- [Levantamento MQTF](LEVANTAMENTO_MQTF.md)
+- [Os números do DIAG_009 conferidos](NUMEROS_DIAG009_CONFERIDOS.md)
+- [Escopo da PR](ESCOPO_DA_PR.md)
 
 ## Fundamentos absorvidos
 
