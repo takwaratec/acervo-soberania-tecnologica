@@ -71,7 +71,10 @@
  "resumo": {
   "total": 2,
   "por_decisao": {
-   "PASS": 2
+   "PASS": 2,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A17: é resumo estendido de 1 página; o desenvolvimento está na tese de 2021, que também foi obtida."

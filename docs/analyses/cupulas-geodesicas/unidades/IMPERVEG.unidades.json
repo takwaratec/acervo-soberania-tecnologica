@@ -147,7 +147,9 @@
   "total": 10,
   "por_decisao": {
    "PASS": 8,
-   "REVISAR": 2
+   "REVISAR": 2,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "IMPERVEG-U10: o painel NAO foi apresentado - vedado citar como comunicacao em evento",

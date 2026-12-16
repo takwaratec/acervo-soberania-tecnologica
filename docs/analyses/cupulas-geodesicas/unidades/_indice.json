@@ -1,14 +1,12 @@
 {
  "schema": "ACERVO_INDICE_UNIDADES/1",
  "gaveta": "cupulas-geodesicas",
- "gerado_em": "2026-12-07",
+ "gerado_em": "2026-12-16",
  "metodo": "fitz (PyMuPDF 1.24.14), pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
  "total_unidades": 167,
  "por_decisao": {
   "PASS": 162,
-  "REVISAR": 5,
-  "FAIL": 0,
-  "UNKNOWN": 0
+  "REVISAR": 5
  },
  "fontes": [
   {
@@ -16,10 +14,7 @@
    "ficha_id": "FICHA_A01_Fuller_US2682235A",
    "unidades": 7,
    "por_decisao": {
-    "PASS": 7,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 7
    },
    "sha256": "f26b6364716362f15f6fc01743f9911a7ad99ae3628115d0db57d2585c9b7e6c",
    "slug": "fuller-1954-building-construction"
@@ -29,10 +24,7 @@
    "ficha_id": "FICHA_A02_South_US4155967A",
    "unidades": 7,
    "por_decisao": {
-    "PASS": 7,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 7
    },
    "sha256": "eb0e806ed0b9340bba7c7184ed42a7048103d53e6b6167a828155d7aa1e54edd",
    "slug": "south-1979-building-structure-method"
@@ -42,10 +34,7 @@
    "ficha_id": "FICHA_A03-S1_Park_2022_Wind_Pressure_Spherical_Domes",
    "unidades": 12,
    "por_decisao": {
-    "PASS": 12,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 12
    },
    "sha256": "d3f1f6e6b57994824077ac8afc750e621948fec42ad2ba4d94296e2cc888f8f0",
    "slug": "park-et-al-2022-wind-pressure-spherical-domes"
@@ -55,10 +44,7 @@
    "ficha_id": "FICHA_A04-S1_WREC_2011",
    "unidades": 7,
    "por_decisao": {
-    "PASS": 7,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 7
    },
    "sha256": "183d1dc9bb987b352e80f10bd4edda97363d7253a8b2c8dbc6886c049f8d1adb",
    "slug": "faghih-bahadori-2011-thermal-performance-domed-roofs"
@@ -68,10 +54,7 @@
    "ficha_id": "FICHA_A05_Gonzalez_Aviles_2024_Energy_Benefits_Geodesic_Domes",
    "unidades": 9,
    "por_decisao": {
-    "PASS": 9,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 9
    },
    "sha256": "fbd91e6824d9e66683fc8ad5cf4f00445ac03a2740721977d6608616a5ae05da",
    "slug": "gonzalez-aviles-et-al-2024-energy-benefits-geodesic-domes"
@@ -81,10 +64,7 @@
    "ficha_id": "FICHA_A06-S1_Velasco_Vega_2023_Thesis",
    "unidades": 5,
    "por_decisao": {
-    "PASS": 5,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 5
    },
    "sha256": "c0c0b340d73f0c2a1617f7e7df122f2b389bf0080e70c78f2053aa7682215205",
    "slug": "velasco-vega-2023-thin-shell-concrete-dome"
@@ -95,9 +75,7 @@
    "unidades": 6,
    "por_decisao": {
     "PASS": 5,
-    "REVISAR": 1,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "REVISAR": 1
    },
    "sha256": "f180c4a9ce4892e9ffbdcf84e34a0401324c0c8724ff69c05ccdc644d5047068",
    "slug": "mncwango-allopi-2019-expanded-polystyrene-dwellings"
@@ -107,10 +85,7 @@
    "ficha_id": "FICHA_A08_FEMA_P361_2021",
    "unidades": 5,
    "por_decisao": {
-    "PASS": 5,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 5
    },
    "sha256": "0b81273471fd6a6fd63105cea063be6f95fa557017c13aee90d3982160944218",
    "slug": "fema-2021-safe-rooms-tornadoes-hurricanes"
@@ -120,10 +95,7 @@
    "ficha_id": "FICHA_P01-01_ICC_500_2020",
    "unidades": 5,
    "por_decisao": {
-    "PASS": 5,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 5
    },
    "sha256": "821a8169eb7edfe57b4b714e672dddf53f39d80982700b621f56f528c7e072bd",
    "slug": "icc-500-2020-highlights-storm-shelters"
@@ -133,10 +105,7 @@
    "ficha_id": "FICHA_KUMAMOTO_2016_CASAS_DOMO_EPS",
    "unidades": 4,
    "por_decisao": {
-    "PASS": 4,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 4
    },
    "sha256": "766711039e345972b9baa11261bec2338fc98173314e7c01bd70cfe1bf901797",
    "slug": "kumamoto-2016-casas-domo-eps"
@@ -146,10 +115,7 @@
    "ficha_id": "FICHA_MAY_2015_JENA_ZEISS_DYWIDAG",
    "unidades": 5,
    "por_decisao": {
-    "PASS": 5,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 5
    },
    "sha256": "39ded5a3bc578e9b72a79172e6b132dee4fed74dd38c6d20d63c043cdb0b8cdb",
    "slug": "may-2015-shell-sellers-zeiss-dywidag-jena"
@@ -159,10 +125,7 @@
    "ficha_id": "FICHA_MINKE_BUILDING_WITH_BAMBOO",
    "unidades": 8,
    "por_decisao": {
-    "PASS": 8,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 8
    },
    "sha256": "ce2a625e24a34799e27bd5be17979969e14bf19c531c8f745cedd70954407730",
    "slug": "minke-building-with-bamboo"
@@ -173,10 +136,7 @@
    "slug": "fuller-1969-manual-nave-espacial-terra",
    "unidades": 4,
    "por_decisao": {
-    "PASS": 4,
-    "REVISAR": 0,
-    "FAIL": 0,
-    "UNKNOWN": 0
+    "PASS": 4
    },
    "sha256": "07945034fa86f3951eecb5205f98f8d31961a314eb1ed0c6c9c8e6c7b7b477f5"
   },
@@ -189,7 +149,7 @@
     "PASS": 8,
     "REVISAR": 2
    },
-   "sha256": "44ea04ea0fb3c0dbcd16d25ea24fca2e275654fdaaa519de1bb464a5a66845f6"
+   "sha256": "92c1a02f457c1326d68cd35806bdeffa5e7e5b3991dc467bea70cca985b9945e"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/IMPERVEG.unidades.json",
@@ -200,7 +160,7 @@
     "PASS": 8,
     "REVISAR": 2
    },
-   "sha256": "6b1f80719da4e791ab8c5a2920cda7a4dfc7a3ff6e8a7be9efdfc61ee324ef0f"
+   "sha256": "5d5fdda3a1ff914e3d3e4a15cb15fe91a43438b0a34dd1350b962d656afe7eb8"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A09.unidades.json",
@@ -209,7 +169,7 @@
    "por_decisao": {
     "PASS": 6
    },
-   "sha256": "150cb10a8f2f3a2a984157c39b1e4681cc268dfed49ba70880721c52116f1279",
+   "sha256": "86822c870cf48b9830bb47bba65c81431c212c4ad4cbc684385f74ad64bee6cd",
    "slug": "ostapiv-2018-cupulas-geodesicas-bambu"
   },
   {
@@ -219,7 +179,7 @@
    "por_decisao": {
     "PASS": 6
    },
-   "sha256": "6c7714eeb48c256c173b83da57262808a3326ddb348844a425b6fc4c1f4e58df",
+   "sha256": "7b0decaf1b9bad9fb0ca45050272beabc11a514bc0757012d2c33f6e41dbc807",
    "slug": "ostapiv-2020-estruturas-geodesicas-tirantes"
   },
   {
@@ -229,7 +189,7 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "b9a028d6aada801eaa18b47317df8d0cddcbe4e100429a9ab8322372ad4d8123",
+   "sha256": "fdc4e7288ecbe0a52575c3bf3a2975467da1b0b75632078f798a58a419624d4b",
    "slug": "rottke-2004-bamboo-dome-rwth"
   },
   {
@@ -239,7 +199,7 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "8a2d1d3dbd196c14b4c220eae689fe2cfea6263a3ab2854eaa043bde761ebd2a",
+   "sha256": "44f4d71074ee9c549d7bda8529879404b230a4c87d04c554220dd6fe550dfaa6",
    "slug": "teles-2016-fuller-lild-pucrio"
   },
   {
@@ -249,7 +209,7 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "f00071113401cd6fbcb503dabc936126d63957d4806aecd326e0b606cd28a3a1",
+   "sha256": "e8bed7293570e60c6814d8a4095217b5369625f031eb015ed5eaa8d355ca93f9",
    "slug": "marinho-2013-pu-mamona-particulas-bambu"
   },
   {
@@ -259,7 +219,7 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "4c4d8204a24b8b689af1f36fdf75c057c09b6ecd94b2a27d8a397de19fb88770",
+   "sha256": "a120bfe580ee2c3ddb17d012142feac50586fe79009854b76dcf4c387bcebc09",
    "slug": "rusinque-2009-tenacidade-modo-i-ii"
   },
   {
@@ -269,7 +229,7 @@
    "por_decisao": {
     "PASS": 5
    },
-   "sha256": "15ff1c22e8e15d395f25dd1e32656a6ab7d4264ac81d004212981368f55ef1db",
+   "sha256": "b4f38988df4e321e1d0a1f6f09cab432cbd99e222daf370a41be9afe2bd012bf",
    "slug": "seixas-2024-juntas-flexiveis-esmagamento"
   },
   {
@@ -279,7 +239,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "207148260f5c862a5e6064c41fc91d46f74fdf688d13f2dd0f4e1cd4c07543b4",
+   "sha256": "5d14acd3c9ebe806b468765fbc8e646c50806bb909f7a21593aadd079fabae9a",
    "slug": "lao-2021-conexoes-estruturas-bambu"
   },
   {
@@ -289,7 +249,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "cc00b97b59e77eee5a557362f540452f7779b7700530269b84d49e50d3c820cd",
+   "sha256": "1fa93777309871d007102de1beabb4f15ba9e23bd6b4e585ea563dbb53ebdc2b",
    "slug": "torres-2019-deployable-bamboo-dome"
   },
   {
@@ -299,7 +259,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "7e202c92b9b8b4da76e8a6e62a8ff324c98239b84f32e12f27e1daf7855c809b",
+   "sha256": "ffe8bdbd6af97299a851ccc2261551c73ee539d7e877001aacb6ad5f78678a5d",
    "slug": "abanoz-2025-bamboo-dome-digital"
   },
   {
@@ -309,7 +269,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "3211e257d007d25c0f632a7bd1512c37deb6a3b3d34e66fc683e879b31e49398",
+   "sha256": "c3da0e2e617da55140d86086e3489976a7433f84f8d1fe30e96f7ce6b50fe9ed",
    "slug": "melo-2014-lild-estruturas-autoportantes"
   },
   {
@@ -319,7 +279,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "11baab5b3c8a8dd59cf44636d5555ecfecc999015597be42ca983682b4416d13",
+   "sha256": "7d9042c6e3f86cb1f8fdedc4b07208eb0be5b364d5e2359fcd58474dca4cc0f6",
    "slug": "torres-2021-domos-desplegables-tese"
   },
   {
@@ -329,7 +289,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "4039f7d3ff0a821ce1293dc6f7133c52e636c08265f05a6917e87ab352dbf1ed",
+   "sha256": "5da89f0098ce835fa4b13434889cae1ad753fac52c1a476fad473c873ec3daa3",
    "slug": "iso-22156-2022-capacidade-ligacoes"
   },
   {
@@ -339,7 +299,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "aca04db58a45906c7c753e30c4aecb9d1197b824f6649fcfbaf661dcc7fa2cce",
+   "sha256": "6569c69715da1b152f8e50487363dbb5c52bc00a79858483a7c4ffa775a06574",
    "slug": "dolci-carvalho-2020-controle-mecanico-vila-velha"
   },
   {
@@ -349,7 +309,7 @@
    "por_decisao": {
     "PASS": 1
    },
-   "sha256": "65832e01f133699eeed9711c3f78b3f649b65f815cacf6f2fbf9d88f3714759d",
+   "sha256": "a0450186ab9f2ca9fadf6b18a6e0413d0571187809cdd3d0f80a7bfc696ab16d",
    "slug": "drumond-wiedman-2017-bambus-no-brasil"
   },
   {
@@ -359,7 +319,7 @@
    "por_decisao": {
     "PASS": 3
    },
-   "sha256": "eb8408f807fa2897b6c01f91bf12ec7b35a9d51cd7b8039de3c2dc23cfe7ecd6",
+   "sha256": "7de7cdee56fff5dffb6415c15198062271c4a7b621992548520595103a85f4e2",
    "slug": "brasil-lei-12484-2011"
   },
   {
@@ -369,7 +329,7 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "6472a961c6ee36d0d6272a65423690c5bff4425720ba847b0981f3573c1eebb1",
+   "sha256": "bfa2c253afc0ddf18094a8fa65ff75108dbc1415f9df2c294f6db5274bb140c1",
    "slug": "sasahara-2025-aderencia-bambu-concreto"
   },
   {
@@ -379,7 +339,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "c9995189d133bb5ca80d46fe9393e6461c324284a34012e8bb3c096cd1e39843",
+   "sha256": "47862ac53127696f3991161a63723960a710bd841e195f9abe26c64dfac50911",
    "slug": "pahuja-2025-aderencia-bambu-tratamentos"
   },
   {
@@ -389,7 +349,7 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "b9ea7985c5418727c2a803513fd5947a2da2cc0d76a507dfa6a55e389d1ad0cc",
+   "sha256": "0eb09e5756a84704c6c674e7364ce1df522e553e472c349d2eb71f445f384aa1",
    "slug": "portaria-iap-59-2015"
   }
  ],

@@ -158,7 +158,10 @@
  "resumo": {
   "total": 5,
   "por_decisao": {
-   "PASS": 5
+   "PASS": 5,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A11-U03: DEFEITO NO CAPÍTULO — o domo foi montado em Luxemburgo (Lasauvage e acampamento 4u), não na RWTH Aachen, que apenas projetou.",

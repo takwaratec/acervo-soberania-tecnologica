@@ -208,5 +208,10 @@
   "nao_replicadas_no_drive": true,
   "motivo": "rclone gdrive-pessoal-rw exige reconexao OAuth; sem isso nao se declara custodia em nuvem",
   "nota_para_o_auditor": "As 8 novas fontes estao em disco local do pesquisador, nao no Drive. O auditor sem esse disco recebe identificador, ficha e sha256, mas nao o binario. Esta e a limitacao declarada."
+ },
+ "SUCEDIDO_POR": {
+  "arquivo": "PONTEIRO_CUSTODIA_FONTES_20261206.json",
+  "objetos_declarados": 25,
+  "motivo": "as fontes das rodadas seguintes (lotes 2 a 5, de 07/12/2026) ficaram em outra pasta do Drive; o ponteiro novo e o registro vigente, e este arquivo fica como registro historico dos 21 objetos de 04/12/2026"
  }
 }

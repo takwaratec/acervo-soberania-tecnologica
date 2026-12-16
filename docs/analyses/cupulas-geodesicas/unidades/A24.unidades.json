@@ -71,7 +71,10 @@
  "resumo": {
   "total": 2,
   "por_decisao": {
-   "PASS": 2
+   "PASS": 2,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A24-U02: 'não foram suficientes para erradicar' está no resumo, p. 907."

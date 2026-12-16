@@ -602,5 +602,40 @@
   "fonte_nao_adquirida": [
    "docs/analyses/fundamentos/santos-2021-cupula-geodesica-analise-numerica.md"
   ]
+ },
+ "atualizacao_20261216": {
+  "nota": "os contadores desta secao sao os medidos em 2026-12-05, data do recorte; o bloco abaixo e a medicao de 2026-12-16 sobre a main, e vale para leitura do estado atual",
+  "fichas": 20,
+  "fichas_homologadas_documentalmente": 17,
+  "fichas_em_revisao_documental": 3,
+  "fontes_com_unidades": 34,
+  "unidades": 167,
+  "por_decisao": {
+   "PASS": 162,
+   "REVISAR": 5,
+   "FAIL": 0
+  },
+  "citacoes": {
+   "obras": 34,
+   "ocorrencias": 134,
+   "com_arquivo_de_unidades": 134,
+   "mapa": "unidades/COBERTURA_CITACOES.json"
+  },
+  "ancoras": {
+   "total": 113,
+   "pagina_exata": 68,
+   "por_fonte": 45,
+   "sem_unidade": 0
+  },
+  "custodia": {
+   "ponteiro": "PONTEIRO_CUSTODIA_FONTES_20261206.json",
+   "objetos": 25,
+   "pasta": "gdrive-pessoal-rw:TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206/"
+  },
+  "objeto_de_leitura": {
+   "arquivo": "17-cupulas-geodesicas-edicao-de-leitura.md",
+   "bytes": 135440,
+   "sha256": "2eb2602ce1916b8128641384476d7292a7c5a86a509955642ba62241d50eb7d7"
+  }
  }
 }

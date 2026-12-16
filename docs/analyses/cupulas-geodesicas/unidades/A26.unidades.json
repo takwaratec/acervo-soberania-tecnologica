@@ -101,7 +101,10 @@
  "resumo": {
   "total": 3,
   "por_decisao": {
-   "PASS": 3
+   "PASS": 3,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A26-U03: a palavra 'monocultura' NÃO aparece na lei — a declaração do capítulo é fiel.",

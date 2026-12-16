@@ -131,7 +131,10 @@
  "resumo": {
   "total": 4,
   "por_decisao": {
-   "PASS": 4
+   "PASS": 4,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A23-U03: a Portaria 125/2009 esta REVOGADA pela 59/2015 (art. 12).",

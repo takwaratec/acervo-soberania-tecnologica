@@ -66,10 +66,12 @@ parciais, 1 refutado. Os bloqueantes e o que mudou por causa deles estão em
 enumerado) agora têm arquivo. E C5.b fechou na metade que era da R4: os dois recuperados estão
 custodiados no Drive, verificados por hash do provedor **e** reabertura.
 
-**E o estado de autorização é `NÃO SEI`.** Pela regra das três camadas, faltam duas coisas:
-o **contrato** da frente não existe (a frente está em `EM_SEMENTE`, sem nenhum `submit`), e o
-**catálogo de gavetas** está publicado numa branch, não na `main`. **Nenhum documento desta gaveta é
-homologado, e nenhum pode ser enquanto as duas faltas existirem.**
+**Estado em 2026-12-16:** o **contrato** da frente foi admitido em 06/12/2026
+(`CUPULAS-GEODESICAS-AUDITORIA-20261205-R1`), e a frente está `ABERTA` no registro R4 — é o espelho de
+`governanca/frentes/CUPULAS-GEODESICAS.json`. Esse espelho ainda carrega a medição de 02/12/2026
+(13 fichas, 71 unidades) e a nota de que a custódia não existia; os números desta página foram
+remeçidos em 16/12/2026 e estão no quadro abaixo. **A gaveta não homologa nada por si: a homologação
+é ato do soberano, documento por documento.**
 
 | documento | o que traz |
 |---|---|
@@ -81,12 +83,12 @@ homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 | `05-correcoes-ao-pacote-herdado.md` | o que foi renomeado no pacote, o que **não** foi editado, e por quê |
 | `06-auditoria-conciliacao.md` | a auditoria de ponteiros e registros: **`DIVERGENTE`**, e a autorização é **`NÃO SEI`** |
 | `ponteiro-heranca-dom-hab-r1.json` | **o ponteiro da herança** (C3): pacote `DOM-HAB-R1` por referência, com bytes, contagens e os recuperados custodiados no Drive com `sha256` e `drive_id` |
-| `fichas/` (12 arquivos) | **as fichas próprias do eixo**, no molde R4 com `ficha_id` por sobrenome de autor, DOI e fonte conferida por `sha256` |
+| `fichas/` (20 arquivos) | **as fichas próprias do eixo**, no molde R4 com `ficha_id` por sobrenome de autor, DOI e fonte conferida por `sha256` |
 | `07-fichas-com-endereco-errado.md` | o registro de que `P03-01` e `P03-02` são do eixo `pu-vegetal` e já estão publicadas lá |
 | `08-extracao-propria-e-variancia.md` | **por que `04_canonical/` não é fonte**: cada PDF foi re-extraído, e a comparação página a página revelou 41 % de perda em uma das oito |
 | `09-retrato-do-corpus.md` | **o retrato do corpus a ser homologado, com o estado da arte por pergunta do eixo** — o que o corpus sustenta, o que não sustenta, e o que falta |
-| `unidades/` | **análise semântica por unidade de todas as 11 fontes** — 71 unidades, cada uma com página, texto literal, papel semântico, sujeito, verbo, modalidade, valor tipado e decisão. Índice em `unidades/_indice.json` |
-| `10-mapa-de-cobertura-artigo.md` | artigo proposto × corpus medido: as 18 ocorrências sem ficha |
+| `unidades/` | **análise semântica por unidade de todas as 34 fontes** — 167 unidades (162 PASS, 5 REVISAR), cada uma com página, texto literal, papel semântico, sujeito, verbo, modalidade, valor tipado e decisão. Índice em `unidades/_indice.json` |
+| `10-mapa-de-cobertura-artigo.md` | artigo proposto × corpus medido: as ocorrências sem ficha (mapa de 2026-12-05) |
 | `11-faghih-duas-publicacoes.md` | as duas versões de Faghih comparadas; a de periódico é **anterior** e está fechada |
 | `12-aquisicao-jena-kumamoto-osaka.md` | aquisição nova: Jena **obtida**, Kumamoto **parcial com achado negativo**, Osaka **não obtida** |
 | `13-politica-de-descarte.md` | o que se custodia e o que se descarta — e por que Minke passou batido (título buscado era o subtítulo) |
@@ -98,9 +100,9 @@ homologado, e nenhum pode ser enquanto as duas faltas existirem.**
 ### A herança — pacote `DOM-HAB-R1`, por referência
 
 `_privado/fontes-documentais/DOM-HAB-R1/` — **917 arquivos, 317 MB**, 29 fontes em seis blocos.
-**Herda-se por referência ao pacote, não por cópia:** a R1 nunca custodiou binários, e a custódia é
-da R4 e ainda não foi feita. Os PDFs existem só na base local; duplicar agora criaria cópia sem hash
-de origem.
+**Herda-se por referência ao pacote, não por cópia:** a R1 nunca custodiou binários. A custódia dos
+binários é da R4 e foi feita em lotes no Drive — 25 objetos declarados em
+`PONTEIRO_CUSTODIA_FONTES_20261206.json`, com `sha256` e origem; os demais continuam só na base local.
 
 A pacote `DOM-HAB-R1` **não é alterado**. Ele é histórico, e fica marcado como `superseded` até a
 homologação do Release 2 — marcado, não apagado.

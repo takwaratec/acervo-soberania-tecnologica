@@ -134,7 +134,10 @@
  "resumo": {
   "total": 4,
   "por_decisao": {
-   "PASS": 4
+   "PASS": 4,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A27-U01: 1,72 ± 0,35 MPa é resultado PRÓPRIO do autor (p. 52). O arquivo que circulava como sasahara-2025.pdf é OUTRA obra — Pahuja et al. (2025).",

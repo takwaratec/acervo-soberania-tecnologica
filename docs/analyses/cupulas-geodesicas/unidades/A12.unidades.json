@@ -151,7 +151,10 @@
  "resumo": {
   "total": 5,
   "por_decisao": {
-   "PASS": 5
+   "PASS": 5,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A12-U05: a paginação citada é a do PDF; o artigo não imprime número de página do anuário."

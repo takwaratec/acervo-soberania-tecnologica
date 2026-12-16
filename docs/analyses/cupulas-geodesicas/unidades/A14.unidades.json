@@ -134,7 +134,10 @@
  "resumo": {
   "total": 4,
   "por_decisao": {
-   "PASS": 4
+   "PASS": 4,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A14-U01: 3,78 MPa é a média das QUATRO leituras de τpro (tensão média); a média das ONZE de τmax é 3,69 MPa. A tabela imprime 3,78 como 'Media'. Não há contradição.",
