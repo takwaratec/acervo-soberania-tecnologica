@@ -13,5 +13,17 @@
  "estado": "ABERTA",
  "nao_e_map": true,
  "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
- "pendencia_declarada": "docs/analyses/bambu-exotico-e-nativo nasce com a PR 261."
+ "pendencia_declarada": null,
+ "entregue": {
+  "o_que": "gaveta do eixo 06 (docs/analyses/bambu-exotico-e-nativo) na main",
+  "pr": 261,
+  "branch": "hermes/bambu-exotico-nativo-20261210",
+  "merge_commit": "836f21b3",
+  "fundido_em": "2026-12-13T00:47:08Z",
+  "arquivos": 23,
+  "gate": "Governance Check run 48989528355 — TOTAL_NO_DIFF=23 DENTRO=23 FORA=0 VEREDITO=PASS",
+  "nav": "PR 275 (EDITORIAL): 23 entradas em mkdocs.yml, commit d0ecb574",
+  "como_foi_medido": "git ls-tree -r origin/main -- docs/analyses/bambu-exotico-e-nativo = 23; git merge-base --is-ancestor 836f21b3 origin/main = NA_MAIN; 23 fichas byte-identicas ao headRefOid 3cdbcc88",
+  "medido_em": "2026-12-13"
+ }
 }
