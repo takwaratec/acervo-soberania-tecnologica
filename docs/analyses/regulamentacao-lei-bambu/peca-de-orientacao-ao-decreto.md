@@ -31,14 +31,15 @@ espelho mais citado. Terceiro, a agenda de implantação que sai daí.
 
 Esta é a versão 3, de 16 de dezembro de 2026. Ela incorpora o que as peças já publicadas das gavetas de bambu exótico e nativo e de
 tratamento químico medem, e que este documento ainda não usava: a consequência jurídica da lista federal de invasoras, a exceção estadual
-que permite usar a espécie morta, a área e o volume do nativo medidos no Acre, o registro federal de preservantes de 2024 e a distância
-entre norma, registro e aplicação no campo. A versão 2 é a que fechou as cinco portas do roteiro, e é isto que ela acrescenta.
+que permite usar a espécie morta, as 28 linhas de bambu em 24 unidades federais, a área e o volume do nativo medidos no Acre, a
+penetração acima de 90% contra retenção de 19,3% a 22,4%, a perda de eficácia do boro por lixiviação, o registro federal de
+preservantes de 2024 e a distância entre norma, registro e aplicação no campo. A versão 2 é a que fechou as cinco portas do roteiro, e é isto que ela acrescenta.
 
 A versão 2, de 16 de dezembro de 2026, fechou as cinco portas do roteiro pelo que a base aberta alcança, sem compra de norma. A
 patente foi lida na base aberta do Instituto Nacional da Propriedade Industrial; o plástico de bambu, na legislação europeia e na
 instrução da Anvisa; a concessão florestal, no pacote de consulta pública da Floresta Nacional de Altamira; e o broto, na
 instrução da Anvisa, no Compêndio de Produtos Vegetais e na norma do Codex. Os quatro tópicos saíram de ausente e passaram a
-parcial, e a tabela diz isso. Seguem ausentes seis tópicos, e são os que dependem de ato do Estado.
+parcial, e a tabela diz isso. Seguem ausentes seis tópicos, e são os que dependem de ação pública e produção de dado.
 
 ## Como ler as classificações
 
@@ -173,26 +174,29 @@ minutos.
 O Acre tem regra própria desde 2015 e tem política estadual de desenvolvimento do bambu, com articulação entre Embrapa,
 Fundação de Tecnologia do Estado, universidade federal e centro vocacional tecnológico.
 
-Fora do Acre, a situação é de divergência. O Paraná classifica o bambu-dourado na Categoria 1 da sua portaria de espécies
-exóticas invasoras, a que proíbe o plantio, e o Rio Grande do Sul o classifica como de uso consagrado. O mesmo gênero, dois
-tratamentos opostos, e não existe classificação nacional.
+Fora do Acre, a situação é de divergência. O Paraná classifica Phyllostachys aurea, o bambu-dourado, na Categoria 1 da sua
+portaria de espécies exóticas invasoras, categoria em que o plantio é vedado, e a sua própria lista estadual separa os dois
+bambus:
+Phyllostachys aurea fica na Categoria 1 e Bambusa vulgaris na Categoria 2. É nas duas categorias diferentes, dentro da mesma
+lista estadual, que as duas espécies convivem, e não existe classificação nacional. A comparação com o Rio Grande do Sul, que a
+versão anterior deste documento trazia, foi retirada porque a norma estadual que a sustentaria não foi lida aqui.
 
-Mas o Paraná também já resolveu, em 2015, a parte que a federal ainda discute. A Portaria IAP número 59, de 2015, abre no art. 3º,
-§1º, exceção expressa para o uso de espécimes mortos, por exemplo o consumo ou o uso como matéria-prima, e para os subprodutos do
-processo de controle. Vivo proibido, morto de controle permitido, e a política de erradicação com aproveitamento já está desenhada
-em norma desde então.
+Mas o Paraná também já resolveu, em 2015, a parte que a federal ainda discute. A Portaria IAP número 59, de 15 de abril de 2015,
+abre no art. 3º, §1º, exceção expressa para o uso de espécimes mortos, por exemplo o consumo ou o uso como matéria-prima, e para os
+subprodutos do processo de controle. Vivo proibido, morto de controle permitido, dentro da categoria e da exceção que a norma
+desenha, e a política de erradicação com aproveitamento está desenhada em norma desde então.
 
-A lista federal de 2025 fechou o outro lado. A Portaria ICMBio número 510, de 11 de fevereiro de 2025, diz no art. 2º, §3º, que
+A lista federal de 2025 atribui o status de nociva ao bambu listado. A Portaria ICMBio número 510, de 11 de fevereiro de 2025, diz no art. 2º, §3º, que
 as espécies da Lista de Espécies Exóticas Invasoras em unidades de conservação federais são consideradas nocivas nos termos da Lei
 número 5.197, de 1967, e da Lei número 9.605, de 1998, a de crimes ambientais; e o §2º diz que a classificação como exótica
-invasora independe de sua presença na lista. A planilha de 2025 registra 28 linhas de bambu em 24 unidades federais, 14 de
+invasora independe de sua presença na lista. A planilha publicada em 2025, atualizada em 13 de julho de 2026, registra 28 linhas de bambu em 24 unidades federais, 14 de
 Bambusa vulgaris, 5 de Phyllostachys aurea, 5 de Phyllostachys reticulata e 4 de Arundo donax. A tabela está sobreposta e
 diverge dentro de si: a P. reticulata aparece em 5 unidades e, na aba de ajustes entre ciclos, como removida da lista em 15, com
 a coluna de observação em branco.
 
-O que falta é a regra federal de enquadramento, e é o que o decreto precisa dar. E falta a base: nenhum dos documentos lidos traz
-um hectare de área invadida por bambu exótico em unidade de conservação, porque a planilha registra ocorrência por unidade, sem
-área, data, método ou validação de campo.
+O que falta é a regra federal de enquadramento, e o instrumento e a competência para eventual regra de manejo precisam ser
+definidos. E falta a base: nenhum dos documentos lidos traz um hectare de área invadida por bambu exótico em unidade de
+conservação, porque a planilha registra ocorrência reportada por unidade, sem área, data, método ou validação de campo.
 
 ## Clima, o marco existe e o fator não
 
@@ -309,8 +313,8 @@ conformidade no campo, e o registro de preservante não foi examinado para a apl
 ## Inventário, um estado medido e o país sem número
 
 O estudo mais completo mede o Acre. São 4.563.688 hectares de florestas abertas com bambu do gênero Guadua, o que é 28% do
-território do estado, 21,8 bilhões de hastes e 800,1 milhões de metros cúbicos de volume, com intervalo de confiança de 95%
-medido em parcelas de 100 metros quadrados. Há uma divergência interna dos próprios autores entre 62% e 28% do território, e
+território do estado, 21,8 bilhões de hastes e 800,1 milhões de metros cúbicos de volume, com intervalo de confiança de 95%, por
+amostragem em parcelas de 100 metros quadrados. Há uma divergência interna dos próprios autores entre 62% e 28% do território, e
 este documento trabalha com o extremo baixo.
 
 O nativo tem área, volume e número de hastes. O exótico, do outro lado, tem registro de ocorrência por unidade de
@@ -343,8 +347,8 @@ rede instalada. O que não existe é a contagem nacional de cursos, de formandos
 
 ## Por que a ausência é entrega
 
-Os seis tópicos ausentes têm uma característica comum. Nenhum se fecha com pesquisa acadêmica. Todos dependem de ato do
-Estado, e é por isso que a ausência se transforma em agenda de implantação.
+Os seis tópicos ausentes têm uma característica comum. Nenhum se fecha com pesquisa acadêmica. Todos dependem de ação pública e
+de produção de dado, e é por isso que a ausência se transforma em agenda de implantação.
 
 Um decreto que mande produzir esses dados, com órgão responsável, prazo e recurso, resolve em dois anos o que uma década de
 artigo não resolveu.
@@ -574,6 +578,9 @@ INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE. Portaria nº 510, de 
 INSTITUTO AMBIENTAL DO PARANÁ. Portaria nº 59, de 2015. Lista de espécies exóticas invasoras do Estado do Paraná. Curitiba, 2015.
 
 INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS. Lista oficial de preservativos de madeira registrados. Brasília, 21 ago. 2024.
+INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE. Lista de espécies exóticas invasoras em unidades de conservação federais, planilha 2025, atualizada em 13 jul. 2026. Brasília, 2026.
+
+EMBRAPA ACRE. Estimativa de volume de bambu Guadua spp. do Acre, Amazônia, Brasil. **DELOS, Desarrollo Local Sostenible**, v. 16, n. 42, p. 471-488, 2023.
 
 BRASIL. Lei nº 11.284, de 2 de março de 2006. Gestão de florestas públicas para produção sustentável.
 
