@@ -92,6 +92,18 @@ maior parte na última década) e que **seu trabalho de divulgação incentivou 
 declara **não poder afirmar isso categoricamente**, porque não foi citado em lugar nenhum e não tinha publicação
 com DOI/ORCID que permitisse citação. Registre como hipótese.
 
+
+## Resultado da primeira rodada de busca (16/12/2026) — a registrar como ficha
+
+Busca aberta na web, só pistas: cada item ainda precisa de ficha com fonte primária conferida. Não é achado homologado.
+
+1. **Eco-friendly, o campo existe e é revisado.** Kaur, Kaur e Bhardwaj (BioResources 11(4), 2016, 10604): revisão de preservativos eco-friendly para bambu — agua de imersão, fumaça, óleo de neem, cedro, cânfora, ácidos orgânicos, extratos; poucos dados de campo. É a porta de entrada do ramo indiano; ler e fichar.
+2. **Tanino: o que existe prova eficácia parcial, não falha de método.** Gauss, Kadivar, Pereira e Savastano (Constr. Build. Mater. 2021, 282:122723): D. asper com tanino (Acacia mearnsii) + hexamina (± boro) por vácuo/pressão; durável e altamente durável a fungos mesmo após lixiviação, mas alto lixiviamento de boro. No Brasil: Bambusa tuldoides com ácido bórico 5% + tanino 1,2% (Souza/Tanac, SciELO) e Phyllostachys aurea (Xavier, UFRRJ 2004): o tratamento com mais boro foi o mais eficiente — o boro, não o tanino, carrega a eficácia nesses ensaios.
+3. **Forno a vapor saturado: o vizinho técnico existe, a aplicação com tanino não aparece na busca.** Vapor saturado em bambu é estudado como tratamento térmico (140–180 °C, 10–30 min; revisão em MDPI Forests 2026 17(11) 1383; Li et al. 2020 J. Wood Sci.: EMC cai, hemicelulose degrada). Não achei estudo de tanino/pirolenhoso introduzido como vapor saturado nos vasos do colmo — o que confirma a tese do autor em parte, sem a busca esgotada (falta busca em base paga/CNPq/Capes).
+4. **Fermit: a busca aberta só encontrou a Fermit alemã de vedação de rosca (fermit.de) — nenhum produto de tratamento de bambu.** Nome comercial genérico; o produto de ervas precisa de bula/fornecedor informado pelo autor para a busca continuar. Não declarar inexistência; declarar busca inconclusiva.
+5. **Catalisador Imperveg/Tiago: não achei publicação.** A busca não retornou artigo, patente nem laudo de Tiago Curcio Luciano sobre isocianato; achou o cadastro da Imperveg (CNPJ 10.353.799/0001-53, Aguaí-SP, desde 2008; Tiago e Donizeti Curcio Luciano sócios) e a Imperveg se declarando "atóxicos e biodegradáveis" no site, o que não é laudo. A UFSCar que aparece na busca (Assis 2025, NIPU) é outra rota (semicarbazida/ciclocarbonato), não o catalisador de mamona. Buscar em base de patentes (INPI/Espacenet) e Lattes.
+6. **Caule da banana:** achei beneficiamento de fibras (têxtil/pseudocaule, Tarachucky 2021; DATJournal 2022), não tanino extraído do caule para preservar bambu. Fica como pergunta aberta.
+
 ## O que esta agenda não propõe
 
 Não propõe comprar fonte, abrir contrato nem criar gate novo. Propõe a ordem em que a frente procuraria: primeiro
