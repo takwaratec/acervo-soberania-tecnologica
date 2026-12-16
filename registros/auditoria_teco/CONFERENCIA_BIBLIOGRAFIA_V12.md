@@ -19,7 +19,7 @@ MARICATO 2011 e [41] RIBEIRO 2014 (esta citada por titulo, sem autor-ano). Corri
 
 - [9] e [27] foram **removidas** da bibliografia (nao eram usadas no corpo; a tese que lhes corresponderia esta
   sustentada por outras obras ja citadas, Dela Bandera 2025 e Maricato 2000/2003).
-- [41] RIBEIRO 2014 ficou, e a citacao do corpo passou a `*Teoria do Brasil* (RIBEIRO, 2014)`.
+- [39] RIBEIRO 2014 (era [41] antes da remocao das duas entradas acima) ficou, e a citacao do corpo passou a `*Teoria do Brasil* (RIBEIRO, 2014)`.
 - Bibliografia: 55 -> **53** entradas; o encerramento passou a dizer «cinquenta e tres obras».
 
 Conferencia final: 53 entradas, 0 entradas sem sobrenome no corpo, 0 citacoes autor-ano sem entrada.
