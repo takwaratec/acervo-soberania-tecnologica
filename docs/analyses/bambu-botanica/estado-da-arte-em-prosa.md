@@ -30,7 +30,7 @@ declaracao_ia: "produção assistida por inteligência artificial; referências 
 ## O bambu é uma gramínea, e não uma árvore
 
 A primeira coisa a saber sobre o bambu é que ele não é uma árvore. É uma gramínea, a mesma família do
-arroz, do milho e da cana, e isso explica quase tudo o que ele é, o colmo oco dividido em nós, o crescimento
+arroz, do milho e da cana, e três traços dele decorrem disso, o colmo oco dividido em nós, o crescimento
 rápido por alongamento de entrenó, a dificuldade de se dar bem com serralheria e carpintaria como a madeira.
 A família tem nome técnico, Poaceae, divisão em doze subfamílias que a classificação de Soreng et al. (2022) registra, e o bambu é uma delas, Bambusoideae, a terceira em tamanho.
 
@@ -57,7 +57,7 @@ têm colmo lignificado e quebram a ideia de que bambu é sempre cana dura.
 
 Há um cuidado que a conta rápida perde. As contagens por tribo são as de Clark et al. (2015), e
 somam 1.482 espécies, não as 1.698 de Soreng et al. (2022). A diferença de 216 é de fonte e de ano, e as
-duas bases não se somam nem se corrigem uma pela outra. O leitor que fizer a conta e estranhar já viu o erro.
+duas bases não se somam nem se corrigem uma pela outra. A soma das três tribos não dá o total de Soreng et al. (2022), e essa diferença tem origem declarada.
 
 O conjunto das contagens que registrei, e cada uma com seu ano, é este. Soreng et al. (2022) dão 1.698
 espécies e 136 gêneros. O Bamboo Phylogeny Group, apresentado por Lynn Clark no IX World Bamboo Congress de
@@ -184,11 +184,11 @@ Humboldt e Bonpland (1806), Londoño (1989), Srivastava et al. (2019), Bhatia et
 Santos-Gonçalves (2015), as seis fontes que a lista de pendências nomeia. O leitor que quiser a página exata
 de uma citação daquelas obras não a encontrará aqui, e a ausência é declarada, não escondida.
 
-O que fecha, e fecha bem, é o quadro de classificação, com os números de Soreng et al. (2022), a divisão em três
-tribos de Clark et al. (2015), a filogenia do clado tropical de Ma et al. (2014) e a lista de gêneros do
-GRIN de 2023. O que fecha, também, é o registro dos fósseis, com a ressalva de que as medidas e a
-argumentação anatômica dos quatro artigos não foram conferidas página por página. O que fecha é a contagem
-dos nomes tupi, e a homenagem de 2026 a Londoño, com DOI registrado.
+O que é conhecido, ainda que de segunda mão, é o quadro de classificação: os números de Soreng et al. (2022),
+a divisão em três tribos de Clark et al. (2015), a filogenia do clado tropical de Ma et al. (2014) e a lista
+de gêneros do GRIN de 2023. O registro dos fósseis também está descrito, com a ressalva de que as medidas e a
+argumentação anatômica dos quatro artigos não foram conferidas página por página. E a contagem dos nomes tupi
+está na mesma condição, porque o número de 34 vem de metadado de Crossref, não de leitura do integral.
 
 O que não fecha é o resto, e a lista é curta e honesta. O PDF integral de Srivastava (2019) e de Bhatia (2025)
 não foi baixado. As obras antigas de Kunth e Humboldt foram digitalizadas na Biodiversity Heritage Library e
@@ -269,10 +269,11 @@ genéticos. A filogenia da tribo Bambuseae foi resolvida por Ma et al. (2014).
 **Taxonomia.** A classificação dos organismos em grupos. O número de espécies de bambu varia conforme a
 classificação, porque cada base aceita e sinonimiza gêneros em momentos diferentes.
 
-**Basiônimo.** O nome original de uma espécie, no gênero em que foi descrita antes de ir para outro gênero.
-Quando o gênero muda, o epíteto se mantém e o autor da descrição original passa a ser citado entre parênteses.
-Nesta gaveta, *Bambusa guadua* é nome substituído de *Guadua angustifolia*, e não basiônimo, porque foi o nome
-que a espécie tinha antes de a combinação em *Guadua* ser feita.
+**Basiônimo.** O nome que a espécie recebeu quando foi descrita pela primeira vez. Se a espécie é
+mudada para outro gênero, o epíteto se mantém e o autor do basiônimo é citado entre parênteses. Nesta
+gaveta, o nome *Guadua angustifolia* se apresenta como Kunth (1822), sem parênteses; *Bambusa guadua*, de
+Humboldt e Bonpland (1806), é o nome que a espécie tinha naquele gênero, e o registro da gaveta o chama de
+nome substituído, sem decidir aqui se ele é ou não o basiônimo.
 
 **Syn. Pl. Aequin.** Abreviatura de *Synopsis Plantarum Aequinoctialium*, a obra de Kunth de 1822 em que
 *Guadua angustifolia* foi descrita pela primeira vez.
@@ -319,49 +320,50 @@ CANAVAN, S.; RICHARDSON, D. M.; VISSER, V.; LE ROUX, J. J.; VORONTSOVA, M. S.; W
 
 CHONGTHAM, N.; BISHT, M. S. Bamboo as food and medicine. In: **Bamboo Shoot**, 2020. DOI 10.1201/9781003032939-2. [metadado de Crossref; integral não lido]
 
-CLARK, L. G. Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. **Plant Diversity**, v. 45, p. 123-124, 2023. DOI 10.1016/j.pld.2023.02.002. [metadado de Crossref]
+CLARK, L. G. Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. **Plant Diversity**, v. 45, p. 123-124, 2023. DOI 10.1016/j.pld.2023.02.002. [metadado de Crossref; integral não lido]
 
-CLARK, L. G.; LONDOÑO, X.; RUIZ-SANCHEZ, E. Bamboo taxonomy and habitat. In: **Bamboo**. Tropical Forestry. Springer, 2015. p. 1-30. DOI 10.1007/978-3-319-14133-6_1. [metadado de Crossref]
+CLARK, L. G.; LONDOÑO, X.; RUIZ-SANCHEZ, E. Bamboo taxonomy and habitat. In: **Bamboo**. Tropical Forestry. Springer, 2015. p. 1-30. DOI 10.1007/978-3-319-14133-6_1. [metadado de Crossref; integral não lido]
 
 FILGUEIRAS, T. S.; SANTOS-GONÇALVES, A. P. Tupi-guarani: fonte de informações sobre bambus nativos do Brasil. **Heringeriana**, v. 1, p. 35-41, 2015. DOI 10.17648/heringeriana.v1i1.115. [metadado de Crossref; integral não lido]
 
-GRIN-GLOBAL, USDA. Poaceae, subfamília Bambusoideae, 139 gêneros aceitos. Base atualizada em 27 abr. 2023. [consulta direta à base, sem integral]
+GRIN-GLOBAL, USDA. Poaceae, subfamília Bambusoideae, 139 gêneros aceitos. Base atualizada em 27 abr. 2023. [consulta direta à base; integral não lido]
 
 HUMBOLDT, A. von; BONPLAND, A. **Plantae Aequinoctiales**, t. 1, p. 68, 1806. [referência de IPNI e POWO; integral não custodiado]
 
-INNES, J.; DAI, Y. Future uses of bamboo. **Advances in Bamboo Science**, v. 6, art. 100103, 2024. DOI 10.1016/j.bamboo.2024.100103. [metadado de Crossref]
+INNES, J.; DAI, Y. Future uses of bamboo. **Advances in Bamboo Science**, v. 6, art. 100103, 2024. DOI 10.1016/j.bamboo.2024.100103. [metadado de Crossref; integral não lido]
 
 KUNTH, C. S. **Synopsis Plantarum Aequinoctialium**, t. 1, p. 253, 1822. [referência de IPNI e POWO; integral não custodiado]
 
-KUNTZE, O. **Revisio Generum Plantarum**, t. 2, 1891. DOI 10.5962/bhl.title.327. [metadado]
+KUNTZE, O. **Revisio Generum Plantarum**, t. 2, 1891. DOI 10.5962/bhl.title.327. [metadado de Crossref; integral não lido]
 
 LONDOÑO, X. Una nueva variedad de *Guadua angustifolia* Kunth de Colombia. **Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales**, v. 17, n. 65, p. 379-381, 1989. DOI 10.18257/raccefyn.17(65).1989.3741. [metadado de Crossref; integral não lido]
 
-LONDOÑO, X.; CLARK, L. G. Eight new taxa and two new reports of Bambuseae (Poaceae: Bambusoideae) from Colombia. **Novon**, v. 8, p. 408-424, 1998. DOI 10.2307/3391866. [metadado de Crossref]
+LONDOÑO, X.; CLARK, L. G. Eight new taxa and two new reports of Bambuseae (Poaceae: Bambusoideae) from Colombia. **Novon**, v. 8, p. 408-424, 1998. DOI 10.2307/3391866. [metadado de Crossref; integral não lido]
 
-MA, P.-F. et al. Chloroplast phylogenomic analyses resolve deep-level relationships of an intractable bamboo tribe. **Systematic Biology**, v. 63, p. 933-950, 2014. DOI 10.1093/sysbio/syu054. [metadado de Crossref]
+MA, P.-F. et al. Chloroplast phylogenomic analyses resolve deep-level relationships of an intractable bamboo tribe. **Systematic Biology**, v. 63, p. 933-950, 2014. DOI 10.1093/sysbio/syu054. [metadado de Crossref; integral não lido]
 
-MADHUSHAN; BUDDIKA; BANDARA et al. Uses of bamboo for sustainable construction: a structural and durability perspective. **Sustainability**, v. 15, n. 14, art. 11137, 2023. DOI 10.3390/su15141137. [metadado de Crossref]
+MADHUSHAN; BUDDIKA; BANDARA et al. Uses of bamboo for sustainable construction: a structural and durability perspective. **Sustainability**, v. 15, n. 14, art. 11137, 2023. DOI 10.3390/su15141137. [metadado de Crossref; integral não lido]
 
-NEES VON ESENBECK, C. G. **Agrostologia Brasiliensis**, 1829. DOI 10.5962/bhl.title.15660. [metadado]
+NEES VON ESENBECK, C. G. **Agrostologia Brasiliensis**, 1829. DOI 10.5962/bhl.title.15660. [metadado de Crossref; integral não lido]
 
-OHRNBERGER, D. **The bamboos of the world**. Elsevier, 1999. DOI 10.1016/b978-044450020-5/50001-0. [metadado de Crossref]
+OHRNBERGER, D. **The bamboos of the world**. Elsevier, 1999. DOI 10.1016/b978-044450020-5/50001-0. [metadado de Crossref; integral não lido]
 
-SORENG, R. J.; PETERSON, P. M.; ZULOAGA, F. O. et al. A worldwide phylogenetic classification of the Poaceae (Gramineae) III: an update. **Journal of Systematics and Evolution**, v. 60, n. 3, p. 476-521, 2022. DOI 10.1111/jse.12847. [metadado de Crossref]
+SORENG, R. J.; PETERSON, P. M.; ZULOAGA, F. O. et al. A worldwide phylogenetic classification of the Poaceae (Gramineae) III: an update. **Journal of Systematics and Evolution**, v. 60, n. 3, p. 476-521, 2022. DOI 10.1111/jse.12847. [metadado de Crossref; integral não lido]
 
 SRIVASTAVA, G.; SU, T.; MEHROTRA, R. C.; KUMARI, P.; SHANKAR, U. Bamboo fossils from Oligo-Pliocene sediments of northeast India with implications on their evolutionary ecology and biogeography in Asia. **Review of Palaeobotany and Palynology**, v. 262, p. 17-27, 2019. DOI 10.1016/j.revpalbo.2018.12.002. [resumo e metadado de Crossref; integral não lido]
 
-SRIVASTAVA, G. et al. The earliest fossil bamboos of China (middle Miocene, Yunnan). **Review of Palaeobotany and Palynology**, v. 197, p. 253-265, 2013. DOI 10.1016/j.revpalbo.2013.06.004. [metadado de Crossref]
+SRIVASTAVA, G. et al. The earliest fossil bamboos of China (middle Miocene, Yunnan). **Review of Palaeobotany and Palynology**, v. 197, p. 253-265, 2013. DOI 10.1016/j.revpalbo.2013.06.004. [metadado de Crossref; integral não lido]
 
-WILF, P. Eocene "Chusquea" fossil from Patagonia is a conifer, not a bamboo. **PhytoKeys**, v. 139, p. 77-89, 2020. DOI 10.3897/phytokeys.139.48717. [metadado de Crossref]
+WILF, P. Eocene "Chusquea" fossil from Patagonia is a conifer, not a bamboo. **PhytoKeys**, v. 139, p. 77-89, 2020. DOI 10.3897/phytokeys.139.48717. [metadado de Crossref; integral não lido]
 
 ## Lacunas de referência declaradas
 
 **Nenhum** dos 23 itens da bibliografia desta gaveta teve o texto integral lido nesta rodada, e o leitor que
-precisa de página tem de buscá-la na obra. A entrada existe para que ele saiba onde procurar. Toda entrada
-que traz [metadado de Crossref] (ou simplesmente [metadado]) foi citada pelo registro bibliográfico, sem o
-corpo do texto; as que dizem "integral não lido" até suprir o que a entrada nomeia. As seis obras abaixo são
-as que a peça do nome sustenta, e por isso recebem linha própria.
+precisa de página tem de buscá-la na obra. A entrada existe para que ele saiba onde procurar. Cada entrada
+leva, entre colchetes, a marca do que se teve: [metadado de Crossref; integral não lido], [resumo e metadado
+de Crossref; integral não lido], [referência de IPNI e POWO; integral não custodiado] ou [consulta direta à
+base; integral não lido]. As seis obras abaixo são as que a peça do nome sustenta, e por isso recebem linha
+própria.
 
 - **Kunth (1822)**, *Syn. Pl. Aequin.* 1: 253: obra antiga digitalizada na Biodiversity Heritage Library, não custodiada; a referência veio de IPNI e POWO.
 - **Humboldt e Bonpland (1806)**, *Pl. Aequinoct.* 1: 68: mesma condição.
