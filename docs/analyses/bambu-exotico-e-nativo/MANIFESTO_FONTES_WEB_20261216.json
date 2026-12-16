@@ -1,0 +1,63 @@
+{
+ "fonte": "busca_web_aberta_20261216",
+ "data_acesso": "2026-12-16",
+ "nota": "Leitura declarada; nao e custodia do acervo. URL e sha256 dos arquivos baixados na rodada.",
+ "arquivos": [
+  {
+   "arquivo_na_rodada": "4f71caeffa9351ffd46a12c1279ef29c.html",
+   "bytes": 714980,
+   "sha256": "c0844e2160d2da00c56901e7210f96422c63a1f7fe18aac023e58a330092ff53",
+   "url": "https://repositorio.unesp.br/entities/publication/38f953d5-4dde-4946-8e02-fa9092d94732",
+   "leitura": "Zwirn, 2025 — resumo do repositorio (Unesp)"
+  },
+  {
+   "arquivo_na_rodada": "71d915deff4fa20b24d2d5cdb03da5b1.bin",
+   "bytes": 760783,
+   "sha256": "e8b8f4f0985d275c278b2097d250c3f372efd00ce46eb27bc7af80ec99d93ba2",
+   "url": "http://seb-ecologia.org.br/revistas/indexar/anais/2017/anais/resumos/resAnexo1-0195-0027-a886bd12bacc6564bfbfe3bdbda32897.pdf",
+   "leitura": "Monteiro et al., 2017 — resumo SEB (P. aurea, EE UFMG)"
+  },
+  {
+   "arquivo_na_rodada": "799ec49b8b6eaab35d96253a3a2b5e55.html",
+   "bytes": 382459,
+   "sha256": "b446fabf1fc4552fc0801e3ca778da4d78c8b4adeb43f9169f57e372bad02ef1",
+   "url": "http://conhecer.org.br/enciclop/2021C/invasao.pdf",
+   "leitura": "Rios & Farias, 2021 — Enciclopedia Biosfera v18 n37"
+  },
+  {
+   "arquivo_na_rodada": "7b2bc5716e4658491769ee6922751bbb.bin",
+   "bytes": 75788,
+   "sha256": "271ad7323837d9a76e218ff9012b33e9349cdccc0388e7f7dfa935f71d9b21fa",
+   "url": "http://www.scielo.pt/scielo.php?lng=en&nrm=iso&pid=S0871-018X2018000100010&script=sci_arttext&tlng=pt",
+   "leitura": "Felker et al., 2018 — Rev Ciencias Agrarias 41(1)"
+  },
+  {
+   "arquivo_na_rodada": "89c0e3d076609ac0d4b0a772ea3dc437.bin",
+   "bytes": 1759058,
+   "sha256": "0c4c07fe18c6a33fddec9d5be9a7a5fae7ef641429780bd2e2fcdca3e0e74fee",
+   "url": "https://repositorio.ufjf.br/jspui/bitstream/ufjf/10249/1/monizealtomaredepaula.pdf",
+   "leitura": "Paula, 2019 — dissertacao UFJF (Merostachys nativo, nao bambu exotico)"
+  },
+  {
+   "arquivo_na_rodada": "da1d71febc1f1ae9d303b0793fa6a53a.bin",
+   "bytes": 1628944,
+   "sha256": "5116a3b0ace17517ddfdac449de807aa631b99eacabe04d936291269c40093ec",
+   "url": "https://periodicos.ufpb.br/index.php/revnebio/en/article/download/61135/35257/178893",
+   "leitura": "Silva et al., 2021 — Rev Nordestina de Biologia 29(1)"
+  },
+  {
+   "arquivo_na_rodada": "e9f026d2bd68ceed77f84bca140e040e.bin",
+   "bytes": 726845,
+   "sha256": "3cfe46c017b4db7ba21fdb6a1633f80b03fe154c4f68fb688dd18ee498e48d34",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1162950/1/2024-cppse-cap-sas-status-tendencias-sobre-especies-exoticas-invasoras-brasil.pdf",
+   "leitura": "Antar et al., 2024 — cap. 2 Relatorio Tematico EEI"
+  },
+  {
+   "arquivo_na_rodada": "econ.bin",
+   "bytes": 1283931,
+   "sha256": "e6101d95c46eaf6de9a85a55bce6f67942f773897f9dc58203010d1631339d42",
+   "url": "https://repositorio.ufla.br/server/api/core/bitstreams/0e8d7193-44c0-4782-bc56-56f17fcb1759/content",
+   "leitura": "Adelino et al., 2021 — NeoBiota 67"
+  }
+ ]
+}

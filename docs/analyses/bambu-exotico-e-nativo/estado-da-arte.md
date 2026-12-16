@@ -1,111 +1,188 @@
 ---
 tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
-fonte_primaria: fichas do eixo com fonte integral conferida (19 fichas; 27 âncoras verificadas por correspondência textual)
-titulo: "Estado da Arte — Bambu Exótico e Nativo"
-data_revisao: 2026-12-15
+fonte_primaria: fontes primárias e fontes da web aberta lidas em 2026-12-16, declaradas na Bibliografia
+titulo: "O bambu exótico está medido em pontos, não em escala: do registro sem área ao controle que não erradica"
+data_revisao: 2026-12-16
 responsavel_curadoria: Fabio Takwara
 gaveta: bambu-exotico-e-nativo
-frente: BAMBU-POLITICA
+frente: BAMBU-EXOTICO-NATIVO
 ---
 
-# Estado da Arte: Bambu Exótico e Nativo
+# O bambu exótico está medido em pontos, não em escala: do registro sem área ao controle que não erradica
 
-*Síntese curatorial baseada em evidências. Tudo o que está abaixo tem âncora, página e trecho nas fichas desta gaveta.*
+Este texto é escrito em prosa de argumento, com autor, ano e página, e fecha em discriminação: o que a leitura junto das fontes autoriza afirmar aparece separado do que ela não autoriza. Onde uma fonte é um resumo de repositório, e não o artigo, o texto diz resumo e não lhe atribui número que não foi lido. Onde a busca de 16 de dezembro de 2026 não encontrou, o texto diz que a busca não encontrou, e não afirma que não existe.
 
-## Parte 1 — Resumo executivo
+## Um país que mede um bambu e não mede o outro
 
-**O Brasil tem dois bambus, e a lei trata os dois de forma oposta.** O **nativo**, do gênero *Guadua*, tem **área medida** — **4.563.688
-hectares** no Acre, **28% do território do estado** — e **volume medido** — **800,1 milhões de m³** em **21,8 bilhões de hastes**, com
-intervalo de confiança de 95%. O **exótico** tem **registro de ocorrência em unidade de conservação**, com **CNUC, espécie e nome
-popular**, e **nenhum hectare**.
+O Brasil tem dois bambus, e a literatura medida nesta busca quantificou um deles em larga escala e o outro em pontos. O nativo, do gênero *Guadua*, tem **4.563.688 hectares** de ocorrência estimada no Acre, o que equivale a **28% do território acreano**, e **800,1 milhões de m³** em pé, com **21,8 bilhões de hastes**, num intervalo de confiança de 95% obtido sobre parcelas de 100 m² (Bayma et al., 2023, p. 4 e p. 16). O exótico **invasor** tem **28 registros em 24 unidades de conservação federais**, catorze de *Bambusa vulgaris*, cinco de *Phyllostachys aurea*, cinco de *P. reticulata* e quatro de *Arundo donax*, sem hectare na lista (ICMBio/Dibio, 2025, documento sem paginação). Há ainda **área de invasão medida em dois pontos**, que é outra base de evidência, de levantamento de campo: **34,72 ha de *B. vulgaris*** na Mata do Junco, em Sergipe (Silva et al., 2021, p. 10), e **cerca de 3 ha** de *Phyllostachys pubescens* na Estação Ecológica de Águas Emendadas, no Distrito Federal (LaPeCFaS/UnB, 2019, segmento de dados paramétricos). Há ainda **outro exótico**: o bambu **plantado comercialmente**, que tem hectare declarado e não é o mesmo que o invasor, e cujo capítulo está mais adiante. São vinte e oito linhas de planilha, sem data de observação, sem método e sem área.
 
-**A assimetria é o achado principal desta gaveta, e não é retórica.** Quem decide erradicar um exótico no Brasil decide sem base de
-área. Quem decide aproveitar o nativo decide com base de área, volume e número de hastes.
+A assimetria não é leitura do curador. Os dois números moram no mesmo corpus, sob a mesma régua de registro, e o que distingue o nativo do exótico invasor é a escala: um tem estimativa estatística sobre o território e o outro tem medida de sítio. O bambu plantado comercialmente é um terceiro objeto, com hectare declarado e sem estimativa de invasão, e aparece mais adiante. Todo o levantamento recente sobre o exótico invasor que a busca alcançou mapeia um fragmento, experimenta um controle ou cataloga ocorrência, e para ali. **O que falta ao país não é a constatação de que há bambu exótico, e sim o denominador do invasor**: área de bambu exótico em UC federal não está medida em escala, e no texto abaixo está item por item. Essa ausência não fica na prateleira, porque decide o que a política de erradicação pode prometer.
 
-## Parte 2 — Por que o tema importa
+## O estoque sem denominador
 
-**Porque estar na lista federal agora tem consequência jurídica.** O art. 2º, §3º da **Portaria ICMBio nº 510/2025** diz que as espécies
-da Lista de Espécies Exóticas Invasoras em UCs Federais **"são consideradas nocivas nos termos da Lei nº 5.197/1967 e da Lei nº
-9.605/1998"** — a lei de crimes ambientais. E o §2º fecha pelo outro lado: **a classificação como exótica invasora independe de sua
-presença na lista.** Estar fora não absolve; estar dentro abre dever de controle.
+A medida de alcance mais larga que existe em documento federal está na página institucional do ICMBio. Ela afirma que há registro confirmado de EEI de animais e plantas em **75% das unidades de conservação federais**, notadamente nas regiões sudeste e centro-oeste (ICMBio, 2026, segmento 13 do texto extraído). É a única medida de alcance do problema em UC federal, e é de registro confirmado. Não é hectare, e não separa bambu do resto da flora. Em palavras mais diretas, ela diz que três de cada quatro unidades federais têm exótica registrada; não diz quantos hectares dessas unidades são bambu.
 
-**E porque a norma estadual mais antiga já faz o que a federal ainda discute:** o Paraná, pela **Portaria IAP nº 59/2015**, mantém
-*Phyllostachys aurea* na **Categoria 1** e, no **art. 3º, §1º**, abre exceção expressa para **"o uso de espécimes mortos (por exemplo,
-consumo ou uso como matéria-prima)"** e para subprodutos do processo de controle. **Vivo proibido, morto de controle permitido** — a
-política de erradicação com aproveitamento já está desenhada em norma desde 2015.
+O que os inventários locais acrescentam é presença e área de sítio. Na Mata do Junco, em Sergipe, um levantamento por caminhada, georreferenciado por GPS, registrou **9.675 indivíduos por hectare de *Bambusa vulgaris*** junto com a dendezeira em 36,22 ha de exóticas, ou **6,17% da área total** da unidade; a área de *B. vulgaris* é de **34,72 ha**, em duas formas: a de borda e interior da mata, estendendo-se por 30,89 ha com 11.550 ind./ha, e a das nascentes e riachos, 3,83 ha com 9.675 ind./ha (Silva et al., 2021, p. 1 e p. 10). O número tem uma unidade de conservação como sujeito, não uma região; o que se pode dizer com ele é o tamanho do problema em Sergipe, não que Sergipe tenha 34,72 ha de bambu. No Parque Nacional de Brasília, o levantamento de 2013 classifica *Phyllostachys bambusoides* como espontânea e **"Invasora MA"**, estágio médio ou avançado de dispersão, e *Bambusa vulgaris* como **"Casual MA"** (Horowitz et al., 2013, p. 9). O alastramento da primeira "concorre com hegemonia" sobre outras exóticas nas áreas invadidas (Horowitz et al., 2013, p. 15). O documento do Parque Nacional de Brasília dá o estágio, não a área; e o da Mata do Junco mede a área de uma unidade, não a do país.
 
-## Parte 3 — O que o acervo reúne
+A terceira medida de área é o Distrito Federal. No projeto de controle de *Phyllostachys pubescens* na Estação Ecológica de Águas Emendadas, sob o PEAC 60224 da UnB com o IBRAM, os registros de acompanhamento declaram **cerca de 3 hectares** de bambu invadindo a vegetação nativa em 2019 (LaPeCFaS/UnB, 2019, segmento de dados paramétricos). A área vem de um projeto de extensão, sem método de medição declarado, e convive com outro registro do mesmo projeto, de **cerca de 1 hectare** em 2018 (LaPeCFaS/UnB, 2018, segmento de dados paramétricos); os dois valores estão citados como a fonte os dá, sem reconciliá-los. É precisamente o tipo de discrepância que não se resolve sem uma série de medição.
 
-**19 fichas em Nível 1 e Nível 2**, sobre 19 documentos custodiados com hash e conferência por página:
+Fora de unidade de conservação, o que a busca de 2026-12-16 encontrou foi frase de projeto, não medição. A proposta de manejo de bambu em Holambra, São Paulo, afirma que *Phyllostachys aurea* e *P. edulis* "se alastram em propriedades rurais e áreas públicas, tornando-se um grave problema", e não traz hectare (Takwara, s. d., segmento 1 do texto extraído); o roteiro de apresentação do mesmo projeto atribui à região de Campinas "mais de 12.000 hectares de bambuzais", percentuais por município e R$ 15.000/ha/ano de oportunidade perdida (Takwara, s. d., segmento de roteiro), que é fala de apresentação, sem fonte, e por isso se cita como o número que o projeto usa, não como medição. É a evidência de que o problema existe como relato de quem circula por essas terras. O texto autoral registra em nome de terceiros que existem **registros de *Bambusa vulgaris* invasora em São Paulo, Minas Gerais e Bahia**, ao lado de uma frase que diz que não há relatos de invasão no Brasil; as duas frases estão no mesmo documento, e a contradição fica aí, no mesmo parágrafo (Takwara, s. d., segmento 1 do texto extraído). Testemunho sem número é isso: o relato existe, a medida não. Os casos lembrados por quem conhece o terreno, Juiz de Fora, a Universidade de Brasília, Campinas, a placa da Unesp, não vieram acompanhados, nesta busca, de medição que autorize nome próprio no corpo do texto.
 
-- **Federal — lista e norma:** Portaria ICMBio 510/2025; Lista de EEI em UCs Federais (planilha 2025, atualizada em 13/07/2026); FAQ do
-  ICMBio sobre a lista nacional; página institucional de manejo de EEI (captura de dez/2026).
-- **Federal — ciência:** levantamento do ICMBio no Parque Nacional de Brasília (Biodiversidade Brasileira 3(2), 2013).
-- **Estadual:** Portaria IAP nº 59/2015 (texto integral e Anexo 1); artigo de Ciência Florestal 30(3), 2020, sobre controle mecânico em
-  Vila Velha; TCC da Unesp sobre Ilhabela; relatório do I Workshop de EEI do DF (IBRAM, 2018).
-- **Nativo:** Embrapa Acre — DELOS 16(42), 2023 (área, volume, hastes) e Revista ARACÊ 7(4), 2025 (bioplástico, biochar, carvão);
-  dissertação da UFAC (2019) sobre expansão de *Guadua* após exploração madeireira; revisão Postal et al. (2024) já publicada na gaveta
-  `bambu-estrutural`.
-- **Acervo autoral:** Manual Exóticas P2 (v2.1, DOI 10.5281/zenodo.18827106); textos de exóticas invasoras e da proposta de Holambra.
-- **Internacional (metadado):** CABI/ISC sobre *P. aurea*; texto de Friederich sobre invasividade de bambus.
+## Dois plantios que já mediram o exótico em hectare
 
-## Parte 4 — Principais convergências e diferenças
+Há um lugar em que o país mediu bambu exótico em hectare, e não por acidente de censo: as plantações comerciais de *Bambusa vulgaris* do Nordeste, feitas para a celulose. Elas são o estoque de bambu exótico que o país já tinha contado, e a história do que foi feito dele separa duas coisas que a palavra "exótico" mistura: o bambu plantado para produzir e o bambu que saiu do controle.
 
-**Convergência:** *Phyllostachys* de rizoma alastrante é o problema; *Bambusa* de touceira não é o mesmo problema. No PNB (2013),
-*P. bambusoides* é **"Invasora MA"** e *Bambusa vulgaris* é **"Casual MA"** — categorias diferentes na mesma tabela. Na lista do Paraná,
-a divergência se repete: *P. aurea* na **Categoria 1**, *Bambusa vulgaris* na **Categoria 2**.
+A Remade registrou, em 2005, que o Grupo Industrial João dos Santos produzia papel e celulose a partir de bambu no Nordeste. A espécie escolhida, depois de anos de pesquisa, foi a *Bambusa vulgaris*, "que produz fibra longa de alta resistência física". A Portela, em Pernambuco, fabricava 6 mil toneladas por mês de papel para embalagens e sacaria, com 20% a 30% exportados; a Itapagé, no Maranhão, 6,5 mil toneladas por mês entre kraft plano e cartões; McDonald's, Unilever, Natura e Nestlé são citados como consumidores (Remade, 2005, reproduzindo O Papel/SBS de 18/07/2003). Na assembléia legislativa do Maranhão, em 2006, o deputado Soliney Silva registrou que até novembro a fábrica produzia 5.400 toneladas de papel por mês e que o governo do estado ofereceu redução de 75% do ICMS para não haver demissão; a oferta foi recusada (AL-MA, 2006, sem paginação). A história setorial descreve a origem das plantações e do seu fim: as duas fábricas usavam fibra de palmeira para sacos de cimento, testaram o bambu com técnicos do IAC, o papel melhorou, e o plantio cresceu em larga escala a partir dos anos 80, "chegando a um total de 50 mil hectares em três décadas"; a fábrica do Maranhão foi desativada em 2006, e a de Pernambuco "agora usa papel reciclado no lugar do bambu, por motivos econômicos e não de qualidade" (BambuSC, s. d., sem paginação).
 
-**Diferença que importa:** o DF (IBRAM, 2018) concluiu apenas **"inserir na lista de espécies exóticas com potencial de invasão"** para
-*Bambusa vulgaris* — degrau menor que o do PNB e que o do Paraná. **Acharam "bambu é invasivo" seria erro de leitura das três fontes.**
+O tamanho desse estoque tem versões que não fecham entre si, e por isso se citam todas com a fonte. A Folha de S.Paulo registrou, em 2008, que o grupo "tem de 25 mil a 30 mil hectares plantados" (Folha de S.Paulo, 2008, sem paginação); a própria Folha registra, no mesmo texto, que a fábrica Itapagé parou as máquinas em dezembro de 2005, que o prefeito de Coelho Neto decretou situação de emergência por desemprego e que, segundo o prefeito, 3.700 pessoas ficaram desempregadas; e que o grupo alega ter desativado a fábrica "por causa do alto custo de escoamento da produção e de trazer a matéria-prima até a fábrica". A BambuSC fala em 50 mil hectares em três décadas, sem ano de referência. A Aprobambu, citada pelo IPAM em 2021, informa 15 mil hectares no Maranhão, 22 mil hectares na Paraíba e Pernambuco e 3.500 hectares na Bahia (IPAM, 2021, p. 8). Couto e Bruneta (2021) estimam "cerca de 30.000 ha" plantados pelo grupo no Nordeste. A revista da indústria, citada em 2006, falava, pela voz do coordenador de marketing da Itapagé, na "maior plantação de bambu em escala comercial do mundo" e em "mais de 200 mil hectares" destinados ao suporte florestal (O Papel, 2006, p. 35). **Nenhuma dessas contagens é uma medição: são declarações da empresa, de associação e de imprensa setorial, e elas divergem entre si.** O que se pode afirmar é que existiu um plantio comercial de *Bambusa vulgaris*, em escala de dezenas de milhares de hectares, no Maranhão, em Pernambuco e na Paraíba, e que ele foi dimensionado para a celulose.
 
-**Divergência declarada, não resolvida:** a planilha federal de 2025 traz *P. reticulata* na lista de **5 UCs** — incluindo **Parna
-Brasília** e **Parna Itatiaia** — e, na aba "Ajustes entre ciclos", registra a mesma espécie como **"Removida da Lista"** para **15 UCs**,
-entre elas as duas. A coluna "Observação", preenchida para outras espécies, está **em branco** nesta linha. **A gaveta usa a lista como
-está publicada e declara a divergência ao lado.**
+A produção científica usou esses plantios como laboratório. Em talhões comerciais da Paraíba, em Pedras de Fogo, no Engenho Mamoaba, com 47 hectares de área, e na fazenda Garapu, com 34,7 e 34 hectares, o estudo de Lima Neto et al. (2010, p. 253) mediu a exportação de macronutrientes de *Bambusa vulgaris* com 11 meses de rebrota, e registrou que, na Paraíba e em Pernambuco, os produtores colhiam colmos com apenas 11 meses de cultivo, bem abaixo dos cerca de 2,5 anos do manejo ideal. Foi também desses plantios que saiu o carvão ativado de *B. vulgaris* estudado por Santana (2018, resumo). É o único lugar da literatura em que o país tem, ao mesmo tempo, hectare plantado, produtividade e uso industrial de bambu exótico.
 
-## Parte 5 — Evidências técnicas
+O que restou desse plantio é a pergunta central, e a resposta que a busca alcançou é uma só. As empresas do grupo entraram em recuperação judicial em dezembro de 2022, e o plano foi homologado em 7 de fevereiro de 2025 (Relatório da Administração Judicial, 2025, p. 4). Um trabalho de campo de 2023 em Coelho Neto, posterior à falência da fábrica, relata que a parte administrativa do grupo segue em funcionamento e que, entre as funções que ainda cumpre, segundo seus funcionários, está "a continuidade das vendas de bambu" (Oliveira et al., 2026, p. 15). A própria BambuSC escreve que "os grandes plantios existentes na Região Nordeste hoje são usados por várias indústrias como biomassa na geração de energia" (BambuSC, s. d., sem paginação), e Couto e Bruneta (2021) registram que a FS Bioenergia começou em 2019 a plantar bambu em Mato Grosso para biomassa, com um viveiro de Timon, no Maranhão, fundado por quem trabalhava com o mesmo grupo em Coelho Neto; a reportagem da Globo Rural registra que o plantio experimental de 5 mil hectares em Sorriso (MT) passou a 15 mil hectares depois da primeira colheita, em 2023 (Globo Rural, 2025, sem paginação). **O que a busca alcançou indica que o plantio não morreu com a fábrica, mas migrou do uso nobre de celulose e papel para o uso de talvez o mais primário, biomassa, mas não há levantamento que diga se todo o plantio declarado continua plantado.**
 
-- **Área (nativo):** 4.563.688 ha, 28% do Acre — DELOS 16(42), 2023, p. 4.
-- **Volume (nativo):** 800,1 milhões de m³ e 21,8 bilhões de hastes, IC 95%, parcelas de 100 m² — idem, p. 16.
-- **Densidade:** até 1.515 hastes/ha (*G. weberbaueri*) e até 2.115 colmos/ha em áreas remotas — idem, p. 11-14. **Este dado está medido,
-  mas não tem ficha própria com âncora fechada**; entra aqui como leitura de página, não como ficha conferida.
-- **Ocorrência (exótico):** 28 registros de bambu em 24 UCs federais — 14 de *Bambusa vulgaris*, 5 de *P. aurea*, 5 de *P. reticulata*,
-  4 de *Arundo donax*.
-- **Alcance federal:** registro confirmado de EEI em **75% das UC federais**, sobretudo sudeste e centro-oeste — página do ICMBio.
-- **Expansão medida (exótico):** no PE Ilhabela, DAP médio dos bambus adultos cresceu **quase o dobro** do das nativas adultas, e nativas
-  regenerantes **perderam indivíduos em 75% das parcelas** — TCC Unesp 2024, inventários de 2023. **Os números vêm do resumo do
-  repositório, não do PDF** (acesso restrito); a ficha cita o resumo, e não há página do artigo conferida.
-- **Controle mecânico:** **não erradica**; serve para controle momentâneo — Ciência Florestal 30(3), 2020, p. 7-8.
+Esse último dado rearranja a pergunta do uso. Se há 25 a 30 mil hectares de bambu exótico plantado que hoje pode ser vendido como biomassa e não há um uso registrado em escala para o exótico que invade e é controlado, então a alternativa que se apresentava como remota, carvão, cavaco, briquete, não é uma proposta nova: já é o que o mercado comprou, segundo a fonte setorial, sem norma especial, onde o plantio era grande o suficiente ter comprador. **A norma sobre invasoras só trata do bambu que invade, e não do bambu que é cultura.** E, aí, a lei que existe é a que fecha o uso no controle (Paraná); no resto do país, a busca encontrou silêncio, não proibição.
 
-**Nota de conferência:** os números da Embrapa (área, volume, hastes) têm ficha com âncora de início e de fim no mesmo parágrafo da p. 16; o
-intervalo de confiança de 95% e as parcelas de 100 m² **aparecem no trecho, mas não em ficha própria** — estão aqui como leitura de página.
+## A lei que fecha o uso
 
-## Parte 6 — Lacunas, riscos e próximos passos
+A **Portaria ICMBio nº 510, de 11 de fevereiro de 2025**, deu à lista uma consequência jurídica. As espécies listadas são consideradas **nocivas nos termos da Lei nº 5.197/1967 e da Lei nº 9.605/1998** (ICMBio, 2025, p. 1). O mesmo ato fecha a saída que muitos textos assumem, de que a espécie fora da lista não é invasora, porque a **classificação como exótica invasora independe de sua presença na Lista de Espécies Exóticas Invasoras em Unidades de Conservação Federais** (ICMBio, 2025, p. 1). E o art. 1º, parágrafo único, restringe o alcance à UC federal, o que deixa a RPPN fora (ICMBio, 2025, p. 1). O desenho da norma é esse: a Portaria alcança a unidade federal; fora dela, o que paira é a lei de crimes ambientais, outro instrumento e outro regime.
 
-**Lacunas medidas nesta gaveta:**
+No Paraná, esse desenho existe desde 2015. A **Portaria IAP nº 59, de 15 de abril de 2015**, mantém *Phyllostachys aurea* na **Categoria I**, em Floresta Ombrófila Mista, Savana e Estepe, e coloca *Bambusa vulgaris* na **Categoria II**, em Formações Pioneiras de Influência Marinha (IAP, 2015, Anexo 1, p. 5). E abre a exceção de uso que interessa à pergunta sobre o que o material poderia sustentar. São exceções à Categoria 1 o **uso ou consumo de produtos ou subprodutos resultantes do processo de controle de espécies exóticas invasoras**, o transporte como resultado de ações de controle ou erradicação, e **o uso de espécimes mortos, por exemplo consumo ou uso como matéria-prima** (IAP, 2015, art. 3º, §1º). Em três verbos, o Paraná escreveu, para a Categoria I, que o vivo não é usado e o morto de controle é permitido.
 
-1. **Nenhum hectare de área invadida** por bambu exótico em documento algum lido. O lugar onde isso existiria é plano de manejo de UC e
-   relatório de erradicação — **nenhum foi obtido**.
-2. **IN ICMBio nº 19/2025 e o "Guia de Orientação para o Manejo de EEI em UC Federais"** não foram obtidos: quatro tentativas devolveram
-   erro do gov.br. **É onde estariam as metas de erradicação.**
-3. **A lista nacional do MMA está em elaboração** — não é documento citável como vigente.
-4. **O Guia de Gestão de EEI do IAT-PR** não foi obtido: três tentativas, todas 404.
-5. **O PDF do TCC de Ilhabela é de acesso restrito** — só o resumo foi lido.
-6. ~~**Cinco páginas de imagem não lidas**~~ — **lidas por OCR em 2026-12-15**: 3 no Compêndio de Compensações do DF (capa, ano, página em branco), 2 na dissertação da UFAC (ficha catalográfica, ata de defesa). Nenhuma delas contém dado de área — o buraco central do eixo segue aberto, e a leitura não o fecha.
+Esse é o ponto em que a norma muda o que a pesquisa podia fazer. No estado que fez a norma, o colmo de controle é matéria-prima autorizada. No resto do país, a superfície legal que trata o colmo é a Lei 9.605, escrita para punir e controlar, não para autorizar uso como renda. **Um estado brasileiro abriu a porta ao uso do bambu morto de controle, e a norma federal trata o mesmo colmo como destino de controle.** A consequência prática é que uma comunidade com bambu exótico e sem outra renda não pode contar com o que tem; a norma federal trata o exótico como nocivo e manda controlá-lo, e a exceção de uso está escrita em uma unidade da federação, não no país.
 
-**Riscos de leitura, declarados:**
+Há um detalhe no conflito de normas que a peça registra porque a leitura desliza. A **Portaria IAP nº 125/2009 foi revogada expressamente pela de 2015** (IAP, 2015, art. 12), e o artigo do SciELO de 2020 cita a norma anterior como vigente (Carvalho et al., 2020, p. 2). Quem lê o artigo de 2020 e conclui que o Paraná proíbe o cultivo e o uso herda a citação de uma norma que não existe mais. O que a norma vigente proíbe é cultivar, propagar, transportar, comercializar e doar o vivo, e o que permite é o produto do controle (IAP, 2015, art. 3º, §2º). A exceção não é uma liberalização ampla, é condicionada: só vale para o que veio do processo de controle. Não é lei que permite cultivar; é lei que permite **aproveitar** o que foi arrancado.
 
-- **"Nada relatos de invasão no Brasil"** — o texto do acervo autoral afirma isso e, no parágrafo seguinte, cita registros em SP, MG e BA.
-  A lista federal de 2025 é evidência pertinente contra a primeira frase, mas **não a resolve**.
-- **Citar a Portaria IAP 125/2009 como vigente** — ela foi **revogada** pela 59/2015 (art. 12). O artigo de 2020 que a cita está
-  desatualizado.
-- **Ler "está na lista" como "é invasora confirmada no local"** — a planilha registra **reporte por unidade**, sem data, método nem
-  validação de campo.
+## O controle que não chega ao número
 
-## Alcance desta peça
+O controle tem medida própria, e ela não sustenta a promessa que a norma faz. No Parque Estadual de Vila Velha, no Paraná, um experimento em blocos casualizados, com cinco tratamentos e quatro repetições, chegou à frase que importa para a gestão: **"não erradica por completo a espécie da área de invasão"**, e o conserto que o experimento autoriza é o **controle momentâneo** (Carvalho et al., 2020, p. 7). A norma trata o exótico como nocivo e manda controlá-lo; a técnica conhecida controla por um tempo. Entre as duas não existe programa nacional de medição que saiba, antes de aplicar, quanta área está sob controle, nem depois, quanta sobrou.
 
-Este é **levantamento de documentos oficiais e técnicos**, com âncora, página e trecho, para uso como **informação rastreada em decisão
-pública**. **Não é** parecer jurídico, laudo de invasão em área específica, avaliação de risco de espécie para território, nem
-manifestação sobre correção de documento oficial. **Pedido de correção ou retratação a órgão é da frente parlamentar**, que toca a
-regulamentação; esta gaveta **registra a inconsistência e segue com o dado como publicado**.
+Uma expansão foi medida. No Parque Estadual de Ilhabela, em São Paulo, o TCC de Eleftheriou (2024) acompanhou a estrutura dos bambus adultos e a regeneração nativa. O DAP médio dos bambus adultos cresceu **quase o dobro** do das nativas adultas, e as nativas regenerantes **perderam indivíduos em 75% das parcelas** (Eleftheriou, 2024, resumo). O PDF está em acesso restrito no repositório, e o número se cita pelo resumo. É a única medição de expansão de bambu exótico em UC que a busca de 2026-12-16 encontrou, e ela cobre um parque. **A taxa medida em uma UC, sem série temporal reproduzível e sem repetição em outro bioma, não sustenta política nacional.** A própria fonte diz que o método foi desenvolvido para ser replicado (Zwirn, 2025, resumo).
+
+Novo na busca de 2026-12-16 é o TCC de Zwirn (2025), da Unesp. Com uma série temporal de dez anos, **2016-2025**, de imagens Sentinel-2 e um classificador Random Forest treinado por inventário de campo, ele estimou taxa média de expansão de **0,25 ha/ano** em uma área protegida da Mata Atlântica (Zwirn, 2025, resumo). O resumo do repositório está aberto, o PDF é de acesso restrito; a taxa se cita pelo resumo, não por página. Um trabalho desse tipo em uma unidade mostra que o método começa a existir; a busca não encontrou quem o rode em escala nacional. Sem isso, a política decide com o número de um parque e com um resumo de um TCC.
+
+## O nativo medido
+
+O contraste tem números. Na estimativa da Embrapa Acre, o sub-bosque do Acre tem **4.563.688 hectares de ocorrência de bambu**, **28% do território acreano**, numa "estimativa mais realista" que a dos 7 milhões de hectares citados pela literatura anterior (Bayma et al., 2023, p. 4). Em volume, são **21,8 bilhões de hastes** e **800,1 milhões de m³** de bambu no estado, com intervalo de confiança de 95% (Bayma et al., 2023, p. 16). É hectare de *Guadua* nativa, medido no sub-bosque, não hectare de exótico. A área que o país sabe medir em escala é a do bambu que se quer ver; a do que se quer tirar mede-se por ponto.
+
+Há mais do que área. A Embrapa Acre passou o nativo à cadeia de valor, estudando o uso do bambu nativo para bioplásticos, biochar e carvão vegetal (Bayma et al., 2025, p. 1); a dissertação da UFAC mediu se a exploração madeireira favorece a expansão de *Guadua* no leste do estado (Pereira, 2019, p. 13); e a revisão neotropical discute o potencial de espécies nativas e exóticas para bioprodutos, biocombustíveis avançados e biorrefinarias (Postal et al., 2024, segmento 1). O nativo tem volumetria, revisão e projeto. O exótico invasor, até aqui, tem lista, registro e duas medidas de área mais uma de amostra; o exótico plantado conta outra história, e vem logo após a lei.
+
+## O que a literatura brasileira já mede fora das fontes deste texto
+
+A busca de 16 de dezembro de 2026 encontrou, fora das fontes já reunidas, os trabalhos que medem o bambu exótico no Brasil em fragmentos e em parcelas pequenas. Em área de floresta estacional de **Eldorado do Sul, no Rio Grande do Sul**, sob domínio de ***Bambusa tuldoides***, trinta parcelas de 12 por 12 metros, **0,432 ha**, mostraram baixa densidade de indivíduos e de espécies, indivíduos de pequeno porte, tolerantes à sombra e de dispersão zoocórica (Felker et al., 2018, resumo). Em **Curitiba**, no capão urbano do Campus III da UFPR, 34 parcelas de 10 m² em cinco linhas paralelas à borda mostraram que o bambu dourado se estabeleceu há **mais de 20 anos** e que a densidade do bambu decresce da borda para o interior, donde chega ao interior **sem sucesso no estabelecimento**. O efeito é sobre composição, riqueza, altura e diversidade verdadeira da regeneração (Rios & Farias, 2021, p. 1, p. 8). Nos dois lugares, o consenso técnico não é que "bambu é invasivo". É que **a invasão tem forma própria, medida por classe de tamanho e por mecanismo**, e essa forma ninguém mapeou para o país.
+
+Os dois trabalhos fecham a mesma rotina. Em fragmento, o problema é de borda; em planta, o problema é de exploração. **A expansão e sua dinâmica, que o gestor quer saber de antemão, não apareceu em nenhuma dessas medições** e apareceu no TCC de Zwirn (2025) como taxa em uma unidade. A série anual que o monitoramento pede não se obtém com escala de parcela. O Estado da Arte do relatório temático sobre espécies exóticas invasoras do país registra que as gramíneas exóticas invasoras predominam em ecossistemas campestres e savânicos, enquanto nas florestas predominam árvores exóticas invasoras (Antar et al., 2024, p. 50), e que **Poaceae é a família mais representada nas 1.702 espécies exóticas registradas em 365 UCs, com 180 delas** (Antar et al., 2024, p. 53). O porte do problema, em número de espécies, está conhecido. O porte do problema, em hectares, não está.
+
+## O que ninguém mede
+
+O fecho do corpo é uma lista de ausências, item por item:
+
+- **A área de bambu exótico em UC federal, em escala.** Há área em pontos, com 34,72 ha de *B. vulgaris* na Mata do Junco (Silva et al., 2021, p. 10) e cerca de 3 ha na ESECAE (LaPeCFaS/UnB, 2019), e há registro confirmado de EEI em 75% das UC federais (ICMBio, 2026). A lista de 2025 não dá área (ICMBio/Dibio, 2025). O total federal, e o total por estado, não está em nenhuma das fontes obtidas.
+
+- **Hectare de bambu exótico fora de UC.** Em Sergipe, a única medida fora de UC que a busca fechou foi um fragmento, **36,22 ha de todas as exóticas** (Silva et al., 2021, p. 1). Fora de fragmento e de plantio comercial, o que existe é a frase de projeto de Holambra e os "registros" em SP, MG e BA (Takwara, s. d., segmento 1 do texto extraído); as plantações do Grupo João Santos são dezenas de milhares de hectares declarados por parte interessada, não medição, e o que sobrou delas hoje não está mapeado em nenhuma das fontes obtidas. Nenhum documento obtido dá o hectare de bambu exótico em propriedade rural, pública ou em RPPN; o ato de 510/2025 não vale para RPPN, pela exceção do art. 1º (ICMBio, 2025, p. 1).
+
+- **A taxa de expansão em mais de um bioma.** Uma medida por DAP e número de indivíduos em Ilhabela, em um período (Eleftheriou, 2024, resumo), e uma taxa média de **0,25 ha/ano** numa série de 2016-2025 em um sítio da Mata Atlântica (Zwirn, 2025, resumo). Não há segunda série em outro bioma, e o que se anunciou como "mapear a invasão durante uma década" é também um TCC.
+
+- **O custo e a renda.** A busca não encontrou custo atribuído ao bambu exótico na estimativa de custos de invasoras do Brasil (Adelino et al., 2021). E o uso comunitário como renda, a hipótese dos bolsões que poderiam estar fazendo uso desse material, não tem, nesta busca, documento que o descreva com medida para o bambu exótico. A literatura de uso existe para o nativo no Acre e para o bambu como cultura em elaboração; para o exótico de controle, o que existe é a lei que fecha o uso.
+
+- **O destino do plantio comercial depois da fábrica.** Há uma frase de continuidade de vendas de bambu em Coelho Neto (Oliveira et al., 2026, p. 15) e a informação de que os plantios do Nordeste hoje vão para biomassa (BambuSC, s. d.); não há levantamento de área, volume, comprador, preço ou renda do bambu exótico pós-fábrica. **A conta do desperdício não pôde ser fechada**: o que existe é a ordem de grandeza declarada e uma porta de saída, não uma medição do que sobra.
+
+## O que se autoriza afirmar, e o que não
+
+**Autoriza afirmar que há bambu exótico em unidade de conservação federal**: 28 registros em 24 UCs, catorze de *Bambusa vulgaris*; e que existe registro confirmado de EEI em **75% das UC federais** (ICMBio/Dibio, 2025 e ICMBio, 2026).
+
+**Autoriza afirmar que a norma federal classifica os listados como nocivos**, nos termos das Leis 5.197/1967 e 9.605/1998, e que a classificação independe da lista (ICMBio, 2025, p. 1); e que o Paraná manteve *Phyllostachys aurea* na Categoria I e abriu, para essa categoria, exceção ao uso de **espécimes mortos** e de subprodutos do controle (IAP, 2015, art. 3º, §1º).
+
+**Autoriza afirmar que há duas medidas de expansão em UC**, cada uma em um tipo: em Ilhabela, o DAP adulto dos bambus quase dobrou e as nativas regenerantes perderam indivíduos em 75% das parcelas (Eleftheriou, 2024, resumo); na Mata Atlântica, uma taxa média de 0,25 ha/ano em série de 2016-2025 (Zwirn, 2025, resumo). E que o controle mecânico **não erradica por completo** em uma aplicação (Carvalho et al., 2020, p. 7).
+
+**Autoriza afirmar que há área medida em dois pontos**, com 34,72 ha de *B. vulgaris* na Mata do Junco, Sergipe (Silva et al., 2021, p. 10), e cerca de 3 ha de *Phyllostachys pubescens* na Estação Ecológica de Águas Emendadas, registrados em projeto de extensão em 2019 (LaPeCFaS/UnB, 2019), e uma **área de estudo** de 0,432 ha sob domínio de *Bambusa tuldoides* em Eldorado do Sul (Felker et al., 2018, resumo), que é área amostrada, não extensão total da invasão. **E não autoriza afirmar que o país tenha área estimada em escala**: não há área nacional nem por estado, e a lista de 2025 é registro por unidade, sem data, método e área.
+
+**Autoriza afirmar que existiu um plantio comercial de *Bambusa vulgaris* em escala de dezenas de milhares de hectares no Nordeste**, com as estimativas divergentes que a imprensa e as associações dão (25 a 30 mil ha em 2008; 50 mil ha em três décadas; 15 mil ha no Maranhão, 22 mil ha em PE e PB, 3.500 ha na BA) (Folha de S.Paulo, 2008; BambuSC, s. d.; IPAM, 2021, p. 8), que a produção industrial de papel e celulose a partir dele foi real (Remade, 2005; AL-MA, 2006) e que o grupo industrial está em recuperação judicial desde dezembro de 2022, com plano homologado em 7 de fevereiro de 2025 (Relatório da Administração Judicial, 2025, p. 4).
+
+**Autoriza afirmar que, segundo funcionários do grupo entrevistados em 2023, a administração segue em funcionamento e que há continuidade das vendas de bambu em Coelho Neto depois do fechamento da fábrica** (Oliveira et al., 2026, p. 15), e que há informação setorial de que os grandes plantios do Nordeste são hoje usados como biomassa para energia (BambuSC, s. d.). **Não autoriza afirmar que esses plantios estão abandonados, nem quanto rendem**: não há levantamento de área, volume, comprador ou preço; e a frase sobre vendas é relato de entrevistados, não série de dados.
+
+**Não autoriza afirmar que o bambu exótico é a maior ameaça do país**, nem que a política de erradicação está falhando. O que há é uma norma que trata o exótico como nocivo e autoriza o manejo em UC federal (ICMBio, 2026, segmento 13 do texto extraído), um controle que não erradica em uma aplicação, medidas em dois pontos e um país sem denominador.
+
+**Não autoriza afirmar que a lei impede o uso.** A norma federal classifica o bambu exótico como nocivo e o trata por controle; a exceção de uso existe no Paraná e só para o produto do controle. Fora desse ato, a busca encontrou ausência de norma autorizando o uso, não uma proibição expressa nacional. E, onde o bambu é plantio comercial, a pergunta nem se colocou: o uso já acontece, como biomassa, sem norma especial.
+
+**Não autoriza afirmar que uma comunidade esteja usando bambu exótico ou que poderia usar com renda.** A busca não encontrou documento que o meça; o relato de quem conhece o terreno é hipótese que ainda não tem fonte para medir.
+
+## O desperdício que a norma não alcança
+
+O que se pode afirmar com o que foi lido é isto: existe no Brasil um estoque de bambu exótico já plantado, em dezenas de milhares de hectares, que nasceu para virar papel e celulose; o uso do bambu para papel mudou (o MA desativou em 2006, o PE passou a papel reciclado); e o que a busca encontrou dele é um relato de continuidade de vendas e uma destinação setorial a biomassa. O uso mais primário que a norma poderia autorizar, carvão, cavaco, briquete, já é, segundo essa fonte, o uso que o mercado fez onde havia comprador. **O que se pode afirmar é que o uso mais primário já acontece sem norma especial onde há comprador; o que falta é uma norma que diga o que se pode fazer com o bambu de controle, e a busca encontrou essa norma só no Paraná.** No Paraná, a porta existe para o colmo morto do controle (IAP, 2015, art. 3º, §1º). No resto do país, a norma que existe classifica o bambu exótico como nocivo, nos termos da Lei 9.605/1998, e manda tratá-lo pelo controle nas unidades federais (ICMBio, 2025, p. 1); a página do ICMBio diz que o manejo de EEI em UC federal é autorizado seguindo a Instrução Normativa nº 19/2025 (ICMBio, 2026, segmento 13 do texto extraído), e nem uma nem outra diz o que se pode fazer com o colmo que sai do controle. O uso que poderia gerar emprego e renda, mesmo num primeiro degrau, fica sem base escrita em lei.
+
+O que falta para fechar essa conta não é opinião, é dado: área, volume e comprador do bambu exótico plantado depois da fábrica, e do controle que se faz em UC. Enquanto esses três números não existirem, a frase que se pode sustentar é a mais pobre e a mais honesta: **o Brasil tem um estoque de bambu exótico medido em dezenas de milhares de hectares declarados, uma lei que o trata como nocivo, uma exceção de uso escrita num estado só, e nenhuma medida nacional do que isso vale.**
+
+## Bibliografia
+
+**Adelino, J. R. P.; Heringer, G.; Diagne, C.; Courchamp, F.; Faria, L. D. B.; Zenni, R. D.** The economic costs of biological invasions in Brazil: a first assessment. *NeoBiota*, v. 67, p. 349-374, 2021. DOI: 10.3897/neobiota.67.59185. Texto integral, 26 páginas; não há custo atribuído a bambu. Web aberta, acesso 2026-12-16.
+
+**AL-MA — Assembleia Legislativa do Estado do Maranhão.** Soliney diz que situação em Coelho Neto é de calamidade pública. Notícia, sessão de 16 fev. 2006. 5.400 toneladas de papel por mês em novembro; proposta de redução de 75% do ICMS recusada. Web aberta, acesso 2026-12-16.
+
+**Antar, G. M.; Fabricante, J. R.; Silva-Forsberg, M. C.; Futada, S. M.; Macêdo, R. L.; Pelicice, F. M.; Petry, A. C.; Santos, G. S.; Santos, S. A.; Vieira, L. M.; Zequi, J. A. C.** Capítulo 2: Status e tendências sobre espécies exóticas invasoras no Brasil. In: Dechoum, M. S.; Junqueira, A. O. R.; Orsi, M. L. (org.). *Relatório Temático sobre Espécies Exóticas Invasoras, Biodiversidade e Serviços Ecossistêmicos*. São Carlos: Editora Cubo, 2024. p. 49-91. DOI: 10.4322/978-65-00-87228-6.cap2. Texto integral, 43 páginas; Poaceae com 180 das 1.702 espécies, p. 53; gramíneas exóticas predominam em áreas campestres e savânicas, p. 50. Web aberta, acesso 2026-12-16.
+
+**BambuSC — Associação Catarinense do Bambu.** Um pouco da história do bambu no Brasil. Página institucional, s. d. 50 mil hectares em três décadas; fábrica do Maranhão desativada em 2006; a de Pernambuco usa papel reciclado; grandes plantios do Nordeste hoje usados como biomassa. Web aberta, acesso 2026-12-16.
+
+**Bayma, M. M. A.; Pereira, J. E. S. et al.** Estimativa de volume de bambu *Guadua* spp. do Acre, Amazônia, Brasil. *DELOS — Desarrollo Local Sostenible*, v. 16, n. 42, p. 471-488, 2023. DOI: 10.55905/rdelosv16.n42-030. Texto integral, 18 páginas; 4.563.688 ha, p. 4; 21,8 bilhões de hastes e 800,1 milhões de m³, p. 16. Não mede bambu exótico e não estima estoque explorável.
+
+**Bayma, M. M. A.; Amaral, E. F. do; Afonso, D. G. et al.** Uso sustentável do bambu nativo do Acre, Amazônia, Brasil: potencial para bioplásticos, biochar e carvão vegetal. *Revista ARACÊ*, v. 7, n. 4, p. 20281-20296, 2025. DOI: 10.56238/arev7n4-266. Texto integral, 16 páginas; p. 1.
+
+**Carvalho, M. do C. D. de; Saquetta, C. R.; Corte, A. P. D.** Efeitos do controle mecânico sobre *Phyllostachys aurea* Carr. ex A. & C. Rivière no Parque Estadual de Vila Velha, PR. *Ciência Florestal*, v. 30, n. 3, 2020. DOI: 10.5902/1980509837891. Texto integral, 9 páginas; p. 2 e p. 7. Licença CC BY-NC 4.0 lida na fonte; cita a Portaria IAP 125/2009, revogada pela 59/2015.
+
+**Couto, L.; Bruneta, J. M. F. C.** The Evolution of *Bambusa vulgaris* Plantations in Brazil. Apresentação, dez. 2021, 35 páginas. Grupo João Santos com cerca de 30.000 ha plantados no Nordeste; Penha com 3.000 ha na Bahia; *Bambusa vulgaris* usada por FS Bioenergia em Mato Grosso; viveiro Irrimar, em Timon (MA), fundado por quem trabalhava com o grupo em Coelho Neto. Web aberta, acesso 2026-12-16.
+
+**Eleftheriou, I. S. (orient. Massi, K. G.)** Análise da expansão de uma espécie invasora de bambu no Parque Estadual de Ilhabela, SP. 2024. TCC (graduação) — Instituto de Ciência e Tecnologia, Unesp, São José dos Campos. PDF de acesso restrito; os números são do resumo do repositório, sem página.
+
+**Felker, R. M.; Rovedder, A. P. M.; Longhi, S. J.; Araujo, E. F.; Stefanello, M. de M.; Silva Júnior, J. C. C. da; Procknow, D.; Hummel, R. B.; Piaia, B. B.; Camargo, B.; Silva, M. P. K. L. da; Toso, L. D.** Regeneração natural em área sob domínio de bambu, no sul do Brasil. *Revista de Ciências Agrárias*, v. 41, n. 1, 2018. DOI: 10.19084/RCA17100. Resumo lido: 0,432 ha sob domínio de *Bambusa tuldoides*, Eldorado do Sul, RS. Web aberta, acesso 2026-12-16.
+
+**Folha de S.Paulo.** Após parar cidade, empresa monopoliza a campanha em Coelho Neto. 04 set. 2008. 3.700 desempregados; grupo alega alto custo de escoamento e ter de 25 mil a 30 mil hectares plantados. Web aberta, acesso 2026-12-16.
+
+**Globo Rural.** Bambu mostra potencial para fabricação de produtos sustentáveis. 31 mai. 2025. FS Energia: 5 mil ha em Sorriso (MT) em 2019, 15 mil ha após a primeira colheita (2023); 5,26 milhões de ha de bambuzais no país, entre nativos e plantados (Future Market Insights). Web aberta, acesso 2026-12-16.
+
+**Horowitz, C.; Oliveira, C. C.; Silva, M. do P.; Pacheco, A. G.; Sobrinho, F. I.** Manejo da flora exótica na Área 1 do Parque Nacional de Brasília, DF. *Biodiversidade Brasileira*, v. 3, n. 2, 2013. Texto integral, 24 páginas; p. 9 e p. 15. Não há hectare medido nesta fonte.
+
+**ICMBio.** Portaria nº 510, de 11 de fevereiro de 2025. Diário Oficial da União, 12 fev. 2025, ed. 30, seção 1, p. 66. Texto integral, 2 páginas; p. 1. Documento oficial público, sem licença de uso declarada.
+
+**ICMBio/Dibio.** Lista de Espécies Exóticas Invasoras em Unidades de Conservação Federais — planilha 2025 (atualizada em 13/07/2026). Texto integral, documento sem paginação; 28 registros no grupo "Bambu" em 24 UCs; divergência *P. reticulata* entre abas.
+
+**ICMBio.** Manejo de Espécies Exóticas Invasoras — página institucional, captura de 10/12/2026. Texto integral; licença CC BY-ND 3.0 declarada no rodapé do portal. Segmento 13: registro confirmado de EEI em 75% das UC federais.
+
+**IAP — Instituto Ambiental do Paraná.** Portaria nº 59, de 15 de abril de 2015. Texto integral, documento sem paginação; Anexo 1 — Lista Oficial de Espécies Exóticas Invasoras do Paraná, 19 páginas, p. 5. Documento oficial público, sem licença de uso declarada.
+
+**IPAM — Instituto de Pesquisa Ambiental da Amazônia.** *Potencial do uso de bambu.* Brasília: IPAM, 2021. p. 8: Aprobambu — 15.000 ha no Maranhão; 22.000 ha em Paraíba e Pernambuco; 3.500 ha na Bahia. Web aberta, acesso 2026-12-16.
+
+**LaPeCFaS/UnB.** Laboratório de Pesquisas em Construções e Fazeres Sustentáveis (PEAC 60224) — relatório de atividades, 2018. Texto autoral; documento de projeto, sem paginação. Cita área de bambuzal na ESECAE de aproximadamente 1 hectare e área da ESECAE de 10.547 hectares.
+
+**LaPeCFaS/UnB.** Construções e Fazeres Sustentáveis com Bambu (DEP Fábio Félix) e artigo Relato Popular — registros do PEAC 60224/IFB, 2019. Textos autorais; documentos de projeto, sem paginação. Área identificada de *Phyllostachys pubescens* na ESECAE de aproximadamente 3 hectares.
+
+**Lima Neto, M. C.; Bezerra Neto, E.; Barreto, L. P.; Silva, J. A. A. da.** Exportação de macronutrientes em cultivos comerciais de bambu no tabuleiro costeiro do estado da Paraíba. *Revista Árvore*, v. 34, n. 2, p. 251-257, 2010. Talhões: Mamoaba, 47,0 ha (Agrimex, Pedras de Fogo); Garapu 1, 34,7 ha; Garapu 2, 34,0 ha; 11 meses de rebrota, p. 253. Web aberta, acesso 2026-12-16.
+
+**O Papel.** Perfil de empresa: Itapagé utiliza fibra longa e virgem de bambu com exclusividade. *O Papel*, p. 35, 2006. Mais de 200 mil hectares de suporte florestal declarados; 72 mil toneladas anuais de cartões. Web aberta, acesso 2026-12-16.
+
+**Oliveira, F. de; Silva, T. V. C. B. N.; Araújo, D. D.** Um estudo de caso sobre a teoria da governança corporativa no colapso das empresas do Grupo João Santos em Coelho Neto, Maranhão. TCC — Instituto Federal do Maranhão, Campus Coelho Neto, 2026. p. 15: administração segue em funcionamento e há "a continuidade das vendas de bambu". Web aberta, acesso 2026-12-16.
+
+**Pereira, E. de F. D.** Expansão de bambu (*Guadua* spp.) em resposta à exploração madeireira no leste do Acre. 2019. 88 f. Dissertação (Mestrado em Ciência Florestal) — Universidade Federal do Acre, Rio Branco, 2019. Texto integral, p. 13; páginas 3 e 4 lidas por OCR em 15/12/2026: ficha catalográfica e ata de defesa.
+
+**Postal, M. et al.** Revisão neotropical de bambu — cadeias de valor e potencial de espécies nativas e exóticas. 2024. Documento não paginado; não mede área.
+
+**Relatório da Administração Judicial.** Recuperação Judicial do Grupo João Santos, processo nº 0169521-37.2022.8.17.2001, 15ª Vara Cível da Capital/PE — Relatório da Administração Judicial, 29 jun. 2025. Plano aprovado em AGC de 5 nov. 2024 e homologado em 7 fev. 2025. Web aberta, acesso 2026-12-16.
+
+**Remade.** Celulose a partir de bambu é produzida no nordeste. Notícia, 22 nov. 2005, reproduzindo O Papel/SBS de 18 jul. 2003. Portela: 6 mil t/mês; Itapagé: 6,5 mil t/mês; *Bambusa vulgaris*; clientes McDonald's, Unilever, Natura, Nestlé. Web aberta, acesso 2026-12-16.
+
+**Rios, R. C.; Farias, G. H.** Invasão de bambu dourado (*Phyllostachys aurea*) altera a estrutura e a diversidade da regeneração natural em um fragmento florestal urbano localizado em Curitiba, PR. *Enciclopédia Biosfera*, v. 18, n. 37, p. 312-323, 2021. DOI: 10.18677/EnciBio_2021C26. Texto integral, 12 páginas; 34 parcelas de 10 m², p. 1 e p. 3; estabelecido há mais de 20 anos, p. 8. Web aberta, acesso 2026-12-16.
+
+**Santana, G. M.** Activated carbon of bamboo (*Bambusa vulgaris*) as a prominent technology for the environmental pollutants removal. 2018. 107 p. Tese (Doutorado em Ciências Ambientais e Florestais) — Instituto de Florestas, Universidade Federal Rural do Rio de Janeiro, Seropédica, 2018. Resumo: bambu de plantios de dois anos da CEPASA; resultados. Web aberta, acesso 2026-12-16.
+
+**Silva, D. L. da; Ferreira, R. A.; Gama, D. C.** *Bambusa vulgaris* e outras espécies exóticas no Refúgio de Vida Silvestre Mata do Junco, Sergipe: uma preocupação com invasão biológica. *Revista Nordestina de Biologia*, v. 29, n. 1, 2021. Texto integral, 16 páginas; 9.675 ind.ha⁻¹ e 36,22 ha (6,17%) das exóticas, p. 1; 34,72 ha de *B. vulgaris* (30,89 ha a 11.550 ind./ha; 3,83 ha a 9.675 ind./ha), p. 10. Web aberta, acesso 2026-12-16.
+
+**Takwara, F.** Espécies exóticas invasoras — texto autoral. Contradição declarada: "não há relatos" e, no parágrafo seguinte, registros em SP, MG e BA.
+
+**Takwara, F.** Projeto de manejo de bambu em Holambra-SP — proposta. Texto autoral. Documento de projeto, não medição; sem hectare.
+
+**Takwara, F.** Projeto Cabo Verde Holambra — roteiro de apresentação. Texto autoral, s. d. Fala de apresentação, não medição: "mais de 12.000 hectares de bambuzais" na região de Campinas, percentuais por município, R$ 15.000/ha/ano, sem fonte declarada.
+
+**Takwara, F.** Manual Exóticas P2 — invasão por Poaceae e Carbono P2, versão 2.1. DOI: 10.5281/zenodo.18827106. Texto integral; licença CC BY 4.0. Não mede hectare.
+
+**Zwirn, D. (orient. Massi, K. G.; coorient. Negri, R. G.)** Mapeando a invasão de uma unidade de conservação na Mata Atlântica por bambus exóticos durante uma década. 2025. TCC (graduação em Engenharia Ambiental) — Instituto de Ciência e Tecnologia, Unesp, São José dos Campos. PDF de acesso restrito; taxa média de 0,25 ha/ano, 2016-2025, Sentinel-2, Random Forest, lida no resumo do repositório. Web aberta, acesso 2026-12-16.
+
+**Nota final.** As fontes da web aberta citadas (Adelino et al., 2021; Antar et al., 2024; Felker et al., 2018; Rios & Farias, 2021; Silva et al., 2021; Zwirn, 2025, resumo; e as sobre as usinas: AL-MA, 2006; BambuSC, s. d.; Couto & Bruneta, 2021; Folha de S.Paulo, 2008; Globo Rural, 2025; IPAM, 2021; Lima Neto et al., 2010; O Papel, 2006; Oliveira et al., 2026; Relatório da Administração Judicial, 2025; Remade, 2005; Santana, 2018) foram lidas em 16 de dezembro de 2026. As páginas nelas citadas foram conferidas no texto baixado, com exceção dos resumos, que se citam como resumos. A busca cobriu dezenas de consultas e não encontrou documento com a área de bambu exótico no Brasil em escala nacional; essa é uma ausência da busca, não uma afirmação sobre a literatura. Toda vez que este texto diz que a busca não encontrou, é a essa busca que se refere.
