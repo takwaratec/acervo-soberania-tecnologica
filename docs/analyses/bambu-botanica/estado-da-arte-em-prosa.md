@@ -30,15 +30,16 @@ declaracao_ia: "produção assistida por inteligência artificial; referências 
 ## O bambu é uma gramínea, e não uma árvore
 
 A primeira coisa a saber sobre o bambu é que ele não é uma árvore. É uma gramínea, a mesma família do
-arroz, do milho e da cana, e três traços dele decorrem disso, o colmo oco dividido em nós, o crescimento
-rápido por alongamento de entrenó, a dificuldade de se dar bem com serralheria e carpintaria como a madeira.
+arroz, do milho e da cana, e é por ser gramínea que o colmo tem a estrutura que tem, oco dividido em nós e
+com crescimento rápido por alongamento de entrenó, e não a madeira que a serralheria e a carpintaria
+dispõem.
 A família tem nome técnico, Poaceae, divisão em doze subfamílias que a classificação de Soreng et al. (2022) registra, e o bambu é uma delas, Bambusoideae, a terceira em tamanho.
 
 O número que fecha a descrição vem de Soreng et al. (2022), a classificação filogenética mundial das
 gramíneas: Poaceae tem 11.783 espécies em 789 gêneros, e Bambusoideae tem 1.698 espécies em 136 gêneros,
-divididos em três tribos e 19 subtribos. O leitor que faz a conta descobre que o bambu é pouco mais de 14% de
-toda a família das gramíneas. Esse número, todavia, não é o único que circula, e a próxima seção explica por
-quê.
+divididos em três tribos e 19 subtribos. 1.698 sobre 11.783 dá pouco mais de 14% de toda a família das
+gramíneas. Esse número, todavia, não é o único que circula, e a diferença entre as contagens é de fonte e de
+ano, como a seção sobre as tribos mostra.
 
 O gênero-tipo da subfamília é *Bambusa*, e o banco de germoplasma norte-americano (GRIN), atualizado em
 2023, lista 139 gêneros aceitos na subfamília, três a mais que Soreng et al. (2022). A diferença não é erro:
@@ -158,7 +159,8 @@ Aequin.* 1: 253 (1822), sobre o material das Américas coletado por Humboldt e B
 cita. Alexander von Humboldt e Aimé Bonpland coletaram, e Bonpland descreveu *Bambusa guadua* Bonpl., *Pl.
 Aequinoct.* 1: 68 (1806), hoje nome substituído de *Guadua angustifolia*. Christian Gottfried Nees von
 Esenbeck (1835) e Otto Kuntze (1891) fizeram combinações no gênero *Guadua*, e não são autores de
-*angustifolia*, o que não se confunde com Kunth.
+*angustifolia*, o que não se confunde com Kunth. A data de 1835 é da *Flora Brasiliensis*; a edição de Nees
+que a gaveta tem registrada é a *Agrostologia Brasiliensis*, de 1829, como a entrada da bibliografia diz.
 
 A flora neotropical tem Ximena Londoño de la Pava, que descreveu as variedades *Guadua angustifolia* var.
 *bicolor* (1989, *Rev. Acad. Colomb. Cienc.* 17(65): 379-381) e var. *nigra* (1998, com Clark, *Novon* 8:
