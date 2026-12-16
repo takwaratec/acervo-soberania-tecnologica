@@ -7,22 +7,22 @@
  "objeto": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md",
   "copia_no_pacote": "material/PUBLICADO_prosa.md",
-  "sha256": "8f988a0c82bab8d0c43d628bc4a452e2f2062f592cbd16503f3bdd2c8378a44d",
-  "bytes": 42282,
+  "sha256": "8a1d53a46d6779c55deac24be4cbb7621eb6be68125d87f0c872c952f779b075",
+  "bytes": 42910,
   "e_o_objeto": true
  },
  "derivado": {
   "arquivo": "docs/analyses/bambu-exotico-e-nativo/estado-da-arte.html",
   "copia_no_pacote": "material/PUBLICADO_leitura.html",
-  "sha256": "46784a6e58e1ffbc94f239577e6e22e51061dfc4b61c12da93a8ddcd037fd9bc",
-  "bytes": 50907,
+  "sha256": "2d120eccaf08b52267c9f63cc4312c2b688bd2639719c61c4281469bfa204f56",
+  "bytes": 51535,
   "e_o_objeto": false
  },
  "material_de_consulta": [
   {
    "arquivo": "material/LEIA.md",
-   "bytes": 367,
-   "sha256": "432e832c252d6e15065e1f11b840d8138edbcd37aceb14992efe2b5abf38b7e5"
+   "bytes": 731,
+   "sha256": "4e2e99701562953752ad611802d2f7d6d03d487c45f3065961f2bb369410aeb3"
   },
   {
    "arquivo": "material/MANIFESTO_FONTES_WEB_20261216.json",
@@ -36,13 +36,13 @@
   },
   {
    "arquivo": "material/PUBLICADO_leitura.html",
-   "bytes": 50907,
-   "sha256": "46784a6e58e1ffbc94f239577e6e22e51061dfc4b61c12da93a8ddcd037fd9bc"
+   "bytes": 51535,
+   "sha256": "2d120eccaf08b52267c9f63cc4312c2b688bd2639719c61c4281469bfa204f56"
   },
   {
    "arquivo": "material/PUBLICADO_prosa.md",
-   "bytes": 42282,
-   "sha256": "8f988a0c82bab8d0c43d628bc4a452e2f2062f592cbd16503f3bdd2c8378a44d"
+   "bytes": 42910,
+   "sha256": "8a1d53a46d6779c55deac24be4cbb7621eb6be68125d87f0c872c952f779b075"
   },
   {
    "arquivo": "material/fichas/PARECER_TECO_OCR_20261215.md",
