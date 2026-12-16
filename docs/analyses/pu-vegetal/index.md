@@ -127,7 +127,7 @@ O corpus foi herdado da R1 e está em reprocessamento pela R4. O inventário ver
 
 Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU, os usos industriais que não são PU, e a toxina.
 
-- [A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) — 90% ácido ricinoléico; o 12-hidroxiestearato de lítio da graxa de lítio; o óleo nos motores rotativos (até 30% no combustível); o biodiesel de mamona e a barreira da viscosidade (ANP 7/2008); a ricina (RIP-II, DL50 por inalação 3–5 µg/kg) e a distinção com **antraz** (*Bacillus anthracis*, bactéria).
+- [A mamona por inteiro: graxas, lubrificantes, combustível e o veneno](CAPITULO_MAMONA_GRAXAS_COMBUSTIVEL_RICINA_20261216.md) — 90% ácido ricinoléico; o 12-hidroxiestearato de lítio da graxa de lítio; o óleo nos motores rotativos (até 30% no combustível); o biodiesel de mamona e a barreira da viscosidade (ANP 7/2008); o mercado (Índia ~90% da produção, Brasil ~2% — 43,6 mil t em 2025, 94% na Bahia; importador líquido de óleo nos anos de 2024 e 2025 — leitura anual, não condição permanente); a lamparina no Egito antigo/Pérsia/Índia; a ricina (RIP-II; DL50 em modelo experimental, por rota) e a distinção com **antraz** (*Bacillus anthracis*, bactéria).
 
 ---
 
