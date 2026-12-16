@@ -35,7 +35,9 @@ declaracao_ia: "ficha produzida com assistencia de IA a partir de leitura integr
 
 ## 1. O que a obra é
 
-Conferência de academia proferida por Walter Liese no Congresso Mundial da IUFRO em 1986, em Ljubljana. Liese
+Conferência de academia proferida por Walter Liese no Congresso Mundial da IUFRO em 1986, em Ljubljana. Na primeira
+página o autor é identificado assim: *"Walter Liese (Chair for Wood Biology, Hamburg University, Germany)"*
+(PDF p. 1). Liese
 era catedrático de Biologia da Madeira na Universidade de Hamburgo e é o autor que estrutura a preservação de
 bambu como campo técnico. O texto tem cinco páginas e passa por resistência natural do colmo, proteção sem
 produto químico, preservantes, métodos de impregnação, controle de qualidade e consequências ambientais.
