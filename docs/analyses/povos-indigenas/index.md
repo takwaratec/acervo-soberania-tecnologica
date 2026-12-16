@@ -15,7 +15,7 @@ Gaveta da frente POVOS-INDIGENAS. Objeto declarado: a distância entre o discurs
 ## Recorte e cobertura declarada
 
 - Eixos: violência · fundiário · indígena urbano.
-- Cobertura declarada no registro da frente: violência COBERTO; fundiário PARCIAL; indígena urbano **LACUNA**.
+- Cobertura declarada no registro da frente em 06/12/2026: violência COBERTO; fundiário PARCIAL; indígena urbano **LACUNA**. Após a atualização de 16/12/2026: indígena urbano passa a PARCIAL (IBGE urbano/rural, Pajés, Jaraguá, 8 estudos), sem Ceilândia; fundiário segue PARCIAL com a série FUNAI/MPI 2023-2026.
 - Não entra nesta gaveta: debate antropológico sobre identidade e etnografia; as obras de referência literária (Kopenawa, Krenak, Potiguar) são objeto de pesquisa separada.
 
 ## Corpus custodiado e fichas do lote MTCC R38
@@ -76,11 +76,11 @@ Busca externa de 16/12/2026: 18 documentos novos custodiados em `_privado/govern
 - `ficha-scielo-apropriacao-expropriacao-terras-indigenas-sp.md` — Oliveira; Zanetti; Gomes (2022), terras indígenas em São Paulo.
 - `ficha-jaragua-cotidiano-cultura-resistencia.md` — Oliveira; Papali; Gomes (2021), TI Guarani do Pico do Jaraguá.
 
-**Lacunas que permanecem:** compatibilizar o número de "20 homologadas" com a série do MPI; o eixo indígena urbano agora tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá), mas não tem Ceilândia; o CNDH segue sem custódia (403).
+**Lacunas que permanecem:** o número de "20 homologadas" confere com a série do MPI (13 até 2024 + 7 em 2025 = 20); o eixo indígena urbano tem dado oficial e estudos de caso em Brasília (Pajés) e São Paulo (Jaraguá), mas não tem Ceilândia; o CNDH segue sem custódia (403).
 
 ## Lacunas declaradas
 
 - **ISA, Terras Indígenas no Brasil (mapa 2024)**: incorporado ao lote nesta rodada (uma página; 2.312 blocos, 37 âncoras de corpo, 0 ACEITA).
 - **CNDH**: devolveu 403 no portal gov.br; não custodiado.
 - **Funai geoprocessamento**: portal, não é PDF.
-- **Indígena urbano**: nenhuma fonte custodiada até 2026-12-16; é a busca seguinte.
+- **Indígena urbano (abertura, 06/12/2026)**: nenhuma fonte custodiada na abertura. Coberto parcialmente pela atualização de 16/12/2026 (IBGE situação urbana/rural; Codeplan TD 78 e TCC UnB sobre os Pajés; 8 artigos SciELO; Jaraguá); Ceilândia segue sem fonte.

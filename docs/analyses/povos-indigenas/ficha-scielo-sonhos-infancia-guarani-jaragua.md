@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **230 blocos** no crivo, **99 âncoras de corpo** (corpo 99, fragmento 95, legenda 11, nao_analisavel 18, referencia 7).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 2 — “Tekoa Ytu é outra aldeia Guarani que fica ao lado da Tekoa Pyau – as duas juntas não somam 3 hectares.”
+- p. 2 — “As crianças, de até seis anos de idade, que vivem no Tekoa Pyau estudam no Centro de Educação e Cultura Indígena (CECI)”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

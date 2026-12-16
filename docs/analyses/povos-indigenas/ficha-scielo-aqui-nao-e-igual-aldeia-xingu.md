@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **294 blocos** no crivo, **208 âncoras de corpo** (corpo 208, fragmento 48, legenda 1, nao_analisavel 15, numeracao 22).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 2 — “A maior parte da população indígena presente nesta cidade provém das aldeias do Alto Xingu, mas há ali, constantemente, indígenas de todas as regiões do TIX”
+- p. 10 — “Os indígenas do TIX usam a palavra ‘cargo’ como referência aos postos de trabalho remunerado nas instituições voltadas para o atendimento indígena”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

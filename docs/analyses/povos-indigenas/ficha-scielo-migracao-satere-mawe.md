@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **339 blocos** no crivo, **133 âncoras de corpo** (corpo 133, fragmento 142, legenda 1, nao_analisavel 34, numeracao 16, referencia 13).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 6 — “foram recenseados 998 Sateré-Mawé (478 homens e 525 mulheres), dos quais 678 com 10 anos ou mais de idade”
+- p. 3 — “deslocamentos no interior da Terra Indígena Andirá-Maraú e para as cidades interioranas próximas”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

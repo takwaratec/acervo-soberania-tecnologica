@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **536 blocos** no crivo, **434 âncoras de corpo** (corpo 434, fragmento 69, legenda 2, nao_analisavel 5, numeracao 23, referencia 3).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 2 — “O Censo Demográfico de 2022 revelou que mais de 60% da população indígena no Brasil vive fora das terras oficialmente reconhecidas, estando grande parte concentrada em áreas urbanas.”
+- p. 3 — “Segundo o Censo de 2022, 63,27% da população indígena reside fora de terras oficialmente reconhecidas”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

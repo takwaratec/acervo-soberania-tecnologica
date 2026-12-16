@@ -28,6 +28,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **1074 blocos** no crivo, **176 âncoras de corpo** (corpo 176, fragmento 662, legenda 22, nao_analisavel 140, numeracao 74).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 6 — “Situação urbana • Aumento de 589.912 pessoas indígenas em relação a 2010 (181,6%)”
+- p. 7 — “Situação urbana • Sudeste maior percentual de população indígena em situação urbana, com 77,25%”
+- p. 8 — “13 UFs acima da média Brasil (53,97%)”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

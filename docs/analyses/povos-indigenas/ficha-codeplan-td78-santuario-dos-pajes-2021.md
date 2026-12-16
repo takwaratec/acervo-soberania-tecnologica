@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **607 blocos** no crivo, **283 âncoras de corpo** (corpo 283, fragmento 130, legenda 43, nao_analisavel 107, referencia 44).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 9 — “Identificar e analisar aspectos referentes ao patrimônio-territorial da comunidade indígena “Santuário dos Pajés” que reafirmem sua permanência e vínculo com o território, na “era urbana” latino-americana.”
+- p. 25 — “No censo realizado pelo IBGE em 2010, Brasília contava com uma população de 2.570.160 habitantes.”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

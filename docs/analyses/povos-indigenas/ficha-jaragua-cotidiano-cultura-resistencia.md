@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **182 blocos** no crivo, **142 âncoras de corpo** (corpo 142, fragmento 11, legenda 2, nao_analisavel 12, numeracao 15).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 4 — “Na cidade de São Paulo, também segundo o Censo Demográfico de 2010, temos mais de 12,9 mil indígenas de mais de 52 etnias habitando a Grande São Paulo, tornando a cidade o 4° município em população autodeclarada indígena.”
+- p. 4 — “estão fora de suas Terras Indígenas de origem, totalizando 298,8 mil”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

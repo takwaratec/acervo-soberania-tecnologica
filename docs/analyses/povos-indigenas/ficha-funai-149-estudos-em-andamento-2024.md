@@ -28,6 +28,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **56 blocos** no crivo, **21 âncoras de corpo** (corpo 21, fragmento 31, numeracao 4).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 1 — “estão em andamento 149 estudos multidisciplinares para identificação e delimitação de terras.”
+- p. 1 — “No momento, há 39 terras indígenas delimitadas, das quais 12 encontram-se em fase de contraditório administrativo.”
+- p. 1 — “101 procedimentos impactados por decisões judiciais que objetivam a abertura e/ou conclusão dos estudos de identificação e delimitação”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

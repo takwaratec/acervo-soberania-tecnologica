@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **2384 blocos** no crivo, **826 âncoras de corpo** (corpo 826, fragmento 1141, nao_analisavel 391, numeracao 26).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 11 — “Criado em janeiro de 2023, o Ministério dos Povos Indígenas (MPI) é o órgão responsável por acolher mais de 1,6 milhão de pessoas dependentes de uma política indigenista digna e participativa”
+- p. 3 — “Este Relatório apresenta as principais atividades do recém-criado Ministério dos Povos Indígenas (MPI) e os principais resultados de sua atuação no exercício de 2023”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

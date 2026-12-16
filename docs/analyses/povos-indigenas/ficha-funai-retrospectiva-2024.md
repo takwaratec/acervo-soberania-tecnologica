@@ -28,6 +28,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **83 blocos** no crivo, **37 âncoras de corpo** (corpo 37, fragmento 31, nao_analisavel 11, numeracao 4).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 2 — “No dia 18 de abril, véspera do Dia dos Povos Indígenas, o presidente da República, Luiz Inácio Lula da Silva, decretou a homologação das Terras Indígena (TIs) Aldeia Velha (BA) e Cacique Fontoura (MT).”
+- p. 2 — “totalizando 13 terras homologadas entre 14 encaminhadas para assinatura de decreto”
+- p. 3 — “As outras oito terras foram homologadas pelo Governo Federal em 2023, após seis anos de paralisação”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

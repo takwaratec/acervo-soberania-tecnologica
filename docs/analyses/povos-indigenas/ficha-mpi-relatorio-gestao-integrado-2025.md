@@ -28,6 +28,12 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **1764 blocos** no crivo, **681 âncoras de corpo** (corpo 681, fragmento 908, legenda 7, nao_analisavel 121, numeracao 47).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 6 — “De acordo com o Censo Demográfico 2022, o Brasil tem 391 etnias e 295 línguas indígenas. Ao total, a população indígena é de aproximadamente 1,7 milhão de pessoas”
+- p. 11 — “QUEDA DE DESMATAMENTO EM ÁREAS CRTITICAS (99,5% EM APYTEREWA, 95% EM TRINCHEIRA BACAJÁ E 99,6% EM KARIPUNA)”
+- p. 26 — “em dezembro de 2025, foram retiradas aproximadamente 1.660 cabeças de gado remanescentes”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

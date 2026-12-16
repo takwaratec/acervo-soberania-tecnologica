@@ -28,6 +28,10 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **109 blocos** no crivo, **72 âncoras de corpo** (corpo 72, fragmento 19, nao_analisavel 12, numeracao 6).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 2 — “Cada grupo distinto se apropria singularmente do urbano, o que nos desperta para refletir a recente e crescente presença dos grupos indígenas na cidade.”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

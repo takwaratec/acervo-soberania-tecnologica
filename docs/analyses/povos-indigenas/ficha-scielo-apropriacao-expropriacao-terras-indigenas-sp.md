@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **258 blocos** no crivo, **140 âncoras de corpo** (corpo 140, fragmento 49, legenda 8, nao_analisavel 25, referencia 36).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 14 — “A expropriação das terras indígenas, desde os primórdios da fundação da cidade de São Paulo, permite-nos entender as raízes da periferização dessa população, jogada para fora dos limites impostos pelo crescimento da cidade”
+- p. 15 — “Todo esse processo resulta no cercamento e no confinamento dessa população, que convive diariamente com a expulsão direta e indireta de suas terras, muitas ainda não demarcadas”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

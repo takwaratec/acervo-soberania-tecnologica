@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **186 blocos** no crivo, **144 âncoras de corpo** (corpo 144, fragmento 3, legenda 1, nao_analisavel 21, numeracao 15, referencia 2).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 2 — “A população indígena do Brasil, conforme estudo mais recente de Baines (2001), chega a 400.000 mil pessoas, e os índios que moram em cidades somam 40.000 mil pessoas, o que equivale a 10% da população indígena total do Brasil.”
+- p. 3 — “não se pode comprovar em qual bairro há maior ou menor presença indígena, pois não há uma seleção por bairro dessa população”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

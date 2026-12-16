@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **45 blocos** no crivo, **14 âncoras de corpo** (corpo 14, fragmento 27, numeracao 4).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 1 — “As fases do procedimento demarcatório das terras tradicionalmente ocupadas são definidas por Decreto da Presidência da República (Decreto 1775/1996) os quais se complementam em um processo que só é finalizado com a homologação e registro da área em nome da União com usufruto dos povos indígena.”
+- p. 2 — “pode haver, em alguns casos, o estabelecimento de restrições de uso e ingresso de terceiros para a proteção de indígenas isolados”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

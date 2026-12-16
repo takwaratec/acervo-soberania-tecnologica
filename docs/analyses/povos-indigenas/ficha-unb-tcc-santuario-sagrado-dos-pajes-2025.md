@@ -28,6 +28,11 @@ Documento custodiado no lote `LOTE-MTCC-POVOS-INDIGENAS-ATUALIZACAO-20261216-R1`
 - O medido no lote: **1903 blocos** no crivo, **1555 âncoras de corpo** (agradecimento 2, corpo 1555, fragmento 321, legenda 5, nao_analisavel 11, numeracao 7, referencia 2).
 - As peças de leitura da gaveta citam esta fonte com página e conferem o que o texto afirma (ver `index.md` da gaveta).
 
+## Trechos conferidos (página do PDF)
+
+- p. 12 — “Inserido no interior da malha urbana de Brasília, especificamente na área correspondente ao Setor Noroeste, o território tornou-se um marco simbólico e político das lutas indígenas”
+- p. 14 — “A antropóloga Thais Brayner (2013) esclareceu que, inicialmente, os indígenas usavam o Santuário dos Pajés para realizar cerimônias, mas, posteriormente, passaram a se fixar no local.”
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.
