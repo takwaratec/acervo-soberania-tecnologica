@@ -21,7 +21,7 @@ palavras_chave:
   - "Phyllostachys"
   - "Bambusa"
   - "Guadua"
-data_revisao: 2026-12-10
+data_revisao: 2026-12-15
 responsavel_curadoria: "Fabio Takwara"
 operacao: "OPERACAO_BAMBU_BRASIL_2021_2026"
 frente: "BAMBU-POLITICA"
@@ -46,9 +46,16 @@ eixo: "06-bambu-exotico-e-nativo"
 | **Hash (SHA-256, 12)** | `2df530626794` |
 | **Páginas** | 88 |
 
-## 1.1 Limitação declarada — páginas de imagem
+## 1.1 Páginas de imagem — lidas por OCR em 2026-12-15
 
-**Páginas sem camada de texto, NÃO lidas por este levantamento: 3, 4.** São imagem; a ficha não afirma nada sobre o seu conteúdo.
+**Páginas sem camada de texto: 3, 4.** Foram **lidas** por OCR (tesseract `por`, 300 dpi, mais conferência visual da página 3). O que contêm:
+
+- **p. 3 — ficha catalográfica** da Biblioteca Central da UFAC: Pereira, Elaine de Fátima Dutra, 1990–; *Exploração madeireira e a expansão do bambu (Guadua spp) em florestas no leste do Acre*; orientador Dr. Evandro José Linhares Ferreira; 2019; 87 f. : il. ; 30 cm; Dissertação (Mestrado) — UFAC, Programa de Pós-Graduação em Ciência Florestal, Rio Branco, 2019; CDD 634.
+- **p. 4 — ata de sessão de defesa** (28 de março de 2019): banca formada por Dr. Evandro José Linhares Ferreira (Presidente/INPA), Dra. Anelena Lima de Carvalho (Consultora BID/SEMA), Dr. Eufran Ferreira do Amaral (Embrapa Acre) e Dra. Sonaira Souza da Silva (Suplente/UFAC/Campus Floresta).
+
+**Leitura que interessa ao eixo:** as duas páginas são **dados de catalogação e de defesa**, não argumento. O que elas acrescentam é rastreio: o título na ficha catalográfica traz "e a" (*Exploração madeireira **e a** expansão do bambu*), enquanto a capa e o arquivo nomeiam "Expansão de bambu…"; e a defesa é de 28/03/2019, com a dissertação datada de 2019.
+
+**O que isso não muda:** nenhuma das duas páginas mede área, volume ou taxa de expansão — **o buraco central do eixo (hectare de bambu exótico) segue aberto**, e esta leitura não o fecha. A limitação deixa de ser "não lidas" e passa a ser esta: as páginas foram lidas e **não contêm dado de área**.
 
 ## 2. O que o documento diz — âncora, página e trecho
 

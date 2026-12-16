@@ -2,7 +2,7 @@
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 titulo: "Mapa de Lacunas — Bambu Exótico e Nativo"
-data_revisao: 2026-12-10
+data_revisao: 2026-12-15
 responsavel_curadoria: Fabio Takwara
 gaveta: bambu-exotico-e-nativo
 ---
@@ -55,8 +55,9 @@ o dado publicado e declara a divergência ao lado.** Esclarecer não é atribui�
 
 ## 5. Limitações de leitura, declaradas
 
-- **5 páginas de imagem não lidas:** 3 no *Compêndio de Compensações Ambiental e Florestal* (p. 1, 2 e 4) e 2 na dissertação da UFAC
-  (p. 3 e 4).
+- ~~**5 páginas de imagem não lidas**~~ — **lidas por OCR em 2026-12-15:** 3 no *Compêndio de Compensações Ambiental e Florestal*
+  (p. 1 capa do IBRAM, p. 2 "Agosto de 2017", p. 4 **página em branco**) e 2 na dissertação da UFAC (p. 3 ficha catalográfica,
+  p. 4 ata de defesa de 28/03/2019). **Nenhuma traz dado de área, volume ou taxa** — a leitura fecha a limitação declarada, não o buraco.
 - **O PDF do TCC de Ilhabela é de acesso restrito** — a ficha trabalha com o resumo do repositório.
 - **O artigo de 2020 do SciELO cita a Portaria IAP 125/2009**, revogada. A ficha declara isso; quem citar o artigo de segunda mão herda o
   erro.
