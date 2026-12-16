@@ -10,6 +10,13 @@ pacote_fonte_privado: holmgren-2002-principios-caminhos-permacultura
 proveniencia: primeira edição britânica, publicada por Permanent Publications; original australiana de 2002
 data_revisao: 2026-07-15
 responsavel_curadoria: Fabio Takwara
+regime_de_custodia: pagina-de-original
+nota_de_regime: "binário casado por texto do PDF em 2026-12-04; ver VINCULO_FICHA_BINARIO.json"
+arquivo_caminho: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-documentais/fundamentos-2026-07-15/holmgren-2002-principios-caminhos-permacultura/original.pdf"
+arquivo_sha256: "2c46c472e5f7f513b4943e7b801029c6844ecf522f2ebde365f2621a5bc82c39"
+arquivo_paginas: 324
+motivo_escopo: "marco teórico geral, permacultura ou engenharia de cúpula"
+escopo_do_eixo: fora
 ---
 
 # Princípios e caminhos da permacultura — David Holmgren
