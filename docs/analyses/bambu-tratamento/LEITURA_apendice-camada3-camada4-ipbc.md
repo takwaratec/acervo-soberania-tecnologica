@@ -25,9 +25,9 @@ vem a molécula" não aparecia em nenhum dos documentos do formulador: a FISPQ d
 genéricas** ("Ingrediente 1" a "Ingrediente 7") com CAS "ND", sem permitir dizer em qual delas estaria o IPBC, e a
 FDS da Akzo nomeia o IPBC mas não diz quem o produz.
 
-**A pergunta tem resposta documentada, e ela se refere ao ativo dos processos de registro, não ao lote que está na
+**A pergunta tem resposta documentada, e ela se refere ao ativo dos processos de registro, não ao que está na
 embalagem.** Ela aparece em documentos de outra jurisdição, e é aí que a cadeia do **processo de registro** fecha. A pergunta pelo
-**lote brasileiro** continua sem resposta, e este texto não a preenche por analogia.
+**produto brasileiro** continua sem resposta, e este texto não a preenche por analogia.
 
 ## 2. Camada 3: o fabricante do ativo, com nome, endereço e planta
 
@@ -46,9 +46,9 @@ O documento é um **Resumo das Características do Produto (SPC)** de um biocida
 fabricado em **Newark, New Jersey**. É o campo 1.5 de um SPC, não inferência por nome parecido.
 
 **O que esse documento NÃO prova, e a distinção é a mais importante deste texto:** ele identifica o fabricante do
-IPBC **naquele processo de registro**. Ele **não** identifica a origem dos lotes de IPBC usados nos produtos brasileiros, nem a
+IPBC **naquele processo de registro**. Ele **não** identifica a origem do IPBC usado nos produtos brasileiros, nem a
 FISPQ da Montana, nem a FDS da Akzo Nobel declaram quem fornece o ativo que entra na fórmula vendida aqui. A cadeia
-do produto brasileiro, portanto, fecha até o formulador; **acima dele, o fornecedor do lote não está documentado**, e
+do produto brasileiro, portanto, fecha até o formulador; **acima dele, quem fornece o IPBC não está documentado**, e
 o que se pode afirmar é que existe um fabricante identificado em processo de registro, não que seja o desta embalagem.
 
 **Estado atual da empresa, no que a página dela declara:** o IPBC é vendido como **TroyGuard™ IP99**, "high
@@ -83,13 +83,13 @@ outra coisa, e é mais interessante:
 
 1. **O formulador está documentado no Brasil; a síntese, não.** Montana e Akzo Nobel declaram planta e endereço em
    São Paulo, Mauá e Recife, e o produto é formulado ali. **Nenhum dos dois documentos declara onde o princípio ativo é
-   sintetizado**, e é por isso que a camada 3 do lote brasileiro fica aberta. **O que se pode afirmar é que a mistura
+   sintetizado**, e é por isso que a camada 3 do produto brasileiro fica aberta. **O que se pode afirmar é que a mistura
    está documentada no Brasil; a síntese não está documentada em lugar nenhum do material do formulador.**
 2. **A patente expirou; o que resta é processo regulatório, e isso é hipótese de trabalho, não conclusão.** Os
    documentos mostram uma aprovação europeia em vigor, uma renovação pendente e um pedido formulado por uma empresa
    específica. **Não medem quantos atores poderiam sustentar um processo de registro equivalente nem quanto isso custaria**, e sem
    essa medida não se pode chamar a barreira de regulatória. Fica como pergunta a investigar, não como achado.
-3. **As duas marcas declaram o mesmo ativo.** Se o fornecedor do lote é o mesmo, **não está documentado**, e é
+3. **As duas marcas declaram o mesmo ativo.** Se quem fornece o IPBC é o mesmo, **não está documentado**, e é
    exatamente o elo que falta. O que os documentos mostram é que os dois declaram **um ingrediente comum**; **não permitem determinar**
    todos os fatores de diferenciação comercial ou tecnológica entre as marcas, e este texto não os determina.
 

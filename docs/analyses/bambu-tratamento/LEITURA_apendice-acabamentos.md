@@ -35,7 +35,7 @@ Quatro camadas, e cada uma responde a uma pergunta diferente:
 |---|---|---|---|---|
 | **1. Marca** | o que o consumidor compra | Osmocolor | Cetol | Sayermar |
 | **2. Formulador / fabricante** | quem responde pela fórmula e pela planta | **Montana Química Ltda**, São Paulo/SP | **Akzo Nobel Ltda**, Mauá/SP e Recife/PE | **Renner Sayerlack S/A**, Brasil (planta não nomeada no folheto) |
-| **3. Fabricante do princípio ativo** | quem sintetiza a molécula | **Troy Chemical Company BV** (planta Newark/NJ) **no processo europeu de registro**, a origem do lote brasileiro **não está documentada** | idem | **não se aplica na folheto técnico** (composição não declarada) |
+| **3. Fabricante do princípio ativo** | quem sintetiza a molécula | **Troy Chemical Company BV** (planta Newark/NJ) **no processo europeu de registro**, a origem do IPBC da embalagem brasileira **não está documentada** | idem | **não se aplica na folheto técnico** (composição não declarada) |
 | **4. Titular da patente** | quem detém o direito sobre a molécula | **Troy Chemical Corp**, US 3.923.870, **expirada** | idem (mesma molécula) | não se aplica |
 
 **Leitura correta da tabela, e ela não é "três de quatro fechadas".** Para **o produto na prateleira**, o que fecha é
@@ -52,7 +52,7 @@ cadeia que o apêndice existe para medir.
 O SPC de um biocida autorizado na Bélgica nomeia, no campo 1.5, **Troy Chemical Company BV** (Maassluis, Países
 Baixos) como fabricante da substância ativa, com sítio de produção em **Newark, New Jersey**. A patente da molécula -
 **US 3.923.870**, concedida em 1975 a **Troy Chemical Corp**, está **expirada**, e o texto não calcula a data em que
-expirou. **Isso não diz de onde vem o IPBC da embalagem brasileira:** a origem do lote não está em nenhum documento
+expirou. **Isso não diz de onde vem o IPBC da embalagem brasileira:** a origem do IPBC não está em nenhum documento
 dos formuladores. O detalhamento, com os atos europeus e a monografia da Anvisa, está no Apêndice C.
 
 **Onde a camada 3 aparece parcialmente, e por que isso importa.** O certificado do IBAMA nomeia o **princípio
@@ -124,7 +124,7 @@ O que se mede em madeira e não se mediu em bambu, em nenhum dos cinco documento
 O ciclo que ninguém mede: **quando lixar, com que grana, quando reaplicar, e quantas vezes antes de a peça perder
 seção**. O único número do conjunto é o do Sayermar, **"até 2 anos para a integridade do filme"**, condicionado a
 **espessura igual ou superior a 75 µm** (três demãos) e ao cumprimento das instruções, com garantia limitada à
-**reposição do produto** após avaliação técnica e apresentação de nota fiscal e lote. É **critério**, mas critério de
+**reposição do produto** após avaliação técnica e apresentação de nota fiscal e identificação da partida. É **critério**, mas critério de
 fabricante: sem método publicado, sem ensaio independente e sem nada medido em bambu.
 
 ## 5. O ciclo de manutenção que nenhum rótulo declara
@@ -246,7 +246,7 @@ Fontes lidas para este apêndice: o certificado de registro do Ibama e a FISPQ d
 
 | Lacuna | Estado |
 |---|---|
-| IPBC, quem sintetiza | **identificado em processo europeu de registro** (Troy Chemical Company BV, planta Newark/NJ); **aberta para o lote brasileiro**, nenhum documento do formulador declara o fornecedor do insumo |
+| IPBC, quem sintetiza | **identificado em processo europeu de registro** (Troy Chemical Company BV, planta Newark/NJ); **aberta para a embalagem brasileira**, nenhum documento do formulador declara o fornecedor do insumo |
 | IPBC, titular da patente | **identificado**: US 3.923.870, 1975, Troy Chemical Corp, **expirada**, ver Apêndice C |
 | registro 0186 após 18/12/2025 | **aberta**: o certificado venceu em 18/12/2025; página do Ibama (atualizada em 11/09/2024) não exibe renovação |
 | norma ABNT de acabamento em bambu | **aberta**: não localizada |
