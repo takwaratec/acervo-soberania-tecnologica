@@ -258,9 +258,15 @@ def main() -> int:
     sha = hashlib.sha256(texto.encode()).hexdigest()
     palavras = len(re.sub(r"`[^`]+`", "", corpo_md).split())
     n_secoes = sum(1 for n, _, _ in indice if n == 2)
-    # entradas da bibliografia: paragrafos iniciados em negrito dentro de ## Bibliografia
-    bib = corpo_md.split("## Bibliografia", 1)[-1]
-    n_refs = len(re.findall(r"(?m)^\*\*[^*]+\*\*", bib))
+    # entradas da bibliografia: paragrafos iniciados em negrito dentro de ## Referências
+    # (ou ## Bibliografia, nome usado nas peças irmãs)
+    bib = corpo_md.split("## Referências", 1)[-1] if "## Referências" in corpo_md else corpo_md.split("## Bibliografia", 1)[-1]
+    nm = re.search(r"(?m)^## (Bibliografia|Referências)\s*$", corpo_md)
+    if nm:
+        tit_bib = nm.group(1)
+    else:
+        tit_bib = "Bibliografia"
+    n_refs = len(re.findall(r"(?m)^- ", bib))
     gaveta = fm.get("gaveta", "")
     estado = fm.get("estado_documental", "")
     data_rev = fm.get("data_revisao", "")
