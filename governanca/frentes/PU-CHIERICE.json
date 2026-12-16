@@ -1,0 +1,18 @@
+{
+ "front": "PU-CHIERICE",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/pu-chierice/**",
+  "_privado/governanca-operacional/extracoes/pu-chierice/**"
+ ],
+ "nome_humano": "PU-CHIERICE — poliuretano vegetal de mamona como estudo de caso nacional (Chierice, IQSC-USP Sao Carlos, Kryptonite)",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-16T18:05:00Z",
+ "topico": "Poliuretano vegetal de mamona como estudo de caso nacional: Chierice e o IQSC-USP Sao Carlos, a linha Kryptonite (FDA 510(k) K091382; patente US 8,338,498 B2), uso medico, mercado, toxicidade (isocianato) e a pergunta da gaveta exclusiva. A gaveta pu-vegetal (41 arquivos) permanece com PU-COMP-BIO-R1 e nao e reivindicada.",
+ "nota": "Aberta por ato do soberano de 16/12/2026 (audio): registro como frente ABERTA com material em curadoria R4, a partir de reprocessamento e incremento documental por pesquisa externa (referencias nao custodiadas do corpus existente; custodia do Drive nao feita). Decisao 'gaveta exclusiva ou adendo' fica em aberto para o soberano. O estado da arte ja registra BRAZIL_TO_KRYPTONITE_TECH_TRANSFER=NOT_DEMONSTRATED.",
+ "origem": "ATO_DO_SOBERANO_20261216_FRENTE_PU-CHIERICE",
+ "nao_e_map": true,
+ "aviso": "frente aberta no ledger; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "pendencia_declarada": "Custodia no Drive, coleta das referencias nao custodiadas e re-extracao pendentes; semente da frente na gaveta."
+}
