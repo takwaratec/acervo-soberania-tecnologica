@@ -132,7 +132,13 @@ Capítulo de contexto (16/12/2026): a planta e o óleo que dão origem a este PU
 
 ---
 
-## 6. Limites Documentais e Diretrizes de Leitura
+## 6. Estado da arte em prosa (edição de leitura)
+
+- [Poliuretano de óleo de mamona: o que a literatura mede, o que ela repete e o que ainda não sabe](LEITURA_estado-da-arte-pu-vegetal.md) — texto de leitor final, com o capítulo da mamona como apêndice; o HTML único está em [LEITURA_estado-da-arte-pu-vegetal.html](LEITURA_estado-da-arte-pu-vegetal.html).
+
+---
+
+## 7. Limites Documentais e Diretrizes de Leitura
 
 - **Valores de Fichas Comerciais:** constituem declarações do fabricante enquanto desprovidos de laudo pericial ou ensaio normatizado identificado;
 - **Certificado UL 94:** refere-se exclusivamente à amostra isolada LCP100267 e não se estende a compósitos ou derivados estruturais;
