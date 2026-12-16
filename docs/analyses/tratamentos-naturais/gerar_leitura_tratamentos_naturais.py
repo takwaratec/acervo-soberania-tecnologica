@@ -21,6 +21,14 @@ import gerar_previa_tratamento as P  # noqa: E402
 sys.path.insert(0, os.path.join(HERE, "..", "bambu-tratamento"))
 import gerar_leitura_com_apendices as G  # noqa: E402
 
+P.SIGLAS.update({
+    "BELLO BAMBOO": "Bello Bamboo",
+    "PESTHAMA": "Pesthama",
+    "LIFE WITH BAMBOO": "Life with Bamboo",
+    "IMPERVEG": "Imperveg",
+    "INDIAN FORESTER": "Indian Forester",
+})
+
 GAVETA = HERE
 SAIDA = os.path.join(GAVETA, "LEITURA_estado-da-arte-tratamentos-naturais.html")
 
@@ -51,6 +59,7 @@ def montar():
     bruto = open(os.path.join(GAVETA, PECA), encoding="utf-8").read()
     fm, corpo_peca = P.frontmatter(bruto)
     refs = P.refmap(corpo_peca)
+    refs.update({21: ('Pimentel', 's.d.'), 23: ('Pesthama', 's.d.'), 25: ('Pesthama', 's.d.'), 29: ('Imperveg', 's.d.')})
 
     molde = open(P.MOLDE, encoding="utf-8").read()
     m_css = re.search(r"<style>(.*?)</style>", molde, re.S)
