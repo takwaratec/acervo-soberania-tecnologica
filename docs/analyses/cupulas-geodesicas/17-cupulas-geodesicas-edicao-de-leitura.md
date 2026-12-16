@@ -111,9 +111,9 @@ Aqui o texto precisa ser exato sobre o que isso foi. Observação exploratória,
 
 Em 2013 comecei a confeccionar os componentes da cúpula que seria montada no ano seguinte. Essa etapa é de oficina e não aparece em fotografia de divulgação: cortar colmo, furar nas posições certas, montar a ligação, testar o encaixe, refazer o que não deu certo. É a fase em que o desenho da conexão muda várias vezes, e é por isso que ela demora.
 
-## 2014, no Sítio Permacultural Gerânio: dez metros, 165 varas
+## 2014, no Sítio Geranium: dez metros, 165 varas
 
-A cúpula foi montada em **2014**, no Sítio Permacultural Gerânio, com **10 metros de diâmetro** e **165 varas** de bambu, em geometria de frequência 3 sobre icosaedro. A montagem levou **1 hora e 30 minutos** com equipe pequena (RESCK; LUCIANO; LUCIANO, 2018, §4).
+A cúpula foi montada em **2014**, no Sítio Geranium, com **10 metros de diâmetro** e **165 varas** de bambu, em geometria de frequência 3 sobre icosaedro. A montagem levou **1 hora e 30 minutos** com equipe pequena (RESCK; LUCIANO; LUCIANO, 2018, §4).
 
 O número só faz sentido com o método, e o método é o oposto do convencional. **Não houve nenhum artifício de subida.** Nem guindaste, nem macaco, nem torre de içamento. A cúpula foi erguida **com as mãos, pelos próprios montadores**: a montagem começou pelo centro, no alto, e a estrutura foi subindo à medida que as varas eram acrescentadas a partir da saia. Quem monta não levanta a cúpula pronta. Ele fecha anéis de cima para baixo em relação à malha, e a altura aparece conforme a base se completa.
 

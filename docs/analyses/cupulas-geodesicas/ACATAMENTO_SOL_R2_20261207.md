@@ -42,7 +42,7 @@ O que ficou: Sasahara citado pelo dado dele (p. 52), e Pahuja citado pelo artigo
 | **Portaria IAP** — substituir pela regulamentação posterior | **Portaria IAP nº 59, de 15/04/2015**, art. 12, revoga a 125/2009 | capítulo reescrito: instrumento vigente, Anexo 1 com *P. aurea* em Categoria 1 |
 | **içamento e flutuação** — hipóteses | o texto afirmava as duas como propriedade | passaram a condicional, com "nenhum dos dois testes foi feito" |
 | **data da Rio+20** | Rio+20 foi em **junho** de 2012; o texto dizia julho | corrigido |
-| **Sítio Gerânio** | o outro texto usa "Sítio Permacultural Gerânio", confirmado pelo autor | adotado o mesmo nome |
+| **nome do sítio** | o Sol grafa "Gerânio" e o texto da frente de bambu grafa "Sítio Permacultural Gerânio"; o autor decidiu: o nome é **Geranium** | mantido "Sítio Geranium", que é a grafia do autor; a grafia da outra frente está errada e lhe foi apontada |
 
 ## A5 — a leitura reconciliada, e por que ela vale para as duas frentes
 

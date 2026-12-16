@@ -200,7 +200,7 @@
     "PASS": 8,
     "REVISAR": 2
    },
-   "sha256": "6f9ed64c89b558f30404e3648e805dd0b320f56ac085ca7e475e95bd819550fb"
+   "sha256": "6b1f80719da4e791ab8c5a2920cda7a4dfc7a3ff6e8a7be9efdfc61ee324ef0f"
   },
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A09.unidades.json",
@@ -259,7 +259,7 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "3be03f39fa7c7c11fa2c980902b6fea47b4061945941ca02e59535930bf8a26c",
+   "sha256": "c5d1fc5f6a7b6a280dcb7b1ad4b60157e3aebefdb8e1e84ecb56222bef040131",
    "slug": "rusinque-2009-tenacidade-modo-i-ii"
   },
   {
@@ -279,7 +279,7 @@
    "por_decisao": {
     "PASS": 2
    },
-   "sha256": "e212696f4946afb82229d89e59dee09be5bc2d2f977798e98a1d62029c795ab1",
+   "sha256": "207148260f5c862a5e6064c41fc91d46f74fdf688d13f2dd0f4e1cd4c07543b4",
    "slug": "lao-2021-conexoes-estruturas-bambu"
   },
   {
