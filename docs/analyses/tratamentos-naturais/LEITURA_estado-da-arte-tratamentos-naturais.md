@@ -5,7 +5,7 @@ titulo: "Bambu preservado sem biocida de risco: o que se sabe, o que não se sab
 subtitulo: "Estado da arte para leitor não especialista"
 natureza: "edicao-de-leitura"
 estado_documental: em-revisao-documental
-responsavel_curadoria: Fabio F. Resck
+responsavel_curadoria: Fabio Takwara
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 versao: 3
 data_revisao: 2026-12-17
@@ -16,7 +16,7 @@ gaveta: tratamentos-naturais
 
 ## Parte 1. O que este texto pergunta
 
-Uma peça de bambu, em serviço, apodrece e é atacada por cupim e por broca. O tratamento preservativo existe para atrasar esse processo, e o que o mercado oferece hoje, no Brasil, é um preservativo de risco: um produto registrado como agrotóxico, com princípio ativo nomeado, dose conhecida e resíduo que ninguém quer no quintal. Este texto pergunta a outra ponta: o que existe para preservar o bambu sem entrar nesse regime. A resposta curta é que existe pesquisa, ela é mais antiga e mais internacional do que se imagina, e ela ainda não entregou um agente natural que funcione sozinho.
+Uma peça de bambu, em serviço, é atacada principalmente por fungos de apodrecimento e por besouros-broca, entre eles o *Dinoderus minutus*, e também, com menos frequência, por cupim. O tratamento preservativo existe para atrasar esse processo, e o que o mercado oferece hoje, no Brasil, é um preservativo de risco: um produto registrado como agrotóxico, com princípio ativo nomeado, dose conhecida e resíduo que ninguém quer no quintal. Este texto pergunta a outra ponta: o que existe para preservar o bambu sem entrar nesse regime. A resposta curta é que existe pesquisa, ela é mais antiga e mais internacional do que se imagina, e ela ainda não entregou um agente natural que funcione sozinho.
 
 ## Parte 2. A palavra natural não muda o regime da lei
 
@@ -32,7 +32,7 @@ Sobre a conta de câncer que costuma acompanhar o argumento, a cifra de que mais
 
 ## Parte 3. O que o campo eco-friendly mediu, e o que ele mesmo já mostrou que não funciona
 
-O nome do campo é eco-friendly, às vezes green, bamboo preservation. A porta de entrada é uma revisão narrativa de Kaur, Satya, Pant e Naik, publicada em BioResources em 2016, que compila água, fumaça, extratos vegetais, neem, cânfora, taninos e formulações comerciais {{[6]}}. Ela diz, com todas as letras, que faltam ensaios de campo rigorosos, e compila estudos de vários países, não só da Índia.
+O campo mede o ataque de fungos de apodrecimento e de insetos, sobretudo besouros-broca como o *Dinoderus minutus*, que é a praga mais comum do bambu em serviço; o cupim aparece em ensaios, mas é menos frequente no bambu do que no imaginário velho, que pensa o bambu como comida de cupim, e aparece menos nos estudos. O nome do campo é eco-friendly, às vezes green, bamboo preservation. A porta de entrada é uma revisão narrativa de Kaur, Satya, Pant e Naik, publicada em BioResources em 2016, que compila água, fumaça, extratos vegetais, neem, cânfora, taninos e formulações comerciais {{[6]}}. Ela diz, com todas as letras, que faltam ensaios de campo rigorosos, e compila estudos de vários países, não só da Índia.
 
 O que essa revisão reúne, e que vem do programa do Indian Institute of Technology de Delhi, começa pela água e pela fumaça. Em *Dendrocalamus strictus*, a imersão em água por oito horas deixou a perda de massa por fungos em 9,76%, contra 7,3% do tratamento químico de referência, e a fumaça ficou em 12,2%, pior que a água; em campo, a água manteve a peça sã por seis meses e a fumaça por três {{[6]}}. A conclusão, dita assim, é menos sobre o que funciona e mais sobre o que não dura.
 
@@ -88,11 +88,17 @@ O caule da banana, ou pseudocaule, era a pergunta mais aberta desta linha, com a
 
 Não se achou, portanto, tanino de caule ou pseudocaule de banana como preservante de bambu nem de madeira. A pergunta continua aberta.
 
-## Parte 9. Catalisador vegetal e o poliol cem por cento vegetal
+## Parte 9. O que a Imperveg já fez com bambu, e o catalisador vegetal
 
-A Imperveg, de Aguaí, interior de São Paulo, tem entre seus sócios o engenheiro químico Tiago Curcio Luciano, e comercializa um catalisador para poliuretana de origem vegetal, sobre o qual se afirma que não tem traço de isocianato e que foi desenvolvido com parceiros da UFSCar a partir de poliol de mamona. A revisão das fontes não encontrou publicação, patente nem laudo que sustente a frase. A Imperveg está cadastrada desde 2008; o cadastro vem de agregadores públicos e não de fonte oficial. O site da empresa se descreve com produtos atóxicos e biodegradáveis, o que não é laudo e não contém a expressão sem isocianato {{[29]}}.
+A Imperveg, de Aguaí, interior de São Paulo, tem entre seus sócios o engenheiro químico Tiago Curcio Luciano, e o que existe dela sobre bambu não é pouco. A resina impermeabilizante UG 132 A é declarada como bicomponente de poliuretano de mamona, 100% sólidos, proporção volumétrica 1:2, tensão de ruptura à tração de 2 MPa, módulo de deformação de 10 MPa e alongamento de cerca de 25% {{[29]}}. A resina expansível MAMONEX RD70 é o outro produto: foi injetada com seringa descartável nas trincas de uma cúpula geodésica de bambu em 2014 e 2017, e o painel técnico de 2018 registra que, em anos de exposição, a estrutura sofreu uma intervenção corretiva, nos colmos rachados por sol, preenchidos com a mesma resina {{[30]}}.
 
-O que a revisão das fontes achou foram duas coisas vizinhas e diferentes. A primeira é a tese de Assis, na UFSCar, sobre filmes de poliuretana híbridos com quitosana e óleo de mamona, que usa HDI modificado, um isocianato {{[30]}}. Há isocianato na rota, e a mamona como poliol não neutraliza o NCO. A segunda é a rota NIPU, com lignina carbonatada, carbonato cíclico de óleo de mamona e aminas, medida por Sommerauer e colegas, que é outro caminho, sem isocianato, e não o catalisador da Imperveg {{[31]}}.
+O que a Imperveg tem de ensaio é de outro objeto. A série europeia, feita pelo Itecons de Coimbra, mede aderência por pull-off sobre concreto (1,4 MPa de referência, 1,3 MPa depois de sete dias a 70 °C, 1,1 MPa depois de choque térmico e cinquenta ciclos de gelo-degelo), permeabilidade ao vapor de água e ao gás carbônico e resistência a ciclos térmicos {{[31]}}. Nenhum desses ensaios é em bambu. O painel de 2018 declara qualidade e durabilidade comprovadas por testes laboratoriais, com até 20 anos de resistência, e o documento que faz a declaração não a sustenta: os ensaios existentes medem filme sobre concreto, não medem 20 anos, não medem bambu e não medem a conexão {{[30]}}.
+
+No campo da preservação, o que a Imperveg tem sobre bambu é a membrana que funciona como acabamento e barreira de água: resina impermeabilizante de superfície, aplicada em três camadas, depois de fogo direto e lixamento no sentido longitudinal. É a classificação que a pesquisa de acabamentos lhe dá: impermeabilizante de PU vegetal, com princípio ativo não declarado e nenhum teste em bambu nos documentos consultados {{[32]}}. Não é preservativo contra fungo ou broca, e não se apresenta como tal.
+
+Sobre o catalisador para poliuretana de origem vegetal, o que se afirma é que não tem traço de isocianato e que foi desenvolvido com parceiros da UFSCar a partir de poliol de mamona. A revisão das fontes não encontrou publicação, patente nem laudo que sustente a frase. O site da empresa se descreve com produtos atóxicos e biodegradáveis, o que não é laudo e não contém a expressão sem isocianato {{[29]}}.
+
+O que a revisão das fontes achou foram duas coisas vizinhas e diferentes. A primeira é a tese de Assis, na UFSCar, sobre filmes de poliuretana híbridos com quitosana e óleo de mamona, que usa HDI modificado, um isocianato {{[32]}}. Há isocianato na rota, e a mamona como poliol não neutraliza o NCO. A segunda é a rota NIPU, com lignina carbonatada, carbonato cíclico de óleo de mamona e aminas, medida por Sommerauer e colegas, que é outro caminho, sem isocianato, e não o catalisador da Imperveg {{[32]}}.
 
 Se o adesivo quer ser cem por cento vegetal, a pergunta não é sobre o catalisador, é sobre qual rota química substitui o isocianato. Um catalisador que apenas diminua o NCO não retira o isocianato da formulação. O que fecharia a pergunta é um documento técnico da Imperveg que identifique a formulação e o lote do catalisador, e uma verificação no INPI, no Espacenet e no Lattes do engenheiro. Até lá, a frase é relato, e o relato entra como hipótese.
 
@@ -103,6 +109,8 @@ A durabilidade em campo de qualquer um destes tratamentos. O quadro é quase vaz
 A comparação em unidade funcional. Um tratamento natural contra o CCA, o CCB ou o boro, na mesma espécie, com a mesma idade do colmo e a mesma exposição. Em Colli e colegas, o CCB ganha em campo, mas a comparação é entre tratamentos do mesmo estudo e não na base de custo e vida útil {{[12]}}.
 
 A padronização do agente. Nenhum dos trabalhos de pirolenhoso, vinagre ou extrato caracteriza a mistura aplicada. O que se chama de ácido pirolenhoso pode ser qualquer coisa, com qualquer pH. Sem isso, o resultado de um ensaio não se transporta para outro.
+
+O alvo combinado. Fungo de apodrecimento, besouro-broca e cupim são organismos diferentes, e nenhum ensaio encontrado mede os três com o mesmo tratamento. O pirolenhoso, por exemplo, foi ensaiado contra fungo {{[19]}} e contra broca {{[20]}} em trabalhos distintos; o vinagre, contra cupim {{[22]}}. Quem escolhe um tratamento para uma peça em serviço precisa dos três.
 
 O resíduo do processo. Nenhuma obra mede o que sobra no tanque, para onde vai e o que faz no solo ou na água. O argumento a favor do natural é ambiental, e o resíduo não é medido.
 
@@ -130,7 +138,7 @@ Não autoriza afirmar que o tratamento natural é inócuo. Pirolenhoso e vinagre
 
 Não autoriza afirmar que o forno é inédito. A revisão não cobriu base paga, patente nem currículo nacional, e a ausência de resultado nas fontes consultadas não é ausência de estudo.
 
-Não autoriza afirmar que o catalisador da Imperveg é livre de isocianato. A frase é relato, e a tese que apareceu na revisão usa outro reagente, com HDI {{[30]}}.
+Não autoriza afirmar que o catalisador da Imperveg é livre de isocianato. A frase é relato, e a tese que apareceu na revisão usa outro reagente, com HDI {{[32]}}.
 
 Não autoriza afirmar que o tanino falha em bambu por causa do método de banho, nem que a cifra de quarenta por cento dos cânceres no Brasil é por agrotóxico, nem que o boro cause câncer.
 
@@ -138,7 +146,7 @@ A frase que fica é esta: o campo mediu o bastante para saber que a palavra natu
 
 ## Nota de autoria
 
-Texto de Fabio F. Resck. A pergunta, a seleção do que entra, a tese e a decisão sobre o que se afirma são do autor, que responde pelo texto. A leitura das obras e das fontes, a conferência dos números e a redação foram feitas com auxílio de agente de IA, sujeitas a revisão humana.
+Texto de Fabio Takwara. A pergunta, a seleção do que entra, a tese e a decisão sobre o que se afirma são do autor, que responde pelo texto. A leitura das obras e das fontes, a conferência dos números e a redação foram feitas com auxílio de agente de IA, sujeitas a revisão humana.
 
 Cada número foi lido na fonte disponível, com o nome, o ano e, quando útil, a página ao lado. Parte do material consultado é resumo de artigo, e onde é assim está dito no texto. O que não pôde ser lido no texto integral não é usado para atribuir resultado.
 
@@ -204,6 +212,9 @@ Numeração pela ordem da primeira citação. Cada entrada declara o limite da f
 
 [29] IMPERVEG. *Site da empresa*. Aguaí, s.d. **Limite da fonte:** declaração comercial; não é laudo e não contém a expressão sem isocianato.
 
-[30] ASSIS, L. C. *Filmes de poliuretana híbridos biobaseados a partir de quitosana e óleo de mamona*. Dissertação, Universidade Federal de São Carlos, 2025. **Limite da fonte:** usa HDI modificado, um isocianato; não é estudo do catalisador da Imperveg.
+[30] FERNANDES, Fabio; LUCIANO, Donizeti Cúrcio; LUCIANO, Tiago Cúrcio. *Imperveg: o poliuretano vegetal de mamona e o bambu: impermeabilização, imunização e união de colmos inteiros*. Painel técnico, 2018, 1 p. **Limite da fonte:** peça técnica datada, confeccionada para congresso e não apresentada; declara desempenho de 20 anos sem o ensaio em bambu que o sustente.
 
-[31] SOMMERAUER, L. et al. *Structure-property relationships of flexible, non-isocyanate polyurethane foams from lignin and castor oil-based reagents*. RSC Advances, v. 15, 38056-38068, 2025. **Limite da fonte:** rota NIPU por carbonato cíclico; não documenta o catalisador da Imperveg.
+[31] TECNOVEG; IMPERVEG. *Ensaios de aderência (EN 1542, EN 1062-11), permeabilidade ao vapor (ISO 7783), permeabilidade ao CO2 (EN 1062-6), resistência a ataque químico (EN 13529) e compatibilidade térmica (EN 13687)*. Itecons, Coimbra, 2024-2025. **Limite da fonte:** medem filme sobre concreto; nenhum ensaio é em bambu.
+
+[32] SOMMERAUER, L. et al. *Structure-property relationships of flexible, non-isocyanate polyurethane foams from lignin and castor oil-based reagents*. RSC Advances, v. 15, 38056-38068, 2025. **Limite da fonte:** rota NIPU por carbonato cíclico; não documenta o catalisador da Imperveg.
+
