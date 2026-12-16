@@ -8,14 +8,14 @@ gaveta: bambu-botanica
 frente: BAMBU-BOTANICA
 publico_alvo: "quem lê a peça do decreto e precisa saber o que é a planta, de onde veio e como se chama"
 escopo: "a planta e o nome: lugar do bambu em Poaceae, números de gêneros e espécies, origem e fósseis, usos, nomes nas línguas e os estudiosos"
-declaracao_ia: "produção assistida por inteligência artificial; fontes conferidas uma a uma em Crossref e nas bases dos periódicos, em 16 de dezembro de 2026"
+declaracao_ia: "produção assistida por inteligência artificial; referências conferidas em Crossref em 16 de dezembro de 2026; conteúdo de artigo integral só onde o próprio texto declara"
 ---
 
 # O bambu, a planta e o nome
 
 ## O que este documento é
 
-A gaveta `bambu-botanica` responde o que a peça do decreto supõe sabido: o bambu é uma gramínea, não uma árvore; o que se chama de bambu são 1.698 espécies em 136 gêneros de uma subfamília da família Poaceae; e o nome "bambu" chega ao português por um caminho que atravessa o Malásia, a Índia e a Europa. Este documento reúne o que está publicado e conferido, marca o que é divergente entre fontes e diz o que falta.
+A gaveta `bambu-botanica` responde o que a peça do decreto supõe sabido: o bambu é uma gramínea, não uma árvore; o que se chama de bambu são 1.698 espécies em 136 gêneros de uma subfamília da família Poaceae; e o nome "bambu" chega ao português por um caminho que passa pela Índia, pelo malaio e por Portugal antes da Europa. Este documento reúne o que está publicado e conferido, marca o que é divergente entre fontes e diz o que falta.
 
 Não confundir: o número de espécies varia conforme a classificação. Este documento adota **Soreng et al. (2022)**, a classificação filogenética mundial das Poaceae mais recente que esta rodada encontrou com lista de gêneros aceitos, e registra as outras contagens lado a lado.
 
@@ -25,8 +25,8 @@ A família das gramíneas, **Poaceae** (nome antigo Gramineae), tem 11.783 espé
 
 A subfamília se reparte em três tribos, e essa é a divisão que organiza tudo o que se segue. Atenção à conta: as contagens por tribo abaixo são as de Clark et al. (2015), que somam 1.482 espécies e não os 1.698 de Soreng et al. (2022); a diferença de 216 é de fonte e de ano, e as duas bases não se somam nem se corrigem uma pela outra.
 
-- **Arundinarieae**: bambus lenhosos de clima temperado, cerca de 546 espécies na contagem de Clark et al. (2015), ou cerca de 580 na leitura mais recente (PMC 10105125, artigo de 2023).
-- **Bambuseae**: bambus lenhosos tropicais, cerca de 812 espécies (Clark et al. 2015), divididas entre os clados paleotropical (asias e africano) e neotropical (Américas). É a tribo de *Guadua*, *Bambusa*, *Dendrocalamus*.
+- **Arundinarieae**: bambus lenhosos de clima temperado, cerca de 546 espécies na contagem de Clark et al. (2015), ou cerca de 580 na leitura de Clark (2023), *Plant Diversity* 45: 123-124.
+- **Bambuseae**: bambus lenhosos tropicais, cerca de 812 espécies (Clark et al. 2015), divididas entre os clados paleotropical (asiático e africano) e neotropical (Américas), com a filogenia do clado resolvida por Ma et al. (2014). É a tribo de *Guadua*, *Bambusa*, *Dendrocalamus*.
 - **Olyreae**: os bambus herbáceos, cerca de 124 espécies (Clark et al. 2015), quase todos nas Américas; vivem no sub-bosque de florestas tropicais, não têm colmo lignificado e são o grupo que quebra a ideia de que bambu é sempre cana dura.
 
 O gênero-tipo da subfamília é *Bambusa* Schreb. O banco de germoplasma norte-americano (GRIN, atualizado em 2023) lista 139 gêneros aceitos na subfamília: três a mais que Soreng et al. (2022), e essa diferença entre bases é o normal em taxonomia, não erro.
@@ -72,7 +72,7 @@ O que tem fonte conferida nesta seção é a construção (Madhushan et al. 2023
 
 O nome é, ele mesmo, um mapa de rotas comerciais. O percurso documentado:
 
-- **As línguas do português e do espanhol**: *bambu* (português), *bambú* (espanhol), *bambou* (francês), *bamboe* (holandês), *bambus* (alemão), *bambúk* (russo): todos da mesma raiz que passa pelo malaio *bambu*, aparentado do canarês *bambu* (*ಬಂಬು*) e do tâmil *vēmpu* (derivado do dravidiano proto-*wēmpu*). O inglês *bamboo* entra pelo holandês *bamboe*, do malaio *bambu*, do português *bambu*. É a rota Índia–Malásia–Portugal–Europa: o nome que roda o mundo é o nome que os portugueses trouxeram da Ásia em 1500.
+- **As línguas do português e do espanhol**: *bambu* (português), *bambú* (espanhol), *bambou* (francês), *bamboe* (holandês), *bambus* (alemão), *bambúk* (russo): todos da mesma raiz que passa pelo malaio *bambu*, aparentado do canarês *bambu* (*ಬಂಬು*) e do tâmil *vēmpu* (derivado do dravidiano proto-*wēmpu*). O inglês *bamboo* entra pelo holandês *bamboe*, do malaio *bambu*, do português *bambu*. A ordem da rota, que a literatura repete sem fixar em documento único, é Índia, Malásia, Portugal e Europa: o nome que roda o mundo é o nome que os portugueses trouxeram da Ásia por volta de 1500.
 - **Português do Brasil**: *bambu* é o genérico; *taquara* e *taboca* são os nomes indígenas, tupi-guarani, e designam o bambu nativo (as taquaras e tabocas do Brasil). Filgueiras e Santos-Gonçalves (2015), *Heringeriana* 1: 35–41, rastreiam **34 nomes populares** de origem tupi-guarani dados aos bambus nativos, o que faz de "taquara" e "taboca" um capítulo de linguística, não só de botânica. O inventário é de lá.
 - **As línguas da Ásia** (registros de dicionários e wikcionários, não conferidos em fonte acadêmica nesta rodada): *zhú* (chinês, 竹), *take* (japonês, 竹), *buluh*, *aur*, *pring*, *deling* (malaio-indonésio e javanês), *kawayan* (filipino), *mai pai* (tai), *trúc* e *nứa* (vietnamita), *mong* (birmes); *ka'ai* (havaiano, ʻohe).
 - **As línguas africanas e ameríndias**: existem registros, mas nenhum deles fecha em fonte conferida nesta rodada. Fica declarado como lacuna, e não se inventa inventário de nomes.
@@ -105,7 +105,7 @@ A botânica do bambu tem um punhado de nomes que assentam o campo, e a gaveta os
 
 ## O que falta, e como esta gaveta se fecha
 
-Seis fontes conferidas estão em pauta (as referências completas, com DOI, vão no fim):
+Seis fontes estão em pauta nesta gaveta (as referências completas, com DOI, vão no fim); em cada uma se diz se o que se tem é o texto integral ou só a referência:
 
 1. **Kunth (1822)**, *Synopsis Plantarum* 1, descrição original de *Guadua angustifolia*; texto integral não está em evidência aqui, e a citação veio do IPNI e do POWO.
 2. **Humboldt e Bonpland (1806)**, *Plantae Aequinoctiales* 1: 68 (*Bambusa guadua*).
@@ -138,5 +138,7 @@ O que **não** fecha nesta rodada e fica declarado como ENCOMENDA DE DADO: o PDF
 - Triplett, J. K.; Clark, L. G. (2009, 2010) — filogenia dos bambus lenhosos (monofilia de Bambuseae); citado no corpo.
 - Londoño, X. (1998) — *Guadua angustifolia* var. *nigra*; citado no corpo, sem registro completo nesta rodada.
 - Nees von Esenbeck, C. G. (1835) e Kuntze, O. (1891) — combinações em *Guadua*; citados no corpo, sem registro completo nesta rodada.
+- Clark, L. G. (2023). Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. *Plant Diversity* 45: 123-124. DOI 10.1016/j.pld.2023.02.002.
+- The Hindu (2019). India is home to Asia's oldest bamboo. Reportagem, 2019 (não é fonte científica; usada só para o intervalo de idade).
 - Anônimo (2012). An Updated Tribal and Subtribal Classification of the Bamboos (Poaceae: Bambusoideae), IX World Bamboo Congress (Bamboo Phylogeny Group, apresentado por Lynn Clark).
 - Anônimo (2025). *Chimonobambusa manipurensis* sp. nov., *Rev. Palaeobot. Palynol.* 338: 105347. DOI 10.1016/j.revpalbo.2025.105347.
