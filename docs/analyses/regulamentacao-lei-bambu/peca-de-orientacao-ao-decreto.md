@@ -2,14 +2,14 @@
 tipo_documental: sintese-critica
 estado_documental: em-revisao-documental
 titulo: "A lei do bambu espera há quinze anos por um decreto"
-versao: 2
+versao: 3
 data_revisao: 2026-12-16
 responsavel_curadoria: Fabio F. Resck
 gaveta: regulamentacao-lei-bambu
 frente: BAMBU-POLITICA
 publico_alvo: "quem vai apreciar o decreto regulamentador da Lei 12.484/2011"
 escopo: "documento-mãe da frente: o que o levantamento responde, tópico por tópico, o que falta em cada um e a agenda de implantação que sai daí"
-declaracao_ia: "produção assistida por inteligência artificial; versão 1 privada de 9/12/2026 revista pelas portas P1, P2, P4 e P5 fechadas por base aberta"
+declaracao_ia: "produção assistida por inteligência artificial; versão 1 privada de 9/12/2026 revista pelas portas P1, P2, P4 e P5 fechadas por base aberta; versão 3 incorpora as peças de bambu exótico e nativo e de tratamento químico já publicadas pela frente"
 ---
 
 # A lei do bambu espera há quinze anos por um decreto
@@ -29,12 +29,16 @@ espelho mais citado. Terceiro, a agenda de implantação que sai daí.
 
 ## O que mudou nesta versão
 
-Esta é a versão 2, de 16 de dezembro de 2026. As cinco portas que o roteiro deixou abertas foram fechadas pelo que a base
-aberta alcança, sem compra de norma. A patente foi lida na base aberta do Instituto Nacional da Propriedade Industrial; o
-plástico de bambu, na legislação europeia e na instrução da Anvisa; a concessão florestal, no pacote de consulta pública da
-Floresta Nacional de Altamira; e o broto, na instrução da Anvisa, no Compêndio de Produtos Vegetais e na norma do Codex. Os
-quatro tópicos saíram de ausente e passaram a parcial, e é isso que as seções e a tabela passam a dizer. Seguem ausentes seis
-tópicos, e são os que dependem de ato do Estado.
+Esta é a versão 3, de 16 de dezembro de 2026. Ela incorpora o que as peças já publicadas das gavetas de bambu exótico e nativo e de
+tratamento químico medem, e que este documento ainda não usava: a consequência jurídica da lista federal de invasoras, a exceção estadual
+que permite usar a espécie morta, a área e o volume do nativo medidos no Acre, o registro federal de preservantes de 2024 e a distância
+entre norma, registro e aplicação no campo. A versão 2 é a que fechou as cinco portas do roteiro, e é isto que ela acrescenta.
+
+A versão 2, de 16 de dezembro de 2026, fechou as cinco portas do roteiro pelo que a base aberta alcança, sem compra de norma. A
+patente foi lida na base aberta do Instituto Nacional da Propriedade Industrial; o plástico de bambu, na legislação europeia e na
+instrução da Anvisa; a concessão florestal, no pacote de consulta pública da Floresta Nacional de Altamira; e o broto, na
+instrução da Anvisa, no Compêndio de Produtos Vegetais e na norma do Codex. Os quatro tópicos saíram de ausente e passaram a
+parcial, e a tabela diz isso. Seguem ausentes seis tópicos, e são os que dependem de ato do Estado.
 
 ## Como ler as classificações
 
@@ -169,14 +173,26 @@ minutos.
 O Acre tem regra própria desde 2015 e tem política estadual de desenvolvimento do bambu, com articulação entre Embrapa,
 Fundação de Tecnologia do Estado, universidade federal e centro vocacional tecnológico.
 
-Fora do Acre, a situação é de divergência. O Paraná classifica o bambu-dourado na categoria que proíbe o plantio. O Rio
-Grande do Sul o classifica como de uso consagrado. O mesmo gênero, dois tratamentos opostos, e não existe classificação
-nacional.
+Fora do Acre, a situação é de divergência. O Paraná classifica o bambu-dourado na Categoria 1 da sua portaria de espécies
+exóticas invasoras, a que proíbe o plantio, e o Rio Grande do Sul o classifica como de uso consagrado. O mesmo gênero, dois
+tratamentos opostos, e não existe classificação nacional.
 
-Em unidade de conservação, o manejo já é obrigação em alguns casos, e a colheita exige autorização do órgão ambiental
-estadual.
+Mas o Paraná também já resolveu, em 2015, a parte que a federal ainda discute. A Portaria IAP número 59, de 2015, abre no art. 3º,
+§1º, exceção expressa para o uso de espécimes mortos, por exemplo o consumo ou o uso como matéria-prima, e para os subprodutos do
+processo de controle. Vivo proibido, morto de controle permitido, e a política de erradicação com aproveitamento já está desenhada
+em norma desde então.
 
-O que falta é a regra federal de enquadramento, e é o que o decreto precisa dar.
+A lista federal de 2025 fechou o outro lado. A Portaria ICMBio número 510, de 11 de fevereiro de 2025, diz no art. 2º, §3º, que
+as espécies da Lista de Espécies Exóticas Invasoras em unidades de conservação federais são consideradas nocivas nos termos da Lei
+número 5.197, de 1967, e da Lei número 9.605, de 1998, a de crimes ambientais; e o §2º diz que a classificação como exótica
+invasora independe de sua presença na lista. A planilha de 2025 registra 28 linhas de bambu em 24 unidades federais, 14 de
+Bambusa vulgaris, 5 de Phyllostachys aurea, 5 de Phyllostachys reticulata e 4 de Arundo donax. A tabela está sobreposta e
+diverge dentro de si: a P. reticulata aparece em 5 unidades e, na aba de ajustes entre ciclos, como removida da lista em 15, com
+a coluna de observação em branco.
+
+O que falta é a regra federal de enquadramento, e é o que o decreto precisa dar. E falta a base: nenhum dos documentos lidos traz
+um hectare de área invadida por bambu exótico em unidade de conservação, porque a planilha registra ocorrência por unidade, sem
+área, data, método ou validação de campo.
 
 ## Clima, o marco existe e o fator não
 
@@ -275,11 +291,34 @@ boro em oficina comunitária, nem qual é o destino dos resíduos.
 
 A articulação levanta a mesma lacuna para o formaldeído usado na laminação do plástico de bambu. Não há dado.
 
+O que a peça de tratamento químico já mediu, e que o decreto ainda não usa. A retenção é baixa mesmo quando a penetração é
+alta: no mesmo ensaio, a penetração média passou de 90% e a retenção ficou entre 19,3% e 22,4% da meta declarada pelos autores.
+O boro lixivia, e a lixiviação anula a ação fungicida. A avaliação de ciclo de vida da produção artesanal de varas em Rio
+Branco estimou a toxicidade carcinogênica humana em cerca de 93% do impacto total do sistema, do plantio ao portão, e atribui ao
+resíduo contaminado, às aparas e às varas descartadas, 91% do mesmo impacto total; é estimativa por modelo de caracterização,
+não medição de contaminação de solo ou de água.
+
+O registro federal do preservante existe, e é de agosto de 2024. A lista do Ibama traz 42 produtos com registro de preservativo
+de madeira, 16 ingredientes ativos distintos em 54 ocorrências, e 22 das 42 validades já vencidas na data da leitura; o creosoto
+aparece em uma linha e o boro em duas, ambas com fluoreto. E a ficha do Ibama declara que ainda falta verificar se preservativo
+registrado para madeira pode ser aplicado em bambu. Ou seja, o arcabouço existe em três camadas, a lei, a norma técnica e o
+registro, e as fontes consultadas não demonstram articulação entre as três: a lei que financiaria e certificaria a cadeia não
+constava regulamentada em dezembro de 2025, a norma técnica de tratamento desde 2023 não tem, no corpus, obra que meça
+conformidade no campo, e o registro de preservante não foi examinado para a aplicação em bambu.
+
 ## Inventário, um estado medido e o país sem número
 
-O estudo mais completo mede o Acre. São 4.563.688 hectares de florestas abertas com bambu do gênero Guadua, 21,8 bilhões
-de colmos e 800 milhões de metros cúbicos de volume. Há uma divergência interna dos próprios autores entre 62% e 28% do
-território, e este documento trabalha com o extremo baixo.
+O estudo mais completo mede o Acre. São 4.563.688 hectares de florestas abertas com bambu do gênero Guadua, o que é 28% do
+território do estado, 21,8 bilhões de hastes e 800,1 milhões de metros cúbicos de volume, com intervalo de confiança de 95%
+medido em parcelas de 100 metros quadrados. Há uma divergência interna dos próprios autores entre 62% e 28% do território, e
+este documento trabalha com o extremo baixo.
+
+O nativo tem área, volume e número de hastes. O exótico, do outro lado, tem registro de ocorrência por unidade de
+conservação, com espécie e nome popular, e nenhum hectare. Quem decide erradicar um exótico no Brasil decide sem base de área;
+quem decide aproveitar o nativo decide com base de área, volume e número de hastes. E a expansão do exótico tem uma medição só,
+no Parque Estadual de Ilhabela, em inventários de 2023: o diâmetro à altura do peito dos bambus adultos cresceu quase o dobro
+do das nativas adultas, e as nativas regenerantes perderam indivíduos em 75% das parcelas; os números vêm do resumo do
+repositório, porque o PDF é de acesso restrito.
 
 O Inventário Florestal Nacional, do Serviço Florestal, é o único processo amostral oficial com cobertura nacional e
 metodologia publicada. Ele mede floresta por tipologia, e não bambu como produto.
@@ -529,6 +568,12 @@ e mecânicas do bambu. Rio de Janeiro, 2020.
 
 ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 17043, Varas de bambu para uso estrutural, colheita, tratamento preservativo
 e classificação pelo diâmetro. Rio de Janeiro, 2023.
+
+INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE. Portaria nº 510, de 11 de fevereiro de 2025. Lista de espécies exóticas invasoras em unidades de conservação federais. Brasília, 2025.
+
+INSTITUTO AMBIENTAL DO PARANÁ. Portaria nº 59, de 2015. Lista de espécies exóticas invasoras do Estado do Paraná. Curitiba, 2015.
+
+INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS. Lista oficial de preservativos de madeira registrados. Brasília, 21 ago. 2024.
 
 BRASIL. Lei nº 11.284, de 2 de março de 2006. Gestão de florestas públicas para produção sustentável.
 
