@@ -1,7 +1,7 @@
 ---
 ficha_id: FICHA_P03-01_Castor_Oil_PU_Bamboo_Charcoal
 titulo: Castor Oil-Based Polyurethane Resin for Low-Density Composites with Bamboo Charcoal
-eixo: PU-COMP-BIO-R1
+eixo: PU-VEGETAL
 tipo_documental: ficha-cientifica
 estado_documental: homologado-documentalmente
 fonte_primaria: 10.3390/polym10101100

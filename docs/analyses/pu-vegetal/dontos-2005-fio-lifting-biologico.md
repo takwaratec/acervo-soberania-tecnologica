@@ -10,7 +10,7 @@ unidade: "Escola de Engenharia de São Carlos, Faculdade de Medicina de Ribeirã
 programa: "Programa de Pós-Graduação Interunidades em Bioengenharia"
 grau: "Mestre em Bioengenharia"
 area: "Bioengenharia"
-volume_referencia: "PU-COMP-BIO-R1"
+volume_referencia: "PU-VEGETAL"
 identificador_lote: "A05"
 arquivo_fonte: "A05_Dontos_2005_fio_lifting_biologico.pdf"
 sha256_fonte: "41d82a0d32edbbc1800639c3a9b965a5bf15a0d7e93fb22026bab137ab13e667"
@@ -203,5 +203,5 @@ A análise documental comparativa entre a dissertação de Athanase Christos Don
 ## Relações
 
 - **Antecessor Metodológico e Químico na Linha:** [araujo-1992-pu-oleoquimicos.md](araujo-1992-pu-oleoquimicos.md) (Dissertação de mestrado de Luis Carlos Ribeiro de Araujo, 1992 — formulação pioneira de poliuretanas derivadas de óleo de mamona no LQATP/IQSC-USP).
-- **Volume Documental Integrante:** `PU-COMP-BIO-R1` (Chierice / Biomateriais — Acervo Soberania Tecnológica).
+- **Volume Documental Integrante:** `PU-VEGETAL` (Chierice / Biomateriais — Acervo Soberania Tecnológica).
 - **Lote Temático:** `03_craniofacial-humanos` (Subconjunto temático de evidências cirúrgicas, craniofaciais e biomédicas humanas).

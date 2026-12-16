@@ -12,7 +12,7 @@ periodico: "Brazilian Journal of Otorhinolaryngology"
 volume: 77
 numero: 2
 paginas: "268"
-volume_referencia: "PU-COMP-BIO-R1"
+volume_referencia: "PU-VEGETAL"
 identificador_lote: "C01"
 arquivo_fonte: "C01_Gurgel_etal_2011_orbital_reconstruction.pdf"
 sha256_fonte: "1ec41962dbd4cbe0cb3088fe9fb6cfbffada65be2faa0483cadb8d799487aa4b"

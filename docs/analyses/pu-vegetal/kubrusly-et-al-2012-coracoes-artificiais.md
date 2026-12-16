@@ -15,7 +15,7 @@ volume: 27
 numero: 3
 paginas: "392-400"
 doi: "10.5935/1678-9741.20120067"
-volume_referencia: "PU-COMP-BIO-R1"
+volume_referencia: "PU-VEGETAL"
 identificador_lote: "A09"
 arquivo_fonte: "A09_Kubrusly_etal_2012_coracoes_artificiais.pdf"
 sha256_fonte: "c2439711f76e28664c656a4dea089d718d5ee2e7b6afaf3ed4567ef88044a663"

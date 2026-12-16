@@ -3,7 +3,7 @@ tipo_documental: estado-da-arte-com-agenda-experimental
 estado_documental: em-revisao-documental
 data_revisao: 2026-09-05
 responsavel_curadoria: Fabio Takwara
-frente_referencia: PU-COMP-BIO-R1
+frente_referencia: PU-VEGETAL
 ---
 
 # Mapa de Lacunas: Poliuretano Vegetal
@@ -12,14 +12,14 @@ frente_referencia: PU-COMP-BIO-R1
 
 Este mapa organiza sistematicamente **o que o Acervo não sabe ou o que a literatura primária sob custódia não demonstra**. As lacunas estão ancoradas diretamente no [Estado da Arte](estado-da-arte.md) e nas fichas analíticas correspondentes, divididas em duas seções estruturantes:
 
-1. **Seção I: Frente PU-COMP-BIO-R1 (Biomateriais e Soberania Tecnológica)** — lacunas GAP_01 a GAP_10, cobrindo química, formulação, histologia, modelos animais, clínica humana, regulação e genealogia institucional;
+1. **Seção I: Frente PU-VEGETAL (Biomateriais e Soberania Tecnológica)** — lacunas GAP_01 a GAP_10, cobrindo química, formulação, histologia, modelos animais, clínica humana, regulação e genealogia institucional;
 2. **Seção II: Frente de Materiais Lignocelulósicos e Construção Civil** — lacunas L1 a L10, cobrindo compósitos, painéis aglomerados/OSB, interface bambu–PU, acústica, durabilidade externa e certificação comercial.
 
 **Nota metodológica:** O registro de uma lacuna indica que a evidência correspondente está **não demonstrada ou não localizada no corpus atual**, não equivalendo a uma afirmação de inexistência factual em fontes externas ao acervo.
 
 ---
 
-# SEÇÃO I — Frente PU-COMP-BIO-R1 (Biomateriais e Soberania Tecnológica)
+# SEÇÃO I — Frente PU-VEGETAL (Biomateriais e Soberania Tecnológica)
 
 ### GAP_01 — Ausência de padronização no relato da formulação entre os estudos
 - **Descrição:** Vários trabalhos do corpus não informam parâmetros fundamentais de síntese físico-química, tais como índice de isocianato (%NCO), massa molar e índice de hidroxila do poliol, estequiometria exata da reação de cura, presença de catalisadores residuais ou proporção estrita entre fases líquidas e aditivos minerais (como em [A05](dontos-2005-fio-lifting-biologico.md) e [C01](gurgel-et-al-2011-orbital-reconstruction.md)).

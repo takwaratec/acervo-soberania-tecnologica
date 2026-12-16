@@ -3,7 +3,7 @@ tipo_documental: estado-da-arte-com-agenda-experimental
 estado_documental: em-revisao-documental
 data_revisao: 2026-09-05
 responsavel_curadoria: Fabio Takwara
-frente_referencia: PU-COMP-BIO-R1
+frente_referencia: PU-VEGETAL
 ---
 
 # Agenda de Pesquisa: Poliuretano Vegetal
@@ -12,14 +12,14 @@ frente_referencia: PU-COMP-BIO-R1
 
 Esta agenda converte as lacunas do [Mapa de Lacunas](mapa-de-lacunas.md) em **perguntas de pesquisa testáveis e acionáveis**, estruturadas em duas frentes:
 
-1. **Seção I: Frente PU-COMP-BIO-R1 (Biomateriais e Soberania Tecnológica)** — perguntas RQ1 a RQ8, priorizadas nas classes P0, P1 e P2 conforme conflito de evidência, incerteza científica, reprodutibilidade, relevância clínica e resolubilidade documental;
+1. **Seção I: Frente PU-VEGETAL (Biomateriais e Soberania Tecnológica)** — perguntas RQ1 a RQ8, priorizadas nas classes P0, P1 e P2 conforme conflito de evidência, incerteza científica, reprodutibilidade, relevância clínica e resolubilidade documental;
 2. **Seção II: Frente de Materiais Lignocelulósicos e Construção Civil** — perguntas de pesquisa A1 a A3, M1 a M5 e E1 a E3 sobre compósitos com bambu, painéis aglomerados/OSB, acústica, durabilidade externa e certificação comercial.
 
 **Nota metodológica:** A priorização não é baseada em prestígio ou interesse narrativo, mas no rigor do método científico: responder primeiro às incertezas que impedem a interpretação dos dados já existentes (P0), depois às necessárias para a reprodutibilidade e aplicação prática (P1), e por fim ao esclarecimento documental e historiográfico (P2).
 
 ---
 
-# SEÇÃO I — Frente PU-COMP-BIO-R1 (Biomateriais e Soberania Tecnológica)
+# SEÇÃO I — Frente PU-VEGETAL (Biomateriais e Soberania Tecnológica)
 
 ## 1. Prioridade P0: Necessário para Interpretar a Evidência Existente
 *(Conflito de evidência, incerteza biológica crítica e demarcação de conceitos)*
