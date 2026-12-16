@@ -44,7 +44,7 @@ A diferença entre 1.439 e 1.698 em dez anos decorre, segundo a leitura das font
 
 ## Onde o bambu nasceu e de quando é o registro fóssil
 
-O bambu é nativo de todos os continentes, menos a Antártida e a Europa, e ocorre de 47°S a 50°30'N, do nível do mar até 4.300 m (Clark et al. 2015). Que não seja nativo da Europa é um dado que pesa contra a intuição europeia, e explica por que a Europa conheceu o bambu por importação.
+O bambu é nativo de todos os continentes, menos a Antártida e a Europa, e ocorre de 47°S a 50°30'N, do nível do mar até 4.300 m (Clark et al. 2015). A distribuição global, incluindo as espécies introduzidas e as invasoras, está inventariada por Canavan et al. (2016, *AoB Plants*, DOI 10.1093/aobpla/plw078); para a África, o levantamento é de Bahru et al. (2021, DOI 10.1155/2021/8835673). Que não seja nativo da Europa é um dado que pesa contra a intuição europeia, e explica por que a Europa conheceu o bambu por importação.
 
 O registro fóssil, que antes era lido como "o bambu nasceu na Ásia", mudou nos últimos anos. O estado:
 
@@ -74,7 +74,7 @@ O nome é, ele mesmo, um mapa de rotas comerciais. O percurso documentado:
 
 - **As línguas do português e do espanhol**: *bambu* (português), *bambú* (espanhol), *bambou* (francês), *bamboe* (holandês), *bambus* (alemão), *bambúk* (russo): todos da mesma raiz que passa pelo malaio *bambu*, aparentado do canarês *bambu* (*ಬಂಬು*) e do tâmil *vēmpu* (derivado do dravidiano proto-*wēmpu*). O inglês *bamboo* entra pelo holandês *bamboe*, do malaio *bambu*, do português *bambu*. A ordem da rota, que a literatura repete sem fixar em documento único, é Índia, Malásia, Portugal e Europa: o nome que roda o mundo é o nome que os portugueses trouxeram da Ásia por volta de 1500.
 - **Português do Brasil**: *bambu* é o genérico; *taquara* e *taboca* são os nomes indígenas, tupi-guarani, e designam o bambu nativo (as taquaras e tabocas do Brasil). Filgueiras e Santos-Gonçalves (2015), *Heringeriana* 1: 35–41, rastreiam **34 nomes populares** de origem tupi-guarani dados aos bambus nativos, o que faz de "taquara" e "taboca" um capítulo de linguística, não só de botânica. O inventário é de lá.
-- **As línguas da Ásia** (registros de dicionários e wikcionários, não conferidos em fonte acadêmica nesta rodada): *zhú* (chinês, 竹), *take* (japonês, 竹), *buluh*, *aur*, *pring*, *deling* (malaio-indonésio e javanês), *kawayan* (filipino), *mai pai* (tai), *trúc* e *nứa* (vietnamita), *mong* (birmes); *ka'ai* (havaiano, ʻohe).
+- **As línguas da Ásia** (registros de dicionários e wikcionários, não conferidos em fonte acadêmica nesta rodada; a consulta a fonte acadêmica fica como pendência declarada): *zhú* (chinês, 竹), *take* (japonês, 竹), *buluh*, *aur*, *pring*, *deling* (malaio-indonésio e javanês), *kawayan* (filipino), *mai pai* (tai), *trúc* e *nứa* (vietnamita), *mong* (birmes); *ka'ai* (havaiano, ʻohe).
 - **As línguas africanas e ameríndias**: existem registros, mas nenhum deles fecha em fonte conferida nesta rodada. Fica declarado como lacuna, e não se inventa inventário de nomes.
 
 O ponto grande para o documento-mãe: em **português**, o país tem o nome geral *bambu* (importado, comercial) e dois nomes indígenas *_taquara_* e *_taboca_* para o bambu nativo. Um decreto que não nomeia a diferença fala de um bambu só quando o país tem dois.
@@ -91,7 +91,7 @@ A botânica do bambu tem um punhado de nomes que assentam o campo, e a gaveta os
 
 **Autoras e autores da flora neotropical**
 
-- **Ximena Londoño de la Pava** descreveu as variedades *Guadua angustifolia* var. *bicolor* (1989) e var. *nigra* (1998); é referência mundial em *Guadua*, e o epíteto de uma espécie nova publicada em 2026 (*Guadua londonoae* Afonso, L.G.Clark, Mansano, Engels & Viana, *Kew Bulletin*, DOI 10.1007/s12225-026-10376-2) a homenageia.
+- **Ximena Londoño de la Pava** descreveu as variedades *Guadua angustifolia* var. *bicolor* (1989, *Rev. Acad. Colomb. Cienc.* 17(65): 379-381) e var. *nigra* (1998, com Clark, *Novon* 8: 408-424); é referência mundial em *Guadua*, e o epíteto de uma espécie nova publicada em 2026 (*Guadua londonoae* Afonso, L.G.Clark, Mansano, Engels & Viana, *Kew Bulletin*, DOI 10.1007/s12225-026-10376-2) a homenageia.
 - **Lynn G. Clark** (Iowa State University), a classificação filogenética dos bambus; o capítulo "Bamboo Taxonomy and Habitat" (Clark, Londoño e Ruiz-Sanchez, 2015) é a síntese de referência.
 - **Tarciso S. Filgueiras**, a flora dos bambus nativos do Brasil, e o rastreio dos nomes tupi no já citado artigo da *Heringeriana*.
 - **Gaurav Srivastava** (Birbal Sahni Institute, Lucknow): o pessoal dos fósseis de bambu da Índia (com Srivastava, Su, Mehrotra, Kumari e Shankar, 2019).
@@ -107,14 +107,14 @@ A botânica do bambu tem um punhado de nomes que assentam o campo, e a gaveta os
 
 Seis fontes estão em pauta nesta gaveta (as referências completas, com DOI, vão no fim); em cada uma se diz se o que se tem é o texto integral ou só a referência:
 
-1. **Kunth (1822)**, *Synopsis Plantarum* 1, descrição original de *Guadua angustifolia*; texto integral não está em evidência aqui, e a citação veio do IPNI e do POWO.
+1. **Kunth (1822)**, *Synopsis Plantarum* 1: 253, descrição original de *Guadua angustifolia*; texto integral não custodiado aqui, e a citação veio do IPNI e do POWO (o POWO registra *Syn. Pl. Aequin.* 1: 253).
 2. **Humboldt e Bonpland (1806)**, *Plantae Aequinoctiales* 1: 68 (*Bambusa guadua*).
 3. **Londoño (1989)**, *Rev. Acad. Colomb. Cienc.* 17(65): 379–381, *Guadua angustifolia* var. *bicolor*.
 4. **Srivastava et al. (2019)**, fóssil do Oligoceno, *Rev. Palaeobot. Palynol.* 262: 17–27 (o PDF integral está atrás de verificação; o que se registrou é o resumo e os metadados do Crossref).
 5. **Bhatia et al. (2025)**: *Ventriculmus neyvelinensis*, *iScience* 28: 112455.
 6. **Filgueiras e Santos-Gonçalves (2015)**, os 34 nomes tupi, *Heringeriana* 1: 35–41.
 
-O que **não** fecha nesta rodada e fica declarado como ENCOMENDA DE DADO: o PDF integral de Srivastava (2019) e de Bhatia (2025), as obras antigas de Kunth e Humboldt (digitalizadas mas não custodiadas), e um dicionário de nomes populares em línguas africanas e ameríndias que não se encontrou em fonte aberta verificável.
+O que **não** fecha nesta rodada e fica declarado como ENCOMENDA DE DADO: o PDF integral de Srivastava (2019) e de Bhatia (2025), as obras antigas de Kunth e Humboldt (digitalizadas na BHL mas não custodiadas aqui), um dicionário de nomes populares em línguas africanas e ameríndias, e a conferência dos nomes asiáticos em fonte acadêmica (as formas estão em dicionários e wikcionários).
 
 ## As fontes, na ordem em que aparecem
 
@@ -132,12 +132,15 @@ O que **não** fecha nesta rodada e fica declarado como ENCOMENDA DE DADO: o PDF
 - Srivastava, G. et al. (2013). The earliest fossil bamboos of China (middle Miocene, Yunnan). *Rev. Palaeobot. Palynol.* 197: 253–265. DOI 10.1016/j.revpalbo.2013.06.004.
 - Wilf, P. (2020). Eocene "Chusquea" fossil from Patagonia is a conifer, not a bamboo. *PhytoKeys* 139: 77–89. DOI 10.3897/phytokeys.139.48717.
 - Afonso, E. A. L.; Clark, L. G.; Mansano, V. F.; Engels, M. E.; Viana, P. L. (2026). *Guadua londonoae* (Poaceae, Bambusoideae), a new bamboo species from the Amazon Basin. *Kew Bulletin*. DOI 10.1007/s12225-026-10376-2.
+- Canavan, S.; Richardson, D. M.; Visser, V.; Le Roux, J. J.; Vorontsova, M. S.; Wilson, J. R. U. (2016). The global distribution of bamboos: assessing correlates of introduction and invasion. *AoB Plants* plw078. DOI 10.1093/aobpla/plw078.
+- Bahru, T.; Mulatu, Y.; Kidane, B. (2021). A Review on Bamboo Resource in the African Region: A Call for Special Focus and Action. *International Journal of Forestry Research* 2021: 8835673. DOI 10.1155/2021/8835673.
 - Chongtham, N.; Bisht, M. S. (2020). Bamboo as Food and Medicine. In: *Bamboo Shoot*. DOI 10.1201/9781003032939-2.
 - Innes, J.; Dai, Y. (2024). Future uses of bamboo. *Advances in Bamboo Science* 6: 100103. DOI 10.1016/j.bamboo.2024.100103.
 - GRIN-Global, USDA. Poaceae, subfamília Bambusoideae, 139 gêneros aceitos (atualizado em 27 de abril de 2023).
 - Triplett, J. K.; Clark, L. G. (2009, 2010) — filogenia dos bambus lenhosos (monofilia de Bambuseae); citado no corpo.
-- Londoño, X. (1998) — *Guadua angustifolia* var. *nigra*; citado no corpo, sem registro completo nesta rodada.
-- Nees von Esenbeck, C. G. (1835) e Kuntze, O. (1891) — combinações em *Guadua*; citados no corpo, sem registro completo nesta rodada.
+- Londoño, X.; Clark, L. G. (1998). Eight New Taxa and Two New Reports of Bambuseae (Poaceae: Bambusoideae) from Colombia. *Novon* 8: 408-424. DOI 10.2307/3391866.
+- Nees von Esenbeck, C. G. (1829). *Agrostologia Brasiliensis*. (A combinação em *Guadua* é de 1835, na *Flora Brasiliensis*; a edição de 1829 é a única conferida aqui, DOI 10.5962/bhl.title.15660.)
+- Kuntze, O. (1891). *Revisio Generum Plantarum* 2. DOI 10.5962/bhl.title.327.
 - Clark, L. G. (2023). Integrating genomic and morphological data into bamboo taxonomic and evolutionary studies. *Plant Diversity* 45: 123-124. DOI 10.1016/j.pld.2023.02.002.
 - The Hindu (2019). India is home to Asia's oldest bamboo. Reportagem, 2019 (não é fonte científica; usada só para o intervalo de idade).
 - Anônimo (2012). An Updated Tribal and Subtribal Classification of the Bamboos (Poaceae: Bambusoideae), IX World Bamboo Congress (Bamboo Phylogeny Group, apresentado por Lynn Clark).
