@@ -59,7 +59,20 @@ def montar():
     bruto = open(os.path.join(GAVETA, PECA), encoding="utf-8").read()
     fm, corpo_peca = P.frontmatter(bruto)
     refs = P.refmap(corpo_peca)
-    refs.update({21: ('Pimentel', 's.d.'), 23: ('Pesthama', 's.d.'), 25: ('Pesthama', 's.d.'), 29: ('Imperveg', 's.d.')})
+    for _ln in corpo_peca.split('\n'):
+        _m = re.match(r'^\[(\d+)\]\s+(.*)$', _ln.strip())
+        if not _m:
+            continue
+        _n, _resto = int(_m.group(1)), _m.group(2)
+        if _n in refs:
+            continue
+        _autor = None
+        for _chave, _nome in (('PIMENTEL', 'Pimentel'), ('PESTHAMA', 'Pesthama'), ('IMPERVEG', 'Imperveg'), ('TECNOVEG', 'Tecnoveg'), ('NACCACHE', 'Naccache')):
+            if _resto.upper().startswith(_chave):
+                _autor = _nome
+                break
+        if _autor:
+            refs[_n] = (_autor, 's.d.')
 
     molde = open(P.MOLDE, encoding="utf-8").read()
     m_css = re.search(r"<style>(.*?)</style>", molde, re.S)
