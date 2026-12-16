@@ -1,0 +1,23 @@
+{
+ "aberta_em": "2026-12-16T00:38:22Z",
+ "aberta_por": "FABIO_SOBERANO",
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "criterio_terminal": [
+  "peca-qualificacao-pesquisador-cidadao.html existe na main sob ops/command-center/ciencia-cidada/ (PR #268, merge bad17404) — CUMPRIDO",
+  "proposta formalmente ingressada no Congresso: Ideia Legislativa publicada no e-Cidadania OU sugestão protocolada na CLP, com número de protocolo anexado sob o write_scope — PENDENTE"
+ ],
+ "estado": "ABERTA",
+ "front": "CIENCIA-CIDADA",
+ "nao_e_map": true,
+ "nome_humano": "Ciência cidadã — qualificação como pesquisador cidadão e encaminhamentos ao Congresso",
+ "nota": "Frente aberta por ordem do soberano em 2026-12-16 (DM Telegram, peça de ciência cidadã). Objeto: qualificação de Fabio Takwara como pesquisador cidadão (ORCID 0000-0001-8815-3885, depósitos Zenodo com DOI) e encaminhamento de propostas ao Congresso (Ideia Legislativa/e-Cidadania, sugestão à CLP, articulação com gabinetes e frentes). NÃO escreve no acervo científico (MTCC) nem em gaveta de eixo: cita gavetas quando precisar, sem write_scope sobre elas. NÃO funde com EDITORIAL (peças do acervo) nem com SOBERANIA-SOCIAL (eixo temático): objeto aqui é atuação institucional do pesquisador, não corpus. Peça canônica mergeada na main (PR #268, bad17404); minuta solta em ~/Documents é pré-commit e não é a válida. Depósito com DOI prova existência, data e autoria declarada; não prova revisão por pares.",
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
+ "topico": "ciencia-cidada",
+ "write_scope": [
+  "ops/command-center/ciencia-cidada/**"
+ ],
+ "motivo_da_emenda": "peça canônica na main (PR #268); frente sai de EM_SEMENTE para ABERTA por ordem do soberano em 2026-12-16; terminal = ingresso formal no Congresso (e-Cidadania ou CLP)",
+ "promovida_em": "2026-12-16T01:02:59Z",
+ "promovida_por": "FABIO_SOBERANO (ordem direta)"
+}

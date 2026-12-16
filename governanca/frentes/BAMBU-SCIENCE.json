@@ -4,7 +4,6 @@
  "write_scope": [
   "docs/analyses/bambu-acv/**",
   "docs/analyses/bambu-alimentacao-e-outros-usos/**",
-  "docs/analyses/bambu-biologia/**",
   "docs/analyses/bambu-carbono/**",
   "docs/analyses/bambu-estrutural/**",
   "docs/analyses/bambu-fitossanidade/**",
@@ -292,5 +291,6 @@
    "scripts/s11e_leitura_integral.py",
    "scripts/s11e_sintese.py"
   ]
- }
+ },
+ "motivo_da_emenda": "docs/analyses/bambu-biologia/** sai por absorcao: ato do soberano de 2026-12-16 abre BAMBU-BOTANICA absorvendo biologia ('Frente autorizada absorvendo biologia'). O caminho estava nesta frente sem diretorio em disco; passa ao dono que o trabalha."
 }
