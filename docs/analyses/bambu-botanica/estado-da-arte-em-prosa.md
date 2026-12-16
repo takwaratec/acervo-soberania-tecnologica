@@ -160,7 +160,8 @@ cita. Alexander von Humboldt e Aimé Bonpland coletaram, e Bonpland descreveu *B
 Aequinoct.* 1: 68 (1806), hoje nome substituído de *Guadua angustifolia*. Christian Gottfried Nees von
 Esenbeck (1835) e Otto Kuntze (1891) fizeram combinações no gênero *Guadua*, e não são autores de
 *angustifolia*, o que não se confunde com Kunth. A data de 1835 é da *Flora Brasiliensis*; a edição de Nees
-que a gaveta tem registrada é a *Agrostologia Brasiliensis*, de 1829, e é a entrada que a bibliografia traz.
+que a gaveta registra por metadado de Crossref é a *Agrostologia Brasiliensis*, de 1829, e é a entrada que a
+bibliografia traz.
 
 A flora neotropical tem Ximena Londoño de la Pava, que descreveu as variedades *Guadua angustifolia* var.
 *bicolor* (1989, *Rev. Acad. Colomb. Cienc.* 17(65): 379-381) e var. *nigra* (1998, com Clark, *Novon* 8:
