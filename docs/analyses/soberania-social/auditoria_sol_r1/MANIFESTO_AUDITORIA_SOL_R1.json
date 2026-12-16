@@ -2,7 +2,7 @@
  "schema": "AUDITORIA_EXTERNA_MANIFESTO/1",
  "frente": "SOBERANIA-SOCIAL",
  "rodada": "SOL-R1",
- "data": "2026-12-17",
+ "data": "2026-12-16",
  "auditor": "Sol (externo)",
  "objeto": {
   "arquivo": "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md",
@@ -246,5 +246,17 @@
   }
  ],
  "total_material": 45,
- "o_que_nao_viaja": "PDFs de terceiros: custodia privada <remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/ com sha256; a fonte web aberta vai por URL+sha nos manifestos"
+ "o_que_nao_viaja": "PDFs de terceiros: custodia privada <remoto>:CustodiaAcervo/soberania-social-auditoria-20261206/pdf/ com sha256; a fonte web aberta vai por URL+sha nos manifestos",
+ "nota_pos_auditoria": "objeto corrigido depois da rodada R1; a copia congelada em material/ permanece como objeto auditado; hashes do estado corrigido em RESPOSTA_SOL_R1.md",
+ "objeto_corrigido_em": "2026-12-16",
+ "objeto_corrigido": {
+  "arquivo": "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md",
+  "bytes": 76050,
+  "sha256": "59610a72d52e4ca994633340b74fa242a30d38568921446aeb1b925866b425f9"
+ },
+ "derivado_corrigido": {
+  "arquivo": "docs/analyses/soberania-social/ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html",
+  "bytes": 85504,
+  "sha256": "a8dfcaa21c8a164efc475b147d6f4a8a66fbfa015799cd40a81edfe0efbd7c20"
+ }
 }

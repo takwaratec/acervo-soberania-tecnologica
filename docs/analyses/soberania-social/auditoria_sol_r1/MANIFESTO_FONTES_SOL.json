@@ -261,12 +261,13 @@
    "ficha": "pazos-et-al-2025-aerolevantamento-sbn-sol-nascente.md"
   },
   {
-   "obra": "Souza 2014",
+   "obra": "Schäfer e Gomide 2014",
    "arquivo": "pdf/souza-2014.pdf",
    "bytes": 3946416,
    "sha256": "0426a9e340e1824d4e1544007bbb9339f6ae962a5119a8fa4e34720393ee5f93",
    "gaveta": "percecao-social",
-   "ficha": "souza-2014-apo-moradias-uniao-ferroviaria.md"
+   "ficha": "souza-2014-apo-moradias-uniao-ferroviaria.md",
+   "rotulo_anterior": "Souza 2014"
   },
   {
    "obra": "Abreu 2025",
@@ -301,12 +302,13 @@
    "ficha": "thielke-2021-apo-porto-alegre.md"
   },
   {
-   "obra": "Rodrigues 2026",
+   "obra": "Freitas et al. 2026",
    "arquivo": "pdf/rodrigues-2026.pdf",
    "bytes": 4826372,
    "sha256": "04af62a6c3b2dee3f649b1f23d22ece1f617a1151ceb7b445d94da0e5ee6de02",
    "gaveta": "bioeconomia-amazonica",
-   "ficha": "dark-earths-crescimento-arvores-2026.md"
+   "ficha": "dark-earths-crescimento-arvores-2026.md",
+   "rotulo_anterior": "Rodrigues 2026"
   },
   {
    "obra": "Maia 2021",
@@ -317,20 +319,22 @@
    "ficha": "maia-biochar-eucalipto-2021.md"
   },
   {
-   "obra": "Nascimento 2025",
+   "obra": "Silva et al. 2025",
    "arquivo": "pdf/nascimento-2025.pdf",
    "bytes": 544088,
    "sha256": "f609df07a427f714d89a94a5adba1d624b8f50cde2845e436e9fd0c4223e102d",
    "gaveta": "bioeconomia-amazonica",
-   "ficha": "plataformas-digitais-bioeconomia-amazonica-2025.md"
+   "ficha": "plataformas-digitais-bioeconomia-amazonica-2025.md",
+   "rotulo_anterior": "Nascimento 2025"
   },
   {
-   "obra": "Silva 2024",
+   "obra": "Rodrigues et al. 2024",
    "arquivo": "pdf/silva-2024.pdf",
    "bytes": 452642,
    "sha256": "830e4924a63ddb6a5b2bad828021c2954f71d8d675173e03112dad6308b6c4ea",
    "gaveta": "bioeconomia-amazonica",
-   "ficha": "sociobioeconomia-tecnologia-social-amazonia-2024.md"
+   "ficha": "sociobioeconomia-tecnologia-social-amazonia-2024.md",
+   "rotulo_anterior": "Silva 2024"
   },
   {
    "obra": "arinos-1937-indio-brasileiro-revolucao-francesa",
