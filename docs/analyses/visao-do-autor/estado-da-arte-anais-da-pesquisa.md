@@ -1,0 +1,188 @@
+---
+schema: ACERVO_ESTADO_DA_ARTE
+tipo_documental: estado-da-arte
+titulo: "Os Anais da pesquisa (2018–2024): a trajetória Takwara em prosa e o que o documento sustenta"
+estado_documental: em-revisao-documental
+homologacao_automatica: false
+versao: 1
+data_revisao: 2026-12-14
+responsavel_curadoria: Fabio F. Resck
+assistencia_documental: "agente de IA, sujeito a revisao humana"
+gaveta: visao-do-autor
+frente: MTCC-MEMORIA-AUTORAL
+unidades_lidas: 44
+estados_de_acesso: "16 LIDO_INTEGRAL · 12 LIDO_PARCIAL · 11 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
+fontes_proprias: 6
+artefatos_pre_existentes_medidos: 16
+declaracao_ia: "texto composto a partir das fichas da frente MTCC-MEMORIA-AUTORAL (00 a 06) e do ESTADOS_EPISTEMICOS.json; cada afirmacao remete a unidade Uxx"
+natureza: "estado da arte de corpus autoral — nao e revisao sistematica, nao e prova de resultado tecnico"
+---
+
+# Os Anais da pesquisa (2018–2024): a trajetória Takwara em prosa
+
+Este documento lê os *Anais da pesquisa e trajetória de extensão (2018–2024)* pelo que eles **permitem** afirmar e pelo que **não** permitem — e devolve a trajetória em prosa. Ele não inventa resultado: onde o corpus só tem declaração, ele diz declaração; onde falta a peça, ele diz que falta.
+
+## Parte 1 — O que este conjunto é
+
+Os Anais reúnem, numa síntese curatorial de 13.987 bytes, catorze iniciativas de pesquisa aplicada, extensão e desenvolvimento entre 2018 e 2024 — de um curso de manuseio de bambu na FUP/UnB até um depósito de anterioridade autoral no Zenodo. A síntese é do autor, de 24/07/2026, versão 3.0, e foi **escrita antes** das fichas desta frente. Ela não é documento institucional: é uma **visão retrospectiva do próprio pesquisador** sobre o que fez e onde.
+
+A frente MTCC-MEMORIA-AUTORAL leu essa síntese e a confrontou com o que existe de fato no repositório e na custódia: 44 unidades, 10 tipos, cinco estados de acesso — 16 lidas por inteiro, 12 em parte, 4 não lidas, 11 não obtidas, 1 não verificável {{[U01]}}. Desse confronto saltam três coisas: a trajetória é real e está documentada em peças primárias; o resultado técnico **não** está medido; e a síntese, por ser síntese, já tinha antecipado parte do que as fichas depois "descobririam".
+
+**A tese.** Os Anais descrevem uma trajetória de **construção de capacidade** — forno, curso, unidade de tratamento, extensão universitária — mais do que uma trajetória de **resultado verificado**. A pergunta que o documento responde é "o que foi feito, com quem e sob qual instituição"; a pergunta que ele não responde é "o que foi medido". E a própria síntese registra, em 2026, que os resultados não foram coletados.
+
+## Parte 2 — A trajetória em prosa
+
+### 2.1 2012: o domo que rachou em quinze dias
+
+O corpus audiovisual guarda três vídeos de julho–agosto de 2012 {{[U15]}}, um deles com a descrição mais citada de todo o acervo: "Geodésica de bambu 3V com 10 m de diâmetro. 120 varas e sem uso de ferramentas. Participação de 5 pessoas em 2 horas."
+
+O depoimento do autor, de 5 de dezembro de 2026, diz o que o vídeo não diz {{[U20]}}: a conexão era um **esticador de cabo de aço partido ao meio**, unido à ponta do bambu com **resina epóxi**, e **o domo rachou em quinze dias**. A técnica do PU vegetal ainda não existia.
+
+Isso é a coisa mais importante desta parte. O recorde de velocidade — 10 metros em 2 horas, cinco pessoas, sem ferramenta — e a falha estrutural são **o mesmo experimento**. Um texto que cite "2 h para 10 m" sem a rachadura apresenta a metade favorável de um ensaio que terminou mal. A velocidade de 2012 não é prova de mérito do sistema atual: é registro de que o caminho sem PU vegetal era rápido e frágil.
+
+### 2.2 2013: a geração que trocou o epóxi pelo vegetal — e não tem vídeo
+
+Em 2013, pelo depoimento, a conexão passou a usar **espuma expansiva vegetal, resina vegetal e cabo de aço flexível** {{[U20]}}. É a geração que sustenta toda a narrativa técnica posterior — e é exatamente a que **não tem peça filmada localizada** {{[U18]}}: a custódia audiovisual e a custódia documental não se encontram nesse ponto.
+
+### 2.3 2014–2017: a ponteira de aço e a espera
+
+Há um vídeo de fevereiro de 2015 com a "ponteira de aço e espuma vegetal para bambu" {{[U15]}}, o mesmo sistema que reaparece no painel de 2018 — filmado três anos antes. E há uma fotografia de conexão de 08/05/2014, que não é "o domo de 2014": essa confusão, aliás, nasceu nesta frente e está registrada no `02` §5 para não se repetir.
+
+### 2.4 2018: o forno, e a institucionalização
+
+2018 é o ano em que a pesquisa sai da oficina e entra na instituição. Três marcos se cruzam:
+
+- **FUP/UnB — LaPeCFaS, PEAC 60224.** Extensão universitária com financiamento por acordo UnB / Ministério Público do Trabalho (PAJ 000608.2009.10.000/8-01), coordenação geral da Profª. Dra. Tânia Cristina da Silva Cruz, encerrado formalmente em 2022 por decisão da reitoria {{[U37]}}.
+- **IFB, campus Planaltina — Pró-Grupos.** Projeto submetido ao Edital 41/RIFB de 16/11/2018 — "Produção de unidade de tratamento para bambu — tecnologia social de apoio à agricultura familiar"; processo `23098.014691.2018-20` {{[U22]}}.
+- **IBRAM/ESECAE.** Manejo de bambu exótico invasor na Estação Ecológica de Águas Emendadas como fonte de matéria-prima {{[U37]}}.
+
+Os relatórios mensais de outubro e novembro de 2018 {{[U23]}}{{[U24]}} descrevem a montagem inicial do forno, a câmara de vapor, a estrutura de sustentação e a estufa. O vocabulário primário é "**vaporização de tanino** e secagem em estufa a lenha".
+
+E aqui se abre uma contradição que treze rodadas de auditoria não viram: os Anais dizem "tratamento por **vapor alcalino**" {{[U37]}}, os relatórios de 2018 dizem **tanino**. Tanino e álcali não são a mesma química. Nenhuma peça do corpus nomeia o agente de forma a fechar a questão.
+
+### 2.5 2019: o Mutirão do Bem Viver
+
+O relatório de atividades de dez/2018 a jan/2019 registra a experimentação em bioconstrução no Mutirão do Bem Viver, em Sobradinho (DF), junto à comunidade indígena Xukuru do Ororubá — colmo roliço, hiperadobe, fechamento em terra {{[U26]}}. Em setembro de 2019, o 1º Mutirão Agro Tecnológico Social e um artigo de divulgação marcam os dez anos de pesquisa empírica.
+
+### 2.6 2020–2021: a unidade construída, e a coleta que a pandemia impediu
+
+A peça mais completa é o relatório técnico final do PRO-GRUPOS, ANEXO VII, de 11/05/2021, 29 páginas {{[U28]}}. Ele traz duas frases que têm de ser lidas juntas:
+
+> "O método aplicado superou as expectativas de uma pesquisa acadêmica, propiciando a construção de uma unidade fabril pronta para entrar em operação com todas as etapas de produção definidas, da matéria prima ao produto final."
+
+> "Os efeitos da COVID-19 foram cruciais na obstrução da coleta de resultados, no entanto, pelo que foi aqui demonstrado, existe ainda um universo a ser explorado."
+
+A leitura correta: a primeira é **afirmação do relatório**; a segunda é o **reconhecimento, no mesmo relatório, de que os resultados não foram coletados**. O que se pode escrever é "o projeto entregou uma unidade de tratamento construída, com etapas definidas, e o relatório registra que a pandemia obstruiu a coleta". O que não se pode escrever é que a unidade operava em escala, que o bambu tratado tinha durabilidade medida, ou que o método foi validado.
+
+### 2.7 O mesmo corpo em duas capas
+
+O relatório de 2021 circula em duas versões {{[U29]}}{{[U30]}}: uma com capa "ANEXO VII — Relatório Técnico Final" (IFB / Pró-Grupos; autoria declarada do "Mestre popular Fabio Takwara") e outra com capa "Relatório Final (PIBITI CNPq)" (bolsista Dinailza de Sousa Lima; orientador Vicente de Paulo Borges Virgolino da Silva; Brasília, 2020). Medido nos primeiros 20 mil caracteres normalizados: similaridade **0,82**, 13 blocos idênticos acima de 400 caracteres somando 9.581 caracteres, seções de resultados e conclusão textualmente as mesmas. Sobrepõem-se extensamente — mas o DOCX tem 45.594 caracteres normalizados contra 51.081 do PDF, e a diferença não foi mapeada bloco a bloco.
+
+Qual capa é a correta, se houve dupla submissão consentida e quem redigiu o corpo são questões do autor e, se for o caso, das instituições. A frente registra e não decide.
+
+### 2.8 2023–2024: o formulário, a incubação, o abandono da patente
+
+Em dezembro de 2023, o formulário ao Nature Awards / The Spinoff Prize {{[U04]}} é o anteprojeto mais completo que existe da passagem de experiência a sistema de ensino: coleta e tratamento de bambu, PU vegetal, estrutura geodésica, formação de "Bamboo Technicians" para uma rede de escolas técnicas. Nesse formulário aparece a expressão "our patented pressurized vapor infusion system".
+
+**Isso é a síntese de uma contradição do corpus, não um fato.** O Projeto de Proteção da Propriedade Intelectual de 31/10/2023 {{[U03]}} **propõe** marca de certificação e duas patentes — sem número de pedido, sem protocolo. A palavra "patented" é do formulário, não tem lastro documental, e o acervo decidiu que **ela não se propaga para texto nenhum**. A formulação sustentada é: *tecnologia em desenvolvimento aberto, sem proteção industrial, sob pesquisa independente* — situação declarada pelo autor em 5/12/2026 {{[U20]}}, e que leva data.
+
+Junto com isso, a incubadora Nascente do CEFET-MG: proposta de fevereiro de 2023 {{[U05]}}, pagamento de taxa em 2 de fevereiro de 2024 {{[U06]}}, **contrato de incubação não obtido** {{[U08]}}.
+
+### 2.9 Os trabalhos de terceiros, e os que não são do autor
+
+A síntese cruza também pesquisas em que o autor apoiou sem a coautoria. A mais consistente: o PIBIT UniCEUB 2020–2021, *Painel Acústico de Baixo Custo e Impacto Ambiental*, do bolsista Lucas Aciole Vanderlei Pereira, sob orientação da Profª. Dra. Ludmila de Araújo Correia, com prototipagem e apoio técnico da Takwara/Ecolaborativa {{[U44]}}. É pesquisa de terceiro, não produção própria — e o relatório final está em disco, não lido nesta rodada.
+
+## Parte 3 — O que o conjunto sustenta, e o que não
+
+Cinco afirmações sustentadas; duas que o corpus derruba; três contradições que ficam abertas.
+
+### 3.1 O que se pode afirmar
+
+| Afirmação | Sustentação | Limite |
+|---|---|---|
+| Houve uma unidade de tratamento de bambu construída no IFB Planaltina, em projeto Pró-Grupos 2018–2021 | projeto {{[U22]}}, relatórios mensais {{[U23]}}{{[U24]}}, relatório final {{[U28]}} | construção, não operação em escala |
+| A pesquisa se apoiou em extensão universitária com financiamento público (UnB/MPT) | anais {{[U37]}}, relatórios PEAC {{[U23]}}{{[U24]}} | participação, não vínculo empregatício {{[U02]}} |
+| Existiu, em 2023, um desenho de programa de ensino do bambu para escolas técnicas | formulário {{[U04]}}, proposta São Thomé {{[U11]}} | desenho, não currículo executado |
+| A conexão de bambu atravessou quatro gerações, de 2012 a 2018 | vídeos {{[U15]}}, depoimento {{[U20]}} | duas gerações sem peça filmada {{[U18]}}{{[U19]}} |
+| Em outubro de 2023 havia plano escrito de validação laboratorial | roteiro TTR {{[U36]}} | plano, sem execução |
+
+### 3.2 O que o corpus derruba
+
+- **"Validação científica em curso no CEFET-MG."** O documento "Ensaios Destrutivos – 162" é uma impressão de página de laboratório {{[U07]}} que **declara não emitir laudo por falta de calibração**. Não há laudo de bambu no corpus {{[U09]}}.
+- **"Sistema patenteado."** Não há depósito, exame nem concessão {{[U03]}}. A expressão é do formulário de 2023 e é abandonada como afirmação.
+
+### 3.3 O que fica aberto, e não será fechado por escrito
+
+**A contradição de 2010 × 2011** na data de origem — a síntese fala em linha do tempo de 2010; a proposta São Thomé registra "Tecnologia Takwara Rapuy, nascida em São Thomé das Letras em 2011". São duas afirmações do próprio autor, sem terceiro que as separe. O curador não escolhe.
+
+**A atribuição da coordenação no IFB.** Os anais grafam o docente como "Vicente Virgolino de Souza Neto". Em 10/12/2026 o autor declarou que **não existe esse Souza Neto** e que o coordenador encarregado é Vicente Virgolino da Silva — outra pessoa, sem relação {{[U43]}}. O nome errado é do anais e não deve ser usado como identidade.
+
+**Quem assina como orientador na capa PIBITI** continua não identificado: a capa traz "Vicente de Paulo Borges Virgolino da Silva", que o autor também distingue do coordenador que reconhece.
+
+**A cúpula de 2012 no Rio de Janeiro** não tem cidade confirmada por nenhuma peça {{[U21]}} — nenhum vídeo nem documento cita lugar.
+
+**Os 4 vídeos não catalogados** dos 19 declarados no canal 1 {{[U15]}} seguem sem identificação; e o domo de 2018 não foi filmado em nenhum dos três canais {{[U19]}}.
+
+## Parte 4 — Como se mediu, e o que não foi lido
+
+O que esta leitura fez foi diferente do que cada ficha isolada fez: ela **mede o contrato inteiro** — sete critérios da frente R4 — contra o que está no repositório.
+
+| Estado de acesso | Unidades | O que quer dizer |
+|---|---:|---|
+| `LIDO_INTEGRAL` | 16 | conteúdo lido e conferido |
+| `LIDO_PARCIAL` | 12 | lido por escopo ou âncora |
+| `NAO_OBTIDO` | 11 | procurado, não está no corpus |
+| `NAO_LIDO` | 4 | está disponível, não foi lido |
+| `NAO_VERIFICAVEL` | 1 | acesso barrado por decisão |
+
+As 17 unidades que não sustentam nada (as 11 não obtidas, 4 não lidas, 1 não verificável e 1 negativa qualificada) estão nomeadas no `04-estados-epistemicos`. Há uma lacuna de registro, não de busca: seis unidades (U10, U12, U14, U18, U19, U21) não têm o comando que as procurou.
+
+## Parte 5 — O que o conjunto não permite concluir
+
+- **Não permite afirmar desempenho mecânico, durabilidade ou eficácia** de qualquer peça autoral: não há ensaio, laudo nem medição de retenção.
+- **Não permite datar a origem** em 2010 ou 2011 — só dizer que a data é do autor.
+- **Não permite chamar o sistema de patenteado, validado, certificado ou operando em escala.** Cada uma dessas palavras tem um documento no corpus que a contradiz.
+- **Não substitui a peça primária.** Os Anais, como síntese, não têm autoridade que o documento institucional não reivindica.
+
+O que o conjunto **permite** é mais estreito e mais honesto: que houve vinte anos de prática construtiva documentada em peças datadas; que ela se institucionalizou entre 2018 e 2022 com três instituições públicas; que produziu uma unidade de tratamento construída, um programa de ensino desenhado e uma cadeia de conexões com quatro gerações e três peças filmadas; e que **a validação laboratorial, embora planejada em outubro de 2023, não foi executada no corpus**.
+
+Essa é a frase que os Anais podem sustentar. Nada além dela.
+
+## Referências internas (unidades do corpus)
+
+{{[U01]}} Inventário CEFET-MG — 767 arquivos em custódia · `00-inventario-cefetmg-20261205.md` §1.
+{{[U02]}} Declaração institucional do IFB — 11/05/2022 · `00` §2.1.
+{{[U03]}} Projeto de Proteção da Propriedade Intelectual — 31/10/2023 · `00` §2.2.
+{{[U04]}} Formulário Nature Awards / The Spinoff Prize — 7 e 12/12/2023 · `00` §2.3.
+{{[U05]}} Proposta à incubadora Nascente CEFET-MG — fev/2023 · `00` §2.4.
+{{[U06]}} Comprovante de pagamento à incubadora — 02/02/2024 · `00` §2.5.
+{{[U07]}} "Ensaios Destrutivos – 162" — impressão da página do laboratório, 17/04/2023 · `00` §2.6.
+{{[U08]}} Contrato de incubação Nascente — não obtido · `00` §4.
+{{[U09]}} Laudo de ensaio destrutivo do bambu tratado — não obtido · `00` §4.
+{{[U11]}} Peça programática São Thomé das Letras, 2023 · `01` §4.
+{{[U15]}} Canal 1 — 15 vídeos catalogados, arquivos custodiados · `02` §1.
+{{[U18]}} Vídeo de 2013 com a geração vegetal — não localizado · `02` §6.
+{{[U19]}} Vídeo do domo de 2018 — não localizado · `02` §6.
+{{[U20]}} Depoimento do autor — 05/12/2026 (áudio transcrito) · `02` §3.
+{{[U21]}} Cúpula de 2012 no Rio de Janeiro — sem fonte de cidade · `02` §6.
+{{[U22]}} Projeto submetido ao Edital 41/RIFB — 16/11/2018 · `03` §2.
+{{[U23]}} Relatório mensal LaPeCFaS — outubro/2018 · `03` §2.
+{{[U24]}} Relatório mensal LaPeCFaS — novembro/2018 · `03` §2.
+{{[U26]}} Relatório de atividades — Mutirão do Bem Viver, dez/2018–jan/2019 · `03` §2.
+{{[U28]}} Relatório técnico final do PRO-GRUPOS — 11/05/2021 (ANEXO VII, PDF) · `03` §2, §4, §5.
+{{[U29]}} "Relatório Final (PIBITI CNPq)" — mesma peça com capa de 2020 (DOCX) · `03` §4.
+{{[U30]}} Versão curta da capa PIBITI · `03` §2.
+{{[U36]}} "Roteiro de Ensaios Validação TTR" — plano de validação laboratorial, 20/10/2023 · `05` §4.
+{{[U37]}} Anais da pesquisa 2018–2024 · `05` §3.
+{{[U43]}} Declaração do autor de 10/12/2026 — correção das identidades · `04`.
+{{[U44]}} PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo e Impacto Ambiental · `04`.
+
+## Nota de autoria, assistência e responsabilidade
+
+Estado da arte de corpus autoral. O relato de trajetória, os depoimentos e as decisões de identidade são do autor; a leitura, a conferência e a composição deste texto são da frente MTCC-MEMORIA-AUTORAL e estão registradas nas fichas 00 a 06. Nenhuma frase deste documento afirma resultado técnico que o corpus não contenha.
+
+**Sobre o que não foi lido.** O caderno 04 foi lido por inteiro e fichado (prévia 06). Os cadernos 01, 02, 03, 05, 06 e 07 foram medidos por âncora, não lidos; as versões em inglês não foram lidas. A matriz transversal do critério 2 não foi construída. O Lote 2 (agrupamento por atividade dos 767 arquivos) não foi feito.
+
+**Sobre o estado documental.** Este texto está em revisão documental e não homologado. Nenhuma de suas fichas de apoio está homologada, e a leitura final de coerência é do autor.
+
+**O que o texto não é.** Não é parecer, revisão sistemática, pedido de homologação nem comprovação de vínculo. É leitura de conjunto de um corpus autoral, dirigida ao autor e ao auditor, para que a próxima versão saiba exatamente o que pode ser dito.
