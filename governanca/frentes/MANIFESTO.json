@@ -3,8 +3,8 @@
  "origem_repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "por_que_uma_copia": "o repositorio de governanca e privado e o acervo e publico",
  "mantido_por": "REGENCIA",
- "origem_commit": "bb4f6394f0b6e1769e13a23b4d9f2699110f6720",
- "sincronizado_em": "2026-12-16",
+ "origem_commit": "2d87c624aa3ba7e426c6af170d7f4185b5b7ec7e",
+ "sincronizado_em": "2026-12-17",
  "arquivos": {
   "ALMANAKE.json": {
    "sha256": "27c4a98d29eb8abbc906dc65f5e52b045b67646029e15db7fd405c6e05e3a828",
@@ -119,8 +119,8 @@
    "bytes": 1129
   },
   "SOBERANIA-SOCIAL.json": {
-   "sha256": "ebe51a75db19d00678bc8863ccbf2958b3cd4f0ec3fe586cd55621bd12ce6bbf",
-   "bytes": 2739
+   "sha256": "5951ad4c2051d2d7d25d313b99bda38c849b7bb3b0431a314e55eab89e4d72d1",
+   "bytes": 3885
   },
   "TESTE-GAVETA-BOA.json": {
    "sha256": "d25221005afb5aebaaf8b8611f450b3629fff4f2e5f6306ec32c99aad5a102c9",
