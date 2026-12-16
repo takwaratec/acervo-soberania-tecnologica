@@ -41,12 +41,12 @@
     "unidade": "MPa",
     "denominador": null,
     "periodo": null,
-    "rotulo_estatistico": "média de 11 fatias"
+    "rotulo_estatistico": "média impressa pelo autor na linha 'Media' (3,78 MPa) = média das 4 leituras de τpro; a média das 11 de τmax é 3,69 MPa"
    },
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "Onze fatias, média 3,78 MPa declarada pela autora, faixa 2,27 a 5,29 MPa. O valor que o capítulo usa está no original custodiado, p. 52."
+   "nota": "Onze fatias em τmax (2,27 a 5,29 MPa), média aritmética 3,69 MPa; e quatro leituras em τpro, tensão média, com valores 3,75 / 3,35 / 3,23 / 4,79, cuja média é 3,78 MPa. A linha 'Media 3.78' impressa na tabela (p. 52) reproduz exatamente a média das quatro de τpro, e não a das onze de τmax. As duas colunas são definidas no texto, p. 51: 'a tensão máxima (τmax) ao corte para cada fatia ... e a tensão media (τpro)'. Conferido sobre os valores impressos, p. 52."
   },
   {
    "id": "A14-U02",
@@ -128,7 +128,7 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "RESOLVIDA por declaração no texto: '3,78 MPa de média declarada pela autora', com a aritmética de 3,69 ao lado. A divergência de 2,4% fica exposta ao leitor em vez de escondida. Decisão: não se corrige a fonte, cita-se o valor declarado e informa-se o calculado."
+   "nota": "Substituída pela leitura reconciliada de 07/12/2026: não há divergência na fonte. As duas médias (3,69 e 3,78) são de colunas diferentes, com n diferentes. O capítulo cita 3,69 MPa, que é a média das onze fatias de τmax."
   }
  ],
  "resumo": {
@@ -137,9 +137,8 @@
    "PASS": 4
   },
   "achados_criticos": [
-   "A14-U01: o 3,78 MPa está no original custodiado, p. 52, em onze fatias de 2,27 a 5,29 MPa — a citação do capítulo tem lastro.",
-   "A14-U04: a média declarada (3,78) não é a aritmética das onze fatias (3,689); o texto deve atribuí-la à autora.",
-   "A14-U02: 3,46 MPa é de Ghavami e Marinho (2001), citado dentro do Rusinque — atribuição dupla se usado."
+   "A14-U01: 3,78 MPa é a média das QUATRO leituras de τpro (tensão média); a média das ONZE de τmax é 3,69 MPa. A tabela imprime 3,78 como 'Media'. Não há contradição.",
+   "A14-U04: RESOLVIDA em 07/12/2026 — as duas colunas foram separadas (τmax, 11 fatias, 3,69; τpro, 4 leituras, 3,78). A fonte não usa a expressão 'limite proporcional'."
   ]
  }
 }

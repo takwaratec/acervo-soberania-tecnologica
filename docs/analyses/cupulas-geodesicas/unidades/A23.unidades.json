@@ -1,32 +1,35 @@
 {
  "schema": "ACERVO_UNIDADES_SEMANTICAS/1",
- "ficha_id": "FICHA_A23_Portaria_IAP_125_2009",
+ "ficha_id": "FICHA_A23_Portaria_IAP_59_2015",
  "gaveta": "cupulas-geodesicas",
  "fonte": {
-  "pdf_sha256": "0689cffac9119887d81af6cd4f1cda34fe889b64d5d9c7dea043f5e119119c9a",
-  "texto_extraido_sha256": "6258085188c83f00ec8424eb4cbad98dd04ffee53b59f98710bb4263c9090999",
-  "extracao": "fitz/PyMuPDF, pagina a pagina, 2026-12-07",
-  "paginas": 15
+  "pdf_sha256": null,
+  "html_sha256": "92c67f58a2b20030bc866bb7f9aaee768d1b0f2ec46fb8d2b949fdaa40cc026c",
+  "texto_extraido_sha256": "9fa3688d1062dcbb16e2714018b1879732615c9d8d0ce0308018bfcbcb41f7b0",
+  "extracao": "texto oficial do ato (Sistema de Informacao Ambiental do Parana), latin-1, 2026-12-07",
+  "paginas": null,
+  "nota_de_paginacao": "HTML sem paginacao: ancora pelo ARTIGO. A23-U04 vem do Guia do IAT (PDF 82 p.), p. 48.",
+  "fonte_do_anexo": "INSTITUTO AGUA E TERRA. Guia para a gestao de especies exoticas invasoras por prefeituras municipais. Curitiba: IAT, 2024. 82 p."
  },
- "nota_de_modelo": "Cada unidade carrega a pagina IMPRESSA; texto_fonte e literal.",
+ "nota_de_modelo": "Documento legal: ancora pelo artigo.",
  "unidades": [
   {
    "id": "A23-U01",
-   "pagina": 3,
+   "pagina": null,
    "span_de_blocos": [
     1
    ],
-   "regiao": "Art. 3o — categorias",
-   "texto_fonte": "Categoria I – espécies que não devem ser cultivadas ou criadas ficando seu uso em qualquer uma das formas não permitido; Categoria II - espécies utilizadas em sistema de produção e com valor comercial, que podem ser criadas ou cultivadas em condições controladas sob regulamentação específica; Parágrafo único – O IAP poderá permitir a criação ou cultivo de espécies exóticas invasoras constantes dos",
+   "regiao": "Art. 3º — definição da Categoria 1",
+   "texto_fonte": "Artigo 3º - As espécies exóticas invasoras constantes no Anexos 1, 2 e 3 encontram-se enquadradas em uma das seguintes categorias: I  Categoria 1: Espécies que têm proibido seu transporte, criação, soltura ou translocação, cultivo, propagação (por qualquer forma de reprodução), comércio, doação ou aquisição intencional sob qualquer forma. II  Categoria 2- Espécies que podem ser utilizadas em condições controladas, sujeitas à regulamentação específica. Parágrafo primeiro - Configuram-se exceções ao disposto para a Categoria 1 o uso ou consumo de produto",
    "papel_semantico": "NORMA",
    "sujeito": "IAP",
-   "verbo": "enquadradas",
+   "verbo": "enquadra",
    "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
    "valor_tipado": {
-    "variavel": "definição da Categoria I",
+    "variavel": "definição da Categoria 1",
     "valores": [
-     "não devem ser cultivadas ou criadas",
-     "uso em qualquer forma não permitido"
+     "transporte, criação, soltura ou translocação proibidos",
+     "cultivo, propagação, comércio, doação e aquisição intencional proibidos"
     ],
     "unidade": null,
     "denominador": null,
@@ -36,26 +39,83 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "Literal do art. 3o. É a vedação que o capítulo cita."
+   "nota": "Art. 3º, I. A vedação é sobre manter, propagar e comerciar — não sobre usar o que o controle produziu."
   },
   {
    "id": "A23-U02",
-   "pagina": 8,
+   "pagina": null,
    "span_de_blocos": [
     1
    ],
-   "regiao": "Anexo 1 — lista de espécies",
-   "texto_fonte": "Phyllostachys aurea Carr. ex A.& C. Rivi're bambu-dourado Floresta Ombrófila Mista, Savana, Estepe I Poaceae Urochloa decumbens Stapf. braquiária Floresta Ombrófila Densa; Estepe Gramíneo-Lenhosa II Poaceae Urochloa spp. braquiária Todos os ambientes terrestres II Poaceae Urochloa subquadripara (Tri",
+   "regiao": "Art. 3º, parágrafo primeiro — exceções",
+   "texto_fonte": "Parágrafo primeiro - Configuram-se exceções ao disposto para a Categoria 1 o uso ou consumo de produtos e/ou subprodutos resultantes do processo de controle de espécies exóticas invasoras, o transporte como resultado de ações de controle ou erradicação, o uso de espécimes mortos (por exemplo, consumo ou uso como matéria-prima), as atividades de pesquisa especificamente autorizadas e o uso especificamente autorizado de espécies modificadas para controle biológico de espécies exóticas invasoras. Parágrafo segundo  As espécies relacionadas nos anexos como de ambiente urbano e periurbano e como espécies domésticas listadas na Portaria 93/1998 do IBAMA somente serão objeto de medidas de prevençã",
    "papel_semantico": "NORMA",
-   "sujeito": "IAP (anexo)",
+   "sujeito": "IAP",
+   "verbo": "excepciona",
+   "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
+   "valor_tipado": {
+    "variavel": "exceções à Categoria 1",
+    "valores": [
+     "uso ou consumo de produtos e subprodutos do processo de controle",
+     "transporte decorrente de ação de controle",
+     "uso de espécimes mortos como matéria-prima",
+     "pesquisa especificamente autorizada"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": null,
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "Base normativa da tese: o colmo que sai de ação de controle pode ser usado, inclusive como matéria-prima."
+  },
+  {
+   "id": "A23-U03",
+   "pagina": null,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Art. 12 — revogação",
+   "texto_fonte": "Artigo 12  Esta portaria entra em vigor na data de sua publicação, ficando em conseqüência revogada a Portaria nº 125/2009/IAP/GP e demais disposições em contrário. LUIZ TARCÍSIO MOSSATO PINTO Diretor Presidente do Instituto Ambiental do P",
+   "papel_semantico": "NORMA",
+   "sujeito": "IAP",
+   "verbo": "revoga",
+   "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
+   "valor_tipado": {
+    "variavel": "vigência",
+    "valores": [
+     "revoga a Portaria nº 125/2009/IAP/GP"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": "15 abr. 2015",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "A 125/2009 está REVOGADA. O capítulo citava a revogada até 2026-12-07."
+  },
+  {
+   "id": "A23-U04",
+   "pagina": null,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "Anexo 1 — Planilha de plantas (Guia IAT)",
+   "texto_fonte": "Phyllostachys aurea Carrière ex Rivière & C. Rivière Bambu-dourado Floresta Ombrófila Mista, Savana, Estepe I Urticaceae Pilea cadierei Gagnep. & Guil",
+   "papel_semantico": "NORMA",
+   "sujeito": "IAT (Anexo 1)",
    "verbo": "(tabelado)",
    "modalidade": "ASSERTIVO_DO_DOCUMENTO_OFICIAL",
    "valor_tipado": {
     "variavel": "enquadramento da espécie",
     "valores": [
      "Phyllostachys aurea",
-     "bambu-dourado",
-     "Categoria I"
+     "Bambu-dourado",
+     "Categoria 1"
     ],
     "unidade": null,
     "denominador": null,
@@ -65,16 +125,17 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "Anexo 1, p. 8: nome popular bambu-dourado, Categoria I. Confere."
+   "nota": "Anexo 1 da 59/2015, reproduzido no Guia do IAT, p. 48 do PDF: Phyllostachys aurea, Bambu-dourado, Categoria I."
   }
  ],
  "resumo": {
-  "total": 2,
+  "total": 4,
   "por_decisao": {
-   "PASS": 2
+   "PASS": 4
   },
   "achados_criticos": [
-   "A23-U02: enquadramento no Anexo 1, p. 8, com 'bambu-dourado'."
+   "A23-U03: a Portaria 125/2009 esta REVOGADA pela 59/2015 (art. 12).",
+   "A23-U02: o art. 3o, par. 1o, excepciona o uso de produtos do processo de controle — base normativa da tese."
   ]
  }
 }

@@ -232,5 +232,59 @@
    }
   ],
   "o_que_esta_custodia_nao_prova": "que a obra seja a melhor fonte; que a norma ISO 22156 em si tenha sido lida — o custodiado é o MANUAL, não a norma"
+ },
+ "lote_4_inventario_do_provedor_20261207": {
+  "caminho": "TakwaraTec_Acervo/00_CUSTODIA_R4/cupulas-geodesicas-fontes-20261206",
+  "metodo": "rclone lsjson -R + rclone hashsum SHA256 -R medidos em 2026-12-07; nenhum objeto do provedor fica fora deste ponteiro",
+  "total_no_provedor": 21,
+  "total_declarado_antes_deste_lote": 15,
+  "nota": "Os objetos deste lote sao os que existiam no provedor e nao constavam do ponteiro: dois manifestos e o Rusinque integral de 70 p., que entrou na gaveta originais-obtidos sem registro proprio.",
+  "objetos": [
+   {
+    "arquivo": "MANIFESTO_SHA256.txt",
+    "caminho_no_drive": "MANIFESTO_SHA256.txt",
+    "bytes": 286,
+    "sha256_do_provedor": null,
+    "sha256_do_provedor_16": "ad82aaec1c856faa"
+   },
+   {
+    "arquivo": "MANIFESTO.json",
+    "caminho_no_drive": "MANIFESTO.json",
+    "bytes": 2088,
+    "sha256_do_provedor": null,
+    "sha256_do_provedor_16": "789aed07cae11f2f"
+   },
+   {
+    "arquivo": "brasil-lei-12484-2011.html",
+    "caminho_no_drive": "brasil-lei-12484-2011.html",
+    "bytes": 9281,
+    "sha256_do_provedor": null,
+    "sha256_do_provedor_16": "623a404d59aaa2f9",
+    "confere_com_local": true
+   },
+   {
+    "arquivo": "dolci-carvalho-2020-vila-velha.pdf",
+    "caminho_no_drive": "dolci-carvalho-2020-vila-velha.pdf",
+    "bytes": 695878,
+    "sha256_do_provedor": null,
+    "sha256_do_provedor_16": "5424b8462c8c50ea",
+    "confere_com_local": true
+   },
+   {
+    "arquivo": "portaria-iap-125-2009.pdf",
+    "caminho_no_drive": "portaria-iap-125-2009.pdf",
+    "bytes": 73424,
+    "sha256_do_provedor": null,
+    "sha256_do_provedor_16": "0689cffac9119887",
+    "confere_com_local": true
+   },
+   {
+    "arquivo": "A14_Rusinque_2009_Tenacidade_Modo_I_II.pdf",
+    "caminho_no_drive": "originais-obtidos-20261207/A14_Rusinque_2009_Tenacidade_Modo_I_II.pdf",
+    "bytes": 1174466,
+    "sha256_do_provedor": null,
+    "sha256_do_provedor_16": "8df720ac79bae44f"
+   }
+  ]
  }
 }

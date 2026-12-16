@@ -35,8 +35,8 @@
   },
   {
    "arquivo": "material/PONTEIRO_CUSTODIA_FONTES_20261206.json",
-   "sha256": "fb9560d03afe605d21d029c65eee37e6aa4b3682d67af2a1cbf0bf498122f732",
-   "bytes": 11557,
+   "sha256": "2cc7d3f717dee296ae9f769ee141ed171170cc87f3f04d92aaa618c98fe78c65",
+   "bytes": 13504,
    "e_o_objeto": false,
    "metodo": "git_show_no_commit"
   },
@@ -56,7 +56,7 @@
   }
  ],
  "contagens": {
-  "arquivos_no_pacote": 10,
+  "arquivos_no_pacote": 11,
   "objetos_auditados": 1,
   "materiais_de_consulta": 6,
   "arquivos_de_governanca_do_pacote": 3,
@@ -80,7 +80,10 @@
    "originais-obtidos-20261207 (5)",
    "lacunas-fechadas-20261207 (10)",
    "gavetas antigas (3)"
-  ]
+  ],
+  "objetos_no_provedor": 21,
+  "declarados_no_ponteiro": 21,
+  "nota": "ponteiro fechado contra rclone lsjson -R e hashsum do provedor em 2026-12-07: 21 de 21"
  },
  "controle_negativo_ja_rodado": {
   "o_que": "gate de modalidade prosa x unidade, que exige campo declarado no front matter e reprova quando ausente",
