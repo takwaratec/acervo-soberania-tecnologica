@@ -1,5 +1,5 @@
 ---
-tipo_documental: parecer-de-auditoria
+tipo_documental: sintese-critica
 gaveta: cupulas-geodesicas
 frente: CUPULAS-GEODESICAS
 estado_documental: em-revisao-documental
