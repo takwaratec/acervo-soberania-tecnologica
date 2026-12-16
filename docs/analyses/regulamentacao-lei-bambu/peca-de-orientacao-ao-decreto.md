@@ -233,9 +233,9 @@ São 909.783 pedidos no arquivo de conteúdo, e 91 têm "bambu" ou "bamboo" no t
 despachos lidos, 76 são de depositante brasileiro, com 21 concedidos; 15 são estrangeiros, com 6 concessões (Estados Unidos
 1, China 2, Bélgica 1, França 1, Índia 1); 15 processos têm número PCT, e todos são estrangeiros; 23 são de universidades e
 faculdades (UFMG, UFSJ, UEL, Unicamp, Unesp, UFPA, Faculdades Católicas, UFAL e ITAL) e 53 de pessoa física ou de privado. Em
-2024 houve 9 depósitos, e as concessões desde 2020 são 3, o que é o tempo de exame.
+2024 houve 9 depósitos, e as concessões desde 2020 são 3.
 
-A pergunta política que a articulação faz, se a China abriu as patentes, tem resposta negativa no dado. Há 3 processos
+A pergunta política que a articulação faz, se a China abriu as patentes, não é confirmada pelo dado do INPI. Há 3 processos
 chineses depositados no Brasil, 2 concedidos, e dois deles do mesmo depositante. O que falta é a leitura das reivindicações,
 que é a que diz o que está livre para desenvolver, e a busca no escritório chinês, que a base do INPI não cobre.
 
@@ -257,7 +257,7 @@ verificado, e a busca no Diário Oficial de 2026 devolveu zero porque a pesquisa
 Os quatro códigos de louça descartável e de artigos de mesa e cozinha somaram, em 2025, US$ 18,24 milhões importados e
 US$ 156.833 exportados; o código 48236100 saiu de US$ 60.139 em 2020 para US$ 317.752 em 2025, cerca de 5,3 vezes. Na ponta do
 produto, a Comissão Europeia e o Instituto Federal de Avaliação de Risco da Alemanha (BfR) descrevem o utensílio vendido como
-bambu como resina melamina-formaldeído com pó de bambu como carga. O BfR relata cerca de um terço das amostras de "bamboo
+bambu, em geral, como resina melamina-formaldeído com pó de bambu como carga. O BfR relata cerca de um terço das amostras de "bamboo
 ware" acima do limite, contra 15% da melamina convencional, com formaldeído chegando a 60 vezes o limite. O laboratório da
 Baviera achou 3 de 20 amostras (15%) acima de 333, 266 e 191 mg/kg, contra limite de 15 mg/kg, e as três sofreram recall. A
 Comissão Europeia coordenou uma ação com 21 países que notificou 748 casos (rejeição de fronteira, controle de mercado ou de
@@ -440,19 +440,25 @@ o produto que não tem norma, caso da celulose e do painel.
 Determinar que o Inventário Florestal Nacional separe bambu da tipologia florestal, o que transforma o único processo
 amostral nacional em fonte de dado de bambu sem criar estrutura nova.
 
-E reconhecer, no dispositivo de cooperação, o inventário que a base já mostra: 91 processos no INPI, 76 brasileiros, 27
-concedidos, 3 chineses. Negociar transferência sem esse inventário é comprar sem saber o que está livre.
+E reconhecer, no dispositivo de cooperação, o inventário que a base já mostra: 91 processos no INPI, 76 de depositante
+brasileiro, 27 concessões no total (21 brasileiras e 6 estrangeiras) e 3 processos chineses. Negociar transferência sem esse inventário é comprar sem saber o que está livre.
 
 ## O que o decreto precisa mandar produzir, com prazo
 
-Seis levantamentos, cada um com órgão definido.
+**Os seis tópicos ausentes têm um levantamento cada.** A inovação e P&D pede o mapeamento de chamadas públicas e de
+contratos vigentes em bambu, por agência de fomento. Os resíduos sólidos pedem o estudo do destino do resíduo de tratamento,
+com formaldeído, boro, CCA e CCB, pelas fundações de saúde do trabalhador e pelos órgãos ambientais estaduais. Terra, posse e
+titulação pede o cruzamento do bambuzal com terra indígena, assentamento e território quilombola, com Funai e Incra. Povos
+indígenas e comunidades tradicionais pedem o dimensionamento do universo e da consulta, o que só levantamento de campo faz. O
+arranjo produtivo local pede o mapeamento de APL de bambu, que não existe. E a assistência técnica e extensão rural pede o
+levantamento de cobertura de ATER que alcance o bambu.
 
-O inventário nacional de bambu, pelo Serviço Florestal. A leitura do conteúdo das patentes de bambu e a busca no escritório
-chinês, pelo Instituto Nacional da Propriedade Industrial. A medição de exposição ocupacional e de resíduo de tratamento,
-pelas fundações de saúde do trabalhador e pelos órgãos ambientais estaduais. O cruzamento de bambuzal com terra indígena,
-assentamento e território quilombola, com Funai e Incra. O enquadramento do tabocal como floresta pública, pelo Serviço
-Florestal. E o padrão de identidade e qualidade do broto, pelo Ministério da Agricultura, com o registro de produto na
-vigilância sanitária.
+**As lacunas parciais pedem seis providências, cada uma com órgão.** O inventário nacional de bambu, com o Inventário
+Florestal Nacional separando o bambu da tipologia, pelo Serviço Florestal. A medição de exposição ocupacional ao boro, pelas
+fundações de saúde do trabalhador. A leitura do conteúdo das patentes de bambu e a busca no escritório chinês, pelo Instituto
+Nacional da Propriedade Industrial. O enquadramento do tabocal como floresta pública, pelo Serviço Florestal. A norma da
+carga vegetal em plástico de contato com alimento, pela Anvisa. E o padrão de identidade e qualidade do broto, pelo
+Ministério da Agricultura, com o registro de produto na vigilância sanitária.
 
 ## O que o decreto não pode fazer, e por que dizer isso importa
 
@@ -465,8 +471,8 @@ Dizer isso em um documento de orientação não é fraqueza. É o que separa um 
 ## A sequência recomendada
 
 Primeiro o crédito, porque é o único item de custo zero e efeito imediato. Depois a normalização fora da construção, que
-abre compra pública. Depois o inventário, que é pré-requisito de todo o resto. E por último os seis levantamentos, que
-transformam a ausência declarada em dado disponível.
+abre compra pública. Depois o inventário, que é pré-requisito de todo o resto. E por último os levantamentos e as
+providências, que transformam a ausência declarada em dado disponível.
 
 A ordem não é arbitrária. Ela vai do que não custa nada ao que custa tempo, e é a ordem em que uma assessoria consegue
 mostrar resultado dentro de um mandato.
