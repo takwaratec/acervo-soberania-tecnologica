@@ -3,7 +3,7 @@ tipo_documental: estado-da-arte
 estado_documental: em-revisao-documental
 fonte_primaria: fichas do eixo com fonte integral conferida (19 fichas; 27 âncoras verificadas por correspondência textual)
 titulo: "Estado da Arte — Bambu Exótico e Nativo"
-data_revisao: 2026-12-10
+data_revisao: 2026-12-15
 responsavel_curadoria: Fabio Takwara
 gaveta: bambu-exotico-e-nativo
 frente: BAMBU-POLITICA
@@ -92,7 +92,7 @@ intervalo de confiança de 95% e as parcelas de 100 m² **aparecem no trecho, ma
 3. **A lista nacional do MMA está em elaboração** — não é documento citável como vigente.
 4. **O Guia de Gestão de EEI do IAT-PR** não foi obtido: três tentativas, todas 404.
 5. **O PDF do TCC de Ilhabela é de acesso restrito** — só o resumo foi lido.
-6. **Cinco páginas de imagem não lidas**: 3 no Compêndio de Compensações do DF, 2 na dissertação da UFAC.
+6. ~~**Cinco páginas de imagem não lidas**~~ — **lidas por OCR em 2026-12-15**: 3 no Compêndio de Compensações do DF (capa, ano, página em branco), 2 na dissertação da UFAC (ficha catalográfica, ata de defesa). Nenhuma delas contém dado de área — o buraco central do eixo segue aberto, e a leitura não o fecha.
 
 **Riscos de leitura, declarados:**
 
