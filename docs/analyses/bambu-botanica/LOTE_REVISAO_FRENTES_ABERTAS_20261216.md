@@ -17,8 +17,8 @@ Regra do soberano (16/12/2026): o motor é regra da casa — toda frente aberta,
 
 ## O que o registro vivo declara (r4-claims, 32 registradas)
 
-- **22 frentes ABERTA** (23 contando `PU-VEGETAL`, registrada depois do retrato do painel).
-- **4 abertas no papel**: sem um arquivo do próprio escopo publicado em main — `ALMANAKE`, `BEM-VIVER`, `CIENCIA-CIDADA` (com exceção declarada no painel), `INTEGRACAO_MIDIAS_SOCIAIS`, `MTCC-MOBILE`, `POVOS-INDIGENAS` (ver tabela).
+- **22 frentes ABERTA** no painel de 2026-12-16 09:41; **23** pela árvore de `origin/main` depois de `PU-VEGETAL` (registrada em PR #346, posterior ao retrato). A tabela abaixo tem 23 linhas: as 22 do painel mais `PU-VEGETAL`.
+- **Seis sem um arquivo do próprio escopo em main** (`ALMANAKE`, `BEM-VIVER`, `CIENCIA-CIDADA`, `INTEGRACAO_MIDIAS_SOCIAIS`, `MTCC-MOBILE`, `POVOS-INDIGENAS`) — abertas no papel; o painel conta 4 e declara exceção para CIENCIA-CIDADA.
 - **10 não declaram o que falta para fechar**; **1 não registra data de abertura**.
 
 ## Medido por frente (árvore de origin/main @ 4a2e1e3b)
@@ -53,7 +53,7 @@ Regra do soberano (16/12/2026): o motor é regra da casa — toda frente aberta,
 
 **Só `BAMBU-BOTANICA` tem ficha pelo motor R38** (6 fichas: Carvalho 2013, Fadrique 2021, Miranda e Silva 2020, Hao e Shinohara 2026, Kunth 1822, Humboldt e Bonpland 1808 — cada uma com `selo_documento`, âncoras por bloco, crivo e selo; lote `LOTE-MTCC-BAMBU-BOTANICA-20261216-R1`, 9.014 unidades, 37 ACEITA / 8.704 REVISAR / 273 EXCLUÍDA, 6 selos).
 
-As outras 21 frentes abertas têm fichas humanas (algumas com `schema: ACERVO_FICHA_R1`, `texto_extraido_sha256`), mas **nenhuma passou pelo motor** (`selo_documento` ausente; o grep de `Registro do motor`/`MTCC R38` só acha `bambu-botanica`).
+As outras 21 frentes abertas (22 com PU-VEGETAL) **não têm ficha pelo motor** (`selo_documento` ausente; o grep de `Registro do motor`/`MTCC R38` só acha `bambu-botanica`). Delas, sete têm fichas humanas (algumas com `schema: ACERVO_FICHA_R1` e `texto_extraido_sha256`): BAMBU-EXOTICO-NATIVO, BAMBU-SCIENCE, BAMBU-TRATAMENTO, CUPULAS-GEODESICAS, BIOECONOMIA-AMAZONICA, REFORMA-AGRARIA e PU-VEGETAL; seis têm zero fichas (MTCC-MEMORIA-AUTORAL, HIS-ATHIS, REGENCIA, EDUCACAO-CATEDRA, TRATAMENTOS-NATURAIS, SANEAMENTO); COCKPIT tem 1 arquivo e zero fichas; oito aparecem sem fichas medidas na tabela do painel (ALMANAKE, BEM-VIVER, CIENCIA-CIDADA, INTEGRACAO_MIDIAS_SOCIAIS, MTCC-MOBILE, POVOS-INDIGENAS, CALCULADORA, EDITORIAL).
 
 ## O que o lote de revisão precisa (ordem)
 
