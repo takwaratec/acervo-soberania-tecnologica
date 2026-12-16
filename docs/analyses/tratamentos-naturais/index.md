@@ -22,6 +22,9 @@ preservação **sem biocida de risco** e a agenda que dela sai. Complementar à 
   (VERIFICADO, PISTA, INCONCLUSIVO), correções à agenda e o que segue sem resposta.
 - [Acatamento da auditoria interna N1](ACATAMENTO_TECO_N1_20261216.md): os sete achados, o que foi medido e a
   correção aplicada.
+- [Estado da arte em prosa — edição de leitura](LEITURA_estado-da-arte-tratamentos-naturais.md): o que a pesquisa
+  mede sobre preservar o bambu sem biocida de risco, com o HTML único em
+  [LEITURA_estado-da-arte-tratamentos-naturais.html](LEITURA_estado-da-arte-tratamentos-naturais.html).
 
 ## Estado
 
