@@ -360,7 +360,7 @@ provavelmente supera, medido em um único estado.
 Só no Acre, a estimativa é de 4,56 milhões de hectares de floresta aberta com Guadua. É mais de quatro vezes o que a
 proporção chinesa pediria para o país inteiro.
 
-A conclusão inverte a política. O problema brasileiro não é plantar. É manejar o que existe, que está disperso, sem dono,
+A conclusão inverte a política. O problema brasileiro não é plantar. É manejar o que existe, que, no que está medido, está disperso, sem dono,
 sem estrada e sem licença.
 
 ## A indústria que existiu aqui antes da China virar referência
