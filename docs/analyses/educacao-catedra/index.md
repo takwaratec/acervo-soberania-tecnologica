@@ -20,6 +20,19 @@ Gaveta da frente `EDUCACAO-CATEDRA`, aberta por decisão do soberano em 2026-12-
 - `capacidade-instalada.md` — base de prospecção: o universo de estabelecimentos que ofertam curso técnico no eixo Recursos Naturais (Censo Escolar 2025).
 - `balizamento-tecnico.md` — o que a LDB vigente sustenta e o que é decisão do autor; o rito do Catálogo Nacional de Cursos Técnicos.
 
+
+## Fichas do lote MTCC R38 (`LOTE-MTCC-EDUCACAO-CATEDRA-20261216-R1`)
+
+Sete fichas com selo do motor, uma por documento custodiado (âncoras por bloco, crivo, emissor, motor, selo; 7 selos conferidos):
+
+- `ficha-cnct-4a-edicao-2020-catalogo-nacional-cursos-tecnicos.md` — CNCT 4ª edição (MEC), 505 p.
+- `ficha-senar-etec-compendio-ctfp.md` — Compêndio da Formação Técnica Profissionalizante (SENAR e-Tec), 131 p.
+- `ficha-ifbaiano-2022-ppc-tecnico-florestas.md` — PPC Técnico em Florestas, IF Baiano (2022), 131 p.
+- `ficha-ifrj-2017-ppc-tecnico-agropecuaria.md` — PPC Técnico em Agropecuária, IFRJ (2017), 176 p.
+- `ficha-portaria-setec-5-2025-cnct.md` — Portaria SETEC/MEC 5/2025 (procedimento do CNCT).
+- `ficha-portaria-setec-29-2025-cnct.md` — Portaria SETEC/MEC 29/2025 (5ª edição; art. 12).
+- `ficha-cetam-2023-ppc-tecnico-florestas.md` — PPC Técnico em Florestas do CETAM (2023), p. 27 de 146.
+
 ## Limites desta gaveta
 
 - A gaveta nasceu em 2026-12-12 com cinco peças de pesquisa; a peça de fechamento é de 2026-12-16.
