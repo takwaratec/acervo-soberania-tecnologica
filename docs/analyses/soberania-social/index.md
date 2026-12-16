@@ -16,6 +16,10 @@ Esta gaveta **absorve a gaveta `fundamentos`** (ato do soberano de 2026-12-17; a
 `registros/auditoria_teco/**`). O registro do escopo, das emendas e da abertura está em
 [Abertura da gaveta](ABERTURA_DE_GAVETA_20261126.md).
 
+## Estado da arte
+
+- [Estado da arte — Soberania Social, v12](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.md) — a versão corrente, em prosa (53 obras, bibliografia conferida nas duas direções), com leitura direta em [HTML](ESTADO_DA_ARTE_SOBERANIA_SOCIAL_V12.html).
+
 ## Fichas de leitura integral
 
 - [Furtado 1959 — Formação Econômica do Brasil](furtado-1959-formacao-economica-do-brasil.md)
