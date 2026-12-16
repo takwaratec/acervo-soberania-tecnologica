@@ -11,3 +11,15 @@ Saida medida:
 - Direcao B: **0 citacoes autor-ano sem entrada**. Citacoes de dois autores (GRAEBER; WENGROW, SIMOES; LEDER, GARREFA; VILLA, OTONI; VILLA, WOOD JR.; MORAIS, RANGEL; FORMOSO, ARRIADA et al., BARROS; HOMMA, CERQUEIRA; BUENO) casam pela primeira autora da entrada.
 - Dela Bandera 2023 [9], Maricato 2011 [27] e Ribeiro 2014 [41] existem na bibliografia citados no corpo por titulo sem ano («*Teoria do Brasil* (2014)»); conferido: o sobrenome "Ribeiro" esta no corpo; os demais, nao — **nao ha citacao com ano de [9] e [27]** (ver pendencia abaixo).
 
+
+## Retificacao (mesma data, apos a rodada 2)
+
+A conferencia final da v12 encontrou **3 entradas sem citacao autor-ano no corpo**: [9] DELA BANDERA 2023, [27]
+MARICATO 2011 e [41] RIBEIRO 2014 (esta citada por titulo, sem autor-ano). Corrigido no mesmo commit:
+
+- [9] e [27] foram **removidas** da bibliografia (nao eram usadas no corpo; a tese que lhes corresponderia esta
+  sustentada por outras obras ja citadas, Dela Bandera 2025 e Maricato 2000/2003).
+- [41] RIBEIRO 2014 ficou, e a citacao do corpo passou a `*Teoria do Brasil* (RIBEIRO, 2014)`.
+- Bibliografia: 55 -> **53** entradas; o encerramento passou a dizer «cinquenta e tres obras».
+
+Conferencia final: 53 entradas, 0 entradas sem sobrenome no corpo, 0 citacoes autor-ano sem entrada.

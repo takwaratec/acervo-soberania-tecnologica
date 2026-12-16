@@ -36,7 +36,7 @@ O leitor deste texto não é especialista em ciências sociais. O autor também 
 
 **Ruy Mauro Marini** (1932-1997), economista e sociólogo maranhense exilado no México depois de 1964, é um dos formuladores da teoria da dependência em sua vertente marxista. *Dialéctica de la dependencia* (1973) argumenta que a dependência latino-americana não é atraso nem etapa, e que o excedente é extraído pela superexploração do trabalho, isto é, pelo pagamento abaixo do valor da força de trabalho, e não apenas pela troca desigual de mercadorias. Onde Furtado mostra o excedente que não se generaliza, Marini mostra o corpo sobre o qual ele é retomado.
 
-**Darcy Ribeiro** (1922-1997), antropólogo mineiro, foi indigenista, ministro da Educação no governo João Goulart (1962-1963), vice-governador do Rio de Janeiro (1983-1986, no governo Leonel Brizola) e senador (1991-1997). *O povo brasileiro* (1995) reconstrói a formação do povo a partir do encontro violento entre matrizes indígenas, africanas e europeias, e é a obra que sustenta a ideia de que a desigualdade brasileira é resultado de um processo de formação, não falha de gestão. *Teoria do Brasil* (2014) dá a escala histórica que impede reduzir problema territorial a escolha técnica.
+**Darcy Ribeiro** (1922-1997), antropólogo mineiro, foi indigenista, ministro da Educação no governo João Goulart (1962-1963), vice-governador do Rio de Janeiro (1983-1986, no governo Leonel Brizola) e senador (1991-1997). *O povo brasileiro* (1995) reconstrói a formação do povo a partir do encontro violento entre matrizes indígenas, africanas e europeias, e é a obra que sustenta a ideia de que a desigualdade brasileira é resultado de um processo de formação, não falha de gestão. *Teoria do Brasil* (RIBEIRO, 2014) dá a escala histórica que impede reduzir problema territorial a escolha técnica.
 
 **Florestan Fernandes** (1920-1995), sociólogo paulista, fundou a sociologia crítica brasileira e foi deputado federal constituinte (1987-1988) e deputado federal por São Paulo (1987-1994). *A Revolução Burguesa no Brasil* (1976) mostra que a modernização capitalista brasileira se fez sob dominação autocrática, com uma burguesia que não precisou universalizar direitos para se consolidar. É dele que vem a explicação de por que a execução de política no Brasil chega sempre depois dos agentes que já organizaram o território.
 
@@ -268,7 +268,7 @@ Que Montaigne, Rousseau ou Graeber e Wengrow medem o Brasil. Eles dão critério
 
 Este encerramento não é do corpus. É do autor deste texto, e se declara como tal.
 
-Depois de percorrer cinquenta e cinco obras, o que se pode dizer sobre o estado do enfrentamento da desigualdade no Brasil não é que faltam diagnósticos. Diagnóstico é o que não falta. A violência está medida em série, a urbanização está medida, a casa entregue está avaliada, a obra que desloca está etnografada, a cadeia produtiva está mapeada. O país tem, hoje, um acervo de conhecimento sobre a própria desigualdade que boa parte do mundo não tem.
+Depois de percorrer cinquenta e três obras, o que se pode dizer sobre o estado do enfrentamento da desigualdade no Brasil não é que faltam diagnósticos. Diagnóstico é o que não falta. A violência está medida em série, a urbanização está medida, a casa entregue está avaliada, a obra que desloca está etnografada, a cadeia produtiva está mapeada. O país tem, hoje, um acervo de conhecimento sobre a própria desigualdade que boa parte do mundo não tem.
 
 O que falta é outra coisa, e é mais grave. Falta capacidade de decidir com esse conhecimento, e falta quem possa mantê-la depois que o projeto acaba.
 
@@ -320,96 +320,92 @@ A responsabilidade editorial é de Fabio Takwara.
 
 [8] DELA BANDERA, Mauro. Dos tupinambá aos wendat: uma filosofia política indígena na modernidade. **Cadernos de Ética e Filosofia Política**, São Paulo, v. 44, n. 2, p. 49-67, 2. sem. 2025. DOI: 10.11606/issn.1517-0128.v44i2p49-67.
 
-[9] DELA BANDERA, Mauro. O contra Rousseau de Graeber e Wengrow: a filosofia à luz da arqueologia. **Sapere Aude**, Belo Horizonte, edição especial, p. 284-301, nov. 2023. ISSN 2177-6342.
+[9] DICTIONARY OF CANADIAN BIOGRAPHY. **Kondiaronk (Gaspar Soiaga, Souoias, Sastaretsi)**. Toronto: University of Toronto; Université Laval. Disponível em: https://www.biographi.ca/en/bio/kondiaronk_2E.html. Acesso em: 8 dez. 2026.
 
-[10] DICTIONARY OF CANADIAN BIOGRAPHY. **Kondiaronk (Gaspar Soiaga, Souoias, Sastaretsi)**. Toronto: University of Toronto; Université Laval. Disponível em: https://www.biographi.ca/en/bio/kondiaronk_2E.html. Acesso em: 8 dez. 2026.
+[10] FERNANDES, Florestan. **A Revolução Burguesa no Brasil**: ensaio de interpretação sociológica. 2. ed. Rio de Janeiro: Zahar Editores, 1976.
 
-[11] FERNANDES, Florestan. **A Revolução Burguesa no Brasil**: ensaio de interpretação sociológica. 2. ed. Rio de Janeiro: Zahar Editores, 1976.
+[11] FREIRE, Paulo. **Pedagogia do oprimido**. 17. ed. Rio de Janeiro: Paz e Terra, 1987 [1974].
 
-[12] FREIRE, Paulo. **Pedagogia do oprimido**. 17. ed. Rio de Janeiro: Paz e Terra, 1987 [1974].
+[12] FREIRE, Paulo. Escola primária para o Brasil. **Revista Brasileira de Estudos Pedagógicos**, Brasília, DF, v. 86, n. 212, p. 95-107, jan./abr. 2005. DOI: 10.24109/2176-6681.rbep.86i212.851.
 
-[13] FREIRE, Paulo. Escola primária para o Brasil. **Revista Brasileira de Estudos Pedagógicos**, Brasília, DF, v. 86, n. 212, p. 95-107, jan./abr. 2005. DOI: 10.24109/2176-6681.rbep.86i212.851.
+[13] FREITAS, Anderson Santos de et al. Boosting tree growth in the Amazon rainforest using Amazonian Dark Earth. **BMC Ecology and Evolution**, 2026.
 
-[14] FREITAS, Anderson Santos de et al. Boosting tree growth in the Amazon rainforest using Amazonian Dark Earth. **BMC Ecology and Evolution**, 2026.
+[14] FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003 [1959].
 
-[15] FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003 [1959].
+[15] GADOTTI, Moacir. **Pedagogia do oprimido: leitura de seus leitores e intérpretes**. São Paulo: Acervo Moacir Gadotti, Instituto Paulo Freire, s. d.
 
-[16] GADOTTI, Moacir. **Pedagogia do oprimido: leitura de seus leitores e intérpretes**. São Paulo: Acervo Moacir Gadotti, Instituto Paulo Freire, s. d.
+[16] GARREFA, Fernando; VILLA, Simone Barbosa; KOWALTOWSKI, Doris Catharine Cornelie Knatz. Resilience in social housing developments through post-occupancy evaluation and co-production. **Ambiente Construído**, Porto Alegre, v. 21, n. 2, p. 151-175, 2021. DOI: 10.1590/s1678-86212021000200519.
 
-[17] GARREFA, Fernando; VILLA, Simone Barbosa; KOWALTOWSKI, Doris Catharine Cornelie Knatz. Resilience in social housing developments through post-occupancy evaluation and co-production. **Ambiente Construído**, Porto Alegre, v. 21, n. 2, p. 151-175, 2021. DOI: 10.1590/s1678-86212021000200519.
+[17] GRAEBER, David; WENGROW, David. **O despertar de tudo**: uma nova história da humanidade. São Paulo: Companhia das Letras, 2022 [2021].
 
-[18] GRAEBER, David; WENGROW, David. **O despertar de tudo**: uma nova história da humanidade. São Paulo: Companhia das Letras, 2022 [2021].
+[18] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024.
 
-[19] INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. **Censo Demográfico 2022**: características dos domicílios — resultados do universo. Rio de Janeiro: IBGE, 2024.
+[19] LAHONTAN, Louis-Armand de Lom d'Arce, baron de. **Dialogues de Monsieur le baron de Lahontan et d'un sauvage, dans l'Amérique**. Chez la Veuve de Boeteman; Londres: David Mortier, 1704.
 
-[20] LAHONTAN, Louis-Armand de Lom d'Arce, baron de. **Dialogues de Monsieur le baron de Lahontan et d'un sauvage, dans l'Amérique**. Chez la Veuve de Boeteman; Londres: David Mortier, 1704.
+[20] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026.
 
-[21] LASSANCE, Antonio. **Como construir políticas públicas, programas e projetos**. Brasília, DF: Ipea, 2026.
+[21] LIESE, Walter. **Preservation of bamboo in service**. Ljubljana: IUFRO World Congress, 1986. Academy Lecture.
 
-[22] LIESE, Walter. **Preservation of bamboo in service**. Ljubljana: IUFRO World Congress, 1986. Academy Lecture.
+[22] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
 
-[23] MACHÍN SOSA, Braulio; ROQUE JAIME, Adilén María; ÁVALOS GUTIÉRREZ, Rafael; ROSSET, Peter Michael. **Revolução Agroecológica**: o movimento de camponês a camponês da ANAP em Cuba. São Paulo: Outras Expressões, 2012.
+[23] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
 
-[24] MAIA, Claudia Maria Branco de Freitas; CARVALHO, Ana Maria Magalhães de; QUARTAROLI, Carlos Fernando. Biochar e o eucalipto. In: **O eucalipto e a Embrapa**: quase quatro décadas de pesquisa e desenvolvimento. Brasília, DF: Embrapa, 2021. cap. 13, p. 589-610.
+[24] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
 
-[25] MARICATO, Ermínia. Urbanismo na periferia do mundo globalizado: metrópoles brasileiras. **São Paulo em Perspectiva**, São Paulo, v. 14, n. 4, p. 21-33, 2000.
+[25] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
 
-[26] MARICATO, Ermínia. Metrópole, legislação e desigualdade. **Estudos Avançados**, São Paulo, v. 17, n. 48, p. 151-166, 2003.
+[26] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973.
 
-[27] MARICATO, Ermínia. Metrópoles desgovernadas. **Estudos Avançados**, São Paulo, v. 25, n. 71, p. 7-22, 2011.
+[27] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
 
-[28] MARINI, Ruy Mauro. **Dialéctica de la dependencia**. México, D.F.: Ediciones Era, 1973.
+[28] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. Londres, 1685 [1580]. 3 livros; citado por ensaio.
 
-[29] MICCOLIS, Andrew et al. **Restauração Ecológica com Sistemas Agroflorestais**: como conciliar conservação com produção — opções para Cerrado e Caatinga. Brasília, DF: ISPN; ICRAF, 2016.
+[29] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
 
-[30] MONTAIGNE, Michel de. **The Essays of Montaigne**. Tradução de Charles Cotton. Londres, 1685 [1580]. 3 livros; citado por ensaio.
+[30] OSWALD DE ANDRADE, José. **Manifesto Antropófago**. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928.
 
-[31] MONTEIRO, Deyvid Aléx de Bitencourt; FORMOSO, Carlos Torres. Proposta de um método para avaliação da percepção de valor de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 22, n. 1, p. 153-171, 2022.
+[31] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
 
-[32] OSWALD DE ANDRADE, José. **Manifesto Antropófago**. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928.
+[32] PEREIRA, Ana Karine. Arranjos de governança para a sustentabilidade socioambiental de megaprojetos na Amazônia. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 2, 2023. DOI: 10.1590/1679-395120210073.
 
-[33] OTONI, Maria Eduarda Fernandes; VILLA, Simone Barbosa. Resiliência, ampliabilidade e sistemas construtivos em habitações sociais: uma revisão de literatura. In: ENCONTRO NACIONAL DE TECNOLOGIA DO AMBIENTE CONSTRUÍDO, 20., 2024. **Anais [...].** DOI: 10.46421/entac.v20i1.5801.
+[33] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
 
-[34] PEREIRA, Ana Karine. Arranjos de governança para a sustentabilidade socioambiental de megaprojetos na Amazônia. **Cadernos EBAPE.BR**, Rio de Janeiro, v. 21, n. 2, 2023. DOI: 10.1590/1679-395120210073.
+[34] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
 
-[35] PESSOA, Jadir de Morais. **A revanche camponesa**: cotidiano e história em assentamentos de Goiás. 1997. Tese (Doutorado) - Universidade Estadual de Campinas, Campinas, 1997.
+[35] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
 
-[36] PETERSEN, Paulo et al. **Método de Análise Econômico-Ecológica de Agroecossistemas**. Rio de Janeiro: AS-PTA, 2017.
+[36] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
 
-[37] PORANGABA, Alexsandro Tenório. A habitação para a população de baixa renda no Brasil: terminologia e conceitos. **Cadernos Metrópole**, São Paulo, v. 22, n. 49, 2020.
+[37] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
 
-[38] RANGEL, Pablo Andrés; FORMOSO, Carlos Torres. Método para a avaliação técnica da qualidade pós-ocupação de áreas de uso comum de empreendimentos habitacionais de interesse social. **Ambiente Construído**, Porto Alegre, v. 20, n. 1, p. 171-193, 2020.
+[38] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
 
-[39] RECA. **Projeto Conexão Local: Projeto RECA**. São Paulo: Fundação Getulio Vargas, 2016.
+[39] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
 
-[40] RIBEIRO, Darcy. **O povo brasileiro**: a formação e o sentido do Brasil. 2. ed. São Paulo: Companhia das Letras, 1995.
+[40] RODRIGUES, Diana Cruz. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework. **Revista de Administração Contemporânea**, v. 28, 2024.
 
-[41] RIBEIRO, Darcy. **Teoria do Brasil**. 3. ed. São Paulo: Global, 2014.
+[41] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
 
-[42] RODRIGUES, Diana Cruz. Sociobioeconomia e Tecnologia Social na Amazônia: uma proposta de framework. **Revista de Administração Contemporânea**, v. 28, 2024.
+[42] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Amsterdã: Marc Michel Rey, 1755. Citado por parte.
 
-[43] ROLNIK, Raquel. Exclusão territorial e violência. **São Paulo em Perspectiva**, São Paulo, v. 13, n. 4, p. 100-111, 1999.
+[43] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdã: Marc Michel Rey, 1762. Citado por livro e capítulo.
 
-[44] ROUSSEAU, Jean-Jacques. **Discours sur l'origine et les fondements de l'inégalité parmi les hommes**. Amsterdã: Marc Michel Rey, 1755. Citado por parte.
+[44] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
 
-[45] ROUSSEAU, Jean-Jacques. **Du contrat social, ou Principes du droit politique**. Amsterdã: Marc Michel Rey, 1762. Citado por livro e capítulo.
+[45] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
 
-[46] SAMPAIO JR., Plínio de Arruda. Celso Furtado: um economista a serviço da nação. Prefácio. In: FURTADO, Celso. **Formação Econômica do Brasil**. 32. ed. São Paulo: Companhia Editora Nacional, 2003.
+[46] SCHARFENBERG, Hugo Rocha. **Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro**. 2020. Dissertação (Mestrado em Inovação Tecnológica), Universidade Federal do Triângulo Mineiro, Uberaba, 2020.
 
-[47] SANTOS, Milton. **Por uma outra globalização**: do pensamento único à consciência universal. 6. ed. Rio de Janeiro: Record, 2001.
+[47] SCHÄFER, Eduardo Francisco; GOMIDE, Fernanda Paes de Barros. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária, Curitiba (PR). **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-164, 2014. DOI: 10.1590/S1413-41522014000200008.
 
-[48] SCHARFENBERG, Hugo Rocha. **Análise do comportamento mecânico e biológico do bambu gigante (Dendrocalamus asper) tratado com cobre e boro**. 2020. Dissertação (Mestrado em Inovação Tecnológica), Universidade Federal do Triângulo Mineiro, Uberaba, 2020.
+[48] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
 
-[49] SCHÄFER, Eduardo Francisco; GOMIDE, Fernanda Paes de Barros. Avaliação pós-ocupação do conjunto habitacional Moradias União Ferroviária, Curitiba (PR). **Engenharia Sanitária e Ambiental**, Rio de Janeiro, v. 19, n. 2, p. 155-164, 2014. DOI: 10.1590/S1413-41522014000200008.
+[49] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023.
 
-[50] SCOTT, Parry. Retiradas triunfais, confrontos socioambientais e populações deslocadas: três casos em Pernambuco. **Revista Brasileira de Ciências Sociais**, v. 40, n. 118, 2025.
+[50] SILVA, Júlio César Klipel; PEDROSO, Bruno; SILVA, Fabiana Cristina da. Can a digital platform framework advance the bioeconomy and the livelihoods of smallholders in the Amazon? **Gestão & Produção**, São Carlos, v. 32, 2025.
 
-[51] SENADO FEDERAL. **Relatório final da CPI das ONGs**. Brasília, DF: Senado Federal, 2023.
+[51] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024.
 
-[52] SILVA, Júlio César Klipel; PEDROSO, Bruno; SILVA, Fabiana Cristina da. Can a digital platform framework advance the bioeconomy and the livelihoods of smallholders in the Amazon? **Gestão & Produção**, São Carlos, v. 32, 2025.
+[52] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
 
-[53] SILVA, Vitor Hugo Trindade; SILVA, Clóvis Eduardo Malinverni da; ALMEIDA, Mariana Cardoso de. O Fundo de Defesa de Direitos Difusos e a participação democrática. **Anais do Congresso Brasileiro de Direito Ambiental**, 2024.
-
-[54] SIMÕES, Gianna Monteiro Farias; LEDER, Solange Maria. Do assentamento irregular para a habitação seriada no Brasil: conflitos e fragmentação espacial na adaptação a uma nova forma de morar. **Revista Brasileira de Estudos Urbanos e Regionais**, v. 26, e202424, 2024. DOI: 10.22296/2317-1529.rbeur.202424pt.
-
-[55] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
+[53] WOOD JR., Thomaz; MORAIS, Dafne Oliveira Carlos de. Grandes Obras na Amazônia: engajando atores sociais para promoção do desenvolvimento sustentável. **Revista de Administração Contemporânea**, v. 25, n. 4, 2021.
