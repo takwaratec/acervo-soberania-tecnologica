@@ -1,0 +1,160 @@
+[
+ {
+  "nome": "nmba-2006.pdf",
+  "creosoto": 16,
+  "pp_creosoto": [
+   19,
+   30,
+   32,
+   40,
+   41,
+   42,
+   45,
+   53,
+   57
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "ficha-iema-es-nt01-2023-preservacao-madeira.pdf",
+  "creosoto": 3,
+  "pp_creosoto": [
+   5
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "nsr10-titulo-g-guadua.pdf",
+  "creosoto": 3,
+  "pp_creosoto": [
+   3,
+   151
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "gauss-2020.pdf",
+  "creosoto": 2,
+  "pp_creosoto": [
+   63,
+   64
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "liese-null.pdf",
+  "creosoto": 2,
+  "pp_creosoto": [
+   3,
+   4
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "silva-2011.pdf",
+  "creosoto": 1,
+  "pp_creosoto": [
+   55
+  ],
+  "alcatrao": 2,
+  "pp_alcatrao": [
+   56
+  ]
+ },
+ {
+  "nome": "godoy-junior-2024.pdf",
+  "creosoto": 1,
+  "pp_creosoto": [
+   34
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "kaminski-2016.pdf",
+  "creosoto": 1,
+  "pp_creosoto": [
+   8
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "scharfenberg-2020.pdf",
+  "creosoto": 1,
+  "pp_creosoto": [
+   33
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "silveira-2015.pdf",
+  "creosoto": 1,
+  "pp_creosoto": [
+   61
+  ],
+  "alcatrao": 0,
+  "pp_alcatrao": []
+ },
+ {
+  "nome": "campos-2007.pdf",
+  "creosoto": 0,
+  "pp_creosoto": [],
+  "alcatrao": 16,
+  "pp_alcatrao": [
+   2,
+   3,
+   4,
+   6
+  ]
+ },
+ {
+  "nome": "laroque-2022.pdf",
+  "creosoto": 0,
+  "pp_creosoto": [],
+  "alcatrao": 10,
+  "pp_alcatrao": [
+   15,
+   28,
+   30,
+   60,
+   63
+  ]
+ },
+ {
+  "nome": "cordero-1990.pdf",
+  "creosoto": 0,
+  "pp_creosoto": [],
+  "alcatrao": 3,
+  "pp_alcatrao": [
+   40,
+   41,
+   49
+  ]
+ },
+ {
+  "nome": "martins-2017.pdf",
+  "creosoto": 0,
+  "pp_creosoto": [],
+  "alcatrao": 2,
+  "pp_alcatrao": [
+   11,
+   17
+  ]
+ },
+ {
+  "nome": "marcal-2018.pdf",
+  "creosoto": 0,
+  "pp_creosoto": [],
+  "alcatrao": 1,
+  "pp_alcatrao": [
+   66
+  ]
+ }
+]

@@ -1,0 +1,556 @@
+---
+tipo_documental: instrumento-de-pesquisa
+estado_documental: em-revisao-documental
+responsavel_curadoria: MTCC-MEMORIA-AUTORAL
+titulo: Estados epistêmicos por unidade documental — permite e não permite, acesso declarado
+data: 2026-12-10
+frente: MTCC-MEMORIA-AUTORAL
+---
+
+# Estados epistêmicos por unidade documental
+
+**Frente:** MTCC-MEMORIA-AUTORAL · **Data:** 10 de dezembro de 2026
+**Medido em:** `4f8515cef823bc5e44b24b6e86998d02e8c46029`
+**Critérios da frente que este instrumento atende:** 5 (limites de acesso nomeados, com o comando tentado) e 7 (classificação epistêmica por unidade, com o que permite e o que não permite em campos distintos).
+
+**Fonte dos dados desta página:** `ESTADOS_EPISTEMICOS.json`, na mesma pasta. A tabela do §3 e todos os números dos §§2 e 5 são **gerados do JSON**, não digitados.
+
+---
+
+## 1. Os cinco estados de acesso
+
+| Estado | O que significa |
+|---|---|
+| `LIDO_INTEGRAL` | texto lido por inteiro; os campos permite e nao_permite derivam do que o documento diz |
+| `LIDO_PARCIAL` | lido em parte, com a parte lida declarada em nota; o que ficou de fora não sustenta nada |
+| `NAO_LIDO` | existe e foi localizado, mas não foi lido; sustenta nada |
+| `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
+| `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
+
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **16 de 44 unidades** nessa condição.
+
+## 2. Os dez tipos documentais, e quantas unidades há em cada
+
+| Tipo | Unidades |
+|---|---|
+| `registro_historico` | 14 |
+| `documento_institucional` | 16 |
+| `experiencia_empirica_autoral` | 3 |
+| `prototipo` | 0 |
+| `resultado_experimental` | 1 |
+| `pesquisa_academica_colaborativa` | 2 |
+| `sintese_curatorial` | 6 |
+| `hipotese_autoral` | 1 |
+| `memorial_tecnologico` | 1 |
+| `advocacy` | 0 |
+
+**Tipos sem nenhuma unidade, e isso é informação:** `prototipo`, `advocacy`.
+
+- `prototipo` — o equipamento **existe como objeto físico**, mas não como documento. O que o corpus tem são os relatórios mensais que o descrevem em construção (U23, U24). Classificar um relatório como protótipo seria dar ao documento o estatuto do objeto.
+- `advocacy` — nenhuma peça do corpus é peça de advocacy. O formulário de prêmio (U04) é candidatura, e candidatura não é advocacy.
+- `sintese_curatorial` **tem 6 unidades**, e a distinção importa: são as sínteses **pré-existentes no repositório** (anais, cadernos, matrizes de outros eixos), que são corpus porque foram escritas antes desta frente e dizem coisas que as fichas precisam respeitar. As fichas 00–05 desta frente **não** entram como unidades — são o instrumento que lê, e misturar as duas coisas inflaria a contagem e apagaria a diferença entre fonte e leitura.
+
+## 3. Panorama das unidades
+
+| # | Unidade | Tipo | Estado | Registrado em |
+|---|---|---|---|---|
+| U01 | Inventário CEFET-MG — 767 arquivos em custódia | `registro_historico` | **LIDO_PARCIAL** | 00 §1, §2, §6 |
+| U02 | Declaração institucional do IFB — 11/05/2022, assinada no SUAP | `documento_institucional` | **LIDO_INTEGRAL** | 00 §2.1 |
+| U03 | Projeto de Proteção da Propriedade Intelectual — 31/10/2023 | `documento_institucional` | **LIDO_INTEGRAL** | 00 §2.2 |
+| U04 | Formulário Nature Awards / The Spinoff Prize — 7 e 12/12/2023 | `documento_institucional` | **LIDO_INTEGRAL** | 00 §2.3; 01 §2 |
+| U05 | Proposta à incubadora Nascente CEFET-MG — fevereiro/2023 | `documento_institucional` | **LIDO_INTEGRAL** | 00 §2.4 |
+| U06 | Comprovante de pagamento à incubadora — 02/02/2024 (GRU R$ … | `registro_historico` | **LIDO_INTEGRAL** | 00 §2.5 |
+| U07 | 'Ensaios Destrutivos – 162' — impressão da página do labora… | `registro_historico` | **LIDO_INTEGRAL** | 00 §2.6 |
+| U08 | Contrato de incubação Nascente | `documento_institucional` | **NAO_OBTIDO** | 00 §2.5, §4 |
+| U09 | Laudo de ensaio destrutivo do bambu tratado | `resultado_experimental` | **NAO_OBTIDO** | 00 §3 (contradição 2); 01 §9 |
+| U10 | Financeiro contábil do investimento declarado (~US$ 150 mil) | `registro_historico` | **NAO_VERIFICAVEL** | 00 §3 (contradição 4) |
+| U11 | Peça programática São Thomé das Letras, 2023 (65 registros) | `documento_institucional` | **LIDO_INTEGRAL** | 01 §4 |
+| U12 | Certificação CEFET-MG prevista para 2025 | `documento_institucional` | **NAO_OBTIDO** | 01 §9 |
+| U13 | Material didático previsto — manuais e cartilhas | `memorial_tecnologico` | **NAO_OBTIDO** | 01 §9 |
+| U14 | Carga horária e grade curricular do curso | `documento_institucional` | **NAO_OBTIDO** | 01 §9 |
+| U15 | Canal 1 — 15 vídeos catalogados, arquivos custodiados | `registro_historico` | **LIDO_INTEGRAL** | 02 §2, §7 |
+| U16 | Canal 'Fabio Resck' — 10 vídeos | `registro_historico` | **LIDO_PARCIAL** | 02 §7 |
+| U17 | Canal @fabiotakwara693 — 8 na página, 9 no feed | `registro_historico` | **LIDO_PARCIAL** | 02 §7 |
+| U18 | Vídeo de 2013 com a geração vegetal (espuma expansiva + res… | `registro_historico` | **NAO_OBTIDO** | 02 §3.2, §6 |
+| U19 | Vídeo do domo de 2018 | `registro_historico` | **NAO_OBTIDO** | 02 §3.4, §6 |
+| U20 | Depoimento do autor — 05/12/2026 (áudio transcrito) | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 02 §3; 00 §3 |
+| U21 | Cúpula de 2012 no Rio de Janeiro | `experiencia_empirica_autoral` | **NAO_OBTIDO** | 02 §6 |
+| U22 | Projeto submetido ao Edital 41/RIFB — 16/11/2018 | `documento_institucional` | **LIDO_INTEGRAL** | 03 §2 (A) |
+| U23 | Relatório mensal LaPeCFaS — outubro/2018 | `registro_historico` | **LIDO_INTEGRAL** | 03 §3 (B) |
+| U24 | Relatório mensal LaPeCFaS — novembro/2018 | `registro_historico` | **LIDO_INTEGRAL** | 03 §3 (C) |
+| U25 | Ementa do curso PEAC 60224 — dezembro/2018 | `documento_institucional` | **LIDO_INTEGRAL** | 03 §2 (D), §6 |
+| U26 | Relatório de atividades — Mutirão do Bem Viver, dez/2018–ja… | `registro_historico` | **LIDO_PARCIAL** | 03 §2 (E) |
+| U27 | Relatório IFB — abril a maio de 2019 (22 MB) | `registro_historico` | **LIDO_PARCIAL** | 03 §2 (F) |
+| U28 | Relatório técnico final do PRO-GRUPOS — 11/05/2021 (ANEXO V… | `documento_institucional` | **LIDO_INTEGRAL** | 03 §2 (G), §4, §5 |
+| U29 | 'Relatório Final (PIBITI CNPq)' — mesma peça com capa de 20… | `documento_institucional` | **LIDO_PARCIAL** | 03 §2 (H), §4 |
+| U30 | Versão curta da capa PIBITI — 'Relatorio Final Dinailza-Fab… | `documento_institucional` | **LIDO_PARCIAL** | 03 §2 (I) |
+| U31 | Carta de ofício Barone Lab — ensaios destrutivos em PU vege… | `documento_institucional` | **NAO_LIDO** | 03 §2 (J), §7 |
+| U32 | Contrato ou termo de cooperação UnB × IFB | `documento_institucional` | **NAO_OBTIDO** | 03 §7 |
+| U33 | Relatórios LaPeCFaS posteriores a maio/2019 | `registro_historico` | **NAO_OBTIDO** | 03 §7 |
+| U34 | Termo de vínculo, bolsa ou designação do autor na UnB | `documento_institucional` | **NAO_OBTIDO** | 03 §6, §7 |
+| U35 | Trabalhos de terceiros orientados sem coautoria — Melo (XI … | `pesquisa_academica_colaborativa` | **NAO_LIDO** | 03 §7 |
+| U36 | 'Roteiro de Ensaios Validação TTR' — plano de validação lab… | `hipotese_autoral` | **LIDO_PARCIAL** | NENHUMA das fichas 00–03 |
+| U37 | Anais da pesquisa 2018–2024 — 'anais-da-pesquisa-2018-2024.md' | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
+| U38 | Caderno 04 — protótipo, conformidade, normas e ensaios | `sintese_curatorial` | **LIDO_INTEGRAL** | NENHUMA das fichas 00–04 |
+| U39 | '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — m… | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
+| U40 | '03_MATRIZ_POR_EIXO.md' — catálogo BAMBUSC | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
+| U41 | 'matriz-entidades-relacoes-r1.md' — governança | `sintese_curatorial` | **NAO_LIDO** | NENHUMA das fichas 00–04 |
+| U42 | 'index.md' — índice de visao-do-autor | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
+| U43 | Declaração do autor de 10/12/2026 — correção das identidades | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | NENHUMA das fichas 00–05 (esta unidade nasce com a declaração) |
+| U44 | PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo … | `pesquisa_academica_colaborativa` | **LIDO_PARCIAL** | 00 §?; 03 §7 (citado sem nome da orientadora) |
+
+Totais por estado: LIDO_INTEGRAL **16** · LIDO_PARCIAL **12** · NAO_LIDO **4** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **44**.
+
+## 4. Ficha por unidade
+
+Cada unidade traz, em campos separados, **o que permite** e **o que não permite** afirmar. Nenhum item de `permite` vale para outro documento: a permissão é da unidade, não do corpus.
+
+### U01 — Inventário CEFET-MG — 767 arquivos em custódia
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 00 §1, §2, §6
+
+- **Permite afirmar:** que 767 arquivos foram recuperados e custodiados, com contagem por pasta
+- **Permite afirmar:** que seis deles mudam o que se pode afirmar sobre o período 2018–2024
+- **Não permite:** o conteúdo dos 761 restantes
+- **Não permite:** agrupamento por atividade (pendente do Lote 2)
+- **Nota:** a contagem por pasta está medida; o agrupamento por atividade não foi feito
+
+### U02 — Declaração institucional do IFB — 11/05/2022, assinada no SUAP
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 00 §2.1
+
+- **Permite afirmar:** participação documentada em projeto de pesquisa e extensão do IFB entre 2018 e 2021, com coordenação de bolsistas e prestação de contas aprovada
+- **Permite afirmar:** o nome exato do projeto
+- **Não permite:** vínculo empregatício
+- **Não permite:** bolsa própria
+- **Não permite:** coordenação formal do projeto — a declaração atribui participação
+- **Não permite:** resultados técnicos obtidos
+
+### U03 — Projeto de Proteção da Propriedade Intelectual — 31/10/2023
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 00 §2.2
+
+- **Permite afirmar:** que em 31/10/2023 existia projeto de proteção, com escopo e estratégia definidos
+- **Não permite:** depósito, exame ou concessão de patente — não há número de pedido, protocolo ou comprovante no corpus
+
+### U04 — Formulário Nature Awards / The Spinoff Prize — 7 e 12/12/2023
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 00 §2.3; 01 §2
+
+- **Permite afirmar:** o que foi submetido em dezembro de 2023, com data e conteúdo preservados
+- **Permite afirmar:** a formulação intelectual daquele momento, inclusive a expressão 'our patented pressurized vapor infusion system'
+- **Não permite:** patente — a palavra é do formulário, não há lastro documental
+- **Não permite:** validação científica concluída
+- **Não permite:** que o equipamento fosse pressurizado: o termo 'pressuriz' não ocorre em nenhuma das nove peças do corpus institucional
+
+### U05 — Proposta à incubadora Nascente CEFET-MG — fevereiro/2023
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 00 §2.4
+
+- **Permite afirmar:** o conteúdo da proposta de incubação
+- **Permite afirmar:** que houve leitura crítica externa nomeada antes do envio
+- **Não permite:** ingresso formal na incubadora
+
+### U06 — Comprovante de pagamento à incubadora — 02/02/2024 (GRU R$ 180,00)
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 00 §2.5
+
+- **Permite afirmar:** que houve pagamento de taxa do programa de incubação em fevereiro de 2024 — indício material de ingresso efetivo
+- **Não permite:** contrato assinado, prazo, obrigações ou contrapartidas
+
+### U07 — 'Ensaios Destrutivos – 162' — impressão da página do laboratório, 17/04/2023
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 00 §2.6
+
+- **Permite afirmar:** que o laboratório foi identificado e suas condições de acesso conhecidas em abril de 2023
+- **Permite afirmar:** que a própria página declara limitação para emissão de laudos, por falta de calibração
+- **Não permite:** que qualquer ensaio de bambu tenha sido executado ali
+
+### U08 — Contrato de incubação Nascente
+
+**Tipo:** `documento_institucional` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 00 §2.5, §4
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** ingresso formal, prazo, obrigações ou contrapartidas
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4
+- **Comando registrado:** `find ~/Documents -maxdepth 4 -iname "*contrat*" -o -maxdepth 4 -iname "*nascente*" -o -maxdepth 4 -iname "*incuba*"`
+- **Nota:** 45 linhas retornadas, todas de outros assuntos (honorários, bolsista, Obsidian); nenhuma do programa Nascente
+
+### U09 — Laudo de ensaio destrutivo do bambu tratado
+
+**Tipo:** `resultado_experimental` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 00 §3 (contradição 2); 01 §9
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** desempenho mecânico, durabilidade ou qualquer medição do bambu tratado
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4
+- **Comando registrado:** `find ~/Documents -maxdepth 4 \( -iname "*laudo*" -o -iname "*ensaio*" \)`
+- **Nota:** 29 linhas: normas e notas de Obsidian, um laudo de ultrassom de outro assunto; nenhum laudo de bambu
+
+### U10 — Financeiro contábil do investimento declarado (~US$ 150 mil)
+
+**Tipo:** `registro_historico` · **Estado:** `NAO_VERIFICAVEL` · **Registrado em:** 00 §3 (contradição 4)
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** o valor investido — é declaração autoral, não auditada
+- **Tentativa:** não tentada: o financeiro da empresa ficou fora do corpus por decisão do autor
+- **Comando registrado:** `NAO_TENTADO_POR_DECISAO`
+- **Nota:** acesso barrado por decisão, não por falha técnica — é a definição de NAO_VERIFICAVEL nesta frente
+
+### U11 — Peça programática São Thomé das Letras, 2023 (65 registros)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 01 §4
+
+- **Permite afirmar:** o desenho de um programa de ensino, com duração de maio a outubro de 2023, módulos e plano operacional
+- **Permite afirmar:** que a origem era datada pelo autor em 2011
+- **Não permite:** programa executado
+- **Não permite:** carga horária validada
+
+### U12 — Certificação CEFET-MG prevista para 2025
+
+**Tipo:** `documento_institucional` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 01 §9
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** se a certificação foi obtida ou não
+- **Tentativa:** nenhuma peça de certificação localizada no corpus de 767 arquivos e nas pastas de trabalho
+- **Comando registrado:** `NAO_REGISTRADO`
+
+### U13 — Material didático previsto — manuais e cartilhas
+
+**Tipo:** `memorial_tecnologico` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 01 §9
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** que exista material didático pronto — está previsto na proposta, não localizado como artefato
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4
+- **Comando registrado:** `find ~/Documents -maxdepth 4 \( -iname "*cartilha*" -o -iname "*manual*" \)`
+- **Nota:** 96 linhas: cartilhas de outros projetos (Soberania das Águas, R3); nenhuma de ensino do bambu
+
+### U14 — Carga horária e grade curricular do curso
+
+**Tipo:** `documento_institucional` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 01 §9
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** currículo formal — o que existe é conteúdo programático em prosa
+- **Tentativa:** leitura integral dos 65 registros da proposta de São Thomé e dos 78 do projeto de oficinas, conferida item a item
+- **Comando registrado:** `NAO_APLICAVEL_LEITURA_INTEGRAL`
+
+### U15 — Canal 1 — 15 vídeos catalogados, arquivos custodiados
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 02 §2, §7
+
+- **Permite afirmar:** id, título, descrição integral, data da página e data do RSS de cada vídeo custodiado
+- **Não permite:** o que a imagem mostra — as afirmações são sobre a descrição, não sobre o conteúdo visual
+
+### U16 — Canal 'Fabio Resck' — 10 vídeos
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 02 §7
+
+- **Permite afirmar:** existência e contagem dos vídeos, medidos pela página pública
+- **Não permite:** o conteúdo dos arquivos — não custodiados
+- **Nota:** medido por página/feed; os arquivos não estão em 00_CUSTODIA_R4/memoria-autoral-20261205
+
+### U17 — Canal @fabiotakwara693 — 8 na página, 9 no feed
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 02 §7
+
+- **Permite afirmar:** existência dos vídeos e a divergência de contagem entre página e feed
+- **Não permite:** qual contagem é a correta
+- **Não permite:** o conteúdo dos arquivos — não custodiados
+
+### U18 — Vídeo de 2013 com a geração vegetal (espuma expansiva + resina vegetal)
+
+**Tipo:** `registro_historico` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 02 §3.2, §6
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** a existência do vídeo
+- **Não permite:** qualquer dado da geração 2 que não venha do depoimento
+- **Tentativa:** busca nos três canais, por página pública e feed RSS
+- **Comando registrado:** `NAO_REGISTRADO`
+- **Nota:** a geração de 2013 existe apenas por depoimento; não há peça datada
+
+### U19 — Vídeo do domo de 2018
+
+**Tipo:** `registro_historico` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 02 §3.4, §6
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** a existência do vídeo
+- **Não permite:** a data de 2018 por peça
+- **Tentativa:** busca nos três canais, por página pública e feed RSS
+- **Comando registrado:** `NAO_REGISTRADO`
+
+### U20 — Depoimento do autor — 05/12/2026 (áudio transcrito)
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 02 §3; 00 §3
+
+- **Permite afirmar:** a posição declarada do autor: gerações, materiais, o que rachou, o que não foi executado
+- **Permite afirmar:** a afirmação de que não há patente concedida nem pedido em andamento
+- **Não permite:** ser tratado como fato verificado por terceiro — é declaração
+- **Não permite:** fidelidade literal da transcrição ao áudio: feita por modelo, não conferida por escuta humana
+- **Nota:** o documento marca a transcrição como não conferida por escuta humana; o estado LIDO_INTEGRAL refere-se ao texto transcrito, não ao áudio
+
+### U21 — Cúpula de 2012 no Rio de Janeiro
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 02 §6
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** a cidade
+- **Não permite:** a data por peça
+- **Tentativa:** busca de menção à cidade em descrições, títulos e documentos do corpus
+- **Comando registrado:** `NAO_REGISTRADO`
+- **Nota:** nenhuma fonte documental cita a cidade
+
+### U22 — Projeto submetido ao Edital 41/RIFB — 16/11/2018
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 03 §2 (A)
+
+- **Permite afirmar:** a submissão em novembro de 2018 e o objeto proposto
+- **Não permite:** execução — submissão não é execução
+
+### U23 — Relatório mensal LaPeCFaS — outubro/2018
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 03 §3 (B)
+
+- **Permite afirmar:** que a confecção inicial do forno ocorreu entre 1º e 11 de outubro de 2018, com material descrito
+- **Permite afirmar:** existência física datada do equipamento
+- **Não permite:** desempenho do equipamento
+- **Não permite:** qualquer parâmetro de tratamento
+
+### U24 — Relatório mensal LaPeCFaS — novembro/2018
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 03 §3 (C)
+
+- **Permite afirmar:** que a câmara de vapor foi soldada em novembro de 2018, com aquisição de mais seis tambores
+- **Não permite:** temperatura, pressão ou tempo de exposição
+- **Não permite:** ensaio de durabilidade
+
+### U25 — Ementa do curso PEAC 60224 — dezembro/2018
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 03 §2 (D), §6
+
+- **Permite afirmar:** o conteúdo programático e a lista de facilitadores, com a qualificação declarada de cada um
+- **Não permite:** que o curso tenha sido executado na forma da ementa
+- **Não permite:** carga horária cumprida
+
+### U26 — Relatório de atividades — Mutirão do Bem Viver, dez/2018–jan/2019
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 03 §2 (E)
+
+- **Permite afirmar:** que houve experimentação em bioconstrução no período, com os elementos descritos
+- **Não permite:** resultados medidos
+- **Nota:** texto extraído e início lido; não lido integralmente
+
+### U27 — Relatório IFB — abril a maio de 2019 (22 MB)
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 03 §2 (F)
+
+- **Permite afirmar:** o andamento da unidade de tratamento de bambu no IFB no período
+- **Não permite:** o conteúdo das imagens — só o texto foi extraído
+- **Nota:** 22.240.511 bytes; 6.932 caracteres de texto extraído; as imagens não foram lidas
+
+### U28 — Relatório técnico final do PRO-GRUPOS — 11/05/2021 (ANEXO VII, PDF)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 03 §2 (G), §4, §5
+
+- **Permite afirmar:** a cadeia institucional declarada (UnB/LaPeCFaS, IFB, IBRAM) e a coordenação atribuída ao autor
+- **Permite afirmar:** a data de início declarada em junho/2019
+- **Permite afirmar:** que o próprio relatório registra a obstrução da coleta de resultados pela COVID-19
+- **Não permite:** resultados medidos — a coleta foi obstruída, por declaração do próprio documento
+- **Não permite:** que 'pronta para entrar em operação' seja medição: é afirmação do relatório
+
+### U29 — 'Relatório Final (PIBITI CNPq)' — mesma peça com capa de 2020 (DOCX)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 03 §2 (H), §4
+
+- **Permite afirmar:** que o mesmo conteúdo circula em dois enquadramentos, um deles atribuído a bolsista e orientador nomeados
+- **Permite afirmar:** sobreposição textual medida: 13 blocos idênticos acima de 400 caracteres
+- **Não permite:** qual das duas capas é a correta
+- **Não permite:** autoria do corpo do texto
+- **Nota:** 45.607 caracteres extraídos; a comparação foi limitada aos primeiros 20 mil de cada versão
+
+### U30 — Versão curta da capa PIBITI — 'Relatorio Final Dinailza-Fabio (1)'
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 03 §2 (I)
+
+- **Permite afirmar:** existência de uma terceira versão, mais curta (9.810 caracteres)
+- **Não permite:** conteúdo próprio: não foi comparada bloco a bloco
+
+### U31 — Carta de ofício Barone Lab — ensaios destrutivos em PU vegetal e bambu
+
+**Tipo:** `documento_institucional` · **Estado:** `NAO_LIDO` · **Registrado em:** 03 §2 (J), §7
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** que qualquer ensaio tenha sido realizado — é intenção declarada de terceiro
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4 (carta localizada) e leitura da capa apenas
+- **Comando registrado:** `ls ~/Documents/CARTA\ BARONE\ LAB.docx`
+- **Nota:** listada e não lida em profundidade: contém CPF e telefone de terceiro, e não entra na camada pública — leitura em profundidade deliberadamente não feita nesta rodada
+
+### U32 — Contrato ou termo de cooperação UnB × IFB
+
+**Tipo:** `documento_institucional` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 03 §7
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** que exista instrumento assinado da parceria — ela aparece por menção em relatório
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4
+- **Comando registrado:** `find ~/Documents -maxdepth 4 \( -iname "*unb*" -o -iname "*lape*" -o -iname "*termo*" \)`
+- **Nota:** 21 linhas: termos de certificação digital, um TCC de 2015 da UnB citado na bibliografia, e os próprios relatórios LaPeCFaS; nenhum instrumento de cooperação
+
+### U33 — Relatórios LaPeCFaS posteriores a maio/2019
+
+**Tipo:** `registro_historico` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 03 §7
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** continuidade do ciclo mensal depois de maio/2019
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4
+- **Comando registrado:** `find ~/Documents -maxdepth 4 -iname "*lape*"`
+- **Nota:** 10 linhas: out/2018, nov/2018, dois relatórios de 2019 e atas de 2018; nenhum posterior a maio/2019
+
+### U34 — Termo de vínculo, bolsa ou designação do autor na UnB
+
+**Tipo:** `documento_institucional` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 03 §6, §7
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** vínculo formal com a UnB — os documentos o nomeiam 'pesquisador associado' e 'coordenador', e isso é o que se pode dizer
+- **Tentativa:** mesma busca de U32, acrescida de leitura do relatório final
+- **Comando registrado:** `find ~/Documents -maxdepth 4 \( -iname "*unb*" -o -iname "*lape*" -o -iname "*termo*" \)`
+- **Nota:** o relatório de 2021 nomeia a Profa. Dra. Tânia Cristina Cruz como quem referendou a participação da UnB/FUP em setembro de 2018 — menção, não designação
+
+### U35 — Trabalhos de terceiros orientados sem coautoria — Melo (XI CBA, 2019) e Aciole (PIBIT CEUB, 2021)
+
+**Tipo:** `pesquisa_academica_colaborativa` · **Estado:** `NAO_LIDO` · **Registrado em:** 03 §7
+
+- **Permite afirmar:** que existem e são declarados pelo relatório de 2021 como orientação sem coautoria
+- **Não permite:** que sejam produção própria do autor
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4
+- **Comando registrado:** `find ~/Documents -maxdepth 4 \( -iname "*mel*" -o -iname "*aciole*" -o -iname "*barreira*" \)`
+- **Nota:** o relatório PIBIT da barreira acústica CEUB 2021 ESTÁ no disco, em ~/Documents/Documentos/IFB Relatorio Final/; não foi lido nesta rodada
+
+### U36 — 'Roteiro de Ensaios Validação TTR' — plano de validação laboratorial, 20/10/2023
+
+**Tipo:** `hipotese_autoral` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** NENHUMA das fichas 00–03
+
+- **Permite afirmar:** que existia, em outubro de 2023, um plano escrito de validação laboratorial, de autoria declarada no próprio arquivo
+- **Não permite:** que qualquer ensaio do plano tenha sido executado
+- **Não permite:** resultado, laudo ou medição
+- **Tentativa:** busca por nome de arquivo em ~/Documents até profundidade 4
+- **Comando registrado:** `find ~/Documents -maxdepth 4 \( -iname "*laudo*" -o -iname "*ensaio*" \)`
+- **Nota:** ACHADO DESTA RODADA: 11.842 caracteres em ~/Documents/Obsidian Vault/Roteiro de Ensaios Validação TTR.md, não registrado em nenhuma das quatro fichas. Refina a contradição 2 do 00: a validação não executada tinha plano datado
+
+### U37 — Anais da pesquisa 2018–2024 — 'anais-da-pesquisa-2018-2024.md'
+
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** que a cadeia institucional (PEAC 60224, IFB Planaltina, IBRAM/ESECAE) já estava registrada no repositório antes das fichas 00–04
+- **Permite afirmar:** que o PEAC 60224 foi financiado por acordo UnB / Ministério Público do Trabalho, com número de PAJ, e que o vínculo de extensão encerrou-se formalmente em 2022
+- **Permite afirmar:** que o projeto PROGRUPOS tem identificador de processo administrativo
+- **Permite afirmar:** o nome completo de quem referendou a UnB em setembro de 2018 — Profª. Dra. Tânia Cristina da Silva Cruz
+- **Permite afirmar:** que a coordenação institucional do projeto no IFB é atribuída ao docente Prof. Dr. Vicente Virgolino de Souza Neto
+- **Não permite:** substituir a peça primária: é síntese curatorial, não documento institucional
+- **Não permite:** descrever a divisão entre coordenação institucional e coordenação de campo — nenhuma peça do repositório o faz; essa divisão é declaração do autor (10/12/2026)
+- **Nota:** 13.987 bytes; lido nas seções institucionais e não integralmente. ESTA unidade já continha, antes da ficha 03, o nome completo da professora da UnB, o acordo de financiamento e a coordenação institucional do IFB
+
+### U38 — Caderno 04 — protótipo, conformidade, normas e ensaios
+
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** que a casa já publicou, em 03/08/2026, revisão normativa sobre o caminho do protótipo à conformidade, com DOI 10.5281/zenodo.21780878 (v1.4)
+- **Permite afirmar:** que não foi localizada norma única para o colmo natural condicionado, revestido e preenchido na configuração autoral — declaração do próprio caderno, §14
+- **Permite afirmar:** que o repositório já praticava a distinção entre o que a evidência sustenta e o que não sustenta (§13.1 e §13.2) antes do instrumento 04 desta frente
+- **Permite afirmar:** que o próprio front matter do caderno registra uma decisão do autor de 01/08/2026 sobre a identidade do docente do IFB — decisão que o autor REVOGOU em 10/12/2026 (ver U43)
+- **Permite afirmar:** que o caderno foi fichado pela frente em 10/12/2026 — ver 06-fichamento-caderno-04-20261210.md, com os pontos em que ele antecede a régua R4 e os que exigem atualização
+- **Não permite:** fornecer a evidência que falta: é revisão normativa, não relatório de ensaio; não há laudo no caderno
+- **Não permite:** que o sistema híbrido esteja coberto por alguma norma — o caderno conclui o contrário
+- **Não permite:** que a identidade das duas formas de nome seja fato verificado por terceiro: é decisão registrada pelo autor
+- **Não permite:** sustentar a identidade entre 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' — o autor nega; são pessoas distintas (10/12/2026)
+- **Não permite:** ser tomado como conforme à régua R4: foi escrito antes de ela existir, e seu front matter ainda registra a identidade P-01 revogada em 10/12/2026
+- **Nota:** 543 linhas, 48.108 bytes, versão 1.4, publicado no Zenodo. Lido por inteiro em 10/12/2026. O front matter contém uma decisão de identidade de 01/08/2026 que o autor revogou em 10/12/2026 — registrada em U43, não apagada
+
+### U39 — '00-matriz-rastreabilidade-evidencia-agenda-autoral.md' — matriz do eixo bambu
+
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** que existia matriz de rastreabilidade do eixo bambu antes desta frente — é a estrutura que a nota do registro manda reaproveitar
+- **Não permite:** que a matriz transversal do critério 2 já esteja feita: os eixos não são os cinco do contrato
+- **Nota:** 69.156 bytes; verificado por busca de âncoras, não lido integralmente
+
+### U40 — '03_MATRIZ_POR_EIXO.md' — catálogo BAMBUSC
+
+**Tipo:** `sintese_curatorial` · **Estado:** `NAO_LIDO` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** nada, enquanto não lido
+- **Tentativa:** localizado por listagem do repositório
+- **Comando registrado:** `git ls-tree -r --name-only origin/main`
+- **Nota:** 6.212 bytes
+
+### U41 — 'matriz-entidades-relacoes-r1.md' — governança
+
+**Tipo:** `sintese_curatorial` · **Estado:** `NAO_LIDO` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
+- **Não permite:** nada, enquanto não lido
+- **Tentativa:** localizado por listagem do repositório
+- **Comando registrado:** `git ls-tree -r --name-only origin/main`
+- **Nota:** 8.133 bytes; trata de entidades e relações, que é matéria do 03
+
+### U42 — 'index.md' — índice de visao-do-autor
+
+**Tipo:** `sintese_curatorial` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** NENHUMA das fichas 00–04
+
+- **Permite afirmar:** que existe índice da pasta e quais cadernos ela declara
+- **Não permite:** conteúdo dos cadernos
+- **Nota:** 4.166 bytes
+
+### U43 — Declaração do autor de 10/12/2026 — correção das identidades
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** NENHUMA das fichas 00–05 (esta unidade nasce com a declaração)
+
+- **Permite afirmar:** que 'Vicente Virgolino de Souza Neto' e 'Vicente de Paulo Borges Virgolino da Silva' são PESSOAS DIFERENTES, conforme declaração do autor em 10/12/2026
+- **Permite afirmar:** que o autor reconhece como coordenador encarregado perante o IFB o Vicente Virgolino (da Silva)
+- **Permite afirmar:** que o autor não reconhece a existência de nenhum 'Souza Neto' nessa cadeia — a grafia dos anais é erro a corrigir
+- **Não permite:** identificar qual pessoa corresponde ao nome do PN1 que assina a capa PIBITI — a capa traz 'Vicente de Paulo Borges Virgolino da Silva' e a declaração é sobre outro nome
+- **Não permite:** que a decisão de 01/08/2026 esteja correta: foi revogada
+- **Nota:** declaração em áudio, 10/12/2026. Revoga a nota_editorial P-01 do caderno 04 (decisão de 01/08/2026), que este instrumento NÃO altera — o front matter é do caderno, e mudá-lo é ato do autor
+
+### U44 — PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo e Impacto Ambiental
+
+**Tipo:** `pesquisa_academica_colaborativa` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 00 §?; 03 §7 (citado sem nome da orientadora)
+
+- **Permite afirmar:** que houve pesquisa de iniciação tecnológica no UniCEUB entre 2020 e 2021 sobre painel acústico de baixo custo, com prototipagem e apoio técnico da Takwara/Ecolaborativa
+- **Permite afirmar:** que o pesquisador bolsista foi Lucas Aciole Vanderlei Pereira e a orientação foi da Profª. Dra. Ludmila de Araújo Correia (UniCEUB)
+- **Permite afirmar:** que o painel usou colmos de bambu com resina de PU vegetal (de mamona) e foi ensaiado em tubo de impedância acústica
+- **Não permite:** que seja produção própria do autor — é pesquisa de terceiro com apoio técnico
+- **Não permite:** resultado ou desempenho acústico: o relatório final PIBIT está em disco e não foi lido nesta rodada
+- **Nota:** o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. Grafia conferida na fonte do repositório: Profª. Dra. Ludmila de Araújo Correia (uma única forma em toda a peça; a variante 'Ludmilla' veio de transcrição de áudio e é descartada). A ficha 03 §7 citou este trabalho sem nomear a orientadora.
+
+## 5. O que a classificação revela, e não estava declarado antes
+
+**5.1 — 16 de 44 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+
+**5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
+
+Isso é lacuna **do registro, não da busca** — as buscas foram feitas e o comando não foi preservado; e uma delas (`U14`) foi resolvida por leitura integral, onde comando não se aplica. A partir desta rodada o comando passa a ser gravado junto da tentativa; as anteriores ficam como `NAO_REGISTRADO`, que é o estado honesto.
+
+**5.3 — unidade encontrada em 10/12/2026 e registrada em nenhuma das quatro fichas:** `U36`.
+
+É o `Roteiro de Ensaios Validação TTR`, de 20/10/2023, 11.842 caracteres, com autoria declarada no próprio arquivo. Ele **refina a contradição 2 do `00`**: a validação científica declarada em dezembro de 2023 não era só frase de formulário — havia um plano escrito em outubro daquele ano. O que continua ausente é o **resultado**: nenhum laudo, nenhuma medição (`U09`).
+
+**5.4 — 8 unidades são sínteses que já estavam no repositório e entraram neste registro só agora,** porque o critério 6 obrigou a olhar para o que já existia antes de extrair: U36, U37, U38, U39, U40, U41, U42, U43.
+
+Elas não são detalhe de inventário — são o achado mais desconfortável do ciclo. A `U37`, os anais de 2018–2024, já trazia **mais** sobre a cadeia institucional do que a ficha `03` escreveu: o nome completo da professora da UnB, o acordo de financiamento com número de PAJ, o número do processo do PROGRUPOS, e a atribuição da coordenação no IFB a um docente nomeado. A ficha `03` apresentou parte disso como dado novo. O instrumento de reaproveitamento mede esse desencontro item por item.
+
+E há um efeito sobre a auditoria: treze rodadas leram as fichas e não encontraram contradição transversal. Encontraram porque o universo auditado eram as fichas — e a contradição está **entre uma ficha e uma síntese que já estava no repositório**. Auditoria que não inclui o corpus pré-existente não vê esse tipo de conflito.
+
+**5.5 — a unidade mais forte do conjunto é a U02**, a declaração do IFB de maio de 2022: a única peça institucional assinada, com código de autenticação, que nomeia o projeto e atesta coordenação com prestação de contas aprovada. As unidades de maior peso narrativo (U04, o formulário de prêmio; U20, o depoimento) são as de menor força probatória, e é exatamente onde o defeito de atribuição costuma nascer.
+
+## 6. Limites deste instrumento
+
+- Classifica **acesso e estatuto**, não veracidade. Uma unidade `LIDO_INTEGRAL` pode estar lida e o documento pode estar errado — isso é matéria da auditoria, não desta tabela.
+- `LIDO_INTEGRAL` refere-se ao **texto**; quando o documento tem imagem, o que está na imagem não foi lido (declarado em U27).
+- A classificação das unidades de vídeo (U15–U19) recai sobre **descrições**, não sobre o conteúdo visual dos arquivos.
+- Não substitui as fichas 00–05: cada `registrado_em` aponta onde o conteúdo está descrito. Este instrumento é o índice de estatuto, não o texto.
+- A taxonomia de tipos é a do contrato da frente. Unidade que não caiba em nenhum dos dez tipos não deve ser forçada — deve virar tipo novo, por emenda ao contrato.
+
+## 7. Estado deste documento
+
+Segunda versão, 10/12/2026: as unidades U37–U42 entraram depois que o critério 6 expôs a ausência delas. **Não auditado.** Gerado por script a partir de `ESTADOS_EPISTEMICOS.json`.
+
+O que este documento **não** faz: não conclui sobre mérito técnico, não resolve contradição, não arbitra datação, não trata unidade não lida como se fosse lida.

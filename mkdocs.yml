@@ -273,6 +273,8 @@ nav:
       - Biochar e o eucalipto (Maia 2021): analyses/bioeconomia-amazonica/maia-biochar-eucalipto-2021.md
       - Incêndios e dominância do bambu: analyses/bioeconomia-amazonica/silva-et-al-2017-incendios-dominancia-bambu.md
       - Bioeconomia brasileira em números: analyses/bioeconomia-amazonica/silva-pereira-martins-2018-bioeconomia-numeros.md
+      - Bioeconomia para a Amazônia Legal — "lugar comum"? (Jaeger 2022): analyses/bioeconomia-amazonica/jaeger-2022-bioeconomia-amazonia-lugar-comum.md
+      - Disparidades da extração vegetal e silvicultura (Santos e Braga 2012): analyses/bioeconomia-amazonica/santos-braga-2012-disparidades-extracao-silvicultura.md
       - Grandes obras: analyses/grandes-obras-amazonia/index.md
       - Governança em megaprojetos (Pereira et al. 2023): analyses/grandes-obras-amazonia/pereira-2023-governanca-megaprojetos-amazonia.md
       - Grandes Obras na Amazônia — caso de ensino (Wood Jr. e Morais 2021): analyses/grandes-obras-amazonia/wood-2021-caso-ensino-grandes-obras.md
@@ -280,6 +282,8 @@ nav:
   - Habitação Social:
       - Visão geral: analyses/habitacao-social/index.md
       - Estado da Arte (Síntese Curatorial Baseada em Evidências): analyses/habitacao-social/estado-da-arte.md
+      - Assessoria técnica em HIS (ATHIS): analyses/athis/estado-da-arte.md
+      - Nota de custódia do lote ATHIS: analyses/athis/NOTA_DE_CUSTODIA.md
       - Mapa de Evidências: analyses/habitacao-social/mapa-de-evidencias.md
       - Mapa de Lacunas: analyses/habitacao-social/mapa-de-lacunas.md
       - Agenda de Pesquisa: analyses/habitacao-social/agenda-de-pesquisa.md
@@ -367,6 +371,62 @@ nav:
           - Soberania alimentar — Dois Riachões (2024): analyses/reforma-agraria-agrofloresta/promovendo-soberania-alimentar-dois-riachoes-2024.md
           - PDS Mário Lago (2024): analyses/reforma-agraria-agrofloresta/agroecologia-soberania-alimentar-pds-mario-lago-2024.md
           - Crítica à Razão Dualista (Oliveira 2003): analyses/reforma-agraria-agrofloresta/oliveira-2003-critica-razao-dualista.md
+  - Educação e cátedra do bambu:
+      - Oferta existente — capacitação, não formação técnica: analyses/educacao-catedra/oferta-existente.md
+      - O currículo das instituições que já ensinam: analyses/educacao-catedra/curriculo-tecnico.md
+      - Balizamento técnico — o que a LDB sustenta: analyses/educacao-catedra/balizamento-tecnico.md
+      - Base de prospecção (capacidade instalada): analyses/educacao-catedra/capacidade-instalada.md
+      - Plano da frente: analyses/educacao-catedra/plano-de-pesquisa.md
+  - Bambu exótico e nativo:
+      - Visão geral: analyses/bambu-exotico-e-nativo/index.md
+      - Estado da arte: analyses/bambu-exotico-e-nativo/estado-da-arte.md
+      - Mapa de lacunas: analyses/bambu-exotico-e-nativo/mapa-de-lacunas.md
+      - Política de alcance: analyses/bambu-exotico-e-nativo/politica-de-alcance.md
+      - Regras federais de manejo:
+          - Portaria ICMBio nº 510/2025: analyses/bambu-exotico-e-nativo/icmbio-portaria-510-2025.md
+          - Lista de EEI em UC federais (2025): analyses/bambu-exotico-e-nativo/icmbio-lista-eei-uc-federais-2025-xlsx.md
+          - Perguntas frequentes — lista nacional: analyses/bambu-exotico-e-nativo/icmbio-faq-lista-nacional-eei.md
+          - Página institucional de manejo de EEI: analyses/bambu-exotico-e-nativo/icmbio-pagina-manejo-eei-2026.md
+          - Manejo da flora exótica no Parque Nacional de Brasília: analyses/bambu-exotico-e-nativo/manejo-exoticas-pnb-icmbio.md
+      - Norma estadual do Paraná:
+          - Portaria IAP nº 59/2015 — Lista Oficial: analyses/bambu-exotico-e-nativo/iap-pr-portaria-59-2015-lista-eei.md
+          - Portaria IAP nº 59/2015 — texto integral: analyses/bambu-exotico-e-nativo/iap-pr-portaria-59-2015-execucao.md
+      - Evidência empírica de invasão e controle:
+          - Expansão de bambu no Parque Estadual de Ilhabela (Unesp 2025): analyses/bambu-exotico-e-nativo/unesp-2025-ilhabela-bambu-invasor.md
+          - Controle mecânico de Phyllostachys aurea (Ciência Florestal 2020): analyses/bambu-exotico-e-nativo/scielo-2020-vila-velha-controle-mecanico-p-aurea.md
+          - I Workshop de EEI do Distrito Federal (IBRAM): analyses/bambu-exotico-e-nativo/semina-rio-exoticas-ibram.md
+          - Manual Exóticas P2 — invasão por Poaceae: analyses/bambu-exotico-e-nativo/manual-exoticas-p2.md
+      - Espécies e revisões:
+          - Phyllostachys aurea — ficha do ISC: analyses/bambu-exotico-e-nativo/phyllostachys-aurea-bambu-dourado.md
+          - Are bamboos invasive? (Hans Friederich): analyses/bambu-exotico-e-nativo/are-bamboos-invasive-hansfriederich.md
+          - Revisão neotropical de cadeias de valor (2024): analyses/bambu-exotico-e-nativo/neotropical-bamboo-review-2024.md
+      - Bambu nativo:
+          - Volume de Guadua spp. no Acre (Embrapa 2023): analyses/bambu-exotico-e-nativo/embrapa-2023-estimativa-volume-guadua-acre.md
+          - Bambu nativo e bioplásticos (Embrapa/ARACÊ 2025): analyses/bambu-exotico-e-nativo/embrapa-2025-arace-bambu-nativo-bioplasticos.md
+          - Expansão de Guadua spp. após exploração madeireira (Dutra Pereira): analyses/bambu-exotico-e-nativo/elaine-de-fa-tima-dutra-pereira.md
+      - Textos autorais e propostas:
+          - Espécies exóticas invasoras — texto do acervo: analyses/bambu-exotico-e-nativo/exoticas-invasoras.md
+          - Proposta de manejo em Holambra-SP: analyses/bambu-exotico-e-nativo/holambra.md
+  - Mercado e atores do bambu:
+      - Abertura executiva — o que o decisor pode afirmar: analyses/mercado-e-atores/abertura-executiva.md
+      - Estado da arte do mercado: analyses/mercado-e-atores/estado-da-arte-mercado-e-atores.md
+      - Os achados do eixo, em uma leitura: analyses/mercado-e-atores/sintese-achados-mercado-e-atores.md
+      - O dano comercial e ambiental: analyses/mercado-e-atores/dano-comercial-e-ambiental.md
+      - Os editais federais do bambu: analyses/mercado-e-atores/editais-federais-do-bambu.md
+      - A verba do PRÓ-GRUPOS do IFB: analyses/mercado-e-atores/verbas-progrupos-ifb-unb.md
+      - O bambuzeiro e o crédito rural: analyses/mercado-e-atores/ciprandi-e-credito-rural.md
+      - Comércio exterior por NCM (Comex Stat 2020-2025): analyses/mercado-e-atores/comex-2020-2025-bambu-por-ncm.md
+      - As obras divulgadas em bambu: analyses/mercado-e-atores/obras-em-bambu-area-divulgada.md
+      - Registro público das entidades — CNPJ e CNAE: analyses/mercado-e-atores/registro-publico-entidades-cnpj-cnae.md
+      - Raio-x das entidades nacionais: analyses/mercado-e-atores/raio-x-entidades-bambusc-bambubr-rbb.md
+      - Instituições e empresas com bambu: analyses/mercado-e-atores/instituicoes-e-empresas-com-bambu.md
+      - Celulose e papel de bambu no Nordeste: analyses/mercado-e-atores/celulose-e-papel-de-bambu-nordeste.md
+      - Panorama de iniciativas (Lima 2019): analyses/mercado-e-atores/lima-2019-panorama-iniciativas-bambu.md
+      - O ecossistema do bambu (relatório de eventos, 2025): analyses/mercado-e-atores/ecossistema-do-bambu-relatorio-takwara-2025.md
+      - Plano da varredura: analyses/mercado-e-atores/plano-da-varredura.md
+      - Escopo do eixo: analyses/mercado-e-atores/escopo-do-eixo.md
+      - Mapa de lacunas: analyses/mercado-e-atores/mapa-de-lacunas.md
+      - Índice da gaveta: analyses/mercado-e-atores/index.md
   - Perfis acadêmicos e técnicos:
       - Visão geral: analyses/respaldo-academico/index.md
       - Tânia Cristina da Silva Cruz (Perfil): analyses/respaldo-academico/perfil-tania-cruz.md

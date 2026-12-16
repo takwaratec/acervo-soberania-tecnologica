@@ -1,0 +1,21 @@
+{
+ "operacao": "renomeacao de ficha por protocolo de nomenclatura (codigo de lote -> autor e ano)",
+ "data": "2026-12-10",
+ "frente": "BAMBU-TRATAMENTO",
+ "regra_aplicada": "<sobrenome>-<ano>-<tema>.md; codigo de lote e proveniencia, nao nome",
+ "itens": [
+  {
+   "nome_antigo": "docs/analyses/bambu-tratamento/ficha-BAM-146-percepcao-artesaos.md",
+   "nome_novo": "docs/analyses/bambu-tratamento/mwanja-2023-percepcao-artesaos-preservacao-bambu.md",
+   "nome_final": "docs/analyses/bambu-tratamento/mwanja-2023-percepcao-artesaos-preservacao-bambu.md",
+   "sha256_antes": "1881c97f52bf0cd4c5416d96b263d36ef05b9924ce0430ed928a970398688f0f",
+   "sha256_depois": "a807003b53f73a273948fe1898958429140da6b3d703d01ed19a78e619b084ba",
+   "colisao": "nenhuma — destino inexistente no momento do mv",
+   "referencias_cruzadas_atualizadas": [
+    "REVISAO_R4_QUATRO_FICHAS.md",
+    "EDICAO_AUTORAL_v8.md"
+   ],
+   "proveniencia_preservada_em": "codigo_de_lote no front matter da ficha"
+  }
+ ]
+}

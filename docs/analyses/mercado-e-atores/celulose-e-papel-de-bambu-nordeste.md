@@ -1,0 +1,96 @@
+---
+tipo_documental: ficha-cientifica
+estado_documental: em-revisao-documental
+fonte_primaria: "notícia técnica (Remade/O Papel, 2005); pronunciamento no Senado Federal (2006); reportagem da Folha de S.Paulo (2008); Cadastro Nacional de CNPJ; monitoramento de recuperação judicial"
+identificador: "sem DOI; fontes listadas uma a uma na seção 1"
+proveniencia: "5 documentos de origem custodiados em 01-mercado-e-atores/externo/ (REMADE 2005, Senado 2006, Folha 2008, Movimento Economico 2025, BambuSC historia do bambu)"
+data_revisao: 2026-12-13
+responsavel_curadoria: Fabio Takwara
+gaveta: mercado-e-atores
+frente: MERCADO-E-ATORES
+---
+
+# As duas fábricas de celulose e papel de bambu do Nordeste — e por que essa é a história mais importante do eixo
+
+## 1. Identificação e as fontes, uma a uma
+
+| fonte | o que é | o que sustenta |
+|---|---|---|
+| **Remade / O Papel-SBS, 22/11/2005** | notícia técnica setorial | produção de papel e celulose a partir de **bambu** nas duas fábricas do Grupo Industrial João Santos |
+| **Senado Federal — pronunciamento do Sen. João Alberto Souza (PMDB-MA), 16/02/2006** | discurso em plenário, taquigrafia | fecha­mento da Itapagé em dezembro de 2005, demissão de **mais de mil** funcionários, **8 mil vagas** na cadeia regional |
+| **Folha de S.Paulo, 04/09/2008** | reportagem com envio especial a Coelho Neto (MA) | **25 mil a 30 mil hectares plantados**, motivo declarado do fechamento, **3.700 desempregados** |
+| **BambuSC — *Um pouco da história do bambu no Brasil* (Hans J. Kleine)** | texto de referência setorial | fábricas de celulose e papel a partir de **1850** em SP, RJ e RS usando bambu; a Portela é da geração seguinte |
+| **CNPJ / monitoramento de recuperação judicial** | registro público de pessoa jurídica | situação atual das duas empresas: **em recuperação judicial** |
+| **Movimento Econômico, 08/02/2025** | reportagem sobre a decisão judicial | homologação do plano de recuperação do **Grupo João Santos** pela 15ª Vara Cível do TJPE |
+
+**Nenhuma dessas fontes é acadêmica** e nenhuma foi produzida pela parte interessada. É o padrão de prova que existe sobre o setor: **notícia setorial, taquigrafia do Senado e reportagem de jornal** — e o **registro público de CNPJ**, que é o único documento oficial.
+
+## 2. As duas empresas
+
+| | **Portela → Cepasa** | **Itapagé** |
+|---|---|---|
+| Razão social | Celulose e Papel de Pernambuco S/A (Cepasa) | Itapagé S/A Celulose, Papéis e Artefatos |
+| CNPJ | 10.422.699/0001-31 | 06.110.761/0001-82 (aberta em 08/10/1968) |
+| Local | **Jaboatão dos Guararapes (PE)** | **Coelho Neto (MA)** |
+| Início | 1971 | **inaugurada em 1973** |
+| Produto | papel para embalagens e sacarias | kraft plano e cartões |
+| Capacidade declarada (2005) | **6 mil t/mês** | **6,5 mil t/mês** |
+| Situação | **em recuperação judicial** | **em recuperação judicial** |
+
+**A Portela foi a primeira**: a Companhia de Indústrias Brasileiras Portela aparece em datas de 1972, e a Cepasa é a sucessora com o mesmo parque — o nome da empresa mudou, a fábrica não. **A tradição é antiga:** o texto de Kleine registra que a partir de **1850** houve fábricas de celulose e papel no Brasil que usaram **bambu como matéria-prima**, em unidades pequenas em SP, RJ e RS, por falta de florestas homogêneas.
+
+## 3. O que a notícia de 2005 registra, e é o núcleo do achado
+
+> *"O Grupo Industrial João dos Santos, do Nordeste, está produzindo papel e celulose a partir de bambu. A espécie escolhida, depois de muitos anos de pesquisa, é a **Bambusa vulgaris**, que produz fibra longa de alta resistência física… A **Portela**, empresa pertencente ao grupo que está instalada em Pernambuco, fabrica a partir da celulose de bambu **6 mil t/mês** de papel para embalagens e sacarias, dos quais entre 20% a 30% são exportados. A **Itapagé**, outra empresa do grupo, localizada no Maranhão, fabrica **6,5 mil t/mês** entre kraft plano e cartões. **McDonalds, Unilever, Natura, Nestlé** são alguns dos consumidores do papel à base de bambu…"*
+
+**Isso não é projeto piloto.** São **duas fábricas industriais**, somando **12,5 mil toneladas por mês**, com **clientes multinacionais identificados**, exportando 20% a 30% da produção da Portela, e com **plantio próprio de 25 a 30 mil hectares** de *Bambusa vulgaris*.
+
+**A cadeia nacional de bambu já existiu em escala industrial para celulose — e não era de bambu nativo, era de exótico plantado.**
+
+## 4. O que aconteceu
+
+**Itapagé — Coelho Neto (MA), dezembro de 2005.** A fábrica parou as máquinas. O **Senado registrou em plenário, em fevereiro de 2006**, a demissão de **mais de mil funcionários** sem rescisão paga, com FGTS não recolhido desde 1997, e o grupo gerando **8 mil vagas** na região. A prefeitura **decretou situação de emergência por desemprego** — e, segundo a Folha, foi **o único decreto do tipo reconhecido pelo Ministério da Integração**.
+
+**Os motivos, nas palavras de quem registrou:**
+
+- **a empresa** (Folha, 2008): *"alto custo de escoamento da produção e de trazer a matéria-prima até a fábrica"*; e já havia gasto **R$ 5 milhões** em estudos para reativar;
+- **o Senado** (2006): fechamento declarado como sendo *"para modernização do maquinário"* — ou seja, **a versão oficial na época era parada técnica, não encerramento**;
+- **o efeito** (Folha, 2008): **3.700 pessoas desempregadas**, das quais mais de mil eram funcionárias diretas.
+
+**Cepasa — Jaboatão dos Guararapes (PE).** Em 2017 a empresa comunicou o encerramento **"temporário"** das atividades, com demissão de 400 funcionários de uma vez. Em 2022 o **Grupo João Santos** entrou em recuperação judicial (processo 0169521-37.2022.8.17.2001, 15ª Vara Cível, Seção B, TJPE). Em **fevereiro de 2025** o plano foi **homologado**, com previsão de desembolso de **R$ 479 milhões** e créditos trabalhistas de **23 mil pessoas**.
+
+## 5. O que isso significa para o eixo — e é a leitura mais dura do corpus
+
+**A cadeia de bambu já chegou à indústria no Brasil, e o que a derrubou não foi a planta.** As duas fábricas tinham:
+
+- **matéria-prima própria** (25 a 30 mil hectares plantados);
+- **tecnologia dominada** (fibra longa de *B. vulgaris*, com pesquisa de anos);
+- **clientes** (McDonald's, Unilever, Natura, Nestlé);
+- **mercado externo** (20% a 30% da produção da Portela).
+
+**E fecharam.** O motivo declarado pela empresa é **logística**: custo de escoar produção e de trazer matéria-prima. **É a restrição que a empresa declarou, e ela é de infraestrutura, não de material nem de processo.**
+
+**E é o contraponto que o resto do corpus não tem.** Lima (2019) mede 222 iniciativas confirmadas, todas de micro e pequeno porte, com 6 pessoas em média e 18 de 22 sem financiamento. Este documento mostra que **havia indústria acima da microescala** — e que ela **não existia mais quando o levantamento foi feito, em 2014-2016**. É uma das razões pelas quais o panorama de 2019 encontrou só microescala: **a escala média tinha quebrado**.
+
+## 6. Avaliação crítica e limitações
+
+**O que esta ficha tem de sólido:** o **registro público de CNPJ** (razão social, data de abertura, município, situação de recuperação judicial), a **taquigrafia do Senado** (que é documento oficial), e a **notícia técnica de 2005** com capacidade e clientes nomeados.
+
+**O que ela NÃO tem, e não vou preencher:**
+
+- **não há dado oficial de produção anual** — as 6 e 6,5 mil t/mês são **capacidade declarada em notícia**, não produção medida;
+- **não há balanço contábil de nenhuma das duas** — a demonstração financeira existe no sistema público (Central de Balanços do SERPRO) e **não foi lida** nesta rodada;
+- **não há processo administrativo ou judicial de falência lido** — só o número do processo e a notícia da homologação;
+- **não há medição de quanto bambu saía dos 25-30 mil hectares** — extensão plantada é da reportagem, não de inventário;
+- **não há fonte sobre o destino dos hectares**: se o plantio foi abandonado, se virou eucalipto, se ainda existe. **Essa é a pergunta que falta fazer.**
+
+## 7. Inserção no estado da arte
+
+É a **terceira fonte primária do eixo** e a única que dá **escala industrial**. Serve a quatro usos:
+
+1. **Contrapor ao retrato de microescala** — a cadeia teve fábrica de 6 mil t/mês e 30 mil hectares plantados.
+2. **Localizar o gargalo** — a empresa declarou **logística**, não tecnologia nem mercado.
+3. **Explicar o panorama de 2019** — quando Lima foi a campo (2014-2016), a indústria de porte já havia quebrado.
+4. **Servir de pergunta ao decreto** — se a matéria-prima continua plantada e a indústria fechou, **o que aconteceu com o ativo?**
+
+**O que ela não sustenta:** que a indústria ainda opera; que a produção era das cifras declaradas; ou que o fracasso decorreu de deficiência técnica.

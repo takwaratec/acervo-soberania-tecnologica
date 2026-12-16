@@ -2,6 +2,14 @@ name: Governance Check
 
 on:
   pull_request:
+    # O gate le o corpo da PR (FRENTE=<nome>), e um campo lido pelo gate pode mudar por edicao.
+    # Sem `edited`, corrigir o corpo nao dispara medicao nenhuma: o evento pull_request por padrao
+    # e opened/synchronize/reopened, e `gh pr edit` nao gera run. Medido em 2026-12-12: o run
+    # 48975445996 saiu exit 2 "A PR nao declara FRENTE=<nome> no corpo", o corpo foi corrigido, e
+    # so um push novo (12:51) reabriu a medicao — que passou. Gate que le campo editavel tem de
+    # acordar quando o campo muda. Re-medir nao afrouxa nada: continua a mesma regua, o mesmo
+    # write_scope e a mesma recusa.
+    types: [opened, synchronize, reopened, edited]
   push:
     branches: [main]
 

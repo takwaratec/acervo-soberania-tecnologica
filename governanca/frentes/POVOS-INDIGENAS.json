@@ -1,0 +1,61 @@
+{
+ "front": "POVOS-INDIGENAS",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/povos-indigenas",
+  "_privado/governanca-operacional/extracoes/povos-indigenas"
+ ],
+ "nome_humano": "Povos indígenas: demarcação, violência e o indígena urbano",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-06T00:00:00Z",
+ "reativada_por": "HERMES",
+ "topico": "telegram-14682",
+ "nota": "Frente NOVA, nao reativacao: verificado em 2026-12-06 que nao existe frente, gaveta nem corpus de povos indigenas no acervo. Varredura por 'marco temporal', 'demarcacao', 'terra indigena' em docs/analyses devolve apenas fichas de outras gavetas que mencionam o tema de passagem (Atlas da Violencia, Rolnik 1999, Rousseau, Ipea). Objeto declarado pelo soberano: a distancia entre o discurso de apoio aos povos originarios e a efetivacao de politica; a demarcacao que nao ocorre; o Marco Legal que dificulta; e o indigena que vive em centro urbano, fora da sua cultura, em moradia improvisada e sem assistencia. RECORTE: entra o dado de violencia, o dado fundiario e o dado de condicao urbana; nao entra o debate antropologico sobre identidade nem a etnografia, que nao sao objeto do eixo social. LIMITE: nenhum binario desta frente esta em custodia; toda fonte precisa ser adquirida. As duas obras de referencia literaria (Kopenawa, Krenak, Potiguar) sao objeto de pesquisa separada e nao entram aqui como fonte de dado.",
+ "estado": "ABERTA",
+ "corpus": "3 obras custodiadas: CIMI 2025, CIMI 2024, mapa ISA 2024. Cobertura medida: eixo violencia SIM, eixo fundiario PARCIAL (mapa de situacao juridica, sem serie de processos), eixo indigena urbano NAO COBERTO (nenhuma fonte custodiada).",
+ "fontes_a_adquirir": [
+  "ISA, Terras Indigenas no Brasil (situacao fundiaria por fase do procedimento)",
+  "FUNAI, processos demarcatorios e dados de regularizacao",
+  "CIMI, Relatorio Violencia contra os Povos Indigenas do Brasil (serie anual)",
+  "IBGE Censo 2022, populacao indigena por local de domicilio (terra indigena, urbana, rural)",
+  "STF, decisao do marco temporal (RE 1.017.365) e legislacao correlata",
+  "Atlas da Violencia, recorte indigena"
+ ],
+ "criterio_terminal": [
+  {
+   "id": "C1",
+   "descricao": "ao menos uma fonte oficial de cada um dos tres eixos (fundiario, violencia, urbano) custodiada com sha256",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C2",
+   "descricao": "ficha por fonte custodiada, com numero datado, recorte e limite declarado",
+   "satisfeito_por": "EXECUTOR"
+  },
+  {
+   "id": "C3",
+   "descricao": "estado da arte do nucleo, distinguindo o que a fonte mede do que o discurso publico afirma",
+   "satisfeito_por": "EXECUTOR"
+  }
+ ],
+ "aviso": "Frente aberta para compor o corpus analitico da soberania social, junto com BEM-VIVER e REFORMA-AGRARIA. Nao e frente autonoma: e nucleo do mesmo corpus. Abre com corpus vazio e isso se declara, em vez de simular cobertura.",
+ "corpus_custodiado_nesta_abertura": [
+  "cimi-2025.pdf",
+  "cimi-2024.pdf",
+  "isa-ti-mapa-2024.pdf"
+ ],
+ "custodia_drive": "CustodiaAcervo/povos-indigenas-mtcc-20261206/pdf",
+ "escopo_declarado_e_nao_medido": [
+  {
+   "caminho": "docs/analyses/povos-indigenas/**",
+   "motivo": "gaveta declarada no write_scope; o corpus efetivamente custodiado e medido roda a roda e esta listado em corpus_custodiado_nesta_abertura, nao no caminho"
+  }
+ ],
+ "estado_cobertura": {
+  "violencia": "COBERTO",
+  "fundiario": "PARCIAL",
+  "indigena_urbano": "LACUNA"
+ },
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "admitida_por": "HERMES (comando da frente, por ordem do soberano de 2026-12-06)"
+}

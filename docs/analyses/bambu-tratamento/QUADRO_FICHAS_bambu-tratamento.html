@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaveta bambu-tratamento: quadro de fichas e conferência</title>
+<style>
+  :root { --tinta:#1d1d1d; --papel:#fbfaf7; --linha:#d8d3c8; --destaque:#5a6b4f; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:2.5rem 1.5rem 5rem; background:var(--papel); color:var(--tinta);
+         font:16px/1.6 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; }
+  main { max-width: 62rem; margin:0 auto; }
+  h1 { font-size:1.75rem; line-height:1.25; margin:0 0 .4rem; letter-spacing:-.01em; }
+  .sub { color:#6b6459; margin:0 0 2.2rem; font-size:.95rem; }
+  .aviso { border-left:3px solid var(--destaque); padding:.7rem 0 .7rem 1rem; margin:1.6rem 0;
+            background:#f3f1ea; font-size:.94rem; }
+  h2 { font-size:1.15rem; margin:2.4rem 0 .8rem; padding-bottom:.35rem; border-bottom:1px solid var(--linha); }
+  table { width:100%; border-collapse:collapse; font-size:.85rem; margin:.6rem 0 1.2rem; }
+  th, td { text-align:left; padding:.55rem .5rem; border-bottom:1px solid var(--linha); vertical-align:top; }
+  th { font-weight:600; background:#f3f1ea; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; }
+  code { font:0.82em/1.4 ui-monospace, "SF Mono", Menlo, monospace; background:#efece4; padding:.1em .3em; border-radius:3px; }
+  .placar { display:flex; flex-wrap:wrap; gap:1.6rem; margin:1.4rem 0 2rem; }
+  .placar div { min-width:8rem; }
+  .placar b { display:block; font-size:1.6rem; line-height:1.1; }
+  .placar span { font-size:.8rem; color:#6b6459; text-transform:uppercase; letter-spacing:.05em; }
+  ul { padding-left:1.2rem; }
+  li { margin:.35rem 0; }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--linha); font-size:.82rem; color:#6b6459; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gaveta bambu-tratamento: quadro de fichas e conferência</h1>
+  <p class="sub">Frente BAMBU-TRATAMENTO · lote de 08 de dezembro de 2026 · 3 fichas · 20 citações conferidas · 186 páginas extraídas</p>
+
+  <div class="aviso">
+    <b>Este é o documento técnico, não o estado da arte.</b> Ele traz o quadro de fichas, as citações e a
+    conferência de páginas — o que um revisor precisa para checar uma afirmação contra a fonte. O texto em prosa
+    da gaveta é outro arquivo. Nenhuma ficha desta página está homologada: todas estão em revisão documental.
+  </div>
+
+  <div class="placar">
+    <div><b>3</b><span>fichas</span></div>
+    <div><b>20</b><span>citações</span></div>
+    <div><b>20/20</b><span>fidelidade</span></div>
+    <div><b>20/20</b><span>página certa</span></div>
+    <div><b>186</b><span>páginas lidas</span></div>
+  </div>
+
+  <h2>O que os dois gates medem</h2>
+  <ul>
+    <li><b>Fidelidade:</b> todo trecho entre aspas nas fichas é procurado no texto extraído da obra. Comparação sem
+        espaço nem hífen de quebra de coluna, para que a transcrição literal do original não seja lida como erro.</li>
+    <li><b>Página:</b> cada citação declara a página do PDF e o fólio impresso. O gate confere se a página declarada
+        é a página da extração em que o trecho realmente está. Citação com página trocada reprova como se o texto
+        não existisse.</li>
+  </ul>
+  <p>O que os gates <b>não</b> medem: se a interpretação do autor está correta, se a obra é boa, e se a conclusão que
+     o texto em prosa tira da ficha se sustenta. Isso é leitura humana.</p>
+
+  <h2>Quadro de fichas</h2>
+  <table>
+    <thead>
+      <tr><th>Chave</th><th>Obra</th><th>Autoria</th><th>Ano</th><th>Págs.</th><th>Citações</th><th>Páginas citadas</th><th>PDF sha</th><th>Ficha sha</th><th>Estado</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>kumar-1994-preservation-techniques</code></td>
+        <td>Bamboo Preservation Techniques: A Review</td>
+        <td>['Kumar, Satish', 'Shukla, K. S.', 'Dev, Indra', 'Dobriyal, P. B.']</td>
+        <td>1994</td>
+        <td>64</td>
+        <td>6</td>
+        <td>26, 38, 40</td>
+        <td><code>f7d073e77a746f19</code></td>
+        <td><code>eaf79eaaebee80b8</code></td>
+        <td>em-revisao-documental</td>
+      </tr>
+      <tr>
+        <td><code>inbar-bamboo-building-material</code></td>
+        <td>Bamboo as a Building Material</td>
+        <td>['Nao declarado no objeto; atribuicao a Jules J. A. Janssen e Lionel Jayanetti vem de catalogo externo']</td>
+        <td>Nao declarado no PDF, que circula sem pagina de rosto</td>
+        <td>117</td>
+        <td>6</td>
+        <td>11, 12, 14, 23, 24</td>
+        <td><code>86adc39a06516a7e</code></td>
+        <td><code>27e88b8ae715011e</code></td>
+        <td>em-revisao-documental</td>
+      </tr>
+      <tr>
+        <td><code>liese-1986-preservation-bamboo-service</code></td>
+        <td>Preservation of Bamboo in Service</td>
+        <td>['Liese, Walter']</td>
+        <td>1986</td>
+        <td>5</td>
+        <td>8</td>
+        <td>2, 3, 4, 5</td>
+        <td><code>46bc421878d69ab4</code></td>
+        <td><code>e9a43cc0649fc997</code></td>
+        <td>em-revisao-documental</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>O que este lote já mostra, sem interpretar</h2>
+  <ul>
+    <li><b>As duas obras do INBAR repetem a mesma frase sobre descarte.</b> O manual de 1994 e o de construção dizem,
+        quase com as mesmas palavras, que o resíduo de bambu tratado não é resíduo perigoso em alguns países e exige
+        aterro especial em outros. Quem citar as duas como fontes independentes conta uma só.</li>
+    <li><b>O número dos vasos não é o mesmo nas duas.</b> Liese (1986) escreve 6 a 8 por cento da seção; o manual de
+        construção escreve 5 a 10 por cento. A divergência está registrada, não harmonizada.</li>
+    <li><b>O creosoto aparece como abandono, não como método.</b> Liese diz que caiu em desuso; o manual de 1994 diz
+        que se distribui melhor no colmo que os sais solúveis. Duas informações verdadeiras que apontam para lados
+        diferentes, e nenhuma fonte dedicada ao creosoto no corpus.</li>
+    <li><b>A fumaça nunca foi medida nessas obras.</b> As duas descrevem mecanismo plausível com "é possível" e
+        "poderia", e nenhuma mede eficácia. É a cautela que a linha de bambu estrutural deste acervo adota, e aqui
+        ela está na fonte.</li>
+  </ul>
+
+  <h2>Pendências declaradas</h2>
+  <ul>
+    <li>A obra do INBAR circula sem página de rosto: autoria e ano não constam do objeto, e a atribuição externa a
+        Janssen e Jayanetti não foi confirmada dentro do PDF.</li>
+    <li>Nenhuma ficha passou por revisão adversarial nem por chancela humana.</li>
+    <li>A fila tem 553 PDFs únicos no corpus; este lote entrega as três obras de referência que sustentam o
+        vocabulário da gaveta, e não a fila inteira.</li>
+  </ul>
+
+  <footer>
+    Manifesto do lote: <code>MANIFESTO_LOTE.json</code> · sha256 do manifesto <code>9083801481bb46c97ea83c69c650aba93488c4e8e9993fcdf01b2a598ea1f8d1</code> ·
+    hashes individuais em <code>MANIFESTO_SHA256.txt</code> · gerado em 2026-12-08 pela frente
+    BAMBU-TRATAMENTO.
+  </footer>
+</main>
+</body>
+</html>

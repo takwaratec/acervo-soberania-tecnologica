@@ -324,8 +324,11 @@ def main(argv=None):
                     # declarou — e nenhum commit no espelho passa (medido em 06/12).
                     if escopo.rstrip("/").endswith(".json") and not proprio.rstrip("/").endswith(".json"):
                         continue   # arquivo de frente não é gaveta: não contém nem é contido por diretório
-                    if escopo.rstrip("/") == proprio.rstrip("/"):
-                        continue
+                    # Aqui NÃO se pula igualdade. `escopo == proprio` é justamente o caso mais grave do
+                    # A9.2 — duas frentes com o mesmo dono — e o `continue` que existia nesta linha
+                    # deixava passar exatamente ele, enquanto o teste `test_a9_2_escopo_identico...`
+                    # seguia vermelho desde antes. Medido em 2026-12-12: X e Y ambos com
+                    # docs/analyses/x/** davam VEREDITO=PASS.
                     if contem(escopo, proprio):
                         tipo = "idêntico a" if escopo == proprio else "contém"
                         colisoes.append({"frente": nome, "tipo": tipo, "escopo": escopo})
@@ -389,9 +392,39 @@ def main(argv=None):
     # aparece sozinho é resincronização global — trabalho da REGENCIA, não da frente.
     toca_proprio = bool(registro_proprio) and any(
         registro_proprio.replace(os.sep, "/") in it["paths"] for it in itens)
+    # A9.7 — quem MANTÉM o espelho resincroniza o espelho, e só ele.
+    # O A9.5 exige, para abrir o manifesto, que a frente altere o próprio registro naquele diff. Isso
+    # serve à frente que se corrige; não serve a quem deriva o espelho inteiro de um commit novo do
+    # registro vivo — ali o próprio JSON do mantenedor pode não mudar, e o ato ficaria sem porta.
+    # A porta é a declaração que já existe no arquivo: `mantido_por`. Derivar o espelho é do mantenedor
+    # e de mais ninguém, e a conferência continua sendo a mesma — derivação exata ou nada.
+    mantenedor = ""
+    if a.registro:
+        try:
+            mantenedor = str(json.loads(_bytes_da_arvore(
+                f"{a.registro.replace(os.sep, '/')}/{MANIFESTO}", a.staged).decode("utf-8")
+            ).get("mantido_por") or "").strip().upper()
+        except (MedicaoFalhou, OSError, ValueError, AttributeError):
+            mantenedor = ""
+    if mantenedor and a.frente and mantenedor == a.frente.upper():
+        toca_proprio = True
     manifesto_ilegal, manifesto_concedido = [], []
     _conferencia = None
     for it in itens:
+        # RENOMEAR NÃO É UM STATUS: SÃO DOIS. `git diff --name-status` emite `R097\t<antigo>\t<novo>`
+        # numa linha só, com status "R097" — que não começa com "D". Sem separar, o caminho ANTIGO
+        # nunca entra em `deles` (logo, nenhum ato de eliminação o alcança) e cai direto em `fora`.
+        # Consequência medida em 2026-12-12, PR 264: mover um arquivo de um diretório que saiu do
+        # escopo produzia `FORA R097 <caminho antigo>` impossível de autorizar — nem com ato, nem sem
+        # ato. O rename era recusado por construção, e a única saída era copiar em vez de mover,
+        # deixando duas cópias (uma delas fora do escopo de quem copiou).
+        # Regra: mover DENTRO do escopo continua livre; mover PARA FORA dele é deleção do caminho
+        # antigo e exige ato (A9.3), mais a inclusão do caminho novo.
+        if it["status"].startswith("R") and len(it["paths"]) >= 2:
+            antigo, novo = it["paths"][0], it["paths"][1]
+            if not dentro(antigo, a.permitir):
+                deles.append({"status": "D", "path": antigo, "origem": f"rename->{novo}"})
+            it = {"status": "A", "paths": [novo]}
         for p in it["paths"]:
             total += 1
             if it["status"].startswith("D"):

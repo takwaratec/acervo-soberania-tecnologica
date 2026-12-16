@@ -3,7 +3,9 @@
  "nome_humano": "Editorial — HIS/ATHIS e demais frentes editoriais do acervo",
  "repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
  "write_scope": [
-  "ops/command-center/**"
+  "anais/**",
+  "editorial/**",
+  "mkdocs.yml"
  ],
  "aberta_por": "FABIO_SOBERANO",
  "topico": "HIS-ATHIS",
@@ -21,5 +23,6 @@
  "origem": "TOPICO_ABERTO_PELO_SOBERANO",
  "nota": "frente editorial: escreve apenas sob ops/command-center/** (contratos, decisoes, resultados). O acervo cientifico e do MTCC e nao e alterado por esta frente.",
  "promovida_em": "2026-11-26T00:39:40Z",
- "promovida_por_task": "HIS-ATHIS-CROSS-CURATION-R4-READONLY-20261125-R1"
+ "promovida_por_task": "HIS-ATHIS-CROSS-CURATION-R4-READONLY-20261125-R1",
+ "motivo_da_emenda": "26 -> 29: o ledger ficou atras do contrato. O CONTRATOS_FRENTES_ATIVAS_20261212 (lab 512726e9) ja havia reduzido EDITORIAL de ops/command-center/** (3.330 toques, pai de MTCC, SENTINELA e BAMBU-MOLDE) para anais/** + editorial/**; o ledger nao recebeu a mesma emenda. Enquanto ele dizia ops/command-center/**, todo PR de SENTINELA, MTCC e COCKPIT era recusado pelo A9.2: o escopo de EDITORIAL CONTINHA o deles. mkdocs.yml entra junto porque o indice do site e infraestrutura de publicacao, nao de uma gaveta: enquanto ficou com HIS-ATHIS, toda gaveta nova dependia de PR de outra frente para aparecer no menu."
 }

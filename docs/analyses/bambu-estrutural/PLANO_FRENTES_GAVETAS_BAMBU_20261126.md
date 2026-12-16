@@ -49,7 +49,7 @@ título não entra em medição. Reextrai-se; não se mede sobre extração susp
 Teco (auditor interno, modelo de outra família) a cada entrega; Sol só lê o GitHub, e por isso o pacote
 tem de ser legível de fora.
 
-**Regra 6 — onda fecha com registro no LIDIA.** Nada de "a frente está trabalhando": o mapa vivo das frentes
+**Regra 6 — onda fecha com registro no portal (`REGISTRO_FRENTES.json`).** Nada de "a frente está trabalhando": o mapa vivo das frentes
 declara estado, e frente que não passa o portal não publica afirmação de conclusão.
 
 ---
@@ -254,7 +254,7 @@ inventar. O que há é ordem e critério.
    **proveniência** de cada grupo (URL, data, rota de aquisição), a **licença** e as condições de acesso
    (NC/ND muda o que se pode publicar) e a **duplicidade** entre grupos — o mesmo artigo pode estar em duas
    árvores com nome diferente. São quatro conferências distintas que o inventário não fez (achado do Teco R1).
-5. **O protocolo da R4/LIDIA** para reauditoria de ficha publicada — a frente precisa que o releia e diga
+5. **O protocolo do portal da R4** para reauditoria de ficha publicada — a frente precisa que o releia e diga
    qual é o rito vigente: o que eu encontrei no repositório de governança é o portal de verificação
    (`portal.py`, contrato `R4-PORTAL-VERIFICACAO-R1`) e o mapa de frentes, e **a frente Bambu não está
    registrada nele** (as frentes listadas são SISTEMA, CC, MTCC, FABRICA, ALMANAKE, COCKPIT, CALCULADORA).
@@ -266,7 +266,7 @@ inventar. O que há é ordem e critério.
 
 ## 8. O que precisa da sua decisão, e não é minha
 
-**Decidido por ato em 26/11/2026** (registro em `ATO_SOBERANO_BAMBU_20261126.md`): a frente entra no LIDIA; a
+**Decidido por ato em 26/11/2026** (registro em `ATO_SOBERANO_BAMBU_20261126.md`): a frente entra no portal; a
 gaveta de carbono abre; o tratamento se divide em sintético/químico e sustentável; o pirolenhoso vai para a
 sustentável, separado do `pu-vegetal`. **O #137 não é medido sem o soberano ver o HTML das fichas.**
 
@@ -283,3 +283,29 @@ sustentável, separado do `pu-vegetal`. **O #137 não é medido sem o soberano v
 - **a janela de "recente"** na busca de atualização;
 - **quem executa a reauditoria da R4** — se é a própria frente com o portal, ou rito próprio da R4;
 - **a separação de `pu-vegetal`** entre bambu-carga e bambu-poliol.
+
+---
+
+## Correção de transcrição — 2026-12-12
+
+Este plano registrava **`LIDIA`** em três passagens. Medido em 2026-12-12: **nenhum arquivo, pasta
+ou componente com esse nome existe** em nenhum dos dois repositórios
+(`git ls-tree -r origin/main | grep -i lidia` → zero no acervo e zero no laboratório). O objeto real
+é o **`ops/command-center/portal/`**, com registro `REGISTRO_FRENTES.json` e verificação
+`portal.py verificar`.
+
+O termo chegou por transcrição de áudio e foi gravado como se fosse nome de sistema — a mesma
+classe de erro que trocou `ledger` por "lider" e `LDB` por "LGBT". O texto foi corrigido; o
+**literal original fica preservado aqui**, porque registro não se reescreve em silêncio:
+
+```
+original:  "onda fecha com registro no LIDIA"
+           "O protocolo da R4/LIDIA"
+           "a frente entra no LIDIA"
+corrigido: "registro no portal (REGISTRO_FRENTES.json)"
+           "O protocolo do portal da R4"
+           "a frente entra no portal"
+```
+
+**O que o plano decide não muda:** a frente se registra no portal ao fim de cada onda, e o portal é
+o bloqueio de resposta não verificada. Corrigir o nome não altera a decisão.
