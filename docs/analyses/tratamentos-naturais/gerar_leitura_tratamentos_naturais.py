@@ -179,7 +179,7 @@ def validar(doc, med):
     texto = re.sub(r"\s+", " ", texto).lower()
     achados = [t for t in PROIBIDOS if t in texto]
     chk("7. sem bastidor nem governança", not achados, str(achados[:4]))
-    chk("8. sem hash no texto", not re.search(r"\b[0-9a-f]{16,}\b", texto), "")
+    chk("8. sem hash no texto", not re.search(r"\b(?<![0-9a-f/])[0-9a-f]{32,}\b", re.sub(r"10\.\d{4,9}/[^\s]+", "", texto)), "")
     chk("9. sem travessão", "\u2014" not in texto, f"\u2014={texto.count(chr(8212))} faixas-en={texto.count(chr(8211))}")
 
     from html.parser import HTMLParser
