@@ -30,7 +30,7 @@ A frente BAMBU-BOTANICA entrou com esta obra porque ela documenta a **evolução
 ## O que a fonte afirma (com página)
 
 - Arquitetura vernacular é definida como aquela cujas decisões de projeto são da comunidade e dos artesãos, não de arquitetos profissionais (p. 1).
-- A identidade cultural, para Hall (2015), é o senso de pertencimento a um grupo e, coletivamente, molda como os indivíduos veem a si e são vistos (p. 1).
+- A identidade cultural, para Hall (2015), é o senso de pertencimento a um grupo e, coletivamente, molda como os indivíduos veem a si e são vistos (p. 1–2).
 - As casas de bambu passaram por mudanças dramáticas em materiais e técnicas, das casas de estrutura de bambu às de estrutura de madeira, às mistas madeira–tijolo, às de tijolo–concreto e, por fim, às de estrutura de concreto, mantendo a tradição (p. 2).
 - A Tabela (p. 2) organiza os estágios: pré-1950 (material primário: bambu); desde os anos 1950 (madeira); desde os anos 1980 (madeira, tijolo); desde os anos 1990 (tijolo, concreto); desde os anos 2000 (tijolo, concreto).
 - O estudo é de Xishuangbanna, Yunnan, China (p. 2).

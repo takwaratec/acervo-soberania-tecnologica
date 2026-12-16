@@ -25,7 +25,7 @@ Fadrique, B.; Gann, D.; Nelson, B. W.; Saatchi, S.; Feeley, K. J. (2021). **Bamb
 ## O que a fonte afirma (com página)
 
 - Pergunta: as florestas dominadas por bambu (BDF) estendem-se por grandes áreas no sudoeste amazônico seco; os autores testam a hipótese de que o bambu modula a dinâmica em larga escala pela competição com as árvores por água (resumo, p. 1).
-- Método: padrões de EVI (Index of Vegetation Index) e NDMI (Normalized Difference Moisture Index) em **mais de 300 imagens Landsat**, em duas escalas temporais — um ciclo completo de bambu de **~28 anos** e o ciclo sazonal (resumo, p. 1).
+- Método: padrões de EVI (Enhanced Vegetation Index) e NDMI (Normalized Difference Moisture Index) em **mais de 300 imagens Landsat**, em duas escalas temporais — um ciclo completo de bambu de **~28 anos** e o ciclo sazonal (resumo, p. 1).
 - Escala regional: BDF mostraram **maior EVI** e **menor NDMI** que a floresta de terra firme (TFF) próxima, mas as diferenças desapareceram com a morte do bambu (resumo, p. 1).
 - Escala de classes de vegetação: árvores em BDF mostraram **menor NDMI** que árvores em TFF, exceto depois da mortalidade do bambu — interpretado como liberação da competição por água (resumo, p. 1).
 - Área de estudo: **~200 km²** no departamento de Madre de Dios, Peru, com base na Cocha Cashu Biological Station (11°54′S, 71°22′W); 394 pontos com GPS; chuva anual ~2.000 mm (p. 4).

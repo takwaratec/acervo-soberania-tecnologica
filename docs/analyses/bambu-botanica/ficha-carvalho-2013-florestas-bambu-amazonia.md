@@ -24,7 +24,7 @@ Carvalho, A. L. de; Nelson, B. W.; Bianchini, M. C.; Plagnol, D.; Kuplich, T. M.
 
 ## O que a fonte afirma (com página)
 
-- Extensão: as florestas dominadas por bambu do sudoeste amazônico cobrem **161.500 km²** excluindo o desmatamento até 2001 (resumo, p. 1; `u0021`, p. 3). Os autores declaram que o número é um limite inferior, porque as duas imagens que usaram têm separação temporal de menos de dez anos em algumas áreas (p. 3).
+- Extensão: as florestas dominadas por bambu do sudoeste amazônico cobrem **161.500 km²** excluindo o desmatamento até 2001 (resumo, p. 1; `u0021`, p. 3). Os autores declaram que o número é um limite inferior, porque os dois mosaicos usados no mapeamento têm separação temporal de menos de dez anos em algumas áreas (p. 3).
 - Ciclo de vida: usando congruência espacial entre mapas de estágio maduro de anos diferentes, estimam ciclo médio de **27–28 anos** (resumo, p. 1; `u0027`, p. 4).
 - Floração: mapearam **74 populações** que floresceram entre 2001 e 2008, com tamanho médio de **330 km²** e a maior com **2.570 km²** (resumo, p. 1; `u0036`, p. 5).
 - Espécies: *Guadua weberbaueri* Pilger e *G. sarcocarpa* Londoño & Peterson, bambus sarmentosos — eretos na base e trepadores na parte distal, apoiados em árvores (p. 1).
@@ -35,7 +35,7 @@ Carvalho, A. L. de; Nelson, B. W.; Bianchini, M. C.; Plagnol, D.; Kuplich, T. M.
 ## Limites declarados pelos autores
 
 - O número de extensão (161.500 km²) é um piso, não a extensão total (p. 3).
-- A análise espectral é de uma cena Landsat e de amostras; o solo é estudo de sítio (p. 3).
+- A análise espectral usa uma única cena Landsat TM (path 2, row 66, de 26 de julho de 1988) (p. 10); os solos comparados são de dois conjuntos de amostras que cruzam a borda do bambu (p. 3).
 - A floração é separada no tempo e no espaço entre populações, o que restringe troca de genes; as ondas de floração são interpretadas como possível consequência de divergência alocrônica, não como prova (resumo, p. 1).
 
 ## O que a ficha não afirma
