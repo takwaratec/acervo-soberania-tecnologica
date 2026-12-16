@@ -3,7 +3,7 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-07",
  "objeto": "docs/analyses/cupulas-geodesicas/17-cupulas-geodesicas-edicao-de-leitura.md",
- "objeto_sha256": "2bfeb94db6a50ef77b787dc28779f8fc71c72afe9424d01a272fea9fe03e9242",
+ "objeto_sha256": "2eb2602ce1916b8128641384476d7292a7c5a86a509955642ba62241d50eb7d7",
  "metodo": "cada ocorrencia de citacao autor-ano e extraida do texto por regex; o rotulo e resolvido para um slug pelo citacoes.json; o slug e resolvido para um arquivo de unidades pelo _indice.json. Ocorrencia cujo slug nao tenha arquivo conta como SEM EXTRACAO.",
  "totais": {
   "obras_citadas": 34,

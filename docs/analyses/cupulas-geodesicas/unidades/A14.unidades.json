@@ -41,7 +41,7 @@
     "unidade": "MPa",
     "denominador": null,
     "periodo": null,
-    "rotulo_estatistico": "média impressa pela autora na linha 'Media' (3,78 MPa) = média das 4 leituras de τpro; a média das 11 de τmax é 3,69 MPa"
+    "rotulo_estatistico": "média impressa pelo autor na linha 'Media' (3,78 MPa) = média das 4 leituras de τpro; a média das 11 de τmax é 3,69 MPa"
    },
    "confianca": "ALTA",
    "decisao": "PASS",

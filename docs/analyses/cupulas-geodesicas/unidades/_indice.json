@@ -3,9 +3,9 @@
  "gaveta": "cupulas-geodesicas",
  "gerado_em": "2026-12-07",
  "metodo": "fitz (PyMuPDF 1.24.14), pagina a pagina, extracao propria; cada unidade ancorada contra o literal da pagina declarada",
- "total_unidades": 166,
+ "total_unidades": 167,
  "por_decisao": {
-  "PASS": 161,
+  "PASS": 162,
   "REVISAR": 5,
   "FAIL": 0,
   "UNKNOWN": 0
@@ -259,7 +259,7 @@
    "por_decisao": {
     "PASS": 4
    },
-   "sha256": "c5d1fc5f6a7b6a280dcb7b1ad4b60157e3aebefdb8e1e84ecb56222bef040131",
+   "sha256": "4c4d8204a24b8b689af1f36fdf75c057c09b6ecd94b2a27d8a397de19fb88770",
    "slug": "rusinque-2009-tenacidade-modo-i-ii"
   },
   {
@@ -365,11 +365,11 @@
   {
    "arquivo": "docs/analyses/cupulas-geodesicas/unidades/A27.unidades.json",
    "ficha_id": "FICHA_A27_Sasahara_2025_Aderencia_Bambu_Concreto",
-   "unidades": 3,
+   "unidades": 4,
    "por_decisao": {
-    "PASS": 3
+    "PASS": 4
    },
-   "sha256": "7c36395025e2b5f8e64c0e3f9ea1a2a3b73933dfc0cb1d34a97e32549a644423",
+   "sha256": "6472a961c6ee36d0d6272a65423690c5bff4425720ba847b0981f3573c1eebb1",
    "slug": "sasahara-2025-aderencia-bambu-concreto"
   },
   {

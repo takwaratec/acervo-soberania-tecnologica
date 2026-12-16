@@ -75,10 +75,23 @@ proposta de transformar controle ambiental em formação, trabalho e produção 
 
 ```
 ANCORAS=113  PAGINA_EXATA=68  POR_FONTE=45  SEM_UNIDADE=0  →  PASS_PARCIAL
-índice: 34 fontes · 166 unidades · 161 PASS · 5 REVISAR (vedações declaradas)
+índice: 34 fontes · 167 unidades · 162 PASS · 5 REVISAR (vedações declaradas)
 cobertura: 34 obras · 134 de 134 ocorrências com arquivo de unidades
 custódia: 25 objetos declarados no ponteiro, incluindo os quatro deste acatamento
 ```
 
 O que continua fora do alcance desta rodada, e está declarado: correspondência de citação **contra o PDF** só é
 conferível nas obras cujo binário foi aberto nesta data; integridade do binário no provedor não é provada por hash.
+
+
+## Acatamento da auditoria interna Teco R4 (15/12/2026)
+
+`VEREDITO: CORRIGIR_ANTES` — um defeito novo, e ele estava em outra seção, não na que eu revisara.
+
+| achado | o que eu medi | ação |
+|---|---|---|
+| **3,78 MPa ainda atribuído às onze fatias** — a seção de ligações de bambu dizia "cisalhamento interlaminar medido em 3,78 MPa de média … dispersão das onze fatias" | a média das onze é 3,69; 3,78 é a média dos quatro valores de τpro | corrigido: "**3,69 MPa** de média … onze fatias de τmax". O texto agora usa 3,69 no corpo e só nomeia 3,78 como a média de τpro |
+| **invenção**: "a autora define τpro como a relação entre a carga máxima e a área" | a fonte (p. 51) associa essa relação a **τmax**, e apenas nomeia τpro como "tensão media" | a definição atribuída foi retirada; "a autora" → **"o autor"** (Camilo Andrés Rusinque Guatibonza) |
+| **Sasahara com tratamento preservativo** — o extrato da p. 52 não mostrava | o método está na seção **5.2, p. 40**, Tabela 5, p. 41: banho quente e frio em **bórax e ácido bórico** a 2% | confirmado e citado no texto; unidade nova A27-U04 (p. 40) transcreve o método |
+
+Contagem depois da correção: 34 fontes · **167 unidades** · 162 PASS · 5 REVISAR · cobertura 34 obras / 134 de 134.

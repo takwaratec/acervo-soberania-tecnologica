@@ -39,7 +39,7 @@
    "confianca": "ALTA",
    "decisao": "PASS",
    "motivo_de_exclusao": null,
-   "nota": "DADO PRÓPRIO DO AUTOR: 1,72 ± 0,35 MPa, mín. 1,25, máx. 2,10. p. 52 impressa (PDF p. 54)."
+   "nota": "DADO PRÓPRIO DO AUTOR: 1,72 ± 0,35 MPa, mín. 1,25, máx. 2,10, em taliscas normais. p. 52 impressa (PDF p. 54). As taliscas passaram por tratamento preservativo: banho quente e frio em solução de bórax e ácido bórico (seção 5.2, p. 40; Tabela 5, p. 41)."
   },
   {
    "id": "A27-U02",
@@ -99,12 +99,42 @@
    "decisao": "PASS",
    "motivo_de_exclusao": null,
    "nota": "Barras lisas e nervuradas pela ABNT ficam abaixo de 1,72 MPa; Mesquita et al. (2006) deram 1,41 ± 0,29 MPa. p. 53 impressa."
+  },
+  {
+   "id": "A27-U04",
+   "pagina": 40,
+   "span_de_blocos": [
+    1
+   ],
+   "regiao": "5.2 Tratamento preservativo das amostras",
+   "texto_fonte": "5.2 TRATAMENTO PRESERVATIVO DAS AMOSTRAS Após o preparo das taliscas, foi realizado o dimensional das peças. Após, realizou-se o tratamento químico utilizando ácido bórico/bórax na proporção de 2% diluído em água da torneira, o qual foi levado ao fogo em fogão (Figura 25). Após alcançar a temperatura próxima de 90ºC, colocou-se todas as amostras para tratamento por 30 minutos em solução quente e a",
+   "papel_semantico": "METODO_EXPERIMENTAL",
+   "sujeito": "autor",
+   "verbo": "trata",
+   "modalidade": "ASSERTIVO_DOS_AUTORES",
+   "valor_tipado": {
+    "variavel": "tratamento preservativo aplicado",
+    "valores": [
+     "bórax",
+     "ácido bórico 2%",
+     "banho quente",
+     "banho frio"
+    ],
+    "unidade": null,
+    "denominador": null,
+    "periodo": "20 min banho frio",
+    "rotulo_estatistico": null
+   },
+   "confianca": "ALTA",
+   "decisao": "PASS",
+   "motivo_de_exclusao": null,
+   "nota": "O ensaio de aderência é COM tratamento preservativo — não é colmo nu. Seção 5.2, p. 40 impressa (PDF p. 42)."
   }
  ],
  "resumo": {
-  "total": 3,
+  "total": 4,
   "por_decisao": {
-   "PASS": 3
+   "PASS": 4
   },
   "achados_criticos": [
    "A27-U01: 1,72 ± 0,35 MPa é resultado PRÓPRIO do autor (p. 52). O arquivo que circulava como sasahara-2025.pdf é OUTRA obra — Pahuja et al. (2025).",
