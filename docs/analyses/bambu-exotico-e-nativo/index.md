@@ -24,8 +24,10 @@ de arredondar por analogia.
 ## Ponto de partida
 
 - [Estado da Arte — Bambu Exótico e Nativo](estado-da-arte.md) — síntese com âncora e página
+- [Leitura — Estado da Arte em prosa (HTML)](estado-da-arte.html) — a mesma peça para leitura
 - [Mapa de Lacunas — Bambu Exótico e Nativo](mapa-de-lacunas.md) — o que falta, item por item
 - [Política de alcance desta gaveta](politica-de-alcance.md) — o que é e o que não é esta frente
+- [Manifesto das fontes web da rodada de 2026-12-16](MANIFESTO_FONTES_WEB_20261216.json) e [da segunda rodada](MANIFESTO_FONTES_WEB_20261216_RODADA2.json) — URL e SHA-256; leitura declarada, não custódia
 
 ## Fichas — federal
 
