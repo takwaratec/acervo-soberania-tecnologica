@@ -18,6 +18,8 @@ preservação **sem biocida de risco** e a agenda que dela sai. Complementar à 
   (eco-friendly e Índia; Fermit; tanino e forno a vapor saturado; catalisadores vegetais e PU vegetal) e o
   que não pode ser afirmado sem fonte.
 - [Agenda de pesquisa](AGENDA_DE_PESQUISA.md): as perguntas convertidas em busca.
+- [Aprofundamento D1 — 16/12/2026](APROFUNDAMENTO_D1_20261216.md): fontes conferidas por ramo, com status
+  (VERIFICADO, PISTA, INCONCLUSIVO), correções à agenda e o que segue sem resposta.
 
 ## Estado
 

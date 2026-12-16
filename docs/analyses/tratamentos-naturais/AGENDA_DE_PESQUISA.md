@@ -93,16 +93,25 @@ declara **não poder afirmar isso categoricamente**, porque não foi citado em l
 com DOI/ORCID que permitisse citação. Registre como hipótese.
 
 
-## Resultado da primeira rodada de busca (16/12/2026) — a registrar como ficha
+## Resultado da busca (16/12/2026) — ver o aprofundamento D1
 
-Busca aberta na web, só pistas: cada item ainda precisa de ficha com fonte primária conferida. Não é achado homologado.
+A primeira rodada de busca está detalhada em [Aprofundamento D1](APROFUNDAMENTO_D1_20261216.md), com status por
+fonte (VERIFICADO, PISTA, INCONCLUSIVO) e as correções que ela exigiu nesta agenda. Em uma linha, por ramo:
 
-1. **Eco-friendly, o campo existe e é revisado.** Kaur, Kaur e Bhardwaj (BioResources 11(4), 2016, 10604): revisão de preservativos eco-friendly para bambu — agua de imersão, fumaça, óleo de neem, cedro, cânfora, ácidos orgânicos, extratos; poucos dados de campo. É a porta de entrada do ramo indiano; ler e fichar.
-2. **Tanino: o que existe prova eficácia parcial, não falha de método.** Gauss, Kadivar, Pereira e Savastano (Constr. Build. Mater. 2021, 282:122723): D. asper com tanino (Acacia mearnsii) + hexamina (± boro) por vácuo/pressão; durável e altamente durável a fungos mesmo após lixiviação, mas alto lixiviamento de boro. No Brasil: Bambusa tuldoides com ácido bórico 5% + tanino 1,2% (Souza/Tanac, SciELO) e Phyllostachys aurea (Xavier, UFRRJ 2004): o tratamento com mais boro foi o mais eficiente — o boro, não o tanino, carrega a eficácia nesses ensaios.
-3. **Forno a vapor saturado: o vizinho técnico existe, a aplicação com tanino não aparece na busca.** Vapor saturado em bambu é estudado como tratamento térmico (140–180 °C, 10–30 min; revisão em MDPI Forests 2026 17(11) 1383; Li et al. 2020 J. Wood Sci.: EMC cai, hemicelulose degrada). Não achei estudo de tanino/pirolenhoso introduzido como vapor saturado nos vasos do colmo — o que confirma a tese do autor em parte, sem a busca esgotada (falta busca em base paga/CNPq/Capes).
-4. **Fermit: a busca aberta só encontrou a Fermit alemã de vedação de rosca (fermit.de) — nenhum produto de tratamento de bambu.** Nome comercial genérico; o produto de ervas precisa de bula/fornecedor informado pelo autor para a busca continuar. Não declarar inexistência; declarar busca inconclusiva.
-5. **Catalisador Imperveg/Tiago: não achei publicação.** A busca não retornou artigo, patente nem laudo de Tiago Curcio Luciano sobre isocianato; achou o cadastro da Imperveg (CNPJ 10.353.799/0001-53, Aguaí-SP, desde 2008; Tiago e Donizeti Curcio Luciano sócios) e a Imperveg se declarando "atóxicos e biodegradáveis" no site, o que não é laudo. A UFSCar que aparece na busca (Assis 2025, NIPU) é outra rota (semicarbazida/ciclocarbonato), não o catalisador de mamona. Buscar em base de patentes (INPI/Espacenet) e Lattes.
-6. **Caule da banana:** achei beneficiamento de fibras (têxtil/pseudocaule, Tarachucky 2021; DATJournal 2022), não tanino extraído do caule para preservar bambu. Fica como pergunta aberta.
+1. **Eco-friendly:** revisão de entrada é Kaur, Satya, Pant e Naik (2016), BioResources 11(4), 10604–10624; IIT
+   Delhi e FRI Dehradun têm ensaios (água, fumaça, neem), com negativos (fumaça e neem com dano ainda em
+   concentração alta). **INBAR** não ficou confirmado como grupo experimental.
+2. **Tanino:** Gauss et al. (2021) — tanino de acácia + hexamina ± boro em *D. asper*, durável a fungos mesmo
+   lixiviado, mas com perda alta de boro; Colli et al. (2007) e Xavier (2004) — boro 5% + tanino 1,2% melhor em
+   laboratório, CCB melhor em campo; **o tanino não é isolado** nesses ensaios.
+3. **Vapor saturado:** estudado como tratamento térmico em bambu (140–180 °C, 10–30 min; Li et al. 2020; revisão
+   Zhang et al. 2026); não apareceu aditivo transportado pelo vapor saturado. Há impregnação líquida seguida de
+   vapor/cura (Sommerauer et al. 2019) — outro arranjo.
+4. **Fermit:** busca **inconclusiva**; só a Fermit alemã de vedação de rosca. Falta fornecedor/bula do produto.
+5. **Catalisador Imperveg/Tiago:** **inconclusivo**; nenhuma publicação, patente ou laudo achado. A UFSCar que
+   aparece (Assis 2025) é rota com isocianato modificado; o NIPU (Sommerauer et al. 2025) é outra rota.
+6. **Caule da banana:** há extração de polifenóis e uso como curtente (2,6% de tanino no xarope do caule); não
+   achamos uso como preservante de bambu.
 
 ## O que esta agenda não propõe
 
