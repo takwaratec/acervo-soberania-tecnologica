@@ -40,14 +40,17 @@ número do pedido), e o **andamento de cada um** (arquivo de despachos: 16.1 é 
 | Suécia | 1 | 0 |
 | **Total** | **91** | **27** |
 
-Os quatro registros sem país informado no arquivo de depositantes são brasileiros (o número do pedido e o
-UF/endereço indicam). Contados em Brasil.
+Os quatro registros sem país informado no arquivo de depositantes (PI8001360, PI8001361, PI8001362 e
+PI8700500) foram contados no Brasil: os números são de série PI com o formato brasileiro (80/87), os
+depositantes são nacionais (Inst. de Tecnologia de Alimento, Inst. Agronômico, Paulo Eduardo Figueiredo e
+Silva). O derivado os marca `BR*`.
 
 **15 processos do total têm número PCT** (entrada nacional de pedido internacional), e **todos os 15 são de depositante estrangeiro**; nenhum processo de depositante brasileiro tem PCT.
 
-**Os depositantes brasileiros por tipo:** 23 processos de **universidades e faculdades** (UFMG, UFSJ, UEL,
-Unicamp, Unesp, UFPA, Faculdades Católicas, UFAL, ITAL) e 53 de pessoas físicas ou privados,
-com empresas raras — Companhia Indústrias Brasileiras Portela (3 pedidos, 1983-1992), Westrock (1, 2023),
+**Os depositantes brasileiros por tipo** (regra: depositante cujo nome contém UNIVERSIDADE, FACULDADE ou
+INST): 23 processos de **universidades e faculdades** (UFMG, UFSJ, UEL, Unicamp, Unesp, UFPA, Faculdades
+Católicas, UFAL, ITAL) e 53 de pessoas físicas ou privados,
+com empresas raras: Companhia Indústrias Brasileiras Portela (3 pedidos, 1983-1992), Westrock (1, 2023),
 Knorr (1, 2007).
 
 ## 3. A base, década por década
@@ -61,7 +64,7 @@ Knorr (1, 2007).
 | 2020 (até 2024) | 22 | 3 |
 
 A concentração recente é real: **9 pedidos em 2024**, 5 em 2023, 22 desde 2020. Mas as **concessões
-recentes são raras** — só 3 desde 2020, o que é o tempo de exame.
+recentes são raras**, só 3 desde 2020, o que é o tempo de exame.
 
 ## 4. A tese da abertura chinesa
 
@@ -72,7 +75,7 @@ diz:
   galeria de tubulação de compósito de bambu, tubo de pressão de compósito de areia e bambu, e
   "método de produção limpo para fibras de bambu". **2 deles concedidos** (16.1).
 - **6 concessões estrangeiras** no total (Bélgica, França, Estados Unidos, Índia e os 2 chineses).
-- **27 concessões — 21 brasileiras.**
+- **27 concessões, 21 brasileiras.**
 
 Isso **não confirma** a existência de uma política chinesa de abertura: prova que **há 3 pedidos chineses
 depositados no Brasil, 2 concedidos**, e que a maioria absoluta da base é brasileira. O argumento de que "a
@@ -80,7 +83,7 @@ China patenteia bambu em massa" não se sustenta nos dados do INPI.
 
 ## 5. O que o dado ainda não diz
 
-- **Quem são os 91 pelo depósito internacional** — o arquivo cobre o INPI; não mostra o pedido equivalente
+- **Quem são os 91 pelo depósito internacional**: o arquivo cobre o INPI; não mostra o pedido equivalente
   na China (CNIPA) nem no escritório europeu.
 - **A CIP (classificação) agregada** foi baixada (seção B, madeira e papel, concentra 161 dos 404 símbolos),
   mas não foi analisada por subclasse.

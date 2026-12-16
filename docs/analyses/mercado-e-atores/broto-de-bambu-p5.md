@@ -17,7 +17,7 @@ declaracao_ia: "produção assistida por inteligência artificial, com leitura d
 
 **ANVISA, IN 160/2022.** A instrução que fixa limites máximos tolerados de contaminantes inclui
 expressamente o **broto de bambu (Bambusa vulgaris Schrad. ex J.C. Wendl.)** na categoria "Hastes Jovens e
-Pecíolos", com **limite por cultura** (0,20 e 0,10, entre os valores da tabela). É o que a norma faz: **fixa
+Pecíolos", com **limite de 0,20 mg/kg** após lavagem. É o que a norma faz: **fixa
 limite de contaminante**. Não é reconhecimento de comestibilidade, não é norma de identidade e qualidade, não
 é autorização sanitária de comercialização.
 
@@ -38,13 +38,13 @@ uma conserva de broto de bambu deve ser: **as sete espécies da seção 2.2**: *
 *Thyrsostachys siamensis* e *Nastus elatus*, **o pH** (fermentado natural < 4,0; acidificado 4,0 a 4,6;
 não fermentado > 4,6), **os estilos** (inteiro, meio, rodela, tirinha, cubo), **o mínimo de escorrido**
 (50% do peso líquido) e **a nomenclatura** ("Bamboo Shoots"). É a norma de referência que o Brasil poderia
-adotar para um padrão de identidade do broto.
+adotar para um padrão de identidade do broto; não é exigência brasileira nem obrigação processual demonstrada.
 
 **Cuidado com o objeto:** a Codex regula **conserva** (enlatado), não o broto fresco. O padrão é, ao
 mesmo tempo, o que há de internacional e o que não responde pelo produto que o produtor brasileiro pode
 vender fresco.
 
-## 3. Produto registrado? Não há o que registrar
+## 3. Produto registrado: não verificado
 
 Não há padrão oficial de classificação para broto de bambu no MAPA (seção 1); a classificação vegetal só é
 obrigatória para produto **que tem padrão oficial** (Lei 9.972/2000). Sem norma de identidade, o produtor
@@ -55,7 +55,7 @@ caminho para verificar (consulta a produto do MAPA) não foi percorrido por mí.
 
 - O broto de bambu é alimento com **limite de contaminante** fixado pela Anvisa (IN 160/2022) e **nenhuma
   norma de identidade e qualidade** no Brasil.
-- O padrão internacional existe (Codex 241-2003), mas é de **conserva**, e coerciona o exportador.
+- O padrão internacional existe (Codex 241-2003), mas é de **conserva**; não há fonte lida que o torne exigência brasileira.
 - Para o regulamento: (a) o decreto pode remeter a um padrão a ser baixado pelo MAPA (padrão de
   identidade e qualidade do broto, na esteira do compêndio de vegetais); (b) e reconhecer que hoje o
   broto fresco não tem norma de identidade, e a ausência é a lacuna a preencher.
