@@ -83,7 +83,10 @@
  "resumo": {
   "total": 2,
   "por_decisao": {
-   "PASS": 2
+   "PASS": 2,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A20-U01: o arquivo que circulou como 'sasahara-2025.pdf' e de PAHUJA, GHOSH e KUMAR (2025). Os numeros estao corretos, a atribuicao estava errada. Corrigido em 2026-12-07.",

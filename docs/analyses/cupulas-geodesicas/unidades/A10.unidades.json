@@ -214,7 +214,10 @@
  "resumo": {
   "total": 6,
   "por_decisao": {
-   "PASS": 6
+   "PASS": 6,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A10-U01: o resumo diz 'o dobro', mas 42/23 = 1,83 — o resumo arredonda para cima.",

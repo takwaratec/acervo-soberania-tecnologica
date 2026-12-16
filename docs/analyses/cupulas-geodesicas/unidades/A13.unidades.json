@@ -140,7 +140,10 @@
  "resumo": {
   "total": 4,
   "por_decisao": {
-   "PASS": 4
+   "PASS": 4,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A13-U01: o capítulo omitia o desvio-padrão — 68,3 ± 12,33 tem dispersão grande.",

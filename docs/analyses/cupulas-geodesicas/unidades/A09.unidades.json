@@ -181,7 +181,10 @@
  "resumo": {
   "total": 6,
   "por_decisao": {
-   "PASS": 6
+   "PASS": 6,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A09-U05: o capítulo omitia que, após o colapso, o aço ainda resistiu 86% do próprio peso com outro método de carregamento.",

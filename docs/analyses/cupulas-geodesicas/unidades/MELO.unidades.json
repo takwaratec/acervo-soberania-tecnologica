@@ -143,7 +143,9 @@
   "total": 10,
   "por_decisao": {
    "PASS": 8,
-   "REVISAR": 2
+   "REVISAR": 2,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "MELO-U07: a coleta de resultados foi obstruida pela COVID-19 - a fonte NAO mede durabilidade",

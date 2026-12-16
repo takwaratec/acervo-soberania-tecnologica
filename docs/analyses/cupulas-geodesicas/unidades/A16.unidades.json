@@ -72,7 +72,10 @@
  "resumo": {
   "total": 2,
   "por_decisao": {
-   "PASS": 2
+   "PASS": 2,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A16-U01: higroscopicidade esta na p. 1 impressa (PDF p. 3). Citar pela impressa, nunca pelo PDF."

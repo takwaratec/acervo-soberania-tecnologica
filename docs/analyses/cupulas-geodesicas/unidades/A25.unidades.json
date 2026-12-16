@@ -47,7 +47,10 @@
  "resumo": {
   "total": 1,
   "por_decisao": {
-   "PASS": 1
+   "PASS": 1,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A25-U01: a passagem cita também Pando (Bolívia) e Madre de Dios (Peru), além de Amazonas e Acre."

@@ -71,7 +71,10 @@
  "resumo": {
   "total": 2,
   "por_decisao": {
-   "PASS": 2
+   "PASS": 2,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A21-U01: p. 490 impressa; o intervalo 'p. 489-490' do capítulo cobre os dois trechos. Confirmado."

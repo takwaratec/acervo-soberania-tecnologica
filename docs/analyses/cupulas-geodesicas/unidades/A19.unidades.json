@@ -71,7 +71,10 @@
  "resumo": {
   "total": 2,
   "por_decisao": {
-   "PASS": 2
+   "PASS": 2,
+   "REVISAR": 0,
+   "FAIL": 0,
+   "UNKNOWN": 0
   },
   "achados_criticos": [
    "A19-U02: 96 peças de seis tamanhos → 36 peças iguais, com colmos de 6 m inteiros. A decisão de não cortar está na p. 88."
