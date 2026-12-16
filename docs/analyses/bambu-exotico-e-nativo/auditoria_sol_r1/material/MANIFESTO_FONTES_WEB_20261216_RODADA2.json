@@ -1,0 +1,70 @@
+{
+ "fonte": "busca_web_aberta_20261216_rodada2",
+ "data_acesso": "2026-12-16",
+ "nota": "Segunda rodada: usinas de celulose de bambu (Portela/CEPASA e Itapage), plantios comerciais e seu destino. Leitura declarada; nao e custodia do acervo.",
+ "arquivos": [
+  {
+   "arquivo_na_rodada": "al_ma_noticias_38.html",
+   "bytes": 37582,
+   "sha256": "fd7fce7c88e6cec0fcd53275e8fd88fe567a32acc6b586b354fe3f3bbc247c40",
+   "url": "https://www.al.ma.leg.br/noticias2/38",
+   "leitura": "Assembleia Legislativa do MA, 2006 — 5.400 t/mes; ICMS recusado"
+  },
+  {
+   "arquivo_na_rodada": "bambusc_historia.html",
+   "bytes": 73774,
+   "sha256": "e9cec88b9a941a56700680dd5acfc5eaac237899d617250f90ec8e1fd90aacd0",
+   "url": "https://bambusc.org.br/um-pouco-da-historia-do-bambu-no-brasil",
+   "leitura": "BambuSC — historia: 50 mil ha; MA desativada em 2006; PE passou a papel reciclado"
+  },
+  {
+   "arquivo_na_rodada": "globorural_2025_bambu.html",
+   "bytes": 731977,
+   "sha256": "11b4d47e1920b19755d6023702420d625de01930d36a047f78f8d26bc8cc8012",
+   "url": "https://globorural.globo.com/agricultura/noticia/2025/05/bambu-mostra-potencial-para-fabricacao-de-produtos-sustentaveis.ghtml",
+   "leitura": "Globo Rural, 31/05/2025 — 5,26 milhoes ha; FS Energia 15 mil ha em Sorriso"
+  },
+  {
+   "arquivo_na_rodada": "scielo_rarv_paraiba_bambu.pdf",
+   "bytes": 183343,
+   "sha256": "4c11fd9dc88dbbe2991636a8c4ef3839277f59c5bdd86bc2bc3c39f4754ea913",
+   "url": "https://scielo.br/j/rarv/a/vng855L5rc8zGKsfq9gTzvQ?format=pdf&lang=pt",
+   "leitura": "Lima Neto et al. 2010, R. Arvore 34(2) — talhoes Mamoaba 47 ha, Garapu 34,7/34 ha, 11 meses (rebrota)"
+  },
+  {
+   "arquivo_na_rodada": "tcc_ifma_coelho_neto_2026.pdf",
+   "bytes": 813278,
+   "sha256": "c966e1eed326d2754caf4b9703a4b881f2fed5748ecd34527552044b93e08cb3",
+   "url": "https://coelhoneto.ifma.edu.br/wp-content/uploads/sites/17/2026/04/TCC-Final-FILIPE-DE-OLIVEIRA.pdf",
+   "leitura": "Oliveira et al. 2026 (IFMA) — vendas de bambu continuam em 2023; Agrimex"
+  },
+  {
+   "arquivo_na_rodada": "ipam_2021_potencial_bambu.pdf",
+   "bytes": 1530998,
+   "sha256": "99d9d7c1052b30291193dbbc79c8b81d384e224ca4c5e4b964d6a4b14469d046",
+   "url": "https://ipam.org.br/wp-content/uploads/2021/03/Potencial-do-Uso-de-bambu-IPAM_V2_BAIXA.pdf",
+   "leitura": "IPAM 2021 — Aprobambu: MA 15.000 ha, PB+PE 22.000 ha, BA 3.500 ha"
+  },
+  {
+   "arquivo_na_rodada": "couto_bruneta_2021_evolution.pdf",
+   "bytes": 11881362,
+   "sha256": "ab880b4283751bd69769564e693971920060fda85bf118fa0e57ba162ab14b39",
+   "url": "https://bambucultura.co/bambuteca/Control%20y%20manejo%20de%20plantaciones/THE%20EVOLUTION%20OF%20BAMBUSA%20VULGARIS%20PLANTATIONS%20IN%20BRAZIL.pdf",
+   "leitura": "Couto & Bruneta 2021 — apresentacao: JS ~30.000 ha; Penha 3.000 ha; FS Bioenergia"
+  },
+  {
+   "arquivo_na_rodada": "itapage_dem_financeiras_2023.pdf",
+   "bytes": 1527441,
+   "sha256": "c15e0c36c739fa3f1f3f6cfcc9905dee389690064d8e9910850227bb124a6e4b",
+   "url": "https://centraldebalancos.estaleiro.serpro.gov.br/centralbalancos/servicesapi/api/Demonstracao/pdf/132849",
+   "leitura": "Itapage demonstracoes financeiras 2023 — RJ dez/2022; sede Coelho Neto"
+  },
+  {
+   "arquivo_na_rodada": "relatorio_adm_gjs_2025.pdf",
+   "bytes": 1369702,
+   "sha256": "e54ed11ec07d6a523da3e611aefa93fdde252d54d79e4b123f400827855c4358",
+   "url": "https://centraldebalancos.estaleiro.serpro.gov.br/centralbalancos/servicesapi/api/Demonstracao/pdf/237735",
+   "leitura": "Relatorio Administracao Judicial GJS 2025 — plano aprovado 5/11/2024, homologado 7/2/2025"
+  }
+ ]
+}

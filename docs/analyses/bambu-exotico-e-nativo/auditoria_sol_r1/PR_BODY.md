@@ -1,0 +1,52 @@
+---
+tipo_documental: instrumento-de-pesquisa
+gaveta: bambu-exotico-e-nativo
+frente: BAMBU-EXOTICO-NATIVO
+estado_documental: em-revisao-documental
+titulo: "Bambu exótico e nativo — pacote da auditoria externa (Sol), rodada R1"
+responsavel: Fabio Takwara
+responsavel_curadoria: Fabio Takwara
+assistencia_documental: "agente de IA, sujeito a revisao humana"
+versao: 1
+data_revisao: 2026-12-16
+---
+
+# Bambu exótico e nativo — pacote da auditoria externa (Sol), rodada R1
+
+PR de encaminhamento ao Sol. O texto está na PR 326; o que esta PR publica é o pacote que o auditor
+consome — brief, manifesto, fichas e manifestos das fontes web.
+
+## Objeto
+
+| | |
+|---|---|
+| arquivo | `docs/analyses/bambu-exotico-e-nativo/estado-da-arte.md` |
+| cópia no pacote | `auditoria_sol_r1/material/PUBLICADO_prosa.md` |
+| sha256 | `8f988a0c82bab8d0…` |
+| bytes | 42.282 |
+| escopo | 11 seções, 36 entradas de bibliografia, 6.929 palavras |
+
+## O que o Sol tem de testar
+
+As cinco frases da tese, no `BRIEF_SOL_R1.md`:
+
+1. o país mede o nativo em escala e o exótico invasor em pontos;
+2. não há área nacional nem por estado de bambu exótico;
+3. a norma federal trata o exótico como nocivo, e a única exceção de uso está no Paraná;
+4. existiu plantio comercial de dezenas de milhares de ha no Nordeste, houve RJ do grupo, e há relato de
+   continuidade de vendas e destinação a biomassa;
+5. o desperdício que a norma não alcança.
+
+## O que esta rodada não prova — declarado no manifesto
+
+- as ~20 fontes de web aberta entram como leitura declarada, com URL e sha256; os PDFs de terceiros não viajam;
+- as fichas do eixo têm âncora, trecho e página, não o PDF;
+- "cerca de 3 ha" e "cerca de 1 ha" da ESECAE vêm de projeto de extensão, sem método declarado;
+- a divergência da planilha federal sobre *P. reticulata* segue declarada e não resolvida.
+
+## Verificação desta PR
+
+- `python3 scripts/validate_frontmatter.py --docs docs/analyses/bambu-exotico-e-nativo` → `Erros: 0`;
+- hashes do manifesto reconferidos contra os arquivos do pacote: 28 de 28;
+- `objeto_sha256` dentro do manifesto igual ao sha de `PUBLICADO_prosa.md`;
+- scope check: DENTRO=0 FORA=0 (branch nova a partir de `origin/main`, um commit).
