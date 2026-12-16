@@ -115,6 +115,13 @@ fonte (VERIFICADO, PISTA, INCONCLUSIVO) e as correções que ela exigiu nesta ag
 6. **Caule da banana:** há extração de polifenóis e uso como curtente (2,6% de tanino no xarope do caule); não
    achamos uso como preservante de bambu.
 
+## Enquadramento legal e saúde pública
+
+O tratamento preservativo de bambu é **agrotóxico** pela Lei 7.802/1989 (art. 2º, I, "a"), e ácido bórico/bórax
+estão na IN ANVISA 103/2021 como preservativos de madeira. O contexto brasileiro de uso de agrotóxicos e câncer
+se registra com o dado localizado (Unioeste/Harvard) e sem atribuir câncer ao boro (IARC/EPA não o classificam).
+Ver o item 7 do [Aprofundamento D1](APROFUNDAMENTO_D1_20261216.md).
+
 ## O que esta agenda não propõe
 
 Não propõe comprar fonte, abrir contrato nem criar gate novo. Propõe a ordem em que a frente procuraria: primeiro

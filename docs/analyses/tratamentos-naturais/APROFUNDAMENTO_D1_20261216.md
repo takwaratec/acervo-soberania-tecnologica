@@ -17,7 +17,7 @@ Rodada de aprofundamento da agenda de 16/12/2026, feita com busca na web. Cada f
 (abrimos a página/DOI e lemos o resumo), PISTA (vem de resumo ou de revisão, falta ler o primário) ou INCONCLUSIVO
 (busca não achou). **Nada aqui é ficha**: é o mapa de onde procurar; nada homologado.
 
-Ramos: 1 eco-friendly · 2 Fermit · 3 tanino · 4 vapor saturado · 5 catalisadores · 6 caule da banana.
+Ramos: 1 eco-friendly · 2 Fermit · 3 tanino · 4 vapor saturado · 5 catalisadores · 6 caule da banana · 7 agrotóxico e câncer.
 
 ## 1. Eco-friendly
 
@@ -142,6 +142,66 @@ https://bellobamboo.com/bamboo-facts-news/best-bamboo-treatment-for-long-lasting
   **PISTA.** Extração de polifenóis do pseudocaule; não testa preservação.
 - **Sem resposta:** achamos extração e uso curtente; **não** achamos tanino de caule/pseudocaule de banana como
   preservante de bambu ou madeira.
+
+
+## 7. O contexto do Brasil: o tratamento de bambu é agrotóxico pela lei — e o que os dados de câncer dizem
+
+**Enquadramento legal.** O tratamento preservativo de madeira e bambu é **agrotóxico** para a Lei 7.802/1989:
+o art. 2º, I, "a" inclui na definição os produtos "destinados ... na proteção de florestas, nativas ou
+implantadas, e de outros ecossistemas e também de ambientes urbanos, hídricos e industriais, cuja finalidade seja
+alterar a composição da flora ou da fauna". O IEMA/ES o diz textualmente para os preservativos de madeira
+(NTO 01/2023, https://iema.es.gov.br/Media/iema/LICENCIAMENTO/NTO_01-2023_Preserva%C3%A7ao_de_Madeira_14122023.pdf),
+e a **IN ANVISA 103/2021** lista **ácido bórico (A16) e bórax (A16.1)** na relação de ingredientes ativos de
+"agrotóxicos, saneantes desinfestantes e **preservativos de madeira**"
+(https://in.gov.br/en/web/dou/-/instrucao-normativa-in-n-103-de-19-de-outubro-de-2021-353322900). Ou seja: boro no
+bambu, como preservativo, não é "sal mineral natural" fora do regime — está na mesma família regulatória do
+agrotóxico (registro federal, receituário, devolução de embalagem).
+
+**O dado de câncer que o autor pediu para incluir — ainda NÃO localizado.** As buscas abertas de 16/12/2026 por
+"40%" ou "acima de 40%" dos casos de câncer no Brasil relacionados a agrotóxicos não encontraram o estudo recente
+com essa cifra. O que apareceu: (a) a nota da OPAS retomada por SDEB 2022 (v46 n.spe2, 407-425,
+https://scielosp.org/article/sdeb/2022.v46nspe2/407-425/pt): **cerca de 40% de todos os casos de câncer podem
+ser evitados** reduzindo fatores de risco (tabaco, álcool, obesidade, alimentação, contaminação) — é "evitáveis
+por prevenção", não "causados por agrotóxico"; (b) Unioeste em andamento (Panis, com Harvard): agricultoras do
+Paraná com risco maior de câncer de mama agressivo (OR bruto 1,58, IC 1,18–2,13; ajustado 1,30, IC 0,87–1,95,
+não significativo; metástase linfonodal ajustada OR 2,19) e incidência local 41% acima da média brasileira
+(ACS ES&T 2024, https://pubs.acs.org/esthag/article/58/24/10470/153760; Sci. Rep. 2025,
+https://www.nature.com/articles/s41598-025-12870-2); (c) 22,8% dos pacientes com câncer em Mato Grosso relataram
+exposição a agrotóxicos (RBEpid 2022, https://scielo.br/j/rbepid/a/Lf3MCqCHnTn69YHbfbQLGTf). **Se o autor tem a
+fonte do "acima de 40%", ela entra como citação; sem ela, a agenda registra que o número não fecha com o que a
+busca aberta devolve.**
+
+**O que o teste do boro não diz.** Boro não está classificado como cancerígeno: a ATSDR diz que DHHS, IARC e EPA
+**não classificaram** o boro quanto à carcinogenicidade humana, com um estudo animal sem evidência
+(https://atsdr.cdc.gov/toxfaqs/TF.asp?id=452&tid=80); a EPA classificou ácido bórico e sais como **Grupo E
+(evidência de não carcinogenicidade para humanos)** no RED de 2006. Ou seja: o dado brasileiro de agrotóxico e
+câncer é contexto de saúde pública e de volume de uso — **não é prova de que o boro cause câncer**. A frase da agenda
+precisa ser exatamente esta: o tratamento de bambu é agrotóxico pela lei (Lei 7.802/1989; IN 103/2021) e o Brasil
+usa agrotóxico em escala que aparece em estudos de câncer; o boro, especificamente, não tem classificação
+carcinogênica.
+
+**A classificação do boro como risco:** o próprio RED da EPA marca o ácido bórico como **fungicida, inseticida e
+herbicida** — o mesmo produto que preserva madeira é herbicida em outra dose (o texto de Garland que já está na
+peça); isso reforça o enquadramento legal, e **não** o carcinogênico.
+
+**No campo indiano, o que mais veio da busca:**
+
+- **Kaur et al. (2016) — tese IIT Delhi e artigo BioResources.** O melhor preservativo desenvolvido foi óleo de
+  neem com **0,3% de naftenato de cobre** (25% óleo de neem em querosene): perda de massa por fungos 6,02% em
+  imersão e 3,27% sob pressão; 3 anos de campo (2011–2014) com 5,26%. O **óleo de neem puro foi ruim** (perda de
+  massa 25,12% em imersão; Kaur 2014, >25%). Extratos de *Jatropha curcas* e *Lantana camara* a 15%: 12,11% e
+  13,62% (imersão), 9,29% e 9,36% (pressão, 2 bar) — melhores sob pressão, ainda acima do químico (7,3%).
+  Lixiviação em água: 9,76% (par com o químico); fumaça: 12,2% (pior). Árvores de fundo: *J. curcas* folha/cake,
+  *L. camara*, óleo de cedro 11,09% contra neem 25,12%. Fontes: https://doi.org/10.15376/biores.11.4.kaur ;
+  https://ir.iitd.ac.in/server/api/core/bitstreams/d50971ed-08d2-4c85-96e4-6a33b5f1a2a5/content
+- **Indian Forester (2023)** — modificação térmica como alternativa "chemical-free"; acima de 200 °C por >8 h a
+  flexão piora: https://doi.org/10.36808/if/2023/v149i3/165210
+- **J. Bamboo Rattan (2025)** — revisão indiana dos tratamentos por espécie:
+  https://doi.org/10.55899/09734449/jbr023101
+- **Springer (2023)** — Ray e Kumar (IWST Bangalore), capítulo de preservação moderna e tradicional:
+  https://doi.org/10.1007/978-981-19-9327-5_4
+- **IOP (2024)** — Sain et al., revisão de tratamentos para construção (conferência em Jaipur):
+  https://doi.org/10.1088/1755-1315/1326/1/012049
 
 ## Correções à agenda
 
