@@ -2,7 +2,7 @@
  "front": "REVISAO-CADERNOS",
  "repo": "takwaratec/acervo-soberania-tecnologica",
  "write_scope": [
-  "docs/analyses/visao-do-autor/_revisao-cadernos/**",
+  "docs/analyses/revisao-cadernos/**",
   "docs/governanca/**",
   "_privado/governanca-operacional/revisao-cadernos/**"
  ],
@@ -43,5 +43,5 @@
   "o caderno-04 carrega no front matter a decisao P-01 de 01/08/2026, revogada pelo autor em 10/12/2026 — unico erro factual causado pelo tempo ja identificado",
   "o fichamento do caderno-04 e o prototipo; os outros seis ainda nao foram fichados, e nao se sabe quais carregam o mesmo tipo de problema"
  ],
- "nota_escopo": "A frente abriu em AGUARDANDO_PRE_CONDICAO e NAO declara o escopo amplo de docs/analyses/visao-do-autor: sobreposicao com MTCC-MEMORIA-AUTORAL e recusa por A9.2 — o caminho pertence a quem o abriu. Quando ativar, o escopo sera o diretorio proprio da revisao, ou emenda pedida a quem detem o caminho."
+ "nota_escopo": "Escopo em dir de irmao, nao sob visao-do-autor: A9.2 recusa qualquer caminho contido no escopo de MTCC-MEMORIA-AUTORAL (docs/analyses/visao-do-autor/**), mesmo subdiretorio proprio. A frente esta em AGUARDANDO_PRE_CONDICAO; o escopo definitivo vai por emenda quando ativar."
 }
