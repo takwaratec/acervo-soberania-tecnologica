@@ -1,0 +1,152 @@
+{
+ "gerado_em": "2026-12-08",
+ "frente": "SOBERANIA-SOCIAL",
+ "metodo": "varredura por texto do PDF e do EPUB, nao por nome de arquivo",
+ "universo": {
+  "pdfs_privado_repo": 1340,
+  "pdfs_documents_e_downloads": 2928,
+  "epubs_calibre": 8
+ },
+ "obras": [
+  {
+   "autor": "Fritjof Capra",
+   "obra": "O ponto de mutação",
+   "estado": "LOCALIZADO_SEM_CUSTODIA_EXTERNA",
+   "exemplar_local": "/Users/fabiotakwara/Documents/Calibre Library/Fritjof Capra/O Ponto de Mutacao.doc (882)/O Ponto de Mutacao.doc - Fritjof Capra.pdf",
+   "bytes": 1830186,
+   "paginas": 432,
+   "camada_de_texto": 1103335,
+   "ressalva": "conversao de .doc feita em 2021; pagina do PDF nao e o folio impresso da edicao Cultrix",
+   "pendencia": "decidir entre usar como leitura com ancora provada no impresso, ou trocar por exemplar com folio"
+  },
+  {
+   "autor": "Carl Sagan",
+   "obra": "O mundo assombrado pelos demônios",
+   "estado": "NAO_LOCALIZADO",
+   "varredura": "zero ocorrencias em PDF e EPUB nas tres raizes"
+  },
+  {
+   "autor": "Paulo Freire",
+   "obra": "Pedagogia do oprimido (edicao publicada)",
+   "estado": "NAO_LOCALIZADO",
+   "varredura": "zero ocorrencias; o que existe com o nome dele e artigo de terceiros, Marques e Marques UFJF, 14 p. e os manuscritos de 1968 sem camada de texto"
+  }
+ ],
+ "pendencia_drive": {
+  "estado": "PODE_ESTAR_INACESSIVEL",
+  "motivo": "o autor esta fora da base e nao pode reautorizar o OAuth",
+  "regra": "obra localizada e nao custodiada entra como LOCALIZADO_SEM_CUSTODIA_EXTERNA, nunca como pendencia silenciosa"
+ },
+ "o_que_este_registro_nao_faz": [
+  "nao custodia",
+  "nao ficha",
+  "nao autoriza citacao"
+ ],
+ "segunda_varredura": {
+  "em": "2026-12-08",
+  "gatilho": "o autor indicou uma pasta de livros no HD, com o Sagan em portugues",
+  "universo": {
+   "pdfs": 3563,
+   "raizes": [
+    "Documents",
+    "Downloads",
+    "Desktop",
+    "Takwara"
+   ],
+   "metodo": "texto das 4 primeiras paginas, nao nome de arquivo"
+  },
+  "achados": {
+   "SAGAN": "1 ocorrencia, e e artigo do proprio autor citando Sagan; nenhum exemplar da obra",
+   "OPRIMIDO": "0 ocorrencias",
+   "pastas_de_livros": [
+    "Documents/Livros (3 itens, ecologia industrial e Zizek)",
+    "Documents/Documentos/Livros (3 itens, os mesmos)",
+    "EMERGENCY_DRIVE_UPLOAD/.../03_LIVROS_E_ARTIGOS (1 item, publicacoes-zenodo)"
+   ]
+  },
+  "conclusao": "nem O mundo assombrado pelos demonios nem Pedagogia do oprimido estao neste Mac. A base nao tem os dois exemplares."
+ },
+ "estado_do_estado": "O estado LOCALIZADO_SEM_CUSTODIA_EXTERNA segue valido para o Capra. Para Sagan e Freire publicado o estado e NAO_LOCALIZADO_NESTE_MAC, com a ressalva de que o autor baixou a obra e pode estar em drive externo ou na nuvem.",
+ "busca_externa": {
+  "em": "2026-12-08",
+  "regime_fixado_pelo_autor": {
+   "nao_sintetizar": true,
+   "citar_pelo_divulgado": true,
+   "exemplar_sob_direitos_para_leitura_e_consulta": true,
+   "sem_vazar_dado_sensivel": true
+  },
+  "identificacao_verificada": {
+   "SAGAN": {
+    "obra": "O mundo assombrado pelos demônios",
+    "subtitulo": "A ciência como uma vela no escuro",
+    "edicoes": [
+     {
+      "editora": "Companhia das Letras",
+      "ano": 1996,
+      "isbn": "978-85-7164-606-3",
+      "paginas": "446-448"
+     },
+     {
+      "editora": "Companhia de Bolso",
+      "ano": 2006,
+      "lancamento": "2006-05-15",
+      "isbn": "978-85-359-0834-3",
+      "paginas": 512
+     }
+    ],
+    "traducao": "Rosaura Eichenberg (a mesma nas duas)",
+    "armadilha": "paginas diferentes entre as duas edicoes"
+   },
+   "FREIRE": {
+    "obra": "Pedagogia do oprimido",
+    "edicao_brasileira": {
+     "editora": "Paz e Terra",
+     "ano": 1974,
+     "paginas": 218,
+     "prefacio": "Ernani Maria Fiori, Aprenda a dizer sua palavra"
+    },
+    "achado_material": "a edicao brasileira e mutilada: faltam dois diagramas do capitulo IV, Teoria da acao revolucionaria e Teoria da acao opressora, e as supressoes se mantiveram por mais de 60 edicoes",
+    "divergencia_de_data": "a edicao de 1974 traz Santiago, outono de 1968, e a literatura registra que a data nao e segura"
+   }
+  },
+  "o_que_a_busca_nao_trouxe": "nenhum exemplar das duas obras em dominio aberto legitimo. Sagan e Freire continuam NAO_LOCALIZADO_NESTE_MAC e a aquisicao passa a ser de exemplar impresso ou legal"
+ },
+ "decisao_do_autor_20261208": {
+  "SAGAN": {
+   "aquisicao": "NAO_ADQUIRIR",
+   "criterio": "entra so se essencial ao contexto, decidido por auditoria",
+   "formato_se_entrar": "citacao publica por evidencia divulgada, SEM aspas e SEM pagina",
+   "instrumento": "BRIEF_DECISAO_CITACAO_SAGAN_20261208.md",
+   "desfecho_da_auditoria": {
+    "em": "2026-12-08",
+    "veredito": "A — NAO ENTRA",
+    "respostas": {
+     "pergunta_1_argumento_perde": "NAO",
+     "pergunta_2_verificavel": "SIM com limite",
+     "pergunta_3_acrescenta": "NAO"
+    },
+    "parecer": "registros/auditoria_teco/PARECER_SAGAN_20261208.md",
+    "efeito": "a peca de leitura nao menciona Sagan, nem no corpo nem em nota"
+   }
+  },
+  "FREIRE": {
+   "aquisicao": "AUTORIZADA a busca de artigos em periodico",
+   "regra": "campo direitos preenchido com a politica do periodico antes de entrar"
+  }
+ },
+ "artigos_de_freire": {
+  "buscados_em": "2026-12-08",
+  "achados_custodiados": [
+   {
+    "obra": "Escola primária para o Brasil",
+    "veiculo": "RBEP v.86 n.212 p.95-107 (2005), reimpressao do artigo de 1961",
+    "doi": "10.24109/2176-6681.rbep.86i212.851",
+    "sha256": "724093fe172e8ca57763977659ff98e064b08c20b69841c44258bb7d9fdc7821",
+    "direitos": "CC BY 4.0 declarado pela revista; ressalva de data, pois a licenca foi adotada em 2016",
+    "ficha": "docs/analyses/fundamentos/freire-2005-escola-primaria-rbep.md"
+   }
+  ],
+  "o_que_existe_alem": "dezenas de artigos SOBRE Freire em acesso aberto, que nao contam como artigo de autoria dele",
+  "o_que_falta": "artigos de Freire em periodico com licenca aberta: o acervo tem um. A acao cultural para a liberdade saiu na Harvard Educational Review em 1970, que e fechada, e nao ha versao aberta localizada"
+ }
+}

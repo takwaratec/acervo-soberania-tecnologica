@@ -1,0 +1,53 @@
+{
+ "schema": "TAKWARATEC/REGISTRO_CONFERENCIA/1",
+ "documento": "ESTADO_DA_ARTE_SOBERANIA_SOCIAL.md",
+ "sha256_documento": "59102fabd02504c743597edfb32004c187b3f611e10cbeb5e942467753081dc5",
+ "instrumento": "docs/analyses/soberania-social/portao_custodia_e_citacao.py",
+ "fonte_de_custodia": "CUSTODIA_E_CITACAO_EIXO.json",
+ "evidencia": "PROVA_CITACOES.json",
+ "checagens": {
+  "citacao_so_de_obra_citavel": {
+   "falhas": 0
+  },
+  "pagina_de_original_conferida": {
+   "citacoes_p": 20,
+   "falhas": 0
+  },
+  "linha_de_extrato_declarada": {
+   "citacoes_l": 9
+  },
+  "obras_citadas": [
+   "Abreu 2025",
+   "Garrefa 2021",
+   "Ipea e FBSP 2024",
+   "Marini 1973",
+   "Monteiro 2022",
+   "Pereira 2023",
+   "Rangel 2020",
+   "Rousseau 1755",
+   "Rousseau 1762",
+   "Scott 2025",
+   "Souza 2014",
+   "Wood 2021"
+  ],
+  "citadas_por_regime": {
+   "PAGINA_DE_ORIGINAL": [
+    "Abreu 2025",
+    "Garrefa 2021",
+    "Ipea e FBSP 2024",
+    "Marini 1973",
+    "Monteiro 2022",
+    "Pereira 2023",
+    "Rangel 2020",
+    "Scott 2025",
+    "Souza 2014",
+    "Wood 2021"
+   ],
+   "LINHA_DE_EXTRATO": [
+    "Rousseau 1755",
+    "Rousseau 1762"
+   ]
+  }
+ },
+ "veredito": "PASS"
+}

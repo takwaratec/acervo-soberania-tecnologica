@@ -1,0 +1,80 @@
+{
+ "schema": "TAKWARATEC/CUSTODIA_LOTE/1",
+ "lote": "mqtf-20261204",
+ "origem_do_recorte": "Consórcio MQTF (UnB/UFRR/UFAC) — /Users/fabiotakwara/Documents/GitHub/UnB/Mulheres-Tecem-Amazonia",
+ "autorizacao": "soberano, 2026-12-04: buscar, baixar e processar pela R4; custódia obrigatória de tudo que for citado",
+ "obtidos": [
+  {
+   "obra": "cruz-carvalho-2025-acordos-compensacao",
+   "doi": "10.56238/revgeov16n5-102",
+   "url": "https://revistageo.com.br/revista/article/download/895/655",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-mqtf-20261204/cruz-carvalho-2025-acordos-compensacao/original.pdf",
+   "sha256": "89014c18b533a73064a70ceca8a8e09b84af0c42877dcb3375ddd89305ce3716",
+   "bytes": 448261,
+   "paginas": 24,
+   "licenca": "acesso aberto (editor)"
+  },
+  {
+   "obra": "ferko-2025-desafios-desenvolvimento-sustentavel",
+   "doi": "10.18227/2237-8057rarr.v17i1.8470",
+   "url": "https://revista.ufrr.br/adminrr/article/download/8470/4343",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-mqtf-20261204/ferko-2025-desafios-desenvolvimento-sustentavel/original.pdf",
+   "sha256": "9748dcefc730043b2507c6a65f41d5317a5eecf8c64725bb4acd6c3201152b33",
+   "bytes": 260393,
+   "paginas": 18,
+   "licenca": "acesso aberto (editor)"
+  },
+  {
+   "obra": "carvalho-2020-tecnologia-social-gestao",
+   "doi": "10.36882/2525-4812.2020v6i14p43-61",
+   "url": "https://www.revistaterceiramargem.com/index.php/terceiramargem/article/download/340/250",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-mqtf-20261204/carvalho-2020-tecnologia-social-gestao/original.pdf",
+   "sha256": "3fc5b99e6cfcf0e5eac741d1de8ff681e46f411ffef6557361987552cfd4fa61",
+   "bytes": 376051,
+   "paginas": 20,
+   "licenca": "acesso aberto (editor)"
+  },
+  {
+   "obra": "sustentabilidade-tecnologia-amazonia-2023",
+   "doi": "10.24857/rgsa.v17n1-020",
+   "url": "https://rgsa.openaccesspublications.org/rgsa/article/download/3166/854",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-mqtf-20261204/sustentabilidade-tecnologia-amazonia-2023/original.pdf",
+   "sha256": "62caf8a4ed7c4e70b555d2c87f55a0475e7b0885c8aa6be0984408b41d8b6eaa",
+   "bytes": 752961,
+   "paginas": 17,
+   "licenca": "acesso aberto (editor)"
+  },
+  {
+   "obra": "Unicef — Violência contra crianças e adolescentes na Amazônia (2021-2023)",
+   "doi": "",
+   "url": "https://unicef.org/brazil/media/34891/file/",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-mqtf-20261204/unicef-violencia-criancas-amazonia/original.pdf",
+   "sha256": "2f542d6f13dc12ab06780c3aa4c1034d5bcb61b1db1cafdf5491e9382410c6ce",
+   "bytes": 10899477,
+   "paginas": 64,
+   "licenca": "publicação institucional Unicef"
+  }
+ ],
+ "nao_obtidos": [
+  {
+   "obra": "Fonte do número 4,3% (DIAG_009)",
+   "motivo": "não localizado no Atlas 2024 (132 p.) nem no Unicef (64 p.); as ocorrências de 4,3 são taxa de homicídio em tabela de série"
+  },
+  {
+   "obra": "Fonte do número 80% (tríplice fronteira)",
+   "motivo": "formulação aparece em imprensa (El País 2020) citando pesquisa da OIT de 2004; fonte primária da OIT não localizada nesta rodada"
+  },
+  {
+   "obra": "Artigo de Tânia Cristina Cruz (resgate do trabalho das mulheres)",
+   "motivo": "ficha referencia Cruz 2008 sem DOI; não localizado por busca de autor (homônimos)"
+  },
+  {
+   "obra": "Artigo de Letícia Medeiros Araújo (ACV bambu)",
+   "motivo": "ficha referencia sem DOI; busca de autor devolve homônimos de áreas distintas"
+  }
+ ],
+ "contagem": {
+  "obtidos": 5,
+  "nao_obtidos": 4
+ }
+}

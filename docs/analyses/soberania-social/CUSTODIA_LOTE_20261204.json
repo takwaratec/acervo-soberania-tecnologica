@@ -1,0 +1,105 @@
+{
+ "schema": "TAKWARATEC/CUSTODIA_LOTE/1",
+ "lote": "soberania-social-20261204",
+ "finalidade": "adquirir as fichas de obra do eixo que estavam sem binário (autorização do soberano em 2026-12-04)",
+ "raiz_privada": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204",
+ "obtidos": [
+  {
+   "obra": "Bologna e Aquino 2020",
+   "ficha": "bioeconomia-amazonica/bologna-aquino-2020-desmatamento-populacao.md",
+   "doi": "10.1038/s41598-020-63657-6",
+   "licenca": "CC-BY",
+   "via": "nature.com (PDF direto do editor)",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2020-bologna-aquino-desmatamento/original.pdf",
+   "sha256": "e23744f5c2ec58edd75eccc5d8ff967be8fc623616b87d937b2d626d08b2ecd3",
+   "paginas": 9
+  },
+  {
+   "obra": "Souza et al. 2024",
+   "ficha": "bioeconomia-amazonica/souza-et-al-2024-solo-sistemas-integrados.md",
+   "doi": "10.3390/f15071078",
+   "licenca": "CC-BY",
+   "via": "ALICE/Embrapa (repositório institucional, bitstream direto)",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2024-souza-solo-sistemas-integrados/original.pdf",
+   "sha256": "7f503280107a6dc4edbd768d9ed8db4e672fb8a21e15fe990b82b768166c2968",
+   "paginas": 14
+  },
+  {
+   "obra": "Hao e Shinohara 2026",
+   "ficha": "arquitetura-vernacular/hao-shinohara-2026-dai.md",
+   "doi": "10.1186/s43238-026-00250-2",
+   "licenca": "CC-BY",
+   "via": "link.springer.com (PDF obtido pelo navegador real; curl recebe página de bloqueio)",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2026-hao-shinohara-dai/original.pdf",
+   "sha256": "78c9589c63f9eb39ae96affa9957f5e1ff631acb9d01fca5549312ce40c131c3",
+   "paginas": 15
+  },
+  {
+   "obra": "Ma et al. 2025",
+   "ficha": "arquitetura-vernacular/ma-etal-2025-li-hainan.md",
+   "doi": "10.1186/s13002-025-00818-9",
+   "licenca": "CC-BY",
+   "via": "Europe PMC full-text XML (EBI REST)",
+   "formato": "XML JATS de texto completo",
+   "ancoragem": "seção",
+   "arquivo": "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/lote-soberania-social-20261204/2025-ma-li-hainan/fulltext.xml",
+   "sha256": "523c9cca3fcaa8353fb9b9b8d41fbc6ba6a60e15399298a57973bb40c787c386",
+   "secoes": 33,
+   "nota": "o PDF está atrás de reCAPTCHA (PMC) e Cloudflare (Europe PMC). O XML é a versão oficial de texto completo, CC-BY, com 33 seções — sustenta citação por seção, não por página."
+  }
+ ],
+ "quarentena": [
+  {
+   "arquivo": "ma-et-al-2025-original.pdf.placeholder-1817B",
+   "motivo": "placeholder de download (1.817 B, conteúdo 'Preparing to download'); não é fonte"
+  }
+ ],
+ "nao_obtidos": [
+  {
+   "obra": "Martins 2004 — Fixação de carbono em matas ciliares",
+   "motivo": "ficha declara identificador ausente-na-fonte; sem DOI não há rota de acesso aberto"
+  },
+  {
+   "obra": "Abramovay 1985 — Progresso técnico",
+   "motivo": "sem identificador na ficha; livro sob direitos, sem via aberta localizada"
+  },
+  {
+   "obra": "Relatório de Atividades Embrapa 1999",
+   "motivo": "documento institucional de 1999; não localizado em repositório aberto"
+  },
+  {
+   "obra": "Freire 1968 — Manuscritos da Pedagogia do Oprimido",
+   "motivo": "manuscrito; regime de leitura humana ou arquivo do Instituto Paulo Freire"
+  },
+  {
+   "obra": "Nair — Agroforestry Systems",
+   "motivo": "verbete/livro sob direitos; regime de leitura humana"
+  },
+  {
+   "obra": "Polanyi 1944 — A grande transformação",
+   "motivo": "obra sob direitos em tradução; exemplar físico é o regime correto"
+  },
+  {
+   "obra": "Pessoa 1997 — A revanche camponesa",
+   "motivo": "binário JÁ existe em _privado/fontes-academicas/1997-pessoa-revanche-camponesa/original.pdf (380 p. de imagem); falta OCR, não falta obra"
+  },
+  {
+   "obra": "Pontes Pereira 2019 — Mutirão de práticas agroecológicas",
+   "motivo": "sem identificador na ficha; tese/dissertação, rota de repositório não localizada nesta rodada"
+  },
+  {
+   "obra": "RECA/UFRRJ — Indicadores edáficos",
+   "motivo": "documento institucional de projeto; não localizado em repositório aberto"
+  },
+  {
+   "obra": "Telles 2018 — Economia invisível das agricultoras",
+   "motivo": "sem identificador na ficha; rota não localizada nesta rodada"
+  }
+ ],
+ "contagem": {
+  "fichas_de_obra_sem_binario": 14,
+  "obtidos_nesta_rodada": 4,
+  "ja_existia_sem_OCR": 1,
+  "nao_obtidos": 9
+ }
+}
