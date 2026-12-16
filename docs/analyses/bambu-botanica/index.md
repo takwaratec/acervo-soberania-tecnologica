@@ -10,8 +10,7 @@ data_revisao: 2026-12-16
 Gaveta da frente `BAMBU-BOTANICA`, aberta por ordem do soberano em 16 de dezembro de 2026: **"frente autorizada
 absorvendo biologia, estendendo a pesquisa para outros artigos sobre estudos do bambu"**.
 
-A gaveta nasce **declarada e vazia**. Gaveta escrita antes do material é dívida; o que esta página fixa é o
-objeto, a fronteira e a primeira pauta.
+A gaveta deixou de ser vazia em 16 de dezembro de 2026: o acervo que fecha esta frente está no estado da arte e na ficha do fóssil abaixo.
 
 ## Objeto
 
@@ -60,3 +59,15 @@ Abertura de 16 de dezembro de 2026, conferida em IPNI e em Plants of the World O
 - A absorção de `docs/analyses/bambu-biologia/**` depende de emenda no write_scope da `BAMBU-SCIENCE`, que hoje
   declara o caminho sem gaveta em disco. Pedir o mesmo caminho dá FAIL A9.2 (medido).
 - Nenhuma fonte nova foi adquirida, nenhuma ficha nova foi escrita. Frente aberta não é frente em execução.
+
+
+## Documentos da gaveta
+
+- `estado-da-arte.md` — o bambu como planta e como nome: lugar em Poaceae, contagem de gêneros e espécies por fonte, origem e registro fóssil, usos, nomes nas línguas, os estudiosos do bambu, e o que falta.
+- `srivastava-2019-bambu-fossil-oligoceno.md` — ficha do fóssil do Oligoceno tardio do Assam, o registro mais antigo de bambu da Ásia, com limite declarado (resumo, não texto integral).
+
+## O que fecha e o que fica como encomenda de dado
+
+Fecha em fonte conferida: a posição do bambu em Poaceae (Soreng et al. 2022), a contagem de gêneros e espécies por fonte, os fósseis da Índia e da China, os usos por blocos, os nomes da rota Portugal-Malásia-Índia e os 34 nomes tupi, e os estudiosos.
+
+Fica como ENCOMENDA DE DADO: o texto integral de Srivastava et al. (2019) e de Bhatia et al. (2025), os textos originais de Kunth (1822) e Humboldt e Bonpland (1806), e um inventário de nomes populares em línguas africanas e ameríndias.
