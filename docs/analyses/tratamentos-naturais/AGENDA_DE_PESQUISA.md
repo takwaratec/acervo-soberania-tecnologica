@@ -107,7 +107,9 @@ fonte (VERIFICADO, PISTA, INCONCLUSIVO) e as correções que ela exigiu nesta ag
 3. **Vapor saturado:** estudado como tratamento térmico em bambu (140–180 °C, 10–30 min; Li et al. 2020; revisão
    Zhang et al. 2026); não apareceu aditivo transportado pelo vapor saturado. Há impregnação líquida seguida de
    vapor/cura (Sommerauer et al. 2019) — outro arranjo.
-4. **Fermit:** busca **inconclusiva**; só a Fermit alemã de vedação de rosca. Falta fornecedor/bula do produto.
+4. **Fermit é Freemite:** produto de Bali (Thierry Cayot/Asali Bali; Alam Senang, hoje Pesthama), com borax,
+   neem, pimenta, cânfora e outros extratos; as fontes descrevem 4 itens + 12 extratos (não "sete ervas"), sem
+   bula conferida; na Tailândia não apareceu. Ver o D1.
 5. **Catalisador Imperveg/Tiago:** **inconclusivo**; nenhuma publicação, patente ou laudo achado. A UFSCar que
    aparece (Assis 2025) é rota com isocianato modificado; o NIPU (Sommerauer et al. 2025) é outra rota.
 6. **Caule da banana:** há extração de polifenóis e uso como curtente (2,6% de tanino no xarope do caule); não

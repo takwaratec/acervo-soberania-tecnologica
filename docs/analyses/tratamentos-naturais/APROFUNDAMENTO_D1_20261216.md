@@ -44,14 +44,29 @@ Ramos: 1 eco-friendly · 2 Fermit · 3 tanino · 4 vapor saturado · 5 catalisad
   para pragas). Não é ensaio comparativo de preservativos. **INBAR não apareceu como grupo experimental** nos
   estudos achados; é rede internacional, não grupo de bancada.
 
-## 2. Fermit
+## 2. Freemite — o produto que o autor chamou de "Fermit"
 
-- **INCONCLUSIVO.** Buscas por "Fermit" (com bamboo/bambu, fornecedor, país) e variações **não localizaram bula,
-  fabricante, registro nem ensaio** de um produto de tratamento de bambu. A busca só encontra a **Fermit alemã**
-  (fermit.de), que é **vedação de rosca** (massa de vedação), não preservativo de bambu. Uma receita de nove
-  ingredientes vegetais registrada em Kerala (relatório KFRI) **não tem ligação documentada** com o nome Fermit.
-- **Falta:** fornecedor, embalagem ou país do produto (o autor o viu em contexto asiático); "sete ervas" segue
-  **não confirmado**. Com um destes dados a busca pode continuar.
+**O nome é Freemite.** Produto indonésio de Bali, criado por Thierry Cayot (Asali Bali) e fabricado pela
+Alam Senang (Gianyar, Bali; hoje Pesthama, https://pesthama.com/en/about-us), para tratamento de bambu, madeira e
+cupim. Páginas do produto: http://www.freemite.com ; relato de uso e oficina: Bello Bamboo, 2015,
+https://bellobamboo.com/bamboo-facts-news/best-bamboo-treatment-for-long-lasting-results e Life with Bamboo,
+26/01/2015, https://lifewithbamboo.wordpress.com/2015/01/26/treating-bamboo/ — **VERIFICADO (fontes secundárias).**
+
+- **Composição, como relatada (não é bula):** "borax, neem, chilli, camphor and 12 other plant extracts" (Bello
+  Bamboo, 2015) e "neem oil, salt, chili, plant extracts" (ArchiExpo e-Magazine,
+  http://emag.archiexpo.com/article-long/rethinking-bamboo-construction-material). Isto é, **não são "sete
+  ervas"** nas fontes achadas: são 4 itens + 12 extratos (16) em uma descrição, e óleo de neem com sal e pimenta em
+  outra. Bula/MSDS oficial não conferida.
+- **Histórico do fabricante:** a Pesthama (antes C.V. Alam Senang, 2008) diz que nasceu para tratar o bambu da
+  Asali Bali: os primeiros ensaios com borax/ácido bórico funcionavam, mas o aquecimento e o descarte
+  preocupavam; optaram pelo óleo de neem como componente-chave.
+- **Limites e dúvidas:** uso relatado em 2014–2015: mergulho em tanque, ~24 h por lote; caro; a solução dura 1 mês;
+  o teor de pimenta arde na pele e nos olhos (alerta de segurança do relato australiano); o teste da Universidade
+  de Tecnologia de Sydney era esperado e não foi encontrado publicado; não há artigo revisado por pares nem ficha
+  técnica conferida.
+- **Tailândia:** não apareceu página em tailandês com "Freemite" ou "Fermit" para bambu (a busca traz a Fermit
+  alemã de vedação de rosca e tratamentos tailandeses de bórax/vácuo). Se o autor viu o mesmo produto na Tailândia,
+  falta o distribuidor/embalagem para confirmar.
 
 ## 3. Tanino
 
@@ -140,11 +155,12 @@ Ramos: 1 eco-friendly · 2 Fermit · 3 tanino · 4 vapor saturado · 5 catalisad
   seguida de vapor/cura (Sommerauer 2019), que precisam ser distinguidos da tese (aditivo transportado pelo vapor).
 - "caule da banana, pouco utilizado": há extração de polifenóis e uso curtente (2,6% de tanino no xarope do
   caule); falta o uso como preservante de bambu.
-- Fermit e o "sem isocianato" da Imperveg: **continuam inconclusivos**; pedir ao autor fornecedor/embalagem do
-  Fermit e documento técnico do catalisador.
+- Freemite: identificado (Bali, Thierry Cayot/Asali Bali, Alam Senang/Pesthama), mas a composição é de fonte
+  secundária e o "sete ervas" não se confirma; Tailândia sem resultado. Documento técnico do catalisador da Imperveg
+  segue sem resultado.
 
 ## O que continua sem resposta
 
-Identidade do Fermit e das "sete ervas"; doses, espécies e fungos dos ensaios indianos (ler os primários);
+Bula/MSDS do Freemite e a confirmação na Tailândia; doses, espécies e fungos dos ensaios indianos (ler os primários);
 publicação/patente/laudo do catalisador da Imperveg e o que a UFSCar publicou com Tiago; estudos de aditivo
 transportado por vapor saturado (inclusive em base paga/patentes); tanino de caule de banana como preservante.
