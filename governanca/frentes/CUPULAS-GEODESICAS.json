@@ -66,7 +66,8 @@
    "comando": "git ls-tree -r --name-only origin/r4-claims -- queue | grep -c CUPULAS-GEODESICAS-AUDITORIA-20261205",
    "saida": "1",
    "leitura": "um item na fila: contrato admitido como proposta em execucao"
-  }
+  },
+  "o_que_falta_20261216": "a frente esta ABERTA e produz; a custodia de binarios foi feita (25 objetos). O claim CAS como passo pendente nao e leitura de 16/12/2026."
  },
  "heranca": {
   "pacote": "DOM-HAB-R1",
@@ -122,8 +123,49 @@
    "por": "REGENCIA_MTCC_R4",
    "o_que": "contrato admitido na fila do ledger. A frente sobe de EM_SEMENTE para ABERTA, como faria o r4_runner submit no primeiro contrato valido — era o passo que faltava",
    "o_que_NAO_muda": "estado segue EM_SEMENTE: admissao nao promove. Os estados canonicos estao em GOVERNANCA_DOC; 'CONTRATO_SUBMETIDO' nao e um deles e eu nao invento estado novo"
+  },
+  {
+   "em": "2026-12-16",
+   "por": "REGENCIA_MTCC_R4",
+   "o_que": "medicao_20261216 e nota_20261216 acrescentadas; o texto de 06/12 que dizia 'estado segue EM_SEMENTE' fica como registro daquele dia — estado atual e ABERTA",
+   "o_que_NAO_muda": "nada do que estava escrito e apagado"
   }
  ],
  "promovida_em": "2026-12-06T09:55:00Z",
- "promovida_por_task": "CUPULAS-GEODESICAS-AUDITORIA-20261205-R1"
+ "promovida_por_task": "CUPULAS-GEODESICAS-AUDITORIA-20261205-R1",
+ "medicao_20261216": {
+  "em": "2026-12-16",
+  "por": "REGENCIA_MTCC_R4, a pedido da frente CUPULAS-GEODESICAS (PR 333)",
+  "ref_medido": "3103fcef (main do acervo, 16/12/2026)",
+  "gaveta": {
+   "arquivos": 159,
+   "fichas": 20,
+   "homologadas_documentalmente": 17,
+   "em_revisao_documental": 3
+  },
+  "unidades": {
+   "fontes": 34,
+   "unidades_semanticas": 167,
+   "pass": 162,
+   "revisar": 5,
+   "fail": 0
+  },
+  "cobertura": {
+   "obras": 34,
+   "ocorrencias": 134,
+   "com_arquivo_de_unidades": 134
+  },
+  "custodia": {
+   "objetos": 25,
+   "ponteiro": "PONTEIRO_CUSTODIA_FONTES_20261206.json",
+   "lotes": 4
+  },
+  "citacoes": {
+   "rotulos": 37,
+   "nota": "era 38; o rotulo orfao RESCK, 2025 foi removido pela frente (slug extinto em 07/12/2026)"
+  },
+  "correcoes_da_frente": "PR 333 (draft): 21 resumos internos de unidade regerados (--check PASS), COMO_LER e README na v2 com numeros medidos, ponteiro antigo com SUCEDIDO_POR, recorte-do-eixo com atualizacao_20261216",
+  "o_que_esta_errado_no_espelho_e_foi_corrigido_aqui": "medicao_20261202 dizia 13 fichas / 71 unidades / 71 PASS / 12 homologadas; a nota dizia que a custodia da R4 ainda nao tinha sido feita; atualizacao_registros[0] dizia 'estado segue EM_SEMENTE' enquanto estado=ABERTA"
+ },
+ "nota_20261216": "A custodia de binarios da R4 foi feita depois da abertura: 25 objetos distintos em 4 lotes (PONTEIRO_CUSTODIA_FONTES_20261206.json), medido em 16/12/2026. O texto da 'nota' de 2026-11-28 fica como estava: era o estado daquele dia."
 }
