@@ -47,9 +47,6 @@
    "motivo": "gaveta declarada no write_scope; o corpus efetivamente custodiado e medido roda a roda e esta listado em corpus_custodiado_nesta_abertura, nao no caminho"
   }
  ],
- "espelho_de": "Laboratorio-Editorial@r4-claims:frentes_abertas",
- "custodia_fora_do_escopo": {
-  "caminho": "_privado/fontes-documentais/reforma-agraria**",
-  "motivo": "custodia de binario nao concede escrita no registro vivo; o binario mora em _privado/fontes-documentais e no Drive, e a ficha em docs/analyses declara o sha256 dele"
- }
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "admitida_por": "HERMES (comando da frente, por ordem do soberano de 2026-12-06)"
 }

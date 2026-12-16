@@ -56,9 +56,6 @@
   "fundiario": "PARCIAL",
   "indigena_urbano": "LACUNA"
  },
- "espelho_de": "Laboratorio-Editorial@r4-claims:frentes_abertas",
- "custodia_fora_do_escopo": {
-  "caminho": "_privado/fontes-documentais/povos-indigenas**",
-  "motivo": "custodia de binario nao concede escrita no registro vivo; o binario mora em _privado/fontes-documentais e no Drive, e a ficha em docs/analyses declara o sha256 dele"
- }
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "admitida_por": "HERMES (comando da frente, por ordem do soberano de 2026-12-06)"
 }

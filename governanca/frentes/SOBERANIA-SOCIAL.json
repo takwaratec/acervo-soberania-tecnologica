@@ -47,23 +47,24 @@
   "docs/analyses/pu-vegetal",
   "docs/analyses/boro"
  ],
- "historico_write_scope": [
+ "emendas": [
   {
-   "em": "2026-12-08T00:00:00Z",
-   "por": "FABIO_SOBERANO",
-   "escopo_anterior": [
+   "emenda": "SOBERANIA-SOCIAL absorve docs/analyses/fundamentos/** e registros/auditoria_teco/** (ato do soberano, 2026-12-17)",
+   "antes": [
     "docs/analyses/soberania-social",
     "_privado/governanca-operacional/extracoes/soberania-social"
    ],
-   "escopo_novo": [
+   "depois": [
     "docs/analyses/soberania-social",
     "_privado/governanca-operacional/extracoes/soberania-social",
     "docs/analyses/fundamentos/**",
     "registros/auditoria_teco/**"
    ],
-   "motivo": "A ficha do Freire publicado (Pedagogia do oprimido) pertence a gaveta fundamentos, e os pareceres da auditoria da peca de leitura sao registro do ato, nao conteudo do eixo. Ambos foram escritos por esta frente.",
-   "autorizacao": "ordem do soberano de 2026-12-08 para custodiar Freire publicado e registrar a auditoria",
-   "medicao": "pendente de rodar check_escopo_do_diff depois da emenda"
+   "autorizada_por": "FABIO_SOBERANO",
+   "data": "2026-12-17",
+   "motivo": "A frente SOBERANIA-SOCIAL custodia o Freire publicado (ficha em docs/analyses/fundamentos) e mantem os pareceres da auditoria em registros/auditoria_teco; sem a emenda o gate A9 dava NAO_MEDIDO porque o espelho era ampliado sem emenda no ledger.",
+   "ato": "Sim, vamos fazer a emenda e a soberania social absorve fundamentos. Prossiga.",
+   "nao_autoriza": "nada alem dos caminhos declarados; docs/analyses/fundamentos/* pertence a gaveta fundamentos que passa a ser absorvida por esta frente; mkdocs.yml segue de EDITORIAL."
   }
  ]
 }

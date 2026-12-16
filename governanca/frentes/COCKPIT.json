@@ -1,0 +1,23 @@
+{
+ "front": "COCKPIT",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/painel-do-dia/**"
+ ],
+ "nome_humano": "Cockpit — painel do dia e retrato de operação",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-10T00:00:00Z",
+ "topico": "Frente do Cockpit: o painel do dia publicado em docs/painel-do-dia/ e o retrato de operação que o alimenta. Ordem do soberano em 2026-12-10: 'a dona da frente é você' — o dono é FABIO_SOBERANO, o executor é o agente que opera o Cockpit.",
+ "estado": "ABERTA",
+ "criterio_terminal": [
+  "o painel do dia em docs/painel-do-dia/index.html é gerado pelo regulador das 7h e republicado com sucesso",
+  "a página responde 200 sem sessão e o carimbo do retrato publicado é igual ao do retrato gerado",
+  "o gate scripts/check_escopo_do_diff.py mede o diff da publicação como DENTRO do escopo (antes, media 1 arquivo FORA e recusava)",
+  "todo botão de aba do painel tem painel correspondente, na mesma ordem (18 de 18), medido no HTML gerado"
+ ],
+ "origem": "DECISAO_DO_SOBERANO",
+ "nao_e_map": true,
+ "aviso": "escopo só no painel publicado; o gerador vive no repositório do Laboratório Editorial (_privado por política) e não entra neste escopo. Qualquer outro caminho do acervo reprova no A9.",
+ "nota": "Aberta por ordem do soberano em 2026-12-10. POR QUE: a publicação do painel das 7h falhava de dois jeitos medidos hoje — (a) mkdocs ausente no venv do cron, (b) depois de instalado, o gate de escopo recusava docs/painel-do-dia/index.html como FORA, porque nenhuma frente declarava o caminho. O artefato está na main do acervo desde antes (docs/painel-do-dia/index.html, entrada no nav do mkdocs.yml) sem frente dona. Agora tem.",
+ "criterio_declarado_em": "90c94527"
+}

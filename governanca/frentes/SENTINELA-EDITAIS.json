@@ -1,0 +1,15 @@
+{
+ "front": "SENTINELA-EDITAIS",
+ "repo": "takwaratec/TakwaraTec-Laboratorio-Editorial",
+ "write_scope": [
+  "ops/command-center/sentinela/**"
+ ],
+ "nome_humano": "Sentinela de Editais — captação, custódia normativa e assessoria a OSCs",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-10T10:39:25Z",
+ "topico": "Edital / Sentinela",
+ "nota": "Frente aberta por decisão do soberano em 2026-12-10 (topico Telegram Edital/Sentinela). Escopo: varredura de editais, decupagem C1..C10, custódia normativa (leis/decretos/portarias citados em cada edital), grade de editais recorrentes com proxima_edicao_estimada, e material publico de orientacao por nicho. NAO executa captacao em volume nem assinatura de proposta. A Ecolaborativa atua como consultoria PRIVADA paga pela OSC (decisao do soberano 2026-12-10), nunca como executora remunerada da mesma parceria: o teto legal de 5%/R$50.000 (Dec. 8.726 art. 39 V) vale so para despesa DENTRO da parceria publica.",
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas"
+}

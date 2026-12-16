@@ -1,0 +1,46 @@
+{
+ "front": "MTCC-MEMORIA-AUTORAL",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/visao-do-autor/**",
+  "_privado/governanca-operacional/memoria-autoral/**"
+ ],
+ "nome_humano": "MTCC — Memória da Pesquisa Empírica Autoral (Universo Takwara)",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-05T12:25:41Z",
+ "topico": "telegram-36938",
+ "nota": "Custodia e reconciliacao da trajetoria de pesquisa empirica autoral (2010-2026) para uso editorial das gavetas. Natureza: documental/transversal. Entrega inventario reconciliado, matriz transversal (documento x experiencia x fonte x hipotese x gaveta) e sintese documental; NAO produz artigo, NAO cria motor novo nem gaveta nova, NAO publica. Home da gaveta e docs/analyses/visao-do-autor (mapa MTCC: Curadoria e Custodia); a matriz do eixo bambu e reaproveitada como estrutura, sem editar caminho de BAMBU-SCIENCE/BAMBU-BAMBUSC. Comentarios de terceiros, dados pessoais e dados territoriais sensiveis ficam em custodia privada. ID distinto do literal MTCC porque frentes_abertas/MTCC.json ja ocupa esse ID com escopo de ledger (task-results/MTCC), divergente do mapa.",
+ "estado": "ABERTA",
+ "criterio_terminal": [
+  "tres instrumentos entregues, preferencialmente por atualizacao do que ja existe, sem relatorio intermediario redundante: (1) inventario reconciliado do corpus autoral com custodia, (2) matriz transversal documento x experiencia x fonte x hipotese x gaveta, (3) sintese documental da trajetoria com orientacao de aproveitamento editorial",
+  "reaproveitamento declarado antes de extracao nova: cada ficha, transcricao, inventario e matriz pre-existentes aparece citado com caminho, e o que foi reaproveitado sem refazer e distinguido do que foi recuperado agora; fonte nao localizada e NAO_OBTIDO, e fontes de acesso bloqueado sao NAO_VERIFICAVEL, nenhum dos dois e PASS",
+  "classificacao epistemica por unidade documental (registro historico, documento institucional, experiencia empirica autoral, prototipo, resultado experimental, pesquisa academica colaborativa, sintese curatorial, hipotese autoral, memorial tecnologico, advocacy), com o que o documento PERMITE e o que NAO PERMITE afirmar separados em campos distintos",
+  "contradicoes listadas como achados datados com as duas fontes citadas lado a lado (coordenacao institucional, datas e filiacoes, executado versus apresentado, merito versus financiamento, prototipo versus sistema validado, publicacao defensiva versus patente, resultado de terceiro versus contribuicao propria), preservando a versao historica em vez de apaga-la",
+  "limites de acesso e de verificacao declarados de forma nomeada: repositorio ou fonte que o executor nao conseguiu abrir, com o comando tentado; nenhuma conclusao afirmada sobre material nao lido",
+  "divulgacao: nenhum documento integral de terceiro, dado pessoal, informacao territorial sensivel ou imagem protegida na camada publica; a camada publica contem referencia, ficha, sintese propria e relacao autorizada, e o material restrito fica em custodia privada com o motivo declarado",
+  "nada e publicado, submetido ou promovido a homologacao por este contrato: a entrega e base factual e limites de utilizacao, e o que exige juizo autoral vai marcado como PENDENTE_DO_AUTOR em vez de concluido pelo executor"
+ ],
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "correcao_20261205": {
+  "data": "2026-12-05",
+  "por": "HERMES_OPENCODE",
+  "motivo": "Auditoria CODEX_LUNA_MEDIUM (rodada 3, Q1): a 'nota' desta entrada descrevia o escopo do registro literal MTCC de forma incompleta — citava task-results/MTCC/** e omitia ops/command-center/metodo/**, e nao declarava o escopo que o MAPA_DE_FRENTES_R4.json atribui ao mesmo ID. Correcao de completude factual; nada do que foi declarado e apagado.",
+  "nota_original_preservada": true,
+  "escopo_do_registro_MTCC_em_frentes_abertas": [
+   "ops/command-center/task-results/MTCC/**",
+   "ops/command-center/metodo/**"
+  ],
+  "repo_do_registro_MTCC_em_frentes_abertas": "takwaratec/TakwaraTec-Laboratorio-Editorial",
+  "escopo_do_MTCC_no_MAPA_DE_FRENTES_R4": [
+   "acervo/**",
+   "_privado/**"
+  ],
+  "repo_do_MTCC_no_MAPA_DE_FRENTES_R4": "takwaratec/acervo-soberania-tecnologica",
+  "o_que_nao_muda": "o ID, o repo, o write_scope e a nota desta frente permanecem como foram abertos; a correcao so acrescenta o dado que faltava e nao reativa a frente (nao ha mudanca de escopo)",
+  "achado_de_motor_relacionado": "ops/command-center/transicao-r4/ACHADO_DE_MOTOR_OVERLAP_E_LISTAGEM_20261205.md"
+ },
+ "promovida_em": "2026-12-05T14:13:44Z",
+ "promovida_por_task": "R4-MTCC-MEMORIA-AUTORAL-DIAGNOSTICO-20261205-R1"
+}

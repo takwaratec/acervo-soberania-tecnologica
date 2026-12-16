@@ -1,0 +1,46 @@
+{
+ "front": "REVISAO-CADERNOS",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/visao-do-autor/**",
+  "docs/governanca/**",
+  "_privado/governanca-operacional/revisao-cadernos/**"
+ ],
+ "nome_humano": "Revisão editorial dos sete Cadernos — conformidade com a régua R4 e nova versão com DOI Zenodo",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-10T23:59:00Z",
+ "topico": "telegram-36938",
+ "origem": "TOPICO_ABERTO_PELO_SOBERANO",
+ "estado": "AGUARDANDO_PRE_CONDICAO",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "nota": "Revisar os sete Cadernos de Revisao Ecologica e Soberania Tecnologica (caderno-01 a caderno-07, e as versoes EN) para conformidade com a regua R4 implantada depois que foram escritos, e produzir nova versao com DOI Zenodo. NAO produz texto novo de pesquisa, NAO abre gaveta, NAO edita gaveta de outra frente. E frente de segunda ordem: revisa a producao publicada, nao a pesquisa que a originou.",
+ "pre_condicao": {
+  "descricao": "a frente NAO esta ativa. So passa a ATIVA quando o corpus das frentes que trabalham na atualizacao do Release 2 estiver homologado",
+  "depende_de": [
+   "homologacao das frentes do corpus do Release 2 (decisao do soberano, ato de regencia)",
+   "resultado desta frente-prototipo MTCC-MEMORIA-AUTORAL: o fichamento 06-fichamento-caderno-04-20261210.md e o modelo de apontamento por caderno"
+  ],
+  "declarada_em": "2026-12-10",
+  "declarada_por": "FABIO_SOBERANO",
+  "consequencia_enquanto_nao_ativa": "nenhuma escrita em caderno publicado; nenhuma nova versao; nenhum DOI. O corpus publicado segue como esta, com os apontamentos registrados e nao executados"
+ },
+ "insumo_ja_produzido": {
+  "caderno_04": "docs/analyses/visao-do-autor/memoria-autoral/06-fichamento-caderno-04-20261210.md",
+  "o_que_ele_entrega": "mede o caderno contra a regua R4, separa o que ele ja cumpre (precedente, nao invencao da frente) do que nao cumpre, e lista os apontamentos que exigem decisao do autor",
+  "o_que_ele_nao_entrega": "correcao do caderno — nenhum caderno e editado por esta frente-prototipo"
+ },
+ "criterio_terminal": [
+  "os sete cadernos e suas versoes EN fichados contra a regua R4, no formato do 06-fichamento-caderno-04: o que cumpre, o que nao cumpre, e o que exige decisao do autor",
+  "cada apontamento executado ou recusado por decisao nomeada do autor, nunca em silencio",
+  "front matter de todos conforme a regua vigente (sem estado legado publicado-no-zenodo), com data de consulta por norma onde o texto cita norma",
+  "nova versao publicada em Zenodo com DOI, derivada do texto corrigido e nao do texto antigo",
+  "as versoes EN e PT nao divergem entre si no que afirmam: divergencia entre idiomas e defeito, nao variante editorial",
+  "nada e homologado nem republicado por esta frente sem decisao do autor: a entrega e versao pronta para publicacao, nao publicacao feita"
+ ],
+ "pendencia_declarada": [
+  "as sete pecas estao publicadas no Zenodo com DOI; qualquer correcao exige nova versao e novo DOI, e o DOI antigo continua verdadeiro para o texto antigo",
+  "o caderno-04 carrega no front matter a decisao P-01 de 01/08/2026, revogada pelo autor em 10/12/2026 — unico erro factual causado pelo tempo ja identificado",
+  "o fichamento do caderno-04 e o prototipo; os outros seis ainda nao foram fichados, e nao se sabe quais carregam o mesmo tipo de problema"
+ ]
+}

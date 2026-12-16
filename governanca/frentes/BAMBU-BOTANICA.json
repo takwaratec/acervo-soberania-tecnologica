@@ -1,0 +1,18 @@
+{
+ "front": "BAMBU-BOTANICA",
+ "repo": "takwaratec/acervo-soberania-tecnologica",
+ "write_scope": [
+  "docs/analyses/bambu-botanica/**",
+  "docs/analyses/bambu-biologia/**"
+ ],
+ "nome_humano": "Bambu botânica — a planta, o nome e quem os descreveu",
+ "aberta_por": "FABIO_SOBERANO",
+ "aberta_em": "2026-12-16T00:00:00Z",
+ "topico": "Botanica do bambu: autoria de nomes (Kunth 1822 Guadua angustifolia; Humboldt e Bonpland 1806; Londoño), taxonomia e descricao de generos e especies, distribuicao, floracao e ciclo, e os estudiosos do bambu.",
+ "nota": "Aberta por ato do soberano de 2026-12-16 (thread 31542): 'Frente autorizada absorvendo biologia, estendendo a pesquisa para outros artigos sobre estudos do bambu'. Absorve docs/analyses/bambu-biologia/**, que estava no write_scope da BAMBU-SCIENCE sem diretorio em disco — emenda da mesma data no registro dela. A gaveta docs/analyses/bambu-botanica nasce no PR 316 com index.md declarado e vazio (pauta de aquisicao de 6 itens).",
+ "origem": "ATO_DO_SOBERANO_20261216_FRENTE_BAMBU-BOTANICA",
+ "nao_e_map": true,
+ "aviso": "frente aberta em runtime; o MAPA_DE_FRENTES_R4 permanece o catalogo das herdadas",
+ "estado": "ABERTA",
+ "pendencia_declarada": "docs/analyses/bambu-botanica/ nasce com o merge do PR 316; docs/analyses/bambu-biologia/ ainda nao existe em disco."
+}
