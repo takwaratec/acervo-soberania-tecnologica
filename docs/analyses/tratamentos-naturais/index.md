@@ -1,0 +1,24 @@
+---
+tipo_documental: indice
+estado_documental: em-revisao-documental
+data_revisao: 2026-12-16
+responsavel_curadoria: Fabio Takwara
+---
+
+# Tratamentos naturais do bambu
+
+Gaveta da frente `TRATAMENTOS-NATURAIS` (aberta por ato do soberano de 16/12/2026). Reúne a pesquisa de
+preservação **sem biocida de risco** e a agenda que dela sai. Complementar à gaveta
+[bambu-tratamento](../bambu-tratamento/index.md) (que mede o que o mercado usa e o risco) e à
+[bambu-tratamento-sustentavel](../bambu-tratamento-sustentavel/README.md) (pirolenhoso, vinagre pirolisado, bi-óleo).
+
+## Documentos
+
+- [Abertura da gaveta — 16/12/2026](ABERTURA_DE_GAVETA_20261216.md): o pedido do autor, os cinco ramos
+  (eco-friendly e Índia; Fermit; tanino e forno a vapor saturado; catalisadores vegetais e PU vegetal) e o
+  que não pode ser afirmado sem fonte.
+- [Agenda de pesquisa](AGENDA_DE_PESQUISA.md): as perguntas convertidas em busca.
+
+## Estado
+
+`em-revisao-documental`. Nada homologado; nada é achado até a busca.
