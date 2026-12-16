@@ -114,7 +114,16 @@ A lacuna correspondente é a **L5** do [mapa de lacunas](mapa-de-lacunas.md); a 
 
 ---
 
-## 4. Limites Documentais e Diretrizes de Leitura
+## 4. Reprocessamento R4 do corpus herdado
+
+O corpus foi herdado da R1 e está em reprocessamento pela R4. O inventário verificado e a fila estão no mapa:
+
+- [Mapa de reprocessamento — 16/12/2026](MAPA_DE_REPROCESSAMENTO_PU_VEGETAL_20261216.md) — 42 arquivos `.md` (41 herdados + 1 tese), 36 fichas com PDF custodiado localmente (36 de 36), 1.981 páginas medidas; 21 fichas sem âncora de página, 0 de 36 com claims, 2 fichas homologadas sem claims, 1 PDF com padding e hash divergente; custódia no Drive pendente.
+- [Recorte medido (lista, não número)](RECORTE_PU_VEGETAL_R1.json) — um item por arquivo, com `sha256`, `bytes`, `tipo_documental`, `estado_documental` e o PDF custodiado correspondente.
+
+---
+
+## 5. Limites Documentais e Diretrizes de Leitura
 
 - **Valores de Fichas Comerciais:** constituem declarações do fabricante enquanto desprovidos de laudo pericial ou ensaio normatizado identificado;
 - **Certificado UL 94:** refere-se exclusivamente à amostra isolada LCP100267 e não se estende a compósitos ou derivados estruturais;
