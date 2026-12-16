@@ -11,6 +11,8 @@ versao: 1
 data_revisao: 2026-12-16
 ---
 
+FRENTE=BAMBU-EXOTICO-NATIVO
+
 # Bambu exótico e nativo — pacote da auditoria externa (Sol), rodada R1
 
 PR de encaminhamento ao Sol. O texto está na PR 326; o que esta PR publica é o pacote que o auditor
