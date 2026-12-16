@@ -14,12 +14,14 @@ preservação **sem biocida de risco** e a agenda que dela sai. Complementar à 
 
 ## Documentos
 
-- [Abertura da gaveta — 16/12/2026](ABERTURA_DE_GAVETA_20261216.md): o pedido do autor, os cinco ramos
-  (eco-friendly e Índia; Fermit; tanino e forno a vapor saturado; catalisadores vegetais e PU vegetal) e o
-  que não pode ser afirmado sem fonte.
+- [Abertura da gaveta — 16/12/2026](ABERTURA_DE_GAVETA_20261216.md): o pedido do autor, os ramos
+  (eco-friendly e Índia; Freemite; tanino e forno a vapor saturado; pirolenhoso; catalisadores vegetais e PU
+  vegetal) e o que não pode ser afirmado sem fonte.
 - [Agenda de pesquisa](AGENDA_DE_PESQUISA.md): as perguntas convertidas em busca.
 - [Aprofundamento D1 — 16/12/2026](APROFUNDAMENTO_D1_20261216.md): fontes conferidas por ramo, com status
   (VERIFICADO, PISTA, INCONCLUSIVO), correções à agenda e o que segue sem resposta.
+- [Acatamento da auditoria interna N1](ACATAMENTO_TECO_N1_20261216.md): os sete achados, o que foi medido e a
+  correção aplicada.
 
 ## Estado
 

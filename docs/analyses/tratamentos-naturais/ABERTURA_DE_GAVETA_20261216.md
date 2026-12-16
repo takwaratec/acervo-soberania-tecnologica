@@ -22,7 +22,7 @@ responsavel_curadoria: Fabio F. Resck
 A gaveta `bambu-tratamento` mediu o que existe hoje no mercado: o tratamento industrial é, em geral, um
 preservativo de risco (o IPBC e o boro estão no mesmo lugar de origem e de risco). A próxima pergunta é a outra ponta:
 **o que existe para preservar o bambu sem biocida de risco**, o que está sendo pesquisado, o que funciona e o que
-não funciona, e o que ainda nem foi tentado. A agenda do acervo tem três ramos:
+não funciona, e o que ainda nem foi tentado. O pedido do autor abre três ramos (os dois vizinhos — pirolenhoso e enquadramento legal — vêm depois):
 
 1. **Tratamentos eco-friendly** (o que a literatura chama de *eco-friendly*, *green* ou *bamboo preservation*),
    com atenção ao campo indiano, que o autor aponta como forte nesse tipo de pesquisa, e ao produto asiático
@@ -42,6 +42,14 @@ não funciona, e o que ainda nem foi tentado. A agenda do acervo tem três ramos
    existe é a fala do engenheiro. Buscar o que o Tiago publicou e o que o grupo da UFSCar publicou sobre anulação
    do efeito tóxico do isocianato (MDI) e sua reação com a água. Este ramo se liga ao apêndice de poliuretano
    vegetal já existente no acervo (Release 1).
+
+## Dois vizinhos que entram junto
+
+Além dos três ramos do pedido, a agenda inclui dois vizinhos, já no mesmo lugar: o **pirolenhoso** (o banho já
+estudado na gaveta `bambu-tratamento-sustentavel`; a pergunta aqui é se existe vapor de pirolenhoso) e o
+**enquadramento legal** (o preservativo de **madeira** é agrotóxico pela Lei 7.802/1989 e o ácido bórico está listado
+na IN ANVISA 103/2021 como preservativo de madeira; a extensão ao bambu é leitura deste texto; ver agenda, item 6,
+e o D1, item 7).
 
 ## O que abrir nesta gaveta
 

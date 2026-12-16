@@ -3,7 +3,7 @@ schema: ACERVO_AGENDA_R1
 tipo_documental: instrumento-de-pesquisa
 estado_documental: em-revisao-documental
 homologacao_automatica: false
-titulo: "Agenda de pesquisa — tratamentos naturais do bambu: cinco ramos, o que existe, o que falta, o que não pode ser afirmado"
+titulo: "Agenda de pesquisa — tratamentos naturais do bambu: cinco ramos e dois vizinhos, o que existe, o que falta, o que não pode ser afirmado"
 frente: TRATAMENTOS-NATURAIS
 gaveta: tratamentos-naturais
 responsavel_curadoria: Fabio F. Resck
@@ -114,12 +114,18 @@ fonte (VERIFICADO, PISTA, INCONCLUSIVO) e as correções que ela exigiu nesta ag
    aparece (Assis 2025) é rota com isocianato modificado; o NIPU (Sommerauer et al. 2025) é outra rota.
 6. **Caule da banana:** há extração de polifenóis e uso como curtente (2,6% de tanino no xarope do caule); não
    achamos uso como preservante de bambu.
+7. **Pirolenhoso (vizinho, agenda item 4):** esta rodada **não pesquisou** vapor de pirolenhoso em bambu — o D1
+   não traz resultado nem "não localizado" para esse ponto; fica para a próxima rodada.
+8. **Enquadramento legal e câncer (vizinho, item 6 e D1 item 7):** Lei 7.802/1989; IN ANVISA 103/2021; IARC sem
+   classificação e EPA Grupo E para o boro; o "acima de 40%" **não localizado**.
 
 ## Enquadramento legal e saúde pública
 
-O tratamento preservativo de bambu é **agrotóxico** pela Lei 7.802/1989 (art. 2º, I, "a"), e ácido bórico/bórax
-estão na IN ANVISA 103/2021 como preservativos de madeira. O contexto brasileiro de uso de agrotóxicos e câncer
-se registra com o dado localizado (Unioeste/Harvard) e sem atribuir câncer ao boro (IARC/EPA não o classificam).
+O tratamento preservativo de **madeira** é **agrotóxico** pela Lei 7.802/1989 (art. 2º, I, "a"), e ácido
+bórico/bórax estão na IN ANVISA 103/2021 como preservativos de madeira. A extensão ao **bambu** é leitura deste
+texto, pendente de confirmação jurídica. O contexto brasileiro de uso de agrotóxicos e câncer
+se registra com o dado localizado (Unioeste/Harvard) e sem atribuir câncer ao boro: a IARC não o classificou e a EPA
+atribuiu **Grupo E** (evidência de não carcinogenicidade para humanos) no RED de 2006.
 Ver o item 7 do [Aprofundamento D1](APROFUNDAMENTO_D1_20261216.md).
 
 ## O que esta agenda não propõe

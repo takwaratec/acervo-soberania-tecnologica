@@ -13,11 +13,13 @@ assistencia_documental: "agente de IA, sujeito a revisao humana"
 
 # Aprofundamento D1 — tratamentos naturais do bambu
 
-Rodada de aprofundamento da agenda de 16/12/2026, feita com busca na web. Cada fonte tem **status**: VERIFICADO
+Rodada de aprofundamento da agenda de 16/12/2026, feita com busca na web. Cada fonte dos itens 1 a 6 tem **status**: VERIFICADO
 (abrimos a página/DOI e lemos o resumo), PISTA (vem de resumo ou de revisão, falta ler o primário) ou INCONCLUSIVO
-(busca não achou). **Nada aqui é ficha**: é o mapa de onde procurar; nada homologado.
+(busca não achou). As referências do item 7 e do complemento indiano são de contexto e estão marcadas uma a uma.
+**Nada aqui é ficha**: é o mapa de onde procurar; nada homologado.
 
-Ramos: 1 eco-friendly · 2 Fermit · 3 tanino · 4 vapor saturado · 5 catalisadores · 6 caule da banana · 7 agrotóxico e câncer.
+Ramos: 1 eco-friendly · 2 Freemite (Fermit) · 3 tanino · 4 vapor saturado · 5 catalisadores · 6 caule da banana ·
+7 agrotóxico e câncer (vizinho) · 8 pirolenhoso (vizinho, não pesquisado nesta rodada).
 
 ## 1. Eco-friendly
 
@@ -46,7 +48,9 @@ Ramos: 1 eco-friendly · 2 Fermit · 3 tanino · 4 vapor saturado · 5 catalisad
 
 ## 2. Freemite — o produto que o autor chamou de "Fermit"
 
-**O nome é Freemite.** Produto indonésio de Bali, criado por Thierry Cayot (Asali Bali) e fabricado pela
+**Identificação provável: Freemite.** A correspondência com o produto lembrado como "Fermit" é a leitura destas
+fontes secundárias (**VERIFICADO** como leitura; a identidade do produto é provável, não confirmada por embalagem ou
+distribuidor). Produto indonésio de Bali, criado por Thierry Cayot (Asali Bali) e fabricado pela
 Alam Senang (Gianyar, Bali; hoje Pesthama, https://pesthama.com/en/about-us), para tratamento de bambu, madeira e
 cupim. Páginas do produto: http://www.freemite.com ; relato de uso e oficina: Bello Bamboo, 2015,
 https://bellobamboo.com/bamboo-facts-news/best-bamboo-treatment-for-long-lasting-results e Life with Bamboo,
@@ -144,37 +148,37 @@ https://bellobamboo.com/bamboo-facts-news/best-bamboo-treatment-for-long-lasting
   preservante de bambu ou madeira.
 
 
-## 7. O contexto do Brasil: o tratamento de bambu é agrotóxico pela lei — e o que os dados de câncer dizem
+## 7. O contexto do Brasil: preservativo de madeira é agrotóxico pela lei, e o que os dados de câncer dizem
 
-**Enquadramento legal.** O tratamento preservativo de madeira e bambu é **agrotóxico** para a Lei 7.802/1989:
+**Enquadramento legal.** O tratamento preservativo de **madeira** é **agrotóxico** para a Lei 7.802/1989:
 o art. 2º, I, "a" inclui na definição os produtos "destinados ... na proteção de florestas, nativas ou
 implantadas, e de outros ecossistemas e também de ambientes urbanos, hídricos e industriais, cuja finalidade seja
 alterar a composição da flora ou da fauna". O IEMA/ES o diz textualmente para os preservativos de madeira
 (NTO 01/2023, https://iema.es.gov.br/Media/iema/LICENCIAMENTO/NTO_01-2023_Preserva%C3%A7ao_de_Madeira_14122023.pdf),
-e a **IN ANVISA 103/2021** lista **ácido bórico (A16) e bórax (A16.1)** na relação de ingredientes ativos de
+e a **IN ANVISA 103/2021** — **VERIFICADO (texto legal)** — lista **ácido bórico (A16) e bórax (A16.1)** na relação de ingredientes ativos de
 "agrotóxicos, saneantes desinfestantes e **preservativos de madeira**"
-(https://in.gov.br/en/web/dou/-/instrucao-normativa-in-n-103-de-19-de-outubro-de-2021-353322900). Ou seja: boro no
-bambu, como preservativo, não é "sal mineral natural" fora do regime — está na mesma família regulatória do
-agrotóxico (registro federal, receituário, devolução de embalagem).
+(https://in.gov.br/en/web/dou/-/instrucao-normativa-in-n-103-de-19-de-outubro-de-2021-353322900). A extensão ao **bambu** é leitura deste texto (a lei fala "flora"; a IN e o IEMA falam preservativos de madeira) —
+pendente de confirmação jurídica. O que as fontes dizem textualmente: madeira preservada está no regime de
+agrotóxico (registro federal, rótulo, devolução de embalagem).
 
 **O dado de câncer que o autor pediu para incluir — ainda NÃO localizado.** As buscas abertas de 16/12/2026 por
 "40%" ou "acima de 40%" dos casos de câncer no Brasil relacionados a agrotóxicos não encontraram o estudo recente
 com essa cifra. O que apareceu: (a) a nota da OPAS retomada por SDEB 2022 (v46 n.spe2, 407-425,
-https://scielosp.org/article/sdeb/2022.v46nspe2/407-425/pt): **cerca de 40% de todos os casos de câncer podem
+https://scielosp.org/article/sdeb/2022.v46nspe2/407-425/pt) — **VERIFICADO (resumo)**: **cerca de 40% de todos os casos de câncer podem
 ser evitados** reduzindo fatores de risco (tabaco, álcool, obesidade, alimentação, contaminação) — é "evitáveis
 por prevenção", não "causados por agrotóxico"; (b) Unioeste em andamento (Panis, com Harvard): agricultoras do
 Paraná com risco maior de câncer de mama agressivo (OR bruto 1,58, IC 1,18–2,13; ajustado 1,30, IC 0,87–1,95,
 não significativo; metástase linfonodal ajustada OR 2,19) e incidência local 41% acima da média brasileira
-(ACS ES&T 2024, https://pubs.acs.org/esthag/article/58/24/10470/153760; Sci. Rep. 2025,
-https://www.nature.com/articles/s41598-025-12870-2); (c) 22,8% dos pacientes com câncer em Mato Grosso relataram
-exposição a agrotóxicos (RBEpid 2022, https://scielo.br/j/rbepid/a/Lf3MCqCHnTn69YHbfbQLGTf). **Se o autor tem a
+(ACS ES&T 2024, https://pubs.acs.org/esthag/article/58/24/10470/153760 — **VERIFICADO (resumo)**; Sci. Rep. 2025,
+https://www.nature.com/articles/s41598-025-12870-2) — **VERIFICADO (resumo)**; (c) 22,8% dos pacientes com câncer em Mato Grosso relataram
+exposição a agrotóxicos (RBEpid 2022, https://scielo.br/j/rbepid/a/Lf3MCqCHnTn69YHbfbQLGTf) — **VERIFICADO (resumo)**. **Se o autor tem a
 fonte do "acima de 40%", ela entra como citação; sem ela, a agenda registra que o número não fecha com o que a
 busca aberta devolve.**
 
-**O que o teste do boro não diz.** Boro não está classificado como cancerígeno: a ATSDR diz que DHHS, IARC e EPA
-**não classificaram** o boro quanto à carcinogenicidade humana, com um estudo animal sem evidência
-(https://atsdr.cdc.gov/toxfaqs/TF.asp?id=452&tid=80); a EPA classificou ácido bórico e sais como **Grupo E
-(evidência de não carcinogenicidade para humanos)** no RED de 2006. Ou seja: o dado brasileiro de agrotóxico e
+**O que o teste do boro não diz.** A IARC **não classificou** o boro; a EPA atribuiu ao ácido bórico e seus sais o
+**Grupo E (evidência de não carcinogenicidade para humanos)** no RED de 2006 — ou seja, há classificação da EPA, e
+ela é a de não carcinogênico; a ATSDR registra DHHS e IARC sem classificação, com um estudo animal sem evidência
+(https://atsdr.cdc.gov/toxfaqs/TF.asp?id=452&tid=80) — **VERIFICADO (verbetes)**. Ou seja: o dado brasileiro de agrotóxico e
 câncer é contexto de saúde pública e de volume de uso — **não é prova de que o boro cause câncer**. A frase da agenda
 precisa ser exatamente esta: o tratamento de bambu é agrotóxico pela lei (Lei 7.802/1989; IN 103/2021) e o Brasil
 usa agrotóxico em escala que aparece em estudos de câncer; o boro, especificamente, não tem classificação
@@ -202,6 +206,11 @@ peça); isso reforça o enquadramento legal, e **não** o carcinogênico.
   https://doi.org/10.1007/978-981-19-9327-5_4
 - **IOP (2024)** — Sain et al., revisão de tratamentos para construção (conferência em Jaipur):
   https://doi.org/10.1088/1755-1315/1326/1/012049
+
+## 8. Pirolenhoso — vizinho, não pesquisado nesta rodada
+
+Esta rodada **não pesquisou** se existe vapor de pirolenhoso em bambu (agenda, item 4); o D1 não traz resultado
+nem "não localizado" para esse ponto. Fica nomeado para a próxima rodada.
 
 ## Correções à agenda
 
