@@ -35,6 +35,7 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `cpt-2
 - Contagem de ocorrências não substitui a análise de seção.
 - A página de citação deve ser a página do PDF, não a impressa quando as duas divergirem.
 - No lote, o campo `paginas` de LOTE/CUSTODIA/selos conta a última página **com texto**; onde o PDF tem página final sem texto, a contagem do lote é uma a menos que a do PDF.
+- Identidade com a fonte remota não foi reconferida nesta rodada (`sha_conferido_por_download: false` no lote); este documento **não** tem recibo de custódia no Drive registrado.
 
 ## Registro do motor (MTCC R38)
 
