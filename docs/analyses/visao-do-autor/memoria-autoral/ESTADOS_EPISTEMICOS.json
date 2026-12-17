@@ -677,6 +677,57 @@
     "resultado ou desempenho acústico: o relatório final PIBIT está em disco e não foi lido nesta rodada"
    ],
    "nota": "o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. Grafia conferida na fonte do repositório: Profª. Dra. Ludmila de Araújo Correia (uma única forma em toda a peça; a variante 'Ludmilla' veio de transcrição de áudio e é descartada). A ficha 03 §7 citou este trabalho sem nomear a orientadora."
+  },
+  {
+   "id": "U45",
+   "unidade": "Cartaz da oficina de 28/04 a 1º/05/2018 — FUP/UnB, realização Calangarte (arquivo `01- ABR-18 Oficina FUP.pdf`)",
+   "tipo": "registro_historico",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "2026-12-16 (a partir de documento local; sem hash calculado nesta rodada e fora de contagem anterior)",
+   "permite": [
+    "que houve oficina de cinco dias, de 28/04 a 1º/05/2018, no campus da FUP/UnB, sobre impermeabilização, imunização e colagem com PU vegetal de mamona",
+    "que a realização foi da Calangarte — Ateliê de Artes Livre e Economia Solidária, com apoio da FUP/UnB",
+    "que o programa previa, no último dia, montagem de icosaedro regular de 15 faces e 6 m de diâmetro, com tratamento por fogo, ponteiras metálicas e PU expandível",
+    "que o instrutor é nomeado Fabio Fernandes (Takwara Rapuy), com registro de 'há oito anos' investigando o bambu e de desenvolvimento do primeiro PU vegetal expansível fixador de partes metálicas junto à Imperveg"
+   ],
+   "nao_permite": [
+    "número de alunos: o cartaz não o declara; 'dezenas' vem do depoimento do autor (U46)",
+    "que a oficina seja a mesma ação da proposta SIEX 60015 (U47): datas e objetos distintos",
+    "que a realização tenha sido só da Calangarte: o cartaz traz apoio e convite da Faculdade UnB Planaltina e da Universidade de Brasília, não vínculo de extensão"
+   ],
+   "nota": "Subseção 2.4 do estado da arte. Peça lida nesta rodada (16/12/2026) em documento local: o cartaz; a menção do autor (U46) diz 'campus da UNB', o cartaz localiza na FUP/Planaltina. A peça não tem hash calculado nesta rodada e não entra nas contagens anteriores."
+  },
+  {
+   "id": "U46",
+   "unidade": "Depoimento do autor — 16/12/2026 (áudio transcrito)",
+   "tipo": "experiencia_empirica_autoral",
+   "estado_acesso": "LIDO_INTEGRAL",
+   "registrado_em": "2026-12-16",
+   "permite": [
+    "que o autor declara que a oficina do 1º de maio de 2018 com a Calangarte, na UnB, foi realizada em cinco dias direto, com dezenas de alunos",
+    "que o autor declara que o LaPeCFaS foi contemplado em edital do CFDD que nunca foi liberado, e que há menção do PEAC em frente ligada à CPI das ONGs"
+   ],
+   "nao_permite": [
+    "número exato de alunos, duração constante de peça documental, ou número do PEAC dito de memória",
+    "que a frente da CPI das ONGs tenha sido verificada nesta rodada"
+   ],
+   "nota": "Declaração do autor. Transcrições de áudio são infiéis nas grafias (ex.: 'Calangarte', 'Lapec faz' = LaPeCFaS, 'PEAC 620' = 60224)."
+  },
+  {
+   "id": "U47",
+   "unidade": "Proposta de Ação de Extensão SIEX 60015 — UnB/DEX, 26 a 30/05/2018 (arquivo `02-MAI-18 SIEX-60015.pdf`)",
+   "tipo": "documento_institucional",
+   "estado_acesso": "LIDO_PARCIAL",
+   "registrado_em": "2026-12-16",
+   "permite": [
+    "que existiu proposta de ação de extensão registrada no SIEX/UnB sob o número 60015, com coordenação de Tânia Cristina da Silva Cruz, carga horária de 48h, de 26 a 30/05/2018",
+    "que o título da ação é 'Capacitação básica para manuseio do bambu e criação de uma estrutura arquitetônica icosaedro' e a estimativa é de 75 participantes"
+   ],
+   "nao_permite": [
+    "que a oficina de 28/04 a 1º/05 (U45) seja esta ação — as datas não coincidem",
+    "que o número de 75 seja o público efetivo de qualquer das duas"
+   ],
+   "nota": "Lido parcialmente (primeiras páginas). Ações distintas: U45 (abril-maio, Calangarte/FUP) e U47 (maio, SIEX 60015, coordenação Tânia Cruz)."
   }
  ]
 }

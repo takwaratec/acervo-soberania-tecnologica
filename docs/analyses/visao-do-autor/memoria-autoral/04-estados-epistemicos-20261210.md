@@ -27,15 +27,15 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **16 de 44 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **16 de 47 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
 | Tipo | Unidades |
 |---|---|
-| `registro_historico` | 14 |
-| `documento_institucional` | 16 |
-| `experiencia_empirica_autoral` | 3 |
+| `registro_historico` | 15 |
+| `documento_institucional` | 17 |
+| `experiencia_empirica_autoral` | 4 |
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
 | `pesquisa_academica_colaborativa` | 2 |
@@ -98,8 +98,11 @@ frente: MTCC-MEMORIA-AUTORAL
 | U42 | 'index.md' — índice de visao-do-autor | `sintese_curatorial` | **LIDO_PARCIAL** | NENHUMA das fichas 00–04 |
 | U43 | Declaração do autor de 10/12/2026 — correção das identidades | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | NENHUMA das fichas 00–05 (esta unidade nasce com a declaração) |
 | U44 | PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo … | `pesquisa_academica_colaborativa` | **LIDO_PARCIAL** | 00 §?; 03 §7 (citado sem nome da orientadora) |
+| U45 | Cartaz da oficina de 28/04 a 1º/05/2018 — FUP/UnB, realizaç… | `registro_historico` | **LIDO_INTEGRAL** | 2026-12-16 (a partir de documento local; sem hash calculado nesta rodada e fora de contagem anterior) |
+| U46 | Depoimento do autor — 16/12/2026 (áudio transcrito) | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-16 |
+| U47 | Proposta de Ação de Extensão SIEX 60015 — UnB/DEX, 26 a 30/… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 |
 
-Totais por estado: LIDO_INTEGRAL **16** · LIDO_PARCIAL **12** · NAO_LIDO **4** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **44**.
+Totais por estado: LIDO_INTEGRAL **18** · LIDO_PARCIAL **13** · NAO_LIDO **4** · NAO_OBTIDO **11** · NAO_VERIFICAVEL **1** — soma **47**.
 
 ## 4. Ficha por unidade
 
@@ -521,9 +524,42 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** resultado ou desempenho acústico: o relatório final PIBIT está em disco e não foi lido nesta rodada
 - **Nota:** o relatório está em ~/Documents/Documentos/IFB Relatorio Final/'Relatório Final PIBIT_Barreira Acustica de Baixo Custo e Impacto Ambiental - Padrao CEUB Revisao Final_2021.pdf'. Grafia conferida na fonte do repositório: Profª. Dra. Ludmila de Araújo Correia (uma única forma em toda a peça; a variante 'Ludmilla' veio de transcrição de áudio e é descartada). A ficha 03 §7 citou este trabalho sem nomear a orientadora.
 
+### U45 — Cartaz da oficina de 28/04 a 1º/05/2018 — FUP/UnB, realização Calangarte (arquivo `01- ABR-18 Oficina FUP.pdf`)
+
+**Tipo:** `registro_historico` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-16 (a partir de documento local; sem hash calculado nesta rodada e fora de contagem anterior)
+
+- **Permite afirmar:** que houve oficina de cinco dias, de 28/04 a 1º/05/2018, no campus da FUP/UnB, sobre impermeabilização, imunização e colagem com PU vegetal de mamona
+- **Permite afirmar:** que a realização foi da Calangarte — Ateliê de Artes Livre e Economia Solidária, com apoio da FUP/UnB
+- **Permite afirmar:** que o programa previa, no último dia, montagem de icosaedro regular de 15 faces e 6 m de diâmetro, com tratamento por fogo, ponteiras metálicas e PU expandível
+- **Permite afirmar:** que o instrutor é nomeado Fabio Fernandes (Takwara Rapuy), com registro de 'há oito anos' investigando o bambu e de desenvolvimento do primeiro PU vegetal expansível fixador de partes metálicas junto à Imperveg
+- **Não permite:** número de alunos: o cartaz não o declara; 'dezenas' vem do depoimento do autor (U46)
+- **Não permite:** que a oficina seja a mesma ação da proposta SIEX 60015 (U47): datas e objetos distintos
+- **Não permite:** que a realização tenha sido só da Calangarte: o cartaz traz apoio e convite da Faculdade UnB Planaltina e da Universidade de Brasília, não vínculo de extensão
+- **Nota:** Subseção 2.4 do estado da arte. Peça lida nesta rodada (16/12/2026) em documento local: o cartaz; a menção do autor (U46) diz 'campus da UNB', o cartaz localiza na FUP/Planaltina. A peça não tem hash calculado nesta rodada e não entra nas contagens anteriores.
+
+### U46 — Depoimento do autor — 16/12/2026 (áudio transcrito)
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-16
+
+- **Permite afirmar:** que o autor declara que a oficina do 1º de maio de 2018 com a Calangarte, na UnB, foi realizada em cinco dias direto, com dezenas de alunos
+- **Permite afirmar:** que o autor declara que o LaPeCFaS foi contemplado em edital do CFDD que nunca foi liberado, e que há menção do PEAC em frente ligada à CPI das ONGs
+- **Não permite:** número exato de alunos, duração constante de peça documental, ou número do PEAC dito de memória
+- **Não permite:** que a frente da CPI das ONGs tenha sido verificada nesta rodada
+- **Nota:** Declaração do autor. Transcrições de áudio são infiéis nas grafias (ex.: 'Calangarte', 'Lapec faz' = LaPeCFaS, 'PEAC 620' = 60224).
+
+### U47 — Proposta de Ação de Extensão SIEX 60015 — UnB/DEX, 26 a 30/05/2018 (arquivo `02-MAI-18 SIEX-60015.pdf`)
+
+**Tipo:** `documento_institucional` · **Estado:** `LIDO_PARCIAL` · **Registrado em:** 2026-12-16
+
+- **Permite afirmar:** que existiu proposta de ação de extensão registrada no SIEX/UnB sob o número 60015, com coordenação de Tânia Cristina da Silva Cruz, carga horária de 48h, de 26 a 30/05/2018
+- **Permite afirmar:** que o título da ação é 'Capacitação básica para manuseio do bambu e criação de uma estrutura arquitetônica icosaedro' e a estimativa é de 75 participantes
+- **Não permite:** que a oficina de 28/04 a 1º/05 (U45) seja esta ação — as datas não coincidem
+- **Não permite:** que o número de 75 seja o público efetivo de qualquer das duas
+- **Nota:** Lido parcialmente (primeiras páginas). Ações distintas: U45 (abril-maio, Calangarte/FUP) e U47 (maio, SIEX 60015, coordenação Tânia Cruz).
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 16 de 44 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 16 de 47 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 
