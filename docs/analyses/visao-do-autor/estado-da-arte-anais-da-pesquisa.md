@@ -48,9 +48,15 @@ Em 2013, pelo depoimento, a conexão passou a usar **espuma expansiva vegetal, r
 
 Há um vídeo de fevereiro de 2015 com a "ponteira de aço e espuma vegetal para bambu" {{[U15]}}, o mesmo sistema que reaparece no painel de 2018 — filmado três anos antes. E há uma fotografia de conexão de 08/05/2014, que não é "o domo de 2014": essa confusão, aliás, nasceu nesta frente e está registrada no `02` §5 para não se repetir.
 
-### 2.4 2018: o forno, e a institucionalização
+### 2.4 2018: a oficina do Primeiro de Maio, o forno e a institucionalização
 
-2018 é o ano em que a pesquisa sai da oficina e entra na instituição. Três marcos se cruzam:
+2018 é o ano em que a pesquisa sai da oficina e entra na instituição. O primeiro marco é o próprio curso, e ele é datado: **28 de abril a 1º de maio de 2018, no campus da Faculdade UnB Planaltina**, "Capacitação Básica para Manuseio do Bambu e Criação de Estruturas Arquitetônicas e Mobiliário — Impermeabilização, Imunização e Colagem com Poliuretano Vegetal de Mamona". O cartaz {{[U45]}} anuncia a montagem, no último dia, de um **icosaedro regular de 15 faces e 6 m de diâmetro**, com tratamento por fogo seguido de aplicação do PU vegetal impermeabilizante, ponteiras metálicas fixadas com PU expandível, e visita ao bambuzal do Parque das Sucupiras.
+
+A realização é da **Calangarte — Ateliê de Artes Livre e Economia Solidária**, com apoio da Faculdade UnB Planaltina e da Universidade de Brasília; a idealização e o projeto são do instrutor, Fabio Fernandes (Takwara Rapuy), apresentado como "pesquisador independente que há oito anos investiga o bambu na construção civil", que "foi desenvolvedor junto à empresa brasileira Imperveg Poliuretano Vegetal, do primeiro poliuretano vegetal expansível para fixação de partes metálicas no bambu". É a mesma geração técnica que o depoimento de 5 de dezembro descreve {{[U20]}}: ponteira, espuma e resina vegetal.
+
+O depoimento do autor de 16 de dezembro de 2026 {{[U46]}} acrescenta o que o cartaz não mede: **foram cinco dias direto, com dezenas de alunos**, "uma produção interessante". O número de alunos não consta de peça deste corpus — o cartaz não o declara, e a proposta SIEX 60015, separada desta oficina, estima 75 participantes para a ação de maio {{[U47]}}.
+
+Depois disso se cruzam os outros três marcos institucionais:
 
 - **FUP/UnB — LaPeCFaS, PEAC 60224.** Extensão universitária com financiamento por acordo UnB / Ministério Público do Trabalho (PAJ 000608.2009.10.000/8-01), coordenação geral da Profª. Dra. Tânia Cristina da Silva Cruz, encerrado formalmente em 2022 por decisão da reitoria {{[U37]}}.
 - **IFB, campus Planaltina — Pró-Grupos.** Projeto submetido ao Edital 41/RIFB de 16/11/2018 — "Produção de unidade de tratamento para bambu — tecnologia social de apoio à agricultura familiar"; processo `23098.014691.2018-20` {{[U22]}}.
@@ -143,6 +149,7 @@ As 17 unidades que não sustentam nada (as 11 não obtidas, 4 não lidas, 1 não
 - **Não permite datar a origem** em 2010 ou 2011 — só dizer que a data é do autor.
 - **Não permite chamar o sistema de patenteado, validado, certificado ou operando em escala.** Cada uma dessas palavras tem um documento no corpus que a contradiz.
 - **Não substitui a peça primária.** Os Anais, como síntese, não têm autoridade que o documento institucional não reivindica.
+- **Não permite dizer que o projeto do CFDD foi executado.** Os Anais registram que ele foi aprovado no mérito técnico e **não teve os recursos liberados** {{[U37]}}; o depoimento do autor acrescenta que o LaPeCFaS o teve contemplado num edital do CFDD que nunca foi liberado, e que há **menção do PEAC em frente ligada à CPI das ONGs** {{[U46]}} — o documento dessa frente não foi procurado nem verificado nesta rodada, e a menção fica declarada, não confirmada.
 
 O que o conjunto **permite** é mais estreito e mais honesto: que houve vinte anos de prática construtiva documentada em peças datadas; que ela se institucionalizou entre 2018 e 2022 com três instituições públicas; que produziu uma unidade de tratamento construída, um programa de ensino desenhado e uma cadeia de conexões com quatro gerações e três peças filmadas; e que **a validação laboratorial, embora planejada em outubro de 2023, não foi executada no corpus**.
 
@@ -176,6 +183,9 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U37]}} Anais da pesquisa 2018–2024 · `05` §3.
 {{[U43]}} Declaração do autor de 10/12/2026 — correção das identidades · `04`.
 {{[U44]}} PIBIT UniCEUB (2020–2021) — Painel Acústico de Baixo Custo e Impacto Ambiental · `04`.
+{{[U45]}} Cartaz da oficina "Capacitação Básica para Manuseio do Bambu e Criação de Estruturas Arquitetônicas e Mobiliário" — 28/04 a 1º/05/2018, FUP/UnB, realização Calangarte · arquivo `01- ABR-18 Oficina FUP.pdf`.
+{{[U46]}} Depoimento do autor — 16/12/2026 (áudio transcrito) · `02` §3.
+{{[U47]}} Proposta de Ação de Extensão SIEX 60015 — UnB/DEX, 26 a 30/05/2018, coordenação Tânia Cristina da Silva Cruz · arquivo `02-MAI-18 SIEX-60015.pdf`.
 
 ## Nota de autoria, assistência e responsabilidade
 
