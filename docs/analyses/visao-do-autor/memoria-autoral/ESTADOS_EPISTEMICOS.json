@@ -898,24 +898,26 @@
   },
   {
    "id": "U57",
-   "unidade": "Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeiro foi em Jacarepaguá, na Rio+20, e depois levada à aldeia Maracanã, onde o cacique Afonso Apurinã o batizou Takwara Rapuy",
+   "unidade": "Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeiro foi em Jacarepaguá, na Rio+20; levada à aldeia Maracanã, onde o conselho indígena a recebeu; um ancião-professor de línguas indígenas traduziu e o batizou Takwara Rapuy; o cacique Afonso Apurinã o levou ao conselho",
    "tipo": "experiencia_empirica_autoral",
    "estado_acesso": "LIDO_INTEGRAL",
    "registrado_em": "2026-12-17 (áudio transcrito)",
    "permite": [
     "que, conforme o autor (17/12/2026), a cúpula de 2012 foi montada em Jacarepaguá, no Rio de Janeiro, durante a Rio+20",
-    "que ela foi depois levada à aldeia Maracanã, onde foi apresentada ao cacique Afonso Apurinã, que o batizou Takwara Rapuy",
-    "que a cidade e a ocasião da cúpula de 2012 deixam de ser 'sem fonte': são declaração do autor com lugar, evento e passagem nomeados",
-    "que o batismo do nome Tukano 'Takwara Rapuy' foi dado pelo cacique Afonso Apurinã, na aldeia Maracanã — e não é dado por nenhuma peça de papel"
+    "que ela foi depois levada à aldeia Maracanã, apresentada ao conselho indígena presidido pelo cacique Afonso Apurinã, que o levou ao conselho e abriu as portas",
+    "que o batismo do nome 'Takwara Rapuy' foi dado por um ancião indígena professor de línguas/dialetos indígenas, possivelmente da UFRJ, que devolveu a vara ao autor e sentenciou 'Você agora Takwara Rapuy' — em tupi-guarani, 'Casa de Bambu'",
+    "que a cidade e a ocasião da cúpula de 2012 deixam de ser 'sem fonte': são declaração do autor com lugar, evento e passagem nomeados"
    ],
    "nao_permite": [
+    "o nome do ancião-linguista que deu o batismo — o relato do autor (Takwara-Tech, bem-vindo §2 e Indigenas.md) e a imprensa não o nomeiam; 'possivelmente da UFRJ' é do relato",
     "a data exata (dia) da montagem em Jacarepaguá — o depoimento dá o evento (Rio+20, junho de 2012), não o dia",
-    "que exista peça escrita que registre a passagem pela aldeia Maracanã ou o batismo — só a declaração do autor (e, para o episódio, o relato público do próprio autor em Takwara-Tech, sem datação exata)",
-    "que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)"
+    "que exista peça escrita que registre o batismo fora dos dois relatos do próprio autor (bem-vindo.md §2; Indigenas.md)",
+    "que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)",
+    "que o cacique Apurinã tenha dado o batismo — ele levou o autor ao conselho; quem deu o veredito foi o ancião-linguista"
    ],
-   "tentativa": "depoimento em áudio de 17/12/2026, transcrito; conferência do nome contra o relato do próprio autor (Takwara-Tech, docs/bem-vindo.md §2: 'conselho indígena, liderado pelo cacique Afonso Apurinã') e contra a imprensa de 2012-2013 (MST-RJ, Agência Pública, El País/Cimi); a transcrição inicial ouviu 'Purimã', que corresponde a 'Apurinã'",
+   "tentativa": "depoimento em áudio de 17/12/2026, transcrito; conferência contra o relato maior do autor (Takwara-Tech, Indigenas.md: 'a peça passou de mão em mão… quando a peça chegou às mãos do ancião, ele a entregou a outra figura de respeito, um professor de línguas e dialetos indígenas, possivelmente da UFRJ… devolveu a peça ao seu criador e sentenciou Você agora Takwara Rapuy'; 'tudo liderado por figuras como o cacique Afonso Apurinã') e contra a imprensa (MST-RJ 2012; Agência Pública 2013; El País/Cimi 2015: Xamakiry/Afonso Apurinã); busca na web por linguista indígena professor UFRJ/UERJ não nomeia o ancião",
    "comando_registrado": "transcrição de áudio do usuário (turno de 17/12/2026)",
-   "nota": "Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar. | 17/12/2026: o autor pediu conferir o nome do cacique; a transcrição inicial ouviu 'Purimã'/'Purinam', que é 'Apurinã' — o próprio relato do autor (Takwara-Tech, docs/bem-vindo.md §2) diz 'conselho indígena, liderado pelo cacique Afonso Apurinã, e após uma análise silenciosa, um ancião proferiu o veredito'. O autor confirmou por áudio: 'Afonso Apurinã como vc identificou!!!' — o nome é Afonso Apurinã. Corrigido de Purimã para Afonso Apurinã em U57 e nas peças."
+   "nota": "Corrigida em 17/12/2026 por ordem do autor: o batismo foi dado por um ancião indígena professor de línguas/dialetos indígenas (possivelmente UFRJ), não pelo cacique; o cacique Afonso Apurinã 'foi quem me abriu as portas para o conselho'. O grau do veredito está no relato maior do autor (Indigenas.md): 'a peça passou de mão em mão… às mãos do ancião, ele a entregou a outra figura de respeito, um professor de línguas e dialetos indígenas, possivelmente da UFRJ… devolveu a peça ao seu criador e sentenciou'. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar. Erro anterior desta frente: grafar 'Purimã' (transcrição) e depois atribuir o batismo a 'Afonso Apurinã' — a não-identidade entre os dois foi inferida sem base. Corrigido em 17/12/2026: Apurinã é do conselho, não do batismo."
   },
   {
    "id": "U58",
@@ -929,17 +931,17 @@
     "que indígenas de várias etnias ocupam o prédio desde 2006 (Funai)",
     "que em junho de 2012 a Rio+20 e a Cúpula dos Povos ocorreram no Rio e a aldeia resistia à desocupação (Agência Pública; IHU; Carta Capital)",
     "que em fev./mar. 2013 houve manifestações públicas em defesa da aldeia (02/02/2013 em frente ao prédio; 16/03/2013 contra a privatização do complexo; 22/03/2013 em frente à ALERJ) (UOL; Agência Brasil; JB)",
-    "que Afonso Apurinã aparece na imprensa de 2012-2013 como uma das lideranças da aldeia, e José Urutau Guajajara como cacique (MST-RJ; Agência Pública; piauí)",
-    "que o cacique que presidia o conselho indígena era Afonso Apurinã, conforme o relato do próprio autor (Takwara-Tech, docs/bem-vindo.md §2, 'De Fabio Resck a Takwara Rapuy', datado Rio de Janeiro, jul./2012) e a imprensa de 2012-2013 (MST-RJ 20/11/2012; Agência Pública 2013; El País/Cimi 2015, 'Xamakiry... passou a ser chamado de Afonso Apurinã')"
+    "que o cacique Afonso Apurinã é nomeado na imprensa de 2012–2013 como liderança da aldeia e, no relato do próprio autor (Indigenas.md; bem-vindo.md §2), é quem comunica a proposta ao conselho e o leva ao conselho — 'ele quem me abriu as portas para o conselho'"
    ],
    "nao_permite": [
     "a data exata (dia) da montagem da cúpula na aldeia",
-    "que exista peça escrita que registre o batismo ou o veredito fora do relato do autor — as fontes de imprensa citam Afonso Apurinã como liderança, não o batismo",
-    "que a aldeia tenha sido recebida em consulado: as fontes achadas citam o prédio do antigo Museu do Índio (casarão), não consulado"
+    "que exista peça escrita que registre o batismo fora dos relatos do autor — as fontes de imprensa não relatam o batismo",
+    "que a aldeia tenha sido recebida em consulado: 'consulado indígena' é expressão do relato do autor (Indigenas.md) para o casarão; as fontes achadas citam o prédio do antigo Museu do Índio (casarão), não consulado",
+    "o nome do ancião-linguista que batizou o autor"
    ],
    "tentativa": "web aberta em 17/12/2026: buscas 'Aldeia Maracanã', 'casarão', 'Duque de Saxe', 'manifestação', 'Afonso Apurinã' (que aparece em MST-RJ 20/11/2012, Agência Pública 2013, El País/Cimi 2015)",
    "comando_registrado": "web_search/curl sobre 8 URLs públicas (Projecto Colabora, Funai, Prefeitura do Rio, Agência Pública, IHU, Carta Capital, UOL, Agência Brasil, JB, piauí)",
-   "nota": "Acrescenta o entorno verificável à U57. O cacique que batizou o autor é Afonso Apurinã: está no relato do próprio autor (Takwara-Tech, docs/bem-vindo.md §2) e a imprensa de 2012-2013 o nomeia como liderança da aldeia (Xamakiry, depois 'Afonso Apurinã'); a transcrição inicial do áudio ouviu 'Purimã', que é 'Apurinã'. O tipo 'registro_historico' é o único da taxonomia do contrato que cobre a imprensa sobre o prédio; a taxonomia não tem tipo 'fonte aberta'."
+   "nota": "Acrescenta o entorno verificável à U57. Afonso Apurinã: imprensa 2012–2013 (MST-RJ 20/11/2012; Agência Pública 2013; El País/Cimi 2015) e relato do autor (Indigenas.md; bem-vindo.md §2). O relato maior do autor (Indigenas.md) diz que a peça de bambu passou de mão em mão pela roda de líderes até o ancião, que a entregou a um professor de línguas e dialetos indígenas, possivelmente da UFRJ, e foi esse professor quem sentenciou o nome. O tipo 'registro_historico' é o único da taxonomia do contrato que cobre a imprensa sobre o prédio."
   }
  ]
 }
