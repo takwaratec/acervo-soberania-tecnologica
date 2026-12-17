@@ -115,7 +115,7 @@ As demais seguem abertas por falta de peça, e nenhuma é cobrança ao autor: s�
 - **Contrato de incubação** CEFET-MG/Nascente — ausente. É o documento que separa "pagou taxa" de "está incubada sob contrato".
 - **Comprovante de submissão à FAPEMIG** — ausente. Os dois PDFs do edital são byte-idênticos entre si.
 - **Laudo de ensaio** de qualquer material — ausente.
-- **2010–2013** — nenhuma mídia nem documento localizado em disco; o autor declarou em 17/12/2026 que os vídeos das geodésicas de 2012, 2013, 2014 e 2018 estão no YouTube (U56), ainda não baixados.
+- **2010–2013** — nenhuma mídia nem documento localizado em disco; o autor declarou em 17/12/2026 que os vídeos das geodésicas de 2012, 2013, 2014 e 2018 estão no YouTube (U56), ainda não baixados; e que a cúpula de 2012 foi montada em Jacarepaguá durante a Rio+20 e levada à aldeia Maracanã (U57).
 
 ---
 

@@ -10,8 +10,8 @@ responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
 gaveta: visao-do-autor
 frente: MTCC-MEMORIA-AUTORAL
-unidades_lidas: 56
-estados_de_acesso: "23 LIDO_INTEGRAL · 16 LIDO_PARCIAL · 12 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
+unidades_lidas: 57
+estados_de_acesso: "24 LIDO_INTEGRAL · 16 LIDO_PARCIAL · 12 NAO_OBTIDO · 4 NAO_LIDO · 1 NAO_VERIFICAVEL"
 fontes_proprias: 6
 artefatos_pre_existentes_medidos: 16
 declaracao_ia: "texto composto a partir das fichas da frente MTCC-MEMORIA-AUTORAL (00 a 06) e do ESTADOS_EPISTEMICOS.json; cada afirmacao remete a unidade Uxx"
@@ -131,7 +131,7 @@ Cinco afirmações sustentadas; duas que o corpus derruba; três contradições 
 
 **Quem assina como orientador na capa PIBITI** continua não identificado: a capa traz "Vicente de Paulo Borges Virgolino da Silva", que o autor também distingue do coordenador que reconhece.
 
-**A cúpula de 2012 no Rio de Janeiro** não tem cidade confirmada por nenhuma peça {{[U21]}} — nenhum vídeo nem documento cita lugar.
+**A cúpula de 2012** tem lugar declarado pelo autor em 17/12/2026: montada em **Jacarepaguá, Rio de Janeiro, na Rio+20**, e depois levada à **aldeia Maracanã**, onde foi apresentada ao cacique Purimã, que o batizou **Takwara Rapuy** {{[U57]}}. Nenhuma descrição de vídeo nem documento cita lugar ou evento {{[U21]}}; a datação fica como depoimento até a peça ser lida.
 
 **Os 4 vídeos não catalogados** dos 19 declarados no canal 1 {{[U15]}} seguem sem identificação; e o domo de 2018 tem vídeo no YouTube, declarado pelo autor {{[U56]}}, ainda não baixado nem custodiado {{[U19]}}.
 
@@ -177,7 +177,7 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U18]}} Vídeo de 2013 com a geração vegetal — existe no YouTube (U56); não baixado · `02` §6.
 {{[U19]}} Vídeo do domo de 2018 — existe no YouTube (U56); não baixado · `02` §6.
 {{[U20]}} Depoimento do autor — 05/12/2026 (áudio transcrito) · `02` §3.
-{{[U21]}} Cúpula de 2012 no Rio de Janeiro — sem fonte de cidade · `02` §6.
+{{[U21]}} Cúpula de 2012 — lugar (Jacarepaguá), evento (Rio+20) e aldeia Maracanã: declaração do autor (U57); nenhuma peça escrita cita lugar · `02` §6.
 {{[U22]}} Projeto submetido ao Edital 41/RIFB — 16/11/2018 · `03` §2.
 {{[U23]}} Relatório mensal LaPeCFaS — outubro/2018 · `03` §2.
 {{[U24]}} Relatório mensal LaPeCFaS — novembro/2018 · `03` §2.
@@ -201,6 +201,7 @@ Essa é a frase que os Anais podem sustentar. Nada além dela.
 {{[U54]}} Relatório do Curso de Capacitação Básica do Manuseio do Bambu — CalangArte, 29/04 a 02/05/2018 · arquivo `01a- Mai18-Relatorio Curso...docx`.
 {{[U55]}} Número de participantes da oficina de abril–maio/2018: 106 inscrições, "mais de 60 pessoas participaram" · arquivo `01a`.
 {{[U56]}} Depoimento do autor — 17/12/2026: as três geodésicas têm vídeo no YouTube; a de 2013 é a confecção, oficina Tacuara Rapuita · áudio transcrito.
+{{[U57]}} Depoimento do autor — 17/12/2026: cúpula de 2012 em Jacarepaguá na Rio+20; levada à aldeia Maracanã; cacique Purimã a batizou Takwara Rapuy · áudio transcrito.
 
 ## Nota de autoria, assistência e responsabilidade
 

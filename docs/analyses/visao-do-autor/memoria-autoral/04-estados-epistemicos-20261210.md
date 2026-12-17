@@ -27,7 +27,7 @@ frente: MTCC-MEMORIA-AUTORAL
 | `NAO_OBTIDO` | procurado e não localizado; sustenta nada |
 | `NAO_VERIFICAVEL` | existe, mas o acesso está barrado por decisão ou por bloqueio; sustenta nada |
 
-**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 56 unidades** nessa condição.
+**A regra, e é a razão de existir deste documento:** `NAO_LIDO`, `NAO_OBTIDO` e `NAO_VERIFICAVEL` **nunca contam como PASS**, e nenhum deles pode ser citado como se fosse fonte. Hoje são **17 de 57 unidades** nessa condição.
 
 ## 2. Os dez tipos documentais, e quantas unidades há em cada
 
@@ -35,7 +35,7 @@ frente: MTCC-MEMORIA-AUTORAL
 |---|---|
 | `registro_historico` | 16 |
 | `documento_institucional` | 24 |
-| `experiencia_empirica_autoral` | 5 |
+| `experiencia_empirica_autoral` | 6 |
 | `prototipo` | 0 |
 | `resultado_experimental` | 1 |
 | `pesquisa_academica_colaborativa` | 2 |
@@ -74,7 +74,7 @@ frente: MTCC-MEMORIA-AUTORAL
 | U18 | Vídeo de 2013 com a geração vegetal (espuma expansiva + res… | `registro_historico` | **NAO_OBTIDO** | 02 §3.2, §6 |
 | U19 | Vídeo do domo de 2018 | `registro_historico` | **NAO_OBTIDO** | 02 §3.4, §6 |
 | U20 | Depoimento do autor — 05/12/2026 (áudio transcrito) | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 02 §3; 00 §3 |
-| U21 | Cúpula de 2012 no Rio de Janeiro | `experiencia_empirica_autoral` | **NAO_OBTIDO** | 02 §6 |
+| U21 | Cúpula de 2012 — Jacarepaguá, Rio de Janeiro, na Rio+20 | `experiencia_empirica_autoral` | **NAO_OBTIDO** | 02 §6 |
 | U22 | Projeto submetido ao Edital 41/RIFB — 16/11/2018 | `documento_institucional` | **LIDO_INTEGRAL** | 03 §2 (A) |
 | U23 | Relatório mensal LaPeCFaS — outubro/2018 | `registro_historico` | **LIDO_INTEGRAL** | 03 §3 (B) |
 | U24 | Relatório mensal LaPeCFaS — novembro/2018 | `registro_historico` | **LIDO_INTEGRAL** | 03 §3 (C) |
@@ -110,8 +110,9 @@ frente: MTCC-MEMORIA-AUTORAL
 | U54 | Relatório do Curso de Capacitação Básica do Manuseio do Bam… | `documento_institucional` | **LIDO_PARCIAL** | 2026-12-16 (transcrição local) |
 | U55 | Nota de abertura do curso e proposta SIEX 60015 — de 106 in… | `registro_historico` | **LIDO_PARCIAL** | 2026-12-16 |
 | U56 | Depoimento do autor — 17/12/2026: as quatro geodesicas têm … | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-17 (áudio transcrito) |
+| U57 | Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeir… | `experiencia_empirica_autoral` | **LIDO_INTEGRAL** | 2026-12-17 (áudio transcrito) |
 
-Totais por estado: LIDO_INTEGRAL **23** · LIDO_PARCIAL **16** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **56**.
+Totais por estado: LIDO_INTEGRAL **24** · LIDO_PARCIAL **16** · NAO_LIDO **4** · NAO_OBTIDO **12** · NAO_VERIFICAVEL **1** — soma **57**.
 
 ## 4. Ficha por unidade
 
@@ -300,16 +301,17 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Não permite:** fidelidade literal da transcrição ao áudio: feita por modelo, não conferida por escuta humana
 - **Nota:** o documento marca a transcrição como não conferida por escuta humana; o estado LIDO_INTEGRAL refere-se ao texto transcrito, não ao áudio
 
-### U21 — Cúpula de 2012 no Rio de Janeiro
+### U21 — Cúpula de 2012 — Jacarepaguá, Rio de Janeiro, na Rio+20
 
 **Tipo:** `experiencia_empirica_autoral` · **Estado:** `NAO_OBTIDO` · **Registrado em:** 02 §6
 
-- **Permite afirmar:** nada. Esta unidade não sustenta nenhuma afirmação.
-- **Não permite:** a cidade
+- **Permite afirmar:** que, conforme o autor (U57), a cúpula foi em Jacarepaguá, na Rio+20, e depois levada à aldeia Maracanã
 - **Não permite:** a data por peça
+- **Não permite:** a data exata da montagem (dia)
+- **Não permite:** que a cidade ou o evento estejam em descrição de vídeo ou documento
 - **Tentativa:** busca de menção à cidade em descrições, títulos e documentos do corpus
 - **Comando registrado:** `NAO_REGISTRADO`
-- **Nota:** nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56).
+- **Nota:** nenhuma fonte documental cita a cidade | 17/12/2026: o autor reafirma que a geodésica de 2012 é do Rio de Janeiro e que as três têm vídeo no YouTube (U56). | 17/12/2026: o autor declara lugar (Jacarepaguá), evento (Rio+20) e destino (aldeia Maracanã, cacique Purimã; batismo 'Takwara Rapuy') — U57.
 
 ### U22 — Projeto submetido ao Edital 41/RIFB — 16/11/2018
 
@@ -678,9 +680,24 @@ Cada unidade traz, em campos separados, **o que permite** e **o que não permite
 - **Comando registrado:** `cone: transcrição de áudio do usuário (turno de 17/12/2026); busca yt-dlp não executada ainda`
 - **Nota:** Corrige U18 e U19: os vídeos existem, afirmados pelo autor. O que falta é localizar, baixar e custodiar. Sem isso, as afirmações sobre a existência ficam como declaração do autor, não como peça datada.
 
+### U57 — Depoimento do autor — 17/12/2026: a cúpula do Rio de Janeiro foi em Jacarepaguá, na Rio+20, e depois levada à aldeia Maracanã
+
+**Tipo:** `experiencia_empirica_autoral` · **Estado:** `LIDO_INTEGRAL` · **Registrado em:** 2026-12-17 (áudio transcrito)
+
+- **Permite afirmar:** que, conforme o autor, a cúpula de 2012 foi montada em Jacarepaguá, no Rio de Janeiro, durante a Rio+20
+- **Permite afirmar:** que ela foi depois levada à aldeia Maracanã, onde foi apresentada ao cacique Purimã, que o batizou Takwara Rapuy
+- **Permite afirmar:** que a cidade e a ocasião da cúpula de 2012 deixam de ser 'sem fonte': são declaração do autor com lugar, evento e passagem nomeados
+- **Permite afirmar:** que o batismo do nome Tukano 'Takwara Rapuy' foi dada pelo cacique Purimã, na aldeia Maracanã — e não é dado por nenhuma peça de papel
+- **Não permite:** a data exata (dia) da montagem em Jacarepaguá — o depoimento dá o evento (Rio+20, junho de 2012), não o dia
+- **Não permite:** que exista peça escrita que registre a passagem pela aldeia Maracanã ou o batismo — só a declaração do autor
+- **Não permite:** que a cúpula de 2012 seja confirmada por descrição de vídeo: nenhuma descrição cita cidade nem evento (U21)
+- **Tentativa:** depoimento em áudio de 17/12/2026, transcrito; busca nos canais por 'Rio', 'Rio+20', 'Jacarepaguá' não executada ainda
+- **Comando registrado:** `transcrição de áudio do usuário (turno de 17/12/2026)`
+- **Nota:** Completa U21 (que dizia só 'Rio de Janeiro, sem fonte'): o autor nomeia Jacarepaguá, a Rio+20 e a aldeia Maracanã. A datação continua depoimento; a peça digitada (vídeo, foto) tem de ser baixada para confirmar.
+
 ## 5. O que a classificação revela, e não estava declarado antes
 
-**5.1 — 17 de 56 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
+**5.1 — 17 de 57 unidades não sustentam nada.** U08, U09, U10, U12, U13, U14, U18, U19, U21, U31, U32, U33, U34, U35, U40, U41, U50. Elas estão no corpus e não são evidência de coisa alguma; o que fazem é **nomear o que falta**.
 
 **5.2 — 6 unidades não têm comando registrado,** e o critério 5 pede o comando tentado: U10, U12, U14, U18, U19, U21.
 
