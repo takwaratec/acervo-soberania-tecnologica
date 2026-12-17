@@ -13,7 +13,7 @@ GLOSS_I = r'''## I. Produtos engenheirados, colunas e dinâmica
 
 **Área específica.** Superfície de colagem por volume de material, que diz quanto adesivo o produto vai consumir. Unidade: m²/m³. Neste corpus: 421 m²/m³ nas ripas sem trinca e 1.708 m²/m³ nos feixes fissurados do scrimber (Khajouei-Nezhad, 2023, p. 1, 5).
 
-**Pele externa (casca).** A camada mais externa do colmo, mais densa e mais rica em sílica. Na densificação, mantê-la na face comprimida eleva o MOR de 40 % a 86 % em relação ao densificado sem pele de Sá (2023, p. 1, 5).
+**Pele externa (casca).** A camada mais externa do colmo, mais densa e mais rica em sílica. Na densificação, mantê-la na face comprimida eleva o MOR de 40 % a 86 % em relação ao densificado sem pele de (Sá, 2023, p. 1, 5).
 
 **Painel-sanduíche.** Painel feito de duas faces rígidas com um núcleo leve entre elas. No corpus, anéis de bambu entre chapas de alumínio com poliuretano. Unidade: N (carga máxima), MPa (resistência), GPa (módulo). Neste corpus: a carga máxima do núcleo compactado cai de 2.228 N para 1.112 N depois de 30 dias a 100 % de umidade (Napolitano, 2024, p. 6–8).
 
