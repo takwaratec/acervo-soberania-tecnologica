@@ -25,7 +25,7 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `cbsaf-ventura-et-al-2016-producao-bibliografica.pdf`: **3 páginas com texto**, 139047 bytes, sha256 `f9e88bcd50516fb5edc39896e3b693f61d60dea7516d55dc273b2f97c063903c`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
-**Autoria e ano**: VENTURA, J. P.; REBELATO, B. F.; BARBOSA, L. F.; ALENCAR, M. de C. F.; AVENTURIER, P., 2016 — a autoria está impressa em [p. 1]; o ano não aparece no corpo do texto, apoiado do metadado de criação do PDF (2016-09-01) e do registro da fonte.
+**Autoria e ano**: VENTURA, J. P.; REBELATO, B. F.; BARBOSA, L. F.; ALENCAR, M. de C. F.; AVENTURIER, P., 2016 — a autoria está impressa em [p. 1]; o ano não aparece no corpo do texto, com apoio no metadado de criação do PDF (2016-09-01) e do registro da fonte.
 
 ## O que a fonte sustenta
 
