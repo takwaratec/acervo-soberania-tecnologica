@@ -1,0 +1,591 @@
+{
+ "data": "2026-12-17",
+ "modelo": "gpt-6-luna",
+ "esforco": "medium",
+ "lotes": {
+  "lote_01": "PASS",
+  "lote_02": "FAIL",
+  "lote_03": "PASS",
+  "lote_04": "FAIL",
+  "lote_05": "RESSALVA",
+  "lote_06": "FAIL",
+  "lote_07": "PASS",
+  "lote_08": "FAIL",
+  "lote_09": "FAIL",
+  "lote_10": "FAIL",
+  "lote_11": "RESSALVA",
+  "lote_12": "FAIL"
+ },
+ "fichas": [
+  {
+   "lote": "lote_01",
+   "slug": "shikur-2026-graduacao-estrutural-oldeania-alpina",
+   "paginas_lidas": 21,
+   "paginas_total": 22,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_01",
+   "slug": "tangphadungrat-2026-pca-ml-resistencia-dendrocalamus-sericeus",
+   "paginas_lidas": 10,
+   "paginas_total": 11,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_01",
+   "slug": "inzunza-aragon-2026-curvas-tensao-deformacao-otatea-fimbriata",
+   "paginas_lidas": 7,
+   "paginas_total": 9,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_01",
+   "slug": "kalanzi-2023-brotacao-colmo-regulador-uganda",
+   "paginas_lidas": 4,
+   "paginas_total": 4,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_02",
+   "slug": "widayanto-2025-flexao-concreto-reforcado-bambu-salgado",
+   "paginas_lidas": 15,
+   "paginas_total": 19,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_02",
+   "slug": "fabiani-2026-geometria-afunilada-frequencias-modais",
+   "paginas_lidas": 10,
+   "paginas_total": 11,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_02",
+   "slug": "franck-2024-ensino-construcao-sustentavel-bambu",
+   "paginas_lidas": 8,
+   "paginas_total": 9,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "INVERSAO",
+     "texto": "- [INVERSAO] A ficha diz que a umidade média “cai para 11,3 %” após 14 dias, partindo de 11,1 %. A fonte informa 11,1 % para os corpos “unaged” e 11,3 % após mais sete dias de envelhecimento (p. 6); o valor sobe, embora a fonte o descreva como “dryer”. Corrigir “cai” para “sobe” e, se pertinente, registrar a contradição entre o texto e os valores."
+    }
+   ]
+  },
+  {
+   "lote": "lote_02",
+   "slug": "ghimire-2024-bambu-recuperacao-terremoto-nepal",
+   "paginas_lidas": 5,
+   "paginas_total": 5,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_03",
+   "slug": "liu-2025-gestao-conhecimento-construcao-bambu",
+   "paginas_lidas": 16,
+   "paginas_total": 16,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_03",
+   "slug": "davor-2026-revisao-bambu-material-construcao",
+   "paginas_lidas": 12,
+   "paginas_total": 12,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_03",
+   "slug": "sa-2023-pele-externa-densificado-dendrocalamus",
+   "paginas_lidas": 9,
+   "paginas_total": 9,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_03",
+   "slug": "muhtar-2024-fundacao-concreto-reforcado-bambu",
+   "paginas_lidas": 7,
+   "paginas_total": 7,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_04",
+   "slug": "kelkar-2023-revisao-compositos-estruturais-bambu",
+   "paginas_lidas": 12,
+   "paginas_total": 16,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha afirma “O adesivo é o PF” (§6), o que generaliza a condição. A fonte diz que adesivos à base de formaldeído são usados e que PF é “the most commonly used” (p. 4). Deve dizer que PF é o mais usado, sem tratá-lo como adesivo único."
+    },
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha chama 0,4–0,8 g/cm³ de densidade “básica” (§6). A fonte usa “basic density” para essa faixa (p. 2); confirmado."
+    },
+    {
+     "tipo": "PAGINA",
+     "texto": "- [PAGINA] Frontmatter, autores, ano, DOI e licença CC BY-NC-ND 4.0 conferem com a p. 1. Os principais números e as citações literais conferidos nas p. 2–12 correspondem à fonte. A ressalva sobre o rodapé das Tabelas 2–3 e a divergência entre a faixa de densidade e as tabelas estão na fonte (p. 6, 8)."
+    },
+    {
+     "tipo": "ADERENCIA",
+     "texto": "- [ADERENCIA] A aderência “alta” é compatível com uma revisão de compósitos estruturais que compila propriedades mecânicas de LBL e SBL (p. 3, 6)."
+    }
+   ]
+  },
+  {
+   "lote": "lote_04",
+   "slug": "thakur-2024-dataset-resistencia-compressao-bambu-verde",
+   "paginas_lidas": 9,
+   "paginas_total": 12,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha afirma que a fonte mede os corpos “a 1 MPa/s” (§6), mas a descrição do protocolo consultada não sustenta essa taxa; deve retirar o valor ou apontar a página e passagem exatas que a informam."
+    },
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A unidade de densidade impressa como g/mm³ e os números das Tabelas 3–4 conferem com a ficha; a incompatibilidade dimensional com a fórmula em p. 4 é uma divergência interna corretamente identificada (§9)."
+    },
+    {
+     "tipo": "PAGINA",
+     "texto": "- [PAGINA] Frontmatter, DOI, licença, espécies, distribuição de 100 corpos de prova e médias de compressão conferem nas páginas examinadas (p. 1, 5–10). As ressalvas sobre umidade/densidade agregadas e a afirmação de “thicker culm wall” também correspondem às tabelas (p. 5–9, 11)."
+    },
+    {
+     "tipo": "ADERENCIA",
+     "texto": "- [ADERENCIA] A obra apresenta dados primários de compressão de colmos; “alta” é compatível com a gaveta estrutural, com o limite de que não avalia outras propriedades mecânicas (p. 6, 8–9)."
+    }
+   ]
+  },
+  {
+   "lote": "lote_04",
+   "slug": "rivera-segura-2024-dendrocalamus-vs-guadua-costa-rica",
+   "paginas_lidas": 8,
+   "paginas_total": 9,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "SUJEITO",
+     "texto": "- [SUJEITO] A ficha diz que todos os 270 corpos de prova são comparáveis na Tabela 2 (§7), mas não demonstra, na página citada, que os 270 tenham sido ensaiados para cada propriedade nem que a tabela esteja completa para todas as combinações. Deve qualificar a afirmação ou apontar o trecho que confirma esse N por ensaio."
+    },
+    {
+     "tipo": "PAGINA",
+     "texto": "- [PAGINA] Frontmatter, DOI, licença, valores tabulados e divergências internas conferem nas páginas examinadas (p. 1–8), incluindo a diferença entre alturas descritas no método e na Tabela 2 (p. 4, 6)."
+    },
+    {
+     "tipo": "ADERENCIA",
+     "texto": "- [ADERENCIA] “Alta” é compatível: o estudo mede propriedades físicas e mecânicas de bambu por espécie/variedade e altura (p. 2, 5–6)."
+    }
+   ]
+  },
+  {
+   "lote": "lote_04",
+   "slug": "nisha-2025-fibras-ochlandra-wightii-idade-altura",
+   "paginas_lidas": 5,
+   "paginas_total": 6,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha diz que a espessura da parede da fibra “é máxima na base” (§6), mas a passagem citada na p. 4 é internamente contraditória: primeiro afirma que a espessura é diretamente proporcional à altura e depois que é maior na base e diminui com a altura. Deve apresentar essa conclusão como ambígua no texto, sem escolher uma leitura como fato sem ressalva."
+    },
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] Comprimentos, larguras, lúmen, índices, citações literais e idades conferem nas páginas examinadas (p. 2–5). A diferença entre colunas da Tabela 4, a unidade do fator de forma e a contradição textual estão corretamente assinaladas (§9)."
+    },
+    {
+     "tipo": "ADERENCIA",
+     "texto": "- [ADERENCIA] A classificação “baixa” é adequada: o artigo mede dimensões e índices de fibras para avaliar matéria-prima de papel, sem ensaios de propriedades estruturais do colmo (p. 3–5)."
+    }
+   ]
+  },
+  {
+   "lote": "lote_05",
+   "slug": "seixas-2024-propriedades-elasticas-nos-flexao-colmos",
+   "paginas_lidas": 13,
+   "paginas_total": 16,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "RESSALVA",
+     "texto": "- ACHADOS: [RESSALVA] A ficha chama o ensaio de “flexão estática de quatro pontos” e apresenta os vãos de 450 mm como condição geral (p. 5, p. 7); a fonte afirma que a montagem foi inspirada na ISO, mas “did not follow its recommendations strictly” e que alguns vãos foram ajustados (p. 5, p. 11). A ressalva aparece adiante na ficha, mas a linha metodológica resumida pode sugerir protocolo uniforme; qualificar ali que houve ajustes."
+    },
+    {
+     "tipo": "RESSALVA",
+     "texto": "- ACHADOS: [RESSALVA] §9.3 diz que as faixas percentuais da abordagem III correspondem às “razões entre médias” (p. 12); o texto da fonte apresenta os percentuais como superiores aos valores da abordagem I, sem declarar que são razões entre médias (p. 12). Identificar a conta como recálculo da curadoria, não como explicação dada pelos autores."
+    }
+   ]
+  },
+  {
+   "lote": "lote_05",
+   "slug": "napolitano-2024-paineis-sanduiche-envelhecimento-umidade",
+   "paginas_lidas": 11,
+   "paginas_total": 12,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_05",
+   "slug": "kumar-2024-secagem-vacuo-microondas-tulda",
+   "paginas_lidas": 8,
+   "paginas_total": 9,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "RESSALVA",
+     "texto": "- ACHADOS: [RESSALVA] §9.2 compara taxa de 2,85 %/h do DC3 à taxa de 2,8 %/h do DC2 e conclui que a primeira é “levemente mais rápido” (p. 3, p. 5). A fonte reporta esses números arredondados e afirma expressamente que DC3 foi mais lento que DC2 (p. 5); sem precisão não arredondada, a diferença de 0,05 não comprova inversão. Reformular como discrepância aparente de arredondamento, sem afirmar que DC3 foi mais rápido."
+    }
+   ]
+  },
+  {
+   "lote": "lote_05",
+   "slug": "zhao-2023-desempenho-sismico-portico-bambu",
+   "paginas_lidas": 5,
+   "paginas_total": 6,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_06",
+   "slug": "panmei-2025-restauracao-bioengenharia-himalaia",
+   "paginas_lidas": 11,
+   "paginas_total": 15,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_06",
+   "slug": "fritz-2024-variacoes-geometricas-phyllostachys-edulis",
+   "paginas_lidas": 12,
+   "paginas_total": 13,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_06",
+   "slug": "barrile-2024-monitoramento-saude-estrutural-bambu",
+   "paginas_lidas": 8,
+   "paginas_total": 9,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_06",
+   "slug": "harries-2023-caracterizacao-material-glulam-bambu",
+   "paginas_lidas": 6,
+   "paginas_total": 6,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "ELO",
+     "texto": "- [ELO] A síntese afirma que “a mesma resina e a mesma espécie” produzem compressão de 55–77 MPa nos corpos pequenos e 39,5 MPa no corpo grande. A p. 2 identifica os produtos como GLB de Moso e informa fabricantes diferentes para A/B e C, mas não informa que usaram a mesma resina. Remover a afirmação sobre resina ou sustentá-la com fonte; preservar a distinção entre produtos, fabricantes e tamanhos de corpo de prova."
+    }
+   ]
+  },
+  {
+   "lote": "lote_07",
+   "slug": "muhtar-2025-ciclico-lateral-colunas-concreto-bambu",
+   "paginas_lidas": 12,
+   "paginas_total": 15,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_07",
+   "slug": "chukwuneke-2025-biocomposito-aluminio-particulas-folha",
+   "paginas_lidas": 10,
+   "paginas_total": 12,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_07",
+   "slug": "maddalwar-2024-bioengenharia-deslizamentos-bambu",
+   "paginas_lidas": 8,
+   "paginas_total": 11,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_07",
+   "slug": "mosquera-2025-plasma-etching-modulo-fibras-bambu",
+   "paginas_lidas": 5,
+   "paginas_total": 5,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_08",
+   "slug": "manggapis-2026-esbeltez-excentricidade-colunas-lbl",
+   "paginas_lidas": 15,
+   "paginas_total": 15,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_08",
+   "slug": "kumar-2025-flexao-vigas-glulam-bambusa-spinosa",
+   "paginas_lidas": 12,
+   "paginas_total": 12,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_08",
+   "slug": "jacinto-2025-flambagem-viga-aco-bambusa-spinosa",
+   "paginas_lidas": 10,
+   "paginas_total": 10,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_08",
+   "slug": "atoyebi-2023-placas-teto-rockwool-bambu",
+   "paginas_lidas": 6,
+   "paginas_total": 6,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha diz “três composições” e lista quatro proporções (seção 5, p. 3). A fonte apresenta as proporções na Tabela 1, p. 3; corrigir a contagem para quatro."
+    },
+    {
+     "tipo": "PAGINA",
+     "texto": "- [PAGINA] A ficha usa 41,9% como mínimo de absorção em 24 h, citando o resumo (seção 6.1, p. 1). A p. 4 informa o máximo de 97,564% em 24 h e diz que a placa J teve a melhor resistência à água nas duas durações, mas não fornece ali o valor mínimo numérico de 24 h. Retirar 41,9% como mínimo de 24 h ou identificá-lo apenas como valor do resumo, não como dado confirmado na página de resultados."
+    }
+   ]
+  },
+  {
+   "lote": "lote_09",
+   "slug": "khajouei-nezhad-2023-processamento-bambu-engenheirado",
+   "paginas_lidas": 12,
+   "paginas_total": 15,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_09",
+   "slug": "reddy-2025-caracterizacao-bambusa-tulda",
+   "paginas_lidas": 10,
+   "paginas_total": 12,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A avaliação crítica afirma que a obra traz “o número de fibras e a dispersão descritos”, mas a metodologia da própria ficha registra “número de fibras: não informa”; a fonte descreve o ensaio de tração sem informar o número de fibras (p. 4). Remover a afirmação de que esses dados permitem reanálise e manter a ressalva sobre o n ausente."
+    }
+   ]
+  },
+  {
+   "lote": "lote_09",
+   "slug": "boruah-2025-cisalhamento-solo-bacillus-fibra-bambu",
+   "paginas_lidas": 8,
+   "paginas_total": 9,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_09",
+   "slug": "dhyani-2025-paineis-reconstituidos-scrimbers",
+   "paginas_lidas": 6,
+   "paginas_total": 7,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_10",
+   "slug": "jimenez-2025-colagem-bambu-oleo-quente-adesivos",
+   "paginas_lidas": 14,
+   "paginas_total": 14,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "RESSALVA",
+     "texto": "[RESSALVA] A ficha aponta corretamente a divergência de duração: “175 °C - 30 min” e “about 155 min” aparecem na fonte, p. 3. Convém explicitar que a fonte não esclarece como esses tempos se relacionam; não consolidá-los como uma única duração."
+    }
+   ]
+  },
+  {
+   "lote": "lote_10",
+   "slug": "goonewardena-2024-colunas-scrimber-compressao",
+   "paginas_lidas": 13,
+   "paginas_total": 13,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha diz que o texto atribui capacidade proporcional ao volume elevado a 4,913 e que isso contradiz a tendência de queda (p. 5). A formulação da fonte existe, mas a ficha não demonstra que a equação impressa implique resistência crescente: a relação escrita é \\(x_1/x_2=(V_2/V_1)^s\\), e a variável \\(x\\) precisa ser identificada antes de concluir o sentido da tendência. Revisar a crítica ou explicitar essa dependência; a própria ficha reconhece que \\(s\\) não está isolado."
+    },
+    {
+     "tipo": "RESSALVA",
+     "texto": "- [RESSALVA] Em §6, os percentuais 66 % e 50 % são apresentados como resultados de dois estudos, mas a citação da p. 2 só afirma qualitativamente que cisalhamento é o modo mais comum. Ancorar os percentuais em suas fontes/páginas específicas ou removê-los."
+    }
+   ]
+  },
+  {
+   "lote": "lote_10",
+   "slug": "sarmah-2025-fibrilas-bambusa-tulda-parede-colmo",
+   "paginas_lidas": 9,
+   "paginas_total": 9,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha registra que a tabela de composição não fecha em 100 % e que as proporções contradizem as conclusões; os valores transcritos da Tabela 2 e a frase conclusiva conferem (pp. 5 e 7). Como a ficha registra corretamente a inconsistência da fonte, manter os valores identificados como dados da tabela, sem tratá-los como composição fechada."
+    },
+    {
+     "tipo": "RESSALVA",
+     "texto": "- [RESSALVA] A alegação de que a obra não apresenta valor numérico de MOE é coerente com o trecho citado na p. 5, que define o módulo pela inclinação da região elástica sem reportar número. Distinguir explicitamente a medição de UTS de fibrila dos dados de densidade por seção; não atribuir a densidade a colmo inteiro."
+    }
+   ]
+  },
+  {
+   "lote": "lote_10",
+   "slug": "cerron-oyague-2025-anatomia-colmo-dendrocalamus-madurez",
+   "paginas_lidas": 7,
+   "paginas_total": 7,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "RESSALVA",
+     "texto": "- [RESSALVA] §9 diz que os percentuais de 60 % e 40 % “correspondem a 3 e 2 amostras” com base em cinco amostras por grupo (pp. 3 e 5). A aritmética é correta, mas essa contagem é derivada: a fonte publica percentuais, não explicita essas contagens. Identificar a conversão como cálculo da curadoria."
+    }
+   ]
+  },
+  {
+   "lote": "lote_11",
+   "slug": "vasconcelos-2026-vigas-lamelas-bambu",
+   "paginas_lidas": 14,
+   "paginas_total": 14,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha diz que a média da categoria 1 de *D. asper* é 14,23 kN e calcula 14,13 kN a partir dos valores individuais. A fonte imprime “14.23” na média, mas 12,00 + 17,40 + 13,00 dividido por 3 resulta em 14,13 (Tabela 4, p. 12). Identificar 14,23 como valor impresso inconsistente, sem apresentá-lo como média aritmética correta."
+    },
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha diz que a média da categoria 1 de *P. edulis* é 0,60 kN, mas os valores individuais 0,50 / 0,70 / 0,69 resultam em 0,63 kN (Tabela 4, p. 12). A fonte imprime 0,60; distinguir o valor impresso da média calculada."
+    },
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha diz que as médias gerais por espécie são 15,20 / 13,49 / 12,32 kN. Pelos valores individuais da Tabela 4, as médias de *P. reticulata* e *P. edulis* são, respectivamente, 13,49 e 12,32 kN; estão corretamente identificadas como cálculo da curadoria. Para *D. asper*, a média é 15,20 kN. Manter explícito que são cálculos derivados, não valores publicados pela fonte (p. 12)."
+    },
+    {
+     "tipo": "PAGINA",
+     "texto": "- [PAGINA] A ficha atribui a média de 43,2 % de fibras de *D. asper* à p. 7, embora informe que a Tabela 2 está na p. 8. A p. 7 apresenta o valor no texto; a tabela de amostras está na p. 8. Especificar qual evidência sustenta a média e citar a p. 8 quando se refere à tabela."
+    }
+   ]
+  },
+  {
+   "lote": "lote_11",
+   "slug": "hindman-2024-flexao-perpendicular-fibra-tre-gai",
+   "paginas_lidas": 13,
+   "paginas_total": 13,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha chama a média das quatro razões nó/entrenó de “2,64:1,0”. A fonte lista 2,65, 2,70, 2,73 e 2,51 e declara média de 2,64 (p. 6); a média aritmética dessas quatro razões arredondada a duas casas é 2,65. Preservar a distinção entre o valor declarado pela fonte e o cálculo direto, sem sugerir que 2,64 é a média aritmética exata."
+    },
+    {
+     "tipo": "RESSALVA",
+     "texto": "- [RESSALVA] A ficha apresenta densidade básica média “0,594” e nota que a unidade impressa é g/mm³, depois assinala a provável inconsistência (§9). A unidade consta na Tabela 2 (p. 5), mas a ficha não dá a unidade junto ao valor no achado. Incluir a unidade impressa ou marcar explicitamente que ela é inconsistente."
+    }
+   ]
+  },
+  {
+   "lote": "lote_11",
+   "slug": "fuqaha-2025-mcdm-selecao-compositos-bambu",
+   "paginas_lidas": 9,
+   "paginas_total": 9,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "RESSALVA",
+     "texto": "- [RESSALVA] A ficha classifica a aderência à gaveta bambu-estrutural como “média”, embora registre que o estudo não ensaia nem calcula o comportamento estrutural de elementos e que apenas ranqueia compósitos para construção verde. Considerar “baixa” ou explicitar que a aderência é temática, não de medição estrutural."
+    }
+   ]
+  },
+  {
+   "lote": "lote_11",
+   "slug": "awotwe-mensah-2023-secagem-bambusa-vulgaris-ghana",
+   "paginas_lidas": 7,
+   "paginas_total": 7,
+   "veredito": "FIEL_COM_RESSALVA",
+   "achados": [
+    {
+     "tipo": "VALOR",
+     "texto": "- [VALOR] A ficha calcula a retração radial jovem da base aos 3 dias como 13,03 % e afirma que isso equivale a 87 % do total de 15,0 % aos 18 dias. A Tabela 2 (p. 4) deve ser a âncora desses valores; a ficha cita a tabela, mas a afirmação não informa o valor de 9 dias nem esclarece que 87 % é razão calculada pela curadoria. Identificar a razão como cálculo derivado."
+    },
+    {
+     "tipo": "RESSALVA",
+     "texto": "- [RESSALVA] A ficha declara que idade, porção e dias “explicaram” percentuais da variabilidade e observa que somam mais de 100 % (§6). A Tabela 1 (p. 4) rotula a coluna “Var. (%)”, mas a soma de efeitos principais não deve ser tratada como partição da variância total. Manter explícito que são valores reportados pela tabela, sem interpretá-los como parcelas aditivas."
+    }
+   ]
+  },
+  {
+   "lote": "lote_12",
+   "slug": "mebratie-2023-tracao-flexao-fibra-bambu-oleo-girassol",
+   "paginas_lidas": 13,
+   "paginas_total": 13,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_12",
+   "slug": "jiyas-2023-fibras-pseudoxytenanthera-modificadas",
+   "paginas_lidas": 13,
+   "paginas_total": 13,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_12",
+   "slug": "amaral-2023-ciclos-molhagem-secagem-dendrocalamus",
+   "paginas_lidas": 11,
+   "paginas_total": 11,
+   "veredito": "FIEL",
+   "achados": []
+  },
+  {
+   "lote": "lote_12",
+   "slug": "ranjan-2024-painel-particulas-cimento-bambu",
+   "paginas_lidas": 6,
+   "paginas_total": 6,
+   "veredito": "DIVERGE",
+   "achados": [
+    {
+     "tipo": "INVERSAO",
+     "texto": "- [INVERSAO] A ficha classifica o painel como “não estrutural” (§7), mas a fonte diz que as propriedades foram testadas “to assess the suitability of formed boards for structural purposes” (p. 2). A fonte também lista aplicações como partição, revestimento e mobiliário (p. 1). Reformular para distinguir a avaliação de adequação estrutural dos usos finais listados, sem afirmar uma classificação categórica que a fonte não estabelece."
+    }
+   ]
+  }
+ ],
+ "contagem": {
+  "fichas": 48,
+  "FIEL": 29,
+  "DIVERGE": 10,
+  "FIEL_COM_RESSALVA": 9,
+  "achados": {
+   "INVERSAO": 2,
+   "VALOR": 15,
+   "PAGINA": 5,
+   "ADERENCIA": 4,
+   "SUJEITO": 1,
+   "RESSALVA": 10,
+   "ELO": 1
+  }
+ }
+}
