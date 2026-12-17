@@ -24,6 +24,8 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `souza-et-al-2014-ferramentas-participativas.pdf`: **14 páginas**, 368954 bytes, sha256 `f79b2fddab3f159d0ebc26fe1e6c7ba52ade4547a1c380e919bd4f60c68d7450`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: SOUZA, T. J. M. et al., 2014 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **171 blocos** no crivo, **126 âncoras de corpo** (distribuição: {"nao_analisavel": 17, "corpo": 126, "fragmento": 27, "referencia": 1}).

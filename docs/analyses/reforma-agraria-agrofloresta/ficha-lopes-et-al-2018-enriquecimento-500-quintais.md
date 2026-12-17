@@ -24,6 +24,8 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `lopes-et-al-2018-enriquecimento-500-quintais.pdf`: **12 páginas**, 381718 bytes, sha256 `db454f56419c7b3aed545d84eb462c56d2e3ffad9dddb83d5a2ee11268b0ffd8`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: LOPES, P. R. et al., 2018 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **117 blocos** no crivo, **79 âncoras de corpo** (distribuição: {"nao_analisavel": 23, "fragmento": 9, "corpo": 79, "legenda": 5, "agradecimento": 1}).

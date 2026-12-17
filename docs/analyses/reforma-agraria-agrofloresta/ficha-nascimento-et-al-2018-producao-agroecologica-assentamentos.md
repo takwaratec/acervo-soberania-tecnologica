@@ -1,7 +1,7 @@
 ---
 tipo_documental: ficha-cientifica
 estado_documental: em-revisao-documental
-titulo: "Produção agroecológica em assentamentos de Teixeira de Freitas"
+titulo: "Produção agroecológica em assentamentos — soberania e segurança alimentar"
 data_revisao: 2026-12-17
 responsavel_curadoria: Fabio Takwara
 gaveta: reforma-agraria-agrofloresta
@@ -18,11 +18,13 @@ selo_documento: "SELO_nascimento-et-al-2018-producao-agroecologica-assentamentos
 declaracao_ia: "produção assistida por inteligência artificial; conferência na fonte e homologação são humanas"
 ---
 
-# Produção agroecológica em assentamentos de Teixeira de Freitas (2018)
+# Produção agroecológica em assentamentos — soberania e segurança alimentar (2018)
 
 ## O que a fonte é
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `nascimento-et-al-2018-producao-agroecologica-assentamentos.pdf`: **6 páginas**, 269963 bytes, sha256 `9725de2fcce1c1433e57480e5a4065a1fc80eb54edb2391c073678eade4b1dc6`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
+
+**Autoria e ano**: NASCIMENTO, M. V. do et al., 2018 [p. 1].
 
 ## O que a fonte sustenta
 

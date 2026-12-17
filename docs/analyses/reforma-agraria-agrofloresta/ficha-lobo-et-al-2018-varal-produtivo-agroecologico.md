@@ -24,6 +24,8 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `lobo-et-al-2018-varal-produtivo-agroecologico.pdf`: **6 páginas**, 281353 bytes, sha256 `bf1cb0c1e9c8c892b62c4c0c6396d3e10e1dac91c4fdaf09c0b19742b8a0ed26`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: LOBO, S. C. et al., 2018 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **62 blocos** no crivo, **29 âncoras de corpo** (distribuição: {"nao_analisavel": 20, "corpo": 29, "fragmento": 10, "legenda": 2, "agradecimento": 1}).

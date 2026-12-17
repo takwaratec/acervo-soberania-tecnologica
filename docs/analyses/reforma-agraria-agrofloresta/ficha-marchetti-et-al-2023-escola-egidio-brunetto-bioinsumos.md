@@ -24,6 +24,8 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.pdf`: **21 páginas**, 1044848 bytes, sha256 `6ed17edeaaf4a3975066c69db3a0d3740bd1e2268407f8cb033a2b9371d15b81`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: MARCHETTI, F. F. et al., 2023 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **549 blocos** no crivo, **408 âncoras de corpo** (distribuição: {"corpo": 408, "nao_analisavel": 84, "fragmento": 55, "legenda": 2}).

@@ -24,6 +24,8 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `machin-sosa-et-al-2012-revolucao-agroecologica.pdf`: **153 páginas**, 6639476 bytes, sha256 `cf2fc80e2f0cf386e21e65ba5a25a24208dae63049e280f6eda4392393be4e16`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: MACHÍN SOSA, B.; ROQUE JAIME, A. M.; ÁVILA LOZANO, D. R.; ROSSET, P. M., 2012 [p. 3].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **1571 blocos** no crivo, **903 âncoras de corpo** (distribuição: {"fragmento": 608, "corpo": 903, "agradecimento": 3, "nao_analisavel": 9, "numeracao": 15, "legenda": 33}).
