@@ -1,7 +1,7 @@
 ---
 tipo_documental: indice-tematico
 estado_documental: em-revisao-documental
-data_revisao: 2026-07-30
+data_revisao: 2026-12-17
 responsavel_curadoria: Fabio Takwara
 ---
 
