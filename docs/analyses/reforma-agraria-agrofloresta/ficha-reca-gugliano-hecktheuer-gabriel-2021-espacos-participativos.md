@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `reca-gugliano-hecktheuer-gabriel-2021-espacos-participativos.pdf`: **19 páginas com texto**, 341947 bytes, sha256 `08fc63b32708cc97318a237cbad71dc43bae9831a3daad7807e63d12cebf212a`, DOI 10.5335/hdtv.20n.3.11602. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: GUGLIANO, A. A.; HECKTHEUER, F. R.; GABRIEL, M. R., 2021 [p. 2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **559 blocos** no crivo, **404 âncoras de corpo** (distribuição: {"nao_analisavel": 8, "corpo": 404, "fragmento": 127, "referencia": 18, "legenda": 2}).
 - Unidades do motor: **11 ACEITA**, 379 REVISAR, 14 EXCLUÍDA (total 404).
+
+## Leitura (conferida por página)
+
+- O artigo. "Espaços participativos em projetos cooperativos sustentáveis: o caso do Projeto RECA, na Amazônia brasileira", Revista História: Debates e Tendências (Passo Fundo), v. 21, n. 1, p. 256-273, jan./abr. 2021, ISSN 2238-8885 [p. 1-2].
+- Premissa do resumo. O governo brasileiro tem adotado medidas de desenvolvimento econômico para a Amazônia que contrapõem o modelo de desenvolvimento sustentável, com discursos, normas e políticas que permitem a destruição de florestas e de populações tradicionais em detrimento de negócios [p. 2].
+- Objeto. O projeto RECA é estudado como caso de projeto cooperativo sustentável e de seus espaços participativos [p. 2].
 
 ## Limites declarados
 

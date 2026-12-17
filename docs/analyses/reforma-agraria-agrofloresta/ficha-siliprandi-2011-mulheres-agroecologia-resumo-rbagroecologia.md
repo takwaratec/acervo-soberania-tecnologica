@@ -25,10 +25,19 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `siliprandi-2011-mulheres-agroecologia-resumo-rbagroecologia.pdf`: **3 páginas com texto**, 113664 bytes, sha256 `ae16cd9bf57d154069e12c3338961d98e12df4f29690fabc30d8659713e1b263`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: SILIPRANDI, E. C., 2009 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **20 blocos** no crivo, **9 âncoras de corpo** (distribuição: {"nao_analisavel": 4, "corpo": 9, "fragmento": 7}).
 - Unidades do motor: **0 ACEITA**, 5 REVISAR, 4 EXCLUÍDA (total 9).
+
+## Leitura (conferida por página)
+
+- O texto. Resumo da tese de doutorado defendida na Universidade de Brasília (CDS, Política e Gestão Ambiental) em 06/04/2009, publicado em Revista Brasileira de Agroecologia 4(3):114-116 (2009) — o slug traz 2011, mas a publicação é de 2009 [p. 1 e p. 3].
+- Orientadoras. Laura Duarte (UnB) e Alicia Puleo (Universidad de Valladolid) [p. 1].
+- Objeto. Analisa trajetórias de vida de mulheres agricultoras que participam ativamente de movimentos agroecológicos formados no Brasil nos últimos trinta anos [p. 1].
+- Argumento. Sem as vertentes construtivistas do ecofeminismo não é possível entender os entraves à plena participação dessas mulheres na luta política nem os caminhos de sua militância feminista e ambientalista [p. 2]; o resumo em inglês registra que elas não se veem como vítimas do sistema nem como salvadoras do planeta [p. 3].
 
 ## Limites declarados
 

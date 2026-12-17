@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `reca-fgv-2016-conexao-local.pdf`: **21 páginas com texto**, 467512 bytes, sha256 `768cb8c150cc84d3e5855d435790732c48274fc30676f24aada9ae2dd8674b54`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: SILVA, F. R. M. da; SUÁREZ, N. L. C., 2016 — relatório final do Projeto Conexão Local, supervisão de A. I. T. Teixeira (UFAC) e F. Burgos [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **227 blocos** no crivo, **147 âncoras de corpo** (distribuição: {"fragmento": 60, "agradecimento": 1, "corpo": 147, "numeracao": 18, "referencia": 1}).
 - Unidades do motor: **7 ACEITA**, 139 REVISAR, 1 EXCLUÍDA (total 147).
+
+## Leitura (conferida por página)
+
+- O relatório. "Relatório final do Projeto Conexão Local — Projeto RECA (Reflorestamento Econômico Consorciado Adensado)", de estudantes do GVpesquisa/FGV, com supervisão de Ana Iris Tomás Teixeira (UFAC) e Fernando Burgos; localidade de Ponta do Abunã, Rondônia [p. 1].
+- Origem do assentamento. As políticas de povoamento foram estabelecidas pelo governo e delegadas ao INCRA, com o objetivo de levar àquela parte da Amazônia as práticas de desenvolvimento dos anos 1970; famílias do Sul e do Nordeste foram incentivadas a migrar [p. 4].
+- Achado sobre financiamento. Na visita ao projeto, os próprios produtores foram fiadores uns dos outros na conclusão dos contratos de financiamento de tratores, o que, para os autores, demonstra solidariedade e confiança entre os associados [p. 13].
 
 ## Limites declarados
 
