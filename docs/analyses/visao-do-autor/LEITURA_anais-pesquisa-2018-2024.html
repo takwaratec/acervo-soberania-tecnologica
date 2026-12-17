@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dez anos de pesquisa em bambu: o que eu fiz, o que está documentado e o que ainda não foi medido — Acervo Soberania Tecnológica</title>
+<meta name="description" content="Relato de trajetória da pesquisa em bambu, 2012–2024.">
+<style>
+:root { --tinta:#1a1a1a; --papel:#fbfaf7; --suave:#6b6b6b; --linha:#dcd8cf; --destaque:#4a5d4e; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--papel); color:var(--tinta);
+  font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  font-size:18px; line-height:1.68; }
+.wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:0; max-width:1240px; margin:0 auto; }
+nav { position:sticky; top:0; align-self:start; max-height:100vh; overflow:auto;
+  padding:32px 20px 40px 24px; border-right:1px solid var(--linha);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:13px; }
+nav h4 { margin:0 0 10px; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--suave); }
+nav a { display:block; color:var(--tinta); text-decoration:none; padding:3px 0 3px 8px;
+  border-left:2px solid transparent; }
+nav a:hover { border-left-color:var(--destaque); color:var(--destaque); }
+nav a.lvl1 { font-weight:600; margin-top:14px; }
+nav a.lvl2 { color:var(--suave); font-size:12.5px; }
+main { padding:56px 64px 120px; max-width:760px; }
+h1 { font-size:2.05rem; line-height:1.2; margin:0 0 .5rem; letter-spacing:-.01em; }
+h1 + h1 { margin-top:3.4rem; padding-top:2.2rem; border-top:2px solid var(--linha); }
+h2 { font-size:1.32rem; margin:2.6rem 0 .7rem; line-height:1.3; }
+h3 { font-size:1.08rem; margin:1.9rem 0 .5rem; color:#333; }
+p { margin:0 0 1.05rem; text-align:justify; hyphens:auto; }
+blockquote { margin:1.4rem 0; padding:14px 18px; background:#f3efe6; border-left:3px solid var(--destaque);
+  font-size:.95rem; }
+blockquote p:last-child { margin-bottom:0; }
+table { width:100%; border-collapse:collapse; margin:1.4rem 0; font-size:.87rem;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--linha); vertical-align:top; }
+th { background:#f2eee5; font-weight:600; }
+strong { color:#000; }
+code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.86em;
+  background:#f0ece2; padding:1px 5px; border-radius:3px; }
+ol, ul { margin:0 0 1.05rem; padding-left:1.4rem; }
+li { margin-bottom:.45rem; }
+hr { border:0; border-top:1px solid var(--linha); margin:3rem 0; }
+a { color:var(--destaque); }
+footer { margin-top:4rem; padding-top:1.4rem; border-top:1px solid var(--linha);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11.5px; color:var(--suave); }
+footer code { font-size:11px; }
+@media (max-width:900px) { .wrap { grid-template-columns:1fr; } nav { display:none; } main { padding:32px 22px 80px; } }
+@media print { nav { display:none; } .wrap { display:block; } main { max-width:none; padding:0; }
+  body { font-size:11pt; background:#fff; } h1 + h1 { page-break-before:always; } }
+
+#barra { position:fixed; top:0; left:0; height:3px; background:var(--destaque); width:0; z-index:9; }
+.cit { color:var(--suave); font-size:.82em; text-decoration:none; }
+.cit:hover { color:var(--destaque); }
+.ref { font-size:.92rem; line-height:1.5; margin:.35rem 0; }
+.ref .num { color:var(--suave); font-variant-numeric:tabular-nums; margin-right:.35em; }
+.lead { font-size:1.04rem; color:#333; }
+.chips { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:11px;
+  letter-spacing:.06em; text-transform:uppercase; color:var(--suave); margin:0 0 2.2rem;
+  padding-bottom:1rem; border-bottom:1px solid var(--linha); }
+.chips span { display:inline; margin-right:14px; }
+.chips .alerta { color:#8a3d1e; font-weight:700; }
+footer { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; }
+@media (max-width:900px) { #barra { height:2px; } }
+@media print { #barra { display:none; } }
+</style></head><body>
+<div id="barra"></div>
+<div class="wrap">
+<nav aria-label="Índice do documento">
+<h4>Neste documento</h4>
+<a class="lvl1" href="#o-que-estes-anais-reunem">O que estes Anais reúnem</a>
+<a class="lvl1" href="#a-trajetoria-ano-a-ano">A trajetória, ano a ano</a>
+<a class="lvl2" href="#2012-o-domo-que-rachou-em-quinze-dias">2012: o domo que rachou em quinze dias</a>
+<a class="lvl2" href="#2013-a-geracao-que-trocou-o-epoxi-pelo-vegetal-e-nao-tem-video">2013: a geração que trocou o epóxi pelo vegetal, e não tem vídeo</a>
+<a class="lvl2" href="#2014-2017-a-ponteira-de-aco-e-a-espera">2014–2017: a ponteira de aço e a espera</a>
+<a class="lvl2" href="#2018-a-oficina-do-primeiro-de-maio-o-forno-e-a-institucionalizacao">2018: a oficina do Primeiro de Maio, o forno e a institucionalização</a>
+<a class="lvl2" href="#2019-o-mutirao-do-bem-viver">2019: o Mutirão do Bem Viver</a>
+<a class="lvl2" href="#2020-2021-a-unidade-construida-e-a-coleta-que-a-pandemia-impediu">2020–2021: a unidade construída e a coleta que a pandemia impediu</a>
+<a class="lvl2" href="#o-mesmo-corpo-em-duas-capas">O mesmo corpo em duas capas</a>
+<a class="lvl2" href="#2023-2024-o-formulario-a-incubacao-o-abandono-da-patente">2023–2024: o formulário, a incubação, o abandono da patente</a>
+<a class="lvl2" href="#os-trabalhos-de-terceiros-e-os-que-nao-sao-meus">Os trabalhos de terceiros, e os que não são meus</a>
+<a class="lvl1" href="#o-que-eu-posso-afirmar-e-com-que-limite">O que eu posso afirmar, e com que limite</a>
+<a class="lvl2" href="#o-que-eu-retiro">O que eu retiro</a>
+<a class="lvl2" href="#o-que-fica-aberto">O que fica aberto</a>
+<a class="lvl1" href="#o-que-ainda-nao-foi-medido">O que ainda não foi medido</a>
+<a class="lvl1" href="#referencias">Referências</a>
+<a class="lvl1" href="#nota-de-autoria-e-assistencia">Nota de autoria e assistência</a>
+</nav>
+<main>
+<h1 id="abertura">Dez anos de pesquisa em bambu: o que eu fiz, o que está documentado e o que ainda não foi medido</h1>
+<p class="lead">Relato em primeira pessoa do que foi feito entre 2012 e 2024, do que está documentado e do que ainda não foi medido.</p>
+<div class="chips"><span class="alerta">Em revisão documental · não homologado</span><span>36 referências</span><span>2.485 palavras</span></div>
+<h1 id="o-que-estes-anais-reunem">O que estes Anais reúnem</h1>
+<p>Os Anais da pesquisa e trajetória de extensão (2018–2024) reúnem catorze iniciativas de pesquisa aplicada, extensão e desenvolvimento, de um curso de manuseio de bambu na Faculdade UnB Planaltina até um depósito de anterioridade autoral no Zenodo <a class="cit" href="#ref-1">1</a>. Escrevi essa síntese em 24 de julho de 2026, versão 3.0; é uma visão retrospectiva de quem fez, e não um documento institucional.</p>
+<p>Confrontada com o que existe em papel, relatório e vídeo, ela descreve com fidelidade uma trajetória de construção de capacidade — forno, curso, unidade de tratamento, extensão universitária — e não uma trajetória de resultado medido. A síntese responde bem à pergunta sobre o que foi feito, com quem e sob qual instituição. A pergunta que nenhuma peça responde é o que foi medido. E a própria síntese, em 2026, já diz que os resultados não foram coletados.</p>
+<h1 id="a-trajetoria-ano-a-ano">A trajetória, ano a ano</h1>
+
+<h2 id="2012-o-domo-que-rachou-em-quinze-dias">2012: o domo que rachou em quinze dias</h2>
+<p>Há três vídeos de julho e agosto de 2012 no acervo audiovisual <a class="cit" href="#ref-2">2</a>. Um deles traz a descrição mais repetida de toda a minha trajetória: "Geodésica de bambu 3V com 10 m de diâmetro. 120 varas e sem uso de ferramentas. Participação de 5 pessoas em 2 horas."</p>
+<p>O vídeo não diz o que eu digo agora <a class="cit" href="#ref-3">3</a>: a conexão era um esticador de cabo de aço partido ao meio, unido à ponta do bambu com resina epóxi, e o domo rachou em quinze dias. O poliuretano vegetal ainda não existia.</p>
+<p>O recorde de velocidade e a falha estrutural são o mesmo experimento. Dez metros em duas horas, cinco pessoas, sem ferramenta, e quinze dias de vida. Quem citar "2 h para 10 m" sem a rachadura está levando só a metade favorável de um ensaio que terminou mal. A velocidade de 2012 não prova mérito do sistema que veio depois. Ela mostra que o caminho sem poliuretano vegetal era rápido e frágil.</p>
+<h2 id="2013-a-geracao-que-trocou-o-epoxi-pelo-vegetal-e-nao-tem-video">2013: a geração que trocou o epóxi pelo vegetal, e não tem vídeo</h2>
+<p>Em 2013 a conexão passou a usar espuma expansiva vegetal, resina vegetal e cabo de aço flexível <a class="cit" href="#ref-3">3</a>. É a geração que sustenta toda a narrativa técnica posterior, e é exatamente a que não tem peça filmada localizada <a class="cit" href="#ref-4">4</a>. Nesse ponto o acervo de vídeos e o de papel não se encontram: tenho a memória e não tenho o registro.</p>
+<h2 id="2014-2017-a-ponteira-de-aco-e-a-espera">2014–2017: a ponteira de aço e a espera</h2>
+<p>Há um vídeo de fevereiro de 2015 com a "ponteira de aço e espuma vegetal para bambu" <a class="cit" href="#ref-2">2</a>, o mesmo sistema que reaparece no painel de 2018, filmado três anos antes. E há uma fotografia de conexão de 8 de maio de 2014, que não é "o domo de 2014".</p>
+<h2 id="2018-a-oficina-do-primeiro-de-maio-o-forno-e-a-institucionalizacao">2018: a oficina do Primeiro de Maio, o forno e a institucionalização</h2>
+<p>2018 é o ano em que a pesquisa sai da oficina e entra na instituição. O primeiro marco é o próprio curso, e ele é datado: de 28 de abril a 1º de maio de 2018, no campus da Faculdade UnB Planaltina, "Capacitação Básica para Manuseio do Bambu e Criação de Estruturas Arquitetônicas e Mobiliário — Impermeabilização, Imunização e Colagem com Poliuretano Vegetal de Mamona". O cartaz <a class="cit" href="#ref-5">5</a> anuncia a montagem, no último dia, de um icosaedro regular de 15 faces e 6 metros de diâmetro, com tratamento por fogo seguido de aplicação do poliuretano vegetal impermeabilizante, ponteiras metálicas fixadas com PU expandível, e visita ao bambuzal do Parque das Sucupiras.</p>
+<p>A realização é da Calangarte, Ateliê de Artes Livre e Economia Solidária (em outros documentos, CalangArte), com apoio da Faculdade UnB Planaltina e da Universidade de Brasília. A idealização e o projeto são meus: Fabio Fernandes Resk, o Takwara Rapuy, apresentado no cartaz como "pesquisador independente que há oito anos investiga o bambu na construção civil", que "foi desenvolvedor junto à empresa brasileira Imperveg Poliuretano Vegetal, do primeiro poliuretano vegetal expansível para fixação de partes metálicas no bambu". É a mesma geração técnica que o depoimento de 5 de dezembro descreve <a class="cit" href="#ref-3">3</a>: ponteira, espuma e resina vegetal.</p>
+<p>Eu lembro de cinco dias direto, com dezenas de alunos, "uma produção interessante" <a class="cit" href="#ref-6">6</a>. O papel é mais preciso que a memória. O relatório do curso, escrito pelo próprio coletivo, registra 106 respostas no formulário de inscrição e que "de 106 inscrições, mais de 60 pessoas participaram do curso" <a class="cit" href="#ref-7">7</a>, com taxa de R$ 40 antecipado e R$ 60 no dia, bolsas para pessoas em vulnerabilidade, e certificação pelo DEX/UnB sob a proposta de ação 60015 — a mesma SIEX cuja proposta estimava 75 participantes <a class="cit" href="#ref-8">8</a> <a class="cit" href="#ref-9">9</a>. Ficam duas datas para o mesmo curso: o cartaz diz 28/04 a 1º/05; o relatório, 29/04 a 02/05.</p>
+<p>O relatório também fecha uma pergunta que os Anais deixam aberta. O LaPeCFaS foi criado em julho de 2018 como desdobramento desse curso, no PEAC 60224, e o laboratório ainda não existia em abril <a class="cit" href="#ref-10">10</a>.</p>
+<p>Depois disso se cruzam os outros três marcos institucionais:</p>
+<ul><li><strong>FUP/UnB — LaPeCFaS, PEAC 60224.</strong> Extensão universitária com financiamento por acordo UnB / Ministério Público do Trabalho (PAJ 000608.2009.10.000/8-01), coordenação geral da Profª. Dra. Tânia Cristina da Silva Cruz, encerrado formalmente em 2022 por decisão da reitoria <a class="cit" href="#ref-1">1</a>.</li><li><strong>IFB, campus Planaltina — Pró-Grupos.</strong> Projeto submetido ao Edital 41/RIFB de 16/11/2018, "Produção de unidade de tratamento para bambu — tecnologia social de apoio à agricultura familiar", processo <code>23098.014691.2018-20</code> <a class="cit" href="#ref-11">11</a>.</li><li><strong>IBRAM/ESECAE.</strong> Manejo de bambu exótico invasor na Estação Ecológica de Águas Emendadas como fonte de matéria-prima <a class="cit" href="#ref-1">1</a>.</li></ul>
+<p>Os relatórios mensais de outubro e novembro de 2018 <a class="cit" href="#ref-12">12</a> <a class="cit" href="#ref-13">13</a> descrevem a montagem inicial do forno, a câmara de vapor, a estrutura de sustentação e a estufa. O vocabulário primário ali é "vaporização de tanino e secagem em estufa a lenha". Aqui há uma contradição: os Anais dizem "tratamento por vapor alcalino" <a class="cit" href="#ref-1">1</a>, e os relatórios de 2018 dizem tanino. Tanino e álcali não são a mesma química. Nenhuma peça nomeia o agente de forma a fechar a questão.</p>
+<p>O relatório final do PEAC, de 31 de agosto de 2019, assinado eletronicamente pelas duas coordenações — Fabio "Takwara" Resck, coordenador executivo, e Tânia Cristina Cruz, coordenadora geral —, dá o balanço oficial do contrato de 1º de setembro de 2018 a 30 de junho de 2019 <a class="cit" href="#ref-14">14</a>. Ele é autoavaliação favorável e declaração de escassez na mesma folha: objetivos alcançados "integralmente", metodologia "integralmente adequada", parcerias "integralmente" alcançadas; e, na pergunta sobre recursos financeiros, "NÃO" suficientes, com assinalados bolsas, material de consumo, espaço físico, serviços especializados, documentação, transporte, alimentação, e a frase que explica como o projeto andou: "A administração, custeio e execução da pesquisa e do projeto têm se mantido com os esforços e recursos pessoais do pesquisador/coordenador que assina este relatório." O texto também registra que o PEAC se vinculou aos editais RIFB 40 e 41/2018 do IFB e que a repercussão de mídia foi TV Justiça e TV Brasil.</p>
+<p>O relatório trimestral registra a matriz de tudo: julho a setembro de 2018, duas estruturas geodésicas, exposição no Banco do Brasil, e o manejo na ESECAE, de 3 a 6 de setembro, cerca de 900 m² de <em>Phyllostachys pubescens</em> cortados num bambuzal de cerca de 1 hectare, com retirada de ponteiras e transporte ao laboratório em 19 de setembro de 2018 <a class="cit" href="#ref-10">10</a>. A mesma página diz que a finalidade dos corpos de prova era serem "submetidos a testes laboratoriais de resistência e degradação": isso é planejamento, não é resultado.</p>
+<h2 id="2019-o-mutirao-do-bem-viver">2019: o Mutirão do Bem Viver</h2>
+<p>O relatório de atividades de dezembro de 2018 a janeiro de 2019 registra a experimentação em bioconstrução no Mutirão do Bem Viver, em Sobradinho, no Distrito Federal, junto à comunidade indígena Xukuru do Ororubá, com colmo roliço, hiperadobe e fechamento em terra <a class="cit" href="#ref-15">15</a>. Em setembro de 2019, o 1º Mutirão Agro Tecnológico Social e um artigo de divulgação marcam os dez anos de pesquisa empírica <a class="cit" href="#ref-1">1</a>.</p>
+<h2 id="2020-2021-a-unidade-construida-e-a-coleta-que-a-pandemia-impediu">2020–2021: a unidade construída e a coleta que a pandemia impediu</h2>
+<p>A peça mais completa é o relatório técnico final do PRO-GRUPOS, ANEXO VII, de 11 de maio de 2021, 29 páginas <a class="cit" href="#ref-16">16</a>. Ele traz duas frases que têm de ser lidas juntas:</p>
+<blockquote>"O método aplicado superou as expectativas de uma pesquisa acadêmica, propiciando a construção de uma unidade fabril pronta para entrar em operação com todas as etapas de produção definidas, da matéria prima ao produto final."</blockquote>
+<blockquote>"Os efeitos da COVID-19 foram cruciais na obstrução da coleta de resultados, no entanto, pelo que foi aqui demonstrado, existe ainda um universo a ser explorado."</blockquote>
+<p>A primeira frase é afirmação do relatório; a segunda é o reconhecimento, no mesmo relatório, de que os resultados não foram coletados. O que eu posso dizer é que o projeto entregou uma unidade de tratamento construída, com etapas definidas, e que a pandemia obstruiu a coleta. O que eu não posso dizer é que a unidade operava em escala, que o bambu tratado tinha durabilidade medida ou que o método foi validado.</p>
+<h2 id="o-mesmo-corpo-em-duas-capas">O mesmo corpo em duas capas</h2>
+<p>O relatório de 2021 circula em duas versões <a class="cit" href="#ref-17">17</a> <a class="cit" href="#ref-18">18</a>: uma com capa "ANEXO VII — Relatório Técnico Final" (IFB / Pró-Grupos; autoria declarada do "Mestre popular Fabio Takwara") e outra com capa "Relatório Final (PIBITI CNPq)" (bolsista Dinailza de Sousa Lima; orientador Vicente de Paulo Borges Virgolino da Silva; Brasília, 2020). Comparados os primeiros 20 mil caracteres normalizados, a similaridade é de 0,82, com 13 blocos idênticos acima de 400 caracteres somando 9.581 caracteres; as seções de resultados e conclusão são textualmente as mesmas. Eles se sobrepõem extensamente, mas o arquivo editável tem 45.594 caracteres normalizados contra 51.081 da versão em papel, e essa diferença não foi mapeada bloco a bloco.</p>
+<p>Qual capa é a correta, se houve dupla submissão consentida e quem redigiu o corpo são questões que eu tenho de responder — e, se for o caso, as instituições.</p>
+<h2 id="2023-2024-o-formulario-a-incubacao-o-abandono-da-patente">2023–2024: o formulário, a incubação, o abandono da patente</h2>
+<p>Em dezembro de 2023, o formulário ao Nature Awards / The Spinoff Prize <a class="cit" href="#ref-19">19</a> é o anteprojeto mais completo que existe da passagem de experiência a sistema de ensino: coleta e tratamento de bambu, poliuretano vegetal, estrutura geodésica, formação de "Bamboo Technicians" para uma rede de escolas técnicas. Nesse formulário aparece a expressão "our patented pressurized vapor infusion system".</p>
+<p>Isso é a síntese de uma contradição minha, não um fato. O Projeto de Proteção da Propriedade Intelectual de 31/10/2023 <a class="cit" href="#ref-20">20</a> propõe marca de certificação e duas patentes, sem número de pedido e sem protocolo. A palavra "patented" é do formulário e não tem lastro documental, e eu não a repito em texto nenhum. A formulação que eu sustento é: tecnologia em desenvolvimento aberto, sem proteção industrial, sob pesquisa independente — situação que declarei em 5 de dezembro de 2026 <a class="cit" href="#ref-3">3</a>.</p>
+<p>Junto com isso, a incubadora Nascente do CEFET-MG: proposta de fevereiro de 2023 <a class="cit" href="#ref-21">21</a>, pagamento de taxa em 2 de fevereiro de 2024 <a class="cit" href="#ref-22">22</a>, contrato de incubação não obtido <a class="cit" href="#ref-23">23</a>.</p>
+<h2 id="os-trabalhos-de-terceiros-e-os-que-nao-sao-meus">Os trabalhos de terceiros, e os que não são meus</h2>
+<p>Os Anais cruzam também pesquisas em que eu apoiei sem coautoria. A mais consistente é o PIBIT UniCEUB 2020–2021, "Painel Acústico de Baixo Custo e Impacto Ambiental", do bolsista Lucas Aciole Vanderlei Pereira, sob orientação da Profª. Dra. Ludmila de Araújo Correia, com prototipagem e apoio técnico da Takwara/Ecolaborativa <a class="cit" href="#ref-24">24</a>. É pesquisa de terceiro, não produção minha; o relatório final está em disco e ainda não</p>
+<h1 id="o-que-eu-posso-afirmar-e-com-que-limite">O que eu posso afirmar, e com que limite</h1>
+<p>Cinco afirmações eu sustento; duas eu retiro; três contradições ficam abertas e não fecho por escrito.</p>
+<table><thead><tr><th>Afirmação</th><th>O que sustenta</th><th>Limite</th></tr></thead><tbody><tr><td>Houve uma unidade de tratamento de bambu construída no IFB Planaltina, em projeto Pró-Grupos 2018–2021</td><td>projeto <a class="cit" href="#ref-11">11</a>, relatórios mensais <a class="cit" href="#ref-12">12</a> <a class="cit" href="#ref-13">13</a>, relatório final <a class="cit" href="#ref-16">16</a></td><td>construção, não operação em escala</td></tr><tr><td>A pesquisa se apoiou em extensão universitária com financiamento público (UnB/MPT)</td><td>anais <a class="cit" href="#ref-1">1</a>, relatórios PEAC <a class="cit" href="#ref-12">12</a> <a class="cit" href="#ref-13">13</a></td><td>participação, não vínculo empregatício <a class="cit" href="#ref-25">25</a></td></tr><tr><td>Existiu, em 2023, um desenho de programa de ensino do bambu para escolas técnicas</td><td>formulário <a class="cit" href="#ref-19">19</a>, proposta São Thomé <a class="cit" href="#ref-26">26</a></td><td>desenho, não currículo executado</td></tr><tr><td>A conexão de bambu atravessou quatro gerações, de 2012 a 2018</td><td>vídeos <a class="cit" href="#ref-2">2</a>, depoimento <a class="cit" href="#ref-3">3</a></td><td>duas gerações sem peça filmada <a class="cit" href="#ref-4">4</a> <a class="cit" href="#ref-27">27</a></td></tr><tr><td>Em outubro de 2023 havia plano escrito de validação laboratorial</td><td>roteiro TTR <a class="cit" href="#ref-28">28</a></td><td>plano, sem execução</td></tr></tbody></table>
+<h2 id="o-que-eu-retiro">O que eu retiro</h2>
+<ul><li><strong>"Validação científica em curso no CEFET-MG."</strong> O documento "Ensaios Destrutivos – 162" é uma impressão de página de laboratório <a class="cit" href="#ref-29">29</a> que declara não emitir laudo por falta de calibração. Não há laudo de bambu no acervo <a class="cit" href="#ref-30">30</a>.</li><li><strong>"Sistema patenteado."</strong> Não há depósito, exame nem concessão <a class="cit" href="#ref-20">20</a>. A expressão é do formulário de 2023 e eu a abandono como afirmação.</li></ul>
+<h2 id="o-que-fica-aberto">O que fica aberto</h2>
+<p><strong>A data de origem, 2010 ou 2011.</strong> A síntese fala em linha do tempo de 2010; a proposta São Thomé registra "Tecnologia Takwara Rapuy, nascida em São Thomé das Letras em 2011" <a class="cit" href="#ref-26">26</a>. São duas afirmações minhas, sem terceiro que as separe. Eu não escolho aqui.</p>
+<p><strong>O nome do coordenador no IFB.</strong> Os Anais grafam o docente como "Vicente Virgolino de Souza Neto". Eu declarei em 10 de dezembro de 2026 que não existe esse Souza Neto, e que o coordenador encarregado é Vicente Virgolino da Silva, outra pessoa, sem relação <a class="cit" href="#ref-31">31</a>. O nome errado é dos Anais e não deve ser usado como identidade de ninguém.</p>
+<p><strong>Quem assina como orientador na capa PIBITI</strong> continua não identificado: a capa traz "Vicente de Paulo Borges Virgolino da Silva", que eu também distingo do coordenador que reconheço <a class="cit" href="#ref-17">17</a>.</p>
+<p><strong>A cúpula de 2012 no Rio de Janeiro</strong> não tem cidade confirmada por nenhuma peça <a class="cit" href="#ref-32">32</a>: nenhum vídeo nem documento cita lugar.</p>
+<p><strong>Os 4 vídeos não catalogados</strong> dos 19 declarados no canal 1 <a class="cit" href="#ref-2">2</a> seguem sem identificação, e o domo de 2018 não foi filmado em nenhum dos três canais <a class="cit" href="#ref-27">27</a>.</p>
+<h1 id="o-que-ainda-nao-foi-medido">O que ainda não foi medido</h1>
+<ul><li><strong>Desempenho mecânico, durabilidade e eficácia.</strong> Não há ensaio, laudo nem medição de retenção de qualquer peça minha. Os relatórios do PEAC planejam os ensaios ("corpos de prova a serem submetidos") e anunciam a observação de durabilidade das estruturas do Mutirão, mas não entregam resultado <a class="cit" href="#ref-10">10</a> <a class="cit" href="#ref-33">33</a>.</li><li><strong>A data de origem</strong> em 2010 ou 2011: só ela existe como afirmação minha.</li><li><strong>A palavra "patenteado", "validado", "certificado" ou "operando em escala".</strong> Cada uma tem um documento que a contradiz.</li><li><strong>A peça primária.</strong> Os Anais são uma síntese, e uma síntese não tem a autoridade do documento institucional que ela resume.</li></ul>
+<p>E o projeto do CFDD eu não posso dizer que foi aprovado, nem que foi executado. O que existe é a proposta de 15/10/2018, R$ 7.155.000,00, da UnB sob coordenação da Profa. Dra. Tânia Cristina da Silva Cruz <a class="cit" href="#ref-34">34</a>, e proposta não é decisão. A frase "aprovado no mérito técnico pelo Conselho, porém sem alocação orçamentária" é minha, está nos Anais <a class="cit" href="#ref-1">1</a> e eu a repeti no depoimento <a class="cit" href="#ref-6">6</a>; nenhum terceiro a confere. Uma consulta pública em 16/12/2026 achou a Resolução CFDD nº 33, de 04/12/2018, que divulga o primeiro ciclo de priorização do Banco de Projetos: a lista traz dois projetos da UnB e não traz o meu <a class="cit" href="#ref-35">35</a>, embora minha proposta caia dentro do prazo do chamamento, de 17/09 a 28/10/2018. Isso não é recusa de mérito, é simplesmente falta de documento de deferimento <a class="cit" href="#ref-36">36</a>. O que fecharia a questão é certidão formal ao CFDD, com a ata da reunião que deliberou ou o processo SEI. Quanto a uma menção na CPI das ONGs, é lembrança minha, ainda não confirmada.</p>
+<p>O que eu posso dizer, e é mais estreito e mais honesto, é que houve vinte anos de prática construtiva documentada em peças datadas; que ela se institucionalizou entre 2018 e 2022 com três instituições públicas; que produziu uma unidade de tratamento construída, um programa de ensino desenhado e uma cadeia de conexões com quatro gerações e três peças filmadas; e que a validação laboratorial, embora planejada em outubro de 2023, não foi executada.</p>
+<p>Essa é a frase que eu consigo sustentar. Nada além dela.</p>
+<h1 id="referencias">Referências</h1>
+<p class="ref" id="ref-1"><span class="num">[1]</span> Anais da pesquisa 2018–2024, v3.0.</p>
+<p class="ref" id="ref-2"><span class="num">[2]</span> canal de vídeos 2012–2021.</p>
+<p class="ref" id="ref-3"><span class="num">[3]</span> depoimento, 5/12/2026.</p>
+<p class="ref" id="ref-4"><span class="num">[4]</span> vídeo de 2013 (não localizado).</p>
+<p class="ref" id="ref-5"><span class="num">[5]</span> cartaz da oficina, 28/04–1º/05/2018.</p>
+<p class="ref" id="ref-6"><span class="num">[6]</span> depoimento, 16/12/2026.</p>
+<p class="ref" id="ref-7"><span class="num">[7]</span> relatório do curso de abril–maio/2018.</p>
+<p class="ref" id="ref-8"><span class="num">[8]</span> proposta SIEX 60015, UnB/DEX 2018.</p>
+<p class="ref" id="ref-9"><span class="num">[9]</span> inscrições do curso, 106 respostas.</p>
+<p class="ref" id="ref-10"><span class="num">[10]</span> relatório LaPeCFaS, julho–setembro/2018.</p>
+<p class="ref" id="ref-11"><span class="num">[11]</span> projeto Edital 41/RIFB 2018.</p>
+<p class="ref" id="ref-12"><span class="num">[12]</span> relatório mensal LaPeCFaS, outubro/2018.</p>
+<p class="ref" id="ref-13"><span class="num">[13]</span> relatório mensal LaPeCFaS, novembro/2018.</p>
+<p class="ref" id="ref-14"><span class="num">[14]</span> relatório final de coordenador do PEAC 60224, 31/08/2019.</p>
+<p class="ref" id="ref-15"><span class="num">[15]</span> relatório do Mutirão do Bem Viver, 12/2018–1/2019.</p>
+<p class="ref" id="ref-16"><span class="num">[16]</span> relatório técnico final PRO-GRUPOS, 11/05/2021.</p>
+<p class="ref" id="ref-17"><span class="num">[17]</span> relatório final PIBITI CNPq, capa 2020.</p>
+<p class="ref" id="ref-18"><span class="num">[18]</span> versão curta da capa PIBITI.</p>
+<p class="ref" id="ref-19"><span class="num">[19]</span> formulário Nature Awards 2023.</p>
+<p class="ref" id="ref-20"><span class="num">[20]</span> projeto de propriedade intelectual 2023.</p>
+<p class="ref" id="ref-21"><span class="num">[21]</span> proposta à incubadora Nascente 2023.</p>
+<p class="ref" id="ref-22"><span class="num">[22]</span> comprovante de taxa 2024.</p>
+<p class="ref" id="ref-23"><span class="num">[23]</span> contrato de incubação Nascente (não obtido).</p>
+<p class="ref" id="ref-24"><span class="num">[24]</span> PIBIT UniCEUB, painel acústico 2020–2021.</p>
+<p class="ref" id="ref-25"><span class="num">[25]</span> IFB, declaração institucional 2022.</p>
+<p class="ref" id="ref-26"><span class="num">[26]</span> peça programática São Thomé das Letras 2023.</p>
+<p class="ref" id="ref-27"><span class="num">[27]</span> vídeo do domo de 2018 (não localizado).</p>
+<p class="ref" id="ref-28"><span class="num">[28]</span> roteiro de ensaios TTR, 20/10/2023.</p>
+<p class="ref" id="ref-29"><span class="num">[29]</span> página do laboratório CEFET-MG 2023.</p>
+<p class="ref" id="ref-30"><span class="num">[30]</span> laudo de ensaio destrutivo (não obtido).</p>
+<p class="ref" id="ref-31"><span class="num">[31]</span> depoimento, 10/12/2026.</p>
+<p class="ref" id="ref-32"><span class="num">[32]</span> cúpula de 2012 no Rio de Janeiro (sem fonte de lugar).</p>
+<p class="ref" id="ref-33"><span class="num">[33]</span> relatório LaPeCFaS, dezembro/2018–janeiro/2019.</p>
+<p class="ref" id="ref-34"><span class="num">[34]</span> proposta ao Edital CFDD, 15/10/2018.</p>
+<p class="ref" id="ref-35"><span class="num">[35]</span> Resolução CFDD nº 33, 4/12/2018.</p>
+<p class="ref" id="ref-36"><span class="num">[36]</span> comprovante de deferimento do CFDD (não obtido).</p>
+<h1 id="nota-de-autoria-e-assistencia">Nota de autoria e assistência</h1>
+<p>Escrevo em primeira pessoa porque o relato é meu: a trajetória, os depoimentos, as datas e as decisões de identidade são minha responsabilidade. Onde atribuo uma afirmação a um documento, atribuo o que o documento diz, e não o que eu gostaria que dissesse. A conferência das fontes foi feita contra os documentos primários.</p>
+<p>Quanto ao uso de ferramentas de assistência: uma ferramenta de IA produz frase convincente mesmo quando o dado não a sustenta, e o resultado parece igualmente seguro quando está certo e quando está errado. Por isso cada número e cada data deste texto foram conferidos contra o documento de origem, e eu não sustento afirmação que não possa remeter a uma peça. A leitura e a redação contaram com essa assistência; a curadoria e a responsabilidade são minhas.</p>
+<p>Este texto está em revisão documental e não está homologado. Não é parecer, revisão sistemática, pedido de homologação nem comprovação de vínculo. É leitura de conjunto da minha própria trajetória, escrita para que eu e quem me ler saibamos exatamente o que pode ser dito.</p>
+</main></div>
+<script>
+(function () {
+  var b = document.getElementById('barra');
+  function passo() {
+    var h = document.documentElement;
+    var p = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    b.style.width = (p * 100) + '%';
+  }
+  addEventListener('scroll', passo, {passive:true});
+  addEventListener('resize', passo);
+  passo();
+})();
+</script>
+</body></html>
