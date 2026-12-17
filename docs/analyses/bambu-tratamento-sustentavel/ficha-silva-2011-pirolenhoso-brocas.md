@@ -15,7 +15,7 @@ versao: 1
 data_revisao: 2026-12-08
 responsavel_curadoria: Fabio F. Resck
 assistencia_documental: "agente de IA, sujeito a revisao humana"
-gaveta: bambu-tratamento
+gaveta: bambu-tratamento-sustentavel
 frente: BAMBU-TRATAMENTO
 fonte_primaria: "PDF de 157 paginas e 6103773 bytes, com camada de texto em 156 paginas; a pagina 4 nao tem texto; sem aviso de OCR; tabelas e figuras em imagem"
 pacote_fonte_privado: "/Users/fabiotakwara/Documents/GitHub/acervo-soberania-tecnologica/_privado/fontes-academicas/2011-silva-tratamento-pirolenhoso-bambu/original.pdf"

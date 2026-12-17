@@ -48,6 +48,14 @@ Quatro fichas, movidas de `bambu-tratamento` com hash conferido e link reapontad
 
 Tratamento com pirolenhoso muda de pergunta. Num preservante industrial, a pergunta é retenção e lixiviação de um princípio ativo conhecido, com norma que fixa o limite. No pirolenhoso, o que se aplica é uma mistura não padronizada, e a pergunta que as obras medem é outra: dose, tempo de imersão e o que a mistura faz ao organismo-alvo. Juntar as duas na mesma gaveta obrigava o índice a explicar, em cada leitura, de qual regime se estava falando.
 
+## O estado da arte
+
+[`estado-da-arte-tratamento-sustentavel.md`](estado-da-arte-tratamento-sustentavel.md) é a peça da gaveta,
+escrita a partir das quatro fichas. A tese é que os quatro processos são viáveis e baratos, mas nenhum
+demonstra contra a testemunha que preserva o bambu: os dois ensaios brasileiros medem resultado nulo (fungo e
+broca), o resultado positivo foi medido em seringueira, e o relatório de bi-óleo é proposta de método. A peça
+tem oito partes e glossário para leitor leigo.
+
 ## Estado
 
-Quatro fichas, todas em `em-revisao-documental`, nenhuma homologada. A gaveta nasce pela partição, e a partição não homologa conteúdo: o que mudou foi o endereço, e o `sha256` de cada ficha prova que o conteúdo é o mesmo.
+Quatro fichas e a peça do estado da arte, todas em `em-revisao-documental`, nenhuma homologada. A gaveta nasce pela partição, e a partição não homologa conteúdo: o que mudou foi o endereço, e o `sha256` de cada ficha prova que o conteúdo é o mesmo.
