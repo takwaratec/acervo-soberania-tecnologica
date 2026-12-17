@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `siliprandi-2009-mulheres-agroecologia.pdf`: **292 páginas com texto**, 2218111 bytes, sha256 `729d03a9dc40c4b5ffa52dd953d30456246d6f2224f1f757de0ffb294ea31d0a`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: SILIPRANDI, E. C., 2009 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **7395 blocos** no crivo, **6325 âncoras de corpo** (distribuição: {"fragmento": 753, "corpo": 6325, "nao_analisavel": 16, "agradecimento": 1, "numeracao": 283, "legenda": 10, "referencia": 7}).
 - Unidades do motor: **54 ACEITA**, 6061 REVISAR, 210 EXCLUÍDA (total 6325).
+
+## Leitura (conferida por página)
+
+- A tese. "Mulheres e agroecologia: a construção de novos sujeitos políticos na agricultura familiar", tese de doutorado em Desenvolvimento Sustentável, Universidade de Brasília, abril de 2009, 292 p. [p. 1].
+- Rede de pesquisa. Os agradecimentos registram que a pesquisa se apoiou em documentos e contatos de uma rede de movimentos agroecológicos, e que muitas agricultoras já se mostram cansadas da discussão acadêmica, por vezes sentindo-se usadas por pesquisadores cujos resultados não retornam à comunidade [p. 6].
+- Cautela declarada. A autora espera não decepcionar as agricultoras e assessoras que a receberam — registro que vale como limite do próprio método de pesquisa-ação [p. 6].
 
 ## Limites declarados
 

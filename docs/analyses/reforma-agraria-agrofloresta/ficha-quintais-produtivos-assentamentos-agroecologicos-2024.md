@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `quintais-produtivos-assentamentos-agroecologicos-2024.pdf`: **6 páginas**, 1760820 bytes, sha256 `ec1a359e1a2faa997e828942523fc4bbc5c3151d49b96f464ff07d828a2b513e`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: SILVA, F. O. C.; LOPES, P. R., 2024 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **69 blocos** no crivo, **51 âncoras de corpo** (distribuição: {"corpo": 51, "fragmento": 12, "nao_analisavel": 6}).
 - Unidades do motor: **2 ACEITA**, 35 REVISAR, 14 EXCLUÍDA (total 51).
+
+## Leitura (conferida por página)
+
+- O texto. Resumo expandido (Eixo Temático: Manejo de Agroecossistema) de Felipe Otávio Campelo Silva (UFSB/EPAAEB) e Paulo Rogério Lopes (UFPR), sobre os quintais produtivos como ferramenta de fortalecimento do Projeto Assentamentos Agroecológicos do Extremo Sul da Bahia [p. 1].
+- Contexto do território. No Extremo Sul da Bahia predominam os monocultivos de eucalipto, com a Suzano Celulose como maior produtora do país (2,3 milhões de hectares, com previsão de chegar a 9 milhões); os conflitos agrários decorrentes levaram à conquista de 17 assentamentos pelo MST, beneficiando cerca de 1.650 famílias em nove municípios [p. 3].
+- Quintais e serviços ecossistêmicos. Nos quintais produtivos as espécies nativas não são só inseridas de forma intencional: há também dispersão de sementes pela fauna e flora local [p. 2].
 
 ## Limites declarados
 

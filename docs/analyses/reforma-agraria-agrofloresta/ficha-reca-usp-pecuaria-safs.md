@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `reca-usp-pecuaria-safs.pdf`: **127 páginas com texto**, 5517569 bytes, sha256 `8595f413975fab91a28b928f164b0a4296933d08dd77e559dca20b76c767f508`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: LEITE, N. C. M., 2023 [p. 1-2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **3380 blocos** no crivo, **2120 âncoras de corpo** (distribuição: {"nao_analisavel": 22, "fragmento": 884, "corpo": 2120, "numeracao": 140, "agradecimento": 1, "legenda": 88, "referencia": 125}).
 - Unidades do motor: **52 ACEITA**, 1986 REVISAR, 82 EXCLUÍDA (total 2120).
+
+## Leitura (conferida por página)
+
+- A dissertação. "A pecuária e os SAFs no Projeto RECA, Amazônia: é o PSA o incentivo que faltava?", de Natália Cancela Moreira Leite, PROCAM/IEE-USP, 2023, orientador Paulo Antonio de Almeida Sinisgalli [p. 1-2].
+- Problema. O resumo registra que a pecuária extensiva é apontada como um dos principais agentes de devastação da Amazônia e que soluções de uso sustentável e recuperação de áreas degradadas, como cadeias de bioeconomia, são vistas como vias para reduzir essa tendência [p. 9].
+- O caso. O Projeto RECA é tratado como iniciativa pioneira de cooperativa agroindustrial comunitária de produtos da sociobiodiversidade em Rondônia, baseada em sistemas agroflorestais; o texto observa, porém, o avanço da pecuária extensiva [p. 9].
 
 ## Limites declarados
 

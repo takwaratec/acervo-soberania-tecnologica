@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `miccolis-et-al-2016-restauracao-ecologica-safs.pdf`: **266 páginas com texto**, 26611233 bytes, sha256 `2803d40a79d7e92e5a9da662f82270295ed0f0efa2dc6ed252f0615bf68e417f`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: MICCOLIS, A.; PENEIREIRO, F. M.; MARQUES, H. R.; VIEIRA, D. L. M.; ARCO-VERDE, M. F.; HOFFMANN, M. R.; REHDER, T.; PEREIRA, A. V. B., 2016 [p. 2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **2739 blocos** no crivo, **1289 âncoras de corpo** (distribuição: {"fragmento": 1036, "numeracao": 258, "agradecimento": 3, "corpo": 1289, "nao_analisavel": 105, "legenda": 48}).
 - Unidades do motor: **21 ACEITA**, 1230 REVISAR, 38 EXCLUÍDA (total 1289).
+
+## Leitura (conferida por página)
+
+- O guia. "Restauração ecológica com sistemas agroflorestais: como conciliar conservação com produção — opções para Cerrado e Caatinga", guia técnico do ICRAF Brasil, 2016 [p. 2].
+- Estrutura. O sumário abre com a Parte 1, "Diagnóstico, desenho e implantação de SAFs em diferentes contextos", com introdução, contexto do Cerrado e da Caatinga e "Sistemas agroflorestais: benefícios e desafios socioambientais" [p. 7].
+- Opções apresentadas. O guia traz opções numeradas, entre elas "SAF forrageiro para a Caatinga" (opção 8), "Restauração de áreas degradadas na Caatinga com agroflorestas" (opção 9), "Proteção e restauração de nascentes com agroflorestas" (opção 10) e "Quintais agroflorestais" (opção 11) [p. 8].
 
 ## Limites declarados
 

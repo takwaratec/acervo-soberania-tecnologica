@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `cbsaf-ventura-et-al-2016-producao-bibliografica.pdf`: **3 páginas com texto**, 139047 bytes, sha256 `f9e88bcd50516fb5edc39896e3b693f61d60dea7516d55dc273b2f97c063903c`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: VENTURA, J. P.; REBELATO, B. F.; BARBOSA, L. F.; ALENCAR, M. de C. F.; AVENTURIER, P., 2016 — a autoria está impressa em [p. 1]; o ano não aparece no corpo do texto, com apoio no metadado de criação do PDF (2016-09-01) e do registro da fonte.
+
 ## O que a fonte sustenta
 
 - O medido no lote: **24 blocos** no crivo, **13 âncoras de corpo** (distribuição: {"fragmento": 7, "corpo": 13, "nao_analisavel": 4}).
 - Unidades do motor: **0 ACEITA**, 7 REVISAR, 6 EXCLUÍDA (total 13).
+
+## Leitura (conferida por página)
+
+- O trabalho. "Identificação e caracterização da produção bibliográfica dos CBSAFs: 1994-2013", de graduandos da FAJ, da Embrapa Meio Ambiente e do INRA/Avignon [p. 1].
+- Objetivo. Explorar a literatura técnico-científica publicada nos nove Congressos Brasileiros de Sistemas Agroflorestais (CBSAFs) para caracterizar autorias e instituições, tipos de publicação, temas, áreas de produção, evolução temporal, regiões dos estudos e políticas públicas envolvidas, e identificar novos desafios para a pesquisa em sistemas agroflorestais, com técnicas cientométricas, para subsidiar análises de desenho e arranjo, estratificação, espécies utilizadas, manejo, interações entre plantas e animais, etapas de produção e dados técnicos e econômicos [p. 1-2].
+- Fontes de informação. Bases enumeradas no resumo: SciELO, Base de Dissertações e Teses do IBICT, CAPES, Web of Science e Scopus [p. 1].
 
 ## Limites declarados
 

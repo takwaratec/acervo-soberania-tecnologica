@@ -30,6 +30,13 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 - O medido no lote: **3672 blocos** no crivo, **2136 âncoras de corpo** (distribuição: {"fragmento": 1080, "corpo": 2136, "numeracao": 173, "nao_analisavel": 8, "legenda": 69, "referencia": 205, "agradecimento": 1}).
 - Unidades do motor: **46 ACEITA**, 1974 REVISAR, 116 EXCLUÍDA (total 2136).
 
+## Leitura (conferida por página)
+
+- Pergunta da tese. Se é possível encurtar o pousio, como praticado pelos agricultores, mantendo a vitalidade da biomassa da vegetação de pousio e, com ela, o estoque de carbono do sistema [p. 107]. A motivação foi a possibilidade de superar os efeitos do encurtamento do pousio na agricultura de derruba e queima [p. 107].
+- Sistema-base. Milho e mandioca; o milho ficou no campo os quatro primeiros meses, sem competição da capoeira recém-queimada (considerado monocultivo); a mandioca compartilhou os recursos com as árvores plantadas por oito meses, até a colheita, um ano após o plantio [p. 107].
+- Capacidade produtiva e espaçamento. As espécies de enriquecimento, em média, não diferiram entre si no impacto sobre o peso seco dos tubérculos de mandioca; o espaçamento de 2 m x 2 m apareceu como o que mais favoreceu a mandioca [p. 107].
+- Conclusões [p. 120 do PDF; rodapé 114, o sumário lista a seção em 113]. As espécies plantadas, independentemente do espaçamento, não tiveram impacto negativo nos pesos seco e fresco das raízes de mandioca; o plantio em 1 m x 1 m deve ser considerado com cuidado quando a produção de alimentos é o objetivo; lavoura e vegetação de pousio natural não suprimiram a sobrevivência das árvores plantadas; após o período de cultivo, a vegetação de pousio espontânea influenciou o crescimento das árvores; d) o acúmulo de biomassa do pousio enriquecido em 2 anos de pousio, com o plantio de árvores, equivaleu ao de até 5 anos de pousio natural, ganho de 3 anos para o agricultor [p. 120].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

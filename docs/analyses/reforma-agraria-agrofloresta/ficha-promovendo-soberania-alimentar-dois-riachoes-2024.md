@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `promovendo-soberania-alimentar-dois-riachoes-2024.pdf`: **6 páginas**, 1365097 bytes, sha256 `827e4bb1e60544c03cf2315362121c84e8c1670c57938f9a4042eadb544c296a`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: SANTANA, L. da S.; FREITAS, H. I. de, 2024 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **57 blocos** no crivo, **37 âncoras de corpo** (distribuição: {"fragmento": 8, "corpo": 37, "nao_analisavel": 8, "numeracao": 3, "referencia": 1}).
 - Unidades do motor: **0 ACEITA**, 26 REVISAR, 11 EXCLUÍDA (total 37).
+
+## Leitura (conferida por página)
+
+- O texto. Resumo expandido (Eixo Temático: Campesinato e Soberania Alimentar) de Larissa da Silva Santana e Hingryd Inácio de Freitas (Instituto Federal da Bahia), sobre a experiência agroecológica do Assentamento Dois Riachões, no Litoral Sul da Bahia [p. 1].
+- Quadro da fome. O texto cita 125,2 milhões de brasileiros que passaram por algum grau de insegurança alimentar e 33,1 milhões de pessoas que não têm o que comer [p. 2].
+- Concentração fundiária. Aproximadamente 1% dos estabelecimentos rurais detêm cerca de 47,5% das terras usadas para a produção agropecuária no país (IBGE, 2017); o Brasil lidera o ranking mundial de uso de agrotóxicos [p. 2].
 
 ## Limites declarados
 

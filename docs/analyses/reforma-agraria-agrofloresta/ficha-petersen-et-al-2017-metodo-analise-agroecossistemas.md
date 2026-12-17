@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `petersen-et-al-2017-metodo-analise-agroecossistemas.pdf`: **248 páginas com texto** (PDF de 250 páginas; a última não tem texto), 5581035 bytes, sha256 `e6d9dca0fbadb0f9e41f980acaaa98596420e7393d3927aba9e3729f58bf9250`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: PETERSEN, P. et al.; Articulação Nacional de Agroecologia, AS-PTA, 2017 [p. 5].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **2282 blocos** no crivo, **802 âncoras de corpo** (distribuição: {"fragmento": 1001, "corpo": 802, "numeracao": 346, "legenda": 81, "nao_analisavel": 1, "referencia": 51}).
 - Unidades do motor: **21 ACEITA**, 753 REVISAR, 28 EXCLUÍDA (total 802).
+
+## Leitura (conferida por página)
+
+- A obra. "Método de análise econômico-ecológica de agroecossistemas", publicação da AS-PTA e da Agroecologia [p. 1-2].
+- Base teórica. O sumário organiza a base conceitual em torno da centralidade do trabalho na reprodução social, da invisibilização do trabalho e do primado da mercadoria, das rupturas da economia feminista e do agroecossistema como sistema econômico-ecológico, com metabolismo socioecológico, delimitação, estrutura e funcionamento do agroecossistema e estilos de gestão [p. 7].
+- Procedimentos. O método prevê entrevista semiestruturada (etapa 1), linha do tempo do agroecossistema, modelização do agroecossistema (estrutura, funcionamento econômico-ecológico) e análise qualitativa, com atenção ao caráter aproximativo da análise [p. 8].
 
 ## Limites declarados
 

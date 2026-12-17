@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `marchetti-et-al-2023-escola-egidio-brunetto-bioinsumos.pdf`: **21 páginas**, 1044848 bytes, sha256 `6ed17edeaaf4a3975066c69db3a0d3740bd1e2268407f8cb033a2b9371d15b81`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: MARCHETTI, F. F. et al., 2023 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **549 blocos** no crivo, **408 âncoras de corpo** (distribuição: {"corpo": 408, "nao_analisavel": 84, "fragmento": 55, "legenda": 2}).
 - Unidades do motor: **7 ACEITA**, 379 REVISAR, 22 EXCLUÍDA (total 408).
+
+## Leitura (conferida por página)
+
+- O artigo. Revista Brasileira de Agroecologia, v. 18, n. 1, p. 193-213 (2023), DOI 10.33240/rba.v18i1.23695, CC BY-NC-SA [p. 1-2]; trata das experiências agroecológicas da Escola Popular de Agroecologia e Agrofloresta Egídio Brunetto e do seu potencial para o desenvolvimento de bioinsumos no Extremo Sul da Bahia [p. 1].
+- Ponto de partida. O uso de bioinsumos no mundo é tão diversificado quanto antigo: há relatos do século III a.C. na China, com uso de formigas predadoras no controle de pragas em Citrus; no Brasil, o texto cita Bettiol (2022, p. 21) sobre o primeiro projeto bem-sucedido de controle biológico [p. 2].
+- Debate em disputa. Há um debate intenso sobre o tema envolvendo movimentos sociais, empresas nacionais e multinacionais, proprietários rurais e órgãos públicos de pesquisa e regulação, com concepções distintas sobre os parâmetros do marco regulatório [p. 3].
 
 ## Limites declarados
 

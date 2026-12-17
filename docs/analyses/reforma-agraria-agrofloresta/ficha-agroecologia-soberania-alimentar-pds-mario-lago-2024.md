@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `agroecologia-soberania-alimentar-pds-mario-lago-2024.pdf`: **5 páginas**, 1347618 bytes, sha256 `ed49ee106f7f32af0a610b8c83921a66aa4d604ab57e09d723475ab98426e7de`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: VERON, A. C. O.; CARVALHO, J. G. de, 2024 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **48 blocos** no crivo, **36 âncoras de corpo** (distribuição: {"corpo": 36, "nao_analisavel": 7, "fragmento": 5}).
 - Unidades do motor: **7 ACEITA**, 20 REVISAR, 9 EXCLUÍDA (total 36).
+
+## Leitura (conferida por página)
+
+- O texto. Resumo expandido (Eixo Temático: Campesinato e Soberania Alimentar) de Ana Claudia Olartechea Veron e Joelson Gonçalves de Carvalho (UFSCar), sobre agroecologia e soberania alimentar no PDS Mário Lago [p. 1].
+- Premissa. A zona rural concentra os mais elevados índices de pobreza e insegurança alimentar do país; a pesquisa busca compreender como as práticas agroecológicas se relacionam com a soberania alimentar [p. 1].
+- Escolha do caso. O PDS Mário Lago se destaca por apresentar modelo de produção agrícola que contrasta com o setor sucroalcooleiro dominante na região de Ribeirão Preto, município considerado a "capital nacional do agronegócio" [p. 2].
 
 ## Limites declarados
 

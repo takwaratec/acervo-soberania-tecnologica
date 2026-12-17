@@ -30,6 +30,15 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RECUPERADOS-20261217-R1`
 - O medido no lote: **203 blocos** no crivo, **93 âncoras de corpo** (distribuição: {"fragmento": 87, "nao_analisavel": 10, "corpo": 93, "numeracao": 8, "legenda": 5}).
 - Unidades do motor: **2 ACEITA**, 73 REVISAR, 18 EXCLUÍDA (total 93).
 
+## Leitura (conferida por página)
+
+- Nota de páginas. As citações são do recorte custodiado (11 p.; `original.pdf`); a página N do recorte é a página 251+N do PDF do volume ICRAF de 554 p. (impressa 244+N). O volume integral está em `fontes/sa-1989-meteorology-applied-to-agroforestry-systems-i/volume-icraf-1989.pdf`.
+- Objetivo declarado. Há interesse crescente pelos sistemas agroflorestais na Amazônia brasileira, principalmente em terra firme; é evidente a necessidade de intensificar a pesquisa em várias disciplinas, inclusive agrometeorologia, para reduzir os riscos desse empreendimento; o capítulo apresenta caracterização geral da área, os principais sistemas agroflorestais praticados, a informação agrometeorológica disponível e prioridades de pesquisa [p. 1 do recorte].
+- Clima. As diferenças climáticas mais significativas na região são de chuva: a precipitação média anual varia de 1.500 mm a 3.500 mm, com distribuição bimodal; o período mais chuvoso vai de dezembro a maio e o segundo, de menor chuva (e maior variabilidade), de julho a novembro [p. 3 do recorte].
+- Solos. A região se divide em planalto (terra firme) e planície aluvial; no planalto predominam os Latossolos (Oxisols), em menores proporções Ultisols e Alfisols, com restrições químicas e nutricionais [p. 4 do recorte].
+- Onde estão os sistemas. Vários tipos de sistemas agroflorestais com alto percentual de espécies nativas, em áreas experimentais e de produtores, principalmente nos estados do Amazonas, Rondônia e Pará [p. 5 do recorte].
+- Prioridades. Lista de prioridades de pesquisa em meteorologia aplicada a agroflorestas, começando pela análise climática das áreas de estabelecimento de sistemas presentes ou futuros [p. 9 do recorte].
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

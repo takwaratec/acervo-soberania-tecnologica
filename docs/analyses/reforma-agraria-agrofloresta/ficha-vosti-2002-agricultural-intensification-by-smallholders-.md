@@ -30,6 +30,10 @@ Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` co
 - O medido no lote: **1905 blocos** no crivo, **37 âncoras de corpo** (distribuição: {"corpo": 37, "fragmento": 1603, "referencia": 1, "numeracao": 222, "agradecimento": 1, "legenda": 41}).
 - Unidades do motor: **0 ACEITA**, 14 REVISAR, 23 EXCLUÍDA (total 37).
 
+## Leitura (bloqueada — texto do PDF ilegível)
+
+O PDF do lote tem camada de texto corrompida: a extração devolve, quase toda, códigos de controle (teste `isalnum` sobre o texto de `get_text()` do PyMuPDF: 4,7%; no mesmo teste, almeida-2008 dá 74% e smith-1998 dá 81%). Não foi possível ler a obra sem OCR. As contagens do motor nesta ficha (blocos e âncoras de corpo) medem esses códigos de controle e não são medida do conteúdo da fonte — não usar até OCR declarado.
+
 ## Limites declarados
 
 - A contagem é textual, bloco a bloco; um dado pode tratar do tema sem usar a palavra.

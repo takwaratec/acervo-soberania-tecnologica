@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `agriculturas-2007-organizacoes-locais-desenvolvimento.pdf`: **36 páginas com texto**, 2376696 bytes, sha256 `3d3ea023cdbe583d78ebecb384116a7106e3f8713ce16aafeed991f9d8f5b035`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: agriculturas, 2007 [p. 1].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **517 blocos** no crivo, **305 âncoras de corpo** (distribuição: {"fragmento": 195, "corpo": 305, "nao_analisavel": 12, "referencia": 5}).
 - Unidades do motor: **6 ACEITA**, 271 REVISAR, 28 EXCLUÍDA (total 305).
+
+## Leitura (conferida por página)
+
+- O número. Agriculturas v. 4, n. 2, julho de 2007, com o dossiê "Organizações locais na promoção do desenvolvimento" [p. 1]; o ISSN 1807-491X está impresso na página do editorial [p. 2].
+- Editorial. As formas organizativas de agricultores e agricultoras são tratadas como expressão da criatividade cultural das populações rurais, manifestada em redes de relações sociais [p. 2].
+- Sumário da edição. Traz "Sistemas agroflorestais como recurso didático para a organização dos lavradores do Alto Jequitinhonha", de Thiago Rodrigo de Paula Assis e Eduardo Magalhães Ribeiro, "Saindo de trás do birô: a reconstrução do movimento sindical no agreste da Paraíba" e o editor convidado Eugênio Ferrari [p. 3].
 
 ## Limites declarados
 

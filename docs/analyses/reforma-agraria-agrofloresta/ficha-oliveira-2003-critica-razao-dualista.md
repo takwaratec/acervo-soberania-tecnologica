@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `oliveira-2003-critica-razao-dualista.pdf`: **143 páginas com texto**, 612888 bytes, sha256 `ffb6f812cb523ffefd1545099a179a867b3b99599eae2050e3fc2a40a51d37cd`, DOI 10.7146/dl.v6i11.113643. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: OLIVEIRA, F. de, 2003 (edição; "Crítica à razão dualista" é de 1972) [p. 5].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **790 blocos** no crivo, **374 âncoras de corpo** (distribuição: {"fragmento": 295, "corpo": 374, "nao_analisavel": 2, "numeracao": 117, "legenda": 2}).
 - Unidades do motor: **14 ACEITA**, 336 REVISAR, 24 EXCLUÍDA (total 374).
+
+## Leitura (conferida por página)
+
+- A edição. "Crítica à razão dualista / O ornitorrinco", de Francisco de Oliveira (Chico), edição eletrônica que suprime as páginas em branco da versão impressa, com o aviso de que a numeração pode saltar [p. 1-2].
+- O prefácio. "Crítica à razão dualista" surgiu em 1972, nos anos do governo Médici, e teve o impacto de uma "bordoada nos meios acadêmicos": ao identificar o subdesenvolvimento como produto da evolução capitalista, mudou a maneira de pensar a economia brasileira [p. 5].
+- Tese do ensaio. Do ponto de vista econômico tratava-se de criticar o dualismo [p. 17]; o texto aponta, no "arcaico", um modo de compatibilizar a acumulação global [p. 55].
 
 ## Limites declarados
 

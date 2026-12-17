@@ -24,10 +24,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-20261217-R1` como `quintais-produtivos-protagonismo-feminino.pdf`: **20 páginas**, 801867 bytes, sha256 `ead99ee99d79548ec89862b7401f71a80d7a0fec3705b9147cb709befba11414`, DOI 10.29327/9786527226680.1504765. Reprocessamento R4 (2026-12-17) do binário já adquirido pela frente.
 
+**Autoria e ano**: MOTA, S. M.; VILLWOCK, A. P. S.; SANTOS, M. E. L.; MOURA, J. K. F. — ano não impresso no PDF; a ficha adota 2024 pelo registro da fonte (DOI 10.29327/9786527226680.1504765); as figuras são datadas de 2025 [p. 1 e p. 6].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **514 blocos** no crivo, **354 âncoras de corpo** (distribuição: {"fragmento": 142, "corpo": 354, "nao_analisavel": 3, "legenda": 14, "referencia": 1}).
 - Unidades do motor: **7 ACEITA**, 329 REVISAR, 18 EXCLUÍDA (total 354).
+
+## Leitura (conferida por página)
+
+- O estudo. Revisão integrativa sobre a interface entre segurança alimentar, quintais produtivos e mulheres rurais, entre 2010 e 2025; bases Scopus, Web of Science, SciELO e CAPES [p. 1].
+- Corpus. Dos 200 estudos identificados, 14 compuseram o corpus final, analisado por Análise Lexical e Análise Fatorial de Correspondência (AFC) [p. 1].
+- Autoria e vínculo. Sofia Meneses Mota, Ana Paula Schervinski Villwock, Maria Eduarda Lisboa Santos e Julia Karoline Ferreira Moura, Universidade Federal de Sergipe; GT 05 — Agricultura familiar, ruralidades e relações de gênero [p. 1].
 
 ## Limites declarados
 

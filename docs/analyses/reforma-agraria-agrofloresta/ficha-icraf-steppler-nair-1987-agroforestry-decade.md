@@ -25,10 +25,18 @@ declaracao_ia: "produção assistida por inteligência artificial; conferência 
 
 Documento custodiado no lote `LOTE-MTCC-REFORMA-AGRARIA-RASTREIO-20261217-R1` como `icraf-steppler-nair-1987-agroforestry-decade.pdf`: **345 páginas com texto**, 4779518 bytes, sha256 `c00db6a6cdc7ad997ac5316faaba26e352da32e3a65df1be486a6286f54ec92d`, sem DOI registrado. Reprocessamento R4 (2026-12-17) do binário rebaixado da web nesta rodada.
 
+**Autoria e ano**: STEPPLER, H. A.; NAIR, P. K. R. (ed.), 1987 [p. 2].
+
 ## O que a fonte sustenta
 
 - O medido no lote: **4423 blocos** no crivo, **2418 âncoras de corpo** (distribuição: {"fragmento": 1786, "nao_analisavel": 16, "corpo": 2418, "agradecimento": 4, "numeracao": 89, "legenda": 110}).
 - Unidades do motor: **273 ACEITA**, 1870 REVISAR, 275 EXCLUÍDA (total 2418).
+
+## Leitura (conferida por página)
+
+- A obra. "Agroforestry: a decade of development", editada por Howard A. Steppler e P. K. Ramachandran Nair, International Council for Research in Agroforestry (ICRAF), Nairobi, 1987 [p. 2].
+- Estrutura. Seção 1, Introdução, com K. F. S. King, "The history of agroforestry", e H. A. Steppler, "ICRAF and a decade of agroforestry development"; Seção 2, perspectivas, com M. S. Swaminathan, B. O. Lundgren e J. Spears, entre outros [p. 6].
+- Dedicatória. A obra é dedicada a John G. Bene (1910-1986), presidente do comitê que recomendou a criação do ICRAF, e a Walter Bosshard (1926-1986), presidente do conselho do ICRAF [p. 4].
 
 ## Limites declarados
 
