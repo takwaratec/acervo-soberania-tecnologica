@@ -1,3 +1,14 @@
+---
+tipo_documental: laudo-ou-certificado-de-ensaio
+titulo: "Parecer Teco — PARECER_lote_04 — coleção Advances in Bamboo Science"
+estado_documental: em-revisao-documental
+gaveta: bambu-estrutural
+auditor: "Teco (codex exec, gpt-6-luna, esforço medium)"
+data_auditoria: 2026-12-17
+responsavel_curadoria: Fabio Takwara
+fonte_primaria: "48 originais custodiados em _privado/fontes-documentais/advance-bamboo-science-collection"
+---
+
 # PARECER TECO — lote_04
 AUDITORIA: lote_04, 4 fichas
 MODELO: GPT-6
