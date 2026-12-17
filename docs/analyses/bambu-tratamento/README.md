@@ -50,11 +50,11 @@ arquivo versionado é byte a byte o que o gerador produz a partir da peça.
 
 [`LEITURA_tratamento-bambu-peca-e-apendices.html`](LEITURA_tratamento-bambu-peca-e-apendices.html) é a
 leitura pública: a peça e os três apêndices, em edição de leitura para leitor não especialista, num único
-arquivo navegável, 81 seções. O texto vem dos quatro `LEITURA_*.md` derivados — sem nota de governança,
+arquivo navegável, 77 seções. O texto vem dos quatro `LEITURA_*.md` derivados — sem nota de governança,
 sem bastidor de produção, sem declaração de auditoria; sem travessão e sem o léxico interno. Gerada por
 [`gerar_leitura_com_apendices.py`](gerar_leitura_com_apendices.py), que reusa o casco e o conversor da
 prévia e roda onze verificações, entre elas a varredura do léxico proibido no texto publicado.
-O registro auditado continua nos arquivos originais (`estado-da-arte-tratamento-bambu.md` v12 e os três
+O registro auditado continua nos arquivos originais (`estado-da-arte-tratamento-bambu.md` v13 e os três
 apêndices); a edição de leitura é derivada deles, e não os substitui.
 
 [`PACOTE_AUDITORIA_SOL_v5.md`](PACOTE_AUDITORIA_SOL_v5.md) é o instrumento de auditoria externa. Traz
